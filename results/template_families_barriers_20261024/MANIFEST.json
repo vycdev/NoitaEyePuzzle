@@ -1,0 +1,118 @@
+{
+  "created_utc": "2026-10-24T08:35:35.192550+00:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "script": {
+    "path": "scripts/template_families_barriers.py",
+    "sha256": "759d8b26d47bf452363878b72a3de170351f07856f89b1ae86bbb5d8e3aad0d4"
+  },
+  "imported_script": {
+    "path": "scripts/historical_wak_source.py",
+    "sha256": "5c81542ed6b0ab4468cd952940889e3e905f141d48cf4e81c519a071c939473e"
+  },
+  "regeneration": [
+    "python scripts/template_families_barriers.py barriers",
+    "python scripts/template_families_barriers.py scan",
+    "python scripts/template_families_barriers.py inspect",
+    "python scripts/template_families_barriers.py call_audit",
+    "python scripts/template_families_barriers.py domain_bounds",
+    "python scripts/template_families_barriers.py validate",
+    "python scripts/template_families_barriers.py catalog",
+    "python scripts/template_families_barriers.py search",
+    "python scripts/template_families_barriers.py summarize",
+    "python scripts/template_families_barriers.py inspect_pairs",
+    "python scripts/template_families_barriers.py manifest"
+  ],
+  "timeout_seconds_by_stage": {
+    "barriers": 180,
+    "scan": 120,
+    "inspect": 120,
+    "call_audit": 120,
+    "domain_bounds": 120,
+    "validate": 120,
+    "catalog": 120,
+    "search": 120,
+    "summarize": 120,
+    "inspect_pairs": 120,
+    "manifest": 120
+  },
+  "deadline": "2026-10-24T11:09:21Z; baked UTC guard intentionally refuses later research replays without new owner direction and an updated guard",
+  "seed_controls": [
+    202610240819,
+    202610240830
+  ],
+  "generated_files": 14,
+  "generated_bytes": 27557013,
+  "bulk": [
+    {
+      "path": "results/template_families_barriers_20261024/generated/ACTIVE_CONCATENATIONS.json",
+      "bytes": 250348,
+      "sha256": "05e2e268d4800e41244a80148d710db48b01f3af87ef759a5a63aa9cb24f3601"
+    },
+    {
+      "path": "results/template_families_barriers_20261024/generated/CALLS.json",
+      "bytes": 60218,
+      "sha256": "6155b053be554b90eba897d010160b5be147381ace6715f3907ad3ecf8588d05"
+    },
+    {
+      "path": "results/template_families_barriers_20261024/generated/FAMILY_OUTPUTS.jsonl",
+      "bytes": 18880531,
+      "sha256": "f0cafcd2188bd22e10f3f5a1e9a9990c17a18e4a461d8b634860b90e0697aa1b"
+    },
+    {
+      "path": "results/template_families_barriers_20261024/generated/FORMAT_HITS.jsonl",
+      "bytes": 757366,
+      "sha256": "c0e3c121e213a290fc3e92579fabab377cdb0f9d617d444a45b9253d41c7373d"
+    },
+    {
+      "path": "results/template_families_barriers_20261024/generated/gap_width2.json",
+      "bytes": 182876,
+      "sha256": "bfc749addb284797226240297f0a9be4b3c5c2e6be6a9e318141452df1d4e2c4"
+    },
+    {
+      "path": "results/template_families_barriers_20261024/generated/PASS_READING.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "results/template_families_barriers_20261024/generated/PLACEHOLDERS.jsonl",
+      "bytes": 736376,
+      "sha256": "e72aaf231fa40cc44c2d69fe87dfd66f093e2f9d25800ee77a74bd22708ef13a"
+    },
+    {
+      "path": "results/template_families_barriers_20261024/generated/PREFIX_PAIR_READING.json",
+      "bytes": 2177,
+      "sha256": "92136055eb4a5d88f675541900dc86c475cf1c32f9c225051ff7449a47b5dda4"
+    },
+    {
+      "path": "results/template_families_barriers_20261024/generated/SEARCH_DETAILS.json",
+      "bytes": 2485161,
+      "sha256": "5e01eec43ce60d79be74672571692874de40acde5f2526304df31928ecf69414"
+    },
+    {
+      "path": "results/template_families_barriers_20261024/generated/SEMANTIC_VIEWS.json",
+      "bytes": 56081,
+      "sha256": "3453bf9bdea4cc31b02d290cb6bd7d019e039360f94b0c635f553e6900285d3c"
+    },
+    {
+      "path": "results/template_families_barriers_20261024/generated/skip_width2.json",
+      "bytes": 182888,
+      "sha256": "ac801a1b6f26da964c48e1dc4443372262ad5ef9c3a221c903190c23a55fd0d3"
+    },
+    {
+      "path": "results/template_families_barriers_20261024/generated/SOURCE_MANIFEST.jsonl",
+      "bytes": 2797995,
+      "sha256": "f74d9acdc6929a7af2abde732408f82ab47d3edf908209408732235368e0a22a"
+    },
+    {
+      "path": "results/template_families_barriers_20261024/generated/UNRESOLVED_PLACEHOLDERS.jsonl",
+      "bytes": 916757,
+      "sha256": "265589d7005db268cff3fb71f2940c41dd8844a9c889c8dcdaf0b1ae1a202734"
+    },
+    {
+      "path": "results/template_families_barriers_20261024/generated/WAND_DOMAIN_VIEWS.json",
+      "bytes": 248237,
+      "sha256": "112e7df283c963f78c81dc8fbedf1803f1f95afbbeb09c7a1255321fa65529ce"
+    }
+  ],
+  "limits": "Only this new owned generated directory is inventoried. No private, historical answer, unrelated raw data or broad result traversal. Bulk source/code/text remain ignored."
+}

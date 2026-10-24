@@ -1,3 +1,24 @@
+# Completed: template families and barriers, October 24, 2026.
+
+The owner/orchestrator authorized independent structural checks and source-defined
+text-template reconstruction within three hours. Start 08:09:21 UTC; hard deadline
+11:09:21 UTC. All three Part 0 claims verify in their exact guarantee/interval scopes:
+59 adjacent-column overlaps; gap/skip width-one bounds 69/69, all-ones width-four
+67/69 and exhaustive unit-leading width-two minima 65/65. Scattered width-one codes
+inherit the universal no-double barrier; particular-text fits are not excluded.
+The 9,486-file source audit reconstructs ten finite output families and 94,208 rows,
+including 84,000 short timer outputs. All 108 configurations lack at least one
+complete message length; zero coherent nine-record assignments or recovered plaintext.
+Both prefix-only pair views are read and fail their full mask. Native/runtime open
+fields remain outside the finite negative. Exact premises, controls and limits are
+in notes/TEMPLATE_FAMILIES_AND_BARRIERS_20261024.md and compact receipts.
+No unknown-key fit, original-key gate credit/change, private input, download, game
+process, login, contact or external post occurred. Historical receipts/scripts are
+preserved; new source bodies and renderings remain ignored. Stop after final map
+checks, artifact budget, commit and push. The single proposed next agent-only task
+is the transition-conditioned lag-four test with sampler-diversity and planted-power
+controls; it requires new owner/orchestrator direction. Contact remains ruled out.
+
 # Completed: agent-only brainstorm, October 24, 2026.
 
 The owner/orchestrator authorized a 90-minute analysis-and-writing task with no

@@ -1,0 +1,916 @@
+{
+  "wand_names": [
+    {
+      "version": "october2020",
+      "adjectives": 83,
+      "rare_prefix": "Legendary",
+      "source_ability_ui_names": 74,
+      "typed_envelope_combinations": 6216,
+      "maximum_complete_lengths": {
+        "literal": 38,
+        "upper_space": 37,
+        "upper_letters": 33
+      },
+      "minimum_required": 98,
+      "source": "gun_utilities/chargegun/shotgun and related naming formulas; all XML AbilityComponent ui_name values are an overinclusive source-typed envelope; reachability and embedded localization not asserted"
+    },
+    {
+      "version": "installed_wak",
+      "adjectives": 83,
+      "rare_prefix": "Legendary",
+      "source_ability_ui_names": 106,
+      "typed_envelope_combinations": 8904,
+      "maximum_complete_lengths": {
+        "literal": 46,
+        "upper_space": 43,
+        "upper_letters": 38
+      },
+      "minimum_required": 98,
+      "source": "gun_utilities/chargegun/shotgun and related naming formulas; all XML AbilityComponent ui_name values are an overinclusive source-typed envelope; reachability and embedded localization not asserted"
+    }
+  ],
+  "xml_procedural_script_bindings": [
+    {
+      "version": "october2020",
+      "path": "data/entities/items/starting_bomb_wand_rng.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/starting_bomb_wand.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/starting_bomb_wand_rng_daily.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/starting_bomb_wand_daily.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/starting_wand_rng.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/starting_wand.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/starting_wand_rng_daily.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/starting_wand_daily.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_daily_01.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_daily_01.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_daily_02.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_daily_02.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_daily_03.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_daily_03.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_daily_04.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_daily_04.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_daily_05.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_daily_05.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_daily_06.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_daily_06.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_level_01.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_01.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_level_01_better.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_01_better.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_level_01_p.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_01.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_level_02.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_02.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_level_02_better.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_02_better.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_level_02_p.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_02.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_level_03.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_03.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_level_03_better.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_03_better.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_level_03_p.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_03.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_level_04.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_04.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_level_04_better.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_04_better.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_level_04_p.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_04.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_level_05.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_05.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_level_05_better.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_05_better.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_level_05_p.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_05.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_level_06.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_06.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_level_06_better.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_06_better.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_level_06_p.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_06.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_level_10.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_10.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_petri.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_petri.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_unshuffle_01.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_unshuffle_01.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_unshuffle_01_p.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_unshuffle_01.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_unshuffle_02.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_unshuffle_02.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_unshuffle_02_p.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_unshuffle_02.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_unshuffle_03.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_unshuffle_03.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_unshuffle_03_p.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_unshuffle_03.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_unshuffle_04.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_unshuffle_04.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_unshuffle_04_p.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_unshuffle_04.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_unshuffle_05.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_unshuffle_05.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_unshuffle_05_p.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_unshuffle_05.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_unshuffle_06.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_unshuffle_06.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_unshuffle_06_p.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_unshuffle_06.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wand_unshuffle_10.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_unshuffle_10.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wands/custom/digger_01.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/digger_01_setup.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wands/level_01/base_wand_level_1.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/level_1_wand.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wands/level_01/wand_001.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/level_1_wand.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wands/level_01/wand_002.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/level_1_wand.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wands/level_01/wand_003.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/level_1_wand.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wands/level_01/wand_004.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/level_1_wand.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wands/level_01/wand_005.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/level_1_wand.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wands/level_01/wand_006.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/level_1_wand.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wands/level_01/wand_007.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/level_1_wand.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wands/level_01/wand_008.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/level_1_wand.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/entities/items/wands/level_01/wand_009.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/level_1_wand.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/scripts/streaming_integration/entities/wand_level_01.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_01.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/scripts/streaming_integration/entities/wand_level_02.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_02.lua"
+      ]
+    },
+    {
+      "version": "october2020",
+      "path": "data/scripts/streaming_integration/entities/wand_level_03.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_03.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/leukaluu_kantele.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_add_spells.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/starting_bomb_wand_rng.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/starting_bomb_wand.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/starting_bomb_wand_rng_daily.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/starting_bomb_wand_daily.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/starting_wand_rng.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/starting_wand.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/starting_wand_rng_daily.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/starting_wand_daily.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_arpaluu.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_add_always_cast.lua",
+        "data/scripts/gun/procedural/wand_arpaluu.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_daily_01.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_daily_01.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_daily_02.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_daily_02.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_daily_03.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_daily_03.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_daily_04.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_daily_04.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_daily_05.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_daily_05.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_daily_06.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_daily_06.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_kiekurakeppi.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_add_always_cast.lua",
+        "data/scripts/gun/procedural/wand_kiekurakeppi.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_leukaluu.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_leukaluu.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_level_01.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_01.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_level_01_better.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_01_better.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_level_01_p.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_01.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_level_02.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_02.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_level_02_better.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_02_better.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_level_02_p.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_02.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_level_03.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_03.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_level_03_better.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_03_better.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_level_03_p.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_03.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_level_04.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_04.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_level_04_better.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_04_better.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_level_04_p.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_04.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_level_05.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_05.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_level_05_better.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_05_better.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_level_05_p.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_05.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_level_06.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_06.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_level_06_better.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_06_better.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_level_06_p.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_06.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_level_10.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_10.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_petri.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_petri.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_ruusu.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_ruusu.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_unshuffle_01.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_unshuffle_01.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_unshuffle_01_p.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_unshuffle_01.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_unshuffle_02.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_unshuffle_02.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_unshuffle_02_p.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_unshuffle_02.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_unshuffle_03.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_unshuffle_03.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_unshuffle_03_p.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_unshuffle_03.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_unshuffle_04.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_unshuffle_04.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_unshuffle_04_p.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_unshuffle_04.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_unshuffle_05.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_unshuffle_05.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_unshuffle_05_p.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_unshuffle_05.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_unshuffle_06.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_unshuffle_06.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_unshuffle_06_p.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_unshuffle_06.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_unshuffle_10.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_unshuffle_10.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_valtikka.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_add_always_cast.lua",
+        "data/scripts/gun/procedural/wand_valtikka.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_varpuluuta.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_varpuluuta.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_vasta.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_add_always_cast.lua",
+        "data/scripts/gun/procedural/wand_vasta.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wand_vihta.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_add_always_cast.lua",
+        "data/scripts/gun/procedural/wand_vihta.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wands/custom/digger_01.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/digger_01_setup.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wands/level_01/base_wand_level_1.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/level_1_wand.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wands/level_01/wand_001.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/level_1_wand.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wands/level_01/wand_002.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/level_1_wand.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wands/level_01/wand_003.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/level_1_wand.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wands/level_01/wand_004.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/level_1_wand.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wands/level_01/wand_005.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/level_1_wand.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wands/level_01/wand_006.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/level_1_wand.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wands/level_01/wand_007.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/level_1_wand.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wands/level_01/wand_008.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/level_1_wand.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/entities/items/wands/level_01/wand_009.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/level_1_wand.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/scripts/streaming_integration/entities/wand_level_01.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_01.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/scripts/streaming_integration/entities/wand_level_02.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_02.lua"
+      ]
+    },
+    {
+      "version": "installed_wak",
+      "path": "data/scripts/streaming_integration/entities/wand_level_03.xml",
+      "scripts": [
+        "data/scripts/gun/procedural/wand_level_03.lua"
+      ]
+    }
+  ],
+  "native_formatter_counts": {
+    "october2020:GuiButton": 8,
+    "october2020:GuiText": 9,
+    "october2020:GamePrint": 19,
+    "october2020:GamePrintImportant": 49,
+    "october2020:GameTextGet": 12,
+    "october2020:GameTextGetTranslatedOrNot": 3,
+    "installed_wak:GamePrintImportant": 83,
+    "installed_wak:GuiButton": 11,
+    "installed_wak:GameTextGetTranslatedOrNot": 8,
+    "installed_wak:GuiText": 13,
+    "installed_wak:GamePrint": 27,
+    "installed_wak:GameTextGet": 14,
+    "installed_wak:gsub": 2
+  },
+  "limits": "Wand bound concerns one prefix application on a source-declared base name only. Repeated renaming, external/mod callers and runtime names are outside it. No fabricated base name, arbitrary filler or guessed renderer substitution."
+}

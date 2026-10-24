@@ -1,6 +1,6 @@
 # Noita Eye Messages
 
-**Unsolved; the October 24 agent-only brainstorm is complete.** The [new note](notes/AGENT_ONLY_DIRECTIONS_20261024.md) gives a one-page record of the exact completed scopes and twelve proposals ranked by estimated chance of a useful break per agent hour. It challenges assumptions about units, related texts, language, rendering and the developer interview, and rejects cosmetic repeats. This run performed no cipher experiments and opened no actual ciphertext file. Probabilities are subjective, not measured solution odds. The highest-ranked next proposal is a certified bound allowing scattered letter codes under one shared stream; it requires new owner/orchestrator direction. The original-key gate is unchanged, contact remains ruled out, and this run stops after checks, commit and push.
+**Unsolved; the October 24 template-and-barrier task is complete.** The [report](notes/TEMPLATE_FAMILIES_AND_BARRIERS_20261024.md) independently verifies 59 adjacent-column overlaps and the two outer-channel bounds. Position-only models cannot guarantee no doubles under unrestricted plaintext; particular-text fits remain possible. The reconstructed finite game-text catalogue has no complete nine-message length assignment in 108 configurations, so no family fits the full structure and no plaintext was recovered. Runtime/native formatting remains outside that finite negative. The original-key gate is unchanged. The next proposed agent-only task is a transition-conditioned lag-four test; it requires new direction. Stop after checks, commit and push.
 
 ## Earlier October 24 dictionary follow-up
 
@@ -149,9 +149,9 @@ The earlier failed attempts are preserved. [Access record](notes/HISTORICAL_RUNT
 - Selection: `powershell -File scripts/reproduce_selection_modular.ps1`;
   Python 3.12 / Clang 21.1.8, fixed seeds, 20,000 trials per label policy.
 - May/archive: [commands and dependencies](results/may_phase_v1/INTERPRETATION.md#reproduction).
-- [Research tree](research-map.html): 220 entries, 7 routes, 64 scoped exclusions.
+- [Research tree](research-map.html): 223 entries, 7 routes, 67 scoped exclusions.
   Build: `python scripts/build_research_map.py`; test: `node tests/test_research_map.cjs`.
-  Tier 1 remains in the ledger and adds no tree nodes.
+  Tier 1 normally remains in the ledger; the owner explicitly requested three structural barrier entries for this run.
 
 Generated bulk stays ignored with manifests and regeneration commands. The Lymm
 issue draft remains superseded and unsent. No external post was made.

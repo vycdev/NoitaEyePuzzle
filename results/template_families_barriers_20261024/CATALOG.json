@@ -1,0 +1,189 @@
+{
+  "created_utc": "2026-10-24T08:19:29.300833+00:00",
+  "seconds": 2.5931038856506348,
+  "pools": [
+    {
+      "pool": "october2020:october2020_loose:en",
+      "perk_records": 75,
+      "finite_rows": 6177
+    },
+    {
+      "pool": "october2020:october2020_loose:ru",
+      "perk_records": 75,
+      "finite_rows": 177
+    },
+    {
+      "pool": "october2020:october2020_loose:fr-fr",
+      "perk_records": 75,
+      "finite_rows": 177
+    },
+    {
+      "pool": "october2020:october2020_loose:it",
+      "perk_records": 75,
+      "finite_rows": 177
+    },
+    {
+      "pool": "october2020:october2020_loose:pt-br",
+      "perk_records": 75,
+      "finite_rows": 177
+    },
+    {
+      "pool": "october2020:october2020_loose:es-es",
+      "perk_records": 75,
+      "finite_rows": 177
+    },
+    {
+      "pool": "october2020:october2020_loose:de",
+      "perk_records": 75,
+      "finite_rows": 177
+    },
+    {
+      "pool": "october2020:october2020_loose:pl",
+      "perk_records": 75,
+      "finite_rows": 177
+    },
+    {
+      "pool": "october2020:october2020_loose:zh-cn",
+      "perk_records": 75,
+      "finite_rows": 177
+    },
+    {
+      "pool": "october2020:october2020_loose:jp",
+      "perk_records": 75,
+      "finite_rows": 177
+    },
+    {
+      "pool": "october2020:october2020_loose:ko",
+      "perk_records": 75,
+      "finite_rows": 177
+    },
+    {
+      "pool": "installed_wak:installed_loose:en",
+      "perk_records": 106,
+      "finite_rows": 6639
+    },
+    {
+      "pool": "installed_wak:installed_loose:ru",
+      "perk_records": 106,
+      "finite_rows": 6639
+    },
+    {
+      "pool": "installed_wak:installed_loose:fr-fr",
+      "perk_records": 106,
+      "finite_rows": 6639
+    },
+    {
+      "pool": "installed_wak:installed_loose:it",
+      "perk_records": 106,
+      "finite_rows": 6639
+    },
+    {
+      "pool": "installed_wak:installed_loose:pt-br",
+      "perk_records": 106,
+      "finite_rows": 6639
+    },
+    {
+      "pool": "installed_wak:installed_loose:es-es",
+      "perk_records": 106,
+      "finite_rows": 6639
+    },
+    {
+      "pool": "installed_wak:installed_loose:de",
+      "perk_records": 106,
+      "finite_rows": 6639
+    },
+    {
+      "pool": "installed_wak:installed_loose:pl",
+      "perk_records": 106,
+      "finite_rows": 6639
+    },
+    {
+      "pool": "installed_wak:installed_loose:zh-cn",
+      "perk_records": 106,
+      "finite_rows": 6639
+    },
+    {
+      "pool": "installed_wak:installed_loose:jp",
+      "perk_records": 106,
+      "finite_rows": 6639
+    },
+    {
+      "pool": "installed_wak:installed_loose:ko",
+      "perk_records": 106,
+      "finite_rows": 6639
+    },
+    {
+      "pool": "installed_wak:installed_mod_fi:en",
+      "perk_records": 106,
+      "finite_rows": 6616
+    },
+    {
+      "pool": "installed_wak:installed_mod_fi:fi",
+      "perk_records": 106,
+      "finite_rows": 6616
+    }
+  ],
+  "family_counts": {
+    "perk_pickup_title": 2201,
+    "perk_pickup_description": 2201,
+    "essence_pickup_title": 120,
+    "essence_pickup_description": 120,
+    "orb_description_key_envelope": 312,
+    "orb_notice_fixed_branch": 96,
+    "delay_timer": 84000,
+    "wizard_debuff_notice": 104,
+    "fungal_shift_material_ui_envelope": 4976,
+    "fungal_shift_title": 78
+  },
+  "finite_output_rows": 94208,
+  "unresolved_classes": [
+    {
+      "family": "heart and golden-statue notices",
+      "fields": "floor(max_hp*25), floor(healing*25), reward value",
+      "domain": "runtime numeric component/stat values; no finite source ceiling reconstructed",
+      "sources": [
+        "data/scripts/items/heart.lua",
+        "data/scripts/items/heart_fullhp.lua",
+        "data/scripts/items/heart_fullhp_temple.lua",
+        "data/entities/animals/boss_centipede/rewards/gold_reward.lua"
+      ]
+    },
+    {
+      "family": "new game plus banner",
+      "fields": "localized new_game_for_newgame_plus + space + repeated plus",
+      "domain": "runtime newgame_n; unbounded here; no filler count guessed",
+      "sources": [
+        "data/scripts/newgame_plus.lua"
+      ]
+    },
+    {
+      "family": "streaming viewer names",
+      "fields": "external viewer strings joined by comma/space",
+      "domain": "external values, not source-supplied vocabulary",
+      "sources": [
+        "data/scripts/streaming_integration/event_list.lua"
+      ]
+    },
+    {
+      "family": "generic mod-settings and debug UI",
+      "fields": "caller-supplied ui_name, runtime values",
+      "domain": "open caller data; no nine-message vocabulary reconstructed",
+      "sources": [
+        "data/scripts/lib/mod_settings.lua",
+        "data/entities/_debug/debug_menu.lua"
+      ]
+    },
+    {
+      "family": "wither and utility serialization",
+      "fields": "numeric resistance values or caller table entries",
+      "domain": "internal storage/debug output, not a prose generator; open runtime values",
+      "sources": [
+        "data/scripts/status_effects/wither_start.lua",
+        "data/scripts/lib/utilities.lua"
+      ]
+    }
+  ],
+  "limits": "Finite source branches and explicitly labelled typed envelopes only. No concatenation of title and description: GamePrintImportant receives separate fields. Missing translations are omitted, not silently replaced. Lua is parsed as data; runtime control flow and all source reachability are not proved. Wand naming is inspected separately before final scope.",
+  "all_placeholder_cells_in_catalogue_pools": 3313,
+  "placeholder_count_correction": "This counts all placeholder cells in the 24 pools, including keys reconstructed separately; it is not a count of wholly unresolved native formatters."
+}
