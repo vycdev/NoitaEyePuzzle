@@ -1,5 +1,9 @@
 # Noita Eye Messages
 
+**Unsolved; the October 24 word-unit and public-history task is complete.** The [report](notes/WORD_UNITS_AND_CODE_HISTORY_20261024.md) finds zero full E1/W1 word/punctuation mask matches across 975,072 source starts, confirmed by an independent algorithm. No candidate reaches E2 or the all-nine tests. Six public repository histories supply 1,207 pre-October-2020 snapshots, including deleted/renamed files, but no identified Eye authoring encoder or reproduced Eye property. No plaintext was recovered; the original-key gate is unchanged. The next proposed agent-only task is the stored editable typography audit of existing local artwork, requiring new direction. Stop after checks, artifact budget, commit and push.
+
+## Earlier October 24 lag-four and isomorph-precision task
+
 **Unsolved; the October 24 lag-four and isomorph-precision task is complete.** The [report](notes/LAG4_AND_ISOMORPH_PRECISION_20261024.md) finds 15 late lag-four matches versus 16.31 expected when exact neighbouring transitions are preserved (upper tail .792; corrected 1.0). Weak effects remain poorly detectable. Public stateful controls show that repeated-text cores can be found, but maximal isomorph spans frequently include different words; their full-plaintext premise remains unverified. The affine exclusion stays conditional, class compatibility identifies no key, and the original-key gate is unchanged. The next proposed agent-only task tests source words as units across all nine messages; it requires new direction. Stop after checks, commit and push.
 
 ## Earlier October 24 template and barrier task

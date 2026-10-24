@@ -1,3 +1,27 @@
+# Completed: source word units and public code histories, October 24, 2026.
+
+The owner/orchestrator authorized directions 6 and 9 within 3.5 wall-clock hours,
+at most 1.75 hours per part. Start 09:48:33 UTC; hard deadline 13:18:33 UTC.
+The frozen NFC-uppercase word/punctuation tokenizer searches 9,861 hash-verified
+source files and 975,072 eligible token starts. All 1,717,580 oriented E1/W1
+comparisons yield zero complete 98-site mask pairs; an independent all-equal-site
+join confirms zero. No candidate reaches E2, all-nine lengths/tree, E4/E5 or
+capacity filtering; no plaintext or token/action inventory is recovered.
+Six anonymous non-shallow public clones use 6/18 declared Git request units.
+All 1,207 pre-October-2020 snapshots and 4,605 text blob versions are screened,
+including 65 deletion and 78 rename events. Reviewed hits are ordinary card,
+image, ASCII-font, serialization and runtime code; no Eye-facing authoring
+encoder or reproduced Eye property is identified. Exact scopes, capacities,
+request accounting and limits are in notes/WORD_UNITS_AND_CODE_HISTORY_20261024.md
+and compact receipts. No unknown-key fit, original-key gate credit/change,
+private fixture, game process, Steam login, login-dependent download, contact
+or external post occurred. Historical scripts/receipts remain unchanged; new
+source bodies, clones, images and bulk text stay ignored with hashes. Stop after
+documentation/map checks, staged artifact budget, commit and push. The single
+proposed next agent-only task is direction 7's stored editable typography audit
+of already local artwork; it requires new owner/orchestrator direction.
+Contact remains ruled out.
+
 # Completed: conditioned lag four and isomorph precision, October 24, 2026.
 
 The owner/orchestrator authorized directions 4 and 8 within three wall-clock

@@ -1,0 +1,58 @@
+{
+  "verdict": "NOTHING within the declared public histories; no complete Eye-facing encoder/serializer and no reproduced Eye property",
+  "review_method": "All pre-cutoff snapshots and historical paths/blobs were enumerated and all text versions screened. Semantic review followed complete relevant input/output methods, changed method contexts across historical versions, unique target-term/arithmetic hits and selected public images. This is not a manual line-by-line review of every framework/library revision.",
+  "findings": [
+    {
+      "repo": "gummikana/CardCreator",
+      "paths": ["Source/cardcreator_app.cpp", "Source/deckviewer_app.cpp", "Source/pilecreator_app.cpp", "Source/main_grid.cpp"],
+      "finding": "Historical variants lay out CSV-selected card images on PNG sheets, save screenshots, view/shuffle cards or compose piles. The deleted WorkDir/test_game/data/templates/test_card.xml is an ordinary card template. No text-to-five-direction or 83-symbol authoring interface was identified."
+    },
+    {
+      "repo": "gummikana/CardBackGenerator",
+      "paths": ["Source/procedural_triangles.cpp", "Source/procedural_triangles.h"],
+      "finding": "Two historical implementation versions construct and colour decorative triangles, rooms and stripes. Neither supplies an Eye serialization rule."
+    },
+    {
+      "repo": "gummikana/qr_test",
+      "paths": ["Source/qr_parser.cpp", "Source/qr_test.cpp"],
+      "finding": "Seven parser versions and six application versions progress from marker detection to geometric card compositing and JPEG/PNG output. DoCard takes the chosen card image explicitly. No recovered message payload or Eye encoder follows."
+    },
+    {
+      "repo": "gummikana/poro",
+      "paths": ["source/utils/imagetoarray/imagetoarray.cpp", "source/utils/network/network_serializer.h", "source/utils/vertexlistserializer/cvertexlistserializer.h", "source/utils/xmlptr_serializer/cxmlptr_serializer.h", "source/utils/base64/base64.cpp"],
+      "finding": "Image helpers transfer RGB/alpha bytes to pixel words and PNGs; network serialization writes primitive values and length-prefixed strings; vertex serialization uses x,y; records in XML; pointer serialization uses XML IDs. The explicit Base64 inventory has 64 characters and credits Rene Nyffenegger. These do not supply five-direction/base-seven/83-symbol Eye semantics."
+    },
+    {
+      "repo": "gummikana/poro",
+      "paths": ["source/utils/checksum/cchecksum.cpp", "source/utils/checksum/cchecksum.h"],
+      "finding": "The retained checksum implementation is the previously audited data-dependent pointer/checksum, default 32 output cells reduced modulo 94. Its history supplies no new Eye selector; no repeated cipher experiment was run."
+    },
+    {
+      "repo": "gummikana/poro",
+      "paths": ["examples/FontBuilder/source/main.cpp", "source/game_utils/drawlines/drawlines.cpp", "source/poro/keyboard.h"],
+      "finding": "Font baking and stroke glyphs cover ordinary ASCII ranges (95/96 entries; the qr_test font helper uses ten digits). Ascii 83 labels one font entry; keyboard 83 is a scan-code constant, not an 83-symbol alphabet. The selected image contact sheet contains fonts, UI elements, palettes, a small factory picture and decorative art, with no identified five-direction Eye glyph set."
+    },
+    {
+      "repo": "gummikana/poro",
+      "paths": ["examples/EmTest/web/output.js"],
+      "blobs": ["28b100ed5e3e43ecc3998801b27bea6e158e7e46", "dc582e4d7047b1ba20720f4a581b6c6fdef1b61a"],
+      "finding": "Both modulo-seven sites in each generated-runtime version belong to the narrow/wide __get_weekdayname functions. Wide constants concern numeric runtime limits/canaries; memory initializers contain ordinary compiler/runtime data. No Eye-like authoring serializer was identified."
+    },
+    {
+      "repo": "gummikana/poro",
+      "path": "source/poro/poro_macros.h",
+      "blob": "6862a92fbed9b1222b5e9875ead30fc3a0419274",
+      "example_commit": "8c282705973c34bc4de6955d413230c05b93aa3c",
+      "finding": "The explicit Noita comment selects Windows logging/assertion macros and includes the external wizard_log header. It supplies no authoring/output operation. No private or missing header was sought."
+    },
+    {
+      "repos": ["gummikana/MemoBinTester", "gummikana/CombinatorialsAbstractGame"],
+      "finding": "The short complete histories preserve the already audited binary card-helper and subset-sum programs. No deleted alternative encoder was identified; neither prior executable experiment was repeated."
+    }
+  ],
+  "image_scope": {"png_blob_versions_screened_by_header": 89, "unique_small_or_font_named_pngs_viewed": 26, "exact_11_by_7_or_7_by_11_pngs": 0, "limit": "Not a crop/OCR census of every large image or non-PNG binary. No claim that private/unreachable/unadvertised/post-cutoff source does not exist."},
+  "implementation_correction": "Initial contact-sheet preparation failed because Pillow was not on the default Python path. Existing Pillow 12.0.0 from results/altar_keyword_alphabet_20261023/generated/deps was then reused, with no installation/download. The first timing attempt is preserved. This did not affect source enumeration or either word-search result.",
+  "new_unknown_key_fits": 0,
+  "original_key_gate_credit_or_change": 0,
+  "external_posts_or_contacts": 0
+}

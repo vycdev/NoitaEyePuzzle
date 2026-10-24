@@ -1,0 +1,1923 @@
+{
+  "created_utc": "2026-10-24T10:05:33.352804+00:00",
+  "blobs_without_early_nul": 4605,
+  "unique_matching_lines_by_repo_path": 368,
+  "first_party_matching_lines": [
+    {
+      "repo": "gummikana/CardCreator",
+      "paths": [
+        "Source/main_grid.cpp"
+      ],
+      "text": "\tstbtt_bakedchar g_cdata[95]; // ASCII 32..126 is 95 glyphs",
+      "locations": [
+        {
+          "blob": "262628311f74667db54366b2b24fa288765b10e5",
+          "line": 71,
+          "example_commit": "0106c0fa569c332cd96c10f693e1cce240ecce02"
+        },
+        {
+          "blob": "8d67d4281d26c005432832b9030353ce5003a8fa",
+          "line": 71,
+          "example_commit": "9a141ccd9e76a3e49d8fc42cc8deaffed3d3eb39"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/CardCreator",
+      "paths": [
+        "Source/misc_utils/font_creator.cpp"
+      ],
+      "text": "\tstbtt_bakedchar g_cdata[95]; // ASCII 32..126 is 95 glyphs",
+      "locations": [
+        {
+          "blob": "f4cbfc38c350c7aaec63eeef5eca66f5367d9bab",
+          "line": 41,
+          "example_commit": "9a141ccd9e76a3e49d8fc42cc8deaffed3d3eb39"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/CardBackGenerator",
+      "paths": [
+        "poro/examples/AlphaMasking/source/sprite_test.cpp"
+      ],
+      "text": "\t\talpha_mask->SetRotation( sin( scale * 5.f ) );",
+      "locations": [
+        {
+          "blob": "32c1398b6efe538e04f1278e50489da6e252a376",
+          "line": 121,
+          "example_commit": "02f7bf1252ae0e3702ec9c15f052fc3310239ba4"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/CardBackGenerator",
+      "paths": [
+        "poro/source/utils/calculator/tests/cpostfix_test.cpp"
+      ],
+      "text": "\t\t// (10 / 2) / 5",
+      "locations": [
+        {
+          "blob": "59aa68f13f70b4dfb6fdb473813f0a7e8eb45884",
+          "line": 114,
+          "example_commit": "02f7bf1252ae0e3702ec9c15f052fc3310239ba4"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/CardBackGenerator",
+      "paths": [
+        "poro/source/utils/calculator/tests/cpostfix_test.cpp"
+      ],
+      "text": "\t\ttest_float( postfix( \"10 2 / 5 /\" ) == 1 );",
+      "locations": [
+        {
+          "blob": "59aa68f13f70b4dfb6fdb473813f0a7e8eb45884",
+          "line": 115,
+          "example_commit": "02f7bf1252ae0e3702ec9c15f052fc3310239ba4"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/CardBackGenerator",
+      "paths": [
+        "poro/source/utils/calculator/tests/cpostfix_test.cpp"
+      ],
+      "text": "\t\tTEST_CPOSTFIXTOINFIXSINCOSCRAP( 1.0 + sin( 0.0 ) - 2.0 / cos( -1.0 ) + 1.0 * ( tan( 1.0 ) / 5.0 ) );",
+      "locations": [
+        {
+          "blob": "59aa68f13f70b4dfb6fdb473813f0a7e8eb45884",
+          "line": 253,
+          "example_commit": "02f7bf1252ae0e3702ec9c15f052fc3310239ba4"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/CardBackGenerator",
+      "paths": [
+        "poro/source/utils/calculator/tests/cpostfix_test.cpp"
+      ],
+      "text": "\t\tTEST_CPOSTFIXTOINFIXSINCOSCRAP( sqrt( 1.0 * 5.0 ) );",
+      "locations": [
+        {
+          "blob": "59aa68f13f70b4dfb6fdb473813f0a7e8eb45884",
+          "line": 311,
+          "example_commit": "02f7bf1252ae0e3702ec9c15f052fc3310239ba4"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/CardBackGenerator",
+      "paths": [
+        "poro/source/game_utils/drawlines/drawlines.cpp"
+      ],
+      "text": "\t#define GLYPH_SIZE 112",
+      "locations": [
+        {
+          "blob": "8840dcf9f3031f566cb8a82752d3110562a078e8",
+          "line": 49,
+          "example_commit": "02f7bf1252ae0e3702ec9c15f052fc3310239ba4"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/CardBackGenerator",
+      "paths": [
+        "poro/source/game_utils/drawlines/drawlines.cpp"
+      ],
+      "text": "\tstatic const char g_simplex[95*GLYPH_SIZE] =",
+      "locations": [
+        {
+          "blob": "8840dcf9f3031f566cb8a82752d3110562a078e8",
+          "line": 50,
+          "example_commit": "02f7bf1252ae0e3702ec9c15f052fc3310239ba4"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/CardBackGenerator",
+      "paths": [
+        "poro/source/game_utils/drawlines/drawlines.cpp"
+      ],
+      "text": "\t\tconst char* glyph;",
+      "locations": [
+        {
+          "blob": "8840dcf9f3031f566cb8a82752d3110562a078e8",
+          "line": 764,
+          "example_commit": "02f7bf1252ae0e3702ec9c15f052fc3310239ba4"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/CardBackGenerator",
+      "paths": [
+        "poro/source/game_utils/drawlines/drawlines.cpp"
+      ],
+      "text": "\t\tglyph = &g_simplex[(int)c*GLYPH_SIZE];",
+      "locations": [
+        {
+          "blob": "8840dcf9f3031f566cb8a82752d3110562a078e8",
+          "line": 768,
+          "example_commit": "02f7bf1252ae0e3702ec9c15f052fc3310239ba4"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/CardBackGenerator",
+      "paths": [
+        "poro/source/game_utils/drawlines/drawlines.cpp"
+      ],
+      "text": "\t\tnpts = *glyph++;",
+      "locations": [
+        {
+          "blob": "8840dcf9f3031f566cb8a82752d3110562a078e8",
+          "line": 769,
+          "example_commit": "02f7bf1252ae0e3702ec9c15f052fc3310239ba4"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/CardBackGenerator",
+      "paths": [
+        "poro/source/game_utils/drawlines/drawlines.cpp"
+      ],
+      "text": "\t\tadv = *glyph++;",
+      "locations": [
+        {
+          "blob": "8840dcf9f3031f566cb8a82752d3110562a078e8",
+          "line": 770,
+          "example_commit": "02f7bf1252ae0e3702ec9c15f052fc3310239ba4"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/CardBackGenerator",
+      "paths": [
+        "poro/source/game_utils/drawlines/drawlines.cpp"
+      ],
+      "text": "\t\t\tconst char gx = glyph[j*2+0];",
+      "locations": [
+        {
+          "blob": "8840dcf9f3031f566cb8a82752d3110562a078e8",
+          "line": 773,
+          "example_commit": "02f7bf1252ae0e3702ec9c15f052fc3310239ba4"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/CardBackGenerator",
+      "paths": [
+        "poro/source/game_utils/drawlines/drawlines.cpp"
+      ],
+      "text": "\t\t\tchar gy = glyph[j*2+1];",
+      "locations": [
+        {
+          "blob": "8840dcf9f3031f566cb8a82752d3110562a078e8",
+          "line": 774,
+          "example_commit": "02f7bf1252ae0e3702ec9c15f052fc3310239ba4"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/CardBackGenerator",
+      "paths": [
+        "poro/examples/FontBuilder/source/main.cpp"
+      ],
+      "text": "\tstbtt_bakedchar g_cdata[95]; // ASCII 32..126 is 95 glyphs",
+      "locations": [
+        {
+          "blob": "9a75adfcbfc12214c82adf3326f9365dd9ea2c4a",
+          "line": 77,
+          "example_commit": "02f7bf1252ae0e3702ec9c15f052fc3310239ba4"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/CardBackGenerator",
+      "paths": [
+        "poro/source/utils/bitmask/tests/cbitmask_test.cpp"
+      ],
+      "text": "\t// 7 8 9",
+      "locations": [
+        {
+          "blob": "ac82cbed805d1ff8fe476a9432e90d7f2d17c223",
+          "line": 37,
+          "example_commit": "02f7bf1252ae0e3702ec9c15f052fc3310239ba4"
+        },
+        {
+          "blob": "ac82cbed805d1ff8fe476a9432e90d7f2d17c223",
+          "line": 141,
+          "example_commit": "02f7bf1252ae0e3702ec9c15f052fc3310239ba4"
+        },
+        {
+          "blob": "ac82cbed805d1ff8fe476a9432e90d7f2d17c223",
+          "line": 186,
+          "example_commit": "02f7bf1252ae0e3702ec9c15f052fc3310239ba4"
+        },
+        {
+          "blob": "ac82cbed805d1ff8fe476a9432e90d7f2d17c223",
+          "line": 239,
+          "example_commit": "02f7bf1252ae0e3702ec9c15f052fc3310239ba4"
+        },
+        {
+          "blob": "ac82cbed805d1ff8fe476a9432e90d7f2d17c223",
+          "line": 294,
+          "example_commit": "02f7bf1252ae0e3702ec9c15f052fc3310239ba4"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/CardBackGenerator",
+      "paths": [
+        "poro/source/utils/bitmask/tests/cbitmask_test.cpp"
+      ],
+      "text": "\t\t// 7 8 9\t\t\t3 2 1",
+      "locations": [
+        {
+          "blob": "ac82cbed805d1ff8fe476a9432e90d7f2d17c223",
+          "line": 215,
+          "example_commit": "02f7bf1252ae0e3702ec9c15f052fc3310239ba4"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/CardBackGenerator",
+      "paths": [
+        "poro/source/utils/bitmask/tests/cbitmask_test.cpp"
+      ],
+      "text": "\t\t// 7 8 9\t\t\t9 6 3",
+      "locations": [
+        {
+          "blob": "ac82cbed805d1ff8fe476a9432e90d7f2d17c223",
+          "line": 271,
+          "example_commit": "02f7bf1252ae0e3702ec9c15f052fc3310239ba4"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/CardBackGenerator",
+      "paths": [
+        "poro/source/utils/bitmask/tests/cbitmask_test.cpp"
+      ],
+      "text": "\t\t// 7 8 9\t\t\t1 4 7",
+      "locations": [
+        {
+          "blob": "ac82cbed805d1ff8fe476a9432e90d7f2d17c223",
+          "line": 326,
+          "example_commit": "02f7bf1252ae0e3702ec9c15f052fc3310239ba4"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/CardBackGenerator",
+      "paths": [
+        "poro/source/utils/calculator/tests/cinfixtopostfix_test.cpp"
+      ],
+      "text": "\t\ttest_assert( test.ConvertToPostfix( \"2*3/(2-1)+5*(4-1)\" ) == \"2 3 * 2 1 - / 5 4 1 - * +\" );",
+      "locations": [
+        {
+          "blob": "c34955303538aaa3657ebc36753821fbc2b98331",
+          "line": 67,
+          "example_commit": "02f7bf1252ae0e3702ec9c15f052fc3310239ba4"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/qr_test",
+      "paths": [
+        "Source/qr_test.cpp"
+      ],
+      "text": "\t\t\tcolor *= 1 / 5.5f;",
+      "locations": [
+        {
+          "blob": "1c28a5c8d4726bbbccf5e8ffdafe5b0680fcb4e6",
+          "line": 434,
+          "example_commit": "f4ee480044b8a9cc8b900c1df47184498c660303"
+        },
+        {
+          "blob": "7c908a9dd4272e055e77ce2c310c913af0f4c3e4",
+          "line": 443,
+          "example_commit": "232b65cbfd09ed1a976f31fdf7e6c37549877fd4"
+        },
+        {
+          "blob": "fa460d59b81490cf22143d025fcee587d52ff7a3",
+          "line": 427,
+          "example_commit": "c4ed6e6ddd61b58b70a3726b1baf77d7af289f6a"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/qr_test",
+      "paths": [
+        "poro/examples/AlphaMasking/source/sprite_test.cpp"
+      ],
+      "text": "\t\talpha_mask->SetRotation( sin( scale * 5.f ) );",
+      "locations": [
+        {
+          "blob": "32c1398b6efe538e04f1278e50489da6e252a376",
+          "line": 121,
+          "example_commit": "9143353e59238a7767b02d18c446f2e47172a6b5"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/qr_test",
+      "paths": [
+        "Source/qr_parser.cpp"
+      ],
+      "text": "\t\t\tcolor *= 1 / 5.5f;",
+      "locations": [
+        {
+          "blob": "41cc94072e91b537180ae1aabd6ab9c8611f5606",
+          "line": 1233,
+          "example_commit": "5d713db76fa3816b4d352384a84541db5f9264dc"
+        },
+        {
+          "blob": "50426ec8b0549342fe74750da424b16a5233e64b",
+          "line": 1242,
+          "example_commit": "9143353e59238a7767b02d18c446f2e47172a6b5"
+        },
+        {
+          "blob": "b65ddb94f24aaff03714a610bb49c3a81c332498",
+          "line": 1199,
+          "example_commit": "e436afc555cffd82a1e8e01e6be9ace53cbc391d"
+        },
+        {
+          "blob": "ddf3ce8bd398d1950117f3a0b3e93fa42bc66257",
+          "line": 1208,
+          "example_commit": "61d6d6cef88af700c9c75de948831d52dae6feaa"
+        },
+        {
+          "blob": "f345ac564c0e87fba155be2eadac530dc8ee6ec0",
+          "line": 1233,
+          "example_commit": "af7ab1cabfae6725af7e07857fc754cb072dc686"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/qr_test",
+      "paths": [
+        "poro/source/utils/calculator/tests/cpostfix_test.cpp"
+      ],
+      "text": "\t\t// (10 / 2) / 5",
+      "locations": [
+        {
+          "blob": "59aa68f13f70b4dfb6fdb473813f0a7e8eb45884",
+          "line": 114,
+          "example_commit": "9143353e59238a7767b02d18c446f2e47172a6b5"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/qr_test",
+      "paths": [
+        "poro/source/utils/calculator/tests/cpostfix_test.cpp"
+      ],
+      "text": "\t\ttest_float( postfix( \"10 2 / 5 /\" ) == 1 );",
+      "locations": [
+        {
+          "blob": "59aa68f13f70b4dfb6fdb473813f0a7e8eb45884",
+          "line": 115,
+          "example_commit": "9143353e59238a7767b02d18c446f2e47172a6b5"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/qr_test",
+      "paths": [
+        "poro/source/utils/calculator/tests/cpostfix_test.cpp"
+      ],
+      "text": "\t\tTEST_CPOSTFIXTOINFIXSINCOSCRAP( 1.0 + sin( 0.0 ) - 2.0 / cos( -1.0 ) + 1.0 * ( tan( 1.0 ) / 5.0 ) );",
+      "locations": [
+        {
+          "blob": "59aa68f13f70b4dfb6fdb473813f0a7e8eb45884",
+          "line": 253,
+          "example_commit": "9143353e59238a7767b02d18c446f2e47172a6b5"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/qr_test",
+      "paths": [
+        "poro/source/utils/calculator/tests/cpostfix_test.cpp"
+      ],
+      "text": "\t\tTEST_CPOSTFIXTOINFIXSINCOSCRAP( sqrt( 1.0 * 5.0 ) );",
+      "locations": [
+        {
+          "blob": "59aa68f13f70b4dfb6fdb473813f0a7e8eb45884",
+          "line": 311,
+          "example_commit": "9143353e59238a7767b02d18c446f2e47172a6b5"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/qr_test",
+      "paths": [
+        "Source/misc_utils/font_creator.cpp"
+      ],
+      "text": "\tstbtt_bakedchar g_cdata[10]; // ASCII 48..57 is 95 glyphs",
+      "locations": [
+        {
+          "blob": "8180890d74fc93f37b30d517f530b09b27fcac8d",
+          "line": 41,
+          "example_commit": "9143353e59238a7767b02d18c446f2e47172a6b5"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/qr_test",
+      "paths": [
+        "poro/source/game_utils/drawlines/drawlines.cpp"
+      ],
+      "text": "\t#define GLYPH_SIZE 112",
+      "locations": [
+        {
+          "blob": "8840dcf9f3031f566cb8a82752d3110562a078e8",
+          "line": 49,
+          "example_commit": "9143353e59238a7767b02d18c446f2e47172a6b5"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/qr_test",
+      "paths": [
+        "poro/source/game_utils/drawlines/drawlines.cpp"
+      ],
+      "text": "\tstatic const char g_simplex[95*GLYPH_SIZE] =",
+      "locations": [
+        {
+          "blob": "8840dcf9f3031f566cb8a82752d3110562a078e8",
+          "line": 50,
+          "example_commit": "9143353e59238a7767b02d18c446f2e47172a6b5"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/qr_test",
+      "paths": [
+        "poro/source/game_utils/drawlines/drawlines.cpp"
+      ],
+      "text": "\t\tconst char* glyph;",
+      "locations": [
+        {
+          "blob": "8840dcf9f3031f566cb8a82752d3110562a078e8",
+          "line": 764,
+          "example_commit": "9143353e59238a7767b02d18c446f2e47172a6b5"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/qr_test",
+      "paths": [
+        "poro/source/game_utils/drawlines/drawlines.cpp"
+      ],
+      "text": "\t\tglyph = &g_simplex[(int)c*GLYPH_SIZE];",
+      "locations": [
+        {
+          "blob": "8840dcf9f3031f566cb8a82752d3110562a078e8",
+          "line": 768,
+          "example_commit": "9143353e59238a7767b02d18c446f2e47172a6b5"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/qr_test",
+      "paths": [
+        "poro/source/game_utils/drawlines/drawlines.cpp"
+      ],
+      "text": "\t\tnpts = *glyph++;",
+      "locations": [
+        {
+          "blob": "8840dcf9f3031f566cb8a82752d3110562a078e8",
+          "line": 769,
+          "example_commit": "9143353e59238a7767b02d18c446f2e47172a6b5"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/qr_test",
+      "paths": [
+        "poro/source/game_utils/drawlines/drawlines.cpp"
+      ],
+      "text": "\t\tadv = *glyph++;",
+      "locations": [
+        {
+          "blob": "8840dcf9f3031f566cb8a82752d3110562a078e8",
+          "line": 770,
+          "example_commit": "9143353e59238a7767b02d18c446f2e47172a6b5"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/qr_test",
+      "paths": [
+        "poro/source/game_utils/drawlines/drawlines.cpp"
+      ],
+      "text": "\t\t\tconst char gx = glyph[j*2+0];",
+      "locations": [
+        {
+          "blob": "8840dcf9f3031f566cb8a82752d3110562a078e8",
+          "line": 773,
+          "example_commit": "9143353e59238a7767b02d18c446f2e47172a6b5"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/qr_test",
+      "paths": [
+        "poro/source/game_utils/drawlines/drawlines.cpp"
+      ],
+      "text": "\t\t\tchar gy = glyph[j*2+1];",
+      "locations": [
+        {
+          "blob": "8840dcf9f3031f566cb8a82752d3110562a078e8",
+          "line": 774,
+          "example_commit": "9143353e59238a7767b02d18c446f2e47172a6b5"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/qr_test",
+      "paths": [
+        "poro/examples/FontBuilder/source/main.cpp"
+      ],
+      "text": "\tstbtt_bakedchar g_cdata[95]; // ASCII 32..126 is 95 glyphs",
+      "locations": [
+        {
+          "blob": "9a75adfcbfc12214c82adf3326f9365dd9ea2c4a",
+          "line": 77,
+          "example_commit": "9143353e59238a7767b02d18c446f2e47172a6b5"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/qr_test",
+      "paths": [
+        "poro/source/utils/bitmask/tests/cbitmask_test.cpp"
+      ],
+      "text": "\t// 7 8 9",
+      "locations": [
+        {
+          "blob": "ac82cbed805d1ff8fe476a9432e90d7f2d17c223",
+          "line": 37,
+          "example_commit": "9143353e59238a7767b02d18c446f2e47172a6b5"
+        },
+        {
+          "blob": "ac82cbed805d1ff8fe476a9432e90d7f2d17c223",
+          "line": 141,
+          "example_commit": "9143353e59238a7767b02d18c446f2e47172a6b5"
+        },
+        {
+          "blob": "ac82cbed805d1ff8fe476a9432e90d7f2d17c223",
+          "line": 186,
+          "example_commit": "9143353e59238a7767b02d18c446f2e47172a6b5"
+        },
+        {
+          "blob": "ac82cbed805d1ff8fe476a9432e90d7f2d17c223",
+          "line": 239,
+          "example_commit": "9143353e59238a7767b02d18c446f2e47172a6b5"
+        },
+        {
+          "blob": "ac82cbed805d1ff8fe476a9432e90d7f2d17c223",
+          "line": 294,
+          "example_commit": "9143353e59238a7767b02d18c446f2e47172a6b5"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/qr_test",
+      "paths": [
+        "poro/source/utils/bitmask/tests/cbitmask_test.cpp"
+      ],
+      "text": "\t\t// 7 8 9\t\t\t3 2 1",
+      "locations": [
+        {
+          "blob": "ac82cbed805d1ff8fe476a9432e90d7f2d17c223",
+          "line": 215,
+          "example_commit": "9143353e59238a7767b02d18c446f2e47172a6b5"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/qr_test",
+      "paths": [
+        "poro/source/utils/bitmask/tests/cbitmask_test.cpp"
+      ],
+      "text": "\t\t// 7 8 9\t\t\t9 6 3",
+      "locations": [
+        {
+          "blob": "ac82cbed805d1ff8fe476a9432e90d7f2d17c223",
+          "line": 271,
+          "example_commit": "9143353e59238a7767b02d18c446f2e47172a6b5"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/qr_test",
+      "paths": [
+        "poro/source/utils/bitmask/tests/cbitmask_test.cpp"
+      ],
+      "text": "\t\t// 7 8 9\t\t\t1 4 7",
+      "locations": [
+        {
+          "blob": "ac82cbed805d1ff8fe476a9432e90d7f2d17c223",
+          "line": 326,
+          "example_commit": "9143353e59238a7767b02d18c446f2e47172a6b5"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/qr_test",
+      "paths": [
+        "poro/source/utils/calculator/tests/cinfixtopostfix_test.cpp"
+      ],
+      "text": "\t\ttest_assert( test.ConvertToPostfix( \"2*3/(2-1)+5*(4-1)\" ) == \"2 3 * 2 1 - / 5 4 1 - * +\" );",
+      "locations": [
+        {
+          "blob": "c34955303538aaa3657ebc36753821fbc2b98331",
+          "line": 67,
+          "example_commit": "9143353e59238a7767b02d18c446f2e47172a6b5"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/poro",
+      "paths": [
+        "source/game_utils/drawlines/drawlines.cpp"
+      ],
+      "text": "\t#define GLYPH_SIZE 112",
+      "locations": [
+        {
+          "blob": "06b837087b8d4229a918be0d7c5a178f237da638",
+          "line": 50,
+          "example_commit": "8c282705973c34bc4de6955d413230c05b93aa3c"
+        },
+        {
+          "blob": "2c8d56c04777ab433e245764ec163fe318b13007",
+          "line": 49,
+          "example_commit": "9c1eaf5579dc45a931a2ae52d52fa59a8aaefa7a"
+        },
+        {
+          "blob": "4a236a2d6bf79abe31658cd9d20a0fe6c8592245",
+          "line": 49,
+          "example_commit": "d90bb6eb19772493709e1a7bbcc7ed7ea9b052e6"
+        },
+        {
+          "blob": "530439fb1e4198077efbd2521779b43788a89f53",
+          "line": 50,
+          "example_commit": "d60adfab9858b06fa967f79c93d0d06b91d918cc"
+        },
+        {
+          "blob": "6519de987e556060226462946915e4ba837c1ff0",
+          "line": 50,
+          "example_commit": "38855dd4e0f427f23debd4042e948a9389ac239e"
+        },
+        {
+          "blob": "752d2ba2d9ea0d4ced6bf961ca31be92b58aa367",
+          "line": 50,
+          "example_commit": "81f5ccd061ee46fc0176cd9a930d7b017a8911b8"
+        },
+        {
+          "blob": "8840dcf9f3031f566cb8a82752d3110562a078e8",
+          "line": 49,
+          "example_commit": "70162aca06ca5a1d4f92b8d01728e1764e4c6873"
+        },
+        {
+          "blob": "8e565b987443e252366170e76bca8ecaa5f6bbab",
+          "line": 49,
+          "example_commit": "8b956e9b7d6571679dca053063fb1d5d1a7607e6"
+        },
+        {
+          "blob": "98f83f9c07a96660263c48e46d5863f2f4aed70e",
+          "line": 49,
+          "example_commit": "4553838bb24e25c4637a0161ef62a5fc47f76135"
+        },
+        {
+          "blob": "ad184f39995c8973ba74da11959d43add4a179f5",
+          "line": 50,
+          "example_commit": "dbf780f12dc01ef1a3f8261f111a945c53e90dfc"
+        },
+        {
+          "blob": "c5a60528938cc76d0cef3525bc4712016247862a",
+          "line": 50,
+          "example_commit": "ce9565e251ff68befbd46026b8e6da15de89bd40"
+        },
+        {
+          "blob": "cac743bc529785de673633ff426546b268997402",
+          "line": 49,
+          "example_commit": "193d9bd39f950d5e3c8ea771bdba72bb6c89d08f"
+        },
+        {
+          "blob": "d15525efcbe962c6a9f54d78d73c7f15557659b8",
+          "line": 50,
+          "example_commit": "b741f0ccf420e220178495b21d5069e6ee872056"
+        },
+        {
+          "blob": "e5e7fb6ed5a96aed4b4fcb44e6dc472f23946d2f",
+          "line": 49,
+          "example_commit": "ab23b94aca506f36346d5606924c214b197fb402"
+        },
+        {
+          "blob": "e951cdae7b38580eb590c641f2cf248ddcad4fc0",
+          "line": 45,
+          "example_commit": "c4f16fb5d398327c02897ecd066b6b7aabcb254a"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/poro",
+      "paths": [
+        "source/game_utils/drawlines/drawlines.cpp"
+      ],
+      "text": "\tstatic const char g_simplex[95*GLYPH_SIZE] =",
+      "locations": [
+        {
+          "blob": "06b837087b8d4229a918be0d7c5a178f237da638",
+          "line": 51,
+          "example_commit": "8c282705973c34bc4de6955d413230c05b93aa3c"
+        },
+        {
+          "blob": "2c8d56c04777ab433e245764ec163fe318b13007",
+          "line": 50,
+          "example_commit": "9c1eaf5579dc45a931a2ae52d52fa59a8aaefa7a"
+        },
+        {
+          "blob": "4a236a2d6bf79abe31658cd9d20a0fe6c8592245",
+          "line": 50,
+          "example_commit": "d90bb6eb19772493709e1a7bbcc7ed7ea9b052e6"
+        },
+        {
+          "blob": "530439fb1e4198077efbd2521779b43788a89f53",
+          "line": 51,
+          "example_commit": "d60adfab9858b06fa967f79c93d0d06b91d918cc"
+        },
+        {
+          "blob": "6519de987e556060226462946915e4ba837c1ff0",
+          "line": 51,
+          "example_commit": "38855dd4e0f427f23debd4042e948a9389ac239e"
+        },
+        {
+          "blob": "752d2ba2d9ea0d4ced6bf961ca31be92b58aa367",
+          "line": 51,
+          "example_commit": "81f5ccd061ee46fc0176cd9a930d7b017a8911b8"
+        },
+        {
+          "blob": "8840dcf9f3031f566cb8a82752d3110562a078e8",
+          "line": 50,
+          "example_commit": "70162aca06ca5a1d4f92b8d01728e1764e4c6873"
+        },
+        {
+          "blob": "8e565b987443e252366170e76bca8ecaa5f6bbab",
+          "line": 50,
+          "example_commit": "8b956e9b7d6571679dca053063fb1d5d1a7607e6"
+        },
+        {
+          "blob": "98f83f9c07a96660263c48e46d5863f2f4aed70e",
+          "line": 50,
+          "example_commit": "4553838bb24e25c4637a0161ef62a5fc47f76135"
+        },
+        {
+          "blob": "ad184f39995c8973ba74da11959d43add4a179f5",
+          "line": 51,
+          "example_commit": "dbf780f12dc01ef1a3f8261f111a945c53e90dfc"
+        },
+        {
+          "blob": "c5a60528938cc76d0cef3525bc4712016247862a",
+          "line": 51,
+          "example_commit": "ce9565e251ff68befbd46026b8e6da15de89bd40"
+        },
+        {
+          "blob": "cac743bc529785de673633ff426546b268997402",
+          "line": 50,
+          "example_commit": "193d9bd39f950d5e3c8ea771bdba72bb6c89d08f"
+        },
+        {
+          "blob": "d15525efcbe962c6a9f54d78d73c7f15557659b8",
+          "line": 51,
+          "example_commit": "b741f0ccf420e220178495b21d5069e6ee872056"
+        },
+        {
+          "blob": "e5e7fb6ed5a96aed4b4fcb44e6dc472f23946d2f",
+          "line": 50,
+          "example_commit": "ab23b94aca506f36346d5606924c214b197fb402"
+        },
+        {
+          "blob": "e951cdae7b38580eb590c641f2cf248ddcad4fc0",
+          "line": 46,
+          "example_commit": "c4f16fb5d398327c02897ecd066b6b7aabcb254a"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/poro",
+      "paths": [
+        "source/game_utils/drawlines/drawlines.cpp"
+      ],
+      "text": "\t\tconst char* glyph;",
+      "locations": [
+        {
+          "blob": "06b837087b8d4229a918be0d7c5a178f237da638",
+          "line": 794,
+          "example_commit": "8c282705973c34bc4de6955d413230c05b93aa3c"
+        },
+        {
+          "blob": "06b837087b8d4229a918be0d7c5a178f237da638",
+          "line": 893,
+          "example_commit": "8c282705973c34bc4de6955d413230c05b93aa3c"
+        },
+        {
+          "blob": "2c8d56c04777ab433e245764ec163fe318b13007",
+          "line": 788,
+          "example_commit": "9c1eaf5579dc45a931a2ae52d52fa59a8aaefa7a"
+        },
+        {
+          "blob": "4a236a2d6bf79abe31658cd9d20a0fe6c8592245",
+          "line": 780,
+          "example_commit": "d90bb6eb19772493709e1a7bbcc7ed7ea9b052e6"
+        },
+        {
+          "blob": "530439fb1e4198077efbd2521779b43788a89f53",
+          "line": 797,
+          "example_commit": "d60adfab9858b06fa967f79c93d0d06b91d918cc"
+        },
+        {
+          "blob": "530439fb1e4198077efbd2521779b43788a89f53",
+          "line": 891,
+          "example_commit": "d60adfab9858b06fa967f79c93d0d06b91d918cc"
+        },
+        {
+          "blob": "6519de987e556060226462946915e4ba837c1ff0",
+          "line": 790,
+          "example_commit": "38855dd4e0f427f23debd4042e948a9389ac239e"
+        },
+        {
+          "blob": "6519de987e556060226462946915e4ba837c1ff0",
+          "line": 884,
+          "example_commit": "38855dd4e0f427f23debd4042e948a9389ac239e"
+        },
+        {
+          "blob": "752d2ba2d9ea0d4ced6bf961ca31be92b58aa367",
+          "line": 797,
+          "example_commit": "81f5ccd061ee46fc0176cd9a930d7b017a8911b8"
+        },
+        {
+          "blob": "752d2ba2d9ea0d4ced6bf961ca31be92b58aa367",
+          "line": 891,
+          "example_commit": "81f5ccd061ee46fc0176cd9a930d7b017a8911b8"
+        },
+        {
+          "blob": "8840dcf9f3031f566cb8a82752d3110562a078e8",
+          "line": 764,
+          "example_commit": "70162aca06ca5a1d4f92b8d01728e1764e4c6873"
+        },
+        {
+          "blob": "8e565b987443e252366170e76bca8ecaa5f6bbab",
+          "line": 788,
+          "example_commit": "8b956e9b7d6571679dca053063fb1d5d1a7607e6"
+        },
+        {
+          "blob": "98f83f9c07a96660263c48e46d5863f2f4aed70e",
+          "line": 751,
+          "example_commit": "4553838bb24e25c4637a0161ef62a5fc47f76135"
+        },
+        {
+          "blob": "ad184f39995c8973ba74da11959d43add4a179f5",
+          "line": 797,
+          "example_commit": "dbf780f12dc01ef1a3f8261f111a945c53e90dfc"
+        },
+        {
+          "blob": "ad184f39995c8973ba74da11959d43add4a179f5",
+          "line": 896,
+          "example_commit": "dbf780f12dc01ef1a3f8261f111a945c53e90dfc"
+        },
+        {
+          "blob": "c5a60528938cc76d0cef3525bc4712016247862a",
+          "line": 797,
+          "example_commit": "ce9565e251ff68befbd46026b8e6da15de89bd40"
+        },
+        {
+          "blob": "c5a60528938cc76d0cef3525bc4712016247862a",
+          "line": 894,
+          "example_commit": "ce9565e251ff68befbd46026b8e6da15de89bd40"
+        },
+        {
+          "blob": "cac743bc529785de673633ff426546b268997402",
+          "line": 788,
+          "example_commit": "193d9bd39f950d5e3c8ea771bdba72bb6c89d08f"
+        },
+        {
+          "blob": "d15525efcbe962c6a9f54d78d73c7f15557659b8",
+          "line": 797,
+          "example_commit": "b741f0ccf420e220178495b21d5069e6ee872056"
+        },
+        {
+          "blob": "d15525efcbe962c6a9f54d78d73c7f15557659b8",
+          "line": 893,
+          "example_commit": "b741f0ccf420e220178495b21d5069e6ee872056"
+        },
+        {
+          "blob": "e5e7fb6ed5a96aed4b4fcb44e6dc472f23946d2f",
+          "line": 789,
+          "example_commit": "ab23b94aca506f36346d5606924c214b197fb402"
+        },
+        {
+          "blob": "e951cdae7b38580eb590c641f2cf248ddcad4fc0",
+          "line": 747,
+          "example_commit": "c4f16fb5d398327c02897ecd066b6b7aabcb254a"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/poro",
+      "paths": [
+        "source/game_utils/drawlines/drawlines.cpp"
+      ],
+      "text": "\t\tglyph = &g_simplex[(int)c*GLYPH_SIZE];",
+      "locations": [
+        {
+          "blob": "06b837087b8d4229a918be0d7c5a178f237da638",
+          "line": 798,
+          "example_commit": "8c282705973c34bc4de6955d413230c05b93aa3c"
+        },
+        {
+          "blob": "06b837087b8d4229a918be0d7c5a178f237da638",
+          "line": 897,
+          "example_commit": "8c282705973c34bc4de6955d413230c05b93aa3c"
+        },
+        {
+          "blob": "2c8d56c04777ab433e245764ec163fe318b13007",
+          "line": 792,
+          "example_commit": "9c1eaf5579dc45a931a2ae52d52fa59a8aaefa7a"
+        },
+        {
+          "blob": "4a236a2d6bf79abe31658cd9d20a0fe6c8592245",
+          "line": 784,
+          "example_commit": "d90bb6eb19772493709e1a7bbcc7ed7ea9b052e6"
+        },
+        {
+          "blob": "530439fb1e4198077efbd2521779b43788a89f53",
+          "line": 801,
+          "example_commit": "d60adfab9858b06fa967f79c93d0d06b91d918cc"
+        },
+        {
+          "blob": "530439fb1e4198077efbd2521779b43788a89f53",
+          "line": 895,
+          "example_commit": "d60adfab9858b06fa967f79c93d0d06b91d918cc"
+        },
+        {
+          "blob": "6519de987e556060226462946915e4ba837c1ff0",
+          "line": 794,
+          "example_commit": "38855dd4e0f427f23debd4042e948a9389ac239e"
+        },
+        {
+          "blob": "6519de987e556060226462946915e4ba837c1ff0",
+          "line": 888,
+          "example_commit": "38855dd4e0f427f23debd4042e948a9389ac239e"
+        },
+        {
+          "blob": "752d2ba2d9ea0d4ced6bf961ca31be92b58aa367",
+          "line": 801,
+          "example_commit": "81f5ccd061ee46fc0176cd9a930d7b017a8911b8"
+        },
+        {
+          "blob": "752d2ba2d9ea0d4ced6bf961ca31be92b58aa367",
+          "line": 895,
+          "example_commit": "81f5ccd061ee46fc0176cd9a930d7b017a8911b8"
+        },
+        {
+          "blob": "8840dcf9f3031f566cb8a82752d3110562a078e8",
+          "line": 768,
+          "example_commit": "70162aca06ca5a1d4f92b8d01728e1764e4c6873"
+        },
+        {
+          "blob": "8e565b987443e252366170e76bca8ecaa5f6bbab",
+          "line": 792,
+          "example_commit": "8b956e9b7d6571679dca053063fb1d5d1a7607e6"
+        },
+        {
+          "blob": "98f83f9c07a96660263c48e46d5863f2f4aed70e",
+          "line": 755,
+          "example_commit": "4553838bb24e25c4637a0161ef62a5fc47f76135"
+        },
+        {
+          "blob": "ad184f39995c8973ba74da11959d43add4a179f5",
+          "line": 801,
+          "example_commit": "dbf780f12dc01ef1a3f8261f111a945c53e90dfc"
+        },
+        {
+          "blob": "ad184f39995c8973ba74da11959d43add4a179f5",
+          "line": 900,
+          "example_commit": "dbf780f12dc01ef1a3f8261f111a945c53e90dfc"
+        },
+        {
+          "blob": "c5a60528938cc76d0cef3525bc4712016247862a",
+          "line": 801,
+          "example_commit": "ce9565e251ff68befbd46026b8e6da15de89bd40"
+        },
+        {
+          "blob": "c5a60528938cc76d0cef3525bc4712016247862a",
+          "line": 898,
+          "example_commit": "ce9565e251ff68befbd46026b8e6da15de89bd40"
+        },
+        {
+          "blob": "cac743bc529785de673633ff426546b268997402",
+          "line": 792,
+          "example_commit": "193d9bd39f950d5e3c8ea771bdba72bb6c89d08f"
+        },
+        {
+          "blob": "d15525efcbe962c6a9f54d78d73c7f15557659b8",
+          "line": 801,
+          "example_commit": "b741f0ccf420e220178495b21d5069e6ee872056"
+        },
+        {
+          "blob": "d15525efcbe962c6a9f54d78d73c7f15557659b8",
+          "line": 897,
+          "example_commit": "b741f0ccf420e220178495b21d5069e6ee872056"
+        },
+        {
+          "blob": "e5e7fb6ed5a96aed4b4fcb44e6dc472f23946d2f",
+          "line": 793,
+          "example_commit": "ab23b94aca506f36346d5606924c214b197fb402"
+        },
+        {
+          "blob": "e951cdae7b38580eb590c641f2cf248ddcad4fc0",
+          "line": 751,
+          "example_commit": "c4f16fb5d398327c02897ecd066b6b7aabcb254a"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/poro",
+      "paths": [
+        "source/game_utils/drawlines/drawlines.cpp"
+      ],
+      "text": "\t\tnpts = *glyph++;",
+      "locations": [
+        {
+          "blob": "06b837087b8d4229a918be0d7c5a178f237da638",
+          "line": 799,
+          "example_commit": "8c282705973c34bc4de6955d413230c05b93aa3c"
+        },
+        {
+          "blob": "06b837087b8d4229a918be0d7c5a178f237da638",
+          "line": 898,
+          "example_commit": "8c282705973c34bc4de6955d413230c05b93aa3c"
+        },
+        {
+          "blob": "2c8d56c04777ab433e245764ec163fe318b13007",
+          "line": 793,
+          "example_commit": "9c1eaf5579dc45a931a2ae52d52fa59a8aaefa7a"
+        },
+        {
+          "blob": "4a236a2d6bf79abe31658cd9d20a0fe6c8592245",
+          "line": 785,
+          "example_commit": "d90bb6eb19772493709e1a7bbcc7ed7ea9b052e6"
+        },
+        {
+          "blob": "530439fb1e4198077efbd2521779b43788a89f53",
+          "line": 802,
+          "example_commit": "d60adfab9858b06fa967f79c93d0d06b91d918cc"
+        },
+        {
+          "blob": "530439fb1e4198077efbd2521779b43788a89f53",
+          "line": 896,
+          "example_commit": "d60adfab9858b06fa967f79c93d0d06b91d918cc"
+        },
+        {
+          "blob": "6519de987e556060226462946915e4ba837c1ff0",
+          "line": 795,
+          "example_commit": "38855dd4e0f427f23debd4042e948a9389ac239e"
+        },
+        {
+          "blob": "6519de987e556060226462946915e4ba837c1ff0",
+          "line": 889,
+          "example_commit": "38855dd4e0f427f23debd4042e948a9389ac239e"
+        },
+        {
+          "blob": "752d2ba2d9ea0d4ced6bf961ca31be92b58aa367",
+          "line": 802,
+          "example_commit": "81f5ccd061ee46fc0176cd9a930d7b017a8911b8"
+        },
+        {
+          "blob": "752d2ba2d9ea0d4ced6bf961ca31be92b58aa367",
+          "line": 896,
+          "example_commit": "81f5ccd061ee46fc0176cd9a930d7b017a8911b8"
+        },
+        {
+          "blob": "8840dcf9f3031f566cb8a82752d3110562a078e8",
+          "line": 769,
+          "example_commit": "70162aca06ca5a1d4f92b8d01728e1764e4c6873"
+        },
+        {
+          "blob": "8e565b987443e252366170e76bca8ecaa5f6bbab",
+          "line": 793,
+          "example_commit": "8b956e9b7d6571679dca053063fb1d5d1a7607e6"
+        },
+        {
+          "blob": "98f83f9c07a96660263c48e46d5863f2f4aed70e",
+          "line": 756,
+          "example_commit": "4553838bb24e25c4637a0161ef62a5fc47f76135"
+        },
+        {
+          "blob": "ad184f39995c8973ba74da11959d43add4a179f5",
+          "line": 802,
+          "example_commit": "dbf780f12dc01ef1a3f8261f111a945c53e90dfc"
+        },
+        {
+          "blob": "ad184f39995c8973ba74da11959d43add4a179f5",
+          "line": 901,
+          "example_commit": "dbf780f12dc01ef1a3f8261f111a945c53e90dfc"
+        },
+        {
+          "blob": "c5a60528938cc76d0cef3525bc4712016247862a",
+          "line": 802,
+          "example_commit": "ce9565e251ff68befbd46026b8e6da15de89bd40"
+        },
+        {
+          "blob": "c5a60528938cc76d0cef3525bc4712016247862a",
+          "line": 899,
+          "example_commit": "ce9565e251ff68befbd46026b8e6da15de89bd40"
+        },
+        {
+          "blob": "cac743bc529785de673633ff426546b268997402",
+          "line": 793,
+          "example_commit": "193d9bd39f950d5e3c8ea771bdba72bb6c89d08f"
+        },
+        {
+          "blob": "d15525efcbe962c6a9f54d78d73c7f15557659b8",
+          "line": 802,
+          "example_commit": "b741f0ccf420e220178495b21d5069e6ee872056"
+        },
+        {
+          "blob": "d15525efcbe962c6a9f54d78d73c7f15557659b8",
+          "line": 898,
+          "example_commit": "b741f0ccf420e220178495b21d5069e6ee872056"
+        },
+        {
+          "blob": "e5e7fb6ed5a96aed4b4fcb44e6dc472f23946d2f",
+          "line": 794,
+          "example_commit": "ab23b94aca506f36346d5606924c214b197fb402"
+        },
+        {
+          "blob": "e951cdae7b38580eb590c641f2cf248ddcad4fc0",
+          "line": 752,
+          "example_commit": "c4f16fb5d398327c02897ecd066b6b7aabcb254a"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/poro",
+      "paths": [
+        "source/game_utils/drawlines/drawlines.cpp"
+      ],
+      "text": "\t\tadv = *glyph++;",
+      "locations": [
+        {
+          "blob": "06b837087b8d4229a918be0d7c5a178f237da638",
+          "line": 800,
+          "example_commit": "8c282705973c34bc4de6955d413230c05b93aa3c"
+        },
+        {
+          "blob": "06b837087b8d4229a918be0d7c5a178f237da638",
+          "line": 899,
+          "example_commit": "8c282705973c34bc4de6955d413230c05b93aa3c"
+        },
+        {
+          "blob": "2c8d56c04777ab433e245764ec163fe318b13007",
+          "line": 794,
+          "example_commit": "9c1eaf5579dc45a931a2ae52d52fa59a8aaefa7a"
+        },
+        {
+          "blob": "4a236a2d6bf79abe31658cd9d20a0fe6c8592245",
+          "line": 786,
+          "example_commit": "d90bb6eb19772493709e1a7bbcc7ed7ea9b052e6"
+        },
+        {
+          "blob": "530439fb1e4198077efbd2521779b43788a89f53",
+          "line": 803,
+          "example_commit": "d60adfab9858b06fa967f79c93d0d06b91d918cc"
+        },
+        {
+          "blob": "530439fb1e4198077efbd2521779b43788a89f53",
+          "line": 897,
+          "example_commit": "d60adfab9858b06fa967f79c93d0d06b91d918cc"
+        },
+        {
+          "blob": "6519de987e556060226462946915e4ba837c1ff0",
+          "line": 796,
+          "example_commit": "38855dd4e0f427f23debd4042e948a9389ac239e"
+        },
+        {
+          "blob": "6519de987e556060226462946915e4ba837c1ff0",
+          "line": 890,
+          "example_commit": "38855dd4e0f427f23debd4042e948a9389ac239e"
+        },
+        {
+          "blob": "752d2ba2d9ea0d4ced6bf961ca31be92b58aa367",
+          "line": 803,
+          "example_commit": "81f5ccd061ee46fc0176cd9a930d7b017a8911b8"
+        },
+        {
+          "blob": "752d2ba2d9ea0d4ced6bf961ca31be92b58aa367",
+          "line": 897,
+          "example_commit": "81f5ccd061ee46fc0176cd9a930d7b017a8911b8"
+        },
+        {
+          "blob": "8840dcf9f3031f566cb8a82752d3110562a078e8",
+          "line": 770,
+          "example_commit": "70162aca06ca5a1d4f92b8d01728e1764e4c6873"
+        },
+        {
+          "blob": "8e565b987443e252366170e76bca8ecaa5f6bbab",
+          "line": 794,
+          "example_commit": "8b956e9b7d6571679dca053063fb1d5d1a7607e6"
+        },
+        {
+          "blob": "98f83f9c07a96660263c48e46d5863f2f4aed70e",
+          "line": 757,
+          "example_commit": "4553838bb24e25c4637a0161ef62a5fc47f76135"
+        },
+        {
+          "blob": "ad184f39995c8973ba74da11959d43add4a179f5",
+          "line": 803,
+          "example_commit": "dbf780f12dc01ef1a3f8261f111a945c53e90dfc"
+        },
+        {
+          "blob": "ad184f39995c8973ba74da11959d43add4a179f5",
+          "line": 902,
+          "example_commit": "dbf780f12dc01ef1a3f8261f111a945c53e90dfc"
+        },
+        {
+          "blob": "c5a60528938cc76d0cef3525bc4712016247862a",
+          "line": 803,
+          "example_commit": "ce9565e251ff68befbd46026b8e6da15de89bd40"
+        },
+        {
+          "blob": "c5a60528938cc76d0cef3525bc4712016247862a",
+          "line": 900,
+          "example_commit": "ce9565e251ff68befbd46026b8e6da15de89bd40"
+        },
+        {
+          "blob": "cac743bc529785de673633ff426546b268997402",
+          "line": 794,
+          "example_commit": "193d9bd39f950d5e3c8ea771bdba72bb6c89d08f"
+        },
+        {
+          "blob": "d15525efcbe962c6a9f54d78d73c7f15557659b8",
+          "line": 803,
+          "example_commit": "b741f0ccf420e220178495b21d5069e6ee872056"
+        },
+        {
+          "blob": "d15525efcbe962c6a9f54d78d73c7f15557659b8",
+          "line": 899,
+          "example_commit": "b741f0ccf420e220178495b21d5069e6ee872056"
+        },
+        {
+          "blob": "e5e7fb6ed5a96aed4b4fcb44e6dc472f23946d2f",
+          "line": 795,
+          "example_commit": "ab23b94aca506f36346d5606924c214b197fb402"
+        },
+        {
+          "blob": "e951cdae7b38580eb590c641f2cf248ddcad4fc0",
+          "line": 753,
+          "example_commit": "c4f16fb5d398327c02897ecd066b6b7aabcb254a"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/poro",
+      "paths": [
+        "source/game_utils/drawlines/drawlines.cpp"
+      ],
+      "text": "\t\t\t\tconst char gx = glyph[j*2+0];",
+      "locations": [
+        {
+          "blob": "06b837087b8d4229a918be0d7c5a178f237da638",
+          "line": 805,
+          "example_commit": "8c282705973c34bc4de6955d413230c05b93aa3c"
+        },
+        {
+          "blob": "2c8d56c04777ab433e245764ec163fe318b13007",
+          "line": 797,
+          "example_commit": "9c1eaf5579dc45a931a2ae52d52fa59a8aaefa7a"
+        },
+        {
+          "blob": "4a236a2d6bf79abe31658cd9d20a0fe6c8592245",
+          "line": 789,
+          "example_commit": "d90bb6eb19772493709e1a7bbcc7ed7ea9b052e6"
+        },
+        {
+          "blob": "530439fb1e4198077efbd2521779b43788a89f53",
+          "line": 808,
+          "example_commit": "d60adfab9858b06fa967f79c93d0d06b91d918cc"
+        },
+        {
+          "blob": "6519de987e556060226462946915e4ba837c1ff0",
+          "line": 801,
+          "example_commit": "38855dd4e0f427f23debd4042e948a9389ac239e"
+        },
+        {
+          "blob": "752d2ba2d9ea0d4ced6bf961ca31be92b58aa367",
+          "line": 808,
+          "example_commit": "81f5ccd061ee46fc0176cd9a930d7b017a8911b8"
+        },
+        {
+          "blob": "8840dcf9f3031f566cb8a82752d3110562a078e8",
+          "line": 773,
+          "example_commit": "70162aca06ca5a1d4f92b8d01728e1764e4c6873"
+        },
+        {
+          "blob": "8e565b987443e252366170e76bca8ecaa5f6bbab",
+          "line": 797,
+          "example_commit": "8b956e9b7d6571679dca053063fb1d5d1a7607e6"
+        },
+        {
+          "blob": "98f83f9c07a96660263c48e46d5863f2f4aed70e",
+          "line": 760,
+          "example_commit": "4553838bb24e25c4637a0161ef62a5fc47f76135"
+        },
+        {
+          "blob": "ad184f39995c8973ba74da11959d43add4a179f5",
+          "line": 808,
+          "example_commit": "dbf780f12dc01ef1a3f8261f111a945c53e90dfc"
+        },
+        {
+          "blob": "c5a60528938cc76d0cef3525bc4712016247862a",
+          "line": 808,
+          "example_commit": "ce9565e251ff68befbd46026b8e6da15de89bd40"
+        },
+        {
+          "blob": "cac743bc529785de673633ff426546b268997402",
+          "line": 797,
+          "example_commit": "193d9bd39f950d5e3c8ea771bdba72bb6c89d08f"
+        },
+        {
+          "blob": "d15525efcbe962c6a9f54d78d73c7f15557659b8",
+          "line": 808,
+          "example_commit": "b741f0ccf420e220178495b21d5069e6ee872056"
+        },
+        {
+          "blob": "e5e7fb6ed5a96aed4b4fcb44e6dc472f23946d2f",
+          "line": 800,
+          "example_commit": "ab23b94aca506f36346d5606924c214b197fb402"
+        },
+        {
+          "blob": "e951cdae7b38580eb590c641f2cf248ddcad4fc0",
+          "line": 756,
+          "example_commit": "c4f16fb5d398327c02897ecd066b6b7aabcb254a"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/poro",
+      "paths": [
+        "source/game_utils/drawlines/drawlines.cpp"
+      ],
+      "text": "\t\t\t\tchar gy = glyph[j*2+1];",
+      "locations": [
+        {
+          "blob": "06b837087b8d4229a918be0d7c5a178f237da638",
+          "line": 806,
+          "example_commit": "8c282705973c34bc4de6955d413230c05b93aa3c"
+        },
+        {
+          "blob": "2c8d56c04777ab433e245764ec163fe318b13007",
+          "line": 798,
+          "example_commit": "9c1eaf5579dc45a931a2ae52d52fa59a8aaefa7a"
+        },
+        {
+          "blob": "4a236a2d6bf79abe31658cd9d20a0fe6c8592245",
+          "line": 790,
+          "example_commit": "d90bb6eb19772493709e1a7bbcc7ed7ea9b052e6"
+        },
+        {
+          "blob": "530439fb1e4198077efbd2521779b43788a89f53",
+          "line": 809,
+          "example_commit": "d60adfab9858b06fa967f79c93d0d06b91d918cc"
+        },
+        {
+          "blob": "6519de987e556060226462946915e4ba837c1ff0",
+          "line": 802,
+          "example_commit": "38855dd4e0f427f23debd4042e948a9389ac239e"
+        },
+        {
+          "blob": "752d2ba2d9ea0d4ced6bf961ca31be92b58aa367",
+          "line": 809,
+          "example_commit": "81f5ccd061ee46fc0176cd9a930d7b017a8911b8"
+        },
+        {
+          "blob": "8840dcf9f3031f566cb8a82752d3110562a078e8",
+          "line": 774,
+          "example_commit": "70162aca06ca5a1d4f92b8d01728e1764e4c6873"
+        },
+        {
+          "blob": "8e565b987443e252366170e76bca8ecaa5f6bbab",
+          "line": 798,
+          "example_commit": "8b956e9b7d6571679dca053063fb1d5d1a7607e6"
+        },
+        {
+          "blob": "98f83f9c07a96660263c48e46d5863f2f4aed70e",
+          "line": 761,
+          "example_commit": "4553838bb24e25c4637a0161ef62a5fc47f76135"
+        },
+        {
+          "blob": "ad184f39995c8973ba74da11959d43add4a179f5",
+          "line": 809,
+          "example_commit": "dbf780f12dc01ef1a3f8261f111a945c53e90dfc"
+        },
+        {
+          "blob": "c5a60528938cc76d0cef3525bc4712016247862a",
+          "line": 809,
+          "example_commit": "ce9565e251ff68befbd46026b8e6da15de89bd40"
+        },
+        {
+          "blob": "cac743bc529785de673633ff426546b268997402",
+          "line": 798,
+          "example_commit": "193d9bd39f950d5e3c8ea771bdba72bb6c89d08f"
+        },
+        {
+          "blob": "d15525efcbe962c6a9f54d78d73c7f15557659b8",
+          "line": 809,
+          "example_commit": "b741f0ccf420e220178495b21d5069e6ee872056"
+        },
+        {
+          "blob": "e5e7fb6ed5a96aed4b4fcb44e6dc472f23946d2f",
+          "line": 801,
+          "example_commit": "ab23b94aca506f36346d5606924c214b197fb402"
+        },
+        {
+          "blob": "e951cdae7b38580eb590c641f2cf248ddcad4fc0",
+          "line": 757,
+          "example_commit": "c4f16fb5d398327c02897ecd066b6b7aabcb254a"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/poro",
+      "paths": [
+        "source/game_utils/drawlines/drawlines.cpp"
+      ],
+      "text": "\t\t\tconst char gx = glyph[j * 2 + 0];",
+      "locations": [
+        {
+          "blob": "06b837087b8d4229a918be0d7c5a178f237da638",
+          "line": 903,
+          "example_commit": "8c282705973c34bc4de6955d413230c05b93aa3c"
+        },
+        {
+          "blob": "530439fb1e4198077efbd2521779b43788a89f53",
+          "line": 901,
+          "example_commit": "d60adfab9858b06fa967f79c93d0d06b91d918cc"
+        },
+        {
+          "blob": "6519de987e556060226462946915e4ba837c1ff0",
+          "line": 894,
+          "example_commit": "38855dd4e0f427f23debd4042e948a9389ac239e"
+        },
+        {
+          "blob": "752d2ba2d9ea0d4ced6bf961ca31be92b58aa367",
+          "line": 901,
+          "example_commit": "81f5ccd061ee46fc0176cd9a930d7b017a8911b8"
+        },
+        {
+          "blob": "ad184f39995c8973ba74da11959d43add4a179f5",
+          "line": 906,
+          "example_commit": "dbf780f12dc01ef1a3f8261f111a945c53e90dfc"
+        },
+        {
+          "blob": "c5a60528938cc76d0cef3525bc4712016247862a",
+          "line": 904,
+          "example_commit": "ce9565e251ff68befbd46026b8e6da15de89bd40"
+        },
+        {
+          "blob": "d15525efcbe962c6a9f54d78d73c7f15557659b8",
+          "line": 903,
+          "example_commit": "b741f0ccf420e220178495b21d5069e6ee872056"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/poro",
+      "paths": [
+        "source/game_utils/drawlines/drawlines.cpp"
+      ],
+      "text": "\t\t\tchar gy = glyph[j * 2 + 1];",
+      "locations": [
+        {
+          "blob": "06b837087b8d4229a918be0d7c5a178f237da638",
+          "line": 904,
+          "example_commit": "8c282705973c34bc4de6955d413230c05b93aa3c"
+        },
+        {
+          "blob": "530439fb1e4198077efbd2521779b43788a89f53",
+          "line": 902,
+          "example_commit": "d60adfab9858b06fa967f79c93d0d06b91d918cc"
+        },
+        {
+          "blob": "6519de987e556060226462946915e4ba837c1ff0",
+          "line": 895,
+          "example_commit": "38855dd4e0f427f23debd4042e948a9389ac239e"
+        },
+        {
+          "blob": "752d2ba2d9ea0d4ced6bf961ca31be92b58aa367",
+          "line": 902,
+          "example_commit": "81f5ccd061ee46fc0176cd9a930d7b017a8911b8"
+        },
+        {
+          "blob": "ad184f39995c8973ba74da11959d43add4a179f5",
+          "line": 907,
+          "example_commit": "dbf780f12dc01ef1a3f8261f111a945c53e90dfc"
+        },
+        {
+          "blob": "c5a60528938cc76d0cef3525bc4712016247862a",
+          "line": 905,
+          "example_commit": "ce9565e251ff68befbd46026b8e6da15de89bd40"
+        },
+        {
+          "blob": "d15525efcbe962c6a9f54d78d73c7f15557659b8",
+          "line": 904,
+          "example_commit": "b741f0ccf420e220178495b21d5069e6ee872056"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/poro",
+      "paths": [
+        "source/utils/bitmask/tests/cbitmask_test.cpp"
+      ],
+      "text": "\t// 7 8 9",
+      "locations": [
+        {
+          "blob": "06cfecb15796df7384a355e2f46950a33f809e48",
+          "line": 16,
+          "example_commit": "2a4a578f97f05dfd2bdfa6adf6251ccedc372f4a"
+        },
+        {
+          "blob": "06cfecb15796df7384a355e2f46950a33f809e48",
+          "line": 120,
+          "example_commit": "2a4a578f97f05dfd2bdfa6adf6251ccedc372f4a"
+        },
+        {
+          "blob": "06cfecb15796df7384a355e2f46950a33f809e48",
+          "line": 165,
+          "example_commit": "2a4a578f97f05dfd2bdfa6adf6251ccedc372f4a"
+        },
+        {
+          "blob": "06cfecb15796df7384a355e2f46950a33f809e48",
+          "line": 218,
+          "example_commit": "2a4a578f97f05dfd2bdfa6adf6251ccedc372f4a"
+        },
+        {
+          "blob": "06cfecb15796df7384a355e2f46950a33f809e48",
+          "line": 273,
+          "example_commit": "2a4a578f97f05dfd2bdfa6adf6251ccedc372f4a"
+        },
+        {
+          "blob": "3d5e0019be29a25526d911e95f5db5b6d08a67f9",
+          "line": 58,
+          "example_commit": "5e17f28262aca3c19545dc085b9efe63d3de3541"
+        },
+        {
+          "blob": "3d5e0019be29a25526d911e95f5db5b6d08a67f9",
+          "line": 162,
+          "example_commit": "5e17f28262aca3c19545dc085b9efe63d3de3541"
+        },
+        {
+          "blob": "3d5e0019be29a25526d911e95f5db5b6d08a67f9",
+          "line": 207,
+          "example_commit": "5e17f28262aca3c19545dc085b9efe63d3de3541"
+        },
+        {
+          "blob": "3d5e0019be29a25526d911e95f5db5b6d08a67f9",
+          "line": 260,
+          "example_commit": "5e17f28262aca3c19545dc085b9efe63d3de3541"
+        },
+        {
+          "blob": "3d5e0019be29a25526d911e95f5db5b6d08a67f9",
+          "line": 315,
+          "example_commit": "5e17f28262aca3c19545dc085b9efe63d3de3541"
+        },
+        {
+          "blob": "ac82cbed805d1ff8fe476a9432e90d7f2d17c223",
+          "line": 37,
+          "example_commit": "8c282705973c34bc4de6955d413230c05b93aa3c"
+        },
+        {
+          "blob": "ac82cbed805d1ff8fe476a9432e90d7f2d17c223",
+          "line": 141,
+          "example_commit": "8c282705973c34bc4de6955d413230c05b93aa3c"
+        },
+        {
+          "blob": "ac82cbed805d1ff8fe476a9432e90d7f2d17c223",
+          "line": 186,
+          "example_commit": "8c282705973c34bc4de6955d413230c05b93aa3c"
+        },
+        {
+          "blob": "ac82cbed805d1ff8fe476a9432e90d7f2d17c223",
+          "line": 239,
+          "example_commit": "8c282705973c34bc4de6955d413230c05b93aa3c"
+        },
+        {
+          "blob": "ac82cbed805d1ff8fe476a9432e90d7f2d17c223",
+          "line": 294,
+          "example_commit": "8c282705973c34bc4de6955d413230c05b93aa3c"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/poro",
+      "paths": [
+        "source/utils/bitmask/tests/cbitmask_test.cpp"
+      ],
+      "text": "\t\t// 7 8 9\t\t\t3 2 1",
+      "locations": [
+        {
+          "blob": "06cfecb15796df7384a355e2f46950a33f809e48",
+          "line": 194,
+          "example_commit": "2a4a578f97f05dfd2bdfa6adf6251ccedc372f4a"
+        },
+        {
+          "blob": "3d5e0019be29a25526d911e95f5db5b6d08a67f9",
+          "line": 236,
+          "example_commit": "5e17f28262aca3c19545dc085b9efe63d3de3541"
+        },
+        {
+          "blob": "ac82cbed805d1ff8fe476a9432e90d7f2d17c223",
+          "line": 215,
+          "example_commit": "8c282705973c34bc4de6955d413230c05b93aa3c"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/poro",
+      "paths": [
+        "source/utils/bitmask/tests/cbitmask_test.cpp"
+      ],
+      "text": "\t\t// 7 8 9\t\t\t9 6 3",
+      "locations": [
+        {
+          "blob": "06cfecb15796df7384a355e2f46950a33f809e48",
+          "line": 250,
+          "example_commit": "2a4a578f97f05dfd2bdfa6adf6251ccedc372f4a"
+        },
+        {
+          "blob": "3d5e0019be29a25526d911e95f5db5b6d08a67f9",
+          "line": 292,
+          "example_commit": "5e17f28262aca3c19545dc085b9efe63d3de3541"
+        },
+        {
+          "blob": "ac82cbed805d1ff8fe476a9432e90d7f2d17c223",
+          "line": 271,
+          "example_commit": "8c282705973c34bc4de6955d413230c05b93aa3c"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/poro",
+      "paths": [
+        "source/utils/bitmask/tests/cbitmask_test.cpp"
+      ],
+      "text": "\t\t// 7 8 9\t\t\t1 4 7",
+      "locations": [
+        {
+          "blob": "06cfecb15796df7384a355e2f46950a33f809e48",
+          "line": 305,
+          "example_commit": "2a4a578f97f05dfd2bdfa6adf6251ccedc372f4a"
+        },
+        {
+          "blob": "3d5e0019be29a25526d911e95f5db5b6d08a67f9",
+          "line": 347,
+          "example_commit": "5e17f28262aca3c19545dc085b9efe63d3de3541"
+        },
+        {
+          "blob": "ac82cbed805d1ff8fe476a9432e90d7f2d17c223",
+          "line": 326,
+          "example_commit": "8c282705973c34bc4de6955d413230c05b93aa3c"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/poro",
+      "paths": [
+        "source/utils/calculator/tests/cinfixtopostfix_test.cpp"
+      ],
+      "text": "\t\ttest_assert( test.ConvertToPostfix( \"2*3/(2-1)+5*(4-1)\" ) == \"2 3 * 2 1 - / 5 4 1 - * +\" );",
+      "locations": [
+        {
+          "blob": "0b4ca898e4fe12fc62960725499cdab51f51f1f2",
+          "line": 88,
+          "example_commit": "5e17f28262aca3c19545dc085b9efe63d3de3541"
+        },
+        {
+          "blob": "64b6645713ea14bfa0cf4154999f40e2ebe3e857",
+          "line": 46,
+          "example_commit": "2a4a578f97f05dfd2bdfa6adf6251ccedc372f4a"
+        },
+        {
+          "blob": "c34955303538aaa3657ebc36753821fbc2b98331",
+          "line": 67,
+          "example_commit": "8c282705973c34bc4de6955d413230c05b93aa3c"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/poro",
+      "paths": [
+        "examples/FontBuilder/source/main.cpp"
+      ],
+      "text": "\tstbtt_bakedchar g_cdata[96]; // ASCII 32..126 is 95 glyphs",
+      "locations": [
+        {
+          "blob": "25494dac5a5fd184efafa3a70b20de21b80b26cd",
+          "line": 54,
+          "example_commit": "f437404070d92e285437e7706237aa813898e4d2"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/poro",
+      "paths": [
+        "source/utils/calculator/tests/cpostfix_test.cpp"
+      ],
+      "text": "\t\t// (10 / 2) / 5",
+      "locations": [
+        {
+          "blob": "2e19f939dd8b001be11f197f3fc936fb276328ce",
+          "line": 135,
+          "example_commit": "5e17f28262aca3c19545dc085b9efe63d3de3541"
+        },
+        {
+          "blob": "59aa68f13f70b4dfb6fdb473813f0a7e8eb45884",
+          "line": 114,
+          "example_commit": "8c282705973c34bc4de6955d413230c05b93aa3c"
+        },
+        {
+          "blob": "f83eec105f21ca290e1c7aed736a94a2724f6721",
+          "line": 93,
+          "example_commit": "2a4a578f97f05dfd2bdfa6adf6251ccedc372f4a"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/poro",
+      "paths": [
+        "source/utils/calculator/tests/cpostfix_test.cpp"
+      ],
+      "text": "\t\ttest_float( postfix( \"10 2 / 5 /\" ) == 1 );",
+      "locations": [
+        {
+          "blob": "2e19f939dd8b001be11f197f3fc936fb276328ce",
+          "line": 136,
+          "example_commit": "5e17f28262aca3c19545dc085b9efe63d3de3541"
+        },
+        {
+          "blob": "59aa68f13f70b4dfb6fdb473813f0a7e8eb45884",
+          "line": 115,
+          "example_commit": "8c282705973c34bc4de6955d413230c05b93aa3c"
+        },
+        {
+          "blob": "f83eec105f21ca290e1c7aed736a94a2724f6721",
+          "line": 94,
+          "example_commit": "2a4a578f97f05dfd2bdfa6adf6251ccedc372f4a"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/poro",
+      "paths": [
+        "source/utils/calculator/tests/cpostfix_test.cpp"
+      ],
+      "text": "\t\tTEST_CPOSTFIXTOINFIXSINCOSCRAP( 1.0 + sin( 0.0 ) - 2.0 / cos( -1.0 ) + 1.0 * ( tan( 1.0 ) / 5.0 ) );",
+      "locations": [
+        {
+          "blob": "2e19f939dd8b001be11f197f3fc936fb276328ce",
+          "line": 274,
+          "example_commit": "5e17f28262aca3c19545dc085b9efe63d3de3541"
+        },
+        {
+          "blob": "59aa68f13f70b4dfb6fdb473813f0a7e8eb45884",
+          "line": 253,
+          "example_commit": "8c282705973c34bc4de6955d413230c05b93aa3c"
+        },
+        {
+          "blob": "f83eec105f21ca290e1c7aed736a94a2724f6721",
+          "line": 232,
+          "example_commit": "2a4a578f97f05dfd2bdfa6adf6251ccedc372f4a"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/poro",
+      "paths": [
+        "source/utils/calculator/tests/cpostfix_test.cpp"
+      ],
+      "text": "\t\tTEST_CPOSTFIXTOINFIXSINCOSCRAP( sqrt( 1.0 * 5.0 ) );",
+      "locations": [
+        {
+          "blob": "2e19f939dd8b001be11f197f3fc936fb276328ce",
+          "line": 332,
+          "example_commit": "5e17f28262aca3c19545dc085b9efe63d3de3541"
+        },
+        {
+          "blob": "59aa68f13f70b4dfb6fdb473813f0a7e8eb45884",
+          "line": 311,
+          "example_commit": "8c282705973c34bc4de6955d413230c05b93aa3c"
+        },
+        {
+          "blob": "f83eec105f21ca290e1c7aed736a94a2724f6721",
+          "line": 290,
+          "example_commit": "2a4a578f97f05dfd2bdfa6adf6251ccedc372f4a"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/poro",
+      "paths": [
+        "examples/AlphaMasking/source/sprite_test.cpp"
+      ],
+      "text": "\t\talpha_mask->SetRotation( sin( scale * 5.f ) );",
+      "locations": [
+        {
+          "blob": "32c1398b6efe538e04f1278e50489da6e252a376",
+          "line": 121,
+          "example_commit": "8c282705973c34bc4de6955d413230c05b93aa3c"
+        },
+        {
+          "blob": "b825f946709845bf0688a9fda6db58f73603f9e9",
+          "line": 122,
+          "example_commit": "12867db1b73fa28d24a477f47205498696ec19fe"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/poro",
+      "paths": [
+        "source/poro/poro_macros.h"
+      ],
+      "text": "// This branch is only used with Noita so...",
+      "locations": [
+        {
+          "blob": "6862a92fbed9b1222b5e9875ead30fc3a0419274",
+          "line": 33,
+          "example_commit": "8c282705973c34bc4de6955d413230c05b93aa3c"
+        }
+      ]
+    },
+    {
+      "repo": "gummikana/poro",
+      "paths": [
+        "examples/FontBuilder/source/main.cpp"
+      ],
+      "text": "\tstbtt_bakedchar g_cdata[95]; // ASCII 32..126 is 95 glyphs",
+      "locations": [
+        {
+          "blob": "9a75adfcbfc12214c82adf3326f9365dd9ea2c4a",
+          "line": 77,
+          "example_commit": "8c282705973c34bc4de6955d413230c05b93aa3c"
+        }
+      ]
+    }
+  ],
+  "all_hits_path": "results/word_units_code_history_20261024/generated/RADIX_FOLLOWUP.json",
+  "pattern": "(?:base|radix)[_ -]?(?:5|7|83)\\b|(?:%|/|\\*)\\s*=?\\s*(?:5|7)\\b|\\bdivmod\\([^,\\n]+,\\s*(?:5|7)\\s*\\)|\\b(?:eye|glyph|rune|noita)\\w*"
+}

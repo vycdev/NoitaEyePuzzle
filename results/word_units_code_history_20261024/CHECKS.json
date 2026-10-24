@@ -1,0 +1,52 @@
+{
+  "checks": [
+    {
+      "command": [
+        "python",
+        "scripts/build_research_map.py"
+      ],
+      "returncode": 0,
+      "stdout": "{\"status\": \"PASS\", \"output\": \"research-map.html\", \"nodes\": 223, \"routes\": 7, \"scoped_exclusions\": 67}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_research_map.cjs"
+      ],
+      "returncode": 0,
+      "stdout": "\u00e2\u0153\u201d ledger is one rooted tree with every node reachable and no orphan or cycle (2.4731ms)\n\u00e2\u0153\u201d search returns a matching leaf and its ancestors, without unrelated leaves (4.6751ms)\n\u00e2\u0153\u201d scoped-exclusion filtering keeps open ancestors visible (1.0184ms)\n\u00e2\u0153\u201d focus and pinned filters select only their own matches while retaining paths (1.6388ms)\n\u00e2\u0153\u201d calibration and capped Eye evidence stay separate and the root remains unsolved (0.3741ms)\n\u00e2\u0153\u201d every branch has a concrete entry condition and stopped searches have a revisit gate (105.6169ms)\n\u00e2\u0153\u201d rule paths preserve scope and route coverage accounts for every descendant once (2.6496ms)\n\u00e2\u0153\u201d guided steps retain ancestors and immediate choices without pulling in other branches (0.3109ms)\n\u00e2\u0153\u201d child groups preserve direct parent choices and subtree counts keep statuses separate (2.7462ms)\n\u00e2\u0153\u201d page script references only IDs present in the HTML template (0.7881ms)\n\u00e2\u0153\u201d actual page script renders, selects details, filters, and pins through DOM events (82.6205ms)\n\u00e2\u201e\u00b9 tests 11\n\u00e2\u201e\u00b9 suites 0\n\u00e2\u201e\u00b9 pass 11\n\u00e2\u201e\u00b9 fail 0\n\u00e2\u201e\u00b9 cancelled 0\n\u00e2\u201e\u00b9 skipped 0\n\u00e2\u201e\u00b9 todo 0\n\u00e2\u201e\u00b9 duration_ms 212.8516\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "warning: in the working copy of 'AGENTS.md', CRLF will be replaced by LF the next time Git touches it\nwarning: in the working copy of 'README.md', CRLF will be replaced by LF the next time Git touches it\nwarning: in the working copy of 'data/research-map.json', CRLF will be replaced by LF the next time Git touches it\nwarning: in the working copy of 'notes/IDEAS.md', CRLF will be replaced by LF the next time Git touches it\n"
+    },
+    {
+      "command": [
+        "python",
+        "-m",
+        "py_compile",
+        "scripts/word_units_code_history.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "scripts/check_artifact_budget.py"
+      ],
+      "returncode": 0,
+      "stdout": "Staged results: 22 files; new 665,331 bytes; largest 443,334 bytes.\nPASS: artifact budget (metadata only; historical unchanged blobs not inspected).\n",
+      "stderr": ""
+    }
+  ]
+}
