@@ -1,0 +1,36 @@
+{
+  "assignment_count": "unknown unless exhaustive enumeration completes; this run only decides existence",
+  "build_wall_seconds": 4.89100000000326,
+  "encoding": {
+    "alphabet_capacity": 30,
+    "anonymous_action_variables": 230,
+    "backend": "simplify/propagate-values/bit-blast/sat",
+    "equation_direction": "backward pull",
+    "events": 420,
+    "initial_observed_labels": 83,
+    "kind": "in",
+    "live_position_equations": 11085,
+    "messages": 5,
+    "n": 83,
+    "shared_suffix_unions": 153,
+    "solver_version": "4.15.4",
+    "trie_nodes": 354
+  },
+  "formula": {
+    "bytes": 8522873,
+    "path": "results/infaro_joint_test_20261024/generated/target_in_strong.smt2",
+    "sha256": "311742cb99e5973c6c1e40d271b9dc0b5d8ceebaac5e5d5f548f4a320144258d"
+  },
+  "input": {
+    "bytes": 10593,
+    "sha256": "7515923b346385673682cf0002aca486b622d7fb29dcb96b4f3dde8e16da2aea"
+  },
+  "no_target_model_extracted": true,
+  "reason": "timeout",
+  "scope": "five strong-passage messages through passage endpoints",
+  "solve_wall_seconds": 304.016,
+  "solver_timeout_seconds": 300,
+  "statistics": "(:max-memory              4359.90\n :memory                  805.86\n :num-allocs              19595608217656.00\n :pb-conflicts            14\n :pb-gc                   19\n :pb-lemmas               35\n :pb-propagations         26666\n :pb-resolves             232\n :pb-subsumes             466\n :rlimit-count            514963651\n :sat-ate                 34642\n :sat-backjumps           201654\n :sat-backtracks          850\n :sat-bce                 7749\n :sat-conflicts           202504\n :sat-decisions           392047\n :sat-del-clause          8315944\n :sat-elim-bool-vars-res  1584806\n :sat-elim-clauses        42\n :sat-elim-literals       294336\n :sat-gc-clause           175065\n :sat-minimized-lits      1880955\n :sat-mk-clause-2ary      4423168\n :sat-mk-clause-3ary      3308869\n :sat-mk-clause-nary      11416164\n :sat-mk-var              2859934\n :sat-propagations-2ary   123428800\n :sat-propagations-nary   130092405\n :sat-restarts            13183\n :sat-scc-elim-binary     97087\n :sat-scc-elim-vars       99173\n :sat-subs-resolution     27388\n :sat-subs-resolution-dyn 101574\n :sat-subsumed            2190485\n :sat-tr                  2711\n :sat-units               234\n :time                    304.02)",
+  "verdict": "unknown",
+  "warning": "UNSAT excludes only the exact stated framing and shared-suffix premise; UNKNOWN excludes nothing; SAT would be a necessary-condition witness, not language."
+}

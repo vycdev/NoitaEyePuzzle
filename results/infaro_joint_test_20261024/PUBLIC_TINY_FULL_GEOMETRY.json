@@ -1,0 +1,58 @@
+{
+  "cases": [
+    {
+      "complete_feasible_public_key_count": 3,
+      "complete_public_keys_enumerated": 360,
+      "encoding": {
+        "alphabet_capacity": 3,
+        "anonymous_action_variables": 230,
+        "backend": "simplify/propagate-values/bit-blast/sat",
+        "equation_direction": "backward pull",
+        "events": 420,
+        "initial_observed_labels": 5,
+        "kind": "in",
+        "live_position_equations": 1698,
+        "messages": 5,
+        "n": 5,
+        "shared_suffix_unions": 153,
+        "solver_version": "4.15.4",
+        "trie_nodes": 354
+      },
+      "events_recovered_and_replayed": 420,
+      "original_public_key_present_in_complete_set": true,
+      "seed": 2026102405,
+      "solve_wall_seconds": 2.906,
+      "solver_timeout_seconds": 30,
+      "statistics": "(:max-memory              187.45\n :memory                  56.86\n :num-allocs              7100875558.00\n :pb-propagations         1658\n :pb-subsumes             1\n :rlimit-count            7231192\n :sat-backjumps           9100\n :sat-backtracks          361\n :sat-conflicts           9461\n :sat-decisions           60294\n :sat-del-clause          300518\n :sat-elim-bool-vars-res  57870\n :sat-elim-clauses        1771\n :sat-elim-literals       3950\n :sat-minimized-lits      33242\n :sat-mk-clause-2ary      175384\n :sat-mk-clause-3ary      102183\n :sat-mk-clause-nary      474835\n :sat-mk-var              116245\n :sat-probing-assigned    351\n :sat-propagations-2ary   1292474\n :sat-propagations-nary   3525324\n :sat-restarts            516\n :sat-scc-elim-binary     1541\n :sat-scc-elim-vars       5772\n :sat-subs-resolution     506\n :sat-subs-resolution-dyn 1939\n :sat-subsumed            56793\n :sat-units               696\n :time                    2.91)",
+      "verdict": "sat"
+    },
+    {
+      "complete_feasible_public_key_count": 6,
+      "complete_public_keys_enumerated": 360,
+      "encoding": {
+        "alphabet_capacity": 3,
+        "anonymous_action_variables": 230,
+        "backend": "simplify/propagate-values/bit-blast/sat",
+        "equation_direction": "backward pull",
+        "events": 420,
+        "initial_observed_labels": 5,
+        "kind": "in",
+        "live_position_equations": 1690,
+        "messages": 5,
+        "n": 5,
+        "shared_suffix_unions": 153,
+        "solver_version": "4.15.4",
+        "trie_nodes": 354
+      },
+      "events_recovered_and_replayed": 420,
+      "original_public_key_present_in_complete_set": true,
+      "seed": 2026102406,
+      "solve_wall_seconds": 4.0,
+      "solver_timeout_seconds": 30,
+      "statistics": "(:max-memory              189.95\n :memory                  57.01\n :num-allocs              26575133631.00\n :pb-propagations         1646\n :pb-subsumes             1\n :rlimit-count            15527965\n :sat-backjumps           10869\n :sat-backtracks          405\n :sat-conflicts           11274\n :sat-decisions           68502\n :sat-del-clause          296223\n :sat-elim-bool-vars-res  57172\n :sat-elim-clauses        1610\n :sat-elim-literals       4061\n :sat-minimized-lits      42416\n :sat-mk-clause-2ary      175611\n :sat-mk-clause-3ary      100245\n :sat-mk-clause-nary      474854\n :sat-mk-var              115955\n :sat-probing-assigned    516\n :sat-propagations-2ary   1529245\n :sat-propagations-nary   4348420\n :sat-restarts            584\n :sat-scc-elim-binary     1662\n :sat-scc-elim-vars       5740\n :sat-subs-resolution     105\n :sat-subs-resolution-dyn 2250\n :sat-subsumed            56315\n :sat-units               1052\n :time                    4.00)",
+      "verdict": "sat"
+    }
+  ],
+  "information": "Fully unknown public action words and initial decks, same 420-event geometry/all five shared suffixes, five positions/three anonymous actions. This is a small-field correctness/calibration control, not83-position capability or original-key gate credit.",
+  "status": "PASS"
+}

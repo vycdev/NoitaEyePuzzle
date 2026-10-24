@@ -1,0 +1,11 @@
+{
+  "utc": "2026-10-24T12:22:15.065Z",
+  "path": "results/infaro_joint_test_20261024/generated/encoding_backward_v3.py",
+  "bytes": 23649,
+  "sha256": "04d3966d91db77f643490e1c98ebbe782ae5cb64fa4cd84cc9f575a343056f9e",
+  "issues": [
+    "Initial explicit SAT tactic required blast_distinct; exhaustive controls returned UNKNOWN and stopped before any target test. Corrected and all125 tiny cases pass.",
+    "Self-review found backward equation variables need explicit range bounds at every live state; forward equations had propagated valid domains, but reversing equations alone does not. Add bounds before any target run. Public SAT controls retain independent replay verification; no target result exists for v1-v3."
+  ],
+  "preservation": "All run/timeout receipts preserved. Executed source digests now captured before child launch."
+}

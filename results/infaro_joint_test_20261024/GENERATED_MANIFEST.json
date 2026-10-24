@@ -1,0 +1,40 @@
+{
+  "files": [
+    {
+      "bytes": 22637,
+      "path": "results/infaro_joint_test_20261024/generated/encoding_forward_v1.py",
+      "sha256": "cfa29ac5700f6fabf99e0df55d65494f37763b7e9cd19d2328196db76dd9630a"
+    },
+    {
+      "bytes": 23424,
+      "path": "results/infaro_joint_test_20261024/generated/encoding_backward_v2.py",
+      "sha256": "0d369fa57a13c025d95664b938add8a309c54d14e2fcf31658ef5554d068bae5"
+    },
+    {
+      "bytes": 23649,
+      "path": "results/infaro_joint_test_20261024/generated/encoding_backward_v3.py",
+      "sha256": "04d3966d91db77f643490e1c98ebbe782ae5cb64fa4cd84cc9f575a343056f9e"
+    },
+    {
+      "bytes": 8522873,
+      "path": "results/infaro_joint_test_20261024/generated/target_in_strong.smt2",
+      "sha256": "311742cb99e5973c6c1e40d271b9dc0b5d8ceebaac5e5d5f548f4a320144258d"
+    },
+    {
+      "bytes": 10033880,
+      "path": "results/infaro_joint_test_20261024/generated/target_general_strong.smt2",
+      "sha256": "a0fb317b1cb1948e16f0d7608c894e958f1a4380f292cbae0403d88deaa1581f"
+    }
+  ],
+  "general_formula_regeneration": "general_build(target_geometry()) then s.to_smt2(); target entry never calls model().",
+  "in_faro_formula_regeneration": "The current build(target_geometry(),n=83,alphabet=30,kind='in') and s.to_smt2() are the executed target formulation; target entry never calls model().",
+  "not_committed": "Ignored formulas, dependencies and intermediate source copies; no target deck, cuts, plaintext, decoder or model was extracted or written.",
+  "public_packet_regeneration": "public_packet(seed, alphabet=5) with seeds2026102401/02 (83-position word controls) and public_packet(seed,n=5,alphabet=3) with seeds2026102405/06 (free small-deck controls). General controls use Random(2026102472) shuffles, seeds2026102409/10; exact loop in script.",
+  "reproduction": "Archived run commands and immutable verdicts are in RUNS.jsonl. The script's original absolute UTC guard intentionally refuses later research runs and differing receipts. New owner authorization must establish a new deadline/output directory before re-solving. The stdlib-only verifier remains read-only and can verify the compact algebra certificate without Z3.",
+  "source": {
+    "bytes": 53993,
+    "sha256": "75d9f479b2640288793f990ba05ff52b727af4aec73fff091bd4a8ba7fbedd23"
+  },
+  "total_bytes": 18626463,
+  "verify_command": "python scripts/verify_infaro_joint_20261024.py"
+}

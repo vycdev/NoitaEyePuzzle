@@ -1,0 +1,33 @@
+{
+  "assignment_count": "unknown unless exhaustive enumeration completes",
+  "encoding": {
+    "alphabet_capacity": 30,
+    "anonymous_action_variables": 230,
+    "backend": "QF_AUFBV; finite shared H array, bijective on all n positions",
+    "events": 420,
+    "live_position_equations": 11085,
+    "messages": 5,
+    "n": 83,
+    "shared_suffix_unions": 153,
+    "shuffle_unknown": true,
+    "solver_version": "4.15.4",
+    "supplied_words": false,
+    "trie_nodes": 354
+  },
+  "formula": {
+    "bytes": 10033880,
+    "path": "results/infaro_joint_test_20261024/generated/target_general_strong.smt2",
+    "sha256": "a0fb317b1cb1948e16f0d7608c894e958f1a4380f292cbae0403d88deaa1581f"
+  },
+  "input": {
+    "bytes": 10593,
+    "sha256": "7515923b346385673682cf0002aca486b622d7fb29dcb96b4f3dde8e16da2aea"
+  },
+  "no_target_model_extracted": true,
+  "reason": "timeout",
+  "scope": "Exact general cut-conjugate family on420 outputs and all5 suffixes, common reset, injective read sites; no fixed-point-free condition on H.",
+  "solve_wall_seconds": 90.719,
+  "solver_timeout_seconds": 90,
+  "statistics": "(:added-eqs           22142374\n :binary-propagations 10557633\n :bv-bit2core         2866148\n :bv-diseqs           21929\n :bv-dynamic-diseqs   95579\n :bv-dynamic-eqs      23390\n :bv->core-eq         6021908\n :conflicts           479668\n :decisions           2276285\n :del-clause          1233939\n :elim-unconstrained  83\n :max-memory          836.81\n :memory              436.85\n :minimized-lits      1163495\n :mk-bool-var         2244474\n :mk-clause           3957571\n :mk-clause-binary    635561\n :num-allocs          52274983090.00\n :num-checks          1\n :pb-predicates       1\n :propagations        35129210\n :restarts            859\n :rlimit-count        119954350\n :time                90.71)",
+  "verdict": "unknown"
+}

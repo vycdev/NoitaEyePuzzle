@@ -1,5 +1,9 @@
 # Noita Eye Messages
 
+**Unsolved; the October 24 joint in-faro task is complete.** The [report](notes/INFARO_JOINT_TEST_20261024.md) gives exact joint formulations for a shared cut bank and reset deck. In-faro and arbitrary fixed-shuffle feasibility both time out, so existence and survivor counts remain unknown. The specified out-faro variant has zero survivors under the passage/framing premises, with a compact verified certificate. All 6,724 choices pass a smaller in-faro bridge relaxation; this establishes no full key. The known no-repeat prediction passes, while parity remains untestable. No plaintext or original key was recovered; the original-key gate is unchanged. The single next proposed agent-only task is the certified sparse letter-code bound with a small-field certificate preflight, requiring new direction. Stop after checks, artifact budget, commit and push.
+
+## Earlier October 24 sigma and bounded deck moves
+
 **Unsolved; the October 24 sigma/deck-move task is complete.** The [report](notes/ISOMORPH_SIGMA_DECK_MOVES_20261024.md) finds a consistent late passage triangle, while identical actions from the first symbol fail all five fixed-slot predecessor tests. Pure small swap banks and sparse cut-conjugated shuffles fail their stated alphabet/reset bounds. Cuts with swaps and a fuller in-faro survive necessary per-passage tests; no single fitting key, plaintext or complete encoder is established. The original-key gate is unchanged. The next proposed agent-only task tests joint passage relations for the surviving fixed in-faro model with public synthetic controls, after new direction. Stop after checks, artifact budget, commit and push.
 
 ## Earlier October 24 typography and rendering

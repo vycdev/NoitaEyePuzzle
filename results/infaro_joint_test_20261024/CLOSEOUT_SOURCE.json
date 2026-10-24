@@ -1,0 +1,24 @@
+{
+  "utc": "2026-10-24T12:59:27.377Z",
+  "final_scripts": [
+    {
+      "path": "scripts/infaro_joint_test_20261024.py",
+      "bytes": 53992,
+      "sha256": "9b09ec234f3d3c12a33c71cb69a6d8d7d8aa60ce04799b6b3ba8c0f56533e611"
+    },
+    {
+      "path": "scripts/verify_infaro_joint_20261024.py",
+      "bytes": 4894,
+      "sha256": "a07c941c1bad0d5ae71ef8fcd31c53ab8c92e9fa6bf1e3b49c76a88219c795a0"
+    }
+  ],
+  "model_source_before_eof_trim": {
+    "bytes": 53993,
+    "sha256": "75d9f479b2640288793f990ba05ff52b727af4aec73fff091bd4a8ba7fbedd23"
+  },
+  "changes_after_generated_manifest": [
+    "Removed the model script extra blank line at EOF after the staged whitespace check detected it; no formula/research semantics changed.",
+    "Read-only verifier now reports ignored formulas missing from a future checkout instead of counting them as locally hashed."
+  ],
+  "tests": "No cipher experiment was rerun for whitespace-only cleanup."
+}

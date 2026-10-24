@@ -1,0 +1,62 @@
+{
+  "full_geometry_planted_contradictions": [
+    {
+      "conflict_certificate": {
+        "map": "A",
+        "offsets": [
+          1,
+          4
+        ],
+        "source": 19,
+        "targets": [
+          80,
+          81
+        ]
+      },
+      "planted_change": {
+        "index_c": 75,
+        "message": "west4",
+        "new": 81,
+        "old": 80
+      },
+      "seed": 2026102401,
+      "solve_wall_seconds": 0.0,
+      "solver_timeout_seconds": 5,
+      "statistics": "(:max-memory   64.46\n :memory       53.77\n :num-allocs   4422194908.00\n :rlimit-count 5045443\n :time         0.00)",
+      "verdict": "unsat"
+    },
+    {
+      "conflict_certificate": {
+        "map": "A",
+        "offsets": [
+          1,
+          4
+        ],
+        "source": 15,
+        "targets": [
+          2,
+          3
+        ]
+      },
+      "planted_change": {
+        "index_c": 75,
+        "message": "west4",
+        "new": 3,
+        "old": 2
+      },
+      "seed": 2026102402,
+      "solve_wall_seconds": 0.0,
+      "solver_timeout_seconds": 5,
+      "statistics": "(:max-memory   119.86\n :memory       92.60\n :num-allocs   4643934663.00\n :rlimit-count 5045443\n :time         0.00)",
+      "verdict": "unsat"
+    }
+  ],
+  "limits": "Correctness checks, no original-key recovery or gate credit.",
+  "range_bounds": "Every live coordinate, not only initial positions, lies in 0..n-1.",
+  "status": "PASS",
+  "tiny_geometry": "three events per branch, one common reset/prefix event, differing free entries, common final action",
+  "tiny_joint_packets": 625,
+  "tiny_joint_sat": 172,
+  "tiny_joint_unsat": 453,
+  "tiny_physical_keys_enumerated": 12360
+}

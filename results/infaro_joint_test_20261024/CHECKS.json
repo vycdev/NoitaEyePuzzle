@@ -1,0 +1,52 @@
+{
+  "start_utc": "2026-10-24T12:56:25.233Z",
+  "checks": [
+    {
+      "command": [
+        "node",
+        "tests/test_research_map.cjs"
+      ],
+      "timeout_seconds": 30,
+      "stdout": "✔ ledger is one rooted tree with every node reachable and no orphan or cycle (2.874ms)\n✔ search returns a matching leaf and its ancestors, without unrelated leaves (5.8106ms)\n✔ scoped-exclusion filtering keeps open ancestors visible (1.4995ms)\n✔ focus and pinned filters select only their own matches while retaining paths (2.6077ms)\n✔ calibration and capped Eye evidence stay separate and the root remains unsolved (0.5993ms)\n✔ every branch has a concrete entry condition and stopped searches have a revisit gate (86.7704ms)\n✔ rule paths preserve scope and route coverage accounts for every descendant once (1.6063ms)\n✔ guided steps retain ancestors and immediate choices without pulling in other branches (0.3324ms)\n✔ child groups preserve direct parent choices and subtree counts keep statuses separate (2.2449ms)\n✔ page script references only IDs present in the HTML template (0.4102ms)\n✔ actual page script renders, selects details, filters, and pins through DOM events (74.5946ms)\nℹ tests 11\nℹ suites 0\nℹ pass 11\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 189.7254\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "scripts/verify_infaro_joint_20261024.py"
+      ],
+      "timeout_seconds": 30,
+      "stdout": "{\"status\": \"PASS\", \"out_faro_certificate_terms\": 24, \"out_faro_used_maps\": [\"A\", \"B\", \"C\"], \"forced_collision\": [0, 3], \"joint_parity_patterns\": 2, \"known_no_double_comparisons\": 1018, \"historical_files_unchanged\": 8, \"formula_hashes_checked_when_local\": 2, \"ignored_formulas_not_local\": [], \"wall_seconds\": 0.031, \"verification_utc\": \"2026-10-24T12:58:39.498944+00:00\"}\r\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "timeout_seconds": 30,
+      "stdout": "",
+      "stderr": "warning: in the working copy of 'README.md', CRLF will be replaced by LF the next time Git touches it\nwarning: in the working copy of 'notes/IDEAS.md', CRLF will be replaced by LF the next time Git touches it\n"
+    }
+  ],
+  "documentation_links": 32,
+  "documentation_links_pending_checks_receipt": 0,
+  "daily_summary_sentences": 5,
+  "map_rebuild": {
+    "status": "PASS",
+    "command": "python scripts/build_research_map.py",
+    "nodes": 223,
+    "routes": 7,
+    "scoped_exclusions": 67
+  },
+  "artifact_budget": {
+    "status": "PASS",
+    "command": "python scripts/check_artifact_budget.py",
+    "timeout_seconds": 30,
+    "note": "Checked after staging; final staged check repeats after adding this receipt status."
+  },
+  "deadline_utc": "2026-10-24T15:02:39Z",
+  "end_utc": "2026-10-24T12:59:27.378Z",
+  "whitespace_cleanup": "Final staged check caught one extra blank line at script EOF; removed before commit."
+}

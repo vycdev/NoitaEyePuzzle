@@ -1,3 +1,27 @@
+# Completed: joint in-faro cut-conjugate test, October 24, 2026.
+
+The owner/orchestrator authorized joint necessary-condition tests within three
+wall-clock hours. Start 12:02:39 UTC; hard deadline 15:02:39 UTC. One shared
+initial-deck gauge, cut bank and actual prefix/suffix histories encode all five
+strong passages over420 outputs. In-faro reaches its300s solver cap; the general
+fixed-shuffle model reaches90s. Both existence and survivor counts remain UNKNOWN.
+No target model, cuts, reset deck or plaintext were extracted. The specified odd
+out-faro has zero survivors under the stated suffix/reset/framing premises:
+a24-term A/B/C certificate forces different labels into one position, specializing
+the older conditional affine exclusion. All6,724 relative cuts pass the exact
+B/C three-action cycle-type relaxation; these are not full fitting keys. Known
+no-doubles match1,018 comparisons, while simultaneous parity completions make
+the even-parity prediction untestable. Exact scopes, controls, defects/limits and
+receipts are in notes/INFARO_JOINT_TEST_20261024.md. Two target feasibility calls
+supply no original-key recovery/gate credit or change; the original gate remains.
+No private fixture, game process, Steam login, login-dependent download, contact
+or external post occurred. Historical sources/receipts remain unchanged; formulas,
+public dependency files and intermediate source copies stay ignored with hashes.
+Stop after documentation/map checks, staged artifact budget, commit and push.
+The single proposed next agent-only task is the certified sparse letter-code bound
+with tiny-field/certificate preflight. It requires new owner/orchestrator direction;
+no continuation or capped-solver restart is authorized. Contact remains ruled out.
+
 # Completed: isomorph sigma network and bounded deck moves, October 24, 2026.
 
 The owner/orchestrator authorized the independent fresh-eyes overlap audit,

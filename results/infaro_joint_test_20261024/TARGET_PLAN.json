@@ -1,0 +1,33 @@
+{
+  "utc": "2026-10-24T12:30:53.075Z",
+  "model": "H in-faro pull [42,0,43,1,...,82,40,41]; C(x)=x+1 mod83; F_q=C^-q H C^q; D<-D o F_q then emit D(0)",
+  "framing": "c0 external; common unknown reset deck before c1; retain15 header outputs, original left-to-right values; no additional initial-deck anchor",
+  "alphabet": "Anonymous injectively decodable action bank of at most30 cuts, extendible to FI30, includesEN27; cut-to-read sites pairwise distinct. Alphabet names are not fitted or extracted.",
+  "shared_passages": "All5 strong spans, first columns free entry actions, subsequent columns equal action variables; exact common histories via prefix trie; entire five participating messages through last passage endpoint (420 events).",
+  "controls": {
+    "scalar_inverse_cases": 13778,
+    "single_tiny_packets": 125,
+    "joint_tiny_packets": 625,
+    "full83_suppliedword_cases": 2,
+    "full83_public_witness_replayed_events": 840,
+    "small_fullgeometry_unknownword_cases": 2,
+    "small_fullgeometry_complete_key_counts": [
+      3,
+      6
+    ],
+    "negative_fullgeometry_cases": 2
+  },
+  "capabilities": "Free83-position public cases have not resolved within60s. This is an exact necessary-condition check, not calibrated key or plaintext recovery. A capped Eye result stays UNKNOWN.",
+  "target_budget": {
+    "one_run": true,
+    "process_timeout_seconds": 360,
+    "solver_timeout_seconds": 300,
+    "no_restart_after_cap": true
+  },
+  "verdicts": {
+    "unsat": "Only report exclusion with verified certificate for this exact framing/premises.",
+    "sat": "At least1 feasibility assignment; never report a complete count absent exhaustive model enumeration; no target plaintext/deck/cut extraction.",
+    "unknown": "Existence and survivor count remain unknown; zero established fits does not mean zero survivors."
+  },
+  "followups": "Optional independently derived algebraic or bridge necessary conditions only; no solver tuning on Eye outputs."
+}
