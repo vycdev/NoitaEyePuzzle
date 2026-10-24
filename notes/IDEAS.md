@@ -1,3 +1,16 @@
+On October 24, 2026, we reviewed the completed searches and wrote twelve possible next steps that agents can carry out alone.
+The finished searches reject their stated settings, while other letter codes, framing choices, and broader mechanisms remain open.
+This run involved analysis and writing, recovered no new plaintext, and performed no cipher experiments.
+The proposals challenge assumptions about the message units, related texts, language, rendering, and developer interview, and compare uncertain chances of progress with estimated time.
+The next proposed task is to bound letter codes that need not be consecutive under one shared stream, and no test begins without new direction.
+
+## Agent-only directions — October 24
+
+Owner/orchestrator-authorized analysis and writing only; [one-page closed-scope brief and twelve ranked proposals](AGENT_ONLY_DIRECTIONS_20261024.md). Start 07:30:38 UTC, hard deadline 09:00:38 UTC. One worker; the listed tests are **PROPOSED / NOT RUN**, not new experimental results or Tier 2 promotions. The ranking is subjective probability of a useful break divided by expected agent hours, not a solution probability. It includes five foundational assumption challenges and five structural targets, with named cosmetic duplicates rejected.
+
+Numerical line: **12 proposals, 0 cipher experiments, 0 actual ciphertext-file reads, 0 key fits, 0 gate credit/change, 0 asset/audio/software downloads, 0 game processes, 0 logins, 0 contacts/posts**. Existing completed scopes, failed controls and unknown cases are preserved. The single best next proposal is a certified sparse letter-code bound in the width-one raw-label shared-stream family; no actual recovery or continuation is authorized. Finish documentation/map checks, artifact budget, commit/push and stop.
+
+Previous October 24 dictionary summary:
 On October 24, 2026, we completed the twenty dictionary-key deck settings left unfinished by the prior run.
 Every setting ranked its planted key first before testing more than a million literal keys against the nine messages.
 We read the best two hundred full candidates and each setting's best candidate without finding sustained Finnish or English.

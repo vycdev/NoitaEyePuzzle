@@ -1,5 +1,9 @@
 # Noita Eye Messages
 
+**Unsolved; the October 24 agent-only brainstorm is complete.** The [new note](notes/AGENT_ONLY_DIRECTIONS_20261024.md) gives a one-page record of the exact completed scopes and twelve proposals ranked by estimated chance of a useful break per agent hour. It challenges assumptions about units, related texts, language, rendering and the developer interview, and rejects cosmetic repeats. This run performed no cipher experiments and opened no actual ciphertext file. Probabilities are subjective, not measured solution odds. The highest-ranked next proposal is a certified bound allowing scattered letter codes under one shared stream; it requires new owner/orchestrator direction. The original-key gate is unchanged, contact remains ruled out, and this run stops after checks, commit and push.
+
+## Earlier October 24 dictionary follow-up
+
 **Unsolved; the October 24 dictionary follow-up is complete.** All twenty unfinished keyword-XGAK settings passed individual rank-one planted controls and tested 1,255,247 dictionary keys each: 25,104,940 key/settings, with zero all-valid opening sets. Reading 211 full candidates/1,899 outputs found no sustained Finnish or English. H6's code matches its reference, but its language scorer still fails, so it receives no new Eye trials. Windows logs identify the earlier overnight gap as system sleep; the new bounded processes finish within this run's three-hour limit. The [appended report](notes/DICTIONARY_KEY_SWEEP_20261023.md#october-24-2026-follow-up-the-twenty-unfinished-settings-h6-and-the-time-gap) and [twenty-setting table](results/dictionary_key_sweep_20261024/TRIALS.md) preserve exact scope and limits. The original-key gate is unchanged. Stop after checks, commit and push. The next proposed agent-only task is a synthetic test suffix that distinguishes deck arrangements; it requires new direction. The owner has ruled out contact as a next step.
 
 ## Earlier October 23 research

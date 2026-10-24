@@ -1,3 +1,24 @@
+# Completed: agent-only brainstorm, October 24, 2026.
+
+The owner/orchestrator authorized a 90-minute analysis-and-writing task with no
+cipher experiments. Start 07:30:38 UTC; hard deadline 09:00:38 UTC. The required
+briefs and all fifteen October 23 notes, including the October 24 dictionary
+appendage, were read. Exact closed scopes and twelve agent-only proposals ranked
+by subjective break probability per expected hour are in
+notes/AGENT_ONLY_DIRECTIONS_20261024.md. Five proposals challenge foundational
+assumptions and five address the unexplained structural facts. No proposed test
+was run; no actual ciphertext file, private fixture or historical answer was read.
+Zero cipher experiments, key fits, original-key gate credit/change, asset/audio/
+software downloads, game processes, logins, contact or external posts occurred.
+Historical receipts
+and all prior preservation rules remain in force. Contact remains ruled out.
+The single best proposed next task is a certified sparse letter-code bound for
+the width-one raw-label shared-stream family, with a two-hour cap and an initial
+one-hour control/certificate preflight. This is a structural necessary-condition
+proposal, not unknown-wheel recovery or permission to replace the original-key
+gate. It requires new owner/orchestrator direction. Finish documentation/map
+checks, staged artifact budget, commit/push and stop.
+
 # Completed: dictionary follow-up, October 24, 2026.
 
 The owner/orchestrator authorized the twenty unfinished main keyword-XGAK
