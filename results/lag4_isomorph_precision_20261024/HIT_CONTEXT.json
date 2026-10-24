@@ -1,0 +1,320 @@
+[
+  {
+    "family": "class_shuffle",
+    "hit_length_min": 15,
+    "hit_length_max": 49,
+    "at_most_34": {
+      "hits": 64,
+      "whole_true": 0,
+      "core_true": 59
+    },
+    "examples": {
+      "true_core": {
+        "packet": "repeat_00",
+        "a": "west1",
+        "start_a": 47,
+        "end_a": 83,
+        "b": "east3",
+        "start_b": 43,
+        "end_b": 79,
+        "evidence": 8,
+        "identical_labels": 0,
+        "left": " PLACE OF SAFETY WHERE TO HIDE FROM ",
+        "right": " PLACE OF SAFETY WHERE TO HIDE FROM ",
+        "left_words": "BOAT PLACE OF SAFETY WHERE TO HIDE FROM MOURN",
+        "right_words": "JOURNEY PLACE OF SAFETY WHERE TO HIDE FROM OUT",
+        "exact_whole": true,
+        "exact_core": true,
+        "core_span": [
+          2,
+          33
+        ],
+        "equal_repeat_positions": 15,
+        "repeat_positions": 15,
+        "equal_singleton_positions": 21,
+        "singleton_positions": 21,
+        "equal_endpoints": 5,
+        "endpoint_positions": 5
+      },
+      "false_core": {
+        "packet": "repeat_00",
+        "a": "east4",
+        "start_a": 45,
+        "end_a": 90,
+        "b": "east5",
+        "start_b": 44,
+        "end_b": 89,
+        "evidence": 9,
+        "identical_labels": 1,
+        "left": "LAKE BARKED AT ONE ENTRANCE NONE COULD HEAR A",
+        "right": "LAND BARKED AT ONE ENTRANCE NONE COULD HEAR A",
+        "left_words": "LAKE BARKED AT ONE ENTRANCE NONE COULD HEAR A",
+        "right_words": "ISLAND BARKED AT ONE ENTRANCE NONE COULD HEAR AID",
+        "exact_whole": false,
+        "exact_core": false,
+        "core_span": [
+          0,
+          42
+        ],
+        "equal_repeat_positions": 16,
+        "repeat_positions": 16,
+        "equal_singleton_positions": 27,
+        "singleton_positions": 29,
+        "equal_endpoints": 3,
+        "endpoint_positions": 3
+      },
+      "unrelated_false": {
+        "packet": "unrelated_25",
+        "a": "east1",
+        "start_a": 8,
+        "end_a": 28,
+        "b": "west2",
+        "start_b": 16,
+        "end_b": 36,
+        "evidence": 3,
+        "identical_labels": 0,
+        "left": " SAILOR WATCHED A FI",
+        "right": "THE CHILDREN WALKED ",
+        "left_words": "OLD SAILOR WATCHED A FISH",
+        "right_words": "THE CHILDREN WALKED HOME",
+        "exact_whole": false,
+        "exact_core": false,
+        "core_span": [
+          1,
+          17
+        ],
+        "equal_repeat_positions": 0,
+        "repeat_positions": 6,
+        "equal_singleton_positions": 0,
+        "singleton_positions": 14,
+        "equal_endpoints": 0,
+        "endpoint_positions": 4
+      }
+    }
+  },
+  {
+    "family": "sparse_deck",
+    "hit_length_min": 10,
+    "hit_length_max": 50,
+    "at_most_34": {
+      "hits": 138,
+      "whole_true": 0,
+      "core_true": 56
+    },
+    "examples": {
+      "true_core": {
+        "packet": "repeat_00",
+        "a": "east1",
+        "start_a": 42,
+        "end_a": 69,
+        "b": "west4",
+        "start_b": 90,
+        "end_b": 117,
+        "evidence": 3,
+        "identical_labels": 2,
+        "left": "ORE OPPOSING THROUGH THE HU",
+        "right": "REW LOWYATAR THROUGH THE EA",
+        "left_words": "SHORE OPPOSING THROUGH THE HUNDRED",
+        "right_words": "GREW LOWYATAR THROUGH THE EAST",
+        "exact_whole": false,
+        "exact_core": true,
+        "core_span": [
+          12,
+          24
+        ],
+        "equal_repeat_positions": 6,
+        "repeat_positions": 6,
+        "equal_singleton_positions": 8,
+        "singleton_positions": 21,
+        "equal_endpoints": 2,
+        "endpoint_positions": 15
+      },
+      "false_core": {
+        "packet": "repeat_00",
+        "a": "west1",
+        "start_a": 42,
+        "end_a": 81,
+        "b": "east3",
+        "start_b": 38,
+        "end_b": 77,
+        "evidence": 5,
+        "identical_labels": 1,
+        "left": " BOAT PLACE OF SAFETY WHERE TO HIDE FRO",
+        "right": "URNEY PLACE OF SAFETY WHERE TO HIDE FRO",
+        "left_words": "THE BOAT PLACE OF SAFETY WHERE TO HIDE FROM",
+        "right_words": "JOURNEY PLACE OF SAFETY WHERE TO HIDE FROM",
+        "exact_whole": false,
+        "exact_core": false,
+        "core_span": [
+          4,
+          18
+        ],
+        "equal_repeat_positions": 8,
+        "repeat_positions": 9,
+        "equal_singleton_positions": 26,
+        "singleton_positions": 30,
+        "equal_endpoints": 21,
+        "endpoint_positions": 25
+      },
+      "unrelated_false": {
+        "packet": "unrelated_01",
+        "a": "east1",
+        "start_a": 0,
+        "end_a": 25,
+        "b": "east3",
+        "start_b": 6,
+        "end_b": 31,
+        "evidence": 3,
+        "identical_labels": 0,
+        "left": "^THE OLD SAILOR WATCHED A",
+        "right": "IS ANOTHER STORY ABOUT A ",
+        "left_words": "^THE OLD SAILOR WATCHED A",
+        "right_words": "IS ANOTHER STORY ABOUT A LONG",
+        "exact_whole": false,
+        "exact_core": false,
+        "core_span": [
+          2,
+          25
+        ],
+        "equal_repeat_positions": 1,
+        "repeat_positions": 6,
+        "equal_singleton_positions": 3,
+        "singleton_positions": 19,
+        "equal_endpoints": 0,
+        "endpoint_positions": 2
+      }
+    }
+  },
+  {
+    "family": "finite_memory_gap",
+    "hit_length_min": 16,
+    "hit_length_max": 46,
+    "at_most_34": {
+      "hits": 90,
+      "whole_true": 29,
+      "core_true": 89
+    },
+    "examples": {
+      "true_core": {
+        "packet": "repeat_00",
+        "a": "west1",
+        "start_a": 48,
+        "end_a": 74,
+        "b": "east3",
+        "start_b": 44,
+        "end_b": 70,
+        "evidence": 4,
+        "identical_labels": 0,
+        "left": "PLACE OF SAFETY WHERE TO H",
+        "right": "PLACE OF SAFETY WHERE TO H",
+        "left_words": "PLACE OF SAFETY WHERE TO HIDE",
+        "right_words": "PLACE OF SAFETY WHERE TO HIDE",
+        "exact_whole": true,
+        "exact_core": true,
+        "core_span": [
+          2,
+          26
+        ],
+        "equal_repeat_positions": 8,
+        "repeat_positions": 8,
+        "equal_singleton_positions": 18,
+        "singleton_positions": 18,
+        "equal_endpoints": 2,
+        "endpoint_positions": 2
+      },
+      "false_core": {
+        "packet": "repeat_29",
+        "a": "west4",
+        "start_a": 54,
+        "end_a": 97,
+        "b": "east5",
+        "start_b": 53,
+        "end_b": 96,
+        "evidence": 12,
+        "identical_labels": 0,
+        "left": "T AND PIKE AND WHITING ON THE RAREST THE RA",
+        "right": "T AND PIKE AND WHITING ON THE RAREST ECHO W",
+        "left_words": "TROUT AND PIKE AND WHITING ON THE RAREST THE RAKE",
+        "right_words": "TROUT AND PIKE AND WHITING ON THE RAREST ECHO WOE",
+        "exact_whole": false,
+        "exact_core": false,
+        "core_span": [
+          0,
+          41
+        ],
+        "equal_repeat_positions": 20,
+        "repeat_positions": 21,
+        "equal_singleton_positions": 17,
+        "singleton_positions": 22,
+        "equal_endpoints": 0,
+        "endpoint_positions": 2
+      }
+    }
+  },
+  {
+    "family": "move_to_front",
+    "hit_length_min": 62,
+    "hit_length_max": 92,
+    "at_most_34": {
+      "hits": 0,
+      "whole_true": 0,
+      "core_true": 0
+    },
+    "examples": {
+      "false_core": {
+        "packet": "repeat_00",
+        "a": "west1",
+        "start_a": 15,
+        "end_a": 83,
+        "b": "east2",
+        "start_b": 1,
+        "end_b": 69,
+        "evidence": 3,
+        "identical_labels": 1,
+        "left": " WATCHED AN EAGLE ABOVE THE BOAT PLACE OF SAFETY WHERE TO HIDE FROM ",
+        "right": "THE OLD SAILOR WATCHED AT NIGHT BESIDE THE FIRE THE FIRE BLADE FROM ",
+        "left_words": "SAILOR WATCHED AN EAGLE ABOVE THE BOAT PLACE OF SAFETY WHERE TO HIDE FROM MOURN",
+        "right_words": "^THE OLD SAILOR WATCHED AT NIGHT BESIDE THE FIRE THE FIRE BLADE FROM THE",
+        "exact_whole": false,
+        "exact_core": false,
+        "core_span": [
+          0,
+          65
+        ],
+        "equal_repeat_positions": 3,
+        "repeat_positions": 6,
+        "equal_singleton_positions": 9,
+        "singleton_positions": 62,
+        "equal_endpoints": 3,
+        "endpoint_positions": 3
+      },
+      "unrelated_false": {
+        "packet": "unrelated_00",
+        "a": "east2",
+        "start_a": 3,
+        "end_a": 76,
+        "b": "west4",
+        "start_b": 41,
+        "end_b": 114,
+        "evidence": 3,
+        "identical_labels": 2,
+        "left": "E OLD SAILOR WATCHED AT NIGHT BESIDE THE FIRE HER DAUGHTER FAIREST MAIDEN",
+        "right": " THE SEA THE FLUTE NOTES OF THE SONGSTERS HEAR THE PIPES OF FOREST MAIDEN",
+        "left_words": "^THE OLD SAILOR WATCHED AT NIGHT BESIDE THE FIRE HER DAUGHTER FAIREST MAIDEN",
+        "right_words": "CROSSED THE SEA THE FLUTE NOTES OF THE SONGSTERS HEAR THE PIPES OF FOREST MAIDENS",
+        "exact_whole": false,
+        "exact_core": false,
+        "core_span": [
+          0,
+          70
+        ],
+        "equal_repeat_positions": 3,
+        "repeat_positions": 6,
+        "equal_singleton_positions": 13,
+        "singleton_positions": 67,
+        "equal_endpoints": 3,
+        "endpoint_positions": 3
+      }
+    }
+  }
+]

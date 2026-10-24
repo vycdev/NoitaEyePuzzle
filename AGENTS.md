@@ -1,3 +1,26 @@
+# Completed: conditioned lag four and isomorph precision, October 24, 2026.
+
+The owner/orchestrator authorized directions 4 and 8 within three wall-clock
+hours. Start 08:39:49 UTC; hard deadline 11:39:49 UTC. Exact-uniform Euler
+surrogates preserve directed bigrams/endpoints: late lag four is 15/550 versus
+mean 16.3054 in 19,999 draws, upper tail .79215, corrected 1.0. Diversity passes;
+Eye-scale planted power is only 5/40 after the twenty-lag correction, so weak
+memory is not excluded. All 28 published detector hits and four named sparse
+maps reproduce. In 64 public packets per stateful encoder, whole/core plaintext
+truth counts are class 44/214 and 199/214, sparse 0/276 and 141/276, memory
+92/217 and 215/217. Far-read move-to-front is inapplicable to short Eye repeats.
+Isomorphs do not authenticate complete action strings; affine exclusions remain
+conditional and no class/key is identified. Exact definitions, power, recall,
+prior/endpoint limits and separate dedup sensitivities are in
+notes/LAG4_AND_ISOMORPH_PRECISION_20261024.md and compact receipts.
+No unknown-key fit, original-key gate credit/change, private fixture, game
+process, Steam login, login-dependent download, contact or external post occurred.
+Historical receipts/scripts are preserved; bulk public packets/keys/labels remain
+ignored with hashes. Stop after final documentation/map checks, artifact budget,
+commit and push. The single proposed next agent-only task is the source-derived
+whole-word-unit all-nine screen; it requires new owner/orchestrator direction.
+Contact remains ruled out.
+
 # Completed: template families and barriers, October 24, 2026.
 
 The owner/orchestrator authorized independent structural checks and source-defined

@@ -1,5 +1,9 @@
 # Noita Eye Messages
 
+**Unsolved; the October 24 lag-four and isomorph-precision task is complete.** The [report](notes/LAG4_AND_ISOMORPH_PRECISION_20261024.md) finds 15 late lag-four matches versus 16.31 expected when exact neighbouring transitions are preserved (upper tail .792; corrected 1.0). Weak effects remain poorly detectable. Public stateful controls show that repeated-text cores can be found, but maximal isomorph spans frequently include different words; their full-plaintext premise remains unverified. The affine exclusion stays conditional, class compatibility identifies no key, and the original-key gate is unchanged. The next proposed agent-only task tests source words as units across all nine messages; it requires new direction. Stop after checks, commit and push.
+
+## Earlier October 24 template and barrier task
+
 **Unsolved; the October 24 template-and-barrier task is complete.** The [report](notes/TEMPLATE_FAMILIES_AND_BARRIERS_20261024.md) independently verifies 59 adjacent-column overlaps and the two outer-channel bounds. Position-only models cannot guarantee no doubles under unrestricted plaintext; particular-text fits remain possible. The reconstructed finite game-text catalogue has no complete nine-message length assignment in 108 configurations, so no family fits the full structure and no plaintext was recovered. Runtime/native formatting remains outside that finite negative. The original-key gate is unchanged. The next proposed agent-only task is a transition-conditioned lag-four test; it requires new direction. Stop after checks, commit and push.
 
 ## Earlier October 24 dictionary follow-up

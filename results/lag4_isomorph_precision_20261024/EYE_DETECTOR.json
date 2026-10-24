@@ -1,0 +1,236 @@
+{
+  "created_utc": "2026-10-24T09:04:36.942976+00:00",
+  "exact_cached_packet_replay": true,
+  "all_hits": 28,
+  "threshold_hits": {
+    "3": 28,
+    "5": 9,
+    "7": 2
+  },
+  "named_spans": [
+    {
+      "a": "east4",
+      "start_a": 68,
+      "end_a": 102,
+      "b": "west4",
+      "start_b": 71,
+      "end_b": 105,
+      "length": 34,
+      "extra_occurrences": 7,
+      "repeated_pairs": [
+        [
+          0,
+          18
+        ],
+        [
+          1,
+          27
+        ],
+        [
+          2,
+          30
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          16,
+          29
+        ],
+        [
+          22,
+          26
+        ],
+        [
+          22,
+          32
+        ],
+        [
+          26,
+          32
+        ]
+      ],
+      "repeat_sites": [
+        0,
+        1,
+        2,
+        5,
+        9,
+        16,
+        18,
+        22,
+        26,
+        27,
+        29,
+        30,
+        32
+      ],
+      "core": [
+        0,
+        33
+      ],
+      "singleton_overrun": [
+        0,
+        1
+      ],
+      "detector_hit": true
+    },
+    {
+      "a": "east4",
+      "start_a": 68,
+      "end_a": 98,
+      "b": "east5",
+      "start_b": 69,
+      "end_b": 99,
+      "length": 30,
+      "extra_occurrences": 5,
+      "repeated_pairs": [
+        [
+          0,
+          18
+        ],
+        [
+          1,
+          27
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          16,
+          29
+        ],
+        [
+          22,
+          26
+        ]
+      ],
+      "repeat_sites": [
+        0,
+        1,
+        5,
+        9,
+        16,
+        18,
+        22,
+        26,
+        27,
+        29
+      ],
+      "core": [
+        0,
+        30
+      ],
+      "singleton_overrun": [
+        0,
+        0
+      ],
+      "detector_hit": true
+    },
+    {
+      "a": "east5",
+      "start_a": 66,
+      "end_a": 99,
+      "b": "west4",
+      "start_b": 68,
+      "end_b": 101,
+      "length": 33,
+      "extra_occurrences": 5,
+      "repeated_pairs": [
+        [
+          3,
+          21
+        ],
+        [
+          4,
+          30
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          19,
+          32
+        ],
+        [
+          25,
+          29
+        ]
+      ],
+      "repeat_sites": [
+        3,
+        4,
+        8,
+        12,
+        19,
+        21,
+        25,
+        29,
+        30,
+        32
+      ],
+      "core": [
+        3,
+        33
+      ],
+      "singleton_overrun": [
+        3,
+        0
+      ],
+      "detector_hit": true
+    },
+    {
+      "a": "east3",
+      "start_a": 86,
+      "end_a": 109,
+      "b": "west1",
+      "start_b": 55,
+      "end_b": 78,
+      "length": 23,
+      "extra_occurrences": 3,
+      "repeated_pairs": [
+        [
+          4,
+          13
+        ],
+        [
+          15,
+          22
+        ],
+        [
+          17,
+          20
+        ]
+      ],
+      "repeat_sites": [
+        4,
+        13,
+        15,
+        17,
+        20,
+        22
+      ],
+      "core": [
+        4,
+        23
+      ],
+      "singleton_overrun": [
+        4,
+        0
+      ],
+      "detector_hit": true
+    }
+  ],
+  "source_exact_dedup_lag4": {
+    "raw": 26,
+    "dedup": 11,
+    "slots": 643,
+    "expected": 7.75,
+    "p_ge": 0.1598
+  },
+  "dedup_partition_source_parity": true,
+  "limits": "Source dedup merges aligned positions without plaintext evidence; Poisson independence is not established"
+}

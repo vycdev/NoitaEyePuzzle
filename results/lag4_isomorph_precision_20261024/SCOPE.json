@@ -1,0 +1,139 @@
+{
+  "start_utc": "2026-10-24T08:39:49Z",
+  "hard_deadline_utc": "2026-10-24T11:39:49Z",
+  "baseline_commit": "19ccb6e795b5c524117174d43a9d5c173b84962d",
+  "authorization": "Owner/orchestrator directions 4 and 8; bounded Tier 1, no recovery or posting",
+  "worker": "One worker, main checkout initially clean; no subagents",
+  "owned_paths": [
+    "scripts/lag4_isomorph_precision.py",
+    "results/lag4_isomorph_precision_20261024/",
+    "notes/LAG4_AND_ISOMORPH_PRECISION_20261024.md",
+    "notes/IDEAS.md",
+    "AGENTS.md",
+    "README.md",
+    "data/research-map.json",
+    "generated research-map files"
+  ],
+  "input_allowlist": [
+    "AGENTS.md",
+    "notes/AGENT_ONLY_DIRECTIONS_20261024.md",
+    "notes/TEMPLATE_FAMILIES_AND_BARRIERS_20261024.md",
+    "notes/DIVERGENCE_PROFILES_AND_TEXT_HUNT_20261023.md",
+    "notes/CLASS_XGAK_EVALUATION_20261023.md",
+    "notes/SOLITAIRE83_AND_AFFINE_AUDIT_20261023.md",
+    "notes/COMMUNITY_SCAN_20261023.md",
+    "notes/IDEAS.md",
+    "notes/DECK_DISCREPANCY.md",
+    "notes/SOURCES.md",
+    "REPORT.md",
+    "README.md",
+    "data/research-map.json",
+    "data/derived/messages.json",
+    "data/reference_texts/kalevala_english_pg5186.txt",
+    "results/divergence_text_hunt_20261023/PROFILES.json",
+    "results/divergence_text_hunt_20261023/LAGS.json",
+    "results/solitaire83_and_affine_audit_20261023/MANIFEST.json",
+    "results/solitaire83_and_affine_audit_20261023/generated/sources/noiteyes_diag.json",
+    "relevant scripts and tests named in OPERATIONS.json"
+  ],
+  "target": {
+    "path": "data/derived/messages.json",
+    "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+    "exposure": "All nine previously exposed; no fresh holdout or blind claim",
+    "lag_selection": "Original zero-based indices 50 onward, independently segmented per message; lag 4, 550 comparisons, historical 20-lag penalty retained",
+    "statistic": "Upper-tail lag-4 equality count; report add-one upper tail, Bonferroni20 upper and doubled-tail Bonferroni20 sensitivities; the historical two-sided convention is retained for the decision",
+    "primary_surrogates": 19999,
+    "sampling": "Independent exact-uniform Euler trails via directed Wilson last-exit trees and uniform remaining outgoing edge orders; exact directed bigram multiset and each segment's start/end preserved",
+    "deduplication": "Separately labelled source-exact isomorph-union sensitivity, no true-plaintext premise asserted; never substituted for primary inference"
+  },
+  "preflight": {
+    "sampler": "Exhaustive tiny trail space versus exact last-exit enumeration, plus Monte Carlo and independent invariants on every draw",
+    "power_sources": [
+      "ordinary uniform no-double bigram",
+      "ordinary fixed sparse first-order bigram",
+      "lag-four copy probability .015",
+      "lag-four copy probability .04",
+      "lag-four copy probability .10"
+    ],
+    "packets_per_source": 40,
+    "surrogates_per_packet": 1999,
+    "segment_lengths": [
+      49,
+      53,
+      68,
+      52,
+      87,
+      74,
+      69,
+      70,
+      64
+    ],
+    "diversity_requirement": "At least 90% distinct full packets, median non-endpoint Hamming change at least .25, null count variance positive. Otherwise report insufficient conditional power.",
+    "power_verdict": "Report measured power separately at each strength. No failure to reject excludes an effect below measured power. Eye-scale power below .8 is explicitly insufficient to rule out that effect.",
+    "timeouts_seconds": {
+      "prepare": 120,
+      "unit_controls": 180,
+      "each_power_source": 480,
+      "each_encoder_family": 480,
+      "eye_lag": 300,
+      "eye_detector": 180,
+      "dedup_sensitivity": 240
+    }
+  },
+  "precision_ensemble": {
+    "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ plus SPACE, exactly 27 symbols",
+    "text": "32 repeat-rich and 32 unrelated-public-excerpt packets; English Kalevala source with deterministic word-start sampling in central 80%, complete natural-language literal openers reproduce all 36 retained common-prefix lengths, then crop at required complete body lengths",
+    "lengths_body": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "opening_geometry": "Common reset, c0 distinct metadata chosen from labels 0..9 excluding common c1, body prefixes exactly 2/5/9/20/24 as retained PROFILES; fifteen conventional header positions remain text events; no doubles including marker boundary",
+    "repeat_truth": "One shared corpus phrase in E4/W4/E5 plus one E3/W1 bridge phrase, 4 pair opportunities per repeat-rich packet; unrelated regime has no deliberate copied phrase",
+    "encoders": [
+      "three-class shuffle deck, universal no-double keys",
+      "fixed-base sparse hold-swap deck",
+      "width-four rolling plaintext sum followed by no-double gap carrier",
+      "83-card move-to-front deck with legal read positions 56..82"
+    ],
+    "keys": "Public given keys/seeds generated before any new target comparison; never fitted or tuned to Eye values",
+    "lag_encoder_controls": "First 8 fixed repeat-rich packets per family receive 1,999 conditional surrogates each, with the same late selection and penalty",
+    "detector": "Pinned allthemalware/noiteyes 45d064942f6b1bf13dffb3529cac3fc0f2d3ff2f tools/diagscan.py; all distinct message pairs, all relative offsets, maximal bijective windows, >=3 extra occurrences, exclude literal identity at >=floor(length/2); nested thresholds 3,5,7 reported",
+    "metrics": [
+      "Exact whole-hit plaintext equality",
+      "Exact repeat-supported core equality (first to last repeated position)",
+      "Fraction equal at repeated positions versus singleton endpoints",
+      "True phrase recall: selected hit at correct shift overlaps at least 12 phrase characters; separately complete phrase coverage",
+      "Unfiltered identical-output recall sensitivity"
+    ],
+    "labelling": "Every hit labelled by exact normalized source characters and enclosing input words; full hit labels, keys and packets ignored with hashes, compact count receipts committed",
+    "uncertainty": "Encoder/text-prior conditional precision only; packet-cluster bootstrap intervals, no universal posterior for Eye spans"
+  },
+  "preservation": "No private fixture, broad scratch/results/raw search, historical truth read, unknown-key fitting, original-key gate credit/change, game process, Steam login, login-dependent download, contact or external post. Historical receipts unchanged. Stop after documentation/map checks, artifact budget, commit and push.",
+  "access_addendum": {
+    "resolved_repository_sources": [
+      "scripts/structure.py",
+      "scripts/divergence_text_hunt.py",
+      "scripts/class_xgak.py",
+      "scripts/affine_isomorph_audit.py",
+      "scripts/solitaire83_and_affine_audit.py",
+      "scripts/build_research_map.py",
+      "scripts/check_artifact_budget.py",
+      "tests/test_research_map.cjs",
+      "web/research-map.template.html",
+      "web/research-map.js",
+      "web/research-map.css"
+    ],
+    "public_source_url": "https://github.com/allthemalware/noiteyes/blob/45d064942f6b1bf13dffb3529cac3fc0f2d3ff2f/tools/diagscan.py",
+    "new_target_computation_started_utc": "2026-10-24T09:04:33Z",
+    "scientific_computations_completed_utc": "2026-10-24T09:08:20Z",
+    "control_marker_detail": "Before target release, distinct metadata markers were explicitly chosen unequal to common c1; unit parity was rerun and earlier operation receipt retained.",
+    "encoder_limitation": "Frozen far-read move-to-front control forces repeat gaps >=57 and cannot calibrate the short Eye spans. No replacement ensemble was selected after observing controls."
+  }
+}
