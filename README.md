@@ -1,5 +1,9 @@
 # Noita Eye Messages
 
+**Unsolved; the October 24 staged industrial in-faro task is complete.** The [report](notes/INFARO_SAT_STAGED_20261024.md) records TIMEOUT for all five individual passage pairs, the late triangle, all five passages jointly and the optional general-shuffle triangle. Compact integer actions and valid symmetries reduce encoding overhead, but neither existence nor normalized survivor counts are decided. Tiny exhaustive checks and hinted public plants pass; free full-size controls still time out. No target key, deck, plaintext, forced cut or new prediction was extracted; known no-repeats match 1,018 comparisons and the original-key gate is unchanged. The single next proposed agent-only task is the certified sparse letter-code bound with small-field certificate preflight, requiring new direction. Stop after checks, artifact budget, commit and push.
+
+## Earlier October 24 joint in-faro test
+
 **Unsolved; the October 24 joint in-faro task is complete.** The [report](notes/INFARO_JOINT_TEST_20261024.md) gives exact joint formulations for a shared cut bank and reset deck. In-faro and arbitrary fixed-shuffle feasibility both time out, so existence and survivor counts remain unknown. The specified out-faro variant has zero survivors under the passage/framing premises, with a compact verified certificate. All 6,724 choices pass a smaller in-faro bridge relaxation; this establishes no full key. The known no-repeat prediction passes, while parity remains untestable. No plaintext or original key was recovered; the original-key gate is unchanged. The single next proposed agent-only task is the certified sparse letter-code bound with a small-field certificate preflight, requiring new direction. Stop after checks, artifact budget, commit and push.
 
 ## Earlier October 24 sigma and bounded deck moves

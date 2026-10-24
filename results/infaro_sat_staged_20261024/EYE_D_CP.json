@@ -1,0 +1,46 @@
+{
+  "assignment_count": "UNKNOWN",
+  "build_wall_seconds": 0.34299999999348074,
+  "cp_status": "UNKNOWN",
+  "encoding": {
+    "action_groups": 65,
+    "capacity": 30,
+    "common_first_action_gauge_removed": true,
+    "cut_bank_encoding": "strictly sorted extended bank and element selectors",
+    "events": 117,
+    "explicit_table": false,
+    "general_H": false,
+    "live_equations": 2095,
+    "model_stats": "satisfaction model '': (model_fingerprint: 0x39d6e56ab4711fc2)\n#Variables: 12'720 (8'621 primary variables)\n  - 8'380 Booleans in [0,1]\n  - 65 in [0,29]\n  - 4'275 in [0,82]\n#kAllDiff: 2\n#kAtMostOne: 2'095 (#literals: 4'190)\n#kElement: 65\n#kLinear1: 6'286 (#enforced: 6'285 #multi: 2'095)\n#kLinear2: 29\n#kLinear3: 30\n#kLinearN: 4'160 (#terms: 22'803)\n#kTable: 30",
+    "n": 83,
+    "normalized_root_node": 1,
+    "root_labels": 52,
+    "search": "automatic eight-worker portfolio",
+    "suffix_unions": 27,
+    "trie_nodes": 93
+  },
+  "formula": {
+    "bytes": 1994159,
+    "path": "results/infaro_sat_staged_20261024/generated/EYE_D_CP.pbtxt",
+    "sha256": "4058427638e8ecc57788c1533f8fa0d33f1ea8cad2fa629b0ca89c09def790c2"
+  },
+  "input": {
+    "bytes": 10593,
+    "sha256": "7515923b346385673682cf0002aca486b622d7fb29dcb96b4f3dde8e16da2aea"
+  },
+  "log": {
+    "bytes": 34308,
+    "path": "results/infaro_sat_staged_20261024/generated/EYE_D_CP.log",
+    "sha256": "d934fae18c851ad55428b1eff29e850639218205a4781aae08b5851ea6b9333f"
+  },
+  "maps": "D",
+  "necessary_condition_only": true,
+  "original_key_gate": "unchanged",
+  "response": "CpSolverResponse summary:\nstatus: UNKNOWN\nobjective: 0\nbest_bound: 0\nintegers: 12510\nbooleans: 25732\nconflicts: 549634\nbranches: 2540027\npropagations: 136259965\ninteger_propagations: 78386092\nrestarts: 1493\nlp_iterations: 0\nwalltime: 300.34\nusertime: 300.34\ndeterministic_time: 532.615\ngap_integral: 0\n",
+  "solve_wall_seconds": 300.34399999998277,
+  "solver_limit_seconds": 300.0,
+  "solver_version": "9.15.6755",
+  "stage": "D",
+  "verdict": "TIMEOUT",
+  "workers": 8
+}

@@ -1,0 +1,39 @@
+{
+  "arithmetic_encoding": "PIECEWISE",
+  "cp_status": "INFEASIBLE",
+  "encoding": {
+    "action_groups": 229,
+    "capacity": 30,
+    "common_first_action_gauge_removed": true,
+    "cut_bank_encoding": "strictly sorted extended bank and element selectors",
+    "events": 420,
+    "explicit_table": false,
+    "general_H": false,
+    "live_equations": 11639,
+    "model_stats": "satisfaction model '': (model_fingerprint: 0xa39cad753d3632f)\n#Variables: 70'082 (46'782 primary variables)\n  - 46'556 Booleans in [0,1]\n  - 229 in [0,29]\n  - 23'297 in [0,82]\n#kAllDiff: 2\n#kAtMostOne: 11'639 (#literals: 23'278)\n#kElement: 229\n#kLinear1: 35'333 (#enforced: 34'917 #multi: 11'639)\n#kLinear2: 29\n#kLinear3: 122\n#kLinearN: 23'156 (#terms: 127'066)\n#kTable: 30",
+    "n": 83,
+    "normalized_root_node": 1,
+    "root_labels": 83,
+    "search": "automatic eight-worker portfolio",
+    "suffix_unions": 153,
+    "trie_nodes": 354
+  },
+  "formula": {
+    "bytes": 10972493,
+    "path": "results/infaro_sat_staged_20261024/generated/ARITHMETIC_CONTROLS_NEGATIVE_PIECEWISE.pbtxt",
+    "sha256": "f24a88a56ac87b46a736d1c7d59b9f2b852142b72ed8c058d6e8dab281f688bb"
+  },
+  "log": {
+    "bytes": 4004,
+    "path": "results/infaro_sat_staged_20261024/generated/ARITHMETIC_CONTROLS_NEGATIVE_PIECEWISE.log",
+    "sha256": "5b48bf9d4abf2fd83ade22dd96bceeb352fc9b68d2bfdbb83c1abd81e8345a60"
+  },
+  "public_words_supplied": true,
+  "response": "CpSolverResponse summary:\nstatus: INFEASIBLE\nobjective: NA\nbest_bound: NA\nintegers: 0\nbooleans: 0\nconflicts: 0\nbranches: 0\npropagations: 0\ninteger_propagations: 0\nrestarts: 0\nlp_iterations: 0\nwalltime: 1.44807\nusertime: 1.44807\ndeterministic_time: 0\ngap_integral: 0\n",
+  "solve_wall_seconds": 1.452999999979511,
+  "solver_limit_seconds": 30.0,
+  "solver_version": "9.15.6755",
+  "structural_precheck_conflicts": 0,
+  "verdict": "UNSAT",
+  "workers": 1
+}

@@ -1,0 +1,46 @@
+{
+  "assignment_count": "UNKNOWN",
+  "build_wall_seconds": 1.6089999999967404,
+  "cp_status": "UNKNOWN",
+  "encoding": {
+    "action_groups": 197,
+    "capacity": 30,
+    "common_first_action_gauge_removed": true,
+    "cut_bank_encoding": "used-cut set",
+    "events": 303,
+    "explicit_table": false,
+    "general_H": true,
+    "live_equations": 8958,
+    "model_stats": "satisfaction model '': (model_fingerprint: 0x90b00948ea76703d)\n#Variables: 61'490 (43'489 primary variables)\n  - 34'433 Booleans in [0,1]\n  - 27'057 in [0,82]\n#kAllDiff: 2\n#kBoolAnd: 16'351 (#enforced: 16'351) (#literals: 32'702)\n#kBoolOr: 83 (#enforced: 83) (#literals: 16'351)\n#kElement: 8'958\n#kLinear1: 32'704 (#enforced: 32'702)\n#kLinear2: 3'403 (#enforced: 3'403 #multi: 3'403) (#complex_domain: 3'403)\n#kLinear3: 447\n#kLinearN: 17'553 (#terms: 70'291)",
+    "n": 83,
+    "normalized_root_node": 1,
+    "root_labels": 82,
+    "search": "automatic eight-worker portfolio",
+    "suffix_unions": 94,
+    "trie_nodes": 263
+  },
+  "formula": {
+    "bytes": 41657558,
+    "path": "results/infaro_sat_staged_20261024/generated/EYE_GENERAL_TRIANGLE_CP.pbtxt",
+    "sha256": "4bf6caa7cc84e22cd85f2d75361d5e78201f8d8efe22ca39c203bf92790dff8d"
+  },
+  "input": {
+    "bytes": 10593,
+    "sha256": "7515923b346385673682cf0002aca486b622d7fb29dcb96b4f3dde8e16da2aea"
+  },
+  "log": {
+    "bytes": 26175,
+    "path": "results/infaro_sat_staged_20261024/generated/EYE_GENERAL_TRIANGLE_CP.log",
+    "sha256": "839cfa30c74e479e8e85bed0388ff3a4f99e77cdc1a9f1bd55f6b5c05a0467db"
+  },
+  "maps": "ACE",
+  "necessary_condition_only": true,
+  "original_key_gate": "unchanged",
+  "response": "CpSolverResponse summary:\nstatus: UNKNOWN\nobjective: 0\nbest_bound: 0\nintegers: 44405\nbooleans: 1500648\nconflicts: 50\nbranches: 321411\npropagations: 18697020\ninteger_propagations: 1564180\nrestarts: 1\nlp_iterations: 25461\nwalltime: 314.044\nusertime: 314.044\ndeterministic_time: 232.28\ngap_integral: 0\n",
+  "solve_wall_seconds": 315.48399999999674,
+  "solver_limit_seconds": 300.0,
+  "solver_version": "9.15.6755",
+  "stage": "triangle",
+  "verdict": "TIMEOUT",
+  "workers": 8
+}

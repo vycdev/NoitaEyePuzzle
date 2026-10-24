@@ -1,0 +1,45 @@
+{
+  "assignment_count": "UNKNOWN",
+  "build_wall_seconds": 0.40600000001722947,
+  "cp_status": "UNKNOWN",
+  "encoding": {
+    "action_groups": 78,
+    "capacity": 30,
+    "common_first_action_gauge_removed": true,
+    "cut_bank_encoding": "strictly sorted extended bank and element selectors",
+    "events": 131,
+    "explicit_table": false,
+    "general_H": false,
+    "live_equations": 3042,
+    "model_stats": "satisfaction model '': (model_fingerprint: 0xb1225c373991e2fc)\n#Variables: 18'428 (12'453 primary variables)\n  - 12'168 Booleans in [0,1]\n  - 78 in [0,29]\n  - 6'182 in [0,82]\n#kAllDiff: 2\n#kAtMostOne: 3'042 (#literals: 6'084)\n#kElement: 78\n#kLinear1: 9'127 (#enforced: 9'126 #multi: 3'042)\n#kLinear2: 29\n#kLinear3: 28\n#kLinearN: 6'056 (#terms: 33'212)\n#kTable: 30",
+    "n": 83,
+    "normalized_root_node": 1,
+    "root_labels": 70,
+    "suffix_unions": 32,
+    "trie_nodes": 111
+  },
+  "formula": {
+    "bytes": 2876873,
+    "path": "results/infaro_sat_staged_20261024/generated/EYE_B_CP.pbtxt",
+    "sha256": "9c5300af58bcf660366fc12c65c13837eaa37becf64200f1fe79d3ded50493f2"
+  },
+  "input": {
+    "bytes": 10593,
+    "sha256": "7515923b346385673682cf0002aca486b622d7fb29dcb96b4f3dde8e16da2aea"
+  },
+  "log": {
+    "bytes": 34549,
+    "path": "results/infaro_sat_staged_20261024/generated/EYE_B_CP.log",
+    "sha256": "9e37c798df42147a125a39d3111e098bbfbd876aef8c13eca960af03284cb398"
+  },
+  "maps": "B",
+  "necessary_condition_only": true,
+  "original_key_gate": "unchanged",
+  "response": "CpSolverResponse summary:\nstatus: UNKNOWN\nobjective: 0\nbest_bound: 0\nintegers: 28151\nbooleans: 37863\nconflicts: 2797\nbranches: 1276057\npropagations: 109543660\ninteger_propagations: 70587306\nrestarts: 18\nlp_iterations: 157592\nwalltime: 300.827\nusertime: 300.827\ndeterministic_time: 374.999\ngap_integral: 0\n",
+  "solve_wall_seconds": 300.844000000041,
+  "solver_limit_seconds": 300.0,
+  "solver_version": "9.15.6755",
+  "stage": "B",
+  "verdict": "TIMEOUT",
+  "workers": 8
+}

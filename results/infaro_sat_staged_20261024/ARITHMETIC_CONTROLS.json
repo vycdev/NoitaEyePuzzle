@@ -1,0 +1,39 @@
+{
+  "certificate_explanation": "One label requires two different positions in the same normalized initial deck. Literal public action words determine both products independently of CP.",
+  "change": {
+    "c_index": 25,
+    "from": 4,
+    "message": "west1",
+    "to": 42
+  },
+  "geometry_events": 420,
+  "independent_public_coordinate_certificate": [
+    {
+      "c_index": 1,
+      "label": 42,
+      "message": "west1",
+      "normalized_root_position": 0
+    },
+    {
+      "c_index": 25,
+      "label": 42,
+      "message": "west1",
+      "normalized_root_position": 27
+    }
+  ],
+  "negatives": [
+    {
+      "encoding": "PIECEWISE",
+      "verdict": "UNSAT"
+    },
+    {
+      "encoding": "TABLE",
+      "verdict": "UNSAT"
+    }
+  ],
+  "no_original_key_gate_credit": true,
+  "positive": "SAT",
+  "public_seed": 2026102451,
+  "status": "PASS",
+  "structural_precheck_conflicts": 0
+}

@@ -1,0 +1,24 @@
+{
+  "failures": [
+    {
+      "preserved_source": "generated/encoding_cp_v3_failed.py",
+      "reason": "Sorted-bank branch did not initialize hh before returning; corrected and exhaustive/full controls repeated.",
+      "receipt_prefix": "SORTED_CONTROLS_V3",
+      "scope": "Public only, before any Eye call"
+    },
+    {
+      "preserved_source": "generated/encoding_cp_v5.py",
+      "reason": "Invocation omitted --fixed, accidentally duplicating automatic search. One automatic pair cap completed; the identified child was stopped during the next public scope. The parent's failed END and partial logs are preserved; no fixed-search capability claimed.",
+      "receipt_prefix": "FIXED_PUBLIC_PREFLIGHT",
+      "scope": "Public only"
+    },
+    {
+      "reason": "9.70m-clause CNF compilation and native solver did not finish within the 180s outer limit. Timer interrupt alone was insufficient; hard parent process cap terminated it. No Eye CDCL run released.",
+      "receipt_prefix": "PUBLIC_CDCL_A_V1",
+      "scope": "Public only"
+    }
+  ],
+  "free_full83_limit": "Automatic 60/120s and cut-first 60s pair/triangle/all controls TIMEOUT; D-specific cut-first 60s also TIMEOUT. Hinted full83 plants and free full-geometry five-slot plants succeed. Semantic validation is stronger than zero, but practical free full83 feasibility capability is not demonstrated.",
+  "no_gate_credit": true,
+  "no_target_fixed_search_release": true
+}

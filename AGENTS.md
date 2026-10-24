@@ -1,3 +1,27 @@
+# Completed: staged industrial in-faro test, October 24, 2026.
+
+The owner/orchestrator authorized staged necessary-condition tests within four
+wall-clock hours. Start 13:01:50 UTC; hard deadline 17:01:50 UTC. Industrial
+CP-SAT uses compact piecewise integer actions, a valid common-first-action
+reset gauge and sorted anonymous cut banks. All five individual pairs,
+the late A/C/E triangle and all five passages jointly TIMEOUT at their
+declared caps; the optional general fixed-shuffle triangle also TIMEOUT.
+Existence and normalized counts remain UNKNOWN, not zero. Tiny exhaustive
+dual-solver controls and hinted full-size plants pass; free full-size
+controls still time out, so no runtime/capability breakthrough is claimed.
+No target witness, forced cut, full key, deck, plaintext or new prediction
+was extracted. Known no-doubles match 1,018 comparisons; the original-key
+gate remains unchanged. Exact scopes, limitations and preserved pre-target
+failures are in notes/INFARO_SAT_STAGED_20261024.md and compact receipts.
+No private fixture, historical answer, game process, Steam login,
+login-dependent download, contact or external post occurred. Historical
+sources/receipts remain unchanged; new packages, formulas, bulk logs and
+source versions stay ignored with hashes. Stop after documentation/map
+checks, staged artifact budget, commit and push. The single proposed next
+agent-only task is the certified sparse letter-code bound with tiny-field/
+certificate preflight. It requires new owner/orchestrator direction; no
+continuation or capped-solver restart is authorized. Contact remains ruled out.
+
 # Completed: joint in-faro cut-conjugate test, October 24, 2026.
 
 The owner/orchestrator authorized joint necessary-condition tests within three

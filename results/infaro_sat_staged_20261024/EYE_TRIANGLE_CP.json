@@ -1,0 +1,46 @@
+{
+  "assignment_count": "UNKNOWN",
+  "build_wall_seconds": 0.7189999999827705,
+  "cp_status": "UNKNOWN",
+  "encoding": {
+    "action_groups": 197,
+    "capacity": 30,
+    "common_first_action_gauge_removed": true,
+    "cut_bank_encoding": "strictly sorted extended bank and element selectors",
+    "events": 303,
+    "explicit_table": false,
+    "general_H": false,
+    "live_equations": 8958,
+    "model_stats": "satisfaction model '': (model_fingerprint: 0x62098b5b517d10d0)\n#Variables: 54'022 (36'367 primary variables)\n  - 35'832 Booleans in [0,1]\n  - 197 in [0,29]\n  - 17'993 in [0,82]\n#kAllDiff: 2\n#kAtMostOne: 8'958 (#literals: 17'916)\n#kElement: 197\n#kLinear1: 26'875 (#enforced: 26'874 #multi: 8'958)\n#kLinear2: 29\n#kLinear3: 102\n#kLinearN: 17'814 (#terms: 97'766)\n#kTable: 30",
+    "n": 83,
+    "normalized_root_node": 1,
+    "root_labels": 82,
+    "search": "automatic eight-worker portfolio",
+    "suffix_unions": 94,
+    "trie_nodes": 263
+  },
+  "formula": {
+    "bytes": 8445305,
+    "path": "results/infaro_sat_staged_20261024/generated/EYE_TRIANGLE_CP.pbtxt",
+    "sha256": "0503b1f0cab6b8a0762c01106921ae1ce844656b68432a7cd52d9b9add513770"
+  },
+  "input": {
+    "bytes": 10593,
+    "sha256": "7515923b346385673682cf0002aca486b622d7fb29dcb96b4f3dde8e16da2aea"
+  },
+  "log": {
+    "bytes": 40602,
+    "path": "results/infaro_sat_staged_20261024/generated/EYE_TRIANGLE_CP.log",
+    "sha256": "6d46077ce09e80913757ca0c986082ea3520cc61e65d01aa1e76dd67f83dffd7"
+  },
+  "maps": "ACE",
+  "necessary_condition_only": true,
+  "original_key_gate": "unchanged",
+  "response": "CpSolverResponse summary:\nstatus: UNKNOWN\nobjective: 0\nbest_bound: 0\nintegers: 53449\nbooleans: 82760\nconflicts: 249\nbranches: 813821\npropagations: 41280245\ninteger_propagations: 5235164\nrestarts: 2\nlp_iterations: 121360\nwalltime: 601.237\nusertime: 601.237\ndeterministic_time: 772.653\ngap_integral: 0\n",
+  "solve_wall_seconds": 601.25,
+  "solver_limit_seconds": 600.0,
+  "solver_version": "9.15.6755",
+  "stage": "triangle",
+  "verdict": "TIMEOUT",
+  "workers": 8
+}

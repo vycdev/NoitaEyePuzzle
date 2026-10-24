@@ -1,0 +1,34 @@
+{
+  "control": "free_full83",
+  "cp_status": "UNKNOWN",
+  "encoding": {
+    "action_groups": 152,
+    "capacity": 30,
+    "events": 205,
+    "explicit_table": false,
+    "general_H": false,
+    "live_equations": 7057,
+    "model_stats": "satisfaction model '': (model_fingerprint: 0xe5630b0916fb20c)\n#Variables: 55'089 (41'160 primary variables)\n  - 40'927 Booleans in [0,1]\n  - 14'162 in [0,82]\n#kAllDiff: 1\n#kAtMostOne: 7'058 (#literals: 14'117)\n#kBoolAnd: 12'616 (#enforced: 12'616) (#literals: 25'232)\n#kBoolOr: 83 (#enforced: 83) (#literals: 12'616)\n#kLinear1: 46'403 (#enforced: 46'403 #multi: 7'057)\n#kLinear3: 69\n#kLinearN: 14'046 (#terms: 77'180)",
+    "n": 83,
+    "root_labels": 81,
+    "suffix_unions": 33,
+    "trie_nodes": 185
+  },
+  "formula": {
+    "bytes": 11569606,
+    "path": "results/infaro_sat_staged_20261024/generated/CONTROLS_CP_V1_free_A.pbtxt",
+    "sha256": "61044fb08cea5f6db910c9d7e1527b94b66581f8a0d802f7bc41e7fa6a6a5e2c"
+  },
+  "log": {
+    "bytes": 31963,
+    "path": "results/infaro_sat_staged_20261024/generated/CONTROLS_CP_V1_free_A.log",
+    "sha256": "a144d25875c3a09d007e23e2623527354699ad6566bc6281136baf941242521d"
+  },
+  "response": "CpSolverResponse summary:\nstatus: UNKNOWN\nobjective: 0\nbest_bound: 0\nintegers: 42254\nbooleans: 80055\nconflicts: 2\nbranches: 438979\npropagations: 16806763\ninteger_propagations: 1223457\nrestarts: 0\nlp_iterations: 24772\nwalltime: 60.4104\nusertime: 60.4104\ndeterministic_time: 94.1575\ngap_integral: 0\n",
+  "solve_wall_seconds": 60.42200000002049,
+  "solver_limit_seconds": 60.0,
+  "solver_version": "9.15.6755",
+  "stage": "A",
+  "verdict": "TIMEOUT",
+  "workers": 8
+}

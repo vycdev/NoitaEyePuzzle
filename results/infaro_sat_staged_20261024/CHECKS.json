@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "verification": {
+    "status": "PASS",
+    "historical_files_unchanged": 14,
+    "target_stages": 8,
+    "local_formula_log_hashes": 71,
+    "launch_source_hashes_accounted_for": 38,
+    "joint_tiny_packets": 625,
+    "ignored_files_unavailable": [],
+    "known_no_double_comparisons": 1018,
+    "observed_doubles": 0,
+    "utc": "2026-10-24T14:24:35.812011+00:00",
+    "wall_seconds": 1.375
+  },
+  "research_map": {
+    "build": "PASS",
+    "nodes": 223,
+    "routes": 7,
+    "scoped_exclusions": 67,
+    "tests": 11,
+    "passed": 11,
+    "failed": 0,
+    "exit_code": 0
+  },
+  "syntax_and_diff": {
+    "status": "PASS",
+    "command": "python -m py_compile <seven new scripts>; git diff --check",
+    "exit_code": 0
+  },
+  "artifact_budget": {
+    "status": "PASS",
+    "command": "python scripts/check_artifact_budget.py",
+    "initial_staged_result_files": 108,
+    "new_result_bytes": 220468,
+    "largest_result_bytes": 42587,
+    "scope": "Initial staged artifacts before this compact check receipt. The check is rerun including this receipt before committing."
+  },
+  "report_review": "Exact eight TIMEOUT results, 600/300/600/900/300 solver caps and cleanup overhead reviewed; daily summary has five plain-English sentences; all-nine no-doubles are known selected evidence, not a fresh prediction.",
+  "historical_certificate_verifier": {
+    "status": "PASS",
+    "command": "python scripts/verify_infaro_joint_20261024.py",
+    "utc": "2026-10-24T13:37:01.846715+00:00",
+    "terms": 24,
+    "historical_files_unchanged": 8
+  },
+  "original_key_gate": "unchanged; zero new credit; no Eye plaintext recovery or full semantic target key/deck extraction",
+  "closeout": "Commit and push, then stop. No capped-solver restart or follow-up is authorized."
+}

@@ -1,0 +1,41 @@
+{
+  "all_agree": true,
+  "cp_status": "OPTIMAL",
+  "encoding": {
+    "action_groups": 197,
+    "capacity": 30,
+    "common_first_action_gauge_removed": true,
+    "cut_bank_encoding": "used-cut set",
+    "events": 303,
+    "explicit_table": false,
+    "general_H": true,
+    "live_equations": 9114,
+    "model_stats": "satisfaction model '': (model_fingerprint: 0x9fb9fb4479707520)\n#Variables: 62'270 (43'677 primary variables)\n  - 34'745 Booleans in [0,1]\n  - 27'525 in [0,82]\n#kAllDiff: 2\n#kBoolAnd: 16'351 (#enforced: 16'351) (#literals: 32'702)\n#kBoolOr: 83 (#enforced: 83) (#literals: 16'351)\n#kElement: 9'114\n#kLinear1: 33'087 (#enforced: 32'702)\n#kLinear2: 3'403 (#enforced: 3'403 #multi: 3'403) (#complex_domain: 3'403)\n#kLinear3: 450\n#kLinearN: 17'862 (#terms: 71'527)",
+    "n": 83,
+    "normalized_root_node": 1,
+    "root_labels": 82,
+    "suffix_unions": 94,
+    "trie_nodes": 263
+  },
+  "formula": {
+    "bytes": 42288106,
+    "path": "results/infaro_sat_staged_20261024/generated/GENERAL_CONTROLS_PUBLIC83.pbtxt",
+    "sha256": "1690aa68a9a2cc109abf694d8ba9ecafa73fdbda049cfcab2ab5219a4b855230"
+  },
+  "log": {
+    "bytes": 15842,
+    "path": "results/infaro_sat_staged_20261024/generated/GENERAL_CONTROLS_PUBLIC83.log",
+    "sha256": "43630ec4232624149660c00ac28012b96c2b7c534f916980e88c9e210b1db6b9"
+  },
+  "public_literal_outputs_replayed": 303,
+  "public_reset_deck_supplied": false,
+  "public_seed": 2026102458,
+  "public_shuffle_supplied": true,
+  "public_words_supplied": true,
+  "response": "CpSolverResponse summary:\nstatus: OPTIMAL\nobjective: 0\nbest_bound: 0\nintegers: 0\nbooleans: 0\nconflicts: 0\nbranches: 0\npropagations: 0\ninteger_propagations: 0\nrestarts: 0\nlp_iterations: 0\nwalltime: 6.17601\nusertime: 6.17602\ndeterministic_time: 2.03e-06\ngap_integral: 0\nsolution_fingerprint: 0x48c81dde46e820ec\n",
+  "solve_wall_seconds": 6.217999999993481,
+  "solver_limit_seconds": 60.0,
+  "solver_version": "9.15.6755",
+  "verdict": "SAT",
+  "workers": 8
+}

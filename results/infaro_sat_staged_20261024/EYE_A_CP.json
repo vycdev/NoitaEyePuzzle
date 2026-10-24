@@ -1,0 +1,45 @@
+{
+  "assignment_count": "UNKNOWN",
+  "build_wall_seconds": 0.6400000000139698,
+  "cp_status": "UNKNOWN",
+  "encoding": {
+    "action_groups": 151,
+    "capacity": 30,
+    "common_first_action_gauge_removed": true,
+    "cut_bank_encoding": "strictly sorted extended bank and element selectors",
+    "events": 205,
+    "explicit_table": false,
+    "general_H": false,
+    "live_equations": 6471,
+    "model_stats": "satisfaction model '': (model_fingerprint: 0xab0afe4aab06832e)\n#Variables: 39'080 (26'321 primary variables)\n  - 25'884 Booleans in [0,1]\n  - 151 in [0,29]\n  - 13'045 in [0,82]\n#kAllDiff: 2\n#kAtMostOne: 6'471 (#literals: 12'942)\n#kElement: 151\n#kLinear1: 19'414 (#enforced: 19'413 #multi: 6'471)\n#kLinear2: 29\n#kLinear3: 74\n#kLinearN: 12'868 (#terms: 70'627)\n#kTable: 30",
+    "n": 83,
+    "normalized_root_node": 1,
+    "root_labels": 76,
+    "suffix_unions": 33,
+    "trie_nodes": 185
+  },
+  "formula": {
+    "bytes": 6109623,
+    "path": "results/infaro_sat_staged_20261024/generated/EYE_A_CP.pbtxt",
+    "sha256": "8df9b313014b17b6b16f7c03e6affe7604cdd96c3123e011d7b33cc60151bbf0"
+  },
+  "input": {
+    "bytes": 10593,
+    "sha256": "7515923b346385673682cf0002aca486b622d7fb29dcb96b4f3dde8e16da2aea"
+  },
+  "log": {
+    "bytes": 37529,
+    "path": "results/infaro_sat_staged_20261024/generated/EYE_A_CP.log",
+    "sha256": "49c9fa1535fca21f63abf48c57a5f28b80cce75d69ec1561de8e579eb4185964"
+  },
+  "maps": "A",
+  "necessary_condition_only": true,
+  "original_key_gate": "unchanged",
+  "response": "CpSolverResponse summary:\nstatus: UNKNOWN\nobjective: 0\nbest_bound: 0\nintegers: 38652\nbooleans: 64717\nconflicts: 2228\nbranches: 516854\npropagations: 31980200\ninteger_propagations: 3574906\nrestarts: 2\nlp_iterations: 132674\nwalltime: 601.275\nusertime: 601.275\ndeterministic_time: 539.45\ngap_integral: 0\n",
+  "solve_wall_seconds": 601.2810000000172,
+  "solver_limit_seconds": 600.0,
+  "solver_version": "9.15.6755",
+  "stage": "A",
+  "verdict": "TIMEOUT",
+  "workers": 8
+}

@@ -1,0 +1,46 @@
+{
+  "assignment_count": "UNKNOWN",
+  "build_wall_seconds": 0.9839999999967404,
+  "cp_status": "UNKNOWN",
+  "encoding": {
+    "action_groups": 229,
+    "capacity": 30,
+    "common_first_action_gauge_removed": true,
+    "cut_bank_encoding": "strictly sorted extended bank and element selectors",
+    "events": 420,
+    "explicit_table": false,
+    "general_H": false,
+    "live_equations": 11002,
+    "model_stats": "satisfaction model '': (model_fingerprint: 0x46d13aa48284c8a5)\n#Variables: 66'260 (44'608 primary variables)\n  - 44'008 Booleans in [0,1]\n  - 229 in [0,29]\n  - 22'023 in [0,82]\n#kAllDiff: 2\n#kAtMostOne: 11'002 (#literals: 22'004)\n#kElement: 229\n#kLinear1: 33'007 (#enforced: 33'006 #multi: 11'002)\n#kLinear2: 29\n#kLinear3: 132\n#kLinearN: 21'872 (#terms: 120'009)\n#kTable: 30",
+    "n": 83,
+    "normalized_root_node": 1,
+    "root_labels": 83,
+    "search": "automatic eight-worker portfolio",
+    "suffix_unions": 153,
+    "trie_nodes": 354
+  },
+  "formula": {
+    "bytes": 10355643,
+    "path": "results/infaro_sat_staged_20261024/generated/EYE_ALL_CP.pbtxt",
+    "sha256": "ebfa3b9af0eecec0b567a26190c438713cb939267adc4cf27ccfd63cbcd5d3bf"
+  },
+  "input": {
+    "bytes": 10593,
+    "sha256": "7515923b346385673682cf0002aca486b622d7fb29dcb96b4f3dde8e16da2aea"
+  },
+  "log": {
+    "bytes": 43551,
+    "path": "results/infaro_sat_staged_20261024/generated/EYE_ALL_CP.log",
+    "sha256": "d467c9388939bf12bc0f445315b076384bac8122a16ecef9343fbb96015422d6"
+  },
+  "maps": "ABCDE",
+  "necessary_condition_only": true,
+  "original_key_gate": "unchanged",
+  "response": "CpSolverResponse summary:\nstatus: UNKNOWN\nobjective: 0\nbest_bound: 0\nintegers: 65517\nbooleans: 99630\nconflicts: 950\nbranches: 737728\npropagations: 30217466\ninteger_propagations: 4582389\nrestarts: 2\nlp_iterations: 144596\nwalltime: 902.119\nusertime: 902.119\ndeterministic_time: 2791.51\ngap_integral: 0\n",
+  "solve_wall_seconds": 902.1399999999558,
+  "solver_limit_seconds": 900.0,
+  "solver_version": "9.15.6755",
+  "stage": "all",
+  "verdict": "TIMEOUT",
+  "workers": 8
+}
