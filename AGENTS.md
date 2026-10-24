@@ -1,3 +1,26 @@
+# Closed partial: RNG-seeded decks, October 24, 2026.
+
+Owner/orchestrator-authorized four-hour Tier 1. Start 18:34:21 UTC; hard
+deadline 22:34:21 UTC. The wall limit was missed: Windows records an Application
+API sleep 21:11:26..23:34:49 UTC; requester unidentified. Guarded work stops on
+resume; no unfinished search or cap replay is restarted. One late5,104-seed
+packet is excluded. Metadata/documentation/checks/commit closeout only follows.
+In-window receipts cover 21,338,163,324 seed-setting executions /
+6,589,891,902,924 declared seed/bank settings. Only 1,891/2,268 cells
+have complete ranges; 0 confirmed opening survivors/full target outputs, 113
+opening cases remain UNKNOWN. Complete XGAK/cheap cells have 1,053,681/16,781,001
+numeric seeds. All 102 independent full-range plants pass 918 re-encryptions.
+The 50-stream initial-deck audit finds0 matches to 18 historical literal decks.
+Exact ranges/rates, corrections and timing are in notes/RNG_SEEDED_DECKS_20261024.md.
+No unconstrained key fit or original-key gate credit/change occurred. Historical
+sources/receipts remain unchanged; new programs/bulk/source versions stay ignored
+with hashes. No private fixture, historical answer, game process, Steam login,
+login-dependent download, contact or external post occurred. Stop after required
+documentation/map checks, artifact budget, commit and push.
+Single proposed next agent-only task: Resume only the unfinished frozen RNG menu after an absolute-UTC/suspend deadline preflight.
+It requires new owner/orchestrator direction; do not restart here. Contact remains
+ruled out and sparse width-one remains retired.
+
 # Completed: developer save passphrases, October 24, 2026.
 
 Owner/orchestrator-authorized three-hour Tier 1. Start17:34:18 UTC; hard

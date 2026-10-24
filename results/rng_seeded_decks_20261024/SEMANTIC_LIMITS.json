@@ -1,0 +1,12 @@
+{
+  "first_symbol_condition": {
+    "input": "data/derived/messages.json, already-exposed canonical readout",
+    "c1": {"east1": 66, "east4": 66},
+    "c16": {"east1": 81, "east4": 68},
+    "proof": "A single common reset deck with fixed-top before-update emission gives c_first=D0[0] independently of the plaintext letter. The unequal c16 labels81 and68 exclude this common-body-reset/before-top combination for every seed and deck. The c1 first labels agree, so this necessary check does not reject header-carried before-top timing.",
+    "scope": "Declared common reset, common numeric label deck, no message-specific IV/c0 cut/outer relabeling. Shared-class letter-dependent read sites are not fixed-top reads. This is a post-target bookkeeping observation, not a fresh held-out prediction or general deck exclusion. Numeric before/body trials remain in execution totals and are not independent evidence."
+  },
+  "path_multiplicity": "The native full decoder saturates compatible plaintext-path multiplicity at UINT64_MAX. That is a lower bound when saturated, not an exact arbitrary-size count. Existence, witnesses, seed retention and opening filtering do not use that multiplicity. There are no confirmed full target candidates; no saturated target path count is used to claim a recovery.",
+  "cap_semantics": "Initial4096-node path caps are UNKNOWN until replayed; exact83-card state merging changes search representation only. Later primary coverage can use the merged fallback directly. Replayed numeric settings get zero new coverage credit.",
+  "coverage_semantics": "Counts distinguish literal seed executions, seed/bank settings, and distinct numeric seeds per cell. Neither seed-setting count is a claim of distinct effective keys or nine full-message decryptions."
+}

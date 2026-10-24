@@ -1,0 +1,53 @@
+{
+  "utc": "2026-10-24T23:53:27.417306+00:00",
+  "commands": [
+    {
+      "command": [
+        "C:\\Users\\Vycto\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/build_research_map.py"
+      ],
+      "start": "2026-10-24T23:53:25.947043+00:00",
+      "finish": "2026-10-24T23:53:26.690214+00:00",
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_research_map.cjs"
+      ],
+      "start": "2026-10-24T23:53:26.690214+00:00",
+      "finish": "2026-10-24T23:53:26.991053+00:00",
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "C:\\Users\\Vycto\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-m",
+        "py_compile",
+        "scripts/rng_seeded_decks_20261024.py"
+      ],
+      "start": "2026-10-24T23:53:26.991053+00:00",
+      "finish": "2026-10-24T23:53:27.272675+00:00",
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "start": "2026-10-24T23:53:27.272675+00:00",
+      "finish": "2026-10-24T23:53:27.416769+00:00",
+      "exit_code": 0
+    }
+  ],
+  "log": {
+    "path": "results/rng_seeded_decks_20261024/generated/repository_checks.log",
+    "bytes": 1618,
+    "sha256": "caca6519e2dabc8ffa29b8735d423e639940a6340faf96fb0a458ccf70c1992b"
+  },
+  "staged_checks": "After staging, run git diff --cached --check and python scripts/check_artifact_budget.py. No budget PASS is inferred before those commands execute.",
+  "scope": "Required repository/documentation checks only; no unrelated experiment suite or private input."
+}

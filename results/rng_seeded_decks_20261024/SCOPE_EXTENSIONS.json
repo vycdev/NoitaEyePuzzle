@@ -1,0 +1,22 @@
+{
+  "purpose": "Explicit additional public-source/geometry/verification reads during the authorized RNG task; no private fixture, truth or broad raw/results scan.",
+  "read_allowlist_additions": [
+    "notes/EYES_AS_SEED_20261023.md",
+    "notes/SOURCES.md",
+    "notes/COMPLETION_AUDIT.md",
+    "notes/MECHANISM_SOURCES.md",
+    "notes/TYPOGRAPHY_AND_RENDER_TRACE_20261024.md",
+    "results/eyes_as_seed_20261023/TOOLCHAIN.json",
+    "data/derived/source_audit.json",
+    "scripts/eyes_as_seed.py",
+    "scripts/prose_vs_command_streams_20261024.py",
+    "scripts/build_research_map.py",
+    "scripts/check_artifact_budget.py",
+    "tests/test_research_map.cjs",
+    "README.md",
+    ".gitignore"
+  ],
+  "public_setup": "Primary RNG source text and test vectors at the exact URLs in SOURCES.json; installed Clang/MSVC/Windows SDK headers and runtime APIs. Downloaded reference source mains/build scripts are not executed.",
+  "own_outputs": "All files beneath results/rng_seeded_decks_20261024 and the two new RNG scripts may be read for review, reproducibility, counts and manifests.",
+  "calibration_scope_correction": "Actual c1 shared prefixes are24/20; after the fifteen-symbol header the c16 bodies share9/5. The prospective body controls copied24/20 plaintext symbols. Corrected geometry checks are supplementary and do not alter target cipher settings or original-key gate status."
+}

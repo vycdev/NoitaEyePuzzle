@@ -1,0 +1,38 @@
+{
+  "utc": "2026-10-24T19:03:07.861602+00:00",
+  "sources": [
+    {
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    },
+    {
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    }
+  ],
+  "model": {
+    "path": "results/rng_seeded_decks_20261024/generated/language_models.json",
+    "bytes": 1276703,
+    "sha256": "2961fae7d425816d3f1aeec9a647c7a12e5bde44ac9d8c4e9feb331edfbb366f"
+  },
+  "tests": [
+    {
+      "language": "EN",
+      "public_text_score": -2.3373179948877763,
+      "max_uniform_decoy": -4.968865750187354,
+      "decoys": 32,
+      "pass_": true
+    },
+    {
+      "language": "FI",
+      "public_text_score": -2.251426920986172,
+      "max_uniform_decoy": -4.69962733248328,
+      "decoys": 32,
+      "pass_": true
+    }
+  ],
+  "rule": "Add-one conditional bigram and trigram log probabilities over the same 30-character alphabet, weights exactly 1/2 and 1/2. Average over every original slot plus one terminal space; equal mean across nine messages under one fixed language.",
+  "scope": "Frozen historical add-one bigram/trigram scoring rule and corpora. Scores only rank opening survivors; no readability threshold fitted. Public-source sanity is not held-out language identification."
+}

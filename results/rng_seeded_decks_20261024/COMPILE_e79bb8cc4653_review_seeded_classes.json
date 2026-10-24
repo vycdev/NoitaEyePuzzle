@@ -1,0 +1,29 @@
+{
+  "start": "2026-10-24T20:38:43.532835+00:00",
+  "finish": "2026-10-24T20:38:53.757737+00:00",
+  "command": [
+    "C:/Program Files/LLVM/bin/clang++.exe",
+    "-std=c++20",
+    "-O3",
+    "-march=native",
+    "-ffp-contract=off",
+    "-DNOMINMAX",
+    "-DRESOLVE_AMBIGUITY",
+    "scripts/rng_seeded_decks_20261024.cpp",
+    "-o",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\rng_seeded_decks_20261024\\generated\\sweep_seeded_classes.exe"
+  ],
+  "compiler": "clang version 21.1.8\nTarget: x86_64-pc-windows-msvc\nThread model: posix\nInstalledDir: C:\\Program Files\\LLVM\\bin\n",
+  "stdout": "published MSVC/MT/LuaJIT states, native states, STL runtime comparisons PASS\n",
+  "source": {
+    "path": "scripts/rng_seeded_decks_20261024.cpp",
+    "bytes": 23767,
+    "sha256": "e79bb8cc46536333d6e6696d25a88177701ab6d8242eec5bf4ca9d6c08f7fbc4"
+  },
+  "executable": {
+    "path": "results/rng_seeded_decks_20261024/generated/sweep_seeded_classes.exe",
+    "bytes": 685056,
+    "sha256": "060daf6354c16228958f5169f2a02107342f03733db7079da7a75e12ff3073c8"
+  },
+  "timeout": 180
+}

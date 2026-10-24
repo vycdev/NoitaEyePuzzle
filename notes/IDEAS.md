@@ -1,3 +1,29 @@
+On October 24, 2026, we searched small numeric seeds for random number generators that construct changing card decks.
+Completed receipts cover 21,338,163,324 seed and recipe settings without a confirmed opening survivor or readable puzzle text.
+Only 1,891 of 2,268 cells have complete ranges, and 113 unresolved cases remain unknown.
+An application-requested system sleep overran the four-hour wall limit, so unfinished research was stopped and a late packet was excluded.
+The next proposed task checks suspend-safe deadlines before resuming only the unfinished frozen menu under new owner direction.
+
+## RNG-seeded decks - October 24 partial closeout
+
+Owner/orchestrator-authorized Tier 1; start **18:34:21 UTC**, deadline **22:34:21 UTC**. **UNCLEAR for unvisited/capped settings; no readable result in completed work.** [Report](RNG_SEEDED_DECKS_20261024.md), [summary](../results/rng_seeded_decks_20261024/SUMMARY.json), [tables](../results/rng_seeded_decks_20261024/TRIALS_INDEX.json), [timing](../results/rng_seeded_decks_20261024/TIMING_AUDIT.json), [verification](../results/rng_seeded_decks_20261024/VERIFICATION.json). One worker; compiled loops; no free key fitting/gate credit.
+
+| Tier 1 hypothesis | Expected observation/test | Result and numerical line |
+| --- | --- | --- |
+| Numeric seeds build XGAK letter permutations. | Both expansions, EN27/FI30, top timings, body/header frames; full 1,053,681-seed complete cells. | **NOTHING in executed settings/UNCLEAR unvisited:** 697,531,856 seed/settings; 0 confirmed openings. |
+| Three seeded class shuffles encode the letters. | Four fixed assignments plus seeded assignment in 17 standard streams; distinct seeded read sites. | **NOTHING executed/UNCLEAR unvisited:** 12,283,692,868 seed/settings; 0 openings. |
+| Seeded in-faro cut depths select letters. | Common seeded deck/cut bank, both alphabets/top timings/frames. | **NOTHING executed/UNCLEAR unvisited:** 5,571,292,400 seed/settings; 0 openings. |
+| Magician procedures use a seeded initial deck. | All 70 declarations/2,359 unique banks; full 16,781,001-seed complete cells. | **UNCLEAR:** 6,571,339,385,800 seed/bank settings; 0 confirmed openings, 113 unresolved cases. |
+| The finite seed pipeline can recover its own hypotheses. | Published vectors, independent index tests, all-bank plants and 102 full-range independent controls. | **Capability PASS:**102 planted seeds found, 918 physical re-encryptions; no Eye signal or gate credit. |
+
+Numerical line: **21,338,163,324 seed executions; 6,589,891,902,924 seed/bank settings; 1,891/2,268 complete cells; 1,826 initial caps/113 UNKNOWN; 0 confirmed openings/full target outputs/readings; 0 free fits/gate credit**.
+
+The prospective control geometry correction remains explicitly supplementary. Replays earn no extra coverage; native constructor/state and historical source checks pass. The Application API sleep lasts about 2h23m24s, and the four-hour wall requirement was missed despite idle inhibition. One 5,104-seed packet is quarantined; no research restarts after expiry. No private fixture, historical answer, game process, Steam login, login-dependent download, contact or external post occurred. Historical sources/receipts stay unchanged; generated bulk is ignored and hashed. Sparse width-one remains retired.
+
+Single proposed next agent-only task: **Resume only the unfinished frozen RNG menu after an absolute-UTC/suspend deadline preflight.** It requires new direction; do not start it here. Finish required checks, artifact budget, commit/push and stop.
+
+## Previous daily summary: developer save passphrases
+
 On October 24, 2026, we confirmed that the game encrypts saves using the first sixteen bytes of developer-written English phrases as an encryption key and starting counter.
 None of the 2,240 direct applications to puzzle byte representations produced printable or recognized structured output.
 The phrase and identifier variants received 8,066 supported single-key family combinations, 34,692 supported procedure recipe combinations and 12,168 paired-input settings without readable puzzle text.

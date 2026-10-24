@@ -1,0 +1,46 @@
+{
+  "utc": "2026-10-24T18:49:23.982640+00:00",
+  "RNGs": [
+    "MSVC rand/srand modulo",
+    "Lua 5.1 Windows MSVC rand scaled with rand()%RAND_MAX",
+    "MT19937 MSVC2019 modulo-rejection/std::shuffle forward",
+    "CPython int-seed MT/getrandbits rejection/random.shuffle",
+    "LuaJIT numeric-seed Tausworthe",
+    "Noita native world seed, SetRandomSeed(0,0)",
+    "MT19937 current MSVC uniform_int_distribution Lemire"
+  ],
+  "shuffle_variants": [
+    "standard library direction/default descending FY",
+    "descending FY inclusive",
+    "Sattolo j in [0,i)",
+    "skip final i=1 swap",
+    "naive full-range swaps",
+    "removal sampling including size1"
+  ],
+  "families": {
+    "XGAK": "Shuffle initial 83 labels; shuffle sites1..82; alphabet-ordered shuffled83 gather permutations; swap desired distinct site into Q[0]. Additional unconstrained independent-permutation cell preserves ambiguity.",
+    "shared_class": "Shuffle initial deck, three full gather shuffles in class order, shuffle83 read sites and take first A. Partitions: alphabet index mod3, three consecutive equal thirds, altar Qgreen/Qblue extended with extra letters/space in class2. Output before class update at letter read position.",
+    "in_faro": "Shuffle initial deck, shuffle83 cut depths and take first A; Q[p]=(H[(p+k)%83]-k)%83, H=in42. Distinct cut depths, colliding emissions retained.",
+    "magician": "Every historical 70-recipe/2359 distinct alphabet/action bank, with new seeded initial deck; exact old odd conventions/maps retained."
+  },
+  "alphabets": [
+    "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+    "ABCDEFGHIJKLMNOPQRSTUVWXYZ\u00c5\u00c4\u00d6 "
+  ],
+  "framing": [
+    "body16: discard c0..c15, common seeded body reset",
+    "carry1: c0 metadata; decode c1 forward; header15 state carried into body"
+  ],
+  "read_rule": "Top before/after update for XGAK/faro/magician; shared-class emits letter-dependent read site before its class shuffle. Before-top first observation checks D0[0], final action is unobserved.",
+  "filter": "Six openings: E1/W1/E2 first24 body symbols, E4/W4/E5 first20. Carry1 also requires all15 header symbols. Whole packet retained only if each selected prefix has a legal action path. Duplicate same-action letters merged; distinct actions branch with4096-node cap. Caps are UNKNOWN, never negative.",
+  "full": "Full nine-message decode of opening survivors; exact paths up to4096 states, aliases counted; score canonical witnesses with frozen equal-weight English/Finnish Kalevala bigram/trigram models; full text and ordinary re-encryption required for SIGNAL.",
+  "seed_ranges": {
+    "cheap": "[0,16777216)",
+    "full_XGAK": "[0,1048576)",
+    "extra": "All calendar days2015..2021:YYYYMMDD,DDMMYYYY,Unix days; memorable numbers/hex constants/endpoints/release Unix timestamps, exact list retained. Skip seeds already covered in each range."
+  },
+  "scheduling": "Benchmark first; prioritize all recipes for default shuffles before common variants. Every job has its own cap and deadline. Exact completed coverage reported, not intended ranges.",
+  "success": "Readable English or Finnish across several messages with exact ordinary re-encryption. Scores, short words, seed validity and calibration alone are not SIGNAL.",
+  "unknown_key_fits": 0,
+  "original_key_gate_credit": 0
+}

@@ -412,3 +412,8 @@ results/punctured_affine_rank_preflight_20261016/*.json -text
 
 # Preserve121's compact historical-retention metadata receipt.
 results/retained_other_cipher_text_20261016/*.json -text
+
+# Preserve pinned Windows-produced RNG closeout receipt bytes.
+results/rng_seeded_decks_20261024/TRIALS.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+results/rng_seeded_decks_20261024/LATE_PACKETS.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+results/rng_seeded_decks_20261024/TIMING_OS_EVENTS.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

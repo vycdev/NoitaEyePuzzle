@@ -1,0 +1,133 @@
+{
+  "window": {
+    "start_utc": "2026-10-24T18:34:21Z",
+    "hard_deadline_utc": "2026-10-24T22:34:21Z"
+  },
+  "authorization": "This records the expired owner's window, partially completed. A later reproduction requires new owner/orchestrator direction, a fresh owned output directory and newly declared start/deadline constants; do not reset the expired guard or overwrite historical receipts.",
+  "dependencies": [
+    "Windows x86_64",
+    "CPython3.12.10 standard library only",
+    "Clang21.1.8",
+    "MSVC14.44.35207 headers/libraries and Windows SDK",
+    "Retained scripts/noita_native_rng.py",
+    "Retained magician/class/scoring source and pinned public Kalevala corpora listed in SCOPE.json"
+  ],
+  "compile": "python -X utf8 scripts/rng_seeded_decks_20261024.py compile",
+  "compile_exact_flags": [
+    "-std=c++20",
+    "-O3",
+    "-march=native",
+    "-ffp-contract=off",
+    "-DNOMINMAX"
+  ],
+  "review_compile": "python -X utf8 scripts/rng_seeded_decks_20261024.py compile_review",
+  "review_additional_flag": "-DRESOLVE_AMBIGUITY",
+  "ordered_stages": [
+    "init",
+    "fetch",
+    "material",
+    "compile",
+    "vectors",
+    "calibrate",
+    "protocol",
+    "benchmark",
+    "index",
+    "coordinate",
+    "plan",
+    "batch",
+    "compile_review",
+    "calibrate_review",
+    "models",
+    "index_check",
+    "geometry_calibrate",
+    "large_calibrate",
+    "wiki_inventory",
+    "wiki_controls",
+    "large_wiki_calibrate",
+    "supplement_plan",
+    "supplement_batch",
+    "review_pending",
+    "collect",
+    "score",
+    "verify",
+    "partial_docs"
+  ],
+  "stage_command_template": "python -X utf8 scripts/rng_seeded_decks_20261024.py STAGE",
+  "auxiliary_stages": [
+    "aliases: exact declaration-to-bank mapping",
+    "deck_audit: compiled whole-deck comparison against historical literals, no ciphertext",
+    "status: incremental immutable-receipt monitoring",
+    "idle_guard: temporary system-sleep inhibition until generated/idle_guard.stop or hard deadline",
+    "manifest: hash owned ignored artifacts after computational jobs finish"
+  ],
+  "seeded_class_stages": [
+    "compile_seeded_classes",
+    "class_controls",
+    "class_plan",
+    "class_batch"
+  ],
+  "seeded_class_scope": "408 small-domain controls plus17 independent full-range controls precede68 additional standard-shuffle class-assignment cells. After the read-position permutation, draw one class0..2 per letter. Only a new partition==4 branch is added; earlier0..3 binaries remain frozen. FINAL_PLAN.json combines6804 primary jobs/2268 cells; the small shared benchmark prefixes add5 receipts, with no duplicated credit.",
+  "ordering": "Run dependencies sequentially and require success before releasing dependent stages. This run also overlapped native main, independent calibration and supplemental coordinate jobs; all have distinct owned packet/result names. Freeze the main C++ source/executable under generated/sweep_batch_frozen.cpp and sweep_batch_frozen.exe before editing the verifier. Detailed native argv, actual UTC and executable hash are in each ignored *.receipt.json and pinned by MANIFEST.json.",
+  "finite_settings": {
+    "initial_streams": "Seven RNG/range APIs x5 distinct shuffle declarations, MT2019 descending FY, and5 Noita streams at53296,16960 =41.",
+    "additional_streams": "Nine exact wiki coordinate pairs, standard Noita shuffle only =50 total.",
+    "cells": "44 alphabet/recipe/read/frame/class cells per stream =2200.",
+    "XGAK": "0<=seed<1048576 plus5104 frozen common extras and the separate source-world seed1249563923.",
+    "cheaper": "0<=seed<16777216 plus3784 frozen common extras and the separate source-world seed1249563923.",
+    "magician": "2359 unique banks from70 recipe declarations/45 numeric/name maps; full cross product is implicit in each magician cell.",
+    "source_world_seed": 1249563923,
+    "common_memorable_union": "SEEDS.json entries plus239847392 from COORDINATES.json; exact extra_* files are immutable once the initial batch starts.",
+    "control_seed_generators": [
+      "std::mt19937(20261024), modulo64 for all-bank controls",
+      "Python random.Random(202610241917) for independent full-range plant seeds/plaintexts",
+      "Python random.Random(202610241903) for independent physical triple-index checks",
+      "Python random.Random(202610241900) for public language-model sanity decoys"
+    ]
+  },
+  "limits": {
+    "native_job_seconds": 600,
+    "native_outer_seconds": 690,
+    "initial_opening_nodes": 4096,
+    "fallback_seconds": 2,
+    "fallback_states": 100000,
+    "fallback_nodes": 2000000,
+    "calibration_job_seconds": 240,
+    "calibration_outer_seconds": 250,
+    "compile_seconds": 180,
+    "index_build_seconds": 180,
+    "individual_vector_seconds": 10,
+    "final_reserved_seconds": 1800,
+    "native_threads_per_job": 16
+  },
+  "historical_attempts": "The final source reproduces the declared final encoders/search. It does not recreate failed launch times or label the corrected geometry as prospective. Frozen intermediate source/executable copies, exact hashes and diagnoses remain under generated/ and ATTEMPTS.json. Those local ignored artifacts are required to replay the historical chronology byte-for-byte; a fresh clone alone lacks them.",
+  "required_repository_checks": [
+    "python -X utf8 scripts/build_research_map.py",
+    "node tests/test_research_map.cjs",
+    "python -m py_compile scripts/rng_seeded_decks_20261024.py",
+    "git diff --check",
+    "git diff --cached --check",
+    "python scripts/check_artifact_budget.py"
+  ],
+  "not_run": [
+    "run_all.py",
+    "game executable",
+    "Steam/login-dependent downloads",
+    "private fixture or historical answer evaluator",
+    "community contact/posting"
+  ],
+  "partial_closeout": {
+    "wall_limit_met": false,
+    "timing_receipt": "TIMING_AUDIT.json",
+    "late_packets": "LATE_PACKETS.json",
+    "search_restarted": false,
+    "metadata_only_stages": [
+      "collect",
+      "score",
+      "verify",
+      "partial_docs",
+      "checks",
+      "manifest"
+    ],
+    "credit_rule": "Exclude packets with recorded finish after the original deadline; preserve unresolved caps as UNKNOWN. No claimed full-plan completion."
+  }
+}
