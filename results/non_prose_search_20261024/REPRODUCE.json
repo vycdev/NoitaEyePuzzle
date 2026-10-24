@@ -1,0 +1,75 @@
+{
+  "scope": "Regenerate only with a fresh owned output directory and new owner/orchestrator-authorized deadline. Never overwrite these receipts or bypass the expired guard. Source snapshots and hashes preserve the executed experiment.",
+  "python": "3.12.10; standard library only; no NumPy/Numba required for final run",
+  "ordered_commands": [
+    [
+      "python",
+      "-X",
+      "utf8",
+      "scripts/non_prose_search_20261024.py",
+      "prepare"
+    ],
+    [
+      "python",
+      "-X",
+      "utf8",
+      "-c",
+      "import sys; sys.path.insert(0,'scripts'); import non_prose_search_20261024 as r; r.save('SOURCE_AMENDMENT.json', {'sources':r.versions(),'actual_input_reads':0,'note':'fresh authorized source pin'})"
+    ],
+    [
+      "python",
+      "-X",
+      "utf8",
+      "scripts/non_prose_search_20261024.py",
+      "calibrate"
+    ],
+    [
+      "python",
+      "-X",
+      "utf8",
+      "scripts/non_prose_search_20261024.py",
+      "procedures"
+    ],
+    [
+      "python",
+      "-X",
+      "utf8",
+      "scripts/non_prose_search_20261024.py",
+      "dictionary"
+    ],
+    [
+      "python",
+      "-X",
+      "utf8",
+      "scripts/verify_non_prose_20261024.py"
+    ]
+  ],
+  "manual_closeout": "Read every above-threshold candidate and selected top displays; create READING.json. Regenerate the public audit examples using THRESHOLD_CONTROL_AUDIT.json seed/group entries. Run finalize_non_prose_20261024.py only once; it updates current brief/ledger and compacts the new bank table. Run final verification, build/test research map, manifest, stage and check artifact budget.",
+  "closeout_commands": [
+    [
+      "python",
+      "-X",
+      "utf8",
+      "scripts/finalize_non_prose_20261024.py"
+    ],
+    [
+      "python",
+      "scripts/build_research_map.py"
+    ],
+    [
+      "node",
+      "tests/test_research_map.cjs"
+    ],
+    [
+      "python",
+      "-X",
+      "utf8",
+      "scripts/non_prose_search_20261024.py",
+      "manifest"
+    ],
+    [
+      "python",
+      "scripts/check_artifact_budget.py"
+    ]
+  ]
+}

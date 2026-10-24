@@ -1,0 +1,65 @@
+{
+  "utc": "2026-10-24T17:06:25.374169+00:00",
+  "actual_input_reads": 0,
+  "protocol_sha256": "50f05222ea98aa8bffd96f44bee7488cd55c4ee4c01643cd3536d9d11b42f347",
+  "calibration_sha256": "d326ef2ae7a13a8bc8c26e6fb37de24fa712bf6f88e10c0ec7f83ec1cf863650",
+  "baseline_sha256": "de6c5b139080a7186370651c34d8bb727e6ba307600af4ffa678fc2a02dd07ca",
+  "sources": {
+    "scripts/non_prose_keyword_20261024.py": {
+      "sha256": "b22bf1ee0a03a80fe69e19c9dd355af6f42f310b5b76ffd6a09ecfec63fa90fb",
+      "bytes": 4638
+    },
+    "scripts/non_prose_search_20261024.py": {
+      "sha256": "8be01fd7caaf44594cf07f06cf3c37a4c7d7c471b26af8df276adab3a6fc8cc8",
+      "bytes": 31222
+    },
+    "scripts/non_prose_scorers_20261024.py": {
+      "sha256": "dfa585a33d75e929f568abdd55eb0ce5b31c48d4554062a14388c5b6fce0a0b4",
+      "bytes": 5001
+    },
+    "scripts/magician_procedures_20261024.py": {
+      "sha256": "a18d6b057efd7c08e06b2ecd67ca7b1bb5ff40a23695882ddc0596d7c8adfaf4",
+      "bytes": 27948
+    },
+    "scripts/elmsley_and_classic_20261024.py": {
+      "sha256": "6bc7ad6665f8ae625c0a0fce992a2ed6ce2642080c74f094eae2c60ec104c836",
+      "bytes": 24831
+    },
+    "scripts/dictionary_cipher_core.py": {
+      "sha256": "4aca2539afb028a1e531bce8cae01c1d3f7f3cd5424c3c1ab1d08aabe5163778",
+      "bytes": 16106
+    },
+    "scripts/card_trick_key_sweep.py": {
+      "sha256": "17f9a73e9bca57c3050a5753bff0fd36b253ecf9e054bf0273930ac704b38f67",
+      "bytes": 36356
+    },
+    "scripts/tier1_keyword_deck.py": {
+      "sha256": "dafb4551d1746e7c2e867855a4408b57c4ed77a0cefa32b7135ae8a40937953b",
+      "bytes": 22377
+    },
+    "scripts/tier1_keyword_xgak.py": {
+      "sha256": "6dec9296113c9c6afd9678bd06b4ea6fee294f2bf0c3e43fabec2782d633829c",
+      "bytes": 24886
+    },
+    "scripts/tier1_keyword_chaocipher.py": {
+      "sha256": "a6ebf095d3ee63dd193cb779bdc4dd563feb618330380dac1ea7a782c4c627f1",
+      "bytes": 27312
+    },
+    "scripts/tier1_solitaire83_cyclic.py": {
+      "sha256": "1cbb677ab28b0b36474d832839c0ba2f6ef5e6861f22b40d20c78d62f4921679",
+      "bytes": 27001
+    }
+  },
+  "thresholds": {
+    "D11": 98.89437135502924,
+    "D17": 99.02286136693215,
+    "HEX16": 23.494974138927244,
+    "EYE5": 5.0,
+    "BIN2": 13.181848734758082,
+    "CMD8": 5.0,
+    "CMD12": 5.229407976933099,
+    "CMD16": 47.32273392812865,
+    "EN27": 94.7048611211111
+  },
+  "rule": "Strictly greater than threshold in >=3 messages; score only forced prefix length>=48; retain/read every individual above threshold; no target-based tuning"
+}

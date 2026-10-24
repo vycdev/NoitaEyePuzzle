@@ -1025,9 +1025,9 @@
       "kind": "test",
       "status": "inconclusive",
       "rule": "A fixed shared key must decode complete bodies coherently and pass known-text calibration; readable fragments alone do not qualify.",
-      "observed": "Calibrated finite searches, including letters-only variants, found no verified Eye plaintext. Paired shuffled controls were retained.",
-      "limits": "Heuristic failure does not exclude either language or other stationary keys. The first eight bodies are reused data.",
-      "next": "Use a new structural prediction to justify another search; retain all candidate outcomes and controls.",
+      "observed": "Calibrated finite searches, including letters-only variants, found no verified Eye plaintext. Paired shuffled controls were retained. October 24 fixed literal non-prose searches add 16,702,488 configurations across nine alphabets, with no complete message or 48-symbol forced prefix.",
+      "limits": "Heuristic failure does not exclude either language or other stationary keys. The first eight bodies are reused data. Generic strict thresholds have zero planted digit-record power; the finite literal menu does not exclude non-prose plaintext or alter the original-key recovery gate.",
+      "next": "Use a new structural prediction to justify another search; retain all candidate outcomes and controls. Calibrate record-grammar thresholds separately on surviving public wrong-key and degenerate-output controls.",
       "evidence": [
         {
           "path": "notes/HOMOPHONIC_LANGUAGE_SEARCH.md",
@@ -1036,6 +1036,10 @@
         {
           "path": "notes/HOMOPHONIC_LETTERS_LANGUAGE_SEARCH.md",
           "label": "HOMOPHONIC LETTERS LANGUAGE SEARCH"
+        },
+        {
+          "path": "notes/NON_PROSE_SEARCH_20261024.md",
+          "label": "Non-prose literal searches and scorer limitations"
         }
       ],
       "description": "Unknown text scored as English or Finnish",

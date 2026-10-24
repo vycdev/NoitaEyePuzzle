@@ -1,0 +1,1702 @@
+{
+  "utc": "2026-10-24T17:01:01.414063+00:00",
+  "start": "2026-10-24T16:44:40Z",
+  "deadline": "2026-10-24T20:14:40+00:00",
+  "alphabets": {
+    "D11": "0123456789 ",
+    "D17": "0123456789 ,;:=+-",
+    "HEX16": "0123456789ABCDEF",
+    "EYE5": "UDLRC",
+    "BIN2": "01",
+    "CMD8": "MTUW01; ",
+    "CMD12": "MTUWSR0123; ",
+    "CMD16": "MTUWSR01234567; ",
+    "EN27": "ABCDEFGHIJKLMNOPQRSTUVWXYZ "
+  },
+  "eye_directions": "U up; D down; L left; R right; C center; local symbol names, no authenticated direction alphabet",
+  "command_roles": "M move; T turn; U use; W wait; S set; R read; digits operands; semicolon/SPACE separators; absent roles omitted exactly in smaller alphabets",
+  "scorers": [
+    "zlib_saving",
+    "lzma_saving",
+    "entropy1_deficit",
+    "entropy2_deficit",
+    "entropy3_deficit",
+    "repeat3",
+    "repeat6",
+    "longest_repeat",
+    "period",
+    "digit_records",
+    "coordinates",
+    "key_value",
+    "verb_object"
+  ],
+  "min_forced_symbols": 48,
+  "packet_rule": "At least three messages independently exceed frozen alphabet-specific max-feature threshold; ambiguous representative text never scored; before-read unobserved final symbol never scored",
+  "calibration": "Exact-length 48..136 uniform baselines; independent training and test seeds; null packets uniform, skew and histogram-shuffled structured source; wrong parameter/keyword decryptions from the same encoders and alphabets; thresholds max training third-highest message score, floor5; no post-test or post-Eye threshold changes",
+  "statistics": "Exploratory Tier1. Finite held-out empirical false-positive rates are not a millions-of-configurations familywise guarantee. A complete structured result needs re-encryption and human review. Controls are public seed-reproducible, not original-key recovery.",
+  "maps": [
+    "index",
+    "index+1"
+  ],
+  "recipes": {
+    "magician": [
+      "cut_left",
+      "cut_right",
+      "reverse_top",
+      "deal_bottom",
+      "fixed:in42",
+      "power:in42",
+      "cut_then:in42",
+      "then_cut:in42",
+      "conjugate:in42",
+      "opposite_conjugate:in42",
+      "fixed:out42",
+      "power:out42",
+      "cut_then:out42",
+      "then_cut:out42",
+      "conjugate:out42",
+      "opposite_conjugate:out42",
+      "fixed:in41",
+      "power:in41",
+      "cut_then:in41",
+      "then_cut:in41",
+      "conjugate:in41",
+      "opposite_conjugate:in41",
+      "fixed:out41",
+      "power:out41",
+      "cut_then:out41",
+      "then_cut:out41",
+      "conjugate:out41",
+      "opposite_conjugate:out41",
+      "fixed:monge_over",
+      "power:monge_over",
+      "cut_then:monge_over",
+      "then_cut:monge_over",
+      "conjugate:monge_over",
+      "opposite_conjugate:monge_over",
+      "fixed:monge_under",
+      "power:monge_under",
+      "cut_then:monge_under",
+      "then_cut:monge_under",
+      "conjugate:monge_under",
+      "opposite_conjugate:monge_under",
+      "fixed:milk",
+      "power:milk",
+      "cut_then:milk",
+      "then_cut:milk",
+      "conjugate:milk",
+      "opposite_conjugate:milk",
+      "fixed:down_under_stack",
+      "power:down_under_stack",
+      "cut_then:down_under_stack",
+      "then_cut:down_under_stack",
+      "conjugate:down_under_stack",
+      "opposite_conjugate:down_under_stack",
+      "fixed:down_under_queue",
+      "power:down_under_queue",
+      "cut_then:down_under_queue",
+      "then_cut:down_under_queue",
+      "conjugate:down_under_queue",
+      "opposite_conjugate:down_under_queue",
+      "fixed:under_down_stack",
+      "power:under_down_stack",
+      "cut_then:under_down_stack",
+      "then_cut:under_down_stack",
+      "conjugate:under_down_stack",
+      "opposite_conjugate:under_down_stack",
+      "fixed:under_down_queue",
+      "power:under_down_queue",
+      "cut_then:under_down_queue",
+      "then_cut:under_down_queue",
+      "conjugate:under_down_queue",
+      "opposite_conjugate:under_down_queue"
+    ],
+    "classic": [
+      "binary/top42/msb/minimal/send",
+      "binary/top42/msb/minimal/inverse",
+      "binary/top42/msb/zero_empty/send",
+      "binary/top42/msb/zero_empty/inverse",
+      "binary/top42/msb/seven/send",
+      "binary/top42/msb/seven/inverse",
+      "binary/top42/lsb/minimal/send",
+      "binary/top42/lsb/minimal/inverse",
+      "binary/top42/lsb/zero_empty/send",
+      "binary/top42/lsb/zero_empty/inverse",
+      "binary/top42/lsb/seven/send",
+      "binary/top42/lsb/seven/inverse",
+      "binary/bottom42/msb/minimal/send",
+      "binary/bottom42/msb/minimal/inverse",
+      "binary/bottom42/msb/zero_empty/send",
+      "binary/bottom42/msb/zero_empty/inverse",
+      "binary/bottom42/msb/seven/send",
+      "binary/bottom42/msb/seven/inverse",
+      "binary/bottom42/lsb/minimal/send",
+      "binary/bottom42/lsb/minimal/inverse",
+      "binary/bottom42/lsb/zero_empty/send",
+      "binary/bottom42/lsb/zero_empty/inverse",
+      "binary/bottom42/lsb/seven/send",
+      "binary/bottom42/lsb/seven/inverse",
+      "binary/fixed0/msb/minimal/send",
+      "binary/fixed0/msb/minimal/inverse",
+      "binary/fixed0/msb/zero_empty/send",
+      "binary/fixed0/msb/zero_empty/inverse",
+      "binary/fixed0/msb/seven/send",
+      "binary/fixed0/msb/seven/inverse",
+      "binary/fixed0/lsb/minimal/send",
+      "binary/fixed0/lsb/minimal/inverse",
+      "binary/fixed0/lsb/zero_empty/send",
+      "binary/fixed0/lsb/zero_empty/inverse",
+      "binary/fixed0/lsb/seven/send",
+      "binary/fixed0/lsb/seven/inverse",
+      "binary/fixed41/msb/minimal/send",
+      "binary/fixed41/msb/minimal/inverse",
+      "binary/fixed41/msb/zero_empty/send",
+      "binary/fixed41/msb/zero_empty/inverse",
+      "binary/fixed41/msb/seven/send",
+      "binary/fixed41/msb/seven/inverse",
+      "binary/fixed41/lsb/minimal/send",
+      "binary/fixed41/lsb/minimal/inverse",
+      "binary/fixed41/lsb/zero_empty/send",
+      "binary/fixed41/lsb/zero_empty/inverse",
+      "binary/fixed41/lsb/seven/send",
+      "binary/fixed41/lsb/seven/inverse",
+      "binary/fixed82/msb/minimal/send",
+      "binary/fixed82/msb/minimal/inverse",
+      "binary/fixed82/msb/zero_empty/send",
+      "binary/fixed82/msb/zero_empty/inverse",
+      "binary/fixed82/msb/seven/send",
+      "binary/fixed82/msb/seven/inverse",
+      "binary/fixed82/lsb/minimal/send",
+      "binary/fixed82/lsb/minimal/inverse",
+      "binary/fixed82/lsb/zero_empty/send",
+      "binary/fixed82/lsb/zero_empty/inverse",
+      "binary/fixed82/lsb/seven/send",
+      "binary/fixed82/lsb/seven/inverse",
+      "return/top42/OI",
+      "return/top42/IO",
+      "return/bottom42/OI",
+      "return/bottom42/IO",
+      "return/fixed0/OI",
+      "return/fixed0/IO",
+      "return/fixed41/OI",
+      "return/fixed41/IO",
+      "return/fixed82/OI",
+      "return/fixed82/IO",
+      "stay/0/in",
+      "stay/0/out",
+      "stay/41/in",
+      "stay/41/out",
+      "stay/82/in",
+      "stay/82/out",
+      "gil/41/top/top/fixed",
+      "gil/41/top/top/power",
+      "gil/41/top/top/cut_then",
+      "gil/41/top/top/then_cut",
+      "gil/41/top/top/conjugate",
+      "gil/41/top/top/opposite_conjugate",
+      "gil/41/top/bottom/fixed",
+      "gil/41/top/bottom/power",
+      "gil/41/top/bottom/cut_then",
+      "gil/41/top/bottom/then_cut",
+      "gil/41/top/bottom/conjugate",
+      "gil/41/top/bottom/opposite_conjugate",
+      "gil/41/bottom/top/fixed",
+      "gil/41/bottom/top/power",
+      "gil/41/bottom/top/cut_then",
+      "gil/41/bottom/top/then_cut",
+      "gil/41/bottom/top/conjugate",
+      "gil/41/bottom/top/opposite_conjugate",
+      "gil/41/bottom/bottom/fixed",
+      "gil/41/bottom/bottom/power",
+      "gil/41/bottom/bottom/cut_then",
+      "gil/41/bottom/bottom/then_cut",
+      "gil/41/bottom/bottom/conjugate",
+      "gil/41/bottom/bottom/opposite_conjugate",
+      "gil/42/top/top/fixed",
+      "gil/42/top/top/power",
+      "gil/42/top/top/cut_then",
+      "gil/42/top/top/then_cut",
+      "gil/42/top/top/conjugate",
+      "gil/42/top/top/opposite_conjugate",
+      "gil/42/top/bottom/fixed",
+      "gil/42/top/bottom/power",
+      "gil/42/top/bottom/cut_then",
+      "gil/42/top/bottom/then_cut",
+      "gil/42/top/bottom/conjugate",
+      "gil/42/top/bottom/opposite_conjugate",
+      "gil/42/bottom/top/fixed",
+      "gil/42/bottom/top/power",
+      "gil/42/bottom/top/cut_then",
+      "gil/42/bottom/top/then_cut",
+      "gil/42/bottom/top/conjugate",
+      "gil/42/bottom/top/opposite_conjugate",
+      "gil/42/bottom/bottom/fixed",
+      "gil/42/bottom/bottom/power",
+      "gil/42/bottom/bottom/cut_then",
+      "gil/42/bottom/bottom/then_cut",
+      "gil/42/bottom/bottom/conjugate",
+      "gil/42/bottom/bottom/opposite_conjugate",
+      "cato/cut_flip",
+      "cato/flip_cut",
+      "hummer/cut_flip",
+      "hummer/flip_cut"
+    ]
+  },
+  "material": {
+    "D11": {
+      "raw_declarations": 396,
+      "banks": 274,
+      "historical_banks": 0,
+      "unsupported": 4
+    },
+    "D17": {
+      "raw_declarations": 396,
+      "banks": 274,
+      "historical_banks": 0,
+      "unsupported": 4
+    },
+    "HEX16": {
+      "raw_declarations": 396,
+      "banks": 274,
+      "historical_banks": 0,
+      "unsupported": 4
+    },
+    "EYE5": {
+      "raw_declarations": 396,
+      "banks": 274,
+      "historical_banks": 0,
+      "unsupported": 4
+    },
+    "BIN2": {
+      "raw_declarations": 396,
+      "banks": 253,
+      "historical_banks": 0,
+      "unsupported": 4
+    },
+    "CMD8": {
+      "raw_declarations": 396,
+      "banks": 274,
+      "historical_banks": 0,
+      "unsupported": 4
+    },
+    "CMD12": {
+      "raw_declarations": 396,
+      "banks": 274,
+      "historical_banks": 0,
+      "unsupported": 4
+    },
+    "CMD16": {
+      "raw_declarations": 396,
+      "banks": 274,
+      "historical_banks": 0,
+      "unsupported": 4
+    },
+    "EN27": {
+      "raw_declarations": 396,
+      "banks": 274,
+      "historical_banks": 140,
+      "unsupported": 4
+    }
+  },
+  "decks": [
+    "ascending",
+    "descending",
+    "in42^1",
+    "in42^2",
+    "in42^3",
+    "in42^4",
+    "out42^1",
+    "out42^2",
+    "out42^3",
+    "out42^4",
+    "in41^1",
+    "in41^2",
+    "in41^3",
+    "in41^4",
+    "out41^1",
+    "out41^2",
+    "out41^3",
+    "out41^4"
+  ],
+  "slots": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82
+  ],
+  "timing": [
+    "after",
+    "before"
+  ],
+  "frames": [
+    "c0_metadata",
+    "c0_initial_left_cut"
+  ],
+  "historical_prefix_bound": {
+    "magician_procedures_20261024": {
+      "sha256": "cafadf67a3d3903fe8fb2ccfc94cb1a789305b45faeeb552d397997b457724d9",
+      "max_decoded": 15
+    },
+    "elmsley_and_classic_20261024": {
+      "sha256": "d1a7e3ed5bd62e4ce504b0c74e7a4259748fcf13c8924c99034f2cc0b58a6c65",
+      "max_decoded": 15
+    }
+  },
+  "keyword": {
+    "keys": 3000,
+    "order": "Alternate English/Finnish frequency lists, deduplicate, stop at3000",
+    "key_sources": {
+      "results/dictionary_key_sweep_20261023/generated/frequent_en.json": {
+        "sha256": "3a60061d3ba6f0670f60a59d156bd954a7903b58e918ac61d6c415b8f9f73c93",
+        "bytes": 51802
+      },
+      "results/dictionary_key_sweep_20261023/generated/frequent_fi.json": {
+        "sha256": "3e5ff2c2ce8bc70554bf27745903c0c54c29a932494904a007f396b497fc2002",
+        "bytes": 63505
+      }
+    },
+    "variants": [
+      {
+        "id": "K001",
+        "family": "cyclic_gak",
+        "cfg": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "numericmix",
+          "palette": "dense",
+          "sign": 1
+        }
+      },
+      {
+        "id": "K002",
+        "family": "cyclic_gak",
+        "cfg": [
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "numericmix",
+          "palette": "dense",
+          "sign": -1
+        }
+      },
+      {
+        "id": "K003",
+        "family": "cyclic_gak",
+        "cfg": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "numericmix",
+          "palette": "spread",
+          "sign": 1
+        }
+      },
+      {
+        "id": "K004",
+        "family": "cyclic_gak",
+        "cfg": [
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "numericmix",
+          "palette": "spread",
+          "sign": -1
+        }
+      },
+      {
+        "id": "K005",
+        "family": "cyclic_gak",
+        "cfg": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "columnar",
+          "palette": "dense",
+          "sign": 1
+        }
+      },
+      {
+        "id": "K006",
+        "family": "cyclic_gak",
+        "cfg": [
+          0,
+          1,
+          0,
+          -1,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "columnar",
+          "palette": "dense",
+          "sign": -1
+        }
+      },
+      {
+        "id": "K007",
+        "family": "cyclic_gak",
+        "cfg": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "columnar",
+          "palette": "spread",
+          "sign": 1
+        }
+      },
+      {
+        "id": "K008",
+        "family": "cyclic_gak",
+        "cfg": [
+          0,
+          1,
+          1,
+          -1,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "columnar",
+          "palette": "spread",
+          "sign": -1
+        }
+      },
+      {
+        "id": "K009",
+        "family": "fixed_insertion",
+        "cfg": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "numericmix",
+          "palette": "dense",
+          "depth": 0
+        }
+      },
+      {
+        "id": "K010",
+        "family": "fixed_insertion",
+        "cfg": [
+          1,
+          0,
+          0,
+          82,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "numericmix",
+          "palette": "dense",
+          "depth": 82
+        }
+      },
+      {
+        "id": "K011",
+        "family": "fixed_insertion",
+        "cfg": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "numericmix",
+          "palette": "spread",
+          "depth": 0
+        }
+      },
+      {
+        "id": "K012",
+        "family": "fixed_insertion",
+        "cfg": [
+          1,
+          0,
+          1,
+          82,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "numericmix",
+          "palette": "spread",
+          "depth": 82
+        }
+      },
+      {
+        "id": "K013",
+        "family": "fixed_insertion",
+        "cfg": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "columnar",
+          "palette": "dense",
+          "depth": 0
+        }
+      },
+      {
+        "id": "K014",
+        "family": "fixed_insertion",
+        "cfg": [
+          1,
+          1,
+          0,
+          82,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "columnar",
+          "palette": "dense",
+          "depth": 82
+        }
+      },
+      {
+        "id": "K015",
+        "family": "fixed_insertion",
+        "cfg": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "columnar",
+          "palette": "spread",
+          "depth": 0
+        }
+      },
+      {
+        "id": "K016",
+        "family": "fixed_insertion",
+        "cfg": [
+          1,
+          1,
+          1,
+          82,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "columnar",
+          "palette": "spread",
+          "depth": 82
+        }
+      },
+      {
+        "id": "K017",
+        "family": "keyword_xgak",
+        "cfg": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "numericmix",
+          "palette": "dense",
+          "bank": "unicode_sort"
+        }
+      },
+      {
+        "id": "K018",
+        "family": "keyword_xgak",
+        "cfg": [
+          2,
+          0,
+          0,
+          1,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "numericmix",
+          "palette": "dense",
+          "bank": "sha256_sort"
+        }
+      },
+      {
+        "id": "K019",
+        "family": "keyword_xgak",
+        "cfg": [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "numericmix",
+          "palette": "spread",
+          "bank": "unicode_sort"
+        }
+      },
+      {
+        "id": "K020",
+        "family": "keyword_xgak",
+        "cfg": [
+          2,
+          0,
+          1,
+          1,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "numericmix",
+          "palette": "spread",
+          "bank": "sha256_sort"
+        }
+      },
+      {
+        "id": "K021",
+        "family": "keyword_xgak",
+        "cfg": [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "columnar",
+          "palette": "dense",
+          "bank": "unicode_sort"
+        }
+      },
+      {
+        "id": "K022",
+        "family": "keyword_xgak",
+        "cfg": [
+          2,
+          1,
+          0,
+          1,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "columnar",
+          "palette": "dense",
+          "bank": "sha256_sort"
+        }
+      },
+      {
+        "id": "K023",
+        "family": "keyword_xgak",
+        "cfg": [
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "columnar",
+          "palette": "spread",
+          "bank": "unicode_sort"
+        }
+      },
+      {
+        "id": "K024",
+        "family": "keyword_xgak",
+        "cfg": [
+          2,
+          1,
+          1,
+          1,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "columnar",
+          "palette": "spread",
+          "bank": "sha256_sort"
+        }
+      },
+      {
+        "id": "K025",
+        "family": "chaocipher83",
+        "cfg": [
+          3,
+          0,
+          0,
+          0,
+          0,
+          41,
+          27,
+          0
+        ],
+        "variant": {
+          "left": "numericmix",
+          "right": "numericmix",
+          "nadir": 41
+        }
+      },
+      {
+        "id": "K026",
+        "family": "chaocipher83",
+        "cfg": [
+          3,
+          0,
+          0,
+          0,
+          0,
+          42,
+          27,
+          0
+        ],
+        "variant": {
+          "left": "numericmix",
+          "right": "numericmix",
+          "nadir": 42
+        }
+      },
+      {
+        "id": "K027",
+        "family": "chaocipher83",
+        "cfg": [
+          3,
+          0,
+          0,
+          0,
+          1,
+          41,
+          27,
+          0
+        ],
+        "variant": {
+          "left": "numericmix",
+          "right": "columnar",
+          "nadir": 41
+        }
+      },
+      {
+        "id": "K028",
+        "family": "chaocipher83",
+        "cfg": [
+          3,
+          0,
+          0,
+          0,
+          1,
+          42,
+          27,
+          0
+        ],
+        "variant": {
+          "left": "numericmix",
+          "right": "columnar",
+          "nadir": 42
+        }
+      },
+      {
+        "id": "K029",
+        "family": "chaocipher83",
+        "cfg": [
+          3,
+          0,
+          0,
+          1,
+          0,
+          41,
+          27,
+          0
+        ],
+        "variant": {
+          "left": "columnar",
+          "right": "numericmix",
+          "nadir": 41
+        }
+      },
+      {
+        "id": "K030",
+        "family": "chaocipher83",
+        "cfg": [
+          3,
+          0,
+          0,
+          1,
+          0,
+          42,
+          27,
+          0
+        ],
+        "variant": {
+          "left": "columnar",
+          "right": "numericmix",
+          "nadir": 42
+        }
+      },
+      {
+        "id": "K031",
+        "family": "chaocipher83",
+        "cfg": [
+          3,
+          0,
+          0,
+          1,
+          1,
+          41,
+          27,
+          0
+        ],
+        "variant": {
+          "left": "columnar",
+          "right": "columnar",
+          "nadir": 41
+        }
+      },
+      {
+        "id": "K032",
+        "family": "chaocipher83",
+        "cfg": [
+          3,
+          0,
+          0,
+          1,
+          1,
+          42,
+          27,
+          0
+        ],
+        "variant": {
+          "left": "columnar",
+          "right": "columnar",
+          "nadir": 42
+        }
+      },
+      {
+        "id": "K033",
+        "family": "solitaire83",
+        "cfg": [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "schedule",
+          "channel": "direct82"
+        }
+      },
+      {
+        "id": "K034",
+        "family": "solitaire83",
+        "cfg": [
+          4,
+          0,
+          0,
+          0,
+          1,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "schedule",
+          "channel": "gap82"
+        }
+      },
+      {
+        "id": "K035",
+        "family": "solitaire83",
+        "cfg": [
+          4,
+          0,
+          0,
+          1,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "numericmix_initial",
+          "channel": "direct82"
+        }
+      },
+      {
+        "id": "K036",
+        "family": "solitaire83",
+        "cfg": [
+          4,
+          0,
+          0,
+          1,
+          1,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "numericmix_initial",
+          "channel": "gap82"
+        }
+      },
+      {
+        "id": "K037",
+        "family": "faro_out_hold",
+        "cfg": [
+          9,
+          0,
+          0,
+          0,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "numericmix",
+          "palette": "dense",
+          "drive": "cyclic_letter"
+        }
+      },
+      {
+        "id": "K038",
+        "family": "faro_out_hold",
+        "cfg": [
+          9,
+          0,
+          0,
+          1,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "numericmix",
+          "palette": "dense",
+          "drive": "sum"
+        }
+      },
+      {
+        "id": "K039",
+        "family": "faro_out_hold",
+        "cfg": [
+          9,
+          0,
+          1,
+          0,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "numericmix",
+          "palette": "spread",
+          "drive": "cyclic_letter"
+        }
+      },
+      {
+        "id": "K040",
+        "family": "faro_out_hold",
+        "cfg": [
+          9,
+          0,
+          1,
+          1,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "numericmix",
+          "palette": "spread",
+          "drive": "sum"
+        }
+      },
+      {
+        "id": "K041",
+        "family": "faro_out_hold",
+        "cfg": [
+          9,
+          1,
+          0,
+          0,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "columnar",
+          "palette": "dense",
+          "drive": "cyclic_letter"
+        }
+      },
+      {
+        "id": "K042",
+        "family": "faro_out_hold",
+        "cfg": [
+          9,
+          1,
+          0,
+          1,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "columnar",
+          "palette": "dense",
+          "drive": "sum"
+        }
+      },
+      {
+        "id": "K043",
+        "family": "faro_out_hold",
+        "cfg": [
+          9,
+          1,
+          1,
+          0,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "columnar",
+          "palette": "spread",
+          "drive": "cyclic_letter"
+        }
+      },
+      {
+        "id": "K044",
+        "family": "faro_out_hold",
+        "cfg": [
+          9,
+          1,
+          1,
+          1,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "columnar",
+          "palette": "spread",
+          "drive": "sum"
+        }
+      },
+      {
+        "id": "K045",
+        "family": "faro_in_hold",
+        "cfg": [
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "numericmix",
+          "palette": "dense",
+          "drive": "cyclic_letter"
+        }
+      },
+      {
+        "id": "K046",
+        "family": "faro_in_hold",
+        "cfg": [
+          10,
+          0,
+          0,
+          1,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "numericmix",
+          "palette": "dense",
+          "drive": "sum"
+        }
+      },
+      {
+        "id": "K047",
+        "family": "faro_in_hold",
+        "cfg": [
+          10,
+          0,
+          1,
+          0,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "numericmix",
+          "palette": "spread",
+          "drive": "cyclic_letter"
+        }
+      },
+      {
+        "id": "K048",
+        "family": "faro_in_hold",
+        "cfg": [
+          10,
+          0,
+          1,
+          1,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "numericmix",
+          "palette": "spread",
+          "drive": "sum"
+        }
+      },
+      {
+        "id": "K049",
+        "family": "faro_in_hold",
+        "cfg": [
+          10,
+          1,
+          0,
+          0,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "columnar",
+          "palette": "dense",
+          "drive": "cyclic_letter"
+        }
+      },
+      {
+        "id": "K050",
+        "family": "faro_in_hold",
+        "cfg": [
+          10,
+          1,
+          0,
+          1,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "columnar",
+          "palette": "dense",
+          "drive": "sum"
+        }
+      },
+      {
+        "id": "K051",
+        "family": "faro_in_hold",
+        "cfg": [
+          10,
+          1,
+          1,
+          0,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "columnar",
+          "palette": "spread",
+          "drive": "cyclic_letter"
+        }
+      },
+      {
+        "id": "K052",
+        "family": "faro_in_hold",
+        "cfg": [
+          10,
+          1,
+          1,
+          1,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "columnar",
+          "palette": "spread",
+          "drive": "sum"
+        }
+      },
+      {
+        "id": "K053",
+        "family": "gilbreath_hold",
+        "cfg": [
+          11,
+          0,
+          0,
+          0,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "numericmix",
+          "palette": "dense",
+          "drive": "cyclic_letter"
+        }
+      },
+      {
+        "id": "K054",
+        "family": "gilbreath_hold",
+        "cfg": [
+          11,
+          0,
+          0,
+          1,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "numericmix",
+          "palette": "dense",
+          "drive": "sum"
+        }
+      },
+      {
+        "id": "K055",
+        "family": "gilbreath_hold",
+        "cfg": [
+          11,
+          0,
+          1,
+          0,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "numericmix",
+          "palette": "spread",
+          "drive": "cyclic_letter"
+        }
+      },
+      {
+        "id": "K056",
+        "family": "gilbreath_hold",
+        "cfg": [
+          11,
+          0,
+          1,
+          1,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "numericmix",
+          "palette": "spread",
+          "drive": "sum"
+        }
+      },
+      {
+        "id": "K057",
+        "family": "gilbreath_hold",
+        "cfg": [
+          11,
+          1,
+          0,
+          0,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "columnar",
+          "palette": "dense",
+          "drive": "cyclic_letter"
+        }
+      },
+      {
+        "id": "K058",
+        "family": "gilbreath_hold",
+        "cfg": [
+          11,
+          1,
+          0,
+          1,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "columnar",
+          "palette": "dense",
+          "drive": "sum"
+        }
+      },
+      {
+        "id": "K059",
+        "family": "gilbreath_hold",
+        "cfg": [
+          11,
+          1,
+          1,
+          0,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "columnar",
+          "palette": "spread",
+          "drive": "cyclic_letter"
+        }
+      },
+      {
+        "id": "K060",
+        "family": "gilbreath_hold",
+        "cfg": [
+          11,
+          1,
+          1,
+          1,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "columnar",
+          "palette": "spread",
+          "drive": "sum"
+        }
+      },
+      {
+        "id": "K061",
+        "family": "inverse_pull",
+        "cfg": [
+          12,
+          0,
+          0,
+          0,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "numericmix",
+          "palette": "dense"
+        }
+      },
+      {
+        "id": "K062",
+        "family": "inverse_pull",
+        "cfg": [
+          12,
+          0,
+          1,
+          0,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "numericmix",
+          "palette": "spread"
+        }
+      },
+      {
+        "id": "K063",
+        "family": "inverse_pull",
+        "cfg": [
+          12,
+          1,
+          0,
+          0,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "columnar",
+          "palette": "dense"
+        }
+      },
+      {
+        "id": "K064",
+        "family": "inverse_pull",
+        "cfg": [
+          12,
+          1,
+          1,
+          0,
+          0,
+          0,
+          27,
+          0
+        ],
+        "variant": {
+          "deck": "columnar",
+          "palette": "spread"
+        }
+      }
+    ],
+    "usage": "passphrase only, literal Unicode unchanged",
+    "frames": [
+      "c0_metadata",
+      "body16_cold_reset"
+    ],
+    "palette": "dense rank=index+1; spread=1+floor(81*index/(m-1)); same83-card carrier; no modulo folding of invalid slots",
+    "omitted": "Letter-specific class and LC4/Mirdek/Gromark constructors omitted rather than silently inventing a small-alphabet rule"
+  },
+  "sources": {
+    "scripts/non_prose_keyword_20261024.py": {
+      "sha256": "b22bf1ee0a03a80fe69e19c9dd355af6f42f310b5b76ffd6a09ecfec63fa90fb",
+      "bytes": 4638
+    },
+    "scripts/non_prose_search_20261024.py": {
+      "sha256": "63005f1b6b78fa0af8f1908b9584f661501b642326eaf6e507b0910544f09e8c",
+      "bytes": 31171
+    },
+    "scripts/non_prose_scorers_20261024.py": {
+      "sha256": "dfa585a33d75e929f568abdd55eb0ce5b31c48d4554062a14388c5b6fce0a0b4",
+      "bytes": 5001
+    },
+    "scripts/magician_procedures_20261024.py": {
+      "sha256": "a18d6b057efd7c08e06b2ecd67ca7b1bb5ff40a23695882ddc0596d7c8adfaf4",
+      "bytes": 27948
+    },
+    "scripts/elmsley_and_classic_20261024.py": {
+      "sha256": "6bc7ad6665f8ae625c0a0fce992a2ed6ce2642080c74f094eae2c60ec104c836",
+      "bytes": 24831
+    },
+    "scripts/dictionary_cipher_core.py": {
+      "sha256": "4aca2539afb028a1e531bce8cae01c1d3f7f3cd5424c3c1ab1d08aabe5163778",
+      "bytes": 16106
+    },
+    "scripts/card_trick_key_sweep.py": {
+      "sha256": "17f9a73e9bca57c3050a5753bff0fd36b253ecf9e054bf0273930ac704b38f67",
+      "bytes": 36356
+    },
+    "scripts/tier1_keyword_deck.py": {
+      "sha256": "dafb4551d1746e7c2e867855a4408b57c4ed77a0cefa32b7135ae8a40937953b",
+      "bytes": 22377
+    },
+    "scripts/tier1_keyword_xgak.py": {
+      "sha256": "6dec9296113c9c6afd9678bd06b4ea6fee294f2bf0c3e43fabec2782d633829c",
+      "bytes": 24886
+    },
+    "scripts/tier1_keyword_chaocipher.py": {
+      "sha256": "a6ebf095d3ee63dd193cb779bdc4dd563feb618330380dac1ea7a782c4c627f1",
+      "bytes": 27312
+    },
+    "scripts/tier1_solitaire83_cyclic.py": {
+      "sha256": "1cbb677ab28b0b36474d832839c0ba2f6ef5e6861f22b40d20c78d62f4921679",
+      "bytes": 27001
+    }
+  },
+  "actual_input_reads": 0
+}

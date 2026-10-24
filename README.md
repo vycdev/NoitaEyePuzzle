@@ -1,5 +1,9 @@
 # Noita Eye Messages
 
+**Unsolved; the October 24 non-prose search is complete.** The [report](notes/NON_PROSE_SEARCH_20261024.md) records 13,774,680 procedure and 2,927,808 keyword configurations across nine numeric, direction, binary, command and English alphabets. No complete message or scoreable forced prefix appeared. Pre-target scoring has 7/2,592 wrong-key alarms but 0..100% planted power, including zero digit-record power; this is a finite negative, not a non-prose exclusion. No unknown key was fitted and the original-key gate is unchanged. Next proposed task: separate record-grammar threshold calibration on surviving public wrong-key controls, after new direction.
+
+## Earlier October 24 prose versus command streams
+
 **Unsolved; the October 24 prose-versus-command comparison is complete.** The [report](notes/PROSE_VS_COMMAND_STREAMS_20261024.md) finds no preference for prose over commands in 11,520 public synthetic packets. Both have the same pooled joint compatibility under a legal shared-class deck; other encoder ensembles fail regardless of source. Held-out prose/command discrimination is 48.8–53.8%, so source identification remains weak; no plaintext or unknown key was recovered and the original-key gate is unchanged. Next proposed agent-only task: calibrate command/codeword/numeric-record scorers on public wrong-key decryptions, after new direction.
 
 ## Earlier October 24 Elmsley and classic principles

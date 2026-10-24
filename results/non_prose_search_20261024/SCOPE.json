@@ -1,0 +1,47 @@
+{
+  "start": "2026-10-24T16:44:40.000Z",
+  "deadline": "2026-10-24T20:14:40.000Z",
+  "baseline": "ad98b6e1689a803e7aafbc826b99c7b316062d8e",
+  "worker": "one worker; no delegation or concurrent implementation",
+  "owned_paths": [
+    "scripts/non_prose_scorers_20261024.py",
+    "scripts/non_prose_search_20261024.py",
+    "scripts/verify_non_prose_20261024.py",
+    "results/non_prose_search_20261024",
+    "notes/NON_PROSE_SEARCH_20261024.md",
+    "notes/IDEAS.md",
+    "README.md",
+    "AGENTS.md"
+  ],
+  "input_allowlist": [
+    "data/derived/messages.json (only after scorer lock; already exposed all nine)",
+    "scripts/magician_procedures_20261024.py",
+    "scripts/elmsley_and_classic_20261024.py",
+    "scripts/dictionary_cipher_core.py",
+    "scripts/card_trick_key_sweep.py",
+    "scripts/dictionary_fast_paths.py",
+    "scripts/dictionary_key_sweep.py",
+    "scripts/dictionary_word_sources.py",
+    "scripts/dictionary_manifest.py",
+    "results/magician_procedures_20261024/SUMMARY.json",
+    "results/elmsley_and_classic_20261024/SUMMARY.json",
+    "results/dictionary_key_sweep_20261023/generated/frequent_en.json",
+    "results/dictionary_key_sweep_20261023/generated/frequent_fi.json",
+    "results/dictionary_key_sweep_20261023/generated/deps (installed public dependencies only)",
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "notes/PROSE_VS_COMMAND_STREAMS_20261024.md",
+    "notes/MAGICIAN_PROCEDURES_20261024.md",
+    "notes/ELMSLEY_AND_CLASSIC_PRINCIPLES_20261024.md",
+    "notes/DICTIONARY_KEY_SWEEP_20261023.md"
+  ],
+  "safety": "No private fixture, historical answers, broad scratch/results/raw/truth searches, unknown-key fit, stopped-solver restart, gate change/credit, game process, download, login, contact or external post. Preserve historical files. Git push requested for closeout.",
+  "timeouts": {
+    "prepare": 900,
+    "calibrate": 2700,
+    "magician_sweep": 3300,
+    "dictionary_sweep": 2700,
+    "verify": 600,
+    "closeout_checks": 120
+  }
+}

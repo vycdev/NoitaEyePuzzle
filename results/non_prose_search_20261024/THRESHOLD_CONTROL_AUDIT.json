@@ -1,0 +1,89 @@
+{
+  "utc": "2026-10-24T17:21:37.341Z",
+  "scope": "Three pre-target training examples regenerated after search launch using public controls only; no threshold/feature/target change",
+  "examples": [
+    {
+      "alphabet": "D11",
+      "seed": 20261025701029,
+      "group": "classic",
+      "bank": "B0141",
+      "wrong_bank": "B0261",
+      "counts": {
+        "COMPLETE": 9
+      },
+      "score": 98.89437134502924,
+      "training_score": 98.89437134502924,
+      "exact_true_messages": 0,
+      "winning_features": [
+        "repeat6",
+        "repeat6",
+        "repeat6",
+        "repeat6",
+        "repeat6",
+        "repeat6",
+        "repeat6",
+        "repeat6",
+        "repeat6"
+      ],
+      "wrong_output": "all zero symbols in all nine messages"
+    },
+    {
+      "alphabet": "D17",
+      "seed": 20261025710074,
+      "group": "magician",
+      "bank": "B0433",
+      "wrong_bank": "B0465",
+      "counts": {
+        "COMPLETE": 9
+      },
+      "score": 99.02286135693215,
+      "training_score": 99.02286135693215,
+      "exact_true_messages": 0,
+      "winning_features": [
+        "repeat6",
+        "repeat6",
+        "repeat6",
+        "repeat6",
+        "repeat6",
+        "repeat6",
+        "repeat6",
+        "repeat6",
+        "repeat6"
+      ],
+      "wrong_output": "all SPACE in all nine messages"
+    },
+    {
+      "alphabet": "EN27",
+      "seed": 20261025781026,
+      "group": "classic",
+      "bank": "B2278",
+      "wrong_bank": "B2404",
+      "counts": {
+        "HALT": 5,
+        "COMPLETE": 4
+      },
+      "score": 94.7048611111111,
+      "training_score": 94.7048611111111,
+      "exact_true_messages": 0,
+      "winning_features": [
+        null,
+        null,
+        null,
+        "repeat6",
+        null,
+        "repeat6",
+        "repeat6",
+        "repeat6",
+        null
+      ],
+      "wrong_output": "periodic codewords in four complete messages; five shorter halts"
+    }
+  ],
+  "full_audit": {
+    "path": "generated/THRESHOLD_CONTROL_AUDIT.json",
+    "bytes": 7813,
+    "sha256": "0bfd600003a215672d03bf37bf65f9e3ad2d8409d7a33b916015ba08b79f5e58"
+  },
+  "regeneration": "For each example call non_prose_search_20261024.wrong_packet(alphabet, group, seed); score against generated/BASELINES.pkl using the frozen non_prose_scorers_20261024.packet_score. No Eye input read by this regeneration.",
+  "interpretation": "High repeat6 standardized scores from structured wrong-key output poison a single max-feature threshold. Retain the measured zero power; calibrate feature/grammar thresholds separately on fresh public controls."
+}

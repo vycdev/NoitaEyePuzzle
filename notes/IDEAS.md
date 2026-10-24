@@ -1,3 +1,29 @@
+On October 24, 2026, we tested numeric, direction, binary and command plaintexts alongside English letters using generic structure scores.
+We checked 13,774,680 fixed procedure settings and 2,927,808 keyword settings across nine declared alphabets.
+No complete message or structured non-prose plaintext appeared, and all forced prefixes were too short for the declared score.
+Public wrong-key controls produced seven false alarms, while strict thresholds missed all planted digit records, so this does not rule out non-prose messages.
+The next proposed task calibrates separate record-grammar thresholds using public wrong-key and degenerate-output controls.
+
+## Non-prose searches and generic scoring - October 24
+
+Owner/orchestrator-authorized Tier 1; start **16:44:40 UTC**, hard deadline **20:14:40 UTC**. [Report](NON_PROSE_SEARCH_20261024.md), [protocol](../results/non_prose_search_20261024/PROTOCOL.json), [pre-target correction](../results/non_prose_search_20261024/SOURCE_AMENDMENT.json), [calibration](../results/non_prose_search_20261024/CALIBRATION.json), [locked thresholds](../results/non_prose_search_20261024/SCORER_LOCK.json), [totals](../results/non_prose_search_20261024/TOTALS.json), [audit](../results/non_prose_search_20261024/VERIFICATION.json). One worker; no delegation, unknown-key fit or original-key gate credit/change.
+
+| Tier 1 hypothesis | Expected observation and test | Verdict |
+| --- | --- | --- |
+| Generic structure scores detect non-prose plaintext. | Pre-Eye exact-length baselines, wrong-key false-positive and held-out planted-power controls; lock thresholds. | **UNCLEAR:** 7/2,592 wrong-key alarms, only 18 eligible survivors; 852/1,824 plant detections; 0..100% by cell, zero digit-record power. |
+| Magician/classic procedures use non-letter plaintext. | Index/index+1 maps, nine alphabets, inherited decks/read/reset/framing; structured long forced output in three messages. | **NOTHING:** 13,774,680 configurations /12,137,256 numerical decodes; 6,485,472 structural passes; 0 complete, eligible, above-threshold or capped target messages. |
+| Frequent literal keyword decks reveal non-prose messages. | 3,000 ordered keys, 64 existing variants, nine alphabets/two frames; exact aliases/constructors retained. | **NOTHING:** 2,927,808 executions /3,456,000 declarations; 0 complete, eligible or above-threshold messages; nine mechanisms only. |
+
+Numerical line: **16,702,488 alphabet/configurations /150,322,392 message trials; nine alphabets; 13/13 longest forced procedure/keyword prefixes; 0 complete/above-threshold messages; 7/2,592 wrong-key alarms; 0/2,304 full-length null alarms; 852/1,824 planted detections;0 fits/gate credit**.
+
+Procedure counts per alphabet are 1,637,424 except binary 1,511,928 and English 800,784; 836,640 exact historical English settings are skipped by their short-prefix receipt. Each keyword alphabet receives 325,312 settings after 40,280 aliases/18,408 unsupported declarations. All 810 displays are read without structured plaintext. Finite menu only; digit/separator power is zero and conditional survivor alarms are 7/18. Constant/periodic wrong-key outputs can dominate a shared threshold.
+
+The inaccessible dependency cache/blocked public download and pre-target unique-capped-prefix assertion failure are preserved. The assertion repair leaves decoder/features/threshold rule unchanged; fresh final control packets precede target. Bulk banks, keys, controls, displays and source versions stay ignored with hashes. No private fixture, historical answer, game process, Steam login, completed dependency download, contact or external post occurred. The sparse width-one proposal remains retired.
+
+Single proposed next agent-only task: **Calibrate separate record-grammar thresholds on surviving wrong-key decryptions, including constant-output and structure-preserving controls.** It requires new owner/orchestrator direction; do not start it here.
+
+## Previous daily summary: prose versus command streams
+
 On October 24, 2026, we compared public English and Finnish prose with command streams, codewords, numbers and random controls under four stateful encoders.
 The joint measurements covered 11,520 nine-message packets, and they did not favour prose over commands.
 A legal shared-class deck produced compatible structural summaries for every tested source type, while the other three encoder ensembles disagreed with the puzzle regardless of source.

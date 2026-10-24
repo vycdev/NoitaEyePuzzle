@@ -1,3 +1,27 @@
+# Completed: non-prose alphabets and generic scorers, October 24, 2026.
+
+Owner/orchestrator-authorized 3.5-hour Tier 1. Start 16:44:40 UTC; hard
+deadline 20:14:40 UTC. Locked public calibration has 7/2,592 wrong-key
+alarms, with only 18 packets yielding three scoreable prefixes. Plant power
+ranges 0..100%, including zero for digit-record alphabets; constant/periodic
+wrong-key outputs expose a material scorer limit. All 13,774,680 procedure
+and 2,927,808 keyword configurations finish with zero complete messages,
+scoreable prefixes, above-threshold candidates or target decode caps.
+Longest forced prefixes are 13/13. Exact historical English repeats and
+internal aliases are skipped; selected displays and independent checks pass.
+Exact scope, framing, corrections and limits are in
+notes/NON_PROSE_SEARCH_20261024.md and compact receipts. No unknown-key fit
+or original-key gate credit/change occurred. Historical notes/sources/receipts
+remain unchanged; new banks, keys, controls, displays and source versions
+stay ignored with hashes. No private fixture, historical answer contents,
+game process, Steam login, completed dependency download, contact or
+external post occurred. Stop after documentation/map checks, staged artifact
+budget, commit and push. Single proposed next agent-only task: separate
+record-grammar thresholds on surviving wrong-key decryptions, with constant-
+output and structure-preserving controls. It requires new owner/orchestrator
+direction; do not start here. Sparse width-one remains retired.
+Contact remains ruled out.
+
 # Completed: prose versus command streams, October 24, 2026.
 
 Owner/orchestrator-authorized three-hour Tier 1. Start 16:07:15 UTC; hard

@@ -1,0 +1,39 @@
+{
+  "utc": "2026-10-24T17:27:51.356Z",
+  "research_map_build": {
+    "command": [
+      "python",
+      "scripts/build_research_map.py"
+    ],
+    "status": "PASS",
+    "nodes": 223,
+    "routes": 7,
+    "scoped_exclusions": 67
+  },
+  "research_map_tests": {
+    "command": [
+      "node",
+      "tests/test_research_map.cjs"
+    ],
+    "status": "PASS",
+    "tests": 11,
+    "failures": 0
+  },
+  "independent_checks": [
+    "VERIFICATION.json",
+    "VERIFICATION_AFTER_COMPACTION.json"
+  ],
+  "report_links": {
+    "checked": 14,
+    "missing": 0
+  },
+  "daily_summary": {
+    "sentences": 5,
+    "plain_English": true
+  },
+  "git_diff_check": {
+    "status": "PASS"
+  },
+  "artifact_budget": "See ARTIFACT_BUDGET.json and final staged check output.",
+  "historical_preservation": "Only current brief, AGENTS/IDEAS, one existing map node and this task paths changed; historical report/source/receipt paths unchanged."
+}
