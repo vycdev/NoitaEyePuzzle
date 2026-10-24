@@ -504,3 +504,10 @@ redistributed. No Eye corpus, plaintext scoring, key recovery or ninth-message
 test was used. May Eye presence remains unknown. The chronology gap for this
 specific wand rule is closed; a connection to Eye encoding remains missing.
 No spell-name mapping or hidden-record permutation search follows from it.
+
+
+## October 24: editable records and bounded CPU rendering equivalence
+
+The [new source report](TYPOGRAPHY_AND_RENDER_TRACE_20261024.md) checks both local artwork archives and the missing downstream cell/raster semantics. No stored character or inscription label identifies the altered altar runes; six distinct PSDs contain one editable trailer slogan, unrelated to the target artwork. The native initializer, division, five glyphs, wrapper, row parser and alpha/clipped blitter are interpreted under explicit standard allocation/string/decimal contracts. All 150 packed pairs, 3,108 cells, 86 rows and nine complete CPU rasters match the retained reconstruction. This strengthens the earlier caller-only/copying result within those contracts; it does not verify complete native runtime output.
+
+Cell origins are x=12*column+6*(row modulo 2), y=6*row; digits 0..4 use the fixed centre/up/right/down/left bitmaps and ASCII5 breaks a row. No c0, fifteen-symbol header, triangle grouping, east/west flip or message-ID operation appears in the resolved renderer. Upstream placement still selects side by ID parity, and message ID selects its packed list. The stored raster order alone does not establish a cipher reading or triangle-digit order. Native texture/cache/sprite/virtual graphics implementations and the terrain gate/reachability remain **UNKNOWN**. No game process, unknown-key fit, original-key gate change/credit or external post occurred. Historical receipts are unchanged. [Compact trace and exact limits](../results/typography_render_trace_20261024/RENDER_SUMMARY.json).

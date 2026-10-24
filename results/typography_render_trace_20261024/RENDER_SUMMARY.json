@@ -1,0 +1,183 @@
+{
+  "status": "ALL_NINE_CPU_RASTERS_AND_CELLS_MATCH_WITH_DECLARED_RUNTIME_MODELS",
+  "executable_sha256": "c3c7d0c132033a8282ef4a6106f6f53e8bbf59cb991298eb309969b126c4e965",
+  "disassembler": {
+    "path": "C:/Program Files/LLVM/bin/llvm-objdump.exe",
+    "version": "21.1.8",
+    "sha256": "a3be577fb4ce2267477af45614d011c4b12a1e968aee4c8651ea22a3dc55091a"
+  },
+  "message_count": 9,
+  "packed_pairs": 150,
+  "cells": 3108,
+  "rows": 86,
+  "repository_trigram_readouts": 1036,
+  "instruction_steps": 4712511,
+  "distinct_interpreted_instruction_addresses": 1562,
+  "distinct_interpreted_instruction_bytes": 5929,
+  "all_actual_glyphs_unclipped": true,
+  "loaded_disassembly_bindings": [
+    {
+      "path": "results/historical_first_release_v1/generated/retail_initializer.asm",
+      "sha256": "f97aacb12e8c283ec5d7c1496b3567cfc7cb41641291df09b134841804acfe27",
+      "instruction_rows": 1112,
+      "bytes_rebound": 4609
+    },
+    {
+      "path": "results/historical_renderer_v1/generated/october_glyph_init.asm",
+      "sha256": "b968ecba6bd1458367be38baa951ecf99e83e3bc59274fb5f14bebd18cfe1c9f",
+      "instruction_rows": 173,
+      "bytes_rebound": 624
+    },
+    {
+      "path": "results/historical_renderer_v1/generated/october_string_parse.asm",
+      "sha256": "db95316ec9d87cd0af1c02d963044de922db09baf386f7b45d8d739d6668c22e",
+      "instruction_rows": 153,
+      "bytes_rebound": 368
+    },
+    {
+      "path": "results/historical_renderer_v1/generated/october_string_renderer.asm",
+      "sha256": "e95bc68e9735972a321f2a1a0ffa601ff7ebdf5dfad40b6cabc91fed8e748182",
+      "instruction_rows": 80,
+      "bytes_rebound": 256
+    },
+    {
+      "path": "results/typography_render_trace_20261024/generated/image_blit.asm",
+      "sha256": "9f8d0b760fbc135b90d1445d0c4ad329ffdb0370a460fff11c90a0e8735c0bfe",
+      "instruction_rows": 300,
+      "bytes_rebound": 790
+    },
+    {
+      "path": "results/typography_render_trace_20261024/generated/qword_vector.asm",
+      "sha256": "e0b462beb1e07a4ab6eb8878449657014960067083e27c6695f27901dee17486",
+      "instruction_rows": 108,
+      "bytes_rebound": 256
+    },
+    {
+      "path": "results/typography_render_trace_20261024/generated/image_vector.asm",
+      "sha256": "c555ac47b15de5259356b2cfac4a1bd99b48e4f72ea0555af0a5a79627f0e2cd",
+      "instruction_rows": 102,
+      "bytes_rebound": 256
+    },
+    {
+      "path": "results/typography_render_trace_20261024/generated/runtime_divide.asm",
+      "sha256": "c77093f91daff5991497e0087180a3f7409752d881c6d6f7b0b0ec26278bee30",
+      "instruction_rows": 122,
+      "bytes_rebound": 272
+    },
+    {
+      "path": "results/typography_render_trace_20261024/generated/image_construct.asm",
+      "sha256": "52011256a892ec13ca6ddb7cf8ef6b9f8a24b4f01bae2d682f63b2032d786f13",
+      "instruction_rows": 82,
+      "bytes_rebound": 224
+    },
+    {
+      "path": "results/typography_render_trace_20261024/generated/raster_submit.asm",
+      "sha256": "a6f5447864d24cc3b7c484abdf8c5f0eb9ebc92ac9071c7665bd7061f7f35dd1",
+      "instruction_rows": 199,
+      "bytes_rebound": 694
+    },
+    {
+      "path": "results/typography_render_trace_20261024/generated/integer_string.asm",
+      "sha256": "6c607aa1cac72845425360ba07285be8fdd4f6f1b222579d9539081903f11e59",
+      "instruction_rows": 48,
+      "bytes_rebound": 198
+    },
+    {
+      "path": "results/typography_render_trace_20261024/generated/qword_reserve.asm",
+      "sha256": "7614c6821d98a5d238ef654d6825cde89caec75190770653ac93cc7e4a6475d8",
+      "instruction_rows": 43,
+      "bytes_rebound": 112
+    },
+    {
+      "path": "results/typography_render_trace_20261024/generated/image_reserve.asm",
+      "sha256": "18232b286a419a24e84c30d5f7abcf9c5237e8ff107aaa1ea67ab1f844fb8669",
+      "instruction_rows": 64,
+      "bytes_rebound": 128
+    },
+    {
+      "path": "results/typography_render_trace_20261024/generated/image_reallocate.asm",
+      "sha256": "86b0dbb6c5b8b07450aab4c963c4d9740456a02a982ba2937f3365e42b2c5a2d",
+      "instruction_rows": 148,
+      "bytes_rebound": 384
+    },
+    {
+      "path": "results/typography_render_trace_20261024/generated/memset_thunk.asm",
+      "sha256": "0630086b67c325d0572d58f4082c8671bf3f5fc50a913217c64938300974c20d",
+      "instruction_rows": 11,
+      "bytes_rebound": 36
+    }
+  ],
+  "imports": {
+    "0xcd2214": "MSVCP120.dll!??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV01@H@Z",
+    "0xcd2318": "MSVCR120.dll!memset",
+    "0xcd24ec": "MSVCR120.dll!malloc",
+    "0xcd24f0": "MSVCR120.dll!free",
+    "0xcd24fc": "MSVCR120.dll!??2@YAPAXI@Z",
+    "0xcd2500": "MSVCR120.dll!??3@YAXPAX@Z"
+  },
+  "models": [
+    {
+      "address": "0x7a5a50",
+      "contract": "Grow qword-vector capacity; preserve existing 8-byte elements. Actual 0x792260 append is interpreted, including both low/high copies. Allocation size/capacity are abstracted."
+    },
+    {
+      "address": "0x7a59e0",
+      "contract": "Reserve five qwords; native 0x7921f0 initialization and encoded-word stores are interpreted. 0x7a59e0 source checks 5*8 allocation and vector fields."
+    },
+    {
+      "address": "0x7a7470",
+      "contract": "Allocate five 32-byte image objects. Native resize 0x7937f0 and zero-object constructor 0x84e660 are interpreted. Reserve/reallocate implementation was source-inspected for empty vector."
+    },
+    {
+      "address": "0x7fd7b0",
+      "contract": "Signed-int decimal formatting for only 0..5. Source calls imported MSVCP120 ostream insertion for int. Full locale/runtime implementation is not emulated."
+    },
+    {
+      "address": "0x437f70",
+      "contract": "Append full source string at offset0, requested length0xffffffff. MSVC small-string length/capacity/pointer convention is modelled."
+    },
+    {
+      "address": "0x79c1c0",
+      "contract": "Resize destination string to known length and fill0, before native reversal loop overwrites every byte."
+    },
+    {
+      "address": "0xc18b3e / 0xcd2318",
+      "contract": "Imported memset, verified thunk and PE import binding."
+    },
+    {
+      "address": "0xcd24ec / 0xcd24f0 / 0xcd2500",
+      "contract": "PE-bound malloc/free/operator delete, successful allocation only. No claim for out-of-memory/exception behavior."
+    },
+    {
+      "address": "0x5a7480",
+      "contract": "STOP after complete dimensions, raster bytes and world coordinates are known. No drawing behavior is assumed."
+    }
+  ],
+  "unknown_native": [
+    {
+      "address": "0x43e500",
+      "scope": "Upstream terrain gate and whole-engine reachability; inherited UNKNOWN, not executed."
+    },
+    {
+      "address": "0xbc9a90",
+      "scope": "Coordinate-derived name/cache lookup in submission; may skip texture creation. UNKNOWN."
+    },
+    {
+      "address": "0xe52010 virtual +0x1c and graphics methods +0x68,+0x84,+0x74",
+      "scope": "Device lookup/texture creation/configuration/upload; raster pointer and dimensions at call sites known, implementations UNKNOWN."
+    },
+    {
+      "address": "0xbc9750 and sprite virtual methods +0x04,+0x08,+0x4c; manager virtual +0x20",
+      "scope": "Sprite construction, queried extents, position and registration. Entire on-screen placement/transform/camera/runtime visibility UNKNOWN."
+    }
+  ],
+  "answers": {
+    "c0": "No special CPU rendering operation; all three marker eyes are ordinary cells. This supplies no cipher semantics.",
+    "first_15_symbols": "No header-length branch. Literal0xf values are MSVC inline string capacity, not fifteen trigrams.",
+    "triangles": "No native triangle grouping or base-five trigram conversion. Native serialization is row-major with ASCII5 row breaks and alternating horizontal offset.",
+    "east_west": "Placement caller selects side using ID parity. No orientation flip/reversal in resolved rendering slice.",
+    "message_ID": "Selects constant list only; ID is not passed to parser or raster submission.",
+    "reading_order": "Stored digit order becomes left-to-right/top-to-bottom raster cells. No code evidence selects a cipher traversal or digit significance within repository triangles."
+  },
+  "limits": "Conditional static equivalence at CPU cell/raster boundary under listed standard runtime contracts. It is not native whole-program execution, final GPU/on-screen equivalence, a verified decoder, or a proof of author intent."
+}

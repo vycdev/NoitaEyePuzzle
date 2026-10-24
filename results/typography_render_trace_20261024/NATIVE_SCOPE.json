@@ -1,0 +1,21 @@
+{
+  "start_utc": "2026-10-24T10:23:48.437Z",
+  "boundedness_deadline_utc": "2026-10-24T11:23:48.437Z",
+  "first_followups": [
+    {
+      "start": "0x5a7480",
+      "stop": "0x5a7740",
+      "role": "downstream raster submission"
+    },
+    {
+      "start": "0x801fe0",
+      "stop": "0x802300",
+      "role": "glyph image blit"
+    }
+  ],
+  "policy": "Follow only dataflow affecting glyph, row and draw coordinates; unbounded graphics calls remain UNKNOWN. Each disassembler 30 seconds, interpreter bounded instruction counts and watchdog.",
+  "bounded_preflight_utc": "2026-10-24T10:31:02.916Z",
+  "boundary": "Pinned initializer -> native unsigned divide -> decimal/string models -> renderer wrapper -> five native glyph rasters -> native row parser -> native alpha/clipped pixel blit. Stop at 0x5a7480 only when all raster bytes, dimensions and world-coordinate inputs are known. Cache/virtual graphics calls remain UNKNOWN.",
+  "result_utc": "2026-10-24T10:35:37.490Z",
+  "result": "Nine exact CPU cell/raster matches under explicit runtime models; graphics UNKNOWN. First-hour stop not triggered because resolved CPU slice was bounded at 10:31:02 UTC."
+}

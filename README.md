@@ -1,5 +1,9 @@
 # Noita Eye Messages
 
+**Unsolved; the October 24 typography and rendering task is complete.** The [report](notes/TYPOGRAPHY_AND_RENDER_TRACE_20261024.md) finds no stored labels for the altered altar runes; the only editable text is an unrelated trailer slogan. A bounded interpreter reproduces all 3,108 cells in all nine reconstructions under explicit standard library models. The resolved renderer draws rows without marker, header or triangle semantics; final graphics behavior remains UNKNOWN. No plaintext was recovered and the original-key gate is unchanged. The next proposed agent-only task is the certified sparse letter-code bound, requiring new direction. Stop after checks, artifact budget, commit and push.
+
+## Earlier October 24 source words and public code histories
+
 **Unsolved; the October 24 word-unit and public-history task is complete.** The [report](notes/WORD_UNITS_AND_CODE_HISTORY_20261024.md) finds zero full E1/W1 word/punctuation mask matches across 975,072 source starts, confirmed by an independent algorithm. No candidate reaches E2 or the all-nine tests. Six public repository histories supply 1,207 pre-October-2020 snapshots, including deleted/renamed files, but no identified Eye authoring encoder or reproduced Eye property. No plaintext was recovered; the original-key gate is unchanged. The next proposed agent-only task is the stored editable typography audit of existing local artwork, requiring new direction. Stop after checks, artifact budget, commit and push.
 
 ## Earlier October 24 lag-four and isomorph-precision task

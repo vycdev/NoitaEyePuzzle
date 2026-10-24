@@ -1,0 +1,54 @@
+{
+  "start_utc": "2026-10-24T10:19:07Z",
+  "hard_deadline_utc": "2026-10-24T13:49:07Z",
+  "part1_deadline_utc": "2026-10-24T11:04:07Z",
+  "one_agent": true,
+  "owned_paths": [
+    "scripts/typography_render_audit.py",
+    "results/typography_render_trace_20261024",
+    "notes/TYPOGRAPHY_AND_RENDER_TRACE_20261024.md",
+    "notes/IDEAS.md",
+    "notes/MECHANISM_SOURCES.md",
+    "README.md",
+    "AGENTS.md",
+    "data/research-map.json",
+    "scripts/eye_render_slice.py"
+  ],
+  "allowlist": {
+    "metadata": [
+      "two WAK indexes pinned by results/altar_glyph_identification_20261023/EXTRACTION.json",
+      "PNG immediate directory neighbours of data/biome_impl/altar_visual.png and data/particles/image_emitters/{animated_emitter_large,heart_effect,mana}.png",
+      "all WAK editable source files by extension, deduplicated before type-record inspection",
+      "installed data/fonts and data/biome_impl/trailer source siblings; no mods or account directories",
+      "PNG/font/atlas definitions in the named directories or concrete references to target artwork"
+    ],
+    "native": [
+      "pinned October release noita.exe, read-only PE mapping; never launched",
+      "previous initializer/renderer/placement disassembly exact named files",
+      "direct dataflow callees of 0x5a7740,0x5a79b0,0x5a7b20; first-hour boundedness stop",
+      "data/derived/messages.json, source_audit.json, trigrams.csv, ninji_render_function.c; scripts supplying reconstruction",
+      "results/game_assets.json: exact historical audit reference for the 150 pairs; source metadata inherited from audit_first_release_initializer.py, no fresh target"
+    ],
+    "forbidden": [
+      "private fixture",
+      "broad scratch/results/raw/truth recursion",
+      "game launch",
+      "unknown-key fit",
+      "external post/contact",
+      "Steam login or login-dependent download"
+    ]
+  },
+  "timeouts": {
+    "each_local_command_seconds": 30,
+    "metadata_script_seconds": 180,
+    "native_computation_seconds": 180,
+    "git_network_seconds": 60
+  },
+  "framing": "All-nine data already exposed; source rendering verification only, no cipher recovery or fresh holdout; original-key gate unchanged",
+  "preservation": "Historical scripts/receipts unchanged; native bytes, extracted assets and bulk cell/pixel logs only in ignored generated with hashes.",
+  "baseline_commit": "1183be9ad6cf5c121ebc077a9d3990f5fddcc9a8",
+  "metadata_complete_utc": "2026-10-24T10:31:02.915Z",
+  "metadata_final_inventory_utc": "2026-10-24T10:37:18.094Z",
+  "allowed_source_specification": "Adobe PSD primary specification only; no artwork/software payload acquired",
+  "runtime_model_note": "Standard allocation/string/decimal contracts are explicit. The native graphics slice is UNKNOWN beyond complete CPU raster inputs."
+}

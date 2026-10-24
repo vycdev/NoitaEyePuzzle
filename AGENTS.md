@@ -1,3 +1,28 @@
+# Completed: editable typography and native rendering slice, October 24, 2026.
+
+The owner/orchestrator authorized directions 7 and 11 within 3.5 wall-clock hours,
+with a 45-minute artwork cap and first-hour native boundedness stop.
+Start 10:19:07 UTC; hard deadline 13:49:07 UTC. The artwork pass inspects 466 PNGs,
+ten PSD entries/six distinct files/86 layers and eleven installed font definitions.
+The only editable type record is an unrelated trailer slogan; no stored inscription
+or character label identifies the seven altered altar runes. A byte-bound interpreter
+reproduces all 150 packed pairs, 3,108 cells/86 rows and nine CPU rasters under explicit
+standard allocation/string/decimal models. All 1,036 repository triangle readouts
+reproduce, but the renderer itself defines no triangle, c0 or header semantics and
+no east/west flip. Upstream side selection uses ID parity. Final native texture,
+cache, sprite, virtual graphics and reachability remain UNKNOWN; no complete live
+on-screen proof or plaintext is claimed. Exact source evidence, controls and limits
+are in notes/TYPOGRAPHY_AND_RENDER_TRACE_20261024.md and compact receipts.
+No unknown-key fit, original-key gate credit/change, private fixture, game process,
+Steam login, completed dependency download, contact or external post occurred.
+Historical scripts/receipts remain unchanged; metadata bulk, disassembly, cell logs
+and raster buffers stay ignored with hashes. Stop after documentation/map checks,
+staged artifact budget, commit and push. The single proposed next agent-only task
+is direction 1's certified sparse letter-code bound with a tiny-field/certificate
+preflight; particular-text sparse fits remain outside the universal no-double barrier.
+It requires new owner/orchestrator direction and supplies no original-key gate credit.
+Contact remains ruled out.
+
 # Completed: source word units and public code histories, October 24, 2026.
 
 The owner/orchestrator authorized directions 6 and 9 within 3.5 wall-clock hours,
