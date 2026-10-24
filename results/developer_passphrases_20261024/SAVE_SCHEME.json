@@ -1,0 +1,194 @@
+{
+  "status": "CONFIRMED_BY_VALID_XML_WITH_BOTH_PAIRS",
+  "utc": "2026-10-24T17:44:56.280149+00:00",
+  "algorithm": "AES-128-CTR",
+  "key_derivation": "First16 ASCII bytes, no hash or KDF",
+  "iv_derivation": "First16 ASCII bytes as the whole big-endian128 initial counter; increment after every16-byte block; no padding",
+  "checks": [
+    {
+      "kind": "session_numbers.salakieli",
+      "key_phrase_index": 0,
+      "iv_phrase_index": 1,
+      "valid_xml": true
+    },
+    {
+      "kind": "session_numbers.salakieli",
+      "key_phrase_index": 1,
+      "iv_phrase_index": 0,
+      "valid_xml": false
+    },
+    {
+      "kind": "session_numbers.salakieli",
+      "key_phrase_index": 2,
+      "iv_phrase_index": 3,
+      "valid_xml": false
+    },
+    {
+      "kind": "session_numbers.salakieli",
+      "key_phrase_index": 3,
+      "iv_phrase_index": 2,
+      "valid_xml": false
+    },
+    {
+      "kind": "_stats.salakieli",
+      "key_phrase_index": 0,
+      "iv_phrase_index": 1,
+      "valid_xml": false
+    },
+    {
+      "kind": "_stats.salakieli",
+      "key_phrase_index": 1,
+      "iv_phrase_index": 0,
+      "valid_xml": false
+    },
+    {
+      "kind": "_stats.salakieli",
+      "key_phrase_index": 2,
+      "iv_phrase_index": 3,
+      "valid_xml": false
+    },
+    {
+      "kind": "_stats.salakieli",
+      "key_phrase_index": 3,
+      "iv_phrase_index": 2,
+      "valid_xml": true
+    },
+    {
+      "kind": "_streaks.salakieli",
+      "key_phrase_index": 0,
+      "iv_phrase_index": 1,
+      "valid_xml": false
+    },
+    {
+      "kind": "_streaks.salakieli",
+      "key_phrase_index": 1,
+      "iv_phrase_index": 0,
+      "valid_xml": false
+    },
+    {
+      "kind": "_streaks.salakieli",
+      "key_phrase_index": 2,
+      "iv_phrase_index": 3,
+      "valid_xml": false
+    },
+    {
+      "kind": "_streaks.salakieli",
+      "key_phrase_index": 3,
+      "iv_phrase_index": 2,
+      "valid_xml": true
+    }
+  ],
+  "save_contents_retained": false,
+  "executable_pins": [
+    {
+      "name": "noita.exe",
+      "bytes": 15460864,
+      "sha256": "808d2a0ab51ea0b46e9ad2aeb3327a4b0ce3feae04f32ba26326bf585b5779bd"
+    },
+    {
+      "name": "noita_dev.exe",
+      "bytes": 17007104,
+      "sha256": "d2f7dbeff72b785bdadd068870343d2821cf4bd2f6c58125fe6a90a1b0900285"
+    }
+  ],
+  "xrefs": [
+    {
+      "exe": "noita.exe",
+      "phrase": "KnowledgeIsTheHighestOfTheHighest",
+      "string_file_offset": 12747564,
+      "string_va": "0x1028f2c",
+      "code_immediate_xrefs": [
+        "0x809674",
+        "0x8099dd",
+        "0x89225e",
+        "0x892416"
+      ]
+    },
+    {
+      "exe": "noita.exe",
+      "phrase": "WhoWouldntGiveEverythingForTrueKnowledge",
+      "string_file_offset": 12747600,
+      "string_va": "0x1028f50",
+      "code_immediate_xrefs": [
+        "0x809687",
+        "0x8099f0",
+        "0x892271",
+        "0x892429"
+      ]
+    },
+    {
+      "exe": "noita.exe",
+      "phrase": "ThreeEyesAreWatchingYou",
+      "string_file_offset": 12806900,
+      "string_va": "0x10376f4",
+      "code_immediate_xrefs": [
+        "0xb17727",
+        "0xb17a13",
+        "0xb18067",
+        "0xb18363"
+      ]
+    },
+    {
+      "exe": "noita.exe",
+      "phrase": "SecretsOfTheAllSeeing",
+      "string_file_offset": 12806924,
+      "string_va": "0x103770c",
+      "code_immediate_xrefs": [
+        "0xb17711",
+        "0xb179fd",
+        "0xb18051",
+        "0xb1834d"
+      ]
+    },
+    {
+      "exe": "noita_dev.exe",
+      "phrase": "KnowledgeIsTheHighestOfTheHighest",
+      "string_file_offset": 14043868,
+      "string_va": "0x11658dc",
+      "code_immediate_xrefs": [
+        "0x87820a",
+        "0x87877d",
+        "0x92367e",
+        "0x923856"
+      ]
+    },
+    {
+      "exe": "noita_dev.exe",
+      "phrase": "WhoWouldntGiveEverythingForTrueKnowledge",
+      "string_file_offset": 14043904,
+      "string_va": "0x1165900",
+      "code_immediate_xrefs": [
+        "0x87821d",
+        "0x878790",
+        "0x923691",
+        "0x923869"
+      ]
+    },
+    {
+      "exe": "noita_dev.exe",
+      "phrase": "ThreeEyesAreWatchingYou",
+      "string_file_offset": 14413836,
+      "string_va": "0x11bfe0c",
+      "code_immediate_xrefs": [
+        "0xc2d807",
+        "0xc2dac3",
+        "0xc2e337",
+        "0xc2e603"
+      ]
+    },
+    {
+      "exe": "noita_dev.exe",
+      "phrase": "SecretsOfTheAllSeeing",
+      "string_file_offset": 14413752,
+      "string_va": "0x11bfdb8",
+      "code_immediate_xrefs": [
+        "0xc2d7f1",
+        "0xc2daad",
+        "0xc2e321",
+        "0xc2e5ed"
+      ]
+    }
+  ],
+  "source_context": "https://www.lightbourn.net/games/Noita/editor.html",
+  "gate_credit": 0
+}

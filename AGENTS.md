@@ -1,3 +1,30 @@
+# Completed: developer save passphrases, October 24, 2026.
+
+Owner/orchestrator-authorized three-hour Tier 1. Start17:34:18 UTC; hard
+deadline20:34:18 UTC. Static code and three read-only boolean XML checks confirm
+AES-128 counter mode with direct first16 ASCII key/initial-counter bytes:
+session numbers use Knowledge/WhoWouldnt; stats and streaks use Secrets/ThreeEyes.
+All2,240 direct Eye byte-form trials lack printable/recognized structured output.
+The177 literal spellings produce8,066 supported single-key family/key pairs,
+34,692 supported procedure recipe/key pairs and12,168 paired-input settings.
+The477,691,560 distinct procedure settings all fail E1 without caps; longest
+matched prefix16 ciphertext symbols. H6 has3,894 re-encrypting numeric paths,
+but selected full strings are syllable salad and its failed scorer is unchanged.
+The715/918 strict retail/dev CamelCase inventory and2,391-entry expanded union
+are listed; eight additional identifier flags are tested without readable output.
+Source-domain corrections, exact counts, controls, human-reading scope and limits
+are in notes/DEVELOPER_PASSPHRASES_20261024.md and compact receipts.
+No unknown-key fit or original-key gate credit/change occurred. Historical
+sources/receipts remain unchanged; new dependencies, displays, compiled program,
+disassembly and source versions stay ignored with hashes. No save contents,
+private fixture, historical answer, game process, Steam login, login-dependent
+download, contact or external post occurred. Public PyPI dependencies were installed.
+Stop after documentation/map checks, staged artifact budget, commit and push.
+Single proposed next agent-only task: compare these phrases and save call sites
+in the already-local October2020 executables to establish pre-puzzle provenance.
+It requires new owner/orchestrator direction; do not start it here. Contact remains
+ruled out and sparse width-one remains retired.
+
 # Completed: non-prose alphabets and generic scorers, October 24, 2026.
 
 Owner/orchestrator-authorized 3.5-hour Tier 1. Start 16:44:40 UTC; hard

@@ -1,0 +1,24 @@
+{
+  "utc": "2026-10-24T18:19:23.163022+00:00",
+  "counts": {
+    "noita.exe": 1839,
+    "noita_dev.exe": 2362
+  },
+  "union": 2391,
+  "supplement_only": "CAMELCASE_BROAD.csv excludes strict entries already in CAMELCASE.csv; together list every maximal alphabetic identifier under either declared case-splitting rule.",
+  "rule": "Uppercase-leading, maximal ASCII identifier token; whole token alphabetic; conventional acronym/single-capital/title-word split has>=3 pieces. Printable source runs>=6 bytes; scan complete files. Numeric/mangled alphanumeric runs are not called CamelCase word phrases.",
+  "extra_passphrase_flags": [],
+  "notes": "Expanded list is dominated by RTTI/mangling prefixes such as AV/PAV/AU, APIs and type names. These prefixes are not stripped to invent new key phrases.",
+  "executable_pins": [
+    {
+      "name": "noita.exe",
+      "bytes": 15460864,
+      "sha256": "808d2a0ab51ea0b46e9ad2aeb3327a4b0ce3feae04f32ba26326bf585b5779bd"
+    },
+    {
+      "name": "noita_dev.exe",
+      "bytes": 17007104,
+      "sha256": "d2f7dbeff72b785bdadd068870343d2821cf4bd2f6c58125fe6a90a1b0900285"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "utc": "2026-10-24T17:46:28.563Z",
+  "exe": "noita.exe",
+  "exe_sha256": "808d2a0ab51ea0b46e9ad2aeb3327a4b0ce3feae04f32ba26326bf585b5779bd",
+  "disassembler": "LLVM objdump21.1.8 --no-show-raw-insn --x86-asm-syntax=intel",
+  "wrapper": "0x809b40..0x809bda",
+  "key_expansion": "0x42b100..0x42b205",
+  "ctr": "0x42b2c0..0x42b4dd",
+  "observations": [
+    "Wrapper resolves MSVC string pointers of first and second24-byte arguments.",
+    "0x809b76 passes first string pointer directly to key expansion.",
+    "Key expansion copies exactly bytes0..15, expands44 words (176 bytes): AES128.",
+    "0x809b7b loads16 bytes from second string;0x809b88 stores at context+0xb0.",
+    "CTR copies context+0xb0 to the16-byte keystream block, applies AES10 rounds, increments byte15 carrying toward0, then XORs each input byte.",
+    "No key hash, salt, password stretching, padding, MAC or IV prefix in this wrapper.",
+    "Phrase-role orientation is independently checked by boolean XML validity on three exact named local saves."
+  ],
+  "disassembly_retained": "Ignored generated files only; no native bytes committed."
+}

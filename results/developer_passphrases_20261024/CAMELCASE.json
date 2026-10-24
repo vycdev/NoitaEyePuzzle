@@ -1,0 +1,36 @@
+{
+  "rule": "Maximal ASCII alphabetic/digit identifier tokens in every printable run>=6 bytes; entire token is exactly three or more repetitions of [A-Z][a-z]+. Case-sensitive. Scan all file bytes, not only rdata. No unlisted strings represented as tested.",
+  "counts": {
+    "noita.exe": 715,
+    "noita_dev.exe": 918
+  },
+  "union": 918,
+  "flags": {
+    "CanWePickUp": "question-like identifier",
+    "DebugSettingsPetrisDontTouchAndDontMoveToHeader": "informal admonition in a debug identifier",
+    "DirtyPeeNoise": "humorous phrase, noise identifier",
+    "GoNearHome": "imperative phrase, AI identifier",
+    "IsMainThreadForReals": "colloquial question in a thread identifier",
+    "JuhannusDayInJune": "calendar phrase identifier",
+    "PlayToEndAndHide": "imperative phrase, animation identifier",
+    "ConvertEverythingToGold": "themed imperative, material-conversion identifier"
+  },
+  "clear_passphrases": [
+    "KnowledgeIsTheHighestOfTheHighest",
+    "WhoWouldntGiveEverythingForTrueKnowledge",
+    "ThreeEyesAreWatchingYou",
+    "SecretsOfTheAllSeeing"
+  ],
+  "executable_pins": [
+    {
+      "name": "noita.exe",
+      "bytes": 15460864,
+      "sha256": "808d2a0ab51ea0b46e9ad2aeb3327a4b0ce3feae04f32ba26326bf585b5779bd"
+    },
+    {
+      "name": "noita_dev.exe",
+      "bytes": 17007104,
+      "sha256": "d2f7dbeff72b785bdadd068870343d2821cf4bd2f6c58125fe6a90a1b0900285"
+    }
+  ]
+}

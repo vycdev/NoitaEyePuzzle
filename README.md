@@ -1,5 +1,9 @@
 # Noita Eye Messages
 
+**Unsolved; the October 24 developer-passphrase screen is complete.** The [report](notes/DEVELOPER_PASSPHRASES_20261024.md) confirms AES-128 counter-mode save encryption using the first16 ASCII bytes of developer phrases as key and counter. None of 2,240 direct Eye byte-form trials produced printable or recognized structured output. Literal screens covered 8,066 supported family/key pairs,34,692 supported procedure recipe/key pairs and12,168 paired-input settings; no readable Eye text appeared. The procedure screen rejected every setting at the first message, while H6's numerical syllable fits retain their earlier scorer limitation. No unknown key was fitted and the original-key gate is unchanged. Next proposed task: compare phrase/call-site provenance in the already-local October2020 executables, after new direction.
+
+## Earlier October 24 non-prose search
+
 **Unsolved; the October 24 non-prose search is complete.** The [report](notes/NON_PROSE_SEARCH_20261024.md) records 13,774,680 procedure and 2,927,808 keyword configurations across nine numeric, direction, binary, command and English alphabets. No complete message or scoreable forced prefix appeared. Pre-target scoring has 7/2,592 wrong-key alarms but 0..100% planted power, including zero digit-record power; this is a finite negative, not a non-prose exclusion. No unknown key was fitted and the original-key gate is unchanged. Next proposed task: separate record-grammar threshold calibration on surviving public wrong-key controls, after new direction.
 
 ## Earlier October 24 prose versus command streams

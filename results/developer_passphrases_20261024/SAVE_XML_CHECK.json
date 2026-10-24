@@ -1,0 +1,88 @@
+{
+  "utc": "2026-10-24T17:38:09.429Z",
+  "algorithm": "AES-128-CTR",
+  "derivation": "First 16 ASCII bytes of each phrase, no hash, big-endian increment of entire 128-bit initial counter",
+  "file_contents_retained": false,
+  "checks": [
+    {
+      "kind": "player.salakieli",
+      "status": "ENOENT"
+    },
+    {
+      "kind": "world_state.salakieli",
+      "status": "ENOENT"
+    },
+    {
+      "kind": "session_numbers.salakieli",
+      "key_phrase": 0,
+      "iv_phrase": 1,
+      "valid_xml": true
+    },
+    {
+      "kind": "session_numbers.salakieli",
+      "key_phrase": 1,
+      "iv_phrase": 0,
+      "valid_xml": false
+    },
+    {
+      "kind": "session_numbers.salakieli",
+      "key_phrase": 2,
+      "iv_phrase": 3,
+      "valid_xml": false
+    },
+    {
+      "kind": "session_numbers.salakieli",
+      "key_phrase": 3,
+      "iv_phrase": 2,
+      "valid_xml": false
+    },
+    {
+      "kind": "_stats.salakieli",
+      "key_phrase": 0,
+      "iv_phrase": 1,
+      "valid_xml": false
+    },
+    {
+      "kind": "_stats.salakieli",
+      "key_phrase": 1,
+      "iv_phrase": 0,
+      "valid_xml": false
+    },
+    {
+      "kind": "_stats.salakieli",
+      "key_phrase": 2,
+      "iv_phrase": 3,
+      "valid_xml": false
+    },
+    {
+      "kind": "_stats.salakieli",
+      "key_phrase": 3,
+      "iv_phrase": 2,
+      "valid_xml": true
+    },
+    {
+      "kind": "_streaks.salakieli",
+      "key_phrase": 0,
+      "iv_phrase": 1,
+      "valid_xml": false
+    },
+    {
+      "kind": "_streaks.salakieli",
+      "key_phrase": 1,
+      "iv_phrase": 0,
+      "valid_xml": false
+    },
+    {
+      "kind": "_streaks.salakieli",
+      "key_phrase": 2,
+      "iv_phrase": 3,
+      "valid_xml": false
+    },
+    {
+      "kind": "_streaks.salakieli",
+      "key_phrase": 3,
+      "iv_phrase": 2,
+      "valid_xml": true
+    }
+  ]
+}
