@@ -1,0 +1,66 @@
+{
+  "utc": "2026-10-24T06:42:55.647851+00:00",
+  "cause": "System sleep, confirmed by Windows Kernel-Power42 and Power-Troubleshooter1; resume clock synchronization independently agrees.",
+  "sleep_utc": "2026-10-23T19:40:04.6876723Z",
+  "wake_utc": "2026-10-24T06:18:56.1529174Z",
+  "sleep_seconds": 38331.465245,
+  "setting": "D0048",
+  "old_setting_wall_seconds": 38603.03100000002,
+  "wall_minus_sleep_seconds": 271.5657550000178,
+  "scope": "The sleep cause is Application API. These events do not identify the requesting application; no claim about who requested sleep. Wall minus sleep is elapsed non-sleep time, not measured CPU time.",
+  "events": [
+    {
+      "provider": "Microsoft-Windows-Power-Troubleshooter",
+      "event_id": 1,
+      "utc": "2026-10-24T06:18:57.1022924Z",
+      "fields": {
+        "SleepTime": "2026-10-23T19:40:04.6876723Z",
+        "WakeTime": "2026-10-24T06:18:56.1529174Z",
+        "TargetState": "4",
+        "EffectiveState": "4"
+      },
+      "sleep_reason": null
+    },
+    {
+      "provider": "Microsoft-Windows-Kernel-General",
+      "event_id": 1,
+      "utc": "2026-10-24T06:18:54.5006372Z",
+      "fields": {
+        "Reason": "2",
+        "NewTime": "2026-10-24T06:18:54.5000000Z",
+        "OldTime": "2026-10-23T19:40:08.6927080Z",
+        "TimeDeltaInMs": "38325807"
+      },
+      "sleep_reason": null
+    },
+    {
+      "provider": "Microsoft-Windows-Kernel-Power",
+      "event_id": 107,
+      "utc": "2026-10-23T19:40:08.6929717Z",
+      "fields": {
+        "TargetState": "4",
+        "EffectiveState": "4"
+      },
+      "sleep_reason": null
+    },
+    {
+      "provider": "Microsoft-Windows-Kernel-Power",
+      "event_id": 42,
+      "utc": "2026-10-23T19:40:05.1149028Z",
+      "fields": {
+        "TargetState": "4",
+        "EffectiveState": "4",
+        "Reason": "4"
+      },
+      "sleep_reason": "Application API"
+    }
+  ],
+  "raw_evidence": {
+    "path": "results/dictionary_key_sweep_20261024/generated/POWER_EVENTS.json",
+    "bytes": 8376,
+    "sha256": "d1c99b585618ff71ed0d8f4f18c0f0ed4c177c689a021cd30299c432d7ad9444"
+  },
+  "export_command": "PowerShell Get-WinEvent, System log, local2026-10-23T22:20..2026-10-24T09:25, IDs1/42/107, restricted to the three named Microsoft power/clock providers; XML and rendered messages exported only to ignored generated/POWER_EVENTS.json.",
+  "prevention": "Temporary Windows SetThreadExecutionState(ES_CONTINUOUS|ES_SYSTEM_REQUIRED) request during batch, reset on exit; one child per setting,1100s maximum; UTC deadline checked before every setting and25,000-key chunk and each1s parent poll; wall and CPU times retained. A suspended host cannot execute a watchdog: on forced sleep/resume the absolute deadline check kills an expired child before another setting.",
+  "no_system_settings_changed": true
+}

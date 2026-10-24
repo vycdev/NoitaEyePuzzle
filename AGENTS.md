@@ -1,3 +1,30 @@
+# Completed: dictionary follow-up, October 24, 2026.
+
+The owner/orchestrator authorized the twenty unfinished main keyword-XGAK
+settings, H6 diagnosis and conditional release, and the old wall-clock gap audit.
+Start 06:34:14 UTC; hard deadline 09:34:14 UTC. All twenty settings finish by
+07:15:53 UTC with unique rank-one planted controls, testing 25,104,940 supported
+key/settings over 1,255,247 distinct primary spellings, with zero valid opening
+sets. All 211 selected candidates/1,899 outputs are read by 07:19:28 UTC:
+no sustained Finnish or English, and no complete valid message. Both H6 failures
+reproduce; independent scoring/inverse checks find no new implementation bug.
+Unspaced trigrams still favor syllable salad, so H6 receives zero new Eye trials.
+Windows events identify the prior gap as 38,331 seconds of system sleep; the
+requesting application is unidentified. The new runner uses per-setting timeouts,
+UTC guards, temporary idle-sleep inhibition and wall/CPU receipts without
+changing persistent power settings. Forced sleep cannot
+run a watchdog; expired work is killed on resume. Exact limits and receipts
+are appended to notes/DICTIONARY_KEY_SWEEP_20261023.md and retained under
+results/dictionary_key_sweep_20261024. No unknown-key fit, original-key gate
+credit/change, private input, download, game process, login, contact or external
+post occurred. Historical receipts/scripts and the original report are preserved.
+Stop after final documentation/map checks, artifact budget, commit and push.
+The owner has ruled out artist/developer/community contact as a next step.
+The single proposed agent-only follow-up is a synthetic distinguishing suffix
+with a deck-state coverage certificate and length bound. It requires new
+owner/orchestrator direction; do not start it in this run. Every earlier
+safety, input, artifact, worktree and preservation rule remains in force.
+
 # Closed: dictionary keys and numeric linear depth, October 23 run / October 24 closeout.
 
 The owner/orchestrator authorized exhaustive short linear weights and dictionary-scale
