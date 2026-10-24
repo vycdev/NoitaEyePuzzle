@@ -1,5 +1,9 @@
 # Noita Eye Messages
 
+**Unsolved; the October 24 prose-versus-command comparison is complete.** The [report](notes/PROSE_VS_COMMAND_STREAMS_20261024.md) finds no preference for prose over commands in 11,520 public synthetic packets. Both have the same pooled joint compatibility under a legal shared-class deck; other encoder ensembles fail regardless of source. Held-out prose/command discrimination is 48.8–53.8%, so source identification remains weak; no plaintext or unknown key was recovered and the original-key gate is unchanged. Next proposed agent-only task: calibrate command/codeword/numeric-record scorers on public wrong-key decryptions, after new direction.
+
+## Earlier October 24 Elmsley and classic principles
+
 **Unsolved; the October 24 Elmsley and classic-principles screen is complete.** The [report](notes/ELMSLEY_AND_CLASSIC_PRINCIPLES_20261024.md) records 17,748,720 new configurations and 5,092,272 exact structural passes. No complete message decoded; the longest unique compatible prefix is 15 letters, and all 950 selected displays lack sustained Finnish or English. Exhaustive tiny controls, signed physical actions, all scalar rows and 950 selected physical replays pass. Exact prior bank repeats and repeated Australian deals are skipped. No unknown key was fitted and the original-key gate is unchanged. The next proposed agent-only task compares prose and command-stream controls under existing stateful encoders, after new direction. Stop this run after checks, artifact budget, commit and push.
 
 ## Earlier October 24 parameter-free magician procedures

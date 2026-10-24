@@ -1,3 +1,30 @@
+On October 24, 2026, we compared public English and Finnish prose with command streams, codewords, numbers and random controls under four stateful encoders.
+The joint measurements covered 11,520 nine-message packets, and they did not favour prose over commands.
+A legal shared-class deck produced compatible structural summaries for every tested source type, while the other three encoder ensembles disagreed with the puzzle regardless of source.
+The test separated regular numbers from prose in some controls but distinguished prose from commands only slightly better or worse than chance, and no plaintext or unknown key was recovered.
+The next proposed task checks command, codeword and numeric-record scoring on public decryptions before any new puzzle search.
+
+## Prose versus command streams - October 24
+
+Owner/orchestrator-authorized Tier 1; start **16:07:15 UTC**, hard deadline **19:07:15 UTC**. [Report](PROSE_VS_COMMAND_STREAMS_20261024.md), [frozen sources](../results/prose_vs_command_streams_20261024/FREEZE.json), [power](../results/prose_vs_command_streams_20261024/POWER.json), [joint comparison](../results/prose_vs_command_streams_20261024/COMPARISON.json), [independent verification](../results/prose_vs_command_streams_20261024/VERIFICATION.json). One worker in the initially clean checkout; no delegation. Already exposed all-nine structural comparison only; no unknown-key fit or original-key gate credit/change.
+
+| Tier 1 hypothesis | Expected observation / test | Result and numerical line |
+| --- | --- | --- |
+| Prose can explain the joint Eye summaries. | Freeze paired source/key packets; measure recurrence, isomorph strength/counts, rejoins, no doubles and support. | **UNCLEAR source identity**:1,920 encoder packets; pooled compatibility 0.329/0.006/0.006/0.006 (class/in-faro/recency/memory). No plaintext. |
+| Commands can explain the joint Eye summaries. | Freeze paired source/key packets; measure recurrence, isomorph strength/counts, rejoins, no doubles and support. | **UNCLEAR source identity**:1,920 encoder packets; pooled compatibility 0.329/0.006/0.006/0.006 (class/in-faro/recency/memory). No plaintext. |
+| Codewords can explain the joint Eye summaries. | Freeze paired source/key packets; measure recurrence, isomorph strength/counts, rejoins, no doubles and support. | **UNCLEAR source identity**:1,920 encoder packets; pooled compatibility 0.379/0.006/0.006/0.006 (class/in-faro/recency/memory). No plaintext. |
+| Numeric records can explain the joint Eye summaries. | Freeze paired source/key packets; measure recurrence, isomorph strength/counts, rejoins, no doubles and support. | **UNCLEAR source identity**:1,920 encoder packets; pooled compatibility 0.528/0.006/0.006/0.006 (class/in-faro/recency/memory). No plaintext. |
+| Bag shuffle can explain the joint Eye summaries. | Freeze paired source/key packets; measure recurrence, isomorph strength/counts, rejoins, no doubles and support. | **UNCLEAR source identity**:1,920 encoder packets; pooled compatibility 0.335/0.006/0.006/0.006 (class/in-faro/recency/memory). No plaintext. |
+| Uniform suffix can explain the joint Eye summaries. | Freeze paired source/key packets; measure recurrence, isomorph strength/counts, rejoins, no doubles and support. | **UNCLEAR source identity**:1,920 encoder packets; pooled compatibility 0.329/0.006/0.006/0.006 (class/in-faro/recency/memory). No plaintext. |
+
+Numerical line: **2,880 source packets /11,520 encoder packets /103,680 message round trips;1,920 legal full-support banks;41 joint features;160 held-out packets per source/encoder;0 caps;0 recovered plaintexts**. Shared-class pooled compatibility is 0.329 for both prose and commands,0.329..0.528 across all six sources. In-faro, far-read recency and this finite-memory ensemble all score at 1/161 regardless of source; this is no broad family exclusion. Prose/command power is 48.8%,51.6%,53.4%,53.8%; six-way accuracy 16.6..28.3% versus 16.7% chance. Prose/numeric in-faro power 71.9% shows some discrimination, not adequate central power.
+
+The first all-key preflight caught duplicate in-faro read positions and was preserved before correcting the cut pool; no target feature had been read. A pre-target genealogy supplement preserves every initial source packet. English uses 344 preface prose sentences, Finnish 2,958 Grimm sentences; exact paired marginal checks pass 17,280 times. The common 25-symbol framing field limits early source evidence. Both normalized alphabets declare every symbol’s classes/actions, including SPACE and diacritics; no altar mapping is used. All bulk texts, keys and rows remain ignored with hashes. The result is **UNCLEAR**, not a non-prose identification or Tier 2 promotion.
+
+Future scoring should include explicit opcode/argument grammars, short codewords and numeric records beside prose. The single next proposed agent-only task is to **calibrate command, codeword and numeric-record plaintext scorers against prose on public wrong-key decryptions, with held-out packets and false-positive controls.** New owner/orchestrator direction is required; no next experiment starts here. The sparse width-one proposal remains retired and contact remains ruled out. No private fixture, historical answer contents, game process, login, download, contact or external post occurred.
+
+## Previous daily summary: Elmsley and classic principles
+
 On October 24, 2026, we tested binary sequences of card shuffles and several classic card principles driven by fixed letter numbers.
 After removing exact repeats, the screen tested 17,748,720 settings and found no complete message.
 Many settings could reach all eighty-three symbols without equal neighbours, but the longest compatible prefix had 15 letters and the selected text was unreadable.

@@ -1,3 +1,26 @@
+# Completed: prose versus command streams, October 24, 2026.
+
+Owner/orchestrator-authorized three-hour Tier 1. Start 16:07:15 UTC; hard
+deadline 19:07:15 UTC. All 11,520 encoder packets /103,680 message round trips
+finish without caps. The measured structure favours neither prose nor commands:
+both have pooled shared-class compatibility 0.329; all six source types score
+0.329..0.528. Other three encoder ensembles fail the joint diagnostic regardless
+of source. Prose/command held-out accuracy 48.8..53.8% is weak; regular numeric
+records are distinguishable in some controls, so this is not a source identity.
+All 1,920 banks pass full-support/no-double checks and all 41 features independently
+replay on public audits and target. Pre-target faro cut ambiguity and its correction
+are preserved. Exact sources, framing, limits and receipts are in
+notes/PROSE_VS_COMMAND_STREAMS_20261024.md. No plaintext, unknown-key fit or
+original-key gate credit/change occurred. Historical notes/sources/receipts remain
+unchanged; generated packets, keys, feature rows and source versions stay ignored
+with hashes. No private fixture, historical answer contents, game process, Steam
+login, download, contact or external post occurred. Stop after documentation/map
+checks, staged artifact budget, commit and push. The single proposed next agent-only
+task is command/codeword/numeric-record plaintext scorer calibration on public
+wrong-key decryptions with held-out packets and false-positive controls. It requires
+new owner/orchestrator direction; do not start it here. The sparse width-one code
+proposal remains retired. Contact remains ruled out.
+
 # Completed: Elmsley and classic card principles, October 24, 2026.
 
 Owner/orchestrator-authorized three-hour Tier 1. Start 15:25:16 UTC; hard
