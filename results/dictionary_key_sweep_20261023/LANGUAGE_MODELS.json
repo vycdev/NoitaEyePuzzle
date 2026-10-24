@@ -1,0 +1,19 @@
+{
+  "kind": "Conditional character trigrams, additive0.1; unigram backoff for unattested contexts; max English/Finnish joint likelihood across all selected openings",
+  "normalization": "NFC uppercase; A..Z/\u00c5\u00c4\u00d6/SPACE; other characters become separators, collapse whitespace in training only. No Eye training.",
+  "training": {
+    "en": {
+      "path": "generated/training_en.txt",
+      "sha256": "24958032b8a0f7f049d8cdea448e812689c593272b8c3d3639d2e2e40857756b",
+      "bytes": 1085312
+    },
+    "fi": {
+      "path": "generated/training_fi.txt",
+      "sha256": "0d4ce919e89679e64e034c2308ab9572c1b6edb0770d7bffcede0678e09ffc63",
+      "bytes": 681941
+    }
+  },
+  "models_sha256": "33fb7f24e0dddce4934418b9e593e0f8a6ad53ffb035520cd208c27d1c658201",
+  "invalid_score": -20,
+  "ranking": "Decode each opening until its first invalid intended plaintext slot; score that position and unevaluated suffix as UNKNOWN(-20/slot), preserving their locations. Deterministic cipher updates are resumed in selected full diagnostics. Exact necessary-alphabet rejection saves work; no valid candidate is lost. Top200 under this predeclared score, with all nine openings weighted by their lengths."
+}

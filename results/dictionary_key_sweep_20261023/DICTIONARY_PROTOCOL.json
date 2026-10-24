@@ -1,0 +1,58 @@
+{
+  "utc": "2026-10-23T18:04:23.408827+00:00",
+  "deadline": "2026-10-23T21:30:11+00:00",
+  "keys": {
+    "count": 1255247,
+    "path": "results\\dictionary_key_sweep_20261023\\generated\\keys.txt",
+    "bytes": 15484721,
+    "sha256": "2f1c496a3b124119fbc324be7560da9e065dd8400cac5c4d5bc29eadce345d49"
+  },
+  "configurations": 1104,
+  "families": [
+    "cyclic_gak",
+    "fixed_insertion",
+    "keyword_xgak",
+    "chaocipher83",
+    "solitaire83",
+    "lc4",
+    "mirdek",
+    "gromark",
+    "class_xgak",
+    "faro_out_hold",
+    "faro_in_hold",
+    "gilbreath_hold",
+    "inverse_pull"
+  ],
+  "frames": [
+    "c0_metadata",
+    "body16"
+  ],
+  "alphabets": {
+    "EN27": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+    "FI30": "ABCDEFGHIJKLMNOPQRSTUVWXYZ\u00c5\u00c4\u00d6 "
+  },
+  "usages": [
+    "passphrase",
+    "alphabet_key",
+    "plaintext_order"
+  ],
+  "configs_sha256": "7bf95e8ce61e71b05ff751179b1d2f6ee8b4120f8e055d0c6b54eb55cb4c9aa8",
+  "input": "data/derived/messages.json, previously exposed, expected SHA256 b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+  "opening_lengths": [
+    24,
+    24,
+    24,
+    30,
+    30,
+    30,
+    20,
+    20,
+    20
+  ],
+  "controls": "Historical official vectors; all selected configurations compared to existing literal engine, natural and invalid outputs. Then one full-dictionary keyword ranking per family before that family may read Eye ciphertext.",
+  "planted_key": "AMBIDEXTROUSLY",
+  "planted_spelling_alias": "Ranking exact numerical score ties are reported, never called unique original spelling recovery.",
+  "scope": "Exact retained variants, inventories, usages; no new cipher families. Character inventory only27/30; reserved carrier82 slots invalid. No original-key gate credit.",
+  "script_sha256": "2470e452bfd3369b90c8f383a4c8e84b2b796d23ced4d1446ef2623b6aab6e4f",
+  "core_sha256": "4aca2539afb028a1e531bce8cae01c1d3f7f3cd5424c3c1ab1d08aabe5163778"
+}

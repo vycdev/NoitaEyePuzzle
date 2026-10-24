@@ -1,3 +1,27 @@
+# Closed: dictionary keys and numeric linear depth, October 23 run / October 24 closeout.
+
+The owner/orchestrator authorized exhaustive short linear weights and dictionary-scale
+literal keys. Numeric all-weight widths 3/4 require 65/64 consecutive symbols;
+all tested mixed-feedback families require 64..65, so no K<=34 depth run starts.
+The declared 1,258,589-key union covers 51 existing implementation groups/35
+mechanism families, plus 50 million ordered word pairs for one cyclic rule.
+All 57 positive full-dictionary controls uniquely rank 1; H6 fails at148,347/487
+and receives 0 new Eye dictionary trials. Completed packets total 657,621,767
+nominal /641,061,273 constructor-supported, with 0 complete valid opening sets.
+All 200 selected candidates/1,800 full outputs are read: no sustained Finnish
+or English. Twenty main keyword-XGAK settings remain unvisited. One setting
+spans a long unobserved wall-clock gap, so the requested 3–4h bound was missed;
+the next deadline guard stops the batch, with no restart or deadline extension.
+Exact scope, corrections, timing and limits are in
+notes/DICTIONARY_KEY_SWEEP_20261023.md and compact receipts. Dictionaries,
+dependencies and bulk outputs remain ignored with hashes. No arbitrary unknown
+key fit, original-key recovery/gate credit/change, game process, Steam login,
+login-dependent download, contact or external post occurred. Stop after final
+checks, artifact-budget check, commit and push. A later task requires new
+owner/orchestrator direction. The best next proposed task remains the owner's
+original artist altar text or independently labelled editable source; this
+recommendation authorizes no contact. Preserve all earlier receipts and rules.
+
 # Completed: nine-branch memory and checksum wrapper, October 23, 2026.
 
 The owner/orchestrator authorized directions 9 then 8 as one bounded Tier 1 task.

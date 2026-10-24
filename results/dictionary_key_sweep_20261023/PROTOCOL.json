@@ -1,0 +1,20 @@
+{
+  "task": "Owner-directed bounded Tier 1 dictionary enumeration and exact linear-depth range check",
+  "start_utc": "2026-10-23T17:50:11Z",
+  "research_cap_utc": "2026-10-23T21:30:11Z",
+  "worker": "one worker, main checkout; no subagents",
+  "owned": [
+    "scripts/dictionary_linear_depth.py",
+    "scripts/dictionary_key_sweep.py",
+    "results/dictionary_key_sweep_20261023/",
+    "notes/DICTIONARY_KEY_SWEEP_20261023.md",
+    "notes/IDEAS.md",
+    "README.md",
+    "AGENTS.md",
+    "data/research-map.json"
+  ],
+  "input_rule": "Never read/hash/search private fixture or broadly recurse scratch/results/raw/truth. Exact named canonical data/derived/messages.json (already exposed; SHA256 b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08) only after applicable controls. Linear part uses numeric labels after c0 with 15 header symbols retained, forward and common zero reset. No holdout claim.",
+  "linear": "c[t]=k[t]+sum(a_l*p[t-l])+sum(b_l*c[t-l]) mod83; a0=1..82, other coefficients=0..82; all differences before reset zero. Required K=max_t shortest cyclic arc containing the active nine inverse-filtered values, endpoint-inclusive. Exhaustive widths1..4; all-ones widths1..6; cheap mixed feedback. Synthetic direct-enumeration arc and convolution controls before numeric Eye read. If K<=34 run joint depth language decoding.",
+  "dictionary": "Inventory existing literal implementations only; preserve derivations, small alphabets and invalid slots; predeclare exact settings/list hashes before synthetic full-dictionary rank calibration, and open Eye ciphertext for a family only after calibration. Report any ties, failures, caps and omitted settings. English/Finnish ngrams for openings; fully decode and inspect best200 overall. Exact re-encryption for complete candidates. No fitted arbitrary key or original-key gate credit.",
+  "constraints": "No external post/contact, game execution, Steam login or login-dependent download. Public dependencies/lists ignored with hashes; preserve all historical receipts. Commit/push and stop."
+}

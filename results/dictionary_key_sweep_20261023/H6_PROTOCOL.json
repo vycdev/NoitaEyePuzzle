@@ -1,0 +1,20 @@
+{
+  "source": "scripts/tier1_h6_literal_syllables.py",
+  "source_sha256": "93b4b93cd1d43f85bfeeb6d6b0b8fb6d7611c917d6c1faf35d938893a9843581",
+  "port_sha256": "8cf17c8dd439123d319439429f48eadaab62f938d7911358613d52d185c502e0",
+  "table_path": "results\\tier1_h6_syllable_preflight_20261010\\generated\\finnish_syllables.json",
+  "table_sha256": "c94c935e43cb89e168616211db9216c3986158ed1bf3e979527f21e74820c571",
+  "units": 83,
+  "underlying_letters": "adehijklmnoprstuvy\u00e4",
+  "underlying_letter_count": 19,
+  "key_derivation": "Existing k[j]=sum(ord(normalized word[i]) for i%4=j) mod83; same p[-1]=0, phase0, full c0 text, equality bump and all inverse branches.",
+  "frames": [
+    "full_only"
+  ],
+  "opening_rule": "Decode c0 as needed for recurrence plus24/20/30 post-marker symbols, preserving the old header carry. No new alphabet, spacing, phase or key family.",
+  "score": "Fixed character trigram model, native syllables uppercased for scoring only. For each language and message take best mean character score over ALL inverse paths; mean nine messages, then max language. No word-boundary inference. Full reading retains all paths and displays the best full path per message for the same winning language.",
+  "cap": 128,
+  "source_comparisons": 80,
+  "validity": "Every syllable ID0..82 is valid by construction; alphabet validity is not a signal. No retired83-character catalog is read.",
+  "Eye_reads": 0
+}

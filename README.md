@@ -1,8 +1,10 @@
 # Noita Eye Messages
 
-**Unsolved; the October 23 nine-branch memory and checksum task is complete.** One width-four sum rule constructs all nine messages' equality masks with whole English words, but the strings are word salad and do not reproduce the numeric cipher or no-repeat rule. Two terminal labels can complete any individual checksum; private endings cannot independently tune the trie checksum, and the declared ending rule matches none of the nine messages. The [report and compact receipts](notes/NINE_BRANCH_MEMORY_AND_CHECKSUM_WRAPPER_20261023.md) preserve the exact rules, controls, witness and failed predictions. No unknown key was fitted; the original-key gate is unchanged. This bounded run stops after checks, commit and push. The best next proposed task remains obtaining the artist's original altar inscription or an independently labelled editable source; no contact is authorized here.
+**Unsolved; the October 23 dictionary/linear run is closed.** Exhaustive numeric linear widths three and four require 65 and 64 consecutive plaintext symbols, and all tested mixed-feedback variants require more than 34. The dictionary screen covered 1,258,589 distinct spellings across 35 mechanism families and 50 million ordered word pairs for one cyclic rule; the best 200 full candidates contained no sustained Finnish or English. All 57 executed full-dictionary positive controls rank first; H6 fails its controls and is not released. Twenty main keyword-XGAK settings remain unvisited, and a long wall-clock gap caused the requested time cap to be missed before the next guard stopped the batch. The [report](notes/DICTIONARY_KEY_SWEEP_20261023.md) and [trial table](results/dictionary_key_sweep_20261023/TRIALS.md) retain exact scopes, timing and reading coverage. No arbitrary key was fitted; the original-key gate is unchanged. Stop after checks, commit and push. The best next proposed task remains the owner's original altar text or an independently labelled editable source; no contact is authorized here.
 
 ## Earlier October 23 research
+
+**Unsolved; the October 23 nine-branch memory and checksum task is complete.** One width-four sum rule constructs all nine messages' equality masks with whole English words, but the strings are word salad and do not reproduce the numeric cipher or no-repeat rule. Two terminal labels can complete any individual checksum; private endings cannot independently tune the trie checksum, and the declared ending rule matches none of the nine messages. The [report and compact receipts](notes/NINE_BRANCH_MEMORY_AND_CHECKSUM_WRAPPER_20261023.md) preserve the exact rules, controls, witness and failed predictions. No unknown key was fitted; the original-key gate is unchanged. This bounded run stops after checks, commit and push. The best next proposed task remains obtaining the artist's original altar inscription or an independently labelled editable source; no contact is authorized here.
 
 The preceding [community summary](notes/COMMUNITY_SUMMARY_DRAFT.md) remains an unposted draft. The [ten ranked directions](notes/NEXT_DIRECTIONS_20261023.md) distinguish evidence requests from mathematical tests. The new report also records an overlap correction: an earlier synthetic cipher already used two checksum trailers; the new contribution is the completion proof, joint-sum dependency and fixed ending check.
 
@@ -137,7 +139,7 @@ The [report](REPORT.md) preserves the frozen results, corrections and reviews.
 
 The separately approved October 17 Steam retry retrieved
 `data/translations/common_new.csv` from the October 15, 2020 build. Its
-1,011,269 bytes and SHA-1 match the cached manifest; contents remain unanalyzed.
+1,011,269 bytes and SHA-1 match the cached manifest. That retrieval was initially access-only; later authorized October 23 source-text and [dictionary work](notes/DICTIONARY_KEY_SWEEP_20261023.md) analyzed the local CSV. The historical retrieval receipts remain unchanged.
 The earlier failed attempts are preserved. [Access record](notes/HISTORICAL_RUNTIME_TRANSLATIONS_PLAN_20261016.md).
 
 - Selection: `powershell -File scripts/reproduce_selection_modular.ps1`;
