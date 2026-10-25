@@ -1,3 +1,27 @@
+# Completed: developers' prior puzzles, October 25, 2026.
+
+Owner/orchestrator-authorized Tier 1; start10:51:59 UTC, hard deadline13:51:59 UTC.
+Forty official prototype pages and dated Noita solution sources establish no
+verified solved Swapper Vigenere cipher or individual preferred cipher.
+Ten Swapper hidden terminals are a spatial hunt. Noita's songs, seed-derived
+recipes, physical Sun/gourd quests and Cessation codec are distinguished.
+The published Cessation example replays482 events/456 bits/57 ASCII characters;
+its printed31st key bit is unused.18,562 tiny round trips pass before Eye input.
+Literal first30-bit-key transfer:2,886 settings/25,974 message trials,0 complete
+messages or readable passages. All25,974 independent prefix/stop checks agree.
+69 scripted public source requests include two unreadable Reddit shells;
+20 read-only local members total68,539 bytes. Dates are publication bounds,
+not invented first solves; individual secret authorship remains uncertain.
+Exact report: notes/DEVELOPER_PRIOR_PUZZLES_20261025.md and compact receipts.
+No unknown-key fit/gate credit/change, private fixture, historical answer,
+saves, game process, login, game/software/media download, installation, contact,
+external post, other-process intervention, power/event-log access or persistent settings change.
+All temporary/research writes stayed repository-local; historical sources and
+receipts are preserved. Finish map/checks, staged artifact budget, commit/push.
+Single proposed next agent-only task: bounded def-use audit of the native
+Eye-suppression counter and its save/reset/New Game+ lifecycle. Requires new
+direction; do not start another task in this run.
+
 # Completed: native Eye placement trace, October 25, 2026.
 
 Owner/orchestrator-authorized Tier 1; start10:11:12 UTC, hard deadline13:11:12 UTC.

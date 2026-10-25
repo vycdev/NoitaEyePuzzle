@@ -1,3 +1,27 @@
+On October 25, 2026, we checked earlier games by the developers and documented how solved Noita secrets work.
+No readable Finnish or English appeared in the eye messages, and the alleged Swapper cipher still has no verified solution or key.
+The new literal test used the binary key from the solved Cessation puzzle and failed to complete any eye message.
+The source survey found hidden passages, exact musical sequences, seeded recipes and physical quests, but no preferred cipher attributable to either programmer.
+The best next step remains tracing the unknown game counter that suppresses the eye messages and how it changes between playthroughs.
+
+## Developers' prior puzzles - October 25
+
+Owner/orchestrator-authorized Tier 1; start **10:51:59 UTC**, hard deadline **13:51:59 UTC**. [Dated report and developer/game/method/key/alphabet/solver table](DEVELOPER_PRIOR_PUZZLES_20261025.md), [source receipts](../results/developer_prior_puzzles_20261025/SOURCES.json), [forty prototype pages](../results/developer_prior_puzzles_20261025/PROTOTYPE_CATALOG.csv), [literal settings](../results/developer_prior_puzzles_20261025/LITERAL_TRIALS.csv), [controls](../results/developer_prior_puzzles_20261025/CONTROLS.json), [verification](../results/developer_prior_puzzles_20261025/VERIFICATION.json). One agent; no unknown-key fitting or original-key gate credit/change.
+
+| Tier 1 hypothesis | Expected observation / test | Result and numerical line |
+| --- | --- | --- |
+| The Swapper supplies a solved earlier cipher and an authenticated literal key. | Seek a concrete solution beyond the already recorded review/thread; distinguish the hidden-terminal hunt. | **UNCLEAR:** no verified cipher/key/solution; Yian documents ten spatially hidden Messages from Home on June 1, 2013. No invented Vigenere key or repeated cipher trial. |
+| Purho's prototypes establish a solved hidden-message method. | Inspect all forty official release pages plus jam/catalogue context. | **NOTHING in the inspected descriptions:** forty pages, zero documented solved hidden ciphers; The Mirror and 4:33 disclose hidden rules. Game binaries uninspected, so absence of secrets is not established. |
+| Solved Noita secrets specify a new alphabet or individual programmer preference. | Dated primary/community sources; compare local recognizers and prior ledger/map scopes. | **UNCLEAR for individual preference:** twenty read-only source members / 68,539 bytes; explicit pitch/state mechanisms, but no newly recovered Eye alphabet or individual cipher authorship. Prior music/seed/glyph trials are not rerun. |
+| The Cessation calendar key literally decodes Eye glyph distances. | First thirty printed key bits; minimum forward skips / zero resets; existing four traversal helpers plus c1/body16 digit routes, both directions, 120 maps each to 1..5 and 0..4; six direct integer views. | **NOTHING:** 2,886 declared settings / 25,974 message trials, zero complete messages; 25,920 minimum-skip failures / 54 unsupported integer views. All 41 nonempty partial byte displays are isolated/invalid; no readable passage. [Scope](../results/developer_prior_puzzles_20261025/LITERAL_SCOPE.json), [result](../results/developer_prior_puzzles_20261025/LITERAL_RESULT.json). |
+| The literal decoder and source indexing convention are correct. | Published solved example before Eye input; exhaustive tiny round trips; separate all-trial replay. | **PASS for implementation only:** 482 source events / 456 bits reproduce the published 57-character ASCII text; printed bit 31 is unused. 18,562 tiny round trips and 25,974 independent target-prefix/stop checks pass; zero gate credit. |
+
+Numerical line: **69 scripted anonymous source requests / 40 prototype pages / 20 local text members; 2,886 literal settings / 25,974 message trials / 0 complete messages / 0 coherent Eye passages / 0 unknown-key fits or gate changes**. The general Cessation/calendar idea was community knowledge; the sourced exact-key transfer is the new finite test. Source misses remain limits. Current game/source confirmation is not new independent cipher coverage. No private fixture, historical answer, save, game process, login, game/software/media download, contact, external post, process intervention, power/event-log access or persistent setting change occurred. Temporary paths were repository-local before research scripts ran; no installation was needed. Historical sources and receipts remain unchanged.
+
+Single proposed next agent-only task: **bounded def-use audit of the native Eye-suppression counter and its save/reset/New Game+ lifecycle**, with an early boundedness preflight. Requires new owner/orchestrator direction; stop after required checks, artifact budget, commit and push.
+
+## Previous daily summary: Eye placement trace
+
 On October 25, 2026, we traced how the game places all nine eye messages in the first eastern and western parallel worlds.
 The world seed and biome map choose locations, while the four matching east and west pairs share corresponding map cells.
 The resolved code keeps each message's content and orientation fixed, but one game-state counter and its role in later playthroughs remain unknown.

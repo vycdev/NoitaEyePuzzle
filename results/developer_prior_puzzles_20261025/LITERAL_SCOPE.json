@@ -1,0 +1,39 @@
+{
+  "utc": "2026-10-25T11:01:18.421830+00:00",
+  "source": {
+    "path": "scripts\\developer_prior_literals_20261025.py",
+    "bytes": 11845,
+    "sha256": "2cd8c346bef5ade28a41cc10465b103542cba32383edc8c92c1e4592840d2e57"
+  },
+  "prior_implementation": {
+    "path": "scripts\\cipher_models.py",
+    "bytes": 12583,
+    "sha256": "9a69cba64977ee6123608685df0309a2888b064e014ce01ff9a4090bcaf2aea0"
+  },
+  "key": "110011110100111100101001010110",
+  "routes": [
+    "rows/full",
+    "snake_rows/full",
+    "columns/full",
+    "triangle_digits/full",
+    "triangle_digits/c1",
+    "triangle_digits/body16"
+  ],
+  "direction": [
+    "forward",
+    "reverse"
+  ],
+  "orientation_maps": "all 120 permutations of 1..5, and all 120 of 0..4",
+  "direct_integer_views": "full/c1/body16, forward/reverse; literal values only, no reduction",
+  "grammar": "0 resets key cursor to -1 without emitting a bit; 1..5 move forward and emit the reached bit; minimum skip required; no wrap at key end.",
+  "bytes": "ASCII, MSB first, 8-bit, phase zero. Incomplete trailing bits and stopped suffixes remain explicit UNKNOWN; no deletion/padding.",
+  "selection": "Read all all-nine complete printable candidates if any; also top twelve diagnostics per map kind ranked by shortest consumed prefix, then total prefix, then setting ID.",
+  "success": "Coherent Finnish or English across several complete messages, exact re-encryption; ASCII/printability alone is not language.",
+  "eye_allowlist": [
+    "data/derived/messages.json"
+  ],
+  "already_exposed_all_nine": true,
+  "unknown_key_fitting": false,
+  "gate_credit": 0,
+  "per_screen_cap_seconds": 3600
+}
