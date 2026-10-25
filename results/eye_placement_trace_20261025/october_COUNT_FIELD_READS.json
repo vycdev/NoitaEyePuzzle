@@ -1,0 +1,254 @@
+[
+  {
+    "call": "0x5a8dbb",
+    "field_instructions": [
+      "0x5a8dc0"
+    ],
+    "context": [
+      "5a8dbb: call 0x4371e0",
+      "5a8dc0: cmp dword ptr [eax + 0xb8], 0",
+      "5a8dc7: jg 0x5a8f58",
+      "5a8dcd: call 0x4371e0",
+      "5a8dd2: mov eax, dword ptr [eax + 0xc]",
+      "5a8dd5: mov edi, dword ptr [eax + 0x48]",
+      "5a8dd8: add edi, 0x50",
+      "5a8ddb: mov dword ptr [ebp - 0x10], edi",
+      "5a8dde: je 0x5a8f58",
+      "5a8de4: mov eax, dword ptr [0xe40d08]",
+      "5a8de9: lea ecx, [ebp - 0x28]",
+      "5a8dec: xor eax, 0xe4bc7e0",
+      "5a8df1: movd xmm0, eax",
+      "5a8df5: cvtdq2pd xmm1, xmm0",
+      "5a8df9: shr eax, 0x1f",
+      "5a8dfc: addsd xmm1, qword ptr [eax*8 + 0xd39130]",
+      "5a8e05: call 0x448680",
+      "5a8e0a: call 0x4371e0",
+      "5a8e0f: movsd xmm3, qword ptr [0xd38100]",
+      "5a8e17: xor eax, eax"
+    ]
+  },
+  {
+    "call": "0x62f876",
+    "field_instructions": [
+      "0x62f887"
+    ],
+    "context": [
+      "62f876: call 0x4371e0",
+      "62f87b: movss xmm2, dword ptr [esp + 0x30]",
+      "62f881: movss xmm3, dword ptr [esp + 0x24]",
+      "62f887: mov ecx, dword ptr [eax + 0xc0]",
+      "62f88d: mov eax, dword ptr [eax + 0xc4]",
+      "62f893: mov dword ptr [esp + 0x1c], ecx",
+      "62f897: subss xmm2, dword ptr [esp + 0x1c]",
+      "62f89d: mov dword ptr [esp + 0x20], eax",
+      "62f8a1: subss xmm3, dword ptr [esp + 0x20]",
+      "62f8a7: movaps xmm0, xmm2",
+      "62f8aa: movss dword ptr [esp + 0x30], xmm2",
+      "62f8b0: mulss xmm0, xmm2",
+      "62f8b4: movaps xmm1, xmm3",
+      "62f8b7: movss dword ptr [esp + 0x24], xmm3",
+      "62f8bd: mulss xmm1, xmm3",
+      "62f8c1: addss xmm1, xmm0",
+      "62f8c5: movss xmm0, dword ptr [0xe0ab3c]",
+      "62f8cd: mulss xmm0, xmm0",
+      "62f8d1: comiss xmm0, xmm1",
+      "62f8d4: jbe 0x62f926"
+    ]
+  },
+  {
+    "call": "0x62f926",
+    "field_instructions": [
+      "0x62f92d"
+    ],
+    "context": [
+      "62f926: call 0x4371e0",
+      "62f92b: push 0",
+      "62f92d: mov ecx, dword ptr [eax + 0xc0]",
+      "62f933: mov eax, dword ptr [eax + 0xc4]",
+      "62f939: mov dword ptr [esp + 0x2c], ecx",
+      "62f93d: movss xmm0, dword ptr [esp + 0x2c]",
+      "62f943: addss xmm0, dword ptr [esp + 0x34]",
+      "62f949: mov dword ptr [esp + 0x30], eax",
+      "62f94d: lea eax, [esp + 0x20]",
+      "62f951: push eax",
+      "62f952: movss dword ptr [esp + 0x24], xmm0",
+      "62f958: movss xmm0, dword ptr [esp + 0x34]",
+      "62f95e: addss xmm0, dword ptr [esp + 0x2c]",
+      "62f964: movss dword ptr [esp + 0x28], xmm0",
+      "62f96a: call 0x4371e0",
+      "62f96f: mov ecx, eax",
+      "62f971: call 0x5bd020",
+      "62f976: mov eax, dword ptr [esp + 0x1c]",
+      "62f97a: mov dword ptr [esp + 0x70], eax",
+      "62f97e: mov eax, dword ptr [esp + 0x20]",
+      "62f982: mov dword ptr [esp + 0x74], eax"
+    ]
+  },
+  {
+    "call": "0x6300ad",
+    "field_instructions": [
+      "0x6300d1"
+    ],
+    "context": [
+      "6300ad: call 0x4371e0",
+      "6300b2: movss xmm1, dword ptr [ebx + 0x9c]",
+      "6300ba: xorps xmm0, xmm0",
+      "6300bd: subss xmm1, xmm0",
+      "6300c1: movss xmm0, dword ptr [ebx + 0xa0]",
+      "6300c9: subss xmm0, dword ptr [0xd389e4]",
+      "6300d1: mov ecx, dword ptr [eax + 0xc0]",
+      "6300d7: mov eax, dword ptr [eax + 0xc4]",
+      "6300dd: mov dword ptr [esp + 0x40], ecx",
+      "6300e1: lea ecx, [esp + 0x70]",
+      "6300e5: push 0xce626c",
+      "6300ea: movss dword ptr [esp + 0x3c], xmm0",
+      "6300f0: movss xmm0, dword ptr [0xd38110]",
+      "6300f8: mov dword ptr [esp + 0x48], eax",
+      "6300fc: movss dword ptr [esp + 0x28], xmm1",
+      "630102: movss dword ptr [esp + 0x38], xmm0",
+      "630108: call 0x41c980"
+    ]
+  },
+  {
+    "call": "0x63053b",
+    "field_instructions": [
+      "0x630550"
+    ],
+    "context": [
+      "63053b: call 0x4371e0",
+      "630540: movss xmm2, dword ptr [ebx + 0xac]",
+      "630548: movss xmm1, dword ptr [ebx + 0xb0]",
+      "630550: mov ecx, dword ptr [eax + 0xc0]",
+      "630556: mov eax, dword ptr [eax + 0xc4]",
+      "63055c: mov dword ptr [esp + 0x20], eax",
+      "630560: lea eax, [esp + 0x1c]",
+      "630564: subss xmm1, dword ptr [esp + 0x20]",
+      "63056a: mov dword ptr [esp + 0x1c], ecx",
+      "63056e: subss xmm2, dword ptr [esp + 0x1c]",
+      "630574: push eax",
+      "630575: mulss xmm1, dword ptr [0xd38070]",
+      "63057d: mulss xmm2, dword ptr [0xd38070]",
+      "630585: movss dword ptr [esp + 0x24], xmm1",
+      "63058b: movss dword ptr [esp + 0x20], xmm2",
+      "630591: call 0x630d30",
+      "630596: jmp 0x630611"
+    ]
+  },
+  {
+    "call": "0x63068e",
+    "field_instructions": [
+      "0x630699"
+    ],
+    "context": [
+      "63068e: call 0x4371e0",
+      "630693: mov edx, dword ptr [ebx + 0xb4]",
+      "630699: mov ecx, dword ptr [eax + 0xc0]",
+      "63069f: mov dword ptr [edx + 0x50], ecx",
+      "6306a2: mov eax, dword ptr [eax + 0xc4]",
+      "6306a8: mov dword ptr [edx + 0x54], eax",
+      "6306ab: call 0x4371e0",
+      "6306b0: mov dword ptr [esp + 0x78], 0xc2700000",
+      "6306b8: mov eax, dword ptr [eax + 0xc]",
+      "6306bb: movss xmm1, dword ptr [eax + 8]",
+      "6306c0: movss xmm0, dword ptr [eax + 0xc]",
+      "6306c5: mulss xmm1, dword ptr [0xd381e8]",
+      "6306cd: mulss xmm0, dword ptr [0xd381e8]",
+      "6306d5: addss xmm1, dword ptr [eax]",
+      "6306d9: addss xmm0, dword ptr [eax + 4]",
+      "6306de: movss dword ptr [esp + 0x1c], xmm1",
+      "6306e4: mov eax, dword ptr [esp + 0x1c]",
+      "6306e8: movss dword ptr [esp + 0x20], xmm0"
+    ]
+  },
+  {
+    "call": "0x6d327d",
+    "field_instructions": [
+      "0x6d3287"
+    ],
+    "context": [
+      "6d327d: call 0x4371e0",
+      "6d3282: mov eax, dword ptr [0xe41114]",
+      "6d3287: mov ecx, dword ptr [eax + 0xb8]",
+      "6d328d: lea esi, [eax + 0xb4]",
+      "6d3293: sub ecx, dword ptr [esi]",
+      "6d3295: sar ecx, 2",
+      "6d3298: mov dword ptr [esp + 0x14], eax",
+      "6d329c: cmp ecx, ebx",
+      "6d329e: jg 0x6d3315",
+      "6d32a0: mov dword ptr [esp + 0x28], 0",
+      "6d32a8: jmp 0x6d32b0",
+      "6d32aa: lea ebx, [ebx]",
+      "6d32b0: mov eax, dword ptr [esi + 4]",
+      "6d32b3: lea ecx, [esp + 0x28]",
+      "6d32b7: cmp ecx, eax",
+      "6d32b9: jae 0x6d32ea",
+      "6d32bb: mov ecx, dword ptr [esi]",
+      "6d32bd: lea edx, [esp + 0x28]",
+      "6d32c1: cmp ecx, edx",
+      "6d32c3: ja 0x6d32ea",
+      "6d32c5: mov edi, edx",
+      "6d32c7: sub edi, ecx",
+      "6d32c9: sar edi, 2",
+      "6d32cc: cmp eax, dword ptr [esi + 8]",
+      "6d32cf: jne 0x6d32da",
+      "6d32d1: push 1",
+      "6d32d3: mov ecx, esi",
+      "6d32d5: call 0x43a720",
+      "6d32da: mov ecx, dword ptr [esi + 4]"
+    ]
+  },
+  {
+    "call": "0x77fcfb",
+    "field_instructions": [
+      "0x77fd03"
+    ],
+    "context": [
+      "77fcfb: call 0x4371e0",
+      "77fd00: xorps xmm4, xmm4",
+      "77fd03: mov ecx, dword ptr [eax + 0xc0]",
+      "77fd09: mov eax, dword ptr [eax + 0xc4]",
+      "77fd0f: mov dword ptr [ebp - 0x5b8], eax",
+      "77fd15: lea eax, [ebp - 0x90]",
+      "77fd1b: movss xmm2, dword ptr [ebp - 0x5b8]",
+      "77fd23: subss xmm2, dword ptr [ebp - 0x5b0]",
+      "77fd2b: mov dword ptr [ebp - 0x5bc], ecx",
+      "77fd31: mov ecx, edi",
+      "77fd33: movss xmm3, dword ptr [ebp - 0x5bc]",
+      "77fd3b: subss xmm3, dword ptr [ebp - 0x58c]",
+      "77fd43: push eax",
+      "77fd44: mulss xmm2, dword ptr [ebp - 0x598]",
+      "77fd4c: lea eax, [ebp - 0x630]",
+      "77fd52: push eax",
+      "77fd53: lea eax, [ebp - 0x640]"
+    ]
+  },
+  {
+    "call": "0x9e1208",
+    "field_instructions": [
+      "0x9e1218"
+    ],
+    "context": [
+      "9e1208: call 0x4371e0",
+      "9e120d: mov ebx, dword ptr [ebp + 8]",
+      "9e1210: movss xmm4, dword ptr [0xd38348]",
+      "9e1218: mov ecx, dword ptr [eax + 0xc0]",
+      "9e121e: mov eax, dword ptr [eax + 0xc4]",
+      "9e1224: mov dword ptr [ebp - 0x28], ecx",
+      "9e1227: mov ecx, ebx",
+      "9e1229: movss xmm0, dword ptr [ebp - 0x28]",
+      "9e122e: subss xmm0, dword ptr [ebp - 0x14]",
+      "9e1233: mov dword ptr [ebp - 0x24], eax",
+      "9e1236: mov eax, dword ptr [ebx + 0x50]",
+      "9e1239: movss xmm1, dword ptr [ebp - 0x24]",
+      "9e123e: subss xmm1, dword ptr [ebp - 0x1c]",
+      "9e1243: mov dword ptr [ebp - 0x18], eax",
+      "9e1246: movss xmm2, dword ptr [ebp - 0x18]",
+      "9e124b: mov eax, dword ptr [ebx + 0x54]",
+      "9e124e: subss xmm2, xmm0",
+      "9e1252: movd xmm0, dword ptr [0xe0ab4c]",
+      "9e125a: cvtdq2ps xmm0, xmm0",
+      "9e125d: mov dword ptr [ebp - 0x14], eax",
+      "9e1260: movss xmm3, dword ptr [ebp - 0x14]"
+    ]
+  }
+]

@@ -1,3 +1,27 @@
+On October 25, 2026, we traced how the game places all nine eye messages in the first eastern and western parallel worlds.
+The world seed and biome map choose locations, while the four matching east and west pairs share corresponding map cells.
+The resolved code keeps each message's content and orientation fixed, but one game-state counter and its role in later playthroughs remain unknown.
+A carried-state replay of the existing card procedures produced no readable text and stopped before the second message.
+The next step is to identify that counter and how saving, resetting and starting another playthrough affect it.
+
+## Eye placement trace - October 25
+
+Owner/orchestrator-authorized Tier 1; start **10:11:12 UTC**, hard deadline **13:11:12 UTC**. [Report](EYE_PLACEMENT_TRACE_20261025.md), [scope](../results/eye_placement_trace_20261025/SCOPE.json), [summary](../results/eye_placement_trace_20261025/SUMMARY.json), [native replay](../results/eye_placement_trace_20261025/EMULATION.json), [locations](../results/eye_placement_trace_20261025/EXAMPLE_LOCATIONS.csv), [verification](../results/eye_placement_trace_20261025/VERIFICATION.json). One agent; no fitted unknown key or gate credit/change. Confirmed mechanism evidence is not cipher SIGNAL or a Tier 2 promotion.
+
+| Tier 1 hypothesis | Expected observation/test | Result and numerical line |
+| --- | --- | --- |
+| Native state changes message identity or placement. | Enumerate pinned direct callers; bind side, seed, map and selector reads; compare both builds. | **SIGNAL for placement mechanism only:** two direct placement calls per build; IDs0/2/4/6/8 east and1/3/5/7 west. No resolved content/orientation switch. Computed caller completeness remains UNKNOWN. |
+| East/west pairs share generated locations. | Native replay against independent cell-search arithmetic and default map/XML masks. | **Confirmed known community pairing:**94 synthetic cases/11,299,442 instruction events,64 paired ranks,28 supplied-map/fractional cases and12 extra float checks pass. Static masks have1,500/1,517 eligible cells;103 historical/current classification differences. Slots can overlap. |
+| Progress, orbs or New Game+ select different content. | Bind the mod-used flag, named session counter and orb getter separately; audit the integer gate. | **UNCLEAR for complete lifecycle:** mod-used gate confirmed; resolved selector has no direct orb-vector/named New Game+ read. Game+0xb8/current+0xc0 signed>0 suppresses attempts, but its name/writers remain UNKNOWN. No ID/content change follows from it. |
+| The first marker is calculated from position. | Follow every initializer argument and compare fixed ID/c0 association. | **NOTHING in runtime placement:** nine fixed c0 values, no coordinate-to-c0 computation or special renderer handling. Offline purpose remains UNKNOWN. |
+| Pair-interleaved concatenation decodes under the existing magician menu. | Carry state through E1,W1,E2,W2,E3,W3,E4,W4,E5; discard interior markers, retain headers; positive cross-boundary control first. | **NOTHING:**14,097,384 settings,0 complete joined streams/caps; longest prefix14, first boundary98,0 boundaries reached.332 scalar control comparisons pass. Prior E1 necessity already predicts this;0 new independent negative coverage. |
+
+Numerical line: **nine IDs, four paired search slots plus E5; two direct placement calls per build; zero plaintexts, unknown-key fits, original-key gate credit/change or new independent cipher exclusions.** Native graphics, complete save/reset dispatch, indirect reachability and the integer gate's meaning remain UNKNOWN. Historical sources/receipts are preserved. **Setup exception:** Python's initial venv bootstrap used system temporary storage outside the authorized roots before TEMP/TMP were redirected; this was disclosed and no outside cleanup was attempted. Later package/research writes were repository-local; no global installation, game process, saves, private fixture, historical answer, login, contact, external posting, power/event-log audit or persistent settings change occurred.
+
+Single proposed next agent-only task: **bounded def-use audit of the native Game+0xb8/current+0xc0 suppression counter and its save/reset/New Game+ lifecycle**. It requires new owner/orchestrator direction; stop after documentation/map checks, staged artifact budget, commit and push.
+
+## Previous daily summary: rapid-fire marathon
+
 On October 25, 2026, we tested thirty-nine new ideas about how the eye messages were made and what they might contain.
 None produced readable text or a confirmed structural breakthrough.
 A second automatic transcription places the podcast discussion in general world design, but its failed silence control leaves the speech unverified.

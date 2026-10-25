@@ -1,0 +1,126 @@
+{
+  "status": "PLACEMENT_MECHANISM_VERIFIED_WITH_EXPLICIT_UNKNOWNS_NO_PLAINTEXT",
+  "start_utc": "2026-10-25T10:11:12+00:00",
+  "hard_deadline_utc": "2026-10-25T13:11:12+00:00",
+  "summary_utc": "2026-10-25T10:45:46.009781+00:00",
+  "baseline_commit": "788449fcbf6e9cd7b68be0d328490e3e1bed8d0c",
+  "builds": {
+    "october": {
+      "path": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\historical_first_release_v1\\generated\\payload-2326595580679356504\\noita.exe",
+      "sha256": "c3c7d0c132033a8282ef4a6106f6f53e8bbf59cb991298eb309969b126c4e965"
+    },
+    "current": {
+      "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Noita\\noita.exe",
+      "sha256": "808d2a0ab51ea0b46e9ad2aeb3327a4b0ce3feae04f32ba26326bf585b5779bd"
+    }
+  },
+  "native_direct_placement_calls_per_build": 2,
+  "message_ID_names": [
+    {
+      "id": 0,
+      "name": "east1",
+      "c0": 50
+    },
+    {
+      "id": 1,
+      "name": "west1",
+      "c0": 80
+    },
+    {
+      "id": 2,
+      "name": "east2",
+      "c0": 36
+    },
+    {
+      "id": 3,
+      "name": "west2",
+      "c0": 76
+    },
+    {
+      "id": 4,
+      "name": "east3",
+      "c0": 63
+    },
+    {
+      "id": 5,
+      "name": "west3",
+      "c0": 34
+    },
+    {
+      "id": 6,
+      "name": "east4",
+      "c0": 27
+    },
+    {
+      "id": 7,
+      "name": "west4",
+      "c0": 77
+    },
+    {
+      "id": 8,
+      "name": "east5",
+      "c0": 33
+    }
+  ],
+  "location_rule": "Slot k in seeded eligible-cell search; ID2k-2 east at(+512*w+512*i-ox+48,512*j-oy+64), ID2k-1 west at(-512*w+512*i-ox+48,512*j-oy+64). West k1..4, east k1..5; native float-rounding/truncation contract is in replay source.",
+  "pairing": "First four search slots pair E_k/W_k under identical map and seed, separated by2*512*w horizontally. Existing community observation, now native checked.",
+  "runtime": "Player side/entry done flags and two suppression gates control attempts; seed/map control positions. No resolved content/orientation/reading-direction change. ID selects hardcoded content including c0.",
+  "unknowns": [
+    "Game+0xb8/current+0xc0 integer suppression field semantic name/complete writers and relation to New Game+",
+    "Computed/indirect caller completeness and full component/scheduler/save/reset dispatch",
+    "Special neighbor branch of player-biome query, translation/notification helpers and startup allocation/failure paths",
+    "Final sprite/cache/virtual graphics and complete live on-screen behavior",
+    "Authoring cipher, authorial global reading order, offline c0 meaning"
+  ],
+  "source_scan_counts": [
+    {
+      "archive": "october2020",
+      "files": 3898,
+      "matching_files": 66
+    },
+    {
+      "archive": "installed",
+      "files": 5402,
+      "matching_files": 78
+    }
+  ],
+  "controls": {
+    "synthetic_native_cases": 94,
+    "synthetic_instruction_events": 11299442,
+    "paired_rank_checks": 64,
+    "static_map_and_fractional_cases": 28,
+    "extra_float_cases": 12,
+    "literal_scalar_comparisons": 332
+  },
+  "literal": {
+    "settings": 14097384,
+    "caps": 0,
+    "complete_joined_streams": 0,
+    "longest_prefix": 14,
+    "first_boundary": 98,
+    "boundaries_reached": 0,
+    "new_independent_negative_coverage": 0
+  },
+  "unknown_key_fits": 0,
+  "original_key_gate_credit_or_change": 0,
+  "sources": {
+    "scripts/eye_placement_trace_20261025.py": {
+      "sha256": "c082a7b69eb59afdeeb64b6953596d70e27d9927f2472eb02213d5d8d8ee9d80",
+      "bytes": 25139
+    },
+    "scripts/eye_placement_emulate_20261025.py": {
+      "sha256": "6e3976c2832b25002f7b663be2c8d1bc3cad338a3501281a9c5eb38bbe06c7ec",
+      "bytes": 9732
+    },
+    "scripts/eye_placement_compare_20261025.py": {
+      "sha256": "667c3dc6460ba61802bd8e2ea1ab1c6cea334a8ab00c9f70ff7601c3fdca450a",
+      "bytes": 8290
+    },
+    "scripts/eye_placement_literal_20261025.py": {
+      "sha256": "5cdcc5d262012534334d8231a651e7a550d31dc35dddce52f652ca8f059f1849",
+      "bytes": 6636
+    }
+  },
+  "safety_exception": "Initial venv ensurepip bootstrap used inherited system TEMP outside authorized write roots; disclosed, no external cleanup attempted. Subsequent pip/research writes directed into repository. No global installation.",
+  "next": "Bounded def-use audit of the unresolved native Game count gate and save/reset/New Game+ lifecycle; requires new owner/orchestrator direction."
+}

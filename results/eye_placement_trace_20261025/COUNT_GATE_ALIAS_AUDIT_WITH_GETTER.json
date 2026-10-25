@@ -1,0 +1,36 @@
+{
+  "status": "HEURISTIC_CANDIDATES_NOT_COMPLETENESS",
+  "global_load_starts": 2229,
+  "windows": 2241,
+  "inferred_method_entries": [
+    "0x42c650",
+    "0x4371e0",
+    "0x44a660",
+    "0x44a670",
+    "0x44a680",
+    "0x5bc980",
+    "0x5bce50",
+    "0x5bcff0",
+    "0x5bd020",
+    "0x5bd3e0",
+    "0x5bd410",
+    "0x5bd670"
+  ],
+  "hits": {
+    "0x5a8dc0": [
+      "5a8dbb: call 0x4371e0",
+      "5a8dc0: cmp dword ptr [eax + 0xb8], 0",
+      "5a8dc7: jg 0x5a8f58",
+      "5a8dcd: call 0x4371e0",
+      "5a8dd2: mov eax, dword ptr [eax + 0xc]",
+      "5a8dd5: mov edi, dword ptr [eax + 0x48]",
+      "5a8dd8: add edi, 0x50",
+      "5a8ddb: mov dword ptr [ebp - 0x10], edi",
+      "5a8dde: je 0x5a8f58",
+      "5a8de4: mov eax, dword ptr [0xe40d08]",
+      "5a8de9: lea ecx, [ebp - 0x28]",
+      "5a8dec: xor eax, 0xe4bc7e0"
+    ]
+  },
+  "limits": "Linear windows with approximate register aliases; branches, stack aliases, indirect stores, full state restore and unknown calls are not solved. Candidate function alignment/semantics must be checked independently; no absence claim."
+}

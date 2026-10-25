@@ -1,0 +1,7 @@
+{
+  "status": "WRITE_ROOT_RESTRICTION_EXCEPTION",
+  "description": "The initial python -B -m venv command preceded TEMP/TMP redirection. Inherited values were C:/Users/Vycto/AppData/Local/Temp; Python312 ensurepip source at Lib/ensurepip/__init__.py lines167..190 uses TemporaryDirectory and writes bundled wheels there. Transient bootstrap writes therefore occurred outside the authorized repository/scratchpad roots.",
+  "disclosure": "Explicitly disclosed in user commentary and the report. No manual outside-root cleanup or filesystem audit was attempted.",
+  "correction": "Subsequent pip command set TEMP/TMP to results/eye_placement_trace_20261025/generated/tmp, used --no-cache-dir and --disable-pip-version-check, installed capstone5.0.9 and unicorn2.1.4 only in local ignored venv. No persistent/global package or setting change.",
+  "read_only_setup_evidence": "Inspected inherited TEMP/TMP environment variables and the exact installed Python ensurepip source, not power/event logs or private data."
+}

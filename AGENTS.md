@@ -1,3 +1,30 @@
+# Completed: native Eye placement trace, October 25, 2026.
+
+Owner/orchestrator-authorized Tier 1; start10:11:12 UTC, hard deadline13:11:12 UTC.
+Two direct placement calls per pinned build select side-1/+1; IDs0/2/4/6/8
+are E1..E5 and1/3/5/7 are W1..W4. Seeded cell searches pair four E/W slots,
+with unpaired E5 and permitted overlaps; default paired x differs by71,680.
+This verifies a known community pairing, not an intended cipher order.
+94 synthetic native cases/11,299,442 instruction events,64 paired-rank checks,
+28 supplied-map/fractional cases and12 additional float checks pass.
+Static default masks contain1,500 October/1,517 current eligible cells,103
+classifications changed. Current mask matches all3,360 community cells.
+Mod-used gating is bound; Game+0xb8/current+0xc0 signed>0 also suppresses
+placement but its meaning/writers and New Game+ lifecycle remain UNKNOWN.
+No resolved runtime content/orientation/reading change or c0-position operation.
+14,097,384 carried-state magician settings give0 complete joined streams/caps,
+max prefix14 before the first boundary98;0 new independent negative coverage.
+No unknown-key fit or original-key gate credit/change. Historical sources and
+receipts remain unchanged. Public Capstone/Unicorn are installed locally only.
+Setup exception: initial venv bootstrap used inherited system TEMP outside the
+authorized write roots before redirection; disclosed, no outside cleanup.
+No game process, private fixture, historical answer, saves, login, contact,
+external post, power/event-log audit or persistent settings change occurred.
+Exact report: notes/EYE_PLACEMENT_TRACE_20261025.md and compact dated receipts.
+Single proposed next agent-only task: bounded def-use audit of the unresolved
+native suppression counter and its save/reset/New Game+ lifecycle. Requires new
+direction; do not start a second task. Finish checks, artifact budget, commit/push.
+
 # Standing owner authorization: orchestrated research loop (October 24-25, 2026)
 
 The repository owner has instructed, in their own words to the orchestrator (Claude): keep the

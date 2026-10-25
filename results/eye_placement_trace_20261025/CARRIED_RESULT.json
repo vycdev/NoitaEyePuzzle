@@ -1,0 +1,84 @@
+{
+  "status": "NOTHING",
+  "native": {
+    "start_utc": "2026-10-25T10:36:45.156853+00:00",
+    "end_utc": "2026-10-25T10:36:46.511721+00:00",
+    "command": [
+      "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\developer_passphrases_20261024\\generated\\procedures.exe",
+      "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\eye_placement_trace_20261025\\generated\\CARRIED_ID_ORDER.bin",
+      "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\eye_placement_trace_20261025\\generated\\CARRIED_ID_ORDER_TOP.tsv",
+      "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\eye_placement_trace_20261025\\CARRIED_ID_ORDER_NATIVE.json",
+      "120"
+    ],
+    "returncode": 0,
+    "result": {
+      "status": "COMPLETE",
+      "banks": 2359,
+      "decks": 18,
+      "configurations": 14097384,
+      "message_decodes": 14097384,
+      "capped_decodes": 0,
+      "complete_E1": 0,
+      "complete_all_nine": 0,
+      "max_E1_matched": 14,
+      "seconds": 1.33325
+    }
+  },
+  "message_order": [
+    {
+      "name": "east1",
+      "start_observation": 0,
+      "length": 98
+    },
+    {
+      "name": "west1",
+      "start_observation": 98,
+      "length": 102
+    },
+    {
+      "name": "east2",
+      "start_observation": 200,
+      "length": 117
+    },
+    {
+      "name": "west2",
+      "start_observation": 317,
+      "length": 101
+    },
+    {
+      "name": "east3",
+      "start_observation": 418,
+      "length": 136
+    },
+    {
+      "name": "west3",
+      "start_observation": 554,
+      "length": 123
+    },
+    {
+      "name": "east4",
+      "start_observation": 677,
+      "length": 118
+    },
+    {
+      "name": "west4",
+      "start_observation": 795,
+      "length": 119
+    },
+    {
+      "name": "east5",
+      "start_observation": 914,
+      "length": 113
+    }
+  ],
+  "input_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+  "wire_sha256": "37d21a1ae2d97ceb8d2a359c28479de7e66589bf9d590be544cef3049395de55",
+  "wire_symbols_excluding_first_marker": 1027,
+  "first_panel_boundary": 98,
+  "boundaries_reached": 0,
+  "complete_joined_streams": 0,
+  "legacy_field_note": "Native complete_E1 and max_E1_matched refer to the one supplied joined wire in this invocation, not a second reset-per-panel run.",
+  "gate_credit": 0,
+  "new_independent_negative_coverage": 0,
+  "interpretation": "No path reached the first panel boundary, so no cross-panel decoder or readable continuation was found. This agrees with the already-negative E1 necessity and cannot exclude other keys, recipes, orders or frames."
+}

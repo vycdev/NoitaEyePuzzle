@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "build": "october",
+      "side": -1,
+      "offset_x": 2304.3,
+      "steps": 1726
+    },
+    {
+      "build": "october",
+      "side": -1,
+      "offset_x": 100000000.3,
+      "steps": 1726
+    },
+    {
+      "build": "october",
+      "side": -1,
+      "offset_x": -100000000.3,
+      "steps": 1726
+    },
+    {
+      "build": "october",
+      "side": 1,
+      "offset_x": 2304.3,
+      "steps": 2121
+    },
+    {
+      "build": "october",
+      "side": 1,
+      "offset_x": 100000000.3,
+      "steps": 2121
+    },
+    {
+      "build": "october",
+      "side": 1,
+      "offset_x": -100000000.3,
+      "steps": 2121
+    },
+    {
+      "build": "current",
+      "side": -1,
+      "offset_x": 2304.3,
+      "steps": 1726
+    },
+    {
+      "build": "current",
+      "side": -1,
+      "offset_x": 100000000.3,
+      "steps": 1726
+    },
+    {
+      "build": "current",
+      "side": -1,
+      "offset_x": -100000000.3,
+      "steps": 1726
+    },
+    {
+      "build": "current",
+      "side": 1,
+      "offset_x": 2304.3,
+      "steps": 2121
+    },
+    {
+      "build": "current",
+      "side": 1,
+      "offset_x": 100000000.3,
+      "steps": 2121
+    },
+    {
+      "build": "current",
+      "side": 1,
+      "offset_x": -100000000.3,
+      "steps": 2121
+    }
+  ],
+  "correction": "The independent model now explicitly rounds the final x+48 addition to binary32, matching native addss before truncation. Original synthetic/default values are unchanged; these additional large-offset probes validate the rounding distinction."
+}

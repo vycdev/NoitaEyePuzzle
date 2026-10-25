@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "checks": 332,
+  "carried_boundaries": [
+    45,
+    90
+  ],
+  "complete_stream_symbols": 135,
+  "native": {
+    "start_utc": "2026-10-25T10:36:44.996429+00:00",
+    "end_utc": "2026-10-25T10:36:45.093406+00:00",
+    "command": [
+      "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\developer_passphrases_20261024\\generated\\procedures.exe",
+      "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\eye_placement_trace_20261025\\generated\\CONTROL.bin",
+      "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\eye_placement_trace_20261025\\generated\\CARRIED_CONTROL_TOP.tsv",
+      "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\eye_placement_trace_20261025\\CARRIED_CONTROL_NATIVE.json",
+      "30",
+      "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\eye_placement_trace_20261025\\generated\\CARRIED_CONTROL_AUDIT.tsv"
+    ],
+    "returncode": 0,
+    "result": {
+      "status": "COMPLETE",
+      "banks": 1,
+      "decks": 1,
+      "configurations": 332,
+      "message_decodes": 332,
+      "capped_decodes": 0,
+      "complete_E1": 56,
+      "complete_all_nine": 56,
+      "max_E1_matched": 135,
+      "seconds": 0.0139689
+    }
+  },
+  "source": {
+    "path": "scripts/developer_passphrase_procedures_20261024.cpp",
+    "sha256": "f649c50291966c83b943749f1cd516d1b56f4051b813fb1b1e3df5407ff68c97"
+  },
+  "binary_sha256": "a4f4b51ffcba466beb84d8f05e43c3d195e405df278b96d3ef4fdd886c3b8bcd",
+  "controls": "Native all-slot/before-after/initial-marker modes agree with historical independent exhaustive Python decoder. A supplied 135-symbol plant crosses both panel cuts; resetting the second panel changes its ciphertext. No unknown-key recovery/gate credit."
+}

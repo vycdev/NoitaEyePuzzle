@@ -1,5 +1,10 @@
 # Noita Eye Messages
 
+**Unsolved; the October 25 native placement trace is complete within its stated scope.** The [report](notes/EYE_PLACEMENT_TRACE_20261025.md) verifies fixed message IDs, seed-dependent locations and four known east/west pairs, with E5 unpaired. The resolved code changes placement attempts and coordinates, without changing stored content or reading orientation. One native suppression counter and the complete save/reset/graphics lifecycle remain unknown. A carried-state replay of 14,097,384 existing magician settings finds no readable result and never reaches a message boundary; this repeats the prior E1 necessity. The original-key gate and historical receipts remain unchanged. The next proposed task resolves that counter after new direction. The report also records an initial venv bootstrap temporary-directory restriction exception.
+
+## Earlier October 25 rapid-fire marathon
+
+
 **Unsolved; the October 25 rapid-fire marathon is complete.** The [ranked report](notes/RAPID_FIRE_MARATHON_20261025.md) records 39 tested hypotheses: 23 NOTHING, 16 UNCLEAR and no SIGNAL; one duplicate was skipped. Six new deck constructions and the other finite payload tests produced no complete readable message. The save phrases occur in cached May 2020 files; the podcast audit remains unverified after a failed silence control. Historical receipts and the original-key gate are unchanged. The next proposed task traces message placement dependencies on world position and progression, after new direction.
 
 ## Earlier October 25 frozen RNG completion

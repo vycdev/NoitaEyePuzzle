@@ -1,5 +1,10 @@
 # Noita Eye Messages: research report
 
+## October 25 native placement addendum
+
+The [placement trace](notes/EYE_PLACEMENT_TRACE_20261025.md) binds the two direct side callers in October and the pinned installed build. Even IDs select E1-E5, odd IDs W1-W4; the same seeded candidate-cell searches produce four east/west pairs and unpaired E5. Locations depend on seed/map, with exact background-string eligibility, mod-used gating and an unidentified positive integer suppression gate. No resolved content, orientation, reading-direction or position-to-c0 transform is found. Complete counter/save/reset/graphics behavior remains UNKNOWN. The requested carried-state magician replay yields 0 complete joined streams/caps over 14,097,384 settings, max prefix 14 before the first boundary at 98; the old E1 negative already predicts it, so it receives 0 new independent exclusion credit. No readable plaintext, unknown-key fit or gate credit/change occurred. The report explicitly records the bootstrap temporary-directory restriction exception; historical conclusions below remain unchanged.
+
+
 **Final wrap-up - October 17, 2026, early at the user's request.** Research is
 paused, the puzzle is unsolved, and the requested affine decision remains
 UNKNOWN. The user advanced both planned documentation follow-ups; the original

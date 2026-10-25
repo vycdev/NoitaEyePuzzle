@@ -1,0 +1,24 @@
+{
+  "status": "BOUNDED_PASS",
+  "completed_utc": "2026-10-25T10:30:40.357848+00:00",
+  "first_hour_deadline_utc": "2026-10-25T11:11:12+00:00",
+  "native_replay_cases": 94,
+  "native_instruction_steps": 11299442,
+  "boundedness": "At most 1000 cell tests per selected ID; five east/four west IDs. Two finite native placement callers per build, plus unresolved computed caller completeness. Isolated RNG, string equality and placement loop fit the bounded replay; packed initializer is a stop boundary.",
+  "next_stages": [
+    "Reconcile default biome mask and cached community locations",
+    "Trace remaining native count/NG+ and caller flags within bounded windows; keep unresolved semantics UNKNOWN",
+    "One literal carried-state magician opening-filter check",
+    "Documentation/map/artifact budget/commit/push"
+  ],
+  "corrections_so_far": [
+    "Lua/XML setup initially used unsupported spelling utf8-sig; corrected to utf-8-sig before any member body was written.",
+    "Initial 1,000,000 instruction cap was insufficient for the deliberate all-ineligible synthetic case; raised to a declared 3,000,000. No target cipher was involved.",
+    "Initial visit-manifest serializer tried to map the synthetic return sentinel to PE bytes; corrected by excluding modeled entries and sentinel. All 94 semantic controls had already passed.",
+    "Heuristic disassembly neighborhoods can start inside instructions. Only explicitly aligned/reviewed instruction windows are used as semantic evidence; aligned mod-field receipt replaces the misaligned exploratory window."
+  ],
+  "unresolved": [
+    "Semantic name and complete writers of Game+0xb8 / current Game+0xc0",
+    "Whole-engine reachability, state restore, virtual graphics/cache and computed/indirect callers"
+  ]
+}
