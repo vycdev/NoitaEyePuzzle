@@ -1,5 +1,9 @@
 # Noita Eye Messages
 
+**Unsolved; the October 25 predictive anomaly scan is complete.** The [report](notes/ANOMALY_SCAN_20261025.md) compares seven stateful ensembles across 121,856 bilingual nine-message simulations and 248 declared statistics. Three corrected columns describe known post-divergence agreement and the same thirteen-symbol rejoin counted twice. They expose a gap in the sampled source/key laws, without excluding a cipher family. Recency is closest under this comparison, but every ensemble fits poorly. The bounded native suppression-counter audit closes as **UNKNOWN** and is retired from NEXT. The proposed next task compares minimally edited natural texts under shared-class and finite-memory encoders, after new direction. Historical receipts and the original-key gate are unchanged.
+
+## Earlier October 25 second idea marathon
+
 **Unsolved; the October25 second idea marathon is complete.** The [five-persona report](notes/RAPID_FIRE_MARATHON_2_20261025.md) records40 candidates,13 discarded duplicates and27 distinct screens:24 NOTHING,3 UNCLEAR,0 SIGNAL. New literal deck, arithmetic and extraction rules produced no readable message. The only numerical lead yields mostly invalid bytes and is explained by familiar opening similarities under a conditional diagnostic. Exact coverage, the one late duplicate correction and controls are preserved; the original-key gate is unchanged. The proposed next task remains the native Eye-suppression counter audit, after new direction.
 
 ## Earlier October25 environmental artwork keys

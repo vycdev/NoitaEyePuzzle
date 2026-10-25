@@ -1,3 +1,32 @@
+# Completed: predictive anomaly scan and counter closeout, October 25, 2026.
+
+Owner/orchestrator-authorized Tier 1; start13:37:55 UTC, hard deadline17:07:55 UTC.
+Seven supplied-key stateful ensembles produce121,856 nine-message sets,
+balanced English/Finnish, with248 predeclared statistics on every set.
+Twelve all-family percentile flags are rechecked with114,688 fresh sets;
+three columns survive Holm248 at496/16,385=.03027159. They describe
+37/240 post-divergence triple agreements and the same13-symbol rejoin
+counted globally/within triples: two linked known features, not new independent
+structure or a universal family exclusion. Exact natural corpus windows supply
+all36 opening relationships;17 English/3 Finnish qualifying roots limit the prior.
+Recency is closest by frozen joint distance5.9295, but every ensemble fits poorly.
+41,912 independent feature cells agree within7.4e-14;11,403 pair controls pass.
+The bounded native phase takes513.5 seconds/547,111 tracked states: both
+constructor zeros and signed suppression gates pass; field name and complete
+save/reset/New Game+ lifecycle remain UNKNOWN. CLOSE this recurring NEXT item
+as UNKNOWN; do not recommend it again. Historical recommendations stay preserved.
+No unknown-key fit, original-key gate credit/change, private fixture, historical
+answer, saves, game, login, contact, external post, unrelated-process intervention,
+power/event-log access or persistent settings change occurred. NumPy is installed
+only under ignored repository generated storage; TEMP/TMP/cache stay local.
+Exact scope, priors, finite limits and receipts: notes/ANOMALY_SCAN_20261025.md
+and results/anomaly_scan_20261025/. Three corrected ensemble deviations supply
+no new cipher SIGNAL or Tier2 promotion. Finish checks, artifact budget, commit/push.
+Single proposed next agent-only task: compare corpus-pinned minimally edited
+natural-text templates under fixed shared-class/finite-memory encoders against
+the joint two-triple rejoin curves, without Eye key fitting. Requires new direction;
+do not start it here. The suppression-counter task is retired, not NEXT.
+
 # Completed: persona-driven rapid-fire marathon 2, October25,2026.
 
 Owner/orchestrator-authorized Tier1; start12:50:01 UTC, hard deadline15:50:01 UTC.
