@@ -1,5 +1,9 @@
 # Noita Eye Messages
 
+**Unsolved; both exact-plaintext recovery gates fail.** The [recovery report](notes/NEAR_CLASS_RECOVERY_GATE_20261025.md) tests a compiled near-class one-swap solver on fresh full-size cases under the owner's amended gate. English and Finnish each recover 0 of 4 complete plaintexts; character agreement is 4.28–7.30%, and every selected output needs hundreds of repairs. All outputs were sealed before revealing answers. Random controls produce no valid readable message, though the English n-gram score alone falsely favors all four nulls. No Eye ciphertext is opened, hashed or fitted. The next proposed task tests a supplied-plaintext constraint solver on fresh synthetic keys to isolate the key-search barrier, after new direction.
+
+## Earlier October25 independent-corpus replication and recovery planning
+
 **Unsolved; independent-corpus replication and recovery planning are complete.** The [report](notes/NEAR_CLASS_REPLICATION_AND_RECOVERY_PLAN_20261025.md) repeats the one-swap advantage in the pooled comparison on new English/Finnish books: distance0.684720 versus1.060208 for the earlier best family. English passes separately; the Finnish-only source fails, and short cycles remain close. Exact parameter counting removes one83! slot gauge. Synthetic traces still admit many full action keys for the same text and ciphertext; two tiny constrained-search pilots succeed but earn no original-key gate credit. More computation cannot resolve arbitrary original slot naming. No Eye key is fitted and the original-key gate remains unchanged. The single proposed next task checks additional Finnish books with separate book/opening-root controls, after new direction.
 
 ## Earlier October25 near-class hybrid comparison

@@ -1,3 +1,43 @@
+# Owner decision: recovery gate amended to exact plaintext (October 25, 2026)
+
+The repository owner, asked directly by the orchestrator (Claude) after the near-class identifiability
+result (huge sets of keys decrypt identically, so the exact original key is unrecoverable in principle),
+chose: "Exact plaintext gate". This replaces the October 17 original-key requirement for fitted
+unknown-key recovery campaigns. The gate is now: recover the planted PLAINTEXT exactly in at least
+3 of 4 fresh planted cases within a frozen budget, with matched null controls that must not produce
+readable text; keys that differ from the planted key but decrypt identically count as success.
+Freeze the model, framing, solver, budget, inputs, nulls and success rule before generating the
+planted cases; seal outputs before revealing answers. Passing the gate authorizes one actual-input
+run on the eyes under the same frozen settings. All other rules, including the standing owner
+authorization below, still apply.
+
+# Completed: near-class exact-plaintext recovery gate, October 25, 2026.
+
+Owner/orchestrator-directed; conservative start18:31:00UTC, five-hour awake cap.
+English and separately frozen Finnish gates each fail0/4exact plaintexts.
+EN correct75/71/55/65of1027; FI72/58/44/69of1027; selected plants need
+396-531 repair steps and no output re-encrypts. All8outputs per language sealed
+before answer reveal. All8nulls lack valid readable messages;4/4English nulls
+pass the raw4gram threshold, exposing the scorer's projection limit.
+Compiled12-chain tempered search fits unknownS/reads/single swaps with D absorbed
+by the83!gauge; same600awake seconds/case.16blind cases,55,390,408scored
+keys/78,096,384proposals;9,600.047native awake seconds. Independent full replay
+checks16,432characters, zero objective error;36supplied-key messages pass.
+Research/replay finish21:22:07UTC at10,266.282awake seconds;0recorded sleep gaps;
+closeout/checks remain inside the same5hcap. No Eye run, file read or hash.
+Heuristic recovery failure is UNKNOWN for model exclusion; no new cipher SIGNAL.
+Four new public Gutenberg books fetched, no installation. Historical pins,
+receipts and frozen solver/table/source commitments preserved; all task/temp/cache
+writes repository-local. No private fixture/historical answer, game/saves/login,
+contact/external post, other-process intervention, settings or power/event logs.
+Report: notes/NEAR_CLASS_RECOVERY_GATE_20261025.md; compact receipts and ignored
+bulk hashes: results/near_class_recovery_gate_20261025/. Owner exact-plaintext gate
+at top committed unchanged; historical original-key statements remain historical.
+Finish map/tests, staged artifact budget, commit/push. Single proposed NEXT:
+test a supplied-plaintext constraint solver on fresh full-size synthetic near-class
+keys to isolate the key-search bottleneck. Requires new direction; do not start it.
+Native suppression-counter task remains retired as UNKNOWN.
+
 # Completed: near-class replication and recovery plan, October 25, 2026.
 
 Owner/orchestrator Tier1; conservative start17:42:00UTC, deadline20:42:00UTC.

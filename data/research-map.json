@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-10-24",
-  "scope": "Creative solve search reopened October10. Tier1 cheap screens live only in notes/IDEAS.md; this map retains historical scoped results and records Tier2 promotions. Neither a complete cipher catalogue nor a probability ranking. Historical next-action fields are not automatic authorizations. The owner explicitly requested three Part0 structural barrier entries on October24; that narrow exception is not a Tier2 promotion or broader authorization.",
+  "updated": "2026-10-25",
+  "scope": "Creative solve search reopened October10. Tier1 cheap screens live only in notes/IDEAS.md; this map retains historical scoped results and records Tier2 promotions. Neither a complete cipher catalogue nor a probability ranking. Historical next-action fields are not automatic authorizations. The owner explicitly requested three Part0 structural barrier entries on October24; that narrow exception is not a Tier2 promotion or broader authorization. The owner also explicitly requested the October25 near-class recovery-gate entry; this is failed solver calibration, not a Tier2 promotion.",
   "statuses": {
     "open": {
       "label": "Open",
@@ -41,7 +41,7 @@
   },
   "completionGates": [
     "Active: concrete reproducible decoder/interpretation for allnine messages, with independently verified content and declared mechanism/key/framing.",
-    "Tier1: cheap matched-null screens; no map entries or independent review. Tier2: only after SIGNAL, freeze scope and one independent review; recovery gate at least3/4 fresh planted keys.",
+    "Tier1: cheap matched-null screens; no map entries or independent review unless owner explicitly requests one. Tier2: only after SIGNAL, freeze scope and one independent review. Active owner-amended recovery gate (October25): exact complete planted plaintext in at least3/4fresh cases under a frozen budget, equivalent keys accepted, matched nulls must not yield valid readable text. Older original-key gate statements are historical.",
     "Historical October9 decision is complete and UNDETERMINED; its stop instruction was superseded by the October10 user goal."
   ],
   "history": [
@@ -8009,6 +8009,38 @@
         {
           "id": "common-clock-universal-norepeat",
           "label": "General adjacent-range certificate"
+        }
+      ]
+    },
+    {
+      "id": "near-class-exact-plaintext-recovery-gate",
+      "parent": "stateful",
+      "kind": "gate",
+      "status": "calibration",
+      "title": "Near-class exact-plaintext gates fail in English and Finnish",
+      "description": "Owner-requested full-size blind calibration of a compiled tempered key-and-text search; no Eye input access.",
+      "entryCondition": "83-card common-reset encoder with distinct letter reads and actions S composed with identity or one fixed letter-specific transposition; English27/Finnish30 alphabets; c0excluded and the complete known nine-message opening geometry conditioned.",
+      "rule": "Freeze model, gauge, source, language score, solver,600awake seconds/case, nulls and exact-plaintext rule before generation. Seal all8outputs per language before reveal. Need at least3/4complete exact plaintexts plus legal zero-repair keys and independent full re-encryption; no valid readable matched null.",
+      "observed": "English0/4exact,75/71/55/65of1027characters correct; Finnish0/4exact,72/58/44/69of1027. All16outputs need 396-542 repairs;0full re-encryptions.4/4English nulls pass raw ngram threshold but none is valid/readable; Finnish0/4raw threshold.55,390,408scored key evaluations; independent16,432-character physical/full-score replay passes. No Eye run/read/hash.",
+      "limits": "Failed finite heuristic calibration, UNKNOWN for family exclusion. Corrected projected text is not a decryption. Key-space traversal is nonexhaustive and contains revisits; language score can manufacture familiar words. English source has4natural roots; Finnish pools3previously unused books to obtain4roots after excluding cross-book windows. No heldout Eye prediction or new cipher SIGNAL.",
+      "next": "Test a known-plaintext constraint solver on fresh full-size synthetic near-class keys to isolate the key-search bottleneck before another blind recovery attempt.",
+      "revisitWhen": "A materially stronger constraint/initialization method demonstrates full-size supplied-plaintext feasibility and then passes a new frozen blind exact-plaintext gate; do not rerun the same schedule or use these revealed cases for fresh gate credit.",
+      "evidence": [
+        {
+          "path": "notes/NEAR_CLASS_RECOVERY_GATE_20261025.md",
+          "label": "Full method, blinded gate tables, source priors and failure limits"
+        },
+        {
+          "path": "results/near_class_recovery_gate_20261025/GATE_en.json",
+          "label": "Sealed English exact-plaintext gate:0/4"
+        },
+        {
+          "path": "results/near_class_recovery_gate_20261025/GATE_fi.json",
+          "label": "Separately frozen Finnish gate:0/4"
+        },
+        {
+          "path": "results/near_class_recovery_gate_20261025/PRESERVATION.json",
+          "label": "Frozen-source and historical-input preservation"
         }
       ]
     }
