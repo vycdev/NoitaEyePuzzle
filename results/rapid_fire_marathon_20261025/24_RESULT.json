@@ -1,0 +1,26 @@
+{
+  "id": "24",
+  "completed_utc": "2026-10-25T09:49:50.158934+00:00",
+  "elapsed_seconds": 0.0,
+  "result": "UNCLEAR",
+  "summary": "Boss Lua exposes limb animation, orb-scaled health and attacks; no five-class Eye action mapping was identified.",
+  "control": {
+    "orb_scaled_health_found": true,
+    "native_boss_component_found": true
+  },
+  "details": {
+    "source_files": 6,
+    "literal_hit_lines": 4,
+    "review_bundle": {
+      "path": "results\\rapid_fire_marathon_20261025\\generated\\source\\24.txt",
+      "bytes": 8668,
+      "sha256": "2b5b55d973a05ccba37cea278c5c520c71f1004befe913059be7e18459866b6e"
+    },
+    "literal_bridge_lines": [],
+    "semantic_review": {
+      "important_limit": "Large update source was inspected through selected API/field contexts; the native boss state machine is not reconstructed."
+    },
+    "limit": "Bounded source/preflight only. Native implementations, generated identifiers and inaccessible authoring code remain open."
+  },
+  "gate_credit": 0
+}

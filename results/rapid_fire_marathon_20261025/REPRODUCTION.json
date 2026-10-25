@@ -1,0 +1,27 @@
+{
+  "historical_commands": [
+    "python -X utf8 scripts/rapid_fire_marathon_20261025.py prepare",
+    "results/developer_audio_20261016/generated/venv/Scripts/python.exe -X utf8 scripts/rapid_fire_audio_20261025.py",
+    "python -X utf8 scripts/rapid_fire_marathon_20261025.py literal_banks",
+    "python -X utf8 scripts/rapid_fire_marathon_20261025.py syntaxes",
+    "python -X utf8 scripts/rapid_fire_marathon_20261025.py framing",
+    "python -X utf8 scripts/rapid_fire_marathon_20261025.py source_material",
+    "python -X utf8 scripts/rapid_fire_marathon_20261025.py provenance",
+    "python -X utf8 scripts/rapid_fire_marathon_20261025.py typed_sources",
+    "python -X utf8 scripts/rapid_fire_marathon_20261025.py secret_identifiers",
+    "python -X utf8 scripts/rapid_fire_marathon_20261025.py source_checks",
+    "python -X utf8 scripts/rapid_fire_marathon_20261025.py serializer",
+    "python -X utf8 scripts/rapid_fire_marathon_20261025.py quadratic_channel",
+    "python -X utf8 scripts/rapid_fire_marathon_20261025.py review_followups",
+    "python -X utf8 scripts/verify_rapid_fire_20261025.py",
+    "python -X utf8 scripts/finalize_rapid_fire_20261025.py",
+    "python scripts/build_research_map.py",
+    "node tests/test_research_map.cjs",
+    "python scripts/check_artifact_budget.py"
+  ],
+  "seed": 2026102509,
+  "independent_verifier_seed": 2026102510,
+  "runtime": "Python3.12 standard library; audio uses the existing pinned local faster-whisper/PyAV/NumPy venv.",
+  "replay_boundary": "These commands describe this authorized window and refuse old receipt overwrite. A later authorized replay must declare fresh output/date globals and keep all original inputs/old receipts unchanged.",
+  "manual_review": "Named source functions/contexts and selected ASR clips, not verified listening or a blanket native-code audit."
+}

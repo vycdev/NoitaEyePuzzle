@@ -1,3 +1,28 @@
+On October 25, 2026, we tested thirty-nine new ideas about how the eye messages were made and what they might contain.
+None produced readable text or a confirmed structural breakthrough.
+A second automatic transcription places the podcast discussion in general world design, but its failed silence control leaves the speech unverified.
+The four save phrases were already present in the cached May 2020 files, and six new deck constructions produced only short fragments.
+The best next step is to trace the message placement code for links to world position and game progress.
+
+## Rapid-fire idea marathon — October 25
+
+Owner/orchestrator-authorized Tier 1, three-hour wall window **09:23:02–12:23:02 UTC**. [Every hypothesis/test/control/result/rank](RAPID_FIRE_MARATHON_20261025.md), [39-tested/one-skipped table](../results/rapid_fire_marathon_20261025/TRIALS.csv), [scope](../results/rapid_fire_marathon_20261025/SCOPE.json), [verification](../results/rapid_fire_marathon_20261025/VERIFICATION.json), [generated manifest](../results/rapid_fire_marathon_20261025/MANIFEST.json).
+
+| Tier 1 hypothesis group | Test | Result and numerical line |
+| --- | --- | --- |
+| Newly declared literal deck actions decode text. | Per-letter RNG, pile deal, balanced ternary faros, cycle-walk Feistel, reciprocal and cubic physical-slot banks; exact E1 necessity and controls. | **NOTHING:** 42 banks/27,888 settings, no complete E1/caps, longest compatible prefix seven; 8,400 physical scatter and 1,209 inverse-control events pass. |
+| Nonlinear history arithmetic gives a small-alphabet no-repeat channel. | Two nonzero quadratic multipliers, two alphabets/code maps and three frames. | **NOTHING:** 24 settings/216 message trials, zero complete messages, longest prefix three; 13,778 history checks/eight source-text roundtrips pass. |
+| Typed payloads, source units or alternative framing supply structure. | Exact MIDI/mesh/polygon/RLE/coordinate grammars, UTF-8/tablet joins/material equations, c0 geometry, seam shifts, parity/Fletcher, Poro length fields, lexical identifier hashes and constant streams. | **NOTHING within finite scopes:** 999 seam controls p=1.000; zero complete joint formats; corrected polygon count is one short polygon, not seven. |
+| Developer sources or other secret machinery specify a bridge. | 17 source/provenance preflights with positive locator controls. | **16 UNCLEAR/one NOTHING:** all four phrases occur in each cached May/October binary; 13 computed-name callers yield four ordinary quest identifiers; music checks named notes, not general intervals. |
+| The podcast supplies an Eye-specific false-solution instruction. | Fresh local base.en on the two exact cached audio clips; old tiny.en comparison and five-second silence. | **UNCLEAR:** broad context concerns magic/world boundaries and archive-image discovery; no verified speech; silence hallucinated one word. |
+| Card-tool directional authoring should be searched again. | Exact prior scope audit. | **SKIPPED duplicate:** already within October24 public-history semantic audit; zero new scan/credit. |
+
+Numerical line: **40 considered/39 tested, 23 NOTHING/16 UNCLEAR/zero SIGNAL/one skipped; 22 numerical or syntax screens/17 source preflights; zero complete plaintexts, unknown-key fits or gate credit/change.** Source misses remain source limits. The original polygon grammar and ASR control failure are retained, not concealed. Historical sources/receipts remain unchanged. No private fixture, historical answer, saves, game process, Steam login, account-dependent download, contact, external post or power/event-log access occurred. Only a public speech model was downloaded into ignored repository storage.
+
+Single proposed next agent-only task: **bounded static dependency audit of the Eye placement caller for world position, orbs and progression**, with a boundedness preflight. New owner/orchestrator direction is required; no follow-up begins here. Finish map/documentation checks, staged artifact budget, commit/push and stop.
+
+## Previous daily summary: frozen RNG completion
+
 On October 25, 2026, we completed all 243 remaining settings in the frozen random-seed deck menu.
 The 486 packets added 2,678,051,520 seed executions; all 2,268 settings now have complete coverage.
 No opening survivor, unresolved cap or readable Finnish or English appeared; the original-key gate is unchanged.

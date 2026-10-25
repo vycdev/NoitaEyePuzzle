@@ -1,0 +1,13 @@
+{
+  "utc": "2026-10-25T09:45:22.075570+00:00",
+  "reason": "Source semantics encountered in declared utilities.lua: get_flag_name computes names not present as source literals.",
+  "idea": {
+    "id": "39",
+    "category": "developer tooling",
+    "hypothesis": "Runtime-decoded secret flag names conceal an authoring hint absent from literal text hunts.",
+    "test": "Reproduce the authored get_flag_name lookup on every literal caller, retaining its many-to-one mapping.",
+    "overlap": "Fresh source pointer from utilities.lua; no keyword sweep or claim that a flag is an Eye key."
+  },
+  "new_inputs": [],
+  "no_key_or_target_search": true
+}

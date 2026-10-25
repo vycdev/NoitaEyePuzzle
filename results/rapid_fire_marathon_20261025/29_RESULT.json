@@ -1,0 +1,31 @@
+{
+  "id": "29",
+  "completed_utc": "2026-10-25T09:49:50.172157+00:00",
+  "elapsed_seconds": 0.0,
+  "result": "UNCLEAR",
+  "summary": "Fungal shift records a successful-shift counter and last frame, with a 20-shift limit and cooldown; no serialized sequence of material-pair records is supplied.",
+  "control": {
+    "counter_write_found": true,
+    "timestamp_write_found": true,
+    "twenty_limit_found": true
+  },
+  "details": {
+    "source_files": 4,
+    "literal_hit_lines": 16,
+    "review_bundle": {
+      "path": "results\\rapid_fire_marathon_20261025\\generated\\source\\29.txt",
+      "bytes": 14487,
+      "sha256": "95af391bf54c01050a4034ea5d407b6a0762e18eb9df38937a973668023edcb2"
+    },
+    "literal_bridge_lines": [],
+    "semantic_review": {
+      "record_fields": [
+        "fungal_shift_iteration",
+        "fungal_shift_last_frame"
+      ],
+      "human_description": "Material conversion is performed at runtime; the displayed notification is separate."
+    },
+    "limit": "Bounded source/preflight only. Native implementations, generated identifiers and inaccessible authoring code remain open."
+  },
+  "gate_credit": 0
+}

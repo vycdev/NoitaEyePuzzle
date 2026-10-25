@@ -1,5 +1,9 @@
 # Noita Eye Messages
 
+**Unsolved; the October 25 rapid-fire marathon is complete.** The [ranked report](notes/RAPID_FIRE_MARATHON_20261025.md) records 39 tested hypotheses: 23 NOTHING, 16 UNCLEAR and no SIGNAL; one duplicate was skipped. Six new deck constructions and the other finite payload tests produced no complete readable message. The save phrases occur in cached May 2020 files; the podcast audit remains unverified after a failed silence control. Historical receipts and the original-key gate are unchanged. The next proposed task traces message placement dependencies on world position and progression, after new direction.
+
+## Earlier October 25 frozen RNG completion
+
 **Unsolved; the frozen random-seed deck menu is complete.** The [October 25 completion](notes/RNG_SEEDED_DECKS_20261024.md#october-25-2026-unsandboxed-completion-of-the-frozen-rng-menu) finished all 243 remaining cells and 486 packets, adding 2,678,051,520 seed executions. Combined coverage is 25,477,454,268 seed executions /7,939,397,525,868 declared seed/bank settings across all 2,268 cells. No opening survivor, unresolved cap or readable text appeared. The direct unsandboxed launch worked within the retained four-hour awake-time budget. Historical receipts and the original-key gate remain unchanged. Next proposed task: audit the original public context of the alleged Eye "false solution" clue, after new direction.
 
 ## Earlier October24 developer save passphrases

@@ -1,0 +1,35 @@
+{
+  "id": "33",
+  "completed_utc": "2026-10-25T09:49:50.186186+00:00",
+  "elapsed_seconds": 0.0,
+  "result": "UNCLEAR",
+  "summary": "Secret teleport paths retain numeric x/y fields in globals or components; the buried-eye return uses decimal tostring/tonumber, with no base83 packet specification.",
+  "control": {
+    "coordinate_text_writer_found": true,
+    "matching_numeric_reader_found": true,
+    "component_destination_found": true
+  },
+  "details": {
+    "source_files": 62,
+    "literal_hit_lines": 76,
+    "review_bundle": {
+      "path": "results\\rapid_fire_marathon_20261025\\generated\\source\\33.txt",
+      "bytes": 127662,
+      "sha256": "4425332d0f40b63fcf64368d86d298ccfe06d2f47a1874afbac1c9d526b5dd3a"
+    },
+    "literal_bridge_lines": [],
+    "semantic_review": {
+      "explicit_pair_order": [
+        "X",
+        "Y"
+      ],
+      "origin_offset": [
+        -50,
+        0
+      ],
+      "note": "The buried-eye structure is a distinct secret; its name is not an Eye-message link."
+    },
+    "limit": "Bounded source/preflight only. Native implementations, generated identifiers and inaccessible authoring code remain open."
+  },
+  "gate_credit": 0
+}

@@ -1,0 +1,410 @@
+{
+  "start_utc": "2026-10-25T09:23:02+00:00",
+  "hard_deadline_utc": "2026-10-25T12:23:02+00:00",
+  "baseline_commit": "3cd287fefc6208bb313d4f6d0be8eea66c69745b",
+  "one_agent": true,
+  "owned_paths": [
+    "scripts/rapid_fire_marathon_20261025.py",
+    "scripts/rapid_fire_audio_20261025.py",
+    "results\\rapid_fire_marathon_20261025",
+    "notes/RAPID_FIRE_MARATHON_20261025.md",
+    "notes/IDEAS.md",
+    "AGENTS.md",
+    "README.md",
+    "data/research-map.json",
+    "research-map.html"
+  ],
+  "allowlist": [
+    "data/derived/messages.json: already exposed nine messages; no holdout",
+    "exact paths in results/divergence_text_hunt_20261023/EXTRACTION.json and its pinned SOURCE_FILES.jsonl; text only",
+    "two pinned local WAK archives and May/October/installed executables: read-only, never launched",
+    "exact six public mirror repositories named in results/word_units_code_history_20261024/NETWORK_REQUESTS.json",
+    "results/developer_audio_20261016/{ACQUISITION.json,ASR_RECEIPT.json,generated/episode.mp3,generated/TRANSCRIPT.jsonl,generated/publisher.html,generated/publisher.xml,generated/venv}",
+    "public publisher page and public Systran larger English Whisper model; no credentials; all new files under own generated",
+    "notes/*.md, scripts supplying exact source parsers, research-map titles, existing compact source/provenance receipts named by these notes"
+  ],
+  "forbidden": [
+    "private fixture and historical answers",
+    "broad recursive scratch/results/raw/truth searches",
+    "unknown-key fitting or gate changes",
+    "game process",
+    "Steam login",
+    "contact",
+    "external posting other than explicitly requested git push",
+    "outside-repository writes",
+    "system/power/tool setting changes",
+    "other-process alteration"
+  ],
+  "seed": 2026102509,
+  "hypotheses": [
+    {
+      "id": "01",
+      "category": "developer source",
+      "hypothesis": "The podcast false-solution passage gives an Eye-specific instruction.",
+      "test": "Fresh larger local ASR of only the two named clips; compare original context, publisher metadata and old ASR.",
+      "overlap": "Direction 12 was proposed, not audio-verified."
+    },
+    {
+      "id": "02",
+      "category": "developer habits",
+      "hypothesis": "The save passphrases were present before the Eye puzzle rather than added with it.",
+      "test": "Find exact four strings in the already-local May and October executables; independently inspect use context where bounded.",
+      "overlap": "October24 confirmed installed roles, not pre-puzzle provenance."
+    },
+    {
+      "id": "03",
+      "category": "cipher mechanism",
+      "hypothesis": "Each letter independently reseeds an RNG to shuffle all 83 positions.",
+      "test": "Three literal code maps, two explicit RNGs, two fixed decks, all slots/timings and two c0 frames.",
+      "overlap": "Different from one RNG expanding a whole keyed bank and the eight word+CRC/held-output banks."
+    },
+    {
+      "id": "04",
+      "category": "card magic",
+      "hypothesis": "A letter deals the deck round-robin into k piles and stacks them.",
+      "test": "Literal k-pile gather permutations, three code maps, two fixed decks, all slots/timings/frames.",
+      "overlap": "Not Josephus count-out or powers of an Australian shuffle."
+    },
+    {
+      "id": "05",
+      "category": "cipher mechanism",
+      "hypothesis": "Balanced ternary letter digits compose in-faro, inverse in-faro and out-faro.",
+      "test": "Declare three primitive actions and fixed digit order; literal banks, complete supplied decks.",
+      "overlap": "Binary Elmsley words were tested; this has a third signed primitive and a different word representation."
+    },
+    {
+      "id": "06",
+      "category": "cipher mechanism",
+      "hypothesis": "A tiny Feistel permutation is cycle-walked down to 83 positions per letter.",
+      "test": "Four-round 4+3-bit unkeyed Feistel, letter as round salt; verify full permutation before decoding.",
+      "overlap": "No Feistel/cycle-walking action bank in checked ledger."
+    },
+    {
+      "id": "07",
+      "category": "cipher mechanism",
+      "hypothesis": "A letter selects a reciprocal involution on F83 with zero fixed explicitly.",
+      "test": "F_k(x)=inv(x+k)-k with inv(0)=0; literal numeric maps and decks.",
+      "overlap": "Not reciprocal Beaufort; this permutes physical slots nonlinearly."
+    },
+    {
+      "id": "08",
+      "category": "cipher mechanism",
+      "hypothesis": "A letter selects a cubic permutation of physical slots.",
+      "test": "F_k(x)=(x+k)^3 mod83; literal numeric maps/decks and inverse exponent55.",
+      "overlap": "Not a static cubic coordinate book or an affine cut shuffle."
+    },
+    {
+      "id": "09",
+      "category": "music",
+      "hypothesis": "The literal numeric stream is a complete MIDI event stream, possibly using running status.",
+      "test": "Strict delta-time/channel-event parse on c1 and c16; a valid MIDI control and malformed control.",
+      "overlap": "Earlier music screens used five eye directions, melodies or acoustic spectra."
+    },
+    {
+      "id": "10",
+      "category": "images",
+      "hypothesis": "Labels directly index vertices of a triangle mesh with 83 vertices.",
+      "test": "Every complete message must contain a whole number of 3-index triangles, without hidden padding.",
+      "overlap": "Different from plotting trigrams as 3D points or raster pictures."
+    },
+    {
+      "id": "11",
+      "category": "images",
+      "hypothesis": "Labels 0..80 are a 9x9 vector canvas, with PENUP=81 and CLOSE=82.",
+      "test": "Require explicit CLOSE to return to stroke start and every stroke to have vertices; exact grammar controls.",
+      "overlap": "A fixed vector-file grammar, not another turtle direction/anchor menu."
+    },
+    {
+      "id": "12",
+      "category": "images",
+      "hypothesis": "Messages are color/run-length pairs for their known 39-column physical canvases.",
+      "test": "Literal color,count pairs with positive counts must fill exactly the native row rectangle.",
+      "overlap": "Not binary-run letters; this is an explicit palette-image RLE syntax."
+    },
+    {
+      "id": "13",
+      "category": "language",
+      "hypothesis": "The author used phonemes instead of written letters.",
+      "test": "Look for an authored pronunciation/phoneme inventory or speech mapping in the pinned game source inventory.",
+      "overlap": "Word-unit and character-source screens do not define phoneme units."
+    },
+    {
+      "id": "14",
+      "category": "game data",
+      "hypothesis": "The payload is a material-reaction equation record rather than prose.",
+      "test": "Extract source-defined reaction field order/domains and test literal complete equation serializations against lengths.",
+      "overlap": "A new typed record family, not material initials or property-to-ASCII lookup."
+    },
+    {
+      "id": "15",
+      "category": "language tooling",
+      "hypothesis": "UTF-8 byte units explain the source-text fingerprints that failed as Unicode characters.",
+      "test": "Compare byte and code-point lengths/masks on the fixed official tablet text pairs; retain byte expansion.",
+      "overlap": "Character tokenizer normalizes NFC; no claim that English ASCII gives new trials."
+    },
+    {
+      "id": "16",
+      "category": "framing",
+      "hypothesis": "c0 is a literal message-length or physical-dimension field.",
+      "test": "Compare c0 to source-known lengths, rows, final row width and dimensions modulo83; common formula for all nine.",
+      "overlap": "No hidden fitted affine coefficients or new nonce key search."
+    },
+    {
+      "id": "17",
+      "category": "framing",
+      "hypothesis": "Physical row-pair seams are cipher reset boundaries.",
+      "test": "Test whether first symbols at row-pair starts collide more than circularly shifted seam controls.",
+      "overlap": "Earlier seam tests concern geometry/row checksum, not repeated reset emissions."
+    },
+    {
+      "id": "18",
+      "category": "framing",
+      "hypothesis": "One message is a parity shard of the other eight.",
+      "test": "For every omitted role, test exact modular additive and XOR parity on the shared prefix-length range.",
+      "overlap": "An explicit erasure-code interpretation, not aligned text overlays."
+    },
+    {
+      "id": "19",
+      "category": "framing",
+      "hypothesis": "The final two labels are a Fletcher-style checksum over F83.",
+      "test": "Two cumulative sums, c0-in/out, final stored order/reversal; exact valid and corrupt controls.",
+      "overlap": "Different from mod101 sum completion or physical-row polynomial parity."
+    },
+    {
+      "id": "20",
+      "category": "numbers",
+      "hypothesis": "The stream contains literal decimal coordinate records with punctuation codes 10..16.",
+      "test": "Strict signed x,y; record parser using 0..9 digits and the seven declared delimiters; no repairs.",
+      "overlap": "No cryptanalytic rank fit or generic score threshold."
+    },
+    {
+      "id": "21",
+      "category": "in-game text",
+      "hypothesis": "Tablet title plus body is one runtime plaintext, rather than separate localization cells.",
+      "test": "Join only same-tablet title/body with one source newline; complete role-length preflight and mask if eligible.",
+      "overlap": "Prior finite templates deliberately did not invent cross-field joins."
+    },
+    {
+      "id": "22",
+      "category": "in-game context",
+      "hypothesis": "Orb count selects which Eye message is shown.",
+      "test": "Review orb-count API consumers and their selected outputs/IDs in October Lua.",
+      "overlap": "More specific than nearby-comment/initials/codebook screens."
+    },
+    {
+      "id": "23",
+      "category": "in-game context",
+      "hypothesis": "Visiting eyes writes persistent progress flags that reveal a required order.",
+      "test": "Review eye-named flag reads/writes and the exact source call sites.",
+      "overlap": "A state/flag dataflow hypothesis, not a generic comment key."
+    },
+    {
+      "id": "24",
+      "category": "in-game context",
+      "hypothesis": "Kolmisilma phases supply the five action classes or an Eye selector.",
+      "test": "Review boss phase transitions and output/entity bindings; seek an explicit mapping.",
+      "overlap": "Counts of eyes or sockets alone are not accepted as evidence."
+    },
+    {
+      "id": "25",
+      "category": "in-game context",
+      "hypothesis": "Altar material sensors specify the operation order behind the inscription.",
+      "test": "Inspect altar sensor/material input callbacks and ordered outputs, separate from artwork.",
+      "overlap": "No raster/glyph resemblance repetition."
+    },
+    {
+      "id": "26",
+      "category": "in-game context",
+      "hypothesis": "Parallel-world number changes the message identity or initial state.",
+      "test": "Review parallel-world coordinate arithmetic at source entry points for an Eye selector.",
+      "overlap": "No new game worlds, seeds or native rendering replay."
+    },
+    {
+      "id": "27",
+      "category": "in-game context",
+      "hypothesis": "New Game Plus supplies another message version or framing field.",
+      "test": "Review loop-count consumers that select text, secrets or message arrays.",
+      "overlap": "Not another numerical seed screen."
+    },
+    {
+      "id": "28",
+      "category": "other secret design",
+      "hypothesis": "The cauldron recipe machinery shares an explicit decoder/key with the eyes.",
+      "test": "Inspect named cauldron source and dependencies; require more than generic RNG or materials.",
+      "overlap": "No headless world generation or more ingredient seeds."
+    },
+    {
+      "id": "29",
+      "category": "game data",
+      "hypothesis": "Fungal shifts encode a numbered sequence that could be the record source.",
+      "test": "Inspect shift counter, material pair and timestamp serialization; source-defined record envelope.",
+      "overlap": "Counter/record source semantics, not broad prose classification."
+    },
+    {
+      "id": "30",
+      "category": "other secret design",
+      "hypothesis": "The sun quest encodes ordered multi-step input like a deck cipher.",
+      "test": "Inspect flag transitions and whether order is preserved in source, with known quest flags as positive controls.",
+      "overlap": "Tests secret-design mechanics, not another sun-related password."
+    },
+    {
+      "id": "31",
+      "category": "other secret design",
+      "hypothesis": "The dark-moon secret provides a reverse or complemented alphabet rule.",
+      "test": "Inspect moon material conditions and polarity in active source; require a mechanical Eye bridge.",
+      "overlap": "No speculative new raster reversal."
+    },
+    {
+      "id": "32",
+      "category": "music/tooling",
+      "hypothesis": "Instrument secrets normalize transposition or octave, implying interval rather than pitch units.",
+      "test": "Inspect active song recognizer and note mapping; compare the recognized input semantics to a transposed control.",
+      "overlap": "Not another search for the three previously tested song motifs."
+    },
+    {
+      "id": "33",
+      "category": "coordinates",
+      "hypothesis": "A secret portal encodes coordinates in a reusable, source-specified numeric format.",
+      "test": "Inspect teleport destination encoders and their field ordering/ranges for an Eye-compatible record.",
+      "overlap": "Not choosing new path origins or another 10479/16048 lookup."
+    },
+    {
+      "id": "34",
+      "category": "developer tooling",
+      "hypothesis": "Poro strings use a length prefix that is still present in the numeric message.",
+      "test": "Read the pinned serializer definition and test its actual width/endian length field against all nine.",
+      "overlap": "Existing history audit identified the serializer but did not test its packet framing here."
+    },
+    {
+      "id": "35",
+      "category": "in-game context",
+      "hypothesis": "Calendar or seasonal events choose an Eye version.",
+      "test": "Inspect date/holiday consumers and text selectors in the pinned source and binary strings.",
+      "overlap": "A selector hypothesis, not JuhannusDayInJune as another key."
+    },
+    {
+      "id": "36",
+      "category": "developer tooling",
+      "hypothesis": "Purho public card tools define an authoring sequence for five directional buttons.",
+      "test": "Inspect exact existing CardCreator/CardBackGenerator input handlers for directional recording/export.",
+      "overlap": "Historical content scans do not authenticate a five-button authoring workflow."
+    },
+    {
+      "id": "37",
+      "category": "game-data cipher",
+      "hypothesis": "Spell/perk/material identifiers were hashed to labels instead of numbered by list position.",
+      "test": "Source-ordered lists, CRC32/Adler32/FNV1a modulo83, exact forward packet matching.",
+      "overlap": "Different from initials, numeric properties or CRC used as a cipher key."
+    },
+    {
+      "id": "38",
+      "category": "pure long shot",
+      "hypothesis": "The messages are offsets into a fixed mathematical-constant digit stream in base83.",
+      "test": "Generate pi, e and sqrt2 to sufficient precision; exact 12-symbol matches at 256 fixed starts.",
+      "overlap": "No constant-stream base83 test found in the checked ledger."
+    }
+  ],
+  "baseline_pins": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 73520,
+      "sha256": "52eb28202c797231178962f41be46beff5ec1637bed564ddca8a3cb8ba0d8bf0"
+    },
+    {
+      "path": "notes\\IDEAS.md",
+      "bytes": 828074,
+      "sha256": "62ec41015856a269f2f26020a92f1b58fdc74e76fe1d16f9a4ec4f41439e7966"
+    },
+    {
+      "path": "README.md",
+      "bytes": 22465,
+      "sha256": "9431b02eee301e846e1dc669d14a47407b92ca112608093a03d52851410f96a3"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 154722,
+      "sha256": "e584fabb1a9bab148f713a4fd5cf786f0b74b28dafd2ebc7a339b735981dba74"
+    },
+    {
+      "path": "data\\research-map.json",
+      "bytes": 586336,
+      "sha256": "0e14e65bf2799083b5f68750f51df7bab9267efe5834e0d44381edb856d21ecd"
+    },
+    {
+      "path": "data\\derived\\messages.json",
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    },
+    {
+      "path": "notes\\AGENT_ONLY_DIRECTIONS_20261024.md",
+      "bytes": 35863,
+      "sha256": "45af27c2d6f4e5dcd5197f5a19e764347e10753b2ed0de121f901debceeb4bd3"
+    },
+    {
+      "path": "notes\\DEVELOPER_PASSPHRASES_20261024.md",
+      "bytes": 20803,
+      "sha256": "2ed4d249167e5d8dfd34a713971925e2e3e666a0a7e105b0275ae5ba187bbc62"
+    },
+    {
+      "path": "notes\\ELMSLEY_AND_CLASSIC_PRINCIPLES_20261024.md",
+      "bytes": 17925,
+      "sha256": "cb3b31f02c5d859181b7d9118ece6e7faf579c0d67fe0211545ab82f8b7eaf16"
+    },
+    {
+      "path": "notes\\INFARO_JOINT_TEST_20261024.md",
+      "bytes": 19317,
+      "sha256": "90f6fa31fe13ff9f8262d8469f32ee194f6be757ae871db4e794f805f950d128"
+    },
+    {
+      "path": "notes\\INFARO_SAT_STAGED_20261024.md",
+      "bytes": 15219,
+      "sha256": "a6b4b330a00e94f7d5ac07aa7dffeab01210ee95efe5a902dd37f8e467bd8d2e"
+    },
+    {
+      "path": "notes\\ISOMORPH_SIGMA_DECK_MOVES_20261024.md",
+      "bytes": 19560,
+      "sha256": "605889d1ebb931115dcb5ef73e15b683b148434b66ebf9c5954dd836929fabd5"
+    },
+    {
+      "path": "notes\\LAG4_AND_ISOMORPH_PRECISION_20261024.md",
+      "bytes": 20976,
+      "sha256": "bc37136243b608637a13080fe3b5aa276958785809ab14fd3a6e38d44916defb"
+    },
+    {
+      "path": "notes\\MAGICIAN_PROCEDURES_20261024.md",
+      "bytes": 19524,
+      "sha256": "b2d1b26bc9597394dac66be0027e76f3ea7e99ec88edbdf8f6eaefd3e357c7ac"
+    },
+    {
+      "path": "notes\\NON_PROSE_SEARCH_20261024.md",
+      "bytes": 13251,
+      "sha256": "36b0cb43eaac55747eeaf4c5f646470c9e021d136e463dfcc466fa810453c1c6"
+    },
+    {
+      "path": "notes\\PROSE_VS_COMMAND_STREAMS_20261024.md",
+      "bytes": 19473,
+      "sha256": "e72eaa9638d62d89bbd2471885a62b0332c8c60a429640f580a22e463abc35cf"
+    },
+    {
+      "path": "notes\\RNG_SEEDED_DECKS_20261024.md",
+      "bytes": 39209,
+      "sha256": "09528cece4a6b09e13dca018cc02a82a9cf3ea7b2f0c6466f060137cd3be1673"
+    },
+    {
+      "path": "notes\\TEMPLATE_FAMILIES_AND_BARRIERS_20261024.md",
+      "bytes": 18868,
+      "sha256": "80727b905e03e797d10dd5d1b5e8c6bfc76ec01cb8f497d94311c41fe9c18422"
+    },
+    {
+      "path": "notes\\TYPOGRAPHY_AND_RENDER_TRACE_20261024.md",
+      "bytes": 17734,
+      "sha256": "95de42c969a7cfe8f87c3071e280cd668da360356e0b3a125764ade9f64dc6e1"
+    },
+    {
+      "path": "notes\\WORD_UNITS_AND_CODE_HISTORY_20261024.md",
+      "bytes": 17486,
+      "sha256": "8eb83e1529cb15b87f86ab42b97266479cb0081a3d557b1e770ae6706c2a0fdc"
+    }
+  ],
+  "success": "Readable complete plaintext under reproducible rule or independently confirmed substantial structural break; exploratory source coincidences are not SIGNAL."
+}

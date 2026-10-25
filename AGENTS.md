@@ -10,6 +10,30 @@ All other rules still apply: no external posting, no Steam login or login-depend
 contact with people, no power-setting changes or power/event-log audits, no private fixture or
 historical answer access, and the original-key gate for fitted unknown-key recovery is unchanged.
 
+# Completed: rapid-fire idea marathon, October 25, 2026.
+
+Owner/orchestrator-authorized Tier 1, three-hour wall window 09:23:02–12:23:02 UTC.
+Forty hypotheses considered; 39 tested, 23 NOTHING/16 UNCLEAR/zero SIGNAL,
+one closed public-card-tool duplicate skipped. There are 22 numerical/syntax
+screens and 17 source/provenance preflights, not 39 decryption campaigns.
+Six new action families cover 42 literal banks/27,888 E1 settings; zero complete
+E1/caps, longest compatible prefix seven. Independent position-state replay
+agrees. Nonlinear quadratic history trials give zero complete messages.
+All four save phrases occur in the cached May 2020 binaries; historical wrapper
+roles/Eye use remain unproved. Fresh base.en podcast context concerns magic,
+world boundaries and archive discovery, but silence hallucinated a word and
+speech remains unverified. The polygon CLOSE correction preserves both scopes.
+Exact table, controls, limits and ranking: notes/RAPID_FIRE_MARATHON_20261025.md
+and results/rapid_fire_marathon_20261025/. No unknown-key fit, gate credit/change,
+private fixture, historical answer, saves, game process, Steam login, contact,
+external post, power-setting or power/event-log access occurred. A public speech
+model was downloaded into ignored repository storage; no packages installed.
+Historical source/receipt bytes remain unchanged. Single proposed next task:
+bounded static dependency audit of the pinned Eye placement caller for world
+position, orb count and progression, with a first-hour boundedness preflight.
+It requires new owner/orchestrator direction; do not start it here. Stop after
+documentation/map checks, staged artifact budget, commit and push.
+
 # Completed: frozen RNG-seeded deck menu, October 25, 2026.
 
 Owner/orchestrator-directed Tier 1 completion launched directly in the owner's

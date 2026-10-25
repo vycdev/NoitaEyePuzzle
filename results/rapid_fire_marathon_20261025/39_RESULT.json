@@ -1,0 +1,124 @@
+{
+  "id": "39",
+  "completed_utc": "2026-10-25T09:45:22.350672+00:00",
+  "elapsed_seconds": 0.26600000000325963,
+  "result": "UNCLEAR",
+  "summary": "13 literal callers decode to 4 distinct identifiers; source mapping is many-to-one, with no authenticated Eye key.",
+  "control": {
+    "literal_suffix_controls": [
+      {
+        "version": "october2020",
+        "first26_lookup_matches_literal_suffix": true,
+        "mapping_is_injective": false
+      },
+      {
+        "version": "installed",
+        "first26_lookup_matches_literal_suffix": true,
+        "mapping_is_injective": false
+      }
+    ]
+  },
+  "details": {
+    "callers": [
+      {
+        "version": "october2020",
+        "path": "data/entities/animals/boss_centipede/testcheck.lua",
+        "line": 5,
+        "encoded": "noita",
+        "decoded": "gourd"
+      },
+      {
+        "version": "october2020",
+        "path": "data/entities/animals/boss_centipede/testcheck.lua",
+        "line": 6,
+        "encoded": "best_gymtipz",
+        "decoded": "secret_fruit"
+      },
+      {
+        "version": "october2020",
+        "path": "data/scripts/magic/moon_altar.lua",
+        "line": 5,
+        "encoded": "u_dheglmticg",
+        "decoded": "secret_fruit"
+      },
+      {
+        "version": "october2020",
+        "path": "data/scripts/magic/moon_altar_extra.lua",
+        "line": 5,
+        "encoded": "u_dheglmticg",
+        "decoded": "secret_fruit"
+      },
+      {
+        "version": "october2020",
+        "path": "data/scripts/magic/moon_altar_extra.lua",
+        "line": 6,
+        "encoded": "bqedcjkvxooa",
+        "decoded": "special_mood"
+      },
+      {
+        "version": "installed",
+        "path": "data/entities/animals/boss_centipede/testcheck.lua",
+        "line": 5,
+        "encoded": "noita",
+        "decoded": "gourd"
+      },
+      {
+        "version": "installed",
+        "path": "data/entities/animals/boss_centipede/testcheck.lua",
+        "line": 6,
+        "encoded": "best_gymtipz",
+        "decoded": "secret_fruit"
+      },
+      {
+        "version": "installed",
+        "path": "data/scripts/magic/dark_moon_altar.lua",
+        "line": 5,
+        "encoded": "u_dheglmticg",
+        "decoded": "secret_fruit"
+      },
+      {
+        "version": "installed",
+        "path": "data/scripts/magic/dark_moon_altar_extra.lua",
+        "line": 5,
+        "encoded": "u_dheglmticg",
+        "decoded": "secret_fruit"
+      },
+      {
+        "version": "installed",
+        "path": "data/scripts/magic/dark_moon_altar_extra.lua",
+        "line": 6,
+        "encoded": "aejafxooa",
+        "decoded": "dead_mood"
+      },
+      {
+        "version": "installed",
+        "path": "data/scripts/magic/moon_altar.lua",
+        "line": 5,
+        "encoded": "u_dheglmticg",
+        "decoded": "secret_fruit"
+      },
+      {
+        "version": "installed",
+        "path": "data/scripts/magic/moon_altar_extra.lua",
+        "line": 5,
+        "encoded": "u_dheglmticg",
+        "decoded": "secret_fruit"
+      },
+      {
+        "version": "installed",
+        "path": "data/scripts/magic/moon_altar_extra.lua",
+        "line": 6,
+        "encoded": "bqedcjkvxooa",
+        "decoded": "special_mood"
+      }
+    ],
+    "decoded_identifiers": [
+      "dead_mood",
+      "gourd",
+      "secret_fruit",
+      "special_mood"
+    ],
+    "semantic_scope": "Lexical literal callers include possible comments; no runtime reachability asserted."
+  },
+  "gate_credit": 0
+}

@@ -1,0 +1,148 @@
+{
+  "id": "35",
+  "completed_utc": "2026-10-25T09:49:50.192751+00:00",
+  "elapsed_seconds": 0.0,
+  "result": "UNCLEAR",
+  "summary": "Date consumers select holiday enemies/items and potion materials; no Eye version is selected in the inspected contexts.",
+  "control": {
+    "actual_date_api_consumers": true,
+    "known_valentine_branch_found": true
+  },
+  "details": {
+    "source_files": 28,
+    "literal_hit_lines": 83,
+    "review_bundle": {
+      "path": "results\\rapid_fire_marathon_20261025\\generated\\source\\35.txt",
+      "bytes": 40656,
+      "sha256": "56c2de1a462f69dfc3f1ee31b607b8a255ed6f0fd594b3a82c3f81ce088a6858"
+    },
+    "literal_bridge_lines": [],
+    "semantic_review": {
+      "date_api_files": [
+        {
+          "version": "october2020",
+          "path": "data/scripts/biomes/coalmine.lua",
+          "calls": 3
+        },
+        {
+          "version": "october2020",
+          "path": "data/scripts/biomes/coalmine_alt.lua",
+          "calls": 2
+        },
+        {
+          "version": "october2020",
+          "path": "data/scripts/biomes/endgame.lua",
+          "calls": 3
+        },
+        {
+          "version": "october2020",
+          "path": "data/scripts/biomes/excavationsite.lua",
+          "calls": 2
+        },
+        {
+          "version": "october2020",
+          "path": "data/scripts/biomes/mountain_tree.lua",
+          "calls": 1
+        },
+        {
+          "version": "october2020",
+          "path": "data/scripts/items/potion.lua",
+          "calls": 1
+        },
+        {
+          "version": "october2020",
+          "path": "data/scripts/items/potion_starting.lua",
+          "calls": 1
+        },
+        {
+          "version": "installed",
+          "path": "data/biome_impl/static_tile/watchtower.lua",
+          "calls": 16
+        },
+        {
+          "version": "installed",
+          "path": "data/scripts/biome_scripts.lua",
+          "calls": 1
+        },
+        {
+          "version": "installed",
+          "path": "data/scripts/biomes/coalmine.lua",
+          "calls": 3
+        },
+        {
+          "version": "installed",
+          "path": "data/scripts/biomes/coalmine_alt.lua",
+          "calls": 2
+        },
+        {
+          "version": "installed",
+          "path": "data/scripts/biomes/endgame.lua",
+          "calls": 3
+        },
+        {
+          "version": "installed",
+          "path": "data/scripts/biomes/excavationsite.lua",
+          "calls": 2
+        },
+        {
+          "version": "installed",
+          "path": "data/scripts/biomes/hills.lua",
+          "calls": 1
+        },
+        {
+          "version": "installed",
+          "path": "data/scripts/biomes/lake_statue.lua",
+          "calls": 1
+        },
+        {
+          "version": "installed",
+          "path": "data/scripts/biomes/meat.lua",
+          "calls": 1
+        },
+        {
+          "version": "installed",
+          "path": "data/scripts/biomes/mountain_tree.lua",
+          "calls": 1
+        },
+        {
+          "version": "installed",
+          "path": "data/scripts/biomes/snowcastle.lua",
+          "calls": 23
+        },
+        {
+          "version": "installed",
+          "path": "data/scripts/biomes/snowcave.lua",
+          "calls": 1
+        },
+        {
+          "version": "installed",
+          "path": "data/scripts/biomes/winter.lua",
+          "calls": 1
+        },
+        {
+          "version": "installed",
+          "path": "data/scripts/biomes/mountain/mountain_left_entrance.lua",
+          "calls": 1
+        },
+        {
+          "version": "installed",
+          "path": "data/scripts/items/potion.lua",
+          "calls": 1
+        },
+        {
+          "version": "installed",
+          "path": "data/scripts/items/potion_starting.lua",
+          "calls": 1
+        }
+      ],
+      "selected_roles": [
+        "seasonal spawns",
+        "potion contents",
+        "holiday visual/item events"
+      ],
+      "binary_date_selector_not_reconstructed": true
+    },
+    "limit": "Bounded source/preflight only. Native implementations, generated identifiers and inaccessible authoring code remain open."
+  },
+  "gate_credit": 0
+}

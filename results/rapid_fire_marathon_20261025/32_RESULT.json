@@ -1,0 +1,53 @@
+{
+  "id": "32",
+  "completed_utc": "2026-10-25T09:49:50.180577+00:00",
+  "elapsed_seconds": 0.0,
+  "result": "NOTHING",
+  "summary": "The recognizer compares exact note names; alt_notes is a fixed ten-note permutation, not general octave or interval normalization.",
+  "control": {
+    "authored_ten_note_bijection": true,
+    "exact_note_equality_found": true,
+    "octave_distinction_control": true,
+    "untransposed_positive_control": true,
+    "transposed_negative_control": true
+  },
+  "details": {
+    "source_files": 41,
+    "literal_hit_lines": 42,
+    "review_bundle": {
+      "path": "results\\rapid_fire_marathon_20261025\\generated\\source\\32.txt",
+      "bytes": 43660,
+      "sha256": "668e38d0288e3e1987f7f565d5219de973f6aab0a25e6faa1396f9f09936767c"
+    },
+    "literal_bridge_lines": [],
+    "semantic_review": {
+      "alt_notes": {
+        "a": "f",
+        "b": "a2",
+        "c": "a",
+        "d": "c",
+        "dis": "b",
+        "e": "gsharp",
+        "f": "g",
+        "g": "dis",
+        "gsharp": "d",
+        "a2": "e"
+      },
+      "portal_notes": [
+        "a",
+        "dis",
+        "e",
+        "g"
+      ],
+      "remapped_notes": [
+        "f",
+        "b",
+        "gsharp",
+        "dis"
+      ],
+      "alchemy_separate_named_remap": true
+    },
+    "limit": "Bounded source/preflight only. Native implementations, generated identifiers and inaccessible authoring code remain open."
+  },
+  "gate_credit": 0
+}
