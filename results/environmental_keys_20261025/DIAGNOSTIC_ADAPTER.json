@@ -1,0 +1,21 @@
+{
+  "created_utc": "2026-10-25T12:11:52.852103+00:00",
+  "source": {
+    "path": "scripts\\environmental_keys_sweep_20261025.py",
+    "bytes": 18948,
+    "sha256": "341bdba5632e0e7d28bf0ccac3d6163ff55cd868b1b94161f670597e1f5b13cb"
+  },
+  "changed_expressions": [
+    [
+      "if ch not in A:",
+      "if not isinstance(ch,str) or ch not in A:"
+    ],
+    [
+      "c if c in A else",
+      "c if isinstance(c,str) and c in A else"
+    ]
+  ],
+  "reason": "Invalid-position display sentinel needs a type guard before string membership. This affects diagnostics only: no scoring, filter, key, state transition or search result changes.",
+  "frozen_search_source_unchanged": true,
+  "gate_credit": 0
+}

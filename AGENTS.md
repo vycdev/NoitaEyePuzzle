@@ -1,3 +1,28 @@
+# Completed: environmental artwork keys, October 25, 2026.
+
+Owner/orchestrator-authorized Tier 1; start 11:17:32 UTC, hard deadline 14:17:32 UTC.
+The common cave background permits 1,500/1,517 default-map cells in 25/33 biomes;
+there is no fixed authored room for each Eye. Three current native XOR 0x2a
+Cauldron PNGs are recovered offline with full PNG CRC checks; the known Cessation
+key is the air/void schedule, not an identified calendar painting. 973 patterns
+produce 7,630 literal keys /11,190 integer seeds. All finite menu screens finish:
+11,606,348 supported literal settings; 7,299,834,728 procedure settings;
+24,786,536 new seed executions /5,166,169,736 seed/bank settings;
+60,903,258 Cessation settings (126,618 unsupported integer views).
+Zero complete joint openings, procedure E1s, seeded survivors, readable passages
+or unresolved target caps. Selected prefixes/label variants re-encrypt exactly.
+Four nested-material profiles are tested additively; no base/historical result is
+regraded. Source controls catch/correct a numeric-Solitaire adapter mismatch
+before target access. No unknown-key fit, original-key gate credit/change,
+private fixture, historical Eye answer, saves, game process, login, installation,
+contact, external post, unrelated-process intervention, power/event-log access
+or persistent settings change. Research/temp/cache writes stay repository-local.
+Exact inventory, controls, coverage/limits and receipts: notes/ENVIRONMENTAL_KEYS_20261025.md
+and results/environmental_keys_20261025/. Images/large material stay ignored.
+Single proposed next agent-only task: bounded def-use audit of the native
+Eye-suppression counter and its save/reset/New Game+ lifecycle. Requires new
+direction; do not start another task here. Finish checks, artifact budget, commit/push.
+
 # Completed: developers' prior puzzles, October 25, 2026.
 
 Owner/orchestrator-authorized Tier 1; start10:51:59 UTC, hard deadline13:51:59 UTC.

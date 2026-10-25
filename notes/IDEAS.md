@@ -1,3 +1,29 @@
+On October 25, 2026, we searched the artwork around the eye messages and other secret rooms for possible keys.
+No readable Finnish or English appeared in the eye messages.
+Three pictures of the Cauldron room were recovered from the current game program without running the game.
+The reusable inventory records 973 patterns, and the completed tests checked their literal, card and numerical key readings.
+The best next step is to trace the unknown game counter that can prevent the eye messages from appearing.
+
+## Environmental artwork keys - October 25
+
+Owner/orchestrator-authorized Tier 1; start **11:17:32 UTC**, hard deadline **14:17:32 UTC**. [Report](ENVIRONMENTAL_KEYS_20261025.md), [summary](../results/environmental_keys_20261025/SUMMARY.json), [969 base patterns](../results/environmental_keys_20261025/CANDIDATES.csv), [four material additions](../results/environmental_keys_20261025/material_addendum/CANDIDATES.csv), [reading](../results/environmental_keys_20261025/READING.json). One agent; no unknown-key fitting or original-key gate credit/change.
+
+| Tier 1 hypothesis | Expected observation / test | Result and numerical line |
+| --- | --- | --- |
+| Each eye wall has a fixed key-bearing room. | Bind selected map cells, background, biome materials and source scene/entity links in both builds. | **UNCLEAR for an intended key:** one common 256×256 background; 1,500/1,517 eligible cells in 25/33 biome definitions. The example walls occupy cloud, dense-rock and temple-wall cells; no unique per-message room is supplied. |
+| Secret-room art supplies a short literal key. | Exact regular strips, binary/ternary grids, holes, glyph/row counts and declared directions; include native Cauldron pictures. | **NOTHING in the finite menu:** 973 patterns from 122 contributing images among 419 selected distinct images; 7,630 literal keys /11,190 integer seeds. No authenticated new rune word key. |
+| Literal artwork keys decode under dictionary/card rules. | 57 calibrated ranking groups, 1,807 configurations per literal before domain/history skips; standard opening filter and source re-encryption. | **NOTHING:** 11,606,348 supported settings, 0 complete joint opening sets. 228 selected settings /2,052 verified message prefixes have no sustained language. |
+| The patterns key magician/Elmsley initial decks. | 5,329 unchanged banks, 4,126 distinct new decks, 83 slots, two timings, two marker frames; exact action/label quotient. | **NOTHING:** 7,299,834,728 configurations, 0 complete E1/all-nine/caps; longest prefix 17. The 400 selections /703 label assignments have 6,327 exact source prefix checks. |
+| The artwork numbers seed the existing decks. | Entire frozen 2,268-cell menu, excluding every previously completed seed and exact base/addendum overlap. | **NOTHING:** 24,786,536 new seed executions /5,166,169,736 declared seed/bank settings; 0 opening survivors/caps/numeric decoders; max first prefix 19. |
+| Cessation-style skip decoding transfers to artwork keys. | 21,103 distinct bit keys under 2,886 traversal/direction/map/integer views; exact E1 necessity then all-nine survivors. | **NOTHING:** 60,903,258 declared settings; 0 complete E1/all-nine. 126,618 direct-integer views are unsupported; selected 3,600 independent prefixes/stops agree. |
+| The source and implementations support the negative counts. | Supplied-key/source controls before each release; pixel provenance and selected physical re-encryptions. | **PASS for implementation only:** 57 ranking groups rank the plant first; 10,624 procedure scalar cases /34 positives per release; source image and grid-route checks pass. A pre-target numeric-Solitaire port mismatch is corrected with the existing digit-preserving port. |
+
+Numerical line: **973 patterns /7,630 literals /11,190 integer seeds /12,538,514,070 declared screen settings /0 readable passages or unresolved target caps**. Counts include exact quotients and are not independent statistical trials or whole-family exclusions; 126,618 Cessation integer views are outside grammar. The native 30-bit Cessation association is the liquid/air schedule. Three XOR 0x2a embedded PNGs are recovered from the pinned current executable; no matching raw/XOR42 PNG is found in October, with other historical formats UNKNOWN. The nested-material source omission is closed by a separately controlled four-profile addendum; base and historical receipts stay unchanged. H6 remains unreleased under its failed scorer. No private fixture, historical Eye answer, save, game process, login, installation, contact, external post, unrelated-process intervention, power/event-log access or persistent setting change occurred.
+
+Single proposed next agent-only task: **Bounded def-use audit of the native Eye-suppression counter and its save/reset/New Game+ lifecycle, with an early boundedness preflight.** Requires new direction; stop after map/checks, staged artifact budget, commit and push.
+
+## Previous daily summary: developers' prior puzzles
+
 On October 25, 2026, we checked earlier games by the developers and documented how solved Noita secrets work.
 No readable Finnish or English appeared in the eye messages, and the alleged Swapper cipher still has no verified solution or key.
 The new literal test used the binary key from the solved Cessation puzzle and failed to complete any eye message.

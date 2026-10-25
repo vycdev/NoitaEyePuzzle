@@ -1,0 +1,38 @@
+{
+  "created_utc": "2026-10-25T12:01:48.301424+00:00",
+  "bit_keys": 20975,
+  "settings_per_key": 2886,
+  "nominal_configurations": 60533850,
+  "routes": [
+    "rows/full",
+    "snake_rows/full",
+    "columns/full",
+    "triangle_digits/full",
+    "triangle_digits/c1",
+    "triangle_digits/body16",
+    "integers/full",
+    "integers/c1",
+    "integers/body16"
+  ],
+  "mapping": "all120 permutations to1..5 and to0..4; forward/reverse; six direct integer views",
+  "grammar": "0 resets to-1, positive1..5 skips to reached bit, nearest matching bit required; finite key, no wrap, no padding/deletion. Every numeric candidate has a literal UTF8 and eligible numeric-byte reading; direct binary digit keys also use the bits themselves.",
+  "filter": "Exact E1 complete-route necessity, then all nine only for complete E1. Deterministic; no ambiguity cap. Stopped/trailing bits never promoted to text.",
+  "sources": [
+    {
+      "path": "scripts\\developer_prior_literals_20261025.py",
+      "bytes": 11845,
+      "sha256": "2cd8c346bef5ade28a41cc10465b103542cba32383edc8c92c1e4592840d2e57"
+    },
+    {
+      "path": "scripts\\cipher_models.py",
+      "bytes": 12583,
+      "sha256": "9a69cba64977ee6123608685df0309a2888b064e014ce01ff9a4090bcaf2aea0"
+    }
+  ],
+  "controls": {
+    "path": "results\\environmental_keys_20261025\\CESSATION_PORT_CONTROLS.json",
+    "bytes": 590,
+    "sha256": "73578f2db7b2256ee40b31b8315670cbbb80612db0cd243efb29945066223f45"
+  },
+  "gate_credit": 0
+}

@@ -1,0 +1,158 @@
+[
+  {
+    "build": "october2020",
+    "text_hits": [
+      {
+        "file": "data/materials.xml",
+        "sha256": "7c5b00edcae72ee20d49411cc474ef2bc1b6bab0822f2d4e5a81d1a87fb454a7",
+        "lines": [
+          "\tname=\"void_liquid\"",
+          "\tui_name=\"$mat_void_liquid\"",
+          "  \toutput_cell1=\"void_liquid\"\toutput_cell2=\"void_liquid\" "
+        ]
+      },
+      {
+        "file": "data/entities/misc/moon_effect.xml",
+        "sha256": "ad7ec3b7e77983f2fb5366ff16994e5f7df6a83f861075658a14ab53bf7b490b",
+        "lines": [
+          "      to_material=\"void_liquid\""
+        ]
+      }
+    ]
+  },
+  {
+    "build": "installed",
+    "text_hits": [
+      {
+        "file": "data/materials.xml",
+        "sha256": "122df34514edaf312e1a15a619b3d6a44d49ce605c929d5950c9051a57429d04",
+        "lines": [
+          "\tname=\"void_liquid\"",
+          "\tui_name=\"$mat_void_liquid\"",
+          "  \toutput_cell1=\"void_liquid\"\toutput_cell2=\"void_liquid\" ",
+          "\t\toutput_cell1=\"void_liquid\" output_cell2=\"void_liquid\" output_cell3=\"void_liquid\"",
+          "\t\tinput_cell1=\"void_liquid\" input_cell2=\"radioactive_liquid\"",
+          "\t\toutput_cell1=\"void_liquid\" output_cell2=\"void_liquid\"",
+          "\t\tinput_cell1=\"void_liquid\" input_cell2=\"[fungus]\"",
+          "\t\toutput_cell1=\"void_liquid\" output_cell2=\"void_liquid\""
+        ]
+      },
+      {
+        "file": "data/entities/misc/moon_effect.xml",
+        "sha256": "ad7ec3b7e77983f2fb5366ff16994e5f7df6a83f861075658a14ab53bf7b490b",
+        "lines": [
+          "      to_material=\"void_liquid\""
+        ]
+      },
+      {
+        "file": "data/scripts/magic/fungal_shift.lua",
+        "sha256": "924c2373edf1de329e2b30b288eb551f92064f547ff0865c970cf6f417e3486a",
+        "lines": [
+          "\t{ probability = 0.01, material = \"void_liquid\" },"
+        ]
+      }
+    ]
+  },
+  {
+    "build": "october2020",
+    "binary": {
+      "path": "results\\historical_first_release_v1\\generated\\payload-2326595580679356504\\noita.exe",
+      "bytes": 11377664,
+      "sha256": "c3c7d0c132033a8282ef4a6106f6f53e8bbf59cb991298eb309969b126c4e965"
+    },
+    "hits": [
+      {
+        "word": "cauldron",
+        "count": 0,
+        "offsets": [],
+        "contexts": []
+      },
+      {
+        "word": "calendar",
+        "count": 0,
+        "offsets": [],
+        "contexts": []
+      },
+      {
+        "word": "background_cave_02",
+        "count": 1,
+        "offsets": [
+          9387449
+        ],
+        "contexts": [
+          "tme_1234_"
+        ]
+      },
+      {
+        "word": "summon",
+        "count": 3,
+        "offsets": [
+          9388432,
+          9605620,
+          9606512
+        ],
+        "contexts": [
+          "V",
+          "ionstorage",
+          "�"
+        ]
+      },
+      {
+        "word": "physics_vase",
+        "count": 0,
+        "offsets": [],
+        "contexts": []
+      }
+    ]
+  },
+  {
+    "build": "installed",
+    "binary": {
+      "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Noita\\noita.exe",
+      "bytes": 15460864,
+      "sha256": "808d2a0ab51ea0b46e9ad2aeb3327a4b0ce3feae04f32ba26326bf585b5779bd"
+    },
+    "hits": [
+      {
+        "word": "cauldron",
+        "count": 0,
+        "offsets": [],
+        "contexts": []
+      },
+      {
+        "word": "calendar",
+        "count": 0,
+        "offsets": [],
+        "contexts": []
+      },
+      {
+        "word": "background_cave_02",
+        "count": 1,
+        "offsets": [
+          12616597
+        ],
+        "contexts": [
+          "tme_1234_"
+        ]
+      },
+      {
+        "word": "summon",
+        "count": 2,
+        "offsets": [
+          12617776,
+          12824680
+        ],
+        "contexts": [
+          "",
+          "ry_open"
+        ]
+      },
+      {
+        "word": "physics_vase",
+        "count": 0,
+        "offsets": [],
+        "contexts": []
+      }
+    ]
+  }
+]

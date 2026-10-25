@@ -1,0 +1,2896 @@
+{
+  "created_utc": "2026-10-25T12:08:41.073891+00:00",
+  "biomes": [
+    {
+      "build": "october2020",
+      "map_sha256": "c6982a1c6674013c2084cfdb69067dafd9beaf3b729277133a8025cd7435abad",
+      "eligible_cells": 1500,
+      "eligible_biomes": [
+        {
+          "cells": 953,
+          "definitions": [
+            {
+              "file": "data/biome/solid_wall.xml",
+              "sha256": "9da7ca259943b890e5fc3a7ab1b16aac54746a962f04ba3b6116885f29a77ff3",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/hills.lua",
+              "materials": [
+                "coal",
+                "rock_hard",
+                "copper",
+                "rock_hard_border"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 233,
+          "definitions": [
+            {
+              "file": "data/biome/lake.xml",
+              "sha256": "fffce56395462ae81629b13e7d57d5645f88d1caf005f3c797f29d34848316e6",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/lake.lua",
+              "materials": [
+                "water",
+                "mud",
+                "sand_static",
+                "rock_static"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 127,
+          "definitions": [
+            {
+              "file": "data/biome/tower/solid_wall_tower.xml",
+              "sha256": "3b83afdbd46f05ee35473dae67d29f82df912131832f72eb72fa5bc30946e095",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/solid_wall_tower.lua",
+              "materials": [
+                "rock_static_cursed"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 66,
+          "definitions": [
+            {
+              "file": "data/biome/clouds.xml",
+              "sha256": "3de2368411a513f913475c1e8f5760a2a5c90480a1eac7d611daffe7c4f0ce3e",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/clouds.lua",
+              "materials": [
+                "cloud_lighter",
+                "cloud"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 37,
+          "definitions": [
+            {
+              "file": "data/biome/temple_wall.xml",
+              "sha256": "24e0e8d7883ba238a688139347cb762a8349879577afed2dd7c12d26a9f691f3",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/temple_wall.lua",
+              "materials": []
+            }
+          ]
+        },
+        {
+          "cells": 12,
+          "definitions": [
+            {
+              "file": "data/biome/hills2.xml",
+              "sha256": "375c06ce6c28a952eb41590fd4b7d29b1b06ff7e509822d9afb1683ffa1a7cad",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/hills.lua",
+              "materials": [
+                "coal",
+                "soil",
+                "sand_static",
+                "copper",
+                "rock_static"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 12,
+          "definitions": [
+            {
+              "file": "data/biome/boss_arena.xml",
+              "sha256": "67b09ce822c0484a24ae4e14d75a9a9e20c07a99f60242d6ab723cdc9ceb2dae",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/boss_arena.lua",
+              "materials": []
+            }
+          ]
+        },
+        {
+          "cells": 9,
+          "definitions": [
+            {
+              "file": "data/biome/temple_wall_ending.xml",
+              "sha256": "6ef76d60137a8cddfa814c5df59f9adb05544be14bfcf07a9869d8403a078a72",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/temple_wall_ending.lua",
+              "materials": []
+            }
+          ]
+        },
+        {
+          "cells": 8,
+          "definitions": [
+            {
+              "file": "data/biome/mountain_lake.xml",
+              "sha256": "b39ee73353d3ae3288782a76be0124e0c0a6cac77d4895055c752e7ba4ae08f6",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/mountain_lake.lua",
+              "materials": [
+                "coal",
+                "soil",
+                "sand_static",
+                "copper",
+                "rock_static"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 8,
+          "definitions": [
+            {
+              "file": "data/biome/solid_wall_temple.xml",
+              "sha256": "fab3a71d7008c676a57d97b35e9fdfc2c5646a83ead4357d6eb7d20df9d1a0ac",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/hills.lua",
+              "materials": [
+                "templebrick_static"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 6,
+          "definitions": [
+            {
+              "file": "data/biome/temple_altar_left.xml",
+              "sha256": "75e3ed8e993eab2a519b1119a5569e646cc9faa0d483ccb46b1185f6e1242359",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/temple_altar_left.lua",
+              "materials": []
+            }
+          ]
+        },
+        {
+          "cells": 6,
+          "definitions": [
+            {
+              "file": "data/biome/temple_altar.xml",
+              "sha256": "fb8f0d59a53cc2a512f3e5d3a2892acaa6366a72168709f0efdee7ee18b7158a",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/temple_altar.lua",
+              "materials": []
+            }
+          ]
+        },
+        {
+          "cells": 4,
+          "definitions": [
+            {
+              "file": "data/biome/solid_wall_hidden_cavern.xml",
+              "sha256": "a2e163642a3e9739af7fc698e67d2d889224b17c6507fc0cf783bbd7c67ca209",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/solid_wall_hidden_cavern.lua",
+              "materials": [
+                "coal",
+                "rock_hard",
+                "copper",
+                "rock_hard_border"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 3,
+          "definitions": [
+            {
+              "file": "data/biome/lake_statue.xml",
+              "sha256": "8dd71abaa2dca060937c5e34235d632fa720c527e4dfdae08bb7cdc600010fe6",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/lake_statue.lua",
+              "materials": [
+                "water",
+                "mud",
+                "sand_static",
+                "rock_static"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 3,
+          "definitions": [
+            {
+              "file": "data/biome/temple_altar_right.xml",
+              "sha256": "037cfa0bdbf0ca651114a0bc9ccd5598e824667f76386b4f7bd1b07db6cf8d89",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/temple_altar_right.lua",
+              "materials": []
+            }
+          ]
+        },
+        {
+          "cells": 3,
+          "definitions": [
+            {
+              "file": "data/biome/temple_altar_right_snowcastle.xml",
+              "sha256": "8275e28f701b9fb76743d1424e55ac909af0bc9013e4e740f1e4e2b3740dc153",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/temple_altar_right_snowcastle.lua",
+              "materials": []
+            }
+          ]
+        },
+        {
+          "cells": 2,
+          "definitions": [
+            {
+              "file": "data/biome/snowcastle_cavern.xml",
+              "sha256": "85c5e20aae45011c4c395453c681a41bd2e296e90dede677fe7da0c2b256eb6f",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/snowcastle_cavern.lua",
+              "materials": [
+                "coal",
+                "rock_hard",
+                "copper",
+                "rock_hard_border"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 1,
+          "definitions": [
+            {
+              "file": "data/biome/roadblock.xml",
+              "sha256": "fe64a9322e8ee56da55e44c31e7033950d87f61abac7fc95e30db2b166b07e21",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/roadblock.lua",
+              "materials": [
+                "coal",
+                "rock_hard",
+                "copper",
+                "rock_hard_border"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 1,
+          "definitions": [
+            {
+              "file": "data/biome/mountain_floating_island.xml",
+              "sha256": "e922a139643187dce523f16948fec9e9cea653d3866451279bae1779bccac0db",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/mountain/mountain_floating_island.lua",
+              "materials": [
+                "snowrock_static",
+                "snow_static",
+                "snow_sticky",
+                "ice_static"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 1,
+          "definitions": [
+            {
+              "file": "data/biome/mountain_top.xml",
+              "sha256": "f9fb905e4255add37b7571b545e51742074ccb654f27969cb5344d53d499940a",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/mountain/mountain_top.lua",
+              "materials": [
+                "coal",
+                "soil",
+                "rock_hard",
+                "copper",
+                "gold",
+                "rock_static"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 1,
+          "definitions": [
+            {
+              "file": "data/biome/mountain_left_entrance.xml",
+              "sha256": "679ce0f6a8af63b835fff6a075fbe375071c6abeedb922a9dc38c18f86045969",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/mountain/mountain_left_entrance.lua",
+              "materials": [
+                "coal",
+                "soil",
+                "rock_hard",
+                "rock_static"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 1,
+          "definitions": [
+            {
+              "file": "data/biome/mountain_right.xml",
+              "sha256": "07db1bf40c5ee4cd0c4ec83f5dd5e061b76930f916f3e9e636223d15ecfb0777",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/mountain/mountain_right.lua",
+              "materials": [
+                "coal",
+                "soil",
+                "rock_hard",
+                "copper",
+                "gold",
+                "rock_static"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 1,
+          "definitions": [
+            {
+              "file": "data/biome/dragoncave.xml",
+              "sha256": "7410966a72aafa66ad2d3050fc206ea35e05ac231950634677e48f0cfe211b03",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/dragoncave.lua",
+              "materials": [
+                "coal",
+                "rock_hard",
+                "copper",
+                "rock_hard_border"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 1,
+          "definitions": [
+            {
+              "file": "data/biome/boss_arena_top.xml",
+              "sha256": "ad949c37f94495d1b6fd51f0d34240dccddfe9074fefe1b11d0979929b4726ed",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/boss_arena_top.lua",
+              "materials": []
+            }
+          ]
+        },
+        {
+          "cells": 1,
+          "definitions": [
+            {
+              "file": "data/biome/boss_victoryroom.xml",
+              "sha256": "9c5bf5f482df8174d96256912ea0319ca7113db11fb2e2ed9c141f76abcd438c",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/boss_victoryroom.lua",
+              "materials": [
+                "sand_static",
+                "diamond",
+                "rock_hard",
+                "templebrickdark_static"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "build": "installed",
+      "map_sha256": "e3505adc86a09cc5e5415e511b38f02d8adffd6bfc6932d9f8a9f4a26d29dd50",
+      "eligible_cells": 1517,
+      "eligible_biomes": [
+        {
+          "cells": 941,
+          "definitions": [
+            {
+              "file": "data/biome/solid_wall.xml",
+              "sha256": "9da7ca259943b890e5fc3a7ab1b16aac54746a962f04ba3b6116885f29a77ff3",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/hills.lua",
+              "materials": [
+                "coal",
+                "rock_hard",
+                "copper",
+                "rock_hard_border"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 159,
+          "definitions": [
+            {
+              "file": "data/biome/lake_deep.xml",
+              "sha256": "b670a8872bcb937732d0fef1c498397b42b7fb51eeeeaa207b64b1bac2450026",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/lake_deep.lua",
+              "materials": [
+                "water"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 155,
+          "definitions": [
+            {
+              "file": "data/biome/tower/solid_wall_tower.xml",
+              "sha256": "3b83afdbd46f05ee35473dae67d29f82df912131832f72eb72fa5bc30946e095",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/solid_wall_tower.lua",
+              "materials": [
+                "rock_static_cursed"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 74,
+          "definitions": [
+            {
+              "file": "data/biome/lake.xml",
+              "sha256": "fffce56395462ae81629b13e7d57d5645f88d1caf005f3c797f29d34848316e6",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/lake.lua",
+              "materials": [
+                "water",
+                "mud",
+                "sand_static",
+                "rock_static"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 66,
+          "definitions": [
+            {
+              "file": "data/biome/clouds.xml",
+              "sha256": "fd236b6febc588053aa22ea3100ddaa89e151c5c606d0a0fcbc73c13e8907360",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/clouds.lua",
+              "materials": [
+                "cloud_lighter",
+                "cloud"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 34,
+          "definitions": [
+            {
+              "file": "data/biome/temple_wall.xml",
+              "sha256": "24e0e8d7883ba238a688139347cb762a8349879577afed2dd7c12d26a9f691f3",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/temple_wall.lua",
+              "materials": []
+            }
+          ]
+        },
+        {
+          "cells": 12,
+          "definitions": [
+            {
+              "file": "data/biome/hills2.xml",
+              "sha256": "375c06ce6c28a952eb41590fd4b7d29b1b06ff7e509822d9afb1683ffa1a7cad",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/hills.lua",
+              "materials": [
+                "coal",
+                "soil",
+                "sand_static",
+                "copper",
+                "rock_static"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 12,
+          "definitions": [
+            {
+              "file": "data/biome/boss_arena.xml",
+              "sha256": "67b09ce822c0484a24ae4e14d75a9a9e20c07a99f60242d6ab723cdc9ceb2dae",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/boss_arena.lua",
+              "materials": []
+            }
+          ]
+        },
+        {
+          "cells": 9,
+          "definitions": [
+            {
+              "file": "data/biome/temple_wall_ending.xml",
+              "sha256": "6ef76d60137a8cddfa814c5df59f9adb05544be14bfcf07a9869d8403a078a72",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/temple_wall_ending.lua",
+              "materials": []
+            }
+          ]
+        },
+        {
+          "cells": 8,
+          "definitions": [
+            {
+              "file": "data/biome/solid_wall_temple.xml",
+              "sha256": "fab3a71d7008c676a57d97b35e9fdfc2c5646a83ead4357d6eb7d20df9d1a0ac",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/hills.lua",
+              "materials": [
+                "templebrick_static"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 6,
+          "definitions": [
+            {
+              "file": "data/biome/temple_altar_left.xml",
+              "sha256": "75e3ed8e993eab2a519b1119a5569e646cc9faa0d483ccb46b1185f6e1242359",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/temple_altar_left.lua",
+              "materials": []
+            }
+          ]
+        },
+        {
+          "cells": 6,
+          "definitions": [
+            {
+              "file": "data/biome/temple_altar.xml",
+              "sha256": "fb8f0d59a53cc2a512f3e5d3a2892acaa6366a72168709f0efdee7ee18b7158a",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/temple_altar.lua",
+              "materials": []
+            }
+          ]
+        },
+        {
+          "cells": 5,
+          "definitions": [
+            {
+              "file": "data/biome/mountain_lake.xml",
+              "sha256": "b39ee73353d3ae3288782a76be0124e0c0a6cac77d4895055c752e7ba4ae08f6",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/mountain_lake.lua",
+              "materials": [
+                "coal",
+                "soil",
+                "sand_static",
+                "copper",
+                "rock_static"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 4,
+          "definitions": [
+            {
+              "file": "data/biome/solid_wall_hidden_cavern.xml",
+              "sha256": "a2e163642a3e9739af7fc698e67d2d889224b17c6507fc0cf783bbd7c67ca209",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/solid_wall_hidden_cavern.lua",
+              "materials": [
+                "coal",
+                "rock_hard",
+                "copper",
+                "rock_hard_border"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 3,
+          "definitions": [
+            {
+              "file": "data/biome/lake_statue.xml",
+              "sha256": "8dd71abaa2dca060937c5e34235d632fa720c527e4dfdae08bb7cdc600010fe6",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/lake_statue.lua",
+              "materials": [
+                "water",
+                "mud",
+                "sand_static",
+                "rock_static"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 3,
+          "definitions": [
+            {
+              "file": "data/biome/temple_altar_right.xml",
+              "sha256": "037cfa0bdbf0ca651114a0bc9ccd5598e824667f76386b4f7bd1b07db6cf8d89",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/temple_altar_right.lua",
+              "materials": []
+            }
+          ]
+        },
+        {
+          "cells": 3,
+          "definitions": [
+            {
+              "file": "data/biome/temple_altar_right_snowcastle.xml",
+              "sha256": "8275e28f701b9fb76743d1424e55ac909af0bc9013e4e740f1e4e2b3740dc153",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/temple_altar_right_snowcastle.lua",
+              "materials": []
+            }
+          ]
+        },
+        {
+          "cells": 2,
+          "definitions": [
+            {
+              "file": "data/biome/snowcastle_cavern.xml",
+              "sha256": "85c5e20aae45011c4c395453c681a41bd2e296e90dede677fe7da0c2b256eb6f",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/snowcastle_cavern.lua",
+              "materials": [
+                "coal",
+                "rock_hard",
+                "copper",
+                "rock_hard_border"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 1,
+          "definitions": [
+            {
+              "file": "data/biome/roadblock.xml",
+              "sha256": "f22742e9d4dd9a63578b1689a303e0eed725eb1c7d448c99a3ccdf7ea5d862f3",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/roadblock.lua",
+              "materials": [
+                "coal",
+                "rock_hard",
+                "copper",
+                "rock_hard_border"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 1,
+          "definitions": [
+            {
+              "file": "data/biome/mountain_floating_island.xml",
+              "sha256": "e922a139643187dce523f16948fec9e9cea653d3866451279bae1779bccac0db",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/mountain/mountain_floating_island.lua",
+              "materials": [
+                "snowrock_static",
+                "snow_static",
+                "snow_sticky",
+                "ice_static"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 1,
+          "definitions": [
+            {
+              "file": "data/biome/mountain_top.xml",
+              "sha256": "f9fb905e4255add37b7571b545e51742074ccb654f27969cb5344d53d499940a",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/mountain/mountain_top.lua",
+              "materials": [
+                "coal",
+                "soil",
+                "rock_hard",
+                "copper",
+                "gold",
+                "rock_static"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 1,
+          "definitions": [
+            {
+              "file": "data/biome/mountain_left_entrance.xml",
+              "sha256": "679ce0f6a8af63b835fff6a075fbe375071c6abeedb922a9dc38c18f86045969",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/mountain/mountain_left_entrance.lua",
+              "materials": [
+                "coal",
+                "soil",
+                "rock_hard",
+                "rock_static"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 1,
+          "definitions": [
+            {
+              "file": "data/biome/mountain_right.xml",
+              "sha256": "07db1bf40c5ee4cd0c4ec83f5dd5e061b76930f916f3e9e636223d15ecfb0777",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/mountain/mountain_right.lua",
+              "materials": [
+                "coal",
+                "soil",
+                "rock_hard",
+                "copper",
+                "gold",
+                "rock_static"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 1,
+          "definitions": [
+            {
+              "file": "data/biome/friend_4.xml",
+              "sha256": "a18a9a6e22987cc60e5504bf2e9e107f74e503a4bca2b31f5989d952c10153aa",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/friend_4.lua",
+              "materials": [
+                "coal",
+                "rock_hard",
+                "copper",
+                "rock_hard_border"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 1,
+          "definitions": [
+            {
+              "file": "data/biome/friend_3.xml",
+              "sha256": "3435d22634c763ba1e80723f3f82533b2e0b92245379c24d56995bd0b06ef9b6",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/friend_3.lua",
+              "materials": [
+                "coal",
+                "rock_hard",
+                "copper",
+                "rock_hard_border"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 1,
+          "definitions": [
+            {
+              "file": "data/biome/friend_1.xml",
+              "sha256": "1280c2f5b7180c988c698fe162f299ef25e72e3788e7de13963aa53d06a194ba",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/friend_1.lua",
+              "materials": [
+                "coal",
+                "rock_hard",
+                "copper",
+                "rock_hard_border"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 1,
+          "definitions": [
+            {
+              "file": "data/biome/dragoncave.xml",
+              "sha256": "7410966a72aafa66ad2d3050fc206ea35e05ac231950634677e48f0cfe211b03",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/dragoncave.lua",
+              "materials": [
+                "coal",
+                "rock_hard",
+                "copper",
+                "rock_hard_border"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 1,
+          "definitions": [
+            {
+              "file": "data/biome/teleroom.xml",
+              "sha256": "c76e051525538345b22504aef4437b4b110f40eddeade4f500f916ad2ff91293",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/teleroom.lua",
+              "materials": [
+                "coal",
+                "rock_hard",
+                "copper",
+                "rock_hard_border"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 1,
+          "definitions": [
+            {
+              "file": "data/biome/friend_2.xml",
+              "sha256": "a56f5779e393e7b44f37950a4c8f128719aa3b5afdd57eb6a28045a3ee1ef966",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/friend_2.lua",
+              "materials": [
+                "coal",
+                "rock_hard",
+                "copper",
+                "rock_hard_border"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 1,
+          "definitions": [
+            {
+              "file": "data/biome/friend_5.xml",
+              "sha256": "6043447909d75b7c3c778a20c0dc7e50398746622b2e6708cb457eaefcadd70a",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/friend_5.lua",
+              "materials": [
+                "coal",
+                "rock_hard",
+                "copper",
+                "rock_hard_border"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 1,
+          "definitions": [
+            {
+              "file": "data/biome/boss_arena_top.xml",
+              "sha256": "ad949c37f94495d1b6fd51f0d34240dccddfe9074fefe1b11d0979929b4726ed",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/boss_arena_top.lua",
+              "materials": []
+            }
+          ]
+        },
+        {
+          "cells": 1,
+          "definitions": [
+            {
+              "file": "data/biome/friend_6.xml",
+              "sha256": "856ed3094f447180cca4620756d0fb9819e214804968b5cc9c014228ae3e3660",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/friend_6.lua",
+              "materials": [
+                "coal",
+                "rock_hard",
+                "copper",
+                "rock_hard_border"
+              ]
+            }
+          ]
+        },
+        {
+          "cells": 1,
+          "definitions": [
+            {
+              "file": "data/biome/boss_victoryroom.xml",
+              "sha256": "9c5bf5f482df8174d96256912ea0319ca7113db11fb2e2ed9c141f76abcd438c",
+              "background": "data/weather_gfx/background_cave_02.png",
+              "script": "data/scripts/biomes/boss_victoryroom.lua",
+              "materials": [
+                "sand_static",
+                "diamond",
+                "rock_hard",
+                "templebrickdark_static"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "example_walls": [
+    {
+      "build": "october2020",
+      "message": "W1",
+      "seed": 1249563923,
+      "initializer": [
+        -49616,
+        -6080
+      ],
+      "map_cell": [
+        8,
+        2
+      ],
+      "biomes": [
+        {
+          "file": "data/biome/clouds.xml",
+          "sha256": "3de2368411a513f913475c1e8f5760a2a5c90480a1eac7d611daffe7c4f0ce3e",
+          "background": "data/weather_gfx/background_cave_02.png",
+          "script": "data/scripts/biomes/clouds.lua",
+          "materials": [
+            "cloud_lighter",
+            "cloud"
+          ]
+        }
+      ]
+    },
+    {
+      "build": "october2020",
+      "message": "W2",
+      "seed": 1249563923,
+      "initializer": [
+        -19408,
+        14400
+      ],
+      "map_cell": [
+        67,
+        42
+      ],
+      "biomes": [
+        {
+          "file": "data/biome/solid_wall.xml",
+          "sha256": "9da7ca259943b890e5fc3a7ab1b16aac54746a962f04ba3b6116885f29a77ff3",
+          "background": "data/weather_gfx/background_cave_02.png",
+          "script": "data/scripts/biomes/hills.lua",
+          "materials": [
+            "coal",
+            "rock_hard",
+            "copper",
+            "rock_hard_border"
+          ]
+        }
+      ]
+    },
+    {
+      "build": "october2020",
+      "message": "W3",
+      "seed": 1249563923,
+      "initializer": [
+        -18896,
+        -5056
+      ],
+      "map_cell": [
+        68,
+        4
+      ],
+      "biomes": [
+        {
+          "file": "data/biome/solid_wall.xml",
+          "sha256": "9da7ca259943b890e5fc3a7ab1b16aac54746a962f04ba3b6116885f29a77ff3",
+          "background": "data/weather_gfx/background_cave_02.png",
+          "script": "data/scripts/biomes/hills.lua",
+          "materials": [
+            "coal",
+            "rock_hard",
+            "copper",
+            "rock_hard_border"
+          ]
+        }
+      ]
+    },
+    {
+      "build": "october2020",
+      "message": "W4",
+      "seed": 1249563923,
+      "initializer": [
+        -18896,
+        6208
+      ],
+      "map_cell": [
+        68,
+        26
+      ],
+      "biomes": [
+        {
+          "file": "data/biome/solid_wall.xml",
+          "sha256": "9da7ca259943b890e5fc3a7ab1b16aac54746a962f04ba3b6116885f29a77ff3",
+          "background": "data/weather_gfx/background_cave_02.png",
+          "script": "data/scripts/biomes/hills.lua",
+          "materials": [
+            "coal",
+            "rock_hard",
+            "copper",
+            "rock_hard_border"
+          ]
+        }
+      ]
+    },
+    {
+      "build": "october2020",
+      "message": "E1",
+      "seed": 1249563923,
+      "initializer": [
+        22064,
+        -6080
+      ],
+      "map_cell": [
+        8,
+        2
+      ],
+      "biomes": [
+        {
+          "file": "data/biome/clouds.xml",
+          "sha256": "3de2368411a513f913475c1e8f5760a2a5c90480a1eac7d611daffe7c4f0ce3e",
+          "background": "data/weather_gfx/background_cave_02.png",
+          "script": "data/scripts/biomes/clouds.lua",
+          "materials": [
+            "cloud_lighter",
+            "cloud"
+          ]
+        }
+      ]
+    },
+    {
+      "build": "october2020",
+      "message": "E2",
+      "seed": 1249563923,
+      "initializer": [
+        52272,
+        14400
+      ],
+      "map_cell": [
+        67,
+        42
+      ],
+      "biomes": [
+        {
+          "file": "data/biome/solid_wall.xml",
+          "sha256": "9da7ca259943b890e5fc3a7ab1b16aac54746a962f04ba3b6116885f29a77ff3",
+          "background": "data/weather_gfx/background_cave_02.png",
+          "script": "data/scripts/biomes/hills.lua",
+          "materials": [
+            "coal",
+            "rock_hard",
+            "copper",
+            "rock_hard_border"
+          ]
+        }
+      ]
+    },
+    {
+      "build": "october2020",
+      "message": "E3",
+      "seed": 1249563923,
+      "initializer": [
+        52784,
+        -5056
+      ],
+      "map_cell": [
+        68,
+        4
+      ],
+      "biomes": [
+        {
+          "file": "data/biome/solid_wall.xml",
+          "sha256": "9da7ca259943b890e5fc3a7ab1b16aac54746a962f04ba3b6116885f29a77ff3",
+          "background": "data/weather_gfx/background_cave_02.png",
+          "script": "data/scripts/biomes/hills.lua",
+          "materials": [
+            "coal",
+            "rock_hard",
+            "copper",
+            "rock_hard_border"
+          ]
+        }
+      ]
+    },
+    {
+      "build": "october2020",
+      "message": "E4",
+      "seed": 1249563923,
+      "initializer": [
+        52784,
+        6208
+      ],
+      "map_cell": [
+        68,
+        26
+      ],
+      "biomes": [
+        {
+          "file": "data/biome/solid_wall.xml",
+          "sha256": "9da7ca259943b890e5fc3a7ab1b16aac54746a962f04ba3b6116885f29a77ff3",
+          "background": "data/weather_gfx/background_cave_02.png",
+          "script": "data/scripts/biomes/hills.lua",
+          "materials": [
+            "coal",
+            "rock_hard",
+            "copper",
+            "rock_hard_border"
+          ]
+        }
+      ]
+    },
+    {
+      "build": "october2020",
+      "message": "E5",
+      "seed": 1249563923,
+      "initializer": [
+        36400,
+        2624
+      ],
+      "map_cell": [
+        36,
+        19
+      ],
+      "biomes": [
+        {
+          "file": "data/biome/temple_wall.xml",
+          "sha256": "24e0e8d7883ba238a688139347cb762a8349879577afed2dd7c12d26a9f691f3",
+          "background": "data/weather_gfx/background_cave_02.png",
+          "script": "data/scripts/biomes/temple_wall.lua",
+          "materials": []
+        }
+      ]
+    },
+    {
+      "build": "installed",
+      "message": "W1",
+      "seed": 1249563923,
+      "initializer": [
+        -49616,
+        -6080
+      ],
+      "map_cell": [
+        8,
+        2
+      ],
+      "biomes": [
+        {
+          "file": "data/biome/clouds.xml",
+          "sha256": "fd236b6febc588053aa22ea3100ddaa89e151c5c606d0a0fcbc73c13e8907360",
+          "background": "data/weather_gfx/background_cave_02.png",
+          "script": "data/scripts/biomes/clouds.lua",
+          "materials": [
+            "cloud_lighter",
+            "cloud"
+          ]
+        }
+      ]
+    },
+    {
+      "build": "installed",
+      "message": "W2",
+      "seed": 1249563923,
+      "initializer": [
+        -19408,
+        14400
+      ],
+      "map_cell": [
+        67,
+        42
+      ],
+      "biomes": [
+        {
+          "file": "data/biome/solid_wall.xml",
+          "sha256": "9da7ca259943b890e5fc3a7ab1b16aac54746a962f04ba3b6116885f29a77ff3",
+          "background": "data/weather_gfx/background_cave_02.png",
+          "script": "data/scripts/biomes/hills.lua",
+          "materials": [
+            "coal",
+            "rock_hard",
+            "copper",
+            "rock_hard_border"
+          ]
+        }
+      ]
+    },
+    {
+      "build": "installed",
+      "message": "W3",
+      "seed": 1249563923,
+      "initializer": [
+        -18896,
+        -5056
+      ],
+      "map_cell": [
+        68,
+        4
+      ],
+      "biomes": [
+        {
+          "file": "data/biome/solid_wall.xml",
+          "sha256": "9da7ca259943b890e5fc3a7ab1b16aac54746a962f04ba3b6116885f29a77ff3",
+          "background": "data/weather_gfx/background_cave_02.png",
+          "script": "data/scripts/biomes/hills.lua",
+          "materials": [
+            "coal",
+            "rock_hard",
+            "copper",
+            "rock_hard_border"
+          ]
+        }
+      ]
+    },
+    {
+      "build": "installed",
+      "message": "W4",
+      "seed": 1249563923,
+      "initializer": [
+        -18896,
+        6208
+      ],
+      "map_cell": [
+        68,
+        26
+      ],
+      "biomes": [
+        {
+          "file": "data/biome/solid_wall.xml",
+          "sha256": "9da7ca259943b890e5fc3a7ab1b16aac54746a962f04ba3b6116885f29a77ff3",
+          "background": "data/weather_gfx/background_cave_02.png",
+          "script": "data/scripts/biomes/hills.lua",
+          "materials": [
+            "coal",
+            "rock_hard",
+            "copper",
+            "rock_hard_border"
+          ]
+        }
+      ]
+    },
+    {
+      "build": "installed",
+      "message": "E1",
+      "seed": 1249563923,
+      "initializer": [
+        22064,
+        -6080
+      ],
+      "map_cell": [
+        8,
+        2
+      ],
+      "biomes": [
+        {
+          "file": "data/biome/clouds.xml",
+          "sha256": "fd236b6febc588053aa22ea3100ddaa89e151c5c606d0a0fcbc73c13e8907360",
+          "background": "data/weather_gfx/background_cave_02.png",
+          "script": "data/scripts/biomes/clouds.lua",
+          "materials": [
+            "cloud_lighter",
+            "cloud"
+          ]
+        }
+      ]
+    },
+    {
+      "build": "installed",
+      "message": "E2",
+      "seed": 1249563923,
+      "initializer": [
+        52272,
+        14400
+      ],
+      "map_cell": [
+        67,
+        42
+      ],
+      "biomes": [
+        {
+          "file": "data/biome/solid_wall.xml",
+          "sha256": "9da7ca259943b890e5fc3a7ab1b16aac54746a962f04ba3b6116885f29a77ff3",
+          "background": "data/weather_gfx/background_cave_02.png",
+          "script": "data/scripts/biomes/hills.lua",
+          "materials": [
+            "coal",
+            "rock_hard",
+            "copper",
+            "rock_hard_border"
+          ]
+        }
+      ]
+    },
+    {
+      "build": "installed",
+      "message": "E3",
+      "seed": 1249563923,
+      "initializer": [
+        52784,
+        -5056
+      ],
+      "map_cell": [
+        68,
+        4
+      ],
+      "biomes": [
+        {
+          "file": "data/biome/solid_wall.xml",
+          "sha256": "9da7ca259943b890e5fc3a7ab1b16aac54746a962f04ba3b6116885f29a77ff3",
+          "background": "data/weather_gfx/background_cave_02.png",
+          "script": "data/scripts/biomes/hills.lua",
+          "materials": [
+            "coal",
+            "rock_hard",
+            "copper",
+            "rock_hard_border"
+          ]
+        }
+      ]
+    },
+    {
+      "build": "installed",
+      "message": "E4",
+      "seed": 1249563923,
+      "initializer": [
+        52784,
+        6208
+      ],
+      "map_cell": [
+        68,
+        26
+      ],
+      "biomes": [
+        {
+          "file": "data/biome/solid_wall.xml",
+          "sha256": "9da7ca259943b890e5fc3a7ab1b16aac54746a962f04ba3b6116885f29a77ff3",
+          "background": "data/weather_gfx/background_cave_02.png",
+          "script": "data/scripts/biomes/hills.lua",
+          "materials": [
+            "coal",
+            "rock_hard",
+            "copper",
+            "rock_hard_border"
+          ]
+        }
+      ]
+    },
+    {
+      "build": "installed",
+      "message": "E5",
+      "seed": 1249563923,
+      "initializer": [
+        36400,
+        2624
+      ],
+      "map_cell": [
+        36,
+        19
+      ],
+      "biomes": [
+        {
+          "file": "data/biome/temple_wall.xml",
+          "sha256": "24e0e8d7883ba238a688139347cb762a8349879577afed2dd7c12d26a9f691f3",
+          "background": "data/weather_gfx/background_cave_02.png",
+          "script": "data/scripts/biomes/temple_wall.lua",
+          "materials": []
+        }
+      ]
+    }
+  ],
+  "source_scripts": [
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/boss_arena.lua",
+      "sha256": "91075633f57db8853ed552f4f36f4bc271d04cf9bbb353c37878de85d163e9d3",
+      "literal_scene_or_entity_lines": [
+        "EntityLoad( \"data/entities/animals/boss_centipede/boss_centipede.xml\", x, y )",
+        "EntityLoad( \"data/entities/animals/boss_centipede/sampo.xml\", x, y + 80 )",
+        "EntityLoad( \"data/entities/animals/boss_centipede/reference_point.xml\", x, y )",
+        "EntityLoad( \"data/entities/items/pickup/heart_fullhp_temple.xml\", x-16, y )",
+        "EntityLoad( \"data/entities/buildings/music_trigger_temple.xml\", x-16, y )",
+        "EntityLoad( \"data/entities/items/pickup/spell_refresh.xml\", x+16, y )",
+        "EntityLoad( \"data/entities/buildings/coop_respawn.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/shop_hitbox.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_allow_mods.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/physics_templedoor2.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/temple_pressure_plate.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x - 65, y - 100 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x - 65, y - 100 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x - 65, y + 170 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x - 65, y + 170 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical.xml\", x - 190, y - 20 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x - 190, y + 120 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x - 55, y - 100 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x + 65, y - 100 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x - 55, y + 170 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x + 65, y + 170 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 365, y - 100 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 365, y - 50 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 365, y + 90 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 365, y + 120 )",
+        "-- EntityLoad( \"data/entities/misc/spawn_necromancer_shop.xml\", x + 30, y - 30 )",
+        "EntityLoad( \"data/entities/buildings/workshop_guardian_spawn_pos.xml\", x + 30, y - 30 )",
+        "EntityLoad( \"data/entities/items/pickup/perk.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_exit_final.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/boss_arena_statue_1.xml\", x - 30, y - 30 )",
+        "EntityLoad( \"data/entities/props/boss_arena_statue_2.xml\", x - 30, y - 30 )",
+        "EntityLoad( \"data/entities/props/boss_arena_statue_3.xml\", x - 30, y - 30 )",
+        "EntityLoad( \"data/entities/props/boss_arena_statue_4.xml\", x - 30, y - 30 )",
+        "EntityLoad( \"data/entities/animals/boss_centipede/boss_music_buildup_trigger.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/buildings/physics_worm_deflector.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/physics_worm_deflector_crystal.xml\", x, y + 5 )",
+        "EntityLoad( \"data/entities/buildings/physics_worm_deflector_base.xml\", x, y + 5 )",
+        "EntityLoad( \"data/entities/items/pickup/perk_reroll.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_aabb.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/boss_arena_top.lua",
+      "sha256": "b57fe6fc1f1d35199f13e16b784ca1a75164a73af53cb3eecb6f77596f706192",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/boss_arena_top.png\", \"\", x, y, \"\", true )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/boss_limbs_arena.lua",
+      "sha256": "80f5d91ada6ad5ec3e9d1654eae08ef01a84df952eee2945c834dc8c93c67255",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/boss_limbs_arena.png\", \"\", x, y, \"\", true )",
+        "EntityLoad( \"data/entities/animals/boss_limbs/boss_limbs.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/boss_victoryroom.lua",
+      "sha256": "7acbdd0b58489473c7d53e474df3fd065b6d99dedc99298d52fe5b5dc107cd08",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/boss_victoryroom.png\", \"data/biome_impl/boss_victoryroom_visual.png\", x, y, \"data/biome_impl/boss_victoryroom_background.png\", true )",
+        "EntityLoad( \"data/entities/animals/boss_centipede/ending/ending_sampo_spot_underground.xml\", x, y )",
+        "EntityLoad( \"data/entities/animals/boss_centipede/boss_victoryroom_mechanism.xml\", x, y-30 )",
+        "EntityLoad( \"data/entities/animals/boss_centipede/boss_victoryroom_ambience.xml\", x, y-30 )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/clouds.lua",
+      "sha256": "c5170ffc94e70a0b75d6e808e6e7794acec52696c7d3c32a6fb051ae6ab9b197",
+      "literal_scene_or_entity_lines": [
+        "--LoadPixelScene( \"data/biome_impl/wand_altar.png\", \"data/biome_impl/wand_altar_visual.png\", x-15, y-17, \"\", true )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/dragoncave.lua",
+      "sha256": "5be0c874f2c257849a805845859ae14ad2de403b17d815f3d8b598383837ae2c",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/dragoncave.png\", \"data/biome_impl/dragoncave_visual.png\", x, y, \"data/biome_impl/dragoncave_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/wand_altar.png\", \"data/biome_impl/wand_altar_visual.png\", x-10, y-17, \"\", true )",
+        "EntityLoad( \"data/entities/buildings/dragonspot.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/end_wall.lua",
+      "sha256": "265655571b3fb20c2ec7f7bd095b3d5e1a4d956f580cab8d8876a7394fadea29",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top_water.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top_blood.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top_oil.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top_radioactive.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top_lava.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/solid.png\", \"\", x, y-40+300, \"\", true )",
+        "EntityLoad( \"data/entities/buildings/teleport_end_wall.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/hills.lua",
+      "sha256": "f29a3a80c4f8691acb903cf461a19409b805696189087bfe0f0b745d1a4b61b3",
+      "literal_scene_or_entity_lines": [
+        "EntityLoad( \"data/entities/misc/towercheck.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/lake.lua",
+      "sha256": "f9fd40c661392c46f8ad4967563e147622398e4cd2dff7135eb04b2ca4b36ef4",
+      "literal_scene_or_entity_lines": []
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/lake_statue.lua",
+      "sha256": "b489e4d5fb38a843c6619c4720aeba236329682c1fd2f3cf0daa61d8f7bc497b",
+      "literal_scene_or_entity_lines": [
+        "--LoadPixelScene( \"data/biome_impl/lake_statue.png\", \"\", x, y, \"\", true )",
+        "EntityLoad( \"data/entities/items/orbs/orb_01.xml\", x-16, y )",
+        "EntityLoad( \"data/entities/items/books/book_02.xml\", x+16, y )",
+        "EntityLoad( \"data/entities/animals/eel.xml\", x, y )",
+        "EntityLoad( \"data/entities/items/pickup/essence_fire.xml\", x, y )",
+        "local entity = EntityLoad( \"data/entities/buildings/lake_statue_materialchecker.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/teleport_desert.xml\", x, y - 300 )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/mountain/mountain_center.lua",
+      "sha256": "dba2efb231a8d2c8fc9517b3895a5c89ad79316696d965a166c7c736baff259d",
+      "literal_scene_or_entity_lines": []
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/mountain/mountain_floating_island.lua",
+      "sha256": "0caf930d8a25410210ceb00206fbf06d00a9ceb631e7f25d525163057c37136c",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/mountain/floating_island.png\", \"data/biome_impl/mountain/floating_island_visual.png\", x, y, \"\", true )",
+        "EntityLoad( \"data/entities/items/orbs/orb_00.xml\", x, y )",
+        "EntityLoad( \"data/entities/items/books/book_00.xml\", x+18, y )",
+        "EntityLoad( \"data/entities/animals/boss_centipede/ending/ending_sampo_spot_mountain.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/mountain/mountain_hall_2.lua",
+      "sha256": "2bc04603e835dcdb49a741130aebb9a2391e5de15407df251def3c44c38b08c9",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/mountain/hall_2.png\", \"data/biome_impl/mountain/hall_2_visual.png\", x, y, \"data/biome_impl/mountain/hall_2_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/hall_2_bottom.png\", \"\", x, y+512, \"\", true )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/mountain/mountain_hall_3.lua",
+      "sha256": "4c2da36114ca4931e22c79d292809147eafea9b87b2048c234ef05120db0bb12",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/mountain/hall_3_long.png\", \"data/biome_impl/mountain/hall_3_long_visual.png\", x, y, \"data/biome_impl/mountain/hall_3_long_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/hall_3_top.png\", \"\", x, y-512, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/hall_3_bottom.png\", \"\", x, y+512, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/inside_bottom_right.png\", \"\", x + 512, y - 512, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/inside_bottom_left.png\", \"\", x, y - 512, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/inside_top_right.png\", \"\", x, y - 1024, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/inside_top_left.png\", \"\", x, y - 1024, \"\", true )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/mountain/mountain_hall_4.lua",
+      "sha256": "1ba15dbf1e4a82b83096595ef941359cb5244a0bed957cc47b979ea8c4b037f5",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/mountain/hall_4.png\", \"data/biome_impl/mountain/hall_4_visual.png\", x, y, \"data/biome_impl/mountain/hall_4_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/hall_4_bottom.png\", \"\", x, y+512, \"\", true )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/mountain/mountain_left.lua",
+      "sha256": "a5d903f72ec502b36c40d6029c615f02a39b776a111088cbdca6d0b0ba40702b",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/mountain/left_bottom.png\", \"\", x, y + 512, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/left.png\", \"data/biome_impl/mountain/left_visual.png\", x, y, \"data/biome_impl/mountain/left_background.png\", true )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/mountain/mountain_left_2.lua",
+      "sha256": "e3b7922693dd60fc53378867156fe6d51487b52d11c31c59268de88b9ba9e735",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/mountain/left_bottom.png\", \"\", x, y + 512, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/left_2.png\", \"data/biome_impl/mountain/left_2_visual.png\", x, y, \"\", true )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/mountain/mountain_left_3.lua",
+      "sha256": "85b179a9a0fc640fdabe919335754c3ba758ff8836e84a6dd7f056fd4ef87222",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/mountain/left_3.png\", \"data/biome_impl/mountain/left_3_visual.png\", x, y, \"\", true )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/mountain/mountain_left_entrance.lua",
+      "sha256": "02881a2d8d8d2a659e33de6226e778af66e7e8363a148fcb016ddaf563a5b04e",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/mountain/left_entrance_bottom.png\", \"\", x, y+512, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/left_stub_edge.png\", \"\", x, y + 512, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/left_entrance.png\", \"data/biome_impl/mountain/left_entrance_visual.png\", x, y, \"data/biome_impl/mountain/left_entrance_background_gamepad.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/left_entrance.png\", \"data/biome_impl/mountain/left_entrance_visual.png\", x, y, \"data/biome_impl/mountain/left_entrance_background.png\", true )",
+        "EntityLoad( \"data/entities/particles/image_emitters/controls_wasd.xml\", x, y )",
+        "EntityLoad( \"data/entities/particles/image_emitters/controls_stick.xml\", x-1, y-1 )",
+        "EntityLoad( \"data/entities/particles/image_emitters/controls_mouse.xml\", x, y )",
+        "EntityLoad( \"data/entities/particles/image_emitters/controls_lt.xml\", x, y-2 )",
+        "EntityLoad( \"data/entities/buildings/controls_wasd_trigger.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/controls_mouse_trigger.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/mountain_left_entrance_grass.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/music_trigger_mountain_left_entrance.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/mountain/mountain_right.lua",
+      "sha256": "ba6082e7855942a56f7ed8d185440300c07b378fecedb4310bde69c9be586a52",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/mountain/right_bottom.png\", \"\", x+512-192, y + 512, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/right.png\", \"data/biome_impl/mountain/right_visual.png\", x, y, \"data/biome_impl/mountain/right_background.png\", true )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/mountain/mountain_right_2.lua",
+      "sha256": "505c3e45efa2384f54f1ed68f823a5bc9d99ac10464f5dcb6b91ffa6d7c6f2a6",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/mountain/right_bottom.png\", \"\", x+512-192, y + 512, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/right_2.png\", \"\", x, y, \"data/biome_impl/mountain/right_background.png\", true )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/mountain/mountain_right_entrance.lua",
+      "sha256": "24912f1bfe62b98232b5e7843ef68c5cb8aa4000d36afa2365d47401075784e6",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/mountain/right_entrance_bottom.png\", \"\", x, y+512, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/right_bottom.png\", \"\", x+512-192, y + 512, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/right_entrance.png\", \"data/biome_impl/mountain/right_entrance_visual.png\", x, y, \"data/biome_impl/mountain/right_entrance_background.png\", true )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/mountain/mountain_right_entrance_2.lua",
+      "sha256": "55666cfe5c5eb060c0457eb6cc076a01adcaee240cc5cb434bc4010d31066c11",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/mountain/right_entrance_2.png\", \"data/biome_impl/mountain/right_entrance_2_visual.png\", x, y, \"\", true )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/mountain/mountain_top.lua",
+      "sha256": "42cf09e3bd009222be9c1d39bd5d8c4e7ae6b0284325ea226cf986f5f9ec44af",
+      "literal_scene_or_entity_lines": [
+        "--LoadPixelScene( \"data/biome_impl/mountain/right_bottom.png\", \"\", x+512-192, y + 512, \"\", true )",
+        "--LoadPixelScene( \"data/biome_impl/mountain/left_bottom.png\", \"\", x, y + 512, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/top.png\", \"\", x, y, \"\", true )",
+        "EntityLoad( \"data/entities/items/orbs/orb_00.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/mountain/trailer/mountain_hall.lua",
+      "sha256": "0ca5823b7682b1ee0c8d3b5df4d05a2c80e3d17893005ebe26f1622363d0874b",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/trailer/mountain_hall.png\", \"data/biome_impl/trailer/mountain_hall_visual.png\", x, y, \"data/biome_impl/trailer/mountain_hall_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/trailer/mountain_hall_text.png\", \"data/biome_impl/trailer/mountain_hall_text_visual.png\", x, y, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/hall_b.png\", \"data/biome_impl/mountain/hall_b_visual.png\", x, y+512, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/hall_br.png\", \"data/biome_impl/mountain/hall_br_visual.png\", x+512, y+512, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/hall_r.png\", \"data/biome_impl/mountain/hall_r_visual.png\", x+512, y, \"\", true )",
+        "EntityLoad( \"data/entities/props/physics_box_explosive.xml\", x, y )",
+        "EntityLoad(\"data/entities/props/dripping_water_heavy.xml\", x, y)"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/mountain_lake.lua",
+      "sha256": "5448c88dee45e72236c6e498b58c6f1e3b142fae79674779213355ac9e62bf2d",
+      "literal_scene_or_entity_lines": [
+        "-- LoadPixelScene( \"data/biome_impl/mountain_lake.png\", \"\", x, y, \"\", true )",
+        "-- LoadPixelScene( \"data/biome_impl/mountain_lake_top.png\", \"\", x, y-88, \"\", true )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/niilo_testroom.lua",
+      "sha256": "90885578a8399efd04ae0e3985db4fac0d5504a22b4699d945735f7008595597",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/_examples/niilo_testroom.png\", \"\", x, y, \"\", true )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/niilo_testroom_b.lua",
+      "sha256": "52bf09c0e7809d285778cf806aec728a62588a88f2cda3a823e984340bfb35ed",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/_examples/niilo_testroom_b.png\", \"\", x, y, \"\", true )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/niilo_testroom_c.lua",
+      "sha256": "52a417316bb22a488d671eed127bb13be49d08aa5a8968ee4a4491e28c4028c9",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/_examples/niilo_testroom_c.png\", \"\", x, y, \"\", true )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/niilo_testroom_d.lua",
+      "sha256": "afb87e82b9bdfb94f9c352ed5db720a032365b9952d05107c4d62e1d1afe2769",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/_examples/niilo_testroom_d.png\", \"\", x, y, \"\", true )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/roadblock.lua",
+      "sha256": "e95d5f645a2553a42399b3c1b820171c8eb32bd4e376b59f2398291bfa9950ad",
+      "literal_scene_or_entity_lines": [
+        "EntityLoad( \"data/entities/animals/acidshooter.xml\", x+(-5+i)*16, y+(-5+i)*16)",
+        "LoadPixelScene( \"data/biome_impl/roadblock.png\", \"\", x, y, \"\", true )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/sandroom.lua",
+      "sha256": "874e8944fae4d0348f42c0b46d3b1e8e8a8052fccb0e0372dd29d2f6b0932ce4",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/sandroom.png\", \"\", x, y, \"\", true )",
+        "EntityLoad( \"data/entities/buildings/teleport_sandroom.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/secret_entrance.lua",
+      "sha256": "793eb6e845df2d48906ad39ce463e9fa842455ddbaa993e5197122afcd0a9781",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/secret_entrance.png\", \"data/biome_impl/secret_entrance_visual.png\", x, y, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/hall_bottom.png\", \"\", x, y+512, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/inside_bottom_right.png\", \"\", x, y-512, \"\", true )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/shop_room.lua",
+      "sha256": "9157580151e33da373d430e5af50c4fec6997ddf1052d2a56a8ab19c6ff1d666",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/shop_room.png\", \"\", x, y, \"\", true )",
+        "EntityLoad( \"data/entities/items/pickup/heart_fullhp_temple.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/coop_respawn.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_allow_mods.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/physics_templedoor2.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/temple_pressure_plate.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/smokecave_left.lua",
+      "sha256": "0b28ae6031e740e3c29a58675ccccd4d10e1b8bfb09fa12e7b035397c5082359",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/smokecave_left.png\", \"\", x, y, \"\", true )",
+        "EntityLoad( \"data/entities/buildings/teleport_smokecave.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/smokecave_middle.lua",
+      "sha256": "498ca7b643bb4dc8bf79223317bc8876abd366cc1ec23d7981573ef6d813c2a1",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/smokecave_middle.png\", \"\", x, y, \"\", true )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/smokecave_right.lua",
+      "sha256": "5c1827aa759e26bfc0cbb1be736ff0a31f8046a255a3fcd6efbd126d14a1093a",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/smokecave_right.png\", \"\", x, y, \"\", true )",
+        "EntityLoad( \"data/entities/buildings/music_trigger_smokecave.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/snowcastle_cavern.lua",
+      "sha256": "3838c2bc4c59ca352710ef62cbb704660c9b98d01863819f856df81fadb2a626",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/snowcastle/side_cavern_right.png\", \"data/biome_impl/snowcastle/side_cavern_right_visual.png\", x-50, y, \"data/biome_impl/snowcastle/side_cavern_right_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/snowcastle/side_cavern_left.png\", \"data/biome_impl/snowcastle/side_cavern_left_visual.png\", x+50, y, \"data/biome_impl/snowcastle/side_cavern_left_background.png\", true )",
+        "EntityLoad( \"data/entities/buildings/hourglass_blood.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/hourglass_master.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/teleport_hourglass.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/hourglass_music.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/solid_wall_hidden_cavern.lua",
+      "sha256": "8ed7d4590b15c22697d8027b48e49e5e11d71d4db214f07d48a1d149527a5e0a",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/solid_wall_hidden_cavern.png\", \"\", x-30, y, \"\", true )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/solid_wall_tower.lua",
+      "sha256": "ca6afe383f21cacf2ac03d22e764721b83a3d38745d053034597b340775a6810",
+      "literal_scene_or_entity_lines": [
+        "EntityLoad( \"data/entities/misc/rock_curse.xml\", x + 256, y + 256 )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/temple_altar.lua",
+      "sha256": "a1b1495441e21f09c55b6e3e12acc07af0a50d756cd73e4ad8d863f126f443f3",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/temple/altar.png\", \"data/biome_impl/temple/altar_visual.png\", x, y-40+300, \"data/biome_impl/temple/altar_background.png\", true )",
+        "EntityLoad( \"data/entities/items/pickup/heart_fullhp_temple.xml\", x-16, y )",
+        "EntityLoad( \"data/entities/buildings/music_trigger_temple.xml\", x-16, y )",
+        "EntityLoad( \"data/entities/items/pickup/spell_refresh.xml\", x+16, y )",
+        "EntityLoad( \"data/entities/buildings/coop_respawn.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/shop_hitbox.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_allow_mods.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/physics_templedoor2.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/temple_pressure_plate.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x + 180, y - 65 - 16 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x + 180, y + 140 )",
+        "-- EntityLoad( \"data/entities/buildings/physics_worm_deflector.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/physics_worm_deflector_crystal.xml\", x, y + 5 )",
+        "EntityLoad( \"data/entities/buildings/physics_worm_deflector_base.xml\", x, y + 5 )",
+        "-- EntityLoad( \"data/entities/misc/spawn_necromancer_shop.xml\", x + 30, y - 30 )",
+        "EntityLoad( \"data/entities/buildings/workshop_guardian_spawn_pos.xml\", x + 30, y - 30 )",
+        "EntityLoad( \"data/entities/items/pickup/perk_reroll.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_trigger_check_stats.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_trigger_check_stats_reference.xml\", x, y )",
+        "EntityLoad( \"data/entities/animals/fish.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_spell_visualizer.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_aabb.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/temple_altar_empty.lua",
+      "sha256": "5885ea8b62f038a66c3839f8e82d1b506394b6c74733d04bf4bc8c51415d64dc",
+      "literal_scene_or_entity_lines": [
+        "-- LoadPixelScene( \"data/biome_impl/temple/wall_top.png\", \"\", x, y-30, \"data/biome_impl/temple/wall_top_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top_water.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top_blood.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top_oil.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top_radioactive.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top_lava.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_empty.png\", \"data/biome_impl/temple/altar_empty_visual.png\", x, y-40+300, \"data/biome_impl/temple/altar_background.png\", true )",
+        "-- EntityLoad( \"data/entities/buildings/workshop_allow_mods.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/props/physics_templedoor2.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/props/temple_pressure_plate.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/buildings/physics_worm_deflector.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/physics_worm_deflector_crystal.xml\", x, y + 5 )",
+        "EntityLoad( \"data/entities/buildings/physics_worm_deflector_base.xml\", x, y + 5 )",
+        "EntityLoad( \"data/entities/items/pickup/perk_reroll.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/buildings/workshop_trigger_check_stats.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/buildings/workshop_trigger_check_stats_reference.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_spell_visualizer.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_aabb.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/temple_altar_left.lua",
+      "sha256": "05171a1edfb9edf54f958fec6d6ef4f6e7450bc841a04f2519685a6ffa0bd69d",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/temple/altar_left.png\", \"data/biome_impl/temple/altar_left_visual.png\", x, y-40+300, \"data/biome_impl/temple/altar_left_background.png\", true )",
+        "EntityLoad( \"data/entities/items/pickup/heart_fullhp_temple.xml\", x-16, y )",
+        "EntityLoad( \"data/entities/items/pickup/heart_refresh.xml\", x+16, y )",
+        "-- EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_allow_mods.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/physics_templedoor2.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/temple_pressure_plate.xml\", x, y )",
+        "--EntityLoad( \"data/entities/buildings/music_trigger_temple_left.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/temple_duplicator.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x+5, y - 65 - 16 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x, y + 140 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical.xml\", x - 120, y )",
+        "EntityLoad( \"data/entities/misc/greed_curse/greed_crystal.xml\", x, y - 48 )",
+        "EntityLoad( \"data/entities/props/temple_statue_01_green.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/temple_statue_01.xml\", x, y )",
+        "EntityLoad( \"data/entities/animals/fish.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/temple_altar_left_empty.lua",
+      "sha256": "69a0c4a104c0b87108335a81b49ace1d167f8964caed2b67d5c7dd1594262282",
+      "literal_scene_or_entity_lines": [
+        "-- LoadPixelScene( \"data/biome_impl/temple/wall_top.png\", \"\", x, y-30, \"data/biome_impl/temple/wall_top_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_left.png\", \"data/biome_impl/temple/altar_left_visual.png\", x, y-40+300, \"data/biome_impl/temple/altar_left_background.png\", true )",
+        "--EntityLoad( \"data/entities/buildings/music_trigger_temple_left.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/buildings/temple_duplicator.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/temple_statue_01.xml\", x , y )",
+        "EntityLoad( \"data/entities/animals/fish.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/temple_altar_right.lua",
+      "sha256": "c5960b6f5eff1b2c55779192a32d413f8975dd6c8ad7a6a9456207277acf3ec3",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/temple/altar_right.png\", \"data/biome_impl/temple/altar_right_visual.png\", x, y-40+300, \"data/biome_impl/temple/altar_right_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_right_extra.png\", \"\", x, y-40+300+282, \"\", true )",
+        "EntityLoad( \"data/entities/items/pickup/heart_fullhp_temple.xml\", x-16, y )",
+        "EntityLoad( \"data/entities/items/pickup/heart_refresh.xml\", x+16, y )",
+        "EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_show_hint.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_allow_mods.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/physics_templedoor2.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/temple_pressure_plate.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_exit.xml\", x, y )",
+        "EntityLoad( \"data/entities/items/pickup/perk_reroll.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x - 190 - 24, y - 69 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x - 190 + 32, y + 140 + 12 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 109 + 32, y )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 109 + 32, y + 50 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 109 + 32, y + 100 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 69 + 32 - 16, y - 69 )",
+        "-- EntityLoad( \"data/entities/buildings/temple_areacheck_vertical.xml\", x - 120, y )",
+        "EntityLoad( \"data/entities/props/temple_statue_02.xml\", x , y )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/temple_altar_right_empty.lua",
+      "sha256": "81ed4a2038065f052f9b65749dd8d640aff22c9700881f2a3054963fbd6a9493",
+      "literal_scene_or_entity_lines": [
+        "-- LoadPixelScene( \"data/biome_impl/temple/wall_top.png\", \"\", x, y-30, \"data/biome_impl/temple/wall_top_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_right.png\", \"data/biome_impl/temple/altar_right_visual.png\", x, y-40+300, \"data/biome_impl/temple/altar_right_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_right_extra.png\", \"\", x, y-40+300+282, \"\", true )",
+        "EntityLoad(\"data/entities/misc/workshop_collapse.xml\", x+28, y+54-40+300)",
+        "EntityLoad( \"data/entities/props/temple_statue_02.xml\", x , y )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/temple_altar_right_snowcastle.lua",
+      "sha256": "9114d45db8196ad2c6086e3dd3fd14d3fd1a52886b1ec6fe2a08947aa7e4a6fa",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/temple/altar_right_snowcastle.png\", \"data/biome_impl/temple/altar_right_visual.png\", x, y-40+300, \"data/biome_impl/temple/altar_right_background.png\", true )",
+        "EntityLoad( \"data/entities/items/pickup/heart_fullhp_temple.xml\", x, y )",
+        "EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_show_hint.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_allow_mods.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/physics_templedoor2.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/temple_pressure_plate.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_exit.xml\", x, y )",
+        "EntityLoad( \"data/entities/misc/spawn_necromancer_shop.xml\", x + 30, y - 30 )",
+        "EntityLoad( \"data/entities/items/pickup/perk_reroll.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x - 190 - 24, y - 69 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x - 190 + 32, y + 140 + 12 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 109 + 32, y )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 109 + 32, y + 50 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 109 + 32, y + 100 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 69 + 32 - 16, y - 69 )",
+        "-- EntityLoad( \"data/entities/buildings/temple_areacheck_vertical.xml\", x - 120, y )",
+        "EntityLoad( \"data/entities/props/temple_statue_02.xml\", x , y )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/temple_altar_right_snowcastle_empty.lua",
+      "sha256": "5fe3c15ac3385fd742d9b094fdd82020ef9cc4248103f106ad7d5183a758ae89",
+      "literal_scene_or_entity_lines": [
+        "-- LoadPixelScene( \"data/biome_impl/temple/wall_top.png\", \"\", x, y-30, \"data/biome_impl/temple/wall_top_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_right_snowcastle.png\", \"data/biome_impl/temple/altar_right_visual.png\", x, y-40+300, \"data/biome_impl/temple/altar_right_background.png\", true )",
+        "EntityLoad( \"data/entities/props/temple_statue_02.xml\", x , y )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/temple_altar_right_snowcave.lua",
+      "sha256": "001cfa6505bf861435088ff4b23f4f1d967b334da7a223d0739ee45e8878d900",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/temple/altar_right.png\", \"data/biome_impl/temple/altar_right_visual.png\", x, y-40+300, \"data/biome_impl/temple/altar_right_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_right_extra.png\", \"\", x, y-40+300+282, \"\", true )",
+        "EntityLoad( \"data/entities/items/pickup/heart_fullhp_temple.xml\", x, y )",
+        "EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_show_hint.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_allow_mods.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/physics_templedoor2.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/temple_pressure_plate.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_exit.xml\", x, y )",
+        "EntityLoad( \"data/entities/misc/spawn_necromancer_shop.xml\", x + 30, y - 30 )",
+        "EntityLoad( \"data/entities/items/pickup/perk_reroll.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x - 190 - 24, y - 69 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x - 190 + 32, y + 140 + 12 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 109 + 32, y )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 109 + 32, y + 50 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 109 + 32, y + 100 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 69 + 32 - 16, y - 69 )",
+        "-- EntityLoad( \"data/entities/buildings/temple_areacheck_vertical.xml\", x - 120, y )",
+        "EntityLoad( \"data/entities/props/temple_statue_02.xml\", x , y )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/temple_altar_right_snowcave_empty.lua",
+      "sha256": "6f5e461ebd73782a050f3862b1a84765dfcc27a94fa1ffcee3bc87de2b10bcdd",
+      "literal_scene_or_entity_lines": [
+        "-- LoadPixelScene( \"data/biome_impl/temple/wall_top.png\", \"\", x, y-30, \"data/biome_impl/temple/wall_top_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_right.png\", \"data/biome_impl/temple/altar_right_visual.png\", x, y-40+300, \"data/biome_impl/temple/altar_right_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_right_extra.png\", \"\", x, y-40+300+282, \"\", true )",
+        "EntityLoad( \"data/entities/items/pickup/perk_reroll.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/temple_statue_02.xml\", x , y )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/temple_altar_secret.lua",
+      "sha256": "d30be82eccab354f53cad16b824d35adf4e26c763b026e7ba4118ec0b10388fc",
+      "literal_scene_or_entity_lines": [
+        "-- LoadPixelScene( \"data/biome_impl/temple/wall_top.png\", \"\", x, y-30, \"data/biome_impl/temple/wall_top_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar.png\", \"data/biome_impl/temple/altar_visual.png\", x, y-40+300, \"data/biome_impl/temple/altar_background_secret.png\", true )",
+        "EntityLoad( \"data/entities/items/pickup/heart_fullhp_temple.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/coop_respawn.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_allow_mods.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/physics_templedoor2.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/temple_pressure_plate.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/temple_wall.lua",
+      "sha256": "498fd1a07eb0b1dee4d400a4e00e26462df139517a4861afbcc1e7ff11add82c",
+      "literal_scene_or_entity_lines": []
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/temple_wall_ending.lua",
+      "sha256": "40ddf06749bdad3cecc9beb3a57cc25ccc204b01bfaf18d4083a14f838fc4a83",
+      "literal_scene_or_entity_lines": [
+        "-- LoadPixelScene( \"data/biome_impl/temple/wall_top.png\", \"\", x, y-30, \"data/biome_impl/temple/wall_top_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top_ending.png\", \"data/biome_impl/temple/altar_top_visual.png\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/solid.png\", \"\", x, y-40+300, \"\", true )",
+        "EntityLoad( \"data/entities/buildings/teleport_ending.xml\", x, y - 4 )"
+      ]
+    },
+    {
+      "build": "october2020",
+      "file": "data/scripts/biomes/vault_entrance.lua",
+      "sha256": "b1d1c3f6e7095f801a9b9e01a311a2f1893e51704c2c0cf9d5f56dacfcece1ad",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/vault/entrance.png\", \"data/biome_impl/vault/entrance_visual.png\", x, y-200, \"\", true )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/boss_arena.lua",
+      "sha256": "d33dbe86f7ac66a7fa419f8e8e8573c346058f603cf5be6e99d3d7511a5d4017",
+      "literal_scene_or_entity_lines": [
+        "EntityLoad( \"data/entities/animals/boss_centipede/boss_centipede.xml\", x, y )",
+        "EntityLoad( \"data/entities/animals/boss_centipede/sampo.xml\", x, y + 80 )",
+        "EntityLoad( \"data/entities/animals/boss_centipede/reference_point.xml\", x, y )",
+        "EntityLoad( \"data/entities/items/pickup/heart_fullhp_temple.xml\", x-16, y )",
+        "EntityLoad( \"data/entities/buildings/music_trigger_temple.xml\", x-16, y )",
+        "EntityLoad( \"data/entities/items/pickup/spell_refresh.xml\", x+16, y )",
+        "EntityLoad( \"data/entities/buildings/coop_respawn.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/shop_hitbox.xml\", x, y )",
+        "LoadPixelScene( \"data/biome_impl/temple/shop_second_row.png\", \"data/biome_impl/temple/shop_second_row_visual.png\", x + (i-1)*item_width - 8, y-22, \"\", true )",
+        "EntityLoad( \"data/entities/buildings/workshop.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_allow_mods.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/physics_templedoor2.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/temple_pressure_plate.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x - 65, y - 100 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x - 65, y - 100 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x - 65, y + 170 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x - 65, y + 170 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical.xml\", x - 190, y - 20 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x - 190, y + 120 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x - 55, y - 100 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x + 65, y - 100 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x - 55, y + 170 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x + 65, y + 170 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 365, y - 100 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 365, y - 50 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 365, y + 90 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 365, y + 120 )",
+        "-- EntityLoad( \"data/entities/misc/spawn_necromancer_shop.xml\", x + 30, y - 30 )",
+        "EntityLoad( \"data/entities/buildings/workshop_guardian_spawn_pos.xml\", x + 30, y - 30 )",
+        "EntityLoad( \"data/entities/items/pickup/perk.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_exit_final.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/boss_arena_statue_1.xml\", x - 30, y - 30 )",
+        "EntityLoad( \"data/entities/props/boss_arena_statue_2.xml\", x - 30, y - 30 )",
+        "EntityLoad( \"data/entities/props/boss_arena_statue_3.xml\", x - 30, y - 30 )",
+        "EntityLoad( \"data/entities/props/boss_arena_statue_4.xml\", x - 30, y - 30 )",
+        "EntityLoad( \"data/entities/animals/boss_centipede/boss_music_buildup_trigger.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/buildings/physics_worm_deflector.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/physics_worm_deflector_crystal.xml\", x, y + 5 )",
+        "EntityLoad( \"data/entities/buildings/physics_worm_deflector_base.xml\", x, y + 5 )",
+        "EntityLoad( \"data/entities/items/pickup/perk_reroll.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_aabb.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_spell_visualizer.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_aabb.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/boss_arena_top.lua",
+      "sha256": "b57fe6fc1f1d35199f13e16b784ca1a75164a73af53cb3eecb6f77596f706192",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/boss_arena_top.png\", \"\", x, y, \"\", true )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/boss_limbs_arena.lua",
+      "sha256": "80f5d91ada6ad5ec3e9d1654eae08ef01a84df952eee2945c834dc8c93c67255",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/boss_limbs_arena.png\", \"\", x, y, \"\", true )",
+        "EntityLoad( \"data/entities/animals/boss_limbs/boss_limbs.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/boss_victoryroom.lua",
+      "sha256": "7acbdd0b58489473c7d53e474df3fd065b6d99dedc99298d52fe5b5dc107cd08",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/boss_victoryroom.png\", \"data/biome_impl/boss_victoryroom_visual.png\", x, y, \"data/biome_impl/boss_victoryroom_background.png\", true )",
+        "EntityLoad( \"data/entities/animals/boss_centipede/ending/ending_sampo_spot_underground.xml\", x, y )",
+        "EntityLoad( \"data/entities/animals/boss_centipede/boss_victoryroom_mechanism.xml\", x, y-30 )",
+        "EntityLoad( \"data/entities/animals/boss_centipede/boss_victoryroom_ambience.xml\", x, y-30 )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/clouds.lua",
+      "sha256": "414ab148cfb8bdb9b9dc9e3efc4a8b15c244ab9008f842ea8316322c15b36c52",
+      "literal_scene_or_entity_lines": [
+        "--LoadPixelScene( \"data/biome_impl/wand_altar.png\", \"data/biome_impl/wand_altar_visual.png\", x-15, y-17, \"\", true )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/dragoncave.lua",
+      "sha256": "5be0c874f2c257849a805845859ae14ad2de403b17d815f3d8b598383837ae2c",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/dragoncave.png\", \"data/biome_impl/dragoncave_visual.png\", x, y, \"data/biome_impl/dragoncave_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/wand_altar.png\", \"data/biome_impl/wand_altar_visual.png\", x-10, y-17, \"\", true )",
+        "EntityLoad( \"data/entities/buildings/dragonspot.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/end_wall.lua",
+      "sha256": "265655571b3fb20c2ec7f7bd095b3d5e1a4d956f580cab8d8876a7394fadea29",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top_water.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top_blood.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top_oil.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top_radioactive.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top_lava.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/solid.png\", \"\", x, y-40+300, \"\", true )",
+        "EntityLoad( \"data/entities/buildings/teleport_end_wall.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/friend_1.lua",
+      "sha256": "0355ede741e6c81ad25a5b5412a4207273339b65a3d804584ccc091b97ac04f7",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/cavern.png\", \"\", x, y, \"data/biome_impl/cavern_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/friendroom.png\", \"\", x, y, \"\", true )",
+        "EntityLoad( \"data/entities/items/pickup/gourd.xml\", x, y )",
+        "EntityLoad( \"data/entities/animals/ultimate_killer.xml\", x, y )",
+        "EntityLoad( \"data/entities/animals/friend.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/friend_2.lua",
+      "sha256": "f99285cec7f69b77b0b70a178eb6d27bba2dc16622b3faafb8c26f9b95e0a952",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/cavern.png\", \"\", x, y, \"data/biome_impl/cavern_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/friendroom.png\", \"\", x, y, \"\", true )",
+        "EntityLoad( \"data/entities/items/pickup/gourd.xml\", x, y )",
+        "EntityLoad( \"data/entities/animals/ultimate_killer.xml\", x, y )",
+        "EntityLoad( \"data/entities/animals/friend.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/friend_3.lua",
+      "sha256": "9f38b243c7ffe006bb031c39e5448a4141d6e66cd8bb48ff4aadbd64a978ab9a",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/cavern.png\", \"\", x, y, \"data/biome_impl/cavern_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/friendroom.png\", \"\", x, y, \"\", true )",
+        "EntityLoad( \"data/entities/items/pickup/gourd.xml\", x, y )",
+        "EntityLoad( \"data/entities/animals/ultimate_killer.xml\", x, y )",
+        "EntityLoad( \"data/entities/animals/friend.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/friend_4.lua",
+      "sha256": "eafad1806e5301d08b48800a5a6abe327176865f99c3829b0be34b13812c3a75",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/cavern.png\", \"\", x, y, \"data/biome_impl/cavern_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/friendroom.png\", \"\", x, y, \"\", true )",
+        "EntityLoad( \"data/entities/items/pickup/gourd.xml\", x, y )",
+        "EntityLoad( \"data/entities/animals/ultimate_killer.xml\", x, y )",
+        "EntityLoad( \"data/entities/animals/friend.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/friend_5.lua",
+      "sha256": "bdf92646ecab74186c1982da8382ad620f5edbfd070d2e95c5e3b07d99307231",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/cavern.png\", \"\", x, y, \"data/biome_impl/cavern_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/friendroom.png\", \"\", x, y, \"\", true )",
+        "EntityLoad( \"data/entities/items/pickup/gourd.xml\", x, y )",
+        "EntityLoad( \"data/entities/animals/ultimate_killer.xml\", x, y )",
+        "EntityLoad( \"data/entities/animals/friend.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/friend_6.lua",
+      "sha256": "c2aa74e0446ebefaab1e0a815cc8bc219de72be75760f9be1481378d6972cb86",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/cavern.png\", \"\", x, y, \"data/biome_impl/cavern_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/friendroom.png\", \"\", x, y, \"\", true )",
+        "EntityLoad( \"data/entities/items/pickup/gourd.xml\", x, y )",
+        "EntityLoad( \"data/entities/animals/ultimate_killer.xml\", x, y )",
+        "EntityLoad( \"data/entities/animals/friend.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/hills.lua",
+      "sha256": "3347bdef20fcff9642adb0e97abd82baa723597ed5c06378dcb40bbeb7b4330e",
+      "literal_scene_or_entity_lines": [
+        "EntityLoad( \"data/entities/misc/towercheck.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/music_machines/music_machine_02.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/lake.lua",
+      "sha256": "744c1fd12dd66810ef19b2b4b91259c83bda1c8f07fc6c5bf32256b70ff64e31",
+      "literal_scene_or_entity_lines": [
+        "--EntityLoad( \"data/entities/animals/failed_alchemist.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/bunker.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/bunker2.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/teleport_bunker_back.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/music_machines/music_machine_02.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/lake_deep.lua",
+      "sha256": "8ad57b14bde5a79875ed6edf166ee21fd2da537682ddf7743d0f122821af1565",
+      "literal_scene_or_entity_lines": []
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/lake_statue.lua",
+      "sha256": "62869c680e147bbc8ce630523b1f56c7b8cbd80deb3276c2ed4ff631edbd9140",
+      "literal_scene_or_entity_lines": [
+        "--LoadPixelScene( \"data/biome_impl/lake_statue.png\", \"\", x, y, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/fire_5x5.png\", \"\", x-2, y-2 )",
+        "EntityLoad( \"data/entities/items/orbs/orb_01.xml\", x-16, y )",
+        "EntityLoad( \"data/entities/items/books/book_02.xml\", x+16, y )",
+        "EntityLoad( \"data/entities/animals/eel.xml\", x, y )",
+        "if( r >= 0.1 ) then EntityLoad( \"data/entities/items/easter/beer_bottle.xml\", x, y ) end",
+        "if( r >= 0.3 ) then EntityLoad( \"data/entities/items/easter/beer_bottle.xml\", x+5, y-5 ) end",
+        "if( r >= 0.6 ) then EntityLoad( \"data/entities/items/easter/beer_bottle.xml\", x+10, y-10 ) end",
+        "if( r >= 0.9 ) then EntityLoad( \"data/entities/items/easter/beer_bottle.xml\", x+15, y-15 ) end",
+        "EntityLoad( \"data/entities/items/pickup/essence_fire.xml\", x, y )",
+        "EntityLoad( \"data/entities/animals/boss_spirit/spawner.xml\", x, y )",
+        "local entity = EntityLoad( \"data/entities/buildings/lake_statue_materialchecker.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/teleport_desert.xml\", x, y - 300 )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/mountain/mountain_center.lua",
+      "sha256": "d4211ba73ce0ef8bd21352ffc1200adc4956fef0036f664c414e213f499c4183",
+      "literal_scene_or_entity_lines": []
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/mountain/mountain_floating_island.lua",
+      "sha256": "0caf930d8a25410210ceb00206fbf06d00a9ceb631e7f25d525163057c37136c",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/mountain/floating_island.png\", \"data/biome_impl/mountain/floating_island_visual.png\", x, y, \"\", true )",
+        "EntityLoad( \"data/entities/items/orbs/orb_00.xml\", x, y )",
+        "EntityLoad( \"data/entities/items/books/book_00.xml\", x+18, y )",
+        "EntityLoad( \"data/entities/animals/boss_centipede/ending/ending_sampo_spot_mountain.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/mountain/mountain_hall_2.lua",
+      "sha256": "2bc04603e835dcdb49a741130aebb9a2391e5de15407df251def3c44c38b08c9",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/mountain/hall_2.png\", \"data/biome_impl/mountain/hall_2_visual.png\", x, y, \"data/biome_impl/mountain/hall_2_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/hall_2_bottom.png\", \"\", x, y+512, \"\", true )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/mountain/mountain_hall_3.lua",
+      "sha256": "4c2da36114ca4931e22c79d292809147eafea9b87b2048c234ef05120db0bb12",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/mountain/hall_3_long.png\", \"data/biome_impl/mountain/hall_3_long_visual.png\", x, y, \"data/biome_impl/mountain/hall_3_long_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/hall_3_top.png\", \"\", x, y-512, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/hall_3_bottom.png\", \"\", x, y+512, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/inside_bottom_right.png\", \"\", x + 512, y - 512, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/inside_bottom_left.png\", \"\", x, y - 512, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/inside_top_right.png\", \"\", x, y - 1024, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/inside_top_left.png\", \"\", x, y - 1024, \"\", true )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/mountain/mountain_hall_4.lua",
+      "sha256": "1ba15dbf1e4a82b83096595ef941359cb5244a0bed957cc47b979ea8c4b037f5",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/mountain/hall_4.png\", \"data/biome_impl/mountain/hall_4_visual.png\", x, y, \"data/biome_impl/mountain/hall_4_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/hall_4_bottom.png\", \"\", x, y+512, \"\", true )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/mountain/mountain_left.lua",
+      "sha256": "a5d903f72ec502b36c40d6029c615f02a39b776a111088cbdca6d0b0ba40702b",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/mountain/left_bottom.png\", \"\", x, y + 512, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/left.png\", \"data/biome_impl/mountain/left_visual.png\", x, y, \"data/biome_impl/mountain/left_background.png\", true )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/mountain/mountain_left_2.lua",
+      "sha256": "e3b7922693dd60fc53378867156fe6d51487b52d11c31c59268de88b9ba9e735",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/mountain/left_bottom.png\", \"\", x, y + 512, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/left_2.png\", \"data/biome_impl/mountain/left_2_visual.png\", x, y, \"\", true )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/mountain/mountain_left_3.lua",
+      "sha256": "85b179a9a0fc640fdabe919335754c3ba758ff8836e84a6dd7f056fd4ef87222",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/mountain/left_3.png\", \"data/biome_impl/mountain/left_3_visual.png\", x, y, \"\", true )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/mountain/mountain_left_entrance.lua",
+      "sha256": "eebbf161d805ca90646208bce970121c11fcb689551af5636afe2e1909e3a5e9",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/mountain/left_entrance_bottom.png\", \"\", x, y + 512, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/left_stub_edge.png\", \"\", x, y + 512, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/left_entrance.png\", \"data/biome_impl/mountain/left_entrance_visual.png\", x, y, \"data/biome_impl/mountain/left_entrance_background_gamepad.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/left_entrance.png\", \"data/biome_impl/mountain/left_entrance_visual.png\", x, y, \"data/biome_impl/mountain/left_entrance_background.png\", true )",
+        "EntityLoad( \"data/entities/particles/image_emitters/controls_wasd.xml\", x, y )",
+        "EntityLoad( \"data/entities/particles/image_emitters/controls_stick.xml\", x-1, y-1 )",
+        "EntityLoad( \"data/entities/particles/image_emitters/controls_mouse.xml\", x, y )",
+        "EntityLoad( \"data/entities/particles/image_emitters/controls_lt.xml\", x, y-2 )",
+        "EntityLoad( \"data/entities/buildings/controls_wasd_trigger.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/controls_mouse_trigger.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/mountain_left_entrance_grass.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/music_trigger_mountain_left_entrance.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/mountain/mountain_right.lua",
+      "sha256": "ba6082e7855942a56f7ed8d185440300c07b378fecedb4310bde69c9be586a52",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/mountain/right_bottom.png\", \"\", x+512-192, y + 512, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/right.png\", \"data/biome_impl/mountain/right_visual.png\", x, y, \"data/biome_impl/mountain/right_background.png\", true )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/mountain/mountain_right_2.lua",
+      "sha256": "505c3e45efa2384f54f1ed68f823a5bc9d99ac10464f5dcb6b91ffa6d7c6f2a6",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/mountain/right_bottom.png\", \"\", x+512-192, y + 512, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/right_2.png\", \"\", x, y, \"data/biome_impl/mountain/right_background.png\", true )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/mountain/mountain_right_entrance.lua",
+      "sha256": "24912f1bfe62b98232b5e7843ef68c5cb8aa4000d36afa2365d47401075784e6",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/mountain/right_entrance_bottom.png\", \"\", x, y+512, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/right_bottom.png\", \"\", x+512-192, y + 512, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/right_entrance.png\", \"data/biome_impl/mountain/right_entrance_visual.png\", x, y, \"data/biome_impl/mountain/right_entrance_background.png\", true )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/mountain/mountain_right_entrance_2.lua",
+      "sha256": "55666cfe5c5eb060c0457eb6cc076a01adcaee240cc5cb434bc4010d31066c11",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/mountain/right_entrance_2.png\", \"data/biome_impl/mountain/right_entrance_2_visual.png\", x, y, \"\", true )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/mountain/mountain_top.lua",
+      "sha256": "42cf09e3bd009222be9c1d39bd5d8c4e7ae6b0284325ea226cf986f5f9ec44af",
+      "literal_scene_or_entity_lines": [
+        "--LoadPixelScene( \"data/biome_impl/mountain/right_bottom.png\", \"\", x+512-192, y + 512, \"\", true )",
+        "--LoadPixelScene( \"data/biome_impl/mountain/left_bottom.png\", \"\", x, y + 512, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/top.png\", \"\", x, y, \"\", true )",
+        "EntityLoad( \"data/entities/items/orbs/orb_00.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/mountain/trailer/mountain_hall.lua",
+      "sha256": "0ca5823b7682b1ee0c8d3b5df4d05a2c80e3d17893005ebe26f1622363d0874b",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/trailer/mountain_hall.png\", \"data/biome_impl/trailer/mountain_hall_visual.png\", x, y, \"data/biome_impl/trailer/mountain_hall_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/trailer/mountain_hall_text.png\", \"data/biome_impl/trailer/mountain_hall_text_visual.png\", x, y, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/hall_b.png\", \"data/biome_impl/mountain/hall_b_visual.png\", x, y+512, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/hall_br.png\", \"data/biome_impl/mountain/hall_br_visual.png\", x+512, y+512, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/hall_r.png\", \"data/biome_impl/mountain/hall_r_visual.png\", x+512, y, \"\", true )",
+        "EntityLoad( \"data/entities/props/physics_box_explosive.xml\", x, y )",
+        "EntityLoad(\"data/entities/props/dripping_water_heavy.xml\", x, y)"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/mountain_lake.lua",
+      "sha256": "5448c88dee45e72236c6e498b58c6f1e3b142fae79674779213355ac9e62bf2d",
+      "literal_scene_or_entity_lines": [
+        "-- LoadPixelScene( \"data/biome_impl/mountain_lake.png\", \"\", x, y, \"\", true )",
+        "-- LoadPixelScene( \"data/biome_impl/mountain_lake_top.png\", \"\", x, y-88, \"\", true )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/niilo_testroom.lua",
+      "sha256": "90885578a8399efd04ae0e3985db4fac0d5504a22b4699d945735f7008595597",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/_examples/niilo_testroom.png\", \"\", x, y, \"\", true )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/niilo_testroom_b.lua",
+      "sha256": "52bf09c0e7809d285778cf806aec728a62588a88f2cda3a823e984340bfb35ed",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/_examples/niilo_testroom_b.png\", \"\", x, y, \"\", true )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/niilo_testroom_c.lua",
+      "sha256": "52a417316bb22a488d671eed127bb13be49d08aa5a8968ee4a4491e28c4028c9",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/_examples/niilo_testroom_c.png\", \"\", x, y, \"\", true )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/niilo_testroom_d.lua",
+      "sha256": "afb87e82b9bdfb94f9c352ed5db720a032365b9952d05107c4d62e1d1afe2769",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/_examples/niilo_testroom_d.png\", \"\", x, y, \"\", true )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/roadblock.lua",
+      "sha256": "e95d5f645a2553a42399b3c1b820171c8eb32bd4e376b59f2398291bfa9950ad",
+      "literal_scene_or_entity_lines": [
+        "EntityLoad( \"data/entities/animals/acidshooter.xml\", x+(-5+i)*16, y+(-5+i)*16)",
+        "LoadPixelScene( \"data/biome_impl/roadblock.png\", \"\", x, y, \"\", true )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/sandroom.lua",
+      "sha256": "874e8944fae4d0348f42c0b46d3b1e8e8a8052fccb0e0372dd29d2f6b0932ce4",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/sandroom.png\", \"\", x, y, \"\", true )",
+        "EntityLoad( \"data/entities/buildings/teleport_sandroom.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/secret_entrance.lua",
+      "sha256": "793eb6e845df2d48906ad39ce463e9fa842455ddbaa993e5197122afcd0a9781",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/secret_entrance.png\", \"data/biome_impl/secret_entrance_visual.png\", x, y, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/hall_bottom.png\", \"\", x, y+512, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/mountain/inside_bottom_right.png\", \"\", x, y-512, \"\", true )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/shop_room.lua",
+      "sha256": "9157580151e33da373d430e5af50c4fec6997ddf1052d2a56a8ab19c6ff1d666",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/shop_room.png\", \"\", x, y, \"\", true )",
+        "EntityLoad( \"data/entities/items/pickup/heart_fullhp_temple.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/coop_respawn.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_allow_mods.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/physics_templedoor2.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/temple_pressure_plate.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/smokecave_left.lua",
+      "sha256": "0b28ae6031e740e3c29a58675ccccd4d10e1b8bfb09fa12e7b035397c5082359",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/smokecave_left.png\", \"\", x, y, \"\", true )",
+        "EntityLoad( \"data/entities/buildings/teleport_smokecave.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/smokecave_middle.lua",
+      "sha256": "498ca7b643bb4dc8bf79223317bc8876abd366cc1ec23d7981573ef6d813c2a1",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/smokecave_middle.png\", \"\", x, y, \"\", true )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/smokecave_right.lua",
+      "sha256": "5c1827aa759e26bfc0cbb1be736ff0a31f8046a255a3fcd6efbd126d14a1093a",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/smokecave_right.png\", \"\", x, y, \"\", true )",
+        "EntityLoad( \"data/entities/buildings/music_trigger_smokecave.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/snowcastle_cavern.lua",
+      "sha256": "3838c2bc4c59ca352710ef62cbb704660c9b98d01863819f856df81fadb2a626",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/snowcastle/side_cavern_right.png\", \"data/biome_impl/snowcastle/side_cavern_right_visual.png\", x-50, y, \"data/biome_impl/snowcastle/side_cavern_right_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/snowcastle/side_cavern_left.png\", \"data/biome_impl/snowcastle/side_cavern_left_visual.png\", x+50, y, \"data/biome_impl/snowcastle/side_cavern_left_background.png\", true )",
+        "EntityLoad( \"data/entities/buildings/hourglass_blood.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/hourglass_master.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/teleport_hourglass.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/hourglass_music.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/solid_wall_hidden_cavern.lua",
+      "sha256": "8ed7d4590b15c22697d8027b48e49e5e11d71d4db214f07d48a1d149527a5e0a",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/solid_wall_hidden_cavern.png\", \"\", x-30, y, \"\", true )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/solid_wall_tower.lua",
+      "sha256": "ca6afe383f21cacf2ac03d22e764721b83a3d38745d053034597b340775a6810",
+      "literal_scene_or_entity_lines": [
+        "EntityLoad( \"data/entities/misc/rock_curse.xml\", x + 256, y + 256 )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/teleroom.lua",
+      "sha256": "6f8bd2825d745b1b3898f21a2362597e58ccaef574640f2c7969b5c823fc70a2",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/teleroom.png\", \"\", x, y, \"\", true )",
+        "EntityLoad( \"data/entities/buildings/teleport_teleroom_1.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/teleport_teleroom_2.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/teleport_teleroom_3.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/teleport_teleroom_4.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/teleport_teleroom_5.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/teleport_teleroom_6.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/temple_altar.lua",
+      "sha256": "fe436f45a8ee8c4616083c4e48ac28d94472f04357100f6f70a62031e5928460",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/temple/altar.png\", \"data/biome_impl/temple/altar_visual.png\", x, y-40+300, \"data/biome_impl/temple/altar_background.png\", true )",
+        "EntityLoad( \"data/entities/items/pickup/heart_fullhp_temple.xml\", x-16, y )",
+        "EntityLoad( \"data/entities/buildings/music_trigger_temple.xml\", x-16, y )",
+        "EntityLoad( \"data/entities/items/pickup/spell_refresh.xml\", x+16, y )",
+        "EntityLoad( \"data/entities/buildings/coop_respawn.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/shop_hitbox.xml\", x, y )",
+        "LoadPixelScene( \"data/biome_impl/temple/shop_second_row.png\", \"data/biome_impl/temple/shop_second_row_visual.png\", x + (i-1)*item_width - 8, y-22, \"\", true )",
+        "EntityLoad( \"data/entities/buildings/workshop.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_allow_mods.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/physics_templedoor2.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/temple_pressure_plate.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x + 180, y - 65 - 16 - 20 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x + 180, y + 140 )",
+        "-- EntityLoad( \"data/entities/buildings/physics_worm_deflector.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/physics_worm_deflector_crystal.xml\", x, y + 5 )",
+        "EntityLoad( \"data/entities/buildings/physics_worm_deflector_base.xml\", x, y + 5 )",
+        "-- EntityLoad( \"data/entities/misc/spawn_necromancer_shop.xml\", x + 30, y - 30 )",
+        "EntityLoad( \"data/entities/buildings/workshop_guardian_spawn_pos.xml\", x + 30, y - 30 )",
+        "EntityLoad( \"data/entities/items/pickup/perk_reroll.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_trigger_check_stats.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_trigger_check_stats_reference.xml\", x, y )",
+        "EntityLoad( \"data/entities/animals/fish.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_spell_visualizer.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_aabb.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/temple_altar_empty.lua",
+      "sha256": "5885ea8b62f038a66c3839f8e82d1b506394b6c74733d04bf4bc8c51415d64dc",
+      "literal_scene_or_entity_lines": [
+        "-- LoadPixelScene( \"data/biome_impl/temple/wall_top.png\", \"\", x, y-30, \"data/biome_impl/temple/wall_top_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top_water.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top_blood.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top_oil.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top_radioactive.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top_lava.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_empty.png\", \"data/biome_impl/temple/altar_empty_visual.png\", x, y-40+300, \"data/biome_impl/temple/altar_background.png\", true )",
+        "-- EntityLoad( \"data/entities/buildings/workshop_allow_mods.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/props/physics_templedoor2.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/props/temple_pressure_plate.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/buildings/physics_worm_deflector.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/physics_worm_deflector_crystal.xml\", x, y + 5 )",
+        "EntityLoad( \"data/entities/buildings/physics_worm_deflector_base.xml\", x, y + 5 )",
+        "EntityLoad( \"data/entities/items/pickup/perk_reroll.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/buildings/workshop_trigger_check_stats.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/buildings/workshop_trigger_check_stats_reference.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_spell_visualizer.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_aabb.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/temple_altar_left.lua",
+      "sha256": "b0775241b30a3ae42615756d39c5eaf622b034fca82b68c7893b46ecfa8989b0",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/temple/altar_left.png\", \"data/biome_impl/temple/altar_left_visual.png\", x, y-40+300, \"data/biome_impl/temple/altar_left_background.png\", true )",
+        "EntityLoad( \"data/entities/items/pickup/heart_fullhp_temple.xml\", x-16, y )",
+        "EntityLoad( \"data/entities/items/pickup/heart_refresh.xml\", x+16, y )",
+        "-- EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_allow_mods.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/physics_templedoor2.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/temple_pressure_plate.xml\", x, y )",
+        "--EntityLoad( \"data/entities/buildings/music_trigger_temple_left.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/temple_duplicator.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x+5 - 10, y - 65 - 16 - 20 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x - 10, y + 140 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical.xml\", x - 120 - 10, y )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x - 120 - 10, y - 20 - 80)",
+        "EntityLoad( \"data/entities/misc/greed_curse/greed_crystal.xml\", x, y - 48 )",
+        "EntityLoad( \"data/entities/props/temple_statue_01_green.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/temple_statue_01.xml\", x, y )",
+        "EntityLoad( \"data/entities/animals/fish.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/temple_altar_left_empty.lua",
+      "sha256": "69a0c4a104c0b87108335a81b49ace1d167f8964caed2b67d5c7dd1594262282",
+      "literal_scene_or_entity_lines": [
+        "-- LoadPixelScene( \"data/biome_impl/temple/wall_top.png\", \"\", x, y-30, \"data/biome_impl/temple/wall_top_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_left.png\", \"data/biome_impl/temple/altar_left_visual.png\", x, y-40+300, \"data/biome_impl/temple/altar_left_background.png\", true )",
+        "--EntityLoad( \"data/entities/buildings/music_trigger_temple_left.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/buildings/temple_duplicator.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/temple_statue_01.xml\", x , y )",
+        "EntityLoad( \"data/entities/animals/fish.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/temple_altar_right.lua",
+      "sha256": "b280f0af7745fe7be438bac2593dafae0f68a1ef8347d2622a8cafb228e25abf",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/temple/altar_right.png\", \"data/biome_impl/temple/altar_right_visual.png\", x, y-40+300, \"data/biome_impl/temple/altar_right_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_right_extra.png\", \"\", x, y-40+300+282, \"\", true )",
+        "EntityLoad( \"data/entities/items/pickup/heart_fullhp_temple.xml\", x-16, y )",
+        "EntityLoad( \"data/entities/items/pickup/heart_refresh.xml\", x+16, y )",
+        "EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_show_hint.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_allow_mods.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/physics_templedoor2.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/temple_pressure_plate.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_exit.xml\", x, y )",
+        "EntityLoad( \"data/entities/items/pickup/perk_reroll.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x - 190 - 24, y - 69 - 20 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x - 190 + 32, y + 140 + 12 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 109 + 32, y )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 109 + 32, y + 50 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 109 + 32, y + 100 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 69 + 32 - 16, y - 69 - 20 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 69 + 32 - 16, y - 69  )",
+        "-- EntityLoad( \"data/entities/buildings/temple_areacheck_vertical.xml\", x - 120, y )",
+        "EntityLoad( \"data/entities/props/temple_statue_02.xml\", x , y )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/temple_altar_right_empty.lua",
+      "sha256": "81ed4a2038065f052f9b65749dd8d640aff22c9700881f2a3054963fbd6a9493",
+      "literal_scene_or_entity_lines": [
+        "-- LoadPixelScene( \"data/biome_impl/temple/wall_top.png\", \"\", x, y-30, \"data/biome_impl/temple/wall_top_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_right.png\", \"data/biome_impl/temple/altar_right_visual.png\", x, y-40+300, \"data/biome_impl/temple/altar_right_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_right_extra.png\", \"\", x, y-40+300+282, \"\", true )",
+        "EntityLoad(\"data/entities/misc/workshop_collapse.xml\", x+28, y+54-40+300)",
+        "EntityLoad( \"data/entities/props/temple_statue_02.xml\", x , y )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/temple_altar_right_snowcastle.lua",
+      "sha256": "80c8f987a94c791e5c63efebaf7e79237cb7384d235d9dcf2ff5c6160ea44894",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/temple/altar_right_snowcastle.png\", \"data/biome_impl/temple/altar_right_visual.png\", x, y-40+300, \"data/biome_impl/temple/altar_right_background.png\", true )",
+        "EntityLoad( \"data/entities/items/pickup/heart_fullhp_temple.xml\", x, y )",
+        "EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_show_hint.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_allow_mods.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/physics_templedoor2.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/temple_pressure_plate.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_exit.xml\", x, y )",
+        "EntityLoad( \"data/entities/misc/spawn_necromancer_shop.xml\", x + 30, y - 30 )",
+        "EntityLoad( \"data/entities/items/pickup/perk_reroll.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x - 190 - 24, y - 69 - 20 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x - 190 + 32, y + 140 + 12 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 109 + 32, y )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 109 + 32, y + 50 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 109 + 32, y + 100 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 69 + 32 - 16, y - 69 - 20 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 69 + 32 - 16, y - 69  )",
+        "-- EntityLoad( \"data/entities/buildings/temple_areacheck_vertical.xml\", x - 120, y )",
+        "EntityLoad( \"data/entities/props/temple_statue_02.xml\", x , y )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/temple_altar_right_snowcastle_empty.lua",
+      "sha256": "5fe3c15ac3385fd742d9b094fdd82020ef9cc4248103f106ad7d5183a758ae89",
+      "literal_scene_or_entity_lines": [
+        "-- LoadPixelScene( \"data/biome_impl/temple/wall_top.png\", \"\", x, y-30, \"data/biome_impl/temple/wall_top_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_right_snowcastle.png\", \"data/biome_impl/temple/altar_right_visual.png\", x, y-40+300, \"data/biome_impl/temple/altar_right_background.png\", true )",
+        "EntityLoad( \"data/entities/props/temple_statue_02.xml\", x , y )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/temple_altar_right_snowcave.lua",
+      "sha256": "04ebcba3a20fdd510275c2eea096efc0cda9e453d14f4ba23feee03dff763510",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/temple/altar_right.png\", \"data/biome_impl/temple/altar_right_visual.png\", x, y-40+300, \"data/biome_impl/temple/altar_right_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_right_extra.png\", \"\", x, y-40+300+282, \"\", true )",
+        "EntityLoad( \"data/entities/items/pickup/heart_fullhp_temple.xml\", x, y )",
+        "EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_show_hint.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_allow_mods.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/physics_templedoor2.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/temple_pressure_plate.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_exit.xml\", x, y )",
+        "EntityLoad( \"data/entities/misc/spawn_necromancer_shop.xml\", x + 30, y - 30 )",
+        "EntityLoad( \"data/entities/items/pickup/perk_reroll.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x - 190 - 24, y - 69 - 20 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_horizontal.xml\", x - 190 + 32, y + 140 + 12 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 109 + 32, y )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 109 + 32, y + 50 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 109 + 32, y + 100 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 69 + 32 - 16, y - 69 - 20 )",
+        "EntityLoad( \"data/entities/buildings/temple_areacheck_vertical_stub.xml\", x + 69 + 32 - 16, y - 69  )",
+        "-- EntityLoad( \"data/entities/buildings/temple_areacheck_vertical.xml\", x - 120, y )",
+        "EntityLoad( \"data/entities/props/temple_statue_02.xml\", x , y )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/temple_altar_right_snowcave_empty.lua",
+      "sha256": "6f5e461ebd73782a050f3862b1a84765dfcc27a94fa1ffcee3bc87de2b10bcdd",
+      "literal_scene_or_entity_lines": [
+        "-- LoadPixelScene( \"data/biome_impl/temple/wall_top.png\", \"\", x, y-30, \"data/biome_impl/temple/wall_top_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_right.png\", \"data/biome_impl/temple/altar_right_visual.png\", x, y-40+300, \"data/biome_impl/temple/altar_right_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_right_extra.png\", \"\", x, y-40+300+282, \"\", true )",
+        "EntityLoad( \"data/entities/items/pickup/perk_reroll.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/temple_statue_02.xml\", x , y )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/temple_altar_secret.lua",
+      "sha256": "d30be82eccab354f53cad16b824d35adf4e26c763b026e7ba4118ec0b10388fc",
+      "literal_scene_or_entity_lines": [
+        "-- LoadPixelScene( \"data/biome_impl/temple/wall_top.png\", \"\", x, y-30, \"data/biome_impl/temple/wall_top_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top.png\", \"\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar.png\", \"data/biome_impl/temple/altar_visual.png\", x, y-40+300, \"data/biome_impl/temple/altar_background_secret.png\", true )",
+        "EntityLoad( \"data/entities/items/pickup/heart_fullhp_temple.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/coop_respawn.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "-- EntityLoad( \"data/entities/items/shop_item.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop.xml\", x, y )",
+        "EntityLoad( \"data/entities/buildings/workshop_allow_mods.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/physics_templedoor2.xml\", x, y )",
+        "EntityLoad( \"data/entities/props/temple_pressure_plate.xml\", x, y )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/temple_wall.lua",
+      "sha256": "498fd1a07eb0b1dee4d400a4e00e26462df139517a4861afbcc1e7ff11add82c",
+      "literal_scene_or_entity_lines": []
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/temple_wall_ending.lua",
+      "sha256": "40ddf06749bdad3cecc9beb3a57cc25ccc204b01bfaf18d4083a14f838fc4a83",
+      "literal_scene_or_entity_lines": [
+        "-- LoadPixelScene( \"data/biome_impl/temple/wall_top.png\", \"\", x, y-30, \"data/biome_impl/temple/wall_top_background.png\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/altar_top_ending.png\", \"data/biome_impl/temple/altar_top_visual.png\", x, y-40, \"\", true )",
+        "LoadPixelScene( \"data/biome_impl/temple/solid.png\", \"\", x, y-40+300, \"\", true )",
+        "EntityLoad( \"data/entities/buildings/teleport_ending.xml\", x, y - 4 )"
+      ]
+    },
+    {
+      "build": "installed",
+      "file": "data/scripts/biomes/vault_entrance.lua",
+      "sha256": "b1d1c3f6e7095f801a9b9e01a311a2f1893e51704c2c0cf9d5f56dacfcece1ad",
+      "literal_scene_or_entity_lines": [
+        "LoadPixelScene( \"data/biome_impl/vault/entrance.png\", \"data/biome_impl/vault/entrance_visual.png\", x, y-200, \"\", true )"
+      ]
+    }
+  ],
+  "scope": "Default supplied map, exact native example coordinates and literal source links only. A selected background is shared by many biomes, so these are possible contexts rather than a unique fixed room for each message. Terrain/procedural spawn probabilities and final runtime adjacency are not simulated."
+}

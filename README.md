@@ -1,5 +1,9 @@
 # Noita Eye Messages
 
+**Unsolved; the October 25 artwork-key survey is complete.** The [report](notes/ENVIRONMENTAL_KEYS_20261025.md) inventories 973 source-pinned patterns from the shared eye background, secret rooms, embedded Cauldron pictures and material textures. Their 7,630 literal keys and 11,190 integer seeds produce no readable message under the calibrated finite menus. Exact coverage, source corrections and limits are retained; no unknown key was fitted or gate changed. The next proposed task traces the unresolved native Eye-suppression counter, after new direction.
+
+## Earlier October 25 native placement trace
+
 **Unsolved; the October 25 native placement trace is complete within its stated scope.** The [report](notes/EYE_PLACEMENT_TRACE_20261025.md) verifies fixed message IDs, seed-dependent locations and four known east/west pairs, with E5 unpaired. The resolved code changes placement attempts and coordinates, without changing stored content or reading orientation. One native suppression counter and the complete save/reset/graphics lifecycle remain unknown. A carried-state replay of 14,097,384 existing magician settings finds no readable result and never reaches a message boundary; this repeats the prior E1 necessity. The original-key gate and historical receipts remain unchanged. The next proposed task resolves that counter after new direction. The report also records an initial venv bootstrap temporary-directory restriction exception.
 
 ## Earlier October 25 rapid-fire marathon
