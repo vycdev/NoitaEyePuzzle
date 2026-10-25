@@ -1,3 +1,29 @@
+# Completed: near-class hybrid, October 25, 2026.
+
+Owner/orchestrator Tier 1; start15:53:06UTC, hard deadline19:23:06UTC.
+500,736 main/fresh nine-message sets;564 features;34,816 separate single-edit
+pairs. Best frozen variant: one disjoint swap, independent .5 letter activity,
+all-template char/.12 source. Distance.749106,27.57% below prior eligible1.034289;
+fresh primary/secondary joint ranks.616398/.627135, complete-mask.636075.
+Nine selected sparse laws pass required diagnostics; selected pure-class/cut
+baselines fail at least one. k=1 is the score winner, not a uniquely recovered
+parameter: two swaps and short cycles remain plausible. Root/source priors limit
+the result; all 9 targets were exposed. No new independent cipher SIGNAL.
+Support≤4k after one substitution remains invariant under a common suffix;
+unequal full states never merge. All 6 observed isolated-fork suffix premises fail;
+multiple changes/shifts are needed, not recovered words.24 supplied-key slot
+conjugations show exact-original-key ambiguity; these earn0 recovery/gate credit.
+No Eye-key fitting, original-key gate change, private fixture/historical-answer
+access, saves, game, login, download/install, contact, external post, unrelated
+process intervention, power/event logs or persistent settings change. All writes,
+TEMP/TMP/cache stay repository-local. Historical sources/receipts preserved.
+Exact report: notes/NEAR_CLASS_HYBRID_20261025.md and compact results under
+results/near_class_hybrid_20261025/. Finish checks, artifact budget, commit/push.
+Single proposed NEXT: Replicate the frozen winning near-class law on independent
+English/Finnish corpora with the same complete-mask/isomorph controls, without
+Eye-key fitting. Requires new direction; do not start it here. The native
+suppression-counter task remains retired as UNKNOWN.
+
 # Completed: related-text models, October25,2026.
 
 Owner/orchestrator Tier1; start14:22:18UTC, hard deadline17:52:18UTC.
