@@ -1,3 +1,39 @@
+# Standing owner authorization: orchestrated research loop (October 24-25, 2026)
+
+The repository owner has instructed, in their own words to the orchestrator (Claude): keep the
+research loop running, low-odds directions are fine, do not stop until the puzzle is solved, and
+generate new ideas when the list runs out. Claude coordinates; Codex executes one bounded task per run.
+Under this standing authorization, each orchestrator prompt is owner direction. Launching a run the
+prompt names, including resuming or completing a previously frozen and checkpointed computation
+(such as the RNG-seeded deck completion below), is authorized and is not an unauthorized restart.
+All other rules still apply: no external posting, no Steam login or login-dependent download, no
+contact with people, no power-setting changes or power/event-log audits, no private fixture or
+historical answer access, and the original-key gate for fitted unknown-key recovery is unchanged.
+
+# Completed: frozen RNG-seeded deck menu, October 25, 2026.
+
+Owner/orchestrator-directed Tier 1 completion launched directly in the owner's
+unsandboxed session; earlier process-creation errors are resolved. No new
+automatic approval rejection or bypass occurred. All 486 packets /243 remaining
+cells finish: 2,678,051,520 new seed executions /873,209,207,520
+new declared seed/bank settings. Combined coverage is 25,477,454,268
+seed executions /7,939,397,525,868 seed/bank settings;2,268/2,268
+complete cells. Zero opening survivors, caps, full target outputs or readable
+text. All70 plants /630 physical re-encryptions pass before target release.
+The quarantined1,048,576-seed packet is re-executed and credited once; its old
+unreceipted result remains excluded. Active elapsed accounting is
+5386.795 seconds under the unchanged14,400-second budget;
+0 sleep gaps are recorded. Temporary per-process sleep requests and synced
+checkpoints remain. No power settings or power/event logs were accessed.
+Frozen definitions/controller, historical sources/receipts and the original-key
+gate remain unchanged; no private fixture, historical answer, game process,
+Steam login, download, contact or external post occurred. Detailed appendage
+and additive completion receipts are in notes/RNG_SEEDED_DECKS_20261024.md and
+results/rng_seeded_decks_finish_20261025/completion/. Finite menu negative only.
+Single proposed next agent-only task: Audit the public source behind the alleged Eye "false solution" clue, checking the original context.
+It requires new direction; do not start another research task in this run.
+Contact remains ruled out and sparse width-one remains retired.
+
 # Prepared but launch blocked: owner-directed RNG completion, October 25, 2026.
 
 The owner/orchestrator directed completion of the frozen 243 cells / 486 packets

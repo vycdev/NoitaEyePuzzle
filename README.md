@@ -1,6 +1,6 @@
 # Noita Eye Messages
 
-**Unsolved; the frozen random-seed deck menu remains partial.** The [October 25 completion attempt](notes/RNG_SEEDED_DECKS_20261024.md#october-25-2026-owner-directed-completion-launch-blocked-by-automatic-approval-review) prepared a sleep-aware controller, but automatic approval review blocked its launch and explicit launch approval is pending. No new calibration or puzzle search ran. The remaining 243 settings contain 486 packets and 2,678,051,520 seed executions, including the unreceipted packet. Credited coverage stays at 22,799,402,748 seed executions across 2,025 of 2,268 complete settings, with no readable text. Historical receipts and the original-key gate remain unchanged. The next task is to resume the frozen menu after launch approval.
+**Unsolved; the frozen random-seed deck menu is complete.** The [October 25 completion](notes/RNG_SEEDED_DECKS_20261024.md#october-25-2026-unsandboxed-completion-of-the-frozen-rng-menu) finished all 243 remaining cells and 486 packets, adding 2,678,051,520 seed executions. Combined coverage is 25,477,454,268 seed executions /7,939,397,525,868 declared seed/bank settings across all 2,268 cells. No opening survivor, unresolved cap or readable text appeared. The direct unsandboxed launch worked within the retained four-hour awake-time budget. Historical receipts and the original-key gate remain unchanged. Next proposed task: audit the original public context of the alleged Eye "false solution" clue, after new direction.
 
 ## Earlier October24 developer save passphrases
 

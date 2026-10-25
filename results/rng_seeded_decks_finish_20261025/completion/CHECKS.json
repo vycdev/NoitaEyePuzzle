@@ -1,0 +1,34 @@
+{
+  "utc": "2026-10-25T09:21:22.731892+00:00",
+  "closeout_clock": {
+    "utc": "2026-10-25T09:21:22.731892+00:00",
+    "perf": 499385.5313555,
+    "awake": 216324.2262938
+  },
+  "active_elapsed_through_documentation_seconds": 5487.905252900004,
+  "within_four_hour_budget": true,
+  "checks": [
+    {
+      "command": "python -X utf8 scripts/build_research_map.py",
+      "returncode": 0,
+      "result": "PASS: 223 nodes, 7 routes, 67 scoped exclusions; no new node or Tier 2 promotion."
+    },
+    {
+      "command": "node tests/test_research_map.cjs",
+      "returncode": 0,
+      "result": "11/11 tests pass."
+    },
+    {
+      "command": "git diff --check",
+      "returncode": 0,
+      "result": "No whitespace errors."
+    },
+    {
+      "command": "Final prefix/pin/syntax verification",
+      "returncode": 0,
+      "result": "Prior report prefix, 18 earlier completion receipts, frozen controller and plan unchanged; additive helper syntax valid."
+    }
+  ],
+  "artifact_budget": "Run python scripts/check_artifact_budget.py on the final staged set including this receipt; exact outcome retained in the task tool transcript.",
+  "source": "Recorded after the listed commands returned zero in this task; no unrelated experiments were rerun."
+}

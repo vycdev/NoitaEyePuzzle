@@ -1,3 +1,27 @@
+On October 25, 2026, we completed all 243 remaining settings in the frozen random-seed deck menu.
+The 486 packets added 2,678,051,520 seed executions; all 2,268 settings now have complete coverage.
+No opening survivor, unresolved cap or readable Finnish or English appeared; the original-key gate is unchanged.
+The direct unsandboxed launch worked within the existing four-hour awake-time budget; 0 sleep gaps and no new approval block were recorded.
+The next proposed task audits the original public context of the alleged Eye "false solution" clue.
+
+## RNG-seeded decks - October 25 frozen completion
+
+Owner/orchestrator-authorized Tier 1. [Dated report](RNG_SEEDED_DECKS_20261024.md#october-25-2026-unsandboxed-completion-of-the-frozen-rng-menu), [summary](../results/rng_seeded_decks_finish_20261025/completion/SUMMARY.json), [packets](../results/rng_seeded_decks_finish_20261025/completion/TRIALS.csv), [cells](../results/rng_seeded_decks_finish_20261025/completion/CELLS.csv), [timing](../results/rng_seeded_decks_finish_20261025/completion/TIMING.json), [preservation](../results/rng_seeded_decks_finish_20261025/completion/PRESERVATION.json).
+
+| Tier 1 hypothesis | Expected observation/test | Result and numerical line |
+| --- | --- | --- |
+| Frozen seeded XGAK decks reveal natural text. | Complete only the 44 distinct-site and 45 independent-permutation cells; readable messages with exact re-encryption. | **NOTHING:** 93,777,520 new seed/settings; 0 survivors/caps. |
+| Frozen shared-class seeded shuffles reveal natural text. | Complete the remaining 88 cells under fixed/seeded class assignments. | **NOTHING:** 1,476,728,000 new seed/settings; 0 survivors/caps. |
+| Frozen seeded in-faro cuts reveal natural text. | Complete the remaining 44 cells under unchanged reset/read/framing rules. | **NOTHING:** 738,364,000 new seed/settings; 0 survivors/caps. |
+| Frozen seeded magician decks reveal natural text. | Complete the remaining 22 cells against all 2,359 declared banks. | **NOTHING:** 369,182,000 new seed executions /870,900,338,000 seed/bank settings; 0 survivors/caps. |
+| Required plants and timing/checkpoint controls retain capability. | Two plants per RNG/family, physical re-encryption, live deadline stop, synced packet receipts and full interval audit. | **PASS for implementation:** 70 plants /630 physical re-encryptions; 486 checkpoints; all 2,268 cells complete; no gate credit. |
+
+Numerical line: **486/486 packets;243/243 remaining cells;2,678,051,520 new seed executions /873,209,207,520 new seed/bank settings;0 survivors/full target outputs/readings/caps;0 fits/gate credit/change**. Combined: **25,477,454,268 seed executions /7,939,397,525,868 seed/bank settings;2,268/2,268 complete cells**. The quarantined packet was re-executed and credited once. Frozen sources/definitions and all earlier compact receipts remain unchanged. Process creation works unsandboxed; no new approval rejection or bypass occurred. No sleep gaps above the five-second detection threshold were observed in the UTC/performance/awake-clock samples. No power settings/logs, private fixture, historical answer, game process, login, download, contact or external post occurred. Finite negative only; sparse width-one remains retired.
+
+Single proposed next agent-only task: **Audit the public source behind the alleged Eye "false solution" clue, checking the original context.** Not started here.
+
+## Previous daily summary: blocked completion preparation
+
 On October 25, 2026, we prepared the exact remaining random-seed deck continuation.
 Automatic approval review blocked the research launch twice and explicit launch approval is pending.
 No new calibration or puzzle search ran, so all 243 unfinished settings and 2,678,051,520 seed executions remain incomplete.

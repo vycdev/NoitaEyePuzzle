@@ -1,0 +1,23 @@
+{
+  "utc": "2026-10-25T09:19:40.977689+00:00",
+  "failure": "Prepared collector line 36 expected a list; the historical continuation manifest is {'files': [...]}. TypeError: string indices must be integers, not 'str'.",
+  "correction": "Normalize only the historical manifest wrapper in the additive metadata collector. Frozen controller, native search, filters, ranges, results and historical manifests stay unchanged. No research rerun.",
+  "partial_output_credit": "Summary counts were written before preservation verification; retained as failed-attempt metadata, superseded by the completed verification.",
+  "preserved": [
+    {
+      "path": "results/rng_seeded_decks_finish_20261025/completion/generated/collection_attempt_1/rng_seeded_decks_finish_closeout_20261025.py",
+      "bytes": 21203,
+      "sha256": "054b4ce63b900dcb6c8627f5804eafee3ad597bdb14f14b7ee1b7e3f7f798384"
+    },
+    {
+      "path": "results/rng_seeded_decks_finish_20261025/completion/generated/collection_attempt_1/SUMMARY.json",
+      "bytes": 1374,
+      "sha256": "b2acdb96ae2b3df9187c7556f556f2907ac16ba4a6d38b0a889010275c3f58f3"
+    },
+    {
+      "path": "results/rng_seeded_decks_finish_20261025/completion/generated/collection_attempt_1/TRIALS.csv",
+      "bytes": 78063,
+      "sha256": "c83ff2c069c3397a5024f2d515a7ef5c93fcb7d966a20344c0738425b6893d3a"
+    }
+  ]
+}
