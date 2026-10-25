@@ -1,0 +1,30 @@
+{
+  "utc": "2026-10-25T08:03:29.692Z",
+  "checks": [
+    {
+      "command": "python -X utf8 scripts/build_research_map.py",
+      "exit_code": 0,
+      "result": "PASS:223 nodes,7 routes,67 scoped exclusions"
+    },
+    {
+      "command": "node tests/test_research_map.cjs",
+      "exit_code": 0,
+      "result": "11 tests pass,0 failures"
+    },
+    {
+      "command": "python -m py_compile scripts/rng_seeded_decks_finish_20261025.py",
+      "exit_code": 0
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0
+    }
+  ],
+  "artifact_budget": {
+    "command": "python scripts/check_artifact_budget.py",
+    "exit_code": 0,
+    "result": "PASS:14 staged results files;170364 new bytes;largest130256 bytes. Final check repeated after this metadata update."
+  },
+  "no_research_released": true,
+  "notes": "A trailing blank line flagged by staged diff was removed before commit. Initial staging required elevated Git-index access; no research-launch workaround occurred."
+}

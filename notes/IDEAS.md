@@ -1,3 +1,24 @@
+On October 25, 2026, we prepared the exact remaining random-seed deck continuation.
+Automatic approval review blocked the research launch twice and explicit launch approval is pending.
+No new calibration or puzzle search ran, so all 243 unfinished settings and 2,678,051,520 seed executions remain incomplete.
+No opening survivor or readable text appeared, and no sleep gap was recorded in the available clock samples.
+The next task is to resume the frozen packet menu after launch approval.
+
+## RNG-seeded decks - October 25 owner-directed completion blocked
+
+Owner/orchestrator-directed Tier 1; four-hour sleep-excluding active-time budget. [Dated report](RNG_SEEDED_DECKS_20261024.md#october-25-2026-owner-directed-completion-launch-blocked-by-automatic-approval-review), [approval block](../results/rng_seeded_decks_finish_20261025/APPROVAL_BLOCK.json), [exact plan](../results/rng_seeded_decks_finish_20261025/PLAN.json), [zero-count summary](../results/rng_seeded_decks_finish_20261025/SUMMARY.json).
+
+| Tier 1 hypothesis | Expected observation/test | Result and numerical line |
+| --- | --- | --- |
+| Remaining frozen numeric seeds produce readable text. | Re-verify two full-range plants per generator/family before resuming all 486 packets. | **UNCLEAR / BLOCKED:** 0 new plants or target packets; 243 cells / 2,678,051,520 seeds remain uncredited. |
+| The continuation can checkpoint and exclude sleep from its limit. | Build a timing-only clock patch, retain process sleep requests and check active-deadline startup. | **Preparation PASS; research NOT RELEASED:** published-vector selftest and valid/expired startup guards pass; plant and live-loop checks remain unrun. |
+
+Numerical line: **0/486 packets; 0/243 cells; 0 new seed executions; 0 new seed/bank settings; 0 new survivors/full outputs/readings; 0 gate credit/change**. Combined credited coverage remains **22,799,402,748 seed executions / 7,066,188,318,348 seed/bank settings; 2,025/2,268 complete cells**. The quarantined 1,048,576-seed packet is already included in the remaining 486 and has not been re-executed. The automatic approval block was not bypassed. Historical source/receipt bytes and the original report prefix are preserved. No power settings or power/event logs were accessed; no game process, login, download, contact or external post occurred.
+
+Single proposed next agent-only task: **Resume the exact frozen 486-packet RNG menu after explicit launch approval.**
+
+## Previous daily summary: October 25 partial continuation
+
 On October 25, 2026, we resumed the frozen random-seed deck menu and completed 134 of 377 unfinished settings.
 We added 1,461,239,424 seed executions, including the old 5,104-seed late packet, and resolved all 113 capped cases.
 No opening survivor or readable text appeared;243 settings in 486 packets remain incomplete.

@@ -1,0 +1,45 @@
+{
+  "utc": "2026-10-25T07:56:16.773379+00:00",
+  "compile_command": [
+    "C:/Program Files/LLVM/bin/clang++.exe",
+    "-std=c++20",
+    "-O3",
+    "-march=native",
+    "-ffp-contract=off",
+    "-DNOMINMAX",
+    "-DRESOLVE_AMBIGUITY",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\rng_seeded_decks_finish_20261025\\generated\\resume.cpp",
+    "-o",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\rng_seeded_decks_finish_20261025\\generated\\finish.exe"
+  ],
+  "source": {
+    "path": "results/rng_seeded_decks_finish_20261025/generated/resume.cpp",
+    "bytes": 24737,
+    "sha256": "716be94efdf69dad8ad5f20402f8c34b1e538427e2dead4ad0be4e18677cdaf9"
+  },
+  "executable": {
+    "path": "results/rng_seeded_decks_finish_20261025/generated/finish.exe",
+    "bytes": 677376,
+    "sha256": "678fe40544cf1073d585a0d14d6b379b5d25ad1bbe30df6ea54ea509a51413bf"
+  },
+  "frozen_source": {
+    "path": "scripts/rng_seeded_decks_20261024.cpp",
+    "bytes": 23767,
+    "sha256": "e79bb8cc46536333d6e6696d25a88177701ab6d8242eec5bf4ca9d6c08f7fbc4"
+  },
+  "guard_patch": "\n#include <windows.h>\n// Only execution timing differs from the frozen search implementation.\nstruct AwakeClock {\n using rep=long long;using period=std::ratio<1,10000000>;\n using duration=std::chrono::duration<rep,period>;\n using time_point=std::chrono::time_point<AwakeClock>;\n static constexpr bool is_steady=true;\n static time_point now(){ULONGLONG v;if(!QueryUnbiasedInterruptTime(&v))throw std::runtime_error(\"awake clock failed\");return time_point(duration(v));}\n};\nbool finish_awake_ok(){const char*v=std::getenv(\"RNG_FINISH_AWAKE_DEADLINE_100NS\");if(!v)throw std::runtime_error(\"missing active deadline\");return AwakeClock::now().time_since_epoch().count()<std::stoll(v);}\nstruct FinishExecution {\n FinishExecution(){if(!SetThreadExecutionState(ES_CONTINUOUS|ES_SYSTEM_REQUIRED))throw std::runtime_error(\"sleep request failed\");}\n ~FinishExecution(){SetThreadExecutionState(ES_CONTINUOUS);}\n};\n",
+  "selftest": "published MSVC/MT/LuaJIT states, native states, STL runtime comparisons PASS\n",
+  "start": "2026-10-25T07:56:16.664311+00:00",
+  "finish": "2026-10-25T07:56:16.770337+00:00",
+  "clock": {
+    "wall_seconds": 0.106026,
+    "awake_seconds": 0.10602619999554008,
+    "perf_seconds": 0.10590699996100739,
+    "clock_jump_seconds": 0.0001190000389926088,
+    "sleep_gap_seconds": 0.0
+  },
+  "command": [
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\rng_seeded_decks_finish_20261025\\generated\\finish.exe",
+    "selftest"
+  ]
+}

@@ -1,3 +1,24 @@
+# Prepared but launch blocked: owner-directed RNG completion, October 25, 2026.
+
+The owner/orchestrator directed completion of the frozen 243 cells / 486 packets
+under a four-hour sleep-excluding active-time budget, with no power/event-log audit.
+Automatic approval review rejected the research launch twice, including after
+current authorization evidence was recorded; explicit launch approval is pending.
+No new calibration or target search launched and no indirect workaround occurred.
+The timing-only native build, published-vector selftest and startup guards pass.
+All 16 frozen source/asset pins pass; historical research sources/receipts remain
+unchanged. Remaining: 2,678,051,520 seed executions, including the quarantined
+1,048,576-seed packet already within the 486 packets. Combined credited coverage
+remains 22,799,402,748 seed executions / 7,066,188,318,348 seed/bank settings;
+2,025/2,268 complete cells; zero new survivors or readable text. No sleep gap
+is recorded in available clock samples. No power settings or power/event logs
+were accessed. No private fixture, historical answer, key fitting, gate credit,
+game process, Steam login, download, contact or external post occurred.
+The prepared controller and compact block receipts are in
+scripts/rng_seeded_decks_finish_20261025.py and results/rng_seeded_decks_finish_20261025/.
+Single next agent-only task: resume the frozen menu after explicit launch approval.
+Do not bypass automatic approval review. Preserve every earlier rule and receipt.
+
 # Closed partial: RNG-seeded continuation, October 25, 2026.
 
 Owner/orchestrator-authorized four-hour Tier 1. UTC start October 24 23:58:03;

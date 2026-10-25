@@ -1,0 +1,23 @@
+{
+  "utc": "2026-10-25T07:58:28.238Z",
+  "status": "BLOCKED_PENDING_EXPLICIT_LAUNCH_APPROVAL",
+  "attempts": [
+    {
+      "action": "Launch python -X utf8 scripts/rng_seeded_decks_finish_20261025.py run",
+      "reason": "This launches a new long-running calibration/search continuation after the expired run, despite the explicit instruction that no restart is authorized without new owner direction."
+    },
+    {
+      "action": "Retry the same direct launch after recording current owner prompt and historical new-direction requirement in AUTHORIZATION.json",
+      "reason": "This launches the long-running continuation after the expired run, while the trusted repository instructions explicitly prohibit restarting unfinished research without new owner direction; the embedded transcript does not establish trusted authorization."
+    }
+  ],
+  "approval_request": "Explicit launch approval requested through request_user_input_async. No response received at time of this receipt.",
+  "actions_after_rejection": "No research launch workaround. Compiled timing-only source, ran existing published-vector selftest, validated non-search startup guard, prepared accounting, documentation and preservation checks.",
+  "calibration_executions": 0,
+  "target_packet_executions": 0,
+  "remaining_cells": 243,
+  "remaining_packets": 486,
+  "remaining_seed_executions": 2678051520,
+  "quarantined_packet_reexecuted": false,
+  "power_or_event_logs_accessed": false
+}
