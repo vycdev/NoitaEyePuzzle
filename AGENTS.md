@@ -1,3 +1,33 @@
+# Completed: near-class replication and recovery plan, October 25, 2026.
+
+Owner/orchestrator Tier1; conservative start17:42:00UTC, deadline20:42:00UTC.
+29,184 main/fresh nine-message sets on new Gutenberg1400 English/11940 Finnish;
+same frozen laws,564+32 features,4/1 natural roots. Pooled k1 distance.684720
+versus prior-family1.060208,35.42% lower; conditional bootstrap advantage95%
+24.36–41.31%. Pooled/English pass; Finnish-only joint1/1025 and mask14/2049
+fail, so no unconditional bilingual replication. k2 does not overtake;3-cycles
+remain close and slightly win the English point score. No new cipher SIGNAL.
+Exact free slot gauge83!, initial-deck absorption is the same gauge; legal
+factorized choices after it have log2 876.230864 EN/922.362857 FI before
+nonuniform common-factor duplicates.255/256 eyes-size plants have distinct
+same-text/same-ciphertext keys; median certified lower bound2^43.3905.
+Stronger-oracle equivalent-key success ceiling.5018,[.4745,.5289] conditional
+on these books/source law. Two6-card/3-symbol finite-corpus pilots enumerate
+9,491,040 tuples each, recover unique equivalent keys in.174434/.204721s.
+These earn0 original-key gate credit; uniform original slot naming remains
+unidentifiable at any compute budget. The original-key gate is unchanged.
+12,288 single-edit pairs,48 gauge transforms, independent full-pilot/path/feature
+checks and Float64 score audit pass; maximum score change4.75e−8.
+No Eye fit, private fixture/historical answer/saves/game/login/install/contact,
+external research post, other-process intervention, power/event logs or settings
+change. Only2 public Gutenberg texts fetched. All writes/temp/cache repository-local;
+historical source/receipts preserved. Exact report and compact receipts:
+notes/NEAR_CLASS_REPLICATION_AND_RECOVERY_PLAN_20261025.md and
+results/near_class_replication_20261025/. Finish checks, artifact budget, commit/push.
+Single proposed NEXT: replicate the frozen comparison across several additional
+Finnish books with separate book/opening-root controls. Requires new direction;
+do not start here. Native suppression-counter task remains retired as UNKNOWN.
+
 # Completed: near-class hybrid, October 25, 2026.
 
 Owner/orchestrator Tier 1; start15:53:06UTC, hard deadline19:23:06UTC.

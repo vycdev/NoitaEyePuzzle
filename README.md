@@ -1,5 +1,9 @@
 # Noita Eye Messages
 
+**Unsolved; independent-corpus replication and recovery planning are complete.** The [report](notes/NEAR_CLASS_REPLICATION_AND_RECOVERY_PLAN_20261025.md) repeats the one-swap advantage in the pooled comparison on new English/Finnish books: distance0.684720 versus1.060208 for the earlier best family. English passes separately; the Finnish-only source fails, and short cycles remain close. Exact parameter counting removes one83! slot gauge. Synthetic traces still admit many full action keys for the same text and ciphertext; two tiny constrained-search pilots succeed but earn no original-key gate credit. More computation cannot resolve arbitrary original slot naming. No Eye key is fitted and the original-key gate remains unchanged. The single proposed next task checks additional Finnish books with separate book/opening-root controls, after new direction.
+
+## Earlier October25 near-class hybrid comparison
+
 **Unsolved; the near-class hybrid comparison is complete.** The [report](notes/NEAR_CLASS_HYBRID_20261025.md) covers 500,736 simulated nine-message sets. One common shuffle with small letter-specific perturbations gives the best conditional fit so far: the frozen-score winner uses one swap with independent half activity, improving the prior eligible distance by 27.57% and passing complete masks, agreement/rejoins, flatness and shifted-isomorph checks. Two swaps and short cycles remain plausible; no encoder, words or key are identified. A single changed letter cannot explain the real suffix masks, and exact original parameters have slot-label ambiguity. The original-key gate and historical receipts remain unchanged. The next proposed task replicates the frozen winner on independent English/Finnish texts with the same controls, after new direction. No Eye-key fitting was attempted.
 
 ## Earlier October25 predictive anomaly scan
