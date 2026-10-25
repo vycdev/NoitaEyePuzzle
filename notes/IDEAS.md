@@ -1,3 +1,34 @@
+On October 25, 2026, we tested related English and Finnish texts with small edits across eleven encoder variants.
+Shared-class decks fit the aggregate statistics best, but no sampled source and encoder reproduce the full masks and shifted isomorphs together.
+Conditional edit controls locate some substitutions accurately while missing most; copied cores are more reliable than whole isomorph spans.
+The possible shifts put E5 near the E4/W4 text family, but no words, directions, numbers or literal edit history are identified.
+Next proposed task tests shared-class updates near one common shuffle, after new direction; fixed-rank move-to-front and the native counter remain retired in their stated scopes.
+
+## Related-text models — October25
+
+Owner/orchestrator Tier1; start14:22:18UTC, hard deadline17:52:18UTC. [Report](RELATED_TEXT_MODELS_20261025.md), [scope](../results/related_text_models_20261025/SCOPE.json), [all main fits](../results/related_text_models_20261025/ALL_CELL_FITS.csv), [summary](../results/related_text_models_20261025/SUMMARY.json). One worker, no subagents; all9 previously exposed; no unknown-key fit or original-key gate credit/change.
+
+| Tier1 hypothesis | Expected observation / bounded test | Verdict / numerical line |
+| --- | --- | --- |
+| full_xgak: related text can predict the structure. |44 source cells ×384 random-key sets, all532 features; held-out joint calibration. | **UNCLEAR as cipher; finite source/key law only**; best distance6.9132, main rank0.00775. |
+| shared_2: related text can predict the structure. |44 source cells ×384 random-key sets, all532 features; held-out joint calibration. | **UNCLEAR as cipher; finite source/key law only**; best distance1.0343, main rank0.21705. |
+| shared_3: related text can predict the structure. |44 source cells ×384 random-key sets, all532 features; held-out joint calibration. | **UNCLEAR as cipher; finite source/key law only**; best distance1.3932, main rank0.08527. |
+| shared_5: related text can predict the structure. |44 source cells ×384 random-key sets, all532 features; held-out joint calibration. | **UNCLEAR as cipher; finite source/key law only**; best distance1.7707, main rank0.06977. |
+| in_faro: related text can predict the structure. |44 source cells ×384 random-key sets, all532 features; held-out joint calibration. | **UNCLEAR as cipher; finite source/key law only**; best distance6.5884, main rank0.00775. |
+| cuts_swaps: related text can predict the structure. |44 source cells ×384 random-key sets, all532 features; held-out joint calibration. | **UNCLEAR as cipher; finite source/key law only**; best distance4.7112, main rank0.01550. |
+| recency_broad: related text can predict the structure. |44 source cells ×384 random-key sets, all532 features; held-out joint calibration. | **NOTHING for EN27/FI30 fixed-rank law; prior56-rank exclusion reused, proxy only**; best distance0.7033, main rank0.85271. |
+| recency_far: related text can predict the structure. |44 source cells ×384 random-key sets, all532 features; held-out joint calibration. | **NOTHING for EN27/FI30 fixed-rank law; prior56-rank exclusion reused, proxy only**; best distance19.5166, main rank0.00775. |
+| recency_pools: related text can predict the structure. |44 source cells ×384 random-key sets, all532 features; held-out joint calibration. | **UNCLEAR as cipher; finite source/key law only**; best distance7.7970, main rank0.00775. |
+| finite_gap: related text can predict the structure. |44 source cells ×384 random-key sets, all532 features; held-out joint calibration. | **UNCLEAR as cipher; finite source/key law only**; best distance3.0940, main rank0.00775. |
+| finite_local: related text can predict the structure. |44 source cells ×384 random-key sets, all532 features; held-out joint calibration. | **UNCLEAR as cipher; finite source/key law only**; best distance5.3850, main rank0.01550. |
+| Best aggregate shared-class fit reproduces the complete masks. | Fresh mechanistic mask likelihood with full-packet calibration. | **NOTHING for accepting the selected character source:** aggregate rank.224066 but complete-mask1/2049; this is not a broad shared-class exclusion. |
+| Equal-length opening-word variants repair that mismatch. | Corpus-word branches selected independently of masks/keys;36 cells/13,824 sets,12,288 fresh. | **UNCLEAR family; finite negative:** no selected source passes aggregate plus complete-mask checks; best fresh combined rank.035139. |
+| A key-free predictor can locate edits. | Fresh known substitutions, calibration threshold,2,048 held-out sets per class count; transfer to all7 edit laws. | **Calibration only:**98.85% precision/15.52% recall/93.49% run-size accuracy in the two-class char source; first forest has0 confident within-triple recall; indel type transfer fails. |
+| Strong isomorphs authenticate whole spans and exact edit boundaries. |3,072 fresh related sets; full-span/core truth and shift checks. | **NOTHING for full-span authentication; UNCLEAR conditional cores:**98.76% core precision vs43.23% full-span at strength5 under two-class indels. Published shifts+3,+1,−1,−2,+5 remain conditional. |
+| The real text differences identify numbers, directions or locations. | Random semantic slots; conditional36-pair map; no literal Eye-key fitting. | **UNCLEAR:** no semantic category/word identified; E5 is consistent with E4/W4 variation, not proven identical text. |
+
+Numerical line: **250,048 encoded nine-message sets /2,250,432 messages /228,352 full532-column sets /121,483,264 feature cells;0 readable texts /0 unknown-key fits /0 gate credit or change /0 Tier2 promotions**. Sources are reused/coupled as declared;33,792 main sets are inadmissible fixed-rank recency diagnostics, not new surviving-family coverage. All writes/TEMP/cache stayed repository-local; no new installation/download, game/saves/login/contact/external post/process intervention/power or event-log access. Historical receipts preserved. NEXT: Test shared-class updates that differ from one common shuffle by a few swaps, using the frozen complete-mask and isomorph-offset controls without Eye-key fitting. Requires new direction; stop after checks, artifact budget, commit/push.
+
 On October 25, 2026, we compared seven stateful encoders using 121,856 simulated sets of nine messages and 248 measurements.
 Three corrected measurements remain unusual, describing heavy agreement after the openings split and one thirteen-symbol return counted in two ways.
 These are known similarities that the chosen source texts underpredict; no cipher family is excluded and no message is decoded.

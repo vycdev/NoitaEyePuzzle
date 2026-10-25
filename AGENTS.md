@@ -1,3 +1,30 @@
+# Completed: related-text models, October25,2026.
+
+Owner/orchestrator Tier1; start14:22:18UTC, hard deadline17:52:18UTC.
+250,048 encoded nine-message sets;532 features on228,352 sets.
+Best eligible aggregate prior: two-class shared-shuffle decks with nominal.04
+character edits within opening triples, fresh rank.224066. Complete-mask rank
+1/2049 and shifted isomorph cores prevent accepting the full source law.
+Equal-length corpus-word roots and selected indel/word variants also fail fresh
+combined checks. No sampled law reproduces all requested evidence together.
+Fixed-rank move-to-front remains excluded for EN27/FI30 by the prior56-rank
+bound; its close summary score is only a diagnostic proxy. No new exclusion credit.
+Conditional edit validation:98.85% precision/15.52% recall/93.49% run-size accuracy
+under aligned substitutions; edit-type transfer fails under indels. Strong copied
+cores validate98.76% versus43.23% whole-span precision; net shifts are conditional,
+not recovered words. E5 may vary the E4/W4 template; semantics remain UNKNOWN.
+Exact scopes/corrections: notes/RELATED_TEXT_MODELS_20261025.md and compact
+results/related_text_models_20261025/. Historical sources/receipts preserved.
+Initial filename-only discovery was broader than the exact-path rule; no private
+fixture or historical-answer content was opened/hashed; later reads allowlisted.
+No unknown-key fit, original-key gate credit/change, private fixture or historical
+answer access, saves, game, login, download/install, contact, external post,
+other-process intervention, power/event logs or persistent settings change.
+All task/temp/cache writes stay repository-local. Finish checks, artifact budget,
+commit/push. Single proposed NEXT: Test shared-class updates that differ from one common shuffle by a few swaps, using the frozen complete-mask and isomorph-offset controls without Eye-key fitting.
+Requires new direction; do not start it here. The native suppression-counter
+task remains retired as UNKNOWN.
+
 # Completed: predictive anomaly scan and counter closeout, October 25, 2026.
 
 Owner/orchestrator-authorized Tier 1; start13:37:55 UTC, hard deadline17:07:55 UTC.

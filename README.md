@@ -1,5 +1,9 @@
 # Noita Eye Messages
 
+**Unsolved; the October25 related-text test is complete.** The [report](notes/RELATED_TEXT_MODELS_20261025.md) covers250,048 simulated nine-message sets. Two-class shared-shuffle decks with small letter edits fit the aggregate measurements best, but full equality masks and shifted isomorph cores prevent accepting any sampled source/encoder jointly. Conditional edit inference is accurate for a limited subset of simulated substitutions; real edit types, words and semantics remain unresolved. E5 is consistent with variation of E4/W4, without a recovered text. The close fixed-rank move-to-front proxy remains excluded for these alphabets by the existing rank bound. Historical receipts and the original-key gate are unchanged. The proposed next task tests shared-class shuffles near one common update, after new direction.
+
+## Earlier October25 predictive anomaly scan
+
 **Unsolved; the October 25 predictive anomaly scan is complete.** The [report](notes/ANOMALY_SCAN_20261025.md) compares seven stateful ensembles across 121,856 bilingual nine-message simulations and 248 declared statistics. Three corrected columns describe known post-divergence agreement and the same thirteen-symbol rejoin counted twice. They expose a gap in the sampled source/key laws, without excluding a cipher family. Recency is closest under this comparison, but every ensemble fits poorly. The bounded native suppression-counter audit closes as **UNKNOWN** and is retired from NEXT. The proposed next task compares minimally edited natural texts under shared-class and finite-memory encoders, after new direction. Historical receipts and the original-key gate are unchanged.
 
 ## Earlier October 25 second idea marathon
