@@ -1,0 +1,43 @@
+{
+  "utc": "2026-10-25T13:34:51.765167+00:00",
+  "pass": true,
+  "documentation_rows": 40,
+  "new_screens": 27,
+  "discarded_duplicates": 13,
+  "redundant_executed_C04_receipt_excluded": true,
+  "old_ledger_AGENTS_exact_suffixes": true,
+  "per_idea_caps_and_deadlines": true,
+  "generated_hashes_and_report_links": true,
+  "checks": [
+    {
+      "command": [
+        "python",
+        "-B",
+        "scripts/build_research_map.py"
+      ],
+      "returncode": 0,
+      "stdout": "{\"status\": \"PASS\", \"output\": \"research-map.html\", \"nodes\": 223, \"routes\": 7, \"scoped_exclusions\": 67}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_research_map.cjs"
+      ],
+      "returncode": 0,
+      "stdout": "\u2714 ledger is one rooted tree with every node reachable and no orphan or cycle (2.2158ms)\n\u2714 search returns a matching leaf and its ancestors, without unrelated leaves (4.2835ms)\n\u2714 scoped-exclusion filtering keeps open ancestors visible (0.7432ms)\n\u2714 focus and pinned filters select only their own matches while retaining paths (1.2371ms)\n\u2714 calibration and capped Eye evidence stay separate and the root remains unsolved (0.2819ms)\n\u2714 every branch has a concrete entry condition and stopped searches have a revisit gate (84.5423ms)\n\u2714 rule paths preserve scope and route coverage accounts for every descendant once (2.0613ms)\n\u2714 guided steps retain ancestors and immediate choices without pulling in other branches (0.2728ms)\n\u2714 child groups preserve direct parent choices and subtree counts keep statuses separate (2.1705ms)\n\u2714 page script references only IDs present in the HTML template (0.7562ms)\n\u2714 actual page script renders, selects details, filters, and pins through DOM events (75.4479ms)\n\u2139 tests 11\n\u2139 suites 0\n\u2139 pass 11\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 184.8033\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "warning: in the working copy of 'AGENTS.md', CRLF will be replaced by LF the next time Git touches it\nwarning: in the working copy of 'notes/IDEAS.md', CRLF will be replaced by LF the next time Git touches it\n"
+    }
+  ],
+  "no_new_research_or_target_rerun": true
+}

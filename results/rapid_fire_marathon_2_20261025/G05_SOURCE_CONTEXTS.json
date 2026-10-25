@@ -1,0 +1,530 @@
+[
+  {
+    "member": "data/entities/misc/custom_cards/decoy.xml",
+    "line": 1,
+    "member_sha256": "b95703f34cb7a9c47310084dc8bd92d9f000db42eea393d80a8d68c38ef94bd0",
+    "context": "<Entity _tags=\"decoy\">\n\t\n\t<Base file=\"data/entities/base_custom_card.xml\" > "
+  },
+  {
+    "member": "data/entities/misc/custom_cards/decoy.xml",
+    "line": 5,
+    "member_sha256": "b95703f34cb7a9c47310084dc8bd92d9f000db42eea393d80a8d68c38ef94bd0",
+    "context": "\t<Base file=\"data/entities/base_custom_card.xml\" > \n\t\t<SpriteComponent \n\t\t\timage_file=\"data/ui_gfx/gun_actions/decoy.png\" \n\t\t\t>\n\t\t</SpriteComponent>"
+  },
+  {
+    "member": "data/entities/misc/custom_cards/decoy.xml",
+    "line": 11,
+    "member_sha256": "b95703f34cb7a9c47310084dc8bd92d9f000db42eea393d80a8d68c38ef94bd0",
+    "context": "\t\t<ItemActionComponent \n\t\t\t_tags=\"enabled_in_world\"\n\t\t\taction_id=\"DECOY\" >\n\t\t</ItemActionComponent>\n\t</Base>"
+  },
+  {
+    "member": "data/entities/misc/custom_cards/decoy_trigger.xml",
+    "line": 1,
+    "member_sha256": "76bd407fde57340adddd6f89c238d2af4ee3334892c4d5c101a53bc16e82a140",
+    "context": "<Entity _tags=\"decoy with trigger\">\n\t\n\t<Base file=\"data/entities/base_custom_card.xml\" > "
+  },
+  {
+    "member": "data/entities/misc/custom_cards/decoy_trigger.xml",
+    "line": 5,
+    "member_sha256": "76bd407fde57340adddd6f89c238d2af4ee3334892c4d5c101a53bc16e82a140",
+    "context": "\t<Base file=\"data/entities/base_custom_card.xml\" > \n\t\t<SpriteComponent \n\t\t\timage_file=\"data/ui_gfx/gun_actions/decoy_trigger.png\" \n\t\t\t>\n\t\t</SpriteComponent>"
+  },
+  {
+    "member": "data/entities/misc/custom_cards/decoy_trigger.xml",
+    "line": 11,
+    "member_sha256": "76bd407fde57340adddd6f89c238d2af4ee3334892c4d5c101a53bc16e82a140",
+    "context": "\t\t<ItemActionComponent \n\t\t\t_tags=\"enabled_in_world\"\n\t\t\taction_id=\"DECOY_TRIGGER\" >\n\t\t</ItemActionComponent>\n\t</Base>"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions.lua",
+    "line": 401,
+    "member_sha256": "0d6a49a54a0a74bb747fc9ed22d861a15319facc04abdfb21dd196364aa20f4c",
+    "context": "\t},\n\t--[[{\n\t\tid          = \"DECOY\",\n\t\tname \t\t= \"$action_decoy\",\n\t\tdescription = \"$actiondesc_decoy\","
+  },
+  {
+    "member": "data/scripts/gun/gun_actions.lua",
+    "line": 402,
+    "member_sha256": "0d6a49a54a0a74bb747fc9ed22d861a15319facc04abdfb21dd196364aa20f4c",
+    "context": "\t--[[{\n\t\tid          = \"DECOY\",\n\t\tname \t\t= \"$action_decoy\",\n\t\tdescription = \"$actiondesc_decoy\",\n\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy.png\","
+  },
+  {
+    "member": "data/scripts/gun/gun_actions.lua",
+    "line": 403,
+    "member_sha256": "0d6a49a54a0a74bb747fc9ed22d861a15319facc04abdfb21dd196364aa20f4c",
+    "context": "\t\tid          = \"DECOY\",\n\t\tname \t\t= \"$action_decoy\",\n\t\tdescription = \"$actiondesc_decoy\",\n\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy.png\",\n\t\tsprite_unidentified = \"data/ui_gfx/gun_actions/decoy_unidentified.png\","
+  },
+  {
+    "member": "data/scripts/gun/gun_actions.lua",
+    "line": 404,
+    "member_sha256": "0d6a49a54a0a74bb747fc9ed22d861a15319facc04abdfb21dd196364aa20f4c",
+    "context": "\t\tname \t\t= \"$action_decoy\",\n\t\tdescription = \"$actiondesc_decoy\",\n\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy.png\",\n\t\tsprite_unidentified = \"data/ui_gfx/gun_actions/decoy_unidentified.png\",\n\t\ttype \t\t= ACTION_TYPE_PROJECTILE,"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions.lua",
+    "line": 405,
+    "member_sha256": "0d6a49a54a0a74bb747fc9ed22d861a15319facc04abdfb21dd196364aa20f4c",
+    "context": "\t\tdescription = \"$actiondesc_decoy\",\n\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy.png\",\n\t\tsprite_unidentified = \"data/ui_gfx/gun_actions/decoy_unidentified.png\",\n\t\ttype \t\t= ACTION_TYPE_PROJECTILE,\n\t\tspawn_level                       = \"\", -- DECOY"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions.lua",
+    "line": 407,
+    "member_sha256": "0d6a49a54a0a74bb747fc9ed22d861a15319facc04abdfb21dd196364aa20f4c",
+    "context": "\t\tsprite_unidentified = \"data/ui_gfx/gun_actions/decoy_unidentified.png\",\n\t\ttype \t\t= ACTION_TYPE_PROJECTILE,\n\t\tspawn_level                       = \"\", -- DECOY\n\t\tspawn_probability                 = \"\", -- DECOY\n\t\tprice = 130,"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions.lua",
+    "line": 408,
+    "member_sha256": "0d6a49a54a0a74bb747fc9ed22d861a15319facc04abdfb21dd196364aa20f4c",
+    "context": "\t\ttype \t\t= ACTION_TYPE_PROJECTILE,\n\t\tspawn_level                       = \"\", -- DECOY\n\t\tspawn_probability                 = \"\", -- DECOY\n\t\tprice = 130,\n\t\tmana = 60,"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions.lua",
+    "line": 412,
+    "member_sha256": "0d6a49a54a0a74bb747fc9ed22d861a15319facc04abdfb21dd196364aa20f4c",
+    "context": "\t\tmana = 60,\n\t\tmax_uses    = 10, \n\t\tcustom_xml_file = \"data/entities/misc/custom_cards/decoy.xml\",\n\t\taction \t\t= function()\n\t\t\tadd_projectile(\"data/entities/projectiles/deck/decoy.xml\")"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions.lua",
+    "line": 414,
+    "member_sha256": "0d6a49a54a0a74bb747fc9ed22d861a15319facc04abdfb21dd196364aa20f4c",
+    "context": "\t\tcustom_xml_file = \"data/entities/misc/custom_cards/decoy.xml\",\n\t\taction \t\t= function()\n\t\t\tadd_projectile(\"data/entities/projectiles/deck/decoy.xml\")\n\t\t\tc.fire_rate_wait = c.fire_rate_wait + 40\n\t\tend,"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions.lua",
+    "line": 419,
+    "member_sha256": "0d6a49a54a0a74bb747fc9ed22d861a15319facc04abdfb21dd196364aa20f4c",
+    "context": "\t},\n\t{\n\t\tid          = \"DECOY_TRIGGER\",\n\t\tname \t\t= \"$action_decoy_trigger\",\n\t\tdescription = \"$actiondesc_decoy_trigger\","
+  },
+  {
+    "member": "data/scripts/gun/gun_actions.lua",
+    "line": 420,
+    "member_sha256": "0d6a49a54a0a74bb747fc9ed22d861a15319facc04abdfb21dd196364aa20f4c",
+    "context": "\t{\n\t\tid          = \"DECOY_TRIGGER\",\n\t\tname \t\t= \"$action_decoy_trigger\",\n\t\tdescription = \"$actiondesc_decoy_trigger\",\n\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy_trigger.png\","
+  },
+  {
+    "member": "data/scripts/gun/gun_actions.lua",
+    "line": 421,
+    "member_sha256": "0d6a49a54a0a74bb747fc9ed22d861a15319facc04abdfb21dd196364aa20f4c",
+    "context": "\t\tid          = \"DECOY_TRIGGER\",\n\t\tname \t\t= \"$action_decoy_trigger\",\n\t\tdescription = \"$actiondesc_decoy_trigger\",\n\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy_trigger.png\",\n\t\tsprite_unidentified = \"data/ui_gfx/gun_actions/decoy_trigger_unidentified.png\","
+  },
+  {
+    "member": "data/scripts/gun/gun_actions.lua",
+    "line": 422,
+    "member_sha256": "0d6a49a54a0a74bb747fc9ed22d861a15319facc04abdfb21dd196364aa20f4c",
+    "context": "\t\tname \t\t= \"$action_decoy_trigger\",\n\t\tdescription = \"$actiondesc_decoy_trigger\",\n\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy_trigger.png\",\n\t\tsprite_unidentified = \"data/ui_gfx/gun_actions/decoy_trigger_unidentified.png\",\n\t\ttype \t\t= ACTION_TYPE_PROJECTILE,"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions.lua",
+    "line": 423,
+    "member_sha256": "0d6a49a54a0a74bb747fc9ed22d861a15319facc04abdfb21dd196364aa20f4c",
+    "context": "\t\tdescription = \"$actiondesc_decoy_trigger\",\n\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy_trigger.png\",\n\t\tsprite_unidentified = \"data/ui_gfx/gun_actions/decoy_trigger_unidentified.png\",\n\t\ttype \t\t= ACTION_TYPE_PROJECTILE,\n\t\tspawn_level                       = \"\", -- DECOY_TRIGGER"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions.lua",
+    "line": 425,
+    "member_sha256": "0d6a49a54a0a74bb747fc9ed22d861a15319facc04abdfb21dd196364aa20f4c",
+    "context": "\t\tsprite_unidentified = \"data/ui_gfx/gun_actions/decoy_trigger_unidentified.png\",\n\t\ttype \t\t= ACTION_TYPE_PROJECTILE,\n\t\tspawn_level                       = \"\", -- DECOY_TRIGGER\n\t\tspawn_probability                 = \"\", -- DECOY_TRIGGER\n\t\tprice = 150,"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions.lua",
+    "line": 426,
+    "member_sha256": "0d6a49a54a0a74bb747fc9ed22d861a15319facc04abdfb21dd196364aa20f4c",
+    "context": "\t\ttype \t\t= ACTION_TYPE_PROJECTILE,\n\t\tspawn_level                       = \"\", -- DECOY_TRIGGER\n\t\tspawn_probability                 = \"\", -- DECOY_TRIGGER\n\t\tprice = 150,\n\t\tmana = 80,"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions.lua",
+    "line": 430,
+    "member_sha256": "0d6a49a54a0a74bb747fc9ed22d861a15319facc04abdfb21dd196364aa20f4c",
+    "context": "\t\tmana = 80,\n\t\tmax_uses    = 10, \n\t\tcustom_xml_file = \"data/entities/misc/custom_cards/decoy_trigger.xml\",\n\t\taction \t\t= function()\n\t\t\tadd_projectile_trigger_death(\"data/entities/projectiles/deck/decoy_trigger.xml\", 1)"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions.lua",
+    "line": 432,
+    "member_sha256": "0d6a49a54a0a74bb747fc9ed22d861a15319facc04abdfb21dd196364aa20f4c",
+    "context": "\t\tcustom_xml_file = \"data/entities/misc/custom_cards/decoy_trigger.xml\",\n\t\taction \t\t= function()\n\t\t\tadd_projectile_trigger_death(\"data/entities/projectiles/deck/decoy_trigger.xml\", 1)\n\t\t\tc.fire_rate_wait = c.fire_rate_wait + 40\n\t\tend,"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_limited.lua",
+    "line": 1438,
+    "member_sha256": "32f559479b1282a44a1b0f2c9c936b650661da5e0269675441f69555e0be27a5",
+    "context": "\t},\n\t{\n\t\tid          = \"DECOY\",\n\t\tname \t\t= \"Decoy\",\n\t\tdescription = \"Creates a decoy for distracting enemies.\","
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_limited.lua",
+    "line": 1439,
+    "member_sha256": "32f559479b1282a44a1b0f2c9c936b650661da5e0269675441f69555e0be27a5",
+    "context": "\t{\n\t\tid          = \"DECOY\",\n\t\tname \t\t= \"Decoy\",\n\t\tdescription = \"Creates a decoy for distracting enemies.\",\n\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy.png\","
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_limited.lua",
+    "line": 1440,
+    "member_sha256": "32f559479b1282a44a1b0f2c9c936b650661da5e0269675441f69555e0be27a5",
+    "context": "\t\tid          = \"DECOY\",\n\t\tname \t\t= \"Decoy\",\n\t\tdescription = \"Creates a decoy for distracting enemies.\",\n\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy.png\",\n\t\ttype \t\t= ACTION_TYPE_PROJECTILE,"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_limited.lua",
+    "line": 1441,
+    "member_sha256": "32f559479b1282a44a1b0f2c9c936b650661da5e0269675441f69555e0be27a5",
+    "context": "\t\tname \t\t= \"Decoy\",\n\t\tdescription = \"Creates a decoy for distracting enemies.\",\n\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy.png\",\n\t\ttype \t\t= ACTION_TYPE_PROJECTILE,\n\t\tspawn_level                       = \"0,1,2,3,4,5,6,7,8,9,10,11\", -- DECOY"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_limited.lua",
+    "line": 1443,
+    "member_sha256": "32f559479b1282a44a1b0f2c9c936b650661da5e0269675441f69555e0be27a5",
+    "context": "\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy.png\",\n\t\ttype \t\t= ACTION_TYPE_PROJECTILE,\n\t\tspawn_level                       = \"0,1,2,3,4,5,6,7,8,9,10,11\", -- DECOY\n\t\tspawn_probability                        = \"1,1,1,1,1,1,1,1,1,1,1,1\", -- DECOY\n\t\tmana = 60,"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_limited.lua",
+    "line": 1444,
+    "member_sha256": "32f559479b1282a44a1b0f2c9c936b650661da5e0269675441f69555e0be27a5",
+    "context": "\t\ttype \t\t= ACTION_TYPE_PROJECTILE,\n\t\tspawn_level                       = \"0,1,2,3,4,5,6,7,8,9,10,11\", -- DECOY\n\t\tspawn_probability                        = \"1,1,1,1,1,1,1,1,1,1,1,1\", -- DECOY\n\t\tmana = 60,\n\t\tmax_uses    = 5, "
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_limited.lua",
+    "line": 1447,
+    "member_sha256": "32f559479b1282a44a1b0f2c9c936b650661da5e0269675441f69555e0be27a5",
+    "context": "\t\tmana = 60,\n\t\tmax_uses    = 5, \n\t\tcustom_xml_file = \"data/entities/misc/custom_cards/decoy.xml\",\n\t\taction \t\t= function()\n\t\t\tadd_projectile(\"data/entities/projectiles/deck/decoy.xml\")"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_limited.lua",
+    "line": 1449,
+    "member_sha256": "32f559479b1282a44a1b0f2c9c936b650661da5e0269675441f69555e0be27a5",
+    "context": "\t\tcustom_xml_file = \"data/entities/misc/custom_cards/decoy.xml\",\n\t\taction \t\t= function()\n\t\t\tadd_projectile(\"data/entities/projectiles/deck/decoy.xml\")\n\t\t\tc.fire_rate_wait = c.fire_rate_wait + 40\n\t\tend,"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_limited.lua",
+    "line": 1454,
+    "member_sha256": "32f559479b1282a44a1b0f2c9c936b650661da5e0269675441f69555e0be27a5",
+    "context": "\t},\n\t{\n\t\tid          = \"DECOY_TRIGGER\",\n\t\tname \t\t= \"Decoy with trigger\",\n\t\tdescription = \"Creates a decoy for distracting enemies; triggers after a duration!\","
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_limited.lua",
+    "line": 1455,
+    "member_sha256": "32f559479b1282a44a1b0f2c9c936b650661da5e0269675441f69555e0be27a5",
+    "context": "\t{\n\t\tid          = \"DECOY_TRIGGER\",\n\t\tname \t\t= \"Decoy with trigger\",\n\t\tdescription = \"Creates a decoy for distracting enemies; triggers after a duration!\",\n\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy_trigger.png\","
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_limited.lua",
+    "line": 1456,
+    "member_sha256": "32f559479b1282a44a1b0f2c9c936b650661da5e0269675441f69555e0be27a5",
+    "context": "\t\tid          = \"DECOY_TRIGGER\",\n\t\tname \t\t= \"Decoy with trigger\",\n\t\tdescription = \"Creates a decoy for distracting enemies; triggers after a duration!\",\n\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy_trigger.png\",\n\t\ttype \t\t= ACTION_TYPE_PROJECTILE,"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_limited.lua",
+    "line": 1457,
+    "member_sha256": "32f559479b1282a44a1b0f2c9c936b650661da5e0269675441f69555e0be27a5",
+    "context": "\t\tname \t\t= \"Decoy with trigger\",\n\t\tdescription = \"Creates a decoy for distracting enemies; triggers after a duration!\",\n\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy_trigger.png\",\n\t\ttype \t\t= ACTION_TYPE_PROJECTILE,\n\t\tspawn_level                       = \"0,1,2,3,4,5,6,7,8,9,10,11\", -- DECOY_TRIGGER"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_limited.lua",
+    "line": 1459,
+    "member_sha256": "32f559479b1282a44a1b0f2c9c936b650661da5e0269675441f69555e0be27a5",
+    "context": "\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy_trigger.png\",\n\t\ttype \t\t= ACTION_TYPE_PROJECTILE,\n\t\tspawn_level                       = \"0,1,2,3,4,5,6,7,8,9,10,11\", -- DECOY_TRIGGER\n\t\tspawn_probability                        = \"1,1,1,1,1,1,1,1,1,1,1,1\", -- DECOY_TRIGGER\n\t\tmana = 80,"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_limited.lua",
+    "line": 1460,
+    "member_sha256": "32f559479b1282a44a1b0f2c9c936b650661da5e0269675441f69555e0be27a5",
+    "context": "\t\ttype \t\t= ACTION_TYPE_PROJECTILE,\n\t\tspawn_level                       = \"0,1,2,3,4,5,6,7,8,9,10,11\", -- DECOY_TRIGGER\n\t\tspawn_probability                        = \"1,1,1,1,1,1,1,1,1,1,1,1\", -- DECOY_TRIGGER\n\t\tmana = 80,\n\t\tmax_uses    = 5, "
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_limited.lua",
+    "line": 1463,
+    "member_sha256": "32f559479b1282a44a1b0f2c9c936b650661da5e0269675441f69555e0be27a5",
+    "context": "\t\tmana = 80,\n\t\tmax_uses    = 5, \n\t\tcustom_xml_file = \"data/entities/misc/custom_cards/decoy_trigger.xml\",\n\t\taction \t\t= function()\n\t\t\tadd_projectile_trigger_death(\"data/entities/projectiles/deck/decoy_trigger.xml\", 1)"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_limited.lua",
+    "line": 1465,
+    "member_sha256": "32f559479b1282a44a1b0f2c9c936b650661da5e0269675441f69555e0be27a5",
+    "context": "\t\tcustom_xml_file = \"data/entities/misc/custom_cards/decoy_trigger.xml\",\n\t\taction \t\t= function()\n\t\t\tadd_projectile_trigger_death(\"data/entities/projectiles/deck/decoy_trigger.xml\", 1)\n\t\t\tc.fire_rate_wait = c.fire_rate_wait + 40\n\t\tend,"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_petri.lua",
+    "line": 1438,
+    "member_sha256": "c09160e7eaef9325908a57a1e6737dd826d72bc600252dd3c759312e6637164a",
+    "context": "\t},\n\t{\n\t\tid          = \"DECOY\",\n\t\tname \t\t= \"Decoy\",\n\t\tdescription = \"Creates a decoy for distracting enemies.\","
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_petri.lua",
+    "line": 1439,
+    "member_sha256": "c09160e7eaef9325908a57a1e6737dd826d72bc600252dd3c759312e6637164a",
+    "context": "\t{\n\t\tid          = \"DECOY\",\n\t\tname \t\t= \"Decoy\",\n\t\tdescription = \"Creates a decoy for distracting enemies.\",\n\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy.png\","
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_petri.lua",
+    "line": 1440,
+    "member_sha256": "c09160e7eaef9325908a57a1e6737dd826d72bc600252dd3c759312e6637164a",
+    "context": "\t\tid          = \"DECOY\",\n\t\tname \t\t= \"Decoy\",\n\t\tdescription = \"Creates a decoy for distracting enemies.\",\n\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy.png\",\n\t\ttype \t\t= ACTION_TYPE_PROJECTILE,"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_petri.lua",
+    "line": 1441,
+    "member_sha256": "c09160e7eaef9325908a57a1e6737dd826d72bc600252dd3c759312e6637164a",
+    "context": "\t\tname \t\t= \"Decoy\",\n\t\tdescription = \"Creates a decoy for distracting enemies.\",\n\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy.png\",\n\t\ttype \t\t= ACTION_TYPE_PROJECTILE,\n\t\tspawn_level                       = \"0,1,2,3,4,5,6,7,8,9,10,11\", -- DECOY"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_petri.lua",
+    "line": 1443,
+    "member_sha256": "c09160e7eaef9325908a57a1e6737dd826d72bc600252dd3c759312e6637164a",
+    "context": "\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy.png\",\n\t\ttype \t\t= ACTION_TYPE_PROJECTILE,\n\t\tspawn_level                       = \"0,1,2,3,4,5,6,7,8,9,10,11\", -- DECOY\n\t\tspawn_probability                        = \"1,1,1,1,1,1,1,1,1,1,1,1\", -- DECOY\n\t\tmana = 60,"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_petri.lua",
+    "line": 1444,
+    "member_sha256": "c09160e7eaef9325908a57a1e6737dd826d72bc600252dd3c759312e6637164a",
+    "context": "\t\ttype \t\t= ACTION_TYPE_PROJECTILE,\n\t\tspawn_level                       = \"0,1,2,3,4,5,6,7,8,9,10,11\", -- DECOY\n\t\tspawn_probability                        = \"1,1,1,1,1,1,1,1,1,1,1,1\", -- DECOY\n\t\tmana = 60,\n\t\tmax_uses    = 25, "
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_petri.lua",
+    "line": 1447,
+    "member_sha256": "c09160e7eaef9325908a57a1e6737dd826d72bc600252dd3c759312e6637164a",
+    "context": "\t\tmana = 60,\n\t\tmax_uses    = 25, \n\t\tcustom_xml_file = \"data/entities/misc/custom_cards/decoy.xml\",\n\t\taction \t\t= function()\n\t\t\tadd_projectile(\"data/entities/projectiles/deck/decoy.xml\")"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_petri.lua",
+    "line": 1449,
+    "member_sha256": "c09160e7eaef9325908a57a1e6737dd826d72bc600252dd3c759312e6637164a",
+    "context": "\t\tcustom_xml_file = \"data/entities/misc/custom_cards/decoy.xml\",\n\t\taction \t\t= function()\n\t\t\tadd_projectile(\"data/entities/projectiles/deck/decoy.xml\")\n\t\t\tc.fire_rate_wait = c.fire_rate_wait + 40\n\t\tend,"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_petri.lua",
+    "line": 1454,
+    "member_sha256": "c09160e7eaef9325908a57a1e6737dd826d72bc600252dd3c759312e6637164a",
+    "context": "\t},\n\t{\n\t\tid          = \"DECOY_TRIGGER\",\n\t\tname \t\t= \"Decoy with trigger\",\n\t\tdescription = \"Creates a decoy for distracting enemies; triggers after a duration!\","
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_petri.lua",
+    "line": 1455,
+    "member_sha256": "c09160e7eaef9325908a57a1e6737dd826d72bc600252dd3c759312e6637164a",
+    "context": "\t{\n\t\tid          = \"DECOY_TRIGGER\",\n\t\tname \t\t= \"Decoy with trigger\",\n\t\tdescription = \"Creates a decoy for distracting enemies; triggers after a duration!\",\n\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy_trigger.png\","
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_petri.lua",
+    "line": 1456,
+    "member_sha256": "c09160e7eaef9325908a57a1e6737dd826d72bc600252dd3c759312e6637164a",
+    "context": "\t\tid          = \"DECOY_TRIGGER\",\n\t\tname \t\t= \"Decoy with trigger\",\n\t\tdescription = \"Creates a decoy for distracting enemies; triggers after a duration!\",\n\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy_trigger.png\",\n\t\ttype \t\t= ACTION_TYPE_PROJECTILE,"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_petri.lua",
+    "line": 1457,
+    "member_sha256": "c09160e7eaef9325908a57a1e6737dd826d72bc600252dd3c759312e6637164a",
+    "context": "\t\tname \t\t= \"Decoy with trigger\",\n\t\tdescription = \"Creates a decoy for distracting enemies; triggers after a duration!\",\n\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy_trigger.png\",\n\t\ttype \t\t= ACTION_TYPE_PROJECTILE,\n\t\tspawn_level                       = \"0,1,2,3,4,5,6,7,8,9,10,11\", -- DECOY_TRIGGER"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_petri.lua",
+    "line": 1459,
+    "member_sha256": "c09160e7eaef9325908a57a1e6737dd826d72bc600252dd3c759312e6637164a",
+    "context": "\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy_trigger.png\",\n\t\ttype \t\t= ACTION_TYPE_PROJECTILE,\n\t\tspawn_level                       = \"0,1,2,3,4,5,6,7,8,9,10,11\", -- DECOY_TRIGGER\n\t\tspawn_probability                        = \"1,1,1,1,1,1,1,1,1,1,1,1\", -- DECOY_TRIGGER\n\t\tmana = 80,"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_petri.lua",
+    "line": 1460,
+    "member_sha256": "c09160e7eaef9325908a57a1e6737dd826d72bc600252dd3c759312e6637164a",
+    "context": "\t\ttype \t\t= ACTION_TYPE_PROJECTILE,\n\t\tspawn_level                       = \"0,1,2,3,4,5,6,7,8,9,10,11\", -- DECOY_TRIGGER\n\t\tspawn_probability                        = \"1,1,1,1,1,1,1,1,1,1,1,1\", -- DECOY_TRIGGER\n\t\tmana = 80,\n\t\tmax_uses    = 25, "
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_petri.lua",
+    "line": 1463,
+    "member_sha256": "c09160e7eaef9325908a57a1e6737dd826d72bc600252dd3c759312e6637164a",
+    "context": "\t\tmana = 80,\n\t\tmax_uses    = 25, \n\t\tcustom_xml_file = \"data/entities/misc/custom_cards/decoy_trigger.xml\",\n\t\taction \t\t= function()\n\t\t\tadd_projectile_trigger_death(\"data/entities/projectiles/deck/decoy_trigger.xml\", 1)"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_petri.lua",
+    "line": 1465,
+    "member_sha256": "c09160e7eaef9325908a57a1e6737dd826d72bc600252dd3c759312e6637164a",
+    "context": "\t\tcustom_xml_file = \"data/entities/misc/custom_cards/decoy_trigger.xml\",\n\t\taction \t\t= function()\n\t\t\tadd_projectile_trigger_death(\"data/entities/projectiles/deck/decoy_trigger.xml\", 1)\n\t\t\tc.fire_rate_wait = c.fire_rate_wait + 40\n\t\tend,"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_unlimited.lua",
+    "line": 1313,
+    "member_sha256": "e61fb265ec381573a0bf17cfed421842b09284dded759cac569175faac1fd45a",
+    "context": "\t},\n\t{\n\t\tid          = \"DECOY\",\n\t\tname \t\t= \"Decoy\",\n\t\tdescription = \"Creates a decoy for distracting enemies.\","
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_unlimited.lua",
+    "line": 1314,
+    "member_sha256": "e61fb265ec381573a0bf17cfed421842b09284dded759cac569175faac1fd45a",
+    "context": "\t{\n\t\tid          = \"DECOY\",\n\t\tname \t\t= \"Decoy\",\n\t\tdescription = \"Creates a decoy for distracting enemies.\",\n\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy.png\","
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_unlimited.lua",
+    "line": 1315,
+    "member_sha256": "e61fb265ec381573a0bf17cfed421842b09284dded759cac569175faac1fd45a",
+    "context": "\t\tid          = \"DECOY\",\n\t\tname \t\t= \"Decoy\",\n\t\tdescription = \"Creates a decoy for distracting enemies.\",\n\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy.png\",\n\t\ttype \t\t= ACTION_TYPE_PROJECTILE,"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_unlimited.lua",
+    "line": 1316,
+    "member_sha256": "e61fb265ec381573a0bf17cfed421842b09284dded759cac569175faac1fd45a",
+    "context": "\t\tname \t\t= \"Decoy\",\n\t\tdescription = \"Creates a decoy for distracting enemies.\",\n\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy.png\",\n\t\ttype \t\t= ACTION_TYPE_PROJECTILE,\n\t\tspawn_level                       = \"0,1,2,3,4,5,6,7,8,9,10,11\", -- DECOY"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_unlimited.lua",
+    "line": 1318,
+    "member_sha256": "e61fb265ec381573a0bf17cfed421842b09284dded759cac569175faac1fd45a",
+    "context": "\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy.png\",\n\t\ttype \t\t= ACTION_TYPE_PROJECTILE,\n\t\tspawn_level                       = \"0,1,2,3,4,5,6,7,8,9,10,11\", -- DECOY\n\t\tspawn_probability                        = \"1,1,1,1,1,1,1,1,1,1,1,1\", -- DECOY\n\t\tmana = 60,"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_unlimited.lua",
+    "line": 1319,
+    "member_sha256": "e61fb265ec381573a0bf17cfed421842b09284dded759cac569175faac1fd45a",
+    "context": "\t\ttype \t\t= ACTION_TYPE_PROJECTILE,\n\t\tspawn_level                       = \"0,1,2,3,4,5,6,7,8,9,10,11\", -- DECOY\n\t\tspawn_probability                        = \"1,1,1,1,1,1,1,1,1,1,1,1\", -- DECOY\n\t\tmana = 60,\n\t\tmax_uses    = 5, "
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_unlimited.lua",
+    "line": 1322,
+    "member_sha256": "e61fb265ec381573a0bf17cfed421842b09284dded759cac569175faac1fd45a",
+    "context": "\t\tmana = 60,\n\t\tmax_uses    = 5, \n\t\tcustom_xml_file = \"data/entities/misc/custom_cards/decoy.xml\",\n\t\taction \t\t= function()\n\t\t\tadd_projectile(\"data/entities/projectiles/deck/decoy.xml\")"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_unlimited.lua",
+    "line": 1324,
+    "member_sha256": "e61fb265ec381573a0bf17cfed421842b09284dded759cac569175faac1fd45a",
+    "context": "\t\tcustom_xml_file = \"data/entities/misc/custom_cards/decoy.xml\",\n\t\taction \t\t= function()\n\t\t\tadd_projectile(\"data/entities/projectiles/deck/decoy.xml\")\n\t\t\tc.fire_rate_wait = c.fire_rate_wait + 40\n\t\tend,"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_unlimited.lua",
+    "line": 1329,
+    "member_sha256": "e61fb265ec381573a0bf17cfed421842b09284dded759cac569175faac1fd45a",
+    "context": "\t},\n\t{\n\t\tid          = \"DECOY_TRIGGER\",\n\t\tname \t\t= \"Decoy with trigger\",\n\t\tdescription = \"Creates a decoy for distracting enemies; triggers after a duration!\","
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_unlimited.lua",
+    "line": 1330,
+    "member_sha256": "e61fb265ec381573a0bf17cfed421842b09284dded759cac569175faac1fd45a",
+    "context": "\t{\n\t\tid          = \"DECOY_TRIGGER\",\n\t\tname \t\t= \"Decoy with trigger\",\n\t\tdescription = \"Creates a decoy for distracting enemies; triggers after a duration!\",\n\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy_trigger.png\","
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_unlimited.lua",
+    "line": 1331,
+    "member_sha256": "e61fb265ec381573a0bf17cfed421842b09284dded759cac569175faac1fd45a",
+    "context": "\t\tid          = \"DECOY_TRIGGER\",\n\t\tname \t\t= \"Decoy with trigger\",\n\t\tdescription = \"Creates a decoy for distracting enemies; triggers after a duration!\",\n\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy_trigger.png\",\n\t\ttype \t\t= ACTION_TYPE_PROJECTILE,"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_unlimited.lua",
+    "line": 1332,
+    "member_sha256": "e61fb265ec381573a0bf17cfed421842b09284dded759cac569175faac1fd45a",
+    "context": "\t\tname \t\t= \"Decoy with trigger\",\n\t\tdescription = \"Creates a decoy for distracting enemies; triggers after a duration!\",\n\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy_trigger.png\",\n\t\ttype \t\t= ACTION_TYPE_PROJECTILE,\n\t\tspawn_level                       = \"0,1,2,3,4,5,6,7,8,9,10,11\", -- DECOY_TRIGGER"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_unlimited.lua",
+    "line": 1334,
+    "member_sha256": "e61fb265ec381573a0bf17cfed421842b09284dded759cac569175faac1fd45a",
+    "context": "\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy_trigger.png\",\n\t\ttype \t\t= ACTION_TYPE_PROJECTILE,\n\t\tspawn_level                       = \"0,1,2,3,4,5,6,7,8,9,10,11\", -- DECOY_TRIGGER\n\t\tspawn_probability                        = \"1,1,1,1,1,1,1,1,1,1,1,1\", -- DECOY_TRIGGER\n\t\tmana = 80,"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_unlimited.lua",
+    "line": 1335,
+    "member_sha256": "e61fb265ec381573a0bf17cfed421842b09284dded759cac569175faac1fd45a",
+    "context": "\t\ttype \t\t= ACTION_TYPE_PROJECTILE,\n\t\tspawn_level                       = \"0,1,2,3,4,5,6,7,8,9,10,11\", -- DECOY_TRIGGER\n\t\tspawn_probability                        = \"1,1,1,1,1,1,1,1,1,1,1,1\", -- DECOY_TRIGGER\n\t\tmana = 80,\n\t\tmax_uses    = 5, "
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_unlimited.lua",
+    "line": 1338,
+    "member_sha256": "e61fb265ec381573a0bf17cfed421842b09284dded759cac569175faac1fd45a",
+    "context": "\t\tmana = 80,\n\t\tmax_uses    = 5, \n\t\tcustom_xml_file = \"data/entities/misc/custom_cards/decoy_trigger.xml\",\n\t\taction \t\t= function()\n\t\t\tadd_projectile_trigger_death(\"data/entities/projectiles/deck/decoy_trigger.xml\", 1)"
+  },
+  {
+    "member": "data/scripts/gun/gun_actions_unlimited.lua",
+    "line": 1340,
+    "member_sha256": "e61fb265ec381573a0bf17cfed421842b09284dded759cac569175faac1fd45a",
+    "context": "\t\tcustom_xml_file = \"data/entities/misc/custom_cards/decoy_trigger.xml\",\n\t\taction \t\t= function()\n\t\t\tadd_projectile_trigger_death(\"data/entities/projectiles/deck/decoy_trigger.xml\", 1)\n\t\t\tc.fire_rate_wait = c.fire_rate_wait + 40\n\t\tend,"
+  },
+  {
+    "member": "data/scripts/gun/_gun_actions_unlimited.lua",
+    "line": 1313,
+    "member_sha256": "e61fb265ec381573a0bf17cfed421842b09284dded759cac569175faac1fd45a",
+    "context": "\t},\n\t{\n\t\tid          = \"DECOY\",\n\t\tname \t\t= \"Decoy\",\n\t\tdescription = \"Creates a decoy for distracting enemies.\","
+  },
+  {
+    "member": "data/scripts/gun/_gun_actions_unlimited.lua",
+    "line": 1314,
+    "member_sha256": "e61fb265ec381573a0bf17cfed421842b09284dded759cac569175faac1fd45a",
+    "context": "\t{\n\t\tid          = \"DECOY\",\n\t\tname \t\t= \"Decoy\",\n\t\tdescription = \"Creates a decoy for distracting enemies.\",\n\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy.png\","
+  },
+  {
+    "member": "data/scripts/gun/_gun_actions_unlimited.lua",
+    "line": 1315,
+    "member_sha256": "e61fb265ec381573a0bf17cfed421842b09284dded759cac569175faac1fd45a",
+    "context": "\t\tid          = \"DECOY\",\n\t\tname \t\t= \"Decoy\",\n\t\tdescription = \"Creates a decoy for distracting enemies.\",\n\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy.png\",\n\t\ttype \t\t= ACTION_TYPE_PROJECTILE,"
+  },
+  {
+    "member": "data/scripts/gun/_gun_actions_unlimited.lua",
+    "line": 1316,
+    "member_sha256": "e61fb265ec381573a0bf17cfed421842b09284dded759cac569175faac1fd45a",
+    "context": "\t\tname \t\t= \"Decoy\",\n\t\tdescription = \"Creates a decoy for distracting enemies.\",\n\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy.png\",\n\t\ttype \t\t= ACTION_TYPE_PROJECTILE,\n\t\tspawn_level                       = \"0,1,2,3,4,5,6,7,8,9,10,11\", -- DECOY"
+  },
+  {
+    "member": "data/scripts/gun/_gun_actions_unlimited.lua",
+    "line": 1318,
+    "member_sha256": "e61fb265ec381573a0bf17cfed421842b09284dded759cac569175faac1fd45a",
+    "context": "\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy.png\",\n\t\ttype \t\t= ACTION_TYPE_PROJECTILE,\n\t\tspawn_level                       = \"0,1,2,3,4,5,6,7,8,9,10,11\", -- DECOY\n\t\tspawn_probability                        = \"1,1,1,1,1,1,1,1,1,1,1,1\", -- DECOY\n\t\tmana = 60,"
+  },
+  {
+    "member": "data/scripts/gun/_gun_actions_unlimited.lua",
+    "line": 1319,
+    "member_sha256": "e61fb265ec381573a0bf17cfed421842b09284dded759cac569175faac1fd45a",
+    "context": "\t\ttype \t\t= ACTION_TYPE_PROJECTILE,\n\t\tspawn_level                       = \"0,1,2,3,4,5,6,7,8,9,10,11\", -- DECOY\n\t\tspawn_probability                        = \"1,1,1,1,1,1,1,1,1,1,1,1\", -- DECOY\n\t\tmana = 60,\n\t\tmax_uses    = 5, "
+  },
+  {
+    "member": "data/scripts/gun/_gun_actions_unlimited.lua",
+    "line": 1322,
+    "member_sha256": "e61fb265ec381573a0bf17cfed421842b09284dded759cac569175faac1fd45a",
+    "context": "\t\tmana = 60,\n\t\tmax_uses    = 5, \n\t\tcustom_xml_file = \"data/entities/misc/custom_cards/decoy.xml\",\n\t\taction \t\t= function()\n\t\t\tadd_projectile(\"data/entities/projectiles/deck/decoy.xml\")"
+  },
+  {
+    "member": "data/scripts/gun/_gun_actions_unlimited.lua",
+    "line": 1324,
+    "member_sha256": "e61fb265ec381573a0bf17cfed421842b09284dded759cac569175faac1fd45a",
+    "context": "\t\tcustom_xml_file = \"data/entities/misc/custom_cards/decoy.xml\",\n\t\taction \t\t= function()\n\t\t\tadd_projectile(\"data/entities/projectiles/deck/decoy.xml\")\n\t\t\tc.fire_rate_wait = c.fire_rate_wait + 40\n\t\tend,"
+  },
+  {
+    "member": "data/scripts/gun/_gun_actions_unlimited.lua",
+    "line": 1329,
+    "member_sha256": "e61fb265ec381573a0bf17cfed421842b09284dded759cac569175faac1fd45a",
+    "context": "\t},\n\t{\n\t\tid          = \"DECOY_TRIGGER\",\n\t\tname \t\t= \"Decoy with trigger\",\n\t\tdescription = \"Creates a decoy for distracting enemies; triggers after a duration!\","
+  },
+  {
+    "member": "data/scripts/gun/_gun_actions_unlimited.lua",
+    "line": 1330,
+    "member_sha256": "e61fb265ec381573a0bf17cfed421842b09284dded759cac569175faac1fd45a",
+    "context": "\t{\n\t\tid          = \"DECOY_TRIGGER\",\n\t\tname \t\t= \"Decoy with trigger\",\n\t\tdescription = \"Creates a decoy for distracting enemies; triggers after a duration!\",\n\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy_trigger.png\","
+  },
+  {
+    "member": "data/scripts/gun/_gun_actions_unlimited.lua",
+    "line": 1331,
+    "member_sha256": "e61fb265ec381573a0bf17cfed421842b09284dded759cac569175faac1fd45a",
+    "context": "\t\tid          = \"DECOY_TRIGGER\",\n\t\tname \t\t= \"Decoy with trigger\",\n\t\tdescription = \"Creates a decoy for distracting enemies; triggers after a duration!\",\n\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy_trigger.png\",\n\t\ttype \t\t= ACTION_TYPE_PROJECTILE,"
+  },
+  {
+    "member": "data/scripts/gun/_gun_actions_unlimited.lua",
+    "line": 1332,
+    "member_sha256": "e61fb265ec381573a0bf17cfed421842b09284dded759cac569175faac1fd45a",
+    "context": "\t\tname \t\t= \"Decoy with trigger\",\n\t\tdescription = \"Creates a decoy for distracting enemies; triggers after a duration!\",\n\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy_trigger.png\",\n\t\ttype \t\t= ACTION_TYPE_PROJECTILE,\n\t\tspawn_level                       = \"0,1,2,3,4,5,6,7,8,9,10,11\", -- DECOY_TRIGGER"
+  },
+  {
+    "member": "data/scripts/gun/_gun_actions_unlimited.lua",
+    "line": 1334,
+    "member_sha256": "e61fb265ec381573a0bf17cfed421842b09284dded759cac569175faac1fd45a",
+    "context": "\t\tsprite \t\t= \"data/ui_gfx/gun_actions/decoy_trigger.png\",\n\t\ttype \t\t= ACTION_TYPE_PROJECTILE,\n\t\tspawn_level                       = \"0,1,2,3,4,5,6,7,8,9,10,11\", -- DECOY_TRIGGER\n\t\tspawn_probability                        = \"1,1,1,1,1,1,1,1,1,1,1,1\", -- DECOY_TRIGGER\n\t\tmana = 80,"
+  },
+  {
+    "member": "data/scripts/gun/_gun_actions_unlimited.lua",
+    "line": 1335,
+    "member_sha256": "e61fb265ec381573a0bf17cfed421842b09284dded759cac569175faac1fd45a",
+    "context": "\t\ttype \t\t= ACTION_TYPE_PROJECTILE,\n\t\tspawn_level                       = \"0,1,2,3,4,5,6,7,8,9,10,11\", -- DECOY_TRIGGER\n\t\tspawn_probability                        = \"1,1,1,1,1,1,1,1,1,1,1,1\", -- DECOY_TRIGGER\n\t\tmana = 80,\n\t\tmax_uses    = 5, "
+  },
+  {
+    "member": "data/scripts/gun/_gun_actions_unlimited.lua",
+    "line": 1338,
+    "member_sha256": "e61fb265ec381573a0bf17cfed421842b09284dded759cac569175faac1fd45a",
+    "context": "\t\tmana = 80,\n\t\tmax_uses    = 5, \n\t\tcustom_xml_file = \"data/entities/misc/custom_cards/decoy_trigger.xml\",\n\t\taction \t\t= function()\n\t\t\tadd_projectile_trigger_death(\"data/entities/projectiles/deck/decoy_trigger.xml\", 1)"
+  },
+  {
+    "member": "data/scripts/gun/_gun_actions_unlimited.lua",
+    "line": 1340,
+    "member_sha256": "e61fb265ec381573a0bf17cfed421842b09284dded759cac569175faac1fd45a",
+    "context": "\t\tcustom_xml_file = \"data/entities/misc/custom_cards/decoy_trigger.xml\",\n\t\taction \t\t= function()\n\t\t\tadd_projectile_trigger_death(\"data/entities/projectiles/deck/decoy_trigger.xml\", 1)\n\t\t\tc.fire_rate_wait = c.fire_rate_wait + 40\n\t\tend,"
+  }
+]

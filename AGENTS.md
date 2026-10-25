@@ -1,3 +1,27 @@
+# Completed: persona-driven rapid-fire marathon 2, October25,2026.
+
+Owner/orchestrator-authorized Tier1; start12:50:01 UTC, hard deadline15:50:01 UTC.
+Forty candidates/eight per persona;13 duplicates discarded,27 distinct screens:
+24 NOTHING/3 UNCLEAR/0 SIGNAL;0 readable texts or independent structural breaks.
+One tiny fixed-edge duplicate ran before its deeper overlap review; receipt kept,
+0 new coverage.20 literal banks/13,280 E1 settings plus32 face-state settings:
+0 complete/caps,longest4/2.1008 scalar declarations/9072 record-prefix trials:
+0 joint survivors;168 ordinary-additive aliases earn0 new wrap coverage.
+328 field-derivative settings give0 complete E1. H03's nominal equality-byte
+lead has29 invalid/41 bytes;fresh p=.001/adjusted.028, but all12 printable bytes
+come from known opening positions16..49;conditional diagnostic p=1.000.
+The diagnostic cutoff is retrospective;keep UNCLEAR, no SIGNAL promotion.
+Independent physical/position replay matches20 banks/47,310 cells/13,280 rows;
+4 complete face plants/14,193 scalar checks pass. No unknown-key fit/gate credit
+or change, private fixture, historical answer, saves, game, login, download,
+installation, contact, external post, process intervention, power/event-log
+access or persistent setting change. New temp/cache/bulk writes are repository-local.
+Exact40-row table, controls, corrections and limits:
+notes/RAPID_FIRE_MARATHON_2_20261025.md and results/rapid_fire_marathon_2_20261025/.
+Single proposed next task: bounded def-use audit of the native Eye-suppression
+counter and save/reset/New Game+ lifecycle. Requires new direction; do not start
+another task here. Finish documentation/map checks, artifact budget, commit/push.
+
 # Completed: environmental artwork keys, October 25, 2026.
 
 Owner/orchestrator-authorized Tier 1; start 11:17:32 UTC, hard deadline 14:17:32 UTC.

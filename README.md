@@ -1,5 +1,9 @@
 # Noita Eye Messages
 
+**Unsolved; the October25 second idea marathon is complete.** The [five-persona report](notes/RAPID_FIRE_MARATHON_2_20261025.md) records40 candidates,13 discarded duplicates and27 distinct screens:24 NOTHING,3 UNCLEAR,0 SIGNAL. New literal deck, arithmetic and extraction rules produced no readable message. The only numerical lead yields mostly invalid bytes and is explained by familiar opening similarities under a conditional diagnostic. Exact coverage, the one late duplicate correction and controls are preserved; the original-key gate is unchanged. The proposed next task remains the native Eye-suppression counter audit, after new direction.
+
+## Earlier October25 environmental artwork keys
+
 **Unsolved; the October 25 artwork-key survey is complete.** The [report](notes/ENVIRONMENTAL_KEYS_20261025.md) inventories 973 source-pinned patterns from the shared eye background, secret rooms, embedded Cauldron pictures and material textures. Their 7,630 literal keys and 11,190 integer seeds produce no readable message under the calibrated finite menus. Exact coverage, source corrections and limits are retained; no unknown key was fitted or gate changed. The next proposed task traces the unresolved native Eye-suppression counter, after new direction.
 
 ## Earlier October 25 native placement trace

@@ -1,0 +1,75 @@
+{
+  "generated": [
+    {
+      "path": "results\\rapid_fire_marathon_2_20261025\\generated\\initial_search.txt",
+      "bytes": 394744,
+      "sha256": "1b054d553a03ef93cc7eb257c80993a7bd223b051bcfb799433a3114baa144df"
+    },
+    {
+      "path": "results\\rapid_fire_marathon_2_20261025\\generated\\M03_trials.json",
+      "bytes": 380094,
+      "sha256": "a735490ea0f328269d7f563c205221dfa7b005be129826de110c93e166a44d11"
+    },
+    {
+      "path": "results\\rapid_fire_marathon_2_20261025\\generated\\M05_trials.json",
+      "bytes": 759474,
+      "sha256": "cd4d6063ec613e51ad50fddddb1c99d690b996e59187625c76bf23798529bc75"
+    },
+    {
+      "path": "results\\rapid_fire_marathon_2_20261025\\generated\\M06_trials.json",
+      "bytes": 379820,
+      "sha256": "cdc6e03bfa78f228de1da44dd0b44dff6214b39a86ba3dcdcdefed5f32461343"
+    },
+    {
+      "path": "results\\rapid_fire_marathon_2_20261025\\generated\\P02_trials.json",
+      "bytes": 379599,
+      "sha256": "04e9cdebb8045bcd62327ae4835d5cfd3ecb12cb1ad175ad2a621a672e41f371"
+    },
+    {
+      "path": "results\\rapid_fire_marathon_2_20261025\\generated\\source_before_overlap_addendum.py",
+      "bytes": 56296,
+      "sha256": "660a1f8df4b522ee2551e00d97f2796edde65dc3a90efa5665dafe3b5b351862"
+    }
+  ],
+  "script": {
+    "path": "scripts\\rapid_fire_marathon_2_20261025.py",
+    "bytes": 60983,
+    "sha256": "dac04aba7bc922405a606c2347ad50350b445ac6a26fbb5b29e97908c13e5f26"
+  },
+  "dependencies": "Python3.12 standard library; exact local helper scripts imported without executing their main functions.",
+  "source_files": [
+    {
+      "path": "scripts\\rapid_fire_marathon_20261025.py",
+      "bytes": 63398,
+      "sha256": "0d16948cb9b1039c7bb4042412c9326b8dd78356c79ef9734d78af7406b45d4b"
+    },
+    {
+      "path": "scripts\\tier1_themes.py",
+      "bytes": 5936,
+      "sha256": "acbc1dc7e18b6543500012cbe9a5e395188925c946feeb64bbe4a265034acdbf"
+    },
+    {
+      "path": "scripts\\tier1_tablet_acrostics.py",
+      "bytes": 22879,
+      "sha256": "00b3242e813f4dc975e8189def9ead70266e2a925a65e139215424040d706403"
+    },
+    {
+      "path": "scripts\\historical_wak_source.py",
+      "bytes": 5395,
+      "sha256": "5c81542ed6b0ab4468cd952940889e3e905f141d48cf4e81c519a071c939473e"
+    }
+  ],
+  "corpora": [
+    {
+      "path": "data\\reference_texts\\kalevala_english_pg5186.txt",
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    {
+      "path": "data\\reference_texts\\kalevala_finnish_pg7000.txt",
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    }
+  ],
+  "regenerate": "For each phase in prepare,simple,numeric,banks,face,operators,extract,recheck,finalize: python -B scripts/rapid_fire_marathon_2_20261025.py --out results/rapid_fire_marathon_2_20261025/generated/reproduce-YYYYMMDD --start NEW_AUTHORIZED_UTC_ISO --phase PHASE. A separate output and new owner-authorized three-hour window are required; never replace existing receipts."
+}

@@ -1,0 +1,83 @@
+{
+  "start_utc": "2026-10-25T12:50:01+00:00",
+  "hard_deadline_utc": "2026-10-25T15:50:01+00:00",
+  "baseline_commit": "31d750d995f1e0fcdfb00f15d7282c5ab7593f94",
+  "personas": 5,
+  "ideas": 40,
+  "duplicates": 12,
+  "why83_ideas": 11,
+  "false_solution_ideas": 7,
+  "one_agent_no_delegation": true,
+  "seed": 202610251250,
+  "baseline": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 80702,
+      "sha256": "5b8ea7fe9dc34f4a7f6d7f173344083799c1c56b852dfaa065112811ed3086c1"
+    },
+    {
+      "path": "notes\\IDEAS.md",
+      "bytes": 853696,
+      "sha256": "af51e84f375d69b32c72e587c1bd3197e2e7e9cc7875037c27a46c6965654084"
+    },
+    {
+      "path": "notes\\RAPID_FIRE_MARATHON_20261025.md",
+      "bytes": 30856,
+      "sha256": "7fc3d3892cfa0aedc03082e980e3429874df44b5e5b31c92a9b4b054c9d3b34d"
+    },
+    {
+      "path": "data\\research-map.json",
+      "bytes": 586336,
+      "sha256": "0e14e65bf2799083b5f68750f51df7bab9267efe5834e0d44381edb856d21ecd"
+    },
+    {
+      "path": "data\\derived\\messages.json",
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    },
+    {
+      "path": "notes\\MAGICIAN_PROCEDURES_20261024.md",
+      "bytes": 19524,
+      "sha256": "b2d1b26bc9597394dac66be0027e76f3ea7e99ec88edbdf8f6eaefd3e357c7ac"
+    },
+    {
+      "path": "notes\\ELMSLEY_AND_CLASSIC_PRINCIPLES_20261024.md",
+      "bytes": 17925,
+      "sha256": "cb3b31f02c5d859181b7d9118ece6e7faf579c0d67fe0211545ab82f8b7eaf16"
+    },
+    {
+      "path": "notes\\ISOMORPH_SIGMA_DECK_MOVES_20261024.md",
+      "bytes": 19560,
+      "sha256": "605889d1ebb931115dcb5ef73e15b683b148434b66ebf9c5954dd836929fabd5"
+    }
+  ],
+  "owned_paths": [
+    "scripts/rapid_fire_marathon_2_20261025.py",
+    "results/rapid_fire_marathon_2_20261025/",
+    "notes/RAPID_FIRE_MARATHON_2_20261025.md",
+    "notes/IDEAS.md",
+    "AGENTS.md",
+    "README.md",
+    "research-map.html"
+  ],
+  "allowlist": [
+    "data/derived/messages.json; all nine previously exposed, no holdout",
+    "data/reference_texts/kalevala_english_pg5186.txt and kalevala_finnish_pg7000.txt",
+    "results\\historical_first_release_v1\\generated\\payload-2326595580679356504\\data\\data.wak; Lua/XML/CSV/TXT members only",
+    "results\\historical_first_release_v1\\generated\\payload-2326595580679356504\\noita.exe; static strings only",
+    "results/isomorph_sigma_deck_moves_20261024/NETWORK.json",
+    "notes/*.md, exact helper scripts and data/research-map.json for overlap/controls"
+  ],
+  "forbidden": [
+    "private fixture or historical answers",
+    "broad recursive scratch/results/raw/truth access",
+    "unknown-key fitting/gate changes",
+    "game/saves/login/contact/external posts",
+    "outside-root writes",
+    "other-process alterations",
+    "power/event-log access or persistent settings changes"
+  ],
+  "success": "Self-evident readable complete text or independently confirmed structural break. A numerical coincidence, bounded negative, source fact or model support is not success.",
+  "statistics": "Whole declared menu within each screen; common-label or corrected prefix-trie nulls as specified. Exploratory p is multiplied by28 tested ideas for a conservative marathon screen; a lead requires fresh control before any SIGNAL.",
+  "regenerate": "python -B scripts/rapid_fire_marathon_2_20261025.py --phase prepare|simple|numeric|banks|face|operators|extract|finalize (new authorized time window and empty output required)"
+}

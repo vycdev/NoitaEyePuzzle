@@ -1,0 +1,17 @@
+{
+  "utc": "2026-10-25T13:36:08.167254+00:00",
+  "command": "python -B scripts/check_artifact_budget.py",
+  "result": "PASS",
+  "measurement_before_this_receipt": {
+    "staged_results_files": 67,
+    "new_results_bytes": 326030,
+    "largest_results_blob_bytes": 154657
+  },
+  "limits": {
+    "max_blob_bytes": 1048576,
+    "max_added_results_bytes": 5242880
+  },
+  "generated_binary_or_archive_additions": 0,
+  "ignored_generated_tables_not_staged": true,
+  "final_check": "The same budget command is rerun after this receipt is staged; exact final measurement is CLI output, avoiding a self-size recursion."
+}
