@@ -1,0 +1,41 @@
+{
+  "credit_rule": "No packet lacking an in-window immutable finish receipt receives credit.",
+  "excluded": [
+    {
+      "tag": "resume_0267",
+      "requested_seeds": 1048576,
+      "raw_result": {
+        "path": "results/rng_seeded_decks_resume_20261025/generated/resume_0267.json",
+        "bytes": 398,
+        "sha256": "725d9b9ad7769b39163a522ef00e3fb1eb93b1ed61697324b16b0c3316c29be7"
+      },
+      "result": {
+        "kind": 2,
+        "variant": 1,
+        "family": 4,
+        "alphabet": 30,
+        "timing": 1,
+        "partition": 0,
+        "x": 0,
+        "y": 0,
+        "lo": 0,
+        "hi": 1048576,
+        "requested_seeds": 1048576,
+        "completed_seeds": 1048576,
+        "seed_bank_trials": 1048576,
+        "opening_survivors": 0,
+        "opening_caps": 0,
+        "all_message_decoders": 0,
+        "longest_first_opening": 12,
+        "seconds": 1.44011,
+        "seeds_per_second": 728124,
+        "timeout_seconds": 600,
+        "expired": false,
+        "threads": 16,
+        "contiguous_coverage": true
+      },
+      "reason": "Parent waiting call resumed after the deadline and raised TimeoutExpired. Native JSON reports1.44011 computation seconds and a full range, but no in-window finish receipt exists; exact completion timing is not authenticated."
+    }
+  ],
+  "original5104_seed_packet": "Re-executed as resume_0000 under the new window and credited once. Original late receipt stays excluded from the old window."
+}

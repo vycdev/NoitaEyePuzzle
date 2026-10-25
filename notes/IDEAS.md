@@ -1,3 +1,30 @@
+On October 25, 2026, we resumed the frozen random-seed deck menu and completed 134 of 377 unfinished settings.
+We added 1,461,239,424 seed executions, including the old 5,104-seed late packet, and resolved all 113 capped cases.
+No opening survivor or readable text appeared;243 settings in 486 packets remain incomplete.
+Windows slept for 7 hours 12 minutes 52 seconds despite process sleep-prevention requests, missing the four-hour wall limit; work stopped on resume and one unreceipted packet is excluded.
+The next proposed task audits the recurring Windows suspend trigger before another timed search.
+
+## RNG-seeded decks - October 25 partial continuation
+
+Owner/orchestrator-authorized Tier 1; UTC start **October 24 23:58:03**, deadline **October 25 03:58:03**. **Wall limit missed; incomplete menu remains UNKNOWN.** [Dated report](RNG_SEEDED_DECKS_20261024.md#october-25-2026-continuation-partial-after-another-system-sleep), [summary](../results/rng_seeded_decks_resume_20261025/SUMMARY.json), [rows](../results/rng_seeded_decks_resume_20261025/TRIALS.csv), [cells](../results/rng_seeded_decks_resume_20261025/CELLS.csv), [sleep event](../results/rng_seeded_decks_resume_20261025/TIMING_OS_EVENTS.json), [verification](../results/rng_seeded_decks_resume_20261025/VERIFICATION.json). One worker; no unknown-key fit or gate credit/change.
+
+| Tier 1 hypothesis | Expected observation/test | Result and numerical line |
+| --- | --- | --- |
+| Numeric seeds build XGAK letter permutations. | Resume only frozen missing ranges; require readable Finnish/English across messages with exact re-encryption. | **NOTHING executed /UNCLEAR unvisited:** 51,635,424 new seed executions /51,635,424 new seed/bank settings;0 openings. |
+| Three seeded class shuffles encode letters. | Resume only frozen missing ranges; require readable Finnish/English across messages with exact re-encryption. | **NOTHING executed /UNCLEAR unvisited:** 805,488,000 new seed executions /805,488,000 new seed/bank settings;0 openings. |
+| Seeded in-faro cuts select letters. | Resume only frozen missing ranges; require readable Finnish/English across messages with exact re-encryption. | **NOTHING executed /UNCLEAR unvisited:** 402,744,000 new seed executions /402,744,000 new seed/bank settings;0 openings. |
+| Magician procedures use seeded initial decks. | Resume only frozen missing ranges; require readable Finnish/English across messages with exact re-encryption. | **NOTHING executed /UNCLEAR unvisited:** 201,372,000 new seed executions /475,036,548,000 new seed/bank settings;0 openings. |
+| Capped opening cases hide a survivor. | Replay five original packets with the unchanged exact-state fallback. | **NOTHING:**113/113 negatively resolved;83,886,080 replayed seeds;0 new coverage credit. |
+| The resumed pipeline retains its plants and respects deadlines. | Two full-range seeds per RNG/family, physical replays, expired startup/live expiry probes. | **Capability PASS /wall-limit FAIL:**70/70 plants,630 re-encryptions; one 7 hours 12 minutes 52 seconds recorded sleep; no search restart. |
+
+Numerical line: **267/753 packets;134/377 resumed cells complete;1,461,239,424 new seed executions /476,296,415,424 new declared seed/bank settings;113/113 old caps resolved;0 survivors/full target outputs/readings;243 cells/486 packets remain incomplete;0 fits/gate credit/change**. Combined: **22,799,402,748 seed executions /7,066,188,318,348 declared seed/bank settings;2,025/2,268 complete cells**.
+
+The excluded old 5,104-seed packet is re-executed under new authorization; one new unreceipted 1,048,576-seed result stays quarantined. Per-process idle-sleep inhibition cannot stop an externally forced system suspend. Native absolute UTC guards, before/after clocks and synced checkpoints are active; no packet restarts after expiry. Sleep reason/requester remain UNKNOWN. All historical receipts/sources are unchanged, the report is appended, and bulk remains ignored with hashes. No private fixture, historical answer, game process, Steam login, download, contact or external post occurred. Sparse width-one stays retired.
+
+Single proposed next agent-only task: **Audit the recurring Windows suspend trigger using bounded local power/event logs before another timed RNG run.** It is not started here. The expired run performs documentation/map checks, artifact budget, commit/push only.
+
+## Previous daily summary: October 24 partial RNG-seeded run
+
 On October 24, 2026, we searched small numeric seeds for random number generators that construct changing card decks.
 Completed receipts cover 21,338,163,324 seed and recipe settings without a confirmed opening survivor or readable puzzle text.
 Only 1,891 of 2,268 cells have complete ranges, and 113 unresolved cases remain unknown.

@@ -1,3 +1,26 @@
+# Closed partial: RNG-seeded continuation, October 25, 2026.
+
+Owner/orchestrator-authorized four-hour Tier 1. UTC start October 24 23:58:03;
+hard deadline October 25 03:58:03. Windows records system sleep 00:27:10..07:40:02
+(7 hours 12 minutes 52 seconds); sleep reason/requester UNKNOWN. The wall limit was missed despite
+per-process SetThreadExecutionState requests. On resume the waiting controller
+exits; no search restarts. Metadata/documentation/checks/commit/push only follows.
+In-window 267/753 packets complete 134/377 unfinished cells, adding 1,461,239,424
+seed executions /476,296,415,424 seed/bank settings. The old late 5,104 seeds are
+re-executed and credited. All 113 old caps resolve negatively;0 caps remain.
+243 cells/486 packets/2,678,051,520 seed executions remain uncredited. One new
+unreceipted 1,048,576-seed raw result is quarantined. Combined coverage is
+22,799,402,748 seed executions /7,066,188,318,348 declared seed/bank settings;
+2,025/2,268 complete cells;0 opening survivors/full target outputs/readable text.
+All 70 independent full-range plants pass 630 physical re-encryptions before target.
+Exact frozen definitions, clock/source audits and limits are in the dated appendage
+to notes/RNG_SEEDED_DECKS_20261024.md. Historical source/receipts remain unchanged;
+new native/bulk artifacts stay ignored with hashes. No unknown-key fit, gate credit/
+change, private fixture, historical answer, game process, Steam login, download,
+contact or external post occurred. Contact and sparse width-one remain ruled out.
+Single proposed next agent-only task: Audit the recurring Windows suspend trigger using bounded local power/event logs before another timed RNG run.
+It requires new direction; do not restart unfinished research in this expired run.
+
 # Closed partial: RNG-seeded decks, October 24, 2026.
 
 Owner/orchestrator-authorized four-hour Tier 1. Start 18:34:21 UTC; hard

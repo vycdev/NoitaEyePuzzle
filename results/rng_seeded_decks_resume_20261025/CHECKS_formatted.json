@@ -1,0 +1,68 @@
+{
+  "utc": "2026-10-25T07:48:18.270924+00:00",
+  "rows": [
+    {
+      "command": [
+        "C:\\Users\\Vycto\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-X",
+        "utf8",
+        "scripts/build_research_map.py"
+      ],
+      "start": "2026-10-25T07:48:17.446958+00:00",
+      "finish": "2026-10-25T07:48:17.846945+00:00",
+      "exit_code": 0,
+      "log": {
+        "path": "results/rng_seeded_decks_resume_20261025/generated/check_formatted_0.log",
+        "bytes": 103,
+        "sha256": "a3f0b08c94a4119445a78b73733396e81dc2e2ff3dbd417ec48c7f1ebe60a374"
+      }
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_research_map.cjs"
+      ],
+      "start": "2026-10-25T07:48:17.848460+00:00",
+      "finish": "2026-10-25T07:48:18.039745+00:00",
+      "exit_code": 0,
+      "log": {
+        "path": "results/rng_seeded_decks_resume_20261025/generated/check_formatted_1.log",
+        "bytes": 1143,
+        "sha256": "ee6f2bb9458c77fe9dc50218e9b0835fef198685b6d216df0f314eab85a9d55e"
+      }
+    },
+    {
+      "command": [
+        "C:\\Users\\Vycto\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-m",
+        "py_compile",
+        "scripts/rng_seeded_decks_resume_20261025.py"
+      ],
+      "start": "2026-10-25T07:48:18.046359+00:00",
+      "finish": "2026-10-25T07:48:18.153091+00:00",
+      "exit_code": 0,
+      "log": {
+        "path": "results/rng_seeded_decks_resume_20261025/generated/check_formatted_2.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "start": "2026-10-25T07:48:18.153091+00:00",
+      "finish": "2026-10-25T07:48:18.270924+00:00",
+      "exit_code": 0,
+      "log": {
+        "path": "results/rng_seeded_decks_resume_20261025/generated/check_formatted_3.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "artifact_budget": "Run against the final staged set before commit; result retained in the task tool transcript.",
+  "scope": "Metadata/documentation/source-syntax checks only; no cipher search restart."
+}

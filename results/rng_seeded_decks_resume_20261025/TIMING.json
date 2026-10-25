@@ -1,0 +1,113 @@
+{
+  "start_utc": "2026-10-24T23:58:03+00:00",
+  "deadline_utc": "2026-10-25T03:58:03+00:00",
+  "research_release_cutoff": "2026-10-25T03:28:03+00:00",
+  "last_research_finish": "2026-10-25T00:27:12.847652+00:00",
+  "collection_utc": "2026-10-25T07:42:41.615859+00:00",
+  "within_four_hour_window": false,
+  "native_packet_clock_records": 344,
+  "between_packet_clock_records": 273,
+  "unexpected_gaps": [
+    {
+      "utc": "2026-10-25T07:41:47.953277+00:00",
+      "type": "interruption_clock",
+      "tag": "resume_0267_unreceipted",
+      "before": {
+        "utc": "2026-10-25T00:27:12.858343+00:00",
+        "perf": 467334.1678819,
+        "awake": 210238.8858252
+      },
+      "after": {
+        "utc": "2026-10-25T07:41:47.877380+00:00",
+        "perf": 493410.6758722,
+        "awake": 210349.3717824
+      },
+      "wall_seconds": 26075.019037,
+      "perf_seconds": 26076.507990300015,
+      "awake_seconds": 110.48595719999867,
+      "clock_jump_seconds": -1.488953300016874,
+      "suspend_gap_seconds": 25966.022033100016,
+      "unexpected": true
+    }
+  ],
+  "max_abs_clock_jump_seconds": 1.488953300016874,
+  "max_suspend_gap_seconds": 25966.022033100016,
+  "detection_threshold_seconds": 5,
+  "clock_log": {
+    "path": "results/rng_seeded_decks_resume_20261025/generated/events.jsonl",
+    "bytes": 325384,
+    "sha256": "99c61932b5230f4f5ea3981daddd2384d1ed4b0c7fed4eae257405b37c50dce2"
+  },
+  "deadline_probe": {
+    "utc": "2026-10-25T00:08:38.771702+00:00",
+    "probe_deadline": "2026-10-25T00:08:38.760036+00:00",
+    "command": [
+      "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\rng_seeded_decks_resume_20261025\\generated\\resume.exe",
+      "sweep",
+      "--kind",
+      "0",
+      "--variant",
+      "0",
+      "--family",
+      "0",
+      "--alphabet",
+      "30",
+      "--timing",
+      "0",
+      "--partition",
+      "0",
+      "--threads",
+      "16",
+      "--lo",
+      "0",
+      "--hi",
+      "1048576",
+      "--seconds",
+      "600",
+      "--packet",
+      "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\rng_seeded_decks_resume_20261025\\generated\\cal_k0_r0_f0.txt",
+      "--out",
+      "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\rng_seeded_decks_resume_20261025\\generated\\deadline_probe",
+      "--x",
+      "0",
+      "--y",
+      "0"
+    ],
+    "stdout": "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\rng_seeded_decks_resume_20261025\\generated\\deadline_probe seeds=259200 trials=259200 hits=0 caps=0 s=0.240996\n",
+    "result": {
+      "kind": 0,
+      "variant": 0,
+      "family": 0,
+      "alphabet": 30,
+      "timing": 0,
+      "partition": 0,
+      "x": 0,
+      "y": 0,
+      "lo": 0,
+      "hi": 1048576,
+      "requested_seeds": 1048576,
+      "completed_seeds": 259200,
+      "seed_bank_trials": 259200,
+      "opening_survivors": 0,
+      "opening_caps": 0,
+      "all_message_decoders": 0,
+      "longest_first_opening": 14,
+      "seconds": 0.240996,
+      "seeds_per_second": 1075540.0,
+      "timeout_seconds": 600,
+      "expired": true,
+      "threads": 16,
+      "contiguous_coverage": false
+    },
+    "clock": {
+      "wall_seconds": 0.254034,
+      "perf_seconds": 0.25503840000601485,
+      "awake_seconds": 0.2540341000130866,
+      "clock_jump_seconds": -0.0010044000060148717,
+      "suspend_gap_seconds": 0.0010042999929282814,
+      "unexpected": false
+    },
+    "verdict": "PASS: an already-running native loop stopped at its absolute UTC expiry; interrupted calibration replay has zero Eye/control coverage credit."
+  },
+  "idle_sleep": "Per-process requests in every controller and native solver; no persistent power setting changes."
+}

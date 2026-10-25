@@ -1,0 +1,25 @@
+{
+  "utc": "2026-10-25T00:02:47.366352+00:00",
+  "valid_stdout": "UTC/sleep guard active\n",
+  "expired_returncode": 3,
+  "expired_stderr": "absolute UTC deadline\n",
+  "absolute_utc_checked_at_native_start_and_each_128_seed_chunk": true,
+  "per_native_process_sleep_request": "SetThreadExecutionState(ES_CONTINUOUS | ES_SYSTEM_REQUIRED), reset by RAII at exit; no power settings",
+  "per_packet_clock": "UTC, performance counter and Windows sleep-excluding QueryUnbiasedInterruptTime before/after; stop on >5s jump/suspend difference",
+  "checkpoint": "fsynced immutable packet receipt then atomic checkpoint",
+  "source_patch_exact": true,
+  "start": "2026-10-25T00:02:47.347655+00:00",
+  "finish": "2026-10-25T00:02:47.357343+00:00",
+  "clock": {
+    "wall_seconds": 0.009688,
+    "perf_seconds": 0.010062499961350113,
+    "awake_seconds": 0.009687500016298145,
+    "clock_jump_seconds": -0.0003744999613501127,
+    "suspend_gap_seconds": 0.0003749999450519681,
+    "unexpected": false
+  },
+  "command": [
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\rng_seeded_decks_resume_20261025\\generated\\resume.exe",
+    "guardcheck"
+  ]
+}

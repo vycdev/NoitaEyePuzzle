@@ -1,0 +1,30 @@
+{
+  "pre_target": [
+    {
+      "issue": "Initial shell execution succeeded, followed by intermittent sandbox setup-refresh process creation failures.",
+      "resolution": "Read-only require_escalated execution succeeded; normal execution later intermittently recovered. Fixed UTC start/deadline unchanged."
+    },
+    {
+      "issue": "First guard build declared resume_utc_ok after the templated sweep call site; compiler rejected it.",
+      "resolution": "Move only guard declarations before templates; original source remains unchanged. Corrected binary passes original vector selftest before calibration.",
+      "preserved": [
+        {
+          "path": "results/rng_seeded_decks_resume_20261025/generated/resume_8178a181fe84.cpp",
+          "bytes": 24600,
+          "sha256": "8178a181fe849fc8667e00b72b2cb8ab237fff8a9b408b6bc07859b8af69a608"
+        },
+        {
+          "path": "results/rng_seeded_decks_resume_20261025/generated/compile_f6f95c01521e.log",
+          "bytes": 15251,
+          "sha256": "f6f95c01521e5199a8cf12cf130f955c98dae52a84ccf13660732b0be2ad4df5"
+        }
+      ]
+    },
+    {
+      "issue": "vcvars64 printed a vswhere.exe-not-recognized diagnostic.",
+      "resolution": "Compiler/header/library paths were available; the final build and original runtime vector selftest passed. No installation or download."
+    }
+  ],
+  "cipher_definitions_changed": false,
+  "target_resumption_after_all70_plants": true
+}

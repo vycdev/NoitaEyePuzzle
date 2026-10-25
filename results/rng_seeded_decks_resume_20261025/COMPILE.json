@@ -1,0 +1,46 @@
+{
+  "utc": "2026-10-25T00:02:39.077110+00:00",
+  "compile_command": [
+    "C:/Program Files/LLVM/bin/clang++.exe",
+    "-std=c++20",
+    "-O3",
+    "-march=native",
+    "-ffp-contract=off",
+    "-DNOMINMAX",
+    "-DRESOLVE_AMBIGUITY",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\rng_seeded_decks_resume_20261025\\generated\\resume.cpp",
+    "-o",
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\rng_seeded_decks_resume_20261025\\generated\\resume.exe"
+  ],
+  "source": {
+    "path": "results/rng_seeded_decks_resume_20261025/generated/resume.cpp",
+    "bytes": 24600,
+    "sha256": "ea940bbed88077e4058b7a6af1d4d8d778eda076facda97ed94a5e15d72dd0f6"
+  },
+  "executable": {
+    "path": "results/rng_seeded_decks_resume_20261025/generated/resume.exe",
+    "bytes": 682496,
+    "sha256": "9cc11dd214fc571f63ea4447d945fdb4919e57c0d2fa9b7db9b30c83a8c5788e"
+  },
+  "frozen_source": {
+    "path": "scripts/rng_seeded_decks_20261024.cpp",
+    "bytes": 23767,
+    "sha256": "e79bb8cc46536333d6e6696d25a88177701ab6d8242eec5bf4ca9d6c08f7fbc4"
+  },
+  "guard_patch": "\n// Resume-only process guard. No RNG, key, frame, filter or scorer changes.\n#include <windows.h>\nbool resume_utc_ok() {\n const char* value=std::getenv(\"RNG_RESUME_DEADLINE_EPOCH_MS\");\n if(!value)throw std::runtime_error(\"missing absolute UTC deadline\");\n const auto now=std::chrono::duration_cast<std::chrono::milliseconds>(std::chrono::system_clock::now().time_since_epoch()).count();\n return now<std::stoll(value);\n}\nstruct ResumeExecution {\n ResumeExecution(){if(!SetThreadExecutionState(ES_CONTINUOUS|ES_SYSTEM_REQUIRED))throw std::runtime_error(\"sleep inhibition failed\");}\n ~ResumeExecution(){SetThreadExecutionState(ES_CONTINUOUS);}\n};\n",
+  "selftest": "published MSVC/MT/LuaJIT states, native states, STL runtime comparisons PASS\n",
+  "start": "2026-10-25T00:02:39.021337+00:00",
+  "finish": "2026-10-25T00:02:39.075601+00:00",
+  "clock": {
+    "wall_seconds": 0.054264,
+    "perf_seconds": 0.054820200020913035,
+    "awake_seconds": 0.05426350000197999,
+    "clock_jump_seconds": -0.0005562000209130349,
+    "suspend_gap_seconds": 0.0005567000189330429,
+    "unexpected": false
+  },
+  "command": [
+    "C:\\Users\\Vycto\\Documents\\GitHub\\NoitaEyePuzzle\\results\\rng_seeded_decks_resume_20261025\\generated\\resume.exe",
+    "selftest"
+  ]
+}

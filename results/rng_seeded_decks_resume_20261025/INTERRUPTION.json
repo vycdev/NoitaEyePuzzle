@@ -1,0 +1,56 @@
+{
+  "observed_utc": "2026-10-25T07:41:47.877380+00:00",
+  "deadline": "2026-10-25T03:58:03+00:00",
+  "last_completed": {
+    "last_completed": "resume_0266",
+    "utc": "2026-10-25T00:27:12.855832+00:00"
+  },
+  "unreceipted_packet": "resume_0267",
+  "unreceipted_result": {
+    "kind": 2,
+    "variant": 1,
+    "family": 4,
+    "alphabet": 30,
+    "timing": 1,
+    "partition": 0,
+    "x": 0,
+    "y": 0,
+    "lo": 0,
+    "hi": 1048576,
+    "requested_seeds": 1048576,
+    "completed_seeds": 1048576,
+    "seed_bank_trials": 1048576,
+    "opening_survivors": 0,
+    "opening_caps": 0,
+    "all_message_decoders": 0,
+    "longest_first_opening": 12,
+    "seconds": 1.44011,
+    "seeds_per_second": 728124,
+    "timeout_seconds": 600,
+    "expired": false,
+    "threads": 16,
+    "contiguous_coverage": true
+  },
+  "gap_before": {
+    "utc": "2026-10-25T00:27:12.858343+00:00",
+    "perf": 467334.1678819,
+    "awake": 210238.8858252
+  },
+  "gap_after": {
+    "utc": "2026-10-25T07:41:47.877380+00:00",
+    "perf": 493410.6758722,
+    "awake": 210349.3717824
+  },
+  "gap": {
+    "wall_seconds": 26075.019037,
+    "perf_seconds": 26076.507990300015,
+    "awake_seconds": 110.48595719999867,
+    "clock_jump_seconds": -1.488953300016874,
+    "suspend_gap_seconds": 25966.022033100016,
+    "unexpected": true
+  },
+  "tool_wait_wall_seconds": 25983.2774629,
+  "runner_exit_code": 1,
+  "runner_error": "subprocess.TimeoutExpired while waiting for resume_0267; displayed remaining timeout -25277.891 seconds after resume",
+  "credit": "Only immutable receipts completed before deadline; resume_0267 raw result is quarantined, not credited. No search restart or deadline extension. Metadata/documentation/checks/commit/push only."
+}
