@@ -1,5 +1,9 @@
 # Noita Eye Messages
 
+**Unsolved; opening-crib recovery is not yet practical.** The [synthetic feasibility report](notes/NEAR_CLASS_CRIB_FEASIBILITY_20261025.md) finds no recovered key in eight completed full-size known-plaintext tests at four minutes each, or eight full-ciphertext partial-plaintext tests at two minutes each. Opening cribs leave many exact legal alternatives; even a stronger oracle that supplies the correct token sequence lets the language scorer recover only one of eight complete texts. Easy wrong guesses are rejected, while plausible source guesses time out. The exact encoding itself scales poorly, and the synthetic edit channel adds rare-letter ambiguity. No Eye input is opened or hashed. Next proposed task: build a direct inverse-action propagator with a fast supplied-key witness control, after new direction.
+
+## Earlier October 25 exact-plaintext recovery gate
+
 **Unsolved; both exact-plaintext recovery gates fail.** The [recovery report](notes/NEAR_CLASS_RECOVERY_GATE_20261025.md) tests a compiled near-class one-swap solver on fresh full-size cases under the owner's amended gate. English and Finnish each recover 0 of 4 complete plaintexts; character agreement is 4.28–7.30%, and every selected output needs hundreds of repairs. All outputs were sealed before revealing answers. Random controls produce no valid readable message, though the English n-gram score alone falsely favors all four nulls. No Eye ciphertext is opened, hashed or fitted. The next proposed task tests a supplied-plaintext constraint solver on fresh synthetic keys to isolate the key-search barrier, after new direction.
 
 ## Earlier October25 independent-corpus replication and recovery planning

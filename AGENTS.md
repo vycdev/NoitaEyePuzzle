@@ -11,6 +11,37 @@ planted cases; seal outputs before revealing answers. Passing the gate authorize
 run on the eyes under the same frozen settings. All other rules, including the standing owner
 authorization below, still apply.
 
+# Completed: near-class crib feasibility, October 25–26, 2026.
+
+Owner/orchestrator Tier1; start October25 21:27:46UTC; four-hour measured awake cap.
+Eight completed full-size supplied-plaintext cases recover0keys at240s each;
+1,922.516native awake seconds. Two sleep-interrupted cases remain uncredited;
+two fresh English draws replace them in the balanced8complete-case summary.
+Eight full-ciphertext partial cases with151crib positions/876latent letters
+all cap at120s; prefix-only consistency filtering is recorded separately.
+Opening cribs leave9–14unanchored letter names; full-ciphertext witnesses give
+362,880–479,001,600EN /87,178,291,200FI distinct named plaintext alternatives.
+Stronger token-oracle language recovery is1/8exact at opening lengths;
+6/8at uniform64 /8/8at96. These bypass key inference and earn0gate credit.
+False cribs:8/8reset conflicts UNSAT in.104–.143s;32/32renamings certified SAT;
+8/8plausible corpus guesses UNKNOWN at30s. No population rejection-rate claim.
+Exact symmetric-noise source orbits expose conditional rare-letter ambiguity;
+this is not an Eye plaintext claim. Even full-size supplied-key equality probes
+can cap, so symbolic propagation/encoding itself remains a practical bottleneck.
+Tiny unknown-key controls, full witness replay and scientific-source audit pass.
+UTC-minus-awake gaps total about62,772.586s; no power/event logs or cause audit.
+The own-child watchdog is corrected to awake time; an own-controller single-root
+source-resampling loop is stopped/bounded and replaced by distinct public FI text.
+All historical sources/receipts stay preserved; local-only Z3/OR-Tools installation,
+all task/temp/cache writes repository-local. No Eye input read/hash/fit, private
+fixture/historical answer, game/saves/login/contact/external research post,
+unrelated-process intervention or persistent setting change. Owner gate unchanged.
+Report: notes/NEAR_CLASS_CRIB_FEASIBILITY_20261025.md; compact receipts under
+results/near_class_crib_feasibility_20261025/. Finish checks, artifact budget,
+commit/push. Single proposed NEXT: build a direct inverse-action propagator with
+a fast full-size supplied-key witness control before another fresh known-plaintext
+benchmark. Requires new direction; do not start it. Suppression counter stays retired.
+
 # Completed: near-class exact-plaintext recovery gate, October 25, 2026.
 
 Owner/orchestrator-directed; conservative start18:31:00UTC, five-hour awake cap.
