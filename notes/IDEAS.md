@@ -1,3 +1,26 @@
+On October 26, we tested a solver that combines repeated letter moves and learns from failed guesses on fresh simulated English and Finnish messages.
+It checked all ten message sets quickly when given complete keys, but recovered none of eight keys when only the full text was supplied.
+None of the four partial-text grids recovered a complete message, and seven of eight plausible wrong openings stayed unresolved.
+The new matching and learning checks passed small exhaustive tests, but they did not make an attack on the real puzzle practical.
+No Eye input was read, and the next proposed task studies how to avoid guessing key entries that never affect the observed messages.
+
+## Near-class composed-action solver — October 26
+
+Owner/orchestrator Tier1; start17:16:50UTC; four-hour measured awake cap including preparation/closeout. [Report](NEAR_CLASS_COMPOSED_SOLVER_20261026.md), [protocol](../results/near_class_composed_solver_20261026/PROTOCOL.json), [summary](../results/near_class_composed_solver_20261026/SUMMARY.json). One agent, no subagents; synthetic data only; unchanged exact-plaintext gate, zero gate credit or Eye access. Main benchmark is serial.
+
+| Tier1 hypothesis | Expected observation / bounded test | Verdict / numerical line |
+| --- | --- | --- |
+| Composed action tables preserve the exact model and support full-size verification. | F_b=T_b Q=Q U_b, identity/single row swap, repeated-word composition, exact matching; supplied-key controls before fresh unknown-key generation. | **CALIBRATION PASS:**10/10 distinct full-size witnesses /10,270 characters in 0.320–0.358s;60 tiny exhaustive cases,48 forced-restart cases and1,155 local-domain/orbit checks pass. |
+| Supplying shuffle/read components makes the remaining inference easy. | One fresh EN/FI case each; Q, reads, Q+reads supplied separately;60s/case. | **NOTHING for this solver:**0/6 incomplete-component recoveries; all UNKNOWN. Full-key witnesses are separate. Final-source revalidation repeats the development cases, earning no extra distinct-case credit. |
+| Permutation matching, learned nogoods and constrained-label branching enable known-plaintext recovery. | Freeze before8fresh EN/FI full-size plants;240s/case, every plaintext letter supplied. | **NOTHING for recovery; UNKNOWN for family exclusion:**0/8 full keys /0/8 exact texts;1920.022s /53,889nodes /24,277conflicts /92restarts. Previous direct solver0/8 at the same cap; different fresh draws, no paired speedup claim. |
+| Longer cribs permit exact full-ciphertext continuation. | Opening/32/64/96 total known characters per body;8cases/grid,120s/case; latent suffix checked at full-key leaves. | **NOTHING for this solver:**0/8 keys/exact texts at every width; same recovery rates as the previous direct solver. No prefix-only fit or evaluator witness is counted as recovery. |
+| Inactive runs reveal Q cycles early. | Conditional equality to Q powers, orbit return/gcd propagation, no supplied activity mask;512 independent orbit witnesses. | **UNCLEAR as an effective shortcut:**sound controls pass;actual longest inactive runs4–14;365gcd/multiple prunes across full/partial runs, no full-size recovery. |
+| Wrong natural openings can be cheaply rejected. |8geometry-matched distinct corpus guesses,8reset conflicts,8full alphabet-renaming witnesses. | **UNCLEAR practical discrimination:**1/8 plausible rejections,7/8 UNKNOWN at30s;reset conflicts8/8UNSAT in0.0103–0.1298s;8renamed full witnesses SAT. No population rejection estimate. |
+
+Numerical line: **8full-plaintext /32partial cases;0unknown full-size keys or exact continuations;10distinct fast full-key cases;1/8plausible wrong-crib rejections;0Eye reads/hashes/fits /0gate credit /0new cipher SIGNAL or Tier2 promotion.** The larger composed model executes matching/learning but still leaves unknown-key search unresolved. Full-trace alternative witnesses preserve opening name ambiguities; counts are lower bounds, not exhaustive survivors. At30–120s per unresolved guess,100,000 guesses consume34.7–138.9serial worker-days with no observed successful attack cost or population rejection yield. Research finishes at2026-10-26T19:16:41.731077+00:00 /7191.731awake seconds; closeout remains inside the same4hcap. All historical pins/receipts preserved; all task/temp/cache writes repository-local; no install/download/private fixture/historical answers/game/saves/login/contact/external research post/other-process intervention/settings/power or event logs. **NEXT:** Test exact completion of partial action tables without guessing unused key entries, starting with fresh synthetic cases with the shuffle and reads supplied. New direction required; do not start it here. Native suppression counter stays retired. Finish map/tests, staged artifact budget, commit/push.
+
+## Previous daily summary: direct propagator
+
 On October 26, we built a direct solver for the changing-card model and tested fresh simulated English and Finnish messages.
 With the key supplied, it checked every full message set in less than a second.
 Without the key, none of eight complete-text cases or the four partial-text grids produced a recovered message.

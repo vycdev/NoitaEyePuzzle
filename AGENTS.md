@@ -11,6 +11,34 @@ planted cases; seal outputs before revealing answers. Passing the gate authorize
 run on the eyes under the same frozen settings. All other rules, including the standing owner
 authorization below, still apply.
 
+# Completed: near-class composed-action solver, October 26, 2026.
+
+Owner/orchestrator Tier1; start17:16:50UTC, four-hour measured awake cap.
+Composed per-letter/repeated-word permutation tables, exact Hall matching,
+dependency nogoods/restarts and constrained-label branching are implemented.
+Q-power/orbit/gcd constraints are conditional on proved inactive runs.
+10/10distinct full-size supplied-key controls pass in0.320–0.358s;
+six supplied-Q/read incomplete-component controls all UNKNOWN at60s.
+Eight fresh full-plaintext cases recover0keys at240s/case;
+1920.022native awake seconds /53,889nodes.
+Opening/32/64/96partial grids each recover0/8keys/exact texts at120s/case.
+Plausible wrong openings1/8rejected in.0098s,7/8UNKNOWN at30s;
+reset conflicts8/8UNSAT
+in0.0103–0.1298s;8renamed-letter full witnesses pass.
+60tiny finite cases,48forced-restart cases,1,155domain/orbit checks and
+fresh input seed replay pass. Full latent suffixes are checked at complete-key
+leaves; no early suffix propagation, uniqueness count or recovery-gate credit.
+Research ends2026-10-26T19:16:41.731077+00:00 at7191.731awake seconds;
+closeout remains inside the same4hcap. No Eye input read/hash/fit, private
+fixture/historical answer, game/saves/login/install/download/contact/external
+research post, unrelated-process intervention, settings or power/event logs.
+All task/temp/cache writes repository-local; historical sources/receipts and
+the exact-plaintext gate stay unchanged. No SIGNAL or Tier2 promotion.
+Report: notes/NEAR_CLASS_COMPOSED_SOLVER_20261026.md; compact receipts under
+results/near_class_composed_solver_20261026/. Finish checks/artifact budget/commit/push.
+Single proposed NEXT: Test exact completion of partial action tables without guessing unused key entries, starting with fresh synthetic cases with the shuffle and reads supplied.
+Requires new direction; do not start it. Suppression counter stays retired.
+
 # Completed: near-class direct propagator, October 26, 2026.
 
 Owner/orchestrator Tier1; start15:54:26UTC, four-hour measured awake cap.
