@@ -11,6 +11,32 @@ planted cases; seal outputs before revealing answers. Passing the gate authorize
 run on the eyes under the same frozen settings. All other rules, including the standing owner
 authorization below, still apply.
 
+# Completed: near-class forward solver, October 26, 2026.
+
+Owner/orchestrator Tier1; conservative start19:29:00UTC, four-hour measured awake cap.
+The next-output formula is conditional on all earlier swaps being known; equal
+positions retain3,296EN/3,293FI legal swaps/identity at first use. Only1/27EN
+and1/30FI first uses force swaps. A legal six-card counterexample agrees for
+two outputs then differs. Both prior solvers cap before any leaf in4new
+S/read controls, with14.4–44.3million propagation calls; all letters are used.
+Stronger all-but1/2/4/8-active-swap controls solve16/16 at the root in.105–1.546s.
+New eager chronological decks and lazy bidirectional card paths add no new
+propagation machinery; unqueried swaps/Q use identity/exact matching completion.
+Four fresh EN/four FI cases: S+reads, S-only, reads-only, nothing each0/8
+keys/exact texts at120s/case; paired lazy S/read0/8 at30s. All UNKNOWN,0leaves.
+144final finite checks,32unused-entry controls and10distinct full-size supplied-key
+cases pass; fresh key verification.00104–.00310s. No partial/wrong-crib runs or
+runnable gate draft: known-plaintext recovery prerequisite fails. No gate credit.
+Research ends 2026-10-26T20:52:34.297509+00:00 at 5014.286 awake seconds;
+closeout stays inside the same4hcap. All writes/temp/cache repository-local;
+historical/frozen pins and owner gate preserved. No Eye read/hash/fit, private
+fixture/historical answers/game/saves/login/download/install/contact/external
+research post/other-process intervention/settings/power or event logs. No SIGNAL.
+Report: notes/NEAR_CLASS_FORWARD_SOLVER_20261026.md; compact receipts under
+results/near_class_forward_solver_20261026/. Finish checks/artifact budget/commit/push.
+Single proposed NEXT: Test identity-versus-swap activity branching in the existing propagator on fresh synthetic cases with S and read sites supplied.
+Requires new direction; do not start it here. Suppression counter stays retired.
+
 # Completed: near-class composed-action solver, October 26, 2026.
 
 Owner/orchestrator Tier1; start17:16:50UTC, four-hour measured awake cap.

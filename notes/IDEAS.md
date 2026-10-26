@@ -1,3 +1,26 @@
+On October 26, we rebuilt the solver in two ways that follow cards through fresh simulated English and Finnish messages.
+A swap can leave the next symbol unchanged while changing later symbols, so the proposed shortcut does not remove most choices.
+Every fresh recovery attempt timed out, even when the common shuffle and read positions were supplied, although complete supplied keys were checked in milliseconds.
+The earlier solvers succeeded when most letter swaps were supplied, which points to several unknown actions interacting rather than unused letters alone.
+No Eye input was read, and the next proposed task tests whether first choosing which letters swap cards helps the existing solver.
+
+## Near-class forward solver — October 26
+
+Owner/orchestrator Tier 1; conservative start19:29:00UTC, cap14,400 measured awake seconds including closeout. [Report](NEAR_CLASS_FORWARD_SOLVER_20261026.md), [protocol](../results/near_class_forward_solver_20261026/PROTOCOL.json), [summary](../results/near_class_forward_solver_20261026/SUMMARY.json). One agent, no subagents; fresh synthetic inputs only. No Eye read/hash/fit, recovery-gate credit, new cipher SIGNAL or Tier 2 promotion. Frozen source/binary/controller and historical sources/receipts stay unchanged.
+
+| Tier 1 hypothesis | Expected observation / test | Verdict / numerical line |
+| --- | --- | --- |
+| Supplied S and reads make each new letter swap nearly determined. | Derive the next-output equation, replay first uses under true earlier decks, and give a legal finite counterexample. | **NOTHING for the claimed near-trivial inference:** only1/27EN and1/30FI first uses force a swap; the others retain3,296/3,293legal choices. A six-card pair agrees for two outputs then differs at the third. |
+| Earlier controls fail only because they insist on unused key entries. | Instrument both historical solvers on two new S/read controls, then release1/2/4/8active swaps with every other component supplied. | **UNCLEAR as the sole diagnosis:**4/4UNKNOWN at30s,0leaves,14.4–44.3million propagation calls; every letter used. Stronger release controls16/16SAT at the root in.105–1.546s. Coupled unknown actions plus representation cost dominate. |
+| Exact chronological branching enables full known-plaintext recovery with S supplied. | Eight fresh paired EN/FI cases, eager S+reads and S-only rungs,120s/case; paired lazy S/read alternative30s/case. | **NOTHING for these solvers; UNKNOWN for model exclusion:**0/8on both eager rungs;0/8paired lazy; all time out before a complete-key leaf. |
+| Lazy card trajectories recover unknown S. | Fill Q and swap queries only as needed, reads-only and nothing-supplied rungs,120s/case. | **NOTHING for this solver:**0/8keys/exact texts on each rung; all UNKNOWN. |
+| Unused key components can be completed without enumerating all entries. | Identity for unqueried swaps, exact Q matching, legal unused-read completion; finite all-key comparisons and independent physical replay. | **CALIBRATION PASS:**144/144final finite tests;32/32unused-entry controls;10distinct full-size supplied-key cases pass both modes, fresh-case verification.00104–.00310s. |
+| A practical crib attack and frozen gate can now be prepared. | Reach reliable rung d, then opening/32/64/96 cribs and plausible wrong openings. | **UNCLEAR / NOT REACHED:**prerequisite fails; no partial/wrong-crib run or runnable gate draft. No Eye access or gate credit. |
+
+Numerical line: **32primary full-plaintext rung runs plus8paired alternatives;0recovered full-size keys or exact texts;0Eye reads/hashes/fits;0gate credit.** Research ends 2026-10-26T20:52:34.297509+00:00 at 5014.286 awake seconds. At120s per complete candidate,1,000attempts cost33.3serial worker-hours /100,000cost138.9worker-days, with no established success rate; this is not measured opening-crib throughput. No download/install/private fixture/historical answer/game/saves/login/contact/external research post/other-process intervention/settings/power or event logs. **NEXT:** Test identity-versus-swap activity branching in the existing propagator on fresh synthetic cases with S and read sites supplied. New direction required; do not start it here. The suppression counter stays retired.
+
+## Previous daily summary: composed actions
+
 On October 26, we tested a solver that combines repeated letter moves and learns from failed guesses on fresh simulated English and Finnish messages.
 It checked all ten message sets quickly when given complete keys, but recovered none of eight keys when only the full text was supplied.
 None of the four partial-text grids recovered a complete message, and seven of eight plausible wrong openings stayed unresolved.
