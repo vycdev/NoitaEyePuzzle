@@ -11,6 +11,33 @@ planted cases; seal outputs before revealing answers. Passing the gate authorize
 run on the eyes under the same frozen settings. All other rules, including the standing owner
 authorization below, still apply.
 
+# Completed: near-class direct propagator, October 26, 2026.
+
+Owner/orchestrator Tier1; start15:54:26UTC, four-hour measured awake cap.
+Compiled direct inverse-action partial permutations replace symbolic lookups;
+10/10 full-size supplied-key controls pass in.126-.275s /10,270characters.
+Eight fresh complete-plaintext cases recover0keys at240s each;
+1,920.017native awake seconds /121,659nodes. Opening/32/64/96 known-character
+partial grids each recover0/8keys at120s/case;3,840.126native awake seconds.
+Prefix domains propagate; full latent suffixes are checked at complete-key leaves.
+Certified full-ciphertext key lower bounds are not exhaustive counts.
+Stronger token-oracle continuation is0/1/5/7of8exact atopening/32/64/96;
+all32outputs sealed first, no cipher-recovery or gate credit. Plausible wrong
+openings8/8UNKNOWN at30s;reset conflicts8/8UNSAT in.0030-.4229s;
+8renamed-letter full witnesses pass. Six component probes cap at30s;
+separate diagonal-first development probes0/2keys at60s, no regrading.
+Tiny finite oracles /512full-size row-domain audits /input seed replay pass.
+Research ends17:11:15UTC at4,609.138awake seconds;closeout within same4hcap.
+No Eye input read/hash/fit, private fixture/historical answer, game/saves/login,
+install/download/contact/external research post, unrelated-process intervention,
+settings or power/event logs. All task/temp/cache writes repository-local;
+historical sources/receipts and exact-plaintext gate stay unchanged. No SIGNAL.
+Report: notes/NEAR_CLASS_PROPAGATOR_20261026.md; compact receipts under
+results/near_class_propagator_20261026/. Finish checks/artifact budget/commit/push.
+Single proposed NEXT: build composed per-letter action tables with permutation
+matching and conflict learning, first on fresh supplied-Q/read synthetic controls.
+Requires new direction; do not start it. Suppression counter remains retired.
+
 # Completed: near-class crib feasibility, October 25–26, 2026.
 
 Owner/orchestrator Tier1; start October25 21:27:46UTC; four-hour measured awake cap.
