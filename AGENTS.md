@@ -11,6 +11,30 @@ planted cases; seal outputs before revealing answers. Passing the gate authorize
 run on the eyes under the same frozen settings. All other rules, including the standing owner
 authorization below, still apply.
 
+# Completed: ring assignment solver, October 27, 2026.
+
+Owner/orchestrator Tier1; conservative start18:31:00UTC, four-hour measured awake cap;
+first identifiability/language stage under60minutes. Fresh4EN4FI supplied phi/bank
+and phi-only: full coverage admits different legal site sequences; joint language
+search recovers0/0of8exact texts, 0/0of8exact unnamed outputs.
+Hungarian exact phi with X supplied:0/8exact, 30–47/83correct;
+wrong selected pure scores exceed planted in8/8. Unknown alternating exact
+assignment/cycleDP+pureCP start:0/8exact phi; finalcoverage
+81.11–99.81%, 0/8exact plaintext (EN0/4,FI0/4).
+Eight no-double/eight generic multi-cycle controls use identical unknown pipeline;
+finite coverage/LM distributions only, no selected threshold or owner-gate credit.
+120paired tiny exhaustive checks,24seed-replayed packets,8full-key controls and
+independent physical re-encryption pass; all historical/frozen pins preserved.
+No Eye read/hash/fit, private fixture/historical answer/game/saves/login/download/
+install/contact/external post/other-process intervention/settings/power or event logs.
+All task/temp/cache writes repository-local; exact-plaintext owner gate unchanged.
+Not gate-ready; no gate draft/run or new cipher SIGNAL/Tier2 promotion.
+Report:notes/RING_ASSIGNMENT_SOLVER_20261027.md; compact receipts under
+results/ring_assignment_solver_20261027/. Finish map/tests/artifact budget/commit/push.
+Single proposed NEXT: Test whether the planted source and key priors identify
+the correct token sequence among full-coverage swap alternatives, with coordinates
+and readers supplied. Requires new direction; do not start here. Suppression counter stays retired.
+
 # Completed: ring coverage solver, October 27, 2026.
 
 Owner/orchestrator Tier1; conservative start17:04:00UTC, four-hour measured awake cap.

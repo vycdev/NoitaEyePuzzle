@@ -1,3 +1,25 @@
+On October 27, we tested language-aware swap search and exact assignment of ring coordinates on fresh simulations.
+Full coverage allowed different read-site sequences; language refinement recovered 0/8 exact texts with coordinates and readers supplied, and 0/8 with coordinates alone.
+The assignment method recovered 0/8 coordinate maps with readers supplied and 0/8 with nothing supplied; the end-to-end unknown pipeline recovered 0/8 exact texts.
+Matched random and multi-cycle controls measured finite coverage and language-score gaps; no Eye input was read or fitted and the method is not gate-ready.
+The next proposed task tests whether the planted source and key priors distinguish the correct token sequence among full-coverage swap alternatives with coordinates and readers supplied.
+
+## Ring assignment solver — October 27
+
+Owner/orchestrator Tier1; conservative start18:31:00UTC, four-hour measured awake cap including closeout; first stage capped at60minutes. [Report](RING_ASSIGNMENT_SOLVER_20261027.md), [compact summary](../results/ring_assignment_solver_20261027/COMPACT_SUMMARY.json), [reproduction](../results/ring_assignment_solver_20261027/REPRODUCE.md). One agent/no subagents. Synthetic only; historical sources/receipts and owner exact-plaintext gate preserved. No Eye read/hash/fit, Tier2 promotion, new cipher SIGNAL or gate credit.
+
+| Tier1 hypothesis | Expected observation /test | Verdict /numerical line |
+| --- | --- | --- |
+| Language identifies the full-coverage swap alternatives. | Fresh4EN4FI supplied phi/bank and phi-only;300scoverage,30snaming,180sjoint50hits+4gram search, both cohorts sealed before reveal. | **NOTHING for reliable exact recovery /AMBIGUITY:**a/b exact texts 0/0of8; full coverage 8/8of8; exact unnamed 0/0of8. Different valid site sequences and wrong higher-LM names distinguish coverage from plaintext. |
+| Exact Hungarian assignment recovers phi with bank X supplied. | w(t)=exp(−t/25); exact83label assignment with gaugephi(0)=0; then same physical pipeline with recovered phi/X frozen. | **CALIBRATION /OBJECTIVE GAP:**0/8exact phi, 30–47/83correct; 8/8wrong selected pure scores exceed true; 0/8exact text. |
+| Alternating exact phi/X steps bootstrap an unknown disturbed key. | Hungarian +exact cardinality independent-cycle DP,60srandom restarts, first pure CP start;300scoverage+30scomplete naming+180sjoint. | **NOTHING for recovery /UNKNOWN for exclusion:**0/8exact phi; coverage 81.11–99.81%; 0/8exact texts (EN0/4,FI0/4). |
+| Identical null pipeline separates true single cycles. |8no-double random+8generic multi-cycle near-class plants, identical lengths/opening tree, initializer/search caps/objective and selection; per-language final coverage/LM distributions. | **CALIBRATION ONLY:**random72.93–78.19%,generic74.78–82.38%coverage; see per-language LM ranges. No valid-text threshold selected, population exclusion or owner-gate credit. |
+| Component search and initializer are correctly implemented. | Exhaustive tiny assignment/DP oracles, seed replay, explicit moving ring and ordinary physical re-encryption, supplied-key controls. | **CALIBRATION PASS:**120paired finite tests/zeroerror;24packets/24,648characters;8full-key controls; all frozen/historical pins unchanged. |
+
+Checkpoint6568.113awake seconds; closeout remains within same4hcap. All task/temp/cache writes repository-local; no install/download/private fixture/historical answer/game/saves/login/contact/external post/other-process intervention/settings/power or event logs. **NOT GATE-READY:**no gate drafted/run. **NEXT:** Test whether the planted source and key priors identify the correct token sequence among full-coverage swap alternatives, with coordinates and readers supplied. Requires new direction; not started here. Suppression counter stays retired.
+
+## Previous daily summary: ring coverage
+
 On October 27, we verified that the changing-card model is exactly a ring that advances before applying each read site's swap.
 With the starting coordinates supplied, all eight plants reached full coverage, but most valid token sequences differed slightly from the planted text.
 With nothing supplied, the solver reached 69.3 to 79.1 percent coverage and recovered 0 of eight complete plaintexts.
