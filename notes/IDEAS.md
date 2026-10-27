@@ -1,3 +1,27 @@
+On October 27, we separated the cycle coordinates from the names of letters on fresh simulated messages.
+The exact clean model recovered seven of eight coordinate maps, but random source edits left rare letter names unresolved; unedited controls recovered five of eight complete texts.
+With changing swaps, coordinate and letter fitting reached 14.2 percent character accuracy, falling from about 20 percent near reset to about 10 percent after one hundred characters.
+Neither repair pass recovered a complete message, and random controls sometimes scored better as language despite lower concentration.
+No Eye input was read or fitted, and the next proposed task models disturbed-card likelihood with the read bank supplied on fresh simulations.
+
+## Progressive decomposition — October 27
+
+Owner/orchestrator Tier1; conservative start **15:59:00 UTC**, four-hour measured awake cap including closeout. [Report](PROGRESSIVE_DECOMPOSITION_20261027.md), [summary](../results/progressive_decomposition_20261027/SUMMARY.json), [reproduction](../results/progressive_decomposition_20261027/REPRODUCE.md). One agent, no subagents; fresh synthetic data only. No Eye read/hash/fit, gate credit, new cipher SIGNAL or Tier2 promotion. Historical sources/receipts and exact-plaintext owner gate preserved.
+
+| Tier1 hypothesis | Expected observation / test | Verdict / numerical line |
+| --- | --- | --- |
+| Concentration separates clean coordinates from letter naming. |8fresh pure plants,4EN4FI;16replica coverage tempering60s and exact phi/bank constraints120s. | **CALIBRATION:**tempering3/8exact phi, exact model7/8 in.351–.637s; all1,027positions/case in trueX. Six selected phi unique, two admit alternatives. |
+| Ordinary substitution naming reaches exact edited-source plaintext. |Independent60s4gram naming, no crib; compare planted and selected scores and physical reencryption. | **NOTHING for exact recovery:**0/8exact,8,052/8,216=98.00%; seven correct-coordinate outputs beat true letter naming under LM, eighth has alternate phi. All8selected clean keys reencrypt. |
+| Pure failure is entirely search failure. |Separately frozen8unedited natural-window controls with same geometry/books. | **NOTHING for sole-search diagnosis:**5/8exact phi and5/8exact texts (EN3/4,FI2/4),98.73%characters; three remaining coordinate ambiguities. Source edits/naming objective and coordinate ambiguity distinguished. |
+| Robust concentration identifies noisy single83cycle coordinates. |8fresh half-active one-swap plants; early-weighted concentration60s + robust CP240s. | **UNCLEAR / OBJECTIVE GAP:**0/8exact phi; A9–52/83 andCP9–55/83sites correct. All8legal A fits outscore planted coordinates; CP coverage74.49–82.86%, no optimality or physical-key claim. |
+| Separate noisy naming yields high plaintext accuracy. |Fixed CP→B60s; separately declared all-context50%noise LM diagnostic. | **NOTHING for high recovery:**0/8exact; best fixed pipeline14.17%projected,21.94%before/12.83%after divergence; reset0–19=20.21%,t≥100=9.79%. Best individual483/1,027=47.03% in later channel diagnostic; no per-case oracle combination. |
+| Global repeated-action replay repairs residual errors. |New legal physical decoder/search; two240s/case passes from A/B thenCP/B; all occurrences replayed; independent physical audit. | **NOTHING for this search:**0/8exact/valid in each pass; first9.35%, final15.45%; best530/1,027=51.61%. Eight supplied-full-key controls pass8,216chars. Two true-start120s diagnostics remain nonexact; components mutable, not fixed-oracle rungs. |
+| Matched nulls give a recovery decision threshold. |8random no-double exact-opening-tree nulls, same A/CP/B/channel settings; per-case concentration and LM distributions. | **CALIBRATION ONLY:**Acoverage64.36–69.52%null versus71.67–80.33%plants; posthoccut.71 gives8/8plants,0/8null flags. Projected ngrams can favor nulls; no readable-text threshold/gate. Clean exact model rejects8/8nulls. |
+
+Research checkpoint **3287.318 awake seconds**; closeout remains under the same4hcap. All writes/temp/cache repository-local; no installation/download, private fixture/historical answer, game/saves/login/contact/external research post, other-process intervention, settings or power/event logs. **NEXT:** Develop a disturbance-aware coordinate likelihood on fresh near-class plants with the read bank supplied. New direction required; not started here. Suppression counter stays retired.
+
+## Previous daily summary: lag83 and progressive form
+
 On October 27, we checked whether symbols repeated eighty-three positions apart support a cycle through all eighty-three cards.
 The twenty-six pairs reduce to twenty-one carrier relations, leaving a weak secondary lead that depends on how shared openings are treated.
 The real messages have fewer adjacent-column matches than chance, but they remain within the simulated changing-card model’s range.

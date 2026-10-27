@@ -11,6 +11,34 @@ planted cases; seal outputs before revealing answers. Passing the gate authorize
 run on the eyes under the same frozen settings. All other rules, including the standing owner
 authorization below, still apply.
 
+# Completed: progressive decomposition, October 27, 2026.
+
+Owner/orchestrator Tier1; conservative start15:59:00UTC, four-hour measured awake cap.
+Fresh pure4EN4FI: concentration tempering3/8exact phi; exact independent-bank
+constraints7/8 in.351–.637s, all positions in trueX; six selected phi unique,
+two admit alternatives. Separate naming0/8exact,98.00%characters; seven
+correct-coordinate wrong rare-name fits outscore true names. Unedited natural
+controls5/8exact phi/text,98.73%characters. Pure exact coordinates revealed
+before fixed-source tempering companion; no tuning/regrading, no gate credit.
+Fresh half-active83cycle4EN4FI: robust CP0/8exact phi,9–55/83correct sites;
+all8Aconcentration fits outscore planted coordinates. Best fixed CP/name
+pipeline14.17%projected,21.94%before/12.83%after divergence; resetfirst20
+20.21%,after1009.79%. Best repaired individual51.61%; no high-accuracy gate draft.
+Global repeated-action physical repair two240s/case passes each0/8exact/valid;
+first9.35%, final15.45%. Eight full-key controls pass; two true-start
+diagnostics are not fixed-component rungs. Eight matched no-double nulls have
+lower Acoverage64.36–69.52% versus71.67–80.33%; projected ngrams may favor
+nulls. Posthoc.71coverage cut needs fresh validation, supplies no cipher SIGNAL.
+Research checkpoint3287.318awake seconds; closeout under same4hcap.
+All writes/temp/cache repository-local; no Eye read/hash/fit, private fixture/
+historical answer/game/saves/login/download/install/contact/external research
+post/other-process intervention/settings/power or event logs. Historical pins
+and owner exact-plaintext gate preserved; no new Tier2 or recovery-gate credit.
+Report: notes/PROGRESSIVE_DECOMPOSITION_20261027.md; compact receipts under
+results/progressive_decomposition_20261027/. Finish map/tests/artifact budget/
+commit/push. Single proposed NEXT: Develop a disturbance-aware coordinate likelihood on fresh near-class plants with the read bank supplied.
+Requires new direction; do not start here. Suppression counter stays retired.
+
 # Completed: lag83 and progressive form, October 27, 2026.
 
 Owner/orchestrator Tier1; start15:25:50UTC, four-hour measured awake cap.

@@ -1,5 +1,9 @@
 # Noita Eye Messages
 
+**Unsolved; pure coordinate recovery works, noisy plaintext recovery remains weak.** The [progressive decomposition report](notes/PROGRESSIVE_DECOMPOSITION_20261027.md) recovers7of8pure coordinate maps with exact constraints. The edited-source pure texts reach98.00%characters but0exact; unedited natural controls recover5of8texts. The near-class coordinate/naming pipeline reaches14.17%projected accuracy, falling from20.21%near reset to9.79%after100characters. Two physical repair passes each recover0of8exact/valid texts (final15.45%). Random controls have lower concentration but can score better as projected language. No Eye input is read, hashed or fitted, no gate is passed/drafted, and no family is excluded. Next proposed task: Develop a disturbance-aware coordinate likelihood on fresh near-class plants with the read bank supplied.
+
+## Earlier October27 lag83 audit
+
 **Unsolved; lag 83 is a weak secondary lead.** The [October 27 audit](notes/LAG83_AND_PROGRESSIVE_FORM_20261027.md) reduces 26 pairs to 21 carrier relations. The secondary single-lag p is .00415, or .02991 after merging aliases; including shared openings gives .37134, and the original corrected screen remains .17554. Adjacent-column coincidences remain compatible with both planted near-class shuffle priors. A frozen synthetic progressive search reaches 0 of 8 exact plaintexts and 9.01% projected character accuracy; it also fails clean development controls, so this is no family exclusion. No Eye key fit, readable Eye text or gate credit. Next proposed task: recover cycle coordinates separately from letter names on fresh pure-progressive synthetic controls, after new direction.
 
 ## Earlier October 26–27 cycle view
