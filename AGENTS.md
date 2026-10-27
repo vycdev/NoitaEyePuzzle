@@ -11,6 +11,33 @@ planted cases; seal outputs before revealing answers. Passing the gate authorize
 run on the eyes under the same frozen settings. All other rules, including the standing owner
 authorization below, still apply.
 
+# Completed: near-class cycle view, October 26–27, 2026.
+
+Owner/orchestrator Tier1; startOctober26 21:02:34UTC, four-hour measured awake cap.
+Cycle equations pass16full-size cases/41,441clean comparisons, but different
+readers add offsets and cross-body equations need both clean reset paths.
+Frozen max-lag screen detects63/64generic-S and54/64single83-cycle plants;
+top true cycle39/64and17/64;0/32null flags. Sole Eye score:top83/49/16,
+corrected p=.175537109375; no lag foothold. Generic-law non-detection1/64,
+95%interval.28–8.33%, conditional on the frozen books/source/key prior.
+Supplied S/read full-plaintext rung1/8, oneFI equivalent key in.070s;
+nothing-supplied0/8on a new frozen cohort after a dtype-only fix;
+old unknown rung3UNKNOWN/1estimator error/4not-run preserved without regrading.
+Respective120s/240s caps. Repeated-letter effects make the discrepancy proposal
+incomplete:4/400tiny plants have no admitted root move; a six-card one-unknown
+active-swap witness passes while search exhausts at root. Approximate cycle
+coordinates plus bounded Q/read repairs do not give a decoder. No partial or
+wrong-opening runs; no gate credit, actual key fit, readable text or SIGNAL.
+About17.15hours wall-minus-awake gap crosses intoOctober27; causeUNKNOWN,
+no power/event-log audit; same awake caps and frozen run continue. All writes,
+temp/cache repository-local; historical sources/receipts and owner gate unchanged.
+No private fixture/historical answer/game/saves/login/download/install/contact/
+external research post/other-process intervention/settings/power or event logs.
+Report: notes/NEAR_CLASS_CYCLE_VIEW_20261026.md; compact results under
+results/near_class_cycle_view_20261026/. Finish checks/artifact budget/commit/push.
+Single proposed NEXT: Build swap explanations that account for every repeated occurrence of a letter, starting with the six-card one-unknown-swap counterexample.
+Requires new direction; do not start it here. Suppression counter stays retired.
+
 # Completed: near-class forward solver, October 26, 2026.
 
 Owner/orchestrator Tier1; conservative start19:29:00UTC, four-hour measured awake cap.

@@ -1,3 +1,26 @@
+On October 26 and 27, we tested whether repeated symbols reveal the lengths of cycles in a nearly shared shuffle.
+The new screen usually detected the simulated English and Finnish examples, but the real messages had no repeat spacing that passed the corrected test.
+The cycle equation held when cards were not swapped, while repeated letters exposed a gap in the proposed way of explaining mistakes.
+One case with the shuffle and read positions supplied was recovered quickly, but the remaining cases stayed unresolved and no readable Eye text appeared.
+The next proposed task is to handle every occurrence of a repeated letter when generating swap explanations.
+
+## Near-class cycle view — October 26–27
+
+Owner/orchestrator Tier 1; start October26 21:02:34UTC, four-hour measured awake cap including closeout. [Report](NEAR_CLASS_CYCLE_VIEW_20261026.md), [ciphertext-screen protocol](../results/near_class_cycle_view_20261026/PART_A_PROTOCOL.json), [solver protocol](../results/near_class_cycle_view_20261026/PART_B_PROTOCOL.json). A roughly17.15-hour wall-minus-awake gap crosses into October27; cause UNKNOWN, no power/event logs. One agent, no subagents. Historical pins and exact-plaintext gate unchanged; no Eye key fit, readable plaintext, new cipher SIGNAL or gate credit.
+
+| Tier 1 hypothesis | Expected observation / test | Verdict / numerical line |
+| --- | --- | --- |
+| Clean card returns follow the common permutation's cycles. | Physical-deck replay with tracked disturbances; same-letter cycle multiples and clean cross-reset equations. | **CALIBRATION PASS:**16 fresh full-size cases /16,432characters /41,441equations; clean20/50-step windows77.31%/53.47%. Different readers carry offsets; cross-body paths must both be clean since reset. |
+| Cycle-lag excess identifies the frozen near-class source/key law. | Max studentized repeat count at L and2L, L2..83; exact bigram/frequency/no-double/opening-tree Euler null; alpha.01,128plants. | **CALIBRATION PASS / LIMITED IDENTIFICATION:**generic31/32EN+32/32FI;83-cycle28/32EN+26/32FI. Top lag equals a true read-cycle length39/64generic,17/64single83;0/32null flags. |
+| The eyes show a usable cycle-length candidate. | Freeze before the sole Eye statistic;8,191surrogates; all shared-opening endpoints excluded. | **NOTHING at the frozen threshold:**top83/49/16; corrected p=.175537109375. Generic-law non-detection1/64,95%interval.28–8.33%; conditional source/key evidence, not family exclusion. |
+| Mismatch explanations recover unknown swaps quickly with S and reads supplied. | Eight fresh full-plaintext English/Finnish cases,120awake seconds each. | **UNCLEAR / NOT RELIABLE:**1/8, one Finnish case solves in.070s, seven hit time/memory caps; times0.070–120.002s. Four of400tiny plants have no admitted root proposal; one-active-letter counterexample proves the proposal family incomplete. |
+| Robust cycle coordinates followed by discrepancy repairs recover an entirely unknown key. | Eight separately frozen fresh cases after a dtype-only correction;20s coordinate bound within240s total,<=8Q-pair and30read repairs. | **NOTHING for this solver:**0/8, times105.416–240.001s; initial Q48–68/83correct. All16original/corrected full-key witnesses pass. Original unknown rung:3UNKNOWN/1estimator error/4not run, preserved without regrading. |
+| Partial cribs and wrong-opening rejection become practical. | Openings/32/64/96 only after reliable full-known-plaintext recovery. | **UNCLEAR / NOT REACHED:**prerequisite fails; no partial/wrong-crib run, actual key fit or recovery-gate credit. |
+
+Numerical line: **128power packets;32null controls;one frozen Eye score;19fresh native full-plaintext search runs across16cases;1supplied-component equivalent key/exact text,0nothing-supplied successes.** The interrupted initializer error is retained separately. Four tiny exact Euler spaces /48,000draws,32original full-key controls,16fresh full-key witnesses,128+8+8input replays and unchanged original/repaired frozen pins. No private fixture/historical answer/game/saves/login/download/install/contact/external research post/other-process intervention/settings/power or event logs. All writes/temp/cache repository-local. **NEXT:** Build swap explanations that account for every repeated occurrence of a letter, starting with the six-card one-unknown-swap counterexample. Requires new direction; do not start it here. Suppression counter stays retired.
+
+## Previous daily summary: forward solver
+
 On October 26, we rebuilt the solver in two ways that follow cards through fresh simulated English and Finnish messages.
 A swap can leave the next symbol unchanged while changing later symbols, so the proposed shortcut does not remove most choices.
 Every fresh recovery attempt timed out, even when the common shuffle and read positions were supplied, although complete supplied keys were checked in milliseconds.
