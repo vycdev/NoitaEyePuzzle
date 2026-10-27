@@ -1,3 +1,28 @@
+On October 27, fresh synthetic ring plants admitted 98,014 certified ciphertext-equivalent plaintext sequences in total; global class counts remain lower bounds.
+Seven of eight retain ambiguity at the planted active count, and fresh exact-half controls also retain it in seven of eight; differences are sparse but spread across many positions.
+Fourgram/eightgram selection recovered 0/8 exact texts; a blinded neural semantic shortlist judge recovered 3/8, with no full-class neural likelihood claim.
+We folded marathon 3's 20 rows and marathon 4's 12 rows into this ledger; neither side run produced readable text or a new cipher SIGNAL.
+Exact uniqueness fails, but a 75% recovery ceiling is unproved; the owner gate is unchanged and the next task would bound optimal recovery from equivalent pairs.
+
+## Ring plaintext identifiability — October 27
+
+Owner/orchestrator Tier 1; conservative start 20:23 UTC, three-hour measured awake cap. Synthetic only; no Eye read/hash/fit, owner-gate change/credit, new cipher SIGNAL or Tier 2 promotion. [Report](RING_PLAINTEXT_IDENTIFIABILITY_20261027.md), [summary](../results/ring_plaintext_identifiability_20261027/SUMMARY.json), [counterexamples](../results/ring_plaintext_identifiability_20261027/COUNTEREXAMPLES.json).
+
+| Tier 1 hypothesis | Expected observation / test | Verdict / numerical line |
+| --- | --- | --- |
+| Full-coverage alternatives differ only by unused keys. | Exhaust all single-action legal fibers; exact deterministic paired slice; explicit nine-body physical re-encryption with coordinates/bank/names supplied. | **NOTHING for uniqueness / CERTIFIED AMBIGUITY:**1,443–20,198 distinct token sequences/case;98,014 total;1–17 changed characters each; unrestricted 120 ssearches cap 0 leaves, so counts are lower bounds. |
+| Fixing half activity removes the plaintext alternatives. | Historical Bernoulli.5, conditioned planted count/mask, plus separately frozen 4 English and 4 Finnishexact-floor-half controls. | **NOTHING for uniqueness:**main 7/8 same-count and 6/8 same-mask ambiguous; exact-half 7/8 count and 6/8 mask ambiguous. Independent bank/single swap/repeated-action consistency all enforced. |
+| Language or source priors uniquely identify the planted text. | Unchangedfour-gram, fixedeight-gram, stored-key prior and actual-root Poisson-channel oracle; full sampled classes. | **NOTHING for reliable exact selection:**four-gram 0/8,eight-gram 0/8; source oracle 0/8 unique, three ties/five strictly worse plants. All 98,014 main alternatives have positive source support. |
+| A strong neural reader selects the correct text. | Current Codex semantic judge; shuffled 2–4 option oracle shortlists; choices sealed before mapping reveal. | **LIMITED CALIBRATION:**3/8 exact (EN 3/4,FI 0/4); no neural likelihood ranking of full class or recovery-gate credit. |
+| Sparse differences prove only a few globally ambiguous positions. | Exact Hamming/Levenshtein and union of changed body/time sites. | **NOTHING for global near-uniqueness:**1–17 changes/alternative but 86–265 positions across each sampled class; full class unenumerated. |
+| Noninjectivity proves the 3-of-4 gate impossible for any solver. | Separate strict inverse uniqueness from prior-weighted statistical recovery probability. | **UNCLEAR / NOT PROVED:**legal different positive-probability texts prove no universal exact inverse, not a Bayes success ceiling below 75%. Owner proposal:98% plus certified same-component swap-equivalence, exact re-encryption and matched unreadable nulls, requiring a new freeze/owner decision. |
+
+All historical pins/AGENTS.mdpreserved; compact results and ignored generated manifests retained. The two pending marathon files were removed after integration. **NEXT:** Derive a Bayes-optimal exact-recovery bound from disjoint equivalent-plaintext pairs on fresh synthetic plants. Requires new direction; not started here.
+
+## Previous daily summary: ring assignment and merged side runs
+
+The two merged side marathons have now been folded into this ledger: marathon 3 ran twenty screens (one retained as UNCLEAR after dependence checks), and marathon 4 ran twelve screens, all NOTHING. Neither found a readable message or new cipher SIGNAL.
+
 On October 27, we tested language-aware swap search and exact assignment of ring coordinates on fresh simulations.
 Full coverage allowed different read-site sequences; language refinement recovered 0/8 exact texts with coordinates and readers supplied, and 0/8 with coordinates alone.
 The assignment method recovered 0/8 coordinate maps with readers supplied and 0/8 with nothing supplied; the end-to-end unknown pipeline recovered 0/8 exact texts.
@@ -7759,3 +7784,59 @@ This is a specialization of the existing affine theorem, not a new cipher lead.
 Old trial outputs stay intact with an interpretation correction. The Kalevala
 batch skips this30-rank slice; complete82, changing rank masks, interior insertion
 and XGAK are outside its scope. No null, independent review or map entry.
+
+
+## Integrated side marathon 3 — October 27
+
+Thirty ideas from six viewpoints led to twenty short tests, with no readable message or confirmed structural break. The results narrow only the stated small recipes and statistical screens; the plaintext recovery gate remains unchanged.
+
+| Tier1 hypothesis | Expected observation / test | Verdict / numerical line |
+| --- | --- | --- |
+| The time-reversed bodies have an overlooked structural anomaly. | Unchanged 248-feature battery on reversed c1 streams; identically transformed Euler controls. | NOTHING: p=0.0126953; Bonferroni20=0.253906; {"features":248,"streams":9,"winning_feature":"isomorphs:max_length_strength3","zero_variance_columns":37} |
+| Paired E/W sheets form one continuous stream. | 248 features on EW and WE concatenations plus E5; identical dependent construction in every null. | NOTHING: p=0.0185547; Bonferroni20=0.371094; {"features":248,"streams":9,"winning_feature":"isomorphs:count5","zero_variance_columns":34} |
+| The lag83 excess is localized to particular message pairs. | Pair-count concentration conditional on total carrier count; Euler matched null. | NOTHING: p=0.697266; Bonferroni20=1; {"total":26,"pair_counts":{"east2/west4":1,"east2/west3":1,"west3/east4":2,"east1/east3":3,"west1/east3":2,"east2/east4":2,"west4/east5":1,"west2/west3":1,"west4/west4":2,"east2/west2":1,"west2/east4":1,"west2/east3":1,"west1/west3":2,"west3/east5":1,"east3/east3":1,"east3/east4":1,"east3/west4":1,"west2/east5":1,"east3/west3":1}} |
+| The common cipher clock is anchored at the ends. | Right-aligned cross-sheet repeat spectrum at offsets0..83; max standardized statistic versus Euler. | NOTHING: p=0.676758; Bonferroni20=1; {"zero_rate":0.014896988906497623,"columns":84} |
+| The nine lengths or their differences spell an instruction. | Literal A1Z26 lengths, lengths minus83, signed/absolute adjacent differences; retain invalids; length-order null. | NOTHING: p=1; Bonferroni20=1; {"complete":0} |
+| Header values encode the message length. | Maximum absolute rank correlation of length with c0, header sum, and header sum mod83; permute lengths. | NOTHING: p=0.224609; Bonferroni20=1; {"correlations":[0.18333333333333332,0.15,0.05]} |
+| Joining native partners completes a repeated phrase across the seam. | Longest seam-crossing literal motif4..12 also occurring away from that seam; Euler null. | NOTHING: p=1; Bonferroni20=1; {"max_length":0,"witness":null} |
+| The header sets a ring-clock offset. | Use literal +/-c0 clock offsets and compare same-clock label collision rate to zero offset; common-label null. | NOTHING: p=0.686523; Bonferroni20=1; {"baseline":0.026913099870298315,"offsets":[50,80,36,76,63,34,27,77,33]} |
+| The first body glyph sets the ring-clock offset. | Use literal +/-c16 clock offsets outside shared openings; common-label null. | NOTHING: p=0.80957; Bonferroni20=1; {"baseline":0.026913099870298315,"offsets":[81,81,81,32,60,37,68,68,68]} |
+| Lag83 carriers are tied to physical packet seams. | Carrier endpoints within one event of a26-trigram seam; independent uniform seam-phase nulls. | NOTHING: p=1; Bonferroni20=1; {"endpoints":52,"near_seam":6} |
+| Four consecutive labels preserve a small projective invariant. | F83 cross-ratio collision concentration, zero denominators retained as a separate value; common-label null. | NOTHING: p=0.173828; Bonferroni20=1; {"quadruples":849,"denominator_zero":9,"distinct":83} |
+| Labels occupy hidden small clock classes. | Label/time mutual information at periods2..13 after shared openings; whole-menu Euler null. | NOTHING: p=0.0820312; Bonferroni20=1; {"periods":[2,3,4,5,6,7,8,9,10,11,12,13]} |
+| Lag83 carriers have a consistent east-to-west direction. | Maximum absolute signed orientation imbalance across native E/W pairs; Euler null. | NOTHING: p=1; Bonferroni20=1; {"native_pair_signed_counts":[[0,0],[0,1],[0,1],[0,0]]} |
+| Paired sheets balance each others card inventories. | Centered83-bin histogram covariance in four native pairs; random role matching null. | NOTHING: p=0.106445; Bonferroni20=1; {"mean_centered_covariance":0.0012598508684406623,"pair_values":[0.004154549231408392,0.0016316977897911755,-0.00148804584730105,0.0007412022998641315],"pairs":[[0,1],[2,3],[4,5],[6,7]]} |
+| East and west bodies use opposite time directions. | Reverse east c1 streams only; unchanged248 features and transformed Euler controls. | UNCLEAR: p=0.000976562; Bonferroni20=0.0195312; {"features":248,"streams":9,"winning_feature":"isomorphs:max_length_strength3","zero_variance_columns":34} |
+| A one-event registration slip hides cross-sheet agreement. | Best +/-1 aligned repeat improvement over zero for each pair outside openings; Euler null. | NOTHING: p=0.128906; Bonferroni20=1; {"sum_rate_improvement":0.26177356745838964} |
+| Rare glyph errors accumulate in the incomplete final row pair. | Singleton-label enrichment in last physical26-event chunk versus equal preceding chunk; Euler null. | NOTHING: p=0.399414; Bonferroni20=1; {"tail_singletons":43,"tail_events":152,"previous_singletons":37,"previous_events":152} |
+| A shuffled83 table and one game-style RNG draw per letter produce all main fingerprints. | 128 natural EN/FI packets; nonzero random rank-plus-letter ring steps; compare248-feature distance and no-doubles to ordinary no-hold controls. | NOTHING: 128 EN/FI packets;0 doubles;133632 replayed characters; joint p=0.015385, ordinary no-hold p=0.015385;4/7 target diagnostics outside central98% |
+| Swap the emitted card to top and RNG-shuffle the tail after each letter. | 128 natural EN/FI packets; supplied seed and read ranks; exact decode/reencode;248-feature calibration versus ordinary no-hold controls. | NOTHING: 128 EN/FI packets;0 doubles;133632 replayed characters; joint p=0.015385, ordinary no-hold p=0.015385;4/7 target diagnostics outside central98% |
+| The header is a literal RNG seed for a progressive83 table. | PM descending Fisher-Yates, seed c0 or header sum, EN27/FI30 ordinal/codepoint books, c1/body16 frames, two clock timings; exact supplied-text controls. | NOTHING: 32 literal settings/288 message-prefix trials;0 complete messages/0 joint settings;longest prefix8;8 supplied-text controls |
+
+S1 additive receipt: initial p=1/1024; fresh p=5/4096,20-screen value.024414; old-packet-conditioned posthoc p=1/512. Locus E4c57..87/E5c58..88, both reversed;2/3 repeat constraints already in the known offset1 packet;UNCLEAR retained,0SIGNAL. M1/M2 modulo83 sensitivities p=.345703/.327148, neither improves collision baseline. Maximum inclusive per-idea time262.727s; no shared-file edits or gate credit.
+
+
+## Integrated side marathon 4 — October 27
+
+We generated 24 ideas from six new personas and ran 12 distinct bounded screens, including six clearly new hypotheses or methods. All 12 screens returned NOTHING, with no readable plaintext, no new structural break, no Eye key fit and no recovery-gate credit.
+
+[Full report](IDEA_MARATHON_4_20261027.md). Owner/orchestrator Tier 1; side/marathon 4; start 19:54:15UTC; 3.5-hour measured awake cap. All shared files preserved.
+
+| Tier 1 hypothesis | Expected observation / test | Verdict / numerical line |
+| --- | --- | --- |
+| A1: Each message is a Gauss crossing word for a knot or link. | Every used crossing occurs exactly twice; even interlacement is a secondary necessary check, two frames and directions; no repair or omitted crossings. | NOTHING — 18 complete crossing-word frames; 0 admissible; bad crossing multiplicities 30..43. |
+| M2: The labels are a keyboard press/release event log. | Two fixed 41-key up/down books, both polarities, forward/reverse, c1/body 16; 82 is a reset legal only with no held keys. Strict empty initial/final state. | NOTHING — 16 fixed settings/144 log parses; 0 complete logs; longest legal prefix 6; 120 balanced/damaged controls. |
+| A2: The wall is a standard QR or ECC200 Data Matrix symbol. | Native dimensions without cropping/padding/rescaling, D4/inversion only; exact legal dimensions then finder/timing grammar. | NOTHING — 9 native grids; 0 legal QR/ECC200 dimension pairs; heights[8, 10, 12]; 0 finder decodes released. |
+| F2: Decomposed diacritics change official tablet text lengths into the Eye lengths. | NFC/NFD uppercase complete bookdesc fields from pinned EN/FI tables, preserving punctuation/newlines; exact length eligibility before masks. | NOTHING — 10 table/language/normalization pools; 0 cover all 9 complete lengths; 10 expanded NFD fields. |
+| I1: The opening tree removes most of the nominal carrier capacity. | Exact falling-factorial count of 83-label no-double packets with the observed prefix trie, including sibling distinctness; compare 7-bit storage and independent no-double capacity. | NOTHING — c1/body 16 exact trie capacities 5836.055/5492.729 bits; 89.38%/96.85% of independent no-double capacity remains. |
+| P1: Known isomorph maps are literal pupil-position/gaze symmetries. | Six triangle-lane permutations times compass D4, centre fixed; pooled exact agreements on all five published sparse maps, common-label conjugation null. | NOTHING — 48 literal glyph symmetries; 128 sparse edges; best 3 agreements; per-map{'A': 1, 'B': 1, 'C': 0, 'D': 1, 'E': 0}; p=0.642578,adjusted=1. |
+| P2: The encoder avoids visually confusable successive tiles. | Digit-Hamming 1/2/3 transitions and equal pupil counts in c1/body 16, max standardized common-label statistic. | NOTHING — 6 frame/distance cells; Hamming 1 rates 0.11297/0.12231; p=0.876953,adjusted=1. |
+| M1: A Lua bitwise linear-feedback register directly emits the seven-bit labels. | Berlekamp-Massey on seven raw and Gray bitplanes, two frames; recurrence learned on first two thirds must predict the entire last third. Common-label null for total full-sequence complexity. | NOTHING — 252 bitstreams; 0 degree<=32 exact suffix predictions; total complexity 13493; p=0.452148, adjusted=1. |
+| F1: Five within-trigram equality shapes encode Finnish quantity classes. | AAA/AAB/ABA/ABB/ABC; all 120 assignments to space, vowel, doubled vowel, consonant, doubled consonant; frozen corpus Markov score and full-menu common-label null. | NOTHING — 120 fixed class assignments; source 483763 characters; best mean log-score-3.014985; p=0.785156,adjusted=1. |
+| I2: Literal small signed numeric steps carry a shorter exact description. | Centered modular gaps; exact zigzag Elias-gamma and Rice k0..6 codecs, whole-message framing, shorter-of-menu codelength versus common-label null. | NOTHING — 8 exact codecs, 2 frames; best lengths[7055, 6108]bits including 3 bit codec selector; 240 roundtrips; p=0.422852,adjusted=1. |
+| P3: Opening branches change only one pupil as a visual cue. | All sibling-label pairs at every opening-trie fork; Hamming 1 enrichment versus one common relabeling. | NOTHING — 11 sibling-label comparisons at opening forks; 1 single-pupil edits; p=0.760417,adjusted=1. |
+| S1: The carrier changes recurrence rate partway through a message. | Maximum early/late return-rate difference over lags 2..12 and splits 1/3,1/2,2/3, excluding shared openings; Euler segments freeze published isomorphs and all repeat-bearing length>=12 strength>=3 isomorph spans. | NOTHING — 33 lag/split cells; 652/1036 anchored; mean changed 236.59; exploratory tail=0.874023,adjusted=1. |
+
+Limits: common-label permutations retain every known equality/isomorph; S1 uses an exploratory target-selected block-conditioned null with its original and corrected receipts preserved. Exact source/grammar negatives are narrow, not cipher-family exclusions. Unknown-key fits/gate credit 0; no SIGNAL/Tier 2.
+
+NEXT: Screen a supplied-key Finnish mora-token encoder on fresh simulations against the frozen opening and isomorph controls; no Eye key fitting.
