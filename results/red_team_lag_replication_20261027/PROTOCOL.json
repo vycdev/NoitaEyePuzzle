@@ -1,0 +1,45 @@
+{
+  "seed": 20261027202000,
+  "cuts": [
+    24,
+    24,
+    24,
+    5,
+    9,
+    5,
+    20,
+    20,
+    20
+  ],
+  "geometry": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119,
+    113
+  ],
+  "statistic": "max over L=2..83 of standardized within+cross counts at L and 2L; symmetric pooled moments; inclusive upper ranks; alpha .01",
+  "nulls": [
+    "suffix permutation conditioned on no doubles, retaining prefix through fork and endpoint",
+    "uniform Euler suffix via weighted Wilson last-exit tree and shuffled exits, preserving bigrams"
+  ],
+  "eye_nulls_per_type": 8191,
+  "plant_nulls_per_type": 255,
+  "plants_per_language_shuffle_cell": 64,
+  "languages": [
+    "en",
+    "fi"
+  ],
+  "shuffles": [
+    "generic",
+    "cycle83"
+  ],
+  "independent_continuation_sensitivity_per_cell": 16,
+  "plain_null_controls_per_type": 32,
+  "secondary": "lag83 raw and same-time-label quotient; also opening-included lag83; D=d1 rate / pooled d2..40 rate",
+  "source": "All-template natural fork words, shared random word-start continuation, Poisson(.12*min(110,mutable length)) different-character edits in first130 mutable chars. Source/key independent."
+}
