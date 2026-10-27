@@ -11,6 +11,33 @@ planted cases; seal outputs before revealing answers. Passing the gate authorize
 run on the eyes under the same frozen settings. All other rules, including the standing owner
 authorization below, still apply.
 
+# Completed: lag83 and progressive form, October 27, 2026.
+
+Owner/orchestrator Tier1; start15:25:50UTC, four-hour measured awake cap.
+Lag83:26raw pairs/17labels/21same-clock-label relations; secondary raw
+p=.004150390625, conservative alias-merged p=.0299072265625;
+openings-included p=.371337890625. Historical max82 p=.175537109375
+unchanged. No repeat-rich shifted block under the declared scan; effective
+relations are not a statistically estimated independent sample size.
+Eyes64post-opening adjacent pairs, D=.819684 versus frozen generic/cycle83
+mean.600103/.663555 and Euler.998387, lower p=.0621337890625;
+inside both planted distributions, no clean-card refutation.256fresh physical
+plants/262,912characters give0clean adjacent equalities;161packet spectra pass.
+Frozen compiled16-replica progressive search on8fresh single83plants+8matched
+Euler nulls, all16outputs sealed before reveal: 0/8exact, projected
+9.01%overall/7.12%first40after divergence.240awake seconds/case,
+four own processes/batch; pure clean development controls also fail.
+Approximation/search failure is UNKNOWN for family exclusion,0gate credit;
+no gate protocol or Eye fit. Single83remains low-odds; other near-class/source
+and unrelated cipher families remain open. All writes/temp/cache local;
+no private fixture/historical answer/game/saves/login/download/install/contact/
+external research post/other-process intervention/settings/power or event logs.
+Historical/frozen sources/receipts and exact-plaintext owner gate preserved.
+Report: notes/LAG83_AND_PROGRESSIVE_FORM_20261027.md; compact receipts under
+results/lag83_and_progressive_form_20261027/. Finish map/tests/artifact budget/
+commit/push. Single proposed NEXT: Separate cycle-coordinate recovery from letter naming on fresh pure-progressive synthetic controls, using maximum read-bank coverage before language scoring.
+Requires new direction; do not start it here. Suppression counter stays retired.
+
 # Completed: near-class cycle view, October 26–27, 2026.
 
 Owner/orchestrator Tier1; startOctober26 21:02:34UTC, four-hour measured awake cap.

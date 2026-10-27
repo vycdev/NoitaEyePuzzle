@@ -1,3 +1,24 @@
+On October 27, we checked whether symbols repeated eighty-three positions apart support a cycle through all eighty-three cards.
+The twenty-six pairs reduce to twenty-one carrier relations, leaving a weak secondary lead that depends on how shared openings are treated.
+The real messages have fewer adjacent-column matches than chance, but they remain within the simulated changing-card model’s range.
+A new search using only encoded symbols recovered 0 of eight planted messages exactly, and no readable Eye text appeared.
+No Eye key was fitted, and the next proposed task separates coordinate recovery from the naming of letters on fresh simulated messages.
+
+## Lag 83 and progressive form — October 27
+
+Owner/orchestrator Tier 1; start **2026-10-27 15:25:50 UTC**, four-hour measured awake cap including closeout. [Report](LAG83_AND_PROGRESSIVE_FORM_20261027.md), [diagnostic protocol](../results/lag83_and_progressive_form_20261027/PROTOCOL.json), [progressive freeze](../results/lag83_and_progressive_form_20261027/PROGRESSIVE_PROTOCOL.json). One agent, four task-owned native workers per benchmark batch, no subagents. All nine messages were previously exposed; this is a reused-data secondary audit. No actual unknown-key fit, readable Eye text, recovery-gate credit or Tier2 promotion. Historical sources/receipts and owner exact-plaintext gate preserved.
+
+| Tier 1 hypothesis | Expected observation / test | Verdict / numerical line |
+| --- | --- | --- |
+| The a-priori-special lag83 excess survives dependence controls. | List every old carrier; identical8,191Euler nulls; secondary single-lag and opening/alias/block sensitivities. | **UNCLEAR / WEAK LEAD:**26raw,17labels,21same-clock/label carrier relations. Raw p=34/8,192=.004150390625; conservative merged p=245/8,192=.0299072265625; including openings p=.371337890625. Original max82 p=.175537109375 unchanged. No repeat-rich≥12interval with≥2repeat constraints carries≥2equalities; remaining dependence is not quantified as statistical Neff. |
+| Adjacent cross-body equalities demand more disturbance than near-class plants provide. | Count d0..40 beyond openings; opportunity-adjusted D=rate1/pooledrate2..40; frozen128plants,256freshplants,8,191Euler and32ordinary nulls. | **NOTHING for refutation:**Eye64adjacent pairs,D=.819684; frozen generic/cycle83 meanD=.600103/.663555, fresh.614360/.673416, ordinary.978951, Euler.998387. Eye inside both plant distributions; Euler lower p=.0621337890625. Old all-position79witnesses/59cells reproduced. |
+| Legal read banks forbid clean adjacent cross-body repeats for every shuffle. | Derive Q(R)∩R=∅ consequence; independently track touched cards on256fresh full-size physical plants. | **CALIBRATION PASS:**262,912characters,0clean d1equality pairs;161frozen packet spectra/6,601cells independently agree. Eye overlap graph needs≥53dirty output occurrences, a lower bound compatible with planted disturbance. |
+| A compiled robust progressive search recovers text without a key. | Freeze phi bijection/rotation gauge, legal lambda bank,16-replica4gram search;8fresh83-cycle plants+8matchedEuler nulls,240awake seconds/case, all16sealed before reveal. | **NOTHING for this solver; UNKNOWN for family exclusion:**0/8exact; raw4.93%/projected9.01%overall; first40after divergence raw2.95%/projected7.12%. Even clean development controls only64/66projected correct of1,027at60s; no tuning afterward. No Eye fit or gate credit. |
+
+Numerical line: **26carriers/21relations;41lag columns;128frozen+256freshplants;8fresh recovery plants/8matched nulls;740/8,216projected characters and205/2,880early characters correct;0exact texts;0Eye fits/0gate credit/0new cipher SIGNAL.** Score/legality and independent physical checks pass; source/books and compute limits are explicit. All task/temp/cache writes repository-local; no private fixture/historical answer/game/saves/login/download/install/contact/external research post/other-process intervention/settings/power or event logs. **NEXT:** Separate cycle-coordinate recovery from letter naming on fresh pure-progressive synthetic controls, using maximum read-bank coverage before language scoring. New owner/orchestrator direction required; not started here. Suppression counter stays retired.
+
+## Previous daily summary: cycle view
+
 On October 26 and 27, we tested whether repeated symbols reveal the lengths of cycles in a nearly shared shuffle.
 The new screen usually detected the simulated English and Finnish examples, but the real messages had no repeat spacing that passed the corrected test.
 The cycle equation held when cards were not swapped, while repeated letters exposed a gap in the proposed way of explaining mistakes.

@@ -1,5 +1,9 @@
 # Noita Eye Messages
 
+**Unsolved; lag 83 is a weak secondary lead.** The [October 27 audit](notes/LAG83_AND_PROGRESSIVE_FORM_20261027.md) reduces 26 pairs to 21 carrier relations. The secondary single-lag p is .00415, or .02991 after merging aliases; including shared openings gives .37134, and the original corrected screen remains .17554. Adjacent-column coincidences remain compatible with both planted near-class shuffle priors. A frozen synthetic progressive search reaches 0 of 8 exact plaintexts and 9.01% projected character accuracy; it also fails clean development controls, so this is no family exclusion. No Eye key fit, readable Eye text or gate credit. Next proposed task: recover cycle coordinates separately from letter names on fresh pure-progressive synthetic controls, after new direction.
+
+## Earlier October 26–27 cycle view
+
 **Unsolved; no cycle-length candidate passes the frozen screen.** The [cycle-view report](notes/NEAR_CLASS_CYCLE_VIEW_20261026.md) finds top lags 83, 49 and 16 with corrected p = .17554. It detects 98.44% of generic-shuffle plants and 84.38% of plants using one 83-cycle, so this challenges the tested source/key law while leaving the broader cipher family open. The clean-card equation holds, but repeated letters make the proposed swap explanations incomplete even with one unknown active swap. With shuffle and reads supplied, recovery succeeds in 1 of 8 cases, a Finnish case taking .070 seconds; nothing supplied remains 0 of 8. Partial cribs are not reached. No readable Eye text, Eye key fit or exact-plaintext gate credit. Next proposed task: handle all repeated occurrences in each swap explanation, after new direction.
 
 ## Earlier October 25 exact-plaintext recovery gate
