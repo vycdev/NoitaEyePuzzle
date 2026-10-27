@@ -1,5 +1,9 @@
 # Noita Eye Messages
 
+**Unsolved; ring coverage does not yet recover the unknown plaintext.** The [ring-coverage report](notes/RING_COVERAGE_SOLVER_20261027.md) verifies the advance-then-swap framing on 32 full-size synthetic cases. Supplying coordinates and readers yields 8/8 full-coverage fits; supplying coordinates alone also yields 8/8. Most fits have different rare tokens despite 100% coverage. With nothing supplied, coverage reaches 69.33–79.07%, with 0/8 exact texts. Generic-shuffle controls overlap the plant scores. No Eye input is read, hashed or fitted, no recovery gate is drafted or run, and no family is excluded. Next proposed task: recover unknown ring coordinates with the read bank supplied using disturbance-aware constraints on fresh synthetic plants.
+
+## Earlier October27 progressive decomposition
+
 **Unsolved; pure coordinate recovery works, noisy plaintext recovery remains weak.** The [progressive decomposition report](notes/PROGRESSIVE_DECOMPOSITION_20261027.md) recovers7of8pure coordinate maps with exact constraints. The edited-source pure texts reach98.00%characters but0exact; unedited natural controls recover5of8texts. The near-class coordinate/naming pipeline reaches14.17%projected accuracy, falling from20.21%near reset to9.79%after100characters. Two physical repair passes each recover0of8exact/valid texts (final15.45%). Random controls have lower concentration but can score better as projected language. No Eye input is read, hashed or fitted, no gate is passed/drafted, and no family is excluded. Next proposed task: Develop a disturbance-aware coordinate likelihood on fresh near-class plants with the read bank supplied.
 
 ## Earlier October27 lag83 audit

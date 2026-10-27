@@ -11,6 +11,28 @@ planted cases; seal outputs before revealing answers. Passing the gate authorize
 run on the eyes under the same frozen settings. All other rules, including the standing owner
 authorization below, still apply.
 
+# Completed: ring coverage solver, October 27, 2026.
+
+Owner/orchestrator Tier1; conservative start17:04:00UTC, four-hour measured awake cap.
+Exact ring equivalence:32fresh full-size cases/32,864characters; emit,advance+1,
+then site-attached swap. Independent bank plus T_r(r+1) outside bank required.
+Fresh4EN4FI supplied phi/bank:8/8full coverage,1/8exact unnamed
+output equivalence in8.847–388.346s. Phi-only:8/8full,
+0/8exact unnamed in17.566–143.835s. Full coverage admits different
+valid token sequences. Nothing supplied:69.33–79.07%coverage,
+0/8exact unnamed,0/8exact selected plaintext;600s/case plus early clean CP.
+Stage a/b/c exact named texts:0/0/0of8; incomplete physical decodes are not projected.
+Eight no-double/eight generic-shuffle controls use identical c settings; finite
+coverage gaps only, no selected threshold or owner gate. No gate protocol drafted/run,
+Eye read/hash/fit, cipher SIGNAL or Tier2 promotion; capped search remains UNKNOWN.
+All writes/temp/cache repository-local; historical pins and owner exact-plaintext
+gate unchanged. No private fixture/historical answer/game/saves/login/download/
+install/contact/external research post/other-process intervention/settings/power
+or event logs. Report:notes/RING_COVERAGE_SOLVER_20261027.md; compact receipts under
+results/ring_coverage_solver_20261027/. Finish map/tests/artifact budget/commit/push.
+Single proposed NEXT: Recover unknown ring coordinates with the read bank supplied using disturbance-aware constraints on fresh synthetic plants.
+Requires new direction; do not start here. Suppression counter stays retired.
+
 # Completed: progressive decomposition, October 27, 2026.
 
 Owner/orchestrator Tier1; conservative start15:59:00UTC, four-hour measured awake cap.

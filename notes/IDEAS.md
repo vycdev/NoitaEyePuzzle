@@ -1,3 +1,26 @@
+On October 27, we verified that the changing-card model is exactly a ring that advances before applying each read site's swap.
+With the starting coordinates supplied, all eight plants reached full coverage, but most valid token sequences differed slightly from the planted text.
+With nothing supplied, the solver reached 69.3 to 79.1 percent coverage and recovered 0 of eight complete plaintexts.
+Matched random and generic-shuffle controls measured the finite coverage gap; no Eye input was read or fitted and no recovery gate was prepared.
+The next proposed task recovers unknown ring coordinates with the read bank supplied using disturbance-aware constraints on fresh simulations.
+
+## Ring coverage solver — October 27
+
+Owner/orchestrator Tier1; conservative start17:04:00UTC, four-hour measured awake cap including closeout. [Report](RING_COVERAGE_SOLVER_20261027.md), [summary](../results/ring_coverage_solver_20261027/SUMMARY.json), [reproduction](../results/ring_coverage_solver_20261027/REPRODUCE.md). Fresh synthetic data only, one agent/no subagents. Historical sources/receipts and owner exact-plaintext gate unchanged. No Eye read/hash/fit, new cipher SIGNAL, Tier2 promotion or gate credit.
+
+| Tier1 hypothesis | Expected observation / test | Verdict / numerical line |
+| --- | --- | --- |
+| The near-class single-cycle machine has an exact ring representation. | Conjugate S^-1 to+1; independently compare physical and moving-ring encryption, output before advance then swap; full native controls. | **CALIBRATION PASS:**32fresh full-size cases/32,864characters,100%coverage/exact tokens; swap-before-advance negative controls differ. Active swaps also require T_r(r+1) outside the independent bank. |
+| Read-site coverage recovers swaps without naming letters. | Fresh4EN4FI, phi/bank supplied; greedy all-pair enumeration, coordinate ascent,16-replica exact-simulation tempering,600s cap. | **CALIBRATION / AMBIGUITY:**8/8full coverage in8.847–388.346s;1/8exact unnamed output equivalence. Other full-coverage legal decodes can differ at rare tokens. |
+| Phi alone suffices to recover the bank and actions. | Exact weighted independent-bank initialization; same600s coverage search with bank moves. | **CALIBRATION / AMBIGUITY:**8/8full coverage in17.566–143.835s;0/8exact unnamed equivalence. No language in coverage objective. |
+| Early pure constraints bootstrap a fully unknown disturbed key. | First feasible clean CP horizon24/16/12/8/4/2; then jointly refine phi/bank/swaps,600s/case. | **NOTHING for exact recovery / UNKNOWN for exclusion:**69.33–79.07%coverage,0/8full,0/8exact unnamed,0/8exact selected plaintexts. |
+| Coverage separates single-cycle plants from matched controls. |8random no-double+8generic multi-cycle plants; identical unknown initializer and600s search, both cohorts sealed before comparison. | **CALIBRATION ONLY:**random67.28–71.08%,generic70.01–75.07%coverage. Report per-language mean gaps/range overlaps; no population bound or chosen threshold. |
+| Naming and matched controls establish a gate-ready method. | Ordinary60s4gram substitution on physically complete tokens only;8random no-double+8generic controls, same unknown c initializer/search. | **NOT GATE-READY:**a/b/c exact selected plaintext0/0/0of8. No missing-site language projection; no recovery-gate protocol drafted/run. Coverage distributions remain finite calibration, no threshold promoted. |
+
+Numerical line: **8main plants,16matched controls,32independent physical equivalence cases;0Eye fits/0owner-gate credit/0new cipher SIGNAL.** Research/closeout checkpoint4980.240awake seconds under same4hcap. All writes/temp/cache repository-local; no installation/download, private fixture/historical answer, game/saves/login/contact/external research post, other-process intervention/settings/power or event logs. **NEXT:** Recover unknown ring coordinates with the read bank supplied using disturbance-aware constraints on fresh synthetic plants. New owner/orchestrator direction required; not started here. Suppression counter stays retired.
+
+## Previous daily summary: progressive decomposition
+
 On October 27, we separated the cycle coordinates from the names of letters on fresh simulated messages.
 The exact clean model recovered seven of eight coordinate maps, but random source edits left rare letter names unresolved; unedited controls recovered five of eight complete texts.
 With changing swaps, coordinate and letter fitting reached 14.2 percent character accuracy, falling from about 20 percent near reset to about 10 percent after one hundred characters.
