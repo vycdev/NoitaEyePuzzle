@@ -1,4 +1,20 @@
-# Owner decision: recovery gate amended to exact plaintext (October 25, 2026)
+# Owner decision: recovery gate amended to 98% plus proven equivalence (October 27, 2026)
+
+After notes/RING_PLAINTEXT_IDENTIFIABILITY_20261027.md showed that ring-type near-class ciphers
+admit thousands of ciphertext-equivalent plaintexts differing in 1-17 of 1,027 characters (so exact
+plaintext is unrecoverable in principle), the owner, asked directly by the orchestrator (Claude),
+chose "98% + provably equivalent". This replaces the exact-plaintext gate below. A fitted
+unknown-key recovery method passes when, in at least 3 of 4 fresh planted cases within a frozen
+budget: at least 98% of plaintext characters are recovered correctly; every remaining difference
+from the planted text is certified to lie in the model's ciphertext-equivalence class (the
+alternative re-encrypts to exactly the same ciphertext under a legal key); the recovered key
+re-encrypts every message exactly; and matched null controls produce no readable text. Freeze the
+model, framing, solver, budget, inputs, nulls and success rule before generating the planted cases;
+seal outputs before revealing answers. Passing authorizes one actual-input run on the eyes under
+the same frozen settings. Models whose plaintext is unique still need exact recovery to count the
+equivalence class as trivial. All other rules, including the standing owner authorization, apply.
+
+# Superseded: recovery gate amended to exact plaintext (October 25, 2026)
 
 The repository owner, asked directly by the orchestrator (Claude) after the near-class identifiability
 result (huge sets of keys decrypt identically, so the exact original key is unrecoverable in principle),
