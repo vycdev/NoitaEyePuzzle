@@ -1,0 +1,45 @@
+{
+  "utc": "2026-10-28T18:19:33.271586+00:00",
+  "checks": [
+    {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/build_research_map.py"
+      ],
+      "exit_code": 0,
+      "output": "{\"status\": \"PASS\", \"output\": \"research-map.html\", \"nodes\": 225, \"routes\": 7, \"scoped_exclusions\": 67}\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_research_map.cjs"
+      ],
+      "exit_code": 0,
+      "output": "\u2714 ledger is one rooted tree with every node reachable and no orphan or cycle (5.078417ms)\n\u2714 search returns a matching leaf and its ancestors, without unrelated leaves (10.370167ms)\n\u2714 scoped-exclusion filtering keeps open ancestors visible (2.167083ms)\n\u2714 focus and pinned filters select only their own matches while retaining paths (3.66175ms)\n\u2714 calibration and capped Eye evidence stay separate and the root remains unsolved (0.722875ms)\n\u2714 every branch has a concrete entry condition and stopped searches have a revisit gate (212.055083ms)\n\u2714 rule paths preserve scope and route coverage accounts for every descendant once (4.468709ms)\n\u2714 guided steps retain ancestors and immediate choices without pulling in other branches (0.670417ms)\n\u2714 child groups preserve direct parent choices and subtree counts keep statuses separate (4.815583ms)\n\u2714 page script references only IDs present in the HTML template (0.997ms)\n\u2714 actual page script renders, selects details, filters, and pins through DOM events (162.373209ms)\n\u2139 tests 11\n\u2139 suites 0\n\u2139 pass 11\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 426.778875\n"
+    },
+    {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/build_research_map.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "output": "{\"status\": \"PASS\", \"output\": \"research-map.html\", \"nodes\": 225, \"routes\": 7, \"scoped_exclusions\": 67}\n"
+    },
+    {
+      "linked_note_files": 20,
+      "summary_full_sentences": 5,
+      "pending_rows": 0,
+      "AGENTS_unchanged": true,
+      "sealed_file_hashes_checked": 27,
+      "seal_then_power_then_observe": true,
+      "eye_read_count": 1,
+      "matched_F3_pairs": 18432,
+      "formal_leaders": 8,
+      "power_pass": false,
+      "generic_control_pass": false
+    }
+  ]
+}

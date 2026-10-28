@@ -1,0 +1,265 @@
+{
+  "created_utc": "2026-10-28T18:01:07.078Z",
+  "start_utc": "2026-10-28T17:56:35Z",
+  "cap_awake_s": 14400,
+  "freeze_cap_s": 2700,
+  "tier": 1,
+  "laws": [
+    "cycle83_swap1_100",
+    "cycle83_anchor_site",
+    "cycle83_cycle4_50",
+    "cycle83_swap3_50",
+    "cycle83_swap2_50",
+    "cycle83_cycle3_50",
+    "generic_anchor_site",
+    "generic_swap2_50",
+    "generic_swap1_50"
+  ],
+  "control_identity": "generic_swap1_50 is the original near-class generic-shuffle one-swap half-active law; round1 joint .0272904483. This identity is fixed before plants.",
+  "N": 2048,
+  "split": {
+    "training": [
+      0,
+      256
+    ],
+    "reference": [
+      256,
+      768
+    ],
+    "calibration": [
+      768,
+      1792
+    ],
+    "audit": [
+      1792,
+      2048
+    ]
+  },
+  "pilot": "2 independent plants per law t=900000,900001 after initial protocol freeze, excluded from all results. Fixed N=2048; verify projected serial runtime <7200s. If not, document budget blockage rather than silently resize.",
+  "power": "2 independent known plants per law t=910000,910001 (1EN1FI); own-law inclusive predictive p strictly above median of 8 other laws. Joint pass >=14/18 (>=75%); report each feature, per-law, and joint even if failed. Failure limits family-selection interpretation; do not tune/drop features. Completed sealed Stage2 distributions authorize descriptive Stage3 regardless of power outcome.",
+  "seed": 202610281756,
+  "source_seed": "SEED+100000000+t*107",
+  "key_seed": "SEED+200000000+lawIndex*900001+t*109",
+  "main_t": "920000+i for i=0..2047; same source across all laws",
+  "null_seed": "SEED+300000000+lawIndex*900001+t*113",
+  "source": "Unchanged R.source(c,R.cells()[25],rng): all-template, char, nominal .12 opportunity edits, public Gutenberg1400EN/11940FI normalized objects; mandatory opening forks additional. Balanced alternating EN/FI; four EN/one FI natural roots, not independent books.",
+  "framing": {
+    "names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "pair_prefixes": [
+      24,
+      24,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      24,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      9,
+      9,
+      9,
+      5,
+      5,
+      5,
+      20,
+      20,
+      20
+    ],
+    "opening_lengths": [
+      24,
+      24,
+      24,
+      5,
+      9,
+      5,
+      20,
+      20,
+      20
+    ],
+    "c0": "omitted; common deck reset before c1"
+  },
+  "features": {
+    "F1": "Full empirical CDF of consecutive within-message same-label gaps at every integer1..135 plus repeat count/1027. Scalar distance = .5*mean standardized squared CDF deviation + .5*standardized squared count deviation; train mean/SD, SD floor1/1027; squared terms clipped100. No repeat => zero CDF.",
+    "F2": "Across all36 aligned message pairs, after first opening mismatch (start=pairLCP+1), means of [first-rejoin delay/remaining horizon (1 if absent), first equality-run duration/horizon, no-rejoin indicator, longest equality-run/horizon]. Equality is literal ciphertext equality. Mean clipped standardized square distance over4 coordinates.",
+    "F3": "Fixed published A-E geometry below, no target arrow values. Necessary common83-cycle rotation defects over F83: label coordinates phi and5 map shifts obey phi(y)-phi(x)=shift[g] for every aligned column. Graph potentials reduce all cycle equations to at most5 variables by exact modular RREF. Return [fraction of same-component distinct label pairs forced to equal coordinates in every linear solution, cycle-equation rank/5, conflicting column-pair fraction among pairs sharing source or target within a map, commutator failure fraction over all defined two-order paths in locally unambiguous partial maps]. Empty denominators use1. Mean clipped standardized squared distance. These are necessary obstruction scores, not a proof of feasibility or recovered key; no optimization to target. Retain even if powerless.",
+    "F4": "Within each message/label, successive consecutive repeat gaps (g,h). [Pearson(g,h), mean|g-h|/135, fraction g=h, number gap pairs/1027]. Zero undefined moments. Mean clipped standardized squared distance.",
+    "F5": "Aligned pair isolated mismatch at t requires equal outputs at t-1,t+1 and unequal at t, after pair opening. Gaps between such centers within each pair. [centers/eligible positions, mean spacing/135, population spacing CV, fraction spacing<=4, fraction spacing>=16], undefined=0. Mean clipped standardized squared distance."
+  },
+  "map_geometry_c1_zero_based": [
+    [
+      "A",
+      6,
+      67,
+      7,
+      70,
+      34
+    ],
+    [
+      "B",
+      7,
+      33,
+      8,
+      32,
+      33
+    ],
+    [
+      "C",
+      7,
+      67,
+      8,
+      65,
+      33
+    ],
+    [
+      "D",
+      1,
+      28,
+      2,
+      33,
+      28
+    ],
+    [
+      "E",
+      6,
+      67,
+      8,
+      68,
+      30
+    ]
+  ],
+  "distance": "Training256 per law; mean and population SD per coordinate floored1/1027; squared z clipped100. F1 uses its declared equal shape/count weighting. Other features equal coordinate means. No fitted weights or parameters.",
+  "ranks": "Feature distances map to upper add-one inclusive rank against512 independent reference distances. Joint nonconformity=-log(min five feature reference ranks). Joint p=(1+#1024 independent calibration nonconformities>=test)/(1025). Per-feature p uses1024 calibration raw distances inclusive/add-one. All reference rank ties included. Audit256 with frozen metric/ranks, no retuning.",
+  "multiplicity": "Bonferroni across all9 laws: corrected_joint=min(1,9*raw_joint). Per-feature p uncorrected diagnostics; across-feature dependence handled by independent joint calibration. Rank raw_joint descending, then mean five raw distances ascending.",
+  "decision": "disfavored in round2 iff corrected_joint<.05; leader otherwise. Leader means not rejected under these conditional source/key priors, not unique winner or cipher identification. Generic control behaves iff disfavored OR tied for lowest raw joint p. If control/power fails, report failed validation; still publish all frozen descriptive ranks, no selection or tuning.",
+  "matched_nulls": "One per main plant, preserving exact multiset in each body, opening positions0..OPEN inclusive (including fork), exact positions of all A-E blocks, and no adjacent doubles. Independently uniform shuffle of unprotected positions per body, rejecting until no doubles (cap10000). Same opening tree verified. No new blocks planted into frozen source. Nulls preserve whatever maps/blocks the paired plant has, not necessarily valid isomorphs. F3 identically preserved by design. Report null rejection and p distributions without recovery/readability claims.",
+  "robustness": "Precomputed at generation: repeat all5 features with each body opening region [0,OPEN) excluded; pair F2/F5 starts max(pairLCP+1,OPEN_i,OPEN_j); fixed later A-E unchanged. Train/reference/calibrate separately on same frozen splits. Also leave each feature out and recalibrate joint using retained features, same splits; no multiplicity-based new claims from robustness.",
+  "scope": "No unknown-key fit, decryption, plaintext/key recovery gate or credit. All-nine prior-exposed observations; published A-E geometry/round1 ranks used in protocol. New feature values unexamined until Stage2 seal. No holdout Eye claim.",
+  "input_allowlist": [
+    "scripts/family_discrimination_20261027.cjs",
+    "scripts/related_text_models_20261025.cjs",
+    "scripts/anomaly_scan_20261025.cjs",
+    "scripts/near_class_hybrid_20261025.cjs",
+    "scripts/anchor_site_crib_data_20261028.cjs",
+    "scripts/related_text_models_words_20261025.cjs",
+    "scripts/related_text_models_isomorph_20261025.cjs",
+    "scripts/near_class_hybrid_network_20261025.cjs",
+    "results/near_class_replication_20261025/generated/CORPUS_en.json",
+    "results/near_class_replication_20261025/generated/CORPUS_fi.json",
+    "results/family_discrimination_20261027/PROTOCOL.json",
+    "results/family_discrimination_20261027/RANK_PROTOCOL.json",
+    "results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv",
+    "scripts/family_discrimination_r2_20261028.cjs",
+    "scripts/family_discrimination_r2_20261028.py",
+    "data/derived/messages.json (read once only after Stage2 seal)",
+    "notes/FAMILY_DISCRIMINATION_20261027.md",
+    "notes/ANCHOR_SITE_CRIB_FEASIBILITY_20261028.md",
+    "notes/ISOMORPH_SIGMA_DECK_MOVES_20261024.md",
+    "AGENTS.md",
+    "notes/IDEAS.md",
+    "data/research-map.json"
+  ],
+  "workers": "one node compute process at a time, v8 pool1, or Python BLAS threads1; no subagents; all own helpers awaited",
+  "draft_search": "Targeted filename discovery in scripts/notes/results found no interrupted round2 draft. Round1 generator and protocols reused. Initial filename-only discovery over results was broader than exact-path rule; no private fixture, raw/truth or historical-answer content was searched/read/hashed. Later access exact allowlisted paths only.",
+  "preexisting_work": "Dirty anchor-site closeout files, README/IDEAS/map changes and two pending-row deletions predate this task. Preserve and carry forward; do not modify AGENTS. notes/pending is empty after prior folding.",
+  "pins": {
+    "scripts/family_discrimination_20261027.cjs": {
+      "bytes": 5663,
+      "sha256": "44752a06433f5fe13396b56515a369e19bf9ab5a4eae642348220de9cf983457"
+    },
+    "scripts/related_text_models_20261025.cjs": {
+      "bytes": 23981,
+      "sha256": "b7be800538cbc8202ef88093f07d496fdddfb436f39efb8611c37b8fbe9a00c2"
+    },
+    "scripts/anomaly_scan_20261025.cjs": {
+      "bytes": 26350,
+      "sha256": "d992bcc5efa89f0e097cd454013139ae276010ac91b07b68129a4aa9fecced2e"
+    },
+    "scripts/near_class_hybrid_20261025.cjs": {
+      "bytes": 16233,
+      "sha256": "0d02388509bc90fced3fbebdb52a1ef1d692c1a7b461f7f0ba815396da01e87a"
+    },
+    "scripts/anchor_site_crib_data_20261028.cjs": {
+      "bytes": 3890,
+      "sha256": "9216c67c1b8769f9d304cfa4dc4deb45abe6f74f17d1daa25915cffa934249e0"
+    },
+    "scripts/related_text_models_words_20261025.cjs": {
+      "bytes": 9848,
+      "sha256": "6bcc7a3e317136a15c4a85385caf1475679241f888934f8efd88d369f15a57ea"
+    },
+    "scripts/related_text_models_isomorph_20261025.cjs": {
+      "bytes": 5324,
+      "sha256": "3bd28929517d19c71115c2b532cf4410cefaa62d0c5f195ee93c7f1268671942"
+    },
+    "scripts/near_class_hybrid_network_20261025.cjs": {
+      "bytes": 6431,
+      "sha256": "462ce8fa0d2a3e8e10b8bab40cd78ccc7805376ed7af2de6bff87e655d321df8"
+    },
+    "results/near_class_replication_20261025/generated/CORPUS_en.json": {
+      "bytes": 2303441,
+      "sha256": "854590bf4e5025677177a456246ad868254cbe3c7d8f117696dfef7df77e1cad"
+    },
+    "results/near_class_replication_20261025/generated/CORPUS_fi.json": {
+      "bytes": 1314966,
+      "sha256": "6d01e66a5469d5ba8866a1c800c22b30ec961df7e7ad5834e392808452a81540"
+    },
+    "results/family_discrimination_20261027/PROTOCOL.json": {
+      "bytes": 4813,
+      "sha256": "1bc644e6d9be7cf7b9de791090f86b74c4de30705fb9214d6b6f8b3d47161c65"
+    },
+    "results/family_discrimination_20261027/RANK_PROTOCOL.json": {
+      "bytes": 3395,
+      "sha256": "46bf946ba30b5878806e5e870999052860c04aef93a8d912cc6cfbce1427dae9"
+    },
+    "results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv": {
+      "bytes": 9384,
+      "sha256": "f2fb488ffe267f04f2367985af5ed03c51c8c87fb21f33f98f332f01638292d7"
+    },
+    "scripts/family_discrimination_r2_20261028.cjs": {
+      "bytes": 18589,
+      "sha256": "dd1eb569b9edfeb247700fdbba38e66d2d5df2214e3ebf80e5b42aac605cf5d7"
+    },
+    "scripts/family_discrimination_r2_20261028.py": {
+      "bytes": 13468,
+      "sha256": "cb21ffe2e7857bdfe72716e93425ac001f67fb3705fa8776fec0f2a9cf6bd5fe"
+    }
+  }
+}

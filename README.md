@@ -1,6 +1,6 @@
 # Noita Eye Messages
 
-**Unsolved; long correct cribs recover synthetic anchor-site texts, but an opening-guess attack is not ready.** The [October 28 crib study](notes/ANCHOR_SITE_CRIB_FEASIBILITY_20261028.md) recovers at least 98% with certified ciphertext equivalence in 8/8 fresh cases at both 64 and 96 known characters per body, and 0/8 with shared openings or 32. Exact checks reject 3/8 wrong openings and 7/8 at 32 characters; three wrong openings still have legal prefix fits. No Eye input was accessed and no gate is ready. The active owner gate requires 98% plus proven equivalence and clean matched nulls. Next proposed task: compact repeat-card constraints for unknown suffix letters. The loop now runs on the owner's Mac mini; family discrimination round 2 remains queued.
+**Unsolved; round 2 family discrimination leaves 8 formal leaders and fails its power target.** The [October28 comparison](notes/FAMILY_DISCRIMINATION_R2_20261028.md) uses 18,432 plants and 18,432 matched nulls under five predeclared measurements. Joint known-law discrimination is 7/18; the generic control failed. Ranks are conditional source-prior checks, not cipher probabilities. No readable Eye text, key fit or recovery-gate credit. The [earlier crib study](notes/ANCHOR_SITE_CRIB_FEASIBILITY_20261028.md) still needs long correct cribs; no opening-only attack is ready. F3 selection mismatch prevents a validated solver-family preference. Next: selection-matched synthetic discrimination.
 
 ## Earlier October27 ring assignment study
 
