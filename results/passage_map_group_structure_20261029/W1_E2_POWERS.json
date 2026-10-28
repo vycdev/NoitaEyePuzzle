@@ -1,0 +1,232 @@
+{
+  "offsets": [
+    -25,
+    5,
+    10,
+    40
+  ],
+  "nominal_gcd_step": 5,
+  "pure_power_status": "UNSAT_BY_EXPLICIT_NONCOMMUTATION",
+  "conclusion": "The four partial maps cannot be restrictions of powers of one permutation, for any exponents. In particular exponents[-5,1,2,8] and any common exponent shift fail. No stepping follows from the offsets.",
+  "commutation": [
+    {
+      "map_ids": [
+        1,
+        2
+      ],
+      "offsets": [
+        -25,
+        5
+      ],
+      "joint_domain": 0,
+      "agreements": 0,
+      "failures": []
+    },
+    {
+      "map_ids": [
+        1,
+        3
+      ],
+      "offsets": [
+        -25,
+        10
+      ],
+      "joint_domain": 1,
+      "agreements": 0,
+      "failures": [
+        {
+          "x": 17,
+          "a_then_b": 0,
+          "b_then_a": 10
+        }
+      ]
+    },
+    {
+      "map_ids": [
+        1,
+        4
+      ],
+      "offsets": [
+        -25,
+        40
+      ],
+      "joint_domain": 0,
+      "agreements": 0,
+      "failures": []
+    },
+    {
+      "map_ids": [
+        2,
+        3
+      ],
+      "offsets": [
+        5,
+        10
+      ],
+      "joint_domain": 0,
+      "agreements": 0,
+      "failures": []
+    },
+    {
+      "map_ids": [
+        2,
+        4
+      ],
+      "offsets": [
+        5,
+        40
+      ],
+      "joint_domain": 0,
+      "agreements": 0,
+      "failures": []
+    },
+    {
+      "map_ids": [
+        3,
+        4
+      ],
+      "offsets": [
+        10,
+        40
+      ],
+      "joint_domain": 0,
+      "agreements": 0,
+      "failures": []
+    }
+  ],
+  "offset_addition_compositions": [
+    {
+      "offsets": [
+        -25,
+        -25
+      ],
+      "sum": -50,
+      "composed_domain": 3
+    },
+    {
+      "offsets": [
+        -25,
+        5
+      ],
+      "sum": -20,
+      "composed_domain": 7
+    },
+    {
+      "offsets": [
+        -25,
+        10
+      ],
+      "sum": -15,
+      "composed_domain": 3
+    },
+    {
+      "offsets": [
+        -25,
+        40
+      ],
+      "sum": 15,
+      "composed_domain": 7
+    },
+    {
+      "offsets": [
+        5,
+        -25
+      ],
+      "sum": -20,
+      "composed_domain": 4
+    },
+    {
+      "offsets": [
+        5,
+        5
+      ],
+      "sum": 10,
+      "composed_domain": 7,
+      "target_id": 3,
+      "compared": 0,
+      "agreements": 0,
+      "failures": []
+    },
+    {
+      "offsets": [
+        5,
+        10
+      ],
+      "sum": 15,
+      "composed_domain": 4
+    },
+    {
+      "offsets": [
+        5,
+        40
+      ],
+      "sum": 45,
+      "composed_domain": 7
+    },
+    {
+      "offsets": [
+        10,
+        -25
+      ],
+      "sum": -15,
+      "composed_domain": 3
+    },
+    {
+      "offsets": [
+        10,
+        5
+      ],
+      "sum": 15,
+      "composed_domain": 5
+    },
+    {
+      "offsets": [
+        10,
+        10
+      ],
+      "sum": 20,
+      "composed_domain": 4
+    },
+    {
+      "offsets": [
+        10,
+        40
+      ],
+      "sum": 50,
+      "composed_domain": 5
+    },
+    {
+      "offsets": [
+        40,
+        -25
+      ],
+      "sum": 15,
+      "composed_domain": 2
+    },
+    {
+      "offsets": [
+        40,
+        5
+      ],
+      "sum": 45,
+      "composed_domain": 5
+    },
+    {
+      "offsets": [
+        40,
+        10
+      ],
+      "sum": 50,
+      "composed_domain": 3
+    },
+    {
+      "offsets": [
+        40,
+        40
+      ],
+      "sum": 80,
+      "composed_domain": 5
+    }
+  ],
+  "warning": "This tests powers of one global permutation, not arrows between different context charts. A coset h*g^k or general chart model is a different hypothesis and need not commute. No inferred plaintext or cipher key."
+}

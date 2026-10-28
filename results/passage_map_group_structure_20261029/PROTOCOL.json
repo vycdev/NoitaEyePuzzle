@@ -1,0 +1,106 @@
+{
+  "start_utc": "2026-10-28T21:09:26+00:00",
+  "cap_s": 10800,
+  "seed": 202610292109,
+  "tier": 1,
+  "eye_input": "The 18 canonical saved maps in committed DETECTOR_REPLAY.json. No key/plaintext fitting or decoding. Saved INPUT packet is used only for frozen-detector replay check and the explicitly requested block-null generator; no raw Eye input file is opened.",
+  "inputs": [
+    "results/isomorph_selection_matched_20261028/DETECTOR_REPLAY.json",
+    "results/idea_marathon_5_20261028/OBSERVED_REPLAY.json",
+    "results/selection_matched_families_20261028/EYE_SCORES.json",
+    "results/idea_marathon_5_20261028/generated/INPUT.json",
+    "results/selection_matched_families_20261028/generated/NULL_STARTS.json",
+    "results/selection_matched_families_20261028/PROTOCOL.json",
+    "results/selection_matched_families_20261028/STAGE1_DIAGNOSTICS.json"
+  ],
+  "stages": [
+    "freeze; replay saved detector check",
+    "exact affine pilot before any eye affine solve",
+    "eye affine only if entire pilot passes",
+    "completion-free map structure",
+    "identical controls, report and delivery"
+  ],
+  "pilot": {
+    "affine": 32,
+    "corrupted": 32,
+    "random": 64,
+    "seconds_per_case": 60,
+    "initial_case_cap_s": 5,
+    "pilot_total_cap_s": 1200,
+    "workers": 1,
+    "stop_rule": "All128cases are tested; initial5s limits conserve budget. Any UNKNOWN or incorrect normalized phi fails the pilot; no retuning on cases. If initial pilot passes, repeat undecided up to60s within total cap. Eye affine and maximum-subset inference unavailable on failure.",
+    "matched": "Per-map source domains are exactly the saved source domains; affine images come from random shared phi. Range-overlap constraints cannot simultaneously be held fixed under arbitrary affine positives; report this unavoidable mismatch.",
+    "positive_law": "Uniform phi; slopes cycle through1,82 and random nonzero slopes; translations b!=0 for a=1. Domain sizes equal saved maps. Corrupt three random maps by independent random image injections of same sizes.",
+    "success": "32/32exact normalized phi,32/32corrupted max>=15 with proved maximum,64/64random proven UNSAT and all<=60s. Verify every SAT witness independently. Gauge fixes labels0and1 to0and1."
+  },
+  "affine": {
+    "model": "CP-SAT integer all-different phi[83], a_i1..82,b_i0..82, modular equations using exact products and quotients; cycle/path necessary filters; maximize enabled maps for subset. Never call timeout UNSAT.",
+    "eye": [
+      "all18",
+      "A-E",
+      "W1-E2 four-offset cluster",
+      "maximum compatible subset",
+      "dihedral slopes1,82",
+      "cyclic powers slopes1"
+    ]
+  },
+  "structure": {
+    "cycles": "Every component of a partial injection is an open path or closed cycle; parity only for closed restriction. No full-permutation parity inferred.",
+    "union": "Undirected graph of all x->m_i(x) edges on all83 labels. Every component is an invariant set for a componentwise completion, and every orbit of every completion is a union of components.",
+    "monoid": "All freely reduced words over maps and inverses through length4. Prune compositions with domain<3. Count exact identity partial maps on>=3points excluding words whose message endpoints compose to same message, zero net position offset, and nonempty aligned interval. This exclusion removes every timed positional word even if numeric identity holds on extra labels too. Count distinct partial maps domain>=10 over same words including empty identity. Report all versus extras-dependent counts; extras-dependent means words involving at least one non-A-E map. Empty word and immediate inverse backtracks do not count as relations.",
+    "cluster": "Offsets[-25,5,10,40]. Test commuting extensions using all jointly defined two-step arrows. Power constraint g^(offset/5), with signed exponents[-5,1,2,8]; also test a common additive offset shift by differencing pairs. Exact finite permutation model within60s; UNKNOWN if capped.",
+    "chart": "Optional only: vertices are observed window contexts; zero-net-position cycles impose chart consistency. Report a constructive upper bound and elementary lower bound, not a fitted cipher."
+  },
+  "statistics": [
+    "closed_cycles_extra",
+    "fixed_points_extra",
+    "largest_union_component",
+    "identity_words_extra",
+    "distinct_maps_ge10_extra",
+    "commutation_failures_extra",
+    "cluster_power_obstruction",
+    "affine_max_subset_if_pilot_passes"
+  ],
+  "tails": {
+    "closed_cycles_extra": "upper",
+    "fixed_points_extra": "upper",
+    "largest_union_component": "lower",
+    "identity_words_extra": "upper",
+    "distinct_maps_ge10_extra": "upper",
+    "commutation_failures_extra": "upper",
+    "cluster_power_obstruction": "lower",
+    "affine_max_subset_if_pilot_passes": "upper"
+  },
+  "controls": {
+    "target_sets_each": 8192,
+    "comparators": [
+      "certified_block_null",
+      "matched_random_partial_bijections",
+      "cycle83_swap1_100_P2_pooled",
+      "nonabelian_letter_permutations_P2_pooled",
+      "planted_affine"
+    ],
+    "block": "Reuse unchanged independent step60 Sampler, eight dispersed chains,65536burn-in,256thinning,1024draws/chain. Recheck frozen Rhat<1.05 and both ESS>=400 on changed and extras; otherwise label uncertified. A-E only relabelled, so only extras-dependent endpoints compared; largest component uses all edges and is extras-dependent only relative to the fixed A-E baseline.",
+    "random": "For each source and target label occurrence preserve exact within-side set overlap by one common source permutation and one independent target permutation, and randomize each map pairing uniformly. This preserves domain/range set intersections and sizes, but not cross-domain-range intersections; separate fixed-support pairing control preserves ALL set intersections exactly and is used as the primary random control.",
+    "pooled": "Fresh supplied-key P2 source from step60 exact edited-tree mechanism and9pinned books; with-replacement200char excerpts, new seed, independent key each packet. Pool detected passages in exact window-length bins; each output set draws without replacement18maps matching saved lengths, in deterministic FIFO order; map positions/labels remain intact, chart identities count only within original packet IDs. Max65536packets/law, or1800seconds/law; stop at8192sets; if scarce report achieved count and no confirmatory p unless resolution<=.005. Minimum128sets requested; no manufactured passages. Main map sets may share packet ancestors; report dependence.",
+    "affine": "8192fresh sets with witnessed affine phi, same domains and lengths, unrelated charts; supplied witnesses provide SAT without recovery."
+  },
+  "inference": {
+    "correction": "Bonferroni40=8endpoints*5comparators, not reduced if pilot/controls unavailable",
+    "M": 40,
+    "N": 8192,
+    "min_corrected_p": 0.004882216526302941,
+    "threshold_corrected": 0.05,
+    "required_resolution": 0.005,
+    "p": "inclusive add-one tails (1+count)/(N+1); unknown solver endpoint unavailable, not zero. No p if actual resolution>0.005. Positive controls are explicitly model-conditioned, not cipher evidence.",
+    "historical": "18maps and prior structure exposed. Retrospective conditional screen, no holdout or family exclusion."
+  },
+  "budget": {
+    "pilot_s": 1200,
+    "each_pool_law_s": 1800,
+    "controls_reserve_s": 1200,
+    "delivery_reserve_s": 1200,
+    "max_processes_threads": 6
+  },
+  "safety": "No private/scratch search, raw Eye file, historical answers, decoding, game/login/contact/post/settings/power logs or other-process actions. Writes only task worktree, ignored generated, and optional venv. No AGENTS growth. One executor, no subagents."
+}

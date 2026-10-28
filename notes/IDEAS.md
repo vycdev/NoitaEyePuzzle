@@ -1,8 +1,22 @@
-On October 28, 2026, an independent random sampler checked whether the extra repeated passages survive while the known blocks, symbol counts and openings are preserved.
-Its eight chains passed the frozen mixing checks on sixteen thousand three hundred eighty-four retained packets, and the four-offset cluster had corrected probability 0.000183094 under that conditional model.
-Eleven cipher laws were also tested on forty-five thousand fifty-six artificial packets drawn from disjoint windows in the same nine public books.
-The unchanged natural-source rule can supply at most thirty-eight disjoint cases, so its arm is unavailable and the available power check found 13 successes in eighteen cases with 4 false rejections in forty own-law controls.
-No readable Eye text appeared, no law is singled out, and the next task is to test a repeated-phrase source that can create several offsets in one message pair.
+On October 29, 2026, the eighteen saved passage maps were studied as partial rearrangements of the eighty-three symbols.
+They connect eighty-one symbols while leaving two untouched, and a checked completion keeps those two symbols fixed.
+The four offsets between West One and East Two cannot all be powers of one rearrangement because two compositions disagree at a known symbol.
+The control sampler narrowly failed its mixing check, and the affine solver recovered only three of thirty-two planted labellings and did not earn an Eye test.
+No readable Eye text appeared, and the next task is to validate a faster affine solver entirely on fresh artificial maps.
+
+## Passage-map group structure — October 29, 2026
+
+Owner/orchestrator Tier 1; start 21:09:26 UTC October 28, three-hour monotonic cap. Frozen Bonferroni 40, target 8192 sets/control. No Eye affine/key/plaintext fit, readable output, recovery-gate credit or Tier 2 promotion. [Full report](PASSAGE_MAP_GROUP_STRUCTURE_20261029.md), [all comparisons](../results/passage_map_group_structure_20261029/COMPARISONS.tsv).
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits |
+| --- | --- | --- | --- | --- |
+|2026-10-29 / Tier 1 / PMG-affine|One relabelling makes all passage maps affine.|Exact CP-SAT and maximum subset;32 affine,32 corrupted,64 random pilots.|**UNCLEAR / pilot FAIL:**3/32 exact coordinates,0/32 proved maxima,52/64 random UNSAT; all Eye subsets and maximum size unavailable.|5-second initial caps; no post-failure Eye solve or family exclusion.|
+|2026-10-29 / Tier 1 / PMG-orbits|Every completion must be transitive on 83 labels.|Union graph and constructive componentwise completion.|**NOTHING for forced transitivity:**81+1+1,untouched 28,35; verified intransitive completion with exact orbits.|Other completions may join components; affine/A83/S83 question remains unknown.|
+|2026-10-29 / Tier 1 / PMG-relations|Short words add algebra beyond timed overlaps.|All inverse-monoid words through length 4 and matched controls; independent provenance audit.|**UNCLEAR:**2480 frozen identity words;396 certified shorter-identity consequences,2084 not certified;1491 distinct maps domain>=10,1436 extras-dependent.|Post-observation strict check corrects a syntactic-overlap overstatement; no independence or full positional-provenance claim.|
+|2026-10-29 / Tier 1 / PMG-powers|W1→E2 offsets are powers of one step.|Defined compositions for−25,+5,+10,+40.|**NOTHING for one permutation:**at 17,−25/+10 orders give 0 versus 10; arbitrary common powers impossible.|Context charts/cosets remain possible; gcd 5 is no identified step.|
+|2026-10-29 / Tier 1 / PMG-controls|Selected map structure differs from random and supplied-key P2 laws.|8192 block/random/affine sets; exact-length pooled fresh plants.|**UNCLEAR:**block certification FAIL (bulk ESS386.17<400);P2 sets 517/779,pooled pvalues unavailable at 40-way / 0.005 resolution; frozen ranks in linked table.|Independent-key pooling and inherited identities prevent cipher exclusion; no readable text.|
+
+NEXT: Develop a finite-field affine-compatibility solver on fresh matched synthetic maps, passing the planted and corrupted-map pilot before any Eye test.
 
 ## Selection-matched families — October 28, 2026
 
