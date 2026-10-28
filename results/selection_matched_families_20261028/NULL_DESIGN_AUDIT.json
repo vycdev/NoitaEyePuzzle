@@ -1,0 +1,93 @@
+{
+  "allowed_edges": 2587,
+  "start_distances": [
+    [
+      0,
+      67,
+      73,
+      69,
+      76,
+      75,
+      75,
+      74
+    ],
+    [
+      67,
+      0,
+      73,
+      75,
+      74,
+      73,
+      73,
+      74
+    ],
+    [
+      73,
+      73,
+      0,
+      69,
+      71,
+      69,
+      69,
+      71
+    ],
+    [
+      69,
+      75,
+      69,
+      0,
+      70,
+      69,
+      76,
+      74
+    ],
+    [
+      76,
+      74,
+      71,
+      70,
+      0,
+      71,
+      71,
+      71
+    ],
+    [
+      75,
+      73,
+      69,
+      69,
+      71,
+      0,
+      68,
+      67
+    ],
+    [
+      75,
+      73,
+      69,
+      76,
+      71,
+      68,
+      0,
+      68
+    ],
+    [
+      74,
+      74,
+      71,
+      74,
+      71,
+      67,
+      68,
+      0
+    ]
+  ],
+  "target": "Uniform legal global block bijection followed by uniform no-double conditional residual; not uniform final packet.",
+  "chain_proof": "All moves are symmetric cycles, so detailed balance holds for uniform legal bijections. Every two legal matchings differ by disjoint alternating cycles; each such cycle has positive proposal probability and feasible endpoints, proving irreducibility. Rejected/self proposals give aperiodicity. This does not bound finite-time mixing.",
+  "clock": {
+    "utc": "2026-10-28T19:47:37.921470+00:00",
+    "stage": "stage1 matching-start checkpoint",
+    "elapsed_awake_s": 281.920525334,
+    "remaining_s": 14118.079474666
+  }
+}
