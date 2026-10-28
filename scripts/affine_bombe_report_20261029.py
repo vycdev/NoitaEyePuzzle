@@ -156,7 +156,7 @@ No readable Eye text appeared, and the next task is to strengthen the artificial
  ['2026-10-29 / Tier1 / AB-plugin','The same engine can handle cycle83_swap1_100.','32fresh16EN16FI;2112wrong each opening/16,64true.','UNCLEAR:0/64false,0/4224wrong rejected;~3.8k/4.2kper worker,6worker17.8k/19.8kper second.','Two endpoint variables and broad last-hit alternatives replace anchor axioms; no practical power.']]
  section='## Affine certificates and synthetic bombe — October29,2026\n\nOwner/orchestrator Tier1; no readable Eye text, engine-on-Eye run, recovery gate credit or Tier2promotion. [Report](AFFINE_CERTIFICATES_AND_BOMBE_20261029.md), [main table](../results/affine_certificates_and_bombe_20261029/B_MAIN_TABLE.csv).\n\n'+table(['Date / tier / ID','Hypothesis and expected observation','Test','Result and numerical receipt','Limits'],rows)+'\n\nNEXT: '+NEXT+'\n\n'
  if re.search(r'## Affine certificates and synthetic bombe — October\s*29,\s*2026',rest):rest=rest[rest.index('## Passage-map group structure'):]
- p.write_text(human(daily+'\n\n'+section+rest))
+ p.write_text(human(daily+'\n\n'+section)+rest)
  put(OUT/'HOUSEKEEPING.json',dict(pending_folded=folded,initial_pending_directory_absent=True,daily_summary_full_sentences=5,AGENTS_completed_sections_added=0))
 
 def update_map():

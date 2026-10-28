@@ -1,0 +1,12 @@
+{
+  "issue": "The report helper initially normalized spacing in the full ledger, including older rows. No result changed, but this made an unnecessary historical diff.",
+  "fix": "Preserve the entire baseline ledger tail byte-for-byte and apply formatting only to this task new summary/section. Corrected before any push; original local commit is retained in history.",
+  "baseline": "b50e756c21ef04b645835899f3465bc4e5e4cd87",
+  "old_tail_sha256": "1b7d8eeb8c79859fac8fc8340c7e2dfb6df3d89a6a233cf4566cf40da5100aaa",
+  "clock": {
+    "stage": "stage4 historical ledger text restored exactly before publication",
+    "utc": "2026-10-28T23:09:08.417972+00:00",
+    "elapsed_awake_s": 2990.406631666,
+    "remaining_s": 11409.593368334
+  }
+}

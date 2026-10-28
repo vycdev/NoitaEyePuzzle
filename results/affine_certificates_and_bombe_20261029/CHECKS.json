@@ -8,7 +8,7 @@
       ],
       "exit_code": 0,
       "stdout": "",
-      "stderr": "warning: in the working copy of 'results/affine_certificates_and_bombe_20261029/B_MAIN_TABLE.csv', CRLF will be replaced by LF the next time Git touches it\n"
+      "stderr": ""
     },
     {
       "command": [
@@ -25,7 +25,7 @@
         "tests/test_research_map.cjs"
       ],
       "exit_code": 0,
-      "stdout": "✔ ledger is one rooted tree with every node reachable and no orphan or cycle (5.33725ms)\n✔ search returns a matching leaf and its ancestors, without unrelated leaves (11.224ms)\n✔ scoped-exclusion filtering keeps open ancestors visible (2.373541ms)\n✔ focus and pinned filters select only their own matches while retaining paths (3.708958ms)\n✔ calibration and capped Eye evidence stay separate and the root remains unsolved (0.818041ms)\n✔ every branch has a concrete entry condition and stopped searches have a revisit gate (221.778209ms)\n✔ rule paths preserve scope and route coverage accounts for every descendant once (4.340584ms)\n✔ guided steps retain ancestors and immediate choices without pulling in other branches (0.649ms)\n✔ child groups preserve direct parent choices and subtree counts keep statuses separate (5.203584ms)\n✔ page script references only IDs present in the HTML template (0.946791ms)\n✔ actual page script renders, selects details, filters, and pins through DOM events (162.75475ms)\nℹ tests 11\nℹ suites 0\nℹ pass 11\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 446.222167\n",
+      "stdout": "✔ ledger is one rooted tree with every node reachable and no orphan or cycle (5.4285ms)\n✔ search returns a matching leaf and its ancestors, without unrelated leaves (10.923958ms)\n✔ scoped-exclusion filtering keeps open ancestors visible (2.146166ms)\n✔ focus and pinned filters select only their own matches while retaining paths (3.849959ms)\n✔ calibration and capped Eye evidence stay separate and the root remains unsolved (0.773875ms)\n✔ every branch has a concrete entry condition and stopped searches have a revisit gate (220.070209ms)\n✔ rule paths preserve scope and route coverage accounts for every descendant once (4.481541ms)\n✔ guided steps retain ancestors and immediate choices without pulling in other branches (0.655166ms)\n✔ child groups preserve direct parent choices and subtree counts keep statuses separate (5.505166ms)\n✔ page script references only IDs present in the HTML template (1.012292ms)\n✔ actual page script renders, selects details, filters, and pins through DOM events (166.123542ms)\nℹ tests 11\nℹ suites 0\nℹ pass 11\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 448.253209\n",
       "stderr": ""
     }
   ],
@@ -45,17 +45,11 @@
     "sha256": "501a4b7d1a4e260c7bdf11d846c2e16ce51a71c208f9d32b7ecbc73084f7e913"
   },
   "engine_and_checker_binary_unchanged": true,
-  "artifact_budget": {
-    "command": "python scripts/check_artifact_budget.py",
-    "exit_code": 0,
-    "stdout": "Staged results: 54 files; new 763,908 bytes; largest 102,910 bytes.\nPASS: artifact budget (metadata only; historical unchanged blobs not inspected).\n",
-    "stderr": "",
-    "scope": "Staged preflight; final staged metadata-only recheck follows receipt staging."
-  },
+  "artifact_budget": "Run after staging; result appended before final metadata-only staged recheck.",
   "clock": {
     "stage": "stage4 required map/diff checks complete",
-    "utc": "2026-10-28T23:07:12.737251+00:00",
-    "elapsed_awake_s": 2874.726071166,
-    "remaining_s": 11525.273928834
+    "utc": "2026-10-28T23:09:09.642469+00:00",
+    "elapsed_awake_s": 2991.630845125,
+    "remaining_s": 11408.369154875
   }
 }
