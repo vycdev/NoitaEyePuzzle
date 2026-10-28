@@ -1,8 +1,24 @@
-On October 29, 2026, the eighteen saved passage maps were studied as partial rearrangements of the eighty-three symbols.
-They connect eighty-one symbols while leaving two untouched, and a checked completion keeps those two symbols fixed.
-The four offsets between West One and East Two cannot all be powers of one rearrangement because two compositions disagree at a known symbol.
-The control sampler narrowly failed its mixing check, and the affine solver recovered only three of thirty-two planted labellings and did not earn an Eye test.
-No readable Eye text appeared, and the next task is to validate a faster affine solver entirely on fresh artificial maps.
+On October 29, 2026, a short exact check proved that the eighteen saved passage maps cannot all follow one simple arithmetic rule after the symbols are reordered.
+Artificial examples passed the safety check, while the five original maps and the West One to East Two cluster still leave that question open.
+A new fast program tested guesses only on artificial messages and kept every correct guess.
+It checked thousands of guesses each second, but it ruled out only a small share of wrong openings and some different letter names remained equally valid.
+No readable Eye text appeared, and the next task is to strengthen the artificial-message checks while respecting those equivalent answers.
+
+## Affine certificates and synthetic bombe — October 29, 2026
+
+Owner/orchestrator Tier 1; no readable Eye text, engine-on-Eye run, recovery gate credit or Tier 2 promotion. [Report](AFFINE_CERTIFICATES_AND_BOMBE_20261029.md), [main table](../results/affine_certificates_and_bombe_20261029/B_MAIN_TABLE.csv).
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier 1 / AB-affine | A common labelling makes all 18partial maps affine. | Frozen words<=6;32 affine/32 corrupted/64 fixed-support random pilot. | NOTHING for common global affine: shortest M8^-1 M9 fixes17/19 and moves2;0/32 false certificates,32/32clean 15retained,64/64 random refuted. | A–E and W1→E2 unresolved; exact certificate-free maximum10,selected affine decider UNKNOWN at 60s; no cipher exclusion. |
+| 2026-10-29 / Tier 1 / AB-special | Translation/dihedral restrictions survive the same maps. | Exact necessary special-case words,pair/triple tables and 262144subset maximum. | NOTHING scoped: translations refuted for all 18/A–E/cluster;dihedral refuted all 18/A–E,cluster unresolved;max 4/6. | Selected dihedral6subset INFEASIBLE; other maxima not decided; deterministic squared-word ordering correction preserved. |
+| 2026-10-29 / Tier 1 / AB-pilot | Last-disturbance menus can soundly reject wrong synthetic cribs. | 16fresh8EN8 FI;64 true/8064 wrong; independent proof checker and 208 old fixed-true-key cases. | UNCLEAR for useful attack:0/64 false rejections,606verified contradictions;208/208 old-feasible true-key cases survive. | Prefix necessary relaxation; NOT_REFUTED is undecided; optimized/native pilot decisions identical. |
+| 2026-10-29 / Tier 1 / AB-benchmark | A compiled bombe reaches1000 wrong guesses/s and 99%opening rejection. | 128fresh64EN64 FI;10368 wrong+128 true per opening/16/24/32;6 direct native workers. | UNCLEAR:0/512 false;reject4.67/8.61/13.90/20.80%;single7870/8833/5184/3688s^-1;4975verified traces. | Speed passes,power fails;6worker10^5banks2.28–5.32s filtering only;95.33%opening survivors. |
+| 2026-10-29 / Tier 1 / AB-equivalence | Every named wrong mutation can be soundly refuted. | Extend crib-name partial injections to full legal key renamings; independent physical witness replay. | NOTHING scoped:62/3456opening and 59/3456length 16mutants are full-ciphertext legal alternatives;mutation rejection ceiling98.21/98.29%. | Post-answer diagnostic; does not explain entire engine weakness or exclude99%combined-bank rejection. |
+| 2026-10-29 / Tier 1 / AB-long | Longer guesses rescue the menu engine. | 32 additional fresh plants;2112 wrong each at 48/64/96/full,128 true. | UNCLEAR:0/128 false;4029verified rejects;full natural93.18%,mutants4.26%,random83.66%;no99%tested rung. | Missing joint histories and initial-destination arrival constraints dominate; corrected long-input bound replays192earlier files exactly. |
+| 2026-10-29 / Tier 1 / AB-plugin | The same engine can handle cycle83_swap1_100. | 32fresh16EN16 FI;2112 wrong each opening/16,64 true. | UNCLEAR:0/64 false,0/4224 wrong rejected;~3.8k/4.2kper worker,6worker17.8k/19.8kper second. | Two endpoint variables and broad last-hit alternatives replace anchor axioms; no practical power. |
+
+NEXT: Add joint last-disturbance path propagation to the synthetic anchor-site bombe, with equivalence-aware scoring.
 
 ## Passage-map group structure — October 29, 2026
 
@@ -25,7 +41,7 @@ P1 upper bound 38 versus 4096; P2 main 45056; full validation incomplete. Availa
 | Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits / comparison |
 | --- | --- | --- | --- | --- |
 | 2026-10-28 / Tier 1 / SMF-null | Extra passages and the richest offset cluster persist beyond a mixed block-preserving null. | Independent 8 chains,65536 burn-in,256 thinning,16384 draws; three frozen upper-tail endpoints, Bonferroni 3. | **UNCLEAR / conditional retrospective evidence:** diagnostics PASS; extra p=0.0021361,adj=0.0064083; strength 5 p=0.934269,adj=1; global offset cluster p=6.10314e-05,adj=0.000183094. | Empirical mixing is not finite-time stationarity proof; [report](SELECTION_MATCHED_FAMILIES_20261028.md). |
-| 2026-10-28 / Tier 1 / SMF-source | Nine pinned books support 4,096 disjoint natural-tree source cases without changing the prior. | Exhaustive eligible 24-prefix occurrence count; every case requires 3 distinct starts. | **NOTHING / prerequisite impossible:** upper bound 38/4096 across9 books; three books have 0 natural roots. P1 main/power/control unavailable. | No source substitution or P1 family exclusion; [capacity](../results/selection_matched_families_20261028/SOURCE_CAPACITY.json). |
+| 2026-10-28 / Tier 1 / SMF-source | Nine pinned books support 4,096 disjoint natural-tree source cases without changing the prior. | Exhaustive eligible 24-prefix occurrence count; every case requires 3 distinct starts. | **NOTHING / prerequisite impossible:** upper bound 38/4096 across 9 books; three books have 0 natural roots. P1 main/power/control unavailable. | No source substitution or P1 family exclusion; [capacity](../results/selection_matched_families_20261028/SOURCE_CAPACITY.json). |
 | 2026-10-28 / Tier 1 / SMF-cycle83_swap1_100 | This supplied-key law matches selected passage and closure abundance under P2. | 4096 paired disjoint edited-source plants; unchanged detector/groupoid; frozen joint two-sided primary, Bonferroni 22. | **UNCLEAR / descriptive compatible:** corrected p=0.116597; Eye/median passages18/1, closures69/0. | P1 unavailable; full validation incomplete; source-allocation clarification disclosed; no text/key fit or gate credit; [report](SELECTION_MATCHED_FAMILIES_20261028.md). |
 | 2026-10-28 / Tier 1 / SMF-cycle83_anchor_site | This supplied-key law matches selected passage and closure abundance under P2. | 4096 paired disjoint edited-source plants; unchanged detector/groupoid; frozen joint two-sided primary, Bonferroni 22. | **UNCLEAR / descriptive compatible:** corrected p=0.0736402; Eye/median passages18/1, closures69/0. | P1 unavailable; full validation incomplete; source-allocation clarification disclosed; no text/key fit or gate credit; [report](SELECTION_MATCHED_FAMILIES_20261028.md). |
 | 2026-10-28 / Tier 1 / SMF-cycle83_cycle4_50 | This supplied-key law matches selected passage and closure abundance under P2. | 4096 paired disjoint edited-source plants; unchanged detector/groupoid; frozen joint two-sided primary, Bonferroni 22. | **UNCLEAR / descriptive compatible:** corrected p=0.12887; Eye/median passages18/1, closures69/0. | P1 unavailable; full validation incomplete; source-allocation clarification disclosed; no text/key fit or gate credit; [report](SELECTION_MATCHED_FAMILIES_20261028.md). |
@@ -62,29 +78,29 @@ NEXT: Test a synthetic repeated-phrase source prior that can produce four distin
 | 2026-10-28 / Tier 1 / U4 | A small stack of packet reversals creates context charts. | Each context chart is a product of 3 supplied random prefix packet reversals, lengths2..83. 2048 supplied fixtures; shared frozen R5 | **UNCLEAR / synthetic mechanism feasible, no Eye discrimination:** 2048/2048 exact triangles;2048/2048 noncommuting;shared frozen endpoint R5,16384 matchednulls,no new p. | Matched structure and finite-source limits; no readable text/key fit/gate credit; [report](IDEA_MARATHON_5_20261028.md). |
 | 2026-10-28 / Tier 1 / U5 | A transition-table interpreter emits universal no-double state codes. | Reversible table interpreter composes supplied per-letter permutation actions along 3 short synthetic words. 2048 supplied fixtures; shared frozen R4 | **DUPLICATE / zero new cipher coverage:** 2048/2048 exact triangles;2048/2048 noncommuting;shared frozen endpoint R4,16384 matchednulls,no new p. | Matched structure and finite-source limits; no readable text/key fit/gate credit; [report](IDEA_MARATHON_5_20261028.md). |
 
-U1–U5 synthetic preflights reuse existing frozen endpoints/nulls and add no new p-values. U5 is the existing full_xgak action-table alias and has0 new cipher coverage; four other mechanisms demonstrate feasibility, not identification. All 69 aligned groupoid closures are forced positional identities; context chart encoders give2048/2048 noncommuting consistent synthetic examples. [Full groupoid table](../results/idea_marathon_5_20261028/GROUPOID_TABLE.json), [all23endpoints](../results/idea_marathon_5_20261028/RESULTS.json), [regeneration](../results/idea_marathon_5_20261028/REPRODUCE.md).
+U1–U5 synthetic preflights reuse existing frozen endpoints/nulls and add no new p-values. U5 is the existing full_xgak action-table alias and has0 new cipher coverage; four other mechanisms demonstrate feasibility, not identification. All 69 aligned groupoid closures are forced positional identities; context chart encoders give2048/2048 noncommuting consistent synthetic examples. [Full groupoid table](../results/idea_marathon_5_20261028/GROUPOID_TABLE.json), [all 23 endpoints](../results/idea_marathon_5_20261028/RESULTS.json), [regeneration](../results/idea_marathon_5_20261028/REPRODUCE.md).
 
 NEXT: Validate the extra W1→E2 cluster under a block-preserving sampler with a certified conditional distribution.
 
 ## Isomorph selection-matched study — October 28, 2026
 
-Owner/orchestrator Tier1; start18:23:55UTC, four-hour monotonic awake cap. Protocol SHA-256 `b4abc537c4b58f78ede95422bdc8ed25aa5a249071471a872db3d157b242fc66` precedes the sole Eye detector read. A–E re-found5/5exact;18unoriented/36directed passages,13extras all retained. Independent detector controls128/128, including32planted passages;128renaming and576inverse checks pass. Required16prior-pinned books, identified9present (3EN/6FI), shortfall7. Main/power/null samples not generated; all conditional/corrected p-values, eye-like-algebra fractions, control outcomes and null false-positive rates unavailable. This is source-blocked and uninformative, not failed0/36power, zero null false positives or a family exclusion. [Full report](ISOMORPH_SELECTION_MATCHED_20261028.md), [protocol](../results/isomorph_selection_matched_20261028/PROTOCOL.json), [replay](../results/isomorph_selection_matched_20261028/DETECTOR_REPLAY.json), [blockage](../results/isomorph_selection_matched_20261028/SOURCE_AVAILABILITY.json).
+Owner/orchestrator Tier 1; start18:23:55UTC, four-hour monotonic awake cap. Protocol SHA-256 `b4abc537c4b58f78ede95422bdc8ed25aa5a249071471a872db3d157b242fc66` precedes the sole Eye detector read. A–E re-found5/5exact;18unoriented/36directed passages,13 extras all retained. Independent detector controls128/128, including32planted passages;128renaming and 576inverse checks pass. Required16 prior-pinned books, identified9present (3 EN/6 FI), shortfall7. Main/power/null samples not generated; all conditional/corrected p-values, eye-like-algebra fractions, control outcomes and null false-positive rates unavailable. This is source-blocked and uninformative, not failed0/36power, zero null false positives or a family exclusion. [Full report](ISOMORPH_SELECTION_MATCHED_20261028.md), [protocol](../results/isomorph_selection_matched_20261028/PROTOCOL.json), [replay](../results/isomorph_selection_matched_20261028/DETECTOR_REPLAY.json), [blockage](../results/isomorph_selection_matched_20261028/SOURCE_AVAILABILITY.json).
 
 | Date / tier | Hypothesis and expected observation | Test | Result and numerical receipt | Limits / comparison |
 | --- | --- | --- | --- | --- |
-| 2026-10-28 / Tier1 | A documented deterministic passage detector re-finds A–E without tuning on the eyes. | Freeze length≥24, repeat strength≥3,≤25%literal equality, maximal bijections in prefix-trimmed tails; scan all ordered distinct pairs/offsets once. | UNCLEAR for new discovery:5/5exact known windows;13extras;128/128independent artificial correctness checks. | Known-structure replay, no new cipher SIGNAL or family discrimination. |
-| 2026-10-28 / Tier1 | `cycle83_swap1_100` can reproduce selection-matched passage algebra. | Frozen4096plants+4096nulls, four independent power cases planned. | UNCLEAR / NOT MEASURED: source prerequisite blocked;0plants,0nulls,0power evaluated; p and eye-like fraction unavailable. | No rejection, recovery credit, family preference or SIGNAL; [report](ISOMORPH_SELECTION_MATCHED_20261028.md). |
-| 2026-10-28 / Tier1 | `cycle83_anchor_site` can reproduce selection-matched passage algebra. | Frozen4096plants+4096nulls, four independent power cases planned. | UNCLEAR / NOT MEASURED: source prerequisite blocked;0plants,0nulls,0power evaluated; p and eye-like fraction unavailable. | No rejection, recovery credit, family preference or SIGNAL; [report](ISOMORPH_SELECTION_MATCHED_20261028.md). |
-| 2026-10-28 / Tier1 | `cycle83_cycle4_50` can reproduce selection-matched passage algebra. | Frozen4096plants+4096nulls, four independent power cases planned. | UNCLEAR / NOT MEASURED: source prerequisite blocked;0plants,0nulls,0power evaluated; p and eye-like fraction unavailable. | No rejection, recovery credit, family preference or SIGNAL; [report](ISOMORPH_SELECTION_MATCHED_20261028.md). |
-| 2026-10-28 / Tier1 | `cycle83_swap3_50` can reproduce selection-matched passage algebra. | Frozen4096plants+4096nulls, four independent power cases planned. | UNCLEAR / NOT MEASURED: source prerequisite blocked;0plants,0nulls,0power evaluated; p and eye-like fraction unavailable. | No rejection, recovery credit, family preference or SIGNAL; [report](ISOMORPH_SELECTION_MATCHED_20261028.md). |
-| 2026-10-28 / Tier1 | `cycle83_swap2_50` can reproduce selection-matched passage algebra. | Frozen4096plants+4096nulls, four independent power cases planned. | UNCLEAR / NOT MEASURED: source prerequisite blocked;0plants,0nulls,0power evaluated; p and eye-like fraction unavailable. | No rejection, recovery credit, family preference or SIGNAL; [report](ISOMORPH_SELECTION_MATCHED_20261028.md). |
-| 2026-10-28 / Tier1 | `cycle83_cycle3_50` can reproduce selection-matched passage algebra. | Frozen4096plants+4096nulls, four independent power cases planned. | UNCLEAR / NOT MEASURED: source prerequisite blocked;0plants,0nulls,0power evaluated; p and eye-like fraction unavailable. | No rejection, recovery credit, family preference or SIGNAL; [report](ISOMORPH_SELECTION_MATCHED_20261028.md). |
-| 2026-10-28 / Tier1 | `generic_anchor_site` can reproduce selection-matched passage algebra. | Frozen4096plants+4096nulls, four independent power cases planned. | UNCLEAR / NOT MEASURED: source prerequisite blocked;0plants,0nulls,0power evaluated; p and eye-like fraction unavailable. | No rejection, recovery credit, family preference or SIGNAL; [report](ISOMORPH_SELECTION_MATCHED_20261028.md). |
-| 2026-10-28 / Tier1 | `generic_swap2_50` can reproduce selection-matched passage algebra. | Frozen4096plants+4096nulls, four independent power cases planned. | UNCLEAR / NOT MEASURED: source prerequisite blocked;0plants,0nulls,0power evaluated; p and eye-like fraction unavailable. | No rejection, recovery credit, family preference or SIGNAL; [report](ISOMORPH_SELECTION_MATCHED_20261028.md). |
-| 2026-10-28 / Tier1 | `generic_swap1_50` can reproduce selection-matched passage algebra. | Frozen4096plants+4096nulls, four independent power cases planned. | UNCLEAR / NOT MEASURED: source prerequisite blocked;0plants,0nulls,0power evaluated; p and eye-like fraction unavailable. | No rejection, recovery credit, family preference or SIGNAL; [report](ISOMORPH_SELECTION_MATCHED_20261028.md). |
-| 2026-10-28 / Tier1 | Non-abelian control separates from pure rotation at≥90%power; matched nulls have≤5%eye-like algebra. | Frozen80control-power cases and4096nulls per law/control. | NOT MEASURED:0generated/evaluated; power and false-positive rate unavailable. | Detector correctness controls are not law-power plants. |
+| 2026-10-28 / Tier 1 | A documented deterministic passage detector re-finds A–E without tuning on the eyes. | Freeze length≥24, repeat strength≥3,≤25%literal equality, maximal bijections in prefix-trimmed tails; scan all ordered distinct pairs/offsets once. | UNCLEAR for new discovery:5/5exact known windows;13 extras;128/128 independent artificial correctness checks. | Known-structure replay, no new cipher SIGNAL or family discrimination. |
+| 2026-10-28 / Tier 1 | `cycle83_swap1_100` can reproduce selection-matched passage algebra. | Frozen4096 plants+4096nulls, four independent power cases planned. | UNCLEAR / NOT MEASURED: source prerequisite blocked;0 plants,0nulls,0power evaluated; p and eye-like fraction unavailable. | No rejection, recovery credit, family preference or SIGNAL; [report](ISOMORPH_SELECTION_MATCHED_20261028.md). |
+| 2026-10-28 / Tier 1 | `cycle83_anchor_site` can reproduce selection-matched passage algebra. | Frozen4096 plants+4096nulls, four independent power cases planned. | UNCLEAR / NOT MEASURED: source prerequisite blocked;0 plants,0nulls,0power evaluated; p and eye-like fraction unavailable. | No rejection, recovery credit, family preference or SIGNAL; [report](ISOMORPH_SELECTION_MATCHED_20261028.md). |
+| 2026-10-28 / Tier 1 | `cycle83_cycle4_50` can reproduce selection-matched passage algebra. | Frozen4096 plants+4096nulls, four independent power cases planned. | UNCLEAR / NOT MEASURED: source prerequisite blocked;0 plants,0nulls,0power evaluated; p and eye-like fraction unavailable. | No rejection, recovery credit, family preference or SIGNAL; [report](ISOMORPH_SELECTION_MATCHED_20261028.md). |
+| 2026-10-28 / Tier 1 | `cycle83_swap3_50` can reproduce selection-matched passage algebra. | Frozen4096 plants+4096nulls, four independent power cases planned. | UNCLEAR / NOT MEASURED: source prerequisite blocked;0 plants,0nulls,0power evaluated; p and eye-like fraction unavailable. | No rejection, recovery credit, family preference or SIGNAL; [report](ISOMORPH_SELECTION_MATCHED_20261028.md). |
+| 2026-10-28 / Tier 1 | `cycle83_swap2_50` can reproduce selection-matched passage algebra. | Frozen4096 plants+4096nulls, four independent power cases planned. | UNCLEAR / NOT MEASURED: source prerequisite blocked;0 plants,0nulls,0power evaluated; p and eye-like fraction unavailable. | No rejection, recovery credit, family preference or SIGNAL; [report](ISOMORPH_SELECTION_MATCHED_20261028.md). |
+| 2026-10-28 / Tier 1 | `cycle83_cycle3_50` can reproduce selection-matched passage algebra. | Frozen4096 plants+4096nulls, four independent power cases planned. | UNCLEAR / NOT MEASURED: source prerequisite blocked;0 plants,0nulls,0power evaluated; p and eye-like fraction unavailable. | No rejection, recovery credit, family preference or SIGNAL; [report](ISOMORPH_SELECTION_MATCHED_20261028.md). |
+| 2026-10-28 / Tier 1 | `generic_anchor_site` can reproduce selection-matched passage algebra. | Frozen4096 plants+4096nulls, four independent power cases planned. | UNCLEAR / NOT MEASURED: source prerequisite blocked;0 plants,0nulls,0power evaluated; p and eye-like fraction unavailable. | No rejection, recovery credit, family preference or SIGNAL; [report](ISOMORPH_SELECTION_MATCHED_20261028.md). |
+| 2026-10-28 / Tier 1 | `generic_swap2_50` can reproduce selection-matched passage algebra. | Frozen4096 plants+4096nulls, four independent power cases planned. | UNCLEAR / NOT MEASURED: source prerequisite blocked;0 plants,0nulls,0power evaluated; p and eye-like fraction unavailable. | No rejection, recovery credit, family preference or SIGNAL; [report](ISOMORPH_SELECTION_MATCHED_20261028.md). |
+| 2026-10-28 / Tier 1 | `generic_swap1_50` can reproduce selection-matched passage algebra. | Frozen4096 plants+4096nulls, four independent power cases planned. | UNCLEAR / NOT MEASURED: source prerequisite blocked;0 plants,0nulls,0power evaluated; p and eye-like fraction unavailable. | No rejection, recovery credit, family preference or SIGNAL; [report](ISOMORPH_SELECTION_MATCHED_20261028.md). |
+| 2026-10-28 / Tier 1 | Non-abelian control separates from pure rotation at≥90%power; matched nulls have≤5%eye-like algebra. | Frozen80control-power cases and 4096nulls per law/control. | NOT MEASURED:0generated/evaluated; power and false-positive rate unavailable. | Detector correctness controls are not law-power plants. |
 
-No Eye key/plaintext fit or readable output, no recovery-gate credit/change, no Tier2promotion. AGENTS/historical sources preserved; no pending rows remained. Source rule unchanged after replay; no smaller-source substitute. No private/scratch/answer access, game/login/contact/post/settings/power logs or other-process action. Original index read-only; isolated task-local publication checkout. All task/temp/cache writes repository-local.
+No Eye key/plaintext fit or readable output, no recovery-gate credit/change, no Tier 2 promotion. AGENTS/historical sources preserved; no pending rows remained. Source rule unchanged after replay; no smaller-source substitute. No private/scratch/answer access, game/login/contact/post/settings/power logs or other-process action. Original index read-only; isolated task-local publication checkout. All task/temp/cache writes repository-local.
 
 NEXT: Prepare and pin a public sixteen-book EN/FI source corpus for a newly frozen selection-matched simulation, preserving the completed detector replay.
 
@@ -105,25 +121,25 @@ Owner/orchestrator Tier 1; no Eye fit or readable output, zero recovery-gate cre
 | 2026-10-28 / Tier 1 | cycle83_swap1_100: F1-F5 distinguish its frozen source/key prior. | 2048 plants +2048 matched nulls, 2 independent power cases; frozen training/reference/calibration. | UNCLEAR: formal leader, not identification; raw joint=0.005854, nine-law corrected=0.052683. | Round 1=0.385965; power/control limits and full feature ranks in [report](FAMILY_DISCRIMINATION_R2_20261028.md). |
 | 2026-10-28 / Tier 1 | generic_swap2_50: F1-F5 distinguish its frozen source/key prior. | 2048 plants +2048 matched nulls, 2 independent power cases; frozen training/reference/calibration. | UNCLEAR: formally disfavored, validation failed; raw joint=0.004878, nine-law corrected=0.043902. | Round 1=0.187135; power/control limits and full feature ranks in [report](FAMILY_DISCRIMINATION_R2_20261028.md). |
 
-No interrupted round 2 draft found; round 1 generator/protocols reused. Pending idea rows were already integrated by the prior published task. Owner recovery rule remains 98% plus certified equivalence; no AGENTS Completed section or Tier 2promotion. Original index read-only; isolated publication checkout based on the preceding published anchor closeout. Initial overly broad filename-only discovery is disclosed; no private/answer content accessed. All task/temp/bulk writes local; no game/login/contact/external post/settings/power logs or unrelated-process action.
+No interrupted round 2 draft found; round 1 generator/protocols reused. Pending idea rows were already integrated by the prior published task. Owner recovery rule remains 98% plus certified equivalence; no AGENTS Completed section or Tier 2 promotion. Original index read-only; isolated publication checkout based on the preceding published anchor closeout. Initial overly broad filename-only discovery is disclosed; no private/answer content accessed. All task/temp/bulk writes local; no game/login/contact/external post/settings/power logs or unrelated-process action.
 
 NEXT: Build and validate a synthetic-only family discriminator that selects isomorph passages by the same rule used for A-E, with fresh keys and independent source books. New owner/orchestrator direction required; not started here.
 
 ## Anchor-site crib feasibility — October 28, 2026
 
-Owner/orchestrator Tier1 on the Mac mini; start2026-10-28T17:03:25UTC; four-hour monotonic awake cap includes closeout. One executor, no subagents, at most4native+1single-worker CP process. Fresh4EN4FI use the exact nine body lengths/opening tree and the frozen anchor_site/all-template char/.12 source. The same8plants are tested at4levels; these are32runs, not32independent plants. [Full report](ANCHOR_SITE_CRIB_FEASIBILITY_20261028.md), [summary](../results/anchor_site_crib_feasibility_20261028/SUMMARY.json), [protocol](../results/anchor_site_crib_feasibility_20261028/PARTIAL_PROTOCOL.json).
+Owner/orchestrator Tier 1 on the Mac mini; start2026-10-28T17:03:25UTC; four-hour monotonic awake cap includes closeout. One executor, no subagents, at most4 native+1 single-worker CP process. Fresh4EN4 FI use the exact nine body lengths/opening tree and the frozen anchor_site/all-template char/.12 source. The same8 plants are tested at 4levels; these are32runs, not32 independent plants. [Full report](ANCHOR_SITE_CRIB_FEASIBILITY_20261028.md), [summary](../results/anchor_site_crib_feasibility_20261028/SUMMARY.json), [protocol](../results/anchor_site_crib_feasibility_20261028/PARTIAL_PROTOCOL.json).
 
-| Hypothesis / expected observation | Test and numerical result | Tier1 outcome |
+| Hypothesis / expected observation | Test and numerical result | Tier 1 outcome |
 | --- | --- | --- |
-| Shared openings identify enough of an anchor key to extend all messages. | 151known characters/42distinct prefix events;8/8prefix fits but0/8complete,0/8≥98%,180s/case. Exact latent-letter companion0/8at60s. | **UNCLEAR:** capped recovery UNKNOWN; no family exclusion or gate credit. |
-| 32known characters per body suffice for full extension. | 288known/179distinct prefix events;0/8complete/≥98%/exact,180s/case;3/8complete prefix consistency only. | **UNCLEAR:** prefix compatibility supplies no full recovery. |
+| Shared openings identify enough of an anchor key to extend all messages. | 151known characters/42 distinct prefix events;8/8 prefix fits but0/8 complete,0/8≥98%,180s/case. Exact latent-letter companion0/8at60s. | **UNCLEAR:** capped recovery UNKNOWN; no family exclusion or gate credit. |
+| 32known characters per body suffice for full extension. | 288known/179 distinct prefix events;0/8 complete/≥98%/exact,180s/case;3/8 complete prefix consistency only. | **UNCLEAR:** prefix compatibility supplies no full recovery. |
 | 64known characters per body permit a legal high-accuracy continuation. | 576known;8/8≥98%+equivalence (EN4/4,FI4/4),2/8exact;99.5983%characters,2.905–99.384s. Selected deck664/664,read215/228,dest206/228planted agreement after rotation normalization. | **UNCLEAR:** synthetic prerequisite with a correct long crib passes; no usable guessing method or Eye SIGNAL. |
-| 96known characters per body improve the same recovery. | 864known;8/8≥98%+equivalence (EN4/4,FI4/4),4/8exact;99.9026%characters,3.558–41.799s. Deck664/664,read223/228,dest215/228agreement. All16long outputs/16,432characters independently re-encrypt. | **UNCLEAR:** correct-crib calibration; no owner gate. |
-| Short cribs uniquely fix key entries/plaintext. | Post-answer43,716local full-key tests plus naming/unused-destination orbits. Opening plaintext lower bounds3,628,800–87,178,291,200per case;32bounds6–39,916,800;64bounds1–30;96bounds1–27. Global counts/forced entries UNKNOWN;1is no uniqueness proof. | **NOTHING for witnessed uniqueness claims; UNCLEAR globally.** Component agreement is not forced-entry certification. |
-| Plausible wrong natural cribs can be rejected cheaply. | Separate-book exact-tree8guesses: openings3UNSAT/3prefixSAT/2UNKNOWN at30s;327UNSAT/1UNKNOWN. Longer guesses inherit7short-prefix contradictions. Same180sfull pipeline0/8accepts,8UNKNOWN. | **UNCLEAR:** prefix false fits persist; no population false-accept claim. |
-| The crib route now supports a frozen owner gate. | Full opening cost.00556guesses/worker/s (.0222/s at4workers);100,000capped guesses52.1four-worker days. First tested success needs576correct known characters; no natural candidate generator/matched recovery-null suite validated. | **NOT READY:** no gate drafted/frozen/run, zero gate credit or actual-input authorization. |
+| 96known characters per body improve the same recovery. | 864known;8/8≥98%+equivalence (EN4/4,FI4/4),4/8exact;99.9026%characters,3.558–41.799s. Deck664/664,read223/228,dest215/228agreement. All16long outputs/16,432 characters independently re-encrypt. | **UNCLEAR:** correct-crib calibration; no owner gate. |
+| Short cribs uniquely fix key entries/plaintext. | Post-answer43,716local full-key tests plus naming/unused-destination orbits. Opening plaintext lower bounds3,628,800–87,178,291,200 per case;32bounds6–39,916,800;64bounds1–30;96bounds1–27. Global counts/forced entries UNKNOWN;1is no uniqueness proof. | **NOTHING for witnessed uniqueness claims; UNCLEAR globally.** Component agreement is not forced-entry certification. |
+| Plausible wrong natural cribs can be rejected cheaply. | Separate-book exact-tree8guesses: openings3UNSAT/3prefixSAT/2UNKNOWN at 30s;327UNSAT/1UNKNOWN. Longer guesses inherit7short-prefix contradictions. Same180sfull pipeline0/8accepts,8UNKNOWN. | **UNCLEAR:** prefix false fits persist; no population false-accept claim. |
+| The crib route now supports a frozen owner gate. | Full opening cost.00556guesses/worker/s (.0222/s at 4 workers);100,000capped guesses52.1four-worker days. First tested success needs576correct known characters; no natural candidate generator/matched recovery-null suite validated. | **NOT READY:** no gate drafted/frozen/run, zero gate credit or actual-input authorization. |
 
-The active owner rule is98%plus certified ciphertext equivalence with exact all-message reencryption and clean matched nulls; proved unique plaintexts still require exact recovery. Two full-size fixed-key latent controls and two reset-contradiction controls pass;79saved local alternative-witness checks and16normalized selected-key checks pass. No private fixture/historical Eye answer, game/saves/login/contact/external research post, unrelated-process action, persistent settings or power/event logs. Initial task bytecode-cache and inherited compiler-temp issues are disclosed and corrected for reproduction; all named research outputs stay repository-local. Historical AGENTS/source/receipt bytes are preserved. Original Git metadata is sandbox-read-only; delivery uses an isolated repository-local publication checkout when available. Suppression counter remains retired.
+The active owner rule is98%plus certified ciphertext equivalence with exact all-message reencryption and clean matched nulls; proved unique plaintexts still require exact recovery. Two full-size fixed-key latent controls and two reset-contradiction controls pass;79saved local alternative-witness checks and 16normalized selected-key checks pass. No private fixture/historical Eye answer, game/saves/login/contact/external research post, unrelated-process action, persistent settings or power/event logs. Initial task bytecode-cache and inherited compiler-temp issues are disclosed and corrected for reproduction; all named research outputs stay repository-local. Historical AGENTS/source/receipt bytes are preserved. Original Git metadata is sandbox-read-only; delivery uses an isolated repository-local publication checkout when available. Suppression counter remains retired.
 
 **NEXT:** Derive and test compact repeat-card constraints for unknown suffix letters on fresh anchor_site plants. New direction required; not started here. The interrupted family-discrimination round2 remains queued, not abandoned.
 
@@ -137,14 +153,14 @@ The fixed reader-anchored ring equation and physical known-plaintext recovery wo
 
 | Date / Tier | Hypothesis | Test and numerical result | Outcome |
 | --- | --- | --- | --- |
-| 2026-10-27 / Tier1 | Fixed reader anchoring creates a repeat-gap equation | 32 plants/32,864 characters;10,997 clean gaps satisfy x_b−z_a=g−1;4,002 displaced,16 accidental fits | UNCLEAR: exact synthetic mechanism verified, no Eye SIGNAL |
-| 2026-10-27 / Tier1 | Known plaintext plus supplied reads identifies a legal decoder | Fresh4EN+4FI:8/8 exact,0.026–0.058s; all9 bodies re-encrypt | UNCLEAR: prerequisite passes; original entries need not be unique |
-| 2026-10-27 / Tier1 | Known plaintext with no key components recovers the physical model | Initial frozen cohort7/8 at120s; revised portable fresh4EN+4FI8/8 at5.305–7.047s,180s caps | UNCLEAR: prerequisite passes; first failure preserved |
-| 2026-10-27 / Tier1 | Ciphertexts uniquely identify named plaintext in anchor_site | 44,017 exact local alternative keys;7/8 have non-renaming witnesses changing1–6/1027; all8 have full-name permutation witnesses | NOTHING for model-only uniqueness in those witnessed cases; no universal exclusion |
-| 2026-10-27 / Tier1 | True unnamed tokens can be named by the frozen fourgram scorer | Development8 cases:0/8 exact,98.32% characters,10s/case | UNCLEAR: rare-name limitation, no gate credit |
-| 2026-10-27 / Tier1 | Joint ciphertext-only two-bank/initial-deck recovery | Fresh4EN+4FI:0/8 complete,0/8 exact;180s/case;8 no-double+8 generic-anchor+8 free-cycle controls, overlapping coverage | UNCLEAR: bounded recovery UNKNOWN, no useful null separation, no gate draft |
+| 2026-10-27 / Tier 1 | Fixed reader anchoring creates a repeat-gap equation | 32 plants/32,864 characters;10,997 clean gaps satisfy x_b−z_a=g−1;4,002 displaced,16 accidental fits | UNCLEAR: exact synthetic mechanism verified, no Eye SIGNAL |
+| 2026-10-27 / Tier 1 | Known plaintext plus supplied reads identifies a legal decoder | Fresh4 EN+4 FI:8/8 exact,0.026–0.058s; all 9 bodies re-encrypt | UNCLEAR: prerequisite passes; original entries need not be unique |
+| 2026-10-27 / Tier 1 | Known plaintext with no key components recovers the physical model | Initial frozen cohort7/8 at 120s; revised portable fresh4 EN+4FI8/8 at 5.305–7.047s,180s caps | UNCLEAR: prerequisite passes; first failure preserved |
+| 2026-10-27 / Tier 1 | Ciphertexts uniquely identify named plaintext in anchor_site | 44,017 exact local alternative keys;7/8 have non-renaming witnesses changing1–6/1027; all 8 have full-name permutation witnesses | NOTHING for model-only uniqueness in those witnessed cases; no universal exclusion |
+| 2026-10-27 / Tier 1 | True unnamed tokens can be named by the frozen fourgram scorer | Development8 cases:0/8 exact,98.32% characters,10s/case | UNCLEAR: rare-name limitation, no gate credit |
+| 2026-10-27 / Tier 1 | Joint ciphertext-only two-bank/initial-deck recovery | Fresh4 EN+4 FI:0/8 complete,0/8 exact;180s/case;8 no-double+8 generic-anchor+8 free-cycle controls, overlapping coverage | UNCLEAR: bounded recovery UNKNOWN, no useful null separation, no gate draft |
 
-[Full report](ANCHOR_SITE_RECOVERY_20261027.md) and [compact receipts](../results/anchor_site_recovery_20261027/CIPHER_AUDIT.json). Shared research-map and ledger integration belongs to the orchestrator. No Eye input access, fitted Eye key, readable Eye output, new SIGNAL, Tier2 or gate credit; suppression counter stays retired.
+[Full report](ANCHOR_SITE_RECOVERY_20261027.md) and [compact receipts](../results/anchor_site_recovery_20261027/CIPHER_AUDIT.json). Shared research-map and ledger integration belongs to the orchestrator. No Eye input access, fitted Eye key, readable Eye output, new SIGNAL, Tier 2 or gate credit; suppression counter stays retired.
 
 NEXT: Recover the initial deck from ciphertext on fresh anchor_site plants with both read and destination banks supplied. New direction required; not started.
 
@@ -155,12 +171,12 @@ We tried simple card-ring rules using ordered decks, earlier lore keywords, lett
 
 | Hypothesis | Expected observation and test | Tier 1 result and numerical line |
 | --- | --- | --- |
-| The fixed reader-anchored single-83-cycle rule uses natural literal initial decks, arithmetic letter sites and simple destinations. | Declare the complete finite menu before Eye access; require random English/Finnish plants at rank 1, then deterministic invalid-site abort and exact re-encryption. | **NOTHING in this menu:** 7,277,293,920 named settings /279,895,920 numeric settings /2,519,063,280 all-nine message trials;0 complete bodies/caps, longest17. Corrected fresh4EN4FI controls8/8exact rank1; initial7/8cut-coordinate bug preserved before Eye access.0 fitted key/gate credit. |
-| The same literal rule starts from one of sixteen simple odd-faro-prepared decks. | One extension declared only after base exhaustion; retain other settings, skip exact base overlaps, require fresh rank-1 plants. | **NOTHING in this menu:** 4,284,355,088 new named settings /164,782,888 numeric settings /1,483,045,992 message trials;39,638,144 exact base overlaps skipped;0 complete bodies/caps, longest18. Fresh4EN4FI controls8/8exact rank1;0 fitted key/gate credit. |
+| The fixed reader-anchored single-83-cycle rule uses natural literal initial decks, arithmetic letter sites and simple destinations. | Declare the complete finite menu before Eye access; require random English/Finnish plants at rank 1, then deterministic invalid-site abort and exact re-encryption. | **NOTHING in this menu:** 7,277,293,920 named settings /279,895,920 numeric settings /2,519,063,280 all-nine message trials;0 complete bodies/caps, longest17. Corrected fresh4EN4 FI controls8/8exact rank1; initial7/8cut-coordinate bug preserved before Eye access.0 fitted key/gate credit. |
+| The same literal rule starts from one of sixteen simple odd-faro-prepared decks. | One extension declared only after base exhaustion; retain other settings, skip exact base overlaps, require fresh rank-1 plants. | **NOTHING in this menu:** 4,284,355,088 new named settings /164,782,888 numeric settings /1,483,045,992 message trials;39,638,144 exact base overlaps skipped;0 complete bodies/caps, longest18. Fresh4EN4 FI controls8/8exact rank1;0 fitted key/gate credit. |
 
 Combined: **11,561,649,008 new named settings**, **444,678,808 numeric settings**, **4,002,109,272 numeric message trials**, zero complete or ≥20-character outputs. Full selected reading:1,040 strings/605 distinct, no sustained Finnish/English. Independent binary accounting:76,315,844 retained rows; separate forward replay:17,034 candidates/329,717 characters with exact first halts for16,941 incomplete candidates. The 5,329 earlier magician/classic banks have no matching full physical action bank under the declared rotation-plus-one-swap comparison; this bounded audit does not classify every historical gauge equivalence. Internal aliases skipped13,625,560,208; exact base-extension duplicates skipped39,638,144.
 
-Owner/orchestrator Tier1, `side/anchorlit`, conservative start2026-10-27 20:39:00UTC, 12,600 measured-awake-second cap. Research/inspection checkpoint21:06:43UTC at1,663.820 charged awake seconds; closeout remains under the same cap. Four native workers, repository-local writes/temp/cache only. No private fixture/historical-answer content, game/saves/login/install/download/contact/external research post/other-process intervention/settings/power or event logs. Initial filename discovery was too broad; immediately narrowed to exact paths, with no private/historical-answer content exposure. Shared AGENTS/README/IDEAS/map untouched; owner exact-plaintext gate unchanged. Report:[ANCHOR_SITE_LITERAL_SWEEP_20261027.md](ANCHOR_SITE_LITERAL_SWEEP_20261027.md); compact receipts:[results/anchor_site_literal_sweep_20261027](../results/anchor_site_literal_sweep_20261027/).
+Owner/orchestrator Tier 1, `side/anchorlit`, conservative start2026-10-27 20:39:00UTC, 12,600 measured-awake-second cap. Research/inspection checkpoint21:06:43UTC at 1,663.820 charged awake seconds; closeout remains under the same cap. Four native workers, repository-local writes/temp/cache only. No private fixture/historical-answer content, game/saves/login/install/download/contact/external research post/other-process intervention/settings/power or event logs. Initial filename discovery was too broad; immediately narrowed to exact paths, with no private/historical-answer content exposure. Shared AGENTS/README/IDEAS/map untouched; owner exact-plaintext gate unchanged. Report:[ANCHOR_SITE_LITERAL_SWEEP_20261027.md](ANCHOR_SITE_LITERAL_SWEEP_20261027.md); compact receipts:[results/anchor_site_literal_sweep_20261027](../results/anchor_site_literal_sweep_20261027/).
 
 NEXT: Compare this finite literal result with side/anchor's general-model synthetic solver controls before authorizing any fitted Eye recovery. No further task started.
 
@@ -181,47 +197,47 @@ The original aggregation, its low lower-tail sensitivity, the declared correctio
 
 | Date / Tier | Specific law | Test / trials | Outcome | Compact evidence |
 | --- | --- | --- | --- | --- |
-| 2026-10-27 / Tier1 | cycle83_swap1_100 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.385965 | M 143/1024; D 613/1024; Z83 86/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | cycle83_anchor_site + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.346979 | M 138/1024; D 539/1024; Z83 74/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | cycle83_cycle4_50 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.321637 | M 166/1024; D 577/1024; Z83 167/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | cycle83_swap3_50 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.313840 | M 364/1024; D 756/1024; Z83 42/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | cycle83_swap2_50 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.309942 | M 164/1024; D 586/1024; Z83 172/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | cycle83_cycle3_50 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.307992 | M 81/1024; D 452/1024; Z83 341/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | generic_cycle3_50 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.191033 | M 21/1024; D 285/1024; Z83 19/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | generic_swap2_50 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.187135 | M 69/1024; D 421/1024; Z83 16/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | generic_cycle4_50 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.169591 | M 87/1024; D 465/1024; Z83 11/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | generic_anchor_site + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.163743 | M 123/1024; D 514/1024; Z83 10/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | cycle83_swap1_50 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.152047 | M 7/1024; D 194/1024; Z83 707/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | generic_swap1_100 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.148148 | M 65/1024; D 448/1024; Z83 18/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | cycle83_cycle3_100 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.120858 | M 369/1024; D 800/1024; Z83 16/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | generic_swap3_50 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.116959 | M 208/1024; D 669/1024; Z83 1/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | cycle83_cycle4_100 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.115010 | M 495/1024; D 893/1024; Z83 6/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | cycle83_swap2_100 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.105263 | M 484/1024; D 861/1024; Z83 14/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | generic_cycle3_100 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.076023 | M 236/1024; D 695/1024; Z83 5/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | generic_swap2_100 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.060429 | M 371/1024; D 835/1024; Z83 4/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | generic_cycle4_100 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.052632 | M 400/1024; D 810/1024; Z83 5/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | generic_swap3_100 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.044834 | M 570/1024; D 902/1024; Z83 3/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | recency_broad + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.042885 | M 48/1024; D 1019/1024; Z83 6/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | generic_swap1_50 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.027290 | M 2/1024; D 123/1024; Z83 36/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | cycle83_swap3_100 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.027290 | M 637/1024; D 905/1024; Z83 7/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | shared_1 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.015595 | M 0/1024; D 0/1024; Z83 80/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | generic_cut_100 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.011696 | M 867/1024; D 963/1024; Z83 1/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | shared_3 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.009747 | M 850/1024; D 956/1024; Z83 0/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | seeded_deck + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.009747 | M 834/1024; D 957/1024; Z83 2/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | cuts_swaps + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.009747 | M 845/1024; D 973/1024; Z83 2/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | recency_far + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.009747 | M 6/1024; D 1024/1024; Z83 41/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | full_xgak + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.007797 | M 855/1024; D 966/1024; Z83 2/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | finite_gap + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.007797 | M 823/1024; D 941/1024; Z83 6/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | finite_local + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.007797 | M 3/1024; D 948/1024; Z83 0/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | generic_cut_50 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.005848 | M 839/1024; D 977/1024; Z83 8/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | shared_5 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.005848 | M 856/1024; D 960/1024; Z83 5/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | in_faro + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.005848 | M 849/1024; D 954/1024; Z83 5/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | generic_anchor_card + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.005848 | M 438/1024; D 583/1024; Z83 5/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | recency_pools + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.005848 | M 0/1024; D 1011/1024; Z83 2/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | cycle83_cut_50 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.003899 | M 857/1024; D 971/1024; Z83 6/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | shared_2 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.001949 | M 816/1024; D 964/1024; Z83 4/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | cycle83_cut_100 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.001949 | M 835/1024; D 968/1024; Z83 2/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
-| 2026-10-27 / Tier1 | cycle83_anchor_card + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.001949 | M 529/1024; D 582/1024; Z83 34/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | cycle83_swap1_100 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.385965 | M 143/1024; D 613/1024; Z83 86/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | cycle83_anchor_site + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.346979 | M 138/1024; D 539/1024; Z83 74/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | cycle83_cycle4_50 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.321637 | M 166/1024; D 577/1024; Z83 167/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | cycle83_swap3_50 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.313840 | M 364/1024; D 756/1024; Z83 42/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | cycle83_swap2_50 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.309942 | M 164/1024; D 586/1024; Z83 172/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | cycle83_cycle3_50 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.307992 | M 81/1024; D 452/1024; Z83 341/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | generic_cycle3_50 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.191033 | M 21/1024; D 285/1024; Z83 19/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | generic_swap2_50 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.187135 | M 69/1024; D 421/1024; Z83 16/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | generic_cycle4_50 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.169591 | M 87/1024; D 465/1024; Z83 11/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | generic_anchor_site + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.163743 | M 123/1024; D 514/1024; Z83 10/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | cycle83_swap1_50 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.152047 | M 7/1024; D 194/1024; Z83 707/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | generic_swap1_100 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.148148 | M 65/1024; D 448/1024; Z83 18/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | cycle83_cycle3_100 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.120858 | M 369/1024; D 800/1024; Z83 16/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | generic_swap3_50 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.116959 | M 208/1024; D 669/1024; Z83 1/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | cycle83_cycle4_100 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.115010 | M 495/1024; D 893/1024; Z83 6/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | cycle83_swap2_100 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.105263 | M 484/1024; D 861/1024; Z83 14/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | generic_cycle3_100 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.076023 | M 236/1024; D 695/1024; Z83 5/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | generic_swap2_100 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.060429 | M 371/1024; D 835/1024; Z83 4/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | generic_cycle4_100 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | UNCLEAR: compatible sampled law; joint p=0.052632 | M 400/1024; D 810/1024; Z83 5/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | generic_swap3_100 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.044834 | M 570/1024; D 902/1024; Z83 3/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | recency_broad + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.042885 | M 48/1024; D 1019/1024; Z83 6/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | generic_swap1_50 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.027290 | M 2/1024; D 123/1024; Z83 36/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | cycle83_swap3_100 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.027290 | M 637/1024; D 905/1024; Z83 7/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | shared_1 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.015595 | M 0/1024; D 0/1024; Z83 80/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | generic_cut_100 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.011696 | M 867/1024; D 963/1024; Z83 1/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | shared_3 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.009747 | M 850/1024; D 956/1024; Z83 0/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | seeded_deck + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.009747 | M 834/1024; D 957/1024; Z83 2/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | cuts_swaps + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.009747 | M 845/1024; D 973/1024; Z83 2/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | recency_far + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.009747 | M 6/1024; D 1024/1024; Z83 41/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | full_xgak + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.007797 | M 855/1024; D 966/1024; Z83 2/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | finite_gap + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.007797 | M 823/1024; D 941/1024; Z83 6/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | finite_local + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.007797 | M 3/1024; D 948/1024; Z83 0/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | generic_cut_50 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.005848 | M 839/1024; D 977/1024; Z83 8/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | shared_5 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.005848 | M 856/1024; D 960/1024; Z83 5/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | in_faro + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.005848 | M 849/1024; D 954/1024; Z83 5/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | generic_anchor_card + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.005848 | M 438/1024; D 583/1024; Z83 5/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | recency_pools + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.005848 | M 0/1024; D 1011/1024; Z83 2/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | cycle83_cut_50 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.003899 | M 857/1024; D 971/1024; Z83 6/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | shared_2 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.001949 | M 816/1024; D 964/1024; Z83 4/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | cycle83_cut_100 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.001949 | M 835/1024; D 968/1024; Z83 2/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
+| 2026-10-27 / Tier 1 | cycle83_anchor_card + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.001949 | M 529/1024; D 582/1024; Z83 34/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |
 
 NEXT: Fresh supplied-plaintext/read-site two-bank repeat-gap recovery for `cycle83_anchor_site`, followed by exact physical replay. Requires new direction; not started. Suppression counter remains retired.
 
@@ -233,7 +249,7 @@ Independent code reproduces every published Eye lag count and the high generic-p
 | Tier | Hypothesis | Expected observation | Independent test | Result | Numerical receipt |
 | --- | --- | --- | --- | --- | --- |
 | 1 | The near-class k=1 encoder and published lag counts survive independent implementation. | Supplied keys reproduce ciphertext; Eye within/cross counts agree at each reset-time lag. | Fresh deck and card-position implementations; four supplied-key development packets; Python/native/direct-pair counters. | NOTHING — no bug or new cipher SIGNAL. | 4,108/4,108 supplied-key characters; all 135 historical spectrum rows agree; lags82/83/84 total14/26/16. |
-| 1 | The published high generic-prior lag-screen power and Eye non-detection replicate under fresh code/nulls. | Generic plants flag often; Eyes remain unflagged after the 82-candidate maximum. | 64EN+64FI fresh packets per shuffle prior, 255 simple and Euler nulls each; fresh 65,535-draw Eye bank; separate Euler exit-order rejection construction. | NOTHING — published conditional verdict stands. | Euler generic126/128=98.44%, cycle83 111/128=86.72%; Eyes correctedp=.157715, top83/49/16; 0/32 ordinary null flags under either detector. |
+| 1 | The published high generic-prior lag-screen power and Eye non-detection replicate under fresh code/nulls. | Generic plants flag often; Eyes remain unflagged after the 82-candidate maximum. | 64 EN+64 FI fresh packets per shuffle prior, 255 simple and Euler nulls each; fresh 65,535-draw Eye bank; separate Euler exit-order rejection construction. | NOTHING — published conditional verdict stands. | Euler generic126/128=98.44%, cycle83 111/128=86.72%; Eyes correctedp=.157715, top83/49/16; 0/32 ordinary null flags under either detector. |
 | 1 | The secondary lag83 excess and adjacency interpretation survive independent counting and conditioning. | 26raw/21merged lag83 pairs; Eye D between plant and null means. | Raw/merged/opening-inclusive secondary ranks; exact d=0..40 opportunity counts; physical dirty-card tracking. | UNCLEAR — weak reused-data lag83 lead, no discovery or exclusion. | Euler rawp=.004089, mergedp=.029449, openingsp=.362045; EyeD=.819684, fresh generic/cycle means .603915/.666332, Eulermean .999398; clean d1 equalities0/591,552 characters. |
 
 Detailed scope, preserved initial source variant, source-provenance correction and all caveats: [RED_TEAM_LAG_REPLICATION_20261027](RED_TEAM_LAG_REPLICATION_20261027.md). No key fitting, plaintext claim, recovery-gate credit or Tier 2 promotion. NEXT: orchestrator review and integration of side/replag.
@@ -274,15 +290,15 @@ The next proposed task tests whether the planted source and key priors distingui
 
 ## Ring assignment solver — October 27
 
-Owner/orchestrator Tier1; conservative start18:31:00UTC, four-hour measured awake cap including closeout; first stage capped at60minutes. [Report](RING_ASSIGNMENT_SOLVER_20261027.md), [compact summary](../results/ring_assignment_solver_20261027/COMPACT_SUMMARY.json), [reproduction](../results/ring_assignment_solver_20261027/REPRODUCE.md). One agent/no subagents. Synthetic only; historical sources/receipts and owner exact-plaintext gate preserved. No Eye read/hash/fit, Tier2 promotion, new cipher SIGNAL or gate credit.
+Owner/orchestrator Tier 1; conservative start18:31:00UTC, four-hour measured awake cap including closeout; first stage capped at 60minutes. [Report](RING_ASSIGNMENT_SOLVER_20261027.md), [compact summary](../results/ring_assignment_solver_20261027/COMPACT_SUMMARY.json), [reproduction](../results/ring_assignment_solver_20261027/REPRODUCE.md). One agent/no subagents. Synthetic only; historical sources/receipts and owner exact-plaintext gate preserved. No Eye read/hash/fit, Tier 2 promotion, new cipher SIGNAL or gate credit.
 
-| Tier1 hypothesis | Expected observation /test | Verdict /numerical line |
+| Tier 1 hypothesis | Expected observation /test | Verdict /numerical line |
 | --- | --- | --- |
-| Language identifies the full-coverage swap alternatives. | Fresh4EN4FI supplied phi/bank and phi-only;300scoverage,30snaming,180sjoint50hits+4gram search, both cohorts sealed before reveal. | **NOTHING for reliable exact recovery /AMBIGUITY:**a/b exact texts 0/0of8; full coverage 8/8of8; exact unnamed 0/0of8. Different valid site sequences and wrong higher-LM names distinguish coverage from plaintext. |
-| Exact Hungarian assignment recovers phi with bank X supplied. | w(t)=exp(−t/25); exact83label assignment with gaugephi(0)=0; then same physical pipeline with recovered phi/X frozen. | **CALIBRATION /OBJECTIVE GAP:**0/8exact phi, 30–47/83correct; 8/8wrong selected pure scores exceed true; 0/8exact text. |
+| Language identifies the full-coverage swap alternatives. | Fresh4EN4 FI supplied phi/bank and phi-only;300scoverage,30snaming,180sjoint50hits+4gram search, both cohorts sealed before reveal. | **NOTHING for reliable exact recovery /AMBIGUITY:**a/b exact texts 0/0of8; full coverage 8/8of8; exact unnamed 0/0of8. Different valid site sequences and wrong higher-LM names distinguish coverage from plaintext. |
+| Exact Hungarian assignment recovers phi with bank X supplied. | w(t)=exp(−t/25); exact83label assignment with gaugephi(0)=0; then same physical pipeline with recovered phi/X frozen. | **CALIBRATION /OBJECTIVE GAP:**0/8exact phi, 30–47/83correct; 8/8 wrong selected pure scores exceed true; 0/8exact text. |
 | Alternating exact phi/X steps bootstrap an unknown disturbed key. | Hungarian +exact cardinality independent-cycle DP,60srandom restarts, first pure CP start;300scoverage+30scomplete naming+180sjoint. | **NOTHING for recovery /UNKNOWN for exclusion:**0/8exact phi; coverage 81.11–99.81%; 0/8exact texts (EN0/4,FI0/4). |
 | Identical null pipeline separates true single cycles. |8no-double random+8generic multi-cycle near-class plants, identical lengths/opening tree, initializer/search caps/objective and selection; per-language final coverage/LM distributions. | **CALIBRATION ONLY:**random72.93–78.19%,generic74.78–82.38%coverage; see per-language LM ranges. No valid-text threshold selected, population exclusion or owner-gate credit. |
-| Component search and initializer are correctly implemented. | Exhaustive tiny assignment/DP oracles, seed replay, explicit moving ring and ordinary physical re-encryption, supplied-key controls. | **CALIBRATION PASS:**120paired finite tests/zeroerror;24packets/24,648characters;8full-key controls; all frozen/historical pins unchanged. |
+| Component search and initializer are correctly implemented. | Exhaustive tiny assignment/DP oracles, seed replay, explicit moving ring and ordinary physical re-encryption, supplied-key controls. | **CALIBRATION PASS:**120paired finite tests/zeroerror;24 packets/24,648 characters;8 full-key controls; all frozen/historical pins unchanged. |
 
 Checkpoint6568.113awake seconds; closeout remains within same4hcap. All task/temp/cache writes repository-local; no install/download/private fixture/historical answer/game/saves/login/contact/external post/other-process intervention/settings/power or event logs. **NOT GATE-READY:**no gate drafted/run. **NEXT:** Test whether the planted source and key priors identify the correct token sequence among full-coverage swap alternatives, with coordinates and readers supplied. Requires new direction; not started here. Suppression counter stays retired.
 
@@ -296,18 +312,18 @@ The next proposed task recovers unknown ring coordinates with the read bank supp
 
 ## Ring coverage solver — October 27
 
-Owner/orchestrator Tier1; conservative start17:04:00UTC, four-hour measured awake cap including closeout. [Report](RING_COVERAGE_SOLVER_20261027.md), [summary](../results/ring_coverage_solver_20261027/SUMMARY.json), [reproduction](../results/ring_coverage_solver_20261027/REPRODUCE.md). Fresh synthetic data only, one agent/no subagents. Historical sources/receipts and owner exact-plaintext gate unchanged. No Eye read/hash/fit, new cipher SIGNAL, Tier2 promotion or gate credit.
+Owner/orchestrator Tier 1; conservative start17:04:00UTC, four-hour measured awake cap including closeout. [Report](RING_COVERAGE_SOLVER_20261027.md), [summary](../results/ring_coverage_solver_20261027/SUMMARY.json), [reproduction](../results/ring_coverage_solver_20261027/REPRODUCE.md). Fresh synthetic data only, one agent/no subagents. Historical sources/receipts and owner exact-plaintext gate unchanged. No Eye read/hash/fit, new cipher SIGNAL, Tier 2 promotion or gate credit.
 
-| Tier1 hypothesis | Expected observation / test | Verdict / numerical line |
+| Tier 1 hypothesis | Expected observation / test | Verdict / numerical line |
 | --- | --- | --- |
-| The near-class single-cycle machine has an exact ring representation. | Conjugate S^-1 to+1; independently compare physical and moving-ring encryption, output before advance then swap; full native controls. | **CALIBRATION PASS:**32fresh full-size cases/32,864characters,100%coverage/exact tokens; swap-before-advance negative controls differ. Active swaps also require T_r(r+1) outside the independent bank. |
-| Read-site coverage recovers swaps without naming letters. | Fresh4EN4FI, phi/bank supplied; greedy all-pair enumeration, coordinate ascent,16-replica exact-simulation tempering,600s cap. | **CALIBRATION / AMBIGUITY:**8/8full coverage in8.847–388.346s;1/8exact unnamed output equivalence. Other full-coverage legal decodes can differ at rare tokens. |
-| Phi alone suffices to recover the bank and actions. | Exact weighted independent-bank initialization; same600s coverage search with bank moves. | **CALIBRATION / AMBIGUITY:**8/8full coverage in17.566–143.835s;0/8exact unnamed equivalence. No language in coverage objective. |
-| Early pure constraints bootstrap a fully unknown disturbed key. | First feasible clean CP horizon24/16/12/8/4/2; then jointly refine phi/bank/swaps,600s/case. | **NOTHING for exact recovery / UNKNOWN for exclusion:**69.33–79.07%coverage,0/8full,0/8exact unnamed,0/8exact selected plaintexts. |
-| Coverage separates single-cycle plants from matched controls. |8random no-double+8generic multi-cycle plants; identical unknown initializer and600s search, both cohorts sealed before comparison. | **CALIBRATION ONLY:**random67.28–71.08%,generic70.01–75.07%coverage. Report per-language mean gaps/range overlaps; no population bound or chosen threshold. |
-| Naming and matched controls establish a gate-ready method. | Ordinary60s4gram substitution on physically complete tokens only;8random no-double+8generic controls, same unknown c initializer/search. | **NOT GATE-READY:**a/b/c exact selected plaintext0/0/0of8. No missing-site language projection; no recovery-gate protocol drafted/run. Coverage distributions remain finite calibration, no threshold promoted. |
+| The near-class single-cycle machine has an exact ring representation. | Conjugate S^-1 to+1; independently compare physical and moving-ring encryption, output before advance then swap; full native controls. | **CALIBRATION PASS:**32 fresh full-size cases/32,864 characters,100%coverage/exact tokens; swap-before-advance negative controls differ. Active swaps also require T_r(r+1) outside the independent bank. |
+| Read-site coverage recovers swaps without naming letters. | Fresh4EN4 FI, phi/bank supplied; greedy all-pair enumeration, coordinate ascent,16-replica exact-simulation tempering,600s cap. | **CALIBRATION / AMBIGUITY:**8/8 full coverage in 8.847–388.346s;1/8exact unnamed output equivalence. Other full-coverage legal decodes can differ at rare tokens. |
+| Phi alone suffices to recover the bank and actions. | Exact weighted independent-bank initialization; same600s coverage search with bank moves. | **CALIBRATION / AMBIGUITY:**8/8 full coverage in 17.566–143.835s;0/8exact unnamed equivalence. No language in coverage objective. |
+| Early pure constraints bootstrap a fully unknown disturbed key. | First feasible clean CP horizon24/16/12/8/4/2; then jointly refine phi/bank/swaps,600s/case. | **NOTHING for exact recovery / UNKNOWN for exclusion:**69.33–79.07%coverage,0/8 full,0/8exact unnamed,0/8exact selected plaintexts. |
+| Coverage separates single-cycle plants from matched controls. |8 random no-double+8generic multi-cycle plants; identical unknown initializer and 600s search, both cohorts sealed before comparison. | **CALIBRATION ONLY:**random67.28–71.08%,generic70.01–75.07%coverage. Report per-language mean gaps/range overlaps; no population bound or chosen threshold. |
+| Naming and matched controls establish a gate-ready method. | Ordinary60s4gram substitution on physically complete tokens only;8 random no-double+8generic controls, same unknown c initializer/search. | **NOT GATE-READY:**a/b/c exact selected plaintext0/0/0of8. No missing-site language projection; no recovery-gate protocol drafted/run. Coverage distributions remain finite calibration, no threshold promoted. |
 
-Numerical line: **8main plants,16matched controls,32independent physical equivalence cases;0Eye fits/0owner-gate credit/0new cipher SIGNAL.** Research/closeout checkpoint4980.240awake seconds under same4hcap. All writes/temp/cache repository-local; no installation/download, private fixture/historical answer, game/saves/login/contact/external research post, other-process intervention/settings/power or event logs. **NEXT:** Recover unknown ring coordinates with the read bank supplied using disturbance-aware constraints on fresh synthetic plants. New owner/orchestrator direction required; not started here. Suppression counter stays retired.
+Numerical line: **8 main plants,16matched controls,32 independent physical equivalence cases;0Eye fits/0owner-gate credit/0new cipher SIGNAL.** Research/closeout checkpoint4980.240awake seconds under same4hcap. All writes/temp/cache repository-local; no installation/download, private fixture/historical answer, game/saves/login/contact/external research post, other-process intervention/settings/power or event logs. **NEXT:** Recover unknown ring coordinates with the read bank supplied using disturbance-aware constraints on fresh synthetic plants. New owner/orchestrator direction required; not started here. Suppression counter stays retired.
 
 ## Previous daily summary: progressive decomposition
 
@@ -319,17 +335,17 @@ No Eye input was read or fitted, and the next proposed task models disturbed-car
 
 ## Progressive decomposition — October 27
 
-Owner/orchestrator Tier1; conservative start **15:59:00 UTC**, four-hour measured awake cap including closeout. [Report](PROGRESSIVE_DECOMPOSITION_20261027.md), [summary](../results/progressive_decomposition_20261027/SUMMARY.json), [reproduction](../results/progressive_decomposition_20261027/REPRODUCE.md). One agent, no subagents; fresh synthetic data only. No Eye read/hash/fit, gate credit, new cipher SIGNAL or Tier2 promotion. Historical sources/receipts and exact-plaintext owner gate preserved.
+Owner/orchestrator Tier 1; conservative start **15:59:00 UTC**, four-hour measured awake cap including closeout. [Report](PROGRESSIVE_DECOMPOSITION_20261027.md), [summary](../results/progressive_decomposition_20261027/SUMMARY.json), [reproduction](../results/progressive_decomposition_20261027/REPRODUCE.md). One agent, no subagents; fresh synthetic data only. No Eye read/hash/fit, gate credit, new cipher SIGNAL or Tier 2 promotion. Historical sources/receipts and exact-plaintext owner gate preserved.
 
-| Tier1 hypothesis | Expected observation / test | Verdict / numerical line |
+| Tier 1 hypothesis | Expected observation / test | Verdict / numerical line |
 | --- | --- | --- |
-| Concentration separates clean coordinates from letter naming. |8fresh pure plants,4EN4FI;16replica coverage tempering60s and exact phi/bank constraints120s. | **CALIBRATION:**tempering3/8exact phi, exact model7/8 in.351–.637s; all1,027positions/case in trueX. Six selected phi unique, two admit alternatives. |
-| Ordinary substitution naming reaches exact edited-source plaintext. |Independent60s4gram naming, no crib; compare planted and selected scores and physical reencryption. | **NOTHING for exact recovery:**0/8exact,8,052/8,216=98.00%; seven correct-coordinate outputs beat true letter naming under LM, eighth has alternate phi. All8selected clean keys reencrypt. |
-| Pure failure is entirely search failure. |Separately frozen8unedited natural-window controls with same geometry/books. | **NOTHING for sole-search diagnosis:**5/8exact phi and5/8exact texts (EN3/4,FI2/4),98.73%characters; three remaining coordinate ambiguities. Source edits/naming objective and coordinate ambiguity distinguished. |
-| Robust concentration identifies noisy single83cycle coordinates. |8fresh half-active one-swap plants; early-weighted concentration60s + robust CP240s. | **UNCLEAR / OBJECTIVE GAP:**0/8exact phi; A9–52/83 andCP9–55/83sites correct. All8legal A fits outscore planted coordinates; CP coverage74.49–82.86%, no optimality or physical-key claim. |
+| Concentration separates clean coordinates from letter naming. |8 fresh pure plants,4EN4 FI;16replica coverage tempering60s and exact phi/bank constraints120s. | **CALIBRATION:**tempering3/8exact phi, exact model7/8 in.351–.637s; all 1,027positions/case in trueX. Six selected phi unique, two admit alternatives. |
+| Ordinary substitution naming reaches exact edited-source plaintext. |Independent60s4gram naming, no crib; compare planted and selected scores and physical reencryption. | **NOTHING for exact recovery:**0/8exact,8,052/8,216=98.00%; seven correct-coordinate outputs beat true letter naming under LM, eighth has alternate phi. All8 selected clean keys reencrypt. |
+| Pure failure is entirely search failure. |Separately frozen8unedited natural-window controls with same geometry/books. | **NOTHING for sole-search diagnosis:**5/8exact phi and 5/8exact texts (EN3/4,FI2/4),98.73%characters; three remaining coordinate ambiguities. Source edits/naming objective and coordinate ambiguity distinguished. |
+| Robust concentration identifies noisy single83cycle coordinates. |8 fresh half-active one-swap plants; early-weighted concentration60s + robust CP240s. | **UNCLEAR / OBJECTIVE GAP:**0/8exact phi; A9–52/83 andCP9–55/83sites correct. All8 legal A fits outscore planted coordinates; CP coverage74.49–82.86%, no optimality or physical-key claim. |
 | Separate noisy naming yields high plaintext accuracy. |Fixed CP→B60s; separately declared all-context50%noise LM diagnostic. | **NOTHING for high recovery:**0/8exact; best fixed pipeline14.17%projected,21.94%before/12.83%after divergence; reset0–19=20.21%,t≥100=9.79%. Best individual483/1,027=47.03% in later channel diagnostic; no per-case oracle combination. |
-| Global repeated-action replay repairs residual errors. |New legal physical decoder/search; two240s/case passes from A/B thenCP/B; all occurrences replayed; independent physical audit. | **NOTHING for this search:**0/8exact/valid in each pass; first9.35%, final15.45%; best530/1,027=51.61%. Eight supplied-full-key controls pass8,216chars. Two true-start120s diagnostics remain nonexact; components mutable, not fixed-oracle rungs. |
-| Matched nulls give a recovery decision threshold. |8random no-double exact-opening-tree nulls, same A/CP/B/channel settings; per-case concentration and LM distributions. | **CALIBRATION ONLY:**Acoverage64.36–69.52%null versus71.67–80.33%plants; posthoccut.71 gives8/8plants,0/8null flags. Projected ngrams can favor nulls; no readable-text threshold/gate. Clean exact model rejects8/8nulls. |
+| Global repeated-action replay repairs residual errors. |New legal physical decoder/search; two240s/case passes from A/B thenCP/B; all occurrences replayed; independent physical audit. | **NOTHING for this search:**0/8exact/valid in each pass; first 9.35%, final15.45%; best530/1,027=51.61%. Eight supplied-full-key controls pass8,216chars. Two true-start120s diagnostics remain nonexact; components mutable, not fixed-oracle rungs. |
+| Matched nulls give a recovery decision threshold. |8 random no-double exact-opening-tree nulls, same A/CP/B/channel settings; per-case concentration and LM distributions. | **CALIBRATION ONLY:**Acoverage64.36–69.52%null versus71.67–80.33%plants; posthoccut.71 gives8/8 plants,0/8null flags. Projected ngrams can favor nulls; no readable-text threshold/gate. Clean exact model rejects8/8nulls. |
 
 Research checkpoint **3287.318 awake seconds**; closeout remains under the same4hcap. All writes/temp/cache repository-local; no installation/download, private fixture/historical answer, game/saves/login/contact/external research post, other-process intervention, settings or power/event logs. **NEXT:** Develop a disturbance-aware coordinate likelihood on fresh near-class plants with the read bank supplied. New direction required; not started here. Suppression counter stays retired.
 
@@ -343,16 +359,16 @@ No Eye key was fitted, and the next proposed task separates coordinate recovery 
 
 ## Lag 83 and progressive form — October 27
 
-Owner/orchestrator Tier 1; start **2026-10-27 15:25:50 UTC**, four-hour measured awake cap including closeout. [Report](LAG83_AND_PROGRESSIVE_FORM_20261027.md), [diagnostic protocol](../results/lag83_and_progressive_form_20261027/PROTOCOL.json), [progressive freeze](../results/lag83_and_progressive_form_20261027/PROGRESSIVE_PROTOCOL.json). One agent, four task-owned native workers per benchmark batch, no subagents. All nine messages were previously exposed; this is a reused-data secondary audit. No actual unknown-key fit, readable Eye text, recovery-gate credit or Tier2 promotion. Historical sources/receipts and owner exact-plaintext gate preserved.
+Owner/orchestrator Tier 1; start **2026-10-27 15:25:50 UTC**, four-hour measured awake cap including closeout. [Report](LAG83_AND_PROGRESSIVE_FORM_20261027.md), [diagnostic protocol](../results/lag83_and_progressive_form_20261027/PROTOCOL.json), [progressive freeze](../results/lag83_and_progressive_form_20261027/PROGRESSIVE_PROTOCOL.json). One agent, four task-owned native workers per benchmark batch, no subagents. All nine messages were previously exposed; this is a reused-data secondary audit. No actual unknown-key fit, readable Eye text, recovery-gate credit or Tier 2 promotion. Historical sources/receipts and owner exact-plaintext gate preserved.
 
 | Tier 1 hypothesis | Expected observation / test | Verdict / numerical line |
 | --- | --- | --- |
-| The a-priori-special lag83 excess survives dependence controls. | List every old carrier; identical8,191Euler nulls; secondary single-lag and opening/alias/block sensitivities. | **UNCLEAR / WEAK LEAD:**26raw,17labels,21same-clock/label carrier relations. Raw p=34/8,192=.004150390625; conservative merged p=245/8,192=.0299072265625; including openings p=.371337890625. Original max82 p=.175537109375 unchanged. No repeat-rich≥12interval with≥2repeat constraints carries≥2equalities; remaining dependence is not quantified as statistical Neff. |
-| Adjacent cross-body equalities demand more disturbance than near-class plants provide. | Count d0..40 beyond openings; opportunity-adjusted D=rate1/pooledrate2..40; frozen128plants,256freshplants,8,191Euler and32ordinary nulls. | **NOTHING for refutation:**Eye64adjacent pairs,D=.819684; frozen generic/cycle83 meanD=.600103/.663555, fresh.614360/.673416, ordinary.978951, Euler.998387. Eye inside both plant distributions; Euler lower p=.0621337890625. Old all-position79witnesses/59cells reproduced. |
-| Legal read banks forbid clean adjacent cross-body repeats for every shuffle. | Derive Q(R)∩R=∅ consequence; independently track touched cards on256fresh full-size physical plants. | **CALIBRATION PASS:**262,912characters,0clean d1equality pairs;161frozen packet spectra/6,601cells independently agree. Eye overlap graph needs≥53dirty output occurrences, a lower bound compatible with planted disturbance. |
-| A compiled robust progressive search recovers text without a key. | Freeze phi bijection/rotation gauge, legal lambda bank,16-replica4gram search;8fresh83-cycle plants+8matchedEuler nulls,240awake seconds/case, all16sealed before reveal. | **NOTHING for this solver; UNKNOWN for family exclusion:**0/8exact; raw4.93%/projected9.01%overall; first40after divergence raw2.95%/projected7.12%. Even clean development controls only64/66projected correct of1,027at60s; no tuning afterward. No Eye fit or gate credit. |
+| The a-priori-special lag83 excess survives dependence controls. | List every old carrier; identical8,191Euler nulls; secondary single-lag and opening/alias/block sensitivities. | **UNCLEAR / WEAK LEAD:**26raw,17 labels,21same-clock/label carrier relations. Raw p=34/8,192=.004150390625; conservative merged p=245/8,192=.0299072265625; including openings p=.371337890625. Original max 82 p=.175537109375 unchanged. No repeat-rich≥12interval with≥2repeat constraints carries≥2equalities; remaining dependence is not quantified as statistical Neff. |
+| Adjacent cross-body equalities demand more disturbance than near-class plants provide. | Count d0..40 beyond openings; opportunity-adjusted D=rate1/pooledrate2..40; frozen128 plants,256freshplants,8,191Euler and 32ordinary nulls. | **NOTHING for refutation:**Eye64adjacent pairs,D=.819684; frozen generic/cycle83 meanD=.600103/.663555, fresh.614360/.673416, ordinary.978951, Euler.998387. Eye inside both plant distributions; Euler lower p=.0621337890625. Old all-position79witnesses/59cells reproduced. |
+| Legal read banks forbid clean adjacent cross-body repeats for every shuffle. | Derive Q(R)∩R=∅ consequence; independently track touched cards on256 fresh full-size physical plants. | **CALIBRATION PASS:**262,912 characters,0 clean d1equality pairs;161frozen packet spectra/6,601cells independently agree. Eye overlap graph needs≥53dirty output occurrences, a lower bound compatible with planted disturbance. |
+| A compiled robust progressive search recovers text without a key. | Freeze phi bijection/rotation gauge, legal lambda bank,16-replica4gram search;8fresh83-cycle plants+8matchedEuler nulls,240awake seconds/case, all 16sealed before reveal. | **NOTHING for this solver; UNKNOWN for family exclusion:**0/8exact; raw4.93%/projected9.01%overall; first 40after divergence raw2.95%/projected7.12%. Even clean development controls only 64/66projected correct of 1,027at60s; no tuning afterward. No Eye fit or gate credit. |
 
-Numerical line: **26carriers/21relations;41lag columns;128frozen+256freshplants;8fresh recovery plants/8matched nulls;740/8,216projected characters and205/2,880early characters correct;0exact texts;0Eye fits/0gate credit/0new cipher SIGNAL.** Score/legality and independent physical checks pass; source/books and compute limits are explicit. All task/temp/cache writes repository-local; no private fixture/historical answer/game/saves/login/download/install/contact/external research post/other-process intervention/settings/power or event logs. **NEXT:** Separate cycle-coordinate recovery from letter naming on fresh pure-progressive synthetic controls, using maximum read-bank coverage before language scoring. New owner/orchestrator direction required; not started here. Suppression counter stays retired.
+Numerical line: **26carriers/21relations;41lag columns;128frozen+256freshplants;8 fresh recovery plants/8matched nulls;740/8,216projected characters and 205/2,880early characters correct;0exact texts;0Eye fits/0gate credit/0new cipher SIGNAL.** Score/legality and independent physical checks pass; source/books and compute limits are explicit. All task/temp/cache writes repository-local; no private fixture/historical answer/game/saves/login/download/install/contact/external research post/other-process intervention/settings/power or event logs. **NEXT:** Separate cycle-coordinate recovery from letter naming on fresh pure-progressive synthetic controls, using maximum read-bank coverage before language scoring. New owner/orchestrator direction required; not started here. Suppression counter stays retired.
 
 ## Previous daily summary: cycle view
 
@@ -368,14 +384,14 @@ Owner/orchestrator Tier 1; start October26 21:02:34UTC, four-hour measured awake
 
 | Tier 1 hypothesis | Expected observation / test | Verdict / numerical line |
 | --- | --- | --- |
-| Clean card returns follow the common permutation's cycles. | Physical-deck replay with tracked disturbances; same-letter cycle multiples and clean cross-reset equations. | **CALIBRATION PASS:**16 fresh full-size cases /16,432characters /41,441equations; clean20/50-step windows77.31%/53.47%. Different readers carry offsets; cross-body paths must both be clean since reset. |
-| Cycle-lag excess identifies the frozen near-class source/key law. | Max studentized repeat count at L and2L, L2..83; exact bigram/frequency/no-double/opening-tree Euler null; alpha.01,128plants. | **CALIBRATION PASS / LIMITED IDENTIFICATION:**generic31/32EN+32/32FI;83-cycle28/32EN+26/32FI. Top lag equals a true read-cycle length39/64generic,17/64single83;0/32null flags. |
+| Clean card returns follow the common permutation's cycles. | Physical-deck replay with tracked disturbances; same-letter cycle multiples and clean cross-reset equations. | **CALIBRATION PASS:**16 fresh full-size cases /16,432 characters /41,441equations; clean20/50-step windows77.31%/53.47%. Different readers carry offsets; cross-body paths must both be clean since reset. |
+| Cycle-lag excess identifies the frozen near-class source/key law. | Max studentized repeat count at L and 2L, L2..83; exact bigram/frequency/no-double/opening-tree Euler null; alpha.01,128 plants. | **CALIBRATION PASS / LIMITED IDENTIFICATION:**generic31/32 EN+32/32 FI;83-cycle28/32 EN+26/32 FI. Top lag equals a true read-cycle length39/64generic,17/64single83;0/32null flags. |
 | The eyes show a usable cycle-length candidate. | Freeze before the sole Eye statistic;8,191surrogates; all shared-opening endpoints excluded. | **NOTHING at the frozen threshold:**top83/49/16; corrected p=.175537109375. Generic-law non-detection1/64,95%interval.28–8.33%; conditional source/key evidence, not family exclusion. |
-| Mismatch explanations recover unknown swaps quickly with S and reads supplied. | Eight fresh full-plaintext English/Finnish cases,120awake seconds each. | **UNCLEAR / NOT RELIABLE:**1/8, one Finnish case solves in.070s, seven hit time/memory caps; times0.070–120.002s. Four of400tiny plants have no admitted root proposal; one-active-letter counterexample proves the proposal family incomplete. |
-| Robust cycle coordinates followed by discrepancy repairs recover an entirely unknown key. | Eight separately frozen fresh cases after a dtype-only correction;20s coordinate bound within240s total,<=8Q-pair and30read repairs. | **NOTHING for this solver:**0/8, times105.416–240.001s; initial Q48–68/83correct. All16original/corrected full-key witnesses pass. Original unknown rung:3UNKNOWN/1estimator error/4not run, preserved without regrading. |
+| Mismatch explanations recover unknown swaps quickly with S and reads supplied. | Eight fresh full-plaintext English/Finnish cases,120awake seconds each. | **UNCLEAR / NOT RELIABLE:**1/8, one Finnish case solves in.070s, seven hit time/memory caps; times0.070–120.002s. Four of 400tiny plants have no admitted root proposal; one-active-letter counterexample proves the proposal family incomplete. |
+| Robust cycle coordinates followed by discrepancy repairs recover an entirely unknown key. | Eight separately frozen fresh cases after a dtype-only correction;20s coordinate bound within240s total,<=8Q-pair and 30read repairs. | **NOTHING for this solver:**0/8, times105.416–240.001s; initial Q48–68/83correct. All16original/corrected full-key witnesses pass. Original unknown rung:3UNKNOWN/1estimator error/4not run, preserved without regrading. |
 | Partial cribs and wrong-opening rejection become practical. | Openings/32/64/96 only after reliable full-known-plaintext recovery. | **UNCLEAR / NOT REACHED:**prerequisite fails; no partial/wrong-crib run, actual key fit or recovery-gate credit. |
 
-Numerical line: **128power packets;32null controls;one frozen Eye score;19fresh native full-plaintext search runs across16cases;1supplied-component equivalent key/exact text,0nothing-supplied successes.** The interrupted initializer error is retained separately. Four tiny exact Euler spaces /48,000draws,32original full-key controls,16fresh full-key witnesses,128+8+8input replays and unchanged original/repaired frozen pins. No private fixture/historical answer/game/saves/login/download/install/contact/external research post/other-process intervention/settings/power or event logs. All writes/temp/cache repository-local. **NEXT:** Build swap explanations that account for every repeated occurrence of a letter, starting with the six-card one-unknown-swap counterexample. Requires new direction; do not start it here. Suppression counter stays retired.
+Numerical line: **128power packets;32null controls;one frozen Eye score;19 fresh native full-plaintext search runs across 16 cases;1supplied-component equivalent key/exact text,0nothing-supplied successes.** The interrupted initializer error is retained separately. Four tiny exact Euler spaces /48,000draws,32original full-key controls,16 fresh full-key witnesses,128+8+8 input replays and unchanged original/repaired frozen pins. No private fixture/historical answer/game/saves/login/download/install/contact/external research post/other-process intervention/settings/power or event logs. All writes/temp/cache repository-local. **NEXT:** Build swap explanations that account for every repeated occurrence of a letter, starting with the six-card one-unknown-swap counterexample. Requires new direction; do not start it here. Suppression counter stays retired.
 
 ## Previous daily summary: forward solver
 
@@ -391,11 +407,11 @@ Owner/orchestrator Tier 1; conservative start19:29:00UTC, cap14,400 measured awa
 
 | Tier 1 hypothesis | Expected observation / test | Verdict / numerical line |
 | --- | --- | --- |
-| Supplied S and reads make each new letter swap nearly determined. | Derive the next-output equation, replay first uses under true earlier decks, and give a legal finite counterexample. | **NOTHING for the claimed near-trivial inference:** only1/27EN and1/30FI first uses force a swap; the others retain3,296/3,293legal choices. A six-card pair agrees for two outputs then differs at the third. |
-| Earlier controls fail only because they insist on unused key entries. | Instrument both historical solvers on two new S/read controls, then release1/2/4/8active swaps with every other component supplied. | **UNCLEAR as the sole diagnosis:**4/4UNKNOWN at30s,0leaves,14.4–44.3million propagation calls; every letter used. Stronger release controls16/16SAT at the root in.105–1.546s. Coupled unknown actions plus representation cost dominate. |
+| Supplied S and reads make each new letter swap nearly determined. | Derive the next-output equation, replay first uses under true earlier decks, and give a legal finite counterexample. | **NOTHING for the claimed near-trivial inference:** only 1/27 EN and 1/30 FI first uses force a swap; the others retain3,296/3,293 legal choices. A six-card pair agrees for two outputs then differs at the third. |
+| Earlier controls fail only because they insist on unused key entries. | Instrument both historical solvers on two new S/read controls, then release1/2/4/8active swaps with every other component supplied. | **UNCLEAR as the sole diagnosis:**4/4UNKNOWN at 30s,0leaves,14.4–44.3million propagation calls; every letter used. Stronger release controls16/16SAT at the root in.105–1.546s. Coupled unknown actions plus representation cost dominate. |
 | Exact chronological branching enables full known-plaintext recovery with S supplied. | Eight fresh paired EN/FI cases, eager S+reads and S-only rungs,120s/case; paired lazy S/read alternative30s/case. | **NOTHING for these solvers; UNKNOWN for model exclusion:**0/8on both eager rungs;0/8paired lazy; all time out before a complete-key leaf. |
-| Lazy card trajectories recover unknown S. | Fill Q and swap queries only as needed, reads-only and nothing-supplied rungs,120s/case. | **NOTHING for this solver:**0/8keys/exact texts on each rung; all UNKNOWN. |
-| Unused key components can be completed without enumerating all entries. | Identity for unqueried swaps, exact Q matching, legal unused-read completion; finite all-key comparisons and independent physical replay. | **CALIBRATION PASS:**144/144final finite tests;32/32unused-entry controls;10distinct full-size supplied-key cases pass both modes, fresh-case verification.00104–.00310s. |
+| Lazy card trajectories recover unknown S. | Fill Q and swap queries only as needed, reads-only and nothing-supplied rungs,120s/case. | **NOTHING for this solver:**0/8 keys/exact texts on each rung; all UNKNOWN. |
+| Unused key components can be completed without enumerating all entries. | Identity for unqueried swaps, exact Q matching, legal unused-read completion; finite all-key comparisons and independent physical replay. | **CALIBRATION PASS:**144/144final finite tests;32/32unused-entry controls;10 distinct full-size supplied-key cases pass both modes, fresh-case verification.00104–.00310s. |
 | A practical crib attack and frozen gate can now be prepared. | Reach reliable rung d, then opening/32/64/96 cribs and plausible wrong openings. | **UNCLEAR / NOT REACHED:**prerequisite fails; no partial/wrong-crib run or runnable gate draft. No Eye access or gate credit. |
 
 Numerical line: **32primary full-plaintext rung runs plus8paired alternatives;0recovered full-size keys or exact texts;0Eye reads/hashes/fits;0gate credit.** Research ends 2026-10-26T20:52:34.297509+00:00 at 5014.286 awake seconds. At120s per complete candidate,1,000attempts cost33.3serial worker-hours /100,000cost138.9worker-days, with no established success rate; this is not measured opening-crib throughput. No download/install/private fixture/historical answer/game/saves/login/contact/external research post/other-process intervention/settings/power or event logs. **NEXT:** Test identity-versus-swap activity branching in the existing propagator on fresh synthetic cases with S and read sites supplied. New direction required; do not start it here. The suppression counter stays retired.
@@ -410,18 +426,18 @@ No Eye input was read, and the next proposed task studies how to avoid guessing 
 
 ## Near-class composed-action solver — October 26
 
-Owner/orchestrator Tier1; start17:16:50UTC; four-hour measured awake cap including preparation/closeout. [Report](NEAR_CLASS_COMPOSED_SOLVER_20261026.md), [protocol](../results/near_class_composed_solver_20261026/PROTOCOL.json), [summary](../results/near_class_composed_solver_20261026/SUMMARY.json). One agent, no subagents; synthetic data only; unchanged exact-plaintext gate, zero gate credit or Eye access. Main benchmark is serial.
+Owner/orchestrator Tier 1; start17:16:50UTC; four-hour measured awake cap including preparation/closeout. [Report](NEAR_CLASS_COMPOSED_SOLVER_20261026.md), [protocol](../results/near_class_composed_solver_20261026/PROTOCOL.json), [summary](../results/near_class_composed_solver_20261026/SUMMARY.json). One agent, no subagents; synthetic data only; unchanged exact-plaintext gate, zero gate credit or Eye access. Main benchmark is serial.
 
-| Tier1 hypothesis | Expected observation / bounded test | Verdict / numerical line |
+| Tier 1 hypothesis | Expected observation / bounded test | Verdict / numerical line |
 | --- | --- | --- |
-| Composed action tables preserve the exact model and support full-size verification. | F_b=T_b Q=Q U_b, identity/single row swap, repeated-word composition, exact matching; supplied-key controls before fresh unknown-key generation. | **CALIBRATION PASS:**10/10 distinct full-size witnesses /10,270 characters in 0.320–0.358s;60 tiny exhaustive cases,48 forced-restart cases and1,155 local-domain/orbit checks pass. |
+| Composed action tables preserve the exact model and support full-size verification. | F_b=T_b Q=Q U_b, identity/single row swap, repeated-word composition, exact matching; supplied-key controls before fresh unknown-key generation. | **CALIBRATION PASS:**10/10 distinct full-size witnesses /10,270 characters in 0.320–0.358s;60 tiny exhaustive cases,48 forced-restart cases and 1,155 local-domain/orbit checks pass. |
 | Supplying shuffle/read components makes the remaining inference easy. | One fresh EN/FI case each; Q, reads, Q+reads supplied separately;60s/case. | **NOTHING for this solver:**0/6 incomplete-component recoveries; all UNKNOWN. Full-key witnesses are separate. Final-source revalidation repeats the development cases, earning no extra distinct-case credit. |
-| Permutation matching, learned nogoods and constrained-label branching enable known-plaintext recovery. | Freeze before8fresh EN/FI full-size plants;240s/case, every plaintext letter supplied. | **NOTHING for recovery; UNKNOWN for family exclusion:**0/8 full keys /0/8 exact texts;1920.022s /53,889nodes /24,277conflicts /92restarts. Previous direct solver0/8 at the same cap; different fresh draws, no paired speedup claim. |
-| Longer cribs permit exact full-ciphertext continuation. | Opening/32/64/96 total known characters per body;8cases/grid,120s/case; latent suffix checked at full-key leaves. | **NOTHING for this solver:**0/8 keys/exact texts at every width; same recovery rates as the previous direct solver. No prefix-only fit or evaluator witness is counted as recovery. |
+| Permutation matching, learned nogoods and constrained-label branching enable known-plaintext recovery. | Freeze before8 fresh EN/FI full-size plants;240s/case, every plaintext letter supplied. | **NOTHING for recovery; UNKNOWN for family exclusion:**0/8 full keys /0/8 exact texts;1920.022s /53,889nodes /24,277conflicts /92restarts. Previous direct solver0/8 at the same cap; different fresh draws, no paired speedup claim. |
+| Longer cribs permit exact full-ciphertext continuation. | Opening/32/64/96 total known characters per body;8 cases/grid,120s/case; latent suffix checked at full-key leaves. | **NOTHING for this solver:**0/8 keys/exact texts at every width; same recovery rates as the previous direct solver. No prefix-only fit or evaluator witness is counted as recovery. |
 | Inactive runs reveal Q cycles early. | Conditional equality to Q powers, orbit return/gcd propagation, no supplied activity mask;512 independent orbit witnesses. | **UNCLEAR as an effective shortcut:**sound controls pass;actual longest inactive runs4–14;365gcd/multiple prunes across full/partial runs, no full-size recovery. |
-| Wrong natural openings can be cheaply rejected. |8geometry-matched distinct corpus guesses,8reset conflicts,8full alphabet-renaming witnesses. | **UNCLEAR practical discrimination:**1/8 plausible rejections,7/8 UNKNOWN at30s;reset conflicts8/8UNSAT in0.0103–0.1298s;8renamed full witnesses SAT. No population rejection estimate. |
+| Wrong natural openings can be cheaply rejected. |8geometry-matched distinct corpus guesses,8reset conflicts,8 full alphabet-renaming witnesses. | **UNCLEAR practical discrimination:**1/8 plausible rejections,7/8 UNKNOWN at 30s;reset conflicts8/8UNSAT in 0.0103–0.1298s;8renamed full witnesses SAT. No population rejection estimate. |
 
-Numerical line: **8full-plaintext /32partial cases;0unknown full-size keys or exact continuations;10distinct fast full-key cases;1/8plausible wrong-crib rejections;0Eye reads/hashes/fits /0gate credit /0new cipher SIGNAL or Tier2 promotion.** The larger composed model executes matching/learning but still leaves unknown-key search unresolved. Full-trace alternative witnesses preserve opening name ambiguities; counts are lower bounds, not exhaustive survivors. At30–120s per unresolved guess,100,000 guesses consume34.7–138.9serial worker-days with no observed successful attack cost or population rejection yield. Research finishes at2026-10-26T19:16:41.731077+00:00 /7191.731awake seconds; closeout remains inside the same4hcap. All historical pins/receipts preserved; all task/temp/cache writes repository-local; no install/download/private fixture/historical answers/game/saves/login/contact/external research post/other-process intervention/settings/power or event logs. **NEXT:** Test exact completion of partial action tables without guessing unused key entries, starting with fresh synthetic cases with the shuffle and reads supplied. New direction required; do not start it here. Native suppression counter stays retired. Finish map/tests, staged artifact budget, commit/push.
+Numerical line: **8 full-plaintext /32partial cases;0unknown full-size keys or exact continuations;10 distinct fast full-key cases;1/8plausible wrong-crib rejections;0Eye reads/hashes/fits /0gate credit /0new cipher SIGNAL or Tier 2 promotion.** The larger composed model executes matching/learning but still leaves unknown-key search unresolved. Full-trace alternative witnesses preserve opening name ambiguities; counts are lower bounds, not exhaustive survivors. At30–120s per unresolved guess,100,000 guesses consume34.7–138.9serial worker-days with no observed successful attack cost or population rejection yield. Research finishes at 2026-10-26T19:16:41.731077+00:00 /7191.731awake seconds; closeout remains inside the same4hcap. All historical pins/receipts preserved; all task/temp/cache writes repository-local; no install/download/private fixture/historical answers/game/saves/login/contact/external research post/other-process intervention/settings/power or event logs. **NEXT:** Test exact completion of partial action tables without guessing unused key entries, starting with fresh synthetic cases with the shuffle and reads supplied. New direction required; do not start it here. Native suppression counter stays retired. Finish map/tests, staged artifact budget, commit/push.
 
 ## Previous daily summary: direct propagator
 
@@ -442,10 +458,10 @@ Owner/orchestrator Tier 1; start **15:54:26 UTC**, cap **14,400 measured awake s
 | Longer cribs enable full-ciphertext recovery. | Opening/32/64/96 known characters per body, eight cases per width, 120s each; prefix-domain propagation plus mandatory complete-ciphertext leaf validation. | **NOTHING for this solver:** 0/8 keys and exact continuations at every width; 3,840.126 native awake seconds. Latent suffixes are checked at complete-key leaves, not propagated before them; no prefix-only key is credited. |
 | Full ciphertext and openings uniquely name a continuation. | Exact full-trace invisible-swap Cartesian witnesses times crib-unseen letter renamings; independent full physical replay. | **NOTHING for uniqueness:** opening lower bounds 3,628,800–87,178,291,200 distinct complete plaintexts and 5,298,048,000–2.4786e33 full-ciphertext-consistent factor keys. Exact total counts UNKNOWN; prefix-only larger counts kept separate. |
 | Language scoring supplies reliable exact continuation. | Stronger oracle gives the entire true abstract token sequence; unchanged noisy four-gram / 24×2,400 missing-name swaps; all 32 outputs sealed before evaluation. | **NOTHING at opening lengths:** exact 0/8, 1/8, 5/8, 7/8 at opening/32/64/96; 80.176s total. Legal evaluator witnesses are not recovered cipher keys or gate credit. Actual solver continuation is never reached. |
-| Plausible wrong cribs are rejected quickly. | Eight distinct natural-language wrong openings with matching prefix geometry; separate reset-conflict and full-renaming witness classes. | **UNCLEAR practical discrimination:** 0/8 plausible guesses rejected, all UNKNOWN at30s; none is a trivial planted-letter renaming. Reset conflicts8/8 UNSAT in .0030–.4229s (median .0056s);8/8 adversarial renamings have explicit legal full witnesses. |
+| Plausible wrong cribs are rejected quickly. | Eight distinct natural-language wrong openings with matching prefix geometry; separate reset-conflict and full-renaming witness classes. | **UNCLEAR practical discrimination:** 0/8 plausible guesses rejected, all UNKNOWN at 30s; none is a trivial planted-letter renaming. Reset conflicts8/8 UNSAT in .0030–.4229s (median .0056s);8/8 adversarial renamings have explicit legal full witnesses. |
 | A sparse-swap value-ordering change removes search failure. | Separate diagonal-first binary; two fast supplied-key controls, then one EN/one FI existing known-plaintext diagnostic,60s each. | **NOTHING in this development probe:**0/2 keys; no fresh-validation credit, no frozen benchmark source/binary changes or regrading. |
 
-Numerical line: **8 fresh full-plaintext /32 partial-crib benchmark cases;0 unknown full-size keys or exact continuations;10 fast supplied-key cases;0/8 plausible-crib rejections;0 Eye reads/hashes/fits /0 gate credit /0 new cipher SIGNAL or Tier2 promotion.** Full input/key/source seed replay passes. Research completes at17:11:15UTC /4,609.138awake seconds; final checks/commit/push remain under the same4hcap. Sum of all134native per-run awake charges6,303.262s, plus80.176s token-oracle time; these overlapping charges are not summed CPU time. No observed sleep gap at research completion. All historical sources/receipts preserved; all task/temp/cache writes repository-local; no install/download, private fixture/historical answer, game/save/login/contact/external research post, unrelated-process intervention, settings or power/event-log access. At30s per unresolved filter,100,000 guesses consume34.7worker-days before extension; no successful attack cost or sufficient crib length is established. **NEXT:** Build composed per-letter action tables with permutation matching and conflict learning, starting with fresh supplied-Q/read synthetic controls. Requires new owner/orchestrator direction; do not start it here. Native suppression counter remains retired. Finish map/tests, staged artifact budget, commit/push.
+Numerical line: **8 fresh full-plaintext /32 partial-crib benchmark cases;0 unknown full-size keys or exact continuations;10 fast supplied-key cases;0/8 plausible-crib rejections;0 Eye reads/hashes/fits /0 gate credit /0 new cipher SIGNAL or Tier 2 promotion.** Full input/key/source seed replay passes. Research completes at 17:11:15UTC /4,609.138awake seconds; final checks/commit/push remain under the same4hcap. Sum of all 134 native per-run awake charges6,303.262s, plus80.176s token-oracle time; these overlapping charges are not summed CPU time. No observed sleep gap at research completion. All historical sources/receipts preserved; all task/temp/cache writes repository-local; no install/download, private fixture/historical answer, game/save/login/contact/external research post, unrelated-process intervention, settings or power/event-log access. At30s per unresolved filter,100,000 guesses consume34.7worker-days before extension; no successful attack cost or sufficient crib length is established. **NEXT:** Build composed per-letter action tables with permutation matching and conflict learning, starting with fresh supplied-Q/read synthetic controls. Requires new owner/orchestrator direction; do not start it here. Native suppression counter remains retired. Finish map/tests, staged artifact budget, commit/push.
 
 ## Previous daily summary: crib feasibility
 
@@ -465,10 +481,10 @@ Owner/orchestrator Tier 1; start October 25 21:27:46 UTC; four-hour measured awa
 | Opening cribs plus the complete ciphertext determine a recoverable key. | 151 known positions, 876 latent letters; exact shared read/action functions; all 1,027 outputs constrained; eight cases ×120 seconds. | **NOTHING for this solver; UNKNOWN for family exclusion:** 0/8 SAT keys, all timeouts. Prefix-only consistency filtering is separately measured, not substituted for the full-ciphertext test. |
 | Opening cribs uniquely fix the continuation. | Full physical replay of letter-renaming orbits and full-trace invisible-swap families; exact crib-length grids. | **NOTHING for uniqueness:** 9–14 unanchored names; at least 362,880–479,001,600 distinct English plaintexts and 87,178,291,200 Finnish plaintexts fit identical full ciphertexts and cribs. Certified full-ciphertext key counts start at 7,983,360; no exhaustive count or unique numeric-field claim. |
 | A language model reliably supplies the missing letter names. | Stronger oracle gives the entire correct abstract token stream; frozen noisy four-gram model; 80 sealed outputs across ten crib widths. | **NOTHING at opening lengths:** 1/8 exact texts, despite 991–1,027 correct characters. First tested uniform width reaching 6/8 is 64; 96 reaches 8/8. This bypasses key inference and establishes no operational minimum or recovery gate pass. All80 outputs have evaluator-built legal full re-encryptions. |
-| Wrong opening guesses are rejected by exact consistency. | Eight reset conflicts, 32 letter-bijection controls, eight distinct-source natural opening guesses. | **UNCLEAR practical rejection rate:** 8/8 conflicts UNSAT in .104–.143s; 32/32 renamed guesses have SAT witnesses; 8/8 plausible source guesses remain UNKNOWN at30s. No pooled/population false-acceptance estimate. |
+| Wrong opening guesses are rejected by exact consistency. | Eight reset conflicts, 32 letter-bijection controls, eight distinct-source natural opening guesses. | **UNCLEAR practical rejection rate:** 8/8 conflicts UNSAT in .104–.143s; 32/32 renamed guesses have SAT witnesses; 8/8 plausible source guesses remain UNKNOWN at 30s. No pooled/population false-acceptance estimate. |
 | Better language inference removes every rare-letter error under the frozen source law. | Replay fresh source RNG; condition even on the unedited template and permute crib-unseen noise-only letters. | **NOTHING for reliable exact continuation under this conditional law:** 2–24 equally likely English named plaintexts and 362,880–39,916,800 Finnish alternatives. This is an exact synthetic-source obstruction, not an Eye plaintext claim or cipher exclusion. |
 
-Numerical line: **8 completed full-plaintext benchmarks plus 2 uncredited interrupted attempts;8 full-ciphertext partial cases;8 prefix-filter cases;80 stronger-oracle language outputs;8 UNSAT/32 certified SAT/8 UNKNOWN false-crib controls;0 Eye reads/hashes/fits;0 recovery gate credit;0 new cipher SIGNAL or Tier2 promotion.** The backend caps even some full-size supplied-key equality probes, so formula propagation/representation remains a bottleneck as well as unknown-key search. Tiny unknown-key controls and independent complete physical/inverse-position witness replays pass. At30–120s per unresolved filter,100,000 guesses cost34.7–138.9 worker-days before extension, with no demonstrated campaign success rate. Local-only dependency installation; all task/temp/cache writes repository-local. Historical pins/receipts preserved; no private/historical answers, game/saves/login/contact/external research post, unrelated-process intervention, settings change or power/event-log access. Two own-child timing interruptions and one own-controller source-resampling loop are disclosed and bounded. NEXT: Build a direct inverse-action propagator with a fast full-size supplied-key witness control before a fresh known-plaintext benchmark; new direction required. Native suppression-counter task stays retired as UNKNOWN. Finish map/tests, artifact budget, commit/push.
+Numerical line: **8 completed full-plaintext benchmarks plus 2 uncredited interrupted attempts;8 full-ciphertext partial cases;8 prefix-filter cases;80 stronger-oracle language outputs;8 UNSAT/32 certified SAT/8 UNKNOWN false-crib controls;0 Eye reads/hashes/fits;0 recovery gate credit;0 new cipher SIGNAL or Tier 2 promotion.** The backend caps even some full-size supplied-key equality probes, so formula propagation/representation remains a bottleneck as well as unknown-key search. Tiny unknown-key controls and independent complete physical/inverse-position witness replays pass. At30–120s per unresolved filter,100,000 guesses cost34.7–138.9 worker-days before extension, with no demonstrated campaign success rate. Local-only dependency installation; all task/temp/cache writes repository-local. Historical pins/receipts preserved; no private/historical answers, game/saves/login/contact/external research post, unrelated-process intervention, settings change or power/event-log access. Two own-child timing interruptions and one own-controller source-resampling loop are disclosed and bounded. NEXT: Build a direct inverse-action propagator with a fast full-size supplied-key witness control before a fresh known-plaintext benchmark; new direction required. Native suppression-counter task stays retired as UNKNOWN. Finish map/tests, artifact budget, commit/push.
 
 ## Previous daily summary: exact-plaintext recovery gate
 
@@ -480,15 +496,15 @@ Next we should test a solver with the plaintext supplied to isolate the remainin
 
 ## Near-class exact-plaintext recovery gate - October 25
 
-Owner/orchestrator-authorized full recovery calibration; conservative start18:31:00UTC; five-hour sleep-excluding awake limit. [Report](NEAR_CLASS_RECOVERY_GATE_20261025.md), [English freeze](../results/near_class_recovery_gate_20261025/FREEZE_en.json), [Finnish freeze](../results/near_class_recovery_gate_20261025/FREEZE_fi.json), [English results](../results/near_class_recovery_gate_20261025/GATE_en.json), [Finnish results](../results/near_class_recovery_gate_20261025/GATE_fi.json), [summary](../results/near_class_recovery_gate_20261025/SUMMARY.json). The owner amendment accepts equivalent keys and requires exact complete plaintext in at least3of4 fresh plants; it supersedes older original-key requirements without rewriting historical receipts. One worker, no subagents. Owner explicitly requests this calibration map entry; no new cipher SIGNAL or Tier2 promotion.
+Owner/orchestrator-authorized full recovery calibration; conservative start18:31:00UTC; five-hour sleep-excluding awake limit. [Report](NEAR_CLASS_RECOVERY_GATE_20261025.md), [English freeze](../results/near_class_recovery_gate_20261025/FREEZE_en.json), [Finnish freeze](../results/near_class_recovery_gate_20261025/FREEZE_fi.json), [English results](../results/near_class_recovery_gate_20261025/GATE_en.json), [Finnish results](../results/near_class_recovery_gate_20261025/GATE_fi.json), [summary](../results/near_class_recovery_gate_20261025/SUMMARY.json). The owner amendment accepts equivalent keys and requires exact complete plaintext in at least3of4 fresh plants; it supersedes older original-key requirements without rewriting historical receipts. One worker, no subagents. Owner explicitly requests this calibration map entry; no new cipher SIGNAL or Tier 2 promotion.
 
 | Hypothesis | Expected observation and frozen test | Verdict and numerical line |
 | --- | --- | --- |
-| Open-text near-class one-swap recovery reaches exact English plaintext. | Unknown83-card common shuffle, read sites and letter swaps, initial-deck gauge absorbed; compiled12-chain tempering with noisy4gram/template score;600awake seconds/case;4new plants/4no-double tree nulls, all8sealed before reveal. | **NOTHING for this solver; UNKNOWN for model exclusion:**0/4exact;75,71,55,65of1027characters right (7.3028%,6.9133%,5.3554%,6.3291%);selected plants still need457-531repairs. |
-| The unchanged solver transfers to Finnish. | Separately frozen30-symbol table,3new-book natural source pool with4complete roots; same600sbudget,4plants/4nulls; no tuning on English answers. | **NOTHING for this solver; UNKNOWN for model exclusion:**0/4exact;72,58,44,69of1027characters right (7.0107%,5.6475%,4.2843%,6.7186%);396-485repairs. |
+| Open-text near-class one-swap recovery reaches exact English plaintext. | Unknown83-card common shuffle, read sites and letter swaps, initial-deck gauge absorbed; compiled12-chain tempering with noisy4gram/template score;600awake seconds/case;4new plants/4no-double tree nulls, all 8sealed before reveal. | **NOTHING for this solver; UNKNOWN for model exclusion:**0/4exact;75,71,55,65of1027 characters right (7.3028%,6.9133%,5.3554%,6.3291%);selected plants still need457-531repairs. |
+| The unchanged solver transfers to Finnish. | Separately frozen30-symbol table,3new-book natural source pool with 4 complete roots; same600sbudget,4 plants/4nulls; no tuning on English answers. | **NOTHING for this solver; UNKNOWN for model exclusion:**0/4exact;72,58,44,69of1027 characters right (7.0107%,5.6475%,4.2843%,6.7186%);396-485repairs. |
 | A good language score identifies a valid decryption. | Same frozen raw score threshold plus zero-repair/legal-key/physical-re-encryption requirements; read every complete output. | **NOTHING for raw score alone:**4/4English null projections pass raw4gram threshold;0/4Finnish do. All8nulls fail exact re-encryption and produce no coherent complete passage. |
 
-Numerical line: **16blind cases;55,390,408scored key evaluations /78,096,384proposals /9,600.047native awake seconds;0/8exact planted plaintexts;0valid readable nulls;0Eye runs, Eye-file reads or hashes;0new cipher SIGNAL.** Evaluations include revisits, not unique keys. Independent physical/score replay checks16,432characters with zero objective error; supplied-key controls check36messages/1,440characters. Research/replay finish21:22:07UTC at10,266.282awake seconds;0sleep gaps, remaining closeout inside original5hcap. The relaxed decoder repairs missing reads and is not a valid decryption unless repairs vanish. Failure reflects practical joint-search limits, not a proof of plaintext non-identifiability or a family exclusion. All historical pins/frozen sources pass; only four new public Gutenberg books fetched; no install, private/historical answers, game/saves/login/contact/external posting, unrelated-process intervention, power/event logs or persistent settings changes. NEXT: Test a known-plaintext constraint solver on fresh full-size synthetic near-class keys to isolate the key-search bottleneck before another blind recovery attempt. Requires new owner/orchestrator direction; do not start it here. Finish map/checks, artifact budget, commit/push.
+Numerical line: **16blind cases;55,390,408scored key evaluations /78,096,384proposals /9,600.047 native awake seconds;0/8exact planted plaintexts;0valid readable nulls;0Eye runs, Eye-file reads or hashes;0new cipher SIGNAL.** Evaluations include revisits, not unique keys. Independent physical/score replay checks16,432 characters with zero objective error; supplied-key controls check36messages/1,440 characters. Research/replay finish21:22:07UTC at 10,266.282awake seconds;0sleep gaps, remaining closeout inside original5hcap. The relaxed decoder repairs missing reads and is not a valid decryption unless repairs vanish. Failure reflects practical joint-search limits, not a proof of plaintext non-identifiability or a family exclusion. All historical pins/frozen sources pass; only four new public Gutenberg books fetched; no install, private/historical answers, game/saves/login/contact/external posting, unrelated-process intervention, power/event logs or persistent settings changes. NEXT: Test a known-plaintext constraint solver on fresh full-size synthetic near-class keys to isolate the key-search bottleneck before another blind recovery attempt. Requires new owner/orchestrator direction; do not start it here. Finish map/checks, artifact budget, commit/push.
 
 On October 25, 2026, the pooled comparison on new English and Finnish books repeats the one-swap advantage, while the Finnish-only check fails.
 Short cycles remain close, so the exact perturbation type is not identified.
@@ -498,12 +514,12 @@ The next proposed task tests several additional Finnish books with separate book
 
 ## Near-class replication and recovery plan — October 25
 
-Owner/orchestrator Tier1; conservative start17:42:00UTC, hard deadline20:42:00UTC, three wall hours. [Report](NEAR_CLASS_REPLICATION_AND_RECOVERY_PLAN_20261025.md), [protocol](../results/near_class_replication_20261025/PROTOCOL.json), [all fits](../results/near_class_replication_20261025/FITS.json), [uncertainty](../results/near_class_replication_20261025/UNCERTAINTY.json), [parameters](../results/near_class_replication_20261025/PARAMETERS.json), [identifiability](../results/near_class_replication_20261025/IDENTIFIABILITY_SUMMARY.json), [summary](../results/near_class_replication_20261025/SUMMARY.json). One worker, no subagents; all9 targets previously exposed. Tier1 only, no new independent cipher SIGNAL or Tier2 map promotion. No Eye-key fitting or original-key gate credit/change.
+Owner/orchestrator Tier 1; conservative start17:42:00UTC, hard deadline20:42:00UTC, three wall hours. [Report](NEAR_CLASS_REPLICATION_AND_RECOVERY_PLAN_20261025.md), [protocol](../results/near_class_replication_20261025/PROTOCOL.json), [all fits](../results/near_class_replication_20261025/FITS.json), [uncertainty](../results/near_class_replication_20261025/UNCERTAINTY.json), [parameters](../results/near_class_replication_20261025/PARAMETERS.json), [identifiability](../results/near_class_replication_20261025/IDENTIFIABILITY_SUMMARY.json), [summary](../results/near_class_replication_20261025/SUMMARY.json). One worker, no subagents; all 9 targets previously exposed. Tier 1 only, no new independent cipher SIGNAL or Tier 2 map promotion. No Eye-key fitting or original-key gate credit/change.
 
-| Tier1 hypothesis | Expected observation / bounded test | Verdict / numerical line |
+| Tier 1 hypothesis | Expected observation / bounded test | Verdict / numerical line |
 | --- | --- | --- |
 | Frozen half-active one-swap advantage replicates on new books. | New Gutenberg1400/11940, same all/char/.12 law, new keys/edits, same564+32 features and complete controls;6 preselected laws. | **UNCLEAR as cipher; pooled replication:** .684720 versus two-class1.060208,35.42% lower; bootstrap conditional median advantage33.98%,95% interval24.36–41.31%; pooled primary/secondary ranks.217667/.221571. |
-| English and Finnish both independently pass. | Secondary128/128/128 per-language metrics,2,048 fresh sets each, unchanged source/scoring procedure. | **NOTHING for unconditional bilingual replication:** English k1 distance.705717/joint.374634/mask.667155 passes; Finnish3.603055/joint1/1025/mask14/2049 fails. New root pools4EN/1FI limit generalization. |
+| English and Finnish both independently pass. | Secondary128/128/128 per-language metrics,2,048 fresh sets each, unchanged source/scoring procedure. | **NOTHING for unconditional bilingual replication:** English k1 distance.705717/joint.374634/mask.667155 passes; Finnish3.603055/joint1/1025/mask14/2049 fails. New root pools4 EN/1 FI limit generalization. |
 | k=2 overtakes k=1. | Same new corpus/source cell,4,096 fresh keys/edits per law, paired training bootstrap. | **NOTHING in the frozen pooled point comparison:** k2 distance.793353; k2-minus-k1 interval[.01098,.19699]. Compatible variant, not excluded. |
 | Short cycles overtake k=1. | Frozen3/4-cycle half-active laws and same controls. | **UNCLEAR:** distances.744506/.765806;3-cycle-minus-k1 interval[−.05203,.10655], English3-cycle point.703037 slightly wins. No unique perturbation identification. |
 | Previous best shared2 remains equally predictive. | Frozen triples/char/.04 baseline, same primary/fresh splits and all six full masks. | **NOTHING for this selected prior:** pooled distance1.060208, joint.000488, mask.000488; no broad class-family exclusion. |
@@ -514,7 +530,7 @@ Owner/orchestrator Tier1; conservative start17:42:00UTC, hard deadline20:42:00UT
 | Three-of-four exact-original-key recovery is feasible with more compute. | Preserve original gate; distinguish slot-naming ambiguity and invisible action entries from search cost. | **NOTHING under the unanchored frozen prior:** original tuple success≤1/83! from symmetry alone; no compute budget supplies missing information. Equivalent toy keys do not replace the gate. |
 | The Finnish failure is a Float32 artifact. |1,536 deterministic Float64 training replays,866,304 exact Float32 cells, original scoring weights retained. | **NOTHING:** maximum distance difference4.75e−8. Rejoin/focus-mask mismatch survives. |
 
-Numerical line: **29,184 main/fresh nine-message sets /262,656 messages /16,459,776 original feature cells +933,888 network cells;256 separate identifiability plants;12,288 isolated-edit pairs;2 independent small recovery pilots;0 Eye-key fits /0 readable Eye texts /0 original-key gate credit or change /0 Tier2 promotions**. Predictive ranks and bootstrap intervals are conditional on two books and4/1 roots, not model probabilities or book-level confidence. Prior source/receipt pins are preserved. All writes/temp/cache stay repository-local; only two public Gutenberg texts downloaded, no installation, private fixture/historical-answer/saves/game/login/contact/external research post/process intervention/power or event-log access/settings changes. One metadata-only serialization failure is preserved and corrected; identical pilot audit replays earn no new-case credit. NEXT: replicate the frozen comparison across several additional Finnish books with separate book/root controls, after new direction. Finish map/tests, artifact budget, commit/push; native suppression counter remains retired as UNKNOWN.
+Numerical line: **29,184 main/fresh nine-message sets /262,656 messages /16,459,776 original feature cells +933,888 network cells;256 separate identifiability plants;12,288 isolated-edit pairs;2 independent small recovery pilots;0 Eye-key fits /0 readable Eye texts /0 original-key gate credit or change /0 Tier 2 promotions**. Predictive ranks and bootstrap intervals are conditional on two books and 4/1 roots, not model probabilities or book-level confidence. Prior source/receipt pins are preserved. All writes/temp/cache stay repository-local; only two public Gutenberg texts downloaded, no installation, private fixture/historical-answer/saves/game/login/contact/external research post/process intervention/power or event-log access/settings changes. One metadata-only serialization failure is preserved and corrected; identical pilot audit replays earn no new-case credit. NEXT: replicate the frozen comparison across several additional Finnish books with separate book/root controls, after new direction. Finish map/tests, artifact budget, commit/push; native suppression counter remains retired as UNKNOWN.
 
 ## Previous daily summary: near-class hybrid
 
@@ -562,28 +578,28 @@ Next proposed task tests shared-class updates near one common shuffle, after new
 
 ## Related-text models — October25
 
-Owner/orchestrator Tier1; start14:22:18UTC, hard deadline17:52:18UTC. [Report](RELATED_TEXT_MODELS_20261025.md), [scope](../results/related_text_models_20261025/SCOPE.json), [all main fits](../results/related_text_models_20261025/ALL_CELL_FITS.csv), [summary](../results/related_text_models_20261025/SUMMARY.json). One worker, no subagents; all9 previously exposed; no unknown-key fit or original-key gate credit/change.
+Owner/orchestrator Tier 1; start14:22:18UTC, hard deadline17:52:18UTC. [Report](RELATED_TEXT_MODELS_20261025.md), [scope](../results/related_text_models_20261025/SCOPE.json), [all main fits](../results/related_text_models_20261025/ALL_CELL_FITS.csv), [summary](../results/related_text_models_20261025/SUMMARY.json). One worker, no subagents; all 9 previously exposed; no unknown-key fit or original-key gate credit/change.
 
-| Tier1 hypothesis | Expected observation / bounded test | Verdict / numerical line |
+| Tier 1 hypothesis | Expected observation / bounded test | Verdict / numerical line |
 | --- | --- | --- |
-| full_xgak: related text can predict the structure. |44 source cells ×384 random-key sets, all532 features; held-out joint calibration. | **UNCLEAR as cipher; finite source/key law only**; best distance6.9132, main rank0.00775. |
-| shared_2: related text can predict the structure. |44 source cells ×384 random-key sets, all532 features; held-out joint calibration. | **UNCLEAR as cipher; finite source/key law only**; best distance1.0343, main rank0.21705. |
-| shared_3: related text can predict the structure. |44 source cells ×384 random-key sets, all532 features; held-out joint calibration. | **UNCLEAR as cipher; finite source/key law only**; best distance1.3932, main rank0.08527. |
-| shared_5: related text can predict the structure. |44 source cells ×384 random-key sets, all532 features; held-out joint calibration. | **UNCLEAR as cipher; finite source/key law only**; best distance1.7707, main rank0.06977. |
-| in_faro: related text can predict the structure. |44 source cells ×384 random-key sets, all532 features; held-out joint calibration. | **UNCLEAR as cipher; finite source/key law only**; best distance6.5884, main rank0.00775. |
-| cuts_swaps: related text can predict the structure. |44 source cells ×384 random-key sets, all532 features; held-out joint calibration. | **UNCLEAR as cipher; finite source/key law only**; best distance4.7112, main rank0.01550. |
-| recency_broad: related text can predict the structure. |44 source cells ×384 random-key sets, all532 features; held-out joint calibration. | **NOTHING for EN27/FI30 fixed-rank law; prior56-rank exclusion reused, proxy only**; best distance0.7033, main rank0.85271. |
-| recency_far: related text can predict the structure. |44 source cells ×384 random-key sets, all532 features; held-out joint calibration. | **NOTHING for EN27/FI30 fixed-rank law; prior56-rank exclusion reused, proxy only**; best distance19.5166, main rank0.00775. |
-| recency_pools: related text can predict the structure. |44 source cells ×384 random-key sets, all532 features; held-out joint calibration. | **UNCLEAR as cipher; finite source/key law only**; best distance7.7970, main rank0.00775. |
-| finite_gap: related text can predict the structure. |44 source cells ×384 random-key sets, all532 features; held-out joint calibration. | **UNCLEAR as cipher; finite source/key law only**; best distance3.0940, main rank0.00775. |
-| finite_local: related text can predict the structure. |44 source cells ×384 random-key sets, all532 features; held-out joint calibration. | **UNCLEAR as cipher; finite source/key law only**; best distance5.3850, main rank0.01550. |
+| full_xgak: related text can predict the structure. |44 source cells ×384 random-key sets, all 532 features; held-out joint calibration. | **UNCLEAR as cipher; finite source/key law only**; best distance6.9132, main rank0.00775. |
+| shared_2: related text can predict the structure. |44 source cells ×384 random-key sets, all 532 features; held-out joint calibration. | **UNCLEAR as cipher; finite source/key law only**; best distance1.0343, main rank0.21705. |
+| shared_3: related text can predict the structure. |44 source cells ×384 random-key sets, all 532 features; held-out joint calibration. | **UNCLEAR as cipher; finite source/key law only**; best distance1.3932, main rank0.08527. |
+| shared_5: related text can predict the structure. |44 source cells ×384 random-key sets, all 532 features; held-out joint calibration. | **UNCLEAR as cipher; finite source/key law only**; best distance1.7707, main rank0.06977. |
+| in_faro: related text can predict the structure. |44 source cells ×384 random-key sets, all 532 features; held-out joint calibration. | **UNCLEAR as cipher; finite source/key law only**; best distance6.5884, main rank0.00775. |
+| cuts_swaps: related text can predict the structure. |44 source cells ×384 random-key sets, all 532 features; held-out joint calibration. | **UNCLEAR as cipher; finite source/key law only**; best distance4.7112, main rank0.01550. |
+| recency_broad: related text can predict the structure. |44 source cells ×384 random-key sets, all 532 features; held-out joint calibration. | **NOTHING for EN27/FI30 fixed-rank law; prior56-rank exclusion reused, proxy only**; best distance0.7033, main rank0.85271. |
+| recency_far: related text can predict the structure. |44 source cells ×384 random-key sets, all 532 features; held-out joint calibration. | **NOTHING for EN27/FI30 fixed-rank law; prior56-rank exclusion reused, proxy only**; best distance19.5166, main rank0.00775. |
+| recency_pools: related text can predict the structure. |44 source cells ×384 random-key sets, all 532 features; held-out joint calibration. | **UNCLEAR as cipher; finite source/key law only**; best distance7.7970, main rank0.00775. |
+| finite_gap: related text can predict the structure. |44 source cells ×384 random-key sets, all 532 features; held-out joint calibration. | **UNCLEAR as cipher; finite source/key law only**; best distance3.0940, main rank0.00775. |
+| finite_local: related text can predict the structure. |44 source cells ×384 random-key sets, all 532 features; held-out joint calibration. | **UNCLEAR as cipher; finite source/key law only**; best distance5.3850, main rank0.01550. |
 | Best aggregate shared-class fit reproduces the complete masks. | Fresh mechanistic mask likelihood with full-packet calibration. | **NOTHING for accepting the selected character source:** aggregate rank.224066 but complete-mask1/2049; this is not a broad shared-class exclusion. |
 | Equal-length opening-word variants repair that mismatch. | Corpus-word branches selected independently of masks/keys;36 cells/13,824 sets,12,288 fresh. | **UNCLEAR family; finite negative:** no selected source passes aggregate plus complete-mask checks; best fresh combined rank.035139. |
-| A key-free predictor can locate edits. | Fresh known substitutions, calibration threshold,2,048 held-out sets per class count; transfer to all7 edit laws. | **Calibration only:**98.85% precision/15.52% recall/93.49% run-size accuracy in the two-class char source; first forest has0 confident within-triple recall; indel type transfer fails. |
+| A key-free predictor can locate edits. | Fresh known substitutions, calibration threshold,2,048 held-out sets per class count; transfer to all 7 edit laws. | **Calibration only:**98.85% precision/15.52% recall/93.49% run-size accuracy in the two-class char source; first forest has0 confident within-triple recall; indel type transfer fails. |
 | Strong isomorphs authenticate whole spans and exact edit boundaries. |3,072 fresh related sets; full-span/core truth and shift checks. | **NOTHING for full-span authentication; UNCLEAR conditional cores:**98.76% core precision vs43.23% full-span at strength5 under two-class indels. Published shifts+3,+1,−1,−2,+5 remain conditional. |
 | The real text differences identify numbers, directions or locations. | Random semantic slots; conditional36-pair map; no literal Eye-key fitting. | **UNCLEAR:** no semantic category/word identified; E5 is consistent with E4/W4 variation, not proven identical text. |
 
-Numerical line: **250,048 encoded nine-message sets /2,250,432 messages /228,352 full532-column sets /121,483,264 feature cells;0 readable texts /0 unknown-key fits /0 gate credit or change /0 Tier2 promotions**. Sources are reused/coupled as declared;33,792 main sets are inadmissible fixed-rank recency diagnostics, not new surviving-family coverage. All writes/TEMP/cache stayed repository-local; no new installation/download, game/saves/login/contact/external post/process intervention/power or event-log access. Historical receipts preserved. NEXT: Test shared-class updates that differ from one common shuffle by a few swaps, using the frozen complete-mask and isomorph-offset controls without Eye-key fitting. Requires new direction; stop after checks, artifact budget, commit/push.
+Numerical line: **250,048 encoded nine-message sets /2,250,432 messages /228,352 full532-column sets /121,483,264 feature cells;0 readable texts /0 unknown-key fits /0 gate credit or change /0 Tier 2 promotions**. Sources are reused/coupled as declared;33,792 main sets are inadmissible fixed-rank recency diagnostics, not new surviving-family coverage. All writes/TEMP/cache stayed repository-local; no new installation/download, game/saves/login/contact/external post/process intervention/power or event-log access. Historical receipts preserved. NEXT: Test shared-class updates that differ from one common shuffle by a few swaps, using the frozen complete-mask and isomorph-offset controls without Eye-key fitting. Requires new direction; stop after checks, artifact budget, commit/push.
 
 On October 25, 2026, we compared seven stateful encoders using 121,856 simulated sets of nine messages and 248 measurements.
 Three corrected measurements remain unusual, describing heavy agreement after the openings split and one thirteen-symbol return counted in two ways.
@@ -604,13 +620,13 @@ Owner/orchestrator-authorized Tier 1; start **13:37:55 UTC**, hard deadline **17
 | cuts_swaps: a supplied-key stateful encoder with natural text predicts the exposed structure. | Exact lengths/opening trie; 17,408 bilingual sets; fixed 248-column battery and held-out joint calibration. | **UNCLEAR as a cipher claim:** joint distance 9.9402, initial joint p=1/257; 24 initial columns beyond central98%. Finite prior only. |
 | in_faro: a supplied-key stateful encoder with natural text predicts the exposed structure. | Exact lengths/opening trie; 17,408 bilingual sets; fixed 248-column battery and held-out joint calibration. | **UNCLEAR as a cipher claim:** joint distance 10.0760, initial joint p=1/257; 22 initial columns beyond central98%. Finite prior only. |
 | seeded_deck: a supplied-key stateful encoder with natural text predicts the exposed structure. | Exact lengths/opening trie; 17,408 bilingual sets; fixed 248-column battery and held-out joint calibration. | **UNCLEAR as a cipher claim:** joint distance 10.1390, initial joint p=1/257; 24 initial columns beyond central98%. Finite prior only. |
-| At least one declared measurement is extreme under every sampled encoder-plus-source law. | Initial1st/99th-percentile screen, independent fresh16,384 sets per family, max-family two-sided rank followed by Holm over all248 columns. | **Confirmed ensemble discrepancy; UNCLEAR as a new cipher lead:** 12 flags,3 corrected columns, adjusted p=496/16,385=.03027159. They are two linked known features, not independent discoveries. |
+| At least one declared measurement is extreme under every sampled encoder-plus-source law. | Initial1st/99th-percentile screen, independent fresh16,384 sets per family, max-family two-sided rank followed by Holm over all 248 columns. | **Confirmed ensemble discrepancy; UNCLEAR as a new cipher lead:** 12 flags,3 corrected columns, adjusted p=496/16,385=.03027159. They are two linked known features, not independent discoveries. |
 | The three corrected columns identify a missing mechanism. | Read the actual equality events and compare closest means; retain the text-source prior as an assumption. | **UNCLEAR:** triple agreement37/240=15.4167%; maximum rejoin13, globally and within opening triples, selects the same E1/W1 event. Related source templates and class-preserving or synchronizing updates can explain the type of effect; none is fitted or identified. |
 | Strong isomorph counts, individual agreement spikes or zero-offset alignment supply additional universal anomalies. | Fresh recheck with the complete248-column penalty. | **NOTHING after correction:** remaining9 all-family percentile flags do not survive; no confirmed all-family lag, residue, rank, endpoint or drift anomaly. |
-| The simulator, detector and statistic computations are faithful. | Physical Python encoder; independent NumPy/counter/run battery; planted rank/isomorphs; exact opening geometry; simple no-hold null and common-label controls. | **PASS for implementation only:** 11,403 two-letter round trips; 504 initial full-message round trips;41,912 independent feature cells agree within7.4e-14;128 matched nulls and128 relabelings. |
+| The simulator, detector and statistic computations are faithful. | Physical Python encoder; independent NumPy/counter/run battery; planted rank/isomorphs; exact opening geometry; simple no-hold null and common-label controls. | **PASS for implementation only:** 11,403 two-letter round trips; 504 initial full-message round trips;41,912 independent feature cells agree within7.4e-14;128 matched nulls and 128 relabelings. |
 | The native suppression integer and complete lifecycle can be named within30 minutes. | Two pinned binaries; CFG/stack aliases and aligned constructor/gate windows; exact cached New Game+ Lua. | **UNKNOWN, recurring task closed:**547,111 tracked states; constructor zero and signed>0 gates rebound in both builds; semantic name, complete writers, save/reset/New Game+ lifecycle remain unresolved. Bounded phase513.5 seconds; no absence claim. |
 
-Numerical line: **7 families /121,856 main nine-message sets /1,096,704 encoded messages /248 statistics /30,220,288 feature cells;12 initial universal percentile flags /3 corrected columns /2 linked known-feature groups /0 readable plaintexts or family exclusions.** Each family has8,704 English and8,704 Finnish sets. Recency is closest by the declared joint distance,5.9295 versus9.8633 for the next family; all seven fit poorly. The exact-natural-opening source law has17 English qualifying roots and only3 Finnish roots, and excludes deliberately edited-document genealogies. This is a predictive ensemble limitation, not a posterior probability or evidence that every surviving key/model fails. Bulk remains ignored with hashes; historical sources and receipts are preserved.
+Numerical line: **7 families /121,856 main nine-message sets /1,096,704 encoded messages /248 statistics /30,220,288 feature cells;12 initial universal percentile flags /3 corrected columns /2 linked known-feature groups /0 readable plaintexts or family exclusions.** Each family has8,704 English and 8,704 Finnish sets. Recency is closest by the declared joint distance,5.9295 versus9.8633 for the next family; all seven fit poorly. The exact-natural-opening source law has17 English qualifying roots and only 3 Finnish roots, and excludes deliberately edited-document genealogies. This is a predictive ensemble limitation, not a posterior probability or evidence that every surviving key/model fails. Bulk remains ignored with hashes; historical sources and receipts are preserved.
 
 The counter is **retired from NEXT as UNKNOWN**; historical recommendations below are superseded, not rewritten. Temporary/package writes stayed repository-local; NumPy was installed only in the ignored task directory. No private fixture, historical answer, saves, game process, login, contact, external research post, unrelated-process intervention, power/event-log access or persistent setting change occurred. The requested Git push is closeout.
 
@@ -626,11 +642,11 @@ The best next step remains tracing the native counter that suppresses the eyes a
 
 ## Persona-driven rapid-fire marathon 2 - October25
 
-Owner/orchestrator-authorized Tier1; start **12:50:01 UTC**, hard deadline **15:50:01 UTC**. [Full five-persona40-row report](RAPID_FIRE_MARATHON_2_20261025.md), [initial catalog/search receipts](../results/rapid_fire_marathon_2_20261025/CATALOG.json), [overlap correction](../results/rapid_fire_marathon_2_20261025/OVERLAP_ADDENDUM.json), [summary](../results/rapid_fire_marathon_2_20261025/SUMMARY.json), [fresh H03 check](../results/rapid_fire_marathon_2_20261025/H03_RECHECK.json), [verification](../results/rapid_fire_marathon_2_20261025/VERIFICATION.json). One agent, no delegation or unknown-key fit/gate credit/change. All nine messages already exposed; no held-out claim.
+Owner/orchestrator-authorized Tier 1; start **12:50:01 UTC**, hard deadline **15:50:01 UTC**. [Full five-persona40-row report](RAPID_FIRE_MARATHON_2_20261025.md), [initial catalog/search receipts](../results/rapid_fire_marathon_2_20261025/CATALOG.json), [overlap correction](../results/rapid_fire_marathon_2_20261025/OVERLAP_ADDENDUM.json), [summary](../results/rapid_fire_marathon_2_20261025/SUMMARY.json), [fresh H03 check](../results/rapid_fire_marathon_2_20261025/H03_RECHECK.json), [verification](../results/rapid_fire_marathon_2_20261025/VERIFICATION.json). One agent, no delegation or unknown-key fit/gate credit/change. All nine messages already exposed; no held-out claim.
 
-**40 generated /13 discarded duplicates /27 distinct screens:24 NOTHING,3 UNCLEAR,0 SIGNAL.** C04's existing broad fixed-edge exclusion was recognized only after its tiny literal calculation; the redundant receipt is preserved and earns0 new coverage. The table cites all13 duplicate dispositions rather than silently relabeling them new.20 new literal banks/13,280 E1 settings and32 face settings give0 complete E1/caps, longest4/2.1008 declared scalar settings/9072 record-prefix trials give0 joint survivors;168 ordinary-additive aliases receive0 new wrap coverage.328 direct field-derivative settings give0 complete E1.
+**40 generated /13 discarded duplicates /27 distinct screens:24 NOTHING,3 UNCLEAR,0 SIGNAL.** C04's existing broad fixed-edge exclusion was recognized only after its tiny literal calculation; the redundant receipt is preserved and earns0 new coverage. The table cites all 13 duplicate dispositions rather than silently relabeling them new.20 new literal banks/13,280 E1 settings and 32 face settings give0 complete E1/caps, longest4/2.1008 declared scalar settings/9072 record-prefix trials give0 joint survivors;168 ordinary-additive aliases receive0 new wrap coverage.328 direct field-derivative settings give0 complete E1.
 
-H03's equality-nibble byte reading has29 invalid/41 bytes; original whole-menu p=.005, conservative28-screen bound .140. Fresh999 trie controls give .001/.028, but all12 printable bytes come from original positions16..49. A retrospective diagnostic preserving those known opening bits yields p=1.000 under999 late-tail controls. This is not a readable message or independently confirmed new structure; keep UNCLEAR without promotion. The cutoff is explanatory, not a replacement significance test. G05's88 hits/7 members are ordinary Decoy definitions; P03 finds0 exact82-character-plus-NUL alphabet strings. Offline authoring remains unknown.
+H03's equality-nibble byte reading has29 invalid/41 bytes; original whole-menu p=.005, conservative28-screen bound .140. Fresh999 trie controls give .001/.028, but all 12 printable bytes come from original positions16..49. A retrospective diagnostic preserving those known opening bits yields p=1.000 under999 late-tail controls. This is not a readable message or independently confirmed new structure; keep UNCLEAR without promotion. The cutoff is explanatory, not a replacement significance test. G05's88 hits/7 members are ordinary Decoy definitions; P03 finds0 exact82-character-plus-NUL alphabet strings. Offline authoring remains unknown.
 
 | ID | Persona hypothesis | Expected observation / bounded test and simple control | Verdict and numerical line / duplicate citation |
 | --- | --- | --- | --- |
@@ -638,7 +654,7 @@ H03's equality-nibble byte reading has29 invalid/41 bytes; original whole-menu p
 | G02 | I'd make 81 board squares and two gates; players should notice that the numbered squares form a local walk. | Row-major 9×9 torus, labels81/82 break the walk; require eight-neighbour moves. Valid/corrupt walk controls. | **NOTHING**: 2 frames; violations 897/977 and 767/845;0 joint walks. |
 | G03 | I'd use 41 paired destinations and one hub, so 83 labels describe a route through a central room. | Every ordinary edge must touch hub41 or82, in both frames. Star-route positive and leaf-to-leaf negative. | **NOTHING**: 4 hub/frame grammars; minimum 866 edges bypass the hub;0 joint star routes. |
 | G04 | I'd let the archive's congratulations picture be the false solution people remember, rather than an Eye translation. | Drop the exact podcast/archive-context re-audit. | DROPPED duplicate;0 new coverage. [IDEAS October25 marathon, podcast row](IDEAS.md); [Marathon1 idea01](RAPID_FIRE_MARATHON_20261025.md). Unverified speech stays unverified. |
-| G05 | I'd label a decoy or wrong-answer response in the shipped text, leaving a second-stage instruction for attentive players. | Pinned October Lua/XML/CSV/TXT members, exact semantic tags only; tagged and ordinary false-boolean fixtures. | **UNCLEAR**: 4034 text members;88 semantic-tag hit lines in7 members;private/offline authoring unobserved. |
+| G05 | I'd label a decoy or wrong-answer response in the shipped text, leaving a second-stage instruction for attentive players. | Pinned October Lua/XML/CSV/TXT members, exact semantic tags only; tagged and ordinary false-boolean fixtures. | **UNCLEAR**: 4034 text members;88 semantic-tag hit lines in 7 members;private/offline authoring unobserved. |
 | G06 | I'd stop repeated outputs with one tiny rule: if the chosen code equals the previous glyph, bump it once. | Prove output support ≤2A for any fixed A-character book; exhaustive tiny and tight spaced-book controls. | **NOTHING**: 368 exhaustive tiny books;2A≤68 forA≤34<83 labels;27-character tight control reaches54. |
 | G07 | I'd restart the cipher at each visible row pair so the layout itself teaches the reset. | Drop the exact seam-reset screen. | DROPPED duplicate;0 new coverage. [IDEAS October25 marathon, typed-framing row](IDEAS.md); Marathon1 idea17 already tested seam starts. |
 | G08 | I'd make the east and west sheets mirror both position and gaze, with the plausible wrong orientation as a false solution. | Drop the exact mirrored-overlay screen. | DROPPED duplicate;0 new coverage. [IDEAS A82](IDEAS.md), physical reflection plus gaze swap; NOTHING p=.600. |
@@ -648,22 +664,22 @@ H03's equality-nibble byte reading has29 invalid/41 bytes; original whole-menu p
 | C04 | I'd read 83 as the 82 directed edges of a 42-node path plus a reset symbol. | Codes0..40 forward,41..81 reverse,82 reset; endpoint matching, two frames/directions; legal/corrupt route controls. | DROPPED duplicate;0 new coverage. Late duplicate: [fixed-directed-edges map](../data/research-map.json) and [BREADTH_SCREEN](BREADTH_SCREEN.md), three-adjacency certificate on labels0/1/25. Reset82 does not evade it. Retained redundant computation earns0 coverage. |
 | C05 | I'd see whether the passage maps preserve a hidden circular order under affine coordinates. | Drop closed affine-coordinate recovery/exclusion work; no hidden coordinate fit. | DROPPED duplicate;0 new coverage. [IDEAS October23 affine audit](IDEAS.md); [conditional F83 affine contradiction](SOLITAIRE83_AND_AFFINE_AUDIT_20261023.md). No new coordinate tuple or fitter. |
 | C06 | I'd first ask whether any one label could be SPACE often enough in every message, before assuming ordinary words. | Require one common delimiter at least floor(L/12) times in every c1/body16 record; source-like frequent-space positive and sparse negative. | **NOTHING**: 2 frames;0 delimiter/frame candidates meet ≥floor(L/12) in every record;max pooled counts [26, 20]. |
-| C07 | I'd test a two-sided state machine: every emission crosses between two disjoint faces, with 41 states on one face and42 on the other. | BFS two-colouring of c1/body16 transition graph; odd-cycle witness. Alternating83-label and triangle controls. | **NOTHING**: 2 frames;0 bipartite graphs;odd-cycle lengths [3, 3]. |
+| C07 | I'd test a two-sided state machine: every emission crosses between two disjoint faces, with 41 states on one face and 42 on the other. | BFS two-colouring of c1/body16 transition graph; odd-cycle witness. Alternating83-label and triangle controls. | **NOTHING**: 2 frames;0 bipartite graphs;odd-cycle lengths [3, 3]. |
 | C08 | I'd assume the letter moves commute and use the known passage commutators to break that model. | Drop the exact commutation-witness replay as new coverage. | DROPPED duplicate;0 new coverage. [IDEAS October24 sigma audit](IDEAS.md), existing commutation witnesses already checked. [Exact overlap context](ISOMORPH_SIGMA_DECK_MOVES_20261024.md). |
 | M01 | I'd count a letter's number around the pack, Josephus-style, and rebuild the whole order. | Drop the exact Josephus count-out menu. | DROPPED duplicate;0 new coverage. [IDEAS63/88](IDEAS.md):6380 complete Josephus keys already fail byc10. |
 | M02 | I'd reverse one half and interlace it perfectly; a Gilbreath construction would disguise the order. | Drop the exact perfect Gilbreath conventions. | DROPPED duplicate;0 new coverage. [IDEAS October24 classic principles](IDEAS.md):960 perfect Gilbreath banks already completed. |
-| M03 | I'd peel equal-sized packets, reverse the packet order, and keep each packet internally intact. | Packet size1+code%82; ordinal1/ASCII maps, two alphabets/decks, all83 slots/timings/c0 frames; physical scatter and inverse controls. | **NOTHING**: 4 new literal banks/2656 E1 settings;complete=0,caps=0;longest4. |
+| M03 | I'd peel equal-sized packets, reverse the packet order, and keep each packet internally intact. | Packet size 1+code%82; ordinal1/ASCII maps, two alphabets/decks, all 83 slots/timings/c0 frames; physical scatter and inverse controls. | **NOTHING**: 4 new literal banks/2656 E1 settings;complete=0,caps=0;longest4. |
 | M04 | I'd turn over the old top card, then let its face decide which way the next letter cuts the pack. | Old top face chooses ±letter cut; toggle that card; read new top. Four given text plants, two decks/maps/face starts/c0 frames. | **NOTHING**: 32 face-dependent E1 settings;0 complete;0 caps;longest2. |
 | M05 | I'd riffle in little runs of k cards from each hand, not one card at a time. | Whole-deck k-run interleave, both odd splits; ordinal1/ASCII maps and full literal-bank controls. | **NOTHING**: 8 new literal banks/5312 E1 settings;complete=0,caps=0;longest4. |
 | M06 | I'd use the two decimal digits of a letter's ASCII code as alternating overhand packet sizes. | Nonzero decimal digits repeated until83 cards exhausted; reverse collected packet order. Independent packet/scatter and inverse controls. | **NOTHING**: 4 new literal banks/2656 E1 settings;complete=0,caps=0;longest3. |
 | M07 | I'd extend my memorized Mnemonica stack to83 and use it as the starting book. | Drop the exact memorized-stack menu and red/black helper. | DROPPED duplicate;0 new coverage. [IDEAS October23 Purho/Mnemonica row](IDEAS.md):32 factory decks and the literal initial-book menu completed. |
 | M08 | I'd use a false shuffle that always protects a top stock; perhaps that protection is the false solution's tell. | Every action fixes position0: any other read slot has orbit≤82; top is constant. Tail-shuffle and full-rotation controls. | **NOTHING**: 30 protected-stock actions/83 slots;orbit sizes1 or≤82;full-rotation positive reaches83;0 full-support protected-stock reads. |
-| P01 | I'd just call next_permutation a character-number of times on a sorted vector of83 integers. | Bound lexicographic tail support for the entire longest record and max Latin1 code214; tiny literal enumerator controls. | **NOTHING**: 136 maximum events×214=29104 advances;tail size≤8,or≤9 with descending reset;0 full83-support fixed reads. |
+| P01 | I'd just call next_permutation a character-number of times on a sorted vector of 83 integers. | Bound lexicographic tail support for the entire longest record and max Latin1 code214; tiny literal enumerator controls. | **NOTHING**: 136 maximum events×214=29104 advances;tail size≤8,or≤9 with descending reset;0 full83-support fixed reads. |
 | P02 | I'd type stable_partition with the parity of position AND character, turning the character bits into a deterministic shuffle. | Gather positions with even popcount(i&code), then odd; ordinal1/ASCII maps, fixed literal banks; independent scatter and inverse plants. | **NOTHING**: 4 new literal banks/2656 E1 settings;complete=0,caps=0;longest3. |
-| P03 | I'd write an82-character C string and accidentally count its NUL with sizeof, giving83. | Pinned October exe: maximal printable NUL strings of length82 with82 distinct bytes; exact82/83/NUL-boundary fixtures. | **UNCLEAR**: 1 pinned executable/11377664 bytes;0 exact82-distinct-printable-byte NUL alphabets;offline source unobserved. |
-| P04 | I'd use abs(last-step) to dodge negative C++ remainders and never notice the lost endpoint. | For states0..82 and positive small steps1..34 enumerate output range; all2822 state-step pairs checked against an independent abs oracle. | **NOTHING**: 2822 state/step pairs produce0..81;label82 appears7 times in c1 records;0 valid encoders under steps1..34. |
-| P05 | I'd store the state in a byte, add the character, then take percent83; the overflow would happen first. | y=((x+Latin1(c))&mask)%83, mask127/255; two alphabets/frames and all83 common primers or observed c0; supplied plaintext controls. | **NOTHING**: 672 complete scalar settings/6048 record-prefix trials;0 joint survivors;longest E1 prefix2. |
-| P06 | I'd type XOR with the character and percent83, because it is a quick reversible-looking bit trick. | Exact known-state inverse of one literal update; two alphabets/frames and83 primers/c0; full forward replay controls. | **NOTHING**: 336 complete scalar settings/3024 record-prefix trials;0 joint survivors;longest E1 prefix2. |
+| P03 | I'd write an82-character C string and accidentally count its NUL with sizeof, giving83. | Pinned October exe: maximal printable NUL strings of length82 with 82 distinct bytes; exact82/83/NUL-boundary fixtures. | **UNCLEAR**: 1 pinned executable/11377664 bytes;0 exact82-distinct-printable-byte NUL alphabets;offline source unobserved. |
+| P04 | I'd use abs(last-step) to dodge negative C++ remainders and never notice the lost endpoint. | For states0..82 and positive small steps1..34 enumerate output range; all 2822 state-step pairs checked against an independent abs oracle. | **NOTHING**: 2822 state/step pairs produce0..81;label82 appears7 times in c1 records;0 valid encoders under steps1..34. |
+| P05 | I'd store the state in a byte, add the character, then take percent83; the overflow would happen first. | y=((x+Latin1(c))&mask)%83, mask127/255; two alphabets/frames and all 83 common primers or observed c0; supplied plaintext controls. | **NOTHING**: 672 complete scalar settings/6048 record-prefix trials;0 joint survivors;longest E1 prefix2. |
+| P06 | I'd type XOR with the character and percent83, because it is a quick reversible-looking bit trick. | Exact known-state inverse of one literal update; two alphabets/frames and 83 primers/c0; full forward replay controls. | **NOTHING**: 336 complete scalar settings/3024 record-prefix trials;0 joint survivors;longest E1 prefix2. |
 | P07 | I'd shuffle with the standard RNG seeded at zero and see if the default build gives the right deck. | Drop completed RNG literal ranges; no rerun or seed-menu repair. | DROPPED duplicate;0 new coverage. [IDEAS October25 frozen RNG completion](IDEAS.md):2268/2268 cells complete, including seed0. |
 | P08 | I'd reverse the entire vector and rotate by the character number; that is five lines of C++. | Drop existing rotate/full-flip recipe. | DROPPED duplicate;0 new coverage. [IDEAS October15 idea38 and full-flip follow-up](IDEAS.md):no new parameter tuple specified beyond the old reverse/rotate recipe. |
 | H01 | I'd make the apparent text a false solution: the distances between east/west disagreements spell the real instruction. | All36 aligned pairs, body16, matching/mismatching event gaps and reversal; A1Z26 with invalid gaps retained; trie-matched null and planted gap text. | **NOTHING**: 82 declared readings/2 bigram models;score-5.703969;199 trie controls,p=1.000,28-screen bound=1.000. |
@@ -675,7 +691,7 @@ H03's equality-nibble byte reading has29 invalid/41 bytes; original whole-menu p
 | H07 | I'd append two checksum glyphs so a nonsense decoding can look like a convincing false solution. | Drop exact two-trailer completion/checksum mechanism. | DROPPED duplicate;0 new coverage. [IDEAS October23 checksum wrapper](IDEAS.md):two-symbol completion proof and real-ending test already complete. |
 | H08 | I'd read the lengths of compressed shared-opening tree edges as A1Z26, in the native message order. | Post-marker and body16 compact prefix trees, preorder children by native first occurrence; all edges must be1..26. KEY edge-length plant. | **NOTHING**: 2 compact prefix trees;[14, 11] edges;invalid A1Z26 edges[9, 9];0 complete extracts. |
 
-Independent physical/position-state checks pass20 banks/47,310 cells/13,280 setting rows,4 complete face plants and14,193 scalar transition checks. H02 reuses old minimum-swap counts and M08 is an elementary support preflight; neither earns independent target discovery credit. The prime-sized carrier just above81 is the most plausible design rationale offered here, not authored evidence or a cipher identification. All preservation/input rules remain; no private fixture, historical answer, saves, game, login, download, installation, contact, external post, process intervention, power/event-log access or persistent setting change. New temp/cache/bulk writes stay repository-local; historical sources/receipts and the original-key gate remain unchanged.
+Independent physical/position-state checks pass20 banks/47,310 cells/13,280 setting rows,4 complete face plants and 14,193 scalar transition checks. H02 reuses old minimum-swap counts and M08 is an elementary support preflight; neither earns independent target discovery credit. The prime-sized carrier just above81 is the most plausible design rationale offered here, not authored evidence or a cipher identification. All preservation/input rules remain; no private fixture, historical answer, saves, game, login, download, installation, contact, external post, process intervention, power/event-log access or persistent setting change. New temp/cache/bulk writes stay repository-local; historical sources/receipts and the original-key gate remain unchanged.
 
 Single proposed next agent-only task: **bounded def-use audit of the native Eye-suppression counter and its save/reset/New Game+ lifecycle**, with an early boundedness preflight. Requires new direction; no second research task started. Finish documentation/map checks, artifact budget, commit and push.
 
@@ -743,8 +759,8 @@ Owner/orchestrator-authorized Tier 1; start **10:11:12 UTC**, hard deadline **13
 
 | Tier 1 hypothesis | Expected observation/test | Result and numerical line |
 | --- | --- | --- |
-| Native state changes message identity or placement. | Enumerate pinned direct callers; bind side, seed, map and selector reads; compare both builds. | **SIGNAL for placement mechanism only:** two direct placement calls per build; IDs0/2/4/6/8 east and1/3/5/7 west. No resolved content/orientation switch. Computed caller completeness remains UNKNOWN. |
-| East/west pairs share generated locations. | Native replay against independent cell-search arithmetic and default map/XML masks. | **Confirmed known community pairing:**94 synthetic cases/11,299,442 instruction events,64 paired ranks,28 supplied-map/fractional cases and12 extra float checks pass. Static masks have1,500/1,517 eligible cells;103 historical/current classification differences. Slots can overlap. |
+| Native state changes message identity or placement. | Enumerate pinned direct callers; bind side, seed, map and selector reads; compare both builds. | **SIGNAL for placement mechanism only:** two direct placement calls per build; IDs0/2/4/6/8 east and 1/3/5/7 west. No resolved content/orientation switch. Computed caller completeness remains UNKNOWN. |
+| East/west pairs share generated locations. | Native replay against independent cell-search arithmetic and default map/XML masks. | **Confirmed known community pairing:**94 synthetic cases/11,299,442 instruction events,64 paired ranks,28 supplied-map/fractional cases and 12 extra float checks pass. Static masks have1,500/1,517 eligible cells;103 historical/current classification differences. Slots can overlap. |
 | Progress, orbs or New Game+ select different content. | Bind the mod-used flag, named session counter and orb getter separately; audit the integer gate. | **UNCLEAR for complete lifecycle:** mod-used gate confirmed; resolved selector has no direct orb-vector/named New Game+ read. Game+0xb8/current+0xc0 signed>0 suppresses attempts, but its name/writers remain UNKNOWN. No ID/content change follows from it. |
 | The first marker is calculated from position. | Follow every initializer argument and compare fixed ID/c0 association. | **NOTHING in runtime placement:** nine fixed c0 values, no coordinate-to-c0 computation or special renderer handling. Offline purpose remains UNKNOWN. |
 | Pair-interleaved concatenation decodes under the existing magician menu. | Carry state through E1,W1,E2,W2,E3,W3,E4,W4,E5; discard interior markers, retain headers; positive cross-boundary control first. | **NOTHING:**14,097,384 settings,0 complete joined streams/caps; longest prefix14, first boundary98,0 boundaries reached.332 scalar control comparisons pass. Prior E1 necessity already predicts this;0 new independent negative coverage. |
@@ -890,17 +906,17 @@ Owner/orchestrator-authorized Tier 1; start **17:34:18 UTC**, hard deadline **20
 
 | Tier 1 hypothesis | Expected observation and test | Verdict and numerical line |
 | --- | --- | --- |
-| The four developer phrases are actual save encryption material. | Static argument/key-expansion/counter trace and read-only XML validity under both pairs and reversals. | **SIGNAL for save mechanism only:** AES-128 counter mode, direct first16 ASCII key/counter bytes; session uses Knowledge/WhoWouldnt, stats/streaks use Secrets/ThreeEyes; three valid XML checks. No Eye signal. |
+| The four developer phrases are actual save encryption material. | Static argument/key-expansion/counter trace and read-only XML validity under both pairs and reversals. | **SIGNAL for save mechanism only:** AES-128 counter mode, direct first 16 ASCII key/counter bytes; session uses Knowledge/WhoWouldnt, stats/streaks use Secrets/ThreeEyes; three valid XML checks. No Eye signal. |
 | The same scheme directly decrypts an Eye byte representation. | 56 stored-constant/digit/trigram forms, nine messages plus concatenation, two confirmed pairs and reversals. | **NOTHING:** 2,240 trials; 0 all-printable/UTF-8/XML/JSON/recognized file headers; max printable fraction .524752. |
 | Known phrases and variants key an existing dictionary/card family. | All51 dictionary implementation groups, main keyword/deck settings, keyed alphabets and source-native literal constructors; component words and exact prior skips retained. | **NOTHING:** core 4,970 /flagged 2,919 supported ordinary family/key pairs; 242,218 supported ordinary settings; 0 all-nine valid opening sets. Add H6 separately below. |
 | Both phrases supply a family’s two inputs. | Both pair orientations, nine spelling variants, six two-input constructions and three frames; source round trips precede target. | **NOTHING:** 14,472 declarations /12,168 supported settings; 12,168 controls pass; 0 all-nine valid opening sets. |
 | Phrase-derived initial decks and alphabets reveal magician/classic plaintext. | 5,329 inherited banks,270 distinct numericmix/columnar decks,83 slots,both read timings and both frames; exact action/deck aliases shared. | **NOTHING:** 34,692 supported recipe/key pairs /477,691,560 distinct feasibility settings; 0 complete E1/all-nine,0caps; longest matched prefix16 ciphertext symbols. E1 is the necessary-condition stop, not nine complete decryptions per setting. |
 | These specific literal H6 keys recover natural syllable text despite failed dictionary ranking. |177 key residues;354 numeric controls; enumerate all legal branches and re-encrypt; read top12 nine-message packets. | **UNCLEAR scorer /NOTHING readable:** 3,894 full numeric paths,0caps,all re-encrypt;108 inspected full strings are syllable salad; earlier ranks148347/487 remain failed controls. |
-| Other executable CamelCase phrases provide candidate keys. | Complete strict and acronym-expanded alphabetic-token inventories; flag natural-language-looking identifiers and apply the same literal/deck menu. | **NOTHING readable:**715/918 strict retail/dev identifiers,918union; expanded union2,391; eight additional flags,60distinct spellings,2,979 supported single-key pairs including H6 plus11,760 recipe/key pairs. They are code-like identifiers, not authenticated secret phrases. |
+| Other executable CamelCase phrases provide candidate keys. | Complete strict and acronym-expanded alphabetic-token inventories; flag natural-language-looking identifiers and apply the same literal/deck menu. | **NOTHING readable:**715/918 strict retail/dev identifiers,918union; expanded union2,391; eight additional flags,60 distinct spellings,2,979 supported single-key pairs including H6 plus11,760 recipe/key pairs. They are code-like identifiers, not authenticated secret phrases. |
 
 Numerical line: **177 literal spellings (117 core/60 flagged);8,066 supported single-key family/key pairs including177 H6 pairs;34,692 supported recipe/key pairs;242,395 supported single-key settings;12,168 paired-input settings;477,691,560 distinct procedure settings;2,240 AES trials;0 readable recoveries;0 fits/original-key gate credit/change**.
 
-Human review read 513 complete ordinary diagnostic strings,162 paired diagnostic strings,156 distinct procedure prefix tuples (including mixed alphabets) and108 full H6 strings. The larger automatic menus have exact prefix re-encryption checks; they are not all claimed as manually read. Invalid positions remain visible. A post-target audit discarded2,144 physical-Solitaire executions outside the original source's uppercase key domain; affected source-supported rankings were recomputed and final totals exclude them. Mixed-case Spritz is an explicitly declared literal-codepoint constructor extension, independently checked for all177 spellings; the historical uppercase source is unchanged. The initial supplemental harness-routing failure preceded its Eye access; paired-renderer, Spritz assertion and metadata zero-field failures are preserved/corrected without changing cipher transitions or the original-key gate.
+Human review read 513 complete ordinary diagnostic strings,162 paired diagnostic strings,156 distinct procedure prefix tuples (including mixed alphabets) and 108 full H6 strings. The larger automatic menus have exact prefix re-encryption checks; they are not all claimed as manually read. Invalid positions remain visible. A post-target audit discarded2,144 physical-Solitaire executions outside the original source's uppercase key domain; affected source-supported rankings were recomputed and final totals exclude them. Mixed-case Spritz is an explicitly declared literal-codepoint constructor extension, independently checked for all 177 spellings; the historical uppercase source is unchanged. The initial supplemental harness-routing failure preceded its Eye access; paired-renderer, Spritz assertion and metadata zero-field failures are preserved/corrected without changing cipher transitions or the original-key gate.
 
 No private fixture, historical answer contents, game process, Steam login, login-dependent download, contact or external post occurred. Three specifically named local saves were read only, with boolean XML verdicts retained and no save contents/hashes/sizes. Public dependencies, generated displays, native program, disassembly and failed source versions stay ignored with hashes. All historical research source/receipt bytes remain unchanged; sparse width-one stays retired.
 
@@ -1010,22 +1026,22 @@ Each row hypothesizes that the named literal procedure, driven by a declared num
 | cut_right driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 89,640 pass both predicates; longest 3 letters; 0 complete messages. |
 | reverse_top driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 0 pass both predicates; longest 5 letters; 0 complete messages. |
 | deal_bottom driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 89,640 pass both predicates; longest 10 letters; 0 complete messages. |
-| fixed:in42 driven by literal letter values. | Readable Finnish/English; fixed 2 action banks. | **NOTHING**: 11,952 settings; 0 pass both predicates; longest 2 letters; 0 complete messages. |
-| power:in42 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 0 pass both predicates; longest 2 letters; 0 complete messages. |
-| cut_then:in42 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 168,984 pass both predicates; longest 8 letters; 0 complete messages. |
-| then_cut:in42 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 168,984 pass both predicates; longest 11 letters; 0 complete messages. |
-| conjugate:in42 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 245,016 pass both predicates; longest 10 letters; 0 complete messages. |
-| opposite_conjugate:in42 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 245,016 pass both predicates; longest 9 letters; 0 complete messages. |
+| fixed:in 42 driven by literal letter values. | Readable Finnish/English; fixed 2 action banks. | **NOTHING**: 11,952 settings; 0 pass both predicates; longest 2 letters; 0 complete messages. |
+| power:in 42 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 0 pass both predicates; longest 2 letters; 0 complete messages. |
+| cut_then:in 42 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 168,984 pass both predicates; longest 8 letters; 0 complete messages. |
+| then_cut:in 42 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 168,984 pass both predicates; longest 11 letters; 0 complete messages. |
+| conjugate:in 42 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 245,016 pass both predicates; longest 10 letters; 0 complete messages. |
+| opposite_conjugate:in 42 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 245,016 pass both predicates; longest 9 letters; 0 complete messages. |
 | fixed:out42 driven by literal letter values. | Readable Finnish/English; fixed 2 action banks. | **NOTHING**: 11,952 settings; 0 pass both predicates; longest 2 letters; 0 complete messages. |
 | power:out42 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 0 pass both predicates; longest 6 letters; 0 complete messages. |
 | cut_then:out42 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 166,968 pass both predicates; longest 9 letters; 0 complete messages. |
 | then_cut:out42 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 166,968 pass both predicates; longest 10 letters; 0 complete messages. |
 | conjugate:out42 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 166,968 pass both predicates; longest 10 letters; 0 complete messages. |
-| fixed:in41 driven by literal letter values. | Readable Finnish/English; fixed 2 action banks. | **NOTHING**: 11,952 settings; 0 pass both predicates; longest 2 letters; 0 complete messages. |
-| power:in41 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 0 pass both predicates; longest 6 letters; 0 complete messages. |
-| cut_then:in41 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 166,968 pass both predicates; longest 9 letters; 0 complete messages. |
-| then_cut:in41 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 166,968 pass both predicates; longest 10 letters; 0 complete messages. |
-| conjugate:in41 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 166,968 pass both predicates; longest 8 letters; 0 complete messages. |
+| fixed:in 41 driven by literal letter values. | Readable Finnish/English; fixed 2 action banks. | **NOTHING**: 11,952 settings; 0 pass both predicates; longest 2 letters; 0 complete messages. |
+| power:in 41 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 0 pass both predicates; longest 6 letters; 0 complete messages. |
+| cut_then:in 41 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 166,968 pass both predicates; longest 9 letters; 0 complete messages. |
+| then_cut:in 41 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 166,968 pass both predicates; longest 10 letters; 0 complete messages. |
+| conjugate:in 41 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 166,968 pass both predicates; longest 8 letters; 0 complete messages. |
 | fixed:out41 driven by literal letter values. | Readable Finnish/English; fixed 2 action banks. | **NOTHING**: 11,952 settings; 0 pass both predicates; longest 2 letters; 0 complete messages. |
 | power:out41 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 0 pass both predicates; longest 5 letters; 0 complete messages. |
 | cut_then:out41 driven by literal letter values. | Readable Finnish/English; fixed 41 action banks. | **NOTHING**: 245,016 settings; 163,224 pass both predicates; longest 9 letters; 0 complete messages. |
@@ -1117,13 +1133,13 @@ Owner/orchestrator-authorized Tier 1; [report](INFARO_JOINT_TEST_20261024.md), [
 
 | Hypothesis | Expected observation and bounded test | Result and numerical line |
 | --- | --- | --- |
-| A fixed full83 in-faro conjugated by letter cuts fails or fits all strong passages jointly. | One common unknown initial permutation; one anonymous cut bank <=30, shared prefix histories and all five suffix relations with free entries; exact finite-domain equations. Validate scalar/tiny/public packets, then one 300s solver call. | **UNCLEAR / UNKNOWN**: 420 outputs, 354 trie events, 230 action variables, 11,085 live-position equations; timeout after 300 solver seconds (304.016s with interrupt overhead). Existence/count unknown; no complete Eye assignment established or excluded, no model extracted. Two supplied-word public83 controls recover and replay840 events; two fully free small-deck geometry packets have exhaustive key counts3/6, original public keys included. Free83 controls both cap at60s. |
-| The specified odd out-faro can satisfy the same joint suffix maps. | H(x)=42*x mod83 fixes all word slopes; eliminate unknown map intercepts and initial coordinates symbolically, without fitting a coordinate map. | **NOTHING / conditionally EXCLUDED**: 128 arrow equations, rank79 in88 variables; a24-term certificate using A/B/C forces x_0=x_3 for different labels. **0 shared assignments** under the stated framing/premises, even with unrestricted bank size. Two public packets satisfy158 positional equations each; direct coefficient summation and standalone verification pass. This specializes the earlier affine exclusion, not a new broader closure. |
-| The timed B/C history bridge rejects short in-faro action relations that individual map tests missed. | Derive C o B^-1 conjugate to F_c o F_b^-1 o F_a^-1 at W4[67/68], E5[66]; normalize c=0, enforce a,b!=c, exhaust82^2 relative pairs and exact cycle-capacity packing. | **UNCLEAR / necessary relaxation survives**: **6,724/6,724** relative pairs across2,934 cycle types pass the nine disjoint arrows. Not a count of full banks or all-passage fits. 332 public physical identity cells and680 tiny capacity oracles pass. [Bridge](../results/infaro_joint_test_20261024/BRIDGE.json). |
-| One arbitrary common fixed shuffle, conjugated by cuts, fits all passages jointly. | Exact finite-array H permutation and the same shared history/allowed-bank equations; small unknown-H oracle and full public witness validation, then one90s solver call. | **UNCLEAR / UNKNOWN**: 420 outputs/11,085 live equations, timeout at90 solver seconds (90.719s including overhead); existence/count unknown, no model extracted. All81 tiny joint cases agree (21 possible/60 impossible); two complete public witnesses verify840 outputs and every live coordinate. Less-specified83 controls cap; no free-key recovery capability or gate credit. |
-| In-faro supplies a testable prediction beyond individual capacity passes. | Check no adjacent repeats and simultaneous even sigma completions; preserve the exact A/C/E triangle, compare both possible H parity patterns. | **UNCLEAR / known weak prediction passes**: 0 doubles in1,018 comparisons, already known and selected; both shuffle-sign patterns have simultaneous sparse-map extensions. Even parity and fixed-letter periods remain untestable; no unused other-message equality is established. [Predictions](../results/infaro_joint_test_20261024/PREDICTIONS.json). |
+| A fixed full83 in-faro conjugated by letter cuts fails or fits all strong passages jointly. | One common unknown initial permutation; one anonymous cut bank <=30, shared prefix histories and all five suffix relations with free entries; exact finite-domain equations. Validate scalar/tiny/public packets, then one 300s solver call. | **UNCLEAR / UNKNOWN**: 420 outputs, 354 trie events, 230 action variables, 11,085 live-position equations; timeout after 300 solver seconds (304.016s with interrupt overhead). Existence/count unknown; no complete Eye assignment established or excluded, no model extracted. Two supplied-word public83 controls recover and replay840 events; two fully free small-deck geometry packets have exhaustive key counts3/6, original public keys included. Free83 controls both cap at 60s. |
+| The specified odd out-faro can satisfy the same joint suffix maps. | H(x)=42*x mod83 fixes all word slopes; eliminate unknown map intercepts and initial coordinates symbolically, without fitting a coordinate map. | **NOTHING / conditionally EXCLUDED**: 128 arrow equations, rank79 in 88 variables; a24-term certificate using A/B/C forces x_0=x_3 for different labels. **0 shared assignments** under the stated framing/premises, even with unrestricted bank size. Two public packets satisfy158 positional equations each; direct coefficient summation and standalone verification pass. This specializes the earlier affine exclusion, not a new broader closure. |
+| The timed B/C history bridge rejects short in-faro action relations that individual map tests missed. | Derive C o B^-1 conjugate to F_c o F_b^-1 o F_a^-1 at W4[67/68], E5[66]; normalize c=0, enforce a,b!=c, exhaust82^2 relative pairs and exact cycle-capacity packing. | **UNCLEAR / necessary relaxation survives**: **6,724/6,724** relative pairs across 2,934 cycle types pass the nine disjoint arrows. Not a count of full banks or all-passage fits. 332 public physical identity cells and 680 tiny capacity oracles pass. [Bridge](../results/infaro_joint_test_20261024/BRIDGE.json). |
+| One arbitrary common fixed shuffle, conjugated by cuts, fits all passages jointly. | Exact finite-array H permutation and the same shared history/allowed-bank equations; small unknown-H oracle and full public witness validation, then one90s solver call. | **UNCLEAR / UNKNOWN**: 420 outputs/11,085 live equations, timeout at 90 solver seconds (90.719s including overhead); existence/count unknown, no model extracted. All81 tiny joint cases agree (21 possible/60 impossible); two complete public witnesses verify840 outputs and every live coordinate. Less-specified83 controls cap; no free-key recovery capability or gate credit. |
+| In-faro supplies a testable prediction beyond individual capacity passes. | Check no adjacent repeats and simultaneous even sigma completions; preserve the exact A/C/E triangle, compare both possible H parity patterns. | **UNCLEAR / known weak prediction passes**: 0 doubles in 1,018 comparisons, already known and selected; both shuffle-sign patterns have simultaneous sparse-map extensions. Even parity and fixed-letter periods remain untestable; no unused other-message equality is established. [Predictions](../results/infaro_joint_test_20261024/PREDICTIONS.json). |
 
-All125 single-message and625 joint toy packets agree with complete physical enumeration; final83 public witnesses independently replay. The backward range-bound and unsupported-distinctness issues were caught before any Eye solver call; intermediate sources and failed/capped receipts are preserved. The [stdlib verifier](../scripts/verify_infaro_joint_20261024.py) directly checks the24-term certificate, joint parity extensions, formula hashes and eight unchanged prior files. No readable plaintext, SIGNAL or Tier2 promotion. Formulas, public dependencies and intermediate sources remain ignored with [hashes/regeneration limits](../results/infaro_joint_test_20261024/GENERATED_MANIFEST.json); the original-key gate stays unchanged. No target cap extension or rerun. Stop after map/documentation checks, staged artifact budget, commit and push. The single next proposed agent-only task is the certified sparse letter-code bound with tiny-field/certificate preflight; new owner/orchestrator direction is required.
+All125 single-message and 625 joint toy packets agree with complete physical enumeration; final83 public witnesses independently replay. The backward range-bound and unsupported-distinctness issues were caught before any Eye solver call; intermediate sources and failed/capped receipts are preserved. The [stdlib verifier](../scripts/verify_infaro_joint_20261024.py) directly checks the24-term certificate, joint parity extensions, formula hashes and eight unchanged prior files. No readable plaintext, SIGNAL or Tier 2 promotion. Formulas, public dependencies and intermediate sources remain ignored with [hashes/regeneration limits](../results/infaro_joint_test_20261024/GENERATED_MANIFEST.json); the original-key gate stays unchanged. No target cap extension or rerun. Stop after map/documentation checks, staged artifact budget, commit and push. The single next proposed agent-only task is the certified sparse letter-code bound with tiny-field/certificate preflight; new owner/orchestrator direction is required.
 
 Previous October 24 sigma/deck-move summary:
 On October 24, 2026, we compared the independent passage analysis with earlier deck research and checked how its relabelings compose.
@@ -1293,8 +1309,8 @@ Owner/orchestrator-authorized bounded Tier 1 task, directions 9 then 8; [report]
 
 | Hypothesis | Expected observation and bounded test | Result and numerical line |
 | --- | --- | --- |
-| One common-reset width-four rolling sum can fit all forks and rejoins jointly. | Fix EN27 ranks A..Z,SPACE, zero prehistory, sum mod83 and k=0 for the synthetic witness; validate tiny exhaustive and known-word controls, then enforce all 36 complete equality/inequality masks in one construction. Prefer E1/W1 changes only at24/32 before49. | **UNCLEAR actual mechanism / compatible joint witness**: all125 tiny oracle decisions agree (88 possible,37 impossible); one934-word vocabulary supplies nine complete word strings /1,027 characters in171.66s. Streaming replay passes3,851 pair-position and8,700 triangle-position checks. E1/W1 has exactly2 early edits eight apart and45/98 overall; E4/E5 has79/113. All nine strings read: word salad, not natural plaintext. Synthetic outputs use70 labels and contain118 doubles. Larger-vocabulary and rank-only stages unrun. [Witness](../results/nine_branch_memory_checksum_20261023/MEMORY_WITNESS.json). |
-| A short reversible terminal layer can always complete an individual mod101 sum without doubles. | Prove the minimal fixed label cost; independently enumerate every predecessor/residue pair and roundtrip synthetic carriers while preserving the opening tree. | **UNCLEAR Eye use / proved completion format**:2 labels necessary and sufficient,18 per nine-record batch; all8,383 cases have63..82 legal pairs and exact canonical agreement, plus500 random roundtrips. Full opening tree retained in synthetic compatible/incompatible batch controls. [Controls](../results/nine_branch_memory_checksum_20261023/WRAPPER_CONTROLS.json). |
+| One common-reset width-four rolling sum can fit all forks and rejoins jointly. | Fix EN27 ranks A..Z,SPACE, zero prehistory, sum mod83 and k=0 for the synthetic witness; validate tiny exhaustive and known-word controls, then enforce all 36 complete equality/inequality masks in one construction. Prefer E1/W1 changes only at 24/32 before49. | **UNCLEAR actual mechanism / compatible joint witness**: all 125 tiny oracle decisions agree (88 possible,37 impossible); one934-word vocabulary supplies nine complete word strings /1,027 characters in 171.66s. Streaming replay passes3,851 pair-position and 8,700 triangle-position checks. E1/W1 has exactly2 early edits eight apart and 45/98 overall; E4/E5 has79/113. All nine strings read: word salad, not natural plaintext. Synthetic outputs use70 labels and contain118 doubles. Larger-vocabulary and rank-only stages unrun. [Witness](../results/nine_branch_memory_checksum_20261023/MEMORY_WITNESS.json). |
+| A short reversible terminal layer can always complete an individual mod101 sum without doubles. | Prove the minimal fixed label cost; independently enumerate every predecessor/residue pair and roundtrip synthetic carriers while preserving the opening tree. | **UNCLEAR Eye use / proved completion format**:2 labels necessary and sufficient,18 per nine-record batch; all 8,383 cases have63..82 legal pairs and exact canonical agreement, plus500 random roundtrips. Full opening tree retained in synthetic compatible/incompatible batch controls. [Controls](../results/nine_branch_memory_checksum_20261023/WRAPPER_CONTROLS.json). |
 | The same fixed terminal rule explains the three individual closures and zero trie sum. | Append the lexicographically first legal zero-sum pair uniformly; derive T=sum(S)-M-H for private endings, then check exact fixed real endpoints and the predicted penultimate label<=20. | **NOTHING for the declared wrapper**:0/9 exact ending matches,8/9 violate the penultimate bound. Real M=476,H=4,233 imply every all-zero private completion has trie residue38, not0. Selecting only the3 already-zero records leaves the trie zero automatically and is not an encoder rule; arbitrary per-message roles/targets discarded. Earlier October8 two-trailer construction found and its overlap retained; no rerun/retuning. [Endings](../results/nine_branch_memory_checksum_20261023/REAL_ENDINGS.json). |
 
 The mathematical witness is not a numeric Eye decoder, natural-language recovery, no-repeat construction or author-intent claim. The checksum failure excludes the declared canonical/common-zero wrapper and proves a general private-suffix dependency; it does not exclude all boundary encodings. The single best proposed next task remains the owner's original-artwork source request, with no contact authorized in this run. Finish documentation/map checks, artifact budget, commit/push and stop.
@@ -1323,12 +1339,12 @@ Owner/orchestrator-authorized bounded Tier 1 task; [report](PURHO_CARD_MAGIC_202
 
 | Hypothesis | Expected observation and bounded test | Result and numerical line |
 | --- | --- | --- |
-| Purho's own memorized-deck helper selects a usable Eye mechanism. | Read all9 pinned MemoBinTester files; port the exact active red/black procedure and compare original headless C++ output on all3 data files. | **UNCLEAR Eye mechanism / verified source**: original/orig have52 distinct cards,26 red and26 black; each has20 successful offset triples among22,100. Test file has35 distinct cards and668 helpers. All708 helper rows and24 demo values match C++17 execution. Original demo repeats, contradicting the community attachment's demo claim;3bits distinguish8 candidates, not52/83. First C++11-header failure retained. |
-| The exact Mnemonica order, new-deck order or its faro preparation supplies literal initial decks or output alphabets. | Verify8 packet stages,2 card-number conventions and2 declared extra-card placements; use32 complete83-card decks with EN27/FI30, dense/spread ranks and3 frames. | **NOTHING in finite menu**: reconstruction ends at Purho's exact52-card order. All32 factory decks and66 nonempty literals across10 families complete11,760 settings /105,840 message trials,0 complete valid messages or complete nine-message settings. 10,584 effective settings /1,176 exact aliases; all670 key/family rows retained. |
-| Faro in/out powers and red/black or altar classes jointly explain the structure. | Pretrial40 fixed-seed2000-letter controls, exact pair-repeat criteria and position-orbit support; early-mask witnesses, then a disclosed full98-position synthetic supplement. | **COMPATIBLE existence only**:8 of10 literal FI-spread rules construct the full E1/W1 mask with83 labels and no doubles on deliberately selected synthetic text. Pure out-faro/direct Solitaire support only82; class faros have4..18 repeat-producing pairs, so no all-text guarantee. All10 can construct the equality mask alone; this does not identify readable plaintext, equal suffix text or author intent. |
-| Eye values or trigrams are a literal memorized-deck position code. | Binary information bound; all20 original helper triples plus2 fixed taps; two explicit five-category83-position extensions; cyclic traversal and12 numerical overlap readings with199 global-label nulls. | **NOTHING in declared readings**:3bits yield at most8 codes; tested rank-residue/suit-extra projections yield at most66/48 distinct codes, below83. Real52/83 traversal fails. Best numerical overlap has1574/2036 violations;19/199 null minima at least as good,p=.10. No arbitrary five-direction assignment was fitted. |
-| The card-magic connection or literal keys are new to the community. | Search and hash-check all96 pinned thread files; read both linked corpus/files analyses; survey29 current public repository heads/trees and selected source/blog/talk material. | **NOT NEW / exact prior trial scope UNCLEAR**:34 thread hit lines; July10 explicitly names Mnemonica and MemoBinTester. Its attachment reports failed order/redblack/hash direct-key trials but omits full settings. All29 branch pins match tree refs;30 Purho source captures plus2 attachment originals checked. Active qr_test path composites a chosen card image, not a stack/text decoder. Attachment-location/UTF16-capture corrections retained. |
-| The new literal trials contain readable Finnish or English. | Predeclare ranking by key, family and factory deck plus longest-per-family and every complete valid text; preserve invalid slots and require ordinary exact re-encryption. | **NOTHING**:119 selected items /111 distinct full strings read;0 sustained passages, longest valid fragment15. 23,520 known-key round trips and240 independent oracle encryptions /19,200 events pass. 77,340 internal-token and28,500 prefix replays give no valid-text or original-key gate credit. [Result](../results/purho_card_magic_20261023/RESULT.json), [inspection](../results/purho_card_magic_20261023/INSPECTION.json). |
+| Purho's own memorized-deck helper selects a usable Eye mechanism. | Read all 9 pinned MemoBinTester files; port the exact active red/black procedure and compare original headless C++ output on all 3 data files. | **UNCLEAR Eye mechanism / verified source**: original/orig have52 distinct cards,26 red and 26 black; each has20 successful offset triples among22,100. Test file has35 distinct cards and 668 helpers. All708 helper rows and 24 demo values match C++17 execution. Original demo repeats, contradicting the community attachment's demo claim;3 bits distinguish8 candidates, not52/83. First C++11-header failure retained. |
+| The exact Mnemonica order, new-deck order or its faro preparation supplies literal initial decks or output alphabets. | Verify8 packet stages,2 card-number conventions and 2 declared extra-card placements; use32 complete83-card decks with EN27/FI30, dense/spread ranks and 3 frames. | **NOTHING in finite menu**: reconstruction ends at Purho's exact52-card order. All32 factory decks and 66 nonempty literals across 10 families complete11,760 settings /105,840 message trials,0 complete valid messages or complete nine-message settings. 10,584 effective settings /1,176 exact aliases; all 670 key/family rows retained. |
+| Faro in/out powers and red/black or altar classes jointly explain the structure. | Pretrial40 fixed-seed2000-letter controls, exact pair-repeat criteria and position-orbit support; early-mask witnesses, then a disclosed full98-position synthetic supplement. | **COMPATIBLE existence only**:8 of 10 literal FI-spread rules construct the full E1/W1 mask with 83 labels and no doubles on deliberately selected synthetic text. Pure out-faro/direct Solitaire support only 82; class faros have4..18 repeat-producing pairs, so no all-text guarantee. All10 can construct the equality mask alone; this does not identify readable plaintext, equal suffix text or author intent. |
+| Eye values or trigrams are a literal memorized-deck position code. | Binary information bound; all 20 original helper triples plus2 fixed taps; two explicit five-category83-position extensions; cyclic traversal and 12 numerical overlap readings with 199 global-label nulls. | **NOTHING in declared readings**:3 bits yield at most8 codes; tested rank-residue/suit-extra projections yield at most66/48 distinct codes, below83. Real52/83 traversal fails. Best numerical overlap has1574/2036 violations;19/199 null minima at least as good,p=.10. No arbitrary five-direction assignment was fitted. |
+| The card-magic connection or literal keys are new to the community. | Search and hash-check all 96 pinned thread files; read both linked corpus/files analyses; survey29 current public repository heads/trees and selected source/blog/talk material. | **NOT NEW / exact prior trial scope UNCLEAR**:34 thread hit lines; July10 explicitly names Mnemonica and MemoBinTester. Its attachment reports failed order/redblack/hash direct-key trials but omits full settings. All29 branch pins match tree refs;30 Purho source captures plus2 attachment originals checked. Active qr_test path composites a chosen card image, not a stack/text decoder. Attachment-location/UTF16-capture corrections retained. |
+| The new literal trials contain readable Finnish or English. | Predeclare ranking by key, family and factory deck plus longest-per-family and every complete valid text; preserve invalid slots and require ordinary exact re-encryption. | **NOTHING**:119 selected items /111 distinct full strings read;0 sustained passages, longest valid fragment15. 23,520 known-key round trips and 240 independent oracle encryptions /19,200 events pass. 77,340 internal-token and 28,500 prefix replays give no valid-text or original-key gate credit. [Result](../results/purho_card_magic_20261023/RESULT.json), [inspection](../results/purho_card_magic_20261023/INSPECTION.json). |
 
 Previous October 23 altar Latin/MAGICK summary:
 On October 23, 2026, we compared the seven altered altar shapes with small Latin fonts and historical runes.
@@ -1344,9 +1360,9 @@ Owner-authorized bounded Tier 1 task; [report](ALTAR_LATIN_AND_MAGICK_20261023.m
 | Hypothesis | Expected observation and bounded test | Result and numerical line |
 | --- | --- | --- |
 | U7 is a plain Latin S rather than the phrase-derived K. | Compare every A..Z case, digits and punctuation in four game Latin atlases and three public-domain small fonts, with original metrics and declared 4x4 projections. | **UNCLEAR historical identity; strong conditional S resemblance**: 4 exact 50%-coverage S exemplars from 3 font designs (noshadow duplicate); next projected Latin label g .727273, native K maximum .500. Source-size/symmetry/aspect sensitivities are not uniformly S. Controls reproduce 17/17 masks but expected Latin labels lead only 0/10 source-size and 1/10 projected game runes. [Validation](../results/altar_latin_and_magick_20261023/VALIDATION.json). |
-| Another altered glyph is clearly Latin or a historical rune. | Compare all seven plus ten ordinary controls to all75 historical Runic letters covering Elder, Younger, Anglo-Saxon and medieval forms, at three 4x4 coverage thresholds. | **UNCLEAR identities / NOTHING exact in runic menu**: 201 nonempty of225 renderings; no exact unedited U match under eight symmetries. 1,813 total exemplars /30,821 comparisons; no other stable Latin identification. Known game E exactly resembles Latin O and Ingwaz, demonstrating false-identity risk. |
-| MAGICK and U7=S materially narrow the conditional keyword alphabet. | Require ABD, seven altered letters, forced CGIKM and sorted unused EFHJLNOP; enumerate English/Finnish entries and declared phrase grammars without Eye output. | **UNCLEAR original phrase**: MAGICK contains exactly forced CGIKM plus A; 6,480 S-final orders, or5,760 with Q in suffix. 370,105 English and94,110 Finnish entries give0 complete single-entry keys; up to3 Finnish-entry tuples also0. 12,876 constructed compatible phrases /2,501 S-compatible; final20 literals yield12 alphabets. Community phrase fails S constraint, remains baseline-compatible. [Enumeration](../results/altar_latin_and_magick_20261023/KEYWORDS.json). |
-| Twenty S-compatible literal phrases decrypt the Eyes under the preceding card-trick rules. | Same13 families,3 key usages,3 alphabets and3 frames; known-key controls first, exact replay and valid ordinary text required; all780 pair selections read. | **NOTHING in finite menu**: 99,360 known-key round trips;49,680 settings /447,120 message trials;0 complete valid messages or sustained FI/EN. 39,594 effective settings /10,086 aliases;332,712 internal-token replays give no ordinary-text or gate credit. 780 selected items /621 distinct full strings read; longest valid fragment17. [Summary](../results/altar_latin_and_magick_20261023/sweep/SUMMARY.json), [inspection](../results/altar_latin_and_magick_20261023/sweep/INSPECTION.json). |
+| Another altered glyph is clearly Latin or a historical rune. | Compare all seven plus ten ordinary controls to all 75 historical Runic letters covering Elder, Younger, Anglo-Saxon and medieval forms, at three 4x4 coverage thresholds. | **UNCLEAR identities / NOTHING exact in runic menu**: 201 nonempty of 225 renderings; no exact unedited U match under eight symmetries. 1,813 total exemplars /30,821 comparisons; no other stable Latin identification. Known game E exactly resembles Latin O and Ingwaz, demonstrating false-identity risk. |
+| MAGICK and U7=S materially narrow the conditional keyword alphabet. | Require ABD, seven altered letters, forced CGIKM and sorted unused EFHJLNOP; enumerate English/Finnish entries and declared phrase grammars without Eye output. | **UNCLEAR original phrase**: MAGICK contains exactly forced CGIKM plus A; 6,480 S-final orders, or5,760 with Q in suffix. 370,105 English and 94,110 Finnish entries give0 complete single-entry keys; up to3 Finnish-entry tuples also0. 12,876 constructed compatible phrases /2,501 S-compatible; final20 literals yield12 alphabets. Community phrase fails S constraint, remains baseline-compatible. [Enumeration](../results/altar_latin_and_magick_20261023/KEYWORDS.json). |
+| Twenty S-compatible literal phrases decrypt the Eyes under the preceding card-trick rules. | Same13 families,3 key usages,3 alphabets and 3 frames; known-key controls first, exact replay and valid ordinary text required; all 780 pair selections read. | **NOTHING in finite menu**: 99,360 known-key round trips;49,680 settings /447,120 message trials;0 complete valid messages or sustained FI/EN. 39,594 effective settings /10,086 aliases;332,712 internal-token replays give no ordinary-text or gate credit. 780 selected items /621 distinct full strings read; longest valid fragment17. [Summary](../results/altar_latin_and_magick_20261023/sweep/SUMMARY.json), [inspection](../results/altar_latin_and_magick_20261023/sweep/INSPECTION.json). |
 
 Previous October 23 wand summary:
 On October 23, 2026, we checked the game's eye spells, earlier community experiments, and the rules used to draw cards from wands.
@@ -1357,17 +1373,17 @@ The next proposed task is for the owner to compare a short sequence of casts wit
 
 ## The wand is the deck - October 23
 
-Owner-authorized bounded Tier1 run; [report](WAND_DECK_IDEA_20261023.md), [scope](../results/wand_deck_idea_20261023/SCOPE.json), [declared rules](../results/wand_deck_idea_20261023/CIPHER_PROTOCOL.json), [32 rule/key rows](../results/wand_deck_idea_20261023/PAIR_ROWS.md). No game process, login, external posting, unknown-key fitting or original-key gate credit/change. All extracted source/assets, images and bulk traces/text stay ignored. All nine messages were already exposed; no fresh holdout claim.
+Owner-authorized bounded Tier 1 run; [report](WAND_DECK_IDEA_20261023.md), [scope](../results/wand_deck_idea_20261023/SCOPE.json), [declared rules](../results/wand_deck_idea_20261023/CIPHER_PROTOCOL.json), [32 rule/key rows](../results/wand_deck_idea_20261023/PAIR_ROWS.md). No game process, login, external posting, unknown-key fitting or original-key gate credit/change. All extracted source/assets, images and bulk traces/text stay ignored. All nine messages were already exposed; no fresh holdout claim.
 
 | Hypothesis | Expected observation and bounded test | Result and numerical line |
 | --- | --- | --- |
-| Eye-themed spell/perk/item definitions supply an authored card inventory. | Materialize both active Lua tables; compare translations, every active primary icon and unused/secondary images; retain commented status. | **UNCLEAR for cipher relevance**:307/422 active spells,75/106 perks;729 primary icon instances and176 identical extra images inspected. Blood Magic adds explicit eye art; Circle of Seeing, Telepathy, Blindness, X-ray Modifier, Better Vision and Telepathic Presence are commented out in both. Paha Silmä absent from October WAK. [Inventory](../results/wand_deck_idea_20261023/INVENTORY.json). |
-| The community has a documented new eye-spell interaction or untried wand concept. | Search all96 pinned public threads; distinguish eyewitness attempts, proposals, emojis and general decompiler assertions. | **NOTHING new demonstrated / coverage UNCLEAR**:374 named-eye,62 wand,121 additional-experiment hits;0 Freezing-Gaze and7 Blood-Magic mentions. Evil Eye visits/holding/eating and fungal shifting were reported tried; native-PRNG wand shuffles were already investigated. Exact compound/stacked protocols lack completed receipts. [Sources](../results/wand_deck_idea_20261023/COMMUNITY.json). |
-| Blood Magic's eye art encodes the alleged83 blood pixels literally. | Inspect its named card/spark XML and count icon pixels, without gameplay or key-menu expansion. | **NOTHING for literal icon/emitter count; gameplay UNCLEAR**:both icons80 nontransparent/60 red-dominant pixels; named emitters use1..1 and1..2 counts, not83. No native blood-volume test; clue already discussed July2026. [Effects](../results/wand_deck_idea_20261023/EYE_EFFECTS.json). |
-| The selected wand draw/hand/discard behavior can be simulated faithfully. | Differential comparison with unmodified October/current Lua and actual selected actions; published provider RNG vectors separately. | **UNCLEAR for native scheduler; source controls PASS**:260 cases/5,008 matching state snapshots;27/27 RNG vector groups and288 supplied-key round trips. C++ callbacks stubbed, no live/October RNG validation or unknown-original-key recovery credit. [Validation](../results/wand_deck_idea_20261023/ENGINE_VALIDATION.json), [synthetic](../results/wand_deck_idea_20261023/SYNTHETIC.json). |
+| Eye-themed spell/perk/item definitions supply an authored card inventory. | Materialize both active Lua tables; compare translations, every active primary icon and unused/secondary images; retain commented status. | **UNCLEAR for cipher relevance**:307/422 active spells,75/106 perks;729 primary icon instances and 176 identical extra images inspected. Blood Magic adds explicit eye art; Circle of Seeing, Telepathy, Blindness, X-ray Modifier, Better Vision and Telepathic Presence are commented out in both. Paha Silmä absent from October WAK. [Inventory](../results/wand_deck_idea_20261023/INVENTORY.json). |
+| The community has a documented new eye-spell interaction or untried wand concept. | Search all 96 pinned public threads; distinguish eyewitness attempts, proposals, emojis and general decompiler assertions. | **NOTHING new demonstrated / coverage UNCLEAR**:374 named-eye,62 wand,121 additional-experiment hits;0 Freezing-Gaze and 7 Blood-Magic mentions. Evil Eye visits/holding/eating and fungal shifting were reported tried; native-PRNG wand shuffles were already investigated. Exact compound/stacked protocols lack completed receipts. [Sources](../results/wand_deck_idea_20261023/COMMUNITY.json). |
+| Blood Magic's eye art encodes the alleged83 blood pixels literally. | Inspect its named card/spark XML and count icon pixels, without gameplay or key-menu expansion. | **NOTHING for literal icon/emitter count; gameplay UNCLEAR**:both icons80 nontransparent/60 red-dominant pixels; named emitters use1..1 and 1..2 counts, not83. No native blood-volume test; clue already discussed July2026. [Effects](../results/wand_deck_idea_20261023/EYE_EFFECTS.json). |
+| The selected wand draw/hand/discard behavior can be simulated faithfully. | Differential comparison with unmodified October/current Lua and actual selected actions; published provider RNG vectors separately. | **UNCLEAR for native scheduler; source controls PASS**:260 cases/5,008 matching state snapshots;27/27 RNG vector groups and 288 supplied-key round trips. C++ callbacks stubbed, no live/October RNG validation or unknown-original-key recovery credit. [Validation](../results/wand_deck_idea_20261023/ENGINE_VALIDATION.json), [synthetic](../results/wand_deck_idea_20261023/SYNTHETIC.json). |
 | W1: text letters become source-order spells and cast order is ciphertext. | First27/30 active spell mappings; ordered/native-shuffled card traces, including trigger draws. | **NOTHING for this exact identity reading**:8 synthetic traces/15 used labels each; universal support bound27/30, versus57..68 labels in individual Eye messages. Repeated neighbours remain possible. |
 | W2: the two named eye spells, optionally Blood Magic, are a fixed keystream wand. | Emit every played ID from source-order fixed decks;120 casts, natural/unlimited uses and both shuffle modes/builds. | **NOTHING for raw identities**:16 traces, support at most2/3; finite spells exhaust, shuffles/remaining cards can repeat. Draw-many does not invent83 identities. |
-| W3:83 unique terminal cards emitted one per draw reproduce the messages. | Native shuffle or sorted reload; check uniqueness strictly inside the first83 draws under each declared reset. | **NOTHING for the declared reset readings**:all27 message/framing checks repeat inside their first cycle, only49..56 distinct labels. A whole-message short-gap argument was insufficient and is explicitly corrected; no cipher rerun. [Correction](../results/wand_deck_idea_20261023/STRUCTURE_CORRECTION.json). |
+| W3:83 unique terminal cards emitted one per draw reproduce the messages. | Native shuffle or sorted reload; check uniqueness strictly inside the first 83 draws under each declared reset. | **NOTHING for the declared reset readings**:all 27 message/framing checks repeat inside their first cycle, only 49..56 distinct labels. A whole-message short-gap argument was insufficient and is explicitly corrected; no cipher rerun. [Correction](../results/wand_deck_idea_20261023/STRUCTURE_CORRECTION.json). |
 | W4: an eye/altar-keyed native wand stream masks small-alphabet text additively. | Exact UTF8-byte keyed orders and CRC32 seeds, three clocks/orders, two signs, two alphabets and three frames; preserve invalid values. | **NOTHING in finite menu**:576 settings/5,184 message trials,0 complete valid messages; maximum10 consecutive valid symbols, no language. Common stream can copy any imposed equality mask but supplies no no-repeat guarantee or mod101 explanation. |
 | W5: each letter chooses a draw count and only the final card is emitted. | Source draw helper with counts1..27/30 and end-of-cast reload; invert only supported draws under the same16 keys/modes/frames. | **UNCLEAR structurally / NOTHING for literal keys**:exact49-position24/4/4/4/13 mask constructed with no doubles, but a separate native-wrap counterexample ends0,0.288 settings/2,592 message trials,0 complete valid messages; maximum8-character undecoded-language prefix. All48 declared ranked W4/W5 outputs read, no sustained Finnish/English. [Result](../results/wand_deck_idea_20261023/CIPHER_RESULT.json), [inspection](../results/wand_deck_idea_20261023/INSPECTION.json). |
 
@@ -1384,11 +1400,11 @@ Owner-authorized bounded Tier 1 task; [report](EYES_AS_SEED_20261023.md), [scope
 
 | Hypothesis | Expected observation and test | Result and numerical line |
 | --- | --- | --- |
-| Pinned public tools faithfully reproduce useful seed-dependent outputs headlessly. | Match published RNG, recipe, perk, shop, scene and Eye-placement vectors before interpreting worlds. | **UNCLEAR fidelity / capability established**: 28/30 harness checks; native port27/27 groups. Two Telescope coordinate vectors fail; recipes agree2627/2627, fungal cores only1370/2627, original/web Eye coordinates differ1224/2627 at high-bit seeds. No live/2020 validation. |
-| Natural Eye-derived numbers select a designed game output. | Declare constant halves, first blocks, numbers, sums/products/XOR, headers, hashes and base83/base5 folds; compare all supported outputs to uniform seeds. | **NOTHING in bounded screen**:860 origins/627 unique Eye seeds and2000 random worlds generated;0 exceptions,12 pathfinding fallbacks allseed0. No self-evident message; no exact perk/fungal/shop/scene/Wang output collisions across Eye seeds. |
-| Repeated Eye-seed recipes indicate designed selection. | Compare full-menu collision counts and inspect initializer equivalence; preserve seed spacing in explanatory controls. | **NOTHING after explanation**:21 ordered recipe pairs versus0 uniform-control pairs; nominal36-test corrected p=.036 retained. All21 share rounded initial/shuffle states.999 translated menus/626373 alchemy-only controls average21.441 pairs,p=.643; unordered counts also ordinary. No new Eye seeds or Tier2 promotion. |
-| Recipes/perks/shifts/shop initials or their natural across-seed order spell a clue. | Internal/English initials; fixed20-word menu and408 provenance-preserving aggregate streams; compare incidence/menu maximum. | **NOTHING**:7 isolated SEED stream-word hits in6 Eye seeds versus35 control hits;0 corrected word excess. All408 aggregates read,0 declared words or sustained passage;999 aggregate null assignments reach word length5. |
-| Eye-seed maps or scene placement form text/pictures or unusually repeated structure. | Whole-output hashes,8 distribution tests,243 scene frequencies and bounded visual inspection of fixed/ranked/control previews. | **NOTHING observed / engine completeness UNCLEAR**: all distribution p>=.196;0/243 scene tests survives279-test correction; allEye scene types appear in controls.72PNGs rendered;24worlds inspected via4contact sheets and8detail crops; no new design.24/24 replay hash matches. |
+| Pinned public tools faithfully reproduce useful seed-dependent outputs headlessly. | Match published RNG, recipe, perk, shop, scene and Eye-placement vectors before interpreting worlds. | **UNCLEAR fidelity / capability established**: 28/30 harness checks; native port27/27 groups. Two Telescope coordinate vectors fail; recipes agree2627/2627, fungal cores only 1370/2627, original/web Eye coordinates differ1224/2627 at high-bit seeds. No live/2020 validation. |
+| Natural Eye-derived numbers select a designed game output. | Declare constant halves, first blocks, numbers, sums/products/XOR, headers, hashes and base83/base5 folds; compare all supported outputs to uniform seeds. | **NOTHING in bounded screen**:860 origins/627 unique Eye seeds and 2000 random worlds generated;0 exceptions,12 pathfinding fallbacks allseed0. No self-evident message; no exact perk/fungal/shop/scene/Wang output collisions across Eye seeds. |
+| Repeated Eye-seed recipes indicate designed selection. | Compare full-menu collision counts and inspect initializer equivalence; preserve seed spacing in explanatory controls. | **NOTHING after explanation**:21 ordered recipe pairs versus0 uniform-control pairs; nominal36-test corrected p=.036 retained. All21 share rounded initial/shuffle states.999 translated menus/626373 alchemy-only controls average21.441 pairs,p=.643; unordered counts also ordinary. No new Eye seeds or Tier 2 promotion. |
+| Recipes/perks/shifts/shop initials or their natural across-seed order spell a clue. | Internal/English initials; fixed20-word menu and 408 provenance-preserving aggregate streams; compare incidence/menu maximum. | **NOTHING**:7 isolated SEED stream-word hits in 6 Eye seeds versus35 control hits;0 corrected word excess. All408 aggregates read,0 declared words or sustained passage;999 aggregate null assignments reach word length5. |
+| Eye-seed maps or scene placement form text/pictures or unusually repeated structure. | Whole-output hashes,8 distribution tests,243 scene frequencies and bounded visual inspection of fixed/ranked/control previews. | **NOTHING observed / engine completeness UNCLEAR**: all distribution p>=.196;0/243 scene tests survives279-test correction; allEye scene types appear in controls.72PNGs rendered;24worlds inspected via4contact sheets and 8detail crops; no new design.24/24 replay hash matches. |
 
 Previous October 23 divergence summary:
 This summary covers the divergence and source-text task completed on October 23, 2026.
@@ -1483,7 +1499,7 @@ Next: stopped within the two-day cap. Exact scopes and reproduction links are in
 
 Previous daily summary (October13):
 Date: 2026-10-13 - capped small-alphabet deck search, deadline unchanged.
-Today: completed09..14; 14 actual batches in this phase, including eight literal-key pairs in14. Read795 conditional items (3715 characters), deduplicated within each packet;11 has zero valid items. No actual run repeated.
+Today: completed09..14; 14 actual batches in this phase, including eight literal-key pairs in 14. Read795 conditional items (3715 characters), deduplicated within each packet;11 has zero valid items. No actual run repeated.
 SIGNAL: none; zero surviving complete crib keys or substantive continuations. The weighted/unshuffled cut models leave188/31 joint systems with unproved existence; longer readable strings echo supplied openings.
 Unclear:09 has1064 underidentified maps;10 has2240;12 has965 higher-dimensional systems;13 has592. Eight historical TONTTU rank gaps remain open. No login/download/external post.
 Next: opaque header initialization with complete keyword decks, then one fixed character-code action rule; crib symbols derive all remaining parameters. Stop atOct14 18:45:18UTC without readable text, summarize and pause until new direction.
@@ -1493,7 +1509,7 @@ Date: 2026-10-12 - two-day small-alphabet deck/GAK phase; prior catalog record r
 Tried: 8 action screens: 6 crib screens over 3,806 supported combinations, plus 2 arbitrary-cut support checks. Each support check completed 83 full nine-message trajectories; both precluded all cribs before any crib check.
 SIGNAL: none; 0 complete keys, decoded outputs or reading credit. Four known synthetic controls preceded each single actual run; partial-action controls earn no complete-key recovery credit.
 Unclear: 8 rank-four TONTTU cases remain UNKNOWN. Completed models restrict the initial deck; arbitrary initial permutations are now being tested without filling unknown cards. No login, download or external post.
-Next: exact crib-pattern constraints and joint opening maps over arbitrary initial decks. Hard deadline October14,2026 at18:45:18UTC; without readable text, summarize and pause until new direction.
+Next: exact crib-pattern constraints and joint opening maps over arbitrary initial decks. Hard deadline October14,2026 at 18:45:18UTC; without readable text, summarize and pause until new direction.
 
 # Idea ledger
 
@@ -1770,10 +1786,10 @@ summary. [Track A model and preflight](TRACK_A_AFFINE_20261017.md).
 | Idea | Expected observation and test | Status / exact scope |
 | --- | --- | --- |
 | Track A: unknown-deck affine actions over 83 and 101 positions. | Recover at least three of four fresh complete hidden keys with withheld-transition predictions before one actual run plus matched nulls. | **UNCLEAR / GATE FAILED, campaign stopped**: 0/4 complete fresh keys; all four UNKNOWN due to 850-second solver timeout (851.109-851.313 seconds total per worker). No withheld predictions reached; zero actual/null runs, zero readable text. Frozen broad-selector model and declared common-reset/forward/c0-metadata framing remain untested on the Eyes; no family or subgroup exclusion. No resampling, budget extension or post-answer tuning. [Outcome and exact scope](TRACK_A_AFFINE_OUTCOME_20261017.md), [evaluation](../results/affine_track_a_20261017/GATE_RESULT.json). |
-| Track B: arbitrary initial deck plus arbitrary per-letter prefix-reversal ranks. | A smaller key model recovers public full-size examples, then passes at least 3/4 fresh exact recoveries and withheld predictions before actual/null input. | **UNCLEAR / public prototype stopped**: 36/36 tiny feasibility verdicts and 136 literal events pass; the single public 83-card/27-action case returns UNKNOWN(timeout) after 850.656-second check/855.734-second total. All83 labels/all27 actions are supported in training. No key; 210 endings reserved, zero predictions assessed. 0 fresh gate cases, 0 actual/null runs, 0 readable text. No family exclusion, budget extension, reseeding or tuning. Older32/37 negatives do not transfer. [Model/outcome](TRACK_B_PREFIX_SELECTION_20261017.md), [benchmark](../results/prefix_track_b_20261017/public_benchmark/BENCHMARK.json). |
+| Track B: arbitrary initial deck plus arbitrary per-letter prefix-reversal ranks. | A smaller key model recovers public full-size examples, then passes at least 3/4 fresh exact recoveries and withheld predictions before actual/null input. | **UNCLEAR / public prototype stopped**: 36/36 tiny feasibility verdicts and 136 literal events pass; the single public 83-card/27-action case returns UNKNOWN(timeout) after 850.656-second check/855.734-second total. All83 labels/all 27 actions are supported in training. No key; 210 endings reserved, zero predictions assessed. 0 fresh gate cases, 0 actual/null runs, 0 readable text. No family exclusion, budget extension, reseeding or tuning. Older32/37 negatives do not transfer. [Model/outcome](TRACK_B_PREFIX_SELECTION_20261017.md), [benchmark](../results/prefix_track_b_20261017/public_benchmark/BENCHMARK.json). |
 | Calibration correction: a common unknown first action can be absorbed into the arbitrary reset deck. | Exhibit different initial keys and first-symbol equality patterns with exactly identical complete ciphertext, outside the declared coordinate gauge. | **UNCLEAR for the puzzle; exact methodology correction**: 6/6 public constructions pass, with 171 reset keys including 6 originals and 165 non-original alternatives; 9 messages/1,027 events per case. Four additional public second-step controls pass and show the first post-step proposal also ambiguous; that proposal is withdrawn. Same independent reviewer; zero actual/private input, zero hidden-key recovery credit. Frozen timeouts stay failed. The user declined the exhaustive-key-set replacement at 11:43 UTC: original-key gate unchanged. [Proof and limits](SHARED_FIRST_KEY_IDENTIFIABILITY_20261017.md), [first receipt](../results/shared_first_key_identifiability_20261017/RESULT.json), [extension](../results/shared_first_key_identifiability_20261017/SECOND_STEP.json), [declined proposal](EXHAUSTIVE_KEY_SET_GATE_PROPOSAL_20261017.md). |
 | Track B public preparation: tail rotations and a fixed top swap admit a fixed-site representation. | A literal deck oracle and site-coordinate extractor agree for every tiny initial deck; given-key full-size controls replay and retain reset ambiguities. | **UNCLEAR for recovery; public model checks PASS**: 426 packets/7,740 complete deck-map entries/1,140 capacity checks agree; 245 small reachability banks pass. Two public 83-card examples replay 1,027 events each, with 40 unit conjugacies and 729/900 raw reset alternatives. Zero fitted recoveries, fresh-gate credit or actual/null runs. Original-key gate unchanged; no family exclusion. [Scope and reduction](TRACK_B_TAIL_SLOT_MODEL_20261017.md), [receipt](../results/tail_slot_model_20261017/CONTROL.json). |
-| Track A static screen: a total affine 101-position encoder with 83 occupied slots reaches all 83 labels. | Reuse the subgroup-orbit classification to bound every legal read-coordinate orbit, without input access. | **NOTHING for the total version; conditional version UNCLEAR**: total no-hole output can reach at most 50 labels from one reset. No group orbit has size83. Zero numerical/input/solver runs, no new group theorem. Frozen state-admissible finite-stream model remains open; no gate credit or actual framing coverage claim. [Exact premise, proof and limits](AFFINE_101_TOTALITY_BOUND_20261017.md). |
+| Track A static screen: a total affine 101-position encoder with 83 occupied slots reaches all 83 labels. | Reuse the subgroup-orbit classification to bound every legal read-coordinate orbit, without input access. | **NOTHING for the total version; conditional version UNCLEAR**: total no-hole output can reach at most 50 labels from one reset. No group orbit has size 83. Zero numerical/input/solver runs, no new group theorem. Frozen state-admissible finite-stream model remains open; no gate credit or actual framing coverage claim. [Exact premise, proof and limits](AFFINE_101_TOTALITY_BOUND_20261017.md). |
 
 
 ## Window closed - October 17
@@ -1801,7 +1817,7 @@ or research-window extension.
 
 Detailed counts: 36 actual test batches today and 59 in this research window,
 with 58 complete and one capped (31). The latest completed batch is116;
-112/113/114 are selection or retention checks, and117/118 are access checks,
+112/113/114 are selection or retention checks, and 117/118 are access checks,
 not additional actual batches.119 is a synthetic structural preflight that
 reuses a previously established ciphertext witness, with no actual key trials.
 120 is a finite numeric action preflight, also without actual key trials.
@@ -1811,124 +1827,124 @@ negative scopes remain in the rows below and their linked notes.
 
 | Idea | Expected observation and test | Status / exact scope |
 | --- | --- | --- |
-|45: Exactly98 known E1 characters make arbitrary inverse-J book propagation useful for a whole-Kalevala crib search. | Four fixed public FI30/nonaffine-book cases with English/Finnish L/S texts; require >=24 total novel characters and a >=12-character span in3/4 cases, after source/shared-prefix masking. | **UNCLEAR for Eye; preparation stopped**:0/4 usefulness passes. All4 offsets recovered,54/60/59/56 book entries known, novel totals14/15/9/7 and longest3/7/4/3.0 full keys/blind gate credit/actual inputs. No source sweep launched. [Plan](LONG_INVERSE_CRIB_PREFLIGHT_20261016.md), [result](../results/tier1_inverse_long_crib_gate_20261016/RESULT.json). |
-|46: c0 chooses the held card by swapping it with the head of one common base deck. | Under common opening plaintext and identical fixed position actions, shared ciphertext cannot contain a group nonce or the original base head. Check both known24/20 spans. | **UNCLEAR**, necessary compatibility only:0 nonce hits in44 positions/132 nonce-position checks.31 distinct outputs forbid B[0],52 choices remain.0 key/plaintext. Prior algebra reused, occurrence check new. [Plan](NONCE_HEAD_SWAP_OCCURRENCE_20261016.md), [result](../results/tier1_nonce_head_swap_20261016/RESULT.json). |
-|47: A complete recorded lore book with c0 head-swap supplies the inverse-J key missed by the old common uninitialized reset. | Filter all1176 exact books by46's head constraint and all2164 crib-compatible20 maps; keep474 old continuation-invalid maps, since those failures do not transfer. A matching book/v would give a complete decoder. | **NOTHING for this literal/source menu**:447 head-precluded books,729 eligible;0 matches over1,577,556 logical book-map opportunities.0 complete candidates/decryptions/reading items,0 old cipher-prefix reruns or new canonical access. [Plan](NONCE_LORE_BOOK_PREFLIGHT_20261016.md), [result](../results/tier1_nonce_lore_books_20261016/RESULT.json), [scope](../results/tier1_nonce_lore_books_20261016/INTERPRETATION.md). |
+|45: Exactly98 known E1 characters make arbitrary inverse-J book propagation useful for a whole-Kalevala crib search. | Four fixed public FI30/nonaffine-book cases with English/Finnish L/S texts; require >=24 total novel characters and a >=12-character span in 3/4 cases, after source/shared-prefix masking. | **UNCLEAR for Eye; preparation stopped**:0/4 usefulness passes. All4 offsets recovered,54/60/59/56 book entries known, novel totals14/15/9/7 and longest3/7/4/3.0 full keys/blind gate credit/actual inputs. No source sweep launched. [Plan](LONG_INVERSE_CRIB_PREFLIGHT_20261016.md), [result](../results/tier1_inverse_long_crib_gate_20261016/RESULT.json). |
+|46: c0 chooses the held card by swapping it with the head of one common base deck. | Under common opening plaintext and identical fixed position actions, shared ciphertext cannot contain a group nonce or the original base head. Check both known24/20 spans. | **UNCLEAR**, necessary compatibility only:0 nonce hits in 44 positions/132 nonce-position checks.31 distinct outputs forbid B[0],52 choices remain.0 key/plaintext. Prior algebra reused, occurrence check new. [Plan](NONCE_HEAD_SWAP_OCCURRENCE_20261016.md), [result](../results/tier1_nonce_head_swap_20261016/RESULT.json). |
+|47: A complete recorded lore book with c0 head-swap supplies the inverse-J key missed by the old common uninitialized reset. | Filter all 1176 exact books by46's head constraint and all 2164 crib-compatible20 maps; keep474 old continuation-invalid maps, since those failures do not transfer. A matching book/v would give a complete decoder. | **NOTHING for this literal/source menu**:447 head-precluded books,729 eligible;0 matches over1,577,556 logical book-map opportunities.0 complete candidates/decryptions/reading items,0 old cipher-prefix reruns or new canonical access. [Plan](NONCE_LORE_BOOK_PREFLIGHT_20261016.md), [result](../results/tier1_nonce_lore_books_20261016/RESULT.json), [scope](../results/tier1_nonce_lore_books_20261016/INTERPRETATION.md). |
 |48: The previously untranscribed public Purho/Harjola interview supplies a concrete secret-design or cipher hint. | Follow the publisher's declared enclosure; one local English tiny.en pass, inspect topic contexts, retain timestamps and provenance without treating ASR as verified speech. | **UNCLEAR**, access completed:87,721,737 audio bytes,7280.36s;1,848 ASR segments/38 indexed matches. Magic/world-boundary and early archive-image anecdotes located;0 audio-verified quotes,0 Eye key/rule/text,0 ciphertext access. [Scope/locators](DEVELOPER_AUDIO_ACCESS_20261016.md), [acquisition](../results/developer_audio_20261016/ACQUISITION.json), [ASR receipt](../results/developer_audio_20261016/ASR_RECEIPT.json). |
 |49: A recorded lore book keys a self-adjusting83-node tree with a small canonical plaintext palette and crib-derived offset. | First character identifies complete v; same balanced/preorder/splay rule, eight fixed books/four EN/FI inventories, c0metadata/c1text/header15carry. Check518 retained source openings/every shared member and read every nonempty valid prefix. | **NOTHING in this exact menu**:540 complete keys/4,860 messages all invalid byc5;0 whole-source fits/body outputs.72 distinct diagnostics/118chars fully read, longest4, all known-invalid. Four public controls/808 tuple-pointer events pass;0 fitted recovery credit. [Assumptions/scope](SMALL_SPLAY_CRIB_PREFLIGHT_20261016.md), [result](../results/tier1_small_splay_20261016/RESULT.json), [reading](../results/tier1_small_splay_20261016/READING_RESULT.json). |
-|50: The archive-greeting image supplies an actual authored opening or literal key candidate, rather than an uncertain ASR phrase. | Select exact filename in the recorded union index; inspect the first-person extractor's declared image reproduction and preserve text/version limits. | **UNCLEAR for Eye relevance**, source retrieved:0 exact filename matches/12,352 union paths,0 archive payload reads;455,955-byte public JPEG visually read. Two fixed111/91-character crib formats and one16-byte contact-localpart candidate prepared,0 cipher trials in50. [Source/safeguards](ARCHIVE_GREETING_SOURCE_20261016.md), [receipt](../results/archive_greeting_source_20261016/SOURCE_RECEIPT.json). |
-|51: E1 begins with50's greeting under the balanced splay rule with ANY initial card labels. | Compile original-node traces for two source formats/four small palettes/all offsets; enforce a partial node/card bijection, then read allnine only if the crib fits. No free completion or branch search. | **NOTHING for these exact source/model assumptions**:420 logical cases/165 unique traces all fail byc13;0 partial maps/outputs/reading/actual reencryption. Root verifies15,778 tuple-node selections and all420 conflict witnesses. [Scope](GREETING_SPLAY_CRIB_PREFLIGHT_20261016.md), [result](../results/tier1_greeting_splay_20261016/RESULT.json), [certificates](../results/tier1_greeting_splay_20261016/ROOT_CHECK.json). |
-|52: The literal contact localpart in50's public greeting keys the exact41 reserved-card Chaocipher. | NFC-uppercase, period retained; existing EN31/FI34 only. Check complete cyclic book-pair non-overlap, derive all65 rotations from every possible first letter, then decode until the first invalid identity. | **NOTHING for this exact literal/model/frame**:0 old aliases;65 complete keys fail E1 atc2/c3 (28/37),101 other rotations first-card invalid,166 unsupported nominal rotations not tested.0 complete messages/body text; all20 one-character diagnostic strings read. Four public controls/896 independent state events pass,0 blind gate credit. [Assumptions/scope](GREETING_LITERAL_KEY_PREFLIGHT_20261016.md), [result](../results/tier1_greeting_literal_key_20261016/RESULT.json), [reading](../results/tier1_greeting_literal_key_20261016/READING_RESULT.json). |
+|50: The archive-greeting image supplies an actual authored opening or literal key candidate, rather than an uncertain ASR phrase. | Select exact filename in the recorded union index; inspect the first-person extractor's declared image reproduction and preserve text/version limits. | **UNCLEAR for Eye relevance**, source retrieved:0 exact filename matches/12,352 union paths,0 archive payload reads;455,955-byte public JPEG visually read. Two fixed111/91-character crib formats and one16-byte contact-localpart candidate prepared,0 cipher trials in 50. [Source/safeguards](ARCHIVE_GREETING_SOURCE_20261016.md), [receipt](../results/archive_greeting_source_20261016/SOURCE_RECEIPT.json). |
+|51: E1 begins with 50's greeting under the balanced splay rule with ANY initial card labels. | Compile original-node traces for two source formats/four small palettes/all offsets; enforce a partial node/card bijection, then read allnine only if the crib fits. No free completion or branch search. | **NOTHING for these exact source/model assumptions**:420 logical cases/165 unique traces all fail byc13;0 partial maps/outputs/reading/actual reencryption. Root verifies15,778 tuple-node selections and all 420 conflict witnesses. [Scope](GREETING_SPLAY_CRIB_PREFLIGHT_20261016.md), [result](../results/tier1_greeting_splay_20261016/RESULT.json), [certificates](../results/tier1_greeting_splay_20261016/ROOT_CHECK.json). |
+|52: The literal contact localpart in 50's public greeting keys the exact41 reserved-card Chaocipher. | NFC-uppercase, period retained; existing EN31/FI34 only. Check complete cyclic book-pair non-overlap, derive all 65 rotations from every possible first letter, then decode until the first invalid identity. | **NOTHING for this exact literal/model/frame**:0 old aliases;65 complete keys fail E1 atc2/c3 (28/37),101 other rotations first-card invalid,166 unsupported nominal rotations not tested.0 complete messages/body text; all 20 one-character diagnostic strings read. Four public controls/896 independent state events pass,0 blind gate credit. [Assumptions/scope](GREETING_LITERAL_KEY_PREFLIGHT_20261016.md), [result](../results/tier1_greeting_literal_key_20261016/RESULT.json), [reading](../results/tier1_greeting_literal_key_20261016/READING_RESULT.json). |
 |53:50's fixed long greeting identifies27's independent affine letter actions well enough for direct decryption. | Before Eye access, require coefficient rank2u in BOTH F2/F41 for active source letters; no new format, free-action completion or gate relaxation. | **UNCLEAR / preparation stopped**: L91 has20 active letters/ranks38/40; S98 has21/ranks40/42, in each field. Both retain nullity2; two physical systems/eight membership aliases.0 payload accesses/actual trials/keys/text. No affine-family exclusion. [Assumptions/gate](GREETING_AFFINE_PREFLIGHT_20261016.md), [ranks](../results/tier1_greeting_affine_20261016/RANK_GATE.json). |
-|54: A whole current English tablet passage identifies27's affine letter actions and decrypts the other messages. | All28 recorded fields, fixed L/S first98 formats; transfer prior G24-prefix contradictions, require full active rank in both fields, then solve/read with no free-action completion. | **NOTHING for17 new full-rank passages**: all contradict byc42,17 non-square gap-product certificates verified.56 format instances=32 too short+24 long;24=4 prior negatives+3 untested rank failures+17 new checks (68 membership aliases).0 decoders/outputs/reading. Four given-key controls recover active actions/rho/256 tail chars;0 blind gate credit. [Scope](TABLET_AFFINE_PREFLIGHT_20261016.md), [result](../results/tier1_tablet_affine_20261016/RESULT.json), [certificates](../results/tier1_tablet_affine_20261016/ROOT_CHECK.json). |
+|54: A whole current English tablet passage identifies27's affine letter actions and decrypts the other messages. | All28 recorded fields, fixed L/S first 98 formats; transfer prior G24-prefix contradictions, require full active rank in both fields, then solve/read with no free-action completion. | **NOTHING for17 new full-rank passages**: all contradict byc42,17 non-square gap-product certificates verified.56 format instances=32 too short+24 long;24=4 prior negatives+3 untested rank failures+17 new checks (68 membership aliases).0 decoders/outputs/reading. Four given-key controls recover active actions/rho/256 tail chars;0 blind gate credit. [Scope](TABLET_AFFINE_PREFLIGHT_20261016.md), [result](../results/tier1_tablet_affine_20261016/RESULT.json), [certificates](../results/tier1_tablet_affine_20261016/ROOT_CHECK.json). |
 |55: The official Finnish Purho radio interview supplies a secret-design or cipher hint absent from its unavailable captions. | Follow only the declared public RSS MP3; local multilingual tiny/fi ASR, source/date hashes and topic-directed text inspection. No protected API or uncertain-ASR cipher inference. | **UNCLEAR / access complete, speech unverified**:51,090,538 audio bytes/2128.74449s;131 interrupted+328 resumed ASR rows (8s overlap),12 topic locators.26:42--27:48 may discuss story/moral secrecy and two years, without Eye identification;0 verified quotes/key/rule/Eye inputs. [Source/limits](YLE_AUDIO_ACCESS_20261016.md), [acquisition](../results/yle_purho_audio_20261016_public/ACQUISITION.json), [inspection](../results/yle_purho_audio_20261016_public/SOURCE_INSPECTION.json). |
 |56: Direct listening can verify55's fixed possible secret passage. | Extract fixed1620.00--1632.50s candidate/1602.94--1668.06s context from retained public audio; try actual AudioContent, no new ASR or phrase selection. | **UNCLEAR**: two clips38,024/195,812 bytes; audio input explicitly unsupported.0 heard/verified quotes,0 new ASR/ciphertext. [Outcome](YLE_AUDIO_VERIFICATION_20261016.md), [receipt](../results/yle_audio_verification_20261016/DELIVERY_RECEIPT.json). |
 |57: Published Handycipher offers a direct hand-cipher model missed by earlier deck tests. | Check the primary specification before inventing an83-symbol adaptation. | **UNCLEAR for adaptations; published form unsuitable**:31 plaintext/50 cipher/51 key symbols,5x5 active core/25 nulls.0 specified83 adaptation,0 Eye experiment. [Source/scope](HANDYCIPHER_SOURCE_PREFLIGHT_20261016.md), [receipt](../results/handycipher_source_preflight_20261016/RESULT.json). |
-|58: A literal nonlinear lore card book hides the independent affine letter actions missed by27/54's raw-label coordinates. | Eight exact numeric-mixed83 books,20 unchanged full-rank tablet first98 cribs/four fixed small memberships; invert B before exact log-gap propagation and read only identified continuations. | **NOTHING in this menu**:160/160 combinations contradict overF2, first witnesses c8..c45;0 outputs/reading/keys. Four source formats remain untested/rank-deficient. All160 certificates verify. [Assumptions/outcome](KEYWORD_BOOK_AFFINE_PREFLIGHT_20261016.md), [result](../results/tier1_keyword_book_affine_20261016/RESULT.json), [literal pairs](../results/tier1_keyword_book_affine_20261016/KEY_TRIALS.md). |
+|58: A literal nonlinear lore card book hides the independent affine letter actions missed by27/54's raw-label coordinates. | Eight exact numeric-mixed83 books,20 unchanged full-rank tablet first 98 cribs/four fixed small memberships; invert B before exact log-gap propagation and read only identified continuations. | **NOTHING in this menu**:160/160 combinations contradict overF2, first witnesses c8..c45;0 outputs/reading/keys. Four source formats remain untested/rank-deficient. All160 certificates verify. [Assumptions/outcome](KEYWORD_BOOK_AFFINE_PREFLIGHT_20261016.md), [result](../results/tier1_keyword_book_affine_20261016/RESULT.json), [literal pairs](../results/tier1_keyword_book_affine_20261016/KEY_TRIALS.md). |
 |59: Full98 tablet cribs identify the arbitrary-book additive wheel left partial by13's short openings. | Exact homogeneous cut/count constraints; transfer old prefix failures, check arbitrary nonaffine-deck usefulness first, project only universal gap-preserving letters. | **NOTHING for these24 sources/ANY initial wheel book**:23 new sources force zero active cuts; one old card collision transfers.0 traces/reading/text. Four public controls yield142--152 correct novel characters, spans8--13;23 proof certificates/265 intervals verify. [Assumptions/outcome](LONG_ADDITIVE_TABLET_PREFLIGHT_20261016.md), [result](../results/tier1_long_additive_tablets_20261016/RESULT.json), [proofs](../results/tier1_long_additive_tablets_20261016/CERTIFICATES.json). |
-|60: A fixed affine83-card shuffle with arbitrary letter cuts and ANY initial card order encrypts a full tablet opening. | Cover all82 multiplier classes, absorb all constant offsets algebraically; transfer59's a=1 cases and any12 prefix failures, then exact weighted-count propagation/read only universal continuations. | **NOTHING for all82 classes x24 fixed openings**:1944 new forced-zero contradictions/24 inherited;0 partial models/reading/text.1944 proofs/26,838 weighted intervals verify, zero-letter exceptions checked. Four public controls pass. [Assumptions/outcome](ALL_AFFINE_SHUFFLE_TABLETS_PREFLIGHT_20261016.md), [result](../results/tier1_all_affine_tablets_20261016/RESULT.json), [proof check](../results/tier1_all_affine_tablets_20261016/ROOT_CHECK.json). |
+|60: A fixed affine83-card shuffle with arbitrary letter cuts and ANY initial card order encrypts a full tablet opening. | Cover all 82 multiplier classes, absorb all constant offsets algebraically; transfer59's a=1 cases and any12 prefix failures, then exact weighted-count propagation/read only universal continuations. | **NOTHING for all 82 classes x24 fixed openings**:1944 new forced-zero contradictions/24 inherited;0 partial models/reading/text.1944 proofs/26,838 weighted intervals verify, zero-letter exceptions checked. Four public controls pass. [Assumptions/outcome](ALL_AFFINE_SHUFFLE_TABLETS_PREFLIGHT_20261016.md), [result](../results/tier1_all_affine_tablets_20261016/RESULT.json), [proof check](../results/tier1_all_affine_tablets_20261016/ROOT_CHECK.json). |
 |61: Public community implementations or new nonlinear/lore proposals offer a different ready decoder. | Inspect primary code and existing ledger/map before any port, key generation or payload access. | **NOTHING newly ready; adaptations UNCLEAR**: cube24-state output insufficient; small Wadsworth wheels reuse the ABA obstruction; Aki25-cell and independent-letter seeded GAK already recorded. Fixed-slot swaps reach<=35 identities.0 actuals/payload accesses; no new decoder or source-authenticity claim. [Source/selection scope](SOURCES.md#october16-bounded-community-implementation-selection61), [receipt](../results/aki_source_suitability_20261016/RESULT.json). |
-|62: An unknown plaintext-side Chaocipher disk rescues one of eight literal output disks. | Free the entire83-card RIGHT permutation; canonicalize all82 valid LEFT rotations, propagate initial RIGHT slots from ciphertext and require support<=27/30/31/34 before crib binding. | **NOTHING for these eight LEFT books/ANY RIGHT key**: E1 needs58/63/56/56/62/64/57/61 distinct plaintext slots, all>34;0 other-message trajectories/crib trials/readings/keys. Four public controls recover all36/42/36/42 novel tail characters;328 rank aliases and784 actual independent position checks pass. [Assumptions/outcome](ARBITRARY_RIGHT_CHAOCIPHER_PREFLIGHT_20261016.md), [result](../results/tier1_arbitrary_right_chaocipher_20261016/RESULT.json), [scope](../results/tier1_arbitrary_right_chaocipher_20261016/INTERPRETATION.md). |
-|63: A plaintext-selected Josephus count-out rebuild supplies the83-card action bank. | Ordered rotated starting deck, j=p+v and the one forward successor-count convention; first crib symbol derives the remaining rotation, giving complete keys without action fitting. | **NOTHING in the complete6380-key family**: all fail E1 byc10,0 full E1/allnine keys/tablet comparisons. All988 diagnostic strings/2746chars read, longest9, no substantive text. Four public controls recover unique exact keys/all1184chars, including191/197/199/205 novel chars;0 blind fitted-gate credit. [Assumptions/outcome](JOSEPHUS_DECK_PREFLIGHT_20261016.md), [result](../results/tier1_josephus_deck_20261016/RESULT.json), [reading](../results/tier1_josephus_deck_20261016/READING_RESULT.json). |
-|64: Arbitrary repeated RIGHT faces rescue eight known LEFT books under first-match selection. | Cipher fixes token transport;98-character source assigns faces, allnine first-match exclusions become disequality edges; propagate singleton domains without guessing a completion, then read conditional spans. | **NOTHING for ANY small-alphabet RIGHT map with these eight LEFT books**:192 source contradictions/768 membership aliases,0 arrays/text. Saved graphs are complete82-vertex graphs in7 cases and lack one edge inLOUHI, requiring82/81 faces independently of sources. Root checks26,567 edge witnesses/8216 events and all192 source proofs. Four public controls yield542/577/560/561 correct uncribbed chars, longest21/25/27/24;38--48 faces remain UNKNOWN. [Assumptions/outcome](HOMOPHONIC_RIGHT_PREFLIGHT_20261016.md), [result](../results/tier1_homophonic_right_20261016/RESULT.json), [bounds](../results/tier1_homophonic_right_20261016/FACE_BOUNDS.json), [literal rows](../results/tier1_homophonic_right_20261016/KEY_TRIALS.md). |
+|62: An unknown plaintext-side Chaocipher disk rescues one of eight literal output disks. | Free the entire83-card RIGHT permutation; canonicalize all 82 valid LEFT rotations, propagate initial RIGHT slots from ciphertext and require support<=27/30/31/34 before crib binding. | **NOTHING for these eight LEFT books/ANY RIGHT key**: E1 needs58/63/56/56/62/64/57/61 distinct plaintext slots, all>34;0 other-message trajectories/crib trials/readings/keys. Four public controls recover all 36/42/36/42 novel tail characters;328 rank aliases and 784 actual independent position checks pass. [Assumptions/outcome](ARBITRARY_RIGHT_CHAOCIPHER_PREFLIGHT_20261016.md), [result](../results/tier1_arbitrary_right_chaocipher_20261016/RESULT.json), [scope](../results/tier1_arbitrary_right_chaocipher_20261016/INTERPRETATION.md). |
+|63: A plaintext-selected Josephus count-out rebuild supplies the83-card action bank. | Ordered rotated starting deck, j=p+v and the one forward successor-count convention; first crib symbol derives the remaining rotation, giving complete keys without action fitting. | **NOTHING in the complete6380-key family**: all fail E1 byc10,0 full E1/allnine keys/tablet comparisons. All988 diagnostic strings/2746chars read, longest9, no substantive text. Four public controls recover unique exact keys/all 1184chars, including191/197/199/205 novel chars;0 blind fitted-gate credit. [Assumptions/outcome](JOSEPHUS_DECK_PREFLIGHT_20261016.md), [result](../results/tier1_josephus_deck_20261016/RESULT.json), [reading](../results/tier1_josephus_deck_20261016/READING_RESULT.json). |
+|64: Arbitrary repeated RIGHT faces rescue eight known LEFT books under first-match selection. | Cipher fixes token transport;98-character source assigns faces, allnine first-match exclusions become disequality edges; propagate singleton domains without guessing a completion, then read conditional spans. | **NOTHING for ANY small-alphabet RIGHT map with these eight LEFT books**:192 source contradictions/768 membership aliases,0 arrays/text. Saved graphs are complete82-vertex graphs in 7 cases and lack one edge inLOUHI, requiring82/81 faces independently of sources. Root checks26,567 edge witnesses/8216 events and all 192 source proofs. Four public controls yield542/577/560/561 correct uncribbed chars, longest21/25/27/24;38--48 faces remain UNKNOWN. [Assumptions/outcome](HOMOPHONIC_RIGHT_PREFLIGHT_20261016.md), [result](../results/tier1_homophonic_right_20261016/RESULT.json), [bounds](../results/tier1_homophonic_right_20261016/FACE_BOUNDS.json), [literal rows](../results/tier1_homophonic_right_20261016/KEY_TRIALS.md). |
 |65: Community method sources offer a practical unknown-deck decoder. | Read primary project descriptions/detailed limits before selecting another method; do not run downloaded programs. | **NOTHING ready from these sources**: fuzzer scores mechanisms; insertion CP-SAT reports underdetermined/capped synthetic recovery. No universal cut/deck exclusion adopted,0 Eye trials or program executions. Next action uses a locally omitted owner invariant, not that stopped search. [Source scope](SOURCES.md#october16-community-method-selection65), [receipt](../results/community_method_selection_20261016/RESULT.json). |
-|66: Same known plaintext fixes selected-owner side even on first ciphertext occurrences, strengthening30's insertion projection. | Add exact owner-variable equalities to98-character public source controls, retaining arbitrary initial decks/all depths and free signs/order; require >=24 novel chars plus a >=12 span in3/4 controls before Eye input. | **UNCLEAR for Eye; preparation stopped**:4/4 correctness,0/4 usefulness.4072 literal sides/1838 rank rows check; matrix ranks31->74,40->66,44->61,41->67. Novel chars18/7/61/10, longest1/1/4/2.0 Eye payload/key/source-sweep credit. [Invariant/outcome](INSERTION_OWNER_CRIB_PREFLIGHT_20261016.md), [controls](../results/tier1_insertion_owner_20261016/CONTROL.json), [decision](../results/tier1_insertion_owner_20261016/DECISION.json). |
+|66: Same known plaintext fixes selected-owner side even on first ciphertext occurrences, strengthening30's insertion projection. | Add exact owner-variable equalities to98-character public source controls, retaining arbitrary initial decks/all depths and free signs/order; require >=24 novel chars plus a >=12 span in 3/4 controls before Eye input. | **UNCLEAR for Eye; preparation stopped**:4/4 correctness,0/4 usefulness.4072 literal sides/1838 rank rows check; matrix ranks31->74,40->66,44->61,41->67. Novel chars18/7/61/10, longest1/1/4/2.0 Eye payload/key/source-sweep credit. [Invariant/outcome](INSERTION_OWNER_CRIB_PREFLIGHT_20261016.md), [controls](../results/tier1_insertion_owner_20261016/CONTROL.json), [decision](../results/tier1_insertion_owner_20261016/DECISION.json). |
 |67: Complete affine letter-rank keys permit useful insertion continuations with ANY initial deck. | Fixed r_p=(a*p+b) mod83 and k outside the complete small palette; add known-rank/side/depth-count constants to four fresh98-character public controls, same3/4 usefulness rule before Eye input. | **UNCLEAR for Eye; preparation stopped**:4/4 correctness,0/4 usefulness.4072 side/1926 rank/4108 token checks,55/51/55/60 known slots; novel31/19/23/26, longest3/2/1/5.0 Eye tuple/source trials/key completion/full fitted-gate credit. [Exact assumptions/outcome](AFFINE_RANK_INSERTION_PREFLIGHT_20261016.md), [controls](../results/tier1_affine_rank_insertion_20261016/CONTROL.json), [scope](../results/tier1_affine_rank_insertion_20261016/INTERPRETATION.md). |
-|68: A current-head numeric feedback swap with one literal lore book supplies a complete small-alphabet decoder. | j=1+((head_label+p) mod82),swap0,j,emit newhead; eight established numeric wordbooks/all83 rotations/four small inventories, c0metadata/c1text/header15carry/commonreset. Four exact given-key/coverage controls, then complete-key decoding until invalid. | **NOTHING in this2656-key menu**: all E1 invalid byc5;0 full E1/allnine/source comparisons/body outputs. All89 diagnostics/174chars read, longest4. Four controls pass80,800 state events/all83 labels; root verifies2656 failures/1259 preceding events. No arbitrary-deck exclusion. [Rule/outcome](HEAD_FEEDBACK_SWAP_PREFLIGHT_20261016.md), [result](../results/tier1_head_feedback_swap_20261016/RESULT.json), [literal pairs](../results/tier1_head_feedback_swap_20261016/KEY_TRIALS.md). |
-|69: Head-feedback consecutive returns rule out68's family for ANY initial deck, not just literal books. | For consecutive A returns at s<u, the card stays in one slot, forcing r_u-r_(s+1)=A-C[u-1] mod82. A cyclic N-consecutive action palette needs circular distance<=N-1; check fresh controls, then full/body returns independently. | **NOTHING / whole declared family negative**: allfour inventories fail; full violations164/128/116/88, body128/97/85/65 over469/369 returns. W3 c76..78=37,0,37 has distance37>33; a longer return reaches41. ANY initial decks/offset/letter order, but not arbitrary noncontiguous actions.80,000 control events/79,668 return equations pass; all469 target witnesses independently matched,0 plaintext/key fits. [Proof/scope](HEAD_FEEDBACK_RETURN_PREFLIGHT_20261016.md), [result](../results/tier1_head_feedback_returns_20261016/RESULT.json). |
-|70: One continuous lumikki RNG expansion keys BOTH the initial deck and common GAK shuffle. | ASCII lumikki/BZIP2 seed; first83 removal draws give D0,next82 nonhead draws give0-fixed Q, no reseed; emit/swap/gather, arbitrary stationary small letter cuts,c0metadata/c1text/header15carry. Trace support before any crib. | **NOTHING for this ONE literal recipe**: E1 uses59 nonzero cuts over98 events, above all N<=34;0 other messages/cribs/maps/readings/plaintext reencryption. Four controls682 state events/168 tail chars pass; all165 draws independently matched. Other D0/Q recipes/GAK remain open. [Exact pair/rule](CONTINUOUS_SEED_GAK_PREFLIGHT_20261016.md), [result](../results/tier1_continuous_seed_gak_20261016/RESULT.json), [reproduction](../results/tier1_continuous_seed_gak_20261016/INTERPRETATION.md). |
+|68: A current-head numeric feedback swap with one literal lore book supplies a complete small-alphabet decoder. | j=1+((head_label+p) mod82),swap0,j,emit newhead; eight established numeric wordbooks/all 83 rotations/four small inventories, c0metadata/c1text/header15carry/commonreset. Four exact given-key/coverage controls, then complete-key decoding until invalid. | **NOTHING in this2656-key menu**: all E1 invalid byc5;0 full E1/allnine/source comparisons/body outputs. All89 diagnostics/174chars read, longest4. Four controls pass80,800 state events/all 83 labels; root verifies2656 failures/1259 preceding events. No arbitrary-deck exclusion. [Rule/outcome](HEAD_FEEDBACK_SWAP_PREFLIGHT_20261016.md), [result](../results/tier1_head_feedback_swap_20261016/RESULT.json), [literal pairs](../results/tier1_head_feedback_swap_20261016/KEY_TRIALS.md). |
+|69: Head-feedback consecutive returns rule out68's family for ANY initial deck, not just literal books. | For consecutive A returns at s<u, the card stays in one slot, forcing r_u-r_(s+1)=A-C[u-1] mod82. A cyclic N-consecutive action palette needs circular distance<=N-1; check fresh controls, then full/body returns independently. | **NOTHING / whole declared family negative**: allfour inventories fail; full violations164/128/116/88, body128/97/85/65 over469/369 returns. W3 c76..78=37,0,37 has distance37>33; a longer return reaches41. ANY initial decks/offset/letter order, but not arbitrary noncontiguous actions.80,000 control events/79,668 return equations pass; all 469 target witnesses independently matched,0 plaintext/key fits. [Proof/scope](HEAD_FEEDBACK_RETURN_PREFLIGHT_20261016.md), [result](../results/tier1_head_feedback_returns_20261016/RESULT.json). |
+|70: One continuous lumikki RNG expansion keys BOTH the initial deck and common GAK shuffle. | ASCII lumikki/BZIP2 seed; first 83 removal draws give D0,next82 nonhead draws give0-fixed Q, no reseed; emit/swap/gather, arbitrary stationary small letter cuts,c0metadata/c1text/header15carry. Trace support before any crib. | **NOTHING for this ONE literal recipe**: E1 uses59 nonzero cuts over98 events, above all N<=34;0 other messages/cribs/maps/readings/plaintext reencryption. Four controls682 state events/168 tail chars pass; all 165 draws independently matched. Other D0/Q recipes/GAK remain open. [Exact pair/rule](CONTINUOUS_SEED_GAK_PREFLIGHT_20261016.md), [result](../results/tier1_continuous_seed_gak_20261016/RESULT.json), [reproduction](../results/tier1_continuous_seed_gak_20261016/INTERPRETATION.md). |
 |71: Three-card pockets/fourcycle actions supply a small-alphabet deck cipher, with one lore book and crib-derived offset. | Read j=1+(3p+v mod82),cycle held head/j/j+1/j+2; eight literal numeric books/no rho,24 unchanged tablet98 sources, common reset/c0metadata/c1text/header15carry. Exact inverse/control/ABA checks before complete-key trials. | **NOTHING in this menu**:192 EN27 combinations precluded by82-label bound;576 others derive144 keys, all source conflicts atc2 and alphabet-invalid byc4.16 diagnostics/34chars read, longest3,0 body arrays.80,824 control state events/236 ABA checks pass; root144key/576conflict checks plus82 wrap cases pass. Arbitrary initial decks remain open. [Rule/outcome](THREE_CARD_POCKET_PREFLIGHT_20261016.md), [result](../results/tier1_three_card_pockets_20261016/RESULT.json), [literal pairs](../results/tier1_three_card_pockets_20261016/KEY_PAIRS.json). |
-|72: The same pocket action bank encodes a fixed tablet opening with ANY initial deck and ANY offset. | Coordinate rotation absorbs all82 v into arbitraryD0; compile known-source original-slot traces and require a partial bijection with E1's card equality.24 sources/three supported inventories, exact trace aliases, no optimizer or free completion. | **NOTHING for all24 fixed openings/ANY D0/v**:36 physical traces/72 aliases all require different initial slots atc1/c12, where E1 repeats66.24 EN27 rows separately precluded;0 compatible maps/continuations/text.328 gauge controls/32,144 states and both negative toys pass; root36 traces/3528 events/72 aliases/certificates agree. Other plaintexts remain open. [Gauge/proof/scope](ARBITRARY_POCKET_DECK_PREFLIGHT_20261016.md), [result](../results/tier1_arbitrary_pocket_deck_20261016/RESULT.json), [certificates](../results/tier1_arbitrary_pocket_deck_20261016/SYSTEMS.json). |
-|73: The retained per-letter CRC-XGAK banks encode a tablet opening with ANY initial deck under their original c0 nonce rule. | Eight original literal/case-sensitive banks, one known FI30 keyword action order each; compile24 unchanged98-source token traces, bind slot0 to c0 and require a card/slot partial bijection. No fitting or unknown completion. | **NOTHING for these192 pairs/ANY base deck**:87 card-two-slots+105 slot-two-cards conflicts, all byc16;25 use head binding.0 compatible E1 maps/other-message trajectories/readings/text. All8 tuple digests/240 rows reproduce; proper inverse-scatter560-event controls pass before Eye access and18,816 target events/192 certificates agree. Original gather-control name clarified without rewriting receipts. [Rule/outcome](ARBITRARY_LETTER_BANK_PREFLIGHT_20261016.md), [result](../results/tier1_arbitrary_letter_bank_20261016/RESULT.json), [scope/reproduction](../results/tier1_arbitrary_letter_bank_20261016/INTERPRETATION.md), [literal pairs](../results/tier1_arbitrary_letter_bank_20261016/KEY_PAIRS.json). |
-|74: A continuous lumikki RNG makes a different shared GAK shuffle at EACH event, with ANY initial deck. | One retained FI30 keyword action order; emit/swap then0-fixed S_t from82 PM removal draws/event, no initial sampling/reseed; c0headswap/c1text/header15carry. Compile24 unchanged98-source token traces and require a partial bijection. | **NOTHING for these24 source/model pairs/ANY base deck**:15 slot-two-cards+9 card-two-slots conflicts, all byc12; one uses head binding.0 compatible E1 maps/other-message trajectories/readings/text. Four controls pass560 gather/inverse-scatter events/full given-key re-encrypted chars and11,480 independent RNG draws. Root2352 target events/all24 certificates agree. Other sources/schedules remain open, no new seed/phase menu. [Rule/outcome](CLOCK_SHUFFLE_GAK_PREFLIGHT_20261016.md), [result](../results/tier1_clock_shuffle_gak_20261016/RESULT.json), [scope/reproduction](../results/tier1_clock_shuffle_gak_20261016/INTERPRETATION.md). |
-|75: Repeated outputs identify arbitrary noncontiguous head-feedback letter actions and readable continuations with ANY initial deck. | Exact mod82 source/action/event/initial-slot difference graph, all83 physical heads/common reset; universal relative equalities across gaps, no free completion. Four public source98 controls must give >=24 novel chars and >=12 span in3/4 cases before Eye access. | **UNCLEAR for Eye; preparation stopped**:4/4 correctness but0/4 usefulness.421/473/355/360 correct novel chars, spans7/11/7/6;3/3/4/3 source-action components.4108 given-key events/1855 return equations and332 head graphs checked.0 Eye access/trials/full keys; arbitrary-action family unexcluded. No threshold/source expansion or free-offset fitter. [Algebra/gate/outcome](FREE_HEAD_ACTION_PREFLIGHT_20261016.md), [controls](../results/tier1_free_head_actions_20261016/CONTROL.json), [decision/reproduction](../results/tier1_free_head_actions_20261016/DECISION.md). |
+|72: The same pocket action bank encodes a fixed tablet opening with ANY initial deck and ANY offset. | Coordinate rotation absorbs all 82 v into arbitraryD0; compile known-source original-slot traces and require a partial bijection with E1's card equality.24 sources/three supported inventories, exact trace aliases, no optimizer or free completion. | **NOTHING for all 24 fixed openings/ANY D0/v**:36 physical traces/72 aliases all require different initial slots atc1/c12, where E1 repeats66.24 EN27 rows separately precluded;0 compatible maps/continuations/text.328 gauge controls/32,144 states and both negative toys pass; root36 traces/3528 events/72 aliases/certificates agree. Other plaintexts remain open. [Gauge/proof/scope](ARBITRARY_POCKET_DECK_PREFLIGHT_20261016.md), [result](../results/tier1_arbitrary_pocket_deck_20261016/RESULT.json), [certificates](../results/tier1_arbitrary_pocket_deck_20261016/SYSTEMS.json). |
+|73: The retained per-letter CRC-XGAK banks encode a tablet opening with ANY initial deck under their original c0 nonce rule. | Eight original literal/case-sensitive banks, one known FI30 keyword action order each; compile24 unchanged98-source token traces, bind slot0 to c0 and require a card/slot partial bijection. No fitting or unknown completion. | **NOTHING for these192 pairs/ANY base deck**:87 card-two-slots+105 slot-two-cards conflicts, all byc16;25 use head binding.0 compatible E1 maps/other-message trajectories/readings/text. All8 tuple digests/240 rows reproduce; proper inverse-scatter560-event controls pass before Eye access and 18,816 target events/192 certificates agree. Original gather-control name clarified without rewriting receipts. [Rule/outcome](ARBITRARY_LETTER_BANK_PREFLIGHT_20261016.md), [result](../results/tier1_arbitrary_letter_bank_20261016/RESULT.json), [scope/reproduction](../results/tier1_arbitrary_letter_bank_20261016/INTERPRETATION.md), [literal pairs](../results/tier1_arbitrary_letter_bank_20261016/KEY_PAIRS.json). |
+|74: A continuous lumikki RNG makes a different shared GAK shuffle at EACH event, with ANY initial deck. | One retained FI30 keyword action order; emit/swap then0-fixed S_t from82 PM removal draws/event, no initial sampling/reseed; c0headswap/c1text/header15carry. Compile24 unchanged98-source token traces and require a partial bijection. | **NOTHING for these24 source/model pairs/ANY base deck**:15 slot-two-cards+9 card-two-slots conflicts, all byc12; one uses head binding.0 compatible E1 maps/other-message trajectories/readings/text. Four controls pass560 gather/inverse-scatter events/full given-key re-encrypted chars and 11,480 independent RNG draws. Root2352 target events/all 24 certificates agree. Other sources/schedules remain open, no new seed/phase menu. [Rule/outcome](CLOCK_SHUFFLE_GAK_PREFLIGHT_20261016.md), [result](../results/tier1_clock_shuffle_gak_20261016/RESULT.json), [scope/reproduction](../results/tier1_clock_shuffle_gak_20261016/INTERPRETATION.md). |
+|75: Repeated outputs identify arbitrary noncontiguous head-feedback letter actions and readable continuations with ANY initial deck. | Exact mod82 source/action/event/initial-slot difference graph, all 83 physical heads/common reset; universal relative equalities across gaps, no free completion. Four public source98 controls must give >=24 novel chars and >=12 span in 3/4 cases before Eye access. | **UNCLEAR for Eye; preparation stopped**:4/4 correctness but0/4 usefulness.421/473/355/360 correct novel chars, spans7/11/7/6;3/3/4/3 source-action components.4108 given-key events/1855 return equations and 332 head graphs checked.0 Eye access/trials/full keys; arbitrary-action family unexcluded. No threshold/source expansion or free-offset fitter. [Algebra/gate/outcome](FREE_HEAD_ACTION_PREFLIGHT_20261016.md), [controls](../results/tier1_free_head_actions_20261016/CONTROL.json), [decision/reproduction](../results/tier1_free_head_actions_20261016/DECISION.md). |
 |76: A conventional odd83-card out-faro gives a new complete-action small-alphabet decoder. | Gather Q(i)=42i mod83 after swap0/read-rank; fixed offset small selector set, one retained numeric lore book, c0metadata/common reset/header15carry. Check whole-family overlap before controls. | **NOTHING newly testable; cancelled prelaunch**: Q inverse has one82-cycle on nonheads. Existing CYCLE82 certificate requires>=36 read positions for ANY common initial deck/code set, exceeding every N<=34 inventory.0 new keys/control/actual/payload/decryption credit; no new exclusion claim. Historical41+41 held interleave is distinct but the broader theorem applies. [Exact proposal/scope](ODD_FARO_PREFLIGHT_20261016.md), [existing bound](CYCLE82.md). |
 |77: The full supplied FuryForged video contains a missed concrete developer/source selector. | Use documented browser transcript export after the old web-reader route failed; read ALL captions, locate developer versus community claims and check the alleged social-giveaway source once. No ASR/ciphertext/new keys. | **UNCLEAR for new Eye evidence; access completed**:46,636 bytes/1035 segments0:00--40:27 fully read. Known developer clips match prior context;0 new authenticated key/action/plaintext. Two focused searches/one returned secondary locator do not locate the claimed original giveaway GIF.0 Eye/solver/Steam/login/posting; caption errors/speculation not promoted. [Access/full locators](FURY_VIDEO_ACCESS_20261016.md), [acquisition](../results/fury_video_20261016/ACQUISITION.json), [inspection](../results/fury_video_20261016/SOURCE_INSPECTION.json). |
-|78: A fixed numeric lore book/Q3 GAK yields a small injective cut codebook learned from a98-character source. | Known D/Q force cuts/state independently of meanings; four public EN/FI controls require >=24 novel chars and >=12 span in3/4 before Eye. Eight retained words, common reset/c0metadata/header15carry; no fitted cards/actions. | **UNCLEAR for Eye; original preparation stopped**:4/4 correctness,2/4 usefulness.612/710/607/632 novel chars, spans8/27/8/19;4108 replay+80,000 independent coverage events/all83 labels pass. English L sources lack SPACE while their tails retain it, limiting spans. Failure preserved,0 Eye/source trials/full unknown-key credit; no family negative. [Plan/outcome](LORE_FIXEDHOLD3_PREFLIGHT_20261016.md), [controls](../results/tier1_lore_fixedhold3_20261016/CONTROL.json), [decision](../results/tier1_lore_fixedhold3_20261016/DECISION.md). |
-|79: Globally consistent L/S plaintext makes the same complete known lore deck/Q3 model practically readable. | Separate adaptive content law, fresh keys/same98 cribs/unchanged3-of4 usefulness gate; normalize all plaintext before construction. Then ciphertext-forced E1 cut support<=30, source meaning propagation only for survivors. | **NOTHING for eight literal D/Q/reset tuples/ANY injective small cut table**: E1 supports56/63/57/52/55/60/60/58, all>30/even34;0 other-message trajectories/source trials/reading/text.4/4 fresh usefulness passes,770/710/760/632 chars/spans93/27/84/19,4108 replay+80,000 coverage events. Root784 events/eight support proofs agree.78 remains2/4 STOP; no fitted/blind recovery credit. [New law/outcome](GLOBAL_FORMAT_FIXEDHOLD3_PREFLIGHT_20261016.md), [result](../results/tier1_global_format_fixedhold3_20261016/RESULT.json), [scope/reproduction](../results/tier1_global_format_fixedhold3_20261016/INTERPRETATION.md). |
+|78: A fixed numeric lore book/Q3 GAK yields a small injective cut codebook learned from a98-character source. | Known D/Q force cuts/state independently of meanings; four public EN/FI controls require >=24 novel chars and >=12 span in 3/4 before Eye. Eight retained words, common reset/c0metadata/header15carry; no fitted cards/actions. | **UNCLEAR for Eye; original preparation stopped**:4/4 correctness,2/4 usefulness.612/710/607/632 novel chars, spans8/27/8/19;4108 replay+80,000 independent coverage events/all 83 labels pass. English L sources lack SPACE while their tails retain it, limiting spans. Failure preserved,0 Eye/source trials/full unknown-key credit; no family negative. [Plan/outcome](LORE_FIXEDHOLD3_PREFLIGHT_20261016.md), [controls](../results/tier1_lore_fixedhold3_20261016/CONTROL.json), [decision](../results/tier1_lore_fixedhold3_20261016/DECISION.md). |
+|79: Globally consistent L/S plaintext makes the same complete known lore deck/Q3 model practically readable. | Separate adaptive content law, fresh keys/same98 cribs/unchanged3-of 4 usefulness gate; normalize all plaintext before construction. Then ciphertext-forced E1 cut support<=30, source meaning propagation only for survivors. | **NOTHING for eight literal D/Q/reset tuples/ANY injective small cut table**: E1 supports56/63/57/52/55/60/60/58, all>30/even34;0 other-message trajectories/source trials/reading/text.4/4 fresh usefulness passes,770/710/760/632 chars/spans93/27/84/19,4108 replay+80,000 coverage events. Root784 events/eight support proofs agree.78 remains2/4 STOP; no fitted/blind recovery credit. [New law/outcome](GLOBAL_FORMAT_FIXEDHOLD3_PREFLIGHT_20261016.md), [result](../results/tier1_global_format_fixedhold3_20261016/RESULT.json), [scope/reproduction](../results/tier1_global_format_fixedhold3_20261016/INTERPRETATION.md). |
 |80: A lore-conjugated cyclic wheel with dense small plaintext and repeating FI29 word mask decrypts the messages. | First relax the mask to ANY shared additive clock key and initial per-message coordinates; every aligned body's nine coordinate differences must fit one N<=34 consecutive cyclic interval. Eight fixed numeric word orders, c17..98/header15carry; no key fitting. | **NOTHING for eight exact output orders/ANY shared additive schedule**: maxima71/72/69/70/69/69/69/71, all>34;0 literal-mask/primer/crib/reading/text records. Four public controls4108 replay events/328 columns/3486 pairs/36 initial-offset streams pass. Root656 independent83-start minima/5904 differences/eight certificates pass. Unknown output orders/sparse codes/per-message schedules remain outside;0 blind fitted credit. [Assumptions/outcome](PERIODIC_SMALL_WHEEL_PREFLIGHT_20261016.md), [result](../results/tier1_small_keyed_wheel_20261016/RESULT.json), [scope/reproduction](../results/tier1_small_keyed_wheel_20261016/INTERPRETATION.md). |
-|81: A complete Finnish Kalevala passage identifies the arbitrary additive-wheel book/cuts well enough to read other messages. | One predeclared PG7000 L/S corpus, every98-window; equal ciphertext cards impose homogeneous cut sums. Fast exact zero-cut filter before full nullspace/universal projection, ANY initial book, fixed FI30/common c1 reset. | **NOTHING for this full source/model/frame hypothesis**: all468159 L+539705 S windows reject,1,007,864 total,0 cap/unvisited/survivors/full-model trials/projections/text. Fresh retained usefulness gate3/4,141/176/168/196 chars and spans7/15/15/21;1766 state events/256 synthetic oracle windows pass.128 fixed actual samples match independent Python row reduction.0 full/blind key credit, other models/sources/frames remain open. [Assumptions/outcome](FULL_KALEVALA_ADDITIVE_PREFLIGHT_20261016.md), [result](../results/tier1_full_kalevala_additive_20261016/RESULT.json), [scope/reproduction](../results/tier1_full_kalevala_additive_20261016/INTERPRETATION.md). |
-|82: Noncommuting cubic83-state actions supply a natural small plaintext count and readable crib decoder. | x'=x^3+b; require fixed-point-free shifts b, prospectively exactly28, EN28=A-Z SPACE period/EN27 subset. Eight fixed lore output orders; c2 onward forces b independently of common UNKNOWN primer. Check allnine/source meanings only if action gate survives. | **NOTHING for8 fixed output orders**: arithmetic confirms28 allowed shifts, but all8 E1c2 transitions forbidden;0 other-message/source/primer/reading trials/text.4/4 controls yield288/351/288/351 novel chars,18,150 events/6889 inverses; missing meanings/primer stayUNKNOWN. Root776 real transitions/8 certificates pass. Post-result saved-trace support54/58/59/56/56/62/56/55 also exceeds any<=34 stationary alphabet. Unknown output B/other actions remain open,0 blind key credit. [Assumptions/outcome](CUBIC_STATE_ACTION_PREFLIGHT_20261016.md), [result](../results/tier1_cubic_state_actions_20261016/RESULT.json), [scope/reproduction](../results/tier1_cubic_state_actions_20261016/INTERPRETATION.md). |
+|81: A complete Finnish Kalevala passage identifies the arbitrary additive-wheel book/cuts well enough to read other messages. | One predeclared PG7000 L/S corpus, every 98-window; equal ciphertext cards impose homogeneous cut sums. Fast exact zero-cut filter before full nullspace/universal projection, ANY initial book, fixed FI30/common c1 reset. | **NOTHING for this full source/model/frame hypothesis**: all 468159 L+539705 S windows reject,1,007,864 total,0 cap/unvisited/survivors/full-model trials/projections/text. Fresh retained usefulness gate3/4,141/176/168/196 chars and spans7/15/15/21;1766 state events/256 synthetic oracle windows pass.128 fixed actual samples match independent Python row reduction.0 full/blind key credit, other models/sources/frames remain open. [Assumptions/outcome](FULL_KALEVALA_ADDITIVE_PREFLIGHT_20261016.md), [result](../results/tier1_full_kalevala_additive_20261016/RESULT.json), [scope/reproduction](../results/tier1_full_kalevala_additive_20261016/INTERPRETATION.md). |
+|82: Noncommuting cubic83-state actions supply a natural small plaintext count and readable crib decoder. | x'=x^3+b; require fixed-point-free shifts b, prospectively exactly28, EN28=A-Z SPACE period/EN27 subset. Eight fixed lore output orders; c2 onward forces b independently of common UNKNOWN primer. Check allnine/source meanings only if action gate survives. | **NOTHING for8 fixed output orders**: arithmetic confirms28 allowed shifts, but all 8 E1c2 transitions forbidden;0 other-message/source/primer/reading trials/text.4/4 controls yield288/351/288/351 novel chars,18,150 events/6889 inverses; missing meanings/primer stayUNKNOWN. Root776 real transitions/8 certificates pass. Post-result saved-trace support54/58/59/56/56/62/56/55 also exceeds any<=34 stationary alphabet. Unknown output B/other actions remain open,0 blind key credit. [Assumptions/outcome](CUBIC_STATE_ACTION_PREFLIGHT_20261016.md), [result](../results/tier1_cubic_state_actions_20261016/RESULT.json), [scope/reproduction](../results/tier1_cubic_state_actions_20261016/INTERPRETATION.md). |
 |83: The fixed cubic host has only sign ambiguity, permitting a meaningful unknown-coordinate recovery benchmark. | Canonical reciprocity/out/in refinement then COMPLETE induced-host automorphism enumeration, tested against brute permutations on80 small digraphs/three known graphs. No actual graph or planted key. | **Model-capability PASS, Eye UNCLEAR**: full2324-edge host has exactly identity/negation,3 search nodes;9->42 stable colors, one singleton/41pairs. Every solution checks6889 entries.0 Eye/source/key access,0 fresh recovery credit/SIGNAL. Missing actual edges cannot be nonedges. [Plan/outcome](CUBIC_GRAPH_SYMMETRY_PREFLIGHT_20261016.md), [result](../results/cubic_host_symmetry_20261016/RESULT.json), [scope](../results/cubic_host_symmetry_20261016/INTERPRETATION.md). |
-|84: An exact missing-edge graph CSP can recover arbitrary cubic output coordinates/meanings/primer rather than guess lore books. | Fresh four-key gate with declared sign equivalence, complete98 E1 pangram, observed lengths/shared starts,120s/250000nodes each. Freeze source/budget before private generation, sparse solver worktree, seal ALLfour before answer access. | **PASS synthetic capability; Eye UNCLEAR**:4/4 exact complete keys and4/4 exact allnine plaintexts (4108chars); nodes12044/1463/24778/34765, seconds3.24591/.606344/6.40497/12.3336.0 caps/retries/tuning/Eye access/SIGNAL. FullR83 labels and27/28 meanings/primer, +/- equivalent only. Actual source/coverage/null/prediction study still separate; no generic GAK exclusion. [Frozen gate/outcome](CUBIC_GRAPH_RECOVERY_GATE_20261016.md), [evaluation](../results/cubic_graph_gate_20261016/EVALUATION.json), [scope/reproduction](../results/cubic_graph_gate_20261016/INTERPRETATION.md). |
+|84: An exact missing-edge graph CSP can recover arbitrary cubic output coordinates/meanings/primer rather than guess lore books. | Fresh four-key gate with declared sign equivalence, complete98 E1 pangram, observed lengths/shared starts,120s/250000nodes each. Freeze source/budget before private generation, sparse solver worktree, seal ALLfour before answer access. | **PASS synthetic capability; Eye UNCLEAR**:4/4 exact complete keys and 4/4 exact allnine plaintexts (4108chars); nodes12044/1463/24778/34765, seconds3.24591/.606344/6.40497/12.3336.0 caps/retries/tuning/Eye access/SIGNAL. FullR83 labels and 27/28 meanings/primer, +/- equivalent only. Actual source/coverage/null/prediction study still separate; no generic GAK exclusion. [Frozen gate/outcome](CUBIC_GRAPH_RECOVERY_GATE_20261016.md), [evaluation](../results/cubic_graph_gate_20261016/EVALUATION.json), [scope/reproduction](../results/cubic_graph_gate_20261016/INTERPRETATION.md). |
 |85: Training-only cubic-host coordinate recovery predicts reserved transitions and permits actual partial-meaning cribs without filled keys. | New first-graph-leaf worker, unchanged84 propagation, fresh4-key gate with global directed-edge withholding; onlytrain pairs exported. Gate>=3/4 exact fullkeys/plaintexts before oneEye+four matchednulls.120s/250000nodes each, no prediction-driven retries. | **NOTHING / exact declared host negative**: newgate3/4 exact,412/412 predictions; H03cap remainsfailure. Eye695train/148reserved edges EXHAUST25333nodes/5.24328s,noembedding forANYR; fournulls alsoexhaust.0actual caps/maps/sourcepack access/meaningarrays/text/SIGNAL. Model is fixed-point-free cubic83-state pointer, notfull-orderGAK.84 remainsunchanged. [Frozenstudy/outcome](CUBIC_GRAPH_PREDICTION_STUDY_20261016.md), [result](../results/cubic_graph_study_20261016/RESULT.json), [gate](../results/cubic_graph_study_20261016/GATE_EVALUATION.json), [scope](../results/cubic_graph_study_20261016/INTERPRETATION.md). |
 |86: A98-character crib identifies unknown initial-deck coordinates for fixedQ3 GAK. | Check whole-family overlap before controls or payload access; Q3 has two41-cycles. | **NOTHING new; CANCELLED prelaunch**: the retained GENERAL_ORBITS41+41 bound is36 selectors for ANY common deck, already above all N<=34.0 controls/actual runs/cribs/key/text.78/79 missed this broader prior closure; original bytes/verdicts preserved with a dated [interpretation correction](FIXED3_OVERLAP_CORRECTION_20261016.md). |
-|87: A98-character crib yields useful universal letters with ANY unknown common GAK shuffle/deck. | Reuse integer orbit potentials/gcd with character nodes; retain every allowed cycle length and report only universal identities. Four public controls require >=24 novel chars and>=12 span in3/4; no phase/key filling. | **UNCLEAR for Eye; STOP**:2/4 usefulness,480/480/494/431 correct novel chars with spans15/13/10/9.4108 given-key events/6790 identities/2664 exhaustive tiny-key prefix cases pass,0 Eye access/source trials/full keys/SIGNAL. Existing mathematical machinery credited; no family exclusion or gate lowering. [Plan/outcome](UNKNOWN_SHUFFLE_CRIB_PREFLIGHT_20261016.md), [controls](../results/tier1_unknown_shuffle_crib_20261016/CONTROL.json). |
-|88: A tablet opening derives a complete Josephus count-out key from its first letter. | Check the ledger before implementation; same successor-count rule, ordered rotated deck, j=p+v, inventories and frame as63. | **NOTHING new; CANCELLED prelaunch**:63 already tested all6380 valid-first-character complete keys, all fail E1 byc10. The24 tablet cribs are a subset.0 new controls/runs/source access/text; no new exclusion. [Existing completed scope](JOSEPHUS_DECK_PREFLIGHT_20261016.md). |
-|89: Random/arbitrary matching copies rescue the unknown-face homophonic Chaocipher ruled out under first-match64. | Remove all first-copy inequalities; unchanged8 LEFT books/ANY RIGHT face map. After3-of4 usefulness, bind24 exact tablet98 sources to cipher-forced tokens, transfer only valid old token conflicts, retain gaps. | **NOTHING for these192 source/LEFT pairs**:105 new+87 inherited token/face conflicts, all byc25;0 maps/arrays/text. Fresh3/4 usefulness,616/621/613/542 novel chars/spans19/18/31/10;4108 given-key events/328 rotation reductions pass.768 null cases also fail.0 new canonical Eye access/transport;960 saved witnesses verify. No first-copy/blanket-family claim. [Assumptions/outcome](ANY_COPY_CHAOCIPHER_PREFLIGHT_20261016.md), [result](../results/tier1_anycopy_chaocipher_20261016/RESULT.json), [eight literal rows](../results/tier1_anycopy_chaocipher_20261016/KEY_PAIRS.md). |
-|90: The cited promotional giveaway supplies a known-plaintext example of the directional Eye cipher. | Inspect actual loaded footage and cited sources, rather than infer the glyph type from captions. | **NOTHING for the inspected Eye-crib claim; provenance UNCLEAR**: loaded28:42 frame has ordinary rune inscriptions/A--Z legend,0 visible original post/date/83-symbol sample. Description and2 focused queries yield0 original locator;0 Eye inputs/trials/SIGNAL. Early poster seeks not counted as video coverage. [Visual scope](GIVEAWAY_VISUAL_SOURCE_20261016.md), [receipt](../results/giveaway_visual_20261016/SOURCE_RECEIPT.json). |
+|87: A98-character crib yields useful universal letters with ANY unknown common GAK shuffle/deck. | Reuse integer orbit potentials/gcd with character nodes; retain every allowed cycle length and report only universal identities. Four public controls require >=24 novel chars and>=12 span in 3/4; no phase/key filling. | **UNCLEAR for Eye; STOP**:2/4 usefulness,480/480/494/431 correct novel chars with spans15/13/10/9.4108 given-key events/6790 identities/2664 exhaustive tiny-key prefix cases pass,0 Eye access/source trials/full keys/SIGNAL. Existing mathematical machinery credited; no family exclusion or gate lowering. [Plan/outcome](UNKNOWN_SHUFFLE_CRIB_PREFLIGHT_20261016.md), [controls](../results/tier1_unknown_shuffle_crib_20261016/CONTROL.json). |
+|88: A tablet opening derives a complete Josephus count-out key from its first letter. | Check the ledger before implementation; same successor-count rule, ordered rotated deck, j=p+v, inventories and frame as63. | **NOTHING new; CANCELLED prelaunch**:63 already tested all 6380 valid-first-character complete keys, all fail E1 byc10. The24 tablet cribs are a subset.0 new controls/runs/source access/text; no new exclusion. [Existing completed scope](JOSEPHUS_DECK_PREFLIGHT_20261016.md). |
+|89: Random/arbitrary matching copies rescue the unknown-face homophonic Chaocipher ruled out under first-match64. | Remove all first-copy inequalities; unchanged8 LEFT books/ANY RIGHT face map. After3-of 4 usefulness, bind24 exact tablet98 sources to cipher-forced tokens, transfer only valid old token conflicts, retain gaps. | **NOTHING for these192 source/LEFT pairs**:105 new+87 inherited token/face conflicts, all byc25;0 maps/arrays/text. Fresh3/4 usefulness,616/621/613/542 novel chars/spans19/18/31/10;4108 given-key events/328 rotation reductions pass.768 null cases also fail.0 new canonical Eye access/transport;960 saved witnesses verify. No first-copy/blanket-family claim. [Assumptions/outcome](ANY_COPY_CHAOCIPHER_PREFLIGHT_20261016.md), [result](../results/tier1_anycopy_chaocipher_20261016/RESULT.json), [eight literal rows](../results/tier1_anycopy_chaocipher_20261016/KEY_PAIRS.md). |
+|90: The cited promotional giveaway supplies a known-plaintext example of the directional Eye cipher. | Inspect actual loaded footage and cited sources, rather than infer the glyph type from captions. | **NOTHING for the inspected Eye-crib claim; provenance UNCLEAR**: loaded28:42 frame has ordinary rune inscriptions/A--Z legend,0 visible original post/date/83-symbol sample. Description and 2 focused queries yield0 original locator;0 Eye inputs/trials/SIGNAL. Early poster seeks not counted as video coverage. [Visual scope](GIVEAWAY_VISUAL_SOURCE_20261016.md), [receipt](../results/giveaway_visual_20261016/SOURCE_RECEIPT.json). |
 |91: The player-referenced Shiu2019 paper supplies a ready no-repeat83-card mechanism absent from prior Solitaire trials. | Verify primary paper's actual modification claims before adapting or testing keys. | **NOTHING for a ready specified Eye decoder; adaptations UNCLEAR**: primary11-page paper read,54-card/26-value form; reducing repetition bias does not eliminate repeats.0 Eye payloads/experiments/keys/SIGNAL, no modification menu launched. [Primary source/scope](SHIU_SOLITAIRE_SOURCE_20261016.md), [PDF provenance](../results/shiu_solitaire_source_20261016/SOURCE_RECEIPT.json). |
 |92: Native coordinate/world-seed initialization resolves the missing Noita RNG operation in earlier game-style literal trials. | Pin source-derived implementation; port only bounded integer seed/draw APIs and compare applicable provider vectors before proposing any Eye mapping. | **Capability PASS; Eye UNCLEAR**:5 exact Git blobs;49 published draws/8 distinct seed states/6 raw steps pass,420 local tail checks. Initial truncated-table boundary bug corrected and recorded.0 Eye inputs/trials/keys/SIGNAL; no live/October2020 validation. Native substitutions for70/73/74 rejected as seed-only variants, no menu launched. [Source/scope](NATIVE_RNG_SOURCE_PREFLIGHT_20261016.md), [controls](../results/native_rng_source_20261016/CONTROL.json), [reproduce](../results/native_rng_source_20261016/INTERPRETATION.md). |
-|93: The old fixed82-tail faro supplies usable arbitrary-book crib propagation with known Q. | Check prior scopes before implementation; keep the October11 Q, small fixed ranks and any common initial book. | **CANCELLED prelaunch**: original reason was a selected-shuffle retry of87,0 executed controls/actual inputs/keys/text. Later104 capacity correction: Q fixes1/82; a nonwrapped interval<=34 omits an endpoint and cannot emit all83 labels under any common reset deck. No93 rerun or partition-bound claim.104's sparse-bank complete-literal exception is separate from unknown-Q fitting. [Original disposition/correction](TAIL_FARO_ARBITRARY_BOOK_20261016.md). |
-|94: Each plaintext rank selects a two-pile tail cut/riffle, giving a new complete83-card action bank. | Emit/swap0,r, split82 tail afterr, first-pile-first interleave, append leftovers; ordinary r=p+v, N<=34 and any common initial book. Check physical reachability before keyword trials. | **NOTHING for this exact whole model**: v>1 leaves an unread fixed card (<=82 outputs); v=1 confines all emissions to0..2N (<=55/61/63/69).82 permutations/6806 entries/210 palettes verify; one later fact read confirms all83 actual c1-labels.0 cipher batches/keys/text, no rank/start-pile repair. [Proof/scope](VARIABLE_RIFFLE_DECK_20261016.md), [finite check](../results/tier1_variable_riffle_20261016/RESULT.json), [corpus fact](../results/tier1_variable_riffle_20261016/CORPUS_FACT.json). |
-|95: A compact N+1 RIGHT ring removes the unused/repeated faces in earlier83-card-right Chaocipher trials. | LEFT83, one small plaintext char per RIGHT card plus sentinel, exact rotation/midpoint/pin update;8 word-derived complete books, first char determines LEFTrotation. Root records one bounded exception to the old exploratory menu stop, no fitter or old-key alias. | **NOTHING for976 distinct complete keys**: all E1c3 invalid,1952 valid-prefix replay events;0 full E1/allnine/continuation/reading items.4 known-key controls/1184 independent events,122 ranks/3746 nonrepeat pairs/126 pin orientations pass, all83 LEFT positions reachable. Unknown LEFT orders remain open. [Exact model/decision](COMPACT_RING_CHAOCIPHER_20261016.md), [result](../results/tier1_compact_ring_chaocipher_20261016/RESULT.json), [eight literal rows](../results/tier1_compact_ring_chaocipher_20261016/KEY_PAIRS.md). |
-|96: Three full E1/W1/E2 Kalevala cribs identify an arbitrary LEFT book under one LUMIKKI/FI30 compact RIGHT ring. | Exact shared-reset token/card bijection, forced sole complement only, stop at unknown/invalid;4 public three-crib usefulness cases before any actual source; then all full PG7000 L/S E1 windows and only surviving prefix-matched joins. | **NOTHING for this source/RIGHT model**:4/4 controls,79/80 entries known and novel spans35/92/86/33, on imposed synthetic common15 (actual allnine commonTWO;99 corrects interpretation, executed bytes intact). Actual all468159L+539705S windows contradict E1 alone byc21,0 E1 fits/joins/keys/reading/caps,3.52143s. Every E1 failure certified,256 Python quantile replays pass. Other source/key/header/update/general unknown-LEFT models remain open. [Plan/outcome](COMPACT_RING_THREE_CRIBS_20261016.md), [controls](../results/tier1_compact_three_cribs_20261016/CONTROL.json), [actual](../results/tier1_compact_source_20261016/RESULT.json), [scope/reproduce](../results/tier1_compact_source_20261016/INTERPRETATION.md). |
-|97: Equal-width packet reversal with small FI30 ranks53..82 and ANY starting deck encodes whole Kalevala excerpts. | Exact old packet action, new semantic/source quantifier; SPACE rank82 forces ciphertextABA iff SPACE fromc3, before fitting any cards. Whole PG7000 L/S, first two positions unconstrained, stop at first impossible message. | **NOTHING for SPACE82/this source**: L contradicts W2's forced space; all539705 spaced E1 windows fail the exact mask.82 action/6724 pair checks and4 known-key texts/702chars pass;14016 post-result toy masks pass unchanged.0 deck fitting/keys/text/three-source tests. Other semantics/sources/updates open. [Proof/scope](PACKET_SPACE_MASK_20261016.md), [result](../results/tier1_packet_space_mask_20261016/RESULT.json), [controls](../results/tier1_packet_space_mask_20261016/CONTROL.json). |
+|93: The old fixed82-tail faro supplies usable arbitrary-book crib propagation with known Q. | Check prior scopes before implementation; keep the October11 Q, small fixed ranks and any common initial book. | **CANCELLED prelaunch**: original reason was a selected-shuffle retry of 87,0 executed controls/actual inputs/keys/text. Later104 capacity correction: Q fixes1/82; a nonwrapped interval<=34 omits an endpoint and cannot emit all 83 labels under any common reset deck. No93 rerun or partition-bound claim.104's sparse-bank complete-literal exception is separate from unknown-Q fitting. [Original disposition/correction](TAIL_FARO_ARBITRARY_BOOK_20261016.md). |
+|94: Each plaintext rank selects a two-pile tail cut/riffle, giving a new complete83-card action bank. | Emit/swap0,r, split82 tail afterr, first-pile-first interleave, append leftovers; ordinary r=p+v, N<=34 and any common initial book. Check physical reachability before keyword trials. | **NOTHING for this exact whole model**: v>1 leaves an unread fixed card (<=82 outputs); v=1 confines all emissions to0..2N (<=55/61/63/69).82 permutations/6806 entries/210 palettes verify; one later fact read confirms all 83 actual c1-labels.0 cipher batches/keys/text, no rank/start-pile repair. [Proof/scope](VARIABLE_RIFFLE_DECK_20261016.md), [finite check](../results/tier1_variable_riffle_20261016/RESULT.json), [corpus fact](../results/tier1_variable_riffle_20261016/CORPUS_FACT.json). |
+|95: A compact N+1 RIGHT ring removes the unused/repeated faces in earlier83-card-right Chaocipher trials. | LEFT83, one small plaintext char per RIGHT card plus sentinel, exact rotation/midpoint/pin update;8 word-derived complete books, first char determines LEFTrotation. Root records one bounded exception to the old exploratory menu stop, no fitter or old-key alias. | **NOTHING for976 distinct complete keys**: all E1c3 invalid,1952 valid-prefix replay events;0 full E1/allnine/continuation/reading items.4 known-key controls/1184 independent events,122 ranks/3746 nonrepeat pairs/126 pin orientations pass, all 83 LEFT positions reachable. Unknown LEFT orders remain open. [Exact model/decision](COMPACT_RING_CHAOCIPHER_20261016.md), [result](../results/tier1_compact_ring_chaocipher_20261016/RESULT.json), [eight literal rows](../results/tier1_compact_ring_chaocipher_20261016/KEY_PAIRS.md). |
+|96: Three full E1/W1/E2 Kalevala cribs identify an arbitrary LEFT book under one LUMIKKI/FI30 compact RIGHT ring. | Exact shared-reset token/card bijection, forced sole complement only, stop at unknown/invalid;4 public three-crib usefulness cases before any actual source; then all full PG7000 L/S E1 windows and only surviving prefix-matched joins. | **NOTHING for this source/RIGHT model**:4/4 controls,79/80 entries known and novel spans35/92/86/33, on imposed synthetic common15 (actual allnine commonTWO;99 corrects interpretation, executed bytes intact). Actual all 468159L+539705S windows contradict E1 alone byc21,0 E1 fits/joins/keys/reading/caps,3.52143s. Every E1 failure certified,256 Python quantile replays pass. Other source/key/header/update/general unknown-LEFT models remain open. [Plan/outcome](COMPACT_RING_THREE_CRIBS_20261016.md), [controls](../results/tier1_compact_three_cribs_20261016/CONTROL.json), [actual](../results/tier1_compact_source_20261016/RESULT.json), [scope/reproduce](../results/tier1_compact_source_20261016/INTERPRETATION.md). |
+|97: Equal-width packet reversal with small FI30 ranks53..82 and ANY starting deck encodes whole Kalevala excerpts. | Exact old packet action, new semantic/source quantifier; SPACE rank82 forces ciphertextABA iff SPACE fromc3, before fitting any cards. Whole PG7000 L/S, first two positions unconstrained, stop at first impossible message. | **NOTHING for SPACE82/this source**: L contradicts W2's forced space; all 539705 spaced E1 windows fail the exact mask.82 action/6724 pair checks and 4 known-key texts/702chars pass;14016 post-result toy masks pass unchanged.0 deck fitting/keys/text/three-source tests. Other semantics/sources/updates open. [Proof/scope](PACKET_SPACE_MASK_20261016.md), [result](../results/tier1_packet_space_mask_20261016/RESULT.json), [controls](../results/tier1_packet_space_mask_20261016/CONTROL.json). |
 |98: Stationary homophonic card meanings encode full Kalevala passages. | Check old source/model quantifiers before new tests. | **CANCELLED duplicate**: October4 already checked76,695,872 windows/128 cases/0 full fits, allowing separate general homophonic maps per body.0 new inputs/tests/batches. [Existing exact scope](HOMOPHONIC_KALEVALA_SCREEN.md). |
-|99: Opaque c1..15 numeric IV initializes each83-card body deck by RC4 KSA. | Identity->83 swaps, no PRGA; c16 body emitD[p+v],swap0/r, fixed82-tail faro. Four exact small inventories and210 global nonwrapped offsets; IV fully fixes each deck, no fitted entries. | **NOTHING for all210 pairs**: every E1 body invalid byc17, longest1char,0 full body/text.4 known-key controls/3568 events preserve actual header geometry; all82 rank oracles/32 RFC bytes pass,0 blind gate credit. Allnine common prefix2, five distinct15-symbol headers;96 control interpretation corrected without changing its E1-only negative. [Scope/correction](HEADER_IV_KSA_20261016.md), [result](../results/tier1_header_iv_ksa_20261016/RESULT.json), [controls](../results/tier1_header_iv_ksa_20261016/CONTROL.json). |
-|100: Three full cribs identify enough arbitrary starting cards for fixed small-rank inclusive prefix flip. | Exact old32 action, full317-character crib maps before a possible known38-survivor source test; actual header-prefix-trie lengths, four public EN/FI L/S paths, no unknown completion. | **UNCLEAR actual model / failed utility gate2/4**: bound76/77/74/70 cards, novel16/31/35/0, spans6/31/13/0,0 full keys. All1268 crib/4108 state events and27000 triple identities pass.0 actual batches/source/canonical/survivor reads; old12175 windows unchanged. Stop without extra cribs, tours, seeds or threshold edits. [Plan/exact scope](FULL_PREFIX_FLIP_SOURCE_20261016.md), [control](../results/tier1_prefix_flip_three_cribs_20261016/CONTROL.json), [manifest](../results/tier1_prefix_flip_three_cribs_20261016/MANIFEST.json). |
+|99: Opaque c1..15 numeric IV initializes each 83-card body deck by RC4 KSA. | Identity->83 swaps, no PRGA; c16 body emitD[p+v],swap0/r, fixed82-tail faro. Four exact small inventories and 210 global nonwrapped offsets; IV fully fixes each deck, no fitted entries. | **NOTHING for all 210 pairs**: every E1 body invalid byc17, longest1char,0 full body/text.4 known-key controls/3568 events preserve actual header geometry; all 82 rank oracles/32 RFC bytes pass,0 blind gate credit. Allnine common prefix2, five distinct15-symbol headers;96 control interpretation corrected without changing its E1-only negative. [Scope/correction](HEADER_IV_KSA_20261016.md), [result](../results/tier1_header_iv_ksa_20261016/RESULT.json), [controls](../results/tier1_header_iv_ksa_20261016/CONTROL.json). |
+|100: Three full cribs identify enough arbitrary starting cards for fixed small-rank inclusive prefix flip. | Exact old32 action, full317-character crib maps before a possible known38-survivor source test; actual header-prefix-trie lengths, four public EN/FI L/S paths, no unknown completion. | **UNCLEAR actual model / failed utility gate2/4**: bound76/77/74/70 cards, novel16/31/35/0, spans6/31/13/0,0 full keys. All1268 crib/4108 state events and 27000 triple identities pass.0 actual batches/source/canonical/survivor reads; old12175 windows unchanged. Stop without extra cribs, tours, seeds or threshold edits. [Plan/exact scope](FULL_PREFIX_FLIP_SOURCE_20261016.md), [control](../results/tier1_prefix_flip_three_cribs_20261016/CONTROL.json), [manifest](../results/tier1_prefix_flip_three_cribs_20261016/MANIFEST.json). |
 |101: Lymm's original deck/GAK documentation supplies an overlooked complete small-key implementation. | Resolve the Deck page timeout; read original Deck/GAK/XGAK/AGL/transitivity pages, distinguishing a representation from an authored action/key recipe. | **UNCLEAR for a recipe**:5 full primary pages/65 raw lines,0 concrete83-card bank/key/vector in those pages,0 cipher trials. Deck revision d7ad199 (Nov13,2025) checked; no repo-wide absence claim. [Scope/sources](PUBLISHED_DECK_RULES_20261016.md), [access receipt](../results/published_deck_rules_20261016/SOURCE_RECEIPT.json). |
-|102: A numeric c0 nonce followed by letter-selected affine decimation/cut T_r(x)=r(x+1) gives a common opening. | Literal keyword book, small nonzero consecutive ranks; check algebra/old scope before any complete-key decoder. | **CANCELLED before implementation/input**: for ANY common book and distinct nonces, shared first plaintext/output forces r=82; a second shared plaintext/output forces forbidden s=0. Conditional AGL obstruction, not equalCT=>equalPT or universal AGL exclusion.58's20-source per-book negatives and97's old-head82 law also transfer within exact scope.0 new source tests/actual batches. [Derivation/limits](PUBLISHED_DECK_RULES_20261016.md). |
-|103: Read j in a small frontN block, rotate that block leftj, then move the entire block to the back. | Complete fixed action D[N:]+D[j:N]+D[:j]; check hard return laws before any word/rho trials. | **NOTHING for the whole mechanism, ANY D/letter order/N1..41**: N<=27 forbidsABA, N28..41 forbids gap3. W2c21..23=12,21,12 and E1c42..45=48,42,19,48 contradict both. Four computed sizes27/30/31/34 pass122 action/3746pair/2048state controls; all41-size scope is algebraic, not additional enumeration.0 keys/cribs/text; no block-size/update repair. [Proof/scope](BLOCK_DISCARD_DECK_20261016.md), [result](../results/tier1_block_discard_20261016/RESULT.json), [control](../results/tier1_block_discard_20261016/CONTROL.json). |
-|104: Fixed tail-faro with FI letters at1..29/SPACE82 and a lore-word numeric deck yields readable text. | Two independent parameters word/rho; first-letter enumeration derives240 complete keys. A bounded literal exception to93's planning stop, with NO unknown D/Q fitting. Exact sparse-bank orbit and four known-key nine-message controls before actual decoding. | **NOTHING for all240 distinct keys**: every E1 fails c2..c6, longest5; all240 prefixes/395chars read,0 full E1/body/text.4/4 public cases retain unique true full key,4108 states/36 carried bodies/2126 return equations pass;0 blind fitted gate credit. Dense93 separately precluded by unread fixed endpoint. No word/rank/Q/frame/unknown-D extension. [Exact rule/exception](SPARSE_FARO_LITERAL_20261016.md), [eight literal rows](../results/tier1_sparse_faro_literal_20261016/KEY_PAIRS.md), [result](../results/tier1_sparse_faro_literal_20261016/RESULT.json). |
+|102: A numeric c0 nonce followed by letter-selected affine decimation/cut T_r(x)=r(x+1) gives a common opening. | Literal keyword book, small nonzero consecutive ranks; check algebra/old scope before any complete-key decoder. | **CANCELLED before implementation/input**: for ANY common book and distinct nonces, shared first plaintext/output forces r=82; a second shared plaintext/output forces forbidden s=0. Conditional AGL obstruction, not equalCT=>equalPT or universal AGL exclusion.58's20-source per-book negatives and 97's old-head82 law also transfer within exact scope.0 new source tests/actual batches. [Derivation/limits](PUBLISHED_DECK_RULES_20261016.md). |
+|103: Read j in a small frontN block, rotate that block leftj, then move the entire block to the back. | Complete fixed action D[N:]+D[j:N]+D[:j]; check hard return laws before any word/rho trials. | **NOTHING for the whole mechanism, ANY D/letter order/N1..41**: N<=27 forbidsABA, N28..41 forbids gap3. W2c21..23=12,21,12 and E1c42..45=48,42,19,48 contradict both. Four computed sizes27/30/31/34 pass122 action/3746pair/2048state controls; all 41-size scope is algebraic, not additional enumeration.0 keys/cribs/text; no block-size/update repair. [Proof/scope](BLOCK_DISCARD_DECK_20261016.md), [result](../results/tier1_block_discard_20261016/RESULT.json), [control](../results/tier1_block_discard_20261016/CONTROL.json). |
+|104: Fixed tail-faro with FI letters at 1..29/SPACE82 and a lore-word numeric deck yields readable text. | Two independent parameters word/rho; first-letter enumeration derives240 complete keys. A bounded literal exception to93's planning stop, with NO unknown D/Q fitting. Exact sparse-bank orbit and four known-key nine-message controls before actual decoding. | **NOTHING for all 240 distinct keys**: every E1 fails c2..c6, longest5; all 240 prefixes/395chars read,0 full E1/body/text.4/4 public cases retain unique true full key,4108 states/36 carried bodies/2126 return equations pass;0 blind fitted gate credit. Dense93 separately precluded by unread fixed endpoint. No word/rank/Q/frame/unknown-D extension. [Exact rule/exception](SPARSE_FARO_LITERAL_20261016.md), [eight literal rows](../results/tier1_sparse_faro_literal_20261016/KEY_PAIRS.md), [result](../results/tier1_sparse_faro_literal_20261016/RESULT.json). |
 |105: A small plaintext wheel drives a clockwise83-symbol Wheatstone output wheel. | Check61 and old positive-step return obstruction before implementing. | **CANCELLED duplicate prelaunch**: consecutive increments1..34 cannot sum83 in two steps, but actual ABA exists.0 new implementation/controls/inputs/trials. No bidirectional adaptation launched. [Disposition](PERIODIC_GAP_CRIBS_20261016.md). |
-|106: Short periodic inner-mod82 masks drive a nonzero83-card wheel; known small-alphabet openings force the key. | Eight known numeric lore books, EN27/FI30/EN31/FI34, periods1..10, c0meta/c1text/common unknown Z0. Derive every phase from t>=1 and Z0 from first letter; no completion/optimizer.312 fixed source rows/779 supported pairs, all shared-group members checked, strict allnine continuation decoding. | **NOTHING for416 distinct full keys** from62320 settings:61168 contradictions/736 underidentified. All416 fits have n=L+1, zero redundant crib equations; copied openings add no confirmation.0 fully valid messages/text; all3744 strings/22798chars read via258 distinct strings, longest prefix16/novel suffix6 garbled. Four public controls4/4 exact keys/36 texts/4108events/6724boundaries;0 blind-gate credit. No menu expansion. [Assumptions](PERIODIC_GAP_CRIBS_20261016.md), [eight key rows](../results/tier1_periodic_gap_cribs_20261016/KEY_PAIRS.md), [result](../results/tier1_periodic_gap_cribs_20261016/RESULT.json), [reading](../results/tier1_periodic_gap_cribs_20261016/READING.json). |
+|106: Short periodic inner-mod82 masks drive a nonzero83-card wheel; known small-alphabet openings force the key. | Eight known numeric lore books, EN27/FI30/EN31/FI34, periods1..10, c0meta/c1text/common unknown Z0. Derive every phase from t>=1 and Z0 from first letter; no completion/optimizer.312 fixed source rows/779 supported pairs, all shared-group members checked, strict allnine continuation decoding. | **NOTHING for416 distinct full keys** from62320 settings:61168 contradictions/736 underidentified. All416 fits have n=L+1, zero redundant crib equations; copied openings add no confirmation.0 fully valid messages/text; all 3744 strings/22798chars read via258 distinct strings, longest prefix16/novel suffix6 garbled. Four public controls4/4 exact keys/36 texts/4108events/6724boundaries;0 blind-gate credit. No menu expansion. [Assumptions](PERIODIC_GAP_CRIBS_20261016.md), [eight key rows](../results/tier1_periodic_gap_cribs_20261016/KEY_PAIRS.md), [result](../results/tier1_periodic_gap_cribs_20261016/RESULT.json), [reading](../results/tier1_periodic_gap_cribs_20261016/READING.json). |
 |107: Shared headers or historical CRC hits select text-header versus initializer framing. | Check general observational equivalence and the existing A40 decision before another seed/rule menu. | **UNCLEAR / no discriminator**: replayable text headers induce an equivalent header initializer; common headers constrain entry states under either framing only if c0/randomness is absent. COAN is previously selected, no established key.0 new payloads/experiments; no99 or source-solver restart. [Reasoning/scope](SWAP_OR_NOT_LITERAL_20261016.md). |
-|108: Word-keyed reflection-pair swap-or-not actions on83 cards give a small-alphabet decoder. | One involutive pairing round per p, mandatory0/k swap, SHA256 optional pair bits;8 numeric lore books/4 exact inventories, first character fixes rho, c0meta/c1text/header15carry/common reset. Complete literal keys, no fitting. | **NOTHING for976 distinct full keys**: all E1 fail c2..c9, max8,0 full E1/other-message/body/text. All90 distinct strings/230chars represent976 prefixes/1212chars, fully read/independently replayed.32 banks reach83 slots;81008 entries/29968 old38 pair identities/4108 state events/36 known full messages pass.1680 rotations first-card-invalid,0 trial credit. Invented mandatory-head adaptation of Hoang/Morris/Rogaway, no Noita/authorship claim. Stop words/rounds/pairings/ranks/frame. [Exact rule/source](SWAP_OR_NOT_LITERAL_20261016.md), [eight rows](../results/tier1_swap_or_not_literal_20261016/KEY_PAIRS.md), [result](../results/tier1_swap_or_not_literal_20261016/RESULT.json), [reading](../results/tier1_swap_or_not_literal_20261016/READING.json). |
-|109: A dedicated fixed SPACE slot in arbitrary swap/tail-shuffle GAK encodes an existing spaced Kalevala passage. | SPACE swaps its stored card with the prior output; other events cannot emit/touch that card. Enumerate ALL6806 distinct initial head/SPACE-card pairs, deduplicate exact E1 SPACE masks; compare every unchanged PG7000 S98 window. No key/Q/rank fitting. | **NOTHING for this entire source/register family**:112 E1 masks, at most5 spaces; all539705 source windows have>=7,0matches/decoders/text.392 public83-card events/34992 tiny encoders/9216 mask checks pass; independent direct-count verification covers all source windows. Includes ANY D/other ranks/Q_t fixing0/SPACE. L allnine common-deck absence has inherited fixed-slot capacity contradiction,0 new L trials. No moving-SPACE/general-GAK exclusion or source identification; no menu/partial-key extension. [Proof/limits](FIXED_SPACE_REGISTER_20261016.md), [result](../results/tier1_fixed_space_register_20261016/RESULT.json), [verification](../results/tier1_fixed_space_register_20261016/VERIFICATION.json). |
-|110: An affine plaintext read-rank key rescues104's faro/identity-deck model. | Check whether109 independently selects that bank, deck order or key rule before implementation. | **CANCELLED prelaunch**: it does not; this is a thin repair of104's stopped menu.0 script/controls/source or Eye inputs/trials/keys/text. A small alphabet bounds rank-support cardinality, not numeric rank size. [Selection record](HISTORICAL_LOCALIZATION_LOOKUP_20261016.md#110-selection-cancelled-before-implementation). |
-|111: Historical localization sources provide independently dated English opening phrases. | Check two named public GitHub histories/directories, the linked builder recipe and official Oct16,2020 hotfix; statically look for8 exact literals in both cached October executables, ASCII/UTF16LE. No new download/login/game execution. | **UNCLEAR for historical text**:2 public CSV commits only2023/24;30-entry Oct16 WAK directory has no translations directory; linked loose-file output history inaccessible. Five synthetic checks pass;32 binary literal checks yield only3 data/translations hits per executable, both naming common_new.csv. Official hotfix confirms CSV restoration, not wording.0 CSVs/cribs/Eye batches/keys/text/SIGNAL. Stop bounded lookup, no Steam access. [Scope/outcome](HISTORICAL_LOCALIZATION_LOOKUP_20261016.md), [source receipt](../results/historical_localization_lookup_20261016/SOURCE_RECEIPT.json), [local result](../results/historical_localization_lookup_20261016/RESULT.json). |
-|112: Compact RIGHT/ANY LEFT crib propagation offers a new attack on95. | Read96's exact scope before implementation or source access. | **CANCELLED duplicate prelaunch**:96 is that exact attack, all1,007,864 PG7000 windows already rejected byE1c21.0 new controls/inputs/batches/text; no source/key expansion. [Selection record](RETAINED_DECRYPTION_READING_20261016.md#cancelled-selection112113). |
+|108: Word-keyed reflection-pair swap-or-not actions on83 cards give a small-alphabet decoder. | One involutive pairing round per p, mandatory0/k swap, SHA256 optional pair bits;8 numeric lore books/4 exact inventories, first character fixes rho, c0meta/c1text/header15carry/common reset. Complete literal keys, no fitting. | **NOTHING for976 distinct full keys**: all E1 fail c2..c9, max 8,0 full E1/other-message/body/text. All90 distinct strings/230chars represent976 prefixes/1212chars, fully read/independently replayed.32 banks reach83 slots;81008 entries/29968 old38 pair identities/4108 state events/36 known full messages pass.1680 rotations first-card-invalid,0 trial credit. Invented mandatory-head adaptation of Hoang/Morris/Rogaway, no Noita/authorship claim. Stop words/rounds/pairings/ranks/frame. [Exact rule/source](SWAP_OR_NOT_LITERAL_20261016.md), [eight rows](../results/tier1_swap_or_not_literal_20261016/KEY_PAIRS.md), [result](../results/tier1_swap_or_not_literal_20261016/RESULT.json), [reading](../results/tier1_swap_or_not_literal_20261016/READING.json). |
+|109: A dedicated fixed SPACE slot in arbitrary swap/tail-shuffle GAK encodes an existing spaced Kalevala passage. | SPACE swaps its stored card with the prior output; other events cannot emit/touch that card. Enumerate ALL6806 distinct initial head/SPACE-card pairs, deduplicate exact E1 SPACE masks; compare every unchanged PG7000 S98 window. No key/Q/rank fitting. | **NOTHING for this entire source/register family**:112 E1 masks, at most5 spaces; all 539705 source windows have>=7,0matches/decoders/text.392 public83-card events/34992 tiny encoders/9216 mask checks pass; independent direct-count verification covers all source windows. Includes ANY D/other ranks/Q_t fixing0/SPACE. L allnine common-deck absence has inherited fixed-slot capacity contradiction,0 new L trials. No moving-SPACE/general-GAK exclusion or source identification; no menu/partial-key extension. [Proof/limits](FIXED_SPACE_REGISTER_20261016.md), [result](../results/tier1_fixed_space_register_20261016/RESULT.json), [verification](../results/tier1_fixed_space_register_20261016/VERIFICATION.json). |
+|110: An affine plaintext read-rank key rescues104's faro/identity-deck model. | Check whether109 independently selects that bank, deck order or key rule before implementation. | **CANCELLED prelaunch**: it does not; this is a thin repair of 104's stopped menu.0 script/controls/source or Eye inputs/trials/keys/text. A small alphabet bounds rank-support cardinality, not numeric rank size. [Selection record](HISTORICAL_LOCALIZATION_LOOKUP_20261016.md#110-selection-cancelled-before-implementation). |
+|111: Historical localization sources provide independently dated English opening phrases. | Check two named public GitHub histories/directories, the linked builder recipe and official Oct16,2020 hotfix; statically look for8 exact literals in both cached October executables, ASCII/UTF16LE. No new download/login/game execution. | **UNCLEAR for historical text**:2 public CSV commits only 2023/24;30-entry Oct16 WAK directory has no translations directory; linked loose-file output history inaccessible. Five synthetic checks pass;32 binary literal checks yield only 3 data/translations hits per executable, both naming common_new.csv. Official hotfix confirms CSV restoration, not wording.0 CSVs/cribs/Eye batches/keys/text/SIGNAL. Stop bounded lookup, no Steam access. [Scope/outcome](HISTORICAL_LOCALIZATION_LOOKUP_20261016.md), [source receipt](../results/historical_localization_lookup_20261016/SOURCE_RECEIPT.json), [local result](../results/historical_localization_lookup_20261016/RESULT.json). |
+|112: Compact RIGHT/ANY LEFT crib propagation offers a new attack on95. | Read96's exact scope before implementation or source access. | **CANCELLED duplicate prelaunch**:96 is that exact attack, all 1,007,864 PG7000 windows already rejected byE1c21.0 new controls/inputs/batches/text; no source/key expansion. [Selection record](RETAINED_DECRYPTION_READING_20261016.md#cancelled-selection112113). |
 |113: Cayley length/parity of a partial passage substitution sharpens the deck3d test enough to reject. | Derive the aligned discrepancy as a product of d3-cycles; compare maximum necessary transposition-length completion for the sole9-position equal-start window. | **CANCELLED as nondiscriminating before input**: an even completion costs<=10 transpositions, necessary d bound<=5 versus15 available. Unequal starts do not inherit the bound.0 registered-isomorph/message reads/new batches/exclusions. [Assumptions](RETAINED_DECRYPTION_READING_20261016.md#cancelled-selection112113). |
 |114: Previously computed, unread LC4 candidates can be inspected without new catalog/cipher runs. | Read only two exact pinned historical transcript artifacts; subtract already inspected key sets, dispatch only genuinely unread retained texts. | **UNCLEAR / missing retained text**: raw pins match;243+153 readouts are ONLY27+17 previously selected keys,0 unselected readouts.0 new strings/cipher runs;644 historical computed-unread keys remain uninspected, not excluded. Stop without regeneration/searching nearby. [Scope](RETAINED_DECRYPTION_READING_20261016.md), [receipt](../results/retained_lc4_reading_20261016/RESULT.json). |
-|115: A literal Spritz83 permutation/register state with plaintext absorption and a nonzero82-gap channel yields readable small-alphabet text. | Eight NFC-codepoint-mod83 lore keys/four fixed small inventories; every first crib letter derives the complete common primer. Primary N256 vectors/independent N83 oracle/four given-key message controls before one actual batch; E1 first, others only for full survivors. | **NOTHING for976 complete candidates**: all E1 invalid c2..10,max9,0body/other-message/fullkeytext. All176 distinct strings/435chars read, representing976 known-invalid prefixes/1530chars.48 primary vector bytes/276 oracle states/4108 known-key events/36 carried bodies pass;0 fitted gate credit. Invented channel builds no-repeat, no generic isomorph/mod101/Noita-use claim. Stop word/channel/feedback/frame variants. [Rule/outcome](SPRITZ_FEEDBACK_PREFLIGHT_20261016.md), [eight literal rows](../results/tier1_spritz_feedback_20261016/KEY_PAIRS.md), [result](../results/tier1_spritz_feedback_20261016/RESULT.json), [reading](../results/tier1_spritz_feedback_20261016/READING.json). |
-|116: The eight old small-alphabet TONTTU rank4 systems admit complete keys through the nonlinear lift identities. | Parameterize each saved line x0+t*n inF83; intersect exact roots of w-rq and z-vq, retain all roots and derive complete admissible keys only if present. Controls/known-key literal deck replay before actual8-case completion; no old closed-case rerun. | **NOTHING for all8 old gaps**: two physical systems have disjoint root pairs(50,56)/(27,74) and(61,78)/(23,70),0keys/text.2006 polynomial+2004 line controls exhaust83 values each;4 unique known keys/36messages/4132 physical deck events pass.0 canonical/source-packet access/reading/fitted gate credit. Together with03's546+8 old contradictions closes its562 supported combinations only. Historical source/protocol unchanged; no P83 revival or new menu. [Exact scope/proof](RANK4_LETTER_AFFINE_COMPLETION_20261016.md), [result](../results/small_affine_rank4_completion_20261016/RESULT.json), [certificates](../results/small_affine_rank4_completion_20261016/CERTIFICATES.json). |
+|115: A literal Spritz83 permutation/register state with plaintext absorption and a nonzero82-gap channel yields readable small-alphabet text. | Eight NFC-codepoint-mod83 lore keys/four fixed small inventories; every first crib letter derives the complete common primer. Primary N256 vectors/independent N83 oracle/four given-key message controls before one actual batch; E1 first, others only for full survivors. | **NOTHING for976 complete candidates**: all E1 invalid c2..10,max 9,0body/other-message/fullkeytext. All176 distinct strings/435chars read, representing976 known-invalid prefixes/1530chars.48 primary vector bytes/276 oracle states/4108 known-key events/36 carried bodies pass;0 fitted gate credit. Invented channel builds no-repeat, no generic isomorph/mod101/Noita-use claim. Stop word/channel/feedback/frame variants. [Rule/outcome](SPRITZ_FEEDBACK_PREFLIGHT_20261016.md), [eight literal rows](../results/tier1_spritz_feedback_20261016/KEY_PAIRS.md), [result](../results/tier1_spritz_feedback_20261016/RESULT.json), [reading](../results/tier1_spritz_feedback_20261016/READING.json). |
+|116: The eight old small-alphabet TONTTU rank4 systems admit complete keys through the nonlinear lift identities. | Parameterize each saved line x0+t*n inF83; intersect exact roots of w-rq and z-vq, retain all roots and derive complete admissible keys only if present. Controls/known-key literal deck replay before actual8-case completion; no old closed-case rerun. | **NOTHING for all 8 old gaps**: two physical systems have disjoint root pairs(50,56)/(27,74) and(61,78)/(23,70),0 keys/text.2006 polynomial+2004 line controls exhaust83 values each;4 unique known keys/36messages/4132 physical deck events pass.0 canonical/source-packet access/reading/fitted gate credit. Together with 03's546+8 old contradictions closes its562 supported combinations only. Historical source/protocol unchanged; no P83 revival or new menu. [Exact scope/proof](RANK4_LETTER_AFFINE_COMPLETION_20261016.md), [result](../results/small_affine_rank4_completion_20261016/RESULT.json), [certificates](../results/small_affine_rank4_completion_20261016/CERTIFICATES.json). |
 |117: The executable's exact common_new.csv locator supplies independently dated source text. | Check the exact cached manifest/selector and retrieve only the indexed file after owner approval. Do not analyze contents or start cipher trials. | **Access completed October 17; Eye relevance UNCLEAR**: attempts 1/2 failed before download; attempt 3 exited 0 after owner scanned and approved login. Retrieved 1,011,269 bytes; SHA1 31a0596ec4eb42c85c00b3f7b505035cea665b50 matches cached index. Valve signature unverified; 0 content analysis/cribs/Eye batches/text. Research remains paused. [Access record](HISTORICAL_RUNTIME_TRANSLATIONS_PLAN_20261016.md), [cached index](../results/historical_runtime_translations_20261016/CACHED_MANIFEST_TARGET.json), [success receipt](../results/historical_runtime_translations_20261016/LOCAL_DOWNLOAD_RECEIPT_RETRY3.json). |
 |118: GitHub's own public code index locates the historical common_new.csv missed by web search. | Exact filename with/without Noita content qualifier, no private-file/history/payload reads unless an exact candidate is found. | **NOTHING for this retrieval route; text remains UNCLEAR**:2 GET queries return0/2 results,0 exact basenames; both inexact matches are in one unrelated repository.0 file contents/downloads/Steam access/cribs/Eye trials/text. Index coverage is incomplete, not global absence;117 approval remains pending. [Method/outcome](HISTORICAL_CSV_CODE_INDEX_20261016.md), [receipt](../results/historical_csv_code_index_20261016/RESULT.json). |
-|119: Separate letter queues exchange cards through one shared held output, supplying a small-alphabet83-card cipher. | Deal82 tail cards round-robin into N letter queues; emit queue front, append previous held card at back. First crib character could determine a word-deck rotation, but check the exact reuse-delay law first. | **NOTHING for this whole balanced-queue mechanism, ANY initial deck and N<=41**: every queue has>=2 cards, so emitted A cannot recur at gap2; the retained W2c21..23=12,21,12 contradicts it.122 action/orbit checks,3746 next-action pairs,450 bound-attaining queue events and472 independent known-text state events pass;4 supplied-key texts recover,0 blind gate credit.0 canonical/source reads/actual keys/text. Stop queue-semantic/depth/shuffle repairs. [Rule/proof/scope](LETTER_QUEUE_PREFLIGHT_20261016.md), [result](../results/tier1_letter_queue_preflight_20261016/RESULT.json). |
-|120: An affine previous-card rank selects from a fixed book with that card deleted, letting cribs determine two small scalar keys. | q=(p+a*x+k)mod82, y=q+1[q>=x]. Before any key/source access, require each fixed-letter x->y to be a permutation, using all6724(a,b) pairs/83states and a literal removed-list oracle. | **NOTHING for a distinct permutation-action mechanism; state-merging variants UNTESTED**:558092 oracle checks pass; exactly82 bijections, all a=1/allb, with y=x+b+1mod83.6642 other pairs collide. Reversible case is the existing conjugate cyclic wheel, with only its prior exact scopes;0 new wheel campaigns/canonical or source reads/key trials/text. No feedback/modulus/book repair. [Preflight/identity/limits](PUNCTURED_AFFINE_RANK_PREFLIGHT_20261016.md), [result](../results/punctured_affine_rank_preflight_20261016/RESULT.json). |
-|121: Earlier uninspected cipher candidates have retained text that can now be read without rerunning the retired catalog. | Check four exact parent metadata receipts/static writers, then raw pins and identity/schema fields of their four selected transcripts plus the rank-mask counts archive. | **UNCLEAR historical readability / no new retained text in this scope**: all5 raw pins match;25/24/28/14 transcript cases are ALL previously read,0 new strings. All37632 count records lack text/decoded-rank fields; short probe bags are not full messages.1156 rank-mask keys/785 executed isotope keys/3488 unequal-Chaocipher pairs remain uninspected;379 isotope skips have no output.0 decoder/import/regeneration/canonical access/new batches/text. Stop this named retention route; no global artifact-absence or decryption exclusion. [Exact scope/method](RETAINED_OTHER_CIPHER_TEXT_20261016.md), [receipt](../results/retained_other_cipher_text_20261016/RESULT.json). |
+|119: Separate letter queues exchange cards through one shared held output, supplying a small-alphabet83-card cipher. | Deal82 tail cards round-robin into N letter queues; emit queue front, append previous held card at back. First crib character could determine a word-deck rotation, but check the exact reuse-delay law first. | **NOTHING for this whole balanced-queue mechanism, ANY initial deck and N<=41**: every queue has>=2 cards, so emitted A cannot recur at gap2; the retained W2c21..23=12,21,12 contradicts it.122 action/orbit checks,3746 next-action pairs,450 bound-attaining queue events and 472 independent known-text state events pass;4 supplied-key texts recover,0 blind gate credit.0 canonical/source reads/actual keys/text. Stop queue-semantic/depth/shuffle repairs. [Rule/proof/scope](LETTER_QUEUE_PREFLIGHT_20261016.md), [result](../results/tier1_letter_queue_preflight_20261016/RESULT.json). |
+|120: An affine previous-card rank selects from a fixed book with that card deleted, letting cribs determine two small scalar keys. | q=(p+a*x+k)mod82, y=q+1[q>=x]. Before any key/source access, require each fixed-letter x->y to be a permutation, using all 6724(a,b) pairs/83states and a literal removed-list oracle. | **NOTHING for a distinct permutation-action mechanism; state-merging variants UNTESTED**:558092 oracle checks pass; exactly82 bijections, all a=1/allb, with y=x+b+1mod83.6642 other pairs collide. Reversible case is the existing conjugate cyclic wheel, with only its prior exact scopes;0 new wheel campaigns/canonical or source reads/key trials/text. No feedback/modulus/book repair. [Preflight/identity/limits](PUNCTURED_AFFINE_RANK_PREFLIGHT_20261016.md), [result](../results/punctured_affine_rank_preflight_20261016/RESULT.json). |
+|121: Earlier uninspected cipher candidates have retained text that can now be read without rerunning the retired catalog. | Check four exact parent metadata receipts/static writers, then raw pins and identity/schema fields of their four selected transcripts plus the rank-mask counts archive. | **UNCLEAR historical readability / no new retained text in this scope**: all 5 raw pins match;25/24/28/14 transcript cases are ALL previously read,0 new strings. All37632 count records lack text/decoded-rank fields; short probe bags are not full messages.1156 rank-mask keys/785 executed isotope keys/3488 unequal-Chaocipher pairs remain uninspected;379 isotope skips have no output.0 decoder/import/regeneration/canonical access/new batches/text. Stop this named retention route; no global artifact-absence or decryption exclusion. [Exact scope/method](RETAINED_OTHER_CIPHER_TEXT_20261016.md), [receipt](../results/retained_other_cipher_text_20261016/RESULT.json). |
 
 45's public diagnostic strings were all displayed/read as known synthetic
 controls, not Eye plaintext. Its exact-state implementation passes344 finite
-updates including90 internal projective poles and every83 cut. That is an
+updates including90 internal projective poles and every 83 cut. That is an
 implementation check, not a full-key recovery capability or a new Eye clue.
 The utility threshold was recorded before execution and is not lowered.
 46 supplies no probability/evidence for nonce handling; common plaintext under
 different initial decks is an explicit premise, not inferred from equal output.
 47 transfers only the old crib equations. Its474 KNOWN_INVALID maps are retained;
 their old continuation contradictions are never counted against the new frame.
-No new Tier2 protocol, reviewer campaign or research-map entry is warranted.
+No new Tier 2 protocol, reviewer campaign or research-map entry is warranted.
 
 ## Renewed window - October15
 
 | Idea | Expected observation and test | Status / exact scope |
 | --- | --- | --- |
-|20: An arbitrary initial83-card book with fixed inverse-pull actions supplies the key missed by literal books. | Fixed small inventories and312 opening guesses; enumerate83 offsets, derive partial book assignments, merge both groups and read only forced continuations. | **NOTHING** for paired cribs/readable text; **UNCLEAR** for1,690 single partial maps.64,657 eligible=62,493 contradictions+2,164 partial fits; all3,354 merges conflict. [Plan](ARBITRARY_INVERSE_DECK_PLAN_20261015.md), [result](../results/tier1_arbitrary_inverse_deck_20261015/RESULT.json), [reading](../results/tier1_arbitrary_inverse_deck_20261015/READING_RESULT.json). |
-|21: Simultaneous message frontiers can recover an arbitrary inverse-action book from a short crib. | Fresh evaluator-separated cases; exact card-slot intersections/branching, all83 offsets; complete B/v/text compared only after four outputs are sealed. | **FAILED / STOPPED**:0/4 exact keys and0/4 plaintexts; all four capped at250000nodes, zero Eye-input runs. [Plan](INVERSE_FRONTIER_GATE_PLAN_20261015.md), [evaluation](../results/tier1_inverse_frontier_gate_20261015/EVALUATION.json). |
-|22: A literal lore keyword defines a fixed columnar shuffle after rotating the emitted card to the top. | Two crib events derive complete v/rho; check the full opening and all shared members, then read allnine continuations. | **NOTHING**: all6,232 eligible tuples contradict; all8 Q force82 interior cuts, above every27--34-letter inventory. No surviving keys or text. [Model](KEYWORD_ROTATE_CRIB_PLAN_20261015.md), [result](../results/tier1_keyword_rotate_cribs_20261015/RESULT.json). |
+|20: An arbitrary initial83-card book with fixed inverse-pull actions supplies the key missed by literal books. | Fixed small inventories and 312 opening guesses; enumerate83 offsets, derive partial book assignments, merge both groups and read only forced continuations. | **NOTHING** for paired cribs/readable text; **UNCLEAR** for1,690 single partial maps.64,657 eligible=62,493 contradictions+2,164 partial fits; all 3,354 merges conflict. [Plan](ARBITRARY_INVERSE_DECK_PLAN_20261015.md), [result](../results/tier1_arbitrary_inverse_deck_20261015/RESULT.json), [reading](../results/tier1_arbitrary_inverse_deck_20261015/READING_RESULT.json). |
+|21: Simultaneous message frontiers can recover an arbitrary inverse-action book from a short crib. | Fresh evaluator-separated cases; exact card-slot intersections/branching, all 83 offsets; complete B/v/text compared only after four outputs are sealed. | **FAILED / STOPPED**:0/4 exact keys and 0/4 plaintexts; all four capped at 250000nodes, zero Eye-input runs. [Plan](INVERSE_FRONTIER_GATE_PLAN_20261015.md), [evaluation](../results/tier1_inverse_frontier_gate_20261015/EVALUATION.json). |
+|22: A literal lore keyword defines a fixed columnar shuffle after rotating the emitted card to the top. | Two crib events derive complete v/rho; check the full opening and all shared members, then read allnine continuations. | **NOTHING**: all 6,232 eligible tuples contradict; all 8 Q force82 interior cuts, above every 27--34-letter inventory. No surviving keys or text. [Model](KEYWORD_ROTATE_CRIB_PLAN_20261015.md), [result](../results/tier1_keyword_rotate_cribs_20261015/RESULT.json). |
 |23: A new public source since the prior checkpoint supplies a key, decoder or developer action hint. | Check authors' primary research pages and official developer sites for a material update. | **NOTHING in checked sources**:0 usable new key/plaintext/action statements; one Oct12 article retracts an inference and disclaims novelty. Bounded freshness scouting, not an exhaustive community claim. |
-|24: Public c1..15 key a complete body deck by moving each named card to the front; body uses the keyword rotate action. | One body source symbol derives complete v; check9/5 prefixes and all shared members, then read continuations. | **NOTHING**: all6,416 eligible body cribs contradict; all8 Q require82 body cuts and have no valid small-inventory offset. No keys/text. [Model](HEADER_MTF_ROTATE_PLAN_20261015.md), [result](../results/tier1_header_mtf_rotate_20261015/RESULT.json). |
-|25: SPACE triggers a keyword shuffle while other letters only swap the emitted card with the top. | Ordered rotated initial deck; a crib derives complete v for each rho; cheap first-pair identities, then every group member and allnine continuations for survivors. | **NOTHING**: all779 eligible alphabet/crib pairs fail the first-pair identity, so all6,232 keyword tuples/517,256 rho branches are precluded. No shuffle reached or continuation decoded. [Model](SPACE_TRIGGERED_DECK_PLAN_20261015.md), [result](../results/tier1_space_triggered_cribs_20261015/RESULT.json). |
+|24: Public c1..15 key a complete body deck by moving each named card to the front; body uses the keyword rotate action. | One body source symbol derives complete v; check9/5 prefixes and all shared members, then read continuations. | **NOTHING**: all 6,416 eligible body cribs contradict; all 8 Q require82 body cuts and have no valid small-inventory offset. No keys/text. [Model](HEADER_MTF_ROTATE_PLAN_20261015.md), [result](../results/tier1_header_mtf_rotate_20261015/RESULT.json). |
+|25: SPACE triggers a keyword shuffle while other letters only swap the emitted card with the top. | Ordered rotated initial deck; a crib derives complete v for each rho; cheap first-pair identities, then every group member and allnine continuations for survivors. | **NOTHING**: all 779 eligible alphabet/crib pairs fail the first-pair identity, so all 6,232 keyword tuples/517,256 rho branches are precluded. No shuffle reached or continuation decoded. [Model](SPACE_TRIGGERED_DECK_PLAN_20261015.md), [result](../results/tier1_space_triggered_cribs_20261015/RESULT.json). |
 |26: A plaintext letter selects an inclusive prefix reversal on83 cards. | First two crib events analytically identify complete rho/v candidates; doubleletters restore state; all shared members agree and uncribbed text reads. | **NOTHING**:318 eligible pairs have no first-pair key;461 supply one complete key each, all contradict at event3.1,383 shared-member checks,0 outputs. [Model](PREFIX_REVERSAL_SMALL_PLAN_20261015.md), [result](../results/tier1_prefix_reversal_small_20261015/RESULT.json). |
 |27: Repeated crib letters identify independent affine deck actions a_p*x+b_p, rather than consecutive cut positions. | Exact equations in log gaps over F2/F41, common-key merged openings, universal forced continuation only; no free action completion. | **NOTHING** for paired cribs/readable text; **UNCLEAR** for56 single systems. All18,495 supported source pairs fail;13 one-character conditional items (4 unique) read. [Model](LETTER_AFFINE_LOG_PREFLIGHT_20261015.md), [result](../results/tier1_letter_affine_logs_20261015/RESULT.json), [reading](../results/tier1_letter_affine_logs_20261015/READING_RESULT.json). |
-|28: Inverse-J deck actions use an arbitrary injective small letter/cut table, rather than consecutive rank cuts. | Derive cut trajectories for every affine initial book; if support<=inventorysize, crib-learn mappings and read continuations, otherwise exact preclusion. | **NOTHING**: all9 messages need47--61 cuts at minimum over all affine initializations, above34.0 actual crib access/trials/outputs. [Model](INVERSE_FREE_CUT_PREFLIGHT_20261015.md), [result](../results/tier1_inverse_free_cuts_20261015/RESULT.json). |
-|29: A previously recorded lore-derived nonlinear initial book rescues inverse-J with arbitrary small letter cuts. | Validate old book hashes/recipe, derive E1 cuts for all affine position prekeys, then crib-map/read only survivors. | **NOTHING**: all1,176 books require44--58 E1 cuts at minimum over82 slopes/all83 rotations; no crib source accessed or plaintext emitted. [Model](RECORDED_INVERSE_BOOKS_PREFLIGHT_20261015.md), [result](../results/tier1_recorded_inverse_books_20261015/RESULT.json), [literal-key rows](../results/tier1_recorded_inverse_books_20261015/KEY_TRIAL_ROWS.jsonl). |
-|30: Shared opening guesses constrain fixed-depth insertion with arbitrary initial deck and injective rank key. | Exact F83 side/rank equations project universal uncribbed letters while retaining UNKNOWNs; no side/order completion or optimizer. | **NOTHING** for text; **UNCLEAR** for all382 relaxations.272 singles/110 compatible pairs,86--96 free dimensions;0 uncribbed letters in3,438 arrays. [Model](INSERTION_CRIB_PROJECTION_PREFLIGHT_20261015.md), [result](../results/tier1_insertion_crib_projection_20261015/RESULT.json). |
-|31: Complete Finnish Kalevala passages supply enough known text to constrain the arbitrary insertion deck. | Two declared source encodings; full E1/W1/E2 windows matching their24-character prefixes, then all-depth necessary integer/F3 equations, without sign/key fitting. | **NOTHING** for letters-only: all308,406 distinct triples fail. **UNCLEAR** for spaces:2,220,638 rejected and4,544,890 unvisited at900s.0 decoded characters/keys. [Model](KALEVALA_INSERTION_PREFLIGHT_20261015.md), [scope/counter correction](../results/tier1_kalevala_insertion_source_20261015/INTERPRETATION.md). |
+|28: Inverse-J deck actions use an arbitrary injective small letter/cut table, rather than consecutive rank cuts. | Derive cut trajectories for every affine initial book; if support<=inventorysize, crib-learn mappings and read continuations, otherwise exact preclusion. | **NOTHING**: all 9 messages need47--61 cuts at minimum over all affine initializations, above34.0 actual crib access/trials/outputs. [Model](INVERSE_FREE_CUT_PREFLIGHT_20261015.md), [result](../results/tier1_inverse_free_cuts_20261015/RESULT.json). |
+|29: A previously recorded lore-derived nonlinear initial book rescues inverse-J with arbitrary small letter cuts. | Validate old book hashes/recipe, derive E1 cuts for all affine position prekeys, then crib-map/read only survivors. | **NOTHING**: all 1,176 books require44--58 E1 cuts at minimum over82 slopes/all 83 rotations; no crib source accessed or plaintext emitted. [Model](RECORDED_INVERSE_BOOKS_PREFLIGHT_20261015.md), [result](../results/tier1_recorded_inverse_books_20261015/RESULT.json), [literal-key rows](../results/tier1_recorded_inverse_books_20261015/KEY_TRIAL_ROWS.jsonl). |
+|30: Shared opening guesses constrain fixed-depth insertion with arbitrary initial deck and injective rank key. | Exact F83 side/rank equations project universal uncribbed letters while retaining UNKNOWNs; no side/order completion or optimizer. | **NOTHING** for text; **UNCLEAR** for all 382 relaxations.272 singles/110 compatible pairs,86--96 free dimensions;0 uncribbed letters in 3,438 arrays. [Model](INSERTION_CRIB_PROJECTION_PREFLIGHT_20261015.md), [result](../results/tier1_insertion_crib_projection_20261015/RESULT.json). |
+|31: Complete Finnish Kalevala passages supply enough known text to constrain the arbitrary insertion deck. | Two declared source encodings; full E1/W1/E2 windows matching their24-character prefixes, then all-depth necessary integer/F3 equations, without sign/key fitting. | **NOTHING** for letters-only: all 308,406 distinct triples fail. **UNCLEAR** for spaces:2,220,638 rejected and 4,544,890 unvisited at 900s.0 decoded characters/keys. [Model](KALEVALA_INSERTION_PREFLIGHT_20261015.md), [scope/counter correction](../results/tier1_kalevala_insertion_source_20261015/INTERPRETATION.md). |
 |32: Small-alphabet prefix reversal works with an arbitrary initial book missed by26's ordered books. | Crib-derived slot/card bijection, exact prefix-position orbit capacity, every shared member, paired common-book consistency and identified-frontier reading. | **NOTHING** for paired cribs/text; **UNCLEAR** for36 short-title partial maps.23,467 eligible offset cases=23,431 contradictions+36 fits,74 cards unbound per fit;0 uncribbed letters. All1,252,155 paired offset opportunities have prior single obstructions. [Model](ARBITRARY_REVERSAL_PREFLIGHT_20261015.md), [result](../results/tier1_arbitrary_prefix_reversal_20261015/RESULT.json). |
 |33: Archived English Kalevala openings, absent from the Finnish small-crib pool, identify an arbitrary initial prefix-reversal book. | Same32 action/rank order/frame; derive all new English single bindings, then new/new and new/old paired keys with exact receipt transfer. | **NOTHING**:5,714 explicit cases contradict;9,890 more offsets fail unchanged capacity. All680,270 new paired offset opportunities are precluded,0 key/output/reading. [Plan](ENGLISH_KALEVALA_SMALL_CRIB_PREFLIGHT_20261015.md), [result](../results/tier1_english_prefix_20261015/RESULT.json). |
-|34: Those English openings instead identify the existing inverse-J arbitrary book. | Same20 action/all83 offsets/frame; source fields unchanged, no frontier fitter or old/old repetition. | **NOTHING**: all15,604 new cases contradict. All1,823,925 new paired offset opportunities are precluded,0 key/output/reading. [Plan](ENGLISH_KALEVALA_SMALL_CRIB_PREFLIGHT_20261015.md), [result](../results/tier1_english_inverse_20261015/RESULT.json). |
-|35: Full-length generated FI/EN riddle openings identify an arbitrary prefix-reversal initial book. |24 fixed guesses yield48 complete24/20-character cribs; same32 action/rank orders, exact470-source receipt transfer and identified-frontier reading. | **NOTHING**: all3,647 eligible cases contradict;525,631 paired offsets inherit a failed new crib.0 keys/outputs/reading. [Plan](RIDDLE_OPENING_PREFLIGHT_20261015.md), [result](../results/tier1_riddle_prefix_20261015/RESULT.json). |
-|36: The same full-length guesses identify an arbitrary inverse-J book. | Same20 action/all83 offsets; no source variants after outcomes, fitted key search or free meanings. | **NOTHING**: all9,960 cases contradict;1,406,518 paired offsets inherit failed new cribs.0 keys/outputs/reading. [Plan](RIDDLE_OPENING_PREFLIGHT_20261015.md), [result](../results/tier1_riddle_inverse_20261015/RESULT.json). |
-|37: Recorded lore-keyed prefix-reversal books work with arbitrary injective small-letter cuts. | Rebuild the exact1,176 books; derive E1 cuts directly, require support<=membership size, then learn crib meanings/read only survivors. | **NOTHING**: all1,176 books need50--66 E1 cuts, above34.115,248 events,0 crib-source accesses/outputs/reading; no position prekeys or fitted B. [Plan](LORE_BOOK_ARBITRARY_REVERSAL_PREFLIGHT_20261015.md), [result](../results/tier1_lore_prefix_cuts_20261015/RESULT.json). |
+|34: Those English openings instead identify the existing inverse-J arbitrary book. | Same20 action/all 83 offsets/frame; source fields unchanged, no frontier fitter or old/old repetition. | **NOTHING**: all 15,604 new cases contradict. All1,823,925 new paired offset opportunities are precluded,0 key/output/reading. [Plan](ENGLISH_KALEVALA_SMALL_CRIB_PREFLIGHT_20261015.md), [result](../results/tier1_english_inverse_20261015/RESULT.json). |
+|35: Full-length generated FI/EN riddle openings identify an arbitrary prefix-reversal initial book. |24 fixed guesses yield48 complete24/20-character cribs; same32 action/rank orders, exact470-source receipt transfer and identified-frontier reading. | **NOTHING**: all 3,647 eligible cases contradict;525,631 paired offsets inherit a failed new crib.0 keys/outputs/reading. [Plan](RIDDLE_OPENING_PREFLIGHT_20261015.md), [result](../results/tier1_riddle_prefix_20261015/RESULT.json). |
+|36: The same full-length guesses identify an arbitrary inverse-J book. | Same20 action/all 83 offsets; no source variants after outcomes, fitted key search or free meanings. | **NOTHING**: all 9,960 cases contradict;1,406,518 paired offsets inherit failed new cribs.0 keys/outputs/reading. [Plan](RIDDLE_OPENING_PREFLIGHT_20261015.md), [result](../results/tier1_riddle_inverse_20261015/RESULT.json). |
+|37: Recorded lore-keyed prefix-reversal books work with arbitrary injective small-letter cuts. | Rebuild the exact1,176 books; derive E1 cuts directly, require support<=membership size, then learn crib meanings/read only survivors. | **NOTHING**: all 1,176 books need50--66 E1 cuts, above34.115,248 events,0 crib-source accesses/outputs/reading; no position prekeys or fitted B. [Plan](LORE_BOOK_ARBITRARY_REVERSAL_PREFLIGHT_20261015.md), [result](../results/tier1_lore_prefix_cuts_20261015/RESULT.json). |
 |38: A full Finnish Kalevala passage identifies arbitrary starting cards and letter cuts for rotate/full-flip. | Exact involution double-pattern filter over all full E1 windows, then alternating-count F83 action constraints; project only universally identified continuations. | **NOTHING** for flip:1,007,864 windows checked;12,175 pass the pattern, all force a forbidden zero active cut.0 keys/outputs/reading. Other involutive actions retain those12,175 source possibilities. [Plan](INVOLUTIVE_FULL_SOURCE_PREFLIGHT_20261015.md), [result](../results/tier1_involutive_source_20261015/RESULT.json). |
-|39: A lore word keys the common fixed-hold GAK shuffle instead of the initial deck. | Exact1176 seeded permutations become0-fixed Q; identity starting deck and arbitrary injective small cuts. Ciphertext-forced support gates crib meaning recovery. | **NOTHING**: all1176 distinct Q need46--67 E1 cuts, above34;0 crib access/outputs/reading. No exact old337/columnar Q alias; recipe remains guessed. [Plan](SEEDED_SHUFFLE_PREFLIGHT_20261015.md), [result](../results/tier1_seeded_shuffle_20261015/RESULT.json). |
-|40: Eye labels are selected card positions, and small plaintext letters name fixed identities. | For arbitrary common initial card naming, exact forced-identity transport under all164 Q=a*i/a*J(i); analytic involution bound, then E1 support and crib learning only for survivors. | **NOTHING**:84 involutions need>=41 identities; other80 Q need52--67 E1 identities.0 crib access/keys/outputs/reading. Does not close ordinary GAK or other Q. [Plan](POSITION_OUTPUT_PREFLIGHT_20261015.md), [result](../results/tier1_position_output_20261015/RESULT.json). |
+|39: A lore word keys the common fixed-hold GAK shuffle instead of the initial deck. | Exact1176 seeded permutations become0-fixed Q; identity starting deck and arbitrary injective small cuts. Ciphertext-forced support gates crib meaning recovery. | **NOTHING**: all 1176 distinct Q need46--67 E1 cuts, above34;0 crib access/outputs/reading. No exact old337/columnar Q alias; recipe remains guessed. [Plan](SEEDED_SHUFFLE_PREFLIGHT_20261015.md), [result](../results/tier1_seeded_shuffle_20261015/RESULT.json). |
+|40: Eye labels are selected card positions, and small plaintext letters name fixed identities. | For arbitrary common initial card naming, exact forced-identity transport under all 164 Q=a*i/a*J(i); analytic involution bound, then E1 support and crib learning only for survivors. | **NOTHING**:84 involutions need>=41 identities; other80 Q need52--67 E1 identities.0 crib access/keys/outputs/reading. Does not close ordinary GAK or other Q. [Plan](POSITION_OUTPUT_PREFLIGHT_20261015.md), [result](../results/tier1_position_output_20261015/RESULT.json). |
 |41: A lore word keys two83-card Chaocipher books with reserved right-card82, and a first-character crib fixes their relative rotation. | Eight literal words/four small inventories; exhaust every valid first letter, reject unused cards, then read allnine under each complete key. | **NOTHING**:860 complete candidates fail E1 atc2..c5;1464 more rotations fail the first character,332 unsupported. All21 diagnostic strings/38chars read,0 substantive text. [Plan](SMALL_CHAOCIPHER_PREFLIGHT_20261015.md), [result](../results/tier1_small_chaocipher_20261015/RESULT.json), [reading](../results/tier1_small_chaocipher_20261015/READING_RESULT.json). |
-|42: The exact41 cipher/book rule works for another word in the existing1176-key dictionary. | Same four inventories and framing; transfer860 starter failures and244 internal alias keys, derive every remaining valid-first-letter rotation, read every resulting prefix. | **NOTHING**:54,379 new complete keys/1782 classes all fail E1 atc2,c3 orc5;93,527 other rotations fail the first card.57 strings/103chars/15,161 origins read, longest3, all known-invalid.0 full-message keys/text. [Assumptions](DICTIONARY_CHAOCIPHER_PREFLIGHT_20261015.md), [result](../results/tier1_dictionary_chaocipher_20261015/RESULT.json), [reading](../results/tier1_dictionary_chaocipher_20261015/READING_RESULT.json). |
+|42: The exact41 cipher/book rule works for another word in the existing1176-key dictionary. | Same four inventories and framing; transfer860 starter failures and 244 internal alias keys, derive every remaining valid-first-letter rotation, read every resulting prefix. | **NOTHING**:54,379 new complete keys/1782 classes all fail E1 atc2,c3 orc5;93,527 other rotations fail the first card.57 strings/103chars/15,161 origins read, longest3, all known-invalid.0 full-message keys/text. [Assumptions](DICTIONARY_CHAOCIPHER_PREFLIGHT_20261015.md), [result](../results/tier1_dictionary_chaocipher_20261015/RESULT.json), [reading](../results/tier1_dictionary_chaocipher_20261015/READING_RESULT.json). |
 |43: Prefix reversal followed by whole-deck right rotation uses an ordered initial book and an offset small-letter rank table. | Exclude rank1 from the palette; enumerate v and every first character to derive the complete rho, then decode/re-encrypt allnine. | **NOTHING**:6380 complete keys/210 offset models all fail E1 atc2..c7.85 strings/239chars/2646 origins read, longest5, all known-invalid.0 full-message keys/text. [Assumptions](PREFIX_RIGHT_KEY_PREFLIGHT_20261015.md), [result](../results/tier1_prefix_right_keys_20261015/RESULT.json), [reading](../results/tier1_prefix_right_keys_20261015/READING_RESULT.json). |
-|44: Two source letters identify the slope/rotation of an affine initial prefix-right book. | Same43 actions/palettes/frame, all518 unchanged source openings; derive complete a/rho for every v, transfer a=1 failures, check full openings across allthree members before reading. | **NOTHING for these full cribs**:12,901 distinct proposals=54 old transfers+12,847 new keys; all56,050 new full-source checks/168,150 member checks contradict atc3..c5.0 whole-source fits, continuation decryptions or reading items. [Assumptions](AFFINE_PREFIX_RIGHT_PREFLIGHT_20261015.md), [result](../results/tier1_affine_prefix_right_20261015/RESULT.json), [scope](../results/tier1_affine_prefix_right_20261015/INTERPRETATION.md). |
+|44: Two source letters identify the slope/rotation of an affine initial prefix-right book. | Same43 actions/palettes/frame, all 518 unchanged source openings; derive complete a/rho for every v, transfer a=1 failures, check full openings across allthree members before reading. | **NOTHING for these full cribs**:12,901 distinct proposals=54 old transfers+12,847 new keys; all 56,050 new full-source checks/168,150 member checks contradict atc3..c5.0 whole-source fits, continuation decryptions or reading items. [Assumptions](AFFINE_PREFIX_RIGHT_PREFLIGHT_20261015.md), [result](../results/tier1_affine_prefix_right_20261015/RESULT.json), [scope](../results/tier1_affine_prefix_right_20261015/INTERPRETATION.md). |
 
 Post44 source-only idea check: cycling disjoint per-letter blocks in an83-card
 book is the existing fixed cyclic-homophone family. The map's
@@ -1938,7 +1954,7 @@ No implementation, key trial or new result is counted; do not rerun a literal
 keyword version of this closed family. The proposed interleaved position layout
 does not change the pair-alternation obstruction.
 
-35/36 completed once at11:12:16/11:12:25UTC in1.015/4.938s, no cap/unvisited
+35/36 completed once at 11:12:16/11:12:25UTC in 1.015/4.938s, no cap/unvisited
 source opportunity. The24 generated English/Finnish sentences deliberately
 use the observed first-two-character branching geometry; they are guesses,
 not developer quotations or independent evidence. Exact full literals, Finnish
@@ -1946,65 +1962,65 @@ glosses and selection limits are committed in data/crib_hypotheses. All48
 24/20-character prefixes are full length and have0 exact/prefix aliases in
 470 prior sources. Membership counts18/25/29/48=120 eligible rows; unsupported
 punctuation is not deleted. Prefix capacity precludes6,313 further offsets;
-all3,647 remaining cases fail. Inverse tests all9,960 and also fails throughout.
+all 3,647 remaining cases fail. Inverse tests all 9,960 and also fails throughout.
 
 Each case contradicts its first shared-member binding, so0 continuation stage,
 key fit, partial map, actual re-encryption or reading item. All11,280 mixed and
 576 new/new source pairs were visited;16,946 eligible inventory opportunities
 give525,631/1,406,518 offsets, all precluded by failed new singles.0 actual
-paired merges and0 old/old cipher runs. Exact old receipts cover29,181 prefix/
-80,261 inverse eligible outcomes, with36/1,690 prior partial maps unchanged.
+paired merges and 0 old/old cipher runs. Exact old receipts cover29,181 prefix/
+80,261 inverse eligible outcomes, with 36/1,690 prior partial maps unchanged.
 Two new public given-key merged-crib controls preserve partial maps and unknown
 frontiers; immutable33 adapters retain their eight long-text controls. No blind
-key recovery credit. Root checked3+11+11 hashes, all13,607 first-conflict
+key recovery credit. Root checked3+11+11 hashes, all 13,607 first-conflict
 certificates with independent literal position witnesses, and empty outputs.
 
 Stop expanding this generated phrase menu. [Next37 preflight](LORE_BOOK_ARBITRARY_REVERSAL_PREFLIGHT_20261015.md)
 uses known literal lore books and an arbitrary injective per-letter cut table,
 rather than consecutive ranks. Exact B makes every cut observable even through
 unknown plaintext, permitting support gating before cribs. It changes29's
-inverse-J action and32's unknown-B/dense-table assumptions; no extra rotations,
+inverse-J action and 32's unknown-B/dense-table assumptions; no extra rotations,
 affine prekeys or RNG recipes.0 executions at this checkpoint. No new map node
 or source-review/recovery campaign, and stopped solvers remain stopped.
 
-33/34 completed once at10:57:37/10:57:49UTC in1.219/5.625s; no cap or unvisited
+33/34 completed once at 10:57:37/10:57:49UTC in 1.219/5.625s; no cap or unvisited
 case. The [English source packet](../results/english_kalevala_small_cribs_20261015/PREPARE_RESULT.json)
 extracts158 exact(group,text) rows/100 origin aliases from pinned PG5186 metadata;
-0 aliases in312,80 G24/78 G20. Original source case and full-line-uppercase
+0 aliases in 312,80 G24/78 G20. Original source case and full-line-uppercase
 hypotheses stay as stored; all prefixes/byte/hash locators are checked. Only
 26/26/68/68 rows fit the four existing small inventories (188 total), without
 repairing punctuation, hyphens or U+FFFD. Historical P83 alphabet fields are
 not used. Preparation opened0 Eye inputs and ran0 actual cipher trials.
 
-Every one of5,714 prefix and15,604 inverse tuples fails its first shared
+Every one of 5,714 prefix and 15,604 inverse tuples fails its first shared
 member's crib binding. No new partial map, identified-frontier continuation,
-actual re-encryption or reading item exists. All24,646 mixed and6,240 new/new
+actual re-encryption or reading item exists. All24,646 mixed and 6,240 new/new
 source pairs were visited; 19,325/2,650 eligible inventory rows supply680,270
 prefix or1,823,925 inverse offset opportunities, all blocked by prior new single
 contradictions. These are source combinations, not independent keys fitted.
 No paired book merge was reached. Old32/20 records were pinned and checked,
-transferring36/1,690 partial maps and23,467/64,657 eligible old outcomes without
+transferring36/1,690 partial maps and 23,467/64,657 eligible old outcomes without
 any old/old cipher execution. The failed21 optimizer was not used or reopened.
 
 Eight new public given-key wrapper fixtures use3,000 known characters and
 exactly read80-character tails each (640 combined;320 per family).50 counted
 wrapper assertions plus internal literal/compiler checks pass;0 blind gate
-credit. Root verified4+12+12 artifact hashes and all21,318 first-conflict
+credit. Root verified4+12+12 artifact hashes and all 21,318 first-conflict
 certificates via literal position witnesses:33 fails by canonical event18,
 34 by event19, with earlier failures retained. Empty map/output/reading streams
 were checked. Those verification reads are not additional candidate trials.
 No p-value, reviewer or new map node; exact input/action/rank/frame scope only.
 
-Current English tablet starts are already SOC_SHORT19 in312 (38 rows/112
+Current English tablet starts are already SOC_SHORT19 in 312 (38 rows/112
 origins), so no new tablet-source batch is warranted. Eight existing generated
 opening guesses are also recorded there. A new full-length riddle-opening
 pool was subsequently checked for exact/prefix duplication before35/36;
 generated guesses will not be presented as developer text or independent clues.
 
-Screen32 completed once in1.609s at10:43:06UTC, without cap/unvisited source pair.
+Screen32 completed once in 1.609s at 10:43:06UTC, without cap/unvisited source pair.
 The four fixed small orders give779 eligible inventory/crib rows; reachability
 rejects41,190 offsets and leaves23,467. Position0's orbit under all available
-prefix reversals is a necessary capacity bound: only v=83-N..81 can emit all83
+prefix reversals is a necessary capacity bound: only v=83-N..81 can emit all 83
 labels for these orders. The original rank82-availability bound was insufficient
 at v82. This preparation issue was caught by public controls before actual mode;
 v81 random coverage was also insufficient, so final public fixtures include an
@@ -2020,9 +2036,9 @@ inventory opportunities/1,252,155 offsets have an already-failed single source;
 zero paired book merges were reached, not that many separately fitted keys.
 
 8,859 public assertions include four given-key long-known-text fixtures with
-all83 bindings and800 exact tail characters. This is propagation validation,
-not a fitted-key blind gate. Root verified12 hashes, all23,467 saved trials,
-36 maps and324 outputs; independent union-find reproduces all332 orbit sizes
+all 83 bindings and 800 exact tail characters. This is propagation validation,
+not a fitted-key blind gate. Root verified12 hashes, all 23,467 saved trials,
+36 maps and 324 outputs; independent union-find reproduces all 332 orbit sizes
 using explicit UTF8 parsing. No canonical experiment rerun, review/p-value/map
 node. The frame, rank palette and source guesses limit the negative scope;
 arbitrary letter/rank tables and other actions remain open.
@@ -2030,13 +2046,13 @@ arbitrary letter/rank tables and other actions remain open.
 Next-source preflight only: check whether archived English Kalevala opening
 quotes, rather than the existing Finnish KOC_FI pool, were ever tested under
 the new small-alphabet arbitrary-book models. No additional execution yet.
-That check found158 English rows with0 exact aliases in312;188 eligible small
+That check found158 English rows with 0 exact aliases in 312;188 eligible small
 inventory/row pairs. They were not20/32 inputs. The [next-source plan](ENGLISH_KALEVALA_SMALL_CRIB_PREFLIGHT_20261015.md)
 keeps their exact source case/punctuation, short prefixes and unsupported U+FFFD
 without repair, and adds no P83 alphabet.0 new cipher executions at that checkpoint;
 the subsequently completed33/34 runs are recorded above.
 
-Screen31 completed its single900.015s capped run at10:35:13UTC. Whole archived
+Screen31 completed its single900.015s capped run at 10:35:13UTC. Whole archived
 PG7000 under NFC/uppercase letters-only has468,256 characters; letters/spaces
 has539,802. All98/102/117-character source windows in three-way24-character
 prefix groups are considered, including front/back matter. Duplicate full
@@ -2060,7 +2076,7 @@ The frozen field `certificates_independently_multiplied=468726` is mislabeled:
 it counts ALL contradiction proofs. Only63,711 are linear-combination products;
 405,015 are direct identical-form/injective-letter contradictions. Preserve
 source/result bytes; the adjacent METADATA_CORRECTION.json records this label
-correction without changing any candidate outcome. Tier1 has no new map node,
+correction without changing any candidate outcome. Tier 1 has no new map node,
 freeze, reviewer or p-value. The900s cap is not extended.
 
 At the31 checkpoint32 was [preflight only](ARBITRARY_REVERSAL_PREFLIGHT_20261015.md),0 trials;
@@ -2068,20 +2084,20 @@ its later completed result is recorded above.
 Unlike26's affine initial book or20's inverse-J action, it binds an arbitrary
 common book under pure letter-selected prefix reversals and stops decoding
 at the first unknown card. The arbitrary-cycle rotation proposal was rejected
-as an exact duplicate of13. No new solver/family exclusion is claimed.
+as an exact duplicate of 13. No new solver/family exclusion is claimed.
 
-Screen30 completed once at10:04:28UTC, with3.109s timed projection enumeration
+Screen30 completed once at 10:04:28UTC, with 3.109s timed projection enumeration
 after fixed setup; no cap/unvisited case.312 single sources comprise40
 unsupported/272 supported (779 inventory rows). All272 remain relaxed partial
 systems. Of24,335 source pairs,5,840 lack a common inventory,18,385 violate
 common-reset plaintext/ciphertext prefix lengths,110 remain partial. No
 side/sign/rank collision obstruction was found; no valid-key existence follows.
-The382 solved homogeneous systems have rank0--6 and86--96 free dimensions.
+The382 solved homogeneous systems have rank0--6 and 86--96 free dimensions.
 The actual shared openings contain repeated-card ranks only at c12/13/21/22
 and c10/19 respectively; thus the short sources supply at most4/2 such anchors.
 
 All3,438 nine-message nullable arrays preserve392,314 positions:37,046 imposed
-or shared-prefix source characters and355,268 UNKNOWNs,0 uncribbed characters,
+or shared-prefix source characters and 355,268 UNKNOWNs,0 uncribbed characters,
 spans or reading credit.469 repeated-event rows/454 unique forms were compiled.
 No side assignment, rank palette, first-occurrence binding or encoder witness
 was searched/filled;0 ordinary actual reencryptions. Symbolic owner updates
@@ -2090,25 +2106,25 @@ leaves the fixed-insertion mechanism open; it only finds no useful universal
 letters from this source/frame/relaxation. The stopped side optimizer stays stopped.
 
 Four public83-card controls at depths0/20/62/82 use2,000 known characters,
-then decode their200-character tails exactly (800 total,0wrong);8,468 literal
+then decode their200-character tails exactly (800 total,0 wrong);8,468 literal
 rank identities/8,507 assertions pass. Their homogeneous mirror/scale freedom
 is not a recovered complete key. A literal XXXQYX toy projects XXX,UNKNOWN,
 UNKNOWN,X, verifying continuation through gaps; first-only hold/unused actions
 are retained. These longer known-text controls earn no blind gate credit.
-Root verified all11 manifest hashes,24,647 trial rows and3,438 arrays without
+Root verified all 11 manifest hashes,24,647 trial rows and 3,438 arrays without
 canonical replay. [Scope/reproduction](../results/tier1_insertion_crib_projection_20261015/INTERPRETATION.md).
 
-Screen29 completed once at09:44:59UTC in1.594s; no cap/unvisited book.
-All1,176 books and1,201 literal aliases match the historical public packet,
+Screen29 completed once at 09:44:59UTC in 1.594s; no cap/unvisited book.
+All1,176 books and 1,201 literal aliases match the historical public packet,
 CRC/seed/terminal state/full83-card bytes and cached hashes. The old binary64
 PM-removal expression was copied exactly; no historical module/experiment ran.
 NFC/lower/UTF8 -> CRC32/BZIP2 -> PM/removal remains a guessed key recipe, not
-authenticated Noita Eye code. The first8 starter keys are included under the
-new arbitrary-cut model, with0 new keyword/recipe coverage. Each literal key
+authenticated Noita Eye code. The first 8 starter keys are included under the
+new arbitrary-cut model, with 0 new keyword/recipe coverage. Each literal key
 has a compact linked row; shared model/source pointers retain full assumptions.
 
 E1's97 later text events suffice for every book:1,176 trajectories/114,072
-events,96,432 slope support counts. Each book's minimum over all82 position
+events,96,432 slope support counts. Each book's minimum over all 82 position
 slopes is44--58, above34, and first-event cuts cannot reduce support. This
 covers8,003,856 initializer settings including possible cross-book aliases;
 it is not that many independent tests. All1,176 fail, so no other message
@@ -2118,74 +2134,74 @@ Lumikki's minimum is49; the seven other starters have51/51/54/49/53/52/51.
 The header15-text/carry frame is a restriction; no transfer to old opaque-header
 body tests, other seed/RNG recipes, arbitrary initial books or general GAK.
 
-Four public known-cut/key/text fixtures and1,017 assertions passed before
+Four public known-cut/key/text fixtures and 1,017 assertions passed before
 canonical access. All82-slope parity/independent card-position controls,
 rho invariance, seed/Unicode/firstzero/laterzero checks earn no blind gate
-credit. Root verified9 artifact hashes, all1,176 saved rows/114,072 cuts and
+credit. Root verified9 artifact hashes, all 1,176 saved rows/114,072 cuts and
 96,432 counts without canonical replay. The179,116-byte compact literal-key
 receipt is committed; full trajectories stay ignored. [Scope/reproduction](../results/tier1_recorded_inverse_books_20261015/INTERPRETATION.md).
 
-Screen28 completed once at09:34:16UTC in0.031s after1,338 public implementation
+Screen28 completed once at 09:34:16UTC in 0.031s after1,338 public implementation
 assertions/four known-cut/key/text cases. Inverse-J's first update removesrho;
 later cuts for initial slope s alternate multiplication bys ands^-1.9 baseline
-trajectories/1,018 later events therefore cover all82 slopes/83rho per message
+trajectories/1,018 later events therefore cover all 82 slopes/83rho per message
 (6,806 affine initializers), without guessing any letter/cut table. Minimum
 supports in E1/W1/E2/W2/E3/W3/E4/W4/E5 are47/53/55/53/61/57/59/59/55.
-Every one of738 message/slope support rows exceeds34; first cuts can only add
+Every one of 738 message/slope support rows exceeds34; first cuts can only add
 support. Each message is individually incompatible even with its own fixed
 small injective cutbook and affine initializer. This does not exclude arbitrary
 permutation initial books, other updates, homophonic actions or header resets.
 Stage2 was unnecessary:0 actual crib-source files read, crib trials, plaintext
-outputs, reading/ordinary reencryption credit. Root verified all7 manifest
-artifacts,738 saved support rows and9 generated trajectories, without a science
+outputs, reading/ordinary reencryption credit. Root verified all 7 manifest
+artifacts,738 saved support rows and 9 generated trajectories, without a science
 rerun. The585,938-byte support table stays ignored with pins/regeneration.
 No statistical p-value, extra reviewer or map entry. [Proof/scope/reproduction](../results/tier1_inverse_free_cuts_20261015/INTERPRETATION.md).
 
-Screen27 completed once at09:24:19UTC in1.688s, below240s cap; no unvisited
+Screen27 completed once at 09:24:19UTC in 1.688s, below240s cap; no unvisited
 sources/pairs.312 source openings collapse779 eligible inventory rows into272
 distinct supported character-constraint systems:206 linear contradictions,
-10 forced b collisions and56 underidentified systems. Order no longer sets
+10 forced b collisions and 56 underidentified systems. Order no longer sets
 consecutive cuts; the four memberships still restrict which characters exist.
 24,335 source pairs comprise5,840 unsupported intersections,17,712 precluded
 by single contradictions,781 common-reset plaintext/ciphertext-LCP conflicts
-and2 new inconsistent joint systems. All18,495 supported source pairs
+and 2 new inconsistent joint systems. All18,495 supported source pairs
 (40,795 inventory-pair rows) fail. Prior single contradictions are reused,
 not new independent tests.552 duplicate shared-member equation checks add no
 rank. All action multipliers/cuts are otherwise independent per letter.
 
 The56 surviving singles supply504 conditional message-prefix attempts. Read
-all13 nonempty items/13 characters; four unique strings are K,N,S,T. These
+all 13 nonempty items/13 characters; four unique strings are K,N,S,T. These
 are isolated characters, with source text/shared-prefix transfers masked.
 12 identified-action prefix reencryptions cover37 already-imposed characters,
 all before body; no uncribbed ordinary reencryption, complete message/body or
 full inventory-key recovery. All504 attempts stop at an unforced position.
 No free action entry was filled, injective-completion search performed or
 partial space claimed as an existing decoder. Four public full-rank long
-crib/key/text cases and522 implementation assertions passed; their designed
+crib/key/text cases and 522 implementation assertions passed; their designed
 55--69-character cribs exceed actual24/20 and earn no blind gate credit.
 The result's raw NEEDS_READING status is interpreted by the separate reading
-receipt. Root verified all24,647 saved trial rows,504 output rows and9 artifact
+receipt. Root verified all 24,647 saved trial rows,504 output rows and 9 artifact
 hashes without rerunning the actual batch. [Scope/reproduction](../results/tier1_letter_affine_logs_20261015/INTERPRETATION.md).
 
-Screen26 completed once at09:09:52UTC in0.063s.1,248 nominal pairs comprise
-469 unsupported and779 eligible. Analytic first-pair inversion derives no key
+Screen26 completed once at 09:09:52UTC in 0.063s.1,248 nominal pairs comprise
+469 unsupported and 779 eligible. Analytic first-pair inversion derives no key
 for318 and exactly one complete rho/v for461; every key contradicts the third
 event in allthree group members.0 survivors/continuations/readings or ordinary
 prefix/full/body reencryptions.1,849 implementation assertions passed, including
 four public complete-key/text controls, independent card-position reversal,
 both analytic branches, wrap/zero and repeatedletter involution checks. These
-are not blind planted-key gate cases. Root verified all1,248 saved rows and9
+are not blind planted-key gate cases. Root verified all 1,248 saved rows and 9
 manifest artifact hashes without rerunning the actual batch. Exact scope:
 small fixed inventories, ordered rotated deck, rank-offset cuts, pure prefix
 reversal, c0metadata/header15text carry/common reset. Other initial books,
 letter codebooks/actions and framing remain open; no general GAK exclusion.
 [Reproduction](../results/tier1_prefix_reversal_small_20261015/INTERPRETATION.md).
 
-Screen25 completed once at09:02:13UTC in0.156s after1,523 implementation
+Screen25 completed once at 09:02:13UTC in 0.156s after1,523 implementation
 assertions, including four public known-key/text cases, literal card-position
 scatter versus deck gather, first-pair brute checks, leadingSPACE/repeatedletter
 exceptions, Unicode, header carry and invalid-stop handling. These assertions
-are not independent planted-key gate cases. The fixed4 inventories and312
+are not independent planted-key gate cases. The fixed4 inventories and 312
 unchanged source prefixes yield779 eligible pairs; all begin with two distinct
 symbols and a non-SPACE first letter. Both groups start66,5 (delta22 mod83),
 whereas none of the eligible crib pairs has plaintext-rank difference22.
@@ -2195,14 +2211,14 @@ The8 keywords add no independent coverage here; the contradiction precedes Q.
 The result applies to those source openings, numeric rotated initialization,
 rank-offset read rule and ordinary-letter top swaps; other plaintext starts,
 initial books/actions/framing remain open. No general deck/GAK exclusion.
-Root verified all9,984 saved trial statuses and10 artifact hashes without
+Root verified all 9,984 saved trial statuses and 10 artifact hashes without
 rerunning the actual batch. [Scope/reproduction](../results/tier1_space_triggered_cribs_20261015/INTERPRETATION.md).
 
-Screen22 completed once in0.703s:9,984 nominal=6,232 whole-crib
+Screen22 completed once in 0.703s:9,984 nominal=6,232 whole-crib
 contradictions+3,752 unsupported tuples,18,696 shared-member checks. All8 Q
 are distinct and absent from the historical337 menu.39 synthetic checks,
 including four public complete-key/text fixtures, passed before one canonical
-read. Across1,018 events after each first text event, every Q uses all82
+read. Across1,018 events after each first text event, every Q uses all 82
 nonzero cuts; every small-inventory offset mask is empty. This is independent
 of the source opening and excludes the selected ordered-initial-deck/common
 reset/full-header-text model for these8 Q. It does not exclude arbitrary
@@ -2214,12 +2230,12 @@ scientific rerun. [Support](../results/tier1_keyword_rotate_cribs_20261015/SUPPO
 [import](../results/tier1_keyword_rotate_cribs_20261015/IMPORT_RECEIPT.json).
 Source/snapshot17164B SHA243c4db59b54fb96bc1fbafe9c2dbb6bd94672cae811b4e721a1018bae4f82de.
 Gzip storage timestamps vary on regeneration; decoded scientific hashes are
-stable, and imported raw byte hashes remain pinned. No Tier2 claim/reviewer
+stable, and imported raw byte hashes remain pinned. No Tier 2 claim/reviewer
 or research-map node was added. One implementation handoff was initially
 queued to an idle agent; no experiment ran in that gap, and the original
 screen cap was retained after correcting the scheduling error.
 
-Screen24 completed once at08:44UTC in0.449s.312 source rows/760origins
+Screen24 completed once at 08:44UTC in 0.449s.312 source rows/760origins
 clip to239 body hypotheses (G24=134/G20=105), preserving73 aliases and two
 short clips. Clipping before eligibility yields802 supported inventory pairs;
 121 original rows/281 inventory pairs gain eligibility. Eight distinct Qs give
@@ -2254,32 +2270,32 @@ announcement in this check. API failures/cached histories limit freshness;
 Lymm's current updates could not be verified. No exclusion claims from these
 pages were adopted and no Discord/login/download/post occurred.
 
-Screen20 completed once at06:00:42UTC in12.828s. Same312 opening guesses,
-EN27/FI30/EN31/FI34, slope1, all83 offsets, arbitrary common B; c0metadata,
+Screen20 completed once at 06:00:42UTC in 12.828s. Same312 opening guesses,
+EN27/FI30/EN31/FI34, slope1, all 83 offsets, arbitrary common B; c0metadata,
 c1first text/header15carry. No ABA pruning or transferred negatives. All
 193,971 member checks executed. Of2,164 single maps,474 force invalid ranks
-and1,690 stay underidentified. At most16 entries were identified, leaving
+and 1,690 stay underidentified. At most16 entries were identified, leaving
 at least67 unknown. All19,476 identified-prefix reencryptions pass; zero
 complete keys or full-message/body replays. All98 nonempty strings/277chars
 were displayed untruncated and read:37 source echoes;61 isolated1/2-character
 fragments, no substantive uncribbed text. Longer readable strings are imposed
 opening echoes. The historical19-batch totals remain separate.
-Four known nonaffine-book implementation fixtures and56 checks passed before
+Four known nonaffine-book implementation fixtures and 56 checks passed before
 one canonical read; zero blind fitted-key gate credit. Root verified16 raw
-and8 decoded manifest streams, exact source/snapshot and syntax; no science
+and 8 decoded manifest streams, exact source/snapshot and syntax; no science
 rerun. [Reproduction](../results/tier1_arbitrary_inverse_deck_20261015/REPRODUCE.md),
 [manifest](../results/tier1_arbitrary_inverse_deck_20261015/MANIFEST.json),
 [import](../results/tier1_arbitrary_inverse_deck_20261015/IMPORT_RECEIPT.json).
 The negative closes this source/action/framing combination for paired cribs;
 it does not rule out an arbitrary initial deck under other plaintext/actions.
 
-Gate21 completed once: four fresh cases with7/9/12/16-character cribs,
-EN27/FI30/EN31/FI34 and all83 offsets. Exact card-slot frontier propagation,
+Gate21 completed once: four fresh cases with 7/9/12/16-character cribs,
+EN27/FI30/EN31/FI34 and all 83 offsets. Exact card-slot frontier propagation,
 MRV branching, Hall matching and round-robin offset DFS each reached250000
-nodes;71.703seconds aggregate. All four outputs were sealed before root
+nodes;71.703 seconds aggregate. All four outputs were sealed before root
 opened evaluator answers. Exact B/v recovery0/4; exact plaintext0/4. Required
 3/4 gate failed: STOP this fitter, no actual-input campaign or retuning.
-All four planted books were nonaffine and all83 cards occurred;36 independent
+All four planted books were nonaffine and all 83 cards occurred;36 independent
 literal source replays pass. Nineteen public toy checks are separate from the
 fresh gate. Inputs preserved lengths/two shared groups, not every Eye trie
 relationship; filler was uniform, and isolation was not OS enforced. Caps
@@ -2297,12 +2313,12 @@ selected; no old actual run or stalled fitting campaign is restarted.
 
 
 October12 continuation after24dd918: previous turn is PROGRESS, verified clean
-and pushed at19:50UTC. Deadline stillOct14 18:45:18UTC. Selected next single
+and pushed at 19:50UTC. Deadline stillOct14 18:45:18UTC. Selected next single
 pair: LUMIKKI-keyed small-letter order plus the existing letter-specific pull3
 power bank. [Upfront model/ownership/input scope](LUMIKKI_ACTION_DECK_PLAN_20261012.md).
 Hypothesis: the literal lore word supplies the missing per-letter action key.
 Expected: a full crib-derived(rho,s,u) key under that word, then coherent
-uncribbed text. Test: all83rho branches for each supported combined-source
+uncribbed text. Test: all 83rho branches for each supported combined-source
 crib/inventory pair; derive s,u, check every known event/group and read allnine
 complete candidates. State: COMPLETED NOTHING,0completekeys/outputs; exact result below.
 Canonical04 failures are not transferred to the nonaffine keyed action order.
@@ -2325,14 +2341,14 @@ Assumptions: exact small inventory membership, stableunique(LUMIKKI+P) order;
 D0(i)=i+rho, j=s*q+u with allvalidj nonzero; emit/swap0j/pull3^(q+1);
 c0metadata/c1commonreset/header15carry/no bodyreset. Crib derives(rho,s,u),
 full events and every shared member must agree. Source312 gives1248 nominal
-inventory/crib pairs,779supported and469unsupported. All83rho yields103584
+inventory/crib pairs,779supported and 469unsupported. All83rho yields103584
 nominal branches:38927unsupported zero-Eye plus64657executed=40411contradicted
 +23467outside nonhold rule+779zero-slope. Zero constant gaps/caps/cribhits/
 completekeys/outputs/readings, ordinary text checks or numericreplays.
 Four fresh unique24-event exact-key/fulltext controls passed;332all83 inverses,
-32boundaries,122allletter/no-repeat and122 keyed-vs-canonical04 full-table
+32boundaries,122allletter/no-repeat and 122 keyed-vs-canonical04 full-table
 comparisons plus keyed-order/singular/corruption/framing/parser guards passed.
-Root verified26raw manifest entries, exactsource/snapshot/AST, all103584 saved
+Root verified26raw manifest entries, exactsource/snapshot/AST, all 103584 saved
 trial status rows and emptykeys/outputs;20generated files ignored. Sourceheld
 27601B/SHA24d7f656858180627d5ad513dfc6663534715184cafc6e41e5777f57c07d6c5c.
 No root science rerun or actual-read credit. This exact word/order/action/reset/
@@ -2378,7 +2394,7 @@ keys/outputs; five generatedfiles ignored. No actual/scientific rerun atimport.
 Scope is exactinitialrotations/scaled-inverse/cut-rank/frame/source menu,
 not arbitrary initial decks or all GAK/XGAK ciphers.
 
-Combined source preparation COMPLETED READY_SOURCE_ONLY at20:13:54UTC:
+Combined source preparation COMPLETED READY_SOURCE_ONLY at 20:13:54UTC:
 [grimm_small_cribs RESULT](../results/grimm_small_cribs_20261012/RESULT.json),
 [raw manifest](../results/grimm_small_cribs_20261012/MANIFEST.json) and
 [root import](../results/grimm_small_cribs_20261012/IMPORT_RECEIPT.json).
@@ -2386,8 +2402,8 @@ Combined source preparation COMPLETED READY_SOURCE_ONLY at20:13:54UTC:
 add93 GRM prose prefixes from50 complete cached Finnish Grimm paragraphs.
 All760 origins remain explicit; no prior aliases or new short windows.
 EN27/FI30/EN31/FI34 eligibility126/215/166/272=779supported combinations,
-469unsupported of1248nominal. Five source controls preceded one compile;
-root verified all13 raw/decoded manifest entries, script/snapshot equality,
+469unsupported of 1248nominal. Five source controls preceded one compile;
+root verified all 13 raw/decoded manifest entries, script/snapshot equality,
 whole packet text hashes/eligibility/groups and old219 unchanged. Five bulk
 witnesses remain ignored/generated. Zero Eye/key/cipher/reading/SIGNAL or
 verified developer source-choice credit. No source recompilation at import.
@@ -2396,10 +2412,10 @@ Selected next07: direct per-letter-cut propagation, with no affine rank formula.
 Hypothesis: each small plaintext letter chooses a fixed injective nonzero cut
 in the common swap0j/pull3 deck. Expected: whole-corpus support<=inventorysize,
 a crib-compatible identified action table and coherent uncribbed partial text.
-Test: all83 ordered initial rotations, ciphertext-forced trajectories/support,
+Test: all 83 ordered initial rotations, ciphertext-forced trajectories/support,
 then repeat/injective crib constraints and gap-preserving continuation reading.
 State COMPLETED NOTHING,82requiredcuts at everyrho;0actualcribchecks. [Exact plan/owned paths/allowlist](ARBITRARY_CUT_DECK_PLAN_20261012.md).
-A24/20 crib cannot identify all27..34entries: retainPARTIAL/UNKNOWN, neverfill
+A24/20 crib cannot identify all 27..34entries: retainPARTIAL/UNKNOWN, neverfill
 missing actions. Excess support closes a whole cut-table branch at fixedrho,
 not arbitrary initial decks. Read-only preflight found no exact prior test.
 
@@ -2426,12 +2442,12 @@ Selected07 COMPLETED NOTHING: unrestricted injective letter cuts in swap/pull3.
 [SUPPORT](../results/tier1_arbitrary_cut_deck_cribs_20261012/SUPPORT.json),
 [manifest](../results/tier1_arbitrary_cut_deck_cribs_20261012/MANIFEST.json),
 [root import](../results/tier1_arbitrary_cut_deck_cribs_20261012/IMPORT_RECEIPT.json).
-One actual1.875s at20:37:07UTC,83fullnine-message trajectories/85241events.
+One actual1.875s at 20:37:07UTC,83fullnine-message trajectories/85241events.
 EveryD0(i)=i+rho uses ALL82nonzero cuts, exceedingN27/30/31/34;rho66 also
 forcescut0 atc1. All332inventory/rho possibilities are precluded;64657eligible
 crib opportunities NOT EXECUTED. Zero cribchecks/maps/keys/outputs/reading/
 ordinarychecks/numericreplays/caps. Four fresh nonaffine knowncuttable partial
-controls compared48identified actions,774gaps and183762literalstatecells;
+controls compared48identified actions,774gaps and 183762literalstatecells;
 separatecomplete-table control earns0actualshortcribcomplete-key credit.
 Root verified26raw/eightdecodedmanifestpins, source/snapshot/AST,83support
 rows and emptycribtrial/map/outputstreams;16generatedfiles ignored. Heldsource
@@ -2444,13 +2460,13 @@ Selected08 COMPLETED NOTHING: unrestricted injective cuts in rotate/pull3.
 [ACCOUNTING](../results/tier1_rotate_cut_deck_cribs_20261012/ACCOUNTING.json),
 [manifest](../results/tier1_rotate_cut_deck_cribs_20261012/MANIFEST.json),
 [root import](../results/tier1_rotate_cut_deck_cribs_20261012/IMPORT_RECEIPT.json).
-One actual2.5s at20:37:49UTC;747resetstreams/85241literal-closedformevent
+One actual2.5s at 20:37:49UTC;747resetstreams/85241literal-closedformevent
 checks. Everyinterior cut is3^-t*(y_t-y_(t-1)); independentofrho, its union
 is exactly1..82. All332inventory/rho supportchecks fail:328excess+4forcedzero
 (rho66). 64657eligible cribopportunities are PRECLUDED,0actualcribchecks.
 Zero compatiblemaps/keys/outputs/reading/ordinarychecks/numericreplay/caps.
 Four fresh nonaffine knowncuttable partialcontrols passed202continuation/state
-checks,332all83selectors,36boundaries and4separatefulltable encoder/inverses;
+checks,332all83selectors,36boundaries and 4separatefulltable encoder/inverses;
 actualshortcribcomplete-key credit0. Pre-control construction logging/quoting
 errors were corrected before controls/canonicalaccess; IMPLEMENTATION records
 those epochs. Sourceheld31350B/SHAf43e55d38ffe30cd226418e3edb67f61fb554f9222a599a72daf6d0ff299c0de.
@@ -2465,10 +2481,10 @@ Expected: exact crib equality patterns permit a consistent partialD0, joint
 opening maps agree and identified continuation text reads coherently. Test:
 40,411 normalized source/v classes (exactscale gauge represents3,313,702
 cutparameter tuples), then sameinventory/v G24/G20 partialmap joins and
-known-card continuation until firstunknown card. State COMPLETED UNCLEAR forsinglemaps; nojointkey and0substantiveplaintext. [Exact upfront plan/ownership/allowlist](ARBITRARY_INITIAL_DECK_PLAN_20261012.md).
+known-card continuation until firstunknown card. State COMPLETED UNCLEAR forsinglemaps; nojointkey and 0substantiveplaintext. [Exact upfront plan/ownership/allowlist](ARBITRARY_INITIAL_DECK_PLAN_20261012.md).
 No arbitrary initial cards are filled: jointcribs leave>=39slots unknown.
 Unknown card means STOP beforeupdate, unlike the ciphertext-forced state gaps
-in07/08. Read-only preflight math controls have0 implementation/actual credit.
+in 07/08. Read-only preflight math controls have0 implementation/actual credit.
 Old ordered-deck and fixedASCII-cut negatives do not transfer. No fitted
 unknown-key solver or recovery-gate completion is claimed.
 
@@ -2485,7 +2501,7 @@ old code execution, children/reviewer/Git or broad search. This considers the
 already known distinctc0 framing assumption, not a new alphabet/statistic.
 
 October13 continuation is PROGRESS: source09's completed actual packet was
-validated/imported and all71nonempty conditional strings genuinely read.
+validated/imported and all 71nonempty conditional strings genuinely read.
 Primarycheckpoint87a85bb was pushed/clean before this integration; activegoal
 is unsolved. Clock15:21UTC confirmed theOct14 18:45:18UTC cap is not reached.
 
@@ -2495,34 +2511,34 @@ Selected09 COMPLETED: arbitrary initialD0, affine cuts, commonpull3.
 [root import](../results/tier1_arbitrary_initial_deck_cribs_20261012/IMPORT_RECEIPT.json),
 [parent reading](../results/tier1_arbitrary_initial_deck_cribs_20261012/PARENT_READING.json).
 One actual1.421s startedOct12 20:53:21UTC. All65520valid-v/source classes
-include25109unsupported and40411supported;39034patterncontradictions and
+include25109unsupported and 40411supported;39034patterncontradictions and
 1377singlepartialmaps. Of2093035nominal supported two-group joins,2090889
 were precluded by individualpatterns; ALL2146executed merges conflicted.
 Zerojointcompatible key. This quantifies ANY initial83-card permutation for
 this exact affinecut/commonpull3/smallinventory/312crib/framing model; no
 common key fits a catalog crib for both groups. It does not exclude other
 cribs, banks or initializations. 12393conditional inverse-prefix checks stop
-11454times atunknownD0 and939times atinvalid knownstate.313maps haveknown
+11454times atunknownD0 and 939times atinvalid knownstate.313 maps haveknown
 contradictions;1064remainunderidentified. No fullkey/fullmessage/body checks.
 Twelve15event header-prefix checks passed; they are conditional, not plaintext.
 
-Four NEW nonaffine partial-deck fixtures and56controls passed on finalsource.
+Four NEW nonaffine partial-deck fixtures and 56controls passed on finalsource.
 A pre-canonical oracle-state alias failure was fixed by copying saved states;
 failedsource/receipt preserved. SAMEfourfixtures rechecked, not8/blindtests.
 Sourceheld31386B/SHA85703c90cbbcf78066e888e183f2e1b2af0e38e87687335b7475da963c215d8f.
 Root verified20raw/eightdecoded manifestpins, source/snapshot/AST and saved
 class/join/map/outputcounts;10generatedfiles ignored. Zero root actualreruns.
-AllP00002..P00072 (71strings/181characters, longest9) were fully displayed
+AllP00002..P00072 (71strings/181 characters, longest9) were fully displayed
 and read after replacing a truncated first display. No coherent additional
 passage. LUMIKKI/TONTTU and other readable prefixes reproduce input-title
 fragments on another sharedstart, not independent decipherment. Producer
 RESULT/READING_HANDOFF remain unchanged atdisplay/read0; parentreceipt records
 actualreading71. Classification: NOTHING forpair-catalog fit/readabletext,
-UNCLEAR forunderidentified single-map completions. NoSIGNAL/Tier2/mapentry.
+UNCLEAR forunderidentified single-map completions. NoSIGNAL/Tier 2/mapentry.
 
 Nonce-head-swap framing preflight COMPLETED withoutactualinput: identical
 plaintext/fixedactions under swapbase0/r(c0) must avoid original0 andgroup
-nonce positions in sharedprefixes, so their prefixmaps are a SUBSET of09's
+nonce positions in sharedprefixes, so their prefixmaps are a SUBSET of 09's
 common-base maps. Therefore09's exact two-group catalog contradictions also
 preclude this framing at the sameinventory/v/cuts/bank/crib scope; no new
 occurrence test or nonce position search is warranted. No new actual credit,
@@ -2565,20 +2581,20 @@ missing; source/control/preparation were validated, not rerun. Both orders
 use q+v nonzero cuts/swap0j/pull3^(q+1), with arbitraryD0 and scale gauge.
 80822supportedclasses=77967patterncontradictions+2855singlepartialfits.
 All4745executed two-group merges conflicted;0joint/complete keys.25695
-conditional prefix reencrypt checks,0full/bodychecks.615maps force invalid
-knownstate;2240remainunderidentified. EightNEW partial-deck fixtures and118
+conditional prefix reencrypt checks,0 full/bodychecks.615 maps force invalid
+knownstate;2240remainunderidentified. EightNEW partial-deck fixtures and 118
 controls passed before oneactual. Sourceheld34973B/SHA8fcfeacf2623254b5c8785bb97e0d7983243d324462c4a2bcfbb612931ad12be.
 Root verified17raw/eightdecoded manifestentries, source/snapshot/AST and
 all class/join/map/outputcounts; ninegenerated files ignored. No root rerun.
-AllP00002..P00139 (138strings/384characters, longest9) were fully displayed
+AllP00002..P00139 (138strings/384 characters, longest9) were fully displayed
 and read. No coherent continuation; named/title fragments echo supplied
 openings on other shared starts. Producerread/display0 records preserved;
-parentreceipt recordsactualread138. NoSIGNAL/Tier2/mapentry.
+parentreceipt recordsactualread138. NoSIGNAL/Tier 2/mapentry.
 
-| Tier1 family/key pair | Expectation and test | Exact result/status |
+| Tier 1 family/key pair | Expectation and test | Exact result/status |
 | --- | --- | --- |
-| Arbitrary-D0 XGAK power bank / CANONICAL action order | Crib derives partial initial cards underq+v, bank3^(q+1), c0metadata/c1reset/header15carry; join both source groups and read known-card continuations. | 1425singlefits, all2481joins conflict;304known-invalid/1121underidentified. **NOTHING** forpaired-catalog key orreadabletext; **UNCLEAR** forsingle completions. Actualv/cardassignments are in hashed generatedPARTIAL_MAPS. |
-| Same family / literalLUMIKKI stableunique action order | Same membership/framing and attack; one supplied word reorders BOTH selection and bank ranks. | 1430singlefits, all2264joins conflict;311known-invalid/1119underidentified. **NOTHING** forpaired-catalog key orreadabletext; **UNCLEAR** forsingle completions. No developer key/case choice verified. |
+| Arbitrary-D0 XGAK power bank / CANONICAL action order | Crib derives partial initial cards underq+v, bank3^(q+1), c0metadata/c1reset/header15carry; join both source groups and read known-card continuations. | 1425singlefits, all 2481joins conflict;304known-invalid/1121underidentified. **NOTHING** forpaired-catalog key orreadabletext; **UNCLEAR** forsingle completions. Actualv/cardassignments are in hashed generatedPARTIAL_MAPS. |
+| Same family / literalLUMIKKI stableunique action order | Same membership/framing and attack; one supplied word reorders BOTH selection and bank ranks. | 1430singlefits, all 2264joins conflict;311known-invalid/1119underidentified. **NOTHING** forpaired-catalog key orreadabletext; **UNCLEAR** forsingle completions. No developer key/case choice verified. |
 
 Selected11 COMPLETED NOTHING: arbitraryD0 rotatefullj/pull3 with canonical
 small-letter cuts p+v. Hypothesis: a rotation/counter state rather than swap
@@ -2591,9 +2607,9 @@ One actual run,16.947 seconds; four fresh partial-deck controls passed393
 checks before launch.40411 supported classes=39033 pattern contradictions+
 1378 single partial maps.2093035 nominal paired classes=2090917 individually
 precluded+2118 executed merges, all conflicting. Gap-aware continuation
-propagation makes all1378 maps KNOWN_INVALID,0 valid underidentified maps.
-12402 full gap traces and20339 conditional run checks preserve64698 identified
-slots,14528 invalid mapped edges,1197879 unknown-card gaps and138101 unknown-
+propagation makes all 1378 maps KNOWN_INVALID,0 valid underidentified maps.
+12402 full gap traces and 20339 conditional run checks preserve64698 identified
+slots,14528 invalid mapped edges,1197879 unknown-card gaps and 138101 unknown-
 entry gaps.0 coordinates filled,0 full/body ordinary checks or candidate
 fragments/displays. Both reading files are exactly empty, verified by root;
 0 human reading credit is appropriate. The traces of invalid maps stay archived.
@@ -2618,18 +2634,18 @@ consistent shared openings and readable universal continuation identities.
 Test: homogeneous row reduction of repeated-card crib constraints, explicit
 inequalities and unused actions, then fully forced continuation letters only.
 Status: COMPLETED UNCLEAR, no SIGNAL.779 supported singles
-and40795 supported joint crib/inventory pairs. No completion optimizer or key
+and 40795 supported joint crib/inventory pairs. No completion optimizer or key
 filling. [Upfront assumptions, ownership and allowlist](ARBITRARY_LETTER_CUTS_PLAN_20261013.md).
 Read-only algebra/preflight is not a control run, result or exclusion.
 
 12 result: one actual run69.156 seconds. Singles:777 higher-dimensional
-UNKNOWN systems and2 forced-card collisions. Joint pairs:223 precluded by
+UNKNOWN systems and 2 forced-card collisions. Joint pairs:223 precluded by
 single certificates;40572 actually row-reduced, comprising5529 forced-zero
-cuts,34293 forced-equal letter cuts,562 forced-card collisions and188 UNKNOWN
+cuts,34293 forced-equal letter cuts,562 forced-card collisions and 188 UNKNOWN
 systems. All965 unique surviving systems remain higher-dimensional; observed
 dimensions3..14 (joint3..11), no one-dimensional compatibility certificate.
 There is no completed cut table/deck or certified nine-message compatibility.
-8685 message trace receipts cover991055 events and86379 universal identities;
+8685 message trace receipts cover991055 events and 86379 universal identities;
 none of these965 maps forces a known edge contradiction. These are conditional
 symbolic checks,0 ordinary full-message re-encryptions or guessed entries.
 All280 reading items/1668 characters were displayed completely in two batches
@@ -2642,8 +2658,8 @@ PASS27 controls used four new partial fixtures; pre-answer PASS21/source/
 preparation bytes were preserved when explicit marker, joint and RREF controls
 and a single-read loader were added. Same four fixtures rechecked, not eight,
 and no blind/full-key recovery gate claimed. No source/science changes after
-the sole launch. Root verified19 raw entries plusmanifest and8 decoded pins;
-all12 generated paths ignored. Executed43500B sourceSHA256
+the sole launch. Root verified19 raw entries plusmanifest and 8 decoded pins;
+all 12 generated paths ignored. Executed43500B sourceSHA256
 02662f32d0490bf99915fee84a8536e5f9de5a76857bbd9cbe97354379b9128d;
 manifestSHA256b1dba637cf5a396f4c9ea0101ede2583b3ff2a917968fe361047c03fe8d5c23a.
 [RESULT](../results/tier1_arbitrary_letter_cuts_20261013/RESULT.json),
@@ -2654,7 +2670,7 @@ root verified the helper regenerates the historical bytes without reading
 canonical input or executing an earlier scientific source. No binary additions.
 AuxiliarymanifestSHA2567eb292d48fbe296d2e0e7b12041bcc9da4e5de12f6851e32a5da464ce9a4257f.
 Historical pre-answer audit artifacts remain preserved;
-the source and original RESULT bytes stay immutable. No Tier2/map promotion.
+the source and original RESULT bytes stay immutable. No Tier 2/map promotion.
 
 Selected13: unshuffled additive-wheel crib baseline, arbitrary D0 and arbitrary
 injective nonzero small-letter cuts. Hypothesis: cumulative letter counts,
@@ -2670,13 +2686,13 @@ alphabet/source/framing/action assumptions; its stopped optimizer and failed
 13 actual: one run27.719 seconds; four new partial fixtures/PASS27 before
 launch.779 singles=216 card collisions+2 zero-cut certificates+561 UNKNOWN.
 40795 paired opportunities=19994 single preclusions+20801 executed systems:
-5098 zero cuts,15474 equal-letter cuts,198 card collisions and31 UNKNOWN.
+5098 zero cuts,15474 equal-letter cuts,198 card collisions and 31 UNKNOWN.
 All592 surviving models have observed dimension>1; simultaneous feasibility
 is unproved.5328 trace receipts/607984 events include47923 universal letter
-identities,441831 unknown-card gaps,94565 unknown-entry gaps and23665 unknown
+identities,441831 unknown-card gaps,94565 unknown-entry gaps and 23665 unknown
 actions, no forced-zero continuation edges. No missing entries were filled,
 complete action/deck keys or ordinary full-message credit.
-Root genuinely read all306 items/1482 characters in two complete batches.
+Root genuinely read all 306 items/1482 characters in two complete batches.
 231 have supplied-source echo origins (3459 occurrences);75 other items
 are at most2 characters (1292 occurrences). No substantive continuation.
 [RESULT](../results/tier1_unshuffled_deck_cribs_20261013/RESULT.json),
@@ -2684,7 +2700,7 @@ are at most2 characters (1292 occurrences). No substantive continuation.
 [reading receipt](../results/tier1_unshuffled_deck_cribs_20261013/PARENT_READING.json).
 Executed47756B sourceSHA2562aef22c4657f9e29c2a7dd59fb4d390c817d52751e9d0d92c39480b11f02ae54;
 manifestSHA256fecf00696b6bc6065472affabff3fe0fea43bab5a17c3777b5bd51e7479e9e10.
-Root verified16raw/7decoded pins and9ignored generated paths,0canonical
+Root verified16raw/7decoded pins and 9ignored generated paths,0canonical
 reads/scientific reruns. The recipe has no old ignored audit prerequisites.
 Closure/UNKNOWN applies to current sources, inventories, actions and framing;
 this is not a wheel-family exclusion or reopening its fitted optimizer.
@@ -2720,7 +2736,7 @@ Screen14 receipts: [RESULT](../results/tier1_keyword_inverse_deck_20261013/RESUL
 contradictions;16944 shared-member checks. First two symbols fit analytically;
 no surviving keys, aliases, outputs, readings or continuation re-encryption.
 PASS28 controls used four NEW known complete fixtures;0blind fitted-gate credit.
-Root verified14raw/7decoded pins and8ignored generated paths; no scientific
+Root verified14raw/7decoded pins and 8ignored generated paths; no scientific
 rerun or canonical access. Source35360B/SHA256
 7ab60fe52afdeb423e64e981b1b17b8593c75cb697b15f514aaf23e3efeddba5;
 manifestSHA256aa0f96f72e2569babe83279fda5088911e2d932712d2568376536506661f9490.
@@ -2739,7 +2755,7 @@ retains source provenance; old bytes stay intact. [Upfront rules/ownership/input
 No new operator/word search, arbitrary completion or stopped solver reopening.
 
 Screen15 source-only preparation:239 unique body-start prefixes (134G24,
-105G20),73 aliases; all312 source rows/760 origins retained. Eligibility is
+105G20),73 aliases; all 312 source rows/760 origins retained. Eligibility is
 171/222/179/230;7648 nominal=956 unsupportedword+976 unsupportedcrib+5716
 complete-effective-key pairs. Zero canonical access at this milestone.
 
@@ -2789,7 +2805,7 @@ e2b6dee2f9d8a5b75d16012047422c2d8284084a3272f873fcff74f01371dee5
 moved intact undergenerated; scientific function ASTs unchanged. [Epoch note](../results/tier1_header_bootstrap_deck_20261013/PACKAGING_NOTE.json).
 Finalsource43309B/SHAbf660f409e6f1de2a647dca1cbd901c4eb6f583d00025affd67ede38affed6b3;
 manifestSHA28a86f4619e8a2500f096ad1baf727872cdba9f3c84ca32b863abdd19e33be5e.
-Root verified29raw/11decodedpins and21ignored generatedpaths;0scientific reruns.
+Root verified29raw/11decodedpins and 21ignored generatedpaths;0scientific reruns.
 
 Completed16 evidence: [RESULT](../results/tier1_codepoint_inverse_deck_20261013/RESULT.json),
 [manifest](../results/tier1_codepoint_inverse_deck_20261013/MANIFEST.json),
@@ -2806,8 +2822,8 @@ Each screen read canonical input physicallyonce; no retries/caps/v sweeps.
 Only exact declared alphabets/books/action/source/framing tuples are closed.
 
 October14 continuation15:37UTC: previous turn PROGRESS (completed/imported15
-and16); all current primary source/result/raw/decoded pins and saved status
-counts reverified without rerunning science. Prior read-only17 handle is now
+and 16); all current primary source/result/raw/decoded pins and saved status
+counts reverified without rerunning science. Prior read-only 17 handle is now
 missing and left no scientific result. New read-only seeded_deck_preflight
 owns no files, uses only exact named current notes/map and the three source
 TEXT files listed in its task. No scientific run is being restarted.
@@ -2840,14 +2856,14 @@ Completed17: [RESULT](../results/tier1_seeded_inverse_deck_20261014/RESULT.json)
 [root import](../results/tier1_seeded_inverse_deck_20261014/IMPORT_RECEIPT.json),
 [reading](../results/tier1_seeded_inverse_deck_20261014/PARENT_READING.json).
 All6416 eligible complete candidates contradict;1232unsupported gives7648
-saved rows;19248shared-member checks.0current/prior15 rotation aliases; no
+saved rows;19248 shared-member checks.0current/prior15 rotation aliases; no
 skipped/retried/capped science.288header replays/4320events supply0text/key
 credit; rho recovery/aliases0. Four NEW known effective-key fixtures PASS36,
 no blind fitted-gate credit. Header/body state, selected-rule relabel covariance,
 no-repeat boundaries and exact CRC/removal/terminalstate controls passed.
 Source51624B/SHA9b16b9f37c5ddd7831624eb5fb6672558cf5d12c7a81e1cd1be48b3dcc309f6b;
 manifestSHA722bbed025c31753c8dade6a13575cb8329982906d2ff386d2670c7d51d10dfa.
-Root verified28raw/8decodedpins and17ignoredgenerated paths; zero canonical
+Root verified28raw/8decodedpins and 17ignoredgenerated paths; zero canonical
 access or science reruns. Empty key/output/readings arrays verified;0reading
 credit. The inherited prose seed range typo was corrected in a [separate note](../results/tier1_seeded_inverse_deck_20261014/REPRODUCE_CORRECTION.md);
 original REPRO/source/RESULT preserved; actual fixtures1700..1703 unchanged.
@@ -2859,12 +2875,12 @@ another literal supplies the book. Expected: a whole body crib fits and coherent
 uncribbed FI/EN follows. Test:1168 new source-ID ordered books,936736 eligible
 pairs/179872unsupported/1116608nominal; stream compact trials, checkeverymember
 and allnine surviving complete decoders. **COMPLETED NOTHING**,sole60.032s actual. Eight tested
-books excluded with0new credit; source-only1176 seedbytes/CRC/PM/cyclic-book
+books excluded with 0new credit; source-only 1176 seedbytes/CRC/PM/cyclic-book
 classes are distinct. All1201 alias metadata forms match the exact byte rule.
 [Exact owner/inputs/assumptions](SEEDED_DICTIONARY_DECK_PLAN_20261014.md).
 Source packet765762B/SHA40e8bdd6b3aa404a1572742406e338d33f36b93cee3d68448582afd95568b835;
 Origin referencecounts are307spellIDs,389materials,144biomes,728
-tablet-word refs,12wholequote refs and8starters; overlapping, not candidatecounts.
+tablet-word refs,12wholequote refs and 8starters; overlapping, not candidatecounts.
 Each literal/sourceID gets a compact row plus shared keyed assumptions registry.
 No native-RNG/novel-family claim, hash/seed/spelling menu, hidden completion or
 unknown-key solver. Four NEW known fixtures required before sole actual.
@@ -2875,14 +2891,14 @@ Completed18: [RESULT](../results/tier1_seeded_dictionary_deck_20261014/RESULT.js
 [root import](../results/tier1_seeded_dictionary_deck_20261014/IMPORT_RECEIPT.json),
 [reading](../results/tier1_seeded_dictionary_deck_20261014/PARENT_READING.json).
 All936736 eligible complete candidates contradict;179872unsupported gives
-1116608 streamed rows, all1168 new books completed.2810208member checks;
+1116608 streamed rows, all 1168 new books completed.2810208member checks;
 10512opaqueheader replays/157680events give0text/key evidence. Prior8 books
 excluded/0newcredit. Every literal has802contradictions/154unsupported. Four
 NEW known expanded-source fixtures PASS37; no blind recoverygate credit.
 Source52163B/SHA24e52b13e83c0b9f5b5dc792459e1e702e0b640e12a2ea3473c4b7793b24b1f6;
 manifestSHA0dc2f8c29fba0309a8be4593f099daf9d0dfeb9edd225c6333433e1a5528a052.
 Root streamed allrows, verified exact key/inventory/crib Cartesian order and
-all1168 literal status counts,26raw/10decodedpins/14ignoredpaths. EmptyKEYS/
+all 1168 literal status counts,26raw/10decodedpins/14ignoredpaths. EmptyKEYS/
 OUTPUTS/READINGS streams verified;0reading credit. No source/RESULT/REPRO edits,
 science rerun or additional canonical read. Trialgz10403865B/decoded422927734B
 staysignored; compact table427084B. [Saved-receipt finalization](../results/tier1_seeded_dictionary_deck_20261014/FINALIZATION.json)
@@ -2916,7 +2932,7 @@ access. Executed source and RESULT remain unchanged. Source46806B/SHA
 872a36c34135616d04c60bcdb3f23a8342fc2d62042b83d2c31eb2f641b7e156;
 RESULT2642B/SHA c4687224f0941e66778656b4051e99f55e9f533e7347c7c8881914653dc0d6e5.
 Root verified 38 raw/9 decoded pins, all transfer rows in Cartesian order,
-1176 literal summaries, all126 actual rows and empty streams;24 generated paths
+1176 literal summaries, all 126 actual rows and empty streams;24 generated paths
 ignored. No root canonical reads or scientific reruns. Only this book/order/
 source-opening/operator/frame tuple is closed; no general deck-family exclusion,
 source repair, new83-character catalog, developer provenance or SIGNAL claim.
@@ -3000,7 +3016,7 @@ validation; producer stops for actual reading handoff if completekeys survive.
 
 The proposed full83-cycle top-swap/leftrotate1 model was cancelled prelaunch:
 for returngapd<83, required readrank83-d. The known cropped first-eight orbit
-receipt already requires76 such ranks, more than34. Reuse only the internal
+receipt already requires76 such ranks, more than 34. Reuse only the internal
 gap<83 lower bound, not its separate forbidden-anchor0/gap83 statement.
 No new actual/crib/decryption count or wholedeck exclusion. The fixed-hold
 interior82-cycle follow-up is likewise precluded by notes/CYCLE82.md: arbitrary
@@ -3011,7 +3027,7 @@ hold multiplicativepull3/two41-cycle slice, now selected after exact preflight.
 
 Selected small-alphabet screen02: fixedhold0,initialD0(i)=i+rho; letterrankp
 selectsj=s*p+u mod83,s!=0 and allvalidletterj!=0. EmitD[j],swapjwith0,then
-newD[i]=work[3*i mod83]. Literal3fixed (three-eye theme hypothesis only), not
+newD[i]=work[3*i mod83]. Literal3 fixed (three-eye theme hypothesis only), not
 a fitted/free multiplier menu; onehold+two41-cycles. Previousoutputstays0,
 forbidden to allletters, so adjacent text outputs cannot repeat. Forrho0..82,
 observedct yields selectedj sequence uniquely. First two distinct crib ranks
@@ -3019,7 +3035,7 @@ derive s,u; check every knownslot/groupmember, then decode allnine/inverse
 selectedrank. c0metadata/commonreset/c1t0/header15carry/no bodyreset as01.
 Unknown/outside alphabet ranks stayinvalid; ordinarytextreencryption separate
 from extended numericrank-roundtrip. Hypothesis: forced completeletteractions
-yieldcoherentuncribbedFI/EN. StateCOMPLETED NOTHING:0keys/outputs; details below.
+yieldcoherentuncribbedFI/EN. StateCOMPLETED NOTHING:0 keys/outputs; details below.
 
 Geometry owns scripts/tier1_small_fixedhold3_cribs.py and its namedresultdir
 in its existing isolatedWT. Exactallowlist primaryAGENTS/SOLVE_GOAL/IDEAS/
@@ -3027,7 +3043,7 @@ CRIB_ATTACK_PLAN/SMALL_ALPHABET_DECK_PLAN_20261012/research-map;
 notes/CYCLE82.md;results/tier1_keyword_shared_swap_deck_20261011/
 {INPUTS,RESULT}.json;results/joint_deck_construction_v1/{ORBIT_PROTOCOL,
 ORBIT_RESULT}.json;newsmallpacket{COMPACT_PREFIXES,ALPHABETS,RESULT,INPUTS,
-MANIFEST}.json. Canonicaldata/derived/messages.json onlyafter4fresh exact
+MANIFEST}.json. Canonicaldata/derived/messages.json onlyafter4 fresh exact
 key/fulltext controls,literal independent swap/pull/inverse checks, all-letter
 admissibility/nonhold/no-repeat,rankgaps/corruption/invalid/framing/carry.
 Oneabout-houractual; finalsourceheldunchanged. Rootlaunchafterpacketvalidation.
@@ -3041,7 +3057,7 @@ Small screen01 has finishedNOTHING (one0.890s actual, finalpackageverified and
 imported):562 supported crib/inventory combinations x81 a2..82 branches
 =45,522 complete branches:16,629 inadmissible keys,28,893 crib contradictions,
 0fits/gaps/caps/keys/outputs/reads.314 unsupported combinations never tested;
-a1 contributes only562 prior static-width preclusions/0newcredit. No branch
+a1 contributes only 562 prior static-width preclusions/0newcredit. No branch
 fits its first group member, so no all-member candidate survives to further
 checks. Identical prefixes under commonreset/frame add no independent
 confirmation. The exact newletteralphabet/action/source tuples are closed;
@@ -3054,7 +3070,7 @@ Evidence: [result](../results/tier1_small_affine_deck_cribs_20261012/run/final/R
 Heldsource31483B/SHA326c16c43dfd39e0be1259df63fba8154021fe3b41b26591c9b3b8ac3d764b19;
 51finalcontrols/4exactkeys+fulltexts,1canonicalread,0scienceverificationreruns.
 Rootverified14rawmanifestentries/sourceAST+snapshot/uncompressedgzip pins/count
-identities, not another experimental run. Producercompact11files/24137B,
+identities, not another experimental run. Producercompact11 files/24137B,
 4ignoredgenerated571793B;rootIMPORTreceipt adds1. Earlierprecanonical parser/
 shell epochs remain locally preserved with one compact IMPLEMENTATION note.
 
@@ -3068,7 +3084,7 @@ a sufficient identification method: consistentrank<5 remainsUNKNOWN, never
 filled/excluded. Inconsistentliftedconstraintscontradicttheclass. Fullkey
 inverse retains invalidalphabet ranks; invalidextendedgain0 leavesunreachable
 UNKNOWNtail. Hypothesis: letter-dependentmultipliers rescue coherent text
-through completeforcedactions. StateCOMPLETED:0keys/reads;8rank gaps UNKNOWN below.
+through completeforcedactions. StateCOMPLETED:0 keys/reads;8rank gaps UNKNOWN below.
 
 Codebooks owns scripts/tier1_small_letter_affine_deck_cribs.py and its named
 resultdir in its existing isolatedWT. ExactallowlistprimaryAGENTS/SOLVE_GOAL/
@@ -3086,7 +3102,7 @@ newsource/book/frame/menu. SameOct14harddeadline. UnderidentifiedrowskeepUNKNOWN
 
 ## October 12 small-alphabet batch checkpoint
 
-Four Tier1 screens are complete and imported. The source packet contains
+Four Tier 1 screens are complete and imported. The source packet contains
 219 unique group/phrase hypotheses, with 99/145/130/188 eligible for the fixed
 EN27/FI30/EN31/FI34 inventories. Each model therefore examined 562 supported
 combinations and skipped 314 unsupported ones. These are work counts, not
@@ -3094,14 +3110,14 @@ independent evidence: the same ciphertext and overlapping cribs are reused.
 
 | Idea / hypothesis | Expected observation and test | Result |
 | --- | --- | --- |
-| 01: a common affine position multiplier and letter-affine cuts encode the opening. D0=i+rho; T_p(i)=a*i+s*p+u; right-compose then read0. | Two later distinct crib letters identify s,u for each a=2..82; c1 identifies rho. Check all remaining known positions and read any complete key. | NOTHING:562 supported pairs,45,522 actual parameter branches;16,629 inadmissible and28,893 contradictory.0 keys/gaps/outputs. a1 is prior-only. |
+| 01: a common affine position multiplier and letter-affine cuts encode the opening. D0=i+rho; T_p(i)=a*i+s*p+u; right-compose then read0. | Two later distinct crib letters identify s,u for each a=2..82; c1 identifies rho. Check all remaining known positions and read any complete key. | NOTHING:562 supported pairs,45,522 actual parameter branches;16,629 inadmissible and 28,893 contradictory.0 keys/gaps/outputs. a1 is prior-only. |
 | 02: fixed-hold top swap followed by literal pull3 encodes the opening. D0=i+rho; j=s*p+u; emitD[j],swap0/j,pull3*i. | For each rho, observed cards force read positions; two letters identify s,u and the whole crib agrees. | NOTHING:46,646 actual branches;29,201 contradictions,16,883 nonhold violations,562 zero-slope violations.0 keys/gaps/outputs. |
 | 03: each letter controls an affine multiplier and cut. T_p(i)=(r*p+v)*i+(s*p+u),r,s nonzero; same initial deck and read timing as01. | Full lifted linear constraints have rank5, satisfy w=rq/z=vq, identify all five key parameters and predict coherent text. | NOTHING for identified keys, UNCLEAR for gaps:546 inconsistent systems,8 nonlinear-lift contradictions,8 consistent rank4 UNKNOWN.0 keys/outputs;562 supported pairs. |
-| 04: each letter selects its own pull3 power after the held-card swap. j=s*p+u; swap0/j,then pull3^(p+1)*i. | Known crib letters force every bank update;83 rho branches derive complete s,u keys and the continuation reads coherently. | NOTHING:46,646 actual branches;17,445 inadmissible and29,201 contradictory.0 keys/gaps/outputs. |
+| 04: each letter selects its own pull3 power after the held-card swap. j=s*p+u; swap0/j,then pull3^(p+1)*i. | Known crib letters force every bank update;83 rho branches derive complete s,u keys and the continuation reads coherently. | NOTHING:46,646 actual branches;17,445 inadmissible and 29,201 contradictory.0 keys/gaps/outputs. |
 
 All four use literal uppercase small-inventory ranks, unchanged source text,
 c0 as opaque metadata, c1 as event0, a common ordered initial deck with rho,
-and15 text header events carried into the body. Each declares nonzero valid
+and 15 text header events carried into the body. Each declares nonzero valid
 letter actions to prevent adjacent text repeats. No model explains the opaque
 marker boundary, flatness, mod101 or developer source choice. Negatives close
 only these model/inventory/crib/key-rule/framing combinations; arbitrary initial
@@ -3164,7 +3180,7 @@ Five source controls preceded one compile;560 source/case references retained,
 Next preflights, not actual attempts: geometry recommends the single literal
 LUMIKKI-keyed letter order P_K=stableunique(LUMIKKI+P) for the power-bank rule.
 Same inventory membership; q=index_P_K(letter) supplies both affine read
-position and3^(q+1) power. This is an explicit keyword action rule, not another
+position and 3^(q+1) power. This is an explicit keyword action rule, not another
 83-character plaintext set. It is nonaffine in canonical letter ranks and
 outside old keyword Unicode-sort/SHA256 banks/reset/frame recipes. SAMPO and
 KOLMISILMA are reserves only; no expanded keyword campaign or ordering menu
@@ -3173,9 +3189,9 @@ has been selected. Canonical04 is closed, not the new literal-word rule.
 Codebooks audited exact historical grimm_opening_cribs_20261011/
 {COMPACT_PREFIXES,RESULT}.json and the new small packet, with no raw book or
 Eye access. Existing whole-paragraph-uppercase witnesses give93 new group/
-phrase prefixes (G24=47,G20=46),all24/20 long,0 exact aliases against219.
+phrase prefixes (G24=47,G20=46),all 24/20 long,0 exact aliases against219.
 Small-inventory eligibility is27/70/36/84, allnew. A union would contain312
-cribs and126/215/166/272 eligible pairs. Compiler/provenance validation is
+cribs and 126/215/166/272 eligible pairs. Compiler/provenance validation is
 pending: the compact stores only prefixes. The named full public witness
 generated/PARAGRAPHS.json is346211B/SHA
 bdaea70084842b46fe13b21ed5e8b432f024eeaaa31c453c1b7f9f53188a3c5d;
@@ -3189,24 +3205,24 @@ or reading credit is counted. Space-first/ordinal expansions are deferred.
 October12 Finnish literary crib screens completed, after one source compilation.
 The fixed alphabet catalog, source selection and declared cipher equations were
 unchanged during the actual runs. Four meaningful known-key/fulltext controls
-preceded each single canonical run. This remains Tier1: no freeze, independent
+preceded each single canonical run. This remains Tier 1: no freeze, independent
 review, fitted-key solver, statistical/null menu or research-map entry.
 
 | Hypothesis / complete assumptions | Expected observation / test | Result and numerical line |
 | --- | --- | --- |
-| Full83 fixed P; known B=indices_P(stableunique(LUMIKKI+P)), S inverse; plus lag1 plaintext-autokey, first p0=S(c1)-k, later p_t=S(c_(t+1))-p_(t-1); derive entire scalar k from first known char. c0 opaque, c1event0, header15 state carry, common reset; all330 unchanged FI literary24/20 hypotheses. | Remaining crib agrees; same complete primer yields coherent uncribbed allnine text. | **NOTHING**:9,900 nominal =5,808 unsupported +1,812 source-only ABA/AAA preclusions +2,280 new complete-prefix contradictions.37,704 known constraints/35,424 after identification;0 keys/gaps/caps/prior-negative reuses/outputs/reads. [Result](../results/tier1_finnish_quagmire_plain_autokey83_20261012/RESULT.json). |
+| Full83 fixed P; known B=indices_P(stableunique(LUMIKKI+P)), S inverse; plus lag1 plaintext-autokey, first p0=S(c1)-k, later p_t=S(c_(t+1))-p_(t-1); derive entire scalar k from first known char. c0 opaque, c1event0, header15 state carry, common reset; all 330 unchanged FI literary24/20 hypotheses. | Remaining crib agrees; same complete primer yields coherent uncribbed allnine text. | **NOTHING**:9,900 nominal =5,808 unsupported +1,812 source-only ABA/AAA preclusions +2,280 new complete-prefix contradictions.37,704 known constraints/35,424 after identification;0 keys/gaps/caps/prior-negative reuses/outputs/reads. [Result](../results/tier1_finnish_quagmire_plain_autokey83_20261012/RESULT.json). |
 | QuagmireIII-style83; same fixed P/B/S, known key permutation applied to both character coordinates: c=B[(S(index_P(char))+K[tmod7])mod83]. Derive seven residues fromfirstseven, test allremaining; inverse rank=B[(S(c)-K[tmod7])mod83]. Same FI packet/forward c0metadata/c1phase0/header15carry/common reset. | Complete K7 predicts readable text beyond crib; shorter inputs retain missing slots. | **NOTHING for complete keys; UNCLEAR for short sources**:9,900 nominal =5,808 unsupported +120 zero-Eye source-short UNKNOWN +3,972 actual checks.3,852 contradictions +120 complete Lumikki/LUMIKKI title fits, all exactly7 chars/0 post-identification constraints.120 unique keys,1,080 full/header/body ordinary checks and genuinely read texts/123,240chars,0 coherent/0unread. [Result](../results/tier1_finnish_quagmire_iii83_20261012/RESULT.json),[reading](../results/tier1_finnish_quagmire_iii83_20261012/READING.json). |
 
 The120 compatible titles are constructions: seven known pairs set seven free
 residues. Identical group openings add no independent key confirmation. Every
 uncribbed prediction was then read and failed the substantive language criterion;
-no readable decryption or Tier2 SIGNAL resulted. The separate120 Tonttu/TONTTU
+no readable decryption or Tier 2 SIGNAL resulted. The separate120 Tonttu/TONTTU
 six-character cases leave slot6 unknown. They were classified before Eye access,
 with no partial residual derivation, filling or decoding credit. No broader
 family or unknown-book exclusion follows.
 
-The source packet retained50 Finnish Grimm titles and50 Finnish runos;400
-origins become330 hypotheses. Its200 new title hypotheses and130 historical
+The source packet retained50 Finnish Grimm titles and 50 Finnish runos;400
+origins become330 hypotheses. Its200 new title hypotheses and 130 historical
 KOC aliases describe source novelty only; both new cipher models still require
 actual testing of their selected tuples. The1,812 ABA/AAA source preclusions
 follow analytically from adjacent plaintext equality at distance2 and consume
@@ -3227,7 +3243,7 @@ outputs without another scientific run.
 III controls: four fresh exact K7/fulltexts,581 independent character/seven-
 phase inversions,11 boundary lengths and selected missing-slot/primitive1or7/
 identity/cross-P/carry/reset/corruption/parser guards. Its modest fullmap audit
-made549 old phase-family comparisons,29 single-phase relations and0 whole-family
+made549 old phase-family comparisons,29 single-phase relations and 0 whole-family
 aliases; these are source-only bookkeeping, not Eye checks or family exclusions.
 45,000 distinct post-identification constraints were checked; shared-member
 repetitions count no new evidence. Source36,911B/rawSHA
@@ -3240,17 +3256,17 @@ before controls/canonical access; no failed prototype source hash/snapshot was
 captured or reconstructed. The final executed source/control evidence is preserved.
 A Unicode display pipeline was corrected before reading credit; root/geometry then
 read full texts directly in UTF8. Root's initial truncated QIII0001 schema peek
-earned0 reading credit. Geometry read0001..0060 and root0061..0120: each60keys/
-540texts/61,620chars, together all120keys/1,080texts/123,240chars. The raw OUTPUTS
+earned0 reading credit. Geometry read0001..0060 and root0061..0120: each 60 keys/
+540texts/61,620chars, together all 120 keys/1,080texts/123,240chars. The raw OUTPUTS
 SHA06f77ec75aa8d1558ef8f693543a97a75978115790e27245ed5ee58f7146173b
-and nine perkey fullUTF8 hashes bind both coverages. Isolated eye in0069/west2
+and nine perkey fullUTF8 hashes bind both coverages. Isolated eye in 0069/west2
 is not coherent language and earns0 SIGNAL. This is shared primary reading,
 not an independent semantic review or blind validation.
 
 III producer11 compact files431,610B inclmanifest7,906B/rawSHA
 88d5c09d5da7305845548afa0c1a1648838f6acd8708eb5609d009cd51610d1e;
-29 generated3,781,021B ignored. Root verified/imported all39 manifest entries,
-source snapshot/AST and1,080 read/display/output UTF8 bindings without rerun.
+29 generated3,781,021B ignored. Root verified/imported all 39 manifest entries,
+source snapshot/AST and 1,080 read/display/output UTF8 bindings without rerun.
 Producer receipts remain byte-exact; root IMPORT_RECEIPTs pin originals. All40
 new generated paths across source/engines are ignored. Frozen alphabet registry
 and historical inputs/results remain untouched.
@@ -3273,9 +3289,9 @@ manual reading remains separate. [Source compiler](../scripts/prepare_finnish_li
 No download/login, external post, new thread or stopped recovery campaign.
 
 October12 Finnish literary source packet completed: READY_SOURCE_ONLY.
-All50 A14-normalized titles and50 explicitFinnish/PG7000 runos retained:
+All50 A14-normalized titles and 50 explicitFinnish/PG7000 runos retained:
 400 origin instances become330 exact group/text hypotheses, comprising200
-new title hypotheses and130 already-known KOC hypotheses;70 internalalias
+new title hypotheses and 130 already-known KOC hypotheses;70 internalalias
 instances. Allfour strict extension/restriction relations concern old KOC
 aliases,0 newtitles. Source-only fixed30 support counts are4,092 total pairs/
 2,584 new-title pairs; this earns0 cipher/key/decryption/reading/alphabet
@@ -3289,8 +3305,8 @@ source-selection change. Packet427,705B/rawSHA
 883091598f006a8076da8c0d80a4df45f18e2481bc7cbd9f8ac01cc8e0df8719.
 Producer10 compact files496,626B inclusive2,433B MANIFEST/rawSHA
 e0ffde22be79a641dc224283684c9a9ee3e66559c0768a0272b448c6852ad9d0;
-four generated52,479B ignored. Root verified/imported all13 manifest entries,
-source snapshot/AST,330 distinctprefix hashes and400 explicitFI origins,
+four generated52,479B ignored. Root verified/imported all 13 manifest entries,
+source snapshot/AST,330 distinctprefix hashes and 400 explicitFI origins,
 without recompile or Eye access. IMPORT_RECEIPT pins originals and records
 coverage. SOURCE_TITLES retains completeoriginal/uppercase variants once;
 full KOC origin records remain once ignored, linked by exact oldrecord pins.
@@ -3317,7 +3333,7 @@ code execution, new puzzle corpus, source payload or external post.
 
 October12 selected two Finnish literary crib attacks, before computation:
 Both use fixed P83-001..030 unchanged and the selected FI-only literary packet
-(all50 existing Finnish Kalevala runo origins plus all50 A14-normalized Grimm
+(all 50 existing Finnish Kalevala runo origins plus all 50 A14-normalized Grimm
 titles, original/separate uppercase, exact source-start24/20 groups). C is
 stableunique(LUMIKKI+P), B[j]=index_P(C[j]), S=B inverse. C is a known cipher
 key permutation, not a repaired/new plaintext inventory. Literal LUMIKKI
@@ -3329,13 +3345,13 @@ extra book/word, lag/sign, fitted-key solver or scoring menu.
 | Selected model / complete key | Expected observation / test | Pending state |
 | --- | --- | --- |
 | Keyword-output plus lag1 plaintext-autokey: p=index_P(char); y0=B[(p0+k)mod83]; later y_t=B[(p_t+p_(t-1))mod83]. Derive k=S(c1)-rank_P(crib0); inverse p0=S(c1)-k, laterp_t=S(c_(t+1))-p_(t-1). | Supported nonempty crib identifies entire scalar primer; every remaining crib event agrees; coherent uncribbed text under same primer across allnine. | COMPLETED NOTHING:2,280 actual contradictions;1,812 zero-Eye ABA/AAA preclusions;0 keys/outputs. Plus/lag1 unchanged. |
-| Quagmire-III-style periodic substitution: y=B[(S(p)+K[tmod7])mod83], inversep=B[(S(y)-K[tmod7])mod83]. Derive h_t=S(c_(t+1))-S(rank_P(crib_t)); firstseven identify complete K7, remaining h repeat. | Complete seven-residue key predicts uncribbed text. | COMPLETED NOTHING for complete keys/UNCLEAR for120 short sources:120 exactly7 title fits;all1,080 texts read,0coherent. Missing slots remain UNKNOWN. |
+| Quagmire-III-style periodic substitution: y=B[(S(p)+K[tmod7])mod83], inversep=B[(S(y)-K[tmod7])mod83]. Derive h_t=S(c_(t+1))-S(rank_P(crib_t)); firstseven identify complete K7, remaining h repeat. | Complete seven-residue key predicts uncribbed text. | COMPLETED NOTHING for complete keys/UNCLEAR for120 short sources:120 exactly7 title fits;all 1,080 texts read,0coherent. Missing slots remain UNKNOWN. |
 
 Hashes owns only scripts/tier1_finnish_quagmire_plain_autokey83.py and
 results/tier1_finnish_quagmire_plain_autokey83_20261012/ in attached hashesWT.
 Geometry owns only scripts/tier1_finnish_quagmire_iii83.py and
 results/tier1_finnish_quagmire_iii83_20261012/ in attached geometryWT.
-Each about-hour deterministic Tier1 screen, one actual canonical read/run,
+Each about-hour deterministic Tier 1 screen, one actual canonical read/run,
 meaningful four fresh exact-key/fulltext controls plus independent character
 book/inverse, boundaries/wrap/corruption/unsupported/metadata/reset/headercarry.
 Autokey controls verify primer error persists with alternating sign and ABA/AAA
@@ -3384,8 +3400,8 @@ no guessed language or broader corpus. The selected compilation is unchanged.
 October12 selected source preparation, before source compilation:
 Codebooks owns only scripts/prepare_finnish_literary_cribs.py and
 results/finnish_literary_cribs_20261012/ in its attached isolated codebooks
-worktree. Select all50 A14 normalized Finnish Grimm titles (complete_title_list
-ordinal/title) and all50 Finnish runo openings already in the KOC packet.
+worktree. Select all 50 A14 normalized Finnish Grimm titles (complete_title_list
+ordinal/title) and all 50 Finnish runo openings already in the KOC packet.
 Preserve inherited A14 enumeration/wrap/finalpresentationstop normalization;
 call them A14-normalized titles, not verbatim TOC. Original source and separately
 NFC-uppercase-NFC title variants use source-start min24/min20. Existing KOC
@@ -3423,7 +3439,7 @@ no lag/sign/word menu, actual key or decoder access yet.
 Codebooks may additionally read fairy_titles INPUTS/RESULT, grimm_opening_cribs
 INPUTS/RESULT and fairy_titles generated/FETCH.json, all with the exact dated
 paths in its task message. This is a source locator/selection/provenance check,
-not a pg45046 content read. Proposed all50 complete Finnish Grimm contents
+not a pg45046 content read. Proposed all 50 complete Finnish Grimm contents
 titles as original/separate uppercase G24/G20 starting prefixes; titles were
 historically fingerprints/keys, while prose paragraphs were cribs. Existing
 cached corpus needs no new download/login. No assumption of developer source
@@ -3456,7 +3472,7 @@ source/canonical access and ran the actual corpus exactly once.
 
 | Hypothesis and full tuple | Expected observation / test | Result and numbers |
 | --- | --- | --- |
-| Hutton2; full83 ordinary ranks; exact P book D=0..82; unknown complete K4, phase0 at c16; all16 header labels opaque; Sampo original/uppercase source-start9/5. Derive k=y-x-2-D[0] before swap, identify all four slots, require recurrence. | Remaining one/five crib constraints agree; complete key decrypts coherent uncribbed bodies. | **NOTHING**: 240 nominal =128 unsupported +112 contradictions. 784 event constraints,336 after key identification. 0 missing/capped/compatible keys, bodies, reencryption/read counts or header credit. [Result](../results/tier1_sampo_periodic_hutton83_20261012/RESULT.json). |
+| Hutton2; full83 ordinary ranks; exact P book D=0..82; unknown complete K4, phase0 at c16; all 16 header labels opaque; Sampo original/uppercase source-start9/5. Derive k=y-x-2-D[0] before swap, identify all four slots, require recurrence. | Remaining one/five crib constraints agree; complete key decrypts coherent uncribbed bodies. | **NOTHING**: 240 nominal =128 unsupported +112 contradictions. 784 event constraints,336 after key identification. 0 missing/capped/compatible keys, bodies, reencryption/read counts or header credit. [Result](../results/tier1_sampo_periodic_hutton83_20261012/RESULT.json). |
 | Cyclic ciphertext-autokey; full83, exactcase Work-derived B and inverse Q; q_next=q_prev+rank_P(p)+1 mod83; c16 fresh common theta, header0..15 opaque; same source-start9/5. theta=Q(c16)-rank_P(firstcribchar)-1; later suffix P[(Q(c_t)-Q(c_previous)-1)mod83]. Rank82 ordinary zero step. | First character identifies primer; check entire crib and read every primer-independent body, even if no crib fits. | **NOTHING**: 240 nominal =128 unsupported +112 contradictions;0 keys/gaps/caps/repeat preclusions/prior reuses. 270 generated, ordinarily suffix-reencrypted, displayed and genuinely read bodies;26,490 known suffix characters,270 UNKNOWN first characters;0 coherent/full-body outputs/header credit. [Result](../results/tier1_sampo_work_cyclic83_20261012/RESULT.json). |
 
 The eight source hypotheses retain56 origins;48 internal source aliases receive
@@ -3475,7 +3491,7 @@ remained unchanged after controls/access. Ten compact receipts31,780B plus
 manifest6,748B;26 generated files ignored. Root verified/imported raw bytes
 and empty key/output artifacts without rerunning the experiment.
 
-Work controls: four fresh exact theta/fulltexts;206,670 independent all30
+Work controls: four fresh exact theta/fulltexts;206,670 independent all 30
 first-symbol/primer cases;2,490 zero-step/inverse/suffix sequences;660 boundary
 cases and selected corruption/preclusion/metadata/reset-carry checks. A source-
 only alias audit made7,320 comparisons against244 prior supported books/identity:
@@ -3495,7 +3511,7 @@ Current47-screen accounting:8,757,444 nominal =3,221,776 newly eligible
 +4,149 source-only repeat preclusions. New eligible outcomes =3,220,989
 contradictions/no-book matches +45 a0 outside declared family +630 unidentified
 periodic-affine tuples +4 incomplete coordinate fits +108 prior complete fits.
-The last108 fits gave972 full outputs, all read/0 coherent. The extra270
+The last 108 fits gave972 full outputs, all read/0 coherent. The extra270
 conditional readings raise actual conditional coverage to3,240; generation,
 reencryption and reading are distinct counts, not additional crib checks.
 No new full-message decryption or fresh holdout claim.
@@ -3505,7 +3521,7 @@ entry and source snapshot, without a scientific rerun. The Work package has
 11 compact files including manifest/143,176B plus9 ignored generated files/
 195,202B. Its manifest is3,939B/raw SHA256
 e12c372ca413e77ee60f069a26af108f82dc6efa556d090ca63cd32c8f8fddb7.
-Root additionally bound all270 reading IDs/UTF8 hashes to the generated bodies
+Root additionally bound all 270 reading IDs/UTF8 hashes to the generated bodies
 and untruncated display records; this validates receipt coverage, not an
 independent semantic review. Both root IMPORT_RECEIPTs pin producer manifests
 and original compacts. All35 newly imported generated paths are ignored in
@@ -3526,10 +3542,10 @@ claim. Only the declarations below are selected, no period/case/word menu.
 The fixed14 memberships/30 orders remain immutable. Worktrees are attached
 and current primary Git lists all three at detached5c771f0; no WT repair needed.
 
-| Hypothesis / assumptions | Expected observation | Tier1 state |
+| Hypothesis / assumptions | Expected observation | Tier 1 state |
 | --- | --- | --- |
 | Hutton2 with initial numeric bookD=0..82 (exactP characters), unknown complete four-residue periodic keyK. s=2+K[t mod4]+D[0], outputD[(D.index(p)+s)mod83], then swap input/output positions. c0..15 opaque, resetbook/phase0 atc16, all Sampo original/uppercase9/5 prefixes. | Firstfour known pairs deriveK and the remainingone/five constraints agree; same key yields coherent uncribbed bodies. | COMPLETED NOTHING:112 eligible contradictions/128 unsupported;0 keys or outputs. Work motivates period4, not a literal key spelling. |
-| Cyclic full83 autokey: B=indices_P(stableunique(Work+P)), Q=B inverse; q_t=q_prev+index_P(p_t)+1 mod83, emitB[q_t]. Exact literal caseWork, onebook, c0..15 metadata/bodyreset with commontheta; Sampo9/5 prefixes. | First body char derives theta; later suffixes, independenttheta, are coherent across nine bodies. | COMPLETED NOTHING:112 eligible contradictions/128 unsupported; all270 conditional bodies read,0 coherent. Existing affine keyword-wheel subcasea1/b82, not a new family. |
+| Cyclic full83 autokey: B=indices_P(stableunique(Work+P)), Q=B inverse; q_t=q_prev+index_P(p_t)+1 mod83, emitB[q_t]. Exact literal caseWork, onebook, c0..15 metadata/bodyreset with commontheta; Sampo9/5 prefixes. | First body char derives theta; later suffixes, independenttheta, are coherent across nine bodies. | COMPLETED NOTHING:112 eligible contradictions/128 unsupported; all 270 conditional bodies read,0 coherent. Existing affine keyword-wheel subcasea1/b82, not a new family. |
 
 Geometry owns scripts/tier1_sampo_periodic_hutton83.py and
 results/tier1_sampo_periodic_hutton83_20261012/ in its attached geometry WT.
@@ -3553,12 +3569,12 @@ p_t=P[(Q(c_(16+t))-Q(c_(15+t))-1)mod83]. Event0 stays UNKNOWN in conditional
 outputs. Ordinary suffix reencryption starts from observedQ(c16); actual
 complete hits also get all-nine full-body ordinary reencryption/reading.
 Rank82 is an ordinary zero step, never removed; later P[82] literal crib
-occurrences are source-only repeat preclusions with0 new Eye checks. Source-
+occurrences are source-only repeat preclusions with 0 new Eye checks. Source-
 only full-character-map audit compares old supported books/identity to target
 before running; reject finite-prefix alias arguments. Reset alone changes
 only event0, adding0 new suffix credit if an identical readout was completed.
 Before canonical: four fresh exacttheta/fulltexts, independent character-book
-construction/all30 firstsymbol/primer inverses, endpoints/rank82/empty/
+construction/all 30 firstsymbol/primer inverses, endpoints/rank82/empty/
 singleton/corruption, repeatpreclusion, metadata invariance, resetvsc15carry
 washout onlyevent0 and ordinary conditional suffix checks. All270 genuinely
 read IDs/hashes separate from generation/reencryption; isolated words do not
@@ -3584,7 +3600,7 @@ Steam/login/download, private/truth/scratch/broad search orrun_all. Rootowns
 main docs/import/Git; last context edits are complete before preparation.
 
 The primary browser route completed: exact observed author-thread filter has
-onlypages1..2 at40posts/page, nopage3link. Its visible PostHistory requires
+onlypages1..2 at 40posts/page, nopage3link. Its visible PostHistory requires
 registration/login and was stopped. Threepublic navigations,0newquotes or
 media/contact/posts. This doesnot resolve the old page3 route's identity or
 prove absenceof further statements. Recorded accessibleURLs/limits are added
@@ -3641,12 +3657,12 @@ The old failed method was the web-reader, not this author-link DOM route.
 October12 Sampo source / plaintext-gain / body-reset completion:
 All three packages completed. Source extraction was read-only and performed
 once; two cipher screens performed one actual run each, without retesting
-variants. No compatible crib key, output or SIGNAL; no Tier2 promotion or
+variants. No compatible crib key, output or SIGNAL; no Tier 2 promotion or
 research-map node. Registry/source historical bytes remain unchanged.
 
-| Hypothesis / complete assumptions | Expected observation | Tier1 result / numbers |
+| Hypothesis / complete assumptions | Expected observation | Tier 1 result / numbers |
 | --- | --- | --- |
-| The source-defined Sampo orb-count0..13 description namespace supplies new instruction openings. Every exact current en declaration, NFC original/separate uppercase full field; source-start24/20 prefixes, exact dedup/old598 comparison, fixed30 eligibility only. | New reproducible literal source hypotheses rather than guessed phrases. | READY SOURCE / UNCLEAR as an Eye clue:14/14 keys matched once,0 missing/duplicate/empty;56 origins yield8 unique new group/text prefixes and48 internal aliases,0 prior aliases/extensions/restrictions. All8 fit14 orders (112 pairs),0 cipher/key/reading credit. [Source note](SAMPO_DESCRIPTION_CRIBS_20261012.md),[packet](../results/sampo_description_cribs_20261012/COMPACT_PREFIXES.json),[result](../results/sampo_description_cribs_20261012/RESULT.json),[raw compact import pins](../results/sampo_description_cribs_20261012/IMPORT_RECEIPT.json). |
+| The source-defined Sampo orb-count0..13 description namespace supplies new instruction openings. Every exact current en declaration, NFC original/separate uppercase full field; source-start24/20 prefixes, exact dedup/old598 comparison, fixed30 eligibility only. | New reproducible literal source hypotheses rather than guessed phrases. | READY SOURCE / UNCLEAR as an Eye clue:14/14 keys matched once,0 missing/duplicate/empty;56 origins yield8 unique new group/text prefixes and 48 internal aliases,0 prior aliases/extensions/restrictions. All8 fit14 orders (112 pairs),0 cipher/key/reading credit. [Source note](SAMPO_DESCRIPTION_CRIBS_20261012.md),[packet](../results/sampo_description_cribs_20261012/COMPACT_PREFIXES.json),[result](../results/sampo_description_cribs_20261012/RESULT.json),[raw compact import pins](../results/sampo_description_cribs_20261012/IMPORT_RECEIPT.json). |
 | Plaintext-controlled affine gain: full fixed30 P ranks x, preceding plaintext u(reset0), y=g(a*u+b)*x+d overF83, g(0)=1 otherwise identity,a!=0. Complete(a,b,d) derived from rank3 generic rows plus every distinct-u exceptional zero-gain branch; exact598 prior cribs,c0metadata/c1event0/header15carry/common reset. | A complete key satisfies the entire known opening and predicts coherent uncribbed FI/EN. | NOTHING:17,940 nominal=10,846 unsupported/overcapacity+7,094 eligible whole-crib contradictions.95,337 internal branches are not independent hypotheses;0 gaps/caps/aliases/reuses/compatible keys/outputs/reads. [Result](../results/tier1_crib_plaintext_gain83_20261012/RESULT.json),[accounting](../results/tier1_crib_plaintext_gain83_20261012/ACCOUNTING.json),[manifest/commands](../results/tier1_crib_plaintext_gain83_20261012/MANIFEST.json). |
 | Existing Hutton2-style numeric83 rule, B=stableunique(indices_P(LUMIKKI),0..82), rotatedrho. At bodyt, s=2+index_P(LUMIKKI[t mod7])+D[0], emitD[(D.index(p)+s)mod83], swap input/output positions. Same fixed30; c0..15 opaque, fresh deck/keyclock0 atc16; ALL Sampo original/uppercase fullfields yield source-start9/5 group cribs. | First body character identifies complete rho; remaining source prefix agrees and the suffix is coherent. | NOTHING:240 nominal=128 unsupported+112 complete-prefix contradictions;784 event constraints/672 after identification.0 gaps/caps/negative reuses/whole-trial aliases/compatible keys or body outputs,0 generated/reencrypted/displayed/read bodies and header credit. [Final result](../results/tier1_sampo_body_hutton83_20261012/run/RESULT.json),[tuples](../results/tier1_sampo_body_hutton83_20261012/run/KEY_TRIAL_ROWS.md),[schema repair](../results/tier1_sampo_body_hutton83_20261012/SCHEMA_CORRECTION.json),[both epochs/manifest](../results/tier1_sampo_body_hutton83_20261012/MANIFEST.json). |
 
@@ -3655,7 +3671,7 @@ Current45-screen accounting:8,756,964 nominal =3,221,552 new eligible checks
 ineligible +4,149 source-only repeat preclusions. New eligible checks give
 3,220,765 contradictions/no book match,45 earlier a0 values outside the
 word-clock family,630 unidentified periodic-affine tuples,4 incomplete
-coordinate fits and108 earlier complete fits. This batch adds7,206 eligible
+coordinate fits and 108 earlier complete fits. This batch adds7,206 eligible
 contradictions; branchwork/source-origin aliases do not inflate these counts.
 All older972 full outputs/2,970 conditional bodies/522 endpoint partial strings
 were already read; this batch earns0 new reading credit. Counts are work,
@@ -3686,9 +3702,9 @@ Zero Eye/key checks and no full-CSV alphabet count rerun in source preparation.
 Gain source31,344 bytes/rawSHA256
 3f8f6b82f87df6b54d3af19be540d36e4c549a655f7bbdbad15a7a6c1f40ab4a,
 LF only, held unchanged after four fresh exact key/fulltext controls and
-canonical access.27,556 independent rank inversions and500 tiny-field branch
+canonical access.27,556 independent rank inversions and 500 tiny-field branch
 coverage cases pass.95,337 branches:7,094 generic augmented contradictions,
-37,383 exceptional-d contradictions,50,186 true-g contradictions and674
+37,383 exceptional-d contradictions,50,186 true-g contradictions and 674
 outside-a0 proposals. No free residues filled;0 unknown branches. Imported
 9 compact files including manifest35,034 bytes (producer's8 receipts excludes
 manifest),20 ignored generated members. Pins-only compact input references
@@ -3709,7 +3725,7 @@ pins/counts were correct; before any canonical/key computation the validator
 alone was repaired. Original CTRL/INPUTS/source remain verbatim at package
 root; final controls/prepare and ONE actual use run/.20 final checks revalidate
 the SAME four exact synthetic keys/fulltexts,206,670 first-symbol bijections,
-2,490 inverse/zero-shift sequences and360 length/wrap cases; no new blind suite
+2,490 inverse/zero-shift sequences and 360 length/wrap cases; no new blind suite
 is claimed. Corrected final source32,727 bytes/SHA256
 c2ef75cacc546ad1642298a53c654d2a65f4a10bb7bc51e0b565749ec26f4dad,
 LF/ASCII and unchanged after final controls/canonical. Imported15 compact
@@ -3718,7 +3734,7 @@ Raw gzip extents/hashes, both epochs, empty body output and one actual marker
 verified on import, without scientific rerun. The WT Git-ignore error was
 administrative; primary Git confirms every exact generated path ignored.
 The frozen9,190-byte preflight note is preserved with an exact Git attribute.
-Its first7,458 bytes match the initial epoch's note pin and are additionally
+Its first 7,458 bytes match the initial epoch's note pin and are additionally
 saved ignored/generated; the precompletion IDEAS snapshot is reused from the
 source packet. Root IMPORT_RECEIPT links these contexts without altering either
 producer manifest or replaying any scientific stage.
@@ -3740,7 +3756,7 @@ claim follows merely from having an invertible decoder.
 For each unchanged fixed30 P, x_t=index_P(p_t), y_t=c_(t+1), u_0=0 and
 u_t=x_(t-1). Define g(z)=z when z!=0, else1 over F83, and
 y_t=g(a*u_t+b)*x_t+d, a!=0. Inverse x_t=(y_t-d)/g(a*u_t+b), then update u.
-The complete key is(a,b,d), all83 characters retained. c0 is opaque metadata,
+The complete key is(a,b,d), all 83 characters retained. c0 is opaque metadata,
 c1 event0,15 decoded header positions carry the previous recovered rank into
 c16; common key/reset. Exact598 SOC/GEN/KOC/CASE/GRM group cribs unchanged.
 
@@ -3760,7 +3776,7 @@ Exact context/input list: main AGENTS/SOLVE_GOAL/IDEAS/map, CRIB_ATTACK_PLAN,
 DECRYPTION_ASSUMPTIONS/PLAINTEXT_ALPHABETS, original29/P030 ALPHABETS,
 SOC/KOC/GRM COMPACT_PREFIXES and CASE GUESSES. Canonical messages.json only
 after four fresh exact key/fulltext controls covering generic/reset/interior
-zero gain; independent all83 previous/current rank inversion; branch coverage,
+zero gain; independent all 83 previous/current rank inversion; branch coverage,
 rank gaps, P[0]/repeats, empty/singleton, a0, post-derivation corruption and
 header15carry/reset. No old module import/execution or additional source reads.
 Source unchanged after controls and canonical. One about-hour actual run;
@@ -3807,7 +3823,7 @@ expected1,538,604 bytes/rawSHA256
 original29/P030 ALPHABETS, SOC/KOC/GRM COMPACT_PREFIXES and CASE GUESSES.
 No Eye input or known-key computation is allowed for this source-only task.
 The verified selector uses MAX_ORB_NAMES13 and $itemdesc_mcguffin_, so all
-fourteen exact keys itemdesc_mcguffin_0..13 are selected. Names and14/33 do not
+fourteen exact keys itemdesc_mcguffin_0..13 are selected. Names and 14/33 do not
 belong to this selector. CSV key column unnamed first, en second; no Finnish
 translation. Hash mismatch stops rather than silently updating the source.
 
@@ -3816,8 +3832,8 @@ escape, whitespace and punctuation; NFC original and independently uppercase
 whole-field hypotheses. Only source-start prefixes min(length,24)/20 for the
 same G24/G20 frame; no phrases selected after inspection, concatenation, fill
 or unsupported-alphabet repairs. Dedup exact(group,text) preserving origins;
-compare to all598 existing hypotheses, record exact aliases/longer extensions
-and eligible fixed30 orders separately, with0 cipher-check credit. Meaningful
+compare to all 598 existing hypotheses, record exact aliases/longer extensions
+and eligible fixed30 orders separately, with 0 cipher-check credit. Meaningful
 CSV quoting/multiline/duplicate/empty/placeholder/NFC/control checks precede
 source extraction; no invented counts of plaintext character inventories.
 Compact source/packet/receipts/manifest plus ignored generated raw snapshots,
@@ -3848,21 +3864,21 @@ October12 prefix-reversal / alternating-wheel completion:
 Two authorized single actual runs finished with unchanged fixed30 alphabets,
 LUMIKKI books, c0metadata/c1event0/header15carry/common reset and exact598
 SOC/GEN/KOC/CASE/GRM group hypotheses. Neither recovered a complete crib key
-or coherent plaintext. These are Tier1 negatives only for their exact tuples;
-no Tier2 promotion or new research-map entry. Equal shared openings repeat
+or coherent plaintext. These are Tier 1 negatives only for their exact tuples;
+no Tier 2 promotion or new research-map entry. Equal shared openings repeat
 imposed constraints rather than independently confirm a crib.
 
-| Hypothesis / assumptions | Expected observation | Tier1 result / numbers |
+| Hypothesis / assumptions | Expected observation | Tier 1 result / numbers |
 | --- | --- | --- |
 | Direct83 inclusive rank-prefix reversal, C=stableunique(LUMIKKI+P), B=indices_P(C), D0[i]=B[(i+rho)mod83]. Emit D[r], flip positions0..r. Fixed30 P, rho from the first known event and later position-map constraints, c0metadata/c1text/header15carry/common reset, exact598 cribs. | One complete rho satisfies the whole crib and yields coherent uncribbed text. | NOTHING:17,940 nominal =10,846 unsupported/overcapacity +4,113 source-only repeat preclusions +2,981 new whole-crib contradictions.0 prior reuses/aliases/gaps/caps/complete keys/outputs/reading credit. [Result](../results/tier1_crib_prefix_reverse83_20261012/RESULT.json),[accounting](../results/tier1_crib_prefix_reverse83_20261012/ACCOUNTING.json),[source preclusions](../results/tier1_crib_prefix_reverse83_20261012/SOURCE_ONLY_PRECLUSIONS.json),[manifest/commands](../results/tier1_crib_prefix_reverse83_20261012/MANIFEST.json). |
-| Emit D[r], rotate selected card to0, reverse whole83 deck. Same fixed30/LUMIKKI/rho/crib/frame assumptions. Equivalently q_t=B.index(c_(t+1)), rho=q_0-p_0 and p_t=(-1)^t*(q_t-q_(t-1))-1 mod83 for t>=1. | Consistent complete crib key or coherent primer-independent body output. | NOTHING:17,940 nominal =10,846 unsupported/overcapacity +36 source-only repeat preclusions +7,058 new whole-crib contradictions.0 aliases/reuses/gaps/keys; all270 conditional bodies/26,760 characters generated, ordinarily reencrypted, displayed and read,0 coherent/0 unread. [Result](../results/tier1_crib_rotate_reverse83_20261012/RESULT.json),[reading IDs/hashes](../results/tier1_crib_rotate_reverse83_20261012/READING.json),[tuples](../results/tier1_crib_rotate_reverse83_20261012/KEY_TRIAL_ROWS.md),[fresh commands](../results/tier1_crib_rotate_reverse83_20261012/FRESH_REGEN.md). |
+| Emit D[r], rotate selected card to0, reverse whole83 deck. Same fixed30/LUMIKKI/rho/crib/frame assumptions. Equivalently q_t=B.index(c_(t+1)), rho=q_0-p_0 and p_t=(-1)^t*(q_t-q_(t-1))-1 mod83 for t>=1. | Consistent complete crib key or coherent primer-independent body output. | NOTHING:17,940 nominal =10,846 unsupported/overcapacity +36 source-only repeat preclusions +7,058 new whole-crib contradictions.0 aliases/reuses/gaps/keys; all 270 conditional bodies/26,760 characters generated, ordinarily reencrypted, displayed and read,0 coherent/0 unread. [Result](../results/tier1_crib_rotate_reverse83_20261012/RESULT.json),[reading IDs/hashes](../results/tier1_crib_rotate_reverse83_20261012/READING.json),[tuples](../results/tier1_crib_rotate_reverse83_20261012/KEY_TRIAL_ROWS.md),[fresh commands](../results/tier1_crib_rotate_reverse83_20261012/FRESH_REGEN.md). |
 | Exact October archive/cache lineage might identify authenticated new English game-text cribs. | A pinned loose localization source distinct from current tablet wording. | UNCLEAR:October15 lineage documented,3 downloaded files/60,108,600 bytes; exact loose CSV absent, no new phrase packet. Current93-symbol alphabet exclusion does not exclude its phrases as cribs. [Locator](OCTOBER_LOCALIZATION_ACCESS_20261012.md). |
 
 Checkpoint bf1d2e5 43-screen accounting:8,738,784 nominal =3,214,346 new eligible checks
 +15,465 historical negatives +56 current-run aliases +5,504,768 ineligible
 +4,149 new source-only repeat preclusions. New eligible checks give3,213,559
 contradictions/no book match,45 a0 values outside the word-clock family,630
-unidentified periodic-affine tuples,4 incomplete coordinate fits and108 older
+unidentified periodic-affine tuples,4 incomplete coordinate fits and 108 older
 complete fits. The batch adds10,039 new contradictions,0 complete keys or
 full outputs. Counts record work rather than independent evidence.
 
@@ -3872,11 +3888,11 @@ no-adjacent observation and earn0 new Eye checks. The entire83 alphabet stays
 present; first-character P[0] is not precluded because c0 is metadata. Four
 fresh exact rho/deck/fulltext controls passed before canonical access, plus
 206,670 first-symbol cases,2,490 involutions,300 inverse/edge sequences,1,200
-repeat-eligibility sequences,6,889 adjacency pairs and30 relabeling cases.
+repeat-eligibility sequences,6,889 adjacency pairs and 30 relabeling cases.
 All63,091 event constraints were checked,60,110 after identification.
 Source28,471 bytes/SHA256
 5a0a4f7f4d8acbdc93e99388b55bd03828e5c6125a3d7738514f4d9d3baa0fc3,
-LF only. Imported13 compact files including manifest (451,848 bytes) and21
+LF only. Imported13 compact files including manifest (451,848 bytes) and 21
 ignored generated members. The agent's12-file count excluded the manifest;
 root derives the inclusive count from actual package names. No experiment
 was rerun during integration.
@@ -3887,17 +3903,17 @@ does not exclude this full83/header15 tuple. The new formula removes rho
 after event0, so270 bodies can be read without a chosen opening. These are
 conditional bodies with unknown event0 retained, not complete-key outputs.
 Interior P[82] forces repeats;36 source-only preclusions earn0 Eye credit.
-Four fresh exact rho/fulltexts and48 checks passed before canonical access,
+Four fresh exact rho/fulltexts and 48 checks passed before canonical access,
 including6,889 rank/rotation cases, independent slicing/equations and parity,
 header carry, reset and corruption. All270 reading IDs have raw body hashes
 and separate ordinary conditional reencryption records. An accented Windows
 stdout display was re-rendered in UTF8 before those IDs were credited as
 read; no cipher/source/actual-run change. Source28,230 bytes/SHA256
 1feee395d9f6ae224f3689f1d3dcac9f31c12dd10436c43574babae99db9ffbe,
-LF only. Imported8 compact files including manifest (135,944 bytes) and5
+LF only. Imported8 compact files including manifest (135,944 bytes) and 5
 ignored generated members. All raw manifests, source snapshots/ASTs, empty
-key outputs and270 reading bindings checked on integration; no scientific
-rerun or independent Tier1 reviewer was added.
+key outputs and 270 reading bindings checked on integration; no scientific
+rerun or independent Tier 1 reviewer was added.
 
 The source locator used only named receipts/metadata. The initial guessed
 RESULT and loose CSV paths were absent; the REPORT-linked execution review
@@ -3915,16 +3931,16 @@ current fixed catalog/instructions/ledger/map and worktree attachments were
 rechecked. Source preparation and read-only model selection run independently
 of the one authorized crib implementation below.
 
-| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| Hypothesis / complete assumptions | Expected observation | Tier 1 test / state |
 | --- | --- | --- |
 | Direct83 rank-prefix reversal: fixed30 P, C=stableunique(LUMIKKI+P), B=indices_P(C), D0[i]=B[(i+rho)mod83]. Plaintext rank r emits D[r], then reverse positions0..r inclusive; rank0 is a no-op. c0metadata,c1event0,header15/deckcarry,common reset; unchanged598 SOC/GEN/KOC/CASE/GRM group cribs. | First known character derives the complete rho; every later position-map constraint agrees and uncribbed text is coherent. | COMPLETED NOTHING:2,981 new whole-crib contradictions/4,113 source-only repeat preclusions,0 complete keys. Preserve the full83 alphabet. |
-| Rotate selected card to0 then reverse the entire83 deck, using the same fixed catalog/LUMIKKI book and initial rotation. | A complete compact model supplies coherent uncribbed text. | COMPLETED NOTHING:7,058 new contradictions/36 source-only preclusions; all270 bodies read,0 coherent. |
+| Rotate selected card to0 then reverse the entire83 deck, using the same fixed catalog/LUMIKKI book and initial rotation. | A complete compact model supplies coherent uncribbed text. | COMPLETED NOTHING:7,058 new contradictions/36 source-only preclusions; all 270 bodies read,0 coherent. |
 | Pinned historical English game text may supply new opening cribs. | Authentic source/edition plus new literal lore/instruction prefixes distinct from existing598 hypotheses. | COMPLETED UNCLEAR:lineage identified, exact loose CSV absent from the three-file cache; no new cribs or download. |
 
 Prefix-reversal is the existing operation under a new fixed83/book/analytical-
 rotation/card-channel/framing tuple, not operation novelty. Its inverse finds
 r=currentD.index(y), outputs P[r], then performs the same flip. The known-rank
-position map pi gives rho=B.index(y)-pi[r] mod83. Every emitted card sits at0
+position map pi gives rho=B.index(y)-pi[r] mod83. Every emitted card sits at 0
 after the update: a subsequent plaintext P[0] forces a duplicate output,
 independently of the initial deck. A first-character P[0] does not invoke that
 claim because c0 is metadata. Record unsupported/capacity/repeat dispositions
@@ -3940,12 +3956,12 @@ DECRYPTION_ASSUMPTIONS/PLAINTEXT_ALPHABETS notes, original ALPHABETS plus P030,
 SOC/KOC/GRM COMPACT_PREFIXES and CASE GUESSES. Own legacy prefix-flip source
 and exact RESULT may be read for scope, not imported or executed. Canonical
 messages.json follows four fresh exact rho/fulltext controls, independent
-position/card inverse, all83 first-symbol identifications, rank0/82/involution,
+position/card inverse, all 83 first-symbol identifications, rank0/82/involution,
 repeated-selector/ABA, repeat-preclusion, reset/header15carry and corruption.
 Source unchanged after controls/canonical; complete hits get all-nine ordinary
 full/header/body reencryption then actual uncribbed reading, otherwise0 reading
 credit. About hour cap; caps/missing work UNKNOWN. No additional child agents,
-Tier1 freezes/reviews/map nodes, stats/scoring/nulls/optimizer, new source
+Tier 1 freezes/reviews/map nodes, stats/scoring/nulls/optimizer, new source
 fetch, broad/private/truth/scratch input, run_all or historical-code execution.
 Keep compact receipts/source, raw size/hash snapshots/manifests and fresh --out
 commands; bulk remains ignored/generated. Root owns main docs/import/Git.
@@ -3962,7 +3978,7 @@ plaintext ranks/body reset/frame and does not close this exact fixed83 tuple.
 For q_t=B.index(c_(t+1)), rho=q_0-p_0 and, at t>=1,
 p_t=(-1)^t*(q_t-q_(t-1))-1 mod83. Thus the rotation disappears after event0;
 all uncribbed characters can be read without an opening guess. Interior P[82]
-forces an adjacent ciphertext repeat, a source-only preclusion with0 new Eye
+forces an adjacent ciphertext repeat, a source-only preclusion with 0 new Eye
 credit. Preserve the full alphabet and separate these from unsupported cribs.
 This is an alternating coordinate-wheel screen, not a new unrestricted deck.
 
@@ -3971,11 +3987,11 @@ results/tier1_crib_rotate_reverse83_20261012/ in its attached hashes worktree.
 Use the same fixed30, LUMIKKI book, unchanged598 cribs and c0metadata/c1text/
 header15carry/common reset as above. Controls precede canonical: four fresh
 exact rho/fulltext recoveries; independent physical slicing vs equations,
-all83 ranks/rotations, inverse/reset/parity/header15carry/corruption,
+all 83 ranks/rotations, inverse/reset/parity/header15carry/corruption,
 rho disappearance, empty/singleton, rank82 repeats and first-symbol identity.
-The source stays unchanged after controls/access. Read all30x9=270
+The source stays unchanged after controls/access. Read all 30x9=270
 primer-independent bodies even if no crib fits, retaining exact alphabet/key
-assumptions and0 crib/plaintext credit for isolated fragments. Complete hits
+assumptions and 0 crib/plaintext credit for isolated fragments. Complete hits
 also get all-nine full/header/body ordinary reencryption and actual reading.
 Exact input/context allowlist matches geometry plus the two named proof notes;
 no old code import/execution or private/truth/broad inputs. One about-hour
@@ -4001,8 +4017,8 @@ download/login, media, raw/cache search or source-code execution. Any next
 concrete source path must be named and recorded before content access.
 
 October12 word-clock/cubic-wheel completion and primary-text access:
-Two authorized actual runs finished once, with unchanged source and0 complete
-crib hits, outputs or reading credit. No Tier2 promotion. Root imported only
+Two authorized actual runs finished once, with unchanged source and 0 complete
+crib hits, outputs or reading credit. No Tier 2 promotion. Root imported only
 exact owned paths, verified all raw manifests/source ASTs/executed snapshots,
 empty candidate counts and accounting, and kept every generated file ignored.
 No experiment was rerun on import. These negatives retain their recorded
@@ -4012,34 +4028,34 @@ Checkpoint ee32215 41-screen accounting:8,702,904 nominal =3,204,307 newly execu
 checks +15,465 historical negative reuses +56 current-run aliases +5,483,076
 ineligible. New checks give3,203,520 contradictions or no book match,45 keys
 outside the declared nonzero-step domain,630 unidentified periodic-affine
-cases,4 incomplete coordinate fits and108 earlier complete fits. All earlier
-972 full outputs were read with0 coherent text. This batch adds8,774 new tuples
+cases,4 incomplete coordinate fits and 108 earlier complete fits. All earlier
+972 full outputs were read with 0 coherent text. This batch adds8,774 new tuples
 (7,094 word-clock,1,680 cubic), including45 identification-only a0 failures;
 124 parent reuses add0 new credit. Counts record work, not independent evidence.
 
 Word-clock source31,762 bytes/raw SHA256
 6a82a8429e43cf5952d4a0789f2be34f880b06d52c5e14b7803850c108cc0807.
-11 compact files (469,004 bytes, including manifest) and24 ignored artifacts
-were imported. Four fresh exact a,b/fulltexts and2,490 character-inverse checks
-passed before canonical access. A source-only audit of all598 whole literal
+11 compact files (469,004 bytes, including manifest) and 24 ignored artifacts
+were imported. Four fresh exact a,b/fulltexts and 2,490 character-inverse checks
+passed before canonical access. A source-only audit of all 598 whole literal
 clocks found0 uniquely certified common degree1..5 recurrences for the clock
 and constant1; it yields0 parent preclusions and no general no-overlap claim
 for special keys or uncertified recurrence cases. Every first-two-symbol
 identification was checked (14,188 constraints). All7,049 nonzero-a whole
-cribs failed with135,307 post-identification checks;45 a0 derivations are
+cribs failed with 135,307 post-identification checks;45 a0 derivations are
 outside the family and received no whole-crib or plaintext credit. The exact
 terminal CRLF in executed source is preserved through a narrow Git attribute.
 
 Cubic source30,687 bytes/raw SHA256
 a0f70e550e63c5092dd1aa7bb8b206b16d6501e9bf0e1eef6275b8facf05dd84.
-8 compact files and4 ignored artifacts imported; all files are LF. Four fresh
-exact a,b/fulltexts and46 checks pass before canonical access. Source-only
+8 compact files and 4 ignored artifacts imported; all files are LF. Four fresh
+exact a,b/fulltexts and 46 checks pass before canonical access. Source-only
 full-map comparison found0 aliases to the214 supported older keyword books.
 Before controls/canonical, root identified the broader arbitrary-coordinate
 parent embedding R'=a*(c^3-66^3),B=b. Exact per-tuple parent receipts, added to
 the allowlist, supplied124 matching GEN negatives; the four G07/groupB partial
 fits stayed open and were among new cubic checks. The one run made10,264
-whole-gap overlap comparisons with no further preclusions and1,680 genuinely
+whole-gap overlap comparisons with no further preclusions and 1,680 genuinely
 new cubic checks, all contradictory. No source changes after actual access.
 The initial overlong Windows source-write command failed before any file or
 canonical access; small chunks completed the same script before controls.
@@ -4064,10 +4080,10 @@ completed new screens found0 keys. Current instructions, ledger, map and
 worktree attachments were checked before this batch. No stopped recovery
 solver, new plaintext alphabet or legacy82 key-only expansion is reopened.
 
-| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| Hypothesis / complete assumptions | Expected observation | Tier 1 test / state |
 | --- | --- | --- |
-| Space-word-clock83: C=stableunique(LUMIKKI+P) for each fixed30 P. Unknown a!=0,b; before emission u=w+r, y=index_P(C[(p+b+a*u)mod83]); after SPACE increment w/reset r, otherwise increment r. c0metadata,c1event0,header15/clockcarry, common reset. Exact unchanged598 SOC/GEN/KOC/CASE/GRM group cribs. | The first two residuals identify a,b; every later clock equation agrees and the unchanged key yields coherent uncribbed text. | NOTHING:7,049 whole-crib contradictions and45 uniquely derived a0 values outside the family;17,940 nominal/10,846 ineligible,0 priors/aliases/caps/keys/outputs/reads. Four fresh exact key/fulltext controls pass. [Result](../results/tier1_crib_word_clock83_20261012/RESULT.json),[accounting](../results/tier1_crib_word_clock83_20261012/ACCOUNTING.json),[overlap scope](../results/tier1_crib_word_clock83_20261012/OVERLAP.json). |
-| Fixed cubic-coordinate cyclic wheel: R(c)=c^3 mod83, inverse R^-1(q)=q^55 mod83. p[t]=a*(R(c[t+2])-R(c[t+1]))+b mod83,a!=0; fixed30 P, canonical labels, unchanged598 group cribs. c0metadata,c1 observed initial state,c2 first character,header14/bodycarry,common a,b/reset at observed c1. | Two distinct transformed gaps derive the complete a,b; remaining crib characters agree and the full decoder reads coherently with ordinary reencryption. | NOTHING:1,680 new eligible whole-crib checks contradict;124 exact parent negatives reused with0 new credit;17,940 nominal/16,136 ineligible.0 gaps/keys/outputs/reads. Four fresh exact keys/fulltexts and46 controls pass. [Result](../results/tier1_crib_cubic_wheel83_20261012/RESULT.json),[prior scope](../results/tier1_crib_cubic_wheel83_20261012/OVERLAP.json),[tuples](../results/tier1_crib_cubic_wheel83_20261012/KEY_TRIAL_ROWS.md). |
+| Space-word-clock83: C=stableunique(LUMIKKI+P) for each fixed30 P. Unknown a!=0,b; before emission u=w+r, y=index_P(C[(p+b+a*u)mod83]); after SPACE increment w/reset r, otherwise increment r. c0metadata,c1event0,header15/clockcarry, common reset. Exact unchanged598 SOC/GEN/KOC/CASE/GRM group cribs. | The first two residuals identify a,b; every later clock equation agrees and the unchanged key yields coherent uncribbed text. | NOTHING:7,049 whole-crib contradictions and 45 uniquely derived a0 values outside the family;17,940 nominal/10,846 ineligible,0 priors/aliases/caps/keys/outputs/reads. Four fresh exact key/fulltext controls pass. [Result](../results/tier1_crib_word_clock83_20261012/RESULT.json),[accounting](../results/tier1_crib_word_clock83_20261012/ACCOUNTING.json),[overlap scope](../results/tier1_crib_word_clock83_20261012/OVERLAP.json). |
+| Fixed cubic-coordinate cyclic wheel: R(c)=c^3 mod83, inverse R^-1(q)=q^55 mod83. p[t]=a*(R(c[t+2])-R(c[t+1]))+b mod83,a!=0; fixed30 P, canonical labels, unchanged598 group cribs. c0metadata,c1 observed initial state,c2 first character,header14/bodycarry,common a,b/reset at observed c1. | Two distinct transformed gaps derive the complete a,b; remaining crib characters agree and the full decoder reads coherently with ordinary reencryption. | NOTHING:1,680 new eligible whole-crib checks contradict;124 exact parent negatives reused with 0 new credit;17,940 nominal/16,136 ineligible.0 gaps/keys/outputs/reads. Four fresh exact keys/fulltexts and 46 controls pass. [Result](../results/tier1_crib_cubic_wheel83_20261012/RESULT.json),[prior scope](../results/tier1_crib_cubic_wheel83_20261012/OVERLAP.json),[tuples](../results/tier1_crib_cubic_wheel83_20261012/KEY_TRIAL_ROWS.md). |
 
 Word-clock is an own adaptation; historical Ragbaby author use/specification
 is unverified. Inverse recovers the character from the known prestate before
@@ -4078,11 +4094,11 @@ annihilators of the constant and crib clock can connect exact masks to the
 completed degree1..5 LFSR test, but only matching P/book/text/frame tuples get
 prior preclusions. CASE/GRM were absent from the original c1 LFSR packet.
 
-The cubic wheel uses a fixed permutation because gcd(3,82)=1 and3*55=1 mod82.
+The cubic wheel uses a fixed permutation because gcd(3,82)=1 and 3*55=1 mod82.
 Its state update is R(next)=R(previous)+(p-b)/a mod83. Common increments imply
 conditional fixed-substitution isomorphs between offset initial states through
 R^-1(R(label)+offset). Adjacent repeats occur only at plaintext P[b], which
-must be unused if this mechanism accounts for observed no repeats; all83
+must be unused if this mechanism accounts for observed no repeats; all 83
 characters remain in the inventory. There is no universal no-repeat guarantee.
 The exponent is an own compact coordinate hypothesis, no developer/thematic
 source claim or selection evidence. Earlier affine numerical wheels and fixed
@@ -4106,12 +4122,12 @@ RESULT/KEY_TRIAL_ROWS read-only. Cubic also may read the exact arbitrary-coordin
 parent results/tier1_crib_coordinate_cycles_20261011/RESULT.json and
 KEY_TRIAL_ROWS.md read-only for per-GEN statuses. Its embedding is
 R'=a*(c^3-66^3),B=b under the same c2 framing and fixed P; matching
-parent contradictions preclude that whole crib with0 new execution credit.
+parent contradictions preclude that whole crib with 0 new execution credit.
 The four old G07/groupB partial fits are not negatives. No parent rerun,
 unknown-coordinate completion or inferred aggregate status is authorized. Canonical messages.json follows four fresh
 complete-key/fulltext controls and independent inverses, reset/headercarry,
 empty/singleton/bounds/zero/gaps/corruption checks. Word-clock additionally
-checks unequal words and leading/repeated/trailing spaces; cubic checks all83
+checks unequal words and leading/repeated/trailing spaces; cubic checks all 83
 power inverses and translation conjugacy, constant-gap identification and
 inactive-repeat character. No imported/executed historical or downloaded code.
 
@@ -4121,7 +4137,7 @@ texts, rank gaps and witnesses. Only complete hits get all-nine full/header/
 body ordinary reencryption and actual uncribbed reading; no candidate gives0
 reading credit. No fresh blindness/all-nine independent validation. About one
 hour per screen, caps/missing work UNKNOWN. No new fetch, login, broad search,
-private/truth/scratch input, run_all, optimizer/scorer/null/p-value, Tier1
+private/truth/scratch input, run_all, optimizer/scorer/null/p-value, Tier 1
 freeze/review/research-map node or additional child reviewers. Compact receipts
 and source, ignored bulk with raw size/hash manifests and fresh --out commands.
 
@@ -4133,22 +4149,22 @@ was rerun on import. Root verified raw manifests, own-source ASTs, executed
 snapshots, exact source pins, accounting and empty candidate/output receipts;
 every copied generated file remains ignored. The tests close their full
 recorded alphabet/crib/key-rule/framing tuples, not whole cipher families.
-None qualifies for Tier2. All-nine shared openings reuse the same constraints.
+None qualifies for Tier 2. All-nine shared openings reuse the same constraints.
 
 At checkpoint fa389f1, cumulative39-screen accounting was8,667,024 nominal =3,195,533 newly executed eligible
 checks +15,341 historical negative reuses +56 current-run aliases +5,456,094
 ineligible. New eligible checks comprise3,194,791 contradictions or no matching
 book key,630 unidentified periodic-affine tuples,4 incomplete coordinate fits
-and108 earlier complete crib fits. Earlier972 full outputs were read with0
+and 108 earlier complete crib fits. Earlier972 full outputs were read with 0
 coherent text. This batch adds56,752 eligible checks:42,564 distinct book-version
-searches and7,094 each for the two other models. Gaussian's74,450 exception
+searches and 7,094 each for the two other models. Gaussian's74,450 exception
 branches are internal work, not74,450 extra independent hypotheses. Counts
 record workload and exact assumptions, not independent evidence or likelihood.
 
 Direct-card source24,414 bytes/raw SHA256
 f009c2c618ee5584f9f309b4c209865cd127c5f35ee4b5bfafb3b8a143c7ffc7;
 25 manifest entries plus manifest imported, including16 ignored generated.
-Fixed30 orders and598 unchanged group hypotheses were covered; all7,094 keys
+Fixed30 orders and 598 unchanged group hypotheses were covered; all 7,094 keys
 were contradictory proposals, not recovered keys. The four required controls,
 7,470 first-symbol/rank checks,6,889 adjacent-repeat equivalence checks and
 independent position/card inverses, relabeling/reset/carry/corruption pass.
@@ -4156,23 +4172,23 @@ No all-nine reencryption or reading credit is invented when no key survives.
 
 Running-book source31,919 bytes/raw SHA256
 f0a8e7534d66e42a8e9adf7ab1cf8523a8ee41a9d1682efcbaa51e2b25c8aaa6;
-10 compact receipts and37 ignored generated imported. Four fresh controls,
-36 synthetic nine-message-shape recoveries and83 inverse checks pass before
+10 compact receipts and 37 ignored generated imported. Four fresh controls,
+36 synthetic nine-message-shape recoveries and 83 inverse checks pass before
 canonical access. The complete normalized source offsets are zero-based
 Unicode character positions, including Gutenberg headers/footers. All42,564
 eligible searches found no literal key substring, so source-tail capacity,
 alias and candidate reading counts are0. The original12,188-byte interrupted
 source is preserved exactly. One source-only preparation guard failed before
-controls/canonical; correcting its capacity disposition preserved all598
+controls/canonical; correcting its capacity disposition preserved all 598
 literals, including G03's22/G04's21 characters. PREPARATION_HISTORY labels the
 failed-draft reconstruction post-event; it does not claim a contemporaneous
 hash. The earlier milestone's G03=21 was a reporting typo, not a phrase change.
 
 Gaussian source32,160 bytes/raw SHA256
 0c44e666d384d4118e0f29bad1b800568a3a2f691913a861ec6fdcc7c2b6519c;
-8 compact receipts/helper and5 ignored generated imported. All7,094 generic
-systems have augmented contradictions; all74,450 distinct exceptional A/B
-branches also fail. Base43 controls include4/4 exact keys/fulltexts and6,888
+8 compact receipts/helper and 5 ignored generated imported. All7,094 generic
+systems have augmented contradictions; all 74,450 distinct exceptional A/B
+branches also fail. Base43 controls include4/4 exact keys/fulltexts and 6,888
 nonzero norm/inverse cases. A separately scalar-generated positive generic
 rank2 and partial-corruption control was executed before canonical access,
 bringing the count to44 without editing the held main source. The compact
@@ -4191,7 +4207,7 @@ Portable fresh-output commands and dependencies are in each package's
 MANIFEST/FRESH_REGEN/REPRODUCE notes. The book screen requires the pinned
 local cached editions; BOOKS.json retains URLs, raw source pins and exact
 normalization. No installed/downloaded game or community source code runs.
-The prior word-clock design remains unexecuted, with0 new evidence credit.
+The prior word-clock design remains unexecuted, with 0 new evidence credit.
 
 October12 interruption recovery (14:48 UTC): the three original agent
 handles were first observed interrupted, then missing after an environment
@@ -4219,15 +4235,15 @@ constant/no-reset restrictions may overlap prior Quagmire/LFSR tests and need
 exact scope before any run. It is an own Ragbaby-inspired adaptation, no
 verified historical specification. This remains a design/backlog option with
 0 implementation, Eye access, key derivations or attempts, not a completed
-screen, SIGNAL or Tier1 independent result review. All read-only design tasks
+screen, SIGNAL or Tier 1 independent result review. All read-only design tasks
 used the exact named instruction/ledger/map/crib/alphabet notes and performed
 no Eye/key computations, experimental executions, source fetches or writes.
 
 October12 Gaussian-field feedback crib proposal, before computation:
 
-| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| Hypothesis / complete assumptions | Expected observation | Tier 1 test / state |
 | --- | --- | --- |
-| Ciphertext feedback on character pairs in F83[i], i^2=-1: X=p0+i*p1, Y=c0+i*c1, Y=g(Yprev+A)*X+B, g(z)=z unless z=0, then1. Unknown field keys A,B (four residues); fixed30 P, unchanged598 group cribs, canonical ciphertext coordinates. c0 metadata/c1 pairphase0, reset Yprev0, header15 splits a pair and carries into c16. Odd final singleton y=Norm(g(Yprev+A))*p+Re(B) mod83. | Full crib pairs identify complete A,B, the remaining known positions agree and full uncribbed text is coherent with exact ordinary reencryption. | NOTHING: all7,094 eligible generic systems and74,450 exceptional complete-key branches contradict;17,940 nominal/10,846 ineligible,0 rank gaps/hits/outputs/reads. Four fresh exact keys/fulltexts and44 controls pass. [Result](../results/tier1_crib_gaussian_feedback83_20261012/RESULT.json),[assumptions](../results/tier1_crib_gaussian_feedback83_20261012/ASSUMPTIONS.json),[tuples](../results/tier1_crib_gaussian_feedback83_20261012/KEY_TRIAL_ROWS.md). |
+| Ciphertext feedback on character pairs in F83[i], i^2=-1: X=p0+i*p1, Y=c0+i*c1, Y=g(Yprev+A)*X+B, g(z)=z unless z=0, then1. Unknown field keys A,B (four residues); fixed30 P, unchanged598 group cribs, canonical ciphertext coordinates. c0 metadata/c1 pairphase0, reset Yprev0, header15 splits a pair and carries into c16. Odd final singleton y=Norm(g(Yprev+A))*p+Re(B) mod83. | Full crib pairs identify complete A,B, the remaining known positions agree and full uncribbed text is coherent with exact ordinary reencryption. | NOTHING: all 7,094 eligible generic systems and 74,450 exceptional complete-key branches contradict;17,940 nominal/10,846 ineligible,0 rank gaps/hits/outputs/reads. Four fresh exact keys/fulltexts and 44 controls pass. [Result](../results/tier1_crib_gaussian_feedback83_20261012/RESULT.json),[assumptions](../results/tier1_crib_gaussian_feedback83_20261012/ASSUMPTIONS.json),[tuples](../results/tier1_crib_gaussian_feedback83_20261012/KEY_TRIAL_ROWS.md). |
 
 83 is prime and 3 mod4, so x^2+1 has no root in F83. Every nonzero Gaussian
 pair has nonzero norm a^2+b^2 mod83 and inverse (a,-b)/norm. This supplies a
@@ -4268,9 +4284,9 @@ No candidates gives zero reading credit. All-nine inputs already exposed.
 
 October12 distinct moving-deck crib screen, recorded before computation:
 
-| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| Hypothesis / complete assumptions | Expected observation | Tier 1 test / state |
 | --- | --- | --- |
-| Direct-card transpose-list83: P is one of the same fixed30 orders; C=stableunique(LUMIKKI+P), B[i]=index_P(C[i]), D0[i]=B[(i+rho)mod83]. Plaintext rank r emits D[r], then swaps positions r and r-1; rank0 does nothing. c0 metadata, c1 event0, header15/deckcarry, common reset. Exact unchanged598 SOC/GEN/KOC/CASE/GRM group cribs. | The first crib symbol identifies the complete rho; every later swap/label agrees and uncribbed text is readable under the same complete deck. | NOTHING: all7,094 eligible whole-crib rotation checks contradict;17,940 nominal/10,846 ineligible,0 aliases/reuses/gaps/keys/outputs/reads. All150,368 known-event constraints checked,143,274 after identification. Four fresh exact rho/deck/fulltext controls pass. [Result](../results/tier1_crib_transpose_cards83_20261012/RESULT.json),[accounting](../results/tier1_crib_transpose_cards83_20261012/ACCOUNTING.json),[tuples](../results/tier1_crib_transpose_cards83_20261012/KEY_TRIAL_ROWS.md). |
+| Direct-card transpose-list83: P is one of the same fixed30 orders; C=stableunique(LUMIKKI+P), B[i]=index_P(C[i]), D0[i]=B[(i+rho)mod83]. Plaintext rank r emits D[r], then swaps positions r and r-1; rank0 does nothing. c0 metadata, c1 event0, header15/deckcarry, common reset. Exact unchanged598 SOC/GEN/KOC/CASE/GRM group cribs. | The first crib symbol identifies the complete rho; every later swap/label agrees and uncribbed text is readable under the same complete deck. | NOTHING: all 7,094 eligible whole-crib rotation checks contradict;17,940 nominal/10,846 ineligible,0 aliases/reuses/gaps/keys/outputs/reads. All150,368 known-event constraints checked,143,274 after identification. Four fresh exact rho/deck/fulltext controls pass. [Result](../results/tier1_crib_transpose_cards83_20261012/RESULT.json),[accounting](../results/tier1_crib_transpose_cards83_20261012/ACCOUNTING.json),[tuples](../results/tier1_crib_transpose_cards83_20261012/KEY_TRIAL_ROWS.md). |
 
 Small-key owns only scripts/tier1_crib_transpose_cards83.py and
 results/tier1_crib_transpose_cards83_20261012/ in the attached geometry
@@ -4301,9 +4317,9 @@ and three completed crib attacks produced 0 compatible keys. Current main
 instructions and fixed input pins were rechecked before selecting this test.
 No stopped fitted solver or older 82-symbol key-only expansion is reopened.
 
-| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| Hypothesis / complete assumptions | Expected observation | Tier 1 test / state |
 | --- | --- | --- |
-| Direct83 running-book key: c[t]=(index_P(p[t])+index_P(B[offset+t]))mod83, with one of the fixed30 P orders and a single cached book/version/offset key. Source B is NFC text with each whitespace run collapsed to SPACE, original case or NFC-uppercase only; unsupported source characters invalidate a key window, never disappear. Exact unchanged SOC/GEN/KOC/CASE/GRM group cribs; c0 opaque metadata, c1 event0, header15/body clock15 carries the key, common source-offset reset. | A crib derives the literal required key text; an exact source occurrence identifies a complete book/offset key that decrypts coherent uncribbed text across all nine and passes ordinary reencryption. | NOTHING:7,094 literal required keystrings searched over all6 book versions,42,564 eligible all-offset searches/0 occurrences.107,640 nominal/63,996 unsupported/1,080 overcapacity,0 tail gaps/caps/keys/outputs/reads. Four fresh complete source/offset/fulltext controls pass. [Result](../results/tier1_crib_running_book83_20261012/RESULT.json),[accounting](../results/tier1_crib_running_book83_20261012/ACCOUNTING.json),[book pins](../results/tier1_crib_running_book83_20261012/BOOKS.json). |
+| Direct83 running-book key: c[t]=(index_P(p[t])+index_P(B[offset+t]))mod83, with one of the fixed30 P orders and a single cached book/version/offset key. Source B is NFC text with each whitespace run collapsed to SPACE, original case or NFC-uppercase only; unsupported source characters invalidate a key window, never disappear. Exact unchanged SOC/GEN/KOC/CASE/GRM group cribs; c0 opaque metadata, c1 event0, header15/body clock15 carries the key, common source-offset reset. | A crib derives the literal required key text; an exact source occurrence identifies a complete book/offset key that decrypts coherent uncribbed text across all nine and passes ordinary reencryption. | NOTHING:7,094 literal required keystrings searched over all 6 book versions,42,564 eligible all-offset searches/0 occurrences.107,640 nominal/63,996 unsupported/1,080 overcapacity,0 tail gaps/caps/keys/outputs/reads. Four fresh complete source/offset/fulltext controls pass. [Result](../results/tier1_crib_running_book83_20261012/RESULT.json),[accounting](../results/tier1_crib_running_book83_20261012/ACCOUNTING.json),[book pins](../results/tier1_crib_running_book83_20261012/BOOKS.json). |
 
 Codebooks owns only scripts/tier1_crib_running_book83.py and
 results/tier1_crib_running_book83_20261012/ in its existing attached isolated
@@ -4332,7 +4348,7 @@ message; an insufficient source tail is UNKNOWN, not invented continuation.
 Only candidates receive all-nine full/header/body decoding and actual reading;
 zero candidates yield zero reading credit. At most about one hour. No new
 fetch, login, broad search, private/truth/scratch input, old module execution,
-scorer/null/p-value, Tier1 freeze/reviewer or research-map node. Keep immutable
+scorer/null/p-value, Tier 1 freeze/reviewer or research-map node. Keep immutable
 raw source pins and executed source snapshot; compact receipts retain formulas,
 full alphabets, key derivations, source offsets, statuses and raw size/hash
 manifests with portable fresh-output commands. Bulk remains ignored/generated.
@@ -4340,8 +4356,8 @@ manifests with portable fresh-output commands. Bulk remains ignored/generated.
 October11 closing daily summary (retained after the date rolled over):
 
 Date: 2026-10-11 - alphabet-first direct decryption; running day summary.
-Tried:14 exact83 memberships/30 fixed orders;35 completed crib screens/3,067,899 new eligible checks;15,339 prior-result reuses with0 new evidence credit. Also2,374 historical literal-pair additions,300 primer-independent body interpretations and58 endpoint-deck partial readings;288 Kalevala cribs and16 new casing guesses used.
-SIGNAL:none;108 complete periodic-affine/trigraph crib fits gave972 full outputs,all read/0 coherent uncribbed FI/EN. All2,700 conditional bodies and522 endpoint-deck partial strings read;0 unread.
+Tried:14 exact83 memberships/30 fixed orders;35 completed crib screens/3,067,899 new eligible checks;15,339 prior-result reuses with 0 new evidence credit. Also2,374 historical literal-pair additions,300 primer-independent body interpretations and 58 endpoint-deck partial readings;288 Kalevala cribs and 16 new casing guesses used.
+SIGNAL:none;108 complete periodic-affine/trigraph crib fits gave972 full outputs,all read/0 coherent uncribbed FI/EN. All2,700 conditional bodies and 522 endpoint-deck partial strings read;0 unread.
 Unclear:630 periodic-affine tuples lack phase coefficients;four coordinate fits each leave66 entries unknown;endpoint readouts retain32,364 unknown slots. Source triage remains1 local/7 missing rules/2 empty/9 unsupported;no login/download needed.
 Next:periodic-control Chaocipher is being prepared with the fixed catalog/cribs. Body-start LFSR and new Grimm Hutton finished NOTHING;pending82-symbol/key-only expansions stay paused.
 
@@ -4351,7 +4367,7 @@ rollover,root confirmed the existing agent handle remained live; its own
 status said source writing only,no prepare/run or live shell. No restart or
 second actual run occurred. Controls and the single actual run completed today.
 All3,337,305 post-identification coordinates for70,882 new tuples were checked;
-2 exact historical GEN/all-zero keys and56 full-period aliases skipped repeated
+2 exact historical GEN/all-zero keys and 56 full-period aliases skipped repeated
 whole-crib work. Initial-key/residual derivation work is separate from skipped
 check credit. No source edit followed actual access and no outputs require a
 reader. This is an exact crib/book/order/control-period/frame negative,not a
@@ -4360,19 +4376,19 @@ Chaocipher family exclusion or independent all-nine validation.
 At checkpoint ae2eb6a, cumulative36-screen accounting was8,523,504 nominal =3,138,781 newly
 executed eligible checks +15,341 prior-result reuses +56 current-run aliases
 +5,369,326 ineligible. Of the new checks,3,138,039 contradict,630 remain
-unidentified,4 are incomplete coordinate fits and108 are complete earlier
-crib-compatible keys;all972 earlier full outputs were read with0 coherent text.
+unidentified,4 are incomplete coordinate fits and 108 are complete earlier
+crib-compatible keys;all 972 earlier full outputs were read with 0 coherent text.
 The new body screen uses deduplicated literal/anchor constraints,so do not add
 its overlapping source-origin totals as independent tests. Counts measure
 recorded work,not independent evidence or likelihood of eventual recovery.
 
 October11 body-framing and new-source crib batch, recorded before computation:
 
-| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| Hypothesis / complete assumptions | Expected observation | Tier 1 test / state |
 | --- | --- | --- |
-| Fixed30 P83 orders/eight unchanged keyword-mixed books C=stableunique(word+P), additive reversible F83 mask h with degree1..5 and nonzero last tap. c0..c15 opaque metadata; body c16 event0, common body-key/reset. Exact SOC38, GEN8, KOC288, CASE16 and GRM186 literal texts deduplicated with every origin; each literal imposed on one of9 anchor bodies. | A complete minimal recurrence/tap/bodyseed key from one crib predicts readable uncribbed body text across messages; ordinary body reencryption passes. | NOTHING:all2,057,040 eligible body-degree checks contradict;5,724,000 nominal/3,666,960 unsupported,0 gaps/unprocessed/keys/body outputs or reads. Four exact controls pass;0 old c1-negative reuses. [Result](../results/tier1_body_crib_lfsr_mask83_20261011/RESULT.json),[accounting](../results/tier1_body_crib_lfsr_mask83_20261011/ACCOUNTING.json),[tuples](../results/tier1_body_crib_lfsr_mask83_20261011/KEY_TRIAL_ROWS.md). |
+| Fixed30 P83 orders/eight unchanged keyword-mixed books C=stableunique(word+P), additive reversible F83 mask h with degree1..5 and nonzero last tap. c0..c15 opaque metadata; body c16 event0, common body-key/reset. Exact SOC38, GEN8, KOC288, CASE16 and GRM186 literal texts deduplicated with every origin; each literal imposed on one of 9 anchor bodies. | A complete minimal recurrence/tap/bodyseed key from one crib predicts readable uncribbed body text across messages; ordinary body reencryption passes. | NOTHING:all 2,057,040 eligible body-degree checks contradict;5,724,000 nominal/3,666,960 unsupported,0 gaps/unprocessed/keys/body outputs or reads. Four exact controls pass;0 old c1-negative reuses. [Result](../results/tier1_body_crib_lfsr_mask83_20261011/RESULT.json),[accounting](../results/tier1_body_crib_lfsr_mask83_20261011/ACCOUNTING.json),[tuples](../results/tier1_body_crib_lfsr_mask83_20261011/KEY_TRIAL_ROWS.md). |
 | Direct83 Hutton-style moving book initially exactly P; version1 s=1+k[t modL], version2 s=2+k[t modL]+index_P(current first tile), L1..10, followed by plaintext/output-position swap. Fixed30 orders/new GRM186 only; c0metadata,c1event0,header15/bodycarry, common key/reset per three-message group. | Crib positions derive every periodic key residue; every later residual agrees and complete-key uncribbed text reads coherently. | NOTHING:38,480 complete derived-key checks all contradict (19,240/version);111,600 nominal/73,120 unsupported,0 rank/phase gaps,hits,decryptions or reads. Eight fresh exact key/fulltext controls pass. [Result](../results/tier1_grimm_crib_hutton_periodic83_20261011/RESULT.json),[all tuples](../results/tier1_grimm_crib_hutton_periodic83_20261011/KEY_TRIAL_ROWS.md). |
-| Equal83 Chaocipher with A=stableunique(LUMIKKI+P),fixed initial numeric-left/character-right books,no initial rotations. Unknown periodic K1..10 shifts current right plaintext position x to read-position j=x+K; BOTH ordinary Chaocipher updates use j,midpoint41. Exact SOC/GEN/KOC/CASE/GRM group texts deduplicated with origins;fixed30 P,c0metadata,c1event0,header15/books/keyphase carry. | Ciphertext fixes the moving books; crib derives each K residue and full periodic consistency predicts readable uncribbed FI/EN under the same key. | NOTHING:70,882 new whole-crib checks all contradict;179,400 nominal/108,460 ineligible,2 exact old GEN/K0 reuses and56 whole-period repetition aliases,0 compatible keys/outputs or reads. Primary26 vector and four fresh full-key/fulltext controls pass. [Result](../results/tier1_crib_chaocipher_periodic83_20261011/RESULT.json),[tuples](../results/tier1_crib_chaocipher_periodic83_20261011/KEY_TRIAL_ROWS.md). |
+| Equal83 Chaocipher with A=stableunique(LUMIKKI+P),fixed initial numeric-left/character-right books,no initial rotations. Unknown periodic K1..10 shifts current right plaintext position x to read-position j=x+K; BOTH ordinary Chaocipher updates use j,midpoint41. Exact SOC/GEN/KOC/CASE/GRM group texts deduplicated with origins;fixed30 P,c0metadata,c1event0,header15/books/keyphase carry. | Ciphertext fixes the moving books; crib derives each K residue and full periodic consistency predicts readable uncribbed FI/EN under the same key. | NOTHING:70,882 new whole-crib checks all contradict;179,400 nominal/108,460 ineligible,2 exact old GEN/K0 reuses and 56 whole-period repetition aliases,0 compatible keys/outputs or reads. Primary26 vector and four fresh full-key/fulltext controls pass. [Result](../results/tier1_crib_chaocipher_periodic83_20261011/RESULT.json),[tuples](../results/tier1_crib_chaocipher_periodic83_20261011/KEY_TRIAL_ROWS.md). |
 
 The previous goal turn is PROGRESS:commit ab6a3e3 contains four new completed
 screens and the Grimm source packet; all remain negative and the solve goal
@@ -4397,7 +4413,7 @@ GUESSES,GRM COMPACT_PREFIXES/RESULT; Grimm Hutton reads GRM COMPACT_PREFIXES,
 SOURCE_ORIGINS/INPUTS/RESULT. Earlier own named c1 LFSR/Quagmire or Hutton
 sources and INPUTS/RESULT/ACCOUNTING are read only for equations/alias scope,
 never imported or executed. No other result/raw/truth/private/scratch input,
-broad search,run_all,fetch,optimizer,scorer/null,p-value,Tier1 reviewer/freeze
+broad search,run_all,fetch,optimizer,scorer/null,p-value,Tier 1 reviewer/freeze
 or map node. Preserve complete tuples/keys/contradictions/rank gaps/source
 snapshots and large outputs in ignored generated with raw manifests and a
 fresh --out command. Each screen is capped at about one hour; unapplied work
@@ -4407,17 +4423,17 @@ Hutton's two versions receive four each. Control/source/count milestone then
 one run. Surviving outputs require actual reading before a NOTHING/SIGNAL
 assessment; do not credit an imposed crib as readable uncribbed plaintext.
 
-The body-LFSR run finished in265.078seconds within its2700s cap,with source
+The body-LFSR run finished in 265.078 seconds within its2700s cap,with source
 unchanged after canonical access:32,858bytes/raw SHA256
 c10ca94366c6392fae85e1f9f1956a1f4d4f57314ee084a1c00c797114545e59.
 Its536 packet records collapse to530 exact body literals,retaining6 source
 aliases. All9 anchors/30 orders/8 books/degrees1..5 were covered; capacity is
 the actual83..121-symbol body,not historical group20/24. No literal was trimmed.
-All38,089,800 recurrence positions and44,260,920 forecast positions were
+All38,089,800 recurrence positions and 44,260,920 forecast positions were
 actually checked.2,057,040 full-rank tap/seed calculations comprise560,164
-proposed identities and1,496,876 repeated calculations; neither number counts
+proposed identities and 1,496,876 repeated calculations; neither number counts
 compatible keys. All13,240 exact periodic-state model aliases received current
-body checks,with0 old negative reuses or saved-computation claims. Source-origin
+body checks,with 0 old negative reuses or saved-computation claims. Source-origin
 counts retain their possible overlap rather than defining independent trials.
 The10compact/26generated import matched raw manifests/source snapshot/AST;
 all generated paths remain ignored. Empty complete-key and body-output packets
@@ -4427,14 +4443,14 @@ The new-GRM Hutton screen completed with source unchanged after Eye access:
 34,268 bytes/raw SHA256
 eb7c17334011e46ae8994105dee4acba6227a0cf6c0380c432ffbafd01ff6925.
 All2,324,680 residual comparisons were evaluated:1,901,400 post-key recurrence
-constraints and423,280 first-cycle common comparisons. These repeated member
+constraints and 423,280 first-cycle common comparisons. These repeated member
 comparisons reuse the same shared ciphertext,not independent evidence.
 The6compact/26generated import matched raw pins and executed snapshot;
-source AST/empty-candidate/ignore checks pass,with0 old crib reruns or source
+source AST/empty-candidate/ignore checks pass,with 0 old crib reruns or source
 fetches. The38,480 proposed complete keys are contradictory hypotheses,not
-compatible keys or recovered plaintext. No Tier2 promotion or family exclusion.
+compatible keys or recovered plaintext. No Tier 2 promotion or family exclusion.
 
-The read-only Chaocipher periodic-control preflight completed with0 Eye/key
+The read-only Chaocipher periodic-control preflight completed with 0 Eye/key
 calculations,executions,fetches or writes. The proposed shifted read is invertible:
 j=index_left(c),plaintext=right[(j-K)mod83],then both standard updates atj.
 After one update,the right book's remove2/insert41 index permutation is nonaffine.
@@ -4456,7 +4472,7 @@ All-zero K prior reuse needs the same book/P/crib/position/framing; decoded-c0
 SOC does not preclude c1-start SOC. Cyclic key shifts and observed-prefix
 coincidences are not primitive-period aliases. All common privacy/artifact/
 ~one-hour/no-review/no-freeze/no-map rules above apply. This is a third distinct
-complete-key attack,not an independent Tier1 review or a source fetch.
+complete-key attack,not an independent Tier 1 review or a source fetch.
 
 October12 periodic-control Chaocipher integration: source 35,495 bytes / raw
 SHA256 082b794e205847a238e182ff24c37b0466a9cc44d9db1cedd6c9ab5d04d4f192.
@@ -4471,15 +4487,15 @@ SOC result was reused. Of 3,340,530 available post-key comparisons, 3,337,305
 were evaluated; 114 old-alias and 3,111 current-alias comparisons were skipped.
 The 39,309 distinct proposed complete semantic keys are hypotheses before
 filtering, not compatible keys or recovered plaintext. Every surviving-key,
-full-output and reading count is zero. All three new results stay Tier1;
-none qualifies for Tier2 or closes an entire cipher family.
+full-output and reading count is zero. All three new results stay Tier 1;
+none qualifies for Tier 2 or closes an entire cipher family.
 
 October11 stateful complete-key crib batch, recorded before computation:
 
-| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| Hypothesis / complete assumptions | Expected observation | Tier 1 test / state |
 | --- | --- | --- |
-| Direct83 Hutton2-style shift-and-swap: A=stableunique(LUMIKKI+P83),initial A rotated by unknown rho; s=2+index_P(key[t mod7])+index_P(current A[0]) mod83. Encrypt p at x to A[(x+s)mod83],emit its P index,then swap x/y. All29 fixed orders/38 exact SOC cribs; c0 metadata,c1 event0,header15/body clock15 carries book. | First crib character derives the complete rho; the whole crib agrees and uncribbed text reads coherently under that state. | NOTHING:1,056 complete rho keys all contradict;1,148 unsupported/2,204 nominal,0 crib hits/full decryptions/reads. Four fresh exact rotation/fulltext controls and332 independent first-symbol checks PASS. [Receipt/manifest](../results/tier1_sourced_crib_hutton2_20261011/RESULT.json), [all tuples](../results/tier1_sourced_crib_hutton2_20261011/KEY_TRIAL_ROWS.md). No free deck entries or unknown-key fitting. |
-| Equal83 Chaocipher with fixed LUMIKKI-derived books and unknown relative right rotation rho, but c0 is decoded as event0. SOC crib begins c1/event1; header16 and both books carry into body c16. All29 P83/all38 exact source windows; midpoint41. | c0 updates the known left book and right positional map Q; first crib character derives rho per message. A common rho and whole-window consistency across the three distinct c0 contexts yields a complete key and readable uncribbed text. | NOTHING:1,056 eligible group checks/3,168 message rho derivations,all whole cribs contradict;1,148 unsupported/2,204 nominal,0 individual/group hits/full decryptions/reads. Published26 vector and four fresh exact rotation/fulltext controls PASS before Eye. [Receipt/manifest](../results/tier1_sourced_crib_chaocipher_c0_20261011/RESULT.json), [all tuples](../results/tier1_sourced_crib_chaocipher_c0_20261011/KEY_TRIAL_ROWS.md). c0 plaintext is derived,never guessed or dropped. |
+| Direct83 Hutton2-style shift-and-swap: A=stableunique(LUMIKKI+P83),initial A rotated by unknown rho; s=2+index_P(key[t mod7])+index_P(current A[0]) mod83. Encrypt p at x to A[(x+s)mod83],emit its P index,then swap x/y. All29 fixed orders/38 exact SOC cribs; c0 metadata,c1 event0,header15/body clock15 carries book. | First crib character derives the complete rho; the whole crib agrees and uncribbed text reads coherently under that state. | NOTHING:1,056 complete rho keys all contradict;1,148 unsupported/2,204 nominal,0 crib hits/full decryptions/reads. Four fresh exact rotation/fulltext controls and 332 independent first-symbol checks PASS. [Receipt/manifest](../results/tier1_sourced_crib_hutton2_20261011/RESULT.json), [all tuples](../results/tier1_sourced_crib_hutton2_20261011/KEY_TRIAL_ROWS.md). No free deck entries or unknown-key fitting. |
+| Equal83 Chaocipher with fixed LUMIKKI-derived books and unknown relative right rotation rho, but c0 is decoded as event0. SOC crib begins c1/event1; header16 and both books carry into body c16. All29 P83/all 38 exact source windows; midpoint41. | c0 updates the known left book and right positional map Q; first crib character derives rho per message. A common rho and whole-window consistency across the three distinct c0 contexts yields a complete key and readable uncribbed text. | NOTHING:1,056 eligible group checks/3,168 message rho derivations,all whole cribs contradict;1,148 unsupported/2,204 nominal,0 individual/group hits/full decryptions/reads. Published26 vector and four fresh exact rotation/fulltext controls PASS before Eye. [Receipt/manifest](../results/tier1_sourced_crib_chaocipher_c0_20261011/RESULT.json), [all tuples](../results/tier1_sourced_crib_chaocipher_c0_20261011/KEY_TRIAL_ROWS.md). c0 plaintext is derived,never guessed or dropped. |
 
 Read-only overlap/algebra preflights used only current instructions/ledger/map,
 named crib/assumption/alphabet/source-packet notes and registry/COMPACT_PREFIXES;
@@ -4493,9 +4509,9 @@ Hutton2's current-first-tile term identifies rho; Hutton1's rotation would cance
 
 October11 fixed-book periodic Hutton-style key attack, recorded before computation:
 
-| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| Hypothesis / complete assumptions | Expected observation | Tier 1 test / state |
 | --- | --- | --- |
-| Direct83 shift-and-swap with initial book exactly P83 and unknown periodic key K of length1..10. Version1 uses s=1+index_P(K[t modL]); version2 uses s=2+index_P(K[t modL])+index_P(current first tile),all mod83. For each supplied p/C pair,derive x=index_book(p),y=index_book(P[C]),then k=y-x-1 (v1) or y-x-2-index_P(book[0]) (v2),before swapping x/y. All29 fixed orders/38 unchanged SOC plus the8 existing generated FI/EN G01..G08 cribs; c0metadata,c1event0,header15/body clock15 carries book,reset. | The known p/C swap trajectory identifies every key position; residuals recur at period L and the recovered complete key decrypts uncribbed text readably. | NOTHING:24,680 complete periodic keys all contradict;53,360 nominal/28,240 unsupported/440 overlength,0 unidentified/crib hits/full decryptions/reads. SOC21,120 and GEN3,560 contradictions are separate; no G03/G04 trimming. Four exact fresh controls per version PASS. [Receipt/manifest](../results/tier1_sourced_crib_hutton_periodic_20261011/RESULT.json), [all tuples](../results/tier1_sourced_crib_hutton_periodic_20261011/KEY_TRIAL_ROWS.md). No supplied keyword,free deck entries or fitted recovery. |
+| Direct83 shift-and-swap with initial book exactly P83 and unknown periodic key K of length 1..10. Version1 uses s=1+index_P(K[t modL]); version2 uses s=2+index_P(K[t modL])+index_P(current first tile),all mod83. For each supplied p/C pair,derive x=index_book(p),y=index_book(P[C]),then k=y-x-1 (v1) or y-x-2-index_P(book[0]) (v2),before swapping x/y. All29 fixed orders/38 unchanged SOC plus the8 existing generated FI/EN G01..G08 cribs; c0metadata,c1event0,header15/body clock15 carries book,reset. | The known p/C swap trajectory identifies every key position; residuals recur at period L and the recovered complete key decrypts uncribbed text readably. | NOTHING:24,680 complete periodic keys all contradict;53,360 nominal/28,240 unsupported/440 overlength,0 unidentified/crib hits/full decryptions/reads. SOC21,120 and GEN3,560 contradictions are separate; no G03/G04 trimming. Four exact fresh controls per version PASS. [Receipt/manifest](../results/tier1_sourced_crib_hutton_periodic_20261011/RESULT.json), [all tuples](../results/tier1_sourced_crib_hutton_periodic_20261011/KEY_TRIAL_ROWS.md). No supplied keyword,free deck entries or fitted recovery. |
 
 The read-only overlap/algebra preflight used the exact current instruction,
 ledger/map,crib/alphabet/source-packet allowlist and named old own Hutton sources.
@@ -4508,15 +4524,15 @@ trimmed. Their provenance/counts remain separate from SOC current tablet text.
 All13/17/19 source lengths cover every key slot for L<=10. Deduplicate complete infinite
 periodic key streams by primitive repetition only,never by the shortest period
 fitting a finite prefix. Version1's alternative2+k is a key-renaming alias and
-adds0 attempts. No scorer,new crib/alphabet/framing,Tier1 review/freeze/map
+adds0 attempts. No scorer,new crib/alphabet/framing,Tier 1 review/freeze/map
 node or historical supplied-key credit; same exact allowlist and one-hour cap.
 
 October11 move-to-back direct83 extension, recorded before computation:
 
-| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| Hypothesis / complete assumptions | Expected observation | Tier 1 test / state |
 | --- | --- | --- |
-| Fixed-rank move-to-back83: P is one of29 fixed registry orders; Dbase is the numeric P indices of stableunique(LUMIKKI+P),D_rho[v]=Dbase[(v+rho)mod83]. Emit D[index_P(p)],remove that card and append it at82. c0 metadata,c1 event0,header15/body c16 carries deck,reset common rho per message. All38 unchanged SOC prefixes. | First crib character identifies the complete rho; the rest of the crib agrees and uncribbed text is coherent. | NOTHING:1,056 complete rho checks all contradict;1,148 unsupported/2,204 nominal,0 crib hits/full decryptions/reads. Four fresh exact controls PASS. [Computed receipt/manifest](../results/tier1_sourced_crib_move_back_20261011/RESULT.json), [all tuples](../results/tier1_sourced_crib_move_back_20261011/KEY_TRIAL_ROWS.md). |
-| In the same fixed-rank move-to-back83 family, every repeated card's rank is82 minus the number of distinct intervening cards. This is independent of all83! initial decks. P and framing remain fixed; first occurrences are unknown. | Every determined uncribbed character is compatible with sustained Finnish/English,without guessing any missing deck entries. | NOTHING recognized:all261 partial strings/29,783 slots read,0 unread or sustained compatible FI/EN;13,601 known/16,182 UNKNOWN. Body13,282 known/12,586 UNKNOWN. [Later reading coverage](../results/tier1_sourced_crib_move_back_20261011/READ_COVERAGE.json) preserves computed receipt's original COMPUTED_UNREAD status. No complete key/full plaintext or family exclusion; unknown positions remain unresolved. |
+| Fixed-rank move-to-back83: P is one of 29 fixed registry orders; Dbase is the numeric P indices of stableunique(LUMIKKI+P),D_rho[v]=Dbase[(v+rho)mod83]. Emit D[index_P(p)],remove that card and append it at 82. c0 metadata,c1 event0,header15/body c16 carries deck,reset common rho per message. All38 unchanged SOC prefixes. | First crib character identifies the complete rho; the rest of the crib agrees and uncribbed text is coherent. | NOTHING:1,056 complete rho checks all contradict;1,148 unsupported/2,204 nominal,0 crib hits/full decryptions/reads. Four fresh exact controls PASS. [Computed receipt/manifest](../results/tier1_sourced_crib_move_back_20261011/RESULT.json), [all tuples](../results/tier1_sourced_crib_move_back_20261011/KEY_TRIAL_ROWS.md). |
+| In the same fixed-rank move-to-back83 family, every repeated card's rank is82 minus the number of distinct intervening cards. This is independent of all 83! initial decks. P and framing remain fixed; first occurrences are unknown. | Every determined uncribbed character is compatible with sustained Finnish/English,without guessing any missing deck entries. | NOTHING recognized:all 261 partial strings/29,783 slots read,0 unread or sustained compatible FI/EN;13,601 known/16,182 UNKNOWN. Body13,282 known/12,586 UNKNOWN. [Later reading coverage](../results/tier1_sourced_crib_move_back_20261011/READ_COVERAGE.json) preserves computed receipt's original COMPUTED_UNREAD status. No complete key/full plaintext or family exclusion; unknown positions remain unresolved. |
 
 The exact map/ledger preflight identifies the existing fixed-depth-insertion-deck
 family at depth82. This is a new fixed83 alphabet/keyword/analytical-rotation
@@ -4543,7 +4559,7 @@ Chaocipher alone may read its named own old source and primary26 CONTROL.json,
 without executing/importing old code. Canonical messages.json follows four fresh
 complete-key/fulltext controls; symbolic E/W aliases must be prepared beforehand.
 No other metadata/result/raw/truth input,private fixture,broad search,run_all,
-source fetch,new keyword/menu,scorer/null/p-value,fitted solver,Tier1 review,
+source fetch,new keyword/menu,scorer/null/p-value,fitted solver,Tier 1 review,
 freeze or map node. At most about one hour per family. Preserve all full ordered
 alphabets/source origins,equations/actual keys,framing,contradictions and source
 snapshots in ignored generated files with compact manifests and fresh commands.
@@ -4565,14 +4581,14 @@ whole-window check contradicted,so those are not surviving keys or decryptions.
 
 Periodic Hutton source34,932 bytes/raw SHA256
 c4c1b8081740c0dbf2c6f3b52bff5667bca94b002b0eb9a93fc591db3b5e8d34
-matches its executed snapshot,with0 post-prepare source/menu/alias changes.
+matches its executed snapshot,with 0 post-prepare source/menu/alias changes.
 The326,260 post-key constraints are available m-L checks,not a claim that all
 were evaluated: the checker stops at the first contradiction.2,728 eligible
 windows contain fewer than two complete key cycles; exact lengths/constraints
 are retained rather than describing them as two-cycle validation. Source-only
 counts are44,080 nominal/21,120 complete contradictions/22,960 unsupported;
 the existing generated FI/EN guesses add9,280 nominal/3,560 contradictions,
-5,280 unsupported and440 overlength rows. Both versions identify every
+5,280 unsupported and 440 overlength rows. Both versions identify every
 supported key slot; unidentified keys/decryptions/readings remain0.
 
 Back83 source35,549 bytes/raw SHA256
@@ -4585,20 +4601,20 @@ canonical_LF field for that binary is not a text-equivalence claim. Root
 verified all compact and generated raw pins,using manifest relative_path
 within the explicitly owned worktree; all bulk remains ignored.
 The computed PARTIALS/RESULT remain unchanged. Later execution readers3/4
-read001..014/015..029,all nine full partial strings each,with0 unread or coherent
+read001..014/015..029,all nine full partial strings each,with 0 unread or coherent
 known-character passage. Both initial square-literal assertions failed before
 batch display because of PowerShell-fed source encoding; chr(0x25A1) fixed the
 comparison and complete batches were printed/read. Packet/display encoding
 damage and truncation were0. Two diagnostic E1 duplicates add0 unique credit.
-The separate root READ_COVERAGE records all29 IDs,masks,counts and limitations;
+The separate root READ_COVERAGE records all 29 IDs,masks,counts and limitations;
 this is reading labor,not an independent methodology review or family exclusion.
 
 October11 move-to-front direct83 extension, recorded before computation:
 
-| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| Hypothesis / complete assumptions | Expected observation | Tier 1 test / state |
 | --- | --- | --- |
-| Fixed-rank move-to-front83: all29 P83,Dbase numeric P indices of stableunique(LUMIKKI+P),D_rho[v]=Dbase[(v+rho)mod83]. Emit D[index_P(p)],remove card and prepend it at0. All38 unchanged SOC,c0metadata,c1event0,header15/body c16 carries deck,reset common rho. | First crib character identifies the entire rho; the whole crib agrees and uncribbed text is coherent. | NOTHING:1,056 complete rho checks all contradict;1,148 unsupported/2,204 nominal,0 hits/full decryptions/reads. Four exact controls PASS before Eye.452 SPACE-first annotations add0 preclusion credit. [Computed receipt/manifest](../results/tier1_sourced_crib_move_front_20261011/RESULT.json), [all tuples](../results/tier1_sourced_crib_move_front_20261011/KEY_TRIAL_ROWS.md). |
-| In the same front83 family,every repeated card's rank is the number of distinct intervening cards,independent of all83! initial decks. All29 P83 and the same framing; first occurrences UNKNOWN. | Determined uncribbed characters support sustained Finnish/English without filling missing deck entries. | NOTHING recognized:all261 full partial strings/29,783 slots read,0 unread or sustained compatible FI/EN;13,601 known/16,182 UNKNOWN. [Later reading coverage](../results/tier1_sourced_crib_move_front_20261011/READ_COVERAGE.json) preserves the computed receipt's original COMPUTED_UNREAD status. No complete-key/full-plaintext/family-exclusion credit. |
+| Fixed-rank move-to-front83: all 29 P83,Dbase numeric P indices of stableunique(LUMIKKI+P),D_rho[v]=Dbase[(v+rho)mod83]. Emit D[index_P(p)],remove card and prepend it at 0. All38 unchanged SOC,c0metadata,c1event0,header15/body c16 carries deck,reset common rho. | First crib character identifies the entire rho; the whole crib agrees and uncribbed text is coherent. | NOTHING:1,056 complete rho checks all contradict;1,148 unsupported/2,204 nominal,0 hits/full decryptions/reads. Four exact controls PASS before Eye.452 SPACE-first annotations add0 preclusion credit. [Computed receipt/manifest](../results/tier1_sourced_crib_move_front_20261011/RESULT.json), [all tuples](../results/tier1_sourced_crib_move_front_20261011/KEY_TRIAL_ROWS.md). |
+| In the same front83 family,every repeated card's rank is the number of distinct intervening cards,independent of all 83! initial decks. All29 P83 and the same framing; first occurrences UNKNOWN. | Determined uncribbed characters support sustained Finnish/English without filling missing deck entries. | NOTHING recognized:all 261 full partial strings/29,783 slots read,0 unread or sustained compatible FI/EN;13,601 known/16,182 UNKNOWN. [Later reading coverage](../results/tier1_sourced_crib_move_front_20261011/READ_COVERAGE.json) preserves the computed receipt's original COMPUTED_UNREAD status. No complete-key/full-plaintext/family-exclusion credit. |
 
 The read-only preflight used exact current instructions/ledger/map,crib/alphabet
 notes/registry/source prefixes and two named old own deck scripts,without Eye,
@@ -4619,9 +4635,9 @@ ignored with compact raw hashes/sizes,source snapshots and fresh commands.
 
 Front83 source44,954 bytes/raw SHA256
 6af8f262834fedde53e703d19429e2bc77d42174a0efa5d95ad411fae62be727
-matches its executed snapshot,with0 post-prepare source/menu changes. Four
-fresh exact keys/plaintexts and2,192 independent recency/timestamp traces
-passed before Eye. Root verified all10 generated raw pins and ignored paths.
+matches its executed snapshot,with 0 post-prepare source/menu changes. Four
+fresh exact keys/plaintexts and 2,192 independent recency/timestamp traces
+passed before Eye. Root verified all 10 generated raw pins and ignored paths.
 The computed result stays UNCLEAR for then-unread partials; the separate root
 reading addendum records their subsequent complete reading. Readers3/4 covered
 001..014/015..029,all nine full partials each;0 encoding damage,reprints,
@@ -4630,31 +4646,31 @@ Both endpoint readouts together contain59,566 slots:27,202 determined and
 32,364 UNKNOWN. Reading them does not fill missing entries or exclude the
 entire insertion-deck family,other framing or another plaintext language.
 
-At checkpoint ab6a3e3 (the first33 crib screens):2,508,504 declared nominal rows =972,379 newly
-executed eligible checks,15,339 exact prior reuses and1,520,786 ineligible
+At checkpoint ab6a3e3 (the first 33 crib screens):2,508,504 declared nominal rows =972,379 newly
+executed eligible checks,15,339 exact prior reuses and 1,520,786 ineligible
 rows.971,637 contradictions,630 unidentified periodic
-tuples,4 incomplete coordinate fits and108 complete compatible model keys. All972
-complete-key outputs/110,916 characters were read,with0 coherent uncribbed FI/EN.
+tuples,4 incomplete coordinate fits and 108 complete compatible model keys. All972
+complete-key outputs/110,916 characters were read,with 0 coherent uncribbed FI/EN.
 The38-source-only portion is540,056 nominal/228,774 newly executed/11,378 prior
-reuses/299,904 ineligible:228,206 contradictions,560 unidentified and8
+reuses/299,904 ineligible:228,206 contradictions,560 unidentified and 8
 complete fits. Generated-uppercase portion146,176 nominal/45,267 newly executed/
 2,835 reuses/98,074 ineligible includes45,093 contradictions,70 unidentified,
-4 partial coordinate fits and100 complete fits. The Kalevala portion is1,812,672
+4 partial coordinate fits and 100 complete fits. The Kalevala portion is1,812,672
 nominal/694,786 eligible contradictions/1,118 prior reuses/1,116,768 ineligible.
 The16 new literal casing guesses contribute9,600 nominal/3,552 new contradictions/
-8 global-grammar reuses/6,040 ineligible. The first29 screens used the original29
-orders; four later screens declare all30. The42 prefix-carrier K0 reuses exclude
+8 global-grammar reuses/6,040 ineligible. The first 29 screens used the original29
+orders; four later screens declare all 30. The42 prefix-carrier K0 reuses exclude
 common all-nine grammar,with local crib consistency unassessed,not42 extra local
 contradictions. Other queued tasks/preparation add0 trials until completed.
 P83-030's separate source-only membership and body
 continuation do not add a crib/key screen to these totals.
 Body/partial reading addons add0 historical supplied-word pairs.
 
-Periodic-affine Tier1 complete-key idea,recorded before computation:
+Periodic-affine Tier 1 complete-key idea,recorded before computation:
 
-| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| Hypothesis / complete assumptions | Expected observation | Tier 1 test / state |
 | --- | --- | --- |
-| Periodic affine83: c[t]=a_j*index_P(p[t])+b_j mod83,j=t modL,a_j nonzero,L1..10. All29 fixed P83,38 unchanged SOC and8 existing GEN cribs; identity ciphertext labels,c0metadata,c1event0,header15/bodycarry,phase0 reset. Earliest two distinct known plaintext values in each phase identify a_j,b_j; every remaining pair is checked. | Every phase is identified,whole crib agrees and the complete key gives coherent uncribbed FI/EN under ordinary reencryption. | NOTHING in complete-key reading:12,340 eligible=11,606 contradictions+630 UNIDENTIFIED+104 CRIB_HIT;14,120 unsupported/220 overlength/26,680 nominal. All936 complete-key outputs/106,808 characters read,0 coherent/unread. [Computed receipt](../results/tier1_crib_periodic_affine_20261011/RESULT.json), [later reading coverage](../results/tier1_crib_periodic_affine_20261011/READ_COVERAGE.json), [all tuples](../results/tier1_crib_periodic_affine_20261011/KEY_TRIAL_ROWS.md). No unidentified-phase completion. |
+| Periodic affine83: c[t]=a_j*index_P(p[t])+b_j mod83,j=t modL,a_j nonzero,L1..10. All29 fixed P83,38 unchanged SOC and 8 existing GEN cribs; identity ciphertext labels,c0metadata,c1event0,header15/bodycarry,phase0 reset. Earliest two distinct known plaintext values in each phase identify a_j,b_j; every remaining pair is checked. | Every phase is identified,whole crib agrees and the complete key gives coherent uncribbed FI/EN under ordinary reencryption. | NOTHING in complete-key reading:12,340 eligible=11,606 contradictions+630 UNIDENTIFIED+104 CRIB_HIT;14,120 unsupported/220 overlength/26,680 nominal. All936 complete-key outputs/106,808 characters read,0 coherent/unread. [Computed receipt](../results/tier1_crib_periodic_affine_20261011/RESULT.json), [later reading coverage](../results/tier1_crib_periodic_affine_20261011/READ_COVERAGE.json), [all tuples](../results/tier1_crib_periodic_affine_20261011/KEY_TRIAL_ROWS.md). No unidentified-phase completion. |
 
 This extends the previously tested a_j=1 Vigenere restriction; it does not
 retest that exact restriction alone or claim a new cipher family. Derive
@@ -4665,28 +4681,28 @@ primitive repetition. Before Eye require four fresh fully identified complete
 keys/fulltext controls and independent inversion,phase/framing,rank/empty/end,
 alias and deliberate-contradiction checks. Preserve exact unsupported/overlength
 rows,all coefficients and identification gaps; no source repair,alphabet/key
-fitting,scorer/null,Tier1 review/freeze/map or new supplied-word credit. Same
+fitting,scorer/null,Tier 1 review/freeze/map or new supplied-word credit. Same
 exact allowlist and one-hour cap as the periodic Hutton screen. This ordinary
 83-symbol family gives no universal no-repeat/actual-isomorph/mod101 guarantee.
 
 Four fresh exact complete keys/fulltexts at primitive periods1,3,7,10 passed,
-with1,743 phase/rank and58 boundary checks. The first actual attempt stopped
+with 1,743 phase/rank and 58 boundary checks. The first actual attempt stopped
 at the canonical record wrapper before key computations. The authorized fix
 extracts record['values']; both source revisions and a schema-access incident
 remain in the generated manifest. It changed no equation,crib,alphabet,period,
 phase or data selection. Actual-input exposure preceded the successful source
 pin; this is not a blind experiment. Corrected source43,179 bytes/SHA256
 e28335cdd384f6a8b7bd4b668d7ecbf40f8399f373409357a1bb0141ac3efd61
-matches its executed snapshot,with0 changes after corrected preparation.
-Root verified all28 generated pins and ignored paths without rerunning tests.
+matches its executed snapshot,with 0 changes after corrected preparation.
+Root verified all 28 generated pins and ignored paths without rerunning tests.
 
-All100 generated-guess hits are period10 with0 post-basis checks; the4 sourced
-hits are period6 with1 each. Those are interpolation compatibility,not SIGNAL.
+All100 generated-guess hits are period10 with 0 post-basis checks; the4 sourced
+hits are period6 with 1 each. Those are interpolation compatibility,not SIGNAL.
 The97,392 available post-identification checks were evaluated;26,278 repeated-
 plaintext prechecks overlap them and are not independent. Four readers covered
-KEY0001..0104 in disjoint26-key cohorts,all9 full strings each:106,808 characters,
-14,040 header and92,768 body. Unread,coherent uncribbed FI/EN,reprints,duplicate
-displays,encoding damage and truncation are all0. Generation also records936
+KEY0001..0104 in disjoint26-key cohorts,all 9 full strings each:106,808 characters,
+14,040 header and 92,768 body. Unread,coherent uncribbed FI/EN,reprints,duplicate
+displays,encoding damage and truncation are all 0. Generation also records936
 ordinary from-text checks each for full/header/contextual body; readers did
 not rerun them. Computed receipt and its original unread flags stay unchanged;
 the separate READ_COVERAGE records subsequent reading.630 unidentified tuples
@@ -4694,9 +4710,9 @@ remain UNCLEAR and were never decoded or counted as104 complete fits.
 
 October11 affine-trigraph crib attack, recorded before computation:
 
-| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| Hypothesis / complete assumptions | Expected observation | Tier 1 test / state |
 | --- | --- | --- |
-| Affine trigraph83: F(x)=M*x+b over F83, with an invertible3x3 matrix and3-vector. All29 fixed P83 orders,38 unchanged SOC prefixes and8 existing GEN guesses; canonical ciphertext labels,c0metadata,c1block-phase0,header15/body c16 carries phase0,reset common key per message. Earliest four affinely independent complete known plaintext triples derive all12 residues. | The complete key agrees with every remaining complete or partial crib position and decrypts uncribbed FI/EN under ordinary reencryption. | NOTHING in complete-key reading:1,234 eligible=1,178 augmented contradictions+52 partial-coordinate contradictions+4 CRIB_HIT;1,434 capacity/window skips/2,668 nominal. All36 full outputs/4,108 characters read,0 coherent/unread. [Receipt/manifest](../results/tier1_crib_affine_trigraph_20261011/RESULT.json), [all tuples](../results/tier1_crib_affine_trigraph_20261011/KEY_TRIAL_ROWS.md). No singular/unidentified systems. |
+| Affine trigraph83: F(x)=M*x+b over F83, with an invertible3x3 matrix and 3-vector. All29 fixed P83 orders,38 unchanged SOC prefixes and 8 existing GEN guesses; canonical ciphertext labels,c0metadata,c1block-phase0,header15/body c16 carries phase0,reset common key per message. Earliest four affinely independent complete known plaintext triples derive all 12 residues. | The complete key agrees with every remaining complete or partial crib position and decrypts uncribbed FI/EN under ordinary reencryption. | NOTHING in complete-key reading:1,234 eligible=1,178 augmented contradictions+52 partial-coordinate contradictions+4 CRIB_HIT;1,434 capacity/window skips/2,668 nominal. All36 full outputs/4,108 characters read,0 coherent/unread. [Receipt/manifest](../results/tier1_crib_affine_trigraph_20261011/RESULT.json), [all tuples](../results/tier1_crib_affine_trigraph_20261011/KEY_TRIAL_ROWS.md). No singular/unidentified systems. |
 
 Column-vector convention fixes the equation above. Inconsistent augmented
 systems are contradictions even if rank<4; a uniquely derived singular matrix
@@ -4710,8 +4726,8 @@ Final-tail rule is explicit ciphertext stealing: for a last full plaintext
 triple X and a following r=1 or2 character tail z, C=F(X),D=F(z concatenated
 with C[r:]); emit D followed by C[:r]. Inversion recovers z from F^-1(D)[:r],
 reconstructs C from the emitted tail and F^-1(D)[r:],then inverts C. Earlier
-triples are ordinary F; multiples of3 need no stealing. Empty input is empty;
-length1/2 is unsupported,never padded,dropped or echoed. No actual corpus tail
+triples are ordinary F; multiples of 3 need no stealing. Empty input is empty;
+length 1/2 is unsupported,never padded,dropped or echoed. No actual corpus tail
 is unsupported. Four fresh complete-key/fulltext controls plus independently
 checked modular matrix inversion,basis/rank/contradiction,all tail residues,
 empty/short inputs,header/body carry and deliberate corruption checks precede
@@ -4719,12 +4735,12 @@ Eye access. The prior keyword-derived82 shear-pair and general83 affine
 digraph tests do not cover this blocksize. This is an adaptation,not a novelty
 claim or universal no-repeat/isomorph/mod101 explanation. Same exact input
 allowlist and one-hour cap as periodic affine; no new phrase,alphabet,frame,
-scorer,null,p-value,Tier1 freeze/review/map or historical word-pair credit.
+scorer,null,p-value,Tier 1 freeze/review/map or historical word-pair credit.
 Preserve every tuple,key,basis,identification gap,contradiction and reading
 coverage with compact receipts and ignored generated manifests.
 
-Four distinct fresh M/b controls passed with12 complete plaintext recoveries,
-252 tail roundtrips,82 scalar inverses and100 independent matrix inverses.
+Four distinct fresh M/b controls passed with 12 complete plaintext recoveries,
+252 tail roundtrips,82 scalar inverses and 100 independent matrix inverses.
 Source37,468 bytes/SHA256545ef058c8cff06c3265afaef62d50d627ed44a482404865fe14dcf7678ba34f
 matches its executed snapshot,unchanged after preparation/actual access; root
 verified7 generated raw pins and ignored paths. Four candidates are
@@ -4733,15 +4749,15 @@ title only. Two numerical M/b pairs correspond to four fixed-alphabet assumption
 do not count them as four distinct numerical matrices. All36 full/header/body
 strings were read in two complete UTF-8 batches. An initial default-console
 display was reprinted correctly before reading credit; source/cached text stayed
-intact.36 ordinary full,36 carried-body and36 wire checks passed; no coherent
+intact.36 ordinary full,36 carried-body and 36 wire checks passed; no coherent
 uncribbed passage. The1,608 consumed partial-triple ciphertext coordinates beyond
 the shared prefix were explicitly checked per message,not presumed equal.
 
 October11 two-tap affine-feedback crib attack, recorded before computation:
 
-| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| Hypothesis / complete assumptions | Expected observation | Tier 1 test / state |
 | --- | --- | --- |
-| Direct83 linear feedback: c[t]=a*p[t]+b*p[t-1]+d*c[t-1]+e mod83,a!=0. p is the fixed P83 index; c the unchanged label. c0metadata,c1event0,virtual previous ciphertext0,unknown previous plaintext q,header15/bodycarry,common complete key/reset. All29 P83/38 exact SOC plus8 existing GEN cribs. Four independent rows [p[t],p[t-1],c[t-1],1],t>=1 derive a,b,d,e; t0 derives q if b!=0. | The complete coefficients/primer fit every remaining crib event and yield coherent uncribbed FI/EN with ordinary reencryption. | NOTHING:all1,234 eligible full-rank systems contradict (SOC1,056/GEN178);1,434 capacity/window skips/2,668 nominal.0 compatible keys,decodes,readings or ordinary reencryption credit. [Receipt/manifest](../results/tier1_crib_affine_feedback_20261011/RESULT.json), [all tuples](../results/tier1_crib_affine_feedback_20261011/KEY_TRIAL_ROWS.md). No rank-deficient completion. |
+| Direct83 linear feedback: c[t]=a*p[t]+b*p[t-1]+d*c[t-1]+e mod83,a!=0. p is the fixed P83 index; c the unchanged label. c0metadata,c1event0,virtual previous ciphertext0,unknown previous plaintext q,header15/bodycarry,common complete key/reset. All29 P83/38 exact SOC plus8 existing GEN cribs. Four independent rows [p[t],p[t-1],c[t-1],1],t>=1 derive a,b,d,e; t0 derives q if b!=0. | The complete coefficients/primer fit every remaining crib event and yield coherent uncribbed FI/EN with ordinary reencryption. | NOTHING:all 1,234 eligible full-rank systems contradict (SOC1,056/GEN178);1,434 capacity/window skips/2,668 nominal.0 compatible keys,decodes,readings or ordinary reencryption credit. [Receipt/manifest](../results/tier1_crib_affine_feedback_20261011/RESULT.json), [all tuples](../results/tier1_crib_affine_feedback_20261011/KEY_TRIAL_ROWS.md). No rank-deficient completion. |
 
 For b=0,the t0 equation c[0]=a*p[0]+e must hold; q is then irrelevant,
 canonicalized to0 and never counted as83 different keys. For b!=0,
@@ -4757,7 +4773,7 @@ plaintext/ciphertext-autokey restrictions by identifying both feedback terms
 jointly. It does not repeat the historical F101 difference model,or claim a
 new family/universal no-repeat/isomorph/mod101 law. Same exact input allowlist
 and one-hour cap; no new crib,alphabet,framing,scorer,null,fitted solver,
-Tier1 freeze/reviewer/map or historical supplied-word credit. Deduplicate
+Tier 1 freeze/reviewer/map or historical supplied-word credit. Deduplicate
 complete keys,then read all-nine full/header/body candidate outputs; unread
 outputs and identification gaps remain explicit. Compact receipts/manifests
 retain all coefficients,actual q,bases,tuple assumptions and exact source.
@@ -4767,7 +4783,7 @@ determinant,rank,inconsistency,b=0/a=0,alias,corruption and carried-header/end
 controls passed before Eye access. Source33,157 bytes/SHA256
 bc913ed6692064dbba585be3ebefe161a2121cd5c3e18a3bbac333347952bd13
 matches its executed snapshot,unchanged after preparation/actual computation.
-All3,702 member derivations,65,598 coefficient equations and69,300 crib events
+All3,702 member derivations,65,598 coefficient equations and 69,300 crib events
 were assessed;1,158 distinct earliest-basis proposed tuples are not consistent
 keys or decryptions. Root verified6 generated raw pins and ignored paths.
 Portable-command metadata was appended afterward without changing the source,
@@ -4791,17 +4807,17 @@ scripts/prepare_kalevala_cribs.py and results/kalevala_opening_cribs_20261011/
 in the now-idle geometry worktree. Exact additional allowlist is
 data/reference_texts/kalevala_manifest.json,the two named cached book files,
 and results/tier1_kalevala_opening_keys_20261010/generated/KEYS.json at its
-recorded source-only pin. Validate all100 existing byte/line origins against
+recorded source-only pin. Validate all 100 existing byte/line origins against
 the book bytes and expose unsupported characters per fixed P83,without
 repair. Preserve current original-source and capitalization provenance;
 neither edition nor opening is authenticated as the author's choice. No
 book download,extra source/answer access,Eye read,old code execution,language
-scoring,Tier1 review/freeze/map or key/decryption credit. Compact packet and
+scoring,Tier 1 review/freeze/map or key/decryption credit. Compact packet and
 portable fresh preparation command retain source hashes and exact extraction.
 
-Kalevala preparation completed:all100 heading/verse/title origins validated
+Kalevala preparation completed:all 100 heading/verse/title origins validated
 against the two pinned books,50 runos each.200 original/uppercase instances
-produce400 group instances and288 exact group/text hypotheses,retaining112
+produce400 group instances and 288 exact group/text hypotheses,retaining112
 aliases. G24 has146 hypotheses,G20 has142;0 exact prior SOC/GEN duplicates.
 All8,352 alphabet/hypothesis support checks retain3,580 eligible pairs,without
 repair. Nine extraction/unicode/case/prefix edge controls passed. Script18,085
@@ -4813,9 +4829,9 @@ This remains0 cipher trials,key derivations or decryption/SIGNAL credit.
 
 October11 Kalevala fixed83 crib batch,recorded before computation:
 
-| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| Hypothesis / complete assumptions | Expected observation | Tier 1 test / state |
 | --- | --- | --- |
-| Periodic shift83: c[t]=p[t]+k[t modL],L1..10. All29 fixed P83 and288 exact group-specific Kalevala hypotheses; c0metadata,c1event0,header15/bodycarry,commonkey/reset. | Crib residuals derive every key entry,repeat for the whole window,and uncribbed text is coherent. | NOTHING:35,800 eligible complete keys all contradict;47,720 unsupported/83,520 nominal.0 crib hits/decryptions. |
+| Periodic shift83: c[t]=p[t]+k[t modL],L1..10. All29 fixed P83 and 288 exact group-specific Kalevala hypotheses; c0metadata,c1event0,header15/bodycarry,commonkey/reset. | Crib residuals derive every key entry,repeat for the whole window,and uncribbed text is coherent. | NOTHING:35,800 eligible complete keys all contradict;47,720 unsupported/83,520 nominal.0 crib hits/decryptions. |
 | Plaintext-autokey83: c[t]=p[t]+k[t] for t<L,then p[t]+p[t-L],L1..10. Same fixed alphabet/source/frame. | The derived complete primer satisfies every feedback constraint and reveals coherent uncribbed text. | NOTHING:35,800 eligible complete primers all contradict;47,720 unsupported/83,520 nominal.0 crib hits/decryptions. |
 | Fixed-book Hutton-style83,initial book P83: version1 s=1+k[t modL],version2 s=2+k[t modL]+index_P(book[0]); emit book[(index_book(p)+s)mod83] as its P index,then swap plaintext/output positions. L1..10,same packet/frame/reset. | The known p/C swap trajectory derives every periodic key entry; residual recurrence and readable uncribbed text validate the complete key. | NOTHING in both versions:35,800 eligible complete keys all contradict per version;47,720 unsupported/83,520 nominal each.0 crib hits/decryptions. |
 
@@ -4835,19 +4851,19 @@ rank/short/empty/ending,alias and corruption checks precede Eye. Fixed-source
 math may be read from the two exact earlier periodic/Hutton scripts,without
 importing or executing old code. Same privacy/input rules and about-one-hour
 cap per family. No source fetch,alphabet/frame/fitted-solver/scorer/null/p-value,
-Tier1 freeze/reviewer/map or supplied-word-pair credit. Preserve every tuple,
+Tier 1 freeze/reviewer/map or supplied-word-pair credit. Preserve every tuple,
 actual key/primer,first contradiction and available/evaluated counts in ignored
 generated rows with compact summaries/manifests. Complete hits require all-nine
 full/header/body ordinary reencryption and actual reading before SIGNAL.
 
 Kalevala batch source39,035 bytes/SHA256
 ed562aa953d23130a6b1eb7be35ef0b1324d9bb6387b4d8d5bd6bea2bcb9e801
-matches its pre-Eye executed snapshot,with0 source/schema/menu changes or
-reruns. Four fresh exact keys/fulltexts per model passed,16/16 total,with2,656
-all83 rank checks and232 boundary checks. All2,333,520 remaining constraints
+matches its pre-Eye executed snapshot,with 0 source/schema/menu changes or
+reruns. Four fresh exact keys/fulltexts per model passed,16/16 total,with 2,656
+all 83 rank checks and 232 boundary checks. All2,333,520 remaining constraints
 were assessed; every source window has at least two full periods for L<=10.
 Exact duplicates,prior shorter-prefix preclusions,overlength,unidentified keys,
-crib hits,full decryptions,readings and new supplied-word pairs are all0.
+crib hits,full decryptions,readings and new supplied-word pairs are all 0.
 The143,200 key generations are group/hypothesis keys,not three-message
 counts. Root verified33 generated raw pins,including the binary gzip rows,
 and ignored paths;116 compact alphabet/model summaries reconcile. Detailed
@@ -4857,10 +4873,10 @@ alltuple rows remain generated with an exact manifest/fresh command.
 
 October11 reciprocal Beaufort fixed83 crib batch,recorded before computation:
 
-| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| Hypothesis / complete assumptions | Expected observation | Tier 1 test / state |
 | --- | --- | --- |
-| Reciprocal periodic83: c[t]=k[t modL]-p[t] mod83,L1..10. All29 fixed P83,38 exact SOC,8 unchanged GEN and288 group-specific Kalevala hypotheses. Canonical labels,c0metadata,c1event0,header15/bodycarry,commonkey/reset. | FirstL sums c+p derive every key entry;whole-window recurrence and coherent uncribbed text validate it. | NOTHING:all36,430 new eligible tuples contradict;11,710 prior logical preclusions receive0 execution credit.0 crib hits/decryptions/reads. |
-| Reciprocal plaintext-autokey83: c[t]=primer[t]-p[t] for t<L,then p[t-L]-p[t],L1..10. Same fixed alphabet/source/frame/reset. | A complete primer fits every reciprocal feedback constraint and yields coherent uncribbed text. | NOTHING:all46,906 new eligible tuples contradict;1,234 prior lag1 preclusions receive0 execution credit.0 crib hits/decryptions/reads. |
+| Reciprocal periodic83: c[t]=k[t modL]-p[t] mod83,L1..10. All29 fixed P83,38 exact SOC,8 unchanged GEN and 288 group-specific Kalevala hypotheses. Canonical labels,c0metadata,c1event0,header15/bodycarry,commonkey/reset. | FirstL sums c+p derive every key entry;whole-window recurrence and coherent uncribbed text validate it. | NOTHING:all 36,430 new eligible tuples contradict;11,710 prior logical preclusions receive0 execution credit.0 crib hits/decryptions/reads. |
+| Reciprocal plaintext-autokey83: c[t]=primer[t]-p[t] for t<L,then p[t-L]-p[t],L1..10. Same fixed alphabet/source/frame/reset. | A complete primer fits every reciprocal feedback constraint and yields coherent uncribbed text. | NOTHING:all 46,906 new eligible tuples contradict;1,234 prior lag1 preclusions receive0 execution credit.0 crib hits/decryptions/reads. |
 
 Implementation owns scripts/tier1_crib_beaufort.py and
 results/tier1_crib_beaufort_20261011/ in the idle codebooks worktree. These
@@ -4878,7 +4894,7 @@ reencryption and actual all-nine full/header/body reading are required for
 complete hits; unknown phases are never filled. Periodic keys deduplicate by
 primitive divisor period; autokey retains full primer and lag. Same exact
 privacy/input rules and about-one-hour cap; no new phrase,alphabet,frame,
-source fetch,scorer,null,p-value,fitted solver,Tier1 freeze/reviewer/map or
+source fetch,scorer,null,p-value,fitted solver,Tier 1 freeze/reviewer/map or
 supplied-word-pair credit. Detailed tuples/keys/witnesses may be ignored
 generated rows with compact summaries,raw manifests and fresh commands.
 
@@ -4897,10 +4913,10 @@ credit them. The correction changes overlap accounting,not either equation.
 Reciprocal batch source32,837 bytes/SHA256
 e1516f40744bc6f76e20846bb2e2207e35df842e96f47ea8bea0dadcf583b5d7
 matches its pre-Eye executed snapshot,unchanged through actual computation.
-Four fresh exact keys/fulltexts per model passed,with88 boundary roundtrips,
-13,778 rank-inverse pairs and8 independent carried-queue checks. Complete
+Four fresh exact keys/fulltexts per model passed,with 88 boundary roundtrips,
+13,778 rank-inverse pairs and 8 independent carried-queue checks. Complete
 cyclic-reflection aliases among registry orders:0. Of220,400 nominal rows,
-124,120 are capacity skips and12,944 are exact previous preclusions. All83,336
+124,120 are capacity skips and 12,944 are exact previous preclusions. All83,336
 genuinely new tuples contradict:SOURCE10,064,GEN1,672,Kalevala71,600.250,008
 member-specific key derivations repeat common constraints; they are not250,008
 independent trials. All3,938,184 available remaining scalar checks were assessed;
@@ -4909,11 +4925,11 @@ unidentified tuples,compatible keys,decryptions,readings or new supplied-word
 pairs. [Receipt/manifest](../results/tier1_crib_beaufort_20261011/RESULT.json)
 retains precise per-tuple preclusions and all assumptions.
 
-Next Tier1 complete-key idea,recorded before computation:
+Next Tier 1 complete-key idea,recorded before computation:
 
-| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| Hypothesis / complete assumptions | Expected observation | Tier 1 test / state |
 | --- | --- | --- |
-| Direct83 Gromark-style recurrence: one of the8 existing literal starter words supplies a columnar cipher alphabet C83 over fixed P83. Known plaintext derives the first5 mask residues; k[t]=(k[t-5]+k[t-4]) mod83 thereafter. Emit the P index of C83[(index_P(p)+k[t])mod83]. All29 fixed P83/current SOC,GEN,Kalevala cribs;c0metadata,c1event0,header15/bodycarry,reset common complete word/primer. | The derived5-residue primer predicts every remaining crib position and produces coherent uncribbed FI/EN. | NOTHING:34,732 distinct eligible hypothesis checks all contradict;88,160 nominal/53,428 ineligible,0 unidentified/compatible keys/decryptions/reads. SOC7,536,GEN1,292,KOC25,904 contradictions. [Receipt](../results/tier1_crib_gromark83_20261011/RESULT.json),[literal word/crib/alphabet rows](../results/tier1_crib_gromark83_20261011/KEY_TRIAL_ROWS.md). |
+| Direct83 Gromark-style recurrence: one of the8 existing literal starter words supplies a columnar cipher alphabet C83 over fixed P83. Known plaintext derives the first 5 mask residues; k[t]=(k[t-5]+k[t-4]) mod83 thereafter. Emit the P index of C83[(index_P(p)+k[t])mod83]. All29 fixed P83/current SOC,GEN,Kalevala cribs;c0metadata,c1event0,header15/bodycarry,reset common complete word/primer. | The derived5-residue primer predicts every remaining crib position and produces coherent uncribbed FI/EN. | NOTHING:34,732 distinct eligible hypothesis checks all contradict;88,160 nominal/53,428 ineligible,0 unidentified/compatible keys/decryptions/reads. SOC7,536,GEN1,292,KOC25,904 contradictions. [Receipt](../results/tier1_crib_gromark83_20261011/RESULT.json),[literal word/crib/alphabet rows](../results/tier1_crib_gromark83_20261011/KEY_TRIAL_ROWS.md). |
 
 Exact words are LUMIKKI,KOLMISILMÄ,NOITA,SAMPO,KALEVALA,VÄINÄMÖINEN,ILMARINEN,
 LOUHI,unchanged NFC-uppercase spellings from the earlier eight literal rows.
@@ -4941,29 +4957,29 @@ COMPACT_PREFIXES.json packets; GEN is the eight unchanged guesses above.
 Context is the named instructions/ledger/map/crib plan. The exact historical
 Gromark script and its KEY_TRIAL_ROWS/RESULT/CONTROLS are read-only baseline
 references,never imported or executed. No source fetch,private fixture,
-broad search,fitted solver,statistical screen or Tier1 review/map entry.
+broad search,fitted solver,statistical screen or Tier 1 review/map entry.
 Completed once with unchanged post-controls source; original26 decimal-mask
 baseline and four fresh83 exact-primer/fulltext controls PASS before Eye.
 All556,212 available post-primer checks were assessed;1,668,636 message-member
 checks repeat shared-prefix constraints. There are24,020 unique derived-key
-computations and10,712 cached-mask reuses; every different crib still received
+computations and 10,712 cached-mask reuses; every different crib still received
 its own full assessment. These are0 exact rule/crib aliases,not34,732 independent
 key recoveries. No compatible-key plaintext packet exists,so0 reading credit.
 The initial preparation failed only its U+XXXX registry guard before controls
 or canonical access; the failed source/incident are preserved. Correcting that
 guard left the equations/menu unchanged; the canonical values schema passed.
-Root imported10 compact/source files and21 raw-pin-verified ignored artifacts;
+Root imported10 compact/source files and 21 raw-pin-verified ignored artifacts;
 the own-source AST and executed-snapshot equality pass. Compact receipts total
 213,923 bytes;[manifest](../results/tier1_crib_gromark83_20261011/MANIFEST.json) and
 [portable commands](../results/tier1_crib_gromark83_20261011/FRESH_REGEN.md) preserve
-every key/witness and reproduction rule. No rerun,new supplied word or Tier2.
+every key/witness and reproduction rule. No rerun,new supplied word or Tier 2.
 
 October11 two next crib attacks, recorded before computation:
 
-| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| Hypothesis / complete assumptions | Expected observation | Tier 1 test / state |
 | --- | --- | --- |
 | Fixed-book Quagmire-II-style83: C=stableunique(word+P83),one of the same8 unchanged lore words. c[t]=index_P(C[(index_P(p[t])+K[t modL])mod83]),L1..10. All29 fixed P83/SOC/GEN/KOC windows;c0metadata,c1event0,header15/bodycarry,common reset. The residual index_C(P[c])-index_P(p) derives every key entry; check every remaining crib event. | A complete recurring mask matches the whole crib and yields coherent uncribbed FI/EN. | NOTHING:347,320 new eligible tuples all contradict;881,600 nominal/534,280 ineligible. SOC75,360/GEN12,920/KOC259,040 contradictions;0 unidentified/hits/decryptions/reads. [Receipt](../results/tier1_crib_quagmire83_20261011/RESULT.json),[word/assumption rows](../results/tier1_crib_quagmire83_20261011/KEY_TRIAL_ROWS.md). |
-| Fixed keyword-coordinate affine wheel: make a label permutation from stableunique(word)'s P indices plus unused indices in ascending P order; Q is its inverse. p[t]=a*(Q(c[t+2])-Q(c[t+1]))+b mod83,a!=0; earliest two distinct deltas identify a,b. Same29 P83/eight words/exact source and GEN windows;c0metadata,c1observed state,c2firsttext,header14/bodycarry,common key/reset. | Complete Q,a,b decrypt coherently; avoiding the single P[b] character prevents repeats,and common increments give a fixed conjugate-translation isomorph. | NOTHING:10,264 new eligible tuples all contradict;88,160 nominal/77,000 ineligible/896 applicable prior preclusions with0 new execution. SOC7,536/GEN32/KOC2,696 contradictions;0 unidentified/hits/decryptions/reads. The32 unchanged shorter KOC-A windows qualified without trimming. [Receipt](../results/tier1_crib_keyword_affine_wheel_20261011/RESULT.json),[word/assumption rows](../results/tier1_crib_keyword_affine_wheel_20261011/KEY_TRIAL_ROWS.md). |
+| Fixed keyword-coordinate affine wheel: make a label permutation from stableunique(word)'s P indices plus unused indices in ascending P order; Q is its inverse. p[t]=a*(Q(c[t+2])-Q(c[t+1]))+b mod83,a!=0; earliest two distinct deltas identify a,b. Same29 P83/eight words/exact source and GEN windows;c0metadata,c1observed state,c2firsttext,header14/bodycarry,common key/reset. | Complete Q,a,b decrypt coherently; avoiding the single P[b] character prevents repeats,and common increments give a fixed conjugate-translation isomorph. | NOTHING:10,264 new eligible tuples all contradict;88,160 nominal/77,000 ineligible/896 applicable prior preclusions with 0 new execution. SOC7,536/GEN32/KOC2,696 contradictions;0 unidentified/hits/decryptions/reads. The32 unchanged shorter KOC-A windows qualified without trimming. [Receipt](../results/tier1_crib_keyword_affine_wheel_20261011/RESULT.json),[word/assumption rows](../results/tier1_crib_keyword_affine_wheel_20261011/KEY_TRIAL_ROWS.md). |
 
 The read-only preflights used named instructions/ledger/map/crib/alphabet notes
 and registry; the wheel also used its exact prior own coordinate source and
@@ -4986,11 +5002,11 @@ packets' SOURCE_INSTANCES/INPUTS/RESULT metadata; wheel preclusions use only
 the named prior coordinate RESULT/KEY_TRIAL_ROWS. Before Eye computation,the
 packet's actual lengths corrected the preflight's mistaken blanket assumption
 that every KOC groupA window has24 characters:32 are20..23 and qualify without
-alteration;114 groupA24 and142 groupB20 windows exceed the23/19 frame. This is
+alteration;114 groupA24 and 142 groupB20 windows exceed the23/19 frame. This is
 source-capacity clarification,not a revised computed result or new crib.
 Same privacy/input rules:
 no fixture,broad search,old module execution,new source,scorer,null,fitting,
-Tier1 freeze/reviewer/map or supplied-word-pair expansion.
+Tier 1 freeze/reviewer/map or supplied-word-pair expansion.
 
 Both need four fresh exact complete-key/fulltext controls before Eye access,
 independent encoders/inverses and exact ordinary full/contextual-body replay.
@@ -5003,22 +5019,22 @@ empty packets provide0 reading credit. Keep compact tuple/key/witness
 receipts and ignored bulk with raw size/hash/portable regeneration manifests.
 
 Both completed once with unchanged post-controls source; four fresh exact
-key/fulltext controls PASS per model before Eye. Quagmire assessed all16,165,380
-remaining member checks; all214 supported word/P books are nonaffine,with0
+key/fulltext controls PASS per model before Eye. Quagmire assessed all 16,165,380
+remaining member checks; all 214 supported word/P books are nonaffine,with 0
 same-P book rotations or Gromark column-book rotation matches. Its1,041,960
 member key derivations repeat common opening constraints,not independent text.
-The wheel assessed all598,440 crib equations,including536,856 post-basis
+The wheel assessed all 598,440 crib equations,including536,856 post-basis
 constraints;7,145 proposed nonzero-a basis keys all fail the whole crib and
 are not compatible keys. It retained992 nominal parent-proof references:
-896 eligible preclusions and96 overlapping capacity skips,all0 execution.
-Root verified/imported12 compact/source files and15 ignored raw-pinned
+896 eligible preclusions and 96 overlapping capacity skips,all 0 execution.
+Root verified/imported12 compact/source files and 15 ignored raw-pinned
 artifacts; own-source AST/snapshot checks pass. Neither generated a plaintext
 candidate,so neither earns reading credit. There is0 new supplied-word credit,
-fitting,source fetch,Tier2 result or cipher-family exclusion.
+fitting,source fetch,Tier 2 result or cipher-family exclusion.
 
 October11 short linear-feedback mask attack,recorded before computation:
 
-| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| Hypothesis / complete assumptions | Expected observation | Tier 1 test / state |
 | --- | --- | --- |
 | Fixed-book additive LFSR-style mask over F83: C=stableunique(word+P),same8 exact lore words and the global fixed P83 catalog. c[t]=index_P(C[(index_P(p[t])+h[t])mod83]); h[t]=sum(a[j]*h[t-j],j1..d)mod83,d1..5,a[d]!=0. Exact SOC/GEN/KOC windows;c0metadata,c1event0,header15/bodycarry,common complete key/reset. | A crib uniquely determines the minimal reversible recurrence and its firstd seed residues; the forecast mask decrypts coherent uncribbed FI/EN. | NOTHING:172,468 new whole-crib degree checks all contradict;1,192 exact periodic-state aliases reuse prior negatives.456,000 nominal/282,340 ineligible;0 gaps,hits,decryptions or reading credit. [Result](../results/tier1_crib_lfsr_mask83_20261011/RESULT.json),[accounting](../results/tier1_crib_lfsr_mask83_20261011/ACCOUNTING.json),[tuples](../results/tier1_crib_lfsr_mask83_20261011/KEY_TRIAL_ROWS.md). This generalizes a running mask's taps,not the plaintext alphabet,book or framing. |
 
@@ -5027,7 +5043,7 @@ For each degree in ascending order,an earliest independent d-row basis derives
 all coefficients; all remaining equations must agree. Rank deficiency is
 UNIDENTIFIED and is not filled. Report a minimal complete key only after every
 smaller degree contradicts; a lower-degree identification gap remains UNCLEAR.
-Require a nonbasis equation; at13 characters/degree5 there are3. Last-tap-zero
+Require a nonbasis equation; at 13 characters/degree5 there are3. Last-tap-zero
 states are explicitly outside this reversible-LFSR screen,not silently
 shortened. The all-zero mask is a static-book alias. Preserve the full seed,
 degree and tap vector; do not fit unknown permutations or use an optimizer.
@@ -5036,7 +5052,7 @@ The raw autonomous-ciphertext recurrence result did not subtract a supplied
 plaintext crib,so it does not preclude this mask family. Quagmire aliases need
 the complete state to return after a covered period<=10,not merely a repeating
 observed prefix. Its exact matching word/P/crib/frame contradiction can then
-be reused with0 execution. Same-book affine degree1 can be a two-tap restriction;
+be reused with 0 execution. Same-book affine degree1 can be a two-tap restriction;
 full-map affinity must be established first. Gromark's fixed taps/columnar book
 are an alias only under exact complete decoder equivalence. Current214
 Quagmire books have0 affine/rotation matches; inspect existing receipts rather
@@ -5060,7 +5076,7 @@ GEN guesses,and canonical data/derived/messages.json only after the controls.
 The exact Quagmire83 and Gromark83 own sources/INPUTS/RESULT receipts may be
 read for alias scope,not executed or imported. No other source,private fixture,
 broad search,truth packet,old experiment,scorer,null,optimizer,fitted book,
-Tier1 review/freeze/map entry or new word/crib/alphabet. All nine are exposed.
+Tier 1 review/freeze/map entry or new word/crib/alphabet. All nine are exposed.
 Source,inputs and generated artifacts retain raw hashes and portable commands.
 
 Parallel preflights are read-only and use the same named instructions,ledger,
@@ -5074,8 +5090,8 @@ performs Eye/key calculations or earns an experimental result.
 
 The LFSR run is complete with source unchanged after canonical access. Four
 fresh exact degree/tap/seed/fulltext controls,1,660 all-rank contextual checks
-and52 boundary checks pass. All173,660 eligible degree rows actually perform
-basis derivation:111,727 distinct proposed tap/seed identities and61,933
+and 52 boundary checks pass. All173,660 eligible degree rows actually perform
+basis derivation:111,727 distinct proposed tap/seed identities and 61,933
 repeated-identity calculations. These are proposed hypotheses,not compatible
 keys; deduplicated metadata does not mean computation was skipped. The later
 ACCOUNTING receipt clarifies the unchanged computed result. Full-rank systems
@@ -5083,7 +5099,7 @@ leave0 identification gaps. New contradictions are SOC37,421/GEN6,421/KOC128,626
 prior aliases are259/39/894. All3,128,380 common equation positions reconcile as
 3,104,349 unaliased checks +1,445 alias-basis checks +22,586 skipped prior-alias
 checks. The9,313,047 member checks reuse shared evidence. No plaintext packet
-contains candidates. Root imported the own source/ten compact receipts and24
+contains candidates. Root imported the own source/ten compact receipts and 24
 raw-manifest-verified ignored artifacts; snapshot/AST/accounting checks pass
 without rerunning the experiment. No after-answer tuning or family exclusion.
 Root appended a fresh-workspace command clarification to FRESH_REGEN.md: this
@@ -5094,7 +5110,7 @@ unchanged. No regeneration was run to make this documentation correction.
 
 October11 progressive fixed-book mask,recorded before computation:
 
-| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| Hypothesis / complete assumptions | Expected observation | Tier 1 test / state |
 | --- | --- | --- |
 | Progressive Quagmire83 with fixed C=stableunique(word+P),same8 words/global30 orders; c[t]=index_P(C[(p[t]+K[t mod5]+floor(t/5)*q)mod83]),q!=0. Same exact SOC/GEN/KOC windows,c0metadata,c1event0,header15/bodycarry,common reset. | First six known residuals identify all six key residues; every later crib equation agrees and uncribbed text reads coherently. | NOTHING:34,467 new retained degree-six tuples all contradict;265 exact q0 prior aliases,56,468 ineligible/91,200 nominal.0 pending aliases,crib hits,outputs or reading credit. [Receipt](../results/tier1_crib_progressive_quagmire83_20261011/RESULT.json),[tuples](../results/tier1_crib_progressive_quagmire83_20261011/KEY_TRIAL_ROWS.md). |
 
@@ -5114,7 +5130,7 @@ results/tier1_crib_progressive_quagmire83_20261011/ in its isolated worktree.
 Use the exact same LFSR input allowlist and privacy rules above. Four fresh
 exact six-residue/fulltext controls use K[0,4,9,16,25]/q7,
 K[82,0,1,0,82]/q82,K[3,3,3,3,4]/q1,and K[11,27,0,45,8]/q41.
-Independent encoder/inverse,alias,corruption,reset/carry and415-period wrap
+Independent encoder/inverse,alias,corruption,reset/carry and 415-period wrap
 checks precede Eye access. No unperformed alias/preclusion receives new
 execution credit; record actual arithmetic separately. Preserve complete
 keys,all source/frame assumptions and actual full-output reading coverage.
@@ -5132,9 +5148,9 @@ candidate exists and no string receives reading credit.
 
 October11 affine ciphertext-feedback digraph,recorded before computation:
 
-| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| Hypothesis / complete assumptions | Expected observation | Tier 1 test / state |
 | --- | --- | --- |
-| Direct83 pair feedback y[j]=M*p[j]+N*y[j-1]+b over F83; fixed30 P orders,canonical ciphertext labels,exact SOC/GEN/KOC windows. c0metadata,c1pairphase0,virtual previous pair(0,0),header15/bodycarry,common reset. Require det(M)!=0 and det(T)!=0,T=[M[:,0],M[:,1]+N[:,1]]. | Five independent crib-pair rows identify all ten residues; every remaining full/partial known coordinate agrees,and uncribbed text is coherent. | NOTHING:all4,814 new eligible systems have augmented contradictions;6,586 ineligible/11,400 nominal.0 gaps,complete keys,decodes or reading credit. [Receipt](../results/tier1_crib_affine_feedback_digraph_20261011/RESULT.json),[tuples](../results/tier1_crib_affine_feedback_digraph_20261011/KEY_TRIAL_ROWS.md). |
+| Direct83 pair feedback y[j]=M*p[j]+N*y[j-1]+b over F83; fixed30 P orders,canonical ciphertext labels,exact SOC/GEN/KOC windows. c0metadata,c1pairphase0,virtual previous pair(0,0),header15/bodycarry,common reset. Require det(M)!=0 and det(T)!=0,T=[M[:,0],M[:,1]+N[:,1]]. | Five independent crib-pair rows identify all ten residues; every remaining full/partial known coordinate agrees,and uncribbed text is coherent. | NOTHING:all 4,814 new eligible systems have augmented contradictions;6,586 ineligible/11,400 nominal.0 gaps,complete keys,decodes or reading credit. [Receipt](../results/tier1_crib_affine_feedback_digraph_20261011/RESULT.json),[tuples](../results/tier1_crib_affine_feedback_digraph_20261011/KEY_TRIAL_ROWS.md). |
 
 Regressors are [p0,p1,previous_y0,previous_y1,1]. Augmented inconsistency is
 a contradiction; consistent rank below5 stays UNIDENTIFIED. An odd known
@@ -5169,15 +5185,15 @@ all-nine readouts/replays are retained if there are hits. No new source,
 alphabet,crib,scorer,null,fitted optimizer,freeze,review or map entry.
 
 Feedback digraph run completed with source unchanged after canonical access.
-Four exact M/N/b controls,twelve full/contextual-body roundtrips and664
+Four exact M/N/b controls,twelve full/contextual-body roundtrips and 664
 independent short-message checks pass. A list/tuple representation correction
 occurred during implementation before the first control preparation; no
 failed preparation or after-Eye source change occurred. All eligible systems
-have rank5 and every149,682 full pair equation was checked. Their contradictions
+have rank5 and every 149,682 full pair equation was checked. Their contradictions
 make the4,020 available partial-known-coordinate tests unnecessary. New
 contradictions are SOC1,056/GEN178/KOC3,580;no matching N0 reuse is needed.
-Root imported own source/six compact receipts and22 verified ignored artifacts;
-snapshot/AST checks pass with0 experimental reruns. This closes those exact
+Root imported own source/six compact receipts and 22 verified ignored artifacts;
+snapshot/AST checks pass with 0 experimental reruns. This closes those exact
 crib/alphabet/frame equations,not every pair-feedback cipher.
 
 October11 generated casing supplement,recorded before preparation:
@@ -5199,7 +5215,7 @@ source fetch,old script execution or private/truth/scratch access. These
 guesses are for future declared attempts; no running agent's source/input
 menu changes. Source-only preparation earns0 decryption/idea-hit credit.
 
-Preparation completed with16 exact new literals/32 group hypotheses and0
+Preparation completed with 16 exact new literals/32 group hypotheses and 0
 prior text aliases. Over30 fixed orders:960 nominal support rows =356 eligible
 +120 overlength +484 unsupported under exclusive capacity-first accounting.
 P83-030 supports none because SPACE remains present. Source/input raw pins
@@ -5211,12 +5227,12 @@ author's choice and the current three screens retain their unchanged inputs.
 
 October11 canonical83 prefix-carrier attack,recorded before computation:
 
-| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| Hypothesis / complete assumptions | Expected observation | Tier 1 test / state |
 | --- | --- | --- |
 | Full83 plaintext via a canonical ordered prefix code over82 commands: P indices0..80 emit[p],81 emits[81,0],82 emits[81,1]. Wire q=(command+K[t modL])mod82,L1..10; c[t]=(previous_c+1+q)mod83. Fixed30 P orders; exact SOC/GEN/KOC plus the sixteen newly declared literal casing guesses. c0metadata,virtual previous_c0,c1command event0,header15 command events/bodycarry,common reset. | Crib command expansion identifies the complete periodic key; every later crib command agrees,strict complete decoding yields coherent uncribbed FI/EN,and ordinary replay preserves all wire events. | NOTHING:50,258 new whole-crib checks all contradict;42 K0 common-grammar reuses,73,300 ineligible/123,600 nominal.0 hits,outputs or reading credit. [Result](../results/tier1_crib_prefix_carrier83_20261011/RESULT.json),[tuples](../results/tier1_crib_prefix_carrier83_20261011/KEY_TRIAL_ROWS.md). |
 
 This is a periodic-mask extension of the earlier prefix wheel,not a new code
-invention. It supports all83 fixed plaintext symbols instead of guessing an
+invention. It supports all 83 fixed plaintext symbols instead of guessing an
 82-character inventory. Every emitted increment is1..82 over F83,so wire
 labels cannot repeat adjacently. Equal plaintext passages imply equal command
 sequences; equal key phase and parser state then give translated label
@@ -5259,16 +5275,16 @@ visible; printability,crib compatibility and wire replay are not plaintext.
 
 Prefix run completed with source unchanged after canonical access. Four exact
 key/fulltext controls,332 all-character checks,320 invalid-suffix checks,332
-translation checks and28 ending/boundary checks pass. A pre-canonical CLI
+translation checks and 28 ending/boundary checks pass. A pre-canonical CLI
 change added explicit fresh --out output and clarified K0's global grammar
 scope; the initial preparation/source are preserved alongside the final
 preparation,and controls passed again before any actual input. No mathematical
 rule or candidate menu changed. New contradictions are SOC10,508/GEN1,760/
 KOC34,438/CASE3,552. The42 global K0 reuses (12/0/22/8) leave local crib
 consistency unassessed and skip822 local equations. All773,888 unprecluded
-post-key equations and2,321,664 duplicate member equations were evaluated.
+post-key equations and 2,321,664 duplicate member equations were evaluated.
 The31,640 distinct primitive proposed keys are not compatible keys; all actual
-cribs contradict. Root imported own source/nine compact receipts and27 pinned
+cribs contradict. Root imported own source/nine compact receipts and 27 pinned
 ignored artifacts;snapshot/AST/empty output checks pass without rerunning the
 experiment. No invalid candidate is concealed and no reading credit is earned.
 
@@ -5290,7 +5306,7 @@ The [primary Gutenberg page](https://www.gutenberg.org/ebooks/45046),read
 2026-10-11,lists both Lumikki and Yksisilmä,Kaksisilmä ja Kolmisilmä in the
 collection; that cooccurrence is not evidence of Noita use or a new community
 discovery. The cached book is the1876 Finnish translation,publicly released
-by Gutenberg in2014,current text updated2024. Historical mvelzel work already
+by Gutenberg in 2014,current text updated2024. Historical mvelzel work already
 found no first-family source fingerprint or successful Cessation-style walk
 in its Snow White text. Those scopes do not test the current complete-key crib
 models,but they remain relevant negative evidence. No new hash search follows.
@@ -5304,12 +5320,12 @@ The539,923-byte book has SHA256
 b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2.
 No fetch,old-source execution,cipher,key,null,scorer,review,freeze,map entry,
 private/truth/scratch or broad search. Root owns this ledger/import/Git.
-This is source-only preparation with0 direct-decryption trial credit.
+This is source-only preparation with 0 direct-decryption trial credit.
 
-Preparation completed:all50 first prose paragraphs resolve,0 ambiguous.
+Preparation completed:all 50 first prose paragraphs resolve,0 ambiguous.
 The200 story/case/group instances deduplicate to186 exact group/text cribs,
-with14 internal aliases and0 exact SOC/KOC/GEN/casing aliases. The fixed30
-orders give1,924 eligible crib/alphabet pairs of5,580;P83-030 supports0.
+with 14 internal aliases and 0 exact SOC/KOC/GEN/casing aliases. The fixed30
+orders give1,924 eligible crib/alphabet pairs of 5,580;P83-030 supports0.
 No Eye input,key,cipher,scorer or null was accessed. These are additional
 source hypotheses,not186 decryption attempts or evidence of author use.
 The numbered body headings retain two presentation differences from the
@@ -5339,14 +5355,14 @@ carried-mask version with a rewound unrestricted seed is the same body family,
 so it adds0 separate attacks. Earlier c1-start negatives do not preclude new
 c16-start constraints. Ordinary body reencryption and verbatim-header record
 replay are distinct; no header plaintext would be recovered. The proposed
-four exact controls and input/alias scopes remain a read-only preflight with0
+four exact controls and input/alias scopes remain a read-only preflight with 0
 actual key/cipher computations; no implementation agent is assigned yet.
 
 October11 published Base83 alphabet continuation,recorded before computation:
 
-| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| Hypothesis / complete assumptions | Expected observation | Tier 1 test / state |
 | --- | --- | --- |
-| The full independently published BlurHash Base83 digit order is a plaintext inventory. Exact P83-030 as an escaped JSON string:`"0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz#$%*+,-.:;=?@[]^_{\u007c}~"`;83 symbols,no padding/truncation/new order. For identity ciphertext-autokey c[t]=p[t]+c[t-L] mod83 after the primer,L1..10,c0metadata,c1event0,header15/bodycarry,body p[t]=c[t]-c[t-L]. | Primer-independent complete bodies read as coherent English without invented separators; any Finnish decoding must preserve the alphabet's accent limitation. | Registration COMPLETE/author use UNKNOWN:0 same-set/order aliases,all380 unchanged cribs unsupported. Body reading NOTHING:all90 full bodies/8,920 characters read,0 coherent/unread;90 ordinary contextual body checks pass,0 complete primers/full-message decryptions. [Fixed addition](../results/tier1_base83_alphabet_bodies_20261011/ALPHABETS.json),[receipt](../results/tier1_base83_alphabet_bodies_20261011/RESULT.json). |
+| The full independently published BlurHash Base83 digit order is a plaintext inventory. Exact P83-030 as an escaped JSON string:`"0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz#$%*+,-.:;=?@[]^_{\u007c}~"`;83 symbols,no padding/truncation/new order. For identity ciphertext-autokey c[t]=p[t]+c[t-L] mod83 after the primer,L1..10,c0metadata,c1event0,header15/bodycarry,body p[t]=c[t]-c[t-L]. | Primer-independent complete bodies read as coherent English without invented separators; any Finnish decoding must preserve the alphabet's accent limitation. | Registration COMPLETE/author use UNKNOWN:0 same-set/order aliases,all 380 unchanged cribs unsupported. Body reading NOTHING:all 90 full bodies/8,920 characters read,0 coherent/unread;90 ordinary contextual body checks pass,0 complete primers/full-message decryptions. [Fixed addition](../results/tier1_base83_alphabet_bodies_20261011/ALPHABETS.json),[receipt](../results/tier1_base83_alphabet_bodies_20261011/RESULT.json). |
 
 The [primary TypeScript source](https://github.com/woltapp/blurhash/blob/master/TypeScript/src/base83.ts)
 was read on2026-10-11; its full digitCharacters array supplies the independent
@@ -5364,21 +5380,21 @@ old fixed registry,SOC/KOC COMPACT_PREFIXES,eight unchanged GEN guesses,and
 canonical message values only after four fresh synthetic controls. The source
 alphabet above is a transcribed data constant; no downloaded code is executed
 or imported. No other source fetch or payload,private fixture,broad search,
-fitted solver,scorer,null,p-value,Tier1 reviewer/freeze/map or new supplied word.
+fitted solver,scorer,null,p-value,Tier 1 reviewer/freeze/map or new supplied word.
 Own source must pin the new fixed candidate and exact old-registry overlap,
-ordinary carried-body inversion/replay,and all90 full body outputs with actual
+ordinary carried-body inversion/replay,and all 90 full body outputs with actual
 UTF8 reading separated from computed unread flags. Missing primers remain
-unknown; these are10 conditional interpretations,not90 recovered full messages.
+unknown; these are 10 conditional interpretations,not90 recovered full messages.
 
 Completed once with immutable source after canonical access; four fresh
-synthetic controls and332 all-rank/48 boundary checks pass before that access.
+synthetic controls and 332 all-rank/48 boundary checks pass before that access.
 All90 bodies were actually read in three untruncated UTF8 batches; the original
 computed-unread flags remain in the immutable packet and the separate
 [reading receipt](../results/tier1_base83_alphabet_bodies_20261011/READING.json)
 records90read/0unread. No SPACE/accents/separators were inserted. All380 source
 hypotheses are membership-ineligible;two GEN cases also exceed their window.
 This does not reject the new alphabet in other cipher rules. Root imported10
-compact/source files and14 manifest-verified ignored artifacts; executed-source
+compact/source files and 14 manifest-verified ignored artifacts; executed-source
 equality/AST checks pass. The alphabet literal is83 UTF8 bytes,SHA256
 e3b34a37250506e223dbc823df8169301b6a4726e28e11b83a12c41a596e51c0.
 Original catalog13memberships/29orders plus this fixed addition now gives
@@ -5388,10 +5404,10 @@ The additive-body continuation total is300 interpretations/2,700 outputs/
 
 October11 two direct-read extensions, recorded before computation:
 
-| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| Hypothesis / complete assumptions | Expected observation | Tier 1 test / state |
 | --- | --- | --- |
-| The same ciphertext-autokey83 lag1..10 model has a primer-independent body: p[t]=(y[t]-y[t-L]) mod83 for t>=15. All29 fixed P83 orders, identity labels,c0 metadata,c1 text,header15/body carry. | The fully determined body reads as sustained Finnish/English even if none of the sourced opening guesses identifies its primer. | NOTHING:all290 fixed alphabet/lag interpretations,2,610 full conditional bodies/258,680 characters read,0 unread/coherent passages.2,610 ordinary contextual body reencryption checks pass;0 complete primers/full messages/new key or word pairs. Four fresh controls PASS. [Receipt/manifest](../results/tier1_ciphertext_autokey_bodies_20261011/RESULT.json). hashes owns the separate script/package; original sourced screen preserved. |
-| General invertible affine digraph over F83: F(x)=M*x+b, direct canonical ciphertext labels,29 fixed P83 orders/38 unchanged SOC cribs,c0 metadata,c1 pair phase0,header15/body c16 carries alignment. Earliest three affinely independent plaintext pairs derive the entire M,b. An odd final triple X0,X1,z is encoded C=F(X),D=F((z,C1)),then D0,D1,C0; no extra tail key. | A complete nonsingular crib-derived key matches every complete prefix pair and the known half of its final odd pair, then decrypts uncribbed text readably. | NOTHING:1,056 eligible complete nonsingular M,b keys all contradict;1,148 unsupported/2,204 nominal;0 rank deficiencies/singular rejects/tail overlaps/crib hits/full decryptions/reads. Four fresh exact key/plaintext controls PASS. [Receipt/source provenance](../results/tier1_sourced_crib_affine_digraph_20261011/RESULT.json), [every tuple](../results/tier1_sourced_crib_affine_digraph_20261011/KEY_TRIAL_ROWS.md). small-key owned the reassigned idle geometry checkout; length1 remains unsupported,without arbitrary patch. |
+| The same ciphertext-autokey83 lag1..10 model has a primer-independent body: p[t]=(y[t]-y[t-L]) mod83 for t>=15. All29 fixed P83 orders, identity labels,c0 metadata,c1 text,header15/body carry. | The fully determined body reads as sustained Finnish/English even if none of the sourced opening guesses identifies its primer. | NOTHING:all 290 fixed alphabet/lag interpretations,2,610 full conditional bodies/258,680 characters read,0 unread/coherent passages.2,610 ordinary contextual body reencryption checks pass;0 complete primers/full messages/new key or word pairs. Four fresh controls PASS. [Receipt/manifest](../results/tier1_ciphertext_autokey_bodies_20261011/RESULT.json). hashes owns the separate script/package; original sourced screen preserved. |
+| General invertible affine digraph over F83: F(x)=M*x+b, direct canonical ciphertext labels,29 fixed P83 orders/38 unchanged SOC cribs,c0 metadata,c1 pair phase0,header15/body c16 carries alignment. Earliest three affinely independent plaintext pairs derive the entire M,b. An odd final triple X0,X1,z is encoded C=F(X),D=F((z,C1)),then D0,D1,C0; no extra tail key. | A complete nonsingular crib-derived key matches every complete prefix pair and the known half of its final odd pair, then decrypts uncribbed text readably. | NOTHING:1,056 eligible complete nonsingular M,b keys all contradict;1,148 unsupported/2,204 nominal;0 rank deficiencies/singular rejects/tail overlaps/crib hits/full decryptions/reads. Four fresh exact key/plaintext controls PASS. [Receipt/source provenance](../results/tier1_sourced_crib_affine_digraph_20261011/RESULT.json), [every tuple](../results/tier1_sourced_crib_affine_digraph_20261011/KEY_TRIAL_ROWS.md). small-key owned the reassigned idle geometry checkout; length 1 remains unsupported,without arbitrary patch. |
 
 Root checked the exact ledger/map before these extensions. Ciphertext-feedback
 body reads use only the current fixed registry and canonical messages after
@@ -5405,7 +5421,7 @@ body reencryption prepends plaintext slot14, carries phase, then drops its first
 output. The historical modulo82 keyword-shear/nonzero-gap model is a different
 tuple. These models permit repeats and provide no universal isomorph, flatness
 or mod101 guarantee. No scorer, statistical screen, source fetch, fitted solver,
-Tier1 reviewer/freeze/map entry or historical supplied-word credit. An imposed
+Tier 1 reviewer/freeze/map entry or historical supplied-word credit. An imposed
 crib is compatibility; sustained uncribbed text plus ordinary reencryption is
 SIGNAL. At most about one hour per family; preserve every assumption and key.
 
@@ -5417,13 +5433,13 @@ SHA256 2a22a68154afbf5bd16527e8edca3e12fd5fc4b450fe19ba8b53e533f3a987b9),
 plus exact instructions/ledger/alphabet registry. They do not edit files, fit
 keys, score/filter outputs, review methodology or fetch sources. Root owns
 coverage receipts; hashes owns finalizing reading metadata. These are readers
-executing the same Tier1 screen, not independent reviewers or new experiments.
+executing the same Tier 1 screen, not independent reviewers or new experiments.
 All four cohorts completed their full assigned range, preserving UTF8 and every
-body slot, with0 sustained FI/EN and0 unread. The developer-sources first batch
+body slot, with 0 sustained FI/EN and 0 unread. The developer-sources first batch
 had damaged console encoding and was fully reprinted/read correctly; its45
 bodies/4,460 characters receive unique credit once, with the replay recorded.
 Other cohorts needed0 reprints. This negative reading covers all possible
-primers under all290 exact canonical-coordinate/alphabet/lag/frame choices:
+primers under all 290 exact canonical-coordinate/alphabet/lag/frame choices:
 no primer affects any body slot. It does not exclude arbitrary label coordinates,
 different feedback, lags/framing/alphabets, nontext plaintext or another language.
 
@@ -5439,20 +5455,20 @@ access. No cipher equation, alphabet, crib, numerical label or menu changed.
 All-nine inputs were already exposed; no freeze/blind validation is claimed.
 
 At the earlier sourced/digraph checkpoint:119,712 nominal rows =47,808 eligible checks
-and71,904 ineligible rows.47,804 contradictions and4 incomplete coordinate fits;
+and 71,904 ineligible rows.47,804 contradictions and 4 incomplete coordinate fits;
 0 consistent complete keys/full-message decryptions. The five sourced screens
 add70,528 nominal/33,792 eligible contradictions/36,736 unsupported rows; they
-retain all38 exact prefixes and56 origins,with18 source aliases adding0 trials.
+retain all 38 exact prefixes and 56 origins,with 18 source aliases adding0 trials.
 Primer-independent body reads are a separate290-interpretation execution of the
 same C-autokey settings, not2,610 independent cipher hypotheses or recovered keys.
 
 October11 sourced complete-key crib batch, recorded before computation:
 
-| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| Hypothesis / complete assumptions | Expected observation | Tier 1 test / state |
 | --- | --- | --- |
-| Vigenere83 with period1..10 and plaintext-autokey83 with lag1..10; identity ciphertext labels, all29 fixed P83 orders and all38 unchanged SOC source prefixes. c0 metadata,c1 text phase0,header15/body c16 carries clock,reset primer per message. | First L residuals identify the complete primer; the remaining whole source window satisfies periodicity or plaintext feedback, then the uncribbed suffix reads coherently. | NOTHING:10,560 eligible contradictions per family;21,120 combined/22,960 unsupported rows/44,080 nominal.63,360 message-specific primer derivations;0 consistent keys/decryptions/reads. Four fresh exact controls per family PASS;2,560 checks have less than two full periods, with exact remaining constraints recorded. [Receipt/manifest](../results/tier1_sourced_crib_periodic_20261011/RESULT.json), [every period/lag tuple](../results/tier1_sourced_crib_periodic_20261011/KEY_TRIAL_ROWS.md). geometry owns the isolated script/package; this changes sourced cribs/case, not the original eight-guess equations. |
-| Ciphertext-autokey83 with lag1..10, c[t]=p[t]+k[t] mod83; k[t]=primer[t] initially, then c[t-L]. Identity labels, all29 P83 orders/all38 SOC prefixes; c0 metadata,c1 text phase0,header15/body carry,reset per message. | The first L residuals identify a complete primer and all remaining source characters equal the fixed ciphertext-difference readout; uncribbed text under that key is coherent. | NOTHING:10,560 eligible contradictions/11,480 unsupported/22,040 nominal;31,680 message checks and414,240 post-primer constraints.10,560 derived key instances/8,302 distinct before filtering,0 consistent keys/decryptions/reads. Four fresh exact primer/plaintext controls PASS. [Receipt/manifest](../results/tier1_sourced_crib_ciphertext_autokey_20261011/RESULT.json), [every lag tuple](../results/tier1_sourced_crib_ciphertext_autokey_20261011/KEY_TRIAL_ROWS.md). hashes owns the isolated script/package; no free coordinates or word-dictionary credit. |
-| Affine83 wheel p[t]=A*(c[t+2]-c[t+1])+B mod83, nonzero A; all29 P83/all38 SOC prefixes, c0 metadata,c1 observed initial wheel state,c2 first text,header14/body c16 carries previous label,reset at observed c1. | Earliest distinct raw crib gaps identify A,B; every other whole-window character agrees, then the complete all-nine decoder reads coherently. | NOTHING:1,056 eligible contradictions/1,148 unsupported/2,204 nominal;3,168 message-specific A/B derivations,0 rank deficiencies/A0 rejects/crib hits/decryptions/reads.1,055 first contradictions at c4,one at c5. Four fresh exact controls PASS. [Receipt/manifest](../results/tier1_sourced_crib_affine_wheel_20261011/RESULT.json), [every tuple](../results/tier1_sourced_crib_affine_wheel_20261011/KEY_TRIAL_ROWS.md). codebooks owns the isolated script/package; c2/no-V differs from earlier c1/V framing. |
+| Vigenere83 with period1..10 and plaintext-autokey83 with lag1..10; identity ciphertext labels, all 29 fixed P83 orders and all 38 unchanged SOC source prefixes. c0 metadata,c1 text phase0,header15/body c16 carries clock,reset primer per message. | First L residuals identify the complete primer; the remaining whole source window satisfies periodicity or plaintext feedback, then the uncribbed suffix reads coherently. | NOTHING:10,560 eligible contradictions per family;21,120 combined/22,960 unsupported rows/44,080 nominal.63,360 message-specific primer derivations;0 consistent keys/decryptions/reads. Four fresh exact controls per family PASS;2,560 checks have less than two full periods, with exact remaining constraints recorded. [Receipt/manifest](../results/tier1_sourced_crib_periodic_20261011/RESULT.json), [every period/lag tuple](../results/tier1_sourced_crib_periodic_20261011/KEY_TRIAL_ROWS.md). geometry owns the isolated script/package; this changes sourced cribs/case, not the original eight-guess equations. |
+| Ciphertext-autokey83 with lag1..10, c[t]=p[t]+k[t] mod83; k[t]=primer[t] initially, then c[t-L]. Identity labels, all 29 P83 orders/all 38 SOC prefixes; c0 metadata,c1 text phase0,header15/body carry,reset per message. | The first L residuals identify a complete primer and all remaining source characters equal the fixed ciphertext-difference readout; uncribbed text under that key is coherent. | NOTHING:10,560 eligible contradictions/11,480 unsupported/22,040 nominal;31,680 message checks and 414,240 post-primer constraints.10,560 derived key instances/8,302 distinct before filtering,0 consistent keys/decryptions/reads. Four fresh exact primer/plaintext controls PASS. [Receipt/manifest](../results/tier1_sourced_crib_ciphertext_autokey_20261011/RESULT.json), [every lag tuple](../results/tier1_sourced_crib_ciphertext_autokey_20261011/KEY_TRIAL_ROWS.md). hashes owns the isolated script/package; no free coordinates or word-dictionary credit. |
+| Affine83 wheel p[t]=A*(c[t+2]-c[t+1])+B mod83, nonzero A; all 29 P83/all 38 SOC prefixes, c0 metadata,c1 observed initial wheel state,c2 first text,header14/body c16 carries previous label,reset at observed c1. | Earliest distinct raw crib gaps identify A,B; every other whole-window character agrees, then the complete all-nine decoder reads coherently. | NOTHING:1,056 eligible contradictions/1,148 unsupported/2,204 nominal;3,168 message-specific A/B derivations,0 rank deficiencies/A0 rejects/crib hits/decryptions/reads.1,055 first contradictions at c4,one at c5. Four fresh exact controls PASS. [Receipt/manifest](../results/tier1_sourced_crib_affine_wheel_20261011/RESULT.json), [every tuple](../results/tier1_sourced_crib_affine_wheel_20261011/KEY_TRIAL_ROWS.md). codebooks owns the isolated script/package; c2/no-V differs from earlier c1/V framing. |
 
 Root owns main docs/import/Git. Every implementation has the exact allowlist:
 current AGENTS/SOLVE_GOAL/IDEAS and research-map; named CRIB_ATTACK_PLAN,
@@ -5464,16 +5480,16 @@ meaningful arithmetic, framing and four fresh key/plaintext controls. Prior
 named pure-math implementation sources may be read only to confirm equations;
 no old module import/execution or old output/truth packet. Root checked the
 exact ledger/map for overlap first. No new alphabet/key dictionary/source fetch,
-offset/sign menu, null/p-value/scorer/fitted solver/free coordinates, Tier1
+offset/sign menu, null/p-value/scorer/fitted solver/free coordinates, Tier 1
 freeze/reviewer/map node, historical supplied-word credit or private input.
 At most about1hour per family. Full assumptions/actual numerical keys and
 contradictions go in manifest-pinned generated records; compact tables group
 only presentation, preserving every period/lag row. Source-prefix aliases have
-already been deduplicated, retaining all56 source origins. A consistent imposed
+already been deduplicated, retaining all 56 source origins. A consistent imposed
 source window is compatibility, not independent plaintext confirmation.
 Deduplicate successful complete keys before all-nine decoding, ordinary full
 and carried-body reencryption, then actually read every surviving output.
-Unidentified/rank-deficient or unsupported rows stay UNCLEAR with0 full decode.
+Unidentified/rank-deficient or unsupported rows stay UNCLEAR with 0 full decode.
 These ordinary83 models permit repeats: no universal no-repeat, flatness,
 mod101 or actual-isomorph explanation is claimed. Short13-character source
 windows do not supply two cycles for every L; record the actual constrained
@@ -5492,10 +5508,10 @@ authoritative; text-LF fields there have no meaning for binary gzip data.
 
 October11 next known-plaintext batch, recorded before computation:
 
-| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| Hypothesis / complete assumptions | Expected observation | Tier 1 test / state |
 | --- | --- | --- |
 | An affine ciphertext-autokey wheel uses p[t]=A*(y[t]-y[t-1])+B mod83, A nonzero, with one virtual initial label V. Same29 fixed alphabets/eight generated cribs; c0 ignored,c1 first plaintext,header15/body carry,reset(A,B,V) per message. | Two distinct later crib gaps identify A,B; first crib character identifies V. Whole-crib consistency yields a complete decoder and readable uncribbed text. | NOTHING:178 eligible tuples all contradict at c4;286 capacity skips,534 complete message-specific(A,B,V) records,0 rank deficiencies/A0 rejects/crib hits/decryptions/reads. Four exact controls PASS. [Imported receipt](../results/tier1_crib_affine_autokey_20261011/RESULT.json), [all tuples](../results/tier1_crib_affine_autokey_20261011/KEY_TRIAL_ROWS.md). No universal no-repeat guarantee: plaintext value B would repeat a label. |
-| A prefix-coded cyclic wheel represents all83 plaintext values with82 nonzero steps: q=(p+b) mod83, q0..80 -> [q+1], q81 -> [82,1], q82 -> [82,2]; observed gap=step/a mod83, a nonzero. Same29 alphabets/eight cribs; c0 metadata,c1 initial wheel label,plaintext startsc2; header/raw-index15/body16 carries wheel and parser. | For each b0..82, the first encoded crib step identifies a. Whole encoded-crib consistency yields an invertible decoder, guarantees no adjacent repeats and retains all83 characters. | NOTHING:9,972 eligible checks all contradict;21,912 unsupported and6,628 encoded-too-long rows. Separate82 scales x9 complete parses give203 valid individual frames but0 scales valid across all nine; each scale has a failure witness, independent of b/alphabet. Four exact controls PASS;0 crib hits/full decryptions/reads. [Imported scope/result](../results/tier1_crib_escape_wheel_20261011/RESULT.json), [all tuples](../results/tier1_crib_escape_wheel_20261011/KEY_TRIAL_ROWS.md). This is an invented83-to82-step code, not a Noita source claim. |
+| A prefix-coded cyclic wheel represents all 83 plaintext values with 82 nonzero steps: q=(p+b) mod83, q0..80 -> [q+1], q81 -> [82,1], q82 -> [82,2]; observed gap=step/a mod83, a nonzero. Same29 alphabets/eight cribs; c0 metadata,c1 initial wheel label,plaintext startsc2; header/raw-index15/body16 carries wheel and parser. | For each b0..82, the first encoded crib step identifies a. Whole encoded-crib consistency yields an invertible decoder, guarantees no adjacent repeats and retains all 83 characters. | NOTHING:9,972 eligible checks all contradict;21,912 unsupported and 6,628 encoded-too-long rows. Separate82 scales x9 complete parses give203 valid individual frames but0 scales valid across all nine; each scale has a failure witness, independent of b/alphabet. Four exact controls PASS;0 crib hits/full decryptions/reads. [Imported scope/result](../results/tier1_crib_escape_wheel_20261011/RESULT.json), [all tuples](../results/tier1_crib_escape_wheel_20261011/KEY_TRIAL_ROWS.md). This is an invented83-to82-step code, not a Noita source claim. |
 | Equal83 Chaocipher uses one fixed LUMIKKI-derived book A=unique(word+P83); left numeric labels are P83 indices of A and right A has unknown initial rotation rho. All29 alphabets/eight cribs, c0 metadata/c1 text/header15 carried. | First crib/cipher symbol derives rho=(index_A(crib0)-index_L(c1)) mod83; the remaining crib tests the complete two-book state and then uncribbed text. | NOTHING:178 eligible whole-group checks/534 message-crib decodes,178 derived key instances/86 distinct complete initial keys before filtering;0 whole-crib matches,all-nine candidates or plaintext reads.286 unsupported/too-long rows remain UNCLEAR. Primary26 vector and four exact rotation controls PASS. [Imported receipt](../results/tier1_crib_chaocipher_rotation_20261011/RESULT.json), [all tuples](../results/tier1_crib_chaocipher_rotation_20261011/KEY_TRIAL_ROWS.md). No universal no-repeat/flatness/mod101 claim. |
 
 These screens use only current instructions/ledger/map, the exact fixed registry,
@@ -5519,7 +5535,7 @@ recipe and older30-readable equal83 recipe; no historical trial is rerun.
 The read-only preflight supplied0 input/key executions or edits. No arbitrary
 book recovery: the keyword is fixed, only rho is analytically identified.
 
-The escape-wheel screen also checked a necessary full-message parse for all82
+The escape-wheel screen also checked a necessary full-message parse for all 82
 nonzero multipliers. Parsing depends only on a and the raw gaps, not on the
 83-character alphabet order or cyclic offset b. A concrete invalid-escape or
 trailing-escape witness for each a closes this exact prefix-code/framing
@@ -5530,20 +5546,20 @@ All82 scales fail at least one complete message under the exact framing; this
 does not rule out another escape code, coordinate permutation, reset or offset.
 Root imported pinned compact receipts/scripts and ignored generated manifests;
 integration checks verified bytes, source snapshots and schemas without
-rerunning experiments or adding Tier1 reviewers/map entries. Across the five
+rerunning experiments or adding Tier 1 reviewers/map entries. Across the five
 completed crib screens:48,720 nominal rows =13,888 eligible checks +34,832
 ineligible rows;0 crib-compatible candidate keys or full plaintext reads.
 
 October11 arbitrary-coordinate crib screen, recorded before computation:
 
-| Hypothesis / complete assumptions | Expected observation | Tier1 test / state |
+| Hypothesis / complete assumptions | Expected observation | Tier 1 test / state |
 | --- | --- | --- |
-| A conjugated additive ciphertext-autokey wheel uses p[t]=R(c[t+2])-R(c[t+1])+B mod83, arbitrary bijective R on labels0..82 and common B. Same29 fixed alphabets/eight generated cribs; c0 metadata,c1 initial observed state,c2 first character,header c2..c15/body c16 carries state,reset at each observed c1. Gauge R(c1)=0. | A nonzero-length repeated-label loop determines B; all remaining repeats must agree, and different visited labels require different coordinates. A contradiction rejects that phrase for every permutation R under the declared rule. | UNCLEAR:128 eligible checks give124 contradictions and4 partial compatibilities;336 capacity skips,384 message constraint records. All four impose G07 on groupB, identify17 coordinates and leave66!/66 missing entries;0 complete keys/full decryptions/reads. Four exact full83 control recoveries PASS. [Imported receipt](../results/tier1_crib_coordinate_cycles_20261011/RESULT.json), [all tuples](../results/tier1_crib_coordinate_cycles_20261011/KEY_TRIAL_ROWS.md). No guessed completion or fitted solver. |
+| A conjugated additive ciphertext-autokey wheel uses p[t]=R(c[t+2])-R(c[t+1])+B mod83, arbitrary bijective R on labels0..82 and common B. Same29 fixed alphabets/eight generated cribs; c0 metadata,c1 initial observed state,c2 first character,header c2..c15/body c16 carries state,reset at each observed c1. Gauge R(c1)=0. | A nonzero-length repeated-label loop determines B; all remaining repeats must agree, and different visited labels require different coordinates. A contradiction rejects that phrase for every permutation R under the declared rule. | UNCLEAR:128 eligible checks give124 contradictions and 4 partial compatibilities;336 capacity skips,384 message constraint records. All four impose G07 on groupB, identify17 coordinates and leave66!/66 missing entries;0 complete keys/full decryptions/reads. Four exact full83 control recoveries PASS. [Imported receipt](../results/tier1_crib_coordinate_cycles_20261011/RESULT.json), [all tuples](../results/tier1_crib_coordinate_cycles_20261011/KEY_TRIAL_ROWS.md). No guessed completion or fitted solver. |
 
 Exact allowlist: current AGENTS/SOLVE_GOAL/IDEAS/research-map, named assumption
 format/crib plan/preflight, fixed registry/alphabet note and canonical messages
 after controls. Root owns docs/import/Git. Small-key preflight is abstract
-algebra and exact ledger/map overlap inspection, with0 actual-input/key runs.
+algebra and exact ledger/map overlap inspection, with 0 actual-input/key runs.
 For a loop of L transitions, sum(p)-L*B=0 mod83; choose the earliest repeated
 label with L nonzero mod83, derive B and propagate R by cumulative(p-B).
 Record every partial entry, free-entry count and contradiction; a consistent
@@ -5555,7 +5571,7 @@ not24/20; no trimming/padding unsupported or too-long cribs. Plaintext value B
 would cause a repeated ciphertext label, so no universal no-repeat claim.
 This is a deterministic known-plaintext feasibility test over all permutations,
 not a restart of the stopped language-fitted unknown-wheel solver. No source
-search, free coordinate filling, scorer/null/p-value, Tier1 freeze/reviewer/map
+search, free coordinate filling, scorer/null/p-value, Tier 1 freeze/reviewer/map
 entry or historical supplied-word credit. At most about1hour.
 
 Read-only algebra preflight COMPLETE: partial-map equality/injectivity conditions
@@ -5589,16 +5605,16 @@ Use only exact imported RESULT/PARTIAL_COMPATIBILITIES/registry/instructions
 and canonical messages after arithmetic/UNKNOWN/header controls. Evaluate the
 same formula only when both observed-label coordinates are known, for all nine
 messages and all four maps. Missing-coordinate slots remain explicit UNKNOWN;
-no coordinate is inferred, filled or chosen. Read all36 partial displays,
+no coordinate is inferred, filled or chosen. Read all 36 partial displays,
 distinguish imposed prefix from uncribbed known slots, and count no full key,
 full decryption, ordinary full reencryption or supplied-word pair. Original
 source/receipts remain unchanged; addon source/outputs get separate pins.
 This is the already-declared optional diagnostic, not another recovery solver.
 
 Optional diagnostic COMPLETE, reading NOTHING/full-key status UNCLEAR:
-root actually read all36 HEADER14/carried-body displays.4,072 slots contain444
-known and3,628 UNKNOWN. The240 unconsumed known slots split into84 directed
-crib-edge replays and156 new-edge occurrences, on the same31 distinct edges
+root actually read all 36 HEADER14/carried-body displays.4,072 slots contain444
+known and 3,628 UNKNOWN. The240 unconsumed known slots split into84 directed
+crib-edge replays and 156 new-edge occurrences, on the same31 distinct edges
 across the four maps. No sustained uncribbed FI/EN; no SIGNAL, complete key,
 full plaintext read or supplied-word credit. These are31 data edges with four
 interpretations, not124 independent predictions. P[B] is H/H/H/Å; under this
@@ -5609,9 +5625,9 @@ the final note records the clarification. [Addon receipt/manifest](../results/ti
 [reading scope and commands](../results/tier1_coordinate_partial_diagnostics_20261011/FINAL_NOTE.json).
 The original coordinate-screen source/result remain unchanged. Aggregate six
 crib screens:49,184 nominal rows =14,016 eligible +35,168 ineligible;
-14,012 contradictions and4 partial compatibilities,0 complete crib keys.
+14,012 contradictions and 4 partial compatibilities,0 complete crib keys.
 
-Sourced-opening preparation, before any new cipher computation: retain all28
+Sourced-opening preparation, before any new cipher computation: retain all 28
 current English tablet fields from the exact existing cache, without selecting
 fields by their compatibility with any cipher. For each field create original
 case and NFC-uppercase variants, then take its first min(19,length) characters.
@@ -5630,7 +5646,7 @@ allowlist is results/tier1_final_tablet_keys_20261011/{INPUTS.json,RESULT.json,
 generated/CURRENT_EN_FIELDS.json,generated/XML_REFERENCES.json,
 generated/ESCAPE_AUDIT.json}, plus the named source/crib/alphabet notes and
 registry. Root read the three cached files and their28 source openings before
-declaring this universal window rule, with0 new ciphertext/key calculations.
+declaring this universal window rule, with 0 new ciphertext/key calculations.
 Cache pins: fields7ad3a4c81d6cc7934702479dcf70cf3ee6ae11e6601befd4aaa881a70293fe80,
 XML496d78b105d83f3235847eb32213479efa470160c03c5931d518a2feb7f19755,
 escapeauditf0d576a333eca4d43c3ceabf02353c600befc218ac50193941b442a41644e8dd.
@@ -5640,16 +5656,16 @@ plaintext/source connection is asserted. Source preparation gets0 cipher tests,
 Eye accesses, supplied-word pairs or SIGNAL credit. No new source fetch/download,
 old-module execution, arbitrary offset or generated phrase in this packet.
 
-Source preparation COMPLETE/READY:56 origins yield38 distinct prefixes and18
-aliases;52 origins use19 characters,2 use17 and2 use13. All38 fit at least one
+Source preparation COMPLETE/READY:56 origins yield38 distinct prefixes and 18
+aliases;52 origins use19 characters,2 use17 and 2 use13. All38 fit at least one
 fixed alphabet;528 eligible distinct prefix/alphabet pairs (744 origin pairs),
-0 cipher tests/key derivations/Eye accesses. Twelve alphabets support all38,
+0 cipher tests/key derivations/Eye accesses. Twelve alphabets support all 38,
 P83-025/026 support36 and the fifteen space-free alphabets support0. This is
 source eligibility, not decryption evidence. [Source note](SOURCED_OPENING_CRIBS.md),
 [pinned packet](../results/sourced_opening_cribs_20261011/COMPACT_PREFIXES.json),
 [complete provenance/commands](../results/sourced_opening_cribs_20261011/RESULT.json).
 Root imports verified pins/source snapshots; no experiment rerun, reviewer or
-Tier1 map entry. Next actual trials must predeclare their cipher/framing and
+Tier 1 map entry. Next actual trials must predeclare their cipher/framing and
 derive complete keys from these unchanged prefix strings; source preparation
 does not authorize filling the partial wheel's66 unknown coordinates.
 
@@ -5664,19 +5680,19 @@ shared-opening groups and read uncribbed text. Record every assumption tuple:
 cipher,83 adaptation,alphabet ID/order,key rule,actual key,framing. A consistent
 crib key is a CRIB HIT separately from meaningful uncribbed decryption; all-nine
 data are exposed and equal openings alone are not independent confirmation.
-No new statistical structure screen, fitted solver or Tier1 review/map node.
+No new statistical structure screen, fitted solver or Tier 1 review/map node.
 
-The prior two-word unequal-Chaocipher preflight ended with0 output reads/runs:
+The prior two-word unequal-Chaocipher preflight ended with 0 output reads/runs:
 P1177..P1183 andP2352 lack assigned inspection credit, but exact derived-state
 aliases remain uncertified by its compact receipts. That follow-up is PAUSED
 under alphabet-first steering; no extra execution or reading credit. Root
 owns current instructions/ledger, implementation agents keep isolated task
 worktrees and exact allowlists.
 
-| Hypothesis / assumption | Expected observation | Tier1 test / state |
+| Hypothesis / assumption | Expected observation | Tier 1 test / state |
 | --- | --- | --- |
-| A complete natural character rule supplies83 plaintext symbols, with a fixed independent order. | Exactly83 unique printable symbols without truncation,padding or selecting characters from output. | UNCLEAR for developer use; inventory COMPLETE:3,038 membership declarations/6,076 orders yield13 memberships/29 distinct ordered alphabets. Complete ASCII/Python/codepage/keyboard inventories yield0 exact83. One whole Finnish institute punctuation-list recipe and systematic category unions survive; cardinality is not cipher SIGNAL. [Exact sets and rules](PLAINTEXT_ALPHABETS.md), [fixed registry](../results/plaintext_alphabets_20261011/ALPHABETS.json). Codebooks' isolated task used0 Eye/font/translation/private accesses and0 cipher trials. |
-| Shared opening cribs permit analytical key derivation with few unknowns. | A consistent derived key and readable uncribbed text under one fixed83 alphabet/rule. | UNCLEAR,preflight COMPLETE;0 decryptions. Literal common prefixes from c0 are0; from c1 the two triples share24/20 labels, body c16 only9/5. [Attack and eight generated cribs](CRIB_ATTACK_PLAN.md), [pinned comparison](../results/crib_preflight_20261011/RESULT.json). Geometry used only named canonical data and four historical scripts for rule inspection; no old module execution,fitted solver,candidate/answer reads or new source search. |
+| A complete natural character rule supplies83 plaintext symbols, with a fixed independent order. | Exactly83 unique printable symbols without truncation,padding or selecting characters from output. | UNCLEAR for developer use; inventory COMPLETE:3,038 membership declarations/6,076 orders yield13 memberships/29 distinct ordered alphabets. Complete ASCII/Python/codepage/keyboard inventories yield0 exact83. One whole Finnish institute punctuation-list recipe and systematic category unions survive; cardinality is not cipher SIGNAL. [Exact sets and rules](PLAINTEXT_ALPHABETS.md), [fixed registry](../results/plaintext_alphabets_20261011/ALPHABETS.json). Codebooks' isolated task used0 Eye/font/translation/private accesses and 0 cipher trials. |
+| Shared opening cribs permit analytical key derivation with few unknowns. | A consistent derived key and readable uncribbed text under one fixed83 alphabet/rule. | UNCLEAR,preflight COMPLETE;0 decryptions. Literal common prefixes from c0 are0; from c1 the two triples share24/20 labels, body c16 only 9/5. [Attack and eight generated cribs](CRIB_ATTACK_PLAN.md), [pinned comparison](../results/crib_preflight_20261011/RESULT.json). Geometry used only named canonical data and four historical scripts for rule inspection; no old module execution,fitted solver,candidate/answer reads or new source search. |
 
 Root owns [complete-assumption record format](DECRYPTION_ASSUMPTIONS.md).
 The [keyboard source receipt](../results/keyboard_mapping_source_20261011/KEYBOARD_LAYERS.json)
@@ -5712,20 +5728,20 @@ header15 carried into body c16, reset each message, no padding/dropped symbols.
 Vigenere periods1..10 and plaintext-autokey lags1..10 derive complete primers
 from the exact8 generated cribs; whole-crib consistency is required across each
 eligible24/20-label group. Preserve unsupported/too-long cribs and fundamental
-period aliases with0 decode credit. For each hit, deduplicate complete
+period aliases with 0 decode credit. For each hit, deduplicate complete
 cipher/alphabet/key/frame before all-nine decoding and read uncribbed text.
 Record actual residue keys and all assumptions, with attempts distinct from
 decryption/read counts and from historical supplied-word totals. Known-key
-controls and4 exact identifiable recovery fixtures per family precede Eye.
+controls and 4 exact identifiable recovery fixtures per family precede Eye.
 No fitted solver, alphabet permutation, extra phase/sign, scorer/null/p-value,
 freeze/reviewer/map entry. Each bounded screen finished within about1hour.
 
-| Hypothesis / complete assumptions | Expected observation | Tier1 result / numbers |
+| Hypothesis / complete assumptions | Expected observation | Tier 1 result / numbers |
 | --- | --- | --- |
 | Vigenere83, identity cipher coordinates, each of the29 fixed alphabet orders; generated cribsG01..G08 at c1 in groupsA/B; period1..10; key is firstL residuals; c0 metadata/header15/body carry, reset per message. | Whole-crib periodic residuals identify one complete key, then coherent uncribbed text under that unchanged key. | NOTHING:1,780 eligible checks,1,780 contradictions;2,860 unsupported/too-long rows. CRIB HIT0, consistent keys0, full decryptions/reads0. Four exact numerical-key/plaintext recovery controls PASS. [Every tuple](../results/tier1_crib_known_plaintext_20261011/KEY_TRIAL_ROWS.md). |
 | Plaintext-autokey83 with the same29 alphabets, cribs, groups, coordinates and framing; lag1..10; firstL residuals are primer, later key symbols are plaintext lagL. | Whole-crib feedback constraints identify a complete primer, then coherent uncribbed text under that unchanged lag/primer. | NOTHING:1,780 eligible checks,1,780 contradictions;2,860 unsupported/too-long rows. CRIB HIT0, consistent keys0, full decryptions/reads0. Four exact numerical-key/plaintext recovery controls PASS. [Receipt and full-assumption manifest](../results/tier1_crib_known_plaintext_20261011/RESULT.json). |
 
-The9,280 nominal tuple rows contain3,560 actual crib checks and5,720 capacity
+The9,280 nominal tuple rows contain3,560 actual crib checks and 5,720 capacity
 skips. All10,680 message-specific assumed primer arrays and every contradiction
 position are preserved with exact83 alphabets, equations, framing, crib source
 and normalization in manifest-pinned generated/ATTEMPTS.jsonl.gz. Complete
@@ -5737,9 +5753,9 @@ is in [SCOPE_REGEN.md](../results/tier1_crib_known_plaintext_20261011/SCOPE_REGE
 
 October11 second published-cipher attempt, recorded before computation:
 
-| Hypothesis / independent keys | Expected observation | Tier1 test / state |
+| Hypothesis / independent keys | Expected observation | Tier 1 test / state |
 | --- | --- | --- |
-| One lore word supplies a Gromark-style columnar alphabet and decimal running primer;1 word. | Coherent FI/EN plus ordinary full/carried-body reencryption. | NOTHING:8 distinct pairs/1 rule each;72 FULL/header15/BODY read,0 coherent/UNKNOWN/aliases/capacity skips;72 ordinary full and72 carried-body checks. Column ranks supply the first5 primer digits; the published neighboring-digit recurrence masks a complete82 table, whose outputs become nonzero83 gaps. c0 metadata/header15/body c16 carries the clock. [Eight literal rows](../results/tier1_gromark_gap_20261011/KEY_TRIAL_ROWS.md). |
+| One lore word supplies a Gromark-style columnar alphabet and decimal running primer;1 word. | Coherent FI/EN plus ordinary full/carried-body reencryption. | NOTHING:8 distinct pairs/1 rule each;72 FULL/header15/BODY read,0 coherent/UNKNOWN/aliases/capacity skips;72 ordinary full and 72 carried-body checks. Column ranks supply the first 5 primer digits; the published neighboring-digit recurrence masks a complete82 table, whose outputs become nonzero83 gaps. c0 metadata/header15/body c16 carries the clock. [Eight literal rows](../results/tier1_gromark_gap_20261011/KEY_TRIAL_ROWS.md). |
 
 Primary baseline: [ACA Gromark specification and worked vector](https://www.cryptogram.org/downloads/aca.info/ciphers/Gromark.pdf).
 Its parsed text gives ENIGMA, primer23452 and cipher alphabet
@@ -5755,7 +5771,7 @@ keyword-prefixed. The earlier Fibonacci bit-code parser is a different test.
 Exact adaptation: P is pinned sorted82. W=stable unique NFC-uppercase word;
 T=W+unused P. Write T row-major in width len(W), then read each column top-down
 in increasing codepoint order of its W character, skipping missing bottom
-cells, to obtain C82. Let a[j]=1-based alphabetical rank of W[j]; take first5
+cells, to obtain C82. Let a[j]=1-based alphabetical rank of W[j]; take first 5
 a[j] mod10 as the primer. All8 starters have at least5 distinct characters;
 shorter words would be capacity-only, with no fallback. For t>=5 set
 k[t]=(k[t-5]+k[t-4]) mod10. Encode p=P.index(text), e=C[(p+k[t]) mod82],
@@ -5763,27 +5779,27 @@ q=P.index(e), then c=(previous+1+q) mod83. Decode difference d, require1..82,
 e=P[d-1], p=(C.index(e)-k[t]) mod82. Reset each message; c0 metadata/header15
 consumes k[0..14]; body c16 keeps absolute clock15. No transmitted primer,
 trailing digit, padding, CRC selector, alternate alphabet/phase/sign/clock menu.
-The primer derivation,82 alphabet and83 carrier are our hypotheses, not the
+The primer derivation,82 alphabet and 83 carrier are our hypotheses, not the
 original protocol. Equal aligned inner states admit outer translations only;
 no universal actual-isomorph, flatness, mod101 or authorship claim.
 
 Geometry owns only scripts/tier1_gromark_gap.py and
 results/tier1_gromark_gap_20261011/ in its existing isolated worktree. Exact
 inputs: instructions/ledger/map, pinned Hutton P assignment, pinned pure
-keyword normalize helper and original first8 key entries, parent-supplied ACA
+keyword normalize helper and original first 8 key entries, parent-supplied ACA
 control strings and canonical Eye packet only after controls. Check published
 alphabet/running-key/vector, independent ragged-column oracles/inverses,
-all82 substitutions, running stream/index/carry, known FI/EN/reset/empty/full/
+all 82 substitutions, running stream/index/carry, known FI/EN/reset/empty/full/
 body and invalid gap halts. Deduplicate exact(C,primer,P,frame) before runs;
-aliases stay0 execution. All-nine exposed. Read all72 outputs for8 distinct
+aliases stay0 execution. All-nine exposed. Read all 72 outputs for8 distinct
 tuples if eligible; at most1hour, no score/null/fitting/reviewer/map. Root owns
 docs/import/Git. Unknown-key solvers remain stopped.
 
 October11 new published-hand-cipher attempt, recorded before computation:
 
-| Hypothesis / independent keys | Expected observation | Tier1 test / state |
+| Hypothesis / independent keys | Expected observation | Tier 1 test / state |
 | --- | --- | --- |
-| One lore word keys Mirdek-style two-pile plaintext feedback;1 word. | Sustained coherent FI/EN plus ordinary full/carried-body reencryption. | NOTHING:8 distinct pairs/1 rule each;72 FULL/header15/BODY read,0 coherent/invalid/UNKNOWN/aliases;72 ordinary full and72 carried-body checks. Two identical canonical82 piles, word keying and one complete mixing pass; emitted position1..82 becomes a nonzero identity83 gap. c0 metadata; header15 decoded, body c16 carries all three piles. No random IV/padding/alphabet/phase menu. [Eight literal rows](../results/tier1_mirdek_gap_20261011/KEY_TRIAL_ROWS.md). |
+| One lore word keys Mirdek-style two-pile plaintext feedback;1 word. | Sustained coherent FI/EN plus ordinary full/carried-body reencryption. | NOTHING:8 distinct pairs/1 rule each;72 FULL/header15/BODY read,0 coherent/invalid/UNKNOWN/aliases;72 ordinary full and 72 carried-body checks. Two identical canonical82 piles, word keying and one complete mixing pass; emitted position1..82 becomes a nonzero identity83 gap. c0 metadata; header15 decoded, body c16 carries all three piles. No random IV/padding/alphabet/phase menu. [Eight literal rows](../results/tier1_mirdek_gap_20261011/KEY_TRIAL_ROWS.md). |
 
 Primary source: [Mirdek description](https://www.ciphergoth.org/crypto/mirdek/description.html)
 and [worked example](https://www.ciphergoth.org/crypto/mirdek/example.html).
@@ -5791,7 +5807,7 @@ The published26-letter core will be checked with KEYPHRASE, its given25-letter
 IV and PLAINTEXTX -> OYNYGIMYOE. The author describes count cuts, alternating
 prefix deals and keying/mixing. It is a historical hand cipher; no Noita source
 selects it. Our82 inventory, sorted rather than random right pile, no padding
-and83 distance carrier are declared inventions, not the published protocol.
+and 83 distance carrier are declared inventions, not the published protocol.
 
 Exact adaptation: P is pinned sorted82. Initially L=R=[0..81], discard empty;
 R is displayed in face-up order but its drawn top is R.pop(). Put each drawn
@@ -5801,7 +5817,7 @@ per normalized word character: count-cut, then search that character in L.
 Search at index r-1 replaces L with its tail plus reversed alternate prefix
 piles, target pile first. Equivalently for prefix t=L[:r], concatenate
 L[r:]+t[-1::-2]+t[-2::-2]. For mixing set new L=discard+R, new R=old L,
-discard empty; pop all82 new R cards into discard, applying searches by each
+discard empty; pop all 82 new R cards into discard, applying searches by each
 card identity to L without count cuts. Finally R=L, L=discard, discard empty.
 
 Every text event count-cuts, finds the plaintext card in L, emits its position
@@ -5810,16 +5826,16 @@ uses observed difference r, then reads L[r-1] and makes the same deal. Unknown
 gap0 halts without repair. Reset the keyed piles per original message, c0 is
 public initial previous label; body carries all decoded header moves. Check
 the published26 control, independent prefix-deal inverses/oracles,82-cycle
-exhaustion swaps, FI/EN/empty/full/body/reset controls, all83 reach/no repeats.
+exhaustion swaps, FI/EN/empty/full/body/reset controls, all 83 reach/no repeats.
 Conditional outer translations need equal inner entry state and phase; no
 universal actual-isomorph, flatness, mod101 or author claim.
 
 Codebook agent owns only scripts/tier1_mirdek_gap.py and
 results/tier1_mirdek_gap_20261011/ in its existing isolated worktree. Exact
 input allowlist: AGENTS/SOLVE_GOAL/this ledger/map, pinned Hutton P assignment,
-pinned keyword normalize helper and first8 key entries, these parent-supplied
+pinned keyword normalize helper and first 8 key entries, these parent-supplied
 primary control strings, and canonical messages only after controls. All-nine
-inputs already exposed. One rule,8 rows, all72 outputs actually read, at most
+inputs already exposed. One rule,8 rows, all 72 outputs actually read, at most
 about1hour. No downloaded-source execution, score/null/fitting/reviewer/map.
 Root owns documentation/import/Git. Previous goal turn was PROGRESS: four
 completed constructions/11 new pairs and one source inspection committed as
@@ -5829,8 +5845,8 @@ Completed October11 receipts: [Mirdek](../results/tier1_mirdek_gap_20261011/RESU
 and [Gromark](../results/tier1_gromark_gap_20261011/RESULT.json). Each independently
 tested the same8 original words under its one recorded recipe:16 new pairs,
 144 full/header15/carried-body outputs actually read,0 coherent passages.
-Each family has8,216 full plaintext slots,1,080 header slots and7,136 body
-slots; c0 metadata is excluded. All144 ordinary full and144 carried-body
+Each family has8,216 full plaintext slots,1,080 header slots and 7,136 body
+slots; c0 metadata is excluded. All144 ordinary full and 144 carried-body
 reencryptions pass, separately from numeric gap-wire replay. Both published26
 worked vectors and independent known-key controls pass; executed source
 snapshots are unchanged after Eye access. These validate implementations,
@@ -5852,16 +5868,16 @@ October11 next direct screens, scope recorded before computation:
 
 | Hypothesis / independent keys | Expected observation | Exact test / current state |
 | --- | --- | --- |
-| LUMIKKI supplies one Four-square-style rectangular digraph book;1 word. | Sustained coherent FI/EN plus ordinary full/context-body reencryption. | NOTHING:1 pair;9 FULL/header15/BODY readings,0 coherent;9 ordinary full and9 contextual body checks,0 unknown slots. Plain rectangles use Unicode-sorted82 P, both cipher rectangles use unique(K+P) A in2x41. Cross columns unconditionally, then encode each emitted P index as distance1+q mod83. c0 metadata; an odd final singleton uses unary P-to-A substitution. [Literal row](../results/tier1_four_square_gap_20261011/KEY_TRIAL_ROWS.md). |
-| One lore word keys a Soft-Chameleon82 substitution table and clock cycle;1 word. | Sustained coherent FI/EN body text plus exact ordinary reencryption with the public header retained. | NOTHING:8 original starters/8 distinct pairs;72 bodies read,7,136 body slots,0 coherent/invalid/unknown;72 ordinary body checks. UTF8 uppercase key bytes shuffle82; shuffled order defines J. Reshuffle S with16 public IV values R(c0..c15) mod82. Body advances j=J[j], substitutes twice through S, swaps S[t]/S[j]; q travels as nonzero83 gap in numeric_mixed83 word order. Headers are nonce metadata, not plaintext. [Eight literal rows](../results/tier1_chameleon_gap_20261011/KEY_TRIAL_ROWS.md). |
+| LUMIKKI supplies one Four-square-style rectangular digraph book;1 word. | Sustained coherent FI/EN plus ordinary full/context-body reencryption. | NOTHING:1 pair;9 FULL/header15/BODY readings,0 coherent;9 ordinary full and 9 contextual body checks,0 unknown slots. Plain rectangles use Unicode-sorted82 P, both cipher rectangles use unique(K+P) A in 2x41. Cross columns unconditionally, then encode each emitted P index as distance1+q mod83. c0 metadata; an odd final singleton uses unary P-to-A substitution. [Literal row](../results/tier1_four_square_gap_20261011/KEY_TRIAL_ROWS.md). |
+| One lore word keys a Soft-Chameleon82 substitution table and clock cycle;1 word. | Sustained coherent FI/EN body text plus exact ordinary reencryption with the public header retained. | NOTHING:8 original starters/8 distinct pairs;72 bodies read,7,136 body slots,0 coherent/invalid/unknown;72 ordinary body checks. UTF8 uppercase key bytes shuffle82; shuffled order defines J. Reshuffle S with 16 public IV values R(c0..c15) mod82. Body advances j=J[j], substitutes twice through S, swaps S[t]/S[j]; q travels as nonzero83 gap in numeric_mixed83 word order. Headers are nonce metadata, not plaintext. [Eight literal rows](../results/tier1_chameleon_gap_20261011/KEY_TRIAL_ROWS.md). |
 
 Four-square ownership: geometry's existing isolated task worktree, only
 scripts/tier1_four_square_gap.py and results/tier1_four_square_gap_20261011/.
 Exact allowlist: instructions/this ledger/map, named prior rectangle-pairs
 INPUTS/RESULT/source for duplicate comparison, fixed P82 from pinned Hutton
 source, literal LUMIKKI, and canonical messages.json only after controls.
-Check all82^2 digraph inverses,82 singleton inverses, QW->0,1,0, known FI/EN,
-all83 IV translations, pair-crossing body context and invalid-gap preservation.
+Check all 82^2 digraph inverses,82 singleton inverses, QW->0,1,0, known FI/EN,
+all 83 IV translations, pair-crossing body context and invalid-gap preservation.
 The unconditional separate-table rule differs from earlier conditional
 Playfair-style shifts, word-length mixed-radix packing and modular shear pairs.
 
@@ -5869,19 +5885,19 @@ Chameleon ownership: codebook's existing isolated task worktree, only
 scripts/tier1_chameleon_gap.py and results/tier1_chameleon_gap_20261011/.
 Exact allowlist: instructions/ledger/map, prior RC4-held-deck source/INPUTS/RESULT
 for duplicate comparison, pinned pure keyword normalize/alphabet/invert helpers,
-the original key packet's first8 entries, fixed P82 from pinned Hutton source,
+the original key packet's first 8 entries, fixed P82 from pinned Hutton source,
 and canonical messages.json only after controls. McKague's2005 primary thesis
 section4.2/Figures4.1-4.2 was read as text; no downloaded code is executed.
 The prior RC4-held-deck update does not apply this two-stage mutating S-box.
-Check independent tiny transition oracles, all82 one-step inverse outputs,
+Check independent tiny transition oracles, all 82 one-step inverse outputs,
 known FI/EN/header-IV/body/reset cases, ABA/reachability/no-repeat and invalid
 gap halt behavior before Eye access. The16-symbol header-IV choice, mod82 IV
 conversion,82 inventory and nonzero83 carrier are our adaptations. Common
 inner entry state/key phase gives an outer translation isomorph; changing an
 actual header can change the inner state, so no universal actual-isomorph claim.
 
-Both are Tier1, at most about1hour each; actually read all9/four-square and
-all72/Chameleon outputs. No scorer/null/fitting/seed/offset menu/reviewer/map
+Both are Tier 1, at most about1hour each; actually read all 9/four-square and
+all 72/Chameleon outputs. No scorer/null/fitting/seed/offset menu/reviewer/map
 entry. No Noita authorship, empirical flatness or mod101 explanation claimed.
 All-nine inputs were previously exposed. Root owns documentation/import/Git.
 
@@ -5890,7 +5906,7 @@ and [Chameleon](../results/tier1_chameleon_gap_20261011/RESULT.json). Source-def
 known-key controls passed before actual decoding; these are implementation
 checks, not key recovery or new statistical evidence. The primary Chameleon
 algorithm comes from [McKague's2005 thesis, section4.2](https://uwspace.uwaterloo.ca/items/db4f5c3c-449b-4162-85c3-2789bc63d2ee).
-The82/83 carrier and16-symbol IV are our invented adaptation. A failed word
+The82/83 carrier and 16-symbol IV are our invented adaptation. A failed word
 rejects that literal construction only. Printability and exact roundtrip are
 expected properties and do not establish a solution.
 
@@ -5914,7 +5930,7 @@ is a local implementation observation, not an author quotation or Eye style.
 
 Chameleon execution correction, recorded before any candidate decode:
 the prepared adapter expected messages as a list, but the public pinned input
-contains an ordered dict. The candidate stage stopped with0 decoded outputs.
+contains an ordered dict. The candidate stage stopped with 0 decoded outputs.
 Preserve that source/error receipt; correct only the schema adapter to the
 existing message order/values field and verify unchanged cipher/key/control
 ASTs. This edit follows exposed input access, so do not claim no post-access
@@ -5931,7 +5947,7 @@ swap0/r, split only the82-card tail into consecutive width-r packets (keep a
 short final packet), reverse packet order but preserve each packet internally.
 The held card stays0 and the old held card lands82. Use the fixed rank book
 `ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ÅÄÖåäö.,:;!?'-"()/= `
-at ranks1..82; SPACE-at82 is deliberately motivated by the published ABA fact,
+at ranks1..82; SPACE-at 82 is deliberately motivated by the published ABA fact,
 not a new independent prediction. One KOLMISILMÄ word supplies only the usual
 numeric_mixed83 initial deck. c0 is decoded; header16 updates state before body.
 Expected: sustained coherent FI/EN and ordinary full/carried-body reencryption.
@@ -5949,11 +5965,11 @@ Geometry owns only scripts/tier1_equal_packet_hold_deck.py and
 results/tier1_equal_packet_hold_deck_20261011/ in its isolated task worktree.
 Exact inputs: instructions/ledger/map, the named prefix-flip RESULT above and
 its script/method for reset comparison, pinned keyword normalize/alphabet/invert
-helpers and first8 key-packet entries, plus canonical messages only after
+helpers and first 8 key-packet entries, plus canonical messages only after
 known-key controls. Test packet inverse with reversed original length list,
-all82 ranks, no-repeat/reachability/old-held-at82, literal space-return controls,
+all 82 ranks, no-repeat/reachability/old-held-at 82, literal space-return controls,
 arbitrary label substitutions, known FI/EN/header carry and invalid rank0 halts.
-Read all9 FULL/header16/BODY strings for1 distinct executed key; at most1hour.
+Read all 9 FULL/header16/BODY strings for1 distinct executed key; at most1hour.
 No scorer/null/fitting/reviewer/map/new source. Historical increasing-length
 recursive packet solver remains stopped; equal widths are a distinct literal
 position-dependent XGAK expansion, not a recovery campaign. No flatness,
@@ -5961,7 +5977,7 @@ mod101 or Noita authorship claim. Root owns docs/import/Git.
 
 Completed: [one executed packet-deck row plus one zero-execution preclusion](../results/tier1_equal_packet_hold_deck_20261011/KEY_TRIAL_ROWS.md).
 KOLMISILMÄ is NOTHING:9 FULL/header16/BODY outputs read,0 coherent/unknown;
-1,036 full/144 header/892 body slots;9 ordinary full/body checks and9 inverse
+1,036 full/144 header/892 body slots;9 ordinary full/body checks and 9 inverse
 deck restorations. LUMIKKI contributes0 executions. [Result](../results/tier1_equal_packet_hold_deck_20261011/RESULT.json)
 pins164 update/inverse oracle checks,6,724 SPACE-return controls,82 label
 substitution controls and known text/carry/halt cases. The SPACE82 choice was
@@ -5976,13 +5992,13 @@ for even sizes. P82 is the pinned Unicode-sorted complete inventory; its
 characters select preorder ranks1..82. Emit the selected node's label, then
 bottom-up splay that node to root. Root rank0 is held/invalid. No outer gap
 carrier, extra key, alternate shape, padding or clock. Decode c0, reset once
-per message and carry all16 header events into body c16. Expected: coherent
+per message and carry all 16 header events into body c16. Expected: coherent
 FI/EN plus ordinary full/carried-body reencryption. It had0 executions when
 recorded; completion is below.
 
 Completed: [one literal tree row](../results/tier1_splay_hold_tree_20261011/KEY_TRIAL_ROWS.md)
 is NOTHING:9 FULL/header16/BODY strings read,0 coherent;1,036 full/144 header/
-892 body slots,0 invalid/unknown;9 ordinary full and9 carried-body checks.
+892 body slots,0 invalid/unknown;9 ordinary full and 9 carried-body checks.
 [Result](../results/tier1_splay_hold_tree_20261011/RESULT.json) pins4,080 independent
 immutable-tree splay choices,3,456 local rotation/inverse checks and both manual
 controls. These validate the invented implementation, not a Noita identification
@@ -6012,12 +6028,12 @@ cipher is our invention, not a published cipher or Noita construction claim.
 Codebook agent owns only scripts/tier1_splay_hold_tree.py and
 results/tier1_splay_hold_tree_20261011/ in its existing isolated worktree.
 Exact inputs: instructions/ledger/map, pinned Hutton P assignment, pinned pure
-keyword helpers and first8 key entries, named prior prefix-flip RESULT for
+keyword helpers and first 8 key entries, named prior prefix-flip RESULT for
 initial-hold comparison, and canonical Eye packet only after controls.
 KOLMISILMÄ has0 known initial holds; no new key-selection search. Check parent/
-node invariants, independent small rotations, all82 first selections, both
-manual controls, all83 reach, label equivariance, no-repeat, known FI/EN/full/
-header carry and rank0 halt. Read all9 outputs for one rule/word; at most1hour.
+node invariants, independent small rotations, all 82 first selections, both
+manual controls, all 83 reach, label equivariance, no-repeat, known FI/EN/full/
+header carry and rank0 halt. Read all 9 outputs for one rule/word; at most1hour.
 No scorer/null/fitting/reviewer/map. Failed unknown-key solvers stay stopped.
 No flatness/mod101/author claim. Root owns documentation/import/Git.
 
@@ -6026,7 +6042,7 @@ outputs plus72 nonce-framed bodies read,0 coherent passages. The earlier daily
 figures include historical-output completion and must not be mistaken for new
 pair counts. All pending work in this batch is complete. Regeneration must use
 a fresh owned output directory; historical prepare/run guards reject overwriting
-existing packets. No Tier2 promotion or research-map node was added.
+existing packets. No Tier 2 promotion or research-map node was added.
 
 October 11 root screen, scope recorded before computation: apply the unchanged
 Hutton1-style complete82/canonical-gap83 rule to K0002..K0008 (Kolmisilmä,
@@ -6121,7 +6137,7 @@ unrelated third-layer targets and nonliteral/native paths were not inspected.
 | Rank | Family / key derivation | Independent keys | Expected observation | Tier 1 attempt |
 | --- | --- | ---: | --- | --- |
 | 1 | Signed-letter ciphertext-autokey with keyword-derived 83-label and letter orders; same word derives primer. | 1 | Opposite letter increments permit known A-B-A passages, while a fixed key decodes readable text. | **NOTHING**: 1,176 keys ×48 rules; 0 all-valid message frames or nine-message candidates. |
-| 1b | Ciphertext-autokey using all82 nonzero steps and a complete printable inventory. | 1 | A fixed word yields coherent text with punctuation and case retained. | **NOTHING for the fully read fixed setting**:initial31 selected sets/23 keys, then all1,162 source-order dictionary constructions/10,458 outputs read,0 coherent. All1,162 original count vectors match;14 aliases are separate. Other47 menu variants retain bounded inspection; no whole-family exclusion. |
+| 1b | Ciphertext-autokey using all 82 nonzero steps and a complete printable inventory. | 1 | A fixed word yields coherent text with punctuation and case retained. | **NOTHING for the fully read fixed setting**:initial31 selected sets/23 keys, then all 1,162 source-order dictionary constructions/10,458 outputs read,0 coherent. All1,162 original count vectors match;14 aliases are separate. Other47 menu variants retain bounded inspection; no whole-family exclusion. |
 | 1c | CRC-derived game-sampler/Fisher–Yates keyword alphabet for ciphertext-autokey. | 1; four fixed seed recipes | A reproducible game-themed key expansion produces coherent English/Finnish. | **NOTHING in bounded inspection**: initial28 sets/19 keys plus21 sets/17 additional keys under a source-fixed language probe; a later message-specific pass reads30 additional outputs. Cumulative complete82 readout coverage318/338,688. CRC seed rule and October sampler identity are unverified. |
 | 2, historical | Fixed endpoint-insertion83-card deck with a static30-rank letter codebook. | 1 | A shared reset key decodes text and re-encrypts exactly. | **STRUCTURALLY PRECLUDED**: repeats force59/56 distinct ranks full/body16 for every initial keyword deck; the original1,176 trials add no evidence against general deck ciphers. |
 | 2b | Fixed-insertion deck using all 82 nonhold ranks and printable text. | 1 | A supplied word gives a readable passage under one shared deck/reset rule. | **NOTHING in bounded inspection**: 27 sets/18 keys inspected; 1,158 keys remain UNCLEAR. |
@@ -6130,7 +6146,7 @@ unrelated third-layer targets and nonliteral/native paths were not inspected.
 | 3b | Game-style removal sampling derives the XGAK deck and transition rows from one lore word. | 1;83 derived rows | A source-motivated expansion yields readable text under a fixed no-repeat state rule. | **NOTHING in bounded inspection**:8 supplied words ×32 rules;25 nine-message sets/225 outputs read;0 coherent passages. Other settings remain unread. |
 | 4 | Chaocipher-style progressive disks adapted to 83 symbols, with two keyword-mixed orders. | 2 | A published update rule plus two sourced words decodes coherent text. | **NOTHING**: 2,352 literal pairs ×16 rules; 0 all-valid message frames or nine-message candidates. |
 | 4b | Unequal83/82 Chaocipher disks skip the held output label, with keyword-mixed orders. | 1 diagonal word;2 off-diagonal words | Progressive disks prevent adjacent repeats and a supplied pair yields coherent text. | **NOTHING in bounded inspection**:3,526 pairs ×4 rules; original25 diagonal pairs plus24 carried-header sets inspected. Cumulatively38 pairs have some inspection, including9 two-word pairs; other3,488 pairs remain unread. |
-| 1d | Two-coordinate keyword GAK with a no-repeat offset palette. | 1 word;2 derived orders | Different current/previous coordinates decode readable text while permitted actions prevent repeats. | **NOTHING in bounded inspection**:797 keys executed in5,120 eligible cases;379 other keys lack sufficient palette capacity.14 body sets/126 outputs from12 keys read,0 coherent. Universal perfect isomorphism is unproved. |
+| 1d | Two-coordinate keyword GAK with a no-repeat offset palette. | 1 word;2 derived orders | Different current/previous coordinates decode readable text while permitted actions prevent repeats. | **NOTHING in bounded inspection**:797 keys executed in 5,120 eligible cases;379 other keys lack sufficient palette capacity.14 body sets/126 outputs from12 keys read,0 coherent. Universal perfect isomorphism is unproved. |
 | historical | Ciphertext-autokey conjugated by a keyword-derived83-label alphabet; letters increment1..30. | 1 | Nonzero letter differences decode substantive English/Finnish and re-encrypt exactly. | **NOTHING**:1,176 literal keys x24 rules;0 all-valid messages. All-nine success was structurally precluded by known A-B-A passages; preserve receipt, no generic GAK exclusion. |
 
 Each tested literal family/word pair has its own row in the corresponding
@@ -6274,23 +6290,23 @@ screen, null, trial row or research-map entry is counted for this duplicate.
 
 ### Completed direct-decryption batch — declarations and bounded results
 
-These are Tier1 supplied-key applications or inspections. No statistical
+These are Tier 1 supplied-key applications or inspections. No statistical
 structure screen, unknown-key fitting, freeze, reviewer or map node is added.
 Implementation agents own separate worktrees; their exact input allowlists and
 source pins are recorded in each input receipt. Root owns integration and docs.
 
 | Hypothesis | Independent key cost | Expected observation | Exact test / current status |
 | --- | ---: | --- | --- |
-| Game-style removal sampling expands one lore word into an initial83-card deck and XGAK transition tables. | 1 word; 83 derived tables | A fixed supplied word and state update produce substantive Finnish/English while preserving the held-card no-repeat rule and common-action isomorphs. | **NOTHING in bounded inspection**:8 keys ×32 settings =256 cases;2,304 message executions,78,152/246,784 UNKNOWN slots (spread30 78,144;complete82 8);120 all-valid nine-message cases, all complete82. Read25 selected nine-message sets/225 outputs covering all8 keys;0 coherent passages. All2,304 numerical re-encryptions passed. [8 literal rows](../results/tier1_game_seeded_xgak_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_game_seeded_xgak_20261010/RESULT.json). |
-| Message-specific lore keys reveal text hidden by averaging scores across nine messages. | 1 word per message; up to9 independent words for a full solution | At least one full message reads coherently under a fixed existing rule and supplied key. | **NOTHING in bounded inspection**: reuse existing complete82 game-autokey settings/scores; top2 for each of9 messages and2 fixed FI/EN models, original case-ID tie break. Union31 pairs;1 previously read pair skipped without backfill;30 new outputs read (29 distinct texts),0 coherent passages,30 exact numerical re-encryptions. This is inspection, with0 new family/key trials. [27 key/message rows](../results/tier1_game_autokey_message_keys_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_game_autokey_message_keys_20261010/RESULT.json). |
-| Unequal progressive Chaocipher disks skip the held output card:83 cipher labels,82 printable text characters. | 1 word for diagonal pairs;2 for independently supplied left/right words | A fixed keyword pair gives readable text while an emitted label stays at left index0, preventing adjacent repeats. Common plaintext actions produce label isomorphs when the right disks start identically. | **NOTHING in bounded inspection**:3,526 distinct pairs ×4 rules =14,104 cases;126,936 message frames,1,949/13,596,256 UNKNOWN slots;124,987 ordinary all-valid frames and12,525 all-nine-valid cases (expected). All126,936 numerical wire re-encryptions passed. Read25 selected nine-message sets/225 outputs from25 diagonal pairs;0 coherent passages. Other3,501 pairs, including all2,350 off-diagonal pairs, remain UNCLEAR. [3,526 literal rows](../results/tier1_chaocipher_83_82_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_chaocipher_83_82_20261010/RESULT.json). |
+| Game-style removal sampling expands one lore word into an initial83-card deck and XGAK transition tables. | 1 word; 83 derived tables | A fixed supplied word and state update produce substantive Finnish/English while preserving the held-card no-repeat rule and common-action isomorphs. | **NOTHING in bounded inspection**:8 keys ×32 settings =256 cases;2,304 message executions,78,152/246,784 UNKNOWN slots (spread30 78,144;complete82 8);120 all-valid nine-message cases, all complete82. Read25 selected nine-message sets/225 outputs covering all 8 keys;0 coherent passages. All2,304 numerical re-encryptions passed. [8 literal rows](../results/tier1_game_seeded_xgak_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_game_seeded_xgak_20261010/RESULT.json). |
+| Message-specific lore keys reveal text hidden by averaging scores across nine messages. | 1 word per message; up to9 independent words for a full solution | At least one full message reads coherently under a fixed existing rule and supplied key. | **NOTHING in bounded inspection**: reuse existing complete82 game-autokey settings/scores; top2 for each of 9 messages and 2 fixed FI/EN models, original case-ID tie break. Union31 pairs;1 previously read pair skipped without backfill;30 new outputs read (29 distinct texts),0 coherent passages,30 exact numerical re-encryptions. This is inspection, with 0 new family/key trials. [27 key/message rows](../results/tier1_game_autokey_message_keys_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_game_autokey_message_keys_20261010/RESULT.json). |
+| Unequal progressive Chaocipher disks skip the held output card:83 cipher labels,82 printable text characters. | 1 word for diagonal pairs;2 for independently supplied left/right words | A fixed keyword pair gives readable text while an emitted label stays at left index0, preventing adjacent repeats. Common plaintext actions produce label isomorphs when the right disks start identically. | **NOTHING in bounded inspection**:3,526 distinct pairs ×4 rules =14,104 cases;126,936 message frames,1,949/13,596,256 UNKNOWN slots;124,987 ordinary all-valid frames and 12,525 all-nine-valid cases (expected). All126,936 numerical wire re-encryptions passed. Read25 selected nine-message sets/225 outputs from25 diagonal pairs;0 coherent passages. Other3,501 pairs, including all 2,350 off-diagonal pairs, remain UNCLEAR. [3,526 literal rows](../results/tier1_chaocipher_83_82_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_chaocipher_83_82_20261010/RESULT.json). |
 
 The game-XGAK sampler uses4 CRC/spelling seed recipes,2 inventories,2 letter
-orders and2 full/body16 frames. It advances before every draw including size1:
+orders and 2 full/body16 frames. It advances before every draw including size 1:
 83 initial draws plus83 transition rows ×82 draws =6,889 Park–Miller steps.
 Each Q_r starts with source index r and removal-shuffles the others. All64
-inventory/seed action-orbit checks access all83 positions;32 seed expansions,
-128 literal roundtrips,192 numerical/reset and192 common-action isomorphism
+inventory/seed action-orbit checks access all 83 positions;32 seed expansions,
+128 literal roundtrips,192 numerical/reset and 192 common-action isomorphism
 controls passed before Eye access. These are known-key implementation checks,
 not a recovery benchmark. The spell Lua motivates removal sampling only;
 CRC-to-seed, transition-table expansion and October RNG identity remain guesses.
@@ -6298,7 +6314,7 @@ Unselected settings remain unread; complete82 validity is expected.
 
 The message-specific pass reused saved scores without changing keys, primers,
 weights or cipher settings. Its30 newly read case/message pairs increase this
-game-autokey inventory's cumulative complete82 coverage from288 to318 of338,688;
+game-autokey inventory's cumulative complete82 coverage from288 to318 of 338,688;
 338,370 remain uninspected. This is not evidence for a shared nine-message key
 and contributes no new family/key pair count. It does not assemble nine keys
 or relax the requirement for coherent full messages.
@@ -6349,11 +6365,11 @@ slot is identical. No new Eye run or trial count is needed for that observation;
 it is not an autokey exclusion. These inspections target stateful decks and
 disks, where the header changes the whole remaining state.
 
-| Existing family / hypothesis | Independent keywords | Expected observation | Tier1 test declared before body scoring |
+| Existing family / hypothesis | Independent keywords | Expected observation | Tier 1 test declared before body scoring |
 | --- | ---: | --- | --- |
-| Game-seeded XGAK: a nontext header initializes the running deck. | 1;8 existing lore words | The carried-state suffix reads coherently under an unchanged supplied-key rule. | **NOTHING in bounded inspection**:128 unchanged full rules/64 complete82 selection candidates;17 selected body sets/153 outputs read, all8 keys,0 coherent passages,0 new family/key pairs.1,152 full and1,152 carried-suffix numerical re-encryptions passed. [8 inspection rows](../results/tier1_xgak_header_state_body_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_xgak_header_state_body_20261010/RESULT.json). |
-| Printable endpoint deck and keyword rank-mask deck: discard header text after performing its moves. | 1;1,176 existing words per variant | Header-conditioned deck state yields readable body text, including the unchanged full-stream rank-mask clock. | **NOTHING in bounded inspection**:28,224 existing full cases rescored;33 selected body sets/297 outputs read,0 coherent. Endpoint15 keys/rank-mask16 keys inspected. Absolute mask clock t≥16 retained.254,016 full and254,016 suffix re-encryptions passed;0 new family/key pairs. [2,352 inspection rows](../results/tier1_deck_header_state_body_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_deck_header_state_body_20261010/RESULT.json). |
-| Unequal Chaocipher: header initializes both disks. | 1 or2;3,526 existing ordered pairs | The unchanged progressive disks produce coherent suffix text after consuming the header. | **NOTHING in bounded inspection**:7,052 existing full cases rescored;24 body sets/216 outputs read across15 one-word and9 two-word pairs,0 coherent. Full and carried-body re-encryption passed.13 previously unread pairs now inspected; cumulative38 inspected/3,488 unread,0 new family/key trials. [3,526 inspection rows](../results/tier1_chaocipher_header_state_body_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_chaocipher_header_state_body_20261010/RESULT.json). |
+| Game-seeded XGAK: a nontext header initializes the running deck. | 1;8 existing lore words | The carried-state suffix reads coherently under an unchanged supplied-key rule. | **NOTHING in bounded inspection**:128 unchanged full rules/64 complete82 selection candidates;17 selected body sets/153 outputs read, all 8 keys,0 coherent passages,0 new family/key pairs.1,152 full and 1,152 carried-suffix numerical re-encryptions passed. [8 inspection rows](../results/tier1_xgak_header_state_body_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_xgak_header_state_body_20261010/RESULT.json). |
+| Printable endpoint deck and keyword rank-mask deck: discard header text after performing its moves. | 1;1,176 existing words per variant | Header-conditioned deck state yields readable body text, including the unchanged full-stream rank-mask clock. | **NOTHING in bounded inspection**:28,224 existing full cases rescored;33 selected body sets/297 outputs read,0 coherent. Endpoint15 keys/rank-mask16 keys inspected. Absolute mask clock t≥16 retained.254,016 full and 254,016 suffix re-encryptions passed;0 new family/key pairs. [2,352 inspection rows](../results/tier1_deck_header_state_body_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_deck_header_state_body_20261010/RESULT.json). |
+| Unequal Chaocipher: header initializes both disks. | 1 or2;3,526 existing ordered pairs | The unchanged progressive disks produce coherent suffix text after consuming the header. | **NOTHING in bounded inspection**:7,052 existing full cases rescored;24 body sets/216 outputs read across 15 one-word and 9 two-word pairs,0 coherent. Full and carried-body re-encryption passed.13 previously unread pairs now inspected; cumulative38 inspected/3,488 unread,0 new family/key trials. [3,526 inspection rows](../results/tier1_chaocipher_header_state_body_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_chaocipher_header_state_body_20261010/RESULT.json). |
 
 All three are inspections of existing full-stream trials, not new cipher/key
 pairs or optimized recovery runs. Preserve case, punctuation and every UNKNOWN
@@ -6380,22 +6396,22 @@ ledger/map. Earlier additive-conjugacy trials used the same rank coordinate
 for both current and previous ciphertext labels. Here one literal word derives
 two different coordinates, without fitting either permutation to the Eyes.
 
-| Hypothesis | Independent keys | Expected observation | Tier1 test declared before Eye access |
+| Hypothesis | Independent keys | Expected observation | Tier 1 test declared before Eye access |
 | --- | ---: | --- | --- |
 | A keyword-derived cyclic-table isotope uses different current/previous label orders and a no-repeat offset palette. | 1 word;2 derived orders | A concrete supplied-key decoder yields sustained Finnish/English, with no adjacent repeats under every allowed plaintext action. | **NOTHING in bounded inspection**:original1,176 candidate words;797 executed keys/5,120 eligible cases,379 wholly capacity-skipped keys. Of9,408 possible settings,4,288 skipped before Eye values.14 selected body sets/126 outputs from12 keys read,0 coherent. [1,176 candidate rows](../results/tier1_keyword_isotope_autokey_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_keyword_isotope_autokey_20261010/RESULT.json). |
 
 Numeric-mixed order N and stable-columnar order K give two orientations:
 output sigma=N / previous coordinate rho=inverse(K), or vice versa. Forbidden
-offsets are F={inverse(sigma)[c]−rho(c) mod83: all83 labels c}; Q is its ascending
-complement. The first27 or30 eligible offsets encode fixed English27/Finnish30
+offsets are F={inverse(sigma)[c]−rho(c) mod83: all 83 labels c}; Q is its ascending
+complement. The first 27 or30 eligible offsets encode fixed English27/Finnish30
 inventories in base or keyword-mixed order. Insufficient capacity was checked
 before reading Eye values. There is one carried-header suffix[16:] framing;
-fixed FI/EN top8 per language plus eligible first8 starter defaults selected
+fixed FI/EN top8 per language plus eligible first 8 starter defaults selected
 inspection. No replacement was made for an ineligible starter default.
 
-Numerical re-encryption passed for all46,080 complete streams. Bodies contain
-2,996,940 UNKNOWN slots out of4,567,040;0 all-valid body messages or nine-body
-cases. Of the candidate rows,12 have inspected NOTHING outputs and1,164 remain
+Numerical re-encryption passed for all 46,080 complete streams. Bodies contain
+2,996,940 UNKNOWN slots out of 4,567,040;0 all-valid body messages or nine-body
+cases. Of the candidate rows,12 have inspected NOTHING outputs and 1,164 remain
 UNCLEAR, including379 with no executed case. Insufficient capacity is a limit
 of this keyword construction, not a general-family exclusion. This adds797
 executed family/word pairs; the379 preflight-only candidates are counted separately.
@@ -6415,17 +6431,17 @@ word and every initial state**. The existing community-proof scope requires
 that stronger premise before concluding a fully visible83-state action is
 cyclic. Observed ciphertext isomorphs alone do not establish the required
 plaintext equality. A readable candidate would still need to explain those
-observations at Tier2; this Tier1 trial does not claim a complete structural fit.
+observations at Tier 2; this Tier 1 trial does not claim a complete structural fit.
 No statistics, unknown-key optimization, source execution or extra seed/menu
 tuning is authorized for this screen.
 
 ### Plaintext feedback, book masks and unequal wheels
 
-| Rank / hypothesis | Independent keys | Expected observation | Tier1 test / status |
+| Rank / hypothesis | Independent keys | Expected observation | Tier 1 test / status |
 | --- | ---: | --- | --- |
-| 1: A lore-word primer is followed by the decoded plaintext as the key. | 1 starter word | A fixed plaintext-autokey rule yields sustained English/Finnish with exact re-encryption. | **NOTHING**:8 original starters ×1 rule; all72 bodies read,0 coherent,7,136 retained slots/0 UNKNOWN;72 full and72 carried-body numeric roundtrips passed. Fixed Unicode-sorted complete82 inventory; no new menu. [8 rows](../results/tier1_plaintext_feedback_autokey_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_plaintext_feedback_autokey_20261010/RESULT.json). |
-| 2: A lore word anchors a running key in a fixed Kalevala edition. | 1 word plus fixed book edition | The first whole-word occurrence starts a reproducible book mask that reveals coherent text. | **NOTHING for10 executed pairs**:16 candidates, FI6/EN4 usable first-word anchors;6 missing-anchor rows remain UNCLEAR,0 short sources. All90 executed bodies/8,920 slots read,0 coherent,0 UNKNOWN;90 full and90 carried-body roundtrips passed. No offset/spelling/menu search. [16 candidate rows](../results/tier1_kalevala_running_key_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_kalevala_running_key_20261010/RESULT.json). |
-| 1: A reversed unequal-wheel device uses82 plaintext positions and83 ciphertext positions. | 1 starter word derives both orders | Clockwise plaintext-target movements reveal sustained text under one supplied keyword. | **NOTHING**:8 starters ×1 fixed rule; all72 bodies/7,136 slots read,0 coherent,0 UNKNOWN;72 seed-aware full and72 carried-body numeric roundtrips passed. Repeat plaintext makes a full82-step turn; no extra menu. [8 rows](../results/tier1_reversed_wheatstone_wheels_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_reversed_wheatstone_wheels_20261010/RESULT.json). |
+| 1: A lore-word primer is followed by the decoded plaintext as the key. | 1 starter word | A fixed plaintext-autokey rule yields sustained English/Finnish with exact re-encryption. | **NOTHING**:8 original starters ×1 rule; all 72 bodies read,0 coherent,7,136 retained slots/0 UNKNOWN;72 full and 72 carried-body numeric roundtrips passed. Fixed Unicode-sorted complete82 inventory; no new menu. [8 rows](../results/tier1_plaintext_feedback_autokey_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_plaintext_feedback_autokey_20261010/RESULT.json). |
+| 2: A lore word anchors a running key in a fixed Kalevala edition. | 1 word plus fixed book edition | The first whole-word occurrence starts a reproducible book mask that reveals coherent text. | **NOTHING for10 executed pairs**:16 candidates, FI6/EN4 usable first-word anchors;6 missing-anchor rows remain UNCLEAR,0 short sources. All90 executed bodies/8,920 slots read,0 coherent,0 UNKNOWN;90 full and 90 carried-body roundtrips passed. No offset/spelling/menu search. [16 candidate rows](../results/tier1_kalevala_running_key_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_kalevala_running_key_20261010/RESULT.json). |
+| 1: A reversed unequal-wheel device uses82 plaintext positions and 83 ciphertext positions. | 1 starter word derives both orders | Clockwise plaintext-target movements reveal sustained text under one supplied keyword. | **NOTHING**:8 starters ×1 fixed rule; all 72 bodies/7,136 slots read,0 coherent,0 UNKNOWN;72 seed-aware full and 72 carried-body numeric roundtrips passed. Repeat plaintext makes a full82-step turn; no extra menu. [8 rows](../results/tier1_reversed_wheatstone_wheels_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_reversed_wheatstone_wheels_20261010/RESULT.json). |
 
 For both models let R be the inverse of the existing keyword-mixed83-label
 order, and a=(R(current)−R(previous)) mod83−1. Encoding adds1+a modulo83,
@@ -6463,19 +6479,19 @@ review or research-map entry is part of these direct trials.
 
 A [source-only Wheatstone preflight](WHEATSTONE_SOURCE_PREFLIGHT.md) corrected
 the proposed historical attribution: the museum's original has27 plaintext
-positions and26 ciphertext positions. An82-plaintext/83-ciphertext wheel
+positions and 26 ciphertext positions. An82-plaintext/83-ciphertext wheel
 would be our reversed-role adaptation. The original authored instructions
 were not available in this bounded check, so their repeat rule is unverified.
-There were0 Eye reads,0 experiments and0 new family/key pairs. A future wheel
+There were0 Eye reads,0 experiments and 0 new family/key pairs. A future wheel
 trial must state its inventory and initial pointers; no historical no-repeat
 guarantee is being imported from the source.
 
 The subsequent reversed-wheel trial explicitly chooses equal discrete pointer
 advances. Encoding distance is (target−previous_plain_pointer) mod82, replacing
-zero with82; add that distance to the cipher pointer mod83. Decoding adds the
+zero with 82; add that distance to the cipher pointer mod83. Decoding adds the
 observed cipher-wheel distance1..82 to the plain pointer mod82. An unsupported
 zero distance makes the plain state UNKNOWN and stays UNKNOWN. The first
-observed cipher label supplies its pointer; the plain pointer starts at0.
+observed cipher label supplies its pointer; the plain pointer starts at 0.
 Header movements c1..c15 are performed before displaying c16 onward. This is
 different from the old adjacent-plaintext-difference solver over F83 and from
 the newly tested lag-L plaintext-autokey mask. Same plaintext after the first
@@ -6484,9 +6500,9 @@ wheel, but no blanket explanation of the actual isomorphs is claimed.
 The plain wheel starts with unique normalized keyword characters, followed
 by the remaining units of the fixed Unicode-sorted82 inventory; the cipher
 wheel uses the original numeric-mixed keyword recipe. Together these three
-trials add26 executed variant/key pairs:8 feedback,10 book/word and8 wheels.
+trials add26 executed variant/key pairs:8 feedback,10 book/word and 8 wheels.
 Their234 bodies/23,192 retained slots were all read. The6 missing book anchors
-remain source-capacity-only rows. No whole-family exclusion or Tier2 promotion
+remain source-capacity-only rows. No whole-family exclusion or Tier 2 promotion
 follows from these finite supplied-key failures.
 
 ### Keyworded block encodings — completed direct attempts
@@ -6565,10 +6581,10 @@ family/key pairs**, rather than four new cipher families.
 
 | Hypothesis / independent keys | Expected observation | Test and numerical result |
 | --- | --- | --- |
-| Whole tablet text supplies the coordinate-block key and block length; 1. | Undoing the unchanged coordinate packing reveals a sustained passage. | **NOTHING**:12 pairs, all108 full outputs read;12,324 full/10,704 body slots,0 UNKNOWN or coherent passages;108 full and108 whole-block-context body reencryption passes. [12 rows](../results/tier1_tablet_block_keys_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_tablet_block_keys_20261010/RESULT.json). |
-| Whole tablet text supplies the invertible pair matrix; 1. | One supplied matrix and keyword alphabet yield readable Finnish/English. | **NOTHING**:12 pairs, all108 full outputs read;12,324 full/10,704 body slots,0 UNKNOWN or coherent passages;108 full and108 carried-pair reencryption passes. [12 rows](../results/tier1_tablet_block_keys_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_tablet_block_keys_20261010/RESULT.json). |
-| Whole tablet text supplies the rectangular pair alphabet; 1. | Inverting the fixed rectangle rule reveals a coherent passage. | **NOTHING**:12 pairs, all108 full outputs read;12,324 full/10,704 body slots,0 UNKNOWN or coherent passages;108 full and108 carried-pair reencryption passes. [12 rows](../results/tier1_tablet_block_keys_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_tablet_block_keys_20261010/RESULT.json). |
-| Whole tablet text is the plaintext-feedback primer; 1. | The unchanged primer-then-plaintext recurrence reveals sustained text. | **NOTHING**:12 pairs, all108 full outputs read;12,324 full/10,704 body slots,0 UNKNOWN or coherent passages;108 full and108 carried-body reencryption passes. Feedback actually activates in19 frames/865 slots;89 frames remain primer-only. [12 rows](../results/tier1_tablet_feedback_keys_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_tablet_feedback_keys_20261010/RESULT.json). |
+| Whole tablet text supplies the coordinate-block key and block length; 1. | Undoing the unchanged coordinate packing reveals a sustained passage. | **NOTHING**:12 pairs, all 108 full outputs read;12,324 full/10,704 body slots,0 UNKNOWN or coherent passages;108 full and 108 whole-block-context body reencryption passes. [12 rows](../results/tier1_tablet_block_keys_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_tablet_block_keys_20261010/RESULT.json). |
+| Whole tablet text supplies the invertible pair matrix; 1. | One supplied matrix and keyword alphabet yield readable Finnish/English. | **NOTHING**:12 pairs, all 108 full outputs read;12,324 full/10,704 body slots,0 UNKNOWN or coherent passages;108 full and 108 carried-pair reencryption passes. [12 rows](../results/tier1_tablet_block_keys_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_tablet_block_keys_20261010/RESULT.json). |
+| Whole tablet text supplies the rectangular pair alphabet; 1. | Inverting the fixed rectangle rule reveals a coherent passage. | **NOTHING**:12 pairs, all 108 full outputs read;12,324 full/10,704 body slots,0 UNKNOWN or coherent passages;108 full and 108 carried-pair reencryption passes. [12 rows](../results/tier1_tablet_block_keys_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_tablet_block_keys_20261010/RESULT.json). |
+| Whole tablet text is the plaintext-feedback primer; 1. | The unchanged primer-then-plaintext recurrence reveals sustained text. | **NOTHING**:12 pairs, all 108 full outputs read;12,324 full/10,704 body slots,0 UNKNOWN or coherent passages;108 full and 108 carried-body reencryption passes. Feedback actually activates in 19 frames/865 slots;89 frames remain primer-only. [12 rows](../results/tier1_tablet_feedback_keys_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_tablet_feedback_keys_20261010/RESULT.json). |
 
 All **432 full outputs** include the15 decoded header slots and complete body
 suffixes. The channel treats c0 as seed metadata, begins decoding at c1 and
@@ -6585,9 +6601,9 @@ reconstructs one **previously computed** full-stream setting for each quotation:
 numeric-mixed initial deck, canonical printable rank order, fixed insertion
 depth0, common reset. No quotation was present in the original selected full
 transcripts. Its [12 inspection rows](../results/tier1_tablet_deck_reinspection_20261010/KEY_TRIAL_ROWS.md)
-record **NOTHING** in all108 reconstructed full plaintexts, including16 decoded
-headers. All108 saved message metadata records and all12 old case totals match;
-12,432 full/10,704 body slots,0 UNKNOWN,108 full and108 carried-body reencryption
+record **NOTHING** in all 108 reconstructed full plaintexts, including16 decoded
+headers. All108 saved message metadata records and all 12 old case totals match;
+12,432 full/10,704 body slots,0 UNKNOWN,108 full and 108 carried-body reencryption
 passes. Unlike the channel models, the deck decodes c0 as its first plaintext
 card. This supplies **zero new family/key pairs and zero new framed rules**;
 it closes only these previously unread outputs, not the remaining deck keys.
@@ -6606,9 +6622,9 @@ receipts record individual literal-key rows and exact inspected coverage.
 
 | Rank / hypothesis | Expected observation | Declared Tier 1 test / current status |
 | --- | --- | --- |
-| 1: a keyworded LC4-style mutable2×41 grid supplies the inner digits of the nonhold83 channel. | Row/column shifts reveal sustained Finnish/English under one supplied word. | **NOTHING**:8 pairs/8 distinct keys, all72 full header+body strings read,0 coherent passages;8,216 full/7,136 body slots,0 UNKNOWN,72 full and72 carried-state body reencryption passes. [8 rows](../results/tier1_keyword_lc4_rectangle_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_keyword_lc4_rectangle_20261011/RESULT.json). |
-| 1: a keyword supplies one83-card reset, a30-rank Finnish letter palette and one shared fixed-hold permutation. | A shared swap/shuffle rule yields coherent text and explains no repeats without tuning. | **NOTHING in36 inspected full outputs**:374 executed words/3,366 frames;802 capacity-only skips,0 aliases. Zero all-valid full or carried-body plaintexts;370 other invalid key sets linguistically UNCLEAR. [1,176 rows](../results/tier1_keyword_shared_swap_deck_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_keyword_shared_swap_deck_20261011/RESULT.json). |
-| 1: a keyword supplies a conjugate cyclic GAK alphabet and thirty nonconsecutive letter steps. | The supplied step codebook reveals sustained text while retaining exact isomorphs for common plaintext. | **NOTHING in36 inspected full outputs**:772 executed pairs/6,948 frames;404 preflight-only skips, all1,176 derived tables distinct. Zero all-valid full or body frames;768 other invalid key sets linguistically unassessed. [1,176 rows](../results/tier1_keyword_columnar_steps_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_keyword_columnar_steps_20261011/RESULT.json). |
+| 1: a keyworded LC4-style mutable2×41 grid supplies the inner digits of the nonhold83 channel. | Row/column shifts reveal sustained Finnish/English under one supplied word. | **NOTHING**:8 pairs/8 distinct keys, all 72 full header+body strings read,0 coherent passages;8,216 full/7,136 body slots,0 UNKNOWN,72 full and 72 carried-state body reencryption passes. [8 rows](../results/tier1_keyword_lc4_rectangle_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_keyword_lc4_rectangle_20261011/RESULT.json). |
+| 1: a keyword supplies one83-card reset, a30-rank Finnish letter palette and one shared fixed-hold permutation. | A shared swap/shuffle rule yields coherent text and explains no repeats without tuning. | **NOTHING in 36 inspected full outputs**:374 executed words/3,366 frames;802 capacity-only skips,0 aliases. Zero all-valid full or carried-body plaintexts;370 other invalid key sets linguistically UNCLEAR. [1,176 rows](../results/tier1_keyword_shared_swap_deck_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_keyword_shared_swap_deck_20261011/RESULT.json). |
+| 1: a keyword supplies a conjugate cyclic GAK alphabet and thirty nonconsecutive letter steps. | The supplied step codebook reveals sustained text while retaining exact isomorphs for common plaintext. | **NOTHING in 36 inspected full outputs**:772 executed pairs/6,948 frames;404 preflight-only skips, all 1,176 derived tables distinct. Zero all-valid full or body frames;768 other invalid key sets linguistically unassessed. [1,176 rows](../results/tier1_keyword_columnar_steps_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_keyword_columnar_steps_20261011/RESULT.json). |
 
 The [LC4 author's paper](https://eprint.iacr.org/2017/339.pdf), dated April12,
 2017, supplies its mutable-grid update. A bounded primary-source check corrected
@@ -6619,7 +6635,7 @@ The2×41 dimensions,82-character inventory, keyword expansion and nonhold83
 carrier are our adaptations, with no verified Noita attribution. Matching
 plaintext windows yield a label translation only with matching inner entry
 states. No authentication protocol or actual Eye-isomorph explanation follows.
-The implementation reproduces all37 published nonce/message events and six
+The implementation reproduces all 37 published nonce/message events and six
 nonce grid/marker states before Eye input; independent tiny/rectangular oracles
 and supplied-key header-carried controls pass. Canonical tile identities stay
 fixed while rows/columns move; displacement uses the marker tile's identity,
@@ -6632,20 +6648,20 @@ position-dependent rows or the endpoint deck's remove/insert update. The
 exact recipe is D=`numeric_mixed83(K)`; P is the deduplicated normalized
 keyword characters in `ABCDEFGHIJKLMNOPQRSTUVWXYZ ÅÄÖ`, followed by the
 remaining characters in that order. Q sorts positions1..82 by
-`(ord(K[(i-1)%len(K)]),i)`. After swapping selected positionp with0, gather
+`(ord(K[(i-1)%len(K)]),i)`. After swapping selected positionp with 0, gather
 `[swapped[0]] + [swapped[i] for i in Q]`; ranks1..30 read as P[p−1].
 All other ranks remain UNKNOWN but perform that same update. The
 existing at-most24-action exclusion does not preclude its30-rank palette.
-Every emitted card becomes held at0, which the common permutation fixes, so
+Every emitted card becomes held at 0, which the common permutation fixes, so
 allowed later actions cannot repeat the previous label. Identical actions
 from two decks preserve their fixed card-label substitution; this does not
 infer plaintext equality from observed isomorphs. Complete plaintext support
 and common reset apply to the header too for the reachability preflight;
 allowing separate nontext header opcodes would change that assumption.
-The run reads all36 eligible starter outputs from Lumikki, Kolmisilmä, Sampo
-and Väinämöinen, including16 decoded headers and body suffixes, with0 coherent
+The run reads all 36 eligible starter outputs from Lumikki, Kolmisilmä, Sampo
+and Väinämöinen, including16 decoded headers and body suffixes, with 0 coherent
 passages. Full/body slots387,464/333,608 retain246,246/211,553 UNKNOWN slots.
-All3,366 full and3,366 carried-body **rank-tape wire replays** pass. Ordinary
+All3,366 full and 3,366 carried-body **rank-tape wire replays** pass. Ordinary
 complete plaintext reencryption has0 eligible outputs: wire replay preserves
 the observed out-of-alphabet ranks and is not a plaintext proof. The other370
 invalid key sets are not read; no complete valid output was excluded by an
@@ -6653,11 +6669,11 @@ inspection cap. Capacity preflight supplies802 rows and zero Eye executions.
 
 For the new GAK rule, sigma is `numeric_mixed83(K)`, R its inverse, and P is
 the same keyword-mixed Finnish30 order. Sort q=1..82 by
-`(ord(K[(q-1)%len(K)]),q)`; its first30 residues pair with P in order. Emit
+`(ord(K[(q-1)%len(K)]),q)`; its first 30 residues pair with P in order. Emit
 `sigma[(R(previous)+q_plain)%83]`. Decode by rank subtraction; every hold or
 unassigned residue stays UNKNOWN while advancing the previous ciphertext.
 This differs from the old consecutive1..30, signed±15 and two-coordinate
-isotope palettes. Nonzero steps prevent adjacent repeats and permit all83
+isotope palettes. Nonzero steps prevent adjacent repeats and permit all 83
 states. Equal plaintext from different seeds gives a fixed R-conjugate
 translation; that does not infer plaintext equality from observed isomorphs.
 
@@ -6670,11 +6686,11 @@ offsets. **The skip predicate applies to the complete30-action protocol,
 including the header.** If UNKNOWN header steps become separate nontext
 opcodes, the old full-protocol width skip does not supply a body-only exclusion.
 Four starter words are eligible in this preflight; four are skipped, not
-executed negative trials. Across the1,176 words,297 lack opposite steps and196
-have scaled width≤39, with89 overlapping; the union404 is preflight-only.
+executed negative trials. Across the1,176 words,297 lack opposite steps and 196
+have scaled width≤39, with 89 overlapping; the union404 is preflight-only.
 All156 historical positions match the exact marker-offset correspondence;
 the certificate and its original verdict are unchanged. The772 executed words
-produce792,844 full/688,624 body slots with502,160/436,679 UNKNOWN. All36 full,
+produce792,844 full/688,624 body slots with 502,160/436,679 UNKNOWN. All36 full,
 15-character header and body outputs from Lumikki, Kolmisilmä, Väinämöinen and
 Louhi are read,0 coherent. The6,948 numeric residual replays are mechanical
 checks; no complete valid plaintext exists for ordinary full/body reencryption.
@@ -6684,7 +6700,7 @@ null, p-value, fitted-key optimization or new settings follow these failures.
 A further proposal was stopped **before implementation or Eye access**: a
 complete stationary depth-one homophone partition with thirty nonempty Finnish
 classes contradicts the existing [at-most24-used-class bound](HOMOPHONES.md#complete-partition-eligibility-and-a-24-class-bound),
-because all83 ciphertext labels occur. This uses the depth-one certificate,
+because all 83 ciphertext labels occur. This uses the depth-one certificate,
 not the fixed-cycle or without-replacement bounds. It supplies zero new trials
 or evidence against smaller/unused alphabets or different selection rules.
 
@@ -6696,14 +6712,14 @@ source word/whole field**. Literal/capacity/derived-alias rows have their own
 statuses; an alias executes zero new times. Success means sustained readable
 Finnish/English plus ordinary plaintext re-encryption. Printable completeness,
 roundtrips and a language score alone supply no SIGNAL. All nine messages were
-already exposed; no Tier2 freeze, reviewer or research-map entry was added.
+already exposed; no Tier 2 freeze, reviewer or research-map entry was added.
 
-| Hypothesis / expected observation | Exact test | Tier1 result and one line of numbers |
+| Hypothesis / expected observation | Exact test | Tier 1 result and one line of numbers |
 | --- | --- | --- |
-| The unchanged LC4 grid decodes text under a remaining sourced word. | Original1176 packet, skip8 prior keys; exact prior grid/channel/header rule. Reuse the unchanged FI/EN source models to select top12 shared body means per language, union plus all12 whole draft quotations; read selected FULL/header/body strings. | **NOTHING in bounded inspection**:487 new distinct keys,4,383 frames,500,149 full/434,404 body slots,0 UNKNOWN;27 keys/243 full outputs read,0 coherent.460 computed keys unread;679 unsupported keys and2 derived aliases execute0 times.4,383 ordinary full+4,383 carried-body re-encryptions pass. [1,168 candidate rows](../results/tier1_lc4_key_coverage_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_lc4_key_coverage_20261011/RESULT.json). |
-| The shared-B deck encodes printable text beyond its prior30-rank book. | Same held-card swap and keyword-derived fixedB; use the existing keyword-mixed complete82 inventory, first8 starters plus all12 whole draft quotations. Decode c0 and carry all16 header events into bodies; inspect ALL outputs. | **NOTHING**:20 distinct new keys/180 full outputs read,0 coherent;20,720 full/17,840 body slots,2 UNKNOWN initial headers/0 UNKNOWN body slots.178 ordinary full and180 carried-body checks pass;0 aliases/capacity skips. [20 rows](../results/tier1_shared_swap_complete82_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_shared_swap_complete82_20261011/RESULT.json). |
-| Current tablet fields supply an LC4 key absent from the authored draft pool. | Same LC4 rule, all25 newly prepared normalized fields; compare exact(grid,R) keys against all495 previously executed constructions and within this packet before Eye execution. Read ALL new outputs. | **NOTHING**:12 new constructions/108 full outputs read,0 coherent;12,324 full/10,704 body slots,0 UNKNOWN,108 full+108 body checks.7 previously inspected aliases and6 current aliases execute0 new times. [25 rows](../results/tier1_lc4_localized_tablets_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_lc4_localized_tablets_20261011/RESULT.json). |
-| Current tablet fields supply a complete82 shared-B deck key. | Same complete82 rule and25 fields; compare exact(D,P82,B) tuples to the prior20 models before Eye access, then read ALL new FULL/header/body outputs. | **NOTHING**:20 new constructions/180 full outputs read,0 coherent;20,720 full/17,840 body slots,1 UNKNOWN initial header/0 UNKNOWN body slots.179 ordinary full+180 carried-body checks;5 prior-model aliases execute0 new times. [25 rows](../results/tier1_shared_swap_localized_tablets_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_shared_swap_localized_tablets_20261011/RESULT.json). |
+| The unchanged LC4 grid decodes text under a remaining sourced word. | Original1176 packet, skip8 prior keys; exact prior grid/channel/header rule. Reuse the unchanged FI/EN source models to select top12 shared body means per language, union plus all 12 whole draft quotations; read selected FULL/header/body strings. | **NOTHING in bounded inspection**:487 new distinct keys,4,383 frames,500,149 full/434,404 body slots,0 UNKNOWN;27 keys/243 full outputs read,0 coherent.460 computed keys unread;679 unsupported keys and 2 derived aliases execute0 times.4,383 ordinary full+4,383 carried-body re-encryptions pass. [1,168 candidate rows](../results/tier1_lc4_key_coverage_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_lc4_key_coverage_20261011/RESULT.json). |
+| The shared-B deck encodes printable text beyond its prior30-rank book. | Same held-card swap and keyword-derived fixedB; use the existing keyword-mixed complete82 inventory, first 8 starters plus all 12 whole draft quotations. Decode c0 and carry all 16 header events into bodies; inspect ALL outputs. | **NOTHING**:20 distinct new keys/180 full outputs read,0 coherent;20,720 full/17,840 body slots,2 UNKNOWN initial headers/0 UNKNOWN body slots.178 ordinary full and 180 carried-body checks pass;0 aliases/capacity skips. [20 rows](../results/tier1_shared_swap_complete82_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_shared_swap_complete82_20261011/RESULT.json). |
+| Current tablet fields supply an LC4 key absent from the authored draft pool. | Same LC4 rule, all 25 newly prepared normalized fields; compare exact(grid,R) keys against all 495 previously executed constructions and within this packet before Eye execution. Read ALL new outputs. | **NOTHING**:12 new constructions/108 full outputs read,0 coherent;12,324 full/10,704 body slots,0 UNKNOWN,108 full+108 body checks.7 previously inspected aliases and 6 current aliases execute0 new times. [25 rows](../results/tier1_lc4_localized_tablets_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_lc4_localized_tablets_20261011/RESULT.json). |
+| Current tablet fields supply a complete82 shared-B deck key. | Same complete82 rule and 25 fields; compare exact(D,P82,B) tuples to the prior20 models before Eye access, then read ALL new FULL/header/body outputs. | **NOTHING**:20 new constructions/180 full outputs read,0 coherent;20,720 full/17,840 body slots,1 UNKNOWN initial header/0 UNKNOWN body slots.179 ordinary full+180 carried-body checks;5 prior-model aliases execute0 new times. [25 rows](../results/tier1_shared_swap_localized_tablets_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_shared_swap_localized_tablets_20261011/RESULT.json). |
 
 The LC4 expansion changes only literal key coverage. Its primary37-event
 trace and rectangular controls pass; the FI/EN probability-table pins match
@@ -6728,8 +6744,8 @@ The [source preparation](../results/tier1_final_tablet_keys_20261011/RESULT.json
 uses the complete12,144-entry October index, then16 named book XMLs:64 reference
 occurrences/28 distinct localization keys. No translation member is present
 there, so final October wording remains unlocated. The exact existing current
-CSV resolves all28 English fields with no Finnish column. All28 raw normalized
-fields are new against the1176-word packet;15 fit complete82 and13 contain only
+CSV resolves all 28 English fields with no Finnish column. All28 raw normalized
+fields are new against the1176-word packet;15 fit complete82 and 13 contain only
 literal backslash+n escapes (78 total). Raw fields and origin pins are preserved.
 
 The [text-key preparation](../results/tier1_tablet_localization_keys_20261011/RESULT.json)
@@ -6743,8 +6759,8 @@ READY is source availability, not SIGNAL. October XML references and current
 wording remain separately attributed in every receipt. No Steam login,
 download, game/source execution or external posting was needed.
 
-This checkpoint adds **539 executed family/key pairs and711 inspected full
-outputs**, with0 coherent passages. The32 current-field constructions contribute
+This checkpoint adds **539 executed family/key pairs and 711 inspected full
+outputs**, with 0 coherent passages. The32 current-field constructions contribute
 288 of those outputs. Implementation agents used separate named worktrees;
 root integrated exact compact pins and ignored generated manifests, retaining
 execution snapshots. Prior receipts and all frozen historical verdicts remain
@@ -6759,19 +6775,19 @@ added. Readability means sustained coherent Finnish/English, with ordinary
 plaintext re-encryption. Numeric wire replay, printable validity and a language
 ranking alone do not meet that criterion.
 
-| Hypothesis / expected observation | Exact cheap test | Tier1 result and one numerical line |
+| Hypothesis / expected observation | Exact cheap test | Tier 1 result and one numerical line |
 | --- | --- | --- |
-| A sourced Kalevala opening word or line supplies the unchanged LC4 key. | The cached233-key packet, skip exact prior literal/derived/within aliases and unsupported characters. Same2×41 grid, channel and encrypted-header carry. Select top12 shared-body means for each unchanged FI/EN model, plus the first FI/EN runo1 whole lines if eligible; read all selected full/header/body strings. | **NOTHING in bounded inspection**:201 new keys/1,809 frames;17 keys/153 full outputs read,0 coherent.206,427 full/179,292 body slots,0 UNKNOWN;1,809 full+1,809 body ordinary checks.184 new computed keys unread;25 prior literals,3 within-pool aliases and4 unsupported curly-apostrophe rows execute0 times.21 old alias representatives remain unread. [233 rows](../results/tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_lc4_kalevala_keys_20261011/RESULT.json). |
-| A Kalevala opening key supplies the complete82 shared-B deck. | Same233-key packet and original deck rule; compare exact(D,P82,B) tuples against all40 prior complete82 models. Same fixed FI/EN top12 selection plus whole first lines, with no alias backfill. | **NOTHING in bounded inspection**:226 new keys/2,034 frames;16 keys/144 full outputs read,0 coherent.234,136 full/201,592 body slots,43 UNKNOWN initial headers/0 UNKNOWN bodies;1,991 full+2,034 body ordinary checks.210 computed keys unread;3 old-model aliases and4 capacity rows execute0 times. [233 rows](../results/tier1_shared_swap_kalevala_keys_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_shared_swap_kalevala_keys_20261011/RESULT.json). |
-| An RC4-derived83-card initialization and progressive nonhold swaps yield readable text. | First8 original starters, one declared byte-keyed rule, complete82 rank book. Decode c0, carry all16 header events, inspect ALL full/header/body outputs. | **NOTHING**:8 distinct pairs/72 full outputs read,0 coherent;8,288 full/7,136 body slots,3 UNKNOWN initial headers/0 UNKNOWN bodies.69 full+72 body ordinary checks;72 full+72 body numerical wire replays.0 aliases/capacity skips. [8 rows](../results/tier1_rc4_hold_deck_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_rc4_hold_deck_20261011/RESULT.json). |
-| The LC4 header is metadata rather than encrypted text. | First8 starters, unchanged LC4 grid/channel. Preserve c0..c15 literally; start a fresh keyed inner grid at c16, with c15 as the previous outer label. Inspect ALL bodies; no decoded-header claim. | **NOTHING**:8 distinct pairs/72 bodies read,0 coherent;7,136 body slots,0 UNKNOWN,72 ordinary body and72 verbatim-header-plus-body framing checks.0 full-plaintext checks. [8 rows](../results/tier1_lc4_metadata_header_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_lc4_metadata_header_20261011/RESULT.json). |
-| A fixed41+41 alternating interleave supplies the shared held-deck shuffle. | First8 starters derive only initial D and P82; after swap0/read-rank, gather B=[0,1,42,2,43,…,41,82]. B is fixed, not keyword-sorted. Decode c0, carry header16, inspect ALL full/header/body outputs. | **NOTHING**:8 distinct new pairs/72 full outputs read,0 coherent;8,288 full/7,136 body slots,2 UNKNOWN initial headers/0 UNKNOWN bodies;70 ordinary full+72 body checks and72 full+72 body wire replays.0 aliases versus all40 prior shared-B models. [8 rows](../results/tier1_faro_hold_deck_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_faro_hold_deck_20261011/RESULT.json). |
-| A plaintext-rank prefix flip alone supplies the moving deck. | First8 starters derive D/P82; emit/read rank r, then reverse positions0..r, with NO rotation, shuffle or cut. Decode c0, carry header16 and read ALL full/header/body outputs. | **NOTHING**:8 distinct pairs/72 full outputs read,0 coherent;8,288 full/7,136 body slots,2 UNKNOWN initial headers/0 UNKNOWN bodies;70 ordinary full+72 body checks and72 full+72 body wire replays.0 aliases. [8 rows](../results/tier1_prefix_flip_hold_deck_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_prefix_flip_hold_deck_20261011/RESULT.json). |
+| A sourced Kalevala opening word or line supplies the unchanged LC4 key. | The cached233-key packet, skip exact prior literal/derived/within aliases and unsupported characters. Same2×41 grid, channel and encrypted-header carry. Select top12 shared-body means for each unchanged FI/EN model, plus the first FI/EN runo1 whole lines if eligible; read all selected full/header/body strings. | **NOTHING in bounded inspection**:201 new keys/1,809 frames;17 keys/153 full outputs read,0 coherent.206,427 full/179,292 body slots,0 UNKNOWN;1,809 full+1,809 body ordinary checks.184 new computed keys unread;25 prior literals,3 within-pool aliases and 4 unsupported curly-apostrophe rows execute0 times.21 old alias representatives remain unread. [233 rows](../results/tier1_lc4_kalevala_keys_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_lc4_kalevala_keys_20261011/RESULT.json). |
+| A Kalevala opening key supplies the complete82 shared-B deck. | Same233-key packet and original deck rule; compare exact(D,P82,B) tuples against all 40 prior complete82 models. Same fixed FI/EN top12 selection plus whole first lines, with no alias backfill. | **NOTHING in bounded inspection**:226 new keys/2,034 frames;16 keys/144 full outputs read,0 coherent.234,136 full/201,592 body slots,43 UNKNOWN initial headers/0 UNKNOWN bodies;1,991 full+2,034 body ordinary checks.210 computed keys unread;3 old-model aliases and 4 capacity rows execute0 times. [233 rows](../results/tier1_shared_swap_kalevala_keys_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_shared_swap_kalevala_keys_20261011/RESULT.json). |
+| An RC4-derived83-card initialization and progressive nonhold swaps yield readable text. | First8 original starters, one declared byte-keyed rule, complete82 rank book. Decode c0, carry all 16 header events, inspect ALL full/header/body outputs. | **NOTHING**:8 distinct pairs/72 full outputs read,0 coherent;8,288 full/7,136 body slots,3 UNKNOWN initial headers/0 UNKNOWN bodies.69 full+72 body ordinary checks;72 full+72 body numerical wire replays.0 aliases/capacity skips. [8 rows](../results/tier1_rc4_hold_deck_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_rc4_hold_deck_20261011/RESULT.json). |
+| The LC4 header is metadata rather than encrypted text. | First8 starters, unchanged LC4 grid/channel. Preserve c0..c15 literally; start a fresh keyed inner grid at c16, with c15 as the previous outer label. Inspect ALL bodies; no decoded-header claim. | **NOTHING**:8 distinct pairs/72 bodies read,0 coherent;7,136 body slots,0 UNKNOWN,72 ordinary body and 72 verbatim-header-plus-body framing checks.0 full-plaintext checks. [8 rows](../results/tier1_lc4_metadata_header_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_lc4_metadata_header_20261011/RESULT.json). |
+| A fixed41+41 alternating interleave supplies the shared held-deck shuffle. | First8 starters derive only initial D and P82; after swap0/read-rank, gather B=[0,1,42,2,43,…,41,82]. B is fixed, not keyword-sorted. Decode c0, carry header16, inspect ALL full/header/body outputs. | **NOTHING**:8 distinct new pairs/72 full outputs read,0 coherent;8,288 full/7,136 body slots,2 UNKNOWN initial headers/0 UNKNOWN bodies;70 ordinary full+72 body checks and 72 full+72 body wire replays.0 aliases versus all 40 prior shared-B models. [8 rows](../results/tier1_faro_hold_deck_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_faro_hold_deck_20261011/RESULT.json). |
+| A plaintext-rank prefix flip alone supplies the moving deck. | First8 starters derive D/P82; emit/read rank r, then reverse positions0..r, with NO rotation, shuffle or cut. Decode c0, carry header16 and read ALL full/header/body outputs. | **NOTHING**:8 distinct pairs/72 full outputs read,0 coherent;8,288 full/7,136 body slots,2 UNKNOWN initial headers/0 UNKNOWN bodies;70 ordinary full+72 body checks and 72 full+72 body wire replays.0 aliases. [8 rows](../results/tier1_prefix_flip_hold_deck_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_prefix_flip_hold_deck_20261011/RESULT.json). |
 
 The Kalevala source pool and FI/EN probability tables are unchanged. Its25
 overlaps with the original1176-key packet are skipped for LC4, whose prior
 coverage already executed those supported keys. They are **not** blanket
-skipped for shared-B: only40 constructions in that family had actually run.
+skipped for shared-B: only 40 constructions in that family had actually run.
 The three shared-B aliases are KV0008→K0006, KV0044→K0007 and KV0091→K0008.
 Four literal keys contain `’`, outside the existing complete82 inventory;
 they were neither transliterated nor executed. Both whole first-runo lines
@@ -6780,11 +6796,11 @@ that unread keys fail. Historical receipts remain unchanged.
 
 The RC4 adaptation is our proposal, not an authored Noita rule or ordinary
 RC4 encryption. A separate ordinary256-card implementation matches the
-first32 bytes for key0102030405 in [RFC6229](https://www.rfc-editor.org/rfc/rfc6229.html)
+first 32 bytes for key0102030405 in [RFC6229](https://www.rfc-editor.org/rfc/rfc6229.html)
 (May2011). Its83-card KSA starts with identity labels, j=0 and
 j=(j+D[i]+key_byte[i mod L]) mod83. Per event, t begins0,
 i=1+(t mod82), and a separate zero-based j residue advances by
-(j+i+key_byte[t mod L]) mod82. Swap the two nonhold positions i and1+j,
+(j+i+key_byte[t mod L]) mod82. Swap the two nonhold positions i and 1+j,
 read plaintext rank r, then swap positions0 and r. The per-event shuffle
 never uses card labels, so matching key/clock/plaintext actions preserve
 the fixed label-substitution relation. KSA relabeling, different clocks and
@@ -6795,10 +6811,10 @@ The metadata-header test changes framing only. It does not validate the
 preserved header as text or explain all isomorphs/mod101. A helper adapter
 initially passed a list where an ID-keyed dictionary was required; preflight
 caught it **before Eye access**, and the correction is recorded. The existing
-LC4 controls and24 extra metadata-boundary known-key roundtrips passed before
+LC4 controls and 24 extra metadata-boundary known-key roundtrips passed before
 actual decoding. All72 complete bodies were read, with no score selection.
 
-The alternating interleave fixes the new held card at0 and mixes the two
+The alternating interleave fixes the new held card at 0 and mixes the two
 nonhold41-card halves in one exact order. It is a simpler invented fixed-B
 choice, without a keyword-dependent shuffle, additional key or shuffle menu.
 The prior40 models' exact tuple fingerprints were reconstructed before
@@ -6810,20 +6826,20 @@ Eye encoder or imply mod101 closure.
 The pure prefix-flip model is a genuinely different update from the
 historical **prefix reversal plus right rotation** node and its ASCII/all-rank
 children: that extra rotation was not executed, and their solver was not
-reopened. Reversing the selected prefix puts the emitted card at0; the next
+reopened. Reversing the selected prefix puts the emitted card at 0; the next
 ordinary rank1..82 therefore cannot repeat it. Each prefix flip is its own
 inverse, and common plaintext-rank actions commute with left label
 substitution. Those properties and known-key roundtrips were checked before
 Eye access; they do not prove this rule accounts for every actual isomorph.
 
-These six screens add **459 executed pairs**, with513 full outputs and72
+These six screens add **459 executed pairs**, with 513 full outputs and 72
 metadata-framed bodies read,0 coherent passages. The394 newly computed but
 unselected Kalevala constructions remain UNCLEAR. Implementation ownership:
 hash agent — LC4 Kalevala script/result folder; geometry agent — shared-B
 Kalevala script/result folder; codebook agent — RC4/Faro/prefix-flip script/result folders;
 root — metadata-header script/result folder, ledger and integration. Each
 agent used its separate existing task worktree and exact receipt allowlist.
-Root verified imported compact/execution pins and all43 named generated
+Root verified imported compact/execution pins and all 43 named generated
 artifacts; bulk data stays ignored. No game/downloaded-source execution, new download,
 external post or historical solver restart occurred. This is a checkpoint
 under the continuing solve goal, not a completion decision.
@@ -6832,7 +6848,7 @@ Historical queued proposal, **now completed below**: emit D[r], swap0/r, then ro
 the nonhold tail left by the previous plaintext rank modulo82; initialize
 that rank to0 and update it to r. One supplied word derives D/P82; reset
 once per original message and carry header16. First compare exact old
-plaintext-feedback/deck rules, then test all8 starters if this is distinct.
+plaintext-feedback/deck rules, then test all 8 starters if this is distinct.
 Its expected success is readable text with ordinary re-encryption, not a
 structural score. Matching-action substitution here also requires
 matching prior-rank memory. The proposal itself added0 pairs; its execution
@@ -6846,15 +6862,15 @@ They change a mechanism or plaintext lookup, rather than searching for another
 statistical reading. Each runs one literal rule per word and reads ALL outputs.
 Exact prior rules and ledger/map entries were checked before implementation.
 
-| Hypothesis / expected observation | Exact cheap test | Tier1 result and one numerical line |
+| Hypothesis / expected observation | Exact cheap test | Tier 1 result and one numerical line |
 | --- | --- | --- |
-| The previous plaintext rank determines the next held-deck tail rotation and yields readable text. | Derive D/P82 from each of8 starters. Emit D[r], swap0/r, rotate ONLY D[1:] left by OLD previous rank mod82, then set previous=r; initialize previous=0. Decode c0 and carry header16. | **NOTHING**:8 new distinct pairs/72 FULL/header/body outputs read,0 coherent;8,288 full/7,136 body slots,2 UNKNOWN initial headers/0 UNKNOWN bodies.70 ordinary full+72 body re-encryptions;72 full+72 body wire replays.0 aliases. [8 rows](../results/tier1_lag_rank_hold_deck_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_lag_rank_hold_deck_20261011/RESULT.json). |
+| The previous plaintext rank determines the next held-deck tail rotation and yields readable text. | Derive D/P82 from each of 8 starters. Emit D[r], swap0/r, rotate ONLY D[1:] left by OLD previous rank mod82, then set previous=r; initialize previous=0. Decode c0 and carry header16. | **NOTHING**:8 new distinct pairs/72 FULL/header/body outputs read,0 coherent;8,288 full/7,136 body slots,2 UNKNOWN initial headers/0 UNKNOWN bodies.70 ordinary full+72 body re-encryptions;72 full+72 body wire replays.0 aliases. [8 rows](../results/tier1_lag_rank_hold_deck_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_lag_rank_hold_deck_20261011/RESULT.json). |
 | The previous Solitaire83 attempt used too small a plaintext inventory; the unchanged generator with complete82 lookup yields readable text. | Keep its81 ordinary cards/two jokers, method3 keyword keying, numeric_mixed label order, cyclic nonhold channel, reset/sign/phase. Replace only FI30 lookup with keyword-mixed P82. Decode c0 against virtual previous rank0; every header event consumes generator output; body16 carries state. | **NOTHING**:8 new distinct pairs/72 FULL/header/body outputs read,0 coherent;8,288 full/7,136 body slots,2 unsupported initial-header q0 slots/0 UNKNOWN bodies.70 ordinary full+72 body re-encryptions;0 generator caps,maximum3 rounds/output.0 aliases/capacity skips. [8 rows](../results/tier1_solitaire_complete82_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_solitaire_complete82_20261011/RESULT.json). |
 
 The lag-rank rule carries additional memory; its substitution property is
 conditional on matching prior ranks as well as actions. It differs from the
 old primer feedback, endpoint-insertion rank masks and fixed shared-B update.
-No adjacent ordinary emissions can repeat because the held card stays at0.
+No adjacent ordinary emissions can repeat because the held card stays at 0.
 Tiny inverse oracle, known-key FI/EN full/carried-body, reach, memory and
 no-repeat controls passed before Eye access. These properties do not establish
 that every observed Eye isomorph is explained.
@@ -6866,17 +6882,17 @@ new complete82 known-key/state-boundary controls passed first. The83-card
 generator and outer channel remain invented adaptations; matching-phase
 translation isomorphs do not automatically explain all observed isomorphs.
 
-Together these screens add16 executed pairs and144 fully read outputs,
+Together these screens add16 executed pairs and 144 fully read outputs,
 0 coherent passages. Ordinary re-encryption is possible for140 full outputs
-and all144 bodies; numeric replay does not turn the4 invalid header slots into
+and all 144 bodies; numeric replay does not turn the4 invalid header slots into
 plaintext. No score, null, freeze, independent review or map entry was added.
 The codebooks and geometry agents owned only their named script/result paths
 in separate task worktrees. Root verified exact imported script/execution
-snapshots and18 manifest-listed generated artifacts; large outputs stay ignored.
+snapshots and 18 manifest-listed generated artifacts; large outputs stay ignored.
 These failures apply to the literal recipes, not whole cipher families.
 
 Source-only continuation: all five previously capped alchemy XMLs were read,
-3,454 bytes with0 strict parse failures and0 literal recipe hits. One orb entity
+3,454 bytes with 0 strict parse failures and 0 literal recipe hits. One orb entity
 and four halo sprite definitions supply no LC/AP generator; the local location
 question remains open. This adds0 Eye inputs/cipher pairs. The public Swapper
 page2 access gap was resolved, but its three comments are player material,
@@ -6885,9 +6901,9 @@ and [developer sources](DEV_STATEMENTS.md). No external post or new download.
 
 ### Finnish letter-index deck initialization — October 11
 
-| Hypothesis / expected observation | Exact cheap test | Tier1 result and one numerical line |
+| Hypothesis / expected observation | Exact cheap test | Tier 1 result and one numerical line |
 | --- | --- | --- |
-| A letter-index keyword prefix supplies the held deck, rather than Unicode residues, and yields readable text. | Same eight starters and previous-rank tail-rotation rule. Initial D deduplicates A=0..Z=25,Å=26,Ä=27,Ö=28 keyword indices, then unused labels0..82. Keep original P82, previous=0, decoded c0 and carried header16. Read ALL outputs. | **NOTHING**:8 new distinct pairs/72 FULL/header/body outputs read,0 coherent;8,288 full/7,136 body slots,0 UNKNOWN.72 ordinary full+72 body re-encryptions and72 wire checks;0 aliases/capacity skips. [8 rows](../results/tier1_finnish_rank_lag_deck_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_finnish_rank_lag_deck_20261011/RESULT.json). |
+| A letter-index keyword prefix supplies the held deck, rather than Unicode residues, and yields readable text. | Same eight starters and previous-rank tail-rotation rule. Initial D deduplicates A=0..Z=25,Å=26,Ä=27,Ö=28 keyword indices, then unused labels0..82. Keep original P82, previous=0, decoded c0 and carried header16. Read ALL outputs. | **NOTHING**:8 new distinct pairs/72 FULL/header/body outputs read,0 coherent;8,288 full/7,136 body slots,0 UNKNOWN.72 ordinary full+72 body re-encryptions and 72 wire checks;0 aliases/capacity skips. [8 rows](../results/tier1_finnish_rank_lag_deck_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_finnish_rank_lag_deck_20261011/RESULT.json). |
 
 This is one declared alternative initial-key expansion, with one independent
 word per row. It adds no shuffle, clock, primer, statistical score or fitted
@@ -6902,7 +6918,7 @@ raw execution hash with its canonical-LF hash; the second wrongly required
 uniform line endings although the original execution bytes were mixed.
 The final guard accepts the exact prior raw hash or committed canonical-LF
 bytes, using the existing import receipt. No cipher settings or outputs were
-changed after Eye access. Executed source and all72 manual reading records
+changed after Eye access. Executed source and all 72 manual reading records
 remain ignored with hashes; root owns this script/result folder.
 
 ### Complete reading of existing LC4 and shared-deck keys — October 11
@@ -6915,32 +6931,32 @@ reconstructing only its unread cases from the pinned pure decoder and
 unchanged source keys. No old experiment CLI, score, null or fitted-key solver
 ran. Original receipts and selection decisions remain historical snapshots.
 
-| Hypothesis / expected observation | Exact completion test | Tier1 result and one numerical line |
+| Hypothesis / expected observation | Exact completion test | Tier 1 result and one numerical line |
 | --- | --- | --- |
 | An unselected original dictionary word gives readable LC4 plaintext. | Original487 distinct new models,27 already read; reconstruct remaining460 in source/key-ID order, same c0 metadata/grid/key/header carry. Read every full/header15/body output. | **NOTHING**:460 existing models/4,140 additional outputs read,0 coherent,0 unread;472,420 full/410,320 body slots,0 UNKNOWN.4,140 full+4,140 body ordinary checks. All243 cached outputs match. Cumulative487/487 models read. [460 rows](../results/tier1_lc4_dictionary_read_completion_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_lc4_dictionary_read_completion_20261011/RESULT.json). |
 | An unselected Kalevala opening word or line gives readable LC4 plaintext. | Original201 new models,17 already read; reconstruct remaining184 in original order, unchanged rule and c0/header split. Read every full/header15/body output. | **NOTHING**:184 existing models/1,656 additional outputs read,0 coherent,0 unread;188,968 full/164,128 body slots,0 UNKNOWN.1,656 full+1,656 body ordinary checks. All153 cached outputs match. Cumulative201/201 new models read. [233 coverage rows](../results/tier1_lc4_kalevala_read_completion_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_lc4_kalevala_read_completion_20261011/RESULT.json). |
 | An unselected Kalevala key gives readable complete82 shared-B deck plaintext. | Original226 new models,16 already read; reconstruct remaining210 in original order, unchanged decoded c0/header16/state carry. Read all full/header/body output, retaining invalid headers. | **NOTHING**:210 existing models/1,890 additional outputs read,0 coherent,0 unread;217,560 full/187,320 body slots,40 UNKNOWN initial headers/0 body UNKNOWN.1,850 ordinary full+1,890 body checks. All144 cached outputs match. Cumulative226/226 new models read. [210 completion rows](../results/tier1_shared_swap_kalevala_read_completion_20261011/COMPLETION_ROWS.md), [receipt](../results/tier1_shared_swap_kalevala_read_completion_20261011/RESULT.json). |
 
-The three passes add7,686 inspected outputs across854 existing pairs. They
+The three passes add7,686 inspected outputs across 854 existing pairs. They
 close the semantic UNCLEAR statuses of the394 newly executed Kalevala models
-and460 original dictionary models. The specified LC4 cohorts contain696
-models: eight starters,487 dictionary additions and201 Kalevala additions.
+and 460 original dictionary models. The specified LC4 cohorts contain696
+models: eight starters,487 dictionary additions and 201 Kalevala additions.
 All have been read; no coherent text was found under this rule/key construction.
 This is still a finite literal-key outcome, not an exclusion of LC4 or deck
 ciphers, other inventories, missing keys or further encryption layers.
 
 The [alias reconciliation](../results/tier1_lc4_kalevala_read_completion_20261011/ALIAS_COVERAGE_NOTE.json)
-matches all25 skipped old Kalevala literals to inspected representatives:
+matches all 25 skipped old Kalevala literals to inspected representatives:
 four were read earlier, and the21 formerly unread representatives occur in
 the460-model dictionary completion. This note runs no cipher and adds no
 readout or pair count. Three within-pool aliases and four unsupported
 curly-apostrophe keys remain their original preflight categories; the old
-dictionary's679 capacity rows and2 aliases were not executed again.
+dictionary's679 capacity rows and 2 aliases were not executed again.
 
 The LC4 c0 event is metadata:16 observed header labels correspond to15 decoded
-header units. The shared deck decodes c0 and all16 units. Both conventions
+header units. The shared deck decodes c0 and all 16 units. Both conventions
 were kept exactly; no reset or omitted character improved the readings.
-Root verified exact imported execution sources and39 manifest-listed ignored
+Root verified exact imported execution sources and 39 manifest-listed ignored
 artifacts from separate hashes/codebooks/geometry task worktrees. Root owns
 this ledger, the new8-pair Finnish-initialization test and alias reconciliation.
 No independent review, freeze, map entry, new source fetch or external post.
@@ -6949,7 +6965,7 @@ Previous queued class (now completed below): the25 prepared current-English
 tablet fields with the existing game-style removal-sampled XGAK. One field is
 one supplied key. Use only BZIP2 on the unchanged normalized UTF-8 field,
 the prior seed1+(CRC mod2147483646), unchanged continuous Park–Miller removal
-sampling and83 position-dependent rows, complete82 keyword-mixed text book,
+sampling and 83 position-dependent rows, complete82 keyword-mixed text book,
 full forward reset per message and carried header16. Compare exact prior
 tuples before executing all new pairs; inspect every output, not a score-based
 subset. Readable text and ordinary re-encryption are the prediction. This
@@ -6960,19 +6976,19 @@ remain unverified; the source-prepared newline conversion stays explicit.
 ### Current-English tablets with four fixed rules - October 11 completion
 
 All25 prepared fields were screened as literal supplied keys under each named
-rule. Exact key tuples removed14 prior-construction aliases and12 within-packet
+rule. Exact key tuples removed14 prior-construction aliases and 12 within-packet
 aliases before Eye execution. The100 candidate rows therefore add **74 new
-cipher/key pairs**, each with one setting; **all666 resulting full outputs**
+cipher/key pairs**, each with one setting; **all 666 resulting full outputs**
 were read with header/body boundaries intact. Zero coherent Finnish/English
 passages, zero unread new pairs. No statistical screen, scoring, key fitting,
-new source fetch, Tier2 promotion or wider-family exclusion follows.
+new source fetch, Tier 2 promotion or wider-family exclusion follows.
 
 | Hypothesis; independent keys | Expected observation / test | Result and numbers |
 | --- | --- | --- |
-| Current tablet wording supplies an existing game-style XGAK seed/text book;1. | BZIP2(normalized UTF8), one prior CRC-to-seed rule, continuous PM removal sampler, complete82 keyword-mixed book, full reset/c0 decoded/header16 carried. Compare exact(D,Q,P,frame) tuples to all256 old constructions; read ALL new outputs. | **NOTHING**:25 new pairs/225 outputs read,0 coherent;25,900 full/22,300 body slots,3 initial-header UNKNOWNs/0 body UNKNOWNs.222 ordinary full+225 carried-body checks;225 separate full/body wire replays.72 old count records and18 cached outputs match. [25 rows](../results/tier1_tablet_game_xgak_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_tablet_game_xgak_20261011/RESULT.json). |
-| A current tablet field supplies the unchanged plaintext-feedback primer;1. | Numeric-mixed83 order, fixed Unicode-sorted82 book, primer then lagged plaintext modulo82; c0 metadata,15 decoded headers carried. Compare exact tuples to8 starter+12 draft models; read ALL outputs, including UNKNOWN propagation. | **NOTHING**:25 new pairs/225 outputs read,0 coherent/UNKNOWN;25,675 full/22,300 body slots;225 ordinary full+225 carried-body and separate wire checks.Feedback activates in144 frames/12,220 slots;81 frames remain primer-only. [25 rows](../results/tier1_current_tablet_feedback_keys_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_current_tablet_feedback_keys_20261011/RESULT.json). |
-| Current wording supplies the unchanged rectangular pair key;1. | Numeric-mixed83 channel, keyword-mixed82 row-major2x41 rectangle, same-row/column shifts or exchanged columns, odd singleton identity; c0 metadata/header15/cross-boundary pair carried. Compare exact(P,R) tuples and read ALL new outputs. | **NOTHING**:12 new pairs/108 outputs read,0 coherent/UNKNOWN;12,324 full/10,704 body slots;108 ordinary full+108 carried-body checks and108 wire checks.7 prior+6 current aliases execute0. [25 rows](../results/tier1_current_tablet_rectangle_pairs_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_current_tablet_rectangle_pairs_20261011/RESULT.json). |
-| Current wording supplies the existing complete82 cyclic ciphertext-autokey;1. | Numeric-mixed83 labels, keyword-mixed82 text book, primer0/sign+1/full reset/c0 decoded/header16 carried. Compare exact tuples to all1,176 old keys and within this pool; read ALL new outputs. | **NOTHING**:12 new pairs/108 outputs read,0 coherent;12,432 full/10,704 body slots,1 initial-header UNKNOWN/0 body UNKNOWNs;107 ordinary full+108 carried-body checks, separately108 full/body wire replays.7 prior+6 current aliases execute0 and claim no additional reading. [25 rows](../results/tier1_current_tablet_cyclic_keys_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_current_tablet_cyclic_keys_20261011/RESULT.json), [reading receipt](../results/tier1_current_tablet_cyclic_keys_20261011/READING.json). |
+| Current tablet wording supplies an existing game-style XGAK seed/text book;1. | BZIP2(normalized UTF8), one prior CRC-to-seed rule, continuous PM removal sampler, complete82 keyword-mixed book, full reset/c0 decoded/header16 carried. Compare exact(D,Q,P,frame) tuples to all 256 old constructions; read ALL new outputs. | **NOTHING**:25 new pairs/225 outputs read,0 coherent;25,900 full/22,300 body slots,3 initial-header UNKNOWNs/0 body UNKNOWNs.222 ordinary full+225 carried-body checks;225 separate full/body wire replays.72 old count records and 18 cached outputs match. [25 rows](../results/tier1_tablet_game_xgak_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_tablet_game_xgak_20261011/RESULT.json). |
+| A current tablet field supplies the unchanged plaintext-feedback primer;1. | Numeric-mixed83 order, fixed Unicode-sorted82 book, primer then lagged plaintext modulo82; c0 metadata,15 decoded headers carried. Compare exact tuples to8 starter+12 draft models; read ALL outputs, including UNKNOWN propagation. | **NOTHING**:25 new pairs/225 outputs read,0 coherent/UNKNOWN;25,675 full/22,300 body slots;225 ordinary full+225 carried-body and separate wire checks.Feedback activates in 144 frames/12,220 slots;81 frames remain primer-only. [25 rows](../results/tier1_current_tablet_feedback_keys_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_current_tablet_feedback_keys_20261011/RESULT.json). |
+| Current wording supplies the unchanged rectangular pair key;1. | Numeric-mixed83 channel, keyword-mixed82 row-major2x41 rectangle, same-row/column shifts or exchanged columns, odd singleton identity; c0 metadata/header15/cross-boundary pair carried. Compare exact(P,R) tuples and read ALL new outputs. | **NOTHING**:12 new pairs/108 outputs read,0 coherent/UNKNOWN;12,324 full/10,704 body slots;108 ordinary full+108 carried-body checks and 108 wire checks.7 prior+6 current aliases execute0. [25 rows](../results/tier1_current_tablet_rectangle_pairs_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_current_tablet_rectangle_pairs_20261011/RESULT.json). |
+| Current wording supplies the existing complete82 cyclic ciphertext-autokey;1. | Numeric-mixed83 labels, keyword-mixed82 text book, primer0/sign+1/full reset/c0 decoded/header16 carried. Compare exact tuples to all 1,176 old keys and within this pool; read ALL new outputs. | **NOTHING**:12 new pairs/108 outputs read,0 coherent;12,432 full/10,704 body slots,1 initial-header UNKNOWN/0 body UNKNOWNs;107 ordinary full+108 carried-body checks, separately108 full/body wire replays.7 prior+6 current aliases execute0 and claim no additional reading. [25 rows](../results/tier1_current_tablet_cyclic_keys_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_current_tablet_cyclic_keys_20261011/RESULT.json), [reading receipt](../results/tier1_current_tablet_cyclic_keys_20261011/READING.json). |
 
 Current English wording, the source-prepared literal-newline conversion and
 October identity remain unverified. The XGAK CRC-to-seed and transition expansion
@@ -6981,8 +6997,8 @@ identity and authoring linkage are not established. Long feedback primers that
 never reach recurrence test their primer portion only. Complete82 printability
 is expected and supplies no SIGNAL; four initial UNKNOWNs remain visible.
 
-Across this completion,662 ordinary full and666 carried-body reencryptions
-pass; each666 full/body numerical wire replay passes separately. Aggregate
+Across this completion,662 ordinary full and 666 carried-body reencryptions
+pass; each 666 full/body numerical wire replay passes separately. Aggregate
 76,331 full/66,008 body slots,4 UNKNOWN full/0 body slots. The root cyclic
 post-read character parser initially lost accented inventory characters in an
 ASCII shell pipe; it failed before writing, then explicit Unicode escapes
@@ -7015,14 +7031,14 @@ claim0 extra reading and receive0 credit here.
 
 | Hypothesis | Expected observation / exact test | Result and numbers |
 | --- | --- | --- |
-| An original lore/game dictionary word supplies a readable cyclic-autokey key;1 independent word. | Same numeric_mixed83/keyword_mixed82/primer0/sign+1/full forward shared reset; c0 decoded and header16 carried. Read all9 outputs for source-order distinct unread ordinals0..143, with no scorer/menu or fitted key. Compare each fixed count vector to its original cache. | **NOTHING**:144 existing constructions/all1,296 FULL/header16/body outputs read,0 coherent. All144 old count vectors match;149,184 full/128,448 body slots,33 initial-header UNKNOWNs/0 body UNKNOWNs.1,263 ordinary full+1,296 carried-body checks, separately1,296 full/body wire replays. One setting now144/1,162 read;1,018 remain UNCLEAR. |
+| An original lore/game dictionary word supplies a readable cyclic-autokey key;1 independent word. | Same numeric_mixed83/keyword_mixed82/primer0/sign+1/full forward shared reset; c0 decoded and header16 carried. Read all 9 outputs for source-order distinct unread ordinals0..143, with no scorer/menu or fitted key. Compare each fixed count vector to its original cache. | **NOTHING**:144 existing constructions/all 1,296 FULL/header16/body outputs read,0 coherent. All144 old count vectors match;149,184 full/128,448 body slots,33 initial-header UNKNOWNs/0 body UNKNOWNs.1,263 ordinary full+1,296 carried-body checks, separately1,296 full/body wire replays. One setting now144/1,162 read;1,018 remain UNCLEAR. |
 
 CohortA [0,48) supplies48/432 readings; B[48,96) another48/432; C[96,144)
 another48/432. Their local remaining1,114 values each subtract only that cohort,
 so they are not combined totals. Root checked disjoint ordinals and exact tuple
 pins against byte-identical global plans. All24 ignored manifest artifacts
 matched raw sizes/hashes, and old results remain unchanged. There is no claim
-that all48 original variants for these words were inspected, nor a family
+that all 48 original variants for these words were inspected, nor a family
 exclusion, held-out test or new statistical result.
 
 Codebooks owns the shared helper and cohortA; geometry ownsB; hashes ownsC,
@@ -7040,7 +7056,7 @@ in fresh output directories and still requires the pinned ignored inputs.
 
 | Hypothesis / independent keys | Expected observation | Cheap test / current result |
 | --- | --- | --- |
-| A changing Chaocipher-style right book contains repeated Finnish letters, rather than82 distinct printable characters;1 starter word. | A supplied word yields sustained Finnish/English uppercase/space text and exact ordinary reencryption, with no illegal later-copy selections. The existing position update retains no-repeat output and conditional left-label isomorphs. | **NOTHING**:8 new one-key/one-rule pairs, all72 full/header16/carried-body candidate and invalid-marked diagnostics read,0 coherent passages.5,426 noncanonical later-copy events and2 reserved initial-header slots among8,288 full slots; body4,673/7,136 noncanonical events,0 reserved.72 full+72 body rank-trace wire checks passed, but0 ordinary full and0 ordinary body reencryptions. One numeric-mixed83 left book, repeated/truncated FI30 right book, midpoint41 update, full reset/c0 decoded/header16 carried; first-copy encoding only. [8 literal rows](../results/tier1_repeated_finnish_chaocipher_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_repeated_finnish_chaocipher_20261011/RESULT.json). |
+| A changing Chaocipher-style right book contains repeated Finnish letters, rather than82 distinct printable characters;1 starter word. | A supplied word yields sustained Finnish/English uppercase/space text and exact ordinary reencryption, with no illegal later-copy selections. The existing position update retains no-repeat output and conditional left-label isomorphs. | **NOTHING**:8 new one-key/one-rule pairs, all 72 full/header16/carried-body candidate and invalid-marked diagnostics read,0 coherent passages.5,426 noncanonical later-copy events and 2 reserved initial-header slots among8,288 full slots; body4,673/7,136 noncanonical events,0 reserved.72 full+72 body rank-trace wire checks passed, but0 ordinary full and 0 ordinary body reencryptions. One numeric-mixed83 left book, repeated/truncated FI30 right book, midpoint41 update, full reset/c0 decoded/header16 carried; first-copy encoding only. [8 literal rows](../results/tier1_repeated_finnish_chaocipher_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_repeated_finnish_chaocipher_20261011/RESULT.json). |
 
 The right base is space plus A..Z,Å,Ä,Ö; the same
 normalized word supplies its unique in-base prefix, then the remaining base
@@ -7050,9 +7066,9 @@ The old unique-character decoder's index-based wire assertion cannot be reused
 for a duplicated book. Preserve noncanonical positions explicitly rather than
 silently selecting another copy or repairing the plaintext. Known FI/EN,
 reserved-copy and carried-body controls preceded Eye access:664 independent
-position-update checks,40 FI/EN/space full/body roundtrips and8 each
+position-update checks,40 FI/EN/space full/body roundtrips and 8 each
 prefix/reset/isomorph and later-copy/reserved/header/body negative controls.
-Execution source and all6 ignored artifacts are pinned in the
+Execution source and all 6 ignored artifacts are pinned in the
 [import note](../results/tier1_repeated_finnish_chaocipher_20261011/IMPORT_NOTE.md);
 no post-Eye source edits.
 
@@ -7061,17 +7077,17 @@ Chaocipher, but no exact repeated moving-right-book trial. This is a changing
 label-to-character map, so the stationary depth-one pool exclusions do not
 apply. It is an invented one-key hypothesis, with no Noita authorship claim.
 At that checkpoint the1,018 unread cyclic constructions remained recorded rather than becoming a
-new parameter or score menu. No Tier2 work is authorized by these null readings.
+new parameter or score menu. No Tier 2 work is authorized by these null readings.
 
 ### Independent letter-seeded GAK shuffles - completed direct attempt
 
 | Hypothesis / independent keys | Expected observation | Cheap test / current result |
 | --- | --- | --- |
-| One literal lore word hashes into an initial83-card deck and a separate shuffle for each Finnish character;1 supplied word. | A fixed word yields coherent FI/EN and ordinary re-encryption. Holding the emitted card prevents adjacent repeats; identical plaintext actions preserve conditional label isomorphs. | **NOTHING**:8 new one-key/one-rule pairs, all72 metadata/header15/body/prefix diagnostics read,0 coherent. All72 halted at a header rank>30;0 full/body candidates.46 supported characters in11 nonempty prefixes,61 empty prefixes, longest7;72 invalid slots and8,098 STATE_UNKNOWN among8,216 retained plaintext slots. Prefix/terminal checks include61 empty cases;0 body checks. [8 literal rows](../results/tier1_letter_crc_xgak_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_letter_crc_xgak_20261011/RESULT.json), [capacity clarification](../results/tier1_letter_crc_xgak_20261011/INSPECTION_NOTE.json). |
+| One literal lore word hashes into an initial83-card deck and a separate shuffle for each Finnish character;1 supplied word. | A fixed word yields coherent FI/EN and ordinary re-encryption. Holding the emitted card prevents adjacent repeats; identical plaintext actions preserve conditional label isomorphs. | **NOTHING**:8 new one-key/one-rule pairs, all 72 metadata/header15/body/prefix diagnostics read,0 coherent. All72 halted at a header rank>30;0 full/body candidates.46 supported characters in 11 nonempty prefixes,61 empty prefixes, longest7;72 invalid slots and 8,098 STATE_UNKNOWN among8,216 retained plaintext slots. Prefix/terminal checks include61 empty cases;0 body checks. [8 literal rows](../results/tier1_letter_crc_xgak_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_letter_crc_xgak_20261011/RESULT.json), [capacity clarification](../results/tier1_letter_crc_xgak_20261011/INSPECTION_NOTE.json). |
 
 This is a new literal key recipe, distinct from the old continuous83-row
 sampler expansion and fixed shared-B deck. Seed=1+CRC mod2147483646,
-PM advance16807*state mod2147483647 before every draw, including size1;
+PM advance16807*state mod2147483647 before every draw, including size 1;
 draw=-int(float(size)*(float(state)*-4.656612875e-10)). For physical
 r1..30 assigned by keyword-mixed space+A..Z+ÅÄÖ,
 Q_r starts with r followed by independently sampled other82 positions.
@@ -7080,26 +7096,26 @@ unsupported and leaves the remainder STATE_UNKNOWN. Reading and reencrypting
 a valid prefix does not validate a whole message or a body after a bad header.
 
 This per-letter seed derivation is invented; no authenticated Noita rule,
-October seed convention or authorship claim follows. Tier1 has no fitted keys,
+October seed convention or authorship claim follows. Tier 1 has no fitted keys,
 scoring menu, null or p-value. Primary helper bytes and known supplied-key
 controls were recorded before Eye access:80 known FI/EN/space/empty
 roundtrips,8 carried-body checks, separate PM removal/transition controls and
 24 rank0/31/82 halt negatives. Eight distinct tuples match8 prior initial
 decks but0 prior character-transition tables. The execution snapshot and
-all7 ignored artifacts are unchanged and pinned in the
+all 7 ignored artifacts are unchanged and pinned in the
 [import note](../results/tier1_letter_crc_xgak_20261011/IMPORT_NOTE.md).
 The agent made no post-Eye edit or trial rerun. Root subsequently removed
 exactly one final blank-line byte after a staged whitespace-check failure;
 the complete Python AST is unchanged, original executed bytes/receipts are
-preserved, and0 new runs/readings/pairs are credited. The
+preserved, and 0 new runs/readings/pairs are credited. The
 [source correction](../results/tier1_letter_crc_xgak_20261011/SOURCE_WHITESPACE_NOTE.json)
 records both hashes. The hashes agent owned only
 scripts/tier1_letter_crc_xgak.py and its result folder in its separate task
-worktree. Root owns docs/import/Git. No new source search or Tier2 work.
+worktree. Root owns docs/import/Git. No new source search or Tier 2 work.
 
 ### Periodic lore-word mask in the nonzero83 carrier
 
-| Hypothesis / independent keys | Expected observation | Tier1 test / result |
+| Hypothesis / independent keys | Expected observation | Tier 1 test / result |
 | --- | --- | --- |
 | A repeating lore-word mask decodes the complete82 gap alphabet;1 word derives mask and label order. | Sustained coherent FI/EN and ordinary full/body re-encryption. | **NOTHING**:8 distinct new pairs/72 FULL/header15/carried-BODY outputs read,0 coherent;8,216 full/7,136 body slots,0 UNKNOWN;72 ordinary full+72 body checks. |
 
@@ -7113,7 +7129,7 @@ carried-body framing remain fixed. No offset, seed, phase or clock menu.
 
 Pre-Eye known-key controls passed558,092 nonrepeat transitions,82 action
 bijections,64 full/empty cases,32 carried boundaries,664 outer translations
-and664 ABA cases. These are implementation checks, not key recovery. The
+and 664 ABA cases. These are implementation checks, not key recovery. The
 executed source stayed unchanged after Eye access. All-nine inputs were already
 exposed. Complete82 printability and roundtrips are expected, not SIGNAL;
 equal-plaintext translation requires matching key phase. This invented classic
@@ -7125,7 +7141,7 @@ No scorer/null/fitted key/reviewer/map entry was added.
 
 ### Hutton2-style first-tile feedback - LUMIKKI
 
-| Hypothesis / independent keys | Expected observation | Tier1 test / result |
+| Hypothesis / independent keys | Expected observation | Tier 1 test / result |
 | --- | --- | --- |
 | LUMIKKI plus the published version2 first-tile feedback gives readable text;1 word. | Sustained coherent FI/EN and ordinary full/body re-encryption. | **NOTHING**:1 new pair/9 FULL/header15/carried-BODY outputs read,0 coherent;1,027 full/892 body slots,0 INVALID/STATE_UNKNOWN;9 ordinary full+9 body checks. |
 
@@ -7160,7 +7176,7 @@ preserve the prior rule; no post-Eye source change. See
 
 | Hypothesis / independent keys | Expected observation | Cheap test / current state |
 | --- | --- | --- |
-| LUMIKKI supplies both the periodic shift word and moving alphabet for a Hutton1-style inner substitution. | Sustained coherent FI/EN and exact ordinary re-encryption of all9 messages under one rule. | **NOTHING**:1 literal pair/all9 full/header15/carried-body outputs read,0 coherent;1,027 full/892 body slots,0 INVALID/STATE_UNKNOWN,9 ordinary full+9 ordinary body checks. One complete82 inner alphabet/canonical nonzero mod83 gap channel;c0 metadata/header15/carried body at c16. |
+| LUMIKKI supplies both the periodic shift word and moving alphabet for a Hutton1-style inner substitution. | Sustained coherent FI/EN and exact ordinary re-encryption of all 9 messages under one rule. | **NOTHING**:1 literal pair/all 9 full/header15/carried-body outputs read,0 coherent;1,027 full/892 body slots,0 INVALID/STATE_UNKNOWN,9 ordinary full+9 ordinary body checks. One complete82 inner alphabet/canonical nonzero mod83 gap channel;c0 metadata/header15/carried body at c16. |
 
 [One literal row](../results/tier1_hutton_gap_20261011/KEY_TRIAL_ROWS.md),
 [receipt](../results/tier1_hutton_gap_20261011/RESULT.json) and
@@ -7171,7 +7187,7 @@ checks, bH->0,1,0, two halt and four invalid-input checks. All9 actual outputs
 were read with punctuation/case/spacing intact; none has sustained FI/EN.
 Complete82 printability and inverse consistency are expected, not SIGNAL.
 No post-Eye source edit. At that checkpoint the other seven named starters
-were queued with0 executions; their completed63-output result is now linked
+were queued with 0 executions; their completed63-output result is now linked
 above. Queued work and aliases never count as executions.
 
 P is the existing complete82 inventory sorted by Unicode; A starts with
@@ -7202,7 +7218,7 @@ fixture, old corpus, scorer, source execution, reviewer or map entry.
 
 | Hypothesis / independent keys | Expected observation | Cheap test / result |
 | --- | --- | --- |
-| An unread original lore/game word supplies coherent text under the existing cyclic rule;1 word. | Sustained coherent FI/EN and ordinary full/body re-encryption. | **NOTHING**:634 existing constructions/all5,706 FULL/header16/carried-BODY outputs actually read;0 coherent,0 new pairs/settings. All634 count vectors match.656,824 full/565,528 body slots,101 initial-header UNKNOWN/0 body UNKNOWN.5,605 ordinary full+5,706 body checks;5,706 separate full/body wire checks. |
+| An unread original lore/game word supplies coherent text under the existing cyclic rule;1 word. | Sustained coherent FI/EN and ordinary full/body re-encryption. | **NOTHING**:634 existing constructions/all 5,706 FULL/header16/carried-BODY outputs actually read;0 coherent,0 new pairs/settings. All634 count vectors match.656,824 full/565,528 body slots,101 initial-header UNKNOWN/0 body UNKNOWN.5,605 ordinary full+5,706 body checks;5,706 separate full/body wire checks. |
 
 The [completed aggregate](../results/tier1_cyclic_dictionary_read_completion_complete_20261011/RESULT.json)
 and [cohort rows/actual commands](../results/tier1_cyclic_dictionary_read_completion_complete_20261011/COMPLETION_NOTE.md)
@@ -7218,24 +7234,24 @@ Hashes/codebooks/geometry own I528..739/J740..951/K952..1161 in their existing
 isolated worktrees. Exact predecessor/key/count/public-input allowlists and
 unchanged reader apply; root owns docs/import/Git. Each agent actually read
 its output before marking. Root verified24 ignored pins and three identical
-reader snapshots after editing stopped; all1162 unique ordinal/tuple/key
+reader snapshots after editing stopped; all 1162 unique ordinal/tuple/key
 rows match their saved five count fields, without recomputing old scores.
 K records receipt-only actual-command/complement annotations; no source or
 output change. Cohort-local complements are not global remainders. No
-scorer/null/fitting/new model/source fetch/Tier2 review/map entry.
+scorer/null/fitting/new model/source fetch/Tier 2 review/map entry.
 
 ### Prior F/G/H checkpoint - ordinals240..527 completed
 
 | Hypothesis / independent keys | Expected observation | Cheap test / current state |
 | --- | --- | --- |
-| An unread original dictionary word supplies readable cyclic-autokey plaintext;1 word. | Sustained coherent FI/EN and ordinary re-encryption under the existing exact setting. | **NOTHING**:288 existing constructions/all2,592 FULL/header16/body outputs read in disjoint F240..335,G336..431,H432..527 cohorts;0 coherent,0 new pairs/settings. All288 original count vectors match.298,368 full/256,896 body slots;44 initial-header UNKNOWNs/0 body UNKNOWNs.2,548 ordinary full/2,592 ordinary body checks;2,592 separate full/body wire checks. |
+| An unread original dictionary word supplies readable cyclic-autokey plaintext;1 word. | Sustained coherent FI/EN and ordinary re-encryption under the existing exact setting. | **NOTHING**:288 existing constructions/all 2,592 FULL/header16/body outputs read in disjoint F240..335,G336..431,H432..527 cohorts;0 coherent,0 new pairs/settings. All288 original count vectors match.298,368 full/256,896 body slots;44 initial-header UNKNOWNs/0 body UNKNOWNs.2,548 ordinary full/2,592 ordinary body checks;2,592 separate full/body wire checks. |
 
 [288 literal completion rows](../results/tier1_cyclic_dictionary_read_completion_fgh_20261011/KEY_TRIAL_ROWS.md)
 and [aggregate receipt](../results/tier1_cyclic_dictionary_read_completion_fgh_20261011/RESULT.json)
 join prior0..239 reads without gaps/duplicate tuples. At that checkpoint
 coverage was528/1,162,4,752 outputs read;634 remained unread (now completed
 below). Each cohort's1,066 complement is local,
-not a global remainder. Root verified all24 ignored artifact pins and all3
+not a global remainder. Root verified all 24 ignored artifact pins and all 3
 unchanged reader snapshots; only actual-command/cohort metadata was clarified
 in handoff notes. Historical outputs/source/receipts remain intact. Other47
 original settings remain separately bounded, with no all-settings claim.
@@ -7248,7 +7264,7 @@ bounded transcripts, keyword helper, current-tablet cyclic exact-overlap
 receipt/transcripts and public messages after fixtures. Context is limited
 to the instruction/ledger/map files and prior144/latest96 reading receipts.
 No raw/private fixture, corpus, scorer, fitted key, new reading, source fetch,
-Tier2 reviewer or map node. A separate read-only planner has only named public
+Tier 2 reviewer or map node. A separate read-only planner has only named public
 notes/map/report, no ciphertext/test packet, and may propose at most one
 nonduplicate direct-key mechanism;0 executions.
 
@@ -7264,18 +7280,18 @@ bind unchanged cohorts D/E to the historical0..143 receipt. Combined coverage
 is240/1,162 unique fixed tuples (2,160 outputs), leaving922 unread. Individual
 cohort1114 complements are local, not global remaining counters. Complete82
 printability is expected; other47 settings remain separately bounded. Root
-verified all16 ignored artifact pins and unchanged reader snapshots; no new
-cipher settings, fitted key, scorer, null or Tier2 review/map entry.
+verified all 16 ignored artifact pins and unchanged reader snapshots; no new
+cipher settings, fitted key, scorer, null or Tier 2 review/map entry.
 
 ### Canonical field labels - eight supplied keys screened
 
 | Hypothesis / independent keys | Expected observation | Cheap test / current result |
 | --- | --- | --- |
-| The orthodox trigram labels already are F83 elements; one lore word supplies the plaintext alphabet and initial multiplier. | Coherent FI/EN under the same multiplicative plaintext-autokey, with ordinary full/body re-encryption. | **NOTHING**:8 new adaptation/key pairs, all72 diagnostics read,0 coherent,0 full/body candidates.39 accepted+72 INVALID+8,105 STATE_UNKNOWN text slots; all halts in header c1..c5. Same8 starters and one unchanged signed30 rule, replacing only D/R by identity0..82. c0 metadata/header15/carried body at c16; unsupported increments halt. |
+| The orthodox trigram labels already are F83 elements; one lore word supplies the plaintext alphabet and initial multiplier. | Coherent FI/EN under the same multiplicative plaintext-autokey, with ordinary full/body re-encryption. | **NOTHING**:8 new adaptation/key pairs, all 72 diagnostics read,0 coherent,0 full/body candidates.39 accepted+72 INVALID+8,105 STATE_UNKNOWN text slots; all halts in header c1..c5. Same8 starters and one unchanged signed30 rule, replacing only D/R by identity0..82. c0 metadata/header15/carried body at c16; unsupported increments halt. |
 
 [8 literal rows](../results/tier1_multiplicative_canonical_labels_20261011/KEY_TRIAL_ROWS.md)
 and [receipt](../results/tier1_multiplicative_canonical_labels_20261011/RESULT.json)
-retain all7,136 unavailable body slots. Exact prefix controls do not amount
+retain all 7,136 unavailable body slots. Exact prefix controls do not amount
 to full/body re-encryption. The same pre-Eye synthetic inverse, A-B-A,
 conditional affine, known text/space, halt and carried-body controls passed.
 Only D/R changed; no fitted multiplier, repair or post-Eye menu change.
@@ -7285,13 +7301,13 @@ literal attempt, with no significance or source-authorship claim. Its
 plaintext alphabet, keyword normalization, multiplier recipe, transitions,
 framing and controls are unchanged. There is no unknown-multiplier search,
 new seed, primer, scorer or reset menu. One exact variant per supplied word;
-no Tier2 review/map entry unless sustained reproducible plaintext appears.
+no Tier 2 review/map entry unless sustained reproducible plaintext appears.
 
 ### Multiplicative plaintext autokey - eight supplied keys screened
 
 | Hypothesis / independent keys | Expected observation | Cheap test / current result |
 | --- | --- | --- |
-| Plaintext changes a hidden nonzero multiplier as well as the current label rank;1 starter word. | The same supplied keyword gives coherent FI/EN under one invertible rule, with ordinary full/carried-body re-encryption. Nonzero steps prevent adjacent repeats; common actions preserve a conditional affine label isomorph. | **NOTHING**:8 new one-key pairs/all72 halted-prefix diagnostics read,0 coherent,0 full/body candidates.43 accepted+72 INVALID+8,101 STATE_UNKNOWN text slots; all halts in header. First8 established lore starters, one numeric-mixed83 label order D and keyword-mixed Finnish29+space P. Letter steps +1..+15,-15..-1; multiplier updates a*=2^z mod83. Metadata c0 supplies initial rank; c1 onward consumes header15 and carries into body at c16. Unsupported increments halt without a repaired transition. |
+| Plaintext changes a hidden nonzero multiplier as well as the current label rank;1 starter word. | The same supplied keyword gives coherent FI/EN under one invertible rule, with ordinary full/carried-body re-encryption. Nonzero steps prevent adjacent repeats; common actions preserve a conditional affine label isomorph. | **NOTHING**:8 new one-key pairs/all 72 halted-prefix diagnostics read,0 coherent,0 full/body candidates.43 accepted+72 INVALID+8,101 STATE_UNKNOWN text slots; all halts in header. First8 established lore starters, one numeric-mixed83 label order D and keyword-mixed Finnish29+space P. Letter steps +1..+15,-15..-1; multiplier updates a*=2^z mod83. Metadata c0 supplies initial rank; c1 onward consumes header15 and carries into body at c16. Unsupported increments halt without a repaired transition. |
 
 [8 literal rows](../results/tier1_multiplicative_plaintext_autokey_20261011/KEY_TRIAL_ROWS.md)
 and [receipt](../results/tier1_multiplicative_plaintext_autokey_20261011/RESULT.json)
@@ -7299,10 +7315,10 @@ record first failures at wire indices c1:41,c2:21,c3:8,c4:2. All7,136 body
 positions are STATE_UNKNOWN because no run reaches the body with known state.
 The72 numeric prefix checks include41 empty prefixes; they are not ordinary
 full/body re-encryption. Pre-Eye controls cover7,380 inverse transitions,
-6,806 A-B-A states,120 known full/empty fixtures,96 carried bodies and1,968
+6,806 A-B-A states,120 known full/empty fixtures,96 carried bodies and 1,968
 conditional affine checks. This negative applies to these8 words and one
 literal construction, not the multiplicative family. Root imported unchanged
-source/receipts and6 pinned ignored artifacts; no post-Eye code edit or rerun.
+source/receipts and 6 pinned ignored artifacts; no post-Eye code edit or rerun.
 
 The read-only planning pass proposed one distinct rule, not three filler
 variants; no source fetch, Eye values, tests or files were produced by that
@@ -7331,13 +7347,13 @@ research-map proof or independent review.
 
 ### Different plaintext units — completed cheap direct attempts
 
-| Hypothesis | Independent keys | Expected observation | Declared Tier1 test / status |
+| Hypothesis | Independent keys | Expected observation | Declared Tier 1 test / status |
 | --- | ---: | --- | --- |
 | Existing keyword decks carry radix82 byte strings, rather than one printable character per move. | 1 existing word | Inverting one supplied-key deck yields a complete coherent UTF-8 body under a fixed serialization, with byte/digit/ciphertext roundtrips. | **NOTHING**:1,176 keywords ×20 existing numeric rules ×2 byte orders;47,040 sets/423,360 bodies,0 strict UTF-8 messages or eligible text sets. Every byte→digit→body roundtrip passed.16 starter sets were audited as invalid-byte diagnostics without replacement decoding. [2,352 interpretation rows](../results/tier1_deck_radix_bytes_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_deck_radix_bytes_20261010/RESULT.json). |
-| Classic83 autokey uses actual uppercase ASCII/Finnish codepoints as increments. | 1 starter word | A source-defined rank book, permitting opposite increments and A-B-A, produces a sustained readable letter stream. | **NOTHING in bounded inspection**:only8 starter words;32 FI29 rules,17 sets/153 bodies read,0 coherent;18,354/28,544 body slots UNKNOWN.32 EN26 choices skipped because the old m1 contradiction still applies to body16 interiors. The same witness leaves24 FI29 possibilities and does not exclude it. [8 rows](../results/tier1_ascii_rank_autokey_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_ascii_rank_autokey_20261010/RESULT.json). |
-| The published H6 cipher's source-defined83 syllables are a useful plaintext unit hypothesis. | 1 starter word | A literal lore key decodes coherent Finnish with every collision-repair alternative retained. | **NOTHING**:8 words derive four phase-folded Unicode sums mod83; exact source arithmetic/reset, full forward decoding then suffix16. All176 message paths read,0 coherent,0 caps;176 full and176 suffix numerical roundtrips passed. [8 rows](../results/tier1_h6_literal_syllables_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_h6_literal_syllables_20261010/RESULT.json). The [source preflight](H6_SYLLABLE_PREFLIGHT.md) remains UNCLEAR as Noita evidence. |
-| Cyclic83 autokey uses83 community syllables, merging ranks0/1 into the same nonzero step. | 1 starter word | A supplied label order yields coherent syllable text; every genuine ambiguity remains visible. | **NOTHING**:8 starters ×2 existing label orders;144 body frames, all431 distinct body alternatives read and numerically re-encrypted,0 coherent,0 caps. Two first-header q0 events stay unsupported metadata. Ranks0/1 both increment1; the model is not uniquely decodable. No pruning or guessed boundaries. [8 rows](../results/tier1_syllable_cyclic_autokey_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_syllable_cyclic_autokey_20261010/RESULT.json). |
-| A passphrase-keyed Solitaire83 generator supplies the mask for a cyclic no-repeat channel. | 1 starter word | A classic card-cipher key yields sustained Finnish/English and exact body re-encryption. | **NOTHING**:8 starters ×2 label orders;16 rules/all144 bodies read,0 coherent,9,068/14,272 UNKNOWN slots,144 numeric body roundtrips passed. Three official54-card vectors passed before Eye access;0 generator caps. Two first-header q0 events stay unsupported metadata. [8 rows](../results/tier1_solitaire83_cyclic_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_solitaire83_cyclic_20261010/RESULT.json). |
+| Classic83 autokey uses actual uppercase ASCII/Finnish codepoints as increments. | 1 starter word | A source-defined rank book, permitting opposite increments and A-B-A, produces a sustained readable letter stream. | **NOTHING in bounded inspection**:only 8 starter words;32 FI29 rules,17 sets/153 bodies read,0 coherent;18,354/28,544 body slots UNKNOWN.32 EN26 choices skipped because the old m1 contradiction still applies to body16 interiors. The same witness leaves24 FI29 possibilities and does not exclude it. [8 rows](../results/tier1_ascii_rank_autokey_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_ascii_rank_autokey_20261010/RESULT.json). |
+| The published H6 cipher's source-defined83 syllables are a useful plaintext unit hypothesis. | 1 starter word | A literal lore key decodes coherent Finnish with every collision-repair alternative retained. | **NOTHING**:8 words derive four phase-folded Unicode sums mod83; exact source arithmetic/reset, full forward decoding then suffix16. All176 message paths read,0 coherent,0 caps;176 full and 176 suffix numerical roundtrips passed. [8 rows](../results/tier1_h6_literal_syllables_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_h6_literal_syllables_20261010/RESULT.json). The [source preflight](H6_SYLLABLE_PREFLIGHT.md) remains UNCLEAR as Noita evidence. |
+| Cyclic83 autokey uses83 community syllables, merging ranks0/1 into the same nonzero step. | 1 starter word | A supplied label order yields coherent syllable text; every genuine ambiguity remains visible. | **NOTHING**:8 starters ×2 existing label orders;144 body frames, all 431 distinct body alternatives read and numerically re-encrypted,0 coherent,0 caps. Two first-header q0 events stay unsupported metadata. Ranks0/1 both increment1; the model is not uniquely decodable. No pruning or guessed boundaries. [8 rows](../results/tier1_syllable_cyclic_autokey_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_syllable_cyclic_autokey_20261010/RESULT.json). |
+| A passphrase-keyed Solitaire83 generator supplies the mask for a cyclic no-repeat channel. | 1 starter word | A classic card-cipher key yields sustained Finnish/English and exact body re-encryption. | **NOTHING**:8 starters ×2 label orders;16 rules/all 144 bodies read,0 coherent,9,068/14,272 UNKNOWN slots,144 numeric body roundtrips passed. Three official54-card vectors passed before Eye access;0 generator caps. Two first-header q0 events stay unsupported metadata. [8 rows](../results/tier1_solitaire83_cyclic_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_solitaire83_cyclic_20261010/RESULT.json). |
 
 Duplicate check: the historical [radix82 test](TRIANGULAR_DECODER.md) deletes
 the previous observed label from a fixed numeric/complement order; A45 packs
@@ -7349,7 +7365,7 @@ ciphertext-autokey recurrence. It does not reopen that capped solver. Source
 frequency-selected syllables remain a heuristic book, not an author hint or
 complete language inventory. Each implementation owns its new named script
 and receipt directory in the existing isolated task worktree; root owns this
-ledger. Tier1 has no null/p-value, freeze, review or map entry for these trials.
+ledger. Tier 1 has no null/p-value, freeze, review or map entry for these trials.
 
 The byte menu uses a whole radix82 integer, minimum nonempty byte width and
 big/little byte order only. Known digit count restores leading radix zeros;
@@ -7390,7 +7406,7 @@ The fixed Solitaire adaptation uses81 ordinary cards and two jokers,
 method3 passphrase keying, identity or keyword-mixed label order, and one
 FI30 inventory. A1..Z26,Å27,Ä28,Ö29 key the deck; the body step is
 1+(plain_index+output_card_value) mod82, accumulated modulo83. The generator
-resets at each original message, consumes all16 header slots and continues
+resets at each original message, consumes all 16 header slots and continues
 without a body reset. It took at most3 rounds/output; no extra deck, primer,
 encoding or word menu was tested. The official-control receipt preserves
 the preflight correction from physical B-joker54 to shared joker count53.
@@ -7404,7 +7420,7 @@ the preflight correction from physical B-joker54 to shared joker count53.
 | S03 | Eye directions draw meaningful turtle paths. | Reproducible shapes or path structure unusually strong against nulls. | Absolute steps, centre stay/pen-up, 16 metrics; common-label null. | **NOTHING**: 59/199 exceedances, p=.300. |
 | S04 | October ordered game lists supply a codebook. | ID/key initials yield stronger language structure than random assignments. | 1,936 declaration windows/index maps × two corpus scores; common-label null. | **NOTHING**: best log-lift −.146152, 177/199 exceedances, p=.890. |
 | S05 | Raw grids or numerical streams encode pictures. | Structure persists across messages and outranks width-selected null images. | 3,511 direction/digit/bit/width settings; gallery inspection and menu-max null. | **NOTHING**: 101/199 exceedances, p=.510. |
-| S06 | Outputs are game instructions. | Unusually many exact coordinates/seeds/recipe/list matches. | 98 static reactions, 216 material offsets, 32 coordinate settings; menu-max null. | **NOTHING** for tested tuples: 1 hit; null mean1.201/max6, p=.900. Dynamic seeds/spell decks/LC-AP **UNCLEAR**. |
+| S06 | Outputs are game instructions. | Unusually many exact coordinates/seeds/recipe/list matches. | 98 static reactions, 216 material offsets, 32 coordinate settings; menu-max null. | **NOTHING** for tested tuples: 1 hit; null mean1.201/max 6, p=.900. Dynamic seeds/spell decks/LC-AP **UNCLEAR**. |
 | S07 | Eye/i/I or Horus fractions select a simple encoding. | Themed mapping beats base-5 and shuffled controls on language score. | 724 Horus/literal-eye codebooks × two corpus scores; common-label null. | **NOTHING**: score −12.228237 vs base-5 −12.524728; 199/199 exceedances, p=1.000. |
 
 ## Duplicate checks before this batch
@@ -7469,7 +7485,7 @@ All-nine exposure applies throughout. No independent review or new map nodes.
 
 | ID | C×P | One-line hypothesis | Expected if true | Cheap test | Result/numbers |
 | --- | ---: | --- | --- | --- | --- |
-| A02 | 5×4=20 | Eyes are the five notes of Kantele secrets. | The three authored song motifs recur unusually often. | 120 note maps × two directions × physical/canonical framing; menu-max motif count. | **NOTHING**: 22 hits vs nullmean21.518/max30; 86/199 exceedances, p=.435. |
+| A02 | 5×4=20 | Eyes are the five notes of Kantele secrets. | The three authored song motifs recur unusually often. | 120 note maps × two directions × physical/canonical framing; menu-max motif count. | **NOTHING**: 22 hits vs nullmean21.518/max 30; 86/199 exceedances, p=.435. |
 | A46 | 4×4=16 | Authored spell type/spawn subsets supply an exact83-entry codebook. | A source-selected83-record ordering gives language beyond relabeling. | Fixed type and literal positive-probability level selectors in October gun_actions; exact83 subsets only, direct initials and menu null. | **UNCLEAR** source preflight:307 spells/89 selectors/0 exact83 subsets;0 transforms/0 nulls. |
 | A01 | 5×3=15 | Centres separate Morse letters. | Dot/dash direction partitions produce valid, language-like tokens. | 14 partitions × two directions × row/message frames; token language score versus199 common-label nulls. | **NOTHING**: best log-likelihood −6.135214, p=.695; valid424/557, syntax p=.775. |
 | A03 | 5×3=15 | Eyes encode stateful ITA2 teleprinter traffic. | LETTERS/FIGURES shifts produce readable text. | 1,200 classifier/phase/direction/state/language settings; ITU table; whole-menu null. | **NOTHING**: best corrected score −.780374, 0/9 positive bodies; 143/199 exceedances, p=.720. |
@@ -7478,7 +7494,7 @@ All-nine exposure applies throughout. No independent review or new map nodes.
 | A79 | 4×3=12 | An authored October bitmap-font glyph order is the83-symbol codebook. | A source-selected ordered inventory supplies character readings independent of ciphertext fitting. | Index-selected font definitions and glyph maps, source-count/order preflight; literal83 map only if justified, then language/null screen. | DEFERRED duplicate/access supplement:A38 already reports0 font-directory members;broader12144-entry filename/extension check also0 candidates/maps;0 payloads/transforms/nulls,0 new screens. |
 | A59 | 4×3=12 | The official devlog's one-based five-bit alphabet also encodes the eyes. | The same1..26=A..Z convention yields language under glyph bipartitions. | Verified2019 BACKGROUND bit example; unchanged A57 group/frame/phase menu, code0/27..31 invalid, whole-menu label null. | **NOTHING**:600 readings x2corpora,max-10.714360;170/199 exceedances,p=.855;454 letters/35 zero UNKNOWN/41 invalid/16 partial UNKNOWN. |
 | A55 | 4×3=12 | The earlier May spell list contains an authored83-entry codebook missing in October. | An exact83 source-selected ordering gives language beyond relabeling. | Apply A46's unchanged complete type/positive spawn-level/intersection selectors to the pinned May gun_actions member; score only literal exact83 books. | **UNCLEAR** source preflight:246 spells/89 selectors/0 exact83 subsets;52 counts differ from October;0 transforms/0 nulls. |
-| A68 | 4×3=12 | Authored enemy registries or spawn palettes supply a game codebook. | A fixed ordered list gives a direct83-label reading beyond relabeling. | October index-selected enemy/palette declaration lists, source-order/count preflight; direct names/initials only if an ordering is justified, full-menu null. | **UNCLEAR** source preflight:131 members/300 authored lists/0 exact83 selectors; tower87 names are87 distinct, selected across all87;0 transforms/0 nulls. |
+| A68 | 4×3=12 | Authored enemy registries or spawn palettes supply a game codebook. | A fixed ordered list gives a direct83-label reading beyond relabeling. | October index-selected enemy/palette declaration lists, source-order/count preflight; direct names/initials only if an ordering is justified, full-menu null. | **UNCLEAR** source preflight:131 members/300 authored lists/0 exact83 selectors; tower87 names are87 distinct, selected across all 87;0 transforms/0 nulls. |
 | A05 | 4×3=12 | The shipped orb design plan selects the book/text order. | Its declared quotations yield a consistent indexing rule. | Eleven authored orb blocks/order,48 fixed direct character/word maps ×two corpora; null. | **UNCLEAR** source rule; direct menu **NOTHING**: lift−.174420, p=.700 (199 controls). |
 | A06 | 4×3=12 | Turns rather than absolute directions carry Morse. | Relative turns with centre delimiters outperform absolute Morse. | 112 mappings ×two corpora, centre heading-memory/reset rules; full-menu null. | **NOTHING**: score−6.360680, 114/199 exceedances, p=.575. |
 | A07 | 4×3=12 | Centre gaps encode pulse durations. | Short/long gap classes yield coherent Morse timing. | 48 polarity/unit/timing/frame mappings ×two corpora; whole-menu null. | **NOTHING**: score−2.769784, 189/199 exceedances, p=.950; timing p=.475. |
@@ -7488,7 +7504,7 @@ All-nine exposure applies throughout. No independent review or new map nodes.
 | A11 | 4×3=12 | Game-list numeric properties supply values rather than initials. | Prices/densities/times give structured decoded sequences. | 28 literal-property/index candidates,20 nonconstant maps ×two corpora; null. | **UNCLEAR** source alphabet; no signal: language p=.335, printability418/892=.468610,p=.700;0 adequate maps. |
 | A41 | 4×3=12 | Eyes point to neighbouring grid cells rather than drawing a walk. | Directed paths have unusually strong centre basins, long paths or nontrivial cycles. | Literal arrows on actual staggered coordinates,8 symmetries x2 vertical ties; three graph metrics and whole-menu label null. | **NOTHING**:centrebasins.697309,cyclebasins.098281,meanpath2.785874;146/199 exceedances,p=.735. |
 | A43 | 4×3=12 | Directional runs encode Ogham's four five-letter groups. | Source-fixed run-length letters concatenate into language. | Basic20-letter Ogham groups,8 D4 assignments x2frames x2directions x2centre policies; whole-menu label null. | **NOTHING**:score-6.947117,130/199 exceedances,p=.655;1643/1650 valid short runs,validity p=.620. |
-| A71 | 4×3=12 | Physical rows are successive generations of a small local cellular automaton. | Neighboring parent glyphs predict the next row beyond matched grids. | Fixed two/three nearest-parent stencils, both time directions and true full/body masks; leave-one-message-out conditional log-lift versus common-label menu null. | **NOTHING**:12 settings,best predictive lift-.009562;160/199 exceedances,p=.805;winner2680 events,all108 geometry coverages eligible. |
+| A71 | 4×3=12 | Physical rows are successive generations of a small local cellular automaton. | Neighboring parent glyphs predict the next row beyond matched grids. | Fixed two/three nearest-parent stencils, both time directions and true full/body masks; leave-one-message-out conditional log-lift versus common-label menu null. | **NOTHING**:12 settings,best predictive lift-.009562;160/199 exceedances,p=.805;winner2680 events,all 108 geometry coverages eligible. |
 | A72 | 4×3=12 | Shipped executable metadata preserves a specific Eye-authoring source or tool clue. | COFF/CodeView/source identifiers tie a real filename or symbol to the Eye routines. | Exact pinned October/May PE metadata and bounded string-reference preflight; no game execution, binary bulk or invented authorship from a build path. | **UNCLEAR** source preflight:3 binaries/5 debug entries/3 CodeView records/0 COFF symbols;286 source candidates/0 qualified Eye clues;0 transforms/nulls. |
 | A75 | 5×2=10 | Labels are move-to-front ranks of literal characters without a BWT stage. | Fixed initial character alphabets decode into language beyond shuffled rank streams. | Exact ascending/descending83-rank MTF, literal ASCII origins0/32 and full/body16/direction choices; language score/null rather than A56's cyclic-BWT validity. | **NOTHING**:16 readings x2models,max-12.058877;15/199 exceedances,p=.080;506 letters/378 UNKNOWN,702/901 floor pairs. |
 | A12 | 5×2=10 | Centre/noncentre cells form Braille. | Fixed2×3 blocks decode consistent letters. | 192 fixed geometry settings with primary English/Finnish Braille tables,384 language cases; full-menu null. | **NOTHING**: score-9.418940,44/199 exceedances,p=.225; letter density p=.105. |
@@ -7503,12 +7519,12 @@ All-nine exposure applies throughout. No independent review or new map nodes.
 | A19 | 5×2=10 | Quinary reflected Gray order is the intended numeric alphabet. | Gray-converted trigrams improve language structure beyond base-5. | 16 deduplicated reflected-Gray/D4/ASCII books x2corpora; shared-label null. | **NOTHING**: gain+.017018 vsbase5;162/199 exceedances,p=.815. |
 | A20 | 5×2=10 | Centre-delimited run contents encode small base4 integers. | Literal integers give valid bytes and language structure. | 768 fixed direction/endian/frame/offset maps, byte validity and two-corpus language maxima;199 common-label controls. | **NOTHING**:373/513 byte-valid,raw p=.680; language-12.945593,raw p=.285; two-metric p=1/.570. |
 | A39 | 5×2=10 | Orb-plan10479,16048 is an instruction-coordinate pair. | Two adjacent three-label fields reproduce the source-fixed pair. | Bases83/101/125, X/Y order/endian; only alphabet-valid patterns, all body six-grams; null. | **NOTHING**:0 hits,199/199 exceedances, p=1.000. |
-| A40 | 5×2=10 | Following the known lumikki hash convention yields more header matches. | Extra first-word BZIP2/UTF-8/byte-swapped hits exceed matched chance. | Four case forms, first low/high words; exclude lumikki;999 repacking nulls. Coan already seen in S01. | **SIGNAL (conditional/exploratory)**:1 extra header,2,202,321 fingerprint outputs;9/999 controls,p=.010. Tier2 review checks arithmetic, leaves selection unresolved; no further promotion. |
+| A40 | 5×2=10 | Following the known lumikki hash convention yields more header matches. | Extra first-word BZIP2/UTF-8/byte-swapped hits exceed matched chance. | Four case forms, first low/high words; exclude lumikki;999 repacking nulls. Coan already seen in S01. | **SIGNAL (conditional/exploratory)**:1 extra header,2,202,321 fingerprint outputs;9/999 controls,p=.010. Tier 2 review checks arithmetic, leaves selection unresolved; no further promotion. |
 | A70 | 5×2=10 | Alternating row direction is the intended physical reading order. | Source-literal base5 bytes become readable beyond reconstructed grids. | Top/bottom row order and initial direction, full/body header masks, phases0..2 and literal ASCII origins0/32; preserve missing cells/tails, whole-menu label null. | **NOTHING**:48 readings x2models,max-12.416392;181/199 exceedances,p=.910;500 letters/22 spaces/505 invalid bytes/18 partial UNKNOWN covering27 cells. |
 | A82 | 5×2=10 | East/west sheets mirror both physical position and horizontal gaze. | Fixed reflection yields directional agreement across all four body pairs beyond preserved-structure controls. | Native x2 reflection about first full39-cell row midpoint, left/right glyph swap, exact header/ragged masks; minimum pair agreement versus common-label and centre-mask-preserving label controls. | **NOTHING**:minimum49/291=.168385;119/199,pA=.600;104/199,pB=.525;primaryp=.600;four domains215/226/291/247. |
-| A76 | 3×3=9 | A hidden many-to-one letter mapping leaves low-rank transition structure without its key. | Label-transition residuals concentrate into a few directions beyond a shared-prefix-preserving null. | Two body adjacency counts, marginal-balanced residual Gram concentration; post-marker trie randomization preserves fixed16 headers/no adjacent repeats/lengths/all83 labels. | **NOTHING**:2 count settings,best concentration.023282626;154/199 exceedances,p=.775;winner859 edges/effective rank42.95;synthetic group-memory check passed. |
+| A76 | 3×3=9 | A hidden many-to-one letter mapping leaves low-rank transition structure without its key. | Label-transition residuals concentrate into a few directions beyond a shared-prefix-preserving null. | Two body adjacency counts, marginal-balanced residual Gram concentration; post-marker trie randomization preserves fixed16 headers/no adjacent repeats/lengths/all 83 labels. | **NOTHING**:2 count settings,best concentration.023282626;154/199 exceedances,p=.775;winner859 edges/effective rank42.95;synthetic group-memory check passed. |
 | A73 | 3×3=9 | Labels are consecutive literal outputs of Noita's seeded random stream. | A single hidden engine state reproduces a long prefix in all nine messages. | Pin primary RNG implementation; exact integer buckets/all initial states, full/body16 and both directions; max consecutive-prefix score versus label nulls. | **NOTHING**:4 readings x9 messages,best compatible-prefix mean4.777778;65/199 exceedances,p=.330;0/36 compatible32-draw prefixes;4/4 exact synthetic states. |
-| A21 | 3×3=9 | Four directions are DNA/RNA letters and centres frame codons. | An unusual consistent reading frame avoids stops and has structure. | 576 codon assignments/frames/centre policies;199 ordinary and199 centre-mask label controls, two-metric correction. | **NOTHING**: best0/286 stops,ORF88; corrected stops p=.270(mask)/.210(ordinary),ORF p=1both. |
+| A21 | 3×3=9 | Four directions are DNA/RNA letters and centres frame codons. | An unusual consistent reading frame avoids stops and has structure. | 576 codon assignments/frames/centre policies;199 ordinary and 199 centre-mask label controls, two-metric correction. | **NOTHING**: best0/286 stops,ORF88; corrected stops p=.270(mask)/.210(ordinary),ORF p=1both. |
 | A22 | 3×3=9 | Directions are paired brackets in a stack language. | Paths repeatedly balance with bounded depth. | 12 bracket assignments x2directions x2frames; two grammar metrics and whole-menu null. | **NOTHING**:0 completeframes; meanvalidprefix.173726;120/199 exceedances,p=.605. |
 | A23 | 3×3=9 | Eyes navigate a literal keyboard. | Centre-selected keys spell text across a fixed keyboard layout. | Primary US/Finnish grids,660 fixed start/frame/boundary settings x2corpora;199 common-label controls. | **NOTHING**:max-3.782733,9/199 exceedances,p=.050; winning653 characters are repetitive gibberish. |
 | A24 | 3×3=9 | Binary eye classes are run-length-compressed letters. | Fixed run grouping recovers common text patterns. | 840 literal single-run/nibble-pair maps x2corpora;199 whole-menu label controls. | **NOTHING**:language-8.116469,183/199 exceedances,p=.920; printable1384/1393,p=.900. |
@@ -7516,7 +7532,7 @@ All-nine exposure applies throughout. No independent review or new map nodes.
 | A65 | 3×3=9 | Noita's authored Herringbone Wang Tile sets supply an83-entry codebook. | A source-selected template set/order or adjacency rule independently selects83 entries. | Pinned October WAK index and exact Wang-source members only; source-capacity/order preflight before any Eye transformation or null. | **UNCLEAR** source preflight:27 members/30 active bindings/24 PNG headers,0 authored83 selectors;0 Eye transforms/0 nulls. |
 | A66 | 3×3=9 | The raw directions form a local scalar-gradient field hiding a surface. | Local loop circulation is unusually small or zero beyond reconstructed-label controls. | Fixed staggered four-cell plaquettes, compass symmetries and true header masks; circulation statistics and whole-menu null, no fitted potential or letter recognition. | **NOTHING**:32 nominal/16 distinct cases,best zero fraction.120793;52/199 joint exceedances,p=.265;fixed embedding/operator only. |
 | A25 | 3×3=9 | Trigrams are coordinates of a3D path. | Neighboring labels make a geometrically structured walk. | Base-5 digit voxel coordinates and fixed axis choices; adjacency score versus label null, not point-cloud compactness. | **NOTHING**:47 near steps,energy8802,133 aligned step pairs;127/199 exceedances,p=.640. |
-| A26 | 3×3=9 | Finnish collation determines a game-key ordering. | Locale-collated keys improve on declaration order. | 24 sorted/24 declaration score columns plus24 paired gains;199 shared-label controls. | **NOTHING**:max.630878,p=.595; gain+1.438156,p=.560; all8 source key/id layers ASCII,0 Finnish-specific orders. |
+| A26 | 3×3=9 | Finnish collation determines a game-key ordering. | Locale-collated keys improve on declaration order. | 24 sorted/24 declaration score columns plus24 paired gains;199 shared-label controls. | **NOTHING**:max.630878,p=.595; gain+1.438156,p=.560; all 8 source key/id layers ASCII,0 Finnish-specific orders. |
 | A80 | 4×2=8 | Labels are ranks in an adaptive frequency-count character list. | Source-fixed cumulative-count ordering yields literal language beyond label controls. | Increment selected-character count, stably reorder by count after emission; fixed initial inventories/reset/framing and whole-menu null. | **NOTHING**:16 readings x2models,max-12.174786;106/199 exceedances,p=.535;499 letters/386 UNKNOWN,727/901 floor pairs. |
 | A78 | 4×2=8 | Labels are ranks in a self-organizing transpose list. | Moving each selected character only one place toward the front yields literal language beyond controls. | Fixed ASCII inventories/origins/frame/direction, selected-rank predecessor swap without rotation; full-menu common-label null. | **NOTHING**:16 readings x2models,max-12.314762;194/199 exceedances,p=.975;476 letters/407 UNKNOWN,742/901 floor pairs. |
 | A74 | 4×2=8 | A compact quinary straddling board gives common letters shorter codes. | A fixed3/5/25-leaf tree yields language beyond source-trained Huffman and label controls. | Source-frequency/alphabet leaf orders, fixed branch permutations and framing; padding/tails penalized, full-menu common-label null. | **NOTHING**:2880 readings x2models,max-6.314048;115/199 exceedances,p=.580;1652 letters/488 spaces/7 PAD/3 UNKNOWN tails. |
@@ -7525,23 +7541,23 @@ All-nine exposure applies throughout. No independent review or new map nodes.
 | A27 | 4×2=8 | Physical grids use a space-filling reading order. | Hilbert/Morton traversal exposes consistent text/byte framing. | 64 Hilbert/Morton settings plus32 row-major baselines; same masked cells/triples and whole-menu null. | **NOTHING**: fullmenu p=.985; traversal gain+.000091,p=.300. |
 | A28 | 4×2=8 | East/west messages are image overlays. | Aligned differences reveal a repeatable glyph or diagram. | Four fixed E/W pairs,seven difference/XOR rasters,two metrics;14-column shared-label null. | **NOTHING**:57/199 exceedances,p=.290; actual/null images inspected,visual **UNCLEAR**. |
 | A29 | 4×2=8 | Eye rows are musical staves. | Column-wise pitch sequences show authored motif structure. | Source/physical-geometry preflight, then fixed row-to-note mapping if justified; motif/interval null screen. | **UNCLEAR**:physical rows8x3/10x5/12x1 messages,0 source-defined pitch/rest mappings,0 transforms/0nulls. |
-| A42 | 4×2=8 | Alchemical themes point to atomic-number element symbols. | Fixed first83 element symbols/initials concatenate into language. | IUPAC order, two literal origins, symbol/first/last-letter readings and both stream directions; full-menu label null. | **NOTHING**:max log-lift-.572030,18/199 exceedances,p=.095; no readable text. |
+| A42 | 4×2=8 | Alchemical themes point to atomic-number element symbols. | Fixed first 83 element symbols/initials concatenate into language. | IUPAC order, two literal origins, symbol/first/last-letter readings and both stream directions; full-menu label null. | **NOTHING**:max log-lift-.572030,18/199 exceedances,p=.095; no readable text. |
 | A45 | 4×2=8 | The83 numeric labels carry binary data by radix packing. | Fixed packed bytes yield UTF8/language or a valid compressed stream. | Five radix83 labels to four bytes or whole-frame integer; fixed framing/endian/menu, explicit tails; common-label null. | **NOTHING**:language-12.859497,68/199 exceedances,primary-corrected p=.690;0 valid zlib frames,p=1.000. |
 | A30 | 4×2=8 | A fixed mythology-name sequence is plaintext/codebook. | A source-defined ordering fits symbol patterns in several messages. | Exact game-localized mythological names only, order controls and pattern score; no arbitrary fitting of a Finnish dictionary. | **UNCLEAR** source preflight:16 McGuffin keys/7 lore-name rows/22 selected keys;0 Eye sequences/0 transforms/0 nulls. |
-| A47 | 4×2=8 | Complex trigram numbers close modulo Gaussian primes10±i. | Norm101 checksums close across messages beyond shuffled assignments. | Four norm5 bases x8 D4 maps, fixed message framing and both Gaussian factors; deduplicate integer equivalents and whole-menu label null. | **NOTHING**:192 nominal/24 effective tests,max2/9 closures;24/199 exceedances,p=.125. |
+| A47 | 4×2=8 | Complex trigram numbers close modulo Gaussian primes10±i. | Norm101 checksums close across messages beyond shuffled assignments. | Four norm5 bases x8 D4 maps, fixed message framing and both Gaussian factors; deduplicate integer equivalents and whole-menu label null. | **NOTHING**:192 nominal/24 effective tests,max 2/9 closures;24/199 exceedances,p=.125. |
 | A48 | 4×2=8 | Labels are key codes from the original83-key PC keyboard. | Source-fixed scan-code letters yield language beyond random assignments. | Literal set1 key codes, origins0/1, full/body16 and both directions; nontext keys penalized, whole-menu label null. | **NOTHING**:16 cases,max-12.859332;87/199 exceedances,p=.440;586/892 invalid/unknown slots. |
 | A49 | 4×2=8 | Matching east/west streams are complementary halves of text. | A literal numeric combination yields language across the four pairs. | Fixed sum/differences/absolute-difference/XOR, ASCII32/65 origins and both directions; unchanged language score and whole-menu label null. | **NOTHING**:40 cases/380 paired labels,max-11.232580;192/199 exceedances,p=.965. |
 | A52 | 4×2=8 | Direction glyphs encode Finnish vowel-feature classes. | Centre-separated runs avoid mixed front/back features beyond nulls. | Fixed surjective back/front/neutral class maps on four arrows; common-label and centre-mask controls; no character-key recovery. | **NOTHING**:72 cases,best217/304 nonmixed runs;ordinary p=.330,centre-mask p=.365,conservative p=.365. |
 | A53 | 4×2=8 | Glyph pairs use a direct Latin Polybius grid. | Fixed5x5 I/J-merged pair decoding yields language. | Source-fixed alphabet, D4/phase/frame choices with UNKNOWN tails; matched-label menu null; distinguish historical unpadded ADFGX exclusions. | **NOTHING**:128 readings x2corpora,max-9.340813;195/199 exceedances,p=.980;1336 pairs/4 UNKNOWN tails. |
-| A54 | 4×2=8 | A BWT sorting stage precedes the numeric display. | LF cycles reconstruct/re-encode every frame under literal numeric order unusually often. | Exact cyclic-BWT validity, full/body framing and directions; common-label menu null, periodic cycles handled explicitly. | **NOTHING**:4 settings,max0/9 valid messages;999/999 exceedances,p=1.000;periodic multicycles retained. |
-| A56 | 4×2=8 | Labels are move-to-front indices of a BWT last column. | Fixed numeric initial alphabets reconstruct valid cyclic BWT frames beyond nulls. | Decode literal move-to-front indices before exact A54 validity; ascending/descending alphabets, full/body and direction choices; common-label menu null. | **NOTHING**:8 settings,max0/9 valid messages;999/999 exceedances,p=1.000;fixed MTF context per frame. |
+| A54 | 4×2=8 | A BWT sorting stage precedes the numeric display. | LF cycles reconstruct/re-encode every frame under literal numeric order unusually often. | Exact cyclic-BWT validity, full/body framing and directions; common-label menu null, periodic cycles handled explicitly. | **NOTHING**:4 settings,max 0/9 valid messages;999/999 exceedances,p=1.000;periodic multicycles retained. |
+| A56 | 4×2=8 | Labels are move-to-front indices of a BWT last column. | Fixed numeric initial alphabets reconstruct valid cyclic BWT frames beyond nulls. | Decode literal move-to-front indices before exact A54 validity; ascending/descending alphabets, full/body and direction choices; common-label menu null. | **NOTHING**:8 settings,max 0/9 valid messages;999/999 exceedances,p=1.000;fixed MTF context per frame. |
 | A60 | 4×2=8 | Each arrow carries two bits and centres delimit byte groups. | Fixed four-arrow bytes concatenate into language beyond nulls. | Literal four-direction base4 assignments, fixed frames/phases/directions; retain unmatched/invalid cells, common-label and centre-mask menu nulls. | **NOTHING**:384 decoders x2corpora,max-13.114875;ordinary p=.340,centre-mask p=.350;311 complete bytes/437 UNKNOWN groups. |
 | A57 | 4×2=8 | Five consecutive eye classes encode Bacon's binary alphabet. | Fixed five-bit groups form language beyond shuffled label assignments. | Complete nonconstant glyph bipartitions, both directions and phases, fixed24/26-letter tables; invalid codes/tails retained, whole-menu null. | **NOTHING**:1200 readings x2corpora,max-7.620519;146/199 exceedances,p=.735;519 letters/9 invalid/17 UNKNOWN. |
 | A58 | 4×2=8 | A documented Noita word is a literal repeating modular key. | Fixed-key Vigenere/Beaufort inverses yield consistent language across messages. | Bounded lore words, literal alphabet encodings and modular formulas; no fitted key or phases, whole-menu label null. | DEFERRED duplicate preflight:existing straightF83 shared-position-key result requires consecutive alphabet >=66 (>=65 with feedback);no new Eye transform/null. |
 | A31 | 4×2=8 | Five symbols are a quinary Huffman stream. | Source-trained prefix codes yield language beyond shuffled controls. | Fixed English/Finnish5-ary trees,120 branch permutations x2directions x2frames;960-case null. | **NOTHING**:score-6.428404,129/199 exceedances,p=.650;1681 valid leaves/0padding/2 UNKNOWN tails. |
-| A69 | 4×2=8 | Glyphs encode changes in a five-position state rather than absolute quinary digits. | Integrated trigrams yield readable literal bytes beyond relabeling. | Centre increment0, all24 arrow increments, five initial states, fixed phase/frame/direction menu; retain invalid/partial slots, common-label menu null. | **NOTHING**:2880 byte cases x2models,max-12.212831;92/199 exceedances,p=.465;390 letters/7 spaces/503 UNKNOWN slots,819/986 pairs at corpus floor. |
+| A69 | 4×2=8 | Glyphs encode changes in a five-position state rather than absolute quinary digits. | Integrated trigrams yield readable literal bytes beyond relabeling. | Centre increment0, all 24 arrow increments, five initial states, fixed phase/frame/direction menu; retain invalid/partial slots, common-label menu null. | **NOTHING**:2880 byte cases x2models,max-12.212831;92/199 exceedances,p=.465;390 letters/7 spaces/503 UNKNOWN slots,819/986 pairs at corpus floor. |
 | A83 | 4×2=8 | The nine sheets adjoin as one directional field. | Newly adjacent seams have coherent vector covariance across panels. | Two literal W/E or E/W columns, pairs1..4 stacked, E5 in slot5;39-column boxes and exact masks/heights, two-layout menu versus label controls. | **NOTHING**:W/E62 andE/W66 contacts;max covariance-13/1452=-.00895317;123/199 exceedances,p=.620;all empty seams retained. |
-| A86 | 4×2=8 | Each numerical physical-row pair has two-root polynomial parity overGF83. | A shared pair of nonzero roots closes many complete blocks beyond label controls. | Horner evaluation at1..82; full or whole-unit body16 framing; maximize fraction jointly zero at a common root pair, entire menu versus label null. | **NOTHING**:2 framings x3321 root pairs;best(6,10) closes1/34 body blocks;199/199 exceedances,p=1.000. |
+| A86 | 4×2=8 | Each numerical physical-row pair has two-root polynomial parity overGF83. | A shared pair of nonzero roots closes many complete blocks beyond label controls. | Horner evaluation at 1..82; full or whole-unit body16 framing; maximize fraction jointly zero at a common root pair, entire menu versus label null. | **NOTHING**:2 framings x3321 root pairs;best(6,10) closes1/34 body blocks;199/199 exceedances,p=1.000. |
 | A87 | 4×2=8 | Relative turn-and-step eye commands trace structured drawings. | Paths show geometric structure beyond matched command streams. | Arrow glyphs turn relative heading and move one unit; fixed centre policies/frame/direction; S03 geometry metrics and full-menu common-label null. | **SIGNAL (screen only)**:256 columns,maxz3.5788;1/199,p=.010;edge reuse.47304 vsnullmean.38881. Unadjusted for earlier screens; further work deferred by current steering. |
 | A77 | 3×2=6 | A small capped LZW dictionary explains the83-label alphabet. | Strict dynamic-code availability and frozen-table timing allow a textual decoder. | Check existing always-growing/frozen-table certificates before any new literal27/30-character decoder or code/null run. | DEFERRED duplicate preflight:existingcapacity83 initial-inventory bound >=60/59 forward,79/78 reverse applies to the registered reset/h0..1 scope;0 new transforms/nulls. |
 | A50 | 3×2=6 | Eyes operate a memory tape and centre prints its cell. | Opposite directions move/increment/decrement; literal emitted bytes form language. | Five-command Brainfuck-like interpreter,8 D4 maps, fixed frames/directions and zero/space initial cells; whole-menu label null. | **NOTHING**:128 language cases,all at floor;199/199 exceedances,p=1.000; printable diagnostic p=.810. |
@@ -7550,7 +7566,7 @@ All-nine exposure applies throughout. No independent review or new map nodes.
 | A34 | 3×2=6 | Complex direction samples encode an acoustic signal. | Spectral peaks/phase structure agree across messages. | Mean-subtracted complex samples, allnon-DC FFT bins and lag1..32; four frame/metric maxima versus null. | **NOTHING**: canonicalpeak.019581/lag.137770;50/199 exceedances,p=.255. |
 | A35 | 3×2=6 | Related glyph sprites hide bits in padding/palettes. | Independently specified pixel channels contain a consistent payload. | Eight exact RGBA sprites; metadata/palette/transparent RGB and low-bit capacity under specified controls. | **UNCLEAR** capacity preflight:695,210 pixels,0 mutable classes/pixels,0 metadata/palette/trailing bytes; exact null tie p=1,0 sampled trials. |
 | A36 | 3×2=6 | Authored nearby asset comments name a key. | A specific key hypothesis predicts an unseen property. | Fifteen exact orb/glyph/boss members, comments and literal identifiers only. | **UNCLEAR**:18 Lua comments/123 quoted literals/21 XML identifiers,0 viable new rules,0 transforms/0nulls. |
-| A81 | 3×2=6 | Rejection of disallowed or repeated game-RNG outputs explains the83-symbol stream. | A source-defined sampler yields longer exact prefixes than complete-menu matched controls. | Pinned A73 integer sampler, retry repeated labels and optionally reject101-bucket values83..100; every initial state, fixed frames/directions, capped prefix statistic and matched null. | **NOTHING**:3 filters x4readings x9messages,best mean4.777778;78/199 exceedances,p=.395;0/108 compatible32-prefixes;all2147483646 states covered. |
+| A81 | 3×2=6 | Rejection of disallowed or repeated game-RNG outputs explains the83-symbol stream. | A source-defined sampler yields longer exact prefixes than complete-menu matched controls. | Pinned A73 integer sampler, retry repeated labels and optionally reject101-bucket values83..100; every initial state, fixed frames/directions, capped prefix statistic and matched null. | **NOTHING**:3 filters x4readings x9messages,best mean4.777778;78/199 exceedances,p=.395;0/108 compatible32-prefixes;all 2147483646 states covered. |
 | A84 | 5×1=5 | Physical row endings are quinary check digits. | Last glyph completes zero-sum parity above matched controls. | Literal digits0..4, row or row-pair units, no partial or header-touched units; two-unit menu versus reconstructed-label controls. | **NOTHING**:rows14/68=.205882,pairs8/34=.235294;107/199 joint exceedances,p=.540;all nine geometries eligible. |
 | A85 | 5×1=5 | A45's literal packed bytes are complete gzip, BZip2 or XZ containers. | Strict magic/EOF/checksum validation yields real payloads beyond controls. | Retain A45's48 byte cases and UNKNOWN exclusions; three standard containers at byte0, bounded output, full codec/packing-menu label null. | **NOTHING**:0 validframes;199/199 ties,p=1.000;228 eligible codec/frame checks fail magic,1068 retain UNKNOWN labels. |
 | A37 | 2×2=4 | A turtle path is anchored at a real game landmark. | Several messages hit the same authored destinations. | Only independently documented start/scale/landmarks; count hits versus matched path null, not free anchor search. | **UNCLEAR** source preflight:144 biome registrations/11 orb sections/1 unexplained pair;0 source path rules/0 transforms/0 nulls. |
@@ -7603,7 +7619,7 @@ alphabet emerged, so its diagnostic failure is not a general codebook exclusion.
 mvelzel's existing fingerprint convention, but its COAN match was already
 disclosed by S01. The .010 p-value conditions on that selected menu; it does
 not account for the whole preceding search. Today's first promotion received
-[one Tier2 review](../results/tier2_crc_headers_20261010/REVIEW.json) under the
+[one Tier 2 review](../results/tier2_crc_headers_20261010/REVIEW.json) under the
 [frozen scope](CRC_HEADER_TIER2.md). CRC/packing checks passed; the tail's95%
 Monte Carlo interval [.00413,.01703] crosses the cutoff. The
 [decision](../results/tier2_crc_headers_20261010/DECISION.md) is to retain the
@@ -7619,7 +7635,7 @@ context, invalid known cells incur penalties. Density alone supplies no signal.
 [A13 keypad](../results/tier1_keypad_20261010/RESULT.json) uses the primary ITU
 layout, fixed starts and boundary rules; ambiguous T9 letters are summed by a
 fixed corpus model, while strict multi-tap overflow is invalid. No key fitting.
-[A19 Gray](../results/tier1_gray_code_20261010/RESULT.json) verifies all125
+[A19 Gray](../results/tier1_gray_code_20261010/RESULT.json) verifies all 125
 rank/unrank cases; the two nominal directions are an involution and deduplicated.
 [A22 brackets](../results/tier1_brackets_20261010/RESULT.json) begins each frame
 with an empty stack and ignores centres; no complete frame passes any tested map.
@@ -7643,7 +7659,7 @@ call locations. No independent five-orientation mapping or sequence prediction
 is supplied. This is one source-only preflight, not a statistical negative or
 codebook exclusion; no artificial null was manufactured.
 [A27 space-filling order](../results/tier1_space_filling_20261010/RESULT.json)
-retains each masked body cell exactly once, with892 complete triples and no
+retains each masked body cell exactly once, with 892 complete triples and no
 tails. Its negligible gain over the matched row-major baseline is ordinary.
 [A33 Fibonacci](../results/tier1_fibonacci_20261010/RESULT.json) consumes the
 standard11 terminator; incomplete tails remain UNKNOWN. The best language
@@ -7654,8 +7670,8 @@ uses the complete50-title contents of the primary Finnish Grimm edition
 [PG45046](https://www.gutenberg.org/ebooks/45046), plus whole title words and
 four case forms. All13 previously known S01 target hits are excluded globally,
 including lumikki and COAN. The469 remaining hash outputs give zero new matches
-against270 all-corpus and16 fixed-header eligible halfwords; chance expectations
-are .00002948/.00000175 and all999 controls also give zero. This historically
+against270 all-corpus and 16 fixed-header eligible halfwords; chance expectations
+are .00002948/.00000175 and all 999 controls also give zero. This historically
 motivated source choice is exploratory, not independent validation or a new
 discovery of this book. No alternate CRC/encoding/byte order or title edition.
 [A20 run integers](../results/tier1_run_integers_20261010/RESULT.json) tests
@@ -7671,7 +7687,7 @@ deduplicates identical complete source orders; all inspected IDs/keys are ASCII,
 so Finnish and ASCII sorting coincide. Sorting clusters initials in both actual
 and null streams. This does not test missing Finnish localized display names.
 [A35 sprite channels](../results/tier1_sprite_channels_20261010/RESULT.json)
-is a capacity preflight:394,768 transparent pixels all have zero RGB, and all27
+is a capacity preflight:394,768 transparent pixels all have zero RGB, and all 27
 nontransparent high-RGB/exact-alpha classes are constant. The permitted
 image-preserving permutation orbits are singletons, making every extraction
 identical to its null. No random trials or byte extraction cases were run.
@@ -7682,7 +7698,7 @@ ten or twelve glyph rows can accommodate ledger lines; their count alone is
 not a disproof. The sources supply no clef, pitch anchor, five-line selection
 or note/rest rule, so no staff assignment or null test was manufactured.
 [A36 nearby asset clues](../results/tier1_asset_clues_20261010/RESULT.json)
-inspects only15 explicitly listed members. Comments name sprite states, a
+inspects only 15 explicitly listed members. Comments name sprite states, a
 Sampo-color TODO and an orb location; none supplies a new Eye instruction.
 Known material links, draft quotation order and 10479,16048 were not retested.
 This is bounded source coverage, not a claim that game data contains no key.
@@ -7706,7 +7722,7 @@ tests strict injective repeat patterns of source-fixed acrostic prefixes, rather
 than A05's direct lookup maps. All actual matches fail the qualifying repeat/body
 requirements. An initial null built a trie before removing each distinct marker,
 so it lost shared starts; the corrected null preserves post-marker shared prefixes
-through24 labels and the first16 canonical labels. Both initial receipt/source and
+through 24 labels and the first 16 canonical labels. Both initial receipt/source and
 the correction are retained in ignored generated/ audit files. The corrected
 controls vary the statistic (92/199 positive maxima); actual0, p=1.000. No fitted
 plaintext/key or fresh held-out claim.
@@ -7723,11 +7739,11 @@ tested. Invalid padding and incomplete tails are penalized; two tails remain
 UNKNOWN in the selected output. Valid leaves are guaranteed by the prefix tree
 and do not themselves support an encoded message. No tree/letter fitting to Eyes.
 [A44 numerical isomorphs](../results/tier1_numeric_isomorphs_20261010/RESULT.json)
-deduplicates410 nonidentity correspondence maps/inverses with8..22 distinct
+deduplicates410 nonidentity correspondence maps/inverses with 8..22 distinct
 label pairs. Any two pairs determine the affine parameters overF83; every other
 pair must agree. None does. The common-label controls preserve every equality
 pattern, window pair and eligibility count, while changing the numerical maps;
-all199 also give no exact fit. This does not infer equal plaintext, exclude
+all 199 also give no exact fit. This does not infer equal plaintext, exclude
 unknown conjugate labelings, or reopen stopped affine/deck solvers.
 
 [A32 arithmetic fractions](../results/tier1_arithmetic_20261010/RESULT.json)
@@ -7746,10 +7762,10 @@ allowlist; that code-only access is recorded in INPUTS. No private/truth input
 was accessed and no blinding is claimed.
 [A45 radix bytes](../results/tier1_radix_bytes_20261010/RESULT.json) is a new
 serialization screen, distinct from the established greedy base7 storage.
-It searches48 byte settings and96 language cases. Two primary metrics
+It searches48 byte settings and 96 language cases. Two primary metrics
 (language and complete checksum-valid zlib at byte0) receive Bonferroni2;
 UTF8 coverage is diagnostic only (raw p=.375). The winning808-byte output
-contains339 malformed UTF8 bytes and26 UNKNOWN tail labels. No payload is
+contains339 malformed UTF8 bytes and 26 UNKNOWN tail labels. No payload is
 executed or saved; malformed input is not silently repaired.
 [A46 spell subsets](../results/tier1_spell_subsets_20261010/RESULT.json)
 tests89 source-defined selectors: eight action types, nine literal positive
@@ -7775,10 +7791,10 @@ keeps380 aligned label positions acrossE1/W1 throughE4/W4 after header16 trim.
 Equal positions stay in the test and in every null;34 unpaired tail labels are
 UNKNOWN metadata andE5 has no partner. Five literal operations with ASCII32/65
 origins give40 cases. The winning absolute difference+65 contains313 allowed
-characters and67 invalids; its language score is worse than192/199 null maxima.
+characters and 67 invalids; its language score is worse than192/199 null maxima.
 No arbitrary alignment, reused-pad inference or general pair-cipher exclusion.
 [A30 mythology inventory](../results/tier1_mythology_sources_20261010/RESULT.json)
-finds all16 requested current McGuffin translations and seven bounded lore-name
+finds all 16 requested current McGuffin translations and seven bounded lore-name
 rows (five distinct values),22 selected keys after overlap. The requested exact
 October `data/scripts/items/sampo.lua` member is absent; no similarly named
 member was opened. Current names supply no authored Eye sequence/83 selection
@@ -7789,7 +7805,7 @@ registrations (143 unique files),eleven orb sections and 10479,16048. None suppl
 an Eye start/orientation/step scale. A39's missing INPUTS and corrected member
 path are disclosed; its numeric-pair screen was not rerun. No free anchor search.
 [A48 scan codes](../results/tier1_scan_codes_20261010/RESULT.json)
-uses a transcribed83-key table and primary Linux corroboration of all27 text
+uses a transcribed83-key table and primary Linux corroboration of all 27 text
 keys. No modifier/break state is inferred from make-only labels; nontext keys
 remain invalid slots. The winning892-slot body output has586 invalid/unknown
 slots. The83/101 keyboard counts are a creative coincidence, not a Noita clue.
@@ -7802,7 +7818,7 @@ cases remain at the corpus floor, giving little discrimination; the selected
 p=.810 and cannot promote. No loops, input commands or fitted initial values.
 [A51 triple homophones](../results/tier1_triple_homophones_20261010/RESULT.json)
 tests eight literal books suggested by83=3x27+2, not a keyed homophonic solver.
-The two extra codes stay UNKNOWN; the winner retains21 such slots and38
+The two extra codes stay UNKNOWN; the winner retains21 such slots and 38
 floor-penalized pairs. Equal pools impose nearly flat letter frequencies and
 do not explain ordinary text. Historical exact-corpus exclusions retain their
 scope; this screen supplies no broader homophonic exclusion.
@@ -7821,20 +7837,20 @@ Partial readings do not reverse the historical strict unpadded ADFGX exclusion.
 [A54 BWT](../results/tier1_bwt_20261010/RESULT.json)
 requires exact full-frame inverse/re-encode under literal numeric order, rather
 than treating every multiple LF cycle as invalid. The exhaustive three-symbol
-oracle through length6 retains51 periodic source words. None of36 actual
+oracle through length 6 retains51 periodic source words. None of 36 actual
 message/settings qualifies;999 null maxima also reach zero or more (277 reach
-one and12 reach two). Other alphabet orders, sentinels and coding stages remain
+one and 12 reach two). Other alphabet orders, sentinels and coding stages remain
 outside this screen. No language or row-index fit was performed.
 [A55 May spell subsets](../results/tier1_may_spell_subsets_20261010/RESULT.json)
 changes the source build, keeping A46's selector family unchanged. All246
-authored records have literal relevant metadata;52 of89 selector counts differ
+authored records have literal relevant metadata;52 of 89 selector counts differ
 from October, but none contains83 records. No earlier message presence claim,
 codebook transform, null or tuned subset search follows from this preflight.
 [A56 MTF/BWT](../results/tier1_mtf_bwt_20261010/RESULT.json)
 decodes literal move-to-front ranks with ascending/descending83-symbol initial
 contexts before A54's exact BWT validity check. All72 actual message/settings
-fail; null maxima reach0/1/2 valid messages in500/482/17 trials. Context-reset
-fixtures, the paper's MTF example and2184 tiny pipeline checks passed. This
+fail; null maxima reach0/1/2 valid messages in 500/482/17 trials. Context-reset
+fixtures, the paper's MTF example and 2184 tiny pipeline checks passed. This
 does not fit an initial alphabet, use a sentinel or exclude compression generally.
 [A57 Bacon](../results/tier1_bacon_20261010/RESULT.json)
 extends historical strict validity to penalized partial content,26 letters and
@@ -7851,26 +7867,26 @@ outside that bound. No new script/null or completed-screen count is added.
 tests the sourced one-based1..26 convention separately from A57's zero-based
 tables. The official2019 fixture decodes exactly to BACKGROUND; it supplies no
 zero/space rule or authenticated Eye hint. The winning546 slots retain35 zero
-UNKNOWNs,41 invalid codes and16 partial UNKNOWNs. Nothing was added after
+UNKNOWNs,41 invalid codes and 16 partial UNKNOWNs. Nothing was added after
 evaluation to interpret those cases. The source dates/collective attribution
 and broader search gaps are in [DEV_STATEMENTS.md](DEV_STATEMENTS.md).
 
 [A60 two-bit bytes](../results/tier1_quaternary_bytes_20261010/RESULT.json)
 packs four arrows within closed centre-bounded runs, unlike A20's one integer
 per run. Ordinary and exact centre-mask controls give p=.340/.350. The winner
-retains779 unmatched arrow cells in437 UNKNOWN groups, with210 of311 complete
+retains779 unmatched arrow cells in 437 UNKNOWN groups, with 210 of 311 complete
 bytes outside the language model. Empty runs are counted, not invented spaces.
 [A61 Roman runs](../results/tier1_roman_runs_20261010/RESULT.json)
 uses an explicitly experimental IVXL canonical spelling chart,1..89, with only
 1..26 mapped to letters. Invalid, empty, open and larger-value slots remain
-UNKNOWN;167 of697 winner slots are letters. Neither centre-delimited test
+UNKNOWN;167 of 697 winner slots are letters. Neither centre-delimited test
 establishes a source-authored grammar or excludes other integer encodings.
 [A62 stereogram](../results/tier1_stereogram_20261010/RESULT.json)
 tests smoothly varying horizontal disparity paths above their best constant
 disparity score. Fixed4..16 shifts and complete real patches retain733 centres
 in the winning header-masked setting; no gaps are padded. The joint p=.335
 accounts for all four settings. Root inspected the winning actual, median-null
-and90th-percentile-null sheets plus fixtures: no clear extra shapes appeared.
+and 90th-percentile-null sheets plus fixtures: no clear extra shapes appeared.
 This subjective inspection is not an independent validation or a flat-depth
 stereogram exclusion. Other patch/disparity conventions remain untested.
 [A63 UTF-8 bits](../results/tier1_utf8_bits_20261010/RESULT.json)
@@ -7884,7 +7900,7 @@ printable coverage are descriptive, not separate tests or decoded content.
 defines exact gamma/delta/omega conventions as experimental; the original
 algorithm table was not independently authenticated. Complete values above26
 are INVALID, and every unfinished bit receives a floor unit. All360 fixed
-decoders use the same corpus models in all199 controls; no word/offset fitting.
+decoders use the same corpus models in all 199 controls; no word/offset fitting.
 [A65 Wang codebook](../results/tier1_wang_codebook_20261010/RESULT.json)
 is a source preflight, not a ciphertext test. The pinned12,144-member October
 index selects27 exact Wang-named members:three texts,23 base PNGs and one extra
@@ -7894,7 +7910,7 @@ Purho's primary interview establishes world-generation use, with no Eye link.
 [A66 circulation](../results/tier1_circulation_20261010/RESULT.json)
 uses existing staggered four-cell parallelograms with experimental coordinates
 (x2/2,row). Both fixed masks retain at least one plaquette per message:2,680 full
-and2,248 body plaquettes. The best individual p=.030 becomes joint p=.265 over
+and 2,248 body plaquettes. The best individual p=.030 becomes joint p=.265 over
 16 distinct cases; it cannot promote by quoting the smaller number. Root
 inspected actual/median-null maps; no surface was fitted or reconstructed.
 Fixed discrete circulation does not exclude quantized gradients, other world
@@ -7906,7 +7922,7 @@ directories in separate codebooks/geometry/hashes worktrees; INPUTS records
 the exact allowlists. Root copied those paths and verified manifests. Regenerate
 the scripts from this checkout with `--root-inputs` pointing to this repository;
 each INPUTS receipt records the fixed seed/menu and exact command/dependencies.
-Plots and traces remain in ignored generated/ directories. No new Tier2 SIGNAL,
+Plots and traces remain in ignored generated/ directories. No new Tier 2 SIGNAL,
 Eye plaintext/key, game execution or external post resulted from this batch.
 
 A proposed direct overlapping-digraph test was dropped
@@ -7917,11 +7933,11 @@ Save checks: the A66 plot legend was repaired from saved raster images; statisti
 
 Current ownership: A68 enemy-registry preflight uses the codebooks worktree; A67 combinatorial packing uses geometry; A69 quinary integration uses hashes. Each owns only its named script and result directory. Root owns this ledger and integrates exact paths; no Tier 1 review or map entry. Source payload allowlists are selected from the pinned WAK index before member reads.
 
-[A67 three-of-nine packing](../results/tier1_combinadic_20261010/RESULT.json) finds no signal in256 literal readings x two unchanged models (p=.735). Every prefix/tail segment and invalid byte was retained; 83=binomial(9,3)-1 supplies no demonstrated encoding rule. No Code39 or authored combinatorial alphabet is claimed. A70 alternating rows owns its named script/result directory in the geometry worktree after A67 completed.
+[A67 three-of-nine packing](../results/tier1_combinadic_20261010/RESULT.json) finds no signal in 256 literal readings x two unchanged models (p=.735). Every prefix/tail segment and invalid byte was retained; 83=binomial(9,3)-1 supplies no demonstrated encoding rule. No Code39 or authored combinatorial alphabet is claimed. A70 alternating rows owns its named script/result directory in the geometry worktree after A67 completed.
 
-[A68 enemy registries](../results/tier1_enemy_codebook_20261010/RESULT.json) is a static source preflight:131 index-selected members,300 authored lists,zero exact83 candidates and31 unresolved/group/dynamic cases. Tower's87 slots hold87 distinct literal names and its actual selector uses all87. No invented filtering, deduplication, window or Eye mapping was tried. This is not an exclusion of arbitrary enemy codebooks.
+[A68 enemy registries](../results/tier1_enemy_codebook_20261010/RESULT.json) is a static source preflight:131 index-selected members,300 authored lists,zero exact83 candidates and 31 unresolved/group/dynamic cases. Tower's87 slots hold87 distinct literal names and its actual selector uses all 87. No invented filtering, deduplication, window or Eye mapping was tried. This is not an exclusion of arbitrary enemy codebooks.
 
-[A69 quinary integration](../results/tier1_quinary_accumulator_20261010/RESULT.json) scores all5,760 cases against199 label controls (p=.465). Centre acts as increment0 and arrows permute increments1..4, emitting post-update states. Frame resets, phase prefixes/tails, virtual boundaries and eligibility are identical in actual/null. The winner has503 UNKNOWN slots;83.06% of scored pairs use the corpus floor. A diagnostic floor-count correction used saved tokens only; the primary native/null results are unchanged. Installed Clang21.1.8 compiles the generated scorer; its source/binary and all prepared inputs remain ignored with regeneration/hashes.
+[A69 quinary integration](../results/tier1_quinary_accumulator_20261010/RESULT.json) scores all 5,760 cases against199 label controls (p=.465). Centre acts as increment0 and arrows permute increments1..4, emitting post-update states. Frame resets, phase prefixes/tails, virtual boundaries and eligibility are identical in actual/null. The winner has503 UNKNOWN slots;83.06% of scored pairs use the corpus floor. A diagnostic floor-count correction used saved tokens only; the primary native/null results are unchanged. Installed Clang21.1.8 compiles the generated scorer; its source/binary and all prepared inputs remain ignored with regeneration/hashes.
 
 [A70 alternating rows](../results/tier1_alternating_rows_20261010/RESULT.json) tests48 literal physical readouts x two unchanged models (p=.910). Rows continue across ordinary row ends; every masked header gap breaks coding. Missing cells are unpadded, and every phase prefix/tail survives as UNKNOWN. No fitted glyph alphabet or row width is introduced.
 
@@ -7929,7 +7945,7 @@ A71's hash-worktree ownership is limited to scripts/tier1_cellular_rows.py and i
 
 Source continuation found zero new encoding rules in the full2019 Road toIGF interview. A recent search resurfaced hansborr's GCTAK workbench at exactly the already inspected commit9751313b6a68758e5f033689014514b88bf0bc7f (July21,2026). The unchanged port was discarded before calibration or Eye access; its2241-edge completion requirement still exceeds the906-transition benchmark. See [the historical source scope](SOURCES.md#october-9-scope-of-a-published-successful-chaining-solver); this is an implementation limit, not a cipher exclusion, and counts as no new screen.
 
-[A71 cellular rows](../results/tier1_cellular_rows_20261010/RESULT.json) finds no local predictive association across12 fixed settings (p=.805). The winning full-grid upward nearest-pair readout covers2680 events and has negative conditional log-lift. All108 message/setting geometry checks meet the ten-event gate before values; synthetic CA and held-message training exclusion checks passed. Physical offsets/masks are exact and unpadded. The source assumption and smoothing are experimental, with no decoder or fresh-holdout claim.
+[A71 cellular rows](../results/tier1_cellular_rows_20261010/RESULT.json) finds no local predictive association across 12 fixed settings (p=.805). The winning full-grid upward nearest-pair readout covers2680 events and has negative conditional log-lift. All108 message/setting geometry checks meet the ten-event gate before values; synthetic CA and held-message training exclusion checks passed. Physical offsets/masks are exact and unpadded. The source assumption and smoothing are experimental, with no decoder or fresh-holdout claim.
 
 A72's codebooks-worktree ownership is limited to scripts/tier1_native_metadata.py and its named result directory. Exact executable paths and existing hashes come from results/may_phase_v1/FROZEN.json; PE/source metadata is read statically. No gameplay, new binary download, source inference from an unrelated build account or public posting is authorized.
 
@@ -7945,9 +7961,9 @@ A76 owns scripts/tier1_transition_rank.py and its named results in the root chec
 
 [A74 compact board](../results/tier1_straddling_20261010/RESULT.json) returns p=.580 for its distinct3/5/25 depth histogram, three literal/source-order boards and shared branch permutations. Padding/unfinished frames stay penalized, geometry is exact; synthetic prefix/Kraft/native-Python checks passed. The construction is an experimental encoder, with no Noita-authored codebook claim.
 
-[A75 direct MTF](../results/tier1_direct_mtf_20261010/RESULT.json) returns p=.080. The winning body readout retains378 UNKNOWNs and77.91% floor pairs, supplying no text. Fixed ASCII0..82/32..114 inventories are literal experimental assumptions; this does not change A56's cyclic-BWT result or test unknown initial alphabets.
+[A75 direct MTF](../results/tier1_direct_mtf_20261010/RESULT.json) returns p=.080. The winning body readout retains378 UNKNOWNs and 77.91% floor pairs, supplying no text. Fixed ASCII0..82/32..114 inventories are literal experimental assumptions; this does not change A56's cyclic-BWT result or test unknown initial alphabets.
 
-[A76 transition concentration](../results/tier1_transition_rank_20261010/RESULT.json) returns p=.775:Q=.023283,effective residual rank42.95 over859 deduplicated body-prefix transitions; message-weighted883-edge Q=.023113. A17's corrected null fixes16-symbol headers, exact post-marker shared-prefix lengths/no repeats/lengths/all83 labels. It changes nonprefix repeats and exact body counts; marginal balancing does not make it count-conditioned. The larger synthetic group-memory check detects its plant; no Eye-length natural-language power, fitted grouping or plaintext claim.
+[A76 transition concentration](../results/tier1_transition_rank_20261010/RESULT.json) returns p=.775:Q=.023283,effective residual rank42.95 over859 deduplicated body-prefix transitions; message-weighted883-edge Q=.023113. A17's corrected null fixes16-symbol headers, exact post-marker shared-prefix lengths/no repeats/lengths/all 83 labels. It changes nonprefix repeats and exact body counts; marginal balancing does not make it count-conditioned. The larger synthetic group-memory check detects its plant; no Eye-length natural-language power, fitted grouping or plaintext claim.
 
 A77 was stopped before any new implementation/input run: the proposed small capped LZW inventory repeats an existing frozen-table gate. Its historical bounds retain their reset/h0..1 framing scope; changing framing without a source reason is not a new lead. A78 owns scripts/tier1_transpose_list.py and its named result directory in the hash worktree, with the primary list-update convention checked before Eye access. It does not rotate the deck or modify the earlier adjacent-return model.
 
@@ -7957,7 +7973,7 @@ A79 owns scripts/tier1_font_codebook.py and its named result directory in the co
 
 [A79 font supplement](../results/tier1_font_codebook_20261010/RESULT.json) is not counted as a new screen: A38 already recorded the empty font directory. Its broader archive filename/extension audit also finds0 candidates/inventories/maps. Loose or compiled fonts outside this WAK are unexamined. No payload, Eye or null run followed; duplicate_capacity=true/new_Tier 1_screens=0. This batch is complete; no validated decoder emerged.
 
-[A80 frequency list](../results/tier1_frequency_list_20261010/RESULT.json) returns p=.535. Counts follow selected-character identities, start at zero and preserve the current order of ties; no initial frequencies or warm-up were fitted. Every unmodeled byte still changes the list and remains UNKNOWN in the score. The winner retains386 UNKNOWNs and80.69% floor pairs. Synthetic update/oracle/roundtrip and scorer checks preceded Eye access; the finite literal menu supplies no text or whole-family exclusion.
+[A80 frequency list](../results/tier1_frequency_list_20261010/RESULT.json) returns p=.535. Counts follow selected-character identities, start at zero and preserve the current order of ties; no initial frequencies or warm-up were fitted. Every unmodeled byte still changes the list and remains UNKNOWN in the score. The winner retains386 UNKNOWNs and 80.69% floor pairs. Synthetic update/oracle/roundtrip and scorer checks preceded Eye access; the finite literal menu supplies no text or whole-family exclusion.
 
 A81 is a distinct rejection rule following A73's direct consecutive outputs. The known101/83 game comparison motivates one literal rejection model; it supplies no demonstrated Eye connection or prior for the historical mod-101 finding. The codebook worktree owns scripts/tier1_rng_rejection.py and results/tier1_rng_rejection_20261010/. Exact pinned A73 source/sampler receipts and public-message/scorer paths are the only computational inputs. Full-period traversal may answer all actual/null prefix queries together; implementation caps stay unresolved and cannot be called generator exclusions. No key fitting, source claim, frozen protocol or independent review.
 
@@ -7967,22 +7983,22 @@ A82 owns scripts/tier1_mirrored_sheets.py and results/tier1_mirrored_sheets_2026
 
 A84 duplicate clarification: notes/SELECTION_PHASE.md defines numerical triangle-row groups and explicitly excludes raw orientation digits as a second alphabet. A raw physical-row sum modulo5 is therefore distinct from that historical numerical-row checksum menu. This only clears the duplicate check; no A84 input/null run occurred.
 
-[A81 RNG rejection](../results/tier1_rng_rejection_20261010/RESULT.json) returns p=.395 and no compatible32-label prefix in108 message/settings. Both synthetic and actual/null scans cover the entire2147483646-state period, with cyclic/reset starts correctly weighted. Small-period independent reset oracles and12 planted real histories passed before Eye access. Retried repeats, rejected83..100 buckets and their combination were all tested under the fixed readings. This is literal-output diagnostic coverage for the pinned current sampler, not proof of October identity, seed/meaning recovery or an exclusion of RNG-assisted ciphers.
+[A81 RNG rejection](../results/tier1_rng_rejection_20261010/RESULT.json) returns p=.395 and no compatible32-label prefix in 108 message/settings. Both synthetic and actual/null scans cover the entire2147483646-state period, with cyclic/reset starts correctly weighted. Small-period independent reset oracles and 12 planted real histories passed before Eye access. Retried repeats, rejected83..100 buckets and their combination were all tested under the fixed readings. This is literal-output diagnostic coverage for the pinned current sampler, not proof of October identity, seed/meaning recovery or an exclusion of RNG-assisted ciphers.
 
 A84 owns scripts/tier1_row_parity.py and results/tier1_row_parity_20261010/ in the hash worktree. Raw digits0..4, original rows and nonoverlapping row pairs, true body16 ownership and whole-unit omission are fixed. The only statistic menu is the larger of the two closing fractions;199 common-label controls reconstruct identical geometry. No scanned modulus, offset, alphabet assignment, checksum-word inference or review.
 
-[A82 mirrored sheets](../results/tier1_mirrored_sheets_20261010/RESULT.json) returns p=.600 (centre-mask control p=.525). Pair matches46/215,50/226,49/291 and43/247 have marginal baselines20.33%,20.17%,19.84% and19.53%. All nine first rows have39 cells and x2 extents0..76. Synthetic ragged/staggered/mask/gaze and both common-permutation controls passed before values. No new alignment, image interpretation or broad reflection exclusion.
+[A82 mirrored sheets](../results/tier1_mirrored_sheets_20261010/RESULT.json) returns p=.600 (centre-mask control p=.525). Pair matches46/215,50/226,49/291 and 43/247 have marginal baselines20.33%,20.17%,19.84% and 19.53%. All nine first rows have39 cells and x2 extents0..76. Synthetic ragged/staggered/mask/gaze and both common-permutation controls passed before values. No new alignment, image interpretation or broad reflection exclusion.
 
 A83 now owns scripts/tier1_panel_seams.py and results/tier1_panel_seams_20261010/ in the geometry worktree. It tests only new cross-panel seam contacts in the two prescribed39-column layouts. Existing within-panel contacts are excluded; padding/missing W5/header cells stay unavailable. This is a different observation from A82's overlay reflection, and panel adjacency remains an experimental convention. No new map node or review.
 
-[A84 raw row parity](../results/tier1_row_parity_20261010/RESULT.json) returns p=.540:14/68 individual rows and8/34 original row pairs close modulo5. True body16 ownership omits entire touched units; both modes retain exactly2406 glyphs, with no padding or source-row regrouping. All nine have eligible geometry and fixed denominators. Synthetic parity/ownership/ragged/original-pair checks precede values. This tests literal raw-row parity only, not arbitrary checksum designs or the historical numerical-row mod101 lead.
+[A84 raw row parity](../results/tier1_row_parity_20261010/RESULT.json) returns p=.540:14/68 individual rows and 8/34 original row pairs close modulo5. True body16 ownership omits entire touched units; both modes retain exactly2406 glyphs, with no padding or source-row regrouping. All nine have eligible geometry and fixed denominators. Synthetic parity/ownership/ragged/original-pair checks precede values. This tests literal raw-row parity only, not arbitrary checksum designs or the historical numerical-row mod101 lead.
 
-[A83 panel seams](../results/tier1_panel_seams_20261010/RESULT.json) returns p=.620. W/E covariance-28/961 uses62 contacts; E/W-13/1452 uses66. Horizontal seam counts4/4/6/6/0 and4/6/8/6/0 combine with42 vertical contacts only at pair1-to2; all later vertical and diagonal-corner seam counts are zero under actual heights/masks. Empty contacts are disclosed, not filled. Independent synthetic edge/covariance/geometry oracles precede values. No evidence supports these two experimental adjoining layouts; other layouts are untested.
+[A83 panel seams](../results/tier1_panel_seams_20261010/RESULT.json) returns p=.620. W/E covariance-28/961 uses62 contacts; E/W-13/1452 uses66. Horizontal seam counts4/4/6/6/0 and 4/6/8/6/0 combine with 42 vertical contacts only at pair1-to2; all later vertical and diagonal-corner seam counts are zero under actual heights/masks. Empty contacts are disclosed, not filled. Independent synthetic edge/covariance/geometry oracles precede values. No evidence supports these two experimental adjoining layouts; other layouts are untested.
 
 Next-batch ownership: A85 scripts/tier1_containers.py and results/tier1_containers_20261010/ in the codebook worktree; A86 scripts/tier1_polynomial_parity.py and its named result directory in the hash worktree; A87 scripts/tier1_relative_turtle.py and its named result directory in the geometry worktree. All are Tier 1, with exact public messages, current ledger/map and named predecessor source/receipts allowlisted. No freeze, reviewer or map addition. A45 validates RFC1950 zlib only, leaving these containers outside its explicit scope. The prior turtle node requires unit forward/backward, turn-only quarter turns and no-op to close all bodies; turn-and-move pictures and shape-null statistics are a distinct observation. Polynomial parity uses literal GF83 numeric labels; arbitrary relabeling/encrypted parity is outside this screen.
 
 [A85 containers](../results/tier1_containers_20261010/RESULT.json) retains the
-original48 byte cases: only76/432 message frames contain no UNKNOWN skipped/tail
+original48 byte cases: only 76/432 message frames contain no UNKNOWN skipped/tail
 labels. All228 eligible codec/frame checks fail magic; the other1068 cases
 remain UNKNOWN. CRC variant names supply no evidence of compression.
 [A86 two-root parity](../results/tier1_polynomial_parity_20261010/RESULT.json)
@@ -7994,7 +8010,7 @@ Up/right/down/left turn +90/0/-90/180, full forward, centre stay, gives edge reu
 .4730438; whole256-column menu p=.010. Root inspected its selected actual and
 fixed-first-null contact sheets: no reproducible letters or shapes identified.
 The p-value corrects this menu only, not the many preceding exploratory ideas.
-SIGNAL was announced, but before any new Tier2 protocol/run/review/map entry the
+SIGNAL was announced, but before any new Tier 2 protocol/run/review/map entry the
 user changed the mix and explicitly warned about these expected chance hits.
 Further geometric work is deferred; no search-wide discovery is claimed.
 
@@ -8033,7 +8049,7 @@ and XGAK are outside its scope. No null, independent review or map entry.
 
 Thirty ideas from six viewpoints led to twenty short tests, with no readable message or confirmed structural break. The results narrow only the stated small recipes and statistical screens; the plaintext recovery gate remains unchanged.
 
-| Tier1 hypothesis | Expected observation / test | Verdict / numerical line |
+| Tier 1 hypothesis | Expected observation / test | Verdict / numerical line |
 | --- | --- | --- |
 | The time-reversed bodies have an overlooked structural anomaly. | Unchanged 248-feature battery on reversed c1 streams; identically transformed Euler controls. | NOTHING: p=0.0126953; Bonferroni20=0.253906; {"features":248,"streams":9,"winning_feature":"isomorphs:max_length_strength3","zero_variance_columns":37} |
 | Paired E/W sheets form one continuous stream. | 248 features on EW and WE concatenations plus E5; identical dependent construction in every null. | NOTHING: p=0.0185547; Bonferroni20=0.371094; {"features":248,"streams":9,"winning_feature":"isomorphs:count5","zero_variance_columns":34} |

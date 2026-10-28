@@ -1,0 +1,30 @@
+{
+  "clock": {
+    "stage": "stage3 long-input bound correction before any long engine outputs",
+    "utc": "2026-10-28T22:43:42.026927+00:00",
+    "elapsed_awake_s": 1464.0215330409999,
+    "remaining_s": 12935.978466959
+  },
+  "issue": "The optional full-body level requested200 characters but bodies have98..136. Tree-node enumeration used the requested length rather than the available body length, causing an IndexError while constructing the first mutation bank at200.",
+  "fix": "Bound node enumeration by min(requested length,body length). This does not alter any main/pilot/swap input or existing48/64/96diagnostic input.",
+  "no_long_engine_outputs_before_fix": true,
+  "earlier_long_bank_files": 192,
+  "generator_before": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/affine_certificates_and_bombe_20261029/generated/checkout/scripts/bombe_data_20261029.py",
+    "bytes": 8115,
+    "sha256": "2e194f89a7aceb467903262780d22b6b4b25b44775b8fd11ae3d66e6df3631a1"
+  },
+  "generator_after": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/affine_certificates_and_bombe_20261029/generated/checkout/scripts/bombe_data_20261029.py",
+    "bytes": 8129,
+    "sha256": "16c142f7df54ffd1a91883c33dcc3d1ff60ec9f18b6a6720c21f1a2bf9d154a9"
+  },
+  "replay_rule": "Regenerate identical seeds; require every existing earlier long input file to have identical bytes before proceeding.",
+  "prior_input_files_byte_exact": 192,
+  "clock_replayed": {
+    "stage": "long input bound-correction replay verified",
+    "utc": "2026-10-28T22:44:26.483776+00:00",
+    "elapsed_awake_s": 1508.4780719579999,
+    "remaining_s": 12891.521928042
+  }
+}
