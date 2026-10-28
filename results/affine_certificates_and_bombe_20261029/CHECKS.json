@@ -45,11 +45,23 @@
     "sha256": "501a4b7d1a4e260c7bdf11d846c2e16ce51a71c208f9d32b7ecbc73084f7e913"
   },
   "engine_and_checker_binary_unchanged": true,
-  "artifact_budget": "Run after staging; result appended before final metadata-only staged recheck.",
+  "artifact_budget": {
+    "command": "python scripts/check_artifact_budget.py",
+    "exit_code": 0,
+    "stdout": "Staged results: 0 files; new 0 bytes; largest 0 bytes.\nPASS: artifact budget (metadata only; historical unchanged blobs not inspected).\n",
+    "stderr": "",
+    "note": "Initial research commit staged765539new results bytes and passed. Historical-ledger correction and final metadata are separately rechecked; final check follows receipt staging."
+  },
   "clock": {
     "stage": "stage4 required map/diff checks complete",
     "utc": "2026-10-28T23:09:09.642469+00:00",
     "elapsed_awake_s": 2991.630845125,
     "remaining_s": 11408.369154875
+  },
+  "final_checkpoint": {
+    "stage": "stage4 final historical preservation and artifact checks complete",
+    "utc": "2026-10-28T23:10:02.469644+00:00",
+    "elapsed_awake_s": 3044.458051041,
+    "remaining_s": 11355.541948959
   }
 }
