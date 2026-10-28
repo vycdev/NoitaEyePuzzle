@@ -1,0 +1,12 @@
+{
+  "utc": "2026-10-28T19:24:31.866755+00:00",
+  "primary_protocol_unchanged": true,
+  "frozen_primary_inferential_endpoints": 23,
+  "frozen_primary_Bonferroni_M": 23,
+  "additional_lower_ranked_mechanism_preflights": 5,
+  "final_conservative_Bonferroni_M": 28,
+  "family_alpha": 0.05,
+  "final_claim_rule": "Use min(1,28*raw_p)<.05 for every final significance claim. Retain frozen23-way values alongside it. No new p-value endpoints, changed source/null count/statistic, or relaxed criterion. Five added idea preflights are charged conservatively even though they reuse existing endpoints.",
+  "timing_disclosure": "The supplemental mechanism scope was frozen before preflight calculation and before the block-null p-values were evaluated. This correction receipt follows the first Stage1block-null p-value inspection. It only removes possible discoveries: threshold narrows from.05/23to.05/28. The frozen23-way extra-count result is marginal (.0491303), and the final28-way result fails (.0598108).",
+  "verification_controls": "Unit/correctness/position-proof controls supply no distinct statistical hypotheses; they are not additional research endpoints. All15catalog ideas are represented by the23primary endpoints plus5supplemental constructive preflights."
+}

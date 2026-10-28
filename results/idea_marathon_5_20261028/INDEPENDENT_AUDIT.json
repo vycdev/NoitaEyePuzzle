@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "utc": "2026-10-28T19:29:17.772145+00:00",
+  "independent_groupoid_packets": 45,
+  "null_multiset_and_no_double_controls": 8,
+  "physical_packets": 36,
+  "physical_characters": 36972,
+  "eyes": {
+    "timed_closures": 69,
+    "timed_closures_ge24": 37,
+    "timed_label_agreements": 1365,
+    "timed_label_failures": 0,
+    "off_time_agreements": 17,
+    "off_time_failures": 59,
+    "cycle_identity_agreements": 1382,
+    "cycle_identity_failures": 22,
+    "simple_composable_chains": 120,
+    "zero_offset_elementary_relations": 69
+  },
+  "position_graph_eyes": {
+    "position_vertices": 363,
+    "unique_position_edges": 365,
+    "passage_position_edges": 515,
+    "duplicate_position_edges": 150,
+    "nontrivial_components": 111,
+    "forest_edges": 252,
+    "fundamental_cycles": 113,
+    "cycle_failures": 0,
+    "arc_label_checks": 515,
+    "arc_label_failures": 0,
+    "reachable_ordered_distinct_endpoint_pairs": 964,
+    "max_component_size": 5
+  },
+  "historical_triangle": {
+    "overlap_positions": 30,
+    "distinct_label_agreements": 25,
+    "failures": 0
+  },
+  "rows": [
+    {
+      "suite": "eyes frozen statistics",
+      "counts": {
+        "timed_closures": 69,
+        "timed_closures_ge24": 37,
+        "timed_label_agreements": 1365,
+        "timed_label_failures": 0,
+        "off_time_agreements": 17,
+        "off_time_failures": 59,
+        "cycle_identity_agreements": 1382,
+        "cycle_identity_failures": 22,
+        "simple_composable_chains": 120,
+        "zero_offset_elementary_relations": 69
+      },
+      "relations": 69
+    },
+    {
+      "suite": "null i",
+      "packets": 4
+    },
+    {
+      "suite": "null ii",
+      "packets": 4
+    },
+    {
+      "suite": "cycle83_swap1_100",
+      "packets": 18
+    },
+    {
+      "suite": "nonabelian_letter_permutations",
+      "packets": 18
+    }
+  ],
+  "method": "Vertex permutations/edge products independently enumerate elementary cycles/simple chains; card-to-slot physical actions independently replay supplied keys. No Eye key or text fitting."
+}

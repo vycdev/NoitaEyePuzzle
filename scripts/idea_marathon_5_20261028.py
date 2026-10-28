@@ -1,0 +1,71 @@
+"""Freeze, monotonic checkpoints and reporting for the fifth idea marathon."""
+from pathlib import Path
+import datetime as dt, hashlib, json, time, sys
+ROOT=Path(__file__).resolve().parents[1]
+OUT=ROOT/'results/idea_marathon_5_20261028'
+START='2026-10-28T18:38:50+00:00'
+def read(p): return json.loads(Path(p).read_text())
+def put(p,x):
+    with Path(p).open('x',encoding='utf8') as f: json.dump(x,f,ensure_ascii=False,indent=2);f.write('\n')
+def pin(p):
+    b=(ROOT/p).read_bytes();return {'path':p,'bytes':len(b),'sha256':hashlib.sha256(b).hexdigest()}
+def clock(stage):
+    p=OUT/'CLOCK_BASE.json'
+    if not p.exists():
+        now=dt.datetime.now(dt.timezone.utc)
+        put(p,{'start_utc':START,'anchor_monotonic_ns':time.monotonic_ns(),'charged_before_anchor_s':(now-dt.datetime.fromisoformat(START)).total_seconds(),'cap_s':10800})
+    b=read(p);e=b['charged_before_anchor_s']+(time.monotonic_ns()-b['anchor_monotonic_ns'])/1e9
+    row={'utc':dt.datetime.now(dt.timezone.utc).isoformat(),'stage':stage,'elapsed_awake_s':e,'remaining_s':10800-e}
+    with (OUT/'CLOCK.jsonl').open('a') as f:f.write(json.dumps(row)+'\n')
+    if e>=10800:raise TimeoutError('three-hour measured awake cap')
+    return row
+BOOKS=[('en',1400,'results/near_class_replication_20261025/generated/sources/pg1400.txt'),('en',1342,'results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt'),('en',5186,'data/reference_texts/kalevala_english_pg5186.txt'),('fi',11940,'results/near_class_replication_20261025/generated/sources/pg11940.txt'),('fi',13691,'results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt'),('fi',13920,'results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt'),('fi',36190,'results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt'),('fi',7000,'data/reference_texts/kalevala_finnish_pg7000.txt'),('fi',45046,'data/raw/gutenberg_45046_finnish.txt')]
+# Five new role formulations, compared with all four prior marathon reports.
+CATALOG=[
+('S1','algebraic topologist','Extra passages and multi-offset clusters exceed structure-preserving chance.',False,1,'Frozen detector, extras/strength5/max distinct offsets, two null families.'),
+('S2','algebraic topologist','Window maps form a coherent partial groupoid beyond forced timed overlaps.',True,2,'All simple composable chains and elementary cycles; timed and off-overlap agreement.'),
+('R1','rotor-machine conservator','A hidden stepping cadence puts multiple offsets in one residue class.',True,3,'Maximum distinct-offset residue occupancy over every pair and moduli2..16.'),
+('R2','grammar-compression theorist','The extras carry repeat constraints beyond the protected A-E blocks.',False,4,'Count unique repeat links with at least one position outside all A-E locks.'),
+('R3','microcode archivist','Same-offset charts require state-dependent table switches.',True,5,'Number of disagreeing common-domain arrows between same-pair/same-offset passages.'),
+('R4','automated card-sorter engineer','Distinct context actions produce fresh noncommuting relations.',False,6,'All18-map defined commutator failures, excluding pairs of two exact A-E maps.'),
+('R5','rotor-machine conservator','Short closed orbits obstruct a simple affine rotor transition.',True,7,'Total fully observed1..4 cycles in extra partial maps, compared with block null.'),
+('R6','algebraic topologist','Offset sets have repeated additive differences, as repeated motifs do.',True,8,'Sum over pair offset sets of choose(number of pairs sharing a difference,2).'),
+('R7','grammar-compression theorist','A reusable map dictionary compresses separate passages.',True,9,'Sum choose(multiplicity,2) of exact oriented label arrows across distinct extras.'),
+('R8','automated card-sorter engineer','A context chart encoder explains noncommuting consistent maps and multiple offsets.',True,10,'Tiny supplied-chart encoder plus count of extra-map reusable common-domain agreements.'),
+('U1','microcode archivist','A finite context register selects transition tables at word boundaries.',True,11,'Unrun candidate: supplied-key table encoder and boundary-localized chart switching.'),
+('U2','rotor-machine conservator','An irregular odometer gives a context-dependent Schreier action.',True,12,'Unrun candidate: supplied-key odometer versus constant rotor, exact passage sampling.'),
+('U3','grammar-compression theorist','A grammar dictionary copies the same source motif to several locations.',False,13,'Unrun candidate: repeated-template source prior, matched copy-count and opening controls.'),
+('U4','automated card-sorter engineer','A small stack of packet reversals creates context charts.',False,14,'Unrun candidate: fixed supplied-key packet stack simulator, no Eye parameter fit.'),
+('U5','microcode archivist','A transition-table interpreter emits universal no-double state codes.',True,15,'Unrun candidate: reversible fixed-slot table interpreter versus independent-letter permutations.')]
+def freeze():
+    c=clock('stage0 before freeze');assert c['elapsed_awake_s']<1800
+    rows=[dict(id=i,persona=p,hypothesis=h,new_in_scoped_ledger=n,rank=r,test=t) for i,p,h,n,r,t in CATALOG]
+    put(OUT/'CATALOG.json',{'ideas':rows,'count':len(rows),'new_count':sum(x['new_in_scoped_ledger'] for x in rows),'novelty':'Scoped method novelty after reading four prior marathon reports and targeted IDEAS/map search; no worldwide novelty claim. R2 extends the marathon3 conditional repeat-link diagnosis; R4 extends F3. Personas are reasoning roles, not subagents. All prior results preserved.'})
+    paths=['AGENTS.md','notes/IDEAS.md','data/research-map.json','notes/RAPID_FIRE_MARATHON_20261025.md','notes/RAPID_FIRE_MARATHON_2_20261025.md','notes/RAPID_FIRE_MARATHON_3_20261027.md','notes/IDEA_MARATHON_4_20261027.md','notes/ISOMORPH_SELECTION_MATCHED_20261028.md','notes/FAMILY_DISCRIMINATION_R2_20261028.md','notes/ISOMORPH_SIGMA_DECK_MOVES_20261024.md','scripts/isomorph_selection_matched_20261028.cjs','scripts/family_discrimination_20261027.cjs','scripts/near_class_hybrid_20261025.cjs','scripts/related_text_models_20261025.cjs','scripts/anomaly_scan_20261025.cjs','scripts/idea_marathon_5_20261028.py']
+    P={'created_utc':c['utc'],'start_utc':START,'cap_awake_s':10800,'stage0_cap_s':1800,'research_stop_remaining_s':1800,'tier':1,'seed':202610281838,
+    'detector':'Import scripts/isomorph_selection_matched_20261028.cjs.detect unchanged. Full ordered pairs/all offsets; c0 excluded; prior-prefix trimming; maximal length>=24, strength>=3 and literal equalities<=25%. Use i<j canonical passages. Compare exact replay18 and expectedA-E5, stop on discrepancy. No new Eye statistic before this protocol hash.',
+    'N':{'null_i':16384,'null_ii':16384,'cycle83_swap1_100':4096,'nonabelian_letter_permutations':4096},
+    'openings':'Freeze positions0 through longest opening inclusive in every message, thereby preserving all forks and all36 exact pair LCPs; S0 longest opening24 also fixed. All messages c1 lengths as prior. Verify each packet exact multiset/no doubles/opening tree.',
+    'null_i':'Independently uniform random permutations of each unprotected per-message multiset; reject complete body until no adjacent equal symbols, max100000 attempts/message. Preserve fixed opening including fork. No isomorph locks.',
+    'null_ii':'Protect union of exact A-E position blocks plus openings. A-E undergo ONE common bijection P of83 symbols at block positions, so every map is conjugated consistently, including overlaps. Draw P by4096 symmetric random output-label transposition proposals from identity, accepting exactly when protected block demand plus fixed opening demand is <= exact original count for every symbol in every message. This is an independent finite constrained-chain generative null per replicate, NOT a uniform/exact conditional sample claim. Then shuffle residual exact per-message counts uniformly, reject complete body until no doubles, cap100000 attempts/message. Reject P proposals producing fixed-fixed boundary doubles. Audit diversity and compare eight independent proposal-count chains on synthetic controls; no data-dependent retuning. No packet replacement after failure; report any failure and lose confirmatory status. Identity is legal and is a consistent relabeling, but report how many block positions actually change.',
+    'counts':'All p-values use all completed fixed-count draws; cap/failure means unavailable rather than an altered N. Inclusive upper add-one p=(1+number null>=observed)/(N+1). No two-sided, minimum-tail or adaptive endpoint selection.',
+    'tests':{'S1':['extra passages: total canonical minus exact A-E hits (>=13 target supplied historically)','extra passages strength>=5','largest number of DISTINCT offsets for any ONE unordered message pair, including A-E; W1/E2 supplied historically4. Also report fixed W1/E2 count descriptively, but p uses global maximum for selection.'],
+    'S2':['timed relation closure count on at least1 aligned position','off-timed-label closure AGREEMENT count','zero-net-offset elementary cycle identity AGREEMENT count'],
+    'rapid':{i:t for i,p,h,n,r,t in CATALOG if i.startswith('R')},
+    'comparators':'S1 three endpoints under each of i,ii =6 hypotheses. S2 three endpoints under ii and both planted laws =9. Eight rapid endpoints under ii =8. Total23 fixed hypotheses. Diagnostic histograms, support counts, within-family quantiles, mechanism controls and repeat controls are not new p-value endpoints.'},
+    'multiplicity':{'family_alpha':0.05,'Bonferroni_M':23,'rule':'Corrected=min(1,23*p); survives iff corrected<.05. M remains23 if any planned test not run. All actual numerical significance tests included; no extra uncounted p-values. A surviving reused-data screen is a lead, not proof, family identification or Tier2.'},
+    'groupoid':'Edges are detected partial label bijections with interval translations, plus inverse edges. A composable timed chain requires nonempty intersection of translated edge source intervals. Enumerate EVERY simple message path (no repeated node) and elementary return cycle (only endpoint repeats) length2..9, keep reverse-equivalence representative. Nonzero-net-offset returns are shifted paths, not identity cycles. Compare each simple chain with every direct edge of equal total offset and overlapping interval; canonicalize relation by its edge-ID cycle modulo cyclic rotation/inverse to avoid duplicates. Report all lengths>=1 and subset>=24. Compare full composed partial map with direct map: on timed-overlap labels equality is forced by observed positions; on other common-domain labels report agreement/failure separately. Report every elementary zero-offset cycle, identity on timed labels and other labels. Infinite walks are not enumerable: this is an explicit finite elementary-generator scope, not all arbitrary-length walks. Trivial inverse backtracks recorded separately. Failure on off-time extensions is NOT a failure of timed groupoid closure.',
+    'source':{'books':[{'language':l,'book':n,**pin(p)} for l,n,p in BOOKS],'normalization':'Uppercase EN A-Z plus space / FI A-Z ÄÖÅ plus space; replace other runs by space, collapse spaces. Strip Gutenberg header/footer when recognizable. No cross-book window. Trial book cycles through9 pins for each law, same public source draw across contrasting laws to pair comparisons. Each normalized natural base is200characters, copied into9 variants, with independent12% uniform character substitution after each longest opening; exact published prefix tree built by assigning distinct branch letters to source-prefix equivalence classes at each fork, before edits. This is an explicit edited natural source prior; not the unchanged corpus-root law of round2. All nine books used, no missing-sixteen-book prerequisite.',
+    'laws':'cycle83_swap1_100 uses unchanged family_discrimination_20261027.key/encode. nonabelian_letter_permutations uses unchanged related_text_models.key(full_xgak)/encode, independent letter-dependent permutations with no doubles. Fresh supplied keys; no key search. Verify decrypts and no doubles/opening tree for all packets; independently physical-replay first2perbook/law. Apply frozen detector and same statistics; no conditioning on passage count. Report zero-opportunity denominators plainly.'},
+    'mechanisms':'Tiny supplied-key context-chart, table-selected and rotor/affine examples only. A chart output is g_context(source-token), partial map g_target o inverse(g_source); noncommutation is compatible with chain consistency. Copy a no-double source motif into multiple windows at different offsets. Demonstrate on fresh synthetic labels; do not assign a chart/key/plaintext to Eyes.',
+    'prior_exposure':'All nine messages and A-E maps, iteration58 eighteen windows, prior F3 noncommutation and timed triangle already exposed. Tests are retrospective frozen screens, not held-out Eye predictions.',
+    'safety':'No Eye key/plaintext fit, decoding, language score, recovery or gate credit. If readable Eye text appears stop and report Tier2 candidate. No private fixture/historical answers/scratch search/game/login/contact/external research post/settings/power logs/other-process action. One compute worker, V8 pool1; <=6threads, no subagents. All new temp/cache/bulk repository-local generated. Preserve dirty earlier work and AGENTS. Publication authorized.',
+    'input_allowlist':paths+['data/derived/messages.json','results/isomorph_selection_matched_20261028/DETECTOR_REPLAY.json']+[p for _,_,p in BOOKS],
+    'pins':[pin(p) for p in paths],'catalog':pin('results/idea_marathon_5_20261028/CATALOG.json'),'stage0_clock':c}
+    put(OUT/'PROTOCOL.json',P)
+    put(OUT/'FREEZE.json',{'utc':dt.datetime.now(dt.timezone.utc).isoformat(),'protocol_sha256':pin('results/idea_marathon_5_20261028/PROTOCOL.json')['sha256'],'detector_sha256':pin('scripts/isomorph_selection_matched_20261028.cjs')['sha256'],'new_eye_statistics_before_freeze':0})
+    print(json.dumps(read(OUT/'FREEZE.json')));print(json.dumps(clock('stage0 frozen checkpoint')))
+if __name__=='__main__':
+    if sys.argv[1]=='freeze':freeze()
+    elif sys.argv[1]=='clock':print(json.dumps(clock(' '.join(sys.argv[2:]))))
+    else:raise ValueError('command')

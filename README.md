@@ -1,6 +1,6 @@
 # Noita Eye Messages
 
-**Unsolved; round 2 family discrimination leaves 8 formal leaders and fails its power target.** The [October28 comparison](notes/FAMILY_DISCRIMINATION_R2_20261028.md) uses 18,432 plants and 18,432 matched nulls under five predeclared measurements. Joint known-law discrimination is 7/18; the generic control failed. Ranks are conditional source-prior checks, not cipher probabilities. No readable Eye text, key fit or recovery-gate credit. The [earlier crib study](notes/ANCHOR_SITE_CRIB_FEASIBILITY_20261028.md) still needs long correct cribs; no opening-only attack is ready. F3 selection mismatch prevents a validated solver-family preference. Next: selection-matched synthetic discrimination.
+**Unsolved; the four-offset passage cluster survives matched-null correction, with no readable text or key recovered.** [Idea marathon 5](notes/IDEA_MARATHON_5_20261028.md) considered 15 ideas (nine new after one alias correction), using 16,384 shuffles per null family and 4,096 plants per contrasting law. The W1→E2 cluster has raw p=0.0000610 under both nulls and final 28-way corrected p=0.001709; the 13-extra count fails the block-null correction (0.05981). All 69 timed closures are positional identities, while context-chart encoders demonstrate several possible noncommuting mechanisms. Next: validate the cluster with a certified conditional block sampler; the [earlier round 2 family ranking](notes/FAMILY_DISCRIMINATION_R2_20261028.md) remains uninformative because its power/control checks failed.
 
 ## Earlier October27 ring assignment study
 
