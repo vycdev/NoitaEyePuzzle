@@ -1,0 +1,104 @@
+{
+  "clock": {
+    "stage": "Preservation and merged-row checks pass",
+    "utc": "2026-10-28T17:49:36.471776+00:00",
+    "elapsed_s": 2771.460793374921,
+    "remaining_s": 11628.539206625079
+  },
+  "frozen_sources": [
+    {
+      "protocol": "PARTIAL_PROTOCOL.json",
+      "original_path": "scripts/anchor_site_crib_solver_20261028.cpp",
+      "snapshot": {
+        "path": "results/anchor_site_crib_feasibility_20261028/generated/frozen/anchor_site_crib_solver_20261028.cpp",
+        "bytes": 9332,
+        "sha256": "8eaf1f820599022f0182685f1ba6e9891e174761e9144b89f6ac12efab5e8743"
+      },
+      "status": "PASS"
+    },
+    {
+      "protocol": "PARTIAL_PROTOCOL.json",
+      "original_path": "scripts/anchor_site_recovery_20261027.cpp",
+      "snapshot": {
+        "path": "results/anchor_site_crib_feasibility_20261028/generated/frozen/anchor_site_recovery_20261027.cpp",
+        "bytes": 8344,
+        "sha256": "251c9b67c88d3f95116b309f1082d8fd0a89be4c73af030eddf613ea5f4dbd78"
+      },
+      "status": "PASS"
+    },
+    {
+      "protocol": "PARTIAL_PROTOCOL.json",
+      "original_path": "scripts/anchor_site_crib_data_20261028.cjs",
+      "snapshot": {
+        "path": "results/anchor_site_crib_feasibility_20261028/generated/frozen/anchor_site_crib_data_20261028.cjs",
+        "bytes": 3761,
+        "sha256": "da26cd345b5b846f0a859bd7c524c601bfb83709107a5e753773865039605ced"
+      },
+      "status": "PASS"
+    },
+    {
+      "protocol": "PARTIAL_PROTOCOL.json",
+      "original_path": "scripts/anchor_site_crib_run_20261028.py",
+      "snapshot": {
+        "path": "results/anchor_site_crib_feasibility_20261028/generated/frozen/anchor_site_crib_run_20261028.py",
+        "bytes": 2800,
+        "sha256": "8e5d5ea9676851389698b50fc32ba1756762b6d9cc6b37d8c72dda18d3e007bd"
+      },
+      "status": "PASS"
+    },
+    {
+      "protocol": "PARTIAL_PROTOCOL.json",
+      "original_path": "scripts/anchor_site_crib_audit_20261028.py",
+      "snapshot": {
+        "path": "results/anchor_site_crib_feasibility_20261028/generated/frozen/anchor_site_crib_audit_20261028.py",
+        "bytes": 4296,
+        "sha256": "f4cee5c9cb0edb14fab906bb7a61b07c6e493fffd47dd5a6323cd5b18274f094"
+      },
+      "status": "PASS"
+    },
+    {
+      "protocol": "WRONG_PROTOCOL.json",
+      "original_path": "scripts/anchor_site_crib_exact_20261028.py",
+      "snapshot": {
+        "path": "results/anchor_site_crib_feasibility_20261028/generated/frozen/anchor_site_crib_exact_20261028.py",
+        "bytes": 4461,
+        "sha256": "ca696b650a695b596428e1905647e131bdad9807980378eb8ccabbd0b4befe38"
+      },
+      "status": "PASS"
+    },
+    {
+      "protocol": "WRONG_PROTOCOL.json",
+      "original_path": "scripts/anchor_site_crib_exact_controls_20261028.py",
+      "snapshot": {
+        "path": "results/anchor_site_crib_feasibility_20261028/generated/frozen/anchor_site_crib_exact_controls_20261028.py",
+        "bytes": 2150,
+        "sha256": "1881c63a2a30692d43c07936dd56d8ce401d32651833c9c7b83345c23f5ac630"
+      },
+      "status": "PASS"
+    },
+    {
+      "protocol": "WRONG_PROTOCOL.json",
+      "original_path": "scripts/anchor_site_crib_wrong_20261028.py",
+      "snapshot": {
+        "path": "results/anchor_site_crib_feasibility_20261028/generated/frozen/anchor_site_crib_wrong_20261028.py",
+        "bytes": 3018,
+        "sha256": "6ea22512b02222d78deace083c94d33fda4462d1500d494c92be9dfaba26183f"
+      },
+      "status": "PASS"
+    }
+  ],
+  "native_binary_unchanged": true,
+  "historical_input_and_AGENTS_diffs": "none",
+  "merged_row_checks": [
+    {
+      "source": "notes/pending/anchor_IDEAS_ROWS.md",
+      "table_lines_preserved": 8
+    },
+    {
+      "source": "notes/pending/anchorlit_IDEAS_ROWS.md",
+      "table_lines_preserved": 4
+    }
+  ],
+  "remaining_pending_rows": 0,
+  "notes": "Wrong-protocol Python snapshots reconstructed by removing only the documented bytecode-disable prefix, then verified byte-for-byte against their frozen SHA256 before archival. Current output-override/controller changes preserve the selected native solver and all outputs."
+}

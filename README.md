@@ -1,5 +1,9 @@
 # Noita Eye Messages
 
+**Unsolved; long correct cribs recover synthetic anchor-site texts, but an opening-guess attack is not ready.** The [October 28 crib study](notes/ANCHOR_SITE_CRIB_FEASIBILITY_20261028.md) recovers at least 98% with certified ciphertext equivalence in 8/8 fresh cases at both 64 and 96 known characters per body, and 0/8 with shared openings or 32. Exact checks reject 3/8 wrong openings and 7/8 at 32 characters; three wrong openings still have legal prefix fits. No Eye input was accessed and no gate is ready. The active owner gate requires 98% plus proven equivalence and clean matched nulls. Next proposed task: compact repeat-card constraints for unknown suffix letters. The loop now runs on the owner's Mac mini; family discrimination round 2 remains queued.
+
+## Earlier October27 ring assignment study
+
 **Unsolved; the ring assignment method is not gate-ready.** The [assignment report](notes/RING_ASSIGNMENT_SOLVER_20261027.md) tests exact Hungarian coordinate assignment, independent-cycle bank optimization and language-aware swap search on fresh simulations. Full coverage can admit different legal token sequences; supplied-coordinate joint naming recovers 0/8 exact texts. Bank-supplied and entirely unknown assignment recover 0/8 and 0/8 coordinate maps. The unknown pipeline recovers 0/8 exact plaintexts; matched random/multi-cycle controls give no recovery authorization. No Eye input was read, hashed or fitted and no gate was drafted/run. Next proposed task: test source/key-prior identifiability of full-coverage token sequences with coordinates and readers supplied.
 
 ## Earlier October27 progressive decomposition

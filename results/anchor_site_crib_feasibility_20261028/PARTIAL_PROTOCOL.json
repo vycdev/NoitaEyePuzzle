@@ -1,0 +1,57 @@
+{
+  "clock": {
+    "stage": "Freeze before eight fresh partial-crib plants",
+    "utc": "2026-10-28T17:13:23.149286+00:00",
+    "elapsed_s": 598.1471077919705,
+    "remaining_s": 13801.85289220803
+  },
+  "cases": 8,
+  "languages": "4 EN + 4 FI",
+  "seed": 202610281703,
+  "levels": [
+    "opening",
+    32,
+    64,
+    96
+  ],
+  "seconds_per_case": 180,
+  "workers": 4,
+  "model": "emit; advance1 modulo83; site-attached swap read[a]+1 with dest[a]; independent read bank, dest outside bank and not read[a]+1; reset each body;phi0=0 only for component diagnostics",
+  "source": "same all-template character/.12 source; public Gutenberg1400/11940; exact nine lengths and36 pair opening tree; fresh seeds; limited natural roots4EN/1FI",
+  "selection": "15% time up to5s coordinate initializations; known-prefix physical repair until55% time; full coverage latent-bank search if needed; exact DFS completion of remaining initial-card assignments at consistent keys; legal full trajectories only; fixed first200k-corpus fourgram score log(count+.05); single-destination alternatives and unanchored-name exchanges",
+  "success": ">=1007/1027 correct characters plus independently legal key and exact full9-body reencryption of candidate and plant. Timeouts fail recovery and remain UNKNOWN for feasibility. No unique-plaintext assumption.",
+  "counts": "Report certified lower bounds, exact conditional counts where exhausted, and UNKNOWN global counts. Do not report repeated heuristic solutions as exhaustive counts or component agreement as forced entries.",
+  "development": "2 distinct fresh dev cases; full/96/64 each2/2exact;opening/32each0/2 complete at60s. Fresh cohort not yet generated. Not an owner recovery gate.",
+  "scripts": [
+    {
+      "path": "scripts/anchor_site_crib_solver_20261028.cpp",
+      "bytes": 9332,
+      "sha256": "8eaf1f820599022f0182685f1ba6e9891e174761e9144b89f6ac12efab5e8743"
+    },
+    {
+      "path": "scripts/anchor_site_recovery_20261027.cpp",
+      "bytes": 8344,
+      "sha256": "251c9b67c88d3f95116b309f1082d8fd0a89be4c73af030eddf613ea5f4dbd78"
+    },
+    {
+      "path": "scripts/anchor_site_crib_data_20261028.cjs",
+      "bytes": 3761,
+      "sha256": "da26cd345b5b846f0a859bd7c524c601bfb83709107a5e753773865039605ced"
+    },
+    {
+      "path": "scripts/anchor_site_crib_run_20261028.py",
+      "bytes": 2800,
+      "sha256": "8e5d5ea9676851389698b50fc32ba1756762b6d9cc6b37d8c72dda18d3e007bd"
+    },
+    {
+      "path": "scripts/anchor_site_crib_audit_20261028.py",
+      "bytes": 4296,
+      "sha256": "f4cee5c9cb0edb14fab906bb7a61b07c6e493fffd47dd5a6323cd5b18274f094"
+    }
+  ],
+  "binary": {
+    "path": "results/anchor_site_crib_feasibility_20261028/generated/solver",
+    "bytes": 97816,
+    "sha256": "33e833d0dd1f034b8369f826d6e5e73bcc2ea6f780f2bafabd4b4b202d394e3e"
+  }
+}

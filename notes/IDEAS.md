@@ -1,3 +1,67 @@
+On October 28, the autonomous research loop moved to the owner's Mac mini, and the interrupted second family-comparison study remains queued.
+With 64 or 96 correct starting characters supplied for every message, all eight fresh synthetic cases recovered more than 99 percent of the text, while shared openings and 32 characters recovered none.
+Exact checks rejected three of eight wrong openings and seven of eight wrong 32-character guesses, but three wrong openings still fitted their known prefixes.
+Recognizable English and Finnish appeared only in synthetic continuations, and no Eye input was read, hashed or fitted.
+A recovery gate is not ready, and the next proposed task is to derive smaller repeat-card constraints for the unknown endings.
+
+## Anchor-site crib feasibility — October 28, 2026
+
+Owner/orchestrator Tier1 on the Mac mini; start2026-10-28T17:03:25UTC; four-hour monotonic awake cap includes closeout. One executor, no subagents, at most4native+1single-worker CP process. Fresh4EN4FI use the exact nine body lengths/opening tree and the frozen anchor_site/all-template char/.12 source. The same8plants are tested at4levels; these are32runs, not32independent plants. [Full report](ANCHOR_SITE_CRIB_FEASIBILITY_20261028.md), [summary](../results/anchor_site_crib_feasibility_20261028/SUMMARY.json), [protocol](../results/anchor_site_crib_feasibility_20261028/PARTIAL_PROTOCOL.json).
+
+| Hypothesis / expected observation | Test and numerical result | Tier1 outcome |
+| --- | --- | --- |
+| Shared openings identify enough of an anchor key to extend all messages. | 151known characters/42distinct prefix events;8/8prefix fits but0/8complete,0/8≥98%,180s/case. Exact latent-letter companion0/8at60s. | **UNCLEAR:** capped recovery UNKNOWN; no family exclusion or gate credit. |
+| 32known characters per body suffice for full extension. | 288known/179distinct prefix events;0/8complete/≥98%/exact,180s/case;3/8complete prefix consistency only. | **UNCLEAR:** prefix compatibility supplies no full recovery. |
+| 64known characters per body permit a legal high-accuracy continuation. | 576known;8/8≥98%+equivalence (EN4/4,FI4/4),2/8exact;99.5983%characters,2.905–99.384s. Selected deck664/664,read215/228,dest206/228planted agreement after rotation normalization. | **UNCLEAR:** synthetic prerequisite with a correct long crib passes; no usable guessing method or Eye SIGNAL. |
+| 96known characters per body improve the same recovery. | 864known;8/8≥98%+equivalence (EN4/4,FI4/4),4/8exact;99.9026%characters,3.558–41.799s. Deck664/664,read223/228,dest215/228agreement. All16long outputs/16,432characters independently re-encrypt. | **UNCLEAR:** correct-crib calibration; no owner gate. |
+| Short cribs uniquely fix key entries/plaintext. | Post-answer43,716local full-key tests plus naming/unused-destination orbits. Opening plaintext lower bounds3,628,800–87,178,291,200per case;32bounds6–39,916,800;64bounds1–30;96bounds1–27. Global counts/forced entries UNKNOWN;1is no uniqueness proof. | **NOTHING for witnessed uniqueness claims; UNCLEAR globally.** Component agreement is not forced-entry certification. |
+| Plausible wrong natural cribs can be rejected cheaply. | Separate-book exact-tree8guesses: openings3UNSAT/3prefixSAT/2UNKNOWN at30s;327UNSAT/1UNKNOWN. Longer guesses inherit7short-prefix contradictions. Same180sfull pipeline0/8accepts,8UNKNOWN. | **UNCLEAR:** prefix false fits persist; no population false-accept claim. |
+| The crib route now supports a frozen owner gate. | Full opening cost.00556guesses/worker/s (.0222/s at4workers);100,000capped guesses52.1four-worker days. First tested success needs576correct known characters; no natural candidate generator/matched recovery-null suite validated. | **NOT READY:** no gate drafted/frozen/run, zero gate credit or actual-input authorization. |
+
+The active owner rule is98%plus certified ciphertext equivalence with exact all-message reencryption and clean matched nulls; proved unique plaintexts still require exact recovery. Two full-size fixed-key latent controls and two reset-contradiction controls pass;79saved local alternative-witness checks and16normalized selected-key checks pass. No private fixture/historical Eye answer, game/saves/login/contact/external research post, unrelated-process action, persistent settings or power/event logs. Initial task bytecode-cache and inherited compiler-temp issues are disclosed and corrected for reproduction; all named research outputs stay repository-local. Historical AGENTS/source/receipt bytes are preserved. Original Git metadata is sandbox-read-only; delivery uses an isolated repository-local publication checkout when available. Suppression counter remains retired.
+
+**NEXT:** Derive and test compact repeat-card constraints for unknown suffix letters on fresh anchor_site plants. New direction required; not started here. The interrupted family-discrimination round2 remains queued, not abandoned.
+
+## Integrated anchor side-run ledger — October 28, 2026
+
+The following side-run closing language is historical; its pending integration is now complete and its NEXT line is not a new authorization.
+
+Historical side-run closing summary — October 27, 2026
+
+The fixed reader-anchored ring equation and physical known-plaintext recovery work: the final frozen fresh cohort is 8/8 with reads supplied and 8/8 with no key component supplied, while exact alternative plaintexts beyond global renaming exist in 7/8 cases. Ciphertext-only recovery is 0/8, its controls give no useful separation, and no gate protocol is ready; the next proposed synthetic task is to recover the initial deck with both banks supplied.
+
+| Date / Tier | Hypothesis | Test and numerical result | Outcome |
+| --- | --- | --- | --- |
+| 2026-10-27 / Tier1 | Fixed reader anchoring creates a repeat-gap equation | 32 plants/32,864 characters;10,997 clean gaps satisfy x_b−z_a=g−1;4,002 displaced,16 accidental fits | UNCLEAR: exact synthetic mechanism verified, no Eye SIGNAL |
+| 2026-10-27 / Tier1 | Known plaintext plus supplied reads identifies a legal decoder | Fresh4EN+4FI:8/8 exact,0.026–0.058s; all9 bodies re-encrypt | UNCLEAR: prerequisite passes; original entries need not be unique |
+| 2026-10-27 / Tier1 | Known plaintext with no key components recovers the physical model | Initial frozen cohort7/8 at120s; revised portable fresh4EN+4FI8/8 at5.305–7.047s,180s caps | UNCLEAR: prerequisite passes; first failure preserved |
+| 2026-10-27 / Tier1 | Ciphertexts uniquely identify named plaintext in anchor_site | 44,017 exact local alternative keys;7/8 have non-renaming witnesses changing1–6/1027; all8 have full-name permutation witnesses | NOTHING for model-only uniqueness in those witnessed cases; no universal exclusion |
+| 2026-10-27 / Tier1 | True unnamed tokens can be named by the frozen fourgram scorer | Development8 cases:0/8 exact,98.32% characters,10s/case | UNCLEAR: rare-name limitation, no gate credit |
+| 2026-10-27 / Tier1 | Joint ciphertext-only two-bank/initial-deck recovery | Fresh4EN+4FI:0/8 complete,0/8 exact;180s/case;8 no-double+8 generic-anchor+8 free-cycle controls, overlapping coverage | UNCLEAR: bounded recovery UNKNOWN, no useful null separation, no gate draft |
+
+[Full report](ANCHOR_SITE_RECOVERY_20261027.md) and [compact receipts](../results/anchor_site_recovery_20261027/CIPHER_AUDIT.json). Shared research-map and ledger integration belongs to the orchestrator. No Eye input access, fitted Eye key, readable Eye output, new SIGNAL, Tier2 or gate credit; suppression counter stays retired.
+
+NEXT: Recover the initial deck from ciphertext on fresh anchor_site plants with both read and destination banks supplied. New direction required; not started.
+
+
+## Integrated anchorlit side-run ledger — October 28, 2026
+
+We tried simple card-ring rules using ordered decks, earlier lore keywords, letter-number read positions, fixed destinations, and a single extension using perfectly shuffled starting decks. Sixteen fresh English and Finnish control texts were recovered exactly in first place, but none of the Eye messages decoded completely or produced sustained readable text, with a longest valid prefix of eighteen characters.
+
+| Hypothesis | Expected observation and test | Tier 1 result and numerical line |
+| --- | --- | --- |
+| The fixed reader-anchored single-83-cycle rule uses natural literal initial decks, arithmetic letter sites and simple destinations. | Declare the complete finite menu before Eye access; require random English/Finnish plants at rank 1, then deterministic invalid-site abort and exact re-encryption. | **NOTHING in this menu:** 7,277,293,920 named settings /279,895,920 numeric settings /2,519,063,280 all-nine message trials;0 complete bodies/caps, longest17. Corrected fresh4EN4FI controls8/8exact rank1; initial7/8cut-coordinate bug preserved before Eye access.0 fitted key/gate credit. |
+| The same literal rule starts from one of sixteen simple odd-faro-prepared decks. | One extension declared only after base exhaustion; retain other settings, skip exact base overlaps, require fresh rank-1 plants. | **NOTHING in this menu:** 4,284,355,088 new named settings /164,782,888 numeric settings /1,483,045,992 message trials;39,638,144 exact base overlaps skipped;0 complete bodies/caps, longest18. Fresh4EN4FI controls8/8exact rank1;0 fitted key/gate credit. |
+
+Combined: **11,561,649,008 new named settings**, **444,678,808 numeric settings**, **4,002,109,272 numeric message trials**, zero complete or ≥20-character outputs. Full selected reading:1,040 strings/605 distinct, no sustained Finnish/English. Independent binary accounting:76,315,844 retained rows; separate forward replay:17,034 candidates/329,717 characters with exact first halts for16,941 incomplete candidates. The 5,329 earlier magician/classic banks have no matching full physical action bank under the declared rotation-plus-one-swap comparison; this bounded audit does not classify every historical gauge equivalence. Internal aliases skipped13,625,560,208; exact base-extension duplicates skipped39,638,144.
+
+Owner/orchestrator Tier1, `side/anchorlit`, conservative start2026-10-27 20:39:00UTC, 12,600 measured-awake-second cap. Research/inspection checkpoint21:06:43UTC at1,663.820 charged awake seconds; closeout remains under the same cap. Four native workers, repository-local writes/temp/cache only. No private fixture/historical-answer content, game/saves/login/install/download/contact/external research post/other-process intervention/settings/power or event logs. Initial filename discovery was too broad; immediately narrowed to exact paths, with no private/historical-answer content exposure. Shared AGENTS/README/IDEAS/map untouched; owner exact-plaintext gate unchanged. Report:[ANCHOR_SITE_LITERAL_SWEEP_20261027.md](ANCHOR_SITE_LITERAL_SWEEP_20261027.md); compact receipts:[results/anchor_site_literal_sweep_20261027](../results/anchor_site_literal_sweep_20261027/).
+
+NEXT: Compare this finite literal result with side/anchor's general-model synthetic solver controls before authorizing any fitted Eye recovery. No further task started.
+
+
+## Previous daily summary: October 27 family comparison
+
 On October 27, fresh family comparisons retained 19 of 41 sampled laws, led by sparse single-cycle models; the fixed reader-anchored model offers fewer unknown entries.
 Independent code reproduced all published Eye lag counts and the adjacency ratio; the corrected lag maximum remains nonsignificant and lag 83 remains a weak secondary lead.
 Fresh ring plants also admit many distinct ciphertext-equivalent plaintexts, already documented below; nonuniqueness alone does not prove the exact-plaintext recovery gate impossible.

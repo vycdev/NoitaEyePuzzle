@@ -1,0 +1,23 @@
+{
+  "clock": {
+    "stage": "Gate readiness decision",
+    "utc": "2026-10-28T17:43:18.878158+00:00",
+    "elapsed_s": 2393.8687033329625,
+    "remaining_s": 12006.131296667038
+  },
+  "ready": false,
+  "draft_or_frozen_gate_protocol": false,
+  "gate_run": false,
+  "actual_input_run": false,
+  "gate_credit": 0,
+  "owner_rule": "At least3/4fresh cases per language with >=1007/1027 correct characters, every residual difference ciphertext-equivalent under a legal key, exact9-body reencryption, and no readable matched-null outputs; unique-plaintext models still require exact recovery.",
+  "evidence": "Correct supplied64/96-character cribs pass8/8 each; opening/32recover0/8 each. Long-crib rungs need576/864correct known characters. No tested natural-text candidate generator supplies those long cribs.",
+  "blockers": [
+    "Shared-opening recovery0/4EN and0/4FI within180s",
+    "Full latent exact diagnostic0/8 at60s",
+    "Wrong short prefixes can be physically accepted:3/8SAT,2/8UNKNOWN",
+    "No matched recovery null suite or end-to-end candidate-selection/readability rule has been validated"
+  ],
+  "conditional_task4": "Stages1/2 do not establish a viable guess-and-extend attack, so no gate protocol is drafted/frozen. These Tier1 oracle-crib controls authorize no Eye fit.",
+  "next": "Derive and test compact repeat-card constraints for unknown suffix letters on fresh anchor_site plants."
+}

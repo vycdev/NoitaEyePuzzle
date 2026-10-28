@@ -1,0 +1,46 @@
+{
+  "clock": {
+    "stage": "Freeze wrong-crib comparison before solver access",
+    "utc": "2026-10-28T17:16:47.840457+00:00",
+    "elapsed_s": 802.8371465828968,
+    "remaining_s": 13597.162853417103
+  },
+  "cases": 8,
+  "languages": "4EN+4FI",
+  "levels": [
+    "opening",
+    32,
+    64,
+    96
+  ],
+  "source": "Natural unedited corpus windows with exact shared-opening tree from heldout-for-this-study EN5186 and FI7000; eight draws paired to fresh ciphertexts; not a population claim",
+  "exact_prefix_seconds": 30,
+  "full_pipeline_seconds": 180,
+  "full_pipeline_levels": [
+    "opening"
+  ],
+  "decision": "INFEASIBLE means certified contradiction. OPTIMAL/FEASIBLE in prefix mode means silently accepted prefix only. UNKNOWN is unresolved, never rejection. Full SAT requires independent9-body legal reencryption and crib agreement; readability additionally requires sustained language, not raw fourgram alone.",
+  "notes": "Same full pipeline budget/settings as true opening rung. Longer wrong cribs receive exact prefix-only contradiction checks to locate filtering strength, not a second full recovery campaign.",
+  "exact_sources": [
+    {
+      "path": "scripts/anchor_site_crib_exact_20261028.py",
+      "bytes": 4461,
+      "sha256": "ca696b650a695b596428e1905647e131bdad9807980378eb8ccabbd0b4befe38"
+    },
+    {
+      "path": "scripts/anchor_site_crib_exact_controls_20261028.py",
+      "bytes": 2150,
+      "sha256": "1881c63a2a30692d43c07936dd56d8ce401d32651833c9c7b83345c23f5ac630"
+    },
+    {
+      "path": "scripts/anchor_site_crib_wrong_20261028.py",
+      "bytes": 3018,
+      "sha256": "6ea22512b02222d78deace083c94d33fda4462d1500d494c92be9dfaba26183f"
+    }
+  ],
+  "inputs": {
+    "path": "results/anchor_site_crib_feasibility_20261028/WRONG_INPUTS.json",
+    "bytes": 17210,
+    "sha256": "5c504060277d61d0a28e8f42bd245ec1cf6dd50c3e8e010a4d552cf6fca5ccfd"
+  }
+}
