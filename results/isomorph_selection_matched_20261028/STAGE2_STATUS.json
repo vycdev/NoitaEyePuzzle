@@ -1,0 +1,31 @@
+{
+  "status": "NOT_RUN_BLOCKED_SOURCE_PREREQUISITE",
+  "reason": "The task requires at least16 distinct EN/FI books already pinned in the repository. The targeted prior-pin audit identifies9 (3EN,6FI). No seven further prior pins were supplied or located. Fresh downloads could add books but would not satisfy the requested prior-pinned provenance. Frozen source rule explicitly requires resolving this prerequisite before a compliant main sample. No smaller-source substitute, resampling, or protocol change after Eye replay.",
+  "planned_main_per_law": 4096,
+  "planned_laws_and_controls": 11,
+  "main_generated": 0,
+  "matched_null_generated": 0,
+  "power_generated": 0,
+  "control_power_generated": 0,
+  "distributions_sealed": false,
+  "stage3_executed": false,
+  "stage4_executed": false,
+  "detector_audit_is_not_power": {
+    "utc": "2026-10-28T18:30:45.518Z",
+    "status": "PASS",
+    "random_or_planted_packets": 128,
+    "explicit_relabeled_passages": 32,
+    "independent_oracle": "Brute-force all pair starts; canonical first-occurrence equality patterns; full left/right maximality; no sliding maps reused.",
+    "paired_brute_matches": 128,
+    "label_renaming_packets": 128,
+    "inverse_passage_checks": 576,
+    "scope": "Artificial symbol controls only. This audits detection correctness, not 36-case law power, control discrimination, null false-positive rates, or corpus availability. No Eye input read."
+  },
+  "clock": {
+    "stage": "stage2 prerequisite audit checkpoint; main sample blocked",
+    "utc": "2026-10-28T18:33:38.430480+00:00",
+    "monotonic_ns": 888184637066750,
+    "elapsed_awake_s": 583.428115959,
+    "remaining_s": 13816.571884041
+  }
+}

@@ -8075,6 +8075,44 @@
           "label": "Separate known-law discrimination power"
         }
       ]
+    },
+    {
+      "id": "isomorph-selection-matched",
+      "parent": "stateful",
+      "kind": "test",
+      "status": "inconclusive",
+      "title": "Selection-matched detector re-finds A–E; sixteen-book simulation blocked",
+      "description": "Freeze and replay the historical deterministic isomorph selection before comparing passage algebra under nine laws and two controls.",
+      "entryCondition": "Round2 compared selected Eye windows with fixed synthetic windows; require matched passage selection and at least16previously pinned EN/FI source books.",
+      "rule": "All ordered distinct pairs/offsets in prefix-trimmed tails; maximal bijections length≥24, repeat strength≥3, literal equality≤25%. Freeze4096plants/nulls per law/control and Bonferroni11 before replay.",
+      "observed": "5/5A–E windows exactly re-found,18unoriented passages/13extras;128independent synthetic detector checks pass. Only9prior-pinned books identified.0main/power/null cases generated; all p-values, eye-like rates, discrimination power and null FPR unavailable. No readable text or key fit.",
+      "limits": "Source-blocked and uninformative, not family exclusion, failed0/36power, or observed0%false-positive rate. All extra passages retained; no Stage3features or corrected p-values computed without sealed distributions. No gate credit or new SIGNAL.",
+      "next": "Prepare and pin a public sixteen-book EN/FI source corpus for a newly frozen selection-matched simulation, preserving the completed detector replay.",
+      "revisitWhen": "The sixteen-book source prerequisite is met and a new complete input/protocol freeze precedes simulation and any new target comparison.",
+      "related": [
+        {
+          "id": "family-discrimination-round-two",
+          "label": "Selection mismatch motivating this detector"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "notes/ISOMORPH_SELECTION_MATCHED_20261028.md",
+          "label": "Exact replay, all extra passages and source blockage"
+        },
+        {
+          "path": "results/isomorph_selection_matched_20261028/PROTOCOL.json",
+          "label": "Frozen detector, sample sizes, validation and decision rules"
+        },
+        {
+          "path": "results/isomorph_selection_matched_20261028/DETECTOR_REPLAY.json",
+          "label": "All18passages and5/5exact historical matches"
+        },
+        {
+          "path": "results/isomorph_selection_matched_20261028/SOURCE_AVAILABILITY.json",
+          "label": "Nine identified prior book pins; required sixteen"
+        }
+      ]
     }
   ],
   "historicalSolveCompletionGates": [

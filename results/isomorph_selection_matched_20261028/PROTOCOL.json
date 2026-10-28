@@ -1,0 +1,280 @@
+{
+  "created_utc": "2026-10-28T18:28:03.486426+00:00",
+  "start_utc": "2026-10-28T18:23:55Z",
+  "cap_awake_s": 14400,
+  "stage0_cap_s": 2700,
+  "tier": 1,
+  "detector": {
+    "provenance": "Original fresh report Test1 prefix-trimmed tails, length>=24, <=25% literal equality; documented repeat-occurrence strength. Maximal-window implementation follows anomaly_scan.isomorphs and related_text_models_isomorph.scan. No raw Eye input opened to select these rules.",
+    "framing": "Remove c0. For each message in fixed order, remove the longest common prefix with ANY earlier message (zero for first), as the original report. Enumerate all ordered DISTINCT message pairs and every offset. No same-message pairs. Stop each window at first forward/inverse map conflict; emit two-sided maximal windows only. Require L>=24, 4*literal_equalities<=L, L-distinct>=3 (the original battery weakest repeat-rich tier). Do not prune nested hits at other offsets or deduplicate shared labels.",
+    "orientation": "Retain all directed results; inverse duplicates are separately recorded but use i<j representatives for feature counts/conditioning and F3 commutators. Sorted by i,j,offset,start. At least3 means3 distinct unoriented passages, never count reverse copies twice.",
+    "replay": "Exactly one read of data/derived/messages.json AFTER freeze. Store all windows/arrows without computing joint features. Success requires each published A-E maximal window at exact start/end/offset, not merely containment. Record all extras. If ANY missing STOP research, no retuning and NO Stages2/3/4."
+  },
+  "laws": [
+    "cycle83_swap1_100",
+    "cycle83_anchor_site",
+    "cycle83_cycle4_50",
+    "cycle83_swap3_50",
+    "cycle83_swap2_50",
+    "cycle83_cycle3_50",
+    "generic_anchor_site",
+    "generic_swap2_50",
+    "generic_swap1_50"
+  ],
+  "controls": {
+    "nonabelian": "full_xgak, existing R.key and encoder: independent plaintext-letter-dependent random permutations, distinct nonzero action read positions; post-update fixed-slot emission; universal no-doubles. This permits noncommuting passage maps but does not guarantee any selected passages.",
+    "pure_rotation": "single83 shared-class base cycle from family_discrimination.cyclebase construction with NO swaps (equivalent cycle83_swap1_0). Emit from distinct read sites before one common83-cycle step. Read bank independent, images disjoint bank, hence no doubles."
+  },
+  "sample_sizes": {
+    "main_per_law_and_control": 4096,
+    "matched_null_per_main": 1,
+    "power_per_round2_law": 4,
+    "power_languages": "2EN+2FI independently drawn, separate seeds from main",
+    "additional_control_power_per_control": 40,
+    "split": {
+      "training": [
+        0,
+        512
+      ],
+      "reference": [
+        512,
+        1024
+      ],
+      "calibration": [
+        1024,
+        3584
+      ],
+      "audit": [
+        3584,
+        4096
+      ]
+    }
+  },
+  "sources": {
+    "required_distinct_books": 16,
+    "language": "alternate EN/FI in every law and split; fresh independent source RNG per law/trial; no source sharing across laws",
+    "available_preexisting_pinned_books": [
+      {
+        "language": "en",
+        "book": 1400,
+        "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+        "bytes": 1058204,
+        "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+      },
+      {
+        "language": "en",
+        "book": 1342,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+        "bytes": 772386,
+        "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+      },
+      {
+        "language": "en",
+        "book": 5186,
+        "path": "data/reference_texts/kalevala_english_pg5186.txt",
+        "bytes": 870311,
+        "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+      },
+      {
+        "language": "fi",
+        "book": 11940,
+        "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+        "bytes": 691477,
+        "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+      },
+      {
+        "language": "fi",
+        "book": 13691,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+        "bytes": 878149,
+        "sha256": "0183ad86ab8b1c45547c3faff7b73892886b57d5f19613ff530803bb068c6bdf"
+      },
+      {
+        "language": "fi",
+        "book": 13920,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+        "bytes": 937043,
+        "sha256": "8c9bf20b2c61f6928b98273422e93bd3e3f7363ad7e0d76e867feb61195c8888"
+      },
+      {
+        "language": "fi",
+        "book": 36190,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt",
+        "bytes": 598274,
+        "sha256": "868485857fa444782287c0f5aa1de826f8f35cc4e007d6c3e3ff8eca51aaa3a9"
+      },
+      {
+        "language": "fi",
+        "book": 7000,
+        "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+        "bytes": 658382,
+        "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+      },
+      {
+        "language": "fi",
+        "book": 45046,
+        "path": "data/raw/gutenberg_45046_finnish.txt",
+        "bytes": 539923,
+        "sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2"
+      }
+    ],
+    "availability": "Only9 prior-pinned books found in exact supplied corpus/source directories, reference manifests, and targeted scripts/notes public-source-ID search. No private/scratch input discovery. Do not invent7 prior pins or call fresh downloads prior-pinned. If replay passes, source requirement must be resolved before compliant main sample; otherwise document Stage2 blocked and do remaining independent closeout.",
+    "source_law": "Round2 all-template char/.12 Poisson edits and full nine lengths/opening tree. Normalize as historical EN27/FI30. Draw natural prefixes from per-language pooled book-bounded root candidates; no source window crosses a book boundary; choose one common continuation and edit independently. No added planted isomorphs."
+  },
+  "seed": 202610281823,
+  "seeds": "Distinct deterministic substreams: source=seed+1e8+lawIndex*900001+trial*107; key=seed+2e8+lawIndex*900001+trial*109; null=seed+3e8+lawIndex*900001+trial*113. Main trial=1000000+i; power=2000000+i; controls=3000000+i. Separate draws, no reused main/power cases.",
+  "framing": {
+    "names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "pair_prefixes": [
+      24,
+      24,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      24,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      9,
+      9,
+      9,
+      5,
+      5,
+      5,
+      20,
+      20,
+      20
+    ],
+    "reset": "Common fresh deck before c1 each message; all body events ordinary inputs; total1027"
+  },
+  "features": {
+    "a": "Passage count, all lengths; vector log1p(count),mean/max length/136, empirical length CDF at all integers24..136. Zero empty moments.",
+    "b": "All signed offsets; offset CDF at integers-135..135, mean abs offset/135, nonzero fraction. All found offsets retained.",
+    "c": "Forward/inverse well-definedness conflicting column-pair fraction, same F3 rule. Expected exactly0 by detector construction, explicitly a selection identity, not independent evidence.",
+    "d": "F3 generalized to m detected canonical maps: equations phi(y)-phi(x)=delta_g in F83. Exact graph potentials and modular RREF. Forced-collision fraction over same-component distinct label pairs, cycle-equation rank/m, raw rank/count denominators retained. No all-different claim or cipher/key fitting.",
+    "e": "F3 commutator failure fraction using all pairs of canonical maps and all labels for which both two-order paths are defined. Record failure/eligible counts, zero empty denominator.",
+    "f": "Timed triangles across THREE distinct messages: two detected passages sharing middle message, third joins endpoints, offsets sum exactly, time intervals overlap in >=24 consecutive positions (the detector minimum). Check X o Y=Z on all distinct labels in that overlap, count closures and conflicts; also record overlaps1..23 descriptively. Canonical triple once, all reverse orientations receipts only. Agreement on the timed overlap is a consistency identity; no independent-cryptanalytic-evidence claim. Vector log1p(eligible triangles),exact fraction,max overlap/136.",
+    "g": "Joint upper-rank nonconformity: per law condition each split on >=3 canonical passages; training means/population SD floor1/1027; squared z clipped100, equal coordinate means within six groups a..f. Independent reference upper inclusive add-one ranks per group; joint=-log(min group reference rank). Calibrate on independent conditional calibration joint scores, p=(1+#calibration>=observed)/(1+ncal). Empty groups=0; no dropping/tuning. Require at least16 conditional training,16 reference,220 calibration (p resolution for11-way correction); else p unavailable and validation fails. Report conditioning frequency per law/language/split."
+  },
+  "nulls": "One per plant: uniform shuffle of all positions AFTER each message longest opening including fork, reject until no adjacent doubles (max10000). Preserve exact per-message multiset and all opening events/fork labels, verify exact36-pair tree. Do NOT lock A-E positions. Apply same detector/conditional features. Null cap stops that case, report failure without replacement.",
+  "eye_like_algebra": ">=3 canonical passages AND no map conflicts AND >=1 defined commutation failure AND >=1 exact timed triangle closure. Freeze before replay. Report unconditional per-law plant and null rates and conditional rates; null false-positive criterion uses unconditional rate of this event, not rejection of a model.",
+  "validation": {
+    "joint_power": "36 independent cases, four per9round2 laws. True-law conditional joint p must be STRICTLY greater than median of eight other laws. Missing conditional p or too few passages fails case. Need>=27/36. Also retain all scores.",
+    "control_power": "40 independent plants per nonabelian and pure-rotation control (20EN20FI each). True-control conditional p strictly exceeds other-control p; missing p fails. Need>=72/80 AND >=36/40 in each direction. No tuning.",
+    "null_control": "Pooled unconditional eye-like-algebra false-positive rate<=.05 AND each law/control rate<=.05. Report counts and95% Wilson intervals. Missing/computation-capped cases fail validation.",
+    "failure": "If any criterion fails, all comparisons labelled UNINFORMATIVE, even if formal p rules reject all laws. No family preference or universal exclusion."
+  },
+  "multiplicity": "Bonferroni11 across9 laws+2controls: corrected=min(1,11*conditional joint p). Alpha .05 strict. Features combined by independent joint calibration, not separate discovery tests. No extra significance claims from descriptive offsets/lengths.",
+  "decision": "A law disfavored iff corrected p<.05. Formal no-family-reproduces event iff ALL9round2 laws disfavored and nonabelian control not. Scientific interpretation additionally requires ALL validation checks pass; otherwise uninformative. Unavailable p is not a rejection or survival.",
+  "stage_order": "0freeze/hash,1replay,2simulation/independent controls/power/nulls/hash ALL distributions,3compute Eye features ONCE from saved Stage1 arrows/windows and compare,4descriptive supplied-key offset check only if time remains and survivors. Replay failure stops2/3/4. No second raw Eye read.",
+  "stage4": "Surviving laws only, supplied keys only. For each detected pair measure offset vs reader-coordinate difference mod83 and time shift, exact agreement and length distributions; no fitting or inferred Eye state, descriptive with no p claim.",
+  "safety": "Synthetic supplied-key study only except frozen Stage1 passage detector. No Eye key/plaintext fit, decoder/readability search, recovery gate or credit. No private fixture/historical-answer/raw truth search, game/saves/login/contact/external post/settings/power/event logs/other-process action. At most6 workers/threads, all stopped; task/temp/cache/bulk local ignored generated. Preserve prior artifacts and AGENTS; no new Completed section.",
+  "input_pins": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 111007,
+      "sha256": "7bad2388d3810306e9f0f691baea4176a77abc6e54a3a65b7742ada0e7202fe0"
+    },
+    {
+      "path": "notes/ISOMORPH_SIGMA_DECK_MOVES_20261024.md",
+      "bytes": 19560,
+      "sha256": "605889d1ebb931115dcb5ef73e15b683b148434b66ebf9c5954dd836929fabd5"
+    },
+    {
+      "path": "notes/FAMILY_DISCRIMINATION_20261027.md",
+      "bytes": 22387,
+      "sha256": "e474d08bc171c34351d8ff04c5e6aa2e756273ca1d1061b417736227cdd21c14"
+    },
+    {
+      "path": "notes/FAMILY_DISCRIMINATION_R2_20261028.md",
+      "bytes": 17650,
+      "sha256": "4ecaa2f87efa9ac1a526bc2a3ed9cab40fc28b0ae088fa47a13b8a9ddcb1c39f"
+    },
+    {
+      "path": "results/fresh_eyes_20261024/FRESH_REPORT.md",
+      "bytes": 17372,
+      "sha256": "6bd5b3ae4e6c2afe2d99087f6bc9a14b64b62ef36d1058357ba0e0e5d2cad389"
+    },
+    {
+      "path": "scripts/anomaly_scan_20261025.cjs",
+      "bytes": 26350,
+      "sha256": "d992bcc5efa89f0e097cd454013139ae276010ac91b07b68129a4aa9fecced2e"
+    },
+    {
+      "path": "scripts/related_text_models_20261025.cjs",
+      "bytes": 23981,
+      "sha256": "b7be800538cbc8202ef88093f07d496fdddfb436f39efb8611c37b8fbe9a00c2"
+    },
+    {
+      "path": "scripts/related_text_models_isomorph_20261025.cjs",
+      "bytes": 5324,
+      "sha256": "3bd28929517d19c71115c2b532cf4410cefaa62d0c5f195ee93c7f1268671942"
+    },
+    {
+      "path": "scripts/family_discrimination_20261027.cjs",
+      "bytes": 5663,
+      "sha256": "44752a06433f5fe13396b56515a369e19bf9ab5a4eae642348220de9cf983457"
+    },
+    {
+      "path": "scripts/family_discrimination_r2_20261028.cjs",
+      "bytes": 18589,
+      "sha256": "dd1eb569b9edfeb247700fdbba38e66d2d5df2214e3ebf80e5b42aac605cf5d7"
+    },
+    {
+      "path": "scripts/isomorph_selection_matched_20261028.cjs",
+      "bytes": 3953,
+      "sha256": "0969e6ffd96efd6ca8d580a0024d2e4860d7b50f7678c1a313dcd7b2c64e5528"
+    },
+    {
+      "path": "scripts/isomorph_selection_matched_20261028.py",
+      "bytes": 12605,
+      "sha256": "7951f12b470c4985cc6931e60ca46fc08fd94e8d55aec3f45fde3be715980a2f"
+    }
+  ],
+  "clock": {
+    "stage": "stage0 before protocol freeze",
+    "utc": "2026-10-28T18:28:03.486426+00:00",
+    "monotonic_ns": 887849694372208,
+    "elapsed_awake_s": 248.48543962499997,
+    "remaining_s": 14151.514560375
+  }
+}
