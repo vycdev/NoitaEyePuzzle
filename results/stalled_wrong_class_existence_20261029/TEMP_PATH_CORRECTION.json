@@ -1,0 +1,5 @@
+{
+  "utc": "2026-10-29T18:30:23.634031+00:00",
+  "reason": "PySAT proof logger creates TemporaryFile; first case, in-progress second case, and proof pilots used system temporary directory. TemporaryFile is closed on process exit; these files were not retained. Subsequent workers use task-local generated directory. No model, solver, or limit change.",
+  "new_worker_sha256": "bbe5b9bb44e15342f4ee48af9b7223ef8fb7b78c557d55b42a3f35dda9cfe7f2"
+}

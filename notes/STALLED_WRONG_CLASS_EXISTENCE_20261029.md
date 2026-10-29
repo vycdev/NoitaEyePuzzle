@@ -1,0 +1,27 @@
+# Exact wrong-class existence on five stalled plants, step 235
+
+No readable decryption appeared. The complete supplied-component experiment found **conditional uniqueness for A=4 case 223000002**, supported by a checked UNSAT proof; **all four A=6 cases remain UNKNOWN** after their individual 600-second caps. This does not establish uniqueness for unknown shuffles, readers or initial decks, and gives no Eye-input recovery-gate credit.
+
+| Case | A | Outcome | Evidence |
+|---|---:|---|---|
+| 223001000 | 6 | UNKNOWN | 600-second timeout; no complete proof or witness |
+| 223001001 | 6 | UNKNOWN | 600-second timeout; no complete proof or witness |
+| 223001002 | 6 | UNKNOWN | 600-second timeout; no complete proof or witness |
+| 223001003 | 6 | UNKNOWN | 600-second timeout; no complete proof or witness |
+| 223000002 | 4 | CERTIFIED_ZERO | SAT solver UNSAT in 9.38 seconds; independently checked full proof, 6.48 seconds |
+
+For the A=4 case, zero means **no complete-consistent plaintext outside the planted global relabelling class** under exactly the supplied shuffle, reader sites and identity initial deck. It says nothing about uniqueness of physical keys or factor recipes. The 3,025 ordered pairs of nontrivial transpositions yield 1,321 distinct products before ejection filtering; the four A=6 cases have 225 legal actions per letter, and the A=4 zero case has 315 per letter. No language, motif, source constraint or local-move restriction appears in the formula.
+
+The complete CNF encodes each selected physical action and every deck entry at each of the 111 ciphertext-prefix nodes, with all 137 observations and per-body reset/common-prefix behavior. A block compares the full cross-body equality kernel, so an alternative naming of the same global class is blocked. Every action retains a factor witness. [MODEL.md](../results/stalled_wrong_class_existence_20261029/MODEL.md) describes the model and [CENSUS.json](../results/stalled_wrong_class_existence_20261029/CENSUS.json) records each solver outcome, domain, CNF hash, budget and timing.
+
+## Controls and proof
+
+The six exact supplied synthetic inputs were matched against the step-223 manifest. Independent inverse card-position replay and pinned full-size model controls accepted all five true keys and the productive A=4 control's verified wrong-class witness. Exhaustive N=3–5/A=2 short-body controls enumerate physical keys and class projections; the SAT and CP models agree with all six selected observations, including zero and multiple-class examples. Naming/factor equivalence, corrupted order/update/emission, blocked-class, missing input, invalid witness, timeout and false-zero receipt paths were exercised. The full-size pinned-key contradiction has a separately checked proof. Receipts are in [MECHANICAL.json](../results/stalled_wrong_class_existence_20261029/MECHANICAL.json), [SAT_TINY_CONTROLS.json](../results/stalled_wrong_class_existence_20261029/SAT_TINY_CONTROLS.json), and [SAT_FULL_PILOT.json](../results/stalled_wrong_class_existence_20261029/SAT_FULL_PILOT.json).
+
+The original Python RUP checker exceeded the frozen 60-second verification limit on the A=4 proof; the original census receipt preserves **UNSAT_UNVERIFIED**. A separate watched-literal RUP checker was developed after that result, tested on positive, invalid, truncated, corrupt and projected-class proof controls, and then checked the same saved proof against a freshly reconstructed byte-pinned CNF within the same 60-second limit. It verified 116,810 RUP additions in 6.48 seconds. It ignores deletions conservatively and rejects unsupported non-RUP additions. The supplemental result and independent recount are in [SUPPLEMENTAL_PROOF.json](../results/stalled_wrong_class_existence_20261029/SUPPLEMENTAL_PROOF.json) and [AGGREGATE.json](../results/stalled_wrong_class_existence_20261029/AGGREGATE.json); the frozen solver, search formula and budget were not changed.
+
+## Scope and preservation
+
+Start 2026-10-29 18:11:47 UTC; the five-case census finished 18:57:39 UTC, within the three-hour awake cap. One worker/thread ran at a time. The original proof logger used system temporary storage for the two early census cases and the preliminary proof pilots before its default was discovered; its temporary files were closed on process exit. The worker was then changed only to place subsequent temporary files under this task's ignored generated directory, with the correction and hash recorded in [TEMP_PATH_CORRECTION.json](../results/stalled_wrong_class_existence_20261029/TEMP_PATH_CORRECTION.json). Initial filename listing also displayed the names of two other step-223 cases in that same directory; their contents were not opened or hashed. All other task writes stayed repository-local. No Eye input, private fixture, historical answer, corpus, game, login, external post, other-process intervention or system setting was accessed. No shared ledger, map, README or AGENTS file was edited.
+
+Ignored CNFs, proof, controls and binaries are pinned in [GENERATED_MANIFEST.json](../results/stalled_wrong_class_existence_20261029/GENERATED_MANIFEST.json); [REPRODUCE.md](../results/stalled_wrong_class_existence_20261029/REPRODUCE.md) gives commands. The four timeouts are not family exclusions. The positive control establishes that the model and verifier can represent a different complete-consistent class, but it does not imply one exists in any of the four unresolved cases.
