@@ -1,0 +1,14 @@
+{
+  "start_utc": "2026-10-29T18:40:28Z",
+  "cap_seconds": 10800,
+  "worker": 1,
+  "cohort": "256 groups, one T0 and one TB3; completed replacement main V2 only",
+  "pilot": "first four groups per language, both arms, reused",
+  "witness_selector": "first eight groups per language plus all mask or >=13 events; both arms",
+  "scope": "positive prefix and genuine mismatch d; d+1 through min(d+64, shorter end); separate whole body; missing breaks; no pair concatenation",
+  "mask": "0000111100001111111111111 at d only; no following boundary; fixed 0,1 and d=24 separately",
+  "offset": "maximum number of distinct offsets within any one unordered pair; length>=24, equalities <=25%, strength length-distinct >=3, frozen cuts and overlap",
+  "validation": "all pair scopes direct vs stream; all 512 physical scatter decode and reencrypt, lag counts/opportunities, key/source pair hashes; all max offsets independent; full canonical witnesses selected; second-reader summary and fresh regeneration",
+  "interpretation": "descriptive only; no p value, parameter selection, Eye data, or family exclusion",
+  "controls": "binary strings through 16; long fixtures, writer negative tests, physical legal key positive/broken run13 and offsets"
+}
