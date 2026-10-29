@@ -1,3 +1,25 @@
+On October 29, 2026, we independently rebuilt the published checklist from the original Eye glyphs and matched every requested value.
+We regenerated all 2,800 older artificial packets exactly and reproduced every known checklist decision, while one older closure count remained unresolved.
+Both newly written encoders passed their small checks and correctly decoded every new artificial packet.
+The deck passed the complete checklist with 94 of 128 packets sharing all six structural patterns, while the two-voice model had 48 such packets but failed two letter-count checks.
+No readable Eye text appeared, and the next task will test the stability of these artificial-message conclusions without fitting the Eyes.
+
+## Card red-team replication — October 29, 2026
+
+Owner/orchestrator Tier1. [Report](CARD_REDTEAM_20261029.md); [summary](../results/card_redteam_20261029/SUMMARY.json). No readable Eye text, fitting, gate credit or Tier2.
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier1 / CRT-Eye | Published deterministic Eye scalars and counts are reproducible. |Notes-only sealed SPEC;new raw-glyph triangulation/scalars/structure;unchanged detector. | NOTHING / REPLICATED:6scalar displays exact;18/13/4/69/119;triangle25agree0fail. | Previously exposed deterministic values;no cipher inference. |
+| 2026-10-29 / Tier1 / CRT-history | An independent scorer reproduces both400-packet cards. |Regenerate2800byte-identical inputs;16800scalar and all known per-item checks. | NOTHING / REPLICATED:step79joint10/317–318/303/166;step80joint150/101/292;0known disagreements. | full34300268closure remains UNKNOWN;fixture producer shared solely for reconstruction. |
+| 2026-10-29 / Tier1 / CRT-m8 | Independent encoding should reproduce the published fingerprint. |32pilot per m8/T_v2;128fresh/law,64EN64FI,source-paired;new scorer. | UNCLEAR / PASS:joint94/128;failures none;zero doubles. | Frozen source/key prior;descriptive historical-rate interval;no Eye fit or gate credit. |
+| 2026-10-29 / Tier1 / CRT-T_v2 | Independent encoding should reproduce the published fingerprint. |32pilot per m8/T_v2;128fresh/law,64EN64FI,source-paired;new scorer. | UNCLEAR / DISCREPANCY:joint48/128;failures flatness,b;zero doubles. | Frozen source/key prior;descriptive historical-rate interval;no Eye fit or gate credit. |
+| 2026-10-29 / Tier1 / CRT-full | Independent encoding should reproduce the published fingerprint. |32pilot per m8/T_v2;128fresh/law,64EN64FI,source-paired;new scorer. | NOTHING / REPLICATED expected control failure:joint104/128;b,T_b fail;zero doubles. | Frozen source/key prior;descriptive historical-rate interval;no Eye fit or gate credit. |
+
+NEXT: Measure the two-voice tracker card’s cohort-to-cohort failure rate in a frozen larger synthetic replication, without Eye access or retuning.
+
+## Previous daily summary and ledger
+
 On October 29, 2026, we tested three ways to measure inconsistencies between repeated artificial passages.
 The normalized measure performed best in the first sample, with estimated detection powers of 91.49 percent and 84.37 percent against the two deck models.
 A second independent sample reduced those powers to 58.35 percent and 77.84 percent, so the required reliability check failed.

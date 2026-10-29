@@ -1,0 +1,162 @@
+{
+  "title": "Card red-team notes-only independent specification",
+  "start_utc": "2026-10-29T09:06:57+00:00",
+  "limit_seconds": 10800,
+  "independence": "Only written notes consulted before this seal; no historical scorer, counter, encoder or sampler code opened. Reuse only detector, totalEye(.6), books and key priors. Historical packet regeneration may invoke historical generation only to reconstruct comparison inputs, never as the independent fresh encoders or scorer.",
+  "notes": [
+    "MARATHON7_FINGERPRINT_20261029",
+    "T01_TRACKER_FOLLOWUP_20261029",
+    "TRACKER_CYCLIC_EMBEDDING_TEST_20261029",
+    "MIXING_DIAL_CONFIRMATION_20261029",
+    "TRANSITION_FLATNESS_EYE_RANK_20261029",
+    "ISOMORPH_SELECTION_MATCHED_20261028",
+    "REPEAT_MAP_REDTEAM_20261029",
+    "MIXING_DIAL_FLATNESS_20261029",
+    "RED_TEAM_REPLICATION_20261029",
+    "CLASS_XGAK_EVALUATION_20261023"
+  ],
+  "input_scope": {
+    "stage1": [
+      "data/raw/ngraham_eyes.json",
+      "data/derived/messages.json",
+      "data/derived/trigrams.csv",
+      "data/README.md"
+    ],
+    "synthetic": "Exact named step79/80 packet manifests/receipts and generation seeds; nine pinned public books only; no scratch traversal. Metadata reads resolve raw schema without inspecting unrelated files.",
+    "owned": [
+      "scripts/card_redteam_20261029*",
+      "results/card_redteam_20261029/",
+      "notes/CARD_REDTEAM_20261029.md",
+      "notes/IDEAS.md",
+      "data/research-map.json",
+      "research map generated outputs"
+    ]
+  },
+  "framing": {
+    "bodies": "Nine c1 bodies; c0 omitted; order E1,W1,E2,W2,E3,W3,E4,W4,E5",
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "opening_mask": [
+      24,
+      24,
+      24,
+      5,
+      9,
+      5,
+      20,
+      20,
+      20
+    ],
+    "detector_cuts": "Longest prefix present in an earlier body; distinct from opening mask; recompute via reused detector",
+    "repeat_mask": "Union of both positional endpoints of all canonical detected passages, equivalent to nontrivial passage graph members"
+  },
+  "scalars": {
+    "flatness": "(83*sum(count^2)-N^2)/N pooled83 bins, including zeros",
+    "b": "flatness after opening mask",
+    "bc": "flatness after union of opening and repeat endpoint masks",
+    "T_b": "(83*82*sum(paircount^2)-M^2)/M over ordered offdiagonal bins, both adjacent original endpoints retained, no bridges",
+    "T_bc": "same transition statistic after union mask",
+    "EW_b": "tied midrank Pearson correlation (Spearman) over83 east vs west pooled counts with opening mask"
+  },
+  "structure": {
+    "passages": "canonical i<j maximal detector windows",
+    "extras": "Exclude only exact five A-E coordinates; no removal of overlap variants",
+    "A_E_c1": [
+      [
+        6,
+        7,
+        67,
+        70,
+        34
+      ],
+      [
+        7,
+        8,
+        33,
+        32,
+        33
+      ],
+      [
+        7,
+        8,
+        67,
+        65,
+        33
+      ],
+      [
+        1,
+        2,
+        28,
+        33,
+        28
+      ],
+      [
+        6,
+        8,
+        67,
+        68,
+        30
+      ]
+    ],
+    "max_offsets": "largest distinct offset count over unordered body pairs",
+    "closures": "elementary message cycles of length2..8; no repeated message except closing; exclude edge immediate inverse; zero net offset; translated half-open interval intersection nonempty; quotient by cyclic rotation and reversed inverse; use lexicographically least comma-separated decimal directed edge code string, forward code2*canonical index and reverse+1",
+    "noncommuting": "For unordered pairs of canonical forward maps, skip if both exact A-E; count labels with both f(g(x)) and g(f(x)) defined and unequal",
+    "triangle": "three distinct message zero-offset timed cycle; composition of first two and inverse closing edge must agree for each distinct source label in timed intersection; report maximum agreeing labels for zero failures; Stage1 additionally locate C after A versus E"
+  },
+  "card": {
+    "published_eye": {
+      "flatness": 155.447,
+      "b": 110.904,
+      "bc": 92.269,
+      "T_b": 7116.509,
+      "T_bc": 6863.093,
+      "EW_b": 0.088
+    },
+    "structure_thresholds": {
+      "passages": 18,
+      "extras": 13,
+      "max_offsets": 4,
+      "closures": 69,
+      "noncommuting": 119,
+      "triangle_agreements": 25
+    },
+    "scalar_acceptance": "All six Eye three-decimal displays inside inclusive inverse empirical CDF central95%; quantile x[ceil(p*n)-1], lower median",
+    "structure_acceptance": "Each item reached by >=ceil(.1*n) packets (13/128,40/400); triangle >=25 and zero failures; joint is all six per packet; any adjacent double fails",
+    "caps": "Compute threshold predicates exactly with early closure exit69 for bulk; full exact Stage1. Unresolved caps stay UNKNOWN; compare against historical threshold uncertainty instead of inventing counts."
+  },
+  "encoders": {
+    "m8": "Deck N83, injective separated readers, random common83-cycle S, fixed per-letter product T of8 independent uniform random transpositions (distinct endpoints; overlaps/cancellations allowed), reject whole product until no double for every next reader; emit D[r[a]], update Dnew[p]=Dold[S[T_a[p]]], reset D0 each body. Key prior reused unchanged.",
+    "T_v2": "N83,V2, key L and priority permutation P, injective pitches n[a], steps s[a]1..82,h0. Initial h0,previous absent,t0, voice i=(n[i mod A],age i,amplitude1). E(x)=sum_i(b_i+1)*(41-min((x-p_i)%83,(p_i-x)%83)); sort descending energy then P priority; map x to L[(x+h)%83], remove previous, emit bank[a]. Increase all ages; ordinary letter replaces i=t%2 with (n[a],0,1+(a%7)); space replaces oldest, lowest index tie, with(n[space],0,0). Advance h by s[a], previous=output,t++. Reset per body. Decoder builds identical bank from its own state.",
+    "full": "Historical full-XGAK key prior; update before reading slot0; independently implement exact permutation orientation once key schema is known."
+  },
+  "ambiguities_resolved_before_comparison": [
+    "Use published scope8, not obsolete prose scope9; red-team note explicitly resolves it.",
+    "Opening mask for pooled scalars is fixed symmetric OPEN, not the earlier-message detector cuts.",
+    "Extras use exact A-E coordinates, never all passages in those pairs; same exclusion applies noncommuting pairs only when BOTH exact.",
+    "Triangle means labels actually present on positional timed overlap, not all composable off-overlap arrows; allow any synthetic timed triangle.",
+    "Repeated edge inverse cannot form trivial two-cycle; two distinct parallel passages can.",
+    "Ties in tracker priority: P supplies key priority rank; if key schema stores order, invert to ranks.",
+    "Tracker amplitude 1+a mod7 means1+(a%7); space weight is1.",
+    "m8 S(T) uses pullback Dnew[p]=Dold[S[T[p]]]; no inverse orientation inferred from arrays without documenting schema.",
+    "Full exact key schema and separated-reader construction are reused priors; they are not fully written in notes. Adapt fields only, not outcomes.",
+    "Historical central50 pilot references are not printed in notes; compute inverse-CDF25/75 from exact reconstructed saved historical scalar values before drawing pilot.",
+    "Historical m8 reference for rate interval pools step79/80 (595/800); T_v2 reference150/400. Freeze99% Clopper-Pearson interval based on historical trials; fresh empirical rate must lie inside it. Report both historical intervals and fresh uncertainty. No data-dependent tolerance.",
+    "If either independent32 pilot fails roundtrip/no doubles/central50 medians, Stage3 fresh cohort stops as requested; no tuning or seed replacement."
+  ],
+  "fresh_plan": {
+    "seed_namespace": 41000000,
+    "pilot": "32per m8/T_v2,16EN16FI paired; deterministic balanced trial ID selection via unchanged sampler; independent key seeds",
+    "main": "128per m8/T_v2/full,64EN64FI source-paired and disjoint from pilot; IDs namespace41100000; reuse same prior draws with new code",
+    "validation": "All packet roundtrips and doubles; second small routine recomputes card items for16 seeded random fresh packets; if pilot stops, use pilot packets; deterministic raw Stage1 check; map tests/artifact check/commit/push"
+  },
+  "budget": "Check clock before/after every stage. Aim Stage1<1800s Stage2<3600s Stage3<3600s; reserve>=900s delivery. At most6 workers/threads, numerical/V8 pools1; no subagents."
+}

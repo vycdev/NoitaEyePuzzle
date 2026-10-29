@@ -1,0 +1,48 @@
+{
+  "Stage1": "REPLICATED",
+  "Stage2": "REPLICATED",
+  "Stage3": "DISCREPANCY",
+  "known_packet_disagreements": 0,
+  "readable_Eye_text": false,
+  "report_charged_seconds": 1122.787983,
+  "NEXT": "Measure the two-voice tracker card\u2019s cohort-to-cohort failure rate in a frozen larger synthetic replication, without Eye access or retuning.",
+  "pilot_both_pass": true,
+  "fresh": {
+    "m8": {
+      "joint": [
+        94,
+        94
+      ],
+      "card_pass": true,
+      "failed": []
+    },
+    "T_v2": {
+      "joint": [
+        48,
+        48
+      ],
+      "card_pass": false,
+      "failed": [
+        "flatness",
+        "b"
+      ]
+    },
+    "full": {
+      "joint": [
+        104,
+        104
+      ],
+      "card_pass": false,
+      "failed": [
+        "b",
+        "T_b"
+      ]
+    }
+  },
+  "fresh_roundtrip_packets": 448,
+  "fresh_roundtrip_characters": 460096,
+  "fresh_adjacent_doubles": 0,
+  "same_key_historical_codec_matches": 1200,
+  "independent_random_packet_card_checks": 224,
+  "discrepancy_cause": "T_v2 fresh flatness and b have3/128upper observations;rank125upper cutoff needs4. Same-key400perlaw codecs match historical bytes exactly. Finite-cohort cutoff variation; no observed encoding/spec difference."
+}

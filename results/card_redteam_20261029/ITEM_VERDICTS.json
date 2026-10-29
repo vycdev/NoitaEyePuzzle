@@ -1,0 +1,83 @@
+{
+  "stage1": {
+    "flatness": "REPLICATED",
+    "b": "REPLICATED",
+    "bc": "REPLICATED",
+    "T_b": "REPLICATED",
+    "T_bc": "REPLICATED",
+    "EW_b": "REPLICATED",
+    "passages": "REPLICATED",
+    "extras": "REPLICATED",
+    "max_offsets": "REPLICATED",
+    "closures": "REPLICATED",
+    "noncommuting": "REPLICATED",
+    "C_after_A_equals_E": "REPLICATED"
+  },
+  "stage2": "REPLICATED for every known per-packet scalar/threshold and all cohort decisions;full34300268closure remains UNKNOWN in both",
+  "stage3": {
+    "m8": {
+      "scalars": {
+        "flatness": "REPLICATED",
+        "b": "REPLICATED",
+        "bc": "REPLICATED",
+        "T_b": "REPLICATED",
+        "T_bc": "REPLICATED",
+        "EW_b": "REPLICATED"
+      },
+      "structure": {
+        "passages": "REPLICATED",
+        "extras": "REPLICATED",
+        "max_offsets": "REPLICATED",
+        "closures": "REPLICATED",
+        "noncommuting": "REPLICATED",
+        "triangle_agreements": "REPLICATED"
+      },
+      "hard_no_doubles": "REPLICATED",
+      "whole_card": "REPLICATED",
+      "expected_behavior": "card passes and joint rate inside frozen historical interval"
+    },
+    "T_v2": {
+      "scalars": {
+        "flatness": "DISCREPANCY",
+        "b": "DISCREPANCY",
+        "bc": "REPLICATED",
+        "T_b": "REPLICATED",
+        "T_bc": "REPLICATED",
+        "EW_b": "REPLICATED"
+      },
+      "structure": {
+        "passages": "REPLICATED",
+        "extras": "REPLICATED",
+        "max_offsets": "REPLICATED",
+        "closures": "REPLICATED",
+        "noncommuting": "REPLICATED",
+        "triangle_agreements": "REPLICATED"
+      },
+      "hard_no_doubles": "REPLICATED",
+      "whole_card": "DISCREPANCY",
+      "expected_behavior": "card passes and joint rate inside frozen historical interval"
+    },
+    "full": {
+      "scalars": {
+        "flatness": "REPLICATED",
+        "b": "REPLICATED",
+        "bc": "REPLICATED",
+        "T_b": "REPLICATED",
+        "T_bc": "REPLICATED",
+        "EW_b": "REPLICATED"
+      },
+      "structure": {
+        "passages": "REPLICATED",
+        "extras": "REPLICATED",
+        "max_offsets": "REPLICATED",
+        "closures": "REPLICATED",
+        "noncommuting": "REPLICATED",
+        "triangle_agreements": "REPLICATED"
+      },
+      "hard_no_doubles": "REPLICATED",
+      "whole_card": "REPLICATED",
+      "expected_behavior": "full control must fail b or T_b"
+    }
+  },
+  "stage4": "REPLICATED:224independent checks,0differences;all448new packet roundtrips/0doubles"
+}
