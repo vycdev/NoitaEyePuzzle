@@ -1,0 +1,3 @@
+The fixed-key Q4 law shows high single-fork shared-letter occupancy, while exact eight-tick TS4 binary returns depend on history and guard state. All saved Q4 and TS4 original profiles reconcile, but the prescribed pre-main rehearsal was incomplete, so the run is procedurally incomplete.
+
+| 2026-10-29 / Tier1 / step176 Q4 and TS4 moments | Fixed-key one-fork Q4 occupancy and TS4 binary finite-state enumeration. | 16 Q4 and 16 TS4 keys; 384 saved original cohort recounts; exhaustive three-letter full-alphabet Q4 and 256 binary paths. | INCOMPLETE sequencing; exact finite checks pass, saved profile discrepancies 0, Q4 maximum matrix error 1.11e-16. | No iid-to-BE3 transport, no Eye access or recovery credit; fast history prevents general 83-state closure. |
