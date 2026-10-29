@@ -1,8 +1,117 @@
-On October 29, 2026, we checked whether repeated symbols after two messages separate explain the shared imbalance in their symbol counts.
-The saved-data count checks passed for 512 artificial message sets.
-The planned comparison could not be completed because three of 64 deck samples had too few non-return positions for matched controls.
-An earlier Eye check also stopped on a tiny floating-point arithmetic difference, so no Eye return-share estimate or model classification was released.
-No readable Eye text appeared, and the next step is to validate a comparison whose controls match the positions actually removed.
+On October 29, 2026, we combined ten lane handoffs covering deck differences, return timing, two-class actions and small synthetic solvers.
+The two-class audit produced 16 corner cases and 13 stronger cases out of 256, but a late required check leaves its replication procedurally incomplete and its returns still occur too early.
+Changing the return window did not remove the finite-deck mismatch, and the favourite-label test failed its random-control calibration.
+Other audits stopped for missing paired inputs, a weak feasibility pilot or incomplete controls, while all five resumed encoder screens remained partial.
+No readable Eye text appeared, and the next task is to derive which deck differences can sustain a flat return rate using synthetic data only.
+
+## Lane handoffs 104 and 109–117 — October 29, 2026
+
+Documentation fold only; original verdicts, stop conditions and scope are retained below. No experiment was rerun and no recovery credit is added.
+
+### Step 117 handoff
+
+The tiny two-voice solver replayed all eight artificial training cases and decoded every held-out token, while rejecting all eight matched nulls by complete enumeration. The result is incomplete because the independent supplied-key check was late and the repeated-block source was artificial rather than natural; two legal keys also predict different outputs on a fresh reset word.
+
+| 2026-10-29 / Tier1 / step117-tiny-tracker | Supplied priority and full known plaintext may constrain a tiny tracker. | N7,V2,A3; deterministic label-bijection propagation, four pilot and eight main synthetic cases. | INCOMPLETE / pilot 4/4 and main 8/8 training, 4608/4608 held tokens, 0/12 null witnesses; exhaustive nulls. | Late independent supplied-key check and artificial motif source violate requested controls; case 204 has two training-valid keys with different predictions. No Eye fit or recovery-gate credit. [Report](TINY_TRACKER_SOLVER_20261029.md). |
+
+Source report: [Tiny Tracker Solver](TINY_TRACKER_SOLVER_20261029.md).
+
+### Step 116 Tier 1 handoff
+
+The five previously cut encoder screens all reached their 128-packet synthetic card and all read PARTIAL. Every arm missed S2 and none met the corner and triple lead thresholds; no Eye plaintext was sought or found.
+
+| Date / tier / ID | Hypothesis | Test | Result | Scope |
+| --- | --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier1 / IM9-CH9-step116 | Frozen step95 CH9 CUT encoder, unchanged. | 32 fresh pilot + 128 paired EN/FI main; nine books; card v2 + S2/C6/E8. | PARTIAL; failed b, S2; corner/triple/onset 1/0/0. | Synthetic only; conditional source/key prior; no new idea, SIGNAL, family exclusion or gate credit. [Report](CUT_ENCODER_SCREEN_20261029.md). |
+| 2026-10-29 / Tier1 / IM9-PS-step116 | Frozen step95 PS CUT encoder, unchanged. | 32 fresh pilot + 128 paired EN/FI main; nine books; card v2 + S2/C6/E8. | PARTIAL; failed b, passages, max_offsets, closures, noncommuting, triangle_agreements, S2; corner/triple/onset 3/1/1. | Synthetic only; conditional source/key prior; no new idea, SIGNAL, family exclusion or gate credit. [Report](CUT_ENCODER_SCREEN_20261029.md). |
+| 2026-10-29 / Tier1 / IM9-TA-step116 | Frozen step95 TA CUT encoder, unchanged. | 32 fresh pilot + 128 paired EN/FI main; nine books; card v2 + S2/C6/E8. | PARTIAL; failed flatness, b, T_b, passages, extras, max_offsets, closures, noncommuting, triangle_agreements, S2; corner/triple/onset 0/0/0. | Synthetic only; conditional source/key prior; no new idea, SIGNAL, family exclusion or gate credit. [Report](CUT_ENCODER_SCREEN_20261029.md). |
+| 2026-10-29 / Tier1 / IM9-RB-step116 | Frozen step95 RB CUT encoder, unchanged. | 32 fresh pilot + 128 paired EN/FI main; nine books; card v2 + S2/C6/E8. | PARTIAL; failed flatness, b, S2; corner/triple/onset 1/1/1. | Synthetic only; conditional source/key prior; no new idea, SIGNAL, family exclusion or gate credit. [Report](CUT_ENCODER_SCREEN_20261029.md). |
+| 2026-10-29 / Tier1 / IM9-BX-step116 | Frozen step95 BX CUT encoder, unchanged. | 32 fresh pilot + 128 paired EN/FI main; nine books; card v2 + S2/C6/E8. | PARTIAL; failed S2; corner/triple/onset 0/0/0. | Synthetic only; conditional source/key prior; no new idea, SIGNAL, family exclusion or gate credit. [Report](CUT_ENCODER_SCREEN_20261029.md). |
+
+Source report: [Cut Encoder Screen](CUT_ENCODER_SCREEN_20261029.md).
+
+### Step 115 handoff
+
+| Tier | Step | Finding | Reading |
+| --- | --- | --- | --- |
+| 1 | 115 | Synthetic within-law maximum-cut feasibility pilot identified the edited singleton or exact cluster in 5/8 (m12 2/4, m16 3/4), below the pre-frozen 6/8 gate; 32 independent saved-packet scorer checks passed. | STOP TOO WEAK; no calibration threshold or validation, Eye localisation UNKNOWN. This pilot's ranking differed from the original step 102 cross-cohort ranking and tie-break, so the requested original-ranking pilot remains untested. |
+
+The proposed within-law ranking failed its synthetic feasibility pilot, so the calibration stopped before estimating false positives or detection power. The original step 102 ranking was not reproduced exactly, and no Eye localisation conclusion follows.
+
+Source report: [Localisation Calibration](LOCALISATION_CALIBRATION_20261029.md).
+
+### Step 114 handoff
+
+| Tier | Task | Result | Receipt |
+|---|---|---|---|
+| 1 | Synthetic favoured-label count preflight | WEAK / NOT ESTABLISHED: L3 median 29.5/41, 150/256 heldout flags, but 14/256 uniform flags exceed 8; pilot mean 29.0625, paired p=.0001. | notes/FAVOURED_SET_PREFLIGHT_20261029.md |
+
+Counts recovered more planted favourite labels than chance in the saved synthetic TC packets. The heldout random-subset test flagged too many uniform controls, so this does not establish a calibrated Eye statistic or authorize an Eye run.
+
+Source report: [Favoured Set Preflight](FAVOURED_SET_PREFLIGHT_20261029.md).
+
+### Step 113 handoff
+
+| Independent fixed-action TC-m16-L3 audit | Synthetic paired pilot 64 and confirmation 256, step109 source and frozen rounded cutoffs; independent key rewrite. | **INCOMPLETE protocol order; numerical criteria met:** pilot paired b/C6 p=.0001 each, confirmation 16 corners/13 triples, card+S2 pass; E8=.227 below central95 [0.37234,0.83529]. Full saved-score comparison matched but was late. |
+
+The rebuilt key and ciphertext transcripts matched 24 saved cases, and fresh synthetic data reproduced the numerical corner and card/S2 thresholds. A saved-score comparison was completed after confirmation, so the result needs a clean, correctly ordered repeat; the E8 mismatch and mixed key regimes remain important limits.
+
+Source report: [Two Class Redteam](TWO_CLASS_REDTEAM_20261029.md).
+
+### Step 112 handoff
+
+| 2026-10-29 / Tier1 / step112 reset availability | Count observed reset contexts for step95 S1 and Hankel S2. | Pre-control input-contract audit; authenticated A/B m8/m16 archives. | INCOMPLETE: A has plaintext/key in 256/256 records per cohort; B has neither in 0/256 per cohort. Pilot and 512-packet screen NOT RUN. | Plaintext is an oracle advantage; no Eye input, solver recovery, gate credit, or fixed availability reading. |
+
+The requested B archives preserve ciphertext but omit the paired plaintext and key needed for the audit and post-seal validation. The missing-input stop was applied before creating controls or natural results; no readable text appeared.
+
+Source report: [Reset Context Availability](RESET_CONTEXT_AVAILABILITY_20261029.md).
+
+### Step 111 handoff
+
+The published return windows have no truncated pair, and the finite-deck joint mismatch stays rare at all three tested horizons. This is a conditional saved-packet result, not evidence for a particular cipher or a new independent discovery.
+
+| Date / tier / ID | Idea | Test | Result | Limit |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier1 / RW111-geometry | Return-window censoring could explain the mismatch. | Derive opportunities from published lengths and prefixes at 16, 32, 64. | NOTHING: 0/36 pairs truncated at each window; opportunities 576/1152/2304. | Published geometry only; no new Eye statistic. |
+| 2026-10-29 / Tier1 / RW111-joint | The finite-m joint corner might change with window. | Powered saved-packet audit, 256 per primary m, independent step92/94 cohorts. | WINDOW-STABLE: primary maximum corner/triple 1/0, 3/2, 4/2; historical max corners ≤3. | Frozen menu and sampled source/key priors; pilot included in primary. |
+
+Source report: [Return Window Redteam](RETURN_WINDOW_REDTEAM_20261029.md).
+
+### Step 110 handoff
+
+| 110 | Static bias independent red-team | INCOMPLETE | Saved supplied-key replay: 16 Hb-m20 and 8 zero-strength packets 24/24 ciphertext and roundtrip; direct b/S2 exact, C6 max error 3.411e-13, S2 opportunity rows 24/24; fixed detector and published scores 16/16 m8 controls. No fresh pilot or confirmation; source/key factory and scatter decoder remain to be independently rebuilt. |
+
+The saved synthetic results replay accurately with their supplied keys, and the structure detector passed its saved positive controls. This does not establish fresh replication of the historical 174/256 corner and 144/256 triple counts, and no readable text appeared.
+
+Source report: [Static Bias Redteam](STATIC_BIAS_REDTEAM_20261029.md).
+
+### Step109 lane2 — pending Tier1 rows
+
+| ID | Idea / test | Verdict | Compact evidence |
+|---|---|---|---|
+| step109-dose | Rescore all 14 saved step105 pilot cells on every cardv2 structure item | BASE sanity PASS; biased structure lost at L1 | BASE-m16 [55,57,57,55,56,54], BASE-m20 [53,55,55,52,52,52]/64; every Ha/Hb cell fails conjunction at L1; Hb all levels 0 on all 6. |
+| step109-TC | Fixed letter-only two-class actions, m12/m16, a-priori leak c=.066292153/.025507133/.015673386; armA source | CORNER LEAD under frozen rule; E8 FAIL | Both pilot m pass b/C6 rises and structure; fresh screen promotes m16-L2/L3. Confirm L2 corner 10/triple 7, L3 corner 15/triple 10 of 256; both JOINT, structure minima 173/139; S2 [59,178]/[49,187]. E8≤.227 is 1/256 and 0/256. |
+| step109-validation | Independent supplied-key decoding, direct scalar counters, observed equal-word action composition | PASS; no recovery credit | 1536 new packets/1,577,472 characters; 0 doubles/guards; 36 openings each. 32 independent packets, all 6 scalars+C6/S2/E8 ≤1e-9;32 equal-window packets. |
+
+Fixed letter-only two-class actions retain all six structure items while m16-L3 reaches the numerical corner on 15/256 fresh confirmations, so the frozen reading is CORNER LEAD. Both confirmed cells return too early on E8 (published .227 ranks 1/256 and 0/256); no readable Eye plaintext or Eye computation occurred, and no cipher SIGNAL or recovery-gate credit is claimed.
+
+Report: [TWO_CLASS_DECK_20261029.md](TWO_CLASS_DECK_20261029.md); compact receipts: `results/two_class_deck_20261029/`.
+
+NEXT: Test a fresh fixed-action TC m20–m32 extension with E8 containment added to the frozen binding pilot, while retaining the corner and all six structure requirements; not started.
+
+Source report: [Two Class Deck](TWO_CLASS_DECK_20261029.md).
+
+### Step104 Tier1 rows for lane1
+
+Card labelling cancels exactly, verified in 3000/3000 synthetic pairs, while tiny unknown-text feasible sets reveal essentially no action information. The frozen full-size reading is PROMISING, but a zero-action lag-only predictor also passes 8/8 with higher median AUC, no action/key/plaintext recovery is demonstrated, and the owner gate remains unmet.
+
+|ID|Tier|Candidate|Result|Evidence/scope|Next|
+|---|---|---|---|---|---|
+|104a|1|Differential deck law, m8/m12/N1|VERIFIED, synthetic only|1000/1000 pairs per design; support invariant after one edit; no Eye labels; [report](DIFFERENTIAL_REJOIN_20261029.md), [law](../results/differential_rejoin_20261029/LAW.md)|Retain exact D-free predicate|
+|104b|1|Tiny split/rejoin action information K/E/U|16 EXACT/8 UNKNOWN cells|Median1→8 pair bits K1.54554→8.93518, E0.00047→0.16084, U0→0;20 independent physical count checks; supplied readers/three-letter prior; [counts](../results/differential_rejoin_20261029/TINY.json)|No full83 unknown-key information claim|
+|104c|1|Fullsize D-free m8 local search|PROMISING by frozen AUC rule|K 8/8, E 8/8, U 8/8;19 nulls each;6 s/fit; lag-only8/8/highermedianAUC; no complete action or legal full-ciphertext recovery; two source books/LOBO; no SIGNAL/Tier2/gate credit; [pilot](../results/differential_rejoin_20261029/PILOT.json)|Test action identification against wrong-key, same-source controls with S/read supplied|
+
+Source report: [Differential Rejoin](DIFFERENTIAL_REJOIN_20261029.md).
 
 ## Return anatomy — October 29, 2026
 

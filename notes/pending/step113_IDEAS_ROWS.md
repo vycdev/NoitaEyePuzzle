@@ -1,3 +1,0 @@
-| Independent fixed-action TC-m16-L3 audit | Synthetic paired pilot 64 and confirmation 256, step109 source and frozen rounded cutoffs; independent key rewrite. | **INCOMPLETE protocol order; numerical criteria met:** pilot paired b/C6 p=.0001 each, confirmation 16 corners/13 triples, card+S2 pass; E8=.227 below central95 [0.37234,0.83529]. Full saved-score comparison matched but was late. |
-
-The rebuilt key and ciphertext transcripts matched 24 saved cases, and fresh synthetic data reproduced the numerical corner and card/S2 thresholds. A saved-score comparison was completed after confirmation, so the result needs a clean, correctly ordered repeat; the E8 mismatch and mixed key regimes remain important limits.

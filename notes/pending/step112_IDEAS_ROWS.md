@@ -1,3 +1,0 @@
-| 2026-10-29 / Tier1 / step112 reset availability | Count observed reset contexts for step95 S1 and Hankel S2. | Pre-control input-contract audit; authenticated A/B m8/m16 archives. | INCOMPLETE: A has plaintext/key in 256/256 records per cohort; B has neither in 0/256 per cohort. Pilot and 512-packet screen NOT RUN. | Plaintext is an oracle advantage; no Eye input, solver recovery, gate credit, or fixed availability reading. |
-
-The requested B archives preserve ciphertext but omit the paired plaintext and key needed for the audit and post-seal validation. The missing-input stop was applied before creating controls or natural results; no readable text appeared.
