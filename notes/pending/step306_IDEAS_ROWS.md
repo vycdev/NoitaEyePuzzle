@@ -1,5 +1,0 @@
-| Idea | Tier | Status | Evidence | Next |
-| --- | --- | --- | --- | --- |
-| Step306: natural-source factorial for the fixed first-mismatch mask; L=8/24/48 × additional same-book copy quota=0/1/2, unchanged TB3/FA16/SR12 | 1 | COMPLETE, descriptive; no SIGNAL or exclusion | 32 balanced groups/cell, 864 packets, 31,104 pairs; all mask counts 0/32 with 95% reference upper .108881; each cell/arm 1,152 eligible pairs and 96 d=24. At quota0 FA16 any13 4→15→32 and SR12 5→32→32; TB3 0→0→1. 108-packet disjoint pilot; full physical/clean verification; 54 seed-replayed packets. [Report](../NATURAL_SOURCE_FIXED_MASK_SENSITIVITY_20261029.md) | Fresh geometry-controlled natural-source sharing with protected inherited motifs; requires new direction. |
-
-The natural-source grid changes long-return counts strongly, while every fixed-mask cell stays at zero with limited resolution; no readable Eye text was sought or recovered. Realized sharing is not monotone in the nominal dose because copies overwrite inherited motifs, so the result is conditional on this source law and supplies no Eye likelihood, mechanism selection or recovery-gate credit.
