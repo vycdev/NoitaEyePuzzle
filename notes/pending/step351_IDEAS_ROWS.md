@@ -1,0 +1,3 @@
+| 351 | Tier 1 | Independent book-stratified LF4 crossover | INVALID: detailed historical results were exposed before the required fresh seal, and the closure record followed initial dependency access; no prospective pilot or main cases were run. Independent small triangle and exact-tail arithmetic checks passed, but the required physical/export/null barriers were not built. |
+
+The attempted independent repetition cannot support a new language comparison because its exposure ordering was violated. A fresh unexposed executor should repeat the full prespecified barrier and study with a new disjoint namespace; no Eye text was examined or recovered.
