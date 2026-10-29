@@ -4,6 +4,8 @@
 
 Lane1 folded 11 finished handoffs containing 37 research rows, removed their pending copies, and verified an idempotent [hash/prose ledger](results/marathon16_20261029/LEDGER_FOLD.json). A concurrent two-row step201 revision was also preserved during rebase. Historical incomplete audits and binding stops remain intact. The [idea ledger](notes/IDEAS.md) and [research map](research-map.html) retain the evidence and corrections.
 
+Lane1 step229 additionally folded 11 finished handoffs / 16 research rows with [hash markers](results/joint_corner_encoder_20261029/LEDGER_FOLD.json); running steps were excluded.
+
 The owner's [98% plus certified-equivalence recovery gate](AGENTS.md) remains unchanged and unpassed. Generated bulk stays ignored with SHA256/size manifests. No external research post was made.
 
 Build the map with `python scripts/build_research_map.py` and check it with `node tests/test_research_map.cjs`.

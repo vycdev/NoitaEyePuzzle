@@ -1,8 +1,159 @@
-On October 29, 2026, we folded eleven finished research handoffs containing thirty-seven ledger rows, preserved a later two-row revision, and removed their pending copies.
-We proposed twenty artificial cipher mechanisms, including fifteen with new concrete rules compared with the existing research.
-All three tested mechanisms kept the required copied patterns, and two substantially reduced the share of returns near a message split.
-The larger tests still lost too much of the target symbol concentration and did not produce a full candidate.
-No readable Eye text appeared, and the next useful task is to test whether small changes between related context states can retain both concentration and delayed returns.
+On October 29, 2026, lane one integrated eleven more finished research handoffs containing sixteen research rows.
+The fold preserves incomplete checks and stopped experiments, so it does not turn them into successful results.
+Each handoff has a content hash, and repeating the fold leaves the ledger unchanged.
+Running steps remain outside this fixed fold, including the separate source-copy estimate.
+No readable Eye text appeared, and the next authorized work tests artificial context encoders at two fixed copying levels.
+
+## Step229 lane1 ledger fold — October 29, 2026
+
+Fixed start snapshot: 11 new handoffs, 16 research rows, 11 integrated pending files removed. Historical conclusions and procedural limits retained. Steps187,197,218,219,220,221,222,223,224 excluded; no later arrivals folded. [Receipt](../results/joint_corner_encoder_20261029/LEDGER_FOLD.json).
+
+<!-- step229-fold sha256:1349c4c708a66a0b18e30bcc7751754d5affab0ae7d12e9b0a1fdf6c1b2e9b82 step:202 -->
+
+### Step 202 handoff
+
+| Tier | Idea | Result | Evidence / limits |
+| --- | --- | --- | --- |
+| 1 | Saved encoder self-window screen after fixture repair | 0/768 fixed E1/lag-28 packets; 3/768 broader packets | Synthetic only; all three positives Finnish; 99 independent rescans and 15 physical roundtrips pass. Selected shared inputs and overlapping opportunities preclude an independent family-probability claim. [Report](SELF_WINDOW_COMPLETE_SCREEN_20261029.md) |
+
+The repaired screen found no fixed E1/lag-28 events and three broader events in 768 saved synthetic packets. The results agree with the earlier preliminary rows, but the retrospective repair, selected shared inputs, and missing TS4 provenance limit interpretation.
+
+<!-- /step229-fold -->
+
+<!-- step229-fold sha256:6bf7ef1b6c863e334110eb76991c7b8cf2ae148a424ed866d06acdd65d0780da step:207 -->
+
+### Step 207 handoff
+
+| 207 | Training-fit functional counts on all sixteen exposed supplied-key packets | T1 | 16/16 authenticated, full 83-site singleton-common-action closure; exact constructed functional counts, including four three-body pilots, with twelve main comparisons and physical replay. |
+
+All sixteen synthetic packets have certified distinct-transducer counts for their constructed training-preserving classes. The twelve historical main comparisons have no recorded mismatches, with one reachable-action diagnostic left outside the comparison; no readable text or Eye fit appeared.
+
+<!-- /step229-fold -->
+
+<!-- step229-fold sha256:0a1817150dcb2f7b2fe27af89bb7abc06a14a98089d816801dd2fa38da627a64 step:208 -->
+
+### Step 208 handoff
+
+### Step 208 handoff — Tier 1, procedural stop
+
+The two-factor experiment stopped after 18 of 32 menus when a required pre-seal comparison-report rehearsal was found incomplete, so its partial results are not a compliant census. Among those 18 supplied synthetic menus, training returns retained 68,140 genuinely joint actions and all returns retained 35,239, while full named ciphertext retained only the 18 supplied originals; no newly recovered readable text appeared.
+
+| Tier | Item | Status | Evidence / limit |
+|---|---|---|---|
+| 1 | Simultaneous two-factor sampled action menus | INCOMPLETE / procedural stop | 18/32 completed; independent gather/relative and selected scatter checks passed; no full-census seal or formal old-slice comparison. See `notes/TWO_FACTOR_ACTION_MENUS_20261029.md`. |
+
+<!-- /step229-fold -->
+
+<!-- step229-fold sha256:a2e98598a06132c157956c18697c71300fb9b8ee218bd6c6482999a1e4bd5c5c step:209 -->
+
+### Step 209 handoff
+
+| 209 | Tier 1 | Saved S01/S01F copied-window traces | 32 paired synthetic cases replayed; 2,070 eligible windows, 1,316/1,571 original/biased contradictions, with overlapping opportunities and nonblind boundary correction. | Descriptive only; step 191 STOP remains binding. |
+
+All 64 saved packets replayed, and independent arrow and state checks located contradictions and concrete phase-dependent ranking reversals. Guards, queues and locks can differ at the same failures, so the observed reversals do not by themselves isolate a cause.
+
+<!-- /step229-fold -->
+
+<!-- step229-fold sha256:6634b64699c2e95ffec3cfac35f8395413b597cd9c0de4b4932e8e39e7259532 step:210 -->
+
+### Step 210 handoff
+
+### Step 210 pending Tier 1 row
+
+| 210 | Finite-cycle fixed-offset coset certificate | UNRESOLVED on both general and single-83-cycle models; every component admits 83. Synthetic strict improvement over step 192 at N=3, 0/128 planted false rejections, 128/128 transformed-fixture and 123/128 independent-injection detections; independent methods agree. | [Report](COSET_FINITE_CYCLE_CERTIFICATES_20261029.md) |
+
+The stronger test proves that a small constructed set of four maps cannot have the specified coset form, even though the earlier bounded word test did not detect it. On the four published maps the test finds no contradiction, so whether those maps have that form remains unknown.
+
+<!-- /step229-fold -->
+
+<!-- step229-fold sha256:690c853ec346c9aa5e96569581b7d6818e6641087d8273d692e2078275a3694a step:211 -->
+
+### Step 211 handoff
+
+### Step 211 pending IDEAS rows
+
+| Tier | Finding | Evidence / limits |
+| --- | --- | --- |
+| 1 | TB3/O3 held-out separation stopped at preliminary capability barrier | 19-feature Gaussian pilot: 0/32 null detections, 32/32 one-SD shift detections, but only 20/32 shifted classifier BA ≥ .65 versus 26 required. No saved held-out test, S2 comparison, or pre-pilot model seal; later development recount and rehearsal passed, and independent replay confirmed all 64 classifier selections and accuracies. A previously viewed O3 packet fell in the digest held-out split, independently violating the requested access barrier. See [report](TB3_O3_HELDOUT_SEPARATION_20261029.md). |
+| 1 | Preliminary saved packet identity audit | 256 each in 121, 141, 166 TB3 and O3; 1,024 singleton source/key/ciphertext hash groups under checked representations including baseline-source hashes, nine common language/book blocks. Underlying source overlap and exchangeability remain unproved. |
+
+The preliminary classifier did not meet the required sensitivity check, so the held-out comparison was not run. The result neither establishes nor excludes separation between the saved families, and no readable text was sought or found.
+
+<!-- /step229-fold -->
+
+<!-- step229-fold sha256:d2f71c483b576eafe0f61e963619ce1573099afdfa05ca0965bb2ad08395bb7c step:212 -->
+
+### Step 212 handoff
+
+A book-trained language model preferred natural text to a shuffle in 62 of 64 trials, but the old source model assigned zero probability to every natural test packet. No readable decryption appeared, and the next step is to test a natural-source model with moves that can reach different legal plaintexts.
+
+| Tier | Hypothesis | Expected observation | Test | Result | Numerical evidence |
+|---|---|---|---|---|---|
+| 1 | A book-trained class prior detects natural order after frequency-rank reduction. | Natural windows outrank unigram-matched shuffles. | Frozen training/heldout book split, interpolated Kneser-Ney orders 2/3, A=6 primary and A=4 secondary. | UNCLEAR for anonymous class recovery; named power PASS. | A6 order3: 62/64 named,51/64 anonymous; heldout EN/FI2.483781/2.536476bits/class. A4:60/64 named,58/64 anonymous. |
+| 1 | Adding the language likelihood to step157 separates natural truth from wrong classes. | At least7/8 strict wins, positive median finite gain and matched-null gain at most half. | Eight natural plants and4 opening/unigram-preserving nulls at each A; unchanged170 truth-started complete-decoding walk. | UNCLEAR: frozen additive comparison unassessable; no recovery/gate credit. | 24/24 zero-source texts certified by missing mandatory motifs; A6 all12 roots isolated. A4 four plants/two nulls yield192 distinct per-case wrong classes,267 class/length rows; additive margins all undefined,0/8 demonstrated strict wins at either A. |
+| 1 | Prior discrimination can estimate a98% recovery length. | A finite ciphertext-conditioned information gain supports extrapolation. | Pilot likelihood-ratio proxy and step181 residual-entropy bookkeeping. | UNCLEAR; no defensible recovery-length estimate. | Anonymous pilot median0.030159bits/class; named0.097826. Optimistic fixed32-class entropy bookkeeping crosses at116tokens but is not98%-character recovery and cannot transfer N5 toN11/83. |
+
+Report: [LM_SOURCE_PRIOR_MARGIN_20261029.md](LM_SOURCE_PRIOR_MARGIN_20261029.md). Receipts: `results/lm_source_prior_margin_20261029/`. Exact170 precheck45rows/32classes PASS; independent291legal witnesses/39,867characters PASS. No Eye body, scratch/private fixture or step197 artifact access; shared ledgers/maps untouched.
+
+NEXT: Test a normalized, tree-conditioned natural-language prior on fresh A=4 plants using complete-preserving multi-factor alternatives.
+
+<!-- /step229-fold -->
+
+<!-- step229-fold sha256:603b9d3433c5030dda77b49936d1e39450295750bcc6ce3f6108b98bc7e7cfff step:213 -->
+
+### Step 213 handoff
+
+|Date / Tier|Hypothesis|Test|Result|Limits / report|
+|---|---|---|---|---|
+|2026-10-29 / Tier1 / step213 algebra|The13-run requires exact equality of the two four-token action products.|Exact paired permutation/read-path equations; exhaustive decks<=7; Q4 FIFO and support bounds.|NOTHING / proof PASS: no formula mismatch; R1 impossible, Q4 R2 impossible at the two re-entry boundaries; k3 single-fork shared-run bound .216280/.254187.|Source-qualified bounds, no Eye fitting or actual-input bits. [Report](THIRTEEN_RUN_THEORY_20261029.md).|
+|2026-10-29 / Tier1 / step213 census|Saved long runs identify merger versus finite reader-path agreement.|1408 original supplied-plaintext packets,1446016 physical characters; all>=8 returns,64-lag and full-body.|NOTHING / R3 counts0/0/1/1/254/0 for121TB3/TB6,166TB3,O3,Q4,TS4; Q4 R4=5; R2=0; all full-mask counts0.|Full-body adds one Q4 R3; selected saved priors, no population exclusion.|
+|2026-10-29 / Tier1 / step213 constructive|A controlled shared tail sustains Q4 R3 returns without a word-product identity.|Two fixed source laws,32 matched Q4/TC pairs each plus joint-alphabet-shuffle controls; legal power32/32; Holm2 p<.01 and all six floors>=4/32.|NOTHING / Advance: none; max-offset floor0/32 in every arm. single_fork Q4=32/32,mask=0/32,floors=25/28/0/23/31/22; single_fork Q4 shuffle=32/32,mask=0/32,floors=23/28/0/22/29/22; single_fork TB3=0/32,mask=0/32,floors=19/25/0/20/21/16; single_fork TB3 shuffle=0/32,mask=0/32,floors=19/25/0/21/23/12; two_four_substitutions Q4=4/32,mask=0/32,floors=25/28/0/23/31/22; two_four_substitutions Q4 shuffle=3/32,mask=0/32,floors=24/28/0/22/30/22; two_four_substitutions TB3=0/32,mask=0/32,floors=21/25/0/20/22/20; two_four_substitutions TB3 shuffle=0/32,mask=0/32,floors=22/27/0/22/24/14|Engineered empirical source law, zero readable discovery or gate credit; no calibrated leading-family weight change.|
+
+Long synthetic returns usually kept the same plaintext while the two full cipher states stayed different. The pilot tested two deliberately copied sources, so it supplies no numerical key/plaintext bits or calibrated likelihood for the actual Eye messages.
+
+NEXT: Derive a source-memory killed-pair calculation for the Q4 two-four-substitution mask, validated against the sealed synthetic traces.
+
+<!-- /step229-fold -->
+
+<!-- step229-fold sha256:a0c672a0eb02f80686c1c23020f6bb4a4c73b2169535bc637daa6617cffda305 step:215 -->
+
+### Step 215 handoff
+
+| 215 | Continuous directional score capability on saved TB3/Q4/O3 | Tier 1; preparation barrier incomplete, pilot run in error; exploratory pilot own 0/64, moderate shift 44/64, Q4 0/64, O3 0/64 at .01; main NOT_RUN; no Eye evaluation or recovery credit. | [Report](CONTINUOUS_DIRECTIONAL_SCORE_CAPABILITY_20261029.md) |
+
+The fixed four-coordinate score had sufficient p-value resolution but failed both required pilot detection thresholds. Preparation did not fully rehearse the required finalizer and independent fit before the pilot, so the pilot is descriptive and cannot qualify a later target run.
+
+<!-- /step229-fold -->
+
+<!-- step229-fold sha256:70ea68f65d15975992302f5fce8431e454eff49900e63f5a6f29c8a801dfa37d step:216 -->
+
+### Step 216 handoff
+
+### Step 216 pending Tier 1 row
+
+| Item | Status | Evidence | Next |
+|---|---|---|---|
+| Saved-bank symmetry census: original S01/S02 and CH8/CH9 | INCOMPLETE; formal PASS prohibited | 224 authenticated selected originals; 16-packet rehearsal, 519 runs, 14,543 bank ticks and zero pilot prediction errors. Full prediction seal was taken while its writer was active and mismatched the completed file; validator rejected it before full ciphertext measurement. | A separately named predeclared rerun with writer-exit verification before sealing. |
+
+The pilot showed that an observed isomorphism can survive even when the stronger all-letter bank map fails, and that synchronized context can still face a previous-face omission obstruction. The full census did not produce a validated result because its prediction seal was premature; no recovery or cipher-signal credit is claimed.
+
+Continuation: the original seal authenticated 4,599 complete rows; excluding the possibly incomplete terminal packet left 4,572 runs in 155 packets, with zero independent first-conflict or 132,311 bank-tick errors. Independent physical decode and re-encode passed all 224 packets; the unsealed 69-packet prediction tail remains unavailable for formal measurement under the no-reseal rule.
+
+Further continuation: an independent state reconstruction checked 230,048 emission states and 19,093,984 raw-bank entries across all 224 packets, including CH9; all agreed with the frozen tracer. The original seal-mismatch rule still prohibits a formal full-census pass or regrading the unsealed prediction tail.
+
+<!-- /step229-fold -->
+
+<!-- step229-fold sha256:a162841c4888edffee0f5f002a291461dd59a20e7fdd5f46ed661e28de379447 step:217 -->
+
+### Step 217 handoff
+
+| Tier | Item | Result | Evidence |
+| --- | --- | --- | --- |
+| 1 | Independent same-offset census rebuild | INCOMPLETE: all 384 selected identities and five original file pins match; two independent interval enumerators agree on 12 pilot packets and 485 windows. Full preparation gate and census not completed; no replication claim. | notes/SAME_OFFSET_CHART_CENSUS_REDTEAM_20261029.md |
+
+The original input files and selected packet identities matched the published pins. The independent pilot recount agrees internally, but the graph, codec, mutation and comparison checks remain incomplete, so the historical census has not been independently confirmed.
+
+<!-- /step229-fold -->
 
 ## Marathon16 completed screen — October 29, 2026
 
