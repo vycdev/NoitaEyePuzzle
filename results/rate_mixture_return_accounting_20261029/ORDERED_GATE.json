@@ -1,0 +1,9 @@
+{
+  "utc": "2026-10-29T15:40:31Z",
+  "status": "DISCREPANCY; STOP",
+  "stage": "frozen ordered four-pair capability gate",
+  "diagnosis": "The gate wrapper passed all five bin opportunities to account.margins, whose slope expects four; its weighted mean therefore includes the fifth opportunity in its denominator. The independent step155 function uses only the first four. This is a wrapper error, not evidence of a physical-model discrepancy.",
+  "diagnostic_example": {"trial":146020005,"arm":"BASE","wrapper_slope":-0.007064088234773125,"step155_slope":-0.05946252388916759,"account_four_bin_slope":-0.05946252388916759,"difference":0.05239843565439446},
+  "condition": "The original task explicitly requires stopping on a discrepancy after formal freeze. The frozen wrapper was not edited, and the ordered census and validation were not run.",
+  "prior_exposure": "Original census and independent comparisons were already inspected; original receipts are preserved."
+}
