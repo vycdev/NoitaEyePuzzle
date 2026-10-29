@@ -80,4 +80,5 @@ This synthetic-only source intervention supplies no readable Eye text, cipher SI
 
 NEXT: Test delayed, position-aligned shared continuations beginning after all 32-position return windows on fresh m8 synthetic packets, with a binding power pilot.
 
-Delivery handoffs: step95_IDEAS_ROWS.md (18 rows), step98_IDEAS_ROWS.md (4 rows); **22 total folded rows**, plus four step99 rows. Step98 was fetched and fast-forwarded before the final map checks; its research outputs were not used in this experiment.
+
+Delivery handoffs: step95_IDEAS_ROWS.md (18 rows), step98_IDEAS_ROWS.md (4 rows), step100_IDEAS_ROWS.md (3 rows); **25 total folded rows**, plus four step99 rows. Late handoffs were fetched and fast-forwarded before the final map checks; their research outputs were not used in this experiment.

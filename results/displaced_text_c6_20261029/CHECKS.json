@@ -16,15 +16,21 @@
         "tests/test_research_map.cjs"
       ],
       "exit_code": 0,
-      "output": "\u2714 ledger is one rooted tree with every node reachable and no orphan or cycle (5.905417ms)\n\u2714 search returns a matching leaf and its ancestors, without unrelated leaves (12.435125ms)\n\u2714 scoped-exclusion filtering keeps open ancestors visible (3.034334ms)\n\u2714 focus and pinned filters select only their own matches while retaining paths (3.884ms)\n\u2714 calibration and capped Eye evidence stay separate and the root remains unsolved (0.786875ms)\n\u2714 every branch has a concrete entry condition and stopped searches have a revisit gate (253.585792ms)\n\u2714 rule paths preserve scope and route coverage accounts for every descendant once (4.80175ms)\n\u2714 guided steps retain ancestors and immediate choices without pulling in other branches (0.717125ms)\n\u2714 child groups preserve direct parent choices and subtree counts keep statuses separate (5.701583ms)\n\u2714 page script references only IDs present in the HTML template (1.293166ms)\n\u2714 actual page script renders, selects details, filters, and pins through DOM events (187.434791ms)\n\u2139 tests 11\n\u2139 suites 0\n\u2139 pass 11\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 500.315208\n"
+      "output": "\u2714 ledger is one rooted tree with every node reachable and no orphan or cycle (5.413083ms)\n\u2714 search returns a matching leaf and its ancestors, without unrelated leaves (12.55475ms)\n\u2714 scoped-exclusion filtering keeps open ancestors visible (3.131542ms)\n\u2714 focus and pinned filters select only their own matches while retaining paths (3.949333ms)\n\u2714 calibration and capped Eye evidence stay separate and the root remains unsolved (0.763917ms)\n\u2714 every branch has a concrete entry condition and stopped searches have a revisit gate (251.597875ms)\n\u2714 rule paths preserve scope and route coverage accounts for every descendant once (4.694708ms)\n\u2714 guided steps retain ancestors and immediate choices without pulling in other branches (0.725583ms)\n\u2714 child groups preserve direct parent choices and subtree counts keep statuses separate (5.487208ms)\n\u2714 page script references only IDs present in the HTML template (1.031458ms)\n\u2714 actual page script renders, selects details, filters, and pins through DOM events (171.005166ms)\n\u2139 tests 11\n\u2139 suites 0\n\u2139 pass 11\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 480.317625\n"
     }
   ],
   "artifact_budget": {
     "verdict": "PASS",
     "command": "python -B scripts/check_artifact_budget.py",
-    "initial_staged_results_files": 19,
-    "initial_new_results_bytes": 196587,
-    "initial_largest_results_bytes": 40862,
-    "final_recheck_required_after_metadata_refresh": true
+    "study_staged": {
+      "results_files": 19,
+      "new_results_bytes": 199365,
+      "largest_results_bytes": 40862
+    },
+    "late_handoff_followup_staged": {
+      "results_files": 5,
+      "new_results_bytes": 0,
+      "largest_results_bytes": 39571
+    }
   }
 }

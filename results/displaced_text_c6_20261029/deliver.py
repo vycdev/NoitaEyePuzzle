@@ -210,10 +210,15 @@ def fold_late():
             n['limits']+=' Step98 integration is documentation only:lane1 reruns no Eye/scorer/finite-m/diagnostic work;historical and independent source laws differ at opening forks,not silently regraded.'
             ev=dict(path='notes/FINITE_M_REDTEAM_20261029.md',label='Step98 folded independent finite-m red-team and source-rule diagnostic handoff')
             if not any(e['path']==ev['path'] for e in n['evidence']):n['evidence'].append(ev)
+        elif p.name=='step100_IDEAS_ROWS.md':
+            n['observed']+=' Step100 handoff: C3-16 retains joint card/S2 compatibility but only 1/256 b-corners and 0/256 triple corners; C3-12 has zero of both, fails joint S2; both LIKE-m16 under their frozen rule.'
+            n['limits']+=' Step100 is integrated documentation only; no C3 plant, Eye computation, action-shape variant or closure count was run by step99.'
+            ev=dict(path='notes/C3_SHAPE_REPLICATION_20261029.md',label='Step100 folded C3 replication and low corner counts')
+            if not any(e['path']==ev['path'] for e in n['evidence']):n['evidence'].append(ev)
         else:n['observed']+=' Late handoff '+p.name+' folded verbatim into notes/IDEAS.md during step99.'
         added.append(x);p.unlink()
     path.write_text(text);mpath.write_text(json.dumps(m,ensure_ascii=True,indent=2)+'\n');h['fragments']+=added;h['total_folded_rows']+=sum(x['rows'] for x in added);R.save('HOUSEKEEPING.json',h)
-    note=R.ROOT/'notes/DISPLACED_TEXT_C6_20261029.md';t=R.raw(note).decode();t+='\nDelivery handoffs: '+', '.join(Path(x['path']).name+' ('+str(x['rows'])+' rows)' for x in h['fragments'])+'; **'+str(h['total_folded_rows'])+' total folded rows**, plus four step99 rows. Step98 was fetched and fast-forwarded before the final map checks; its research outputs were not used in this experiment.\n';note.write_text(t)
+    note=R.ROOT/'notes/DISPLACED_TEXT_C6_20261029.md';t=R.raw(note).decode();t=re.sub(r'\nDelivery handoffs: [^\n]*\n','\n',t);t+='\nDelivery handoffs: '+', '.join(Path(x['path']).name+' ('+str(x['rows'])+' rows)' for x in h['fragments'])+'; **'+str(h['total_folded_rows'])+' total folded rows**, plus four step99 rows. Late handoffs were fetched and fast-forwarded before the final map checks; their research outputs were not used in this experiment.\n';note.write_text(t)
     R.clock('late handoff fold checkpoint',added_rows=sum(x['rows'] for x in added),total_folded_rows=h['total_folded_rows'])
 def checks():
     R.clock('delivery checks before');results=[]
