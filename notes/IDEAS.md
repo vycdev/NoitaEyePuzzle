@@ -1,12 +1,88 @@
-On October 29, 2026, we combined twenty-five lane handoffs covering deck differences, return timing, two-class actions and small synthetic solvers.
-The two-class audit produced 16 corner cases and 13 stronger cases out of 256, but a late required check leaves its replication procedurally incomplete and its returns still occur too early.
-Changing the return window did not remove the finite-deck mismatch, and the favourite-label test failed its random-control calibration.
-Other audits stopped for missing paired inputs, a weak feasibility pilot or incomplete controls, while all five resumed encoder screens remained partial.
-No readable Eye text appeared, and the next task is to derive which deck differences can sustain a flat return rate using synthetic data only.
+On October 29, 2026, we combined thirty lane handoffs containing seventy-four research rows and studied what a steady return rate can reveal.
+A single changed letter can produce steady returns, so that pattern alone does not reveal how many physical sites changed or how many later letters differ.
+Of 157 simulation settings, 133 met the strict comparison in every lag bin and 24 failed it, with every failure retained.
+The two-group deck with short source edits remains a conditional lead, while later lane checks still fail to explain the full return shape.
+No readable Eye text appeared, and the next test should measure whether return patterns identify the hidden letter actions when other parts of the cipher are given.
 
-## Lane handoffs 104 and 109–134 — October 29, 2026
+## Flat return-rate theory — October 29, 2026
+
+Owner/orchestrator step122/lane1, synthetic Tier1. [Report](FLAT_HAZARD_THEORY_20261029.md), [complete validation review](../results/flat_hazard_theory_20261029/VALIDATION_REVIEW.json), [conditional table](../results/flat_hazard_theory_20261029/CONSTRAINT_TABLE.csv). No Eye array read/hash/fit, readable text, cipher SIGNAL, recovery-gate credit or Tier2 promotion. Every >2SE application is marked WRONG_BY_REQUIRED_2SE_RULE; no universal simulation PASS is claimed.
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits |
+| --- | --- | --- | --- | --- |
+|2026-10-29 / Tier1 / FHT122-law|Shared-letter conjugation gives an exact fixed-key return first moment.|83-site membership vector and6889-entry H;8keys,870distinct letter pairs each,112tiny histories.|NOTHING / exact finite PASS;6960physical unequal-letter updates and all shared-path checks agree.|IID source or augmented source state required; support count alone is not Markov; no action recovery.|
+|2026-10-29 / Tier1 / FHT122-TC|TC support exchange may create an almost flat elevated rate.|Exact fresh-action kF kernel,6profiles x4m,4000physical pairs/cell.|UNCLEAR / mean identity error<=5.69e-14;rho .95449–.96319;17/24cells every-bin2SE,7fail.|Fresh unconditioned S/T/readers,not fixed-letter rejected-key prior; k78 may require several earlier edits.|
+|2026-10-29 / Tier1 / FHT122-MC|Analytic return means should match physical simulation in every declared bin.|157cells,4000independent pair/packet units each;5bins;whole-packet SE for related pairs.|UNCLEAR / required-rule FAIL:133/157cells pass,24cells/25of785bins wrong under2SE rule,maxabsz2.87426;5108000pair windows.|No changed thresholds,seeds or reruns; exact proofs separately audited; no blanket formula validation.|
+|2026-10-29 / Tier1 / FHT122-region|A declared source/key grid may match all four published window32 bins.|32fixed-key cells,4000nine-body packets each,36coupled pairs,2000/2000split-conformal.|UNCLEAR /8/32compatible;uniform8L3/4,20L1;TC8L3/4,12L3/4,20L1;all8formula checks pass.|One key per family/m,uniform30-token tree source;not historical armA,not a source-independent parameter bracket;4of8retain64-bin comparison.|
+|2026-10-29 / Tier1 / FHT122-single|One legal fork may produce flat returns without later differences.|Legal m8/12/16/20 uniform+TC witnesses withk3;additionaluniform20k78;4000pairs each.|NOTHING / pathwise equality equals fixed-reader choice onall36000pairs;flatp1/16,0lateredits;7/9every-bin2SE,2fail.|Artificial two-letter source and unusual keys;logical existence only,not full Eye explanation.|
+|2026-10-29 / Tier1 / FHT122-bits|A valid stationary-reader assumption would restrict support choices.|Exact iid total+shape proxy95 rule; parity/distance counts;5040global+144class permutations.|UNCLEAR / globalmixk77–79,m20only,28.605supportbits or22.230after83rotations;unconditionalbounds77.605/82.908/~83/~83bits.|Flatness alone gives no lowerk bound or this reduction; support bits are not key entropy; no actual solver domain pruned.|
+|2026-10-29 / Tier1 / FHT122-geometry|Published pair censoring must be accounted for before a rate comparison.|All36published lengths/prefixes,windows16/32/64.|NOTHING /576/1152/2304opportunities,0censor,minavailable73;window32rate.0572917,late64half.0147569.|Published constants only;flat applieswindow32;initial35-entry/group transcription stopped before scores and was corrected prospectively for table.|
+|2026-10-29 / Tier1 / FHT122-fold|Shared ledger must retain lane verdicts and stops.|Fold30handoffs/74rows with original hashes,including late119/121/124–140;source reports linked.|NOTHING / documentation only;113proceduralINCOMPLETE,114WEAK,111WINDOW-STABLE,112/115/117stops preserved alongside qualified later followups.|No rerun or retrospective gate credit;AGENTS unchanged.|
+
+NEXT: Measure action-key identifiability with S and readers supplied on fresh TC+BE(3) differential-return plants against same-source wrong-key and lag-only controls.
+
+## Lane handoffs 104 and 109–140 — October 29, 2026
 
 Steps 118 and 120 arrived on the first pull/rebase and are included. Documentation fold only; original verdicts, stop conditions and scope are retained below. No experiment was rerun and no recovery credit is added.
+
+### Step 140 handoff
+
+Six source-knob arms retained the structure card but none significantly improved the frozen early-deficit/flat-plateau shape over TB3, so the binding pilot stopped before screening or confirmation. No readable Eye text appeared; the frozen reading is SHAPE OBSTRUCTION for this finite source menu, with no model exclusion or recovery-gate credit.
+
+| Hypothesis | Expected observation | Test | Tier1 result and numerical evidence |
+| --- | --- | --- | --- |
+| Step121 onset-corner compatibility also supplies the Eye lag shape. | Saved onset corners overlap a predeclared shape region. | Complete authenticated TB3/TB6 confirmations256 each plus T0 pilot32; single D66 statistic, independent recount and card replay. | NOTHING for requested shape lead: Eye D66=.568639, lower rank1/257 in both TB3/TB6; onset+shape4/256 and3/256. All544 checks pass. |
+| B1: BE(1): one same-book length1 replacement immediately after each fork. | Lower D66 toward Eye with structure retained. | Namespace140000000,32 balanced packets vs savedTB3n256; MWp<.01 and each structure item>=4/32. | NOTHING: p=0.999740240995; D66median=67.0633; corner/triple/onset/onset+shape=15/8/0/0; structurePASS. |
+| B2: BE(2): one same-book length2 replacement immediately after each fork. | Lower D66 toward Eye with structure retained. | Namespace140000000,32 balanced packets vs savedTB3n256; MWp<.01 and each structure item>=4/32. | NOTHING: p=0.576321610812; D66median=47.5219; corner/triple/onset/onset+shape=22/17/0/0; structurePASS. |
+| SP3: One child per fork; three independent same-book singleton replacements at offsets1,9,17 after fork. | Lower D66 toward Eye with structure retained. | Namespace140000000,32 balanced packets vs savedTB3n256; MWp<.01 and each structure item>=4/32. | NOTHING: p=0.999607339382; D66median=74.9693; corner/triple/onset/onset+shape=18/11/0/0; structurePASS. |
+| D4: BE(3) delayed4 positions: replace positions fork+5 through fork+7. | Lower D66 toward Eye with structure retained. | Namespace140000000,32 balanced packets vs savedTB3n256; MWp<.01 and each structure item>=4/32. | NOTHING: p=1; D66median=160.345; corner/triple/onset/onset+shape=10/6/0/0; structurePASS. |
+| MX: Per fork independently choose length1 or12 with equal probability; immediate same-book block. | Lower D66 toward Eye with structure retained. | Namespace140000000,32 balanced packets vs savedTB3n256; MWp<.01 and each structure item>=4/32. | NOTHING: p=0.995523452694; D66median=64.3958; corner/triple/onset/onset+shape=18/11/0/0; structurePASS. |
+| P12: Immediate same-book block length12, skipping any site covered by a baseline copied-motif event in any selected descendant; do not fill skipped sites elsewhere. | Lower D66 toward Eye with structure retained. | Namespace140000000,32 balanced packets vs savedTB3n256; MWp<.01 and each structure item>=4/32. | NOTHING: p=0.650292333585; D66median=48.6181; corner/triple/onset/onset+shape=22/17/1/1; structurePASS. |
+| Source/codec/scorer implementation is reproducible. | All independent controls agree. | Physical scatter/lag/scalar/shape checks24 packets;16 full seed replays; complete structural checks192. | PASS:197,184 roundtrip characters,0 doubles,0 guards,max error9.95e-13. |
+
+[Report](TC_LAG_PROFILE_20261029.md); [compact receipts](../results/tc_lag_profile_20261029/). Screens/confirmations NOT_RUN by binding stop. NEXT: resample post-fork substitution rate with TC/block timing fixed, testing the conditional5–32 hazard slope on fresh synthetic packets.
+
+Source report: [Tc Lag Profile 20261029](TC_LAG_PROFILE_20261029.md).
+
+### Step 139 handoff
+
+| Tier | Test | Evidence and scope |
+| --- | --- | --- |
+| Tier 1 | Saved two-class common-shuffle regime audit | Synthetic saved step113 m16-L3 only; authenticated 256 packets split 132 kS=0 and 124 kS>0. Corners 9/132 versus 7/124, triples 9 versus 4, E8≤.227 1 versus 0; sole low-E8 packet has S2=51, so timing is not repaired. Independent precheck and full recount pass; accepted letter swaps and U_a still cross classes when common S does not. Descriptive fixed-prior strata, not Eye fit, causality, exclusion, or recovery evidence. See notes/TC_KEY_REGIME_AUDIT_20261029.md. |
+
+The saved prior mixes common-shuffle regimes with markedly different b and C6 distributions, while corners occur in both. Neither group solves the early-return timing mismatch, and these synthetic observations do not establish the Eye's regime.
+
+Source report: [Tc Key Regime Audit 20261029](TC_KEY_REGIME_AUDIT_20261029.md).
+
+### Step 138 handoff
+
+| Task | Result | Evidence |
+|---|---|---|
+| Per-language S2 containment in saved TC confirmations | COUNT AUDIT COMPLETE: 1,024/1,024 direct S2 and opportunity recounts agree; 0/8 language flags differ from pooled. | [Audit](TC_LANGUAGE_S2_AUDIT_20261029.md) |
+
+All four pooled intervals and all eight English/Finnish intervals contain 66, with no split failures. These overlapping descriptive checks do not establish source robustness or repair step 113’s late prerequisites.
+
+Source report: [Tc Language S2 Audit 20261029](TC_LANGUAGE_S2_AUDIT_20261029.md).
+
+### Step 136 handoff
+
+| Tier | Task | Result | Evidence |
+| --- | --- | --- | --- |
+| 1 | Dense two-class fixed actions with shared four-site core | INCOMPLETE binding precheck; exploratory cores raise returns but miss S2 containment and card scalars | [Screen report](FOUR_SITE_CORE_SCREEN_20261029.md) |
+
+A shared four-site action core raised median returns sharply in fresh synthetic tests, but overshot the target and concentrated symbol frequencies. The binding precheck omitted historical fields before the pilot, so these results have no gate credit; no readable text appeared.
+
+Source report: [Four Site Core Screen 20261029](FOUR_SITE_CORE_SCREEN_20261029.md).
+
+### Step 135 handoff
+
+Tier 1: O3 affine/projective fixed actions produced 219/87/41 corner/triple/onset hits in 256 fresh synthetic cases, with S2 central 95% [7, 42] and all card/structure requirements passing. The numerical replication is qualified because the precheck copied common-shuffle and rejection scaffolding; a separate independent implementation matched all 256 keys only after confirmation, so the binding independence requirement was not met.
+
+| Tier | Candidate | Result | Interpretation |
+| --- | --- | --- | --- |
+| 1 | O3 low-return replication and supplied-token accounting | Qualified numerical replication; pilot PASS; 219/87/41, S2 [7,42], E8 median .250; no readable text | Equal-token returns at lags 1–32: O3 3,492/191,241 versus TC 26,214/191,241; unequal-token rates 1,584/103,671 versus 1,609/103,671. Descriptive supplied-key accounting; late independent key audit does not repair the binding precheck. |
+
+Source report: [O3 Return Redteam 20261029](O3_RETURN_REDTEAM_20261029.md).
 
 ### Step 134 handoff
 
