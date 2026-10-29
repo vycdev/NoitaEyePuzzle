@@ -1,2 +1,3 @@
 Development parse failure: missing closing parenthesis in streaming loop; repaired before freeze and rerun.
 System python lacked numpy and tried a nonlocal bytecode cache; switched to the supplied venv and disabled bytecode before freeze.
+Continuation development: independent table exporter incorrectly emitted [0,1] for an empty stratum; corrected to missing endpoints before the new freeze.
