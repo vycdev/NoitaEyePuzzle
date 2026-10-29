@@ -1,0 +1,74 @@
+{
+  "closed": {
+    "characters": 110916,
+    "files": {
+      "fixed_pairs.jsonl": {
+        "bytes": 771185,
+        "sha256": "7c5a904649b36c1690aa40bdd4c83b067ae0804739eaf60a68bedaec9288938b"
+      },
+      "pairs.jsonl": {
+        "bytes": 1361658,
+        "sha256": "d0cb9bfbfd9921c871a364d40890b6c62d90741502fda8f036053a2a651e6ee3"
+      },
+      "physical.jsonl": {
+        "bytes": 8388,
+        "sha256": "4cf333e1155add938d6682cf008bcc6513256db833bcc96e5f698ad320595ac0"
+      },
+      "witnesses.jsonl": {
+        "bytes": 1316721,
+        "sha256": "3a555c5381140a9192356ae1c8802a4a7a1ed76afb133eacc28473c86923a47e"
+      }
+    },
+    "fixed_pairs": 54,
+    "guards": 37563,
+    "packets": 108,
+    "pairs": 3888,
+    "witnesses": 193
+  },
+  "controls": {
+    "broken13_serialized_report_clean": true,
+    "broken17_serialized_report_clean": true,
+    "clean_reconstruction_rejects_valid_hash_corruption": true,
+    "duplicate_rejected": true,
+    "missing_rejected": true,
+    "planned32_instrument_effect": {
+      "all_ci": [
+        0.8911188393206471,
+        1.0
+      ],
+      "language_step": 0.0625,
+      "limitation": "Altered ciphertext, duplicated base instrument, target pair only; detection is not physical power or an independent population sample.",
+      "step": 0.03125,
+      "zero16_ci": [
+        0.0,
+        0.2059072142078227
+      ],
+      "zero_ci": [
+        0.0,
+        0.10888116067935288
+      ]
+    },
+    "positive13_serialized_report_clean": true,
+    "positive17_serialized_report_clean": true,
+    "short_masks_boundaries": {
+      "absolute_boundaries": "PASS",
+      "binary_strings": 4094
+    },
+    "truncated_rejected": true,
+    "valid_hash_semantic_corruption_rejected": true
+  },
+  "forecast_scope": "8x pilot main, 8x complete clean physical rebuild, 1x seed replay, 1x controls; multiplied by two; all fixture overhead included in pilot elapsed.",
+  "ids": [
+    306010000,
+    306010002,
+    306010001,
+    306010003
+  ],
+  "language_zero_upper": 0.2059072142078227,
+  "packets": 108,
+  "planned_count_resolution": 0.03125,
+  "planned_zero_upper": 0.10888116067935288,
+  "seconds": 6.345240582944825,
+  "status": "PASS",
+  "twice_pilot_forecast_seconds": 228.4286609860137
+}

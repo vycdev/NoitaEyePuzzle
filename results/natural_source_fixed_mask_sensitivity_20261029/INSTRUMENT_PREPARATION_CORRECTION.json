@@ -1,0 +1,6 @@
+{
+  "stage": "instrument fixtures, before the disjoint 108-packet pilot or any main ciphertext",
+  "diagnostic": "Report discordance assumed all arms/cells exist even for a one-packet instrument. The correct response is no discordance for absent comparisons. Added explicit complete-pair selector; main still requires every selected packet.",
+  "retained": "Initial fixture packets and generated/initial_controls, prior seals retained. No model/source/counter/endpoint changes. Actual pilot remains disjoint and ungenerated.",
+  "decision": "Complete missing report route, refreeze, rerun the whole instrument suite and then the actual pilot; main remains barred until all controls and forecast pass."
+}
