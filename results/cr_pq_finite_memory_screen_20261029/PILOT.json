@@ -1,0 +1,60 @@
+{
+  "status": "COMPLETE",
+  "tests": [
+    {
+      "arm": "CR",
+      "metric": "E8",
+      "p": 0.050102459732443094,
+      "holm": 0.10020491946488619
+    },
+    {
+      "arm": "CR",
+      "metric": "S2",
+      "p": 0.28104151505976915,
+      "holm": 0.28104151505976915
+    },
+    {
+      "arm": "PQ",
+      "metric": "E8",
+      "p": 1.9301194697618484e-05,
+      "holm": 5.7903584092855453e-05
+    },
+    {
+      "arm": "PQ",
+      "metric": "S2",
+      "p": 2.4633482098579407e-07,
+      "holm": 9.853392839431763e-07
+    }
+  ],
+  "arms": {
+    "CR": {
+      "n": 32,
+      "E8_missing_pairs": 0,
+      "structure": {
+        "passages": 0,
+        "extras": 0,
+        "max_offsets": 0,
+        "closures": 0,
+        "noncommuting": 0,
+        "triangle_agreements": 0
+      },
+      "doubles": 0,
+      "advance": false
+    },
+    "PQ": {
+      "n": 32,
+      "E8_missing_pairs": 0,
+      "structure": {
+        "passages": 0,
+        "extras": 1,
+        "max_offsets": 0,
+        "closures": 0,
+        "noncommuting": 0,
+        "triangle_agreements": 0
+      },
+      "doubles": 0,
+      "advance": false
+    }
+  },
+  "forecast": "single-worker pilot elapsed recorded in CLOCK; remaining main bounded to 64 per passing arm"
+}
