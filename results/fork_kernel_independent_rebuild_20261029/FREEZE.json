@@ -1,0 +1,242 @@
+{
+  "checks": {
+    "capability": {
+      "fits": 256,
+      "groups": 16,
+      "mean_contrast_error": 0.00048814101669643513,
+      "no_effect_false_positives": 0,
+      "one_sided_95_lower": 0.9768675947482532,
+      "pairs_per_group": 16,
+      "pass": true,
+      "replicates": 128,
+      "responses": "independent Bernoulli",
+      "seed": 276021,
+      "success_definition": "fitted first-lag agreement-minus-disagreement contrast >= half planted contrast",
+      "successes": 128,
+      "true_contrast": 0.7438046554887283
+    },
+    "comparison": {
+      "changed_verdict_detected": "PASS",
+      "missing_field_detected": "PASS",
+      "schema_only_fake_comparison": "PASS",
+      "within_tolerance_nonzero": "PASS"
+    },
+    "groups": {
+      "key_plaintext_leak": false,
+      "pilot_characters": 16432,
+      "pilot_packets": 16,
+      "pilot_seconds": 3.5189582919701934,
+      "pilot_trials": [
+        [
+          "229",
+          "en",
+          229000005
+        ],
+        [
+          "229",
+          "en",
+          229000006
+        ],
+        [
+          "229",
+          "en",
+          229000007
+        ],
+        [
+          "229",
+          "en",
+          229000014
+        ],
+        [
+          "229",
+          "fi",
+          229000000
+        ],
+        [
+          "229",
+          "fi",
+          229000001
+        ],
+        [
+          "229",
+          "fi",
+          229000002
+        ],
+        [
+          "229",
+          "fi",
+          229000003
+        ],
+        [
+          "234",
+          "en",
+          234310005
+        ],
+        [
+          "234",
+          "en",
+          234310006
+        ],
+        [
+          "234",
+          "en",
+          234310007
+        ],
+        [
+          "234",
+          "en",
+          234310014
+        ],
+        [
+          "234",
+          "fi",
+          234310000
+        ],
+        [
+          "234",
+          "fi",
+          234310001
+        ],
+        [
+          "234",
+          "fi",
+          234310002
+        ],
+        [
+          "234",
+          "fi",
+          234310003
+        ]
+      ],
+      "split_counts": {
+        "229:en:heldout": 8,
+        "229:en:train": 8,
+        "229:fi:heldout": 8,
+        "229:fi:train": 8,
+        "234:en:heldout": 64,
+        "234:en:train": 64,
+        "234:fi:heldout": 64,
+        "234:fi:train": 64
+      }
+    },
+    "pilot": {
+      "characters": 16432,
+      "estimated_full_seconds_conservative": 1428.929609998595,
+      "forecast_method": "pilot wall time multiplied by 60 plus 1200 seconds closeout; includes loading 4 times in 16-group sample",
+      "oracle_max_abs": 8.384404281969182e-13,
+      "pass": true,
+      "pilot_groups": 16,
+      "seconds_including_loading": 3.815493499976583,
+      "writer_reader": "PASS"
+    },
+    "preparation": {
+      "bound_stability": true,
+      "boundary_zero_clipping": true,
+      "exhaustive_histories": 1020,
+      "gradient_max_abs": 5.029332328376768e-08,
+      "scalar_likelihood_difference": 0.0
+    },
+    "route": {
+      "checks": {
+        "changed_verdict": true,
+        "duplicate": true,
+        "forbidden_predictor_input": true,
+        "missing": true,
+        "missing_finalizer_row": true,
+        "switched_split": true,
+        "truncated": true,
+        "valid_hash_scientific_corruption": true,
+        "zero_total": true
+      },
+      "groups": 16,
+      "pass": true,
+      "seed": 276022
+    }
+  },
+  "closeout_reserved_seconds": 1200,
+  "code_sha256": {
+    "capability.py": "29f573adf37001cefcc906bc47fa157a59acff77be992f43c720909f690ee4bf",
+    "cohorts.py": "e44d561295b32d063ee189fc57d5437f920b3f8d8be654a9a41c2c9399940cbc",
+    "compare.py": "c7cf78425af7e63af8d66cdef4783ed9b2874b9fac19b8821388a3538d28e43e",
+    "comparison_test.py": "c5ac0524edf6e5594658ed49085e7415e0b94005119882deaba300baacd1db75",
+    "freeze.py": "fa79dd554d44155700b40c244d316747c69dd2543be1f24c8020709bb4307f98",
+    "full.py": "a510184fffd1a77017430a106390f9d88d3c179f7215378f973de48c9d256077",
+    "oracle.py": "d652b26ab1fa2c3b4bf11e9a9f527020b00f16d22084a5dfd368fcd8429e1495",
+    "pilot.py": "2ae7dd1390a9d9b04947e8271448bcdf0dfa0caeced2fbf6dfe2842bdfdc3565",
+    "pipeline.py": "348867b90197d429024fe57c2dd0b3e1c2945121eb41ebf82bc1b1b60d9a19e8",
+    "rebuild.py": "2127c77aa449bac989b4f2726179fa76cc2926db8872efead453f95ac8a586d4",
+    "route_test.py": "c183d40c7acd7d511de9b8bb9c0b0d56af63ae25192a85055bdb05f182cf0c76"
+  },
+  "comparison_tolerances": {
+    "coefficients_abs": 0.0001,
+    "counts_split_verdict": "exact",
+    "probabilities_sums_medians_abs": 1e-05,
+    "relative": 1e-08
+  },
+  "external_gate": "S2 relative error <= .20 and E8 absolute error <= .05 in at least 22/28 cells",
+  "informed_exposure": "Step260 headline and numeric diagnostic lines were exposed before freeze; no blindness claim",
+  "inputs": [
+    {
+      "bytes": 13965061,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/joint_corner_encoder_20261029/generated/pilot_packets.jsonl",
+      "sha256": "f4fb699a9d12505996f98f6c992e2e0cecd49c1353d821a540289a30c78bedad"
+    },
+    {
+      "bytes": 19134241,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane8/results/tb3_fresh_onset_baseline_20261029/generated/main_v2_packets.jsonl",
+      "sha256": "2c1d154f1c4a9c69b5547f16e62ce9b3b977cffc3aeb6ac55b3d8a11b1a2a370"
+    },
+    {
+      "bytes": 36264041,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/source_agreement_inversion_20261029/generated/grid_packets.jsonl",
+      "sha256": "fda6615cb18eb4fb0e33175efc13fb57b20a46c6d19366c9d7e7027ee85b7199"
+    },
+    {
+      "bytes": 9365196,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/source_agreement_inversion_20261029/generated/grid_pilot_v2_packets.jsonl",
+      "sha256": "82370dc72d11be606749cc9e358710dc6bd1874a3f75fa78f47f3898cebcff16"
+    },
+    {
+      "bytes": 26875,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/joint_corner_encoder_20261029/GENERATED_MANIFEST.json",
+      "sha256": "32cb438a1bdfb8c052585fef41f8e6e86c8a8729c90da82068f23f976e668ee0"
+    },
+    {
+      "bytes": 11036,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane8/results/tb3_fresh_onset_baseline_20261029/GENERATED_MANIFEST_V2.json",
+      "sha256": "1936c4beb75cfbbfd7d46c4d213677da895a6f493b51b1ad27951c9bb3eb4ce2"
+    },
+    {
+      "bytes": 10032,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/source_agreement_inversion_20261029/GENERATED_MANIFEST.json",
+      "sha256": "2f4d7ac53824904f0b4eed0cf02ad0673b7e888eb9933543c82a66a5a8e23905"
+    },
+    {
+      "bytes": 20111,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/notes/SOURCE_AGREEMENT_INVERSION_20261029.md",
+      "sha256": "4ea5ed1ffb81b26b84b9068bc171899b5abf6bcfd35576b70a3dfae04c7e6b03"
+    },
+    {
+      "bytes": 18863,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/notes/S2_PROVENANCE_ATTRIBUTION_20261029.md",
+      "sha256": "d1c78bd5e2adb9577225c011885e4ffb9b95f9e3d9215b1bf8b4da1d8ed7b6fb"
+    },
+    {
+      "bytes": 111007,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/AGENTS.md",
+      "sha256": "7bad2388d3810306e9f0f691baea4176a77abc6e54a3a65b7742ada0e7202fe0"
+    }
+  ],
+  "model": "six parameters, ridge .01 excluding first two, one L-BFGS-B fit start and bounds in rebuild.py; tol 1e-9 maxiter 1000",
+  "software": {
+    "numpy": "2.5.4",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]",
+    "scipy": "1.18.1"
+  },
+  "split": "SHA256 compact JSON [260000000, study, trial], ordered within study/language; first half train",
+  "start_utc": "2026-10-29T19:40:01Z",
+  "threads": 1,
+  "time_limit_awake_seconds": 10800,
+  "utc": "2026-10-29T19:44:16.979561+00:00"
+}

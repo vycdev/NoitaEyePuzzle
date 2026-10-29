@@ -1,0 +1,7 @@
+{
+  "utc": "2026-10-29T19:45:22Z",
+  "stage": "post-forecast-seal, before any external aggregate",
+  "failure": "frozen evaluator assumed 28 cell IDs were consecutive 0..27; actual allowed IDs are 0..23 and 26..29; assertion stopped before aggregation",
+  "repair": "evaluate_repair.py enumerates observed candidate cell IDs, requiring exactly 28 unique cells and exactly 16 packets each; production finalizer and sealed fit/predictions remain unchanged",
+  "qualification": "The cell enumeration was amended after freeze, so the aggregate route is not wholly pre-frozen. This is an informed computational reconstruction, not a new blind validation."
+}
