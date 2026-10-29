@@ -1,0 +1,5 @@
+The frozen 60-cell synthetic table shows that both prefix-state and rotation conventions can change exact survival and guarded-bank occupancy. A full rebuild matched the sealed data, but the pre-main witness pilot missed a JSON tuple/list defect that was found and normalized only after main.
+
+| Date / tier / item | Hypothesis and test | Result | Scope |
+|---|---|---|---|
+| 2026-10-29 / Tier 1 / step 315 sparse-chart conventions | Exhaust five N,w pairs, three k values and four prefix/sign conventions; compare independent pull/injection and physical/equality-kernel engines. | 60 cells, 83,868 keys, 1,341,888 short words; zero engine disagreements; 40/60 survival-horizon and 54/60 absolute-occupancy contrasts nonzero; clean regeneration byte-identical. | Conditional toy results; historical baseline fractions agree; the serialized-witness pilot gate was incomplete and its defect was discovered post-main. No Eye input, readable text, family exclusion or gate credit. [Report](../SPARSE_CHART_CONVENTION_SENSITIVITY_20261029.md). |
