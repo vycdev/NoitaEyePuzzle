@@ -1,0 +1,58 @@
+{
+  "actual_routes": [
+    "writer",
+    "reader",
+    "source_semantic_recount",
+    "table",
+    "independent_table",
+    "two_endpoint_interval",
+    "finalizer_PASS_INCOMPLETE_DISCREPANCY",
+    "report",
+    "comparator_172_234_263"
+  ],
+  "fixture_ids": [
+    "fixture|280000000",
+    "fixture|280000001",
+    "fixture|280000002"
+  ],
+  "fixture_report": {
+    "packet_count": 3,
+    "pair_count": 108,
+    "reason_totals": {
+      "fork": 88,
+      "identical": 1,
+      "missing_source": 9,
+      "no_positive_prefix": 8,
+      "strict_prefix": 2
+    },
+    "status": "PASS",
+    "table_count": 3
+  },
+  "fixture_seal": {
+    "bytes": 55561,
+    "sha256": "578649e573d17edfb28bb853fca2df2e578d78c6e17a4a6fef46ce69969c9c98"
+  },
+  "hand_counted_reference": {
+    "binned": [
+      80,
+      80,
+      160,
+      320,
+      640
+    ],
+    "crossing_pairs": 20,
+    "opportunities_per_lag": 20,
+    "returns_per_lag": 20,
+    "uid": "fixture|280000003"
+  },
+  "routes_detected": [
+    "missing",
+    "duplicate",
+    "truncated",
+    "semantic_pair",
+    "semantic_lag",
+    "semantic_identity"
+  ],
+  "status": "PASS",
+  "utc": "2026-10-29T20:09:46.907341+00:00"
+}

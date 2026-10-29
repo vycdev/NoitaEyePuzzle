@@ -22,7 +22,9 @@ def direct(a,b,x,y):
  bins=tuple((sum(x[d+t]==y[d+t] for t in range(lo,min(hi,sn)+1)),sum(x[d+t]!=y[d+t] for t in range(lo,min(hi,sn)+1)),max(0,min(hi,sn)-lo+1),sum(a[d+t]==b[d+t] for t in range(lo,min(hi,cn)+1)),max(0,min(hi,cn)-lo+1)) for lo,hi in B)
  return ('missing_source' if missing else 'fork',d,e,n,fork,post,bins)
 def streaming(a,b,x,y):
- d,r=reason(a,b); e,_=reason(x,y)
+ mismatch=[i for i,(u,v) in enumerate(zip(a,b)) if u!=v];d=mismatch[0] if mismatch else None
+ source_mismatch=[i for i,(u,v) in enumerate(zip(x,y)) if u!=v];e=source_mismatch[0] if source_mismatch else None
+ r=('no_positive_prefix' if d==0 else 'fork') if d is not None else ('identical' if len(a)==len(b) else 'strict_prefix')
  if r!='fork':return (r,d,e,None,None,None,None)
  missing=d>=min(len(x),len(y));avail=max(0,min(len(a),len(b),len(x),len(y))-d-1)
  prefixes=[0]; bins=[[0,0,0,0,0] for _ in B]
