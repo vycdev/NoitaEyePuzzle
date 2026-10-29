@@ -1,0 +1,8 @@
+from pathlib import Path
+import hashlib,json
+root=Path('/Users/vycdev/code/NoitaEyePuzzle-lane15');main=Path('/Users/vycdev/code/NoitaEyePuzzle');out=root/'results/bc4_lr4_physical_census_20261029'
+paths=[root/'results/marathon17_20261029'/p for p in ['CATALOG.json','theory.md','protocol.json','encoders.cjs','REPRODUCE.md','SAVED_PINS.json']]+[main/p for p in ['results/joint_corner_encoder_20261029/generated/pilot_packets.jsonl','results/joint_corner_encoder_20261029/generated/pilot_scores.jsonl','results/marathon16_20261029/generated/pilot_scores.jsonl','results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt','results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt','results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt','results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt','results/near_class_replication_20261025/generated/sources/pg11940.txt','results/near_class_replication_20261025/generated/sources/pg1400.txt','data/raw/gutenberg_45046_finnish.txt','data/reference_texts/kalevala_english_pg5186.txt','data/reference_texts/kalevala_finnish_pg7000.txt']]
+def pin(p):
+ b=p.read_bytes();return {'path':str(p),'bytes':len(b),'sha256':hashlib.sha256(b).hexdigest()}
+(out/'INPUT_PINS.json').write_text(json.dumps({'scope':'Prerequisite audit only; not a complete runtime allowlist or a controlling freeze. Source paths pinned for future study; source content not used in fixtures.','files':[pin(p) for p in paths]},indent=2)+'\n')
+(out/'GENERATED_MANIFEST.json').write_text(json.dumps({'files':[pin(out/'generated/oracle_saved.json')],'scope':'Saved synthetic oracle fixture trace, reproducible with oracle_fixture.cjs; no fresh draws.'},indent=2)+'\n')
