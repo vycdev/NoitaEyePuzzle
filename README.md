@@ -1,11 +1,9 @@
 # Noita Eye Messages
 
-**Unsolved; no readable Eye text or key recovered.** [Sparse rolling read charts](notes/SPARSE_DELAY_CHART_20261029.md) tested nine synthetic cells. Two retained all six structure floors in a fresh screen, then both failed the32-pair binding test (Holm p=.377086). The frozen TC8-versus-TC16 baseline mismatch is documented.
+**Unsolved; no readable Eye text or key recovered.** [Marathon19](notes/MARATHON19_COVARIANT_FORGETTING_20261029.md) tested twelve read-side forgetting mechanisms on synthetic public-book messages. LF4 kept all six structure floors and lowered E8 in29/32 fresh matched pairs versus the same TC8 deck (Holm p=.000002556), earning the task’s synthetic CANDIDATE verdict.
 
-Exact toy checks had zero disagreements; all336 packets physically decoded, re-encrypted and regenerated exactly. These finite synthetic tests provide no Eye fit or cipher-family exclusion.
+LF4’s E8 median was.19821 versus K0’s.46625 and the Eye reference.227. No tested arm made the required13-run or complete equality template, and the earlier sparse-chart advantage was not established after checking its baseline confound. These results provide no Eye fit, cipher solution or recovery-gate credit.
 
-The [ledger](notes/IDEAS.md), [research map](research-map.html) and [98% plus certified-equivalence gate](AGENTS.md) retain all prior limits. Bulk is ignored and manifested.
+All896 packet bytes, scores and decisions replayed exactly. [Ledger](notes/IDEAS.md), [research map](research-map.html) and the [98% plus certified-equivalence gate](AGENTS.md) preserve the full limits. Running-step handoffs explicitly prohibited by this task remain untouched; other eligible handoffs are folded with receipts.
 
 Build the map with `python scripts/build_research_map.py` and check it with `node tests/test_research_map.cjs`.
-
-Marathon 19 started with an administrative ledger checkpoint; the two prohibited running-step handoffs were deferred. Its synthetic common-core comparison follows separately.

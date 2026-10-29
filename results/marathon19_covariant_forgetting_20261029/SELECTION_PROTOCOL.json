@@ -1,0 +1,40 @@
+{
+  "utc": "2026-10-29T20:29:03.090608+00:00",
+  "survivors": [
+    "LF4",
+    "GC4",
+    "AG8",
+    "SH8",
+    "RS8",
+    "DS8",
+    "CT5",
+    "ME4",
+    "CY4",
+    "MJ8",
+    "BP4",
+    "MA8"
+  ],
+  "screen": {
+    "n": 16,
+    "start": 295100000,
+    "threshold": "each six floors>=ceil(.1*n)=2, zero doubles; empirical central95 b,C6,S2 contains published110.9041095890411,32.50913242009129,66; median arm E8 below paired K0 median",
+    "selection": "at most2 passing arms by median exact paired K0-minus-arm E8 decrease descending, then catalogue order"
+  },
+  "null": "each original gets a matched block-preserving label permutation and residual shuffle with original openings, synthetic isomorph blocks, body histograms and no doubles preserved",
+  "capability": {
+    "calibration_n": 32,
+    "start": 295150000,
+    "reps": 2048,
+    "lower95_at_least": 0.8,
+    "actual_tied_Holm_floor_below": 0.01
+  },
+  "pilot": {
+    "n": 32,
+    "start": 295200000,
+    "alpha": 0.01,
+    "test": "one-sided exact rational sign test K0 E8 minus arm E8; remove exact ties; Holm over advanced arms; carry six floors at ceil(.1*32)=4 plus doubles,b,C6,S2 checks"
+  },
+  "verdict": "CANDIDATE iff pilot passes; PARTIAL if advanced after floors and E8 move but pilot fails; NONE if no arm advances or power stops",
+  "source": "unchanged271 source/encoder/scorer; only new trial namespace295 and declared read-side arms",
+  "no_eye_input": true
+}

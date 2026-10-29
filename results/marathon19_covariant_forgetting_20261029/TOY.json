@@ -1,0 +1,4811 @@
+{
+  "utc": "2026-10-29T20:25:36.676Z",
+  "cells": {
+    "LF4": {
+      "N": 5,
+      "A": 2,
+      "key": {
+        "id": "LF4",
+        "trial": 295020000,
+        "H": 3,
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "read": [
+          0,
+          1
+        ],
+        "actions": [
+          [
+            0,
+            1,
+            2,
+            4,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            4,
+            3
+          ]
+        ],
+        "regionF": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "regionN": [],
+        "reader_pairs": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "M": 7,
+        "order": [
+          1,
+          0
+        ],
+        "mark": 1,
+        "mark2": 0,
+        "rank": [
+          1,
+          0
+        ],
+        "code": [
+          1,
+          0
+        ],
+        "mask": [
+          13,
+          14
+        ],
+        "charge": [
+          1,
+          0
+        ],
+        "class_pairs": [
+          null,
+          null
+        ]
+      },
+      "covariance": {
+        "checks": 960,
+        "errors": 0,
+        "scope": "Every label permutation and every common next input at every state reachable by a two-input prefix; general positional equivariance proved separately, not an all83-key enumeration."
+      },
+      "returns": {
+        "pass": true,
+        "starting_words": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "starting_states": [
+          {
+            "D": [
+              0,
+              1,
+              2,
+              4,
+              3
+            ],
+            "last": 0,
+            "z": {
+              "h": [
+                0,
+                0,
+                0
+              ],
+              "h0": [],
+              "h1": [],
+              "active": 0,
+              "reg": 0,
+              "prev": 0,
+              "held": 2
+            }
+          },
+          {
+            "D": [
+              0,
+              1,
+              2,
+              4,
+              3
+            ],
+            "last": 1,
+            "z": {
+              "h": [
+                0,
+                0,
+                1
+              ],
+              "h0": [],
+              "h1": [],
+              "active": 0,
+              "reg": 0,
+              "prev": 1,
+              "held": 2
+            }
+          }
+        ],
+        "law": "Uniform iid common input; every one of A^12 continuations counted exactly by integer state-pair DP; fixed lexicographically first output-distinct reachable prefix pair. This is a conditional existence test, not a natural-source forecast.",
+        "profile": [
+          {
+            "lag": 1,
+            "equal": 1,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 2,
+            "return_probability": 0.5,
+            "full_state_merger_probability": 0,
+            "states": 2
+          },
+          {
+            "lag": 2,
+            "equal": 1,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 4,
+            "return_probability": 0.25,
+            "full_state_merger_probability": 0,
+            "states": 4
+          },
+          {
+            "lag": 3,
+            "equal": 3,
+            "merged": 3,
+            "register_equal": 8,
+            "denominator": 8,
+            "return_probability": 0.375,
+            "full_state_merger_probability": 0.375,
+            "states": 8
+          },
+          {
+            "lag": 4,
+            "equal": 6,
+            "merged": 6,
+            "register_equal": 16,
+            "denominator": 16,
+            "return_probability": 0.375,
+            "full_state_merger_probability": 0.375,
+            "states": 16
+          },
+          {
+            "lag": 5,
+            "equal": 22,
+            "merged": 22,
+            "register_equal": 32,
+            "denominator": 32,
+            "return_probability": 0.6875,
+            "full_state_merger_probability": 0.6875,
+            "states": 30
+          },
+          {
+            "lag": 6,
+            "equal": 54,
+            "merged": 54,
+            "register_equal": 64,
+            "denominator": 64,
+            "return_probability": 0.84375,
+            "full_state_merger_probability": 0.84375,
+            "states": 34
+          },
+          {
+            "lag": 7,
+            "equal": 118,
+            "merged": 118,
+            "register_equal": 128,
+            "denominator": 128,
+            "return_probability": 0.921875,
+            "full_state_merger_probability": 0.921875,
+            "states": 34
+          },
+          {
+            "lag": 8,
+            "equal": 246,
+            "merged": 246,
+            "register_equal": 256,
+            "denominator": 256,
+            "return_probability": 0.9609375,
+            "full_state_merger_probability": 0.9609375,
+            "states": 34
+          },
+          {
+            "lag": 9,
+            "equal": 502,
+            "merged": 502,
+            "register_equal": 512,
+            "denominator": 512,
+            "return_probability": 0.98046875,
+            "full_state_merger_probability": 0.98046875,
+            "states": 34
+          },
+          {
+            "lag": 10,
+            "equal": 1014,
+            "merged": 1014,
+            "register_equal": 1024,
+            "denominator": 1024,
+            "return_probability": 0.990234375,
+            "full_state_merger_probability": 0.990234375,
+            "states": 34
+          },
+          {
+            "lag": 11,
+            "equal": 2038,
+            "merged": 2038,
+            "register_equal": 2048,
+            "denominator": 2048,
+            "return_probability": 0.9951171875,
+            "full_state_merger_probability": 0.9951171875,
+            "states": 34
+          },
+          {
+            "lag": 12,
+            "equal": 4086,
+            "merged": 4086,
+            "register_equal": 4096,
+            "denominator": 4096,
+            "return_probability": 0.99755859375,
+            "full_state_merger_probability": 0.99755859375,
+            "states": 34
+          }
+        ],
+        "early_mean": 0.375,
+        "late_mean": 0.9908447265625,
+        "merger_monotone": true
+      }
+    },
+    "GC4": {
+      "N": 7,
+      "A": 4,
+      "key": {
+        "id": "GC4",
+        "trial": 295020001,
+        "H": 3,
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "read": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "actions": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            5
+          ]
+        ],
+        "regionF": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "regionN": [],
+        "reader_pairs": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "M": 18,
+        "order": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "mark": 1,
+        "mark2": 3,
+        "rank": [
+          2,
+          0,
+          3,
+          1
+        ],
+        "code": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "mask": [
+          11,
+          14,
+          7,
+          13
+        ],
+        "charge": [
+          2,
+          0,
+          3,
+          1
+        ],
+        "class_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "covariance": {
+        "checks": 322560,
+        "errors": 0,
+        "scope": "Every label permutation and every common next input at every state reachable by a two-input prefix; general positional equivariance proved separately, not an all83-key enumeration."
+      },
+      "returns": {
+        "pass": true,
+        "starting_words": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "starting_states": [
+          {
+            "D": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6,
+              5
+            ],
+            "last": 0,
+            "z": {
+              "h": [
+                0,
+                0,
+                0
+              ],
+              "h0": [],
+              "h1": [],
+              "active": 0,
+              "reg": 0,
+              "prev": 0,
+              "held": 4
+            }
+          },
+          {
+            "D": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6,
+              5
+            ],
+            "last": 1,
+            "z": {
+              "h": [
+                0,
+                0,
+                1
+              ],
+              "h0": [],
+              "h1": [],
+              "active": 0,
+              "reg": 0,
+              "prev": 1,
+              "held": 4
+            }
+          }
+        ],
+        "law": "Uniform iid common input; every one of A^12 continuations counted exactly by integer state-pair DP; fixed lexicographically first output-distinct reachable prefix pair. This is a conditional existence test, not a natural-source forecast.",
+        "profile": [
+          {
+            "lag": 1,
+            "equal": 2,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 4,
+            "return_probability": 0.5,
+            "full_state_merger_probability": 0,
+            "states": 4
+          },
+          {
+            "lag": 2,
+            "equal": 14,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 16,
+            "return_probability": 0.875,
+            "full_state_merger_probability": 0,
+            "states": 16
+          },
+          {
+            "lag": 3,
+            "equal": 62,
+            "merged": 62,
+            "register_equal": 64,
+            "denominator": 64,
+            "return_probability": 0.96875,
+            "full_state_merger_probability": 0.96875,
+            "states": 64
+          },
+          {
+            "lag": 4,
+            "equal": 254,
+            "merged": 254,
+            "register_equal": 256,
+            "denominator": 256,
+            "return_probability": 0.9921875,
+            "full_state_merger_probability": 0.9921875,
+            "states": 120
+          },
+          {
+            "lag": 5,
+            "equal": 1022,
+            "merged": 1022,
+            "register_equal": 1024,
+            "denominator": 1024,
+            "return_probability": 0.998046875,
+            "full_state_merger_probability": 0.998046875,
+            "states": 162
+          },
+          {
+            "lag": 6,
+            "equal": 4094,
+            "merged": 4094,
+            "register_equal": 4096,
+            "denominator": 4096,
+            "return_probability": 0.99951171875,
+            "full_state_merger_probability": 0.99951171875,
+            "states": 162
+          },
+          {
+            "lag": 7,
+            "equal": 16382,
+            "merged": 16382,
+            "register_equal": 16384,
+            "denominator": 16384,
+            "return_probability": 0.9998779296875,
+            "full_state_merger_probability": 0.9998779296875,
+            "states": 162
+          },
+          {
+            "lag": 8,
+            "equal": 65534,
+            "merged": 65534,
+            "register_equal": 65536,
+            "denominator": 65536,
+            "return_probability": 0.999969482421875,
+            "full_state_merger_probability": 0.999969482421875,
+            "states": 162
+          },
+          {
+            "lag": 9,
+            "equal": 262142,
+            "merged": 262142,
+            "register_equal": 262144,
+            "denominator": 262144,
+            "return_probability": 0.9999923706054688,
+            "full_state_merger_probability": 0.9999923706054688,
+            "states": 162
+          },
+          {
+            "lag": 10,
+            "equal": 1048574,
+            "merged": 1048574,
+            "register_equal": 1048576,
+            "denominator": 1048576,
+            "return_probability": 0.9999980926513672,
+            "full_state_merger_probability": 0.9999980926513672,
+            "states": 162
+          },
+          {
+            "lag": 11,
+            "equal": 4194302,
+            "merged": 4194302,
+            "register_equal": 4194304,
+            "denominator": 4194304,
+            "return_probability": 0.9999995231628418,
+            "full_state_merger_probability": 0.9999995231628418,
+            "states": 162
+          },
+          {
+            "lag": 12,
+            "equal": 16777214,
+            "merged": 16777214,
+            "register_equal": 16777216,
+            "denominator": 16777216,
+            "return_probability": 0.9999998807907104,
+            "full_state_merger_probability": 0.9999998807907104,
+            "states": 162
+          }
+        ],
+        "early_mean": 0.833984375,
+        "late_mean": 0.999997466802597,
+        "merger_monotone": true
+      }
+    },
+    "AG8": {
+      "N": 5,
+      "A": 2,
+      "key": {
+        "id": "AG8",
+        "trial": 295020002,
+        "H": 8,
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "read": [
+          0,
+          1
+        ],
+        "actions": [
+          [
+            0,
+            1,
+            2,
+            4,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            4,
+            3
+          ]
+        ],
+        "regionF": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "regionN": [],
+        "reader_pairs": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "M": 7,
+        "order": [
+          0,
+          1
+        ],
+        "mark": 0,
+        "mark2": 1,
+        "rank": [
+          0,
+          1
+        ],
+        "code": [
+          0,
+          1
+        ],
+        "mask": [
+          14,
+          13
+        ],
+        "charge": [
+          0,
+          1
+        ],
+        "class_pairs": [
+          null,
+          null
+        ]
+      },
+      "covariance": {
+        "checks": 960,
+        "errors": 0,
+        "scope": "Every label permutation and every common next input at every state reachable by a two-input prefix; general positional equivariance proved separately, not an all83-key enumeration."
+      },
+      "returns": {
+        "pass": true,
+        "starting_words": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "starting_states": [
+          {
+            "D": [
+              0,
+              1,
+              2,
+              4,
+              3
+            ],
+            "last": 3,
+            "z": {
+              "h": [
+                0,
+                0,
+                0
+              ],
+              "h0": [],
+              "h1": [],
+              "active": 0,
+              "reg": 0,
+              "prev": 0,
+              "held": 0
+            }
+          },
+          {
+            "D": [
+              0,
+              1,
+              2,
+              4,
+              3
+            ],
+            "last": 1,
+            "z": {
+              "h": [
+                0,
+                0,
+                1
+              ],
+              "h0": [],
+              "h1": [],
+              "active": 0,
+              "reg": 0,
+              "prev": 1,
+              "held": 0
+            }
+          }
+        ],
+        "law": "Uniform iid common input; every one of A^12 continuations counted exactly by integer state-pair DP; fixed lexicographically first output-distinct reachable prefix pair. This is a conditional existence test, not a natural-source forecast.",
+        "profile": [
+          {
+            "lag": 1,
+            "equal": 1,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 2,
+            "return_probability": 0.5,
+            "full_state_merger_probability": 0,
+            "states": 2
+          },
+          {
+            "lag": 2,
+            "equal": 2,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 4,
+            "return_probability": 0.5,
+            "full_state_merger_probability": 0,
+            "states": 4
+          },
+          {
+            "lag": 3,
+            "equal": 6,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 8,
+            "return_probability": 0.75,
+            "full_state_merger_probability": 0,
+            "states": 8
+          },
+          {
+            "lag": 4,
+            "equal": 14,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 16,
+            "return_probability": 0.875,
+            "full_state_merger_probability": 0,
+            "states": 16
+          },
+          {
+            "lag": 5,
+            "equal": 30,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 32,
+            "return_probability": 0.9375,
+            "full_state_merger_probability": 0,
+            "states": 32
+          },
+          {
+            "lag": 6,
+            "equal": 62,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 64,
+            "return_probability": 0.96875,
+            "full_state_merger_probability": 0,
+            "states": 64
+          },
+          {
+            "lag": 7,
+            "equal": 126,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 128,
+            "return_probability": 0.984375,
+            "full_state_merger_probability": 0,
+            "states": 128
+          },
+          {
+            "lag": 8,
+            "equal": 254,
+            "merged": 254,
+            "register_equal": 255,
+            "denominator": 256,
+            "return_probability": 0.9921875,
+            "full_state_merger_probability": 0.9921875,
+            "states": 256
+          },
+          {
+            "lag": 9,
+            "equal": 510,
+            "merged": 510,
+            "register_equal": 511,
+            "denominator": 512,
+            "return_probability": 0.99609375,
+            "full_state_merger_probability": 0.99609375,
+            "states": 260
+          },
+          {
+            "lag": 10,
+            "equal": 1022,
+            "merged": 1022,
+            "register_equal": 1023,
+            "denominator": 1024,
+            "return_probability": 0.998046875,
+            "full_state_merger_probability": 0.998046875,
+            "states": 262
+          },
+          {
+            "lag": 11,
+            "equal": 2046,
+            "merged": 2046,
+            "register_equal": 2047,
+            "denominator": 2048,
+            "return_probability": 0.9990234375,
+            "full_state_merger_probability": 0.9990234375,
+            "states": 262
+          },
+          {
+            "lag": 12,
+            "equal": 4094,
+            "merged": 4094,
+            "register_equal": 4095,
+            "denominator": 4096,
+            "return_probability": 0.99951171875,
+            "full_state_merger_probability": 0.99951171875,
+            "states": 262
+          }
+        ],
+        "early_mean": 0.65625,
+        "late_mean": 0.9981689453125,
+        "merger_monotone": true
+      }
+    },
+    "SH8": {
+      "N": 5,
+      "A": 2,
+      "key": {
+        "id": "SH8",
+        "trial": 295020003,
+        "H": 8,
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "read": [
+          0,
+          1
+        ],
+        "actions": [
+          [
+            0,
+            1,
+            2,
+            4,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            4,
+            3
+          ]
+        ],
+        "regionF": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "regionN": [],
+        "reader_pairs": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "M": 7,
+        "order": [
+          0,
+          1
+        ],
+        "mark": 0,
+        "mark2": 1,
+        "rank": [
+          0,
+          1
+        ],
+        "code": [
+          0,
+          1
+        ],
+        "mask": [
+          14,
+          13
+        ],
+        "charge": [
+          0,
+          1
+        ],
+        "class_pairs": [
+          null,
+          null
+        ]
+      },
+      "covariance": {
+        "checks": 960,
+        "errors": 0,
+        "scope": "Every label permutation and every common next input at every state reachable by a two-input prefix; general positional equivariance proved separately, not an all83-key enumeration."
+      },
+      "returns": {
+        "pass": true,
+        "starting_words": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "starting_states": [
+          {
+            "D": [
+              0,
+              1,
+              2,
+              4,
+              3
+            ],
+            "last": 0,
+            "z": {
+              "h": [
+                0,
+                0,
+                0
+              ],
+              "h0": [],
+              "h1": [],
+              "active": 0,
+              "reg": 0,
+              "prev": 0,
+              "held": 2
+            }
+          },
+          {
+            "D": [
+              0,
+              1,
+              2,
+              4,
+              3
+            ],
+            "last": 1,
+            "z": {
+              "h": [
+                0,
+                0,
+                1
+              ],
+              "h0": [],
+              "h1": [],
+              "active": 0,
+              "reg": 0,
+              "prev": 1,
+              "held": 2
+            }
+          }
+        ],
+        "law": "Uniform iid common input; every one of A^12 continuations counted exactly by integer state-pair DP; fixed lexicographically first output-distinct reachable prefix pair. This is a conditional existence test, not a natural-source forecast.",
+        "profile": [
+          {
+            "lag": 1,
+            "equal": 0,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 2,
+            "return_probability": 0,
+            "full_state_merger_probability": 0,
+            "states": 2
+          },
+          {
+            "lag": 2,
+            "equal": 1,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 4,
+            "return_probability": 0.25,
+            "full_state_merger_probability": 0,
+            "states": 4
+          },
+          {
+            "lag": 3,
+            "equal": 4,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 8,
+            "return_probability": 0.5,
+            "full_state_merger_probability": 0,
+            "states": 8
+          },
+          {
+            "lag": 4,
+            "equal": 4,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 16,
+            "return_probability": 0.25,
+            "full_state_merger_probability": 0,
+            "states": 16
+          },
+          {
+            "lag": 5,
+            "equal": 7,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 32,
+            "return_probability": 0.21875,
+            "full_state_merger_probability": 0,
+            "states": 32
+          },
+          {
+            "lag": 6,
+            "equal": 7,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 64,
+            "return_probability": 0.109375,
+            "full_state_merger_probability": 0,
+            "states": 64
+          },
+          {
+            "lag": 7,
+            "equal": 39,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 128,
+            "return_probability": 0.3046875,
+            "full_state_merger_probability": 0,
+            "states": 128
+          },
+          {
+            "lag": 8,
+            "equal": 66,
+            "merged": 66,
+            "register_equal": 256,
+            "denominator": 256,
+            "return_probability": 0.2578125,
+            "full_state_merger_probability": 0.2578125,
+            "states": 256
+          },
+          {
+            "lag": 9,
+            "equal": 242,
+            "merged": 242,
+            "register_equal": 512,
+            "denominator": 512,
+            "return_probability": 0.47265625,
+            "full_state_merger_probability": 0.47265625,
+            "states": 499
+          },
+          {
+            "lag": 10,
+            "equal": 669,
+            "merged": 669,
+            "register_equal": 1024,
+            "denominator": 1024,
+            "return_probability": 0.6533203125,
+            "full_state_merger_probability": 0.6533203125,
+            "states": 820
+          },
+          {
+            "lag": 11,
+            "equal": 1586,
+            "merged": 1586,
+            "register_equal": 2048,
+            "denominator": 2048,
+            "return_probability": 0.7744140625,
+            "full_state_merger_probability": 0.7744140625,
+            "states": 1042
+          },
+          {
+            "lag": 12,
+            "equal": 3512,
+            "merged": 3512,
+            "register_equal": 4096,
+            "denominator": 4096,
+            "return_probability": 0.857421875,
+            "full_state_merger_probability": 0.857421875,
+            "states": 1158
+          }
+        ],
+        "early_mean": 0.25,
+        "late_mean": 0.689453125,
+        "merger_monotone": true
+      }
+    },
+    "RS8": {
+      "N": 5,
+      "A": 2,
+      "key": {
+        "id": "RS8",
+        "trial": 295020004,
+        "H": 8,
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "read": [
+          0,
+          1
+        ],
+        "actions": [
+          [
+            0,
+            1,
+            2,
+            4,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            4,
+            3
+          ]
+        ],
+        "regionF": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "regionN": [],
+        "reader_pairs": [
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "M": 7,
+        "order": [
+          1,
+          0
+        ],
+        "mark": 1,
+        "mark2": 0,
+        "rank": [
+          1,
+          0
+        ],
+        "code": [
+          1,
+          0
+        ],
+        "mask": [
+          13,
+          14
+        ],
+        "charge": [
+          1,
+          0
+        ],
+        "class_pairs": [
+          null,
+          null
+        ]
+      },
+      "covariance": {
+        "checks": 960,
+        "errors": 0,
+        "scope": "Every label permutation and every common next input at every state reachable by a two-input prefix; general positional equivariance proved separately, not an all83-key enumeration."
+      },
+      "returns": {
+        "pass": true,
+        "starting_words": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "starting_states": [
+          {
+            "D": [
+              0,
+              1,
+              2,
+              4,
+              3
+            ],
+            "last": 0,
+            "z": {
+              "h": [
+                0,
+                0,
+                0
+              ],
+              "h0": [],
+              "h1": [],
+              "active": 0,
+              "reg": 0,
+              "prev": 0,
+              "held": 2
+            }
+          },
+          {
+            "D": [
+              0,
+              1,
+              2,
+              4,
+              3
+            ],
+            "last": 1,
+            "z": {
+              "h": [],
+              "h0": [],
+              "h1": [],
+              "active": 0,
+              "reg": 0,
+              "prev": 1,
+              "held": 2
+            }
+          }
+        ],
+        "law": "Uniform iid common input; every one of A^12 continuations counted exactly by integer state-pair DP; fixed lexicographically first output-distinct reachable prefix pair. This is a conditional existence test, not a natural-source forecast.",
+        "profile": [
+          {
+            "lag": 1,
+            "equal": 0,
+            "merged": 0,
+            "register_equal": 1,
+            "denominator": 2,
+            "return_probability": 0,
+            "full_state_merger_probability": 0,
+            "states": 2
+          },
+          {
+            "lag": 2,
+            "equal": 2,
+            "merged": 2,
+            "register_equal": 3,
+            "denominator": 4,
+            "return_probability": 0.5,
+            "full_state_merger_probability": 0.5,
+            "states": 4
+          },
+          {
+            "lag": 3,
+            "equal": 5,
+            "merged": 5,
+            "register_equal": 7,
+            "denominator": 8,
+            "return_probability": 0.625,
+            "full_state_merger_probability": 0.625,
+            "states": 7
+          },
+          {
+            "lag": 4,
+            "equal": 12,
+            "merged": 12,
+            "register_equal": 15,
+            "denominator": 16,
+            "return_probability": 0.75,
+            "full_state_merger_probability": 0.75,
+            "states": 8
+          },
+          {
+            "lag": 5,
+            "equal": 27,
+            "merged": 27,
+            "register_equal": 31,
+            "denominator": 32,
+            "return_probability": 0.84375,
+            "full_state_merger_probability": 0.84375,
+            "states": 10
+          },
+          {
+            "lag": 6,
+            "equal": 58,
+            "merged": 58,
+            "register_equal": 63,
+            "denominator": 64,
+            "return_probability": 0.90625,
+            "full_state_merger_probability": 0.90625,
+            "states": 11
+          },
+          {
+            "lag": 7,
+            "equal": 122,
+            "merged": 122,
+            "register_equal": 127,
+            "denominator": 128,
+            "return_probability": 0.953125,
+            "full_state_merger_probability": 0.953125,
+            "states": 11
+          },
+          {
+            "lag": 8,
+            "equal": 249,
+            "merged": 249,
+            "register_equal": 256,
+            "denominator": 256,
+            "return_probability": 0.97265625,
+            "full_state_merger_probability": 0.97265625,
+            "states": 13
+          },
+          {
+            "lag": 9,
+            "equal": 505,
+            "merged": 505,
+            "register_equal": 512,
+            "denominator": 512,
+            "return_probability": 0.986328125,
+            "full_state_merger_probability": 0.986328125,
+            "states": 13
+          },
+          {
+            "lag": 10,
+            "equal": 1017,
+            "merged": 1017,
+            "register_equal": 1024,
+            "denominator": 1024,
+            "return_probability": 0.9931640625,
+            "full_state_merger_probability": 0.9931640625,
+            "states": 14
+          },
+          {
+            "lag": 11,
+            "equal": 2041,
+            "merged": 2041,
+            "register_equal": 2048,
+            "denominator": 2048,
+            "return_probability": 0.99658203125,
+            "full_state_merger_probability": 0.99658203125,
+            "states": 14
+          },
+          {
+            "lag": 12,
+            "equal": 4089,
+            "merged": 4089,
+            "register_equal": 4096,
+            "denominator": 4096,
+            "return_probability": 0.998291015625,
+            "full_state_merger_probability": 0.998291015625,
+            "states": 14
+          }
+        ],
+        "early_mean": 0.46875,
+        "late_mean": 0.99359130859375,
+        "merger_monotone": true
+      }
+    },
+    "DS8": {
+      "N": 5,
+      "A": 2,
+      "key": {
+        "id": "DS8",
+        "trial": 295020005,
+        "H": 8,
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "read": [
+          0,
+          1
+        ],
+        "actions": [
+          [
+            0,
+            1,
+            2,
+            4,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            4,
+            3
+          ]
+        ],
+        "regionF": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "regionN": [],
+        "reader_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "M": 7,
+        "order": [
+          1,
+          0
+        ],
+        "mark": 1,
+        "mark2": 0,
+        "rank": [
+          1,
+          0
+        ],
+        "code": [
+          1,
+          0
+        ],
+        "mask": [
+          13,
+          14
+        ],
+        "charge": [
+          1,
+          0
+        ],
+        "class_pairs": [
+          null,
+          null
+        ]
+      },
+      "covariance": {
+        "checks": 960,
+        "errors": 0,
+        "scope": "Every label permutation and every common next input at every state reachable by a two-input prefix; general positional equivariance proved separately, not an all83-key enumeration."
+      },
+      "returns": {
+        "pass": true,
+        "starting_words": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "starting_states": [
+          {
+            "D": [
+              0,
+              1,
+              2,
+              4,
+              3
+            ],
+            "last": 0,
+            "z": {
+              "h": [
+                0,
+                0,
+                0
+              ],
+              "h0": [],
+              "h1": [
+                0,
+                0,
+                0
+              ],
+              "active": 1,
+              "reg": 0,
+              "prev": 0,
+              "held": 2
+            }
+          },
+          {
+            "D": [
+              0,
+              1,
+              2,
+              4,
+              3
+            ],
+            "last": 2,
+            "z": {
+              "h": [
+                0,
+                0,
+                1
+              ],
+              "h0": [
+                1
+              ],
+              "h1": [],
+              "active": 0,
+              "reg": 0,
+              "prev": 1,
+              "held": 2
+            }
+          }
+        ],
+        "law": "Uniform iid common input; every one of A^12 continuations counted exactly by integer state-pair DP; fixed lexicographically first output-distinct reachable prefix pair. This is a conditional existence test, not a natural-source forecast.",
+        "profile": [
+          {
+            "lag": 1,
+            "equal": 1,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 2,
+            "return_probability": 0.5,
+            "full_state_merger_probability": 0,
+            "states": 2
+          },
+          {
+            "lag": 2,
+            "equal": 0,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 4,
+            "return_probability": 0,
+            "full_state_merger_probability": 0,
+            "states": 4
+          },
+          {
+            "lag": 3,
+            "equal": 4,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 8,
+            "return_probability": 0.5,
+            "full_state_merger_probability": 0,
+            "states": 8
+          },
+          {
+            "lag": 4,
+            "equal": 11,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 16,
+            "return_probability": 0.6875,
+            "full_state_merger_probability": 0,
+            "states": 16
+          },
+          {
+            "lag": 5,
+            "equal": 25,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 32,
+            "return_probability": 0.78125,
+            "full_state_merger_probability": 0,
+            "states": 32
+          },
+          {
+            "lag": 6,
+            "equal": 57,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 64,
+            "return_probability": 0.890625,
+            "full_state_merger_probability": 0,
+            "states": 64
+          },
+          {
+            "lag": 7,
+            "equal": 121,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 128,
+            "return_probability": 0.9453125,
+            "full_state_merger_probability": 0,
+            "states": 128
+          },
+          {
+            "lag": 8,
+            "equal": 249,
+            "merged": 249,
+            "register_equal": 256,
+            "denominator": 256,
+            "return_probability": 0.97265625,
+            "full_state_merger_probability": 0.97265625,
+            "states": 256
+          },
+          {
+            "lag": 9,
+            "equal": 505,
+            "merged": 505,
+            "register_equal": 512,
+            "denominator": 512,
+            "return_probability": 0.986328125,
+            "full_state_merger_probability": 0.986328125,
+            "states": 266
+          },
+          {
+            "lag": 10,
+            "equal": 1017,
+            "merged": 1017,
+            "register_equal": 1024,
+            "denominator": 1024,
+            "return_probability": 0.9931640625,
+            "full_state_merger_probability": 0.9931640625,
+            "states": 272
+          },
+          {
+            "lag": 11,
+            "equal": 2041,
+            "merged": 2041,
+            "register_equal": 2048,
+            "denominator": 2048,
+            "return_probability": 0.99658203125,
+            "full_state_merger_probability": 0.99658203125,
+            "states": 274
+          },
+          {
+            "lag": 12,
+            "equal": 4089,
+            "merged": 4089,
+            "register_equal": 4096,
+            "denominator": 4096,
+            "return_probability": 0.998291015625,
+            "full_state_merger_probability": 0.998291015625,
+            "states": 274
+          }
+        ],
+        "early_mean": 0.421875,
+        "late_mean": 0.99359130859375,
+        "merger_monotone": true
+      }
+    },
+    "CT5": {
+      "N": 5,
+      "A": 2,
+      "key": {
+        "id": "CT5",
+        "trial": 295020006,
+        "H": 8,
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "read": [
+          0,
+          1
+        ],
+        "actions": [
+          [
+            0,
+            1,
+            2,
+            4,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            4,
+            3
+          ]
+        ],
+        "regionF": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "regionN": [],
+        "reader_pairs": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "M": 7,
+        "order": [
+          1,
+          0
+        ],
+        "mark": 1,
+        "mark2": 0,
+        "rank": [
+          1,
+          0
+        ],
+        "code": [
+          1,
+          0
+        ],
+        "mask": [
+          13,
+          14
+        ],
+        "charge": [
+          1,
+          0
+        ],
+        "class_pairs": [
+          null,
+          null
+        ]
+      },
+      "covariance": {
+        "checks": 960,
+        "errors": 0,
+        "scope": "Every label permutation and every common next input at every state reachable by a two-input prefix; general positional equivariance proved separately, not an all83-key enumeration."
+      },
+      "returns": {
+        "pass": true,
+        "starting_words": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "starting_states": [
+          {
+            "D": [
+              0,
+              1,
+              2,
+              4,
+              3
+            ],
+            "last": 2,
+            "z": {
+              "h": [
+                0,
+                0,
+                0
+              ],
+              "h0": [],
+              "h1": [],
+              "active": 0,
+              "reg": 1,
+              "prev": 0,
+              "held": 2
+            }
+          },
+          {
+            "D": [
+              0,
+              1,
+              2,
+              4,
+              3
+            ],
+            "last": 3,
+            "z": {
+              "h": [
+                0,
+                0,
+                1
+              ],
+              "h0": [],
+              "h1": [],
+              "active": 0,
+              "reg": 0,
+              "prev": 1,
+              "held": 2
+            }
+          }
+        ],
+        "law": "Uniform iid common input; every one of A^12 continuations counted exactly by integer state-pair DP; fixed lexicographically first output-distinct reachable prefix pair. This is a conditional existence test, not a natural-source forecast.",
+        "profile": [
+          {
+            "lag": 1,
+            "equal": 0,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 2,
+            "return_probability": 0,
+            "full_state_merger_probability": 0,
+            "states": 2
+          },
+          {
+            "lag": 2,
+            "equal": 2,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 4,
+            "return_probability": 0.5,
+            "full_state_merger_probability": 0,
+            "states": 4
+          },
+          {
+            "lag": 3,
+            "equal": 6,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 8,
+            "return_probability": 0.75,
+            "full_state_merger_probability": 0,
+            "states": 8
+          },
+          {
+            "lag": 4,
+            "equal": 14,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 16,
+            "return_probability": 0.875,
+            "full_state_merger_probability": 0,
+            "states": 16
+          },
+          {
+            "lag": 5,
+            "equal": 30,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 32,
+            "return_probability": 0.9375,
+            "full_state_merger_probability": 0,
+            "states": 32
+          },
+          {
+            "lag": 6,
+            "equal": 62,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 64,
+            "return_probability": 0.96875,
+            "full_state_merger_probability": 0,
+            "states": 64
+          },
+          {
+            "lag": 7,
+            "equal": 126,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 128,
+            "return_probability": 0.984375,
+            "full_state_merger_probability": 0,
+            "states": 128
+          },
+          {
+            "lag": 8,
+            "equal": 254,
+            "merged": 254,
+            "register_equal": 256,
+            "denominator": 256,
+            "return_probability": 0.9921875,
+            "full_state_merger_probability": 0.9921875,
+            "states": 256
+          },
+          {
+            "lag": 9,
+            "equal": 510,
+            "merged": 510,
+            "register_equal": 512,
+            "denominator": 512,
+            "return_probability": 0.99609375,
+            "full_state_merger_probability": 0.99609375,
+            "states": 258
+          },
+          {
+            "lag": 10,
+            "equal": 1022,
+            "merged": 1022,
+            "register_equal": 1024,
+            "denominator": 1024,
+            "return_probability": 0.998046875,
+            "full_state_merger_probability": 0.998046875,
+            "states": 260
+          },
+          {
+            "lag": 11,
+            "equal": 2046,
+            "merged": 2046,
+            "register_equal": 2048,
+            "denominator": 2048,
+            "return_probability": 0.9990234375,
+            "full_state_merger_probability": 0.9990234375,
+            "states": 260
+          },
+          {
+            "lag": 12,
+            "equal": 4094,
+            "merged": 4094,
+            "register_equal": 4096,
+            "denominator": 4096,
+            "return_probability": 0.99951171875,
+            "full_state_merger_probability": 0.99951171875,
+            "states": 260
+          }
+        ],
+        "early_mean": 0.53125,
+        "late_mean": 0.9981689453125,
+        "merger_monotone": true
+      }
+    },
+    "ME4": {
+      "N": 5,
+      "A": 2,
+      "key": {
+        "id": "ME4",
+        "trial": 295020007,
+        "H": 8,
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "read": [
+          0,
+          1
+        ],
+        "actions": [
+          [
+            0,
+            1,
+            2,
+            4,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            4,
+            3
+          ]
+        ],
+        "regionF": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "regionN": [],
+        "reader_pairs": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "M": 7,
+        "order": [
+          0,
+          1
+        ],
+        "mark": 0,
+        "mark2": 1,
+        "rank": [
+          0,
+          1
+        ],
+        "code": [
+          0,
+          1
+        ],
+        "mask": [
+          14,
+          13
+        ],
+        "charge": [
+          0,
+          1
+        ],
+        "class_pairs": [
+          null,
+          null
+        ]
+      },
+      "covariance": {
+        "checks": 960,
+        "errors": 0,
+        "scope": "Every label permutation and every common next input at every state reachable by a two-input prefix; general positional equivariance proved separately, not an all83-key enumeration."
+      },
+      "returns": {
+        "pass": true,
+        "starting_words": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "starting_states": [
+          {
+            "D": [
+              0,
+              1,
+              2,
+              4,
+              3
+            ],
+            "last": 3,
+            "z": {
+              "h": [
+                0,
+                0,
+                0
+              ],
+              "h0": [],
+              "h1": [],
+              "active": 0,
+              "reg": 15,
+              "prev": 0,
+              "held": 2
+            }
+          },
+          {
+            "D": [
+              0,
+              1,
+              2,
+              4,
+              3
+            ],
+            "last": 1,
+            "z": {
+              "h": [
+                0,
+                0,
+                1
+              ],
+              "h0": [],
+              "h1": [],
+              "active": 0,
+              "reg": 13,
+              "prev": 1,
+              "held": 2
+            }
+          }
+        ],
+        "law": "Uniform iid common input; every one of A^12 continuations counted exactly by integer state-pair DP; fixed lexicographically first output-distinct reachable prefix pair. This is a conditional existence test, not a natural-source forecast.",
+        "profile": [
+          {
+            "lag": 1,
+            "equal": 0,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 2,
+            "return_probability": 0,
+            "full_state_merger_probability": 0,
+            "states": 2
+          },
+          {
+            "lag": 2,
+            "equal": 3,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 4,
+            "return_probability": 0.75,
+            "full_state_merger_probability": 0,
+            "states": 4
+          },
+          {
+            "lag": 3,
+            "equal": 7,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 8,
+            "return_probability": 0.875,
+            "full_state_merger_probability": 0,
+            "states": 8
+          },
+          {
+            "lag": 4,
+            "equal": 15,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 16,
+            "return_probability": 0.9375,
+            "full_state_merger_probability": 0,
+            "states": 16
+          },
+          {
+            "lag": 5,
+            "equal": 31,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 32,
+            "return_probability": 0.96875,
+            "full_state_merger_probability": 0,
+            "states": 32
+          },
+          {
+            "lag": 6,
+            "equal": 63,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 64,
+            "return_probability": 0.984375,
+            "full_state_merger_probability": 0,
+            "states": 64
+          },
+          {
+            "lag": 7,
+            "equal": 127,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 128,
+            "return_probability": 0.9921875,
+            "full_state_merger_probability": 0,
+            "states": 128
+          },
+          {
+            "lag": 8,
+            "equal": 255,
+            "merged": 255,
+            "register_equal": 256,
+            "denominator": 256,
+            "return_probability": 0.99609375,
+            "full_state_merger_probability": 0.99609375,
+            "states": 256
+          },
+          {
+            "lag": 9,
+            "equal": 511,
+            "merged": 511,
+            "register_equal": 512,
+            "denominator": 512,
+            "return_probability": 0.998046875,
+            "full_state_merger_probability": 0.998046875,
+            "states": 258
+          },
+          {
+            "lag": 10,
+            "equal": 1023,
+            "merged": 1023,
+            "register_equal": 1024,
+            "denominator": 1024,
+            "return_probability": 0.9990234375,
+            "full_state_merger_probability": 0.9990234375,
+            "states": 259
+          },
+          {
+            "lag": 11,
+            "equal": 2047,
+            "merged": 2047,
+            "register_equal": 2048,
+            "denominator": 2048,
+            "return_probability": 0.99951171875,
+            "full_state_merger_probability": 0.99951171875,
+            "states": 259
+          },
+          {
+            "lag": 12,
+            "equal": 4095,
+            "merged": 4095,
+            "register_equal": 4096,
+            "denominator": 4096,
+            "return_probability": 0.999755859375,
+            "full_state_merger_probability": 0.999755859375,
+            "states": 259
+          }
+        ],
+        "early_mean": 0.640625,
+        "late_mean": 0.99908447265625,
+        "merger_monotone": true
+      }
+    },
+    "CY4": {
+      "N": 5,
+      "A": 2,
+      "key": {
+        "id": "CY4",
+        "trial": 295020008,
+        "H": 8,
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "read": [
+          0,
+          1
+        ],
+        "actions": [
+          [
+            0,
+            1,
+            2,
+            4,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            4,
+            3
+          ]
+        ],
+        "regionF": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "regionN": [],
+        "reader_pairs": [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "M": 7,
+        "order": [
+          0,
+          1
+        ],
+        "mark": 0,
+        "mark2": 1,
+        "rank": [
+          0,
+          1
+        ],
+        "code": [
+          0,
+          1
+        ],
+        "mask": [
+          14,
+          13
+        ],
+        "charge": [
+          0,
+          1
+        ],
+        "class_pairs": [
+          null,
+          null
+        ]
+      },
+      "covariance": {
+        "checks": 960,
+        "errors": 0,
+        "scope": "Every label permutation and every common next input at every state reachable by a two-input prefix; general positional equivariance proved separately, not an all83-key enumeration."
+      },
+      "returns": {
+        "pass": true,
+        "starting_words": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "starting_states": [
+          {
+            "D": [
+              0,
+              1,
+              2,
+              4,
+              3
+            ],
+            "last": 4,
+            "z": {
+              "h": [
+                0,
+                0,
+                0
+              ],
+              "h0": [],
+              "h1": [],
+              "active": 0,
+              "reg": 3,
+              "prev": 0,
+              "held": 2
+            }
+          },
+          {
+            "D": [
+              0,
+              1,
+              2,
+              4,
+              3
+            ],
+            "last": 1,
+            "z": {
+              "h": [
+                0,
+                0,
+                1
+              ],
+              "h0": [],
+              "h1": [],
+              "active": 0,
+              "reg": 2,
+              "prev": 1,
+              "held": 2
+            }
+          }
+        ],
+        "law": "Uniform iid common input; every one of A^12 continuations counted exactly by integer state-pair DP; fixed lexicographically first output-distinct reachable prefix pair. This is a conditional existence test, not a natural-source forecast.",
+        "profile": [
+          {
+            "lag": 1,
+            "equal": 0,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 2,
+            "return_probability": 0,
+            "full_state_merger_probability": 0,
+            "states": 2
+          },
+          {
+            "lag": 2,
+            "equal": 0,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 4,
+            "return_probability": 0,
+            "full_state_merger_probability": 0,
+            "states": 4
+          },
+          {
+            "lag": 3,
+            "equal": 4,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 8,
+            "return_probability": 0.5,
+            "full_state_merger_probability": 0,
+            "states": 8
+          },
+          {
+            "lag": 4,
+            "equal": 9,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 16,
+            "return_probability": 0.5625,
+            "full_state_merger_probability": 0,
+            "states": 16
+          },
+          {
+            "lag": 5,
+            "equal": 17,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 32,
+            "return_probability": 0.53125,
+            "full_state_merger_probability": 0,
+            "states": 32
+          },
+          {
+            "lag": 6,
+            "equal": 32,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 64,
+            "return_probability": 0.5,
+            "full_state_merger_probability": 0,
+            "states": 64
+          },
+          {
+            "lag": 7,
+            "equal": 63,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 128,
+            "return_probability": 0.4921875,
+            "full_state_merger_probability": 0,
+            "states": 128
+          },
+          {
+            "lag": 8,
+            "equal": 130,
+            "merged": 74,
+            "register_equal": 80,
+            "denominator": 256,
+            "return_probability": 0.5078125,
+            "full_state_merger_probability": 0.2890625,
+            "states": 256
+          },
+          {
+            "lag": 9,
+            "equal": 270,
+            "merged": 160,
+            "register_equal": 171,
+            "denominator": 512,
+            "return_probability": 0.52734375,
+            "full_state_merger_probability": 0.3125,
+            "states": 438
+          },
+          {
+            "lag": 10,
+            "equal": 558,
+            "merged": 342,
+            "register_equal": 362,
+            "denominator": 1024,
+            "return_probability": 0.544921875,
+            "full_state_merger_probability": 0.333984375,
+            "states": 796
+          },
+          {
+            "lag": 11,
+            "equal": 1145,
+            "merged": 724,
+            "register_equal": 762,
+            "denominator": 2048,
+            "return_probability": 0.55908203125,
+            "full_state_merger_probability": 0.353515625,
+            "states": 1320
+          },
+          {
+            "lag": 12,
+            "equal": 2341,
+            "merged": 1524,
+            "register_equal": 1598,
+            "denominator": 4096,
+            "return_probability": 0.571533203125,
+            "full_state_merger_probability": 0.3720703125,
+            "states": 1645
+          }
+        ],
+        "early_mean": 0.265625,
+        "late_mean": 0.55072021484375,
+        "merger_monotone": true
+      }
+    },
+    "MJ8": {
+      "N": 5,
+      "A": 2,
+      "key": {
+        "id": "MJ8",
+        "trial": 295020009,
+        "H": 8,
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "read": [
+          0,
+          1
+        ],
+        "actions": [
+          [
+            0,
+            1,
+            2,
+            4,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            4,
+            3
+          ]
+        ],
+        "regionF": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "regionN": [],
+        "reader_pairs": [
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "M": 7,
+        "order": [
+          0,
+          1
+        ],
+        "mark": 0,
+        "mark2": 1,
+        "rank": [
+          0,
+          1
+        ],
+        "code": [
+          0,
+          1
+        ],
+        "mask": [
+          14,
+          13
+        ],
+        "charge": [
+          0,
+          1
+        ],
+        "class_pairs": [
+          null,
+          null
+        ]
+      },
+      "covariance": {
+        "checks": 960,
+        "errors": 0,
+        "scope": "Every label permutation and every common next input at every state reachable by a two-input prefix; general positional equivariance proved separately, not an all83-key enumeration."
+      },
+      "returns": {
+        "pass": true,
+        "starting_words": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "starting_states": [
+          {
+            "D": [
+              0,
+              1,
+              2,
+              4,
+              3
+            ],
+            "last": 2,
+            "z": {
+              "h": [
+                0,
+                0,
+                0
+              ],
+              "h0": [],
+              "h1": [],
+              "active": 0,
+              "reg": 0,
+              "prev": 0,
+              "held": 2
+            }
+          },
+          {
+            "D": [
+              0,
+              1,
+              2,
+              4,
+              3
+            ],
+            "last": 0,
+            "z": {
+              "h": [
+                0,
+                0,
+                1
+              ],
+              "h0": [],
+              "h1": [],
+              "active": 0,
+              "reg": 0,
+              "prev": 1,
+              "held": 2
+            }
+          }
+        ],
+        "law": "Uniform iid common input; every one of A^12 continuations counted exactly by integer state-pair DP; fixed lexicographically first output-distinct reachable prefix pair. This is a conditional existence test, not a natural-source forecast.",
+        "profile": [
+          {
+            "lag": 1,
+            "equal": 1,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 2,
+            "return_probability": 0.5,
+            "full_state_merger_probability": 0,
+            "states": 2
+          },
+          {
+            "lag": 2,
+            "equal": 2,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 4,
+            "return_probability": 0.5,
+            "full_state_merger_probability": 0,
+            "states": 4
+          },
+          {
+            "lag": 3,
+            "equal": 4,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 8,
+            "return_probability": 0.5,
+            "full_state_merger_probability": 0,
+            "states": 8
+          },
+          {
+            "lag": 4,
+            "equal": 8,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 16,
+            "return_probability": 0.5,
+            "full_state_merger_probability": 0,
+            "states": 16
+          },
+          {
+            "lag": 5,
+            "equal": 19,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 32,
+            "return_probability": 0.59375,
+            "full_state_merger_probability": 0,
+            "states": 32
+          },
+          {
+            "lag": 6,
+            "equal": 37,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 64,
+            "return_probability": 0.578125,
+            "full_state_merger_probability": 0,
+            "states": 64
+          },
+          {
+            "lag": 7,
+            "equal": 66,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 128,
+            "return_probability": 0.515625,
+            "full_state_merger_probability": 0,
+            "states": 128
+          },
+          {
+            "lag": 8,
+            "equal": 133,
+            "merged": 133,
+            "register_equal": 256,
+            "denominator": 256,
+            "return_probability": 0.51953125,
+            "full_state_merger_probability": 0.51953125,
+            "states": 256
+          },
+          {
+            "lag": 9,
+            "equal": 392,
+            "merged": 392,
+            "register_equal": 512,
+            "denominator": 512,
+            "return_probability": 0.765625,
+            "full_state_merger_probability": 0.765625,
+            "states": 400
+          },
+          {
+            "lag": 10,
+            "equal": 924,
+            "merged": 924,
+            "register_equal": 1024,
+            "denominator": 1024,
+            "return_probability": 0.90234375,
+            "full_state_merger_probability": 0.90234375,
+            "states": 496
+          },
+          {
+            "lag": 11,
+            "equal": 1958,
+            "merged": 1958,
+            "register_equal": 2048,
+            "denominator": 2048,
+            "return_probability": 0.9560546875,
+            "full_state_merger_probability": 0.9560546875,
+            "states": 545
+          },
+          {
+            "lag": 12,
+            "equal": 4010,
+            "merged": 4010,
+            "register_equal": 4096,
+            "denominator": 4096,
+            "return_probability": 0.97900390625,
+            "full_state_merger_probability": 0.97900390625,
+            "states": 559
+          }
+        ],
+        "early_mean": 0.5,
+        "late_mean": 0.9007568359375,
+        "merger_monotone": true
+      }
+    },
+    "BP4": {
+      "N": 5,
+      "A": 2,
+      "key": {
+        "id": "BP4",
+        "trial": 295020010,
+        "H": 8,
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "read": [
+          0,
+          1
+        ],
+        "actions": [
+          [
+            0,
+            1,
+            2,
+            4,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            4,
+            3
+          ]
+        ],
+        "regionF": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "regionN": [],
+        "reader_pairs": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "M": 7,
+        "order": [
+          0,
+          1
+        ],
+        "mark": 0,
+        "mark2": 1,
+        "rank": [
+          0,
+          1
+        ],
+        "code": [
+          0,
+          1
+        ],
+        "mask": [
+          14,
+          13
+        ],
+        "charge": [
+          0,
+          1
+        ],
+        "class_pairs": [
+          null,
+          null
+        ]
+      },
+      "covariance": {
+        "checks": 960,
+        "errors": 0,
+        "scope": "Every label permutation and every common next input at every state reachable by a two-input prefix; general positional equivariance proved separately, not an all83-key enumeration."
+      },
+      "returns": {
+        "pass": true,
+        "starting_words": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "starting_states": [
+          {
+            "D": [
+              0,
+              1,
+              2,
+              4,
+              3
+            ],
+            "last": 0,
+            "z": {
+              "h": [
+                0,
+                0,
+                0
+              ],
+              "h0": [],
+              "h1": [],
+              "active": 0,
+              "reg": 0,
+              "prev": 0,
+              "held": 2
+            }
+          },
+          {
+            "D": [
+              0,
+              1,
+              2,
+              4,
+              3
+            ],
+            "last": 2,
+            "z": {
+              "h": [
+                0,
+                0,
+                1
+              ],
+              "h0": [],
+              "h1": [],
+              "active": 0,
+              "reg": 1,
+              "prev": 1,
+              "held": 2
+            }
+          }
+        ],
+        "law": "Uniform iid common input; every one of A^12 continuations counted exactly by integer state-pair DP; fixed lexicographically first output-distinct reachable prefix pair. This is a conditional existence test, not a natural-source forecast.",
+        "profile": [
+          {
+            "lag": 1,
+            "equal": 0,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 2,
+            "return_probability": 0,
+            "full_state_merger_probability": 0,
+            "states": 2
+          },
+          {
+            "lag": 2,
+            "equal": 0,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 4,
+            "return_probability": 0,
+            "full_state_merger_probability": 0,
+            "states": 4
+          },
+          {
+            "lag": 3,
+            "equal": 1,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 8,
+            "return_probability": 0.125,
+            "full_state_merger_probability": 0,
+            "states": 8
+          },
+          {
+            "lag": 4,
+            "equal": 3,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 16,
+            "return_probability": 0.1875,
+            "full_state_merger_probability": 0,
+            "states": 16
+          },
+          {
+            "lag": 5,
+            "equal": 23,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 32,
+            "return_probability": 0.71875,
+            "full_state_merger_probability": 0,
+            "states": 32
+          },
+          {
+            "lag": 6,
+            "equal": 55,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 64,
+            "return_probability": 0.859375,
+            "full_state_merger_probability": 0,
+            "states": 64
+          },
+          {
+            "lag": 7,
+            "equal": 120,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 128,
+            "return_probability": 0.9375,
+            "full_state_merger_probability": 0,
+            "states": 128
+          },
+          {
+            "lag": 8,
+            "equal": 247,
+            "merged": 247,
+            "register_equal": 256,
+            "denominator": 256,
+            "return_probability": 0.96484375,
+            "full_state_merger_probability": 0.96484375,
+            "states": 256
+          },
+          {
+            "lag": 9,
+            "equal": 503,
+            "merged": 503,
+            "register_equal": 512,
+            "denominator": 512,
+            "return_probability": 0.982421875,
+            "full_state_merger_probability": 0.982421875,
+            "states": 265
+          },
+          {
+            "lag": 10,
+            "equal": 1017,
+            "merged": 1017,
+            "register_equal": 1024,
+            "denominator": 1024,
+            "return_probability": 0.9931640625,
+            "full_state_merger_probability": 0.9931640625,
+            "states": 270
+          },
+          {
+            "lag": 11,
+            "equal": 2042,
+            "merged": 2042,
+            "register_equal": 2048,
+            "denominator": 2048,
+            "return_probability": 0.9970703125,
+            "full_state_merger_probability": 0.9970703125,
+            "states": 271
+          },
+          {
+            "lag": 12,
+            "equal": 4091,
+            "merged": 4091,
+            "register_equal": 4096,
+            "denominator": 4096,
+            "return_probability": 0.998779296875,
+            "full_state_merger_probability": 0.998779296875,
+            "states": 269
+          }
+        ],
+        "early_mean": 0.078125,
+        "late_mean": 0.99285888671875,
+        "merger_monotone": true
+      }
+    },
+    "MA8": {
+      "N": 5,
+      "A": 2,
+      "key": {
+        "id": "MA8",
+        "trial": 295020011,
+        "H": 8,
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "read": [
+          0,
+          1
+        ],
+        "actions": [
+          [
+            0,
+            1,
+            2,
+            4,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            4,
+            3
+          ]
+        ],
+        "regionF": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "regionN": [],
+        "reader_pairs": [
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "M": 7,
+        "order": [
+          0,
+          1
+        ],
+        "mark": 0,
+        "mark2": 1,
+        "rank": [
+          0,
+          1
+        ],
+        "code": [
+          0,
+          1
+        ],
+        "mask": [
+          14,
+          13
+        ],
+        "charge": [
+          0,
+          1
+        ],
+        "class_pairs": [
+          null,
+          null
+        ]
+      },
+      "covariance": {
+        "checks": 960,
+        "errors": 0,
+        "scope": "Every label permutation and every common next input at every state reachable by a two-input prefix; general positional equivariance proved separately, not an all83-key enumeration."
+      },
+      "returns": {
+        "pass": true,
+        "starting_words": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "starting_states": [
+          {
+            "D": [
+              0,
+              1,
+              2,
+              4,
+              3
+            ],
+            "last": 0,
+            "z": {
+              "h": [
+                0,
+                0,
+                0
+              ],
+              "h0": [],
+              "h1": [],
+              "active": 0,
+              "reg": 0,
+              "prev": 0,
+              "held": 2
+            }
+          },
+          {
+            "D": [
+              0,
+              1,
+              2,
+              4,
+              3
+            ],
+            "last": 3,
+            "z": {
+              "h": [
+                0,
+                0,
+                1
+              ],
+              "h0": [],
+              "h1": [],
+              "active": 0,
+              "reg": 0,
+              "prev": 1,
+              "held": 2
+            }
+          }
+        ],
+        "law": "Uniform iid common input; every one of A^12 continuations counted exactly by integer state-pair DP; fixed lexicographically first output-distinct reachable prefix pair. This is a conditional existence test, not a natural-source forecast.",
+        "profile": [
+          {
+            "lag": 1,
+            "equal": 1,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 2,
+            "return_probability": 0.5,
+            "full_state_merger_probability": 0,
+            "states": 2
+          },
+          {
+            "lag": 2,
+            "equal": 3,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 4,
+            "return_probability": 0.75,
+            "full_state_merger_probability": 0,
+            "states": 4
+          },
+          {
+            "lag": 3,
+            "equal": 7,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 8,
+            "return_probability": 0.875,
+            "full_state_merger_probability": 0,
+            "states": 8
+          },
+          {
+            "lag": 4,
+            "equal": 15,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 16,
+            "return_probability": 0.9375,
+            "full_state_merger_probability": 0,
+            "states": 16
+          },
+          {
+            "lag": 5,
+            "equal": 31,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 32,
+            "return_probability": 0.96875,
+            "full_state_merger_probability": 0,
+            "states": 32
+          },
+          {
+            "lag": 6,
+            "equal": 63,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 64,
+            "return_probability": 0.984375,
+            "full_state_merger_probability": 0,
+            "states": 64
+          },
+          {
+            "lag": 7,
+            "equal": 127,
+            "merged": 0,
+            "register_equal": 0,
+            "denominator": 128,
+            "return_probability": 0.9921875,
+            "full_state_merger_probability": 0,
+            "states": 128
+          },
+          {
+            "lag": 8,
+            "equal": 253,
+            "merged": 253,
+            "register_equal": 256,
+            "denominator": 256,
+            "return_probability": 0.98828125,
+            "full_state_merger_probability": 0.98828125,
+            "states": 256
+          },
+          {
+            "lag": 9,
+            "equal": 509,
+            "merged": 509,
+            "register_equal": 512,
+            "denominator": 512,
+            "return_probability": 0.994140625,
+            "full_state_merger_probability": 0.994140625,
+            "states": 260
+          },
+          {
+            "lag": 10,
+            "equal": 1021,
+            "merged": 1021,
+            "register_equal": 1024,
+            "denominator": 1024,
+            "return_probability": 0.9970703125,
+            "full_state_merger_probability": 0.9970703125,
+            "states": 263
+          },
+          {
+            "lag": 11,
+            "equal": 2045,
+            "merged": 2045,
+            "register_equal": 2048,
+            "denominator": 2048,
+            "return_probability": 0.99853515625,
+            "full_state_merger_probability": 0.99853515625,
+            "states": 265
+          },
+          {
+            "lag": 12,
+            "equal": 4093,
+            "merged": 4093,
+            "register_equal": 4096,
+            "denominator": 4096,
+            "return_probability": 0.999267578125,
+            "full_state_merger_probability": 0.999267578125,
+            "states": 266
+          }
+        ],
+        "early_mean": 0.765625,
+        "late_mean": 0.99725341796875,
+        "merger_monotone": true
+      }
+    }
+  },
+  "survivors": [
+    "LF4",
+    "GC4",
+    "AG8",
+    "SH8",
+    "RS8",
+    "DS8",
+    "CT5",
+    "ME4",
+    "CY4",
+    "MJ8",
+    "BP4",
+    "MA8"
+  ],
+  "dropped": [],
+  "status": "PASS"
+}

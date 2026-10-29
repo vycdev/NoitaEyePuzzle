@@ -1,0 +1,5791 @@
+{
+  "status": "PASS",
+  "cells": {
+    "K0": {
+      "n": 32,
+      "maximum_run": 9,
+      "counts": {
+        "corner": 10,
+        "triple": 8,
+        "onset_corner": 0,
+        "onset_exact": 0
+      },
+      "card": {
+        "n": 32,
+        "scalars": {
+          "flatness": {
+            "central95": [
+              155.93184031158714,
+              1124.6153846153845
+            ],
+            "central50": [
+              183.5715676728335,
+              776.4518013631938
+            ],
+            "median": 218.80817916260955,
+            "eye": 155.4469328140214,
+            "pass": false,
+            "le": 0,
+            "ge": 32
+          },
+          "b": {
+            "central95": [
+              77.93150684931507,
+              953.0319634703196
+            ],
+            "central50": [
+              126.44292237442923,
+              595.4497716894978
+            ],
+            "median": 155.6255707762557,
+            "eye": 110.9041095890411,
+            "pass": true,
+            "le": 6,
+            "ge": 26
+          },
+          "bc": {
+            "central95": [
+              81.39177101967799,
+              756.5956790123457
+            ],
+            "central50": [
+              108.74109263657957,
+              411.68365553602814
+            ],
+            "median": 161.33671742808798,
+            "eye": 92.26900584795321,
+            "pass": true,
+            "le": 2,
+            "ge": 30
+          },
+          "T_b": {
+            "central95": [
+              6692.60553633218,
+              9581.42675893887
+            ],
+            "central50": [
+              6881.006920415225,
+              8309.717416378317
+            ],
+            "median": 7195.0092272203,
+            "eye": 7116.508650519031,
+            "pass": true,
+            "le": 14,
+            "ge": 19
+          },
+          "T_bc": {
+            "central95": [
+              6667.573012939002,
+              9162.04897314376
+            ],
+            "central50": [
+              6896.955056179775,
+              7574.076271186441
+            ],
+            "median": 7038.285714285715,
+            "eye": 6863.093117408906,
+            "pass": true,
+            "le": 5,
+            "ge": 27
+          },
+          "EW_b": {
+            "central95": [
+              -0.1472344754696497,
+              0.8692930975021328
+            ],
+            "central50": [
+              0.11708802312419368,
+              0.7309186883584865
+            ],
+            "median": 0.3152610781487241,
+            "eye": 0.08782557042401293,
+            "pass": true,
+            "le": 6,
+            "ge": 26
+          }
+        },
+        "structure": {
+          "passages": {
+            "hits": [
+              28,
+              28
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "extras": {
+            "hits": [
+              30,
+              30
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "max_offsets": {
+            "hits": [
+              28,
+              28
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "closures": {
+            "hits": [
+              27,
+              27
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "noncommuting": {
+            "hits": [
+              29,
+              29
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "triangle_agreements": {
+            "hits": [
+              18,
+              18
+            ],
+            "required": 4,
+            "pass": true
+          }
+        },
+        "joint": [
+          16,
+          16
+        ],
+        "doubles": 0,
+        "failed": [
+          "flatness"
+        ],
+        "pass": false
+      },
+      "S2": {
+        "n": 32,
+        "missing": 0,
+        "infinite": 0,
+        "median": 73.0,
+        "central95": [
+          36,
+          127
+        ],
+        "ranks": [
+          1,
+          32
+        ],
+        "eye": 66,
+        "inside": true
+      },
+      "E8": {
+        "n": 32,
+        "missing": 0,
+        "infinite": 0,
+        "median": 0.4662538699690402,
+        "central95": [
+          0.2602739726027397,
+          0.7777777777777778
+        ],
+        "ranks": [
+          1,
+          32
+        ],
+        "eye": 0.227,
+        "inside": false
+      },
+      "E8_exact": {
+        "n": 32,
+        "missing": 0,
+        "infinite": 0,
+        "median": 0.4662538699690402,
+        "central95": [
+          0.2602739726027397,
+          0.7777777777777778
+        ],
+        "ranks": [
+          1,
+          32
+        ],
+        "eye": 0.22727272727272727,
+        "inside": false
+      },
+      "C6": {
+        "n": 32,
+        "missing": 0,
+        "infinite": 0,
+        "median": 45.58447488584483,
+        "central95": [
+          -12.02283105022831,
+          781.2146118721456
+        ],
+        "ranks": [
+          1,
+          32
+        ],
+        "eye": 32.5091324,
+        "inside": true
+      },
+      "marginals155": {
+        "F_early": {
+          "n": 32,
+          "missing": 0,
+          "infinite": 0,
+          "median": 0.22134733158355205,
+          "central95": [
+            0.11290322580645161,
+            0.49056603773584906
+          ],
+          "ranks": [
+            1,
+            32
+          ],
+          "eye": 0.06060606060606061,
+          "inside": false
+        },
+        "F_late": {
+          "n": 32,
+          "missing": 0,
+          "infinite": 0,
+          "median": 0.23861480075901328,
+          "central95": [
+            0.07547169811320754,
+            0.5
+          ],
+          "ranks": [
+            1,
+            32
+          ],
+          "eye": 0.5151515151515151,
+          "inside": false
+        },
+        "log_rate_slope": {
+          "n": 32,
+          "missing": 0,
+          "infinite": 0,
+          "median": -0.06603252827177294,
+          "central95": [
+            -0.14157596387505514,
+            -0.0037053722609827703
+          ],
+          "ranks": [
+            1,
+            32
+          ],
+          "eye": 0.010473108393564188,
+          "inside": false
+        },
+        "R_early_over_R_flat": {
+          "n": 32,
+          "missing": 0,
+          "infinite": 0,
+          "median": 5.717769088736832,
+          "central95": [
+            1.1748251748251746,
+            51.67901234567902
+          ],
+          "ranks": [
+            1,
+            32
+          ],
+          "eye": 0.4958886780518659,
+          "inside": false
+        }
+      },
+      "structure_pass": true,
+      "JOINT": false,
+      "card_v3": false,
+      "current_card_primary": false,
+      "provisional_cohort_v5": false,
+      "pooled_counts": [
+        576,
+        559,
+        678,
+        622,
+        663
+      ],
+      "pooled_opportunities": [
+        4608,
+        4608,
+        9216,
+        18432,
+        36864
+      ],
+      "pooled_rates": [
+        0.125,
+        0.1213107638888889,
+        0.07356770833333333,
+        0.033745659722222224,
+        0.017985026041666668
+      ],
+      "runs64": {
+        "full": {
+          "statistics": {
+            "Lmax": {
+              "n": 32,
+              "missing": 0,
+              "infinite": 0,
+              "median": 3.0,
+              "central95": [
+                1,
+                9
+              ],
+              "ranks": [
+                1,
+                32
+              ],
+              "eye": 13,
+              "inside": false
+            },
+            "N4": {
+              "n": 32,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.0,
+              "central95": [
+                0,
+                4
+              ],
+              "ranks": [
+                1,
+                32
+              ],
+              "eye": 2,
+              "inside": true
+            },
+            "N8": {
+              "n": 32,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.0,
+              "central95": [
+                0,
+                1
+              ],
+              "ranks": [
+                1,
+                32
+              ],
+              "eye": 1,
+              "inside": true
+            },
+            "RF": {
+              "n": 32,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.2098086124401914,
+              "central95": [
+                0.0,
+                0.43010752688172044
+              ],
+              "ranks": [
+                1,
+                32
+              ],
+              "eye": 0.3132530120481928,
+              "inside": true
+            }
+          },
+          "run13": 0
+        },
+        "without_E1_W1": {
+          "statistics": {
+            "Lmax": {
+              "n": 32,
+              "missing": 0,
+              "infinite": 0,
+              "median": 3.0,
+              "central95": [
+                1,
+                5
+              ],
+              "ranks": [
+                1,
+                32
+              ],
+              "eye": 3,
+              "inside": true
+            },
+            "N4": {
+              "n": 32,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.0,
+              "central95": [
+                0,
+                4
+              ],
+              "ranks": [
+                1,
+                32
+              ],
+              "eye": 0,
+              "inside": true
+            },
+            "N8": {
+              "n": 32,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.0,
+              "central95": [
+                0,
+                0
+              ],
+              "ranks": [
+                1,
+                32
+              ],
+              "eye": 0,
+              "inside": true
+            },
+            "RF": {
+              "n": 32,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.21385961423742295,
+              "central95": [
+                0.0,
+                0.38372093023255816
+              ],
+              "ranks": [
+                1,
+                32
+              ],
+              "eye": 0.140625,
+              "inside": true
+            }
+          },
+          "run13": 0
+        }
+      },
+      "D66": {
+        "n": 32,
+        "missing": 0,
+        "infinite": 0,
+        "median": 43.3790774383733,
+        "central95": [
+          7.32907490348573,
+          124.45642651432652
+        ],
+        "ranks": [
+          1,
+          32
+        ],
+        "eye": 0.568639415451,
+        "inside": false
+      },
+      "onset_D66": 0,
+      "per_language": {
+        "en": {
+          "n": 16,
+          "maximum_run": 9,
+          "counts": {
+            "corner": 6,
+            "triple": 5,
+            "onset_corner": 0,
+            "onset_exact": 0
+          },
+          "card": {
+            "n": 16,
+            "scalars": {
+              "flatness": {
+                "central95": [
+                  164.98344693281402,
+                  1124.6153846153845
+                ],
+                "central50": [
+                  183.5715676728335,
+                  814.7594936708861
+                ],
+                "median": 599.7838364167478,
+                "eye": 155.4469328140214,
+                "pass": false,
+                "le": 0,
+                "ge": 16
+              },
+              "b": {
+                "central95": [
+                  104.65068493150685,
+                  953.0319634703196
+                ],
+                "central50": [
+                  144.0662100456621,
+                  664.8059360730593
+                ],
+                "median": 450.10502283105023,
+                "eye": 110.9041095890411,
+                "pass": true,
+                "le": 2,
+                "ge": 14
+              },
+              "bc": {
+                "central95": [
+                  94.35310344827586,
+                  756.5956790123457
+                ],
+                "central50": [
+                  135.66761363636363,
+                  510.72847682119203
+                ],
+                "median": 315.6768060836502,
+                "eye": 92.26900584795321,
+                "pass": false,
+                "le": 0,
+                "ge": 16
+              },
+              "T_b": {
+                "central95": [
+                  6755.405997693195,
+                  9581.42675893887
+                ],
+                "central50": [
+                  6849.606689734717,
+                  8482.418685121107
+                ],
+                "median": 7838.713956170704,
+                "eye": 7116.508650519031,
+                "pass": true,
+                "le": 5,
+                "ge": 11
+              },
+              "T_bc": {
+                "central95": [
+                  6850.847649918963,
+                  9162.04897314376
+                ],
+                "central50": [
+                  6924.828985507246,
+                  7897.037974683544
+                ],
+                "median": 7443.678431372549,
+                "eye": 6863.093117408906,
+                "pass": true,
+                "le": 1,
+                "ge": 15
+              },
+              "EW_b": {
+                "central95": [
+                  -0.10629294664901301,
+                  0.8692930975021328
+                ],
+                "central50": [
+                  0.19344160168668129,
+                  0.7626027699510617
+                ],
+                "median": 0.6697109006683758,
+                "eye": 0.08782557042401293,
+                "pass": true,
+                "le": 1,
+                "ge": 15
+              }
+            },
+            "structure": {
+              "passages": {
+                "hits": [
+                  13,
+                  13
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "extras": {
+                "hits": [
+                  14,
+                  14
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "max_offsets": {
+                "hits": [
+                  13,
+                  13
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "closures": {
+                "hits": [
+                  13,
+                  13
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "noncommuting": {
+                "hits": [
+                  14,
+                  14
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "triangle_agreements": {
+                "hits": [
+                  9,
+                  9
+                ],
+                "required": 2,
+                "pass": true
+              }
+            },
+            "joint": [
+              9,
+              9
+            ],
+            "doubles": 0,
+            "failed": [
+              "flatness",
+              "bc"
+            ],
+            "pass": false
+          },
+          "S2": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 72.5,
+            "central95": [
+              36,
+              117
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 66,
+            "inside": true
+          },
+          "E8": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 0.47684210526315784,
+            "central95": [
+              0.2602739726027397,
+              0.7777777777777778
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 0.227,
+            "inside": false
+          },
+          "E8_exact": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 0.47684210526315784,
+            "central95": [
+              0.2602739726027397,
+              0.7777777777777778
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 0.22727272727272727,
+            "inside": false
+          },
+          "C6": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 363.18264840182496,
+            "central95": [
+              6.547945205479455,
+              781.2146118721456
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 32.5091324,
+            "inside": true
+          },
+          "marginals155": {
+            "F_early": {
+              "n": 16,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.19940227967750904,
+              "central95": [
+                0.1206896551724138,
+                0.32
+              ],
+              "ranks": [
+                1,
+                16
+              ],
+              "eye": 0.06060606060606061,
+              "inside": false
+            },
+            "F_late": {
+              "n": 16,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.2365967365967366,
+              "central95": [
+                0.09523809523809523,
+                0.4
+              ],
+              "ranks": [
+                1,
+                16
+              ],
+              "eye": 0.5151515151515151,
+              "inside": false
+            },
+            "log_rate_slope": {
+              "n": 16,
+              "missing": 0,
+              "infinite": 0,
+              "median": -0.06486772036395136,
+              "central95": [
+                -0.12379292793661234,
+                -0.027133860284097235
+              ],
+              "ranks": [
+                1,
+                16
+              ],
+              "eye": 0.010473108393564188,
+              "inside": false
+            },
+            "R_early_over_R_flat": {
+              "n": 16,
+              "missing": 0,
+              "infinite": 0,
+              "median": 5.428711925021581,
+              "central95": [
+                1.6886512180629827,
+                21.388888888888893
+              ],
+              "ranks": [
+                1,
+                16
+              ],
+              "eye": 0.4958886780518659,
+              "inside": false
+            }
+          },
+          "structure_pass": true,
+          "JOINT": false,
+          "card_v3": false,
+          "current_card_primary": false,
+          "provisional_cohort_v5": false,
+          "pooled_counts": [
+            251,
+            303,
+            372,
+            287,
+            361
+          ],
+          "pooled_opportunities": [
+            2304,
+            2304,
+            4608,
+            9216,
+            18432
+          ],
+          "pooled_rates": [
+            0.10894097222222222,
+            0.13151041666666666,
+            0.08072916666666667,
+            0.031141493055555556,
+            0.019585503472222224
+          ],
+          "runs64": {
+            "full": {
+              "statistics": {
+                "Lmax": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 3.0,
+                  "central95": [
+                    1,
+                    9
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 13,
+                  "inside": false
+                },
+                "N4": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.0,
+                  "central95": [
+                    0,
+                    4
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 2,
+                  "inside": true
+                },
+                "N8": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.0,
+                  "central95": [
+                    0,
+                    1
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 1,
+                  "inside": true
+                },
+                "RF": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.2195868945868946,
+                  "central95": [
+                    0.0,
+                    0.43010752688172044
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 0.3132530120481928,
+                  "inside": true
+                }
+              },
+              "run13": 0
+            },
+            "without_E1_W1": {
+              "statistics": {
+                "Lmax": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 3.0,
+                  "central95": [
+                    1,
+                    5
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 3,
+                  "inside": true
+                },
+                "N4": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.0,
+                  "central95": [
+                    0,
+                    4
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 0,
+                  "inside": true
+                },
+                "N8": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.0,
+                  "central95": [
+                    0,
+                    0
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 0,
+                  "inside": true
+                },
+                "RF": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.21739626082991337,
+                  "central95": [
+                    0.0,
+                    0.38372093023255816
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 0.140625,
+                  "inside": true
+                }
+              },
+              "run13": 0
+            }
+          },
+          "D66": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 43.3790774383733,
+            "central95": [
+              9.761216221935653,
+              105.78501428446094
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 0.568639415451,
+            "inside": false
+          },
+          "onset_D66": 0
+        },
+        "fi": {
+          "n": 16,
+          "maximum_run": 5,
+          "counts": {
+            "corner": 4,
+            "triple": 3,
+            "onset_corner": 0,
+            "onset_exact": 0
+          },
+          "card": {
+            "n": 16,
+            "scalars": {
+              "flatness": {
+                "central95": [
+                  155.93184031158714,
+                  812.6582278481013
+                ],
+                "central50": [
+                  178.56085686465434,
+                  574.4070107108082
+                ],
+                "median": 202.6445959104187,
+                "eye": 155.4469328140214,
+                "pass": false,
+                "le": 0,
+                "ge": 16
+              },
+              "b": {
+                "central95": [
+                  77.93150684931507,
+                  632.2123287671233
+                ],
+                "central50": [
+                  98.96575342465754,
+                  387.76027397260276
+                ],
+                "median": 135.15981735159818,
+                "eye": 110.9041095890411,
+                "pass": true,
+                "le": 4,
+                "ge": 12
+              },
+              "bc": {
+                "central95": [
+                  81.39177101967799,
+                  443.5236541598695
+                ],
+                "central50": [
+                  96.66304347826087,
+                  228.2531017369727
+                ],
+                "median": 135.11183144246354,
+                "eye": 92.26900584795321,
+                "pass": true,
+                "le": 2,
+                "ge": 14
+              },
+              "T_b": {
+                "central95": [
+                  6692.60553633218,
+                  8482.418685121107
+                ],
+                "central50": [
+                  6881.006920415225,
+                  7242.109573241061
+                ],
+                "median": 7022.307958477509,
+                "eye": 7116.508650519031,
+                "pass": true,
+                "le": 9,
+                "ge": 8
+              },
+              "T_bc": {
+                "central95": [
+                  6667.573012939002,
+                  7930.686868686868
+                ],
+                "central50": [
+                  6833.660268714011,
+                  7148.935323383084
+                ],
+                "median": 6959.695984703633,
+                "eye": 6863.093117408906,
+                "pass": true,
+                "le": 4,
+                "ge": 12
+              },
+              "EW_b": {
+                "central95": [
+                  -0.1472344754696497,
+                  0.7806577072802879
+                ],
+                "central50": [
+                  0.0055009077480496354,
+                  0.6206010923773942
+                ],
+                "median": 0.14591444377941262,
+                "eye": 0.08782557042401293,
+                "pass": true,
+                "le": 5,
+                "ge": 11
+              }
+            },
+            "structure": {
+              "passages": {
+                "hits": [
+                  15,
+                  15
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "extras": {
+                "hits": [
+                  16,
+                  16
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "max_offsets": {
+                "hits": [
+                  15,
+                  15
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "closures": {
+                "hits": [
+                  14,
+                  14
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "noncommuting": {
+                "hits": [
+                  15,
+                  15
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "triangle_agreements": {
+                "hits": [
+                  9,
+                  9
+                ],
+                "required": 2,
+                "pass": true
+              }
+            },
+            "joint": [
+              7,
+              7
+            ],
+            "doubles": 0,
+            "failed": [
+              "flatness"
+            ],
+            "pass": false
+          },
+          "S2": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 75.5,
+            "central95": [
+              41,
+              127
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 66,
+            "inside": true
+          },
+          "E8": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 0.45441176470588235,
+            "central95": [
+              0.2692307692307692,
+              0.7169811320754716
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 0.227,
+            "inside": false
+          },
+          "E8_exact": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 0.45441176470588235,
+            "central95": [
+              0.2692307692307692,
+              0.7169811320754716
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 0.22727272727272727,
+            "inside": false
+          },
+          "C6": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 31.845890410958944,
+            "central95": [
+              -12.02283105022831,
+              471.57534246575005
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 32.5091324,
+            "inside": true
+          },
+          "marginals155": {
+            "F_early": {
+              "n": 16,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.24894886748948866,
+              "central95": [
+                0.11290322580645161,
+                0.49056603773584906
+              ],
+              "ranks": [
+                1,
+                16
+              ],
+              "eye": 0.06060606060606061,
+              "inside": false
+            },
+            "F_late": {
+              "n": 16,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.23861480075901328,
+              "central95": [
+                0.07547169811320754,
+                0.5
+              ],
+              "ranks": [
+                1,
+                16
+              ],
+              "eye": 0.5151515151515151,
+              "inside": false
+            },
+            "log_rate_slope": {
+              "n": 16,
+              "missing": 0,
+              "infinite": 0,
+              "median": -0.06814933831386427,
+              "central95": [
+                -0.14157596387505514,
+                -0.0037053722609827703
+              ],
+              "ranks": [
+                1,
+                16
+              ],
+              "eye": 0.010473108393564188,
+              "inside": false
+            },
+            "R_early_over_R_flat": {
+              "n": 16,
+              "missing": 0,
+              "infinite": 0,
+              "median": 6.530672314543282,
+              "central95": [
+                1.1748251748251746,
+                51.67901234567902
+              ],
+              "ranks": [
+                1,
+                16
+              ],
+              "eye": 0.4958886780518659,
+              "inside": false
+            }
+          },
+          "structure_pass": true,
+          "JOINT": false,
+          "card_v3": false,
+          "current_card_primary": false,
+          "provisional_cohort_v5": false,
+          "pooled_counts": [
+            325,
+            256,
+            306,
+            335,
+            302
+          ],
+          "pooled_opportunities": [
+            2304,
+            2304,
+            4608,
+            9216,
+            18432
+          ],
+          "pooled_rates": [
+            0.1410590277777778,
+            0.1111111111111111,
+            0.06640625,
+            0.03634982638888889,
+            0.016384548611111112
+          ],
+          "runs64": {
+            "full": {
+              "statistics": {
+                "Lmax": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 3.0,
+                  "central95": [
+                    2,
+                    5
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 13,
+                  "inside": false
+                },
+                "N4": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.0,
+                  "central95": [
+                    0,
+                    1
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 2,
+                  "inside": false
+                },
+                "N8": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.0,
+                  "central95": [
+                    0,
+                    0
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 1,
+                  "inside": false
+                },
+                "RF": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.2098086124401914,
+                  "central95": [
+                    0.039473684210526314,
+                    0.3253012048192771
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 0.3132530120481928,
+                  "inside": true
+                }
+              },
+              "run13": 0
+            },
+            "without_E1_W1": {
+              "statistics": {
+                "Lmax": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 3.0,
+                  "central95": [
+                    2,
+                    5
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 3,
+                  "inside": true
+                },
+                "N4": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.0,
+                  "central95": [
+                    0,
+                    1
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 0,
+                  "inside": true
+                },
+                "N8": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.0,
+                  "central95": [
+                    0,
+                    0
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 0,
+                  "inside": true
+                },
+                "RF": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.21385961423742295,
+                  "central95": [
+                    0.039473684210526314,
+                    0.3253012048192771
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 0.140625,
+                  "inside": true
+                }
+              },
+              "run13": 0
+            }
+          },
+          "D66": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 46.01594587288122,
+            "central95": [
+              7.32907490348573,
+              124.45642651432652
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 0.568639415451,
+            "inside": false
+          },
+          "onset_D66": 0
+        }
+      },
+      "mask_template_count": 0
+    },
+    "TB3": {
+      "n": 32,
+      "maximum_run": 5,
+      "counts": {
+        "corner": 26,
+        "triple": 19,
+        "onset_corner": 2,
+        "onset_exact": 2
+      },
+      "card": {
+        "n": 32,
+        "scalars": {
+          "flatness": {
+            "central95": [
+              129.9084712755599,
+              844.985394352483
+            ],
+            "central50": [
+              188.25900681596883,
+              533.9980525803311
+            ],
+            "median": 217.19182083739045,
+            "eye": 155.4469328140214,
+            "pass": true,
+            "le": 3,
+            "ge": 29
+          },
+          "b": {
+            "central95": [
+              73.38356164383562,
+              669.7328767123288
+            ],
+            "central50": [
+              118.67351598173516,
+              399.13013698630135
+            ],
+            "median": 140.6552511415525,
+            "eye": 110.9041095890411,
+            "pass": true,
+            "le": 5,
+            "ge": 27
+          },
+          "bc": {
+            "central95": [
+              87.88311688311688,
+              528.34439178515
+            ],
+            "central50": [
+              109.50326797385621,
+              283.754068716094
+            ],
+            "median": 146.52403100775194,
+            "eye": 92.26900584795321,
+            "pass": true,
+            "le": 1,
+            "ge": 31
+          },
+          "T_b": {
+            "central95": [
+              6614.104959630911,
+              8780.720876585929
+            ],
+            "central50": [
+              6833.906574394464,
+              7666.012687427912
+            ],
+            "median": 7038.008073817762,
+            "eye": 7116.508650519031,
+            "pass": true,
+            "le": 18,
+            "ge": 14
+          },
+          "T_bc": {
+            "central95": [
+              6662.887966804979,
+              8028.066666666667
+            ],
+            "central50": [
+              6854.666666666667,
+              7321.083969465649
+            ],
+            "median": 7039.587654320988,
+            "eye": 6863.093117408906,
+            "pass": true,
+            "le": 8,
+            "ge": 24
+          },
+          "EW_b": {
+            "central95": [
+              -0.12978985423359335,
+              0.7675260456779889
+            ],
+            "central50": [
+              0.06558467178039493,
+              0.577330461848765
+            ],
+            "median": 0.2266918641340941,
+            "eye": 0.08782557042401293,
+            "pass": true,
+            "le": 11,
+            "ge": 21
+          }
+        },
+        "structure": {
+          "passages": {
+            "hits": [
+              31,
+              31
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "extras": {
+            "hits": [
+              31,
+              31
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "max_offsets": {
+            "hits": [
+              31,
+              31
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "closures": {
+            "hits": [
+              30,
+              30
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "noncommuting": {
+            "hits": [
+              29,
+              29
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "triangle_agreements": {
+            "hits": [
+              20,
+              20
+            ],
+            "required": 4,
+            "pass": true
+          }
+        },
+        "joint": [
+          19,
+          19
+        ],
+        "doubles": 0,
+        "failed": [],
+        "pass": true
+      },
+      "S2": {
+        "n": 32,
+        "missing": 0,
+        "infinite": 0,
+        "median": 33.5,
+        "central95": [
+          12,
+          79
+        ],
+        "ranks": [
+          1,
+          32
+        ],
+        "eye": 66,
+        "inside": true
+      },
+      "E8": {
+        "n": 32,
+        "missing": 0,
+        "infinite": 0,
+        "median": 0.43028846153846156,
+        "central95": [
+          0.17857142857142858,
+          0.7551020408163265
+        ],
+        "ranks": [
+          1,
+          32
+        ],
+        "eye": 0.227,
+        "inside": true
+      },
+      "E8_exact": {
+        "n": 32,
+        "missing": 0,
+        "infinite": 0,
+        "median": 0.43028846153846156,
+        "central95": [
+          0.17857142857142858,
+          0.7551020408163265
+        ],
+        "ranks": [
+          1,
+          32
+        ],
+        "eye": 0.22727272727272727,
+        "inside": true
+      },
+      "C6": {
+        "n": 32,
+        "missing": 0,
+        "infinite": 0,
+        "median": 42.17351598173521,
+        "central95": [
+          -15.054794520547969,
+          501.89497716894897
+        ],
+        "ranks": [
+          1,
+          32
+        ],
+        "eye": 32.5091324,
+        "inside": true
+      },
+      "marginals155": {
+        "F_early": {
+          "n": 32,
+          "missing": 0,
+          "infinite": 0,
+          "median": 0.22903225806451613,
+          "central95": [
+            0.027777777777777776,
+            0.7142857142857143
+          ],
+          "ranks": [
+            1,
+            32
+          ],
+          "eye": 0.06060606060606061,
+          "inside": true
+        },
+        "F_late": {
+          "n": 32,
+          "missing": 0,
+          "infinite": 0,
+          "median": 0.30662393162393164,
+          "central95": [
+            0.14285714285714285,
+            0.5833333333333334
+          ],
+          "ranks": [
+            1,
+            32
+          ],
+          "eye": 0.5151515151515151,
+          "inside": true
+        },
+        "log_rate_slope": {
+          "n": 32,
+          "missing": 0,
+          "infinite": 0,
+          "median": -0.0410694120295009,
+          "central95": [
+            -0.09369707423247327,
+            0.013160538934613261
+          ],
+          "ranks": [
+            1,
+            32
+          ],
+          "eye": 0.010473108393564188,
+          "inside": true
+        },
+        "R_early_over_R_flat": {
+          "n": 32,
+          "missing": 0,
+          "infinite": 0,
+          "median": 3.6575711869829517,
+          "central95": [
+            0.2916666666666667,
+            25.200000000000003
+          ],
+          "ranks": [
+            1,
+            32
+          ],
+          "eye": 0.4958886780518659,
+          "inside": true
+        }
+      },
+      "structure_pass": true,
+      "JOINT": true,
+      "card_v3": true,
+      "current_card_primary": true,
+      "provisional_cohort_v5": true,
+      "pooled_counts": [
+        334,
+        225,
+        259,
+        360,
+        565
+      ],
+      "pooled_opportunities": [
+        4608,
+        4608,
+        9216,
+        18432,
+        36864
+      ],
+      "pooled_rates": [
+        0.0724826388888889,
+        0.048828125,
+        0.028103298611111112,
+        0.01953125,
+        0.015326605902777778
+      ],
+      "runs64": {
+        "full": {
+          "statistics": {
+            "Lmax": {
+              "n": 32,
+              "missing": 0,
+              "infinite": 0,
+              "median": 2.0,
+              "central95": [
+                1,
+                5
+              ],
+              "ranks": [
+                1,
+                32
+              ],
+              "eye": 13,
+              "inside": false
+            },
+            "N4": {
+              "n": 32,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.0,
+              "central95": [
+                0,
+                1
+              ],
+              "ranks": [
+                1,
+                32
+              ],
+              "eye": 2,
+              "inside": false
+            },
+            "N8": {
+              "n": 32,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.0,
+              "central95": [
+                0,
+                0
+              ],
+              "ranks": [
+                1,
+                32
+              ],
+              "eye": 1,
+              "inside": false
+            },
+            "RF": {
+              "n": 32,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.08712121212121213,
+              "central95": [
+                0.0,
+                0.40860215053763443
+              ],
+              "ranks": [
+                1,
+                32
+              ],
+              "eye": 0.3132530120481928,
+              "inside": true
+            }
+          },
+          "run13": 0
+        },
+        "without_E1_W1": {
+          "statistics": {
+            "Lmax": {
+              "n": 32,
+              "missing": 0,
+              "infinite": 0,
+              "median": 2.0,
+              "central95": [
+                1,
+                5
+              ],
+              "ranks": [
+                1,
+                32
+              ],
+              "eye": 3,
+              "inside": true
+            },
+            "N4": {
+              "n": 32,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.0,
+              "central95": [
+                0,
+                1
+              ],
+              "ranks": [
+                1,
+                32
+              ],
+              "eye": 0,
+              "inside": true
+            },
+            "N8": {
+              "n": 32,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.0,
+              "central95": [
+                0,
+                0
+              ],
+              "ranks": [
+                1,
+                32
+              ],
+              "eye": 0,
+              "inside": true
+            },
+            "RF": {
+              "n": 32,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.06831228473019518,
+              "central95": [
+                0.0,
+                0.4222222222222222
+              ],
+              "ranks": [
+                1,
+                32
+              ],
+              "eye": 0.140625,
+              "inside": true
+            }
+          },
+          "run13": 0
+        }
+      },
+      "D66": {
+        "n": 32,
+        "missing": 0,
+        "infinite": 0,
+        "median": 37.79062607865792,
+        "central95": [
+          2.8561310532519286,
+          200.8104410563997
+        ],
+        "ranks": [
+          1,
+          32
+        ],
+        "eye": 0.568639415451,
+        "inside": false
+      },
+      "onset_D66": 2,
+      "per_language": {
+        "en": {
+          "n": 16,
+          "maximum_run": 4,
+          "counts": {
+            "corner": 12,
+            "triple": 9,
+            "onset_corner": 2,
+            "onset_exact": 2
+          },
+          "card": {
+            "n": 16,
+            "scalars": {
+              "flatness": {
+                "central95": [
+                  140.73807205452775,
+                  844.985394352483
+                ],
+                "central50": [
+                  188.25900681596883,
+                  558.2434274586174
+                ],
+                "median": 385.2930866601753,
+                "eye": 155.4469328140214,
+                "pass": true,
+                "le": 1,
+                "ge": 15
+              },
+              "b": {
+                "central95": [
+                  73.38356164383562,
+                  669.7328767123288
+                ],
+                "central50": [
+                  115.0730593607306,
+                  415.23744292237444
+                ],
+                "median": 268.3767123287671,
+                "eye": 110.9041095890411,
+                "pass": true,
+                "le": 3,
+                "ge": 13
+              },
+              "bc": {
+                "central95": [
+                  87.88311688311688,
+                  528.34439178515
+                ],
+                "central50": [
+                  107.0375939849624,
+                  283.754068716094
+                ],
+                "median": 215.0093896713615,
+                "eye": 92.26900584795321,
+                "pass": true,
+                "le": 1,
+                "ge": 15
+              },
+              "T_b": {
+                "central95": [
+                  6692.60553633218,
+                  8780.720876585929
+                ],
+                "central50": [
+                  6833.906574394464,
+                  7681.7128027681665
+                ],
+                "median": 7226.409457900807,
+                "eye": 7116.508650519031,
+                "pass": true,
+                "le": 7,
+                "ge": 9
+              },
+              "T_bc": {
+                "central95": [
+                  6773.166666666667,
+                  8028.066666666667
+                ],
+                "central50": [
+                  6854.666666666667,
+                  7449.618705035971
+                ],
+                "median": 7161.5046728971965,
+                "eye": 6863.093117408906,
+                "pass": true,
+                "le": 4,
+                "ge": 12
+              },
+              "EW_b": {
+                "central95": [
+                  -0.11330761636728172,
+                  0.7675260456779889
+                ],
+                "central50": [
+                  0.06558467178039493,
+                  0.6090327322062288
+                ],
+                "median": 0.2936231992136434,
+                "eye": 0.08782557042401293,
+                "pass": true,
+                "le": 5,
+                "ge": 11
+              }
+            },
+            "structure": {
+              "passages": {
+                "hits": [
+                  15,
+                  15
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "extras": {
+                "hits": [
+                  15,
+                  15
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "max_offsets": {
+                "hits": [
+                  15,
+                  15
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "closures": {
+                "hits": [
+                  14,
+                  14
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "noncommuting": {
+                "hits": [
+                  15,
+                  15
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "triangle_agreements": {
+                "hits": [
+                  7,
+                  7
+                ],
+                "required": 2,
+                "pass": true
+              }
+            },
+            "joint": [
+              6,
+              6
+            ],
+            "doubles": 0,
+            "failed": [],
+            "pass": true
+          },
+          "S2": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 35.5,
+            "central95": [
+              12,
+              79
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 66,
+            "inside": true
+          },
+          "E8": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 0.46944444444444444,
+            "central95": [
+              0.17857142857142858,
+              0.6944444444444444
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 0.227,
+            "inside": true
+          },
+          "E8_exact": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 0.46944444444444444,
+            "central95": [
+              0.17857142857142858,
+              0.6944444444444444
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 0.22727272727272727,
+            "inside": true
+          },
+          "C6": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 152.93493150684898,
+            "central95": [
+              -15.054794520547969,
+              501.89497716894897
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 32.5091324,
+            "inside": true
+          },
+          "marginals155": {
+            "F_early": {
+              "n": 16,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.1779788838612368,
+              "central95": [
+                0.027777777777777776,
+                0.6
+              ],
+              "ranks": [
+                1,
+                16
+              ],
+              "eye": 0.06060606060606061,
+              "inside": true
+            },
+            "F_late": {
+              "n": 16,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.30753968253968256,
+              "central95": [
+                0.14285714285714285,
+                0.5833333333333334
+              ],
+              "ranks": [
+                1,
+                16
+              ],
+              "eye": 0.5151515151515151,
+              "inside": true
+            },
+            "log_rate_slope": {
+              "n": 16,
+              "missing": 0,
+              "infinite": 0,
+              "median": -0.03988971284470345,
+              "central95": [
+                -0.09369707423247327,
+                0.013160538934613261
+              ],
+              "ranks": [
+                1,
+                16
+              ],
+              "eye": 0.010473108393564188,
+              "inside": true
+            },
+            "R_early_over_R_flat": {
+              "n": 16,
+              "missing": 0,
+              "infinite": 0,
+              "median": 2.557971014492754,
+              "central95": [
+                0.2916666666666667,
+                25.200000000000003
+              ],
+              "ranks": [
+                1,
+                16
+              ],
+              "eye": 0.4958886780518659,
+              "inside": true
+            }
+          },
+          "structure_pass": true,
+          "JOINT": true,
+          "card_v3": true,
+          "current_card_primary": true,
+          "provisional_cohort_v5": true,
+          "pooled_counts": [
+            157,
+            149,
+            142,
+            200,
+            304
+          ],
+          "pooled_opportunities": [
+            2304,
+            2304,
+            4608,
+            9216,
+            18432
+          ],
+          "pooled_rates": [
+            0.0681423611111111,
+            0.0646701388888889,
+            0.030815972222222224,
+            0.021701388888888888,
+            0.016493055555555556
+          ],
+          "runs64": {
+            "full": {
+              "statistics": {
+                "Lmax": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 2.0,
+                  "central95": [
+                    1,
+                    4
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 13,
+                  "inside": false
+                },
+                "N4": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.0,
+                  "central95": [
+                    0,
+                    1
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 2,
+                  "inside": false
+                },
+                "N8": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.0,
+                  "central95": [
+                    0,
+                    0
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 1,
+                  "inside": false
+                },
+                "RF": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.06118881118881119,
+                  "central95": [
+                    0.0,
+                    0.40860215053763443
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 0.3132530120481928,
+                  "inside": true
+                }
+              },
+              "run13": 0
+            },
+            "without_E1_W1": {
+              "statistics": {
+                "Lmax": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 2.0,
+                  "central95": [
+                    1,
+                    4
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 3,
+                  "inside": true
+                },
+                "N4": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.0,
+                  "central95": [
+                    0,
+                    1
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 0,
+                  "inside": true
+                },
+                "N8": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.0,
+                  "central95": [
+                    0,
+                    0
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 0,
+                  "inside": true
+                },
+                "RF": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.05213903743315508,
+                  "central95": [
+                    0.0,
+                    0.4222222222222222
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 0.140625,
+                  "inside": true
+                }
+              },
+              "run13": 0
+            }
+          },
+          "D66": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 35.2958693599533,
+            "central95": [
+              2.8561310532519286,
+              141.38939563205622
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 0.568639415451,
+            "inside": false
+          },
+          "onset_D66": 2
+        },
+        "fi": {
+          "n": 16,
+          "maximum_run": 5,
+          "counts": {
+            "corner": 14,
+            "triple": 10,
+            "onset_corner": 0,
+            "onset_exact": 0
+          },
+          "card": {
+            "n": 16,
+            "scalars": {
+              "flatness": {
+                "central95": [
+                  129.9084712755599,
+                  710.3427458617332
+                ],
+                "central50": [
+                  179.04576436222007,
+                  489.0632911392405
+                ],
+                "median": 211.37293086660176,
+                "eye": 155.4469328140214,
+                "pass": true,
+                "le": 2,
+                "ge": 14
+              },
+              "b": {
+                "central95": [
+                  80.96347031963471,
+                  530.0730593607306
+                ],
+                "central50": [
+                  118.67351598173516,
+                  341.14383561643837
+                ],
+                "median": 132.69634703196348,
+                "eye": 110.9041095890411,
+                "pass": true,
+                "le": 2,
+                "ge": 14
+              },
+              "bc": {
+                "central95": [
+                  92.72470588235294,
+                  374.63917525773195
+                ],
+                "central50": [
+                  110.48303393213573,
+                  267.3333333333333
+                ],
+                "median": 142.10256410256412,
+                "eye": 92.26900584795321,
+                "pass": false,
+                "le": 0,
+                "ge": 16
+              },
+              "T_b": {
+                "central95": [
+                  6614.104959630911,
+                  8121.316032295271
+                ],
+                "central50": [
+                  6833.906574394464,
+                  7336.310265282584
+                ],
+                "median": 6990.907727797001,
+                "eye": 7116.508650519031,
+                "pass": true,
+                "le": 11,
+                "ge": 5
+              },
+              "T_bc": {
+                "central95": [
+                  6662.887966804979,
+                  7634.8692579505305
+                ],
+                "central50": [
+                  6822.2262156448205,
+                  7193.313539192399
+                ],
+                "median": 6949.131221719457,
+                "eye": 6863.093117408906,
+                "pass": true,
+                "le": 4,
+                "ge": 12
+              },
+              "EW_b": {
+                "central95": [
+                  -0.12978985423359335,
+                  0.7197367796066477
+                ],
+                "central50": [
+                  0.05889187473993654,
+                  0.5544918003190417
+                ],
+                "median": 0.1908449444665814,
+                "eye": 0.08782557042401293,
+                "pass": true,
+                "le": 6,
+                "ge": 10
+              }
+            },
+            "structure": {
+              "passages": {
+                "hits": [
+                  16,
+                  16
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "extras": {
+                "hits": [
+                  16,
+                  16
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "max_offsets": {
+                "hits": [
+                  16,
+                  16
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "closures": {
+                "hits": [
+                  16,
+                  16
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "noncommuting": {
+                "hits": [
+                  14,
+                  14
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "triangle_agreements": {
+                "hits": [
+                  13,
+                  13
+                ],
+                "required": 2,
+                "pass": true
+              }
+            },
+            "joint": [
+              13,
+              13
+            ],
+            "doubles": 0,
+            "failed": [
+              "bc"
+            ],
+            "pass": false
+          },
+          "S2": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 29.5,
+            "central95": [
+              16,
+              55
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 66,
+            "inside": false
+          },
+          "E8": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 0.4024475524475525,
+            "central95": [
+              0.2777777777777778,
+              0.7551020408163265
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 0.227,
+            "inside": false
+          },
+          "E8_exact": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 0.4024475524475525,
+            "central95": [
+              0.2777777777777778,
+              0.7551020408163265
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 0.22727272727272727,
+            "inside": false
+          },
+          "C6": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 36.96232876712319,
+            "central95": [
+              -2.7374429223744086,
+              381.5639269406383
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 32.5091324,
+            "inside": true
+          },
+          "marginals155": {
+            "F_early": {
+              "n": 16,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.27097902097902093,
+              "central95": [
+                0.07272727272727272,
+                0.7142857142857143
+              ],
+              "ranks": [
+                1,
+                16
+              ],
+              "eye": 0.06060606060606061,
+              "inside": false
+            },
+            "F_late": {
+              "n": 16,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.301994301994302,
+              "central95": [
+                0.15151515151515152,
+                0.5483870967741935
+              ],
+              "ranks": [
+                1,
+                16
+              ],
+              "eye": 0.5151515151515151,
+              "inside": true
+            },
+            "log_rate_slope": {
+              "n": 16,
+              "missing": 0,
+              "infinite": 0,
+              "median": -0.0410694120295009,
+              "central95": [
+                -0.08469629820737613,
+                0.002770091261107043
+              ],
+              "ranks": [
+                1,
+                16
+              ],
+              "eye": 0.010473108393564188,
+              "inside": false
+            },
+            "R_early_over_R_flat": {
+              "n": 16,
+              "missing": 0,
+              "infinite": 0,
+              "median": 3.733333333333333,
+              "central95": [
+                1.1457800511508953,
+                17.5
+              ],
+              "ranks": [
+                1,
+                16
+              ],
+              "eye": 0.4958886780518659,
+              "inside": false
+            }
+          },
+          "structure_pass": true,
+          "JOINT": false,
+          "card_v3": false,
+          "current_card_primary": false,
+          "provisional_cohort_v5": false,
+          "pooled_counts": [
+            177,
+            76,
+            117,
+            160,
+            261
+          ],
+          "pooled_opportunities": [
+            2304,
+            2304,
+            4608,
+            9216,
+            18432
+          ],
+          "pooled_rates": [
+            0.07682291666666667,
+            0.03298611111111111,
+            0.025390625,
+            0.017361111111111112,
+            0.01416015625
+          ],
+          "runs64": {
+            "full": {
+              "statistics": {
+                "Lmax": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 2.0,
+                  "central95": [
+                    1,
+                    5
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 13,
+                  "inside": false
+                },
+                "N4": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.0,
+                  "central95": [
+                    0,
+                    1
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 2,
+                  "inside": false
+                },
+                "N8": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.0,
+                  "central95": [
+                    0,
+                    0
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 1,
+                  "inside": false
+                },
+                "RF": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.11878048780487806,
+                  "central95": [
+                    0.0,
+                    0.2857142857142857
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 0.3132530120481928,
+                  "inside": false
+                }
+              },
+              "run13": 0
+            },
+            "without_E1_W1": {
+              "statistics": {
+                "Lmax": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 2.0,
+                  "central95": [
+                    1,
+                    5
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 3,
+                  "inside": true
+                },
+                "N4": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.0,
+                  "central95": [
+                    0,
+                    1
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 0,
+                  "inside": true
+                },
+                "N8": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.0,
+                  "central95": [
+                    0,
+                    0
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 0,
+                  "inside": true
+                },
+                "RF": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.11142857142857143,
+                  "central95": [
+                    0.0,
+                    0.2857142857142857
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 0.140625,
+                  "inside": true
+                }
+              },
+              "run13": 0
+            }
+          },
+          "D66": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 48.790911869271454,
+            "central95": [
+              13.270193912967859,
+              200.8104410563997
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 0.568639415451,
+            "inside": false
+          },
+          "onset_D66": 0
+        }
+      },
+      "mask_template_count": 0
+    },
+    "LF4": {
+      "n": 32,
+      "maximum_run": 7,
+      "counts": {
+        "corner": 23,
+        "triple": 19,
+        "onset_corner": 11,
+        "onset_exact": 11
+      },
+      "card": {
+        "n": 32,
+        "scalars": {
+          "flatness": {
+            "central95": [
+              152.05258033106134,
+              1117.9883154819863
+            ],
+            "central50": [
+              180.82375851996105,
+              762.8743914313535
+            ],
+            "median": 218.64654333008764,
+            "eye": 155.4469328140214,
+            "pass": true,
+            "le": 2,
+            "ge": 30
+          },
+          "b": {
+            "central95": [
+              87.97488584474885,
+              896.7511415525114
+            ],
+            "central50": [
+              123.22146118721462,
+              569.8675799086758
+            ],
+            "median": 147.2876712328767,
+            "eye": 110.9041095890411,
+            "pass": true,
+            "le": 6,
+            "ge": 26
+          },
+          "bc": {
+            "central95": [
+              89.53439153439153,
+              689.6
+            ],
+            "central50": [
+              118.66666666666667,
+              418.4329563812601
+            ],
+            "median": 137.39820359281438,
+            "eye": 92.26900584795321,
+            "pass": true,
+            "le": 1,
+            "ge": 31
+          },
+          "T_b": {
+            "central95": [
+              6614.104959630911,
+              9016.222606689735
+            ],
+            "central50": [
+              6928.107266435986,
+              8042.815455594003
+            ],
+            "median": 7085.108419838523,
+            "eye": 7116.508650519031,
+            "pass": true,
+            "le": 17,
+            "ge": 16
+          },
+          "T_bc": {
+            "central95": [
+              6646.389147286822,
+              8280.206896551725
+            ],
+            "central50": [
+              6926.705882352941,
+              7715.748948106592
+            ],
+            "median": 7124.283950617284,
+            "eye": 6863.093117408906,
+            "pass": true,
+            "le": 5,
+            "ge": 27
+          },
+          "EW_b": {
+            "central95": [
+              -0.1378052078624732,
+              0.8307751707165152
+            ],
+            "central50": [
+              0.07505299525675126,
+              0.7113117003228189
+            ],
+            "median": 0.25353070797856064,
+            "eye": 0.08782557042401293,
+            "pass": true,
+            "le": 9,
+            "ge": 23
+          }
+        },
+        "structure": {
+          "passages": {
+            "hits": [
+              25,
+              25
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "extras": {
+            "hits": [
+              28,
+              28
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "max_offsets": {
+            "hits": [
+              24,
+              24
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "closures": {
+            "hits": [
+              25,
+              25
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "noncommuting": {
+            "hits": [
+              24,
+              24
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "triangle_agreements": {
+            "hits": [
+              11,
+              11
+            ],
+            "required": 4,
+            "pass": true
+          }
+        },
+        "joint": [
+          7,
+          7
+        ],
+        "doubles": 0,
+        "failed": [],
+        "pass": true
+      },
+      "S2": {
+        "n": 32,
+        "missing": 0,
+        "infinite": 0,
+        "median": 38.0,
+        "central95": [
+          17,
+          93
+        ],
+        "ranks": [
+          1,
+          32
+        ],
+        "eye": 66,
+        "inside": true
+      },
+      "E8": {
+        "n": 32,
+        "missing": 0,
+        "infinite": 0,
+        "median": 0.19821428571428573,
+        "central95": [
+          0.07692307692307693,
+          0.6296296296296297
+        ],
+        "ranks": [
+          1,
+          32
+        ],
+        "eye": 0.227,
+        "inside": true
+      },
+      "E8_exact": {
+        "n": 32,
+        "missing": 0,
+        "infinite": 0,
+        "median": 0.19821428571428573,
+        "central95": [
+          0.07692307692307693,
+          0.6296296296296297
+        ],
+        "ranks": [
+          1,
+          32
+        ],
+        "eye": 0.22727272727272727,
+        "inside": true
+      },
+      "C6": {
+        "n": 32,
+        "missing": 0,
+        "infinite": 0,
+        "median": 42.83675799086768,
+        "central95": [
+          -15.244292237442965,
+          725.1232876712326
+        ],
+        "ranks": [
+          1,
+          32
+        ],
+        "eye": 32.5091324,
+        "inside": true
+      },
+      "marginals155": {
+        "F_early": {
+          "n": 32,
+          "missing": 0,
+          "infinite": 0,
+          "median": 0.05113636363636363,
+          "central95": [
+            0.0,
+            0.2702702702702703
+          ],
+          "ranks": [
+            1,
+            32
+          ],
+          "eye": 0.06060606060606061,
+          "inside": true
+        },
+        "F_late": {
+          "n": 32,
+          "missing": 0,
+          "infinite": 0,
+          "median": 0.37133262636974196,
+          "central95": [
+            0.13333333333333333,
+            0.5714285714285714
+          ],
+          "ranks": [
+            1,
+            32
+          ],
+          "eye": 0.5151515151515151,
+          "inside": true
+        },
+        "log_rate_slope": {
+          "n": 32,
+          "missing": 0,
+          "infinite": 0,
+          "median": -0.00956362749064291,
+          "central95": [
+            -0.08204872404011498,
+            0.042638499711798374
+          ],
+          "ranks": [
+            1,
+            32
+          ],
+          "eye": 0.010473108393564188,
+          "inside": true
+        },
+        "R_early_over_R_flat": {
+          "n": 32,
+          "missing": 0,
+          "infinite": 0,
+          "median": 0.6582029977191267,
+          "central95": [
+            0.0,
+            10.270270270270272
+          ],
+          "ranks": [
+            1,
+            32
+          ],
+          "eye": 0.4958886780518659,
+          "inside": true
+        }
+      },
+      "structure_pass": true,
+      "JOINT": true,
+      "card_v3": true,
+      "current_card_primary": true,
+      "provisional_cohort_v5": true,
+      "pooled_counts": [
+        103,
+        229,
+        590,
+        499,
+        569
+      ],
+      "pooled_opportunities": [
+        4608,
+        4608,
+        9216,
+        18432,
+        36864
+      ],
+      "pooled_rates": [
+        0.022352430555555556,
+        0.04969618055555555,
+        0.06401909722222222,
+        0.027072482638888888,
+        0.015435112847222222
+      ],
+      "runs64": {
+        "full": {
+          "statistics": {
+            "Lmax": {
+              "n": 32,
+              "missing": 0,
+              "infinite": 0,
+              "median": 2.0,
+              "central95": [
+                1,
+                7
+              ],
+              "ranks": [
+                1,
+                32
+              ],
+              "eye": 13,
+              "inside": false
+            },
+            "N4": {
+              "n": 32,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.0,
+              "central95": [
+                0,
+                1
+              ],
+              "ranks": [
+                1,
+                32
+              ],
+              "eye": 2,
+              "inside": false
+            },
+            "N8": {
+              "n": 32,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.0,
+              "central95": [
+                0,
+                0
+              ],
+              "ranks": [
+                1,
+                32
+              ],
+              "eye": 1,
+              "inside": false
+            },
+            "RF": {
+              "n": 32,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.14459930313588848,
+              "central95": [
+                0.0,
+                0.38596491228070173
+              ],
+              "ranks": [
+                1,
+                32
+              ],
+              "eye": 0.3132530120481928,
+              "inside": true
+            }
+          },
+          "run13": 0
+        },
+        "without_E1_W1": {
+          "statistics": {
+            "Lmax": {
+              "n": 32,
+              "missing": 0,
+              "infinite": 0,
+              "median": 2.0,
+              "central95": [
+                1,
+                7
+              ],
+              "ranks": [
+                1,
+                32
+              ],
+              "eye": 3,
+              "inside": true
+            },
+            "N4": {
+              "n": 32,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.0,
+              "central95": [
+                0,
+                1
+              ],
+              "ranks": [
+                1,
+                32
+              ],
+              "eye": 0,
+              "inside": true
+            },
+            "N8": {
+              "n": 32,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.0,
+              "central95": [
+                0,
+                0
+              ],
+              "ranks": [
+                1,
+                32
+              ],
+              "eye": 0,
+              "inside": true
+            },
+            "RF": {
+              "n": 32,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.1381578947368421,
+              "central95": [
+                0.0,
+                0.39285714285714285
+              ],
+              "ranks": [
+                1,
+                32
+              ],
+              "eye": 0.140625,
+              "inside": true
+            }
+          },
+          "run13": 0
+        }
+      },
+      "D66": {
+        "n": 32,
+        "missing": 0,
+        "infinite": 0,
+        "median": 20.33527317957425,
+        "central95": [
+          2.1540307449458056,
+          61.97386669408023
+        ],
+        "ranks": [
+          1,
+          32
+        ],
+        "eye": 0.568639415451,
+        "inside": false
+      },
+      "onset_D66": 2,
+      "per_language": {
+        "en": {
+          "n": 16,
+          "maximum_run": 7,
+          "counts": {
+            "corner": 13,
+            "triple": 11,
+            "onset_corner": 7,
+            "onset_exact": 7
+          },
+          "card": {
+            "n": 16,
+            "scalars": {
+              "flatness": {
+                "central95": [
+                  179.5306718597858,
+                  1117.9883154819863
+                ],
+                "central50": [
+                  191.1684518013632,
+                  776.7750730282376
+                ],
+                "median": 570.6893865628043,
+                "eye": 155.4469328140214,
+                "pass": false,
+                "le": 0,
+                "ge": 16
+              },
+              "b": {
+                "central95": [
+                  110.52511415525115,
+                  896.7511415525114
+                ],
+                "central50": [
+                  143.87671232876713,
+                  612.8835616438356
+                ],
+                "median": 465.0753424657534,
+                "eye": 110.9041095890411,
+                "pass": true,
+                "le": 1,
+                "ge": 15
+              },
+              "bc": {
+                "central95": [
+                  104.169779286927,
+                  689.6
+                ],
+                "central50": [
+                  122.86404833836858,
+                  475.04395604395603
+                ],
+                "median": 312.5369369369369,
+                "eye": 92.26900584795321,
+                "pass": false,
+                "le": 0,
+                "ge": 16
+              },
+              "T_b": {
+                "central95": [
+                  6786.806228373703,
+                  9016.222606689735
+                ],
+                "central50": [
+                  6943.80738177624,
+                  8341.117647058823
+                ],
+                "median": 7791.613610149942,
+                "eye": 7116.508650519031,
+                "pass": true,
+                "le": 6,
+                "ge": 10
+              },
+              "T_bc": {
+                "central95": [
+                  6850.647469458988,
+                  8280.206896551725
+                ],
+                "central50": [
+                  7033.193548387097,
+                  8150.571627260083
+                ],
+                "median": 7282.929236499069,
+                "eye": 6863.093117408906,
+                "pass": true,
+                "le": 2,
+                "ge": 14
+              },
+              "EW_b": {
+                "central95": [
+                  -0.005092710392926679,
+                  0.8307751707165152
+                ],
+                "central50": [
+                  0.09884602968845639,
+                  0.7666852815409446
+                ],
+                "median": 0.709954428372442,
+                "eye": 0.08782557042401293,
+                "pass": true,
+                "le": 3,
+                "ge": 13
+              }
+            },
+            "structure": {
+              "passages": {
+                "hits": [
+                  12,
+                  12
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "extras": {
+                "hits": [
+                  13,
+                  13
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "max_offsets": {
+                "hits": [
+                  12,
+                  12
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "closures": {
+                "hits": [
+                  12,
+                  12
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "noncommuting": {
+                "hits": [
+                  12,
+                  12
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "triangle_agreements": {
+                "hits": [
+                  6,
+                  6
+                ],
+                "required": 2,
+                "pass": true
+              }
+            },
+            "joint": [
+              4,
+              4
+            ],
+            "doubles": 0,
+            "failed": [
+              "flatness",
+              "bc"
+            ],
+            "pass": false
+          },
+          "S2": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 43.0,
+            "central95": [
+              24,
+              93
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 66,
+            "inside": true
+          },
+          "E8": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 0.20847024461482294,
+            "central95": [
+              0.08823529411764706,
+              0.6216216216216216
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 0.227,
+            "inside": true
+          },
+          "E8_exact": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 0.20847024461482294,
+            "central95": [
+              0.08823529411764706,
+              0.6216216216216216
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 0.22727272727272727,
+            "inside": true
+          },
+          "C6": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 354.4657534246563,
+            "central95": [
+              5.979452054794496,
+              725.1232876712326
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 32.5091324,
+            "inside": true
+          },
+          "marginals155": {
+            "F_early": {
+              "n": 16,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.031818181818181815,
+              "central95": [
+                0.0,
+                0.2702702702702703
+              ],
+              "ranks": [
+                1,
+                16
+              ],
+              "eye": 0.06060606060606061,
+              "inside": true
+            },
+            "F_late": {
+              "n": 16,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.2992510582872029,
+              "central95": [
+                0.13333333333333333,
+                0.5714285714285714
+              ],
+              "ranks": [
+                1,
+                16
+              ],
+              "eye": 0.5151515151515151,
+              "inside": true
+            },
+            "log_rate_slope": {
+              "n": 16,
+              "missing": 0,
+              "infinite": 0,
+              "median": -0.013814064191126074,
+              "central95": [
+                -0.08204872404011498,
+                0.042638499711798374
+              ],
+              "ranks": [
+                1,
+                16
+              ],
+              "eye": 0.010473108393564188,
+              "inside": true
+            },
+            "R_early_over_R_flat": {
+              "n": 16,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.6582029977191267,
+              "central95": [
+                0.0,
+                10.270270270270272
+              ],
+              "ranks": [
+                1,
+                16
+              ],
+              "eye": 0.4958886780518659,
+              "inside": true
+            }
+          },
+          "structure_pass": true,
+          "JOINT": false,
+          "card_v3": false,
+          "current_card_primary": false,
+          "provisional_cohort_v5": false,
+          "pooled_counts": [
+            60,
+            128,
+            329,
+            240,
+            321
+          ],
+          "pooled_opportunities": [
+            2304,
+            2304,
+            4608,
+            9216,
+            18432
+          ],
+          "pooled_rates": [
+            0.026041666666666668,
+            0.05555555555555555,
+            0.07139756944444445,
+            0.026041666666666668,
+            0.017415364583333332
+          ],
+          "runs64": {
+            "full": {
+              "statistics": {
+                "Lmax": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 2.5,
+                  "central95": [
+                    1,
+                    7
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 13,
+                  "inside": false
+                },
+                "N4": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.0,
+                  "central95": [
+                    0,
+                    1
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 2,
+                  "inside": false
+                },
+                "N8": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.0,
+                  "central95": [
+                    0,
+                    0
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 1,
+                  "inside": false
+                },
+                "RF": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.16205962059620596,
+                  "central95": [
+                    0.0,
+                    0.38596491228070173
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 0.3132530120481928,
+                  "inside": true
+                }
+              },
+              "run13": 0
+            },
+            "without_E1_W1": {
+              "statistics": {
+                "Lmax": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 2.0,
+                  "central95": [
+                    1,
+                    7
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 3,
+                  "inside": true
+                },
+                "N4": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.0,
+                  "central95": [
+                    0,
+                    1
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 0,
+                  "inside": true
+                },
+                "N8": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.0,
+                  "central95": [
+                    0,
+                    0
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 0,
+                  "inside": true
+                },
+                "RF": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.15129573170731708,
+                  "central95": [
+                    0.0,
+                    0.39285714285714285
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 0.140625,
+                  "inside": true
+                }
+              },
+              "run13": 0
+            }
+          },
+          "D66": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 20.713538058084787,
+            "central95": [
+              3.762624562690403,
+              61.97386669408023
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 0.568639415451,
+            "inside": false
+          },
+          "onset_D66": 1
+        },
+        "fi": {
+          "n": 16,
+          "maximum_run": 5,
+          "counts": {
+            "corner": 10,
+            "triple": 8,
+            "onset_corner": 4,
+            "onset_exact": 4
+          },
+          "card": {
+            "n": 16,
+            "scalars": {
+              "flatness": {
+                "central95": [
+                  152.05258033106134,
+                  809.9104186952288
+                ],
+                "central50": [
+                  161.42745861733204,
+                  449.4625121713729
+                ],
+                "median": 187.2891918208374,
+                "eye": 155.4469328140214,
+                "pass": true,
+                "le": 2,
+                "ge": 14
+              },
+              "b": {
+                "central95": [
+                  87.97488584474885,
+                  640.3607305936073
+                ],
+                "central50": [
+                  105.0296803652968,
+                  332.80593607305934
+                ],
+                "median": 129.47488584474885,
+                "eye": 110.9041095890411,
+                "pass": true,
+                "le": 5,
+                "ge": 11
+              },
+              "bc": {
+                "central95": [
+                  89.53439153439153,
+                  478.3961218836565
+                ],
+                "central50": [
+                  107.47126436781609,
+                  304.2823529411765
+                ],
+                "median": 123.97272727272727,
+                "eye": 92.26900584795321,
+                "pass": true,
+                "le": 1,
+                "ge": 15
+              },
+              "T_b": {
+                "central95": [
+                  6614.104959630911,
+                  8356.817762399078
+                ],
+                "central50": [
+                  6928.107266435986,
+                  7540.411764705882
+                ],
+                "median": 6990.907727797001,
+                "eye": 7116.508650519031,
+                "pass": true,
+                "le": 11,
+                "ge": 6
+              },
+              "T_bc": {
+                "central95": [
+                  6646.389147286822,
+                  7886.016949152542
+                ],
+                "central50": [
+                  6868.555873925501,
+                  7286.563706563707
+                ],
+                "median": 7022.72,
+                "eye": 6863.093117408906,
+                "pass": true,
+                "le": 3,
+                "ge": 13
+              },
+              "EW_b": {
+                "central95": [
+                  -0.1378052078624732,
+                  0.768136494188006
+                ],
+                "central50": [
+                  0.01759726198795518,
+                  0.3911615199201561
+                ],
+                "median": 0.16471793124856746,
+                "eye": 0.08782557042401293,
+                "pass": true,
+                "le": 6,
+                "ge": 10
+              }
+            },
+            "structure": {
+              "passages": {
+                "hits": [
+                  13,
+                  13
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "extras": {
+                "hits": [
+                  15,
+                  15
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "max_offsets": {
+                "hits": [
+                  12,
+                  12
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "closures": {
+                "hits": [
+                  13,
+                  13
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "noncommuting": {
+                "hits": [
+                  12,
+                  12
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "triangle_agreements": {
+                "hits": [
+                  5,
+                  5
+                ],
+                "required": 2,
+                "pass": true
+              }
+            },
+            "joint": [
+              3,
+              3
+            ],
+            "doubles": 0,
+            "failed": [],
+            "pass": true
+          },
+          "S2": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 38.0,
+            "central95": [
+              17,
+              69
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 66,
+            "inside": true
+          },
+          "E8": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 0.18017686072218128,
+            "central95": [
+              0.07692307692307693,
+              0.6296296296296297
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 0.227,
+            "inside": true
+          },
+          "E8_exact": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 0.18017686072218128,
+            "central95": [
+              0.07692307692307693,
+              0.6296296296296297
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 0.22727272727272727,
+            "inside": true
+          },
+          "C6": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 30.993150684931493,
+            "central95": [
+              -15.244292237442965,
+              470.0593607305927
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 32.5091324,
+            "inside": true
+          },
+          "marginals155": {
+            "F_early": {
+              "n": 16,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.06615636960087479,
+              "central95": [
+                0.0,
+                0.18518518518518517
+              ],
+              "ranks": [
+                1,
+                16
+              ],
+              "eye": 0.06060606060606061,
+              "inside": true
+            },
+            "F_late": {
+              "n": 16,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.3807134894091416,
+              "central95": [
+                0.2222222222222222,
+                0.5483870967741935
+              ],
+              "ranks": [
+                1,
+                16
+              ],
+              "eye": 0.5151515151515151,
+              "inside": true
+            },
+            "log_rate_slope": {
+              "n": 16,
+              "missing": 0,
+              "infinite": 0,
+              "median": -0.004421607263170247,
+              "central95": [
+                -0.06862149205331629,
+                0.03892500682551721
+              ],
+              "ranks": [
+                1,
+                16
+              ],
+              "eye": 0.010473108393564188,
+              "inside": true
+            },
+            "R_early_over_R_flat": {
+              "n": 16,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.6691001697792869,
+              "central95": [
+                0.0,
+                5.6565656565656575
+              ],
+              "ranks": [
+                1,
+                16
+              ],
+              "eye": 0.4958886780518659,
+              "inside": true
+            }
+          },
+          "structure_pass": true,
+          "JOINT": true,
+          "card_v3": true,
+          "current_card_primary": true,
+          "provisional_cohort_v5": true,
+          "pooled_counts": [
+            43,
+            101,
+            261,
+            259,
+            248
+          ],
+          "pooled_opportunities": [
+            2304,
+            2304,
+            4608,
+            9216,
+            18432
+          ],
+          "pooled_rates": [
+            0.018663194444444444,
+            0.04383680555555555,
+            0.056640625,
+            0.028103298611111112,
+            0.013454861111111112
+          ],
+          "runs64": {
+            "full": {
+              "statistics": {
+                "Lmax": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 2.0,
+                  "central95": [
+                    1,
+                    5
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 13,
+                  "inside": false
+                },
+                "N4": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.0,
+                  "central95": [
+                    0,
+                    1
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 2,
+                  "inside": false
+                },
+                "N8": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.0,
+                  "central95": [
+                    0,
+                    0
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 1,
+                  "inside": false
+                },
+                "RF": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.12824675324675325,
+                  "central95": [
+                    0.0,
+                    0.3230769230769231
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 0.3132530120481928,
+                  "inside": true
+                }
+              },
+              "run13": 0
+            },
+            "without_E1_W1": {
+              "statistics": {
+                "Lmax": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 2.0,
+                  "central95": [
+                    1,
+                    5
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 3,
+                  "inside": true
+                },
+                "N4": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.0,
+                  "central95": [
+                    0,
+                    1
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 0,
+                  "inside": true
+                },
+                "N8": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.0,
+                  "central95": [
+                    0,
+                    0
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 0,
+                  "inside": true
+                },
+                "RF": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.11852502194907813,
+                  "central95": [
+                    0.0,
+                    0.3230769230769231
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 0.140625,
+                  "inside": true
+                }
+              },
+              "run13": 0
+            }
+          },
+          "D66": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 19.922686754734645,
+            "central95": [
+              2.1540307449458056,
+              60.065506774715686
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 0.568639415451,
+            "inside": false
+          },
+          "onset_D66": 1
+        }
+      },
+      "mask_template_count": 0
+    },
+    "DS8": {
+      "n": 32,
+      "maximum_run": 9,
+      "counts": {
+        "corner": 9,
+        "triple": 8,
+        "onset_corner": 0,
+        "onset_exact": 0
+      },
+      "card": {
+        "n": 32,
+        "scalars": {
+          "flatness": {
+            "central95": [
+              138.96007789678677,
+              1073.7000973709835
+            ],
+            "central50": [
+              187.4508276533593,
+              728.284323271665
+            ],
+            "median": 215.8987341772152,
+            "eye": 155.4469328140214,
+            "pass": true,
+            "le": 2,
+            "ge": 30
+          },
+          "b": {
+            "central95": [
+              85.1324200913242,
+              919.4908675799087
+            ],
+            "central50": [
+              122.65296803652969,
+              560.3926940639269
+            ],
+            "median": 156.19406392694063,
+            "eye": 110.9041095890411,
+            "pass": true,
+            "le": 6,
+            "ge": 26
+          },
+          "bc": {
+            "central95": [
+              84.80890538033395,
+              713.3024691358024
+            ],
+            "central50": [
+              109.02973977695167,
+              384.85849056603774
+            ],
+            "median": 146.66339869281046,
+            "eye": 92.26900584795321,
+            "pass": true,
+            "le": 4,
+            "ge": 28
+          },
+          "T_b": {
+            "central95": [
+              6739.705882352941,
+              9487.226066897347
+            ],
+            "central50": [
+              6943.80738177624,
+              8215.516724336794
+            ],
+            "median": 7147.908881199539,
+            "eye": 7116.508650519031,
+            "pass": true,
+            "le": 13,
+            "ge": 20
+          },
+          "T_bc": {
+            "central95": [
+              6744.940740740741,
+              9275.436065573771
+            ],
+            "central50": [
+              6912.040307101727,
+              7614.950495049505
+            ],
+            "median": 7207.390070921986,
+            "eye": 6863.093117408906,
+            "pass": true,
+            "le": 6,
+            "ge": 26
+          },
+          "EW_b": {
+            "central95": [
+              -0.08804278190356205,
+              0.8226156822929034
+            ],
+            "central50": [
+              0.12172743398135119,
+              0.7431100695533931
+            ],
+            "median": 0.35316862455032866,
+            "eye": 0.08782557042401293,
+            "pass": true,
+            "le": 7,
+            "ge": 25
+          }
+        },
+        "structure": {
+          "passages": {
+            "hits": [
+              27,
+              27
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "extras": {
+            "hits": [
+              29,
+              29
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "max_offsets": {
+            "hits": [
+              28,
+              28
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "closures": {
+            "hits": [
+              26,
+              26
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "noncommuting": {
+            "hits": [
+              28,
+              28
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "triangle_agreements": {
+            "hits": [
+              16,
+              16
+            ],
+            "required": 4,
+            "pass": true
+          }
+        },
+        "joint": [
+          14,
+          14
+        ],
+        "doubles": 0,
+        "failed": [],
+        "pass": true
+      },
+      "S2": {
+        "n": 32,
+        "missing": 0,
+        "infinite": 0,
+        "median": 72.5,
+        "central95": [
+          34,
+          117
+        ],
+        "ranks": [
+          1,
+          32
+        ],
+        "eye": 66,
+        "inside": true
+      },
+      "E8": {
+        "n": 32,
+        "missing": 0,
+        "infinite": 0,
+        "median": 0.45094562647754133,
+        "central95": [
+          0.20202020202020202,
+          0.7647058823529411
+        ],
+        "ranks": [
+          1,
+          32
+        ],
+        "eye": 0.227,
+        "inside": true
+      },
+      "E8_exact": {
+        "n": 32,
+        "missing": 0,
+        "infinite": 0,
+        "median": 0.45094562647754133,
+        "central95": [
+          0.20202020202020202,
+          0.7647058823529411
+        ],
+        "ranks": [
+          1,
+          32
+        ],
+        "eye": 0.22727272727272727,
+        "inside": true
+      },
+      "C6": {
+        "n": 32,
+        "missing": 0,
+        "infinite": 0,
+        "median": 47.7636986301369,
+        "central95": [
+          -5.011415525114191,
+          742.9360730593593
+        ],
+        "ranks": [
+          1,
+          32
+        ],
+        "eye": 32.5091324,
+        "inside": true
+      },
+      "marginals155": {
+        "F_early": {
+          "n": 32,
+          "missing": 0,
+          "infinite": 0,
+          "median": 0.20110993657505286,
+          "central95": [
+            0.07547169811320754,
+            0.4426229508196721
+          ],
+          "ranks": [
+            1,
+            32
+          ],
+          "eye": 0.06060606060606061,
+          "inside": false
+        },
+        "F_late": {
+          "n": 32,
+          "missing": 0,
+          "infinite": 0,
+          "median": 0.23830872011251758,
+          "central95": [
+            0.09722222222222222,
+            0.5757575757575758
+          ],
+          "ranks": [
+            1,
+            32
+          ],
+          "eye": 0.5151515151515151,
+          "inside": true
+        },
+        "log_rate_slope": {
+          "n": 32,
+          "missing": 0,
+          "infinite": 0,
+          "median": -0.062065246780112465,
+          "central95": [
+            -0.12488061372319365,
+            0.0171082161138405
+          ],
+          "ranks": [
+            1,
+            32
+          ],
+          "eye": 0.010473108393564188,
+          "inside": true
+        },
+        "R_early_over_R_flat": {
+          "n": 32,
+          "missing": 0,
+          "infinite": 0,
+          "median": 5.038894694067108,
+          "central95": [
+            0.5403508771929826,
+            26.444444444444446
+          ],
+          "ranks": [
+            1,
+            32
+          ],
+          "eye": 0.4958886780518659,
+          "inside": false
+        }
+      },
+      "structure_pass": true,
+      "JOINT": true,
+      "card_v3": true,
+      "current_card_primary": true,
+      "provisional_cohort_v5": false,
+      "pooled_counts": [
+        481,
+        517,
+        623,
+        608,
+        651
+      ],
+      "pooled_opportunities": [
+        4608,
+        4608,
+        9216,
+        18432,
+        36864
+      ],
+      "pooled_rates": [
+        0.10438368055555555,
+        0.11219618055555555,
+        0.0675998263888889,
+        0.03298611111111111,
+        0.017659505208333332
+      ],
+      "runs64": {
+        "full": {
+          "statistics": {
+            "Lmax": {
+              "n": 32,
+              "missing": 0,
+              "infinite": 0,
+              "median": 3.0,
+              "central95": [
+                1,
+                9
+              ],
+              "ranks": [
+                1,
+                32
+              ],
+              "eye": 13,
+              "inside": false
+            },
+            "N4": {
+              "n": 32,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.0,
+              "central95": [
+                0,
+                5
+              ],
+              "ranks": [
+                1,
+                32
+              ],
+              "eye": 2,
+              "inside": true
+            },
+            "N8": {
+              "n": 32,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.0,
+              "central95": [
+                0,
+                1
+              ],
+              "ranks": [
+                1,
+                32
+              ],
+              "eye": 1,
+              "inside": true
+            },
+            "RF": {
+              "n": 32,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.16379310344827586,
+              "central95": [
+                0.0,
+                0.36633663366336633
+              ],
+              "ranks": [
+                1,
+                32
+              ],
+              "eye": 0.3132530120481928,
+              "inside": true
+            }
+          },
+          "run13": 0
+        },
+        "without_E1_W1": {
+          "statistics": {
+            "Lmax": {
+              "n": 32,
+              "missing": 0,
+              "infinite": 0,
+              "median": 3.0,
+              "central95": [
+                1,
+                5
+              ],
+              "ranks": [
+                1,
+                32
+              ],
+              "eye": 3,
+              "inside": true
+            },
+            "N4": {
+              "n": 32,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.0,
+              "central95": [
+                0,
+                4
+              ],
+              "ranks": [
+                1,
+                32
+              ],
+              "eye": 0,
+              "inside": true
+            },
+            "N8": {
+              "n": 32,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.0,
+              "central95": [
+                0,
+                0
+              ],
+              "ranks": [
+                1,
+                32
+              ],
+              "eye": 0,
+              "inside": true
+            },
+            "RF": {
+              "n": 32,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.16281271129141311,
+              "central95": [
+                0.0,
+                0.36082474226804123
+              ],
+              "ranks": [
+                1,
+                32
+              ],
+              "eye": 0.140625,
+              "inside": true
+            }
+          },
+          "run13": 0
+        }
+      },
+      "D66": {
+        "n": 32,
+        "missing": 0,
+        "infinite": 0,
+        "median": 39.34242397014414,
+        "central95": [
+          1.8837769189872786,
+          100.7602230615625
+        ],
+        "ranks": [
+          1,
+          32
+        ],
+        "eye": 0.568639415451,
+        "inside": false
+      },
+      "onset_D66": 0,
+      "per_language": {
+        "en": {
+          "n": 16,
+          "maximum_run": 9,
+          "counts": {
+            "corner": 6,
+            "triple": 5,
+            "onset_corner": 0,
+            "onset_exact": 0
+          },
+          "card": {
+            "n": 16,
+            "scalars": {
+              "flatness": {
+                "central95": [
+                  155.93184031158714,
+                  1073.7000973709835
+                ],
+                "central50": [
+                  189.3904576436222,
+                  825.9123661148977
+                ],
+                "median": 596.5511197663096,
+                "eye": 155.4469328140214,
+                "pass": false,
+                "le": 0,
+                "ge": 16
+              },
+              "b": {
+                "central95": [
+                  85.1324200913242,
+                  919.4908675799087
+                ],
+                "central50": [
+                  135.15981735159818,
+                  684.703196347032
+                ],
+                "median": 443.0936073059361,
+                "eye": 110.9041095890411,
+                "pass": true,
+                "le": 1,
+                "ge": 15
+              },
+              "bc": {
+                "central95": [
+                  85.14285714285714,
+                  713.3024691358024
+                ],
+                "central50": [
+                  134.71683673469389,
+                  524.8391812865497
+                ],
+                "median": 345.61182994454714,
+                "eye": 92.26900584795321,
+                "pass": true,
+                "le": 1,
+                "ge": 15
+              },
+              "T_b": {
+                "central95": [
+                  6739.705882352941,
+                  9487.226066897347
+                ],
+                "central50": [
+                  7006.607843137255,
+                  8325.417531718569
+                ],
+                "median": 7901.514417531718,
+                "eye": 7116.508650519031,
+                "pass": true,
+                "le": 4,
+                "ge": 12
+              },
+              "T_bc": {
+                "central95": [
+                  6768.508100147275,
+                  9275.436065573771
+                ],
+                "central50": [
+                  7074.295336787564,
+                  7931.197604790419
+                ],
+                "median": 7479.322357019064,
+                "eye": 6863.093117408906,
+                "pass": true,
+                "le": 3,
+                "ge": 13
+              },
+              "EW_b": {
+                "central95": [
+                  -0.08804278190356205,
+                  0.8226156822929034
+                ],
+                "central50": [
+                  0.3042393127630433,
+                  0.7715325017379522
+                ],
+                "median": 0.6242273008275845,
+                "eye": 0.08782557042401293,
+                "pass": true,
+                "le": 2,
+                "ge": 14
+              }
+            },
+            "structure": {
+              "passages": {
+                "hits": [
+                  12,
+                  12
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "extras": {
+                "hits": [
+                  13,
+                  13
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "max_offsets": {
+                "hits": [
+                  13,
+                  13
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "closures": {
+                "hits": [
+                  12,
+                  12
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "noncommuting": {
+                "hits": [
+                  13,
+                  13
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "triangle_agreements": {
+                "hits": [
+                  8,
+                  8
+                ],
+                "required": 2,
+                "pass": true
+              }
+            },
+            "joint": [
+              8,
+              8
+            ],
+            "doubles": 0,
+            "failed": [
+              "flatness"
+            ],
+            "pass": false
+          },
+          "S2": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 72.0,
+            "central95": [
+              34,
+              94
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 66,
+            "inside": true
+          },
+          "E8": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 0.4444444444444444,
+            "central95": [
+              0.2571428571428571,
+              0.7647058823529411
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 0.227,
+            "inside": false
+          },
+          "E8_exact": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 0.4444444444444444,
+            "central95": [
+              0.2571428571428571,
+              0.7647058823529411
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 0.22727272727272727,
+            "inside": false
+          },
+          "C6": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 345.9383561643831,
+            "central95": [
+              -3.6849315068492876,
+              742.9360730593593
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 32.5091324,
+            "inside": true
+          },
+          "marginals155": {
+            "F_early": {
+              "n": 16,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.19444444444444445,
+              "central95": [
+                0.08333333333333333,
+                0.3670886075949367
+              ],
+              "ranks": [
+                1,
+                16
+              ],
+              "eye": 0.06060606060606061,
+              "inside": false
+            },
+            "F_late": {
+              "n": 16,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.23830872011251758,
+              "central95": [
+                0.09722222222222222,
+                0.48333333333333334
+              ],
+              "ranks": [
+                1,
+                16
+              ],
+              "eye": 0.5151515151515151,
+              "inside": false
+            },
+            "log_rate_slope": {
+              "n": 16,
+              "missing": 0,
+              "infinite": 0,
+              "median": -0.06304411528208775,
+              "central95": [
+                -0.11823201605730621,
+                -0.00125413959028043
+              ],
+              "ranks": [
+                1,
+                16
+              ],
+              "eye": 0.010473108393564188,
+              "inside": false
+            },
+            "R_early_over_R_flat": {
+              "n": 16,
+              "missing": 0,
+              "infinite": 0,
+              "median": 4.998832134734771,
+              "central95": [
+                0.7607105538140021,
+                16.413793103448274
+              ],
+              "ranks": [
+                1,
+                16
+              ],
+              "eye": 0.4958886780518659,
+              "inside": false
+            }
+          },
+          "structure_pass": true,
+          "JOINT": false,
+          "card_v3": false,
+          "current_card_primary": false,
+          "provisional_cohort_v5": false,
+          "pooled_counts": [
+            227,
+            250,
+            327,
+            271,
+            357
+          ],
+          "pooled_opportunities": [
+            2304,
+            2304,
+            4608,
+            9216,
+            18432
+          ],
+          "pooled_rates": [
+            0.09852430555555555,
+            0.10850694444444445,
+            0.07096354166666667,
+            0.029405381944444444,
+            0.019368489583333332
+          ],
+          "runs64": {
+            "full": {
+              "statistics": {
+                "Lmax": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 3.0,
+                  "central95": [
+                    1,
+                    9
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 13,
+                  "inside": false
+                },
+                "N4": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.0,
+                  "central95": [
+                    0,
+                    5
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 2,
+                  "inside": true
+                },
+                "N8": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.0,
+                  "central95": [
+                    0,
+                    1
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 1,
+                  "inside": true
+                },
+                "RF": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.16379310344827586,
+                  "central95": [
+                    0.0,
+                    0.36633663366336633
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 0.3132530120481928,
+                  "inside": true
+                }
+              },
+              "run13": 0
+            },
+            "without_E1_W1": {
+              "statistics": {
+                "Lmax": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 2.0,
+                  "central95": [
+                    1,
+                    5
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 3,
+                  "inside": true
+                },
+                "N4": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.0,
+                  "central95": [
+                    0,
+                    4
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 0,
+                  "inside": true
+                },
+                "N8": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.0,
+                  "central95": [
+                    0,
+                    0
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 0,
+                  "inside": true
+                },
+                "RF": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.15967252880533656,
+                  "central95": [
+                    0.0,
+                    0.36082474226804123
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 0.140625,
+                  "inside": true
+                }
+              },
+              "run13": 0
+            }
+          },
+          "D66": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 38.15847906148341,
+            "central95": [
+              2.016149237167339,
+              100.7602230615625
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 0.568639415451,
+            "inside": false
+          },
+          "onset_D66": 0
+        },
+        "fi": {
+          "n": 16,
+          "maximum_run": 4,
+          "counts": {
+            "corner": 3,
+            "triple": 3,
+            "onset_corner": 0,
+            "onset_exact": 0
+          },
+          "card": {
+            "n": 16,
+            "scalars": {
+              "flatness": {
+                "central95": [
+                  138.96007789678677,
+                  783.4021421616359
+                ],
+                "central50": [
+                  172.2570593962999,
+                  537.0691333982473
+                ],
+                "median": 197.95715676728335,
+                "eye": 155.4469328140214,
+                "pass": true,
+                "le": 2,
+                "ge": 14
+              },
+              "b": {
+                "central95": [
+                  87.02739726027397,
+                  622.3584474885845
+                ],
+                "central50": [
+                  106.16666666666667,
+                  403.48858447488584
+                ],
+                "median": 134.02283105022832,
+                "eye": 110.9041095890411,
+                "pass": true,
+                "le": 5,
+                "ge": 11
+              },
+              "bc": {
+                "central95": [
+                  84.80890538033395,
+                  457.5065359477124
+                ],
+                "central50": [
+                  96.89702517162472,
+                  223.6551724137931
+                ],
+                "median": 128.35108481262327,
+                "eye": 92.26900584795321,
+                "pass": true,
+                "le": 3,
+                "ge": 13
+              },
+              "T_b": {
+                "central95": [
+                  6818.2064590542095,
+                  8451.0184544406
+                ],
+                "central50": [
+                  6912.407151095733,
+                  7446.21107266436
+                ],
+                "median": 6990.907727797001,
+                "eye": 7116.508650519031,
+                "pass": true,
+                "le": 9,
+                "ge": 8
+              },
+              "T_bc": {
+                "central95": [
+                  6744.940740740741,
+                  8201.326050420168
+                ],
+                "central50": [
+                  6885.9136276391555,
+                  7231.077720207254
+                ],
+                "median": 7030.645161290323,
+                "eye": 6863.093117408906,
+                "pass": true,
+                "le": 3,
+                "ge": 13
+              },
+              "EW_b": {
+                "central95": [
+                  -0.033727060931213526,
+                  0.7608416002184443
+                ],
+                "central50": [
+                  0.05619429028997354,
+                  0.5906764450317128
+                ],
+                "median": 0.2042367969207317,
+                "eye": 0.08782557042401293,
+                "pass": true,
+                "le": 5,
+                "ge": 11
+              }
+            },
+            "structure": {
+              "passages": {
+                "hits": [
+                  15,
+                  15
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "extras": {
+                "hits": [
+                  16,
+                  16
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "max_offsets": {
+                "hits": [
+                  15,
+                  15
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "closures": {
+                "hits": [
+                  14,
+                  14
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "noncommuting": {
+                "hits": [
+                  15,
+                  15
+                ],
+                "required": 2,
+                "pass": true
+              },
+              "triangle_agreements": {
+                "hits": [
+                  8,
+                  8
+                ],
+                "required": 2,
+                "pass": true
+              }
+            },
+            "joint": [
+              6,
+              6
+            ],
+            "doubles": 0,
+            "failed": [],
+            "pass": true
+          },
+          "S2": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 74.5,
+            "central95": [
+              41,
+              117
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 66,
+            "inside": true
+          },
+          "E8": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 0.4654272151898734,
+            "central95": [
+              0.20202020202020202,
+              0.7380952380952381
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 0.227,
+            "inside": true
+          },
+          "E8_exact": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 0.4654272151898734,
+            "central95": [
+              0.20202020202020202,
+              0.7380952380952381
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 0.22727272727272727,
+            "inside": true
+          },
+          "C6": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 22.65525114155262,
+            "central95": [
+              -5.011415525114191,
+              462.2899543378974
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 32.5091324,
+            "inside": true
+          },
+          "marginals155": {
+            "F_early": {
+              "n": 16,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.2113095238095238,
+              "central95": [
+                0.07547169811320754,
+                0.4426229508196721
+              ],
+              "ranks": [
+                1,
+                16
+              ],
+              "eye": 0.06060606060606061,
+              "inside": false
+            },
+            "F_late": {
+              "n": 16,
+              "missing": 0,
+              "infinite": 0,
+              "median": 0.23649521840268803,
+              "central95": [
+                0.1,
+                0.5757575757575758
+              ],
+              "ranks": [
+                1,
+                16
+              ],
+              "eye": 0.5151515151515151,
+              "inside": true
+            },
+            "log_rate_slope": {
+              "n": 16,
+              "missing": 0,
+              "infinite": 0,
+              "median": -0.06012770829913534,
+              "central95": [
+                -0.12488061372319365,
+                0.0171082161138405
+              ],
+              "ranks": [
+                1,
+                16
+              ],
+              "eye": 0.010473108393564188,
+              "inside": true
+            },
+            "R_early_over_R_flat": {
+              "n": 16,
+              "missing": 0,
+              "infinite": 0,
+              "median": 5.038894694067108,
+              "central95": [
+                0.5403508771929826,
+                26.444444444444446
+              ],
+              "ranks": [
+                1,
+                16
+              ],
+              "eye": 0.4958886780518659,
+              "inside": false
+            }
+          },
+          "structure_pass": true,
+          "JOINT": true,
+          "card_v3": true,
+          "current_card_primary": true,
+          "provisional_cohort_v5": false,
+          "pooled_counts": [
+            254,
+            267,
+            296,
+            337,
+            294
+          ],
+          "pooled_opportunities": [
+            2304,
+            2304,
+            4608,
+            9216,
+            18432
+          ],
+          "pooled_rates": [
+            0.11024305555555555,
+            0.11588541666666667,
+            0.0642361111111111,
+            0.036566840277777776,
+            0.015950520833333332
+          ],
+          "runs64": {
+            "full": {
+              "statistics": {
+                "Lmax": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 3.0,
+                  "central95": [
+                    2,
+                    4
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 13,
+                  "inside": false
+                },
+                "N4": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.0,
+                  "central95": [
+                    0,
+                    1
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 2,
+                  "inside": false
+                },
+                "N8": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.0,
+                  "central95": [
+                    0,
+                    0
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 1,
+                  "inside": false
+                },
+                "RF": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.16601307189542486,
+                  "central95": [
+                    0.05714285714285714,
+                    0.31666666666666665
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 0.3132530120481928,
+                  "inside": true
+                }
+              },
+              "run13": 0
+            },
+            "without_E1_W1": {
+              "statistics": {
+                "Lmax": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 3.0,
+                  "central95": [
+                    2,
+                    4
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 3,
+                  "inside": true
+                },
+                "N4": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.0,
+                  "central95": [
+                    0,
+                    1
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 0,
+                  "inside": true
+                },
+                "N8": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.0,
+                  "central95": [
+                    0,
+                    0
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 0,
+                  "inside": true
+                },
+                "RF": {
+                  "n": 16,
+                  "missing": 0,
+                  "infinite": 0,
+                  "median": 0.1686950642325896,
+                  "central95": [
+                    0.06349206349206349,
+                    0.3076923076923077
+                  ],
+                  "ranks": [
+                    1,
+                    16
+                  ],
+                  "eye": 0.140625,
+                  "inside": true
+                }
+              },
+              "run13": 0
+            }
+          },
+          "D66": {
+            "n": 16,
+            "missing": 0,
+            "infinite": 0,
+            "median": 43.167062266572856,
+            "central95": [
+              1.8837769189872786,
+              95.67865629207414
+            ],
+            "ranks": [
+              1,
+              16
+            ],
+            "eye": 0.568639415451,
+            "inside": false
+          },
+          "onset_D66": 0
+        }
+      },
+      "mask_template_count": 0
+    }
+  },
+  "flags": {
+    "LF4": {
+      "passages": true,
+      "extras": true,
+      "max_offsets": true,
+      "closures": true,
+      "noncommuting": true,
+      "triangle_agreements": true,
+      "no_doubles": true,
+      "b": true,
+      "C6": true,
+      "S2": true,
+      "binding_sign": true
+    },
+    "DS8": {
+      "passages": true,
+      "extras": true,
+      "max_offsets": true,
+      "closures": true,
+      "noncommuting": true,
+      "triangle_agreements": true,
+      "no_doubles": true,
+      "b": true,
+      "C6": true,
+      "S2": true,
+      "binding_sign": false
+    }
+  },
+  "tests": {
+    "LF4": {
+      "n": 32,
+      "positive": 29,
+      "negative": 3,
+      "ties": 0,
+      "nonzero": 32,
+      "numerator": 5489,
+      "denominator": 4294967296,
+      "p": 1.2780074030160904e-06,
+      "raw_floor": 2.3283064365386963e-10,
+      "median_decrease": 0.23191345877462577,
+      "Holm_p": 2.5560148060321808e-06
+    },
+    "DS8": {
+      "n": 32,
+      "positive": 20,
+      "negative": 12,
+      "ties": 0,
+      "nonzero": 32,
+      "numerator": 462411533,
+      "denominator": 4294967296,
+      "p": 0.10766357486136258,
+      "raw_floor": 2.3283064365386963e-10,
+      "median_decrease": 0.016154889628807498,
+      "Holm_p": 0.10766357486136258
+    }
+  },
+  "verdict": {
+    "LF4": "CANDIDATE",
+    "DS8": "PARTIAL"
+  }
+}
