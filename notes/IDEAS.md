@@ -1,3 +1,26 @@
+On October 29, 2026, we measured three fixed Eye symbol-pattern statistics after freezing the rules and reproducing the earlier artificial-message results.
+The main adjacent-pair statistic was 7116.508651, and none of the four tested shuffle settings was rejected after correction.
+Removing repeated regions as well gave 6863.093117 and rejected only the four-swap setting in a secondary comparison.
+All four source checks preserved the main verdict after 1,856 fresh artificial messages, including English-only, Finnish-only and later-book windows.
+No readable Eye text appeared, and the next task is to test ordinary book passages without the manufactured common continuation.
+
+## Transition flatness Eye ranks — October29,2026
+
+Owner/orchestrator Tier1. [Report](TRANSITION_FLATNESS_EYE_RANK_20261029.md). No readable Eye text,fit,SIGNAL or recovery-gate credit.
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier1 / TFE-freeze | Stored second-order results reproduce before authorized new Eye scalars. | Frozen protocol;1600confirmation+128pilot packets;12published summaries. | NOTHING / PASS:all12exact;no packet replacement. | No new heldoutmessage;no fit. |
+| 2026-10-29 / Tier1 / TFE-primary | Transition flatness rejects weak/strong dial cells. | T_b;400percell;inclusiveaddoneBonferroni4. | UNCLEAR:Eye7116.508650519;p4=.658354115,p8=1,p16=.239401496,pfull=.059850374;allcompatible. | Conditional nine-book/source/key priors. |
+| 2026-10-29 / Tier1 / TFE-secondary | Repeat removal or E/W correlation narrows the grid. | T_bc/EW_b;samewithinfeatureBonferroni4;acrossfeaturesdescriptive. | UNCLEAR:T_bc6863.093117409;reject4p=.039900249;EW_b.087825570;allcompatible;intersection8/16/full. | Central90intersection8 is descriptive,not recovery. |
+| 2026-10-29 / Tier1 / TFE-source | Primary verdict changes with source structure. | 4arms;32pilot+200mainpercellat8/full;MWp<.01;rawrankcut.0125. | NOTHING / SOURCE-ROBUST:4/4pilots+arms;1856plants;fullrawp=.019900498everyarm. | Same9books/manufacturedcontinuation;oneuppertailhitperfullcell. |
+| 2026-10-29 / Tier1 / TFE-narrow | Rejected primary cells justify extra strengths and bit range. | Predeclaredcondition:anyprimaryrejection. | UNCLEAR / NOT_RUN:no primaryrejection;nointerval/bits/anomalycheck. | No untriggeredfollowup. |
+| 2026-10-29 / Tier 1 / TFE-scope | Reused helper respects the three-new-feature scope. | Inspect the frozen legacy helper call after computation. | UNCLEAR / DEVIATION: unused gap and ancillary scalars were evaluated internally, then discarded without inspection or use. | Literal computation scope exceeded; no new ranks, tuning or Eye rerun. |
+
+NEXT: Test transition collision counts on untouched natural-text windows from the same nine pinned books, without the manufactured common continuation, using frozen m=8/full priors and a fresh power pilot.
+
+## Previous daily summary and ledger
+
 On October 29, 2026, we checked the earlier shuffle study and reproduced all of its suspicious repeated numbers from distinct artificial messages.
 The text sampler now keeps its four required copies even when it chooses no optional copies, and all ten thousand ordinary packing checks passed.
 Four new groups of four hundred messages completed, and full mixing was not rejected under the planned corrected comparison.

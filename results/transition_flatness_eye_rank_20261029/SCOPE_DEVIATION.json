@@ -1,0 +1,24 @@
+{
+  "stage": "Stage1",
+  "status": "DOCUMENTED_SCOPE_DEVIATION",
+  "cause": "Frozen feature adapter called step76 features(p) to reuse transition and opening-onlyEW paths. That legacy helper also evaluated ancillary scalar fields internally.",
+  "unused_fields": [
+    "gap_mean",
+    "gap_q90",
+    "c",
+    "rho_flatness",
+    "rho_bc"
+  ],
+  "exposure": "Ancillary values existed only transiently inside the helper call. They were discarded, not inspected, emitted, retained in receipts, ranked, or used for any decision.",
+  "effect": "Exceeds literal three-new-feature computation scope. No Eye parameter tuning, key search, plaintext inference or altered decision. No additional Eye reads or rerun.",
+  "authorized_reported_features": [
+    "T_b",
+    "T_bc",
+    "EW_b"
+  ],
+  "authorized_controls": [
+    "flatness",
+    "b",
+    "bc"
+  ]
+}
