@@ -1,0 +1,575 @@
+{
+  "inputs": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/IDEAS.md",
+      "bytes": 1308271,
+      "sha256": "6bda35feb9e10039770667f3bb42a90bb1ae4e7117d65d4951020b085d00a346"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/data/research-map.json",
+      "bytes": 683203,
+      "sha256": "0b228994066f4d5318c85a7796b135b398528692c19771a17b21588c16529aa4"
+    }
+  ],
+  "ledger_lines": 9966,
+  "map_top_keys": [
+    "version",
+    "updated",
+    "scope",
+    "statuses",
+    "completionGates",
+    "history",
+    "nodes",
+    "historicalSolveCompletionGates",
+    "historicalDecisionCompletionGates"
+  ],
+  "patterns": {
+    "linked transposition": [],
+    "domino": [],
+    "porous chamber": [],
+    "banded": [],
+    "nearest-neighbor": [],
+    "star transposition": [],
+    "shared four-site": [
+      {
+        "line": 580,
+        "text": "| 1 | Dense two-class fixed actions with shared four-site core | INCOMPLETE binding precheck; exploratory cores raise returns but miss S2 containment and card scalars | [Screen report](FOUR_SITE_CORE_SCREEN_20261029.md) |"
+      },
+      {
+        "line": 582,
+        "text": "A shared four-site action core raised median returns sharply in fresh synthetic tests, but overshot the target and concentrated symbol frequencies. The binding precheck omitted historical fields before the pilot, so these results have no gate credit; no readable text appeared."
+      },
+      {
+        "line": 737,
+        "text": "NEXT: Screen a fixed-action TC deck with a shared four-site action core to raise the late return floor while retaining dense within-class mixing. Requires new direction; not started here."
+      }
+    ],
+    "IM12-W1": [
+      {
+        "line": 709,
+        "text": "| 2026-10-29 / Tier1 / IM12-W1 | Two geared class rings: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | 64paired EN/FI arm-A,cardv2/S2/C6/E8/structure; exact decoder | UNCLEAR / synthetic screen;corner/triple/onset=56/25/10 of64; E8median=0.218254 | Scoped-new exact mechanism; Rotor R01 uses three plaintext-stepped readout wheels; this uses fixed right actions of the entire deck, two quasi-invariant regions a"
+      }
+    ],
+    "IM12-O4": [
+      {
+        "line": 727,
+        "text": "| 2026-10-29 / Tier1 / IM12-O4 | Weighted coupling graph: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | NOT RUN;0packets | UNCLEAR / UNTESTED;0executions,0negative coverage | Declared extension; Biased-transposition TC and existing sparse action laws; extension, no novelty claim. |"
+      }
+    ],
+    "IM11-": [
+      {
+        "line": 156,
+        "text": "| 2026-10-29 / Tier 1 / IM11-SD | 11/23-bit alternating banks | 32 paired cases; Holm six; structure >=4/32 each | STOP: both adjusted p=.0006, structure 0/0/0/0/0/0, zero doubles | fixed extension, no screen or family exclusion |"
+      },
+      {
+        "line": 157,
+        "text": "| 2026-10-29 / Tier 1 / IM11-MW | three 20-bit shift registers vote on bank | same paired pilot | STOP: both adjusted p=.0006, structure 0/0/0/0/0/0, zero doubles | voted bank, states remain distinct; no screen |"
+      },
+      {
+        "line": 158,
+        "text": "| 2026-10-29 / Tier 1 / IM11-ER | ascending disjoint-site group restoration to common clock | same paired pilot | STOP: both adjusted p=.0006, structure 0/0/0/0/0/8, zero doubles | physical swaps, no convergence proof or screen |"
+      },
+      {
+        "line": 928,
+        "text": "| 2026-10-29 / Tier1 / IM11-saved | Saved non-deck/context cohorts may return late. | Authenticate and recount all available packets. | UNCLEAR / 7904 records,78 cohorts,19 files;UR/CH8/S01/S02/T_v2 late,SR median.483 not late. | Five tracker files missing;duplicate phases separate;no Eye computation. |"
+      },
+      {
+        "line": 929,
+        "text": "| 2026-10-29 / Tier1 / IM11-pilot | E8 detects a known source timing shift at n64. | SavedBE4m8 versus96A0;one-sidedMW. | NOTHING / PASS U4647.5,p.001771649;three-hit power.136632/.961092 at2%/10%. | Saved pilot;selection power,not new cipher SIGNAL. |"
+      },
+      {
+        "line": 930,
+        "text": "| 2026-10-29 / Tier1 / IM11-EX16 | A finite aftershock lasts16letters,then expires. Rebuild from commonclock and last16perturbations. new scoped. | 4 validation+64paired synthetic;all9books;no source/key replacement. | NOTHING / corner2/64,triple1,onsetcorner0;E8median0.456573;not promoted. | IM9-CH8/CH9,IM9-RB are previouscontext/ring accumulators;LD20 is a nilpotent20bit inputshift with known forgetting horizon and pseudorandom bank. |"
+      },
+      {
+        "line": 931,
+        "text": "| 2026-10-29 / Tier1 / IM11-LD20 | A decaying stress register forgets a fork after20letters. 20bit nilpotent XOR register drives bank. new scoped. | 4 validation+64paired synthetic;all9books;no source/key replacement. | NOTHING / corner1/64,triple0,onsetcorner0;E8median0.196154;not promoted. | IM9-CH8/CH9,IM9-RB are previouscontext/ring accumulators;LD20 is a nilpotent20bit inputshift with known forgetting horizon and pseudorandom bank. |"
+      },
+      {
+        "line": 932,
+        "text": "| 2026-10-29 / Tier1 / IM11-SW4 | A moving repair front erases four displaced sites perletter. Four rotating anchors restored to common-clock deck. new scoped. | 4 validation+64paired synthetic;all9books;no source/key replacement. | NOTHING / corner0/64,triple0,onsetcorner0;E8median0.334424;not promoted. | IM10-SR restores same8sites everytick;SW4 rotates all83anchors against moving common-clock deck. |"
+      },
+      {
+        "line": 933,
+        "text": "| 2026-10-29 / Tier1 / IM11-SD | Two finite aftershock horizons overlap without permanent difference. Two nilpotent registers of11and23bits drive alternating banks. extension. | Preflight only;not selected for encoding. | UNCLEAR / NOT_RUN,0plants;no negative coverage. | IM9-CH8/CH9,IM9-RB are previouscontext/ring accumulators;LD20 is a nilpotent20bit inputshift with known forgetting horizon and pseudorandom bank. |"
+      },
+      {
+        "line": 934,
+        "text": "| 2026-10-29 / Tier1 / IM11-AS | A common separator clears accumulated state. SPACE resets whole deck to commonclock. extension. | 4 validation+64paired synthetic;all9books;no source/key replacement. | NOTHING / corner0/64,triple0,onsetcorner0;E8median0.234829;not promoted. | Historical finite clear/reset families and IM10-SR exist;SPACE full reset to common-clock deck is an extension, no broadreset novelty. |"
+      },
+      {
+        "line": 935,
+        "text": "| 2026-10-29 / Tier1 / IM11-QA | Three matching recent symbols cause tolerance reset. A keyed3symbol trigger resets deck to commonclock,trigger is causal. new scoped. | Preflight only;not selected for encoding. | UNCLEAR / NOT_RUN,0plants;no negative coverage. | Historical finite clear/reset families and IM10-SR exist;SPACE full reset to common-clock deck is an extension, no broadreset novelty. |"
+      },
+      {
+        "line": 936,
+        "text": "| 2026-10-29 / Tier1 / IM11-CR | A rolling population replaces oldest clones. Last16inputtokens overwrite bankcells;do not accumulate allhistory. extension. | Preflight only;not selected for encoding. | UNCLEAR / NOT_RUN,0plants;no negative coverage. | IM9-CH8/CH9,IM9-RB are previouscontext/ring accumulators;LD20 is a nilpotent20bit inputshift with known forgetting horizon and pseudorandom bank. |"
+      },
+      {
+        "line": 937,
+        "text": "| 2026-10-29 / Tier1 / IM11-MW | Majority repair removes minority state cells. Three20bit replicas voted aftereachinput;common input plus nilpotent leakage. extension. | Preflight only;not selected for encoding. | UNCLEAR / NOT_RUN,0plants;no negative coverage. | IM9-CH8/CH9,IM9-RB are previouscontext/ring accumulators;LD20 is a nilpotent20bit inputshift with known forgetting horizon and pseudorandom bank. |"
+      },
+      {
+        "line": 938,
+        "text": "| 2026-10-29 / Tier1 / IM11-DL | Fast work expires while one slow lane retains history. Permanentm16onequarteroutputs,EX16threequarters. new scoped. | 4 validation+64paired synthetic;all9books;no source/key replacement. | NOTHING / corner1/64,triple1,onsetcorner0;E8median0.454673;not promoted. | IM10-TI interleaves message-specific decks;DL combines permanent deck with deterministic finite-memory reconstruction, no new lane key. |"
+      },
+      {
+        "line": 939,
+        "text": "| 2026-10-29 / Tier1 / IM11-PQ | Queued transformations are cancelled when their service lease expires. A perletteraction queue with16tickTTL rebuilds currentbank. extension. | Preflight only;not selected for encoding. | UNCLEAR / NOT_RUN,0plants;no negative coverage. | IM9-CH8/CH9,IM9-RB are previouscontext/ring accumulators;LD20 is a nilpotent20bit inputshift with known forgetting horizon and pseudorandom bank. |"
+      },
+      {
+        "line": 940,
+        "text": "| 2026-10-29 / Tier1 / IM11-CB | Common refill events drain a state backlog. Integer workload decreases2eachletter;lettersadd0..3;zero resets deck. new scoped. | Preflight only;not selected for encoding. | UNCLEAR / NOT_RUN,0plants;no negative coverage. | Historical finite clear/reset families and IM10-SR exist;SPACE full reset to common-clock deck is an extension, no broadreset novelty. |"
+      }
+    ],
+    "IM14-": [
+      {
+        "line": 195,
+        "text": "| 2026-10-29 / Tier1 / IM14-ER3 | A seven-state monotone workload takes keyed -1/0/+2 steps with saturation; its state chooses a reader frame over TC. Shared increments gradually coalesce different workloads at a reflecting boundary; delayed coalescence can raise later occupancy, with TC residual retaining a low floor. | 32original+32shared-key-shuffle,paired32TB3;BE3;fullcard/lag/run | NOTHING / pilotSTOP:rates0.0486111/0.0429688/0.022895/0.0179"
+      },
+      {
+        "line": 196,
+        "text": "| 2026-10-29 / Tier1 / IM14-AN | Annealing temperature is the number of consecutive same-sign decoded charge transitions; on the third reversal restore one contiguous deck arc. Three reversals are needed before repair, so short-lag healing is forbidden and later repair opportunity grows. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negativecoverage | Scoped new: SW4 rotates unconditional repair sites; this requires a decoded reversal count before arc"
+      },
+      {
+        "line": 197,
+        "text": "| 2026-10-29 / Tier1 / IM14-HB | Two temperature thresholds latch a deck into slow or fast action mode, with an eight-tick minimum dwell after crossing. A dwell-time lock excludes immediate reversal and can flatten the late mode-return rate. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negativecoverage | Scoped new: IM9 RG toggles tables and IM10 MB uses a Markov clock; neither uses two-threshold hysteresis with minimum dwell. |"
+      },
+      {
+        "line": 198,
+        "text": "| 2026-10-29 / Tier1 / IM14-VR | Rebuild from common-clock deck using noncommuting letter actions whose keyed lifetimes have triangular mass on 6..30. No disturbance expires before six ticks; rising expiry mass broadens healing across later lags. | 32original+32shared-key-shuffle,paired32TB3;BE3;fullcard/lag/run | NOTHING / pilotSTOP:rates0.0635851/0.0503472/0.0353733/0.026964/0.0305718,slope-0.292536,S239 [17, 84],counts25/23/5/3;All6structureit"
+      },
+      {
+        "line": 199,
+        "text": "| 2026-10-29 / Tier1 / IM14-WH2 | Two consecutive completed word lengths must pass keyed parity checks; accept handoff only after an eight-tick refractory interval, then restore clock deck. Two completed-word stages plus a dwell floor delay reset and may produce sustained equal runs after shared words. | 32original+32shared-key-shuffle,paired32TB3;BE3;fullcard/lag/run | NOTHING / pilotSTOP:rates0.0635851/0.0568576/0.0703125/0.0678168/0.0617676,sl"
+      },
+      {
+        "line": 200,
+        "text": "| 2026-10-29 / Tier1 / IM14-QC | Five decoded class votes form a sliding committee; two successive four-of-five quorums reset the deck. A second quorum is a delayed commitment, so healing chance can rise after the initial committee turnover. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negativecoverage | Scoped new: MW votes among state replicas each tick; here decoded committees authorize a two-round reset. |"
+      },
+      {
+        "line": 201,
+        "text": "| 2026-10-29 / Tier1 / IM14-EP | A pair of decoded word hashes nominates an epoch; two equal nominations separated by one other word replace the deck. A nonadjacent acknowledgement imposes a minimum word delay, potentially followed by a flat reset rate. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negativecoverage | Scoped new: QA is a fixed symbol pattern, SS a zero syndrome; this stores and compares nonadjacent word nominations. |"
+      },
+      {
+        "line": 202,
+        "text": "| 2026-10-29 / Tier1 / IM14-RC2 | Repair an arc only after its local checksum is acknowledged twice by two different decoded letter classes. Two different acknowledgers create a delayed service distribution for each damaged arc. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negativecoverage | Scoped new: SR/SW4 unconditionally restore sites; no arc-specific double-ack authorization in reviewed ledger. |"
+      },
+      {
+        "line": 203,
+        "text": "| 2026-10-29 / Tier1 / IM14-MIN8 | A keyed hash of the latest bigram resets the deck when it is the leftmost minimum of the latest eight bigram hashes. Old fork-dependent hashes leave the minimizer window, making anchors shared later; a shared anchor can start a long equal run. | 32original+32shared-key-shuffle,paired32TB3;BE3;fullcard/lag/run | NOTHING / pilotSTOP:rates0.0724826/0.0985243/0.250326/0.199002/0.124051,slope0.324024,S2203.5 [98, 381"
+      },
+      {
+        "line": 204,
+        "text": "| 2026-10-29 / Tier1 / IM14-SM | A five-token window resets only when its central token is the unique keyed minimum. A fork must leave the centered window before a shared content-defined anchor occurs, suppressing immediate reentry. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negativecoverage | Scoped new: Finite-context banks CH8 select readers every tick; this uses a centered syncmer to reset persistent deck state. |"
+      },
+      {
+        "line": 205,
+        "text": "| 2026-10-29 / Tier1 / IM14-SD2 | Two minimizer windows of lengths seven and eleven must agree on the same anchor before a reset. Agreement requires both windows to clear old fork data; overlapping renewal scales can spread late healing. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negativecoverage | Scoped new: Not two nilpotent registers SD: this intersects relative-order anchor decisions rather than reader outputs. |"
+      },
+      {
+        "line": 206,
+        "text": "| 2026-10-29 / Tier1 / IM14-RA | Repair only the card arc named by the lexical rank of the latest completed three-token suffix among the last eight suffixes. Once old suffixes age out, common rank decisions restore common arcs at a roughly stationary rate. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negativecoverage | Scoped new: SW4 rotates positions; this is content-rank-directed sparse restoration, no fixed cyclic scan. |"
+      },
+      {
+        "line": 207,
+        "text": "| 2026-10-29 / Tier1 / IM14-EB | Each decoded class deposits a disturbance into a three-stage conveyor, and repairs occur only when the third basin overflows. Serial basin filling induces a delayed, initially increasing release distribution rather than exponential repair. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negativecoverage | Scoped new: CB is one integer workload hitting zero; this is a serial overflow cascade with ordered repair outputs. |"
+      },
+      {
+        "line": 208,
+        "text": "| 2026-10-29 / Tier1 / IM14-AV | A deck arc repair threshold decreases only after two quiet decoded classes separated by a busy class. The three-event quiet/busy/quiet history suppresses immediate healing and can create a broader late plateau. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negativecoverage | Scoped new: No matching two-quiet avalanche threshold in ledger; MH inhibits readers rather than repair eligibility. |"
+      },
+      {
+        "line": 209,
+        "text": "| 2026-10-29 / Tier1 / IM14-FR | A repair front advances only when a previously unvisited decoded class occurs since the last front step. Coupon waiting times grow across a sweep, increasing delayed repair mass and spreading return opportunities. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negativecoverage | Scoped new: SW4 has constant four-site movement; this has novelty-triggered increasing waiting times. |"
+      },
+      {
+        "line": 210,
+        "text": "| 2026-10-29 / Tier1 / IM14-SB | Two decks exchange a buried card stratum only after the same decoded class returns with age in 8..24. The minimum burial age forbids early exchange, while many aged classes can give a flat late service rate. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negativecoverage | Scoped new: TI interleaves decks; this transfers an age-eligible stratum between coupled states. |"
+      }
+    ],
+    "IM13-": [
+      {
+        "line": 412,
+        "text": "| 2026-10-29 / Tier1 / IM13-D4 | Delay only the letter perturbation by four ticks; common deck shuffle stays immediate. Prediction: BE3 differences dominate 1-3; deferred state damage may suppress lag4 then spread returns across5-32. | 32original+32keyshuffle pilot; sameBE3source; fullD66/card | NOTHING / pilotp=1;corner/triple/onset/onsetshape=2/2/0/0;shapehits=0/32; STOP | NEW: IM11 EC delays an inverse; IM10 BR varies size. Neither defers onse"
+      },
+      {
+        "line": 413,
+        "text": "| 2026-10-29 / Tier1 / IM13-PD | Four-stage pipeline carries noncommuting letter actions; a clock gate releases the complete ordered batch every fifth tick. Prediction: Low early state separation until release; a fifth-tick comb risks nonflat5-32. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negative coverage | NEW: Periodic banks/IM12 W5 select action tables; this queues unreleased input actions. |"
+      },
+      {
+        "line": 414,
+        "text": "| 2026-10-29 / Tier1 / IM13-EI | Every perturbation is immediately echoed by its inverse seventeen positions later. Prediction: May create a narrow late spike rather than a flat plateau. | NOT RUN;0packets | NOTHING newly tested / exactrepeat rejected;0executions,0newnegativecoverage | extension/repeat: Exact IM11 EC / IM12 T3 conceptual repeat; reject. |"
+      },
+      {
+        "line": 415,
+        "text": "| 2026-10-29 / Tier1 / IM13-GL | A keyed input trigger latches perturbations for four ticks, then releases them one per tick. Prediction: A refractory latency followed by a release tail; trigger reuse risks periodic peaks. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negative coverage | NEW: IM11 QA resets whole deck; this retains and later replays the action queue. |"
+      },
+      {
+        "line": 416,
+        "text": "| 2026-10-29 / Tier1 / IM13-CS | Two reversible charge accumulators with different leakage clocks choose the read bank. Prediction: Fast early decorrelation then a lower slow tail; flatness uncertain. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negative coverage | extension/repeat: IM11 SD and LD20 plus phase-bank extensions. |"
+      },
+      {
+        "line": 417,
+        "text": "| 2026-10-29 / Tier1 / IM13-Q4 | Four excluded F-card FIFO slots quarantine emitted cards; the remaining37 F and42 N sites share a sparse-cross common permutation. Prediction: A same-card gap of four is exact; a cross-pair early deficit is only a hypothesis, with reservoir mixing possibly flattening5-32. | 32original+32keyshuffle pilot; sameBE3source; fullD66/card;128+128screen | NOTHING / pilotp=1.62784515936e-17;corner/triple/onset/onsetshape=0"
+      },
+      {
+        "line": 418,
+        "text": "| 2026-10-29 / Tier1 / IM13-QS | Output cards enter one of two species-specific four-slot queues selected by decoded letter charge. Prediction: Variable residence smears the early gap and may yield a mixture plateau5-32. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negative coverage | NEW: Not IM12 B2 key-time charge sort; emitted face now spends time in separate residence queues. |"
+      },
+      {
+        "line": 419,
+        "text": "| 2026-10-29 / Tier1 / IM13-RT | A residence-time tag on each face counts down four ticks; readers skip tagged cards and update a slow TC deck. Prediction: Early repeats suppressed; tags expire after4, allowing a flatter return floor. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negative coverage | extension/repeat: State-tagged TTL bank extension of IM11 LR/PQ and the HG4 selected guard. |"
+      },
+      {
+        "line": 420,
+        "text": "| 2026-10-29 / Tier1 / IM13-MTF | Plain fixed-rank move-to-front output list. Prediction: Recency effects but short repeat gaps fail the existing capacity certificate. | NOT RUN;0packets | NOTHING newly tested / exactrepeat rejected;0executions,0newnegativecoverage | extension/repeat: IDEAS56-rank bound already closes EN27/FI30, map deck-class prior; exact repeat rejected. |"
+      },
+      {
+        "line": 421,
+        "text": "| 2026-10-29 / Tier1 / IM13-MTB | Plain fixed-rank read-card-to-back output list. Prediction: Strong recency prohibition but already incompatible in this exact scope. | NOT RUN;0packets | NOTHING newly tested / exactrepeat rejected;0executions,0newnegativecoverage | extension/repeat: Reflection of the same closed MTF capacity bound; exact repeat rejected. |"
+      },
+      {
+        "line": 422,
+        "text": "| 2026-10-29 / Tier1 / IM13-HG4 | Before each TC read, move each of the last four emitted faces out of the reader bank in fixed order. Prediction: Each body has no repeats within4; cross-pair1-4 may drop, then a stable floor may survive. | 32original+32keyshuffle pilot; sameBE3source; fullD66/card | NOTHING / pilotp=0.729481881382;corner/triple/onset/onsetshape=2/2/0/0;shapehits=0/32; STOP | NEW: IM7 excludes one previous face; route locks block "
+      },
+      {
+        "line": 423,
+        "text": "| 2026-10-29 / Tier1 / IM13-TL | Each alphabet reader gets a four-tick berth lease after emission; an alternate keyed berth serves its letter meanwhile. Prediction: Short lease exclusion disperses the fork, expiry may restore steady5-32 returns. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negative coverage | NEW: Nomenclator rotates homophones by count; this is a fixed-time berth occupancy rule over a shared deck. |"
+      },
+      {
+        "line": 424,
+        "text": "| 2026-10-29 / Tier1 / IM13-BC | Two opposing FIFO card queues exchange their heads only when a decoded letter occupies both booking classes. Prediction: No immediate reverse exchange; random meeting times could approximate a flat tail. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negative coverage | NEW: No matching booking-class conjunction queue in reviewed ledger; not ordinary MB/SS regime. |"
+      },
+      {
+        "line": 425,
+        "text": "| 2026-10-29 / Tier1 / IM13-NB | A deck-site walk carries its previous directed edge and forbids four-step path reversal before selecting a reader. Prediction: Early path rejoin suppressed, then edge-state mixing gives a constant coincidence floor. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negative coverage | NEW: Old nonzero-step Lua accumulator has no edge state or path constraint. |"
+      },
+      {
+        "line": 426,
+        "text": "| 2026-10-29 / Tier1 / IM13-IL | Four independent decks emit in round-robin order. Prediction: Lag4 comb, not a generic flat5-32 rate. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negative coverage | extension/repeat: IM10 TI and IM12 T5 interleaves: extension, not selected. |"
+      },
+      {
+        "line": 427,
+        "text": "| 2026-10-29 / Tier1 / IM13-TS4 | An ordered product of four recent-letter F-permutations transforms the readers while a slow TC deck evolves. Prediction: Fast frame difference inhibits1-4; after a short disturbance clears, the slow deck sets the5-32 floor. | 32original+32keyshuffle pilot; sameBE3source; fullD66/card;128+128screen;256+256freshconfirm | UNCLEAR / WEAK;pilotp=0.00204185896801;confirm=73/58/30/4,shape=24/256,S2central95=[8, 40],stru"
+      }
+    ],
+    "107": [
+      {
+        "line": 53,
+        "text": "| STEP156-QTC | 1 | Add Q4 FIFO to the exact TC-m16-L3 base key via canonical induced-action restriction; expect improved refractory D66 with structure kept. | 32pilot+32matchedcontrols,32fresh pairedTB3 on samesource/basekey;131071signflips. | NOTHING in declared pilot; noadvance; this lift only, not family exclusion. | S2med34.5[15,77],D66med47.5758,pairedmeanD66delta+9.90657,p=.9722595;16/14/3/1counts;structurePASS;rates.068576/.055990/.039062"
+      },
+      {
+        "line": 260,
+        "text": "Construction correction: original t=6 prefix sampler exhausted20000 draws on excluded case157000000 before completing calibration; original seal retained, only prefix controls shortened, replacement suite157000100\u2013107 freshly frozen. No objective/search/pass-rule tuning; both protocol hashes retained."
+      },
+      {
+        "line": 693,
+        "text": "Step 125's frozen variance-standardized two-level mixture score calibrated on b-matched uniform decks with 0/75 validation flags, but detected only 2/49 TC-L3 and 9/107 UR plants. The power gate failed, so no Eye statistic, ranks or high-label set was computed, and no readable text appeared."
+      },
+      {
+        "line": 697,
+        "text": "| 1 | A static favourite-label preference makes the pooled83-label count profile look like two levels after mean/variance removal. | A frozen profile-mixture likelihood score flags\u226560% of both TC-L3 and UR while flagging\u22645% of b-matched uniform controls. | Fixed b opening mask876positions; b\u2208[100.9,120.9];68training set strict T>4.099341353548098,75validation; independent positive namespaces. | **NOTHING / insufficient power**: null0/75; TC-L3 2/"
+      },
+      {
+        "line": 924,
+        "text": "Owner/orchestrator step107/lane1,Tier1;synthetic only. [Report](MARATHON11_20261029.md), [protocol](../results/marathon11_20261029/PROTOCOL.json), [all16 frozen ideas](../results/marathon11_20261029/IDEAS_CATALOG.json). Final scoped novelty8/16 after the conservative addendum;no readable Eye text,SIGNAL or recovery-gate credit."
+      },
+      {
+        "line": 1253,
+        "text": "| 2026-10-29 / Tier 1 / S2FR-oracles | Unchanged sources, physical codecs and S2 reproduce established controls. | Exact step 88 oracles plus first eight arm-E trial seeds across full/T_v2/m16. | NOTHING / PASS: 192 step 83 score replays, 16 step 86 ciphertext/source/key replays, 24/24 step 88 values exact; hand32/random1599/131072/m8=30. | Replays supply validation only; no new power pilot. [Oracles](../results/s2_full_rejection_20261029/ORACLES"
+      },
+      {
+        "line": 1280,
+        "text": "| 2026-10-29 / Tier 1 / S2RN-oracles | Imported S2, sources and codecs reproduce established controls. | Unchanged step 86 hand oracles; 192 step 83 saved scores; 16 step 86 Pilot B seed reconstructions. | NOTHING / PASS: 32 exact suffix returns; random 1599/131072; hand m8 30/32; 16 source replays; all 16 seed-replayed ciphertext/source/key/S2 exact. | Historical replay supplies validation only, no fresh gate cases. [Oracles](../results/s2_robus"
+      },
+      {
+        "line": 1333,
+        "text": "| 2026-10-29 / Tier1 / PDR-oracles | Exact suffixes return everywhere, random relations return at chance, and one m8 substitution has the hand-derived support. | Freeze S2/C1/C2 and four source arms; exact32, random4096, handm8, source12 replay16, step83 replay192. | NOTHING / PASS:32;1599/131072 vs1579.18 expected;30/32;16+192exactreplays. | First independent-text adapter corrected before any pilot score inspection;original arrays excluded and c"
+      },
+      {
+        "line": 1350,
+        "text": "| 2026-10-29 / Tier1 / IM8-controls | m8 passes the card; full fails only b/T_b; shuffled full fails every structure item. | 128 fresh plants/arm,64EN64FI,unchanged step76 sampler,step82 codec/scorer,scope8counter. | NOTHING / mandatory STOP: m8 PASS,joint99/128;full fails flatness,b,T_b,joint107/128;shuffled six structure hits0/128 each. Positive controls0doubles;384codec checks/256distinct keyed packets. | No later stages; no new encoder reject"
+      },
+      {
+        "line": 1666,
+        "text": "| 2026-10-29 / Tier1 / C3P-R0 | Supplied readers/actions permit4/4>=98% held-out recovery within10s. | 4 fresh2EN/2FI;200known plus117ciphertext-only; first legal key sealed. | NOTHING at required target:1/4>=98%,4/4reencrypt;median.001302s;112/117/107/114correct;8wrong UNSAT,0/8false consistency. |7\u201319unknown deck entries;exact training5040\u201319!completions;three cases7/10/8 distinct legal held-out texts;not a search timeout. |"
+      },
+      {
+        "line": 1919,
+        "text": "| 2026-10-28 / Tier 1 | generic_swap1_50: F1-F5 distinguish its frozen source/key prior. | 2048 plants +2048 matched nulls, 2 independent power cases; frozen training/reference/calibration. | UNCLEAR: formal leader, not identification; raw joint=0.010732, nine-law corrected=0.096585. | Round 1=0.027290; power/control limits and full feature ranks in [report](FAMILY_DISCRIMINATION_R2_20261028.md). |"
+      },
+      {
+        "line": 2241,
+        "text": "Numerical line: **8full-plaintext /32partial cases;0unknown full-size keys or exact continuations;10distinct fast full-key cases;1/8plausible wrong-crib rejections;0Eye reads/hashes/fits /0gate credit /0new cipher SIGNAL or Tier2 promotion.** The larger composed model executes matching/learning but still leaves unknown-key search unresolved. Full-trace alternative witnesses preserve opening name ambiguities; counts are lower bounds, not exhaustiv"
+      },
+      {
+        "line": 2305,
+        "text": "| The unchanged solver transfers to Finnish. | Separately frozen30-symbol table,3new-book natural source pool with4complete roots; same600sbudget,4plants/4nulls; no tuning on English answers. | **NOTHING for this solver; UNKNOWN for model exclusion:**0/4exact;72,58,44,69of1027characters right (7.0107%,5.6475%,4.2843%,6.7186%);396-485repairs. |"
+      },
+      {
+        "line": 2363,
+        "text": "| cycle3_100: edited templates predict all requested structure. |56 source cells \u00d7384 sets,564 columns; fresh 4,096 per selected source; exact mask/offset/map checks. | **UNCLEAR as cipher; compatible finite-prior fit**; distance 0.940025, mask rank0.552111, primary/secondary rank0.103953/0.107857, original-group corrected0.526239. |"
+      },
+      {
+        "line": 3693,
+        "text": "|107: Shared headers or historical CRC hits select text-header versus initializer framing. | Check general observational equivalence and the existing A40 decision before another seed/rule menu. | **UNCLEAR / no discriminator**: replayable text headers induce an equivalent header initializer; common headers constrain entry states under either framing only if c0/randomness is absent. COAN is previously selected, no established key.0 new payloads/ex"
+      },
+      {
+        "line": 6123,
+        "text": "| Direct83 running-book key: c[t]=(index_P(p[t])+index_P(B[offset+t]))mod83, with one of the fixed30 P orders and a single cached book/version/offset key. Source B is NFC text with each whitespace run collapsed to SPACE, original case or NFC-uppercase only; unsupported source characters invalidate a key window, never disappear. Exact unchanged SOC/GEN/KOC/CASE/GRM group cribs; c0 opaque metadata, c1 event0, header15/body clock15 carries the key, "
+      }
+    ],
+    "refrain": [],
+    "S01F": []
+  },
+  "map_matches": [
+    {
+      "path": "root.scope",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "Creative solve search reopened October10. Tier1 cheap screens live only in notes/IDEAS.md; this map retains historical scoped results and records Tier2 promotions. Neither a complete cipher catalogue nor a probability ranking. Historical next-action fields are not automatic authorizations. The owner explicitly requested three Part0 structural barrier entries on October24; that narrow exception is not a Tier2 promotion or broader authorization. The owner also explicitly requested the October25 ne"
+    },
+    {
+      "path": "root.nodes[226].id",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "idea-marathon-five-passage-groupoid"
+    },
+    {
+      "path": "root.nodes[226].evidence[0].path",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "notes/IDEA_MARATHON_5_20261028.md"
+    },
+    {
+      "path": "root.nodes[226].evidence[0].label",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "Full marathon report and all outcomes"
+    },
+    {
+      "path": "root.nodes[226].evidence[1].path",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "results/idea_marathon_5_20261028/PROTOCOL.json"
+    },
+    {
+      "path": "root.nodes[226].evidence[2].path",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "results/idea_marathon_5_20261028/RESULTS.json"
+    },
+    {
+      "path": "root.nodes[226].evidence[3].path",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "results/idea_marathon_5_20261028/GROUPOID_TABLE.json"
+    },
+    {
+      "path": "root.nodes[228].description",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "Preserve the historical catalogue and matched-dose results, then independently replicate the published positional map and measure whether its inferred equality classes are reliable enough for hard plaintext constraints. A weighted follow-up calibrates soft positional equalities and tests shorter repeated passages before any Eye application. Known-plaintext follow-up tests the two retained exact encoders on fresh short synthetic plants before any full-shape crib ladder. Custom-propagation follow-"
+    },
+    {
+      "path": "root.nodes[228].entryCondition",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "Earlier broad catalogues stopped at source/runtime gates. New owner direction authorizes six mechanisms, a packing pilot, fresh dose calibration, held-out ratio power and one final published-vector lookup. Red-team follow-up: owner/orchestrator authorizes a specification-first rebuild, stricter block-null diagnostics and fresh synthetic component/mechanism controls; no Eye fitting. Weighted follow-up: owner authorizes synthetic training/power gates followed conditionally by held-out calibration "
+    },
+    {
+      "path": "root.nodes[228].observed",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "5/8pilot cells complete,485 fingerprints. Partial coverage 155/160 (96.875%),best separation 28/32 (87.500%). Dense anchor relations exceed Set limit; main/validation/Eye lookup not run. Red-team replication:18windows and69/119/17\u201359match;485/485completed pilot packets and96dense subgraphs agree; crashing trial0packets complete in10.2/45.6s at2.1MB. Reduced8192nulls mix,p=.0017088/.00012206; 88/96dose fingerprints complete,96fast vectors. Repetition-structure calibration: 32/32 early-exit regres"
+    },
+    {
+      "path": "root.nodes[228].limits",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "Historical stopped attempts: Partial rates cannot pass the gate. No survivors, nearest cell, bits, key/plaintext fit, readable Eye output or recovery credit. Detector-only capacity check missed groupoid enumeration cost. Counter implementation uses length8, prose says9; both modes explicit and Eye counts unchanged. Larger dense plants still time-cap; null/translation source-independence qualifications disclosed. No new gate or Eye catalogue lookup. R2 proposals conditioned on nonoverlap fit, 4,0"
+    },
+    {
+      "path": "root.nodes[228].related[0].id",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "idea-marathon-five-passage-groupoid"
+    },
+    {
+      "path": "root.nodes[228].evidence[27].path",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "notes/IDEA_MARATHON_6_20261029.md"
+    },
+    {
+      "path": "root.nodes[228].evidence[27].label",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "Marathon6 complete24-row result and scope"
+    },
+    {
+      "path": "root.nodes[228].evidence[28].path",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "results/idea_marathon_6_20261029/PROTOCOL.json"
+    },
+    {
+      "path": "root.nodes[228].evidence[29].path",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "results/idea_marathon_6_20261029/EYE_COMPARISON.json"
+    },
+    {
+      "path": "root.nodes[228].evidence[30].path",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "results/idea_marathon_6_20261029/SOLVERS.json"
+    },
+    {
+      "path": "root.nodes[228].evidence[45].path",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "notes/MARATHON7_FINGERPRINT_20261029.md"
+    },
+    {
+      "path": "root.nodes[228].evidence[46].path",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "results/marathon7_20261029/SUMMARY.json"
+    },
+    {
+      "path": "root.nodes[228].evidence[83].path",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "notes/MARATHON9_20261029.md"
+    },
+    {
+      "path": "root.nodes[228].evidence[91].path",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "notes/MARATHON10_20261029.md"
+    },
+    {
+      "path": "root.nodes[228].evidence[91].label",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "Step101 folded marathon10 handoff; documentation only"
+    },
+    {
+      "path": "root.nodes[228].evidence[96].label",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "Marathon11 onset/corner report"
+    },
+    {
+      "path": "root.nodes[228].evidence[96].path",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "notes/MARATHON11_20261029.md"
+    },
+    {
+      "path": "root.nodes[228].evidence[97].label",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "Marathon11 frozen16ideas"
+    },
+    {
+      "path": "root.nodes[228].evidence[97].path",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "results/marathon11_20261029/IDEAS_CATALOG.json"
+    },
+    {
+      "path": "root.nodes[228].evidence[98].label",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "Marathon11 screen"
+    },
+    {
+      "path": "root.nodes[228].evidence[98].path",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "results/marathon11_20261029/SCREEN.json"
+    },
+    {
+      "path": "root.nodes[228].evidence[99].label",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "Marathon11 saved rescreen"
+    },
+    {
+      "path": "root.nodes[228].evidence[99].path",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "results/marathon11_20261029/SAVED_RESCREEN.json"
+    },
+    {
+      "path": "root.nodes[228].evidence[117].path",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "notes/MARATHON12_20261029.md"
+    },
+    {
+      "path": "root.nodes[228].evidence[125].path",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "notes/MARATHON9_PROVENANCE_RECONCILIATION_20261029.md"
+    },
+    {
+      "path": "root.nodes[228].evidence[145].path",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "notes/MARATHON13_20261029.md"
+    },
+    {
+      "path": "root.nodes[228].evidence[147].path",
+      "matched": [
+        "marathon"
+      ],
+      "excerpt": "notes/MARATHON11_REMAINDER_SCREEN_20261029.md"
+    }
+  ],
+  "excluded": [
+    "QM8",
+    "TS4 frame length",
+    "WH2/WH8",
+    "107 action-bank family",
+    "route-lock favoured-face bias",
+    "source refrain"
+  ],
+  "scope": "Exact fixed key priors below differ from reviewed implementations. Locality, sparse actions, classes and healing are not broad new families. Full ledger/map parsed on exact paths; no scratch/results traversal."
+}

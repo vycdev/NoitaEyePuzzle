@@ -1,0 +1,20 @@
+{
+  "before_freeze": true,
+  "fresh_packets_generated": 0,
+  "corrections": [
+    {
+      "utc": "2026-10-29T16:57:09Z",
+      "stage": "production-controller rehearsal, forced pilot-stop branch",
+      "error": "validate reused variable p for plaintext body, shadowing packet Path before the IO-manifest read",
+      "fix": "name the packet path packet_path; rerun both saved-only controller branches in new generated directories",
+      "scientific_impact": "No frozen protocol or fresh cohort existed; saved-only failed rehearsal retained in generated storage. This is precisely the production path the rehearsal was intended to exercise."
+    },
+    {
+      "utc": "2026-10-29T16:57:36Z",
+      "stage": "production-controller rehearsal, forced stop finalization",
+      "error": "report treated the reference TB3 cell as a tested idea and requested a nonexistent paired_tests entry",
+      "fix": "exclude the reference from the idea-only pilot and screen tables; retain its complete values in the JSON receipts",
+      "scientific_impact": "Found and fixed before freeze or fresh sampling; both branches rerun on saved-source fixtures."
+    }
+  ]
+}

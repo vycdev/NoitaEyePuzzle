@@ -1,0 +1,110 @@
+{
+  "status": "PASS",
+  "packets": 256,
+  "roundtrip_characters": 262912,
+  "all_forward_decode_roundtrips": true,
+  "all_length_range_doubles": true,
+  "paired_source_groups": 32,
+  "all_copied_source_span_witnesses": 22632,
+  "independent_packets": 8,
+  "checks": [
+    {
+      "stage": "pilot",
+      "id": "DW",
+      "control": false,
+      "trial": 199020006,
+      "physical_decode": true,
+      "independent_scalars": true,
+      "both_run_readings": true
+    },
+    {
+      "stage": "pilot",
+      "id": "DW",
+      "control": true,
+      "trial": 199020006,
+      "physical_decode": true,
+      "independent_scalars": true,
+      "both_run_readings": true
+    },
+    {
+      "stage": "pilot",
+      "id": "PC",
+      "control": false,
+      "trial": 199020006,
+      "physical_decode": true,
+      "independent_scalars": true,
+      "both_run_readings": true
+    },
+    {
+      "stage": "pilot",
+      "id": "PC",
+      "control": true,
+      "trial": 199020006,
+      "physical_decode": true,
+      "independent_scalars": true,
+      "both_run_readings": true
+    },
+    {
+      "stage": "pilot",
+      "id": "SR",
+      "control": false,
+      "trial": 199020006,
+      "physical_decode": true,
+      "independent_scalars": true,
+      "both_run_readings": true
+    },
+    {
+      "stage": "pilot",
+      "id": "SR",
+      "control": true,
+      "trial": 199020006,
+      "physical_decode": true,
+      "independent_scalars": true,
+      "both_run_readings": true
+    },
+    {
+      "stage": "pilot",
+      "id": "TB3",
+      "control": false,
+      "trial": 199020006,
+      "physical_decode": true,
+      "independent_scalars": true,
+      "both_run_readings": true
+    },
+    {
+      "stage": "pilot",
+      "id": "TB3",
+      "control": true,
+      "trial": 199020006,
+      "physical_decode": true,
+      "independent_scalars": true,
+      "both_run_readings": true
+    }
+  ],
+  "maximum_scalar_error": 2.1032064978498966e-12,
+  "independent_run_checks": 512,
+  "full_seed_replays": 8,
+  "key_attempts": {
+    "DW": {
+      "n": 1824,
+      "max": 121,
+      "mean": 12.516447368421053
+    },
+    "SR": {
+      "n": 1824,
+      "max": 663,
+      "mean": 47.281798245614034
+    },
+    "PC": {
+      "n": 1824,
+      "max": 136,
+      "mean": 9.157894736842104
+    },
+    "TB3": {
+      "n": 1824,
+      "max": 61,
+      "mean": 7.141447368421052
+    }
+  },
+  "no_unpinned_runtime_reads": true
+}
