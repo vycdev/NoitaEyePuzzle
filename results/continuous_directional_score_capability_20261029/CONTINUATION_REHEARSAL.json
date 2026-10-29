@@ -1,0 +1,75 @@
+{
+  "start_utc": "2026-10-29T17:24:29.110979+00:00",
+  "end_utc": "2026-10-29T17:24:29.162728+00:00",
+  "purpose": "post-pilot rehearsal; cannot qualify or authorize the original pilot retroactively",
+  "duplicate_midpoints": [
+    0.16666666666666666,
+    0.4166666666666667,
+    0.75
+  ],
+  "boundary_constant_interpolation": true,
+  "missing_vectors_tested": 5,
+  "exact_alpha_numerator_denominator": [
+    1,
+    100
+  ],
+  "inclusive_ties_numerator": 3,
+  "corruption_rejections": [
+    "identity",
+    "coordinate",
+    "direction",
+    "numerator"
+  ],
+  "exports": {
+    "CAPABILITY_STOP": {
+      "status": "CAPABILITY_STOP",
+      "main": "NOT_RUN"
+    },
+    "DISCREPANCY": {
+      "status": "DISCREPANCY",
+      "main": "NOT_RUN"
+    },
+    "MISSING_INPUT": {
+      "status": "MISSING_INPUT",
+      "main": "NOT_RUN"
+    },
+    "ALL_PASS": {
+      "status": "PASS",
+      "main": {
+        "records": [
+          {
+            "uid": "fixture",
+            "status": "SCORED",
+            "values": [
+              0.5,
+              5,
+              1,
+              0.5
+            ],
+            "direction": [
+              1,
+              -1,
+              1,
+              -1
+            ],
+            "score": -1.0970445653961962,
+            "numerator": 5,
+            "denominator": 7
+          }
+        ]
+      },
+      "rejected_at_alpha": [
+        false
+      ]
+    }
+  },
+  "independent_saved_calibration": 256,
+  "independent_arithmetic_floor": 0.0038910505836575876,
+  "independent_attainable_floor": 0.0038910505836575876,
+  "all_record_scores_checked": 512,
+  "numerator_or_score_discrepancies": [],
+  "float_order_ambiguities": [],
+  "pilot_rerun": false,
+  "main": "NOT_RUN",
+  "reason": "pre-registered moderate-shift and Q4 binding thresholds failed"
+}
