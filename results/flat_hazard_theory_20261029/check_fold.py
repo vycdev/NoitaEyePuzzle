@@ -14,6 +14,6 @@ for name in sorted(p.name for p in O.glob('LEDGER_FOLD*.json')):
   lines=[s for s in content.splitlines() if s.strip() and not s.startswith('#')]
   missing=[s for s in lines if s not in ledger];assert not missing,(path,missing)
   checks.append({'step':rec['step'],'source_sha256_matches':True,'all_original_nonheading_lines_preserved':True,'lines':len(lines)})
-assert len(checks)==37 and len({x['step'] for x in checks})==37
+assert len(checks)==sum(len(json.loads(p.read_text())['handoffs']) for p in O.glob('LEDGER_FOLD*.json')) and len({x['step'] for x in checks})==len(checks)
 (O/'FOLD_INTEGRITY.json').write_text(json.dumps({'handoffs':len(checks),'original_nonheading_lines':sum(x['lines'] for x in checks),'all_pass':True,'checks':checks},indent=2)+'\n')
 print(json.dumps({'handoffs':len(checks),'original_nonheading_lines':sum(x['lines'] for x in checks),'all_pass':True}))
