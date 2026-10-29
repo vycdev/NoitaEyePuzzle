@@ -1,0 +1,28 @@
+{
+  "task": "step113 independently rebuilt fixed two-class m16 L3 audit, synthetic only",
+  "start_utc": "2026-10-29T13:50:45Z",
+  "frozen_utc": "2026-10-29T13:51:59.501136+00:00",
+  "cap_seconds": 10800,
+  "reference_protocol_sha256": "e303e0345a47f098fc6d99e8db5a1eaf0fae285b08301bd4ab5c53c2bf1926aa",
+  "pins_discrepancies": [],
+  "code_sha256": {
+    "step113_rebuild.cjs": "a89d2599051f3cf7d9b5e740638bca73f2c0f934fa59472b285609f31b547793",
+    "step113_independent.py": "33a4748c378e8364c947a7426bb3b4b10162fec3d30e4cc07a69f6a576fbcb68",
+    "step113_run.py": "4b72170d1e7cb63ceca8ebfc7add7916ef84f7d66bf7f0a5ffe319a42b063292"
+  },
+  "shared": "step109 RNG/source, K.makeKey reader and uniform control, structure detector and card v2 scorer, and independent.py scalar/scatter counters; independently rewritten step113 key generation and fixed pull encoder",
+  "namespace": 113000000,
+  "pilot_base": 113020000,
+  "confirm_base": 113200000,
+  "seed_allocation": "ascending balanced EN/FI, trial modulo 9, same source paired; 64+64 pilot and 256+256 confirmation",
+  "level": 3,
+  "c": 0.015673386,
+  "m": 16,
+  "source_and_fork": "step109 Q.source(trial,A), unchanged",
+  "pilot": "mechanics all pass; 9999 independent fixed-seed paired sign permutations, b and C6 each p<.01; all six TC structure counts >=7/64",
+  "confirmation": "sealed before aggregation; card v2 and S2=66 containment; corners b>=110.904 S2<=66, triples add C6>=32.5091324; >=13 corners >=5 triples",
+  "sensitivity": "exact b=110.9041095890411 C6=32.509132420091; E8=.227 and separately 15/66",
+  "saved_replay": "first 16 m16 L3 confirmation and first 8 m16 uniform pilot packets in manifest order",
+  "thread_limit": 1,
+  "unknown_closures": "UNKNOWN preserved, never counted as pass"
+}
