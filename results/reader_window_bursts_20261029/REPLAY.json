@@ -1,0 +1,32 @@
+{
+  "controller_only_changes": [
+    [
+      "const OUT=__dirname,ROOT=",
+      "const OUT=path.resolve(__dirname,'..'),ROOT="
+    ],
+    [
+      "GEN=path.join(OUT,'generated');",
+      "GEN=path.join(OUT,'generated','replay_closeout');"
+    ],
+    [
+      "require('../lf_family_joint_card_20261029/encoders.cjs')",
+      "require(path.join(OUT,'../lf_family_joint_card_20261029/encoders.cjs'))"
+    ],
+    [
+      "path.join(OUT,mode.toUpperCase()+'_WORKER.json')",
+      "path.join(GEN,mode.toUpperCase()+'_WORKER.json')"
+    ],
+    [
+      "path.join(OUT,'CLOCK.jsonl')",
+      "path.join(GEN,'CLOCK.jsonl')"
+    ],
+    [
+      "Date.parse('2026-10-30T01:01:39Z')",
+      "1793313232488"
+    ]
+  ],
+  "main_prefix_sha256": "b0dc877ac0555ab6d80486f6e4db0d017569d057f91bfff509361c5727c240e1",
+  "pairs": 1344,
+  "replicates": 64,
+  "status": "PASS"
+}

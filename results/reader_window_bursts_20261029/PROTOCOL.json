@@ -1,0 +1,276 @@
+{
+  "cells": [
+    "k0",
+    "k1",
+    "k2",
+    "k3",
+    "k4",
+    "fixed2",
+    "free_text"
+  ],
+  "counters": {
+    "any13": "a run of>=13 equal outputs wholly in25..49, excluding shared opening",
+    "bursts": "all maximal ! runs in25..49, flanked by>=1 equal tick; the shared opening may supply the left flank; right-censored ! runs excluded",
+    "calibration": "one independent uniform common-letter probe at an independently selected tick25..49 per pair. Exact guarded next-tick probability m/A, success independently physically emitted from supplied states. Report exact intervals within(m,A) strata, without expecting all95% intervals to cover simultaneously",
+    "exact_mask": "all49 ticks equal the specified24=4!4=4!13= mask; no shifting",
+    "probability_intervals": "two-sided95% Clopper-Pearson per cell, plus separately by language; no simultaneous coverage claim",
+    "return13": "supplement: run>=13 after the first output inequality in25..49; no first divergence implies false",
+    "support": "after24,25,28,29,32,33,36,37,49 inputs; all49 per-tick support bounds and exact equality and register influence checked"
+  },
+  "created_utc": "2026-10-29T21:54:27.277118+00:00",
+  "deck": "N83; published295/304 TC8 actions and temporary exclusion, no alternative fitted key; TC109 two-class base m16 level3 c=.015673386. Read-only published encoder imports; published TC109 makeKey function extracted unchanged with its unused base fields omitted; equality to full published factory checked8 times in each worker run.",
+  "excluded": "No reads/writes of running steps291/309/316/322/326 or lane4 step328 paths; no scratch/private fixture, historical answers, fitting, game/login/contact/external post/process intervention/settings/power logs. Shared ledgers/maps remain lane1-owned.",
+  "inputs": [
+    {
+      "path": "results/lf_family_joint_card_20261029/encoders.cjs",
+      "sha256": "cf16c7a92c89c8e86b96dca7be41d82055e577c123d58fe14de264a3e262f9f7"
+    },
+    {
+      "path": "results/marathon18_late_resync_20261029/encoders.cjs",
+      "sha256": "0dc92d14014a7af9fca18ddb41d4eef5f3030c155eea834ed1d31cc915173880"
+    },
+    {
+      "path": "results/marathon18_late_resync_20261029/tc109.cjs",
+      "sha256": "f06c6ec2ef93f2f4e5c4788f8788d78060a91d8e165e7c0dad0c55c6371b9937"
+    },
+    {
+      "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+      "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+    },
+    {
+      "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+      "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+    },
+    {
+      "path": "results/sparse_delay_chart_20261029/encoders.cjs",
+      "sha256": "1139ca6bdd2f6dbaa0c7a41c79710f96721d739921fa2eaf71752da4a7ecce0d"
+    },
+    {
+      "path": "scripts/family_discrimination_20261027.cjs",
+      "sha256": "44752a06433f5fe13396b56515a369e19bf9ab5a4eae642348220de9cf983457"
+    },
+    {
+      "path": "scripts/mixing_dial_flatness_20261029.cjs",
+      "sha256": "e824493c5b4481c2fc9edc26c53ac6d5c79afb4fc100bc57ee8b99050d7d387e"
+    }
+  ],
+  "main": {
+    "budget_forecast_seconds": 889.375,
+    "matched": "Each replicate independently samples one source window and one key, shared over7 cells and3 readers. Cell edit draws separately tagged; cells/readers dependent within a replicate.",
+    "minimum_pairs_rule": "fixed20000, no sequential early acceptance; a time-limit interruption remains incomplete, not reselected n",
+    "namespace": 327100000,
+    "pairs_per_cell": 20000,
+    "replicates": 20000,
+    "total_pairs": 420000
+  },
+  "max_awake_seconds": 12600,
+  "measurement_controls": "Artificial altered-ciphertext mask plant is exact24=4!4=4!13=; break tick41, which destroys exact mask and postopening13-run. Verify bursts[4,4] in plant. These are counter controls, not physical cipher examples.",
+  "owned_paths": [
+    "results/reader_window_bursts_20261029/",
+    "notes/READER_WINDOW_BURSTS_20261029.md",
+    "notes/pending/step327_IDEAS_ROWS.md"
+  ],
+  "pilot": {
+    "binding_rule": "two-sided Fisher test for length4 versus all other burst lengths LF4 versus LF3 and K0, each p<.01; requested burst-level test, not a calibrated pair-level independence test",
+    "namespace": 327000000,
+    "observed": {
+      "K0": {
+        "table": [
+          [
+            120,
+            531
+          ],
+          [
+            51,
+            981
+          ]
+        ],
+        "two_sided_fisher_p": 2.2199945752172923e-18
+      },
+      "LF3": {
+        "table": [
+          [
+            120,
+            531
+          ],
+          [
+            98,
+            688
+          ]
+        ],
+        "two_sided_fisher_p": 0.001896087944014096
+      }
+    },
+    "pairs_per_cell": 64,
+    "passed": true,
+    "power_pool": "all complete equal-flanked output inequality bursts from k1..k4; excluded k0, fixed2 and free_text"
+  },
+  "readers": [
+    "LF4",
+    "LF3",
+    "K0"
+  ],
+  "rehearsal": "REHEARSAL.json, real aggregate and Eye finalizers exercised on serialized pilot/synthetic control data before this seal",
+  "research_stop_utc": "2026-10-30T01:01:39Z",
+  "source": {
+    "books": [
+      {
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+        "book": 1400,
+        "bytes": 1058204,
+        "language": "en",
+        "normalized_length": 951726,
+        "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+        "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+      },
+      {
+        "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ\u00c4\u00d6\u00c5 ",
+        "book": 11940,
+        "bytes": 691477,
+        "language": "fi",
+        "normalized_length": 601601,
+        "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+        "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+      }
+    ],
+    "edits": "k uniform distinct sites without replacement among25..49; uniform different replacement from full27/30-character alphabet, including space. Fixed2 uses25,33; free_text replaces25..49 with independent same-book natural25-character window, no forced difference or rejection. Inputs selected without ciphertext inspection.",
+    "language": "iid mixture is implemented as a fixed balanced EN/FI schedule, 10000 each in main; independent sampled natural49-character windows, same source and key matched across readers/cells. Exact binomial intervals are common-mixture reference intervals; per-language exact intervals will also be reported. Fixed two-book prior limits generalization.",
+    "normalization": "strip Gutenberg START/END header/footer if present; uppercase, retain A-Z for EN or A-Z\u00c4\u00d6\u00c5 for FI, collapse all other runs to a space; trim.",
+    "opening": "ticks1..24 shared exactly; natural continuation25..49 shared except selected sites; no conditioning on a first fork at25 in free-position cells"
+  },
+  "stage4": {
+    "fingerprint": "best aggregate reader exceeds next-best by>=20; list all pairwise ratios and individual pairs, no tuning after read",
+    "input": "data/derived/messages.json, one byte read only after main sealed; values[1:] exclude c0, original order, no offset search",
+    "likelihood": "product of frozen categorical burst probabilities per pair and over all unique pairs, computed in log space; pairwise reader ratios. Dependence among bursts/pairs, unequal window lengths and source/edit-prior mismatch make these descriptive composite likelihood ratios, not calibrated Bayes factors. No fitted mixture weights.",
+    "pairs": [
+      {
+        "i": 0,
+        "j": 1,
+        "opening": 24,
+        "pair": "east1/west1"
+      },
+      {
+        "i": 0,
+        "j": 2,
+        "opening": 24,
+        "pair": "east1/east2"
+      },
+      {
+        "i": 1,
+        "j": 2,
+        "opening": 24,
+        "pair": "west1/east2"
+      },
+      {
+        "i": 3,
+        "j": 4,
+        "opening": 5,
+        "pair": "west2/east3"
+      },
+      {
+        "i": 3,
+        "j": 5,
+        "opening": 5,
+        "pair": "west2/west3"
+      },
+      {
+        "i": 3,
+        "j": 6,
+        "opening": 5,
+        "pair": "west2/east4"
+      },
+      {
+        "i": 3,
+        "j": 7,
+        "opening": 5,
+        "pair": "west2/west4"
+      },
+      {
+        "i": 3,
+        "j": 8,
+        "opening": 5,
+        "pair": "west2/east5"
+      },
+      {
+        "i": 4,
+        "j": 5,
+        "opening": 5,
+        "pair": "east3/west3"
+      },
+      {
+        "i": 4,
+        "j": 6,
+        "opening": 9,
+        "pair": "east3/east4"
+      },
+      {
+        "i": 4,
+        "j": 7,
+        "opening": 9,
+        "pair": "east3/west4"
+      },
+      {
+        "i": 4,
+        "j": 8,
+        "opening": 9,
+        "pair": "east3/east5"
+      },
+      {
+        "i": 5,
+        "j": 6,
+        "opening": 5,
+        "pair": "west3/east4"
+      },
+      {
+        "i": 5,
+        "j": 7,
+        "opening": 5,
+        "pair": "west3/west4"
+      },
+      {
+        "i": 5,
+        "j": 8,
+        "opening": 5,
+        "pair": "west3/east5"
+      },
+      {
+        "i": 6,
+        "j": 7,
+        "opening": 20,
+        "pair": "east4/west4"
+      },
+      {
+        "i": 6,
+        "j": 8,
+        "opening": 20,
+        "pair": "east4/east5"
+      },
+      {
+        "i": 7,
+        "j": 8,
+        "opening": 20,
+        "pair": "west4/east5"
+      }
+    ],
+    "prior_exposure": "All-nine opening geometry, named isolated disagreements and E1/W1 mask are published and supplied in assignment. This is reused-data descriptive comparison, not an unexamined prediction or held-out validation. No Eye plaintext or key inference.",
+    "spectra": "Stage3 k1..k4 pooled complete-burst counts, equal pair counts per k; excludes fixed2 and free_text. Categorical bins1..24,>=25; Jeffreys additive .5 per bin, frozen now.",
+    "window": "For each declared pair use full aligned overlap; exclude shared opening from counts but retain its final equality as left flank. Stop immediately after last aligned equality following opening (first all-later-unequal tick excluded); if none, empty. If last aligned tick equals, use through aligned end. No tunable suffix or minimum-run cutoff."
+  },
+  "start_utc": "2026-10-29T21:46:39Z",
+  "step": 327,
+  "subagents": 0,
+  "theory_predictions": {
+    "k0": "P(mask)=0, P(any13)=1, P(return13)=0, no inequality bursts",
+    "natural_probability": "exact finite source/key/state kernel in THEORY.md; N83 unconditional mask/any13/burst probabilities estimated by Monte Carlo, no tractable numerical analytic natural-source prediction asserted",
+    "per_tick": "exact guarded l=j; numeric rational m/A at each uniform-letter probe; all actual ticks compared to independent deck-coordinate predicate",
+    "reader_influence": "isolated substitution raw-reader effect length4/3/1 unless window-censored; overlap/cancellation governed by modular convolution; not an output-burst guarantee",
+    "support": "after k substitutions <=min(83,32k), common ticks preserve support size; no scalar support-only equality law"
+  },
+  "tier": 1,
+  "verdicts": {
+    "MASK_EXPLAINED": "LF4 k2 free mask rate>=.001 OR fixed2>=.01, and in the qualifying setting each LF3/K0 rate is at least10x lower; use empirical point-rate rule, report intervals and free_text separately",
+    "NOT_EXPLAINED": "mask criterion not met; not exclusion of all keys/sources or a recovery-gate result",
+    "READER_FINGERPRINT": "stage4 descriptive aggregate best/next>=20; qualified as composite, prior-conditional descriptive score"
+  },
+  "workers": 1
+}
