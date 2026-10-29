@@ -1,0 +1,214 @@
+{
+  "comparison_numeric_values": 32169,
+  "nonzero_rounding_differences": 113,
+  "max_absolute_difference": 3.0127011996228248e-12,
+  "max_difference_path": "22/C6",
+  "paired": {
+    "n": 48,
+    "complete": 48,
+    "missing": 0,
+    "positive": 24,
+    "negative": 24,
+    "ties": 0,
+    "mean_difference": 0.0009394454345057866,
+    "median_difference": -0.002108914844763915,
+    "p": 0.5572832513567434,
+    "numerator": 156861290196878,
+    "denominator": 281474976710656,
+    "attainable_raw_floor": 3.552713678800501e-15,
+    "test": "one-sided exact paired sign test, TB3 E8 minus arm E8; ties removed at fixed1e-12 tolerance; binomial(positive+negative,.5) inclusive upper tail",
+    "differences_toward_eye": [
+      -0.013477088948787075,
+      -0.09722222222222221,
+      0.10983981693363848,
+      0.3990973565441651,
+      0.11946729338033688,
+      0.1588319088319088,
+      0.26388888888888884,
+      0.20376788411979024,
+      -0.13000000000000003,
+      -0.11884753901560624,
+      0.1367567567567568,
+      0.1531531531531532,
+      0.07549019607843133,
+      -0.12136752136752138,
+      0.02460360852925092,
+      0.20444444444444443,
+      -0.4108527131782946,
+      -0.06308962264150941,
+      -0.03128103277060573,
+      -0.16869565217391308,
+      -0.42567567567567566,
+      0.11063627730294401,
+      -0.07500000000000001,
+      0.18571428571428572,
+      -0.0765503875968992,
+      0.3574712643678161,
+      0.049422799422799424,
+      -0.027631578947368396,
+      -0.28479262672811057,
+      -0.03116710875331563,
+      -0.21904761904761907,
+      -0.15187165775401068,
+      -0.02395833333333336,
+      0.02426916712631,
+      0.24640804597701155,
+      -0.21541950113378683,
+      0.0802436440677966,
+      -0.2616666666666666,
+      -0.062127659574468086,
+      -0.10812390414962003,
+      -0.08211143695014667,
+      0.2260061919504644,
+      0.026736566186107452,
+      0.009259259259259245,
+      -0.39497716894977175,
+      0.047368421052631504,
+      0.13938618925831203,
+      0.28778467908902694
+    ]
+  },
+  "criteria": {
+    "pass_binding": false,
+    "criteria": {
+      "floor passages": true,
+      "floor extras": true,
+      "floor max_offsets": true,
+      "floor closures": true,
+      "floor noncommuting": true,
+      "floor triangle_agreements": true,
+      "zero adjacent doubles": true,
+      "S2 interval contains66": true,
+      "median b>=110.904": true,
+      "mean E8 decrease>0": true,
+      "sign p<.01": false
+    },
+    "reasons": [
+      "sign p<.01"
+    ]
+  },
+  "variance": {
+    "orientation": "SG4 minus TB3",
+    "sample_variance": {
+      "E8": 0.03640899370236199,
+      "S2": 357.41843971631204
+    }
+  },
+  "proxy_variance": {
+    "E8": 0.03963849392138457,
+    "S2": 243.47479838709677,
+    "sample_n": 32,
+    "orientation": "GX-S0 minus TB3-S0"
+  },
+  "arms": {
+    "SG4": {
+      "floors": {
+        "passages": [
+          44,
+          44
+        ],
+        "extras": [
+          46,
+          46
+        ],
+        "max_offsets": [
+          46,
+          46
+        ],
+        "closures": [
+          44,
+          44
+        ],
+        "noncommuting": [
+          46,
+          46
+        ],
+        "triangle_agreements": [
+          19,
+          19
+        ]
+      },
+      "closure_status": {
+        "AT_LEAST": 44,
+        "EXACT": 4
+      },
+      "doubles": 0,
+      "S2": {
+        "n": 48,
+        "missing": 0,
+        "infinite": 0,
+        "median": 59.0,
+        "central95": [
+          30,
+          109
+        ],
+        "ranks": [
+          2,
+          47
+        ],
+        "eye": 66,
+        "inside": true
+      },
+      "b": 267.42922374429224,
+      "E8": 0.4207482993197279,
+      "card_v3": true,
+      "cohort_v5": false,
+      "onset": 2
+    },
+    "TB3": {
+      "floors": {
+        "passages": [
+          46,
+          46
+        ],
+        "extras": [
+          47,
+          47
+        ],
+        "max_offsets": [
+          48,
+          48
+        ],
+        "closures": [
+          46,
+          46
+        ],
+        "noncommuting": [
+          45,
+          45
+        ],
+        "triangle_agreements": [
+          31,
+          31
+        ]
+      },
+      "closure_status": {
+        "AT_LEAST": 46,
+        "EXACT": 2
+      },
+      "doubles": 0,
+      "S2": {
+        "n": 48,
+        "missing": 0,
+        "infinite": 0,
+        "median": 31.0,
+        "central95": [
+          18,
+          93
+        ],
+        "ranks": [
+          2,
+          47
+        ],
+        "eye": 66,
+        "inside": true
+      },
+      "b": 175.33333333333334,
+      "E8": 0.45285087719298245,
+      "card_v3": true,
+      "cohort_v5": false,
+      "onset": 3
+    }
+  },
+  "clean_reaggregation": "byte-identical"
+}

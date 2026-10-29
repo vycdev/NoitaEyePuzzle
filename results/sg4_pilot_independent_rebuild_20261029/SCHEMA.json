@@ -1,0 +1,3328 @@
+{
+  "PILOT": {
+    "status": "str",
+    "n": "int",
+    "cells": {
+      "SG4": {
+        "n": "int",
+        "maximum_run": "int",
+        "counts": {
+          "corner": "int",
+          "triple": "int",
+          "onset_corner": "int",
+          "onset_exact": "int"
+        },
+        "card": {
+          "n": "int",
+          "scalars": {
+            "flatness": {
+              "central95": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "central50": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "median": "float",
+              "eye": "float",
+              "pass": "bool",
+              "le": "int",
+              "ge": "int"
+            },
+            "b": {
+              "central95": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "central50": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "median": "float",
+              "eye": "float",
+              "pass": "bool",
+              "le": "int",
+              "ge": "int"
+            },
+            "bc": {
+              "central95": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "central50": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "median": "float",
+              "eye": "float",
+              "pass": "bool",
+              "le": "int",
+              "ge": "int"
+            },
+            "T_b": {
+              "central95": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "central50": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "median": "float",
+              "eye": "float",
+              "pass": "bool",
+              "le": "int",
+              "ge": "int"
+            },
+            "T_bc": {
+              "central95": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "central50": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "median": "float",
+              "eye": "float",
+              "pass": "bool",
+              "le": "int",
+              "ge": "int"
+            },
+            "EW_b": {
+              "central95": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "central50": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "median": "float",
+              "eye": "float",
+              "pass": "bool",
+              "le": "int",
+              "ge": "int"
+            }
+          },
+          "structure": {
+            "passages": {
+              "hits": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "required": "int",
+              "pass": "bool"
+            },
+            "extras": {
+              "hits": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "required": "int",
+              "pass": "bool"
+            },
+            "max_offsets": {
+              "hits": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "required": "int",
+              "pass": "bool"
+            },
+            "closures": {
+              "hits": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "required": "int",
+              "pass": "bool"
+            },
+            "noncommuting": {
+              "hits": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "required": "int",
+              "pass": "bool"
+            },
+            "triangle_agreements": {
+              "hits": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "required": "int",
+              "pass": "bool"
+            }
+          },
+          "joint": {
+            "array_elements": [
+              "int"
+            ]
+          },
+          "doubles": "int",
+          "failed": {
+            "array_elements": []
+          },
+          "pass": "bool"
+        },
+        "S2": {
+          "n": "int",
+          "missing": "int",
+          "infinite": "int",
+          "median": "float",
+          "central95": {
+            "array_elements": [
+              "int"
+            ]
+          },
+          "ranks": {
+            "array_elements": [
+              "int"
+            ]
+          },
+          "eye": "int",
+          "inside": "bool"
+        },
+        "E8": {
+          "n": "int",
+          "missing": "int",
+          "infinite": "int",
+          "median": "float",
+          "central95": {
+            "array_elements": [
+              "float"
+            ]
+          },
+          "ranks": {
+            "array_elements": [
+              "int"
+            ]
+          },
+          "eye": "float",
+          "inside": "bool"
+        },
+        "E8_exact": {
+          "n": "int",
+          "missing": "int",
+          "infinite": "int",
+          "median": "float",
+          "central95": {
+            "array_elements": [
+              "float"
+            ]
+          },
+          "ranks": {
+            "array_elements": [
+              "int"
+            ]
+          },
+          "eye": "float",
+          "inside": "bool"
+        },
+        "C6": {
+          "n": "int",
+          "missing": "int",
+          "infinite": "int",
+          "median": "float",
+          "central95": {
+            "array_elements": [
+              "float"
+            ]
+          },
+          "ranks": {
+            "array_elements": [
+              "int"
+            ]
+          },
+          "eye": "float",
+          "inside": "bool"
+        },
+        "marginals155": {
+          "F_early": {
+            "n": "int",
+            "missing": "int",
+            "infinite": "int",
+            "median": "float",
+            "central95": {
+              "array_elements": [
+                "float"
+              ]
+            },
+            "ranks": {
+              "array_elements": [
+                "int"
+              ]
+            },
+            "eye": "float",
+            "inside": "bool"
+          },
+          "F_late": {
+            "n": "int",
+            "missing": "int",
+            "infinite": "int",
+            "median": "float",
+            "central95": {
+              "array_elements": [
+                "float"
+              ]
+            },
+            "ranks": {
+              "array_elements": [
+                "int"
+              ]
+            },
+            "eye": "float",
+            "inside": "bool"
+          },
+          "log_rate_slope": {
+            "n": "int",
+            "missing": "int",
+            "infinite": "int",
+            "median": "float",
+            "central95": {
+              "array_elements": [
+                "float"
+              ]
+            },
+            "ranks": {
+              "array_elements": [
+                "int"
+              ]
+            },
+            "eye": "float",
+            "inside": "bool"
+          },
+          "R_early_over_R_flat": {
+            "n": "int",
+            "missing": "int",
+            "infinite": "int",
+            "median": "float",
+            "central95": {
+              "array_elements": [
+                "float"
+              ]
+            },
+            "ranks": {
+              "array_elements": [
+                "int"
+              ]
+            },
+            "eye": "float",
+            "inside": "bool"
+          }
+        },
+        "structure_pass": "bool",
+        "JOINT": "bool",
+        "card_v3": "bool",
+        "current_card_primary": "bool",
+        "provisional_cohort_v5": "bool",
+        "pooled_counts": {
+          "array_elements": [
+            "int"
+          ]
+        },
+        "pooled_opportunities": {
+          "array_elements": [
+            "int"
+          ]
+        },
+        "pooled_rates": {
+          "array_elements": [
+            "float"
+          ]
+        },
+        "runs64": {
+          "full": {
+            "statistics": {
+              "Lmax": {
+                "n": "int",
+                "missing": "int",
+                "infinite": "int",
+                "median": "float",
+                "central95": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "ranks": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "eye": "int",
+                "inside": "bool"
+              },
+              "N4": {
+                "n": "int",
+                "missing": "int",
+                "infinite": "int",
+                "median": "float",
+                "central95": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "ranks": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "eye": "int",
+                "inside": "bool"
+              },
+              "N8": {
+                "n": "int",
+                "missing": "int",
+                "infinite": "int",
+                "median": "float",
+                "central95": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "ranks": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "eye": "int",
+                "inside": "bool"
+              },
+              "RF": {
+                "n": "int",
+                "missing": "int",
+                "infinite": "int",
+                "median": "float",
+                "central95": {
+                  "array_elements": [
+                    "float"
+                  ]
+                },
+                "ranks": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "eye": "float",
+                "inside": "bool"
+              }
+            },
+            "run13": "int"
+          },
+          "without_E1_W1": {
+            "statistics": {
+              "Lmax": {
+                "n": "int",
+                "missing": "int",
+                "infinite": "int",
+                "median": "float",
+                "central95": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "ranks": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "eye": "int",
+                "inside": "bool"
+              },
+              "N4": {
+                "n": "int",
+                "missing": "int",
+                "infinite": "int",
+                "median": "float",
+                "central95": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "ranks": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "eye": "int",
+                "inside": "bool"
+              },
+              "N8": {
+                "n": "int",
+                "missing": "int",
+                "infinite": "int",
+                "median": "float",
+                "central95": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "ranks": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "eye": "int",
+                "inside": "bool"
+              },
+              "RF": {
+                "n": "int",
+                "missing": "int",
+                "infinite": "int",
+                "median": "float",
+                "central95": {
+                  "array_elements": [
+                    "float"
+                  ]
+                },
+                "ranks": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "eye": "float",
+                "inside": "bool"
+              }
+            },
+            "run13": "int"
+          }
+        },
+        "D66": {
+          "n": "int",
+          "missing": "int",
+          "infinite": "int",
+          "median": "float",
+          "central95": {
+            "array_elements": [
+              "float"
+            ]
+          },
+          "ranks": {
+            "array_elements": [
+              "int"
+            ]
+          },
+          "eye": "float",
+          "inside": "bool"
+        },
+        "onset_D66": "int",
+        "per_language": {
+          "en": {
+            "n": "int",
+            "maximum_run": "int",
+            "counts": {
+              "corner": "int",
+              "triple": "int",
+              "onset_corner": "int",
+              "onset_exact": "int"
+            },
+            "card": {
+              "n": "int",
+              "scalars": {
+                "flatness": {
+                  "central95": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "central50": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "median": "float",
+                  "eye": "float",
+                  "pass": "bool",
+                  "le": "int",
+                  "ge": "int"
+                },
+                "b": {
+                  "central95": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "central50": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "median": "float",
+                  "eye": "float",
+                  "pass": "bool",
+                  "le": "int",
+                  "ge": "int"
+                },
+                "bc": {
+                  "central95": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "central50": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "median": "float",
+                  "eye": "float",
+                  "pass": "bool",
+                  "le": "int",
+                  "ge": "int"
+                },
+                "T_b": {
+                  "central95": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "central50": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "median": "float",
+                  "eye": "float",
+                  "pass": "bool",
+                  "le": "int",
+                  "ge": "int"
+                },
+                "T_bc": {
+                  "central95": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "central50": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "median": "float",
+                  "eye": "float",
+                  "pass": "bool",
+                  "le": "int",
+                  "ge": "int"
+                },
+                "EW_b": {
+                  "central95": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "central50": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "median": "float",
+                  "eye": "float",
+                  "pass": "bool",
+                  "le": "int",
+                  "ge": "int"
+                }
+              },
+              "structure": {
+                "passages": {
+                  "hits": {
+                    "array_elements": [
+                      "int"
+                    ]
+                  },
+                  "required": "int",
+                  "pass": "bool"
+                },
+                "extras": {
+                  "hits": {
+                    "array_elements": [
+                      "int"
+                    ]
+                  },
+                  "required": "int",
+                  "pass": "bool"
+                },
+                "max_offsets": {
+                  "hits": {
+                    "array_elements": [
+                      "int"
+                    ]
+                  },
+                  "required": "int",
+                  "pass": "bool"
+                },
+                "closures": {
+                  "hits": {
+                    "array_elements": [
+                      "int"
+                    ]
+                  },
+                  "required": "int",
+                  "pass": "bool"
+                },
+                "noncommuting": {
+                  "hits": {
+                    "array_elements": [
+                      "int"
+                    ]
+                  },
+                  "required": "int",
+                  "pass": "bool"
+                },
+                "triangle_agreements": {
+                  "hits": {
+                    "array_elements": [
+                      "int"
+                    ]
+                  },
+                  "required": "int",
+                  "pass": "bool"
+                }
+              },
+              "joint": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "doubles": "int",
+              "failed": {
+                "array_elements": [
+                  "str"
+                ]
+              },
+              "pass": "bool"
+            },
+            "S2": {
+              "n": "int",
+              "missing": "int",
+              "infinite": "int",
+              "median": "float",
+              "central95": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "ranks": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "eye": "int",
+              "inside": "bool"
+            },
+            "E8": {
+              "n": "int",
+              "missing": "int",
+              "infinite": "int",
+              "median": "float",
+              "central95": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "ranks": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "eye": "float",
+              "inside": "bool"
+            },
+            "E8_exact": {
+              "n": "int",
+              "missing": "int",
+              "infinite": "int",
+              "median": "float",
+              "central95": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "ranks": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "eye": "float",
+              "inside": "bool"
+            },
+            "C6": {
+              "n": "int",
+              "missing": "int",
+              "infinite": "int",
+              "median": "float",
+              "central95": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "ranks": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "eye": "float",
+              "inside": "bool"
+            },
+            "marginals155": {
+              "F_early": {
+                "n": "int",
+                "missing": "int",
+                "infinite": "int",
+                "median": "float",
+                "central95": {
+                  "array_elements": [
+                    "float"
+                  ]
+                },
+                "ranks": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "eye": "float",
+                "inside": "bool"
+              },
+              "F_late": {
+                "n": "int",
+                "missing": "int",
+                "infinite": "int",
+                "median": "float",
+                "central95": {
+                  "array_elements": [
+                    "float"
+                  ]
+                },
+                "ranks": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "eye": "float",
+                "inside": "bool"
+              },
+              "log_rate_slope": {
+                "n": "int",
+                "missing": "int",
+                "infinite": "int",
+                "median": "float",
+                "central95": {
+                  "array_elements": [
+                    "float"
+                  ]
+                },
+                "ranks": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "eye": "float",
+                "inside": "bool"
+              },
+              "R_early_over_R_flat": {
+                "n": "int",
+                "missing": "int",
+                "infinite": "int",
+                "median": "float",
+                "central95": {
+                  "array_elements": [
+                    "float"
+                  ]
+                },
+                "ranks": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "eye": "float",
+                "inside": "bool"
+              }
+            },
+            "structure_pass": "bool",
+            "JOINT": "bool",
+            "card_v3": "bool",
+            "current_card_primary": "bool",
+            "provisional_cohort_v5": "bool",
+            "pooled_counts": {
+              "array_elements": [
+                "int"
+              ]
+            },
+            "pooled_opportunities": {
+              "array_elements": [
+                "int"
+              ]
+            },
+            "pooled_rates": {
+              "array_elements": [
+                "float"
+              ]
+            },
+            "runs64": {
+              "full": {
+                "statistics": {
+                  "Lmax": {
+                    "n": "int",
+                    "missing": "int",
+                    "infinite": "int",
+                    "median": "float",
+                    "central95": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "ranks": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "eye": "int",
+                    "inside": "bool"
+                  },
+                  "N4": {
+                    "n": "int",
+                    "missing": "int",
+                    "infinite": "int",
+                    "median": "float",
+                    "central95": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "ranks": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "eye": "int",
+                    "inside": "bool"
+                  },
+                  "N8": {
+                    "n": "int",
+                    "missing": "int",
+                    "infinite": "int",
+                    "median": "float",
+                    "central95": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "ranks": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "eye": "int",
+                    "inside": "bool"
+                  },
+                  "RF": {
+                    "n": "int",
+                    "missing": "int",
+                    "infinite": "int",
+                    "median": "float",
+                    "central95": {
+                      "array_elements": [
+                        "float"
+                      ]
+                    },
+                    "ranks": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "eye": "float",
+                    "inside": "bool"
+                  }
+                },
+                "run13": "int"
+              },
+              "without_E1_W1": {
+                "statistics": {
+                  "Lmax": {
+                    "n": "int",
+                    "missing": "int",
+                    "infinite": "int",
+                    "median": "float",
+                    "central95": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "ranks": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "eye": "int",
+                    "inside": "bool"
+                  },
+                  "N4": {
+                    "n": "int",
+                    "missing": "int",
+                    "infinite": "int",
+                    "median": "float",
+                    "central95": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "ranks": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "eye": "int",
+                    "inside": "bool"
+                  },
+                  "N8": {
+                    "n": "int",
+                    "missing": "int",
+                    "infinite": "int",
+                    "median": "float",
+                    "central95": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "ranks": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "eye": "int",
+                    "inside": "bool"
+                  },
+                  "RF": {
+                    "n": "int",
+                    "missing": "int",
+                    "infinite": "int",
+                    "median": "float",
+                    "central95": {
+                      "array_elements": [
+                        "float"
+                      ]
+                    },
+                    "ranks": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "eye": "float",
+                    "inside": "bool"
+                  }
+                },
+                "run13": "int"
+              }
+            },
+            "D66": {
+              "n": "int",
+              "missing": "int",
+              "infinite": "int",
+              "median": "float",
+              "central95": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "ranks": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "eye": "float",
+              "inside": "bool"
+            },
+            "onset_D66": "int"
+          },
+          "fi": {
+            "n": "int",
+            "maximum_run": "int",
+            "counts": {
+              "corner": "int",
+              "triple": "int",
+              "onset_corner": "int",
+              "onset_exact": "int"
+            },
+            "card": {
+              "n": "int",
+              "scalars": {
+                "flatness": {
+                  "central95": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "central50": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "median": "float",
+                  "eye": "float",
+                  "pass": "bool",
+                  "le": "int",
+                  "ge": "int"
+                },
+                "b": {
+                  "central95": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "central50": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "median": "float",
+                  "eye": "float",
+                  "pass": "bool",
+                  "le": "int",
+                  "ge": "int"
+                },
+                "bc": {
+                  "central95": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "central50": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "median": "float",
+                  "eye": "float",
+                  "pass": "bool",
+                  "le": "int",
+                  "ge": "int"
+                },
+                "T_b": {
+                  "central95": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "central50": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "median": "float",
+                  "eye": "float",
+                  "pass": "bool",
+                  "le": "int",
+                  "ge": "int"
+                },
+                "T_bc": {
+                  "central95": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "central50": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "median": "float",
+                  "eye": "float",
+                  "pass": "bool",
+                  "le": "int",
+                  "ge": "int"
+                },
+                "EW_b": {
+                  "central95": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "central50": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "median": "float",
+                  "eye": "float",
+                  "pass": "bool",
+                  "le": "int",
+                  "ge": "int"
+                }
+              },
+              "structure": {
+                "passages": {
+                  "hits": {
+                    "array_elements": [
+                      "int"
+                    ]
+                  },
+                  "required": "int",
+                  "pass": "bool"
+                },
+                "extras": {
+                  "hits": {
+                    "array_elements": [
+                      "int"
+                    ]
+                  },
+                  "required": "int",
+                  "pass": "bool"
+                },
+                "max_offsets": {
+                  "hits": {
+                    "array_elements": [
+                      "int"
+                    ]
+                  },
+                  "required": "int",
+                  "pass": "bool"
+                },
+                "closures": {
+                  "hits": {
+                    "array_elements": [
+                      "int"
+                    ]
+                  },
+                  "required": "int",
+                  "pass": "bool"
+                },
+                "noncommuting": {
+                  "hits": {
+                    "array_elements": [
+                      "int"
+                    ]
+                  },
+                  "required": "int",
+                  "pass": "bool"
+                },
+                "triangle_agreements": {
+                  "hits": {
+                    "array_elements": [
+                      "int"
+                    ]
+                  },
+                  "required": "int",
+                  "pass": "bool"
+                }
+              },
+              "joint": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "doubles": "int",
+              "failed": {
+                "array_elements": []
+              },
+              "pass": "bool"
+            },
+            "S2": {
+              "n": "int",
+              "missing": "int",
+              "infinite": "int",
+              "median": "float",
+              "central95": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "ranks": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "eye": "int",
+              "inside": "bool"
+            },
+            "E8": {
+              "n": "int",
+              "missing": "int",
+              "infinite": "int",
+              "median": "float",
+              "central95": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "ranks": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "eye": "float",
+              "inside": "bool"
+            },
+            "E8_exact": {
+              "n": "int",
+              "missing": "int",
+              "infinite": "int",
+              "median": "float",
+              "central95": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "ranks": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "eye": "float",
+              "inside": "bool"
+            },
+            "C6": {
+              "n": "int",
+              "missing": "int",
+              "infinite": "int",
+              "median": "float",
+              "central95": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "ranks": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "eye": "float",
+              "inside": "bool"
+            },
+            "marginals155": {
+              "F_early": {
+                "n": "int",
+                "missing": "int",
+                "infinite": "int",
+                "median": "float",
+                "central95": {
+                  "array_elements": [
+                    "float"
+                  ]
+                },
+                "ranks": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "eye": "float",
+                "inside": "bool"
+              },
+              "F_late": {
+                "n": "int",
+                "missing": "int",
+                "infinite": "int",
+                "median": "float",
+                "central95": {
+                  "array_elements": [
+                    "float"
+                  ]
+                },
+                "ranks": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "eye": "float",
+                "inside": "bool"
+              },
+              "log_rate_slope": {
+                "n": "int",
+                "missing": "int",
+                "infinite": "int",
+                "median": "float",
+                "central95": {
+                  "array_elements": [
+                    "float"
+                  ]
+                },
+                "ranks": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "eye": "float",
+                "inside": "bool"
+              },
+              "R_early_over_R_flat": {
+                "n": "int",
+                "missing": "int",
+                "infinite": "int",
+                "median": "float",
+                "central95": {
+                  "array_elements": [
+                    "float"
+                  ]
+                },
+                "ranks": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "eye": "float",
+                "inside": "bool"
+              }
+            },
+            "structure_pass": "bool",
+            "JOINT": "bool",
+            "card_v3": "bool",
+            "current_card_primary": "bool",
+            "provisional_cohort_v5": "bool",
+            "pooled_counts": {
+              "array_elements": [
+                "int"
+              ]
+            },
+            "pooled_opportunities": {
+              "array_elements": [
+                "int"
+              ]
+            },
+            "pooled_rates": {
+              "array_elements": [
+                "float"
+              ]
+            },
+            "runs64": {
+              "full": {
+                "statistics": {
+                  "Lmax": {
+                    "n": "int",
+                    "missing": "int",
+                    "infinite": "int",
+                    "median": "float",
+                    "central95": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "ranks": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "eye": "int",
+                    "inside": "bool"
+                  },
+                  "N4": {
+                    "n": "int",
+                    "missing": "int",
+                    "infinite": "int",
+                    "median": "float",
+                    "central95": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "ranks": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "eye": "int",
+                    "inside": "bool"
+                  },
+                  "N8": {
+                    "n": "int",
+                    "missing": "int",
+                    "infinite": "int",
+                    "median": "float",
+                    "central95": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "ranks": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "eye": "int",
+                    "inside": "bool"
+                  },
+                  "RF": {
+                    "n": "int",
+                    "missing": "int",
+                    "infinite": "int",
+                    "median": "float",
+                    "central95": {
+                      "array_elements": [
+                        "float"
+                      ]
+                    },
+                    "ranks": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "eye": "float",
+                    "inside": "bool"
+                  }
+                },
+                "run13": "int"
+              },
+              "without_E1_W1": {
+                "statistics": {
+                  "Lmax": {
+                    "n": "int",
+                    "missing": "int",
+                    "infinite": "int",
+                    "median": "float",
+                    "central95": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "ranks": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "eye": "int",
+                    "inside": "bool"
+                  },
+                  "N4": {
+                    "n": "int",
+                    "missing": "int",
+                    "infinite": "int",
+                    "median": "float",
+                    "central95": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "ranks": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "eye": "int",
+                    "inside": "bool"
+                  },
+                  "N8": {
+                    "n": "int",
+                    "missing": "int",
+                    "infinite": "int",
+                    "median": "float",
+                    "central95": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "ranks": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "eye": "int",
+                    "inside": "bool"
+                  },
+                  "RF": {
+                    "n": "int",
+                    "missing": "int",
+                    "infinite": "int",
+                    "median": "float",
+                    "central95": {
+                      "array_elements": [
+                        "float"
+                      ]
+                    },
+                    "ranks": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "eye": "float",
+                    "inside": "bool"
+                  }
+                },
+                "run13": "int"
+              }
+            },
+            "D66": {
+              "n": "int",
+              "missing": "int",
+              "infinite": "int",
+              "median": "float",
+              "central95": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "ranks": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "eye": "float",
+              "inside": "bool"
+            },
+            "onset_D66": "int"
+          }
+        }
+      },
+      "TB3": {
+        "n": "int",
+        "maximum_run": "int",
+        "counts": {
+          "corner": "int",
+          "triple": "int",
+          "onset_corner": "int",
+          "onset_exact": "int"
+        },
+        "card": {
+          "n": "int",
+          "scalars": {
+            "flatness": {
+              "central95": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "central50": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "median": "float",
+              "eye": "float",
+              "pass": "bool",
+              "le": "int",
+              "ge": "int"
+            },
+            "b": {
+              "central95": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "central50": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "median": "float",
+              "eye": "float",
+              "pass": "bool",
+              "le": "int",
+              "ge": "int"
+            },
+            "bc": {
+              "central95": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "central50": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "median": "float",
+              "eye": "float",
+              "pass": "bool",
+              "le": "int",
+              "ge": "int"
+            },
+            "T_b": {
+              "central95": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "central50": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "median": "float",
+              "eye": "float",
+              "pass": "bool",
+              "le": "int",
+              "ge": "int"
+            },
+            "T_bc": {
+              "central95": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "central50": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "median": "float",
+              "eye": "float",
+              "pass": "bool",
+              "le": "int",
+              "ge": "int"
+            },
+            "EW_b": {
+              "central95": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "central50": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "median": "float",
+              "eye": "float",
+              "pass": "bool",
+              "le": "int",
+              "ge": "int"
+            }
+          },
+          "structure": {
+            "passages": {
+              "hits": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "required": "int",
+              "pass": "bool"
+            },
+            "extras": {
+              "hits": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "required": "int",
+              "pass": "bool"
+            },
+            "max_offsets": {
+              "hits": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "required": "int",
+              "pass": "bool"
+            },
+            "closures": {
+              "hits": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "required": "int",
+              "pass": "bool"
+            },
+            "noncommuting": {
+              "hits": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "required": "int",
+              "pass": "bool"
+            },
+            "triangle_agreements": {
+              "hits": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "required": "int",
+              "pass": "bool"
+            }
+          },
+          "joint": {
+            "array_elements": [
+              "int"
+            ]
+          },
+          "doubles": "int",
+          "failed": {
+            "array_elements": []
+          },
+          "pass": "bool"
+        },
+        "S2": {
+          "n": "int",
+          "missing": "int",
+          "infinite": "int",
+          "median": "float",
+          "central95": {
+            "array_elements": [
+              "int"
+            ]
+          },
+          "ranks": {
+            "array_elements": [
+              "int"
+            ]
+          },
+          "eye": "int",
+          "inside": "bool"
+        },
+        "E8": {
+          "n": "int",
+          "missing": "int",
+          "infinite": "int",
+          "median": "float",
+          "central95": {
+            "array_elements": [
+              "float"
+            ]
+          },
+          "ranks": {
+            "array_elements": [
+              "int"
+            ]
+          },
+          "eye": "float",
+          "inside": "bool"
+        },
+        "E8_exact": {
+          "n": "int",
+          "missing": "int",
+          "infinite": "int",
+          "median": "float",
+          "central95": {
+            "array_elements": [
+              "float"
+            ]
+          },
+          "ranks": {
+            "array_elements": [
+              "int"
+            ]
+          },
+          "eye": "float",
+          "inside": "bool"
+        },
+        "C6": {
+          "n": "int",
+          "missing": "int",
+          "infinite": "int",
+          "median": "float",
+          "central95": {
+            "array_elements": [
+              "float"
+            ]
+          },
+          "ranks": {
+            "array_elements": [
+              "int"
+            ]
+          },
+          "eye": "float",
+          "inside": "bool"
+        },
+        "marginals155": {
+          "F_early": {
+            "n": "int",
+            "missing": "int",
+            "infinite": "int",
+            "median": "float",
+            "central95": {
+              "array_elements": [
+                "float"
+              ]
+            },
+            "ranks": {
+              "array_elements": [
+                "int"
+              ]
+            },
+            "eye": "float",
+            "inside": "bool"
+          },
+          "F_late": {
+            "n": "int",
+            "missing": "int",
+            "infinite": "int",
+            "median": "float",
+            "central95": {
+              "array_elements": [
+                "float"
+              ]
+            },
+            "ranks": {
+              "array_elements": [
+                "int"
+              ]
+            },
+            "eye": "float",
+            "inside": "bool"
+          },
+          "log_rate_slope": {
+            "n": "int",
+            "missing": "int",
+            "infinite": "int",
+            "median": "float",
+            "central95": {
+              "array_elements": [
+                "float"
+              ]
+            },
+            "ranks": {
+              "array_elements": [
+                "int"
+              ]
+            },
+            "eye": "float",
+            "inside": "bool"
+          },
+          "R_early_over_R_flat": {
+            "n": "int",
+            "missing": "int",
+            "infinite": "int",
+            "median": "float",
+            "central95": {
+              "array_elements": [
+                "float"
+              ]
+            },
+            "ranks": {
+              "array_elements": [
+                "int"
+              ]
+            },
+            "eye": "float",
+            "inside": "bool"
+          }
+        },
+        "structure_pass": "bool",
+        "JOINT": "bool",
+        "card_v3": "bool",
+        "current_card_primary": "bool",
+        "provisional_cohort_v5": "bool",
+        "pooled_counts": {
+          "array_elements": [
+            "int"
+          ]
+        },
+        "pooled_opportunities": {
+          "array_elements": [
+            "int"
+          ]
+        },
+        "pooled_rates": {
+          "array_elements": [
+            "float"
+          ]
+        },
+        "runs64": {
+          "full": {
+            "statistics": {
+              "Lmax": {
+                "n": "int",
+                "missing": "int",
+                "infinite": "int",
+                "median": "float",
+                "central95": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "ranks": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "eye": "int",
+                "inside": "bool"
+              },
+              "N4": {
+                "n": "int",
+                "missing": "int",
+                "infinite": "int",
+                "median": "float",
+                "central95": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "ranks": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "eye": "int",
+                "inside": "bool"
+              },
+              "N8": {
+                "n": "int",
+                "missing": "int",
+                "infinite": "int",
+                "median": "float",
+                "central95": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "ranks": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "eye": "int",
+                "inside": "bool"
+              },
+              "RF": {
+                "n": "int",
+                "missing": "int",
+                "infinite": "int",
+                "median": "float",
+                "central95": {
+                  "array_elements": [
+                    "float"
+                  ]
+                },
+                "ranks": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "eye": "float",
+                "inside": "bool"
+              }
+            },
+            "run13": "int"
+          },
+          "without_E1_W1": {
+            "statistics": {
+              "Lmax": {
+                "n": "int",
+                "missing": "int",
+                "infinite": "int",
+                "median": "float",
+                "central95": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "ranks": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "eye": "int",
+                "inside": "bool"
+              },
+              "N4": {
+                "n": "int",
+                "missing": "int",
+                "infinite": "int",
+                "median": "float",
+                "central95": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "ranks": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "eye": "int",
+                "inside": "bool"
+              },
+              "N8": {
+                "n": "int",
+                "missing": "int",
+                "infinite": "int",
+                "median": "float",
+                "central95": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "ranks": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "eye": "int",
+                "inside": "bool"
+              },
+              "RF": {
+                "n": "int",
+                "missing": "int",
+                "infinite": "int",
+                "median": "float",
+                "central95": {
+                  "array_elements": [
+                    "float"
+                  ]
+                },
+                "ranks": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "eye": "float",
+                "inside": "bool"
+              }
+            },
+            "run13": "int"
+          }
+        },
+        "D66": {
+          "n": "int",
+          "missing": "int",
+          "infinite": "int",
+          "median": "float",
+          "central95": {
+            "array_elements": [
+              "float"
+            ]
+          },
+          "ranks": {
+            "array_elements": [
+              "int"
+            ]
+          },
+          "eye": "float",
+          "inside": "bool"
+        },
+        "onset_D66": "int",
+        "per_language": {
+          "en": {
+            "n": "int",
+            "maximum_run": "int",
+            "counts": {
+              "corner": "int",
+              "triple": "int",
+              "onset_corner": "int",
+              "onset_exact": "int"
+            },
+            "card": {
+              "n": "int",
+              "scalars": {
+                "flatness": {
+                  "central95": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "central50": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "median": "float",
+                  "eye": "float",
+                  "pass": "bool",
+                  "le": "int",
+                  "ge": "int"
+                },
+                "b": {
+                  "central95": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "central50": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "median": "float",
+                  "eye": "float",
+                  "pass": "bool",
+                  "le": "int",
+                  "ge": "int"
+                },
+                "bc": {
+                  "central95": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "central50": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "median": "float",
+                  "eye": "float",
+                  "pass": "bool",
+                  "le": "int",
+                  "ge": "int"
+                },
+                "T_b": {
+                  "central95": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "central50": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "median": "float",
+                  "eye": "float",
+                  "pass": "bool",
+                  "le": "int",
+                  "ge": "int"
+                },
+                "T_bc": {
+                  "central95": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "central50": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "median": "float",
+                  "eye": "float",
+                  "pass": "bool",
+                  "le": "int",
+                  "ge": "int"
+                },
+                "EW_b": {
+                  "central95": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "central50": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "median": "float",
+                  "eye": "float",
+                  "pass": "bool",
+                  "le": "int",
+                  "ge": "int"
+                }
+              },
+              "structure": {
+                "passages": {
+                  "hits": {
+                    "array_elements": [
+                      "int"
+                    ]
+                  },
+                  "required": "int",
+                  "pass": "bool"
+                },
+                "extras": {
+                  "hits": {
+                    "array_elements": [
+                      "int"
+                    ]
+                  },
+                  "required": "int",
+                  "pass": "bool"
+                },
+                "max_offsets": {
+                  "hits": {
+                    "array_elements": [
+                      "int"
+                    ]
+                  },
+                  "required": "int",
+                  "pass": "bool"
+                },
+                "closures": {
+                  "hits": {
+                    "array_elements": [
+                      "int"
+                    ]
+                  },
+                  "required": "int",
+                  "pass": "bool"
+                },
+                "noncommuting": {
+                  "hits": {
+                    "array_elements": [
+                      "int"
+                    ]
+                  },
+                  "required": "int",
+                  "pass": "bool"
+                },
+                "triangle_agreements": {
+                  "hits": {
+                    "array_elements": [
+                      "int"
+                    ]
+                  },
+                  "required": "int",
+                  "pass": "bool"
+                }
+              },
+              "joint": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "doubles": "int",
+              "failed": {
+                "array_elements": []
+              },
+              "pass": "bool"
+            },
+            "S2": {
+              "n": "int",
+              "missing": "int",
+              "infinite": "int",
+              "median": "float",
+              "central95": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "ranks": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "eye": "int",
+              "inside": "bool"
+            },
+            "E8": {
+              "n": "int",
+              "missing": "int",
+              "infinite": "int",
+              "median": "float",
+              "central95": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "ranks": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "eye": "float",
+              "inside": "bool"
+            },
+            "E8_exact": {
+              "n": "int",
+              "missing": "int",
+              "infinite": "int",
+              "median": "float",
+              "central95": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "ranks": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "eye": "float",
+              "inside": "bool"
+            },
+            "C6": {
+              "n": "int",
+              "missing": "int",
+              "infinite": "int",
+              "median": "float",
+              "central95": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "ranks": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "eye": "float",
+              "inside": "bool"
+            },
+            "marginals155": {
+              "F_early": {
+                "n": "int",
+                "missing": "int",
+                "infinite": "int",
+                "median": "float",
+                "central95": {
+                  "array_elements": [
+                    "float"
+                  ]
+                },
+                "ranks": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "eye": "float",
+                "inside": "bool"
+              },
+              "F_late": {
+                "n": "int",
+                "missing": "int",
+                "infinite": "int",
+                "median": "float",
+                "central95": {
+                  "array_elements": [
+                    "float"
+                  ]
+                },
+                "ranks": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "eye": "float",
+                "inside": "bool"
+              },
+              "log_rate_slope": {
+                "n": "int",
+                "missing": "int",
+                "infinite": "int",
+                "median": "float",
+                "central95": {
+                  "array_elements": [
+                    "float"
+                  ]
+                },
+                "ranks": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "eye": "float",
+                "inside": "bool"
+              },
+              "R_early_over_R_flat": {
+                "n": "int",
+                "missing": "int",
+                "infinite": "int",
+                "median": "float",
+                "central95": {
+                  "array_elements": [
+                    "float"
+                  ]
+                },
+                "ranks": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "eye": "float",
+                "inside": "bool"
+              }
+            },
+            "structure_pass": "bool",
+            "JOINT": "bool",
+            "card_v3": "bool",
+            "current_card_primary": "bool",
+            "provisional_cohort_v5": "bool",
+            "pooled_counts": {
+              "array_elements": [
+                "int"
+              ]
+            },
+            "pooled_opportunities": {
+              "array_elements": [
+                "int"
+              ]
+            },
+            "pooled_rates": {
+              "array_elements": [
+                "float"
+              ]
+            },
+            "runs64": {
+              "full": {
+                "statistics": {
+                  "Lmax": {
+                    "n": "int",
+                    "missing": "int",
+                    "infinite": "int",
+                    "median": "float",
+                    "central95": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "ranks": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "eye": "int",
+                    "inside": "bool"
+                  },
+                  "N4": {
+                    "n": "int",
+                    "missing": "int",
+                    "infinite": "int",
+                    "median": "float",
+                    "central95": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "ranks": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "eye": "int",
+                    "inside": "bool"
+                  },
+                  "N8": {
+                    "n": "int",
+                    "missing": "int",
+                    "infinite": "int",
+                    "median": "float",
+                    "central95": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "ranks": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "eye": "int",
+                    "inside": "bool"
+                  },
+                  "RF": {
+                    "n": "int",
+                    "missing": "int",
+                    "infinite": "int",
+                    "median": "float",
+                    "central95": {
+                      "array_elements": [
+                        "float"
+                      ]
+                    },
+                    "ranks": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "eye": "float",
+                    "inside": "bool"
+                  }
+                },
+                "run13": "int"
+              },
+              "without_E1_W1": {
+                "statistics": {
+                  "Lmax": {
+                    "n": "int",
+                    "missing": "int",
+                    "infinite": "int",
+                    "median": "float",
+                    "central95": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "ranks": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "eye": "int",
+                    "inside": "bool"
+                  },
+                  "N4": {
+                    "n": "int",
+                    "missing": "int",
+                    "infinite": "int",
+                    "median": "float",
+                    "central95": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "ranks": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "eye": "int",
+                    "inside": "bool"
+                  },
+                  "N8": {
+                    "n": "int",
+                    "missing": "int",
+                    "infinite": "int",
+                    "median": "float",
+                    "central95": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "ranks": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "eye": "int",
+                    "inside": "bool"
+                  },
+                  "RF": {
+                    "n": "int",
+                    "missing": "int",
+                    "infinite": "int",
+                    "median": "float",
+                    "central95": {
+                      "array_elements": [
+                        "float"
+                      ]
+                    },
+                    "ranks": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "eye": "float",
+                    "inside": "bool"
+                  }
+                },
+                "run13": "int"
+              }
+            },
+            "D66": {
+              "n": "int",
+              "missing": "int",
+              "infinite": "int",
+              "median": "float",
+              "central95": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "ranks": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "eye": "float",
+              "inside": "bool"
+            },
+            "onset_D66": "int"
+          },
+          "fi": {
+            "n": "int",
+            "maximum_run": "int",
+            "counts": {
+              "corner": "int",
+              "triple": "int",
+              "onset_corner": "int",
+              "onset_exact": "int"
+            },
+            "card": {
+              "n": "int",
+              "scalars": {
+                "flatness": {
+                  "central95": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "central50": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "median": "float",
+                  "eye": "float",
+                  "pass": "bool",
+                  "le": "int",
+                  "ge": "int"
+                },
+                "b": {
+                  "central95": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "central50": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "median": "float",
+                  "eye": "float",
+                  "pass": "bool",
+                  "le": "int",
+                  "ge": "int"
+                },
+                "bc": {
+                  "central95": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "central50": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "median": "float",
+                  "eye": "float",
+                  "pass": "bool",
+                  "le": "int",
+                  "ge": "int"
+                },
+                "T_b": {
+                  "central95": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "central50": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "median": "float",
+                  "eye": "float",
+                  "pass": "bool",
+                  "le": "int",
+                  "ge": "int"
+                },
+                "T_bc": {
+                  "central95": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "central50": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "median": "float",
+                  "eye": "float",
+                  "pass": "bool",
+                  "le": "int",
+                  "ge": "int"
+                },
+                "EW_b": {
+                  "central95": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "central50": {
+                    "array_elements": [
+                      "float"
+                    ]
+                  },
+                  "median": "float",
+                  "eye": "float",
+                  "pass": "bool",
+                  "le": "int",
+                  "ge": "int"
+                }
+              },
+              "structure": {
+                "passages": {
+                  "hits": {
+                    "array_elements": [
+                      "int"
+                    ]
+                  },
+                  "required": "int",
+                  "pass": "bool"
+                },
+                "extras": {
+                  "hits": {
+                    "array_elements": [
+                      "int"
+                    ]
+                  },
+                  "required": "int",
+                  "pass": "bool"
+                },
+                "max_offsets": {
+                  "hits": {
+                    "array_elements": [
+                      "int"
+                    ]
+                  },
+                  "required": "int",
+                  "pass": "bool"
+                },
+                "closures": {
+                  "hits": {
+                    "array_elements": [
+                      "int"
+                    ]
+                  },
+                  "required": "int",
+                  "pass": "bool"
+                },
+                "noncommuting": {
+                  "hits": {
+                    "array_elements": [
+                      "int"
+                    ]
+                  },
+                  "required": "int",
+                  "pass": "bool"
+                },
+                "triangle_agreements": {
+                  "hits": {
+                    "array_elements": [
+                      "int"
+                    ]
+                  },
+                  "required": "int",
+                  "pass": "bool"
+                }
+              },
+              "joint": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "doubles": "int",
+              "failed": {
+                "array_elements": []
+              },
+              "pass": "bool"
+            },
+            "S2": {
+              "n": "int",
+              "missing": "int",
+              "infinite": "int",
+              "median": "float",
+              "central95": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "ranks": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "eye": "int",
+              "inside": "bool"
+            },
+            "E8": {
+              "n": "int",
+              "missing": "int",
+              "infinite": "int",
+              "median": "float",
+              "central95": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "ranks": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "eye": "float",
+              "inside": "bool"
+            },
+            "E8_exact": {
+              "n": "int",
+              "missing": "int",
+              "infinite": "int",
+              "median": "float",
+              "central95": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "ranks": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "eye": "float",
+              "inside": "bool"
+            },
+            "C6": {
+              "n": "int",
+              "missing": "int",
+              "infinite": "int",
+              "median": "float",
+              "central95": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "ranks": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "eye": "float",
+              "inside": "bool"
+            },
+            "marginals155": {
+              "F_early": {
+                "n": "int",
+                "missing": "int",
+                "infinite": "int",
+                "median": "float",
+                "central95": {
+                  "array_elements": [
+                    "float"
+                  ]
+                },
+                "ranks": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "eye": "float",
+                "inside": "bool"
+              },
+              "F_late": {
+                "n": "int",
+                "missing": "int",
+                "infinite": "int",
+                "median": "float",
+                "central95": {
+                  "array_elements": [
+                    "float"
+                  ]
+                },
+                "ranks": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "eye": "float",
+                "inside": "bool"
+              },
+              "log_rate_slope": {
+                "n": "int",
+                "missing": "int",
+                "infinite": "int",
+                "median": "float",
+                "central95": {
+                  "array_elements": [
+                    "float"
+                  ]
+                },
+                "ranks": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "eye": "float",
+                "inside": "bool"
+              },
+              "R_early_over_R_flat": {
+                "n": "int",
+                "missing": "int",
+                "infinite": "int",
+                "median": "float",
+                "central95": {
+                  "array_elements": [
+                    "float"
+                  ]
+                },
+                "ranks": {
+                  "array_elements": [
+                    "int"
+                  ]
+                },
+                "eye": "float",
+                "inside": "bool"
+              }
+            },
+            "structure_pass": "bool",
+            "JOINT": "bool",
+            "card_v3": "bool",
+            "current_card_primary": "bool",
+            "provisional_cohort_v5": "bool",
+            "pooled_counts": {
+              "array_elements": [
+                "int"
+              ]
+            },
+            "pooled_opportunities": {
+              "array_elements": [
+                "int"
+              ]
+            },
+            "pooled_rates": {
+              "array_elements": [
+                "float"
+              ]
+            },
+            "runs64": {
+              "full": {
+                "statistics": {
+                  "Lmax": {
+                    "n": "int",
+                    "missing": "int",
+                    "infinite": "int",
+                    "median": "float",
+                    "central95": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "ranks": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "eye": "int",
+                    "inside": "bool"
+                  },
+                  "N4": {
+                    "n": "int",
+                    "missing": "int",
+                    "infinite": "int",
+                    "median": "float",
+                    "central95": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "ranks": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "eye": "int",
+                    "inside": "bool"
+                  },
+                  "N8": {
+                    "n": "int",
+                    "missing": "int",
+                    "infinite": "int",
+                    "median": "float",
+                    "central95": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "ranks": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "eye": "int",
+                    "inside": "bool"
+                  },
+                  "RF": {
+                    "n": "int",
+                    "missing": "int",
+                    "infinite": "int",
+                    "median": "float",
+                    "central95": {
+                      "array_elements": [
+                        "float"
+                      ]
+                    },
+                    "ranks": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "eye": "float",
+                    "inside": "bool"
+                  }
+                },
+                "run13": "int"
+              },
+              "without_E1_W1": {
+                "statistics": {
+                  "Lmax": {
+                    "n": "int",
+                    "missing": "int",
+                    "infinite": "int",
+                    "median": "float",
+                    "central95": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "ranks": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "eye": "int",
+                    "inside": "bool"
+                  },
+                  "N4": {
+                    "n": "int",
+                    "missing": "int",
+                    "infinite": "int",
+                    "median": "float",
+                    "central95": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "ranks": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "eye": "int",
+                    "inside": "bool"
+                  },
+                  "N8": {
+                    "n": "int",
+                    "missing": "int",
+                    "infinite": "int",
+                    "median": "float",
+                    "central95": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "ranks": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "eye": "int",
+                    "inside": "bool"
+                  },
+                  "RF": {
+                    "n": "int",
+                    "missing": "int",
+                    "infinite": "int",
+                    "median": "float",
+                    "central95": {
+                      "array_elements": [
+                        "float"
+                      ]
+                    },
+                    "ranks": {
+                      "array_elements": [
+                        "int"
+                      ]
+                    },
+                    "eye": "float",
+                    "inside": "bool"
+                  }
+                },
+                "run13": "int"
+              }
+            },
+            "D66": {
+              "n": "int",
+              "missing": "int",
+              "infinite": "int",
+              "median": "float",
+              "central95": {
+                "array_elements": [
+                  "float"
+                ]
+              },
+              "ranks": {
+                "array_elements": [
+                  "int"
+                ]
+              },
+              "eye": "float",
+              "inside": "bool"
+            },
+            "onset_D66": "int"
+          }
+        }
+      }
+    },
+    "paired_test": {
+      "n": "int",
+      "complete": "int",
+      "missing": "int",
+      "positive": "int",
+      "negative": "int",
+      "ties": "int",
+      "mean_difference": "float",
+      "median_difference": "float",
+      "p": "float",
+      "numerator": "int",
+      "denominator": "int",
+      "attainable_raw_floor": "float",
+      "test": "str",
+      "differences_toward_eye": {
+        "array_elements": [
+          "float"
+        ]
+      }
+    },
+    "binding": {
+      "pass_binding": "bool",
+      "criteria": {
+        "floor passages": "bool",
+        "floor extras": "bool",
+        "floor max_offsets": "bool",
+        "floor closures": "bool",
+        "floor noncommuting": "bool",
+        "floor triangle_agreements": "bool",
+        "zero adjacent doubles": "bool",
+        "S2 interval contains66": "bool",
+        "median b>=110.904": "bool",
+        "mean E8 decrease>0": "bool",
+        "sign p<.01": "bool"
+      },
+      "reasons": {
+        "array_elements": [
+          "str"
+        ]
+      }
+    },
+    "pass_binding": "bool",
+    "paired_variance": {
+      "orientation": "str",
+      "sample_variance": {
+        "E8": "float",
+        "S2": "float"
+      }
+    },
+    "paired_differences": {
+      "E8": {
+        "array_elements": [
+          "float"
+        ]
+      },
+      "S2": {
+        "array_elements": [
+          "int"
+        ]
+      }
+    }
+  },
+  "score": {
+    "flatness": "float",
+    "b": "float",
+    "bc": "float",
+    "T_b": "float",
+    "T_bc": "float",
+    "EW_b": "float",
+    "doubles": "int",
+    "passages": "int",
+    "extras": "int",
+    "max_offsets": "int",
+    "closures": "int",
+    "closure_status": "str",
+    "noncommuting": "int",
+    "triangle_agreements": "int",
+    "triangle_failures": "int",
+    "hits": {
+      "passages": "bool",
+      "extras": "bool",
+      "max_offsets": "bool",
+      "closures": "bool",
+      "noncommuting": "bool",
+      "triangle_agreements": "bool"
+    },
+    "joint": "bool",
+    "id": "str",
+    "trial": "int",
+    "control": "bool",
+    "stage": "str",
+    "language": "str",
+    "book": {
+      "id": "int",
+      "language": "str",
+      "start": "int"
+    },
+    "S2": "int",
+    "E8": "float",
+    "lag_counts": {
+      "array_elements": [
+        "int"
+      ]
+    },
+    "opportunities": {
+      "array_elements": [
+        "int"
+      ]
+    },
+    "bins": {
+      "array_elements": [
+        "int"
+      ]
+    },
+    "bin_opportunities": {
+      "array_elements": [
+        "int"
+      ]
+    },
+    "D66": "float",
+    "F_early": "float",
+    "F_late": "float",
+    "log_rate_slope": "float",
+    "R_early_over_R_flat": "float",
+    "Lmax": "int",
+    "N4": "int",
+    "N8": "int",
+    "RF": "float",
+    "run13": "bool",
+    "returns64": "int",
+    "dropped": {
+      "S2": "int",
+      "E8": "float",
+      "lag_counts": {
+        "array_elements": [
+          "int"
+        ]
+      },
+      "opportunities": {
+        "array_elements": [
+          "int"
+        ]
+      },
+      "bins": {
+        "array_elements": [
+          "int"
+        ]
+      },
+      "bin_opportunities": {
+        "array_elements": [
+          "int"
+        ]
+      },
+      "D66": "float",
+      "F_early": "float",
+      "F_late": "float",
+      "log_rate_slope": "float",
+      "R_early_over_R_flat": "float",
+      "Lmax": "int",
+      "N4": "int",
+      "N8": "int",
+      "RF": "float",
+      "run13": "bool",
+      "returns64": "int"
+    },
+    "C6": "float",
+    "corner": "bool",
+    "triple": "bool",
+    "onset_corner": "bool",
+    "onset_exact": "bool"
+  }
+}
