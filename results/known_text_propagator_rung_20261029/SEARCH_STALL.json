@@ -1,0 +1,159 @@
+{
+  "cases": [
+    {
+      "id": "pilot_0",
+      "language": "en",
+      "seconds": 2700.0051316249883,
+      "nodes": 36531685,
+      "failed_nodes": 31604794,
+      "max_depth": 1259,
+      "modal_depth_bin": [
+        900,
+        924
+      ],
+      "modal_depth_nodes": 9371596,
+      "branches": {
+        "readers": 29068,
+        "S": 91676,
+        "U": 4806147,
+        "T": 0
+      },
+      "prunes": {
+        "injection": 185626,
+        "element/card path": 5967717,
+        "exact-m distance": 25447324,
+        "single cycle": 4127,
+        "indexed inequality": 0,
+        "nogood": 0
+      },
+      "learned_nogoods": 2086,
+      "nogood_literals": 1999973,
+      "nogood_prunes": 0,
+      "best_key_singletons": 2504,
+      "key_variables": 4592,
+      "root_key_singletons": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "pilot_1",
+      "language": "fi",
+      "seconds": 2700.005316416966,
+      "nodes": 18669029,
+      "failed_nodes": 17755733,
+      "max_depth": 794,
+      "modal_depth_bin": [
+        700,
+        724
+      ],
+      "modal_depth_nodes": 7972848,
+      "branches": {
+        "readers": 16617,
+        "S": 46986,
+        "U": 849693,
+        "T": 0
+      },
+      "prunes": {
+        "injection": 35139,
+        "element/card path": 2639188,
+        "exact-m distance": 15079339,
+        "single cycle": 2067,
+        "indexed inequality": 0,
+        "nogood": 0
+      },
+      "learned_nogoods": 2773,
+      "nogood_literals": 1999997,
+      "nogood_prunes": 0,
+      "best_key_singletons": 1551,
+      "key_variables": 5093,
+      "root_key_singletons": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "pilot_2",
+      "language": "en",
+      "seconds": 2700.0048747090623,
+      "nodes": 22564408,
+      "failed_nodes": 21246783,
+      "max_depth": 1494,
+      "modal_depth_bin": [
+        825,
+        849
+      ],
+      "modal_depth_nodes": 11939698,
+      "branches": {
+        "readers": 17992,
+        "S": 56744,
+        "U": 1242889,
+        "T": 0
+      },
+      "prunes": {
+        "injection": 6246,
+        "element/card path": 15929737,
+        "exact-m distance": 5308143,
+        "single cycle": 2657,
+        "indexed inequality": 0,
+        "nogood": 0
+      },
+      "learned_nogoods": 2439,
+      "nogood_literals": 1999993,
+      "nogood_prunes": 0,
+      "best_key_singletons": 3106,
+      "key_variables": 4592,
+      "root_key_singletons": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "pilot_3",
+      "language": "fi",
+      "seconds": 2700.004835250089,
+      "nodes": 21540154,
+      "failed_nodes": 20383267,
+      "max_depth": 1162,
+      "modal_depth_bin": [
+        925,
+        949
+      ],
+      "modal_depth_nodes": 12519374,
+      "branches": {
+        "readers": 19169,
+        "S": 54202,
+        "U": 1083516,
+        "T": 0
+      },
+      "prunes": {
+        "injection": 20634,
+        "element/card path": 6060669,
+        "exact-m distance": 14299592,
+        "single cycle": 2372,
+        "indexed inequality": 0,
+        "nogood": 0
+      },
+      "learned_nogoods": 2398,
+      "nogood_literals": 1999953,
+      "nogood_prunes": 0,
+      "best_key_singletons": 2545,
+      "key_variables": 5093,
+      "root_key_singletons": [
+        1,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "total_nodes": 99305276,
+  "complete_key_leaves": 0,
+  "diagnosis": "Partial action/permutation search, not encoding construction. U-image branching dominates; exact-m distance rejects most branches in three cases and element/card-path propagation in the other. Full-prefix nogoods fill the two-million-literal budget and record zero clause prunes. No causal component ablation is claimed."
+}

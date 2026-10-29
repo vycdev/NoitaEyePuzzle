@@ -1,0 +1,405 @@
+{
+  "status": "PASS",
+  "post_seal": true,
+  "frozen_code_pins_match": true,
+  "protocol_seal_matches": true,
+  "packet_pins_match": true,
+  "output_seals_match": 4,
+  "depth_histograms_match": true,
+  "full_size_controls": [
+    {
+      "id": 0,
+      "N": 83,
+      "A": 27,
+      "m": 8,
+      "uniform": true,
+      "characters": 1027,
+      "seed": 25670000,
+      "gauge_equivalent": true,
+      "paired_sites": 83,
+      "distances": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "checks": [
+        {
+          "control": "valid",
+          "expected_accepted": true,
+          "observed": {
+            "accepted": true,
+            "replay": true,
+            "timed_out": false,
+            "seconds": 0.0600978,
+            "prunes_by_class": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "control": "last_ciphertext_corrupt",
+          "expected_accepted": false,
+          "observed": {
+            "accepted": false,
+            "replay": false,
+            "timed_out": false,
+            "seconds": 0.0273852,
+            "prunes_by_class": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "control": "wrong_distance_parity",
+          "expected_accepted": false,
+          "observed": {
+            "accepted": false,
+            "replay": false,
+            "timed_out": false,
+            "seconds": 0.018807,
+            "prunes_by_class": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "N": 83,
+      "A": 30,
+      "m": 8,
+      "uniform": true,
+      "characters": 1027,
+      "seed": 25670001,
+      "gauge_equivalent": true,
+      "paired_sites": 83,
+      "distances": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        6,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "checks": [
+        {
+          "control": "valid",
+          "expected_accepted": true,
+          "observed": {
+            "accepted": true,
+            "replay": true,
+            "timed_out": false,
+            "seconds": 0.024505,
+            "prunes_by_class": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "control": "last_ciphertext_corrupt",
+          "expected_accepted": false,
+          "observed": {
+            "accepted": false,
+            "replay": false,
+            "timed_out": false,
+            "seconds": 0.024206,
+            "prunes_by_class": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "control": "wrong_distance_parity",
+          "expected_accepted": false,
+          "observed": {
+            "accepted": false,
+            "replay": false,
+            "timed_out": false,
+            "seconds": 0.0200861,
+            "prunes_by_class": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "N": 83,
+      "A": 30,
+      "m": 8,
+      "uniform": false,
+      "characters": 1027,
+      "seed": 25670002,
+      "gauge_equivalent": true,
+      "paired_sites": 83,
+      "distances": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "checks": [
+        {
+          "control": "valid",
+          "expected_accepted": true,
+          "observed": {
+            "accepted": true,
+            "replay": true,
+            "timed_out": false,
+            "seconds": 0.0243579,
+            "prunes_by_class": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "control": "last_ciphertext_corrupt",
+          "expected_accepted": false,
+          "observed": {
+            "accepted": false,
+            "replay": false,
+            "timed_out": false,
+            "seconds": 0.0240392,
+            "prunes_by_class": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "control": "wrong_distance_parity",
+          "expected_accepted": false,
+          "observed": {
+            "accepted": false,
+            "replay": false,
+            "timed_out": false,
+            "seconds": 0.0204463,
+            "prunes_by_class": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "arbitrary_S_tiny_audit": [
+    {
+      "id": "tiny_n5_a2_m1_0",
+      "arbitrary_S": true,
+      "oracle": {
+        "N": 5,
+        "A": 2,
+        "m": 1,
+        "S_count": 120,
+        "T_support": 10,
+        "legal_gauge_keys": 82800,
+        "consistent_keys": 2
+      },
+      "exact_set_equality": true,
+      "oracle_seconds": 0.01268549996893853,
+      "propagator_seconds": 0.0022435419959947467
+    },
+    {
+      "id": "tiny_n5_a2_m1_1",
+      "arbitrary_S": true,
+      "oracle": {
+        "N": 5,
+        "A": 2,
+        "m": 1,
+        "S_count": 120,
+        "T_support": 10,
+        "legal_gauge_keys": 82800,
+        "consistent_keys": 0
+      },
+      "exact_set_equality": true,
+      "oracle_seconds": 0.006136916927061975,
+      "propagator_seconds": 0.002282792003825307
+    },
+    {
+      "id": "tiny_n7_a2_m1_0",
+      "arbitrary_S": true,
+      "oracle": {
+        "N": 7,
+        "A": 2,
+        "m": 1,
+        "S_count": 5040,
+        "T_support": 21,
+        "legal_gauge_keys": 46216800,
+        "consistent_keys": 3
+      },
+      "exact_set_equality": true,
+      "oracle_seconds": 1.7306986659532413,
+      "propagator_seconds": 0.003207292058505118
+    },
+    {
+      "id": "tiny_n7_a2_m1_1",
+      "arbitrary_S": true,
+      "oracle": {
+        "N": 7,
+        "A": 2,
+        "m": 1,
+        "S_count": 5040,
+        "T_support": 21,
+        "legal_gauge_keys": 46216800,
+        "consistent_keys": 0
+      },
+      "exact_set_equality": true,
+      "oracle_seconds": 1.7839782920200378,
+      "propagator_seconds": 0.003283208003267646
+    },
+    {
+      "id": "tiny_n9_a1_m1_0",
+      "arbitrary_S": true,
+      "oracle": {
+        "N": 9,
+        "A": 1,
+        "m": 1,
+        "S_count": 362880,
+        "T_support": 36,
+        "legal_gauge_keys": 104509440,
+        "consistent_keys": 36
+      },
+      "exact_set_equality": true,
+      "oracle_seconds": 3.2158581669209525,
+      "propagator_seconds": 0.003081666072830558
+    },
+    {
+      "id": "tiny_n9_a1_m1_1",
+      "arbitrary_S": true,
+      "oracle": {
+        "N": 9,
+        "A": 1,
+        "m": 1,
+        "S_count": 362880,
+        "T_support": 36,
+        "legal_gauge_keys": 104509440,
+        "consistent_keys": 0
+      },
+      "exact_set_equality": true,
+      "oracle_seconds": 3.1907757910666987,
+      "propagator_seconds": 0.0031757079996168613
+    }
+  ],
+  "read_historical_evaluator_keys": false,
+  "gate_credit": 0
+}

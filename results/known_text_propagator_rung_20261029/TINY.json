@@ -1,0 +1,785 @@
+{
+  "pass_gate": true,
+  "complete": true,
+  "cases": [
+    {
+      "id": "tiny_n5_a2_m1_0",
+      "oracle": {
+        "N": 5,
+        "A": 2,
+        "m": 1,
+        "S_count": 24,
+        "T_support": 10,
+        "legal_gauge_keys": 15360,
+        "consistent_keys": 1
+      },
+      "propagator": {
+        "status": "ENUMERATED",
+        "seconds": 0.000655042,
+        "cap_seconds": 180,
+        "nodes": 4,
+        "failed_nodes": 2,
+        "max_depth": 1,
+        "solutions": 1,
+        "restarts": 0,
+        "learned_nogoods": 2,
+        "nogood_literals": 2,
+        "nogood_prunes": 0,
+        "propagations": 442,
+        "domain_changes": 171,
+        "hall_checks": 74,
+        "variables": 72,
+        "constraints": 160,
+        "trie_nodes": 63,
+        "path_variables": 102,
+        "best_key_singletons": 27,
+        "root_path_singletons": 45,
+        "root_path_domain_values": 45,
+        "reason": "",
+        "key_counts_R_S_U_T": [
+          2,
+          5,
+          10,
+          10
+        ],
+        "root_key_singletons_R_S_U_T": [
+          2,
+          0,
+          10,
+          0
+        ],
+        "root_key_domain_values_R_S_U_T": [
+          2,
+          21,
+          10,
+          42
+        ],
+        "prunes_by_class": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "branches_by_class": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "depth_histogram_width25": {
+          "0": 4
+        }
+      },
+      "oracle_seconds": 0.002774124965071678,
+      "propagator_seconds": 0.1881907080532983,
+      "exact_set_equality": true,
+      "solution_set_sha256": "e2a5deb875559e5c7b27700420644cf28a8b00dc7d39ebbae6deb854ca67e92e",
+      "independent_replay_distances": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "tiny_n5_a2_m1_1",
+      "oracle": {
+        "N": 5,
+        "A": 2,
+        "m": 1,
+        "S_count": 24,
+        "T_support": 10,
+        "legal_gauge_keys": 15360,
+        "consistent_keys": 0
+      },
+      "propagator": {
+        "status": "UNSAT",
+        "seconds": 0.000161625,
+        "cap_seconds": 180,
+        "nodes": 0,
+        "failed_nodes": 0,
+        "max_depth": 0,
+        "solutions": 0,
+        "restarts": 0,
+        "learned_nogoods": 0,
+        "nogood_literals": 0,
+        "nogood_prunes": 0,
+        "propagations": 129,
+        "domain_changes": 85,
+        "hall_checks": 0,
+        "variables": 72,
+        "constraints": 160,
+        "trie_nodes": 63,
+        "path_variables": 102,
+        "best_key_singletons": 0,
+        "root_path_singletons": 0,
+        "root_path_domain_values": 0,
+        "reason": "",
+        "key_counts_R_S_U_T": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "root_key_singletons_R_S_U_T": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "root_key_domain_values_R_S_U_T": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "prunes_by_class": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "branches_by_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "depth_histogram_width25": {}
+      },
+      "oracle_seconds": 0.008392833056859672,
+      "propagator_seconds": 0.004334790981374681,
+      "exact_set_equality": true,
+      "solution_set_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "tiny_n7_a2_m1_0",
+      "oracle": {
+        "N": 7,
+        "A": 2,
+        "m": 1,
+        "S_count": 720,
+        "T_support": 21,
+        "legal_gauge_keys": 7277760,
+        "consistent_keys": 2
+      },
+      "propagator": {
+        "status": "ENUMERATED",
+        "seconds": 0.000186167,
+        "cap_seconds": 180,
+        "nodes": 10,
+        "failed_nodes": 6,
+        "max_depth": 2,
+        "solutions": 2,
+        "restarts": 0,
+        "learned_nogoods": 6,
+        "nogood_literals": 8,
+        "nogood_prunes": 0,
+        "propagations": 881,
+        "domain_changes": 410,
+        "hall_checks": 74,
+        "variables": 92,
+        "constraints": 172,
+        "trie_nodes": 63,
+        "path_variables": 110,
+        "best_key_singletons": 37,
+        "root_path_singletons": 55,
+        "root_path_domain_values": 55,
+        "reason": "",
+        "key_counts_R_S_U_T": [
+          2,
+          7,
+          14,
+          14
+        ],
+        "root_key_singletons_R_S_U_T": [
+          2,
+          0,
+          14,
+          0
+        ],
+        "root_key_domain_values_R_S_U_T": [
+          2,
+          45,
+          14,
+          90
+        ],
+        "prunes_by_class": [
+          0,
+          5,
+          0,
+          1,
+          0,
+          0
+        ],
+        "branches_by_class": [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "depth_histogram_width25": {
+          "0": 10
+        }
+      },
+      "oracle_seconds": 0.24329537490848452,
+      "propagator_seconds": 0.00261970900464803,
+      "exact_set_equality": true,
+      "solution_set_sha256": "b887eebf368e185bc6def17b2b2956e2d4cbd8263108ede9e3184da05e0a11b7",
+      "independent_replay_distances": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "tiny_n7_a2_m1_1",
+      "oracle": {
+        "N": 7,
+        "A": 2,
+        "m": 1,
+        "S_count": 720,
+        "T_support": 21,
+        "legal_gauge_keys": 7277760,
+        "consistent_keys": 0
+      },
+      "propagator": {
+        "status": "UNSAT",
+        "seconds": 0.000118667,
+        "cap_seconds": 180,
+        "nodes": 0,
+        "failed_nodes": 0,
+        "max_depth": 0,
+        "solutions": 0,
+        "restarts": 0,
+        "learned_nogoods": 0,
+        "nogood_literals": 0,
+        "nogood_prunes": 0,
+        "propagations": 0,
+        "domain_changes": 0,
+        "hall_checks": 0,
+        "variables": 91,
+        "constraints": 170,
+        "trie_nodes": 63,
+        "path_variables": 109,
+        "best_key_singletons": 0,
+        "root_path_singletons": 0,
+        "root_path_domain_values": 0,
+        "reason": "",
+        "key_counts_R_S_U_T": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "root_key_singletons_R_S_U_T": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "root_key_domain_values_R_S_U_T": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "prunes_by_class": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "branches_by_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "depth_histogram_width25": {}
+      },
+      "oracle_seconds": 0.23077887494582683,
+      "propagator_seconds": 0.0024912089575082064,
+      "exact_set_equality": true,
+      "solution_set_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "tiny_n9_a1_m1_0",
+      "oracle": {
+        "N": 9,
+        "A": 1,
+        "m": 1,
+        "S_count": 40320,
+        "T_support": 36,
+        "legal_gauge_keys": 12700800,
+        "consistent_keys": 8
+      },
+      "propagator": {
+        "status": "ENUMERATED",
+        "seconds": 0.00020025,
+        "cap_seconds": 180,
+        "nodes": 24,
+        "failed_nodes": 13,
+        "max_depth": 3,
+        "solutions": 8,
+        "restarts": 0,
+        "learned_nogoods": 13,
+        "nogood_literals": 21,
+        "nogood_prunes": 0,
+        "propagations": 1639,
+        "domain_changes": 1029,
+        "hall_checks": 44,
+        "variables": 134,
+        "constraints": 151,
+        "trie_nodes": 20,
+        "path_variables": 116,
+        "best_key_singletons": 28,
+        "root_path_singletons": 106,
+        "root_path_domain_values": 106,
+        "reason": "",
+        "key_counts_R_S_U_T": [
+          1,
+          9,
+          9,
+          9
+        ],
+        "root_key_singletons_R_S_U_T": [
+          1,
+          0,
+          9,
+          0
+        ],
+        "root_key_domain_values_R_S_U_T": [
+          1,
+          80,
+          9,
+          80
+        ],
+        "prunes_by_class": [
+          0,
+          0,
+          0,
+          13,
+          0,
+          0
+        ],
+        "branches_by_class": [
+          0,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        "depth_histogram_width25": {
+          "0": 24
+        }
+      },
+      "oracle_seconds": 0.37269070802722126,
+      "propagator_seconds": 0.002798333065584302,
+      "exact_set_equality": true,
+      "solution_set_sha256": "fd087a2c911f193353f57927ec8729d5e9999f8b715a411a41d812244e1231a3",
+      "independent_replay_distances": [
+        1
+      ]
+    },
+    {
+      "id": "tiny_n9_a1_m1_1",
+      "oracle": {
+        "N": 9,
+        "A": 1,
+        "m": 1,
+        "S_count": 40320,
+        "T_support": 36,
+        "legal_gauge_keys": 12700800,
+        "consistent_keys": 0
+      },
+      "propagator": {
+        "status": "UNSAT",
+        "seconds": 0.000113958,
+        "cap_seconds": 180,
+        "nodes": 0,
+        "failed_nodes": 0,
+        "max_depth": 0,
+        "solutions": 0,
+        "restarts": 0,
+        "learned_nogoods": 0,
+        "nogood_literals": 0,
+        "nogood_prunes": 0,
+        "propagations": 208,
+        "domain_changes": 137,
+        "hall_checks": 0,
+        "variables": 128,
+        "constraints": 145,
+        "trie_nodes": 20,
+        "path_variables": 110,
+        "best_key_singletons": 0,
+        "root_path_singletons": 0,
+        "root_path_domain_values": 0,
+        "reason": "",
+        "key_counts_R_S_U_T": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "root_key_singletons_R_S_U_T": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "root_key_domain_values_R_S_U_T": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "prunes_by_class": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "branches_by_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "depth_histogram_width25": {}
+      },
+      "oracle_seconds": 0.36469512491021305,
+      "propagator_seconds": 0.0025179170770570636,
+      "exact_set_equality": true,
+      "solution_set_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "tiny_n5_a2_m0_0",
+      "oracle": {
+        "N": 5,
+        "A": 2,
+        "m": 0,
+        "S_count": 24,
+        "T_support": 1,
+        "legal_gauge_keys": 240,
+        "consistent_keys": 1
+      },
+      "propagator": {
+        "status": "ENUMERATED",
+        "seconds": 0.000128959,
+        "cap_seconds": 180,
+        "nodes": 1,
+        "failed_nodes": 0,
+        "max_depth": 0,
+        "solutions": 1,
+        "restarts": 0,
+        "learned_nogoods": 0,
+        "nogood_literals": 0,
+        "nogood_prunes": 0,
+        "propagations": 324,
+        "domain_changes": 98,
+        "hall_checks": 74,
+        "variables": 64,
+        "constraints": 152,
+        "trie_nodes": 63,
+        "path_variables": 94,
+        "best_key_singletons": 27,
+        "root_path_singletons": 37,
+        "root_path_domain_values": 37,
+        "reason": "",
+        "key_counts_R_S_U_T": [
+          2,
+          5,
+          10,
+          10
+        ],
+        "root_key_singletons_R_S_U_T": [
+          2,
+          5,
+          10,
+          10
+        ],
+        "root_key_domain_values_R_S_U_T": [
+          2,
+          5,
+          10,
+          10
+        ],
+        "prunes_by_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "branches_by_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "depth_histogram_width25": {
+          "0": 1
+        }
+      },
+      "oracle_seconds": 0.0020047089783474803,
+      "propagator_seconds": 0.002118667005561292,
+      "exact_set_equality": true,
+      "solution_set_sha256": "14c062b388034721e24ce2e5b98ca6c8376c0aeeb1476706c43d87217ff74258",
+      "independent_replay_distances": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "tiny_n5_a2_m0_1",
+      "oracle": {
+        "N": 5,
+        "A": 2,
+        "m": 0,
+        "S_count": 24,
+        "T_support": 1,
+        "legal_gauge_keys": 240,
+        "consistent_keys": 0
+      },
+      "propagator": {
+        "status": "UNSAT",
+        "seconds": 0.000110708,
+        "cap_seconds": 180,
+        "nodes": 0,
+        "failed_nodes": 0,
+        "max_depth": 0,
+        "solutions": 0,
+        "restarts": 0,
+        "learned_nogoods": 0,
+        "nogood_literals": 0,
+        "nogood_prunes": 0,
+        "propagations": 121,
+        "domain_changes": 73,
+        "hall_checks": 0,
+        "variables": 64,
+        "constraints": 152,
+        "trie_nodes": 63,
+        "path_variables": 94,
+        "best_key_singletons": 0,
+        "root_path_singletons": 0,
+        "root_path_domain_values": 0,
+        "reason": "",
+        "key_counts_R_S_U_T": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "root_key_singletons_R_S_U_T": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "root_key_domain_values_R_S_U_T": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "prunes_by_class": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "branches_by_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "depth_histogram_width25": {}
+      },
+      "oracle_seconds": 0.0020231669768691063,
+      "propagator_seconds": 0.0021041249856352806,
+      "exact_set_equality": true,
+      "solution_set_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "tiny_n5_a2_m2_0",
+      "oracle": {
+        "N": 5,
+        "A": 2,
+        "m": 2,
+        "S_count": 24,
+        "T_support": 36,
+        "legal_gauge_keys": 138240,
+        "consistent_keys": 4
+      },
+      "propagator": {
+        "status": "ENUMERATED",
+        "seconds": 0.000168041,
+        "cap_seconds": 180,
+        "nodes": 30,
+        "failed_nodes": 14,
+        "max_depth": 4,
+        "solutions": 4,
+        "restarts": 0,
+        "learned_nogoods": 14,
+        "nogood_literals": 44,
+        "nogood_prunes": 0,
+        "propagations": 982,
+        "domain_changes": 365,
+        "hall_checks": 74,
+        "variables": 72,
+        "constraints": 160,
+        "trie_nodes": 63,
+        "path_variables": 102,
+        "best_key_singletons": 27,
+        "root_path_singletons": 45,
+        "root_path_domain_values": 45,
+        "reason": "",
+        "key_counts_R_S_U_T": [
+          2,
+          5,
+          10,
+          10
+        ],
+        "root_key_singletons_R_S_U_T": [
+          2,
+          0,
+          10,
+          0
+        ],
+        "root_key_domain_values_R_S_U_T": [
+          2,
+          21,
+          10,
+          42
+        ],
+        "prunes_by_class": [
+          0,
+          0,
+          5,
+          9,
+          0,
+          0
+        ],
+        "branches_by_class": [
+          0,
+          12,
+          0,
+          0,
+          0,
+          0
+        ],
+        "depth_histogram_width25": {
+          "0": 30
+        }
+      },
+      "oracle_seconds": 0.0077542089857161045,
+      "propagator_seconds": 0.0019044579239562154,
+      "exact_set_equality": true,
+      "solution_set_sha256": "c8822df2ab272ba07aee45c5f12179eb2fac219e952d32adf7738799ad6bc93b",
+      "independent_replay_distances": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "tiny_n5_a2_m2_1",
+      "oracle": {
+        "N": 5,
+        "A": 2,
+        "m": 2,
+        "S_count": 24,
+        "T_support": 36,
+        "legal_gauge_keys": 138240,
+        "consistent_keys": 0
+      },
+      "propagator": {
+        "status": "UNSAT",
+        "seconds": 0.000111291,
+        "cap_seconds": 180,
+        "nodes": 0,
+        "failed_nodes": 0,
+        "max_depth": 0,
+        "solutions": 0,
+        "restarts": 0,
+        "learned_nogoods": 0,
+        "nogood_literals": 0,
+        "nogood_prunes": 0,
+        "propagations": 128,
+        "domain_changes": 86,
+        "hall_checks": 0,
+        "variables": 71,
+        "constraints": 159,
+        "trie_nodes": 63,
+        "path_variables": 101,
+        "best_key_singletons": 0,
+        "root_path_singletons": 0,
+        "root_path_domain_values": 0,
+        "reason": "",
+        "key_counts_R_S_U_T": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "root_key_singletons_R_S_U_T": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "root_key_domain_values_R_S_U_T": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "prunes_by_class": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "branches_by_class": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "depth_histogram_width25": {}
+      },
+      "oracle_seconds": 0.008026957977563143,
+      "propagator_seconds": 0.002176624955609441,
+      "exact_set_equality": true,
+      "solution_set_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}
