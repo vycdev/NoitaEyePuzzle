@@ -1,0 +1,156 @@
+{
+  "status": "PASS",
+  "pilot": {
+    "packets": 48,
+    "groups": 16,
+    "characters": 49296,
+    "forward_residual": 0,
+    "inverse_residual": 0,
+    "doubles": 0
+  },
+  "short_word_pairs": 16129,
+  "count_opportunity_cases": 20736,
+  "corruption_tests": [
+    {
+      "kind": "omission",
+      "detected": true,
+      "hashes": {
+        "packets.jsonl": "8cc3ed6e73180ed618b1102add54e44c2743d84048faca78a6ddb58dc2b14e25",
+        "scores.jsonl": "bd0c2b7005ad9f47b8235c2cf9a0083c3465cda0254ff5542631a152ceee69c1",
+        "summary.json": "01596c43ce8bfbb4b2dc6a24976508f23de639a7e15690a46479a4083a01e5a2"
+      }
+    },
+    {
+      "kind": "duplicate",
+      "detected": true,
+      "hashes": {
+        "packets.jsonl": "465b1e3f3eda6e517e9caf053a11fe1fae974d4bc206023aac563cdd45e9a935",
+        "scores.jsonl": "ee05f4da9cf2a5f161e828975adc52de0013d2ac2210705eef543290f31a3d3d",
+        "summary.json": "01596c43ce8bfbb4b2dc6a24976508f23de639a7e15690a46479a4083a01e5a2"
+      }
+    },
+    {
+      "kind": "truncation",
+      "detected": true,
+      "hashes": {
+        "packets.jsonl": "d1735995da636247e79220fefcba12b24a2758cd3827b120bdedf8fbe112f68a",
+        "scores.jsonl": "5e2972b70aefc244bb139184614d9968b1c446d2995611318f373adbcab63f2a",
+        "summary.json": "01596c43ce8bfbb4b2dc6a24976508f23de639a7e15690a46479a4083a01e5a2"
+      }
+    },
+    {
+      "kind": "switched",
+      "detected": true,
+      "hashes": {
+        "packets.jsonl": "358756105f398ae9498c7348924d552ca5cf5cacfc7fa72cbab63fd4d5b49324",
+        "scores.jsonl": "5e2972b70aefc244bb139184614d9968b1c446d2995611318f373adbcab63f2a",
+        "summary.json": "01596c43ce8bfbb4b2dc6a24976508f23de639a7e15690a46479a4083a01e5a2"
+      }
+    },
+    {
+      "kind": "language",
+      "detected": true,
+      "hashes": {
+        "packets.jsonl": "4ce09531825cd7f5d62b6cf21f25c0fede96260372a8190e9902dde8cda39beb",
+        "scores.jsonl": "c5a780de5d78f471d9b01e9adfcb3ba3be010c9801c11194ece3144b51728ed0",
+        "summary.json": "01596c43ce8bfbb4b2dc6a24976508f23de639a7e15690a46479a4083a01e5a2"
+      }
+    },
+    {
+      "kind": "counter",
+      "detected": true,
+      "hashes": {
+        "packets.jsonl": "d8bc680bd469c4d4541b1d482968ae682c218520379195af5be3629712ae040c",
+        "scores.jsonl": "0223859ec90e05b94f45dbf9dfeb83180186541948c642a660f48deab50495d0",
+        "summary.json": "01596c43ce8bfbb4b2dc6a24976508f23de639a7e15690a46479a4083a01e5a2"
+      }
+    },
+    {
+      "kind": "denominator",
+      "detected": true,
+      "hashes": {
+        "packets.jsonl": "d8bc680bd469c4d4541b1d482968ae682c218520379195af5be3629712ae040c",
+        "scores.jsonl": "420c30930826467a661699184d1f2237227b79a9f897c9fbb254deb7a848bf8e",
+        "summary.json": "01596c43ce8bfbb4b2dc6a24976508f23de639a7e15690a46479a4083a01e5a2"
+      }
+    },
+    {
+      "kind": "verdict",
+      "detected": true,
+      "hashes": {
+        "packets.jsonl": "d8bc680bd469c4d4541b1d482968ae682c218520379195af5be3629712ae040c",
+        "scores.jsonl": "5e2972b70aefc244bb139184614d9968b1c446d2995611318f373adbcab63f2a",
+        "summary.json": "3e21b92ff0d285f74d863a9c95dd67d4515e4f784331c0b9f795a0a083aa6832"
+      }
+    },
+    {
+      "kind": "interval",
+      "detected": true,
+      "hashes": {
+        "packets.jsonl": "d8bc680bd469c4d4541b1d482968ae682c218520379195af5be3629712ae040c",
+        "scores.jsonl": "5e2972b70aefc244bb139184614d9968b1c446d2995611318f373adbcab63f2a",
+        "summary.json": "0a512ecf265de1bae667355b8986c628c8aa047f26f09e689ae26925fe7300e2"
+      }
+    }
+  ],
+  "plant_verdicts": {
+    "FA16": {
+      "positive": 128,
+      "negative": 0,
+      "ties": 0,
+      "numerator": 1,
+      "denominator": 340282366920938463463374607431768211456,
+      "holm_floor": 5.877471754111438e-39,
+      "missing": 0,
+      "p": 2.938735877055719e-39,
+      "floor_pass": true,
+      "holm_p": 5.877471754111438e-39,
+      "outcome": "SIGNIFICANT"
+    },
+    "RA12": {
+      "positive": 128,
+      "negative": 0,
+      "ties": 0,
+      "numerator": 1,
+      "denominator": 340282366920938463463374607431768211456,
+      "holm_floor": 5.877471754111438e-39,
+      "missing": 0,
+      "p": 2.938735877055719e-39,
+      "floor_pass": true,
+      "holm_p": 5.877471754111438e-39,
+      "outcome": "SIGNIFICANT"
+    }
+  },
+  "null_verdicts": {
+    "FA16": {
+      "positive": 0,
+      "negative": 0,
+      "ties": 128,
+      "numerator": 1,
+      "denominator": 1,
+      "holm_floor": 1,
+      "missing": 0,
+      "p": 1.0,
+      "floor_pass": false,
+      "holm_p": 1,
+      "outcome": "UNRESOLVED"
+    },
+    "RA12": {
+      "positive": 0,
+      "negative": 0,
+      "ties": 128,
+      "numerator": 1,
+      "denominator": 1,
+      "holm_floor": 1,
+      "missing": 0,
+      "p": 1.0,
+      "floor_pass": false,
+      "holm_p": 1,
+      "outcome": "UNRESOLVED"
+    }
+  },
+  "clean_regeneration": true,
+  "elapsed_seconds": 27.02081704197917,
+  "conservative_forecast_seconds": 1632.3330726716667,
+  "remaining_seconds": 10635.823862075806
+}
