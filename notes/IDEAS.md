@@ -1,8 +1,108 @@
-On October 29, 2026, we traced every return in 384 saved artificial-message packets and reproduced all of their ciphertext exactly.
-Most of the extra returns in the reference encoder came from shared natural background text, rather than the deliberately added copies.
-The context encoders disturbed nearly all sites much earlier, which explains how concentration can stay high while same-clock returns fall.
-The frozen copy-only prediction failed, while a previously declared extension that includes shared background did better and still missed the mixed encoder controls.
-We stopped before the conditional rate experiment, folded 21 finished step handoffs without changing their conclusions, and found no readable Eye text.
+On October 29, 2026, we tested whether shared natural text with clustered and declining edits could give the leading deck model enough late returns.
+None of the twenty-eight valid source settings met the frozen combined rule, and two requested settings were mathematically impossible.
+The reader-weighted formula reproduced every checked cell exactly because each supplied-key letter has one fixed reader, so it does not provide an independent forecast.
+The drift control failed, although physical replay and independent checks passed for the analyzed artificial messages.
+No readable Eye text appeared, finished handoffs were preserved in the ledger, and the next useful test is a fork-relative source law with a verified late-return control.
+
+## Source-agreement inversion step252 — October 29, 2026
+
+Synthetic Tier1; **INFEASIBLE for the frozen source grid**, with a failed drift capability check and no new Eye fact, readable discovery, fitted key or recovery credit. [Report](SOURCE_AGREEMENT_INVERSION_20261029.md), [grid](../results/source_agreement_inversion_20261029/GRID.csv), [decision](../results/source_agreement_inversion_20261029/DECISION.json).
+
+| Date / tier / ID | Hypothesis / expected observation | Finite test | Result / numerical line | Limit |
+|---|---|---|---|---|
+|2026-10-29 / Tier1 / S2-252-reader-law|Keyed reader weighting removes the uniform-bank error.|96 S0 training keys; zero fitted coefficients; seal then288 saved held-out packets and448 main candidate packets.|UNCLEAR /9/9 held-out cells,28/28 grid cells,36/36 and112/112 bin medians exact;35 non-singleton formula fixtures pass.|Each letter has one fixed reader: this is a known-state identity, not independent predictive success or a source-only law.|
+|2026-10-29 / Tier1 / S2-252-Markov-source|Shared natural text with falling edit occupancy supplies later returns while retaining TB3 concentration.|Frozen30 specifications:28 valid x4 pilot+16 fresh main, paired original edit-law controls; e .05/.15/.3/.5/.7, L1/4/12, d0/-.5.|NOTHING /INFEASIBLE0/28;2 e.7/L1 cells mathematically impossible; median S2 18–51, E8.281746–.437879; all28 b/floors pass, zero doubles.|No Eye fit; central95 at n16 is min/max; source/key groups shared across cells; finite law, not all sources or keys.|
+|2026-10-29 / Tier1 / S2-252-drift-capability|Negative drift at L12 changes late share by more than cell-to-cell SD.|Frozen4-per-cell pilot, five paired e-level median contrasts; independent mask manipulation audit.|NOTHING /CAPABILITY FAIL: mean change0, SD.041060741;217/224 main drift pairs change both mask/plaintext.|Main grid completed descriptively as frozen; no power-selected32/48-pair efficacy pilot.|
+|2026-10-29 / Tier1 / S2-252-late-envelope|TB3 reaches34 late returns with first-eight share<=.227 under some grid source.|Finite main-grid cell medians and448 packet outcomes.|NOTHING /no cell median E8<=.227;92 packet cases qualify, late maximum25 with bins8/0/3/25, S2=36, E8=.222222, b495.774, C6330.210.|Observed finite envelope, not a universal upper bound or proof of cipher-side necessity.|
+|2026-10-29 / Tier1 / S2-252-validation|Every packet and export has an exact physical/statistical witness.|1120 corrected pilot/main packets;32 scalar recounts,16 independent structure/map checks,4 complete seed replays,24,024 Markov recurrences.|NOTHING /1,150,240 physical characters pass,8 full replay objects exact, maximum recurrence error1.12e-16; initial224-packet batch quarantined before scoring after missing lazy-import audit.|Preparation correction preserved; all analyzed draws follow corrected input seal; no original recovery gate credit.|
+
+## Step252 lane1 finished-handoff fold — October 29, 2026
+
+5 finished pending files integrated; 25 new rows; running steps187,197,231,235,237,241,245,246,247,248 excluded without opening their handoffs. Original stops and incomplete conclusions preserved. [Receipt](../results/source_agreement_inversion_20261029/LEDGER_FOLD.json).
+
+<!-- step252-fold sha256:3917396e7147acd0266c88a4c8f535f7c0d628a98aec69770a6e290bc4f19aa9 step:236 -->
+
+### Step 236 handoff
+
+### Step 236 pending Tier 1 handoff
+
+The 32-group fresh synthetic census found the reported return-total tension again: TB3 S2 central intervals contain 66, whereas DP2 and GX intervals end below 66, with more onset cases in those context cells. The data are descriptive because the genuine five-site and production-style export controls passed only after the main freeze; two helper paths were also allowlisted after they were read, and one unused source-provider call used the wrong pilot list.
+
+| Tier | Item | Result | Evidence |
+|---|---|---|---|
+| 1 | Fresh joint-corner six-cell census | DISCREPANCY in pre-freeze process; original onsets 1/7/10 at S0 and 1/8/10 at S1, each /32; no Eye fit or gate credit | [Report](JOINT_CORNER_FRESH_REDTEAM_20261029.md) |
+| 1 | Physical, source and structure audit | 384/384 physical and scalar/provenance checks; 96/96 independent detector and six-structure checks; 8 seed-replayed main groups | [Receipt](../results/joint_corner_fresh_redteam_20261029/POST_SEAL_VALIDATION.json) |
+
+<!-- /step252-fold -->
+
+<!-- step252-fold sha256:89c3492c8dd16c9e86803fecb20428db859b09885009e9c0e0519e46f28b8dfe step:238 -->
+
+### Step 238 handoff
+
+Step 238 developed three bounded-context machines from 20 ideas, but its saved-data planning gate failed after escalation to 64 pairs, so no fresh pilot or main was drawn. No readable Eye text appeared; the ledger fold integrated zero handoffs because every pending path was excluded or recently modified.
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result | Evidence / scope |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier1 / IM17-BC4 | Bounded context claims: The eight-swap core saves return mass relative to TB3 sixteen swaps, while four ticks of bounded context disagreement suppress immediate return without a dense 83-site disturbance. Both class reservoirs persist, supporting b. | Exhaustive covariance + supplied saved-source mechanics; saved noisy-proxy joint-power gate at n32/64 | UNCLEAR / CAPABILITY FAIL; no fresh pilot or main; proxy power 0.276367, lower95 0.264872 | Scoped new prior. [Report](MARATHON17_20261029.md); [catalog](../results/marathon17_20261029/CATALOG.json). |
+| 2026-10-29 / Tier1 / IM17-SG4 | Six-element context gate: A persistent six-site gate limits context discrepancy support while the lower sparse core restores S2; finite four-token disagreement moves some returns later and the41/42 reservoirs retain b. | Exhaustive covariance + supplied saved-source mechanics; saved noisy-proxy joint-power gate at n32/64 | UNCLEAR / CAPABILITY FAIL; no fresh pilot or main; proxy power 0.910889, lower95 0.903225 | Scoped new prior. [Report](MARATHON17_20261029.md); [catalog](../results/marathon17_20261029/CATALOG.json). |
+| 2026-10-29 / Tier1 / IM17-LR4 | Three-voice reader aliases: Context mismatch changes only a minority of reader/action choices, delaying some returns; the unchanged small core and fixed class bank preserve return mass and concentration instead of using dense new maps. | Exhaustive covariance + supplied saved-source mechanics; saved noisy-proxy joint-power gate at n32/64 | UNCLEAR / CAPABILITY FAIL; no fresh pilot or main; proxy power 0.281006, lower95 0.269450 | Scoped new prior. [Report](MARATHON17_20261029.md); [catalog](../results/marathon17_20261029/CATALOG.json). |
+| 2026-10-29 / Tier1 / IM17-ACR | Age-bucket claims reserve: Require two age advances before alias changes; bounded aliases retain biased occupancy and stagger returns. | Not selected; zero packets | UNCLEAR / UNTESTED; zero experimental coverage | Scoped new prior. [Report](MARATHON17_20261029.md); [catalog](../results/marathon17_20261029/CATALOG.json). |
+| 2026-10-29 / Tier1 / IM17-CDL | Deferred claim cancellation: May cancel late damage and retain concentration, but noncommutation can defeat cancellation. | Not selected; zero packets | UNCLEAR / UNTESTED; zero experimental coverage | Extension/duplicate; no new-family coverage. [Report](MARATHON17_20261029.md); [catalog](../results/marathon17_20261029/CATALOG.json). |
+| 2026-10-29 / Tier1 / IM17-COW | Copy-on-write action pages: Low-rank page differences postpone return eligibility without full atlas mixing; sparse baseline keeps b and S2. | Not selected; zero packets | UNCLEAR / UNTESTED; zero experimental coverage | Scoped new prior. [Report](MARATHON17_20261029.md); [catalog](../results/marathon17_20261029/CATALOG.json). |
+| 2026-10-29 / Tier1 / IM17-DIR | Directory-owned semantic bank: Only the owner can change the alias, reducing sustained damage while multiple suffix ticks delay stabilization. | Not selected; zero packets | UNCLEAR / UNTESTED; zero experimental coverage | Scoped new prior. [Report](MARATHON17_20261029.md); [catalog](../results/marathon17_20261029/CATALOG.json). |
+| 2026-10-29 / Tier1 / IM17-ACK | Two-acknowledgement repair: Two confirmations delay repair and retain old concentrated state in the interim. | Not selected; zero packets | UNCLEAR / UNTESTED; zero experimental coverage | Extension/duplicate; no new-family coverage. [Report](MARATHON17_20261029.md); [catalog](../results/marathon17_20261029/CATALOG.json). |
+| 2026-10-29 / Tier1 / IM17-TURN | Dialogue role automaton: Two transition stages delay alias synchronization; sharing the persistent state and sparse core limits return loss. | Not selected; zero packets | UNCLEAR / UNTESTED; zero experimental coverage | Scoped new prior. [Report](MARATHON17_20261029.md); [catalog](../results/marathon17_20261029/CATALOG.json). |
+| 2026-10-29 / Tier1 / IM17-ANT | Antiphonal dependency source: Delayed token dependence supplies late return opportunities without increasing every immediate copy; same biased encoder retains b. | Not selected; zero packets | UNCLEAR / UNTESTED; zero experimental coverage | Scoped new prior. [Report](MARATHON17_20261029.md); [catalog](../results/marathon17_20261029/CATALOG.json). |
+| 2026-10-29 / Tier1 / IM17-TOP | Topic return after two turns: Minimum two-turn dwell shifts dependence later while stem reuse can retain mass without doubling contiguous copy rate. | Not selected; zero packets | UNCLEAR / UNTESTED; zero experimental coverage | Scoped new prior. [Report](MARATHON17_20261029.md); [catalog](../results/marathon17_20261029/CATALOG.json). |
+| 2026-10-29 / Tier1 / IM17-REF | Literal repeated refrain: Could raise late S2 but may also raise early E8; no escape demonstrated. | Not selected; zero packets | UNCLEAR / UNTESTED; zero experimental coverage | Extension/duplicate; no new-family coverage. [Report](MARATHON17_20261029.md); [catalog](../results/marathon17_20261029/CATALOG.json). |
+| 2026-10-29 / Tier1 / IM17-BIL | Reader-free billiard reflections: Small polygon support avoids dense disturbance, with context delay and retained reservoirs. | Not selected; zero packets | UNCLEAR / UNTESTED; zero experimental coverage | Scoped new prior. [Report](MARATHON17_20261029.md); [catalog](../results/marathon17_20261029/CATALOG.json). |
+| 2026-10-29 / Tier1 / IM17-SEM | Max-plus return permission: An output requires two successive threshold crossings, delaying stable aliases without changing concentrated persistent transport. | Not selected; zero packets | UNCLEAR / UNTESTED; zero experimental coverage | Scoped new prior. [Report](MARATHON17_20261029.md); [catalog](../results/marathon17_20261029/CATALOG.json). |
+| 2026-10-29 / Tier1 / IM17-ROT | One global cyclic chart: Could delay occupancy but risks the noncommuting floor and low b. | Not selected; zero packets | UNCLEAR / UNTESTED; zero experimental coverage | Extension/duplicate; no new-family coverage. [Report](MARATHON17_20261029.md); [catalog](../results/marathon17_20261029/CATALOG.json). |
+| 2026-10-29 / Tier1 / IM17-COL | Collision-free two-carrier cocycle: Coupling confines mismatch to a small carrier relation; delayed cocycle agreement may lower early returns while preserving mass and b. | Not selected; zero packets | UNCLEAR / UNTESTED; zero experimental coverage | Scoped new prior. [Report](MARATHON17_20261029.md); [catalog](../results/marathon17_20261029/CATALOG.json). |
+| 2026-10-29 / Tier1 / IM17-TIL | Patchwise mosaic seams: A small patch mismatch limits total damage and four-token persistence delays short returns; fixed F/N retention supports b. | Not selected; zero packets | UNCLEAR / UNTESTED; zero experimental coverage | Scoped new prior. [Report](MARATHON17_20261029.md); [catalog](../results/marathon17_20261029/CATALOG.json). |
+| 2026-10-29 / Tier1 / IM17-PAL | Palette-constrained source grammar: Delayed palette reuse retains late equal-token opportunities without extra contiguous copies; fixed biased transport retains b. | Not selected; zero packets | UNCLEAR / UNTESTED; zero experimental coverage | Scoped new prior. [Report](MARATHON17_20261029.md); [catalog](../results/marathon17_20261029/CATALOG.json). |
+| 2026-10-29 / Tier1 / IM17-RST | Clock-deck restoration: Could raise late returns but arbitrary restoration breaks fixed-sigma covariance. | Not selected; zero packets | UNCLEAR / UNTESTED; zero experimental coverage | Extension/duplicate; no new-family coverage. [Report](MARATHON17_20261029.md); [catalog](../results/marathon17_20261029/CATALOG.json). |
+| 2026-10-29 / Tier1 / IM17-SWP | Deterministic repair sweep: Repair delay raises returns but may spread them too early and breaks arbitrary fixed sigma. | Not selected; zero packets | UNCLEAR / UNTESTED; zero experimental coverage | Extension/duplicate; no new-family coverage. [Report](MARATHON17_20261029.md); [catalog](../results/marathon17_20261029/CATALOG.json). |
+
+The frozen pilot would require all six structure floors, S2 interval containing 66, b median at least 110.904, and Holm-3 E8 p < .01. Saved proxies are planning assumptions, not measured candidate effects or family exclusions; the owner’s recovery gate is unchanged and unpassed.
+
+NEXT: Design and validate a paired E8 magnitude test on saved packets before freezing a new bounded-context pilot.
+
+<!-- /step252-fold -->
+
+<!-- step252-fold sha256:5facf2a8e4451f91a7307cecc31289477d926a25edca9c3b06f817b9e2077498 step:249 -->
+
+### Step 249 handoff
+
+BC4 and LR4 were not measured on fresh physical groups; the independent measurement and export preflight remains unfinished. The two saved-language oracle fixtures matched every state, and tiny algebra checks passed, but this gives no physical census or recovery credit.
+
+| Tier | Idea / test | Result |
+|---|---|---|
+| 1 | BC4/LR4 physical census and proxy variance | INCOMPLETE preflight: 12 saved packets / 12,324 states matched, tiny checks pass; 0 pilot and 0 main groups; no candidate medians, floors or variance ratios. Raw 32-pair proxy E8 variances .073630607 and .074120843; these are not the candidate distributions. [Report](BC4_LR4_PHYSICAL_CENSUS_20261029.md). |
+
+<!-- /step252-fold -->
+
+<!-- step252-fold sha256:7d1c159f3064041bc53ba598f5062abb3af616e9c4d62ad2c65ff8b8938d1a28 step:250 -->
+
+### Step 250 handoff
+
+| Date / Tier / ID | Idea | Test | Result | Qualification |
+|---|---|---|---|---|
+|2026-10-29 / Tier1 / M17-independent-power|Independently reproduce the six-cell saved-proxy power calculation.|Authenticated 160 synthetic packets; frozen independent count resampler and Holm tests; 4096 draws per size; scalar audit and fresh seed.|NOTHING / historical joint counts exactly reproduced: n32 289/1825/290, n64 1132/3731/1151; all-arm CAPABILITY FAIL.|Proxies are not candidate measurements; historical comparator floor/decision corruption rehearsal was not completed before seal; no Eye input or recovery credit.|
+
+The independent rebuild reproduces Marathon 17's six joint-detection counts and the historical all-arm failure. The calculation describes saved synthetic score proxies, not the power of the proposed cipher candidates.
+
+<!-- /step252-fold -->
+
+<!-- step252-fold sha256:284f19d82e6363538dfae00480ef203f78137a084f436433dc6b5b0e9cf85f1f step:251 -->
+
+### Step 251 handoff
+
+| 2026-10-29 / Tier1 / step251 fresh TB3 long returns | Census first-mismatch long returns and offsets in completed 234 replacement cohort. | 256 TB3 and 256 paired T0; 128 EN/128 FI per arm; all 512 physical replays and independent pair/offset checks. | NOTHING / TB3 any13 0/256, mask 0/256, offset ≥4 250/256; T0 0/256, 0/256, 249/256; maximum run 8. | Descriptive only; pairs dependent, T0 paired; no Eye data, family exclusion or gate credit. [Report](TB3_FRESH_LONG_RETURN_CENSUS_20261029.md). |
+
+The fresh synthetic TB3 and paired T0 packets contain no 13-character return run or exact first-mismatch mask; their largest observed run is eight. Independent counters and physical replay agreed, while the post-seal deleted-pair offset calculation and a brief worker-overlap deviation are explicitly recorded.
+
+<!-- /step252-fold -->
 
 ## Step239 lane1 finished-handoff fold — October 29, 2026
 

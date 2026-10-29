@@ -1,0 +1,440 @@
+{
+  "status": "FROZEN",
+  "utc": "2026-10-29T18:46:48.772392+00:00",
+  "namespace": 252000000,
+  "cells": [
+    {
+      "id": 0,
+      "e": 0.05,
+      "L": 1,
+      "d": 0,
+      "status": "RUNNABLE"
+    },
+    {
+      "id": 1,
+      "e": 0.05,
+      "L": 1,
+      "d": -0.5,
+      "status": "RUNNABLE"
+    },
+    {
+      "id": 2,
+      "e": 0.05,
+      "L": 4,
+      "d": 0,
+      "status": "RUNNABLE"
+    },
+    {
+      "id": 3,
+      "e": 0.05,
+      "L": 4,
+      "d": -0.5,
+      "status": "RUNNABLE"
+    },
+    {
+      "id": 4,
+      "e": 0.05,
+      "L": 12,
+      "d": 0,
+      "status": "RUNNABLE"
+    },
+    {
+      "id": 5,
+      "e": 0.05,
+      "L": 12,
+      "d": -0.5,
+      "status": "RUNNABLE"
+    },
+    {
+      "id": 6,
+      "e": 0.15,
+      "L": 1,
+      "d": 0,
+      "status": "RUNNABLE"
+    },
+    {
+      "id": 7,
+      "e": 0.15,
+      "L": 1,
+      "d": -0.5,
+      "status": "RUNNABLE"
+    },
+    {
+      "id": 8,
+      "e": 0.15,
+      "L": 4,
+      "d": 0,
+      "status": "RUNNABLE"
+    },
+    {
+      "id": 9,
+      "e": 0.15,
+      "L": 4,
+      "d": -0.5,
+      "status": "RUNNABLE"
+    },
+    {
+      "id": 10,
+      "e": 0.15,
+      "L": 12,
+      "d": 0,
+      "status": "RUNNABLE"
+    },
+    {
+      "id": 11,
+      "e": 0.15,
+      "L": 12,
+      "d": -0.5,
+      "status": "RUNNABLE"
+    },
+    {
+      "id": 12,
+      "e": 0.3,
+      "L": 1,
+      "d": 0,
+      "status": "RUNNABLE"
+    },
+    {
+      "id": 13,
+      "e": 0.3,
+      "L": 1,
+      "d": -0.5,
+      "status": "RUNNABLE"
+    },
+    {
+      "id": 14,
+      "e": 0.3,
+      "L": 4,
+      "d": 0,
+      "status": "RUNNABLE"
+    },
+    {
+      "id": 15,
+      "e": 0.3,
+      "L": 4,
+      "d": -0.5,
+      "status": "RUNNABLE"
+    },
+    {
+      "id": 16,
+      "e": 0.3,
+      "L": 12,
+      "d": 0,
+      "status": "RUNNABLE"
+    },
+    {
+      "id": 17,
+      "e": 0.3,
+      "L": 12,
+      "d": -0.5,
+      "status": "RUNNABLE"
+    },
+    {
+      "id": 18,
+      "e": 0.5,
+      "L": 1,
+      "d": 0,
+      "status": "RUNNABLE"
+    },
+    {
+      "id": 19,
+      "e": 0.5,
+      "L": 1,
+      "d": -0.5,
+      "status": "RUNNABLE"
+    },
+    {
+      "id": 20,
+      "e": 0.5,
+      "L": 4,
+      "d": 0,
+      "status": "RUNNABLE"
+    },
+    {
+      "id": 21,
+      "e": 0.5,
+      "L": 4,
+      "d": -0.5,
+      "status": "RUNNABLE"
+    },
+    {
+      "id": 22,
+      "e": 0.5,
+      "L": 12,
+      "d": 0,
+      "status": "RUNNABLE"
+    },
+    {
+      "id": 23,
+      "e": 0.5,
+      "L": 12,
+      "d": -0.5,
+      "status": "RUNNABLE"
+    },
+    {
+      "id": 24,
+      "e": 0.7,
+      "L": 1,
+      "d": 0,
+      "status": "IMPOSSIBLE"
+    },
+    {
+      "id": 25,
+      "e": 0.7,
+      "L": 1,
+      "d": -0.5,
+      "status": "IMPOSSIBLE"
+    },
+    {
+      "id": 26,
+      "e": 0.7,
+      "L": 4,
+      "d": 0,
+      "status": "RUNNABLE"
+    },
+    {
+      "id": 27,
+      "e": 0.7,
+      "L": 4,
+      "d": -0.5,
+      "status": "RUNNABLE"
+    },
+    {
+      "id": 28,
+      "e": 0.7,
+      "L": 12,
+      "d": 0,
+      "status": "RUNNABLE"
+    },
+    {
+      "id": 29,
+      "e": 0.7,
+      "L": 12,
+      "d": -0.5,
+      "status": "RUNNABLE"
+    }
+  ],
+  "input_scope": "Synthetic keys/texts only; published Eye constants from task only; forbidden running-step output paths never accessed.",
+  "source_law": "Same pinned natural common template and exact opening tree as historical arm A. Replace original 12% independent substitutions with independent-per-body two-state edit masks after OPEN[i]+1. Retain exact historical copied-motif placements/tokens and BE3 builder. Replacement tape is a uniform contiguous window from the same book per body; a mask can select a letter equal to the template.",
+  "rate": "e is starting marginal MASK occupancy, not changed-letter fraction. e_t=e*(1+d*k/(eligible-1)); d=-.5 halves the target along each mutable body. Initial state Bernoulli(e); P10=1/L; P01(t)=(e_t-e_previous*(1-1/L))/(1-e_previous). Thus marginal occupancy is exact and uncensored edit-run mean is L; finite masks, overlays and conditioning can alter realized summaries.",
+  "impossible": "For L=1 edited sites cannot be adjacent, so stationary edit density cannot exceed 1/2. Both e=.7,L=1 cells request invalid transitions early, and are mathematically uninstantiable. Do not clip probabilities, invent samples, or count them as feasible.",
+  "packet_builder": "TC-m16-L3 c=.015673386 makeKey/codec from step109; step121 BE3 forks, immediate length3 same-book overwrites, exact opening tree and universal no-double. Same key/template/copied motifs/BE3 plan in candidate and paired TB3-S0. Entire BE3 plans jointly rejected for opening violations in either arm, max100000. No outcome-based selection.",
+  "comparator_qualification": "TB3-S0 retains exact historical independent 12% uniform-different-letter substitutions and motifs; candidate replaces that mask and replacement distribution with same-book tape. Thus paired intervention is the post-divergence edit law, not exclusively binary-mask bits. Joint opening conditioning is disclosed; not the identical marginal 239 cohort.",
+  "allocations": {
+    "pilot_base": 252020000,
+    "quarantined_initial_pilot_base": 252010000,
+    "grid_base": 252100000,
+    "paired_pilot_base": 252200000,
+    "pilot_n_per_runnable_cell": 4,
+    "main_n_per_runnable_cell": 16,
+    "balanced": "Half EN/FI in every cell; alternating balanced trials; first8/last8 each balanced. Identical source/key trials across cells for paired descriptive contrasts, so cells are dependent."
+  },
+  "positive_control": "On 4-packet pilot per cell: compute median F_late (lags17..32/S2) per cell. Average over the five e levels the paired difference (d=-.5 minus d=0) at L12. PASS iff absolute average change exceeds sample SD of the 28 cell medians. Direction also reported. No tuning/replacement draw. A failed control makes final label CAPABILITY FAIL and blocks Stage3; complete the unchanged main grid descriptively.",
+  "feasible": "Central95 S2 contains66; central95 E8 contains.227; median E8<=.30; median b>=110.904; zero doubles. Central95 inverse empirical ranks ceil(.025n),ceil(.975n), two-middle median. Grid feasibility alone does not imply six-floor pass.",
+  "selection": "Order cells using first8 only: descending number of joint packet hits (S2>=66, E8<=.227,b>=110.904), then descending number of S2/E8/b threshold containments, then ascending cell id. Select first overall-feasible cell whose first8 and other8 both independently satisfy the same feasibility rule; no reselection after fresh pilot.",
+  "law_test": "Each cell S2 predicted median within20% observed; separately all four bin medians within20% (zero requires exact zero). All30/28 aggregate denominator distinctions explicit. Keyed singleton law is conditional identity even if100% passes; no state-free predictive accuracy claim.",
+  "reachable_max": "Finite empirical envelope only: maximum median late-bin count among cells with median E8<=.227, plus observed packet maximum with packet E8<=.227 and its S2,b,C6. No universal/source-family upper bound or interpolation. With no qualifying cell report empty. Law identity supplies no extrapolation.",
+  "power": "If positive control and feasible confirmation pass: paired grid candidate minus TB3-S0 E8 deltas. Empirical sign probabilities (ties retained); compute exact one-sided sign-test rejection probability by binomial non-tie count and conditional positive signs, p<.01. Try32 then48; stop if estimated power<.80. Plug-in finite-grid power is uncertain; report paired mean/variance and signs.",
+  "binding_pilot": "Fresh n chosen32/48 paired groups; each of six structure floors in>=ceil(.1n); zero doubles; S2 central95 contains66; median b>=110.904; paired E8 decrease one-sided exact sign-test p<.01. CANDIDATE SOURCE LAW only if all pass, otherwise NONE; failed preconditions CAPABILITY FAIL or INFEASIBLE. No actual Eye run.",
+  "verification": "Every emitted packet producer decode/encode, independent scatter decode and forward re-encryption. Independent six-scalar,C6,S2,E8,bins recount on>=8 fixed packets; all outcomes separate from law forecast seal. Replay four complete seeds. Source mask marginal/run and plan reconstruction checks. Non-singleton formula finite oracles.",
+  "definitions": {
+    "OPEN": [
+      24,
+      24,
+      24,
+      5,
+      9,
+      5,
+      20,
+      20,
+      20
+    ],
+    "lag_bins": [
+      [
+        1,
+        4
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        9,
+        16
+      ],
+      [
+        17,
+        32
+      ]
+    ],
+    "E8": "first-eight/S2",
+    "eye": {
+      "S2": 66,
+      "b": 110.904,
+      "E8": 0.227,
+      "C6": 32.509,
+      "lag_bins": [
+        4,
+        11,
+        17,
+        34
+      ],
+      "repeat_positions": 363,
+      "repeat_classes": 111
+    },
+    "structure": {
+      "passages": 18,
+      "extras": 13,
+      "max_offsets": 4,
+      "closures": 69,
+      "noncommuting": 119,
+      "triangle_agreements": 25
+    }
+  },
+  "law_sha256": "5cba518907e385430d92f768c226510468a1602ad8fd77bdc87c1ce5f446c6a3",
+  "input_closure": {
+    "path": "results/source_agreement_inversion_20261029/INPUT_CLOSURE.json",
+    "bytes": 7202,
+    "sha256": "e87f4f340fdbc90db625da6b0874a885198ab89dc0d075e15fffc6e12d38bb6b"
+  },
+  "books": [
+    {
+      "language": "en",
+      "book": 1400,
+      "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+      "bytes": 1058204,
+      "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+    },
+    {
+      "language": "en",
+      "book": 1342,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+      "bytes": 772386,
+      "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+    },
+    {
+      "language": "en",
+      "book": 5186,
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    {
+      "language": "fi",
+      "book": 11940,
+      "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+      "bytes": 691477,
+      "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+    },
+    {
+      "language": "fi",
+      "book": 13691,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+      "bytes": 878149,
+      "sha256": "0183ad86ab8b1c45547c3faff7b73892886b57d5f19613ff530803bb068c6bdf"
+    },
+    {
+      "language": "fi",
+      "book": 13920,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+      "bytes": 937043,
+      "sha256": "8c9bf20b2c61f6928b98273422e93bd3e3f7363ad7e0d76e867feb61195c8888"
+    },
+    {
+      "language": "fi",
+      "book": 36190,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt",
+      "bytes": 598274,
+      "sha256": "868485857fa444782287c0f5aa1de826f8f35cc4e007d6c3e3ff8eca51aaa3a9"
+    },
+    {
+      "language": "fi",
+      "book": 7000,
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    },
+    {
+      "language": "fi",
+      "book": 45046,
+      "path": "data/raw/gutenberg_45046_finnish.txt",
+      "bytes": 539923,
+      "sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2"
+    }
+  ],
+  "book_pins": [
+    {
+      "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+      "bytes": 1058204,
+      "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+    },
+    {
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+      "bytes": 772386,
+      "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+    },
+    {
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    {
+      "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+      "bytes": 691477,
+      "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+    },
+    {
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+      "bytes": 878149,
+      "sha256": "0183ad86ab8b1c45547c3faff7b73892886b57d5f19613ff530803bb068c6bdf"
+    },
+    {
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+      "bytes": 937043,
+      "sha256": "8c9bf20b2c61f6928b98273422e93bd3e3f7363ad7e0d76e867feb61195c8888"
+    },
+    {
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt",
+      "bytes": 598274,
+      "sha256": "868485857fa444782287c0f5aa1de826f8f35cc4e007d6c3e3ff8eca51aaa3a9"
+    },
+    {
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    },
+    {
+      "path": "data/raw/gutenberg_45046_finnish.txt",
+      "bytes": 539923,
+      "sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2"
+    }
+  ],
+  "code": [
+    {
+      "path": "results/source_agreement_inversion_20261029/common.py",
+      "bytes": 2171,
+      "sha256": "89abc77471f6ca6889d3dc585caa1cddf56e12e419856fa9c3e4d38029ca8aa1"
+    },
+    {
+      "path": "results/source_agreement_inversion_20261029/law_v2.py",
+      "bytes": 5196,
+      "sha256": "e3e6562af830a69b9513d9c65734c7957f8a0dd07f5afc76ff2d25c76be5b303"
+    },
+    {
+      "path": "results/source_agreement_inversion_20261029/worker.cjs",
+      "bytes": 5796,
+      "sha256": "ff79818c3413bbefcd980ddfd38e4771a213f3ba4089c89e313fe10463733e39"
+    },
+    {
+      "path": "results/source_agreement_inversion_20261029/freeze.py",
+      "bytes": 6832,
+      "sha256": "f052a5b7e9eb774164d25bfca4978944202dd222fca2c6f488d20d71be7af4fc"
+    },
+    {
+      "path": "results/source_agreement_inversion_20261029/run.py",
+      "bytes": 13348,
+      "sha256": "439c4339b518b5ce78ce7e3fa18e02f1b1c9db2785b9b54dbae78cecca3f5d0c"
+    }
+  ],
+  "prior_overlap": "239 copy-only/all-same-input laws; step121 source edits;234 TB3 baseline. This is a new explicit drift/run grid, not a rerun or an Eye fit."
+}

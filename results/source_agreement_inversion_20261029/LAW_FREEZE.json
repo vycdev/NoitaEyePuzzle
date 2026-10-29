@@ -1,0 +1,90 @@
+{
+  "status": "SEALED",
+  "utc": "2026-10-29T18:41:51.532884+00:00",
+  "training_packets": 96,
+  "adjustable_coefficients": 0,
+  "formula": "sum_s pi_i(s) pi_j(Delta^-1(s)); Delta=D_i^-1 D_j",
+  "banks": "pi_a is point mass at key.read[key.pi[a]] (pi defaults to identity); all training keys have one site per letter",
+  "interpretation": "Exact known-text/key/state identity, not an independent stochastic or source-only predictor. Nontrivial population forecasts would require integrating unknown future states/readers.",
+  "training": {
+    "TB3-S0": {
+      "S2": {
+        "n": 32,
+        "missing": 0,
+        "median": 37.5,
+        "central95": [
+          13.0,
+          84.0
+        ]
+      },
+      "E8": {
+        "n": 32,
+        "missing": 0,
+        "median": 0.45993589743589747,
+        "central95": [
+          0.18518518518518517,
+          0.8484848484848485
+        ]
+      }
+    },
+    "DP2-S0": {
+      "S2": {
+        "n": 32,
+        "missing": 0,
+        "median": 16.0,
+        "central95": [
+          9.0,
+          38.0
+        ]
+      },
+      "E8": {
+        "n": 32,
+        "missing": 0,
+        "median": 0.22478991596638653,
+        "central95": [
+          0.0,
+          0.7272727272727273
+        ]
+      }
+    },
+    "GX-S0": {
+      "S2": {
+        "n": 32,
+        "missing": 0,
+        "median": 18.0,
+        "central95": [
+          8.0,
+          59.0
+        ]
+      },
+      "E8": {
+        "n": 32,
+        "missing": 0,
+        "median": 0.33125,
+        "central95": [
+          0.0,
+          0.6779661016949152
+        ]
+      }
+    }
+  },
+  "inputs": [
+    {
+      "path": "results/joint_corner_encoder_20261029/generated/pilot_packets.jsonl",
+      "bytes": 13965061,
+      "sha256": "f4fb699a9d12505996f98f6c992e2e0cecd49c1353d821a540289a30c78bedad"
+    }
+  ],
+  "code": [
+    {
+      "path": "results/source_agreement_inversion_20261029/law_v2.py",
+      "bytes": 5196,
+      "sha256": "e3e6562af830a69b9513d9c65734c7957f8a0dd07f5afc76ff2d25c76be5b303"
+    },
+    {
+      "path": "results/source_agreement_inversion_20261029/common.py",
+      "bytes": 2171,
+      "sha256": "89abc77471f6ca6889d3dc585caa1cddf56e12e419856fa9c3e4d38029ca8aa1"
+    }
+  ]
+}
