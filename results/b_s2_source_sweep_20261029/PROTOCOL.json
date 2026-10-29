@@ -1,0 +1,560 @@
+{
+  "task": "step97 lane2 b-versus-S2 source-law sweep",
+  "start_utc": "2026-10-29T11:27:57+00:00",
+  "freeze_utc": "2026-10-29T11:30:13.037100+00:00",
+  "cap_seconds": 10800,
+  "delivery_reserve_seconds": 600,
+  "synthetic_only": true,
+  "Eye": {
+    "card_sha256": "151a873abb487725e5c14b0fb7111d3be36359bb4823c98aa10bf64a5217faeb",
+    "S2": 66,
+    "opportunities": 1152,
+    "drop_E1W1": 48,
+    "drop_opportunities": 1120,
+    "access": "Stored exact scalars from card v2 and counts from owner prompt only. No raw or cached Eye arrays read/hash, no new Eye statistic."
+  },
+  "framing": {
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "opening_pairwise": [
+      24,
+      24,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      24,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      9,
+      9,
+      9,
+      5,
+      5,
+      5,
+      20,
+      20,
+      20
+    ]
+  },
+  "source": {
+    "primary": "Unchanged step76 totalEye(trial,.6), implemented in scripts/mixing_dial_confirmation_20261029.cjs; nine pinned public books, manufactured opening tree, natural background with12% substitutions, same optional/forced motif copies; no rejected or replaced draw.",
+    "step90_A_exactly_card_default": true,
+    "evidence": "Step90 Q.source(A) calls W.totalEye(.6); card default sampler totalEye function identical after comment/whitespace removal. Oracles also compare complete source arrays. ArmA is primary, no separate different source.",
+    "armB": "Unchanged step90 Q.source(B): natural background with12% substitutions and no motif copies.",
+    "books": [
+      {
+        "language": "en",
+        "book": 1400,
+        "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+        "bytes": 1058204,
+        "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+      },
+      {
+        "language": "en",
+        "book": 1342,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+        "bytes": 772386,
+        "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+      },
+      {
+        "language": "en",
+        "book": 5186,
+        "path": "data/reference_texts/kalevala_english_pg5186.txt",
+        "bytes": 870311,
+        "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+      },
+      {
+        "language": "fi",
+        "book": 11940,
+        "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+        "bytes": 691477,
+        "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+      },
+      {
+        "language": "fi",
+        "book": 13691,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+        "bytes": 878149,
+        "sha256": "0183ad86ab8b1c45547c3faff7b73892886b57d5f19613ff530803bb068c6bdf"
+      },
+      {
+        "language": "fi",
+        "book": 13920,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+        "bytes": 937043,
+        "sha256": "8c9bf20b2c61f6928b98273422e93bd3e3f7363ad7e0d76e867feb61195c8888"
+      },
+      {
+        "language": "fi",
+        "book": 36190,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt",
+        "bytes": 598274,
+        "sha256": "868485857fa444782287c0f5aa1de826f8f35cc4e007d6c3e3ff8eca51aaa3a9"
+      },
+      {
+        "language": "fi",
+        "book": 7000,
+        "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+        "bytes": 658382,
+        "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+      },
+      {
+        "language": "fi",
+        "book": 45046,
+        "path": "data/raw/gutenberg_45046_finnish.txt",
+        "bytes": 539923,
+        "sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2"
+      }
+    ]
+  },
+  "pins": [
+    {
+      "path": "results/finite_m_card_s2_20261029/run.py",
+      "bytes": 26183,
+      "sha256": "8b87fd35c7e2814155267e71668850f27ec2497d81c0dd4c3e52819a994d68ff"
+    },
+    {
+      "path": "results/finite_m_card_s2_20261029/worker.cjs",
+      "bytes": 3964,
+      "sha256": "8cd53293abe8614c1363c7e675f578b288df51a8ba82d27bb8209e6c1302caf5"
+    },
+    {
+      "path": "results/route_lock_followup_20261029/worker.cjs",
+      "bytes": 6351,
+      "sha256": "8dc514f7e077ba04bf9a686ecad973484201b2ec9df6653de941339fc1d9a3f0"
+    },
+    {
+      "path": "scripts/anomaly_scan_20261025.cjs",
+      "bytes": 26350,
+      "sha256": "d992bcc5efa89f0e097cd454013139ae276010ac91b07b68129a4aa9fecced2e"
+    },
+    {
+      "path": "scripts/card_redteam_20261029.cjs",
+      "bytes": 3731,
+      "sha256": "940d9d1bc8b8f05306cd2bfbf5e4afa7dd2e86951574ccb47b0a3b36e82ffbc6"
+    },
+    {
+      "path": "scripts/family_discrimination_20261027.cjs",
+      "bytes": 5663,
+      "sha256": "44752a06433f5fe13396b56515a369e19bf9ab5a4eae642348220de9cf983457"
+    },
+    {
+      "path": "scripts/fingerprint_catalogue_20261029.cjs",
+      "bytes": 8306,
+      "sha256": "29b8ac200fe91e124f56c8408f9919fdc8d75d9ed5ffca4ff69329d425bf033b"
+    },
+    {
+      "path": "scripts/idea_marathon_5_20261028.cjs",
+      "bytes": 20052,
+      "sha256": "e791baeaab1db4e3bd4af2f4896906e9b7020f12eb47c559322e60cbc096a15c"
+    },
+    {
+      "path": "scripts/isomorph_selection_matched_20261028.cjs",
+      "bytes": 3953,
+      "sha256": "0969e6ffd96efd6ca8d580a0024d2e4860d7b50f7678c1a313dcd7b2c64e5528"
+    },
+    {
+      "path": "scripts/map_continuity_20261029.cjs",
+      "bytes": 5627,
+      "sha256": "d611043e541c3b6e7de03b8bb0f8d18c2bc46d244f8b4c3e93a860a4928dd945"
+    },
+    {
+      "path": "scripts/marathon7_encoders_20261029.cjs",
+      "bytes": 5358,
+      "sha256": "cf05e8374e3e38835e5f59bb7c6cd7fb06e5a6475a4466d5e012e3248976ffe3"
+    },
+    {
+      "path": "scripts/marathon8b_card_20261029.py",
+      "bytes": 9549,
+      "sha256": "63a17bac5878b6de1cea49c43ca8ed0b92fa4fbf278b370e7b71d754f98b48ab"
+    },
+    {
+      "path": "scripts/marathon8b_context_20261029.cjs",
+      "bytes": 8680,
+      "sha256": "db91abeeaf3a95809d478147c3bc51af904fc6710cbdfe2e3a39e444632d0f60"
+    },
+    {
+      "path": "scripts/marathon8b_deckkeys_20261029.cjs",
+      "bytes": 1837,
+      "sha256": "5629873b08d5f360eb60a01aebb71e4996530d032cdd039f4d8c2b4e8b2e945b"
+    },
+    {
+      "path": "scripts/marathon8b_detector_20261029.cjs",
+      "bytes": 1965,
+      "sha256": "1fea672fb215dec38e7c9a64ef6888e5bd05c1059eba9d19ce8efa1c3d53cdaa"
+    },
+    {
+      "path": "scripts/marathon8b_encoders_20261029.cjs",
+      "bytes": 5790,
+      "sha256": "3a1447a5a57a191d4350ccb74175ed77d8d60903d6212dc6cde39dd3186cc24e"
+    },
+    {
+      "path": "scripts/marathon8b_sampler_20261029.cjs",
+      "bytes": 2839,
+      "sha256": "6c526e72a263802146fdb33d2ea8cf2adbfe51d72d705b4262d376eb9ea46ae8"
+    },
+    {
+      "path": "scripts/marathon8b_worker_20261029.cjs",
+      "bytes": 3916,
+      "sha256": "febb971bf7df16a19eddf238326b6e34a280e0b045dccd4a5c05d6b65b4e749c"
+    },
+    {
+      "path": "scripts/matched_dose_redteam_20261029.cjs",
+      "bytes": 7019,
+      "sha256": "c514524f3f56ded7c64d53e38b14396a393eab26caea213fc254da60e59a4332"
+    },
+    {
+      "path": "scripts/mixing_dial_confirmation_20261029.cjs",
+      "bytes": 5673,
+      "sha256": "cf205fe47832090c83b22489c37b7ce2b6c144f02e67b2ea20526d5dbeaafe5e"
+    },
+    {
+      "path": "scripts/mixing_dial_flatness_20261029.cjs",
+      "bytes": 4737,
+      "sha256": "e824493c5b4481c2fc9edc26c53ac6d5c79afb4fc100bc57ee8b99050d7d387e"
+    },
+    {
+      "path": "scripts/near_class_hybrid_20261025.cjs",
+      "bytes": 16233,
+      "sha256": "0d02388509bc90fced3fbebdb52a1ef1d692c1a7b461f7f0ba815396da01e87a"
+    },
+    {
+      "path": "scripts/near_class_hybrid_network_20261025.cjs",
+      "bytes": 6431,
+      "sha256": "462ce8fa0d2a3e8e10b8bab40cd78ccc7805376ed7af2de6bff87e655d321df8"
+    },
+    {
+      "path": "scripts/post_divergence_returns_20261029.cjs",
+      "bytes": 9014,
+      "sha256": "2fd8ba482e91c5e4797fe552854a95fd82a53df03b03fb7dec72e67aa73a7723"
+    },
+    {
+      "path": "scripts/related_text_models_20261025.cjs",
+      "bytes": 23981,
+      "sha256": "b7be800538cbc8202ef88093f07d496fdddfb436f39efb8611c37b8fbe9a00c2"
+    },
+    {
+      "path": "scripts/related_text_models_isomorph_20261025.cjs",
+      "bytes": 5324,
+      "sha256": "3bd28929517d19c71115c2b532cf4410cefaa62d0c5f195ee93c7f1268671942"
+    },
+    {
+      "path": "scripts/related_text_models_words_20261025.cjs",
+      "bytes": 9848,
+      "sha256": "6bcc7a3e317136a15c4a85385caf1475679241f888934f8efd88d369f15a57ea"
+    },
+    {
+      "path": "scripts/repeat_map_20261029.cjs",
+      "bytes": 18080,
+      "sha256": "0f0d51990821566a68b05d68f71468d7ff7fcabf73f235a64b135d72c96bc277"
+    },
+    {
+      "path": "scripts/repeat_map_redteam_null_20261029.cjs",
+      "bytes": 2613,
+      "sha256": "3a41209f875670eff9539ae84f34d6201afdc9f2db1d2561a4b6d7286671e69f"
+    },
+    {
+      "path": "scripts/repeat_map_redteam_synthetic_20261029.cjs",
+      "bytes": 6206,
+      "sha256": "122428632919251899bee2323602a1b45893d1986922df54561b063e7f227bc1"
+    },
+    {
+      "path": "scripts/repetition_structure_20261029.cjs",
+      "bytes": 5899,
+      "sha256": "1d18f2c73b79127addfbc5be54be7a5c02b8bf386a38d616c3f01259cfb6f883"
+    },
+    {
+      "path": "scripts/s2_full_rejection_20261029.cjs",
+      "bytes": 3175,
+      "sha256": "cf24633c33113bbb6b643f7fd71b9228030aab0261becb752669e058e0f88d27"
+    },
+    {
+      "path": "scripts/s2_robust_null_20261029.cjs",
+      "bytes": 5420,
+      "sha256": "b6f5c318f4e66f0e54187af761f717dc0098f92bd1f08659864e446707cbd520"
+    },
+    {
+      "path": "scripts/selection_matched_families_null_20261028.cjs",
+      "bytes": 5948,
+      "sha256": "58fee3da0ee8d16b27fcd903ab0593ae4ff0a79ac56693b8fcbbe2ef6525b9f6"
+    },
+    {
+      "path": "scripts/selection_matched_families_plants_20261028.cjs",
+      "bytes": 7719,
+      "sha256": "f838d5419c35c530b41a84e8ccf6c2df34258c0f07ff08cf58b9dd8fdeb19f2e"
+    },
+    {
+      "path": "scripts/t01_tracker_followup_20261029.cjs",
+      "bytes": 2816,
+      "sha256": "bdb297e0a53bbaf0e6678749921b0bbb707f66fe2552d6dcef3204106f309876"
+    },
+    {
+      "path": "results/marathon8b_20261029/FINGERPRINT_CARD_V2.json",
+      "bytes": 5088,
+      "sha256": "151a873abb487725e5c14b0fb7111d3be36359bb4823c98aa10bf64a5217faeb"
+    },
+    {
+      "path": "results/mixing_dial_confirmation_20261029/SAMPLER.diff",
+      "bytes": 2826,
+      "sha256": "1d45a243e38e7cc1751d9f2c9d3c5f72b782d3bfece35839309a4bf0cc0a3a78"
+    },
+    {
+      "path": "results/fingerprint_catalogue_20261029/PROTOCOL.json",
+      "bytes": 22499,
+      "sha256": "3b4f0739d628279181fb83ac1c5150abd83910ce2245ae20baeb5ffdc0385e05"
+    },
+    {
+      "path": "results/route_lock_followup_20261029/PROTOCOL.json",
+      "bytes": 5341,
+      "sha256": "77583372e7cfb7aa6fe63f0035e83710d6d2b96cf119242168040fc3bbe19caa"
+    },
+    {
+      "path": "results/s2_full_rejection_20261029/PROTOCOL.json",
+      "bytes": 19829,
+      "sha256": "d42288333b477db0bfd258569838dc79a06667a2496686376de07653cef8dcf5"
+    },
+    {
+      "path": "results/s2_full_rejection_20261029/GENERATED_MANIFEST.json",
+      "bytes": 16562,
+      "sha256": "efeeac57eccfa2f6e1b90ccee299d8748c9c7b6471bc88add809d6ef5032a1e3"
+    },
+    {
+      "path": "results/route_lock_followup_20261029/GENERATED_MANIFEST.json",
+      "bytes": 4099,
+      "sha256": "aa4183d06e0a13d50c65cd2f4536faa928e33410250d72b8e7a09ad768c798b2"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/near_class_replication_20261025/generated/sources/pg1400.txt",
+      "bytes": 1058204,
+      "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+      "bytes": 772386,
+      "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/data/reference_texts/kalevala_english_pg5186.txt",
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/near_class_replication_20261025/generated/sources/pg11940.txt",
+      "bytes": 691477,
+      "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+      "bytes": 878149,
+      "sha256": "0183ad86ab8b1c45547c3faff7b73892886b57d5f19613ff530803bb068c6bdf"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+      "bytes": 937043,
+      "sha256": "8c9bf20b2c61f6928b98273422e93bd3e3f7363ad7e0d76e867feb61195c8888"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt",
+      "bytes": 598274,
+      "sha256": "868485857fa444782287c0f5aa1de826f8f35cc4e007d6c3e3ff8eca51aaa3a9"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/data/reference_texts/kalevala_finnish_pg7000.txt",
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/data/raw/gutenberg_45046_finnish.txt",
+      "bytes": 539923,
+      "sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/s2_full_rejection_20261029/generated/descriptive_A_packets.jsonl",
+      "bytes": 3277962,
+      "sha256": "ef7fe49a50c54687f74f2b19755ae6057e5bbbda7d000d471d351a0686b6375f"
+    },
+    {
+      "path": "results/route_lock_followup_20261029/generated/pilot_data_packets.jsonl",
+      "bytes": 7924032,
+      "sha256": "d7bc83f8de4a4f9a6bbc738997bf6245ac10734c2962352c4e5fb270228e0afc"
+    },
+    {
+      "path": "results/route_lock_followup_20261029/generated/pilot_data_scores.jsonl",
+      "bytes": 368736,
+      "sha256": "55f774171b219844647bc29d8cadbcc87ebf9ba14d32bfb66ed529ad5519e1ee"
+    },
+    {
+      "path": "results/mixing_dial_confirmation_20261029/generated/confirm_statistics.json",
+      "bytes": 739010,
+      "sha256": "e3239402d35f55485a17148d162dce431f90c6115c0f5be105368589742f19f6"
+    },
+    {
+      "path": "results/b_s2_source_sweep_20261029/b_s2_sweep_run.py",
+      "bytes": 23846,
+      "sha256": "e1fbfe9a330e87e285a39b628896fe30636501a3fd1d808712bd0a15e1087f86"
+    },
+    {
+      "path": "results/b_s2_source_sweep_20261029/b_s2_sweep_worker.cjs",
+      "bytes": 2610,
+      "sha256": "931e190c6caaa8c56d78a509ff6ffcb4235490c49b3d455b22f6cdbf97a38fd8"
+    },
+    {
+      "path": "results/finite_m_card_s2_20261029/PROTOCOL.json",
+      "bytes": 20541,
+      "sha256": "fe69ff518b13d9f8a33824c272cf604309301a300cc5cbeba56f2bd409638181"
+    },
+    {
+      "path": "results/finite_m_refine_20261029/PROTOCOL.json",
+      "bytes": 33780,
+      "sha256": "d2e92854d2f9c544dd9623c9db6777299f38e86fb5c49856c430062fbdfe8b1c"
+    },
+    {
+      "path": "scripts/s2_robust_null_20261029.py",
+      "bytes": 18402,
+      "sha256": "7ecbe8da0e4260af4a8bb433c1890fe98101693eb245edea3776c5bddcae5c40"
+    },
+    {
+      "path": "results/finite_m_card_s2_20261029/generated/main_packets.jsonl",
+      "bytes": 20623953,
+      "sha256": "3b657c2538b05c2bc92653a359d8cfa67afd27883b0e269c55128b9b2a6f5edf"
+    },
+    {
+      "path": "results/finite_m_card_s2_20261029/generated/main_scores.jsonl",
+      "bytes": 638397,
+      "sha256": "37f7b1cb270a862bc710f7ab297d373b15e2739467c6a91831b4d3b58189a9f7"
+    },
+    {
+      "path": "results/finite_m_refine_20261029/generated/main_packets.jsonl",
+      "bytes": 25759456,
+      "sha256": "50f0bb7b98fdd05bc4b70a02484cf395ef965baea55abcf8b601a4f5483617b8"
+    },
+    {
+      "path": "results/finite_m_refine_20261029/generated/main_scores.jsonl",
+      "bytes": 797878,
+      "sha256": "6162636f65380a9b6b7ab8f5572b9a72771bdd992640e380bb7347393b31e5a8"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/s2_full_rejection_20261029/generated/reference_full_first64_B_packets.jsonl",
+      "bytes": 530473,
+      "sha256": "f11a9c281422ee226ad2769d401997bda727d3631894fcd1615bf6b742023465"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/s2_full_rejection_20261029/generated/reference_full_first64_C_packets.jsonl",
+      "bytes": 530228,
+      "sha256": "8393b20c735d321c437e474bbe638b105bf6f2e104b7d5248657966f4450a310"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/s2_full_rejection_20261029/generated/reference_full_first64_D_packets.jsonl",
+      "bytes": 530148,
+      "sha256": "3efad89b7555c4477d4219138413cd874195198a72ea8de6a7d1ef31b5543ac0"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/s2_full_rejection_20261029/generated/reference_full_first64_E_packets.jsonl",
+      "bytes": 530344,
+      "sha256": "43673f223270172124ff5314c395681733b4fe915ff90a901317719bae66fee7"
+    }
+  ],
+  "history": {
+    "92": {
+      "packets": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/finite_m_card_s2_20261029/generated/main_packets.jsonl",
+      "scores": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/finite_m_card_s2_20261029/generated/main_scores.jsonl"
+    },
+    "94": {
+      "packets": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/finite_m_refine_20261029/generated/main_packets.jsonl",
+      "scores": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/finite_m_refine_20261029/generated/main_scores.jsonl"
+    },
+    "90": {
+      "B": "/Users/vycdev/code/NoitaEyePuzzle/results/s2_full_rejection_20261029/generated/reference_full_first64_B_packets.jsonl",
+      "C": "/Users/vycdev/code/NoitaEyePuzzle/results/s2_full_rejection_20261029/generated/reference_full_first64_C_packets.jsonl",
+      "D": "/Users/vycdev/code/NoitaEyePuzzle/results/s2_full_rejection_20261029/generated/reference_full_first64_D_packets.jsonl",
+      "E": "/Users/vycdev/code/NoitaEyePuzzle/results/s2_full_rejection_20261029/generated/reference_full_first64_E_packets.jsonl"
+    }
+  },
+  "cells": {
+    "arms": [
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "m": [
+      8,
+      12,
+      16,
+      20
+    ],
+    "pilot_n": 64,
+    "main_n": 256,
+    "full_B_pilot_n": 64,
+    "languages": "32EN32FI pilot;128EN128FI main;all9books each cell"
+  },
+  "namespaces": {
+    "base": 97000000,
+    "pilot": {
+      "B": 97000000,
+      "C": 97010000,
+      "D": 97020000,
+      "E": 97030000
+    },
+    "main": {
+      "B": 97100000,
+      "C": 97110000,
+      "D": 97120000,
+      "E": 97130000
+    },
+    "validation": 97099999
+  },
+  "allocation": "balanced increasing ids by trial%9;key_trial=trial;paired source trials across m within each arm;distinct arm/stage namespaces;no source replacement;pilot never reused",
+  "oracles": "4 step90 complete packet lines: first full B,C,D,E;4 step94 uniform lines:first m12,m16,m20 plus second m16. Exact packet bytes and S2 fields, stored step94 full card b fields and float hex;step90 did not save b,so independently score original/replay identically,never invent a historical b receipt. Any mismatch stops.",
+  "shape_gate": "Saved step90 packets in every B-E arm must retain exact lengths and36opening relations;drop incompatible arm before new plants.",
+  "pilot_rule": "One-sided asymptotic Mann-Whitney S2(m8>m16),ties/continuity corrected,p<.01 in each arm;drop failing arms. Full step90 convention B64 vs Bm8 one-sided b(full<m8),p<.01. If b gate fails or fewer than2arms survive,STOP too weak to tell.",
+  "card_rule": "n256: stored exact scalar inside inclusive inverse-ECDF central95 endpoints ranks7/250; each six structure items hits>=26/256 independently; triangle hit requires zero timed failures; any adjacent double kills. Joint structure count descriptive, not an extra threshold. Closure cap UNKNOWN kept as lower/upper count, never made a failure/success by dropping. Every card item needed.",
+  "S2_rule": "Use all eligible nonempty-prefix pairs, 32 positions strictly AFTER first mismatch to min length. Report primary66 and whole-pair E1/W1 removal48: median, central95, inclusive upper=(1+#>=Eye)/(n+1),lower=(1+#<=Eye)/(n+1), containment; endpoints7/250 at256,4/125 at128. Missing held as +infinity, no drop or zero imputation.",
+  "joint_rule": "m FITS iff every card item passes AND66 lies inside inclusive S2 central95 ranks7/250. Primary output is set of fitting m; do not interpolate/tune. Pair-removal48 is descriptive robustness and cannot rescue/kill primary FIT.",
+  "scalar_mask_dependency": "All six scalars use intact C.scalars(S,H);bc and T_bc require the intact detector H to construct their exclusion mask. H is therefore constructed for every packet solely as this prerequisite;C.score structure statistics/scope8closures and card structure reports run ONLY for cells with all6scalars and66containment passing. No structure evidence is reported for other cells.",
+  "corner_rule": "b >= exact110.9041095890411 AND S2 <=66 in same plant;exact two-sided Clopper-Pearson95. b tail uses same exact b threshold.",
+  "readings": {
+    "source_resolved": "at least1 B-E FIT cell AND corner>=13/256 in that cell",
+    "tension_robust": "every completed cell including historical uniform A receipts corner<=5/256;incomplete mandatory cells prevent this reading",
+    "mixed": "anything else;name highest corner cells and failed items"
+  },
+  "descriptive": "Per cell b/S2/drop medians and inverse-ECDF95,stored Eye inclusive add-one ranks,b tail/corner CP95,Spearman rho(b,S2). Per arm FIT m set. Fixed-m arm effects: one-sided MW B-E>A and B-E<A for both b andS2 against same-m A receipts;no multiplicity or inference claim. For m16 primary A comparator pools deduplicated92+94;also retain each separate receipt. Others A92m8,A94m12/m20.",
+  "time_short": "Main priority m12,m16,m8,m20;each m completes all retained arms. Check projected budget before layer;drop m20 first thenm8. Leave missing cells NOT RUN;no redraw or partial n256 verdict.",
+  "validation": "Every packet codec roundtrip1027,range0..82,zero adjacent doubles,exact lengths/all36opening relations,1152/1120opportunities;balanced languages/all9books,globallydistinct keys,paired sources. Independent short NumPy b,T_b,flatness,allS2 fields on20 seededrandom main packets;8complete byte replays.",
+  "threads": "One Python controller and one awaited Node --single-threaded --v8-pool-size=1 child; numeric/UV pools1. No subagents, detached workers, busy polling or other-process operations.",
+  "clock": "UTC start11:27:57Z,charge maxUTC andmonotonic+setup;before/after stages,10800s includes closeout;Mac never sleeps",
+  "owned": [
+    "results/b_s2_source_sweep_20261029/",
+    "notes/B_S2_SOURCE_SWEEP_20261029.md",
+    "notes/pending/step97_IDEAS_ROWS.md"
+  ],
+  "preservation": "Read-only historical inputs. No raw/cachedEye read/hash,newEye computation,C6,action-shape/N1/N2 tests,fitting,readable search,gate credit,SIGNAL,Tier2. No shared ledger/README/AGENTS/maps or otherpending edits;otherclones read-only. All writes/tmp/cache tasklocal;no installs/downloads/externalposts/login/game/processintervention/settings/powerlogs."
+}
