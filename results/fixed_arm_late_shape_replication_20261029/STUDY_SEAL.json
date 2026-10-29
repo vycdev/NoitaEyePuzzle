@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "files": {
+    "source.cjs": {
+      "sha256": "095e93fcf949b2238dc35459644d84dbc3f4fcd7e51f5031403b6d3454bb5f3f",
+      "bytes": 6227
+    },
+    "tc109.cjs": {
+      "sha256": "f7a72dcae966871928227b413f25befc9bb516756142253ecd51e71327a156c9",
+      "bytes": 4826
+    },
+    "encoders.cjs": {
+      "sha256": "0dc92d14014a7af9fca18ddb41d4eef5f3030c155eea834ed1d31cc915173880",
+      "bytes": 2906
+    },
+    "adapter.cjs": {
+      "sha256": "df79a5a9aa2dbc93b9678668b1b5afc27a836fe16b62905748c9a8abb0ffe1b0",
+      "bytes": 1099
+    },
+    "physical.py": {
+      "sha256": "17affdcc39e11879bcf1e80a5ee2b05153e5949bfcc29e67ae7e7d6c02d55fc5",
+      "bytes": 2906
+    },
+    "preflight.py": {
+      "sha256": "0c818e36121f6c06ee8f1fd305c3bd94d5849090f11e5b92a68fb97f3aec1525",
+      "bytes": 5945
+    },
+    "pipeline.py": {
+      "sha256": "da6eab2b43c1d81ca4b691957fcea6011cd18d3b17a0a924f3a5d65e5d8fadf5",
+      "bytes": 7846
+    },
+    "rehearsal.py": {
+      "sha256": "d07be0842987d342b0225c7539b875428d0078cfe04b8a4969e57e4b8ac47127",
+      "bytes": 3266
+    },
+    "pilot.py": {
+      "sha256": "ff69ed6c3f505993b48cc02a50c0543afc25397a58133110732d4bab2faed0fb",
+      "bytes": 1901
+    },
+    "main.py": {
+      "sha256": "a9e1a76e51e7e8ab43955c3339735da55410edce7f24f3499c6aac1610045e0c",
+      "bytes": 1213
+    },
+    "audit.py": {
+      "sha256": "813e4efc2803e1d9754112b1c025e43c82f9cf0f20192af2ad4c4588d691ac9a",
+      "bytes": 4348
+    },
+    "IDENTITIES_LAW_SEAL.json": {
+      "sha256": "836f9a7e74844b580b5f1e7c2f4f02badcf4dfb7df81130c52d1af161e828742",
+      "bytes": 3266
+    },
+    "PREFLIGHT.json": {
+      "sha256": "8fe3362c520805cb724836cab4208bf0909965608c7f064c3d15f45939f53008",
+      "bytes": 1212
+    },
+    "REHEARSAL.json": {
+      "sha256": "923d2805ffb8df45594886279c14c0c580137367811d77122f7a9b02f2858e2c",
+      "bytes": 1963
+    },
+    "PILOT.json": {
+      "sha256": "58b9f01a0bb2f1b1d9884b467f24d4ab803926715dcd64a03838178a93e52e51",
+      "bytes": 1123
+    }
+  },
+  "tolerance": {
+    "absolute": 1e-09,
+    "relative": 1e-10
+  },
+  "bootstrap_replicates": 4096,
+  "bootstrap_seed": 287900000,
+  "alpha": 0.01,
+  "holm_arms": [
+    "FA16",
+    "RA12"
+  ],
+  "groups": 128,
+  "selection_frozen_before_draw": true,
+  "excludes_eye_arrays": true
+}
