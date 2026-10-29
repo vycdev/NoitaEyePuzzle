@@ -1,9 +1,9 @@
 # Noita Eye Messages
 
-**Unsolved; no readable Eye text or key recovered.** [Step229](notes/JOINT_CORNER_ENCODER_20261029.md) tested TB3, DP2 and a context-gated mixture at two fixed copy rates on synthetic text. Context arms reached8–10/32 onset corners but missed S2=66 containment. The selected heavier-copy TB3 had3/32 versus2/32; its lower95% power was8.16%, forcing a stop before the128-pair main. Verdict: **NONE**; no Eye input or key fitting.
+**Unsolved; no readable Eye text or key recovered.** [Step260](notes/FORK_RELATIVE_SOURCE_KERNEL_20261029.md) tested a frozen source-only model of return timing after a shared-text fork. It passed both prediction tolerances in **9/28** changed-source cells, below22 required: total returns passed26/28, early share10/28. Verdict: **KERNEL FAIL**; the gated source inversion, capability trial and fresh tests did not run.
 
-Lane1 folded11finished handoffs /16research rows, with preserved prose, [content hashes](results/joint_corner_encoder_20261029/LEDGER_FOLD.json) and an idempotent replay. Running steps were excluded and historical stops remain intact. The [idea ledger](notes/IDEAS.md) and [research map](research-map.html) retain the earlier results and corrections.
+The earlier drift control changed only58/720 relevant pilot pair windows and left first-four agreement unchanged. All736 saved synthetic packets physically replayed, and the full calculation reproduced exactly. No Eye input or key fitting occurred.
 
-The owner's [98% plus certified-equivalence recovery gate](AGENTS.md) is unchanged and unpassed. Generated bulk stays ignored with SHA256/size manifests. No external research post was made.
+Lane1 folded8 pending handoffs /12 research rows with their caveats and stops preserved in the [ledger](notes/IDEAS.md), [fold receipt](results/fork_relative_source_kernel_20261029/LEDGER_FOLD.json) and [research map](research-map.html). The owner's [98% plus certified-equivalence recovery gate](AGENTS.md) remains unchanged and unpassed. Generated bulk is ignored with SHA256/size manifests.
 
 Build the map with `python scripts/build_research_map.py` and check it with `node tests/test_research_map.cjs`.

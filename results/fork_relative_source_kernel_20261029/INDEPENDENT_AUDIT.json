@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "packets": 736,
+  "physical_characters": 755872,
+  "independent_clock_and_hazard_checks": 847872,
+  "max_independent_float_sum_error": 2.3092638912203256e-13,
+  "universal_no_double_key_checks": true,
+  "no_double_packets": 736,
+  "source_clock_equals_cipher_clock": true,
+  "freeze_and_forecast_seals_unchanged": true,
+  "external_both": 9,
+  "external_E8_only": 10,
+  "external_S2_only": 26,
+  "audit_instrument_correction": "First supplementary audit demanded bit equality between Python3.12 compensated float sum and NumPy-scalar sequential sum. Observed1.95e-14 discrepancy on first packet; corrected only this audit tolerance to1e-10. Original frozen kernel and all predictions are unchanged.",
+  "limitation": "Replay and clock verification do not validate the statistical kernel; its binding gate failed."
+}

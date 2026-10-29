@@ -1,8 +1,135 @@
-On October 29, 2026, we tested whether shared natural text with clustered and declining edits could give the leading deck model enough late returns.
-None of the twenty-eight valid source settings met the frozen combined rule, and two requested settings were mathematically impossible.
-The reader-weighted formula reproduced every checked cell exactly because each supplied-key letter has one fixed reader, so it does not provide an independent forecast.
-The drift control failed, although physical replay and independent checks passed for the analyzed artificial messages.
-No readable Eye text appeared, finished handoffs were preserved in the ledger, and the next useful test is a fork-relative source law with a verified late-return control.
+On October 29, 2026, we tested whether the timing of shared text after a split predicts later repeated symbols in the leading deck model.
+The frozen prediction passed both checks in only nine of twenty-eight source settings, so the required gate failed.
+The earlier drift experiment changed few of the relevant pair windows and left its early agreement almost untouched.
+All saved artificial messages passed physical replay and the calculation reproduced exactly, while eight pending handoffs retained their original caveats in the ledger.
+No readable Eye text appeared, and a better validated prediction of reader paths is needed before testing new source laws.
+
+## Fork-relative source kernel step260 — October 29, 2026
+
+Synthetic Tier1; **KERNEL FAIL**, no Eye read/hash/fit or recovery credit. [Report](FORK_RELATIVE_SOURCE_KERNEL_20261029.md), [all28 cells](../results/fork_relative_source_kernel_20261029/VALIDATION.csv), [decision](../results/fork_relative_source_kernel_20261029/DECISION.json).
+
+| Date / tier / ID | Hypothesis / expected observation | Test | Result / numerical line | Limit |
+|---|---|---|---|---|
+|2026-10-29 / Tier1 / S2-260-source-kernel|Agreement, cumulative disagreements and last-disagreement gap forecast return timing across source laws.|Frozen6-parameter source-only fit on144 groups,144 held out; seal then28x16 saved252 cells.|NOTHING /KERNEL FAIL9/28 both tolerances versus22 required; S2 26/28, E8 10/28; all28 E8 predictions high.|S0 held-out medians pass; saved external aggregates were historically exposed; no refit, source inversion, capability or fresh draw.|
+|2026-10-29 / Tier1 / S2-260-conjugation|Agreeing actions preserve useful fixed reader paths while disagreements monotonically destroy them.|736 synthetic physical packets; global and reader-bank fixed-count transitions.|UNCLEAR /global F preserved on403,021 agreeing steps; reader F changes37.57% S0/40.19% external;66,792/290,407 external disagreements increase global F.|Conjugacy preserves global cycle structure, not reader relevance; no general monotone disagreement law.|
+|2026-10-29 / Tier1 / S2-260-drift-clock|252 negative drift produces a post-fork disagreement burst then sustained agreement.|Five L12 contrasts on4 pilot and16 main groups each; exact fork histories and return-bin recount.|NOTHING /only58/720 pilot and289/2880 main pair windows change; pilot first-four agreement unchanged; mean late agreement+0.573pp; five median late-share responses0.|Body-relative masks changed elsewhere; this is a weak relevant-window manipulation, not a refutation of every source intervention.|
+|2026-10-29 / Tier1 / S2-260-audit|The failed forecast is reproducible with exact physical and source-clock accounting.|736 packets /755,872 characters /847,872 opportunities; independent clocks, no-double legality, clean regeneration.|NOTHING /all checks pass, maximum independent sum difference2.31e-13; all coefficients, opportunity streams, forecasts and verdict reproduce.|Numerical/physical validity does not validate the statistical kernel or earn recovery-gate credit.|
+
+## Step260 lane1 pending-handoff fold — October 29, 2026
+
+8 handoffs and 12 new Tier1 rows integrated with original caveats and stops intact. [Receipt](../results/fork_relative_source_kernel_20261029/LEDGER_FOLD.json).
+
+<!-- step260-fold sha256:535ac48c9abc6b3ae1d39742a1a48e37bb3f93d1be8c0fac1ae0b68335c12856 step:235 -->
+
+### Step 235 handoff
+
+### Step 235 pending Tier 1 rows
+
+| Tier | Item | Result | Receipt |
+|---|---|---|---|
+| 1 | Exact wrong-class existence with supplied S, readers, and initial deck | A=4 case 223000002: CERTIFIED_ZERO, checked RUP proof; four A=6 cases: UNKNOWN after 600 seconds each. | [Step 235 report](STALLED_WRONG_CLASS_EXISTENCE_20261029.md) |
+| 1 | Complete-state SAT and class-block validation | Six tiny exhaustive observations agree; five planted keys and a known wrong-class control replay; 3,025 recipes yield 1,321 physical products. | [Controls](../results/stalled_wrong_class_existence_20261029/MECHANICAL.json) |
+
+One stalled A=4 plant has no different global plaintext class under its supplied shuffle, readers, and initial deck. The four stalled A=6 plants remain unresolved, and no readable decryption appeared.
+
+<!-- /step260-fold -->
+
+<!-- step260-fold sha256:c2bcee1555ea9e1a9de92acfb17c3845b14bd15ed95f519f830f685ddb6b72a5 step:237 -->
+
+### Step 237 handoff
+
+### Step 237 pending Tier 1 rows
+
+| Tier | Finding | Evidence | Status |
+|---|---|---|---|
+| 1 | Fresh physical keys and copy streams over the fixed five-arm source library yield TC ±.07 counts 4/16, 11/16, 12/16 at c=.2/.3/.4. | 576 paired synthetic packets; 32 source/key groups; direct and physical audits pass. | Descriptive replication failure; full finalizer rehearsal was post-main, so the requested complete pre-main barrier was not met. |
+| 1 | Graph rank reflects both new copies and background source sharing. | All three mechanisms show overlapping errors; arm E TC predictions round to .4. | No Eye estimate, exclusion, score change, or recovery-gate credit. |
+
+Fresh synthetic keys and copy streams did not make this estimator accurate enough on the three required held-out levels. The source plans were reused, and a late finalizer rehearsal means the replication does not meet the full requested pre-main procedure.
+
+<!-- /step260-fold -->
+
+<!-- step260-fold sha256:c407427b74c8073913eb0935d0738f20da70bb534066a62f23d00a3655e1ad23 step:241 -->
+
+### Step 241 handoff
+
+### Step241 Tier1 handoff (lane4)
+
+|Hypothesis|Expected observation|Test|Result|Numerical receipt|
+|---|---|---|---|---|
+|A copy-graph curve identifies added-copy quotas under independent natural suffixes.|At least26/32 within±.07 at each c=.2/.3/.4.|32 I training and32 heldout groups, six quotas, fixed TC curve.|UNCLEAR: synthetic source capability, no cipher SIGNAL.|TC32/30/29; O3 with TC curve32/30/28; Q4 28/17/6 per32.|
+|The independent-source curve transfers to all five historical source arms.|Each A–E arm meets all three fixed thresholds with unchanged calibration.|32 paired test groups per arm, all quotas and TC/O3/Q4;4,032 production packets total.|NOTHING for general A–E transfer; C passes under TC.|TC A2/8/8, B25/29/22, C32/29/29, D3/11/10, E0/0/0 per32; O3 passes B/C; Q4 misses all.|
+
+The calibration and complete transfer tables passed independent physical, graph, detector, provenance, fit and count audits, and no Eye text was sought or recovered. An accidental preproduction read exposed old224 numerical tables before sealing, so delayed-exposure compliance and historical blinding are not claimed; the report is notes/COPY_GRAPH_SOURCE_TRANSFER_20261029.md and supplies no Eye estimate, likelihood, bits, weights or source exclusion.
+
+<!-- /step260-fold -->
+
+<!-- step260-fold sha256:1c79f0a3a0a5976c6b0e6e1d93b98e2fa3fe456321fea6a7edf645da8aafe980 step:245 -->
+
+### Step 245 handoff
+
+### Step 245 handoff
+
+The independent ciphertext recount agrees with step 227's exact scalar and rank results for all 3,200 saved packets in 19 cohorts, including the five ties that step 201's floating comparison put on the other side. Its full row audit and 24 supplied-key round trips passed, but the supplemental historical comparator was written after the census seal, so this is not a fully pre-frozen validation protocol.
+
+| Tier | Direction | Result | Evidence |
+| --- | --- | --- | --- |
+| 1 | Independently rebuild saved ciphertext scalar ranks with rational arithmetic | 3,200/3,200 exact rows and 19/19 tables agree with 227; 1,073 corners and 833 triples; five known 201 float tie-direction changes; 24 distinct physical checks pass. Preparation/access-order limitations prevent a clean protocol PASS; no new Eye probability or recovery credit. | [Step 245 report](EXACT_RATIONAL_CENSUS_INDEPENDENT_20261029.md) |
+
+<!-- /step260-fold -->
+
+<!-- step260-fold sha256:c848398739123c61dda0935c1c6e0983c07061de53c193af1e4171ca27b06d23 step:246 -->
+
+### Step 246 handoff
+
+| Tier | Result | Evidence | Limit |
+|---|---|---|---|
+| 1 | Complete-action synthetic class reconstruction | 16/16 counts match step 207; all closures cover 83 sites. Step 179's 342 reachable-action diagnostics, 3,138 explicit fields, 696 digests and 61,248 probe replays match; 240 distinct non-menu samples re-encrypt across 15 classes. | `main_1_0` has 45 class members and a 45-member menu, so it has no non-menu samples. This is an exposed supplied-key construction, not recovery or a family-weight result. |
+
+All sixteen synthetic constructed functional counts agree with the historical census, and the previously omitted reachable-action diagnostic now reconciles. The required non-menu sampling is impossible for the one class whose menu exhausts its entire physical product; the original sealed output remains unchanged.
+
+<!-- /step260-fold -->
+
+<!-- step260-fold sha256:291f75726b6275a86612946324ee1d54536e67bb17f57a658fa8a6e70c258179 step:247 -->
+
+### Step 247 handoff
+
+| Date / tier | Idea | Result | Interpretation |
+|---|---|---|---|
+| 2026-10-29 / Tier 1 | Engineered-source long-return replication preparation | INCOMPLETE: 239 saved passage records reconcile, including 3 positions versus 2 fixed arrows; physical positive instrument has a 15-position run and 42 offsets. | No pilot, fresh cohort, structure-floor results or Eye evidence; preparation and independent validation remain unfinished. [Report](ENGINEERED_SOURCE_COMPLETE_REPLICATION_20261029.md). |
+
+The corrected development detector matches all eight disclosed saved packets and the physical instrument demonstrates a long return and multiple offsets. The full independent preparation barrier and fresh replication were not completed, so these checks do not establish the behavior of either source law in a new cohort.
+
+<!-- /step260-fold -->
+
+<!-- step260-fold sha256:0c86c20b7d89dcf989638e9b8abff70d6441383ce31e937250a52a9b13f2493c step:248 -->
+
+### Step 248 handoff
+
+### Step 248 handoff — lane 2
+
+SG4 passed the single-arm saved-proxy capability gate at n=48, but its fresh balanced 48-pair pilot received **NONE** because the E8 sign test was p=.557283 (24/24 directions), despite passing all structure, zero-double, S2 and b criteria. The frozen 128-pair main was not drawn; no readable Eye text appeared, and no Eye input, key fit, recovery-gate credit or family exclusion occurred.
+
+| Tier | Idea / hypothesis | Expected observation | Test and result | Numerical scope / limits | Evidence |
+|---|---|---|---|---|---|
+| 1 | SG4 alone can clear the step238 capability gate without the underpowered BC4/LR4 arms. | The unchanged GX-S0 proxy supports a planted E8 decrease .10 and S2 increase15 at n48 or64 under the unadjusted exact sign endpoint. | **UNCLEAR for physical effect; capability PASS.** Reused238 integer-count planting and balanced4096 resamples; exact paired-magnitude diagnostic provides no power advantage. | n48 sign power .885254, lower95 .876736; n64 .968262, lower .963379; magnitude .870361/.952637. Actual saved ties0/32, floor2^-32; selected pilot48. Proxy planning only. | [Report](SG4_CONTEXT_GATE_TEST_20261029.md); results/sg4_context_gate_test_20261029/CAPABILITY.json |
+| 1 | The frozen eight-swap SG4 six-site context gate can delay returns while retaining return mass, concentration and all structure floors against fresh paired121 TB3-S0. | All six floor frequencies pass; zero doubles; S2 interval contains66; b median>=110.904; positive E8 decrease with exact sign p<.01. | **NOTHING in this frozen pilot; label NONE.** Only the sign-test criterion fails; main128 is NOT_RUN under the binding stop. | 48 pairs,24EN/24FI. SG4 median S2/b/E8=59/267.429224/.420748; S2[30,109]. TB3=31/175.333333/.452851; S2[18,93]. SG4 floor hits44/46/46/44/46/19, need5 each; doubles0; E8 decrease .000939445; signs24/24/0, p=.557283251357; onset2/48 vs3/48; both any13=0,maxrun7. SG4 paired E8/S2 variances .036408994/357.418440 vs GX proxy .039638494/243.474798. All96 packets independently roundtrip,16-pair scalar/lag recount,8-pair structure check,8 paired seed replays pass. No retuning or exclusion. | [Report](SG4_CONTEXT_GATE_TEST_20261029.md); results/sg4_context_gate_test_20261029/PILOT.json and AUDIT.json |
+
+NEXT: Diagnose the SG4 paired return-lag changes on the sealed synthetic pilot, separating synchronized copied continuations from context burn-in without retuning the encoder.
+
+<!-- /step260-fold -->
+
+<!-- step260-fold sha256:878d4b734a22e95201ee242f3469ddf8f3466ce35d2aeee2a4b72155412c1cb3 step:255 -->
+
+### Step 255 handoff
+
+Step 255 reconstructed the four saved synthetic bank families with the specified cyclic label translation and independently checked all 6,575 matching intervals. Whole-bank survival was rare except in S02, while many intervals retained a partial output mapping and finite suffixes do not establish future settling.
+
+| Tier | Idea / result | Evidence and limit |
+|---|---|---|
+| 1 | Corrected cyclic-label saved-bank census | 224 packets, 190,335 run-ticks; 788 whole-bank and 2,849 whole-visited intervals, 41 censored fixed-map suffixes. Informed exposed synthetic cohort only; no Eye fit or SIGNAL. [Report](CYCLIC_LABEL_BANK_CENSUS_20261029.md). |
+
+<!-- /step260-fold -->
 
 ## Step252 publication-rebase handoff arrivals — October 29, 2026
 
