@@ -1,0 +1,224 @@
+{
+  "passed": true,
+  "utc": "2026-10-29T14:54:00.821525+00:00",
+  "charged_awake_seconds": 742.821525,
+  "unchanged_protocol_pins": true,
+  "unchanged_threshold": true,
+  "all_stage_and_bulk_seals_match": true,
+  "final_prereg_and_attempt_match": true,
+  "eye_input_reopened": false,
+  "eye_statistic_recomputed": false,
+  "total_fresh_packets": 960,
+  "supplied_key_roundtrip_characters": 985920,
+  "distinct_trial_ids": 960,
+  "distinct_key_hashes": 960,
+  "allocation": {
+    "calibration_uniform_A": {
+      "n": 85,
+      "language": {
+        "en": 43,
+        "fi": 42
+      },
+      "books": [
+        1342,
+        1400,
+        5186,
+        7000,
+        11940,
+        13691,
+        13920,
+        36190,
+        45046
+      ]
+    },
+    "calibration_uniform_BE3": {
+      "n": 85,
+      "language": {
+        "en": 42,
+        "fi": 43
+      },
+      "books": [
+        1342,
+        1400,
+        5186,
+        7000,
+        11940,
+        13691,
+        13920,
+        36190,
+        45046
+      ]
+    },
+    "calibration_uniform_E": {
+      "n": 86,
+      "language": {
+        "en": 43,
+        "fi": 43
+      },
+      "books": [
+        1342,
+        1400,
+        5186,
+        7000,
+        11940,
+        13691,
+        13920,
+        36190,
+        45046
+      ]
+    },
+    "pilot_TC_BE3": {
+      "n": 32,
+      "language": {
+        "en": 16,
+        "fi": 16
+      },
+      "books": [
+        1342,
+        1400,
+        5186,
+        7000,
+        11940,
+        13691,
+        13920,
+        36190,
+        45046
+      ]
+    },
+    "pilot_uniform_BE3": {
+      "n": 32,
+      "language": {
+        "en": 16,
+        "fi": 16
+      },
+      "books": [
+        1342,
+        1400,
+        5186,
+        7000,
+        11940,
+        13691,
+        13920,
+        36190,
+        45046
+      ]
+    },
+    "family_TC_BE3": {
+      "n": 128,
+      "language": {
+        "en": 64,
+        "fi": 64
+      },
+      "books": [
+        1342,
+        1400,
+        5186,
+        7000,
+        11940,
+        13691,
+        13920,
+        36190,
+        45046
+      ]
+    },
+    "family_uniform_BE3": {
+      "n": 128,
+      "language": {
+        "en": 64,
+        "fi": 64
+      },
+      "books": [
+        1342,
+        1400,
+        5186,
+        7000,
+        11940,
+        13691,
+        13920,
+        36190,
+        45046
+      ]
+    },
+    "family_Hb_BE3": {
+      "n": 128,
+      "language": {
+        "en": 64,
+        "fi": 64
+      },
+      "books": [
+        1342,
+        1400,
+        5186,
+        7000,
+        11940,
+        13691,
+        13920,
+        36190,
+        45046
+      ]
+    },
+    "family_O3_BE3": {
+      "n": 128,
+      "language": {
+        "en": 64,
+        "fi": 64
+      },
+      "books": [
+        1342,
+        1400,
+        5186,
+        7000,
+        11940,
+        13691,
+        13920,
+        36190,
+        45046
+      ]
+    },
+    "family_uniform_E": {
+      "n": 128,
+      "language": {
+        "en": 64,
+        "fi": 64
+      },
+      "books": [
+        1342,
+        1400,
+        5186,
+        7000,
+        11940,
+        13691,
+        13920,
+        36190,
+        45046
+      ]
+    }
+  },
+  "literal_audit": {
+    "passed": true,
+    "literal_scores": 960,
+    "max_score_error": 0.0,
+    "exact_rational_hits": true,
+    "all_flags_match": true,
+    "renaming_checks": 48,
+    "supplied_key_scatter_decodes": {
+      "uniform_A": 4,
+      "uniform_BE3": 4,
+      "uniform_E": 4,
+      "TC_BE3": 4,
+      "Hb_BE3": 4,
+      "O3_BE3": 4
+    },
+    "supplied_key_scatter_characters": 24648,
+    "eye_reads": 0,
+    "independence": "separate scalar counter and scatter state; same executor; Hb causal RNG shared with step119"
+  },
+  "python_ast_and_node_syntax": "PASS",
+  "staged_artifact_budget": {
+    "passed": true,
+    "command": "/Users/vycdev/eyeloop/venv/bin/python -B scripts/check_artifact_budget.py",
+    "scope": "staged own files; metadata only; final repeat before commit"
+  },
+  "no_research_map_build": true,
+  "no_helpers_remaining": true
+}

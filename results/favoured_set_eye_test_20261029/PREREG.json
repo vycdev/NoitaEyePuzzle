@@ -1,0 +1,158 @@
+{
+  "utc": "2026-10-29T14:47:58.770775+00:00",
+  "protocol": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/favoured_set_eye_test_20261029/PROTOCOL.json",
+    "bytes": 14753,
+    "sha256": "5d0eb2a5063c29c1b1a961f7059a9bc0d8e3e0b0658de6b8d3352c8469668f9f"
+  },
+  "threshold": {
+    "n": 256,
+    "tau": 0.08167097614201096,
+    "order_one_based": 244,
+    "strict": true,
+    "training_flags": 12,
+    "source_counts": {
+      "A": 85,
+      "BE3": 85,
+      "E": 86
+    },
+    "min": -0.0621507367721677,
+    "median": 0.012478714826461956,
+    "max": 0.13415817691688298,
+    "utc": "2026-10-29T14:46:04.134296+00:00"
+  },
+  "family": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/favoured_set_eye_test_20261029/FAMILY.json",
+    "bytes": 1395,
+    "sha256": "d725e2b18cd92eaea7a22c821ac63bc0ccf4e0481234bb92ff9d4c6a20b0ca5b"
+  },
+  "likelihood_ratios": {
+    "Hb_BE3": {
+      "FLAG": 1.25,
+      "NO_FLAG": 0.9741379310344828
+    },
+    "O3_BE3": {
+      "FLAG": 0.08333333333333333,
+      "NO_FLAG": 1.0948275862068966
+    },
+    "TC_BE3": {
+      "FLAG": 5.0,
+      "NO_FLAG": 0.5862068965517241
+    },
+    "uniform_BE3": {
+      "FLAG": 0.0,
+      "NO_FLAG": 1.103448275862069
+    },
+    "uniform_E": {
+      "FLAG": 2.0,
+      "NO_FLAG": 0.896551724137931
+    }
+  },
+  "nonpreference_pool": {
+    "k": 24,
+    "n": 256,
+    "cp95": [
+      0.060993999204332176,
+      0.13627843480433852
+    ]
+  },
+  "eye": {
+    "prior": "published all-nine geometry/opening tree, repetition, b/C6 and historical calibration/power reports already known; not independent heldout discovery",
+    "unexamined": "new fractional-tie heldout T and its frozen family reading",
+    "path": "data/derived/messages.json",
+    "mapping": "one packet in raw_names order; messages[raw_name].values[1:]; lengths98,102,117,101,136,123,118,119,113; original masks and numeric fold indices unchanged",
+    "authorized_only": "Stage0/1/2/3 pass, PREREG.json with numeric LR table sealed; exactly one call, no decryption",
+    "historical_controller_aliases": [
+      "E1",
+      "W1",
+      "E2",
+      "W2",
+      "W3",
+      "E3",
+      "E4",
+      "W4",
+      "E5"
+    ],
+    "raw_names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "display_names": [
+      "E1",
+      "W1",
+      "E2",
+      "W2",
+      "E3",
+      "W3",
+      "E4",
+      "W4",
+      "E5"
+    ]
+  },
+  "mask": [
+    24,
+    24,
+    24,
+    5,
+    9,
+    5,
+    20,
+    20,
+    20
+  ],
+  "folds": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      5
+    ],
+    [
+      6,
+      7,
+      8
+    ]
+  ],
+  "interpretation": "descriptive empirical discrimination conditional on fixed families/source priors; no key bits, physical sites or plaintext; no posterior odds",
+  "stage0_pass": true,
+  "stage2_pass": true,
+  "stage3_pass": true,
+  "mapping_correction": {
+    "utc": "2026-10-29T14:49:14.379940+00:00",
+    "prior_prereg": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/favoured_set_eye_test_20261029/generated/PRIOR_PREREG.json",
+      "bytes": 2596,
+      "sha256": "c0de5ca68571605d7837b6c076f9e4e294bd3d33e612df706779cd8a4657812c"
+    },
+    "runner": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/favoured_set_eye_test_20261029/eye_once.py",
+      "bytes": 4043,
+      "sha256": "70f591c5d111da2e2e770ef2ba9af1de44b10705143069643760fc6147e3706f"
+    },
+    "audit": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/favoured_set_eye_test_20261029/AUDIT.json",
+      "bytes": 483,
+      "sha256": "5147fb621b93ea5532eaa68206a61f0a904f7e24602f8208a56fedf6b2b5b22c"
+    },
+    "reason": "Initial controller used display shorthands as raw dictionary keys and reversed third-pair display names. Exact raw keys/order are published in related_text_models_20261025.cjs; ciphertext has not been opened. Only I/O/display metadata corrected; original numeric fold groups retained.",
+    "reference": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/scripts/related_text_models_20261025.cjs",
+      "bytes": 23981,
+      "sha256": "b7be800538cbc8202ef88093f07d496fdddfb436f39efb8611c37b8fbe9a00c2"
+    },
+    "eye_reads_before": 0
+  }
+}
