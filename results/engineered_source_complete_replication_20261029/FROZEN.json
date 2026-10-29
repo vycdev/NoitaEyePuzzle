@@ -1,0 +1,117 @@
+{
+  "status": "FROZEN",
+  "utc": "2026-10-29T18:43:18.400856+00:00",
+  "files": [
+    {
+      "name": "core.py",
+      "bytes": 4209,
+      "sha256": "57e425d3a9c2fd776bd9d50a7db163e8acacb708be8f41d0e01dd603a12cf3a8"
+    },
+    {
+      "name": "detector.py",
+      "bytes": 1141,
+      "sha256": "467f5ccf342a0f579c743a1ff41ddd9b4b5f5d36b912fc5e796763795b9f36bc"
+    },
+    {
+      "name": "score.py",
+      "bytes": 3782,
+      "sha256": "2f7f208cca39a33a55be0393f59d288e737dab880833216380ddbf2a7048f43d"
+    },
+    {
+      "name": "independent.py",
+      "bytes": 1447,
+      "sha256": "983f09c0f3d0038a7bb1b2950e5bc9374eff7778f8e51d6fdf47fb9b152878cd"
+    },
+    {
+      "name": "streaming.py",
+      "bytes": 1095,
+      "sha256": "32770b9402037744a74ebe4aa3d6f1a9abb6db70b3d7fe2acced4181c6b9696f"
+    },
+    {
+      "name": "validate.py",
+      "bytes": 3085,
+      "sha256": "610aec2f0031fd92cfd3f3d333e175ab8226f9c5c0c084833ff80f6189555f2b"
+    },
+    {
+      "name": "finalizer.py",
+      "bytes": 1205,
+      "sha256": "81937fce49b544e652e45cacf32f262eafc36c01a9cb234458117cb832d1526b"
+    },
+    {
+      "name": "pipeline.py",
+      "bytes": 5487,
+      "sha256": "eda1f0791eb713b901ade27d684d571acf8d5ab6aab8e1442cf170f816125d2d"
+    },
+    {
+      "name": "analysis.py",
+      "bytes": 1847,
+      "sha256": "044f877701ccc0e5d144af7ea29d3cfe64f7a79dbd2381cfd00c0f958aa12424"
+    },
+    {
+      "name": "compare.py",
+      "bytes": 1021,
+      "sha256": "cc30d92255f690b215e6144fdf01c44261a66447ebaddc13f48e6de07e445d87"
+    },
+    {
+      "name": "seal_cohort.py",
+      "bytes": 1358,
+      "sha256": "3b848810549ea97f429062685afbd262c186a8bc0a1b78699af6d6b7ea8e7f36"
+    },
+    {
+      "name": "verify_regen.py",
+      "bytes": 602,
+      "sha256": "a66e9b4834100e9aef61a809d544fd81ed28ad138d702e2b5b7db2478c51b97d"
+    },
+    {
+      "name": "PROTOCOL_DRAFT.json",
+      "bytes": 1287,
+      "sha256": "2f859ce7dc16601d02cba4623bbcfae1e00b6eaddb8894ed2b9373c181ffb38e"
+    },
+    {
+      "name": "DEFINITIONS.md",
+      "bytes": 2369,
+      "sha256": "efaaed7f832d9b4784945f4ec373a3d171ca01f329a582bb732647e27ccb60d9"
+    },
+    {
+      "name": "SELECTION.json",
+      "bytes": 9794,
+      "sha256": "f5d6d17952bd98e87357f824b460365e4e0c7e8a6d6cd639ddc276b25845c08b"
+    },
+    {
+      "name": "SELECTION_AUDIT.json",
+      "bytes": 216,
+      "sha256": "c8ae8daf350474f625bf54ace84bed0949df8b2b464c3bce91f5096d5813e096"
+    },
+    {
+      "name": "KEY_DEFINITION_PINS.json",
+      "bytes": 566,
+      "sha256": "7c8605489d49868cd1d82a3061d5bfa16ae99a691c64f0462795bea819cb09c5"
+    }
+  ],
+  "pilot": {
+    "count": 64,
+    "sha256": "eef6b2da09bd70e3057f5ed7126e3f663f029dce51377c5ea7fa818187f92c5f",
+    "bytes": 1411855,
+    "ids_sha256": "f1939e265079f488b6b37a11fa6a926956b5e5c8e8d6c1895ce2c5c80b4ae541",
+    "seconds": 77.273764958
+  },
+  "audit": {
+    "count": 64,
+    "sha256": "eef6b2da09bd70e3057f5ed7126e3f663f029dce51377c5ea7fa818187f92c5f",
+    "bytes": 1411855,
+    "ids_sha256": "f1939e265079f488b6b37a11fa6a926956b5e5c8e8d6c1895ce2c5c80b4ae541",
+    "physical_packets": 64,
+    "physical_characters": 65728,
+    "independent_run_mask_passages_offsets": 64,
+    "independent_six_packets": 64,
+    "seconds": 89.403598125,
+    "record_digest": "302df7a750b183f177a6503c1d57bac335a43fa3a4a18e30a3257f0d32743905"
+  },
+  "replay": {
+    "groups": 8,
+    "packets": 64,
+    "sha256": "3da19f762c27bf17dea90b604a886acbc8bc3db5070ae18bdeb6335d02176284"
+  },
+  "forecast_seconds": 3200.1283569959996,
+  "forecast_description": "3 x four times measured pilot generator plus audit, plus 1200 seconds delivery reserve; regeneration and replay fit within multiplier"
+}
