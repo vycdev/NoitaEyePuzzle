@@ -1,0 +1,2 @@
+'use strict';const fs=require('fs'),readline=require('readline');const D=require('/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/marathon8b_detector_20261029.cjs');
+(async()=>{const fd=fs.openSync(process.argv[3],'wx');for await(const line of readline.createInterface({input:fs.createReadStream(process.argv[2])})){const q=JSON.parse(line);q.H=D.detect(q.S).canonical;fs.writeSync(fd,JSON.stringify(q)+'\n');}fs.closeSync(fd);})();

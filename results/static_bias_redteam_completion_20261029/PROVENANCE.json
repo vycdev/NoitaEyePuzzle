@@ -1,0 +1,10 @@
+{
+  "scope": "synthetic only; no Eye read or fit",
+  "allowlist": "AUTHENTICATION.json and frozen PROTOCOL.json historical_allowlist",
+  "shared_components": "SHARED_COMPONENTS.json",
+  "replay": "REPLAY_DIFF.json, MASK_AUDIT.json, FACTORY_REPLAY.json, DETECTOR_VALIDATION.json, SCATTER_REPLAY.json",
+  "fresh": "PILOT.json, FORECAST.json, SCATTER_SEAL.json, SCATTER_VALIDATION.json, RUN_VALIDATION.json, CONFIRM.json",
+  "bulk": "GENERATED_MANIFEST.json",
+  "implementation_corrections": "pre-freeze import guard and syntax correction only",
+  "scientific_discrepancies": []
+}
