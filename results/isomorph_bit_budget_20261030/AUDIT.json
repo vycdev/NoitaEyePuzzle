@@ -1,0 +1,30 @@
+{
+  "checks": [
+    {
+      "corrected_coordinate_class": 120,
+      "counter_fields_identical_to_preserved_raw": true,
+      "physical_fixture_roundtrips": 2,
+      "reader": "TC1"
+    },
+    {
+      "corrected_coordinate_class": 40,
+      "counter_fields_identical_to_preserved_raw": true,
+      "physical_fixture_roundtrips": 2,
+      "reader": "LF4"
+    }
+  ],
+  "correction": {
+    "LF4_EN27_N83_coordinate_bound_bits": 408.0919457483513,
+    "LF4_FI30_N83_coordinate_bound_bits": 408.17138021584566,
+    "TC_N83_coordinate_bound_bits": 413.8993006704089,
+    "status": "ANALYTIC_ONLY; no N83 counts, pilot, source or ciphertext; original LF4 field withdrawn"
+  },
+  "counter_mismatches": 0,
+  "exact_count_comparisons": 8,
+  "initial_seal_unchanged": true,
+  "research_restarted": false,
+  "research_verdict": "THEORY_MISMATCH",
+  "status": "PASS_SAVED_OUTPUT_AUDIT_WITH_THEORY_ERRATUM",
+  "theory_error": "Initial arbitrary-site LF4 gauge fails because first nonreader is distinguished; see ERRATUM.md",
+  "utc": "2026-10-29T23:27:03.634914+00:00"
+}

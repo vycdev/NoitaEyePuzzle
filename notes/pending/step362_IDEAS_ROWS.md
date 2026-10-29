@@ -1,0 +1,9 @@
+The exact N5 counters agree, but the requested smaller-reduction block-null control is incompatible with the defined consistency set, so the required Stage1 stop prevents any N83 estimate. A separate written LF4 gauge error is preserved with its correction; no readable text, Eye input, or recovery-gate credit occurred.
+
+| Tier | Hypothesis / expected observation | Test | Result | Numerical receipt |
+|---|---|---|---|---|
+|1 /362-count|Forward partial-deck completion counts the same full physical-key fibre as direct inverse decoding.|Complete N5/A2/exact-m1 legal-key space, TC1 and physical LF4; plants and block nulls.|UNCLEAR for scaling; exact counters agree, requested200-case grid not reached before mandatory stop.|8/8 exact C0/CE comparisons;1,843,200 keys/reader; plant C0/CE480/480 TC,160/120 LF4. [Report](../ISOMORPH_BIT_BUDGET_20261030.md).|
+|1 /362-null|A block null breaking an asserted isomorph has smaller B under the stated CEI count.|Same passage assertion and body lengths, legally encrypted independent replacement blocks.|THEORY_MISMATCH: task-control direction is impossible; CEI=0 gives infinite B, not smaller.|Both nulls CE=CEI0 despite C0480/120; both planted wrong relabellings CEI0. N83 pilot/main0. [Receipt](../../results/isomorph_bit_budget_20261030/STAGE1.json).|
+|1 /362-gauge|Arbitrary coordinate relabelling preserves both TC and LF4 with first-nonreader guard.|Audit frozen theory against exact fibre divisibility.|THEORY_MISMATCH for initial LF4 gauge paragraph; preserved/withdrawn, no repair/restart. TC gauge remains valid.|LF4 C0160 not divisible by120; corrected frame-preserving class40 divides160/120. [Erratum](../../results/isomorph_bit_budget_20261030/ERRATUM.md).|
+
+NEXT: Define a coordinate-quotiented C0-to-CE information count and an isomorph-preserving null, then rerun the full exact toy gate. New direction required; not started here.

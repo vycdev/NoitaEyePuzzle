@@ -1,0 +1,32 @@
+{
+  "status": "STAGE1_PRE_ENUMERATION",
+  "namespace": 362000000,
+  "main_namespace_reserved_unused": "362100000+",
+  "count_contract": {
+    "K": "Distinct legal physical tuples (D,R,S,T_0,...,T_(A-1)), uniform counting measure, not transposition recipes",
+    "C0": "Keys which physically decode every supplied named ciphertext symbol",
+    "CE": "C0 keys whose decoded plaintext satisfies every specified passage equality",
+    "CEI": "CE plus observed-ciphertext fixed-partial-injection constraints, including any supplied relabelling",
+    "B_total": "log2(K)-log2(CEI); +infinity if CEI=0",
+    "B_added_equalities": "log2(C0)-log2(CE), when both counts are positive",
+    "nonisomorph_null": "Keep body lengths and the same asserted passage constraints; replace one passage with a block with a different equality kernel"
+  },
+  "toy_law": "N5/A2/m1; S any single cycle with R disjoint S(R); all ordered injective R; all D permutations; exact-m physical action support; universal U_a(R) excludes R_a. LF4 uses identical key space, last3 sum reader, ephemeral previous-face exclusion undone before update.",
+  "validation_order": [
+    "derive exact forward-sum and inverse-decode predicates",
+    "check closed-form full key cardinality against exhaustive factor loops",
+    "compare independent full-D brute count and partial-D forward sum on a planted pair for TC and LF4",
+    "verify wrong observed relabelling has zero keys",
+    "test the requested smaller-reduction non-isomorph block-null control"
+  ],
+  "mandatory_stop": "Any theory/control mismatch ends research as THEORY_MISMATCH, preserving traced cause; no repair/restart, N83 pilot or main.",
+  "qualification": "If the first counterexample stops Stage1, the requested 200-case N5-N8/A2-A4/m1-m3 grid is incomplete. Do not describe a conditional/fixed-component fibre as that full grid.",
+  "prospective_stage3_verdicts_not_frozen_main": {
+    "BUDGET_SUFFICIENT": "B>=key bits for both families, subject to identifiability caveats in DESIGN",
+    "BUDGET_SHORT": "Report residual D and D/1027,D/867 as raw key-count ratios, not proven plaintext information requirements",
+    "FAMILY_SPLIT": "Family B intervals disjoint",
+    "TOO_WEAK": "Estimator fails held-out accuracy, plant/null separation or interval-width rule",
+    "THEORY_MISMATCH": "Stage1 exact/control mismatch"
+  },
+  "stage2_main_guard": "Only a passing Stage1 permits an estimator/pilot. Only a passing pilot permits a new sealed Stage3 freeze; no main draw before it."
+}
