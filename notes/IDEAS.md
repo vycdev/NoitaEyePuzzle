@@ -1,3 +1,25 @@
+On October 29, 2026, an independent count confirmed that shared symbols return unusually late after the Eye messages first differ.
+The timing pattern survived removing each major message group and counting each pair only by its first return.
+Replacing short blocks in artificial source texts reduced early returns and brought two timing and return-count comparisons into range.
+No tested setting met the rule for a larger confirmation, and no readable Eye text appeared.
+The next useful test is to preserve copied passages while applying sparse block edits to artificial source texts.
+
+## Late return onset and block-edit source — October 29, 2026
+
+Owner/orchestrator step106/lane1,Tier1. [Report](RETURN_ONSET_20261029.md); [protocol](../results/return_onset_20261029/PROTOCOL.json). Step103’s descriptive lag pattern is now pre-registered as **onset late**; only frozen deterministic Eye return computations, no key/plaintext fit.
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier1 / RO-recount | Step103 late returns survive a fresh independent definition. | Seal all outputs before references; authenticate saved packets. | NOTHING / exact match13511checks,2688packets; Eye bins4/11/17/34/17,E8=15/66. | No fresh held-out Eye discovery or recovery credit. |
+| 2026-10-29 / Tier1 / RO-collapse | Late onset is not only one repeatedly returning pair. | Pair onset P8 and median,all9armA cohorts. | UNCLEAR / P8=9/29=.310345,median14; E8below2.5th in9/9A. | Pair collapse does not make cross-pair events independent. |
+| 2026-10-29 / Tier1 / RO-robust | Late onset survives each frozen cluster removal and low-S2 conditioning. | Identical cuts onEye/allunselectedsavedplants;S2<=100 subsets. | UNCLEAR / ROBUST4/4cuts in92m8/m16; S2matchedm16 lower ranks.015748/.008621/.010638. | m8 subsets0/1 unavailable; source-dependent96A2 matchedrank.048611. |
+| 2026-10-29 / Tier1 / RO-pilot | Four-letter source blocks reduce early returns. | Fresh64m8,32EN32FI; MWagainst96A0n192. | NOTHING / powerPASS p=.001771649; E8median.420313,S2=71,corner1/64,triple0. | 143tree rejects/207plans; conditioned child choices. |
+| 2026-10-29 / Tier1 / RO-screen | Short source blocks repair onset and joint b/C6/S2 corner. | Six128plant cells,m8/12/16xL3/6;fixedpromotion. | NOTHING / ONSET ONLY; corners1/0/3/5/2/2,triple0/0/1/2/0/0;no promotion. | BothE8/S2insideatm8L3,m12L3;no confirmation/fullstructure/LOBO;covariance collapses. |
+| 2026-10-29 / Tier1 / RO-validation | Counts and new source/key packets independently replay. | 16saved+16new+Eye recount;allnewphysicalroundtrip;16seedreplays. | NOTHING / PASS832packets,854464characters,0doubles;16exactseedreplays. | No readable Eye text,SIGNAL,Tier2 or owner-gate credit. |
+
+NEXT: Test sparse block edits that preserve the copied motifs on fresh m8 synthetic sources, with a frozen onset power gate and joint b/C6/S2 check.
+
+
 On October 29, 2026, we measured whether the Eye messages return to shared symbols a few positions away from their first differences.
 The shifted return counts were ordinary across all nine requested comparison groups, while the same-position returns arrived later than in those groups.
 A small artificial shift test passed its detection check, but the fixed Eye rule kept the larger experiment closed.
