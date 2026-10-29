@@ -1,0 +1,187 @@
+{
+  "baseline_unresolved": true,
+  "feasible_count": 0,
+  "mutated_witness_and_path": "rejected",
+  "output_witness": {
+    "d": "2",
+    "full": {
+      "components": [
+        {
+          "admissible": [
+            3
+          ],
+          "eliminations": {
+            "1": {
+              "kind": "sites",
+              "x": 0,
+              "y": 2
+            },
+            "2": {
+              "a": [
+                0,
+                2,
+                2
+              ],
+              "b": [
+                2,
+                0,
+                3
+              ],
+              "kind": "outputs"
+            },
+            "4": {
+              "a": [
+                0,
+                2,
+                2
+              ],
+              "b": [
+                2,
+                0,
+                3
+              ],
+              "kind": "outputs"
+            },
+            "5": {
+              "a": [
+                0,
+                2,
+                2
+              ],
+              "b": [
+                2,
+                0,
+                3
+              ],
+              "kind": "outputs"
+            }
+          },
+          "paths": {
+            "0": [],
+            "2": [
+              [
+                0,
+                -1
+              ]
+            ]
+          },
+          "potentials": {
+            "0": 0,
+            "2": -13
+          },
+          "root": 0
+        },
+        {
+          "admissible": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "eliminations": {},
+          "paths": {
+            "4": []
+          },
+          "potentials": {
+            "4": 0
+          },
+          "root": 4
+        }
+      ],
+      "cycle_reject": true,
+      "edges": [
+        [
+          2,
+          0,
+          13,
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          2,
+          -13,
+          3,
+          0,
+          1
+        ]
+      ],
+      "general_reject": false
+    },
+    "maps": [
+      {
+        "0": 1,
+        "2": 2
+      },
+      {
+        "4": 0
+      },
+      {
+        "0": 3
+      },
+      {
+        "2": 1
+      }
+    ],
+    "witness": {
+      "a": [
+        0,
+        2,
+        2
+      ],
+      "b": [
+        2,
+        0,
+        3
+      ],
+      "kind": "outputs"
+    }
+  },
+  "rehearsal_export_branches": {
+    "MISMATCH": "MISMATCH",
+    "REFUTED": "REFUTED",
+    "STOP": "STOP",
+    "UNRESOLVED": "UNRESOLVED"
+  },
+  "same_cycle_different_components": "pass",
+  "strict_fixture_hg_exhausted": 36,
+  "utc": "2026-10-29T17:14:18Z",
+  "zero_loop_periodic_potentials": {
+    "admissible": [
+      4
+    ],
+    "eliminations": {
+      "1": {
+        "kind": "sites",
+        "x": 0,
+        "y": 1
+      },
+      "2": {
+        "kind": "sites",
+        "x": 0,
+        "y": 1
+      },
+      "3": {
+        "kind": "sites",
+        "x": 0,
+        "y": 1
+      }
+    },
+    "paths": {
+      "0": [],
+      "1": [
+        [
+          0,
+          -1
+        ]
+      ]
+    },
+    "potentials": {
+      "0": 0,
+      "1": -6
+    },
+    "root": 0
+  }
+}
