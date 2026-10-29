@@ -1,0 +1,173 @@
+{
+  "cells": {
+    "m12": {
+      "card_pass": true,
+      "failed_card_items": [],
+      "joint_structure": [
+        177,
+        177
+      ],
+      "primary66_inside": false,
+      "drop48_inside": false,
+      "FITS": false,
+      "b_tail": {
+        "k": 15,
+        "n": 256,
+        "fraction": 0.05859375,
+        "clopper_pearson95": [
+          0.03316183202667131,
+          0.0948008584555743
+        ]
+      },
+      "corner": {
+        "k": 0,
+        "n": 256,
+        "fraction": 0.0,
+        "clopper_pearson95": [
+          0,
+          0.014306362729039375
+        ]
+      }
+    },
+    "m16": {
+      "card_pass": false,
+      "failed_card_items": [
+        "b"
+      ],
+      "joint_structure": [
+        178,
+        178
+      ],
+      "primary66_inside": true,
+      "drop48_inside": true,
+      "FITS": false,
+      "b_tail": {
+        "k": 6,
+        "n": 256,
+        "fraction": 0.0234375,
+        "clopper_pearson95": [
+          0.008648616196162343,
+          0.05031290342281495
+        ]
+      },
+      "corner": {
+        "k": 0,
+        "n": 256,
+        "fraction": 0.0,
+        "clopper_pearson95": [
+          0,
+          0.014306362729039375
+        ]
+      }
+    },
+    "m20": {
+      "card_pass": false,
+      "failed_card_items": [
+        "b"
+      ],
+      "joint_structure": [
+        194,
+        194
+      ],
+      "primary66_inside": true,
+      "drop48_inside": true,
+      "FITS": false,
+      "b_tail": {
+        "k": 3,
+        "n": 256,
+        "fraction": 0.01171875,
+        "clopper_pearson95": [
+          0.0024232387538726603,
+          0.033863282636291465
+        ]
+      },
+      "corner": {
+        "k": 1,
+        "n": 256,
+        "fraction": 0.00390625,
+        "clopper_pearson95": [
+          9.889279722355363e-05,
+          0.0215708903525335
+        ]
+      }
+    },
+    "N1": {
+      "card_pass": true,
+      "failed_card_items": [],
+      "joint_structure": [
+        192,
+        192
+      ],
+      "primary66_inside": true,
+      "drop48_inside": true,
+      "FITS": true,
+      "b_tail": {
+        "k": 10,
+        "n": 256,
+        "fraction": 0.0390625,
+        "clopper_pearson95": [
+          0.018888275719460012,
+          0.07066228590012934
+        ]
+      },
+      "corner": {
+        "k": 4,
+        "n": 256,
+        "fraction": 0.015625,
+        "clopper_pearson95": [
+          0.004273272485754633,
+          0.039520756533374925
+        ]
+      }
+    },
+    "N2": {
+      "card_pass": true,
+      "failed_card_items": [],
+      "joint_structure": [
+        181,
+        181
+      ],
+      "primary66_inside": true,
+      "drop48_inside": false,
+      "FITS": true,
+      "b_tail": {
+        "k": 9,
+        "n": 256,
+        "fraction": 0.03515625,
+        "clopper_pearson95": [
+          0.016199410860957126,
+          0.06568621418387195
+        ]
+      },
+      "corner": {
+        "k": 0,
+        "n": 256,
+        "fraction": 0.0,
+        "clopper_pearson95": [
+          0,
+          0.014306362729039375
+        ]
+      }
+    }
+  },
+  "fitting_band": [],
+  "m16_replicated": false,
+  "beats_uniform": {
+    "N1": false,
+    "N2": false
+  },
+  "approx_bits_per_letter": {},
+  "m16_pooled_b_tail": {
+    "k": 15,
+    "n": 512,
+    "fraction": 0.029296875,
+    "clopper_pearson95": [
+      0.01648801460911842,
+      0.04786087313588523
+    ]
+  },
+  "rule": "m FITS iff every card item passes AND66 lies inside inclusive S2 central95 ranks7/250. Primary output is set of fitting m; do not interpolate/tune. Pair-removal48 is descriptive robustness and cannot rescue/kill primary FIT.",
+  "corner_rule": "Descriptive share of plants with b >= 110.9041 AND S2 <=66. Exact two-sided Clopper-Pearson95 interval. Threshold110.9041 is the owner-declared rounded scalar; b tail independently uses stored exact Eye110.9041095890411. This cannot change FIT.",
+  "interpretation": "Uniform fitting band is set of FIT laws among m12/m16/m20, no interpolation. N1/N2 beats uniform only if FIT AND its corner CP95 lower endpoint is strictly above m16 upper endpoint. m16 fails to replicate if any card item fails or66 loses containment. Approx12*m deduced bits/letter conditional on the tested law, not measured entropy or recovered key length.",
+  "not_run": []
+}

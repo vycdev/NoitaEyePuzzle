@@ -1,0 +1,44 @@
+{
+  "pass_checks": true,
+  "IO": [
+    {
+      "file": "frequency_rankings.json.IO.json",
+      "read_count": 34,
+      "all_inputs_allowed": true
+    },
+    {
+      "file": "main_packets.jsonl.IO.json",
+      "read_count": 38,
+      "all_inputs_allowed": true
+    },
+    {
+      "file": "oracles_node.json.IO.json",
+      "read_count": 39,
+      "all_inputs_allowed": true
+    },
+    {
+      "file": "pilot_packets.jsonl.IO.json",
+      "read_count": 38,
+      "all_inputs_allowed": true
+    },
+    {
+      "file": "validation_replay_packets.jsonl.IO.json",
+      "read_count": 38,
+      "all_inputs_allowed": true
+    }
+  ],
+  "all_fresh_denominators_exact": [
+    1152,
+    1120
+  ],
+  "fresh_packets": 1536,
+  "main_receipts_recomputed": true,
+  "main_keys_globally_distinct": true,
+  "pilot_main_disjoint": true,
+  "zero_timed_triangle_failures": true,
+  "pins_unchanged": true,
+  "helpers": "One awaited single-threaded Node child, no detached helpers",
+  "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]",
+  "node": "v24.21.0",
+  "platform": "macOS-27.0.1-arm64-arm-64bit"
+}
