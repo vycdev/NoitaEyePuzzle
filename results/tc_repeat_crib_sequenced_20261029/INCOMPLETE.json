@@ -1,0 +1,20 @@
+{
+  "status": "STOP INCOMPLETE: prefreeze rehearsal IO audit failed",
+  "utc": "2026-10-29T15:30:11.082593+00:00",
+  "fresh_packets_generated": 0,
+  "protocol_or_precheck_pass_sealed": false,
+  "checks_completed_before_failure": [
+    "16 canonical window and graph cases; fixtures and capability controls",
+    "saved pilot and main grading rows match step 147",
+    "saved pilot and main statistics and independent validations executed",
+    "saved main paired summary executed",
+    "eight paired seeds, 24 packets byte-identical replay"
+  ],
+  "unmatched_runtime_reads": [
+    "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/fingerprint_catalogue_20261029/PROTOCOL.json",
+    "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/selection_matched_families_20261028/PROTOCOL.json"
+  ],
+  "qualification": "Missing from this runner input set; this does not assert they are unpinned everywhere. A fingerprint protocol digest appears in the pinned finite-m protocol, but was not incorporated into the runner. No authenticated selection protocol digest was established in this audit.",
+  "prior_replay_issue": "JSON job key ordering altered raw byte order while parsed packets were identical; corrected before final unsuccessful rehearsal",
+  "failure": "ioaudit assertion after replay, before rehearsal completion and before final check rehearsal"
+}

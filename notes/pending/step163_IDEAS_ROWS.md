@@ -1,0 +1,3 @@
+| 2026-10-29 / Tier 1 / sequenced repeat-crib precision | Rehearse and freeze all commands before a three-arm synthetic replication of step 147. | Saved-packet graph, grading, independent checks and 24-packet replay ran, but the runtime input audit found two protocol reads absent from the runner's authenticated input set. | STOP INCOMPLETE before prefreeze and before any fresh packets; no pilot, new precision estimate, Eye fit or recovery credit. [Report](../TC_REPEAT_CRIB_SEQUENCED_20261029.md). |
+
+The saved-data rehearsal reproduced the prior grading rows and replayed eight paired seeds exactly. The runtime audit found two protocol reads outside the runner's authenticated input set, so the required prefreeze gate failed and no new study was run.
