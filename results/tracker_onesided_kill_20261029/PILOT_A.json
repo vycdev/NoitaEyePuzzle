@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "comparisons": [
+    {
+      "statistic": "S1",
+      "powers": {
+        "m8": 0.8440748757341275,
+        "full": 0.7971998757341281
+      },
+      "minimum_power": 0.7971998757341281,
+      "tracker_zero_packets": 14,
+      "n_per_law": 64
+    },
+    {
+      "statistic": "S2",
+      "powers": {
+        "m8": 0.9149283344499913,
+        "full": 0.8437486205611963
+      },
+      "minimum_power": 0.8437486205611963,
+      "tracker_zero_packets": 15,
+      "n_per_law": 64
+    },
+    {
+      "statistic": "S3",
+      "powers": {
+        "m8": 0.8276868385515445,
+        "full": 0.7747490668871131
+      },
+      "minimum_power": 0.7747490668871131,
+      "tracker_zero_packets": 17,
+      "n_per_law": 64
+    }
+  ],
+  "chosen": "S2",
+  "chosen_minimum_power": 0.8437486205611963,
+  "tracker_map_purity": {
+    "pure": 622,
+    "eligible": 1243,
+    "fraction": 0.500402252614642,
+    "packets": 64,
+    "packets_without_eligible": 7
+  },
+  "tracker_intrinsic_purity": {
+    "pure": 1220,
+    "eligible": 1243,
+    "fraction": 0.9814963797264682,
+    "packets": 64,
+    "packets_without_eligible": 7
+  },
+  "method": "Exact one-sided empirical plug-in binomial integration; not a population power guarantee."
+}

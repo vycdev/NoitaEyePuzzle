@@ -1,3 +1,23 @@
+On October 29, 2026, we tested three ways to measure inconsistencies between repeated artificial passages.
+The normalized measure performed best in the first sample, with estimated detection powers of 91.49 percent and 84.37 percent against the two deck models.
+A second independent sample reduced those powers to 58.35 percent and 77.84 percent, so the required reliability check failed.
+About half of the eligible tracker passage tails followed the planted circular ordering, and all 384 artificial packets decoded correctly with their supplied keys.
+No readable Eye text appeared, no Eye measurement was made, and this circular-order testing line is now closed while a different comparison between the two deck models remains a possible next task.
+
+## Tracker one-sided kill test — October 29, 2026
+
+Owner/orchestrator Tier1. [Report](TRACKER_ONESIDED_KILL_20261029.md); [summary](../results/tracker_onesided_kill_20261029/SUMMARY.json). No readable Eye text, Eye access or unknown-key fit.
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier1 / TOS-oracles | Powers of a common cycle give zero obstructions; normalization and length selection are exact. | Pre-plant freeze of exactly S1/S2/S3; V0/2/165, S2ratio/zero denominator, S3length27/28 and independent label controls. | NOTHING / PASS: five new hand oracles,768independent and768relabelling checks. | Necessary proxy; no Eye use. |
+| 2026-10-29 / Tier1 / TOS-selection | One-sided normalization may yield a powerful single-packet tracker/deck test. | Fresh64each T_v2/m8/full; empirical400-reference upper-rank power; choose highest minimum. | UNCLEAR / SELECT S2: m8 power=0.914928334, full power=0.843748621; supplied-key map purity622/1243. | Selection pilot only, not population power; no historical packets reused. |
+| 2026-10-29 / Tier1 / TOS-confirm | Selected S2 reaches>=80% power against both deck laws. | Independent64per law; chosen S2only; same one-sided integration. | NOTHING / FAIL: m8 power=0.583506383, full power=0.778358033; zero13/64; purity648/1297;384roundtrips,0doubles. | Too weak at eye length; tracker cyclic sub-line CLOSED; Eye NOT_COMPUTED. No model rejection or compatibility verdict. |
+
+NEXT: Calibrate a repeat-map discriminator between m8 and full XGAK on fresh synthetic packets, without Eye access.
+
+## Previous daily summary and ledger
+
 On October 29, 2026, we tested whether repeated passages from two music-based encoders obey one shared circular ordering.
 The fixed test passed its three small examples, but its pilot could not distinguish individual artificial packets reliably enough to measure the Eye messages.
 In four hundred new packets per encoder, all six structural patterns appeared together 150 times with two voices, 101 times with four voices, and 292 times with the deck model.

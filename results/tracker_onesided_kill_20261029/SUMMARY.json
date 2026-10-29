@@ -1,0 +1,116 @@
+{
+  "status": "TOO_WEAK_AT_EYE_LENGTH",
+  "chosen_statistic": "S2",
+  "definition": "V / number of unordered map pairs sharing a nonidentity arrow;0if no such pairs",
+  "pilot_a": {
+    "status": "PASS",
+    "comparisons": [
+      {
+        "statistic": "S1",
+        "powers": {
+          "m8": 0.8440748757341275,
+          "full": 0.7971998757341281
+        },
+        "minimum_power": 0.7971998757341281,
+        "tracker_zero_packets": 14,
+        "n_per_law": 64
+      },
+      {
+        "statistic": "S2",
+        "powers": {
+          "m8": 0.9149283344499913,
+          "full": 0.8437486205611963
+        },
+        "minimum_power": 0.8437486205611963,
+        "tracker_zero_packets": 15,
+        "n_per_law": 64
+      },
+      {
+        "statistic": "S3",
+        "powers": {
+          "m8": 0.8276868385515445,
+          "full": 0.7747490668871131
+        },
+        "minimum_power": 0.7747490668871131,
+        "tracker_zero_packets": 17,
+        "n_per_law": 64
+      }
+    ],
+    "chosen": "S2",
+    "chosen_minimum_power": 0.8437486205611963,
+    "tracker_map_purity": {
+      "pure": 622,
+      "eligible": 1243,
+      "fraction": 0.500402252614642,
+      "packets": 64,
+      "packets_without_eligible": 7
+    },
+    "tracker_intrinsic_purity": {
+      "pure": 1220,
+      "eligible": 1243,
+      "fraction": 0.9814963797264682,
+      "packets": 64,
+      "packets_without_eligible": 7
+    },
+    "method": "Exact one-sided empirical plug-in binomial integration; not a population power guarantee."
+  },
+  "pilot_b": {
+    "statistic": "S2",
+    "powers": {
+      "m8": 0.5835063828631126,
+      "full": 0.7783580328748079
+    },
+    "minimum_power": 0.5835063828631126,
+    "tracker_zero_packets": 13,
+    "n_per_law": 64,
+    "status": "FAIL_STOP_NO_EYE",
+    "tracker_zero_fraction": 0.203125,
+    "tracker_map_purity": {
+      "pure": 648,
+      "eligible": 1297,
+      "fraction": 0.49961449498843485,
+      "packets": 64,
+      "packets_without_eligible": 8
+    },
+    "tracker_intrinsic_purity": {
+      "pure": 1292,
+      "eligible": 1297,
+      "fraction": 0.9961449498843485,
+      "packets": 64,
+      "packets_without_eligible": 8
+    },
+    "interpretation": "too weak at eye length; tracker cyclic sub-line closes"
+  },
+  "Eye": {
+    "status": "NOT_COMPUTED",
+    "reason": "too weak at eye length",
+    "Eye_reads": 0,
+    "Eye_statistic_evaluations": 0,
+    "raw_Eye_hashes": 0,
+    "interpretation": "Tracker cyclic sub-line closes; no REJECTED/COMPATIBLE verdict."
+  },
+  "validation": {
+    "status": "PASS",
+    "supplied_key_roundtrip_packets": 384,
+    "characters": 394368,
+    "adjacent_doubles": 0,
+    "independent_pilot_b_statistic_checks": 192,
+    "trial_ranges_disjoint": true,
+    "source_pairing_and_key_uniqueness": true,
+    "language_balance_per_law": true,
+    "rank_rejection_count_max": 19,
+    "independent_binomial_checks": 4,
+    "max_binomial_error": 2.220446049250313e-16,
+    "Eye_statistic_recomputations": 0,
+    "all_compute_children_awaited": true
+  },
+  "tracker_pooled_map_purity": {
+    "pure": 1270,
+    "eligible": 2540,
+    "fraction": 0.5
+  },
+  "no_readable_Eye_text": true,
+  "tracker_cyclic_subline": "CLOSED: power stop, not family rejection",
+  "report_checkpoint_charged_seconds": 1470.150761,
+  "NEXT": "Calibrate a repeat-map discriminator between m8 and full XGAK on fresh synthetic packets, without Eye access."
+}
