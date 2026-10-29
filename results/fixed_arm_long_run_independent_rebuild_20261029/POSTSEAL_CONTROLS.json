@@ -1,0 +1,31 @@
+{
+  "clean_full_regeneration": {
+    "negative.jsonl": true,
+    "packets.jsonl": true,
+    "pairs.jsonl": true,
+    "witnesses.jsonl": true
+  },
+  "clean_tables": "exact",
+  "instrumentation_not_legal_packets": {
+    "13": {
+      "broken_mask": false,
+      "mask": true,
+      "mask_groups": 1,
+      "planted_run": [
+        12,
+        13
+      ]
+    },
+    "17": {
+      "broken_mask": false,
+      "mask": true,
+      "mask_groups": 1,
+      "planted_run": [
+        12,
+        17
+      ]
+    }
+  },
+  "timing_limitation": "These full instrument/export/report checks were added after main closure and historical comparison; they do not count as pre-main pilot controls.",
+  "utc": "2026-10-29T20:41:48Z"
+}
