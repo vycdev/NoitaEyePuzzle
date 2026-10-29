@@ -1,0 +1,3 @@
+| 273 | Fixed leave-one-message-out Eye fingerprint | INCOMPLETE | Full published baseline reconciled; ten-set validation stopped on a 1.08e-9 floating summation difference just outside its 1e-9 tolerance, after the single allowed target read and before output seal. No deletion interpretation or recovery-gate credit. |
+
+The full published fingerprint baseline was reproduced, but the nine message-deletion results were lost when a strict floating-point check stopped the process before sealing. A future separately authorized one-read run should use exact or more stable independent transition arithmetic and test it at full size; the failed step102 localization pilot and the descriptive scopes of steps155 and164 remain unchanged.

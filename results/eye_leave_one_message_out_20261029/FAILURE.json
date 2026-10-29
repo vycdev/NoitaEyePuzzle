@@ -1,0 +1,9 @@
+{
+  "stage": "ten_set_independent_scalar_validation",
+  "status": "INCOMPLETE",
+  "error": "Independent direct floating-point Pearson summation returned 7185.556005399191, versus exact integer/rational aggregation 7185.556005398111; absolute difference 1.0804797057062387e-9 exceeds the frozen 1e-9 tolerance.",
+  "effect": "All deletion rows existed only in process memory; validation raised before the writer sealed them. They are not available for publication or independent regeneration.",
+  "constraint": "The single authorized target read was consumed and the process exited. The task's one-read constraint prevents a replacement read in this run.",
+  "baseline": "PASS, separately sealed before deletion stage",
+  "remedy_for_new_direction": "Use exact integer/rational independent histogram aggregation or numerically stable summation with a predeclared tolerance; pilot it at the full-size transition scale and seal the rows before validation. Then authorize a fresh one-read run."
+}
