@@ -1,0 +1,1 @@
+Validation selection, declared before the census: every packet with the any-body wholly-unlinked event, plus the first 3 event-negative packets in manifest order from each of TB3, TB6, 141 and O3, and the first 2 each from Q4 and TS4 (16 total). If fewer exist, report the shortfall; no replacements from other strata.
