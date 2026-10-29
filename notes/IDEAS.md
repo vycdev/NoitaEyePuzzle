@@ -1,3 +1,24 @@
+On October 29, 2026, we checked the earlier shuffle study and reproduced all of its suspicious repeated numbers from distinct artificial messages.
+The text sampler now keeps its four required copies even when it chooses no optional copies, and all ten thousand ordinary packing checks passed.
+Four new groups of four hundred messages completed, and full mixing was not rejected under the planned corrected comparison.
+The compatible tested shuffle settings were [4, 8, 16, 'full'], while further artificial-message features passed their power tests without supplying permitted Eye ranks.
+No readable Eye text appeared, and the next task is to check whether the count-pattern result transfers to independent natural-text sources.
+
+## Mixing dial confirmation — October 29, 2026
+
+Owner/orchestrator Tier 1. [Report](MIXING_DIAL_CONFIRMATION_20261029.md). No readable Eye text, fitting, SIGNAL or recovery-gate credit.
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier 1 / MDC-audit | Suspicious repeated flatness values are cohort attribution errors. | Independent per-plant flatness/masks and exact key replay. | NOTHING:1024/1024 reencryptions,1024distinctkeys,36flatness summaries exact;m*=8;range2–16. | Discrete Pearson lattice;no Eye arrays. |
+| 2026-10-29 / Tier 1 / MDC-total | Removing only the zero-optional rejection makes eyeVariant total. | 10000natural+20forcedzero;1000old-success comparisons;64encryptedspots. | NOTHING / samplerPASS:10000/10000,4naturalzeros,20/20forcedzeros,1000/1000identical,0doubles. | Packing language proportions differ; production balanced. |
+| 2026-10-29 / Tier 1 / MDC-confirm | Fresh400/cell distinguishes the middle dial from full mixing. | Interleaved fourcells;200EN/200FI;inclusiveaddoneBonferroni4. | UNCLEAR:1600/1600;correctedp 4=1.000000, 8=1.000000, 16=1.000000, full=0.279302;fullrejected=False;compatible=[4, 8, 16, 'full'];floor8/401=.0199501. | Conditional predictive check;no cipher identification. |
+| 2026-10-29 / Tier 1 / MDC-sensitivity | Optional-copy dose changes scalar compatibility. | 128each at membership.3/.9 for8/full;64EN/64FI. | UNCLEAR:512/512;all4forcedcopies;descriptive medians in report. | No added rejection/multiplicity claims. |
+| 2026-10-29 / Tier 1 / MDC-second | Opening-removed pair counts or return gaps narrow mixing. | 64m2/64fullpower;p<.01;passingfeatures only. | UNCLEAR:passing=['transition', 'EW'];Eye ranks and joint range unavailable under published-scalar-only restriction. | No target arrays or substitute masks;not a recovery test. |
+
+NEXT: Test whether the mixing-dial flatness verdict transfers to untouched natural-text windows from independent public books, using fresh balanced synthetic cohorts and the same frozen keys and scalar test.
+
+## Previous daily summary and ledger
 On October 29, 2026, we tested how increasingly strong letter-specific card shuffles change artificial English and Finnish messages.
 Removing openings left a small excess in the Eye symbol counts, while removing both openings and repeated regions removed the clear label-persistence effect.
 The middle of the fixed shuffle grid best matched the overall count pattern at 8 random swaps per letter.

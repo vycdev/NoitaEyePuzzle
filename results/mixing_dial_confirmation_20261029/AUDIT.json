@@ -1,0 +1,674 @@
+{
+  "verdict": "PASS",
+  "packets": 1024,
+  "unique_key_hashes": 1024,
+  "physical_reencryptions": 1024,
+  "cohorts": [
+    {
+      "cohort": "stage1",
+      "m": "cycle3",
+      "n": 64,
+      "trial_min": 28000000,
+      "trial_max": 28000091,
+      "unique_key_hashes": 64,
+      "trial_ids_sha": "02f90520802791d64ac85204efce6e4c8afc1091884387e3aa4ce475f663e4d7",
+      "key_hashes_sha": "ccfd40e5cc013f350c56d3f5aa0309a7f5f52bd296c8a62d99916a1442bd4686"
+    },
+    {
+      "cohort": "stage1",
+      "m": "full",
+      "n": 64,
+      "trial_min": 28000000,
+      "trial_max": 28000091,
+      "unique_key_hashes": 64,
+      "trial_ids_sha": "02f90520802791d64ac85204efce6e4c8afc1091884387e3aa4ce475f663e4d7",
+      "key_hashes_sha": "26328eb1ea7c32fff89b1ca41cc09a16f92c155eeed62fd47c2ae4d416ec98ee"
+    },
+    {
+      "cohort": "sweep",
+      "m": 1,
+      "n": 128,
+      "trial_min": 28300000,
+      "trial_max": 28300194,
+      "unique_key_hashes": 128,
+      "trial_ids_sha": "3757f04f5bd89cc89114cd2402c384c6f8cb061b7d14adb1ba0e9bc079967681",
+      "key_hashes_sha": "70077ed46bb092eb9e6575842bb65a5b46dfd0f759de6167d29ac14da5d5b163"
+    },
+    {
+      "cohort": "sweep",
+      "m": 2,
+      "n": 128,
+      "trial_min": 28300000,
+      "trial_max": 28300194,
+      "unique_key_hashes": 128,
+      "trial_ids_sha": "3757f04f5bd89cc89114cd2402c384c6f8cb061b7d14adb1ba0e9bc079967681",
+      "key_hashes_sha": "27dff11ccb201b873380913a18b6045298b86feda7a045116d5af2f11d09e265"
+    },
+    {
+      "cohort": "sweep",
+      "m": 4,
+      "n": 128,
+      "trial_min": 28300000,
+      "trial_max": 28300194,
+      "unique_key_hashes": 128,
+      "trial_ids_sha": "3757f04f5bd89cc89114cd2402c384c6f8cb061b7d14adb1ba0e9bc079967681",
+      "key_hashes_sha": "07eeff831a1b86de0baac6262c12593daa8227d329ca0043ef64649416bb8f13"
+    },
+    {
+      "cohort": "sweep",
+      "m": 8,
+      "n": 128,
+      "trial_min": 28300000,
+      "trial_max": 28300194,
+      "unique_key_hashes": 128,
+      "trial_ids_sha": "3757f04f5bd89cc89114cd2402c384c6f8cb061b7d14adb1ba0e9bc079967681",
+      "key_hashes_sha": "1b9c98594c5ea7c6dc5d549b4664a7954d6225bd211f238bddce1f79d633ce2b"
+    },
+    {
+      "cohort": "sweep",
+      "m": 16,
+      "n": 128,
+      "trial_min": 28300000,
+      "trial_max": 28300194,
+      "unique_key_hashes": 128,
+      "trial_ids_sha": "3757f04f5bd89cc89114cd2402c384c6f8cb061b7d14adb1ba0e9bc079967681",
+      "key_hashes_sha": "e1ccfb38b43b30b36a69ad64532a4d4256f4081c297c955ab05eae9535e6d9c9"
+    },
+    {
+      "cohort": "sweep",
+      "m": 32,
+      "n": 128,
+      "trial_min": 28300000,
+      "trial_max": 28300194,
+      "unique_key_hashes": 128,
+      "trial_ids_sha": "3757f04f5bd89cc89114cd2402c384c6f8cb061b7d14adb1ba0e9bc079967681",
+      "key_hashes_sha": "109b8f4b373383ef9a4888e08d43a9af54e95f7ae2acac8c8d39e012571001c5"
+    },
+    {
+      "cohort": "sweep",
+      "m": "full",
+      "n": 128,
+      "trial_min": 28300000,
+      "trial_max": 28300194,
+      "unique_key_hashes": 128,
+      "trial_ids_sha": "3757f04f5bd89cc89114cd2402c384c6f8cb061b7d14adb1ba0e9bc079967681",
+      "key_hashes_sha": "1fb3bc60a1420de003cc724cfa9d0c30f995fa447d7358ab41c8535de15af9e8"
+    }
+  ],
+  "comparisons": [
+    {
+      "cohort": "stage1",
+      "m": "cycle3",
+      "stat": "flatness",
+      "n": 64,
+      "median": 249.68062317429406,
+      "central90": [
+        199.41187925998054,
+        356.03700097370984
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "stage1",
+      "m": "cycle3",
+      "stat": "b",
+      "n": 64,
+      "median": 176.4703196347032,
+      "central90": [
+        123.97945205479452,
+        261.74429223744295
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "stage1",
+      "m": "cycle3",
+      "stat": "c",
+      "n": 64,
+      "median": 313.2024048096192,
+      "central90": [
+        235.41864139020538,
+        433.1543624161074
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "stage1",
+      "m": "cycle3",
+      "stat": "bc",
+      "n": 64,
+      "median": 205.90635451505017,
+      "central90": [
+        146.51131221719456,
+        306.5439672801636
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "stage1",
+      "m": "full",
+      "stat": "flatness",
+      "n": 64,
+      "median": 116.33106134371957,
+      "central90": [
+        90.79259980525804,
+        159.16455696202533
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "stage1",
+      "m": "full",
+      "stat": "b",
+      "n": 64,
+      "median": 80.77397260273973,
+      "central90": [
+        61.25570776255708,
+        105.0296803652968
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "stage1",
+      "m": "full",
+      "stat": "c",
+      "n": 64,
+      "median": 135.58651026392963,
+      "central90": [
+        102.68980021030494,
+        180.76615384615386
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "stage1",
+      "m": "full",
+      "stat": "bc",
+      "n": 64,
+      "median": 79.60728744939271,
+      "central90": [
+        62.981884057971016,
+        103.25776397515529
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "sweep",
+      "m": 1,
+      "stat": "flatness",
+      "n": 128,
+      "median": 241.2755598831548,
+      "central90": [
+        176.62122687439143,
+        319.0223953261928
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "sweep",
+      "m": 1,
+      "stat": "b",
+      "n": 128,
+      "median": 161.31050228310502,
+      "central90": [
+        119.43150684931507,
+        228.013698630137
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "sweep",
+      "m": 1,
+      "stat": "c",
+      "n": 128,
+      "median": 288.87762669962916,
+      "central90": [
+        211.21129503407985,
+        392.87619047619046
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "sweep",
+      "m": 1,
+      "stat": "bc",
+      "n": 128,
+      "median": 176.77124183006535,
+      "central90": [
+        129.70951585976627,
+        260.28169014084506
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "sweep",
+      "m": 2,
+      "stat": "flatness",
+      "n": 128,
+      "median": 213.47419668938656,
+      "central90": [
+        152.05258033106134,
+        281.84615384615387
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "sweep",
+      "m": 2,
+      "stat": "b",
+      "n": 128,
+      "median": 133.2648401826484,
+      "central90": [
+        94.60730593607306,
+        198.45205479452054
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "sweep",
+      "m": 2,
+      "stat": "c",
+      "n": 128,
+      "median": 257.1074074074074,
+      "central90": [
+        189.4368932038835,
+        349.9801652892562
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "sweep",
+      "m": 2,
+      "stat": "bc",
+      "n": 128,
+      "median": 148.42824601366743,
+      "central90": [
+        96.84634146341463,
+        217.8595890410959
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "sweep",
+      "m": 4,
+      "stat": "flatness",
+      "n": 128,
+      "median": 178.39922103213243,
+      "central90": [
+        132.0097370983447,
+        239.98247322297956
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "sweep",
+      "m": 4,
+      "stat": "b",
+      "n": 128,
+      "median": 110.9041095890411,
+      "central90": [
+        79.44748858447488,
+        154.1095890410959
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "sweep",
+      "m": 4,
+      "stat": "c",
+      "n": 128,
+      "median": 216.33097595473834,
+      "central90": [
+        167.72033898305085,
+        300.30470016207454
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "sweep",
+      "m": 4,
+      "stat": "bc",
+      "n": 128,
+      "median": 113.868,
+      "central90": [
+        76.96583850931677,
+        179.234375
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "sweep",
+      "m": 8,
+      "stat": "flatness",
+      "n": 128,
+      "median": 149.78967867575463,
+      "central90": [
+        113.25998052580331,
+        195.20934761441092
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "sweep",
+      "m": 8,
+      "stat": "b",
+      "n": 128,
+      "median": 91.7648401826484,
+      "central90": [
+        69.21461187214612,
+        121.70547945205479
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "sweep",
+      "m": 8,
+      "stat": "c",
+      "n": 128,
+      "median": 175.53526970954357,
+      "central90": [
+        136.63213811420982,
+        233.88745980707395
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "sweep",
+      "m": 8,
+      "stat": "bc",
+      "n": 128,
+      "median": 92.62615587846764,
+      "central90": [
+        70.06101694915255,
+        113.78633975481611
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "sweep",
+      "m": 16,
+      "stat": "flatness",
+      "n": 128,
+      "median": 131.84810126582278,
+      "central90": [
+        104.69328140214216,
+        171.12560856864656
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "sweep",
+      "m": 16,
+      "stat": "b",
+      "n": 128,
+      "median": 83.4269406392694,
+      "central90": [
+        64.85616438356165,
+        107.11415525114155
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "sweep",
+      "m": 16,
+      "stat": "c",
+      "n": 128,
+      "median": 148.33495618305744,
+      "central90": [
+        110.51217137293087,
+        202.28843106180665
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "sweep",
+      "m": 16,
+      "stat": "bc",
+      "n": 128,
+      "median": 83.79261363636364,
+      "central90": [
+        61.82420091324201,
+        107.97942386831275
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "sweep",
+      "m": 32,
+      "stat": "flatness",
+      "n": 128,
+      "median": 118.43232716650438,
+      "central90": [
+        91.60077896786757,
+        153.99221032132425
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "sweep",
+      "m": 32,
+      "stat": "b",
+      "n": 128,
+      "median": 80.77397260273973,
+      "central90": [
+        61.82420091324201,
+        108.06164383561644
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "sweep",
+      "m": 32,
+      "stat": "c",
+      "n": 128,
+      "median": 136.87313432835822,
+      "central90": [
+        98.87439143135346,
+        178.801775147929
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "sweep",
+      "m": 32,
+      "stat": "bc",
+      "n": 128,
+      "median": 81.24528301886792,
+      "central90": [
+        62.67953667953668,
+        103.32439024390244
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "sweep",
+      "m": "full",
+      "stat": "flatness",
+      "n": 128,
+      "median": 120.21032132424537,
+      "central90": [
+        88.52969814995132,
+        153.0223953261928
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "sweep",
+      "m": "full",
+      "stat": "b",
+      "n": 128,
+      "median": 82.6689497716895,
+      "central90": [
+        61.82420091324201,
+        111.28310502283105
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "sweep",
+      "m": "full",
+      "stat": "c",
+      "n": 128,
+      "median": 134.28989361702128,
+      "central90": [
+        92.21871202916161,
+        167.9060773480663
+      ],
+      "reproduces": true
+    },
+    {
+      "cohort": "sweep",
+      "m": "full",
+      "stat": "bc",
+      "n": 128,
+      "median": 80.75132275132275,
+      "central90": [
+        60.622467771639045,
+        106.06513409961686
+      ],
+      "reproduces": true
+    }
+  ],
+  "coincidence_witnesses": [
+    {
+      "cohort": "stage1",
+      "m": "full",
+      "stat": "b",
+      "quantile": "median",
+      "value": 80.77397260273973,
+      "trial": 28000004,
+      "key_hash": "018e7a5f2b444e09b8f38d368005c914b809bd226b3b9fdce32f85189f24ed74",
+      "N": 876,
+      "sum_count_squares": 10098
+    },
+    {
+      "cohort": "sweep",
+      "m": 4,
+      "stat": "b",
+      "quantile": "median",
+      "value": 110.9041095890411,
+      "trial": 28300093,
+      "key_hash": "cd10693e968ea4bba8328db59f7bc335728daa6bd5b7b67ae9258e6c18ea116d",
+      "N": 876,
+      "sum_count_squares": 10416
+    },
+    {
+      "cohort": "sweep",
+      "m": 16,
+      "stat": "bc",
+      "quantile": "lower",
+      "value": 61.82420091324201,
+      "trial": 28300187,
+      "key_hash": "0b6cd8a42854f967567a2ecae1d4a0f3ddfd73d5bab5f1509796cc238ddb7518",
+      "N": 876,
+      "sum_count_squares": 9898
+    },
+    {
+      "cohort": "sweep",
+      "m": 32,
+      "stat": "b",
+      "quantile": "median",
+      "value": 80.77397260273973,
+      "trial": 28300050,
+      "key_hash": "0d09795cecd02dfca9ccb571ec245634df6dc262200ce703dc5829659fb16a08",
+      "N": 876,
+      "sum_count_squares": 10098
+    },
+    {
+      "cohort": "sweep",
+      "m": 32,
+      "stat": "b",
+      "quantile": "lower",
+      "value": 61.82420091324201,
+      "trial": 28300009,
+      "key_hash": "5ad4db4259fae36fe5716d505a8cb76a0e65dc14f0f04668babbd7cb2bc16f8f",
+      "N": 876,
+      "sum_count_squares": 9898
+    },
+    {
+      "cohort": "sweep",
+      "m": "full",
+      "stat": "b",
+      "quantile": "lower",
+      "value": 61.82420091324201,
+      "trial": 28300031,
+      "key_hash": "3a82cf50cae8f37c1d557f9841b3d1d37dbe94bd490e223a12c9d08b3a8605a3",
+      "N": 876,
+      "sum_count_squares": 9898
+    }
+  ],
+  "explanation": "Integer count-square numerator on a discrete Pearson lattice.83/N is an algebraic lattice spacing; fixed-N integer count squares have fixed parity, so realized differences are multiples of166/N. Separate counts/keys can yield equal statistics; bc can have variable N.",
+  "m_star": 8,
+  "containing": [
+    2,
+    4,
+    8,
+    16
+  ],
+  "sweep": [
+    {
+      "m": 1,
+      "n": 128,
+      "median": 241.2755598831548,
+      "central90": [
+        176.62122687439143,
+        319.0223953261928
+      ]
+    },
+    {
+      "m": 2,
+      "n": 128,
+      "median": 213.47419668938656,
+      "central90": [
+        152.05258033106134,
+        281.84615384615387
+      ]
+    },
+    {
+      "m": 4,
+      "n": 128,
+      "median": 178.39922103213243,
+      "central90": [
+        132.0097370983447,
+        239.98247322297956
+      ]
+    },
+    {
+      "m": 8,
+      "n": 128,
+      "median": 149.78967867575463,
+      "central90": [
+        113.25998052580331,
+        195.20934761441092
+      ]
+    },
+    {
+      "m": 16,
+      "n": 128,
+      "median": 131.84810126582278,
+      "central90": [
+        104.69328140214216,
+        171.12560856864656
+      ]
+    },
+    {
+      "m": 32,
+      "n": 128,
+      "median": 118.43232716650438,
+      "central90": [
+        91.60077896786757,
+        153.99221032132425
+      ]
+    },
+    {
+      "m": "full",
+      "n": 128,
+      "median": 120.21032132424537,
+      "central90": [
+        88.52969814995132,
+        153.0223953261928
+      ]
+    }
+  ],
+  "seconds": 14.344405416049995
+}

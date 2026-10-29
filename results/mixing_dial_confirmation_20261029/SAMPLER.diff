@@ -1,0 +1,40 @@
+--- frozen_step68_eyeVariant
++++ totalEye_same_successful_draws
+@@ -1,13 +1,26 @@
+-function eyeVariant(trial){
+- const a=B.plant(trial,'R1',.6),r=R.A.rng(202610290201+700000000+trial*151);
+- if(!a.events.length)return {status:'UNPACKABLE',trial,reason:'zero original copies'};
+- const q=a.events[0],L=Math.min(q.tokens.length,30),tokens=q.tokens.slice(0,L),pair=[1,2],lags=[30,35];
+- // A cap at30 is frozen before results; preserves motif source and all other R1 memberships.
+- const events=a.events.filter(e=>!pair.includes(e.body)).map(e=>({...e,tokens})),pt=P.source(trial,0).pt.map(s=>s.slice());
+- pair.forEach((i,k)=>{const lo=OPEN[i]+1,hi=pt[i].length-L-lags[k];R.assert(hi>=lo,'eye geometry');const at=lo+r.below(hi-lo+1);for(const pos of [at,at+lags[k]])events.push({...q,body:i,at:pos,tokens});});
+- for(const e of events)pt[e.body].splice(e.at,L,...e.tokens);
+- for(const e of events)R.eq(pt[e.body].slice(e.at,e.at+L),e.tokens);
++function totalEye(trial,membership=.6,forceZero=false){
++ // Same motif, membership draws (including discarded bodies1/2), optional
++ // positions, background, and forced-position streams as the old eyeVariant.
++ // Retain the motif when no optional memberships occur; do not reject the draw.
++ const p=P.source(trial,0),b=B.load()[trial%9];
++ const r=R.A.rng(202610290103+500000000+trial*137),rr=R.A.rng(202610290201+700000000+trial*151);
++ const originalL=24+r.below(17),source=r.below(b.text.length-originalL),L=Math.min(originalL,30);
++ const tokens=Array.from(b.text.slice(source,source+L),x=>b.alphabet.indexOf(x));
++ const events=[];let optional=0;
++ for(let i=0;i<9;i++){
++  const on=r.below(1000000)<Math.round(membership*1000000)&&!forceZero;
++  if(on){optional++;const at=OPEN[i]+1+r.below(p.pt[i].length-OPEN[i]-originalL);
++   if(![1,2].includes(i))events.push({phrase:0,body:i,at,source,tokens});
++  }
++ }
++ const pt=p.pt.map(s=>s.slice());
++ [1,2].forEach((body,k)=>{const lo=OPEN[body]+1,hi=pt[body].length-L-[30,35][k];R.assert(hi>=lo,'geometry');
++  const at=lo+rr.below(hi-lo+1);for(const pos of [at,at+[30,35][k]])events.push({phrase:0,body,at:pos,source,tokens});
++ });
++ for(const e of events)pt[e.body].splice(e.at,L,...tokens);
++ for(const e of events)R.eq(pt[e.body].slice(e.at,e.at+L),tokens);
+  R.eq(pt.map(s=>s.length),R.LENGTHS);R.eq(pt.flatMap((s,i)=>pt.slice(i+1).map(t=>R.lcp(s,t))),R.PREFIX);
+- for(let i=0;i<9;i++)R.eq(pt[i].slice(0,OPEN[i]+1),a.pt[i].slice(0,OPEN[i]+1));
+- return {...a,pt,events,pair,lags,motif_length:L,original_motif_length:q.tokens.length};
++ for(let i=0;i<9;i++)R.eq(pt[i].slice(0,OPEN[i]+1),p.pt[i].slice(0,OPEN[i]+1));
++ R.eq(events.filter(e=>[1,2].includes(e.body)).length,4);
++ return {status:'ok',trial,pt,book:p.book,alphabet:b.alphabet,events,optional_count:optional,motif_length:L,original_motif_length:originalL};
+ }
