@@ -1,0 +1,844 @@
+{
+  "name": "route_precheck",
+  "base": 353000100,
+  "trials": [
+    353000106,
+    353000100,
+    353000107,
+    353000101,
+    353000108,
+    353000102,
+    353000115,
+    353000103,
+    353000116,
+    353000104,
+    353000117,
+    353000105,
+    353000124,
+    353000109,
+    353000125,
+    353000110,
+    353000126,
+    353000111,
+    353000133,
+    353000112,
+    353000134,
+    353000113,
+    353000135,
+    353000114,
+    353000142,
+    353000118,
+    353000143,
+    353000119,
+    353000144,
+    353000120,
+    353000151,
+    353000121
+  ],
+  "arms": [
+    "K0",
+    "K0-independent"
+  ],
+  "packets": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane12/results/k0_null_40feature_independent_20261030/generated/route_precheck_packets.jsonl",
+    "bytes": 2046656,
+    "sha256": "a5b7261dafc4e0330fb5e378d296b1068de089750b693bf754489bc5a5fa636f"
+  },
+  "vectors": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane12/results/k0_null_40feature_independent_20261030/generated/route_precheck_vectors.json",
+    "bytes": 131114,
+    "sha256": "1a7ed8355c2d660e1764bcf782f98acaa976b59c59c1ed094c50a3e249b54cbb"
+  },
+  "characters": 65728,
+  "source_key_comparisons": [
+    {
+      "trial": 353000106,
+      "source_equal": false,
+      "key_equal": false
+    },
+    {
+      "trial": 353000100,
+      "source_equal": false,
+      "key_equal": false
+    },
+    {
+      "trial": 353000107,
+      "source_equal": false,
+      "key_equal": false
+    },
+    {
+      "trial": 353000101,
+      "source_equal": false,
+      "key_equal": false
+    },
+    {
+      "trial": 353000108,
+      "source_equal": false,
+      "key_equal": false
+    },
+    {
+      "trial": 353000102,
+      "source_equal": false,
+      "key_equal": false
+    },
+    {
+      "trial": 353000115,
+      "source_equal": false,
+      "key_equal": false
+    },
+    {
+      "trial": 353000103,
+      "source_equal": false,
+      "key_equal": false
+    },
+    {
+      "trial": 353000116,
+      "source_equal": false,
+      "key_equal": false
+    },
+    {
+      "trial": 353000104,
+      "source_equal": false,
+      "key_equal": false
+    },
+    {
+      "trial": 353000117,
+      "source_equal": false,
+      "key_equal": false
+    },
+    {
+      "trial": 353000105,
+      "source_equal": false,
+      "key_equal": false
+    },
+    {
+      "trial": 353000124,
+      "source_equal": false,
+      "key_equal": false
+    },
+    {
+      "trial": 353000109,
+      "source_equal": false,
+      "key_equal": false
+    },
+    {
+      "trial": 353000125,
+      "source_equal": false,
+      "key_equal": false
+    },
+    {
+      "trial": 353000110,
+      "source_equal": false,
+      "key_equal": false
+    },
+    {
+      "trial": 353000126,
+      "source_equal": false,
+      "key_equal": false
+    },
+    {
+      "trial": 353000111,
+      "source_equal": false,
+      "key_equal": false
+    },
+    {
+      "trial": 353000133,
+      "source_equal": false,
+      "key_equal": false
+    },
+    {
+      "trial": 353000112,
+      "source_equal": false,
+      "key_equal": false
+    },
+    {
+      "trial": 353000134,
+      "source_equal": false,
+      "key_equal": false
+    },
+    {
+      "trial": 353000113,
+      "source_equal": false,
+      "key_equal": false
+    },
+    {
+      "trial": 353000135,
+      "source_equal": false,
+      "key_equal": false
+    },
+    {
+      "trial": 353000114,
+      "source_equal": false,
+      "key_equal": false
+    },
+    {
+      "trial": 353000142,
+      "source_equal": false,
+      "key_equal": false
+    },
+    {
+      "trial": 353000118,
+      "source_equal": false,
+      "key_equal": false
+    },
+    {
+      "trial": 353000143,
+      "source_equal": false,
+      "key_equal": false
+    },
+    {
+      "trial": 353000119,
+      "source_equal": false,
+      "key_equal": false
+    },
+    {
+      "trial": 353000144,
+      "source_equal": false,
+      "key_equal": false
+    },
+    {
+      "trial": 353000120,
+      "source_equal": false,
+      "key_equal": false
+    },
+    {
+      "trial": 353000151,
+      "source_equal": false,
+      "key_equal": false
+    },
+    {
+      "trial": 353000121,
+      "source_equal": false,
+      "key_equal": false
+    }
+  ],
+  "generation_seconds": 19.55914266698528,
+  "extract_replay_seconds": 6.081944499979727,
+  "fit_and_total_seconds": 26.1204436669359,
+  "results": {
+    "32": {
+      "AUC": 0.5654296875,
+      "logloss": 0.6838586103913566,
+      "folds": [
+        {
+          "fold": 0,
+          "param": 100.0,
+          "inner_loss": [
+            5.199004424173615,
+            3.2228136236309974,
+            1.4811496067497216,
+            0.8574366390242515,
+            0.7120624445886333
+          ]
+        },
+        {
+          "fold": 1,
+          "param": 100.0,
+          "inner_loss": [
+            5.347817864977313,
+            3.1930158759104414,
+            1.527518952878056,
+            0.8307000985292076,
+            0.6987576568703555
+          ]
+        },
+        {
+          "fold": 2,
+          "param": 100.0,
+          "inner_loss": [
+            2.273701097022167,
+            1.5994886615787383,
+            1.1152352981481435,
+            0.8672653501194981,
+            0.7258982687445088
+          ]
+        },
+        {
+          "fold": 3,
+          "param": 100.0,
+          "inner_loss": [
+            4.4823368971049655,
+            2.684694881777443,
+            1.2816267311748148,
+            0.7734380171848029,
+            0.7017861003998415
+          ]
+        }
+      ],
+      "predictions": [
+        0.5407571761024393,
+        0.5864029742062602,
+        0.5274525216852614,
+        0.5492078335062051,
+        0.4566602020354867,
+        0.45315370765354396,
+        0.48602790495122433,
+        0.49319959219138365,
+        0.5204261086482623,
+        0.4692741852786805,
+        0.505270683726758,
+        0.4900465461960655,
+        0.46971837886802,
+        0.4794762989395391,
+        0.3075618197380722,
+        0.47897878695253626,
+        0.509420796446856,
+        0.49229909894794677,
+        0.5052742495320679,
+        0.4834745056805143,
+        0.5472482704885349,
+        0.41184052455672165,
+        0.46505333583846786,
+        0.5420402637656546,
+        0.5310412917731862,
+        0.4585680826845863,
+        0.5293493067357452,
+        0.5376904744295888,
+        0.40876284571342625,
+        0.43168661236943406,
+        0.5272397220309758,
+        0.5206007147060744,
+        0.4807212697927151,
+        0.5716454896842983,
+        0.5426971612394436,
+        0.5500604614991943,
+        0.5554544981575055,
+        0.42470293410587984,
+        0.5227024763723123,
+        0.44975013078877796,
+        0.5005561765232391,
+        0.5491833154663074,
+        0.4824784224978986,
+        0.46714030411966406,
+        0.4691625694394556,
+        0.47110112369692203,
+        0.43470088759572284,
+        0.5681397486859935,
+        0.44614196896163266,
+        0.5495128271546437,
+        0.5046022634211684,
+        0.5488362361279638,
+        0.5060874548839982,
+        0.4948834123713214,
+        0.48615478044578353,
+        0.5127528140391595,
+        0.42633777199012757,
+        0.5320608811375145,
+        0.45990048849533705,
+        0.5080592592307952,
+        0.48804087055082673,
+        0.5670935318632837,
+        0.5146915430532218,
+        0.4522420199667999
+      ],
+      "midrank_auc": 0.5654296875,
+      "status": "PASS"
+    }
+  },
+  "fit_statuses": [
+    {
+      "success": true,
+      "iterations": 77,
+      "gradient_max": 3.294702794143234e-06,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 68,
+      "gradient_max": 3.4884840929136005e-06,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 97,
+      "gradient_max": 1.0473010137544009e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 76,
+      "gradient_max": 1.037881844642187e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 53,
+      "gradient_max": 1.1921810567361302e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 44,
+      "gradient_max": 3.7394094196827043e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 64,
+      "gradient_max": 1.6075552689814865e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 52,
+      "gradient_max": 2.800400748797019e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 28,
+      "gradient_max": 2.190476650484885e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 28,
+      "gradient_max": 1.8809021986865293e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 29,
+      "gradient_max": 4.393134385918818e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 27,
+      "gradient_max": 2.5576855164910484e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 14,
+      "gradient_max": 1.4518801541241189e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 14,
+      "gradient_max": 9.845046837264615e-06,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 13,
+      "gradient_max": 2.2751888305805323e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 14,
+      "gradient_max": 1.3078075376427023e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 9,
+      "gradient_max": 2.4565152979216798e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 10,
+      "gradient_max": 2.2667249064411976e-06,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 10,
+      "gradient_max": 2.1960153728350917e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 10,
+      "gradient_max": 1.2899088699391825e-06,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 10,
+      "gradient_max": 7.828743586291154e-06,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 55,
+      "gradient_max": 5.921215672707869e-07,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+    },
+    {
+      "success": true,
+      "iterations": 45,
+      "gradient_max": 1.8415915112048563e-06,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 93,
+      "gradient_max": 2.4864676293964716e-06,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 65,
+      "gradient_max": 5.673067179762931e-06,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 42,
+      "gradient_max": 6.748470241178459e-06,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 33,
+      "gradient_max": 2.6417462035566858e-06,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 61,
+      "gradient_max": 1.2360574216940812e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 47,
+      "gradient_max": 1.0427252811404109e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 25,
+      "gradient_max": 1.2876695941577143e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 22,
+      "gradient_max": 1.6830487215124812e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 29,
+      "gradient_max": 1.9416846227693352e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 26,
+      "gradient_max": 1.781701714442807e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 13,
+      "gradient_max": 1.4882549679073875e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 13,
+      "gradient_max": 8.731670740780295e-06,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 13,
+      "gradient_max": 2.5923932666760408e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 13,
+      "gradient_max": 3.209363615258587e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 10,
+      "gradient_max": 1.9337887990911184e-06,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 10,
+      "gradient_max": 2.367479996749633e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 10,
+      "gradient_max": 2.053076537311682e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 10,
+      "gradient_max": 2.075079319130424e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 9,
+      "gradient_max": 4.798928671267966e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 43,
+      "gradient_max": 1.1532155818208892e-06,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 68,
+      "gradient_max": 2.0539727992596735e-06,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 61,
+      "gradient_max": 1.9420629051667554e-06,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 47,
+      "gradient_max": 1.9054064638117894e-06,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 35,
+      "gradient_max": 7.429279127335597e-06,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 49,
+      "gradient_max": 8.224105720683328e-06,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 42,
+      "gradient_max": 1.580327016010262e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 37,
+      "gradient_max": 4.186286600663114e-06,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 23,
+      "gradient_max": 1.0467270875724743e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 27,
+      "gradient_max": 3.7707308041867726e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 26,
+      "gradient_max": 5.500032776051267e-06,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 23,
+      "gradient_max": 1.6407607619450815e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 13,
+      "gradient_max": 7.975126491199802e-06,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 13,
+      "gradient_max": 3.001192428486732e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 12,
+      "gradient_max": 3.488271391061115e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 13,
+      "gradient_max": 1.2918187849583762e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 10,
+      "gradient_max": 1.8709381119919044e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 10,
+      "gradient_max": 1.2869426853967525e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 9,
+      "gradient_max": 7.085480594015703e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 10,
+      "gradient_max": 1.9578385886287464e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 10,
+      "gradient_max": 4.901591800332561e-06,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 60,
+      "gradient_max": 2.0002867555605347e-06,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 74,
+      "gradient_max": 2.3125298023174423e-06,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 64,
+      "gradient_max": 2.419252038470855e-06,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 62,
+      "gradient_max": 4.35848649499998e-06,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 47,
+      "gradient_max": 4.715549746389658e-06,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 55,
+      "gradient_max": 6.311666368233326e-06,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 45,
+      "gradient_max": 1.5962217717432198e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 48,
+      "gradient_max": 3.965421841389816e-06,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 26,
+      "gradient_max": 1.8673866923696325e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 28,
+      "gradient_max": 2.7676450070124314e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 25,
+      "gradient_max": 2.6668008913932617e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 26,
+      "gradient_max": 2.0326775819007326e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 13,
+      "gradient_max": 2.1147833456858223e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 13,
+      "gradient_max": 4.1284999927920785e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 13,
+      "gradient_max": 5.845540063936783e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 12,
+      "gradient_max": 8.04586794558304e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 8,
+      "gradient_max": 0.00011891714684986177,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 10,
+      "gradient_max": 2.6582016455112267e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 6,
+      "gradient_max": 1.9024768471709308e-05,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 6,
+      "gradient_max": 0.00026390809334841947,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "success": true,
+      "iterations": 8,
+      "gradient_max": 0.00014778172075680107,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    }
+  ]
+}

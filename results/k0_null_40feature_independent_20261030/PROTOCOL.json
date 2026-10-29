@@ -1,0 +1,121 @@
+{
+  "utc": "2026-10-29T23:05:42.224031+00:00",
+  "start_utc": "2026-10-29T23:00:07+00:00",
+  "cap_seconds": 10800,
+  "names": [
+    "P.lagbin_00",
+    "P.lagbin_01",
+    "P.lagbin_02",
+    "P.lagbin_03",
+    "P.lagbin_04",
+    "P.lagbin_05",
+    "P.lagbin_06",
+    "P.lagbin_07",
+    "P.lagbin_08",
+    "P.lagbin_09",
+    "P.lagbin_10",
+    "P.lagbin_11",
+    "P.lagbin_12",
+    "P.lagbin_13",
+    "P.lagbin_14",
+    "P.autocorr_01",
+    "P.autocorr_02",
+    "P.autocorr_03",
+    "P.autocorr_04",
+    "P.autocorr_05",
+    "P.autocorr_06",
+    "P.autocorr_07",
+    "P.autocorr_08",
+    "T.pooled_cat0",
+    "T.pooled_cat1",
+    "T.pooled_cat2",
+    "T.pooled_cat3",
+    "T.pooled_cat4",
+    "S.recurrence_bin0",
+    "S.recurrence_bin1",
+    "S.recurrence_bin2",
+    "S.recurrence_bin3",
+    "S.recurrence_bin4",
+    "S.recurrence_bin5",
+    "S.recurrence_bin6",
+    "S.recurrence_bin7",
+    "S.context3_opportunities",
+    "S.context3_consistent_pairs",
+    "S.context3_consistency",
+    "S.context3_has_opportunity"
+  ],
+  "pilot": "8 null cohorts 353010000+1000*r; positive 353019000; 64 balanced, first 32 balanced",
+  "main": "100 cohorts 353100000+1000*r, 64 balanced, first 32 balanced",
+  "bootstrap": "2000 whole replicate draws seed 353300000",
+  "objective": "unchanged 326 learn.py; 4 outer and inner group/language folds, second arm positive; every scipy optimizer result must report success",
+  "gate": "positive >= .90 at both sizes, all prechecks and optimizer cells pass; conservative 2x main forecast plus 1200s closeout fits cap",
+  "read_only_inputs": "INPUT_CLOSURE.json; worker allows only closure paths and task directory; no historical packets or Eye",
+  "historical_comparison": "SUBSET-SPECIFIC; not 189-feature p-value",
+  "code": [
+    {
+      "path": "results/k0_null_40feature_independent_20261030/extract40.py",
+      "bytes": 2172,
+      "sha256": "2ac90099316d7bedc992c7c1297cf08c9a387d3bb67e3278d0d9d05ca9811e65"
+    },
+    {
+      "path": "results/k0_null_40feature_independent_20261030/precheck.py",
+      "bytes": 2749,
+      "sha256": "4364c9a3b41e808bb97509fec129d68eaa72458da3f79f5b40966b319ec8e778"
+    },
+    {
+      "path": "results/k0_null_40feature_independent_20261030/physical_precheck.py",
+      "bytes": 731,
+      "sha256": "5d8093fb62daa6ce4e83428ce86ee33cfe0e085d579c4f20e6df9ec95b33f496"
+    },
+    {
+      "path": "results/k0_null_40feature_independent_20261030/serialized_precheck.py",
+      "bytes": 1127,
+      "sha256": "39d2b23817df415a6506da33a25fe63f2fe71e83907367ec58cd8a2c7b0aa977"
+    },
+    {
+      "path": "results/k0_null_40feature_independent_20261030/fold_precheck.py",
+      "bytes": 605,
+      "sha256": "a29822140b7a95ff865f4caf58cc0c1e08873814ce167bbcf7942ce8a7044573"
+    },
+    {
+      "path": "results/k0_null_40feature_independent_20261030/finalizer.py",
+      "bytes": 1758,
+      "sha256": "10acfc6fa15d7ac412a4667c03e4c18790fe937daaf4c46e01413f1b4b5258ac"
+    },
+    {
+      "path": "results/k0_null_40feature_independent_20261030/pipeline.py",
+      "bytes": 6894,
+      "sha256": "0908848b86592d1fe30ce04eb582483909a19c5ec14d0b7eb618ad6120c5ffc3"
+    },
+    {
+      "path": "results/k0_null_40feature_independent_20261030/compare_producer.py",
+      "bytes": 1018,
+      "sha256": "738b0bbdf1deb0f0cd32c8e66819df356e0a3e696474adca8ef12593cb2fc597"
+    },
+    {
+      "path": "results/k0_null_40feature_independent_20261030/learn.py",
+      "bytes": 5150,
+      "sha256": "6131d8dda7f8db090457aca22bc0b5147976e6bb11f4c574f4d6ae7ce652286b"
+    },
+    {
+      "path": "results/k0_null_40feature_independent_20261030/physical.py",
+      "bytes": 3166,
+      "sha256": "ddfcb2a36537d77f4136195cf89dac337597e3ae2fb2d73d73628fa7e19f0019"
+    },
+    {
+      "path": "results/k0_null_40feature_independent_20261030/worker.cjs",
+      "bytes": 3365,
+      "sha256": "302a86156abe6f64b76596890eda81bdd5de19fb1f884385cd490170bea31f9d"
+    },
+    {
+      "path": "results/k0_null_40feature_independent_20261030/ACCESS.json",
+      "bytes": 4388,
+      "sha256": "b49fc849f59bfe39737e9835f33dd23df743cfffb35dc837cee05d1fa96ff4fa"
+    },
+    {
+      "path": "results/k0_null_40feature_independent_20261030/INPUT_CLOSURE.json",
+      "bytes": 9640,
+      "sha256": "1f52c789224cfc32cded18ee1afc03eb37d7d8088496e4678a9320d9ee33e34e"
+    }
+  ]
+}
