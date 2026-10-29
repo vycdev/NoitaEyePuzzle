@@ -1,0 +1,13 @@
+{
+  "status": "DISCREPANCY / INCOMPLETE",
+  "independent_rebuild_sealed_before_replay": true,
+  "historical_protocol_pins_authenticated": 57,
+  "historical_addendum_pins_authenticated": 2,
+  "hand_ts4": "PASS: output, guard count, all 12 pre-emission states and independent decoder",
+  "saved_ts4": "PASS: first four pilot and first eight confirmation originals, complete base/fast keys, regenerated source and edits, ciphertext, guard counts, independent roundtrips, card fields, independent 64 lags/opportunities, S2/E8/P8 and D66 within 1e-9",
+  "saved_tb3": "PASS: first eight anchor physical decodes, card fields, independent 64 lags/opportunities and D66 rescore; full seed reproduction incomplete",
+  "copied_runtime_ts4": "PASS: same 12 cases reproduce source/key/ciphertext/guard/scoring inputs",
+  "copied_runtime_tb3": "DISCREPANCY: first TB3 anchor trial 121200003 differs in ciphertext when mistakenly regenerated using step148 source; source seed namespace is different. This attempted comparison is invalid as a historical seed replay and does not establish an encoder defect.",
+  "gate": "STOP on mismatch; no PRECHECK_PASS, no final freeze, no fresh pilot or main, no recovery credit",
+  "limits": "Runtime import inventory observed from source calls; historical pins and addendum authenticated, but final complete runtime-copy closure and independent TB3 full seed replay were not established."
+}
