@@ -1,0 +1,131 @@
+{
+  "status": "PASS",
+  "independent_packet_audits": [
+    {
+      "cohort": "tc_late_onset|confirm|TB3|none",
+      "packets": 16,
+      "status": "PASS"
+    },
+    {
+      "cohort": "marathon13|screen|Q4|original",
+      "packets": 16,
+      "status": "PASS"
+    },
+    {
+      "cohort": "aux155|O3",
+      "packets": 16,
+      "status": "PASS"
+    }
+  ],
+  "maximum_scalar_error": {
+    "b": 2.2737367544323206e-13,
+    "S2": 0.0,
+    "C6": 2.2737367544323206e-13,
+    "E8": 0.0,
+    "F_early": 0.0,
+    "F_late": 0.0,
+    "log_rate_slope": 1.9255430583342559e-16,
+    "R_early_over_R_flat": 0.0
+  },
+  "depth_cases": 48,
+  "maximum_depth_error": 1.27675647831893e-15,
+  "maximum_LOO_error": 7.216449660063518e-16,
+  "ties_constants_infinities": "PASS",
+  "holm_fixture": "PASS",
+  "power_complete_cases": {
+    "tc_late_onset|confirm|TB3|none": {
+      "total": 256,
+      "complete": 255,
+      "excluded": 1,
+      "missing_by_scalar": {
+        "b": 0,
+        "S2": 0,
+        "C6": 0,
+        "E8": 0,
+        "F_early": 0,
+        "F_late": 0,
+        "log_rate_slope": 0,
+        "R_early_over_R_flat": 1
+      },
+      "infinite_by_scalar": {
+        "b": 0,
+        "S2": 0,
+        "C6": 0,
+        "E8": 0,
+        "F_early": 0,
+        "F_late": 0,
+        "log_rate_slope": 0,
+        "R_early_over_R_flat": 0
+      }
+    },
+    "aux155|O3": {
+      "total": 256,
+      "complete": 248,
+      "excluded": 8,
+      "missing_by_scalar": {
+        "b": 0,
+        "S2": 0,
+        "C6": 0,
+        "E8": 0,
+        "F_early": 0,
+        "F_late": 0,
+        "log_rate_slope": 0,
+        "R_early_over_R_flat": 8
+      },
+      "infinite_by_scalar": {
+        "b": 0,
+        "S2": 0,
+        "C6": 0,
+        "E8": 0,
+        "F_early": 0,
+        "F_late": 0,
+        "log_rate_slope": 0,
+        "R_early_over_R_flat": 0
+      }
+    },
+    "marathon13|screen|Q4|original": {
+      "total": 128,
+      "complete": 128,
+      "excluded": 0,
+      "missing_by_scalar": {
+        "b": 0,
+        "S2": 0,
+        "C6": 0,
+        "E8": 0,
+        "F_early": 0,
+        "F_late": 0,
+        "log_rate_slope": 0,
+        "R_early_over_R_flat": 0
+      },
+      "infinite_by_scalar": {
+        "b": 0,
+        "S2": 0,
+        "C6": 0,
+        "E8": 0,
+        "F_early": 0,
+        "F_late": 0,
+        "log_rate_slope": 0,
+        "R_early_over_R_flat": 0
+      }
+    }
+  },
+  "additional_original_input_pins": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/tc_late_onset_20261029/generated/confirm_packets.jsonl",
+      "bytes": 18910235,
+      "sha256": "5b09b19d5a186161110146529c8820e58c90ce779bd105424292aacb67ac74a3"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon13_20261029/generated/screen_packets.jsonl",
+      "bytes": 19636457,
+      "sha256": "89b8d4c102af07be0d537049de6777bee3dba56d65486384ec5982e2c85b69f7"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/marathon12_20261029/generated/confirm_packets.jsonl",
+      "bytes": 32364648,
+      "sha256": "aa1cf2b0f88f1bf9e11fc5646008ffcede9b95b42809ee967db952bb01875d9a"
+    }
+  ],
+  "no_Eye_evaluation": true,
+  "scope": "Post-stop verification only; no alternative statistic selection, no main/decomposition/direction stage."
+}
