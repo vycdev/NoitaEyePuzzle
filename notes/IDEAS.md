@@ -5,6 +5,62 @@ Two measurement studies failed to select a cipher family, and one stopped after 
 No readable Eye text appeared, and the next study tests whether repeated positions alone identify small synthetic messages.
 
 
+## Step322 late delivered handoffs received during stage0 rebase
+
+<!-- step322-late-fold sha256:d07edee033fca190b45c8563cc997b0f56dac256f2670ad15024159b19117866 path:notes/pending/step315_IDEAS_ROWS.md -->
+
+The frozen 60-cell synthetic table shows that both prefix-state and rotation conventions can change exact survival and guarded-bank occupancy. A full rebuild matched the sealed data, but the pre-main witness pilot missed a JSON tuple/list defect that was found and normalized only after main.
+
+| Date / tier / item | Hypothesis and test | Result | Scope |
+|---|---|---|---|
+| 2026-10-29 / Tier 1 / step 315 sparse-chart conventions | Exhaust five N,w pairs, three k values and four prefix/sign conventions; compare independent pull/injection and physical/equality-kernel engines. | 60 cells, 83,868 keys, 1,341,888 short words; zero engine disagreements; 40/60 survival-horizon and 54/60 absolute-occupancy contrasts nonzero; clean regeneration byte-identical. | Conditional toy results; historical baseline fractions agree; the serialized-witness pilot gate was incomplete and its defect was discovered post-main. No Eye input, readable text, family exclusion or gate credit. [Report](SPARSE_CHART_CONVENTION_SENSITIVITY_20261029.md). |
+
+<!-- /step322-late-fold -->
+
+<!-- step322-late-fold sha256:71f0fb887beebdb48700fb136b0d87cd03afe2dc973994ef1d6684a9ec602e31 path:notes/pending/step317_IDEAS_ROWS.md -->
+
+# Step317 — Marathon20 mergeable persistent decks
+
+CG8 produced13-runs in5 of16 synthetic packets and kept all six structure floors, but only3 of10 card items were covered. Twelve mechanisms were built, seven scoped new; ten failed covariance and one failed the exact mask/run gate, leaving no arm eligible for a pilot or main and no readable Eye text.
+
+|Date / tier / ID|Hypothesis and fixed test|Outcome and scope|
+|---|---|---|
+|2026-10-29 /Tier1 /317-SC3|On letter0, sort the first three read sites by their cards' initial-deck ranks after TC8. N6/A2,N7/A3,N9/A4 exact gates;zero added key bits.|NOTHING in fixed tiny analogue: covariance;4,800 visited conflicts. No family exclusion. [Report](MARATHON20_MERGEABLE_DECKS_20261029.md).|
+|2026-10-29 /Tier1 /317-BP4|On even letters, stable-partition four read sites by initial-rank parity after TC8. N6/A2,N7/A3,N9/A4 exact gates;zero added key bits.|NOTHING in fixed tiny analogue: covariance;7,200 visited conflicts. No family exclusion. [Report](MARATHON20_MERGEABLE_DECKS_20261029.md).|
+|2026-10-29 /Tier1 /317-OR4|On letter0, rotate four read sites until the minimum initial-rank card leads, preserving circular order. N6/A2,N7/A3,N9/A4 exact gates;zero added key bits.|NOTHING in fixed tiny analogue: covariance;3,600 visited conflicts. No family exclusion. [Report](MARATHON20_MERGEABLE_DECKS_20261029.md).|
+|2026-10-29 /Tier1 /317-PX4|On odd letters, apply two disjoint rank compare-exchanges in a four-site window. N6/A2,N7/A3,N9/A4 exact gates;zero added key bits.|NOTHING in fixed tiny analogue: covariance;10,080 visited conflicts. No family exclusion. [Report](MARATHON20_MERGEABLE_DECKS_20261029.md).|
+|2026-10-29 /Tier1 /317-DH4|On letter0, replace the four-site word by its lexicographically least rotation or reflected rotation. N6/A2,N7/A3,N9/A4 exact gates;zero added key bits.|NOTHING in fixed tiny analogue: covariance;4,800 visited conflicts. No family exclusion. [Report](MARATHON20_MERGEABLE_DECKS_20261029.md).|
+|2026-10-29 /Tier1 /317-RK0|On letter0, replace the persistent deck by its initial key deck, otherwise apply TC8. N6/A2,N7/A3,N9/A4 exact gates;zero added key bits.|NOTHING in fixed tiny analogue: covariance;4,560 visited conflicts. No family exclusion. [Report](MARATHON20_MERGEABLE_DECKS_20261029.md).|
+|2026-10-29 /Tier1 /317-CD4|If the emitted card has even initial rank, reverse the even-rank subsequence of four sites and gather it before the odd subsequence after TC8. N6/A2,N7/A3,N9/A4 exact gates;zero added key bits.|NOTHING in fixed tiny analogue: covariance;7,488 visited conflicts. No family exclusion. [Report](MARATHON20_MERGEABLE_DECKS_20261029.md).|
+|2026-10-29 /Tier1 /317-DD4|Maintain D and a positional deck B; emit from D composed with B through LF4. Both update by TC8; on letter0 stable-partition four positions of B by fixed position parity. N6/A2,N7/A3,N9/A4 exact gates;zero added key bits.|NOTHING in fixed tiny analogue: covariance;4,320 visited conflicts. No family exclusion. [Report](MARATHON20_MERGEABLE_DECKS_20261029.md).|
+|2026-10-29 /Tier1 /317-CG8|Letters congruent3 modulo4 use TC8, all other letters use only the shared S; direct reader. N6/A2,N7/A3,N9/A4 exact gates;zero added key bits.|PARTIAL screen:5/16 run13,0/16 mask,3/10 coverage;floors15/16/16/15/15/6;not advanced. [Report](MARATHON20_MERGEABLE_DECKS_20261029.md).|
+|2026-10-29 /Tier1 /317-CG8L|CG8 with the LF4 reader and its previous-three-input register. N6/A2,N7/A3,N9/A4 exact gates;zero added key bits.|NOTHING in fixed tiny analogue: zero forced-mask/run probability;0 visited conflicts. No family exclusion. [Report](MARATHON20_MERGEABLE_DECKS_20261029.md).|
+|2026-10-29 /Tier1 /317-IS8|TC8 tape endpoints project into a fixed twelve-site island; shared cycles act separately on the island and its complement; direct reader. N6/A2,N7/A3,N9/A4 exact gates;zero added key bits.|NOTHING in fixed tiny analogue: covariance;28,445,760 visited conflicts. No family exclusion. [Report](MARATHON20_MERGEABLE_DECKS_20261029.md).|
+|2026-10-29 /Tier1 /317-IS8L|IS8 with the LF4 reader. N6/A2,N7/A3,N9/A4 exact gates;zero added key bits.|NOTHING in fixed tiny analogue: covariance;28,450,080 visited conflicts. No family exclusion. [Report](MARATHON20_MERGEABLE_DECKS_20261029.md).|
+|2026-10-29 /Tier1 /317-audit|Sealed16 balanced matched groups, original+block-null;independent physical replay.|PASS48 originals/49,296 characters;96 total packets/98,592 characters;all12 full-size mechanical controls24,648 characters;byte-identical regeneration. Synthetic only, no gate credit.|
+|2026-10-29 /Tier1 /317-stop|Frozen eligibility:all floors≥2,zero doubles,≥8/10 card;no eligible arm.|Pilot/main NOT RUN by binding selection rule;no main counts or significance. Post-stop exact best-case10% plant power at n64 is.460961,not a pilot result.|
+
+NEXT: Screen a frozen class-gated TC8 action family for restored card flatness while retaining CG8's13-runs, on fresh matched synthetic sources.
+
+<!-- /step322-late-fold -->
+
+<!-- step322-late-fold sha256:5b946493bc27acd2d1fed5ff075d35fd6db2af9caa76051b8c99ebcf6f7c9cf1 path:notes/pending/step319_IDEAS_ROWS.md -->
+
+| 319 | Tier 1 | Independent persistent-deck exact mask and guard law | PASS finite agreement on 288 synthetic cells, 1,451,040 guard predicates and 3,145,728 boundary words; N6 LF4 two-change mask 916259635200/2^49, half nonmerger; forced eight changes zero. No Eye fit, readable plaintext, SIGNAL or recovery-gate credit. | [report](PERSISTENT_MASK_LAW_INDEPENDENT_REDTEAM_20261029.md) |
+
+An independently implemented tiny persistent deck can produce the full equality pattern while the two decks remain different, even with only two input changes. The result is conditional on the specified synthetic source and key; the separate iid reference does not rule out persistent decks or establish their natural-source probability.
+
+<!-- /step322-late-fold -->
+
+<!-- step322-late-fold sha256:9a91531f9794109a92e1220da14d709510f50d1d59bcd53a1ebb327d32cf6d77 path:notes/pending/step321_IDEAS_ROWS.md -->
+
+| 2026-10-29 / Tier1 / 321 | Independent natural-source fixed-mask resolution including published LF4. | Planned nine cells, four arms, 128 paired groups; independent physical and source replay, full rehearsal and eight-group pilot required. | **INCOMPLETE, no physical pilot or main.** Two counter algorithms agree on 8,191 short vectors and boundary fixtures; 36-row nonphysical JSON smoke rejects four fault types. No empirical mask/any13 counts, clean rebuild or signal; [report](NATURAL_MASK_RESOLUTION_INDEPENDENT_REDTEAM_20261029.md). |
+
+Two independent counting instruments passed short-vector and boundary tests, but the complete study and its required pre-main validation were not run. The zero-versus-positive serialization example uses altered nonphysical instruments and provides no evidence about natural-source mask probabilities or the Eye messages.
+
+<!-- /step322-late-fold -->
+
+
 ## Step322 lane-1 delivered handoff fold — October29,2026
 
 <!-- step322-fold sha256:33bb442eca83f3cb1a06751ac1db74c816a764d34a93545b819f42f523a7053c path:notes/pending/step305_IDEAS_ROWS.md -->

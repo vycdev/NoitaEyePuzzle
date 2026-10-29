@@ -1,3 +1,0 @@
-| 319 | Tier 1 | Independent persistent-deck exact mask and guard law | PASS finite agreement on 288 synthetic cells, 1,451,040 guard predicates and 3,145,728 boundary words; N6 LF4 two-change mask 916259635200/2^49, half nonmerger; forced eight changes zero. No Eye fit, readable plaintext, SIGNAL or recovery-gate credit. | [report](../PERSISTENT_MASK_LAW_INDEPENDENT_REDTEAM_20261029.md) |
-
-An independently implemented tiny persistent deck can produce the full equality pattern while the two decks remain different, even with only two input changes. The result is conditional on the specified synthetic source and key; the separate iid reference does not rule out persistent decks or establish their natural-source probability.
