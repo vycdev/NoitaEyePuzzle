@@ -1,0 +1,57 @@
+{
+  "cases": {
+    "boundary": {
+      "caught": true,
+      "first": {
+        "field": "P10/right/reset boundary",
+        "new": [
+          false,
+          true
+        ],
+        "old": [
+          false,
+          false
+        ]
+      }
+    },
+    "false_obstruction": {
+      "caught": true,
+      "first": {
+        "field": "P01/left/core obstruction",
+        "new": "invalid obstruction in corresponding observed pairs",
+        "old": {
+          "kind": "conflict",
+          "source": 5,
+          "source_expected": 999,
+          "target": 81,
+          "target_expected_source": null
+        }
+      }
+    },
+    "length": {
+      "caught": true,
+      "first": {
+        "field": "P01/length",
+        "new": 25,
+        "old": 999
+      }
+    },
+    "signature": {
+      "caught": true,
+      "first": {
+        "field": "P01/left/request 2/source_signature",
+        "new": [
+          0,
+          1
+        ],
+        "old": [
+          99,
+          1
+        ]
+      }
+    }
+  },
+  "scope": "Post-closure historical-record corruption checks, not a pre-input synthetic-schema pilot.",
+  "status": "PASS",
+  "utc": "2026-10-29T20:48:14.581802+00:00"
+}

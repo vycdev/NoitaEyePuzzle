@@ -1,0 +1,67 @@
+{
+  "utc": "2026-10-29T20:48:51.659098+00:00",
+  "files": [
+    {
+      "path": "generated/source_cache.json",
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    },
+    {
+      "path": "generated/atlas.json",
+      "bytes": 537354,
+      "sha256": "cd4d327f4e6a9ae5df5c3b971d647453c3fa56aac14f6418bf5b4fda1dffb0b2"
+    },
+    {
+      "path": "generated/tables.json",
+      "bytes": 4358,
+      "sha256": "b2ff2aac25a867816c3f9210c04caa89cf220b76cb29a928dd54e0247db9d1bb"
+    },
+    {
+      "path": "generated/report.md",
+      "bytes": 5743,
+      "sha256": "a6bca23a5809064485f0f595d1af1bf74048d519fb4b4b58d18b0d3913d87954"
+    },
+    {
+      "path": "generated/historical_schema_inventory.json",
+      "bytes": 1642485,
+      "sha256": "c7df4a8173b855e78e19f780ff934c314f86af5b382927d86a04382498c3a879"
+    },
+    {
+      "path": "generated/pilot.json",
+      "bytes": 440351,
+      "sha256": "358c9082dd28d26b1468915e16893af85213b64d2dd7fc28e97ce33c6b75515f"
+    },
+    {
+      "path": "generated/pilot_tables.json",
+      "bytes": 3633,
+      "sha256": "406f1ede3d894e3fdde4fcd321da4ebcff7bd738d6b447a7ee0fcf41ccc30be1"
+    },
+    {
+      "path": "generated/pilot_report.md",
+      "bytes": 5072,
+      "sha256": "834c6f11e351f9595483374c63e028366ef79ae166e0600636b1dd769dbc2a99"
+    },
+    {
+      "path": "generated/pilot_regen.json",
+      "bytes": 440351,
+      "sha256": "358c9082dd28d26b1468915e16893af85213b64d2dd7fc28e97ce33c6b75515f"
+    },
+    {
+      "path": "generated/clean/atlas.json",
+      "bytes": 537354,
+      "sha256": "cd4d327f4e6a9ae5df5c3b971d647453c3fa56aac14f6418bf5b4fda1dffb0b2"
+    },
+    {
+      "path": "generated/clean/tables.json",
+      "bytes": 4358,
+      "sha256": "b2ff2aac25a867816c3f9210c04caa89cf220b76cb29a928dd54e0247db9d1bb"
+    },
+    {
+      "path": "generated/clean/report.md",
+      "bytes": 5743,
+      "sha256": "a6bca23a5809064485f0f595d1af1bf74048d519fb4b4b58d18b0d3913d87954"
+    }
+  ],
+  "dependencies": "Python 3 standard library; retained cache and frozen selected coordinates",
+  "reproduction": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python3 results/passage_context_independent_rebuild_20261029/rebuild.py clean"
+}

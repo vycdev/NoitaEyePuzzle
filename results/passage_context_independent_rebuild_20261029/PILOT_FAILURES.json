@@ -1,0 +1,11 @@
+{
+  "stage": "pre-input synthetic pipeline",
+  "failures": [
+    {
+      "symptom": "Final report did not expose a known adjacent context change.",
+      "cause": "Report displayed reset termination kinds but omitted core termination kinds.",
+      "repair": "Add core termination kinds; rerun the complete synthetic pilot before freezing and cache access."
+    }
+  ],
+  "later_qualification": "The pre-input historical comparator fixture was a generic dictionary rather than the full historical schema; a post-closure adapter and synthetic schema test do not repair the required ordering."
+}
