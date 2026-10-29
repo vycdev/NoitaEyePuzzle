@@ -1,0 +1,231 @@
+{
+  "alpha": 0.01,
+  "degeneracy": "all zero/all one or one book: contribution zero, all ties included",
+  "exporter": "closed rows/tests/footer with exact identity, hash, count, statistic, book, exit and deadline checks; failure receipts INCOMPLETE or DISCREPANCY; no certified output on post-freeze discrepancy",
+  "leading_TC_subset": [
+    "tc_late_onset|confirm|TB3|none",
+    "tc_late_onset|confirm|TB6|none",
+    "tc_be3_redteam|confirm|TB3|none",
+    "tb3_fresh_shape_marginals|fresh|TB3|none"
+  ],
+  "limits": [
+    "saved source-book association under a conditional exchangeability null, not randomized book assignment or causal effect",
+    "no new source law, encoder, census replication, cohort-v5 stability study, family weights, Eye probabilities or family exclusion",
+    "nonsignificant sparse onset is not homogeneity",
+    "all saved history/exposure qualifications preserved; informed, not blinded"
+  ],
+  "main": {
+    "B": 131071,
+    "chunk": 8192,
+    "exact_max_joint_allocations": 250000,
+    "floor": 7.62939453125e-06,
+    "p": "(1+exceedances)/(B+1)",
+    "seed_rule": "numpy PCG64 SeedSequence([253000000,3,sorted cohort index]); paired joint category allocations reused for both responses",
+    "tail": ">= with exact int64 rational statistic ordering",
+    "uncertainty": "Clopper-Pearson 95% interval on underlying Monte Carlo exceedance probability; adjusted decision uses plus-one p"
+  },
+  "menu": [
+    {
+      "cohort": "marathon13|confirm|TS4|original",
+      "response": "corner"
+    },
+    {
+      "cohort": "marathon13|confirm|TS4|original",
+      "response": "onset"
+    },
+    {
+      "cohort": "marathon13|confirm|TS4|shuffle",
+      "response": "corner"
+    },
+    {
+      "cohort": "marathon13|confirm|TS4|shuffle",
+      "response": "onset"
+    },
+    {
+      "cohort": "marathon13|screen|Q4|original",
+      "response": "corner"
+    },
+    {
+      "cohort": "marathon13|screen|Q4|original",
+      "response": "onset"
+    },
+    {
+      "cohort": "marathon13|screen|Q4|shuffle",
+      "response": "corner"
+    },
+    {
+      "cohort": "marathon13|screen|Q4|shuffle",
+      "response": "onset"
+    },
+    {
+      "cohort": "marathon13|screen|TS4|original",
+      "response": "corner"
+    },
+    {
+      "cohort": "marathon13|screen|TS4|original",
+      "response": "onset"
+    },
+    {
+      "cohort": "marathon13|screen|TS4|shuffle",
+      "response": "corner"
+    },
+    {
+      "cohort": "marathon13|screen|TS4|shuffle",
+      "response": "onset"
+    },
+    {
+      "cohort": "tb3_fresh_onset_baseline|main_v2|TB3|none",
+      "response": "corner"
+    },
+    {
+      "cohort": "tb3_fresh_onset_baseline|main_v2|TB3|none",
+      "response": "onset"
+    },
+    {
+      "cohort": "tb3_fresh_shape_marginals|fresh|TB3|none",
+      "response": "corner"
+    },
+    {
+      "cohort": "tb3_fresh_shape_marginals|fresh|TB3|none",
+      "response": "onset"
+    },
+    {
+      "cohort": "tc_be3_redteam|confirm|TB3|none",
+      "response": "corner"
+    },
+    {
+      "cohort": "tc_be3_redteam|confirm|TB3|none",
+      "response": "onset"
+    },
+    {
+      "cohort": "tc_late_onset|confirm|TB3|none",
+      "response": "corner"
+    },
+    {
+      "cohort": "tc_late_onset|confirm|TB3|none",
+      "response": "onset"
+    },
+    {
+      "cohort": "tc_late_onset|confirm|TB6|none",
+      "response": "corner"
+    },
+    {
+      "cohort": "tc_late_onset|confirm|TB6|none",
+      "response": "onset"
+    },
+    {
+      "cohort": "tc_leak_m_screen|screen|TC-m12-L1|none",
+      "response": "corner"
+    },
+    {
+      "cohort": "tc_leak_m_screen|screen|TC-m12-L1|none",
+      "response": "onset"
+    },
+    {
+      "cohort": "tc_leak_m_screen|screen|TC-m12-L2|none",
+      "response": "corner"
+    },
+    {
+      "cohort": "tc_leak_m_screen|screen|TC-m12-L2|none",
+      "response": "onset"
+    },
+    {
+      "cohort": "tc_leak_m_screen|screen|TC-m12-L3|none",
+      "response": "corner"
+    },
+    {
+      "cohort": "tc_leak_m_screen|screen|TC-m12-L3|none",
+      "response": "onset"
+    },
+    {
+      "cohort": "tc_leak_m_screen|screen|TC-m20-L1|none",
+      "response": "corner"
+    },
+    {
+      "cohort": "tc_leak_m_screen|screen|TC-m20-L1|none",
+      "response": "onset"
+    },
+    {
+      "cohort": "tc_leak_m_screen|screen|TC-m20-L2|none",
+      "response": "corner"
+    },
+    {
+      "cohort": "tc_leak_m_screen|screen|TC-m20-L2|none",
+      "response": "onset"
+    },
+    {
+      "cohort": "tc_leak_m_screen|screen|TC-m20-L3|none",
+      "response": "corner"
+    },
+    {
+      "cohort": "tc_leak_m_screen|screen|TC-m20-L3|none",
+      "response": "onset"
+    },
+    {
+      "cohort": "tc_leak_m_screen|screen|TC-m24-L1|none",
+      "response": "corner"
+    },
+    {
+      "cohort": "tc_leak_m_screen|screen|TC-m24-L1|none",
+      "response": "onset"
+    },
+    {
+      "cohort": "tc_leak_m_screen|screen|TC-m24-L2|none",
+      "response": "corner"
+    },
+    {
+      "cohort": "tc_leak_m_screen|screen|TC-m24-L2|none",
+      "response": "onset"
+    },
+    {
+      "cohort": "tc_leak_m_screen|screen|TC-m24-L3|none",
+      "response": "corner"
+    },
+    {
+      "cohort": "tc_leak_m_screen|screen|TC-m24-L3|none",
+      "response": "onset"
+    }
+  ],
+  "namespace": 253000000,
+  "null": "whole (corner,onset) outcome vectors exchangeable across authenticated book slots within cohort and language, book margins and both event totals fixed; every within-cohort source OR key connected unit is singleton",
+  "pilot": {
+    "B": 16383,
+    "cache": "deterministic conditional null distribution per design and event totals, LRU128; exact masses where <=10000 allocations",
+    "capability": "both designs at .60 require one-sided exact95 lower power bound>=.80; report all effects and controls; stop study on failure",
+    "controls": "homogeneous within language at the effect-weighted expected language event rate; matched separate Bernoulli draws",
+    "cutoff": 0.00025,
+    "designs": [
+      "tc_late_onset|confirm|TB3|none",
+      "tb3_fresh_onset_baseline|main_v2|TB3|none"
+    ],
+    "effect_books": "lowest numeric authenticated book ID in each language",
+    "effect_probabilities": [
+      0.1,
+      0.2,
+      0.35,
+      0.6
+    ],
+    "exact_max_joint_allocations": 10000,
+    "other_probability": 0.01,
+    "replicates": 512,
+    "runtime": "pilot <1800s and forecast main+validation <3600s and remaining hard cap with 1800s delivery reserve",
+    "seed_rule": "Bernoulli PCG64([253000000,1,design index,effect index,control flag]); conditional tables PCG64([253000000,2,design index,EN total,FI total])",
+    "tail": ">="
+  },
+  "predicates": {
+    "corner": "b>=13863/125 AND S2<=66",
+    "onset": "corner AND C6>=81272831/2500000 AND S2>0 AND 1000*early<=227*S2"
+  },
+  "routes": {
+    "failure": "generated/failed_* or FAILED_*.json; never silently replace",
+    "main": "generated/main/{rows.jsonl,tests.json,footer.json,permutation_samples.jsonl,FINALIZER.json,BOOK_TABLE.json,COHORT_TABLE.json}",
+    "pilot": "PILOT.json and generated/pilot_rows.jsonl",
+    "preparation": "PREPARATION.json and generated/rehearsal/*",
+    "regeneration": "generated/clean_summary/",
+    "seal": "OUTPUT_SEAL.json",
+    "validation": "VALIDATION.json"
+  },
+  "statistic": "sum of within-language book-by-event 2-column Pearson contingency contributions; deterministic zero-variation/one-book strata contribute zero; integer rational order",
+  "tests": 40,
+  "tests_dependence": "cohorts remain separate; Holm40 is valid without cross-cohort independence under the declared nulls; no pooled shared rows"
+}

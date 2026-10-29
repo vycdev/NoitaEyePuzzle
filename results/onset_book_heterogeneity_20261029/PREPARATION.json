@@ -1,0 +1,338 @@
+{
+  "all_count_oracles": 72,
+  "duplicated_unit_negative": {
+    "block_patterns": 2,
+    "rejected": true,
+    "row_patterns": 6
+  },
+  "exporter_routes": {
+    "PASS": {
+      "reason": null,
+      "rows": 8,
+      "status": "PASS",
+      "tests": 2,
+      "worker_exit": 0
+    },
+    "absent_book": {
+      "reason": "absent/invalid book",
+      "rows": null,
+      "status": "DISCREPANCY",
+      "tests": null,
+      "worker_exit": 0
+    },
+    "corrupt_count": {
+      "reason": "corrupt count",
+      "rows": null,
+      "status": "DISCREPANCY",
+      "tests": null,
+      "worker_exit": 0
+    },
+    "corrupt_hash": {
+      "reason": "corrupt row hash",
+      "rows": null,
+      "status": "DISCREPANCY",
+      "tests": null,
+      "worker_exit": 0
+    },
+    "deadline": {
+      "reason": "deadline",
+      "rows": null,
+      "status": "INCOMPLETE",
+      "tests": null,
+      "worker_exit": 0
+    },
+    "duplicate_row": {
+      "reason": "duplicate row",
+      "rows": null,
+      "status": "DISCREPANCY",
+      "tests": null,
+      "worker_exit": 0
+    },
+    "failed_worker": {
+      "reason": "worker exit 7",
+      "rows": null,
+      "status": "INCOMPLETE",
+      "tests": null,
+      "worker_exit": 7
+    },
+    "missing_footer": {
+      "reason": "[Errno 2] No such file or directory: '/Users/vycdev/code/NoitaEyePuzzle-lane4/results/onset_book_heterogeneity_20261029/generated/rehearsal/missing_footer/footer.json'",
+      "rows": null,
+      "status": "INCOMPLETE",
+      "tests": null,
+      "worker_exit": 0
+    },
+    "missing_row": {
+      "reason": "missing/extra row identity",
+      "rows": null,
+      "status": "INCOMPLETE",
+      "tests": null,
+      "worker_exit": 0
+    },
+    "missing_test": {
+      "reason": "missing/extra test",
+      "rows": null,
+      "status": "INCOMPLETE",
+      "tests": null,
+      "worker_exit": 0
+    }
+  },
+  "language_confounding": "conditional p=1",
+  "paired_sampler": 65536,
+  "small_fixtures": [
+    {
+      "counts": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "design": [
+        {
+          "books": [
+            1342,
+            1400
+          ],
+          "language": "en",
+          "ns": [
+            2,
+            2
+          ]
+        },
+        {
+          "books": [
+            7000,
+            11940
+          ],
+          "language": "fi",
+          "ns": [
+            2,
+            2
+          ]
+        }
+      ],
+      "p": "1"
+    },
+    {
+      "counts": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "design": [
+        {
+          "books": [
+            1342,
+            1400
+          ],
+          "language": "en",
+          "ns": [
+            2,
+            2
+          ]
+        },
+        {
+          "books": [
+            7000,
+            11940
+          ],
+          "language": "fi",
+          "ns": [
+            2,
+            2
+          ]
+        }
+      ],
+      "p": "1"
+    },
+    {
+      "counts": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "design": [
+        {
+          "books": [
+            1342,
+            1400
+          ],
+          "language": "en",
+          "ns": [
+            2,
+            2
+          ]
+        },
+        {
+          "books": [
+            7000,
+            11940
+          ],
+          "language": "fi",
+          "ns": [
+            2,
+            2
+          ]
+        }
+      ],
+      "p": "1"
+    },
+    {
+      "counts": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "design": [
+        {
+          "books": [
+            1342,
+            1400
+          ],
+          "language": "en",
+          "ns": [
+            2,
+            2
+          ]
+        },
+        {
+          "books": [
+            7000,
+            11940
+          ],
+          "language": "fi",
+          "ns": [
+            2,
+            2
+          ]
+        }
+      ],
+      "p": "1/9"
+    },
+    {
+      "counts": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "design": [
+        {
+          "books": [
+            1342,
+            1400
+          ],
+          "language": "en",
+          "ns": [
+            2,
+            2
+          ]
+        },
+        {
+          "books": [
+            7000,
+            11940
+          ],
+          "language": "fi",
+          "ns": [
+            2,
+            2
+          ]
+        }
+      ],
+      "p": "1"
+    },
+    {
+      "counts": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "design": [
+        {
+          "books": [
+            1342,
+            1400
+          ],
+          "language": "en",
+          "ns": [
+            2,
+            2
+          ]
+        },
+        {
+          "books": [
+            7000,
+            11940
+          ],
+          "language": "fi",
+          "ns": [
+            2,
+            2
+          ]
+        }
+      ],
+      "p": "1"
+    },
+    {
+      "counts": [
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "design": [
+        {
+          "books": [
+            1342
+          ],
+          "language": "en",
+          "ns": [
+            4
+          ]
+        },
+        {
+          "books": [
+            7000
+          ],
+          "language": "fi",
+          "ns": [
+            4
+          ]
+        }
+      ],
+      "p": "1"
+    }
+  ],
+  "status": "PASS"
+}
