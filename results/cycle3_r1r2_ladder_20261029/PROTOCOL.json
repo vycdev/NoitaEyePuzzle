@@ -1,0 +1,362 @@
+{
+  "frozen_utc": "2026-10-29T04:42:58.505104+00:00",
+  "start_utc": "2026-10-29T04:38:20+00:00",
+  "cap_awake_seconds": 10800,
+  "workers": 4,
+  "solver_threads": 1,
+  "subagents": 0,
+  "owned_paths": [
+    "scripts/cycle3_r1r2_*",
+    "results/cycle3_r1r2_ladder_20261029/",
+    "notes/CYCLE3_R1R2_LADDER_20261029.md",
+    "notes/IDEAS.md",
+    "notes/pending/*_IDEAS_ROWS.md",
+    "data/research-map.json",
+    "research-map build products"
+  ],
+  "checkout": "/Users/vycdev/code/NoitaEyePuzzle/results/cycle3_r1r2_ladder_20261029/generated/checkout",
+  "input_allowlist": [
+    "AGENTS.md",
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "notes/CYCLE3_PROPAGATION_SOLVER_20261029.md",
+    "results/cycle3_propagation_solver_20261029/PROTOCOL.json",
+    "results/fingerprint_catalogue_20261029/PROTOCOL.json",
+    "results/selection_matched_families_20261028/PROTOCOL.json",
+    "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+    "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+    "data/reference_texts/kalevala_english_pg5186.txt",
+    "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+    "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+    "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+    "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt",
+    "data/reference_texts/kalevala_finnish_pg7000.txt",
+    "data/raw/gutenberg_45046_finnish.txt",
+    "scripts/cycle3_propagation_solver_20261029.cpp",
+    "scripts/cycle3_propagation_plants_20261029.cjs",
+    "scripts/cycle3_propagation_run_20261029.py",
+    "scripts/repeat_map_redteam_synthetic_20261029.cjs",
+    "scripts/repetition_structure_20261029.cjs",
+    "scripts/fingerprint_catalogue_20261029.cjs",
+    "scripts/family_discrimination_20261027.cjs",
+    "scripts/near_class_hybrid_20261025.cjs",
+    "scripts/related_text_models_20261025.cjs",
+    "scripts/anomaly_scan_20261025.cjs",
+    "scripts/cycle3_r1r2_prepare_20261029.py",
+    "scripts/cycle3_r1r2_solver_20261029.cpp",
+    "scripts/cycle3_r1r2_run_20261029.py",
+    "scripts/cycle3_r1r2_plants_20261029.cjs"
+  ],
+  "cases": {
+    "pilot": [
+      {
+        "id": "en0_0",
+        "trial": 15000003,
+        "book": 1400,
+        "mi": 3,
+        "wrong_trials": [
+          15090003
+        ]
+      },
+      {
+        "id": "fi0_0",
+        "trial": 15000006,
+        "book": 11940,
+        "mi": 3,
+        "wrong_trials": [
+          15090006
+        ]
+      }
+    ],
+    "main": [
+      {
+        "id": "en0_1000",
+        "trial": 15001002,
+        "book": 1400,
+        "mi": 3,
+        "wrong_trials": [
+          15091002
+        ]
+      },
+      {
+        "id": "en1_1000",
+        "trial": 15001011,
+        "book": 1400,
+        "mi": 3,
+        "wrong_trials": [
+          15091011
+        ]
+      },
+      {
+        "id": "fi0_1000",
+        "trial": 15001005,
+        "book": 11940,
+        "mi": 3,
+        "wrong_trials": [
+          15091005
+        ]
+      },
+      {
+        "id": "fi1_1000",
+        "trial": 15001014,
+        "book": 11940,
+        "mi": 3,
+        "wrong_trials": [
+          15091014
+        ]
+      }
+    ],
+    "r2": [
+      {
+        "id": "en0_2000",
+        "trial": 15002001,
+        "book": 1400,
+        "mi": 3,
+        "wrong_trials": [
+          15092001
+        ]
+      },
+      {
+        "id": "fi0_2000",
+        "trial": 15002004,
+        "book": 11940,
+        "mi": 3,
+        "wrong_trials": [
+          15092004
+        ]
+      }
+    ]
+  },
+  "source": {
+    "method": "Unchanged step68 E.eyeVariant, step65 P.makeKey; cycle83_cycle3_50; namespace15000000; no source resampling.",
+    "books": [
+      {
+        "language": "en",
+        "book": 1400,
+        "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+        "bytes": 1058204,
+        "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+      },
+      {
+        "language": "en",
+        "book": 1342,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+        "bytes": 772386,
+        "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+      },
+      {
+        "language": "en",
+        "book": 5186,
+        "path": "data/reference_texts/kalevala_english_pg5186.txt",
+        "bytes": 870311,
+        "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+      },
+      {
+        "language": "fi",
+        "book": 11940,
+        "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+        "bytes": 691477,
+        "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+      },
+      {
+        "language": "fi",
+        "book": 13691,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+        "bytes": 878149,
+        "sha256": "0183ad86ab8b1c45547c3faff7b73892886b57d5f19613ff530803bb068c6bdf"
+      },
+      {
+        "language": "fi",
+        "book": 13920,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+        "bytes": 937043,
+        "sha256": "8c9bf20b2c61f6928b98273422e93bd3e3f7363ad7e0d76e867feb61195c8888"
+      },
+      {
+        "language": "fi",
+        "book": 36190,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt",
+        "bytes": 598274,
+        "sha256": "868485857fa444782287c0f5aa1de826f8f35cc4e007d6c3e3ff8eca51aaa3a9"
+      },
+      {
+        "language": "fi",
+        "book": 7000,
+        "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+        "bytes": 658382,
+        "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+      },
+      {
+        "language": "fi",
+        "book": 45046,
+        "path": "data/raw/gutenberg_45046_finnish.txt",
+        "bytes": 539923,
+        "sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2"
+      }
+    ],
+    "plant_books": [
+      1400,
+      11940
+    ]
+  },
+  "doses": {
+    "d200": {
+      "known_lengths": [
+        98,
+        102
+      ],
+      "heldout_body": 3,
+      "heldout_length": 117
+    },
+    "d400": {
+      "known_lengths": [
+        98,
+        102,
+        117,
+        83
+      ],
+      "heldout_body": 5,
+      "heldout_length": 136,
+      "rule": "Exactly400 characters: bodies1-3 complete, body4 truncated to83; remainder ofbody4 excluded."
+    }
+  },
+  "definitions": {
+    "key_consistent": "A legal returned key independently re-encrypts every known character exactly.",
+    "action_recovery": "Over distinct letters used in known text: equal full83-point canonical action, OR replacing only that recovered action by planted action retains all known-text ciphertext exactly (independent physical replay). This is observed-packet functional equivalence, not global key equivalence. Report numerator, denominator and exact/equivalent counts.",
+    "determined_position_accuracy": "Heldout positions whose emitted ciphertext card initial-deck entry is bound by known text, conditional on returned readers/actions: reconstruct the known initial-slot/card bindings; test heldout card membership in these bound labels. Count only correct predicted letters on that mask. This is conditional deck determination, not proof that the unknown-action model globally entails a numeric entry. Invalid or incomplete decryptions count remaining positions wrong. Also report overall accuracy.",
+    "plant_pass": "Key-consistent, action recovery>=.90 and determined-position accuracy>=.98; a zero determined-position denominator does not pass.",
+    "rung_pass": "At least3of4 plants pass at the dose. Pilot:>=1of2 key-consistent with action recovery>=.90 under either ordering; determined accuracy is reported but not pilot gating."
+  },
+  "solver": {
+    "default": "Preserved step71 chronological DFS, identity then oriented3cycles in lexicographic order, ascending readers/letters, first witness.",
+    "V1": "For supplied readers only, propagate every reset known-body prefix until its first unassigned action; among reachable first-use letters enumerate legal identity/oriented3cycles and retain those passing all reachable-prefix bindings. Choose smallest candidate set; tie most bound deck entries after candidate propagation, then ascending letter. Identity then lexicographic candidate order. No lookahead across an unknown action. This exact propagation is required to permit nonchronological variable order.",
+    "gauge": "S(p)=p+1, phi(card0)=0 for supplied readers; R2 rotation quotient first used reader=0.",
+    "packet": "Known bodies plus one heldout ciphertext-only body as in step71; alphabet-only continuation; no language scorer in native search. First complete packet key selected and sealed.",
+    "time_checks": "Default every1024nodes; V1 every node and256candidate tests; external watchdog cap+10seconds."
+  },
+  "stages": {
+    "pilot": {
+      "caps_s": 300,
+      "orders": [
+        "default",
+        "V1"
+      ],
+      "plants": 2,
+      "dose": 400,
+      "stop": "If both orderings0of2 meet pilot rule, stop all subsequent study stages; do not generate main orR2 or tiebreak plants."
+    },
+    "main": {
+      "cap_s": 900,
+      "plants": 4,
+      "doses": [
+        200,
+        400
+      ],
+      "order": "Higher pilot qualifying count; tie lower median solve seconds across both plants; tie default.",
+      "wrong_controls": "One new same-book passage per main plant at400, same ciphertext/readers, cap900; UNSAT and timeout separate."
+    },
+    "tiebreak": {
+      "R0": "Supply readers/actions for the4main plants at both doses,cap10s; compare R0 and any solvedR1.",
+      "model": "Add-one conditional character trigram, normalized uppercase alphabet, one space, no cross-book trigrams; score=sum log P(c|a,b), include add-one unigram/bigram start terms.",
+      "train_en": [
+        1342,
+        5186
+      ],
+      "train_fi": [
+        13691,
+        13920,
+        36190,
+        7000,
+        45046
+      ],
+      "plants": [
+        1400,
+        11940
+      ],
+      "completions": "Reconstruct known deck bindings. Enumerate every residual permutation ifk!<=1000000. Otherwise beam64, ascending free-slot order; expand all unused labels, rank by mean trigram logscore of longest valid decrypted heldout prefix minus20per invalid remaining character; tie ascending deck tuple. Final rank complete valid heldout decodes by total trigram logscore, tie deck tuple. Fixed readers/actions; if no valid completion report NO_VALID_COMPLETION.",
+      "controls": "Same scorer on random seeded unseen-deck completion of wrong-plaintext key if a SAT wrong key exists; if no wrong key exists report NOT_AVAILABLE, never fabricate one. Seed202610290438; percentile=sum(true score<=wrong score)/number true scores, same language/dose."
+    },
+    "r2": {
+      "conditional": "Only if R1passes400",
+      "plants": 2,
+      "dose": 400,
+      "cap_s": 900,
+      "order": "default step71 unknown-reader DFS; V1 is supplied-reader only"
+    }
+  },
+  "budget": "Stage checks and checkpoints; stop launching solves after9000elapsed seconds, reserve1800closeout. Maximum4native children plus waiting controller; own children cleaned in finally; numerical pools1; inherit executor background priority; sandbox denied os.nice(10), so no priority change.",
+  "sealing": "Hash and seal all four pilot outputs before evaluator reads fresh answer files. Solver packet excludes planted deck/actions; supplied readers explicit. Evaluator/solver directories separate, not OS permission blinded; Tier1 diagnostic, no owner-gate credit.",
+  "code": [
+    {
+      "path": "scripts/cycle3_propagation_solver_20261029.cpp",
+      "bytes": 5396,
+      "sha256": "7ec73f3a8afcc29afe0be98c4ae098a38ee84f6334ab3bb97c1395d6367f8afd"
+    },
+    {
+      "path": "scripts/cycle3_propagation_plants_20261029.cjs",
+      "bytes": 2895,
+      "sha256": "889087d14edb0b096f8047b4f807f284de5ceb71dce874013f8cc634dce71492"
+    },
+    {
+      "path": "scripts/cycle3_propagation_run_20261029.py",
+      "bytes": 20881,
+      "sha256": "b74756e4bdc28d6811a37884903391bfac8b12c3bf734a7e0f50ac922b93934c"
+    },
+    {
+      "path": "scripts/repeat_map_redteam_synthetic_20261029.cjs",
+      "bytes": 6206,
+      "sha256": "122428632919251899bee2323602a1b45893d1986922df54561b063e7f227bc1"
+    },
+    {
+      "path": "scripts/repetition_structure_20261029.cjs",
+      "bytes": 5899,
+      "sha256": "1d18f2c73b79127addfbc5be54be7a5c02b8bf386a38d616c3f01259cfb6f883"
+    },
+    {
+      "path": "scripts/fingerprint_catalogue_20261029.cjs",
+      "bytes": 8306,
+      "sha256": "29b8ac200fe91e124f56c8408f9919fdc8d75d9ed5ffca4ff69329d425bf033b"
+    },
+    {
+      "path": "scripts/family_discrimination_20261027.cjs",
+      "bytes": 5663,
+      "sha256": "44752a06433f5fe13396b56515a369e19bf9ab5a4eae642348220de9cf983457"
+    },
+    {
+      "path": "scripts/near_class_hybrid_20261025.cjs",
+      "bytes": 16233,
+      "sha256": "0d02388509bc90fced3fbebdb52a1ef1d692c1a7b461f7f0ba815396da01e87a"
+    },
+    {
+      "path": "scripts/related_text_models_20261025.cjs",
+      "bytes": 23981,
+      "sha256": "b7be800538cbc8202ef88093f07d496fdddfb436f39efb8611c37b8fbe9a00c2"
+    },
+    {
+      "path": "scripts/anomaly_scan_20261025.cjs",
+      "bytes": 26350,
+      "sha256": "d992bcc5efa89f0e097cd454013139ae276010ac91b07b68129a4aa9fecced2e"
+    },
+    {
+      "path": "scripts/cycle3_r1r2_prepare_20261029.py",
+      "bytes": 4788,
+      "sha256": "99c4c4b66e74817e38a181b970fa6834a24d748999503181eb13332008471ed7"
+    },
+    {
+      "path": "scripts/cycle3_r1r2_solver_20261029.cpp",
+      "bytes": 9065,
+      "sha256": "1513040c456ad0c7989c0438320625a9a89ff83a3a4befb7d009c221160ad940"
+    },
+    {
+      "path": "scripts/cycle3_r1r2_run_20261029.py",
+      "bytes": 16937,
+      "sha256": "eacb48550514bc98d7ab14d93549e9cf6cd869b3e9f22568af257913ad3832de"
+    },
+    {
+      "path": "scripts/cycle3_r1r2_plants_20261029.cjs",
+      "bytes": 2932,
+      "sha256": "348fa53b08d3d60f51f28c63c14d9d41284c8b5ec08731deab7f51ffbfe2e9a9"
+    }
+  ],
+  "scope": "Synthetic only; zero Eye/message/map inputs, no actual-input fit, no owner-gate trial or Tier2 promotion."
+}

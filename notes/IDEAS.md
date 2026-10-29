@@ -1,3 +1,20 @@
+On October 29, 2026, we tested whether a deck-cipher solver could infer its card moves from artificial English and Finnish passages.
+Both search orders ran for five minutes on each of two tests and found no complete key.
+The small exact checks passed, but the full searches still faced a huge number of possible card moves.
+The required early stop left the longer study, language scoring and search without supplied reading positions untested.
+No readable text appeared, no Eye data was used, and the next task is to rule out groups of card moves together before another large test.
+
+## Cycle3 R1/R2 pilot — October 29, 2026
+
+Owner/orchestrator Tier1; synthetic only; amended determined-position criteria and mandatory pilot stop; no Eye access, readable output, owner-gate credit or Tier2. [Report](CYCLE3_R1R2_LADDER_20261029.md).
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier1 / C3L-native | Default and constrained-first order preserve exact card constraints. | 32 tiny exhaustive packets times2 orders; supplied-key full replay on2fresh plants. | NOTHING / no discrepancy:64/64 exact oracles;2054full-size characters replay. | Tiny exactness does not establish practical R1 power. |
+| 2026-10-29 / Tier1 / C3L-R1-pilot | Supplied readers allow at least1/2 keys with90% observed-equivalent action recovery at400known characters. | Fresh1EN/1FI, both default and V1,300seconds per solve; all4outputs sealed before evaluation. | NOTHING for pilot:default0/2,V1 0/2;4timeouts;median300.001000s;564313379DFS nodes;55068928V1 candidate probes. | No complete key; action recovery/accuracy unavailable; bounded search failure remains UNKNOWN for family exclusion. |
+| 2026-10-29 / Tier1 / C3L-ladder | Passing pilot permits200/400 main, trigram completion and reader-unknown R2. | Preregistered3/4 dose criterion; R2 only after R1passes400. | UNCLEAR / NOT_RUN:main,tiebreak,R0,R2,wrong-main;0further plants generated. | Explicit all-orderings pilot STOP; no accuracy-before/after or rung success rate invented. |
+
+NEXT: Develop cross-body action-domain propagation that groups ciphertext-equivalent first-use cycles, and validate it against exhaustive tiny synthetic cases before another full-size pilot.
 On October 29, 2026, we built a faster solver for an artificial deck cipher and tested it using public English and Finnish books.
 It found valid keys in all four tests when every reading position and card move was supplied, but only one test recovered at least 98 percent of the unseen text.
 Unseen deck entries allowed several different texts to fit exactly, so the required first check stopped the harder searches.
