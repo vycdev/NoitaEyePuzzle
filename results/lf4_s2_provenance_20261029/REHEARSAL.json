@@ -1,0 +1,33 @@
+{
+  "groups": 64,
+  "loss_groups": 32,
+  "gain_groups": 32,
+  "known_abs_shift": 60,
+  "self_controls": 64,
+  "classes": [
+    "background",
+    "copied_aligned",
+    "copied_misaligned",
+    "one_copied"
+  ],
+  "guard_bank_endpoints": 39040,
+  "selected_guard_endpoints": 14080,
+  "mixed_histogram": {
+    "2": 8,
+    "13": 8,
+    "17": 8,
+    "12": 8
+  },
+  "semantic_rejections": [
+    "missing",
+    "duplicate",
+    "coordinate",
+    "reader"
+  ],
+  "serialized_export_validate_render": true,
+  "R2_R3_different_reader": true,
+  "equal_deck_unequal_history_and_previous": true,
+  "no_positive_prefix_divergence": true,
+  "clipped_lags_1_8_32": true,
+  "fixture_model": "arbitrary seven-site permutations and identity-action control, not TC8 prior"
+}
