@@ -1,0 +1,8 @@
+[
+  {
+    "utc": "2026-10-29T05:29:25.391309+00:00",
+    "kind": "Implementation repair before any scored packet",
+    "cause": "Set.size is a property, adapter called it as a function; crosscheck stopped on first packet with zero records emitted.",
+    "repair": "Use s.size; preserve initial seal, empty packet file and error logs. Same frozen source/features/thresholds/seeds; no result selection."
+  }
+]

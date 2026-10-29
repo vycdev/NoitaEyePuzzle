@@ -1,3 +1,27 @@
+On October 29,2026, we independently checked the earlier five-way deck-cipher comparison using artificial English and Finnish text.
+All eighty saved test packets and all five earlier scores matched exactly.
+Two results changed with the requested source, and three changed in a fresh check using the original source, showing that the earlier ranking is fragile.
+A count of how evenly symbols occur distinguishes some artificial ciphers, but this study is too small to reject a cipher at five percent after the required correction.
+No readable Eye text appeared, and the next task is to check how much the ranking changes when the small reference sample is replaced.
+
+## Matched-dose red-team and flatness — October 29,2026
+
+Owner/orchestrator Tier 1; cross-check80/80 and historic p5/5exact;2/5primary flips; no Eye text/key fit, recovery credit or Tier 2. [Report](MATCHED_DOSE_REDTEAM_20261029.md).
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier 1 / MDR-crosscheck | An independent implementation reproduces every saved feature. | 16 saved main packets per 5 cells, unchanged detector/counter; exact scalar and rank audit. | NOTHING / no discrepancy:80/80 packets,5/5 historical p-values exact. | Shared detector/encoders/counter; new aggregation/rank code, historical scoring source consulted. |
+| 2026-10-29 / Tier 1 / MDR-rotation | The step 66 compatibility verdict persists under a fixed fresh source. | 128balanced main+16 reference eye-shaped plants; original-R1 companion;4096stratified bootstraps. | UNCLEAR:old/newjointp0.007752/0.116279;companion0.054264;flatness correctedp0.068966;SURVIVES. | Source/key/book prior conditional; nominal dose keeps forced copies; corrected flatness floor.06897. |
+| 2026-10-29 / Tier 1 / MDR-anchor_site | The step 66 compatibility verdict persists under a fixed fresh source. | 128balanced main+16 reference eye-shaped plants; original-R1 companion;4096stratified bootstraps. | UNCLEAR:old/newjointp0.015504/0.031008;companion0.031008;flatness correctedp0.137931;JOINT_INCOMPATIBLE. | Source/key/book prior conditional; nominal dose keeps forced copies; corrected flatness floor.06897. |
+| 2026-10-29 / Tier 1 / MDR-swap1 | The step 66 compatibility verdict persists under a fixed fresh source. | 128balanced main+16 reference eye-shaped plants; original-R1 companion;4096stratified bootstraps. | UNCLEAR:old/newjointp0.015504/0.108527;companion0.015504;flatness correctedp0.068966;SURVIVES. | Source/key/book prior conditional; nominal dose keeps forced copies; corrected flatness floor.06897. |
+| 2026-10-29 / Tier 1 / MDR-cycle3 | The step 66 compatibility verdict persists under a fixed fresh source. | 128balanced main+16 reference eye-shaped plants; original-R1 companion;4096stratified bootstraps. | UNCLEAR:old/newjointp0.054264/0.186047;companion0.038760;flatness correctedp0.068966;SURVIVES. | Source/key/book prior conditional; nominal dose keeps forced copies; corrected flatness floor.06897. |
+| 2026-10-29 / Tier 1 / MDR-full_xgak | The step 66 compatibility verdict persists under a fixed fresh source. | 128balanced main+16 reference eye-shaped plants; original-R1 companion;4096stratified bootstraps. | UNCLEAR:old/newjointp0.062016/0.093023;companion0.023256;flatness correctedp0.413793;SURVIVES. | Source/key/book prior conditional; nominal dose keeps forced copies; corrected flatness floor.06897. |
+| 2026-10-29 / Tier 1 / MDR-flatness | Pooled83-bin flatness separates five fixed laws and transfers across source changes. | 16 per-cell power pilot;144 per-cell study;64 per cycle3/XGAK sensitivity arm at.5/1.5dose or no spaces. | UNCLEAR / pilotPASS;7/10pairspass;mincorrectedp10/145=.0689655. | Central98%robust label separate from corrected p; source frequency/alphabet changes can move distributions. |
+
+NEXT: Test reference-cohort stability with source laws held separately fixed.
+
+## Previous daily summary and ledger
+
 On October 29, 2026, we tested twenty-four ideas for explaining the Eye messages using artificial English and Finnish text.
 Twelve ideas were new after the overlap review, and the initial power check passed.
 Fifteen encoders failed the fixed rules, while three passed the artificial-text screen but none matched the complete Eye fingerprint.

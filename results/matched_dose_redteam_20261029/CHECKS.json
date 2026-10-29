@@ -1,0 +1,33 @@
+{
+  "checks": [
+    {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "scripts/build_research_map.py"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"output\": \"research-map.html\", \"nodes\": 229, \"routes\": 7, \"scoped_exclusions\": 67}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_research_map.cjs"
+      ],
+      "exit_code": 0,
+      "stdout": "\u2714 ledger is one rooted tree with every node reachable and no orphan or cycle (5.254542ms)\n\u2714 search returns a matching leaf and its ancestors, without unrelated leaves (11.093834ms)\n\u2714 scoped-exclusion filtering keeps open ancestors visible (2.570291ms)\n\u2714 focus and pinned filters select only their own matches while retaining paths (3.55625ms)\n\u2714 calibration and capped Eye evidence stay separate and the root remains unsolved (0.769792ms)\n\u2714 every branch has a concrete entry condition and stopped searches have a revisit gate (231.368042ms)\n\u2714 rule paths preserve scope and route coverage accounts for every descendant once (4.4475ms)\n\u2714 guided steps retain ancestors and immediate choices without pulling in other branches (0.63925ms)\n\u2714 child groups preserve direct parent choices and subtree counts keep statuses separate (4.754667ms)\n\u2714 page script references only IDs present in the HTML template (0.958416ms)\n\u2714 actual page script renders, selects details, filters, and pins through DOM events (161.327709ms)\n\u2139 tests 11\n\u2139 suites 0\n\u2139 pass 11\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 445.644\n",
+      "stderr": ""
+    }
+  ],
+  "syntax": "Python AST and node --check pass",
+  "scientific_audit": "VALIDATION.json pass; rational independent ranks;1824frequency recomputations",
+  "historical_preservation": true,
+  "checkpoint_seconds": 942.154133,
+  "artifact_budget": {
+    "command": "python scripts/check_artifact_budget.py",
+    "exit_code": 0,
+    "stdout": "Staged results: 24 files; new 223,767 bytes; largest 77,455 bytes.\nPASS: artifact budget (metadata only; historical unchanged blobs not inspected).\n",
+    "stderr": ""
+  },
+  "final_precommit_seconds": 997.404473
+}

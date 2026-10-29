@@ -1,0 +1,125 @@
+{
+  "rows": [
+    {
+      "mi": 0,
+      "name": "pure_rotation",
+      "old_p": 0.007751937984496124,
+      "new_p": 0.11627906976744186,
+      "companion_p": 0.05426356589147287,
+      "new_fixed_reference95": [
+        0.06201550387596899,
+        0.17829457364341086
+      ],
+      "new_resampled_reference95": [
+        0.031007751937984496,
+        0.19864341085271317
+      ],
+      "joint_flip": true,
+      "flatness_p": 0.013793103448275862,
+      "flatness_corrected_p": 0.06896551724137931,
+      "flatness_robust": "UNTESTED",
+      "combined": "SURVIVES"
+    },
+    {
+      "mi": 1,
+      "name": "cycle83_anchor_site",
+      "old_p": 0.015503875968992248,
+      "new_p": 0.031007751937984496,
+      "companion_p": 0.031007751937984496,
+      "new_fixed_reference95": [
+        0.007751937984496124,
+        0.06201550387596899
+      ],
+      "new_resampled_reference95": [
+        0.007751937984496124,
+        0.16279069767441862
+      ],
+      "joint_flip": false,
+      "flatness_p": 0.027586206896551724,
+      "flatness_corrected_p": 0.13793103448275862,
+      "flatness_robust": "UNTESTED",
+      "combined": "JOINT_INCOMPATIBLE"
+    },
+    {
+      "mi": 2,
+      "name": "cycle83_swap1_100",
+      "old_p": 0.015503875968992248,
+      "new_p": 0.10852713178294573,
+      "companion_p": 0.015503875968992248,
+      "new_fixed_reference95": [
+        0.06201550387596899,
+        0.16279069767441862
+      ],
+      "new_resampled_reference95": [
+        0.046511627906976744,
+        0.20930232558139536
+      ],
+      "joint_flip": true,
+      "flatness_p": 0.013793103448275862,
+      "flatness_corrected_p": 0.06896551724137931,
+      "flatness_robust": "UNTESTED",
+      "combined": "SURVIVES"
+    },
+    {
+      "mi": 3,
+      "name": "cycle83_cycle3_50",
+      "old_p": 0.05426356589147287,
+      "new_p": 0.18604651162790697,
+      "companion_p": 0.03875968992248062,
+      "new_fixed_reference95": [
+        0.12403100775193798,
+        0.2558139534883721
+      ],
+      "new_resampled_reference95": [
+        0.11143410852713179,
+        0.2713178294573643
+      ],
+      "joint_flip": false,
+      "flatness_p": 0.013793103448275862,
+      "flatness_corrected_p": 0.06896551724137931,
+      "flatness_robust": "NOT_INCOMPATIBLE",
+      "combined": "SURVIVES"
+    },
+    {
+      "mi": 4,
+      "name": "nonabelian_letter_permutations",
+      "old_p": 0.06201550387596899,
+      "new_p": 0.09302325581395349,
+      "companion_p": 0.023255813953488372,
+      "new_fixed_reference95": [
+        0.046511627906976744,
+        0.13953488372093023
+      ],
+      "new_resampled_reference95": [
+        0.046511627906976744,
+        0.1937984496124031
+      ],
+      "joint_flip": false,
+      "flatness_p": 0.08275862068965517,
+      "flatness_corrected_p": 0.41379310344827586,
+      "flatness_robust": "NOT_INCOMPATIBLE",
+      "combined": "SURVIVES"
+    }
+  ],
+  "flips": 2,
+  "old_survivors": [
+    "cycle83_cycle3_50",
+    "nonabelian_letter_permutations"
+  ],
+  "new_joint_survivors": [
+    "pure_rotation",
+    "cycle83_swap1_100",
+    "cycle83_cycle3_50",
+    "nonabelian_letter_permutations"
+  ],
+  "combined_survivors": [
+    "pure_rotation",
+    "cycle83_swap1_100",
+    "cycle83_cycle3_50",
+    "nonabelian_letter_permutations"
+  ],
+  "eye_text_readable": false,
+  "eye_fit": false,
+  "checkpoint_seconds": 646.310494,
+  "stage_seconds": 0.0029710000000022774
+}
