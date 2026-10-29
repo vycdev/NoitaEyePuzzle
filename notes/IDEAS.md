@@ -1,8 +1,35 @@
-On October 29, 2026, we built a small synthetic test of whether repeated positions can identify a message without known letters.
-All thirty-six exhaustive comparisons agreed, and the saved rehearsal messages passed independent physical replay.
-The rehearsal then stopped because an added check required behavior that the direct reader cannot produce.
-No fresh pilot or main study was started, and ten delivered handoffs were added to the shared record.
-No readable Eye text appeared, and the next task is to correct that check and repeat the complete rehearsal before a new study.
+On October 29, 2026, we added two finished solver studies to the shared record.
+One study found that supplying the shuffle and readers still left the tested action search unresolved.
+The other reached its search limit on all thirty-two larger synthetic examples.
+Both results retain their validation limits and provide no evidence against a whole cipher family.
+No readable text appeared, and the current task checks whether repeated positions can identify small synthetic messages.
+
+## Step332 lane-1 final handoff fold — October 29, 2026
+
+<!-- step332-fold sha256:9f3f3b9c077b99b94b8e90a5baa63bc5620a5a965c18a4450cc50e59741120c1 path:notes/pending/step288_IDEAS_ROWS.md -->
+
+# Step288 pending Tier 1 rows
+
+The unchanged known-text propagator fits 0/4 development packets with S and readers supplied; the ablation outcome is ACTIONS-HARD. The independent CDCL encoding passes all ten tiny exact-set fixtures and twelve full-size controls, then fits 0/4 full-size development packets; no readable text or recovery-gate credit appears.
+
+| ID | Hypothesis | Expected observation | Test | Result | Numerical receipt |
+|---|---|---|---|---|---|
+| step288-ablation | Supplying shuffle and readers removes the m8 propagator bottleneck | At least2/4 L2 complete legal exact fits | Frozen v2; four step123 packets,240s each; conditional L1s/L1r; corrupt components | UNCLEAR / ACTIONS-HARD | L2 0/4; see KNOWN_TEXT_CDCL_ABLATION_20261029.md |
+| step288-cdcl | Conflict learning makes the full known-text m8 trajectory model tractable | At least3/4 legal exact317-character fits | Exact10-fixture gate;12 supplied-key/invalid controls; frozen4x1200s CDCL | UNCLEAR / bounded development FAIL | 0/4 fits; at least43681077 conflicts; 0 recorded CEGAR rounds/0 cuts (last-case final counters unavailable); no Eye fit or gate credit |
+
+NEXT: Test an exact transposition-factorization CDCL model with S and readers supplied on fresh synthetic known-text controls.
+
+<!-- /step332-fold -->
+
+<!-- step332-fold sha256:23488f4b1316b2e59958c99512483a7e79d4f9f75d19af99f6dbdd51bd75b5d6 path:notes/pending/step291_IDEAS_ROWS.md -->
+
+The 32 synthetic cases all hit a search limit without a witness, across all eight sizes and alphabet cells. The result is a bounded measurement with a preflight rehearsal gap and says nothing about the Eye plaintext or cipher family.
+
+| Date / Tier | Hypothesis | Test | Outcome | Scope |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier 1 / step291 | Frozen cycle3 known-text CNF scales across N24/28/32/40 and A6/8. | Four fresh seeds/cell, 120 s native / 150 s process; supplied-key, contradiction and tiny exhaustive controls. | UNCLEAR: 0/32 SAT, 32 search UNKNOWN; 0 build/load limits/errors/UNSAT. | Pre-main final-table rehearsal omitted; independent post-seal rebuild passes; no family exclusion, Eye fit or gate credit. [Report](CYCLE3_R1_CNF_SCALING_SWEEP_20261029.md). |
+
+<!-- /step332-fold -->
 
 
 ## Step322 equality-crib SAT rung — October29,2026
