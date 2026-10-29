@@ -1,0 +1,372 @@
+{
+  "cases": {
+    "tiny_absorbing": {
+      "validated": true,
+      "independently_replayed_edges": 142,
+      "inverse_decodes": 284,
+      "joint_inactive_transitions": 142,
+      "summary": {
+        "complete": true,
+        "nodes": 71,
+        "edges": 142,
+        "seeds": 1,
+        "C_nodes": 71,
+        "nonC_nodes": 0,
+        "nonC_SCCs": 0,
+        "cyclic_nonC_SCCs": 0,
+        "conflicting_cyclic_SCCs": 0,
+        "uniform_C_entrance": true,
+        "maximum_ticks_to_C": 0,
+        "realized_tail_refuted": false,
+        "every_infinite_word_eventually_has_fixed_bijection": true,
+        "raw_map_violating_edges": 0,
+        "stronger_map_result": "not refuted by C-entrance failure alone"
+      },
+      "timing": {
+        "seconds": 0.0008756249444559216,
+        "serialized_bytes": 25463,
+        "processed_nodes": 71,
+        "discovered_nodes": 71
+      }
+    },
+    "absorbing_rank": {
+      "validated": true,
+      "independently_replayed_edges": 320,
+      "inverse_decodes": 640,
+      "joint_inactive_transitions": 292,
+      "summary": {
+        "complete": true,
+        "nodes": 160,
+        "edges": 320,
+        "seeds": 4,
+        "C_nodes": 130,
+        "nonC_nodes": 30,
+        "nonC_SCCs": 30,
+        "cyclic_nonC_SCCs": 0,
+        "conflicting_cyclic_SCCs": 0,
+        "uniform_C_entrance": true,
+        "maximum_ticks_to_C": 4,
+        "realized_tail_refuted": false,
+        "every_infinite_word_eventually_has_fixed_bijection": true,
+        "raw_map_violating_edges": 28,
+        "stronger_map_result": "not refuted by C-entrance failure alone"
+      },
+      "timing": {
+        "seconds": 0.0019832499092444777,
+        "serialized_bytes": 57676,
+        "processed_nodes": 160,
+        "discovered_nodes": 160
+      }
+    },
+    "baseline_recurrent": {
+      "validated": true,
+      "independently_replayed_edges": 540,
+      "inverse_decodes": 1080,
+      "joint_inactive_transitions": 208,
+      "summary": {
+        "complete": true,
+        "nodes": 270,
+        "edges": 540,
+        "seeds": 4,
+        "C_nodes": 194,
+        "nonC_nodes": 76,
+        "nonC_SCCs": 48,
+        "cyclic_nonC_SCCs": 12,
+        "conflicting_cyclic_SCCs": 0,
+        "uniform_C_entrance": false,
+        "maximum_ticks_to_C": null,
+        "realized_tail_refuted": false,
+        "every_infinite_word_eventually_has_fixed_bijection": true,
+        "raw_map_violating_edges": 90,
+        "stronger_map_result": "not refuted by C-entrance failure alone"
+      },
+      "timing": {
+        "seconds": 0.0033118330175057054,
+        "serialized_bytes": 96815,
+        "processed_nodes": 270,
+        "discovered_nodes": 270
+      }
+    },
+    "bad_recurrent_control": {
+      "validated": true,
+      "independently_replayed_edges": 3090,
+      "inverse_decodes": 6180,
+      "joint_inactive_transitions": 484,
+      "summary": {
+        "complete": true,
+        "nodes": 1545,
+        "edges": 3090,
+        "seeds": 9,
+        "C_nodes": 723,
+        "nonC_nodes": 822,
+        "nonC_SCCs": 58,
+        "cyclic_nonC_SCCs": 4,
+        "conflicting_cyclic_SCCs": 4,
+        "uniform_C_entrance": false,
+        "maximum_ticks_to_C": null,
+        "realized_tail_refuted": true,
+        "every_infinite_word_eventually_has_fixed_bijection": false,
+        "raw_map_violating_edges": 1040,
+        "stronger_map_result": "repeated incompatible arrows on a true physical loop"
+      },
+      "timing": {
+        "seconds": 0.017097125062718987,
+        "serialized_bytes": 530335,
+        "processed_nodes": 1545,
+        "discovered_nodes": 1545
+      }
+    },
+    "mixed_history_lengths": {
+      "validated": true,
+      "independently_replayed_edges": 674,
+      "inverse_decodes": 1348,
+      "joint_inactive_transitions": 590,
+      "summary": {
+        "complete": true,
+        "nodes": 337,
+        "edges": 674,
+        "seeds": 9,
+        "C_nodes": 263,
+        "nonC_nodes": 74,
+        "nonC_SCCs": 74,
+        "cyclic_nonC_SCCs": 0,
+        "conflicting_cyclic_SCCs": 0,
+        "uniform_C_entrance": true,
+        "maximum_ticks_to_C": 4,
+        "realized_tail_refuted": false,
+        "every_infinite_word_eventually_has_fixed_bijection": true,
+        "raw_map_violating_edges": 56,
+        "stronger_map_result": "not refuted by C-entrance failure alone"
+      },
+      "timing": {
+        "seconds": 0.003876833012327552,
+        "serialized_bytes": 121959,
+        "processed_nodes": 337,
+        "discovered_nodes": 337
+      }
+    }
+  },
+  "faults": [
+    {
+      "name": "altered_transition",
+      "rehashed": true,
+      "rejected": true,
+      "reason": "altered transition"
+    },
+    {
+      "name": "altered_output",
+      "rehashed": true,
+      "rejected": true,
+      "reason": "altered output"
+    },
+    {
+      "name": "false_reachability",
+      "rehashed": true,
+      "rejected": true,
+      "reason": "false reachability from reset"
+    },
+    {
+      "name": "wrong_map_direction",
+      "rehashed": true,
+      "rejected": true,
+      "reason": "wrong map direction"
+    },
+    {
+      "name": "missing_node",
+      "rehashed": true,
+      "rejected": true,
+      "reason": "invalid edge IDs"
+    },
+    {
+      "name": "duplicate_node",
+      "rehashed": true,
+      "rejected": true,
+      "reason": "missing/duplicate node IDs"
+    },
+    {
+      "name": "duplicate_physical_state",
+      "rehashed": true,
+      "rejected": true,
+      "reason": "duplicate physical nodes"
+    },
+    {
+      "name": "missing_edge",
+      "rehashed": true,
+      "rejected": true,
+      "reason": "missing edge"
+    },
+    {
+      "name": "duplicate_edge",
+      "rehashed": true,
+      "rejected": true,
+      "reason": "duplicate edge"
+    },
+    {
+      "name": "false_lasso_word",
+      "rehashed": true,
+      "rejected": true,
+      "reason": "lasso touches C"
+    },
+    {
+      "name": "false_lasso_reachability",
+      "rehashed": true,
+      "rejected": true,
+      "reason": "false lasso reachability"
+    },
+    {
+      "name": "false_conflict",
+      "rehashed": true,
+      "rejected": true,
+      "reason": "invalid conflicting times"
+    },
+    {
+      "name": "false_rank",
+      "rehashed": true,
+      "rejected": true,
+      "reason": "invalid longest-path/rank certificate"
+    },
+    {
+      "name": "false_SCC",
+      "rehashed": true,
+      "rejected": true,
+      "reason": "invalid SCC certificate"
+    },
+    {
+      "name": "false_SCC_output_map",
+      "rehashed": true,
+      "rejected": true,
+      "reason": "invalid SCC output-map proof"
+    },
+    {
+      "name": "false_parent_proof",
+      "rehashed": true,
+      "rejected": true,
+      "reason": "cyclic/false reachability proof"
+    },
+    {
+      "name": "unreachable_cycle",
+      "rehashed": true,
+      "rejected": true,
+      "reason": "unreachable node/cycle"
+    },
+    {
+      "name": "dropped_previous_face_loop",
+      "rehashed": true,
+      "rejected": true,
+      "reason": "false physical loop (previous face/history retained)"
+    }
+  ],
+  "false_loop_control": {
+    "seed": 1,
+    "stem": [
+      0,
+      1,
+      0
+    ],
+    "entry": 34,
+    "target": 162,
+    "cycle": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "cycle_nodes": [
+      34,
+      69,
+      135,
+      85
+    ],
+    "outputs": [
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "physical_permutation_order": 1,
+    "conflict": null,
+    "avoids_C_after_entry": true,
+    "entry_state": [
+      {
+        "D": [
+          0,
+          3,
+          2,
+          1,
+          4,
+          5
+        ],
+        "h": [
+          0,
+          1,
+          0
+        ],
+        "last": 3
+      },
+      {
+        "D": [
+          2,
+          1,
+          0,
+          3,
+          4,
+          5
+        ],
+        "h": [
+          0,
+          1,
+          0
+        ],
+        "last": 2
+      }
+    ],
+    "actual_end_state": [
+      {
+        "D": [
+          0,
+          3,
+          2,
+          1,
+          4,
+          5
+        ],
+        "h": [
+          0,
+          1,
+          0
+        ],
+        "last": 2
+      },
+      {
+        "D": [
+          2,
+          1,
+          0,
+          3,
+          4,
+          5
+        ],
+        "h": [
+          0,
+          1,
+          0
+        ],
+        "last": 2
+      }
+    ]
+  },
+  "semantic_faults_rejected": 18,
+  "all_rehashed": true
+}

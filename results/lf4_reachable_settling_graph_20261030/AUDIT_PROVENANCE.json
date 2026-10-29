@@ -1,0 +1,17 @@
+{
+  "pre_freeze_repairs": [
+    {
+      "issue": "N3 wrong-direction fault control initially had only involutory relative maps; the intended non-involutory mutation could not be formed (StopIteration).",
+      "repair": "Added prefix11 to the separately labelled N3 control, then mutated an actual relative-map inverse; full serialized barrier rerun. No N6 law changed."
+    },
+    {
+      "issue": "An extra zero was present in an independent witness-control input word.",
+      "repair": "Corrected to the exact00+000101 word before freeze. Historical trace comparisons, oracle and both full reconstructions pass."
+    }
+  ],
+  "post_seal_additions": "Independent engine-B graph constructor and future-regeneration clock wrapper were added as delivery/audit helpers. Frozen main implementation and scientific outputs were unchanged. Helper hashes are in DEPENDENCIES.json.",
+  "priority": "Own-process nice(+5) denied by sandbox; no settings or other processes changed.",
+  "N7_external_blocker": "Exact reference action arrays absent from the five allowed definition artifacts; reading other historical implementations is forbidden. No guessed N7 law or capped N7 proof.",
+  "N6_external_blockers": null,
+  "outcome_blindness": false
+}
