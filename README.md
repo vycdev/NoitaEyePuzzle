@@ -1,6 +1,6 @@
 # Noita Eye Messages
 
-**Unsolved; the four-offset passage cluster survives matched-null correction, with no readable text or key recovered.** [Idea marathon 5](notes/IDEA_MARATHON_5_20261028.md) considered 15 ideas (nine new after one alias correction), using 16,384 shuffles per null family and 4,096 plants per contrasting law. The W1→E2 cluster has raw p=0.0000610 under both nulls and final 28-way corrected p=0.001709; the 13-extra count fails the block-null correction (0.05981). All 69 timed closures are positional identities, while context-chart encoders demonstrate several possible noncommuting mechanisms. Next: validate the cluster with a certified conditional block sampler; the [earlier round 2 family ranking](notes/FAMILY_DISCRIMINATION_R2_20261028.md) remains uninformative because its power/control checks failed.
+**Unsolved; no readable Eye text or key recovered.** The [fingerprint catalogue](notes/FINGERPRINT_CATALOGUE_20261029.md) freezes51mechanism/parameter/repetition cells and complete context encoders, but its power pilot stops because dense artificial messages exceed the existing relationship counter. Partial completed-cell results are reported; the full catalogue and Eye lookup remain unavailable. Next: verify a bounded exact timed-closure counter on synthetic packets before another catalogue pilot.
 
 ## Earlier October27 ring assignment study
 

@@ -1,0 +1,64 @@
+{
+  "pre_freeze_allocation_correction": "Initial8192/cell detector-only projection exceeded7200s with2workers; no PROTOCOL or catalogue data existed. Reduced prospectively to1024/cell; joint primary resolution1/769, grid Bonferroni floor51/769 disclosed.",
+  "source": [
+    {
+      "book": 1400,
+      "bytes": 1058204,
+      "available": true
+    },
+    {
+      "book": 1342,
+      "bytes": 772386,
+      "available": true
+    },
+    {
+      "book": 5186,
+      "bytes": 870311,
+      "available": true
+    },
+    {
+      "book": 11940,
+      "bytes": 691477,
+      "available": true
+    },
+    {
+      "book": 13691,
+      "bytes": 878149,
+      "available": true
+    },
+    {
+      "book": 13920,
+      "bytes": 937043,
+      "available": true
+    },
+    {
+      "book": 36190,
+      "bytes": 598274,
+      "available": true
+    },
+    {
+      "book": 7000,
+      "bytes": 658382,
+      "available": true
+    },
+    {
+      "book": 45046,
+      "bytes": 539923,
+      "available": true
+    }
+  ],
+  "excerpt_reuse_authorized": true,
+  "source_capacity": "Unlimited with-replacement 400-character windows from exactly nine pinned books; no disjointness claim.",
+  "timing": {
+    "fixtures": 128,
+    "seconds": 15.150271874999998
+  },
+  "timing_scope": "Detector-only deterministic arithmetic fixture, not a plant, not a worst-case closure/affine benchmark.",
+  "planned_cells": 51,
+  "plants_per_cell": 1024,
+  "projected_detector_worker_s": 6181.310924999999,
+  "full_stage_cap_s": 7200,
+  "workers": 2,
+  "controller": 1,
+  "decision": "Source capacity passes; detector-only capacity passes iff estimate/2<7200; full-stage hard deadline still applies, missing secondaries never set to zero."
+}

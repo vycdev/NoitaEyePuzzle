@@ -1,0 +1,51 @@
+{
+  "status": "PASS_MAP_AND_RESEARCH_CHECKS",
+  "rows": [
+    {
+      "command": "/Users/vycdev/eyeloop/venv/bin/python -B scripts/build_research_map.py",
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"output\": \"research-map.html\", \"nodes\": 229, \"routes\": 7, \"scoped_exclusions\": 67}\n"
+    },
+    {
+      "command": "node tests/test_research_map.cjs",
+      "exit_code": 0,
+      "stdout": "✔ ledger is one rooted tree with every node reachable and no orphan or cycle (5.431584ms)\n✔ search returns a matching leaf and its ancestors, without unrelated leaves (10.7285ms)\n✔ scoped-exclusion filtering keeps open ancestors visible (2.086458ms)\n✔ focus and pinned filters select only their own matches while retaining paths (3.838416ms)\n✔ calibration and capped Eye evidence stay separate and the root remains unsolved (0.741916ms)\n✔ every branch has a concrete entry condition and stopped searches have a revisit gate (223.905708ms)\n✔ rule paths preserve scope and route coverage accounts for every descendant once (3.850083ms)\n✔ guided steps retain ancestors and immediate choices without pulling in other branches (0.519416ms)\n✔ child groups preserve direct parent choices and subtree counts keep statuses separate (3.45275ms)\n✔ page script references only IDs present in the HTML template (0.579125ms)\n✔ actual page script renders, selects details, filters, and pins through DOM events (140.633375ms)\nℹ tests 11\nℹ suites 0\nℹ pass 11\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 414.224375\n"
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0,
+      "stdout": ""
+    }
+  ],
+  "scientific_audits": [
+    "INDEPENDENT_AUDIT_FINAL.json",
+    "INDEPENDENT_ENCODER_AUDIT.json",
+    "LABEL_INVARIANCE.json",
+    "SCORE_AUDIT.json"
+  ],
+  "artifact_budget": {
+    "exit_code": 0,
+    "stdout": "Staged results: 29 files; new 102,864 bytes; largest 36,784 bytes.\nPASS: artifact budget (metadata only; historical unchanged blobs not inspected).\n",
+    "final_metadata_recheck": "Run after this receipt is staged."
+  },
+  "pilot_passed": false,
+  "eye_lookups": 0,
+  "preservation": {
+    "frozen_protocol": true,
+    "frozen_code_files": 10,
+    "AGENTS_unchanged": true,
+    "historical_ledger_sections_unchanged": true,
+    "historical_map_nodes_unchanged": true
+  },
+  "all_owned_helpers_awaited": true,
+  "versions": {
+    "python": "3.12.15",
+    "node": "24.21.0"
+  },
+  "checkpoint": {
+    "stage": "delivery before staging and artifact budget",
+    "utc": "2026-10-29T00:09:16.744577+00:00",
+    "elapsed_awake_s": 3296.733460375,
+    "remaining_s": 11103.266539625
+  }
+}

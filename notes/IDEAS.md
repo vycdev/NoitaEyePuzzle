@@ -1,8 +1,21 @@
-On October 29, 2026, a short exact check proved that the eighteen saved passage maps cannot all follow one simple arithmetic rule after the symbols are reordered.
-Artificial examples passed the safety check, while the five original maps and the West One to East Two cluster still leave that question open.
-A new fast program tested guesses only on artificial messages and kept every correct guess.
-It checked thousands of guesses each second, but it ruled out only a small share of wrong openings and some different letter names remained equally valid.
-No readable Eye text appeared, and the next task is to strengthen the artificial-message checks while respecting those equivalent answers.
+On October 29, 2026, we prepared a catalogue of seventeen cipher settings at three levels of repeated source text.
+The first test stopped because the existing program could not count all the relationships in the most repetitive artificial messages.
+Among the completed settings, it kept the correct setting for 155 of 160 test messages, but the missing settings prevent a successful overall test.
+The complete catalogue and Eye comparison were therefore not run, and no readable Eye text appeared.
+The next task is to make the relationship counter handle dense artificial messages while preserving its exact answers.
+
+## Rejewski-style fingerprint catalogue — October 29, 2026
+
+Owner/orchestrator Tier 1; frozen51 cells,1024 main plants/cell planned; eight-cell power prerequisite incomplete. No Eye lookup, fit, readable text, recovery-gate credit or Tier 2 promotion. [Report](FINGERPRINT_CATALOGUE_20261029.md).
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier 1 / FPC-freeze | A relabelling-invariant fingerprint can support mechanism×parameter×dose selection. | Nine exact book pins; unchanged detector/groupoid; 17 mechanical settings × 3 doses, joint five-feature ranks. | UNCLEAR: source/detector capacity passes at1024/cell; frozen joint resolution1/769, optional51-way floor.0663; dense closure cost was not bounded. | Prospective8192→1024 reduction and static F8fix precede every plant; no retrospective source/metric tuning. |
+| 2026-10-29 / Tier 1 / FPC-pilot | Own-cell coverage≥95%and cross-cell separation≥80%. | 32 reference + 32 calibration + 32 held-out per 8 cells; 2400s total. | UNCLEAR / INCOMPLETE: 5/8complete,485 fingerprints; partial coverage 155/160 (96.875%),max separation 28/32 (87.500%); high-dose anchor Set limit. | Missing cells stay missing; partial rates cannot pass full gate or reject a family; per-feature table retained. |
+| 2026-10-29 / Tier 1 / FPC-context | Complete U1/U2/U4 encoders preserve resets and avoid doubles. | Three base charts,2 parameter settings each; injective previous-label exclusion; independent physical interpreter. | UNCLEAR for Eye mechanism: encoder correctness controls pass; six parameterized mechanisms built, no fitted recovery. | Correctness is not empirical family discrimination; source repetition/no-double rules are explicit. |
+| 2026-10-29 / Tier 1 / FPC-lookup | A calibrated catalogue removes mechanical choices. | Frozen gate before main/null/validation/single saved Eye lookup. | UNCLEAR / NOT_RUN: 0 main plants, 0 validation, 0 Eye lookups; survivors/nearest/bits null. | Not 0 survivors or 0 bits; no unknown-mechanism evidence or recovery authorization. |
+
+NEXT: Build a bounded compiled timed-closure counter and verify exact agreement with the frozen counter on synthetic packets before a new catalogue pilot.
 
 ## Affine certificates and synthetic bombe — October 29, 2026
 
