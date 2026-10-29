@@ -1,0 +1,104 @@
+{
+  "task": "step133 saved TC count audit only",
+  "start_utc": "2026-10-29T14:19:33Z",
+  "freeze_utc": "2026-10-29T14:20:19.941884+00:00",
+  "cap_awake_seconds": 7200,
+  "inventory": {
+    "109 pilot TC-m12-L3": 64,
+    "109 pilot TC-m16-L3": 64,
+    "109 screen TC-m12-L1": 128,
+    "109 screen TC-m12-L2": 128,
+    "109 screen TC-m12-L3": 128,
+    "109 screen TC-m16-L1": 128,
+    "109 screen TC-m16-L2": 128,
+    "109 screen TC-m16-L3": 128,
+    "109 confirm TC-m16-L2": 256,
+    "109 confirm TC-m16-L3": 256,
+    "113 pilot TC-m16-L3": 64,
+    "113 confirm TC-m16-L3": 256
+  },
+  "join": "within run/stage use (id, trial) for 109; (level, trial) for 113; require unique complete joins including controls, then filter TC",
+  "manifest_files": [
+    {
+      "lane": 2,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/two_class_deck_20261029/generated/confirm_packets.jsonl",
+      "bytes": 17890838,
+      "sha256": "a393429b6b606fe9c648cbf027a3459a50ccf73d56046f7bcd84ac75878fcb3a"
+    },
+    {
+      "lane": 2,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/two_class_deck_20261029/generated/confirm_scores.jsonl",
+      "bytes": 434443,
+      "sha256": "808af71e3646a56f24f98e5236032278770f50ef864b7601150c8ab2ee79f0da"
+    },
+    {
+      "lane": 2,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/two_class_deck_20261029/generated/pilot_packets.jsonl",
+      "bytes": 8510031,
+      "sha256": "fe9a27a273b8f99ce5e37340f4fea3ff1f570c7fbf3e046cc51eb1e5128ddd3e"
+    },
+    {
+      "lane": 2,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/two_class_deck_20261029/generated/pilot_scores.jsonl",
+      "bytes": 215776,
+      "sha256": "b733fbe8d0b7691c10d13af4e367fac73aed114f4010cc36f4b4b3a5d27e88a3"
+    },
+    {
+      "lane": 2,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/two_class_deck_20261029/generated/screen_packets.jsonl",
+      "bytes": 26264675,
+      "sha256": "203c20e5f6f992c8310dc34e462272ac52046813863beb150c0764bdc72d9992"
+    },
+    {
+      "lane": 2,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/two_class_deck_20261029/generated/screen_scores.jsonl",
+      "bytes": 652938,
+      "sha256": "8273a20be76c5ff41c0a72083941d24eb0df1154e62ca0029a9621278dedfe35"
+    },
+    {
+      "lane": 13,
+      "path": "results/two_class_redteam_20261029/generated/confirm_packets.jsonl",
+      "bytes": 17061060,
+      "sha256": "3674ff4dd34266fb78b3736026e675b965e8e726a5d060f7ed339affb8df7d21"
+    },
+    {
+      "lane": 13,
+      "path": "results/two_class_redteam_20261029/generated/confirm_scores.jsonl",
+      "bytes": 316629,
+      "sha256": "344ccb2d6e6ad50514ee7fb2c632b31fdbf1bc01baae1642ace64589d5433ced"
+    },
+    {
+      "lane": 13,
+      "path": "results/two_class_redteam_20261029/generated/pilot_packets.jsonl",
+      "bytes": 4378544,
+      "sha256": "2985c6a48b9d79c12f051fb56ab7a77188a831a5751cc24e4d847aae2463e61f"
+    },
+    {
+      "lane": 13,
+      "path": "results/two_class_redteam_20261029/generated/pilot_scores.jsonl",
+      "bytes": 79110,
+      "sha256": "76662ed4217ae75a954da5044f92900123fdc37b65744a3bacc2cc7cb1f3eb05"
+    }
+  ],
+  "primary": {
+    "b": "110.904",
+    "C6": "32.5091324",
+    "S2_max": 66,
+    "E8": "0.227"
+  },
+  "sensitivity": {
+    "b": "110.9041095890411",
+    "C6": "32.50913242009129",
+    "E8_fraction": "15/66"
+  },
+  "comparisons": [
+    "b only",
+    "C6 only",
+    "both",
+    "E8 only"
+  ],
+  "undefined_E8": "fail",
+  "precheck": "16 manifest-order TC packets across five stages; independent counters, integer E8 and boundary Decimal fixtures; mismatch stops aggregation",
+  "rule": "count only per cohort with signed deltas and threshold-distance flip IDs; independently replicate; no pooling or fresh draws; ambiguous within 1e-9 resolved directly using exact rational packet counts; missing or mismatch INCOMPLETE",
+  "classification": "UNCHANGED iff no flips; CHANGED if any; AMBIGUOUS or INCOMPLETE otherwise"
+}
