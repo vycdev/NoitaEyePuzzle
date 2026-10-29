@@ -1,0 +1,39 @@
+{
+  "algorithm": "Bounded iid draws of factorized TC prior conditional on first observed label in reader bank; full exact decode; group discovered unique factorized witnesses into global plaintext classes; sum exact nonuniform N7 prior mass over discovered witnesses; multiply unchanged exact rational source likelihood; choose lexicographically first supported center maximizing discovered radius9 posterior ball.",
+  "cases": [
+    197450000,
+    197450001,
+    197450002,
+    197450003,
+    197450004,
+    197450005,
+    197450006,
+    197450007
+  ],
+  "checkpoint": {
+    "awake_seconds": 445.34993645898066,
+    "remaining_seconds": 12154.65006354102,
+    "stage": "stage2_recipe_fixed",
+    "utc": "2026-10-29T19:25:51.349559+00:00"
+  },
+  "cost": "No full S/action tuple enumeration. Each independent proposal uses O(A*N^2+N+decoded_prefix*N) work at m1; bounded duration independent of total tuple count. Discovery is incomplete and no posterior completeness is claimed.",
+  "initial_seal": {
+    "common.py": "5ca7ff7c6843641489ddfb623ff31b5411fc6ddba963b1f9c66f7654c03043d2",
+    "search270.cpp": "a77ef3740aaf943e7c36a81e4bbcf13ded6b99e31b42184787dc87b4b0b75018",
+    "solver270.py": "20edd6f51bf9e5827db6fab5e3a4b890b4b368f91c18c8279ee8112168d44ddb"
+  },
+  "native_cap_seconds": 60,
+  "null_rule": "Accept iff at least one discovered complete legal exact-re-encrypting key has strictly positive exact source likelihood.",
+  "seeds": [
+    270100000,
+    270100001,
+    270100002,
+    270100003,
+    270100004,
+    270100005,
+    270100006,
+    270100007
+  ],
+  "source": "Unchanged142 as157/197, exact source_probability.py; not fitted to development answers",
+  "whole_case_cap_seconds": 180
+}
