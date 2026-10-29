@@ -6,6 +6,73 @@ No readable Eye text was reported by this ledger operation, and the current rese
 
 ## Step239 lane1 finished-handoff fold — October 29, 2026
 
+Post-pull snapshot: 5 new handoffs, 6 new research rows, 5 integrated pending files removed. Excluded running steps187,197,231,238. Original stops and incomplete conclusions preserved. [Fold receipt](../results/s2_provenance_attribution_20261029/LEDGER_FOLD_ARRIVALS.json).
+
+<!-- step239-fold sha256:9c0b395c27a165c6536af192842e23324d9395915e0654481a0b1f35e7d96c33 step:217 -->
+
+### Step 217 handoff
+
+| Tier | Item | Result | Evidence |
+| --- | --- | --- | --- |
+| 1 | Independent same-offset census rebuild | DISCREPANCY: 384 identity/hit lists, 327 conflict-positive packets, 2,521 exact map bounds and 2,032 direct events agree; historical six “strict nonoverlap” events include two touches, leaving four positive-gap events in three packets. 36 direct recounts, 2,521 certificates and 12 codec packets pass. | notes/SAME_OFFSET_CHART_CENSUS_REDTEAM_20261029.md |
+
+The independent rebuild confirms the main synthetic conflict and graph counts but corrects the strict-gap count from six events in four packets to four events in three packets. Touching and overlapping maximal windows are selection-dependent, and the seven both-equal TS4 event pairs retain unknown source-copy provenance.
+
+<!-- /step239-fold -->
+
+<!-- step239-fold sha256:1a4b529769d55530eacf39ca0e99bf4c1f704e922087116c7fe8dfa3e3ece6b6 step:233 -->
+
+### Step 233 handoff
+
+| Tier | Step | Result | Evidence |
+|---|---|---|---|
+| 1 | 233 | 80/80 independent ciphertext recounts, 1,152 packet integrity checks and 10/10 physical replays pass; original pilot census remains blocked by the pre-seal identity restriction. | notes/DIRECTIONAL_SCORE_CAPABILITY_REDTEAM_20261029.md |
+
+The independent score and synthetic census rehearsals passed complete, discrepancy, missing-data, leakage and boundary checks. The historical numerical stop has not been independently replicated: the allowed pre-seal records do not identify its pilot selections, and the rule forbids opening the historical outputs before sealing.
+
+<!-- /step239-fold -->
+
+<!-- step239-fold sha256:a6bf3da3c4de09ca0d583397947215a78b944b498914874e0646ea7087d44b24 step:234 -->
+
+### Step 234 handoff
+
+### Step 234 handoff
+
+A fresh 256-pair TB3/T0 baseline under the fixed triple-plus-.227 onset predicate produced 194 corners, 160 triples and 11 onset corners; pooled cohort-v3 and provisional v5 both pass. The Finnish subset's S2 interval excludes 66, and the initial premature seal and interrupted partial output remain quarantined; the corrected preparation was sealed before disjoint replacement draws.
+
+| Tier | Task | Result | Evidence |
+| --- | --- | --- | --- |
+| 1 | Fresh TC-m16-L3 plus BE(3) onset baseline | 256 TB3 / 256 paired T0; corner 194, triple 160, onset 11 (exact 95% CI 2.16–7.56%); pooled v3/v5 pass; no Eye run. | [Report](TB3_FRESH_ONSET_BASELINE_20261029.md) |
+| 1 | Replay and independent validation | 16/16 saved replays; all 512 physical decode/re-encrypt; 32 pair recounts, eight structure pairs, eight seed replays and complete clean regeneration pass. | [Validation](../results/tb3_fresh_onset_baseline_20261029/VALIDATION_V2.json) |
+
+<!-- /step239-fold -->
+
+<!-- step239-fold sha256:6d1ef69f2d575ee8bfa9f6b2c5b7fbeff7481641df9224e587ce4e167605644f step:242 -->
+
+### Step 242 handoff
+
+| Tier | Item | Result |
+|---|---|---|
+| 1 | Saved BE grid independent long-run census | INCOMPLETE frozen protocol: 544 synthetic rows independently replayed and compared; zero any13 and exact masks in all cells, while max-offset hits ranged 26–29/32. The twelve-packet audit selector and validation code were written after main began, and the planted output-array control was not a legal-key physical packet. |
+
+The saved grid has no detected 13-character return or exact mask, even when the rest of each body is included; its paired cells cannot be treated as independent samples. This exposed check does not repair step 226's unaccepted map, support a population exclusion, reveal Eye bits, or earn recovery credit.
+
+<!-- /step239-fold -->
+
+<!-- step239-fold sha256:5c70f9bd32e60243b73b263082d2b830be08fbadb9f1b0a9bbad759aff00372c step:243 -->
+
+### Step 243 handoff
+
+| Tier | Idea | Status | Evidence |
+|---|---|---|---|
+| 1 | Fresh replication of engineered single-fork and two-four-substitution long-return source laws | INCOMPLETE — pre-cohort fixture stop | [Step 243 report](ENGINEERED_LONG_RUN_SOURCE_REDTEAM_20261029.md): 239 detector boundaries matched but 12 record fields disagreed across eight saved synthetic inputs; no fresh cohort or recovery claim. |
+
+A new detector matched the saved passage boundaries but counted one kind of equality incorrectly, so the requested stop rule prevented the replication from proceeding. Physical supplied-key checks passed, but the engineered-source rates remain unmeasured in this run.
+
+<!-- /step239-fold -->
+
+## Step239 lane1 finished-handoff fold — October 29, 2026
+
 Post-pull snapshot: 16 new handoffs, 22 new research rows, 16 integrated pending files removed. Excluded running steps187,197,231,238. Original stops and incomplete conclusions preserved. [Fold receipt](../results/s2_provenance_attribution_20261029/LEDGER_FOLD.json).
 
 <!-- step239-fold sha256:0bf2999d4f343cb9d7a641c344acbd6ce8e3174f5e5edbd144d9a620a44acfd9 step:218 -->

@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "utc": "2026-10-29T18:27:26.691921+00:00",
+  "snapshot_head": "94a0ed7489898b4f796cf351e60bcfa56ae3f0d9",
+  "new_handoffs": 5,
+  "new_rows": 6,
+  "already_in_ledger": 0,
+  "skipped_duplicate_rows": 0,
+  "deleted_pending": 5,
+  "excluded_steps": [
+    187,
+    197,
+    231,
+    238
+  ],
+  "excluded_files": [],
+  "entries": [
+    {
+      "step": 217,
+      "path": "notes/pending/step217_IDEAS_ROWS.md",
+      "bytes": 794,
+      "sha256": "9c0b395c27a165c6536af192842e23324d9395915e0654481a0b1f35e7d96c33",
+      "research_rows": 1,
+      "new_rows": 1,
+      "duplicate_rows": 0,
+      "status": "FOLDED",
+      "integrated_text": "| Tier | Item | Result | Evidence |\n| --- | --- | --- | --- |\n| 1 | Independent same-offset census rebuild | DISCREPANCY: 384 identity/hit lists, 327 conflict-positive packets, 2,521 exact map bounds and 2,032 direct events agree; historical six \u201cstrict nonoverlap\u201d events include two touches, leaving four positive-gap events in three packets. 36 direct recounts, 2,521 certificates and 12 codec packets pass. | notes/SAME_OFFSET_CHART_CENSUS_REDTEAM_20261029.md |\n\nThe independent rebuild confirms the main synthetic conflict and graph counts but corrects the strict-gap count from six events in four packets to four events in three packets. Touching and overlapping maximal windows are selection-dependent, and the seven both-equal TS4 event pairs retain unknown source-copy provenance.",
+      "source_commit": "072ef1e3a348a8db352393e13d17d7b4cf2c638c"
+    },
+    {
+      "step": 233,
+      "path": "notes/pending/step233_IDEAS_ROWS.md",
+      "bytes": 635,
+      "sha256": "1a4b529769d55530eacf39ca0e99bf4c1f704e922087116c7fe8dfa3e3ece6b6",
+      "research_rows": 1,
+      "new_rows": 1,
+      "duplicate_rows": 0,
+      "status": "FOLDED",
+      "integrated_text": "| Tier | Step | Result | Evidence |\n|---|---|---|---|\n| 1 | 233 | 80/80 independent ciphertext recounts, 1,152 packet integrity checks and 10/10 physical replays pass; original pilot census remains blocked by the pre-seal identity restriction. | notes/DIRECTIONAL_SCORE_CAPABILITY_REDTEAM_20261029.md |\n\nThe independent score and synthetic census rehearsals passed complete, discrepancy, missing-data, leakage and boundary checks. The historical numerical stop has not been independently replicated: the allowed pre-seal records do not identify its pilot selections, and the rule forbids opening the historical outputs before sealing.",
+      "source_commit": "31f287993623c8d5ae2483d213caa5f300c6c636"
+    },
+    {
+      "step": 234,
+      "path": "notes/pending/step234_IDEAS_ROWS.md",
+      "bytes": 972,
+      "sha256": "a6bf3da3c4de09ca0d583397947215a78b944b498914874e0646ea7087d44b24",
+      "research_rows": 2,
+      "new_rows": 2,
+      "duplicate_rows": 0,
+      "status": "FOLDED",
+      "integrated_text": "### Step 234 handoff\n\nA fresh 256-pair TB3/T0 baseline under the fixed triple-plus-.227 onset predicate produced 194 corners, 160 triples and 11 onset corners; pooled cohort-v3 and provisional v5 both pass. The Finnish subset's S2 interval excludes 66, and the initial premature seal and interrupted partial output remain quarantined; the corrected preparation was sealed before disjoint replacement draws.\n\n| Tier | Task | Result | Evidence |\n| --- | --- | --- | --- |\n| 1 | Fresh TC-m16-L3 plus BE(3) onset baseline | 256 TB3 / 256 paired T0; corner 194, triple 160, onset 11 (exact 95% CI 2.16\u20137.56%); pooled v3/v5 pass; no Eye run. | [Report](TB3_FRESH_ONSET_BASELINE_20261029.md) |\n| 1 | Replay and independent validation | 16/16 saved replays; all 512 physical decode/re-encrypt; 32 pair recounts, eight structure pairs, eight seed replays and complete clean regeneration pass. | [Validation](../results/tb3_fresh_onset_baseline_20261029/VALIDATION_V2.json) |",
+      "source_commit": "f7737ad1a7b14ee12ceb8c792f9ea02045b4da90"
+    },
+    {
+      "step": 242,
+      "path": "notes/pending/step242_IDEAS_ROWS.md",
+      "bytes": 722,
+      "sha256": "6d1ef69f2d575ee8bfa9f6b2c5b7fbeff7481641df9224e587ce4e167605644f",
+      "research_rows": 1,
+      "new_rows": 1,
+      "duplicate_rows": 0,
+      "status": "FOLDED",
+      "integrated_text": "| Tier | Item | Result |\n|---|---|---|\n| 1 | Saved BE grid independent long-run census | INCOMPLETE frozen protocol: 544 synthetic rows independently replayed and compared; zero any13 and exact masks in all cells, while max-offset hits ranged 26\u201329/32. The twelve-packet audit selector and validation code were written after main began, and the planted output-array control was not a legal-key physical packet. |\n\nThe saved grid has no detected 13-character return or exact mask, even when the rest of each body is included; its paired cells cannot be treated as independent samples. This exposed check does not repair step 226's unaccepted map, support a population exclusion, reveal Eye bits, or earn recovery credit.",
+      "source_commit": "8d953fa6386afa11c283c06c12b0b78079cadce0"
+    },
+    {
+      "step": 243,
+      "path": "notes/pending/step243_IDEAS_ROWS.md",
+      "bytes": 673,
+      "sha256": "5c70f9bd32e60243b73b263082d2b830be08fbadb9f1b0a9bbad759aff00372c",
+      "research_rows": 1,
+      "new_rows": 1,
+      "duplicate_rows": 0,
+      "status": "FOLDED",
+      "integrated_text": "| Tier | Idea | Status | Evidence |\n|---|---|---|---|\n| 1 | Fresh replication of engineered single-fork and two-four-substitution long-return source laws | INCOMPLETE \u2014 pre-cohort fixture stop | [Step 243 report](ENGINEERED_LONG_RUN_SOURCE_REDTEAM_20261029.md): 239 detector boundaries matched but 12 record fields disagreed across eight saved synthetic inputs; no fresh cohort or recovery claim. |\n\nA new detector matched the saved passage boundaries but counted one kind of equality incorrectly, so the requested stop rule prevented the replication from proceeding. Physical supplied-key checks passed, but the engineered-source rates remain unmeasured in this run.",
+      "source_commit": "5b4d43e969889c7ee3a0a7aa034a8a0b9abb1132"
+    }
+  ],
+  "ledger_before_sha256": "b8a4d3ea9fdbe79783081c9aaac19a69dca1bd58b6e28c9391061048d2acdb6b",
+  "ledger_after_sha256": "989508fa0dc6d3f330ff506528d9e1eab99dde041bced74619018c726f28ac0e"
+}
