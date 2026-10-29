@@ -1,0 +1,9 @@
+{
+  "utc": "2026-10-29T23:26:02.726762+00:00",
+  "stage": "after pilot; supplementary only",
+  "actual_validator": "reduce.py",
+  "expected_id": 361000000,
+  "records": 0,
+  "rejected": true,
+  "stderr": "Traceback (most recent call last):\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane13/results/lf4_provenance_fresh_independent_20261030/reduce.py\", line 142, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane13/results/lf4_provenance_fresh_independent_20261030/reduce.py\", line 138, in main\n    require([g['id'] for g in groups]==sorted(expected),'missing, unexpected or duplicate IDs')\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane13/results/lf4_provenance_fresh_independent_20261030/reduce.py\", line 10, in require\n    if not q: raise ValueError(message)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: missing, unexpected or duplicate IDs\n"
+}

@@ -1,5 +1,5 @@
 | Tier | Idea / result | Status | Evidence |
 |---|---|---|---|
-| 1 | Independent LF4/K0 retained-history provenance census | INCOMPLETE; eight throwaway source reconstructions and 32 legal physical packets pass, but no pilot or census | notes/LF4_PROVENANCE_FRESH_INDEPENDENT_20261030.md |
+| 1 | Independent LF4/K0 retained-history provenance census | INCOMPLETE: eight-group pilot passes physical and byte-regeneration checks; a missing-ID injection was performed only after pilot, so the required pre-pilot control ordering blocks main | notes/LF4_PROVENANCE_FRESH_INDEPENDENT_20261030.md |
 
-An independent development replay matched both written physical engines and reconstructed eight throwaway source texts, including overwritten-copy and unchanged BE3 writes. The classifier, full controls, pilot and fresh census remain unfinished, so no new S2 attribution or Eye conclusion is available.
+The pilot counted 628 K0 versus 274 LF4 synthetic returns, with zero eligibility difference and exact physical and regeneration checks. A control sequencing mistake prevents treating it as the required fully precontrolled pilot, so no 64-group census or Eye conclusion is available.
