@@ -1,5 +1,5 @@
 | Tier | Result | Evidence | Limit |
 |---|---|---|---|
-| 1 | Complete-action synthetic class reconstruction | 16/16 counts agree with step 207; 16/16 rooted closures cover 83 sites; 2,252 physical member replays pass. | 179 reachable-action diagnostic unverified; deterministic menu exhausts the 45-member main_1_0 class, so the requested non-menu sample is impossible; fixed-seed draws were not screened for overlap. |
+| 1 | Complete-action synthetic class reconstruction | 16/16 counts match step 207; all closures cover 83 sites. Step 179's 342 reachable-action diagnostics, 3,138 explicit fields, 696 digests and 61,248 probe replays match; 240 distinct non-menu samples re-encrypt across 15 classes. | `main_1_0` has 45 class members and a 45-member menu, so it has no non-menu samples. This is an exposed supplied-key construction, not recovery or a family-weight result. |
 
-The independent construction includes the shared shuffle in every action and reproduces all sixteen historical constructed counts and functional closure certificates. This is supplied-key synthetic evidence only, with a non-menu sampling impossibility and a prospective barrier sequencing limitation; it does not recover Eye text or change family weights.
+All sixteen synthetic constructed functional counts agree with the historical census, and the previously omitted reachable-action diagnostic now reconciles. The required non-menu sampling is impossible for the one class whose menu exhausts its entire physical product; the original sealed output remains unchanged.
