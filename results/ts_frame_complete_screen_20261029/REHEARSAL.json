@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "fresh_plants": 0,
+  "fixed_saved_trial_groups": 8,
+  "paired_packets": 64,
+  "independent_decodes_rescores": 64,
+  "complete_groups_replayed": 8,
+  "bootstrap_resamples": 9999,
+  "bootstrap_language_strata": {
+    "en": 32,
+    "fi": 32
+  },
+  "bootstrap_known_zero_fixture": true,
+  "analysis_tables": true,
+  "pilot_inference": true,
+  "finalizer_branches": [
+    [
+      "prep_incomplete",
+      "INCOMPLETE_PREPARATION"
+    ],
+    [
+      "capability_incomplete",
+      "INCOMPLETE_CAPABILITY"
+    ],
+    [
+      "ready",
+      "READY_NOT_RUN"
+    ],
+    [
+      "pilot_stop",
+      "PILOT_STOP"
+    ],
+    [
+      "main_not_run",
+      "MAIN_NOT_RUN"
+    ],
+    [
+      "complete",
+      "FINITE_SCREEN_COMPLETE"
+    ]
+  ],
+  "JSON_roundtrip": true,
+  "hash_receipts": true,
+  "zero_tie_boundary_infinity_fixtures": true,
+  "warning": "Repeated saved groups exercise n32/n64 branches; all such outputs are engineering fixtures, not scientific n32/n64 samples."
+}

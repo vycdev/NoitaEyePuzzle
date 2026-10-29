@@ -1,0 +1,55 @@
+{
+  "status": "INCOMPLETE_CAPABILITY",
+  "rehearsal": false,
+  "preparation": "PASS",
+  "capability": {
+    "status": "FAIL",
+    "design": {
+      "declared_before_calculation": "2026-10-29T16:06:01.829359+00:00",
+      "n": 32,
+      "paired_distribution": "D=5+5*R, R independent uniform {-1,+1}; population mean 5 and population standard deviation 5",
+      "three_arm_dependence": "The same 32 differences in all three arms. Structure hits all 32/32; mechanics pass; zero doubles. This favorable case isolates statistical and effect-size capability.",
+      "replicates": 4096,
+      "seed": 178000003,
+      "sign_seed": 178000001,
+      "sign_vectors": 9999,
+      "binding_rule": "abs(mean)>=5 AND inclusive two-sided add-one sign p, Holm3 adjusted p<.01 AND all six structure hits>=4/32 AND mechanics and zero doubles",
+      "required_power": 0.8,
+      "failure_action": "No formal freeze or fresh pilot; finish saved-only preparation and report the unsatisfied prerequisite. Do not alter the effect threshold, shift, variance, signs, or capability distribution after calculation."
+    },
+    "exact_effect_size_power_ceiling": 0.5699749670457095,
+    "full_binding_successes": 2329,
+    "replicates": 4096,
+    "estimated_full_binding_power": 0.568603515625,
+    "effect_only_successes": 2329,
+    "sign_Holm_only_successes": 4049,
+    "zero_difference_p": 1.0,
+    "constant_shift_fixture_p": 0.0001,
+    "min_raw_p": 0.0001,
+    "min_Holm_first": 0.0003,
+    "strict_Holm_first_raw_max": 0.0033,
+    "attainable_resolution": true,
+    "normal_shift5_sd5_effect_ceiling": 0.5,
+    "meaning": "No claim of source effect or biological power; structure/mechanics set to their best case. Effect threshold is active, not omitted.",
+    "pass": false
+  },
+  "pilot": {
+    "status": "NOT_RUN",
+    "advancing": null
+  },
+  "main": {
+    "status": "NOT_RUN",
+    "arms": null,
+    "cells": null
+  },
+  "uncertainty": {
+    "status": "NOT_RUN",
+    "comparisons": null
+  },
+  "validation": {
+    "status": "NOT_RUN"
+  },
+  "utc": "2026-10-29T16:15:39.698600+00:00",
+  "readable_eye_text": false,
+  "gate_credit": 0
+}
