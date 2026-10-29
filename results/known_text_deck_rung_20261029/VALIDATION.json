@@ -1,0 +1,276 @@
+{
+  "output_seals_verified": 6,
+  "supplied_key_cases": [
+    {
+      "id": "pilot_0",
+      "characters": 573,
+      "legal": true,
+      "independent_inverse_decoder": true,
+      "coordinate_gauge_all_word_equivalence": true
+    },
+    {
+      "id": "pilot_1",
+      "characters": 573,
+      "legal": true,
+      "independent_inverse_decoder": true,
+      "coordinate_gauge_all_word_equivalence": true
+    },
+    {
+      "id": "pilot_2",
+      "characters": 573,
+      "legal": true,
+      "independent_inverse_decoder": true,
+      "coordinate_gauge_all_word_equivalence": true
+    },
+    {
+      "id": "pilot_3",
+      "characters": 573,
+      "legal": true,
+      "independent_inverse_decoder": true,
+      "coordinate_gauge_all_word_equivalence": true
+    },
+    {
+      "id": "main_0_0",
+      "characters": 1283,
+      "legal": true,
+      "independent_inverse_decoder": true,
+      "coordinate_gauge_all_word_equivalence": true
+    },
+    {
+      "id": "main_0_1",
+      "characters": 1283,
+      "legal": true,
+      "independent_inverse_decoder": true,
+      "coordinate_gauge_all_word_equivalence": true
+    },
+    {
+      "id": "main_0_2",
+      "characters": 1283,
+      "legal": true,
+      "independent_inverse_decoder": true,
+      "coordinate_gauge_all_word_equivalence": true
+    },
+    {
+      "id": "main_0_3",
+      "characters": 1283,
+      "legal": true,
+      "independent_inverse_decoder": true,
+      "coordinate_gauge_all_word_equivalence": true
+    },
+    {
+      "id": "main_1_0",
+      "characters": 1283,
+      "legal": true,
+      "independent_inverse_decoder": true,
+      "coordinate_gauge_all_word_equivalence": true
+    },
+    {
+      "id": "main_1_1",
+      "characters": 1283,
+      "legal": true,
+      "independent_inverse_decoder": true,
+      "coordinate_gauge_all_word_equivalence": true
+    },
+    {
+      "id": "main_1_2",
+      "characters": 1283,
+      "legal": true,
+      "independent_inverse_decoder": true,
+      "coordinate_gauge_all_word_equivalence": true
+    },
+    {
+      "id": "main_1_3",
+      "characters": 1283,
+      "legal": true,
+      "independent_inverse_decoder": true,
+      "coordinate_gauge_all_word_equivalence": true
+    },
+    {
+      "id": "main_2_0",
+      "characters": 1283,
+      "legal": true,
+      "independent_inverse_decoder": true,
+      "coordinate_gauge_all_word_equivalence": true
+    },
+    {
+      "id": "main_2_1",
+      "characters": 1283,
+      "legal": true,
+      "independent_inverse_decoder": true,
+      "coordinate_gauge_all_word_equivalence": true
+    },
+    {
+      "id": "main_2_2",
+      "characters": 1283,
+      "legal": true,
+      "independent_inverse_decoder": true,
+      "coordinate_gauge_all_word_equivalence": true
+    },
+    {
+      "id": "main_2_3",
+      "characters": 1283,
+      "legal": true,
+      "independent_inverse_decoder": true,
+      "coordinate_gauge_all_word_equivalence": true
+    }
+  ],
+  "supplied_key_characters": 17688,
+  "null_reset_certificates": [
+    {
+      "id": "pilot_0.null",
+      "impossible_by_injective_reset_prefix": true,
+      "conflicts": [
+        {
+          "bodies": [
+            0,
+            1
+          ],
+          "plaintext_lcp": 0,
+          "ciphertext_lcp": 24
+        },
+        {
+          "bodies": [
+            0,
+            2
+          ],
+          "plaintext_lcp": 0,
+          "ciphertext_lcp": 24
+        },
+        {
+          "bodies": [
+            1,
+            2
+          ],
+          "plaintext_lcp": 0,
+          "ciphertext_lcp": 24
+        }
+      ]
+    },
+    {
+      "id": "pilot_1.null",
+      "impossible_by_injective_reset_prefix": true,
+      "conflicts": [
+        {
+          "bodies": [
+            0,
+            1
+          ],
+          "plaintext_lcp": 0,
+          "ciphertext_lcp": 24
+        },
+        {
+          "bodies": [
+            0,
+            2
+          ],
+          "plaintext_lcp": 0,
+          "ciphertext_lcp": 24
+        },
+        {
+          "bodies": [
+            1,
+            2
+          ],
+          "plaintext_lcp": 0,
+          "ciphertext_lcp": 24
+        }
+      ]
+    }
+  ],
+  "fullsize_all_components_smt_checks": [
+    {
+      "id": "main_0_0",
+      "status": "sat",
+      "seconds": 2.355957917054184,
+      "path_variables": 33537,
+      "all_components_supplied": true
+    },
+    {
+      "id": "main_0_0_last_symbol_wrong",
+      "status": "unsat",
+      "seconds": 1.5424353750422597,
+      "all_components_supplied": true
+    },
+    {
+      "id": "main_0_1",
+      "status": "sat",
+      "seconds": 2.385473250062205,
+      "path_variables": 32012,
+      "all_components_supplied": true
+    },
+    {
+      "id": "main_1_0",
+      "status": "sat",
+      "seconds": 2.5076505829347298,
+      "path_variables": 33096,
+      "all_components_supplied": true
+    },
+    {
+      "id": "main_2_0",
+      "status": "sat",
+      "seconds": 2.034196416963823,
+      "path_variables": 26813,
+      "all_components_supplied": true
+    }
+  ],
+  "diagnostic_solver_sha256": "ef8f39c622a1d9b911de1aad577297901e284499ac0f7f6847e226bccea06db5",
+  "tiny_legal_gauge_keys": 15360,
+  "tiny_complete_comparisons": [
+    {
+      "case": 0,
+      "null": false,
+      "exhaustive_witnesses": 1,
+      "z3_status": "sat",
+      "seconds": 0.008262667106464505
+    },
+    {
+      "case": 0,
+      "null": true,
+      "exhaustive_witnesses": 0,
+      "z3_status": "unsat",
+      "seconds": 0.0024545839987695217
+    },
+    {
+      "case": 1,
+      "null": false,
+      "exhaustive_witnesses": 2,
+      "z3_status": "sat",
+      "seconds": 0.006551500060595572
+    },
+    {
+      "case": 1,
+      "null": true,
+      "exhaustive_witnesses": 0,
+      "z3_status": "unsat",
+      "seconds": 0.0024689589627087116
+    },
+    {
+      "case": 2,
+      "null": false,
+      "exhaustive_witnesses": 1,
+      "z3_status": "sat",
+      "seconds": 0.006764500052668154
+    },
+    {
+      "case": 2,
+      "null": true,
+      "exhaustive_witnesses": 0,
+      "z3_status": "unsat",
+      "seconds": 0.0027339590014889836
+    },
+    {
+      "case": 3,
+      "null": false,
+      "exhaustive_witnesses": 4,
+      "z3_status": "sat",
+      "seconds": 0.005956916022114456
+    },
+    {
+      "case": 3,
+      "null": true,
+      "exhaustive_witnesses": 0,
+      "z3_status": "unsat",
+      "seconds": 0.004400082980282605
+    }
+  ]
+}

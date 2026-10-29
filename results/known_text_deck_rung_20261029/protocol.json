@@ -1,0 +1,249 @@
+{
+  "task": "step123 full-size known-plaintext finite-action deck rung",
+  "start_utc": "2026-10-29T14:00:34+00:00",
+  "frozen_utc": "2026-10-29T14:07:20.808231+00:00",
+  "hard_awake_seconds": 12600,
+  "namespace": 123000000,
+  "worker_processes": 1,
+  "worker_threads": 1,
+  "owned": [
+    "results/known_text_deck_rung_20261029/",
+    "notes/KNOWN_TEXT_DECK_RUNG_20261029.md",
+    "notes/pending/step123_IDEAS_ROWS.md"
+  ],
+  "cells": [
+    "uniform-m8",
+    "uniform-m16",
+    "TC-m16-L3"
+  ],
+  "N": 83,
+  "lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119,
+    113
+  ],
+  "source": "Exact step109 Q.source(trial,A), unchanged arm-A: public natural background, manufactured opening tree, 12% substitutions, motif copies. New frozen trial IDs. Held-out tenth body: independent 256-character same-book natural window, SHA-tagged heldout stream.",
+  "generator": "Task-local copy of step109 makeKey, namespace109000000 replaced by123000000; uniform control exactly same level0 branch. TC c=.015673386. Actual fixed key rejection, never state-dependent repair.",
+  "model": "Emit D[r[a]], then D <- D composed S composed T_a; T_a is product of exactly m arbitrary transpositions, repeated endpoints allowed. Uniform S is an83-cycle with independent reader bank S(R) disjoint R. TC S is the step109 two-class draw and readers in latent41-site F. Every U_a(R) excludes r[a]. Reset each body.",
+  "TC_support": "0<c<1 means all endpoint pairs have positive support; every S permutation is representable by within-region permutations followed by disjoint crossing matches. Any reader bank extends to41-site F. Solver enforces support, not a maximum-prior estimate.",
+  "gauge": "D0=id by initial-card coordinate relabeling; r/S/U all unknown. Extracted D0=id key is a valid recovered tuple up to83! coordinate gauge.",
+  "solver": "Z3 QF_AUFBV,7-bit bounded sites; permutation S, exact swap-store arrays, inverse-action card traces deduplicated by full plaintext-prefix trie. Unknown83-cycle orbit for uniform; TC arbitrary S. Universal no-double. One thread; seed123000000. Full three-body pilot, no crib truncation.",
+  "identifiability": "Count raw occurrences, distinct clock positions, distinct plaintext-prefix/letter observations and maximum output bits; also exact distinct T permutation support via unsigned Stirling numbers. Recipe bits are upper parameter counts, not entropy. Only a rigorous behavioral counting obstruction justifies bypassing pilot; nominal recipe shortfall alone cannot prove non-identifiability.",
+  "pilot": {
+    "cases": 4,
+    "N": 83,
+    "m": 8,
+    "bodies": 3,
+    "per_case_cap_seconds": 1200,
+    "nulls": 2,
+    "gate": "At least3/4 legal exact three-body re-encryptions, and both shuffled-plaintext nulls proved UNSAT. Otherwise STOP before main."
+  },
+  "null": "Independent Fisher-Yates shuffle of every supplied plaintext body, original ciphertext. No resampling; this may break the shared opening and permits a cheap reset-reader contradiction. Null rejection is limited to this null law.",
+  "main": {
+    "cases_per_cell": 4,
+    "nulls_per_cell": 2,
+    "per_case_upper_cap_seconds": 1500,
+    "budget_rule": "If pilot passes (or rigorous shortage bypass), share remaining research budget equally among all18 main fits, cap1500s each. Reserve900s closeout. Freeze each allocated cap before opening any main output. No time extension/rerun."
+  },
+  "evaluation": "Seal every solver output in a stage before evaluator opens any hidden key. Solver sees only known plaintext/ciphertext packet; neither held-out text nor ciphertext nor planted key. Controller/generator have answer access; fixed-component controls run only after primary output sealing. Process-interface separation, not OS sandbox secrecy.",
+  "success": "Legal complete recovered D0,S,T tuple must re-encrypt all supplied bodies and predict heldout ciphertext at>=98%. Any nonexact prediction requires an exact all-word functional-equivalence certificate, not just membership in the training-fit set. All-word equivalence is tested by synchronized-site BFS (<=83^2 pairs); equivalent deterministic predictors necessarily agree exactly. This conservative rule never credits an uncertified residual error.",
+  "verdicts": "RUNG PASS>=3/4 success and0 null witnesses with both nulls UNSAT. PARTIAL for legal exact training fit but heldout<98%; quantify certified training-equivalent key alternatives. FAIL otherwise; timeout means solver UNKNOWN, not family exclusion.",
+  "residual": "After all primary outputs sealed: oracle query-domain coverage of U for every output history; exact generating-layer transposition freedom by replacing a pair only when both endpoints are outside all queried layer sites; retain universal legality. Count independent per-letter alternatives and unused D labels. These are certified lower bounds, not total feasible-set sizes.",
+  "jobs": [
+    {
+      "id": "pilot_0",
+      "stage": "pilot",
+      "cell": "uniform-m8",
+      "m": 8,
+      "level": 0,
+      "c": 0,
+      "trial": 123010002,
+      "null": true
+    },
+    {
+      "id": "pilot_1",
+      "stage": "pilot",
+      "cell": "uniform-m8",
+      "m": 8,
+      "level": 0,
+      "c": 0,
+      "trial": 123010000,
+      "null": true
+    },
+    {
+      "id": "pilot_2",
+      "stage": "pilot",
+      "cell": "uniform-m8",
+      "m": 8,
+      "level": 0,
+      "c": 0,
+      "trial": 123010003,
+      "null": false
+    },
+    {
+      "id": "pilot_3",
+      "stage": "pilot",
+      "cell": "uniform-m8",
+      "m": 8,
+      "level": 0,
+      "c": 0,
+      "trial": 123010001,
+      "null": false
+    },
+    {
+      "id": "main_0_0",
+      "stage": "main",
+      "cell": "uniform-m8",
+      "m": 8,
+      "level": 0,
+      "c": 0,
+      "trial": 123100002,
+      "null": true
+    },
+    {
+      "id": "main_0_1",
+      "stage": "main",
+      "cell": "uniform-m8",
+      "m": 8,
+      "level": 0,
+      "c": 0,
+      "trial": 123100000,
+      "null": true
+    },
+    {
+      "id": "main_0_2",
+      "stage": "main",
+      "cell": "uniform-m8",
+      "m": 8,
+      "level": 0,
+      "c": 0,
+      "trial": 123100003,
+      "null": false
+    },
+    {
+      "id": "main_0_3",
+      "stage": "main",
+      "cell": "uniform-m8",
+      "m": 8,
+      "level": 0,
+      "c": 0,
+      "trial": 123100001,
+      "null": false
+    },
+    {
+      "id": "main_1_0",
+      "stage": "main",
+      "cell": "uniform-m16",
+      "m": 16,
+      "level": 0,
+      "c": 0,
+      "trial": 123101001,
+      "null": true
+    },
+    {
+      "id": "main_1_1",
+      "stage": "main",
+      "cell": "uniform-m16",
+      "m": 16,
+      "level": 0,
+      "c": 0,
+      "trial": 123101000,
+      "null": true
+    },
+    {
+      "id": "main_1_2",
+      "stage": "main",
+      "cell": "uniform-m16",
+      "m": 16,
+      "level": 0,
+      "c": 0,
+      "trial": 123101002,
+      "null": false
+    },
+    {
+      "id": "main_1_3",
+      "stage": "main",
+      "cell": "uniform-m16",
+      "m": 16,
+      "level": 0,
+      "c": 0,
+      "trial": 123101004,
+      "null": false
+    },
+    {
+      "id": "main_2_0",
+      "stage": "main",
+      "cell": "TC-m16-L3",
+      "m": 16,
+      "level": 3,
+      "c": 0.015673386,
+      "trial": 123102000,
+      "null": true
+    },
+    {
+      "id": "main_2_1",
+      "stage": "main",
+      "cell": "TC-m16-L3",
+      "m": 16,
+      "level": 3,
+      "c": 0.015673386,
+      "trial": 123102003,
+      "null": true
+    },
+    {
+      "id": "main_2_2",
+      "stage": "main",
+      "cell": "TC-m16-L3",
+      "m": 16,
+      "level": 3,
+      "c": 0.015673386,
+      "trial": 123102001,
+      "null": false
+    },
+    {
+      "id": "main_2_3",
+      "stage": "main",
+      "cell": "TC-m16-L3",
+      "m": 16,
+      "level": 3,
+      "c": 0.015673386,
+      "trial": 123102004,
+      "null": false
+    }
+  ],
+  "code_pins": [
+    {
+      "path": "solver.py",
+      "sha256": "0a3335797049caa4d86be11f67e17337bf1c63cbd8b2241fa3d43848c707efa5"
+    },
+    {
+      "path": "generate.cjs",
+      "sha256": "97ba3975ee0f02eb8ba2bc77d95f27a4d719b308c2e974e6143f1469c5f6174e"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "8cad338ee17d8f4866b3190959e5bdca3a17f73f0f6e22fd0b57ead5176f4673"
+    },
+    {
+      "path": "run.py",
+      "sha256": "d2da2c1d96b74067cad47145909685206c18c44f6a7cd61d020e6d1c8f2a7050"
+    }
+  ],
+  "reference_pins": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/two_class_deck_20261029/worker.cjs",
+      "sha256": "51df14796cc58aeeb3998546fc8c2fe7e4986d323e2509aa590cb0ee7bdde51e"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/two_class_deck_20261029/PROTOCOL.json",
+      "sha256": "e303e0345a47f098fc6d99e8db5a1eaf0fae285b08301bd4ab5c53c2bf1926aa"
+    }
+  ],
+  "input_policy": "No Eye inputs/hash/fit, historical answers, private fixture or scratch. Exact named historical code/protocol/public-book dependencies only. No step118 dependency or directory write."
+}
