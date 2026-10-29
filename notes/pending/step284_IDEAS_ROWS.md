@@ -1,3 +1,0 @@
-## Step 284 — independent Marathon 18 screen rebuild
-
-Tier 1: Rebuilt 80 synthetic packets/82,160 characters; the saved and independent detectors find 15 RA12 passages in five packets, correcting step 271's prose claim of zero passages in every new arm, although no new arm reaches any of the six floors. The frozen rebuild miscounted noncommutation and its complete historical-schema tables were assembled after comparison access; a separately labelled post-seal label-level recount matches all 80 historical values, and the full access and sequencing limitations are recorded in the [task note](../MARATHON18_SCREEN_INDEPENDENT_REBUILD_20261029.md).

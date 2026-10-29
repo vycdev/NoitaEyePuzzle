@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "actual_tied_floors": {
+    "LF4": {
+      "n": 32,
+      "positive": 26,
+      "negative": 6,
+      "ties": 0,
+      "nonzero": 32,
+      "numerator": 1149017,
+      "denominator": 4294967296,
+      "p": 0.0002675263676792383,
+      "raw_floor": 2.3283064365386963e-10,
+      "Holm_worst_floor": 4.656612873077393e-10
+    },
+    "LF3": {
+      "n": 32,
+      "positive": 21,
+      "negative": 11,
+      "ties": 0,
+      "nonzero": 32,
+      "numerator": 236618693,
+      "denominator": 4294967296,
+      "p": 0.055092082591727376,
+      "raw_floor": 2.3283064365386963e-10,
+      "Holm_worst_floor": 4.656612873077393e-10
+    }
+  },
+  "coverage_endpoint": {
+    "scalar": "b",
+    "fixed_shift": -10000,
+    "outside_before": false,
+    "inside_after": true,
+    "detections": 2043,
+    "resamples": 2048,
+    "lower_one_sided95": 0.994873588902246,
+    "unshifted": {
+      "n": 32,
+      "missing": 0,
+      "median": 280.3150684931507,
+      "central95": [
+        78.68949771689498,
+        903.7625570776256
+      ],
+      "ranks": [
+        1,
+        32
+      ],
+      "eye": 110.9041095890411,
+      "inside": true
+    }
+  },
+  "scope": "Instrument response for the predeclared large offset shift; no80% power assertion for subtle physical mechanisms."
+}

@@ -1,8 +1,103 @@
-On October 29, 2026, we tested twelve ways for a temporary message reader to forget its history while keeping a persistent deck.
-The comparison with a matching deck did not establish the previous sparse chart’s advantage.
-A new reader rule called LF4 kept the required repeated patterns and lowered early returns in twenty-nine of thirty-two fresh paired tests.
-No tested rule produced the needed thirteen-symbol return or its full equality pattern, and no readable Eye text appeared.
-Independent checks and a complete replay agreed, and the next useful step is an independent LF4 long-return census on fresh synthetic messages.
+On October 29, 2026, we compared nine Latin FIFO reader and action variants with two matched controls using fresh synthetic messages.
+LF4 and LF3 both passed the requested ten-measure coverage rule and lowered early returns in a main comparison of 128 fresh message groups.
+Neither reader produced the thirteen-character return or its complete pattern, and the small-action variant distorted the output distribution.
+The pattern-preserving controls also passed all ten coverage checks, so these results do not identify the Eye cipher.
+No readable Eye text appeared, and the next task is to keep persistent differences small while preserving the observed output distribution.
+
+## Step304 LF family joint card — October29,2026
+
+|Date /Tier /ID|Hypothesis and expected observation|Test|Result and limits|
+|---|---|---|---|
+|2026-10-29 /Tier1 /304-theory|Reader alignment plus small support can permit13 returns without persistent-deck merger.|Exact guarded kernel, full-mask matrix product, N≤9 exhaustive controls.|**UNCLEAR as cipher; exact conditional ESCAPE.** No s,k-only probability exists; iid reference threshold s≤17, full-mask maximum1.56e−7 gives reference-only OBSTRUCTION. 8,075,808 guard cells and1,016,064 suffix ticks,0 mismatches; explicit hidden-action nonmerger toy. [Report](LF_FAMILY_JOINT_CARD_20261029.md).|
+|2026-10-29 /Tier1 /304-LF2|A fixed Latin reader/core variant retains structure and covers the published card.|16 fresh balanced matched groups, same source/key, six floors≥2 and no doubles; frozen coverage ranking.|**UNCLEAR as cipher; eligible.** Floors 14/14/11/14/14/5; 5/10 items; E8 median 0.429476; S2 73;13-run/mask0/16; TC1 prefix bound does not preserve flatness. [Receipt](../results/lf_family_joint_card_20261029/DEVELOPMENT.json).|
+|2026-10-29 /Tier1 /304-LF3|A fixed Latin reader/core variant retains structure and covers the published card.|16 fresh balanced matched groups, same source/key, six floors≥2 and no doubles; frozen coverage ranking.|**UNCLEAR as cipher; eligible.** Floors 10/11/10/10/11/7; 10/10 items; E8 median 0.331324; S2 60;13-run/mask0/16; TC1 prefix bound does not preserve flatness. [Receipt](../results/lf_family_joint_card_20261029/DEVELOPMENT.json).|
+|2026-10-29 /Tier1 /304-LF4|A fixed Latin reader/core variant retains structure and covers the published card.|16 fresh balanced matched groups, same source/key, six floors≥2 and no doubles; frozen coverage ranking.|**UNCLEAR as cipher; eligible.** Floors 11/14/12/11/12/6; 10/10 items; E8 median 0.270979; S2 43.5;13-run/mask0/16; TC1 prefix bound does not preserve flatness. [Receipt](../results/lf_family_joint_card_20261029/DEVELOPMENT.json).|
+|2026-10-29 /Tier1 /304-LF5|A fixed Latin reader/core variant retains structure and covers the published card.|16 fresh balanced matched groups, same source/key, six floors≥2 and no doubles; frozen coverage ranking.|**UNCLEAR as cipher; eligible.** Floors 6/11/8/7/7/2; 9/10 items; E8 median 0.235169; S2 35.5;13-run/mask0/16; TC1 prefix bound does not preserve flatness. [Receipt](../results/lf_family_joint_card_20261029/DEVELOPMENT.json).|
+|2026-10-29 /Tier1 /304-LF6|A fixed Latin reader/core variant retains structure and covers the published card.|16 fresh balanced matched groups, same source/key, six floors≥2 and no doubles; frozen coverage ranking.|**UNCLEAR as cipher; floor failure.** Floors 5/7/6/5/6/1; 10/10 items; E8 median 0.212862; S2 35;13-run/mask0/16; TC1 prefix bound does not preserve flatness. [Receipt](../results/lf_family_joint_card_20261029/DEVELOPMENT.json).|
+|2026-10-29 /Tier1 /304-LF4A|A fixed Latin reader/core variant retains structure and covers the published card.|16 fresh balanced matched groups, same source/key, six floors≥2 and no doubles; frozen coverage ranking.|**UNCLEAR as cipher; eligible.** Floors 8/12/10/8/10/3; 10/10 items; E8 median 0.226035; S2 45;13-run/mask0/16; TC1 prefix bound does not preserve flatness. [Receipt](../results/lf_family_joint_card_20261029/DEVELOPMENT.json).|
+|2026-10-29 /Tier1 /304-LF4B|A fixed Latin reader/core variant retains structure and covers the published card.|16 fresh balanced matched groups, same source/key, six floors≥2 and no doubles; frozen coverage ranking.|**UNCLEAR as cipher; eligible.** Floors 10/13/12/10/11/3; 9/10 items; E8 median 0.184242; S2 47.5;13-run/mask0/16; TC1 prefix bound does not preserve flatness. [Receipt](../results/lf_family_joint_card_20261029/DEVELOPMENT.json).|
+|2026-10-29 /Tier1 /304-LF4TC16|A fixed Latin reader/core variant retains structure and covers the published card.|16 fresh balanced matched groups, same source/key, six floors≥2 and no doubles; frozen coverage ranking.|**UNCLEAR as cipher; eligible.** Floors 9/11/11/9/9/4; 10/10 items; E8 median 0.303321; S2 21.5;13-run/mask0/16; TC1 prefix bound does not preserve flatness. [Receipt](../results/lf_family_joint_card_20261029/DEVELOPMENT.json).|
+|2026-10-29 /Tier1 /304-LF4TC1|A fixed Latin reader/core variant retains structure and covers the published card.|16 fresh balanced matched groups, same source/key, six floors≥2 and no doubles; frozen coverage ranking.|**UNCLEAR as cipher; eligible.** Floors 8/10/8/8/10/4; 4/10 items; E8 median 0.110223; S2 190.5;13-run/mask0/16; TC1 prefix bound does not preserve flatness. [Receipt](../results/lf_family_joint_card_20261029/DEVELOPMENT.json).|
+|2026-10-29 /Tier1 /304-main-LF4|A selected fixed reader lowers E8 and covers all ten card items in a new main.|128 fresh matched groups,64EN/64FI, one-sided exact sign test vsK0, Holm2; block-preserving nulls and physical replay.|**MEASURED JOINT synthetic; UNCLEAR as Eye cipher.** Signs 116/12/0; Holm p 1.55205954839e-22;10/10 items, onset 41/128;13-run/mask0/128, each one-sided95% upper .0231324. Nulls also cover10/10. No readable Eye text, SIGNAL or gate credit. [Report](LF_FAMILY_JOINT_CARD_20261029.md).|
+|2026-10-29 /Tier1 /304-main-LF3|A selected fixed reader lowers E8 and covers all ten card items in a new main.|128 fresh matched groups,64EN/64FI, one-sided exact sign test vsK0, Holm2; block-preserving nulls and physical replay.|**MEASURED JOINT synthetic; UNCLEAR as Eye cipher.** Signs 90/36/2; Holm p 8.22384938207e-07;10/10 items, onset 19/128;13-run/mask0/128, each one-sided95% upper .0231324. Nulls also cover10/10. No readable Eye text, SIGNAL or gate credit. [Report](LF_FAMILY_JOINT_CARD_20261029.md).|
+|2026-10-29 /Tier1 /304-controls|The coverage endpoint responds to a planted crossing; nulls expose specificity limits.|Separate32-group calibration and2048 fixed large-offset bootstrap controls;688 matched nulls; clean byte replay.|**PASS instrument / NOTHING for marginal discrimination from these nulls.** Actual Holm floor4.6566e−10;2043/2048 coverage detections, lower95% .994874. All1504 scientific packets audited;816 original packets physically re-encrypt. No source/encoder fitting to Eye scalars. [Audit](../results/lf_family_joint_card_20261029/INDEPENDENT_AUDIT.json).|
+
+Numerical line: **9 candidate arms +2 controls;16 development /32 calibration /128 main groups;1504 scientific packets including688 matched nulls;LF4/LF3 JOINT under the requested marginal rule;0 observed13-runs or masks;0 readable Eye texts.** All settings and source/code pins were frozen; actual-input recovery remains unauthorized by this screen. A support-only law cannot identify LF4 long-run probabilities, and matched nulls retain10/10 coverage. Stage-specific exact scopes, the TC1 flatness failure, post-seal stratified interval refinement, independent physical/replay checks and access exceptions are preserved in the report.
+
+## Step 304 lane-1 pending fold
+
+<!-- step304-fold sha256:400018c093091db997bc48cf1e2dfce4df7171616f1c36b1e774e687f578554a path:notes/pending/step275_IDEAS_ROWS.md -->
+
+### Step 275 pending Tier 1 row
+
+| Idea | Expected observation and test | Result | Evidence |
+|---|---|---|---|
+| Supplied-component wrong-class existence with two solvers and sound naming symmetry | Find or certify alternatives on four A6 synthetic cases, after unhinted A4 pilot and physical controls. | UNCLEAR: unsound first-name symmetry; CP-SAT failed the catalogued-class pilot, so the full census was barred. One prematurely started CP search was exploratory UNKNOWN at 900 seconds; its CaDiCaL partner was interrupted. | [Step 275 report](WRONG_CLASS_DUAL_SOLVER_CENSUS_20261029.md) |
+
+Fixed reader sites make arbitrary first-letter renaming unsound; tiny exhaustive cases removed feasible classes under that rule. Both solvers found valid A4 alternatives and the A4 zero was certified, but the CP pilot did not recover a catalogued alternative, so no four-case census or Eye result was obtained.
+
+<!-- /step304-fold -->
+
+<!-- step304-fold sha256:005bb385d95e16813c43086d6acf00f2871c28259f1fe17c7769aaef9bcaaabe path:notes/pending/step290_IDEAS_ROWS.md -->
+
+| 2026-10-29 / Tier1 / step290-N7-independent-red-team | Independently audit frozen N7 ciphertext-only recovery on fresh plants and nulls. | Synthetic only; full-shaped pre-freeze evaluator/exporter rehearsal. | CONTROL FAIL: JSON changes the alignment permutation from tuple to list; clean finalizer rejects the unmodified fixture. Explicit stop rule prevents pilot and main. | 19,968 tiny physical word checks and 20 prior states pass; a supplied-key fixture's posterior agrees with the shared oracle, but no fresh recovery result, Eye fit or gate credit. [Report](CIPHERTEXT_ONLY_N7_INDEPENDENT_REDTEAM_20261029.md). |
+
+The independent physical and prior checks passed, but the clean finalizer rejected an unchanged fixture because its alignment representation changed during JSON serialization. The required stop-on-control-failure rule prevented the fresh pilot and main, so this run makes no recovery-performance claim.
+
+<!-- /step304-fold -->
+
+<!-- step304-fold sha256:270e8290a3c63b78c486bd3b4f175a7681630f2fb963d144b98fa12acf58e0d8 path:notes/pending/step292_IDEAS_ROWS.md -->
+
+|Date / Tier|Hypothesis|Expected observation / test|Result|Limits / report|
+|---|---|---|---|---|
+|2026-10-29 /Tier1 /step292 independent theorem|Injectively labelled input-register outputs are exactly shifted unions of input-edit disturbance intervals.|Independent paired-register proof, OLD inverse/flush and copied-input-prefix obstruction; A2/3/4,k1..8.|MATCH scientific scope; OLD output25 must agree after24 fixed INPUT agreements. OLD k1 makes the output mask with a23-input prefix instead.|No noninjective/output-FIFO inheritance; no universal persistent-deck output-mask exclusion. [Report](FINITE_MEMORY_MASK_INDEPENDENT_REDTEAM_20261029.md).|
+|2026-10-29 /Tier1 /step292 exact replication and extensions|Independent exhaustive unions and deadline-clause DP reproduce step281 and decide k7/8/A4 extensions.|All2^25 candidates accounted for in each of16 cells; complete polynomials/incidence/certificates and historical accepting-DAG set equality.|12/12 original scientific MATCH; UPDATED k1..4 feasible with1/4/1/1 masks; all other12 of16 cells impossible;0 UNKNOWN. A4 multiplicities6561/1296/81/9.|Eight original empty cells serialize undefined forced sets as[]; new cells use null. No count/feasible-forced/source-normalization discrepancy; historical files unchanged. [Comparison](../results/finite_memory_mask_independent_redteam_20261029/COMPARISON.json).|
+|2026-10-29 /Tier1 /step292 instrument|Fresh counters, certificates, table exporter and physical inverses survive complete controls and semantic corruption.|3,697,908 physical pairs;2,384 exact histograms;32 feasible+32 impossible structural plants plus shifts;80-cell pilot, clean regeneration and15 corruptions.|PASS;134,217,728 main masks explicitly tested plus402,653,184 analytically rejected;750 independent witness-pair replays and8374 full-size legal right assignments.|Original32 structural plants span30 distinct output masks; post-seal supplement passes32 distinct masks/class plus shifts. Deterministic capability only; no family power, Eye fit, readable text or98%+equivalence recovery-gate credit. [Controls](../results/finite_memory_mask_independent_redteam_20261029/CONTROLS.json).|
+
+The independent reconstruction confirms all12 original scientific cells and adds four impossible k7/8 timing cells plus exact A4 right-string counts. The only discrepancy is how empty historical cells serialize undefined forced positions; no readable text or conclusion about actual Eye inputs was produced.
+
+NEXT: Fold this independent audit and its empty-cell metadata clarification into the shared ledger.
+
+<!-- /step304-fold -->
+
+<!-- step304-fold sha256:e8722d9535530fee3300e6ecec7a2dcaa5382dcc221f4d827e79d998f8e737e1 path:notes/pending/step296_IDEAS_ROWS.md -->
+
+### Step 296 handoff
+
+The saved step 283 stream contains 336 authenticated packets in 88 matched trial groups; both counters and supplied-key physical checks completed across all of them, and no run of 13 occurred in lags 1–64. The census is descriptive and confounded by TC8 versus TC16; one packet's historical measurements were exposed before closure, and the first historical comparator required a documented post-seal correction.
+
+| Date / Tier / ID | Question and method | Result | Boundary |
+|---|---|---|---|
+| 2026-10-29 / Tier1 / 296a | Reconstruct saved step 283 lag and run distributions, stage by stage, from authenticated originals. | 96/48/96/96 packets, 8/16/32/32 matched triples; max runs 5/6/7/6 and 0/336 packets with run >=13; 345,072 supplied-key character roundtrips. | Informed descriptive census; preclosure historical-field exposure and source-helper read disclosed. No Eye fit, signal or gate credit. [Report](SPARSE_CHART_SAVED_LAG_CENSUS_20261029.md). |
+| 2026-10-29 / Tier1 / 296b | Compare the closed census to historical saved score and run receipts, and rebuild tables from pair bits. | 63 tables and 176 paired rows independently rebuilt; 320 scored full/deleted packets have zero corrected-comparator mismatches; 16 development TB8/SP0 packets are unscored. | Initial comparator produced 414 false full-vs-deleted mismatches and skipped fraction fields; correction was post-seal. Baseline changes TC16 to TC8 as well as chart. |
+
+<!-- /step304-fold -->
+
+<!-- step304-fold sha256:2b3147a8debfd97488bf8d9a3a89bb15fc55381b9d1d3352096a210295ec843c path:notes/pending/step299_IDEAS_ROWS.md -->
+
+| 2026-10-29 / Tier 1 / step299 | Independent informed rebuild of saved 285 fixed-arm census | 256/256 synthetic packets and 9,216/9,216 pairs replayed; any ≥13 groups TB3/RP16/FA16/SR12 0/18/14/21, mask 0/64 each; all 71 long-run historical witnesses and shared numerical fields agree. | The first reconstruction closed before full planted report-route controls; a corrected exposed continuation reran pilot and full census. Full state matches later within all 71 finite spans, not proof of permanent merger; fixed source, shared definitions and iid reference-interval assumptions limit interpretation. [Report](FIXED_ARM_LONG_RUN_INDEPENDENT_REBUILD_20261029.md). |
+
+The saved synthetic census was independently recounted and reproduced the published long-run and mask results, including all 71 witnesses. A preparation omission was corrected only after the first results and historical comparison were exposed, and finite matching state does not prove permanent merger.
+
+<!-- /step304-fold -->
+
+<!-- step304-fold sha256:446db21fe013f149141fa5666593de3c6ba92fa0cbb4d3b38f0b1382e7d4ac7e path:notes/pending/step300_IDEAS_ROWS.md -->
+
+| 2026-10-29 / Tier 1 / conditional soft-crib premise audit | Conditional repeat-map origins enable an edge by OR, with AND within each origin; closure requires an active path. | Independent reconstruction; 65,536 graph/mask cells, 32 planted carriers, 1,815 schedules and 187,932 retained path certificates; compare sealed inventory to step 293. | PASS for the completed continuation's conditional graph and semantic comparator: all cores, layers and 1,444 predecessor witnesses match. The first attempt exposed predecessor data before its comparator was frozen, so no blind holdout claim. | False enabled premises contaminate closure; graph logic cannot validate Eye assumptions. No decoder or gate credit. |
+
+The reconstructed conditional graphs match the earlier inventory, and all scheduled consequences have paths through enabled edges. A false premise can still produce false consequences; the completed continuation passed its synthetic barrier and replay, while preserving the first attempt's premature comparison chronology.
+
+<!-- /step304-fold -->
+
+<!-- step304-fold sha256:08a4afc3ea2ce8d8ee89fad4e3973ba2cdc909f293db5f8b8cdd5f763baa4e47 path:notes/pending/step301_IDEAS_ROWS.md -->
+
+Step 301 did not complete the independent passage atlas because historical catalogue arrows were displayed before closure, violating the specified withholding condition. A synthetic-only partial probe passed 153,811 sequence-pair checks and 204,912 core/flank checks; no ciphertext cache or historical detailed atlas was loaded.
+
+| Date / Tier / ID | Idea | Test | Result | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier 1 / step301 | Independently reconstruct frozen passage contexts with two mathematical routes. | Direct injection and pairwise kernel synthetic probe, with exhaustive short aligned contexts. | INCOMPLETE / protocol breach; 153,811 pairs and 204,912 context checks agree. | Historical arrows exposed during preparation; no full pipeline pilot, ciphertext read, atlas, comparison, signal or recovery credit. [Report](PASSAGE_CONTEXT_INDEPENDENT_REBUILD_20261029.md). |
+
+<!-- /step304-fold -->
 
 ## Step295 post-rebase handoff fold — October29,2026
 
@@ -11963,3 +12058,96 @@ The Eye’s fixed C6 split was reproduced, but the proposed static-versus-contin
 
 Exact report: notes/STATIC_LABEL_BIAS_20261029.md; receipts: results/static_label_bias_20261029/. No ledger/map build or edits from this side lane.
 Confirmed Hb-m20: corner 174/256, triple 144/256, S2 median 36; Hb-m16: 98/256, 68/256, S2 median 46. Both pass every scalar interval and S2 containment; all six structure counts are 0/256 and JOINT fails.
+
+
+## Step304 post-rebase handoff fold
+
+Updated handoff revisions are preserved beside earlier versions; all original caveats and unrun-stage limits remain. Linked scientific files were not opened.
+
+<!-- step304-rebase-fold sha256:701db87fd0f5fcac8c5217aea839509e06f6ca6366d7033b26d552c6c3c97e65 path:notes/pending/step284_IDEAS_ROWS.md -->
+
+## Step 284 — independent Marathon 18 screen rebuild
+
+Tier 1: Rebuilt 80 synthetic packets/82,160 characters; the saved and independent detectors find 15 RA12 passages in five packets, correcting step 271's prose claim of zero passages in every new arm, although no new arm reaches any of the six floors. The frozen rebuild miscounted noncommutation and its complete historical-schema tables were assembled after comparison access; a separately labelled post-seal label-level recount matches all 80 historical values, and the full access and sequencing limitations are recorded in the [task note](MARATHON18_SCREEN_INDEPENDENT_REBUILD_20261029.md).
+
+<!-- /step304-rebase-fold -->
+
+<!-- step304-rebase-fold sha256:f05109d66a7857e8920c59ece9a7885fc5d2ee940ce52850bb7c7aa5dc826dac path:notes/pending/step301_IDEAS_ROWS.md -->
+
+Step 301 reconstructed 18 fixed passages and 288 requested ciphertext flank rows, matching step 286 in 3,748 mapped checks, with 36 zero core extensions and 363 unique covered endpoint positions. Earlier catalogue-arrow exposure and a historical-schema pilot completed only after cache access mean the run is informed and does not meet the full pre-input barrier.
+
+| Date / Tier / ID | Idea | Test | Result | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier 1 / step301 | Independently reconstruct frozen passage contexts with partial-map and equality-kernel routes. | 153,811 synthetic pairs, 204,912 aligned core/flank checks, 18-row full carrier, closed atlas, separate kernel tables and post-closure historical adapter. | NOTHING / 3,748 mapped checks match; 36 zero core extensions, 35 reset conflicts and one boundary, 363 covered positions. | Informed; historical arrows exposed before closure and full historical-schema adapter tested only after input; validator shares some helpers. No plaintext, key fit or gate credit. [Report](PASSAGE_CONTEXT_INDEPENDENT_REBUILD_20261029.md). |
+
+<!-- /step304-rebase-fold -->
+
+<!-- step304-rebase-fold sha256:87366939316847e0a66fa8da1ee77b12b8eff9898f610b917e089f499cb9355c path:notes/pending/step302_IDEAS_ROWS.md -->
+
+# Step 302 pending handoff
+
+| Tier | Status | Finding |
+|---|---|---|
+| 1 | Informed same-data rebuild; preparation qualifications | Independent 320-row corruption measurement reproduces joint 43/35/21/18/13 of 64 and frozen compared fields; all closures resolved, no edit-policy or certificate discrepancies. |
+
+The 64 supplied synthetic baselines replayed for 65,728 characters; clean regeneration reproduced rows and tables. Selection quota differs from realized damage: median original-witness breakage was 0%, 42.0%, 68.5%, 87.0%, and 96.6%, with 0, 3, 8, and 22 selected witnesses restored at nonzero quotas; pre-main fixture and copy-order limitations are documented in the report.
+
+<!-- /step304-rebase-fold -->
+
+<!-- step304-rebase-fold sha256:e86ef8352cd8e1208b70a963ed3575ad855cfc5303e9eace7e67b678349314f8 path:notes/pending/step303_IDEAS_ROWS.md -->
+
+| 303 fixed-arm independent rebuild | Rebuild step 287's 128 saved synthetic triplets, with independent physical replay, counters, inference and serialized rehearsal. | **PASS**: 384/384 packets, 394,368 characters, zero forward/inverse residuals and doubles; complete rows, four marginals, exact signs/Holm and 4,096 stratified resamples match. FA16/RA12 Holm p 9.67e-13/8.59e-16; fixed-cohort, artificial-source and sign-null qualifications apply. [Report](FIXED_ARM_LATE_SHAPE_INDEPENDENT_REBUILD_20261029.md). |
+
+The saved synthetic cohort independently reproduces the lower late-return E8 shape for both fixed arms, with all historical measurements and resampling summaries matching. The result remains conditional on the source and key law and the sign-test assumptions, and does not resolve the arms' earlier structure failures or recover readable Eye text.
+
+<!-- /step304-rebase-fold -->
+
+<!-- step304-rebase-fold sha256:7757655c02639fe6421770e76a0361128b576a6b1ffb9d74d600ef4e0b3d8618 path:notes/pending/step305_IDEAS_ROWS.md -->
+
+| Step | Tier | Result | Evidence | Next |
+|---|---|---|---|---|
+| 305 | 1 | INCOMPLETE: independent LF4 instrument and preliminary matched pilot; no main or replication verdict | [LF4 partial report](LF4_INDEPENDENT_REPLICATION_20261029.md) | Finish all frozen pre-main controls, then use fresh IDs for the binding replication. |
+
+Independent synthetic LF4 encoders agreed and the preliminary eight-group pilot showed seven E8 decreases against one increase, with no ties. The full validation, matched nulls and 64-group replication remain unfinished, so these observations cannot establish replication.
+
+<!-- /step304-rebase-fold -->
+
+<!-- step304-rebase-fold sha256:22b8ed326f1c05921ee058258bb7283aede51d59e13aebce62cf8e6825e8f5a9 path:notes/pending/step307_IDEAS_ROWS.md -->
+
+| Step 307 | Tier 1 | Marathon 19 saved-packet shape census | STOPPED: pre-seal schema inspection exposed historical detector-array lengths; authenticated identity inventory only, no census or independent claim. |
+
+The saved files authenticate as 544 original synthetic packets and 352 separate null controls, with stage and arm coverage recorded. A pre-seal exposure broke the requested blinding rule, so no new lag, floor, run, physical-replay, or historical-comparison results were produced.
+
+<!-- /step304-rebase-fold -->
+
+<!-- step304-rebase-fold sha256:77130f75fd3c63e49199b8180eeb0febc1747305efa6edd9e53f3bb23da7bf28 path:notes/pending/step308_IDEAS_ROWS.md -->
+
+| Tier | Idea / result | Evidence | Status |
+| --- | --- | --- | --- |
+| 1 | Guarded LF4 versus direct-reader known-text cycle3 CNF | N4/A2: 600 legal keys, 14 selected full fiber projections and empty fibers; both N8 unknown-key pilots valid. Main stopped after a pre-freeze rehearsal omission. | Incomplete; no main comparison or gate credit. |
+
+The guarded LF4 and direct readers both passed small synthetic correspondence checks and produced valid unknown-key pilot witnesses. The eight-pair benchmark has no valid result because a reporting rehearsal was missed before freeze; a fresh cohort and complete pre-freeze rehearsal are required.
+
+<!-- /step304-rebase-fold -->
+
+<!-- step304-rebase-fold sha256:29af9a9946cc8702069c242efdc1cd23706592e1828e2d071186787c67732d74 path:notes/pending/step310_IDEAS_ROWS.md -->
+
+| Step | Tier | Finding | Evidence and limitation |
+| --- | --- | --- | --- |
+| 310 | 1 | Independent TB3 structure-onset rebuild remains incomplete before production. | Input pins matched; eight TB3 replay rehearsals and 64 strong-effect score fixtures ran, but graph certificates and the full serialized route were not independently validated and no census or historical comparison was run. |
+
+The independent rebuild has not yet checked whether the historical association numbers reproduce. Its strong-effect score pilot worked, but that does not establish physical-family power or equivalence.
+
+<!-- /step304-rebase-fold -->
+
+<!-- step304-rebase-fold sha256:7ae7bfee33b35339d2de6e5a76ecd7dec835deb7cb7a8edef6aec0452119743a path:notes/pending/step311_IDEAS_ROWS.md -->
+
+# Step 311 pending IDEAS rows
+
+| Tier | Candidate | Result | Boundary |
+|---|---|---|---|
+| 1 | Independent step258 atlas rebuild | INCOMPLETE developmental checkpoint: authenticated 32-group/192-packet main inputs; 48 pilot packets had zero physical replay residuals and doubles over 49,296 characters. | Structure/certificate detector, complete fixtures, production gate, main analysis and comparison remain unimplemented; no scientific replication or signal claim. |
+
+The saved cohort and completion documents matched their published byte pins, and a new physical replay reproduced all pilot packets. The full independent study did not run, so the historical paired contrasts and six structure floors remain unverified by this work.
+
+<!-- /step304-rebase-fold -->

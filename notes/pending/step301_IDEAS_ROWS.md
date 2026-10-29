@@ -1,5 +1,0 @@
-Step 301 reconstructed 18 fixed passages and 288 requested ciphertext flank rows, matching step 286 in 3,748 mapped checks, with 36 zero core extensions and 363 unique covered endpoint positions. Earlier catalogue-arrow exposure and a historical-schema pilot completed only after cache access mean the run is informed and does not meet the full pre-input barrier.
-
-| Date / Tier / ID | Idea | Test | Result | Limits |
-| --- | --- | --- | --- | --- |
-| 2026-10-29 / Tier 1 / step301 | Independently reconstruct frozen passage contexts with partial-map and equality-kernel routes. | 153,811 synthetic pairs, 204,912 aligned core/flank checks, 18-row full carrier, closed atlas, separate kernel tables and post-closure historical adapter. | NOTHING / 3,748 mapped checks match; 36 zero core extensions, 35 reset conflicts and one boundary, 363 covered positions. | Informed; historical arrows exposed before closure and full historical-schema adapter tested only after input; validator shares some helpers. No plaintext, key fit or gate credit. [Report](../PASSAGE_CONTEXT_INDEPENDENT_REBUILD_20261029.md). |

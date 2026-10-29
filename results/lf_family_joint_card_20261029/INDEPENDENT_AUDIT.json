@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "counts": {
+    "arithmetic_packets": 1504,
+    "support_packets": 816,
+    "four_tick_support_replays": 52224
+  },
+  "canonical_vs_older_card_all": true,
+  "exact_rational_b_C6_all": true,
+  "inverse_location_support_all": true,
+  "clean_replays": [
+    {
+      "stage": "development",
+      "packets": 352,
+      "packet_sha256": "559645cc19274b35239bee85efa8203b1609f6108b3a93b58d8ebe3057f517df",
+      "score_sha256": "f2cfce983fbc05d0e96011c6a92318ff41dc3b0d03c6e1ea4a08236175bf1633",
+      "byte_identical": true
+    },
+    {
+      "stage": "calibration",
+      "packets": 128,
+      "packet_sha256": "f8b426ab41194fbcd136cfcc2e9fc2ec6674b76ded83813eef4a396b564956b4",
+      "score_sha256": "6fe1be5dc0acbbca6e9f94b06a926af918e183f1ce54389382f86dc7e58c7104",
+      "byte_identical": true
+    },
+    {
+      "stage": "main",
+      "packets": 1024,
+      "packet_sha256": "1b948117db9c076463287c7f39e9772791aedeafd18d3d5fcdd5407d95e32edb",
+      "score_sha256": "7e10e48b3c992712c79fae5618fcf892a5c889b32c59761732a0aa4116734836",
+      "byte_identical": true
+    }
+  ],
+  "post_seal": true
+}

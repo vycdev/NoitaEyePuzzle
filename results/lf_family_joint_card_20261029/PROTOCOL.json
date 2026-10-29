@@ -1,0 +1,69 @@
+{
+  "namespace": 304000000,
+  "source": "295 frozen 271 A+BE3; nine pinned public books, opening tree; source EDIT_NAMESPACE271000000, fresh source/key trial IDs304*",
+  "arms": [
+    "LF2",
+    "LF3",
+    "LF4",
+    "LF5",
+    "LF6",
+    "LF4A",
+    "LF4B",
+    "LF4TC16",
+    "LF4TC1"
+  ],
+  "coefficients": {
+    "LFk": "history k-1 coefficients all+1; current-1; pad history with zeros",
+    "LF4A": [
+      1,
+      1,
+      -1,
+      -1
+    ],
+    "LF4B": [
+      1,
+      -1,
+      1,
+      -1
+    ]
+  },
+  "cores": {
+    "default": "295 TC8",
+    "LF4TC16": "frozen base TC16",
+    "LF4TC1": "first transposition of each sampled TC8 tape, same S; temporary no-double guard"
+  },
+  "development": {
+    "n": 16,
+    "start": 304100000,
+    "eligible": "each six floors>=ceil(.1*16)=2 and zero doubles",
+    "selection": "at most2 eligible arms descending number of canonical six scalars plus four155 marginals containing Eye in nearest-rank central95; tie order LF4,LF3,LF2,LF5,LF6,LF4A,LF4B,LF4TC16,LF4TC1",
+    "support_diagnostic": "64 iid uniform unequal four-tick pairs per key, matched across arms; bound check TC1<=16; descriptive only, never selection input"
+  },
+  "calibration": {
+    "n": 32,
+    "start": 304150000,
+    "sign_floor": "ties are exact rational E8 ties; require Holm worst floor at actual32 nonzeros <.01",
+    "coverage_plant": "fixed b offset: outside = calibration K0 b+10000, shifted = same b; compare published b target;2048 balanced whole-group bootstrap resamples; detect iff endpoint changes false->true; lower one-sided exact95 power>=.8 and actual calibration endpoint crosses",
+    "scope": "strong measurement control, not realizable cipher or power for small/noisy mechanisms"
+  },
+  "main": {
+    "n": 128,
+    "en": 64,
+    "fi": 64,
+    "start": 304200000,
+    "alpha": 0.01,
+    "primary": "one-sided exact paired sign test K0 E8 minus arm E8, remove exact zero ties, Holm over advanced arms",
+    "coverage": "number of six canonical scalars + four155 marginals containing published Eye in central empirical nearest-rank95",
+    "corner": "canonical triple AND E8<=.227 AND S2<=66 AND b>=110.904; triple includes C6>=32.5091324",
+    "intervals": "Clopper-Pearson two-sided95 for packet fractions; one-sided exact95 rare-event upper bounds",
+    "descriptive": [
+      "13-run across 36 pairs within postfork64",
+      "exact E1/W1 24=4!=4=4!=13= at positions1..49",
+      "E1/W1 Delta support after0,24,25,28,29,32,33,36,37,39,40,49 inputs"
+    ]
+  },
+  "null": "295 block-preserving matched null per development/main original; common block label permutation, exact body histograms/openings/forks/no doubles,2048 feasible proposals, independently shuffled residual positions; no mixing claim",
+  "verdict": "JOINT iff Holm E8 p<.01 AND all10 coverage items; E8-ONLY iff Holm passes without all10; NONE otherwise. Floors also reported in main; no new acceptance threshold.",
+  "no_eye_fit": true,
+  "no_gate_credit": true
+}
