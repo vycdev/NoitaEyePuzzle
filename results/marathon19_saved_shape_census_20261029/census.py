@@ -124,3 +124,58 @@ def verify(q):
 def main():
  print(tests())
 if __name__=='__main__':main()
+
+def scalar_extra(S,H):
+ def f(seq,alphabet):
+  c=collections.Counter(seq);n=sum(c.values());return float(Fraction(alphabet*sum(v*v for v in c.values())-n*n,n)) if n else None
+ opened=[set(range(n)) for n in OPEN];both=[v.copy() for v in opened]
+ for h in H:
+  both[h['i']].update(range(h['start'],h['end']));both[h['j']].update(range(h['other_start'],h['other_end']))
+ def labels(mask):return (a for i,s in enumerate(S) for p,a in enumerate(s) if p not in mask[i])
+ def adjacent(mask):return ((s[p],s[p+1]) for i,s in enumerate(S) for p in range(len(s)-1) if p not in mask[i] and p+1 not in mask[i])
+ body=[collections.Counter(s[n:]) for s,n in zip(S,OPEN)]
+ def ranks(v):
+  order=sorted(range(len(v)),key=lambda i:v[i]);out=[0]*len(v);p=0
+  while p<len(v):
+   end=p+1
+   while end<len(v) and v[order[end]]==v[order[p]]:end+=1
+   for idx in order[p:end]:out[idx]=(p+end-1)/2
+   p=end
+  return out
+ e=ranks([sum(body[i][a] for i in range(0,9,2)) for a in range(83)]);w=ranks([sum(body[i][a] for i in range(1,9,2)) for a in range(83)]);mean=41;den=math.sqrt(sum((v-mean)**2 for v in e)*sum((v-mean)**2 for v in w))
+ return dict(flatness=f(itertools.chain.from_iterable(S),83),bc=f(labels(both),83),T_b=f(adjacent(opened),6806),T_bc=f(adjacent(both),6806),EW_b=sum((x-mean)*(y-mean) for x,y in zip(e,w))/den if den else None,doubles=sum(a==b for s in S for a,b in zip(s,s[1:])))
+def extra_stats(z):
+ c=z['bins'];o=z['bin_opportunities'];s=z['S2'];w=[o[0]*14/31,*o[1:4]]
+ d=max(0,132*sum(c[i]/s*math.log((c[i]/s)/(w[i]/sum(w))) for i in range(4) if c[i])) if s else 1000000.
+ return {'D66':d,'returns64':sum(z['lag_counts']),'run13':z['run_atleast13']>0}
+def score(q,H):
+ verify(q);pr=pairs(q['S']);z=summarize(pr);h,o,r=streaming(q['S']);assert (z['lag_counts'],z['opportunities'],z['run_hist'])==(h,o,r)
+ z.update(extra_stats(z));z['dropped']=summarize([p for p in pr if (p['i'],p['j'])!=(0,1)]);z['dropped'].update(extra_stats(z['dropped']));z['d24']=summarize([p for p in pr if p['d']==24]);z['pairs']=pr
+ z.update(scalars(q['S']));z.update(scalar_extra(q['S'],H));z['floor']=floors(q['S'],H);z['mask_template']=[q['S'][0][i]==q['S'][1][i] for i in range(49)]==[1]*24+[0]*4+[1]*4+[0]*4+[1]*13
+ z['identity']={k:q[k] for k in ('stage','id','trial','language','book','source_hash','key_hash','base_key_hash')};return z
+
+def audit_identity(records,expected):
+ ids=[(z['identity']['stage'],z['identity']['id'],z['identity']['trial']) for z in records]
+ assert len(ids)==len(set(ids)) and set(ids)==set(expected),'record identity mismatch'
+ for z in records:
+  i=z['identity'];assert i['language']==('en' if i['trial']%9<3 else 'fi');assert i['book']['language']==i['language']
+  pr=z['pairs'];assert len(pr)==36 and [(x['i'],x['j']) for x in pr]==list(itertools.combinations(range(9),2));expected_score=summarize(pr)
+  for k,v in expected_score.items():assert z[k]==v,('semantic corruption',i,k)
+  for key,pp in [('dropped',[p for p in pr if (p['i'],p['j'])!=(0,1)]),('d24',[p for p in pr if p['d']==24])]:
+   for k,v in summarize(pp).items():assert z[key][k]==v,('semantic corruption',i,key,k)
+ return True
+
+def summarize_groups(records,expected):
+ from scipy.stats import beta
+ audit_identity(records,expected);out={};group=collections.defaultdict(list)
+ for z in records:group[(z['identity']['stage'],z['identity']['id'],z['identity']['language'])].append(z)
+ def dist(v):
+  a=sorted(x for x in v if isinstance(x,(int,float)) and math.isfinite(x));n=len(a)
+  return {'n':n,'missing_or_infinite':len(v)-n,'median':statistics.median(a) if n else None,'central95':[a[max(0,math.ceil(.025*n)-1)],a[math.ceil(.975*n)-1]] if n else None}
+ def interval(k,n):return [float(beta.ppf(.025,k,n-k+1)) if k else 0.,float(beta.ppf(.975,k+1,n-k)) if k<n else 1.]
+ for (stage,arm,lang),rr in sorted(group.items()):
+  n=len(rr);floorsum={k:sum(z['floor']['hits'][k] for z in rr) for k in NAMES};events={k:sum(test(z) for z in rr) for k,test in {'six_joint':lambda z:z['floor']['joint'],'atleast13':lambda z:z['run_atleast13']>0,'exact13':lambda z:z['run_exact13']>0,'mask':lambda z:z['mask_template']}.items()}
+  bins=[sum(z['bins'][i] for z in rr) for i in range(5)];op=[sum(z['bin_opportunities'][i] for z in rr) for i in range(5)];lag=[sum(z['lag_counts'][i] for z in rr) for i in range(64)];lop=[sum(z['opportunities'][i] for z in rr) for i in range(64)];hist=collections.Counter()
+  for z in rr:hist.update({int(k):v for k,v in z['run_hist'].items()})
+  out['/'.join((stage,arm,lang))]={'n':n,'floor_hits':floorsum,'events':{k:{'count':v,'n':n,'conditional_binomial_95':interval(v,n)} for k,v in events.items()},'max_run':max(z['Lmax'] for z in rr),'run_hist':dict(sorted(hist.items())),'lag_counts':lag,'lag_opportunities':lop,'bins':bins,'bin_opportunities':op,'pooled_occupancy':[x/y if y else None for x,y in zip(bins,op)],'pooled_E8':sum(bins[:2])/sum(bins[:4]) if sum(bins[:4]) else None,'packet_distributions':{key:dist([z[key] for z in rr]) for key in ('S2','E8','b','C6','Lmax','N4','N8','RF')},'marginal_distributions':[dist([z['marginals'][i] for z in rr]) for i in range(4)]}
+ return out
