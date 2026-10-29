@@ -1,3 +1,23 @@
+On October 29, 2026, we measured whether the Eye messages return to shared symbols a few positions away from their first differences.
+The shifted return counts were ordinary across all nine requested comparison groups, while the same-position returns arrived later than in those groups.
+A small artificial shift test passed its detection check, but the fixed Eye rule kept the larger experiment closed.
+Every new artificial message decoded correctly, independent counts agreed, and no readable Eye text appeared.
+The next useful test is to delay the start of shared continuations on artificial messages and compare their return timing.
+
+## Shifted return profile — October 29, 2026
+
+Owner/orchestrator step103/lane1, Tier1. [Report](SHIFTED_RETURNS_20261029.md); [frozen protocol](../results/shifted_returns_20261029/PROTOCOL.json). One authorized Eye read computes only the frozen deterministic return profile, with independent recount; no key/plaintext fit or recovery credit.
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier1 / SR-identity | Off-diagonal profile must reproduce unchanged step90 on its diagonal. | Freeze before Eye/new plants; authenticate10saved files; all3456saved identities. | NOTHING / PASS: Eye66/1152,drop48/1120;3456exact saved S2 checks. | Sole Eye read; no fit or recovery credit. |
+| 2026-10-29 / Tier1 / SR-shifts | Missing same-position returns may be displaced by1–6letters. | FrozenN6/N3/max against9armA,2armB,2step96,C3-16cohorts. | NOTHING / NO SHIFT: Eye149/88/max24at+1; all9A N6/N3 central95contain; no small-offset column above all plants. | 14cohorts/3456packets; finite source/key priors; no universal indel exclusion. |
+| 2026-10-29 / Tier1 / SR-timing | A divergence kick would concentrate returns in lags1–8. | Frozen diagonal bins1–4/5–8/9–16/17–32,secondary33–64. | UNCLEAR / Eye4/11/17/34,secondary17; early15/66=.227273 below all9A medians/central95. | Descriptive only; opposite early-kick direction, no independent cipher SIGNAL. |
+| 2026-10-29 / Tier1 / SR-pilot | Frozen indel wrapper increases shifted returns at m8. | 64fresh,32EN32FI,9books; one-sided MW versus savedA0n192. | NOTHING / powerPASS p=.00516591873; N6median167.5vs155;0/64corners,0/64triple; Eyegateclosed,mainNOT_RUN. | 9156tree rejections/9220plans; accepted law strongly structure-conditioned. |
+| 2026-10-29 / Tier1 / SR-validation | The shifted statistic and supplied-key plants independently reproduce. | 20saved+Eye independent64×13counts;64physicalroundtrips and profiles;16same-seed replays. | NOTHING / PASS65728freshchars,0doubles;16exactbyte replays; historical pins preserved. | No readable Eye text,keyfit,SIGNAL,Tier2 or owner-gate credit. |
+
+NEXT: Test delayed onset of aligned shared continuations on fresh m8 synthetic plants against the frozen return-lag profile.
+
 On October 29, 2026, we tested whether shared text placed away from the first differences could reproduce the Eye messages' uneven symbol counts without adding many early returns.
 None of the three fixed changes passed the small trial, so the required stopping rule prevented a larger experiment.
 The saved comparison confirmed that a common continuation can retain shared symbol imbalances even after all deliberately inserted copies are removed.
@@ -8907,3 +8927,21 @@ We generated 24 ideas from six new personas and ran 12 distinct bounded screens,
 Limits: common-label permutations retain every known equality/isomorph; S1 uses an exploratory target-selected block-conditioned null with its original and corrected receipts preserved. Exact source/grammar negatives are narrow, not cipher-family exclusions. Unknown-key fits/gate credit 0; no SIGNAL/Tier 2.
 
 NEXT: Screen a supplied-key Finnish mora-token encoder on fresh simulations against the frozen opening and isomorph controls; no Eye key fitting.
+
+
+## Integrated late lane handoffs for step103
+
+The Eye totals reproduce exactly, and E1/W1/E2 carries the largest descriptive S2 and C6 shares. The binding pilot falsely localises8/16 controls despite7/8 positive naming successes, so the reading is too weak to tell and main Eye comparisons were stopped.
+
+| ID | Tier | Idea/test | Result | Verdict | Receipt |
+| --- | --- | --- | --- | --- | --- |
+| 102a | 1 | Mechanically frozen message/cluster cuts and authorized total reconciliation | b110.9041095890411, C632.50913242009129, S266/1152; drop only E1/W1 pair48/1120; all pass | arithmetic PASS, no SIGNAL | [Eye cuts](../results/corner_localisation_20261029/EYE_CUTS.json) |
+| 102b | 1 | Authenticate and rescore saved finite-m/fresh/C3 plants | 3,840 packets,15 separate cohorts,60/60 exact oracle checks; all cuts computed, no new base plants | PASS controls | [Oracles](../results/corner_localisation_20261029/ORACLES.json) |
+| 102c | 1 | Does existential LOCALISED survive selection of corner-like pseudo-Eyes? | 8/16 false positives versus allowed≤2/16 | FAIL; too weak to tell | [Pilot](../results/corner_localisation_20261029/PILOT.json) |
+| 102d | 1 | Shuffled sibling-tail positive controls name injected target/cluster | 7/8 naming successes versus required≥6/8; all8 C6 increases,6/8 full LOCALISED decisions | positive control PASS; does not override102c | [Pilot](../results/corner_localisation_20261029/PILOT.json) |
+| 102e | 1 | Is Eye corner local or global? | E1/W1/E2 shares29.5/66 returns and20.342465753/32.509132420 C6; main counts/ranks withheld by binding stop | UNKNOWN, neither interpretation promoted | [Report](CORNER_LOCALISATION_20261029.md) |
+| 102f | 1 | Fresh direct arithmetic and pin audit | 16 saved plants+cached Eye,14 definitions each, max error3.87245790989e-13; exact S2; frozen pins unchanged | PASS | [Validation](../results/corner_localisation_20261029/VALIDATION.json) |
+
+Implementation correction: the frozen diagnostic prefix field was overwritten by a cohort string; derive it from the unchanged frozen opening matrix using a separately pinned driver. Original protocol/code, statistical definitions, seeds, selection and all existing scores remain unchanged; replayed selection is byte-identical.
+
+NEXT: Calibrate the full cut-localisation rule on saved, corner-selected pseudo-Eyes to control existential false positives before another Eye comparison.

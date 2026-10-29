@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "map_builder": {
+    "command": "/Users/vycdev/eyeloop/venv/bin/python scripts/build_research_map.py",
+    "nodes": 229,
+    "routes": 7,
+    "scoped_exclusions": 67
+  },
+  "map_tests": {
+    "command": "node tests/test_research_map.cjs",
+    "pass_count": 11,
+    "fail_count": 0
+  },
+  "research_validation": "VALIDATION.json and AUDIT.json PASS",
+  "artifact_budget": "PASS; final staged metadata check follows provenance sealing",
+  "git_diff_check": "PASS",
+  "handoff": "step102:6 rows integrated;step101 absent",
+  "checks_after_last_ledger_edit": true
+}
