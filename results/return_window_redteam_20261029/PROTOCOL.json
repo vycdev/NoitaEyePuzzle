@@ -1,0 +1,16 @@
+{
+  "start_utc": "2026-10-29T13:50:48Z",
+  "freeze_utc": "2026-10-29T13:51:37.674083+00:00",
+  "cap_seconds": 9000,
+  "scorer_sha256": "79582ec5bdd3ace11ef936544ac095ad0d78533b4b0c4feca5339573bffabe7c",
+  "allowlist": "Only step98 main_m8/m12/m16/m20 and step92/94 main_packets and main_scores authenticated against their manifests; published framing and Eye scalar constants, no raw Eye input.",
+  "definition": "36 unordered pairs, nonempty exact prefix and mismatch d; compare d+1..d+W inclusive, limited by shorter body; W=16,32,64 only. Eye thresholds 32,66,83.",
+  "primary": "step98 first 32 EN and first 32 FI in file order per m8/m20 calibration; one-sided asymptotic tie/continuity MW p<.01, AUC>=.75 and m8 median greater; main all 256 per m.",
+  "decisions": "STABLE if all primary new windows corners <=5 and S32 replicates; SENSITIVE if any new cell corner>=13, triple>=5 and Eye inside central95; MIXED otherwise.",
+  "b_C6": "step93 mask and exact published b=110.9041095890411 C6=32.50913242009129; per-message counts cross covariance.",
+  "ranks": "inclusive add-one lower/upper; central95 inverse ECDF ranks ceil(.025n), ceil(.975n).",
+  "boundary_namespace": 111000000,
+  "no_randomness": "Boundary controls deterministic; no synthetic generation or new encoder.",
+  "correction_before_pilot_scores": "Literal first 64 are 22 EN / 42 FI; select first 32 of each language in file order to satisfy balanced preselection. No pilot scores observed. Refreeze scorer and protocol.",
+  "refreeze_utc": "2026-10-29T13:51:59.000274+00:00"
+}
