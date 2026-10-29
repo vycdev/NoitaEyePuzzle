@@ -1,0 +1,214 @@
+{
+  "task": "step98 lane2 independent finite-m red-team",
+  "start_utc": "2026-10-29T11:42:30+00:00",
+  "freeze_utc": "2026-10-29T11:44:40.260399+00:00",
+  "cap_awake_seconds": 10800,
+  "clock": "Maximum UTC elapsed and monotonic elapsed plus setup; Mac owner-declared never sleeps; before and after each stage and cell. Delivery within cap.",
+  "independence": "All primary source/key/encoder/decoder/scorers freshly written in Python; no import/copy of step82-97 scripts. Written notes/protocols and step76 SAMPLER.diff read for specifications. Only diagnosis after PARTIAL/DISCREPANT may import old code.",
+  "namespace": {
+    "validation": 98000000,
+    "pilot": 98010000,
+    "main": 98100000,
+    "diagnostic": 98200000
+  },
+  "framing": {
+    "names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "pair_prefixes": [
+      24,
+      24,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      24,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      9,
+      9,
+      9,
+      5,
+      5,
+      5,
+      20,
+      20,
+      20
+    ],
+    "reset": "Common fresh deck before c1 each message; all body events ordinary inputs; total1027"
+  },
+  "opening_mask": [
+    24,
+    24,
+    24,
+    5,
+    9,
+    5,
+    20,
+    20,
+    20
+  ],
+  "scorers": {
+    "b": "After trimming each opening prefix, integer numerator (83*sum counts squared-N squared)/N; N876. First fork retained.",
+    "flatness": "Same over all1027 body labels.",
+    "T_b": "Ordered adjacent retained pairs within each trimmed body; uniform83*82 offdiagonal bins; no body bridging; (6806*sum counts squared-n squared)/n. No diagonal count accepted.",
+    "S2": "All i<j with nonempty LCP d shorter than both bodies; compare positions d+1 through min(d+32,n-1) inclusive. Pool integer matches/opportunities. drop removes pair0,1 only."
+  },
+  "eye": {
+    "path": "data/derived/messages.json",
+    "authorization": "Stage1 deterministic recount b,S2,drop only. Use published scalars for Tb7116.508650519031 and flatness155.4469328140214 later. No further Eye access.",
+    "schema_inspection": "One schema-only raw read during Stage1 preparation, no body values displayed or scored; recount reads again. c0 excluded exactly once."
+  },
+  "key_choices": {
+    "S": "Uniform83-cycle via shuffled cyclic ordering.",
+    "read_bank": "Uniform independent set of size alphabet on S cycle; uniform positive gaps>=2 via stars-and-bars plus uniform root, then random assignment to letters. S(R) disjoint R.",
+    "D": "Independent uniform permutation of83 reset for each body.",
+    "finite": "Per-letter product m uniform distinct-endpoint transpositions on83; overlaps/cancellation allowed. Redraw entire letter product until r_b not in S(T_b(R));10000-attempt cap. T built by swapping images (right composition), U=S[T]. Emit D[r_b], then D=D[U_b].",
+    "full": "Historical full prior: independent uniform U_b conditional U_b(0)=r_b with ordered distinct nonzero r_b; D uniform. Emit D[r_b], then D=D[U_b]. Equivalent to update-before-slot0. Separate from finite limiting claim.",
+    "rng": "Python random.Random stable integer seeds: source=(98_000_000,stage,trial) via SHA256 canonical stream name; key additionally law. PRNG intentionally independent of old lineage. No seed replay equivalence claim."
+  },
+  "source_choices": {
+    "books": [
+      {
+        "language": "en",
+        "book": 1400,
+        "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+        "bytes": 1058204,
+        "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+      },
+      {
+        "language": "en",
+        "book": 1342,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+        "bytes": 772386,
+        "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+      },
+      {
+        "language": "en",
+        "book": 5186,
+        "path": "data/reference_texts/kalevala_english_pg5186.txt",
+        "bytes": 870311,
+        "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+      },
+      {
+        "language": "fi",
+        "book": 11940,
+        "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+        "bytes": 691477,
+        "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+      },
+      {
+        "language": "fi",
+        "book": 13691,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+        "bytes": 878149,
+        "sha256": "0183ad86ab8b1c45547c3faff7b73892886b57d5f19613ff530803bb068c6bdf"
+      },
+      {
+        "language": "fi",
+        "book": 13920,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+        "bytes": 937043,
+        "sha256": "8c9bf20b2c61f6928b98273422e93bd3e3f7363ad7e0d76e867feb61195c8888"
+      },
+      {
+        "language": "fi",
+        "book": 36190,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt",
+        "bytes": 598274,
+        "sha256": "868485857fa444782287c0f5aa1de826f8f35cc4e007d6c3e3ff8eca51aaa3a9"
+      },
+      {
+        "language": "fi",
+        "book": 7000,
+        "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+        "bytes": 658382,
+        "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+      },
+      {
+        "language": "fi",
+        "book": 45046,
+        "path": "data/raw/gutenberg_45046_finnish.txt",
+        "bytes": 539923,
+        "sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2"
+      }
+    ],
+    "root": "/Users/vycdev/code/NoitaEyePuzzle (read-only)",
+    "normalization": "Decode UTF8, strip between first Gutenberg START line end and last END line start where present, uppercase, replace characters outside ABCDEFGHIJKLMNOPQRSTUVWXYZ plus SPACE (EN), or ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ plus SPACE (FI), with SPACE; collapse whitespace; trim. Use uniform contiguous base window max136, no motif copies.",
+    "alphabet": "EN ABCDEFGHIJKLMNOPQRSTUVWXYZ plus trailing SPACE; FI ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ plus trailing SPACE.",
+    "base": "Uniform contiguous136-symbol window. Independently12% substitutions to uniformly different symbol in each body.",
+    "tree": "Chronological parent/child equivalence classes from36 LCPs. Child shared nodes use common base; at each split first child keeps common base, siblings choose uniformly among unused letters. Singleton nonfork coordinates retain independent substitutions. At a split singleton child receives forced fork symbol. This explicitly follows step91 written tree specification.",
+    "copies": "Draw original motif length uniform24..40 inclusive, motif source contiguous uniform over offsets0..len-originalL-1; actual L=min(originalL,30). Optional independent .6 per body, at OPEN+1+uniform(0..length-OPEN-originalL-1). Bodies1/2 optional draws consumed but events discarded. Other optional events emitted first. Four forced copies in bodies1,2 at lags30,35, start uniform OPEN+1..length-L-lag inclusive; inserted after optional events. Same tokens in all copies, preserve protected fork. No source filtering/resampling."
+  },
+  "allocation": "Increasing trial IDs with trial%9 book. Select n/2 EN and n/2 FI without replacement from increasing IDs; books0..2 EN,3..8 FI; source paired across laws. Validation32 total roundrobin8per m8/m12/m20/full. Pilot64per m8,m20,full; main256each m8,m12,m16,m20. Pilot excluded main.",
+  "gates": {
+    "scorer": "b absolute error<1e-9, S2=66/1152,drop48/1120; >=64 saved armA packets (all eligible if available) fresh b/S2 exactly equal stored. Any difference stop and diagnose.",
+    "encoder": "32 supplied-key exact roundtrips, labels0..82, no doubles,36opening relationships and lengths exact; fix implementation or stop.",
+    "pilot": "One-sided scipy Mann-Whitney asymptotic tie/continuity corrected p<.01 for S2(m8>m20) AND b(full<m8). Otherwise stop too weak to tell."
+  },
+  "main_statistics": "Median average middle2; central95 inverse ECDF ranks ceil(.025n),ceil(.975n); saved IQR ranks ceil(.25n),ceil(.75n); inclusive containment. b tail>=110.9041095890411; corner b>=that AND S2<=66; exact two-sided Clopper-Pearson95. Spearman tied ranks b,S2. Inclusive lower/upper add-one Eye ranks for flatness,Tb. KS two-sided exact vs saved (discrete ties conservative); median differences fresh-old. m16 saved pooled512, others256.",
+  "reading": {
+    "REPLICATED": "Every main cell corner<=5/256 AND each fresh b and S2 median inside saved same-m IQR inclusive.",
+    "DISCREPANT": "Any cell corner>=13/256 OR any fresh b or S2 median outside saved same-m central95 inclusive.",
+    "PARTIAL": "All other complete outcomes. DISCREPANT takes precedence. No structure items/closures/C6/action-shape measurements."
+  },
+  "diagnosis": "If PARTIAL/DISCREPANT, first fresh packets with old scorer; then old source/key on64 diagnostic trials where possible, cross-encode same plaintext/key components. Source versus encoder attribution by exact shared-input ciphertext comparison and summaries; no tuning/regrading fresh main.",
+  "owned": [
+    "scripts/finite_m_redteam_20261029*.py",
+    "results/finite_m_redteam_20261029/",
+    "notes/FINITE_M_REDTEAM_20261029.md",
+    "notes/pending/step98_IDEAS_ROWS.md"
+  ],
+  "input_allowlist": [
+    "AGENTS.md",
+    "specified notes and their protocols",
+    "results/mixing_dial_confirmation_20261029/SAMPLER.diff",
+    "results/marathon8b_20261029/FINGERPRINT_CARD_V2.json",
+    "results/finite_m_card_s2_20261029/generated/main_packets.jsonl",
+    "results/finite_m_card_s2_20261029/generated/main_scores.jsonl",
+    "results/finite_m_refine_20261029/generated/main_packets.jsonl",
+    "results/finite_m_refine_20261029/generated/main_scores.jsonl",
+    "their committed manifests",
+    "results/b_s2_source_sweep_20261029/ARM_A_CORNER.json",
+    "nine exact pinned public book paths under read-only lane1",
+    "data/derived/messages.json Stage1 only"
+  ],
+  "safety": "No scratch, private/historical plaintext answer, Eye fit/decode, game/saves/login/contact/external post/process intervention/settings/power logs. All writes/caches/temp local. One process, numerical threads1, no subagents. No shared ledgers/maps edited."
+}

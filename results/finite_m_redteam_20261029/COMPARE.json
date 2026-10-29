@@ -1,0 +1,170 @@
+{
+  "reading": "REPLICATED",
+  "cells": {
+    "m8": {
+      "b": {
+        "saved": {
+          "n": 256,
+          "median": 90.81735159817352,
+          "central95": [
+            67.6986301369863,
+            136.486301369863
+          ],
+          "IQR": [
+            81.15296803652969,
+            101.42922374429224
+          ]
+        },
+        "KS_D": 0.09765625,
+        "KS_p": 0.17412178160634015,
+        "median_shift": 1.8949771689497652,
+        "fresh_median_in_saved_IQR": true,
+        "fresh_median_in_saved_central95": true
+      },
+      "S2": {
+        "saved": {
+          "n": 256,
+          "median": 230.0,
+          "central95": [
+            136,
+            340
+          ],
+          "IQR": [
+            199,
+            270
+          ]
+        },
+        "KS_D": 0.17578125,
+        "KS_p": 0.0007154601818438658,
+        "median_shift": 26.5,
+        "fresh_median_in_saved_IQR": true,
+        "fresh_median_in_saved_central95": true
+      }
+    },
+    "m12": {
+      "b": {
+        "saved": {
+          "n": 256,
+          "median": 85.60616438356165,
+          "central95": [
+            63.90867579908676,
+            117.72602739726027
+          ],
+          "IQR": [
+            76.60502283105023,
+            95.74429223744292
+          ]
+        },
+        "KS_D": 0.0625,
+        "KS_p": 0.7004202132651851,
+        "median_shift": 1.6107305936073004,
+        "fresh_median_in_saved_IQR": true,
+        "fresh_median_in_saved_central95": true
+      },
+      "S2": {
+        "saved": {
+          "n": 256,
+          "median": 152.5,
+          "central95": [
+            87,
+            226
+          ],
+          "IQR": [
+            124,
+            178
+          ]
+        },
+        "KS_D": 0.18359375,
+        "KS_p": 0.00034644767182783116,
+        "median_shift": 15.5,
+        "fresh_median_in_saved_IQR": true,
+        "fresh_median_in_saved_central95": true
+      }
+    },
+    "m16": {
+      "b": {
+        "saved": {
+          "n": 512,
+          "median": 82.85844748858447,
+          "central95": [
+            59.17123287671233,
+            111.28310502283105
+          ],
+          "IQR": [
+            73.5730593607306,
+            92.14383561643835
+          ]
+        },
+        "KS_D": 0.07421875,
+        "KS_p": 0.29940739699651403,
+        "median_shift": 2.084474885844756,
+        "fresh_median_in_saved_IQR": true,
+        "fresh_median_in_saved_central95": true
+      },
+      "S2": {
+        "saved": {
+          "n": 512,
+          "median": 102.0,
+          "central95": [
+            50,
+            182
+          ],
+          "IQR": [
+            83,
+            126
+          ]
+        },
+        "KS_D": 0.126953125,
+        "KS_p": 0.007876676489813838,
+        "median_shift": 9.5,
+        "fresh_median_in_saved_IQR": true,
+        "fresh_median_in_saved_central95": true
+      }
+    },
+    "m20": {
+      "b": {
+        "saved": {
+          "n": 256,
+          "median": 81.8162100456621,
+          "central95": [
+            56.518264840182646,
+            106.35616438356165
+          ],
+          "IQR": [
+            72.05707762557077,
+            91.19634703196347
+          ]
+        },
+        "KS_D": 0.06640625,
+        "KS_p": 0.6259619399099061,
+        "median_shift": 0.09474885844748826,
+        "fresh_median_in_saved_IQR": true,
+        "fresh_median_in_saved_central95": true
+      },
+      "S2": {
+        "saved": {
+          "n": 256,
+          "median": 81.0,
+          "central95": [
+            37,
+            141
+          ],
+          "IQR": [
+            59,
+            100
+          ]
+        },
+        "KS_D": 0.1328125,
+        "KS_p": 0.021775665826819023,
+        "median_shift": 6.0,
+        "fresh_median_in_saved_IQR": true,
+        "fresh_median_in_saved_central95": true
+      }
+    }
+  },
+  "frozen_rule": {
+    "REPLICATED": "Every main cell corner<=5/256 AND each fresh b and S2 median inside saved same-m IQR inclusive.",
+    "DISCREPANT": "Any cell corner>=13/256 OR any fresh b or S2 median outside saved same-m central95 inclusive.",
+    "PARTIAL": "All other complete outcomes. DISCREPANT takes precedence. No structure items/closures/C6/action-shape measurements."
+  }
+}
