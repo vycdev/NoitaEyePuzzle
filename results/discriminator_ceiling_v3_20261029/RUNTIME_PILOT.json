@@ -1,0 +1,43 @@
+{
+  "replicates": [
+    {
+      "name": "pilot_null_0",
+      "base": 346000000,
+      "result": {
+        "out": {
+          "logistic": 0.428466796875,
+          "knn": 0.422607421875
+        },
+        "all": {
+          "logistic": 0.42529296875,
+          "knn": 0.40771484375
+        }
+      },
+      "seconds": 33.786515416926704
+    },
+    {
+      "name": "pilot_null_1",
+      "base": 346001000,
+      "result": {
+        "out": {
+          "logistic": 0.5751953125,
+          "knn": 0.5897216796875
+        },
+        "all": {
+          "logistic": 0.579833984375,
+          "knn": 0.6004638671875
+        }
+      },
+      "seconds": 34.25469545903616
+    }
+  ],
+  "maximum_replicate_seconds": 34.25469545903616,
+  "remaining_seconds": 12277.669165,
+  "reserve_seconds": 2400,
+  "forecast_127_seconds": 4350.346323297592,
+  "selected_count": 127,
+  "minimum": 120,
+  "status": "PASS",
+  "before_any_main_null_draw": true,
+  "main_null_namespace": 346100000
+}
