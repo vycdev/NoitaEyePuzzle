@@ -1,0 +1,3 @@
+| 2026-10-29 / Tier1 / TC fixed verse-refrain | One same-book eight-token fragment copied at body positions 32, 64, 96 where complete, over accepted TB3, paired with unchanged TC-m16-L3. | TOO WEAK, pilot32: S2 p=.16864, E8 p=.24779 (Holm2 .01); structure hits 1/3/1/0/1/3 versus floor4, S2 interval19–79. Main NOT_RUN. Pre-seal end-to-end rehearsal and transitive pin verification were incomplete, so treat as diagnostic; [report](../TC_VERSE_REFRAIN_SCREEN_20261029.md). |
+
+The fixed refrain changed 5,690 of 6,144 covered synthetic characters but did not pass the pilot's paired change or structure floors. No Eye data were read, no readable Eye text appeared, and the failure covers only this schedule and source/deck prior.
