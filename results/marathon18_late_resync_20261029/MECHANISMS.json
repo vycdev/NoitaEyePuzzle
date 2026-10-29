@@ -1,0 +1,74 @@
+{
+  "stage": "mechanism freeze before ANY new packet or fixture",
+  "utc": "2026-10-29T19:27:10.653243+00:00",
+  "namespace": 271000000,
+  "arms": {
+    "RA12": {
+      "type": "persistent deck + temporary read chart",
+      "H": 12,
+      "core_swaps": 8,
+      "c": 0.015673386,
+      "chart": "SHA256/Mulberry32 keyed by namespace271,arm,keytrial,12-token history; independent uniform permutations inside inherited F41/N42; sentinel A initially",
+      "update": "semantic TC8 action after output; discard guarded chart"
+    },
+    "RP16": {
+      "type": "rolling deck",
+      "H": 16,
+      "core_swaps": 16,
+      "c": 0.015673386,
+      "chart": "D0 composed oldest-to-newest with inherited full TB3 actions for last16 real letters; no sentinel action",
+      "update": "FIFO push/pop only; reconstruct each tick"
+    },
+    "FA16": {
+      "type": "nondeck affine FIFO",
+      "H": 16,
+      "field": 83,
+      "letter_maps": "alpha=1+below82,beta=below83 independently per letter",
+      "chart": "oldest-to-newest affine product x->alpha*x+beta; apply to inherited read coordinate then inherited deck label scramble",
+      "update": "FIFO push/pop; retain only affine coefficients and FIFO"
+    },
+    "SR12": {
+      "type": "nondeck finite syndrome",
+      "H": 12,
+      "field": 83,
+      "syndrome": "sum(2**i * h[i]) mod83 for oldest-to-newest12 symbols; sentinel A",
+      "chart": "83 independently keyed uniform within-F41/N42 site permutations, selected by syndrome; output inherited fixed deck at chart[read[a]]",
+      "update": "FIFO push/pop only"
+    }
+  },
+  "guard": "For each provisional injective site->label chart before emission, if previous label lies in active read bank, swap its chart entry with the lowest numerical site outside read bank. Guard is ephemeral and not retained. Decoder reconstructs same chart from decoded history and previous label.",
+  "source": "unchanged arm-A + BE3; same realized pt and base key for all arms/TB3; namespace271 BE3 stream; nine books; no score selection",
+  "screen": {
+    "n": 16,
+    "balanced": true,
+    "seed_start": 271020000,
+    "floors": "each of passages18/extras13/offsets4/closures69/noncommuting119/triangleagreements25 & no triangle failure, at least ceil(.1*n) packets independently per arm",
+    "other": "zero doubles; b & C6 reference contained in empirical central95; S2 central95 contains66; arm median E8 < paired TB3 median E8",
+    "b_reference": 110.9041095890411,
+    "C6_reference": 32.5091324,
+    "selection": "at most2 passing arms by median paired E8 decrease descending, then RA12/RP16/FA16/SR12"
+  },
+  "pilot": {
+    "n": 32,
+    "balanced": true,
+    "seed_start": 271100000,
+    "test": "exact one-sided paired sign test on TB3 E8 minus arm E8; exact Fraction ties; remove zeros; Holm over advanced arms, strict alpha .01",
+    "other": "S2 central95 contains66; all six structure floors; zero doubles; b/C6 containment retained",
+    "no_main": true
+  },
+  "capability": {
+    "n": 32,
+    "reps": 2048,
+    "reference": "step234 lane8 TB3 packets",
+    "alternative": "Move rounded .10*S2 early events to lag9..32, preserving total; finite integer shift with clipping at zero. Bootstrap balanced16EN16FI with replacement, all groups whole; Holm worst-case2 advanced arms. This count-level measurement plant is not a physical cipher or universal mechanism power claim.",
+    "required_power": 0.8,
+    "actual_tied_floor": "Saved fixed first16EN+16FI candidate/reference differences; 2*2**(-nonzero), strict <.01; also compute physical/count-control floors"
+  },
+  "source_support": "Original arm-A baseline source and BE3 proposal probabilities explicitly positive for all accepted full realized plans; validate tree, alphabet, lengths, original base source regeneration and plan overwrites on saved fixtures. Do not apply a missing motif constraint after BE3 overwrites.",
+  "stage_budgets_seconds": {
+    "ideas": 2100,
+    "capability": 1800,
+    "screen": 3600,
+    "total": 12600
+  }
+}

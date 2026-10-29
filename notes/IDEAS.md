@@ -1,3 +1,154 @@
+On October 29, 2026, we generated twenty-four ideas for mechanisms that might make repeated symbols return later after a split.
+We tested four frozen mechanisms on sixteen shared source and key groups each, and all four lowered the early-return share but failed every structure requirement.
+The planted measurement control passed all 2,048 trials, while the fresh messages and scores replayed exactly.
+We folded 10 pending handoffs containing 10 new research rows while preserving their limitations and unfinished stages.
+No readable Eye text appeared, and the next useful test is a sparse temporary reader chart that leaves more short repeated passages intact.
+
+<!-- step271-marathon18 -->
+
+## Marathon18 late re-synchronisation — October29,2026
+
+24ideas/18scoped new; four independently judged arms; no readable Eye text, no gate credit, verdictNONE. [Report](MARATHON18_LATE_RESYNC_20261029.md).
+
+|Date /tier /id|Hypothesis|Expected|Test|Result /numbers|Nearest prior|
+|---|---|---|---|---|---|
+|2026-10-29 /Tier1 /IM18-RA12|Keep a persistent TC m8 deck. Before each read apply a keyed dense within-41/42 chart indexed by the last12 decoded letters; discard chart before the semantic m8 update. Guard the ephemeral chart against the previous output.|After a fork finite auxiliary state realigns only after buffer turnover; keep quiet reader paths for later returns.|16fresh paired groups vsTB3; physical replay, full lag/card/run measures|NOTHING /16fresh;E8median0.216374;S2median19.5;sixfloorhits0/0/0/0/0/0;pilotNOT_RUN|Scoped new. IM17-LR4: only three reader triples and physical-action aliases; here full reservoir sites move, updates remain semantic and chart damage never accumulates.|
+|2026-10-29 /Tier1 /IM18-RP16|Reconstruct D0 times the ordered last16 full TB3 actions before every read; use an ephemeral previous-label guard. No persistent old action survives window exit.|After a fork finite auxiliary state realigns only after buffer turnover; keep quiet reader paths for later returns.|16fresh paired groups vsTB3; physical replay, full lag/card/run measures|NOTHING /16fresh;E8median0.302174;S2median48.5;sixfloorhits0/0/0/0/0/0;pilotNOT_RUN|Extension/overlap. IM14-VR / EX16: finite leases already tested; fixed16 full-action window is an explicit comparator extension, not new abstract expiry.|
+|2026-10-29 /Tier1 /IM18-FA16|Maintain a16-token FIFO and its noncommutative affine product over F83, using independently keyed per-letter nonzero multiplier and offset. Read scrambled affine coordinates with ephemeral no-double exclusion.|After a fork finite auxiliary state realigns only after buffer turnover; keep quiet reader paths for later returns.|16fresh paired groups vsTB3; physical replay, full lag/card/run measures|NOTHING /16fresh;E8median0.204167;S2median14.5;sixfloorhits0/0/0/0/0/0;pilotNOT_RUN|Scoped new. IM16-AC3: cumulative full decks and context-conjugate maps; here only two field registers plus FIFO, old affine factors are actually removed.|
+|2026-10-29 /Tier1 /IM18-SR12|A12-token weighted polynomial residue mod83 selects one of83 keyed within-reservoir substitution charts. Previous-output exclusion; no persistent deck.|After a fork finite auxiliary state realigns only after buffer turnover; keep quiet reader paths for later returns.|16fresh paired groups vsTB3; physical replay, full lag/card/run measures|NOTHING /16fresh;E8median0.0888889;S2median41.5;sixfloorhits0/0/0/0/0/0;pilotNOT_RUN|Scoped new. CH8/9 and TS4: rolling reader frames over a persistent deck; this is a standalone finite shift-register substitution transducer.|
+|2026-10-29 /Tier1 /IM18-ER|Store a12-bit error syndrome; only its oldest nonzero bit can authorize a one-site correction, so new differences cannot heal immediately.|After a fork finite auxiliary state realigns only after buffer turnover; keep quiet reader paths for later returns.|NOT RUN|UNCLEAR /UNTESTED;0packets;0negativecoverage|Scoped new. IM10-SR continuous servo repairs every tick; this delays repair eligibility by an explicit error-age queue.|
+|2026-10-29 /Tier1 /IM18-DT|Collect8 decoded letters into a shadow reader chart, commit only after a second4-letter acknowledgement hash matches.|After a fork finite auxiliary state realigns only after buffer turnover; keep quiet reader paths for later returns.|NOT RUN|UNCLEAR /UNTESTED;0packets;0negativecoverage|Scoped new. IM13-PD batches deck actions; here only a reader chart is committed after a second content acknowledgement.|
+|2026-10-29 /Tier1 /IM18-FS|Keep rolling snapshots and restore the oldest whose12-letter checksum matches current context.|After a fork finite auxiliary state realigns only after buffer turnover; keep quiet reader paths for later returns.|NOT RUN|UNCLEAR /UNTESTED;0packets;0negativecoverage|Extension/overlap. IM14-EP nonadjacent epoch nominations / old snapshot reset; new checksum variant only.|
+|2026-10-29 /Tier1 /IM18-WC|Let a12-token queue control a temporary conjugator B; emit from D B, update D by semantic fixed actions, then remove B. Use only two reader-bearing transpositions per queue letter.|After a fork finite auxiliary state realigns only after buffer turnover; keep quiet reader paths for later returns.|NOT RUN|UNCLEAR /UNTESTED;0packets;0negativecoverage|Scoped new. RA12 closest same-task arm; sparse ordered product rather than dense context hash; IM17-SG4 accumulates nonreader gates permanently.|
+|2026-10-29 /Tier1 /IM18-LH|Two protected read fans share a deck; a decoded approach/landing handshake separated by12 ticks hands off the active fan without restoring deck labels.|After a fork finite auxiliary state realigns only after buffer turnover; keep quiet reader paths for later returns.|NOT RUN|UNCLEAR /UNTESTED;0packets;0negativecoverage|Scoped new. IM14-SR2 restores deck after armed timer; this changes read fan only.|
+|2026-10-29 /Tier1 /IM18-QP|A card crossing a reservoir portal carries a16-tick quarantine age; it may be read late but cannot cross back before expiry.|After a fork finite auxiliary state realigns only after buffer turnover; keep quiet reader paths for later returns.|NOT RUN|UNCLEAR /UNTESTED;0packets;0negativecoverage|Scoped new. IM13-RT tags every emitted card; this gates only portal reentry, preserving ordinary reader paths.|
+|2026-10-29 /Tier1 /IM18-RC|Store displaced reader paths in a keyed12-slot ring, release a path only after a common decoded delimiter and age floor.|After a fork finite auxiliary state realigns only after buffer turnover; keep quiet reader paths for later returns.|NOT RUN|UNCLEAR /UNTESTED;0packets;0negativecoverage|Scoped new. IM13-QS queues emitted faces; this escrows physical reader paths and releases on a decoded delimiter.|
+|2026-10-29 /Tier1 /IM18-BP|A16-symbol syndrome is a content anchor; an8-tick refractory clock and two successive syndrome matches permit partial repair.|After a fork finite auxiliary state realigns only after buffer turnover; keep quiet reader paths for later returns.|NOT RUN|UNCLEAR /UNTESTED;0packets;0negativecoverage|Scoped new. IM14-MIN8 uses relative minima; this uses two error-correcting syndromes and partial correction.|
+|2026-10-29 /Tier1 /IM18-CA|Use the last16 ciphertext labels to select a full injective no-repeat alphabet.|After a fork finite auxiliary state realigns only after buffer turnover; keep quiet reader paths for later returns.|NOT RUN|UNCLEAR /UNTESTED;0packets;0negativecoverage|Extension/overlap. Older affine/conjugated autokey and generic finite memory; nonlinear83-table queue is a scoped extension only.|
+|2026-10-29 /Tier1 /IM18-SD|A fork disturbance is reversible only when two decoded suffix hashes at separation8 identify the same repair site.|After a fork finite auxiliary state realigns only after buffer turnover; keep quiet reader paths for later returns.|NOT RUN|UNCLEAR /UNTESTED;0packets;0negativecoverage|Scoped new. IM14-SD2 intersects simultaneous minimizer windows; these are separated hash acknowledgements for one site.|
+|2026-10-29 /Tier1 /IM18-EV|Keep two6-token residues; commit read-chart repair when the old6-token block leaves and both residues certify the new block.|After a fork finite auxiliary state realigns only after buffer turnover; keep quiet reader paths for later returns.|NOT RUN|UNCLEAR /UNTESTED;0packets;0negativecoverage|Scoped new. IM14-QC committee votes; this checks block erasure consistency rather than vote quorums.|
+|2026-10-29 /Tier1 /IM18-CT|A saturated integer state follows q<-floor(q/2)+lettercharge; clip only after12 ticks of compatible charge, selecting read charts.|After a fork finite auxiliary state realigns only after buffer turnover; keep quiet reader paths for later returns.|NOT RUN|UNCLEAR /UNTESTED;0packets;0negativecoverage|Scoped new. IM16-HB saturating workload; explicit contracting division plus delayed clip has a different coalescence law.|
+|2026-10-29 /Tier1 /IM18-SY|Pair each sparse action with a conjugated inverse scheduled16 ticks later in a common moving frame.|After a fork finite auxiliary state realigns only after buffer turnover; keep quiet reader paths for later returns.|NOT RUN|UNCLEAR /UNTESTED;0packets;0negativecoverage|Extension/overlap. IM11-EC delays an inverse; common-frame correction is essential but repeats that echo mechanism.|
+|2026-10-29 /Tier1 /IM18-NH|A length16 triangular linear system over F83 forgets perturbations exactly; a nonlinear keyed chart reads two coordinates.|After a fork finite auxiliary state realigns only after buffer turnover; keep quiet reader paths for later returns.|NOT RUN|UNCLEAR /UNTESTED;0packets;0negativecoverage|Scoped new. Old nilpotent SD registers use reader sums; here a triangular16-dimensional hidden state chooses a full chart.|
+|2026-10-29 /Tier1 /IM18-PS|Two reader rotors advance at word and character rates; word-end histories reset only the slow rotor.|After a fork finite auxiliary state realigns only after buffer turnover; keep quiet reader paths for later returns.|NOT RUN|UNCLEAR /UNTESTED;0packets;0negativecoverage|Extension/overlap. HY punctuation latch / two-speed rotors; parameterized source segmentation extension.|
+|2026-10-29 /Tier1 /IM18-PG|A prefix-code decoder recognizes a variable-length keyed token; only a complete token of at least8 chars permits read-chart repair.|After a fork finite auxiliary state realigns only after buffer turnover; keep quiet reader paths for later returns.|NOT RUN|UNCLEAR /UNTESTED;0packets;0negativecoverage|Scoped new. IM16-SU suffix-tree actions have H4; this uses variable-length prefix-code completion as a repair event.|
+|2026-10-29 /Tier1 /IM18-CR|Eight decoded characters write a correction ribbon; a second8-character checksum validates it before one reader path is restored.|After a fork finite auxiliary state realigns only after buffer turnover; keep quiet reader paths for later returns.|NOT RUN|UNCLEAR /UNTESTED;0packets;0negativecoverage|Scoped new. IM14-WH2 handoff needs word parities; here the second block validates a specific correction ribbon.|
+|2026-10-29 /Tier1 /IM18-MH|A keyed finite suffix automaton recognizes two different suffix classes separated by at least8 ticks before partial repair.|After a fork finite auxiliary state realigns only after buffer turnover; keep quiet reader paths for later returns.|NOT RUN|UNCLEAR /UNTESTED;0packets;0negativecoverage|Scoped new. IM16-AD DFA chooses updates; this DFA recognizes a delayed ordered pair that authorizes repair.|
+|2026-10-29 /Tier1 /IM18-BK|A16-letter chart backs off to8 then4 only after two matching word-length categories; recovery requires staged context erasure.|After a fork finite auxiliary state realigns only after buffer turnover; keep quiet reader paths for later returns.|NOT RUN|UNCLEAR /UNTESTED;0packets;0negativecoverage|Scoped new. IM16-SU variable suffix chart has no staged erasure or word-category acknowledgment.|
+|2026-10-29 /Tier1 /IM18-VT|A16-letter vowel/consonant register chooses reader aliases and flushes with shared text.|After a fork finite auxiliary state realigns only after buffer turnover; keep quiet reader paths for later returns.|NOT RUN|UNCLEAR /UNTESTED;0packets;0negativecoverage|Extension/overlap. TS4 / CH8/9 finite reader frame; longer category memory alone is a parameter extension.|
+
+|2026-10-29 /Tier1 /IM18-capability|A .10 late shift is detected at32paired groups.|At least80% capability and tied-score Holm floor<.01.|2048balanced whole-group count-plant resamples; actual tied scores on32saved cases/arm.|NOTHING for cipher inference /capability2048/2048,lower95.998538;Holm2floor4.65661e-10;strongly paired measurement plant only.|No mechanism-variance or universal-power claim.|
+
+<!-- /step271-marathon18 -->
+
+## Step271 lane1 handoff fold — October29,2026
+
+10 handoffs / 10 new rows; original stop conditions and incomplete stages preserved. [Receipt](../results/marathon18_late_resync_20261029/LEDGER_FOLD.json).
+
+<!-- step271-fold sha256:cf3cde97843e0371fd541600945e7bd9b761940972224d1a60511789e85799b2 path:notes/pending/step258_IDEAS_ROWS.md -->
+
+| Tier | Idea | Status | Evidence |
+|---|---|---|---|
+| 1 | Prospective AC3/DC3 atlas replication | COMPLETE; descriptive | 32 balanced synthetic groups, 192 packets; TB3-minus-AC3/DC3 E8 means .25685/.29141, while atlas medians b/C6/S2 remain lower. Pre-draw 32 distinct fixtures and saved-group production barrier passed; all192 physical/scalar checks, 48 independent six-floor checks and 8 source/key/atlas replays pass. See notes/CONTEXT_ATLAS_PROSPECTIVE_REPLICATION_20261029.md. |
+
+The fresh synthetic cohort repeats the lower E8 pattern and the accompanying lower concentration and return medians under the frozen prior. This is descriptive evidence, not proof of equivalence or a universal tradeoff; step 225's earlier preparation defect remains unchanged.
+
+<!-- /step271-fold -->
+
+<!-- step271-fold sha256:22a3def160d192a673926d4baaebc8a58374a20463e7d04696762ff1b91d4161 path:notes/pending/step261_IDEAS_ROWS.md -->
+
+### Step 261 handoff
+
+GX assignment controls show a descriptive excess of returns after accounting for uniform reader orientation, and most of the assignment-minus-study excess remains after the empirical body-marginal reader-bank calculation. Both predeclared Holm-corrected sign tests are non-significant, and pre-freeze capability and exporter-rehearsal omissions make this census provisional.
+
+| Tier | Idea / result | Evidence and limits |
+|---|---|---|
+| 1 | GX assignment-control reader-orientation census | Synthetic 128 saved packets, S0/S1 control observed medians 27.5/27 vs uniform 18.0453/17.4275; mean assignment-minus-study residual 6.509/6.539, of which observed-minus-bank differences 6.206/6.253. Exact sign p=.025051/.010031, Holm-adjusted .025051/.020062, neither rejected at .01. 128 physical replays, 16 full record checks, 147,456 historical comparisons pass. Capability used abstract Bernoulli geometry and exporter rehearsal omitted a full synthetic physical packet; no qualified capability gate, no Eye inference or SIGNAL. See notes/GX_READER_ORIENTATION_CENSUS_20261029.md. |
+
+<!-- /step271-fold -->
+
+<!-- step271-fold sha256:83df0011f1671004d20ea9a6a77e166139f5c2fb9d4530246293e819cfd6763a path:notes/pending/step262_IDEAS_ROWS.md -->
+
+SG4 pilot independent reconstruction: The 48 saved EN/FI paired cases reproduce all six structure floors, zero doubles, S2 and b gates, but the paired E8 sign test is 24/24/0, p=.557283; no main, no Eye fitting and no new SIGNAL. The 96 packet comparisons agree within 1e-10, but the preparation receipt was still PARTIAL at freeze and the full end-to-end corruption rehearsal was not complete, so this is informative rather than a fully qualified controlling replication.
+
+| Tier | Idea | Expected observation | Test | Result |
+|---|---|---|---|---|
+| 1 | Independently reconstruct frozen SG4 pilot and stopping decision | Original full paired decision is reproducible | 48 paired saved synthetic trials, independent codec/scalars/lag/structure; sealed then compare historical | NOTHING: sign criterion fails; other binding criteria pass; no Eye plaintext. Preparation-order defect limits replication credit. |
+
+<!-- /step271-fold -->
+
+<!-- step271-fold sha256:a745cd4299fb57ff90bcc20159e0255b735dbf6d1c7d304e2683239e661342de path:notes/pending/step263_IDEAS_ROWS.md -->
+
+### Step 263 pending Tier 1 rows
+
+| Step | Tier | Finding | Status |
+| --- | --- | --- | --- |
+| 263 | 1 | Strict five-bin middle-lag occupancy hump in 20 separately preserved saved synthetic cohorts; all 3,456 packet counts agree with an independent recount and historical lag summaries. | Completed continuation: pre-freeze instrumentation and all 3,456 independent recounts pass; prior exposure disclosed. |
+
+The saved packets show widely varying hump frequencies, from 0/128 to 103/128 in individual cohorts, with no missing predicates. The result is descriptive and limited by shared source/key reuse and prior numerical exposure; no readable Eye text appeared or was sought.
+
+<!-- /step271-fold -->
+
+<!-- step271-fold sha256:796ddd2ae5af5a73b0eb8d64efa545512910f287636b2063734df309408a235f path:notes/pending/step264_IDEAS_ROWS.md -->
+
+| Tier 1 | Step 264: independent S2 provenance rebuild | 384 saved synthetic packets: 0 R2, 6,305 R3, 4,091 different-reader returns; four background-R3 shares 89.825–92.751%, copied-aligned 0.170–0.526%; no compared scientific discrepancies. | The pre-freeze instrument used identical easy groups and the finalizer was not rehearsed end to end, so the preparation gate was not fully demonstrated. | [Report](S2_PROVENANCE_INDEPENDENT_REBUILD_20261029.md) |
+
+The independent recount agrees with the saved decomposition: inherited background accounts for most of the measured gaps in these synthetic packets. The controls demonstrate the accounting on easy examples but do not establish power for varied natural contrasts or complete the requested preparation gate.
+
+<!-- /step271-fold -->
+
+<!-- step271-fold sha256:c0cab2d9fb56ebcac191e39eae4e83f38ac9ab9d8cd80a38c2426da18eb92e5c path:notes/pending/step265_IDEAS_ROWS.md -->
+
+| Tier | Step | Result | Evidence |
+|---|---|---|---|
+| 1 | 265: independent S2 containment rebuild | 154 balanced map cells and associated category, book and fresh-count scientific outputs agree with 254 to 1e-10; 234 TB3 first .80/.95 grid crossings 192/1024; Finnish fresh counts retain linked below/above prediction misses. Conditional proxy calculation; no Eye fit or cipher signal. | notes/S2_CONTAINMENT_MAP_INDEPENDENT_20261029.md |
+
+An independent recount and probability rebuild reproduced the saved S2 map and retained the Finnish prediction miss. The uncertainty bounds are broad; a later sealed supplemental audit regenerated all 64 packets and separately replayed eight, matching the saved records exactly.
+
+<!-- /step271-fold -->
+
+<!-- step271-fold sha256:1a3882ccb9cb912c47473300fe3567bd3084221cf62e0a230a64aa64a9d402f6 path:notes/pending/step266_IDEAS_ROWS.md -->
+
+### Step 266 — pending Tier 1 rows
+
+| Task | Result | Evidence / limits |
+|---|---|---|
+| Fresh Q4 condition-I calibration with fixed step 241 curve | Numerical PASS: 30/31/32 of 32 at c=.2/.3/.4, threshold 26 each. | 32 fresh groups, all 192 physical/source/BFS checks, 24 exhaustive detectors, eight seed replays; pre-pilot negative-rehearsal coverage and forecast multiplier deviations documented in report. |
+
+The fixed curve remained accurate on these fresh synthetic groups, conditional on the reused plan library and nine books. The run provides no Eye estimate or recovery-gate credit, and its pre-pilot rehearsal did not fully exercise two requested negative routes until after sealing.
+
+<!-- /step271-fold -->
+
+<!-- step271-fold sha256:82f4ab5ad27e89c460e85111b36a280e4b1fb6171c557b3e17eb4b1eb6ec46c8 path:notes/pending/step268_IDEAS_ROWS.md -->
+
+### Step 268 pending Tier 1 handoff
+
+| Tier | Item | Result | Evidence |
+|---|---|---|---|
+| 1 | Independent saved joint-corner census | INCOMPLETE: selected 32 balanced groups and 384 paired packets authenticate, but historical 229 numerical scorer was read before the independent seal; no census or historical comparison was run. | notes/JOINT_CORNER_SAVED_INDEPENDENT_CENSUS_20261029.md |
+
+The saved data and identities are present and authenticate, and a small five-site physical fixture passes after an expected-value correction. The executor saw a historical scorer before sealing, so a clean executor must redo the independent validation; the prior step's late-control discrepancy remains unchanged.
+
+<!-- /step271-fold -->
+
+<!-- step271-fold sha256:cfdfae4255db81c469f92d522a370cebbc2006f0463d39f5cd9eecdf98817c80 path:notes/pending/step269_IDEAS_ROWS.md -->
+
+| Tier | Task | Result | Evidence |
+|---|---|---|---|
+| 1 | Independent saved-cohort v5 stability reconstruction | INCOMPLETE: no pilot, resamples, or replication claim. 1,408 ciphertext lag/scalar recounts, 10 physical roundtrips and 24 saved-window structure enumerations completed; exact floating representation differences are recorded. | notes/COHORT_V5_STABILITY_INDEPENDENT_20261029.md |
+
+The saved population checks and physical examples agree where independently compared, with small numerical representation differences recorded. The resampling pipeline and its required tests remain unfinished, so the historical stability rates have not been independently replicated.
+
+<!-- /step271-fold -->
+
+<!-- step271-fold sha256:68353ac5ed518bfa371ea6d985a72145d8c2c1b78464eaf08b66dc155a22e5e9 path:notes/pending/step273_IDEAS_ROWS.md -->
+
+| 273 | Fixed leave-one-message-out Eye fingerprint | INCOMPLETE | Full published baseline reconciled; ten-set validation stopped on a 1.08e-9 floating summation difference just outside its 1e-9 tolerance, after the single allowed target read and before output seal. No deletion interpretation or recovery-gate credit. |
+
+The full published fingerprint baseline was reproduced, but the nine message-deletion results were lost when a strict floating-point check stopped the process before sealing. A future separately authorized one-read run should use exact or more stable independent transition arithmetic and test it at full size; the failed step102 localization pilot and the descriptive scopes of steps155 and164 remain unchanged.
+
+<!-- /step271-fold -->
+
 On October 29, 2026, we tested whether the timing of shared text after a split predicts later repeated symbols in the leading deck model.
 The frozen prediction passed both checks in only nine of twenty-eight source settings, so the required gate failed.
 The earlier drift experiment changed few of the relevant pair windows and left its early agreement almost untouched.

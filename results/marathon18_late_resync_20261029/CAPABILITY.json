@@ -1,0 +1,85 @@
+{
+  "status": "PASS",
+  "n": 32,
+  "reps": 2048,
+  "detections": 2048,
+  "capability": 1.0,
+  "lower95": 0.9985383094126193,
+  "mean_actual_E8_decrease": 0.09952939968032005,
+  "min_actual_E8_decrease": 0.029411764705882353,
+  "max_actual_E8_decrease": 0.15384615384615385,
+  "tie_histogram": {
+    "0": 2048
+  },
+  "control_min_nonzero": 32,
+  "control_Holm2_floor_max": 4.656612873077393e-10,
+  "actual_saved_arm_tied_floors": {
+    "RA12": {
+      "n": 32,
+      "positive": 27,
+      "negative": 5,
+      "ties": 0,
+      "nonzero": 32,
+      "numerator": 242825,
+      "denominator": 4294967296,
+      "p": 5.653710104525089e-05,
+      "raw_floor": 2.3283064365386963e-10,
+      "Holm2_floor": 4.656612873077393e-10,
+      "mean_decrease": 0.25213455952979835,
+      "median_decrease": 0.2769356577673008
+    },
+    "RP16": {
+      "n": 32,
+      "positive": 32,
+      "negative": 0,
+      "ties": 0,
+      "nonzero": 32,
+      "numerator": 1,
+      "denominator": 4294967296,
+      "p": 2.3283064365386963e-10,
+      "raw_floor": 2.3283064365386963e-10,
+      "Holm2_floor": 4.656612873077393e-10,
+      "mean_decrease": 0.1599303878710089,
+      "median_decrease": 0.15302413273001508
+    },
+    "FA16": {
+      "n": 32,
+      "positive": 29,
+      "negative": 3,
+      "ties": 0,
+      "nonzero": 32,
+      "numerator": 5489,
+      "denominator": 4294967296,
+      "p": 1.2780074030160904e-06,
+      "raw_floor": 2.3283064365386963e-10,
+      "Holm2_floor": 4.656612873077393e-10,
+      "mean_decrease": 0.24731915026783202,
+      "median_decrease": 0.27380952380952384
+    },
+    "SR12": {
+      "n": 32,
+      "positive": 28,
+      "negative": 4,
+      "ties": 0,
+      "nonzero": 32,
+      "numerator": 41449,
+      "denominator": 4294967296,
+      "p": 9.650597348809242e-06,
+      "raw_floor": 2.3283064365386963e-10,
+      "Holm2_floor": 4.656612873077393e-10,
+      "mean_decrease": 0.2688179695318654,
+      "median_decrease": 0.3030463001051236
+    }
+  },
+  "all_actual_floors_below_dot01": true,
+  "correction": "Conservative first Holm factor2; at most2 arms may advance. With1 advanced arm actual factor is1.",
+  "controller_branches": [
+    "POWER STOP",
+    "NONE",
+    "PILOT READY",
+    "NONE",
+    "CANDIDATE"
+  ],
+  "scope": "Capability for this strongly paired count-level late-shift alternative only. No mechanism variance or universal power guarantee; no all-arm effect requirement.",
+  "hard_source_checks": "PASS"
+}
