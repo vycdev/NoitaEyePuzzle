@@ -1,0 +1,134 @@
+# Copy-fraction estimator: binding capability failure — 29 October 2026
+
+**No readable Eye text appeared or was sought. The frozen estimator failed, so the Eye counts were not evaluated: no Eye copy-fraction estimate, interval or inferred bits is reported.** At planted c=.2/.3/.4 the primary TC-m16-L3 estimator recovered c within±.07 in **8/16,11/16,15/16** held-out packets; the rule required≥13/16 in **each** cell. These are source-calibration failures, not family exclusions or recovery-gate results.
+
+Step224, lane4, owner/orchestrator Tier1. Conservative start **2026-10-29T17:37:28Z**, deadline **21:07:28Z**, cap12,600 measured-awake seconds. [START](../results/copy_fraction_estimator_20261029/START.json) and [CLOCK](../results/copy_fraction_estimator_20261029/CLOCK.jsonl) record the start, checks before stages and checkpoints after them. The greater of UTC elapsed and anchored monotonic elapsed is charged by Python on the owner-described non-sleeping Mac; Node also checks UTC during serial packet batches. Theory sealed17:43:03UTC; source/support precheck17:46:46UTC; independent precheck validation17:48:40UTC; pilot code/allocation frozen17:49:57UTC;576 packets complete17:50:00UTC; independent validation17:50:20UTC. [THEORY_SEAL](../results/copy_fraction_estimator_20261029/THEORY_SEAL.json) and [PILOT_FREEZE](../results/copy_fraction_estimator_20261029/PILOT_FREEZE.json) preserve the exact ordering and code hashes.
+
+One serial worker, Node single-threaded/V8 pool1, numerical pools1, no subagents. The attempt to use nice+10 was denied by the sandbox; the serial process continued at inherited priority. All writes/temp/cache/bulk remain in this clone's task directory. No Eye arrays, caches, positions, file hashes, key fits or recovered language were used. Stage4 is **NOT_RUN because the binding capability rule forbids it**, not because of missing implementation or data. No data blocker remains; all allowed inputs were available. No results of steps187,197,208,214 or223 were read or written. No scratch traversal/private fixture, historical Eye answer, game/save/login, download/install, contact/external research post, other-process intervention, settings or power/event-log access occurred.
+
+## Frozen statistics and what they identify
+
+The full derivation is [theory.md](../results/copy_fraction_estimator_20261029/theory.md), frozen before any new draws. Let R be positions in the canonical passage graph, J its nontrivial equivalence classes and P its passages. Four candidates were fixed; only the first was fitted:
+
+1. **T1=(R−J)/1027**, the merged-position fraction. For disjoint copies with one exemplar, every copied token contributes one graph rank; ideal T1≈c. Reusing the same exemplar q times gives R=(q+1)L,J=L, hence R−J=qL. The first-order prediction is an intercept plus detectable-copy fraction×c, with overlap/saturation and terminal short-block losses.
+2. **T2=P/R**, zero if R=0. Under two-occurrence disjoint copies it scales approximately as1/(2 mean copy length), a length/multiplicity diagnostic rather than a c identifier.
+3. **T3=S32/1152**. A background return rate plus aligned copied opportunities×discrepancy reader-survival probability. It depends strongly on mechanism and placement, not just c.
+4. **T4=late17–64 returns / all1–64 returns**, zero if no returns. A ratio of affine copy/background terms in the first-order model; the direction depends on their lag shapes, span lengths and censoring.
+
+All four are functions of the permitted published count definitions. No exact return/passage spatial overlap is determined by those marginals; this task did not invent a co-location statistic from unavailable positions. Theory198 proves fixed-relabelling survival along a common plaintext word;213 explains returns as finite transported-reader constraints on a generally unequal state pair. Neither theorem makes return frequency a universal copy counter. T1/T2 are only comparatively stable across mechanisms when the copies pass the detector's length/repetition/literal-equality filters. The GO decision was the positive first-order T1 response, expressly not a theorem of monotonicity under overwriting.
+
+## Generator, explicit estimand and source-support check
+
+The authenticated saved121 TB3 library has256 original plans, SHA-256 `5b09b19d5a186161110146529c8820e58c90ce779bd105424292aacb67ac74a3`. Its32 selected arm-A plans replay exactly, including BE(3) edits. The same saved adapter is applied to historical arms A–E: A is the motif-rich edited template; B drops motifs; C redraws natural child suffixes; D uses30% substitutions plus motifs; E has only mandatory fork differences. B uses the historical12% substitutions. BE(3) edits and descendant overwrite/opening conditioning remain unchanged. Nine original public books authenticate against producer pins before use. [INPUTS](../results/copy_fraction_estimator_20261029/INPUTS.json), [SELECTION](../results/copy_fraction_estimator_20261029/SELECTION.json), and [ACCESS](../results/copy_fraction_estimator_20261029/ACCESS.json) state exact provenance and read/write allowlists.
+
+**c is operational provenance**, the fraction of all1,027 body tokens written by the new earlier-passage copy operator. Mandatory openings and background latent sharing are not charged to this dial. At c=0,.1,.2,.3,.4,.5 the exact distinct destination quotas are0,103,205,308,411,514. A nominal length is drawn uniformly from24/32/40; only the final block is truncated to meet the quota. Destinations are disjoint, after protected opening/fork positions, and copy from an already finalized earlier body. Packing and source conditioning use no ciphertext statistic. Actual mean copy lengths and terminal truncation histograms are retained in [COMPOSITION](../results/copy_fraction_estimator_20261029/COMPOSITION.json). Provenance is acyclic, every copied token is audited, and every level has constructive support under every scored hard constraint. Zero passages/classes/returns are legal; no mandatory-motif or Eye-floor likelihood is imposed.
+
+This is an explicit, reproducible intervention over A–E, **not an estimator of all semantic repetition or the unknown historical act of copying**. A/E already share much source text at c0; the experiment keeps this nuisance visible. Defining c0 to mean independent natural suffixes for every arm would silently remove that confound and answer a narrower question. Even a successful intervention estimator would need a source-transfer argument before becoming a total Eye-copy estimator.
+
+TC-m16-L3, O3 and Q4 share initial deck, readers,41/42 partition and plaintext within each group. Fresh key/copy/selection streams use namespace224000000; historical source replay keeps historical salts. O3 uses the saved affine41/PGL42 law and cross mean.854198803; Q4 uses four nonreader FIFO sites. All are fixed physical letter actions with universally inactive previous-face guards, emit then pull update and per-body reset.
+
+[PRECHECK](../results/copy_fraction_estimator_20261029/PRECHECK.json) has180 complete controls:2 languages×5 source arms×6 c levels×3 mechanisms. Independent validation checks184,860 physical characters,180 BFS graphs and regex return recounts, six full canonical detector comparisons, and46,230 copied destination tokens. All pass. A transcribed35-entry prefix constant in the independent auditor was corrected to a36-pair construction directly from the supplied groups before pilot freeze; the generator was already correct. A syntax bracket was also fixed before generation. No scientific statistic or selection rule was changed after draws.
+
+## Binding pilot and confusion table
+
+32 source/key groups,16 English/16 Finnish, no source replacement. Arms are fixed cyclically A–E. The first16 groups train, the last16 test; each half is8 English/8 Finnish, and neither keys nor source trials cross the split. All c/mechanism comparisons remain grouped. The allocation has seven A/seven B/six C/six D/six E groups overall; tiny arm/language strata limit transfer claims. This is an empirical-library, supplied-source calibration; it is not technically blinded language recovery.
+
+Fit a separate isotonic least-squares curve per mechanism to the integer rank R−J and target c. Pool equal x values before PAVA; merge only strict decreases; use exact rational means and linear interpolation, with endpoint clamping. All tolerance/tie decisions are exact. No candidate selection, multi-feature rescue or retuning followed the results. The primary rule was≥13/16 within±.07 at each of c=.2/.3/.4. Secondary mechanism columns below use their own identically frozen fitting procedure.
+
+|c|TC within .07|O3 within .07|Q4 within .07|TC MAE|O3 MAE|Q4 MAE|
+|---|---|---|---|---|---|---|
+|0.0|6/16 (37.50%)|6/16 (37.50%)|6/16 (37.50%)|0.1408|0.1336|0.0800|
+|0.1|13/16 (81.25%)|9/16 (56.25%)|11/16 (68.75%)|0.0748|0.0821|0.0878|
+|0.2|8/16 (50.00%)|10/16 (62.50%)|6/16 (37.50%)|0.0959|0.0874|0.0862|
+|0.3|11/16 (68.75%)|12/16 (75.00%)|7/16 (43.75%)|0.0649|0.0700|0.0800|
+|0.4|15/16 (93.75%)|15/16 (93.75%)|11/16 (68.75%)|0.0499|0.0524|0.0708|
+|0.5|0/16 (0.00%)|0/16 (0.00%)|1/16 (6.25%)|0.1417|0.1444|0.0830|
+
+**CAPABILITY_STOP:** TC fails c.2 and c.3. Even the c.5 endpoint is strongly compressed by the pooled calibration. The full confusion table uses nearest grid value, exact ties to the lower grid point. It is descriptive; rounding is not used for the ±.07 gate.
+
+|Mechanism / true c|pred0|pred.1|pred.2|pred.3|pred.4|pred.5|
+|---|---|---|---|---|---|---|
+|TC / 0.0|6|4|2|1|3|0|
+|TC / 0.1|0|8|5|0|3|0|
+|TC / 0.2|0|7|2|3|4|0|
+|TC / 0.3|0|0|6|5|5|0|
+|TC / 0.4|0|0|0|4|12|0|
+|TC / 0.5|0|0|0|0|16|0|
+|O3 / 0.0|5|5|3|0|3|0|
+|O3 / 0.1|0|9|4|0|3|0|
+|O3 / 0.2|0|7|4|2|3|0|
+|O3 / 0.3|0|1|5|4|6|0|
+|O3 / 0.4|0|0|0|5|11|0|
+|O3 / 0.5|0|0|0|0|16|0|
+|Q4 / 0.0|6|7|3|0|0|0|
+|Q4 / 0.1|0|9|5|0|2|0|
+|Q4 / 0.2|0|5|6|2|3|0|
+|Q4 / 0.3|0|1|6|5|4|0|
+|Q4 / 0.4|0|0|1|10|5|0|
+|Q4 / 0.5|0|0|0|2|14|0|
+
+The predicted mean T1 rise does occur, but its conditional distributions overlap too much for accurate packet estimates:
+
+|Mechanism|mean T1 at c0/.1/.2/.3/.4/.5|T3 at c0→c.5|
+|---|---|---|
+|TC|0.241 / 0.273 / 0.322 / 0.385 / 0.428 / 0.508|0.0391 → 0.0267|
+|O3|0.237 / 0.270 / 0.323 / 0.385 / 0.430 / 0.510|0.0162 → 0.0174|
+|Q4|0.136 / 0.279 / 0.363 / 0.450 / 0.505 / 0.591|0.3488 → 0.1641|
+
+For TC at c0 the rank range is0..748; at c.5 it is393..721. Background repetition and copy provenance therefore overlap heavily. For TC source arm E, all18 held-out c/packet combinations round to c.4. These are post-pilot descriptions of the sealed outputs, not a rescue fit. The return-rate contrast is also instructive: adding shifted copies can destroy aligned latent-template agreement, so TC and Q4 returns fall as the operational copy quota rises. R3 return survival alone does not supply c.
+
+|Source arm|TC packets within .07 / n|TC MAE|TC mean signed error|
+|---|---|---|---|
+|A|10/18|0.0995|+0.0317|
+|B|17/24|0.0647|-0.0539|
+|C|11/18|0.0732|-0.0684|
+|D|9/18|0.0765|+0.0050|
+|E|6/18|0.1694|+0.1083|
+
+## Mechanism bias and its finite precision
+
+Apply the **same TC training curve** to each matched held-out mechanism, then take alternative prediction minus TC prediction at equal c. This isolates transfer bias from the separate own-mechanism fits above. O3's observed means range approximately−.0076 to+.0098; Q4 ranges−.0358 to+.0643, with+.0437 at c.2 and+.0643 at c.3. Finite-key uncertainty is large.
+
+|Alternative / c|mean alt−TC|max absolute paired difference|simultaneous95% conditional bound|
+|---|---|---|---|
+|O3 / 0.0|-0.00765|0.12238|[-0.44689, +0.43159]|
+|O3 / 0.1|-0.00762|0.07321|[-0.44686, +0.43162]|
+|O3 / 0.2|-0.00424|0.07714|[-0.44348, +0.43500]|
+|O3 / 0.3|+0.00978|0.05833|[-0.42946, +0.44902]|
+|O3 / 0.4|-0.00126|0.05833|[-0.44050, +0.43797]|
+|O3 / 0.5|+0.00007|0.00119|[-0.43916, +0.43931]|
+|Q4 / 0.0|-0.03583|0.34405|[-0.47507, +0.40341]|
+|Q4 / 0.1|+0.04652|0.26667|[-0.39272, +0.48576]|
+|Q4 / 0.2|+0.04375|0.17000|[-0.39549, +0.48299]|
+|Q4 / 0.3|+0.06425|0.19405|[-0.37499, +0.50000]|
+|Q4 / 0.4|+0.00811|0.05833|[-0.43113, +0.44735]|
+|Q4 / 0.5|+0.00007|0.00119|[-0.43916, +0.43931]|
+
+The simultaneous95% conditional independent-key Hoeffding half-width is **.43925**, using difference range[−.5,.5],16 paired keys and12 mean comparisons. These conservative bounds cannot establish transfer bias below.07. They concern expected behavior averaged over the selected fixed source plans under the stated independent key prior; they do not bound unknown natural-source bias. Shared c values within a group do not create96 independent keys. HELDOUT.csv encodes c as integer tenths. Every exact rational prediction and heldout row is preserved in [HELDOUT.csv](../results/copy_fraction_estimator_20261029/HELDOUT.csv); complete diagnostics are in [PILOT](../results/copy_fraction_estimator_20261029/PILOT.json).
+
+## Stage4 stop and conditional bits/weights
+
+**Eye c_hat: NOT COMPUTED. Eye interval: NOT COMPUTED. Eye-derived plaintext bits: NOT COMPUTED.** The aggregate Eye vector was never passed to a feature calculation or model. No Stage4 estimator seal or Eye evaluation was made. The prospective synthetic interval rule and all branches—including outside calibrated range—were rehearsed without Eye inputs, but a rehearsal supplies no capability credit. [STOP](../results/copy_fraction_estimator_20261029/STOP.json) records the binding decision.
+
+Under212's heldout interpolated Kneser-Ney A6 class model, use the frozen approximation **2.48 bits per copied class token**, conditional on a known exemplar and known copy locations. The hypothetical conversion is:
+
+|Hypothetical c|recorded copy tokens|conditional bits saved|
+|---|---|---|
+|0.0|0|0.00|
+|0.1|103|255.44|
+|0.2|205|508.40|
+|0.3|308|763.84|
+|0.4|411|1019.28|
+|0.5|514|1274.72|
+
+This is conditional bookkeeping, before charging locations, lengths, exemplars, key/model uncertainty and source dependence. The actual212 values were2.483781 English and2.536476 Finnish bits/class; neither is established for an unknown EN27/FI30 named Eye plaintext. No numerical Eye saving or recovery-length claim follows.
+
+Consistency with121's BE(3) **copy amount is unassessed** because no calibrated Eye estimate exists. The A-arm replay confirms the intended generator, while failure on the broad A–E mixture does not refute121's synthetic compatibility. Recommend **zero scoreboard shift: retain TC33 and source-law30**, pending a validated total-repetition estimator or source/mechanism likelihood. No weights were applied, no cipher SIGNAL/Tier2 promotion or98%-plus-proven-equivalence recovery-gate credit is claimed.
+
+## Verification, artifacts and delivery
+
+All576 pilot packets pass independent physical replay over591,552 characters,576 BFS graph comparisons,576 regex lag recounts, nine independent complete canonical detector comparisons, all36 openings, exact K/nonoverlapping earlier-source witnesses and zero doubles. The precheck and pilot together verify776,412 physical characters. [VALIDATION_PILOT](../results/copy_fraction_estimator_20261029/VALIDATION_PILOT.json) and [VALIDATION_PRECHECK](../results/copy_fraction_estimator_20261029/VALIDATION_PRECHECK.json) provide compact receipts. No extra draw or alternative estimator was run after capability failure.
+
+The exact replay commands, dependencies and retained bulk manifest are in [REPRODUCE](../results/copy_fraction_estimator_20261029/REPRODUCE.md) and [GENERATED_MANIFEST](../results/copy_fraction_estimator_20261029/GENERATED_MANIFEST.json). Only this report, this task's result directory and notes/pending/step224_IDEAS_ROWS.md are owned changes. Shared README/AGENTS/IDEAS/maps/scripts and other pending handoffs remain untouched; no map build was run. [CHECKS](../results/copy_fraction_estimator_20261029/CHECKS.json) records artifact validation. Historical sources/receipts and the owner's recovery gate remain unchanged.
+
+NEXT: Calibrate copy-graph rank on independent-source packets with a frozen copy topology, then test transfer to the five historical source arms.
