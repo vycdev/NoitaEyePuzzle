@@ -1,0 +1,192 @@
+{
+  "m0_hand": {
+    "id": "m0_n5_paired_en0",
+    "N": 5,
+    "A": 2,
+    "m": 0,
+    "law": "m0",
+    "dose": 40,
+    "mode": "sparse",
+    "packet": "generated/packets/m0_n5_paired_en0_l40.json",
+    "output": "generated/outputs/oracle_sparse_m0_n5_paired_en0_l40.json",
+    "status": "OPTIMAL",
+    "seconds": 0.047807208029553294,
+    "build_seconds": 0.004818250075913966,
+    "branches": 0,
+    "conflicts": 0,
+    "path_variables": 166,
+    "model_variables": 229,
+    "model_constraints": 261,
+    "process_seconds": 2.5618856250075623,
+    "success": true,
+    "witness": true,
+    "held_valid": true,
+    "held_correct": 256,
+    "held_total": 256,
+    "held_exact": true,
+    "held_accuracy": 1.0,
+    "equivalence": {
+      "equivalent": true,
+      "pairs": 5
+    },
+    "legality": {
+      "legal": true,
+      "reason": "exact transposition-length/parity certificate",
+      "distances": [
+        0,
+        0
+      ],
+      "shared_step_sha256": "8433c7863d752405e51013a7e6ab94cefa0f190d87a202141d2b3ab4decd18c3"
+    },
+    "comparison_seconds": 2.5618856250075623
+  },
+  "supplied_key": {
+    "status": "OPTIMAL",
+    "seconds": 0.01167804200667888,
+    "build_seconds": 0.004252250073477626,
+    "branches": 0,
+    "conflicts": 0,
+    "path_variables": 166,
+    "model_variables": 229,
+    "model_constraints": 278,
+    "process_seconds": 1.1758644579676911,
+    "evaluation": {
+      "success": true,
+      "witness": true,
+      "held_valid": true,
+      "held_correct": 256,
+      "held_total": 256,
+      "held_exact": true,
+      "held_accuracy": 1.0,
+      "equivalence": {
+        "equivalent": true,
+        "pairs": 5
+      },
+      "legality": {
+        "legal": true,
+        "reason": "exact transposition-length/parity certificate",
+        "distances": [
+          0,
+          0
+        ],
+        "shared_step_sha256": "8433c7863d752405e51013a7e6ab94cefa0f190d87a202141d2b3ab4decd18c3"
+      }
+    }
+  },
+  "inequivalent_known_alias": {
+    "same_known": true,
+    "equivalence": {
+      "equivalent": false,
+      "pairs": 4,
+      "witness_pair": [
+        1,
+        1
+      ]
+    },
+    "held_out_caught": true,
+    "left_legal": true,
+    "right_legal": true
+  },
+  "tiny_exhaustive": {
+    "legal_gauged_keys": 15360,
+    "checks": [
+      {
+        "i": 0,
+        "expected_sat": true,
+        "status": "OPTIMAL",
+        "agrees": true
+      },
+      {
+        "i": 1,
+        "expected_sat": false,
+        "status": "INFEASIBLE",
+        "agrees": true
+      },
+      {
+        "i": 2,
+        "expected_sat": true,
+        "status": "OPTIMAL",
+        "agrees": true
+      },
+      {
+        "i": 3,
+        "expected_sat": false,
+        "status": "INFEASIBLE",
+        "agrees": true
+      },
+      {
+        "i": 4,
+        "expected_sat": true,
+        "status": "OPTIMAL",
+        "agrees": true
+      },
+      {
+        "i": 5,
+        "expected_sat": false,
+        "status": "INFEASIBLE",
+        "agrees": true
+      },
+      {
+        "i": 6,
+        "expected_sat": true,
+        "status": "OPTIMAL",
+        "agrees": true
+      },
+      {
+        "i": 7,
+        "expected_sat": true,
+        "status": "OPTIMAL",
+        "agrees": true
+      },
+      {
+        "i": 8,
+        "expected_sat": true,
+        "status": "OPTIMAL",
+        "agrees": true
+      },
+      {
+        "i": 9,
+        "expected_sat": false,
+        "status": "INFEASIBLE",
+        "agrees": true
+      },
+      {
+        "i": 10,
+        "expected_sat": true,
+        "status": "OPTIMAL",
+        "agrees": true
+      },
+      {
+        "i": 11,
+        "expected_sat": false,
+        "status": "INFEASIBLE",
+        "agrees": true
+      },
+      {
+        "i": 12,
+        "expected_sat": true,
+        "status": "OPTIMAL",
+        "agrees": true
+      },
+      {
+        "i": 13,
+        "expected_sat": false,
+        "status": "INFEASIBLE",
+        "agrees": true
+      },
+      {
+        "i": 14,
+        "expected_sat": true,
+        "status": "OPTIMAL",
+        "agrees": true
+      },
+      {
+        "i": 15,
+        "expected_sat": false,
+        "status": "INFEASIBLE",
+        "agrees": true
+      }
+    ],
+    "all_pass": true
+  }
+}

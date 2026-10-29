@@ -1,0 +1,175 @@
+{
+  "task": "step84 sparse-action tiny 100x gate",
+  "start_utc": "2026-10-29T09:40:38+00:00",
+  "total_awake_cap_seconds": 10800,
+  "worker_threads": 1,
+  "concurrent_solves": 1,
+  "cells": [
+    {
+      "N": 11,
+      "A": 5,
+      "m": 1,
+      "doses": [
+        220,
+        440
+      ]
+    },
+    {
+      "N": 13,
+      "A": 6,
+      "m": 1,
+      "doses": [
+        312,
+        624
+      ]
+    },
+    {
+      "N": 17,
+      "A": 7,
+      "m": 2,
+      "doses": [
+        476,
+        952
+      ]
+    },
+    {
+      "N": 23,
+      "A": 8,
+      "m": 2,
+      "doses": [
+        736,
+        1472
+      ]
+    }
+  ],
+  "rounding": "m=round-half-up(8N/83); 2m/N approximates 16/83",
+  "model": "Emit D[r[a]], then D <- D composed with U[a]; U[a]=S composed with a product of exactly m independent random transpositions, repeated endpoints allowed. S is one N-cycle. Distinct readers have S(R) disjoint R. Each letter action is redrawn only to enforce U[a](R) excludes r[a]. Same-key reset for each body.",
+  "gauge": "D0=id via relabeling each physical position by its initial ciphertext label. S remains an unknown N-cycle. This quotients the same N! position gauge as canonical S(i)=i+1 with D0 unknown; no component is supplied.",
+  "equivalence": "Identical ciphertext for EVERY finite plaintext over the fixed named alphabet, from reset. Exact synchronized-pair BFS from all (r[a],r2[a]) under (U[b],U2[b]); every reached pair must have equal D labels; <=N^2 pairs. This checks all reversed action words, hence all histories.",
+  "success": "First returned complete legal key re-encrypts all known bodies, decrypts the 256-character held-out reset body exactly, and passes exact all-word key-equivalence BFS. All-word-equivalent deterministic keys with injective reader banks have unique plaintext, so this is stricter than >=98% and implements its trivial-equivalence proviso. No supplied-key or oracle result counts.",
+  "heldout_length": 256,
+  "heldout_access": "ciphertext and plaintext both withheld from solver; evaluator only",
+  "source": "Contiguous normalized windows from nine hash-pinned public books, 2 equal-length known reset bodies and one independent held-out reset body. NFC uppercase, keep language A-Z [plus \u00c5\u00c4\u00d6 for FI], collapse other characters to single SPACE; map fixed character index modulo A. No language scorer or corpus lookup in solver.",
+  "source_pins": [
+    {
+      "language": "en",
+      "book": 1400,
+      "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+      "bytes": 1058204,
+      "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8",
+      "verified": true
+    },
+    {
+      "language": "en",
+      "book": 1342,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+      "bytes": 772386,
+      "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75",
+      "verified": true
+    },
+    {
+      "language": "en",
+      "book": 5186,
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "verified": true
+    },
+    {
+      "language": "fi",
+      "book": 11940,
+      "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+      "bytes": 691477,
+      "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7",
+      "verified": true
+    },
+    {
+      "language": "fi",
+      "book": 13691,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+      "bytes": 878149,
+      "sha256": "0183ad86ab8b1c45547c3faff7b73892886b57d5f19613ff530803bb068c6bdf",
+      "verified": true
+    },
+    {
+      "language": "fi",
+      "book": 13920,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+      "bytes": 937043,
+      "sha256": "8c9bf20b2c61f6928b98273422e93bd3e3f7363ad7e0d76e867feb61195c8888",
+      "verified": true
+    },
+    {
+      "language": "fi",
+      "book": 36190,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt",
+      "bytes": 598274,
+      "sha256": "868485857fa444782287c0f5aa1de826f8f35cc4e007d6c3e3ff8eca51aaa3a9",
+      "verified": true
+    },
+    {
+      "language": "fi",
+      "book": 7000,
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "verified": true
+    },
+    {
+      "language": "fi",
+      "book": 45046,
+      "path": "data/raw/gutenberg_45046_finnish.txt",
+      "bytes": 539923,
+      "sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2",
+      "verified": true
+    }
+  ],
+  "book_schedule": "Each cohort: four EN indices 0..3 cycle 1400/1342/5186, four FI cycle 11940/13691/13920/36190/7000/45046. Fresh cohort indices 4..7; all nine books occur across paired+fresh. Fixed index, never resample on outcomes.",
+  "seed": 202610298400,
+  "cohorts": [
+    "paired",
+    "fresh"
+  ],
+  "seed_formula": "seed + 100000*N + 1000*(cohort fresh) + language(EN0/FI100) + local index; separate random.Random(seed+99173) for source offsets",
+  "identifiability": "Before timing, audit all letter use, all observed labels, and oracle-path coverage. Also run exact generic alternative-(r,U) feasibility excluding planted r and U restricted to planted reachable sites, 5s hard cap per dose. UNSAT certifies all-word identification in the larger generic family; UNKNOWN is reported honestly, not called identifiable. No instance replacement or dose changes. Success itself still requires all-word certification, so unresolved uniqueness can never inflate gate credit.",
+  "solver": "CP-SAT one worker seed840029, inverse-card paths ending at last emission; generic arbitrary per-letter permutation/inverse; sparse unknown Hamiltonian-cycle S with shared-domain swaps, reified sparse defect indicators <=2m, and exact m transposition endpoints. No hints, no component supply, first feasible witness only.",
+  "per_instance_cap_seconds": 30,
+  "identifiability_cap_seconds": 5,
+  "external_timeout": "cap+1 seconds including interpreter startup and build; parent kills and joins only its own child. Reported comparison time is child process wall time including imports/build; all timeout comparison times set to cap.",
+  "baseline": "8 paired instances per N, 4EN/4FI, at both doses. Stop growing after the first N with zero qualifying successes in both doses. A SAT but wrong held-out or uncertified key is not solved.",
+  "sparse": "Same 8 plus 8 fresh per tested N, both doses; only sizes reached in baseline. Exact same seeds/packets for paired ratios.",
+  "speedup": "Median of paired capped wall-time ratios generic/sparse at each N and dose; failures/UNKNOWN use 30s. Also ratio of marginal medians. Gate primary dose is the larger frozen dose. Report all doses without picking the better one.",
+  "gate": "At larger dose: >=100x median paired speedup at BOTH largest tested N where baseline has >=1/8 success, requiring two such N; OR sparse >=6/8 paired successes at a tested N where generic <=1/8. Fresh >=6/8 is additionally required at any winning cell. All successes satisfy the exact Stage0 rule.",
+  "controls": "At N11 both doses: 4EN/4FI m0 and full-mixing, paired generic/sparse, 30s each. m0 exact common N-cycle; full arbitrary U conditioned no-double. Sparse full mode removes sparse constraints and equals generic to demonstrate no artificial representation gain. Also 16 tiny N5/A2/m1 exact-enumeration SAT/UNSAT controls; m0 hand case; supplied key fixed CP check and physical replay; two legal inequivalent keys with identical short known text and divergent held-out outputs.",
+  "scaling": "Only if gate passes: N29/A8/m3,41/A8/m4,59/A8/m6,83/A8/m8,4 plants2EN2FI per cell; known length1027 across fixed lengths98/102/117/101/136/123/118/119/113; cap120s; holdout256. Last cell m16 secondary only if >=1800s remains. Stop before 9000s to reserve delivery. Main tiny failure means no scaling plants generated.",
+  "validation": "Independently replay first four successful unknown recoveries in deterministic order with physical inverse-position code; if fewer, replay all and explicitly report shortfall. Fixed-key controls earn no recovery credit.",
+  "code_sha256": {
+    "scripts/sparse_action_solver_20261029.py": "baa185ec6e001433b287f5e37a4185b1477bf848dffca9d2b330ae21257c4bfb",
+    "scripts/sparse_action_verify_20261029.py": "8cad338ee17d8f4866b3190959e5bdca3a17f73f0f6e22fd0b57ead5176f4673",
+    "scripts/sparse_action_run_20261029.py": "c425c0efb67fcee16cd3604cd2bbb5aed6d14c8eac073da93b9cf3c737f74ae4"
+  },
+  "input_allowlist": [
+    "AGENTS.md",
+    "notes/IDEAS.md",
+    "notes/KNOWN_PLAINTEXT_LADDER_20261029.md",
+    "notes/CYCLE3_PROPAGATION_SOLVER_20261029.md",
+    "notes/CYCLE3_R1R2_LADDER_20261029.md",
+    "notes/CARD_REDTEAM_20261029.md",
+    "results/card_redteam_20261029/REPRODUCE.md",
+    "results/card_redteam_20261029/PROVENANCE.json",
+    "scripts/card_redteam_20261029.py",
+    "scripts/card_redteam_20261029.cjs",
+    "scripts/card_redteam_run_20261029.py",
+    "scripts/mixing_dial_flatness_20261029.cjs",
+    "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+    "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+    "data/reference_texts/kalevala_english_pg5186.txt",
+    "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+    "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+    "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+    "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt",
+    "data/reference_texts/kalevala_finnish_pg7000.txt",
+    "data/raw/gutenberg_45046_finnish.txt"
+  ],
+  "blindness": "Separate sibling generated packets/answers/output directories; child receives packet path only. No OS-level evaluator isolation claimed. Synthetic feasibility benchmark, NOT an owner ciphertext-only recovery gate."
+}
