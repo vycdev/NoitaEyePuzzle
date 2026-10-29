@@ -1,0 +1,39 @@
+{
+  "alternative_key": true,
+  "cases": 256,
+  "fibers": 108,
+  "finalizer": {
+    "bad_permutation": "BAD_WITNESS",
+    "corrupted": "BAD_WITNESS",
+    "invalid_model": "MODEL_INVALID",
+    "missing": "INVALID_FILE",
+    "partial": "BAD_WITNESS",
+    "truncated": "INVALID_FILE",
+    "unknown": "UNKNOWN",
+    "unsat": "INFEASIBLE",
+    "valid": "VALID"
+  },
+  "keys_enumerated": 600,
+  "legal_actions": [
+    5,
+    5
+  ],
+  "mutants_rejected": [
+    "update timing",
+    "shuffle",
+    "action",
+    "reset"
+  ],
+  "noncommuting": [
+    {
+      "n": 5,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 6,
+      "status": "OPTIMAL"
+    }
+  ],
+  "sat": 108,
+  "unsat": 148
+}

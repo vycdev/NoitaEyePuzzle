@@ -1,0 +1,44 @@
+{
+  "bank_ejection": "for every a,b, (T_a(r_b)+1) mod N != r_a",
+  "code": {
+    "bytes": 13508,
+    "sha256": "000bf0982756e41462fa392df8d33c002efe0883e1a0a8255d330a8c5a2107fe"
+  },
+  "frozen_utc": "2026-10-29T19:04:37.898304+00:00",
+  "limits": "10800 awake seconds total; reserve 1200 seconds for delivery; no main run if pilot fails",
+  "model": "one legal complete action choice per letter; all-different initial card positions; shared action maps and explicit card positions at every known tick; reset to initial positions per body; emit first; no symmetry or hint",
+  "readers": "2a",
+  "scope": "synthetic only; known text; no Eye input or recovery-gate credit",
+  "seed_cases": [
+    [
+      12,
+      4,
+      259100000
+    ],
+    [
+      12,
+      4,
+      259100001
+    ],
+    [
+      20,
+      6,
+      259100002
+    ],
+    [
+      20,
+      6,
+      259100003
+    ]
+  ],
+  "shuffle": "p+1 mod N",
+  "solver": {
+    "max_time_in_seconds": 600,
+    "ortools_version": "9.15.6755",
+    "seed": 259,
+    "selection": "first verified SAT witness",
+    "stop_after_first_solution": true,
+    "workers": 1
+  },
+  "source": "Python random.Random(seed); sample(range(N),N) deck; choice uniformly in ordered complete legal action list per letter; prefix i mod A for 8, random shared next 8 for first two, independent random suffixes; lengths 40,48,56; no rejection"
+}
