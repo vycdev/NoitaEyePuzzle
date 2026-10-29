@@ -1,0 +1,6 @@
+{
+  "stage": "post-seal historical counter comparison, first attempt",
+  "failure": "The scientific process's runtime open guard rejected the previously allowlisted completed-341 floors.py before the comparison loaded it.",
+  "scope": "Post-seal auxiliary comparison only. The sealed pilot/main streams, tables, inference, and clean rebuild had already completed and were not changed.",
+  "resolution": "The comparison helper explicitly adds the already declared exact historical counter and table paths to its own process-local allowlist and is rerun; the frozen study code and sealed artifacts remain unchanged."
+}

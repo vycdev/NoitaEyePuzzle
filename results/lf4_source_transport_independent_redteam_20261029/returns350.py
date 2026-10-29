@@ -1,6 +1,7 @@
 """Independent integer return and full-suffix audit for synthetic packets."""
 from collections import Counter
 from fractions import Fraction
+import math
 from itertools import combinations
 
 def measure(packet):
@@ -18,8 +19,18 @@ def measure(packet):
     elif n:c[n]+=1;n=0
   if d==24 and end>=49:
    eligible+=1;templates+=int(all((a[t]==b[t]) == (28<=t<32 or 36<=t<49) for t in range(24,49)))
- total=sum(hits[:32]);early=sum(hits[:8])
- return {'hits':hits,'opportunities':opp,'S2':total,'E8':[early,total] if total else None,'histogram':dict(sorted(hist.items())),'full_histogram':dict(sorted(full.items())),'d24_opportunities':eligible,'d24_masks':templates}
+ total=sum(hits[:32]);early=sum(hits[:8]);allhits=sum(hits)
+ bins=[sum(hits[i:j]) for i,j in ((0,4),(4,8),(8,16),(16,32),(32,64))]
+ os=[sum(opp[i:j]) for i,j in ((0,4),(4,8),(8,16),(16,32),(32,64))]
+ marg=[None]*4
+ if total and all(os[:4]):
+  xs=[2.5,6.5,12.5,24.5];ys=[math.log((v+.5)/w) for v,w in zip(bins[:4],os[:4])];W=sum(os[:4]);xm=sum(x*w for x,w in zip(xs,os))/W;ym=sum(y*w for y,w in zip(ys,os))/W
+  slope=sum(w*(x-xm)*(y-ym) for x,y,w in zip(xs,ys,os))/sum(w*(x-xm)**2 for x,w in zip(xs,os))
+  plateau=sum(bins[1:4])/sum(os[1:4]);near=sum(bins[1:3])/sum(os[1:3]);flat=(bins[3]/os[3])/near if near else None;er=(bins[0]/os[0])/plateau if plateau else None
+  ratio=er/flat if er is not None and flat else ('+inf' if er and flat==0 else None)
+  marg=[bins[0]/total,bins[3]/total,slope,ratio]
+ return {'hits':hits,'opportunities':opp,'S2':total,'E8':[early,total] if total else None,'histogram':dict(sorted(hist.items())),'full_histogram':dict(sorted(full.items())),'d24_opportunities':eligible,'d24_masks':templates,'marginals155':marg,'Lmax':max(hist,default=0),'N4':sum(v for k,v in hist.items() if k>=4),'N8':sum(v for k,v in hist.items() if k>=8),'RF':sum(k*v for k,v in hist.items() if k>=2)/allhits if allhits else None}
+
 
 def test():
  def packet(bits):return [[0,1]+[1]*len(bits),[0,2]+[1 if b else 2 for b in bits]]
