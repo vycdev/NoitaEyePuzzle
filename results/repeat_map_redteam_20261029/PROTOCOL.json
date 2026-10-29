@@ -1,0 +1,166 @@
+{
+  "task": "repeat-map red-team replication",
+  "start_utc": "2026-10-29T02:01:23+00:00",
+  "freeze_utc": "2026-10-29T02:03:25.406629+00:00",
+  "awake_cap_seconds": 10800,
+  "clock": "UTC elapsed conservatively charged, never-sleep Mac; monotonic baseline plus initial elapsed; all waits and delivery charged",
+  "authorization": "owner/orchestrator Tier 1; no questions, no subagents; at most six total workers/threads; no Eye fitting or recovery credit",
+  "independence_order": [
+    "Read AGENTS and written step67/step58/step60/step66 notes only before freeze. Published Eye numerical results were exposed in the task and notes.",
+    "Implement and run independent Python detector and union-find from written specifications, without reading/importing step67 or step58 scripts. Read only named MAPS and messages after freeze.",
+    "Seal independent Stage1 code and REBUILD before opening step67 scripts for comparison and Stage2/3 reuse. Any adapter edits or leaks logged.",
+    "After Stage1, consult frozen null, generator and early-exit counter code. No claim that later stages independently reimplement the cipher or sampler."
+  ],
+  "allowlist": [
+    "AGENTS.md",
+    "notes/IDEAS.md",
+    "notes/REPEAT_MAP_20261029.md",
+    "notes/ISOMORPH_SELECTION_MATCHED_20261028.md",
+    "notes/SELECTION_MATCHED_FAMILIES_20261028.md",
+    "notes/MATCHED_DOSE_RATIOS_20261029.md",
+    "notes/REPETITION_STRUCTURE_CATALOGUE_20261029.md",
+    "results/passage_map_group_structure_20261029/MAPS.json",
+    "data/derived/messages.json",
+    "named historical receipts/sources/scripts referenced by these notes; all further reads explicitly logged"
+  ],
+  "stage1": {
+    "detector": "c0 removed; cut earlier longest common prefix; all positive self-lags; bijective pattern; len>=24, strength len-distinct>=3, literal equality<=1/4; two-sided maximal; every overlapping maximal retained",
+    "graph": "union aligned positions in all18 frozen unoriented passages; no equal-label within-window edges; classes all nontrivial position components; independent BFS check",
+    "success": [
+      363,
+      111,
+      252,
+      {
+        "2": 41,
+        "3": 17,
+        "4": 35,
+        "5": 18
+      }
+    ],
+    "self_expected": [
+      [
+        "east1",
+        28,
+        32,
+        58,
+        60,
+        86,
+        3,
+        0
+      ],
+      [
+        "west1",
+        30,
+        31,
+        57,
+        61,
+        87,
+        5,
+        25
+      ],
+      [
+        "west1",
+        30,
+        32,
+        65,
+        62,
+        95,
+        6,
+        24
+      ],
+      [
+        "east2",
+        35,
+        36,
+        64,
+        71,
+        99,
+        6,
+        25
+      ],
+      [
+        "east2",
+        35,
+        38,
+        70,
+        73,
+        105,
+        6,
+        23
+      ]
+    ],
+    "stop_rule": "If graph changes after diagnosis, finish Stage2 and stop synthetic stages."
+  },
+  "stage2": {
+    "budget_seconds": 4000,
+    "pilot_budget_seconds": 500,
+    "pilot_fraction": 0.125,
+    "pilot": "4 dispersed chains; burn65536 thin1024 retained1024 each, bounded500s; exclude pilot from main; choose main by runtime and changed-guard autocorrelation only",
+    "main": "8 dispersed fresh chains; target burn262144 thin1024 retained4096 each. If pilot runtime projects >3300s, use largest power-of-two retained>=1024 fitting3300s; if not feasible report blocked. No endpoint/p-value-dependent length selection.",
+    "diagnostics": [
+      "not_fully_linked_count",
+      "wholly_unlinked_count",
+      "total_self",
+      "changed_positions"
+    ],
+    "certification": "all endpoints max(rank-normalized split,folded split) Rhat<=1.01 and bulkESS>=400. Constant endpoints flagged; undefined diagnostics do not pass. Empirical diagnostics only, no finite-time proof.",
+    "endpoints": {
+      "a": "count not-fully-linked maximal self windows >=5",
+      "b": "count wholly-unlinked maximal self windows >=1"
+    },
+    "tail": "inclusive add-one (1+exceed)/(N+1); raw and Bonferroni2; smallest corrected p=2/(N+1); no p certified unless every diagnostic passes; pilot discarded"
+  },
+  "stage3": {
+    "packing_pilot": 200,
+    "power_pilot": 16,
+    "main_per_variant": 64,
+    "mechanism_split": "32cycle83_cycle3_50 and32full_xgak per variant; balanced pilot8+8",
+    "variants": [
+      "step67 two-copy lag30-40 variant unchanged",
+      "eye-matched: same intact motif twice in west1-like body and twice in east2-like body with lags30/35; motif<=30; all other R1 memberships retained where packing permits; rejection by geometry only"
+    ],
+    "source": "step66 R1 p=.6, frozen public books, twelve-percent background edits; known planted plaintext internal only; emit no passages",
+    "trials": {
+      "packing": [
+        9240000,
+        9240199
+      ],
+      "power": [
+        9250000,
+        9250015
+      ],
+      "main_multi": [
+        9260000,
+        9260063
+      ],
+      "main_eye": [
+        9270000,
+        9270063
+      ],
+      "control": [
+        9280000,
+        9280063
+      ]
+    },
+    "power_rule": "trial-level cluster bootstrap of pilot whole-component precision, project halfwidth by sqrt(16/64); also class-size2/3/4/5 effective cluster count. Require projected 95% halfwidth<=.10 overall for each variant, and report per-size widths/availability; otherwise stop main and report. No treating all edges as independent.",
+    "summaries": [
+      "entirely-correct classes by size2/3/4/5 with denominators",
+      "deduplicated direct-edge and full-transitive per-edge precision; second-order only",
+      "same-body correctness",
+      "eye-matched planted four-copy core fully correct and fully represented"
+    ],
+    "safe_rule": "name direct/full only if pooled precision>=.90 in each variant and each mechanism; report trial bootstrap intervals and do not call any specific Eye edge proven. Otherwise none."
+  },
+  "stage4": {
+    "data": "same eye-matched64 plus64 fresh no-in-body-copy R1p.6 controls,32 per mechanism; no Eye ciphertext/maps read",
+    "counter": "step65 early-exit length<=8; closure limit1380 relation2380; 120seconds and2billion nodes per packet; ABOVE retained as right-censored, caps unavailable",
+    "rates": [
+      "max>=4 distinct offsets in one pair",
+      "some sorted offset4-subset gaps30,5,30 (and reverse)",
+      "closure/passages>=69/18, relation/passages>=119/18 separately and jointly",
+      ">=1 wholly-unlinked self window after redetecting cross graph"
+    ],
+    "interpretation": "descriptive, known Eye vector; ranks exploratory"
+  },
+  "delivery": "all required compact receipts; notes/IDEAS pending rows folded; five full plain-English daily-summary sentences; update existing research-map node; required map tests and staged artifact budget; commit and push origin main through isolated checkout; preserve historical files and AGENTS"
+}

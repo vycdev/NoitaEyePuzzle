@@ -1,0 +1,17 @@
+{
+  "utc": "2026-10-29T03:21:23.452963+00:00",
+  "source_sha256": "08aa3f38dcdcb7bb24799e2676b36b197c00d9bee9777a2ffc37a41531cbb58a",
+  "purpose": "survive model/controller interruption while completing identical frozen null draws and numerical checks; no Git or external actions",
+  "monitored_pid": 98272,
+  "ownership_evidence": "PID identified only by lsof on exact task-owned main_trace_recovered_2.jsonl open file",
+  "poll_seconds": 15,
+  "busy_wait": false,
+  "deadline": "original UTC start+10800seconds minus300seconds delivery reserve",
+  "max_automatic_recoveries": 3,
+  "automatic_actions": "only after owned worker exits: preserve longest valid ordered prefix from named owned traces, reconstruct same seeded sampler, append missing fixed draws; once complete run strict diagnostics and independent time-domain audit; then exit",
+  "statistical_settings_changed": false,
+  "original_stage_allocation_departure": "already prospectively recorded in INTERRUPTION_RECOVERY_2.json; not an untouched full-protocol claim",
+  "liveness_method": "lsof read-only query restricted to exact owned trace paths; no signal-based sibling process query",
+  "initial_helper_failure": "sandbox PermissionError on signal0; helper exited, sampler unaffected; failed helper log/state/receipt preserved under generated/SUPERVISOR_FAILED_1_*",
+  "restart_utc": "2026-10-29T03:22:23.596570+00:00"
+}

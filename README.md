@@ -1,6 +1,6 @@
 # Noita Eye Messages
 
-**Unsolved; no readable Eye text or key recovered.** The [repeat-map study](notes/REPEAT_MAP_20261029.md) passes its synthetic direct-equality and separation gates, then conditionally links 363 Eye positions into 111 groups. It implies 25-character repeats at W1 lag30 and E2 lag35, with a 29.07% copied-material budget. Same-body precision is only 73.13% in multi-copy controls, and four of five self windows extend already implied cores; these limits qualify the book census and null result. Next: test whole-component and same-message repeat reliability on fresh synthetic plants.
+**Unsolved; no readable Eye text or key recovered.** The [repeat-map red-team replication](notes/REPEAT_MAP_REDTEAM_20261029.md) exactly reproduces the 363-position/111-class map and all five self windows. Its fresh 32,768-draw null passes the stricter mixing rule, with the internal stage allocation exceeded after two controller interruptions. Fresh synthetic tests give 90.83%/90.33% direct precision but 79.99%/72.70% after closure, and one eye-matched cipher subgroup falls below 90%. Only 1/64 eye-matched four-copy segments is entirely correct and fully linked, so no hard crib skeleton is validated. Next: validate a passage-edge filter on fresh synthetic cases.
 
 ## Earlier October27 ring assignment study
 

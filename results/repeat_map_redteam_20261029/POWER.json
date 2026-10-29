@@ -1,0 +1,144 @@
+{
+  "pass": true,
+  "pilot_rows": 32,
+  "variants": [
+    {
+      "variant": "multi",
+      "n": 16,
+      "overall": {
+        "correct": 714,
+        "total": 900,
+        "fraction": 0.7933333333333333,
+        "ci95": [
+          0.7554731334095506,
+          0.8290228080535438
+        ],
+        "projected_halfwidth64": 0.0183874186609983,
+        "trials_with_denominator": 16,
+        "bootstrap_valid_replicates": 5000
+      },
+      "by_size": {
+        "2": {
+          "correct": 262,
+          "total": 334,
+          "fraction": 0.7844311377245509,
+          "ci95": [
+            0.6855817613548202,
+            0.8338669201941253
+          ],
+          "projected_halfwidth64": 0.03707128970982629,
+          "trials_with_denominator": 15,
+          "bootstrap_valid_replicates": 5000
+        },
+        "3": {
+          "correct": 65,
+          "total": 90,
+          "fraction": 0.7222222222222222,
+          "ci95": [
+            0.0,
+            0.8516483516483516
+          ],
+          "projected_halfwidth64": 0.2129120879120879,
+          "trials_with_denominator": 9,
+          "bootstrap_valid_replicates": 5000
+        },
+        "4": {
+          "correct": 8,
+          "total": 19,
+          "fraction": 0.42105263157894735,
+          "ci95": [
+            0.0,
+            0.5714285714285714
+          ],
+          "projected_halfwidth64": 0.14285714285714285,
+          "trials_with_denominator": 6,
+          "bootstrap_valid_replicates": 4999
+        },
+        "5": {
+          "correct": 2,
+          "total": 5,
+          "fraction": 0.4,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "projected_halfwidth64": 0.25,
+          "trials_with_denominator": 4,
+          "bootstrap_valid_replicates": 4950
+        }
+      },
+      "pass": true,
+      "all_sizes_projected_within10": false
+    },
+    {
+      "variant": "eye",
+      "n": 16,
+      "overall": {
+        "correct": 544,
+        "total": 724,
+        "fraction": 0.7513812154696132,
+        "ci95": [
+          0.6944444444444444,
+          0.801334965034965
+        ],
+        "projected_halfwidth64": 0.026722630147630155,
+        "trials_with_denominator": 15,
+        "bootstrap_valid_replicates": 5000
+      },
+      "by_size": {
+        "2": {
+          "correct": 199,
+          "total": 242,
+          "fraction": 0.8223140495867769,
+          "ci95": [
+            0.7019074675324675,
+            0.8850621820237422
+          ],
+          "projected_halfwidth64": 0.045788678622818685,
+          "trials_with_denominator": 13,
+          "bootstrap_valid_replicates": 5000
+        },
+        "3": {
+          "correct": 43,
+          "total": 68,
+          "fraction": 0.6323529411764706,
+          "ci95": [
+            0.0,
+            0.8513513513513513
+          ],
+          "projected_halfwidth64": 0.21283783783783783,
+          "trials_with_denominator": 10,
+          "bootstrap_valid_replicates": 5000
+        },
+        "4": {
+          "correct": 15,
+          "total": 40,
+          "fraction": 0.375,
+          "ci95": [
+            0.0,
+            0.5555555555555556
+          ],
+          "projected_halfwidth64": 0.1388888888888889,
+          "trials_with_denominator": 8,
+          "bootstrap_valid_replicates": 5000
+        },
+        "5": {
+          "correct": 4,
+          "total": 11,
+          "fraction": 0.36363636363636365,
+          "ci95": [
+            0.0,
+            0.5714285714285714
+          ],
+          "projected_halfwidth64": 0.14285714285714285,
+          "trials_with_denominator": 5,
+          "bootstrap_valid_replicates": 4995
+        }
+      },
+      "pass": true,
+      "all_sizes_projected_within10": false
+    }
+  ],
+  "rule": "projected trial-cluster95% halfwidth at64<=10 percentage points for whole-component precision in both variants; per-size projection separately shown; balanced mechanism strata;16 pilot trial IDs per variant paired across variants",
+  "interpretation": "planning estimate using sqrt(n) projection; finite pilot cannot guarantee achieved main uncertainty"
+}

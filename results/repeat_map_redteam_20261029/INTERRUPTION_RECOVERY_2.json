@@ -1,0 +1,18 @@
+{
+  "utc": "2026-10-29T03:09:41.157623+00:00",
+  "interruption_number": 2,
+  "reported_cause": "user reports transient model/network error; owned session44217 unavailable; no unrelated-process or power/event audit",
+  "valid_rows": 18929,
+  "last_row_identity": {
+    "chain": 4,
+    "draw": 2544
+  },
+  "bytes": 2817798,
+  "sha256": "33bf5ef3b5fc0a08fccb08d6cf7467587d63a0390be8436ded888ad355f76b6e",
+  "preserved_file": "generated/main_trace_interrupted_2.jsonl",
+  "fixed_draws_unchanged": true,
+  "tail_results_not_summarized_or_used_for_recovery": true,
+  "budget_departure": "Second interruption makes executor-allocated4000s null-stage deadline unattainable. Preserve original protocol. Continue identical fixed main draws under owner-resumed original10800s task cap, with a new1800s recovery-process deadline and900s delivery reserve. No new samples, seeds, endpoints, thinning, burn, diagnostics or tail-dependent stopping. Report allocation overrun separately from empirical mixing certification. This is a disclosed administrative exception, not an untouched protocol claim.",
+  "recovery_deadline_utc": "2026-10-29T03:39:41.157623+00:00",
+  "rule": "replay exact cached prefix with all RNG-dependent checks and full detector checks every128draws plus last; append missing only; preserve both interrupted traces"
+}

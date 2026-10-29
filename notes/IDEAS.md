@@ -1,8 +1,21 @@
-On October 29, 2026, we tested whether matching ciphertext patterns identify repeated hidden text.
-Artificial examples gave 91.37% accuracy for direct matches and separated 95 of 96 held-out plant and shuffled cases.
-Under this assumption, the Eye passages link 363 positions into 111 groups and require two short repeats inside individual messages.
-The same-message implications were less reliable in artificial examples, so the book census cannot by itself rule out prose.
-No readable Eye text appeared, and the next task is to test the reliability of whole repeated sections on fresh artificial examples.
+On October 29, 2026, we independently rebuilt the published map of repeated Eye patterns and matched every reported count and window.
+The map still joins 363 positions into 111 groups, but these are assumptions about hidden text rather than recovered words.
+Fresh artificial messages showed that entire groups are often wrong even when about 90 percent of direct matches are right.
+The stricter random-message check passed, but no tested collection of hard text matches met the required accuracy in every group.
+No readable Eye text appeared, and the next task is to validate a way of filtering unreliable matches before building a solver.
+
+## Repeat-map red-team replication — October 29, 2026
+
+Owner/orchestrator Tier 1; independent rebuild before historical-code consultation, synthetic-only precision/mechanism stages, no key/text fitting, recovery credit, readable Eye output or Tier 2. [Report](REPEAT_MAP_REDTEAM_20261029.md).
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier 1 / RMR-rebuild | Written detector rules reproduce the published graph and self windows. | Independent Python detector/union-find plus BFS before step 67 code consultation. | NOTHING / no discrepancy: 363/111/252; 41×2,17×3,35×4,18×5; 18 passages, 2 spans, 5 self windows exact. | Expected values already exposed; deterministic replication, no decode. |
+| 2026-10-29 / Tier 1 / RMR-null | The two self-window endpoints survive the stricter mixing rule. | Discarded 4096 pilot; fresh 32768 main, burn 262144,thin 1024,8 chains; Bonferroni 2. | UNCLEAR / PASS: min ESS 6258.4; corrected p6.1033294e-05/0.001464799. | Empirical mixing only; 4000 s stage allocation overrun after 2 interruptions; preserves A–E, not 18 passages; known exposed target. |
+| 2026-10-29 / Tier 1 / RMR-components | Whole components and a direct-only skeleton remain reliable in multi-copy plants. | 16 pilot/64 main per variant, 32 per mechanism; trial-cluster intervals; 192 independent graph audits. | UNCLEAR / no safe skeleton: direct 90.83%/90.33%,closure 79.99%/72.70%; eye-full-XGAK direct 89.63%; four-copy 5/64 and 1/64. | Size 2–5 whole purity 75.7/62.7/38.9/48.4% original, 77.4/63.3/51.9/76.3% eye; rare bins wide; overall power gate does not guarantee per-size±10. |
+| 2026-10-29 / Tier 1 / RMR-mechanism | In-body copies reproduce four offsets and unlinked self windows under both ciphers. | Eye-matched 64 versus 64 no-in-body controls; length 8 counter; all 128 complete. | UNCLEAR / four offsets 24/32 cycle 3,27/32 full; unlinked 0/32,1/32; controls all 0; 50 ABOVE/0 caps. | Ratios overlap controls; known vector comparisons exploratory; partial bounds retained. |
+
+NEXT: Calibrate a passage-edge filter on fresh eye-matched synthetic plants, then test whether every mechanism reaches at least 90% precision before using any hard crib skeleton.
 
 ## Repeat map — October 29, 2026
 

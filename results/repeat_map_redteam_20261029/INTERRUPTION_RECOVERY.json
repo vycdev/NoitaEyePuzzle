@@ -1,0 +1,20 @@
+{
+  "utc": "2026-10-29T02:37:58.845836+00:00",
+  "reported_interruption": "user reports transient model/network error",
+  "original_session": "58810 unavailable; no other-process or power/event audit",
+  "last_clock": {
+    "stage": "2_main_c1_d3840",
+    "utc": "2026-10-29T02:21:28.386Z",
+    "awake_seconds": 1205.386
+  },
+  "valid_rows": 8035,
+  "last_row_identity": {
+    "chain": 1,
+    "draw": 3938
+  },
+  "original_trace_bytes": 1196243,
+  "original_trace_sha256": "0c381def42bd2343c6129bdc088e129b4f2e975dc291850cc699913e28708665",
+  "complete_prefix_sha256": "0c381def42bd2343c6129bdc088e129b4f2e975dc291850cc699913e28708665",
+  "recovery_rule": "Preserve original trace byte-for-byte. Recreate each started chain with identical seed/start/burn. For cached draws replay all proposals and residual draws; check changed and attempts for every draw and full detector endpoint replay every128draws plus last prefix draw. Copy cached output bytes; append only missing draws. Original eight4096 chains unchanged, no tail inspection or stopping rule change. All interruption and recovery time charged to original10800s clock; stage2 duration recorded.",
+  "main_trace_consultation": "read only chain/draw identities and hashes for recovery; no tail summary inspected"
+}
