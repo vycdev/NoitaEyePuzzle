@@ -1,4 +1,4 @@
-On October 29, 2026, we combined 39 lane handoffs containing 110 research rows and studied what a steady return rate can reveal.
+On October 29, 2026, we combined 40 lane handoffs containing 111 research rows and studied what a steady return rate can reveal.
 A single changed letter can produce steady returns, so that pattern alone does not reveal how many physical sites changed or how many later letters differ.
 Of 157 simulation settings, 133 met the strict comparison in every lag bin and 24 failed it, with every failure retained.
 The two-group deck with short source edits remains a conditional lead, while later lane checks still fail to explain the full return shape.
@@ -17,13 +17,21 @@ Owner/orchestrator step122/lane1, synthetic Tier1. [Report](FLAT_HAZARD_THEORY_2
 |2026-10-29 / Tier1 / FHT122-single|One legal fork may produce flat returns without later differences.|Legal m8/12/16/20 uniform+TC witnesses withk3;additionaluniform20k78;4000pairs each.|NOTHING / pathwise equality equals fixed-reader choice onall36000pairs;flatp1/16,0lateredits;7/9every-bin2SE,2fail.|Artificial two-letter source and unusual keys;logical existence only,not full Eye explanation.|
 |2026-10-29 / Tier1 / FHT122-bits|A valid stationary-reader assumption would restrict support choices.|Exact iid total+shape proxy95 rule; parity/distance counts;5040global+144class permutations.|UNCLEAR / globalmixk77–79,m20only,28.605supportbits or22.230after83rotations;unconditionalbounds77.605/82.908/~83/~83bits.|Flatness alone gives no lowerk bound or this reduction; support bits are not key entropy; no actual solver domain pruned.|
 |2026-10-29 / Tier1 / FHT122-geometry|Published pair censoring must be accounted for before a rate comparison.|All36published lengths/prefixes,windows16/32/64.|NOTHING /576/1152/2304opportunities,0censor,minavailable73;window32rate.0572917,late64half.0147569.|Published constants only;flat applieswindow32;initial35-entry/group transcription stopped before scores and was corrected prospectively for table.|
-|2026-10-29 / Tier1 / FHT122-fold|Shared ledger must retain lane verdicts and stops.|Fold39handoffs/110rows with original hashes,including all arrivals visible at publication rebases;source reports linked.|NOTHING / documentation only;113proceduralINCOMPLETE,114WEAK,111WINDOW-STABLE,112/115/117stops preserved alongside qualified later followups.|No rerun or retrospective gate credit;AGENTS unchanged.|
+|2026-10-29 / Tier1 / FHT122-fold|Shared ledger must retain lane verdicts and stops.|Fold40handoffs/111rows with original hashes,including all arrivals visible at publication rebases;source reports linked.|NOTHING / documentation only;113proceduralINCOMPLETE,114WEAK,111WINDOW-STABLE,112/115/117stops preserved alongside qualified later followups.|No rerun or retrospective gate credit;AGENTS unchanged.|
 
 NEXT: Measure action-key identifiability with S and readers supplied on fresh TC+BE(3) differential-return plants against same-source wrong-key and lag-only controls.
 
 ## Lane handoffs folded during step122 — October 29, 2026
 
 Steps 118 and 120 arrived on the first pull/rebase and are included. Documentation fold only; original verdicts, stop conditions and scope are retained below. No experiment was rerun and no recovery credit is added.
+
+### Step 147 handoff
+
+| 2026-10-29 / Tier 1 / TC repeat cribs | Test passage-only equality precision on TC m16, uniform m16 and TC TB3. | 32 pilot and 128 paired main trials per arm, balanced EN/FI; independent spec-first detector and graph checks. | Soft-crib numerical prerequisite met: direct 94.75%, 91.36%, 94.77%; closure 87.44%, 78.86%, 87.71%. | Hard components remain contaminated; procedurally incomplete because supplementary paired-analysis and bookkeeping code were written after plants; no Eye fit or recovery credit. [Report](TC_REPEAT_CRIB_PRECISION_20261029.md). |
+
+The synthetic direct equality estimates cleared the predeclared soft-crib threshold in all three models and both languages. Following their implications across whole connected groups exposed many false equalities, and a later supplementary analysis means the study did not satisfy the literal freeze-all-code requirement.
+
+Source report: [TC_REPEAT_CRIB_PRECISION_20261029.md](TC_REPEAT_CRIB_PRECISION_20261029.md).
 
 ### Step 148 handoff
 
