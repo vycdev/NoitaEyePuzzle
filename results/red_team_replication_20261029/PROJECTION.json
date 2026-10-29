@@ -1,0 +1,31 @@
+{
+  "catalogue_plants": 52224,
+  "scenarios": [
+    {
+      "assumption": "completed-pilot mixture",
+      "native_seconds_per_packet": 0.004987644597938144,
+      "native_CPU_hours_52224": 0.07235409763408934,
+      "ideal_wall_hours_6_workers": 0.012059016272348224,
+      "ideal_wall_hours_2_workers": 0.03617704881704467
+    },
+    {
+      "assumption": "pure_rotation_D2 trial0",
+      "native_seconds_per_packet": 10.2237,
+      "native_CPU_hours_52224": 148.31180799999998,
+      "ideal_wall_hours_6_workers": 24.718634666666663,
+      "ideal_wall_hours_2_workers": 74.15590399999999
+    },
+    {
+      "assumption": "cycle83_anchor_site_D2 trial0",
+      "native_seconds_per_packet": 45.647,
+      "native_CPU_hours_52224": 662.1858133333333,
+      "ideal_wall_hours_6_workers": 110.36430222222221,
+      "ideal_wall_hours_2_workers": 331.09290666666664
+    }
+  ],
+  "bracket_observed_attempts": 93,
+  "bracket_native_work_seconds": 3475.14276603,
+  "bracket_native_work_CPU_hours_scaled_by_51_times1024_over96": 525.1326846445334,
+  "projection_is_lower_bound": true,
+  "qualification": "Scenario scaling, not a calibrated forecast for51mechanisms. Capped or unattempted packets have unknown exact cost; scaled observed work is a lower-bound scenario and excludes detection, generation, I/O and finite-worker overhead. Other15mechanisms are unmeasured. No full catalogue launched."
+}

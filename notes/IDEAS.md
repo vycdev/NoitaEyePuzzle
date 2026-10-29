@@ -1,8 +1,22 @@
-On October 29, 2026, we prepared a catalogue of seventeen cipher settings at three levels of repeated source text.
-The first test stopped because the existing program could not count all the relationships in the most repetitive artificial messages.
-Among the completed settings, it kept the correct setting for 155 of 160 test messages, but the missing settings prevent a successful overall test.
-The complete catalogue and Eye comparison were therefore not run, and no readable Eye text appeared.
-The next task is to make the relationship counter handle dense artificial messages while preserving its exact answers.
+On October 29, 2026, we independently checked the repeated patterns reported in the Eye Messages.
+The new programs reproduced all eighteen passages and the published relationship counts, and finished the two artificial cases that had crashed the earlier program.
+A smaller random comparison supported the earlier rarity estimates, and both mathematical counterexamples were confirmed.
+The artificial repetition study exposed a large jump in relationships and some runs that still exceeded their time limits.
+No readable Eye text appeared, and the next task is to count dense cases faster while preserving exact answers.
+
+## Red-team replication — October 29, 2026
+
+Owner/orchestrator Tier 1; deterministic published-statistic replay authorized; no Eye key/plaintext/language-model fit, readable text, recovery-gate credit or Tier 2 promotion. [Report](RED_TEAM_REPLICATION_20261029.md).
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier 1 / RT-detector | Written detector rules independently reproduce all selected passages. | Python exhaustive-start detector; global relabel and within-body shuffle; native port audit. | NOTHING / no discrepancy: all 18 windows/arrows match; relabel 18 conjugated; shuffle 0; 32 null port checks agree. | Published statistics, no fresh holdout or key fit; [receipt](../results/red_team_replication_20261029/STAGE1.json). |
+| 2026-10-29 / Tier 1 / RT-counter | Exact streaming enumeration removes relation-Set memory failure. | Compiled constant-stack cycle enumeration; 485 pilot packets;96 dense subgraphs;3/4-map hand controls. | UNCLEAR for full catalogue: 69/119/17–59;485/485 + 96/96 agree; dense 15,629,994/65,976,863 closures in 10.2/45.6 s at 2.1 MB. | Original recursion≤8 contradicts written≤9; new counter exposes both; larger packets still time-cap. |
+| 2026-10-29 / Tier 1 / RT-certificates | Published affine and translation obstructions compose exactly. | Explicit partial-map composition and minimal fixed/moved words. | NOTHING for common labels: inverse M8 then M9 fixes 17, moves 54→82 / 73→14; A–E M2 then M8 fixes 79, moves 0→74. | Left-to-right protocol convention; translation subcheck executed after original-source snippet consultation. |
+| 2026-10-29 / Tier 1 / RT-null | Reduced block null preserves the rarity estimates. | New Python sampler/native detector; 4×2048; 65536 burn / 256 thin; R-hat≤1.05, ESS≥400. | UNCLEAR / numerical replication: mixing PASS, max R-hat 1.007112, min ESS 479.5; extras 13/8192, p .0017088; max-offset 0/8192, p .00012206. | Empirical certification; older shared-file sampler exposure qualifies source independence; raw floor1/8193,Bonferroni3 retained. |
+| 2026-10-29 / Tier 1 / RT-dose | Repetition dose brackets passage scale without automatically matching algebra. | Two step63 encoders×3doses×16plants; independent detector and bounded counter. | UNCLEAR: 96 fast vectors; 88/96 full exact; dose 0→1 mean passages .3125→35.25 and 2.5→46.375; D1 closures/passage 4339/12703 versus Eye3.833. | High-dose caps explicit; no completion-conditioned closure summaries, fractional-dose fit, family ranking or full catalogue. |
+
+NEXT: Develop an exact aggregated cycle counter for the written length-9 scope, with length-8 regression checks on the capped dense synthetic packets before another catalogue pilot.
 
 ## Rejewski-style fingerprint catalogue — October 29, 2026
 

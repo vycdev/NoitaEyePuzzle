@@ -1,6 +1,6 @@
 # Noita Eye Messages
 
-**Unsolved; no readable Eye text or key recovered.** The [fingerprint catalogue](notes/FINGERPRINT_CATALOGUE_20261029.md) freezes51mechanism/parameter/repetition cells and complete context encoders, but its power pilot stops because dense artificial messages exceed the existing relationship counter. Partial completed-cell results are reported; the full catalogue and Eye lookup remain unavailable. Next: verify a bounded exact timed-closure counter on synthetic packets before another catalogue pilot.
+**Unsolved; no readable Eye text or key recovered.** The [red-team replication](notes/RED_TEAM_REPLICATION_20261029.md) independently reproduces all 18 passages and the published relationship counts. A new bounded exact counter agrees on all 485 completed pilot packets and finishes both formerly crashing trial-0 packets, but reveals a written-length-9 versus implemented-length-8 discrepancy; larger dense packets still time-cap. The reduced random comparison supports the earlier rarity estimates. Next: aggregate exact cycle counts on dense synthetic packets before another catalogue pilot.
 
 ## Earlier October27 ring assignment study
 
