@@ -1,0 +1,50 @@
+{
+  "balanced_fixture_packets": 72,
+  "reconstruction": {
+    "source_rows": 18,
+    "packets_regenerated": 72,
+    "all_serialized_replays_identical": true
+  },
+  "route": {
+    "instrument_packets": 72,
+    "all_rows": 36,
+    "control_mask": "0/2",
+    "positive_mask": "2/2",
+    "independent_reducer": true,
+    "faults": {
+      "missing": {
+        "reason": "missing packets",
+        "sha256": "a39102907970b046913eec35d7468afb52897de538f9e9971f38372b566c3ec3"
+      },
+      "duplicate": {
+        "reason": "missing/duplicate/unexpected packet",
+        "sha256": "96ab9091070853b11ead0e8f49e35b10eb5197891790758ad75eb377b7142218"
+      },
+      "truncated": {
+        "reason": "",
+        "sha256": "452ec4079c0e8578e095e635b2b29881165162a1f15152db6619b6358f7b66fe"
+      },
+      "semantic": {
+        "reason": "physical mismatch",
+        "rehashed_sha256": "b01ac0412b9eb5d860cf4e12323d3ba5a71b3f2cdae9c9f1c22ca00d3aafc62a"
+      }
+    }
+  },
+  "short_vectors": {
+    "exhaustive_vectors": 8191,
+    "single_position_breaks": 50,
+    "named_boundary_cases": [
+      "exact13",
+      "exact17",
+      "d0",
+      "no_divergence",
+      "short",
+      "late_only",
+      "censored_body",
+      "censored_window"
+    ],
+    "unequal_length": true,
+    "discrepancies": 0
+  },
+  "correction": "Initial fixture IDs were both FI; full barrier repeated with first EN/FI after reducer enhancement. Earlier receipts retained in generated manifest."
+}

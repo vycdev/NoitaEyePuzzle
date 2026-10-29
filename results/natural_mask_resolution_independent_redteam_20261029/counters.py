@@ -27,7 +27,9 @@ def direct(a, b):
             'd24':d == 24, 'opportunities':opportunities, 'runs':runs,
             'any13':any(r[1]>=13 for r in runs), 'n4':sum(r[1]>=4 for r in runs),
             'n8':sum(r[1]>=8 for r in runs), 'equal':sum(r[1] for r in runs),
-            'repeated_equal':sum(r[1] for r in runs if r[1]>=2)}
+            'repeated_equal':sum(r[1] for r in runs if r[1]>=2),
+            'lag_opportunities':[int(eligible and d+k<n) for k in range(1,65)],
+            'lag_matches':[int(eligible and d+k<n and eq[d+k]) for k in range(1,65)]}
 
 def stream(a, b):
     d = None; window = []; runs = []; active = None; n = min(len(a),len(b))
@@ -53,4 +55,6 @@ def stream(a, b):
             'any13':any(size>=13 for _,size,_,_ in runs),
             'n4':sum(size>=4 for _,size,_,_ in runs),'n8':sum(size>=8 for _,size,_,_ in runs),
             'equal':sum(size for _,size,_,_ in runs),
-            'repeated_equal':sum(size for _,size,_,_ in runs if size>=2)}
+            'repeated_equal':sum(size for _,size,_,_ in runs if size>=2),
+            'lag_opportunities':[int(k<=len(window)) for k in range(1,65)],
+            'lag_matches':[int(k<=len(window) and window[k-1]) for k in range(1,65)]}

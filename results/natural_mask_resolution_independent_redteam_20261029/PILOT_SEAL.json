@@ -1,0 +1,25 @@
+{
+  "utc": "2026-10-29T21:42:54.082535+00:00",
+  "before_pilot_ciphertext": true,
+  "conversion": "For trial, Q.source(trial,A), published TC109.makeKey(m16,level3,c=.015673386,trial), and SHA256 salt306 fork/extra edits feed all cells. TB3/FA16/SR12 use published 271 E.key(id,base,trial); LF4 uses 304 LF.key(LF4,base,trial) which calls 271 E.key(RA12,base,trial): core8 salt271; three history entries initialized to zero, coefficients all +1, current input -1, guard and spare unchanged. Common source and base key matched across four arms and nine cells; complete derived keys fixed by trial/arm across cells.",
+  "endpoint": "first mismatch d>0; d..d+24 fixed 0000111100001111111111111; no sliding; lag 1..64 runs censored at earliest body/window end.",
+  "selector": "fixture first EN/FI >=321000000; pilot first 4 EN/4 FI >=321010000 interleaved; main first 64 EN/64 FI >=321100000 interleaved, per trial%9",
+  "files": {
+    "producer.cjs": "6ad92db57d87759c75fc07485f8be86cec51b73923185994edc1836dd6a79e12",
+    "physical.cjs": "aa89a06b648a11a9fec73294eb417ac86243c69aaa915b225b59a8b0638f6e24",
+    "source_audit.py": "76618920f0e48d04537a3bba66e08b216ec040701f61d14f03b601ba7e977ffa",
+    "counters.py": "070fda4841fa3b5e24f5e928e59b45804dabc44852733a4a4506846eecaf442d",
+    "measure.py": "37afc9cca31bc232a11dfafd7ea4d05a0b6f1397428dc4622beaf18ca61ca7ce",
+    "reducer.py": "2f17756fc797cf26d7879f1c71bd1fb28fa60e6124a5a75058427878349114c9",
+    "rebuild.py": "fd0accb3d4edb8f733ee005d6de44a86144f182d7432934f81aa3971c58a17f3",
+    "audit_witness.py": "4bc737d6c1bea61ce0c19fc68959be46601e8e98d49b7c5f61162aade165a3c2",
+    "report.py": "fafc76114fe6302f0b1d1d6778d79d1f19baefc2bbd481d2109aed1bbee262cd",
+    "run_stage.py": "e68f1e0b6158b3b1e9b976d2c619b04da021154b5561e999137c181fb60fe082",
+    "clean.py": "709588f56bf4fb5eaaf1f79380b526dc3e24d626d87cdd785a03490130f862be",
+    "rehearsal_route.py": "5d114257124c095535ea9873a70035b3c62bb7aeeaec34db6442123fe78ea1d8",
+    "test_instruments.py": "696371fc6b167dba3164cf1240714b4a6550a6372e411ca91a39c65a1fb5bf99",
+    "validate_packets.py": "c1b29c2051d207f9cc3e8ee5ba47666f5874a18e65e75ede6333d66cb615f4ae",
+    "PLANNED_RESOLUTION.json": "32e497da4170819d1020fab025918da6e2f64ed64f2a66da1b877f431da9f349",
+    "INPUTS.json": "b4228a660d31fff1b3187b69b122eb55d160bb5cd21a1b89456c602363d38adc"
+  }
+}
