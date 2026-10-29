@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "saved_qm8": 16,
+  "anchors": 8,
+  "capability": [
+    {
+      "name": "F_early",
+      "n": [
+        32,
+        32
+      ],
+      "deviation": 285.5,
+      "p": 7e-05
+    },
+    {
+      "name": "F_late",
+      "n": [
+        32,
+        32
+      ],
+      "deviation": 254.0,
+      "p": 0.00048
+    },
+    {
+      "name": "slope",
+      "n": [
+        32,
+        32
+      ],
+      "deviation": 336.0,
+      "p": 1e-05
+    },
+    {
+      "name": "ratio",
+      "n": [
+        32,
+        31
+      ],
+      "deviation": 345.0,
+      "p": 1e-05
+    }
+  ],
+  "rehearsal": "PASS",
+  "source_adapter_failure": "First O3 capability attempt used separate 141/TB3 packet source; assertion found no O3 records before calculation. Corrected to step155 O3 producer marathon12, independently recounted 32+32, repeated saved replays and full rehearsal. Initial missing python command also recorded in SAVED_CHECKS.",
+  "mechanics": "Permutation actions and nonreader FIFO guarantee no repeat in next four emissions: emitted card occupies q3,q2,q1,q0 before return to active sites. All saved keys independently reconstructed and all observed gaps checked.",
+  "scope": "Informed independent key mixing/FIFO and scatter decoding; shared base TC key factory, RNG primitive, source, detector and card."
+}
