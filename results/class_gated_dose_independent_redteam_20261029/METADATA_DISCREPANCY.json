@@ -1,0 +1,43 @@
+{
+  "status": "DISCREPANCY",
+  "discovery": "post-comparison audit; no sealed measurements changed",
+  "key_hash_mismatches": {
+    "CG8": 16,
+    "R25": 16,
+    "R50": 16,
+    "R625": 16
+  },
+  "different_key_fields": {
+    "CG8": [
+      "rank",
+      "spare",
+      "window"
+    ],
+    "R25": [
+      "rank",
+      "spare",
+      "window"
+    ],
+    "R50": [
+      "rank",
+      "spare",
+      "window"
+    ],
+    "R625": [
+      "rank",
+      "spare",
+      "window"
+    ]
+  },
+  "explanation": "Independent exporter inherited three extra derived metadata fields rank, spare and window for gated arms. The deck, readers, S, action arrays, core pairs, ciphertext, plaintext and block maps agree; the serialized full-key hashes consequently differ. Historical gated trace counts changed emissions and new exporter trace counts bank activations.",
+  "trace_rows_with_different_counter": {
+    "CG8": 144,
+    "R25": 144,
+    "R50": 144,
+    "R625": 144,
+    "K0": 0,
+    "LF4": 0
+  },
+  "semantic_packet_and_screen_comparison": "COMPARISON.json",
+  "allowlist_chronology": "Initial BOUNDARIES.json described the requested source/base/null definitions but did not name step329 source, detector, and independent scalar/floor code; these were inspected and reused during continuation before they were explicitly pinned in FREEZE.json. The 328 scorer/physical/audit/report remained closed until RESULT_SEAL.json."
+}

@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "fixture_groups": [
+    340000000,
+    340000002
+  ],
+  "production_reprocess_equal": true,
+  "missing_duplicate_semantic_dose_guard_rejected": true,
+  "semantic_rehashed_sha256": "60a6f3644852fff33ab9dee240dd5184b82dae8b4f7e68eaabd49b38a3a7388f",
+  "null_baseline": {
+    "histogram": true,
+    "opening": true,
+    "block": true,
+    "no_doubles": true
+  },
+  "block_fault": {
+    "histogram": true,
+    "opening": true,
+    "block": false,
+    "no_doubles": true
+  },
+  "histogram_fault": {
+    "histogram": false,
+    "opening": true,
+    "block": true,
+    "no_doubles": true
+  },
+  "physical_cases": [
+    {
+      "mode": "equal",
+      "length": 13,
+      "span": {
+        "i": 0,
+        "j": 1,
+        "divergence": 24,
+        "start": 25,
+        "end": 38,
+        "length": 13,
+        "censored": false
+      },
+      "support": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "unequal",
+      "length": 17,
+      "span": {
+        "i": 0,
+        "j": 1,
+        "divergence": 24,
+        "start": 25,
+        "end": 42,
+        "length": 17,
+        "censored": false
+      },
+      "support": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  ]
+}
