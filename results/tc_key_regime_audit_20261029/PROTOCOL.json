@@ -1,0 +1,37 @@
+{
+  "start_utc": "2026-10-29T14:32:24Z",
+  "frozen_utc": "2026-10-29T14:32:44.044325+00:00",
+  "cap_seconds": 7200,
+  "input_pins": {
+    "results/two_class_redteam_20261029/generated/confirm_packets.jsonl": {
+      "path": "results/two_class_redteam_20261029/generated/confirm_packets.jsonl",
+      "bytes": 17061060,
+      "sha256": "3674ff4dd34266fb78b3736026e675b965e8e726a5d060f7ed339affb8df7d21"
+    },
+    "results/two_class_redteam_20261029/generated/confirm_scores.jsonl": {
+      "path": "results/two_class_redteam_20261029/generated/confirm_scores.jsonl",
+      "bytes": 316629,
+      "sha256": "344ccb2d6e6ad50514ee7fb2c632b31fdbf1bc01baae1642ace64589d5433ced"
+    }
+  },
+  "join": [
+    "trial",
+    "level",
+    "m=16 implied by confirmation protocol"
+  ],
+  "scope": "256 level 3 m16 TC packets only; paired level 0 excluded",
+  "partition": "kS count regionF sites whose stored S image is outside regionF; verify opposite count and exact recorded shuffleCross endpoint sets",
+  "cutoffs": {
+    "corner": "b>=110.904 and S2<=66",
+    "triple": "corner and C6>=32.5091324",
+    "onset": "E8<=0.227",
+    "sensitivity": "E8<=15/66 separately"
+  },
+  "returns": "for every pair with shared nonempty prefix and a divergence before both end, count equality and available positions at offsets 1..64 after divergence; S2=sum first 32, E8=first 8 / S2; undefined if S2=0",
+  "interval": "two-sided exact Clopper Pearson 95%; descriptive only",
+  "quantiles": "median conventional midpoint; central endpoints sorted ranks ceil(.025*n), ceil(.975*n), one-based inclusive",
+  "precheck": "hand keys and corruptions, 128+128 fixture 24 vs 0, independent first 16 counters/masks vs pinned scorer and saved scores; halt if discrepancy",
+  "independence": "full 256 independent labels and cutoff memberships recomputed from stored S/key and ciphertext; disjoint sums",
+  "restrictions": "no new draws, fitted classifier, Eye data, thresholds, pruning, reweighting, or cross-language compatibility tests; one process and threads=1",
+  "scorer_sha256": "63a17bac5878b6de1cea49c43ca8ed0b92fa4fbf278b370e7b71d754f98b48ab"
+}

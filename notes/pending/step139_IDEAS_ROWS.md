@@ -1,0 +1,3 @@
+Tier 1 | Saved two-class common-shuffle regime audit | Synthetic saved step113 m16-L3 only; authenticated 256 packets split 132 kS=0 and 124 kS>0. Corners 9/132 versus 7/124, triples 9 versus 4, E8≤.227 1 versus 0; sole low-E8 packet has S2=51, so timing is not repaired. Independent precheck and full recount pass; accepted letter swaps and U_a still cross classes when common S does not. Descriptive fixed-prior strata, not Eye fit, causality, exclusion, or recovery evidence. See notes/TC_KEY_REGIME_AUDIT_20261029.md.
+
+The saved prior mixes common-shuffle regimes with markedly different b and C6 distributions, while corners occur in both. Neither group solves the early-return timing mismatch, and these synthetic observations do not establish the Eye's regime.
