@@ -1,8 +1,85 @@
-On October 29, 2026, we added four delivered studies to the shared record and compared two readers on paired synthetic messages.
-The finite checks and complete rehearsals passed without a cipher correspondence or key replay error.
-Both readers left exactly one key class in all sixteen pilot outputs, even with only half the known text.
-The reader using recent input was faster in three of four full-length pairs and one of four shorter pairs, but the pilot was too weak and its mandatory rule stopped the main test.
-No readable Eye text appeared, and the next task is to find shorter synthetic prefixes that retain several key classes before comparing the readers again.
+On October 29, 2026, we added six delivered research handoffs to the shared record.
+An independent reader comparison met its numerical targets, with a later validation repair qualifying the result.
+The saved chart and finite return checks agreed, while the full merger study retained an incomplete rehearsal warning.
+Two measurement studies failed to select a cipher family, and one stopped after its negative control failed.
+No readable Eye text appeared, and the next study tests whether repeated positions alone identify small synthetic messages.
+
+
+## Step322 lane-1 delivered handoff fold — October29,2026
+
+<!-- step322-fold sha256:33bb442eca83f3cb1a06751ac1db74c816a764d34a93545b819f42f523a7053c path:notes/pending/step305_IDEAS_ROWS.md -->
+
+| Step | Tier | Result | Evidence | Next |
+|---|---|---|---|---|
+| 305 | 1 | LF4 numerical replication criteria pass on 64 fresh matched synthetic groups (54/10/0 signs, p=9.9825e−9; floors 46/50/49/47/47/13), but qualified because a validation JSON-key adapter was added after the seal; 0/64 groups have a 13-run or template. | [LF4 independent replication](LF4_INDEPENDENT_REPLICATION_20261029.md) | Test fixed LF4 long returns on fresh sources with a presealed validator. |
+
+The independent synthetic LF4 run met its numerical E8, structure and containment criteria, while no 13-character return or specified template appeared. Its sealed data and full regeneration agree, but a JSON-key validation repair after the seal qualifies the formal replication verdict.
+
+<!-- /step322-fold -->
+
+<!-- step322-fold sha256:8b03d41a64049639399b54f413d5cdf2538a93ce0a574b6ca7f8b6e6743dff08 path:notes/pending/step311_IDEAS_ROWS.md -->
+
+# Step 311 pending IDEAS rows
+
+| Tier | Candidate | Result | Boundary |
+|---|---|---|---|
+| 1 | Independent step258 AC3/DC3 atlas reconstruction | 32 groups/192 packets, zero physical residuals or doubles; all historical b/C6/S2/E8, passage maps and six floor decisions agree; original paired TB3-minus-AC3/DC3 E8 means .256853/.291407. | Same-cohort informed reconstruction; source/key streams and predecessor transition definition remain shared. No Eye fit, family exclusion or recovery-gate credit. |
+
+A new chart generator, physical replay and structural counters reproduced the saved synthetic cohort and its reported contrasts; the clean rebuild was byte-identical. This verifies the numbers conditionally on the existing cohort and does not establish a new source replication or Eye compatibility.
+
+<!-- /step322-fold -->
+
+<!-- step322-fold sha256:23d3e95965e33ca27cce0c39b4e374655f329319cd8698e1e1826c72a8b1faa9 path:notes/pending/step312_IDEAS_ROWS.md -->
+
+# Step 312 Tier 1 handoff
+
+We tested eight new ciphertext measurements on fresh synthetic messages and carried five through a sealed comparison with the nine Eye bodies. The measurements gave conflicting support across all six models, produced no readable text, and did not select a family.
+
+|ID|Tier|Hypothesis / expected observation / test|Result|Numerical scope|
+|---|---|---|---|---|
+|312-OOC|1|Previously untuned return timing and literal context statistics separate persistent TC8/LF4/TC16 from finite-history FA16/SR12 and a frozen source-heavy TC16 arm; freeze8 candidates, pilot power/card-correlation filter, fresh64-group reference, one sealed Eye evaluation.|UNCLEAR: frozen marginal rule FAVOURS all six; no family selected, no readable text, no LF4 outside99 in full packet, no SIGNAL/gate credit.|Pilot96/ref384 packets;5/8 qualify (best AUC .949/.805/.871/.871/1.000);480 independent physical roundtrips/492,960 characters;0 dual count disagreements;3,456 same-message-omission checks. K0 alone inside all five empirical95 intervals; nominal99 ranges are min/max, not calibrated99% regions. Context statistic has0 Eye opportunities and returns frozen.5; E/W power weakens to.660 in reference.|
+
+Report: [OUT_OF_CARD_DISCRIMINATORS_20261029.md](OUT_OF_CARD_DISCRIMINATORS_20261029.md). Compact receipts: [REPRODUCE.md](../results/out_of_card_discriminators_20261029/REPRODUCE.md).
+
+NEXT: Freeze and test a joint, opportunity-aware discriminator on fresh synthetic packets, separating literal-context availability from continuation consistency.
+
+<!-- /step322-fold -->
+
+<!-- step322-fold sha256:bac8fd214be83b2e012cc66e27b2308c2d6527f92a236625cec0d207a926ab51 path:notes/pending/step313_IDEAS_ROWS.md -->
+
+| Tier | Topic | Result | Evidence |
+|---|---|---|---|
+| 1 | FIFO83 independent merger audit and persistent deck | UNCLEAR: static identical suffix 1,919/1,920 long-event arms (one ineligible); persistent 1,918/1,920 with 3,208 long runs and no deck merger; independent and null arms 0 events. Pre-main artificial full-shaped production-finalizer rehearsal incomplete, so main is not fully protocol-compliant. | FIFO83_MERGER_INDEPENDENT_REDTEAM_20261029.md |
+
+Fresh synthetic static runs reproduced the observed delayed merger mechanism, while a persistent deck produced long equal-output runs with unequal full states. The new main was cleanly replayed, but its artificial rehearsal did not meet every requested full-shaped production-finalizer requirement before the draw.
+
+<!-- /step322-fold -->
+
+<!-- step322-fold sha256:82ec0e9b7e65112a9c4910724b53996a0657d325c3ed7b011d2f6053fa8fe635 path:notes/pending/step314_IDEAS_ROWS.md -->
+
+# Step 314 — Tier 1 handoff
+
+| Item | Status | Result |
+|---|---|---|
+| 115 — independent finite return mechanics and saved paths | PASS, finite/conditional scope | N4–6 exhaustive finite checks zero discrepancies; N6 373,248,000 triples, 230,400 legal keys, 108,408 upward. All 64 supplied paths agree at 4,096 lag counts, 128 b/C6 fractions and 65,728 roundtrip characters; bins 677/482/571/666/1061. |
+
+Independent mechanics reproduce the saved synthetic paths and expose a legal upward return, so a general monotonicity claim needs additional premises. This does not settle the S0 optimum, recover Eye text, or provide owner-gate credit; the prior bin totals were already known.
+
+<!-- /step322-fold -->
+
+<!-- step322-fold sha256:c924e82656dc03a9f386d39614217b1bb8fb6933a7cf4a9c426a70ab552d77f5 path:notes/pending/step320_IDEAS_ROWS.md -->
+
+The discriminator pilot failed its same-family negative control, so the required stop rule prevented the main study and every Eye read. No readable Eye text appeared, and the pilot does not establish whether the surviving families are distinguishable.
+
+|Date /tier /step|Hypothesis /expected observation|Test|Result /numbers|Scope /receipt|
+|---|---|---|---|---|
+|2026-10-29 /Tier1 /320-feature|A broad invariant bank captures return timing, linked triple patterns and recurrence beyond the card.|Seal189 features P54/T58/S50/C27 before population draws; keep context opportunities and continuation consistency separate.|PASS mechanical checks: bijection invariance, canonical card/marginal replay;256 physical packet roundtrips /262,912 characters.|No fitted Eye key or new Eye measurement. [Theory](../results/discriminator_ceiling_20261029/THEORY.md).|
+|2026-10-29 /Tier1 /320-controls|The learned instrument separates distinct mechanisms while same-family AUC stays≤.60.|32 matched groups16EN/16FI; nested grouped4-fold L2 logistic and rank-kNN; fixed independent-K0 namespace.|INSTRUMENT INVALID: primary all-block K0/FA16 AUC1.000000; K0/independent-K0 .635742>.60. Companion negative .657715. STOP unchanged.|No main/test groups generated, finalizer seal/rehearsal, Eye read, probability/rank or leave-one-out result. One declared lazy runtime dependency lacks initial hash closure; recorded without repairing original seals. [Report](DISCRIMINATOR_CEILING_20261029.md).|
+|2026-10-29 /Tier1 /320-persistent-pilot|Persistent families might remain separable by temporal structure.|Same sealed pilot, exploratory out-of-card/all-block logistic AUCs.|UNCLEAR: K0/LF4 .823242/.852539; K0/TB3 .865234/.877930; LF4/TB3 .724609/.778320.|Pilot only; failed negative control earns no SIGNAL, held-out separation, information ceiling, family exclusion, Tier2 or recovery credit. [Pilot](../results/discriminator_ceiling_20261029/PILOT.json).|
+
+NEXT: Validate discriminator negative-control calibration with a prospectively frozen, fresh synthetic same-family permutation benchmark before any Eye access.
+
+<!-- /step322-fold -->
 
 
 ## Step318 LF reader known-text rung — October29,2026
