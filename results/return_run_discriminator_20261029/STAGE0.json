@@ -1,0 +1,51 @@
+{
+  "E1W1_lags1_25": "0001111000011111111111110",
+  "E1W1_runs": [
+    [
+      4,
+      7,
+      4
+    ],
+    [
+      12,
+      24,
+      13
+    ],
+    [
+      30,
+      30,
+      1
+    ],
+    [
+      61,
+      61,
+      1
+    ]
+  ],
+  "eye_table_pin": {
+    "bytes": 63510,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/lag_shape_redteam_20261029/EYE_PAIR_TABLE.json",
+    "sha256": "5a29e551a9808029ce9b2ada90524dbe289d8d70c25375d69c3de2cd696aa7a5"
+  },
+  "fixtures": "PASS",
+  "full": {
+    "Lmax": 13,
+    "N4": 2,
+    "N8": 1,
+    "RF": 0.3132530120481928,
+    "S2": 66,
+    "pairs": 36,
+    "returns": 83
+  },
+  "manual_check": "d24: lags1..3 unequal,4..7 equal,8..11 unequal,12..24 equal,25 unequal; run length24-12+1=13. Prefix24= and mismatch lag0 complete the published mask.",
+  "status": "PASS",
+  "without_E1W1": {
+    "Lmax": 3,
+    "N4": 0,
+    "N8": 0,
+    "RF": 0.140625,
+    "S2": 48,
+    "pairs": 35,
+    "returns": 64
+  }
+}

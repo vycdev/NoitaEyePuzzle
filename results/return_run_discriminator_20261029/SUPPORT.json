@@ -1,0 +1,88 @@
+{
+  "TB3_packets": 256,
+  "after_first_fork": {
+    "fraction": 0.0,
+    "max": 54,
+    "median": 45.0,
+    "min": 34,
+    "n": 9216,
+    "small": 0
+  },
+  "exact_finite_path_check": {
+    "enumerated_path_support_counts": 48,
+    "status": "PASS",
+    "total_support_paths": 1456
+  },
+  "fixed_point_control": "PASS",
+  "general_two_reader_checks": 589824,
+  "interpretation": "k<=bound is only the iid global-mixing shared-reader probability>=.05 bound for a prespecified13-window, not a deterministic implication, posterior/confidence bound, pair/window-selection-corrected support estimate, or inferred Eye support. Quenched TC readers and natural-source edits violate that iid law. Exact shared-path counts integrate uniform starting support orientations conditional on the fixed source/action path; the saved-key orientation is not uniform conditional on run selection. Residual proxies after4equalities are descriptive and cannot be goodness-of-fit tests for TB3.",
+  "physical_reencrypted_characters": 262912,
+  "probability_at_bound": 0.050822492582802976,
+  "probability_at_next": 0.04167335210442751,
+  "real_threshold": 17.08278321048371,
+  "run_law_comparison": [
+    {
+      "empirical_fraction": 1.0,
+      "iid_global_residual_proxy_mean": 1.0,
+      "length_threshold": 4,
+      "n_observable_run_starts": 32,
+      "observed_at_least_threshold": 32,
+      "restriction": "all"
+    },
+    {
+      "empirical_fraction": 1.0,
+      "iid_global_residual_proxy_mean": 1.0,
+      "length_threshold": 4,
+      "n_observable_run_starts": 31,
+      "observed_at_least_threshold": 31,
+      "restriction": "shared_horizon"
+    },
+    {
+      "empirical_fraction": 0.0,
+      "iid_global_residual_proxy_mean": 0.03946279449603791,
+      "length_threshold": 8,
+      "n_observable_run_starts": 32,
+      "observed_at_least_threshold": 0,
+      "restriction": "all"
+    },
+    {
+      "empirical_fraction": 0.0,
+      "iid_global_residual_proxy_mean": 0.04876235718494972,
+      "length_threshold": 8,
+      "n_observable_run_starts": 5,
+      "observed_at_least_threshold": 0,
+      "restriction": "shared_horizon"
+    },
+    {
+      "empirical_fraction": 0.0,
+      "iid_global_residual_proxy_mean": 0.0009334226349225575,
+      "length_threshold": 13,
+      "n_observable_run_starts": 32,
+      "observed_at_least_threshold": 0,
+      "restriction": "all"
+    },
+    {
+      "empirical_fraction": null,
+      "iid_global_residual_proxy_mean": null,
+      "length_threshold": 13,
+      "n_observable_run_starts": 0,
+      "observed_at_least_threshold": 0,
+      "restriction": "shared_horizon"
+    }
+  ],
+  "run_starts_ge4": {
+    "clipped_left": 7,
+    "clipped_right": 0,
+    "different_source_runs": 1,
+    "fraction": 0.0,
+    "max": 77,
+    "median": 45.5,
+    "min": 37,
+    "n": 32,
+    "shared_source_runs": 31,
+    "small": 0
+  },
+  "shared_avoidance_checks": 259080,
+  "status": "COMPLETE",
+  "support_bound_k": 17
+}
