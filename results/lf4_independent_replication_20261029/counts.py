@@ -28,7 +28,7 @@ def measure(S):
   xs=[2.5,6.5,12.5,24.5]; ys=[math.log((v+.5)/w) for v,w in zip(c[:4],o[:4])]; W=sum(o[:4]);xm=sum(x*w for x,w in zip(xs,o))/W;ym=sum(y*w for y,w in zip(ys,o))/W
   slope=sum(w*(x-xm)*(y-ym) for x,y,w in zip(xs,ys,o))/sum(w*(x-xm)**2 for x,w in zip(xs,o))
   plateau=sum(c[1:4])/sum(o[1:4]);near=sum(c[1:3])/sum(o[1:3]);flat=(c[3]/o[3])/near if near else None;er=(c[0]/o[0])/plateau if plateau else None
-  ratio=er/flat if er is not None and flat else None
+  ratio=er/flat if er is not None and flat else ("+inf" if er and flat==0 else None)
   marg=[c[0]/total,c[3]/total,slope,ratio]
  return {'lag_counts':hits,'opportunities':opp,'S2':total,'E8':[early,total] if total else None,'marginals155':marg,'run_histogram':dict(sorted(runs.items())),'Lmax':max(runs,default=0),'N4':sum(n for k,n in runs.items() if k>=4),'N8':sum(n for k,n in runs.items() if k>=8),'RF':sum(k*n for k,n in runs.items() if k>=2)/denominator if denominator else None,'run13':sum(n for k,n in runs.items() if k>=13),'templates':templates,'eligibility':eligible}
 
@@ -59,6 +59,7 @@ def check(S):
 def test():
  def pair(bits):return [[0]+[1]*len(bits),[0]+[2 if x==0 else 1 for x in bits]]
  z=check(pair([0]*64));assert z['E8'] is None and z['RF'] is None
+ bits=[0]*64;bits[0]=bits[4]=1;z=check(pair([0]+bits));assert z['marginals155'][3]=='+inf'
  for lag in (1,8,32,64):
   bits=[0]*64;bits[lag-1]=1;z=check(pair([0]+bits));assert z['lag_counts'][lag-1]==1
  for run in (13,17):

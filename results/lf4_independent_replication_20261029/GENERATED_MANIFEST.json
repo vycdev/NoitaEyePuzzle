@@ -1,29 +1,108 @@
 {
   "files": [
     {
-      "path": "results/lf4_independent_replication_20261029/generated/pilot.jsonl",
+      "path": "results/lf4_independent_replication_20261029/generated/aux_regeneration/calibration.jsonl",
+      "bytes": 173915,
+      "sha256": "d77e35656eff24413041936bc2470efac3c36fe69a45fb1270f2a72ddf024ae7",
+      "regenerate_to_new_tag": "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python results/lf4_independent_replication_20261029/reproduce.py aux fresh_aux_tag"
+    },
+    {
+      "path": "results/lf4_independent_replication_20261029/generated/aux_regeneration/pilot.jsonl",
       "bytes": 87193,
       "sha256": "0425f737d462b08514711900f1aea81ce623b8e4d3936104308291e4d3ef96a9",
-      "regenerate": "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python results/lf4_independent_replication_20261029/pilot.py pilot"
+      "regenerate_to_new_tag": "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python results/lf4_independent_replication_20261029/reproduce.py aux fresh_aux_tag"
+    },
+    {
+      "path": "results/lf4_independent_replication_20261029/generated/aux_regeneration/pilot_closed.jsonl",
+      "bytes": 805796,
+      "sha256": "92e1939c2ef3fb5e198838b0158b57caed99dd0e64ddbba659978b1681417925",
+      "regenerate_to_new_tag": "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python results/lf4_independent_replication_20261029/reproduce.py aux fresh_aux_tag"
+    },
+    {
+      "path": "results/lf4_independent_replication_20261029/generated/aux_regeneration/plant_closed.jsonl",
+      "bytes": 413381,
+      "sha256": "85f261c6442d36385835b9e99b1b0c6c58fd488c560c60b10ba50c7b8c04d778",
+      "regenerate_to_new_tag": "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python results/lf4_independent_replication_20261029/reproduce.py aux fresh_aux_tag"
+    },
+    {
+      "path": "results/lf4_independent_replication_20261029/generated/aux_regeneration/replay.jsonl",
+      "bytes": 87139,
+      "sha256": "6f63f17bedf6bdf5d51ab992dda07d01367533d989252c28135601194bebc6a1",
+      "regenerate_to_new_tag": "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python results/lf4_independent_replication_20261029/reproduce.py aux fresh_aux_tag"
     },
     {
       "path": "results/lf4_independent_replication_20261029/generated/calibration.jsonl",
       "bytes": 173915,
       "sha256": "d77e35656eff24413041936bc2470efac3c36fe69a45fb1270f2a72ddf024ae7",
-      "regenerate": "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python results/lf4_independent_replication_20261029/pilot.py calibration"
+      "regenerate_to_new_tag": "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python results/lf4_independent_replication_20261029/reproduce.py aux fresh_aux_tag"
     },
     {
-      "path": "results/lf4_independent_replication_20261029/generated/tmp/factory_fixture.json",
-      "bytes": 29568,
-      "sha256": "68a5b28cf9933ed2565010a5b0c5582a6ad0b4761d79f8b8ffa99d3e3d73a855",
-      "regenerate": "EDIT_NAMESPACE=305000000 NOITA_DATA_ROOT=/Users/vycdev/code/NoitaEyePuzzle UV_THREADPOOL_SIZE=1 node --single-threaded --v8-pool-size=1 results/lf4_independent_replication_20261029/factory.cjs 305000000 > results/lf4_independent_replication_20261029/generated/tmp/factory_fixture.json"
+      "path": "results/lf4_independent_replication_20261029/generated/clean/main.json",
+      "bytes": 30650,
+      "sha256": "cb92fa254fe9642939944512a83def54cde6193849ef3f38eaa139f0205d072f",
+      "regenerate_to_new_tag": "/Users/vycdev/eyeloop/venv/bin/python -c 'import json,pathlib; p=pathlib.Path(\"results/lf4_independent_replication_20261029/MAIN.json\"); pathlib.Path(\"results/lf4_independent_replication_20261029/generated/fresh_clean.json\").write_bytes(json.dumps(json.loads(p.read_text()),sort_keys=True,separators=(\",\",\":\"),allow_nan=False).encode())'"
     },
     {
-      "path": "results/lf4_independent_replication_20261029/generated/tmp/export_fixtures.json",
-      "bytes": 1410,
-      "sha256": "372bef644f9f4dfb3da1c604b1a398399d15c43a215835570b63ebe17db35c78",
-      "regenerate": "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python results/lf4_independent_replication_20261029/export_control.py"
+      "path": "results/lf4_independent_replication_20261029/generated/full_regeneration/main.jsonl",
+      "bytes": 696317,
+      "sha256": "e4fc896f38fd85f646ded107d9042bc94af9ba9095bc143a5c2b0ff05f746bf9",
+      "regenerate_to_new_tag": "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python results/lf4_independent_replication_20261029/reproduce.py main fresh_main_tag"
+    },
+    {
+      "path": "results/lf4_independent_replication_20261029/generated/full_regeneration/main_closed.jsonl",
+      "bytes": 6134386,
+      "sha256": "b29deef970bc82f8a4bb990cbe2a25188e9cdfcaed19717f991ce1c58b2d130e",
+      "regenerate_to_new_tag": "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python results/lf4_independent_replication_20261029/reproduce.py main fresh_main_tag"
+    },
+    {
+      "path": "results/lf4_independent_replication_20261029/generated/main.jsonl",
+      "bytes": 696317,
+      "sha256": "e4fc896f38fd85f646ded107d9042bc94af9ba9095bc143a5c2b0ff05f746bf9",
+      "regenerate_to_new_tag": "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python results/lf4_independent_replication_20261029/reproduce.py main fresh_main_tag"
+    },
+    {
+      "path": "results/lf4_independent_replication_20261029/generated/main_closed.jsonl",
+      "bytes": 6134386,
+      "sha256": "b29deef970bc82f8a4bb990cbe2a25188e9cdfcaed19717f991ce1c58b2d130e",
+      "regenerate_to_new_tag": "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python results/lf4_independent_replication_20261029/reproduce.py main fresh_main_tag"
+    },
+    {
+      "path": "results/lf4_independent_replication_20261029/generated/pilot.jsonl",
+      "bytes": 87193,
+      "sha256": "0425f737d462b08514711900f1aea81ce623b8e4d3936104308291e4d3ef96a9",
+      "regenerate_to_new_tag": "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python results/lf4_independent_replication_20261029/reproduce.py aux fresh_aux_tag"
+    },
+    {
+      "path": "results/lf4_independent_replication_20261029/generated/pilot_closed.jsonl",
+      "bytes": 805796,
+      "sha256": "92e1939c2ef3fb5e198838b0158b57caed99dd0e64ddbba659978b1681417925",
+      "regenerate_to_new_tag": "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python results/lf4_independent_replication_20261029/reproduce.py aux fresh_aux_tag"
+    },
+    {
+      "path": "results/lf4_independent_replication_20261029/generated/plant_closed.jsonl",
+      "bytes": 413381,
+      "sha256": "85f261c6442d36385835b9e99b1b0c6c58fd488c560c60b10ba50c7b8c04d778",
+      "regenerate_to_new_tag": "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python results/lf4_independent_replication_20261029/reproduce.py aux fresh_aux_tag"
+    },
+    {
+      "path": "results/lf4_independent_replication_20261029/generated/replay.jsonl",
+      "bytes": 87139,
+      "sha256": "6f63f17bedf6bdf5d51ab992dda07d01367533d989252c28135601194bebc6a1",
+      "regenerate_to_new_tag": "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python results/lf4_independent_replication_20261029/reproduce.py aux fresh_aux_tag"
+    },
+    {
+      "path": "results/lf4_independent_replication_20261029/generated/tables_final/CASES.csv",
+      "bytes": 70144,
+      "sha256": "315584d9c9bcb547ff558e1b5b804ca7371ebba3e80a9e79d8ef752302e54616",
+      "regenerate_to_new_tag": "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python results/lf4_independent_replication_20261029/reproduce.py tables fresh_tables_tag"
+    },
+    {
+      "path": "results/lf4_independent_replication_20261029/generated/tables_final/MAIN.json",
+      "bytes": 57248,
+      "sha256": "877ac23670eb96a9ea0382eb944a0563d9766b1ba44309c816c89f37f98c07cc",
+      "regenerate_to_new_tag": "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python results/lf4_independent_replication_20261029/reproduce.py tables fresh_tables_tag"
     }
   ],
-  "note": "pilot.py uses exclusive creation; move existing outputs within this generated directory before regenerating."
+  "total_bytes": 16954296,
+  "note": "Tag-based commands write the equivalent basename under a fresh generated directory; see REPRODUCE.md. Temporary control fixtures were removed after retaining receipts."
 }

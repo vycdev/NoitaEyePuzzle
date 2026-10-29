@@ -1,0 +1,24 @@
+{
+  "records": 384,
+  "original_packets": 192,
+  "null_packets": 192,
+  "original_characters": 197184,
+  "physical_roundtrips": "both independent encoders and decoders per original during generation",
+  "null_invariants": "fixed prefix/fork, common block permutation, exact body histograms, no doubles",
+  "replay_ids": [
+    305100000,
+    305100003,
+    305100001,
+    305100004,
+    305100002,
+    305100005,
+    305100009,
+    305100006
+  ],
+  "replay_exact_json": true,
+  "clean_tables_equal": true,
+  "clean_sha256": "cb92fa254fe9642939944512a83def54cde6193849ef3f38eaa139f0205d072f",
+  "closed_sha256": "b29deef970bc82f8a4bb990cbe2a25188e9cdfcaed19717f991ce1c58b2d130e",
+  "postseal_validator_adapter": "restores integer run histogram keys on JSON loading; frozen original files and estimands unchanged",
+  "replay_comparison_fix": "compare reloaded JSON on both sides instead of memory integer keys against JSON string keys"
+}

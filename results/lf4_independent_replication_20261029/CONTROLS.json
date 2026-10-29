@@ -1,0 +1,47 @@
+{
+  "machine": {
+    "cases": 30480,
+    "guard_activations": 28560,
+    "noncommuting": true,
+    "corrupted_witness_rejected": true
+  },
+  "count_controls": {
+    "lag_boundary_cases": [
+      1,
+      8,
+      32,
+      64
+    ],
+    "run_lengths": [
+      13,
+      17
+    ],
+    "template": true,
+    "d24_eligibility": true,
+    "missing_denominators": true
+  },
+  "detector_audit": {
+    "packets": 8,
+    "matched_spans": 14,
+    "comparison": "direct maximal-window versus pinned sliding detector"
+  },
+  "floor_oracle_packets": 24,
+  "export_and_null_records": 48,
+  "report_rejects": [
+    "valid_hash_semantic",
+    "missing",
+    "duplicate"
+  ],
+  "planted_shift": {
+    "decreases": 64,
+    "increases": 0,
+    "ties": 0,
+    "missing": 0,
+    "n": 64,
+    "p_numerator": 1,
+    "p_denominator": 18446744073709551616,
+    "p": 5.421010862427522e-20,
+    "attainable_floor": 5.421010862427522e-20
+  },
+  "runtime_seconds": 28.69440483301878
+}

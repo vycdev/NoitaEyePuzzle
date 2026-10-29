@@ -12,13 +12,13 @@ def select(start,n):
   if len(a)<n//2:a.append(i)
   i+=1
  return [v for pair in zip(en,fi) for v in pair]
-def stage(name,start,n):
+def stage(name,start,n,ids=None):
  out=G/(name+'.jsonl');
  if out.exists():raise RuntimeError('output exists')
  env=os.environ.copy();env.update(EDIT_NAMESPACE='305000000',NOITA_DATA_ROOT='/Users/vycdev/code/NoitaEyePuzzle',UV_THREADPOOL_SIZE='1',OMP_NUM_THREADS='1',OPENBLAS_NUM_THREADS='1',VECLIB_MAXIMUM_THREADS='1',TMPDIR=str(G/'tmp'),XDG_CACHE_HOME=str(G/'cache'),PYTHONDONTWRITEBYTECODE='1')
  tic=time.monotonic(); rows=[]
  with out.open('x') as f:
-  for trial in select(start,n):
+  for trial in (select(start,n) if ids is None else ids):
    p=subprocess.run(['node','--single-threaded','--v8-pool-size=1',str(O/'factory.cjs'),str(trial)],env=env,check=True,capture_output=True,timeout=180)
    x=json.loads(p.stdout); k8=x['key8'];k16=x['key16'];
    for k in ['deck','read','S','regionF','regionN','favorites']:assert k8[k]==k16[k]
