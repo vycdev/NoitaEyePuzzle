@@ -1,0 +1,3 @@
+'use strict';
+const fs=require('fs'),readline=require('readline'),{detect}=require('./detector242.cjs');
+(async()=>{let [src,dst]=process.argv.slice(2),f=fs.openSync(dst,'wx'),n=0;for await(const line of readline.createInterface({input:fs.createReadStream(src),crlfDelay:Infinity})){let r=JSON.parse(line),d=detect(r.S),sets={};for(const h of d.H)(sets[h.i+','+h.j]??=new Set()).add(h.offset);let max=Math.max(0,...Object.values(sets).map(x=>x.size));fs.writeSync(f,JSON.stringify({identity:r.uid,max_offsets:max,H:d.H})+'\n');n++;}fs.writeSync(f,JSON.stringify({footer:n})+'\n');fs.closeSync(f);})();
