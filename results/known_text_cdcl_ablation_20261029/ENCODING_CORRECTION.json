@@ -1,0 +1,12 @@
+{
+  "failed_gate": {
+    "status": "FAIL",
+    "error": "Traceback (most recent call last):\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane3/results/known_text_cdcl_ablation_20261029/validate.py\", line 69, in <module>\n    tiny();controls();save('ENCODING_GATE.json',dict(status='PASS',tiny_cases=10,full_controls=12,correction_attempt=0));clock('Stage2 encoding gate complete')\n    ^^^^^^\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane3/results/known_text_cdcl_ablation_20261029/validate.py\", line 19, in tiny\n    p=read_numeric(paths[0]);save(f'generated/{label}.packet.json',p);expected=set(paths[1].read_text().splitlines());c=CNF(p,180);actual=set();replays=0\n                                                                                                                        ^^^^^^^^^^\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane3/results/known_text_cdcl_ablation_20261029/cdcl.py\", line 13, in __init__\n    self.build();self.build_seconds=time.monotonic()-self.start;self.initial_clauses=self.clauses;self.phase='solve'\n    ^^^^^^^^^^^^\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane3/results/known_text_cdcl_ablation_20261029/cdcl.py\", line 90, in build\n    for i in range(n):self.element(self.S,T[i],self.U[a][i])\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane3/results/known_text_cdcl_ablation_20261029/cdcl.py\", line 57, in element\n    for i,q in enumerate(index):self.eq(q,result[M[i].index(1)])\n                                                 ^^^^^^^^^^^^^\nValueError: tuple.index(x): x not in tuple\n",
+    "correction_attempt": 0
+  },
+  "before_code_sha256": "df7e9f05421647482c257602424b9b6806b468a6b76aaa89bef2bb3387f2a22c",
+  "cause": "CardEnc returns nv=0 for a trivial constraint; assigning top=cnf.nv reused reserved literal1. A1 fixture caught construction error before full-size search.",
+  "fix": "top=max(top,cnf.nv)",
+  "correction_attempt": 1,
+  "utc": "2026-10-29T20:16:20.465367+00:00"
+}

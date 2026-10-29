@@ -1,0 +1,31 @@
+{
+  "task": "step288 known-text component ablation and CDCL",
+  "ablation_outcome": "ACTIONS-HARD",
+  "ablation_fits": {
+    "L2": 0,
+    "L1s": 0,
+    "L1r": 0
+  },
+  "levels_run": [
+    "L2"
+  ],
+  "tiny_exact_sets": "10/10",
+  "full_controls": "12/12",
+  "cdcl_fits": 0,
+  "cdcl_cases": 4,
+  "process_seconds": 4803.869103124132,
+  "build_seconds": 24.69012991595082,
+  "cumulative_counters_are_lower_bounds": true,
+  "live_clause_count_definition": "sum of three final retained counts and one1195.221-second retained snapshot; not a lower bound on the later retained count",
+  "counter_coverage": "final counters for pilots0..2; last snapshot at1195.221s for pilot3; final6.941s unavailable",
+  "recorded_peak_resident_bytes": 14844477440,
+  "conflicts": 43681077,
+  "live_learned_clauses_sum": 1234781,
+  "cegar_iterations": 0,
+  "blocked_actions": 0,
+  "diagnosis": "LEARNING / conflicts without an observed complete relaxed witness; final-case counters censored by watchdog",
+  "readable_text_recovered": false,
+  "Eye_access": 0,
+  "owner_gate_credit": 0,
+  "next_task": "Test an exact transposition-factorization CDCL model with S and readers supplied on fresh synthetic known-text controls."
+}

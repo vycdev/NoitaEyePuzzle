@@ -1,0 +1,68 @@
+{
+  "frozen_utc": "2026-10-29T20:17:19.405353+00:00",
+  "inputs": [
+    {
+      "path": "results/known_text_deck_rung_20261029/generated/solver_worktree/pilot_0.packet.json",
+      "bytes": 1964,
+      "sha256": "baf6b876eb4c149064880cda9cd5c734458a4c3991af7de5e246185203bbfec1",
+      "trial": 123010002
+    },
+    {
+      "path": "results/known_text_deck_rung_20261029/generated/solver_worktree/pilot_1.packet.json",
+      "bytes": 1976,
+      "sha256": "38840190d86d6ff0dfdd309ae8c2e20595882f69e805ef0b64c697dc7a99be08",
+      "trial": 123010000
+    },
+    {
+      "path": "results/known_text_deck_rung_20261029/generated/solver_worktree/pilot_2.packet.json",
+      "bytes": 1962,
+      "sha256": "6fa09880dcc484976af9057d666d658f019ad5790ff4ee9d30b6bf8d2df36831",
+      "trial": 123010003
+    },
+    {
+      "path": "results/known_text_deck_rung_20261029/generated/solver_worktree/pilot_3.packet.json",
+      "bytes": 1994,
+      "sha256": "fc5dd1e9148c366a1093a0d9c4699852913e92675674e0c86f7badf1ec57b52a",
+      "trial": 123010001
+    }
+  ],
+  "code_pins": [
+    {
+      "path": "cdcl.py",
+      "sha256": "ae6acad2ce25b9a9d8788aee7058ae228350bf57ee8f8d122bae6fb73cbfca34"
+    },
+    {
+      "path": "worker.py",
+      "sha256": "f56dede1070bbf1612e51b8bfda4f01de6c8c92f8de5cfadd3066c13f7d0974f"
+    },
+    {
+      "path": "common.py",
+      "sha256": "7d5209116000cd7f00912c1d547d083a2af3a2e6a211bdfdab9743b3c12dedc9"
+    },
+    {
+      "path": "native_metrics.py",
+      "sha256": "c5e2f606af93f731eac476fcaa4054fbd806aafde357ff3fbfc4be1c35ffbc8a"
+    },
+    {
+      "path": "run_development.py",
+      "sha256": "b8d9adb1082d89a35bf0722f4326438772f7f099a28190c3c9d34d993abb340d"
+    },
+    {
+      "path": "DESIGN.md",
+      "sha256": "4bf2b6fa355b0dc8c82918282f71bd65991fb08d52b02c929c0342313cf7bde0"
+    }
+  ],
+  "cap_seconds": 1200,
+  "cases": 4,
+  "threads": 1,
+  "workers": 1,
+  "solver": "PySAT CaDiCaL195",
+  "seed": 288000000,
+  "conflict_slice": 1000,
+  "pass_rule": ">=3/4 complete legal exact 317-character training fits",
+  "exact_m": "support<=2m relaxation plus exact-image CEGAR cuts for illegal distance/parity",
+  "freeze_components": "all unknown in binding batch; no phase hints or prior learned clauses",
+  "seal": "all four outputs sealed before any independent evaluation",
+  "recovery_gate_credit": 0,
+  "Eye_access": 0
+}
