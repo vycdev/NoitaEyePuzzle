@@ -1,0 +1,277 @@
+{
+  "task": "step140 TC plus block edits lag shape, synthetic supplied-key only",
+  "start_utc": "2026-10-29T14:23:43+00:00",
+  "frozen_utc": "2026-10-29T14:27:45.546383+00:00",
+  "cap_seconds": 12600,
+  "owned": [
+    "results/tc_lag_profile_20261029/",
+    "notes/TC_LAG_PROFILE_20261029.md",
+    "notes/pending/step140_IDEAS_ROWS.md"
+  ],
+  "only_eye_inputs": {
+    "counts": [
+      4,
+      11,
+      17,
+      34,
+      17
+    ],
+    "opportunities": [
+      144,
+      144,
+      288,
+      576,
+      1152
+    ]
+  },
+  "primary": {
+    "name": "D66",
+    "direction": "lower is closer to Eye shape",
+    "formula": "132 sum_i p_i log(p_i/q_i); p_i=count_i/sum first4 counts; q_i proportional opportunity_i*(14/31,1,1,1). Empty primary-return packet D66=1000000 and outside.",
+    "justification": [
+      "The early/plateau rate ratio from the quoted counts is14/31.",
+      "A constant rate after lag4 defines the desired plateau without assuming equal bin widths.",
+      "Conditioning on the return count profiles out the overall rate.",
+      "Rescale every profile to66 returns to avoid rewarding low S2.",
+      "This one deviance penalizes both early excess and plateau slope.",
+      "Use chi-square3 .95=7.814727903251179 as a fixed geometric Eye region only; dependent pairs preclude a calibrated chi-square p-value.",
+      "The Eye is slightly nonflat, so its positive D66 has a meaningful synthetic lower-tail rank."
+    ],
+    "region": "D66<=7.814727903251179 and at least1 primary return",
+    "eye": {
+      "shape": 0.5686394154512553,
+      "inside": true,
+      "R_early": 0.45161290322580644,
+      "R_flat": 0.9107142857142857,
+      "counts": [
+        4,
+        11,
+        17,
+        34
+      ],
+      "opportunities": [
+        144,
+        144,
+        288,
+        576
+      ],
+      "template_probabilities": [
+        0.06060606060606061,
+        0.1341991341991342,
+        0.2683982683982684,
+        0.5367965367965368
+      ],
+      "primary_returns": 66
+    },
+    "rank": "inclusive add-one lower rank (1+#synthetic D66<=Eye D66)/(n+1); also report both ratios descriptively"
+  },
+  "saved_checks": "Authenticate complete step121 confirm and pilot packet/score files against committed manifest; recount every TB3/TB6 confirmation (256 each) and T0 pilot(32); compare all64 lag counts/opportunities/S2/E8 and complete card fields; pin Stage1 receipt+scores before Stage2. Any mismatch aborts fresh draws.",
+  "encoder": {
+    "m": 16,
+    "level": 3,
+    "c": 0.015673386,
+    "implementation": "Call unmodified step109 makeKey/codec. Historical key salt109000000 retained; all fresh trial IDs in121 namespace; pair the exact same key and baseline source across arms."
+  },
+  "key_law": "Unmodified step109 TC.makeKey/codec; historical key RNG109 salt unchanged; all trial IDs new140 namespace.",
+  "source": {
+    "primary": "Unchanged step76 totalEye(trial,.6), implemented in scripts/mixing_dial_confirmation_20261029.cjs; nine pinned public books, manufactured opening tree, natural background with12% substitutions, same optional/forced motif copies; no rejected or replaced draw.",
+    "step90_A_exactly_card_default": true,
+    "evidence": "Step90 Q.source(A) calls W.totalEye(.6); card default sampler totalEye function identical after comment/whitespace removal. Oracles also compare complete source arrays. ArmA is primary, no separate different source.",
+    "armB": "Unchanged step90 Q.source(B): natural background with12% substitutions and no motif copies.",
+    "books": [
+      {
+        "language": "en",
+        "book": 1400,
+        "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+        "bytes": 1058204,
+        "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+      },
+      {
+        "language": "en",
+        "book": 1342,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+        "bytes": 772386,
+        "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+      },
+      {
+        "language": "en",
+        "book": 5186,
+        "path": "data/reference_texts/kalevala_english_pg5186.txt",
+        "bytes": 870311,
+        "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+      },
+      {
+        "language": "fi",
+        "book": 11940,
+        "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+        "bytes": 691477,
+        "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+      },
+      {
+        "language": "fi",
+        "book": 13691,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+        "bytes": 878149,
+        "sha256": "0183ad86ab8b1c45547c3faff7b73892886b57d5f19613ff530803bb068c6bdf"
+      },
+      {
+        "language": "fi",
+        "book": 13920,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+        "bytes": 937043,
+        "sha256": "8c9bf20b2c61f6928b98273422e93bd3e3f7363ad7e0d76e867feb61195c8888"
+      },
+      {
+        "language": "fi",
+        "book": 36190,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt",
+        "bytes": 598274,
+        "sha256": "868485857fa444782287c0f5aa1de826f8f35cc4e007d6c3e3ff8eca51aaa3a9"
+      },
+      {
+        "language": "fi",
+        "book": 7000,
+        "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+        "bytes": 658382,
+        "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+      },
+      {
+        "language": "fi",
+        "book": 45046,
+        "path": "data/raw/gutenberg_45046_finnish.txt",
+        "bytes": 539923,
+        "sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2"
+      }
+    ]
+  },
+  "framing": {
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "open": [
+      24,
+      24,
+      24,
+      5,
+      9,
+      5,
+      20,
+      20,
+      20
+    ],
+    "prefix": [
+      24,
+      24,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      24,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      9,
+      9,
+      9,
+      5,
+      5,
+      5,
+      20,
+      20,
+      20
+    ]
+  },
+  "arms": {
+    "B1": "BE(1): one same-book length1 replacement immediately after each fork.",
+    "B2": "BE(2): one same-book length2 replacement immediately after each fork.",
+    "SP3": "One child per fork; three independent same-book singleton replacements at offsets1,9,17 after fork.",
+    "D4": "BE(3) delayed4 positions: replace positions fork+5 through fork+7.",
+    "MX": "Per fork independently choose length1 or12 with equal probability; immediate same-book block.",
+    "P12": "Immediate same-book block length12, skipping any site covered by a baseline copied-motif event in any selected descendant; do not fill skipped sites elsewhere."
+  },
+  "source_invariants": "Unmodified Q.source(trial,A), same9 books/opening tree/keys; increasing forks2,5,9,20,24; one uniform child per fork; descendant inheritance/later overwrite; no motif reinsertion; whole plan rejected only if opening tree fails; output doubles impossible by fixed TC law, assert0. No score-based rejection. P12 alone protects baseline motif sites. No TF common-tail operation.",
+  "rationale": {
+    "B1": "Smaller block might reduce persistent damage and slow the later hazard fall; early excess may defeat the joint shape test.",
+    "B2": "Two-token disturbance tests short-block duration between B1 and TB3.",
+    "SP3": "Separated disturbance endpoints may spread pair returns across later bins, with an explicit risk of further late suppression.",
+    "D4": "Separating fork and block onset tests whether disturbance timing rather than length moves the plateau.",
+    "MX": "A short/long duration mixture may smear the recovery-time distribution.",
+    "P12": "Long disturbance suppresses short lags while motif protection addresses TF structure loss; no common-tail rewrite."
+  },
+  "allocation": {
+    "namespace": 140000000,
+    "pilot_base": 140020000,
+    "screen_base": 140100000,
+    "confirm_base": 140200000,
+    "n_pilot": 32,
+    "n_screen": 128,
+    "n_confirm": 256,
+    "balancing": "HalfEN/FI, cycle9 books; identical keys/baseline across arms; stages disjoint.",
+    "rng": "SHA256 compact JSON [140000000,source,arm,trial],first32LE to historical Mulberry32",
+    "plan_cap": 100000
+  },
+  "pilot": "Each32 arm vs fixed authenticated TB3 confirmation256: one-sided asymptotic tie/continuity-corrected MannWhitney D66 less, p<.01; all6 structure card items>=4/32,zero doubles. At most6 comparisons, report raw p without familywise claim; no arm advances =>binding STOP, no knob moves the shape.",
+  "screen": "Each pilot passing arm128; report full card/S2/C6/E8/shape and conditioning. Confirm at most2 ordered by decreasing onset+shape count, onsetcorner,triple,corner,then fixed arm order. No additional minimum screening count.",
+  "confirmation": "Fresh256 per selected arm. JOINT = unchanged cardv2 all6 scalars inside central95 empirical ranks7/250, each structure item>=26/256,zero doubles AND S2=66 inside same central95. Report C6 containment separately.",
+  "counts": {
+    "corner": "b>=110.904 AND S2<=66",
+    "triple": "corner AND C6>=32.5091324",
+    "onset_corner": "triple AND E8<=.227",
+    "onset_shape": "onset_corner AND D66 in frozen Eye region"
+  },
+  "readings": {
+    "LEAD": "SHAPE LEAD if any confirmed arm onset_shape>=5/256 AND JOINT AND structure",
+    "PARTIAL": "SHAPE PARTIAL if some pilot arm moves shape toward Eye but joint count<5/256 or b/S2/C6 containment lost, or confirmed arm otherwise fails LEAD",
+    "OBSTRUCTION": "SHAPE OBSTRUCTION if no pilot arm has p<.01 in Eye direction. Structure loss still prevents advancing and is PARTIAL if shape moves."
+  },
+  "validation": "Independent shape calculation and lag recount for every saved packet; fresh all lengths/ranges/openings/no doubles/roundtrip; independent scatter decode+scalars+shape at4/arm/stage and16/confirmed arm;16 full seed replay packets. No Eye arrays/no fitting/no readability search.",
+  "concurrency": "One active worker/thread only; waiting Python controller, one single-thread nice10 Node; no other processes touched.",
+  "forbidden": "No raw Eye input, step122 output, scratch,private fixtures,answers,game,saves,login,contact,external posting,settings,power/event logs; all new temp/cache/bulk repository-local.",
+  "pins": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/tc_late_onset_20261029/protocol.json",
+      "bytes": 24375,
+      "sha256": "2b48886bfb1cde3f8abe0fbe1faee3e9735af0d6e1f48ed94a7b56eac4173f6a"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/tc_late_onset_20261029/GENERATED_MANIFEST.json",
+      "bytes": 4641,
+      "sha256": "c5bde5b8b5a9ea251dc070e4fae188c20c6f6814687619406136a2f5ee653dfb"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/two_class_deck_20261029/worker.cjs",
+      "bytes": 4850,
+      "sha256": "51df14796cc58aeeb3998546fc8c2fe7e4986d323e2509aa590cb0ee7bdde51e"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/marathon8b_card_20261029.py",
+      "bytes": 9549,
+      "sha256": "63a17bac5878b6de1cea49c43ca8ed0b92fa4fbf278b370e7b71d754f98b48ab"
+    }
+  ]
+}
