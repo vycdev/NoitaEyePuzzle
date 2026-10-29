@@ -1,0 +1,10 @@
+{
+ "scope": "synthetic only, 32 matched groups; 16 EN and 16 FI; four originals and four own block nulls per group; no replacements",
+ "namespace": 347100000,
+ "bootstrap_seed": 347200000,
+ "bootstrap": "2000 language-stratified matched-group draws, same indices across arms and nulls; S2 refit with multiplicities and original folds, held-out full fold excluded",
+ "auc": "LF4 vs LF3 group log score; half ties; direct and rank checks",
+ "projection": "no finite count if AUC <= .75; otherwise n*(point-lower95)^2/(point-.75)^2, ceil; conditional 1/sqrt(n) planning, not a gate",
+ "history": "fresh streams, table, report sealed before opening predecessor stream or reference scorer; published AUCs exposed",
+ "limits": "one worker; S1 fixed published synthetic spectra; shared generator detector and null; no null mixing certificate; no Eye input or score"
+}

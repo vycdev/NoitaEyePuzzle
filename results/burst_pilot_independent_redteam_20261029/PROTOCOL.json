@@ -1,0 +1,175 @@
+{
+  "S1": "Exactly327 probabilities in MAIN.json: pooled k1-k4 substitutions over25 postopening ticks, Jeffreys.5, bins1..24 and>=25; unchanged score327 code. Rehearsal must exactly equal EYE.json aggregate object, including floating-point numbers.",
+  "S2": {
+    "Eye": "Use only327 published burst lists. Eye has no training membership: score with each of8 training fits, then average the8 log scores. Report fold scores. Synthetic distributions use their heldout-fold score. Finite training-fit differences remain a limitation.",
+    "bins": "1..120 with Jeffreys.5 each; all selected pair bursts<=120 asserted; likelihood is sum log categorical probabilities, no burst independence claim.",
+    "training": "8 held-out matched-replicate folds, fold=floor(index/2)%8, balanced EN/FI within folds. Fit each candidate only from that truth reader originals outside scored replicate fold. Exclude all4 matched originals and all4 nulls in heldout fold; no null or TB3 training. Pilot trains only on pilot, main only on main. Throwaway2-group rehearsal uses2 folds."
+  },
+  "argmax": "Highest log score; exact ties broken lexicographically, matching327.",
+  "arms": {
+    "candidates": [
+      "LF4",
+      "LF3",
+      "K0"
+    ],
+    "nulls": "One matched 304 block null per truth group. TB3 is the fourth truth row/challenger, not a candidate in the expressly requested4x3 matrices.",
+    "truth": [
+      "LF4",
+      "LF3",
+      "K0",
+      "TB3"
+    ]
+  },
+  "cap_seconds": 12600,
+  "forbidden": "No running-step316/326/330/332/333/337 paths, raw Eye, scratch/private fixture, historical answers, game/saves/login/contact/external post, other-process intervention, system/power settings, global software or power/event logs; shared ledgers/maps/AGENTS left untouched.",
+  "input_allowlist": [
+    {
+      "bytes": 1834,
+      "path": "results/lf_family_joint_card_20261029/encoders.cjs",
+      "sha256": "cf16c7a92c89c8e86b96dca7be41d82055e577c123d58fe14de264a3e262f9f7"
+    },
+    {
+      "bytes": 2992,
+      "path": "results/lf_family_joint_card_20261029/block_null.cjs",
+      "sha256": "a7ba99856cd822031f3c5d745592b699d988487bd35a3c4fd554018e90b90e7d"
+    },
+    {
+      "bytes": 2906,
+      "path": "results/marathon18_late_resync_20261029/encoders.cjs",
+      "sha256": "0dc92d14014a7af9fca18ddb41d4eef5f3030c155eea834ed1d31cc915173880"
+    },
+    {
+      "bytes": 1949,
+      "path": "results/sparse_delay_chart_20261029/encoders.cjs",
+      "sha256": "1139ca6bdd2f6dbaa0c7a41c79710f96721d739921fa2eaf71752da4a7ecce0d"
+    },
+    {
+      "bytes": 4822,
+      "path": "results/marathon18_late_resync_20261029/tc109.cjs",
+      "sha256": "f06c6ec2ef93f2f4e5c4788f8788d78060a91d8e165e7c0dad0c55c6371b9937"
+    },
+    {
+      "bytes": 4737,
+      "path": "scripts/mixing_dial_flatness_20261029.cjs",
+      "sha256": "e824493c5b4481c2fc9edc26c53ac6d5c79afb4fc100bc57ee8b99050d7d387e"
+    },
+    {
+      "bytes": 5663,
+      "path": "scripts/family_discrimination_20261027.cjs",
+      "sha256": "44752a06433f5fe13396b56515a369e19bf9ab5a4eae642348220de9cf983457"
+    },
+    {
+      "bytes": 1965,
+      "path": "scripts/marathon8b_detector_20261029.cjs",
+      "sha256": "1fea672fb215dec38e7c9a64ef6888e5bd05c1059eba9d19ce8efa1c3d53cdaa"
+    },
+    {
+      "bytes": 1058204,
+      "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+      "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+    },
+    {
+      "bytes": 691477,
+      "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+      "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+    },
+    {
+      "bytes": 4365,
+      "path": "results/reader_window_bursts_20261029/eye.py",
+      "sha256": "f8cf14470665514cfb6559386f20c4383998bd095926a14ca06ca5f2500df00f"
+    },
+    {
+      "bytes": 10415,
+      "path": "results/reader_window_bursts_20261029/worker.cjs",
+      "sha256": "7f232417d3eb05c8cded32eccd401d6390ae109b47684fc4db4478d2ce0a997b"
+    },
+    {
+      "bytes": 313643,
+      "path": "results/reader_window_bursts_20261029/MAIN.json",
+      "sha256": "5ced93232c61f3a5d1b688ad3f410a50a64326fc16fac28e83736b51b53977c2"
+    },
+    {
+      "bytes": 20132,
+      "path": "results/reader_window_bursts_20261029/EYE.json",
+      "sha256": "e0c98ee62f6823b7cea883c6c0d264c5a4d1ccd8340074c0b78adeea56b08268"
+    }
+  ],
+  "measurement": "Exactly327 counts(), burst_lengths(), likelihood() copied without changes or raw-input driver. 18 declared pairs with openings5/9/20/24; full aligned overlap; final opening equality is left anchor; truncate after last aligned equality; terminal unequal runs excluded. Independently recount every burst.",
+  "no_raw_eye_access": "Only the two committed step327 summaries MAIN.json and EYE.json supply spectra and published bursts; no raw Eye, fit, recovery, new cipher SIGNAL, Tier2 or recovery-gate credit.",
+  "owned_paths": [
+    "results/burst_reader_calibration_20261029/",
+    "notes/BURST_READER_CALIBRATION_20261029.md",
+    "notes/pending/step338_IDEAS_ROWS.md"
+  ],
+  "reader_key": "Step327 unchanged public TC109 m16 level3 c=.015673386 base factory, checked against full factory8 times per run. LF3/LF4/K0 share the published persistent TC8 actions; TB3 uses published TC16 base actions. LF3=(prev2sum-current)modA, LF4=(prev3sum-current)modA; zero history reset per body, temporary previous-face guard; K0/TB3 current letter.",
+  "research_reserve_seconds": 600,
+  "sealing": "Scientific code/protocol/input hashes before first throwaway; raw serialized group stream and receipt closed+hashed before each finalizer. Scores sealed as generated outputs; no blind-recovery claim (truth generated and training labels known).",
+  "source": {
+    "books": "Balanced alternating EN pg1400/A27 and FI pg11940/A30; unchanged327 normalization. One independent natural160-character root and one key per replicate, matched across all4 arms.",
+    "edits": "Substitution k uniform0..4, distinct sites after fork through159, uniformly different full-alphabet replacement including space. Indel count uniform1..2; insertion/deletion equiprobable; current suffix site uniformly selected strictly after fork; insertion symbol uniform full alphabet. Pad deletion-shortened prototype with fresh same-book natural characters; truncate to160, then crop bodies to their declared lengths. Cropping can hide edits.",
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "limits": "A declared hierarchical conditional two-book prior, not an estimate of the Eye source or edit law. Forced forks and later overwrites mean branch edit counts do not equal all pairwise text distances.",
+    "mandatory_forks": "At each fork children propose their next letter. A duplicate sibling letter is replaced uniformly from unused alphabet letters. This exact-opening constraint is separate from additional0-4 substitutions or1-2 indels strictly AFTER the fork; the zero-additional-edit case still has the mandatory fork. No ciphertext conditioning or source rejection.",
+    "mixture_unit": "Independently tagged child branch at each tree fork, before any draw. Latent branches inherit the parent160-character prototype; later descendant forks supersede its suffix. The scoring functions receive no branch/edit metadata or mixture weights.",
+    "mixture_weights": {
+      "independent_same_book": 0.5,
+      "near_duplicate_0_to_4_substitutions": 0.25,
+      "near_duplicate_1_to_2_indels": 0.25
+    },
+    "opening_tree": "All2; E1/W1/E2 share24; W2/E3/W3/E4/W4/E5 share5; E3/E4/W4/E5 share9; E4/W4/E5 share20. Nodes processed at2,5,9,20,24. All36 exact LCPs checked in plaintext, physical ciphertext and null.",
+    "order": [
+      "E1",
+      "W1",
+      "E2",
+      "W2",
+      "E3",
+      "W3",
+      "E4",
+      "W4",
+      "E5"
+    ]
+  },
+  "stages": {
+    "main": {
+      "binding": "Close/hash all1024 originals+1024 nulls and worker receipt before any finalization/analysis. Fixed n; no sequential acceptance.",
+      "groups_per_reader": 256,
+      "namespace": 338200000
+    },
+    "pilot": {
+      "binding": "AUC(LF4/LF3 logratio, LF4 truth positive, LF3 truth negative)>=.75 for S1 OR S2, ties.5; else stop TOO_WEAK, no main.",
+      "groups_per_reader": 32,
+      "namespace": 338100000
+    },
+    "rehearsal": {
+      "complete_serialized_finalizer": true,
+      "groups_per_reader": 2,
+      "namespace": 338000000
+    }
+  },
+  "start": {
+    "cap_seconds": 12600,
+    "elapsed_at_anchor": 121.372549,
+    "monotonic": 987673.19472475,
+    "one_worker": true,
+    "utc": "2026-10-29T22:09:46+00:00"
+  },
+  "step": 338,
+  "summary": "For each score report4x3 truth and null argmax matrices; all3 unique pairwise logratio distributions under4 truths+4 nulls, mean/sd and linear empirical quantiles0,.005,.025,.25,.5,.75,.975,.99,.995,1; Eye midrank percentile and empiricalCDF. Chance>=literal2.3e7 and exact327 LF4/LF3 ratio reported separately with empirical rate and95% binomial reference interval.",
+  "verdict": {
+    "ALL_MISFIT": "No candidate qualifies and, for EACH of4 truth readers, at least1 of3 Eye pairwise S2 logratios is outside that truth marginal central99. Coordinatewise rectangular diagnostic, not a simultaneous99% confidence region.",
+    "AMBIGUOUS": "Otherwise; candidate identification remains prior-conditional.",
+    "CALIBRATED_X": "X among3 scored candidates: for EVERY other scoredY and for BOTH S1/S2, Eye log(X/Y) in X-truth central95 AND strictly above99th percentile of each other truth reader, including TB3. Does not require null rejection, which is separately reported.",
+    "TOO_WEAK": "Binding pilot gate fails; main/calibrated verdict not run."
+  },
+  "workers": 1
+}
