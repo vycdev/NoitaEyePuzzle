@@ -1,0 +1,86 @@
+{
+  "status": "BINDING_GATE_FAIL",
+  "start_utc": "2026-10-29T10:12:28+00:00",
+  "protocol_sha256": "fe5f07b0f67370e041948ec03d4763901c2df4662be4f185757253d84dc16e45",
+  "pilot": {
+    "pass_gate": false,
+    "cells": {
+      "full": {
+        "n": 32,
+        "missing": 0,
+        "quantiles": {
+          "0.025": 3,
+          "0.05": 6,
+          "0.5": 11,
+          "0.95": 20,
+          "0.975": 22
+        },
+        "maximum": 22
+      },
+      "T_v2": {
+        "n": 32,
+        "missing": 0,
+        "quantiles": {
+          "0.025": 0,
+          "0.05": 0,
+          "0.5": 4,
+          "0.95": 59,
+          "0.975": 62
+        },
+        "maximum": 62
+      },
+      "m16": {
+        "n": 32,
+        "missing": 0,
+        "quantiles": {
+          "0.025": 182,
+          "0.05": 199,
+          "0.5": 258,
+          "0.95": 296,
+          "0.975": 313
+        },
+        "maximum": 313
+      }
+    },
+    "full_upper95": 20,
+    "T_v2_upper95": 59,
+    "m16_hits": 32,
+    "m16_n": 32,
+    "m16_power": 1.0,
+    "packets": 96,
+    "reason": "STOP: binding adversarial-source gate fails; no references or Eye."
+  },
+  "references": "NOT_RUN",
+  "Eye_reads": 0,
+  "Eye_S2": null,
+  "Eye_25window": null,
+  "full_p": {
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null,
+    "E": null
+  },
+  "T_v2_p": {
+    "A": null,
+    "E": null
+  },
+  "full_rejected": false,
+  "T_v2_rejected": false,
+  "rejection_reason": "No Eye comparison was reached; gate failure is not a nonsignificant rank.",
+  "drop_E1W1_verdict": "NOT_RUN",
+  "descriptive_cells": "NOT_RUN; not an m bracket",
+  "readable_Eye_text": false,
+  "independent_validation": "PASS",
+  "pending_folded": [
+    {
+      "path": "notes/pending/step87_IDEAS_ROWS.md",
+      "bytes": 5588,
+      "sha256": "53fec3f28cce4e51f38965b7453dd98191a82d1d3a124fe38f8ad352eead1508"
+    }
+  ],
+  "next": "Derive T_v2's phase-collision and effective-state resynchronization probability on the fixed opening tree using synthetic sources only.",
+  "last_recorded_awake_seconds": 819.937112,
+  "stage4_map_tests": "11 PASS",
+  "scientific_conclusion": "Binding armE gate fails for T_v2; references and Eye NOT_RUN; no model rejected."
+}

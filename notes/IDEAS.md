@@ -1,3 +1,57 @@
+On October 29, 2026, we tested matching symbols after artificial message branches and integrated another lane's tests of twelve scrambling methods and four context rules.
+Full scrambling had a ninety-fifth percentile of twenty matches, but the two-voice model reached fifty-nine and failed the required limit of forty.
+All thirty-two examples with sixteen swaps exceeded the full-scrambling threshold, and all ninety-six artificial packets decoded correctly.
+We stopped before measuring the Eye messages, no readable Eye text appeared, and the other lane found no complete new encoder candidate.
+The next task is to work out how equal phase steps let the two-voice model return to the same state on shared text.
+
+## Source-robust S2 null test — October 29, 2026
+
+Owner/orchestrator Tier 1, step 88/lane 1. [Report](S2_ROBUST_NULL_20261029.md); [pilot](../results/s2_robust_null_20261029/PILOT_E.json). No Eye read, readable Eye text, unknown-key fit, cipher SIGNAL, Tier 2 promotion or recovery-gate credit.
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier 1 / S2RN-bound | Off-sync returns are near chance if state relations mix; synchronization adds a separate term. | Derive conditional expectation for full XGAK and T_v2 from unchanged physical updates before the pilot. | UNCLEAR: exact sum of sync/off-sync terms; isolated T_v2 equal-step route has probability 1/82. | Exchangeability is an assumption, not a universal key theorem; multiple forks can cancel phases. [Derivation](../results/s2_robust_null_20261029/BOUND.md). |
+| 2026-10-29 / Tier 1 / S2RN-oracles | Imported S2, sources and codecs reproduce established controls. | Unchanged step 86 hand oracles; 192 step 83 saved scores; 16 step 86 Pilot B seed reconstructions. | NOTHING / PASS: 32 exact suffix returns; random 1599/131072; hand m8 30/32; 16 source replays; all 16 seed-replayed ciphertext/source/key/S2 exact. | Historical replay supplies validation only, no fresh gate cases. [Oracles](../results/s2_robust_null_20261029/ORACLES.json). |
+| 2026-10-29 / Tier 1 / S2RN-full-E | Full mixing stays below the arm E upper95 limit of 40. | Fresh 32 full XGAK; 16 EN/16 FI; shared continuation apart from mandatory forks. | UNCLEAR / pilot component PASS: median 11, upper95 20, maximum 22. | Combined gate also requires tracker and planted-effect components; no Eye rejection follows. |
+| 2026-10-29 / Tier 1 / S2RN-tracker-E | T_v2 stays below the arm E upper95 limit of 40. | Fresh 32 T_v2 using the same 32 sources; unchanged key factory/codec. | NOTHING / FAIL: median 4, upper95 59, maximum 62; binding STOP. | Source audits pass; chance-like tracker null fails under this maximum-agreement source. No universal tracker exclusion. |
+| 2026-10-29 / Tier 1 / S2RN-effect-E | At least 80% of m16 plants exceed full's arm E upper95. | Fresh 32 m16, paired sources; strict threshold 20. | UNCLEAR / component PASS: 32/32 = 100%; median 258, upper95 296. | Does not override failed T_v2 component; not an m bracket. |
+| 2026-10-29 / Tier 1 / S2RN-stop | Follow the frozen stop before references and actual-input measurement. | All arm E gate components required; tracker upper95 59 > 40. | NOTHING / references, Eye S2/25-window, all ranks, drop-E1/W1 verdicts and descriptive containment NOT_RUN. | Historical 56/900 not recomputed; full and T_v2 not rejected. No unavailable result is stored as zero. |
+| 2026-10-29 / Tier 1 / S2RN-validation | Independent counting and same-seed regeneration reproduce completed plants. | Independent Python on 16 random packets; whole 96-packet byte replay; all supplied-key roundtrips and source audits. | NOTHING / PASS: 96 packets, 98592 characters, 0 doubles; 813646-byte replay exact; 16 independent packet checks exact. | Eye replay and two-reference-file replay unreachable after binding stop. [Validation](../results/s2_robust_null_20261029/VALIDATION.json), [seed replay](../results/s2_robust_null_20261029/SEED_REPLAY.json). |
+
+NEXT: Derive T_v2's phase-collision and effective-state resynchronization probability on the fixed opening tree using synthetic sources only.
+
+## Integrated completed lane rows
+
+### Integrated step 87 Tier 1 rows
+
+The precision-fixed card passes the saved control gate and changes two old flatness item decisions without changing any available whole-card verdict. Twelve encoders, two new source laws and four context codecs were tested on synthetic packets; no readable Eye plaintext or complete new encoder candidate appeared.
+
+| Date / tier / ID | Hypothesis | Test | Result | Scope |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier1 / M8B-card | Exact scalar precision resolves the boundary control stop. | Saved384 step85 scores; unchanged ranks4/125; historical receipts. | PASS binding m8/shuffled; two flatness item flips, zero whole-card flips; full b/T_b fail. | No new Eye statistic; older cohorts not regenerated. |
+| 2026-10-29 / Tier1 / M8B-B01 | Reader-safe 24-row place-notation lead meets the v2 card; scoped new. | 32pilot plus128main; supplied exact decoder; frozen totalEye. | PARTIAL; flatness, b, T_b; doubles0. | Nine-book source/key prior; no fit/recovery credit. |
+| 2026-10-29 / Tier1 / M8B-B02 | Plain-hunt calls with excluded previous bell meets the v2 card; extension. | 32pilot plus128main; supplied exact decoder; frozen totalEye. | PARTIAL; b, passages, extras, max_offsets, closures, noncommuting, triangle_agreements; doubles0. | Nine-book source/key prior; no fit/recovery credit. |
+| 2026-10-29 / Tier1 / M8B-T01 | Morse-duration distributor register meets the v2 card; scoped new. | 32pilot plus128main; supplied exact decoder; frozen totalEye. | PARTIAL; flatness, b; doubles0. | Nine-book source/key prior; no fit/recovery credit. |
+| 2026-10-29 / Tier1 / M8B-T02 | Five-unit teleprinter mark/space distributor meets the v2 card; extension. | 32pilot plus0main; supplied exact decoder; frozen totalEye. | CUT; main cut by frozen six-arm cap; doubles0. | Nine-book source/key prior; no fit/recovery credit. |
+| 2026-10-29 / Tier1 / M8B-G01 | Input-dependent rejection-tape consumption meets the v2 card; scoped new. | 32pilot plus0main; supplied exact decoder; frozen totalEye. | CUT; main cut by frozen six-arm cap; doubles0. | Nine-book source/key prior; no fit/recovery credit. |
+| 2026-10-29 / Tier1 / M8B-G02 | Space rollback RNG route meets the v2 card; extension. | 32pilot plus0main; supplied exact decoder; frozen totalEye. | CUT; main cut by frozen six-arm cap; doubles0. | Nine-book source/key prior; no fit/recovery credit. |
+| 2026-10-29 / Tier1 / M8B-J01 | Punched lift-plan XOR chain meets the v2 card; scoped new. | 32pilot plus0main; supplied exact decoder; frozen totalEye. | CUT; main cut by frozen six-arm cap; doubles0. | Nine-book source/key prior; no fit/recovery credit. |
+| 2026-10-29 / Tier1 / M8B-J02 | Doubleweave alternating sheds meets the v2 card; extension. | 32pilot plus0main; supplied exact decoder; frozen totalEye. | CUT; main cut by frozen six-arm cap; doubles0. | Nine-book source/key prior; no fit/recovery credit. |
+| 2026-10-29 / Tier1 / M8B-S01 | Three-tick conflicting-route locks meets the v2 card; scoped new. | 32pilot plus128main; supplied exact decoder; frozen totalEye. | PARTIAL; b; doubles0. | Nine-book source/key prior; no fit/recovery credit. |
+| 2026-10-29 / Tier1 / M8B-S02 | Bidirectional block token instrument meets the v2 card; extension. | 32pilot plus128main; supplied exact decoder; frozen totalEye. | PARTIAL; b; doubles0. | Nine-book source/key prior; no fit/recovery credit. |
+| 2026-10-29 / Tier1 / M8B-C01 | Lag30 versicle innovation recoder plus m8 meets the v2 card; scoped new. | 32pilot plus128main; supplied exact decoder; frozen totalEye. | PARTIAL; passages, extras, max_offsets, closures, noncommuting, triangle_agreements; doubles0. | Nine-book source/key prior; no fit/recovery credit. |
+| 2026-10-29 / Tier1 / M8B-C02 | Mirrored five-token antiphon predictor plus full meets the v2 card; extension. | 32pilot plus0main; supplied exact decoder; frozen totalEye. | CUT; main cut by frozen six-arm cap; doubles0. | Nine-book source/key prior; no fit/recovery credit. |
+| 2026-10-29 / Tier1 / M8B-source-response | New source dependence rescues full mixing. | Paired m8/full,32pilot+128main each. | Full FAIL: flatness, b, T_b; m8 failures none. | New renewal/checksum law; not inferred Eye source. |
+| 2026-10-29 / Tier1 / M8B-source-checksum | New source dependence rescues full mixing. | Paired m8/full,32pilot+128main each. | Full FAIL: b; m8 failures b, T_b. | New renewal/checksum law; not inferred Eye source. |
+| 2026-10-29 / Tier1 / M8B-D_M08 | Existing context/multi-state law meets card. | 32pilot+128main; exact decode. | KILL; failures b, doubles; doubles1591. | M08/M09/M01 unchanged; U1 existing complete chart codec; no family exclusion. |
+| 2026-10-29 / Tier1 / M8B-D_M09 | Existing context/multi-state law meets card. | 32pilot+128main; exact decode. | KILL; failures b, doubles; doubles1626. | M08/M09/M01 unchanged; U1 existing complete chart codec; no family exclusion. |
+| 2026-10-29 / Tier1 / M8B-D_M01 | Existing context/multi-state law meets card. | 32pilot+128main; exact decode. | PARTIAL; failures b, T_b; doubles0. | M08/M09/M01 unchanged; U1 existing complete chart codec; no family exclusion. |
+| 2026-10-29 / Tier1 / M8B-D_U1 | Existing context/multi-state law meets card. | 32pilot+128main; exact decode. | PARTIAL; failures T_b, T_bc, passages, extras, max_offsets, closures, noncommuting, triangle_agreements; doubles0. | M08/M09/M01 unchanged; U1 existing complete chart codec; no family exclusion. |
+
+Report: [MARATHON8B_20261029.md](MARATHON8B_20261029.md). Optional Stage E was not run; p-values are unavailable.
+
+## Previous daily summary and ledger
+
 On October 29, 2026, we tested matching symbols after message branches separated, using four different ways to generate artificial text.
 The source choice accounted for 21.1 percent of the matching-count variation, the scrambling rule for 54.4 percent, and their interaction for 20.2 percent.
 The fresh confirmation failed the required reliability check, so we made no new measurement on the Eye messages and did not reject full scrambling.

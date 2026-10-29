@@ -1,0 +1,429 @@
+{
+  "task": "step88 lane1 source-robust S2 null test",
+  "start_utc": "2026-10-29T10:12:28+00:00",
+  "frozen_utc": "2026-10-29T10:16:49.009201+00:00",
+  "cap_seconds": 10800,
+  "delivery_reserve_seconds": 600,
+  "step86_protocol": {
+    "path": "results/post_divergence_returns_20261029/PROTOCOL.json",
+    "sha256": "de76d5806f1126df91f00bb9f890e71b784a4bd03237771b7387a4e79269feaa"
+  },
+  "framing": {
+    "names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "c0": "excluded metadata; shared reset, c1 bodies, zero-based positions",
+    "opening": "unchanged R.PREFIX and OPEN; preserve every fork character"
+  },
+  "S2": "Exact imported MC.rejoins from step83, protocol67d7037bd12db4690163639261ea0229fb6af3cc289806754d5e94e0ad407480. Every i<j pair with nonempty ciphertext prefix and later first mismatch d: equal outputs at d+1..min(d+32,n-1), pooled. Exclude mismatch, truncate at shorter end; null if no eligible pair. Oracle replays all192 step83 PilotA packets before new plants.",
+  "source_ABCD_unchanged": {
+    "books": [
+      {
+        "language": "en",
+        "book": 1400,
+        "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+        "bytes": 1058204,
+        "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+      },
+      {
+        "language": "en",
+        "book": 1342,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+        "bytes": 772386,
+        "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+      },
+      {
+        "language": "en",
+        "book": 5186,
+        "path": "data/reference_texts/kalevala_english_pg5186.txt",
+        "bytes": 870311,
+        "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+      },
+      {
+        "language": "fi",
+        "book": 11940,
+        "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+        "bytes": 691477,
+        "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+      },
+      {
+        "language": "fi",
+        "book": 13691,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+        "bytes": 878149,
+        "sha256": "0183ad86ab8b1c45547c3faff7b73892886b57d5f19613ff530803bb068c6bdf"
+      },
+      {
+        "language": "fi",
+        "book": 13920,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+        "bytes": 937043,
+        "sha256": "8c9bf20b2c61f6928b98273422e93bd3e3f7363ad7e0d76e867feb61195c8888"
+      },
+      {
+        "language": "fi",
+        "book": 36190,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt",
+        "bytes": 598274,
+        "sha256": "868485857fa444782287c0f5aa1de826f8f35cc4e007d6c3e3ff8eca51aaa3a9"
+      },
+      {
+        "language": "fi",
+        "book": 7000,
+        "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+        "bytes": 658382,
+        "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+      },
+      {
+        "language": "fi",
+        "book": 45046,
+        "path": "data/raw/gutenberg_45046_finnish.txt",
+        "bytes": 539923,
+        "sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2"
+      }
+    ],
+    "arms": {
+      "A": "Exact step76 W.totalEye(trial,.6): P.source(trial,0),12% independent different-letter substitutions, four forced motif copies lags30/35 plus .6 optional membership, same9 books and opening tree.",
+      "B": "Exact step77 no-copy P.source(trial,0), no inserted motifs, manufactured common background and12% substitutions retained.",
+      "C": "Begin B. At EVERY shared-opening tree split (t increasing0..24, parents/children ordered by minimum message index), each child group receives an independent uniform contiguous natural-text suffix beginning at t+1 from the same selected pinned book. Force only fork position t to the original skeletons distinct sibling labels; child members share the draw until the next split, then redraw. RNG202610290860+600000000+trial*163; one sequential offset per child; suffix length=max child body length-t-1, shorter children truncate. All fork lengths remain exactly R.PREFIX. No motifs, no substitutions on fresh suffixes, no resampling. This replaces the aborted pre-outcome per-body-max-opening adapter.",
+      "D": "Same exact dose-zero P.source algorithm and seed, change only threshold12 to30; then insert same events/tokens/positions as W.totalEye(trial,.6). rate12 adapter must equal imported P.source on16 fixed trials. All opening tree, nine-message geometry and motif parameters preserved."
+    }
+  },
+  "arm_E": "Exact imported Q.substitutionSource(trial,0): same uniform contiguous natural-text base and exact opening tree as step86, no substitutions and no inserted copies. At each opening split keep the common base continuation and change only the required distinct fork letters. Later mandatory forks remain. Assert all nonfork coordinates agree across bodies; no resampling.",
+  "law": "step82 independent card_redteam deckCodec/decode and trackerCodec/decode. m4/m8/m16/m32 use unchanged K.makeKey(m,A,key_trial), varying only m. full uses its separate unchanged XGAK prior; not a proved limit of finite m. T_v2 uses unchanged E.makeKey(T01,A,key_trial). Unchanged iteration58 detector C.detect on all packets, passage count descriptive audit only.",
+  "implementation": "Import step86 source/score/substitutionSource and exact same key factories/physical codecs. No edit to historical code. Detector is omitted: it neither defines S2 nor selects packets.",
+  "namespaces": {
+    "pilot_E": 88000000,
+    "reference": {
+      "A": 88100000,
+      "B": 88110000,
+      "C": 88120000,
+      "D": 88130000,
+      "E": 88140000
+    },
+    "descriptive": {
+      "A": 88200000,
+      "D": 88210000,
+      "E": 88220000
+    },
+    "validation": 202610290885
+  },
+  "allocation": "Exact imported balanced allocator: increasing trial ids, interleaved EN trial%9<3 and FI trial%9>=3, all9books; key_trial=trial; source paired across laws within stage/arm. Namespaces disjoint from83/85/86/87. No replacement.",
+  "oracles": "Rerun unedited step86 hand oracles including192 step83 saved-packet replays; regenerate16 PilotB packets: first packet of each m8,m16,full,m32 in each ofABCD, exact ciphertext/source/key/S2.",
+  "pilot_E": {
+    "n_per_law": 32,
+    "laws": [
+      "full",
+      "T_v2",
+      "m16"
+    ],
+    "language": "16EN16FI",
+    "upper95": "inverse empirical CDF rankceil(.95*32)=31",
+    "binding_gate": "Both full and T_v2 upper95<=40 AND at least80% of32 m16 packets strictly above full upper95. Failure stops reference generation and all Eye access."
+  },
+  "references": {
+    "full": {
+      "A": 400,
+      "B": 400,
+      "C": 400,
+      "D": 400,
+      "E": 400
+    },
+    "T_v2": {
+      "A": 400,
+      "E": 400
+    },
+    "descriptive": {
+      "A": {
+        "m8": 128,
+        "m16": 128,
+        "m32": 128
+      },
+      "D": {
+        "m8": 128,
+        "m16": 128,
+        "m32": 128
+      },
+      "E": {
+        "m8": 128,
+        "m16": 128,
+        "m32": 128
+      }
+    },
+    "language": "halfEN/halfFI in every cell",
+    "checks": "every packet supplied-key roundtrip, lengths/prefix tree and zero adjacent doubles"
+  },
+  "timing": "Check clock before and checkpoint after each stage/arm. Full references first inABCDE, then T_v2 inAE, then descriptive inADE. Project using actual elapsed per law. Drop descriptive cohorts first if reserve threatened; never replace required full references with descriptives. At most one Python controller and one single-thread Node worker, all children awaited.",
+  "primary": "Intersection-union: full mixing rejected only if inclusive upper add-one rank (1+#reference>=Eye)/401<.05 in EVERY armABCDE. Report all5 p and max p; floor1/401. No multiplicity correction for intersection-union. Conditional on each frozen source/key prior, not a universal impossibility proof.",
+  "secondary": "Same intersection-union rule for T_v2 overA,E, each400. Report both p and max p.",
+  "variants": {
+    "primary32": "Imported S2;32 positions strictly after mismatch, eligible nonempty-prefix pairs.",
+    "historical25": "Reconciliation ONLY: all36pairs, [d,d+25), including first mismatch. Must reproduce56/900 exactly. If not, seal discrepancy and STOP before ANY rank. No inferential25-window test."
+  },
+  "robustness": "Drop only entire E1/W1 pair(i=0,j=1) from Eye and every reference S2 row, retaining other35pairs and all400packets per cell. Recompute same fullABCDE and T_v2AE intersection-union decisions; no threshold change.",
+  "descriptive": "For each completed m8/m16/m32 x A/D/E cell report inverse-ECDF central95=[rankceil(.025*n),rankceil(.975*n)] and whether it contains primary Eye S2. Source-conditional descriptive cells, NEVER an m bracket. Also report null distributions.",
+  "missing": "Store null, keep every packet in denominators. For upper-tail threshold/rank, missing reference occupies +infinity (quantile stored null if there); missing test never rejects. Descriptive order-stat quantiles include these missing slots. No dropping or zero imputation.",
+  "eye": {
+    "input": "data/derived/messages.json",
+    "reads": 1,
+    "access": "Only after gate and required references; one sole raw read. Save bodies ignored for independent replay. S2/per-pair rows,25 reconciliation,drop-E1/W1 only; no fitting, languages, keys, text hunt or tuning.",
+    "prior_exposure": "All9historically exposed;56/900 already known. New primary32 count not looked up here before freeze. No heldout discovery claim. New owner authorizes this measurement separately from the98%+equivalence recovery gate."
+  },
+  "validation": "Independent Python S2/25/drop/per-pair recomputation on16 seeded uniformly sampled completed packets and saved Eye bodies. Byte-identical replay of at least2 reference array files (fullA and T_v2E); audit source pairing,equal languages/all9books,all1027chars roundtrip,zero doubles,unique keys. Save bulk size/SHA manifest.",
+  "owned": [
+    "scripts/s2_robust_null_20261029.py",
+    "scripts/s2_robust_null_20261029.cjs",
+    "results/s2_robust_null_20261029/",
+    "notes/S2_ROBUST_NULL_20261029.md",
+    "notes/IDEAS.md",
+    "notes/pending/*_IDEAS_ROWS.md",
+    "data/research-map.json",
+    "research-map.html"
+  ],
+  "preservation": [
+    {
+      "path": "scripts/anomaly_scan_20261025.cjs",
+      "bytes": 26350,
+      "sha256": "d992bcc5efa89f0e097cd454013139ae276010ac91b07b68129a4aa9fecced2e"
+    },
+    {
+      "path": "scripts/card_redteam_20261029.cjs",
+      "bytes": 3731,
+      "sha256": "940d9d1bc8b8f05306cd2bfbf5e4afa7dd2e86951574ccb47b0a3b36e82ffbc6"
+    },
+    {
+      "path": "scripts/family_discrimination_20261027.cjs",
+      "bytes": 5663,
+      "sha256": "44752a06433f5fe13396b56515a369e19bf9ab5a4eae642348220de9cf983457"
+    },
+    {
+      "path": "scripts/fingerprint_catalogue_20261029.cjs",
+      "bytes": 8306,
+      "sha256": "29b8ac200fe91e124f56c8408f9919fdc8d75d9ed5ffca4ff69329d425bf033b"
+    },
+    {
+      "path": "scripts/idea_marathon_5_20261028.cjs",
+      "bytes": 20052,
+      "sha256": "e791baeaab1db4e3bd4af2f4896906e9b7020f12eb47c559322e60cbc096a15c"
+    },
+    {
+      "path": "scripts/isomorph_selection_matched_20261028.cjs",
+      "bytes": 3953,
+      "sha256": "0969e6ffd96efd6ca8d580a0024d2e4860d7b50f7678c1a313dcd7b2c64e5528"
+    },
+    {
+      "path": "scripts/map_continuity_20261029.cjs",
+      "bytes": 5627,
+      "sha256": "d611043e541c3b6e7de03b8bb0f8d18c2bc46d244f8b4c3e93a860a4928dd945"
+    },
+    {
+      "path": "scripts/marathon7_encoders_20261029.cjs",
+      "bytes": 5358,
+      "sha256": "cf05e8374e3e38835e5f59bb7c6cd7fb06e5a6475a4466d5e012e3248976ffe3"
+    },
+    {
+      "path": "scripts/matched_dose_redteam_20261029.cjs",
+      "bytes": 7019,
+      "sha256": "c514524f3f56ded7c64d53e38b14396a393eab26caea213fc254da60e59a4332"
+    },
+    {
+      "path": "scripts/mixing_dial_confirmation_20261029.cjs",
+      "bytes": 5673,
+      "sha256": "cf205fe47832090c83b22489c37b7ce2b6c144f02e67b2ea20526d5dbeaafe5e"
+    },
+    {
+      "path": "scripts/mixing_dial_flatness_20261029.cjs",
+      "bytes": 4737,
+      "sha256": "e824493c5b4481c2fc9edc26c53ac6d5c79afb4fc100bc57ee8b99050d7d387e"
+    },
+    {
+      "path": "scripts/near_class_hybrid_20261025.cjs",
+      "bytes": 16233,
+      "sha256": "0d02388509bc90fced3fbebdb52a1ef1d692c1a7b461f7f0ba815396da01e87a"
+    },
+    {
+      "path": "scripts/near_class_hybrid_network_20261025.cjs",
+      "bytes": 6431,
+      "sha256": "462ce8fa0d2a3e8e10b8bab40cd78ccc7805376ed7af2de6bff87e655d321df8"
+    },
+    {
+      "path": "scripts/post_divergence_returns_20261029.cjs",
+      "bytes": 9014,
+      "sha256": "2fd8ba482e91c5e4797fe552854a95fd82a53df03b03fb7dec72e67aa73a7723"
+    },
+    {
+      "path": "scripts/related_text_models_20261025.cjs",
+      "bytes": 23981,
+      "sha256": "b7be800538cbc8202ef88093f07d496fdddfb436f39efb8611c37b8fbe9a00c2"
+    },
+    {
+      "path": "scripts/related_text_models_isomorph_20261025.cjs",
+      "bytes": 5324,
+      "sha256": "3bd28929517d19c71115c2b532cf4410cefaa62d0c5f195ee93c7f1268671942"
+    },
+    {
+      "path": "scripts/related_text_models_words_20261025.cjs",
+      "bytes": 9848,
+      "sha256": "6bcc7a3e317136a15c4a85385caf1475679241f888934f8efd88d369f15a57ea"
+    },
+    {
+      "path": "scripts/repeat_map_20261029.cjs",
+      "bytes": 18080,
+      "sha256": "0f0d51990821566a68b05d68f71468d7ff7fcabf73f235a64b135d72c96bc277"
+    },
+    {
+      "path": "scripts/repeat_map_redteam_null_20261029.cjs",
+      "bytes": 2613,
+      "sha256": "3a41209f875670eff9539ae84f34d6201afdc9f2db1d2561a4b6d7286671e69f"
+    },
+    {
+      "path": "scripts/repeat_map_redteam_synthetic_20261029.cjs",
+      "bytes": 6206,
+      "sha256": "122428632919251899bee2323602a1b45893d1986922df54561b063e7f227bc1"
+    },
+    {
+      "path": "scripts/repetition_structure_20261029.cjs",
+      "bytes": 5899,
+      "sha256": "1d18f2c73b79127addfbc5be54be7a5c02b8bf386a38d616c3f01259cfb6f883"
+    },
+    {
+      "path": "scripts/selection_matched_families_null_20261028.cjs",
+      "bytes": 5948,
+      "sha256": "58fee3da0ee8d16b27fcd903ab0593ae4ff0a79ac56693b8fcbbe2ef6525b9f6"
+    },
+    {
+      "path": "scripts/selection_matched_families_plants_20261028.cjs",
+      "bytes": 7719,
+      "sha256": "f838d5419c35c530b41a84e8ccf6c2df34258c0f07ff08cf58b9dd8fdeb19f2e"
+    },
+    {
+      "path": "scripts/t01_tracker_followup_20261029.cjs",
+      "bytes": 2816,
+      "sha256": "bdb297e0a53bbaf0e6678749921b0bbb707f66fe2552d6dcef3204106f309876"
+    },
+    {
+      "path": "scripts/post_divergence_returns_20261029.py",
+      "bytes": 20985,
+      "sha256": "6aeba56d438c29ace70f34aad738c117acc5ece5bdf434fa754d7864f2ee3ad8"
+    },
+    {
+      "language": "en",
+      "book": 1400,
+      "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+      "bytes": 1058204,
+      "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+    },
+    {
+      "language": "en",
+      "book": 1342,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+      "bytes": 772386,
+      "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+    },
+    {
+      "language": "en",
+      "book": 5186,
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    {
+      "language": "fi",
+      "book": 11940,
+      "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+      "bytes": 691477,
+      "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+    },
+    {
+      "language": "fi",
+      "book": 13691,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+      "bytes": 878149,
+      "sha256": "0183ad86ab8b1c45547c3faff7b73892886b57d5f19613ff530803bb068c6bdf"
+    },
+    {
+      "language": "fi",
+      "book": 13920,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+      "bytes": 937043,
+      "sha256": "8c9bf20b2c61f6928b98273422e93bd3e3f7363ad7e0d76e867feb61195c8888"
+    },
+    {
+      "language": "fi",
+      "book": 36190,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt",
+      "bytes": 598274,
+      "sha256": "868485857fa444782287c0f5aa1de826f8f35cc4e007d6c3e3ff8eca51aaa3a9"
+    },
+    {
+      "language": "fi",
+      "book": 7000,
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    },
+    {
+      "language": "fi",
+      "book": 45046,
+      "path": "data/raw/gutenberg_45046_finnish.txt",
+      "bytes": 539923,
+      "sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 111007,
+      "sha256": "7bad2388d3810306e9f0f691baea4176a77abc6e54a3a65b7742ada0e7202fe0"
+    },
+    {
+      "path": "results/card_redteam_20261029/REPRODUCE.md",
+      "bytes": 3568,
+      "sha256": "19f421ad1b3526422b318745666de1288cb9ea5ad7292e61a3b37218e5908c18"
+    },
+    {
+      "path": "results/mixing_dial_confirmation_20261029/SAMPLER.diff",
+      "bytes": 2826,
+      "sha256": "1d45a243e38e7cc1751d9f2c9d3c5f72b782d3bfece35839309a4bf0cc0a3a78"
+    },
+    {
+      "path": "results/map_continuity_20261029/PROTOCOL.json",
+      "bytes": 13979,
+      "sha256": "67d7037bd12db4690163639261ea0229fb6af3cc289806754d5e94e0ad407480"
+    },
+    {
+      "path": "results/post_divergence_returns_20261029/PROTOCOL.json",
+      "bytes": 15476,
+      "sha256": "de76d5806f1126df91f00bb9f890e71b784a4bd03237771b7387a4e79269feaa"
+    }
+  ],
+  "code": [
+    {
+      "path": "scripts/s2_robust_null_20261029.py",
+      "bytes": 18402,
+      "sha256": "7ecbe8da0e4260af4a8bb433c1890fe98101693eb245edea3776c5bddcae5c40"
+    },
+    {
+      "path": "scripts/s2_robust_null_20261029.cjs",
+      "bytes": 5420,
+      "sha256": "b6f5c318f4e66f0e54187af761f717dc0098f92bd1f08659864e446707cbd520"
+    }
+  ]
+}
