@@ -1,0 +1,45 @@
+{
+  "utc": "2026-10-29T15:08:18.996585+00:00",
+  "status": "PARTIAL_DIAGNOSTIC_ONLY",
+  "inputs": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/marathon12_20261029/generated/pilot_packets.jsonl",
+      "bytes": 2982866,
+      "sha256": "3283a36f9061b0db9e1b59982934dbc025fc9dfc86ed3b0095b98b3b6ea19a34"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/marathon12_20261029/generated/pilot_scores.jsonl",
+      "bytes": 95090,
+      "sha256": "a92c34247931307a05b4e20203ac663f411bd2a920990c8b80c8c9844c2f3600"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane8/results/four_site_core_screen_20261029/generated/precheck_packets.jsonl",
+      "bytes": 175049,
+      "sha256": "6a077e84192f1fd6417b590c9f874084e3da1426a9f4888bb0a37cd3564ddfc8"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane8/results/four_site_core_screen_20261029/generated/main_packets.jsonl",
+      "bytes": 6067946,
+      "sha256": "487cb2f01e3cdd1554a02bf8d7d95bc0541f4193bce9c1703a55a50ba5cd5e6b"
+    }
+  ],
+  "saved124": 16,
+  "development136": 6,
+  "main136": 6,
+  "checks": [
+    "physical scatter decode",
+    "all legacy rows and counters",
+    "independent scalars",
+    "P8 and conjunctions for saved124",
+    "saved card score fields",
+    "core action and clock emissions",
+    "empty return denominators",
+    "wrong counter control"
+  ],
+  "limitations": [
+    "No full seed reproduction or all-field independent source/key reconstruction",
+    "No detector independence audit",
+    "No D66 fixtures or saved TB3 profile validation",
+    "No complete frozen checking contract or runtime dependency pin before replay"
+  ]
+}
