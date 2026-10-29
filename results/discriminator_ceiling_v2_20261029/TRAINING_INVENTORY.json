@@ -1,0 +1,968 @@
+{
+  "status": "BLOCKED_FROZEN_LEARNER_NONCONVERGENCE",
+  "pair_models_attempted": 264,
+  "valid_pair_models": 237,
+  "failed_pair_models": 27,
+  "softmax_failure": {
+    "function": "fit_soft",
+    "penalty": 0.01,
+    "feature_set": "out",
+    "fold": 0,
+    "learner": "multinomial",
+    "options": {
+      "maxiter": 400,
+      "ftol": 1e-10
+    },
+    "success": false,
+    "iterations": 400,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+    "max_abs_gradient": 0.20216747057960166,
+    "objective": 103.08977765001494,
+    "rejected": true
+  },
+  "optimizer_non_success_calls": [
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 0,
+      "feature_set": "S",
+      "pair": "K0/LF4",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.007218462247062084,
+      "objective": 93.00445375574367,
+      "rejected": true
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 0,
+      "feature_set": "S",
+      "pair": "K0/LF3",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.00519657492827973,
+      "objective": 97.40359544782534,
+      "rejected": true
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 0,
+      "feature_set": "S",
+      "pair": "K0/TB3",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.012941351814225467,
+      "objective": 107.65833194943885,
+      "rejected": true
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 0,
+      "feature_set": "S",
+      "pair": "K0/TB3-S90",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.009705011505358505,
+      "objective": 110.45869051963025,
+      "rejected": true
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 0,
+      "feature_set": "out",
+      "pair": "LF4/LF3",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.00022265072368145983,
+      "objective": 10.368990796474389,
+      "rejected": false
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 1,
+      "feature_set": "out",
+      "pair": "LF4/LF3",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 2.3908113022844124e-05,
+      "objective": 7.356722511587622,
+      "rejected": false
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 3,
+      "feature_set": "out",
+      "pair": "LF4/LF3",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.0001146732279571315,
+      "objective": 7.734810510703543,
+      "rejected": false
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 0,
+      "feature_set": "all",
+      "pair": "LF4/LF3",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.00010478959101871757,
+      "objective": 7.202564333194192,
+      "rejected": false
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 3,
+      "feature_set": "all",
+      "pair": "LF4/LF3",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 1.392625623466981e-05,
+      "objective": 5.497612747467183,
+      "rejected": false
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 0,
+      "feature_set": "minus_P",
+      "pair": "LF4/LF3",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.006358187462496454,
+      "objective": 21.210016266758885,
+      "rejected": true
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 0,
+      "feature_set": "minus_T",
+      "pair": "LF4/LF3",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.012034740017606717,
+      "objective": 28.67856221183143,
+      "rejected": true
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 0,
+      "feature_set": "minus_S",
+      "pair": "LF4/LF3",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.013472497452355934,
+      "objective": 31.56961430887521,
+      "rejected": true
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 0,
+      "feature_set": "minus_C",
+      "pair": "LF4/LF3",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.00022265072368145983,
+      "objective": 10.368990796474389,
+      "rejected": false
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 1,
+      "feature_set": "minus_C",
+      "pair": "LF4/LF3",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 2.3908113022844124e-05,
+      "objective": 7.356722511587622,
+      "rejected": false
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 3,
+      "feature_set": "minus_C",
+      "pair": "LF4/LF3",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.0001146732279571315,
+      "objective": 7.734810510703543,
+      "rejected": false
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 0,
+      "feature_set": "S",
+      "pair": "LF4/LF3",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.0044284373553122175,
+      "objective": 109.6663640317913,
+      "rejected": true
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 2,
+      "feature_set": "T",
+      "pair": "LF4/TB3",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.0003526269011648181,
+      "objective": 65.62332864774969,
+      "rejected": false
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 0,
+      "feature_set": "S",
+      "pair": "LF4/TB3",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.0060871382290162285,
+      "objective": 98.32475302356346,
+      "rejected": true
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 3,
+      "feature_set": "T",
+      "pair": "LF4/TB3-S90",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.0018585901657707932,
+      "objective": 71.86986273618446,
+      "rejected": true
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 0,
+      "feature_set": "S",
+      "pair": "LF4/TB3-S90",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.003707960642483972,
+      "objective": 96.32627955348141,
+      "rejected": true
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 0,
+      "feature_set": "S",
+      "pair": "LF3/TB3",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.00231171075911175,
+      "objective": 100.56183032019258,
+      "rejected": true
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 2,
+      "feature_set": "T",
+      "pair": "LF3/TB3-S90",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.0009275994767307272,
+      "objective": 48.81200237670771,
+      "rejected": false
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 0,
+      "feature_set": "S",
+      "pair": "LF3/TB3-S90",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.007975997474760861,
+      "objective": 100.17112423189593,
+      "rejected": true
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 0,
+      "feature_set": "out",
+      "pair": "TB3/TB3-S90",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.11085642320054057,
+      "objective": 61.50579157353699,
+      "rejected": true
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 0,
+      "feature_set": "all",
+      "pair": "TB3/TB3-S90",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.09719207745972235,
+      "objective": 45.224697470111025,
+      "rejected": true
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 0,
+      "feature_set": "minus_P",
+      "pair": "TB3/TB3-S90",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.12282869669840578,
+      "objective": 93.48121381624539,
+      "rejected": true
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 0,
+      "feature_set": "minus_T",
+      "pair": "TB3/TB3-S90",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.045644995506902,
+      "objective": 97.80806892715124,
+      "rejected": true
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 0,
+      "feature_set": "minus_S",
+      "pair": "TB3/TB3-S90",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.026365548596032597,
+      "objective": 76.88683755189138,
+      "rejected": true
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 0,
+      "feature_set": "minus_C",
+      "pair": "TB3/TB3-S90",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.11085642320054057,
+      "objective": 61.50579157353699,
+      "rejected": true
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 0,
+      "feature_set": "T",
+      "pair": "TB3/TB3-S90",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.02171479382877988,
+      "objective": 121.76040276651213,
+      "rejected": true
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 0,
+      "feature_set": "S",
+      "pair": "TB3/TB3-S90",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.012423612637476013,
+      "objective": 126.61261094506983,
+      "rejected": true
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 0,
+      "feature_set": "T",
+      "pair": "FA16/TB3-S90",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.0001242973173533478,
+      "objective": 40.3657729739381,
+      "rejected": false
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 1,
+      "feature_set": "T",
+      "pair": "FA16/TB3-S90",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.0001217552157372721,
+      "objective": 44.03630528166358,
+      "rejected": false
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 0,
+      "feature_set": "T",
+      "pair": "SR12/TB3-S90",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.00014266854119715034,
+      "objective": 32.04183583815913,
+      "rejected": false
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 1,
+      "feature_set": "T",
+      "pair": "SR12/TB3-S90",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.00040016685935366676,
+      "objective": 22.064869199488054,
+      "rejected": false
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 3,
+      "feature_set": "T",
+      "pair": "SR12/TB3-S90",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.00018306808179686246,
+      "objective": 32.098228657642366,
+      "rejected": false
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 0,
+      "feature_set": "out",
+      "pair": "K0/K0-independent",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.0002697874861605082,
+      "objective": 10.443865547162352,
+      "rejected": false
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 1,
+      "feature_set": "out",
+      "pair": "K0/K0-independent",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.0012820992654383745,
+      "objective": 14.247755451678016,
+      "rejected": true
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 0,
+      "feature_set": "all",
+      "pair": "K0/K0-independent",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.0001545517780011385,
+      "objective": 7.435486525282135,
+      "rejected": false
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 1,
+      "feature_set": "all",
+      "pair": "K0/K0-independent",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.0002091954433679974,
+      "objective": 8.784085001724412,
+      "rejected": false
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 2,
+      "feature_set": "all",
+      "pair": "K0/K0-independent",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.0003806194507837285,
+      "objective": 8.770397675737865,
+      "rejected": false
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 3,
+      "feature_set": "all",
+      "pair": "K0/K0-independent",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.0002412667575447669,
+      "objective": 8.657136339366781,
+      "rejected": false
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 0,
+      "feature_set": "minus_P",
+      "pair": "K0/K0-independent",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.01564009596246435,
+      "objective": 28.520321371081117,
+      "rejected": true
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 0,
+      "feature_set": "minus_T",
+      "pair": "K0/K0-independent",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.03412687022680631,
+      "objective": 52.73617930965516,
+      "rejected": true
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 0,
+      "feature_set": "minus_S",
+      "pair": "K0/K0-independent",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.015532401187641263,
+      "objective": 30.270798571080533,
+      "rejected": true
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 0,
+      "feature_set": "minus_C",
+      "pair": "K0/K0-independent",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.0002697874861605082,
+      "objective": 10.443865547162352,
+      "rejected": false
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 1,
+      "feature_set": "minus_C",
+      "pair": "K0/K0-independent",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.0012820992654383745,
+      "objective": 14.247755451678016,
+      "rejected": true
+    },
+    {
+      "function": "fit_log",
+      "penalty": 0.01,
+      "fold": 0,
+      "feature_set": "S",
+      "pair": "K0/K0-independent",
+      "learner": "logistic",
+      "options": {
+        "maxiter": 300,
+        "ftol": 1e-10,
+        "gtol": 1e-06
+      },
+      "success": false,
+      "iterations": 300,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.027183861783773636,
+      "objective": 114.04355036988076,
+      "rejected": true
+    },
+    {
+      "function": "fit_soft",
+      "penalty": 0.01,
+      "feature_set": "out",
+      "fold": 0,
+      "learner": "multinomial",
+      "options": {
+        "maxiter": 400,
+        "ftol": 1e-10
+      },
+      "success": false,
+      "iterations": 400,
+      "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "max_abs_gradient": 0.20216747057960166,
+      "objective": 103.08977765001494,
+      "rejected": true
+    }
+  ],
+  "partial_models": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/discriminator_ceiling_v2_20261029/generated/partial_training_models_NOT_FOR_EYE.pkl",
+    "bytes": 32292971,
+    "sha256": "611bf16b6abf7e0c75e09012a7b1b6680e443fff60667bf5c2216c7ef2a6d0a7"
+  },
+  "partial_models_not_eligible_for_test_or_eye": true,
+  "unchanged_learn": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/discriminator_ceiling_v2_20261029/learn.py",
+    "bytes": 5150,
+    "sha256": "6131d8dda7f8db090457aca22bc0b5147976e6bb11f4c574f4d6ae7ce652286b"
+  },
+  "main_test_generated": false,
+  "eye_reads": 0,
+  "restriction": "User allows only null-rule redesign and requires320 learner/code unchanged. Iteration/tolerance/optimizer changes or dropping failed grid points are forbidden."
+}

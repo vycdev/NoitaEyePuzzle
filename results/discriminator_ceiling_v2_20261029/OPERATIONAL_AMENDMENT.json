@@ -1,0 +1,37 @@
+{
+  "utc": "2026-10-29T22:23:10.482425+00:00",
+  "reason": "Frozen S-only descriptive ablation reaches unchanged optimizer cap; original controller aborts before retaining unrelated completed models",
+  "change": "Record explicit FAILED_FROZEN_OPTIMIZER cells and continue attempting every other model; no failed iterate accepted, no grid point removed, no alternative solver or feature/arm/learner change. Required out/all failures prohibit test generation and Eye.",
+  "scientific_protocol_unchanged": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/discriminator_ceiling_v2_20261029/PROTOCOL_V2.json",
+    "bytes": 17274,
+    "sha256": "fabbc247c6dfc15008f72df447ab967f4eee37bdb00fda33721ea6224bcdfcb2"
+  },
+  "original_code_pins_unchanged": true,
+  "dummy_successful_model_weights_and_CV_exactly_equal": true,
+  "failed_aux_cell_serialized_and_finalized": true,
+  "main_training_inputs_unchanged": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/discriminator_ceiling_v2_20261029/generated/train_with_omissions.pkl",
+    "bytes": 15737100,
+    "sha256": "1f02ecdb79f3a3b2d96ede6f4c8873c1d2930c071a9bb83eb73372a940d311f7"
+  },
+  "main_test_generated": false,
+  "eye_reads": 0,
+  "files": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/discriminator_ceiling_v2_20261029/resume_main_v2.py",
+      "bytes": 9105,
+      "sha256": "20c641d02476345b67f1dd6b8e37e9d227d3635ba9c5ee274acb71982524eca3"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/discriminator_ceiling_v2_20261029/operational_rehearsal_v2.py",
+      "bytes": 3025,
+      "sha256": "59e068d93175a5c0035bc009d886cc1119c8cbb5b2c3b6aa2c97d43c9d4e9bcc"
+    }
+  ],
+  "numerical_failure": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/discriminator_ceiling_v2_20261029/NUMERICAL_FAILURE.json",
+    "bytes": 94790,
+    "sha256": "322573cb7c3bb67d55fec64f878ef60f6d245d4a66a76bb9bab1eeb1ff9284c6"
+  }
+}
