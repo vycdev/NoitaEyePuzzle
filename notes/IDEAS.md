@@ -1,4 +1,4 @@
-On October 29, 2026, we combined thirty-three lane handoffs containing eighty-one research rows and studied what a steady return rate can reveal.
+On October 29, 2026, we combined thirty-seven lane handoffs containing eighty-five research rows and studied what a steady return rate can reveal.
 A single changed letter can produce steady returns, so that pattern alone does not reveal how many physical sites changed or how many later letters differ.
 Of 157 simulation settings, 133 met the strict comparison in every lag bin and 24 failed it, with every failure retained.
 The two-group deck with short source edits remains a conditional lead, while later lane checks still fail to explain the full return shape.
@@ -17,13 +17,55 @@ Owner/orchestrator step122/lane1, synthetic Tier1. [Report](FLAT_HAZARD_THEORY_2
 |2026-10-29 / Tier1 / FHT122-single|One legal fork may produce flat returns without later differences.|Legal m8/12/16/20 uniform+TC witnesses withk3;additionaluniform20k78;4000pairs each.|NOTHING / pathwise equality equals fixed-reader choice onall36000pairs;flatp1/16,0lateredits;7/9every-bin2SE,2fail.|Artificial two-letter source and unusual keys;logical existence only,not full Eye explanation.|
 |2026-10-29 / Tier1 / FHT122-bits|A valid stationary-reader assumption would restrict support choices.|Exact iid total+shape proxy95 rule; parity/distance counts;5040global+144class permutations.|UNCLEAR / globalmixk77–79,m20only,28.605supportbits or22.230after83rotations;unconditionalbounds77.605/82.908/~83/~83bits.|Flatness alone gives no lowerk bound or this reduction; support bits are not key entropy; no actual solver domain pruned.|
 |2026-10-29 / Tier1 / FHT122-geometry|Published pair censoring must be accounted for before a rate comparison.|All36published lengths/prefixes,windows16/32/64.|NOTHING /576/1152/2304opportunities,0censor,minavailable73;window32rate.0572917,late64half.0147569.|Published constants only;flat applieswindow32;initial35-entry/group transcription stopped before scores and was corrected prospectively for table.|
-|2026-10-29 / Tier1 / FHT122-fold|Shared ledger must retain lane verdicts and stops.|Fold33handoffs/81rows with original hashes,including late119/121/124–143;source reports linked.|NOTHING / documentation only;113proceduralINCOMPLETE,114WEAK,111WINDOW-STABLE,112/115/117stops preserved alongside qualified later followups.|No rerun or retrospective gate credit;AGENTS unchanged.|
+|2026-10-29 / Tier1 / FHT122-fold|Shared ledger must retain lane verdicts and stops.|Fold37handoffs/85rows with original hashes,including late119/121/124–149;source reports linked.|NOTHING / documentation only;113proceduralINCOMPLETE,114WEAK,111WINDOW-STABLE,112/115/117stops preserved alongside qualified later followups.|No rerun or retrospective gate credit;AGENTS unchanged.|
 
 NEXT: Measure action-key identifiability with S and readers supplied on fresh TC+BE(3) differential-return plants against same-source wrong-key and lag-only controls.
 
-## Lane handoffs 104 and 109–143 — October 29, 2026
+## Lane handoffs 104 and 109–149 — October 29, 2026
 
 Steps 118 and 120 arrived on the first pull/rebase and are included. Documentation fold only; original verdicts, stop conditions and scope are retained below. No experiment was rerun and no recovery credit is added.
+
+### Step 149 handoff
+
+The unchanged step127 precheck matched16/16 saved estimates exactly; averaging tied top41 labels flipped1/16 flags, requiring a new source-mix cutoff0.08167097614201096, and the fresh pilot passed15/32 TC versus0/32 uniform, Fisher p=3.5464284535814147e-6. The sole frozen Eye statistic is0.048794263813243866, NO FLAG (TC LR0.5862, Hb0.9741, O31.0948 versus pooled uniform), while uniform armE flags24/128 and limits specificity; no readable text appeared.
+
+| Tier | Hypothesis | Expected observation | Test | Result |
+| --- | --- | --- | --- | --- |
+|1|A held-out favoured-label advantage separates keyed preference families under repetition-rich source laws.|TC+BE3≥12/32 flags, uniform+BE3≤4/32, one-sided Fisher p<.01; freeze family reading before one Eye score.|Permutation-equivariant average over top41 ties; unchanged876-position mask/four folds;256 fresh source-mix calibration,64 pilot,128 each TC/Uniform/Hb/O3+BE3 and uniformE; one Eye packet.|**UNCLEAR / source-dependent**: precheck16/16 exact,1 tie-rule flip; tau.08167097614201096; pilot15/0,p3.5464e-6; family flags60/0/15/1/24of128; EyeT.048794263813243866 NO FLAG, LR_TC.5862/Hb.9741/O31.0948. No readable text, recovery credit, key/site claim or family exclusion. [Report](FAVOURED_SET_EYE_TEST_20261029.md); [prereg](../results/favoured_set_eye_test_20261029/PREREG.json); [Eye receipt](../results/favoured_set_eye_test_20261029/EYE.json).|
+
+O3 explicitly has41 keyed favourite labels and is treated as preference; the non-preference pool is uniform+BE3 and uniformE (24/256), frozen before the Eye read. NEXT: Develop a favoured-label score conditioned on cross-body agreement, then gate it on fresh uniform armE and TC+BE3 packets; not started here.
+
+Source report: [Favoured Set Eye Test 20261029](FAVOURED_SET_EYE_TEST_20261029.md).
+
+### Step 146 handoff
+
+The frozen 0/3/30% per-packet substitution mixture did not pass its paired pilot against the 12% baseline, although all six structure floors passed. No readable Eye text appeared, and the binding stop prevented a main screen or confirmation.
+
+| ID | Test | Reading | Result |
+| --- | --- | --- | --- |
+| step146-TC-BE3-rate-mixture | Synthetic paired TC m16-L3, fixed BE3 timing, 32 balanced pairs | PILOT STOP / TOO WEAK | Mean paired D66 change −6.5784; one-sided p=.0920 against required p<.01. All MIX structure items ≥4/32; onset-plus-shape 0/32 each arm. No main, family exclusion, signal or recovery credit. [Report](TC_BE3_RATE_MIXTURE_20261029.md). |
+
+Source report: [Tc Be3 Rate Mixture 20261029](TC_BE3_RATE_MIXTURE_20261029.md).
+
+### Step 145 handoff
+
+Independent synthetic fixtures agree with the historical return and shape calculations on their shared domain, with an explicit empty-profile sentinel convention. Sixteen authenticated saved rows also agree after matching their full identities; no readable text appeared and this arithmetic audit does not test a cipher family.
+
+| Hypothesis | Expected observation | Test | Tier 1 result and numerical evidence |
+| --- | --- | --- | --- |
+| Return, onset, and D66 conventions agree on independent fixtures. | Exact lag counts and opportunity denominators; matching rational E8/P8 and shape. | 17 hand pair fixtures, 33 two-/nine-body historical comparisons, separate vector oracle, shape boundaries and 16 selected authenticated synthetic rows. | DOCUMENTED CONTRACT DIFFERENCE: no counter discrepancy on tested domain; D66 empty sentinel 1,000,000 means excluded versus oracle undefined. Pooled fixture E8=1/4, mean pair E8=37/90, P8=2/3. Saved rows S2=1,195 and early=648; pair onsets 322/417; 8/8 available saved D66 agree within 1e-9. Two initially wrong trial-only joins were corrected using level and arm identity. No model exclusion, Eye fit or recovery credit. [Report](RETURN_TIMING_FIXTURE_AUDIT_20261029.md). |
+
+Source report: [Return Timing Fixture Audit 20261029](RETURN_TIMING_FIXTURE_AUDIT_20261029.md).
+
+### Step 144 handoff
+
+| Date / tier / ID | Test | Design | Result | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier1 / step144 | Census the adopted D66 on authenticated saved synthetic families. | Same frozen step140 statistic, 1,824 saved comparable packets across O3/O1, Hb, TC, UR, TB3/TB6 and T0; deterministic independent precheck and all-row recount. | DESCRIPTIVE: O3 median 31.281 is smallest; published-value rank 1/257, shape hits 21/256, but S2 [7,46] and D66 central interval miss the published values. | No family exclusion, decoder, recovery, gate credit, or new Eye computation; tracker framing NONCOMPARABLE. |
+
+The saved synthetic profiles mostly have substantially larger D66 than the published Eye value, although a few individual O1 and UR packets are closer. The closest cohort by median still fails the full card, and the paired sources and artificial priors limit interpretation.
+
+Source report: [Saved Family D66 Census 20261029](SAVED_FAMILY_D66_CENSUS_20261029.md).
 
 ### Step 143 handoff
 
