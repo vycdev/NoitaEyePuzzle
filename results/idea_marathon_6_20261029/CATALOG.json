@@ -1,0 +1,1435 @@
+{
+  "personas": [
+    "Bletchley bombe-menu cryptanalyst",
+    "Hagelin lug-and-pin mechanic",
+    "chess-engine search programmer",
+    "bioinformatics alignment specialist",
+    "CP-SAT modeller",
+    "reversible cellular-automaton designer"
+  ],
+  "prior_personas": [
+    "ARG designer",
+    "Finnish C++ programmer",
+    "Finnish developer/card magician",
+    "Finnish linguist",
+    "Lua/C++ programmer",
+    "Noita modder",
+    "algebraic topologist",
+    "automated card-sorter engineer",
+    "card magician",
+    "classical cryptanalyst",
+    "classical cryptographer",
+    "game designer",
+    "grammar-compression theorist",
+    "information theorist",
+    "mathematician",
+    "microcode archivist",
+    "pixel artist",
+    "puzzle-hunt designer",
+    "puzzle-hunt writer",
+    "rotor-machine conservator",
+    "statistician",
+    "transcription skeptic"
+  ],
+  "first_marathon": "No role-based personas; its40-row note was inspected.",
+  "total": 24,
+  "new": 15,
+  "ideas": [
+    {
+      "id": "M01",
+      "track": "M",
+      "rank": 1,
+      "persona": "Bletchley bombe-menu cryptanalyst",
+      "name": "Affine right cocycle",
+      "exact_generator": "Emit label[m*r[a]+v]; (m,v)<-(m*u[a],v+m*w[a]); choose legal affine maps forbidding every next-reader collision.",
+      "novelty": "alias",
+      "overlap": "Per-letter affine position actions already studied; scalar storage does not change the deck representation.",
+      "audit_term": "affine",
+      "audit_hits": [
+        {
+          "path": "notes/IDEAS.md",
+          "line": 155,
+          "text": "| 2026-10-29 / Tier 1 / RT-certificates | Published affine and translation obstructions compose exactly. | Explicit partial-map composition and minimal fixed/moved words. | NOTHING for common labels: inverse M8 then M9 fixes 17, moves 54\u219282 / 73\u219214; A\u2013E M2 then M8 fixes 79, moves 0\u219274. | Left-to-rig"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 174,
+          "text": "## Affine certificates and synthetic bombe \u2014 October 29, 2026"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 176,
+          "text": "Owner/orchestrator Tier 1; no readable Eye text, engine-on-Eye run, recovery gate credit or Tier 2 promotion. [Report](AFFINE_CERTIFICATES_AND_BOMBE_20261029.md), [main table](../results/affine_certificates_and_bombe_20261029/B_MAIN_TABLE.csv)."
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 180,
+          "text": "| 2026-10-29 / Tier 1 / AB-affine | A common labelling makes all 18partial maps affine. | Frozen words<=6;32 affine/32 corrupted/64 fixed-support random pilot. | NOTHING for common global affine: shortest M8^-1 M9 fixes17/19 and moves2;0/32 false certificates,32/32clean 15retained,64/64 random refut"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 192,
+          "text": "Owner/orchestrator Tier 1; start 21:09:26 UTC October 28, three-hour monotonic cap. Frozen Bonferroni 40, target 8192 sets/control. No Eye affine/key/plaintext fit, readable output, recovery-gate credit or Tier 2 promotion. [Full report](PASSAGE_MAP_GROUP_STRUCTURE_20261029.md), [all comparisons](.."
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 196,
+          "text": "|2026-10-29 / Tier 1 / PMG-affine|One relabelling makes all passage maps affine.|Exact CP-SAT and maximum subset;32 affine,32 corrupted,64 random pilots.|**UNCLEAR / pilot FAIL:**3/32 exact coordinates,0/32 proved maxima,52/64 random UNSAT; all Eye subsets and maximum size unavailable.|5-second init"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 197,
+          "text": "|2026-10-29 / Tier 1 / PMG-orbits|Every completion must be transitive on 83 labels.|Union graph and constructive componentwise completion.|**NOTHING for forced transitivity:**81+1+1,untouched 28,35; verified intransitive completion with exact orbits.|Other completions may join components; affine/A83"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 200,
+          "text": "|2026-10-29 / Tier 1 / PMG-controls|Selected map structure differs from random and supplied-key P2 laws.|8192 block/random/affine sets; exact-length pooled fresh plants.|**UNCLEAR:**block certification FAIL (bulk ESS386.17<400);P2 sets 517/779,pooled pvalues unavailable at 40-way / 0.005 resolution;"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 202,
+          "text": "NEXT: Develop a finite-field affine-compatibility solver on fresh matched synthetic maps, passing the planted and corrupted-map pilot before any Eye test."
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 238,
+          "text": "| 2026-10-28 / Tier 1 / R5 | Short closed orbits obstruct a simple affine rotor transition. | Total fully observed1..4 cycles in extra partial maps, compared with block null. | **NOTHING at corrected threshold:** value=1;p=0.26963686;finalBonferroni28=1. | Matched structure and finite-source limits;"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 832,
+          "text": "| C05 | I'd see whether the passage maps preserve a hidden circular order under affine coordinates. | Drop closed affine-coordinate recovery/exclusion work; no hidden coordinate fit. | DROPPED duplicate;0 new coverage. [IDEAS October23 affine audit](IDEAS.md); [conditional F83 affine contradiction]("
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1304,
+          "text": "| The specified odd out-faro can satisfy the same joint suffix maps. | H(x)=42*x mod83 fixes all word slopes; eliminate unknown map intercepts and initial coordinates symbolically, without fitting a coordinate map. | **NOTHING / conditionally EXCLUDED**: 128 arrow equations, rank79 in88 variables; a"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1324,
+          "text": "| The independent permutation-state proposal supplies a new untested named deck mechanism. | Read IDEAS, REPORT, map and SOURCES; compare exact hold, insertion, rotations, faro/riffle, affine, cubic, class/XGAK and chaining scopes. | **NOTHING new for those old tests**: representation, fixed-hold su"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1387,
+          "text": "Published full-corpus deduplication reproduces raw 26 -> merged 11 (643 slots), but unions assume unverified shared text. Separately, late merged 7 versus 399 reselected surrogate mean 16.070 has upper tail 1.0 and corrected two-sided .1 at its resolution floor; it is not substituted for the primary"
+        }
+      ],
+      "repeat_rationale": "Fixed per-letter permutation laws preserve repeated-word equality patterns exactly. Finite suffix laws synchronize after their memory length; cumulative additive carry differs by a constant across a repeated segment. Chart/cache/shear proposals may fail at internal chart changes or projected-state collisions; the frozen detector must decide."
+    },
+    {
+      "id": "M02",
+      "track": "M",
+      "rank": 2,
+      "persona": "Hagelin lug-and-pin mechanic",
+      "name": "Reader-safe lug displacement",
+      "exact_generator": "Emit D[r[a]], then shift D by a per-letter legal nonzero displacement.",
+      "novelty": "alias",
+      "overlap": "Existing per-letter cut/rotation and additive walk families.",
+      "audit_term": "cut",
+      "audit_hits": [
+        {
+          "path": "notes/IDEAS.md",
+          "line": 58,
+          "text": "| 2026-10-29 / Tier 1 / WA-edge | One posterior cutoff improves equality precision in both mechanisms. | Train-only tau 0.8; fresh edge truth; detector-matched recall curve. | UNCLEAR / overall gate FAIL: cycle3 P/R 92.38%/53.15%; XGAK 91.23%/59.38%; equal-recall P 91.55%/90.68% versus historical90."
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 155,
+          "text": "| 2026-10-29 / Tier 1 / RT-certificates | Published affine and translation obstructions compose exactly. | Explicit partial-map composition and minimal fixed/moved words. | NOTHING for common labels: inverse M8 then M9 fixes 17, moves 54\u219282 / 73\u219214; A\u2013E M2 then M8 fixes 79, moves 0\u219274. | Left-to-rig"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 297,
+          "text": "Owner/orchestrator Tier1 on the Mac mini; start2026-10-28T17:03:25UTC; four-hour monotonic awake cap includes closeout. One executor, no subagents, at most4native+1single-worker CP process. Fresh4EN4FI use the exact nine body lengths/opening tree and the frozen anchor_site/all-template char/.12 sour"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 341,
+          "text": "| The fixed reader-anchored single-83-cycle rule uses natural literal initial decks, arithmetic letter sites and simple destinations. | Declare the complete finite menu before Eye access; require random English/Finnish plants at rank 1, then deterministic invalid-site abort and exact re-encryption. "
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 391,
+          "text": "| 2026-10-27 / Tier1 | generic_cut_100 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.011696 | M 867/1024; D 963/1024; Z83 1/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 394,
+          "text": "| 2026-10-27 / Tier1 | cuts_swaps + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.009747 | M 845/1024; D 973/1024; Z83 2/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 399,
+          "text": "| 2026-10-27 / Tier1 | generic_cut_50 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.005848 | M 839/1024; D 977/1024; Z83 8/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 404,
+          "text": "| 2026-10-27 / Tier1 | cycle83_cut_50 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.003899 | M 857/1024; D 971/1024; Z83 6/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 406,
+          "text": "| 2026-10-27 / Tier1 | cycle83_cut_100 + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.001949 | M 835/1024; D 968/1024; Z83 2/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 515,
+          "text": "| Matched nulls give a recovery decision threshold. |8random no-double exact-opening-tree nulls, same A/CP/B/channel settings; per-case concentration and LM distributions. | **CALIBRATION ONLY:**Acoverage64.36\u201369.52%null versus71.67\u201380.33%plants; posthoccut.71 gives8/8plants,0/8null flags. Projected"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 566,
+          "text": "A swap can leave the next symbol unchanged while changing later symbols, so the proposed shortcut does not remove most choices."
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 604,
+          "text": "| Inactive runs reveal Q cycles early. | Conditional equality to Q powers, orbit return/gcd propagation, no supplied activity mask;512 independent orbit witnesses. | **UNCLEAR as an effective shortcut:**sound controls pass;actual longest inactive runs4\u201314;365gcd/multiple prunes across full/partial r"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 607,
+          "text": "Numerical line: **8full-plaintext /32partial cases;0unknown full-size keys or exact continuations;10distinct fast full-key cases;1/8plausible wrong-crib rejections;0Eye reads/hashes/fits /0gate credit /0new cipher SIGNAL or Tier2 promotion.** The larger composed model executes matching/learning but "
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 732,
+          "text": "| cut_50: edited templates predict all requested structure. |56 source cells \u00d7384 sets,564 columns; fresh 4,096 per selected source; exact mask/offset/map checks. | **NOTHING for this selected supplied-key/source law; no family exclusion**; distance 1.176068, mask rank0.000244, primary/secondary ran"
+        }
+      ],
+      "repeat_rationale": "Fixed per-letter permutation laws preserve repeated-word equality patterns exactly. Finite suffix laws synchronize after their memory length; cumulative additive carry differs by a constant across a repeated segment. Chart/cache/shear proposals may fail at internal chart changes or projected-state collisions; the frozen detector must decide."
+    },
+    {
+      "id": "M03",
+      "track": "M",
+      "rank": 3,
+      "persona": "reversible cellular-automaton designer",
+      "name": "Cubic moving chart",
+      "exact_generator": "Emit D[r[a]], then Dnew[x]=D[(x+a+1)^3 mod83].",
+      "novelty": "alias",
+      "overlap": "Marathon1 idea08 used the same cubic permutation bank.",
+      "audit_term": "cubic",
+      "audit_hits": [
+        {
+          "path": "notes/IDEAS.md",
+          "line": 953,
+          "text": "| Newly declared literal deck actions decode text. | Per-letter RNG, pile deal, balanced ternary faros, cycle-walk Feistel, reciprocal and cubic physical-slot banks; exact E1 necessity and controls. | **NOTHING:** 42 banks/27,888 settings, no complete E1/caps, longest compatible prefix seven; 8,400 "
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1324,
+          "text": "| The independent permutation-state proposal supplies a new untested named deck mechanism. | Read IDEAS, REPORT, map and SOURCES; compare exact hold, insertion, rotations, faro/riffle, affine, cubic, class/XGAK and chaining scopes. | **NOTHING new for those old tests**: representation, fixed-hold su"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 2034,
+          "text": "|82: Noncommuting cubic83-state actions supply a natural small plaintext count and readable crib decoder. | x'=x^3+b; require fixed-point-free shifts b, prospectively exactly28, EN28=A-Z SPACE period/EN27 subset. Eight fixed lore output orders; c2 onward forces b independently of common UNKNOWN prim"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 2035,
+          "text": "|83: The fixed cubic host has only sign ambiguity, permitting a meaningful unknown-coordinate recovery benchmark. | Canonical reciprocity/out/in refinement then COMPLETE induced-host automorphism enumeration, tested against brute permutations on80 small digraphs/three known graphs. No actual graph o"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 2036,
+          "text": "|84: An exact missing-edge graph CSP can recover arbitrary cubic output coordinates/meanings/primer rather than guess lore books. | Fresh four-key gate with declared sign equivalence, complete98 E1 pangram, observed lengths/shared starts,120s/250000nodes each. Freeze source/budget before private gen"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 2037,
+          "text": "|85: Training-only cubic-host coordinate recovery predicts reserved transitions and permits actual partial-meaning cribs without filled keys. | New first-graph-leaf worker, unchanged84 propagation, fresh4-key gate with global directed-edge withholding; onlytrain pairs exported. Gate>=3/4 exact fullk"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 4186,
+          "text": "October12 word-clock/cubic-wheel completion and primary-text access:"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 4200,
+          "text": "(7,094 word-clock,1,680 cubic), including45 identification-only a0 failures;"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 4216,
+          "text": "Cubic source30,687 bytes/raw SHA256"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 4224,
+          "text": "fits stayed open and were among new cubic checks. The one run made10,264"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 4226,
+          "text": "new cubic checks, all contradictory. No source changes after actual access."
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 4253,
+          "text": "| Fixed cubic-coordinate cyclic wheel: R(c)=c^3 mod83, inverse R^-1(q)=q^55 mod83. p[t]=a*(R(c[t+2])-R(c[t+1]))+b mod83,a!=0; fixed30 P, canonical labels, unchanged598 group cribs. c0metadata,c1 observed initial state,c2 first character,header14/bodycarry,common a,b/reset at observed c1. | Two disti"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 4264,
+          "text": "The cubic wheel uses a fixed permutation because gcd(3,82)=1 and3*55=1 mod82."
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 4280,
+          "text": "Hashes implementation owns only scripts/tier1_crib_cubic_wheel83.py and"
+        }
+      ],
+      "repeat_rationale": "Fixed per-letter permutation laws preserve repeated-word equality patterns exactly. Finite suffix laws synchronize after their memory length; cumulative additive carry differs by a constant across a repeated segment. Chart/cache/shear proposals may fail at internal chart changes or projected-state collisions; the frozen detector must decide."
+    },
+    {
+      "id": "M04",
+      "track": "M",
+      "rank": 4,
+      "persona": "Bletchley bombe-menu cryptanalyst",
+      "name": "Reversal commutator bank",
+      "exact_generator": "Per letter random P and Q(x)=x+2+a; action=P Q P^-1 Q^-1 followed by the least legal output shift; emit before action.",
+      "novelty": "new",
+      "overlap": "Full-XGAK is the parent family, but no exact commutator-generated action prior was found. This is a restricted deck law, not a non-deck discovery.",
+      "audit_term": "commutator",
+      "audit_hits": [
+        {
+          "path": "notes/IDEAS.md",
+          "line": 237,
+          "text": "| 2026-10-28 / Tier 1 / R4 | Distinct context actions produce fresh noncommuting relations. | All 18-map defined commutator failures, excluding pairs of two exact A-E maps. | **UNCLEAR / corrected retrospective lead:** value=119;p=0.00042722002;finalBonferroni28=0.011962161. | Matched structure and "
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 835,
+          "text": "| C08 | I'd assume the letter moves commute and use the known passage commutators to break that model. | Drop the exact commutation-witness replay as new coverage. | DROPPED duplicate;0 new coverage. [IDEAS October24 sigma audit](IDEAS.md), existing commutation witnesses already checked. [Exact over"
+        }
+      ],
+      "repeat_rationale": "Fixed per-letter permutation laws preserve repeated-word equality patterns exactly. Finite suffix laws synchronize after their memory length; cumulative additive carry differs by a constant across a repeated segment. Chart/cache/shear proposals may fail at internal chart changes or projected-state collisions; the frozen detector must decide."
+    },
+    {
+      "id": "M05",
+      "track": "M",
+      "rank": 5,
+      "persona": "Hagelin lug-and-pin mechanic",
+      "name": "Word register chart",
+      "exact_generator": "Three random charts; emit chart[era][r[a]+h], h+=w[a]; at space era+=base7 word hash mod3.",
+      "novelty": "alias",
+      "overlap": "U1 word-context chart selector is the existing mechanism; changed drift does not earn novelty.",
+      "audit_term": "context",
+      "audit_hits": [
+        {
+          "path": "notes/IDEAS.md",
+          "line": 169,
+          "text": "| 2026-10-29 / Tier 1 / FPC-context | Complete U1/U2/U4 encoders preserve resets and avoid doubles. | Three base charts,2 parameter settings each; injective previous-label exclusion; independent physical interpreter. | UNCLEAR for Eye mechanism: encoder correctness controls pass; six parameterized m"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 199,
+          "text": "|2026-10-29 / Tier 1 / PMG-powers|W1\u2192E2 offsets are powers of one step.|Defined compositions for\u221225,+5,+10,+40.|**NOTHING for one permutation:**at 17,\u221225/+10 orders give 0 versus 10; arbitrary common powers impossible.|Context charts/cosets remain possible; gcd 5 is no identified step.|"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 237,
+          "text": "| 2026-10-28 / Tier 1 / R4 | Distinct context actions produce fresh noncommuting relations. | All 18-map defined commutator failures, excluding pairs of two exact A-E maps. | **UNCLEAR / corrected retrospective lead:** value=119;p=0.00042722002;finalBonferroni28=0.011962161. | Matched structure and "
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 241,
+          "text": "| 2026-10-28 / Tier 1 / R8 | A context chart encoder explains noncommuting consistent maps and multiple offsets. | Tiny supplied-chart encoder plus count of extra-map reusable common-domain agreements. | **NOTHING at corrected threshold:** value=48;p=0.070552334;finalBonferroni28=1. | Matched struct"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 242,
+          "text": "| 2026-10-28 / Tier 1 / U1 | A finite context register selects transition tables at word boundaries. | Word-boundary finite context register selects a fixed supplied permutation chart;3 register states reached by distinct word hashes. 2048 supplied fixtures; shared frozen R3 | **UNCLEAR / synthetic "
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 243,
+          "text": "| 2026-10-28 / Tier 1 / U2 | An irregular odometer gives a context-dependent Schreier action. | Two-wheel odometer: chart(q)=T^floor(q/7) o S^(q mod 7), supplied random 83-cycle S and supplied independent permutation T; compare q=0,6,7. 2048 supplied fixtures; shared frozen R1 | **UNCLEAR / syntheti"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 244,
+          "text": "| 2026-10-28 / Tier 1 / U3 | A grammar dictionary copies the same source motif to several locations. | A tiny copy grammar emits the same source motif at four positions, under context charts; use existing distinct-window encoder plus fresh chart fixtures. 2048 supplied fixtures; shared frozen R8 | *"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 245,
+          "text": "| 2026-10-28 / Tier 1 / U4 | A small stack of packet reversals creates context charts. | Each context chart is a product of 3 supplied random prefix packet reversals, lengths2..83. 2048 supplied fixtures; shared frozen R5 | **UNCLEAR / synthetic mechanism feasible, no Eye discrimination:** 2048/2048"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 248,
+          "text": "U1\u2013U5 synthetic preflights reuse existing frozen endpoints/nulls and add no new p-values. U5 is the existing full_xgak action-table alias and has0 new cipher coverage; four other mechanisms demonstrate feasibility, not identification. All 69 aligned groupoid closures are forced positional identities"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 513,
+          "text": "| Separate noisy naming yields high plaintext accuracy. |Fixed CP\u2192B60s; separately declared all-context50%noise LM diagnostic. | **NOTHING for high recovery:**0/8exact; best fixed pipeline14.17%projected,21.94%before/12.83%after divergence; reset0\u201319=20.21%,t\u2265100=9.79%. Best individual483/1,027=47.0"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 823,
+          "text": "| G04 | I'd let the archive's congratulations picture be the false solution people remember, rather than an Eye translation. | Drop the exact podcast/archive-context re-audit. | DROPPED duplicate;0 new coverage. [IDEAS October25 marathon, podcast row](IDEAS.md); [Marathon1 idea01](RAPID_FIRE_MARATHO"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 835,
+          "text": "| C08 | I'd assume the letter moves commute and use the known passage commutators to break that model. | Drop the exact commutation-witness replay as new coverage. | DROPPED duplicate;0 new coverage. [IDEAS October24 sigma audit](IDEAS.md), existing commutation witnesses already checked. [Exact over"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 906,
+          "text": "| Purho's prototypes establish a solved hidden-message method. | Inspect all forty official release pages plus jam/catalogue context. | **NOTHING in the inspected descriptions:** forty pages, zero documented solved hidden ciphers; The Mirror and 4:33 disclose hidden rules. Game binaries uninspected,"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 957,
+          "text": "| The podcast supplies an Eye-specific false-solution instruction. | Fresh local base.en on the two exact cached audio clips; old tiny.en comparison and five-second silence. | **UNCLEAR:** broad context concerns magic/world boundaries and archive-image discovery; no verified speech; silence hallucin"
+        }
+      ],
+      "repeat_rationale": "Fixed per-letter permutation laws preserve repeated-word equality patterns exactly. Finite suffix laws synchronize after their memory length; cumulative additive carry differs by a constant across a repeated segment. Chart/cache/shear proposals may fail at internal chart changes or projected-state collisions; the frozen detector must decide."
+    },
+    {
+      "id": "M06",
+      "track": "M",
+      "rank": 6,
+      "persona": "bioinformatics alignment specialist",
+      "name": "Content-defined sparse chart eras",
+      "exact_generator": "As M05, but switch chart only at spaces whose base7 word hash is divisible by5.",
+      "novelty": "new",
+      "overlap": "Extends U1; sparse content-defined boundaries are an untested specified synchronization law.",
+      "audit_term": "boundary",
+      "audit_hits": [
+        {
+          "path": "notes/IDEAS.md",
+          "line": 242,
+          "text": "| 2026-10-28 / Tier 1 / U1 | A finite context register selects transition tables at word boundaries. | Word-boundary finite context register selects a fixed supplied permutation chart;3 register states reached by distinct word hashes. 2048 supplied fixtures; shared frozen R3 | **UNCLEAR / synthetic "
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 846,
+          "text": "| P03 | I'd write an82-character C string and accidentally count its NUL with sizeof, giving83. | Pinned October exe: maximal printable NUL strings of length82 with82 distinct bytes; exact82/83/NUL-boundary fixtures. | **UNCLEAR**: 1 pinned executable/11377664 bytes;0 exact82-distinct-printable-byte"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 933,
+          "text": "| Pair-interleaved concatenation decodes under the existing magician menu. | Carry state through E1,W1,E2,W2,E3,W3,E4,W4,E5; discard interior markers, retain headers; positive cross-boundary control first. | **NOTHING:**14,097,384 settings,0 complete joined streams/caps; longest prefix14, first boun"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1483,
+          "text": "The mathematical witness is not a numeric Eye decoder, natural-language recovery, no-repeat construction or author-intent claim. The checksum failure excludes the declared canonical/common-zero wrapper and proves a general private-suffix dependency; it does not exclude all boundary encodings. The si"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1719,
+          "text": "| Equality patterns alone establish the plaintext-action premise. | Compare source boundaries, the smaller published witness-core packet, and known unequal-action counterexamples. | **UNCLEAR**: the selected action identities remain assumptions. Sparse source omits East3 and tail constraints; its no"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1904,
+          "text": "| The trailer altar is a short keyword followed by unused alphabet letters. | Verify only the ordinary letters, derive skipped-letter constraints under a declared boundary and inventory, and compare the increasing tail with random order. | **UNCLEAR / plausible artwork interpretation**: tail EFHJLNO"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 2000,
+          "text": "|48: The previously untranscribed public Purho/Harjola interview supplies a concrete secret-design or cipher hint. | Follow the publisher's declared enclosure; one local English tiny.en pass, inspect topic contexts, retain timestamps and provenance without treating ASR as verified speech. | **UNCLEA"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 2044,
+          "text": "|92: Native coordinate/world-seed initialization resolves the missing Noita RNG operation in earlier game-style literal trials. | Pin source-derived implementation; port only bounded integer seed/draw APIs and compare applicable provider vectors before proposing any Eye mapping. | **Capability PASS;"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 3289,
+          "text": "marker boundary, flatness, mod101 or developer source choice. Negatives close"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 3411,
+          "text": "phase inversions,11 boundary lengths and selected missing-slot/primitive1or7/"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 3653,
+          "text": "character inverses,6,889 shift/rank cases,36 boundary cases, four differing"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 3662,
+          "text": "first-symbol/primer cases;2,490 zero-step/inverse/suffix sequences;660 boundary"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 3702,
+          "text": "continuation found0 new statements; its observed login boundary is recorded"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 4856,
+          "text": "with1,743 phase/rank and58 boundary checks. The first actual attempt stopped"
+        }
+      ],
+      "repeat_rationale": "Fixed per-letter permutation laws preserve repeated-word equality patterns exactly. Finite suffix laws synchronize after their memory length; cumulative additive carry differs by a constant across a repeated segment. Chart/cache/shear proposals may fail at internal chart changes or projected-state collisions; the frozen detector must decide."
+    },
+    {
+      "id": "M07",
+      "track": "M",
+      "rank": 7,
+      "persona": "reversible cellular-automaton designer",
+      "name": "Run-edge translation",
+      "exact_generator": "Emit label[r[a]+h+3*previous_letter], then h+=w[a].",
+      "novelty": "new",
+      "overlap": "Finite-memory family is old; this exact reversible additive carry with one-letter read-context was not screened.",
+      "audit_term": "finite memory",
+      "audit_hits": [
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1690,
+          "text": "| Four-symbol memory explains both pairs as non-cancelling edit windows. | Invert Boolean disturbance support for widths 2..6; compare both complete masks. | **NOTHING for this strict common rule**: joint minimum coincidental equal outputs are 2/4/5/7/10. E1/W1 alone needs just two edits at 24 and 3"
+        },
+        {
+          "path": "data/research-map.json",
+          "line": 2132,
+          "text": "\"observed\": \"Existing deck and affine restrictions leave hidden-state models open. A new synthetic fixed-base swap theorem shows that one differing action creates a discrepancy moving exactly three labels; common subsequent actions preserve it. A27-selector full-S83 construction produces128 matching"
+        }
+      ],
+      "repeat_rationale": "Fixed per-letter permutation laws preserve repeated-word equality patterns exactly. Finite suffix laws synchronize after their memory length; cumulative additive carry differs by a constant across a repeated segment. Chart/cache/shear proposals may fail at internal chart changes or projected-state collisions; the frozen detector must decide."
+    },
+    {
+      "id": "M08",
+      "track": "M",
+      "rank": 8,
+      "persona": "bioinformatics alignment specialist",
+      "name": "De Bruijn read chart",
+      "exact_generator": "One random83-permutation per previous letter; emit label[h+chart[previous][r[a]]], h+=w[a].",
+      "novelty": "new",
+      "overlap": "Not the prior random finite-gap/rank recipe; exact previous-letter chart plus additive carry has not run.",
+      "audit_term": "finite",
+      "audit_hits": [
+        {
+          "path": "notes/IDEAS.md",
+          "line": 31,
+          "text": "| 2026-10-29 / Tier1 / C3P-native | First-use exact propagation returns only legal consistent keys. | C++ deck/label bijection;24 tiny finite exhaustive controls;4 full supplied-key replays. | NOTHING / no implementation discrepancy:24/24 oracles agree;4/4 physical keys replay4108chars. | Tiny actio"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 56,
+          "text": "| 2026-10-29 / Tier 1 / WA-local | Pattern likelihood retains old passages while allowing imperfect matches. | Two mechanisms, 16 training plants; all offsets and self lags >=8; intervals 12\u201364. | UNCLEAR for useful attack: 515/526 = 97.91% retained; packing 200/200 each; 12 finite oracles/2323 wind"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 85,
+          "text": "| 2026-10-29 / Tier 1 / RM-prose | The implied repeats are common in natural text. | Exact lag/span census in9 pinned books. | UNCLEAR / conditional: 19 total matching starts across18 book/repeat cells;6,114,921 positions. | Finite books, normalization and unreliable equality premise limit any prose"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 96,
+          "text": "| 2026-10-29 / Tier 1 / MDR-pure_rotation-R1 | A source repetition structure calibrates near18 passages and predicts the two ratios. | 24/dose eligible ladder;32pilot and128main only if calibrated. | UNCLEAR / selected dose0.6, passage median16; main C/P10.9,R/P2.44;joint p0.007752, incompatible | F"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 97,
+          "text": "| 2026-10-29 / Tier 1 / MDR-pure_rotation-R2p | A source repetition structure calibrates near18 passages and predicts the two ratios. | 24/dose eligible ladder;32pilot and128main only if calibrated. | UNCLEAR / selected dose12, passage median12; main C/P0.231,R/P1.11;joint p0.007752, incompatible | "
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 98,
+          "text": "| 2026-10-29 / Tier 1 / MDR-pure_rotation-R3 | A source repetition structure calibrates near18 passages and predicts the two ratios. | 24/dose eligible ladder;32pilot and128main only if calibrated. | UNCLEAR / selected dose8, passage median10; outside calibration range; no power/main/lookup | Finite"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 99,
+          "text": "| 2026-10-29 / Tier 1 / MDR-cycle83_anchor_site-R1 | A source repetition structure calibrates near18 passages and predicts the two ratios. | 24/dose eligible ladder;32pilot and128main only if calibrated. | UNCLEAR / selected dose0.6, passage median15.5; main C/P13.2,R/P13.8;joint p0.015504, incompat"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 100,
+          "text": "| 2026-10-29 / Tier 1 / MDR-cycle83_anchor_site-R2p | A source repetition structure calibrates near18 passages and predicts the two ratios. | 24/dose eligible ladder;32pilot and128main only if calibrated. | UNCLEAR / selected dose12, passage median13; main C/P0.231,R/P3.86;joint p0.007752, incompati"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 101,
+          "text": "| 2026-10-29 / Tier 1 / MDR-cycle83_anchor_site-R3 | A source repetition structure calibrates near18 passages and predicts the two ratios. | 24/dose eligible ladder;32pilot and128main only if calibrated. | UNCLEAR / selected dose8, passage median10.5; outside calibration range; no power/main/lookup "
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 102,
+          "text": "| 2026-10-29 / Tier 1 / MDR-cycle83_swap1_100-R1 | A source repetition structure calibrates near18 passages and predicts the two ratios. | 24/dose eligible ladder;32pilot and128main only if calibrated. | UNCLEAR / selected dose0.6, passage median17; main C/P15.5,R/P14.2;joint p0.015504, incompatible"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 103,
+          "text": "| 2026-10-29 / Tier 1 / MDR-cycle83_swap1_100-R2p | A source repetition structure calibrates near18 passages and predicts the two ratios. | 24/dose eligible ladder;32pilot and128main only if calibrated. | UNCLEAR / selected dose12, passage median12; main C/P0.25,R/P3.73;joint p0.007752, incompatible"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 104,
+          "text": "| 2026-10-29 / Tier 1 / MDR-cycle83_swap1_100-R3 | A source repetition structure calibrates near18 passages and predicts the two ratios. | 24/dose eligible ladder;32pilot and128main only if calibrated. | UNCLEAR / selected dose8, passage median8.5; outside calibration range; no power/main/lookup | F"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 105,
+          "text": "| 2026-10-29 / Tier 1 / MDR-cycle83_cycle3_50-R1 | A source repetition structure calibrates near18 passages and predicts the two ratios. | 24/dose eligible ladder;32pilot and128main only if calibrated. | UNCLEAR / selected dose0.6, passage median14.5; main C/P10.8,R/P12.4;joint p0.054264, compatible"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 106,
+          "text": "| 2026-10-29 / Tier 1 / MDR-cycle83_cycle3_50-R2p | A source repetition structure calibrates near18 passages and predicts the two ratios. | 24/dose eligible ladder;32pilot and128main only if calibrated. | UNCLEAR / selected dose12, passage median12.5; main C/P0.25,R/P3.7;joint p0.007752, incompatibl"
+        }
+      ],
+      "repeat_rationale": "Fixed per-letter permutation laws preserve repeated-word equality patterns exactly. Finite suffix laws synchronize after their memory length; cumulative additive carry differs by a constant across a repeated segment. Chart/cache/shear proposals may fail at internal chart changes or projected-state collisions; the frozen detector must decide."
+    },
+    {
+      "id": "M09",
+      "track": "M",
+      "rank": 9,
+      "persona": "bioinformatics alignment specialist",
+      "name": "Two-base alignment hash",
+      "exact_generator": "Emit label[r[a]+h+7*previous+11*second_previous], h+=w[a].",
+      "novelty": "new",
+      "overlap": "Explicit two-context carry encoder differs from fixed four-symbol sum-window witnesses.",
+      "audit_term": "sum-window",
+      "audit_hits": [
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1690,
+          "text": "| Four-symbol memory explains both pairs as non-cancelling edit windows. | Invert Boolean disturbance support for widths 2..6; compare both complete masks. | **NOTHING for this strict common rule**: joint minimum coincidental equal outputs are 2/4/5/7/10. E1/W1 alone needs just two edits at 24 and 3"
+        },
+        {
+          "path": "data/research-map.json",
+          "line": 2132,
+          "text": "\"observed\": \"Existing deck and affine restrictions leave hidden-state models open. A new synthetic fixed-base swap theorem shows that one differing action creates a discrepancy moving exactly three labels; common subsequent actions preserve it. A27-selector full-S83 construction produces128 matching"
+        }
+      ],
+      "repeat_rationale": "Fixed per-letter permutation laws preserve repeated-word equality patterns exactly. Finite suffix laws synchronize after their memory length; cumulative additive carry differs by a constant across a repeated segment. Chart/cache/shear proposals may fail at internal chart changes or projected-state collisions; the frozen detector must decide."
+    },
+    {
+      "id": "M10",
+      "track": "M",
+      "rank": 10,
+      "persona": "reversible cellular-automaton designer",
+      "name": "Palindrome-triggered context",
+      "exact_generator": "Emit label[r[a]+h+(17 if previous==second_previous else base7hash(previous2))], h+=w[a].",
+      "novelty": "new",
+      "overlap": "No palindrome-triggered context branch found in exact ledger/map audit.",
+      "audit_term": "palindrome",
+      "audit_hits": [],
+      "repeat_rationale": "Fixed per-letter permutation laws preserve repeated-word equality patterns exactly. Finite suffix laws synchronize after their memory length; cumulative additive carry differs by a constant across a repeated segment. Chart/cache/shear proposals may fail at internal chart changes or projected-state collisions; the frozen detector must decide."
+    },
+    {
+      "id": "M11",
+      "track": "M",
+      "rank": 11,
+      "persona": "reversible cellular-automaton designer",
+      "name": "Four-character synchronizing suffix",
+      "exact_generator": "Emit label[r[a]+h+base7hash(last4)], h+=w[a].",
+      "novelty": "new",
+      "overlap": "Finite memory is a parent family; this invertible scalar read-context/carry law is new, not a family claim.",
+      "audit_term": "finite memory",
+      "audit_hits": [
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1690,
+          "text": "| Four-symbol memory explains both pairs as non-cancelling edit windows. | Invert Boolean disturbance support for widths 2..6; compare both complete masks. | **NOTHING for this strict common rule**: joint minimum coincidental equal outputs are 2/4/5/7/10. E1/W1 alone needs just two edits at 24 and 3"
+        },
+        {
+          "path": "data/research-map.json",
+          "line": 2132,
+          "text": "\"observed\": \"Existing deck and affine restrictions leave hidden-state models open. A new synthetic fixed-base swap theorem shows that one differing action creates a discrepancy moving exactly three labels; common subsequent actions preserve it. A27-selector full-S83 construction produces128 matching"
+        }
+      ],
+      "repeat_rationale": "Fixed per-letter permutation laws preserve repeated-word equality patterns exactly. Finite suffix laws synchronize after their memory length; cumulative additive carry differs by a constant across a repeated segment. Chart/cache/shear proposals may fail at internal chart changes or projected-state collisions; the frozen detector must decide."
+    },
+    {
+      "id": "M12",
+      "track": "M",
+      "rank": 12,
+      "persona": "Hagelin lug-and-pin mechanic",
+      "name": "Two-register shear",
+      "exact_generator": "Emit label[r[a]+h+v]; simultaneously h+= (a+1)*v+1, v+=a+1 mod83.",
+      "novelty": "new",
+      "overlap": "Two-register state and projected readout differ from per-letter one-coordinate affine actions.",
+      "audit_term": "shear",
+      "audit_hits": [
+        {
+          "path": "notes/IDEAS.md",
+          "line": 4901,
+          "text": "Eye access. The prior keyword-derived82 shear-pair and general83 affine"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 5588,
+          "text": "output. The historical modulo82 keyword-shear/nonzero-gap model is a different"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 6049,
+          "text": "Playfair-style shifts, word-length mixed-radix packing and modular shear pairs."
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 6685,
+          "text": "| 1 key: a word supplies an invertible two-character matrix. | One shared matrix and keyword alphabet decode readable text. | **NOTHING**: 8 pairs; all 72 full outputs read; 8,216 full / 7,136 body slots; 0 UNKNOWN, 0 coherent passages; 72 full and 72 carried-pair body roundtrips. [Rows](../results/"
+        }
+      ],
+      "repeat_rationale": "Fixed per-letter permutation laws preserve repeated-word equality patterns exactly. Finite suffix laws synchronize after their memory length; cumulative additive carry differs by a constant across a repeated segment. Chart/cache/shear proposals may fail at internal chart changes or projected-state collisions; the frozen detector must decide."
+    },
+    {
+      "id": "M13",
+      "track": "M",
+      "rank": 13,
+      "persona": "Hagelin lug-and-pin mechanic",
+      "name": "Two plaintext pin wheels",
+      "exact_generator": "Emit label[r[a]+h+11*[era mod7<3]+19*[run mod11<5]]; increment era if a mod3=0, run on a mod5=0 plus equal-letter run update; h+=w[a].",
+      "novelty": "new",
+      "overlap": "Irregular odometer U2 steps by words; these two plaintext-triggered pins are a distinct law.",
+      "audit_term": "odometer",
+      "audit_hits": [
+        {
+          "path": "notes/IDEAS.md",
+          "line": 243,
+          "text": "| 2026-10-28 / Tier 1 / U2 | An irregular odometer gives a context-dependent Schreier action. | Two-wheel odometer: chart(q)=T^floor(q/7) o S^(q mod 7), supplied random 83-cycle S and supplied independent permutation T; compare q=0,6,7. 2048 supplied fixtures; shared frozen R1 | **UNCLEAR / syntheti"
+        }
+      ],
+      "repeat_rationale": "Fixed per-letter permutation laws preserve repeated-word equality patterns exactly. Finite suffix laws synchronize after their memory length; cumulative additive carry differs by a constant across a repeated segment. Chart/cache/shear proposals may fail at internal chart changes or projected-state collisions; the frozen detector must decide."
+    },
+    {
+      "id": "M14",
+      "track": "M",
+      "rank": 14,
+      "persona": "Bletchley bombe-menu cryptanalyst",
+      "name": "Word-hash alphabet phase",
+      "exact_generator": "Same supplied-key rule as M05.",
+      "novelty": "alias",
+      "overlap": "Exact same M05 generator; retained as a zero-novelty duplicate.",
+      "audit_term": "context",
+      "audit_hits": [
+        {
+          "path": "notes/IDEAS.md",
+          "line": 169,
+          "text": "| 2026-10-29 / Tier 1 / FPC-context | Complete U1/U2/U4 encoders preserve resets and avoid doubles. | Three base charts,2 parameter settings each; injective previous-label exclusion; independent physical interpreter. | UNCLEAR for Eye mechanism: encoder correctness controls pass; six parameterized m"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 199,
+          "text": "|2026-10-29 / Tier 1 / PMG-powers|W1\u2192E2 offsets are powers of one step.|Defined compositions for\u221225,+5,+10,+40.|**NOTHING for one permutation:**at 17,\u221225/+10 orders give 0 versus 10; arbitrary common powers impossible.|Context charts/cosets remain possible; gcd 5 is no identified step.|"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 237,
+          "text": "| 2026-10-28 / Tier 1 / R4 | Distinct context actions produce fresh noncommuting relations. | All 18-map defined commutator failures, excluding pairs of two exact A-E maps. | **UNCLEAR / corrected retrospective lead:** value=119;p=0.00042722002;finalBonferroni28=0.011962161. | Matched structure and "
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 241,
+          "text": "| 2026-10-28 / Tier 1 / R8 | A context chart encoder explains noncommuting consistent maps and multiple offsets. | Tiny supplied-chart encoder plus count of extra-map reusable common-domain agreements. | **NOTHING at corrected threshold:** value=48;p=0.070552334;finalBonferroni28=1. | Matched struct"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 242,
+          "text": "| 2026-10-28 / Tier 1 / U1 | A finite context register selects transition tables at word boundaries. | Word-boundary finite context register selects a fixed supplied permutation chart;3 register states reached by distinct word hashes. 2048 supplied fixtures; shared frozen R3 | **UNCLEAR / synthetic "
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 243,
+          "text": "| 2026-10-28 / Tier 1 / U2 | An irregular odometer gives a context-dependent Schreier action. | Two-wheel odometer: chart(q)=T^floor(q/7) o S^(q mod 7), supplied random 83-cycle S and supplied independent permutation T; compare q=0,6,7. 2048 supplied fixtures; shared frozen R1 | **UNCLEAR / syntheti"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 244,
+          "text": "| 2026-10-28 / Tier 1 / U3 | A grammar dictionary copies the same source motif to several locations. | A tiny copy grammar emits the same source motif at four positions, under context charts; use existing distinct-window encoder plus fresh chart fixtures. 2048 supplied fixtures; shared frozen R8 | *"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 245,
+          "text": "| 2026-10-28 / Tier 1 / U4 | A small stack of packet reversals creates context charts. | Each context chart is a product of 3 supplied random prefix packet reversals, lengths2..83. 2048 supplied fixtures; shared frozen R5 | **UNCLEAR / synthetic mechanism feasible, no Eye discrimination:** 2048/2048"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 248,
+          "text": "U1\u2013U5 synthetic preflights reuse existing frozen endpoints/nulls and add no new p-values. U5 is the existing full_xgak action-table alias and has0 new cipher coverage; four other mechanisms demonstrate feasibility, not identification. All 69 aligned groupoid closures are forced positional identities"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 513,
+          "text": "| Separate noisy naming yields high plaintext accuracy. |Fixed CP\u2192B60s; separately declared all-context50%noise LM diagnostic. | **NOTHING for high recovery:**0/8exact; best fixed pipeline14.17%projected,21.94%before/12.83%after divergence; reset0\u201319=20.21%,t\u2265100=9.79%. Best individual483/1,027=47.0"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 823,
+          "text": "| G04 | I'd let the archive's congratulations picture be the false solution people remember, rather than an Eye translation. | Drop the exact podcast/archive-context re-audit. | DROPPED duplicate;0 new coverage. [IDEAS October25 marathon, podcast row](IDEAS.md); [Marathon1 idea01](RAPID_FIRE_MARATHO"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 835,
+          "text": "| C08 | I'd assume the letter moves commute and use the known passage commutators to break that model. | Drop the exact commutation-witness replay as new coverage. | DROPPED duplicate;0 new coverage. [IDEAS October24 sigma audit](IDEAS.md), existing commutation witnesses already checked. [Exact over"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 906,
+          "text": "| Purho's prototypes establish a solved hidden-message method. | Inspect all forty official release pages plus jam/catalogue context. | **NOTHING in the inspected descriptions:** forty pages, zero documented solved hidden ciphers; The Mirror and 4:33 disclose hidden rules. Game binaries uninspected,"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 957,
+          "text": "| The podcast supplies an Eye-specific false-solution instruction. | Fresh local base.en on the two exact cached audio clips; old tiny.en comparison and five-second silence. | **UNCLEAR:** broad context concerns magic/world boundaries and archive-image discovery; no verified speech; silence hallucin"
+        }
+      ],
+      "repeat_rationale": "Fixed per-letter permutation laws preserve repeated-word equality patterns exactly. Finite suffix laws synchronize after their memory length; cumulative additive carry differs by a constant across a repeated segment. Chart/cache/shear proposals may fail at internal chart changes or projected-state collisions; the frozen detector must decide."
+    },
+    {
+      "id": "M15",
+      "track": "M",
+      "rank": 15,
+      "persona": "Hagelin lug-and-pin mechanic",
+      "name": "Context-dependent packet reversal",
+      "exact_generator": "Emit D[r[a]]; reverse prefix length2+(previous+a) mod81, then rotate by1.",
+      "novelty": "new",
+      "overlap": "U4 uses preselected chart packet reversals; this update depends on the previous/current plaintext pair.",
+      "audit_term": "reversal",
+      "audit_hits": [
+        {
+          "path": "notes/IDEAS.md",
+          "line": 245,
+          "text": "| 2026-10-28 / Tier 1 / U4 | A small stack of packet reversals creates context charts. | Each context chart is a product of 3 supplied random prefix packet reversals, lengths2..83. 2048 supplied fixtures; shared frozen R5 | **UNCLEAR / synthetic mechanism feasible, no Eye discrimination:** 2048/2048"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 852,
+          "text": "| H01 | I'd make the apparent text a false solution: the distances between east/west disagreements spell the real instruction. | All36 aligned pairs, body16, matching/mismatching event gaps and reversal; A1Z26 with invalid gaps retained; trie-matched null and planted gap text. | **NOTHING**: 82 decl"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1076,
+          "text": "| The four developer phrases are actual save encryption material. | Static argument/key-expansion/counter trace and read-only XML validity under both pairs and reversals. | **SIGNAL for save mechanism only:** AES-128 counter mode, direct first16 ASCII key/counter bytes; session uses Knowledge/WhoWou"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1077,
+          "text": "| The same scheme directly decrypts an Eye byte representation. | 56 stored-constant/digit/trigram forms, nine messages plus concatenation, two confirmed pairs and reversals. | **NOTHING:** 2,240 trials; 0 all-printable/UTF-8/XML/JSON/recognized file headers; max printable fraction .524752. |"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1349,
+          "text": "Controls: ten independently packed short arrays through reversal/rendering and small-string boundaries; 84 parser arrays/1,119 cell events and full independent rasters; 261 native divide-by-seven checks, 216 flag cases, two partial-register checks and six independent clipping/alpha blits. Display or"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1634,
+          "text": "We tested arithmetic card ciphers, prefix reversals, and the mathematics of rotating part of the deck."
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1635,
+          "text": "All four hidden arithmetic tests and the public full-size reversal test ran out of time, without a complete key or readable text."
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1956,
+          "text": "| Track B: arbitrary initial deck plus arbitrary per-letter prefix-reversal ranks. | A smaller key model recovers public full-size examples, then passes at least 3/4 fresh exact recoveries and withheld predictions before actual/null input. | **UNCLEAR / public prototype stopped**: 36/36 tiny feasibi"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 2049,
+          "text": "|97: Equal-width packet reversal with small FI30 ranks53..82 and ANY starting deck encodes whole Kalevala excerpts. | Exact old packet action, new semantic/source quantifier; SPACE rank82 forces ciphertextABA iff SPACE fromc3, before fitting any cards. Whole PG7000 L/S, first two positions unconstra"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 2096,
+          "text": "|26: A plaintext letter selects an inclusive prefix reversal on83 cards. | First two crib events analytically identify complete rho/v candidates; doubleletters restore state; all shared members agree and uncribbed text reads. | **NOTHING**:318 eligible pairs have no first-pair key;461 supply one com"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 2102,
+          "text": "|32: Small-alphabet prefix reversal works with an arbitrary initial book missed by26's ordered books. | Crib-derived slot/card bijection, exact prefix-position orbit capacity, every shared member, paired common-book consistency and identified-frontier reading. | **NOTHING** for paired cribs/text; **"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 2103,
+          "text": "|33: Archived English Kalevala openings, absent from the Finnish small-crib pool, identify an arbitrary initial prefix-reversal book. | Same32 action/rank order/frame; derive all new English single bindings, then new/new and new/old paired keys with exact receipt transfer. | **NOTHING**:5,714 explic"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 2105,
+          "text": "|35: Full-length generated FI/EN riddle openings identify an arbitrary prefix-reversal initial book. |24 fixed guesses yield48 complete24/20-character cribs; same32 action/rank orders, exact470-source receipt transfer and identified-frontier reading. | **NOTHING**: all3,647 eligible cases contradict"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 2107,
+          "text": "|37: Recorded lore-keyed prefix-reversal books work with arbitrary injective small-letter cuts. | Rebuild the exact1,176 books; derive E1 cuts directly, require support<=membership size, then learn crib meanings/read only survivors. | **NOTHING**: all1,176 books need50--66 E1 cuts, above34.115,248 e"
+        }
+      ],
+      "repeat_rationale": "Fixed per-letter permutation laws preserve repeated-word equality patterns exactly. Finite suffix laws synchronize after their memory length; cumulative additive carry differs by a constant across a repeated segment. Chart/cache/shear proposals may fail at internal chart changes or projected-state collisions; the frozen detector must decide."
+    },
+    {
+      "id": "M16",
+      "track": "M",
+      "rank": 16,
+      "persona": "bioinformatics alignment specialist",
+      "name": "Bounded phrase-cache charts",
+      "exact_generator": "As M05, chart selected by insertion index of the just-finished word in a16-entry FIFO dictionary, mod3.",
+      "novelty": "new",
+      "overlap": "U3 copied grammar is source-only; no adaptive bounded phrase-cache encoder was found.",
+      "audit_term": "dictionary",
+      "audit_hits": [
+        {
+          "path": "notes/IDEAS.md",
+          "line": 240,
+          "text": "| 2026-10-28 / Tier 1 / R7 | A reusable map dictionary compresses separate passages. | Sum choose(multiplicity,2) of exact oriented label arrows across distinct extras. | **NOTHING at corrected threshold:** value=98;p=0.18895331;finalBonferroni28=1. | Matched structure and finite-source limits; no r"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 244,
+          "text": "| 2026-10-28 / Tier 1 / U3 | A grammar dictionary copies the same source motif to several locations. | A tiny copy grammar emits the same source motif at four positions, under context charts; use existing distinct-window encoder plus fresh chart fixtures. 2048 supplied fixtures; shared frozen R8 | *"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 881,
+          "text": "| Literal artwork keys decode under dictionary/card rules. | 57 calibrated ranking groups, 1,807 configurations per literal before domain/history skips; standard opening filter and source re-encryption. | **NOTHING:** 11,606,348 supported settings, 0 complete joint opening sets. 228 selected setting"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1078,
+          "text": "| Known phrases and variants key an existing dictionary/card family. | All51 dictionary implementation groups, main keyword/deck settings, keyed alphabets and source-native literal constructors; component words and exact prior skips retained. | **NOTHING:** core 4,970 /flagged 2,919 supported ordina"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1081,
+          "text": "| These specific literal H6 keys recover natural syllable text despite failed dictionary ranking. |177 key residues;354 numeric controls; enumerate all legal branches and re-encrypt; read top12 nine-message packets. | **UNCLEAR scorer /NOTHING readable:** 3,894 full numeric paths,0caps,all re-encryp"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1424,
+          "text": "Previous October 24 dictionary summary:"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1425,
+          "text": "On October 24, 2026, we completed the twenty dictionary-key deck settings left unfinished by the prior run."
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1431,
+          "text": "## Dictionary follow-up, H6 diagnosis and sleep gap \u2014 October 24"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1433,
+          "text": "Owner/orchestrator-authorized bounded Tier 1 continuation; [appended report](DICTIONARY_KEY_SWEEP_20261023.md#october-24-2026-follow-up-the-twenty-unfinished-settings-h6-and-the-time-gap), [twenty configuration rows](../results/dictionary_key_sweep_20261024/TRIALS.md), [scope](../results/dictionary_"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1438,
+          "text": "| H6's failed positive controls result from an implementation bug that can be repaired without changing its cipher. | Reproduce both full-list ranks, independently rescore all tested inverse paths and re-encrypt them, then cross the same two old plants with the two existing normalization models. | *"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1439,
+          "text": "| The best opening scores hide substantive full-message continuations. | Fully decode/read the best 200 plus each setting's best if absent, preserve invalid positions, and check source re-encryption/state replay. | **NOTHING**: 211 candidates / 1,899 full outputs / 1,385 distinct complete strings / "
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1441,
+          "text": "The prior gap is operationally explained by 38,331.465245 seconds of Windows system sleep, with reason Application API and no identified requesting application. D0048's wall time minus sleep is 271.565755 seconds, not reconstructed CPU time. The new runner uses temporary idle-sleep inhibition, absol"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1445,
+          "text": "Previous October 23 dictionary summary:"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1448,
+          "text": "The dictionary screen covered over a million distinct keys across thirty-five mechanism families, plus fifty million ordered word pairs for one rule, and the best two hundred complete candidates contained no sustained readable text."
+        }
+      ],
+      "repeat_rationale": "Fixed per-letter permutation laws preserve repeated-word equality patterns exactly. Finite suffix laws synchronize after their memory length; cumulative additive carry differs by a constant across a repeated segment. Chart/cache/shear proposals may fail at internal chart changes or projected-state collisions; the frozen detector must decide."
+    },
+    {
+      "id": "M17",
+      "track": "M",
+      "rank": 17,
+      "persona": "chess-engine search programmer",
+      "name": "Transition-table splice",
+      "exact_generator": "Emit D[r[a]]; move entry at(previous*A+a) mod83 to front, rotate1.",
+      "novelty": "new",
+      "overlap": "Recency family is old; previous/current-letter keyed splice differs from emitted-card/rank recipes.",
+      "audit_term": "recency",
+      "audit_hits": [
+        {
+          "path": "notes/IDEAS.md",
+          "line": 387,
+          "text": "| 2026-10-27 / Tier1 | recency_broad + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.042885 | M 48/1024; D 1019/1024; Z83 6/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 395,
+          "text": "| 2026-10-27 / Tier1 | recency_far + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.009747 | M 6/1024; D 1024/1024; Z83 41/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 403,
+          "text": "| 2026-10-27 / Tier1 | recency_pools + frozen all/char/.12 | 2048 plants,255 Euler nulls/plant | NOTHING: sampled law fails diagnostic; joint p=0.005848 | M 0/1024; D 1011/1024; Z83 2/1024; [full row](../results/family_discrimination_20261027/RANK_FAMILY_RANKING.csv) |"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 758,
+          "text": "| recency_broad: related text can predict the structure. |44 source cells \u00d7384 random-key sets, all532 features; held-out joint calibration. | **NOTHING for EN27/FI30 fixed-rank law; prior56-rank exclusion reused, proxy only**; best distance0.7033, main rank0.85271. |"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 759,
+          "text": "| recency_far: related text can predict the structure. |44 source cells \u00d7384 random-key sets, all532 features; held-out joint calibration. | **NOTHING for EN27/FI30 fixed-rank law; prior56-rank exclusion reused, proxy only**; best distance19.5166, main rank0.00775. |"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 760,
+          "text": "| recency_pools: related text can predict the structure. |44 source cells \u00d7384 random-key sets, all532 features; held-out joint calibration. | **UNCLEAR as cipher; finite source/key law only**; best distance7.7970, main rank0.00775. |"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 769,
+          "text": "Numerical line: **250,048 encoded nine-message sets /2,250,432 messages /228,352 full532-column sets /121,483,264 feature cells;0 readable texts /0 unknown-key fits /0 gate credit or change /0 Tier2 promotions**. Sources are reused/coupled as declared;33,792 main sets are inadmissible fixed-rank rec"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 774,
+          "text": "Recency is closest in this comparison but still fits poorly; the native suppression counter remains unknown and its recurring task is now closed."
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 783,
+          "text": "| recency: a supplied-key stateful encoder with natural text predicts the exposed structure. | Exact lengths/opening trie; 17,408 bilingual sets; fixed 248-column battery and held-out joint calibration. | **UNCLEAR as a cipher claim:** joint distance 5.9295, initial joint p=1/257; 15 initial columns"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 796,
+          "text": "Numerical line: **7 families /121,856 main nine-message sets /1,096,704 encoded messages /248 statistics /30,220,288 feature cells;12 initial universal percentile flags /3 corrected columns /2 linked known-feature groups /0 readable plaintexts or family exclusions.** Each family has8,704 English and"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1132,
+          "text": "| Prose can explain the joint Eye summaries. | Freeze paired source/key packets; measure recurrence, isomorph strength/counts, rejoins, no doubles and support. | **UNCLEAR source identity**:1,920 encoder packets; pooled compatibility 0.329/0.006/0.006/0.006 (class/in-faro/recency/memory). No plainte"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1133,
+          "text": "| Commands can explain the joint Eye summaries. | Freeze paired source/key packets; measure recurrence, isomorph strength/counts, rejoins, no doubles and support. | **UNCLEAR source identity**:1,920 encoder packets; pooled compatibility 0.329/0.006/0.006/0.006 (class/in-faro/recency/memory). No plai"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1134,
+          "text": "| Codewords can explain the joint Eye summaries. | Freeze paired source/key packets; measure recurrence, isomorph strength/counts, rejoins, no doubles and support. | **UNCLEAR source identity**:1,920 encoder packets; pooled compatibility 0.379/0.006/0.006/0.006 (class/in-faro/recency/memory). No pla"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1135,
+          "text": "| Numeric records can explain the joint Eye summaries. | Freeze paired source/key packets; measure recurrence, isomorph strength/counts, rejoins, no doubles and support. | **UNCLEAR source identity**:1,920 encoder packets; pooled compatibility 0.528/0.006/0.006/0.006 (class/in-faro/recency/memory). "
+        }
+      ],
+      "repeat_rationale": "Fixed per-letter permutation laws preserve repeated-word equality patterns exactly. Finite suffix laws synchronize after their memory length; cumulative additive carry differs by a constant across a repeated segment. Chart/cache/shear proposals may fail at internal chart changes or projected-state collisions; the frozen detector must decide."
+    },
+    {
+      "id": "M18",
+      "track": "M",
+      "rank": 18,
+      "persona": "reversible cellular-automaton designer",
+      "name": "Four-symbol moving sum",
+      "exact_generator": "Emit label[r[a]+h+sum(last4)], h+=w[a].",
+      "novelty": "alias",
+      "overlap": "Earlier finite-memory sum-window/cancellation witnesses cover this mechanism concept; no novelty.",
+      "audit_term": "sum-window",
+      "audit_hits": [
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1690,
+          "text": "| Four-symbol memory explains both pairs as non-cancelling edit windows. | Invert Boolean disturbance support for widths 2..6; compare both complete masks. | **NOTHING for this strict common rule**: joint minimum coincidental equal outputs are 2/4/5/7/10. E1/W1 alone needs just two edits at 24 and 3"
+        },
+        {
+          "path": "data/research-map.json",
+          "line": 2132,
+          "text": "\"observed\": \"Existing deck and affine restrictions leave hidden-state models open. A new synthetic fixed-base swap theorem shows that one differing action creates a discrepancy moving exactly three labels; common subsequent actions preserve it. A27-selector full-S83 construction produces128 matching"
+        }
+      ],
+      "repeat_rationale": "Fixed per-letter permutation laws preserve repeated-word equality patterns exactly. Finite suffix laws synchronize after their memory length; cumulative additive carry differs by a constant across a repeated segment. Chart/cache/shear proposals may fail at internal chart changes or projected-state collisions; the frozen detector must decide."
+    },
+    {
+      "id": "S01",
+      "track": "S",
+      "rank": 19,
+      "persona": "chess-engine search programmer",
+      "name": "Observed-path action quotient",
+      "exact_generator": "Enumerate legal action tuples; group by complete observed initial-origin path signature across reset bodies; check one representative but retain all members. Count tuple construction probes as well as tested classes.",
+      "novelty": "new",
+      "overlap": "Direct continuation of step72 NEXT; finite exact quotient, not permission to discard unobserved action differences.",
+      "audit_term": "action",
+      "audit_hits": [
+        {
+          "path": "notes/IDEAS.md",
+          "line": 14,
+          "text": "| 2026-10-29 / Tier1 / C3L-R1-pilot | Supplied readers allow at least1/2 keys with90% observed-equivalent action recovery at400known characters. | Fresh1EN/1FI, both default and V1,300seconds per solve; all4outputs sealed before evaluation. | NOTHING for pilot:default0/2,V1 0/2;4timeouts;median300.0"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 17,
+          "text": "NEXT: Develop cross-body action-domain propagation that groups ciphertext-equivalent first-use cycles, and validate it against exhaustive tiny synthetic cases before another full-size pilot."
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 31,
+          "text": "| 2026-10-29 / Tier1 / C3P-native | First-use exact propagation returns only legal consistent keys. | C++ deck/label bijection;24 tiny finite exhaustive controls;4 full supplied-key replays. | NOTHING / no implementation discrepancy:24/24 oracles agree;4/4 physical keys replay4108chars. | Tiny actio"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 32,
+          "text": "| 2026-10-29 / Tier1 / C3P-R0 | Supplied readers/actions permit4/4>=98% held-out recovery within10s. | 4 fresh2EN/2FI;200known plus117ciphertext-only; first legal key sealed. | NOTHING at required target:1/4>=98%,4/4reencrypt;median.001302s;112/117/107/114correct;8wrong UNSAT,0/8false consistency. |"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 33,
+          "text": "| 2026-10-29 / Tier1 / C3P-ladder | Unknown-action rungs support full shape and dose curve. | R0 stop then R1/R2/Stage2 conditional gates. | UNCLEAR / NOT_RUN:R1/R2,full,doses;no working dose. | User's throughout98% target overrides pre-plant consistency-only sanity interpretation;no owner-gate cred"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 44,
+          "text": "| 2026-10-29 / Tier1 / KPL-cycle3 | Complete text permits exact gauge-key recovery in2/2 short plants with <=600s full projection. | Two fresh EN/FI200-character,2-body plants;exact law;180s/key. | UNCLEAR / pilot FAIL:0/2 keys,0/2 complete witnesses;both UNKNOWN at180.7s;projection unavailable. |3/"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 157,
+          "text": "| 2026-10-29 / Tier 1 / RT-dose | Repetition dose brackets passage scale without automatically matching algebra. | Two step63 encoders\u00d73doses\u00d716plants; independent detector and bounded counter. | UNCLEAR: 96 fast vectors; 88/96 full exact; dose 0\u21921 mean passages .3125\u219235.25 and 2.5\u219246.375; D1 closur"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 237,
+          "text": "| 2026-10-28 / Tier 1 / R4 | Distinct context actions produce fresh noncommuting relations. | All 18-map defined commutator failures, excluding pairs of two exact A-E maps. | **UNCLEAR / corrected retrospective lead:** value=119;p=0.00042722002;finalBonferroni28=0.011962161. | Matched structure and "
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 243,
+          "text": "| 2026-10-28 / Tier 1 / U2 | An irregular odometer gives a context-dependent Schreier action. | Two-wheel odometer: chart(q)=T^floor(q/7) o S^(q mod 7), supplied random 83-cycle S and supplied independent permutation T; compare q=0,6,7. 2048 supplied fixtures; shared frozen R1 | **UNCLEAR / syntheti"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 246,
+          "text": "| 2026-10-28 / Tier 1 / U5 | A transition-table interpreter emits universal no-double state codes. | Reversible table interpreter composes supplied per-letter permutation actions along 3 short synthetic words. 2048 supplied fixtures; shared frozen R4 | **DUPLICATE / zero new cipher coverage:** 2048/"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 248,
+          "text": "U1\u2013U5 synthetic preflights reuse existing frozen endpoints/nulls and add no new p-values. U5 is the existing full_xgak action-table alias and has0 new cipher coverage; four other mechanisms demonstrate feasibility, not identification. All 69 aligned groupoid closures are forced positional identities"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 254,
+          "text": "Owner/orchestrator Tier1; start18:23:55UTC, four-hour monotonic awake cap. Protocol SHA-256 `b4abc537c4b58f78ede95422bdc8ed25aa5a249071471a872db3d157b242fc66` precedes the sole Eye detector read. A\u2013E re-found5/5exact;18unoriented/36directed passages,13extras all retained. Independent detector contro"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 259,
+          "text": "| 2026-10-28 / Tier1 | `cycle83_swap1_100` can reproduce selection-matched passage algebra. | Frozen4096plants+4096nulls, four independent power cases planned. | UNCLEAR / NOT MEASURED: source prerequisite blocked;0plants,0nulls,0power evaluated; p and eye-like fraction unavailable. | No rejection, "
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 260,
+          "text": "| 2026-10-28 / Tier1 | `cycle83_anchor_site` can reproduce selection-matched passage algebra. | Frozen4096plants+4096nulls, four independent power cases planned. | UNCLEAR / NOT MEASURED: source prerequisite blocked;0plants,0nulls,0power evaluated; p and eye-like fraction unavailable. | No rejection"
+        }
+      ],
+      "repeat_rationale": "Exactness against independent exhaustive step72-style oracle; no Eye inputs."
+    },
+    {
+      "id": "S02",
+      "track": "S",
+      "rank": 20,
+      "persona": "CP-SAT modeller",
+      "name": "CP-SAT card paths with cycle symmetry",
+      "exact_generator": "Shared action-index per letter and shared initial card positions; AllDifferent initial positions; allowed(action,old,new) tables for every card/time/reset; oriented cycles use minimum vertex first, so cyclic presentations removed.",
+      "novelty": "new",
+      "overlap": "Earlier symbolic permutation solvers and V1 are parents; this exact canonical action-index/card-path table formulation is new.",
+      "audit_term": "CP-SAT",
+      "audit_hits": [
+        {
+          "path": "notes/IDEAS.md",
+          "line": 196,
+          "text": "|2026-10-29 / Tier 1 / PMG-affine|One relabelling makes all passage maps affine.|Exact CP-SAT and maximum subset;32 affine,32 corrupted,64 random pilots.|**UNCLEAR / pilot FAIL:**3/32 exact coordinates,0/32 proved maxima,52/64 random UNSAT; all Eye subsets and maximum size unavailable.|5-second init"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1277,
+          "text": "| The cut-conjugated shuffle can fit a: E4/W4 (A). | One common reset, injective <=30-cut bank and complete c1-to-endpoint histories; CP-SAT with first-action gauge and anonymous letter symmetry. | **UNCLEAR / TIMEOUT**: 205 events; 600s cap, 601.281s actual solver wall time; existence/count unknown"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1278,
+          "text": "| The cut-conjugated shuffle can fit b: early W4/E5 (B). | One common reset, injective <=30-cut bank and complete c1-to-endpoint histories; CP-SAT with first-action gauge and anonymous letter symmetry. | **UNCLEAR / TIMEOUT**: 131 events; 300s cap, 300.844s actual solver wall time; existence/count u"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1279,
+          "text": "| The cut-conjugated shuffle can fit b: late W4/E5 (C). | One common reset, injective <=30-cut bank and complete c1-to-endpoint histories; CP-SAT with first-action gauge and anonymous letter symmetry. | **UNCLEAR / TIMEOUT**: 198 events; 300s cap, 300.968s actual solver wall time; existence/count un"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1280,
+          "text": "| The cut-conjugated shuffle can fit b: W1/E2 (D). | One common reset, injective <=30-cut bank and complete c1-to-endpoint histories; CP-SAT with first-action gauge and anonymous letter symmetry. | **UNCLEAR / TIMEOUT**: 117 events; 300s cap, 300.344s actual solver wall time; existence/count unknown"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1281,
+          "text": "| The cut-conjugated shuffle can fit b: E4/E5 (E). | One common reset, injective <=30-cut bank and complete c1-to-endpoint histories; CP-SAT with first-action gauge and anonymous letter symmetry. | **UNCLEAR / TIMEOUT**: 195 events; 300s cap, 300.719s actual solver wall time; existence/count unknown"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1282,
+          "text": "| The cut-conjugated shuffle can fit c: late A/C/E triangle. | One common reset, injective <=30-cut bank and complete c1-to-endpoint histories; CP-SAT with first-action gauge and anonymous letter symmetry. | **UNCLEAR / TIMEOUT**: 303 events; 600s cap, 601.250s actual solver wall time; existence/cou"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1283,
+          "text": "| The cut-conjugated shuffle can fit d: all five passages. | One common reset, injective <=30-cut bank and complete c1-to-endpoint histories; CP-SAT with first-action gauge and anonymous letter symmetry. | **UNCLEAR / TIMEOUT**: 420 events; 900s cap, 902.140s actual solver wall time; existence/count"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1284,
+          "text": "| The cut-conjugated shuffle can fit optional: general-H triangle. | One common reset, injective <=30-cut bank and complete c1-to-endpoint histories; CP-SAT with first-action gauge and anonymous letter symmetry. | **UNCLEAR / TIMEOUT**: 303 events; 300s cap, 315.484s actual solver wall time; existen"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 1475,
+          "text": "Owner/orchestrator-authorized bounded Tier 1 task, directions 9 then 8; [report](NINE_BRANCH_MEMORY_AND_CHECKSUM_WRAPPER_20261023.md), [preconstruction protocol](../results/nine_branch_memory_checksum_20261023/PROTOCOL.json). One worker, all nine previously exposed, fixed marker/header/index convent"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 2017,
+          "text": "|65: Community method sources offer a practical unknown-deck decoder. | Read primary project descriptions/detailed limits before selecting another method; do not run downloaded programs. | **NOTHING ready from these sources**: fuzzer scores mechanisms; insertion CP-SAT reports underdetermined/capped"
+        },
+        {
+          "path": "data/research-map.json",
+          "line": 62,
+          "text": "\"summary\": \"Owner-directed staged industrial CP-SAT task complete: five independent strong pairs, late A/C/E triangle, all-five joint model and optional arbitrary-H triangle all TIMEOUT. Piecewise integer actions, common-first reset gauge and sorted cut banks reduce encoding overhead; full83 free pu"
+        }
+      ],
+      "repeat_rationale": "Exactness against independent exhaustive step72-style oracle; no Eye inputs."
+    },
+    {
+      "id": "S03",
+      "track": "S",
+      "rank": 21,
+      "persona": "bioinformatics alignment specialist",
+      "name": "Reset-body support join",
+      "exact_generator": "Build legal action-pair support masks separately for each reset body and intersect them, infer the shared initial bijection only after the join.",
+      "novelty": "alias",
+      "overlap": "Prior reset matching/constraint joins; no novelty claimed for generic meet-in-middle/join ordering.",
+      "audit_term": "matching",
+      "audit_hits": [
+        {
+          "path": "notes/IDEAS.md",
+          "line": 85,
+          "text": "| 2026-10-29 / Tier 1 / RM-prose | The implied repeats are common in natural text. | Exact lag/span census in9 pinned books. | UNCLEAR / conditional: 19 total matching starts across18 book/repeat cells;6,114,921 positions. | Finite books, normalization and unreliable equality premise limit any prose"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 157,
+          "text": "| 2026-10-29 / Tier 1 / RT-dose | Repetition dose brackets passage scale without automatically matching algebra. | Two step63 encoders\u00d73doses\u00d716plants; independent detector and bounded counter. | UNCLEAR: 96 fast vectors; 88/96 full exact; dose 0\u21921 mean passages .3125\u219235.25 and 2.5\u219246.375; D1 closur"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 344,
+          "text": "Combined: **11,561,649,008 new named settings**, **444,678,808 numeric settings**, **4,002,109,272 numeric message trials**, zero complete or \u226520-character outputs. Full selected reading:1,040 strings/605 distinct, no sustained Finnish/English. Independent binary accounting:76,315,844 retained rows;"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 581,
+          "text": "| Unused key components can be completed without enumerating all entries. | Identity for unqueried swaps, exact Q matching, legal unused-read completion; finite all-key comparisons and independent physical replay. | **CALIBRATION PASS:**144/144final finite tests;32/32unused-entry controls;10distinct"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 591,
+          "text": "The new matching and learning checks passed small exhaustive tests, but they did not make an attack on the real puzzle practical."
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 600,
+          "text": "| Composed action tables preserve the exact model and support full-size verification. | F_b=T_b Q=Q U_b, identity/single row swap, repeated-word composition, exact matching; supplied-key controls before fresh unknown-key generation. | **CALIBRATION PASS:**10/10 distinct full-size witnesses /10,270 c"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 602,
+          "text": "| Permutation matching, learned nogoods and constrained-label branching enable known-plaintext recovery. | Freeze before8fresh EN/FI full-size plants;240s/case, every plaintext letter supplied. | **NOTHING for recovery; UNKNOWN for family exclusion:**0/8 full keys /0/8 exact texts;1920.022s /53,889n"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 607,
+          "text": "Numerical line: **8full-plaintext /32partial cases;0unknown full-size keys or exact continuations;10distinct fast full-key cases;1/8plausible wrong-crib rejections;0Eye reads/hashes/fits /0gate credit /0new cipher SIGNAL or Tier2 promotion.** The larger composed model executes matching/learning but "
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 628,
+          "text": "| Plausible wrong cribs are rejected quickly. | Eight distinct natural-language wrong openings with matching prefix geometry; separate reset-conflict and full-renaming witness classes. | **UNCLEAR practical discrimination:** 0/8 plausible guesses rejected, all UNKNOWN at30s; none is a trivial plante"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 631,
+          "text": "Numerical line: **8 fresh full-plaintext /32 partial-crib benchmark cases;0 unknown full-size keys or exact continuations;10 fast supplied-key cases;0/8 plausible-crib rejections;0 Eye reads/hashes/fits /0 gate credit /0 new cipher SIGNAL or Tier2 promotion.** Full input/key/source seed replay passe"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 831,
+          "text": "| C04 | I'd read 83 as the 82 directed edges of a 42-node path plus a reset symbol. | Codes0..40 forward,41..81 reverse,82 reset; endpoint matching, two frames/directions; legal/corrupt route controls. | DROPPED duplicate;0 new coverage. Late duplicate: [fixed-directed-edges map](../data/research-ma"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 852,
+          "text": "| H01 | I'd make the apparent text a false solution: the distances between east/west disagreements spell the real instruction. | All36 aligned pairs, body16, matching/mismatching event gaps and reversal; A1Z26 with invalid gaps retained; trie-matched null and planted gap text. | **NOTHING**: 82 decl"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 887,
+          "text": "Numerical line: **973 patterns /7,630 literals /11,190 integer seeds /12,538,514,070 declared screen settings /0 readable passages or unresolved target caps**. Counts include exact quotients and are not independent statistical trials or whole-family exclusions; 126,618 Cessation integer views are ou"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 918,
+          "text": "The world seed and biome map choose locations, while the four matching east and west pairs share corresponding map cells."
+        }
+      ],
+      "repeat_rationale": "Exactness against independent exhaustive step72-style oracle; no Eye inputs."
+    },
+    {
+      "id": "S04",
+      "track": "S",
+      "rank": 22,
+      "persona": "chess-engine search programmer",
+      "name": "Transposition cache on bound paths",
+      "exact_generator": "Cache exact complete origin-path signature plus the packet constraint status; skip repeated signature checks, retain the first physically replayable representative.",
+      "novelty": "alias",
+      "overlap": "Memoization and nogoods are established; this is the S01 quotient without separate class materialization.",
+      "audit_term": "nogood",
+      "audit_hits": [
+        {
+          "path": "notes/IDEAS.md",
+          "line": 602,
+          "text": "| Permutation matching, learned nogoods and constrained-label branching enable known-plaintext recovery. | Freeze before8fresh EN/FI full-size plants;240s/case, every plaintext letter supplied. | **NOTHING for recovery; UNKNOWN for family exclusion:**0/8 full keys /0/8 exact texts;1920.022s /53,889n"
+        }
+      ],
+      "repeat_rationale": "Exactness against independent exhaustive step72-style oracle; no Eye inputs."
+    },
+    {
+      "id": "S05",
+      "track": "S",
+      "rank": 23,
+      "persona": "Bletchley bombe-menu cryptanalyst",
+      "name": "Suffix-first menu check",
+      "exact_generator": "For each full legal action tuple compute paths then bind observed initial origins in reverse time/body order.",
+      "novelty": "alias",
+      "overlap": "Lazy bidirectional card paths/ordering already studied; no novelty for this ordering alone.",
+      "audit_term": "bidirectional",
+      "audit_hits": [
+        {
+          "path": "notes/IDEAS.md",
+          "line": 623,
+          "text": "| Direct inverse-action propagation removes the supplied-key encoding bottleneck. | Compiled 83-bit partial Q/read/swap permutations, bidirectional unit propagation, exact single-swap domain filtering and MRV backtracking; full-size true-key controls before any unknown-key benchmark. | **CALIBRATION"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 2057,
+          "text": "|105: A small plaintext wheel drives a clockwise83-symbol Wheatstone output wheel. | Check61 and old positive-step return obstruction before implementing. | **CANCELLED duplicate prelaunch**: consecutive increments1..34 cannot sum83 in two steps, but actual ABA exists.0 new implementation/controls/i"
+        }
+      ],
+      "repeat_rationale": "Exactness against independent exhaustive step72-style oracle; no Eye inputs."
+    },
+    {
+      "id": "S06",
+      "track": "S",
+      "rank": 24,
+      "persona": "Bletchley bombe-menu cryptanalyst",
+      "name": "Repeated-letter bombe menus",
+      "exact_generator": "Filter each action by all reset-prefix runs containing only that letter, using exact slot/card bijection constraints; then enumerate surviving tuple combinations across all bodies.",
+      "novelty": "new",
+      "overlap": "New exact single-letter power menus, rather than V1 one-step candidate propagation; repeated mixed words remain outside the filter.",
+      "audit_term": "repeated",
+      "audit_hits": [
+        {
+          "path": "notes/IDEAS.md",
+          "line": 83,
+          "text": "| 2026-10-29 / Tier 1 / RM-graph | The18 passages imply repeated text within bodies. | Position union-find; separate opening layer; independent BFS. | UNCLEAR / conditional:363 positions,111 classes,252 merges;W1 lag30/span25;E2 lag35/span25;no lag5. | Transitive isomorphs supply no independent evid"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 224,
+          "text": "NEXT: Test a synthetic repeated-phrase source prior that can produce four distinct offsets in one message pair, using the unchanged detector and fresh supplied-key laws."
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 239,
+          "text": "| 2026-10-28 / Tier 1 / R6 | Offset sets have repeated additive differences, as repeated motifs do. | Sum over pair offset sets of choose(number of pairs sharing a difference,2). | **UNCLEAR / corrected retrospective lead:** value=2;p=6.1031431e-05;finalBonferroni28=0.0017088801. | Matched structure"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 440,
+          "text": "| Fixing half activity removes the plaintext alternatives. | Historical Bernoulli.5, conditioned planted count/mask, plus separately frozen 4 English and 4 Finnishexact-floor-half controls. | **NOTHING for uniqueness:**main 7/8 same-count and 6/8 same-mask ambiguous; exact-half 7/8 count and 6/8 mas"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 514,
+          "text": "| Global repeated-action replay repairs residual errors. |New legal physical decoder/search; two240s/case passes from A/B thenCP/B; all occurrences replayed; independent physical audit. | **NOTHING for this search:**0/8exact/valid in each pass; first9.35%, final15.45%; best530/1,027=51.61%. Eight su"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 521,
+          "text": "On October 27, we checked whether symbols repeated eighty-three positions apart support a cycle through all eighty-three cards."
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 542,
+          "text": "On October 26 and 27, we tested whether repeated symbols reveal the lengths of cycles in a nearly shared shuffle."
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 544,
+          "text": "The cycle equation held when cards were not swapped, while repeated letters exposed a gap in the proposed way of explaining mistakes."
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 546,
+          "text": "The next proposed task is to handle every occurrence of a repeated letter when generating swap explanations."
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 561,
+          "text": "Numerical line: **128power packets;32null controls;one frozen Eye score;19fresh native full-plaintext search runs across16cases;1supplied-component equivalent key/exact text,0nothing-supplied successes.** The interrupted initializer error is retained separately. Four tiny exact Euler spaces /48,000d"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 588,
+          "text": "On October 26, we tested a solver that combines repeated letter moves and learns from failed guesses on fresh simulated English and Finnish messages."
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 600,
+          "text": "| Composed action tables preserve the exact model and support full-size verification. | F_b=T_b Q=Q U_b, identity/single row swap, repeated-word composition, exact matching; supplied-key controls before fresh unknown-key generation. | **CALIBRATION PASS:**10/10 distinct full-size witnesses /10,270 c"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 825,
+          "text": "| G06 | I'd stop repeated outputs with one tiny rule: if the chosen code equals the previous glyph, bump it once. | Prove output support \u22642A for any fixed A-character book; exhaustive tiny and tight spaced-book controls. | **NOTHING**: 368 exhaustive tiny books;2A\u226468 forA\u226434<83 labels;27-character t"
+        },
+        {
+          "path": "notes/IDEAS.md",
+          "line": 841,
+          "text": "| M06 | I'd use the two decimal digits of a letter's ASCII code as alternating overhand packet sizes. | Nonzero decimal digits repeated until83 cards exhausted; reverse collected packet order. Independent packet/scatter and inverse controls. | **NOTHING**: 4 new literal banks/2656 E1 settings;comple"
+        }
+      ],
+      "repeat_rationale": "Exactness against independent exhaustive step72-style oracle; no Eye inputs."
+    }
+  ],
+  "scope": "Repository-scoped novelty; broad parent-family overlap is explicit; no worldwide novelty or new universal non-deck family claim."
+}

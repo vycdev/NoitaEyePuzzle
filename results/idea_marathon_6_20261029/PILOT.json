@@ -1,0 +1,158 @@
+{
+  "pass_gate": true,
+  "separation": true,
+  "repeat_detection": true,
+  "exact_counters": true,
+  "tests": [
+    {
+      "target": "cycle3",
+      "feature": "doubles",
+      "rotation_median": 0.0,
+      "survivor_median": 0.0,
+      "raw_p": 1.0,
+      "corrected_p": 1
+    },
+    {
+      "target": "cycle3",
+      "feature": "flatness",
+      "rotation_median": 351.34956183057454,
+      "survivor_median": 249.4381694255112,
+      "raw_p": 4.3277467954588523e-05,
+      "corrected_p": 0.0006058845513642393
+    },
+    {
+      "target": "cycle3",
+      "feature": "passages",
+      "rotation_median": 30.5,
+      "survivor_median": 35.0,
+      "raw_p": 0.7058186196161382,
+      "corrected_p": 1
+    },
+    {
+      "target": "cycle3",
+      "feature": "max_offsets",
+      "rotation_median": 4.0,
+      "survivor_median": 4.0,
+      "raw_p": 0.9449703331145962,
+      "corrected_p": 1
+    },
+    {
+      "target": "cycle3",
+      "feature": "closures",
+      "rotation_median": 1487.5,
+      "survivor_median": 3995.0,
+      "raw_p": 0.8354269287078241,
+      "corrected_p": 1
+    },
+    {
+      "target": "cycle3",
+      "feature": "noncommuting",
+      "rotation_median": 146.5,
+      "survivor_median": 633.5,
+      "raw_p": 0.047139417029314304,
+      "corrected_p": 0.6599518384104003
+    },
+    {
+      "target": "cycle3",
+      "feature": "position_overlap_breaks",
+      "rotation_median": 4.5,
+      "survivor_median": 6.0,
+      "raw_p": 0.8474004639550687,
+      "corrected_p": 1
+    },
+    {
+      "target": "xgak",
+      "feature": "doubles",
+      "rotation_median": 0.0,
+      "survivor_median": 0.0,
+      "raw_p": 1.0,
+      "corrected_p": 1
+    },
+    {
+      "target": "xgak",
+      "feature": "flatness",
+      "rotation_median": 351.34956183057454,
+      "survivor_median": 122.06913339824727,
+      "raw_p": 1.5449101737495922e-06,
+      "corrected_p": 2.162874243249429e-05
+    },
+    {
+      "target": "xgak",
+      "feature": "passages",
+      "rotation_median": 30.5,
+      "survivor_median": 40.0,
+      "raw_p": 0.3653165396916539,
+      "corrected_p": 1
+    },
+    {
+      "target": "xgak",
+      "feature": "max_offsets",
+      "rotation_median": 4.0,
+      "survivor_median": 4.0,
+      "raw_p": 0.0184611249482511,
+      "corrected_p": 0.2584557492755154
+    },
+    {
+      "target": "xgak",
+      "feature": "closures",
+      "rotation_median": 1487.5,
+      "survivor_median": 4984.5,
+      "raw_p": 0.3556335949337819,
+      "corrected_p": 1
+    },
+    {
+      "target": "xgak",
+      "feature": "noncommuting",
+      "rotation_median": 146.5,
+      "survivor_median": 826.5,
+      "raw_p": 0.0011009071838775715,
+      "corrected_p": 0.015412700574286002
+    },
+    {
+      "target": "xgak",
+      "feature": "position_overlap_breaks",
+      "rotation_median": 4.5,
+      "survivor_median": 6.0,
+      "raw_p": 0.8199750020028932,
+      "corrected_p": 1
+    }
+  ],
+  "mechanisms": [
+    {
+      "mechanism": "rotation",
+      "n": 16,
+      "roundtrips": 16,
+      "found": 324,
+      "total": 444,
+      "recall": 0.7297297297297297,
+      "doubles": 0,
+      "counter_complete": 16
+    },
+    {
+      "mechanism": "cycle3",
+      "n": 16,
+      "roundtrips": 16,
+      "found": 351,
+      "total": 444,
+      "recall": 0.7905405405405406,
+      "doubles": 0,
+      "counter_complete": 16
+    },
+    {
+      "mechanism": "xgak",
+      "n": 16,
+      "roundtrips": 16,
+      "found": 444,
+      "total": 444,
+      "recall": 1.0,
+      "doubles": 0,
+      "counter_complete": 16
+    }
+  ],
+  "checkpoint": {
+    "stage": "1 power checkpoint",
+    "utc": "2026-10-29T05:03:43.743649+00:00",
+    "awake_seconds": 577.743649,
+    "remaining_s": 10222.256351
+  }
+}

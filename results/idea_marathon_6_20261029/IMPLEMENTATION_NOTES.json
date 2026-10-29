@@ -1,0 +1,45 @@
+{
+  "utc": "2026-10-29T05:09:08.387267+00:00",
+  "flatness_null_correction": "A hand-copied PREFIX list had35entries and raised IndexError before generating any null result. The implementation now imports the exact frozen36-entry R.PREFIX. No source law, seed, endpoint or decision changed; no prior output regraded.",
+  "source_pins_unchanged": true,
+  "S01_scope": "Exact finite complete-observed-path quotient of physical action tuples, including all members across reset bodies. This is a finite precursor to an online first-use domain propagator; it does not yet avoid tuple construction. All tuple probes are charged.",
+  "M04_name_clarification": "Frozen name says reversal commutator; the exact specification and code use a random permutation P and translation Q, not a prefix reversal. It is a new restricted deck prior, not a non-deck mechanism.",
+  "implementation_pins": [
+    {
+      "path": "scripts/idea_marathon_6_solvers_20261029.py",
+      "bytes": 10579,
+      "sha256": "423ac9594baa130b16a114e94bebb588e2aec0166b8537d5d4300810227e73a5"
+    },
+    {
+      "path": "scripts/idea_marathon_6_null_20261029.cpp",
+      "bytes": 6537,
+      "sha256": "cb6a0bc1a2ae17f03f77e6491094322e87b85ea44ff9805258d899a0347d12e2"
+    },
+    {
+      "path": "scripts/idea_marathon_6_eye_20261029.py",
+      "bytes": 6765,
+      "sha256": "df2f0fa98fb53427cf64b02eb1e1eee42734adec81099319ef584ca9c0a9a674"
+    }
+  ],
+  "checkpoint": {
+    "stage": "postfreeze implementation clarification before TrackS results",
+    "utc": "2026-10-29T05:09:08.388121+00:00",
+    "awake_seconds": 902.388121,
+    "remaining_s": 9897.611879
+  },
+  "CP_parameter_port_correction": {
+    "problem": "CP-SAT random_seed only accepts signed32-bit integer; assigning frozen64-bit root seed raised TypeError before any CP solve.",
+    "fix": "Deterministically reduce the declared root seed modulo2147483647 for the CP-SAT parameter; packet RNG seed and every packet stay unchanged. No solver output reselected or result regraded.",
+    "checkpoint": {
+      "stage": "4 CP seed type correction before solve",
+      "utc": "2026-10-29T05:12:34.412145+00:00",
+      "awake_seconds": 1108.412145,
+      "remaining_s": 9691.587855
+    },
+    "solver_pin_after_fix": {
+      "path": "scripts/idea_marathon_6_solvers_20261029.py",
+      "bytes": 10590,
+      "sha256": "0f6767c8ea54b26e05b996522cb1ecd260cd3ad68c852b20197ef51c179d9bc1"
+    }
+  }
+}

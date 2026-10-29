@@ -1,0 +1,257 @@
+{
+  "frozen_utc": "2026-10-29T05:01:53.282931+00:00",
+  "start_utc": "2026-10-29T04:54:06+00:00",
+  "hard_cap_s": 10800,
+  "stage_caps_s": [
+    1500,
+    1200,
+    4800,
+    900,
+    2400
+  ],
+  "stage_allocation_note": "Maximum stage allocations sum beyond3h; global cap and600s closeout reserve take priority. Stages sequential; never wait for user.",
+  "seed": 202610290654,
+  "source": {
+    "books": [
+      {
+        "language": "en",
+        "book": 1400,
+        "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+        "bytes": 1058204,
+        "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+      },
+      {
+        "language": "en",
+        "book": 1342,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+        "bytes": 772386,
+        "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+      },
+      {
+        "language": "en",
+        "book": 5186,
+        "path": "data/reference_texts/kalevala_english_pg5186.txt",
+        "bytes": 870311,
+        "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+      },
+      {
+        "language": "fi",
+        "book": 11940,
+        "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+        "bytes": 691477,
+        "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+      },
+      {
+        "language": "fi",
+        "book": 13691,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+        "bytes": 878149,
+        "sha256": "0183ad86ab8b1c45547c3faff7b73892886b57d5f19613ff530803bb068c6bdf"
+      },
+      {
+        "language": "fi",
+        "book": 13920,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+        "bytes": 937043,
+        "sha256": "8c9bf20b2c61f6928b98273422e93bd3e3f7363ad7e0d76e867feb61195c8888"
+      },
+      {
+        "language": "fi",
+        "book": 36190,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt",
+        "bytes": 598274,
+        "sha256": "868485857fa444782287c0f5aa1de826f8f35cc4e007d6c3e3ff8eca51aaa3a9"
+      },
+      {
+        "language": "fi",
+        "book": 7000,
+        "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+        "bytes": 658382,
+        "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+      },
+      {
+        "language": "fi",
+        "book": 45046,
+        "path": "data/raw/gutenberg_45046_finnish.txt",
+        "bytes": 539923,
+        "sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2"
+      }
+    ],
+    "law": "Unchanged step68 eyeVariant; in-body lag30/35 copies, cap30 motif, retain R1p.6 other copies, 12% edited manufactured opening tree.",
+    "pilot_namespace": 16000000,
+    "screen_namespace": 16100000,
+    "rule": "First8trials with trial%9<3 and first8with trial%9>=3. All nine books represented across16plants; same trials paired across mechanisms."
+  },
+  "battery": [
+    "doubles",
+    "flatness",
+    "passages",
+    "max_offsets",
+    "closures",
+    "noncommuting",
+    "position_overlap_breaks"
+  ],
+  "detector": "Unchanged step58 detector; >=24 length, strength>=3, <=25% literal equality; canonical cross-body passages only.",
+  "counter": {
+    "source": "scripts/repetition_counter_20261029.cpp",
+    "max_cycle_length": 8,
+    "seconds_per_packet": 3,
+    "nodes": 2000000000,
+    "early_above": false,
+    "cap_rule": "Capped counts are lower bounds; no invented exact closure or SIGNAL from censored fingerprints."
+  },
+  "pilot": {
+    "mechanisms": [
+      "rotation",
+      "cycle3",
+      "xgak"
+    ],
+    "n_each": 16,
+    "features": [
+      "doubles",
+      "flatness",
+      "passages",
+      "max_offsets",
+      "closures",
+      "noncommuting",
+      "position_overlap_breaks"
+    ],
+    "separation": "Two-sided Mann-Whitney asymptotic with ties, constant/equal samples p1; Bonferroni14 =2survivor contrasts x7features; corrected p<.05 on >=1 feature.",
+    "repeat_gate": "At least one of cycle3/xgak must recover>=50%of declared cross-body copy pairs pooled, each hit covers>=24motif coordinates; all16packing and roundtrip checks pass.",
+    "stop": "If either separation or passage detection fails, STOP all TrackM, no Eye read; TrackS may continue."
+  },
+  "screen": {
+    "ids": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M08",
+      "M09",
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M14",
+      "M15",
+      "M16",
+      "M17",
+      "M18"
+    ],
+    "n_each": 16,
+    "per_idea_cap_s": 600,
+    "total_s": 4800,
+    "ranking": "Catalogue order: cheap scalar implementations and direct prior controls precede adaptive proposals; subjective cheapness/plausibility, not evidence.",
+    "flatness": "Sum of per-packet Pearson83-bin flatness; compare4096 null bundles of16 uniform no-double streams with the exact shared opening trie; upper add-one p, Bonferroni18. Fixed null seed202610290655.",
+    "killed": "Any adjacent double, noninvertible supplied-key roundtrip, flatness correctedp<.05, or pooled repeat recall<.5.",
+    "candidate": "Not killed; all16roundtrip/no-double; flatness not rejected; pooled repeat recall>=.5; >=8of16have a defined noncommutator failure; zero within-passage column-pair conflicts.",
+    "unclear": "Every completed idea not KILLED or CANDIDATE. Aliases retain verdict but0novelty; NOT_RUN gives0negative coverage."
+  },
+  "stage3": {
+    "only_candidates": true,
+    "eye_inputs": [
+      "data/derived/messages.json"
+    ],
+    "no_fit": true,
+    "features": [
+      "doubles",
+      "flatness",
+      "passages",
+      "max_offsets",
+      "closures",
+      "noncommuting",
+      "position_overlap_breaks"
+    ],
+    "n_plants": 16,
+    "null": "Certified block-preserving sampler:8chains x4096, burn262144,thin1024; unchanged allowed-matching target, fixed openings/counts/no doubles/A-E. Exact existing certified packets may be replayed if retained; otherwise generate within900s, abort incomplete.",
+    "seed": 202610290656,
+    "cert": "Rank/folded splitRhat<=1.01,bulkESS>=400 on all nonconstant statistical endpoint traces plus changed_positions; fixed count/doubles invariants exempt; constant non-invariant fails.",
+    "signal": "Eyes inside empirical5th..95th percentile of every candidate feature AND two-sided inclusive add-one tail outside block null at Bonferroni126 correctedp<.05; null complete and certified, no capped features.",
+    "multiplicity": 126,
+    "smallest_attainable_corrected_p": 0.007690195001373249,
+    "cap_rule": "Incomplete null/diagnostics =>UNCERTIFIED and noSIGNAL; retain partial draws; no extension beyond900s."
+  },
+  "solver": {
+    "ideas": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S06"
+    ],
+    "seed": 202610290657,
+    "cases": "24fresh N5 readers0/2 plus8fresh N7 readers0/2, A2,3bodies of9chars; every third packet damaged at one fixed seeded cell. Exhaustive legal action pairs, shared-deck matching oracle. Contradictory reset duplicate control included.",
+    "baseline": [
+      "default",
+      "V1"
+    ],
+    "exact": "All statuses agree with exhaustive oracle, no UNKNOWN; every SAT returned key independently physically replayed. CP canonical cycle index is symmetry breaking, not extra restriction.",
+    "counts": "Report DFS nodes and action/candidate/path-binding probes separately; quotient construction always charged. Ratios use sum across identical packets; no cross-unit branch-speed claim.",
+    "r1_gate": "Only an exact idea with >=100x fewer comparable nodes or probes against BOTH default and V1 aggregates may run1fresh200-character R1 indication,300s cap. No rung/recovery-gate credit.",
+    "r1_namespace": 16200000
+  },
+  "code": [
+    {
+      "path": "scripts/idea_marathon_6_20261029.cjs",
+      "bytes": 8685,
+      "sha256": "1345e5cbde68de1c5f336ff10277ca1cab40ec08b8e8750034fa0d6a2988a2b2"
+    },
+    {
+      "path": "scripts/repetition_counter_20261029.cpp",
+      "bytes": 4773,
+      "sha256": "13f686064d06d86ce65b32f73ea37b982590bce8aab6dbb253658a78f4ccb8a2"
+    },
+    {
+      "path": "scripts/isomorph_selection_matched_20261028.cjs",
+      "bytes": 3953,
+      "sha256": "0969e6ffd96efd6ca8d580a0024d2e4860d7b50f7678c1a313dcd7b2c64e5528"
+    },
+    {
+      "path": "scripts/repeat_map_redteam_synthetic_20261029.cjs",
+      "bytes": 6206,
+      "sha256": "122428632919251899bee2323602a1b45893d1986922df54561b063e7f227bc1"
+    },
+    {
+      "path": "scripts/repetition_structure_20261029.cjs",
+      "bytes": 5899,
+      "sha256": "1d18f2c73b79127addfbc5be54be7a5c02b8bf386a38d616c3f01259cfb6f883"
+    },
+    {
+      "path": "scripts/fingerprint_catalogue_20261029.cjs",
+      "bytes": 8306,
+      "sha256": "29b8ac200fe91e124f56c8408f9919fdc8d75d9ed5ffca4ff69329d425bf033b"
+    },
+    {
+      "path": "scripts/cycle3_r1r2_solver_20261029.cpp",
+      "bytes": 9065,
+      "sha256": "1513040c456ad0c7989c0438320625a9a89ff83a3a4befb7d009c221160ad940"
+    },
+    {
+      "path": "scripts/cycle3_propagation_run_20261029.py",
+      "bytes": 20881,
+      "sha256": "b74756e4bdc28d6811a37884903391bfac8b12c3bf734a7e0f50ac922b93934c"
+    },
+    {
+      "path": "scripts/related_text_models_20261025.cjs",
+      "bytes": 23981,
+      "sha256": "b7be800538cbc8202ef88093f07d496fdddfb436f39efb8611c37b8fbe9a00c2"
+    },
+    {
+      "path": "scripts/family_discrimination_20261027.cjs",
+      "bytes": 5663,
+      "sha256": "44752a06433f5fe13396b56515a369e19bf9ab5a4eae642348220de9cf983457"
+    }
+  ],
+  "preservation": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 111007,
+      "sha256": "7bad2388d3810306e9f0f691baea4176a77abc6e54a3a65b7742ada0e7202fe0"
+    }
+  ],
+  "scope": "Tier1 synthetic research; Eye fingerprint only conditionalStage3. No keys/plaintext fitted, no owner-gate credit, no external research post."
+}
