@@ -37,6 +37,19 @@ def physical(q):
     k=q['key']; deck=k['deck']; read=k['read']; acts=k['actions']; n=len(deck)
     assert sorted(deck)==list(range(83)) and len(set(read))==len(read) and all(0<=p<n for p in read)
     assert len(acts)==len(read) and all(sorted(u)==list(range(83)) for u in acts)
+    assert sorted(k['S'])==list(range(83)) and k['m']==16
+    assert set(k['regionF']).isdisjoint(k['regionN']) and set(k['regionF'])|set(k['regionN'])==set(range(83))
+    base=k['S'][:]
+    for a,b in reversed(k['shuffleCross']):
+        assert 0<=a<83 and 0<=b<83 and (a in k['regionF'])!=(b in k['regionF'])
+        base[a],base[b]=base[b],base[a]
+    assert all((i in k['regionF'])==(base[i] in k['regionF']) for i in range(83))
+    assert len(k['pairs'])==len(read)
+    for action,pairs in zip(acts,k['pairs']):
+        assert len(pairs)==k['m'] and all(0<=x<83 and 0<=y<83 and x!=y for x,y in pairs)
+        composed=k['S'][:]
+        for x,y in pairs:composed[x],composed[y]=composed[y],composed[x]
+        assert composed==action
     total=0
     for plain,cipher in zip(q['pt'],q['S']):
         assert len(plain)==len(cipher)
@@ -74,6 +87,10 @@ def tiny_controls():
     x['S2']=0; x['early']=0; assert not onset(x)
     x['S2']=  1; x['early']=0; assert onset(x)
     x['b']-=Fraction(1,100000); assert not onset(x)
+    x=dict(b=Fraction(110904,1000),C6=Fraction(325091324,10000000),S2=66,early=15)
+    assert 66*x['early']<=15*x['S2'] and not onset(x)
+    x['early']=14;assert onset(x)
+    x['C6']-=Fraction(1,10000000);assert not onset(x)
     return 'PASS'
 
 if __name__=='__main__':
@@ -161,3 +178,38 @@ def structure(S,H,seconds=10):
             if capped or len(cert)>=69:break
         if capped or len(cert)>=69:break
     return dict(passages=len(H),extras=sum(not is_ae(h) for h in H),max_offsets=max(map(len,offsets.values()),default=0),closures=len(cert),closure_status='UNKNOWN' if capped else 'AT_LEAST' if len(cert)>=69 else 'EXACT',closure_certificates=cert,noncommuting=nc,triangle_agreements=best,triangle_failures=bad,triangle_certificate=tri)
+
+def auxiliary(S,H):
+    import math
+    masks=[set(range(o)) for o in OPEN]; masks2=[x.copy() for x in masks]
+    for h in H:
+        masks2[h['i']].update(range(h['start'],h['end']));masks2[h['j']].update(range(h['other_start'],h['other_end']))
+    def pearson(values,B):
+        c=Counter(values);n=sum(c.values());return Fraction(B*sum(x*x for x in c.values())-n*n,n) if n else None
+    def values(mask):return [v for i,s in enumerate(S) for t,v in enumerate(s) if t not in mask[i]]
+    def pairs(mask):return [(s[t],s[t+1]) for i,s in enumerate(S) for t in range(len(s)-1) if t not in mask[i] and t+1 not in mask[i]]
+    E=Counter(v for i,s in enumerate(S) if i%2==0 for t,v in enumerate(s) if t not in masks[i]);W=Counter(v for i,s in enumerate(S) if i%2 for t,v in enumerate(s) if t not in masks[i])
+    def ranks(vals):
+        return [sum(y<x for y in vals)+(sum(y==x for y in vals)-1)/2 for x in vals]
+    a,b=ranks([E[i] for i in range(83)]),ranks([W[i] for i in range(83)]);am=sum(a)/83;bm=sum(b)/83;den=math.sqrt(sum((x-am)**2 for x in a)*sum((y-bm)**2 for y in b))
+    lag=[0]*64;opp=[0]*64;first=[]
+    for i,j in combinations(range(9),2):
+        x,y=S[i],S[j];end=min(len(x),len(y));d=0
+        while d<end and x[d]==y[d]:d+=1
+        if not 0<d<end:continue
+        observed=[]
+        for k in range(1,min(64,end-d-1)+1):
+            opp[k-1]+=1
+            if x[d+k]==y[d+k]:
+                lag[k-1]+=1
+                if k<=32:observed.append(k)
+        if observed:first.append(observed[0])
+    bins=[(0,4),(4,8),(8,16),(16,32),(32,64)];counts=[sum(lag[a:b]) for a,b in bins];opps=[sum(opp[a:b]) for a,b in bins];s=sum(counts[:4]);early=counts[0]+counts[1]
+    marginals=[None]*4
+    if s and all(opps[:4]):
+        mid=(2.5,6.5,12.5,24.5); xbar=sum(o*x for o,x in zip(opps[:4],mid))/sum(opps[:4]); z=[math.log((counts[i]+.5)/opps[i]) for i in range(4)];zbar=sum(o*v for o,v in zip(opps[:4],z))/sum(opps[:4]);slope=sum(o*(x-xbar)*(v-zbar) for o,x,v in zip(opps[:4],mid,z))/sum(o*(x-xbar)**2 for o,x in zip(opps[:4],mid))
+        r_early=(counts[0]/opps[0])/(sum(counts[1:4])/sum(opps[1:4])) if sum(counts[1:4]) else None
+        r_flat=(counts[3]/opps[3])/(sum(counts[1:3])/sum(opps[1:3])) if sum(counts[1:3]) else None
+        ratio=r_early/r_flat if r_early is not None and r_flat not in (None,0) else None
+        marginals=[counts[0]/s,counts[3]/s,slope,ratio]
+    return {'flatness':str(pearson([v for s0 in S for v in s0],83)),'bc':str(pearson(values(masks2),83)),'T_b':str(pearson(pairs(masks),6806)),'T_bc':str(pearson(pairs(masks2),6806)),'EW_b':sum((x-am)*(y-bm) for x,y in zip(a,b))/den if den else None,'doubles':sum(a==b for s0 in S for a,b in zip(s0,s0[1:])),'lag_counts':lag,'opportunities':opp,'counts':counts,'bin_opportunities':opps,'E8':early/s if s else None,'marginals':marginals,'pairs_with_returns':len(first),'P8':sum(x<=8 for x in first)/len(first) if first else None,'median_onset':__import__('statistics').median(first) if first else None}
