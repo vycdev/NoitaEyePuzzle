@@ -1,0 +1,12 @@
+{
+  "namespace": 117000000,
+  "freeze_utc": "2026-10-29T13:52:58.546728+00:00",
+  "family": "N=7,V=2,A=3, SPACE=2; P identity; L any permutation; pitches injective; steps each 1..6; h0 0..6; reset each body",
+  "mechanics": "initial voices (n[i],age=i,amp=1); energy sum (amp+1)*(3-min((x-p)%7,(p-x)%7)); sort energy descending then x ascending; map L[(x+h)%7], remove previous label, emit plaintext-indexed entry; age all; ordinary replace t%2 with (n[a],0,1+a), space oldest lowest-index tie with (n[2],0,0); phase +=s[a] mod7",
+  "learner": "enumerate pitches lexicographically, steps lexicographically, h0 ascending; propagate L and inverse bijection, including known previous output removal; complete unused map entries lexicographically; first valid witness; 60s pilot, 120s main; UNSAT only on exhaustion",
+  "source": "random.Random seed namespace+case ID; each key sampled independently with shuffle/sample/randrange. 9 bodies length24 pilot or 48 main; three groups share prefix length2, members of group0 share min(24,length-1), group2 share min(20,length-1), group1 has shared5 and first pair shared9; forced distinct fork tokens. Other positions independent uniformly random for balanced source; natural repeated-block source uses randomly selected 3-token word motifs [0,1,2], [1,0,2], [0,0,1,2], [1,1,0,2], [0,1,0,2] repeated, then same tree imposed. Heldout 64 per reset independent uniform tokens for balanced and motif source for repeated-block, appended to training state.",
+  "pilot": "8 supplied key cases IDs 0..7; four pilot IDs 100..103, all balanced. 4 matched nulls; independent ciphertext shuffles only outside per-body max shared prefix (24 clipped,9/9/5,20); preserve histograms and zero adjacent doubles including boundary; cap 10000 proposals per body; failed packet unavailable. Require >=3 witnesses, all nulls UNSAT, zero supplied discrepancies, else stop.",
+  "main": "IDs 200..207; first four balanced and remaining repeated block; 8 matched nulls; same rejection rules; outputs sealed before evaluation; lead requires >=6 legal witnesses and >=6 exact full heldouts and zero null witnesses; missing/caps INCOMPLETE",
+  "scope": "synthetic only; no eyes; no 83-symbol scalability, key-bit reduction, or recovery-gate credit; one worker; no heldout selection",
+  "start_utc": "2026-10-29T13:52:17Z"
+}
