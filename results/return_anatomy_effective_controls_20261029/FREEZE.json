@@ -1,0 +1,22 @@
+{
+  "results/return_anatomy_effective_controls_20261029/PROTOCOL.json": {
+    "bytes": 2268,
+    "sha256": "88b0f4d6789624372e46f096ffa9865f3494e90b41f5e9b3d8c418199f3beb7e"
+  },
+  "results/return_anatomy_effective_controls_20261029/run.py": {
+    "bytes": 11463,
+    "sha256": "112b35b6a2486f8629d12ae93aaf874b09899fa1981d217b5a2454344018d3c5"
+  },
+  "scripts/b_decomposition_20261029.cjs": {
+    "bytes": 5146,
+    "sha256": "c36c7273fa3b5173833e4cf2a695cea56652b7e5956e300befdb16ba0b52c98f"
+  },
+  "runtime": {
+    "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "imports": "stdlib os sys json hashlib time datetime math pathlib; numpy; scipy.stats.mannwhitneyu; no imported local code; independent centered-count implementation in run.py"
+  },
+  "amendment": "Before precheck or masked scoring, accommodate discovery that UR has only 128 total: pilot may run; requested 128 disjoint main UR cannot run and will not be substituted.",
+  "precheck_correction": "Before any masked scoring: fixed hand fixture missing ninth eff row after IndexError; precheck rerun from start."
+}

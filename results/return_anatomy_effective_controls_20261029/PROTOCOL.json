@@ -1,0 +1,14 @@
+{
+  "task": "153 effective return controls, synthetic only",
+  "start_utc": "2026-10-29T15:07:15Z", "awake_cap_s": 9000, "delivery_reserve_s": 1200,
+  "allowlist": ["/Users/vycdev/code/NoitaEyePuzzle-lane2/results/finite_m_card_s2_20261029/generated/main_packets.jsonl", "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/finite_m_card_s2_20261029/GENERATED_MANIFEST.json", "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon10_20261029/generated/screen_packets.jsonl", "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon10_20261029/GENERATED_MANIFEST.json", "scripts/b_decomposition_20261029.cjs"],
+  "selection": "first 64 then next 128 in 108 order, m8 arm A and screen UR; 16 UR saved baseline oracles",
+  "return": "108 same-clock lags 1..64; U is step93 opening-retained positions; effective R = R intersect U; all original indices",
+  "controls": "200 draws, draw order mask then body, independently without replacement uniformly from ALL U, size effective R; overlap permitted; seeds PCG64 153000000+index m8 and 153010000+index UR; no selection; repeated masks allowed",
+  "score": "numerator Pearson b and step93 signed C6, recompute counts and lengths; zero total is undefined and stops; A_C = mean(control C6)-return C6, A_b analogous; rho=A_C/original C6 only descriptive, zero missing, |C6|<1 near-zero reported without clipping",
+  "intervention": "original effective R positions independently resampled with replacement from original same-body U labels, seed 153030000+index; frozen U/R/masks, no return redetection",
+  "tests": "two-sided asymptotic tie and continuity corrected Mann Whitney m8 vs UR plus one-sided paired sign permutation 9999 random sign draws with add-one, mean difference m8 minus edited; both p<.01 and positive mean directions required; seeds 153050000 pilot, 153050001 main",
+  "main": "only after pilot PASS; seal trial IDs and masks before scores and aggregation; 9999 trial bootstrap seed 153060000; 16 independently rescored packets and 8 exact seed replays",
+  "exclusions": "no eye input, caches, failure arrays, cipher fitting, fresh plants or language search",
+  "fixture": "opening overlap, zero and full deletion, old shortage, zero and signed C6, tied masks; all pilot body cardinalities before scoring"
+}
