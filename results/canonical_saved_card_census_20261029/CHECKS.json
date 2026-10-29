@@ -1,0 +1,101 @@
+{
+  "status": "PASS",
+  "utc": "2026-10-29T16:29:45.711372+00:00",
+  "checks": [
+    {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "scripts/build_research_map.py"
+      ],
+      "returncode": 0,
+      "output": "{\"status\": \"PASS\", \"output\": \"research-map.html\", \"nodes\": 229, \"routes\": 7, \"scoped_exclusions\": 67}\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_research_map.cjs"
+      ],
+      "returncode": 0,
+      "output": "\u2714 ledger is one rooted tree with every node reachable and no orphan or cycle (1.292125ms)\n\u2714 search returns a matching leaf and its ancestors, without unrelated leaves (2.55925ms)\n\u2714 scoped-exclusion filtering keeps open ancestors visible (0.508958ms)\n\u2714 focus and pinned filters select only their own matches while retaining paths (0.863709ms)\n\u2714 calibration and capped Eye evidence stay separate and the root remains unsolved (0.098959ms)\n\u2714 every branch has a concrete entry condition and stopped searches have a revisit gate (46.952625ms)\n\u2714 rule paths preserve scope and route coverage accounts for every descendant once (0.644666ms)\n\u2714 guided steps retain ancestors and immediate choices without pulling in other branches (0.093958ms)\n\u2714 child groups preserve direct parent choices and subtree counts keep statuses separate (0.700458ms)\n\u2714 page script references only IDs present in the HTML template (0.187875ms)\n\u2714 actual page script renders, selects details, filters, and pins through DOM events (25.23725ms)\n\u2139 tests 11\n\u2139 suites 0\n\u2139 pass 11\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 83.189959\n"
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--cached",
+        "--check"
+      ],
+      "returncode": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "scripts/check_artifact_budget.py"
+      ],
+      "returncode": 0,
+      "output": "Staged results: 33 files; new 424,652 bytes; largest 168,983 bytes.\nPASS: artifact budget (metadata only; historical unchanged blobs not inspected).\n"
+    },
+    {
+      "check": "owned paths only; no generated staging; fixed11 pending originals preserved",
+      "returncode": 0,
+      "paths": [
+        "README.md",
+        "data/research-map.json",
+        "notes/CANONICAL_SAVED_CARD_CENSUS_20261029.md",
+        "notes/IDEAS.md",
+        "research-map.html",
+        "results/canonical_saved_card_census_20261029/ACCESS_DEVIATION.json",
+        "results/canonical_saved_card_census_20261029/CAPABILITY.json",
+        "results/canonical_saved_card_census_20261029/CENSUS.json",
+        "results/canonical_saved_card_census_20261029/CLOCK.jsonl",
+        "results/canonical_saved_card_census_20261029/COHORTS.json",
+        "results/canonical_saved_card_census_20261029/COHORT_INVENTORY.json",
+        "results/canonical_saved_card_census_20261029/DEFINITIONS.md",
+        "results/canonical_saved_card_census_20261029/FAILURES.jsonl",
+        "results/canonical_saved_card_census_20261029/FINAL_SCIENTIFIC_STATUS.json",
+        "results/canonical_saved_card_census_20261029/FOLD_REPLAY.json",
+        "results/canonical_saved_card_census_20261029/FROZEN.json",
+        "results/canonical_saved_card_census_20261029/GENERATED_MANIFEST.json",
+        "results/canonical_saved_card_census_20261029/HISTORICAL_DECISIONS.json",
+        "results/canonical_saved_card_census_20261029/INPUT_PINS.json",
+        "results/canonical_saved_card_census_20261029/IO_capability.json",
+        "results/canonical_saved_card_census_20261029/IO_census.json",
+        "results/canonical_saved_card_census_20261029/IO_finalize.json",
+        "results/canonical_saved_card_census_20261029/IO_freeze.json",
+        "results/canonical_saved_card_census_20261029/IO_prepare.json",
+        "results/canonical_saved_card_census_20261029/IO_validate.json",
+        "results/canonical_saved_card_census_20261029/LEDGER_FOLD.json",
+        "results/canonical_saved_card_census_20261029/PIN_AUDIT.json",
+        "results/canonical_saved_card_census_20261029/PREPARATION.json",
+        "results/canonical_saved_card_census_20261029/REPRODUCE.md",
+        "results/canonical_saved_card_census_20261029/REUSE_SUMMARY.json",
+        "results/canonical_saved_card_census_20261029/RUNTIME.json",
+        "results/canonical_saved_card_census_20261029/SELECTOR.json",
+        "results/canonical_saved_card_census_20261029/START_AND_FOLD_INVENTORY.json",
+        "results/canonical_saved_card_census_20261029/VALIDATION.json",
+        "results/canonical_saved_card_census_20261029/counters.py",
+        "results/canonical_saved_card_census_20261029/detector.cjs",
+        "results/canonical_saved_card_census_20261029/fold.py",
+        "results/canonical_saved_card_census_20261029/run.py"
+      ],
+      "pending_unchanged": [
+        "notes/pending/step123_IDEAS_ROWS.md",
+        "notes/pending/step156_IDEAS_ROWS.md",
+        "notes/pending/step163_IDEAS_ROWS.md",
+        "notes/pending/step164_IDEAS_ROWS.md",
+        "notes/pending/step165_IDEAS_ROWS.md",
+        "notes/pending/step166_IDEAS_ROWS.md",
+        "notes/pending/step167_IDEAS_ROWS.md",
+        "notes/pending/step168_IDEAS_ROWS.md",
+        "notes/pending/step169_IDEAS_ROWS.md",
+        "notes/pending/step170_IDEAS_ROWS.md",
+        "notes/pending/step171_IDEAS_ROWS.md"
+      ]
+    }
+  ],
+  "map_tests": 11,
+  "map_nodes": 229,
+  "delivery_check_correction": "An initial overly broad STATUS substring predicate rejected the task-owned FINAL_SCIENTIFIC_STATUS.json receipt. Corrected to protected exact filenames; no scientific code or metric changed.",
+  "scope": "Publication checks, no scientific rerun or new strategy. Commit/push follow this receipt; see Git history."
+}

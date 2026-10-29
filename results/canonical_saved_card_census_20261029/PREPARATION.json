@@ -1,0 +1,343 @@
+{
+  "all_cohort_score_summaries": 19,
+  "branches_exercised": [
+    "detector",
+    "all_score_adapters",
+    "aggregate positive/negative conjunctions",
+    "independent_aggregate",
+    "covariance",
+    "missing/infinity serialization",
+    "PASS/INCOMPLETE/DISCREPANCY finalizer",
+    "pin mismatch",
+    "C6 corruption",
+    "containment corruption"
+  ],
+  "fixtures": {
+    "C6_flip": true,
+    "closure_branches": [
+      "EXACT",
+      "UNKNOWN",
+      "AT_LEAST on saved rehearsal"
+    ],
+    "cohort_vs_packet_box": {
+      "box_hits": 0,
+      "cohort_containment": true,
+      "fixed_box_half_width": 0.0001
+    },
+    "corruption_detected": true,
+    "lag_fixtures": 5,
+    "numeric_fixtures155": 8,
+    "positive_negative_single_marginal_flip": [
+      [
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        false,
+        true,
+        true,
+        true
+      ]
+    ],
+    "serialization": [
+      null,
+      "+Infinity",
+      "-Infinity"
+    ],
+    "status": "PASS",
+    "threshold_boundaries": true,
+    "ties_missing_infinity": true,
+    "v5_fixture_statuses": [
+      true,
+      false
+    ]
+  },
+  "history": {
+    "all_score_summary_totals": {
+      "marathon13|confirm|TS4|original": {
+        "corner": 73,
+        "current_onset": 30,
+        "historical_onset": 30,
+        "n": 256,
+        "triple": 58
+      },
+      "marathon13|confirm|TS4|shuffle": {
+        "corner": 68,
+        "current_onset": 25,
+        "historical_onset": 25,
+        "n": 256,
+        "triple": 58
+      },
+      "marathon13|screen|Q4|original": {
+        "corner": 0,
+        "current_onset": 0,
+        "historical_onset": 0,
+        "n": 128,
+        "triple": 0
+      },
+      "marathon13|screen|Q4|shuffle": {
+        "corner": 0,
+        "current_onset": 0,
+        "historical_onset": 0,
+        "n": 128,
+        "triple": 0
+      },
+      "marathon13|screen|TS4|original": {
+        "corner": 30,
+        "current_onset": 9,
+        "historical_onset": 9,
+        "n": 128,
+        "triple": 20
+      },
+      "marathon13|screen|TS4|shuffle": {
+        "corner": 30,
+        "current_onset": 10,
+        "historical_onset": 10,
+        "n": 128,
+        "triple": 21
+      },
+      "tb3_fresh_shape_marginals|fresh|TB3|none": {
+        "corner": 182,
+        "current_onset": 10,
+        "historical_onset": 10,
+        "n": 256,
+        "triple": 145
+      },
+      "tc_be3_redteam|confirm|TB3|none": {
+        "corner": 173,
+        "current_onset": 11,
+        "historical_onset": 11,
+        "n": 256,
+        "triple": 139
+      },
+      "tc_late_onset|confirm|TB3|none": {
+        "corner": 191,
+        "current_onset": 19,
+        "historical_onset": 19,
+        "n": 256,
+        "triple": 151
+      },
+      "tc_late_onset|confirm|TB6|none": {
+        "corner": 183,
+        "current_onset": 9,
+        "historical_onset": 9,
+        "n": 256,
+        "triple": 149
+      },
+      "tc_leak_m_screen|screen|TC-m12-L1|none": {
+        "corner": 0,
+        "current_onset": 0,
+        "historical_onset": 0,
+        "n": 128,
+        "triple": 0
+      },
+      "tc_leak_m_screen|screen|TC-m12-L2|none": {
+        "corner": 0,
+        "current_onset": 0,
+        "historical_onset": 0,
+        "n": 128,
+        "triple": 0
+      },
+      "tc_leak_m_screen|screen|TC-m12-L3|none": {
+        "corner": 1,
+        "current_onset": 0,
+        "historical_onset": 0,
+        "n": 128,
+        "triple": 1
+      },
+      "tc_leak_m_screen|screen|TC-m20-L1|none": {
+        "corner": 3,
+        "current_onset": 0,
+        "historical_onset": 0,
+        "n": 128,
+        "triple": 1
+      },
+      "tc_leak_m_screen|screen|TC-m20-L2|none": {
+        "corner": 19,
+        "current_onset": 0,
+        "historical_onset": 0,
+        "n": 128,
+        "triple": 13
+      },
+      "tc_leak_m_screen|screen|TC-m20-L3|none": {
+        "corner": 21,
+        "current_onset": 1,
+        "historical_onset": 1,
+        "n": 128,
+        "triple": 15
+      },
+      "tc_leak_m_screen|screen|TC-m24-L1|none": {
+        "corner": 7,
+        "current_onset": 0,
+        "historical_onset": 0,
+        "n": 128,
+        "triple": 1
+      },
+      "tc_leak_m_screen|screen|TC-m24-L2|none": {
+        "corner": 37,
+        "current_onset": 0,
+        "historical_onset": 1,
+        "n": 128,
+        "triple": 21
+      },
+      "tc_leak_m_screen|screen|TC-m24-L3|none": {
+        "corner": 55,
+        "current_onset": 0,
+        "historical_onset": 0,
+        "n": 128,
+        "triple": 40
+      }
+    },
+    "required_onsets": [
+      {
+        "actual": 19,
+        "cohort": "tc_late_onset|confirm|TB3|none",
+        "expected_onset": 19
+      },
+      {
+        "actual": 9,
+        "cohort": "tc_late_onset|confirm|TB6|none",
+        "expected_onset": 9
+      },
+      {
+        "actual": 11,
+        "cohort": "tc_be3_redteam|confirm|TB3|none",
+        "expected_onset": 11
+      },
+      {
+        "actual": 30,
+        "cohort": "marathon13|confirm|TS4|original",
+        "expected_onset": 30
+      }
+    ],
+    "status": "PASS",
+    "step166_counts": [
+      182,
+      145,
+      10
+    ]
+  },
+  "independent_packets": {
+    "detector_exact": 21,
+    "max_saved_float_error": 9.663381206337363e-12,
+    "n": 21,
+    "physical": [
+      {
+        "characters": 1027,
+        "guards": 720,
+        "uid": "marathon13|confirm|TS4|original|148200000"
+      },
+      {
+        "characters": 1027,
+        "guards": 728,
+        "uid": "marathon13|confirm|TS4|shuffle|148200000"
+      },
+      {
+        "characters": 1027,
+        "guards": 0,
+        "uid": "marathon13|screen|Q4|original|148100000"
+      },
+      {
+        "characters": 1027,
+        "guards": 0,
+        "uid": "marathon13|screen|Q4|shuffle|148100000"
+      },
+      {
+        "characters": 1027,
+        "guards": 730,
+        "uid": "marathon13|screen|TS4|original|148100000"
+      },
+      {
+        "characters": 1027,
+        "guards": 695,
+        "uid": "marathon13|screen|TS4|shuffle|148100000"
+      },
+      {
+        "characters": 1027,
+        "guards": 0,
+        "uid": "tb3_fresh_shape_marginals|fresh|TB3|none|166000000"
+      },
+      {
+        "characters": 1027,
+        "guards": 0,
+        "uid": "tc_be3_redteam|confirm|TB3|none|141200000"
+      },
+      {
+        "characters": 1027,
+        "guards": 0,
+        "uid": "tc_late_onset|confirm|TB3|none|121200000"
+      },
+      {
+        "characters": 1027,
+        "guards": 0,
+        "uid": "tc_late_onset|confirm|TB3|none|121200001"
+      },
+      {
+        "characters": 1027,
+        "guards": 0,
+        "uid": "tc_late_onset|confirm|TB6|none|121200000"
+      },
+      {
+        "characters": 1027,
+        "guards": 0,
+        "uid": "tc_leak_m_screen|screen|TC-m12-L1|none|134100000"
+      },
+      {
+        "characters": 1027,
+        "guards": 0,
+        "uid": "tc_leak_m_screen|screen|TC-m12-L2|none|134100000"
+      },
+      {
+        "characters": 1027,
+        "guards": 0,
+        "uid": "tc_leak_m_screen|screen|TC-m12-L3|none|134100000"
+      },
+      {
+        "characters": 1027,
+        "guards": 0,
+        "uid": "tc_leak_m_screen|screen|TC-m20-L1|none|134100000"
+      },
+      {
+        "characters": 1027,
+        "guards": 0,
+        "uid": "tc_leak_m_screen|screen|TC-m20-L2|none|134100000"
+      },
+      {
+        "characters": 1027,
+        "guards": 0,
+        "uid": "tc_leak_m_screen|screen|TC-m20-L3|none|134100000"
+      },
+      {
+        "characters": 1027,
+        "guards": 0,
+        "uid": "tc_leak_m_screen|screen|TC-m24-L1|none|134100000"
+      },
+      {
+        "characters": 1027,
+        "guards": 0,
+        "uid": "tc_leak_m_screen|screen|TC-m24-L2|none|134100000"
+      },
+      {
+        "characters": 1027,
+        "guards": 0,
+        "uid": "tc_leak_m_screen|screen|TC-m24-L2|none|134100061"
+      },
+      {
+        "characters": 1027,
+        "guards": 0,
+        "uid": "tc_leak_m_screen|screen|TC-m24-L3|none|134100000"
+      }
+    ],
+    "status": "PASS"
+  },
+  "original_manifest_matches": 12,
+  "preparation_witnesses": [
+    "tc_late_onset|confirm|TB3|none|121200001",
+    "tc_leak_m_screen|screen|TC-m24-L2|none|134100061"
+  ],
+  "retained_preparation_failures": "FAILURES.jsonl if any",
+  "status": "PASS",
+  "step140_shape_references": 512
+}

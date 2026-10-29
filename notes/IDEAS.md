@@ -1,3 +1,230 @@
+On October 29, 2026, we checked 3,200 saved artificial message sets without drawing new cases or fitting the Eye messages.
+The original onset counts reproduced, and four separately identified groups passed the complete comparison that adds the four published shape ranges.
+Those broad ranges do not show that the Eye messages are typical, equivalent to the artificial cases, or solved.
+We folded 11 finished handoffs containing 40 research rows, preserving earlier stops, failed controls and the distinction between return rates and first-return chances.
+No readable Eye text appeared, and an accidental opening of an excluded later report is disclosed as an access error.
+
+## Canonical saved-card census and reviewed handoffs — October 29, 2026
+
+Owner/orchestrator step172/lane1, synthetic Tier1. [Census](CANONICAL_SAVED_CARD_CENSUS_20261029.md), [definitions](../results/canonical_saved_card_census_20261029/DEFINITIONS.md), [numerical checks](../results/canonical_saved_card_census_20261029/VALIDATION.json), [fold ledger](../results/canonical_saved_card_census_20261029/LEDGER_FOLD.json). No new source/key draws, Eye input or fit, recovery search, exclusion test or gate change. Numeric PASS is separate from the disclosed access-scope deviation.
+
+Reviewed distinctions: step155's four marginal choices were selected with Eye knowledge, so the old row caption “Non-Eye-fitted marginals” is inaccurate and remains historical wording only. Non-rejection and marginal containment are not equivalence. Step164's minimum attainable Holm4 adjusted two-sided empirical p is 8/257=.031128 at n256 (8/129=.062016 at n128), above its .02 cutoff; its NON-DISCRIMINATING label is preserved and cannot establish that populations agree. Step158's failed known-positive control makes the inverse reduction unreliable and prohibits a family-wide EMPTY theorem. Step170 generated and searched zero recovery plants and zero nulls. Step171's rising curve is equality occupancy, including later returns, not first-return hazard; its conditional-multinomial packet box was an invented extra geometry and is not adopted packet-v5. Its original NONE/pilot STOP and all other frozen verdicts remain unchanged.
+
+| Date / tier / ID | Question | Test | Result | Limits |
+| --- | --- | --- | --- | --- |
+|2026-10-29 / Tier1 / CSC172-definitions|Can complete definitions reconcile the saved cards?|Freeze exact155 fractions/midpoint slope/ratio; retain134 onset convention; saved-only preparation and capability fixtures.|PASS: historical121 TB3/TB6 onset19/9,14111,148TS4 confirmation30;166182/145/10 and four intervals reproduced.|155 choices use Eye knowledge;171 rate/index diagnostics and packet box are distinct.|
+|2026-10-29 / Tier1 / CSC172-census|Do saved cohorts contain every current marginal and original card item?|Independent detector/counters on3200 records in19 separate cohorts;21 prefreeze and32 additional physical decodes; separate complete reaggregation.|NUMERIC PASS: maximum float error1.21e-11; four named v5 cohorts121TB3/TB6,141TB3,166TB3; onset19/9/11/10 respectively;134m24L2 historical1 versus common current0.|No historical verdict rewritten; no packet-v5 tolerance, calibrated Eye probability, new population sample, readable Eye text or recovery credit.|
+|2026-10-29 / Tier1 / CSC172-scope|Does the run obey its input boundary?|Exact allowlist and runtime pins; disclosed filename-selection error.|ACCESS-SCOPE DEVIATION: step173 note was displayed accidentally; its packets, scores and runtime were excluded from census.|Full task access-scope compliance is not claimed; numeric reproduction and deviation are separate findings.|
+|2026-10-29 / Tier1 / CSC172-fold|Can finished handoffs be integrated without losing stops?|Fixed11-file start inventory through171, published blob checks, SHA markers and idempotent replay.|DOCUMENTATION PASS:11 handoffs/40 research rows folded,0 deferred; pending originals preserved.|No in-flight/new172+ handoffs, scoreboard, strategy, recovery gate or RESEARCH_STATE/STATUS changes.|
+
+## Lane handoffs folded during step172 — October 29, 2026
+
+Only the fixed start inventory is eligible. Pending files remain unchanged under the specific preservation instruction; content hashes and markers prevent duplicate integration. Corrections above accompany the exact old verdicts below.
+
+<!-- step172-fold sha256:e3dad63862637aa6b018f65ddee75ab20e3e96e54cd85d9a0f7dfac963864a94 step:123 -->
+
+### Step 123 handoff
+
+The exact known-text solver found 0 legal training witnesses in four full-deck three-body pilots, so the binding pilot failed and the main status is NOT_RUN_BINDING_PILOT_FAILURE. No readable text was recovered; post-seal oracle alternatives and parameter counts diagnose the remaining search and identifiability questions without reading or fitting the Eyes.
+
+|Tier1 ID|Idea and falsifiable prediction|Finite test and numerical result|Reading and limits|Evidence|
+|---|---|---|---|---|
+|step123-information|Nine-body known plaintext may identify fixed finite-m actions|918 history/read constraints,5852.286-bit output ceiling; m8 recipe slack+2558.387 to+2846.387 bits; m16−321.613 to+254.387; distinct T support77.887/140.474 bits|UNKNOWN for uniqueness; recipe deficits overcount transcripts; no actual-input work|[Report](KNOWN_TEXT_DECK_RUNG_20261029.md), INFORMATION.json, LAW.md|
+|step123-known-text-solver|Exact unknown-component finite-action solver can pass known-text rung|Pilot 0/4 exact training fits; 0 null witnesses, 2/2 UNSAT; main NOT_RUN_BINDING_PILOT_FAILURE|FAIL binding pilot; capped search UNKNOWN for model exclusion; no readable recovery, SIGNAL or owner-gate credit|PILOT.json, MAIN.json, OUTPUT_SEALS.jsonl|
+|step123-residual|Training-equivalent legal actions/decks can leave held-out predictions undetermined|12/12 full plants have a nontrivial certificate in the restricted oracle family; 7/12 selected alternatives below98% held-out|Constructive lower bounds with planted components; not unknown-key solver success or a total class count|RESIDUAL.json, SUMMARY.json|
+
+NEXT: Benchmark full-size m8 action recovery with S and the reader map supplied.
+
+Source report: [KNOWN_TEXT_DECK_RUNG_20261029.md](KNOWN_TEXT_DECK_RUNG_20261029.md).
+
+<!-- /step172-fold -->
+
+<!-- step172-fold sha256:1b72c9c2afe3055da549f9d2b0704debbe22d6cba38a02798534795cfcc9b5ea step:156 -->
+
+### Step 156 handoff
+
+### Step156 lane2 handoff — quarantine amplitude dial
+
+Q4's within-class mixing dial lowers S2 medians213.5/119.5/61/32.5 at k1/2/4/8, and selectedQM8 confirms8/256 onset+shape with JOINT and structure, meeting the frozen SHAPE LEAD rule while retaining an unfavorable pooled early spike. The canonical TC+FIFO lift fails its paired D66 pilot (p=.97226); no readable Eye plaintext, cipher SIGNAL or recovery-gate credit appeared.
+
+| ID | Tier | Hypothesis / expected observation | Test | Result | Numerical line | Evidence |
+| --- | --- | --- | --- | --- | --- | --- |
+| STEP156-QM | 1 | Letter-dependent within-class swaps reduce Q4 return amplitude while retaining its refractory shape. | Frozenk1/2/4/8,32pilot+matched controls each; selectk8,128screen and256freshconfirmation with matchedcontrols;24savedgate+16independentchecks. | UNCLEAR — frozen SHAPE LEAD; typical shape not retained, no cipher SIGNAL. | k1/2/4/8 S2med213.5/119.5/61/32.5; confirm194/151/20/8corner/triple/onset/onset+shape,16shapehits;S2=35[15,73],D66med43.4086;rates.069797/.044651/.029582/.021016/.019121;JOINT+structurePASS;controls8/256. | [Report](QUARANTINE_AMPLITUDE_DIAL_20261029.md), results/quarantine_amplitude_dial_20261029/ |
+| STEP156-QTC | 1 | Add Q4 FIFO to the exact TC-m16-L3 base key via canonical induced-action restriction; expect improved refractory D66 with structure kept. | 32pilot+32matchedcontrols,32fresh pairedTB3 on samesource/basekey;131071signflips. | NOTHING in declared pilot; noadvance; this lift only, not family exclusion. | S2med34.5[15,77],D66med47.5758,pairedmeanD66delta+9.90657,p=.9722595;16/14/3/1counts;structurePASS;rates.068576/.055990/.039062/.017578/.013482. | [Report](QUARANTINE_AMPLITUDE_DIAL_20261029.md), PILOT.json |
+
+NEXT: Test same-packet full-card typicality among fresh QM8 low-D66, near66-return packets under a frozen criterion and matched key-shuffle controls. Requires new direction; not started.
+
+Source report: [QUARANTINE_AMPLITUDE_DIAL_20261029.md](QUARANTINE_AMPLITUDE_DIAL_20261029.md).
+
+<!-- /step172-fold -->
+
+<!-- step172-fold sha256:1467d4f64b14c937d55a344f8ef9852fd2e1e50194ba3d18f8bbf048b0006f5f step:163 -->
+
+### Step 163 handoff
+
+| 2026-10-29 / Tier 1 / sequenced repeat-crib precision | Rehearse and freeze all commands before a three-arm synthetic replication of step 147. | Saved-packet graph, grading, independent checks and 24-packet replay ran, but the runtime input audit found two protocol reads absent from the runner's authenticated input set. | STOP INCOMPLETE before prefreeze and before any fresh packets; no pilot, new precision estimate, Eye fit or recovery credit. [Report](TC_REPEAT_CRIB_SEQUENCED_20261029.md). |
+
+The saved-data rehearsal reproduced the prior grading rows and replayed eight paired seeds exactly. The runtime audit found two protocol reads outside the runner's authenticated input set, so the required prefreeze gate failed and no new study was run.
+
+Source report: [TC_REPEAT_CRIB_SEQUENCED_20261029.md](TC_REPEAT_CRIB_SEQUENCED_20261029.md).
+
+<!-- /step172-fold -->
+
+<!-- step172-fold sha256:50cb8dcb957f0309e5f523661af0c049df3cdb027723af54379554fe278f1223 step:164 -->
+
+### Step 164 handoff
+
+The longest contiguous Eye return run is13, but drops to3 without E1/W1; the frozen test is NON-DISCRIMINATING because no cohort passes corrected exclusion, with finite saved-sample resolution also preventing a central98% Holm4 rejection. The iid global-mixing13-run criterion gives k≤17, while0/9,216 saved TB3 first-fork supports and0/32 long-run starts are that small; this is not an Eye support estimate and no readable text appeared.
+
+| Date / Tier / ID | Hypothesis | Test / expectation | Result | Receipt |
+|---|---|---|---|---|
+|2026-10-29 /1 /164a|Contiguous returns supply family separation beyond marginal lag shape|Freeze exactly Lmax,N4,N8,RF; first32 TB3 versus32 Q4,99,999 permutations|Power PASS, all4 p=.00001; O3 fallback unused; Eye full13/2/1/26of83, dropped3/0/0/9of64; hand13-run PASS|[report](RETURN_RUN_DISCRIMINATOR_20261029.md), [protocol](../results/return_run_discriminator_20261029/PROTOCOL.json), [pilot](../results/return_run_discriminator_20261029/PILOT.json)|
+|2026-10-29 /1 /164b|Any-pair/any-window runs exclude surviving saved priors robustly to E1/W1|2,432 saved packets/10cohorts; full+dropped, all+S2[40,100], inclusive two-sided tails, Holm4|UNCLEAR / NON-DISCRIMINATING; no RUN-EXCLUDED families; all10 survive rule. Minimum possible Holm4 p=.031128 atn256 or.062016 atn128 exceeds.02; dropped TB3/TB6/141 all4 Holm p1|[ranks](../results/return_run_discriminator_20261029/rank_tables.csv), [verdict](../results/return_run_discriminator_20261029/CENSUS.json)|
+|2026-10-29 /1 /164c|The selected13-window rarity survives pair/window selection|Some pair has some run≥13 within all64lags; same deletion and conditional census|Descriptive ≥13 rates:TB3/TB6/141/O1/UR/Hb/TC/TS4 each0/256;O3 1/256=.390625%;Q4 15/128=11.71875%. Q4 conditioned n0, UR n2; no zero-population or family exclusion claim|[rates](../results/return_run_discriminator_20261029/run13_rates.csv)|
+|2026-10-29 /1 /164d|A long shared-reader run constrains relative-state support under global mixing|16 forced-k2 controls; saved TB3 physical support audit and exact shared-path support counts|Analytic conditional bound k≤17: p13=.050822 at17,.041673 at18; controls16/16 PASS; after-fork k34–54,0/9216≤17;32run starts k37–77,0≤17;31shared-run exact counts,48tiny exhaustive path checks PASS. Not an Eye support inference|[support](../results/return_run_discriminator_20261029/SUPPORT.json), [table](../results/return_run_discriminator_20261029/support_table.csv), [validation](../results/return_run_discriminator_20261029/VALIDATION.json)|
+
+NEXT: Build a source-memory killed-support calculation for shared continuations under saved TB3 keys, separating fixed-key reader-path dependence from later plaintext edits. Not started.
+
+Source report: [RETURN_RUN_DISCRIMINATOR_20261029.md](RETURN_RUN_DISCRIMINATOR_20261029.md).
+
+<!-- /step172-fold -->
+
+<!-- step172-fold sha256:e7bbd090dc42c04051a70b79d2e9a233dbf11d876921c0d55a6c2e8339e980d1 step:165 -->
+
+### Step 165 handoff
+
+### Step 165 handoff
+
+The independent saved-cohort v5 re-read stopped with DISCREPANCY after discovering that its frozen onset-corner code omitted the historical C6 condition for steps 121, 141 and 148. The 16-row precheck passed but did not test historical onset totals, so the generated census is quarantined and provides no v5 result or candidate label.
+
+| Tier | Idea / scope | Result | Evidence / limitation |
+| --- | --- | --- | --- |
+| 1 | Re-read saved 121, 141, 134 and 148 cohorts against provisional v5 without Eye fitting or new plants | DISCREPANCY; no valid census | 2,944 authenticated packets in 18 cohorts; sealed onset definition omitted C6 for 121/141/148, while 134 has a distinct original b/S2/15/66 convention. See notes/SAVED_V5_CARD_REREAD_20261029.md. |
+
+Source report: [SAVED_V5_CARD_REREAD_20261029.md](SAVED_V5_CARD_REREAD_20261029.md).
+
+<!-- /step172-fold -->
+
+<!-- step172-fold sha256:497449d5e8774b70bff964250aa52b6e4fd29f3d33f086d68c361617dca91887 step:166 -->
+
+### Step 166 handoff
+
+| Tier 1 | Step 166 fresh unchanged TB3 marginal containment | Four predeclared 155 marginal central-95% intervals contain the published values in 256 new balanced packets; all saved replay, pilot, independent count/decode and seed checks passed. The known-target D66 lower rank is 1/257; the v5 containment is unavailable, and preparation copied more protocol files than the requested dependency scope. | Treat the four marginal result as empirical containment only, with the access-scope deviation and incomplete v5 component attached. |
+
+The four fixed lag-marginal intervals contained the published values in the new synthetic cohort, but the overall D66 shape was more extreme than every plant. The requested complete study is limited by an unavailable v5 specification and by a preparation copy that exceeded the stated input scope.
+
+Source report: [TB3_FRESH_SHAPE_MARGINALS_20261029.md](TB3_FRESH_SHAPE_MARGINALS_20261029.md).
+
+<!-- /step172-fold -->
+
+<!-- step172-fold sha256:f9e2279ba9b7748fab6c416197e2f28039d745a5084db6d2f5578cb079efd052 step:167 -->
+
+### Step 167 handoff
+
+| 167 | Saved rate-mixture exact return accounting | Tier 1 descriptive; formal gate incomplete | 32 saved synthetic pairs: 0/3/30 groups 15/6/11; mean ΔD66 −6.5784, equal-group −6.5928; 64 complete physical/source replays agree. Both return amplitude and normalized shape changed; original pilot STOP remains. |
+
+The saved mixture produced more returns overall, but its three realised rate groups changed the shape score in different directions. The independent checks agreed, although their supplementary code was frozen after the initial census, so the requested binding capability gate is procedurally incomplete.
+
+Ordered continuation: **DISCREPANCY / STOP**; frozen gate wrapper passed five opportunities to a four-bin slope function. The earlier census used four and its independent numerical checks passed, but the ordered census is forbidden by the task’s post-freeze stop rule.
+
+Owner-directed continuation corrected and froze the gate wrapper: 8/8 fixed arms pass, followed by exact reproduction of all 32 pairs and 64 complete deterministic replays. The previously failed gate and prior data exposure remain documented; the original pilot STOP is unchanged.
+
+Source report: [RATE_MIXTURE_RETURN_ACCOUNTING_20261029.md](RATE_MIXTURE_RETURN_ACCOUNTING_20261029.md).
+
+<!-- /step172-fold -->
+
+<!-- step172-fold sha256:ba8ed521b73b68ac789b123b185448245204f8d2875c4392badce3634cd2068e step:168 -->
+
+### Step 168 handoff
+
+| 168 | Reduced-source likelihood independent red team | DISCREPANCY | Frozen pilot stopped before scoring: generator fork tuples compare unequal to JSON lists, although JSON-normalized case 157000100 packet matches. No full-suite, score, partition or certificate replication; step157 remains 2/8 strict calibration. |
+
+The independent implementation was written, but a packet comparison representation error stopped the frozen pilot before any likelihood score was checked. The tiny fixtures were partial and do not establish the requested full numerical capability; no readable text or recovery-gate credit resulted.
+
+Source report: [REDUCED_SOURCE_LIKELIHOOD_REDTEAM_20261029.md](REDUCED_SOURCE_LIKELIHOOD_REDTEAM_20261029.md).
+
+<!-- /step172-fold -->
+
+<!-- step172-fold sha256:f8cd59102e62968efd3756b06515a0ba0874e5f348580348b59241034d32941c step:169 -->
+
+### Step 169 handoff
+
+Step169 tested three fixed synthetic extensions against paired m16 references, and all stopped at the pilot structure gate despite statistically detectable E8 and S2 changes. No 64-packet screens or fresh main nulls ran, and no readable text appeared.
+
+| Date / Tier / idea | Prediction or mechanism | Test | Result | Limits |
+|---|---|---|---|---|
+| 2026-10-29 / Tier 1 / IM11-SD | 11/23-bit alternating banks | 32 paired cases; Holm six; structure >=4/32 each | STOP: both adjusted p=.0006, structure 0/0/0/0/0/0, zero doubles | fixed extension, no screen or family exclusion |
+| 2026-10-29 / Tier 1 / IM11-MW | three 20-bit shift registers vote on bank | same paired pilot | STOP: both adjusted p=.0006, structure 0/0/0/0/0/0, zero doubles | voted bank, states remain distinct; no screen |
+| 2026-10-29 / Tier 1 / IM11-ER | ascending disjoint-site group restoration to common clock | same paired pilot | STOP: both adjusted p=.0006, structure 0/0/0/0/0/8, zero doubles | physical swaps, no convergence proof or screen |
+
+Source report: [MARATHON11_SD_MW_ER_SCREEN_20261029.md](MARATHON11_SD_MW_ER_SCREEN_20261029.md).
+
+<!-- /step172-fold -->
+
+<!-- step172-fold sha256:a3ece88c57eab5be005e12093580f3b4bf6efbdd9305c35e4d1092218f6bb564 step:170 -->
+
+### Step 170 handoff
+
+### Step 170 lane-5 handoff
+
+Step 157 replay matched exactly, and the fresh yield pilot passed with 15 and 12 wrong classes; class calibration stopped TOO WEAK with six demonstrated ranking wins, two isolated starts and non-monotone finite gap medians. No wrong class beat the truth, no recovery plant or null was generated or searched, and no readable text appeared.
+
+| Tier | Hypothesis / expected observation | Test | Result | Numerical receipt |
+|---|---|---|---|---|
+| 1 | Complete-preserving single-factor moves expose wrong plaintext classes that the unchanged soft source score ranks below truth. | Two fresh N11 yield plants; eight fresh class-calibration plants, lengths 1/2/4/8/16. | UNCLEAR: binding calibration TOO WEAK; no wrong class beat or tied truth. | Yield 15/12 classes from 20 endpoints each, wrong fractions 100%/65%; six plants yield 32 classes each, two starts isolated; 6/8 demonstrated ranking wins; finite medians 42.14/37.87/44.97/54.80/36.81 nats fail monotonicity. |
+| 1 | The unchanged CP/posterior-beam search recovers the plaintext class with matched null rejection. | Planned four N11 plants/four nulls, 900 seconds/case; binding calibration required first. | UNCLEAR: NOT RUN under Stage 2 stop. | Zero plants and zero nulls generated/searched; accuracy and score-versus-search attribution unmeasured. |
+
+Report: [EQUIVALENCE_CLASS_CRIB_SOLVER_20261029.md](EQUIVALENCE_CLASS_CRIB_SOLVER_20261029.md). Compact receipts: results/equivalence_class_crib_solver_20261029/.
+
+NEXT: Develop complete- and source-support-preserving multi-factor moves at N=11, measuring distinct wrong-class yield before another frozen calibration.
+
+Source report: [EQUIVALENCE_CLASS_CRIB_SOLVER_20261029.md](EQUIVALENCE_CLASS_CRIB_SOLVER_20261029.md).
+
+<!-- /step172-fold -->
+
+<!-- step172-fold sha256:dedcbb9e26cdcb66f34056910fc5efe01b3139b02058e8e87728956cd6750480 step:171 -->
+
+### Step 171 handoff
+
+### Step171 Tier1 rows — Marathon14
+
+We tested four of 20 ideas from five new perspectives; 17 were scoped new against the current ledgers. Two reset mechanisms made pooled return rates rise, but none passed all pilot requirements, so the reading is NONE and no readable Eye text appeared.
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier1 / IM14-ER3 | A seven-state monotone workload takes keyed -1/0/+2 steps with saturation; its state chooses a reader frame over TC. Shared increments gradually coalesce different workloads at a reflecting boundary; delayed coalescence can raise later occupancy, with TC residual retaining a low floor. | 32original+32shared-key-shuffle,paired32TB3;BE3;fullcard/lag/run | NOTHING / pilotSTOP:rates0.0486111/0.0429688/0.022895/0.0179579/0.0147569,slope-0.356194,S229.5 [11, 62],counts25/19/7/0;S2 upper62<66 | Scoped new: IM11 LD20 forgets by a nilpotent shift; SD alternates registers. Neither is a saturating monotone common-noise coupling. |
+| 2026-10-29 / Tier1 / IM14-AN | Annealing temperature is the number of consecutive same-sign decoded charge transitions; on the third reversal restore one contiguous deck arc. Three reversals are needed before repair, so short-lag healing is forbidden and later repair opportunity grows. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negativecoverage | Scoped new: SW4 rotates unconditional repair sites; this requires a decoded reversal count before arc repair. |
+| 2026-10-29 / Tier1 / IM14-HB | Two temperature thresholds latch a deck into slow or fast action mode, with an eight-tick minimum dwell after crossing. A dwell-time lock excludes immediate reversal and can flatten the late mode-return rate. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negativecoverage | Scoped new: IM9 RG toggles tables and IM10 MB uses a Markov clock; neither uses two-threshold hysteresis with minimum dwell. |
+| 2026-10-29 / Tier1 / IM14-VR | Rebuild from common-clock deck using noncommuting letter actions whose keyed lifetimes have triangular mass on 6..30. No disturbance expires before six ticks; rising expiry mass broadens healing across later lags. | 32original+32shared-key-shuffle,paired32TB3;BE3;fullcard/lag/run | NOTHING / pilotSTOP:rates0.0635851/0.0503472/0.0353733/0.026964/0.0305718,slope-0.292536,S239 [17, 84],counts25/23/5/3;All6structureitems0/32 | Extension/repeat: Extension of EX16/PQ finite action leases; new heterogeneous triangular lifetime law, not a new abstract healing mechanism. |
+| 2026-10-29 / Tier1 / IM14-WH2 | Two consecutive completed word lengths must pass keyed parity checks; accept handoff only after an eight-tick refractory interval, then restore clock deck. Two completed-word stages plus a dwell floor delay reset and may produce sustained equal runs after shared words. | 32original+32shared-key-shuffle,paired32TB3;BE3;fullcard/lag/run | NOTHING / pilotSTOP:rates0.0635851/0.0568576/0.0703125/0.0678168/0.0617676,slope0.0362382,S263.5 [27, 275],counts19/19/3/2;Triangles3/32<4 | Scoped new: AS resets on SPACE and QA on a fixed three-token trigger; this is a word-summary two-stage refractory handshake. |
+| 2026-10-29 / Tier1 / IM14-QC | Five decoded class votes form a sliding committee; two successive four-of-five quorums reset the deck. A second quorum is a delayed commitment, so healing chance can rise after the initial committee turnover. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negativecoverage | Scoped new: MW votes among state replicas each tick; here decoded committees authorize a two-round reset. |
+| 2026-10-29 / Tier1 / IM14-EP | A pair of decoded word hashes nominates an epoch; two equal nominations separated by one other word replace the deck. A nonadjacent acknowledgement imposes a minimum word delay, potentially followed by a flat reset rate. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negativecoverage | Scoped new: QA is a fixed symbol pattern, SS a zero syndrome; this stores and compares nonadjacent word nominations. |
+| 2026-10-29 / Tier1 / IM14-RC2 | Repair an arc only after its local checksum is acknowledged twice by two different decoded letter classes. Two different acknowledgers create a delayed service distribution for each damaged arc. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negativecoverage | Scoped new: SR/SW4 unconditionally restore sites; no arc-specific double-ack authorization in reviewed ledger. |
+| 2026-10-29 / Tier1 / IM14-MIN8 | A keyed hash of the latest bigram resets the deck when it is the leftmost minimum of the latest eight bigram hashes. Old fork-dependent hashes leave the minimizer window, making anchors shared later; a shared anchor can start a long equal run. | 32original+32shared-key-shuffle,paired32TB3;BE3;fullcard/lag/run | NOTHING / pilotSTOP:rates0.0724826/0.0985243/0.250326/0.199002/0.124051,slope0.324024,S2203.5 [98, 381],counts0/0/0/0;S2lower98>66;triangles3/32<4 | Scoped new: QA uses a fixed word and SS a syndrome; local relative-order minima are content-defined anchors, not either trigger. |
+| 2026-10-29 / Tier1 / IM14-SM | A five-token window resets only when its central token is the unique keyed minimum. A fork must leave the centered window before a shared content-defined anchor occurs, suppressing immediate reentry. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negativecoverage | Scoped new: Finite-context banks CH8 select readers every tick; this uses a centered syncmer to reset persistent deck state. |
+| 2026-10-29 / Tier1 / IM14-SD2 | Two minimizer windows of lengths seven and eleven must agree on the same anchor before a reset. Agreement requires both windows to clear old fork data; overlapping renewal scales can spread late healing. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negativecoverage | Scoped new: Not two nilpotent registers SD: this intersects relative-order anchor decisions rather than reader outputs. |
+| 2026-10-29 / Tier1 / IM14-RA | Repair only the card arc named by the lexical rank of the latest completed three-token suffix among the last eight suffixes. Once old suffixes age out, common rank decisions restore common arcs at a roughly stationary rate. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negativecoverage | Scoped new: SW4 rotates positions; this is content-rank-directed sparse restoration, no fixed cyclic scan. |
+| 2026-10-29 / Tier1 / IM14-EB | Each decoded class deposits a disturbance into a three-stage conveyor, and repairs occur only when the third basin overflows. Serial basin filling induces a delayed, initially increasing release distribution rather than exponential repair. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negativecoverage | Scoped new: CB is one integer workload hitting zero; this is a serial overflow cascade with ordered repair outputs. |
+| 2026-10-29 / Tier1 / IM14-AV | A deck arc repair threshold decreases only after two quiet decoded classes separated by a busy class. The three-event quiet/busy/quiet history suppresses immediate healing and can create a broader late plateau. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negativecoverage | Scoped new: No matching two-quiet avalanche threshold in ledger; MH inhibits readers rather than repair eligibility. |
+| 2026-10-29 / Tier1 / IM14-FR | A repair front advances only when a previously unvisited decoded class occurs since the last front step. Coupon waiting times grow across a sweep, increasing delayed repair mass and spreading return opportunities. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negativecoverage | Scoped new: SW4 has constant four-site movement; this has novelty-triggered increasing waiting times. |
+| 2026-10-29 / Tier1 / IM14-SB | Two decks exchange a buried card stratum only after the same decoded class returns with age in 8..24. The minimum burial age forbids early exchange, while many aged classes can give a flat late service rate. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negativecoverage | Scoped new: TI interleaves decks; this transfers an age-eligible stratum between coupled states. |
+| 2026-10-29 / Tier1 / IM14-WD | Freeze a read berth after use until two other berths from different keyed wake classes have emitted. Two distinct intervening classes enforce a staged clearance delay, restoring a later return floor. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negativecoverage | Scoped new: TL has a fixed-time lease; this requires two different clearance classes rather than four elapsed ticks. |
+| 2026-10-29 / Tier1 / IM14-SR2 | A deck restart needs a decoded approach token, eight elapsed ticks, then a decoded landing token. The armed timer forbids short reset paths and opens a flat landing hazard after the delay. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negativecoverage | Scoped new: QA fixed triple lacks a separate armed clock and lower-bounded completion gap. |
+| 2026-10-29 / Tier1 / IM14-PG | Alternate two permanent decks on a fixed period and copy one deck into the other at every rendezvous. Periodic copying could create rising reentry near a rendezvous but risks a lag comb. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negativecoverage | Extension/repeat: Extension of TI/PR periodic interleave and partial resync; no new abstract claim. |
+| 2026-10-29 / Tier1 / IM14-FE | A twenty-token shift register deterministically forgets all older plaintext. A hard expiry raises late reentry after the horizon. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negativecoverage | Extension/repeat: Exact conceptual repeat of LD20/EX16/finite-context families; reject without execution. |
+
+| 2026-10-29 / Tier1 / IM14-audit | Exact synthetic replay/decoding preserves evaluation contract. | 16saved replays;4physical handfixtures;16independent recounts;8fresh-packet replays | NOTHING / PASS;288packets295776characters;0doubles;NONE;screen/confirmNOT_RUN | NoEyeaccess,step164read,runHolm,recoverycredit ornewSIGNAL. |
+
+Report: [MARATHON14_20261029.md](MARATHON14_20261029.md). Receipts: results/marathon14_20261029/. Shared ledgers and map are unchanged.
+
+NEXT: Test an eight-site WH2 handoff, retaining the frozen two-word timer, against full resets on fresh BE(3) synthetic packets. Requires new direction; not started here.
+
+Source report: [MARATHON14_20261029.md](MARATHON14_20261029.md).
+
+<!-- /step172-fold -->
+
+### Previous daily summary retained
+
 On October 29, 2026, the inverse-design check reproduced two saved deck calculations and the full earlier analytic result exactly.
 Its simple five-parameter model could not keep enough returns in the middle while reducing them sufficiently at later positions.
 The model also failed to reproduce the known two-group deck control, so this is a limit of the method and does not rule out that cipher.
