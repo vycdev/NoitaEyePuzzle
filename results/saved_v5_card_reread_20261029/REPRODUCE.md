@@ -1,0 +1,3 @@
+# Reproduction and stop
+
+Verify `PROTOCOL.sha256` and each protocol, dependency and input pin before running. In this clone use `python3 results/saved_v5_card_reread_20261029/analysis.py inventory` followed by `python3 results/saved_v5_card_reread_20261029/analysis.py precheck`. These use exact synthetic paths in source clones. The frozen census executable contains a known onset definition error and must not be run as a valid census. Invalid output bytes are quarantined under ignored generated storage and pinned by GENERATED_MANIFEST.json. The original execution and stop are in CLOCK.jsonl and DISCREPANCY.json.

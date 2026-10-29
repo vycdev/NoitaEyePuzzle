@@ -1,0 +1,21 @@
+{
+  "status": "DISCREPANCY",
+  "utc": "2026-10-29T15:39:55.605471+00:00",
+  "cause": "Frozen code defines onset corner as b>=110.904 and S2<=66 and E8<=.227, omitting C6>=32.5091324 required by 121, 141, and 148; 134 historically uses b/S2 plus E8<=15/66 without C6.",
+  "detected_by": "comparison against original published cohort totals and source protocols after frozen census had executed",
+  "impact": "121/141/148 onset, v4, v5 and box counts and candidate labels in quarantined outputs are invalid; no findings or regrading claimed. The implemented check did not independently assert historical onset totals.",
+  "action": "Stopped; no refreeze or repaired census. Formal precheck was PASS but insufficient.",
+  "historical_examples": {
+    "121_TB3": 19,
+    "121_TB6": 9,
+    "141_TB3": 11,
+    "148_TS4_confirm": 30
+  },
+  "invalid_examples": {
+    "121_TB3": 21,
+    "121_TB6": 11,
+    "141_TB3": 13,
+    "148_TS4_confirm": 38
+  },
+  "next_stage": "not run; new direction required"
+}
