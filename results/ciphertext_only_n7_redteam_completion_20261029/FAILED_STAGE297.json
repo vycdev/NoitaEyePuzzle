@@ -1,0 +1,10 @@
+{
+  "checkpoint": {
+    "awake_seconds": 677.2222816669382,
+    "remaining_seconds": 10122.777718333062,
+    "stage": "stage_failure",
+    "utc": "2026-10-29T20:43:51.361267+00:00"
+  },
+  "error": "AssertionError()",
+  "traceback": "Traceback (most recent call last):\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane9/results/ciphertext_only_n7_redteam_completion_20261029/run297.py\", line 27, in <module>\n    try: run()\n         ^^^^^\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane9/results/ciphertext_only_n7_redteam_completion_20261029/run297.py\", line 20, in run\n    s=stage_run('PILOT297',p,n,[297120000,297120001]); report('PILOT297',p,n); clean('PILOT297',p,n)\n                                                       ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane9/results/ciphertext_only_n7_redteam_completion_20261029/run297.py\", line 7, in report\n    if replay: replay_inputs(plants,nulls,stage)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane9/results/ciphertext_only_n7_redteam_completion_20261029/pipeline290.py\", line 200, in replay_inputs\n    p,ct,answer=oracle.make_case(7,4,tag);assert read(f'generated/solver/{tag}.input.json')=={'tag':tag,'params':p,'ciphertext':ct};assert read(f'generated/evaluator/{tag}.answer.json')==answer\n                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}
