@@ -1,0 +1,80 @@
+{
+  "class_counts": [
+    {
+      "class_partitions": 7,
+      "name": "base"
+    },
+    {
+      "class_partitions": 7,
+      "name": "wrong_key"
+    },
+    {
+      "class_partitions": 7,
+      "name": "no_edit"
+    }
+  ],
+  "class_partition_reconstruction_checks": 21,
+  "differential_law_checks": 128,
+  "known_CP_seconds": 0.17740816599689424,
+  "known_CP_status": "OPTIMAL",
+  "known_characters": 642,
+  "known_exact_actions": true,
+  "known_recovered_action_entries": 14,
+  "known_reset_messages": 126,
+  "known_sites_per_action": [
+    7,
+    7
+  ],
+  "meaning": "Implementation/physical controls pass; not a claim all named controls are out-of-model nulls.",
+  "no_edit": {
+    "opening_tree_preserved": true,
+    "role": "degeneracy positive",
+    "valid_planted_witness": true
+  },
+  "no_readable_output": "Anonymous synthetic symbols only.",
+  "same_source_wrong_key": {
+    "base_key_rejected_by_exact_reencryption": true,
+    "role": "in-model positive/adversarial-key control",
+    "valid_alternative_witness": true
+  },
+  "shuffled_alignment": {
+    "returns_recomputed": true,
+    "role": "distortion control; no assumed UNSAT",
+    "same_complete_labels": true
+  },
+  "source_encoding_controls": [
+    {
+      "control": "same_source_wrong_key",
+      "exact_source_structure_feasible": true,
+      "solve_seconds": 0.1950643330346793,
+      "status": "OPTIMAL",
+      "supplied_text_and_actions": true
+    },
+    {
+      "control": "no_edit",
+      "exact_source_structure_feasible": true,
+      "solve_seconds": 0.2024986669421196,
+      "status": "OPTIMAL",
+      "supplied_text_and_actions": true
+    }
+  ],
+  "three_control_seals": {
+    "constructed_before_any_solving": true,
+    "packets": [
+      {
+        "input_sha256": "faf52105358bdb8d32b631bacfaf7e8e85bfa3fd33c9b2c5e3b94e5e46ab386e",
+        "name": "same_source_wrong_key"
+      },
+      {
+        "input_sha256": "16112231c89fd775f231c2fcd45c59f7ca4e5d1b343c36477ef06cdbb7c385c4",
+        "name": "shuffled_pair_alignment"
+      },
+      {
+        "input_sha256": "eb5f98f956dbdba6d32ca27f83ff1c37681ca50f6f7abc64f745aaa34099623a",
+        "name": "no_edit"
+      }
+    ],
+    "utc": "2026-10-29T14:30:10.952013+00:00"
+  },
+  "verdict": "PASS"
+}

@@ -1,0 +1,164 @@
+{
+  "Eye_reads_hashes_fits": 0,
+  "cap_awake_seconds": 12600,
+  "class_partition_bits": [
+    {
+      "N": 11,
+      "bits": 2.807354922057604
+    },
+    {
+      "N": 17,
+      "bits": 5.78135971352466
+    },
+    {
+      "N": 29,
+      "bits": 13.92035285541508
+    },
+    {
+      "A": 27,
+      "N": 83,
+      "bits": 42.40036659016223
+    },
+    {
+      "A": 30,
+      "N": 83,
+      "bits": 36.149521593336345
+    }
+  ],
+  "controls": "PASS implementation/known-text/source witnesses; same-source common wrong key and no-added-edit are positives",
+  "full_equivalence_class_sizes": "UNKNOWN",
+  "independent_key_null_opening_diagnostics": [
+    {
+      "distinct_initial_labels": 8,
+      "id": "142100000_independent_keys",
+      "violates_shared_first_letter": true
+    },
+    {
+      "distinct_initial_labels": 7,
+      "id": "142100001_independent_keys",
+      "violates_shared_first_letter": true
+    },
+    {
+      "distinct_initial_labels": 7,
+      "id": "142100002_independent_keys",
+      "violates_shared_first_letter": true
+    },
+    {
+      "distinct_initial_labels": 7,
+      "id": "142100003_independent_keys",
+      "violates_shared_first_letter": true
+    }
+  ],
+  "interpretation": "False hard equality premise corrected; practical recovery failure, not family exclusion. Parameter/Bell counts are support/capacity heuristics, not independent bits.",
+  "owner_gate_credit": 0,
+  "planted_equivalence_lower_bounds": [
+    {
+      "all_plaintext_equivalence": true,
+      "certified_lower_bound_bits": 2.807354922057604,
+      "certified_total_equivalent_key_lower_bound": 7,
+      "class_fiber_per_action": 7,
+      "exact_size_of_constructed_action_fiber": 1,
+      "full_equivalence_class_count": "UNKNOWN",
+      "plant": "142100000",
+      "reader_reachable_sites": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unreachable_count": 0
+    },
+    {
+      "all_plaintext_equivalence": true,
+      "certified_lower_bound_bits": 2.807354922057604,
+      "certified_total_equivalent_key_lower_bound": 7,
+      "class_fiber_per_action": 7,
+      "exact_size_of_constructed_action_fiber": 1,
+      "full_equivalence_class_count": "UNKNOWN",
+      "plant": "142100001",
+      "reader_reachable_sites": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unreachable_count": 0
+    },
+    {
+      "all_plaintext_equivalence": true,
+      "certified_lower_bound_bits": 12.29920801838728,
+      "certified_total_equivalent_key_lower_bound": 5040,
+      "class_fiber_per_action": 7,
+      "exact_size_of_constructed_action_fiber": 720,
+      "full_equivalence_class_count": "UNKNOWN",
+      "plant": "142100002",
+      "reader_reachable_sites": [
+        0,
+        2,
+        5,
+        8,
+        9
+      ],
+      "unreachable_count": 6
+    },
+    {
+      "all_plaintext_equivalence": true,
+      "certified_lower_bound_bits": 12.29920801838728,
+      "certified_total_equivalent_key_lower_bound": 5040,
+      "class_fiber_per_action": 7,
+      "exact_size_of_constructed_action_fiber": 720,
+      "full_equivalence_class_count": "UNKNOWN",
+      "plant": "142100003",
+      "reader_reachable_sites": [
+        2,
+        5,
+        7,
+        9,
+        10
+      ],
+      "unreachable_count": 6
+    }
+  ],
+  "readable_text_recovered": false,
+  "reading": "FAIL at N=11",
+  "research_closeout_awake_seconds": 1941.662435,
+  "rungs": [
+    {
+      "N": 11,
+      "null_status": "4 INFEASIBLE, 4 UNKNOWN",
+      "null_witnesses": 0,
+      "nulls": 8,
+      "plant_status": "4 UNKNOWN",
+      "plants": 4,
+      "recoveries": 0
+    },
+    {
+      "N": 17,
+      "status": "NOT_RUN_first_rung_failed"
+    },
+    {
+      "N": 29,
+      "status": "NOT_RUN_first_rung_failed"
+    },
+    {
+      "N": 83,
+      "status": "FORECAST_ONLY_no_recovery_run"
+    }
+  ],
+  "total_native_pilot_solve_seconds": 960.4478967929026,
+  "total_pilot_build_seconds": 1.1701240430120379
+}

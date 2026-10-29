@@ -1,0 +1,52 @@
+{
+  "TC": "N sites; F=floor(N/2) contains all A readers; fixed emit-then-pull actions U=S*T, T product of m=round(16*N/83) transpositions; c=.015673386; universal no-double. D=identity coordinate gauge.",
+  "alphabet": "anonymous proportional round(27*N/83), at least3; global renaming quotiented by sorted readers",
+  "cap_awake_seconds": 12600,
+  "controls": {
+    "fully_known": "N7,A2,m1; all126 binary reset words lengths1..6, fully supplied plaintext; recover actions/readers by output-path propagation, then same CP encoding checks full witness. Only accepted if all7 sites covered and exact actions recovered; no known key supplied to propagator.",
+    "matched_null": "Each body uses its own independent TC key, same source. No common planted key; an accidental legal common-key witness still counts as null witness.",
+    "no_edit": "Same arm-A structural source with no added BE block; baseline forks/substitutions/required copies remain. Degenerate positive, not guaranteed outside BE support.",
+    "same_source_wrong_key": "Same texts encrypted under a different single common TC key. This is a valid alternative positive control, NOT a null under existential unknown-key recovery.",
+    "shuffled_pair_alignment": "Independently rotate each post-opening suffix, retain complete labels and recompute all36 returns; distortion control, not guaranteed outside support."
+  },
+  "namespace": 142000000,
+  "pilot": {
+    "blinding": "Answers not loaded by solver process; inputs and generated/answers separate. Same workspace owner can access both: dataflow answer withholding, not permissions isolation. Every output hashed before evaluator loads answers.",
+    "cases": 4,
+    "equivalence": "Enumerate/project distinct physical (reader,action) tuples by blocking them, not S decompositions or ordered swap factorizations; second witness gives >=2, timeout unknown. For each physical tuple, exactly C(N-A,F-A) positive-support class partitions; enumerate all at N11. Larger sets are lower bounds, not exhaustive counts.",
+    "ids": [
+      142100000,
+      142100001,
+      142100002,
+      142100003
+    ],
+    "nulls": [
+      "independent_body_keys",
+      "shuffled_alignment"
+    ],
+    "nulls_per_case": 2,
+    "random_seed": 142000000,
+    "seconds_first_solution": 120,
+    "seconds_null": 120,
+    "seconds_second_structure": 60,
+    "solver": "single-thread CP-SAT; unknown sorted readers, common S, m swap endpoints per letter, all deck states and all plaintext; source structure and every ciphertext label enforced; classes analytically eliminated with constructive positive-support certificate.",
+    "success": "A legal complete physical re-encryption AND canonical reader/action tuple exactly equal planted (global ciphertext-coordinate and alphabet gauge removed). A distinct observational action tuple is ambiguity, not recovered planted structure. At least3/4 and zero complete legal null witnesses; stop first failing rung."
+  },
+  "reading": "CRIB RUNG PASS only if rung criterion met. PARTIAL if multiple certified physical/class keys prevent identification; FAIL if no recovered structure or invalid equality premise. Timeouts UNKNOWN for model exclusion. No owner recovery-gate credit.",
+  "resources": {
+    "subagents": 0,
+    "threads": 1,
+    "workers": 1
+  },
+  "rungs": [
+    11,
+    17,
+    29
+  ],
+  "scaling": "Strict fork nesting preserved by sequential max(previous+1,round(original*N/83)); proportional lengths, m, alphabet, motif lengths/offsets and block lengths.",
+  "scope": "Exact structural feasibility envelope, not exact natural-source posterior or full TC generator distribution. Reduced packets sample uniform anonymous base/motif/block tokens and .12 background substitutions, retaining required copies; no public text used in reduced pilot.",
+  "start_utc": "2026-10-29T14:21:59Z",
+  "structural_source": "Support abstraction of exact arm-A+BE(3): declared opening tree; latent common base and unconstrained post-opening Bernoulli substitutions (no hard count bound); one unknown common motif of scaled length24..30 with two required copies in bodies1/2 at scaled offsets30/35 and unknown legal starts; optional copies may be absent; hierarchical BE block at fork+1 on one unknown child. No natural-language or finite-book restriction and no supplied true equality mask.",
+  "synthetic_only": true,
+  "task": "step142 ciphertext-only TC differential crib rung"
+}
