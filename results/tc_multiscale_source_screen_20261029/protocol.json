@@ -1,0 +1,12 @@
+{
+  "task": "step154 hierarchical multiscale source; synthetic only",
+  "start_utc": "2026-10-29T15:07:15Z",
+  "cap_seconds": 10800,
+  "delivery_reserve_seconds": 1200,
+  "source": "TC-m16-L3 c=.015673386; step121 baseline, nine pinned books, reset framing and opening tree; at forks 2,5,9,20,24 use lengths 16,8,4,2,1; one uniform child and uniform inclusive valid same-book fragment per fork; descendants inherit and later edits overwrite earlier edits; whole-plan opening legality rejection, 10000-plan cap, no score filtering or replacement",
+  "reference": "BE3 at all five forks; shared key, baseline, and common child/fragment proposal uniforms per trial and attempt, mapped to each valid start range; accepted attempt may differ",
+  "pilot": "32 pairs, 16 per language, all nine books, namespace 154000000, disjoint pilot/main ranges; one-sided 9999 random paired sign permutations for D66(multiscale)<D66(BE3), plus-one p; zero-return D66=1000000, missing data stops; p<.01, each multiscale structure item >=4, exact decoding and zero doubles in both arms required",
+  "shape": "D66 <= 7.8147279033 is a geometric tolerance, not a calibrated 95% probability",
+  "precheck": "Before a fresh draw, authenticate and replay 16 historical TB3/TB6 complete saved packets and all score fields, keys, sources, ciphertexts, accepted plans and rejected attempts; independent decoding, opening and lag checks, shape fixtures and hierarchical hand fixtures. Missing field or identity stops INCOMPLETE. Seal complete PRECHECK_PASS and actual runtime code pins before drawing.",
+  "conditioning": "No equal severity, causal isolation of length, or unconditioned source-prior claim."
+}
