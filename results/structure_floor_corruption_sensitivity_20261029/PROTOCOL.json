@@ -1,0 +1,21 @@
+{
+  "start_utc": "2026-10-29T19:54:44Z",
+  "hard_awake_seconds": 10800,
+  "closeout_reserve_seconds": 1200,
+  "namespace": 282000000,
+  "selection": "first 32 EN and 32 FI TB3 main_v2 originals ordered by trial, identities pinned in SELECTOR.json",
+  "quotas": [[0,1],[1,10],[1,4],[1,2],[3,4]],
+  "quota_rounding": "integer floor of numerator times original catalogue size divided by denominator",
+  "catalogue": "frozen step234 aligned-strip canonical maximal passage detector, lengths >=24, <=25% literal equality, strength >=3; original order defines IDs",
+  "opening_protection": "for each body protect positions strictly before maximum original common prefix with any other body",
+  "order": "Python Random seeded by big-endian integer SHA256 of compact JSON [282000000,passages,trial], shuffle original IDs once",
+  "editing": "independent original per quota; in shuffled selection order, skip currently broken; lexicographically first copy-side (offset,value 0..82) single replacement breaking equality kernel, prefer no adjacent double; then exhaustive distinct-site two replacements with the same preference; otherwise UNBREAKABLE. Record status at action and final; no score used.",
+  "graph": "step172 counters; closure 20,000,000 nodes, stop at 69, UNKNOWN earns no hit; thresholds 18,13,4,69,119,25; triangle hit additionally requires zero conflicts. Nonclosure enumeration exact.",
+  "null_denominator": "selected fraction undefined if none selected; original fraction 0 when no original witnesses",
+  "pilot": "first four per language within selected cases, all quotas; control, physical and independent checks must pass",
+  "audit": "all rows reconstruct edits, independently check every original witness and emitted witness, counters; independent exhaustive detector and separate graph implementation on pilot eight and next eight balanced; independent graph audit has 10 second cap; unknown results remain unknown",
+  "forecast": "pilot elapsed times at least 12 plus 1200 seconds reserve must fit hard cap; includes complete rerun allowance",
+  "interval": "Clopper-Pearson exact 95% for valid indicators; conditional iid reference only",
+  "comparison": "seal all main observations before opening saved scores; match by trial, compare raw graph fields and hits with UNKNOWN normalized to null",
+  "limitations": "Synthetic observations; no physical re-encryption claim for damaged data, family exclusion, Eye fitting or gate credit."
+}
