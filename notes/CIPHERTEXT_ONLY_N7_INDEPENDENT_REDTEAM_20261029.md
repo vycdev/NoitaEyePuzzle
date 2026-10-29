@@ -1,0 +1,21 @@
+# Independent N7 red-team: preparation incomplete — step 290
+
+No readable text appeared. No pilot or main cases were generated, and this is **not a replication result**. The production pipeline and its required adversarial rehearsal were not completed, so the pre-generation control gate was not met. Consequently there are no plant success, null acceptance, null census, posterior support, total-variation, or miss-label results. This is an implementation shortfall, not a scientific failure of the step 270 solver and not a claim that an external dependency blocked the study.
+
+The conservative start was 2026-10-29 20:10:03 UTC, with a 10,800-second awake limit and 1,200-second delivery reserve; stage checkpoints are in `CLOCK.jsonl`. The original frozen files and 19 explicitly inventoried source and transitive import files agree byte-for-byte with `d7af46f5` and lane 5, and the recorded step 270 solver seals match. The shared C++ enumerator also matches the historical posterior source. See [authentication](../results/ciphertext_only_n7_independent_redteam_20261029/AUTHENTICATION.json). Historical writing entry points were not invoked.
+
+The separately written card-position encoder, decoder, key-legality checker and global contingency alignment passed 19,968 four-card word replays over 1,248 legal keys, including noncommuting actions. Additional local checks cover invalid actions/readers/deck, naming and output-label gauges, and global rather than per-body alignment. The new Fraction coefficient derivation agrees with all 20 valid N7 states of the historical formula, and an artificial nonuniform-versus-uniform fixture distinguishes their masses. An empty witness stream returns zero mass without asserting a positive posterior. The simple subprocess timeout and nonzero exit checks are only preliminary; they do **not** constitute the requested actual scientific worker timeout/finalizer rehearsal. See [physical controls](../results/ciphertext_only_n7_independent_redteam_20261029/PHYSICAL_CONTROLS.json), [preflight](../results/ciphertext_only_n7_independent_redteam_20261029/PREFLIGHT.json), and the [new aggregation](../results/ciphertext_only_n7_independent_redteam_20261029/mass290.py).
+
+The copied step 270 solver, C++ search and enumerator remain unchanged; `common.py` is byte-identical and resolves its output directory relative to its copied location. Shared components are the exact N7 enumerator and source-likelihood code. The new aggregation has not yet been exercised on a complete witness stream or compared with the oracle. It must not be treated as validated production code. Missing work includes full-shaped eight-row export and semantic mutation tests, actual own-worker timeout receipt and late-selection rejection, sealing and clean finalizer replay, all required positive-class vector-score comparisons, the frozen pilot, and the gated main. No scientific freeze or seeds were used for a draw. No Eye input, private fixture, historical answer or unfinished running work was accessed; there is no owner-gate credit, Eye authorization, family weight change or recovered key information.
+
+To reproduce the preparation from the repository root, use the Python 3.12 venv and a single worker:
+
+```sh
+/Users/vycdev/eyeloop/venv/bin/python -B results/ciphertext_only_n7_independent_redteam_20261029/auth290.py
+/Users/vycdev/eyeloop/venv/bin/python -B results/ciphertext_only_n7_independent_redteam_20261029/check290.py
+/Users/vycdev/eyeloop/venv/bin/python -B results/ciphertext_only_n7_independent_redteam_20261029/preflight290.py
+clang++ -O3 -std=c++17 results/ciphertext_only_n7_independent_redteam_20261029/search270.cpp -o results/ciphertext_only_n7_independent_redteam_20261029/generated/search270
+clang++ -O3 -std=c++17 results/ciphertext_only_n7_independent_redteam_20261029/oracle_197.cpp -o results/ciphertext_only_n7_independent_redteam_20261029/generated/posterior_enumerator
+```
+
+The original monotonic epoch is valid only on this boot; reproductions should create a new owned clock epoch and must not overwrite the original receipts. Bulk files and binary hashes are recorded in [manifest](../results/ciphertext_only_n7_independent_redteam_20261029/GENERATED_MANIFEST.json). No main or pilot seed should be generated until the complete pipeline passes its required controls and is frozen.
