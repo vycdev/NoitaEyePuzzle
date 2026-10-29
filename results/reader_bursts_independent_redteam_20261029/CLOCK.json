@@ -1,0 +1,24 @@
+{
+  "start_utc": "2026-10-29T22:22:22Z",
+  "hard_cap_awake_seconds": 10800,
+  "research_stop_utc": "2026-10-30T01:02:22Z",
+  "checkpoints_utc": {
+    "instrument": "2026-10-29T22:24:02Z",
+    "initial_pilot": "2026-10-29T22:25:05Z",
+    "initial_main": "2026-10-29T22:25:52Z",
+    "initial_inverse": "2026-10-29T22:27:08Z",
+    "initial_rebuild": "2026-10-29T22:28:25Z",
+    "initial_seal": "2026-10-29T22:31:11Z",
+    "corrected_pilot": "2026-10-29T22:32:07Z",
+    "corrected_main": "2026-10-29T22:32:38Z",
+    "corrected_inverse": "2026-10-29T22:33:56Z",
+    "corrected_rebuild": "2026-10-29T22:34:43Z",
+    "corrected_rebuild_inverse": "2026-10-29T22:35:56Z",
+    "corrected_tables": "2026-10-29T22:36:46Z",
+    "closeout": "2026-10-29T22:38:50.213609+00:00"
+  },
+  "elapsed_method": "UTC checkpoints and monotonic per-stage timers on the owner-described never-sleeping Mac; no persistent cross-stage monotonic anchor was retained. No power/event logs accessed.",
+  "corrected_pilot_generation_seconds": 6.207,
+  "corrected_conservative_forecast_seconds": 497.3125,
+  "correction": "POWER_CORRECTED.json retained its copied original 4.404s forecast; this closeout receipt recomputes it from the corrected pilot timing; the corrected-run gate used the stale original estimate."
+}

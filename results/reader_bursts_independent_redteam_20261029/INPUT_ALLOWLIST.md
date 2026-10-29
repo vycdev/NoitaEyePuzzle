@@ -1,0 +1,5 @@
+# Step 339 input allowlist and owned paths
+
+Owned tracked paths: this results/reader_bursts_independent_redteam_20261029 directory, notes/READER_BURSTS_INDEPENDENT_REDTEAM_20261029.md, and notes/pending/step339_IDEAS_ROWS.md. Bulk and temporary files live only under this result directory's generated/.
+
+Permitted inputs: AGENTS.md owner rules; notes/READER_WINDOW_BURSTS_20261029.md; results/reader_window_bursts_20261029/THEORY.md and protocol/manifest definition documents; notes/PERSISTENT_MASK_LAW_INDEPENDENT_REDTEAM_20261029.md; definition-only source/key/book factories and their declared data dependencies from completed steps 271/283/304; public corpus files explicitly identified by those factories; repository artifact-budget checker and its configuration. Git metadata is permitted for delivery. Do not read step327 worker.cjs, theory_check.py, audit.py, finalizer implementations, MAIN.json or CELLS.csv before sealing new measurements. No running316/326/330/332/335–338 or live334/325 paths, raw Eye arrays, private fixture, or historical answer artifacts.
