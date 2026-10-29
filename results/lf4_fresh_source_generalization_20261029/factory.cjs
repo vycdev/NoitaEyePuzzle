@@ -1,0 +1,15 @@
+'use strict';
+const fs=require('fs'),crypto=require('crypto'),path=require('path');
+const root=path.resolve(__dirname,'../..'),pins=JSON.parse(fs.readFileSync(path.join(__dirname,'INPUTS.json'))).paths;
+for(const p of pins){const b=fs.readFileSync(p.path);if(b.length!==p.bytes||crypto.createHash('sha256').update(b).digest('hex')!==p.sha256)throw Error('pin '+p.path);}
+const R=require(root+'/scripts/related_text_models_20261025.cjs'),B=require(root+'/scripts/repetition_structure_20261029.cjs'),TC=require(root+'/results/marathon18_late_resync_20261029/tc109.cjs'),K=require(root+'/results/marathon18_late_resync_20261029/encoders.cjs');
+const sha=x=>crypto.createHash('sha256').update(JSON.stringify(x)).digest('hex');
+function random(...x){return R.A.rng(crypto.createHash('sha256').update(JSON.stringify([341000000,...x])).digest().readUInt32LE(0));}
+const books=B.load();
+function table(b){let n=b.alphabet.length,u=Array(n).fill(0),m=Array.from({length:n},()=>Array(n).fill(0)),v=Array.from(b.text,x=>b.alphabet.indexOf(x));for(let i=0;i<v.length;i++){u[v[i]]++;m[v[i]][v[(i+1)%v.length]]++;}return {u,m};}
+function choose(c,r){let n=c.reduce((a,b)=>a+b,0),v=r.below(n);for(let i=0;i<c.length;i++){v-=c[i];if(v<0)return i;}throw Error('choice');}
+function packet(family,trial,bookIndex){let b=books[bookIndex],A=b.alphabet.length,t=table(b),r=random('source',family,trial),L=R.LENGTHS,P=R.PREFIX,pair=Array.from({length:9},()=>Array(9).fill(0)),z=0;for(let i=0;i<9;i++)for(let j=i+1;j<9;j++)pair[i][j]=pair[j][i]=P[z++];
+ function draw(n){if(family==='contiguous'){let start=r.below(b.text.length-n+1);return Array.from(b.text.slice(start,start+n),x=>b.alphabet.indexOf(x));}let a=[choose(t.u,r)];while(a.length<n){let row=family==='unigram'?t.u:t.m[a[a.length-1]];a.push(choose(row.some(x=>x)?row:t.u,r));}return a;}
+ let base=draw(Math.max(...L)),pt=L.map(n=>base.slice(0,n));for(let pos=0;pos<=24;pos++){let done=new Set();for(let i=0;i<9;i++)if(!done.has(i)){let parent=R.ids(9).filter(j=>j===i||pair[i][j]>=pos);parent.forEach(j=>done.add(j));let groups=[],seen=new Set();for(const j of parent)if(!seen.has(j)){let g=parent.filter(h=>h===j||pair[j][h]>pos);g.forEach(h=>seen.add(h));groups.push(g);}if(groups.length>1){let letters=R.sample(R.ids(A),groups.length,r);groups.forEach((g,k)=>{let tail=draw(Math.max(...g.map(j=>L[j]))-pos-1);for(const j of g){pt[j][pos]=letters[k];pt[j].splice(pos+1,L[j]-pos-1,...tail.slice(0,L[j]-pos-1));}});}}}
+ if(JSON.stringify(pt.flatMap((s,i)=>pt.slice(i+1).map(v=>R.lcp(s,v))))!==JSON.stringify(P))throw Error('tree');let key16=TC.makeKey({m:16,level:3,trial,c:.015673386},A),key8=K.key('RA12',key16,trial);return {trial,family,language:b.language,book:b.book,pt,key8,source_hash:sha(pt)};}
+if(process.argv[2]==='manifest'){console.log(JSON.stringify(books.map((b,i)=>({index:i,book:b.book,language:b.language,alphabet:b.alphabet,normalized_length:b.text.length,counts:table(b)}))));}else console.log(JSON.stringify(packet(process.argv[2],Number(process.argv[3]),Number(process.argv[4]))));
