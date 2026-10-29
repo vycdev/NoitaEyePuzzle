@@ -1,0 +1,448 @@
+{
+  "status": "PASS",
+  "legal_tiny_packets": 5,
+  "known_return_labels": 14,
+  "copy_spans": 2,
+  "all_four_copy_classes": true,
+  "BE3_overwrite_last_write": true,
+  "unequal_context_not_R2": true,
+  "chance_does_not_require_global_derangement": true,
+  "packets": [
+    {
+      "id": "known_R2",
+      "trial": 239000000,
+      "pt": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "key": {
+        "id": "TB3",
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "read": [
+          0,
+          1
+        ],
+        "actions": [
+          [
+            2,
+            3,
+            4,
+            5,
+            6,
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            4,
+            5,
+            6,
+            0,
+            1
+          ]
+        ],
+        "H": 0
+      },
+      "baseline_events": [],
+      "edits": [],
+      "S": [
+        [
+          0,
+          2,
+          4,
+          0,
+          1
+        ],
+        [
+          0,
+          3,
+          4,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "known_R3",
+      "trial": 239000000,
+      "pt": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "key": {
+        "id": "TB3",
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "read": [
+          0,
+          1
+        ],
+        "actions": [
+          [
+            2,
+            3,
+            4,
+            5,
+            6,
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            4,
+            5,
+            0,
+            6,
+            1
+          ]
+        ],
+        "H": 0
+      },
+      "baseline_events": [],
+      "edits": [],
+      "S": [
+        [
+          0,
+          2,
+          4,
+          0,
+          1
+        ],
+        [
+          0,
+          3,
+          4,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "known_chance",
+      "trial": 239000000,
+      "pt": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "key": {
+        "id": "TB3",
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "read": [
+          0,
+          1
+        ],
+        "actions": [
+          [
+            2,
+            3,
+            4,
+            5,
+            6,
+            0,
+            1
+          ],
+          [
+            3,
+            2,
+            4,
+            5,
+            6,
+            0,
+            1
+          ]
+        ],
+        "H": 0
+      },
+      "baseline_events": [],
+      "edits": [],
+      "S": [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "id": "known_copy",
+      "trial": 239000000,
+      "pt": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "key": {
+        "id": "TB3",
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "read": [
+          0,
+          1
+        ],
+        "actions": [
+          [
+            2,
+            3,
+            4,
+            5,
+            6,
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            4,
+            5,
+            6,
+            0,
+            1
+          ]
+        ],
+        "H": 0
+      },
+      "baseline_events": [
+        {
+          "body": 0,
+          "at": 2,
+          "source": 100,
+          "tokens": [
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "body": 1,
+          "at": 2,
+          "source": 100,
+          "tokens": [
+            1,
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "edits": [
+        {
+          "members": [
+            1
+          ],
+          "at": 4,
+          "L": 1,
+          "tokens": [
+            1
+          ]
+        }
+      ],
+      "S": [
+        [
+          0,
+          2,
+          5,
+          6,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          5,
+          6,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "known_misaligned",
+      "trial": 239000000,
+      "pt": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "key": {
+        "id": "TB3",
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "read": [
+          0,
+          1
+        ],
+        "actions": [
+          [
+            2,
+            3,
+            4,
+            5,
+            6,
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            4,
+            5,
+            6,
+            0,
+            1
+          ]
+        ],
+        "H": 0
+      },
+      "baseline_events": [
+        {
+          "body": 0,
+          "at": 2,
+          "source": 100,
+          "tokens": [
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "body": 1,
+          "at": 2,
+          "source": 102,
+          "tokens": [
+            1,
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "edits": [],
+      "S": [
+        [
+          0,
+          2,
+          5,
+          6,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          5,
+          6,
+          2,
+          3
+        ]
+      ]
+    }
+  ],
+  "preparation_corrections": [
+    "Before any TB3 class count or protocol seal, direct U/V composition corrected the R3 hand-output expectation; two expected R3 returns unchanged.",
+    "Added the fixture trial field and common leading token: historical S2 excludes divergence-zero pairs. No saved-data classification was regraded."
+  ]
+}

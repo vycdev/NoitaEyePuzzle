@@ -1,0 +1,106 @@
+{
+  "step": 239,
+  "namespace": 239000000,
+  "synthetic_only": true,
+  "one_worker": true,
+  "start_utc": "2026-10-29T18:05:57+00:00",
+  "cap_awake_seconds": 12600,
+  "scope": "Attribution of all 192 Step229 study packets and 192 alphabet-key controls; no Eye arrays or Marathon17 paths.",
+  "inputs": [
+    {
+      "path": "results/joint_corner_encoder_20261029/generated/pilot_packets.jsonl",
+      "bytes": 13965061,
+      "sha256": "f4fb699a9d12505996f98f6c992e2e0cecd49c1353d821a540289a30c78bedad"
+    },
+    {
+      "path": "results/joint_corner_encoder_20261029/generated/pilot_scores.jsonl",
+      "bytes": 1150190,
+      "sha256": "fc4530b21bf038a5e4b09cdb6ede47f28762aa9d9430e90ce889ca92bcb98a0c"
+    }
+  ],
+  "stage1_gate": {
+    "exact_partition": 384,
+    "exact_ciphertext_replay": 384,
+    "fixture": "Fourteen known positive-lag returns across five legal seven-site packets; all copy classes, BE3 overwrite and contexts."
+  },
+  "axis_a": {
+    "copied_aligned": "Both positions carry surviving motif destination provenance with the same (phrase, absolute source-token coordinate).",
+    "copied_misaligned": "Both copied, different source token.",
+    "one_copied": "Exactly one surviving motif destination.",
+    "background": "Neither has surviving motif destination provenance; includes inherited common natural background and BE3 edits."
+  },
+  "axis_b": {
+    "R2": "Deck and finite context identical before emission.",
+    "R3": "Not R2; equal readers and Delta fixes that reader.",
+    "chance": "Different readers; Delta maps reader_j to reader_i, so it does not fix reader_j. Other sites can be fixed; total fixed-site count is recorded."
+  },
+  "source_order": "Sequential copy events are last-write-wins; BE3 writes clear copied provenance even when the token coincides. BE3 flags and overwritten-copy flags remain explicit.",
+  "delta_convention": "D_i inverse composed with D_j; Delta prime=U_i inverse composed with Delta composed with U_j.",
+  "stats": {
+    "S2": "Every equality at lags1..32 after a strictly positive first divergence, all36 body pairs.",
+    "E8": "Historical Step229: count at lags1..8 divided by S2; NOT the last eighth.",
+    "last_eighth": "Separate descriptive count at lags29..32.",
+    "b": "83-N +166/N times all unordered equal-label token pairs after individual opening cuts. Within-body and shifted pairs included; classify relative states at their own token clocks.",
+    "interval": "Observed central95 ranks ceil(.025n),ceil(.975n); median two-middle average. Class means, not class medians, add to the total mean."
+  },
+  "TB3_rehearsal": {
+    "report": "TB3_REHEARSAL.json",
+    "sha256": "16c397eef2a555742d9db5be63d05c353f0ac0bb3c2b52d66bc5ad5622086259",
+    "new_fact": "TB3-S0 explicit copied-aligned R3 median0, background R3 median27.5; inherited background must not be relabelled as explicit copying."
+  },
+  "preregistered_direction": {
+    "dense_disturbance": "DP2 and GX have higher span-entry disturbed-site counts and lower fixed-site density than paired TB3.",
+    "copied_shortfall": "Test the proposed literal explanation: more than half of the mean TB3-minus-context S2 gap comes from copied-aligned R3; expect this directional claim to fail given the TB3-only rehearsal, but retain it as the requested falsifiable hypothesis.",
+    "mechanism": "Background R3, rather than exact merger, is expected to dominate the TB3 excess; inherited shared natural paths remain a separate background class.",
+    "tracking": "Within each mechanism/source, Spearman(entry disturbed count, span return fraction) should be negative when defined. Summarize all spans and zero-offset spans separately, with pair/trial dependence explicit; no iid p-values."
+  },
+  "stage3": {
+    "primary": "Motif-only support occupancy: at copied-aligned opportunities q=(83-disturbed_t)/83; every other eligible position q=1/83. Expected S2=sum q; predicted E8=sum(q for lag<=8)/sum q. Freeze without adjustable parameters after S0-only diagnostics.",
+    "secondary": "Predeclared explanatory extension only: for all same-letter positions, including inherited background, q=(83-disturbed_t)/83; for distinct letters q=disturbed_t/(83*82). It is a uniform-reader approximation, not the exact deterministic return indicator. Not a second chance to authorize Stage4.",
+    "training": "S0 study cells only. No S1 outcomes or null outcomes enter the law freeze.",
+    "primary_six_heldout": [
+      "TB3-S1",
+      "DP2-S1",
+      "GX-S1",
+      "TB3-S1-null",
+      "DP2-S1-null",
+      "GX-S1-null"
+    ],
+    "additional_heldout": [
+      "TB3-S0-null",
+      "DP2-S0-null",
+      "GX-S0-null"
+    ],
+    "success": "At least5/6 primary S2 medians within20% of observed AND predicted and observed TB3>GX>DP2 separately in the S1 study and S1 null triplets. Report all9 heldout cells and E8 errors.",
+    "conditioning": "This is a conditional state-trajectory forecast on already-saved synthetic keys/texts, not blind prediction or recovery. Outputs/classification will be held out from prediction aggregation by program order and a prediction seal; original aggregate S1 results were known in the task."
+  },
+  "stage4": {
+    "gate": "Only if primary Stage3 success; otherwise NOT_RUN binding law failure.",
+    "pilot": "8 fresh paired S0 groups at DP2 exchange-rate multipliers .5/1/2, new namespace239 seeds. Require predicted extreme-setting median difference above twice paired pilot standard error before32 fresh groups.",
+    "pre_registration": "If authorized, freeze predicted S2/E8/b medians and six-floor report code before fresh main draws; no Eye ranks or verdict."
+  },
+  "preservation": "No AGENTS growth, historical receipts unchanged. No forbidden input access, other-clone writes, external posts, game/login, system settings or other-process actions.",
+  "preparation_corrections": "Fixture hand-output arithmetic, positive-divergence framing, missing trial field and NumPy integer JSON export were corrected before this seal and before any DP2/GX class counts. Full study gate has not run.",
+  "code_pins": [
+    {
+      "path": "results/s2_provenance_attribution_20261029/common.py",
+      "bytes": 2845,
+      "sha256": "fff36eb3ef1e193b39ebe19b63e3b36829d6b1dc1f6842c15a99f3ff6d0deac7"
+    },
+    {
+      "path": "results/s2_provenance_attribution_20261029/attribution.py",
+      "bytes": 14351,
+      "sha256": "d9c5382ac2978de9debb9ad26e01766bf83b5158a3febff4dd44327e16a5314d"
+    },
+    {
+      "path": "results/joint_corner_encoder_20261029/physical.py",
+      "bytes": 778,
+      "sha256": "c3a04bbce91f4b2758625ee7672eb9c3b43639940495faffb4eb409ab35fe92e"
+    },
+    {
+      "path": "results/joint_corner_encoder_20261029/physical214.py",
+      "bytes": 3616,
+      "sha256": "2f57bc3ab008c504faabd5a0922de8ea20a069a16d13e9c98b0cf9a17c71c1f6"
+    }
+  ]
+}

@@ -1,0 +1,3481 @@
+{
+  "status": "PASS",
+  "study_packets": 192,
+  "matched_null_packets": 192,
+  "exact_S2_partitions": 384,
+  "physical_characters": 394368,
+  "byte_exact_ciphertext_replays": 384,
+  "independent_scatter_decodes": 384,
+  "all_b_pair_expansions": 384,
+  "fixtures": "FIXTURES.json",
+  "input_pins": [
+    {
+      "path": "results/joint_corner_encoder_20261029/generated/pilot_packets.jsonl",
+      "bytes": 13965061,
+      "sha256": "f4fb699a9d12505996f98f6c992e2e0cecd49c1353d821a540289a30c78bedad"
+    },
+    {
+      "path": "results/joint_corner_encoder_20261029/generated/pilot_scores.jsonl",
+      "bytes": 1150190,
+      "sha256": "fc4530b21bf038a5e4b09cdb6ede47f28762aa9d9430e90ce889ca92bcb98a0c"
+    }
+  ],
+  "receipts": [
+    {
+      "id": "TB3-S0",
+      "trial": 229000005,
+      "control": false,
+      "S2": 19,
+      "E8": 0.3157894736842105,
+      "b": 726.5821917808219,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000005,
+      "control": true,
+      "S2": 49,
+      "E8": 0.673469387755102,
+      "b": 889.3607305936073,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000005,
+      "control": false,
+      "S2": 17,
+      "E8": 0.23529411764705882,
+      "b": 174.57534246575347,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000005,
+      "control": true,
+      "S2": 26,
+      "E8": 0.5,
+      "b": 188.02968036529683,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000005,
+      "control": false,
+      "S2": 30,
+      "E8": 0.23333333333333334,
+      "b": 288.6529680365297,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000005,
+      "control": true,
+      "S2": 54,
+      "E8": 0.2962962962962963,
+      "b": 291.68493150684935,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000005,
+      "control": false,
+      "S2": 19,
+      "E8": 0.3157894736842105,
+      "b": 710.664383561644,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000005,
+      "control": true,
+      "S2": 50,
+      "E8": 0.66,
+      "b": 881.2123287671234,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000005,
+      "control": false,
+      "S2": 17,
+      "E8": 0.23529411764705882,
+      "b": 184.2397260273973,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000005,
+      "control": true,
+      "S2": 26,
+      "E8": 0.5,
+      "b": 208.68493150684935,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000005,
+      "control": false,
+      "S2": 30,
+      "E8": 0.23333333333333334,
+      "b": 329.77397260273983,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000005,
+      "control": true,
+      "S2": 54,
+      "E8": 0.2962962962962963,
+      "b": 284.4840182648402,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000000,
+      "control": false,
+      "S2": 55,
+      "E8": 0.36363636363636365,
+      "b": 85.32191780821915,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000000,
+      "control": true,
+      "S2": 29,
+      "E8": 0.3448275862068966,
+      "b": 91.76484018264841,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000000,
+      "control": false,
+      "S2": 14,
+      "E8": 0.21428571428571427,
+      "b": 137.6232876712329,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000000,
+      "control": true,
+      "S2": 31,
+      "E8": 0.1935483870967742,
+      "b": 123.03196347031962,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000000,
+      "control": false,
+      "S2": 16,
+      "E8": 0.5,
+      "b": 129.47488584474888,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000000,
+      "control": true,
+      "S2": 8,
+      "E8": 0.375,
+      "b": 89.30136986301375,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000000,
+      "control": false,
+      "S2": 57,
+      "E8": 0.3684210526315789,
+      "b": 83.99543378995429,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000000,
+      "control": true,
+      "S2": 25,
+      "E8": 0.36,
+      "b": 114.50456621004571,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000000,
+      "control": false,
+      "S2": 6,
+      "E8": 0.3333333333333333,
+      "b": 167.18493150684935,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000000,
+      "control": true,
+      "S2": 29,
+      "E8": 0.10344827586206896,
+      "b": 125.8744292237443,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000000,
+      "control": false,
+      "S2": 17,
+      "E8": 0.47058823529411764,
+      "b": 120.0,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000000,
+      "control": true,
+      "S2": 10,
+      "E8": 0.3,
+      "b": 68.26712328767121,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000006,
+      "control": false,
+      "S2": 54,
+      "E8": 0.5925925925925926,
+      "b": 529.6940639269405,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000006,
+      "control": true,
+      "S2": 35,
+      "E8": 0.45714285714285713,
+      "b": 340.0068493150684,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000006,
+      "control": false,
+      "S2": 15,
+      "E8": 0.2,
+      "b": 177.03881278538813,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000006,
+      "control": true,
+      "S2": 18,
+      "E8": 0.3888888888888889,
+      "b": 192.38812785388131,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000006,
+      "control": false,
+      "S2": 10,
+      "E8": 0.5,
+      "b": 275.0091324200914,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000006,
+      "control": true,
+      "S2": 31,
+      "E8": 0.4838709677419355,
+      "b": 225.17123287671234,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000006,
+      "control": false,
+      "S2": 52,
+      "E8": 0.6153846153846154,
+      "b": 555.2762557077626,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000006,
+      "control": true,
+      "S2": 37,
+      "E8": 0.4594594594594595,
+      "b": 360.0936073059361,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000006,
+      "control": false,
+      "S2": 16,
+      "E8": 0.1875,
+      "b": 195.79908675799084,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000006,
+      "control": true,
+      "S2": 18,
+      "E8": 0.3888888888888889,
+      "b": 190.1141552511416,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000006,
+      "control": false,
+      "S2": 8,
+      "E8": 0.625,
+      "b": 241.27853881278543,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000006,
+      "control": true,
+      "S2": 30,
+      "E8": 0.5,
+      "b": 251.8904109589041,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000001,
+      "control": false,
+      "S2": 27,
+      "E8": 0.18518518518518517,
+      "b": 283.5365296803652,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000001,
+      "control": true,
+      "S2": 35,
+      "E8": 0.2857142857142857,
+      "b": 302.1073059360731,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000001,
+      "control": false,
+      "S2": 14,
+      "E8": 0.5,
+      "b": 157.71004566210047,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000001,
+      "control": true,
+      "S2": 13,
+      "E8": 0.07692307692307693,
+      "b": 151.45662100456616,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000001,
+      "control": false,
+      "S2": 17,
+      "E8": 0.058823529411764705,
+      "b": 273.1141552511415,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000001,
+      "control": true,
+      "S2": 15,
+      "E8": 0.3333333333333333,
+      "b": 146.52968036529683,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000001,
+      "control": false,
+      "S2": 30,
+      "E8": 0.16666666666666666,
+      "b": 300.2123287671234,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000001,
+      "control": true,
+      "S2": 33,
+      "E8": 0.30303030303030304,
+      "b": 275.3881278538813,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000001,
+      "control": false,
+      "S2": 21,
+      "E8": 0.3333333333333333,
+      "b": 162.06849315068496,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000001,
+      "control": true,
+      "S2": 14,
+      "E8": 0.07142857142857142,
+      "b": 162.06849315068496,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000001,
+      "control": false,
+      "S2": 13,
+      "E8": 0.07692307692307693,
+      "b": 320.8675799086759,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000001,
+      "control": true,
+      "S2": 17,
+      "E8": 0.29411764705882354,
+      "b": 148.80365296803654,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000007,
+      "control": false,
+      "S2": 56,
+      "E8": 0.30357142857142855,
+      "b": 320.4885844748858,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000007,
+      "control": true,
+      "S2": 41,
+      "E8": 0.4146341463414634,
+      "b": 255.11187214611869,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000007,
+      "control": false,
+      "S2": 9,
+      "E8": 0.1111111111111111,
+      "b": 152.21461187214607,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000007,
+      "control": true,
+      "S2": 17,
+      "E8": 0.17647058823529413,
+      "b": 125.1164383561644,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000007,
+      "control": false,
+      "S2": 24,
+      "E8": 0.041666666666666664,
+      "b": 188.97716894977168,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000007,
+      "control": true,
+      "S2": 31,
+      "E8": 0.16129032258064516,
+      "b": 191.6301369863014,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000007,
+      "control": false,
+      "S2": 59,
+      "E8": 0.288135593220339,
+      "b": 304.7602739726028,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000007,
+      "control": true,
+      "S2": 31,
+      "E8": 0.5483870967741935,
+      "b": 220.2442922374429,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000007,
+      "control": false,
+      "S2": 9,
+      "E8": 0.1111111111111111,
+      "b": 141.60273972602738,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000007,
+      "control": true,
+      "S2": 16,
+      "E8": 0.1875,
+      "b": 152.40410958904113,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000007,
+      "control": false,
+      "S2": 20,
+      "E8": 0.05,
+      "b": 194.28310502283102,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000007,
+      "control": true,
+      "S2": 30,
+      "E8": 0.16666666666666666,
+      "b": 180.6392694063927,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000002,
+      "control": false,
+      "S2": 33,
+      "E8": 0.8484848484848485,
+      "b": 152.97260273972597,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000002,
+      "control": true,
+      "S2": 35,
+      "E8": 0.2,
+      "b": 135.34931506849318,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000002,
+      "control": false,
+      "S2": 16,
+      "E8": 0.375,
+      "b": 165.66894977168954,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000002,
+      "control": true,
+      "S2": 21,
+      "E8": 0.42857142857142855,
+      "b": 138.7602739726027,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000002,
+      "control": false,
+      "S2": 33,
+      "E8": 0.6666666666666666,
+      "b": 102.3767123287671,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000002,
+      "control": true,
+      "S2": 25,
+      "E8": 0.2,
+      "b": 163.58447488584477,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000002,
+      "control": false,
+      "S2": 32,
+      "E8": 0.875,
+      "b": 152.21461187214607,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000002,
+      "control": true,
+      "S2": 32,
+      "E8": 0.21875,
+      "b": 115.83105022831046,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000002,
+      "control": false,
+      "S2": 22,
+      "E8": 0.2727272727272727,
+      "b": 187.46118721461187,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000002,
+      "control": true,
+      "S2": 23,
+      "E8": 0.391304347826087,
+      "b": 146.90867579908672,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000002,
+      "control": false,
+      "S2": 34,
+      "E8": 0.6470588235294118,
+      "b": 115.26255707762562,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000002,
+      "control": true,
+      "S2": 23,
+      "E8": 0.21739130434782608,
+      "b": 172.11187214611869,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000014,
+      "control": false,
+      "S2": 30,
+      "E8": 0.5666666666666667,
+      "b": 144.2557077625571,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000014,
+      "control": true,
+      "S2": 47,
+      "E8": 0.7021276595744681,
+      "b": 128.90639269406392,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000014,
+      "control": false,
+      "S2": 20,
+      "E8": 0.6,
+      "b": 191.81963470319636,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000014,
+      "control": true,
+      "S2": 24,
+      "E8": 0.125,
+      "b": 206.03196347031962,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000014,
+      "control": false,
+      "S2": 19,
+      "E8": 0.47368421052631576,
+      "b": 112.60958904109589,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000014,
+      "control": true,
+      "S2": 52,
+      "E8": 0.4423076923076923,
+      "b": 200.15753424657532,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000014,
+      "control": false,
+      "S2": 30,
+      "E8": 0.5666666666666667,
+      "b": 109.76712328767121,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000014,
+      "control": true,
+      "S2": 47,
+      "E8": 0.7021276595744681,
+      "b": 119.81050228310505,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000014,
+      "control": false,
+      "S2": 20,
+      "E8": 0.6,
+      "b": 202.05251141552515,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000014,
+      "control": true,
+      "S2": 24,
+      "E8": 0.125,
+      "b": 210.20091324200916,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000014,
+      "control": false,
+      "S2": 19,
+      "E8": 0.47368421052631576,
+      "b": 115.07305936073055,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000014,
+      "control": true,
+      "S2": 52,
+      "E8": 0.4423076923076923,
+      "b": 188.59817351598178,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000003,
+      "control": false,
+      "S2": 34,
+      "E8": 0.29411764705882354,
+      "b": 84.94292237442926,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000003,
+      "control": true,
+      "S2": 26,
+      "E8": 0.7307692307692307,
+      "b": 102.56621004566205,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000003,
+      "control": false,
+      "S2": 22,
+      "E8": 0.6363636363636364,
+      "b": 144.06621004566205,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000003,
+      "control": true,
+      "S2": 20,
+      "E8": 0.55,
+      "b": 149.3721461187215,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000003,
+      "control": false,
+      "S2": 9,
+      "E8": 0.5555555555555556,
+      "b": 87.97488584474888,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000003,
+      "control": true,
+      "S2": 29,
+      "E8": 0.6206896551724138,
+      "b": 111.85159817351598,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000003,
+      "control": false,
+      "S2": 26,
+      "E8": 0.38461538461538464,
+      "b": 69.40410958904113,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000003,
+      "control": true,
+      "S2": 24,
+      "E8": 0.7916666666666666,
+      "b": 98.39726027397262,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000003,
+      "control": false,
+      "S2": 24,
+      "E8": 0.5833333333333334,
+      "b": 130.2328767123288,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000003,
+      "control": true,
+      "S2": 21,
+      "E8": 0.5238095238095238,
+      "b": 157.52054794520552,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000003,
+      "control": false,
+      "S2": 9,
+      "E8": 0.6666666666666666,
+      "b": 97.2602739726027,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000003,
+      "control": true,
+      "S2": 32,
+      "E8": 0.5625,
+      "b": 95.55479452054794,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000015,
+      "control": false,
+      "S2": 53,
+      "E8": 0.8113207547169812,
+      "b": 113.93607305936075,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000015,
+      "control": true,
+      "S2": 48,
+      "E8": 0.7916666666666666,
+      "b": 94.41780821917803,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000015,
+      "control": false,
+      "S2": 30,
+      "E8": 0.13333333333333333,
+      "b": 293.0114155251142,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000015,
+      "control": true,
+      "S2": 11,
+      "E8": 0.5454545454545454,
+      "b": 161.31050228310505,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000015,
+      "control": false,
+      "S2": 24,
+      "E8": 0.5,
+      "b": 119.43150684931504,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000015,
+      "control": true,
+      "S2": 5,
+      "E8": 0.0,
+      "b": 160.55251141552515,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000015,
+      "control": false,
+      "S2": 53,
+      "E8": 0.8113207547169812,
+      "b": 130.9908675799087,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000015,
+      "control": true,
+      "S2": 48,
+      "E8": 0.7916666666666666,
+      "b": 94.60730593607309,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000015,
+      "control": false,
+      "S2": 30,
+      "E8": 0.13333333333333333,
+      "b": 268.56621004566205,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000015,
+      "control": true,
+      "S2": 11,
+      "E8": 0.5454545454545454,
+      "b": 153.54109589041093,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000015,
+      "control": false,
+      "S2": 24,
+      "E8": 0.5,
+      "b": 128.52739726027403,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000015,
+      "control": true,
+      "S2": 5,
+      "E8": 0.0,
+      "b": 116.21004566210047,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000004,
+      "control": false,
+      "S2": 37,
+      "E8": 0.5135135135135135,
+      "b": 139.1392694063927,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000004,
+      "control": true,
+      "S2": 34,
+      "E8": 0.7647058823529411,
+      "b": 103.32420091324195,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000004,
+      "control": false,
+      "S2": 20,
+      "E8": 0.2,
+      "b": 159.03652968036533,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000004,
+      "control": true,
+      "S2": 25,
+      "E8": 0.32,
+      "b": 133.83333333333337,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000004,
+      "control": false,
+      "S2": 8,
+      "E8": 0.25,
+      "b": 138.0022831050228,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000004,
+      "control": true,
+      "S2": 32,
+      "E8": 0.25,
+      "b": 126.82191780821915,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000004,
+      "control": false,
+      "S2": 36,
+      "E8": 0.5277777777777778,
+      "b": 135.72831050228308,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000004,
+      "control": true,
+      "S2": 33,
+      "E8": 0.7878787878787878,
+      "b": 116.21004566210047,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000004,
+      "control": false,
+      "S2": 19,
+      "E8": 0.21052631578947367,
+      "b": 166.9954337899543,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000004,
+      "control": true,
+      "S2": 25,
+      "E8": 0.32,
+      "b": 149.94063926940635,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000004,
+      "control": false,
+      "S2": 7,
+      "E8": 0.2857142857142857,
+      "b": 125.1164383561644,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000004,
+      "control": true,
+      "S2": 28,
+      "E8": 0.2857142857142857,
+      "b": 106.16666666666663,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000016,
+      "control": false,
+      "S2": 45,
+      "E8": 0.35555555555555557,
+      "b": 163.20547945205476,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000016,
+      "control": true,
+      "S2": 51,
+      "E8": 0.6862745098039216,
+      "b": 203.37899543379,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000016,
+      "control": false,
+      "S2": 30,
+      "E8": 0.4666666666666667,
+      "b": 193.52511415525112,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000016,
+      "control": true,
+      "S2": 8,
+      "E8": 0.0,
+      "b": 190.8721461187215,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000016,
+      "control": false,
+      "S2": 20,
+      "E8": 0.35,
+      "b": 165.8584474885845,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000016,
+      "control": true,
+      "S2": 35,
+      "E8": 0.5428571428571428,
+      "b": 139.70776255707767,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000016,
+      "control": false,
+      "S2": 43,
+      "E8": 0.37209302325581395,
+      "b": 152.97260273972597,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000016,
+      "control": true,
+      "S2": 53,
+      "E8": 0.660377358490566,
+      "b": 216.07534246575347,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000016,
+      "control": false,
+      "S2": 27,
+      "E8": 0.5185185185185185,
+      "b": 205.84246575342468,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000016,
+      "control": true,
+      "S2": 8,
+      "E8": 0.0,
+      "b": 156.57305936073055,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000016,
+      "control": false,
+      "S2": 20,
+      "E8": 0.35,
+      "b": 190.68264840182644,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000016,
+      "control": true,
+      "S2": 34,
+      "E8": 0.5588235294117647,
+      "b": 145.3926940639269,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000008,
+      "control": false,
+      "S2": 46,
+      "E8": 0.391304347826087,
+      "b": 412.20547945205476,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000008,
+      "control": true,
+      "S2": 38,
+      "E8": 0.4473684210526316,
+      "b": 601.3242009132421,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000008,
+      "control": false,
+      "S2": 23,
+      "E8": 0.391304347826087,
+      "b": 141.60273972602738,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000008,
+      "control": true,
+      "S2": 19,
+      "E8": 0.15789473684210525,
+      "b": 189.7351598173516,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000008,
+      "control": false,
+      "S2": 13,
+      "E8": 0.0,
+      "b": 235.78310502283102,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000008,
+      "control": true,
+      "S2": 42,
+      "E8": 0.11904761904761904,
+      "b": 247.72146118721457,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000008,
+      "control": false,
+      "S2": 45,
+      "E8": 0.35555555555555557,
+      "b": 418.269406392694,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000008,
+      "control": true,
+      "S2": 43,
+      "E8": 0.4418604651162791,
+      "b": 587.6803652968038,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000008,
+      "control": false,
+      "S2": 19,
+      "E8": 0.3684210526315789,
+      "b": 161.87899543379,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000008,
+      "control": true,
+      "S2": 16,
+      "E8": 0.1875,
+      "b": 153.35159817351598,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000008,
+      "control": false,
+      "S2": 12,
+      "E8": 0.0,
+      "b": 221.57077625570776,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000008,
+      "control": true,
+      "S2": 33,
+      "E8": 0.09090909090909091,
+      "b": 247.53196347031962,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000023,
+      "control": false,
+      "S2": 38,
+      "E8": 0.5789473684210527,
+      "b": 539.5479452054794,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000023,
+      "control": true,
+      "S2": 25,
+      "E8": 0.16,
+      "b": 218.34931506849318,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000023,
+      "control": false,
+      "S2": 11,
+      "E8": 0.09090909090909091,
+      "b": 123.60045662100458,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000023,
+      "control": true,
+      "S2": 25,
+      "E8": 0.12,
+      "b": 180.6392694063927,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000023,
+      "control": false,
+      "S2": 16,
+      "E8": 0.375,
+      "b": 264.9657534246576,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000023,
+      "control": true,
+      "S2": 32,
+      "E8": 0.125,
+      "b": 249.9954337899544,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000023,
+      "control": false,
+      "S2": 44,
+      "E8": 0.5,
+      "b": 593.933789954338,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000023,
+      "control": true,
+      "S2": 24,
+      "E8": 0.16666666666666666,
+      "b": 220.43378995433795,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000023,
+      "control": false,
+      "S2": 10,
+      "E8": 0.1,
+      "b": 129.28538812785393,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000023,
+      "control": true,
+      "S2": 26,
+      "E8": 0.11538461538461539,
+      "b": 199.58904109589037,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000023,
+      "control": false,
+      "S2": 21,
+      "E8": 0.2857142857142857,
+      "b": 224.79223744292233,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000023,
+      "control": true,
+      "S2": 28,
+      "E8": 0.14285714285714285,
+      "b": 241.08904109589048,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000009,
+      "control": false,
+      "S2": 45,
+      "E8": 0.5333333333333333,
+      "b": 328.6369863013699,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000009,
+      "control": true,
+      "S2": 74,
+      "E8": 0.5135135135135135,
+      "b": 491.79452054794524,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000009,
+      "control": false,
+      "S2": 13,
+      "E8": 0.3076923076923077,
+      "b": 142.7397260273973,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000009,
+      "control": true,
+      "S2": 21,
+      "E8": 0.42857142857142855,
+      "b": 132.1278538812785,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000009,
+      "control": false,
+      "S2": 26,
+      "E8": 0.46153846153846156,
+      "b": 238.6255707762557,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000009,
+      "control": true,
+      "S2": 32,
+      "E8": 0.25,
+      "b": 279.7465753424658,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000009,
+      "control": false,
+      "S2": 44,
+      "E8": 0.5681818181818182,
+      "b": 372.60045662100447,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000009,
+      "control": true,
+      "S2": 72,
+      "E8": 0.5138888888888888,
+      "b": 488.7625570776256,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000009,
+      "control": false,
+      "S2": 16,
+      "E8": 0.25,
+      "b": 152.78310502283102,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000009,
+      "control": true,
+      "S2": 19,
+      "E8": 0.47368421052631576,
+      "b": 169.45890410958907,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000009,
+      "control": false,
+      "S2": 26,
+      "E8": 0.46153846153846156,
+      "b": 210.95890410958907,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000009,
+      "control": true,
+      "S2": 29,
+      "E8": 0.27586206896551724,
+      "b": 234.2671232876712,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000024,
+      "control": false,
+      "S2": 84,
+      "E8": 0.6309523809523809,
+      "b": 271.4086757990867,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000024,
+      "control": true,
+      "S2": 71,
+      "E8": 0.5070422535211268,
+      "b": 306.8447488584475,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000024,
+      "control": false,
+      "S2": 14,
+      "E8": 0.21428571428571427,
+      "b": 176.47031963470317,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000024,
+      "control": true,
+      "S2": 19,
+      "E8": 0.47368421052631576,
+      "b": 108.63013698630141,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000024,
+      "control": false,
+      "S2": 29,
+      "E8": 0.41379310344827586,
+      "b": 225.55022831050223,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000024,
+      "control": true,
+      "S2": 18,
+      "E8": 0.3888888888888889,
+      "b": 181.39726027397262,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000024,
+      "control": false,
+      "S2": 82,
+      "E8": 0.6463414634146342,
+      "b": 271.0296803652968,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000024,
+      "control": true,
+      "S2": 66,
+      "E8": 0.5454545454545454,
+      "b": 232.56164383561645,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000024,
+      "control": false,
+      "S2": 16,
+      "E8": 0.1875,
+      "b": 148.80365296803654,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000024,
+      "control": true,
+      "S2": 19,
+      "E8": 0.47368421052631576,
+      "b": 101.42922374429224,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000024,
+      "control": false,
+      "S2": 27,
+      "E8": 0.4444444444444444,
+      "b": 206.22146118721457,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000024,
+      "control": true,
+      "S2": 18,
+      "E8": 0.3888888888888889,
+      "b": 137.2442922374429,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000010,
+      "control": false,
+      "S2": 27,
+      "E8": 0.25925925925925924,
+      "b": 303.05479452054806,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000010,
+      "control": true,
+      "S2": 42,
+      "E8": 0.16666666666666666,
+      "b": 322.3835616438357,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000010,
+      "control": false,
+      "S2": 15,
+      "E8": 0.06666666666666667,
+      "b": 125.30593607305934,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000010,
+      "control": true,
+      "S2": 17,
+      "E8": 0.0,
+      "b": 128.14840182648402,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000010,
+      "control": false,
+      "S2": 16,
+      "E8": 0.5,
+      "b": 199.77853881278543,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000010,
+      "control": true,
+      "S2": 22,
+      "E8": 0.22727272727272727,
+      "b": 228.77168949771692,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000010,
+      "control": false,
+      "S2": 26,
+      "E8": 0.2692307692307692,
+      "b": 309.30821917808225,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000010,
+      "control": true,
+      "S2": 39,
+      "E8": 0.1794871794871795,
+      "b": 316.69863013698637,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000010,
+      "control": false,
+      "S2": 16,
+      "E8": 0.0625,
+      "b": 145.77168949771692,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000010,
+      "control": true,
+      "S2": 16,
+      "E8": 0.0,
+      "b": 134.21232876712327,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000010,
+      "control": false,
+      "S2": 17,
+      "E8": 0.47058823529411764,
+      "b": 213.61187214611869,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000010,
+      "control": true,
+      "S2": 22,
+      "E8": 0.22727272727272727,
+      "b": 213.9908675799087,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000025,
+      "control": false,
+      "S2": 27,
+      "E8": 0.25925925925925924,
+      "b": 605.6826484018266,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000025,
+      "control": true,
+      "S2": 37,
+      "E8": 0.2972972972972973,
+      "b": 516.8082191780823,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000025,
+      "control": false,
+      "S2": 14,
+      "E8": 0.2857142857142857,
+      "b": 142.7397260273973,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000025,
+      "control": true,
+      "S2": 16,
+      "E8": 0.3125,
+      "b": 187.08219178082197,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000025,
+      "control": false,
+      "S2": 18,
+      "E8": 0.4444444444444444,
+      "b": 221.3812785388128,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000025,
+      "control": true,
+      "S2": 32,
+      "E8": 0.34375,
+      "b": 238.05707762557086,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000025,
+      "control": false,
+      "S2": 28,
+      "E8": 0.25,
+      "b": 579.3424657534247,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000025,
+      "control": true,
+      "S2": 38,
+      "E8": 0.2894736842105263,
+      "b": 527.6095890410959,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000025,
+      "control": false,
+      "S2": 15,
+      "E8": 0.26666666666666666,
+      "b": 112.9885844748859,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000025,
+      "control": true,
+      "S2": 16,
+      "E8": 0.3125,
+      "b": 163.96347031963467,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000025,
+      "control": false,
+      "S2": 19,
+      "E8": 0.42105263157894735,
+      "b": 226.68721461187215,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000025,
+      "control": true,
+      "S2": 30,
+      "E8": 0.36666666666666664,
+      "b": 239.0045662100456,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000011,
+      "control": false,
+      "S2": 24,
+      "E8": 0.3333333333333333,
+      "b": 323.89954337899553,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000011,
+      "control": true,
+      "S2": 22,
+      "E8": 0.3181818181818182,
+      "b": 211.33789954337897,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000011,
+      "control": false,
+      "S2": 17,
+      "E8": 0.23529411764705882,
+      "b": 151.45662100456616,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000011,
+      "control": true,
+      "S2": 26,
+      "E8": 0.38461538461538464,
+      "b": 139.5182648401826,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000011,
+      "control": false,
+      "S2": 8,
+      "E8": 0.375,
+      "b": 168.8904109589041,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000011,
+      "control": true,
+      "S2": 16,
+      "E8": 0.0625,
+      "b": 160.93150684931504,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000011,
+      "control": false,
+      "S2": 19,
+      "E8": 0.21052631578947367,
+      "b": 331.66894977168954,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000011,
+      "control": true,
+      "S2": 25,
+      "E8": 0.4,
+      "b": 221.3812785388128,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000011,
+      "control": false,
+      "S2": 23,
+      "E8": 0.21739130434782608,
+      "b": 135.34931506849318,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000011,
+      "control": true,
+      "S2": 28,
+      "E8": 0.5714285714285714,
+      "b": 146.15068493150682,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000011,
+      "control": false,
+      "S2": 12,
+      "E8": 0.25,
+      "b": 176.09132420091328,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000011,
+      "control": true,
+      "S2": 20,
+      "E8": 0.05,
+      "b": 131.3698630136986,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000032,
+      "control": false,
+      "S2": 43,
+      "E8": 0.6976744186046512,
+      "b": 137.2442922374429,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000032,
+      "control": true,
+      "S2": 30,
+      "E8": 0.7,
+      "b": 77.7420091324201,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000032,
+      "control": false,
+      "S2": 12,
+      "E8": 0.25,
+      "b": 184.05022831050223,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000032,
+      "control": true,
+      "S2": 18,
+      "E8": 0.3333333333333333,
+      "b": 146.52968036529683,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000032,
+      "control": false,
+      "S2": 18,
+      "E8": 0.4444444444444444,
+      "b": 110.90410958904113,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000032,
+      "control": true,
+      "S2": 27,
+      "E8": 0.6666666666666666,
+      "b": 105.02968036529683,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000032,
+      "control": false,
+      "S2": 43,
+      "E8": 0.6976744186046512,
+      "b": 129.66438356164383,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000032,
+      "control": true,
+      "S2": 30,
+      "E8": 0.7,
+      "b": 76.22602739726028,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000032,
+      "control": false,
+      "S2": 12,
+      "E8": 0.25,
+      "b": 179.31278538812785,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000032,
+      "control": true,
+      "S2": 17,
+      "E8": 0.35294117647058826,
+      "b": 158.84703196347027,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000032,
+      "control": false,
+      "S2": 19,
+      "E8": 0.42105263157894735,
+      "b": 105.02968036529683,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000032,
+      "control": true,
+      "S2": 27,
+      "E8": 0.6666666666666666,
+      "b": 122.84246575342468,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000012,
+      "control": false,
+      "S2": 47,
+      "E8": 0.3617021276595745,
+      "b": 324.8470319634703,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000012,
+      "control": true,
+      "S2": 26,
+      "E8": 0.5769230769230769,
+      "b": 334.5114155251142,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000012,
+      "control": false,
+      "S2": 38,
+      "E8": 0.5526315789473685,
+      "b": 191.81963470319636,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000012,
+      "control": true,
+      "S2": 11,
+      "E8": 0.18181818181818182,
+      "b": 135.72831050228308,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000012,
+      "control": false,
+      "S2": 36,
+      "E8": 0.2222222222222222,
+      "b": 215.5068493150685,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000012,
+      "control": true,
+      "S2": 19,
+      "E8": 0.21052631578947367,
+      "b": 184.9977168949772,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000012,
+      "control": false,
+      "S2": 47,
+      "E8": 0.3404255319148936,
+      "b": 296.9908675799086,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000012,
+      "control": true,
+      "S2": 22,
+      "E8": 0.5454545454545454,
+      "b": 349.8607305936073,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000012,
+      "control": false,
+      "S2": 36,
+      "E8": 0.5555555555555556,
+      "b": 171.92237442922374,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000012,
+      "control": true,
+      "S2": 11,
+      "E8": 0.18181818181818182,
+      "b": 142.55022831050223,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000012,
+      "control": false,
+      "S2": 34,
+      "E8": 0.23529411764705882,
+      "b": 189.3561643835617,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000012,
+      "control": true,
+      "S2": 19,
+      "E8": 0.2631578947368421,
+      "b": 190.30365296803654,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000033,
+      "control": false,
+      "S2": 32,
+      "E8": 0.25,
+      "b": 656.2785388127854,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000033,
+      "control": true,
+      "S2": 21,
+      "E8": 0.19047619047619047,
+      "b": 400.2671232876712,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000033,
+      "control": false,
+      "S2": 16,
+      "E8": 0.25,
+      "b": 197.69406392694066,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000033,
+      "control": true,
+      "S2": 10,
+      "E8": 0.2,
+      "b": 182.15525114155253,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000033,
+      "control": false,
+      "S2": 22,
+      "E8": 0.045454545454545456,
+      "b": 240.33105022831046,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000033,
+      "control": true,
+      "S2": 24,
+      "E8": 0.5416666666666666,
+      "b": 249.42694063926933,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000033,
+      "control": false,
+      "S2": 36,
+      "E8": 0.25,
+      "b": 674.4703196347032,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000033,
+      "control": true,
+      "S2": 25,
+      "E8": 0.16,
+      "b": 342.4703196347032,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000033,
+      "control": false,
+      "S2": 16,
+      "E8": 0.3125,
+      "b": 199.02054794520552,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000033,
+      "control": true,
+      "S2": 13,
+      "E8": 0.15384615384615385,
+      "b": 172.30136986301375,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000033,
+      "control": false,
+      "S2": 23,
+      "E8": 0.043478260869565216,
+      "b": 249.42694063926933,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000033,
+      "control": true,
+      "S2": 24,
+      "E8": 0.5416666666666666,
+      "b": 251.8904109589041,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000013,
+      "control": false,
+      "S2": 54,
+      "E8": 0.5740740740740741,
+      "b": 261.744292237443,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000013,
+      "control": true,
+      "S2": 45,
+      "E8": 0.28888888888888886,
+      "b": 283.72602739726017,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000013,
+      "control": false,
+      "S2": 22,
+      "E8": 0.7272727272727273,
+      "b": 158.65753424657532,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000013,
+      "control": true,
+      "S2": 12,
+      "E8": 0.3333333333333333,
+      "b": 138.57077625570776,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000013,
+      "control": false,
+      "S2": 28,
+      "E8": 0.14285714285714285,
+      "b": 261.3652968036529,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000013,
+      "control": true,
+      "S2": 16,
+      "E8": 0.5,
+      "b": 207.16894977168954,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000013,
+      "control": false,
+      "S2": 51,
+      "E8": 0.6078431372549019,
+      "b": 263.44977168949777,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000013,
+      "control": true,
+      "S2": 45,
+      "E8": 0.28888888888888886,
+      "b": 265.1552511415525,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000013,
+      "control": false,
+      "S2": 22,
+      "E8": 0.7272727272727273,
+      "b": 170.59589041095887,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000013,
+      "control": true,
+      "S2": 12,
+      "E8": 0.3333333333333333,
+      "b": 186.134703196347,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000013,
+      "control": false,
+      "S2": 27,
+      "E8": 0.14814814814814814,
+      "b": 210.95890410958907,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000013,
+      "control": true,
+      "S2": 17,
+      "E8": 0.47058823529411764,
+      "b": 203.18949771689495,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000034,
+      "control": false,
+      "S2": 39,
+      "E8": 0.20512820512820512,
+      "b": 496.1529680365297,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000034,
+      "control": true,
+      "S2": 32,
+      "E8": 0.5,
+      "b": 730.3721461187215,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000034,
+      "control": false,
+      "S2": 15,
+      "E8": 0.13333333333333333,
+      "b": 138.57077625570776,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000034,
+      "control": true,
+      "S2": 10,
+      "E8": 0.5,
+      "b": 158.46803652968038,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000034,
+      "control": false,
+      "S2": 12,
+      "E8": 0.25,
+      "b": 195.79908675799084,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000034,
+      "control": true,
+      "S2": 29,
+      "E8": 0.13793103448275862,
+      "b": 259.0913242009133,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000034,
+      "control": false,
+      "S2": 32,
+      "E8": 0.21875,
+      "b": 519.6506849315069,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000034,
+      "control": true,
+      "S2": 34,
+      "E8": 0.4117647058823529,
+      "b": 729.0456621004566,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000034,
+      "control": false,
+      "S2": 17,
+      "E8": 0.058823529411764705,
+      "b": 157.1415525114155,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000034,
+      "control": true,
+      "S2": 13,
+      "E8": 0.46153846153846156,
+      "b": 144.634703196347,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000034,
+      "control": false,
+      "S2": 8,
+      "E8": 0.375,
+      "b": 229.15068493150682,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000034,
+      "control": true,
+      "S2": 36,
+      "E8": 0.1388888888888889,
+      "b": 262.69178082191775,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000017,
+      "control": false,
+      "S2": 32,
+      "E8": 0.5,
+      "b": 435.32420091324207,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000017,
+      "control": true,
+      "S2": 41,
+      "E8": 0.5609756097560976,
+      "b": 358.57762557077626,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000017,
+      "control": false,
+      "S2": 33,
+      "E8": 0.06060606060606061,
+      "b": 143.1187214611872,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000017,
+      "control": true,
+      "S2": 12,
+      "E8": 0.08333333333333333,
+      "b": 189.54566210045664,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000017,
+      "control": false,
+      "S2": 18,
+      "E8": 0.2222222222222222,
+      "b": 270.65068493150693,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000017,
+      "control": true,
+      "S2": 43,
+      "E8": 0.5813953488372093,
+      "b": 252.83789954337908,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000017,
+      "control": false,
+      "S2": 29,
+      "E8": 0.5517241379310345,
+      "b": 387.7602739726028,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000017,
+      "control": true,
+      "S2": 41,
+      "E8": 0.5609756097560976,
+      "b": 362.55707762557086,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000017,
+      "control": false,
+      "S2": 35,
+      "E8": 0.05714285714285714,
+      "b": 152.40410958904113,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000017,
+      "control": true,
+      "S2": 20,
+      "E8": 0.05,
+      "b": 167.3744292237443,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000017,
+      "control": false,
+      "S2": 19,
+      "E8": 0.21052631578947367,
+      "b": 251.8904109589041,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000017,
+      "control": true,
+      "S2": 46,
+      "E8": 0.5434782608695652,
+      "b": 285.43150684931516,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000041,
+      "control": false,
+      "S2": 31,
+      "E8": 0.6451612903225806,
+      "b": 493.1210045662101,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000041,
+      "control": true,
+      "S2": 48,
+      "E8": 0.5625,
+      "b": 384.538812785388,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000041,
+      "control": false,
+      "S2": 12,
+      "E8": 0.0,
+      "b": 167.56392694063925,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000041,
+      "control": true,
+      "S2": 18,
+      "E8": 0.1111111111111111,
+      "b": 157.1415525114155,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000041,
+      "control": false,
+      "S2": 20,
+      "E8": 0.55,
+      "b": 256.05936073059365,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000041,
+      "control": true,
+      "S2": 28,
+      "E8": 0.42857142857142855,
+      "b": 254.7328767123288,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000041,
+      "control": false,
+      "S2": 32,
+      "E8": 0.625,
+      "b": 475.8767123287671,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000041,
+      "control": true,
+      "S2": 49,
+      "E8": 0.5510204081632653,
+      "b": 367.4840182648402,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000041,
+      "control": false,
+      "S2": 14,
+      "E8": 0.0,
+      "b": 157.89954337899542,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000041,
+      "control": true,
+      "S2": 23,
+      "E8": 0.08695652173913043,
+      "b": 184.80821917808214,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000041,
+      "control": false,
+      "S2": 19,
+      "E8": 0.5789473684210527,
+      "b": 283.72602739726017,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000041,
+      "control": true,
+      "S2": 27,
+      "E8": 0.4444444444444444,
+      "b": 238.05707762557086,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000018,
+      "control": false,
+      "S2": 18,
+      "E8": 0.5,
+      "b": 93.65981735159812,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000018,
+      "control": true,
+      "S2": 21,
+      "E8": 0.5714285714285714,
+      "b": 102.18721461187215,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000018,
+      "control": false,
+      "S2": 12,
+      "E8": 0.08333333333333333,
+      "b": 162.44748858447485,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000018,
+      "control": true,
+      "S2": 10,
+      "E8": 0.3,
+      "b": 156.3835616438356,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000018,
+      "control": false,
+      "S2": 21,
+      "E8": 0.0,
+      "b": 101.42922374429224,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000018,
+      "control": true,
+      "S2": 23,
+      "E8": 0.21739130434782608,
+      "b": 85.89041095890411,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000018,
+      "control": false,
+      "S2": 18,
+      "E8": 0.5,
+      "b": 94.98630136986299,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000018,
+      "control": true,
+      "S2": 21,
+      "E8": 0.5714285714285714,
+      "b": 119.62100456620999,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000018,
+      "control": false,
+      "S2": 11,
+      "E8": 0.09090909090909091,
+      "b": 189.7351598173516,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000018,
+      "control": true,
+      "S2": 10,
+      "E8": 0.3,
+      "b": 163.0159817351598,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000018,
+      "control": false,
+      "S2": 21,
+      "E8": 0.0,
+      "b": 90.6278538812785,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000018,
+      "control": true,
+      "S2": 23,
+      "E8": 0.21739130434782608,
+      "b": 85.5114155251141,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000042,
+      "control": false,
+      "S2": 48,
+      "E8": 0.4583333333333333,
+      "b": 106.73515981735159,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000042,
+      "control": true,
+      "S2": 35,
+      "E8": 0.4,
+      "b": 105.78767123287673,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000042,
+      "control": false,
+      "S2": 37,
+      "E8": 0.2972972972972973,
+      "b": 136.865296803653,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000042,
+      "control": true,
+      "S2": 23,
+      "E8": 0.17391304347826086,
+      "b": 140.84474885844747,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000042,
+      "control": false,
+      "S2": 18,
+      "E8": 0.2222222222222222,
+      "b": 122.08447488584477,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000042,
+      "control": true,
+      "S2": 13,
+      "E8": 0.38461538461538464,
+      "b": 165.10045662100458,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000042,
+      "control": false,
+      "S2": 42,
+      "E8": 0.5,
+      "b": 101.2397260273973,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000042,
+      "control": true,
+      "S2": 32,
+      "E8": 0.40625,
+      "b": 83.80593607305934,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000042,
+      "control": false,
+      "S2": 43,
+      "E8": 0.2558139534883721,
+      "b": 107.1141552511416,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000042,
+      "control": true,
+      "S2": 21,
+      "E8": 0.19047619047619047,
+      "b": 183.8607305936073,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000042,
+      "control": false,
+      "S2": 17,
+      "E8": 0.29411764705882354,
+      "b": 95.365296803653,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000042,
+      "control": true,
+      "S2": 17,
+      "E8": 0.29411764705882354,
+      "b": 130.42237442922374,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000019,
+      "control": false,
+      "S2": 48,
+      "E8": 0.4583333333333333,
+      "b": 167.56392694063925,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000019,
+      "control": true,
+      "S2": 33,
+      "E8": 0.2727272727272727,
+      "b": 123.41095890410963,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000019,
+      "control": false,
+      "S2": 20,
+      "E8": 0.0,
+      "b": 112.9885844748859,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000019,
+      "control": true,
+      "S2": 15,
+      "E8": 0.2,
+      "b": 149.3721461187215,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000019,
+      "control": false,
+      "S2": 11,
+      "E8": 0.18181818181818182,
+      "b": 154.67808219178085,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000019,
+      "control": true,
+      "S2": 17,
+      "E8": 0.29411764705882354,
+      "b": 131.93835616438355,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000019,
+      "control": false,
+      "S2": 46,
+      "E8": 0.4782608695652174,
+      "b": 169.45890410958907,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000019,
+      "control": true,
+      "S2": 33,
+      "E8": 0.2727272727272727,
+      "b": 115.07305936073055,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000019,
+      "control": false,
+      "S2": 19,
+      "E8": 0.0,
+      "b": 97.44977168949777,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000019,
+      "control": true,
+      "S2": 18,
+      "E8": 0.16666666666666666,
+      "b": 179.31278538812785,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000019,
+      "control": false,
+      "S2": 10,
+      "E8": 0.2,
+      "b": 155.81506849315065,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000019,
+      "control": true,
+      "S2": 15,
+      "E8": 0.3333333333333333,
+      "b": 146.52968036529683,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000043,
+      "control": false,
+      "S2": 13,
+      "E8": 0.46153846153846156,
+      "b": 156.0045662100457,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000043,
+      "control": true,
+      "S2": 53,
+      "E8": 0.5660377358490566,
+      "b": 180.07077625570776,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000043,
+      "control": false,
+      "S2": 17,
+      "E8": 0.0,
+      "b": 152.02511415525112,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000043,
+      "control": true,
+      "S2": 10,
+      "E8": 0.2,
+      "b": 157.52054794520552,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000043,
+      "control": false,
+      "S2": 16,
+      "E8": 0.3125,
+      "b": 169.07990867579906,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000043,
+      "control": true,
+      "S2": 38,
+      "E8": 0.21052631578947367,
+      "b": 188.97716894977168,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000043,
+      "control": false,
+      "S2": 18,
+      "E8": 0.5,
+      "b": 162.2579908675799,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000043,
+      "control": true,
+      "S2": 48,
+      "E8": 0.625,
+      "b": 157.52054794520552,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000043,
+      "control": false,
+      "S2": 14,
+      "E8": 0.0,
+      "b": 208.1164383561644,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000043,
+      "control": true,
+      "S2": 12,
+      "E8": 0.16666666666666666,
+      "b": 191.81963470319636,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000043,
+      "control": false,
+      "S2": 20,
+      "E8": 0.2,
+      "b": 156.3835616438356,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000043,
+      "control": true,
+      "S2": 37,
+      "E8": 0.21621621621621623,
+      "b": 220.05479452054794,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000020,
+      "control": false,
+      "S2": 30,
+      "E8": 0.6333333333333333,
+      "b": 123.22146118721457,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000020,
+      "control": true,
+      "S2": 52,
+      "E8": 0.5961538461538461,
+      "b": 144.06621004566205,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000020,
+      "control": false,
+      "S2": 16,
+      "E8": 0.3125,
+      "b": 132.1278538812785,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000020,
+      "control": true,
+      "S2": 14,
+      "E8": 0.21428571428571427,
+      "b": 156.19406392694066,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000020,
+      "control": false,
+      "S2": 13,
+      "E8": 0.07692307692307693,
+      "b": 150.69863013698625,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000020,
+      "control": true,
+      "S2": 18,
+      "E8": 0.3333333333333333,
+      "b": 109.95662100456616,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000020,
+      "control": false,
+      "S2": 23,
+      "E8": 0.8260869565217391,
+      "b": 170.02739726027403,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000020,
+      "control": true,
+      "S2": 53,
+      "E8": 0.5849056603773585,
+      "b": 120.37899543379001,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000020,
+      "control": false,
+      "S2": 15,
+      "E8": 0.3333333333333333,
+      "b": 124.35844748858449,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000020,
+      "control": true,
+      "S2": 14,
+      "E8": 0.21428571428571427,
+      "b": 216.2648401826484,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000020,
+      "control": false,
+      "S2": 12,
+      "E8": 0.08333333333333333,
+      "b": 159.9840182648402,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000020,
+      "control": true,
+      "S2": 17,
+      "E8": 0.35294117647058826,
+      "b": 114.8835616438356,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000050,
+      "control": false,
+      "S2": 30,
+      "E8": 0.4,
+      "b": 381.5068493150684,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000050,
+      "control": true,
+      "S2": 42,
+      "E8": 0.5714285714285714,
+      "b": 377.3378995433791,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000050,
+      "control": false,
+      "S2": 28,
+      "E8": 0.07142857142857142,
+      "b": 147.47716894977168,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000050,
+      "control": true,
+      "S2": 12,
+      "E8": 0.16666666666666666,
+      "b": 135.15981735159812,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000050,
+      "control": false,
+      "S2": 33,
+      "E8": 0.15151515151515152,
+      "b": 217.02283105022832,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000050,
+      "control": true,
+      "S2": 20,
+      "E8": 0.05,
+      "b": 233.88812785388131,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000050,
+      "control": false,
+      "S2": 32,
+      "E8": 0.375,
+      "b": 381.31735159817345,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000050,
+      "control": true,
+      "S2": 41,
+      "E8": 0.5853658536585366,
+      "b": 376.3904109589041,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000050,
+      "control": false,
+      "S2": 24,
+      "E8": 0.08333333333333333,
+      "b": 137.6232876712329,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000050,
+      "control": true,
+      "S2": 11,
+      "E8": 0.18181818181818182,
+      "b": 113.7465753424658,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000050,
+      "control": false,
+      "S2": 31,
+      "E8": 0.16129032258064516,
+      "b": 217.59132420091328,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000050,
+      "control": true,
+      "S2": 19,
+      "E8": 0.05263157894736842,
+      "b": 264.0182648401826,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000021,
+      "control": false,
+      "S2": 51,
+      "E8": 0.6078431372549019,
+      "b": 111.28310502283102,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S0",
+      "trial": 229000021,
+      "control": true,
+      "S2": 59,
+      "E8": 0.559322033898305,
+      "b": 121.70547945205476,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000021,
+      "control": false,
+      "S2": 13,
+      "E8": 0.07692307692307693,
+      "b": 178.93378995433795,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S0",
+      "trial": 229000021,
+      "control": true,
+      "S2": 34,
+      "E8": 0.2647058823529412,
+      "b": 129.09589041095887,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000021,
+      "control": false,
+      "S2": 59,
+      "E8": 0.6779661016949152,
+      "b": 153.730593607306,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S0",
+      "trial": 229000021,
+      "control": true,
+      "S2": 29,
+      "E8": 0.7931034482758621,
+      "b": 123.03196347031962,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000021,
+      "control": false,
+      "S2": 50,
+      "E8": 0.62,
+      "b": 129.85388127853878,
+      "physical_characters": 1027
+    },
+    {
+      "id": "TB3-S1",
+      "trial": 229000021,
+      "control": true,
+      "S2": 60,
+      "E8": 0.55,
+      "b": 125.30593607305934,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000021,
+      "control": false,
+      "S2": 13,
+      "E8": 0.07692307692307693,
+      "b": 168.32191780821915,
+      "physical_characters": 1027
+    },
+    {
+      "id": "DP2-S1",
+      "trial": 229000021,
+      "control": true,
+      "S2": 34,
+      "E8": 0.2647058823529412,
+      "b": 138.19178082191786,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000021,
+      "control": false,
+      "S2": 59,
+      "E8": 0.6779661016949152,
+      "b": 135.34931506849318,
+      "physical_characters": 1027
+    },
+    {
+      "id": "GX-S1",
+      "trial": 229000021,
+      "control": true,
+      "S2": 30,
+      "E8": 0.7666666666666667,
+      "b": 115.64155251141551,
+      "physical_characters": 1027
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "finite_permutations": 5912,
+  "ordered_reader_pairs": 276326,
+  "prediction_invariance_to_outcome_mutation": 384,
+  "counterexample": {
+    "n": 7,
+    "read_site": 0,
+    "delta_a": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      4,
+      6
+    ],
+    "delta_b": [
+      1,
+      0,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "disturbed_a": 2,
+    "disturbed_b": 2,
+    "returns": [
+      true,
+      false
+    ],
+    "conclusion": "Support count alone is not an exact deterministic predictive statistic; a uniform-reader or fitted orientation law is an extra assumption."
+  },
+  "qualification": "The uniform-reader formula is exact under its specified randomization, not automatically under the legal restricted-bank source/key distribution."
+}

@@ -1,0 +1,135 @@
+{
+  "status": "FROZEN",
+  "utc": "2026-10-29T18:14:46.078343+00:00",
+  "training_packets": 96,
+  "adjustable_parameters": 0,
+  "background_probability": 0.012048192771084338,
+  "law_code": {
+    "path": "results/s2_provenance_attribution_20261029/law.py",
+    "bytes": 5876,
+    "sha256": "3b563703ac388795a93837b5742ccf2444fee4cf31a26f60ed5696e404b5d647"
+  },
+  "protocol_sha256": "66419ae4fbb9bb0a2cad05ead6d14360d298366b063611159b685c614d810ab1",
+  "training_diagnostics": {
+    "TB3": {
+      "primary": {
+        "n": 32,
+        "missing": 0,
+        "median": 13.879518072289299,
+        "central95": [
+          13.710843373494116,
+          14.710843373494116
+        ]
+      },
+      "same_input": {
+        "n": 32,
+        "missing": 0,
+        "median": 32.95577431677906,
+        "central95": [
+          24.0769908903908,
+          73.8432265647956
+        ]
+      },
+      "observed": {
+        "n": 32,
+        "missing": 0,
+        "median": 37.5,
+        "central95": [
+          13,
+          84
+        ]
+      }
+    },
+    "DP2": {
+      "primary": {
+        "n": 32,
+        "missing": 0,
+        "median": 13.879518072289299,
+        "central95": [
+          13.626506024096525,
+          14.036144578313397
+        ]
+      },
+      "same_input": {
+        "n": 32,
+        "missing": 0,
+        "median": 16.844255069056736,
+        "central95": [
+          13.877461063767312,
+          19.770349691448622
+        ]
+      },
+      "observed": {
+        "n": 32,
+        "missing": 0,
+        "median": 16.0,
+        "central95": [
+          9,
+          38
+        ]
+      }
+    },
+    "GX": {
+      "primary": {
+        "n": 32,
+        "missing": 0,
+        "median": 13.879518072289299,
+        "central95": [
+          13.783132530120623,
+          14.132530120482073
+        ]
+      },
+      "same_input": {
+        "n": 32,
+        "missing": 0,
+        "median": 18.00697913605645,
+        "central95": [
+          15.302233323538095,
+          26.34190420217428
+        ]
+      },
+      "observed": {
+        "n": 32,
+        "missing": 0,
+        "median": 18.0,
+        "central95": [
+          8,
+          59
+        ]
+      }
+    }
+  },
+  "no_model_selection_from_S1_or_nulls": true,
+  "counterexample": {
+    "n": 7,
+    "read_site": 0,
+    "delta_a": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      4,
+      6
+    ],
+    "delta_b": [
+      1,
+      0,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "disturbed_a": 2,
+    "disturbed_b": 2,
+    "returns": [
+      true,
+      false
+    ],
+    "conclusion": "Support count alone is not an exact deterministic predictive statistic; a uniform-reader or fitted orientation law is an extra assumption."
+  },
+  "primary_success_rule": "At least5/6 primary S2 medians within20% of observed AND predicted and observed TB3>GX>DP2 separately in the S1 study and S1 null triplets. Report all9 heldout cells and E8 errors.",
+  "exact_algebra": "Delta prime=U_i inverse Delta U_j. Under common U it is conjugated, preserving F, though which read sites are fixed can change.",
+  "E8_limitation": "Ratio of expected first-eight returns to expected S2; not an exact expected random ratio under dependent span outcomes."
+}
