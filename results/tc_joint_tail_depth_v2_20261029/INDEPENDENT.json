@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "method": "bisect integer midpoint ranks; scalar orthant predicates; Fraction comparisons",
+  "code": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/tc_joint_tail_depth_v2_20261029/independent.py",
+    "bytes": 3641,
+    "sha256": "e29230baaa7d61ffdb77d7c0a8c160179df1d0648a3d8983a3904c30b40b2734"
+  },
+  "calibration_counts_checked": 507,
+  "query_ps_checked": 384,
+  "comparisons": [
+    {
+      "name": "own_reference",
+      "n": 64,
+      "all_counts_and_rational_p_match": true,
+      "detected_at_05": 0
+    },
+    {
+      "name": "moderate_shift",
+      "n": 64,
+      "all_counts_and_rational_p_match": true,
+      "detected_at_05": 0
+    },
+    {
+      "name": "failing_cohort",
+      "n": 64,
+      "all_counts_and_rational_p_match": true,
+      "detected_at_05": 0
+    },
+    {
+      "name": "O3_to_TB3",
+      "n": 64,
+      "all_counts_and_rational_p_match": true,
+      "detected_at_05": 0
+    },
+    {
+      "name": "TB3_to_O3",
+      "n": 64,
+      "all_counts_and_rational_p_match": true,
+      "detected_at_05": 0
+    },
+    {
+      "name": "O3_own",
+      "n": 64,
+      "all_counts_and_rational_p_match": true,
+      "detected_at_05": 0
+    }
+  ],
+  "binding_p": null,
+  "binding_p_status": "NOT_COMPUTED",
+  "reason": "Stage3(b,c) failed. Independent binding Eye p is prohibited by the same gate.",
+  "Eye_evaluated": false
+}

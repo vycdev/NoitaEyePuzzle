@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "same_generator_configuration": true,
+  "binding_cohorts": [
+    "tc_late_onset|confirm|TB3|none",
+    "tc_be3_redteam|confirm|TB3|none",
+    "tb3_fresh_shape_marginals|fresh|TB3|none"
+  ],
+  "complete_n": 766,
+  "floor_numerator": 1,
+  "floor_denominator": 767,
+  "arithmetic_floor": 0.001303780964797914,
+  "decision": "Pool 121/141/166: same TC-m16-L3 c=.015673386, arm TB3, baseline A + BE(3), nine books, fixed framing. 141 independently implements same law with exchangeable draw-order differences; 166 explicitly uses unchanged121.",
+  "configuration_evidence": [
+    {
+      "step": 121,
+      "pin": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/tc_late_onset_20261029/protocol.json",
+        "bytes": 24375,
+        "sha256": "2b48886bfb1cde3f8abe0fbe1faee3e9735af0d6e1f48ed94a7b56eac4173f6a"
+      },
+      "configuration": {
+        "model": "TC",
+        "m": 16,
+        "level": 3,
+        "c": 0.015673386,
+        "source_law": "Exact step106 BE(3) source rule: baseline arm A, forks increasing2,5,9,20,24, child uniform, same-book fragment uniform, replace3 letters immediately AFTER fork; descendant edits override ancestor blocks. Whole plan rejected only on required opening tree/doubles. Baseline substitution/motif events are retained without reinsertion. RNG is fresh121 namespace.",
+        "baseline": "Unchanged step76 totalEye(trial,.6), implemented in scripts/mixing_dial_confirmation_20261029.cjs; nine pinned public books, manufactured opening tree, natural background with12% substitutions, same optional/forced motif copies; no rejected or replaced draw.",
+        "arm": "TB3",
+        "implementation": "historical109 key / 121 BE(3) adapter"
+      }
+    },
+    {
+      "step": 141,
+      "pin": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/tc_be3_redteam_20261029/protocol.json",
+        "bytes": 17981,
+        "sha256": "2a48b2cf98740b24a7e2dfd693f8cf178a23dab186e707630129aba7340af132"
+      },
+      "configuration": {
+        "model": "TC",
+        "m": 16,
+        "level": 3,
+        "c": 0.015673386,
+        "source_law": "At forks2,5,9,20,24 choose uniform child; same-book fragment of L letters begins immediately AFTER fork. Later descendant blocks override; do not reinsert motifs. Whole plans reject only opening-tree failure or ciphertext double. No score rejection.",
+        "baseline": "Frozen step76 natural-source/tree/12%-substitution/copied-motif algorithm ported into Python; original adapters consulted for exact stream and normalization details",
+        "arm": "TB3",
+        "implementation": "New sampler uses its own exchangeable draw order, does not claim historical seed-to-key identity; saved key transcripts are validated directly"
+      }
+    },
+    {
+      "step": 166,
+      "pin": {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane6/results/tb3_fresh_shape_marginals_20261029/PROTOCOL.json",
+        "bytes": 5846,
+        "sha256": "61244d37f1d124a07b2eb1ad48fd84376980740cde7e6346a3d9135fc79f9c58"
+      },
+      "configuration": {
+        "model": "121 unchanged TC-m16-L3 + BE(3), key RNG salt 109000000, only edit-source namespace changed",
+        "m": 16,
+        "level": 3,
+        "c": 0.015673386,
+        "source_law": "121 unchanged BE(3)",
+        "baseline": "121 unchanged baseline",
+        "arm": "TB3",
+        "implementation": "121 unchanged, fresh edit-source namespace"
+      }
+    }
+  ],
+  "counts": {
+    "tc_late_onset|confirm|TB3|none": {
+      "total": 256,
+      "complete": 255,
+      "omitted_trials": [
+        121200141
+      ]
+    },
+    "tc_be3_redteam|confirm|TB3|none": {
+      "total": 256,
+      "complete": 255,
+      "omitted_trials": [
+        141200226
+      ]
+    },
+    "tb3_fresh_shape_marginals|fresh|TB3|none": {
+      "total": 256,
+      "complete": 256,
+      "omitted_trials": []
+    }
+  },
+  "warning": "1/(n+1) is arithmetic resolution only; zero-depth calibration ties can raise the actual attainable minimum. This is measured in the pilot, with no remedy after scoring."
+}

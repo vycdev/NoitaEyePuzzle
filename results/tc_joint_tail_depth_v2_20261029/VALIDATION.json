@@ -1,0 +1,118 @@
+{
+  "status": "PASS",
+  "finalizer_branches": [
+    {
+      "branch": "MISFIT",
+      "path": "generated/finalizer_MISFIT.json",
+      "sha256": "0a7d18979bea48160009102ec9ff995746e13a38acfb69f6e2beaa4be810cfa2",
+      "saved_original_p": 0.7109375,
+      "injected_p": 0.0026041666666666665,
+      "meaning": "Routing/serialization fixture, not a scorer result"
+    },
+    {
+      "branch": "INCONCLUSIVE",
+      "path": "generated/finalizer_INCONCLUSIVE.json",
+      "sha256": "008128d2df536e3a5d79a41cc603d89fe79637bdc2d8f6adecddee449f2cd358",
+      "saved_original_p": 0.7109375,
+      "injected_p": 0.052083333333333336,
+      "meaning": "Routing/serialization fixture, not a scorer result"
+    },
+    {
+      "branch": "COMPATIBLE",
+      "path": "generated/finalizer_COMPATIBLE.json",
+      "sha256": "2324c104d5f5cca545c09e168840b8ff1aaae8e46cd118c72e64b5748b3cd7d4",
+      "saved_original_p": 0.7109375,
+      "injected_p": 0.5208333333333334,
+      "meaning": "Routing/serialization fixture, not a scorer result"
+    },
+    {
+      "branch": "STOP_CAPABILITY_FAIL",
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/tc_joint_tail_depth_v2_20261029/generated/finalizer_STOP_CAPABILITY_FAIL.json",
+      "bytes": 233,
+      "sha256": "ea57e815f2f9b5d8130318ea7385f44fc30ef9e2e38e3a5ad75eb063c9c6bf23"
+    }
+  ],
+  "boundary_values_inconclusive": [
+    0.01,
+    0.1
+  ],
+  "capability_fail_rejects_primary": true,
+  "paired_scorer_fixtures": [
+    {
+      "name": "saved12",
+      "calibration_rows": 12,
+      "queries": 5,
+      "pass_": true
+    },
+    {
+      "name": "constant_coordinates",
+      "calibration_rows": 12,
+      "queries": 5,
+      "pass_": true
+    },
+    {
+      "name": "saved_plus_tie_fixture",
+      "calibration_rows": 12,
+      "queries": 4,
+      "pass_": true
+    },
+    {
+      "name": "saved_plus_infinite_fixture",
+      "calibration_rows": 12,
+      "queries": 4,
+      "pass_": true
+    }
+  ],
+  "arithmetic_and_tie_floor_verified": true,
+  "actual_pilot_minimum_p": 0.7109375,
+  "zero_calibration_count": 272,
+  "manifest_inventory": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/canonical_saved_card_census_20261029/generated/ROW_INVENTORY.json",
+    "bytes": 1917115,
+    "sha256": "314d0b04112d56847975c1207fc33fee09a09f23a5bbbe01f7eda5694c021d93"
+  },
+  "pooled_inventory_rows": 768,
+  "duplicate_diagnostics": {
+    "key": {
+      "unique": 768,
+      "duplicate_groups": 0,
+      "max_group_size": 1
+    },
+    "plaintext": {
+      "unique": 768,
+      "duplicate_groups": 0,
+      "max_group_size": 1
+    }
+  },
+  "duplicate_key_plaintext_pairs": 0,
+  "pooled_duplicate_vectors": 0,
+  "missing_counts_by_cohort": {
+    "marathon13|confirm|TS4|original": 2,
+    "marathon13|confirm|TS4|shuffle": 4,
+    "marathon13|screen|Q4|original": 0,
+    "marathon13|screen|Q4|shuffle": 0,
+    "marathon13|screen|TS4|original": 0,
+    "marathon13|screen|TS4|shuffle": 0,
+    "tb3_fresh_shape_marginals|fresh|TB3|none": 0,
+    "tc_be3_redteam|confirm|TB3|none": 1,
+    "tc_late_onset|confirm|TB3|none": 1,
+    "tc_late_onset|confirm|TB6|none": 0,
+    "tc_leak_m_screen|screen|TC-m12-L1|none": 0,
+    "tc_leak_m_screen|screen|TC-m12-L2|none": 0,
+    "tc_leak_m_screen|screen|TC-m12-L3|none": 0,
+    "tc_leak_m_screen|screen|TC-m20-L1|none": 0,
+    "tc_leak_m_screen|screen|TC-m20-L2|none": 0,
+    "tc_leak_m_screen|screen|TC-m20-L3|none": 0,
+    "tc_leak_m_screen|screen|TC-m24-L1|none": 0,
+    "tc_leak_m_screen|screen|TC-m24-L2|none": 0,
+    "tc_leak_m_screen|screen|TC-m24-L3|none": 0,
+    "aux155|O3": 8,
+    "aux155|O1": 5,
+    "aux155|Hb": 15,
+    "aux155|TC": 0,
+    "aux155|UR": 20
+  },
+  "full_binding_reference_scored": false,
+  "Eye_evaluated": false,
+  "notes": "No binding or target scoring. Routing injections explicitly labelled."
+}
