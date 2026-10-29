@@ -30,3 +30,45 @@ for mode in ['AC3','DC3']:
 z=scalar([[0]*25 for _ in range(9)])
 assert z['den']==(25*9-sum((24,24,24,5,9,5,20,20,20))) and z['S2']==0 and z['E8'] is None and sum(z['opportunities'])==0
 print(json.dumps({'status':'partial controls pass','hash_rng_shuffle':True,'fixture_namespace':P,'tiny_roundtrips_per_arm':121,'reuse_and_reader_exclusion':True,'physical_naming_adapter':True,'missing_e8':True,'production_gate':'NOT RUN'},indent=2))
+# Controlled draw stream: force a rejected identity then legal +3.
+import replay
+original_stream=replay.stream
+U32=2**32
+
+def fake(*tags,namespace=None):
+ if tags[0]=='action':return iter([0,0,0,(3*U32+82)//83])
+ raise AssertionError('preloaded chart expected')
+replay.stream=fake
+try:
+ k={'id':'AC3','trial':1,'deck':list(range(83)),'read':[0,1,2]};a=Actions(k,namespace=P);a.charts[(3,3,3)]=(list(range(83)),list(range(83)))
+ u=a.get((3,3,3),0);assert a.rejections==1 and u==[(x+3)%83 for x in range(83)]
+ def signs(*tags,namespace=None):return iter([0,(3*U32+82)//83])
+ replay.stream=signs;k['id']='DC3';a=Actions(k,namespace=P);a.charts[(3,3,3)]=(list(range(83)),list(range(83)));u=a.get((3,3,3),0)
+ assert u==[(3-x)%83 for x in range(83)]
+ def signs2(*tags,namespace=None):return iter([U32//2,(3*U32+82)//83])
+ replay.stream=signs2;a=Actions(k,namespace=P);a.charts[(3,3,3)]=(list(range(83)),list(range(83)));u=a.get((3,3,3),0)
+ assert u==[(x+3)%83 for x in range(83)]
+finally:replay.stream=original_stream
+# After three identical physical letters, contexts align; deck states can differ
+# but a fixed output-label permutation relates the common continuation.
+k={'id':'AC3','trial':42,'deck':list(range(83)),'read':[0,1,2]};ac=Actions(k,namespace=P)
+def suffix_trace(deck,h,letters):
+ out=[]
+ for a in letters:
+  out.append(deck[k['read'][a]]);u=ac.get(h,a);deck=[deck[x] for x in u];h=(*h[1:],a)
+ return out,deck,h
+a,da,ha=suffix_trace(list(range(83)),(3,3,3),[0,1,2]);b,db,hb=suffix_trace(list(reversed(range(83))),(2,1,0),[0,1,2]);assert ha==hb==(0,1,2)
+c,_,_=suffix_trace(da,ha,[2,0,1,0,2,1]);d,_,_=suffix_trace(db,hb,[2,0,1,0,2,1]);label_map={da[i]:db[i] for i in range(83)};assert [label_map[x] for x in c]==d
+# Exhaust every short message for a hand-written five-site legal action.
+from itertools import product
+small_read=[0,1];small_u=[2,3,4,0,1]
+assert 0 not in [small_u[x] for x in small_read] and 1 not in [small_u[x] for x in small_read]
+for n in range(7):
+ for msg in product(range(2),repeat=n):
+  deck=list(range(5));ct=[]
+  for a in msg:ct.append(deck[small_read[a]]);deck=[deck[x] for x in small_u]
+  deck=list(range(5));decoded=[]
+  for x in ct:
+   found=[i for i in range(2) if deck[small_read[i]]==x];assert len(found)==1;decoded.append(found[0]);deck=[deck[x] for x in small_u]
+  assert tuple(decoded)==msg
+print('Forced rejection, signs, aligned-history covariance and 127 five-site round trips pass')

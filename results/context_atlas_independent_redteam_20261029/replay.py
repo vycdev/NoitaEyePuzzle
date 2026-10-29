@@ -81,15 +81,17 @@ def scalar(s):
     lens=[sum(row) for row in ct];den=sum(lens)
     b=N*sum(sum(row[j] for row in ct)**2 for j in range(N))-den*den
     c=2*N*sum(ct[i][k]*ct[j][k] for i,j in itertools.combinations(range(9),2) for k in range(N))-2*sum(lens[i]*lens[j] for i,j in itertools.combinations(range(9),2))
-    hits=[0]*32;opp=[0]*32
+    hits=[0]*32;opp=[0]*32;pair_rows=[]
     for i,j in itertools.combinations(range(9),2):
         a,z=s[i],s[j];end=min(len(a),len(z));d=0
         while d<end and a[d]==z[d]: d+=1
-        if d==0 or d==end: continue
-        for pos in range(d+1,min(d+33,end)):
-            opp[pos-d-1]+=1;hits[pos-d-1]+=a[pos]==z[pos]
+        ph=[0]*32;po=[0]*32
+        if d!=0 and d!=end:
+            for pos in range(d+1,min(d+33,end)):
+                po[pos-d-1]=1;ph[pos-d-1]=int(a[pos]==z[pos]);opp[pos-d-1]+=1;hits[pos-d-1]+=ph[pos-d-1]
+        pair_rows.append({'i':i,'j':j,'divergence':d if d<end else None,'prefix':d,'hits':ph,'opportunities':po})
     total=sum(hits);early=sum(hits[:8])
-    return {'b_num':b,'C6_num':c,'den':den,'S2':total,'early':early,'hits':hits,'opportunities':opp,'E8':early/total if total else None}
+    return {'b_num':b,'C6_num':c,'den':den,'S2':total,'early':early,'hits':hits,'opportunities':opp,'pair_rows':pair_rows,'E8':early/total if total else None}
 
 def pilot(path):
     rows=[json.loads(x) for x in path.open()];assert len(rows)==48
