@@ -1,0 +1,9 @@
+# Access and initial seal
+
+Started 2026-10-29T17:37:45Z; UTC is conservatively charged as awake on the described never-sleeping host. Initial independent.py SHA-256 `066e0d3949eb5e7e73485cf26d06b3478e7ea1d2d7569f6cf55eb9d2e51c0d02` at 17:38 UTC, before reading the step 199 encoder, worker, scorer, or packets. Subsequently added a fresh-key generator after inspecting the encoder. The encoder revealed an otherwise unused random tip draw before each sixteen-swap proposal; the generator retains it. No fresh cases were generated before this correction.
+
+Exact authorized producer dependencies, named by the step 199 protocol or manifests: `/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon15_20261029/encoders.cjs`, `worker.cjs`, `stats.py`, `generated/pilot_packets.jsonl`; `/Users/vycdev/code/NoitaEyePuzzle-lane2/results/tc_late_onset_20261029/generated/confirm_scores.jsonl` for saved noise and the pinned TC/arm-A+BE3 factories and their exact named transitive dependencies listed in step199 MODULE_PINS.json. The manifest there also pins the nine public sources and their hashes. Only these exact paths may be opened for their stated purpose. Eye arrays, pair tables, historical answers and evaluator artifacts are excluded. No broad search.
+
+Saved-noise expansion before read: `/Users/vycdev/code/NoitaEyePuzzle-lane2/results/tc_late_onset_20261029/generated/confirm_packets.jsonl`, pinned in MODULE_PINS.json; the saved scores lack Lmax, so the independent counter must compute it from these synthetic packets.
+
+Written-law convention: destination-to-source pull maps; common ring step followed by crossing swaps, and letter map `S[T[p]]`. Sixteen ordered swap proposals per whole transcript; reject the whole transcript on reader-bank collision, with cap 100,000. Fresh namespace 218000000; inherited 109 key and 121 source salts if factory replay is implemented.
