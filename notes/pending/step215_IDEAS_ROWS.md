@@ -1,0 +1,3 @@
+| 215 | Continuous directional score capability on saved TB3/Q4/O3 | Tier 1; preparation barrier incomplete, pilot run in error; exploratory pilot own 0/64, moderate shift 44/64, Q4 0/64, O3 0/64 at .01; main NOT_RUN; no Eye evaluation or recovery credit. | [Report](../CONTINUOUS_DIRECTIONAL_SCORE_CAPABILITY_20261029.md) |
+
+The fixed four-coordinate score had sufficient p-value resolution but failed both required pilot detection thresholds. Preparation did not fully rehearse the required finalizer and independent fit before the pilot, so the pilot is descriptive and cannot qualify a later target run.
