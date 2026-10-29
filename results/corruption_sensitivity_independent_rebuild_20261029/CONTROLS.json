@@ -1,0 +1,62 @@
+{
+  "protected_position": {
+    "rejected": true,
+    "fixture_sha256_recomputed": "f2fcac01c45757531522eeeaada325180279f4370d8b0605976f3fa4ef8a7736",
+    "stderr_tail": "'final':final}[sys.argv[1]](sys.argv[2])\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane13/results/corruption_sensitivity_independent_rebuild_20261029/produce.py\", line 105, in final\n    assert rebuilt==q['S']; broken=[i for i,h in enumerate(H0) if not survives(h)]; ac=accounting[key];selected=plan['order']\n           ^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "clipped_boundary": {
+    "rejected": true,
+    "fixture_sha256_recomputed": "fb3d5741fd11eda0edb90ce8ab4b15f0d93f4e137775dc0de66598b94f731a7d",
+    "stderr_tail": "witness(S,h,cuts)\n               ^^^^^^^^^^^^^^^^^\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane13/results/corruption_sensitivity_independent_rebuild_20261029/produce.py\", line 15, in witness\n    assert n==h['other_end']-b and n>=24 and a>=cuts[i] and b>=cuts[j]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "omitted": {
+    "rejected": true,
+    "fixture_sha256_recomputed": "fce4f683d6082f47e47399b123e99c2c9d239714f10db7dc1b490c4ac69a4c33",
+    "stderr_tail": "aEyePuzzle-lane13/results/corruption_sensitivity_independent_rebuild_20261029/produce.py\", line 94, in final\n    inp=read(G/(which+'_input.jsonl')); measures=read(G/(which+'_measure.jsonl'));assert len(inp)==len(measures)\n                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "duplicate": {
+    "rejected": true,
+    "fixture_sha256_recomputed": "c6dd7379237f5aead175a2676560ef7636ee94ef322713e18b360d97aa25f848",
+    "stderr_tail": "ode/NoitaEyePuzzle-lane13/results/corruption_sensitivity_independent_rebuild_20261029/produce.py\", line 98, in final\n    key=(q['trial'],tuple(q['quota']));assert key not in seen and key==(r['trial'],tuple(r['quota']));seen.add(key)\n                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "truncated": {
+    "rejected": true,
+    "fixture_sha256_recomputed": "9e94052ebbcc5186b301fc5c9a61e5520d651fd2d242c902a4b469e6943038f7",
+    "stderr_tail": "de\n    obj, end = self.raw_decode(s, idx=_w(s, 0).end())\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/vycdev/eyeloop/py/lib/python3.12/json/decoder.py\", line 356, in raw_decode\n    raise JSONDecodeError(\"Expecting value\", s, err.value) from None\njson.decoder.JSONDecodeError: Expecting value: line 1 column 13158 (char 13157)\n"
+  },
+  "false_closure": {
+    "rejected": true,
+    "fixture_sha256_recomputed": "e15dabd141c782ddc85da15e9c872d9bb024bab09844ba737c3d7cf54164785a",
+    "stderr_tail": "[0]; assert root==min(x[0] for x in e); assert len({x[0] for x in e})==len(e)\n       ^^^^^^^^^\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane13/results/corruption_sensitivity_independent_rebuild_20261029/produce.py\", line 23, in edge\n    h=H[k//2];i,j=h['i'],h['j'];d=h['offset'];m=dict(h['arrows'])\n      ~^^^^^^\nIndexError: list index out of range\n"
+  },
+  "false_noncommuting": {
+    "rejected": true,
+    "fixture_sha256_recomputed": "dce7091e5a16fd3d0c0a4a8be79b4b965eebf04fcacd2146aa076ee2ebdd1100",
+    "stderr_tail": "\", line 75, in verify\n    assert a>b; f=dict(H[a]['arrows']);g=dict(H[b]['arrows']);assert x in f and x in g and g[x] in f and f[x] in g and f[g[x]]!=g[f[x]];assert (a,b,x) not in ns;ns.add((a,b,x))\n                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "false_triangle": {
+    "rejected": true,
+    "fixture_sha256_recomputed": "77d5726e186edb797a6baa00937f7b37ac51d91ad2481b74c231390cd36aef0a",
+    "stderr_tail": "[0]; assert root==min(x[0] for x in e); assert len({x[0] for x in e})==len(e)\n       ^^^^^^^^^\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane13/results/corruption_sensitivity_independent_rebuild_20261029/produce.py\", line 23, in edge\n    h=H[k//2];i,j=h['i'],h['j'];d=h['offset'];m=dict(h['arrows'])\n      ~^^^^^^\nIndexError: list index out of range\n"
+  },
+  "semantic_rehashed": {
+    "rejected": true,
+    "fixture_sha256_recomputed": "c57589e71e56f9a3d91629f0723632587baf249675f48abb1c3e351ab2c995f6",
+    "stderr_tail": "\n    assert v['passages']==len(H) and v['extras']==sum(not hist(h) for h in H) and v['max_offsets']==max(map(len,offsets.values()),default=0) and v['noncommuting']==nc\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "denominator": {
+    "rejected": true,
+    "fixture_sha256_recomputed": "a47b818a38c7a568d8e8c62ab20d502b51856acd880aec6d0dfee706e08da24b",
+    "stderr_tail": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "status": {
+    "rejected": true,
+    "fixture_sha256_recomputed": "cc303e42b3a20f240e75c3ce9f9a878bcc1cb0d9bb7fb53c9e35a2c0e3bf76c0",
+    "stderr_tail": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "edit": {
+    "rejected": true,
+    "fixture_sha256_recomputed": "d3b2fbec8be0d34f0922365712671bc724947b8b6c43847dea1bc5ceb9fd35d8",
+    "stderr_tail": "1]](sys.argv[2])\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane13/results/corruption_sensitivity_independent_rebuild_20261029/produce.py\", line 103, in final\n    for body,pos,prior,value in a['edits']:assert rebuilt[body][pos]==prior;rebuilt[body][pos]=value\n                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  }
+}

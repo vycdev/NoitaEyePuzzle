@@ -15,6 +15,7 @@ obs=(P/'generated/main_observations.jsonl').read_bytes(); assert len(obs)==46765
 b=B.read_bytes(); assert len(b)==19134241 and sha(b)=='2c1d154f1c4a9c69b5547f16e62ce9b3b977cffc3aeb6ac55b3d8a11b1a2a370'
 selector=json.loads((G/'SELECTOR.json').read_text())['identities']; ids={x['trial'] for x in selector}
 packets=[json.loads(s) for s in b.splitlines()]; tb=sorted([p for p in packets if p['id']=='TB3' and p['stage']=='main_v2'],key=lambda p:p['trial']); selected=sorted([p for lang in ['en','fi'] for p in [x for x in tb if x['language']==lang][:32]],key=lambda p:p['trial']); assert [{k:p[k] for k in ('trial','source_trial','key_trial','language','key_hash','source_hash')} for p in selected]==selector
+(G/'baseline.jsonl').write_text(''.join(json.dumps({k:p[k] for k in ['trial','language','source_trial','key_trial','pt','key','S']},separators=(',',':'))+'\n' for p in selected))
 physical=0
 for p in selected:
  k=p['key']
@@ -23,7 +24,6 @@ for p in selected:
   for a in pt:
    out.append(d[k['read'][a]]); d=[d[i] for i in k['actions'][a]]
   assert out==expected; physical+=len(out)
-(G/'baseline.jsonl').write_text(''.join(json.dumps({k:p[k] for k in ['trial','language','source_trial','key_trial','pt','key','S']},separators=(',',':'))+'\n' for p in selected))
 rows=[json.loads(s) for s in obs.splitlines()]; assert len(rows)==320
 original={r['trial']:r['H'] for r in rows if r['quota']==[0,1]}; assert set(original)==ids
 # Full records are parsed and necessarily exposed to the extractor. Only coordinates, ordering and edit actions survive.
