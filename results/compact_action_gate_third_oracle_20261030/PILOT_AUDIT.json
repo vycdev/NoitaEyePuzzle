@@ -1,0 +1,174 @@
+{
+  "faults": {
+    "altered_observation": {
+      "recomputed_sha256": "a73bb2e0e734683fd5f463785e785df486874cc240a80f2d8c3061d94f0bfc1e",
+      "rejected": true
+    },
+    "bad_action": {
+      "recomputed_sha256": "8edb287f3bc2493381874143c5c5b2518574ed251a52097b822378a0f786d807",
+      "rejected": true
+    },
+    "duplicate": {
+      "recomputed_sha256": "624261e9524d1f7674c78f43e3779d06c452cc2a1b7fa37496635d052c60e177",
+      "rejected": true
+    },
+    "missing": {
+      "recomputed_sha256": "490ed1a4e4ada79e2337f7511b77e5d2c84fbabcab46b098c952739c713de28d",
+      "rejected": true
+    }
+  },
+  "fixed_witness": {
+    "F1": "SAT",
+    "F2": "UNSAT"
+  },
+  "forecast": "Not established: required exact pilot equality failed; timing extrapolation would not authorize census.",
+  "multiple_seed": 367000001,
+  "pilot": [
+    {
+      "F1": {
+        "compact_only": null,
+        "count": 1,
+        "equal": true,
+        "oracle_only": null,
+        "seconds": 0.07381550001446158,
+        "status": "COMPLETE"
+      },
+      "F2": {
+        "compact_only": null,
+        "count": 1,
+        "equal": true,
+        "oracle_only": null,
+        "seconds": 0.06982016703113914,
+        "status": "COMPLETE"
+      },
+      "id": "pilot_original",
+      "oracle": {
+        "count": 1,
+        "seconds": 0.008249458041973412,
+        "status": "COMPLETE"
+      }
+    },
+    {
+      "F1": {
+        "compact_only": null,
+        "count": 1,
+        "equal": true,
+        "oracle_only": null,
+        "seconds": 0.03293300000950694,
+        "status": "COMPLETE"
+      },
+      "F2": {
+        "compact_only": null,
+        "count": 0,
+        "equal": false,
+        "oracle_only": "[[3,2,0,1],[2,3],[[1,2,0,3],[3,0,2,1]]]",
+        "seconds": 0.030296958051621914,
+        "status": "COMPLETE"
+      },
+      "id": "pilot_fresh",
+      "oracle": {
+        "count": 1,
+        "seconds": 0.0017195420805364847,
+        "status": "COMPLETE"
+      }
+    },
+    {
+      "F1": {
+        "compact_only": null,
+        "count": 0,
+        "equal": true,
+        "oracle_only": null,
+        "seconds": 0.026937833055853844,
+        "status": "COMPLETE"
+      },
+      "F2": {
+        "compact_only": null,
+        "count": 0,
+        "equal": true,
+        "oracle_only": null,
+        "seconds": 0.02357545797713101,
+        "status": "COMPLETE"
+      },
+      "id": "pilot_bad",
+      "oracle": {
+        "count": 0,
+        "seconds": 4.124990664422512e-05,
+        "status": "COMPLETE"
+      }
+    },
+    {
+      "F1": {
+        "compact_only": null,
+        "count": 2,
+        "equal": true,
+        "oracle_only": null,
+        "seconds": 0.0467524160631001,
+        "status": "COMPLETE"
+      },
+      "F2": {
+        "compact_only": null,
+        "count": 0,
+        "equal": false,
+        "oracle_only": "[[1,2,3,0],[2,0],[[3,0,1,2],[1,2,3,0]]]",
+        "seconds": 0.03852195804938674,
+        "status": "COMPLETE"
+      },
+      "id": "control_multiple",
+      "oracle": {
+        "count": 2,
+        "seconds": 0.002674875082448125,
+        "status": "COMPLETE"
+      }
+    }
+  ],
+  "repeat": [
+    {
+      "F1": {
+        "compact_only": null,
+        "count": 1,
+        "equal": true,
+        "oracle_only": null,
+        "seconds": 0.08466508402489126,
+        "status": "COMPLETE"
+      },
+      "F2": {
+        "compact_only": null,
+        "count": 1,
+        "equal": true,
+        "oracle_only": null,
+        "seconds": 0.08153291698545218,
+        "status": "COMPLETE"
+      },
+      "id": "repeat_pilot_original",
+      "oracle": {
+        "count": 1,
+        "seconds": 0.009023624937981367,
+        "status": "COMPLETE"
+      }
+    },
+    {
+      "F1": {
+        "compact_only": null,
+        "count": 1,
+        "equal": true,
+        "oracle_only": null,
+        "seconds": 0.0387544579571113,
+        "status": "COMPLETE"
+      },
+      "F2": {
+        "compact_only": null,
+        "count": 0,
+        "equal": false,
+        "oracle_only": "[[3,2,0,1],[2,3],[[1,2,0,3],[3,0,2,1]]]",
+        "seconds": 0.03238016692921519,
+        "status": "COMPLETE"
+      },
+      "id": "repeat_pilot_fresh",
+      "oracle": {
+        "count": 1,
+        "seconds": 0.0029974159551784396,
+        "status": "COMPLETE"
+      }
+    }
+  ]
+}
