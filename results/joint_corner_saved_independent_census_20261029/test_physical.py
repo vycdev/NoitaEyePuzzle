@@ -18,3 +18,14 @@ class Physical(unittest.TestCase):
         self.assertTrue(any(((i*(A+1)+j) in g)!=((j*(A+1)+i) in g) for i in range(A+1) for j in range(A+1)))
 
 if __name__=='__main__':unittest.main()
+
+class ContextPhysical(unittest.TestCase):
+    def test_context_and_relabelled_roundtrip(self):
+        k={'deck':[2,4,0,1,3],'read':[0,2], 'F':[0,1,2], 'N':[3,4], 'actions':[[1,0,3,2,4],[3,1,0,4,2]]}
+        word=[0,1,1,0,1,0,0,1,1]
+        for kind in ('DP2','GX'):
+            m=Machine(kind,k,268000001,[1,0]);c=m.run(word)
+            self.assertEqual(m.run(c,True),word)
+            self.assertTrue(all(a!=b for a,b in zip(c,c[1:])))
+            self.assertEqual(m.run(word),c)
+        self.assertNotEqual(m.get((2,0),1),m.get((0,2),1))

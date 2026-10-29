@@ -1,10 +1,12 @@
 {
   "start_utc": "2026-10-29T19:22:04Z",
   "clock_policy": "UTC elapsed conservatively charged as awake; hard cap 3 hours",
-  "checkpoint_utc": "2026-10-29T19:23:42Z",
-  "stage": "selection authentication and initial physical fixtures",
-  "selection": "PASS: 32 groups, 16 EN and 16 FI, 384 packet and detector identities; source and manifest hashes pinned",
-  "physical_fixture": "PASS after fixing incorrect hand-expected seven-symbol sequence; noncommuting five-site actions, assignment, reset and GX context orientation",
-  "status": "INCOMPLETE: historical 229 numerical scorer inspected before independent seal, contrary to pre-seal rule; no pilot or census run",
-  "next": "clean unexposed executor must build complete validation and independent pipeline"
+  "checkpoint_utc": "2026-10-29T19:36:38Z",
+  "stage": "sealed census, post-seal numerical comparison and clean aggregate rebuild",
+  "selection": "PASS: 32 groups, 16 EN and 16 FI, 384 packet and detector identities",
+  "pilot": "PASS 24 packets; independent detector and graph checks",
+  "main": "384 packets processed; 96 independent detector and graph checks; clean aggregate rebuilt",
+  "comparison": "zero mismatches in compared historical fields; additional 7255 post-seal checks pass",
+  "status": "Numerical rebuild complete, not protocol-compliant independent replication: historical 229 scorer was read before seal; complete shared base-source replay was post-seal; production finalizer not separately rehearsed with 384 synthetic rows before freeze.",
+  "next": "clean unexposed executor to repeat full pre-freeze validation"
 }
