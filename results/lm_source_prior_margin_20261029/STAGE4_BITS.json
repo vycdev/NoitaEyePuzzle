@@ -1,0 +1,38 @@
+{
+  "extrapolation": "Heuristic only: hold the N5 32-class residual ambiguity fixed, assume each new class token supplies the pilot anonymous natural-v-shuffle LLR rate independently and without ciphertext redundancy. Reduce residual entropy to h2(.02)+.02log2(31), a heuristic confidence98% over32 classes. This is not98% character accuracy; the true ambiguity grows with length, the domains differ, and LLR is not conditional mutual information. No defensible N11/N83 length threshold follows. Report requested optimistic arithmetic and its failure to justify a recovery length.",
+  "heldout_redundancy": [
+    {
+      "a": 6,
+      "bits_per_character": 0.0659934783516638,
+      "language": "en"
+    },
+    {
+      "a": 6,
+      "bits_per_character": 0.02466263442960459,
+      "language": "fi"
+    },
+    {
+      "a": 4,
+      "bits_per_character": 0.012329975899460166,
+      "language": "en"
+    },
+    {
+      "a": 4,
+      "bits_per_character": 0.0403512601167777,
+      "language": "fi"
+    }
+  ],
+  "margin_bits_per_character": null,
+  "pilot_anonymous_bits_per_character": 0.030159178227041478,
+  "pilot_named_bits_per_character": 0.09782612899000387,
+  "step181": {
+    "H_P_given_Q": 3.727314212,
+    "a": 2,
+    "all_136_observations_ambiguous": true,
+    "best_class_success": 0.15784801136363635,
+    "characters": 8,
+    "n": 5
+  },
+  "toy_optimistic_length_classes": 116,
+  "toy_target_entropy": 0.24052446874955818
+}

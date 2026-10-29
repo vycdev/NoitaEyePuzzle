@@ -1,0 +1,314 @@
+{
+  "bits": {
+    "extrapolation": "Heuristic only: hold the N5 32-class residual ambiguity fixed, assume each new class token supplies the pilot anonymous natural-v-shuffle LLR rate independently and without ciphertext redundancy. Reduce residual entropy to h2(.02)+.02log2(31), a heuristic confidence98% over32 classes. This is not98% character accuracy; the true ambiguity grows with length, the domains differ, and LLR is not conditional mutual information. No defensible N11/N83 length threshold follows. Report requested optimistic arithmetic and its failure to justify a recovery length.",
+    "heldout_redundancy": [
+      {
+        "a": 6,
+        "bits_per_character": 0.0659934783516638,
+        "language": "en"
+      },
+      {
+        "a": 6,
+        "bits_per_character": 0.02466263442960459,
+        "language": "fi"
+      },
+      {
+        "a": 4,
+        "bits_per_character": 0.012329975899460166,
+        "language": "en"
+      },
+      {
+        "a": 4,
+        "bits_per_character": 0.0403512601167777,
+        "language": "fi"
+      }
+    ],
+    "margin_bits_per_character": null,
+    "pilot_anonymous_bits_per_character": 0.030159178227041478,
+    "pilot_named_bits_per_character": 0.09782612899000387,
+    "step181": {
+      "H_P_given_Q": 3.727314212,
+      "a": 2,
+      "all_136_observations_ambiguous": true,
+      "best_class_success": 0.15784801136363635,
+      "characters": 8,
+      "n": 5
+    },
+    "toy_optimistic_length_classes": 116,
+    "toy_target_entropy": 0.24052446874955818
+  },
+  "checkpoint": {
+    "awake_seconds": 741.5244905840373,
+    "remaining_seconds": 11858.475509415963,
+    "stage": "all_stages_complete_checkpoint",
+    "utc": "2026-10-29T17:19:46.528918+00:00"
+  },
+  "disposition": "Completed diagnostic: additive margin unassessable due zero source support and primary walk isolation",
+  "eye_accesses": 0,
+  "gate_credit": 0,
+  "margin_summary": {
+    "4": {
+      "base_monotonic": {
+        "counts": {
+          "1": 0,
+          "16": 0,
+          "2": 0,
+          "4": 0,
+          "8": 0
+        },
+        "medians": {
+          "1": null,
+          "16": null,
+          "2": null,
+          "4": null,
+          "8": null
+        },
+        "passes": false
+      },
+      "finite_null_margin_gains": 0,
+      "finite_plant_margin_gains": 0,
+      "lm_monotonic": {
+        "counts": {
+          "1": 21,
+          "16": 45,
+          "2": 32,
+          "4": 47,
+          "8": 37
+        },
+        "medians": {
+          "1": 2.2801885238532407,
+          "16": 2.597953276481462,
+          "2": 2.353065031154074,
+          "4": 2.4514835634211636,
+          "8": 2.4514835634211636
+        },
+        "passes": true
+      },
+      "median_base_margin": null,
+      "median_null_margin_gain": null,
+      "median_plant_margin_gain": null,
+      "median_plus_margin": null,
+      "nulls": 4,
+      "passed": false,
+      "plant_strict_first": 0,
+      "plants": 8,
+      "plus_monotonic": {
+        "counts": {
+          "1": 0,
+          "16": 0,
+          "2": 0,
+          "4": 0,
+          "8": 0
+        },
+        "medians": {
+          "1": null,
+          "16": null,
+          "2": null,
+          "4": null,
+          "8": null
+        },
+        "passes": false
+      }
+    },
+    "6": {
+      "base_monotonic": {
+        "counts": {
+          "1": 0,
+          "16": 0,
+          "2": 0,
+          "4": 0,
+          "8": 0
+        },
+        "medians": {
+          "1": null,
+          "16": null,
+          "2": null,
+          "4": null,
+          "8": null
+        },
+        "passes": false
+      },
+      "finite_null_margin_gains": 0,
+      "finite_plant_margin_gains": 0,
+      "lm_monotonic": {
+        "counts": {
+          "1": 0,
+          "16": 0,
+          "2": 0,
+          "4": 0,
+          "8": 0
+        },
+        "medians": {
+          "1": null,
+          "16": null,
+          "2": null,
+          "4": null,
+          "8": null
+        },
+        "passes": false
+      },
+      "median_base_margin": null,
+      "median_null_margin_gain": null,
+      "median_plant_margin_gain": null,
+      "median_plus_margin": null,
+      "nulls": 4,
+      "passed": false,
+      "plant_strict_first": 0,
+      "plants": 8,
+      "plus_monotonic": {
+        "counts": {
+          "1": 0,
+          "16": 0,
+          "2": 0,
+          "4": 0,
+          "8": 0
+        },
+        "medians": {
+          "1": null,
+          "16": null,
+          "2": null,
+          "4": null,
+          "8": null
+        },
+        "passes": false
+      }
+    }
+  },
+  "pilot": {
+    "checkpoint": {
+      "awake_seconds": 443.5179987089941,
+      "remaining_seconds": 12156.482001291006,
+      "stage": "stage2_checkpoint",
+      "utc": "2026-10-29T17:14:48.519458+00:00"
+    },
+    "cross_entropy": [
+      {
+        "a": 6,
+        "book": 1342,
+        "characters": 563924,
+        "language": "en",
+        "order2_bits": 2.5176245258127143,
+        "order3_bits": 2.483780811082352,
+        "unigram_entropy": 2.5497742894340156
+      },
+      {
+        "a": 6,
+        "book": 36190,
+        "characters": 451112,
+        "language": "fi",
+        "order2_bits": 2.5505088019106816,
+        "order3_bits": 2.5364764639095077,
+        "unigram_entropy": 2.5611390983391122
+      },
+      {
+        "a": 4,
+        "book": 1342,
+        "characters": 563924,
+        "language": "en",
+        "order2_bits": 1.9777314795609309,
+        "order3_bits": 1.9651252916422042,
+        "unigram_entropy": 1.9774552675416643
+      },
+      {
+        "a": 4,
+        "book": 36190,
+        "characters": 451112,
+        "language": "fi",
+        "order2_bits": 1.957607425653659,
+        "order3_bits": 1.9437120440237703,
+        "unigram_entropy": 1.984063304140548
+      }
+    ],
+    "longer_fallback": null,
+    "passed": true,
+    "pilots": [
+      {
+        "a": 6,
+        "anonymous2": {
+          "median_bits_per_character": 0.011625979898255338,
+          "median_llr_nats": 1.1040165807179534,
+          "wins": 50
+        },
+        "anonymous3": {
+          "median_bits_per_character": 0.030159178227041478,
+          "median_llr_nats": 2.8639506617827806,
+          "wins": 51
+        },
+        "length": 137,
+        "named2": {
+          "median_bits_per_character": 0.04841681660155152,
+          "median_llr_nats": 4.597717248910314,
+          "wins": 61
+        },
+        "named3": {
+          "median_bits_per_character": 0.09782612899000387,
+          "median_llr_nats": 9.289683052748515,
+          "wins": 62
+        },
+        "pairs": 64
+      },
+      {
+        "a": 4,
+        "anonymous2": {
+          "median_bits_per_character": 0.020184646533311534,
+          "median_llr_nats": 1.9167575244174628,
+          "wins": 54
+        },
+        "anonymous3": {
+          "median_bits_per_character": 0.041031246741262774,
+          "median_llr_nats": 3.8963749401185055,
+          "wins": 58
+        },
+        "length": 137,
+        "named2": {
+          "median_bits_per_character": 0.037058046817429066,
+          "median_llr_nats": 3.519075251592639,
+          "wins": 55
+        },
+        "named3": {
+          "median_bits_per_character": 0.05853420557153571,
+          "median_llr_nats": 5.5584762794769915,
+          "wins": 60
+        },
+        "pairs": 64
+      }
+    ]
+  },
+  "precheck": {
+    "answer_exact": true,
+    "best_wrong": -118.26817862712524,
+    "case": 170000102,
+    "checkpoint": {
+      "awake_seconds": 101.4489775840193,
+      "remaining_seconds": 12498.55102241598,
+      "stage": "stage0_checkpoint",
+      "utc": "2026-10-29T17:09:06.449031+00:00"
+    },
+    "distinct_wrong_classes": 32,
+    "exact_rows": 45,
+    "input_exact": true,
+    "nine_book_pins_exact": true,
+    "reading": "PASS",
+    "true_rank": 1,
+    "true_score": -109.64794371495749,
+    "walk_counters": {
+      "accepted_complete_moves": 472,
+      "accepted_move_wrong_class_fraction": 0.5550847457627118,
+      "accepted_wrong_class_moves": 262,
+      "complete_single_factor_root_neighbors": 80,
+      "legal_proposals": 1300,
+      "proposals": 2584
+    },
+    "witnesses_scores_ranks_exact": true
+  },
+  "readable_decryptions": 0,
+  "reading": "NO DEMONSTRATED ADDITIVE MARGIN SUCCESS",
+  "stage_completeness": {
+    "bits": "COMPLETE; pilot proxy only, no identifiable98% length",
+    "language_power": "PASS62/64",
+    "margin": "COMPLETE; all24 scores minusInf, margins undefined",
+    "precheck": "PASS",
+    "source_freeze": "COMPLETE"
+  },
+  "support_audit": "SUPPORT_AUDIT.json"
+}
