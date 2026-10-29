@@ -16,3 +16,5 @@ consequences = m.pairs(m.bfs(m.active(x['origins'], enabled)))
 ```
 
 `pilot_graph.json` covers 1,024 graphs and 64 masks against 52 partitions. `pilot_carriers.json` covers true and false overlapping carriers. The regression in `fullpilot` has an edge with two origins (OR), one origin with two premises (AND), and an alternative direct path. None of these is an 83-card cipher theorem. The predecessor's conjunctive union is a sufficient certificate, not a minimal activation formula.
+
+The completed continuation stores one JSONL row per schedule in `generated/continuation_final/scientific/schedules.jsonl`. Each component's root and parent edges form a tree. Each edge names a fully enabled origin, so the tree path between any two vertices certifies their conditional equality. `continuation.validate_certificates` reloads all 1,815 rows and validates every origin, premise bundle, pair-set digest and tree coverage. An enabled but false premise can make such a certificate logically valid and factually wrong about plaintext.
