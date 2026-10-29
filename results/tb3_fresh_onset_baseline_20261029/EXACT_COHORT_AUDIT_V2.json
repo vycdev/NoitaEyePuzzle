@@ -1,0 +1,185 @@
+{
+  "status": "DISCREPANCY",
+  "comparison": "exact rational packet values and literal published decimals",
+  "impact": "T0 b and flatness inclusive side counts differ in pooled and Finnish tables; endpoints and containment agree. Frozen outputs remain unchanged. TB3 side counts, all endpoints and decisions agree.",
+  "discrepancies": [
+    {
+      "cohort": "T0_pooled",
+      "field": "b",
+      "exact_le": 43,
+      "exact_ge": 213,
+      "frozen_float_le": 43,
+      "frozen_float_ge": 214
+    },
+    {
+      "cohort": "T0_pooled",
+      "field": "flatness",
+      "exact_le": 21,
+      "exact_ge": 235,
+      "frozen_float_le": 22,
+      "frozen_float_ge": 235
+    },
+    {
+      "cohort": "T0_fi",
+      "field": "b",
+      "exact_le": 22,
+      "exact_ge": 106,
+      "frozen_float_le": 22,
+      "frozen_float_ge": 107
+    },
+    {
+      "cohort": "T0_fi",
+      "field": "flatness",
+      "exact_le": 7,
+      "exact_ge": 121,
+      "frozen_float_le": 8,
+      "frozen_float_ge": 121
+    }
+  ],
+  "cohorts": {
+    "TB3_pooled": {
+      "b": {
+        "exact_endpoints": [
+          "12125/146",
+          "318409/438"
+        ],
+        "exact_le": 56,
+        "exact_ge": 200,
+        "frozen_float_le": 56,
+        "frozen_float_ge": 200,
+        "contains": true
+      },
+      "flatness": {
+        "exact_endpoints": [
+          "127274/1027",
+          "919094/1027"
+        ],
+        "exact_le": 38,
+        "exact_ge": 218,
+        "frozen_float_le": 38,
+        "frozen_float_ge": 218,
+        "contains": true
+      }
+    },
+    "TB3_en": {
+      "b": {
+        "exact_endpoints": [
+          "12125/146",
+          "52584/73"
+        ],
+        "exact_le": 27,
+        "exact_ge": 101,
+        "frozen_float_le": 27,
+        "frozen_float_ge": 101,
+        "contains": true
+      },
+      "flatness": {
+        "exact_endpoints": [
+          "128270/1027",
+          "886226/1027"
+        ],
+        "exact_le": 20,
+        "exact_ge": 108,
+        "frozen_float_le": 20,
+        "frozen_float_ge": 108,
+        "contains": true
+      }
+    },
+    "TB3_fi": {
+      "b": {
+        "exact_endpoints": [
+          "18395/219",
+          "318409/438"
+        ],
+        "exact_le": 29,
+        "exact_ge": 99,
+        "frozen_float_le": 29,
+        "frozen_float_ge": 99,
+        "contains": true
+      },
+      "flatness": {
+        "exact_endpoints": [
+          "123290/1027",
+          "919094/1027"
+        ],
+        "exact_le": 18,
+        "exact_ge": 110,
+        "frozen_float_le": 18,
+        "frozen_float_ge": 110,
+        "contains": true
+      }
+    },
+    "T0_pooled": {
+      "b": {
+        "exact_endpoints": [
+          "6021/73",
+          "51754/73"
+        ],
+        "exact_le": 43,
+        "exact_ge": 213,
+        "frozen_float_le": 43,
+        "frozen_float_ge": 214,
+        "contains": true
+      },
+      "flatness": {
+        "exact_endpoints": [
+          "137898/1027",
+          "874772/1027"
+        ],
+        "exact_le": 21,
+        "exact_ge": 235,
+        "frozen_float_le": 22,
+        "frozen_float_ge": 235,
+        "contains": true
+      }
+    },
+    "T0_en": {
+      "b": {
+        "exact_endpoints": [
+          "35711/438",
+          "51754/73"
+        ],
+        "exact_le": 21,
+        "exact_ge": 107,
+        "frozen_float_le": 21,
+        "frozen_float_ge": 107,
+        "contains": true
+      },
+      "flatness": {
+        "exact_endpoints": [
+          "137898/1027",
+          "872780/1027"
+        ],
+        "exact_le": 14,
+        "exact_ge": 114,
+        "frozen_float_le": 14,
+        "frozen_float_ge": 114,
+        "contains": true
+      }
+    },
+    "T0_fi": {
+      "b": {
+        "exact_endpoints": [
+          "6187/73",
+          "102097/146"
+        ],
+        "exact_le": 22,
+        "exact_ge": 106,
+        "frozen_float_le": 22,
+        "frozen_float_ge": 107,
+        "contains": true
+      },
+      "flatness": {
+        "exact_endpoints": [
+          "139226/1027",
+          "874772/1027"
+        ],
+        "exact_le": 7,
+        "exact_ge": 121,
+        "frozen_float_le": 8,
+        "frozen_float_ge": 121,
+        "contains": true
+      }
+    }
+  }
+}
