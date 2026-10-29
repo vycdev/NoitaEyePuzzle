@@ -1,0 +1,30 @@
+{
+  "saved_packet_authentication": [
+    {
+      "file": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/static_label_bias_20261029/generated/confirm_packets.jsonl",
+      "sha256": "fb4d8a7b7f003b24933ddf74e5e9793c5b96371827433aa1b8fd3501ae3469c9",
+      "expected": "fb4d8a7b7f003b24933ddf74e5e9793c5b96371827433aa1b8fd3501ae3469c9",
+      "match": true
+    },
+    {
+      "file": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/static_label_bias_20261029/generated/pilot_packets.jsonl",
+      "sha256": "dfa5249dbe1e7a5b7491d292e51779dd5888e80f3dfb067574221b5e95c718c5",
+      "expected": "dfa5249dbe1e7a5b7491d292e51779dd5888e80f3dfb067574221b5e95c718c5",
+      "match": true
+    }
+  ],
+  "shared_components": [
+    "saved step105 source and supplied keys",
+    "step105 Mulberry RNG specification",
+    "step92 fixed structure detector and card scorer"
+  ],
+  "independent_components": [
+    "physical pull-based supplied-key encoder/decoder",
+    "b, C6 and S2 direct counts",
+    "S2 opportunity and position mask audit"
+  ],
+  "limitations": [
+    "source/key factory and action transcript reconstruction not independently rebuilt",
+    "fresh seed list, full study protocol and fresh decoder/scatter audit not completed"
+  ]
+}

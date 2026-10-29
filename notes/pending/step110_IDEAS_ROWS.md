@@ -1,0 +1,3 @@
+| 110 | Static bias independent red-team | INCOMPLETE | Saved supplied-key replay: 16 Hb-m20 and 8 zero-strength packets 24/24 ciphertext and roundtrip; direct b/S2 exact, C6 max error 3.411e-13, S2 opportunity rows 24/24; fixed detector and published scores 16/16 m8 controls. No fresh pilot or confirmation; source/key factory and scatter decoder remain to be independently rebuilt. |
+
+The saved synthetic results replay accurately with their supplied keys, and the structure detector passed its saved positive controls. This does not establish fresh replication of the historical 174/256 corner and 144/256 triple counts, and no readable text appeared.
