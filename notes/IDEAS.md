@@ -1,3 +1,40 @@
+On October 29, 2026, we tested matching symbols after message branches separated, using four different ways to generate artificial text.
+The source choice accounted for 21.1 percent of the matching-count variation, the scrambling rule for 54.4 percent, and their interaction for 20.2 percent.
+The fresh confirmation failed the required reliability check, so we made no new measurement on the Eye messages and did not reject full scrambling.
+All 1,664 included artificial packets decoded correctly with their supplied keys, and no readable Eye text appeared.
+The next task is to work out how matching plaintext affects later matching symbols and test that relationship on independent artificial text branches.
+
+## Post-divergence returns — October 29, 2026
+
+Owner/orchestrator Tier1, step86/lane1. [Report](POST_DIVERGENCE_RETURNS_20261029.md); [summary](../results/post_divergence_returns_20261029/SUMMARY.json). No readable Eye text, fitting, cipher SIGNAL, Tier2 or recovery-gate credit. Pre-outcome independent-source correction and aborted original freeze are preserved.
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier1 / PDR-oracles | Exact suffixes return everywhere, random relations return at chance, and one m8 substitution has the hand-derived support. | Freeze S2/C1/C2 and four source arms; exact32, random4096, handm8, source12 replay16, step83 replay192. | NOTHING / PASS:32;1599/131072 vs1579.18 expected;30/32;16+192exactreplays. | First independent-text adapter corrected before any pilot score inspection;original arrays excluded and clock retained. |
+| 2026-10-29 / Tier1 / PDR-source | Return counts reflect both source sharing and scrambling strength. | Fresh32/law/arm, five deck strengths plus T_v2; four source arms; balanced languages. | UNCLEAR / 768 packets; S2 variance law54.40%,arm21.05%,interaction20.15%. | Finite9-book manufactured source priors; descriptive variance, no causal/population share. |
+| 2026-10-29 / Tier1 / PDR-confirm-A | Both m8 and m16 exceed full95 in>=80% of packets in source A. | Fresh64each m8/m16/full,32m32; strictupper95=29. | UNCLEAR / PASS: m8 64/64=100.00%;m16 64/64=100.00%. | Every arm must pass; failure stops refs/Eye and does not exclude a mechanism. |
+| 2026-10-29 / Tier1 / PDR-confirm-B | Both m8 and m16 exceed full95 in>=80% of packets in source B. | Fresh64each m8/m16/full,32m32; strictupper95=21. | UNCLEAR / PASS: m8 64/64=100.00%;m16 64/64=100.00%. | Every arm must pass; failure stops refs/Eye and does not exclude a mechanism. |
+| 2026-10-29 / Tier1 / PDR-confirm-C | Both m8 and m16 exceed full95 in>=80% of packets in source C. | Fresh64each m8/m16/full,32m32; strictupper95=31. | NOTHING / FAIL: m8 5/64=7.81%;m16 4/64=6.25%. | Every arm must pass; failure stops refs/Eye and does not exclude a mechanism. |
+| 2026-10-29 / Tier1 / PDR-confirm-D | Both m8 and m16 exceed full95 in>=80% of packets in source D. | Fresh64each m8/m16/full,32m32; strictupper95=22. | UNCLEAR / PASS: m8 64/64=100.00%;m16 63/64=98.44%. | Every arm must pass; failure stops refs/Eye and does not exclude a mechanism. |
+| 2026-10-29 / Tier1 / PDR-bracket | One of S2/C1/C2 orders8>16>32 with>=80% upper95 power in every arm. | All3pairwise directions,all4arms;fixedpriority. | NOTHING / NONE; detailsinPilotB. | No after-confirmation reselection; no Eye m bracket if no candidate. |
+| 2026-10-29 / Tier1 / PDR-validation | Independent definitions reproduce frozen statistics and supplied-key packet validity. | Python16random packets;all3stats,rows/bands;allroundtrips. | NOTHING / PASS:48statchecks,0differences;1664 packets / 1708928 characters,0doubles. | Eye NOT_RUN;noowner-gatecredit. |
+
+NEXT: Derive and validate a bound on post-divergence ciphertext returns conditional on plaintext agreement, using fresh synthetic branch-text sources without Eye access.
+
+## Integrated completed lane rows
+
+Marathon 8 stopped at its required control gate: m8 passed, shuffled outputs failed every structure check, and full mixing also failed flatness because a rounded Eye value sat just above an equal unrounded endpoint. No new encoders, source-law fixes, context decks or Eye probes were run, and no readable Eye plaintext appeared.
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier1 / IM8-controls | m8 passes the card; full fails only b/T_b; shuffled full fails every structure item. | 128 fresh plants/arm,64EN64FI,unchanged step76 sampler,step82 codec/scorer,scope8counter. | NOTHING / mandatory STOP: m8 PASS,joint99/128;full fails flatness,b,T_b,joint107/128;shuffled six structure hits0/128 each. Positive controls0doubles;384codec checks/256distinct keyed packets. | No later stages; no new encoder rejection, readable Eye output, fit, SIGNAL or gate credit. [Report](MARATHON8_20261029.md), [gate](../results/marathon8_20261029/CONTROL_GATE.json). |
+| 2026-10-29 / Tier1 / IM8-precision | Frozen three-decimal display and stored exact value can give different endpoint decisions. | Saved synthetic output integer arithmetic only; no new draws or Eye computation. | UNCLEAR / boundary diagnosed: full rank125flatness159644/1027=155.4469328140214 equals stored exact; scored155.447 is0.00006718598higher. Rule preserved; STOP stands. | Deterministic precision issue,not full-family exclusion or a corrected rerun; no changed card/seeds. [Diagnosis](../results/marathon8_20261029/BOUNDARY_DIAGNOSIS.json). |
+| 2026-10-29 / Tier1 / IM8-verification | Reused card/scoring functions and control summaries reproduce exactly. | CardSHA;12functionASTs;384integer flatness/double checks;1152body-multiset checks;8native scope8checks. | NOTHING / PASS: carda0fedbd6…;all checks pass,0native caps;384roundtrip invocations/394368characters includes repeated full before shuffle. | Shuffled outputs are not claimed decryptions; no blind unknown-key recovery. [Checks](../results/marathon8_20261029/SAVED_PACKET_CHECKS.json). |
+
+NEXT: Freeze a precision-consistent successor fingerprint card and validate its three control laws on fresh synthetic packets. Requires new direction; not started here.
+
+## Previous daily summary and ledger
+
 On October 29, 2026, we tested whether nearby repeated passages preserve the same symbol mapping across a short break.
 Only three of sixty-four artificial packets with eight swaps contained a usable passage pair, and none did with sixteen swaps or full mixing.
 A separate count of matching symbols after a shared beginning separated both swap models from full mixing in all sixty-four examples, but this first sample does not confirm that result.

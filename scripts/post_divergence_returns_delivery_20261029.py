@@ -1,0 +1,130 @@
+"""Report and ledger delivery for the frozen step86 receipts; no target input."""
+import datetime as dt
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import sys
+ROOT=Path(__file__).resolve().parents[1]
+OUT=ROOT/'results/post_divergence_returns_20261029'
+def read(n):return json.loads((OUT/n).read_text())
+def save(n,x):(OUT/n).write_text(json.dumps(x,indent=2,allow_nan=False)+'\n')
+def pct(x):return f'{100*x:.2f}%'
+def qtext(d):return '/'.join('NA' if d['quantiles'][q] is None else f"{d['quantiles'][q]:.4g}" for q in ['0.05','0.5','0.95'])
+NEXT='Derive and validate a bound on post-divergence ciphertext returns conditional on plaintext agreement, using fresh synthetic branch-text sources without Eye access.'
+def report():
+    a,b,v=read('PILOT_A.json'),read('PILOT_B.json'),read('VALIDATION.json')
+    passed=b['pass_gate'];sha=(OUT/'PROTOCOL.sha256').read_text().strip();vr=a['S2_variance'];fr=vr['fractions']
+    summary=dict(primary_gate=passed,failed_arms=b['failed_arms'],pilot_A_source_fraction=fr['arm'],pilot_A_law_fraction=fr['law'],pilot_A_interaction_fraction=fr['interaction'],Pilot_B=b['arms'],bracket_statistic=b['bracket_statistic'],packets=v['packets'],roundtrip_characters=v['roundtrip_characters'],Eye_read=passed,readable_Eye_text=False,full_rejected=read('EYE_RANKS.json')['full_rejected'] if passed else None,next=NEXT)
+    save('SUMMARY.json',summary)
+    lines=['# Post-divergence returns — October 29, 2026','']
+    if not passed:
+        lines += [f"**The source-robust confirmation gate fails in arm(s) {', '.join(b['failed_arms'])}. No Eye statistic was computed, full mixing is not rejected, and no mixing strength is excluded or bracketed by an Eye comparison.** No readable Eye text appeared. The strong selection-pilot separation was conditional on shared plaintext continuation, not a demonstrated source-independent mixing test.",'']
+    else:
+        er=read('EYE_RANKS.json');lines += [f"The source-robust primary confirmation gate passes. Eye S2 is **{er['values']['S2']}**; the default full-mixing upper add-one p is **{er['cells']['A_full']['S2']['upper_p']:.8f}**. Full mixing under this frozen key/source prior is {'rejected' if er['full_rejected'] else 'not rejected'}. No readable Eye text appeared.",'']
+    lines += ['Owner/orchestrator Tier 1, step86/lane1. Conservative UTC start **2026-10-29T09:50:25Z**, three-hour measured awake cap including interrupted setup, research and delivery. The never-sleeping Mac charges the greater of UTC elapsed and venv-Python monotonic elapsed plus setup charge; [CLOCK.jsonl](../results/post_divergence_returns_20261029/CLOCK.jsonl) records stage boundaries. At most one Python controller and one single-thread Node worker; all children awaited. No subagents, fitting, cipher SIGNAL, Tier2 promotion or recovery-gate credit.','',
+      '## Freeze, pre-outcome correction and historical overlap','',
+      f"The final [PROTOCOL.json](../results/post_divergence_returns_20261029/PROTOCOL.json) SHA-256 is **`{sha}`**, recorded before every included new plant. Its code, transitive imports and nine exact public-book hashes are pinned. Definitions, source parameters, seeds and gates were unchanged after this final freeze.",'',
+      'The first freeze (`920e1045c3ab120ed135860eb7a3a85379a35de16a71f09c81a917f5fc28aa94`) used an insufficient independent-text adapter: it replaced text only after each body’s longest opening and retained artificial sharing after earlier tree splits. **Before inspecting any new packet score, distribution or power**, the own controller was interrupted, its child awaited, and all pilot output was quarantined. Progress counts and hand-oracle results were the only inspected outputs. The corrected arm redraws independently at every split; all included pilot/reference namespaces move from86… to87…. The [pre-outcome correction](../results/post_divergence_returns_20261029/PREOUTCOME_CORRECTION.json), original protocol/clock/oracles and ignored original code/arrays remain preserved. The aborted plants earn no result or validation credit; their elapsed time remains charged.','',
+      'Step83’s [map-continuity pilot](MAP_CONTINUITY_20261029.md), protocol `67d7037bd12db4690163639261ea0229fb6af3cc289806754d5e94e0ad407480`, selected S2 with medians222/95/12 for m8/m16/full, but failed its separate detected-pair availability gate. Those selected values are historical, not confirmation. This task imports its **exact `rejoins` function**, and reproduces all 192 PilotA S2 values before new included plants.','',
+      'The [October23 divergence study](DIVERGENCE_PROFILES_AND_TEXT_HUNT_20261023.md#3-post-divergence-coincidence-and-lag-four) already reports **56/900** equalities over all36 pairs in `[d,d+25)` and also56/900 in `[d+1,d+26)`, compared with900/83 ≈ **10.84** under uniform independent labels. It calls thoroughly mixing random-deck controls “strained”, while limiting that observation to its sampled keys/null. S2 uses **32** positions strictly after the first mismatch, excludes that mismatch, truncates at the shorter body, and restricts pairs to those with a nonempty exact shared prefix. It is not the historical25-position count, a fresh held-out discovery, or a universal deck theorem.','',
+      '## Frozen statistics and source arms','',
+      '* **S2:** pooled ciphertext equalities at matching positions `d+1..min(d+32,n-1)` for every eligible unordered message pair. Every isolated return counts. No eligible pair gives missing.','* **C1:** `(late/17)/(early/7)` using distance bands `[1,8)`, `[8,16)`, `[16,33)`. Distance32 is included. Zero early count gives missing; nominal widths are retained if a window truncates.','* **C2:** average total S2 returns among pairs with at least one return beyond distance4. No such pair gives missing. Neither proposed normalization is presumed source-independent.','',
+      'Missing stays missing and every packet remains in every denominator. Missing reference values occupy conservative +infinity slots for upper-tail order statistics; a missing test can never reject. Quantiles use the inverse empirical CDF, without interpolation.','',
+      '| Arm | Source law |','| --- | --- |','| A | Exact step76 totalEye,12% different-letter substitutions, four forced motif copies at lags30/35 and .6 optional memberships. |','| B | Exact step77 no-copy adapter; manufactured common continuation and12% substitutions retained. |','| C | At every opening-tree split, each child group gets an independent contiguous natural-text suffix from the same pinned book; retain only the required distinct fork labels. Child members share until their next split. No inserted motifs or extra substitutions. |','| D | Same source algorithm with substitution threshold changed12→30, then identical default motif locations/tokens. |','',
+      'Every packet has the unchanged nine-body lengths and opening tree, 1027 characters, one of the same nine pinned books, and a shared reset key. Source pairing across laws, equal English/Finnish counts and all nine books are checked in every cell. m4/m8/m16/m32 change only the `m` argument to the unchanged key factory. The full-XGAK prior is separate, not a proved finite-m limit. Step82’s independent physical emit/decode loops, T_v2 encoder, and unchanged iteration58 detector are reused; the detector supplies only a passage-count audit and never selects packets.','',
+      '## Oracles','',
+      'All [oracles](../results/post_divergence_returns_20261029/ORACLES.json) pass. Identical suffixes after divergence give 32 returns. In 4096 uniformly random 83-card relations,1599/131072 opportunities return, versus1579.18 expected. The hand-built legal 83-card m8 example uses readers0/40, a common+1 cycle and eight swaps per action: one substitution at d=1 changes only post-divergence distances 3/4 in the 32-position window, so **30/32 return**. Both messages supplied-key roundtrip. The 12% source adapter reproduces 16 imported source packets exactly; the S2 oracle reproduces all 192 step83 PilotA values.','',
+      '## Pilot A: source sweep','',
+      'Fresh 32 packets per law per arm, 16 English/16 Finnish, **768 included packets**. Each cell below is 5th/median/95th. T_v2 is descriptive and excluded from the variance decomposition.','',
+      '| Arm | Law | S2 | C1 | C2 | Missing S2/C1/C2 |','| --- | --- | ---: | ---: | ---: | ---: |']
+    for arm,laws in a['cells'].items():
+        for law,d in laws.items():lines.append(f"| {arm} | {law} | {qtext(d['S2'])} | {qtext(d['C1'])} | {qtext(d['C2'])} | {'/'.join(str(d[s]['missing']) for s in ['S2','C1','C2'])} |")
+    lines += ['',f"A balanced raw-S2 two-way descriptive variance decomposition over the **640 deck packets** assigns **{pct(fr['law'])}** to the law, **{pct(fr['arm'])}** to the source arm, **{pct(fr['interaction'])}** to their interaction and **{pct(fr['residual'])}** to within-cell variation. The arm/law sum-of-squares ratio is **{vr['source_to_law']:.4f}**. These are finite-study fractions, not causal population shares or inferential ANOVA probabilities; source and key priors limit transfer.",'',
+      '## Pilot B: fresh confirmation and bracket gate','',
+      'Fresh 64 each m8/m16/full and 32 m32 per arm, equal languages, **896 packets**. The primary gate requires at least80% of **both** m8 and m16 packets strictly above their own arm’s full upper95 point, in **every** arm. This is a prospective plug-in empirical power gate, not a confidence lower bound on population power.','',
+      '| Arm | Full upper95 | m8 hits/64; power | m16 hits/64; power | Pass both? |','| --- | ---: | ---: | ---: | --- |']
+    for arm,d in b['arms'].items():lines.append(f"| {arm} | {d['m8']['upper95']} | {d['m8']['hits']}/64; {pct(d['m8']['power'])} | {d['m16']['hits']}/64; {pct(d['m16']['power'])} | {all(x['power']>=.8 for x in d.values())} |")
+    lines += ['', 'The secondary bracket rule uses the same high direction and strict upper95 threshold for each of m8>m16, m16>m32 and m8>m32. Every comparison in every arm must reach80%; fixed preference order is S2, C1, C2. Empirical pairwise strict superiority is retained separately in [PILOT_B.json](../results/post_divergence_returns_20261029/PILOT_B.json), and is not substituted for this rule.','',
+      '| Statistic | Arm | m8>m16 power | m16>m32 power | m8>m32 power |','| --- | --- | ---: | ---: | ---: |']
+    for s,arms in b['bracket'].items():
+        for arm,d in arms.items():lines.append(f"| {s} | {arm} | {pct(d['m8>m16']['power'])} | {pct(d['m16>m32']['power'])} | {pct(d['m8>m32']['power'])} |")
+    lines += ['',f"Bracket statistic: **{b['bracket_statistic'] or 'none'}**. "+('No candidate can bracket m by this mechanism at Eye length across all frozen source arms.' if not b['bracket_statistic'] else 'This is a secondary source-conditional discriminator only.'),'']
+    if not passed:
+        lines += ['## Stopped stages and conclusion','',f"Primary gate failure in **{', '.join(b['failed_arms'])}** stops Stage3 references and Stage4 Eye access. No 400-packet full/m8/m16 reference,128-packet descriptive/sensitivity reference, Eye S2/C1/C2, Eye per-pair list, rank, central95 containment table or raw reconciliation was computed. They are **unavailable, not zero**. The primary test would have been the sole default-arm upper add-one rank against400 full references, at floor1/401; no such p exists here.",'',
+          'Full mixing is **not rejected**. No claim about which m values are compatible with the Eyes can follow from an unrun Eye comparison. In particular, neither m8 nor m16 is excluded, and m4/m32/full/T_v2 remain untested by this new statistic. The independent-branch source control shows why mixing strength cannot be inferred from returns alone without a justified continuation law. The historical56/900 remains a historical descriptive result; this task neither regrades it nor supplies a new universal-family exclusion.','']
+    else:
+        er=read('EYE_RANKS.json');eye=read('EYE.json');lines += ['## Single Eye computation','',f"S2={er['values']['S2']}; full default upper p={er['cells']['A_full']['S2']['upper_p']}. All other ranks and central95 containment are descriptive. The target has been historically exposed; no fresh target holdout is claimed.",'','| Pair | First mismatch d | Window | Returns |','| --- | ---: | --- | ---: |']
+        for p in eye['detail']:lines.append(f"| {eye['names'][p['i']]}/{eye['names'][p['j']]} | {p['divergence']} | [{p['start']},{p['end']}) | {p['count']} |")
+        first25=sum(sum(d<=25 for d in p['distances']) for p in eye['detail']);lines += ['',f"The first25 post-mismatch positions in these per-pair components total{first25}; the additional distances26..32 supply{er['values']['S2']-first25}. Historical shifted25-window total56/900 is {'reproduced' if first25==56 else 'different because of the stated pair/window convention'}.",'','| Arm/law | Eye S2 | <= / n | >= / n | Upper add-one | Central95 | Contains? |','| --- | ---: | ---: | ---: | ---: | --- | --- |']
+        for cell,d in er['cells'].items():
+            x=d['S2'];lines.append(f"| {cell} | {er['values']['S2']} | {x['le']}/{x['n']} | {x['ge']}/{x['n']} | {x['upper_p']:.8f} | {x['central95']} | {x['contains']} |")
+        lines += ['']
+    lines += ['## Validation, preservation and delivery','',
+      f"All **{v['packets']} included packets / {v['roundtrip_characters']:,} characters** supplied-key roundtrip and have **zero adjacent doubles**. Independent Python code recomputes all three frozen statistics on 16 seeded random packets: **48 statistic checks, zero differences**, plus exact per-pair rows and band/reconvergence components. Source hashes agree across paired laws; every cell has equal languages, all nine books and distinct key hashes. See [VALIDATION.json](../results/post_divergence_returns_20261029/VALIDATION.json), [COHORT_AUDIT.json](../results/post_divergence_returns_20261029/COHORT_AUDIT.json), and compact [PILOT_VALUES.tsv](../results/post_divergence_returns_20261029/PILOT_VALUES.tsv). "+('The saved sole-read Eye bodies also pass independent replay.' if passed else 'The Eye replay is correctly skipped because Eye access was never reached.'),'',
+      'The standalone reproduction entry point additionally regenerated **all eight pilot array files byte-for-byte**, using the identical final seeds rather than new research draws; [REPLAY_CHECKS.json](../results/post_divergence_returns_20261029/REPLAY_CHECKS.json) records the matching hashes. A Stage5 physical strengthening of the frozen identical-suffix oracle uses identical legal m8 actions with distinct readers: the single substituted letter emits a different output but leaves identical updated decks, yielding all32returns as predicted. See [IDENTICAL_DECK_ORACLE.json](../results/post_divergence_returns_20261029/IDENTICAL_DECK_ORACLE.json). This adds no statistic, source adjustment or cohort.','',
+      'Bulk arrays, own original aborted code and caches remain ignored, with size/SHA commitments in [GENERATED_MANIFEST.json](../results/post_divergence_returns_20261029/GENERATED_MANIFEST.json). Exact commands and fresh-checkout instructions are in [REPRODUCE.md](../results/post_divergence_returns_20261029/REPRODUCE.md). Only own repository paths were written; no other clone was accessed. No scratch/private fixture, historical plaintext answer, game/save data, login, download/install, contact, external research post, other-process intervention, settings or power/event logs were accessed. AGENTS.md and imported historical code/receipts are unchanged. The 98%-plus-proven-equivalence owner recovery gate is unchanged and earns zero credit.','',
+      'Completed pending ledger fragments are folded and deleted when present; the top daily summary contains five plain-English full sentences. The existing mixing-strength map node is updated, the map rebuilt/tested and staged artifact budget checked. Final delivery and Git work remain charged to the same cap.','',
+      'NEXT: '+NEXT]
+    (ROOT/'notes/POST_DIVERGENCE_RETURNS_20261029.md').write_text('\n'.join(lines)+'\n')
+def ledger():
+    b,a,v=read('PILOT_B.json'),read('PILOT_A.json'),read('VALIDATION.json');fr=a['S2_variance']['fractions']
+    p=ROOT/'notes/IDEAS.md';old=p.read_text();assert '## Post-divergence returns — October 29, 2026' not in old
+    if not b['pass_gate']:
+        daily=['On October 29, 2026, we tested matching symbols after message branches separated, using four different ways to generate artificial text.',f"The source choice accounted for {100*fr['arm']:.1f} percent of the matching-count variation, the scrambling rule for {100*fr['law']:.1f} percent, and their interaction for {100*fr['interaction']:.1f} percent.",'The fresh confirmation failed the required reliability check, so we made no new measurement on the Eye messages and did not reject full scrambling.',f"All {v['packets']:,} included artificial packets decoded correctly with their supplied keys, and no readable Eye text appeared.",'The next task is to work out how matching plaintext affects later matching symbols and test that relationship on independent artificial text branches.']
+    else:
+        er=read('EYE_RANKS.json');daily=['On October 29, 2026, we tested matching symbols after message branches separated under four artificial text sources.','The fresh confirmation passed the required reliability check for both scrambling strengths under every source.',f"The Eye messages gave {er['values']['S2']} matching symbols, with an upper-tail probability of {er['cells']['A_full']['S2']['upper_p']:.5f} under the default fully scrambled reference.",f"All {v['packets']:,} artificial packets decoded correctly with their supplied keys, and no readable Eye text appeared.",'The next task is to test the relationship between matching plaintext and matching symbols on independent artificial text branches.']
+    body=['## Post-divergence returns — October 29, 2026','', 'Owner/orchestrator Tier1, step86/lane1. [Report](POST_DIVERGENCE_RETURNS_20261029.md); [summary](../results/post_divergence_returns_20261029/SUMMARY.json). No readable Eye text, fitting, cipher SIGNAL, Tier2 or recovery-gate credit. Pre-outcome independent-source correction and aborted original freeze are preserved.','', '| Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits |','| --- | --- | --- | --- | --- |',
+      '| 2026-10-29 / Tier1 / PDR-oracles | Exact suffixes return everywhere, random relations return at chance, and one m8 substitution has the hand-derived support. | Freeze S2/C1/C2 and four source arms; exact32, random4096, handm8, source12 replay16, step83 replay192. | NOTHING / PASS:32;1599/131072 vs1579.18 expected;30/32;16+192exactreplays. | First independent-text adapter corrected before any pilot score inspection;original arrays excluded and clock retained. |',
+      f"| 2026-10-29 / Tier1 / PDR-source | Return counts reflect both source sharing and scrambling strength. | Fresh 32/law/arm, five deck strengths plus T_v2; four source arms; balanced languages. | UNCLEAR / {a['packets']}packets; S2 variance law{pct(fr['law'])},arm{pct(fr['arm'])},interaction{pct(fr['interaction'])}. | Finite9-book manufactured source priors; descriptive variance, no causal/population share. |"]
+    for arm,d in b['arms'].items():body.append(f"| 2026-10-29 / Tier1 / PDR-confirm-{arm} | Both m8 andm16 exceed full95 in>=80% of packets in source{arm}. | Fresh 64each m8/m16/full,32m32; strictupper95={d['m8']['upper95']}. | {'UNCLEAR / PASS' if all(x['power']>=.8 for x in d.values()) else 'NOTHING / FAIL'}: m8 {d['m8']['hits']}/64={pct(d['m8']['power'])};m16 {d['m16']['hits']}/64={pct(d['m16']['power'])}. | Every arm must pass; failure stops refs/Eye and does not exclude a mechanism. |")
+    body += [f"| 2026-10-29 / Tier1 / PDR-bracket | One of S2/C1/C2 orders8>16>32 with>=80% upper95 power in every arm. | All3pairwise directions,all4arms;fixedpriority. | {'UNCLEAR / '+b['bracket_statistic'] if b['bracket_statistic'] else 'NOTHING / NONE'}; detailsinPilotB. | No after-confirmation reselection; no Eye m bracket if no candidate. |",f"| 2026-10-29 / Tier1 / PDR-validation | Independent definitions reproduce frozen statistics and supplied-key packet validity. | Python16random packets;all3stats,rows/bands;allroundtrips. | NOTHING / PASS:48statchecks,0differences;{v['packets']}packets/{v['roundtrip_characters']}characters,0doubles. | Eye{'computed only afterpass' if b['pass_gate'] else 'NOT_RUN'};noowner-gatecredit. |",'', 'NEXT: '+NEXT,'']
+    # Only completed, stable *.md fragments are eligible; partial temp files excluded.
+    pending=ROOT/'notes/pending';folded=[]
+    if pending.exists():
+        for f in sorted(pending.glob('*_IDEAS_ROWS.md')):
+            before=f.stat();text=f.read_text();after=f.stat()
+            if before.st_size!=after.st_size or before.st_mtime_ns!=after.st_mtime_ns or not text.endswith('\n') or (dt.datetime.now().timestamp()-after.st_mtime)<60:continue
+            folded.append(dict(path=str(f.relative_to(ROOT)),bytes=after.st_size,sha256=hashlib.sha256(text.encode()).hexdigest()))
+            def relative_link(m):
+                target=m[1]
+                if '://' in target or target.startswith(('/', '#')):return m[0]
+                return ']('+os.path.relpath((f.parent/target).resolve(),p.parent)+')'
+            text=re.sub(r'\]\(([^)]+)\)',relative_link,text)
+            body+=['## Integrated lane research rows','',text.rstrip(),''];f.unlink()
+    save('PENDING_INTEGRATION.json',dict(folded=folded,rule='Only newline-terminated files stable across read and older than60s; incomplete/recent files left for a later run.'))
+    p.write_text('\n'.join(daily)+'\n\n'+'\n'.join(body)+'\n## Previous daily summary and ledger\n\n'+old)
+    mp=ROOT/'data/research-map.json';data=json.loads(mp.read_text());nodes=data['nodes'];node=next(n for n in nodes if n['id']=='fingerprint-catalogue')
+    node['description']+=' Step86 freezes post-divergence identity returns and two proposed source normalizations, sweeps five deck strengths plus tracker across four source laws, and independently confirms default/no-copy/branch-text/heavier-edit controls before any Eye access.'
+    node['entryCondition']+=' Owner authorizes up tothree frozen deterministic Eye statistics only if bothm8/m16 reach80% above full95 in every source arm; no fitting.'
+    node['rule']+=' Post-divergence: exactstep83S2,32postforkpositions;C1late/early,C2returnsperreconvergingpair;32/law/4armsA,64m8/m16/full+32m32B;everyarm/both>=80%;elseSTOPallrefs/Eye;oneprimaryEyeS2upperfull400only.'
+    powers=';'.join(f"{arm}:8={d['m8']['hits']}/64,16={d['m16']['hits']}/64" for arm,d in b['arms'].items())
+    node['observed']+=f" Step86:{a['packets']}source-sweep+896confirmation;S2variance law{pct(fr['law'])}/arm{pct(fr['arm'])}/interaction{pct(fr['interaction'])};PilotB{powers};primary{'PASS' if b['pass_gate'] else 'FAIL'};bracket={b['bracket_statistic']};{v['packets']}roundtrips/{v['roundtrip_characters']}chars,0doubles;independent16/48stats0differences;Eye{'reached' if b['pass_gate'] else 'NOT_RUN'}."
+    node['limits']+=' SourceC corrected before any new pilot score inspection;original aborted protocol/code/arrays preserved,excluded,elapsedcharged;newfreeze/freshnamespace. Sourcearm effects and interaction prevent a source-free mixing interpretation;finite empirical powers are not population guarantees. A stopped Eye comparison supplies no rejection,compatibilityrange or model exclusion.'
+    node['next']=NEXT
+    node['evidence'] += [dict(path='notes/POST_DIVERGENCE_RETURNS_20261029.md',label='Four-source return sweep, independent confirmation and gate verdict'),dict(path='results/post_divergence_returns_20261029/PROTOCOL.json',label='Frozen return statistics,source laws and one-primary gate'),dict(path='results/post_divergence_returns_20261029/PILOT_B.json',label='All primary and bracket powers by source arm')]
+    mp.write_text(json.dumps(data,indent=2,ensure_ascii=True)+'\n')
+def reproduce():
+    """Seed replay into a new ignored subtree; never overwrite original receipts."""
+    import importlib.util
+    import subprocess
+    import time
+    spec=importlib.util.spec_from_file_location('pdr',ROOT/'scripts/post_divergence_returns_20261029.py')
+    r=importlib.util.module_from_spec(spec);spec.loader.exec_module(r);r.verify()
+    dest=OUT/'generated'/('replay_'+dt.datetime.now(dt.timezone.utc).strftime('%Y%m%dT%H%M%SZ'))
+    dest.mkdir();(dest/'tmp').mkdir();(dest/'cache').mkdir()
+    env=dict(os.environ,TMPDIR=str(dest/'tmp'),XDG_CACHE_HOME=str(dest/'cache'),NOITA_DATA_ROOT=str(ROOT),PYTHONDONTWRITEBYTECODE='1')
+    original={Path(x['path']).name:x['sha256'] for x in read('GENERATED_MANIFEST.json')['files'] if '/preoutcome_abort/' not in x['path']}
+    protocol=read('PROTOCOL.json');checks=[]
+    for stage in ['A','B']:
+        for arm in 'ABCD':
+            counts={l:32 for l in ['m4','m8','m16','m32','full','T_v2']} if stage=='A' else dict(m8=64,m16=64,full=64,m32=32)
+            trials=r.balanced(protocol['seeds'][stage][arm],max(counts.values()))
+            jobs=[dict(law=l,trial=t,key_trial=t,arm=arm,stage=stage) for i,t in enumerate(trials) for l,n in counts.items() if i<n]
+            src=dest/(stage+'_'+arm+'_jobs.json');src.write_text(json.dumps(jobs));output=dest/(stage+'_'+arm+'_packets.jsonl')
+            subprocess.run(r.NODE+[str(ROOT/'scripts/post_divergence_returns_20261029.cjs'),'batch',str(src),str(output),str(time.time()+1800)],env=env,cwd=ROOT,timeout=1800,check=True)
+            actual=hashlib.sha256(output.read_bytes()).hexdigest();assert actual==original[output.name]
+            checks.append(dict(file=output.name,sha256=actual,exact=True))
+    (dest/'REPLAY_CHECKS.json').write_text(json.dumps(checks,indent=2)+'\n');print(json.dumps(dict(status='PASS',exact_packet_files=len(checks),output=str(dest))))
+if __name__=='__main__':globals()[sys.argv[1]]()
