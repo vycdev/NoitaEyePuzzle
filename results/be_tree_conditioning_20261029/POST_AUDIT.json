@@ -1,0 +1,110 @@
+{
+  "status": "PASS",
+  "seed_ordered_trials": [
+    137100000,
+    137100001,
+    137100002,
+    137100003,
+    137100004,
+    137100005,
+    137100006,
+    137100007,
+    137100008,
+    137100009,
+    137100010,
+    137100011,
+    137100012,
+    137100013,
+    137100014,
+    137100015,
+    137100016,
+    137100017,
+    137100018,
+    137100019,
+    137100020,
+    137100021,
+    137100022,
+    137100023,
+    137100024,
+    137100025,
+    137100026,
+    137100027,
+    137100028,
+    137100029,
+    137100030,
+    137100031
+  ],
+  "repaired_column_reconstructions": 32,
+  "independent_decodes_and_scalar_return_rescores": 96,
+  "source_counts": {
+    "rollback_columns": 126,
+    "rollback_changed_characters": 737,
+    "rejection_changed_characters_vs_baseline": 6389,
+    "rejection_baseline_copy_events_total": 2087,
+    "rejection_baseline_copy_events_intact": 2047,
+    "repair_changed_characters_vs_baseline": 6717,
+    "repair_baseline_copy_events_total": 2087,
+    "repair_baseline_copy_events_intact": 2055
+  },
+  "first_children_by_fork": {
+    "2": {
+      "[0, 1, 2]": 130,
+      "[3, 4, 5, 6, 7, 8]": 126
+    },
+    "5": {
+      "[5]": 85,
+      "[3]": 90,
+      "[4, 6, 7, 8]": 81
+    },
+    "9": {
+      "[6, 7, 8]": 125,
+      "[4]": 131
+    },
+    "20": {
+      "[6]": 91,
+      "[7]": 84,
+      "[8]": 81
+    },
+    "24": {
+      "[0]": 86,
+      "[1]": 81,
+      "[2]": 89
+    }
+  },
+  "accepted_children_by_fork": {
+    "2": {
+      "[0, 1, 2]": 256
+    },
+    "5": {
+      "[5]": 90,
+      "[3]": 87,
+      "[4, 6, 7, 8]": 79
+    },
+    "9": {
+      "[6, 7, 8]": 125,
+      "[4]": 131
+    },
+    "20": {
+      "[6]": 80,
+      "[7]": 89,
+      "[8]": 87
+    },
+    "24": {
+      "[0]": 86,
+      "[1]": 83,
+      "[2]": 87
+    }
+  },
+  "books": {
+    "11940": 22,
+    "13691": 22,
+    "13920": 21,
+    "36190": 21,
+    "7000": 21,
+    "45046": 21,
+    "1400": 43,
+    "1342": 43,
+    "5186": 42
+  },
+  "note": "baseline copy event intact means the complete event token sequence survives in the final plaintext; edited intervals reported separately in RESULTS"
+}
