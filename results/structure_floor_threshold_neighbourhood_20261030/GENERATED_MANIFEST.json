@@ -1,12 +1,30 @@
 {
-  "utc": "2026-10-29T23:35:09.700945+00:00",
+  "utc": "2026-10-29T23:37:08.472448+00:00",
   "files": [
     {
       "path": "results/structure_floor_threshold_neighbourhood_20261030/generated/pilot.json",
       "bytes": 5955,
       "sha256": "6dcfb53324f56ae011a2a5c19bb4f39a57acdcad00c9ec2a0852e5be82980d7a",
       "reconstruction": "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python results/structure_floor_threshold_neighbourhood_20261030/pilot_partial.py > results/structure_floor_threshold_neighbourhood_20261030/generated/pilot.json"
+    },
+    {
+      "path": "results/structure_floor_threshold_neighbourhood_20261030/generated/artificial.jsonl",
+      "bytes": 1675,
+      "sha256": "aa0ca43dc4ab9df16cd663b85faad259be0fb2ee919bba42bc01f58d25af3469",
+      "reconstruction": "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python results/structure_floor_threshold_neighbourhood_20261030/followup_controls.py"
+    },
+    {
+      "path": "results/structure_floor_threshold_neighbourhood_20261030/generated/score_artificial.jsonl",
+      "bytes": 5379,
+      "sha256": "228e60f9cf808d058680daa9aa2a2bcb9981a8503585dea6610c866d1d9f4850",
+      "reconstruction": "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python results/structure_floor_threshold_neighbourhood_20261030/score_controls.py"
+    },
+    {
+      "path": "results/structure_floor_threshold_neighbourhood_20261030/generated/score_artificial_report.json",
+      "bytes": 2137,
+      "sha256": "57ff236fa8d40b44a35bfe20a7b457bff6e8ee4552162b68d949429d8bdc7673",
+      "reconstruction": "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python results/structure_floor_threshold_neighbourhood_20261030/score_controls.py"
     }
   ],
-  "note": "elapsed seconds are measured at run time and therefore output bytes change on reconstruction; compare all fields except seconds."
+  "note": "pilot elapsed seconds vary on reconstruction; compare all other fields. Commands overwrite only this task\u2019s generated files."
 }
