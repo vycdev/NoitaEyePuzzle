@@ -1,0 +1,106 @@
+{
+  "capability": {
+    "128": {
+      "lower_one_sided_95": 0.9985383094126193,
+      "mean_flat": 0.06654739379882812,
+      "mean_plant": 0.9087257385253906,
+      "mean_separation": 0.8421783447265625,
+      "min_separation": 0.734375,
+      "pass_": true,
+      "replicates": 2048,
+      "success": 2048
+    },
+    "256": {
+      "lower_one_sided_95": 0.9985383094126193,
+      "mean_flat": 0.06625938415527344,
+      "mean_plant": 0.9095668792724609,
+      "mean_separation": 0.8433074951171875,
+      "min_separation": 0.7421875,
+      "pass_": true,
+      "replicates": 2048,
+      "success": 2048
+    }
+  },
+  "fixtures": {
+    "boundaries": true,
+    "clipping": true,
+    "corruptions_detected": [
+      "count",
+      "predicate",
+      "missing",
+      "duplicate"
+    ],
+    "exhaustive_pairs": 16129,
+    "witnesses": [
+      {
+        "counts": [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "equal_lags": [
+          1,
+          5,
+          9,
+          17
+        ],
+        "opportunities": [
+          4,
+          4,
+          8,
+          16,
+          32
+        ]
+      },
+      {
+        "counts": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "equal_lags": [
+          1,
+          5,
+          9,
+          17,
+          33
+        ],
+        "opportunities": [
+          4,
+          4,
+          8,
+          16,
+          32
+        ]
+      },
+      {
+        "counts": [
+          4,
+          1,
+          1,
+          0,
+          0
+        ],
+        "equal_lags": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          9
+        ],
+        "opportunities": [
+          4,
+          4,
+          8,
+          16,
+          32
+        ]
+      }
+    ]
+  }
+}
