@@ -1,0 +1,26 @@
+{
+  "aggregate_comparator_routes": "PASS; missing, duplicate, truncated and valid-hash invalid witness rejected",
+  "checklist": "PASS",
+  "mutants": {
+    "ejection_rejected": true,
+    "emission": true,
+    "reset": true,
+    "shuffle": true,
+    "update": true
+  },
+  "route_tests": {
+    "bad_action": "BAD_WITNESS",
+    "bad_deck": "BAD_WITNESS",
+    "corrupt": "BAD_WITNESS",
+    "interrupted": "INTERRUPTED",
+    "missing": "INVALID_FILE",
+    "truncated": "INVALID_FILE",
+    "unknown": "UNKNOWN",
+    "unsat": "UNSAT_UNCERTIFIED",
+    "valid": "VALID"
+  },
+  "rup_certificates_claimed": false,
+  "verified_unsat_by_full_enumeration": true,
+  "worker_exit": "INTERRUPTED",
+  "worker_timeout": "UNKNOWN"
+}
