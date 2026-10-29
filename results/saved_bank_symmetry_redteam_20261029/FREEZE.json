@@ -1,0 +1,41 @@
+{
+  "utc": "2026-10-29T17:59:40.778882+00:00",
+  "scope": "exposed replication, no blindness or gate credit; pilot saved packets are reused",
+  "files": {
+    "results/saved_bank_symmetry_redteam_20261029/first_spec.py": "43efbc67698dbde5f3b71a2fb805b9611289231af70bda72b0589e790633ebc6",
+    "results/saved_bank_symmetry_redteam_20261029/replay.cjs": "86486f48817045379da7aef9a53fac7846de90bc981408b8c55468422c517a6b",
+    "results/saved_bank_symmetry_redteam_20261029/census.cjs": "9ba5f263657e1759438ac5047ec99996b6c68e0dc025a13330d98ca90891e00b",
+    "results/saved_bank_symmetry_redteam_20261029/exporter.cjs": "c4b11a8feabd13d749a4a3be0db022750c49fc496e39ec4a2c46d698dc0c68ca",
+    "results/saved_bank_symmetry_redteam_20261029/preparation.py": "d15438ee5e961bdfe1520cef7bac0782fce16576813bdcec3660dfada624f6d7",
+    "results/saved_bank_symmetry_redteam_20261029/fixtures.cjs": "bb4517665ffa6c16a18a8f3bb3570c4b01902df1923cf3d46f8f6d584a56acfc",
+    "results/saved_bank_symmetry_redteam_20261029/physical_tests.cjs": "c80c14d9a2a9be250f2baf646c054a886bc4140faa913dde7295bd240b4ecf26",
+    "results/saved_bank_symmetry_redteam_20261029/finalizer_tests.cjs": "6870e6f2417e8833e06366d71fcf7558ccae5e3c0d6ba1f061bda3d94ba0dad2",
+    "results/saved_bank_symmetry_redteam_20261029/FIXTURES.json": "e6fe7e7bb2cdb742ef1ce1cf83db1e2d4227c441c589d46a9e45fc76ca083cf8",
+    "results/saved_bank_symmetry_redteam_20261029/FINALIZER_TESTS.json": "3784e9030d3965ffa890b8d8bfb1fe0366f9094b9dd9f03c3f9b6f15ba122888",
+    "results/saved_bank_symmetry_redteam_20261029/PHYSICAL_PARTIAL.json": "c0da9de91471f8a9b52406ab8b7babd8a423812dc8d69a5be9eac2941c028641",
+    "results/saved_bank_symmetry_redteam_20261029/PREPARATION_PARTIAL.json": "dd25df88ee5be6eb3873adb305141e70a52985dff226f649d0ea427e64f95b0f",
+    "results/saved_bank_symmetry_census_20261029/INPUTS.json": "11582cce250cf793361b7152ac63e7750209854232a771abc8ec26ced83a444c",
+    "results/saved_bank_symmetry_census_20261029/SELECTOR.json": "ff4fc87f4d267a0b93c158e34e6f96b2dfb2441eef04ad2900a0d51ee6ddb922",
+    "results/saved_bank_symmetry_census_20261029/SPEC.md": "0dc88448f050892e2b87422ae0b9bf20ee2e6b6213b7cee05a534e2199cbaa77",
+    "results/saved_bank_symmetry_census_20261029/CODE_CLOSURE.json": "a26bb6e3f047abe479eaa8a7f3405693abd7da7805f74b49d4f702121e74c414",
+    "results/saved_bank_symmetry_census_20261029/GENERATED_MANIFEST.json": "19aaf25e8ae14d8fc5bde8cc50c835a7a88692ac9215953e75b53a43f0bb9562"
+  },
+  "pilot": {
+    "status": "PASS",
+    "packets": 16,
+    "rows": 519,
+    "bytes": 1075764,
+    "sha256": "a95db2232d1ae19a346e334b066df28bf06693e3f4d36e86ecdc31a06b2832f3",
+    "writer_exit": 0,
+    "footer": {
+      "type": "footer",
+      "packets": 16,
+      "rows": 519,
+      "content_sha256": "28dd10aa76cf77a979f1a99df7c4fd1433ca6907e0862d0ba0d4ed6e23c1df96",
+      "discrepancies": 0
+    }
+  },
+  "rule": "all selected identities, all permitted maximal equal plaintext runs >=24; whole fixed initial cyclic map, finite new-map suffix; writer must exit zero, footer, exact identity, no duplicate or discrepancy and correct content digest before seal; no rerun/reseal on mismatch",
+  "forecast": "pilot 16 packets completed in under 15 seconds including loading keys; conservative 224-packet and delivery forecast under 90 minutes",
+  "known_exposures": "step216 note and pilot table viewed; one pilot packet developmental run count observed before fixtures; generic initial spec code incomplete before producer inspection"
+}

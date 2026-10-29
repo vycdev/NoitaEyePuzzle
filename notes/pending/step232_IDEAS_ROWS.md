@@ -1,5 +1,5 @@
 | Tier | Work | Result |
 |---|---|---|
-| 1 | Step 232 exposed four-bank independent rebuild | INCOMPLETE: spec-first code omitted the actual CH8/CH9 bank definitions before producer inspection, so the prerequisite cannot be restored retrospectively; no census, prediction seal or historical outcome comparison. Synthetic physical replay verified 224 packets / 230,048 characters with shared key factories and one shared state implementation. [Report](../SAVED_BANK_SYMMETRY_REDTEAM_20261029.md). |
+| 1 | Step 232 exposed four-bank independent rebuild | INCOMPLETE: 224 synthetic packets, 230,048 characters, 6,575 run identities and first arrow-conflict positions match the earlier output, including 4,572 authenticated-prefix and 2,003 exposed tail rows. A wrong initial map definition causes bank/context differences in 6,063 runs; sealed output preserved, no reseal or regrade. [Report](../SAVED_BANK_SYMMETRY_REDTEAM_20261029.md). |
 
-All 224 saved synthetic packets decoded to their pinned source digests and re-encoded exactly. The independent run census did not proceed because the required pre-inspection implementation was incomplete; no Eye text was sought or appeared.
+All saved synthetic packets replayed exactly, and the run identities and first arrow-conflict positions match the earlier output. The bank census is incomplete because the sealed implementation used initial raw-position pairing instead of the required cyclic label map; no Eye text was sought or appeared.
