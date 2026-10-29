@@ -1,0 +1,18 @@
+'use strict';
+// Post-mismatch diagnostic: independent bank/state reconstruction, no prediction-tail reads.
+const fs=require('fs'),crypto=require('crypto'),path=require('path'),C=require('./census.cjs'),physical=require('./physical.cjs');
+const H=__dirname,mod=x=>(x%83+83)%83,eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b),sha=b=>crypto.createHash('sha256').update(b).digest('hex'),assert=(x,s)=>{if(!x)throw Error(s)};
+for(const i of JSON.parse(fs.readFileSync(path.join(H,'INPUTS.json')))){let b=fs.readFileSync(i.path);assert(b.length===i.bytes&&sha(b)===i.sha256,'input pin');}
+const prep=JSON.parse(fs.readFileSync(path.join(H,'PREPARATION_SEAL.json')));for(const f of prep.files)assert(sha(fs.readFileSync(path.join(H,f.name)))===f.sha256,'frozen pin '+f.name);
+function audit(k,plain,original){let phase=k.h,token=0,previous=-1,last=0,second=0,queue=[],checked=0,mutants={prev:0,h:0,q:0,y:0};const pri=[];if(k.P)k.P.forEach((v,i)=>pri[v]=i);
+ for(let t=0;t<plain.length;t++){let blocked=new Set();for(const q of queue)if(q>=0)for(const x of [q,(q+1)%8,(q+7)%8])blocked.add(x);let locks=0;for(const x of blocked)locks|=1<<x;
+  let ord=Array.from({length:83},(_,i)=>i),z=phase;if(k.id==='S01')ord.sort((a,b)=>(+blocked.has(a%8))-(+blocked.has(b%8))||pri[a]-pri[b]);if(k.id==='S02'){z=mod(phase+token);ord=ord.map(x=>mod(x+token));}if(k.id==='CH8')ord=k.order.map(x=>k.charts[last][x]);if(k.id==='CH9'){ord=k.order.slice();z=mod(phase+7*last+11*second);}
+  let raw=ord.map(x=>k.L[mod(x+(k.id==='CH9'?z:phase))]),bank=raw.filter(x=>x!==previous).slice(0,k.A),a=plain[t],y=bank[a];
+  let qNext=queue.slice(),tokNext=token;if(k.id==='S01'){let route=a%8;qNext.push(blocked.has(route)?-1:route);if(qNext.length>3)qNext.shift();}if(k.id==='S02')tokNext=mod(token+(a===k.A-1?-1:1)*(a+1));let nextLocks=0;for(const q of qNext)if(q>=0)for(const x of [q,(q+1)%8,(q+7)%8])nextLocks|=1<<x;
+  const expected={h:phase,z,token,prev:previous,last,second,q:queue,locks,ord,raw,bank,a,y,next:{h:mod(phase+(k.step||k.weights)[a]),token:tokNext,prev:y,last:a,second:last,q:qNext,locks:nextLocks}};
+  assert(eq(expected,original[t]),'bank/state/transition mismatch '+k.id+' tick '+t);
+  if(t===Math.min(4,plain.length-1))for(const field of Object.keys(mutants)){const m=JSON.parse(JSON.stringify(original[t]));if(field==='q')m.q=[9];else m[field]=mod(m[field]+1);assert(!eq(expected,m),'mutation accepted '+field);mutants[field]++;}
+  phase=expected.next.h;token=tokNext;previous=y;second=last;last=a;queue=qNext;checked++;
+ }return {checked,mutants};}
+let packets=C.get(),counts={},receipts=[],characters=0,mutants={prev:0,h:0,q:0,y:0};for(const p of packets){const {k,pt,tr}=C.reconstructed(p),group=p.id+'/'+p.language+'/'+p._stage;let n=0;for(let i=0;i<pt.length;i++){assert(eq(physical(k,p.S[i],true),pt[i]),'independent decode');let z=audit(k,pt[i],tr[i]);n+=z.checked;for(const m in mutants)mutants[m]+=z.mutants[m];}characters+=n;counts[group]=(counts[group]||0)+1;receipts.push({id:p.id,language:p.language,stage:p._stage,trial:p.trial,characters:n});}
+let result={status:'BANK_STATE_AUDIT_PASS_FORMAL_CENSUS_PASS_PROHIBITED',scope:'No unsealed prediction rows read; compares two informed state implementations for every tick.',packets:packets.length,characters,bank_ranks_checked:characters,raw_bank_entries_checked:characters*83,counts,mutants_rejected:mutants,receipts};fs.writeFileSync(path.join(H,'ALL_PACKET_BANK_AUDIT.json'),JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify({status:result.status,packets:result.packets,characters,raw_bank_entries_checked:result.raw_bank_entries_checked,mutants,counts}));
