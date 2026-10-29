@@ -1,0 +1,53 @@
+{
+  "verdict": "ACTIONS-HARD-V3",
+  "readable_text": false,
+  "gate": {
+    "status": "PASS",
+    "encodings": [
+      {
+        "encoding": "F1",
+        "tiny_passed": 10,
+        "supplied_controls_passed": 12
+      },
+      {
+        "encoding": "F2",
+        "tiny_passed": 10,
+        "supplied_controls_passed": 12
+      }
+    ],
+    "corrections": 0
+  },
+  "pilot_m8_solved": 0,
+  "pilot_m8_attempted": 6,
+  "pilot_m4_solved": 0,
+  "pilot_m4_attempted": 2,
+  "pilot_nulls": [
+    {
+      "label": "pilot_F1_corrupt_reset",
+      "status": "UNSAT"
+    },
+    {
+      "label": "pilot_F2_corrupt_reset",
+      "status": "UNSAT"
+    }
+  ],
+  "development": {
+    "solved": 0,
+    "attempted": 0,
+    "planned": 8,
+    "historical_solved": 0,
+    "historical_attempted": 0,
+    "fresh_solved": 0,
+    "fresh_attempted": 0
+  },
+  "pilot_process_seconds": 1878.870775626041,
+  "development_process_seconds": 0,
+  "max_observed_case_resident_bytes": 8328052736,
+  "memory_guarded_cases": [
+    "pilot_F1_m8_L317",
+    "pilot_F1_m4_under_m8",
+    "pilot_F2_m4_under_m8"
+  ],
+  "owner_recovery_gate_credit": 0,
+  "Eye_access": 0
+}
