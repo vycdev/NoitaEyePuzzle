@@ -1,0 +1,33 @@
+{
+  "owned_writes": [
+    "results/lm_complete_alternatives_v2_20261029/",
+    "notes/LM_COMPLETE_ALTERNATIVES_V2_20261029.md",
+    "notes/pending/step223_IDEAS_ROWS.md"
+  ],
+  "read_only": [
+    "AGENTS.md",
+    ".gitignore",
+    ".git/",
+    "scripts/check_artifact_budget.py",
+    "notes/LM_SOURCE_PRIOR_MARGIN_20261029.md",
+    "results/lm_source_prior_margin_20261029/*.py",
+    "results/lm_source_prior_margin_20261029/{BOOK_PINS,MAPS,STAGE2_PILOT,STAGE3_MARGIN,SEAL}.json",
+    "results/lm_source_prior_margin_20261029/WRONG_CLASS_SCORES.csv",
+    "results/lm_source_prior_margin_20261029/generated/case_212002100.json",
+    "The nine exact public-book paths and hashes in legacy212/BOOK_PINS.json under /Users/vycdev/code/NoitaEyePuzzle/"
+  ],
+  "never_access": [
+    "Any Eye body, ciphertext, derived cache or historical Eye answer",
+    "scratch/",
+    "results/full_partition_scaling_20261029/",
+    "results/known_text_propagator_rung_20261029/",
+    "Other processes, game/saves/logins, power/event logs"
+  ],
+  "resource_policy": {
+    "worker_processes": 1,
+    "numerical_threads": 1,
+    "subagents": 0,
+    "write_other_clones": false
+  },
+  "discovery": "Only explicit named task directories and scripts; no recursive search of results/raw/truth/scratch. Historical212 source copies preserved byte-for-byte."
+}
