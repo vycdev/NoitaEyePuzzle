@@ -51,6 +51,7 @@ def main():
         'Several independent artificial-message checks reproduced earlier results, while other attempts stopped because their preparation or tests were incomplete.',
         'Duplicate rows were skipped, and handoffs for the four excluded running tasks were left alone.',
         'No readable Eye text was reported by this ledger operation, and the current research task concerns the cause of returns in artificial messages.'])
+    if 'S2-239-attribution' in old:summary=old.split('\n\n',1)[0]
     rest=old.split('\n\n',1)[1]
     section=f'## Step239 lane1 finished-handoff fold — October 29, 2026\n\nPost-pull snapshot: {n} new handoffs, {nr} new research rows, {len(entries)} integrated pending files removed. Excluded running steps187,197,231,238. Original stops and incomplete conclusions preserved. [Fold receipt](../results/s2_provenance_attribution_20261029/{receipt.name}).\n\n'+'\n\n'.join(blocks)+'\n\n'
     p.write_text(summary+'\n\n'+section+rest)

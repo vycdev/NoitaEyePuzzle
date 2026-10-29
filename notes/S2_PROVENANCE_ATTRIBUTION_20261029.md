@@ -12,7 +12,7 @@ Owner/orchestrator step239, lane1, Tier1; namespace239000000. Start **2026-10-29
 
 Only the saved229 synthetic packets, their score file/manifests, published theory, exact Python key constructors, ledger/map and finished pending handoffs were used. No private fixture, historical Eye answer, game/saves/login, installation/download, external research post/contact, power/event logs, unrelated-process action, other-clone write or Marathon17 result access. Task/temp/cache/bulk outputs stay repository-local under the owned results folder; generated bulk is ignored and manifested. AGENTS.md and the98%-plus-proven-equivalence recovery gate are unchanged.
 
-Stage5 pulled/rebased first, then integrated **23 handoff versions from 20 steps / 29 new rows**, removed20 distinct integrated pending paths, and skipped1 duplicate row. Steps187,197,231,238 were excluded. Newer233/234/242 versions arriving during rebase were kept and folded separately, preserving earlier snapshots and every stop. Three separate fold commits and idempotence replays are retained; [aggregate receipt](../results/s2_provenance_attribution_20261029/FOLD_TOTALS.json).
+Stage5 pulled/rebased first, then integrated **24 handoff versions from 21 steps / 30 new rows**, removed21 distinct integrated pending paths, and skipped1 duplicate row. Steps187,197,231,238 were excluded. Newer233/234/242 versions arriving during rebase were kept and folded separately, preserving earlier snapshots and every stop. All4 separate fold commits and idempotence replays are retained; [aggregate receipt](../results/s2_provenance_attribution_20261029/FOLD_TOTALS.json).
 
 ## Frozen definitions and Stage1 gate
 

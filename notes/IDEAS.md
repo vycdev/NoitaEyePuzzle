@@ -2,7 +2,23 @@ On October 29, 2026, we traced every return in 384 saved artificial-message pack
 Most of the extra returns in the reference encoder came from shared natural background text, rather than the deliberately added copies.
 The context encoders disturbed nearly all sites much earlier, which explains how concentration can stay high while same-clock returns fall.
 The frozen copy-only prediction failed, while a previously declared extension that includes shared background did better and still missed the mixed encoder controls.
-We stopped before the conditional rate experiment, folded 20 finished step handoffs without changing their conclusions, and found no readable Eye text.
+We stopped before the conditional rate experiment, folded 21 finished step handoffs without changing their conclusions, and found no readable Eye text.
+
+## Step239 lane1 finished-handoff fold — October 29, 2026
+
+Post-pull snapshot: 1 new handoffs, 1 new research rows, 1 integrated pending files removed. Excluded running steps187,197,231,238. Original stops and incomplete conclusions preserved. [Fold receipt](../results/s2_provenance_attribution_20261029/LEDGER_FOLD_POST_PUSH.json).
+
+<!-- step239-fold sha256:21dd3d3391d37879c4adfc4f277047ae05afb1365850c82ceb629e79294c4868 step:244 -->
+
+### Step 244 handoff
+
+| Tier | Item | Result |
+|---|---|---|
+| 1 | Independent saved-data directional-score census with original pinned pilot | Both floors 1/257; TB3/shift/Q4/O3 0/44/0/0 of 64; capability STOP; full rows and ranks reproduce. A continuation froze and rehearsed the production comparator and sealed a complete calibration/pilot export before re-reading the historical results. |
+
+The independent census reproduces the earlier numerical stop on the exact original pilot identities, with no readable text. The continuation completes the comparator and export, though the historical results had already been exposed in the earlier run and this is not blind validation.
+
+<!-- /step239-fold -->
 
 ## S2 provenance attribution step239 — October 29, 2026
 
@@ -17,7 +33,7 @@ Synthetic Tier1; **NOTHING for the literal copy-gap hypothesis and binding prima
 |2026-10-29 / Tier1 / S2-239-primary-law|Copied-aligned F/83 plus1/83 background predicts S1 and null medians and TB3>GX>DP2.|Zero-parameter S0-only freeze; forecasts sealed before held-out aggregation; six primary S1 study/null cells and three additional S0 nulls.|NOTHING /1/6 within20%,1/9 overall; medians collapse13.8795, ordering fails; E8≈.25. Stage4 pilot/main0/0, binding stop.|Uniform-background approximation misses inherited common natural text; no post-result substitution or refit.|
 |2026-10-29 / Tier1 / S2-239-extended-law|Every same-input fixed-site trajectory, including background, supports a better occupancy approximation.|Predeclared diagnostic: F/83 for same letters; (83−F)/(83·82) otherwise; same S0-only freeze and seals.|UNCLEAR /5/6 primary,7/9 all heldout; all three orderings correct; S1 predictions32.037/16.182/17.821 versus36/17/19. GX-null17.427 versus27 remains a miss.|Diagnostic designation cannot replace primary or authorize Stage4; orientation/legal read-bank/source coupling omitted.|
 |2026-10-29 / Tier1 / S2-239-validation|Conditional Delta algebra and forecasts separate from stored outcomes.|24 EN/FI cell/control independent action-word traces; exhaustive uniform-reader oracle sizes2–7; corrupt output fields on every packet.|NOTHING /92,424 paired states;5,912 permutations;384 forecast-invariance checks pass.|Deterministic verification, not fresh population or blinded evidence.|
-|2026-10-29 / Tier1 / S2-239-fold|Finished handoffs enter the shared ledger once with stops intact.|Post-pull fixed snapshot, source commit/hash pins, link correction, full prose retention and idempotence replay.|NOTHING /23 handoff versions from20 steps,29 new rows,20 distinct pending paths integrated,1 duplicate row skipped; running187/197/231/238 excluded; three separate fold commits; newer233/234/242 versions retained through rebase.|No scientific handoff result regraded; AGENTS unchanged.|
+|2026-10-29 / Tier1 / S2-239-fold|Finished handoffs enter the shared ledger once with stops intact.|Post-pull fixed snapshot, source commit/hash pins, link correction, full prose retention and idempotence replay.|NOTHING /24 handoff versions from21 steps,30 new rows,21 distinct pending paths integrated,1 duplicate row skipped; running187/197/231/238 excluded; four separate fold commits; newer233/234/242 versions retained through rebase; late244 handoff folded after final pull.|No scientific handoff result regraded; AGENTS unchanged.|
 
 Design rule: retain a controlled excess of fixed reader paths after source forks while preserving regional concentration, and measure inherited shared text separately from deliberate motif copies. More copying alone does not supply same-clock returns. E8 retains229's first-eight definition; lags29–32 are separately exported as the last eighth.
 
