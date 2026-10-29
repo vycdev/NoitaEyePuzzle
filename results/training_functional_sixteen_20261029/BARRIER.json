@@ -1,0 +1,43 @@
+{
+  "baseline": {
+    "exhaustive_banks": 7776,
+    "cartesian_pairs": 12,
+    "gauge": true,
+    "invisible": true,
+    "noncommuting_reversal": true,
+    "late_distinction_length": 5,
+    "duplicate_recipes": true,
+    "simultaneous_replacements": true,
+    "corruption_guards": true
+  },
+  "full_and_deficient_closure": true,
+  "malformed_edge_rejected": true,
+  "cyclic_parent_rejected": true,
+  "wrong_query_rejected": true,
+  "wrong_factorial_rejected": true,
+  "unused_and_full_deck": true,
+  "no_free_layer": true,
+  "zero_one_alternatives": true,
+  "mock_finalizer": {
+    "cases": [
+      {
+        "status": "SUCCESS"
+      },
+      {
+        "status": "UNKNOWN"
+      },
+      {
+        "status": "MISMATCH"
+      },
+      {
+        "status": "BLOCKED_INPUT"
+      }
+    ],
+    "statuses": {
+      "SUCCESS": 1,
+      "UNKNOWN": 1,
+      "MISMATCH": 1,
+      "BLOCKED_INPUT": 1
+    }
+  }
+}
