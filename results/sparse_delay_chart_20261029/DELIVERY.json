@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "tests": [
+    {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "scripts/build_research_map.py"
+      ],
+      "exit_code": 0,
+      "output": "{\"status\": \"PASS\", \"output\": \"research-map.html\", \"nodes\": 229, \"routes\": 7, \"scoped_exclusions\": 67}\n"
+    },
+    {
+      "command": [
+        "node",
+        "tests/test_research_map.cjs"
+      ],
+      "exit_code": 0,
+      "output": "\u2714 ledger is one rooted tree with every node reachable and no orphan or cycle (0.867916ms)\n\u2714 search returns a matching leaf and its ancestors, without unrelated leaves (2.495833ms)\n\u2714 scoped-exclusion filtering keeps open ancestors visible (0.527375ms)\n\u2714 focus and pinned filters select only their own matches while retaining paths (0.8935ms)\n\u2714 calibration and capped Eye evidence stay separate and the root remains unsolved (0.111125ms)\n\u2714 every branch has a concrete entry condition and stopped searches have a revisit gate (48.79325ms)\n\u2714 rule paths preserve scope and route coverage accounts for every descendant once (0.697458ms)\n\u2714 guided steps retain ancestors and immediate choices without pulling in other branches (0.100291ms)\n\u2714 child groups preserve direct parent choices and subtree counts keep statuses separate (0.727333ms)\n\u2714 page script references only IDs present in the HTML template (0.176084ms)\n\u2714 actual page script renders, selects details, filters, and pins through DOM events (26.748708ms)\n\u2139 tests 11\n\u2139 suites 0\n\u2139 pass 11\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 85.645625\n"
+    }
+  ],
+  "artifact_budget": "Run on staged changes after this receipt is staged; see commit tool output.",
+  "science_elapsed_seconds": 560.96183,
+  "independent_audit_elapsed_seconds": 664.35614,
+  "complete_replay_elapsed_seconds": 910.982209,
+  "fold": {
+    "status": "PASS",
+    "initial_handoffs": 0,
+    "handoff_versions": 0,
+    "new_rows": 0,
+    "own_rows": 16,
+    "retained_full_text": true
+  },
+  "original_scientific_seals_intact": true,
+  "AGENTS_unchanged": true,
+  "helpers_running": false
+}

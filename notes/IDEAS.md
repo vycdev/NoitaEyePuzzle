@@ -1,3 +1,36 @@
+On October 29, 2026, we tested nine sparse temporary reader charts on synthetic messages from public English and Finnish books.
+Two charts kept all six repeated-pattern requirements in a fresh screen, but their final comparison did not establish a reliable improvement.
+The small exact calculations had no disagreements, and all 336 generated message sets decoded, re-encrypted, and replayed exactly.
+We folded 0 arriving handoffs containing 0 new row versions, preserving their limits and unfinished work, after an empty initial ledger fold.
+No readable Eye text appeared, and the next useful test must compare each chart against the same persistent deck rules to remove the baseline mismatch.
+
+<!-- step283-sparse-chart -->
+
+## Sparse rolling temporary read charts — October29,2026
+
+Both selected charts retain structure but fail the binding paired test; no readable Eye text, fit, gate credit or family exclusion. [Report](SPARSE_DELAY_CHART_20261029.md). The TC8/TC16 control mismatch and unchanged-verdict n32 floor-helper discrepancy are retained.
+
+|Date /tier /id|Hypothesis|Expected|Test|Result /numbers|
+|---|---|---|---|---|
+|2026-10-29 /Tier1 /SD283-theory|A keyed sparse FIFO chart has an exact killed-pair recurrence when histories, fixed key/source and guard are retained.|Live injections match equality kernels and occupancy matches scatter locations.|171 toy cases, all k0..2/w1..3, N3..7; frozen18 length functional.|NOTHING for cipher inference /conditional PASS;84,135 tapes,1,338,870 words,2,692,320 clocks,0 mismatches; no parameter-only83-site probability.|
+|2026-10-29 /Tier1 /SD283-zero|Zero chart reproduces the unchanged persistent core.|TC8 identity, separately test historical TC16.|8 shared-source/key groups; direct no-chart physical reference.|UNCLEAR for chart-only TC16 contrast /TC8 exact8/8;TC16 exact0/8 because frozen cores differ; no forced baseline substitution.|
+|2026-10-29 /Tier1 /SD283-K1W4|Ephemeral oldest-first keyed reader-touching within-reservoir sparse chart over persistent RA12 TC8.|Preserve isomorph floors while moving early return mass later.|8 fresh matched groups versus frozen271 TB3-S0 TC16; same armA+BE3/nine books.|UNCLEAR /development eligible but not advanced by2-arm cap;floors7/8/8/7/7/2;E80.47509;S278.5;0doubles/13runs.|
+|2026-10-29 /Tier1 /SD283-K1W8|Ephemeral oldest-first keyed reader-touching within-reservoir sparse chart over persistent RA12 TC8.|Preserve isomorph floors while moving early return mass later.|8 fresh matched groups versus frozen271 TB3-S0 TC16; same armA+BE3/nine books.|NOTHING /binding pilot NONE;floors5/5/6/5/5/2;E80.423774;S265.5;0doubles/13runs.|
+|2026-10-29 /Tier1 /SD283-K1W12|Ephemeral oldest-first keyed reader-touching within-reservoir sparse chart over persistent RA12 TC8.|Preserve isomorph floors while moving early return mass later.|8 fresh matched groups versus frozen271 TB3-S0 TC16; same armA+BE3/nine books.|NOTHING /development floors fail;floors1/2/2/2/2/0;E80.440442;S264;0doubles/13runs.|
+|2026-10-29 /Tier1 /SD283-K2W4|Ephemeral oldest-first keyed reader-touching within-reservoir sparse chart over persistent RA12 TC8.|Preserve isomorph floors while moving early return mass later.|8 fresh matched groups versus frozen271 TB3-S0 TC16; same armA+BE3/nine books.|NOTHING /development floors fail;floors5/7/6/5/5/1;E80.405623;S276;0doubles/13runs.|
+|2026-10-29 /Tier1 /SD283-K2W8|Ephemeral oldest-first keyed reader-touching within-reservoir sparse chart over persistent RA12 TC8.|Preserve isomorph floors while moving early return mass later.|8 fresh matched groups versus frozen271 TB3-S0 TC16; same armA+BE3/nine books.|NOTHING /binding pilot NONE;floors5/5/3/5/5/2;E80.330144;S252.5;0doubles/13runs.|
+|2026-10-29 /Tier1 /SD283-K2W12|Ephemeral oldest-first keyed reader-touching within-reservoir sparse chart over persistent RA12 TC8.|Preserve isomorph floors while moving early return mass later.|8 fresh matched groups versus frozen271 TB3-S0 TC16; same armA+BE3/nine books.|NOTHING /development floors fail;floors0/0/0/0/0/0;E80.376558;S252.5;0doubles/13runs.|
+|2026-10-29 /Tier1 /SD283-K4W4|Ephemeral oldest-first keyed reader-touching within-reservoir sparse chart over persistent RA12 TC8.|Preserve isomorph floors while moving early return mass later.|8 fresh matched groups versus frozen271 TB3-S0 TC16; same armA+BE3/nine books.|NOTHING /development floors fail;floors5/7/6/5/5/0;E80.433506;S253;0doubles/13runs.|
+|2026-10-29 /Tier1 /SD283-K4W8|Ephemeral oldest-first keyed reader-touching within-reservoir sparse chart over persistent RA12 TC8.|Preserve isomorph floors while moving early return mass later.|8 fresh matched groups versus frozen271 TB3-S0 TC16; same armA+BE3/nine books.|NOTHING /development floors fail;floors1/1/0/1/2/0;E80.351875;S230.5;0doubles/13runs.|
+|2026-10-29 /Tier1 /SD283-K4W12|Ephemeral oldest-first keyed reader-touching within-reservoir sparse chart over persistent RA12 TC8.|Preserve isomorph floors while moving early return mass later.|8 fresh matched groups versus frozen271 TB3-S0 TC16; same armA+BE3/nine books.|NOTHING /development floors fail;floors0/0/0/0/0/0;E80.379487;S237;0doubles/13runs.|
+|2026-10-29 /Tier1 /SD283-screen-K2W8|Development-selected chart retains the frozen screen checks.|All floors2/16, no doubles, b/C6/S2 containment and lower marginal E8.|16 fresh8EN8FI matched groups.|UNCLEAR /screen PASS;floors7/10/4/7/10/4;E80.427052;no paired significance claim.|
+|2026-10-29 /Tier1 /SD283-screen-K1W8|Development-selected chart retains the frozen screen checks.|All floors2/16, no doubles, b/C6/S2 containment and lower marginal E8.|16 fresh8EN8FI matched groups.|UNCLEAR /screen PASS;floors12/13/11/12/13/7;E80.447121;no paired significance claim.|
+|2026-10-29 /Tier1 /SD283-power|The271-style count assay detects a .10 early-to-late shift at32 groups.|Capability >=.8 and actual tied-score Holm floor<.01.|2048 balanced whole-group count plants plus32 fresh tied-floor groups.|NOTHING for cipher inference /2048/2048,lower95.998538;both0ties;Holm floor4.65661e-10;strongly paired count-level scope only.|
+|2026-10-29 /Tier1 /SD283-pilot-K2W8|Selected sparse chart reliably reduces E8 versus frozen TB3.|Strict Holm .01 exact paired sign test.|32 fresh16EN16FI sealed pairs.|NOTHING /NONE;signs18/14/0;p0.29830744792707264;Holm0.37708558747544885;all intended4/32 floors pass;no13run.|
+|2026-10-29 /Tier1 /SD283-pilot-K1W8|Selected sparse chart reliably reduces E8 versus frozen TB3.|Strict Holm .01 exact paired sign test.|32 fresh16EN16FI sealed pairs.|NOTHING /NONE;signs19/13/0;p0.18854279373772442;Holm0.37708558747544885;all intended4/32 floors pass;no13run.|
+
+<!-- /step283-sparse-chart -->
+
 On October 29, 2026, we generated twenty-four ideas for mechanisms that might make repeated symbols return later after a split.
 We tested four frozen mechanisms on sixteen shared source and key groups each, and all four lowered the early-return share but failed every structure requirement.
 The planted measurement control passed all 2,048 trials, while the fresh messages and scores replayed exactly.

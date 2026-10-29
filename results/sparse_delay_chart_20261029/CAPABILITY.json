@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "successes": 2048,
+  "reps": 2048,
+  "capability": 1.0,
+  "lower95": 0.9985383094126193,
+  "tie_histogram": {
+    "0": 2048
+  },
+  "minimum_control_nonzero": 32,
+  "actual_tied_floors": {
+    "K2W8": {
+      "n": 32,
+      "positive": 26,
+      "negative": 6,
+      "ties": 0,
+      "nonzero": 32,
+      "numerator": 1149017,
+      "denominator": 4294967296,
+      "p": 0.0002675263676792383,
+      "raw_floor": 2.3283064365386963e-10,
+      "median_decrease": 0.1721861471861472,
+      "actual_Holm_floor": 4.656612873077393e-10
+    },
+    "K1W8": {
+      "n": 32,
+      "positive": 23,
+      "negative": 9,
+      "ties": 0,
+      "nonzero": 32,
+      "numerator": 43081973,
+      "denominator": 4294967296,
+      "p": 0.010030803503468633,
+      "raw_floor": 2.3283064365386963e-10,
+      "median_decrease": 0.1026936026936027,
+      "actual_Holm_floor": 4.656612873077393e-10
+    }
+  },
+  "scope": "271-style strongly paired .10 count-shift measurement control using whole matched development TB3 groups; not mechanism-variance power or a physical cipher. Actual32-group calibration uses a separate fresh namespace."
+}
