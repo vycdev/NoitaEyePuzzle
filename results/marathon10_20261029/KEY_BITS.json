@@ -1,0 +1,251 @@
+{
+  "formula": "N_m=sum unsigned Stirling(83,83-d), d<=m and d=m mod2: exact number of permutations obtainable with m transpositions before legality. Coupled factory/action guards lower or transform support. Mechanical base=log2(83!82!*ordered independent read banks), plus A sum log2(N_m) and used extras. Bounds are not PRNG entropy or distinct cipher counts. Per-letter scoreboard convention=log2 number possible perturbation actions with fixed common shuffle; unions nested for even m, RC inverse adds at most1bit. UR bank orders bounded83!. No key deductions or recovered bits.",
+  "N_m": {
+    "4": {
+      "integer": "5063212394677",
+      "log2": 42.203190143204225,
+      "sequence_upper_12m": 48
+    },
+    "8": {
+      "integer": "279373126958943914784610",
+      "log2": 77.88653943627182,
+      "sequence_upper_12m": 96
+    },
+    "12": {
+      "integer": "1639082404925260659493450276191940",
+      "log2": 110.33651551908731,
+      "sequence_upper_12m": 144
+    },
+    "16": {
+      "integer": "1935345729664898278166514231396671196504790",
+      "log2": 140.4735712973336,
+      "sequence_upper_12m": 192
+    },
+    "20": {
+      "integer": "623922952651392681784673259539961595450966105589062",
+      "log2": 168.73777262811797,
+      "sequence_upper_12m": 240
+    },
+    "24": {
+      "integer": "65332133081084045831046873416202916459753940399593949691064",
+      "log2": 195.37962224767972,
+      "sequence_upper_12m": 288
+    },
+    "28": {
+      "integer": "2472120789997581664843379765203901795759980646065269541634049035380",
+      "log2": 220.55300349887986,
+      "sequence_upper_12m": 336
+    }
+  },
+  "encoders": {
+    "MB": {
+      "sizes": [
+        4,
+        28
+      ],
+      "cells": {
+        "27": {
+          "mechanical_parameter_upper_bits": 8198.258823724678,
+          "per_letter_action_alphabet_upper_bits": 220.55300349887986,
+          "recovered_restrictions_bits": 0
+        },
+        "30": {
+          "mechanical_parameter_upper_bits": 8997.612718808663,
+          "per_letter_action_alphabet_upper_bits": 220.55300349887986,
+          "recovered_restrictions_bits": 0
+        }
+      }
+    },
+    "SS": {
+      "sizes": [
+        8,
+        24
+      ],
+      "cells": {
+        "27": {
+          "mechanical_parameter_upper_bits": 8346.027960855097,
+          "per_letter_action_alphabet_upper_bits": 195.37962224767972,
+          "recovered_restrictions_bits": 0
+        },
+        "30": {
+          "mechanical_parameter_upper_bits": 9176.911760064686,
+          "per_letter_action_alphabet_upper_bits": 195.37962224767972,
+          "recovered_restrictions_bits": 0
+        }
+      }
+    },
+    "PV": {
+      "sizes": [
+        8,
+        24
+      ],
+      "cells": {
+        "27": {
+          "mechanical_parameter_upper_bits": 8373.027960855097,
+          "per_letter_action_alphabet_upper_bits": 195.37962224767972,
+          "recovered_restrictions_bits": 0
+        },
+        "30": {
+          "mechanical_parameter_upper_bits": 9206.911760064686,
+          "per_letter_action_alphabet_upper_bits": 195.37962224767972,
+          "recovered_restrictions_bits": 0
+        }
+      }
+    },
+    "WP": {
+      "sizes": [
+        8,
+        24
+      ],
+      "cells": {
+        "27": {
+          "mechanical_parameter_upper_bits": 8346.027960855097,
+          "per_letter_action_alphabet_upper_bits": 195.37962224767972,
+          "recovered_restrictions_bits": 0
+        },
+        "30": {
+          "mechanical_parameter_upper_bits": 9176.911760064686,
+          "per_letter_action_alphabet_upper_bits": 195.37962224767972,
+          "recovered_restrictions_bits": 0
+        }
+      }
+    },
+    "RC": {
+      "sizes": [
+        16
+      ],
+      "cells": {
+        "27": {
+          "mechanical_parameter_upper_bits": 4760.628020416414,
+          "per_letter_action_alphabet_upper_bits": 141.4735712973336,
+          "recovered_restrictions_bits": 0
+        },
+        "30": {
+          "mechanical_parameter_upper_bits": 5193.13404846615,
+          "per_letter_action_alphabet_upper_bits": 141.4735712973336,
+          "recovered_restrictions_bits": 0
+        }
+      }
+    },
+    "OA": {
+      "sizes": [
+        8,
+        24
+      ],
+      "cells": {
+        "27": {
+          "mechanical_parameter_upper_bits": 8346.027960855097,
+          "per_letter_action_alphabet_upper_bits": 195.37962224767972,
+          "recovered_restrictions_bits": 0
+        },
+        "30": {
+          "mechanical_parameter_upper_bits": 9176.911760064686,
+          "per_letter_action_alphabet_upper_bits": 195.37962224767972,
+          "recovered_restrictions_bits": 0
+        }
+      }
+    },
+    "HF": {
+      "sizes": [
+        20
+      ],
+      "cells": {
+        "27": {
+          "mechanical_parameter_upper_bits": 5937.660757018,
+          "per_letter_action_alphabet_upper_bits": 168.73777262811797,
+          "recovered_restrictions_bits": 0
+        },
+        "30": {
+          "mechanical_parameter_upper_bits": 6454.959389060089,
+          "per_letter_action_alphabet_upper_bits": 168.73777262811797,
+          "recovered_restrictions_bits": 0
+        }
+      }
+    },
+    "PR": {
+      "sizes": [
+        16
+      ],
+      "cells": {
+        "27": {
+          "mechanical_parameter_upper_bits": 4760.628020416414,
+          "per_letter_action_alphabet_upper_bits": 140.4735712973336,
+          "recovered_restrictions_bits": 0
+        },
+        "30": {
+          "mechanical_parameter_upper_bits": 5193.13404846615,
+          "per_letter_action_alphabet_upper_bits": 140.4735712973336,
+          "recovered_restrictions_bits": 0
+        }
+      }
+    },
+    "SR": {
+      "sizes": [
+        16
+      ],
+      "cells": {
+        "27": {
+          "mechanical_parameter_upper_bits": 4760.628020416414,
+          "per_letter_action_alphabet_upper_bits": 140.4735712973336,
+          "recovered_restrictions_bits": 0
+        },
+        "30": {
+          "mechanical_parameter_upper_bits": 5193.13404846615,
+          "per_letter_action_alphabet_upper_bits": 140.4735712973336,
+          "recovered_restrictions_bits": 0
+        }
+      }
+    },
+    "MP": {
+      "sizes": [
+        12
+      ],
+      "cells": {
+        "27": {
+          "mechanical_parameter_upper_bits": 4369.300806098505,
+          "per_letter_action_alphabet_upper_bits": 110.33651551908731,
+          "recovered_restrictions_bits": 0
+        },
+        "30": {
+          "mechanical_parameter_upper_bits": 4711.395666813501,
+          "per_letter_action_alphabet_upper_bits": 110.33651551908731,
+          "recovered_restrictions_bits": 0
+        }
+      }
+    },
+    "TI": {
+      "sizes": [
+        12
+      ],
+      "cells": {
+        "27": {
+          "mechanical_parameter_upper_bits": 7672.021220437444,
+          "per_letter_action_alphabet_upper_bits": 110.33651551908731,
+          "recovered_restrictions_bits": 0
+        },
+        "30": {
+          "mechanical_parameter_upper_bits": 8014.1160811524405,
+          "per_letter_action_alphabet_upper_bits": 110.33651551908731,
+          "recovered_restrictions_bits": 0
+        }
+      }
+    },
+    "UR": {
+      "sizes": [
+        16
+      ],
+      "cells": {
+        "27": {
+          "mechanical_parameter_upper_bits": 111.4737995900369,
+          "per_letter_action_alphabet_upper_bits": 413.8993006704089,
+          "recovered_restrictions_bits": 0
+        },
+        "30": {
+          "mechanical_parameter_upper_bits": 111.4737995900369,
+          "per_letter_action_alphabet_upper_bits": 413.8993006704089,
+          "recovered_restrictions_bits": 0
+        }
+      }
+    }
+  }
+}

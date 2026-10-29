@@ -1,0 +1,648 @@
+{
+  "task": "step101 lane2 Marathon10 corner-first",
+  "start_utc": "2026-10-29T12:01:26+00:00",
+  "freeze_utc": "2026-10-29T12:11:00.103968+00:00",
+  "cap_seconds": 10800,
+  "synthetic_only": true,
+  "namespaces": {
+    "validation_and_pilot": 101010000,
+    "screen": 101100000,
+    "confirm": 101200000,
+    "validation_selector": 101290001
+  },
+  "allocation": "balanced(base,n) interleaves halfEN trial%9<3 and halfFI trial%9>=3, all9books. Validation first8 per encoder; pilot starts base+1000 to avoid reuse. Screen128 and confirm256 paired source trial IDs across encoders; no replacement or source change. Keys use trial as before; extras SHA256([101000000,stream,id/trial/...]) first32bits little endian into unchanged Mulberry32.",
+  "source": "Unchanged imported Q.source(trial,A), step90/92 armA totalEye(trial,.6), only9 pinned public books in lane1. No source modification, displaced copy or shared-book-window study.",
+  "key_factory": "Unchanged K.makeKey(m,A,trial). Multiple sizes use same key trial, verify identical D,S,read. New state laws wrap actions only. New source plants do not occur until this protocol SHA is saved.",
+  "scoring": "Unchanged imported scripts/marathon8b_card_20261029.py, iteration58 detector scripts/marathon8b_detector_20261029.cjs, S2 Q.measure in s2_robust_null_20261029.cjs, C6 imported unedited from lane1 scripts/b_decomposition_20261029.cjs measure(S,{open},[C6]). Scalar masks and detector unchanged.",
+  "Eye": {
+    "b": 110.9041095890411,
+    "corner_b": 110.904109589,
+    "C6": 32.5091324,
+    "S2": 66,
+    "opportunities": 1152,
+    "drop48": 48,
+    "drop_opportunities": 1120,
+    "scope": "Stored card-v2 scalars plus these supplied constants only; no raw/cached Eye arrays or new Eye computation."
+  },
+  "framing": {
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "opening_pairwise": [
+      24,
+      24,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      24,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      9,
+      9,
+      9,
+      5,
+      5,
+      5,
+      20,
+      20,
+      20
+    ]
+  },
+  "open": [
+    24,
+    24,
+    24,
+    5,
+    9,
+    5,
+    20,
+    20,
+    20
+  ],
+  "encoders": [
+    {
+      "id": "MB",
+      "persona": "Packet-traffic modeller",
+      "block": "non-iid",
+      "name": "Markov burst sizes",
+      "new_scoped": true,
+      "spec": "After output, update with legal m4 or m28 action; a shared seeded two-state Markov schedule has transition probabilities q/4 and (1-q)/4, stationary high probability q=(d16-d4)/(d28-d4), initial state sampled at q. Decoder knows the schedule. This creates long quiet and burst intervals without switching to an unrelated table.",
+      "corner_reason": "Quiet stretches retain cross-message frequency alignment while bursts decorrelate individual returns.",
+      "overlap": "RG table toggle is distinct; step94 N1/N2 sizes depend only on current letter.",
+      "frozen_prior": "4,28; stationary probability deduced from saved-key displacement",
+      "status": "KEEP"
+    },
+    {
+      "id": "SS",
+      "persona": "Packet-traffic modeller",
+      "block": "non-iid",
+      "name": "SPACE-switched size",
+      "new_scoped": true,
+      "spec": "One common D,S,reader bank and coupled m8/m24 action factories; after SPACE toggle the action size regime, initially m8. The current letter uses the preceding regime. All state resets per message.",
+      "corner_reason": "Whole-word runs can separate mixing after forks from frequency reinforcement.",
+      "overlap": "Marathon9 RG uses two independent m16 tables; here only size changes in the coupled factory.",
+      "frozen_prior": "8,24",
+      "status": "KEEP"
+    },
+    {
+      "id": "PV",
+      "persona": "Packet-traffic modeller",
+      "block": "non-iid",
+      "name": "Previous-letter size",
+      "new_scoped": true,
+      "spec": "A keyed fair bit for each preceding plaintext letter selects m8 or m24 for the current letter, starting from index0. The base D,S,readers are identical across both unchanged factories.",
+      "corner_reason": "Context-dependent action activity can amplify divergence while preserving typical common-word counts.",
+      "overlap": "IM6 M08 chart and step94 frequency rank are acknowledged; neither selects coupled sparse action size from the previous plaintext symbol.",
+      "frozen_prior": "8,24",
+      "status": "KEEP"
+    },
+    {
+      "id": "WP",
+      "persona": "Packet-traffic modeller",
+      "block": "non-iid",
+      "name": "Word-position size",
+      "new_scoped": true,
+      "spec": "Alternate m8/m24 by parity of the number of non-SPACE characters since the previous SPACE; start at zero, emit then update count. Shared D,S,readers and unchanged factories.",
+      "corner_reason": "Word boundaries interrupt accumulated fork damage while common frequency effects survive.",
+      "overlap": "IM6 M05 word charts are not alternating sparse-action sizes; static N1/N2 not repeated.",
+      "frozen_prior": "8,24",
+      "status": "KEEP"
+    },
+    {
+      "id": "RC",
+      "persona": "Industrial servo engineer",
+      "block": "non-iid",
+      "name": "Recycled inverse action",
+      "new_scoped": true,
+      "spec": "Each letter uses its m16 action on its first, third and later odd occurrences, and that same permutation inverse on even occurrences. Counts are per letter and message. Before reading, the deterministic safety guard swaps the last label out of the read bank if needed.",
+      "corner_reason": "Action cancellation can preserve frequency coherence without identical aligned states, changing the b/S2 coupling.",
+      "overlap": "Old commutators and fixed inverse shuffles are not per-letter occurrence alternation; inverse action is recycled, not a k-cycle shape trial.",
+      "frozen_prior": "16 only",
+      "status": "KEEP"
+    },
+    {
+      "id": "OA",
+      "persona": "Database replication engineer",
+      "block": "non-iid",
+      "name": "Previous-output size autokey",
+      "new_scoped": true,
+      "spec": "Use m8 when the previous output label is even or absent and m24 when it is odd. Emit using shared readers, then apply current-letter action of that size; state and previous label reset per message.",
+      "corner_reason": "A fork changes subsequent size selection immediately, while label-frequency bias remains under the common initial key.",
+      "overlap": "Historical additive ciphertext autokey does not select sparse-deck action size; RG is plaintext table toggle.",
+      "frozen_prior": "8,24",
+      "status": "KEEP"
+    },
+    {
+      "id": "HF",
+      "persona": "Statistical-mechanics modeller",
+      "block": "covariance",
+      "name": "Fixed homophone leakage layer",
+      "new_scoped": false,
+      "spec": "At t divisible by4 emit from disjoint keyed two-label pools, one pool per plaintext symbol, alternating its occurrence counter and skipping the last label. Other ticks use the m20 deck. Always update the deck with the current m20 letter action and apply the read-bank safety guard at normal ticks.",
+      "corner_reason": "A quarter of outputs leak shared plaintext frequencies through fixed pools, reinforcing C6 without requiring shared post-fork continuation; the mixed layer may retain near-flatness.",
+      "overlap": "Extension of IM7 N01/N02 disjoint pools and sparse-deck hybrids; no new abstract mechanism claim.",
+      "frozen_prior": "fraction1/4,m20",
+      "status": "KEEP"
+    },
+    {
+      "id": "PR",
+      "persona": "Industrial servo engineer",
+      "block": "covariance",
+      "name": "Periodic partial servo resync",
+      "new_scoped": true,
+      "spec": "Use m16 and, after every8 characters, restore physical sites0..7 to the labels in the common initial deck using ordered exact swaps. Before each read apply the universal last-label guard. Restore operations are causal and known to the supplied-key decoder.",
+      "corner_reason": "Weak anchoring can reinforce marginal counts while leaving most of the state different after a fork.",
+      "overlap": "Earlier generic anchor-site actions in family catalogue choose one target per letter, not periodic exact multi-site restoration.",
+      "frozen_prior": "8 sites,period8",
+      "status": "KEEP"
+    },
+    {
+      "id": "SR",
+      "persona": "Industrial servo engineer",
+      "block": "covariance",
+      "name": "Continuous partial servo resync",
+      "new_scoped": true,
+      "spec": "Use m16 and after every action restore sites0..7 to their initial labels in increasing site order. Read bank safety guard is applied before emission. No full reset or new key is introduced.",
+      "corner_reason": "A fixed small face reservoir supplies common count biases while unanchored cards continue to diverge.",
+      "overlap": "Extension of generic anchor-site family at abstract level; exact simultaneous8-site restoration with guard is a new scoped law.",
+      "frozen_prior": "8 sites,m16",
+      "status": "KEEP"
+    },
+    {
+      "id": "MP",
+      "persona": "Database replication engineer",
+      "block": "covariance",
+      "name": "Small message-key perturbations",
+      "new_scoped": true,
+      "spec": "Use a common m12 key until after zero-based tick24. Before tick25 apply four keyed random physical-site transpositions specific to each message exactly once, then resume the same m12 actions and safety guard. The framing25 is fixed independently of outcomes and preserves every required opening.",
+      "corner_reason": "Small differing starting states may suppress rejoining more strongly than they erase common label-frequency alignment.",
+      "overlap": "C6-cause independent full keys/resets destroy common alignment; this is a bounded four-swap perturbation.",
+      "frozen_prior": "4 swaps,m12; fixed activation25",
+      "status": "KEEP"
+    },
+    {
+      "id": "TI",
+      "persona": "Database replication engineer",
+      "block": "covariance",
+      "name": "Shared/private two-deck interleave",
+      "new_scoped": true,
+      "spec": "Alternate two m12 decks by tick parity, updating only the selected deck. Both start from the common key; before tick25 replace only the odd-tick deck with a recorded independent per-message uniform deck. A last-label guard handles boundaries between decks.",
+      "corner_reason": "The shared half can retain C6 while the private half suppresses aligned returns.",
+      "overlap": "Earlier faro/pile interleaves concern one permutation; C6 independent-key arm is not a shared/private alternating pair.",
+      "frozen_prior": "m12,one-half private; fixed activation25",
+      "status": "KEEP"
+    },
+    {
+      "id": "UR",
+      "persona": "Statistical-mechanics modeller",
+      "block": "covariance",
+      "name": "Quenched weighted output bank",
+      "new_scoped": false,
+      "spec": "No carried deck: 41 keyed favorite labels have weight exp(.22), others exp(-.22). Each causal32-bit plaintext phase seeds an exponential-race weighted permutation; remove the previous label and assign its first A labels to plaintext indices. Update phase=1664525*phase+a+1013904223 modulo2^32. Decoder recreates the bank.",
+      "corner_reason": "Shared mild label preferences can raise b and C6 even when dynamic phase divergence prevents rejoining.",
+      "overlap": "Extension of IM7 priority/rank banks and existing non-deck bank laws; fixed marginal weights are a new corner test, no novelty credit.",
+      "frozen_prior": ".22 log weight,41 favorites",
+      "status": "KEEP"
+    },
+    {
+      "id": "X01",
+      "name": "k-cycle perturbations",
+      "status": "KILL preflight",
+      "reason": "KILL scope: running in lane3 step100; no test",
+      "new_scoped": false
+    },
+    {
+      "id": "X02",
+      "name": "Displaced copied sources",
+      "status": "KILL preflight",
+      "reason": "KILL scope: running in lane1 step99; no test",
+      "new_scoped": false
+    },
+    {
+      "id": "X03",
+      "name": "Copies without continuation",
+      "status": "KILL preflight",
+      "reason": "KILL scope: running in lane1 step99; no test",
+      "new_scoped": false
+    },
+    {
+      "id": "X04",
+      "name": "Shared book windows",
+      "status": "KILL preflight",
+      "reason": "KILL scope: running in lane1 step99; no test",
+      "new_scoped": false
+    },
+    {
+      "id": "X05",
+      "name": "RG same-size table toggle",
+      "status": "KILL preflight",
+      "reason": "KILL duplicate: marathon9 RG; no test",
+      "new_scoped": false
+    },
+    {
+      "id": "X06",
+      "name": "Output-dependent arbitrary action without guard",
+      "status": "KILL preflight",
+      "reason": "KILL design: can emit adjacent doubles; no test",
+      "new_scoped": false
+    },
+    {
+      "id": "X07",
+      "name": "Independent per-message key from tick0",
+      "status": "KILL preflight",
+      "reason": "KILL design: violates exact opening relationships; no test",
+      "new_scoped": false
+    },
+    {
+      "id": "X08",
+      "name": "Unmasked fixed substitution",
+      "status": "KILL preflight",
+      "reason": "KILL design: cannot offer near-flat83-label coverage and doubles-free emission; no test",
+      "new_scoped": false
+    }
+  ],
+  "common_guard": "Before normal deck emission, if last output occupies any read site, exchange that site with smallest non-read site. This restores injective no-double bank. Given same prefix state it is identical at fork; distinct letters emit distinct labels. HF disjoint2-face pools skip last; UR excludes last. Full opening tree is validated, including message-specific changes starting25 after all forks.",
+  "bits": "KEY_BITS.json exact Stirling counts for unconditioned perturbation permutations, parameter support upper bounds. Decoder-known state adds no free actions; guards transform supports. No recovered-key deductions.",
+  "validation": "Each12 encoder8 packets exact supplied-key roundtrip,0..82,zero doubles,Eye lengths,all36 opening LCPs. Any failure kills encoder. Controls supplied-key verified unchanged. Independent Python physical scatter decoder16 random packets per confirmed encoder; independent b/C6/S2 on>=32 random packets maxerror<1e-9; all pins unchanged.",
+  "pilot": "64 each unchanged m8/m20/full. S2 m8>m20 and b full<m8, one-sided asymptotic tie/continuity-corrected MannWhitney eachp<.01 else STOP pipeline too weak.",
+  "power": {
+    "n": 128,
+    "corner_count_threshold": 6,
+    "P_ge6_at_p02": 0.04440837375947841,
+    "P_ge6_at_p10": 0.9906999528153547,
+    "interpretation": "Binomial calculation only; about.05 at2% and.99 at10%, no independent-menu family claim."
+  },
+  "screen": {
+    "n": 128,
+    "scalar_ranks": [
+      4,
+      125
+    ],
+    "statistics": "six scalars,S2,drop48,C6,b/S2Spearman,perlanguage; detector for scalar masks, structure counts only promoted",
+    "promote": "triple>=4/128 OR corner>=6/128 and no doubles; else CUT. Report threshold miss direction.",
+    "selection_at_most3": "descending triple count,then corner count,then frozen IDS order; promoted surplus recorded unconfirmed, not NONE."
+  },
+  "confirm": {
+    "n": 256,
+    "scalar_ranks": [
+      7,
+      250
+    ],
+    "structure_hits_required": 26,
+    "CORNER LEAD": "corner>=13 AND triple>=5 AND all cardv2+S2 JOINT pass; S2=66 inside ranks7/250; zero doubles.",
+    "NONE": "corner<=5",
+    "WEAK": "otherwise",
+    "drop48": "descriptive only",
+    "overall": "CORNER LEAD if any confirm lead; NONE if none promoted or every confirmed NONE; WEAK otherwise. Incomplete required stages UNKNOWN rather than invented failure."
+  },
+  "count_intervals": "Every reported probability count two-sided ClopperPearson95 inclusive; counts are per-packet descriptive. Fisher two-sided versus savedstep94/98 m16/m20 corner counts; no new baseline draws.",
+  "LOBO": "Nine leave-one-book-out b tails and central95 computed with ceil(.025n)/ceil(.975n). Flip=containment of stored b differs from full256 b containment; counts and language splits descriptive, no rescue or new tuning.",
+  "opposite_direction": "Report median b and S2 changes versus each saved step94 armA m12/m16. Opposite iff product of nonzero deltas<0; give desired b-up/S2-down flag separately. Compact table yes if opposite relative to both; no otherwise.",
+  "threads": "OnePython controller plus one awaited single-thread Node at most; BLAS/OMP/UV1,V8single-threaded pool1. No detached workers.",
+  "clock": "max UTC elapsed and monotonic+setup from12:01:26UTC; stage checks and after checkpoints; cap10800 includingdelivery,600reserve. No sleep/event audit.",
+  "owned": [
+    "results/marathon10_20261029/",
+    "notes/MARATHON10_20261029.md",
+    "notes/pending/step101_IDEAS_ROWS.md"
+  ],
+  "safety": "No Eye raw/hash/fit,private fixture,scratch search,historical plaintext answer,game,saves,login,download,installation,contact,externalpost,otherprocess intervention,settings,powerlogs. Lane1 read-only. No sharedledger/map/README/AGENTS/otherpending edits. 98%+proven equivalence gate unchanged,zero recovery credit.",
+  "pins": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/data/raw/gutenberg_45046_finnish.txt",
+      "bytes": 539923,
+      "sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/data/reference_texts/kalevala_english_pg5186.txt",
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/data/reference_texts/kalevala_finnish_pg7000.txt",
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+      "bytes": 772386,
+      "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+      "bytes": 878149,
+      "sha256": "0183ad86ab8b1c45547c3faff7b73892886b57d5f19613ff530803bb068c6bdf"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+      "bytes": 937043,
+      "sha256": "8c9bf20b2c61f6928b98273422e93bd3e3f7363ad7e0d76e867feb61195c8888"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt",
+      "bytes": 598274,
+      "sha256": "868485857fa444782287c0f5aa1de826f8f35cc4e007d6c3e3ff8eca51aaa3a9"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/near_class_replication_20261025/generated/sources/pg11940.txt",
+      "bytes": 691477,
+      "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/near_class_replication_20261025/generated/sources/pg1400.txt",
+      "bytes": 1058204,
+      "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/b_decomposition_20261029.cjs",
+      "bytes": 5146,
+      "sha256": "c36c7273fa3b5173833e4cf2a695cea56652b7e5956e300befdb16ba0b52c98f"
+    },
+    {
+      "path": "results/finite_m_card_s2_20261029/GENERATED_MANIFEST.json",
+      "bytes": 5425,
+      "sha256": "bb04e0b1c965c5231b741996b94d8caaf6080d5bf6af944a755e912fe77d2d30"
+    },
+    {
+      "path": "results/finite_m_card_s2_20261029/generated/main_packets.jsonl",
+      "bytes": 20623953,
+      "sha256": "3b657c2538b05c2bc92653a359d8cfa67afd27883b0e269c55128b9b2a6f5edf"
+    },
+    {
+      "path": "results/finite_m_card_s2_20261029/generated/main_scores.jsonl",
+      "bytes": 638397,
+      "sha256": "37f7b1cb270a862bc710f7ab297d373b15e2739467c6a91831b4d3b58189a9f7"
+    },
+    {
+      "path": "results/finite_m_card_s2_20261029/run.py",
+      "bytes": 26183,
+      "sha256": "8b87fd35c7e2814155267e71668850f27ec2497d81c0dd4c3e52819a994d68ff"
+    },
+    {
+      "path": "results/finite_m_card_s2_20261029/worker.cjs",
+      "bytes": 3964,
+      "sha256": "8cd53293abe8614c1363c7e675f578b288df51a8ba82d27bb8209e6c1302caf5"
+    },
+    {
+      "path": "results/finite_m_redteam_20261029/CELLS.json",
+      "bytes": 9178,
+      "sha256": "dde6217b26fe8f1e26821870fc304623bae7529b5a37d47891ea68406db947fb"
+    },
+    {
+      "path": "results/finite_m_redteam_20261029/SAVED_BASELINES.json",
+      "bytes": 130153,
+      "sha256": "a1fddbb515efabf62afc331a3213701c3dd133a58399ac2b50c45016468d8b4c"
+    },
+    {
+      "path": "results/finite_m_refine_20261029/GENERATED_MANIFEST.json",
+      "bytes": 4332,
+      "sha256": "4c420c7b6023977a58cf1c56cfc67f08f6b3ed65ef870d54175ce26357560086"
+    },
+    {
+      "path": "results/finite_m_refine_20261029/generated/main_packets.jsonl",
+      "bytes": 25759456,
+      "sha256": "50f0bb7b98fdd05bc4b70a02484cf395ef965baea55abcf8b601a4f5483617b8"
+    },
+    {
+      "path": "results/finite_m_refine_20261029/generated/main_scores.jsonl",
+      "bytes": 797878,
+      "sha256": "6162636f65380a9b6b7ab8f5572b9a72771bdd992640e380bb7347393b31e5a8"
+    },
+    {
+      "path": "results/marathon10_20261029/CALIBRATION.json",
+      "bytes": 939,
+      "sha256": "556460877a8cc02d587e403326309a81ae4f1c8d0bc454c6c91ec93bd8d836c9"
+    },
+    {
+      "path": "results/marathon10_20261029/IDEAS.json",
+      "bytes": 11365,
+      "sha256": "766846bfeec81c87850bfb8bb362772b47631ae634c5a2cef89846747196a631"
+    },
+    {
+      "path": "results/marathon10_20261029/KEY_BITS.json",
+      "bytes": 7570,
+      "sha256": "24f03eab1bc0e6273698a8c1eedd3ea1b3410afd2642ec5710174125e965fa95"
+    },
+    {
+      "path": "results/marathon10_20261029/run.py",
+      "bytes": 30941,
+      "sha256": "7cf60e398d0e371f92256d5d803e7483bf3ee83bdf6b7ccff35875a7fc981175"
+    },
+    {
+      "path": "results/marathon10_20261029/verify.py",
+      "bytes": 3565,
+      "sha256": "1cdd20a3f0cd969e449b29984d7bd697add70ab52632208c5d14e59171fa81eb"
+    },
+    {
+      "path": "results/marathon10_20261029/worker.cjs",
+      "bytes": 6707,
+      "sha256": "90182ae51a4a83574cf5c7b72332ebbbee950e2b984caeb992852fb93d125159"
+    },
+    {
+      "path": "results/marathon8b_20261029/FINGERPRINT_CARD_V2.json",
+      "bytes": 5088,
+      "sha256": "151a873abb487725e5c14b0fb7111d3be36359bb4823c98aa10bf64a5217faeb"
+    },
+    {
+      "path": "results/route_lock_followup_20261029/worker.cjs",
+      "bytes": 6351,
+      "sha256": "8dc514f7e077ba04bf9a686ecad973484201b2ec9df6653de941339fc1d9a3f0"
+    },
+    {
+      "path": "scripts/anomaly_scan_20261025.cjs",
+      "bytes": 26350,
+      "sha256": "d992bcc5efa89f0e097cd454013139ae276010ac91b07b68129a4aa9fecced2e"
+    },
+    {
+      "path": "scripts/card_redteam_20261029.cjs",
+      "bytes": 3731,
+      "sha256": "940d9d1bc8b8f05306cd2bfbf5e4afa7dd2e86951574ccb47b0a3b36e82ffbc6"
+    },
+    {
+      "path": "scripts/family_discrimination_20261027.cjs",
+      "bytes": 5663,
+      "sha256": "44752a06433f5fe13396b56515a369e19bf9ab5a4eae642348220de9cf983457"
+    },
+    {
+      "path": "scripts/fingerprint_catalogue_20261029.cjs",
+      "bytes": 8306,
+      "sha256": "29b8ac200fe91e124f56c8408f9919fdc8d75d9ed5ffca4ff69329d425bf033b"
+    },
+    {
+      "path": "scripts/finite_m_redteam_20261029.py",
+      "bytes": 20719,
+      "sha256": "56abb928413fdd43601a48ab6ab539406413cae92d3003b3b93111e0e6e10a12"
+    },
+    {
+      "path": "scripts/idea_marathon_5_20261028.cjs",
+      "bytes": 20052,
+      "sha256": "e791baeaab1db4e3bd4af2f4896906e9b7020f12eb47c559322e60cbc096a15c"
+    },
+    {
+      "path": "scripts/isomorph_selection_matched_20261028.cjs",
+      "bytes": 3953,
+      "sha256": "0969e6ffd96efd6ca8d580a0024d2e4860d7b50f7678c1a313dcd7b2c64e5528"
+    },
+    {
+      "path": "scripts/map_continuity_20261029.cjs",
+      "bytes": 5627,
+      "sha256": "d611043e541c3b6e7de03b8bb0f8d18c2bc46d244f8b4c3e93a860a4928dd945"
+    },
+    {
+      "path": "scripts/marathon7_encoders_20261029.cjs",
+      "bytes": 5358,
+      "sha256": "cf05e8374e3e38835e5f59bb7c6cd7fb06e5a6475a4466d5e012e3248976ffe3"
+    },
+    {
+      "path": "scripts/marathon8b_card_20261029.py",
+      "bytes": 9549,
+      "sha256": "63a17bac5878b6de1cea49c43ca8ed0b92fa4fbf278b370e7b71d754f98b48ab"
+    },
+    {
+      "path": "scripts/marathon8b_context_20261029.cjs",
+      "bytes": 8680,
+      "sha256": "db91abeeaf3a95809d478147c3bc51af904fc6710cbdfe2e3a39e444632d0f60"
+    },
+    {
+      "path": "scripts/marathon8b_deckkeys_20261029.cjs",
+      "bytes": 1837,
+      "sha256": "5629873b08d5f360eb60a01aebb71e4996530d032cdd039f4d8c2b4e8b2e945b"
+    },
+    {
+      "path": "scripts/marathon8b_detector_20261029.cjs",
+      "bytes": 1965,
+      "sha256": "1fea672fb215dec38e7c9a64ef6888e5bd05c1059eba9d19ce8efa1c3d53cdaa"
+    },
+    {
+      "path": "scripts/marathon8b_encoders_20261029.cjs",
+      "bytes": 5790,
+      "sha256": "3a1447a5a57a191d4350ccb74175ed77d8d60903d6212dc6cde39dd3186cc24e"
+    },
+    {
+      "path": "scripts/marathon8b_sampler_20261029.cjs",
+      "bytes": 2839,
+      "sha256": "6c526e72a263802146fdb33d2ea8cf2adbfe51d72d705b4262d376eb9ea46ae8"
+    },
+    {
+      "path": "scripts/marathon8b_worker_20261029.cjs",
+      "bytes": 3916,
+      "sha256": "febb971bf7df16a19eddf238326b6e34a280e0b045dccd4a5c05d6b65b4e749c"
+    },
+    {
+      "path": "scripts/matched_dose_redteam_20261029.cjs",
+      "bytes": 7019,
+      "sha256": "c514524f3f56ded7c64d53e38b14396a393eab26caea213fc254da60e59a4332"
+    },
+    {
+      "path": "scripts/mixing_dial_confirmation_20261029.cjs",
+      "bytes": 5673,
+      "sha256": "cf205fe47832090c83b22489c37b7ce2b6c144f02e67b2ea20526d5dbeaafe5e"
+    },
+    {
+      "path": "scripts/mixing_dial_flatness_20261029.cjs",
+      "bytes": 4737,
+      "sha256": "e824493c5b4481c2fc9edc26c53ac6d5c79afb4fc100bc57ee8b99050d7d387e"
+    },
+    {
+      "path": "scripts/near_class_hybrid_20261025.cjs",
+      "bytes": 16233,
+      "sha256": "0d02388509bc90fced3fbebdb52a1ef1d692c1a7b461f7f0ba815396da01e87a"
+    },
+    {
+      "path": "scripts/near_class_hybrid_network_20261025.cjs",
+      "bytes": 6431,
+      "sha256": "462ce8fa0d2a3e8e10b8bab40cd78ccc7805376ed7af2de6bff87e655d321df8"
+    },
+    {
+      "path": "scripts/post_divergence_returns_20261029.cjs",
+      "bytes": 9014,
+      "sha256": "2fd8ba482e91c5e4797fe552854a95fd82a53df03b03fb7dec72e67aa73a7723"
+    },
+    {
+      "path": "scripts/related_text_models_20261025.cjs",
+      "bytes": 23981,
+      "sha256": "b7be800538cbc8202ef88093f07d496fdddfb436f39efb8611c37b8fbe9a00c2"
+    },
+    {
+      "path": "scripts/related_text_models_isomorph_20261025.cjs",
+      "bytes": 5324,
+      "sha256": "3bd28929517d19c71115c2b532cf4410cefaa62d0c5f195ee93c7f1268671942"
+    },
+    {
+      "path": "scripts/related_text_models_words_20261025.cjs",
+      "bytes": 9848,
+      "sha256": "6bcc7a3e317136a15c4a85385caf1475679241f888934f8efd88d369f15a57ea"
+    },
+    {
+      "path": "scripts/repeat_map_20261029.cjs",
+      "bytes": 18080,
+      "sha256": "0f0d51990821566a68b05d68f71468d7ff7fcabf73f235a64b135d72c96bc277"
+    },
+    {
+      "path": "scripts/repeat_map_redteam_null_20261029.cjs",
+      "bytes": 2613,
+      "sha256": "3a41209f875670eff9539ae84f34d6201afdc9f2db1d2561a4b6d7286671e69f"
+    },
+    {
+      "path": "scripts/repeat_map_redteam_synthetic_20261029.cjs",
+      "bytes": 6206,
+      "sha256": "122428632919251899bee2323602a1b45893d1986922df54561b063e7f227bc1"
+    },
+    {
+      "path": "scripts/repetition_structure_20261029.cjs",
+      "bytes": 5899,
+      "sha256": "1d18f2c73b79127addfbc5be54be7a5c02b8bf386a38d616c3f01259cfb6f883"
+    },
+    {
+      "path": "scripts/s2_full_rejection_20261029.cjs",
+      "bytes": 3175,
+      "sha256": "cf24633c33113bbb6b643f7fd71b9228030aab0261becb752669e058e0f88d27"
+    },
+    {
+      "path": "scripts/s2_robust_null_20261029.cjs",
+      "bytes": 5420,
+      "sha256": "b6f5c318f4e66f0e54187af761f717dc0098f92bd1f08659864e446707cbd520"
+    },
+    {
+      "path": "scripts/selection_matched_families_null_20261028.cjs",
+      "bytes": 5948,
+      "sha256": "58fee3da0ee8d16b27fcd903ab0593ae4ff0a79ac56693b8fcbbe2ef6525b9f6"
+    },
+    {
+      "path": "scripts/selection_matched_families_plants_20261028.cjs",
+      "bytes": 7719,
+      "sha256": "f838d5419c35c530b41a84e8ccf6c2df34258c0f07ff08cf58b9dd8fdeb19f2e"
+    },
+    {
+      "path": "scripts/t01_tracker_followup_20261029.cjs",
+      "bytes": 2816,
+      "sha256": "bdb297e0a53bbaf0e6678749921b0bbb707f66fe2552d6dcef3204106f309876"
+    }
+  ]
+}
