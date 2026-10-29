@@ -1,0 +1,111 @@
+{
+  "physical_machine": {
+    "cases": 30480,
+    "guard_activations": 28560,
+    "noncommuting": true,
+    "corrupted_witness_rejected": true
+  },
+  "return_count_tests": {
+    "lag_boundary_cases": [
+      1,
+      8,
+      32,
+      64
+    ],
+    "run_lengths": [
+      13,
+      17
+    ],
+    "template": true,
+    "d24_eligibility": true,
+    "missing_denominators": true
+  },
+  "detector_checks": {
+    "packets": 8,
+    "matched_spans": 14,
+    "comparison": "direct maximal-window versus pinned sliding detector"
+  },
+  "exact_small_tables": 45,
+  "carrier_added": {
+    "passages": 6,
+    "extras": 6,
+    "max_offsets": 1,
+    "closures": 10,
+    "noncommuting": 0,
+    "triangle_agreements": 29,
+    "triangle_failures": 0,
+    "hits": {
+      "passages": false,
+      "extras": false,
+      "max_offsets": false,
+      "closures": false,
+      "noncommuting": false,
+      "triangle_agreements": true
+    },
+    "joint": false
+  },
+  "carrier_broken": {
+    "passages": 3,
+    "extras": 3,
+    "max_offsets": 1,
+    "closures": 3,
+    "noncommuting": 0,
+    "triangle_agreements": 0,
+    "triangle_failures": 0,
+    "hits": {
+      "passages": false,
+      "extras": false,
+      "max_offsets": false,
+      "closures": false,
+      "noncommuting": false,
+      "triangle_agreements": false
+    },
+    "joint": false
+  },
+  "report_all_success_ties": {
+    "fi_only": 0,
+    "en_only": 0,
+    "both": 2,
+    "neither": 0,
+    "discordant": 0,
+    "p": 1.0,
+    "floor": 1
+  },
+  "report_discordances": {
+    "fi_only": 1,
+    "en_only": 1,
+    "both": 0,
+    "neither": 0,
+    "discordant": 2,
+    "p": 0.75,
+    "floor": 0.25
+  },
+  "report_all_failure_ties": {
+    "fi_only": 0,
+    "en_only": 0,
+    "both": 0,
+    "neither": 2,
+    "discordant": 0,
+    "p": 1.0,
+    "floor": 1
+  },
+  "mixed_histogram": {
+    "2": 1,
+    "13": 1,
+    "17": 1
+  },
+  "undefined_opportunities": true,
+  "rejected_corruptions": [
+    "missing",
+    "duplicate",
+    "truncated",
+    "wrong_book",
+    "wrong_language",
+    "broken_pair",
+    "semantic",
+    "mixed_histogram"
+  ],
+  "independent_floor_packets": 16,
+  "serialized_records": 16,
+  "elapsed_seconds": 56.785024208016694
+}
