@@ -1,0 +1,1868 @@
+{
+  "inputs": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/IDEAS.md",
+      "bytes": 1262219,
+      "sha256": "7059e5f6de2ef3707af77a99141193b39f8863488a508480099366d0629324ef"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/data/research-map.json",
+      "bytes": 677537,
+      "sha256": "447970dae4a8c2fc1b6d1b75912d01f4dfa9985954da6a370381796fd9fc2ed4"
+    }
+  ],
+  "relevant_prior_rows": [
+    {
+      "line": 46,
+      "text": "| 2026-10-29 / Tier1 / IM13-D4 | Delay only the letter perturbation by four ticks; common deck shuffle stays immediate. Prediction: BE3 differences dominate 1-3; deferred state damage may suppress lag4 then spread returns across5-32. | 32original+32keyshuffle pilot; sameBE3source; fullD66/card | NOTHING / pilotp=1;corner/triple/onset/onsetshape=2/2/0/0;shapehits=0/32; STOP | NEW: IM11 EC delays an inverse; IM10 BR varies size. Neither defers onset of the original perturbation. |"
+    },
+    {
+      "line": 47,
+      "text": "| 2026-10-29 / Tier1 / IM13-PD | Four-stage pipeline carries noncommuting letter actions; a clock gate releases the complete ordered batch every fifth tick. Prediction: Low early state separation until release; a fifth-tick comb risks nonflat5-32. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negative coverage | NEW: Periodic banks/IM12 W5 select action tables; this queues unreleased input actions. |"
+    },
+    {
+      "line": 48,
+      "text": "| 2026-10-29 / Tier1 / IM13-EI | Every perturbation is immediately echoed by its inverse seventeen positions later. Prediction: May create a narrow late spike rather than a flat plateau. | NOT RUN;0packets | NOTHING newly tested / exactrepeat rejected;0executions,0newnegativecoverage | extension/repeat: Exact IM11 EC / IM12 T3 conceptual repeat; reject. |"
+    },
+    {
+      "line": 49,
+      "text": "| 2026-10-29 / Tier1 / IM13-GL | A keyed input trigger latches perturbations for four ticks, then releases them one per tick. Prediction: A refractory latency followed by a release tail; trigger reuse risks periodic peaks. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negative coverage | NEW: IM11 QA resets whole deck; this retains and later replays the action queue. |"
+    },
+    {
+      "line": 50,
+      "text": "| 2026-10-29 / Tier1 / IM13-CS | Two reversible charge accumulators with different leakage clocks choose the read bank. Prediction: Fast early decorrelation then a lower slow tail; flatness uncertain. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negative coverage | extension/repeat: IM11 SD and LD20 plus phase-bank extensions. |"
+    },
+    {
+      "line": 51,
+      "text": "| 2026-10-29 / Tier1 / IM13-Q4 | Four excluded F-card FIFO slots quarantine emitted cards; the remaining37 F and42 N sites share a sparse-cross common permutation. Prediction: A same-card gap of four is exact; a cross-pair early deficit is only a hypothesis, with reservoir mixing possibly flattening5-32. | 32original+32keyshuffle pilot; sameBE3source; fullD66/card;128+128screen | NOTHING / pilotp=1.62784515936e-17;corner/triple/onset/onsetshape=0/0/0/0;shapehits=22/32; ADVANCE;screen=0/0/0/0,shape=89/128,JOINT=False | NEW: Closed fixed-rank MTF/MTB lacks a separately shuffled active reservoir and finite four-slot residence. No fixed4core; distinct from concurrent136. |"
+    },
+    {
+      "line": 52,
+      "text": "| 2026-10-29 / Tier1 / IM13-QS | Output cards enter one of two species-specific four-slot queues selected by decoded letter charge. Prediction: Variable residence smears the early gap and may yield a mixture plateau5-32. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negative coverage | NEW: Not IM12 B2 key-time charge sort; emitted face now spends time in separate residence queues. |"
+    },
+    {
+      "line": 53,
+      "text": "| 2026-10-29 / Tier1 / IM13-RT | A residence-time tag on each face counts down four ticks; readers skip tagged cards and update a slow TC deck. Prediction: Early repeats suppressed; tags expire after4, allowing a flatter return floor. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negative coverage | extension/repeat: State-tagged TTL bank extension of IM11 LR/PQ and the HG4 selected guard. |"
+    },
+    {
+      "line": 54,
+      "text": "| 2026-10-29 / Tier1 / IM13-MTF | Plain fixed-rank move-to-front output list. Prediction: Recency effects but short repeat gaps fail the existing capacity certificate. | NOT RUN;0packets | NOTHING newly tested / exactrepeat rejected;0executions,0newnegativecoverage | extension/repeat: IDEAS56-rank bound already closes EN27/FI30, map deck-class prior; exact repeat rejected. |"
+    },
+    {
+      "line": 55,
+      "text": "| 2026-10-29 / Tier1 / IM13-MTB | Plain fixed-rank read-card-to-back output list. Prediction: Strong recency prohibition but already incompatible in this exact scope. | NOT RUN;0packets | NOTHING newly tested / exactrepeat rejected;0executions,0newnegativecoverage | extension/repeat: Reflection of the same closed MTF capacity bound; exact repeat rejected. |"
+    },
+    {
+      "line": 56,
+      "text": "| 2026-10-29 / Tier1 / IM13-HG4 | Before each TC read, move each of the last four emitted faces out of the reader bank in fixed order. Prediction: Each body has no repeats within4; cross-pair1-4 may drop, then a stable floor may survive. | 32original+32keyshuffle pilot; sameBE3source; fullD66/card | NOTHING / pilotp=0.729481881382;corner/triple/onset/onsetshape=2/2/0/0;shapehits=0/32; STOP | NEW: IM7 excludes one previous face; route locks block routes, not face identities over slow TC actions. |"
+    },
+    {
+      "line": 57,
+      "text": "| 2026-10-29 / Tier1 / IM13-TL | Each alphabet reader gets a four-tick berth lease after emission; an alternate keyed berth serves its letter meanwhile. Prediction: Short lease exclusion disperses the fork, expiry may restore steady5-32 returns. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negative coverage | NEW: Nomenclator rotates homophones by count; this is a fixed-time berth occupancy rule over a shared deck. |"
+    },
+    {
+      "line": 58,
+      "text": "| 2026-10-29 / Tier1 / IM13-BC | Two opposing FIFO card queues exchange their heads only when a decoded letter occupies both booking classes. Prediction: No immediate reverse exchange; random meeting times could approximate a flat tail. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negative coverage | NEW: No matching booking-class conjunction queue in reviewed ledger; not ordinary MB/SS regime. |"
+    },
+    {
+      "line": 59,
+      "text": "| 2026-10-29 / Tier1 / IM13-NB | A deck-site walk carries its previous directed edge and forbids four-step path reversal before selecting a reader. Prediction: Early path rejoin suppressed, then edge-state mixing gives a constant coincidence floor. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negative coverage | NEW: Old nonzero-step Lua accumulator has no edge state or path constraint. |"
+    },
+    {
+      "line": 60,
+      "text": "| 2026-10-29 / Tier1 / IM13-IL | Four independent decks emit in round-robin order. Prediction: Lag4 comb, not a generic flat5-32 rate. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negative coverage | extension/repeat: IM10 TI and IM12 T5 interleaves: extension, not selected. |"
+    },
+    {
+      "line": 61,
+      "text": "| 2026-10-29 / Tier1 / IM13-TS4 | An ordered product of four recent-letter F-permutations transforms the readers while a slow TC deck evolves. Prediction: Fast frame difference inhibits1-4; after a short disturbance clears, the slow deck sets the5-32 floor. | 32original+32keyshuffle pilot; sameBE3source; fullD66/card;128+128screen;256+256freshconfirm | UNCLEAR / WEAK;pilotp=0.00204185896801;confirm=73/58/30/4,shape=24/256,S2central95=[8, 40],structurePASS,cardv2PASS,JOINTFAIL | NEW: IM11 DL alternates finite and permanent decks; this composes a fast read-frame over the same permanent deck each tick. |"
+    },
+    {
+      "line": 62,
+      "text": "| 2026-10-29 / Tier1 / IM13-MH | A slow deck plus a one-bit fatigue latch at each reader; latches recover after four unvisited ticks. Prediction: Revisited readers are refractory; many recovery clocks may smooth5-32. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negative coverage | NEW: Not IM7 adaptive frequency ranker: bounded fatigue with physical reader-specific recovery, no ranking. |"
+    },
+    {
+      "line": 63,
+      "text": "| 2026-10-29 / Tier1 / IM13-SC | A fast four-letter frame multiplies a slow abelian phase rather than a physical deck. Prediction: Finite context clears, phase survives; low tail likely but structure risk. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negative coverage | extension/repeat: Finite-context/phase banks IM9 CH8/CH9/TA extension. |"
+    },
+    {
+      "line": 64,
+      "text": "| 2026-10-29 / Tier1 / IM13-MR | Three slow deck replicas vote on a common fast four-letter bank, with deterministic collision-free matching to letters. Prediction: May contract to common input, but high late rejoin could overshoot S2. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negative coverage | extension/repeat: IM11 MW replica/voting extension; no exact fresh novelty claimed. |"
+    },
+    {
+      "line": 65,
+      "text": "| 2026-10-29 / Tier1 / IM13-AA | A per-reader refractory timer inhibits only the action used at the prior fork-independent decoded letter. Prediction: Action reuse delayed about4, but many independent timers may flatten subsequent hazard. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negative coverage | NEW: Input-action inhibition differs from output-face guard and route exclusion; no fork is observed by machine. |"
+    },
+    {
+      "line": 80,
+      "text": "| 2026-10-29 / Tier1 / 142-controls | A complete physical/source encoding recovers the fully supplied case before unknown-text solving. | Hash wrong-key/same-source, shuffled-alignment and no-added-edit packets before solving; then 126 known binary reset words at N=7. | UNCLEAR / implementation PASS: 14/14 action entries recovered, 642 characters replayed;128/128 \u0394-law checks;21/21 class reconstructions. | One different shared key and no-added-edit are in-model positives, not valid existential-recovery nulls; a deliberately reachable known-text fixture supplies no unknown-key gate credit. |"
+    },
+    {
+      "line": 297,
+      "text": "| 2026-10-29 / Tier1 / step128 reset restoration | Recover the exact archived B truth and audit observed reset queries. | Four A/B m8/m16 archives authenticated; step97 B RNG/source/key replay, independent scatter decode; synthetic only. | Restoration PASS: 512/512 full-record exact replays; 32/32 independent nine-body decodes. Capability pilot stopped before controls on an import error; natural audit NOT RUN. | No S1/Hankel availability reading, Eye access, recovery-gate credit or cipher SIGNAL. The audit supplies all synthetic plaintext and is stronger than the real problem. |"
+    },
+    {
+      "line": 351,
+      "text": "| 2026-10-29 / Tier1 / IM12-B4 | Single shared transfer receptor: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | 64paired EN/FI arm-A,cardv2/S2/C6/E8/structure; exact decoder | UNCLEAR / synthetic screen;corner/triple/onset=55/14/8 of64; E8median=0.263158 | Scoped-new exact mechanism; TC has independently scattered transpositions and a random number of common cross swaps. One quenched portal gives a distinct conductance law and maximal within-class relative dispersion; not a resync/reset. |"
+    },
+    {
+      "line": 352,
+      "text": "| 2026-10-29 / Tier1 / IM12-B5 | Proofreading overwrite: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | NOT RUN;0packets | UNCLEAR / UNTESTED;0executions,0negative coverage | Declared extension; CR/LD20/nilpotent healing predecessors; extension and weak whole-passage premise. |"
+    },
+    {
+      "line": 443,
+      "text": "| 2026-10-29 / Tier1 / IM9-CH9-step116 | Frozen step95 CH9 CUT encoder, unchanged. | 32 fresh pilot + 128 paired EN/FI main; nine books; card v2 + S2/C6/E8. | PARTIAL; failed b, S2; corner/triple/onset 1/0/0. | Synthetic only; conditional source/key prior; no new idea, SIGNAL, family exclusion or gate credit. [Report](CUT_ENCODER_SCREEN_20261029.md). |"
+    },
+    {
+      "line": 444,
+      "text": "| 2026-10-29 / Tier1 / IM9-PS-step116 | Frozen step95 PS CUT encoder, unchanged. | 32 fresh pilot + 128 paired EN/FI main; nine books; card v2 + S2/C6/E8. | PARTIAL; failed b, passages, max_offsets, closures, noncommuting, triangle_agreements, S2; corner/triple/onset 3/1/1. | Synthetic only; conditional source/key prior; no new idea, SIGNAL, family exclusion or gate credit. [Report](CUT_ENCODER_SCREEN_20261029.md). |"
+    },
+    {
+      "line": 445,
+      "text": "| 2026-10-29 / Tier1 / IM9-TA-step116 | Frozen step95 TA CUT encoder, unchanged. | 32 fresh pilot + 128 paired EN/FI main; nine books; card v2 + S2/C6/E8. | PARTIAL; failed flatness, b, T_b, passages, extras, max_offsets, closures, noncommuting, triangle_agreements, S2; corner/triple/onset 0/0/0. | Synthetic only; conditional source/key prior; no new idea, SIGNAL, family exclusion or gate credit. [Report](CUT_ENCODER_SCREEN_20261029.md). |"
+    },
+    {
+      "line": 446,
+      "text": "| 2026-10-29 / Tier1 / IM9-RB-step116 | Frozen step95 RB CUT encoder, unchanged. | 32 fresh pilot + 128 paired EN/FI main; nine books; card v2 + S2/C6/E8. | PARTIAL; failed flatness, b, S2; corner/triple/onset 1/1/1. | Synthetic only; conditional source/key prior; no new idea, SIGNAL, family exclusion or gate credit. [Report](CUT_ENCODER_SCREEN_20261029.md). |"
+    },
+    {
+      "line": 447,
+      "text": "| 2026-10-29 / Tier1 / IM9-BX-step116 | Frozen step95 BX CUT encoder, unchanged. | 32 fresh pilot + 128 paired EN/FI main; nine books; card v2 + S2/C6/E8. | PARTIAL; failed S2; corner/triple/onset 0/0/0. | Synthetic only; conditional source/key prior; no new idea, SIGNAL, family exclusion or gate credit. [Report](CUT_ENCODER_SCREEN_20261029.md). |"
+    },
+    {
+      "line": 485,
+      "text": "| 2026-10-29 / Tier1 / step112 reset availability | Count observed reset contexts for step95 S1 and Hankel S2. | Pre-control input-contract audit; authenticated A/B m8/m16 archives. | INCOMPLETE: A has plaintext/key in 256/256 records per cohort; B has neither in 0/256 per cohort. Pilot and 512-packet screen NOT RUN. | Plaintext is an oracle advantage; no Eye input, solver recovery, gate credit, or fixed availability reading. |"
+    },
+    {
+      "line": 562,
+      "text": "| 2026-10-29 / Tier1 / IM11-saved | Saved non-deck/context cohorts may return late. | Authenticate and recount all available packets. | UNCLEAR / 7904 records,78 cohorts,19 files;UR/CH8/S01/S02/T_v2 late,SR median.483 not late. | Five tracker files missing;duplicate phases separate;no Eye computation. |"
+    },
+    {
+      "line": 563,
+      "text": "| 2026-10-29 / Tier1 / IM11-pilot | E8 detects a known source timing shift at n64. | SavedBE4m8 versus96A0;one-sidedMW. | NOTHING / PASS U4647.5,p.001771649;three-hit power.136632/.961092 at2%/10%. | Saved pilot;selection power,not new cipher SIGNAL. |"
+    },
+    {
+      "line": 564,
+      "text": "| 2026-10-29 / Tier1 / IM11-EX16 | A finite aftershock lasts16letters,then expires. Rebuild from commonclock and last16perturbations. new scoped. | 4 validation+64paired synthetic;all9books;no source/key replacement. | NOTHING / corner2/64,triple1,onsetcorner0;E8median0.456573;not promoted. | IM9-CH8/CH9,IM9-RB are previouscontext/ring accumulators;LD20 is a nilpotent20bit inputshift with known forgetting horizon and pseudorandom bank. |"
+    },
+    {
+      "line": 565,
+      "text": "| 2026-10-29 / Tier1 / IM11-LD20 | A decaying stress register forgets a fork after20letters. 20bit nilpotent XOR register drives bank. new scoped. | 4 validation+64paired synthetic;all9books;no source/key replacement. | NOTHING / corner1/64,triple0,onsetcorner0;E8median0.196154;not promoted. | IM9-CH8/CH9,IM9-RB are previouscontext/ring accumulators;LD20 is a nilpotent20bit inputshift with known forgetting horizon and pseudorandom bank. |"
+    },
+    {
+      "line": 566,
+      "text": "| 2026-10-29 / Tier1 / IM11-SW4 | A moving repair front erases four displaced sites perletter. Four rotating anchors restored to common-clock deck. new scoped. | 4 validation+64paired synthetic;all9books;no source/key replacement. | NOTHING / corner0/64,triple0,onsetcorner0;E8median0.334424;not promoted. | IM10-SR restores same8sites everytick;SW4 rotates all83anchors against moving common-clock deck. |"
+    },
+    {
+      "line": 567,
+      "text": "| 2026-10-29 / Tier1 / IM11-SD | Two finite aftershock horizons overlap without permanent difference. Two nilpotent registers of11and23bits drive alternating banks. extension. | Preflight only;not selected for encoding. | UNCLEAR / NOT_RUN,0plants;no negative coverage. | IM9-CH8/CH9,IM9-RB are previouscontext/ring accumulators;LD20 is a nilpotent20bit inputshift with known forgetting horizon and pseudorandom bank. |"
+    },
+    {
+      "line": 568,
+      "text": "| 2026-10-29 / Tier1 / IM11-AS | A common separator clears accumulated state. SPACE resets whole deck to commonclock. extension. | 4 validation+64paired synthetic;all9books;no source/key replacement. | NOTHING / corner0/64,triple0,onsetcorner0;E8median0.234829;not promoted. | Historical finite clear/reset families and IM10-SR exist;SPACE full reset to common-clock deck is an extension, no broadreset novelty. |"
+    },
+    {
+      "line": 569,
+      "text": "| 2026-10-29 / Tier1 / IM11-QA | Three matching recent symbols cause tolerance reset. A keyed3symbol trigger resets deck to commonclock,trigger is causal. new scoped. | Preflight only;not selected for encoding. | UNCLEAR / NOT_RUN,0plants;no negative coverage. | Historical finite clear/reset families and IM10-SR exist;SPACE full reset to common-clock deck is an extension, no broadreset novelty. |"
+    },
+    {
+      "line": 570,
+      "text": "| 2026-10-29 / Tier1 / IM11-CR | A rolling population replaces oldest clones. Last16inputtokens overwrite bankcells;do not accumulate allhistory. extension. | Preflight only;not selected for encoding. | UNCLEAR / NOT_RUN,0plants;no negative coverage. | IM9-CH8/CH9,IM9-RB are previouscontext/ring accumulators;LD20 is a nilpotent20bit inputshift with known forgetting horizon and pseudorandom bank. |"
+    },
+    {
+      "line": 571,
+      "text": "| 2026-10-29 / Tier1 / IM11-MW | Majority repair removes minority state cells. Three20bit replicas voted aftereachinput;common input plus nilpotent leakage. extension. | Preflight only;not selected for encoding. | UNCLEAR / NOT_RUN,0plants;no negative coverage. | IM9-CH8/CH9,IM9-RB are previouscontext/ring accumulators;LD20 is a nilpotent20bit inputshift with known forgetting horizon and pseudorandom bank. |"
+    },
+    {
+      "line": 572,
+      "text": "| 2026-10-29 / Tier1 / IM11-DL | Fast work expires while one slow lane retains history. Permanentm16onequarteroutputs,EX16threequarters. new scoped. | 4 validation+64paired synthetic;all9books;no source/key replacement. | NOTHING / corner1/64,triple1,onsetcorner0;E8median0.454673;not promoted. | IM10-TI interleaves message-specific decks;DL combines permanent deck with deterministic finite-memory reconstruction, no new lane key. |"
+    },
+    {
+      "line": 573,
+      "text": "| 2026-10-29 / Tier1 / IM11-PQ | Queued transformations are cancelled when their service lease expires. A perletteraction queue with16tickTTL rebuilds currentbank. extension. | Preflight only;not selected for encoding. | UNCLEAR / NOT_RUN,0plants;no negative coverage. | IM9-CH8/CH9,IM9-RB are previouscontext/ring accumulators;LD20 is a nilpotent20bit inputshift with known forgetting horizon and pseudorandom bank. |"
+    },
+    {
+      "line": 574,
+      "text": "| 2026-10-29 / Tier1 / IM11-CB | Common refill events drain a state backlog. Integer workload decreases2eachletter;lettersadd0..3;zero resets deck. new scoped. | Preflight only;not selected for encoding. | UNCLEAR / NOT_RUN,0plants;no negative coverage. | Historical finite clear/reset families and IM10-SR exist;SPACE full reset to common-clock deck is an extension, no broadreset novelty. |"
+    },
+    {
+      "line": 575,
+      "text": "| 2026-10-29 / Tier1 / IM11-LR | A stale reservation expires only after a matching suffix. 16slotage-taggedleases overwritten by decodedletters,absoluteclockbank. extension. | Preflight only;not selected for encoding. | UNCLEAR / NOT_RUN,0plants;no negative coverage. | IM9-CH8/CH9,IM9-RB are previouscontext/ring accumulators;LD20 is a nilpotent20bit inputshift with known forgetting horizon and pseudorandom bank. |"
+    },
+    {
+      "line": 576,
+      "text": "| 2026-10-29 / Tier1 / IM11-CF20 | Ciphertext feedback has finite tape memory. 20bitshift ofkeyedtaps driven byciphertext. extension. | 4 validation+64paired synthetic;all9books;no source/key replacement. | NOTHING / corner0/64,triple0,onsetcorner0;E8median0.166667;not promoted. | Historical F83[i] pairfeedback fits fieldkeys;CF20 is a supplied-key20bit finite ciphertext shift bank, extension of feedback idea. |"
+    },
+    {
+      "line": 577,
+      "text": "| 2026-10-29 / Tier1 / IM11-EC | A delayed inverse echo cancels a past fork. Apply eachkeyedperturbationnow and itsinverse17letterslater;noncommutation may prevent exacthealing. new scoped. | Preflight only;not selected for encoding. | UNCLEAR / NOT_RUN,0plants;no negative coverage. | IM10-TI interleaves message-specific decks;DL combines permanent deck with deterministic finite-memory reconstruction, no new lane key. |"
+    },
+    {
+      "line": 578,
+      "text": "| 2026-10-29 / Tier1 / IM11-ER | A rotating erase head repairs a small face cluster. Commonclock visits one disjointsitegroup pertick;restoration onlythere. extension. | Preflight only;not selected for encoding. | UNCLEAR / NOT_RUN,0plants;no negative coverage. | IM10-SR restores same8sites everytick;SW4 rotates all83anchors against moving common-clock deck. |"
+    },
+    {
+      "line": 579,
+      "text": "| 2026-10-29 / Tier1 / IM11-SS | A shared decoded syndrome starts a synchronized clock. Reset phase when low4bits ofrolling20bitplaintextsyndrome equalzero. new scoped. | Preflight only;not selected for encoding. | UNCLEAR / NOT_RUN,0plants;no negative coverage. | Historical finite clear/reset families and IM10-SR exist;SPACE full reset to common-clock deck is an extension, no broadreset novelty. |"
+    },
+    {
+      "line": 580,
+      "text": "| 2026-10-29 / Tier1 / IM11-null | Retained isomorph blocks explain some structure. | 48 matched histogram/opening/block-preserving shuffles. | NOTHING / all invariants pass;AS joint1/8 original vs2/8null;others0/8both. | Strong conditional diagnostic,no independent structure lead. |"
+    },
+    {
+      "line": 581,
+      "text": "| 2026-10-29 / Tier1 / IM11-audit | Independent physical and statistic implementations agree. | 12 full physical decodes;32new+16saved rescores;16seed replays. | NOTHING / PASS;408keyed packets419016chars,48nulls,0doubles;maxC6error1.17e-12. | WEAK;confirmNOT_RUN;0Eye reads/hash/computation,recoverycredit. |"
+    },
+    {
+      "line": 669,
+      "text": "| 2026-10-29 / Tier1 / M9-solver-S1 | Matched reset-prefix transport avoids card paths. | N11/13/17,A5/6/7,m2/3/3;8cases each; chosen terminal reset-crib oracle. | Exact24/24; N17median.003973s,1911knownchars/336resets; all-word equivalence and256/256holdout. | Strong chosen-query input; no step84 speedup or owner-gate claim. |"
+    },
+    {
+      "line": 670,
+      "text": "| 2026-10-29 / Tier1 / M9-solver-S2 | Binary Hankel bases realize deck actions. | Same24tinykeys, fixed8Nby8Nprefix/suffix budget. | Exact21/24; deficient ranks12/13,15/17,14/17; N17median.278582s. | Chosen reset queries; evaluator-only model-membership certificate, not inferredS. |"
+    },
+    {
+      "line": 725,
+      "text": "| 2026-10-29 / Tier1 / C6-validation | Recorded keys/reset decks and statistics reproduce exactly. |1280 fresh supplied-key packets,1024 saved replays,20 NumPy checks,16 complete byte replays; independent Python physical audit of all fresh. | NOTHING / PASS1,314,560 fresh chars,zero doubles; max1.29674e-13;500084 replay bytes exact;478 proposals/384 reset packets,max4. | A1 ciphertext-tree exception only; conditional structural reset rejection frozen. |"
+    },
+    {
+      "line": 874,
+      "text": "| 1 | Step 89 route-lock synchronization, supplied-key synthetic 32 per encoder | Informative mechanism failure: strict whole-passage law 6.63% S01/12.67% S02; medians 5/1 shared characters among synchronized runs; no universal finite state-convergence length | 588/1034 partial bijections; law-group maps commute, all 2602/6901 noncommuting failures involve a noncyclic map; timed triangles positional. No cipher SIGNAL. |"
+    },
+    {
+      "line": 913,
+      "text": "| 2026-10-29 / Tier 1 / S2RN-bound | Off-sync returns are near chance if state relations mix; synchronization adds a separate term. | Derive conditional expectation for full XGAK and T_v2 from unchanged physical updates before the pilot. | UNCLEAR: exact sum of sync/off-sync terms; isolated T_v2 equal-step route has probability 1/82. | Exchangeability is an assumption, not a universal key theorem; multiple forks can cancel phases. [Derivation](../results/s2_robust_null_20261029/BOUND.md). |"
+    },
+    {
+      "line": 1089,
+      "text": "| 2026-10-29 / Tier1 / T01-mechanism | Repeated inputs synchronize tracker states under a fixed relabelling. | Three tiny exhaustive sizes;5,455,872trajectories;independent periodic oracle;32full-size packets. | UNCLEAR:conditional rotation law passes8,716,800transitions;universal bound disproved by period56;975/996copied tails align. | Restricted reduced prior;only5/219whole detected maps cyclic;no Eye fit. |"
+    },
+    {
+      "line": 1130,
+      "text": "| 2026-10-29 / Tier1 / IM7-P1 | Per-pair reset departs from matched null. |36synthetic-message pooled power pilot;8x4096block null,burn262144,thin1024;four-slot correction. | NOTHING / NO SIGNAL:stat3.125,rawp0.975250999,correctedp1.000000000;null certified. | Known-target retrospective scope;five A-E blocks preserved,not all18;P3rarity invariant;P4upper maximum only. |"
+    },
+    {
+      "line": 1250,
+      "text": "| 2026-10-29 / Tier1 / IM6-M11 | Four-character synchronizing suffix; alias / non-new extension. | 16 fresh paired EN/FI plants; frozen detector, exact8-cycle counter and matched flatness null. | KILLED: doubles165; copies279/409=68.22%; noncommuting13/16; flatness correctedp=1. | [Full scope](IDEA_MARATHON_6_20261029.md); no recovery-gate credit or Eye fit. |"
+    },
+    {
+      "line": 1260,
+      "text": "| 2026-10-29 / Tier1 / IM6-S03 | Reset-body support join; alias / non-new extension. | 32 fresh exhaustive tiny packets; two native baselines; damaged SAT/UNSAT packets and physical replay. | UNCLEAR: exact32/32; nodes23149; charged proposals23149. | [Full scope](IDEA_MARATHON_6_20261029.md); no recovery-gate credit or Eye fit. |"
+    },
+    {
+      "line": 1311,
+      "text": "| 2026-10-29 / Tier1 / KPL-laws | Exact historical cycle3 and full-XGAK laws admit a correctly gauged known-text model. | Canonical moving-card models; two development fixed-key and contradictory-reset controls;4 fresh supplied-key checks. | UNCLEAR for practical solving: development2 SAT/2 UNSAT; fresh3/4 SAT,FI XGAK60s UNKNOWN;all4 physical keys replay800/800. | Unknown-key reset diagnostic also caps15.189s; no supplied-class SAT substitution or relaxation credit. |"
+    },
+    {
+      "line": 1437,
+      "text": "| 2026-10-29 / Tier 1 / FPC-context | Complete U1/U2/U4 encoders preserve resets and avoid doubles. | Three base charts,2 parameter settings each; injective previous-label exclusion; independent physical interpreter. | UNCLEAR for Eye mechanism: encoder correctness controls pass; six parameterized mechanisms built, no fitted recovery. | Correctness is not empirical family discrimination; source repetition/no-double rules are explicit. |"
+    },
+    {
+      "line": 1686,
+      "text": "| 1 | The near-class k=1 encoder and published lag counts survive independent implementation. | Supplied keys reproduce ciphertext; Eye within/cross counts agree at each reset-time lag. | Fresh deck and card-position implementations; four supplied-key development packets; Python/native/direct-pair counters. | NOTHING \u2014 no bug or new cipher SIGNAL. | 4,108/4,108 supplied-key characters; all 135 historical spectrum rows agree; lags82/83/84 total14/26/16. |"
+    },
+    {
+      "line": 1781,
+      "text": "| Separate noisy naming yields high plaintext accuracy. |Fixed CP\u2192B60s; separately declared all-context50%noise LM diagnostic. | **NOTHING for high recovery:**0/8exact; best fixed pipeline14.17%projected,21.94%before/12.83%after divergence; reset0\u201319=20.21%,t\u2265100=9.79%. Best individual483/1,027=47.03% in later channel diagnostic; no per-case oracle combination. |"
+    },
+    {
+      "line": 1822,
+      "text": "| Clean card returns follow the common permutation's cycles. | Physical-deck replay with tracked disturbances; same-letter cycle multiples and clean cross-reset equations. | **CALIBRATION PASS:**16 fresh full-size cases /16,432characters /41,441equations; clean20/50-step windows77.31%/53.47%. Different readers carry offsets; cross-body paths must both be clean since reset. |"
+    },
+    {
+      "line": 1873,
+      "text": "| Wrong natural openings can be cheaply rejected. |8geometry-matched distinct corpus guesses,8reset conflicts,8full alphabet-renaming witnesses. | **UNCLEAR practical discrimination:**1/8 plausible rejections,7/8 UNKNOWN at30s;reset conflicts8/8UNSAT in0.0103\u20130.1298s;8renamed full witnesses SAT. No population rejection estimate. |"
+    },
+    {
+      "line": 1896,
+      "text": "| Plausible wrong cribs are rejected quickly. | Eight distinct natural-language wrong openings with matching prefix geometry; separate reset-conflict and full-renaming witness classes. | **UNCLEAR practical discrimination:** 0/8 plausible guesses rejected, all UNKNOWN at30s; none is a trivial planted-letter renaming. Reset conflicts8/8 UNSAT in .0030\u2013.4229s (median .0056s);8/8 adversarial renamings have explicit legal full witnesses. |"
+    },
+    {
+      "line": 1919,
+      "text": "| Wrong opening guesses are rejected by exact consistency. | Eight reset conflicts, 32 letter-bijection controls, eight distinct-source natural opening guesses. | **UNCLEAR practical rejection rate:** 8/8 conflicts UNSAT in .104\u2013.143s; 32/32 renamed guesses have SAT witnesses; 8/8 plausible source guesses remain UNKNOWN at30s. No pooled/population false-acceptance estimate. |"
+    },
+    {
+      "line": 2059,
+      "text": "| The three corrected columns identify a missing mechanism. | Read the actual equality events and compare closest means; retain the text-source prior as an assumption. | **UNCLEAR:** triple agreement37/240=15.4167%; maximum rejoin13, globally and within opening triples, selects the same E1/W1 event. Related source templates and class-preserving or synchronizing updates can explain the type of effect; none is fitted or identified. |"
+    },
+    {
+      "line": 2062,
+      "text": "| The native suppression integer and complete lifecycle can be named within30 minutes. | Two pinned binaries; CFG/stack aliases and aligned constructor/gate windows; exact cached New Game+ Lua. | **UNKNOWN, recurring task closed:**547,111 tracked states; constructor zero and signed>0 gates rebound in both builds; semantic name, complete writers, save/reset/New Game+ lifecycle remain unresolved. Bounded phase513.5 seconds; no absence claim. |"
+    },
+    {
+      "line": 2094,
+      "text": "| G07 | I'd restart the cipher at each visible row pair so the layout itself teaches the reset. | Drop the exact seam-reset screen. | DROPPED duplicate;0 new coverage. [IDEAS October25 marathon, typed-framing row](IDEAS.md); Marathon1 idea17 already tested seam starts. |"
+    },
+    {
+      "line": 2099,
+      "text": "| C04 | I'd read 83 as the 82 directed edges of a 42-node path plus a reset symbol. | Codes0..40 forward,41..81 reverse,82 reset; endpoint matching, two frames/directions; legal/corrupt route controls. | DROPPED duplicate;0 new coverage. Late duplicate: [fixed-directed-edges map](../data/research-map.json) and [BREADTH_SCREEN](BREADTH_SCREEN.md), three-adjacency certificate on labels0/1/25. Reset82 does not evade it. Retained redundant computation earns0 coverage. |"
+    },
+    {
+      "line": 2112,
+      "text": "| P01 | I'd just call next_permutation a character-number of times on a sorted vector of83 integers. | Bound lexicographic tail support for the entire longest record and max Latin1 code214; tiny literal enumerator controls. | **NOTHING**: 136 maximum events\u00d7214=29104 advances;tail size\u22648,or\u22649 with descending reset;0 full83-support fixed reads. |"
+    },
+    {
+      "line": 2176,
+      "text": "| The Cessation calendar key literally decodes Eye glyph distances. | First thirty printed key bits; minimum forward skips / zero resets; existing four traversal helpers plus c1/body16 digit routes, both directions, 120 maps each to 1..5 and 0..4; six direct integer views. | **NOTHING:** 2,886 declared settings / 25,974 message trials, zero complete messages; 25,920 minimum-skip failures / 54 unsupported integer views. All 41 nonempty partial byte displays are isolated/invalid; no readable passage. [Scope](../results/developer_prior_puzzles_20261025/LITERAL_SCOPE.json), [result](../results/developer_prior_puzzles_20261025/LITERAL_RESULT.json). |"
+    },
+    {
+      "line": 2248,
+      "text": "| Frozen seeded in-faro cuts reveal natural text. | Complete the remaining 44 cells under unchanged reset/read/framing rules. | **NOTHING:** 738,364,000 new seed/settings; 0 survivors/caps. |"
+    },
+    {
+      "line": 2375,
+      "text": "| Magician/classic procedures use non-letter plaintext. | Index/index+1 maps, nine alphabets, inherited decks/read/reset/framing; structured long forced output in three messages. | **NOTHING:** 13,774,680 configurations /12,137,256 numerical decodes; 6,485,472 structural passes; 0 complete, eligible, above-threshold or capped target messages. |"
+    },
+    {
+      "line": 2545,
+      "text": "| The cut-conjugated shuffle can fit a: E4/W4 (A). | One common reset, injective <=30-cut bank and complete c1-to-endpoint histories; CP-SAT with first-action gauge and anonymous letter symmetry. | **UNCLEAR / TIMEOUT**: 205 events; 600s cap, 601.281s actual solver wall time; existence/count unknown, no target witness or exclusion. [Receipt](../results/infaro_sat_staged_20261024/EYE_A_CP.json). |"
+    },
+    {
+      "line": 2546,
+      "text": "| The cut-conjugated shuffle can fit b: early W4/E5 (B). | One common reset, injective <=30-cut bank and complete c1-to-endpoint histories; CP-SAT with first-action gauge and anonymous letter symmetry. | **UNCLEAR / TIMEOUT**: 131 events; 300s cap, 300.844s actual solver wall time; existence/count unknown, no target witness or exclusion. [Receipt](../results/infaro_sat_staged_20261024/EYE_B_CP.json). |"
+    },
+    {
+      "line": 2547,
+      "text": "| The cut-conjugated shuffle can fit b: late W4/E5 (C). | One common reset, injective <=30-cut bank and complete c1-to-endpoint histories; CP-SAT with first-action gauge and anonymous letter symmetry. | **UNCLEAR / TIMEOUT**: 198 events; 300s cap, 300.968s actual solver wall time; existence/count unknown, no target witness or exclusion. [Receipt](../results/infaro_sat_staged_20261024/EYE_C_CP.json). |"
+    },
+    {
+      "line": 2548,
+      "text": "| The cut-conjugated shuffle can fit b: W1/E2 (D). | One common reset, injective <=30-cut bank and complete c1-to-endpoint histories; CP-SAT with first-action gauge and anonymous letter symmetry. | **UNCLEAR / TIMEOUT**: 117 events; 300s cap, 300.344s actual solver wall time; existence/count unknown, no target witness or exclusion. [Receipt](../results/infaro_sat_staged_20261024/EYE_D_CP.json). |"
+    },
+    {
+      "line": 2549,
+      "text": "| The cut-conjugated shuffle can fit b: E4/E5 (E). | One common reset, injective <=30-cut bank and complete c1-to-endpoint histories; CP-SAT with first-action gauge and anonymous letter symmetry. | **UNCLEAR / TIMEOUT**: 195 events; 300s cap, 300.719s actual solver wall time; existence/count unknown, no target witness or exclusion. [Receipt](../results/infaro_sat_staged_20261024/EYE_E_CP.json). |"
+    },
+    {
+      "line": 2550,
+      "text": "| The cut-conjugated shuffle can fit c: late A/C/E triangle. | One common reset, injective <=30-cut bank and complete c1-to-endpoint histories; CP-SAT with first-action gauge and anonymous letter symmetry. | **UNCLEAR / TIMEOUT**: 303 events; 600s cap, 601.250s actual solver wall time; existence/count unknown, no target witness or exclusion. [Receipt](../results/infaro_sat_staged_20261024/EYE_TRIANGLE_CP.json). |"
+    },
+    {
+      "line": 2551,
+      "text": "| The cut-conjugated shuffle can fit d: all five passages. | One common reset, injective <=30-cut bank and complete c1-to-endpoint histories; CP-SAT with first-action gauge and anonymous letter symmetry. | **UNCLEAR / TIMEOUT**: 420 events; 900s cap, 902.140s actual solver wall time; existence/count unknown, no target witness or exclusion. [Receipt](../results/infaro_sat_staged_20261024/EYE_ALL_CP.json). |"
+    },
+    {
+      "line": 2552,
+      "text": "| The cut-conjugated shuffle can fit optional: general-H triangle. | One common reset, injective <=30-cut bank and complete c1-to-endpoint histories; CP-SAT with first-action gauge and anonymous letter symmetry. | **UNCLEAR / TIMEOUT**: 303 events; 300s cap, 315.484s actual solver wall time; existence/count unknown, no target witness or exclusion. [Receipt](../results/infaro_sat_staged_20261024/EYE_GENERAL_TRIANGLE_CP.json). |"
+    },
+    {
+      "line": 2594,
+      "text": "| A small fixed action bank made only of swaps can cover 83 labels. | Prove orbit <= mA+1 for A letters and <=m transpositions per action; validate tiny banks and tight controls; compare common and separate resets. | **NOTHING for common-reset m<=2, A<=34 and m<=3, EN27**: ceilings <=69 and 82 versus 83 observed. W4 alone has 68 labels, also excluding m<=2, A<=31 with independent resets. **UNCLEAR FI30/m3**: explicit bank and 4/4 geometry packets visit 83 labels without doubles. [Reset sensitivity](../results/isomorph_sigma_deck_moves_20261024/ORBIT_RESET_SENSITIVITY.json). |"
+    },
+    {
+      "line": 2670,
+      "text": "| Common-clock position maps universally prevent doubles for every legal plaintext pair. | Disjoint adjacent map ranges; independently verify the lemma and search cross-message adjacent columns. | **NOTHING for the universal guarantee**: 59 distinct position/label overlaps, 79 ordered witnesses, including W3[10]=W2[11]=26 and E3[15]=W3[16]=60 inside the same five-symbol opening group. No periodicity or injectivity premise; all Cartesian plaintext pairs legal and maps shared within the group are essential. Particular text avoidance and other resets/state remain open. |"
+    },
+    {
+      "line": 2726,
+      "text": "| A shared-stream short linear numeric memory explains the mask witness with a small consecutive alphabet. | Independently cancel the shared stream, verify all-ones widths 1..6, enumerate all weights through width 4 and six mixed-feedback families under two prehistories. | **NOTHING within the declared numeric families**: all-ones 70,70,71,70,69,70 reproduced; all-weight widths 2/3/4 minima 66/65/64 over 6,806/564,898/46,886,534 settings. Mixed minima 64..65; no K<=34, no depth attack. Raw labels/common reset/consecutive ranks only; old equality-mask witness preserved. |"
+    },
+    {
+      "line": 2747,
+      "text": "| One common-reset width-four rolling sum can fit all forks and rejoins jointly. | Fix EN27 ranks A..Z,SPACE, zero prehistory, sum mod83 and k=0 for the synthetic witness; validate tiny exhaustive and known-word controls, then enforce all 36 complete equality/inequality masks in one construction. Prefer E1/W1 changes only at24/32 before49. | **UNCLEAR actual mechanism / compatible joint witness**: all125 tiny oracle decisions agree (88 possible,37 impossible); one934-word vocabulary supplies nine complete word strings /1,027 characters in171.66s. Streaming replay passes3,851 pair-position and8,700 triangle-position checks. E1/W1 has exactly2 early edits eight apart and45/98 overall; E4/E5 has79/113. All nine strings read: word salad, not natural plaintext. Synthetic outputs use70 labels and contain118 doubles. Larger-vocabulary and rank-only stages unrun. [Witness](../results/nine_branch_memory_checksum_20261023/MEMORY_WITNESS.json). |"
+    },
+    {
+      "line": 2821,
+      "text": "| W3:83 unique terminal cards emitted one per draw reproduce the messages. | Native shuffle or sorted reload; check uniqueness strictly inside the first83 draws under each declared reset. | **NOTHING for the declared reset readings**:all27 message/framing checks repeat inside their first cycle, only49..56 distinct labels. A whole-message short-gap argument was insufficient and is explicitly corrected; no cipher rerun. [Correction](../results/wand_deck_idea_20261023/STRUCTURE_CORRECTION.json). |"
+    },
+    {
+      "line": 2984,
+      "text": "| Every plaintext-independent additive stream is contradicted by zero doubles. | Derive the exact independent-uniform null; account for stream reuse and compare existing tail statistics; construct an independent-stream counterexample. | **NOTHING for a universal exclusion**: independent 83-way masks expect1027/83=12.373494 repeats, P0=0.000003923065; shared iid 83-way reset gives P0=0.000015618601. A correlated independent mask avoids repeats for all 1,629 EN/FI pairs. Existing 568-tail test retained, not rerun. |"
+    },
+    {
+      "line": 3197,
+      "text": "| The pinned community SAT program is a usable known-text tool, rather than an unknown-text decoder. | Test independent small/medium public synthetic packets with full, partial and no text; compare exact gauge keys, every output and withheld messages; include contradictions and a watchdog cap. | **UNCLEAR for unsupervised recovery / tool limits established**: six supplied-text controls recover the planted key up to the predeclared gauge and predict 720/720 withheld symbols. The 41-card full-text case takes 394.263 seconds; its prefix case times out at the 600-second solve cap. No-text calls ignore ciphertext; unknown three classes are unsupported. Default anchoring accepts an impossible common-reset packet with 0/306 pair errors; full anchoring rejects it. The global no-repeat rule is absent. One synthetic 83-card case hits the 0.25-second solve cap after 18.951-second encoding. Zero Eye key fits, blind cases, gate credit, readable text or new exclusions. [Audit and runtime limits](CLASS_XGAK_EVALUATION_20261023.md), [receipts](../results/class_xgak_20261023/SOLVER_SUMMARY.json). |"
+    },
+    {
+      "line": 3223,
+      "text": "| Track A: unknown-deck affine actions over 83 and 101 positions. | Recover at least three of four fresh complete hidden keys with withheld-transition predictions before one actual run plus matched nulls. | **UNCLEAR / GATE FAILED, campaign stopped**: 0/4 complete fresh keys; all four UNKNOWN due to 850-second solver timeout (851.109-851.313 seconds total per worker). No withheld predictions reached; zero actual/null runs, zero readable text. Frozen broad-selector model and declared common-reset/forward/c0-metadata framing remain untested on the Eyes; no family or subgroup exclusion. No resampling, budget extension or post-answer tuning. [Outcome and exact scope](TRACK_A_AFFINE_OUTCOME_20261017.md), [evaluation](../results/affine_track_a_20261017/GATE_RESULT.json). |"
+    },
+    {
+      "line": 3225,
+      "text": "| Calibration correction: a common unknown first action can be absorbed into the arbitrary reset deck. | Exhibit different initial keys and first-symbol equality patterns with exactly identical complete ciphertext, outside the declared coordinate gauge. | **UNCLEAR for the puzzle; exact methodology correction**: 6/6 public constructions pass, with 171 reset keys including 6 originals and 165 non-original alternatives; 9 messages/1,027 events per case. Four additional public second-step controls pass and show the first post-step proposal also ambiguous; that proposal is withdrawn. Same independent reviewer; zero actual/private input, zero hidden-key recovery credit. Frozen timeouts stay failed. The user declined the exhaustive-key-set replacement at 11:43 UTC: original-key gate unchanged. [Proof and limits](SHARED_FIRST_KEY_IDENTIFIABILITY_20261017.md), [first receipt](../results/shared_first_key_identifiability_20261017/RESULT.json), [extension](../results/shared_first_key_identifiability_20261017/SECOND_STEP.json), [declined proposal](EXHAUSTIVE_KEY_SET_GATE_PROPOSAL_20261017.md). |"
+    },
+    {
+      "line": 3226,
+      "text": "| Track B public preparation: tail rotations and a fixed top swap admit a fixed-site representation. | A literal deck oracle and site-coordinate extractor agree for every tiny initial deck; given-key full-size controls replay and retain reset ambiguities. | **UNCLEAR for recovery; public model checks PASS**: 426 packets/7,740 complete deck-map entries/1,140 capacity checks agree; 245 small reachability banks pass. Two public 83-card examples replay 1,027 events each, with 40 unit conjugacies and 729/900 raw reset alternatives. Zero fitted recoveries, fresh-gate credit or actual/null runs. Original-key gate unchanged; no family exclusion. [Scope and reduction](TRACK_B_TAIL_SLOT_MODEL_20261017.md), [receipt](../results/tail_slot_model_20261017/CONTROL.json). |"
+    },
+    {
+      "line": 3227,
+      "text": "| Track A static screen: a total affine 101-position encoder with 83 occupied slots reaches all 83 labels. | Reuse the subgroup-orbit classification to bound every legal read-coordinate orbit, without input access. | **NOTHING for the total version; conditional version UNCLEAR**: total no-hole output can reach at most 50 labels from one reset. No group orbit has size83. Zero numerical/input/solver runs, no new group theorem. Frozen state-admissible finite-stream model remains open; no gate credit or actual framing coverage claim. [Exact premise, proof and limits](AFFINE_101_TOTALITY_BOUND_20261017.md). |"
+    },
+    {
+      "line": 3267,
+      "text": "|47: A complete recorded lore book with c0 head-swap supplies the inverse-J key missed by the old common uninitialized reset. | Filter all1176 exact books by46's head constraint and all2164 crib-compatible20 maps; keep474 old continuation-invalid maps, since those failures do not transfer. A matching book/v would give a complete decoder. | **NOTHING for this literal/source menu**:447 head-precluded books,729 eligible;0 matches over1,577,556 logical book-map opportunities.0 complete candidates/decryptions/reading items,0 old cipher-prefix reruns or new canonical access. [Plan](NONCE_LORE_BOOK_PREFLIGHT_20261016.md), [result](../results/tier1_nonce_lore_books_20261016/RESULT.json), [scope](../results/tier1_nonce_lore_books_20261016/INTERPRETATION.md). |"
+    },
+    {
+      "line": 3288,
+      "text": "|68: A current-head numeric feedback swap with one literal lore book supplies a complete small-alphabet decoder. | j=1+((head_label+p) mod82),swap0,j,emit newhead; eight established numeric wordbooks/all83 rotations/four small inventories, c0metadata/c1text/header15carry/commonreset. Four exact given-key/coverage controls, then complete-key decoding until invalid. | **NOTHING in this2656-key menu**: all E1 invalid byc5;0 full E1/allnine/source comparisons/body outputs. All89 diagnostics/174chars read, longest4. Four controls pass80,800 state events/all83 labels; root verifies2656 failures/1259 preceding events. No arbitrary-deck exclusion. [Rule/outcome](HEAD_FEEDBACK_SWAP_PREFLIGHT_20261016.md), [result](../results/tier1_head_feedback_swap_20261016/RESULT.json), [literal pairs](../results/tier1_head_feedback_swap_20261016/KEY_TRIALS.md). |"
+    },
+    {
+      "line": 3291,
+      "text": "|71: Three-card pockets/fourcycle actions supply a small-alphabet deck cipher, with one lore book and crib-derived offset. | Read j=1+(3p+v mod82),cycle held head/j/j+1/j+2; eight literal numeric books/no rho,24 unchanged tablet98 sources, common reset/c0metadata/c1text/header15carry. Exact inverse/control/ABA checks before complete-key trials. | **NOTHING in this menu**:192 EN27 combinations precluded by82-label bound;576 others derive144 keys, all source conflicts atc2 and alphabet-invalid byc4.16 diagnostics/34chars read, longest3,0 body arrays.80,824 control state events/236 ABA checks pass; root144key/576conflict checks plus82 wrap cases pass. Arbitrary initial decks remain open. [Rule/outcome](THREE_CARD_POCKET_PREFLIGHT_20261016.md), [result](../results/tier1_three_card_pockets_20261016/RESULT.json), [literal pairs](../results/tier1_three_card_pockets_20261016/KEY_PAIRS.json). |"
+    },
+    {
+      "line": 3295,
+      "text": "|75: Repeated outputs identify arbitrary noncontiguous head-feedback letter actions and readable continuations with ANY initial deck. | Exact mod82 source/action/event/initial-slot difference graph, all83 physical heads/common reset; universal relative equalities across gaps, no free completion. Four public source98 controls must give >=24 novel chars and >=12 span in3/4 cases before Eye access. | **UNCLEAR for Eye; preparation stopped**:4/4 correctness but0/4 usefulness.421/473/355/360 correct novel chars, spans7/11/7/6;3/3/4/3 source-action components.4108 given-key events/1855 return equations and332 head graphs checked.0 Eye access/trials/full keys; arbitrary-action family unexcluded. No threshold/source expansion or free-offset fitter. [Algebra/gate/outcome](FREE_HEAD_ACTION_PREFLIGHT_20261016.md), [controls](../results/tier1_free_head_actions_20261016/CONTROL.json), [decision/reproduction](../results/tier1_free_head_actions_20261016/DECISION.md). |"
+    },
+    {
+      "line": 3296,
+      "text": "|76: A conventional odd83-card out-faro gives a new complete-action small-alphabet decoder. | Gather Q(i)=42i mod83 after swap0/read-rank; fixed offset small selector set, one retained numeric lore book, c0metadata/common reset/header15carry. Check whole-family overlap before controls. | **NOTHING newly testable; cancelled prelaunch**: Q inverse has one82-cycle on nonheads. Existing CYCLE82 certificate requires>=36 read positions for ANY common initial deck/code set, exceeding every N<=34 inventory.0 new keys/control/actual/payload/decryption credit; no new exclusion claim. Historical41+41 held interleave is distinct but the broader theorem applies. [Exact proposal/scope](ODD_FARO_PREFLIGHT_20261016.md), [existing bound](CYCLE82.md). |"
+    },
+    {
+      "line": 3298,
+      "text": "|78: A fixed numeric lore book/Q3 GAK yields a small injective cut codebook learned from a98-character source. | Known D/Q force cuts/state independently of meanings; four public EN/FI controls require >=24 novel chars and >=12 span in3/4 before Eye. Eight retained words, common reset/c0metadata/header15carry; no fitted cards/actions. | **UNCLEAR for Eye; original preparation stopped**:4/4 correctness,2/4 usefulness.612/710/607/632 novel chars, spans8/27/8/19;4108 replay+80,000 independent coverage events/all83 labels pass. English L sources lack SPACE while their tails retain it, limiting spans. Failure preserved,0 Eye/source trials/full unknown-key credit; no family negative. [Plan/outcome](LORE_FIXEDHOLD3_PREFLIGHT_20261016.md), [controls](../results/tier1_lore_fixedhold3_20261016/CONTROL.json), [decision](../results/tier1_lore_fixedhold3_20261016/DECISION.md). |"
+    },
+    {
+      "line": 3299,
+      "text": "|79: Globally consistent L/S plaintext makes the same complete known lore deck/Q3 model practically readable. | Separate adaptive content law, fresh keys/same98 cribs/unchanged3-of4 usefulness gate; normalize all plaintext before construction. Then ciphertext-forced E1 cut support<=30, source meaning propagation only for survivors. | **NOTHING for eight literal D/Q/reset tuples/ANY injective small cut table**: E1 supports56/63/57/52/55/60/60/58, all>30/even34;0 other-message trajectories/source trials/reading/text.4/4 fresh usefulness passes,770/710/760/632 chars/spans93/27/84/19,4108 replay+80,000 coverage events. Root784 events/eight support proofs agree.78 remains2/4 STOP; no fitted/blind recovery credit. [New law/outcome](GLOBAL_FORMAT_FIXEDHOLD3_PREFLIGHT_20261016.md), [result](../results/tier1_global_format_fixedhold3_20261016/RESULT.json), [scope/reproduction](../results/tier1_global_format_fixedhold3_20261016/INTERPRETATION.md). |"
+    },
+    {
+      "line": 3301,
+      "text": "|81: A complete Finnish Kalevala passage identifies the arbitrary additive-wheel book/cuts well enough to read other messages. | One predeclared PG7000 L/S corpus, every98-window; equal ciphertext cards impose homogeneous cut sums. Fast exact zero-cut filter before full nullspace/universal projection, ANY initial book, fixed FI30/common c1 reset. | **NOTHING for this full source/model/frame hypothesis**: all468159 L+539705 S windows reject,1,007,864 total,0 cap/unvisited/survivors/full-model trials/projections/text. Fresh retained usefulness gate3/4,141/176/168/196 chars and spans7/15/15/21;1766 state events/256 synthetic oracle windows pass.128 fixed actual samples match independent Python row reduction.0 full/blind key credit, other models/sources/frames remain open. [Assumptions/outcome](FULL_KALEVALA_ADDITIVE_PREFLIGHT_20261016.md), [result](../results/tier1_full_kalevala_additive_20261016/RESULT.json), [scope/reproduction](../results/tier1_full_kalevala_additive_20261016/INTERPRETATION.md). |"
+    },
+    {
+      "line": 3313,
+      "text": "|93: The old fixed82-tail faro supplies usable arbitrary-book crib propagation with known Q. | Check prior scopes before implementation; keep the October11 Q, small fixed ranks and any common initial book. | **CANCELLED prelaunch**: original reason was a selected-shuffle retry of87,0 executed controls/actual inputs/keys/text. Later104 capacity correction: Q fixes1/82; a nonwrapped interval<=34 omits an endpoint and cannot emit all83 labels under any common reset deck. No93 rerun or partition-bound claim.104's sparse-bank complete-literal exception is separate from unknown-Q fitting. [Original disposition/correction](TAIL_FARO_ARBITRARY_BOOK_20261016.md). |"
+    },
+    {
+      "line": 3316,
+      "text": "|96: Three full E1/W1/E2 Kalevala cribs identify an arbitrary LEFT book under one LUMIKKI/FI30 compact RIGHT ring. | Exact shared-reset token/card bijection, forced sole complement only, stop at unknown/invalid;4 public three-crib usefulness cases before any actual source; then all full PG7000 L/S E1 windows and only surviving prefix-matched joins. | **NOTHING for this source/RIGHT model**:4/4 controls,79/80 entries known and novel spans35/92/86/33, on imposed synthetic common15 (actual allnine commonTWO;99 corrects interpretation, executed bytes intact). Actual all468159L+539705S windows contradict E1 alone byc21,0 E1 fits/joins/keys/reading/caps,3.52143s. Every E1 failure certified,256 Python quantile replays pass. Other source/key/header/update/general unknown-LEFT models remain open. [Plan/outcome](COMPACT_RING_THREE_CRIBS_20261016.md), [controls](../results/tier1_compact_three_cribs_20261016/CONTROL.json), [actual](../results/tier1_compact_source_20261016/RESULT.json), [scope/reproduce](../results/tier1_compact_source_20261016/INTERPRETATION.md). |"
+    },
+    {
+      "line": 3328,
+      "text": "|108: Word-keyed reflection-pair swap-or-not actions on83 cards give a small-alphabet decoder. | One involutive pairing round per p, mandatory0/k swap, SHA256 optional pair bits;8 numeric lore books/4 exact inventories, first character fixes rho, c0meta/c1text/header15carry/common reset. Complete literal keys, no fitting. | **NOTHING for976 distinct full keys**: all E1 fail c2..c9, max8,0 full E1/other-message/body/text. All90 distinct strings/230chars represent976 prefixes/1212chars, fully read/independently replayed.32 banks reach83 slots;81008 entries/29968 old38 pair identities/4108 state events/36 known full messages pass.1680 rotations first-card-invalid,0 trial credit. Invented mandatory-head adaptation of Hoang/Morris/Rogaway, no Noita/authorship claim. Stop words/rounds/pairings/ranks/frame. [Exact rule/source](SWAP_OR_NOT_LITERAL_20261016.md), [eight rows](../results/tier1_swap_or_not_literal_20261016/KEY_PAIRS.md), [result](../results/tier1_swap_or_not_literal_20261016/RESULT.json), [reading](../results/tier1_swap_or_not_literal_20261016/READING.json). |"
+    },
+    {
+      "line": 4031,
+      "text": "| Arbitrary-D0 XGAK power bank / CANONICAL action order | Crib derives partial initial cards underq+v, bank3^(q+1), c0metadata/c1reset/header15carry; join both source groups and read known-card continuations. | 1425singlefits, all2481joins conflict;304known-invalid/1121underidentified. **NOTHING** forpaired-catalog key orreadabletext; **UNCLEAR** forsingle completions. Actualv/cardassignments are in hashed generatedPARTIAL_MAPS. |"
+    },
+    {
+      "line": 4648,
+      "text": "| Full83 fixed P; known B=indices_P(stableunique(LUMIKKI+P)), S inverse; plus lag1 plaintext-autokey, first p0=S(c1)-k, later p_t=S(c_(t+1))-p_(t-1); derive entire scalar k from first known char. c0 opaque, c1event0, header15 state carry, common reset; all330 unchanged FI literary24/20 hypotheses. | Remaining crib agrees; same complete primer yields coherent uncribbed allnine text. | **NOTHING**:9,900 nominal =5,808 unsupported +1,812 source-only ABA/AAA preclusions +2,280 new complete-prefix contradictions.37,704 known constraints/35,424 after identification;0 keys/gaps/caps/prior-negative reuses/outputs/reads. [Result](../results/tier1_finnish_quagmire_plain_autokey83_20261012/RESULT.json). |"
+    },
+    {
+      "line": 4649,
+      "text": "| QuagmireIII-style83; same fixed P/B/S, known key permutation applied to both character coordinates: c=B[(S(index_P(char))+K[tmod7])mod83]. Derive seven residues fromfirstseven, test allremaining; inverse rank=B[(S(c)-K[tmod7])mod83]. Same FI packet/forward c0metadata/c1phase0/header15carry/common reset. | Complete K7 predicts readable text beyond crib; shorter inputs retain missing slots. | **NOTHING for complete keys; UNCLEAR for short sources**:9,900 nominal =5,808 unsupported +120 zero-Eye source-short UNKNOWN +3,972 actual checks.3,852 contradictions +120 complete Lumikki/LUMIKKI title fits, all exactly7 chars/0 post-identification constraints.120 unique keys,1,080 full/header/body ordinary checks and genuinely read texts/123,240chars,0 coherent/0unread. [Result](../results/tier1_finnish_quagmire_iii83_20261012/RESULT.json),[reading](../results/tier1_finnish_quagmire_iii83_20261012/READING.json). |"
+    },
+    {
+      "line": 4982,
+      "text": "| Hutton2 with initial numeric bookD=0..82 (exactP characters), unknown complete four-residue periodic keyK. s=2+K[t mod4]+D[0], outputD[(D.index(p)+s)mod83], then swap input/output positions. c0..15 opaque, resetbook/phase0 atc16, all Sampo original/uppercase9/5 prefixes. | Firstfour known pairs deriveK and the remainingone/five constraints agree; same key yields coherent uncribbed bodies. | COMPLETED NOTHING:112 eligible contradictions/128 unsupported;0 keys or outputs. Work motivates period4, not a literal key spelling. |"
+    },
+    {
+      "line": 4983,
+      "text": "| Cyclic full83 autokey: B=indices_P(stableunique(Work+P)), Q=B inverse; q_t=q_prev+index_P(p_t)+1 mod83, emitB[q_t]. Exact literal caseWork, onebook, c0..15 metadata/bodyreset with commontheta; Sampo9/5 prefixes. | First body char derives theta; later suffixes, independenttheta, are coherent across nine bodies. | COMPLETED NOTHING:112 eligible contradictions/128 unsupported; all270 conditional bodies read,0 coherent. Existing affine keyword-wheel subcasea1/b82, not a new family. |"
+    },
+    {
+      "line": 5101,
+      "text": "| Plaintext-controlled affine gain: full fixed30 P ranks x, preceding plaintext u(reset0), y=g(a*u+b)*x+d overF83, g(0)=1 otherwise identity,a!=0. Complete(a,b,d) derived from rank3 generic rows plus every distinct-u exceptional zero-gain branch; exact598 prior cribs,c0metadata/c1event0/header15carry/common reset. | A complete key satisfies the entire known opening and predicts coherent uncribbed FI/EN. | NOTHING:17,940 nominal=10,846 unsupported/overcapacity+7,094 eligible whole-crib contradictions.95,337 internal branches are not independent hypotheses;0 gaps/caps/aliases/reuses/compatible keys/outputs/reads. [Result](../results/tier1_crib_plaintext_gain83_20261012/RESULT.json),[accounting](../results/tier1_crib_plaintext_gain83_20261012/ACCOUNTING.json),[manifest/commands](../results/tier1_crib_plaintext_gain83_20261012/MANIFEST.json). |"
+    },
+    {
+      "line": 5308,
+      "text": "| Direct83 inclusive rank-prefix reversal, C=stableunique(LUMIKKI+P), B=indices_P(C), D0[i]=B[(i+rho)mod83]. Emit D[r], flip positions0..r. Fixed30 P, rho from the first known event and later position-map constraints, c0metadata/c1text/header15carry/common reset, exact598 cribs. | One complete rho satisfies the whole crib and yields coherent uncribbed text. | NOTHING:17,940 nominal =10,846 unsupported/overcapacity +4,113 source-only repeat preclusions +2,981 new whole-crib contradictions.0 prior reuses/aliases/gaps/caps/complete keys/outputs/reading credit. [Result](../results/tier1_crib_prefix_reverse83_20261012/RESULT.json),[accounting](../results/tier1_crib_prefix_reverse83_20261012/ACCOUNTING.json),[source preclusions](../results/tier1_crib_prefix_reverse83_20261012/SOURCE_ONLY_PRECLUSIONS.json),[manifest/commands](../results/tier1_crib_prefix_reverse83_20261012/MANIFEST.json). |"
+    },
+    {
+      "line": 5371,
+      "text": "| Direct83 rank-prefix reversal: fixed30 P, C=stableunique(LUMIKKI+P), B=indices_P(C), D0[i]=B[(i+rho)mod83]. Plaintext rank r emits D[r], then reverse positions0..r inclusive; rank0 is a no-op. c0metadata,c1event0,header15/deckcarry,common reset; unchanged598 SOC/GEN/KOC/CASE/GRM group cribs. | First known character derives the complete rho; every later position-map constraint agrees and uncribbed text is coherent. | COMPLETED NOTHING:2,981 new whole-crib contradictions/4,113 source-only repeat preclusions,0 complete keys. Preserve the full83 alphabet. |"
+    },
+    {
+      "line": 5520,
+      "text": "| Space-word-clock83: C=stableunique(LUMIKKI+P) for each fixed30 P. Unknown a!=0,b; before emission u=w+r, y=index_P(C[(p+b+a*u)mod83]); after SPACE increment w/reset r, otherwise increment r. c0metadata,c1event0,header15/clockcarry, common reset. Exact unchanged598 SOC/GEN/KOC/CASE/GRM group cribs. | The first two residuals identify a,b; every later clock equation agrees and the unchanged key yields coherent uncribbed text. | NOTHING:7,049 whole-crib contradictions and45 uniquely derived a0 values outside the family;17,940 nominal/10,846 ineligible,0 priors/aliases/caps/keys/outputs/reads. Four fresh exact key/fulltext controls pass. [Result](../results/tier1_crib_word_clock83_20261012/RESULT.json),[accounting](../results/tier1_crib_word_clock83_20261012/ACCOUNTING.json),[overlap scope](../results/tier1_crib_word_clock83_20261012/OVERLAP.json). |"
+    },
+    {
+      "line": 5521,
+      "text": "| Fixed cubic-coordinate cyclic wheel: R(c)=c^3 mod83, inverse R^-1(q)=q^55 mod83. p[t]=a*(R(c[t+2])-R(c[t+1]))+b mod83,a!=0; fixed30 P, canonical labels, unchanged598 group cribs. c0metadata,c1 observed initial state,c2 first character,header14/bodycarry,common a,b/reset at observed c1. | Two distinct transformed gaps derive the complete a,b; remaining crib characters agree and the full decoder reads coherently with ordinary reencryption. | NOTHING:1,680 new eligible whole-crib checks contradict;124 exact parent negatives reused with0 new credit;17,940 nominal/16,136 ineligible.0 gaps/keys/outputs/reads. Four fresh exact keys/fulltexts and46 controls pass. [Result](../results/tier1_crib_cubic_wheel83_20261012/RESULT.json),[prior scope](../results/tier1_crib_cubic_wheel83_20261012/OVERLAP.json),[tuples](../results/tier1_crib_cubic_wheel83_20261012/KEY_TRIAL_ROWS.md). |"
+    },
+    {
+      "line": 5681,
+      "text": "| Ciphertext feedback on character pairs in F83[i], i^2=-1: X=p0+i*p1, Y=c0+i*c1, Y=g(Yprev+A)*X+B, g(z)=z unless z=0, then1. Unknown field keys A,B (four residues); fixed30 P, unchanged598 group cribs, canonical ciphertext coordinates. c0 metadata/c1 pairphase0, reset Yprev0, header15 splits a pair and carries into c16. Odd final singleton y=Norm(g(Yprev+A))*p+Re(B) mod83. | Full crib pairs identify complete A,B, the remaining known positions agree and full uncribbed text is coherent with exact ordinary reencryption. | NOTHING: all7,094 eligible generic systems and74,450 exceptional complete-key branches contradict;17,940 nominal/10,846 ineligible,0 rank gaps/hits/outputs/reads. Four fresh exact keys/fulltexts and44 controls pass. [Result](../results/tier1_crib_gaussian_feedback83_20261012/RESULT.json),[assumptions](../results/tier1_crib_gaussian_feedback83_20261012/ASSUMPTIONS.json),[tuples](../results/tier1_crib_gaussian_feedback83_20261012/KEY_TRIAL_ROWS.md). |"
+    },
+    {
+      "line": 5724,
+      "text": "| Direct-card transpose-list83: P is one of the same fixed30 orders; C=stableunique(LUMIKKI+P), B[i]=index_P(C[i]), D0[i]=B[(i+rho)mod83]. Plaintext rank r emits D[r], then swaps positions r and r-1; rank0 does nothing. c0 metadata, c1 event0, header15/deckcarry, common reset. Exact unchanged598 SOC/GEN/KOC/CASE/GRM group cribs. | The first crib symbol identifies the complete rho; every later swap/label agrees and uncribbed text is readable under the same complete deck. | NOTHING: all7,094 eligible whole-crib rotation checks contradict;17,940 nominal/10,846 ineligible,0 aliases/reuses/gaps/keys/outputs/reads. All150,368 known-event constraints checked,143,274 after identification. Four fresh exact rho/deck/fulltext controls pass. [Result](../results/tier1_crib_transpose_cards83_20261012/RESULT.json),[accounting](../results/tier1_crib_transpose_cards83_20261012/ACCOUNTING.json),[tuples](../results/tier1_crib_transpose_cards83_20261012/KEY_TRIAL_ROWS.md). |"
+    },
+    {
+      "line": 5757,
+      "text": "| Direct83 running-book key: c[t]=(index_P(p[t])+index_P(B[offset+t]))mod83, with one of the fixed30 P orders and a single cached book/version/offset key. Source B is NFC text with each whitespace run collapsed to SPACE, original case or NFC-uppercase only; unsupported source characters invalidate a key window, never disappear. Exact unchanged SOC/GEN/KOC/CASE/GRM group cribs; c0 opaque metadata, c1 event0, header15/body clock15 carries the key, common source-offset reset. | A crib derives the literal required key text; an exact source occurrence identifies a complete book/offset key that decrypts coherent uncribbed text across all nine and passes ordinary reencryption. | NOTHING:7,094 literal required keystrings searched over all6 book versions,42,564 eligible all-offset searches/0 occurrences.107,640 nominal/63,996 unsupported/1,080 overcapacity,0 tail gaps/caps/keys/outputs/reads. Four fresh complete source/offset/fulltext controls pass. [Result](../results/tier1_crib_running_book83_20261012/RESULT.json),[accounting](../results/tier1_crib_running_book83_20261012/ACCOUNTING.json),[book pins](../results/tier1_crib_running_book83_20261012/BOOKS.json). |"
+    },
+    {
+      "line": 5824,
+      "text": "| Fixed30 P83 orders/eight unchanged keyword-mixed books C=stableunique(word+P), additive reversible F83 mask h with degree1..5 and nonzero last tap. c0..c15 opaque metadata; body c16 event0, common body-key/reset. Exact SOC38, GEN8, KOC288, CASE16 and GRM186 literal texts deduplicated with every origin; each literal imposed on one of9 anchor bodies. | A complete minimal recurrence/tap/bodyseed key from one crib predicts readable uncribbed body text across messages; ordinary body reencryption passes. | NOTHING:all2,057,040 eligible body-degree checks contradict;5,724,000 nominal/3,666,960 unsupported,0 gaps/unprocessed/keys/body outputs or reads. Four exact controls pass;0 old c1-negative reuses. [Result](../results/tier1_body_crib_lfsr_mask83_20261011/RESULT.json),[accounting](../results/tier1_body_crib_lfsr_mask83_20261011/ACCOUNTING.json),[tuples](../results/tier1_body_crib_lfsr_mask83_20261011/KEY_TRIAL_ROWS.md). |"
+    },
+    {
+      "line": 5825,
+      "text": "| Direct83 Hutton-style moving book initially exactly P; version1 s=1+k[t modL], version2 s=2+k[t modL]+index_P(current first tile), L1..10, followed by plaintext/output-position swap. Fixed30 orders/new GRM186 only; c0metadata,c1event0,header15/bodycarry, common key/reset per three-message group. | Crib positions derive every periodic key residue; every later residual agrees and complete-key uncribbed text reads coherently. | NOTHING:38,480 complete derived-key checks all contradict (19,240/version);111,600 nominal/73,120 unsupported,0 rank/phase gaps,hits,decryptions or reads. Eight fresh exact key/fulltext controls pass. [Result](../results/tier1_grimm_crib_hutton_periodic83_20261011/RESULT.json),[all tuples](../results/tier1_grimm_crib_hutton_periodic83_20261011/KEY_TRIAL_ROWS.md). |"
+    },
+    {
+      "line": 5949,
+      "text": "| Direct83 shift-and-swap with initial book exactly P83 and unknown periodic key K of length1..10. Version1 uses s=1+index_P(K[t modL]); version2 uses s=2+index_P(K[t modL])+index_P(current first tile),all mod83. For each supplied p/C pair,derive x=index_book(p),y=index_book(P[C]),then k=y-x-1 (v1) or y-x-2-index_P(book[0]) (v2),before swapping x/y. All29 fixed orders/38 unchanged SOC plus the8 existing generated FI/EN G01..G08 cribs; c0metadata,c1event0,header15/body clock15 carries book,reset. | The known p/C swap trajectory identifies every key position; residuals recur at period L and the recovered complete key decrypts uncribbed text readably. | NOTHING:24,680 complete periodic keys all contradict;53,360 nominal/28,240 unsupported/440 overlength,0 unidentified/crib hits/full decryptions/reads. SOC21,120 and GEN3,560 contradictions are separate; no G03/G04 trimming. Four exact fresh controls per version PASS. [Receipt/manifest](../results/tier1_sourced_crib_hutton_periodic_20261011/RESULT.json), [all tuples](../results/tier1_sourced_crib_hutton_periodic_20261011/KEY_TRIAL_ROWS.md). No supplied keyword,free deck entries or fitted recovery. |"
+    },
+    {
+      "line": 5969,
+      "text": "| Fixed-rank move-to-back83: P is one of29 fixed registry orders; Dbase is the numeric P indices of stableunique(LUMIKKI+P),D_rho[v]=Dbase[(v+rho)mod83]. Emit D[index_P(p)],remove that card and append it at82. c0 metadata,c1 event0,header15/body c16 carries deck,reset common rho per message. All38 unchanged SOC prefixes. | First crib character identifies the complete rho; the rest of the crib agrees and uncribbed text is coherent. | NOTHING:1,056 complete rho checks all contradict;1,148 unsupported/2,204 nominal,0 crib hits/full decryptions/reads. Four fresh exact controls PASS. [Computed receipt/manifest](../results/tier1_sourced_crib_move_back_20261011/RESULT.json), [all tuples](../results/tier1_sourced_crib_move_back_20261011/KEY_TRIAL_ROWS.md). |"
+    },
+    {
+      "line": 6051,
+      "text": "| Fixed-rank move-to-front83: all29 P83,Dbase numeric P indices of stableunique(LUMIKKI+P),D_rho[v]=Dbase[(v+rho)mod83]. Emit D[index_P(p)],remove card and prepend it at0. All38 unchanged SOC,c0metadata,c1event0,header15/body c16 carries deck,reset common rho. | First crib character identifies the entire rho; the whole crib agrees and uncribbed text is coherent. | NOTHING:1,056 complete rho checks all contradict;1,148 unsupported/2,204 nominal,0 hits/full decryptions/reads. Four exact controls PASS before Eye.452 SPACE-first annotations add0 preclusion credit. [Computed receipt/manifest](../results/tier1_sourced_crib_move_front_20261011/RESULT.json), [all tuples](../results/tier1_sourced_crib_move_front_20261011/KEY_TRIAL_ROWS.md). |"
+    },
+    {
+      "line": 6108,
+      "text": "| Periodic affine83: c[t]=a_j*index_P(p[t])+b_j mod83,j=t modL,a_j nonzero,L1..10. All29 fixed P83,38 unchanged SOC and8 existing GEN cribs; identity ciphertext labels,c0metadata,c1event0,header15/bodycarry,phase0 reset. Earliest two distinct known plaintext values in each phase identify a_j,b_j; every remaining pair is checked. | Every phase is identified,whole crib agrees and the complete key gives coherent uncribbed FI/EN under ordinary reencryption. | NOTHING in complete-key reading:12,340 eligible=11,606 contradictions+630 UNIDENTIFIED+104 CRIB_HIT;14,120 unsupported/220 overlength/26,680 nominal. All936 complete-key outputs/106,808 characters read,0 coherent/unread. [Computed receipt](../results/tier1_crib_periodic_affine_20261011/RESULT.json), [later reading coverage](../results/tier1_crib_periodic_affine_20261011/READ_COVERAGE.json), [all tuples](../results/tier1_crib_periodic_affine_20261011/KEY_TRIAL_ROWS.md). No unidentified-phase completion. |"
+    },
+    {
+      "line": 6150,
+      "text": "| Affine trigraph83: F(x)=M*x+b over F83, with an invertible3x3 matrix and3-vector. All29 fixed P83 orders,38 unchanged SOC prefixes and8 existing GEN guesses; canonical ciphertext labels,c0metadata,c1block-phase0,header15/body c16 carries phase0,reset common key per message. Earliest four affinely independent complete known plaintext triples derive all12 residues. | The complete key agrees with every remaining complete or partial crib position and decrypts uncribbed FI/EN under ordinary reencryption. | NOTHING in complete-key reading:1,234 eligible=1,178 augmented contradictions+52 partial-coordinate contradictions+4 CRIB_HIT;1,434 capacity/window skips/2,668 nominal. All36 full outputs/4,108 characters read,0 coherent/unread. [Receipt/manifest](../results/tier1_crib_affine_trigraph_20261011/RESULT.json), [all tuples](../results/tier1_crib_affine_trigraph_20261011/KEY_TRIAL_ROWS.md). No singular/unidentified systems. |"
+    },
+    {
+      "line": 6195,
+      "text": "| Direct83 linear feedback: c[t]=a*p[t]+b*p[t-1]+d*c[t-1]+e mod83,a!=0. p is the fixed P83 index; c the unchanged label. c0metadata,c1event0,virtual previous ciphertext0,unknown previous plaintext q,header15/bodycarry,common complete key/reset. All29 P83/38 exact SOC plus8 existing GEN cribs. Four independent rows [p[t],p[t-1],c[t-1],1],t>=1 derive a,b,d,e; t0 derives q if b!=0. | The complete coefficients/primer fit every remaining crib event and yield coherent uncribbed FI/EN with ordinary reencryption. | NOTHING:all1,234 eligible full-rank systems contradict (SOC1,056/GEN178);1,434 capacity/window skips/2,668 nominal.0 compatible keys,decodes,readings or ordinary reencryption credit. [Receipt/manifest](../results/tier1_crib_affine_feedback_20261011/RESULT.json), [all tuples](../results/tier1_crib_affine_feedback_20261011/KEY_TRIAL_ROWS.md). No rank-deficient completion. |"
+    },
+    {
+      "line": 6269,
+      "text": "| Periodic shift83: c[t]=p[t]+k[t modL],L1..10. All29 fixed P83 and288 exact group-specific Kalevala hypotheses; c0metadata,c1event0,header15/bodycarry,commonkey/reset. | Crib residuals derive every key entry,repeat for the whole window,and uncribbed text is coherent. | NOTHING:35,800 eligible complete keys all contradict;47,720 unsupported/83,520 nominal.0 crib hits/decryptions. |"
+    },
+    {
+      "line": 6271,
+      "text": "| Fixed-book Hutton-style83,initial book P83: version1 s=1+k[t modL],version2 s=2+k[t modL]+index_P(book[0]); emit book[(index_book(p)+s)mod83] as its P index,then swap plaintext/output positions. L1..10,same packet/frame/reset. | The known p/C swap trajectory derives every periodic key entry; residual recurrence and readable uncribbed text validate the complete key. | NOTHING in both versions:35,800 eligible complete keys all contradict per version;47,720 unsupported/83,520 nominal each.0 crib hits/decryptions. |"
+    },
+    {
+      "line": 6313,
+      "text": "| Reciprocal periodic83: c[t]=k[t modL]-p[t] mod83,L1..10. All29 fixed P83,38 exact SOC,8 unchanged GEN and288 group-specific Kalevala hypotheses. Canonical labels,c0metadata,c1event0,header15/bodycarry,commonkey/reset. | FirstL sums c+p derive every key entry;whole-window recurrence and coherent uncribbed text validate it. | NOTHING:all36,430 new eligible tuples contradict;11,710 prior logical preclusions receive0 execution credit.0 crib hits/decryptions/reads. |"
+    },
+    {
+      "line": 6314,
+      "text": "| Reciprocal plaintext-autokey83: c[t]=primer[t]-p[t] for t<L,then p[t-L]-p[t],L1..10. Same fixed alphabet/source/frame/reset. | A complete primer fits every reciprocal feedback constraint and yields coherent uncribbed text. | NOTHING:all46,906 new eligible tuples contradict;1,234 prior lag1 preclusions receive0 execution credit.0 crib hits/decryptions/reads. |"
+    },
+    {
+      "line": 6367,
+      "text": "| Direct83 Gromark-style recurrence: one of the8 existing literal starter words supplies a columnar cipher alphabet C83 over fixed P83. Known plaintext derives the first5 mask residues; k[t]=(k[t-5]+k[t-4]) mod83 thereafter. Emit the P index of C83[(index_P(p)+k[t])mod83]. All29 fixed P83/current SOC,GEN,Kalevala cribs;c0metadata,c1event0,header15/bodycarry,reset common complete word/primer. | The derived5-residue primer predicts every remaining crib position and produces coherent uncribbed FI/EN. | NOTHING:34,732 distinct eligible hypothesis checks all contradict;88,160 nominal/53,428 ineligible,0 unidentified/compatible keys/decryptions/reads. SOC7,536,GEN1,292,KOC25,904 contradictions. [Receipt](../results/tier1_crib_gromark83_20261011/RESULT.json),[literal word/crib/alphabet rows](../results/tier1_crib_gromark83_20261011/KEY_TRIAL_ROWS.md). |"
+    },
+    {
+      "line": 6416,
+      "text": "| Fixed-book Quagmire-II-style83: C=stableunique(word+P83),one of the same8 unchanged lore words. c[t]=index_P(C[(index_P(p[t])+K[t modL])mod83]),L1..10. All29 fixed P83/SOC/GEN/KOC windows;c0metadata,c1event0,header15/bodycarry,common reset. The residual index_C(P[c])-index_P(p) derives every key entry; check every remaining crib event. | A complete recurring mask matches the whole crib and yields coherent uncribbed FI/EN. | NOTHING:347,320 new eligible tuples all contradict;881,600 nominal/534,280 ineligible. SOC75,360/GEN12,920/KOC259,040 contradictions;0 unidentified/hits/decryptions/reads. [Receipt](../results/tier1_crib_quagmire83_20261011/RESULT.json),[word/assumption rows](../results/tier1_crib_quagmire83_20261011/KEY_TRIAL_ROWS.md). |"
+    },
+    {
+      "line": 6417,
+      "text": "| Fixed keyword-coordinate affine wheel: make a label permutation from stableunique(word)'s P indices plus unused indices in ascending P order; Q is its inverse. p[t]=a*(Q(c[t+2])-Q(c[t+1]))+b mod83,a!=0; earliest two distinct deltas identify a,b. Same29 P83/eight words/exact source and GEN windows;c0metadata,c1observed state,c2firsttext,header14/bodycarry,common key/reset. | Complete Q,a,b decrypt coherently; avoiding the single P[b] character prevents repeats,and common increments give a fixed conjugate-translation isomorph. | NOTHING:10,264 new eligible tuples all contradict;88,160 nominal/77,000 ineligible/896 applicable prior preclusions with0 new execution. SOC7,536/GEN32/KOC2,696 contradictions;0 unidentified/hits/decryptions/reads. The32 unchanged shorter KOC-A windows qualified without trimming. [Receipt](../results/tier1_crib_keyword_affine_wheel_20261011/RESULT.json),[word/assumption rows](../results/tier1_crib_keyword_affine_wheel_20261011/KEY_TRIAL_ROWS.md). |"
+    },
+    {
+      "line": 6474,
+      "text": "| Fixed-book additive LFSR-style mask over F83: C=stableunique(word+P),same8 exact lore words and the global fixed P83 catalog. c[t]=index_P(C[(index_P(p[t])+h[t])mod83]); h[t]=sum(a[j]*h[t-j],j1..d)mod83,d1..5,a[d]!=0. Exact SOC/GEN/KOC windows;c0metadata,c1event0,header15/bodycarry,common complete key/reset. | A crib uniquely determines the minimal reversible recurrence and its firstd seed residues; the forecast mask decrypts coherent uncribbed FI/EN. | NOTHING:172,468 new whole-crib degree checks all contradict;1,192 exact periodic-state aliases reuse prior negatives.456,000 nominal/282,340 ineligible;0 gaps,hits,decryptions or reading credit. [Result](../results/tier1_crib_lfsr_mask83_20261011/RESULT.json),[accounting](../results/tier1_crib_lfsr_mask83_20261011/ACCOUNTING.json),[tuples](../results/tier1_crib_lfsr_mask83_20261011/KEY_TRIAL_ROWS.md). This generalizes a running mask's taps,not the plaintext alphabet,book or framing. |"
+    },
+    {
+      "line": 6550,
+      "text": "| Progressive Quagmire83 with fixed C=stableunique(word+P),same8 words/global30 orders; c[t]=index_P(C[(p[t]+K[t mod5]+floor(t/5)*q)mod83]),q!=0. Same exact SOC/GEN/KOC windows,c0metadata,c1event0,header15/bodycarry,common reset. | First six known residuals identify all six key residues; every later crib equation agrees and uncribbed text reads coherently. | NOTHING:34,467 new retained degree-six tuples all contradict;265 exact q0 prior aliases,56,468 ineligible/91,200 nominal.0 pending aliases,crib hits,outputs or reading credit. [Receipt](../results/tier1_crib_progressive_quagmire83_20261011/RESULT.json),[tuples](../results/tier1_crib_progressive_quagmire83_20261011/KEY_TRIAL_ROWS.md). |"
+    },
+    {
+      "line": 6588,
+      "text": "| Direct83 pair feedback y[j]=M*p[j]+N*y[j-1]+b over F83; fixed30 P orders,canonical ciphertext labels,exact SOC/GEN/KOC windows. c0metadata,c1pairphase0,virtual previous pair(0,0),header15/bodycarry,common reset. Require det(M)!=0 and det(T)!=0,T=[M[:,0],M[:,1]+N[:,1]]. | Five independent crib-pair rows identify all ten residues; every remaining full/partial known coordinate agrees,and uncribbed text is coherent. | NOTHING:all4,814 new eligible systems have augmented contradictions;6,586 ineligible/11,400 nominal.0 gaps,complete keys,decodes or reading credit. [Receipt](../results/tier1_crib_affine_feedback_digraph_20261011/RESULT.json),[tuples](../results/tier1_crib_affine_feedback_digraph_20261011/KEY_TRIAL_ROWS.md). |"
+    },
+    {
+      "line": 6667,
+      "text": "| Full83 plaintext via a canonical ordered prefix code over82 commands: P indices0..80 emit[p],81 emits[81,0],82 emits[81,1]. Wire q=(command+K[t modL])mod82,L1..10; c[t]=(previous_c+1+q)mod83. Fixed30 P orders; exact SOC/GEN/KOC plus the sixteen newly declared literal casing guesses. c0metadata,virtual previous_c0,c1command event0,header15 command events/bodycarry,common reset. | Crib command expansion identifies the complete periodic key; every later crib command agrees,strict complete decoding yields coherent uncribbed FI/EN,and ordinary replay preserves all wire events. | NOTHING:50,258 new whole-crib checks all contradict;42 K0 common-grammar reuses,73,300 ineligible/123,600 nominal.0 hits,outputs or reading credit. [Result](../results/tier1_crib_prefix_carrier83_20261011/RESULT.json),[tuples](../results/tier1_crib_prefix_carrier83_20261011/KEY_TRIAL_ROWS.md). |"
+    },
+    {
+      "line": 6904,
+      "text": "| Vigenere83 with period1..10 and plaintext-autokey83 with lag1..10; identity ciphertext labels, all29 fixed P83 orders and all38 unchanged SOC source prefixes. c0 metadata,c1 text phase0,header15/body c16 carries clock,reset primer per message. | First L residuals identify the complete primer; the remaining whole source window satisfies periodicity or plaintext feedback, then the uncribbed suffix reads coherently. | NOTHING:10,560 eligible contradictions per family;21,120 combined/22,960 unsupported rows/44,080 nominal.63,360 message-specific primer derivations;0 consistent keys/decryptions/reads. Four fresh exact controls per family PASS;2,560 checks have less than two full periods, with exact remaining constraints recorded. [Receipt/manifest](../results/tier1_sourced_crib_periodic_20261011/RESULT.json), [every period/lag tuple](../results/tier1_sourced_crib_periodic_20261011/KEY_TRIAL_ROWS.md). geometry owns the isolated script/package; this changes sourced cribs/case, not the original eight-guess equations. |"
+    },
+    {
+      "line": 6905,
+      "text": "| Ciphertext-autokey83 with lag1..10, c[t]=p[t]+k[t] mod83; k[t]=primer[t] initially, then c[t-L]. Identity labels, all29 P83 orders/all38 SOC prefixes; c0 metadata,c1 text phase0,header15/body carry,reset per message. | The first L residuals identify a complete primer and all remaining source characters equal the fixed ciphertext-difference readout; uncribbed text under that key is coherent. | NOTHING:10,560 eligible contradictions/11,480 unsupported/22,040 nominal;31,680 message checks and414,240 post-primer constraints.10,560 derived key instances/8,302 distinct before filtering,0 consistent keys/decryptions/reads. Four fresh exact primer/plaintext controls PASS. [Receipt/manifest](../results/tier1_sourced_crib_ciphertext_autokey_20261011/RESULT.json), [every lag tuple](../results/tier1_sourced_crib_ciphertext_autokey_20261011/KEY_TRIAL_ROWS.md). hashes owns the isolated script/package; no free coordinates or word-dictionary credit. |"
+    },
+    {
+      "line": 6906,
+      "text": "| Affine83 wheel p[t]=A*(c[t+2]-c[t+1])+B mod83, nonzero A; all29 P83/all38 SOC prefixes, c0 metadata,c1 observed initial wheel state,c2 first text,header14/body c16 carries previous label,reset at observed c1. | Earliest distinct raw crib gaps identify A,B; every other whole-window character agrees, then the complete all-nine decoder reads coherently. | NOTHING:1,056 eligible contradictions/1,148 unsupported/2,204 nominal;3,168 message-specific A/B derivations,0 rank deficiencies/A0 rejects/crib hits/decryptions/reads.1,055 first contradictions at c4,one at c5. Four fresh exact controls PASS. [Receipt/manifest](../results/tier1_sourced_crib_affine_wheel_20261011/RESULT.json), [every tuple](../results/tier1_sourced_crib_affine_wheel_20261011/KEY_TRIAL_ROWS.md). codebooks owns the isolated script/package; c2/no-V differs from earlier c1/V framing. |"
+    },
+    {
+      "line": 6948,
+      "text": "| An affine ciphertext-autokey wheel uses p[t]=A*(y[t]-y[t-1])+B mod83, A nonzero, with one virtual initial label V. Same29 fixed alphabets/eight generated cribs; c0 ignored,c1 first plaintext,header15/body carry,reset(A,B,V) per message. | Two distinct later crib gaps identify A,B; first crib character identifies V. Whole-crib consistency yields a complete decoder and readable uncribbed text. | NOTHING:178 eligible tuples all contradict at c4;286 capacity skips,534 complete message-specific(A,B,V) records,0 rank deficiencies/A0 rejects/crib hits/decryptions/reads. Four exact controls PASS. [Imported receipt](../results/tier1_crib_affine_autokey_20261011/RESULT.json), [all tuples](../results/tier1_crib_affine_autokey_20261011/KEY_TRIAL_ROWS.md). No universal no-repeat guarantee: plaintext value B would repeat a label. |"
+    },
+    {
+      "line": 6992,
+      "text": "| A conjugated additive ciphertext-autokey wheel uses p[t]=R(c[t+2])-R(c[t+1])+B mod83, arbitrary bijective R on labels0..82 and common B. Same29 fixed alphabets/eight generated cribs; c0 metadata,c1 initial observed state,c2 first character,header c2..c15/body c16 carries state,reset at each observed c1. Gauge R(c1)=0. | A nonzero-length repeated-label loop determines B; all remaining repeats must agree, and different visited labels require different coordinates. A contradiction rejects that phrase for every permutation R under the declared rule. | UNCLEAR:128 eligible checks give124 contradictions and4 partial compatibilities;336 capacity skips,384 message constraint records. All four impose G07 on groupB, identify17 coordinates and leave66!/66 missing entries;0 complete keys/full decryptions/reads. Four exact full83 control recoveries PASS. [Imported receipt](../results/tier1_crib_coordinate_cycles_20261011/RESULT.json), [all tuples](../results/tier1_crib_coordinate_cycles_20261011/KEY_TRIAL_ROWS.md). No guessed completion or fitted solver. |"
+    },
+    {
+      "line": 7176,
+      "text": "| Vigenere83, identity cipher coordinates, each of the29 fixed alphabet orders; generated cribsG01..G08 at c1 in groupsA/B; period1..10; key is firstL residuals; c0 metadata/header15/body carry, reset per message. | Whole-crib periodic residuals identify one complete key, then coherent uncribbed text under that unchanged key. | NOTHING:1,780 eligible checks,1,780 contradictions;2,860 unsupported/too-long rows. CRIB HIT0, consistent keys0, full decryptions/reads0. Four exact numerical-key/plaintext recovery controls PASS. [Every tuple](../results/tier1_crib_known_plaintext_20261011/KEY_TRIAL_ROWS.md). |"
+    },
+    {
+      "line": 7577,
+      "text": "| 2, historical | Fixed endpoint-insertion83-card deck with a static30-rank letter codebook. | 1 | A shared reset key decodes text and re-encrypts exactly. | **STRUCTURALLY PRECLUDED**: repeats force59/56 distinct ranks full/body16 for every initial keyword deck; the original1,176 trials add no evidence against general deck ciphers. |"
+    },
+    {
+      "line": 7578,
+      "text": "| 2b | Fixed-insertion deck using all 82 nonhold ranks and printable text. | 1 | A supplied word gives a readable passage under one shared deck/reset rule. | **NOTHING in bounded inspection**: 27 sets/18 keys inspected; 1,158 keys remain UNCLEAR. |"
+    },
+    {
+      "line": 8061,
+      "text": "| 1: a keyword supplies one83-card reset, a30-rank Finnish letter palette and one shared fixed-hold permutation. | A shared swap/shuffle rule yields coherent text and explains no repeats without tuning. | **NOTHING in36 inspected full outputs**:374 executed words/3,366 frames;802 capacity-only skips,0 aliases. Zero all-valid full or carried-body plaintexts;370 other invalid key sets linguistically UNCLEAR. [1,176 rows](../results/tier1_keyword_shared_swap_deck_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_keyword_shared_swap_deck_20261011/RESULT.json). |"
+    },
+    {
+      "line": 8303,
+      "text": "| The previous Solitaire83 attempt used too small a plaintext inventory; the unchanged generator with complete82 lookup yields readable text. | Keep its81 ordinary cards/two jokers, method3 keyword keying, numeric_mixed label order, cyclic nonhold channel, reset/sign/phase. Replace only FI30 lookup with keyword-mixed P82. Decode c0 against virtual previous rank0; every header event consumes generator output; body16 carries state. | **NOTHING**:8 new distinct pairs/72 FULL/header/body outputs read,0 coherent;8,288 full/7,136 body slots,2 unsupported initial-header q0 slots/0 UNKNOWN bodies.70 ordinary full+72 body re-encryptions;0 generator caps,maximum3 rounds/output.0 aliases/capacity skips. [8 rows](../results/tier1_solitaire_complete82_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_solitaire_complete82_20261011/RESULT.json). |"
+    },
+    {
+      "line": 8423,
+      "text": "| Current tablet wording supplies an existing game-style XGAK seed/text book;1. | BZIP2(normalized UTF8), one prior CRC-to-seed rule, continuous PM removal sampler, complete82 keyword-mixed book, full reset/c0 decoded/header16 carried. Compare exact(D,Q,P,frame) tuples to all256 old constructions; read ALL new outputs. | **NOTHING**:25 new pairs/225 outputs read,0 coherent;25,900 full/22,300 body slots,3 initial-header UNKNOWNs/0 body UNKNOWNs.222 ordinary full+225 carried-body checks;225 separate full/body wire replays.72 old count records and18 cached outputs match. [25 rows](../results/tier1_tablet_game_xgak_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_tablet_game_xgak_20261011/RESULT.json). |"
+    },
+    {
+      "line": 8426,
+      "text": "| Current wording supplies the existing complete82 cyclic ciphertext-autokey;1. | Numeric-mixed83 labels, keyword-mixed82 text book, primer0/sign+1/full reset/c0 decoded/header16 carried. Compare exact tuples to all1,176 old keys and within this pool; read ALL new outputs. | **NOTHING**:12 new pairs/108 outputs read,0 coherent;12,432 full/10,704 body slots,1 initial-header UNKNOWN/0 body UNKNOWNs;107 ordinary full+108 carried-body checks, separately108 full/body wire replays.7 prior+6 current aliases execute0 and claim no additional reading. [25 rows](../results/tier1_current_tablet_cyclic_keys_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_current_tablet_cyclic_keys_20261011/RESULT.json), [reading receipt](../results/tier1_current_tablet_cyclic_keys_20261011/READING.json). |"
+    },
+    {
+      "line": 8469,
+      "text": "| An original lore/game dictionary word supplies a readable cyclic-autokey key;1 independent word. | Same numeric_mixed83/keyword_mixed82/primer0/sign+1/full forward shared reset; c0 decoded and header16 carried. Read all9 outputs for source-order distinct unread ordinals0..143, with no scorer/menu or fitted key. Compare each fixed count vector to its original cache. | **NOTHING**:144 existing constructions/all1,296 FULL/header16/body outputs read,0 coherent. All144 old count vectors match;149,184 full/128,448 body slots,33 initial-header UNKNOWNs/0 body UNKNOWNs.1,263 ordinary full+1,296 carried-body checks, separately1,296 full/body wire replays. One setting now144/1,162 read;1,018 remain UNCLEAR. |"
+    },
+    {
+      "line": 8494,
+      "text": "| A changing Chaocipher-style right book contains repeated Finnish letters, rather than82 distinct printable characters;1 starter word. | A supplied word yields sustained Finnish/English uppercase/space text and exact ordinary reencryption, with no illegal later-copy selections. The existing position update retains no-repeat output and conditional left-label isomorphs. | **NOTHING**:8 new one-key/one-rule pairs, all72 full/header16/carried-body candidate and invalid-marked diagnostics read,0 coherent passages.5,426 noncanonical later-copy events and2 reserved initial-header slots among8,288 full slots; body4,673/7,136 noncanonical events,0 reserved.72 full+72 body rank-trace wire checks passed, but0 ordinary full and0 ordinary body reencryptions. One numeric-mixed83 left book, repeated/truncated FI30 right book, midpoint41 update, full reset/c0 decoded/header16 carried; first-copy encoding only. [8 literal rows](../results/tier1_repeated_finnish_chaocipher_20261011/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_repeated_finnish_chaocipher_20261011/RESULT.json). |"
+    },
+    {
+      "line": 8789,
+      "text": "| The published H6 cipher's source-defined83 syllables are a useful plaintext unit hypothesis. | 1 starter word | A literal lore key decodes coherent Finnish with every collision-repair alternative retained. | **NOTHING**:8 words derive four phase-folded Unicode sums mod83; exact source arithmetic/reset, full forward decoding then suffix16. All176 message paths read,0 coherent,0 caps;176 full and176 suffix numerical roundtrips passed. [8 rows](../results/tier1_h6_literal_syllables_20261010/KEY_TRIAL_ROWS.md), [receipt](../results/tier1_h6_literal_syllables_20261010/RESULT.json). The [source preflight](H6_SYLLABLE_PREFLIGHT.md) remains UNCLEAR as Noita evidence. |"
+    },
+    {
+      "line": 8934,
+      "text": "| A06 | 4\u00d73=12 | Turns rather than absolute directions carry Morse. | Relative turns with centre delimiters outperform absolute Morse. | 112 mappings \u00d7two corpora, centre heading-memory/reset rules; full-menu null. | **NOTHING**: score\u22126.360680, 114/199 exceedances, p=.575. |"
+    },
+    {
+      "line": 8971,
+      "text": "| A80 | 4\u00d72=8 | Labels are ranks in an adaptive frequency-count character list. | Source-fixed cumulative-count ordering yields literal language beyond label controls. | Increment selected-character count, stably reorder by count after emission; fixed initial inventories/reset/framing and whole-menu null. | **NOTHING**:16 readings x2models,max-12.174786;106/199 exceedances,p=.535;499 letters/386 UNKNOWN,727/901 floor pairs. |"
+    },
+    {
+      "line": 8997,
+      "text": "| A77 | 3\u00d72=6 | A small capped LZW dictionary explains the83-label alphabet. | Strict dynamic-code availability and frozen-table timing allow a textual decoder. | Check existing always-growing/frozen-table certificates before any new literal27/30-character decoder or code/null run. | DEFERRED duplicate preflight:existingcapacity83 initial-inventory bound >=60/59 forward,79/78 reverse applies to the registered reset/h0..1 scope;0 new transforms/nulls. |"
+    },
+    {
+      "line": 9522,
+      "text": "| M2: The labels are a keyboard press/release event log. | Two fixed 41-key up/down books, both polarities, forward/reverse, c1/body 16; 82 is a reset legal only with no held keys. Strict empty initial/final state. | NOTHING \u2014 16 fixed settings/144 log parses; 0 complete logs; longest legal prefix 6; 120 balanced/damaged controls. |"
+    },
+    {
+      "line": 9565,
+      "text": "| 2026-10-29 / Tier1 / IM10-MB | Markov burst sizes;4,28; stationary probability deduced from saved-key displacement;new scoped | Reach corner and C6 threshold without doubles;8 validation,128 paired screen,256 fresh confirm only if promoted. | UNCLEAR / screen128 b-tail6,S2median100,C6median4.55822,corner0,triple0;CUT. [report](MARATHON10_20261029.md), [receipts](../results/marathon10_20261029/SCREEN.json). |"
+    },
+    {
+      "line": 9566,
+      "text": "| 2026-10-29 / Tier1 / IM10-SS | SPACE-switched size;8,24;new scoped | Reach corner and C6 threshold without doubles;8 validation,128 paired screen,256 fresh confirm only if promoted. | UNCLEAR / screen128 b-tail7,S2median97,C6median4.55822,corner1,triple1;CUT. [report](MARATHON10_20261029.md), [receipts](../results/marathon10_20261029/SCREEN.json). |"
+    },
+    {
+      "line": 9567,
+      "text": "| 2026-10-29 / Tier1 / IM10-PV | Previous-letter size;8,24;new scoped | Reach corner and C6 threshold without doubles;8 validation,128 paired screen,256 fresh confirm only if promoted. | UNCLEAR / screen128 b-tail4,S2median81,C6median0.768265,corner2,triple0;CUT. [report](MARATHON10_20261029.md), [receipts](../results/marathon10_20261029/SCREEN.json). |"
+    },
+    {
+      "line": 9568,
+      "text": "| 2026-10-29 / Tier1 / IM10-WP | Word-position size;8,24;new scoped | Reach corner and C6 threshold without doubles;8 validation,128 paired screen,256 fresh confirm only if promoted. | UNCLEAR / screen128 b-tail7,S2median112.5,C6median1.621,corner0,triple0;CUT. [report](MARATHON10_20261029.md), [receipts](../results/marathon10_20261029/SCREEN.json). |"
+    },
+    {
+      "line": 9569,
+      "text": "| 2026-10-29 / Tier1 / IM10-RC | Recycled inverse action;16 only;new scoped | Reach corner and C6 threshold without doubles;8 validation,128 paired screen,256 fresh confirm only if promoted. | UNCLEAR / screen128 b-tail3,S2median52.5,C6median1.71575,corner2,triple0;CUT. [report](MARATHON10_20261029.md), [receipts](../results/marathon10_20261029/SCREEN.json). |"
+    },
+    {
+      "line": 9570,
+      "text": "| 2026-10-29 / Tier1 / IM10-OA | Previous-output size autokey;8,24;new scoped | Reach corner and C6 threshold without doubles;8 validation,128 paired screen,256 fresh confirm only if promoted. | UNCLEAR / screen128 b-tail3,S2median61,C6median1.33676,corner0,triple0;CUT. [report](MARATHON10_20261029.md), [receipts](../results/marathon10_20261029/SCREEN.json). |"
+    },
+    {
+      "line": 9571,
+      "text": "| 2026-10-29 / Tier1 / IM10-HF | Fixed homophone leakage layer;fraction1/4,m20;extension | Reach corner and C6 threshold without doubles;8 validation,128 paired screen,256 fresh confirm only if promoted. | UNCLEAR / screen128 b-tail128,S2median192,C6median115.225,corner0,triple0;CUT. [report](MARATHON10_20261029.md), [receipts](../results/marathon10_20261029/SCREEN.json). |"
+    },
+    {
+      "line": 9572,
+      "text": "| 2026-10-29 / Tier1 / IM10-PR | Periodic partial servo resync;8 sites,period8;new scoped | Reach corner and C6 threshold without doubles;8 validation,128 paired screen,256 fresh confirm only if promoted. | UNCLEAR / screen128 b-tail48,S2median133,C6median21.4235,corner0,triple0;CUT. [report](MARATHON10_20261029.md), [receipts](../results/marathon10_20261029/SCREEN.json). |"
+    },
+    {
+      "line": 9573,
+      "text": "| 2026-10-29 / Tier1 / IM10-SR | Continuous partial servo resync;8 sites,m16;new scoped | Reach corner and C6 threshold without doubles;8 validation,128 paired screen,256 fresh confirm only if promoted. | UNCLEAR / screen128 b-tail128,S2median153,C6median176.527,corner4,triple4;PROMOTE;confirm256 corner6,triple6,JOINT fail,LOBO0/9,WEAK. [report](MARATHON10_20261029.md), [receipts](../results/marathon10_20261029/SCREEN.json). |"
+    },
+    {
+      "line": 9574,
+      "text": "| 2026-10-29 / Tier1 / IM10-MP | Small message-key perturbations;4 swaps,m12; fixed activation25;new scoped | Reach corner and C6 threshold without doubles;8 validation,128 paired screen,256 fresh confirm only if promoted. | UNCLEAR / screen128 b-tail5,S2median145,C6median3.51598,corner0,triple0;CUT. [report](MARATHON10_20261029.md), [receipts](../results/marathon10_20261029/SCREEN.json). |"
+    },
+    {
+      "line": 9575,
+      "text": "| 2026-10-29 / Tier1 / IM10-TI | Shared/private two-deck interleave;m12,one-half private; fixed activation25;new scoped | Reach corner and C6 threshold without doubles;8 validation,128 paired screen,256 fresh confirm only if promoted. | UNCLEAR / screen128 b-tail9,S2median258.5,C6median11.0011,corner0,triple0;CUT. [report](MARATHON10_20261029.md), [receipts](../results/marathon10_20261029/SCREEN.json). |"
+    },
+    {
+      "line": 9576,
+      "text": "| 2026-10-29 / Tier1 / IM10-UR | Quenched weighted output bank;.22 log weight,41 favorites;extension | Reach corner and C6 threshold without doubles;8 validation,128 paired screen,256 fresh confirm only if promoted. | UNCLEAR / screen128 b-tail60,S2median12,C6median26.54,corner60,triple43;PROMOTE;confirm256 corner100,triple77,JOINT fail,LOBO0/9,WEAK. [report](MARATHON10_20261029.md), [receipts](../results/marathon10_20261029/SCREEN.json). |"
+    },
+    {
+      "line": 9577,
+      "text": "| 2026-10-29 / Tier1 / IM10-X01 | k-cycle perturbations | Preflight scope/duplicate/mechanical check. | KILL preflight: KILL scope: running in lane3 step100; no test;0 new execution/negative coverage. [catalog](../results/marathon10_20261029/IDEAS.json). |"
+    },
+    {
+      "line": 9578,
+      "text": "| 2026-10-29 / Tier1 / IM10-X02 | Displaced copied sources | Preflight scope/duplicate/mechanical check. | KILL preflight: KILL scope: running in lane1 step99; no test;0 new execution/negative coverage. [catalog](../results/marathon10_20261029/IDEAS.json). |"
+    },
+    {
+      "line": 9579,
+      "text": "| 2026-10-29 / Tier1 / IM10-X03 | Copies without continuation | Preflight scope/duplicate/mechanical check. | KILL preflight: KILL scope: running in lane1 step99; no test;0 new execution/negative coverage. [catalog](../results/marathon10_20261029/IDEAS.json). |"
+    },
+    {
+      "line": 9580,
+      "text": "| 2026-10-29 / Tier1 / IM10-X04 | Shared book windows | Preflight scope/duplicate/mechanical check. | KILL preflight: KILL scope: running in lane1 step99; no test;0 new execution/negative coverage. [catalog](../results/marathon10_20261029/IDEAS.json). |"
+    },
+    {
+      "line": 9581,
+      "text": "| 2026-10-29 / Tier1 / IM10-X05 | RG same-size table toggle | Preflight scope/duplicate/mechanical check. | KILL preflight: KILL duplicate: marathon9 RG; no test;0 new execution/negative coverage. [catalog](../results/marathon10_20261029/IDEAS.json). |"
+    },
+    {
+      "line": 9582,
+      "text": "| 2026-10-29 / Tier1 / IM10-X06 | Output-dependent arbitrary action without guard | Preflight scope/duplicate/mechanical check. | KILL preflight: KILL design: can emit adjacent doubles; no test;0 new execution/negative coverage. [catalog](../results/marathon10_20261029/IDEAS.json). |"
+    },
+    {
+      "line": 9583,
+      "text": "| 2026-10-29 / Tier1 / IM10-X07 | Independent per-message key from tick0 | Preflight scope/duplicate/mechanical check. | KILL preflight: KILL design: violates exact opening relationships; no test;0 new execution/negative coverage. [catalog](../results/marathon10_20261029/IDEAS.json). |"
+    },
+    {
+      "line": 9584,
+      "text": "| 2026-10-29 / Tier1 / IM10-X08 | Unmasked fixed substitution | Preflight scope/duplicate/mechanical check. | KILL preflight: KILL design: cannot offer near-flat83-label coverage and doubles-free emission; no test;0 new execution/negative coverage. [catalog](../results/marathon10_20261029/IDEAS.json). |"
+    }
+  ],
+  "map_inventory": [
+    {
+      "id": "eye-messages",
+      "title": "Creative search active; puzzle unsolved",
+      "status": "open"
+    },
+    {
+      "id": "representation",
+      "title": "Are the units and boundaries correct?",
+      "status": "open"
+    },
+    {
+      "id": "stationary",
+      "title": "Does each symbol have a fixed meaning?",
+      "status": "open"
+    },
+    {
+      "id": "overlap-family",
+      "title": "Do fixed codewords overlap in the plaintext?",
+      "status": "observed"
+    },
+    {
+      "id": "overlap-half-or-more",
+      "title": "Overlap covers at least half the word",
+      "status": "excluded"
+    },
+    {
+      "id": "overlap-one-free-character",
+      "title": "Only one middle character remains; alphabet at most82",
+      "status": "excluded"
+    },
+    {
+      "id": "overlap-two-or-more-free",
+      "title": "At least two middle characters remain",
+      "status": "compatible"
+    },
+    {
+      "id": "coordinates",
+      "title": "Were coordinates or positions rearranged?",
+      "status": "open"
+    },
+    {
+      "id": "global-crossbody-coordinate-blocks",
+      "title": "Do coordinate blocks continue across body boundaries?",
+      "status": "open"
+    },
+    {
+      "id": "global-crossbody-axis-control-calibration",
+      "title": "Check global blocks and axis bounds on controls",
+      "status": "calibration"
+    },
+    {
+      "id": "global-crossbody-order-factor-cache-calibration",
+      "title": "Subset DP minimizes the singleton bound over body orders",
+      "status": "calibration"
+    },
+    {
+      "id": "global-crossbody-unknown-order-width-screen",
+      "title": "Unknown body order still requires at least 42 codewords through width 114",
+      "status": "excluded"
+    },
+    {
+      "id": "global-crossbody-small-codebook-screen",
+      "title": "Global cross-body blocks need at least 53 codewords",
+      "status": "excluded"
+    },
+    {
+      "id": "stateful",
+      "title": "Does decoding depend on a changing state?",
+      "status": "open"
+    },
+    {
+      "id": "arithmetic",
+      "title": "Is there an arithmetic or periodic rule?",
+      "status": "open"
+    },
+    {
+      "id": "grammar",
+      "title": "Are some symbols syntax or commands?",
+      "status": "open"
+    },
+    {
+      "id": "interpretation",
+      "title": "Is the content text, a drawing, or a payload?",
+      "status": "open"
+    },
+    {
+      "id": "physical-data",
+      "title": "Preserve the original eye geometry",
+      "status": "observed"
+    },
+    {
+      "id": "initial-markers",
+      "title": "What do initial markers control?",
+      "status": "open"
+    },
+    {
+      "id": "single-character",
+      "title": "One character per label: homophonic substitution",
+      "status": "open"
+    },
+    {
+      "id": "kalevala-single",
+      "title": "Named Kalevala editions, one-character mapping",
+      "status": "excluded"
+    },
+    {
+      "id": "newton-single",
+      "title": "Named Newton alchemical texts",
+      "status": "excluded"
+    },
+    {
+      "id": "unknown-language-key",
+      "title": "Unknown text scored as English or Finnish",
+      "status": "inconclusive"
+    },
+    {
+      "id": "fixed-polygrams",
+      "title": "Exactly two or three characters per label",
+      "status": "excluded"
+    },
+    {
+      "id": "variable-units",
+      "title": "Mixed one-, two-, and three-character units",
+      "status": "open"
+    },
+    {
+      "id": "variable-unit-calibration",
+      "title": "Can the matcher recover known answers?",
+      "status": "calibration"
+    },
+    {
+      "id": "variable-unit-kalevala-screen",
+      "title": "Do the eight bodies decode to this Kalevala edition?",
+      "status": "inconclusive"
+    },
+    {
+      "id": "copy-symbol",
+      "title": "A special COPY-previous-character symbol",
+      "status": "inconclusive"
+    },
+    {
+      "id": "deck-shuffles",
+      "title": "Rotate, then apply a fixed deck shuffle",
+      "status": "open"
+    },
+    {
+      "id": "hold-swap",
+      "title": "Swap a selected card with a held position",
+      "status": "open"
+    },
+    {
+      "id": "prefix-actions",
+      "title": "Reverse or rearrange a selected prefix",
+      "status": "open"
+    },
+    {
+      "id": "difference-models",
+      "title": "A common function of plaintext sums or differences",
+      "status": "open"
+    },
+    {
+      "id": "fixed-directed-edges",
+      "title": "Each label is one fixed loop-free directed edge",
+      "status": "excluded"
+    },
+    {
+      "id": "aba-return",
+      "title": "Seven fixed shuffles rejected by A\u2013B\u2013A returns",
+      "status": "excluded"
+    },
+    {
+      "id": "modular-shuffle",
+      "title": "Zero-offset modular shuffles",
+      "status": "excluded"
+    },
+    {
+      "id": "affine-shuffle",
+      "title": "Original-menu affine shuffles",
+      "status": "excluded"
+    },
+    {
+      "id": "moving-hold",
+      "title": "Moving hold and one base-permutation orbit",
+      "status": "excluded"
+    },
+    {
+      "id": "cycle82-hold",
+      "title": "Fixed hold with a single 82-cycle",
+      "status": "excluded"
+    },
+    {
+      "id": "arbitrary-hold-base",
+      "title": "Fixed hold with arbitrary base cycle partition",
+      "status": "compatible"
+    },
+    {
+      "id": "hold-exact-assignment-design",
+      "title": "Assign every label to one cycle and one address",
+      "status": "calibration"
+    },
+    {
+      "id": "hold-eight-label-calibration",
+      "title": "Eight distinct labels: pair bounds and physical controls",
+      "status": "calibration"
+    },
+    {
+      "id": "hold-support-at-most-19",
+      "title": "At most 19 code positions under the fixed-hold model",
+      "status": "excluded"
+    },
+    {
+      "id": "hold-suffix-equalities",
+      "title": "Fixed-hold common base with registered shared suffix actions",
+      "status": "excluded"
+    },
+    {
+      "id": "hold-header-phase",
+      "title": "Marker-driven reset phase variants",
+      "status": "excluded"
+    },
+    {
+      "id": "prefix-right",
+      "title": "Prefix reversal plus right rotation, higher returns",
+      "status": "compatible"
+    },
+    {
+      "id": "prefix-synchronous-pair-design",
+      "title": "Validate tracking two labels under the same rank update",
+      "status": "calibration"
+    },
+    {
+      "id": "prefix-pair-ascii-windows",
+      "title": "47 ASCII-rank windows: no additional pruning",
+      "status": "compatible"
+    },
+    {
+      "id": "prefix-pair-all83-windows",
+      "title": "All-rank windows: 13 feasible, 34 unresolved",
+      "status": "inconclusive"
+    },
+    {
+      "id": "prefix-history",
+      "title": "Selected-to-last operation with arbitrary prefix permutation",
+      "status": "excluded"
+    },
+    {
+      "id": "plaintext-sum",
+      "title": "One common function of adjacent plaintext-rank sums",
+      "status": "excluded"
+    },
+    {
+      "id": "difference-graph",
+      "title": "Common function of adjacent plaintext-rank differences: graph relaxations",
+      "status": "compatible"
+    },
+    {
+      "id": "difference-rigid14",
+      "title": "Common-difference graph with fourteen rigid zero-touch transitions",
+      "status": "compatible"
+    },
+    {
+      "id": "difference-wholeword",
+      "title": "Wholeword shared inverse table and rank paths",
+      "status": "inconclusive"
+    },
+    {
+      "id": "wheel-piecewise",
+      "title": "Additive wheel with assumed aligned actions",
+      "status": "excluded"
+    },
+    {
+      "id": "block-coordinate",
+      "title": "Coordinate-block decoding with reset boundaries",
+      "status": "excluded"
+    },
+    {
+      "id": "joint-fractionation",
+      "title": "Coordinate permutation plus carried block phase",
+      "status": "excluded"
+    },
+    {
+      "id": "affine-coordinate",
+      "title": "Two-character affine transform over F5",
+      "status": "excluded"
+    },
+    {
+      "id": "arbitrary-transposition",
+      "title": "Other transpositions or coordinate framings",
+      "status": "open"
+    },
+    {
+      "id": "cube-state",
+      "title": "Cumulative cube orientations",
+      "status": "inconclusive"
+    },
+    {
+      "id": "recursive-packet-patterns",
+      "title": "Recursive packet shuffle: recovery stops at 0/4",
+      "status": "deferred"
+    },
+    {
+      "id": "higher-state",
+      "title": "Other nonlinear or hidden-state updates",
+      "status": "open"
+    },
+    {
+      "id": "autonomous-recurrence",
+      "title": "Autonomous affine recurrence, orders 1\u20138",
+      "status": "excluded"
+    },
+    {
+      "id": "third-order-feedback",
+      "title": "Affine ciphertext feedback through three lags",
+      "status": "excluded"
+    },
+    {
+      "id": "lag-two-plaintext",
+      "title": "Lag-2 plaintext-memory recurrence",
+      "status": "excluded"
+    },
+    {
+      "id": "periodic-substitution",
+      "title": "Periodic injective substitutions, periods 1\u201332",
+      "status": "compatible"
+    },
+    {
+      "id": "periodic-shared-base-design",
+      "title": "Decoder-side common base map: scope review",
+      "status": "deferred"
+    },
+    {
+      "id": "period-83",
+      "title": "Period-83 additive key and consecutive ranks",
+      "status": "excluded"
+    },
+    {
+      "id": "prefix-grammar",
+      "title": "Pair-prefix grammar with one escape pair",
+      "status": "compatible"
+    },
+    {
+      "id": "prefix-grammar-boundary-diagnostic",
+      "title": "Short beginnings explain the four complete parses",
+      "status": "observed"
+    },
+    {
+      "id": "grammar-language",
+      "title": "Do grammar leaves decode to coherent language?",
+      "status": "inconclusive"
+    },
+    {
+      "id": "other-commands",
+      "title": "Other escapes, nulls, or changing-length commands",
+      "status": "open"
+    },
+    {
+      "id": "turtle-path",
+      "title": "Five relative turtle commands, closed paths",
+      "status": "excluded"
+    },
+    {
+      "id": "radix82-packing",
+      "title": "Specified radix-82 rank-deletion text carriers",
+      "status": "excluded"
+    },
+    {
+      "id": "historical-scripts",
+      "title": "Runes, old scripts and forgotten languages",
+      "status": "open"
+    },
+    {
+      "id": "mechanism-provenance",
+      "title": "Authenticated operation, key or generator",
+      "status": "inconclusive"
+    },
+    {
+      "id": "rank-deletion-small-book",
+      "title": "Shared static book: at most41 ranks, unknown common memory",
+      "status": "excluded"
+    },
+    {
+      "id": "hold-resource-dominated",
+      "title": "All-label resource average: cannot improve this data",
+      "status": "deferred"
+    },
+    {
+      "id": "rank-deletion",
+      "title": "Select ranks after deleting recent distinct outputs",
+      "status": "open"
+    },
+    {
+      "id": "rank-deletion-independent-small-books",
+      "title": "Independent static orders and memory lengths: at most33 ranks",
+      "status": "excluded"
+    },
+    {
+      "id": "bacon-orientation",
+      "title": "Fixed Bacon alphabet from binary eye orientations",
+      "status": "compatible"
+    },
+    {
+      "id": "bacon-common-framing",
+      "title": "One classifier, direction and phase for every body",
+      "status": "excluded"
+    },
+    {
+      "id": "bacon-independent-framings",
+      "title": "Each body chooses its own direction and phase",
+      "status": "compatible"
+    },
+    {
+      "id": "hidden-additive-wheel",
+      "title": "An unknown cyclic order with fixed allowed steps",
+      "status": "open"
+    },
+    {
+      "id": "hidden-wheel-local-controls",
+      "title": "Fixed steps 33 to 58: triangle obstruction controls",
+      "status": "calibration"
+    },
+    {
+      "id": "hidden-wheel-degree-review",
+      "title": "Unknown step set: edge coloring repeats the degree bound",
+      "status": "deferred"
+    },
+    {
+      "id": "variable-unit-overlap-bound",
+      "title": "Mixed lengths with a required one-character overlap",
+      "status": "calibration"
+    },
+    {
+      "id": "variable-overlap-at-most80",
+      "title": "One-character overlap, mixed lengths: alphabet at most 80",
+      "status": "excluded"
+    },
+    {
+      "id": "hidden-wheel-fixed-q-excluded",
+      "title": "Fixed steps {0,33,...,58}: six-edge contradictions",
+      "status": "excluded"
+    },
+    {
+      "id": "wheel-interval-width-39",
+      "title": "Steps contained in at most 39 consecutive positions",
+      "status": "excluded"
+    },
+    {
+      "id": "mod101-mechanism-gap",
+      "title": "Mod-101 selection: UNDETERMINED overall",
+      "status": "inconclusive"
+    },
+    {
+      "id": "mod101-sliding-window-states",
+      "title": "Affine mod-101 differences of overlapping plaintext groups",
+      "status": "excluded"
+    },
+    {
+      "id": "hidden-wheel-unknown-q-recovery",
+      "title": "Unknown nonconsecutive steps: recovery has not passed calibration",
+      "status": "inconclusive"
+    },
+    {
+      "id": "hold-all-occupant-moment",
+      "title": "Count every occupant in each proposed cycle",
+      "status": "calibration"
+    },
+    {
+      "id": "hold-common-prefix-normalization",
+      "title": "A shared first output can fix the suffix hold",
+      "status": "calibration"
+    },
+    {
+      "id": "hold-incidence-dominated",
+      "title": "Single-residue incidence cannot beat the existing bound",
+      "status": "deferred"
+    },
+    {
+      "id": "wheel-reading-specification",
+      "title": "Wheel-reading instructions need a complete transition rule",
+      "status": "deferred"
+    },
+    {
+      "id": "hold-prefix-first-eight",
+      "title": "All eight bodies share first card 66",
+      "status": "observed"
+    },
+    {
+      "id": "hold-support-at-most-23",
+      "title": "At most 23 code positions under the fixed-hold model",
+      "status": "excluded"
+    },
+    {
+      "id": "hold-cycle-group-design",
+      "title": "Couple equal-length cycles without a cheaper bypass",
+      "status": "deferred"
+    },
+    {
+      "id": "one-null-homophone",
+      "title": "Exactly one fixed symbol emits nothing",
+      "status": "open"
+    },
+    {
+      "id": "one-null-calibration",
+      "title": "Recover the full known-source null witness",
+      "status": "calibration"
+    },
+    {
+      "id": "hold-length-group-calibration",
+      "title": "Group all cycles of each length in one decision",
+      "status": "calibration"
+    },
+    {
+      "id": "hold-support-at-most-24",
+      "title": "At most 24 code positions under the fixed-hold model",
+      "status": "excluded"
+    },
+    {
+      "id": "one-null-natural-calibration",
+      "title": "Recover one unknown null on full-size natural-text plants",
+      "status": "calibration"
+    },
+    {
+      "id": "one-null-kalevala-screen",
+      "title": "One shared null with either selected Kalevala edition",
+      "status": "excluded"
+    },
+    {
+      "id": "hold-constant-filler-prices",
+      "title": "Prices alone cannot strengthen an identity-blind group floor",
+      "status": "deferred"
+    },
+    {
+      "id": "hold-tangent-prices",
+      "title": "Make cycle costs depend on which filler labels they use",
+      "status": "calibration"
+    },
+    {
+      "id": "aki-25cell-machine",
+      "title": "Five eye directions permute a 25-cell register",
+      "status": "open"
+    },
+    {
+      "id": "aki-25cell-reset-reduction",
+      "title": "Unknown reset contents become a fixed map of register identities",
+      "status": "calibration"
+    },
+    {
+      "id": "aki-25cell-kalevala-screen",
+      "title": "Distinct 25-cell resets with either selected Kalevala edition",
+      "status": "excluded"
+    },
+    {
+      "id": "hold-integer-occupancy-lines",
+      "title": "Use integer occupancy to tighten the moment bound",
+      "status": "deferred"
+    },
+    {
+      "id": "aki-trigram-algebra",
+      "title": "Do equivalent three-command actions explain 83 symbols?",
+      "status": "observed"
+    },
+    {
+      "id": "aki-unknown-text-calibration",
+      "title": "Recover a shared unknown reset using language statistics",
+      "status": "calibration"
+    },
+    {
+      "id": "aki-shared-reset-language-trial",
+      "title": "Six shared-reset language searches: no verified plaintext",
+      "status": "inconclusive"
+    },
+    {
+      "id": "aki-repeated-reset-calibration",
+      "title": "Allow different reset cells to contain the same character",
+      "status": "calibration"
+    },
+    {
+      "id": "aki-repeated-reset-kalevala-screen",
+      "title": "Either selected Kalevala edition, even with repeated reset characters",
+      "status": "excluded"
+    },
+    {
+      "id": "aki-restricted-encoder-control",
+      "title": "Can the restricted trigram domain encode all 25 output symbols?",
+      "status": "calibration"
+    },
+    {
+      "id": "hold-zero-active-branch-prices",
+      "title": "Freezing the best branch at zero prices cannot improve the bound",
+      "status": "deferred"
+    },
+    {
+      "id": "cyclic-homophone-pools",
+      "title": "Do homophones take turns in fixed cycles?",
+      "status": "open"
+    },
+    {
+      "id": "cyclic-pool-pair-controls",
+      "title": "Same-pool symbols must alternate in every body",
+      "status": "calibration"
+    },
+    {
+      "id": "cyclic-pools-at-most77",
+      "title": "Cyclic homophones with at most 77 plaintext classes",
+      "status": "excluded"
+    },
+    {
+      "id": "variable-unit-span-capacity",
+      "title": "Account for assigned word lengths before extending a source match",
+      "status": "calibration"
+    },
+    {
+      "id": "shuffled-homophone-pools",
+      "title": "Are homophones sampled without replacement?",
+      "status": "open"
+    },
+    {
+      "id": "shuffled-pool-controls",
+      "title": "Every pair must fit shuffled two-symbol blocks",
+      "status": "calibration"
+    },
+    {
+      "id": "shuffled-pools-at-most32",
+      "title": "Shuffled pools with at most 32 plaintext classes",
+      "status": "excluded"
+    },
+    {
+      "id": "pool-opcode-budget",
+      "title": "Shuffled pools plus inert opcodes: total budget at most 32",
+      "status": "excluded"
+    },
+    {
+      "id": "body-local-fractionation",
+      "title": "Can each body use its own digit-slot order?",
+      "status": "calibration"
+    },
+    {
+      "id": "body-local-fractionation-small-codebook",
+      "title": "Body-specific framing with at most 30 decoded triples",
+      "status": "excluded"
+    },
+    {
+      "id": "recency-homophone-pools",
+      "title": "Avoid recently used symbols within each homophone pool",
+      "status": "open"
+    },
+    {
+      "id": "recency-pool-controls",
+      "title": "Check the return-gap theorem before an actual census",
+      "status": "calibration"
+    },
+    {
+      "id": "leading-short-block-framing",
+      "title": "Begin with a short coordinate block, then repeat a fixed width",
+      "status": "calibration"
+    },
+    {
+      "id": "aki-body-reset-natural-gate",
+      "title": "Full 25 coverage is impossible for these fixed control passages",
+      "status": "deferred"
+    },
+    {
+      "id": "recency-depth-atleasttwo",
+      "title": "Recency depth two or higher is excluded",
+      "status": "excluded"
+    },
+    {
+      "id": "recency-depth-one",
+      "title": "Depth one constrains equalities and the number of used classes",
+      "status": "compatible"
+    },
+    {
+      "id": "recency-opcode-budget",
+      "title": "Four fixed opcodes cannot absorb five return pairs",
+      "status": "excluded"
+    },
+    {
+      "id": "leading-short-block-small-codebook",
+      "title": "Short-first-block framing with at most 30 triples",
+      "status": "excluded"
+    },
+    {
+      "id": "recency-depth-one-class-bound",
+      "title": "Depth one cannot use 27 or more observed plaintext classes",
+      "status": "excluded"
+    },
+    {
+      "id": "recency-small-pool-packing-gate",
+      "title": "Disjoint small-pool packing: controls and completed bounds",
+      "status": "calibration"
+    },
+    {
+      "id": "aki-observable-reset-replay",
+      "title": "Recover observable key assignments; verify complete literal replay",
+      "status": "calibration"
+    },
+    {
+      "id": "recency-complete-partition-bound",
+      "title": "A complete depth-one partition cannot use 25 or more classes",
+      "status": "excluded"
+    },
+    {
+      "id": "recency-text-constraint-gate",
+      "title": "A text decoder must satisfy every return-gap clause",
+      "status": "calibration"
+    },
+    {
+      "id": "recency-single-label-move-trap",
+      "title": "Feasible single-label moves can trap a decoder in one class",
+      "status": "deferred"
+    },
+    {
+      "id": "periodic-ciphertext-rotor-gate",
+      "title": "Ciphertext-side rotating substitutions need their own key test",
+      "status": "calibration"
+    },
+    {
+      "id": "recency-discoverable-split",
+      "title": "Discover legal coordinated splits without a target key",
+      "status": "calibration"
+    },
+    {
+      "id": "recency-natural-recovery-fixture",
+      "title": "Fixed natural-text fixtures expose recovery errors",
+      "status": "calibration"
+    },
+    {
+      "id": "clocked-83-cycle",
+      "title": "One unknown 83-position wheel advances with every symbol",
+      "status": "open"
+    },
+    {
+      "id": "clocked-83-cycle-small-codebook",
+      "title": "The common-reset 83-cycle needs at least 37 code symbols",
+      "status": "excluded"
+    },
+    {
+      "id": "recency-greedy-full-text-recovery",
+      "title": "Greedy legal split/merge search fails complete recovery",
+      "status": "inconclusive"
+    },
+    {
+      "id": "recency-quadgram-objective-failure",
+      "title": "The current text score can prefer a wrong legal key",
+      "status": "calibration"
+    },
+    {
+      "id": "clocked-body-offset-pair-gate",
+      "title": "Unknown body offsets: the proposed pair test is too weak",
+      "status": "deferred"
+    },
+    {
+      "id": "recency-soft-constraint-search",
+      "title": "Soft penalties find legal text candidates on four fresh controls",
+      "status": "inconclusive"
+    },
+    {
+      "id": "recency-soft-context-recovery",
+      "title": "Combined search recovers two of four new controls exactly",
+      "status": "inconclusive"
+    },
+    {
+      "id": "recency-context-objective-counterexample",
+      "title": "Longer context still prefers wrong legal keys",
+      "status": "calibration"
+    },
+    {
+      "id": "clocked-offset-difference-limit",
+      "title": "Pair differences alone cannot reject a small rotor codebook",
+      "status": "deferred"
+    },
+    {
+      "id": "recency-context-local-barrier",
+      "title": "A complete one-label neighborhood confirms a local trap",
+      "status": "calibration"
+    },
+    {
+      "id": "recency-component-moves",
+      "title": "Consecutive A-B-A equalities permit coordinated moves",
+      "status": "calibration"
+    },
+    {
+      "id": "recency-context-eye-exploration",
+      "title": "Six exploratory text searches: no legal finalist or verified reading",
+      "status": "inconclusive"
+    },
+    {
+      "id": "arx-source-review",
+      "title": "Published bytewise ARX is already a stationary substitution",
+      "status": "deferred"
+    },
+    {
+      "id": "clocked-body-offset-wheel",
+      "title": "One clocked wheel, with a separate starting offset per body",
+      "status": "open"
+    },
+    {
+      "id": "clocked-offset-shared-coordinates",
+      "title": "Repeated symbols must agree on shared modular coordinates",
+      "status": "calibration"
+    },
+    {
+      "id": "clocked-offset-source-controls",
+      "title": "Two independent source matchers recover both planted windows",
+      "status": "calibration"
+    },
+    {
+      "id": "clocked-offset-kalevala-source",
+      "title": "This wheel cannot encode either tested Kalevala edition here",
+      "status": "excluded"
+    },
+    {
+      "id": "adfgx-direction-stream",
+      "title": "Historical ADFGX-style paired coordinates and columnar transposition",
+      "status": "open"
+    },
+    {
+      "id": "adfgx-unpadded-length",
+      "title": "Independent bodies with no padding fail the length rule",
+      "status": "excluded"
+    },
+    {
+      "id": "recency-channel-score-diagnostic",
+      "title": "Adding encoder likelihood still leaves a wrong English key above truth",
+      "status": "calibration"
+    },
+    {
+      "id": "recency-lexical-selection-diagnostic",
+      "title": "Lexical selection corrects known rankings in a fixed candidate menu",
+      "status": "calibration"
+    },
+    {
+      "id": "recency-fresh-lexical-recovery-trial",
+      "title": "Lexical refinement recovers three of four fresh controls; full gate fails",
+      "status": "inconclusive"
+    },
+    {
+      "id": "runic-row-rank",
+      "title": "Cipher runes encode a row number and a position",
+      "status": "open"
+    },
+    {
+      "id": "runic-fixed-triple-packing",
+      "title": "Direct 3-by-8 rune packing cannot emit 83 distinct labels",
+      "status": "excluded"
+    },
+    {
+      "id": "coordinate-carry-parity",
+      "title": "Carry across bodies removes the individual length test",
+      "status": "deferred"
+    },
+    {
+      "id": "coordinate-terminal-pad",
+      "title": "Append a common filler after transposition to complete triples",
+      "status": "open"
+    },
+    {
+      "id": "coordinate-terminal-pad-forward",
+      "title": "Forward reading fails both uniform marker-count choices",
+      "status": "excluded"
+    },
+    {
+      "id": "coordinate-terminal-pad-reverse",
+      "title": "Reversed endpoint matches follow from the shared beginning",
+      "status": "compatible"
+    },
+    {
+      "id": "variable-unit-joint-motif",
+      "title": "Shared-key motif checks add a narrow exact pruning rule",
+      "status": "calibration"
+    },
+    {
+      "id": "variable-unit-fullbody-placement",
+      "title": "Combine a partial key across each complete body",
+      "status": "calibration"
+    },
+    {
+      "id": "variable-unit-fullbody-recovery",
+      "title": "Full-source comparison shows no material recovery gain",
+      "status": "inconclusive"
+    },
+    {
+      "id": "finnish-simple-word-harmony",
+      "title": "Finnish vowel harmony needs independently fixed word boundaries",
+      "status": "deferred"
+    },
+    {
+      "id": "coordinate-width-two-quarantine",
+      "title": "Width-two support screen is not accepted evidence",
+      "status": "deferred"
+    },
+    {
+      "id": "dynamic-code-dictionary",
+      "title": "Does a dictionary grow while the message is decoded?",
+      "status": "open"
+    },
+    {
+      "id": "dynamic-dictionary-index-capacity",
+      "title": "Small reset dictionaries fail the shared-index capacity rule",
+      "status": "excluded"
+    },
+    {
+      "id": "canonical-lzw-pair-exclusion",
+      "title": "Uninterrupted greedy LZW cannot repeat an adjacent code pair",
+      "status": "excluded"
+    },
+    {
+      "id": "canonical-lzw-extension-novelty-calibration",
+      "title": "Canonical LZW needs extension novelty beyond availability and pair uniqueness",
+      "status": "calibration"
+    },
+    {
+      "id": "variable-unit-anchored-placement",
+      "title": "Require the remaining prefix and suffix to fit an anchored span",
+      "status": "calibration"
+    },
+    {
+      "id": "variable-unit-anchored-recovery",
+      "title": "Anchored checks still leave the English benchmark capped",
+      "status": "inconclusive"
+    },
+    {
+      "id": "lzw-frozen-inventory-bound",
+      "title": "A frozen LZW table needs a large initial inventory",
+      "status": "excluded"
+    },
+    {
+      "id": "lzw-hidden-resets",
+      "title": "Can dictionary resets explain the repeated pairs?",
+      "status": "open"
+    },
+    {
+      "id": "lzw-reset-intervals",
+      "title": "Every repeated pair must be broken or separated by a reset",
+      "status": "compatible"
+    },
+    {
+      "id": "lzw-single-clear-label-screen",
+      "title": "No single observed label can serve as CLEAR",
+      "status": "excluded"
+    },
+    {
+      "id": "lzw-periodic-reset-limit",
+      "title": "Long fixed reset periods cannot satisfy the pair constraints",
+      "status": "excluded"
+    },
+    {
+      "id": "fixed-depth-insertion-deck",
+      "title": "Emit a selected card, then move it to one fixed depth",
+      "status": "open"
+    },
+    {
+      "id": "fixed-insertion-side-bits",
+      "title": "Repeated outputs reduce to 82 routed side bits",
+      "status": "calibration"
+    },
+    {
+      "id": "fixed-insertion-joint-full-order-search-calibration",
+      "title": "Joint full-deck and insertion-depth search misses both planted positives",
+      "status": "deferred"
+    },
+    {
+      "id": "fixed-insertion-known-plaintext-recovery",
+      "title": "Complete known-plaintext witnesses: 28 constructed controls",
+      "status": "calibration"
+    },
+    {
+      "id": "fixed-insertion-exact-rejection",
+      "title": "Check rejection against every tiny candidate",
+      "status": "calibration"
+    },
+    {
+      "id": "fixed-insertion-rank-graph-calibration",
+      "title": "Pairwise graph optimization cannot rescue the old controls",
+      "status": "deferred"
+    },
+    {
+      "id": "fixed-insertion-joint-side-bound",
+      "title": "Joint side bounds beat exact graph coloring on tiny controls",
+      "status": "calibration"
+    },
+    {
+      "id": "fixed-insertion-side-optimizer-calibration",
+      "title": "What does the side optimizer recover on fresh plants?",
+      "status": "calibration"
+    },
+    {
+      "id": "fixed-insertion-first-order-calibration",
+      "title": "Side fits still need palette and first-occurrence witnesses",
+      "status": "calibration"
+    },
+    {
+      "id": "fixed-insertion-factorized-first-order-calibration",
+      "title": "Factorized first-order completion passes supplied-side controls",
+      "status": "calibration"
+    },
+    {
+      "id": "fixed-insertion-unknown-depth-eye-search",
+      "title": "Unknown-depth side search found no complete witness",
+      "status": "inconclusive"
+    },
+    {
+      "id": "fixed-insertion-eye-forward-side-search",
+      "title": "Forward side search found no witness at inventories 20, 26 or 30",
+      "status": "inconclusive"
+    },
+    {
+      "id": "fixed-insertion-finnish-45046",
+      "title": "One Finnish archive: all 18,318 candidate triples fail",
+      "status": "excluded"
+    },
+    {
+      "id": "fixed-insertion-rank-span",
+      "title": "All 83 labels require access to both deck endpoints",
+      "status": "observed"
+    },
+    {
+      "id": "recency-contextual-lexical-diagnostic",
+      "title": "Contextual lexical scoring lifts the known Finnish truth but leaves a body counterexample",
+      "status": "calibration"
+    },
+    {
+      "id": "global-crossbody-singleton-triple-calibration",
+      "title": "Singleton-triple factors pass exhaustive and planted/null controls",
+      "status": "calibration"
+    },
+    {
+      "id": "global-crossbody-singleton-triple-exclusion-115-129",
+      "title": "Singleton bound excludes B=115..129 at cap 30",
+      "status": "excluded"
+    },
+    {
+      "id": "global-crossbody-singleton-triple-unknown-130-203",
+      "title": "Singleton bound leaves B=130..203 UNKNOWN",
+      "status": "inconclusive"
+    },
+    {
+      "id": "global-crossbody-singleton-union-calibration",
+      "title": "Antichain union gate passes exhaustive synthetic checks",
+      "status": "calibration"
+    },
+    {
+      "id": "global-crossbody-union-checkpoint-review",
+      "title": "Union factorization excludes six widths; partial paths do not yield full candidates",
+      "status": "inconclusive"
+    },
+    {
+      "id": "global-crossbody-union-exclusion-130-135-139",
+      "title": "Union bound excludes B=130 and B=135..139 at cap 30",
+      "status": "excluded"
+    },
+    {
+      "id": "global-crossbody-prefix-exclusion-131-300",
+      "title": "Exact prefix-support certificates exclude B=131..134 and B=140..300",
+      "status": "excluded"
+    },
+    {
+      "id": "recency-generated-word-model-calibration",
+      "title": "Generated-word token law passes synthetic controls; targets were not scored",
+      "status": "calibration"
+    },
+    {
+      "id": "recency-contextual-fresh-recovery-calibration",
+      "title": "Contextual token selection recovers four of four fresh fitted controls",
+      "status": "calibration"
+    },
+    {
+      "id": "recency-contextual-eye-search-v2",
+      "title": "Contextual Eye search found no legal finalists in either language",
+      "status": "inconclusive"
+    },
+    {
+      "id": "global-crossbody-largeblock-two-ended-calibration",
+      "title": "Two-ended coordinate search and domain bound show no large-width gain",
+      "status": "deferred"
+    },
+    {
+      "id": "recency-merge-repair-calibration",
+      "title": "Coarsening cannot add recency violations; tiny merge repair passes",
+      "status": "calibration"
+    },
+    {
+      "id": "recency-legal-seed-fresh-control-trial",
+      "title": "Fresh legal-seed search is legal but misses all four synthetic controls",
+      "status": "deferred"
+    },
+    {
+      "id": "recency-forced-xxx-public-window-diagnostic",
+      "title": "Forced-XXX window counts in two public text prefixes are descriptive only",
+      "status": "inconclusive"
+    },
+    {
+      "id": "period83-universal-norepeat",
+      "title": "Period-83 position schedules cannot guarantee no doubles",
+      "status": "excluded"
+    },
+    {
+      "id": "crc-header-selection-a40",
+      "title": "CRC header match: checked, selected association",
+      "status": "inconclusive"
+    },
+    {
+      "id": "common-clock-universal-norepeat",
+      "title": "Shared position maps cannot universally prevent doubles here",
+      "status": "excluded"
+    },
+    {
+      "id": "outer-gap-skip-linear-depth",
+      "title": "Gap and skip carriers still require large consecutive letter intervals",
+      "status": "excluded"
+    },
+    {
+      "id": "scattered-code-universal-norepeat",
+      "title": "Scattered width-one codes do not restore a universal no-double guarantee",
+      "status": "excluded"
+    },
+    {
+      "id": "near-class-exact-plaintext-recovery-gate",
+      "title": "Near-class exact-plaintext gates fail in English and Finnish",
+      "status": "calibration"
+    },
+    {
+      "id": "family-discrimination-round-two",
+      "title": "Nine-law round-two discrimination has limited validated power",
+      "status": "inconclusive"
+    },
+    {
+      "id": "isomorph-selection-matched",
+      "title": "Selection-matched families: natural source impossible; edited-source comparison descriptive",
+      "status": "inconclusive"
+    },
+    {
+      "id": "idea-marathon-five-passage-groupoid",
+      "title": "Saved passage maps: all 18not globally affine; subsets remain unresolved",
+      "status": "inconclusive"
+    },
+    {
+      "id": "anchor-site-bombe-rejection",
+      "title": "Synthetic bombe: sound traces and fast checks, weak wrong-crib rejection",
+      "status": "inconclusive"
+    },
+    {
+      "id": "fingerprint-catalogue",
+      "title": "Mixing strength, source sensitivity and action-recovery bottleneck",
+      "status": "inconclusive"
+    }
+  ],
+  "rule": "Scoped novelty against full current ledgers; no external historical-array inputs; no concurrent step164 outputs"
+}
