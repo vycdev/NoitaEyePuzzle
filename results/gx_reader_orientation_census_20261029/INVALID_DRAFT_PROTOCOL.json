@@ -1,0 +1,26 @@
+{
+  "start": "2026-10-29 19:12:32+00:00",
+  "cap_seconds": 10800,
+  "scope": "128 GX study and assignment control packets, 32 paired groups each S0/S1, EN/FI balanced",
+  "delta": "inverse(D_i) composed D_j; pre-emission; return iff Delta(r_j)=r_i",
+  "opportunities": "lags 1..32 after strictly positive first ciphertext mismatch; clip to bodies",
+  "reader": "physical read[pi[plaintext]] and context uses pi",
+  "uniform": "F/83 same reader, (83-F)/(83*82) different",
+  "bank": "independent product empirical post-opening full-body reader distributions",
+  "residual": "indicator minus uniform; bank correction bank minus uniform and coupling indicator minus bank; accounting only",
+  "tests": "per-level paired assignment minus study total residual; exact positive-sign binomial inclusive tail, ties removed, Holm 2 at .01; requires conditional sign exchangeability, assignments not randomized treatments",
+  "fixture": {
+    "permutations": 5912,
+    "exhaustive_sign_n_max": 12,
+    "tied_floor_at_32": 2.3283064365386963e-10,
+    "classes_and_BE3": true,
+    "replicates": 2048,
+    "strong_detection": 1.0,
+    "strong_one_sided_95_lower": 0.9985383094126193,
+    "self_null_rate": 0.0029296875,
+    "capability": true,
+    "fixture_description": "32 paired groups, 64 different-reader opportunities per group; cyclic derangement, strong orientation 25% aligned vs 1/82 uniform, independently randomized; self-null uses two uniform draws. Fixtures are not GX effects."
+  },
+  "prior_exposure": "Published control S2 and uniform medians in request and step239 note; no blindness claim.",
+  "pilot": "Eight groups, 16 packets before freeze; included in main, no tuning."
+}
