@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "research_map_build": {
+    "nodes": 229,
+    "routes": 7,
+    "scoped_exclusions": 67
+  },
+  "research_map_tests": {
+    "passed": 11,
+    "failed": 0
+  },
+  "oracles": "PASS8/8 exact",
+  "validation": "PASS",
+  "contribution_tables_sum_to_b": true,
+  "protocol_and_historical_pins_unchanged": true,
+  "AGENTS_unchanged": true,
+  "folded_pending_rows": 17,
+  "owned_code": [
+    {
+      "path": "scripts/b_decomposition_20261029.py",
+      "bytes": 22469,
+      "sha256": "60ebd8b3003bc15e5cd9acb8c9b2f5e126a234f204d1c2d668f05350dc1ea12a"
+    },
+    {
+      "path": "scripts/b_decomposition_20261029.cjs",
+      "bytes": 5146,
+      "sha256": "c36c7273fa3b5173833e4cf2a695cea56652b7e5956e300befdb16ba0b52c98f"
+    },
+    {
+      "path": "scripts/b_decomposition_fix_allocation_20261029.py",
+      "bytes": 3070,
+      "sha256": "fea9171343f602b48fb4dbcfce557fe5f8e8f2cec8806ca99107763be5705d97"
+    },
+    {
+      "path": "scripts/b_decomposition_delivery_20261029.py",
+      "bytes": 21912,
+      "sha256": "a36947a5e3774168273af0a44900f8838a5e37e32bb5b3e1a523e22ffb493952"
+    }
+  ],
+  "artifact_budget": {
+    "status": "PASS",
+    "command": "/Users/vycdev/eyeloop/venv/bin/python -B scripts/check_artifact_budget.py",
+    "staged_results_files": 18,
+    "new_results_bytes_at_check": 79741,
+    "largest_results_bytes": 19278
+  },
+  "git_diff_check": "PASS"
+}

@@ -1,0 +1,97 @@
+{
+  "status": "CORRECTED_BEFORE_EYE",
+  "reason": "Original generate used prefix of balanced256 for128 S01; protocol requires balanced(base,n) separately for each law.",
+  "original_counts": {
+    "m8": {
+      "n": 256,
+      "en": 128,
+      "fi": 128
+    },
+    "full": {
+      "n": 256,
+      "en": 128,
+      "fi": 128
+    },
+    "S01": {
+      "n": 128,
+      "en": 42,
+      "fi": 86
+    }
+  },
+  "excluded_trial_ids": [
+    93100094,
+    93100098,
+    93100099,
+    93100100,
+    93100101,
+    93100102,
+    93100103,
+    93100107,
+    93100108,
+    93100109,
+    93100110,
+    93100111,
+    93100112,
+    93100116,
+    93100117,
+    93100118,
+    93100119,
+    93100120,
+    93100121,
+    93100125,
+    93100126,
+    93100127
+  ],
+  "completed_trial_ids": [
+    93100131,
+    93100132,
+    93100133,
+    93100140,
+    93100141,
+    93100142,
+    93100149,
+    93100150,
+    93100151,
+    93100158,
+    93100159,
+    93100160,
+    93100167,
+    93100168,
+    93100169,
+    93100176,
+    93100177,
+    93100178,
+    93100185,
+    93100186,
+    93100187,
+    93100194
+  ],
+  "excluded_packets": 22,
+  "new_packets": 22,
+  "selection": "Only deterministic frozen balanced(main_base,128) trial membership; no score-based selection, new source law, key prior, component, gate or retuning.",
+  "preservation": [
+    {
+      "path": "results/b_decomposition_20261029/generated/main_prefix_misallocation_packets.jsonl",
+      "bytes": 2252894,
+      "sha256": "e847c004b72e9b371899338b2dff9624f6fa6b58bbb53632b229a43f8651d56c"
+    },
+    {
+      "path": "results/b_decomposition_20261029/generated/COHORTS_prefix_misallocation.json",
+      "bytes": 3655,
+      "sha256": "d5ea66e2e6a943ab2f51a976f499dacf2bc63df66ba2562675ca12c1ae79c0b8"
+    }
+  ],
+  "corrected_packet_file": {
+    "path": "results/b_decomposition_20261029/generated/main_packets.jsonl",
+    "bytes": 2252820,
+    "sha256": "2d322173ec78975fa000018b6df8f5c864f52bd8346c17607bad1e6e62466b7d"
+  },
+  "m8_full_unchanged": true,
+  "original_script_unchanged": true,
+  "Eye_reads_before_correction": 0,
+  "driver": {
+    "path": "scripts/b_decomposition_fix_allocation_20261029.py",
+    "bytes": 3070,
+    "sha256": "fea9171343f602b48fb4dbcfce557fe5f8e8f2cec8806ca99107763be5705d97"
+  }
+}

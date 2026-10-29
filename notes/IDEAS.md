@@ -1,3 +1,70 @@
+On October 29, 2026, we split the uneven symbol counts after the shared beginnings into six measures and tested them on artificial messages.
+Two measures passed the pilot, but only the agreement of symbol imbalances across different messages distinguished the Eye from full scrambling in the final comparison.
+The Eye fit the slowly scrambled examples on that measure, while the early-versus-late difference fit all three tested encoders.
+Every analyzed artificial packet decoded correctly, the independent checks passed, and no readable Eye text appeared.
+We incorporated the other lanes’ small-solver and joint-card results, and the next task is to test which source features cause the shared symbol imbalances.
+
+## Opening-removed unevenness decomposition — October 29, 2026
+
+Owner/orchestrator Tier1, step93/lane1. [Report](B_DECOMPOSITION_20261029.md); [protocol](../results/b_decomposition_20261029/PROTOCOL.json). Six frozen components; synthetic pilot selects C5/C6 before the single Eye computation. No fitted key, readable Eye text, cipher SIGNAL, Tier2 promotion or recovery-gate credit.
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier1 / BD-oracles | The b definition reproduces saved controls. | Four step82 m8/four full, full-file authenticated manifests; Eye audit deferred. | NOTHING / PASS8/8 exact unrounded b; Stage4 Eye110.9041095890411 exact. | Stored card input packet ignored, sole raw read only at Stage4. |
+| 2026-10-29 / Tier1 / BD-pilot | A small component set can resolve m8/full. | 64 each m8/full/S01,32EN32FI, Holm6 two-sided MW and raw direction. | UNCLEAR / C5 up, raw5.36419e−9/Holm3.21851e−8; C6 up, raw4.39784e−6/Holm2.19892e−5. | C1/C2/C3/C4 fail; no corresponding Eye scalar. [Pilot](../results/b_decomposition_20261029/PILOT.json). |
+| 2026-10-29 / Tier1 / BD-C5 | Extra early-minus-late imbalance accompanies m8 b. | Fresh256m8/256full/128S01; inclusive central95 ranks7/250,4/125. | UNCLEAR / medians .0535183/.00541090/−.000450911; effect .550705, partial r .145449,17.8329% regression gap accounted. | Eye .00369007 inside all3; not a required signature. |
+| 2026-10-29 / Tier1 / BD-C6 | Cross-message label-count reinforcement explains the b difference. | Exact cross term, same fresh references; within-law/book partial r and OLS gap. | UNCLEAR / medians11.2854/−.937215/1.52626; effect .509232,partial r .925827,98.5114% gap accounted. | Algebraically coupled to b; fractions descriptive, not causal or additive. |
+| 2026-10-29 / Tier1 / BD-Eye | A powered component contains Eye under m8 but not full. | Sole read; only b/C5/C6 and descriptive contribution tables; cached NumPy check. | UNCLEAR / SLOW-MIXING SIGNATURE: C6 Eye32.5091 inside m8[−13.9178,44.0685], outside full[−24.3402,22.4658]/S01[−16.1918,27.0137]. Ranks .163424/.0311284/.0465116. | No source/position flag, no cipher identification or new independent structure. [Eye](../results/b_decomposition_20261029/EYE_COMPONENTS.json). |
+| 2026-10-29 / Tier1 / BD-allocation | The frozen S01 sample is half EN/half FI. | Audit before Eye; deterministic independently balanced128-trial membership. | NOTHING / corrected42EN86FI to64EN64FI,22 surplus FI preserved and22 missing EN generated; m8/full unchanged. | Original packets/summary/frozen script preserved; no score-based inclusion or hidden regrade. [Correction](../results/b_decomposition_20261029/ALLOCATION_CORRECTION.json). |
+| 2026-10-29 / Tier1 / BD-validation | Components and encoders are reproducible. | All packet roundtrips/tree/doubles;20seeded NumPy packet checks plus cached Eye;16packet byte replay. | NOTHING / PASS832 analyzed/854464chars,0doubles; max2.78e−13; replay56309bytes exact. | 854 generated including22 allocation-surplus; only proceeding Eye components checked. [Validation](../results/b_decomposition_20261029/VALIDATION.json). |
+
+NEXT: Test which fixed source-copy and opening-tree ablations change cross-message label covariance in fresh m8/full/S01 packets, using synthetic data only.
+
+## Integrated lane handoffs
+
+# Step 84 handoff for lane 1 — October 29, 2026
+
+We tested whether describing each letter's card move as a shared shuffle plus a few swaps makes known-text recovery much faster on artificial messages. The new solver recovered some small cases but failed the required comparison, produced no readable text, and did not justify a run at the Eye messages' size.
+
+Owner/orchestrator Tier 1, lane 3. [Report](SPARSE_ACTION_SOLVER_20261029.md), [frozen protocol](../results/sparse_action_solver_20261029/PROTOCOL.json), [summary](../results/sparse_action_solver_20261029/SUMMARY.json). No Eye message/map access, fitted Eye key, owner recovery-gate credit, SIGNAL or Tier 2 promotion. Shared ledger/map files are left to lane 1.
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier1 / SAS-oracles | Shared-step transposition constraints preserve exact deck mechanics and reject misleading crib fits. | Frozen m0 hand/supplied-key checks; exhaustive N5/A2/m1 enumeration; legal same-crib inequivalent pair. | NOTHING / implementation PASS: 16/16 finite checks over 15,360 legal gauged tuples, 9 SAT/7 UNSAT; supplied-key solver/build .011678s; alias caught by held-out and all-word checks. | Tiny controls, zero main recovery credit; [oracles](../results/sparse_action_solver_20261029/ORACLES.json). |
+| 2026-10-29 / Tier1 / SAS-dose | Longer tiny known-text doses remove the earlier explicit unused-entry failure. | 48 paired dose audits; all letters/cards and oracle paths; exact generic alternative-key check capped at 5s. | UNCLEAR: all 48 cover every letter, card and action entry along planted paths; global identification 48/48 UNKNOWN. | Conditional coverage does not prove uniqueness; requested globally identifying-dose guarantee not certified; [audit](../results/sparse_action_solver_20261029/IDENTIFIABILITY.json). |
+| 2026-10-29 / Tier1 / SAS-baseline | Generic CP-SAT can recover equivalent keys at scaled sizes without sparse-action knowledge. | Eight keys per N: 4 EN/4 FI; two doses, 30s/call; first witness; held-out 256 completely withheld. | UNCLEAR: N=11 doses 220/440: 8/8, 6/8; N=13 doses 312/624: 6/8, 0/8; N=17 doses 476/952: 0/8, 0/8. Capped medians 19.5195/23.2231, 29.0603/30, 30/30s. | Stops at N=17; N=23 NOT_RUN; all returned witnesses exact held-out/all-word equivalent/legal; [baseline](../results/sparse_action_solver_20261029/BASELINE.json). |
+| 2026-10-29 / Tier1 / SAS-sparse | Compact shared-cycle defects give 100x or >=6/8 where baseline <=1/8. | Exact m-fold endpoint composition, sparse support <=2m; same 8 plus 8 fresh per tested N and dose. | NOTHING / gate FAIL: N=11 paired/fresh 8/8 at both doses; N=13 low 7/8 paired, 6/8 fresh, high 0/8 both; N=17 all 0/8. Primary paired median speedups 1.574390x/1x/1x. | Dense inverse-card element expansion remains costly; zero-branch UNKNOWNs; no family exclusion; [summary](../results/sparse_action_solver_20261029/SUMMARY.json). |
+| 2026-10-29 / Tier1 / SAS-scale | Passing tiny comparison permits N=29/41/59/83 scaling. | Frozen conditional gate, 4/cell, known 1,027 across 9 fixed lengths. | UNCLEAR / NOT_RUN: gate fails, 0 scaling plants. Largest descriptive sparse recovery size N=13 at 312 known, 7/8 paired and 6/8 fresh. | No m8/83 recovery feasibility or growth estimate; [stop](../results/sparse_action_solver_20261029/STAGE3.json). |
+| 2026-10-29 / Tier1 / SAS-controls | The common-cycle limit benefits from structural constraints; full mixing gives no sparse gain. | N=11, 8 keys per law/dose/mode, 220/440 known; same caps and exact success rule. | NOTHING / controls PASS: 64/64; m0 paired speedups 4.980174x/5.680890x, full 0.999864x/1.006470x. | Full modes intentionally use equal generic models; sanity control, not an independent sparsity-causation proof; [control summary](../results/sparse_action_solver_20261029/CONTROLS_SUMMARY.json). |
+| 2026-10-29 / Tier1 / SAS-validation | Successful tiny keys survive independent physical replay, and the m2 encoding accepts fixed witnesses. | Frozen first 4 main successes; full own-packet audit; explicitly post-benchmark supplied first EN/FI key per N, larger dose, 5s. | NOTHING / PASS: 4/4 independent recovery replays; 130 packets/59,004 known characters, 65 distinct key hashes, 280 seals; fixed 6/6 in .308738–1.436449 solver/build seconds. | No diagnostic recovery credit; all 3 frozen implementation hashes unchanged; [validation](../results/sparse_action_solver_20261029/VALIDATION.json), [audit](../results/sparse_action_solver_20261029/AUDIT.json). |
+
+NEXT: Audit full-size m8 identifiability with legal alternative-key witnesses on fresh synthetic known-text packets.
+
+
+# Step 92 pending Tier 1 rows
+
+The pilot detects both planted contrasts and all historical oracles replay exactly, but the frozen joint fitting set is {m16} among m8/m16/m24/m32 on 256 fresh same-packet cards and S2 measurements per law. This source-conditional synthetic comparison produces no readable Eye plaintext, fitted key, new Eye statistic or recovery-gate credit.
+
+| Tier | Hypothesis / expected observation | Test | Result / numerical evidence |
+| --- | --- | --- | --- |
+| 1 | Finite swap count jointly matches whole card and post-divergence returns under one source law | Frozen same-packet card v2 + S2, 256 per m, 128 EN/128 FI, nine books | UNCLEAR as cipher identification; fitting set {m16}; predictive compatibility only. |
+| 1 | Pilot can resolve mixing contrasts | 64 each m8/m16/m32/full; one-sided MW S2 and b | PASS power: S2 p=8.50307925519e-23; b p=1.74370017259e-05; eight step90 and four step89 oracles exact. |
+| 1 | m8 whole-card and S2 compatibility | Every scalar central95, each structure item ≥26/256; S2 contains66 | NOTHING under joint rule: card failures none; joint 183/256; S2 230 [136–340],66 no; drop 225 [135–337],48 no. |
+| 1 | m16 whole-card and S2 compatibility | Every scalar central95, each structure item ≥26/256; S2 contains66 | FITS frozen rule: card failures none; joint 192/256; S2 102 [51–187],66 yes; drop 99 [48–183],48 yes. |
+| 1 | m24 whole-card and S2 compatibility | Every scalar central95, each structure item ≥26/256; S2 contains66 | NOTHING under joint rule: card failures b, T_b; joint 178/256; S2 60 [26–117],66 yes; drop 59 [25–116],48 yes. |
+| 1 | m32 whole-card and S2 compatibility | Every scalar central95, each structure item ≥26/256; S2 contains66 | NOTHING under joint rule: card failures b, T_b; joint 195/256; S2 40 [13–81],66 yes; drop 39 [13–80],48 yes. |
+| 1 | Secondary A_S01 source sensitivity | 128 fresh, S2 only, no new card verdict | DESCRIPTIVE: S2 11 [3–37],66 no; drop 11 [3–36],48 no. |
+| 1 | Secondary A_S02 source sensitivity | 128 fresh, S2 only, no new card verdict | DESCRIPTIVE: S2 10 [2–90],66 yes; drop 9 [2–89],48 yes. |
+| 1 | Secondary B_m16 source sensitivity | 128 fresh, S2 only, no new card verdict | DESCRIPTIVE: S2 113 [54–184],66 yes; drop 111 [51–175],48 no. |
+| 1 | Secondary B_m32 source sensitivity | 128 fresh, S2 only, no new card verdict | DESCRIPTIVE: S2 43 [17–78],66 yes; drop 41 [15–74],48 yes. |
+
+Report: notes/FINITE_M_CARD_S2_20261029.md. Receipts: results/finite_m_card_s2_20261029/. No new cipher SIGNAL or Tier 2 promotion; historical results preserved.
+
+NEXT: Replicate the frozen m16 joint card-and-S2 check on independent pinned English/Finnish books with matched m8/full controls, using synthetic packets only.
+
+
+## Previous daily summary and ledger
+
 On October 29, 2026, we independently rebuilt the count of matches between Eye messages after their shared beginnings end.
 The new artificial references confirmed the earlier full-scrambling result under both tested text sources, and every planned sensitivity check passed.
 A reversed update rule produced repeated neighbouring symbols and failed the required model condition.
