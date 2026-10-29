@@ -1,0 +1,94 @@
+{
+  "utc": "2026-10-29T18:20:06.064310+00:00",
+  "namespace": 237000000,
+  "pilot_trials": [
+    237900000,
+    237900001,
+    237900002,
+    237900003
+  ],
+  "main_trials": [
+    237000000,
+    237000001,
+    237000002,
+    237000003,
+    237000004,
+    237000005,
+    237000006,
+    237000007,
+    237000008,
+    237000009,
+    237000010,
+    237000011,
+    237000012,
+    237000013,
+    237000014,
+    237000015,
+    237000016,
+    237000017,
+    237000018,
+    237000019,
+    237000020,
+    237000021,
+    237000022,
+    237000023,
+    237000024,
+    237000025,
+    237000026,
+    237000027,
+    237000028,
+    237000029,
+    237000030,
+    237000031
+  ],
+  "pilot_72": "PASS",
+  "original_replay_36": "PASS",
+  "source_replay_32": "PASS",
+  "forecast_seconds": {
+    "pilot_audit": 124.36,
+    "main_audit_3x_allowance": 2984.64,
+    "direct_validation_allowance": 1200,
+    "delivery_reserved": 1200
+  },
+  "quotas": [
+    0,
+    103,
+    205,
+    308,
+    411,
+    514
+  ],
+  "gate": "TC >=13/16 within 7/100 at each of .2,.3,.4",
+  "source_selection": "original step224 selection; first16 train last16 test",
+  "direct_preselection": {
+    "groups": [
+      16,
+      17
+    ],
+    "copy_levels": [
+      0,
+      5
+    ],
+    "mechanisms": [
+      "TC",
+      "O3",
+      "Q4"
+    ]
+  },
+  "files": {
+    "producer237.cjs": "9060eb1e784a143874f6a26f7ff4d955585d417832a7bec5dc6d524711a75bdd",
+    "selector.py": "cc7898666513b3f4bb746e10772dbfbdcb55b3095b2e1cafec13b405e615f20c",
+    "estimator.py": "0e2aaaf3390fd1b087ad6a21cb6ff114d11fb5574f2ed3bb2cbf23e37645d609",
+    "audit.py": "06480d3541f95a6a7f77813e6c67cc5387d9cf4425d74aacd859f3258529d76e",
+    "direct.py": "4f1ce615a15703b03adf675ef914053e720172a05ada2321528279be4dc52efd",
+    "direct_check.py": "060cc02abd20d5a4a76f6965f91172e6739d866f8c15fe78be836232250a10e6",
+    "verify_fit.py": "b24e28d404d768c748b75284ab7f8aafd1891a9230c347a92b67f7add826f3ba",
+    "branches.py": "e232834a7ae8c2078f6751267d2117fd0cf5592ac3a1b37d60ed23d3a6dfcac2",
+    "rehearse.py": "201ace4b537ba8dcc84dc741a1ebe8616c4ca31b6a9805f803e34b745e55addc",
+    "faults.py": "3e4977a7d6f42207e20f4420a3e3824eb8975253266918e0350ca85ca4e8bff3",
+    "SELECTION.json": "951718a2a5e853813f3074516e35ed3635b7585ebf714ae46c1b4292a206525b",
+    "ACCESS.json": "3ce98882f9f474d07916ca32cd97f154534136f0dee20bd475584488627abd50"
+  },
+  "eye_calculation": "NOT_AUTHORIZED",
+  "no_fresh_main_before_freeze": true
+}
