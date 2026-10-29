@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "all_runtime_and_source_reads_prefreeze_pinned": true,
+  "audits": [
+    {
+      "file": "confirm_packets.jsonl.IO.json",
+      "runtime_reads": 43,
+      "all_prefreeze_pinned": true
+    },
+    {
+      "file": "pilot_packets.jsonl.IO.json",
+      "runtime_reads": 43,
+      "all_prefreeze_pinned": true
+    },
+    {
+      "file": "replay_packets.jsonl.IO.json",
+      "runtime_reads": 43,
+      "all_prefreeze_pinned": true
+    },
+    {
+      "file": "saved_replays.jsonl.IO.json",
+      "runtime_reads": 43,
+      "all_prefreeze_pinned": true
+    },
+    {
+      "file": "saved_v2_replays.jsonl.IO.json",
+      "runtime_reads": 43,
+      "all_prefreeze_pinned": true
+    },
+    {
+      "file": "screen_packets.jsonl.IO.json",
+      "runtime_reads": 43,
+      "all_prefreeze_pinned": true
+    }
+  ],
+  "python_runtime": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]",
+  "node_version": "v24.21.0",
+  "priority": "nice+10 attempted for each worker; sandbox EPERM, inherited priority unverified; no escalation",
+  "read_scope": "Exact pinned historical implementation, saved synthetic packets, published card constants and nine public books; no Eye arrays/hash, private fixture, step155, scratch traversal, game data or external sources",
+  "precheck_adapter": "First saved-only harness omitted the TB3 stage metadata field. All shared fields, including ciphertext/source/key, were identical. Added the original stage field and replayed all24 before protocol or fresh draws; first attempt retained under generated. No scientific output mismatch or historical code change."
+}
