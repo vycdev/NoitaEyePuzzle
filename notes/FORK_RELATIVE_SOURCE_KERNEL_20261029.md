@@ -131,4 +131,6 @@ Clean regeneration reproduces all model coefficients, opportunity streams, packe
 
 Lane1 integrated **8 pending handoffs /12 new rows**, preserving original limitations and unsuccessful or incomplete stages, including the SG4 NONE decision and unfinished long-return preparation. Full text and content hashes remain in [LEDGER_FOLD](../results/fork_relative_source_kernel_20261029/LEDGER_FOLD.json). No new Completed section is added to AGENTS.md.
 
+Publication rebase preserved a newer step247 handoff rather than deleting it, then folded8 arriving handoffs /13 additional rows. Total:16 handoff versions from15 steps /25 new rows. The later247 record completes256 physical packets and reports zero multiple-offset floor hits; it supersedes its earlier preparation-only handoff, which remains historical in the first receipt. The other arriving limitations and incomplete stages are preserved unchanged. [Arrival receipt](../results/fork_relative_source_kernel_20261029/POST_REBASE_FOLD.json). Git integration transported concurrent commits without analyzing step256 outputs.
+
 NEXT: Validate a source-only return kernel that accounts for reader-letter orientation and ordered fork history on untouched source/key groups before attempting source inversion.

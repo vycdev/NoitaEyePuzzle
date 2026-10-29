@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "snapshot_head": "a16e5fe50ab417b41a49ae320b07ef26fa8b6184",
+  "entries": [
+    {
+      "step": 197,
+      "path": "notes/pending/step197_IDEAS_ROWS.md",
+      "sha256": "23fb3b15850468fee369d652e7902b5b1282b34d1e5aec4af6c97cd42ba8f38c",
+      "bytes": 2149,
+      "research_rows": 3,
+      "new_rows": 3,
+      "integrated_text": "### Step197 Tier 1 handoff \u2014 lane 5\n\n| Step | Question / frozen scope | Result | Status | Evidence |\n|---|---|---|---|---|\n|197.1|Full equality partitions versus return masks under actual reduced TC source/key prior; N=5* boundary extension, N=7/9/11, length scales1/2/4|Original-scale deterministic full information: N=5* 63.376\u201387.330 bits; N=7 50.804\u201386.473 bits; N=9 31.209\u201386.689 bits; N=11 46.465\u2013125.693 bits; exact N=7 prefix Q/M1.034194930/.276120107 bits|UNCLEAR for N=11 recovery; no cipher SIGNAL|[Report](FULL_PARTITION_SCALING_20261029.md), [scaling](../results/full_partition_scaling_20261029/SCALING.json)|\n|197.2|Complete N=5*/N=7 full-source posteriors;576 fresh packets, all legal key/source masses summed; equivalence-certified98% balls|Both concentration and far-equivalent ambiguity certified; posterior tables give prior-average CI and packet-level verdicts; no matched nulls or owner-gate credit|UNCLEAR for transfer to N=9/11 or Eyes|[Posterior summary](../results/full_partition_scaling_20261029/POSTERIOR_SUMMARY.json), [witnesses](../results/full_partition_scaling_20261029/POSTERIOR_WITNESSES.json)|\n|197.3|Exact first-return marginal under TC prior via one-/two-marked-reader kernels; no ciphertext input|All small-N kernels and N=5*/N=7 mask joint cells match exact enumeration; synthetic N=83 local information 0.058341737 bits; tiny-N key-support fit underestimates83 ceiling by factor 3.731|Information result only; no cipher SIGNAL or Eye claim|[Exact mask channel](../results/full_partition_scaling_20261029/MASK_PREFIX_EXACT.json), [marked-reader checks](../results/full_partition_scaling_20261029/WALK_MARGINALS.json)|\n\nFull partitions retain substantial source information, and exact small-model posteriors show that some ciphertexts concentrate while others leave distant plaintext alternatives.\nN=11's 98% attainability and global minimum length remain unresolved; no readable text or Eye result appeared, and the fixed-N entropy-rate law does not establish recovery.\n\nNEXT: Compute the exact N=11 prefix partition channel from joint reader trajectories, validating it against N=7.",
+      "source_commit": "4bfa8fff988a4fac00216f1fd197d48484e744ca"
+    },
+    {
+      "step": 231,
+      "path": "notes/pending/step231_IDEAS_ROWS.md",
+      "sha256": "f4c24292fde90463a72d177e7b9974fcef055f1305162592293828da01a8ff7a",
+      "bytes": 748,
+      "research_rows": 2,
+      "new_rows": 2,
+      "integrated_text": "### Step 231 pending Tier 1 rows\n\n| Tier | Finding | Evidence |\n|---|---|---|\n| 1 | Saved-cohort 128-packet v3/v5 bootstrap stability, descriptive only | 124 O3 0/4096 v3 and 0/4096 v5; 148 Q4 0/4096 v3 and 0/4096 v5; 166 TB3 3230/4096 v3 and 1304/4096 v5; 141 TB3 3943/4096 v3 and 2487/4096 v5; 121 TB3 3881/4096 v3 and 1347/4096 v5; 121 TB6 1815/4096 v3 and 683/4096 v5. |\n| 1 | Verification and sequencing | 73,728 verdicts and 576 endpoint recounts pass; forward audit was completed after the pilot and initial uninspected main start. |\n\nAcross the six saved populations, v5 was less stable than v3, with early/flat and S2 containments often responsible. These are conditional resampling results, not fresh-book probabilities or a cipher signal.",
+      "source_commit": "54137e233bc43c2eb8698b22075d3e6ef0d1f220"
+    },
+    {
+      "step": 247,
+      "path": "notes/pending/step247_IDEAS_ROWS.md",
+      "sha256": "faac724b200d4020cfdd8ff72b3014d09647b51bf4b3d93be100b375b264dd67",
+      "bytes": 1031,
+      "research_rows": 1,
+      "new_rows": 1,
+      "integrated_text": "| Date / tier | Idea | Result | Interpretation |\n|---|---|---|---|\n| 2026-10-29 / Tier 1 | Fresh engineered-source long-return replication | COMPLETE: 256 paired synthetic packets; Q4 original any-13 was 32/32 single-fork and 1/32 two-substitution, versus TB3 0/32 in each. All eight cells had zero full masks and zero max-offset floor hits; all 256 physically replayed and independent audits passed. | Descriptive source-conditioned replication, not an Eye fit or family exclusion. Every cell fails the multiple-offset floor; source/book reuse and informed producer-code exposure limit independence. [Report](ENGINEERED_SOURCE_COMPLETE_REPLICATION_20261029.md). |\n\nFresh synthetic keys reproduced frequent single-fork Q4 returns, but none of the eight law and assignment groups reproduced the required multiple-offset structure or full mask. All 256 packets and their passage maps were independently checked, and a clean regeneration matched the sealed output; the supplied source books and prior exposed code limit the claim.",
+      "source_commit": "e42d0d59efe1d090a2618a8c50153227d45e9ccc"
+    },
+    {
+      "step": 249,
+      "path": "notes/pending/step249_IDEAS_ROWS.md",
+      "sha256": "222e0f7557c7bc05cf03bcd036ef5a6b32e5eb974c6e1d79d50e3eaa03d34c92",
+      "bytes": 762,
+      "research_rows": 1,
+      "new_rows": 1,
+      "integrated_text": "BC4 and LR4 were measured on 32 fresh balanced synthetic groups with paired TB3 references and assignment controls. A post-seal audit found that the requested 32 distinct pre-draw measurement fixtures contained only 25 distinct patterns, so the descriptive census has an unmet protocol condition.\n\n| Tier | Idea / test | Result |\n|---|---|---|\n| 1 | BC4 and LR4 fresh physical census | PROTOCOL-LIMITED: 32 balanced groups, 192 packets, 32 paired original contrasts per arm; pooled E8 medians .4531/.4400, original physical/raw E8 variance ratios .4051/.4161; 25 rather than 32 distinct pre-draw fixtures. Supplemental distinct checks pass after seal and cannot repair the ordering. [Report](BC4_LR4_PHYSICAL_CENSUS_20261029.md); no Eye fit or gate credit. |",
+      "source_commit": "3218907ce9c8bced8cb1d883abf39d05c55c979a"
+    },
+    {
+      "step": 253,
+      "path": "notes/pending/step253_IDEAS_ROWS.md",
+      "sha256": "dc42887c3f02afd0b5f78333e7d537c07d0ca08a45164119e903a86ac11d3bb3",
+      "bytes": 2230,
+      "research_rows": 4,
+      "new_rows": 4,
+      "integrated_text": "### Step 253 \u2014 Tier 1 handoff\n\nAcross 3,200 canonical synthetic rows and 256 completed fresh-TB3 V2 rows, all 3,456 within-cohort source/key units are singleton while the documented cross-cohort reuse remains explicit. The frozen language-stratified book-exchangeability study finds no Holm40 rejection at familywise .01, despite passing strong-effect count-level capability; sparse onset non-rejection does not establish homogeneity or a causal book effect.\n\n| Tier | Idea/test | Result | Evidence and limit |\n| --- | --- | --- | --- |\n| 1 | Authenticate book/source/key units for the 19 canonical cohorts plus completed 234 V2 TB3 | COMPLETE: 3,456 rows/units, 20 cohorts; 256 shared-key, 512 shared-plaintext and 256 shared-baseline groups preserved across cohorts | [Report](ONSET_BOOK_HETEROGENEITY_20261029.md); exact 32-file closure; no guessed trial-modulo book labels or pooled reused arms |\n| 1 | Rehearse exact conditional book-heterogeneity instruments and power | PASS: 79 small exhaustive cases, ten exporter routes; .60 versus .01 gives 512/512 per design, lower95=.994166; .35 gives 511/512 and 510/512; .20 only 393/512 and 370/512 | Count-level Bernoulli instrument, 512 replicates/cell; cutoff .00025; matched controls 0/4,096; not physical source power |\n| 1 | Two omnibus saved corner/onset book tests per cohort, conditional on language and margins | NO DETECTED HETEROGENEITY: 0/40 Holm rejections at .01; minimum adjusted p=.1831014; 234 corner/onset adjusted p=1/1 | 26 exact tails; 14 MC tails at 131,071 draws, floor 1/131072; complete 360-cell table and descriptive within-language leave-one-book-out rates; nonsignificant sparse onset is not homogeneity |\n| 1 | Independent recount and sealed-table regeneration | PASS: 360 margins, 40 statistics/Holm decisions, all 26 exact tails and 72 production-permutation samples; byte-identical clean summaries | No post-freeze discrepancy; upstream 172/234 qualifications and T0 schema exposure retained; no Eye access, family weights, causal or recovery claim |\n\nNEXT: Develop a conditional sparse-onset power design for moderate book differences using the frozen book margins and count-level instruments only, without new physical cohorts or Eye access.",
+      "source_commit": "d7e62909daebc5ed64898947a983f30791fc267e"
+    },
+    {
+      "step": 257,
+      "path": "notes/pending/step257_IDEAS_ROWS.md",
+      "sha256": "20e93dc422b047c539ccfff096c4065140b49a57bcbf22417c5c895d664d7534",
+      "bytes": 773,
+      "research_rows": 0,
+      "new_rows": 0,
+      "integrated_text": "### Step 257 handoff \u2014 incomplete preparation\n\nTier 1 | TB3 onset/structure association | INCOMPLETE: the completed replacement cohort's sealed files and 256 distinct recorded source/key units were authenticated; eight fixed packets pass independent exact scalar and return recounts. No association, structure-retention result or study p-values were produced because the full production validation and power gate remain unfinished.\n\nThe completed cohort has 128 English and 128 Finnish TB3 records, and its eight fixed development packets agree with cached exact b, C6, return and onset values. This preparation does not answer whether rare onset packets retain structure; the independent structure checks, production controls and power pilot must precede a frozen census.",
+      "source_commit": "c9ecaee717cbfa92d9ddbe3055e57a64ac912ecc"
+    },
+    {
+      "step": 258,
+      "path": "notes/pending/step258_IDEAS_ROWS.md",
+      "sha256": "dbd0def4814afc1845007d8d1475ec3dbd60922d3187256a76c0c8cec3911e45",
+      "bytes": 564,
+      "research_rows": 1,
+      "new_rows": 1,
+      "integrated_text": "| Tier | Idea | Status | Evidence |\n|---|---|---|---|\n| 1 | Prospective AC3/DC3 atlas replication | INCOMPLETE; no fresh census | 32 distinct saved-packet perturbations and two hand traces pass; complete pre-draw production gate remains unfinished. See notes/CONTEXT_ATLAS_PROSPECTIVE_REPLICATION_20261029.md. |\n\nThe prospective replication did not reach its fresh cohort, so it gives no new evidence about atlas effects. The completed preparation checks are retained, including the documented authentication mismatch caused by 225's post-seal verifier amendment.",
+      "source_commit": "55b252b5618010894fecd593c68a418ba3da0560"
+    },
+    {
+      "step": 259,
+      "path": "notes/pending/step259_IDEAS_ROWS.md",
+      "sha256": "9ab325299107d6aad12ad043821012b7ff6efd72724cf7f9caeb5e8918b29e42",
+      "bytes": 563,
+      "research_rows": 1,
+      "new_rows": 1,
+      "integrated_text": "| Tier | Idea / test | Result | Evidence |\n| --- | --- | --- | --- |\n| 1 | Exact CP-SAT cycle3 supplied-reader known-text search on small uniform toy decks | 4/4 legal witnesses, matching planted decks/actions; N12 0.690/0.967s and N20 39.584/31.058s; independent physical and decoding checks pass. | notes/CYCLE3_SMALL_R1_CPSAT_SCREEN_20261029.md |\n\nA new exact solver recovered all four small synthetic keys when readers, shuffle, and known text were supplied. This feasibility screen does not establish performance on 83-card inputs or solve the Eye messages.",
+      "source_commit": "bc2073828046f8a83494b519be2eb5ec80ebaaa8"
+    }
+  ],
+  "new_rows": 13,
+  "excluded": [],
+  "ledger_before_sha256": "3c8cc2c30441ce90f108e0d71cb56b01417353a7ff1d70a67bf36ff35c1f295a",
+  "ledger_after_sha256": "2e27cac6f27a95faf3c20c605755eaaea16fe6983543777c84071b7262e0932f"
+}

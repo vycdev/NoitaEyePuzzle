@@ -1,5 +1,0 @@
-| Date / tier | Idea | Result | Interpretation |
-|---|---|---|---|
-| 2026-10-29 / Tier 1 | Fresh engineered-source long-return replication | COMPLETE: 256 paired synthetic packets; Q4 original any-13 was 32/32 single-fork and 1/32 two-substitution, versus TB3 0/32 in each. All eight cells had zero full masks and zero max-offset floor hits; all 256 physically replayed and independent audits passed. | Descriptive source-conditioned replication, not an Eye fit or family exclusion. Every cell fails the multiple-offset floor; source/book reuse and informed producer-code exposure limit independence. [Report](../ENGINEERED_SOURCE_COMPLETE_REPLICATION_20261029.md). |
-
-Fresh synthetic keys reproduced frequent single-fork Q4 returns, but none of the eight law and assignment groups reproduced the required multiple-offset structure or full mask. All 256 packets and their passage maps were independently checked, and a clean regeneration matched the sealed output; the supplied source books and prior exposed code limit the claim.
