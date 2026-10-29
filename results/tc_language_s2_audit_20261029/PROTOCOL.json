@@ -1,0 +1,112 @@
+{
+  "code_sha256": "2298ae68cc049bc5b8fe3c69026f0e34503c338187b05c1972cce0f157f600a3",
+  "cohorts": [
+    [
+      "109-L2",
+      0,
+      2,
+      109200000
+    ],
+    [
+      "109-L3",
+      0,
+      3,
+      109200000
+    ],
+    [
+      "113-L3",
+      1,
+      3,
+      113200000
+    ],
+    [
+      "126-L3",
+      2,
+      3,
+      126200000
+    ]
+  ],
+  "counter": "Each unordered pair with first mismatch d>0 and d<min length; inspect positions d+1 through min(d+32,last), inclusive; sum equalities and opportunities. Identical-prefix censored and zero-prefix pairs excluded as historical counter.",
+  "deadline_awake_seconds": 7200,
+  "inputs": [
+    {
+      "bytes": 19683,
+      "path": "results/two_class_deck_20261029/PROTOCOL.json",
+      "sha256": "e303e0345a47f098fc6d99e8db5a1eaf0fae285b08301bd4ab5c53c2bf1926aa"
+    },
+    {
+      "bytes": 4489,
+      "path": "results/two_class_deck_20261029/GENERATED_MANIFEST.json",
+      "sha256": "b6bb39274e80f2ad167b9209b179822f6fb758b57b5add02522299065423d7dc"
+    },
+    {
+      "bytes": 51201,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/two_class_deck_20261029/generated/confirm_jobs.json",
+      "sha256": "917c496253943daabcd31b9853843cd78610a802e311a6ce539bb506411f25a9"
+    },
+    {
+      "bytes": 17890838,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/two_class_deck_20261029/generated/confirm_packets.jsonl",
+      "sha256": "a393429b6b606fe9c648cbf027a3459a50ccf73d56046f7bcd84ac75878fcb3a"
+    },
+    {
+      "bytes": 434443,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/two_class_deck_20261029/generated/confirm_scores.jsonl",
+      "sha256": "808af71e3646a56f24f98e5236032278770f50ef864b7601150c8ab2ee79f0da"
+    },
+    {
+      "bytes": 1767,
+      "path": "results/two_class_redteam_20261029/PROTOCOL.json",
+      "sha256": "94c2bee13d7514ec0ccda4c3f63a3f1b7b365e8774ad0b13017ecda27b3a9904"
+    },
+    {
+      "bytes": 2094,
+      "path": "results/two_class_redteam_20261029/GENERATED_MANIFEST.json",
+      "sha256": "51fec6cdcd6ba90f3e843f393fa41eb4d52e8155d890c6a4fc3cc3c7114a59a5"
+    },
+    {
+      "bytes": 28672,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane13/results/two_class_redteam_20261029/generated/confirm_jobs.json",
+      "sha256": "2469f7bc130aba34912c0cb93c2ce62af0aa239822bef924a79cea57643df0d3"
+    },
+    {
+      "bytes": 17061060,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane13/results/two_class_redteam_20261029/generated/confirm_packets.jsonl",
+      "sha256": "3674ff4dd34266fb78b3736026e675b965e8e726a5d060f7ed339affb8df7d21"
+    },
+    {
+      "bytes": 316629,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane13/results/two_class_redteam_20261029/generated/confirm_scores.jsonl",
+      "sha256": "344ccb2d6e6ad50514ee7fb2c632b31fdbf1bc01baae1642ace64589d5433ced"
+    },
+    {
+      "bytes": 17017,
+      "path": "results/two_class_sequenced_redteam_20261029/PROTOCOL.json",
+      "sha256": "7f7af5092715004a5ac21e98005821bb69460f57e3671bf4f337da840d195572"
+    },
+    {
+      "bytes": 2269,
+      "path": "results/two_class_sequenced_redteam_20261029/GENERATED_MANIFEST.json",
+      "sha256": "6068cbfd5f820b0be3a306cb3fb40541ad0891bc1a44dd4dbaab3239653a5691"
+    },
+    {
+      "bytes": 28672,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane13/results/two_class_sequenced_redteam_20261029/generated/confirm_jobs.json",
+      "sha256": "cc5f26484f736a16d287884ef0fece083015a51ff6a0027a2bb93911f4a8e18f"
+    },
+    {
+      "bytes": 17150185,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane13/results/two_class_sequenced_redteam_20261029/generated/confirm_packets.jsonl",
+      "sha256": "29ab5a5d2222d8cf4d781431862286e9e65841fdebc46c8e9fe18d3c7a3f7c3a"
+    },
+    {
+      "bytes": 316646,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane13/results/two_class_sequenced_redteam_20261029/generated/confirm_scores.jsonl",
+      "sha256": "4f0878e4f6f11c20d158430ba3b627b9cf40ed592273e8793aeb62e97ef5ff3b"
+    }
+  ],
+  "precheck": "Hand fixtures and first two EN and first two FI in each cohort in saved order; compare every saved row count and opportunity before bulk.",
+  "selection": "Exact balanced trial schedule, two TC cells in 109 and level 3 TC in 113/126; exclude uniform; verify jobs, scores, packet metadata and source book manifest trial modulo 9.",
+  "start_utc": "2026-10-29T14:32:37Z",
+  "summary": "Inclusive ranks ceil(.025n), ceil(.975n); S2=66 containment; no interpolation; independently frequency-count order statistics and classes."
+}
