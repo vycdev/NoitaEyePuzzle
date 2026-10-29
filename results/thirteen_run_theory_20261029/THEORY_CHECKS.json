@@ -1,0 +1,35 @@
+{
+  "checks": {
+    "TS4_framed_guard_transition": 165888,
+    "all_site_uniform_lower": 1296,
+    "iid_pair_mask_upper": 3456,
+    "inclusion_exclusion_patterns": 147456,
+    "q4_four_slot_queue": 2048,
+    "q4_single_fork": 32,
+    "q4_support_growth_bound": 126720,
+    "shared_conjugacy": 20736,
+    "support_counts": 528,
+    "tick_identity": 1327104,
+    "uniform_source_bound": 216,
+    "word_identity": 331776
+  },
+  "failures": 0,
+  "formulas": [
+    "Delta_next=Ua^-1 Delta Ub",
+    "Delta_t=A_t^-1 Delta0 B_t",
+    "Delta0(B_t r_b)=A_t r_a",
+    "inclusion-exclusion permutation count",
+    "C(N-h,k)/C(N,k)",
+    "uniform-source lower bound max(0,1-k/A)^L",
+    "iid-independent source mask upper A^-17",
+    "Q4 fork support3 and four-emission queue"
+  ],
+  "go": true,
+  "max_deck": 7,
+  "q4_single_fork_run13_lower": {
+    "27": 0.21628042194870853,
+    "30": 0.2541865828329001
+  },
+  "reason": "R3 has a fixed-key uniform-shared-source single-fork Q4 lower bound; not an iid natural-language or full-mask probability.",
+  "status": "PASS"
+}
