@@ -1,0 +1,132 @@
+{
+  "task": "Matched-dose ratios",
+  "start_utc": "2026-10-29T01:18:16+00:00",
+  "baseline": "aa52a8d07b004d41443fa121ef5c5259ea709018",
+  "mechanisms": [
+    "pure_rotation",
+    "cycle83_anchor_site",
+    "cycle83_swap1_100",
+    "cycle83_cycle3_50",
+    "nonabelian_letter_permutations",
+    "U4_packet36"
+  ],
+  "structures": {
+    "R1": [
+      0.5,
+      0.6,
+      0.75
+    ],
+    "R2p": [
+      8,
+      9,
+      10,
+      12,
+      14
+    ],
+    "R3": [
+      4,
+      6,
+      8
+    ]
+  },
+  "source": "Unchanged step63 P.source(trial,0), nine pinned books, twelve-percent substitutions; step65 R1 unchanged. Same trial pairs across mechanisms/doses; sampling with replacement, no unseen-book claim.",
+  "planting": "R2p: distinct same-book uniform24..32 phrases on uniform unordered pairs only. R3: one uniform24..40 global motif with independent p=.3 body memberships plus k such pair phrases. Whole plans rejected if any body exceeds length-OPEN-1 or duplicates a phrase;4096 attempts. Accepted law conditioned on fit, including R3 memberships. Random per-body order and uniform stars-and-bars slack. All retained copies/protected content checked; no encryption in packing pilot.",
+  "seeds": {
+    "packing": [
+      6600000,
+      6600199
+    ],
+    "calibration": [
+      6700000,
+      6700023
+    ],
+    "power": [
+      6800000,
+      6800031
+    ],
+    "main": [
+      6900000,
+      6900127
+    ],
+    "controls": [
+      7000000,
+      7000031
+    ],
+    "phrase_master": 202610290118,
+    "R1": "unchanged step65 seed202610290103+500000000+137*trial",
+    "pair_mix": "phrase_master+500000000+137*trial+(R2p:10000000,R3:20000000)",
+    "key": "step63 makeKey(trial+3000000)"
+  },
+  "packing": {
+    "n": 200,
+    "attempt_cap": 4096,
+    "eligible": "fit>=180/200",
+    "gate": "at least two eligible doses in R2p/R3 combined"
+  },
+  "calibration": {
+    "n": 24,
+    "target": 18,
+    "range": [
+      12,
+      26
+    ],
+    "rule": "only24/24 valid doses; min abs(median-18), ties lower dose",
+    "gate": ">=2 R1 mechanisms,>=2 R2p-or-R3 mechanisms,at least one shared mechanism; all R1 recalibrated because new planting module"
+  },
+  "power": {
+    "n": 32,
+    "reference": [
+      0,
+      16
+    ],
+    "test": [
+      16,
+      32
+    ],
+    "rule": "For each within-mechanism R1 vs R2p/R3 pair and each ratio, classify heldout plants by larger inclusive two-sided rank depth under the two16-plant reference distributions. Ties count incorrect. At least26/32 correct (>=80%) on at least one pair/ratio; no cap/missing fingerprint allowed. Report all comparisons; exploratory power gate, no p-value significance claim."
+  },
+  "main": {
+    "n": 128,
+    "reference": "first16 POWER plants per cell, fixed independently of main; all128 MAIN plants are conformal calibration",
+    "controls": "pure_rotation and cycle83_anchor_site, dose0,32 each",
+    "counter": "unchanged scope<=8,120seconds,2billionnodes; ABOVE at1381closures or2381relations"
+  },
+  "features": [
+    "log1p_closures_per_passage",
+    "log1p_relations_per_passage",
+    "off_overlap_agree_share",
+    "extras_per_passage",
+    "max_offsets"
+  ],
+  "feature_rules": {
+    "denominator": "max(1,passages)",
+    "above": "Both ratio features +infinity whenever ABOVE; off-share interval[0,1]. ABOVE counts are certified partial counts, not exact.",
+    "off_share": "off_agree/(off_agree+off_fail), interval[0,1] when undefined. Maximize reference tail support over intervals.",
+    "caps": "Report all caps; >25% cell censored. Any missing full fingerprint makes formal compatibility unavailable for that cell; never drop to infer compatibility.",
+    "quantiles": "Inverse empirical CDF, lower median at even n; calibration passage median is conventional midpoint median."
+  },
+  "scoring": {
+    "feature_rank": "Inclusive two-sided add-one rank depth; full128 MAIN rows for descriptive per-feature ranks. Bonferroni5*C marginal adjusted p reported; these cannot attain .01 at128.",
+    "joint": "Step65 T=-sum(log(q_j)); q_j inclusive two-sided rank depth against16 POWER reference rows. Joint p=(1+#128 MAIN calibration T>=Eye T)/129. Compatible iff joint p>=.05.",
+    "multiplicity": "Five features combined through conformal calibration, not five uncorrected tests. Grid confidence set keeps cells with p>=.05; global union-null p=max(cell p), an intersection-union correction valid when any one declared cell generates the packet. No Bonferroni penalty across cells for this confidence-set/composite-union claim; no simultaneous per-cell exclusion claims. Marginal5*C adjustment descriptive only.",
+    "joint_corrected_floor": 0.007751937984496124,
+    "threshold": 0.05,
+    "reason": "Pilot reference preserves all128 main rows for calibration, attaining1/129=.007752<=.01 for the primary union-joint rule. Splitting128 internally would lose resolution."
+  },
+  "variance": "For both ratios use all main observations on mechanisms complete for R1 and the relevant R2p/R3. Balanced two-factor sum-of-squares includes within-cell residual. Exact log-magnitude split unavailable if any ABOVE; separately report pooled ordinal midrank sensitivity including infinity ties, never drop ABOVE or incomplete cells.",
+  "eye": {
+    "source": "results/idea_marathon_5_20261028/OBSERVED_STATS.json",
+    "fields": [
+      "s1.total",
+      "s1.extra",
+      "s1.max_offsets",
+      "g.timed_closures",
+      "r.R4",
+      "g.off_time_agreements",
+      "g.off_time_failures"
+    ],
+    "lookup_count": 0,
+    "rule": "Only stage5 after power/main and protocol SHA; published vector supplied in prompt, retrospective compatibility; no raw ciphertext/maps."
+  },
+  "safety": "Synthetic only; no unknown-key fit/recovery credit/Tier2. At most two single-thread native workers and waiting controller; generator runs separately. Repository-local writes/caches/temp. No private fixture or scratch scan. Preserve AGENTS/historical receipts."
+}

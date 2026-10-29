@@ -1,6 +1,6 @@
 # Noita Eye Messages
 
-**Unsolved; no readable Eye text or key recovered.** The [repetition-structure catalogue](notes/REPETITION_STRUCTURE_CATALOGUE_20261029.md) stops at dose calibration: only 4/16 cells reach the required passage range, below the eight-cell minimum. The new early-exit counter matches 32 exact tests; sparse phrase packing blocks 296 of 1,728 requested plants. No power pilot, main catalogue or Eye lookup runs. Next: pre-register a packing-feasible sparse-phrase ladder.
+**Unsolved; no readable Eye text or key recovered.** The [matched-dose ratio study](notes/MATCHED_DOSE_RATIOS_20261029.md) completes packing, calibration, power and 1,280 main fingerprints without caps. Global motifs give median closures per passage of 10.75–15.53; sparse pair phrases give 0.23–0.25, versus the published 3.83. The frozen joint lookup keeps 2/10 cells, both using global motifs, while every cell misses four offsets in one pair. Structure dominates closure-rank variation; relation-rank structure and mechanism effects are similar. Next: test a packing-feasible ladder of motifs shared by smaller groups, with synthetic four-offset controls.
 
 ## Earlier October27 ring assignment study
 
