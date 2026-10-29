@@ -1,0 +1,36 @@
+# Independent S2 provenance reconstruction — October 29, 2026
+
+No readable Eye text appeared or was sought. This is a reconstruction of exposed **synthetic** saved data, not a blind replication, new source/encoder experiment, Eye fit, recovery-gate result, or causal inference. The historical note and task exposed the result before implementation; a pre-freeze schema-only projection also exposed field names and types. The step-239 primary-law failure and its binding Stage 4 stop remain intact.
+
+## Result
+
+All 384 saved packets (192 study, 192 paired assignment controls) replayed exactly, including 394,368 physical characters. Their 442,368 eligible post-divergence opportunities contain **0 R2, 6,305 R3 and 4,091 different-reader returns**. The matched assignment controls retain source/copy geometry and are not independent-language nulls. Cell totals, ordinary medians, central empirical 95% rank endpoints, means, and English/Finnish denominators are in [TABLES.csv](../results/s2_provenance_independent_rebuild_20261029/TABLES.csv); additive decompositions use means.
+
+| Contrast | Mean S2 gap | Background R3 share | Copied-aligned R3 share |
+|---|---:|---:|---:|
+| TB3−DP2 S0 | 20.15625 | 593/645 = 91.938% | 2/645 = 0.310% |
+| TB3−GX S0 | 18.40625 | 534/589 = 90.662% | 1/589 = 0.170% |
+| TB3−DP2 S1 | 18.96875 | 563/607 = 92.751% | 2/607 = 0.329% |
+| TB3−GX S1 | 17.8125 | 256/285 = 89.825% | 1/190 = 0.526% |
+
+The full exact signed component numerators and fractions, including negative contributions, are in [SEALED.json](../results/s2_provenance_independent_rebuild_20261029/SEALED.json). Shares are undefined for zero or negative total gaps; all four observed gaps are positive. Background includes inherited shared natural text and BE3 writes, not independent random text. The result describes attribution within the supplied packets and does not establish causation.
+
+## Physical reconstruction and independent checks
+
+Producer packet and score files were authenticated by exact full path, byte size and SHA256 against the producer manifest and step-239 protocol. The supplied factory dependencies were checked against the protocol; [packet identities](../results/s2_provenance_independent_rebuild_20261029/GENERATED_MANIFEST.json) pin every packet's key, source/plaintext, ciphertext and chronological events. The implementation emits from a site-to-label deck before updating; a separately maintained label-to-site scatter state verifies every decode and update. Copy events are sequential last-write-wins, with aligned requiring identical phrase and absolute source-token coordinate; BE3 clears copy provenance even for an unchanged letter. Every eligible opportunity retains both provenance and relation axes, original source coordinates, read sites, context equality, fixed count, and overlapping BE3/overwritten-copy flags.
+
+For each positive-prefix genuine first mismatch, all available lags 1–32 were counted. R2 requires equal decks and contexts; R3 requires non-R2, equal readers and a fixed read site; the remaining equalities have different readers. Equal-deck/equal-reader implication and the delta update Δ′=Uᵢ⁻¹ΔUⱼ were checked on the actual opportunities. Every saved S2 pair count agreed. A 24-packet pilot independently checked 24,648 composed action-word body states; a supplementary post-seal check tested 91,560 paired action-word transitions. All 384 S2/E8 and first-32 lag and opportunity counts matched the authenticated score file. The separately read sealed aggregates match their seals; a complete fresh rerun produced identical 384 records.
+
+The pre-freeze physical controls enumerated 3,842 small legal packets and exercised all three relations, all provenance classes, overlaps, unchanged-letter BE3 overwrites, no-prefix/zero-gap/clipped cases, plus comparator corruptions with correct new hashes. An additional post-seal physical control confirms four positional returns but one distinct arrow and demonstrates equal decks with unequal contexts classified R3. The pre-freeze positional-versus-arrow test was only a combinatorial example, a preparation limitation.
+
+Two deliberately easy physical attribution fixtures have equal S2 and background shares 1 and 0. Resampling 32 identical groups distinguished them in 2,048/2,048 replicates, one-sided 95% lower bound 0.99854; nonpositive gaps are undefined. This verifies the arithmetic on those constructed cases, **not** power for a variable natural contrast. The fixtures lack independent group variation, and the self-null check was arithmetic rather than a full exporter/finalizer run. The comparator, aggregate reader and corruption cases were rehearsed individually on synthetic data, but the complete finalizer was not rehearsed end to end before freeze. These limitations mean the requested preparation gate was not fully demonstrated; the post-seal census is useful audit evidence, not an unqualified pass of the entire requested protocol.
+
+## Historical comparison and limitations
+
+The 384 historical attribution rows matched on all compared S2, relation, provenance, lag, early/last, reader/context, fixed-count and BE3 fields; 576 relevant table rows, 384 S2/E8/b scalars and all 12 cell b lower/two-middle medians agreed. The tracked historical table and the manifest-pinned reproduction have different bytes (LF versus CRLF), but all 864 parsed rows agree. The historical attribution file and the validation/reproduction pins are recorded in [COMPARISON.json](../results/s2_provenance_independent_rebuild_20261029/COMPARISON.json), [HISTORICAL_EXTRA.json](../results/s2_provenance_independent_rebuild_20261029/HISTORICAL_EXTRA.json), and [HISTORICAL_TABLE_BYTES.json](../results/s2_provenance_independent_rebuild_20261029/HISTORICAL_TABLE_BYTES.json). No scientific mismatch was found in the compared fields. The first post-seal comparator attempt stopped because its path resolver expected an absolute historical manifest entry; a mechanical relative-path correction was made to `audit.py` after freeze. The frozen classifier and sealed records were not changed. The post-seal change makes that script's current hash differ from the freeze pin.
+
+This did not reconstruct b collision-pair relation/provenance classes, copied-span trajectories/correlations, uniform-reader algebra, predictive occupancy-law validation, or any exchange-rate experiment. It therefore is not a complete replication of every step-239 diagnostic. Independent reader-orientation work owned by step 261 was neither accessed nor reproduced.
+
+Start 2026-10-29 19:12:53 UTC, elapsed UTC charged as awake against the three-hour cap on the owner-described never-sleep Mac; stage checkpoints are in [CLOCK.jsonl](../results/s2_provenance_independent_rebuild_20261029/CLOCK.jsonl). One worker and numerical pools of one were used. Bulk files and exact regeneration commands are recorded in [GENERATED_MANIFEST.json](../results/s2_provenance_independent_rebuild_20261029/GENERATED_MANIFEST.json). No Eye input, private fixture, game, login, other-clone write, external post, system setting or other process was accessed. The owner recovery gate remains unchanged.
+
+NEXT: Build varied independent physical attribution fixtures and rehearse the complete exporter-to-finalizer failure controls before a new freeze.

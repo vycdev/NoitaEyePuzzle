@@ -1,0 +1,44 @@
+{
+  "files": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane12/results/s2_provenance_independent_rebuild_20261029/generated/full.jsonl",
+      "size": 36229181,
+      "sha256": "11a8d5ef4af6856ab86be80467ccc1a491300d597521f74f46030ec934ba17c7"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane12/results/s2_provenance_independent_rebuild_20261029/generated/input_pins.json",
+      "size": 22921,
+      "sha256": "996e485e6b69626b7a0a87d61eb8208f63ac91a944657e5675f063729b60a7e1"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane12/results/s2_provenance_independent_rebuild_20261029/generated/packet_identity_pins.json",
+      "size": 227267,
+      "sha256": "4917909519eb27b66ada5e58d7aecf2f43e9b95a8c8cd561dee295fb9c544a7c"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane12/results/s2_provenance_independent_rebuild_20261029/generated/pilot.jsonl",
+      "size": 2260818,
+      "sha256": "81db99d0fb62a31ac14cb2a5985e89df6485867b078c96dd0377d9d238cf942d"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane12/results/s2_provenance_independent_rebuild_20261029/generated/repeat.jsonl",
+      "size": 36229181,
+      "sha256": "11a8d5ef4af6856ab86be80467ccc1a491300d597521f74f46030ec934ba17c7"
+    }
+  ],
+  "commands": [
+    "/Users/vycdev/eyeloop/venv/bin/python results/s2_provenance_independent_rebuild_20261029/controls.py",
+    "/Users/vycdev/eyeloop/venv/bin/python results/s2_provenance_independent_rebuild_20261029/rehearse.py",
+    "/Users/vycdev/eyeloop/venv/bin/python results/s2_provenance_independent_rebuild_20261029/rebuild.py pilot",
+    "/Users/vycdev/eyeloop/venv/bin/python results/s2_provenance_independent_rebuild_20261029/action_audit.py",
+    "/Users/vycdev/eyeloop/venv/bin/python results/s2_provenance_independent_rebuild_20261029/rebuild.py full",
+    "/Users/vycdev/eyeloop/venv/bin/python results/s2_provenance_independent_rebuild_20261029/audit.py seal",
+    "/Users/vycdev/eyeloop/venv/bin/python results/s2_provenance_independent_rebuild_20261029/rebuild.py repeat",
+    "/Users/vycdev/eyeloop/venv/bin/python results/s2_provenance_independent_rebuild_20261029/audit.py finalize",
+    "/Users/vycdev/eyeloop/venv/bin/python results/s2_provenance_independent_rebuild_20261029/historical_extra.py",
+    "/Users/vycdev/eyeloop/venv/bin/python results/s2_provenance_independent_rebuild_20261029/summary.py",
+    "/Users/vycdev/eyeloop/venv/bin/python results/s2_provenance_independent_rebuild_20261029/pair_audit.py",
+    "/Users/vycdev/eyeloop/venv/bin/python results/s2_provenance_independent_rebuild_20261029/score_audit.py"
+  ],
+  "scope": "ignored generated files; pins use local absolute paths"
+}

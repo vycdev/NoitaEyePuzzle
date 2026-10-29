@@ -1,0 +1,64 @@
+{
+  "physical_enumerated": 3842,
+  "relations": [
+    "R2",
+    "R3",
+    "different_reader"
+  ],
+  "provenance_classes": [
+    "A",
+    "B",
+    "M",
+    "O"
+  ],
+  "unchanged_BE3_overwrite": true,
+  "boundary_cases": 4,
+  "positional_vs_distinct_example": [
+    3,
+    1
+  ],
+  "instrument": {
+    "replicates": 2048,
+    "successes": 2048,
+    "one_sided_95_lower": 0.9985383094126193,
+    "qualification": "deterministic planted measurement fixture, no natural-contrast power claim"
+  },
+  "self_null_and_nonpositive_gap": "undefined",
+  "validator_faults": [
+    {
+      "fault": "wrong_class",
+      "correct_new_sha256": "8c3d72616e2f7d058555a9f87cf7ebc3c4d0fd8cf5bcf3204625e1b322e80186",
+      "rejected": true
+    },
+    {
+      "fault": "wrong_context_type",
+      "correct_new_sha256": "aee819c5c4757bc36fb30424d5b94916aac1cd7075742d37a4929039e0ca9548",
+      "rejected": true
+    },
+    {
+      "fault": "wrong_tag",
+      "correct_new_sha256": "3eee14708ddd0b72c13afae03f6cf6f20f6d52541ac8a3b263ffaaed29d8a192",
+      "rejected": true
+    },
+    {
+      "fault": "missing",
+      "correct_new_sha256": "e773c8337eec0c07dc021efa325a6a9a2814aa03d6efad0209b75e616d076c52",
+      "rejected": true
+    },
+    {
+      "fault": "duplicate",
+      "correct_new_sha256": "2a0dcd203e6340dccb9da217fce6272fa3ec596a274dd63a4a4ef34c66a06b1e",
+      "rejected": true
+    },
+    {
+      "fault": "truncated",
+      "correct_new_sha256": "657a209ebedb6b7c4914ede0298843e267f1dabcd8689dd0a15edab49a89747f",
+      "rejected": true
+    },
+    {
+      "fault": "altered_scientific",
+      "correct_new_sha256": "82ca9c4c0d56bfca637d7f54ccf47345eb73b8aea847f36d463093de43234b5a",
+      "rejected": true
+    }
+  ]
+}

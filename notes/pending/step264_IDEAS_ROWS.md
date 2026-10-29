@@ -1,0 +1,3 @@
+| Tier 1 | Step 264: independent S2 provenance rebuild | 384 saved synthetic packets: 0 R2, 6,305 R3, 4,091 different-reader returns; four background-R3 shares 89.825–92.751%, copied-aligned 0.170–0.526%; no compared scientific discrepancies. | The pre-freeze instrument used identical easy groups and the finalizer was not rehearsed end to end, so the preparation gate was not fully demonstrated. | [Report](../S2_PROVENANCE_INDEPENDENT_REBUILD_20261029.md) |
+
+The independent recount agrees with the saved decomposition: inherited background accounts for most of the measured gaps in these synthetic packets. The controls demonstrate the accounting on easy examples but do not establish power for varied natural contrasts or complete the requested preparation gate.
