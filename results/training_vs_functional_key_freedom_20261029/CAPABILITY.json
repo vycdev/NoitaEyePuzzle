@@ -1,0 +1,377 @@
+{
+  "verdict": "PASS",
+  "fixtures": [
+    {
+      "name": "noncommuting",
+      "left": {
+        "D": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "r": [
+          0,
+          1
+        ],
+        "S": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "U": [
+          [
+            1,
+            2,
+            3,
+            0
+          ],
+          [
+            1,
+            0,
+            2,
+            3
+          ]
+        ]
+      },
+      "right": {
+        "D": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "r": [
+          0,
+          1
+        ],
+        "S": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "U": [
+          [
+            1,
+            2,
+            3,
+            0
+          ],
+          [
+            1,
+            0,
+            3,
+            2
+          ]
+        ]
+      },
+      "site_bfs": {
+        "status": "DIFFERENT",
+        "expanded": 5,
+        "discovered": 6,
+        "word": [
+          1,
+          0,
+          1
+        ],
+        "word_length": 3,
+        "outputs": [
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            3
+          ]
+        ],
+        "witness_pair": [
+          2,
+          3
+        ],
+        "minimum_length": 3,
+        "certificate_sha256": "477e6b75c1aca65245892d1ef34e7c359a5667ea0268bff88fa150de8ddebd3c"
+      },
+      "paired_deck_states": 96,
+      "full_state_checks": 192,
+      "exhaustive_word_max_length": 3
+    },
+    {
+      "name": "coordinate_conjugation",
+      "left": {
+        "D": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "r": [
+          0,
+          1
+        ],
+        "S": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "U": [
+          [
+            1,
+            2,
+            3,
+            0
+          ],
+          [
+            1,
+            0,
+            2,
+            3
+          ]
+        ]
+      },
+      "right": {
+        "D": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "r": [
+          2,
+          0
+        ],
+        "S": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "U": [
+          [
+            3,
+            2,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            0,
+            3
+          ]
+        ]
+      },
+      "site_bfs": {
+        "status": "EQUIVALENT",
+        "expanded": 4,
+        "discovered": 4,
+        "closure": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "certificate_sha256": "2bbeb57136abbf0f2cfedc002e8399adadf079b98e836f886a392adbe1aff35b"
+      },
+      "paired_deck_states": 24,
+      "full_state_checks": 48,
+      "exhaustive_word_max_length": 7
+    },
+    {
+      "name": "late_first_distinction",
+      "left": {
+        "D": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "r": [
+          0
+        ],
+        "S": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "U": [
+          [
+            1,
+            2,
+            3,
+            4,
+            0
+          ]
+        ]
+      },
+      "right": {
+        "D": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "r": [
+          0
+        ],
+        "S": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "U": [
+          [
+            1,
+            2,
+            3,
+            0,
+            4
+          ]
+        ]
+      },
+      "site_bfs": {
+        "status": "DIFFERENT",
+        "expanded": 5,
+        "discovered": 5,
+        "word": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "word_length": 5,
+        "outputs": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            0
+          ]
+        ],
+        "witness_pair": [
+          4,
+          0
+        ],
+        "minimum_length": 5,
+        "certificate_sha256": "8954cd77401a10c38b460a3a6884f95097a77619540f482feeb8d04adf2c1ba9"
+      },
+      "paired_deck_states": 20,
+      "full_state_checks": 20,
+      "exhaustive_word_max_length": 5
+    },
+    {
+      "name": "truly_invisible_completion",
+      "left": {
+        "D": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "r": [
+          0
+        ],
+        "S": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "U": [
+          [
+            1,
+            0,
+            2,
+            3,
+            4
+          ]
+        ]
+      },
+      "right": {
+        "D": [
+          0,
+          1,
+          4,
+          2,
+          3
+        ],
+        "r": [
+          0
+        ],
+        "S": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "U": [
+          [
+            1,
+            0,
+            3,
+            4,
+            2
+          ]
+        ]
+      },
+      "site_bfs": {
+        "status": "EQUIVALENT",
+        "expanded": 2,
+        "discovered": 2,
+        "closure": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "certificate_sha256": "e889f80ba6e95d421a75babd4ceda69928ff8447591bf2382c50dc8983654d7e"
+      },
+      "paired_deck_states": 6,
+      "full_state_checks": 6,
+      "exhaustive_word_max_length": 7
+    }
+  ],
+  "exhaustive_action_pairs": 36,
+  "exact_m_padding_check": true,
+  "reversed_history_error_detected": true,
+  "seconds": 0.0015786250587552786
+}
