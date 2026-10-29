@@ -1,8 +1,67 @@
-On October 29, 2026, we compared nine Latin FIFO reader and action variants with two matched controls using fresh synthetic messages.
-LF4 and LF3 both passed the requested ten-measure coverage rule and lowered early returns in a main comparison of 128 fresh message groups.
-Neither reader produced the thirteen-character return or its complete pattern, and the small-action variant distorted the output distribution.
-The pattern-preserving controls also passed all ten coverage checks, so these results do not identify the Eye cipher.
-No readable Eye text appeared, and the next task is to keep persistent differences small while preserving the observed output distribution.
+On October 29, 2026, we added four finished research handoffs to the shared record.
+The small ciphertext-only pilot recovered its planted message, but a report replay error stopped its main test.
+The larger toy solver missed half its development messages, so its fresh recovery test was not run.
+A saved-message census found no thirteen-character return, and the late-return study left its full-model bound unresolved.
+No readable Eye text appeared, and the next study compares the LF and direct readers on paired synthetic known-text toys.
+
+
+## Step318 lane-1 delivered handoff fold — October29,2026
+
+<!-- step318-fold sha256:d32dc14cd6411fb395276cfa13622e78410d3a03b053fc83bede348602fe44cf path:notes/pending/step256_IDEAS_ROWS.md -->
+
+# Step 256 — lane 2 handoff
+
+We disproved a universal rule that deck ciphers must put more returns near the start, and no readable plaintext was recovered. Exact small-model checks and 64 saved synthetic packets agree, but the best certified bound still permits far more late returns than the Eye profile because it does not enforce a complete action key.
+
+| Tier | Hypothesis | Expected observation / test | Result | Numerical scope and limits | Evidence |
+|---|---|---|---|---|---|
+| 1 | Non-increasing source agreement forces non-increasing deck return occupancy for every legal fixed action/reader law. | Prove the exact two-deck transfer identities and enumerate every legal tiny key; construct full-size legal controls. | NOTHING for the universal theorem; no cipher SIGNAL. | N4–6 zero identity disagreements, including 373,248,000 N6 relative-update triples. N83/A30 full-orbit aperiodic exact-m8/m16/m24 counterexample has h1=.0029,h2=.99700841 while q=1. Its source is not S0. | [Report](LATE_RETURN_BOUND_20261029.md), [finite](../results/late_return_bound_20261029/FINITE.json), [full bank](../results/late_return_bound_20261029/EVEN_FULL_BANK_WITNESS.json). |
+| 1 | Concentration and equality-matrix constraints alone obstruct the published late profile. | Certify maximum F_late and secondary slope with exact output-word partition bounds, then check action realization. | UNCLEAR / CAPABILITY FAIL for the full S0 action-law problem. | Collision relaxation maximum1 versus Eye17/33; complete Bell9 census gives295 late returns and secondary slope.2832223809. Adding485 source-word consistency groups still attains that relaxed maximum, but exact N83 action realization rejects the witnesses. Full-class S0 maximum remains uncertified; no OBSTRUCTION or ESCAPE. | [Partition bound](../results/late_return_bound_20261029/PARTITION_BOUND.json), [word cuts](../results/late_return_bound_20261029/CARD_WORD_CUTS.json), [lift](../results/late_return_bound_20261029/COLOR_LIFT.json). |
+| 1 | The full source-history/quenched-key return functional predicts saved physical outputs. | Seal supplied-key/source-path transfer predictions before saved count reveal; independently scatter-replay and recount64 lane8 TB3 packets. | CONDITIONAL MECHANICS PASS, not a population forecast. | Bins677/482/571/666/1061 match exactly;4096 lag integers,128 rational concentration checks,65728 physical characters. This known-path identity earns no full-S0 forecast, bound, recovery-gate or exclusion credit. No Eye data read/hash/fit. | [Seal](../results/late_return_bound_20261029/PREDICTION_SEAL.json), [validation](../results/late_return_bound_20261029/VALIDATION.json). |
+
+The conditional non-increasing-occupancy sequence bound is 1/2, below17/33 by 1/66. Its extension needs mean per-opportunity error below.00105219 at S2>=40; that guarantee is not established for S0, whose64 saved source paths have a rising early agreement profile. The power check and fresh paired pilot are not run without a certified ESCAPE. The exact action-design solver outcomes and final resource receipts are in the report; capped source-specific searches supply no family exclusion.
+
+No shared ledger, map, README or AGENTS edit; no research-map build, private fixture, Eye arrays, actual-key fit, download/install, game/login, contact, external research post, settings/power or unrelated-process intervention. Task/temp/cache/bulk writes are local, with one serial worker. The 98%-plus-certified-equivalence gate remains unchanged and unpassed.
+
+NEXT: Extract compact composed-word constraints from the rejected 295-return coloring and add them to a source-history-aware certified bound. Requires new direction; not started here.
+
+<!-- /step318-fold -->
+
+<!-- step318-fold sha256:51f4da4f86850e50b1c04f152052d2d36fc5dcdf33d40901c60b5b5bb2d0f892 path:notes/pending/step289_IDEAS_ROWS.md -->
+
+# Step 289 side-lane handoff
+
+The ciphertext-only solver now marginalizes prefix-consistent action recipes and aggregates weighted plaintext classes natively; its N7 control result is PASS. N9 development is FAIL and the fresh N9 rung is NOT RUN; all text is anonymous synthetic data, with no readable output, owner recovery-gate credit or Eye run.
+
+| Tier | Task | Status | Result | Evidence |
+|---|---|---|---|---|
+|1|STEP 289-v1-profile|DESCRIPTIVE|Six fixed packets; N7-to-N9 hit mass rises on this pair, N11 drops/can vanish; native proposal and Python source scoring dominate.|[report](CIPHERTEXT_ONLY_RUNG_N9_20261029.md)|
+|1|STEP 289-v2-control|PASS|8 unchanged controls; TV distances and class agreement in VALIDATION; speed pass=True.|[validation](../results/ciphertext_only_rung_n9_20261029/VALIDATION.json)|
+|1|STEP 289-N9-development|FAIL|4/8 fresh plants; search misses=2; information misses=2.|[report](CIPHERTEXT_ONLY_RUNG_N9_20261029.md)|
+|1|STEP 289-N9-rung|NOT RUN|Plants=not run/4; accepted nulls=not run/4; bounded-search null certificate only, no N9 census.|[report](CIPHERTEXT_ONLY_RUNG_N9_20261029.md)|
+|1|STEP 289-N11-probe|NOT RUN|not run/2 descriptive; no model exclusion or owner-gate credit.|[report](CIPHERTEXT_ONLY_RUNG_N9_20261029.md)|
+
+NEXT: Test N9 class-mass uncertainty and 98%-ball stability with independently seeded weighted runs on fresh synthetic development packets.
+
+<!-- /step318-fold -->
+
+<!-- step318-fold sha256:f9f9b7c03ebd6981715da209a4ceecc2fb16dea3cc4fa6e7d380b79083b8da71 path:notes/pending/step297_IDEAS_ROWS.md -->
+
+| Tier | Item | Result |
+| --- | --- | --- |
+| 1 | N7 independent red-team completion, step 297 | Certificate JSON repair and full-shaped physical/mass controls passed; fresh pilot plant 468/468, null unaccepted and zero-key certified, support agreement and TV 0. Frozen report seed replay failed on parameter tuple/list mismatch; main not drawn, no replication or owner-gate credit. |
+
+The pilot recovered its synthetic plant exactly and rejected its paired zero-key null, but the frozen report could not complete its seed replay. The four-case main was not started; a new disjoint run needs a pre-freeze test of the full seed-replay path.
+
+<!-- /step318-fold -->
+
+<!-- step318-fold sha256:5bab31247bff07f3dcba13a0999f5bde69f799712f24c0f3e48d1a8599d7978b path:notes/pending/step307_IDEAS_ROWS.md -->
+
+| Step 307 | Tier 1 | Marathon 19 saved-packet shape census | 544 originals and 352 null identities authenticated; all 544 original physical round trips and historical score/embedded comparisons pass, with disclosed pre-seal exposure and delayed detector/table seals. |
+
+The saved packets show no exact-13 or at-least-13 lag-1–64 run and no quoted E1/W1 template; the maximum run is 9 in the pilot. This is an informed census of the original selected stages, not a fresh LF4 replication, and it earns no Eye recovery or cipher-signal credit.
+
+<!-- /step318-fold -->
 
 ## Step304 LF family joint card — October29,2026
 
