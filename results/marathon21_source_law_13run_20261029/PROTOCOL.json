@@ -1,0 +1,75 @@
+{
+  "step": 337,
+  "synthetic_only": true,
+  "workers": 1,
+  "threads": 1,
+  "cap_seconds": 12600,
+  "generated_laws": 12,
+  "new_laws": 7,
+  "screen_laws": [
+    "AS2",
+    "ROT4",
+    "WORD",
+    "MOVE8",
+    "DIST12",
+    "BLOCK8"
+  ],
+  "readers": [
+    "LF4",
+    "K0"
+  ],
+  "key": "Unchanged persistent TC8 plus public304 fixed readers and ephemeral previous-face guard; base key factory and271 source namespace preserved.",
+  "source": "271 A+BE3/TB3 on nine frozen books, unchanged nine lengths/opening tree; replace only pair(0,1) ticks24..71 by a same-book48-token donor plus specified source order edit. Donor rejection depends only on source opening tree and first source fork; keys/ciphertext never select a donor.",
+  "screen": {
+    "n": 16,
+    "en": 8,
+    "fi": 8,
+    "start": 337100000,
+    "six_floor_thresholds": {
+      "passages": 18,
+      "extras": 13,
+      "max_offsets": 4,
+      "closures": 69,
+      "noncommuting": 119,
+      "triangle_agreements": 25
+    },
+    "floor_hits_each_at_least": 2,
+    "card_coverage_at_least": 8,
+    "card_items": "304 canonical six scalars plus F_early,F_late,log_rate_slope,R_early_over_R_flat; empirical central95 order statistics, sample min/max at16.",
+    "median_S2_at_most": 132,
+    "run13_at_least": 2,
+    "null_run13_at_most": 1,
+    "doubles": 0,
+    "run_scope": "Any aligned pair, anywhere in common body suffix after first ciphertext divergence; packet is the unit.",
+    "mask": "Pair(0,1) exact24=4!=4=4!=13= at49 clocks",
+    "null": "Unchanged304/328 block null:2048 feasible common-label transposition proposals on detected isomorphs, fixed opening/fork, per-body histogram preservation, no doubles, residual position shuffle; no mixing claim.",
+    "selection": "At most one arm; largest run count, then coverage, lower medianS2, catalogue order. Twelve arms are screened; independent fresh main determines any CANDIDATE."
+  },
+  "rehearsal": {
+    "n": 2,
+    "start": 337190000,
+    "before_scientific_screen": true,
+    "full_packet_score_report_finalizer_serialized": true
+  },
+  "pilot": {
+    "n": 16,
+    "start": 337150000,
+    "contrast": "selected arm versus its matched block null",
+    "power": "Exact plug-in multinomial probability of one-sided exact paired binomial p<.01 at64; require>=.8 and positive discordance. Pilot-rate uncertainty reported."
+  },
+  "main": {
+    "n": 64,
+    "en": 32,
+    "fi": 32,
+    "start": 337200000,
+    "sealed": true,
+    "criteria": "same proportions: floors each>=7/64,coverage>=8/10,S2median<=132,run13>=8/64,nullrun13<=4/64,doubles0; one-sided exact paired test vs null p<.01. At most one arm, no main menu.",
+    "physical": "Every original decodes/re-encrypts independently; every run independently audited for equal/unequal decks, guards, histories, source agreements."
+  },
+  "verdicts": [
+    "CANDIDATE:screen and power and main pass",
+    "PARTIAL:screen passes, power or main fails",
+    "NONE:no screen arm passes"
+  ],
+  "access": "Exact closure+own outputs only. No eyes/private fixture/historical answers/running-step paths or shared writes."
+}

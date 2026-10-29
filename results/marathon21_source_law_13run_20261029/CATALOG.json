@@ -1,0 +1,149 @@
+{
+  "personas": [
+    "Stemmatic manuscript editor",
+    "Railway timetable algebraist",
+    "RNA splice-graph curator",
+    "Oral epic meter scholar"
+  ],
+  "excluded_marathons18_20": [
+    "Lua serialization programmer",
+    "close-up packet culler",
+    "contraction dynamical-systems researcher",
+    "finite-state morphologist",
+    "network resynchronisation engineer",
+    "puzzle-hunt extraction setter",
+    "Braille refresh-cell engineer",
+    "Herbarium accession conservator",
+    "Avalanche beacon protocol designer",
+    "Pottery kiln glaze controller",
+    "Polar ice-core stratigrapher",
+    "Photonic switch fabric designer",
+    "Ant trail experimenter",
+    "Pneumatic player-piano restorer"
+  ],
+  "laws": [
+    {
+      "id": "AS2",
+      "new": true,
+      "persona": "Stemmatic manuscript editor",
+      "law": "Adjacent transpositions at offsets0:2 and8:10",
+      "condition": "Each edited pair ab/ba must satisfy U_a U_b=U_b U_a; full guarded reader paths then agree.",
+      "novelty_reason": "TC verse-refrain and single substitutions do not exchange token order; two ordered commutators are new.",
+      "source_bits": "4-bit law tag + ceil(log2 eligible same-book donor starts); fixed pair(0,1), anchor24 and48-token length add0 selection bits. WORD conditions donor on equal adjacent word lengths; all laws condition on the unchanged opening tree, with rejection counts retained. No key/output conditioning.",
+      "screen_priority": true
+    },
+    {
+      "id": "ROT4",
+      "new": true,
+      "persona": "Railway timetable algebraist",
+      "law": "Left rotation of each four-token block at0 and8",
+      "condition": "U_abcd=U_bcda at each edited block; histories align after3 common inputs.",
+      "novelty_reason": "No fixed-source two-window cyclic rotation found; differs from permutation of key actions.",
+      "source_bits": "4-bit law tag + ceil(log2 eligible same-book donor starts); fixed pair(0,1), anchor24 and48-token length add0 selection bits. WORD conditions donor on equal adjacent word lengths; all laws condition on the unchanged opening tree, with rejection counts retained. No key/output conditioning.",
+      "screen_priority": true
+    },
+    {
+      "id": "WORD",
+      "new": true,
+      "persona": "Stemmatic manuscript editor",
+      "law": "Exchange adjacent equal-length natural words including their separators",
+      "condition": "U_word1 U_word2=U_word2 U_word1; then synchronized tail and compatible previous faces.",
+      "novelty_reason": "Existing equal-length corpus roots replace words; they do not exchange two adjacent source words.",
+      "source_bits": "4-bit law tag + ceil(log2 eligible same-book donor starts); fixed pair(0,1), anchor24 and48-token length add0 selection bits. WORD conditions donor on equal adjacent word lengths; all laws condition on the unchanged opening tree, with rejection counts retained. No key/output conditioning.",
+      "screen_priority": true
+    },
+    {
+      "id": "MOVE8",
+      "new": true,
+      "persona": "RNA splice-graph curator",
+      "law": "Delete the first two tokens of an eight-token span and insert them after its remaining six",
+      "condition": "U_xy U_rest=U_rest U_xy; clocks realign after8.",
+      "novelty_reason": "Indels were tested historically as noise, not a balanced local deletion/insertion with an explicit product test.",
+      "source_bits": "4-bit law tag + ceil(log2 eligible same-book donor starts); fixed pair(0,1), anchor24 and48-token length add0 selection bits. WORD conditions donor on equal adjacent word lengths; all laws condition on the unchanged opening tree, with rejection counts retained. No key/output conditioning.",
+      "screen_priority": true
+    },
+    {
+      "id": "DIST12",
+      "new": true,
+      "persona": "RNA splice-graph curator",
+      "law": "Exchange the first and final two-token pieces of a twelve-token span",
+      "condition": "U_A U_middle U_B=U_B U_middle U_A; common middle alone is insufficient.",
+      "novelty_reason": "No fixed twelve-token reciprocal endpoint exchange with the untouched middle was found.",
+      "source_bits": "4-bit law tag + ceil(log2 eligible same-book donor starts); fixed pair(0,1), anchor24 and48-token length add0 selection bits. WORD conditions donor on equal adjacent word lengths; all laws condition on the unchanged opening tree, with rejection counts retained. No key/output conditioning.",
+      "screen_priority": true
+    },
+    {
+      "id": "BLOCK8",
+      "new": true,
+      "persona": "Railway timetable algebraist",
+      "law": "Exchange the first and second four-token blocks",
+      "condition": "U_A U_B=U_B U_A for length4 pieces; then common reader path avoids any residual difference.",
+      "novelty_reason": "Phrase replacement exists; this preserves all eight tokens while reversing two ordered products.",
+      "source_bits": "4-bit law tag + ceil(log2 eligible same-book donor starts); fixed pair(0,1), anchor24 and48-token length add0 selection bits. WORD conditions donor on equal adjacent word lengths; all laws condition on the unchanged opening tree, with rejection counts retained. No key/output conditioning.",
+      "screen_priority": true
+    },
+    {
+      "id": "REV4",
+      "new": true,
+      "persona": "Stemmatic manuscript editor",
+      "law": "Reverse each four-token block at0 and8",
+      "condition": "U_abcd=U_dcba in both blocks; guard/history alignment also required.",
+      "novelty_reason": "Local reversal source prior absent from reviewed ledger/map; distinct from key tape reversal.",
+      "source_bits": "4-bit law tag + ceil(log2 eligible same-book donor starts); fixed pair(0,1), anchor24 and48-token length add0 selection bits. WORD conditions donor on equal adjacent word lengths; all laws condition on the unchanged opening tree, with rejection counts retained. No key/output conditioning.",
+      "screen_priority": false
+    },
+    {
+      "id": "ANAG4",
+      "new": false,
+      "persona": "Stemmatic manuscript editor",
+      "law": "Sort each four-token edit block by source-alphabet index",
+      "condition": "U_original=U_sorted per block, or surviving guarded reader-path equality.",
+      "novelty_reason": "Anagram seed requested here; generic anagram/word-order hypotheses preclude broad novelty claim.",
+      "source_bits": "4-bit law tag + ceil(log2 eligible same-book donor starts); fixed pair(0,1), anchor24 and48-token length add0 selection bits. WORD conditions donor on equal adjacent word lengths; all laws condition on the unchanged opening tree, with rejection counts retained. No key/output conditioning.",
+      "screen_priority": false
+    },
+    {
+      "id": "SUB2",
+      "new": false,
+      "persona": "RNA splice-graph curator",
+      "law": "One substitution at0 and8, then one shared48-token donor",
+      "condition": "U_old=U_new is sufficient; otherwise exact support-avoiding path product.",
+      "novelty_reason": "Explicit extension of327/319 two-change laws.",
+      "source_bits": "4-bit law tag + ceil(log2 eligible same-book donor starts); fixed pair(0,1), anchor24 and48-token length add0 selection bits. WORD conditions donor on equal adjacent word lengths; all laws condition on the unchanged opening tree, with rejection counts retained. No key/output conditioning.",
+      "screen_priority": false
+    },
+    {
+      "id": "SHARED",
+      "new": false,
+      "persona": "Oral epic meter scholar",
+      "law": "Eight-token alternate phrase followed by a shared40-token second passage",
+      "condition": "U_L=U_R or all guarded transported reads agree despite unequal decks.",
+      "novelty_reason": "TF shared64 tail already exists in121/317.",
+      "source_bits": "4-bit law tag + ceil(log2 eligible same-book donor starts); fixed pair(0,1), anchor24 and48-token length add0 selection bits. WORD conditions donor on equal adjacent word lengths; all laws condition on the unchanged opening tree, with rejection counts retained. No key/output conditioning.",
+      "screen_priority": false
+    },
+    {
+      "id": "REFRAIN",
+      "new": false,
+      "persona": "Oral epic meter scholar",
+      "law": "Two different eight-token passages then the same13-token refrain repeated",
+      "condition": "All13 guarded equality predicates hold; repetition alone never merges unequal decks.",
+      "novelty_reason": "Step186 fixed verse-refrain and IM17-REF already proposed/tested.",
+      "source_bits": "4-bit law tag + ceil(log2 eligible same-book donor starts); fixed pair(0,1), anchor24 and48-token length add0 selection bits. WORD conditions donor on equal adjacent word lengths; all laws condition on the unchanged opening tree, with rejection counts retained. No key/output conditioning.",
+      "screen_priority": false
+    },
+    {
+      "id": "ECHO",
+      "new": false,
+      "persona": "Oral epic meter scholar",
+      "law": "Twelve-token alternate phrase followed by a common36-token quotation",
+      "condition": "U_L=U_R or common quotation reader path lies in fixed-point set with guard corrections.",
+      "novelty_reason": "Shared passage extension of TF and refrain; no novelty credit.",
+      "source_bits": "4-bit law tag + ceil(log2 eligible same-book donor starts); fixed pair(0,1), anchor24 and48-token length add0 selection bits. WORD conditions donor on equal adjacent word lengths; all laws condition on the unchanged opening tree, with rejection counts retained. No key/output conditioning.",
+      "screen_priority": false
+    }
+  ],
+  "generated": 12,
+  "new": 7,
+  "persona_mode": "One executor, four reasoning perspectives; no subagents."
+}
