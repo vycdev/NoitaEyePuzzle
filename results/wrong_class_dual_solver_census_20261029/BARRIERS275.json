@@ -1,0 +1,119 @@
+{
+  "domain_replays": [
+    {
+      "case": 223001000,
+      "domain_sizes": [
+        225,
+        225,
+        225,
+        225,
+        225,
+        225
+      ],
+      "products": 1321,
+      "replay": true
+    },
+    {
+      "case": 223001001,
+      "domain_sizes": [
+        225,
+        225,
+        225,
+        225,
+        225,
+        225
+      ],
+      "products": 1321,
+      "replay": true
+    },
+    {
+      "case": 223001002,
+      "domain_sizes": [
+        225,
+        225,
+        225,
+        225,
+        225,
+        225
+      ],
+      "products": 1321,
+      "replay": true
+    },
+    {
+      "case": 223001003,
+      "domain_sizes": [
+        225,
+        225,
+        225,
+        225,
+        225,
+        225
+      ],
+      "products": 1321,
+      "replay": true
+    }
+  ],
+  "pilot": [
+    {
+      "audit": {
+        "class_differs": true,
+        "physical_replay": true,
+        "status": "WITNESS"
+      },
+      "backend": "cp",
+      "case": 223000000,
+      "model_sha256": "c1e4d6a26b12dd1dbd0d257990a3e72e5985fbea1ae5e7ff05b67c3719500b74",
+      "solver_seconds": 19.3182926250156,
+      "solver_status": "OPTIMAL"
+    },
+    {
+      "audit": {
+        "class_differs": true,
+        "physical_replay": true,
+        "status": "WITNESS"
+      },
+      "backend": "sat",
+      "case": 223000000,
+      "model_sha256": "ff5dabcbc6c084002130b925994c2eb521d5ba601289427e354a9a7a327af72a",
+      "solver_seconds": 0.23226075002457947,
+      "solver_status": "SAT"
+    },
+    {
+      "audit": {
+        "reason": "CP-SAT supplies no proof",
+        "status": "UNSAT_UNVERIFIED"
+      },
+      "backend": "cp",
+      "case": 223000002,
+      "model_sha256": "0245acb67df7c7a82bc30d6911c93460e9f47cdb14230d5d397b40fc64396937",
+      "solver_seconds": 18.845106416963972,
+      "solver_status": "INFEASIBLE"
+    },
+    {
+      "audit": {
+        "checker_output": "RUP verified: 116810 additions\n",
+        "checker_seconds": 7.345047499984503,
+        "status": "CERTIFIED_ZERO"
+      },
+      "backend": "sat",
+      "case": 223000002,
+      "model_sha256": "94c4bf9c39b6d350df24ee7173f88353773ae2d97b2820caba34e105a6442a58",
+      "solver_seconds": 10.742370208026841,
+      "solver_status": "UNSAT"
+    }
+  ],
+  "tests": {
+    "altered_model_rehashed": true,
+    "class_equivalent": true,
+    "duplicate": true,
+    "false_zero": true,
+    "interruption": true,
+    "invalid_proof": true,
+    "invalid_witness": true,
+    "missing_receipt": true,
+    "timeout": true,
+    "truncated_proof": true,
+    "truncated_receipt": true
+  },
+  "utc": "2026-10-29T19:45:40.820157+00:00"
+}

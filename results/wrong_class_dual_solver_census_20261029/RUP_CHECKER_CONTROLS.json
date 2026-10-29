@@ -1,0 +1,43 @@
+{
+  "utc": "2026-10-29T19:42:53.159298+00:00",
+  "binary_sha256": "44f77b2f4938d040c0e1c62b7f3608c7a5858587d8d86cff1d4257bc72e0fe22",
+  "source_sha256": "826bd6b75e290d13a853dbc34a4297d85e44ac51b0c8c4b57698d8ceb7fc24b8",
+  "tests": [
+    {
+      "fixture": "rup_unsat",
+      "expected": true,
+      "accepted": true
+    },
+    {
+      "fixture": "rup_falsezero",
+      "expected": false,
+      "accepted": false
+    },
+    {
+      "fixture": "rup_invalidstep",
+      "expected": false,
+      "accepted": false
+    },
+    {
+      "fixture": "rup_truncated",
+      "expected": false,
+      "accepted": false
+    },
+    {
+      "fixture": "rup_syntax",
+      "expected": false,
+      "accepted": false
+    },
+    {
+      "fixture": "rup_tiny_projected",
+      "expected": true,
+      "accepted": true
+    },
+    {
+      "fixture": "rup_tiny_corrupt",
+      "expected": false,
+      "accepted": false
+    }
+  ],
+  "note": "Supplemental checker built after original checker timed out; the frozen formula, solver, proof and 60-second check budget are unchanged."
+}

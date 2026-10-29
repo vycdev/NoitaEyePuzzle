@@ -1,0 +1,57 @@
+{
+  "awake_limit_seconds": 14400,
+  "barrier_sha256": {
+    "BARRIERS275.json": "9e1c909b1fa40415664f5f41d045d44375db8050f6c2893ad1b41594054ea037",
+    "CHECKPOINT_AUTH.json": "e93ac59c36c6ed72531f6c1de02db98515007ecb75bd9b6a626ff0888375a424",
+    "CHECKPOINT_FULL.json": "90b65256cc2ad418caf16387be09423c8e16003636600d6171a73a67499398e5",
+    "CHECKPOINT_TINY.json": "3de6daf91d98763fdc79b9eef9a91858d04933ecc468647117e9f61e2e89dd40",
+    "DOMAINS275.json": "b1579e50e033440686e1592ae403405360479a8943cb85d614340fc6e6c24ea8",
+    "MECHANICAL.json": "c556ee9ae228a455729e93c21ea0c31c9c877a8306f73fc8b4a14cda4a8bfe4b",
+    "ROUTE_CONTROLS275.json": "8e9e9e98de6c83f6f11cee27f165a346688486fc05bb71fd64480aec61cdb6ec",
+    "RUP_CHECKER_CONTROLS.json": "de2106e2e72ed56ff320e7ca4422da8abd67a385b7c566ff875aaf15b1335079",
+    "SAT_FULL_PILOT.json": "ac7df17d0da82fbb6b028beb0bd12226dfbdf3210b3c9b7930400dc4781d51cb",
+    "SAT_TINY_CONTROLS.json": "f61c43abb3e14ba925fd6be29f378181c7f1a16e56f30fa2f07f981fdf636ba4",
+    "SYMMETRY275.json": "6a1bf7961eccaadcce37dd182f4b551153a9c77018b27cd0dba23f11af7af830",
+    "TINY275.json": "e89c1cbad8d22303b9aa60fb71337f9c1593716f9ba181ab5af7f5f7186dc77e"
+  },
+  "budget_change": "queue 100 specified 1800; this task specifies 900, not 1800",
+  "cases": [
+    223001000,
+    223001001,
+    223001002,
+    223001003
+  ],
+  "cp_seed": 275,
+  "dependencies": {
+    "ortools": "9.15.6755",
+    "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]",
+    "python_sat": "1.9.dev17"
+  },
+  "forecast_seconds": 9400,
+  "input_pin_sha256": "9192c56395730e7139426d8ec2825d37d43f8458304abb7d83693cb6bd1c7c01",
+  "order": "ascending, CP-SAT then CaDiCaL",
+  "proof_check_seconds": 60,
+  "publication_reserve_seconds": 1800,
+  "remaining_at_freeze_seconds": 14002.507184,
+  "sat": "python-sat CaDiCaL 195 default",
+  "scope": "fixed S, readers, identity deck, planted equality class blocked; no source or language",
+  "solver_seconds_per_case_backend": 900,
+  "source_sha256": {
+    "aggregate275.py": "b1459b2f8d0491845feeeb7e6654ea0e2f0ec8897e5f075abfd85d53fadc64cc",
+    "barriers275.py": "aaf85bdfcacde2106dde7d1885303ae0a0146700b30c9bf81c5461e14196fccb",
+    "cp275.py": "848809c8d614e93d8b7f767dd3ce85db6ade74c4a3431aee9ff21b09f0204147",
+    "main275.py": "3d2e9ff0d03206b74d0afe4293cfb30216176848a9ed97c9179f15a93eb32fe0",
+    "model235.py": "054788359e588ab04fe77bd1cca398f65e0fea3dd73a2893984bb0e1ab80733b",
+    "route_controls275.py": "f71bb10d52588ea88653f54bfc2891498045b449023c81c110ab4e437b3b8765",
+    "routes275.py": "8d2fef135d8e41eb74c46b0890e1dbc2773f09ad3b7239d7f685450fd2aa2e54",
+    "rup235.cpp": "826bd6b75e290d13a853dbc34a4297d85e44ac51b0c8c4b57698d8ceb7fc24b8",
+    "sat235.py": "fc7db820707644592124400104a68a180ed8b494a1393170b0a8f21166022043",
+    "symmetry275.py": "98e5224cf9fdb7678588914e2cceb3f8239ab7de01df95583175eaefdd276065",
+    "tiny275.py": "013d5421909bb1d1139415f3983c89a06ddb16c9a432483377babe6f8bbb9e69",
+    "worker275.py": "489d055af6d700567d4557dec79f3897f6c94690c5605814d1da486129ee578d"
+  },
+  "start_utc": "2026-10-29T19:40:03Z",
+  "symmetry": "none",
+  "threads": 1,
+  "utc": "2026-10-29T19:46:40.493235+00:00"
+}
