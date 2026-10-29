@@ -1,0 +1,39 @@
+{
+  "task": "Step 170, lane 5: equivalence-class calibration and ciphertext-only N=11 rung",
+  "start_utc": "2026-10-29T15:24:57+00:00",
+  "cap_awake_seconds": 12600,
+  "resources": {"worker_processes": 1, "numerical_threads": 1, "subagents": 0},
+  "scope": "Synthetic only. Never read/hash/fit Eye data, private fixtures, scratch, step123 or step163 outputs. New writes only under task directory plus its report and step170 pending handoff. Shared ledgers/maps remain untouched.",
+  "generator": "Unchanged step142 plant(params(N), tag), retaining its 142000000 internal salt. Tags: pilot170000000/1, class-calibration170000100-107, N11 recovery170100000-003, N17 recovery170100600-601. Pilot excluded from later stages.",
+  "classes": {
+    "plaintext_class": "Complete nine-body decode modulo one global letter bijection, canonicalised by first occurrence in body-major then clock-major traversal; body boundaries retained.",
+    "accuracy": "Maximum number of matching characters under one global bijection, by exhaustive assignment over A letters; Hamming distance equals total characters minus this maximum.",
+    "physical_key_equivalence": "A different physical key in the same plaintext class is never a wrong-class competitor. Exact full re-encryption certifies observed-ciphertext equivalence; equal actions on the reader-reachable closure additionally certify all-plaintext equivalence."
+  },
+  "objective": "Byte-identical step157 objective.py: log P_source(decode_K(C)), exactly the same marginalisation and minus-infinity rules. No new scoring term, tuning, hard support change or source change. Controls and search witnesses must separately pass the unchanged legal-key check.",
+  "stage0": "Reconstruct every one of the 512 step157 controls on fresh regeneration of tags157000100-107, using byte-identical calibrate_v2.py functions. Require exact equality of every control row, eight case summaries, true scores and input/answer hashes, plus386 failed/6zero-probability/114identical ties/6different-positive. STOP on any mismatch. Verify all historical module/seal pins. Hash all task generation/analysis/replay/receipt code and loaded module files, including actual lazy CP build/solve dependencies, before any fresh draw.",
+  "stage1": {
+    "walk": "Start every walk at the planted factor tuple; true readers and S. Uniform random (letter,factor) and unordered replacement pair over all site pairs; exclude the current pair. Accept only legal tuples whose entire ciphertext decodes completely. Rejects do not advance walk length. Factorisations that return to the true key/class are allowed. Independently restart for each endpoint. Cycle endpoint lengths1,2,4,8,16.",
+    "root_check": "Exhaustively enumerate legal complete single-factor neighbours before sampling. An empty list proves the proposed walk cannot leave its start and ends that plant early, without spending15minutes re-proposing known impossibilities.",
+    "denominator": "Binding wrong-class fraction uses all complete recorded endpoints, including repeated physical keys and repeated classes. Also report accepted-move and proposal denominators; no independence claim.",
+    "budget": "At most900monotonic seconds per plant, including walk construction, subject to global cap.",
+    "decision": "After each balanced five-endpoint round: stop that plant if>=12distinct wrong classes; otherwise stop it as HARD-CONSTRAINT-DOMINATED if>=2000complete endpoints and wrong-class fraction<.05. Stage2 requires>=12classes in both plants. Otherwise bypass Stage2 toStage3 only if both plants meet the hard-dominated condition. Otherwise STOP with yield report."
+  },
+  "stage2": {
+    "cases": 8,
+    "controls": "Same complete-preserving walk; target32distinct wrong classes per plant, at most1200seconds per plant. Record the first representative of each (class,walk length), cycling lengths1,2,4,8,16. Stop at the first32distinct classes; keep all represented lengths and report actual yield. Do not count an empty wrong-class set as a demonstrated score win.",
+    "pass": "True class strictly outranks every sampled wrong class in>=7of8plants AND pooled medians of finite true-minus-wrong gaps are non-decreasing at lengths1,2,4,8,16. All five finite-gap groups must be populated; an empty finite group means the median condition is unestablished and FAIL. Infinities never substitute for finite evidence. Report raw per-control gaps and best-global-relabel Hamming distances.",
+    "threshold": "Exactly step157 formula: min(the eight true log scores)-1nat. Freeze computed number before recovery generation. If Stage1 explicitly bypasses Stage2, the predeclared fallback uses the eight exactly replayed step157 true scores, giving-104.7262022332446; label class calibration NOT RUN, never passed. The unchanged search CALIBRATION.pass field denotes authorization by that explicit branch, not evidence that an omitted test passed.",
+    "failure": "STOP: TOO WEAK on a complete calibration failure. No recovery generation/search. Global time exhaustion is an incomplete stage, not TOO WEAK."
+  },
+  "stage3": {
+    "search": "Byte-identical step157 search.py. Unknown sorted readers, S and all actions; unchanged one-thread CP structural hard core, posterior beam8,900seconds including construction and scoring,<=64distinct physical witnesses; original157000000+seen random seed retained. A passive extract wrapper saves every witness for independent replay and does not alter search.",
+    "cases": "4fresh N=11 plants plus4matched nulls, interleaved plant/null by pair. Generation writes answers separately; the input-only worker receives only the ciphertext packet path. Seal every attempted output and full witness catalogue before loading any answers for grading. This is process/dataflow answer withholding, not permission-isolated blindness.",
+    "nulls": "Exactly step157 opening- and within-body-isomorphism-preserving body-specific label shuffles with its original157000000+tag seed salt. Recompute returns. Do not assume common-key infeasibility.",
+    "success": "Selected top-score witness has>=.98accuracy under best global relabelling; every difference certified via two legal complete plaintext/key witnesses re-encrypting to the identical full ciphertext (or stronger R-closure); selected witness exactly re-encrypts all messages. Null clean iff no witness score strictly above frozen threshold.",
+    "reading": "PASS iff>=3/4plants and4/4nulls clean; PARTIAL if1-2/4plants; FAIL if0/4plants. If>=3plants but dirty nulls, report FAIL (null criterion), with counts. No owner gate credit for unattempted or capped no-witness trials. Attribute failed plant to score if a wrong selected witness scores>=truth; otherwise search. No witness is search failure, not score evidence."
+  },
+  "stage4": "Only if N11PASS and>=3600seconds remain,2N17plants plus2nulls with same algorithm/settings/threshold and separate pilot reporting. No Eye run is authorized by this synthetic task.",
+  "verification": "Independent JavaScript code replays legality, complete decoding, re-encryption and first-occurrence canonicalisation of all claimed control/recovery witnesses; brute-force letter assignment verifies accuracy. Regenerate packets and keys from tags for a separate seed replay. Hash ignored bulk in committed manifest.",
+  "global_time": "Record UTC start and persisted monotonic baseline. Clock before and checkpoint after each stage/case. Reserve final300seconds for verification/documentation/Git. Do not begin a900second recovery case with<1220seconds remaining. Stop at global cap and label missing work precisely. No busy-wait, sleep, helper leftovers or other-process intervention."
+}
