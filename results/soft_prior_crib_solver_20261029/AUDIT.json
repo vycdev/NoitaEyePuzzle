@@ -1,0 +1,121 @@
+{
+  "checkpoint": {
+    "awake_seconds": 747.6390960410936,
+    "monotonic": 962692.538954083,
+    "remaining_seconds": 11852.360903958906,
+    "stage": "postcalibration_audit_checkpoint",
+    "utc": "2026-10-29T15:15:26.640256+00:00"
+  },
+  "controls": 512,
+  "counts": {
+    "class_reconstructions": 882,
+    "complete_decode_source_zero": 6,
+    "complete_reencryptions": 126,
+    "incomplete_hard_decode": 386,
+    "legal_controls": 512
+  },
+  "levels": {
+    "1": {
+      "actual_action_cell_hamming_max": 4,
+      "actual_action_cell_hamming_min": 3,
+      "all_gap_median": 0.0,
+      "complete_decode": 69,
+      "controls": 128,
+      "finite_gap_median": 0.0,
+      "positive_source": 69,
+      "same_plaintext_ties": 66
+    },
+    "2": {
+      "actual_action_cell_hamming_max": 8,
+      "actual_action_cell_hamming_min": 3,
+      "all_gap_median": "+inf",
+      "complete_decode": 34,
+      "controls": 128,
+      "finite_gap_median": 0.0,
+      "positive_source": 33,
+      "same_plaintext_ties": 32
+    },
+    "4": {
+      "actual_action_cell_hamming_max": 16,
+      "actual_action_cell_hamming_min": 7,
+      "all_gap_median": "+inf",
+      "complete_decode": 5,
+      "controls": 128,
+      "finite_gap_median": 0.0,
+      "positive_source": 5,
+      "same_plaintext_ties": 4
+    }
+  },
+  "local_optima_certified": 384,
+  "no_model_exclusion": true,
+  "null_run": false,
+  "positive_source_different_texts": [
+    {
+      "anonymous_accuracy": 0.708029197080292,
+      "case": 157000100,
+      "characters": 137,
+      "gap": 26.752859672056914,
+      "kind": "hill_climb",
+      "literal_correct": 97,
+      "ordinal": 54,
+      "start_corruption_factors": 4
+    },
+    {
+      "anonymous_accuracy": 0.8102189781021898,
+      "case": 157000101,
+      "characters": 137,
+      "gap": 35.52307056865533,
+      "kind": "prefix",
+      "literal_correct": 111,
+      "ordinal": 4,
+      "start_corruption_factors": 1
+    },
+    {
+      "anonymous_accuracy": 0.9343065693430657,
+      "case": 157000101,
+      "characters": 137,
+      "gap": 12.313353449435837,
+      "kind": "hill_climb",
+      "literal_correct": 128,
+      "ordinal": 16,
+      "start_corruption_factors": 1
+    },
+    {
+      "anonymous_accuracy": 0.8467153284671532,
+      "case": 157000107,
+      "characters": 137,
+      "gap": 15.077367323532101,
+      "kind": "hill_climb",
+      "literal_correct": 116,
+      "ordinal": 28,
+      "start_corruption_factors": 1
+    },
+    {
+      "anonymous_accuracy": 0.8467153284671532,
+      "case": 157000107,
+      "characters": 137,
+      "gap": 15.077367323532101,
+      "kind": "hill_climb",
+      "literal_correct": 116,
+      "ordinal": 30,
+      "start_corruption_factors": 1
+    },
+    {
+      "anonymous_accuracy": 0.8540145985401459,
+      "case": 157000107,
+      "characters": 137,
+      "gap": 20.24748483576832,
+      "kind": "hill_climb",
+      "literal_correct": 117,
+      "ordinal": 46,
+      "start_corruption_factors": 2
+    }
+  ],
+  "recovery_run": false,
+  "same_plaintext_tied_controls": 114,
+  "same_text_all_plaintext_graph_certificates": 111,
+  "same_text_packet_only_certificates": 3,
+  "source_terms_diagnosis": "All source terms are identical when the full decoded plaintext is identical. Six of eight cases contain such equal-score physical alternatives. This is key nonidentifiability, not a demonstrated failure to rank different plaintexts. All six positive-source different-text controls score lower.",
+  "unique_terminal_physical_keys": 467,
+  "verdict": "PASS_IMPLEMENTATION_TOO_WEAK_CALIBRATION"
+}
