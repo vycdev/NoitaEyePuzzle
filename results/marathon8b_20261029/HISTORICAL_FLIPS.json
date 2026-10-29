@@ -1,0 +1,101 @@
+{
+  "audits": [
+    {
+      "path": "marathon7_20261029/CONTROLS.json",
+      "sha256": "fce86213ef7568d7d65a6c89d33fa83c38f479bf79173d98fcbc5e78131e5525",
+      "scalar_comparisons": 18,
+      "flips": []
+    },
+    {
+      "path": "marathon7_20261029/ENCODERS.json",
+      "sha256": "a1113f3729f13b57478ac7c9aa7e8ead5a03cf5e2d7fe36c4bd0bd868a597526",
+      "scalar_comparisons": 126,
+      "flips": []
+    },
+    {
+      "path": "t01_tracker_followup_20261029/ABLATIONS.json",
+      "sha256": "4191c5314176062f9788e2ed0aecc5577a8848203a0b167ec715c76abd5b3764",
+      "scalar_comparisons": 24,
+      "flips": []
+    },
+    {
+      "path": "t01_tracker_followup_20261029/CONFIRMATION.json",
+      "sha256": "0f45557e9692a734fb7ac0339ee41d900002b873c7f0686c91de5ff8e487d3b2",
+      "scalar_comparisons": 24,
+      "flips": []
+    },
+    {
+      "path": "tracker_cyclic_embedding_20261029/CONFIRMATION.json",
+      "sha256": "e993a22de112f9ff4c026d4f9b7fa14faa12cd3ca4fdb9f5428c8a6f33f4d2d8",
+      "scalar_comparisons": 18,
+      "flips": []
+    },
+    {
+      "path": "card_redteam_20261029/STAGE2.json",
+      "sha256": "824eb58f934f475c7b7f23f5585f5e45928f95b9e34f0ea18c869fcc7f36e815",
+      "scalar_comparisons": 42,
+      "flips": []
+    },
+    {
+      "path": "card_redteam_20261029/STAGE3.json",
+      "sha256": "ca078c1253cafe215f1651be566d9871fadc186766aa177c282b285f9b15b672",
+      "scalar_comparisons": 18,
+      "flips": []
+    },
+    {
+      "path": "marathon8_20261029/CONTROLS.json",
+      "sha256": "aba6a3a0af18bc1c893994880928480d871627aedde14c473769f61657061d8c",
+      "scalar_comparisons": 18,
+      "flips": [
+        {
+          "path": "summary/full/scalars/flatness",
+          "item": "flatness",
+          "central95": [
+            84.3271665043817,
+            155.4469328140214
+          ],
+          "v1": false,
+          "v2": true
+        },
+        {
+          "path": "summary/shuffled/scalars/flatness",
+          "item": "flatness",
+          "central95": [
+            84.3271665043817,
+            155.4469328140214
+          ],
+          "v1": false,
+          "v2": true
+        }
+      ]
+    }
+  ],
+  "item_flips": [
+    {
+      "file": "marathon8_20261029/CONTROLS.json",
+      "path": "summary/full/scalars/flatness",
+      "item": "flatness",
+      "central95": [
+        84.3271665043817,
+        155.4469328140214
+      ],
+      "v1": false,
+      "v2": true
+    },
+    {
+      "file": "marathon8_20261029/CONTROLS.json",
+      "path": "summary/shuffled/scalars/flatness",
+      "item": "flatness",
+      "central95": [
+        84.3271665043817,
+        155.4469328140214
+      ],
+      "v1": false,
+      "v2": true
+    }
+  ],
+  "scope": "Saved card receipts steps78,79,80,82,85; steps81/83 have power stops, no card acceptance; concurrent step84 not inspected. No older cohort regenerated.",
+  "whole_card_verdict_flips": 0,
+  "whole_card_reason": "The only changed item decisions are full/shuffled step85 flatness; both retain other failures.",
+  "step85_gate": "Old gate changes from stop to pass under v2; this task additionally makes full nonbinding."
+}

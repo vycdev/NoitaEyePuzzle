@@ -1,0 +1,199 @@
+{
+  "personas_are_reasoning_roles_not_subagents": true,
+  "encoders": [
+    {
+      "id": "B01",
+      "persona": "change-ringing bell ringer",
+      "name": "Reader-safe 24-row place-notation lead",
+      "scoped_new": true,
+      "nondeck_by_construction": false,
+      "no_double_reason": "B01: updated reader bank excludes old emitter; B02: previous face removed; C01/C02: inner legal m8/full bank prevents doubles for all recoded inputs.",
+      "equations": "A letter chooses a fixed 24-row product; each row fixes one place and swaps adjacent pairs to each side, followed by a lead shift. Read then pull back. Reject action keys whose updated reader bank contains the old emitting site.",
+      "overlap_checked": "Marathon1 pile/ternary deals; IDEAS lines1113,6586; IM6-M04 line252: restricted commutator prior differs from local place notation.",
+      "mechanical_bits_upper_bound": {
+        "en": 4881.825531262301,
+        "fi": 5377.244628470879
+      },
+      "mechanical_bits_scope": "Conservative encoding upper bound on used parameters; rejection/gauges can reduce entropy. Fixed variant/voice/route constants add zero key bits.",
+      "deduced_key_bits": 0
+    },
+    {
+      "id": "B02",
+      "persona": "change-ringing bell ringer",
+      "name": "Plain-hunt calls with excluded previous bell",
+      "scoped_new": false,
+      "nondeck_by_construction": false,
+      "no_double_reason": "B01: updated reader bank excludes old emitter; B02: previous face removed; C01/C02: inner legal m8/full bank prevents doubles for all recoded inputs.",
+      "equations": "Advance 1+a mod7 alternating odd/even hunt rows after each emission; choose letter rank from the current phased bell order with previous face omitted.",
+      "overlap_checked": "IM6-M15 packet reversal; generic deck moves and IM7-R01 line127. A restricted move extension, not abstract-family novelty.",
+      "mechanical_bits_upper_bound": {
+        "en": 591.9282442264441,
+        "fi": 611.0009002402984
+      },
+      "mechanical_bits_scope": "Conservative encoding upper bound on used parameters; rejection/gauges can reduce entropy. Fixed variant/voice/route constants add zero key bits.",
+      "deduced_key_bits": 0
+    },
+    {
+      "id": "T01",
+      "persona": "telegraph codebook clerk",
+      "name": "Morse-duration distributor register",
+      "scoped_new": true,
+      "nondeck_by_construction": true,
+      "no_double_reason": "All instantaneous outputs are injective and exclude previous symbol.",
+      "equations": "Feed each letter Morse mark/space sequence through a seven-bit shift register; Gray-code/XOR order, common output phase and previous-label omission.",
+      "overlap_checked": "IM7-N01/N02 lines133-134 use homophone columns; IM7-T02 line136 uses fixed tracker phase rows; neither serializes variable Morse events into a register.",
+      "mechanical_bits_upper_bound": {
+        "en": 598.9282442264441,
+        "fi": 618.0009002402984
+      },
+      "mechanical_bits_scope": "Conservative encoding upper bound on used parameters; rejection/gauges can reduce entropy. Fixed variant/voice/route constants add zero key bits.",
+      "deduced_key_bits": 0
+    },
+    {
+      "id": "T02",
+      "persona": "telegraph codebook clerk",
+      "name": "Five-unit teleprinter mark/space distributor",
+      "scoped_new": false,
+      "nondeck_by_construction": true,
+      "no_double_reason": "All instantaneous outputs are injective and exclude previous symbol.",
+      "equations": "Five-bit ordinal popcounts drive mark and gap counters; their affine83 distributor orders the punctured output bank.",
+      "overlap_checked": "IM7-L01/G01 lines129,137 already scalar transducers; this is a restricted timing prior.",
+      "mechanical_bits_upper_bound": {
+        "en": 591.9282442264441,
+        "fi": 611.0009002402984
+      },
+      "mechanical_bits_scope": "Conservative encoding upper bound on used parameters; rejection/gauges can reduce entropy. Fixed variant/voice/route constants add zero key bits.",
+      "deduced_key_bits": 0
+    },
+    {
+      "id": "G01",
+      "persona": "speedrunner manipulating game RNG",
+      "name": "Input-dependent rejection-tape consumption",
+      "scoped_new": true,
+      "nondeck_by_construction": true,
+      "no_double_reason": "All instantaneous outputs are injective and exclude previous symbol.",
+      "equations": "LCG tape draws distinct nonzero relative offsets by rejection; after emission advance 1+a mod5 further calls. Exact decoder consumes the same tape.",
+      "overlap_checked": "Marathon3 P1/P2, IDEAS8515-8516 use one draw or shuffle per letter; its NEXT proposed plaintext-dependent RNG call counts but did not execute them. No literal seed fit.",
+      "mechanical_bits_upper_bound": {
+        "en": 444.8993006704089,
+        "fi": 444.8993006704089
+      },
+      "mechanical_bits_scope": "Conservative encoding upper bound on used parameters; rejection/gauges can reduce entropy. Fixed variant/voice/route constants add zero key bits.",
+      "deduced_key_bits": 0
+    },
+    {
+      "id": "G02",
+      "persona": "speedrunner manipulating game RNG",
+      "name": "Space rollback RNG route",
+      "scoped_new": false,
+      "nondeck_by_construction": true,
+      "no_double_reason": "All instantaneous outputs are injective and exclude previous symbol.",
+      "equations": "State-seeded permutation punctured at previous output; ordinary letters advance LCG, space inverts one LCG step; a mod3 extra calls follow.",
+      "overlap_checked": "Marathon3 P1-P3 RNG families and IM7-L01; conservatively an RNG-state extension.",
+      "mechanical_bits_upper_bound": {
+        "en": 622.9282442264441,
+        "fi": 642.0009002402984
+      },
+      "mechanical_bits_scope": "Conservative encoding upper bound on used parameters; rejection/gauges can reduce entropy. Fixed variant/voice/route constants add zero key bits.",
+      "deduced_key_bits": 0
+    },
+    {
+      "id": "J01",
+      "persona": "jacquard-loom weaver",
+      "name": "Punched lift-plan XOR chain",
+      "scoped_new": true,
+      "nondeck_by_construction": true,
+      "no_double_reason": "All instantaneous outputs are injective and exclude previous symbol.",
+      "equations": "Eight shaft bits rotate after XOR with per-letter punched card; rank83 fixed warp masks by raised-shaft overlap, priority ties, phase and previous exclusion.",
+      "overlap_checked": "IM7-T01 line135 ranks by pitch/age/amplitude; IM6-M13 line261 uses pin wheels; Boolean lift-plan parity and warp masks differ mechanically.",
+      "mechanical_bits_upper_bound": {
+        "en": 1893.827544896853,
+        "fi": 1936.900200910707
+      },
+      "mechanical_bits_scope": "Conservative encoding upper bound on used parameters; rejection/gauges can reduce entropy. Fixed variant/voice/route constants add zero key bits.",
+      "deduced_key_bits": 0
+    },
+    {
+      "id": "J02",
+      "persona": "jacquard-loom weaver",
+      "name": "Doubleweave alternating sheds",
+      "scoped_new": false,
+      "nondeck_by_construction": true,
+      "no_double_reason": "All instantaneous outputs are injective and exclude previous symbol.",
+      "equations": "Two lift registers exchange after each punched card; two-layer popcount warp score defines a punctured bank.",
+      "overlap_checked": "Extension of J01 and IM7 tracker priority rankers; no new-family credit.",
+      "mechanical_bits_upper_bound": {
+        "en": 1893.827544896853,
+        "fi": 1936.900200910707
+      },
+      "mechanical_bits_scope": "Conservative encoding upper bound on used parameters; rejection/gauges can reduce entropy. Fixed variant/voice/route constants add zero key bits.",
+      "deduced_key_bits": 0
+    },
+    {
+      "id": "S01",
+      "persona": "railway interlocking signalman",
+      "name": "Three-tick conflicting-route locks",
+      "scoped_new": true,
+      "nondeck_by_construction": true,
+      "no_double_reason": "All instantaneous outputs are injective and exclude previous symbol.",
+      "equations": "Eight circular routes conflict with neighbours. Requests for a locked route are denied. Grants expire after three events; locked/unlocked warp groups and priority define output rank.",
+      "overlap_checked": "IM6-M16 phrase cache line264 and IM7-T01 voice stealing line135 have no conflicting-route grant/deny state. No graph-path Eye test.",
+      "mechanical_bits_upper_bound": {
+        "en": 1005.8275448968529,
+        "fi": 1024.900200910707
+      },
+      "mechanical_bits_scope": "Conservative encoding upper bound on used parameters; rejection/gauges can reduce entropy. Fixed variant/voice/route constants add zero key bits.",
+      "deduced_key_bits": 0
+    },
+    {
+      "id": "S02",
+      "persona": "railway interlocking signalman",
+      "name": "Bidirectional block token instrument",
+      "scoped_new": false,
+      "nondeck_by_construction": true,
+      "no_double_reason": "All instantaneous outputs are injective and exclude previous symbol.",
+      "equations": "A token advances a+1 blocks, reversing on spaces; cyclic distance order with phase and previous-label exclusion encodes requests.",
+      "overlap_checked": "IM7-L01/G01 scalar transducers lines129,137; conservative cyclic-state extension.",
+      "mechanical_bits_upper_bound": {
+        "en": 591.9282442264441,
+        "fi": 611.0009002402984
+      },
+      "mechanical_bits_scope": "Conservative encoding upper bound on used parameters; rejection/gauges can reduce entropy. Fixed variant/voice/route constants add zero key bits.",
+      "deduced_key_bits": 0
+    },
+    {
+      "id": "C01",
+      "persona": "responsorial psalm cantor (source side)",
+      "name": "Lag30 versicle innovation recoder plus m8",
+      "scoped_new": true,
+      "nondeck_by_construction": false,
+      "no_double_reason": "B01: updated reader bank excludes old emitter; B02: previous face removed; C01/C02: inner legal m8/full bank prevents doubles for all recoded inputs.",
+      "equations": "Before m8, encode a[t]-a[t-30] modA (zero predictor before30); reconstruct plaintext causally after m8 decoding.",
+      "overlap_checked": "IM5-U3/IDEAS521 copies a source motif; IM7-H01/H02 lines131-132 are adaptive output rankers. This tests reversible source innovation recoding rather than changing copy rate.",
+      "mechanical_bits_upper_bound": {
+        "en": 3527.2851264636565,
+        "fi": 3826.210923064563
+      },
+      "mechanical_bits_scope": "Conservative encoding upper bound on used parameters; rejection/gauges can reduce entropy. Fixed variant/voice/route constants add zero key bits.",
+      "deduced_key_bits": 0
+    },
+    {
+      "id": "C02",
+      "persona": "responsorial psalm cantor (source side)",
+      "name": "Mirrored five-token antiphon predictor plus full",
+      "scoped_new": false,
+      "nondeck_by_construction": false,
+      "no_double_reason": "B01: updated reader bank excludes old emitter; B02: previous face removed; C01/C02: inner legal m8/full bank prevents doubles for all recoded inputs.",
+      "equations": "Predict the reversed previous complete five-token cell and encode modular residuals under full; first cell uses zero predictor.",
+      "overlap_checked": "Extension of C01; IM5-U3/IDEAS521 is the nearest source grammar. No extra novelty credit for a different predictor.",
+      "mechanical_bits_upper_bound": {
+        "en": 12168.326494396255,
+        "fi": 13427.367998545227
+      },
+      "mechanical_bits_scope": "Conservative encoding upper bound on used parameters; rejection/gauges can reduce entropy. Fixed variant/voice/route constants add zero key bits.",
+      "deduced_key_bits": 0
+    }
+  ],
+  "new_count": 6,
+  "novelty_scope": "New against inspected exact ledger scopes, not worldwide novelty. No exact closed target test repeated."
+}

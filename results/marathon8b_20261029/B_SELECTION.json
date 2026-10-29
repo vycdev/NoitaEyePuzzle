@@ -1,0 +1,3064 @@
+{
+  "selected": [
+    "B01",
+    "S02",
+    "T01",
+    "S01",
+    "C01",
+    "B02"
+  ],
+  "ranking": [
+    {
+      "id": "B01",
+      "rank": [
+        28,
+        28,
+        -0.40807931029609557
+      ]
+    },
+    {
+      "id": "S02",
+      "rank": [
+        19,
+        17,
+        -0.34869717552333973
+      ]
+    },
+    {
+      "id": "T01",
+      "rank": [
+        12,
+        10,
+        -0.37259307295992805
+      ]
+    },
+    {
+      "id": "S01",
+      "rank": [
+        4,
+        3,
+        -0.38910318366752933
+      ]
+    },
+    {
+      "id": "C01",
+      "rank": [
+        0,
+        0,
+        -0.06295221285838384
+      ]
+    },
+    {
+      "id": "B02",
+      "rank": [
+        0,
+        0,
+        -0.37796946404475057
+      ]
+    },
+    {
+      "id": "G01",
+      "rank": [
+        0,
+        0,
+        -0.39393463095331366
+      ]
+    },
+    {
+      "id": "J01",
+      "rank": [
+        0,
+        0,
+        -0.4448485984218675
+      ]
+    },
+    {
+      "id": "J02",
+      "rank": [
+        0,
+        0,
+        -0.4687182291862497
+      ]
+    },
+    {
+      "id": "C02",
+      "rank": [
+        0,
+        0,
+        -0.48612252102143194
+      ]
+    },
+    {
+      "id": "T02",
+      "rank": [
+        0,
+        0,
+        -0.4948430477638984
+      ]
+    },
+    {
+      "id": "G02",
+      "rank": [
+        0,
+        0,
+        -0.5035174457699544
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "B01",
+      "name": "Reader-safe 24-row place-notation lead",
+      "scoped_new": true,
+      "roundtrips": 32,
+      "pilot_power": true,
+      "pilot_tests": [
+        {
+          "item": "flatness",
+          "control": "m8",
+          "raw_p": 9.812358629645631e-08,
+          "corrected12_p": 1.1774830355574757e-06
+        },
+        {
+          "item": "flatness",
+          "control": "full",
+          "raw_p": 0.0675607920445091,
+          "corrected12_p": 0.8107295045341092
+        },
+        {
+          "item": "b",
+          "control": "m8",
+          "raw_p": 0.012129151937366611,
+          "corrected12_p": 0.14554982324839932
+        },
+        {
+          "item": "b",
+          "control": "full",
+          "raw_p": 0.06819734039117728,
+          "corrected12_p": 0.8183680846941274
+        },
+        {
+          "item": "bc",
+          "control": "m8",
+          "raw_p": 0.00048025361301606465,
+          "corrected12_p": 0.005763043356192776
+        },
+        {
+          "item": "bc",
+          "control": "full",
+          "raw_p": 0.34472558295604416,
+          "corrected12_p": 1
+        },
+        {
+          "item": "T_b",
+          "control": "m8",
+          "raw_p": 2.049181045893472e-09,
+          "corrected12_p": 2.4590172550721664e-08
+        },
+        {
+          "item": "T_b",
+          "control": "full",
+          "raw_p": 0.04798063881039263,
+          "corrected12_p": 0.5757676657247115
+        },
+        {
+          "item": "T_bc",
+          "control": "m8",
+          "raw_p": 1.830906405875277e-13,
+          "corrected12_p": 2.197087687050332e-12
+        },
+        {
+          "item": "T_bc",
+          "control": "full",
+          "raw_p": 0.8012872489060895,
+          "corrected12_p": 1
+        },
+        {
+          "item": "EW_b",
+          "control": "m8",
+          "raw_p": 0.02818224958529814,
+          "corrected12_p": 0.3381869950235777
+        },
+        {
+          "item": "EW_b",
+          "control": "full",
+          "raw_p": 0.6222268762055116,
+          "corrected12_p": 1
+        }
+      ],
+      "pilot_card": {
+        "n": 32,
+        "scalars": {
+          "flatness": {
+            "central95": [
+              89.01460564751704,
+              155.12366114897762
+            ],
+            "central50": [
+              105.17818889970789,
+              140.73807205452775
+            ],
+            "median": 121.66504381694256,
+            "eye": 155.4469328140214,
+            "pass": false,
+            "le": 32,
+            "ge": 0
+          },
+          "b": {
+            "central95": [
+              57.08675799086758,
+              105.0296803652968
+            ],
+            "central50": [
+              75.27853881278538,
+              93.09132420091325
+            ],
+            "median": 83.4269406392694,
+            "eye": 110.9041095890411,
+            "pass": false,
+            "le": 32,
+            "ge": 0
+          },
+          "bc": {
+            "central95": [
+              61.59395973154363,
+              105.62544169611307
+            ],
+            "central50": [
+              71.84905660377359,
+              89.78487394957983
+            ],
+            "median": 80.77397260273973,
+            "eye": 92.26900584795321,
+            "pass": true,
+            "le": 25,
+            "ge": 7
+          },
+          "T_b": {
+            "central95": [
+              6645.505190311419,
+              7179.309111880046
+            ],
+            "central50": [
+              6771.106113033448,
+              6896.7070357554785
+            ],
+            "median": 6833.906574394464,
+            "eye": 7116.508650519031,
+            "pass": true,
+            "le": 31,
+            "ge": 1
+          },
+          "T_bc": {
+            "central95": [
+              6481.27147766323,
+              7133.579759862779
+            ],
+            "central50": [
+              6689.148148148148,
+              6895.675126903553
+            ],
+            "median": 6790.574774774775,
+            "eye": 6863.093117408906,
+            "pass": true,
+            "le": 23,
+            "ge": 9
+          },
+          "EW_b": {
+            "central95": [
+              -0.218668411317413,
+              0.17692747365782124
+            ],
+            "central50": [
+              -0.062206927090715625,
+              0.06739331513565985
+            ],
+            "median": 0.016684779720386372,
+            "eye": 0.08782557042401293,
+            "pass": true,
+            "le": 25,
+            "ge": 7
+          }
+        },
+        "structure": {
+          "passages": {
+            "hits": [
+              28,
+              28
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "extras": {
+            "hits": [
+              29,
+              29
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "max_offsets": {
+            "hits": [
+              29,
+              29
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "closures": {
+            "hits": [
+              28,
+              28
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "noncommuting": {
+            "hits": [
+              28,
+              28
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "triangle_agreements": {
+            "hits": [
+              28,
+              28
+            ],
+            "required": 4,
+            "pass": true
+          }
+        },
+        "joint": [
+          28,
+          28
+        ],
+        "doubles": 0,
+        "failed": [
+          "flatness",
+          "b"
+        ],
+        "pass": false
+      },
+      "cheap_failed": [],
+      "rank": [
+        28,
+        28,
+        -0.40807931029609557
+      ],
+      "verdict": "SURVIVOR"
+    },
+    {
+      "id": "B02",
+      "name": "Plain-hunt calls with excluded previous bell",
+      "scoped_new": false,
+      "roundtrips": 32,
+      "pilot_power": true,
+      "pilot_tests": [
+        {
+          "item": "flatness",
+          "control": "m8",
+          "raw_p": 1.4498189559778126e-11,
+          "corrected12_p": 1.7397827471733752e-10
+        },
+        {
+          "item": "flatness",
+          "control": "full",
+          "raw_p": 0.7377205438272811,
+          "corrected12_p": 1
+        },
+        {
+          "item": "b",
+          "control": "m8",
+          "raw_p": 2.853484008384479e-05,
+          "corrected12_p": 0.0003424180810061375
+        },
+        {
+          "item": "b",
+          "control": "full",
+          "raw_p": 0.5546257256258886,
+          "corrected12_p": 1
+        },
+        {
+          "item": "bc",
+          "control": "m8",
+          "raw_p": 2.7240182986027894e-05,
+          "corrected12_p": 0.00032688219583233474
+        },
+        {
+          "item": "bc",
+          "control": "full",
+          "raw_p": 0.9608743031074743,
+          "corrected12_p": 1
+        },
+        {
+          "item": "T_b",
+          "control": "m8",
+          "raw_p": 0.006894799312814145,
+          "corrected12_p": 0.08273759175376974
+        },
+        {
+          "item": "T_b",
+          "control": "full",
+          "raw_p": 1.9069186844977526e-09,
+          "corrected12_p": 2.288302421397303e-08
+        },
+        {
+          "item": "T_bc",
+          "control": "m8",
+          "raw_p": 8.312700590088998e-05,
+          "corrected12_p": 0.0009975240708106799
+        },
+        {
+          "item": "T_bc",
+          "control": "full",
+          "raw_p": 3.24267515838662e-09,
+          "corrected12_p": 3.891210190063944e-08
+        },
+        {
+          "item": "EW_b",
+          "control": "m8",
+          "raw_p": 0.00037723002218284843,
+          "corrected12_p": 0.004526760266194181
+        },
+        {
+          "item": "EW_b",
+          "control": "full",
+          "raw_p": 0.3737808337081505,
+          "corrected12_p": 1
+        }
+      ],
+      "pilot_card": {
+        "n": 32,
+        "scalars": {
+          "flatness": {
+            "central95": [
+              78.6699123661149,
+              143.00097370983448
+            ],
+            "central50": [
+              101.7838364167478,
+              125.54430379746836
+            ],
+            "median": 115.36124634858812,
+            "eye": 155.4469328140214,
+            "pass": false,
+            "le": 32,
+            "ge": 0
+          },
+          "b": {
+            "central95": [
+              58.981735159817354,
+              101.61872146118722
+            ],
+            "central50": [
+              68.26712328767124,
+              88.16438356164383
+            ],
+            "median": 74.14155251141553,
+            "eye": 110.9041095890411,
+            "pass": false,
+            "le": 32,
+            "ge": 0
+          },
+          "bc": {
+            "central95": [
+              58.981735159817354,
+              101.61872146118722
+            ],
+            "central50": [
+              69.97260273972603,
+              88.73287671232876
+            ],
+            "median": 78.6622340425532,
+            "eye": 92.26900584795321,
+            "pass": true,
+            "le": 28,
+            "ge": 4
+          },
+          "T_b": {
+            "central95": [
+              6598.404844290658,
+              7163.608996539792
+            ],
+            "central50": [
+              6896.7070357554785,
+              7069.40830449827
+            ],
+            "median": 6959.507497116494,
+            "eye": 7116.508650519031,
+            "pass": true,
+            "le": 28,
+            "ge": 5
+          },
+          "T_bc": {
+            "central95": [
+              6598.404844290658,
+              7163.608996539792
+            ],
+            "central50": [
+              6896.7070357554785,
+              7075.606741573034
+            ],
+            "median": 6959.507497116494,
+            "eye": 6863.093117408906,
+            "pass": true,
+            "le": 6,
+            "ge": 26
+          },
+          "EW_b": {
+            "central95": [
+              -0.2331264776275867,
+              0.17908442673292319
+            ],
+            "central50": [
+              -0.08455177871345505,
+              0.03672283539607824
+            ],
+            "median": -0.03702038191223043,
+            "eye": 0.08782557042401293,
+            "pass": true,
+            "le": 27,
+            "ge": 5
+          }
+        },
+        "structure": {
+          "passages": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "extras": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "max_offsets": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "closures": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "noncommuting": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "triangle_agreements": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          }
+        },
+        "joint": [
+          0,
+          0
+        ],
+        "doubles": 0,
+        "failed": [
+          "flatness",
+          "b",
+          "passages",
+          "extras",
+          "max_offsets",
+          "closures",
+          "noncommuting",
+          "triangle_agreements"
+        ],
+        "pass": false
+      },
+      "cheap_failed": [],
+      "rank": [
+        0,
+        0,
+        -0.37796946404475057
+      ],
+      "verdict": "SURVIVOR"
+    },
+    {
+      "id": "T01",
+      "name": "Morse-duration distributor register",
+      "scoped_new": true,
+      "roundtrips": 32,
+      "pilot_power": true,
+      "pilot_tests": [
+        {
+          "item": "flatness",
+          "control": "m8",
+          "raw_p": 1.5069024292072513e-08,
+          "corrected12_p": 1.8082829150487016e-07
+        },
+        {
+          "item": "flatness",
+          "control": "full",
+          "raw_p": 0.25028521226187384,
+          "corrected12_p": 1
+        },
+        {
+          "item": "b",
+          "control": "m8",
+          "raw_p": 0.000258430431374271,
+          "corrected12_p": 0.0031011651764912525
+        },
+        {
+          "item": "b",
+          "control": "full",
+          "raw_p": 0.4605050685287365,
+          "corrected12_p": 1
+        },
+        {
+          "item": "bc",
+          "control": "m8",
+          "raw_p": 6.472261977868857e-05,
+          "corrected12_p": 0.0007766714373442628
+        },
+        {
+          "item": "bc",
+          "control": "full",
+          "raw_p": 0.8964824343612243,
+          "corrected12_p": 1
+        },
+        {
+          "item": "T_b",
+          "control": "m8",
+          "raw_p": 0.6695300892277445,
+          "corrected12_p": 1
+        },
+        {
+          "item": "T_b",
+          "control": "full",
+          "raw_p": 3.7201801028088794e-10,
+          "corrected12_p": 4.464216123370655e-09
+        },
+        {
+          "item": "T_bc",
+          "control": "m8",
+          "raw_p": 3.5981563978760767e-07,
+          "corrected12_p": 4.317787677451292e-06
+        },
+        {
+          "item": "T_bc",
+          "control": "full",
+          "raw_p": 0.0018322809594506252,
+          "corrected12_p": 0.021987371513407503
+        },
+        {
+          "item": "EW_b",
+          "control": "m8",
+          "raw_p": 0.004839265364074727,
+          "corrected12_p": 0.05807118436889672
+        },
+        {
+          "item": "EW_b",
+          "control": "full",
+          "raw_p": 0.957475225135932,
+          "corrected12_p": 1
+        }
+      ],
+      "pilot_card": {
+        "n": 32,
+        "scalars": {
+          "flatness": {
+            "central95": [
+              73.65920155793573,
+              162.07400194741967
+            ],
+            "central50": [
+              105.82473222979552,
+              130.71665043816944
+            ],
+            "median": 119.72541382667966,
+            "eye": 155.4469328140214,
+            "pass": true,
+            "le": 30,
+            "ge": 2
+          },
+          "b": {
+            "central95": [
+              51.02283105022831,
+              112.23059360730593
+            ],
+            "central50": [
+              76.60502283105023,
+              85.1324200913242
+            ],
+            "median": 79.06849315068493,
+            "eye": 110.9041095890411,
+            "pass": true,
+            "le": 31,
+            "ge": 2
+          },
+          "bc": {
+            "central95": [
+              55.693069306930695,
+              115.63883495145632
+            ],
+            "central50": [
+              69.44316309719935,
+              89.1027027027027
+            ],
+            "median": 78.14929577464788,
+            "eye": 92.26900584795321,
+            "pass": true,
+            "le": 27,
+            "ge": 5
+          },
+          "T_b": {
+            "central95": [
+              6614.104959630911,
+              8058.515570934256
+            ],
+            "central50": [
+              6881.006920415225,
+              7273.509803921569
+            ],
+            "median": 7085.108419838523,
+            "eye": 7116.508650519031,
+            "pass": true,
+            "le": 18,
+            "ge": 14
+          },
+          "T_bc": {
+            "central95": [
+              6618.494252873563,
+              7294.685421994885
+            ],
+            "central50": [
+              6743.456913827656,
+              7009.9693251533745
+            ],
+            "median": 6893.63829787234,
+            "eye": 6863.093117408906,
+            "pass": true,
+            "le": 15,
+            "ge": 17
+          },
+          "EW_b": {
+            "central95": [
+              -0.17895998609277838,
+              0.2528423630481421
+            ],
+            "central50": [
+              -0.07150065876559386,
+              0.03011255473903452
+            ],
+            "median": -0.021963021055735037,
+            "eye": 0.08782557042401293,
+            "pass": true,
+            "le": 25,
+            "ge": 7
+          }
+        },
+        "structure": {
+          "passages": {
+            "hits": [
+              21,
+              21
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "extras": {
+            "hits": [
+              23,
+              23
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "max_offsets": {
+            "hits": [
+              19,
+              19
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "closures": {
+            "hits": [
+              21,
+              21
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "noncommuting": {
+            "hits": [
+              12,
+              12
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "triangle_agreements": {
+            "hits": [
+              24,
+              24
+            ],
+            "required": 4,
+            "pass": true
+          }
+        },
+        "joint": [
+          10,
+          10
+        ],
+        "doubles": 0,
+        "failed": [],
+        "pass": true
+      },
+      "cheap_failed": [],
+      "rank": [
+        12,
+        10,
+        -0.37259307295992805
+      ],
+      "verdict": "SURVIVOR"
+    },
+    {
+      "id": "T02",
+      "name": "Five-unit teleprinter mark/space distributor",
+      "scoped_new": false,
+      "roundtrips": 32,
+      "pilot_power": true,
+      "pilot_tests": [
+        {
+          "item": "flatness",
+          "control": "m8",
+          "raw_p": 1.5884438502590198e-10,
+          "corrected12_p": 1.906132620310824e-09
+        },
+        {
+          "item": "flatness",
+          "control": "full",
+          "raw_p": 0.688423394546174,
+          "corrected12_p": 1
+        },
+        {
+          "item": "b",
+          "control": "m8",
+          "raw_p": 2.4078676026552936e-05,
+          "corrected12_p": 0.00028894411231863526
+        },
+        {
+          "item": "b",
+          "control": "full",
+          "raw_p": 0.7881167854504122,
+          "corrected12_p": 1
+        },
+        {
+          "item": "bc",
+          "control": "m8",
+          "raw_p": 1.3678363088274262e-05,
+          "corrected12_p": 0.00016414035705929113
+        },
+        {
+          "item": "bc",
+          "control": "full",
+          "raw_p": 0.8377614452620479,
+          "corrected12_p": 1
+        },
+        {
+          "item": "T_b",
+          "control": "m8",
+          "raw_p": 7.643824523326625e-13,
+          "corrected12_p": 9.17258942799195e-12
+        },
+        {
+          "item": "T_b",
+          "control": "full",
+          "raw_p": 0.9625171469596344,
+          "corrected12_p": 1
+        },
+        {
+          "item": "T_bc",
+          "control": "m8",
+          "raw_p": 4.718134219863402e-15,
+          "corrected12_p": 5.661761063836082e-14
+        },
+        {
+          "item": "T_bc",
+          "control": "full",
+          "raw_p": 0.8377583984713081,
+          "corrected12_p": 1
+        },
+        {
+          "item": "EW_b",
+          "control": "m8",
+          "raw_p": 0.015125607235647369,
+          "corrected12_p": 0.18150728682776843
+        },
+        {
+          "item": "EW_b",
+          "control": "full",
+          "raw_p": 0.760364059074144,
+          "corrected12_p": 1
+        }
+      ],
+      "pilot_card": {
+        "n": 32,
+        "scalars": {
+          "flatness": {
+            "central95": [
+              79.15481986368063,
+              158.03310613437196
+            ],
+            "central50": [
+              105.17818889970789,
+              125.38266796494645
+            ],
+            "median": 111.32035053554041,
+            "eye": 155.4469328140214,
+            "pass": true,
+            "le": 30,
+            "ge": 2
+          },
+          "b": {
+            "central95": [
+              55.00228310502283,
+              105.21917808219177
+            ],
+            "central50": [
+              71.8675799086758,
+              83.99543378995433
+            ],
+            "median": 77.17351598173516,
+            "eye": 110.9041095890411,
+            "pass": false,
+            "le": 32,
+            "ge": 0
+          },
+          "bc": {
+            "central95": [
+              59.44221105527638,
+              105.21917808219177
+            ],
+            "central50": [
+              71.8675799086758,
+              83.99543378995433
+            ],
+            "median": 77.17351598173516,
+            "eye": 92.26900584795321,
+            "pass": true,
+            "le": 28,
+            "ge": 4
+          },
+          "T_b": {
+            "central95": [
+              6551.304498269897,
+              6990.907727797001
+            ],
+            "central50": [
+              6708.305651672434,
+              6865.306805074971
+            ],
+            "median": 6802.506343713956,
+            "eye": 7116.508650519031,
+            "pass": false,
+            "le": 32,
+            "ge": 0
+          },
+          "T_bc": {
+            "central95": [
+              6551.304498269897,
+              6990.907727797001
+            ],
+            "central50": [
+              6708.305651672434,
+              6865.306805074971
+            ],
+            "median": 6802.506343713956,
+            "eye": 6863.093117408906,
+            "pass": true,
+            "le": 23,
+            "ge": 9
+          },
+          "EW_b": {
+            "central95": [
+              -0.3173969508646259,
+              0.16674114151036024
+            ],
+            "central50": [
+              -0.06562103944165967,
+              0.0539240869560348
+            ],
+            "median": -0.020452246956254406,
+            "eye": 0.08782557042401293,
+            "pass": true,
+            "le": 28,
+            "ge": 4
+          }
+        },
+        "structure": {
+          "passages": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "extras": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "max_offsets": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "closures": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "noncommuting": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "triangle_agreements": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          }
+        },
+        "joint": [
+          0,
+          0
+        ],
+        "doubles": 0,
+        "failed": [
+          "b",
+          "T_b",
+          "passages",
+          "extras",
+          "max_offsets",
+          "closures",
+          "noncommuting",
+          "triangle_agreements"
+        ],
+        "pass": false
+      },
+      "cheap_failed": [],
+      "rank": [
+        0,
+        0,
+        -0.4948430477638984
+      ],
+      "verdict": "CUT",
+      "reason": "Six-main-arm cap; lower frozen pilot rank"
+    },
+    {
+      "id": "G01",
+      "name": "Input-dependent rejection-tape consumption",
+      "scoped_new": true,
+      "roundtrips": 32,
+      "pilot_power": true,
+      "pilot_tests": [
+        {
+          "item": "flatness",
+          "control": "m8",
+          "raw_p": 3.5927032087300504e-10,
+          "corrected12_p": 4.31124385047606e-09
+        },
+        {
+          "item": "flatness",
+          "control": "full",
+          "raw_p": 0.8880475833987105,
+          "corrected12_p": 1
+        },
+        {
+          "item": "b",
+          "control": "m8",
+          "raw_p": 0.0002739255162782026,
+          "corrected12_p": 0.003287106195338431
+        },
+        {
+          "item": "b",
+          "control": "full",
+          "raw_p": 0.7897590691990761,
+          "corrected12_p": 1
+        },
+        {
+          "item": "bc",
+          "control": "m8",
+          "raw_p": 3.539256744478937e-05,
+          "corrected12_p": 0.0004247108093374724
+        },
+        {
+          "item": "bc",
+          "control": "full",
+          "raw_p": 0.4881912188025731,
+          "corrected12_p": 1
+        },
+        {
+          "item": "T_b",
+          "control": "m8",
+          "raw_p": 0.06429460261387797,
+          "corrected12_p": 0.7715352313665356
+        },
+        {
+          "item": "T_b",
+          "control": "full",
+          "raw_p": 8.220486726682199e-11,
+          "corrected12_p": 9.86458407201864e-10
+        },
+        {
+          "item": "T_bc",
+          "control": "m8",
+          "raw_p": 0.00022246737476322765,
+          "corrected12_p": 0.0026696084971587317
+        },
+        {
+          "item": "T_bc",
+          "control": "full",
+          "raw_p": 7.790941386153708e-10,
+          "corrected12_p": 9.34912966338445e-09
+        },
+        {
+          "item": "EW_b",
+          "control": "m8",
+          "raw_p": 0.06504529314524321,
+          "corrected12_p": 0.7805435177429185
+        },
+        {
+          "item": "EW_b",
+          "control": "full",
+          "raw_p": 0.6588456512145855,
+          "corrected12_p": 1
+        }
+      ],
+      "pilot_card": {
+        "n": 32,
+        "scalars": {
+          "flatness": {
+            "central95": [
+              73.98247322297955,
+              163.69036027263874
+            ],
+            "central50": [
+              104.20837390457643,
+              124.5744888023369
+            ],
+            "median": 113.58325219084713,
+            "eye": 155.4469328140214,
+            "pass": true,
+            "le": 30,
+            "ge": 2
+          },
+          "b": {
+            "central95": [
+              49.69634703196347,
+              118.86301369863014
+            ],
+            "central50": [
+              70.162100456621,
+              86.26940639269407
+            ],
+            "median": 77.55251141552512,
+            "eye": 110.9041095890411,
+            "pass": true,
+            "le": 30,
+            "ge": 2
+          },
+          "bc": {
+            "central95": [
+              51.10050251256281,
+              118.86301369863014
+            ],
+            "central50": [
+              67.95893719806763,
+              86.26940639269407
+            ],
+            "median": 76.60502283105023,
+            "eye": 92.26900584795321,
+            "pass": true,
+            "le": 26,
+            "ge": 6
+          },
+          "T_b": {
+            "central95": [
+              6645.505190311419,
+              7587.512110726643
+            ],
+            "central50": [
+              6896.7070357554785,
+              7085.108419838523
+            ],
+            "median": 6975.2076124567475,
+            "eye": 7116.508650519031,
+            "pass": true,
+            "le": 26,
+            "ge": 7
+          },
+          "T_bc": {
+            "central95": [
+              6731.945222929936,
+              7587.512110726643
+            ],
+            "central50": [
+              6887.7947368421055,
+              7085.108419838523
+            ],
+            "median": 6959.507497116494,
+            "eye": 6863.093117408906,
+            "pass": true,
+            "le": 6,
+            "ge": 26
+          },
+          "EW_b": {
+            "central95": [
+              -0.16359513456696084,
+              0.2455965488968759
+            ],
+            "central50": [
+              -0.06526077183702886,
+              0.10830961992538311
+            ],
+            "median": -0.01842907564892457,
+            "eye": 0.08782557042401293,
+            "pass": true,
+            "le": 22,
+            "ge": 10
+          }
+        },
+        "structure": {
+          "passages": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "extras": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "max_offsets": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "closures": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "noncommuting": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "triangle_agreements": {
+            "hits": [
+              1,
+              1
+            ],
+            "required": 4,
+            "pass": false
+          }
+        },
+        "joint": [
+          0,
+          0
+        ],
+        "doubles": 0,
+        "failed": [
+          "passages",
+          "extras",
+          "max_offsets",
+          "closures",
+          "noncommuting",
+          "triangle_agreements"
+        ],
+        "pass": false
+      },
+      "cheap_failed": [],
+      "rank": [
+        0,
+        0,
+        -0.39393463095331366
+      ],
+      "verdict": "CUT",
+      "reason": "Six-main-arm cap; lower frozen pilot rank"
+    },
+    {
+      "id": "G02",
+      "name": "Space rollback RNG route",
+      "scoped_new": false,
+      "roundtrips": 32,
+      "pilot_power": true,
+      "pilot_tests": [
+        {
+          "item": "flatness",
+          "control": "m8",
+          "raw_p": 7.532600238716386e-11,
+          "corrected12_p": 9.039120286459663e-10
+        },
+        {
+          "item": "flatness",
+          "control": "full",
+          "raw_p": 0.48818006787674895,
+          "corrected12_p": 1
+        },
+        {
+          "item": "b",
+          "control": "m8",
+          "raw_p": 0.00024997922478390536,
+          "corrected12_p": 0.0029997506974068643
+        },
+        {
+          "item": "b",
+          "control": "full",
+          "raw_p": 0.9133755395249619,
+          "corrected12_p": 1
+        },
+        {
+          "item": "bc",
+          "control": "m8",
+          "raw_p": 0.0001405446942318577,
+          "corrected12_p": 0.0016865363307822924
+        },
+        {
+          "item": "bc",
+          "control": "full",
+          "raw_p": 0.8695480305507355,
+          "corrected12_p": 1
+        },
+        {
+          "item": "T_b",
+          "control": "m8",
+          "raw_p": 3.71473467934603e-12,
+          "corrected12_p": 4.4576816152152364e-11
+        },
+        {
+          "item": "T_b",
+          "control": "full",
+          "raw_p": 0.7698364280845057,
+          "corrected12_p": 1
+        },
+        {
+          "item": "T_bc",
+          "control": "m8",
+          "raw_p": 3.621322899308961e-14,
+          "corrected12_p": 4.345587479170753e-13
+        },
+        {
+          "item": "T_bc",
+          "control": "full",
+          "raw_p": 0.6868604196606531,
+          "corrected12_p": 1
+        },
+        {
+          "item": "EW_b",
+          "control": "m8",
+          "raw_p": 0.019740455957765423,
+          "corrected12_p": 0.23688547149318506
+        },
+        {
+          "item": "EW_b",
+          "control": "full",
+          "raw_p": 0.9642742070056448,
+          "corrected12_p": 1
+        }
+      ],
+      "pilot_card": {
+        "n": 32,
+        "scalars": {
+          "flatness": {
+            "central95": [
+              77.21518987341773,
+              168.7010710808179
+            ],
+            "central50": [
+              98.71275559883155,
+              126.99902629016553
+            ],
+            "median": 112.45180136319377,
+            "eye": 155.4469328140214,
+            "pass": true,
+            "le": 31,
+            "ge": 1
+          },
+          "b": {
+            "central95": [
+              55.76027397260274,
+              115.26255707762557
+            ],
+            "central50": [
+              69.21461187214612,
+              88.92237442922375
+            ],
+            "median": 79.06849315068493,
+            "eye": 110.9041095890411,
+            "pass": true,
+            "le": 30,
+            "ge": 2
+          },
+          "bc": {
+            "central95": [
+              55.76027397260274,
+              118.28019323671498
+            ],
+            "central50": [
+              68.83561643835617,
+              88.97524752475248
+            ],
+            "median": 80.20547945205479,
+            "eye": 92.26900584795321,
+            "pass": true,
+            "le": 28,
+            "ge": 4
+          },
+          "T_b": {
+            "central95": [
+              6504.2041522491345,
+              7100.808535178778
+            ],
+            "central50": [
+              6692.60553633218,
+              6881.006920415225
+            ],
+            "median": 6771.106113033448,
+            "eye": 7116.508650519031,
+            "pass": false,
+            "le": 32,
+            "ge": 0
+          },
+          "T_bc": {
+            "central95": [
+              6504.2041522491345,
+              7100.808535178778
+            ],
+            "central50": [
+              6708.305651672434,
+              6881.006920415225
+            ],
+            "median": 6765.814445828144,
+            "eye": 6863.093117408906,
+            "pass": true,
+            "le": 20,
+            "ge": 12
+          },
+          "EW_b": {
+            "central95": [
+              -0.25439222479614915,
+              0.3742857183505324
+            ],
+            "central50": [
+              -0.11078433868654737,
+              0.07749835615875142
+            ],
+            "median": 0.003973325234917861,
+            "eye": 0.08782557042401293,
+            "pass": true,
+            "le": 26,
+            "ge": 6
+          }
+        },
+        "structure": {
+          "passages": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "extras": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "max_offsets": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "closures": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "noncommuting": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "triangle_agreements": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          }
+        },
+        "joint": [
+          0,
+          0
+        ],
+        "doubles": 0,
+        "failed": [
+          "T_b",
+          "passages",
+          "extras",
+          "max_offsets",
+          "closures",
+          "noncommuting",
+          "triangle_agreements"
+        ],
+        "pass": false
+      },
+      "cheap_failed": [],
+      "rank": [
+        0,
+        0,
+        -0.5035174457699544
+      ],
+      "verdict": "CUT",
+      "reason": "Six-main-arm cap; lower frozen pilot rank"
+    },
+    {
+      "id": "J01",
+      "name": "Punched lift-plan XOR chain",
+      "scoped_new": true,
+      "roundtrips": 32,
+      "pilot_power": true,
+      "pilot_tests": [
+        {
+          "item": "flatness",
+          "control": "m8",
+          "raw_p": 5.522978934224164e-12,
+          "corrected12_p": 6.627574721068997e-11
+        },
+        {
+          "item": "flatness",
+          "control": "full",
+          "raw_p": 0.7522488215749603,
+          "corrected12_p": 1
+        },
+        {
+          "item": "b",
+          "control": "m8",
+          "raw_p": 1.1680621205939998e-06,
+          "corrected12_p": 1.4016745447127997e-05
+        },
+        {
+          "item": "b",
+          "control": "full",
+          "raw_p": 0.19320996180104466,
+          "corrected12_p": 1
+        },
+        {
+          "item": "bc",
+          "control": "m8",
+          "raw_p": 7.568759532036714e-07,
+          "corrected12_p": 9.082511438444057e-06
+        },
+        {
+          "item": "bc",
+          "control": "full",
+          "raw_p": 0.27669434852310226,
+          "corrected12_p": 1
+        },
+        {
+          "item": "T_b",
+          "control": "m8",
+          "raw_p": 4.237667657670268e-11,
+          "corrected12_p": 5.085201189204321e-10
+        },
+        {
+          "item": "T_b",
+          "control": "full",
+          "raw_p": 0.6369572673637109,
+          "corrected12_p": 1
+        },
+        {
+          "item": "T_bc",
+          "control": "m8",
+          "raw_p": 2.0796103188342922e-13,
+          "corrected12_p": 2.4955323826011506e-12
+        },
+        {
+          "item": "T_bc",
+          "control": "full",
+          "raw_p": 0.7425573908687316,
+          "corrected12_p": 1
+        },
+        {
+          "item": "EW_b",
+          "control": "m8",
+          "raw_p": 9.61125958715743e-06,
+          "corrected12_p": 0.00011533511504588916
+        },
+        {
+          "item": "EW_b",
+          "control": "full",
+          "raw_p": 0.05682330454674883,
+          "corrected12_p": 0.681879654560986
+        }
+      ],
+      "pilot_card": {
+        "n": 32,
+        "scalars": {
+          "flatness": {
+            "central95": [
+              95.15676728334957,
+              160.6192794547225
+            ],
+            "central50": [
+              103.56183057448881,
+              122.634858812074
+            ],
+            "median": 116.65433300876339,
+            "eye": 155.4469328140214,
+            "pass": true,
+            "le": 31,
+            "ge": 1
+          },
+          "b": {
+            "central95": [
+              54.4337899543379,
+              115.0730593607306
+            ],
+            "central50": [
+              70.73059360730593,
+              84.75342465753425
+            ],
+            "median": 75.46803652968036,
+            "eye": 110.9041095890411,
+            "pass": true,
+            "le": 31,
+            "ge": 1
+          },
+          "bc": {
+            "central95": [
+              54.4337899543379,
+              117.75
+            ],
+            "central50": [
+              70.92009132420091,
+              80.58447488584476
+            ],
+            "median": 76.22602739726027,
+            "eye": 92.26900584795321,
+            "pass": true,
+            "le": 30,
+            "ge": 2
+          },
+          "T_b": {
+            "central95": [
+              6567.00461361015,
+              7116.508650519031
+            ],
+            "central50": [
+              6692.60553633218,
+              6881.006920415225
+            ],
+            "median": 6786.806228373703,
+            "eye": 7116.508650519031,
+            "pass": true,
+            "le": 32,
+            "ge": 1
+          },
+          "T_bc": {
+            "central95": [
+              6541.782389937107,
+              7116.508650519031
+            ],
+            "central50": [
+              6692.60553633218,
+              6881.006920415225
+            ],
+            "median": 6806.595448798988,
+            "eye": 6863.093117408906,
+            "pass": true,
+            "le": 21,
+            "ge": 11
+          },
+          "EW_b": {
+            "central95": [
+              -0.28259283186121026,
+              0.30621978176150755
+            ],
+            "central50": [
+              -0.09780890165695172,
+              0.00280493504892669
+            ],
+            "median": -0.03645032565908519,
+            "eye": 0.08782557042401293,
+            "pass": true,
+            "le": 30,
+            "ge": 2
+          }
+        },
+        "structure": {
+          "passages": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "extras": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "max_offsets": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "closures": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "noncommuting": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "triangle_agreements": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          }
+        },
+        "joint": [
+          0,
+          0
+        ],
+        "doubles": 0,
+        "failed": [
+          "passages",
+          "extras",
+          "max_offsets",
+          "closures",
+          "noncommuting",
+          "triangle_agreements"
+        ],
+        "pass": false
+      },
+      "cheap_failed": [],
+      "rank": [
+        0,
+        0,
+        -0.4448485984218675
+      ],
+      "verdict": "CUT",
+      "reason": "Six-main-arm cap; lower frozen pilot rank"
+    },
+    {
+      "id": "J02",
+      "name": "Doubleweave alternating sheds",
+      "scoped_new": false,
+      "roundtrips": 32,
+      "pilot_power": true,
+      "pilot_tests": [
+        {
+          "item": "flatness",
+          "control": "m8",
+          "raw_p": 4.3769807567429666e-11,
+          "corrected12_p": 5.25237690809156e-10
+        },
+        {
+          "item": "flatness",
+          "control": "full",
+          "raw_p": 0.708951053690805,
+          "corrected12_p": 1
+        },
+        {
+          "item": "b",
+          "control": "m8",
+          "raw_p": 1.0497393449536694e-05,
+          "corrected12_p": 0.00012596872139444032
+        },
+        {
+          "item": "b",
+          "control": "full",
+          "raw_p": 0.4262595849221722,
+          "corrected12_p": 1
+        },
+        {
+          "item": "bc",
+          "control": "m8",
+          "raw_p": 5.164595042065199e-06,
+          "corrected12_p": 6.197514050478239e-05
+        },
+        {
+          "item": "bc",
+          "control": "full",
+          "raw_p": 0.5953562349508401,
+          "corrected12_p": 1
+        },
+        {
+          "item": "T_b",
+          "control": "m8",
+          "raw_p": 1.6495026850010943e-10,
+          "corrected12_p": 1.979403222001313e-09
+        },
+        {
+          "item": "T_b",
+          "control": "full",
+          "raw_p": 0.45739041471238095,
+          "corrected12_p": 1
+        },
+        {
+          "item": "T_bc",
+          "control": "m8",
+          "raw_p": 7.335676086839399e-13,
+          "corrected12_p": 8.802811304207279e-12
+        },
+        {
+          "item": "T_bc",
+          "control": "full",
+          "raw_p": 0.6404197253599127,
+          "corrected12_p": 1
+        },
+        {
+          "item": "EW_b",
+          "control": "m8",
+          "raw_p": 0.0140903326107678,
+          "corrected12_p": 0.1690839913292136
+        },
+        {
+          "item": "EW_b",
+          "control": "full",
+          "raw_p": 0.7963457464048245,
+          "corrected12_p": 1
+        }
+      ],
+      "pilot_card": {
+        "n": 32,
+        "scalars": {
+          "flatness": {
+            "central95": [
+              85.29698149951315,
+              158.19474196689387
+            ],
+            "central50": [
+              102.59201557935735,
+              125.70593962999027
+            ],
+            "median": 114.22979552093476,
+            "eye": 155.4469328140214,
+            "pass": true,
+            "le": 31,
+            "ge": 1
+          },
+          "b": {
+            "central95": [
+              57.08675799086758,
+              102.75570776255708
+            ],
+            "central50": [
+              69.02511415525115,
+              82.47945205479452
+            ],
+            "median": 79.2579908675799,
+            "eye": 110.9041095890411,
+            "pass": false,
+            "le": 32,
+            "ge": 0
+          },
+          "bc": {
+            "central95": [
+              57.08675799086758,
+              102.75570776255708
+            ],
+            "central50": [
+              69.02511415525115,
+              82.47945205479452
+            ],
+            "median": 79.2579908675799,
+            "eye": 92.26900584795321,
+            "pass": true,
+            "le": 28,
+            "ge": 4
+          },
+          "T_b": {
+            "central95": [
+              6582.7047289504035,
+              7116.508650519031
+            ],
+            "central50": [
+              6739.705882352941,
+              6865.306805074971
+            ],
+            "median": 6802.506343713956,
+            "eye": 7116.508650519031,
+            "pass": true,
+            "le": 32,
+            "ge": 1
+          },
+          "T_bc": {
+            "central95": [
+              6582.7047289504035,
+              7116.508650519031
+            ],
+            "central50": [
+              6739.705882352941,
+              6865.306805074971
+            ],
+            "median": 6802.506343713956,
+            "eye": 6863.093117408906,
+            "pass": true,
+            "le": 23,
+            "ge": 9
+          },
+          "EW_b": {
+            "central95": [
+              -0.18491391864905,
+              0.26949059642846546
+            ],
+            "central50": [
+              -0.07183562041167771,
+              0.06233229205107898
+            ],
+            "median": -0.0017873246289349532,
+            "eye": 0.08782557042401293,
+            "pass": true,
+            "le": 27,
+            "ge": 5
+          }
+        },
+        "structure": {
+          "passages": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "extras": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "max_offsets": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "closures": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "noncommuting": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "triangle_agreements": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          }
+        },
+        "joint": [
+          0,
+          0
+        ],
+        "doubles": 0,
+        "failed": [
+          "b",
+          "passages",
+          "extras",
+          "max_offsets",
+          "closures",
+          "noncommuting",
+          "triangle_agreements"
+        ],
+        "pass": false
+      },
+      "cheap_failed": [],
+      "rank": [
+        0,
+        0,
+        -0.4687182291862497
+      ],
+      "verdict": "CUT",
+      "reason": "Six-main-arm cap; lower frozen pilot rank"
+    },
+    {
+      "id": "S01",
+      "name": "Three-tick conflicting-route locks",
+      "scoped_new": true,
+      "roundtrips": 32,
+      "pilot_power": true,
+      "pilot_tests": [
+        {
+          "item": "flatness",
+          "control": "m8",
+          "raw_p": 7.27420431992368e-09,
+          "corrected12_p": 8.729045183908416e-08
+        },
+        {
+          "item": "flatness",
+          "control": "full",
+          "raw_p": 0.46181438057330726,
+          "corrected12_p": 1
+        },
+        {
+          "item": "b",
+          "control": "m8",
+          "raw_p": 0.0009902826442531056,
+          "corrected12_p": 0.011883391731037267
+        },
+        {
+          "item": "b",
+          "control": "full",
+          "raw_p": 0.30692163126314276,
+          "corrected12_p": 1
+        },
+        {
+          "item": "bc",
+          "control": "m8",
+          "raw_p": 0.00015316972144316065,
+          "corrected12_p": 0.0018380366573179279
+        },
+        {
+          "item": "bc",
+          "control": "full",
+          "raw_p": 0.3853475932892506,
+          "corrected12_p": 1
+        },
+        {
+          "item": "T_b",
+          "control": "m8",
+          "raw_p": 0.26715072696004016,
+          "corrected12_p": 1
+        },
+        {
+          "item": "T_b",
+          "control": "full",
+          "raw_p": 7.127532358305902e-09,
+          "corrected12_p": 8.553038829967082e-08
+        },
+        {
+          "item": "T_bc",
+          "control": "m8",
+          "raw_p": 9.211540063740918e-07,
+          "corrected12_p": 1.1053848076489102e-05
+        },
+        {
+          "item": "T_bc",
+          "control": "full",
+          "raw_p": 1.628345422472571e-05,
+          "corrected12_p": 0.00019540145069670852
+        },
+        {
+          "item": "EW_b",
+          "control": "m8",
+          "raw_p": 0.36921478992644463,
+          "corrected12_p": 1
+        },
+        {
+          "item": "EW_b",
+          "control": "full",
+          "raw_p": 0.13376494014857304,
+          "corrected12_p": 1
+        }
+      ],
+      "pilot_card": {
+        "n": 32,
+        "scalars": {
+          "flatness": {
+            "central95": [
+              86.10516066212269,
+              158.8412852969815
+            ],
+            "central50": [
+              103.56183057448881,
+              132.0097370983447
+            ],
+            "median": 116.16942551119766,
+            "eye": 155.4469328140214,
+            "pass": true,
+            "le": 30,
+            "ge": 2
+          },
+          "b": {
+            "central95": [
+              55.19178082191781,
+              104.27168949771689
+            ],
+            "central50": [
+              73.76255707762557,
+              90.05936073059361
+            ],
+            "median": 80.58447488584476,
+            "eye": 110.9041095890411,
+            "pass": false,
+            "le": 32,
+            "ge": 0
+          },
+          "bc": {
+            "central95": [
+              59.211851851851854,
+              105.14975845410628
+            ],
+            "central50": [
+              72.5142118863049,
+              88.19417475728156
+            ],
+            "median": 81.37010159651669,
+            "eye": 92.26900584795321,
+            "pass": true,
+            "le": 27,
+            "ge": 5
+          },
+          "T_b": {
+            "central95": [
+              6692.60553633218,
+              7728.813148788928
+            ],
+            "central50": [
+              6849.606689734717,
+              7147.908881199539
+            ],
+            "median": 7022.307958477509,
+            "eye": 7116.508650519031,
+            "pass": true,
+            "le": 23,
+            "ge": 10
+          },
+          "T_bc": {
+            "central95": [
+              6686.854140914709,
+              7292.0
+            ],
+            "central50": [
+              6808.477685950414,
+              7005.278768233387
+            ],
+            "median": 6923.679487179487,
+            "eye": 6863.093117408906,
+            "pass": true,
+            "le": 12,
+            "ge": 20
+          },
+          "EW_b": {
+            "central95": [
+              -0.19159367015906026,
+              0.250464101701963
+            ],
+            "central50": [
+              -0.0697394902594413,
+              0.12316513085002365
+            ],
+            "median": -0.0011739143624789907,
+            "eye": 0.08782557042401293,
+            "pass": true,
+            "le": 21,
+            "ge": 11
+          }
+        },
+        "structure": {
+          "passages": {
+            "hits": [
+              10,
+              10
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "extras": {
+            "hits": [
+              13,
+              13
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "max_offsets": {
+            "hits": [
+              8,
+              8
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "closures": {
+            "hits": [
+              10,
+              10
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "noncommuting": {
+            "hits": [
+              4,
+              4
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "triangle_agreements": {
+            "hits": [
+              15,
+              15
+            ],
+            "required": 4,
+            "pass": true
+          }
+        },
+        "joint": [
+          3,
+          3
+        ],
+        "doubles": 0,
+        "failed": [
+          "b"
+        ],
+        "pass": false
+      },
+      "cheap_failed": [],
+      "rank": [
+        4,
+        3,
+        -0.38910318366752933
+      ],
+      "verdict": "SURVIVOR"
+    },
+    {
+      "id": "S02",
+      "name": "Bidirectional block token instrument",
+      "scoped_new": false,
+      "roundtrips": 32,
+      "pilot_power": true,
+      "pilot_tests": [
+        {
+          "item": "flatness",
+          "control": "m8",
+          "raw_p": 7.998462348576442e-10,
+          "corrected12_p": 9.59815481829173e-09
+        },
+        {
+          "item": "flatness",
+          "control": "full",
+          "raw_p": 0.9049222885489732,
+          "corrected12_p": 1
+        },
+        {
+          "item": "b",
+          "control": "m8",
+          "raw_p": 0.012881743406447868,
+          "corrected12_p": 0.1545809208773744
+        },
+        {
+          "item": "b",
+          "control": "full",
+          "raw_p": 0.11694146848106954,
+          "corrected12_p": 1
+        },
+        {
+          "item": "bc",
+          "control": "m8",
+          "raw_p": 0.00015581890551276474,
+          "corrected12_p": 0.0018698268661531767
+        },
+        {
+          "item": "bc",
+          "control": "full",
+          "raw_p": 0.6743547536001384,
+          "corrected12_p": 1
+        },
+        {
+          "item": "T_b",
+          "control": "m8",
+          "raw_p": 5.1751762817947586e-08,
+          "corrected12_p": 6.21021153815371e-07
+        },
+        {
+          "item": "T_b",
+          "control": "full",
+          "raw_p": 1.1568000762560573e-17,
+          "corrected12_p": 1.3881600915072688e-16
+        },
+        {
+          "item": "T_bc",
+          "control": "m8",
+          "raw_p": 0.30292323415034195,
+          "corrected12_p": 1
+        },
+        {
+          "item": "T_bc",
+          "control": "full",
+          "raw_p": 7.927863510044951e-14,
+          "corrected12_p": 9.51343621205394e-13
+        },
+        {
+          "item": "EW_b",
+          "control": "m8",
+          "raw_p": 0.4238079186134882,
+          "corrected12_p": 1
+        },
+        {
+          "item": "EW_b",
+          "control": "full",
+          "raw_p": 0.06566833127135108,
+          "corrected12_p": 0.7880199752562129
+        }
+      ],
+      "pilot_card": {
+        "n": 32,
+        "scalars": {
+          "flatness": {
+            "central95": [
+              79.47809152872443,
+              157.87147030185005
+            ],
+            "central50": [
+              103.88510223953261,
+              129.26192794547225
+            ],
+            "median": 112.77507302823759,
+            "eye": 155.4469328140214,
+            "pass": true,
+            "le": 31,
+            "ge": 3
+          },
+          "b": {
+            "central95": [
+              59.36073059360731,
+              111.09360730593608
+            ],
+            "central50": [
+              72.43607305936074,
+              90.43835616438356
+            ],
+            "median": 84.94292237442923,
+            "eye": 110.9041095890411,
+            "pass": true,
+            "le": 31,
+            "ge": 1
+          },
+          "bc": {
+            "central95": [
+              54.2,
+              115.70037453183521
+            ],
+            "central50": [
+              70.26102941176471,
+              87.41744548286604
+            ],
+            "median": 79.46194690265487,
+            "eye": 92.26900584795321,
+            "pass": true,
+            "le": 27,
+            "ge": 5
+          },
+          "T_b": {
+            "central95": [
+              6881.006920415225,
+              8419.618223760091
+            ],
+            "central50": [
+              7132.2087658592845,
+              7603.2122260668975
+            ],
+            "median": 7414.810841983853,
+            "eye": 7116.508650519031,
+            "pass": true,
+            "le": 7,
+            "ge": 25
+          },
+          "T_bc": {
+            "central95": [
+              6740.168241965974,
+              7728.873727087576
+            ],
+            "central50": [
+              7007.50259965338,
+              7336.871657754011
+            ],
+            "median": 7131.063122923588,
+            "eye": 6863.093117408906,
+            "pass": true,
+            "le": 3,
+            "ge": 29
+          },
+          "EW_b": {
+            "central95": [
+              -0.1809109473353824,
+              0.23570525004647067
+            ],
+            "central50": [
+              -0.05755627006962145,
+              0.10154571266756629
+            ],
+            "median": 0.03516239027153757,
+            "eye": 0.08782557042401293,
+            "pass": true,
+            "le": 22,
+            "ge": 10
+          }
+        },
+        "structure": {
+          "passages": {
+            "hits": [
+              25,
+              25
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "extras": {
+            "hits": [
+              26,
+              26
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "max_offsets": {
+            "hits": [
+              23,
+              23
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "closures": {
+            "hits": [
+              25,
+              25
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "noncommuting": {
+            "hits": [
+              19,
+              19
+            ],
+            "required": 4,
+            "pass": true
+          },
+          "triangle_agreements": {
+            "hits": [
+              25,
+              25
+            ],
+            "required": 4,
+            "pass": true
+          }
+        },
+        "joint": [
+          17,
+          17
+        ],
+        "doubles": 0,
+        "failed": [],
+        "pass": true
+      },
+      "cheap_failed": [],
+      "rank": [
+        19,
+        17,
+        -0.34869717552333973
+      ],
+      "verdict": "SURVIVOR"
+    },
+    {
+      "id": "C01",
+      "name": "Lag30 versicle innovation recoder plus m8",
+      "scoped_new": true,
+      "roundtrips": 32,
+      "pilot_power": true,
+      "pilot_tests": [
+        {
+          "item": "flatness",
+          "control": "m8",
+          "raw_p": 0.6237283428414016,
+          "corrected12_p": 1
+        },
+        {
+          "item": "flatness",
+          "control": "full",
+          "raw_p": 4.651931411127538e-09,
+          "corrected12_p": 5.5823176933530456e-08
+        },
+        {
+          "item": "b",
+          "control": "m8",
+          "raw_p": 0.4579260675365787,
+          "corrected12_p": 1
+        },
+        {
+          "item": "b",
+          "control": "full",
+          "raw_p": 0.005237220360858076,
+          "corrected12_p": 0.06284664433029691
+        },
+        {
+          "item": "bc",
+          "control": "m8",
+          "raw_p": 0.23148195209166422,
+          "corrected12_p": 1
+        },
+        {
+          "item": "bc",
+          "control": "full",
+          "raw_p": 0.003722847834173253,
+          "corrected12_p": 0.04467417401007904
+        },
+        {
+          "item": "T_b",
+          "control": "m8",
+          "raw_p": 0.7634879730384923,
+          "corrected12_p": 1
+        },
+        {
+          "item": "T_b",
+          "control": "full",
+          "raw_p": 4.1828895879121714e-14,
+          "corrected12_p": 5.019467505494606e-13
+        },
+        {
+          "item": "T_bc",
+          "control": "m8",
+          "raw_p": 0.03678823379932354,
+          "corrected12_p": 0.4414588055918825
+        },
+        {
+          "item": "T_bc",
+          "control": "full",
+          "raw_p": 5.454406729278798e-13,
+          "corrected12_p": 6.545288075134557e-12
+        },
+        {
+          "item": "EW_b",
+          "control": "m8",
+          "raw_p": 0.09575639599240102,
+          "corrected12_p": 1
+        },
+        {
+          "item": "EW_b",
+          "control": "full",
+          "raw_p": 0.48551881925834384,
+          "corrected12_p": 1
+        }
+      ],
+      "pilot_card": {
+        "n": 32,
+        "scalars": {
+          "flatness": {
+            "central95": [
+              99.68257059396299,
+              200.05842259006815
+            ],
+            "central50": [
+              132.1713729308666,
+              158.5180136319377
+            ],
+            "median": 148.01168451801362,
+            "eye": 155.4469328140214,
+            "pass": true,
+            "le": 21,
+            "ge": 11
+          },
+          "b": {
+            "central95": [
+              62.39269406392694,
+              137.05479452054794
+            ],
+            "central50": [
+              74.52054794520548,
+              104.08219178082192
+            ],
+            "median": 84.75342465753425,
+            "eye": 110.9041095890411,
+            "pass": true,
+            "le": 26,
+            "ge": 6
+          },
+          "bc": {
+            "central95": [
+              62.39269406392694,
+              140.33333333333334
+            ],
+            "central50": [
+              73.19406392694064,
+              104.08219178082192
+            ],
+            "median": 85.70091324200914,
+            "eye": 92.26900584795321,
+            "pass": true,
+            "le": 22,
+            "ge": 10
+          },
+          "T_b": {
+            "central95": [
+              6818.2064590542095,
+              8984.822376009228
+            ],
+            "central50": [
+              6928.107266435986,
+              7132.2087658592845
+            ],
+            "median": 7038.008073817762,
+            "eye": 7116.508650519031,
+            "pass": true,
+            "le": 22,
+            "ge": 10
+          },
+          "T_bc": {
+            "central95": [
+              6734.945098039216,
+              9121.259485924113
+            ],
+            "central50": [
+              6912.407151095733,
+              7132.2087658592845
+            ],
+            "median": 7002.0530209617755,
+            "eye": 6863.093117408906,
+            "pass": true,
+            "le": 3,
+            "ge": 29
+          },
+          "EW_b": {
+            "central95": [
+              -0.17653745462796827,
+              0.24331407133707225
+            ],
+            "central50": [
+              -0.09286851843677613,
+              0.11503250192196667
+            ],
+            "median": 0.0004340434647582373,
+            "eye": 0.08782557042401293,
+            "pass": true,
+            "le": 21,
+            "ge": 11
+          }
+        },
+        "structure": {
+          "passages": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "extras": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "max_offsets": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "closures": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "noncommuting": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "triangle_agreements": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          }
+        },
+        "joint": [
+          0,
+          0
+        ],
+        "doubles": 0,
+        "failed": [
+          "passages",
+          "extras",
+          "max_offsets",
+          "closures",
+          "noncommuting",
+          "triangle_agreements"
+        ],
+        "pass": false
+      },
+      "cheap_failed": [],
+      "rank": [
+        0,
+        0,
+        -0.06295221285838384
+      ],
+      "verdict": "SURVIVOR"
+    },
+    {
+      "id": "C02",
+      "name": "Mirrored five-token antiphon predictor plus full",
+      "scoped_new": false,
+      "roundtrips": 32,
+      "pilot_power": true,
+      "pilot_tests": [
+        {
+          "item": "flatness",
+          "control": "m8",
+          "raw_p": 3.4009026494331404e-10,
+          "corrected12_p": 4.081083179319769e-09
+        },
+        {
+          "item": "flatness",
+          "control": "full",
+          "raw_p": 0.5675738886397965,
+          "corrected12_p": 1
+        },
+        {
+          "item": "b",
+          "control": "m8",
+          "raw_p": 1.2194023157189818e-06,
+          "corrected12_p": 1.4632827788627783e-05
+        },
+        {
+          "item": "b",
+          "control": "full",
+          "raw_p": 0.15297645276933733,
+          "corrected12_p": 1
+        },
+        {
+          "item": "bc",
+          "control": "m8",
+          "raw_p": 7.573444271722225e-08,
+          "corrected12_p": 9.088133126066669e-07
+        },
+        {
+          "item": "bc",
+          "control": "full",
+          "raw_p": 0.06381364775833387,
+          "corrected12_p": 0.7657637731000064
+        },
+        {
+          "item": "T_b",
+          "control": "m8",
+          "raw_p": 1.2624148514785779e-11,
+          "corrected12_p": 1.5148978217742934e-10
+        },
+        {
+          "item": "T_b",
+          "control": "full",
+          "raw_p": 0.43443759040152696,
+          "corrected12_p": 1
+        },
+        {
+          "item": "T_bc",
+          "control": "m8",
+          "raw_p": 4.4100896503840833e-14,
+          "corrected12_p": 5.2921075804609e-13
+        },
+        {
+          "item": "T_bc",
+          "control": "full",
+          "raw_p": 0.5690288625255424,
+          "corrected12_p": 1
+        },
+        {
+          "item": "EW_b",
+          "control": "m8",
+          "raw_p": 0.011914282942171938,
+          "corrected12_p": 0.14297139530606326
+        },
+        {
+          "item": "EW_b",
+          "control": "full",
+          "raw_p": 0.9608743603768255,
+          "corrected12_p": 1
+        }
+      ],
+      "pilot_card": {
+        "n": 32,
+        "scalars": {
+          "flatness": {
+            "central95": [
+              74.95228821811101,
+              158.5180136319377
+            ],
+            "central50": [
+              96.77312560856865,
+              126.67575462512171
+            ],
+            "median": 112.12852969814995,
+            "eye": 155.4469328140214,
+            "pass": true,
+            "le": 31,
+            "ge": 1
+          },
+          "b": {
+            "central95": [
+              54.4337899543379,
+              96.12328767123287
+            ],
+            "central50": [
+              70.73059360730593,
+              82.6689497716895
+            ],
+            "median": 73.38356164383562,
+            "eye": 110.9041095890411,
+            "pass": false,
+            "le": 32,
+            "ge": 0
+          },
+          "bc": {
+            "central95": [
+              58.46511627906977,
+              98.20441988950276
+            ],
+            "central50": [
+              67.04748201438849,
+              80.58447488584476
+            ],
+            "median": 74.52054794520548,
+            "eye": 92.26900584795321,
+            "pass": true,
+            "le": 29,
+            "ge": 3
+          },
+          "T_b": {
+            "central95": [
+              6567.00461361015,
+              7006.607843137255
+            ],
+            "central50": [
+              6724.005767012687,
+              6896.7070357554785
+            ],
+            "median": 6833.906574394464,
+            "eye": 7116.508650519031,
+            "pass": false,
+            "le": 32,
+            "ge": 0
+          },
+          "T_bc": {
+            "central95": [
+              6567.00461361015,
+              7006.607843137255
+            ],
+            "central50": [
+              6732.297225891678,
+              6897.118081180812
+            ],
+            "median": 6805.357746478873,
+            "eye": 6863.093117408906,
+            "pass": true,
+            "le": 21,
+            "ge": 11
+          },
+          "EW_b": {
+            "central95": [
+              -0.17914365064475027,
+              0.21406018938135082
+            ],
+            "central50": [
+              -0.09298267338201668,
+              0.102165249727551
+            ],
+            "median": -0.010671849212627564,
+            "eye": 0.08782557042401293,
+            "pass": true,
+            "le": 22,
+            "ge": 10
+          }
+        },
+        "structure": {
+          "passages": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "extras": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "max_offsets": {
+            "hits": [
+              2,
+              2
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "closures": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "noncommuting": {
+            "hits": [
+              0,
+              0
+            ],
+            "required": 4,
+            "pass": false
+          },
+          "triangle_agreements": {
+            "hits": [
+              4,
+              4
+            ],
+            "required": 4,
+            "pass": true
+          }
+        },
+        "joint": [
+          0,
+          0
+        ],
+        "doubles": 0,
+        "failed": [
+          "b",
+          "T_b",
+          "passages",
+          "extras",
+          "max_offsets",
+          "closures",
+          "noncommuting"
+        ],
+        "pass": false
+      },
+      "cheap_failed": [],
+      "rank": [
+        0,
+        0,
+        -0.48612252102143194
+      ],
+      "verdict": "CUT",
+      "reason": "Six-main-arm cap; lower frozen pilot rank"
+    }
+  ]
+}
