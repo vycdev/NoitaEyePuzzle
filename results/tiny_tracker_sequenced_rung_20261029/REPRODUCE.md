@@ -1,0 +1,1 @@
+See the report for the failure and isolated reproduction. The frozen source files and protocol must remain unchanged for this run. Re-anchor the recorded clock only in a separate reproduction copy. Do not create CONTROL_PASS or launch a pilot for this failed run.

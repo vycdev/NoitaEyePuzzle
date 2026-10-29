@@ -1,0 +1,20 @@
+{
+  "freeze_utc": "2026-10-29T14:14:19.456665+00:00",
+  "namespace": 130000000,
+  "start_utc": "2026-10-29T14:12:59Z",
+  "provenance_sha256": "ccd12657de7ea5a19c466531db225fbec36b84e218a92bc7287dec72afd28f2c",
+  "code_sha256": {
+    "scripts/step130_tiny_tracker_solver_20261029.cpp": "8dc22a49d2546fccf5ea5c6c0a7255f5b1a64e35afa510d1d8aaa2bbb8edb6c4",
+    "scripts/step130_tracker_run_20261029.py": "b80898cb55056ed57c10ed812f1738898920cac333540d0b2462ddc9f33a4118",
+    "scripts/step130_tracker_verify_20261029.py": "074383350220ca3cfa70f86719a7981742d7a34d4abaf96fa7617a245226b559"
+  },
+  "model": "N7 V2 A3 SPACE2 identity priority; pitches distinct, steps 1..6, h0 0..6, bijective L; exact step117 law and body reset",
+  "learner": "lexicographic pitches then steps then phase, 317520 hypotheses; propagate bijection, first witness, unused labels ascending; no truth or holdout selection",
+  "sources": "pilot IDs100..103 uniform length24; main IDs200..203 exact 16 each length48; IDs204..207 books 1400,1342,11940,13691; unicode lower, vowel 0 other letters 1 whitespace runs 2 other deleted; copy seeded book blocks at 32:40 in bodies 0,1 and 3,4,5; original opening tree. Balanced rejection at most 10000 source draws, filling remaining positions by shuffled residual multiset. Corpus seeded independent 1000-token slots in case-specific 22000-token windows, 9 train, 9 hold, 2 block; offsets fixed before independent key seeds. Separate development IDs10..13 and20..23. Heldouts64 per body continued without reset. Seeds namespace+ID (source), +100000 (key), +200000 (null).",
+  "null": "shuffle outside shared prefix, preserve histogram, reject doubles up to 10000 proposals per body; unavailable if exhausted",
+  "controls": "eight independent supplied-key cases; forward/inverse, roundtrip, no doubles, ties, space, wraps, previous removal and reset; four development cases per source; control pass hashes checked before pilot",
+  "pilot": "four cases + four nulls; 60 sec each, <=30 min; >=3 legal training replays and all 4 nulls exhaustive UNSAT, zero errors else stop",
+  "main": "four balanced and four corpus, eight nulls; 120sec each; seal before evaluator; >=6 training and >=6 all-nine exact continuations and zero null witnesses for lead",
+  "ambiguity": "after seal compare planted and selected keys, exhaustive reset words in lexicographic order length<=8",
+  "limits": "one worker, synthetic only, no Eye, no recovery gate claim; research stop 9600 sec, delivery by10800 sec"
+}
