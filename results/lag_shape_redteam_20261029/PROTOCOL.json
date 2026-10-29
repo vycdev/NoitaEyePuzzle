@@ -1,0 +1,126 @@
+{
+  "access_note": "Initial filename-only data inventory included raw/generated filenames; no contents opened from those paths. All subsequent input reads exact allowlisted paths. Historical counter source was consulted but no code imported or copied.",
+  "cap_seconds": 10800,
+  "code_pins": [
+    {
+      "bytes": 3363,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/lag_shape_redteam_20261029/counter.py",
+      "sha256": "aea88b1e20be3d129e3e2ec22890aa6740bd250cce27c23e177a027bbde6c83d"
+    },
+    {
+      "bytes": 20885,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/lag_shape_redteam_20261029/run.py",
+      "sha256": "af15cafa72b142e8c9c3b1b19a14d0c5739c9404b146423ba39d14bd7d2b368c"
+    }
+  ],
+  "eligibility": "Positive common prefix, real aligned positions after first mismatch d; exclude d; lags1..64; five bins1-4/5-8/9-16/17-32/33-64. No padding.",
+  "frozen_utc": "2026-10-29T15:05:57.752026+00:00",
+  "inputs": [
+    {
+      "bytes": 760468,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/tc_lag_profile_20261029/generated/saved_shape_scores.jsonl",
+      "sha256": "ff5c7cfb54615e2e07f63a9058e9068610f2eabbf5b0daa9508c0acd317101d0"
+    },
+    {
+      "bytes": 18910235,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/tc_late_onset_20261029/generated/confirm_packets.jsonl",
+      "sha256": "5b09b19d5a186161110146529c8820e58c90ce779bd105424292aacb67ac74a3"
+    },
+    {
+      "bytes": 674190,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/tc_late_onset_20261029/generated/confirm_scores.jsonl",
+      "sha256": "8613b50eaf622423e8b4d486bb46cb828900812f21557cde12a2e62e7d6673c5"
+    },
+    {
+      "bytes": 32364648,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/marathon12_20261029/generated/confirm_packets.jsonl",
+      "sha256": "aa1cf2b0f88f1bf9e11fc5646008ffcede9b95b42809ee967db952bb01875d9a"
+    },
+    {
+      "bytes": 1677279,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane9/results/static_bias_redteam_completion_20261029/generated/confirm_packets.jsonl",
+      "sha256": "6444f67d9f2683da4fb1d0cc7bdaaed2e852900177cf8c766ed17884efc6652f"
+    },
+    {
+      "bytes": 17150185,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane13/results/two_class_sequenced_redteam_20261029/generated/confirm_packets.jsonl",
+      "sha256": "29ab5a5d2222d8cf4d781431862286e9e65841fdebc46c8e9fe18d3c7a3f7c3a"
+    },
+    {
+      "bytes": 14931984,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon10_20261029/generated/confirm_packets.jsonl",
+      "sha256": "dd15402777a28c66df093e5c171f7597230de0cf5ecc7d9439a7c6ed986205df"
+    },
+    {
+      "bytes": 8378073,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/tc_be3_redteam_20261029/generated/confirm_packets.jsonl",
+      "sha256": "59ad499ffb9ff71da6b3ee976aaa4ee460b51cac244ab9b3a64a9f3be798af3b"
+    },
+    {
+      "bytes": 423662,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane7/results/saved_family_d66_census_20261029/generated/scores.jsonl",
+      "sha256": "09a8be2a823ffc1ae1432bd3cd28ae88b3102e1784668b588ebf92da6c69f14b"
+    }
+  ],
+  "ownership": [
+    "results/lag_shape_redteam_20261029/",
+    "notes/LAG_SHAPE_REDTEAM_20261029.md",
+    "notes/pending/step155_IDEAS_ROWS.md"
+  ],
+  "resource": "One serial process, numerical pools1. All writes repository-local. No generation, cipher mechanism search, decode or fitted key.",
+  "stage0": "Spec-written independent counter; first16 file-order TB3 and O3; compare full five bins/opportunities, S2 and D66. TB3 also compare all64 lags. Any mismatch stops all subsequent stages. No historical counter import.",
+  "stage1": {
+    "cohorts": [
+      "TB3",
+      "TB6",
+      "141"
+    ],
+    "filter": "S2>=20; same eligible peers",
+    "rank": "1 + number of OTHER eligible packets with D_j(k)<=D_j(j), numerical tie tolerance1e-10. Rank1 requires strictly unique minimum. p_self=count(rank1)/eligible_n.",
+    "reading": "p_self>=.05 SELECTION-EXPLAINED; p_self<.01 EVIDENTIAL; otherwise UNCLEAR. Per cohort; pooled summary descriptive only.",
+    "template": "For j, r_j=(C1/O1)/(sum(C2:C4)/sum(O2:O4)); weights=(O1*r_j,O2,O3,O4), normalized. D_j(k)=2*S2_j*KL(C_k/S2_k || q_j). Every peer uses template_j and scale_j; thus the own-return scale cancels in ranks. Zero template components give infinite deviance for positive peer counts."
+  },
+  "stage2": {
+    "chosen_with_knowledge_of_Eye": true,
+    "cohorts": [
+      "TB3",
+      "TB6",
+      "141",
+      "O3",
+      "O1",
+      "UR",
+      "Hb",
+      "TC"
+    ],
+    "correction": "One Holm family of4 statistics*8 cohorts*2 modes=64, undefined p=1. Outside corrected central98 iff Holm p<=.02. OBSTRUCTION CONFIRMED only if TB3 and TB6 each outside on at least2 stats in same mode.",
+    "definitions": [
+      "C1/S2",
+      "C4/S2",
+      "opportunity-weighted OLS slope log((C_i+0.5)/O_i) against bin midpoints2.5,6.5,12.5,24.5; .5 on every bin, no opportunity smoothing",
+      "[(C1/O1)/(sum(C2:C4)/sum(O2:O4))] / [(C4/O4)/(sum(C2:C3)/sum(O2:O3))]; unsmoothed, positive/zero=+inf, undefined0/0 omitted and reported"
+    ],
+    "modes": [
+      "all",
+      "S2_40_100"
+    ],
+    "pilot": "First32 TB3 and32 O3 in file order, 99999 label permutations, two-sided absolute centered pooled rank sum, tie-inclusive, add-one p. Fixed numpy PCG64 seed15520261029. At least one p<.01, else stop TOO WEAK; retain every statistic on pass. Pilot reused in saved main; no fresh validation claim.",
+    "rank": "inclusive lower add-one(1+#<=Eye)/(n+1), upper add-one similarly; p_two=min(1,2*min(tails)); invalid values excluded and reported.",
+    "resolution": "At n256 minimum two-sided add-one p=2/257; Holm64 cannot reject even the smallest p at .02. Do not extrapolate tails.",
+    "stats": [
+      "F_early",
+      "F_late",
+      "log_rate_slope",
+      "R_early_over_R_flat"
+    ]
+  },
+  "stage3": {
+    "access": "Read ONCE after stage0 and binding pilot pass. values[1:] in engine order E1,W1,E2,W2,E3,W3,E4,W4,E5. Save pair count/opportunity tables only, no labels. Guard marker created before read; later analyses use table.",
+    "deletions": "all36 single-pair deletions and9 single-message deletions; exactly corresponding synthetic pairs removed. Both all and recomputed S2[40,100]. D66 keeps14/31 and66 fixed.",
+    "eye_path": "data/derived/messages.json",
+    "pair_carried": "Any single-pair deletion puts Eye inside TB3 central95 on EVERY Stage2 statistic, using two-sided inclusive add-one p>=.05, unconditioned. Undefined cannot qualify. Scanned deletions descriptive, no independent p claim.",
+    "run": "E1/W1 fixed start at position36 zero-based c1 bodies, lags12..24 relative first mismatch24,13positions. Direct saved TB3 frequency of ciphertext equality throughout. Also count shared-plaintext and reader-outside-support throughout via physical relative decks; verify equivalence at each shared letter. This joint run is NOT product of first moments. Report shared-source subset and all-packet denominators; no Eye key inference."
+  },
+  "start_utc": "2026-10-29T15:00:29+00:00",
+  "task": 155,
+  "verdict_precedence": "Stage0 mismatch STOP discrepancy; pilot failure TOO WEAK; otherwise PAIR-CARRIED if criterion met; otherwise corrected OBSTRUCTION CONFIRMED if met; otherwise SELECTION-EXPLAINED if every stage1 cohort p_self>=.05; otherwise UNCLEAR. Component verdicts always shown."
+}
