@@ -1,0 +1,24 @@
+{
+  "utc": "2026-10-29T18:28:20.364998+00:00",
+  "status": "PASS",
+  "post_seal_checks": {
+    "main_structure_audit.json": {
+      "receipt": {
+        "status": "PASS",
+        "packets": 96,
+        "full_structure_components": 7,
+        "elapsed_seconds": 2.2131821250077337
+      },
+      "sha256": "c3de62ccdcd1da457a53933d90fbc6fccea1cc26b313b36bbabc016f5e5e2c24"
+    },
+    "main_copy_audit.json": {
+      "receipt": {
+        "status": "PASS",
+        "packets": 384,
+        "copy_provenance": "independent last-writer dictionary; surviving destination values checked"
+      },
+      "sha256": "a7cb338848311824c8a3599e8be9177353d7f25a8dea7c1db84f5d3e1abdda99"
+    }
+  },
+  "pre_freeze_limit": "Tiny five-site and production-style output export-route checks completed after main freeze; preliminary earlier controls used an 83-site small-alphabet example and separately wrote route fixtures, not the final seal exporter. This procedural deviation is not cured retroactively."
+}
