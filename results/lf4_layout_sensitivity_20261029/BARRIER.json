@@ -1,0 +1,68 @@
+{
+  "counts": {
+    "lag_boundary_cases": [
+      1,
+      8,
+      32,
+      64
+    ],
+    "run_lengths": [
+      13,
+      17
+    ],
+    "template": true,
+    "d24_eligibility": true,
+    "missing_denominators": true
+  },
+  "mixed_histogram": {
+    "2": 1,
+    "13": 1,
+    "17": 1
+  },
+  "report_branches": 4,
+  "node": {
+    "baseline_historical_exact": 9,
+    "legal_assignments": [
+      [
+        2,
+        5,
+        9,
+        20,
+        24
+      ],
+      [
+        2,
+        5,
+        9,
+        24,
+        20
+      ],
+      [
+        2,
+        5,
+        20,
+        24,
+        9
+      ],
+      [
+        2,
+        9,
+        20,
+        24,
+        5
+      ]
+    ],
+    "extreme_cases": 16,
+    "semantic_rejections": {
+      "wrong_layout": "mismatch",
+      "duplicate": "duplicate",
+      "missing": "row count",
+      "broken_shared_key": "mismatch",
+      "invalid_history": "mismatch",
+      "null_histogram": "mismatch",
+      "null_block": "mismatch",
+      "baseline_open_mask": "mismatch"
+    },
+    "targets_all_36": true
+  }
+}
