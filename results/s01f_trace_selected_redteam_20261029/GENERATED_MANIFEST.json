@@ -1,0 +1,38 @@
+{
+  "utc": "2026-10-29T17:50:53.987150+00:00",
+  "files": [
+    {
+      "path": "generated/pilot.json",
+      "bytes": 4410663,
+      "sha256": "5ad090b99a7705a8cd48693fc2ca9a8962e49ae1495a83de71bcbb291292df00"
+    },
+    {
+      "path": "generated/census.json",
+      "bytes": 20938046,
+      "sha256": "a18a6287bceb50762c26c36a462ec9f0f7612c9f0f9eac6eae0e784c68529ffb"
+    },
+    {
+      "path": "generated/opening_controls.json",
+      "bytes": 7075493,
+      "sha256": "6c8446f92067e84a27712e7bbfe32c72f53008c009c255c3bae780b80ebe90cc"
+    },
+    {
+      "path": "generated/comparison_stdout.json",
+      "bytes": 7001,
+      "sha256": "7b7241e433c05ddaa5e53af0ea4fd662a52cb2b9d47255d973cecc699b21505d"
+    },
+    {
+      "path": "generated/opening_comparison_stdout.json",
+      "bytes": 7001,
+      "sha256": "8e19454448ddddef09f85a902551d502163c9d2cd9c2fa5f8c604cd52f3d55ae"
+    }
+  ],
+  "commands": [
+    "node results/s01f_trace_selected_redteam_20261029/rebuild.cjs pilot",
+    "node results/s01f_trace_selected_redteam_20261029/rebuild.cjs census",
+    "python3 results/s01f_trace_selected_redteam_20261029/compare.py",
+    "node results/s01f_trace_selected_redteam_20261029/opening_controls.cjs census",
+    "python3 results/s01f_trace_selected_redteam_20261029/compare_openings.py"
+  ],
+  "note": "Opening control supplement was generated after historical census was opened; main census was sealed first."
+}
