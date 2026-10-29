@@ -1,0 +1,124 @@
+{
+  "stage": 1,
+  "candidates": [
+    {
+      "id": "AC6",
+      "definition": "For each lag l=1..6 pool paired Bernoulli cells (R_t,R_(t+l)) over eligible pair strings. A_l=(n11+.5)/(n11+n10+1)-(n01+.5)/(n01+n00+1). AC6=mean A_l.",
+      "prediction": {
+        "K0": "moderate",
+        "LF4": "lower than K0",
+        "TB3": "low/moderate",
+        "FA16": "high",
+        "SR12": "high",
+        "TB3-S90": "TB3-like or higher"
+      }
+    },
+    {
+      "id": "SHORT_RUN",
+      "definition": "Enumerate maximal 1-runs separately in every eligible pair string, including observed boundary runs. SHORT_RUN=number of runs of length2..12 / number of runs of length1..12; zero denominator maps to0. Runs>=13 are excluded from both counts.",
+      "prediction": {
+        "K0": "moderate",
+        "LF4": "lower than K0",
+        "TB3": "low/moderate",
+        "FA16": "high",
+        "SR12": "high",
+        "TB3-S90": "TB3-like or higher"
+      }
+    },
+    {
+      "id": "GAP_CV2",
+      "definition": "Within each eligible pair string take gaps g between consecutive 1 positions. Pool n,sum g,sum g^2. GAP_CV2=n*sum(g^2)/(sum g)^2-1; no gaps maps to0.",
+      "prediction": {
+        "K0": "moderate",
+        "LF4": "moderate",
+        "TB3": "moderate",
+        "FA16": "high",
+        "SR12": "high",
+        "TB3-S90": "TB3-like or higher"
+      }
+    },
+    {
+      "id": "HAZARD_3_MINUS_1",
+      "definition": "For z in{1,3}, count occurrences of history 1 followed by exactly z zeros with a following bit observed (D_z); count those with next bit1 (N_z). H_z=(N_z+.5)/(D_z+1). Statistic H_3-H_1. Histories may overlap.",
+      "prediction": {
+        "K0": "near0",
+        "LF4": "possible positive proxy",
+        "TB3": "near0",
+        "FA16": "possible positive",
+        "SR12": "possible positive",
+        "TB3-S90": "near0"
+      }
+    },
+    {
+      "id": "EW_CONTRAST",
+      "definition": "Pool return counts C and opportunities O for cross E/W and same E/W pairs, using fixed E/W identities, not reindexed message parity. Statistic (C_cross+.5)/(O_cross+1)-(C_within+.5)/(O_within+1).",
+      "prediction": {
+        "K0": "no signed shift",
+        "LF4": "no signed shift",
+        "TB3": "no signed shift",
+        "FA16": "no signed shift",
+        "SR12": "no signed shift",
+        "TB3-S90": "no signed shift"
+      }
+    },
+    {
+      "id": "AC4_EXCESS",
+      "definition": "Using the same pooled A_l as AC6, A_4-(A_2+A_3+A_5+A_6)/4.",
+      "prediction": {
+        "K0": "near0",
+        "LF4": "possible positive proxy",
+        "TB3": "near0",
+        "FA16": "near0",
+        "SR12": "near0",
+        "TB3-S90": "near0"
+      }
+    },
+    {
+      "id": "PATTERN3",
+      "definition": "At eligible pair positions t>=d+4, x=1 if the previous3 ciphertext letters in the two messages have identical canonical equality patterns, else0; y=R_t. Statistic (n11+.5)/(n11+n10+1)-(n01+.5)/(n01+n00+1). Pattern uses within-window equality only.",
+      "prediction": {
+        "K0": "weak positive",
+        "LF4": "weak/uncertain",
+        "TB3": "weak positive",
+        "FA16": "positive after alignment",
+        "SR12": "positive after alignment",
+        "TB3-S90": "positive"
+      }
+    },
+    {
+      "id": "CONTEXT3",
+      "definition": "Within each individual body, enumerate pairs u<v of start positions with u>=fixed opening length, v+3<body length, and identical literal ciphertext triples at u:u+3 and v:v+3. Let D count all such pairs and N count those also equal at u+3,v+3. CONTEXT3=(N+.5)/(D+1). Overlaps allowed.",
+      "prediction": {
+        "K0": "low",
+        "LF4": "low: deck remains",
+        "TB3": "low",
+        "FA16": "possibly higher on repeated source",
+        "SR12": "possibly higher on repeated source",
+        "TB3-S90": "possibly higher"
+      }
+    }
+  ],
+  "inputs": "Only nine ciphertext c1 bodies, fixed identities and opening lengths; no source/key or fitted map",
+  "missing": "Frozen conventions in definitions; no candidate dropped for a finite zero denominator",
+  "pilot": {
+    "namespace": 312000000,
+    "groups": 16,
+    "languages": {
+      "en": 8,
+      "fi": 8
+    },
+    "AUC": "max(P(X>Y)+.5P(X=Y),1-that); all 256 cross-packet comparisons, not a paired-difference AUC",
+    "qualifies": "Absolute pooled Spearman <=.7 with each of E8,S2,b AND orientation-free AUC>=.80 for a pair involving LF4 or K0",
+    "correlation": "All 96 pilot packets pooled, midranks, abs; undefined constant correlation=0 with explicit flag; per-arm correlations descriptive",
+    "new_candidates": "Forbidden for Eye; no posthoc list planned"
+  },
+  "reference": {
+    "namespace": 312100000,
+    "groups": 64,
+    "languages": {
+      "en": 32,
+      "fi": 32
+    },
+    "statistics": "qualifying candidates only; 384 packets physically inverse-location decoded and re-encrypted; exact independent sufficient-count equality"
+  }
+}

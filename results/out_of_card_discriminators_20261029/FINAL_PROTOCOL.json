@@ -1,0 +1,23 @@
+{
+  "frozen_utc": "2026-10-29T21:10:49.210700+00:00",
+  "statistics": [
+    "AC6",
+    "SHORT_RUN",
+    "GAP_CV2",
+    "EW_CONTRAST",
+    "CONTEXT3"
+  ],
+  "unit": "whole nine-message packet, matched source/key group",
+  "reference": "64 packets per arm, EN32/FI32, equal mixture, no score filtering",
+  "percentile": "100*(less+.5*equal+.5)/(n+1); all ties receive midrank",
+  "central95": "nearest-rank ceil(.025n),ceil(.975n): order2,63 for n64, inclusive",
+  "central99": "nearest-rank ceil(.005n),ceil(.995n): min,max for n64, inclusive; nominal empirical interval only, not a guaranteed99% predictive interval",
+  "likelihood": "For each statistic, pooled384 reference values define seven nearest-rank octile cuts. bin=bisect_right(cuts,value). Each arm bin mass=(count+1)/(64+8). Arm score is geometric mean of five masses. Pairwise ratios are ratios of these scores. Descriptive rank composite likelihood; not a joint sampling likelihood, posterior, calibrated evidence ratio or independent-statistic product.",
+  "verdict": "For each arm a, form witnesses on any qualifying statistic s for which Eye lies inside a empirical central95 and outside another arm b empirical central99 on the SAME statistic. If any arm has witnesses, FAVOURS lists every such arm in frozen order. Else if LF4 outside empirical99 on any statistic, DISFAVOURS LF4. Else NOT DISCRIMINATING. Incompatibility on other statistics is separately reported, including arms inside95 on every statistic. No tie-breaking by composite likelihood.",
+  "multiplicity": "Exploratory menu selected on a separate pilot. No family-wise calibrated Eye p-value. Same-statistic witnesses are marginal and may conflict; FAVOURS is conditional descriptive support, not overall model adequacy.",
+  "lomo": "Omit each original message in turn, retaining E/W identities and opening masks, and compare to reference packets omitting that same message. Descriptive: nine highly dependent sensitivity evaluations, no selection/regrading.",
+  "read_once": "One raw messages.json open after final seal and exclusive access lock. Full packet and nine frozen omitted-message analyses performed once; report only reloads EYE_RESULT. No model/source/key fitting.",
+  "prior_information": "All-nine opening tree and lengths, card summaries and published run results exposed before theory; held-out statistics, not held-out ciphertext",
+  "finite_resolution": "At n64, smoothed marginal percentiles range .769..99.231%; outside min/max has conformal two-sided resolution2/65=3.08%, not1%. Nominal99 witness can therefore overstate extremeness; no .01 claim.",
+  "recovery": "Ciphertext-only descriptive screen; no recovered plaintext or recovery-gate credit"
+}

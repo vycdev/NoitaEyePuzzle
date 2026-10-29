@@ -1,0 +1,38 @@
+{
+  "utc": "2026-10-29T21:07:16.808187+00:00",
+  "files": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/out_of_card_discriminators_20261029/worker.cjs",
+      "bytes": 3281,
+      "sha256": "d7f3b2f3275d73d21c8231ed0fd40bfe9dd3d82c0fa23268a6ee6dd243b6362a"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/out_of_card_discriminators_20261029/study.py",
+      "bytes": 7562,
+      "sha256": "ec26227dcc672b67996e332965ce7b60f282a112e44a07df3a4d462c04f8ed99"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/out_of_card_discriminators_20261029/counters.cjs",
+      "bytes": 2687,
+      "sha256": "6e2afd7a7f88c05220f594c6c2caadb8a51767f3ba064a4a17239fbd9301a723"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/out_of_card_discriminators_20261029/counters.py",
+      "bytes": 3513,
+      "sha256": "c103fd4cd4d85ab3d4e15e5aad03984bd9fcec77b9b636e50e458f36ff9f2686"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/out_of_card_discriminators_20261029/physical.py",
+      "bytes": 3144,
+      "sha256": "06cc512039115746b12faa4fa72afe8970c6fd324fec2cc330002e4dca3c3214"
+    }
+  ],
+  "correction": {
+    "utc": "2026-10-29T21:07:16.807362+00:00",
+    "error": "Pilot row exporter omitted card fields when physical verification was enabled; KeyError before correlations/AUC/selection. All 96 packets and physical counts were sealed.",
+    "change": "Compute predeclared E8/S2/b for pilot rows while retaining physical checks; split immutable packet analysis into resumable helper. No regeneration, candidate, data, solver, source, threshold or seed change.",
+    "old_study_sha256": "9047abe32e12e39ec41f33c96b02b1989238f96200879609cd5e370c3c64dbec",
+    "new_study_sha256": "ec26227dcc672b67996e332965ce7b60f282a112e44a07df3a4d462c04f8ed99",
+    "archive": "generated/study_before_reporting_fix.py"
+  }
+}
