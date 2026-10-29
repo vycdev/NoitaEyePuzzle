@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "consecutive_space_dwell",
+      "ticks": 20,
+      "handoff_ticks": [
+        2,
+        10,
+        18
+      ],
+      "guards": 17,
+      "restoration_swaps": 5,
+      "every_pre_and_post_state_exact": true
+    },
+    {
+      "name": "word_pair",
+      "ticks": 48,
+      "handoff_ticks": [
+        5,
+        17,
+        29,
+        41
+      ],
+      "guards": 35,
+      "restoration_swaps": 10,
+      "every_pre_and_post_state_exact": true
+    },
+    {
+      "name": "displacement_updated_inverse",
+      "updated_inverse_exact": true,
+      "swaps": [
+        [
+          0,
+          82
+        ],
+        [
+          1,
+          82
+        ],
+        [
+          2,
+          82
+        ],
+        [
+          3,
+          82
+        ],
+        [
+          4,
+          82
+        ],
+        [
+          5,
+          82
+        ],
+        [
+          6,
+          82
+        ],
+        [
+          7,
+          82
+        ]
+      ],
+      "unselected_site_displaced": true,
+      "permutation": true
+    }
+  ],
+  "guarded_emission": true,
+  "consecutive_space": true,
+  "dwell_acceptance_at_exact8_ticks": true,
+  "no_finite_time_healing_claim": true
+}

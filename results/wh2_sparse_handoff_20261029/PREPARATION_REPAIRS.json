@@ -1,0 +1,13 @@
+{
+  "phase": "pre-formal-PRECHECK; zero fresh draws",
+  "repairs": [
+    {
+      "observed_utc": "2026-10-29T16:11:50Z",
+      "failed_check": "independent155 marginal slope comparison",
+      "cause": "Checker weighted y sum used five responses with four-bin regression denominator.",
+      "fix": "Restrict response to first four bins, preserving the frozen intended155 definition.",
+      "impact": "Independent checker only; no original producer/scorer/model/timer/site/source setting changed.",
+      "required_recheck": "Full16 final-receipt rehearsal before formal freeze."
+    }
+  ]
+}

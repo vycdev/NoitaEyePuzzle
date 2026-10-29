@@ -1,0 +1,3730 @@
+{
+  "task": "Owner/orchestrator step180 lane2: sparse eight-site handoffs under frozen WH2 word timer",
+  "start_utc": "2026-10-29T16:02:02+00:00",
+  "frozen_utc": "2026-10-29T16:12:56.053632+00:00",
+  "cap_seconds": 12600,
+  "delivery_reserve_seconds": 1200,
+  "namespace": 180000000,
+  "precheck": "PRECHECK_PASS required before any fresh draw; no scientific repairs after this freeze",
+  "arms": [
+    "WH8",
+    "WH2",
+    "TB3"
+  ],
+  "law": {
+    "common": "TC m16 level3 c=.015673386, unchanged109 key salts, emit then normal gathered letter action and one common-S reference-clock advance. Nine messages reset deck/reference/timer and last face independently to the same key; semantic SPACE is alphabet final token.",
+    "WH2": "171 full-reference reset law unchanged. previousWord=-1,wordlen=0,lastReset=-8. On SPACE, accept iff previousWord==p0 and wordlen%2==p1 and (t+1-lastReset)>=8; then lastReset=t+1. Update previousWord=wordlen%2 and zero wordlen even for consecutive SPACE. NonSPACE increments wordlen.",
+    "WH8": "Changes only accepted handoff: select first eight F sites in existing guard_order once per key, consume no extra RNG, sort for processing. After normal letter action and reference advance, for each ascending selected site p swap deck[p] with deck[inverse[reference[p]]], updating inverse after every swap. Same eight physical sites every handoff. No finite-time healing assertion.",
+    "guard": "Exact171 temporary bank-only guard; if previous face lies in bank substitute first keyed guard_order site outside that bank not holding previous face. Deck unchanged by guard; decoder reconstructs bank causally.",
+    "pairing": "WH8 and full-WH2 share identical complete WH2 key except id and deterministic restore_sites. Both plus TB3 share identical TC base key and realized source. Timer/accepted handoffs identical. TB3 adapter and inactive guard unchanged."
+  },
+  "framing": {
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "open": [
+      24,
+      24,
+      24,
+      5,
+      9,
+      5,
+      20,
+      20,
+      20
+    ],
+    "prefix": [
+      24,
+      24,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      24,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      9,
+      9,
+      9,
+      5,
+      5,
+      5,
+      20,
+      20,
+      20
+    ]
+  },
+  "source": {
+    "law": "Exact171 BE(3) recipe and armA source, only new180 namespace/trials. Same9 pinned public books and all36 opening relations. No replacement seeds or score conditioning. Increasing fork order, uniform child, uniform same-book3-letter block immediately after fork, descendant overwrite, whole-plan exact-opening-tree conditioning up to100000.",
+    "books": [
+      {
+        "language": "en",
+        "book": 1400,
+        "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+        "bytes": 1058204,
+        "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+      },
+      {
+        "language": "en",
+        "book": 1342,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+        "bytes": 772386,
+        "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+      },
+      {
+        "language": "en",
+        "book": 5186,
+        "path": "data/reference_texts/kalevala_english_pg5186.txt",
+        "bytes": 870311,
+        "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+      },
+      {
+        "language": "fi",
+        "book": 11940,
+        "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+        "bytes": 691477,
+        "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+      },
+      {
+        "language": "fi",
+        "book": 13691,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+        "bytes": 878149,
+        "sha256": "0183ad86ab8b1c45547c3faff7b73892886b57d5f19613ff530803bb068c6bdf"
+      },
+      {
+        "language": "fi",
+        "book": 13920,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+        "bytes": 937043,
+        "sha256": "8c9bf20b2c61f6928b98273422e93bd3e3f7363ad7e0d76e867feb61195c8888"
+      },
+      {
+        "language": "fi",
+        "book": 36190,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt",
+        "bytes": 598274,
+        "sha256": "868485857fa444782287c0f5aa1de826f8f35cc4e007d6c3e3ff8eca51aaa3a9"
+      },
+      {
+        "language": "fi",
+        "book": 7000,
+        "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+        "bytes": 658382,
+        "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+      },
+      {
+        "language": "fi",
+        "book": 45046,
+        "path": "data/raw/gutenberg_45046_finnish.txt",
+        "bytes": 539923,
+        "sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2"
+      }
+    ],
+    "balanced_allocation": "Keep EN and FI trials separately until n/2 each, interleave retained EN/FI in ascending ID order. No outcome-based replacement."
+  },
+  "allocation": {
+    "pilot": {
+      "base": 180020000,
+      "n": 32,
+      "trials": [
+        180020000,
+        180020001,
+        180020007,
+        180020002,
+        180020008,
+        180020003,
+        180020009,
+        180020004,
+        180020016,
+        180020005,
+        180020017,
+        180020006,
+        180020018,
+        180020010,
+        180020025,
+        180020011,
+        180020026,
+        180020012,
+        180020027,
+        180020013,
+        180020034,
+        180020014,
+        180020035,
+        180020015,
+        180020036,
+        180020019,
+        180020043,
+        180020020,
+        180020044,
+        180020021,
+        180020045,
+        180020022
+      ],
+      "book_list": [
+        {
+          "trial": 180020000,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180020001,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180020007,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180020002,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180020008,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180020003,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180020009,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180020004,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180020016,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180020005,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180020017,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180020006,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180020018,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180020010,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180020025,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180020011,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180020026,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180020012,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180020027,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180020013,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180020034,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180020014,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180020035,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180020015,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180020036,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180020019,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180020043,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180020020,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180020044,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180020021,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180020045,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180020022,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        }
+      ],
+      "language_counts": {
+        "en": 16,
+        "fi": 16
+      }
+    },
+    "screen": {
+      "base": 180100000,
+      "n": 128,
+      "trials": [
+        180100000,
+        180100002,
+        180100001,
+        180100003,
+        180100008,
+        180100004,
+        180100009,
+        180100005,
+        180100010,
+        180100006,
+        180100017,
+        180100007,
+        180100018,
+        180100011,
+        180100019,
+        180100012,
+        180100026,
+        180100013,
+        180100027,
+        180100014,
+        180100028,
+        180100015,
+        180100035,
+        180100016,
+        180100036,
+        180100020,
+        180100037,
+        180100021,
+        180100044,
+        180100022,
+        180100045,
+        180100023,
+        180100046,
+        180100024,
+        180100053,
+        180100025,
+        180100054,
+        180100029,
+        180100055,
+        180100030,
+        180100062,
+        180100031,
+        180100063,
+        180100032,
+        180100064,
+        180100033,
+        180100071,
+        180100034,
+        180100072,
+        180100038,
+        180100073,
+        180100039,
+        180100080,
+        180100040,
+        180100081,
+        180100041,
+        180100082,
+        180100042,
+        180100089,
+        180100043,
+        180100090,
+        180100047,
+        180100091,
+        180100048,
+        180100098,
+        180100049,
+        180100099,
+        180100050,
+        180100100,
+        180100051,
+        180100107,
+        180100052,
+        180100108,
+        180100056,
+        180100109,
+        180100057,
+        180100116,
+        180100058,
+        180100117,
+        180100059,
+        180100118,
+        180100060,
+        180100125,
+        180100061,
+        180100126,
+        180100065,
+        180100127,
+        180100066,
+        180100134,
+        180100067,
+        180100135,
+        180100068,
+        180100136,
+        180100069,
+        180100143,
+        180100070,
+        180100144,
+        180100074,
+        180100145,
+        180100075,
+        180100152,
+        180100076,
+        180100153,
+        180100077,
+        180100154,
+        180100078,
+        180100161,
+        180100079,
+        180100162,
+        180100083,
+        180100163,
+        180100084,
+        180100170,
+        180100085,
+        180100171,
+        180100086,
+        180100172,
+        180100087,
+        180100179,
+        180100088,
+        180100180,
+        180100092,
+        180100181,
+        180100093,
+        180100188,
+        180100094,
+        180100189,
+        180100095
+      ],
+      "book_list": [
+        {
+          "trial": 180100000,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180100002,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180100001,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180100003,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180100008,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180100004,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180100009,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180100005,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180100010,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180100006,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180100017,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180100007,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180100018,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180100011,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180100019,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180100012,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180100026,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180100013,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180100027,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180100014,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180100028,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180100015,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180100035,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180100016,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180100036,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180100020,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180100037,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180100021,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180100044,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180100022,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180100045,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180100023,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180100046,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180100024,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180100053,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180100025,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180100054,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180100029,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180100055,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180100030,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180100062,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180100031,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180100063,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180100032,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180100064,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180100033,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180100071,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180100034,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180100072,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180100038,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180100073,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180100039,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180100080,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180100040,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180100081,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180100041,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180100082,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180100042,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180100089,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180100043,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180100090,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180100047,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180100091,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180100048,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180100098,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180100049,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180100099,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180100050,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180100100,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180100051,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180100107,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180100052,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180100108,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180100056,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180100109,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180100057,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180100116,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180100058,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180100117,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180100059,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180100118,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180100060,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180100125,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180100061,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180100126,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180100065,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180100127,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180100066,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180100134,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180100067,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180100135,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180100068,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180100136,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180100069,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180100143,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180100070,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180100144,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180100074,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180100145,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180100075,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180100152,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180100076,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180100153,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180100077,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180100154,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180100078,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180100161,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180100079,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180100162,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180100083,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180100163,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180100084,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180100170,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180100085,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180100171,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180100086,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180100172,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180100087,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180100179,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180100088,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180100180,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180100092,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180100181,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180100093,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180100188,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180100094,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180100189,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180100095,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        }
+      ],
+      "language_counts": {
+        "en": 64,
+        "fi": 64
+      }
+    },
+    "confirm": {
+      "base": 180200000,
+      "n": 256,
+      "trials": [
+        180200000,
+        180200001,
+        180200007,
+        180200002,
+        180200008,
+        180200003,
+        180200009,
+        180200004,
+        180200016,
+        180200005,
+        180200017,
+        180200006,
+        180200018,
+        180200010,
+        180200025,
+        180200011,
+        180200026,
+        180200012,
+        180200027,
+        180200013,
+        180200034,
+        180200014,
+        180200035,
+        180200015,
+        180200036,
+        180200019,
+        180200043,
+        180200020,
+        180200044,
+        180200021,
+        180200045,
+        180200022,
+        180200052,
+        180200023,
+        180200053,
+        180200024,
+        180200054,
+        180200028,
+        180200061,
+        180200029,
+        180200062,
+        180200030,
+        180200063,
+        180200031,
+        180200070,
+        180200032,
+        180200071,
+        180200033,
+        180200072,
+        180200037,
+        180200079,
+        180200038,
+        180200080,
+        180200039,
+        180200081,
+        180200040,
+        180200088,
+        180200041,
+        180200089,
+        180200042,
+        180200090,
+        180200046,
+        180200097,
+        180200047,
+        180200098,
+        180200048,
+        180200099,
+        180200049,
+        180200106,
+        180200050,
+        180200107,
+        180200051,
+        180200108,
+        180200055,
+        180200115,
+        180200056,
+        180200116,
+        180200057,
+        180200117,
+        180200058,
+        180200124,
+        180200059,
+        180200125,
+        180200060,
+        180200126,
+        180200064,
+        180200133,
+        180200065,
+        180200134,
+        180200066,
+        180200135,
+        180200067,
+        180200142,
+        180200068,
+        180200143,
+        180200069,
+        180200144,
+        180200073,
+        180200151,
+        180200074,
+        180200152,
+        180200075,
+        180200153,
+        180200076,
+        180200160,
+        180200077,
+        180200161,
+        180200078,
+        180200162,
+        180200082,
+        180200169,
+        180200083,
+        180200170,
+        180200084,
+        180200171,
+        180200085,
+        180200178,
+        180200086,
+        180200179,
+        180200087,
+        180200180,
+        180200091,
+        180200187,
+        180200092,
+        180200188,
+        180200093,
+        180200189,
+        180200094,
+        180200196,
+        180200095,
+        180200197,
+        180200096,
+        180200198,
+        180200100,
+        180200205,
+        180200101,
+        180200206,
+        180200102,
+        180200207,
+        180200103,
+        180200214,
+        180200104,
+        180200215,
+        180200105,
+        180200216,
+        180200109,
+        180200223,
+        180200110,
+        180200224,
+        180200111,
+        180200225,
+        180200112,
+        180200232,
+        180200113,
+        180200233,
+        180200114,
+        180200234,
+        180200118,
+        180200241,
+        180200119,
+        180200242,
+        180200120,
+        180200243,
+        180200121,
+        180200250,
+        180200122,
+        180200251,
+        180200123,
+        180200252,
+        180200127,
+        180200259,
+        180200128,
+        180200260,
+        180200129,
+        180200261,
+        180200130,
+        180200268,
+        180200131,
+        180200269,
+        180200132,
+        180200270,
+        180200136,
+        180200277,
+        180200137,
+        180200278,
+        180200138,
+        180200279,
+        180200139,
+        180200286,
+        180200140,
+        180200287,
+        180200141,
+        180200288,
+        180200145,
+        180200295,
+        180200146,
+        180200296,
+        180200147,
+        180200297,
+        180200148,
+        180200304,
+        180200149,
+        180200305,
+        180200150,
+        180200306,
+        180200154,
+        180200313,
+        180200155,
+        180200314,
+        180200156,
+        180200315,
+        180200157,
+        180200322,
+        180200158,
+        180200323,
+        180200159,
+        180200324,
+        180200163,
+        180200331,
+        180200164,
+        180200332,
+        180200165,
+        180200333,
+        180200166,
+        180200340,
+        180200167,
+        180200341,
+        180200168,
+        180200342,
+        180200172,
+        180200349,
+        180200173,
+        180200350,
+        180200174,
+        180200351,
+        180200175,
+        180200358,
+        180200176,
+        180200359,
+        180200177,
+        180200360,
+        180200181,
+        180200367,
+        180200182,
+        180200368,
+        180200183,
+        180200369,
+        180200184,
+        180200376,
+        180200185,
+        180200377,
+        180200186,
+        180200378,
+        180200190,
+        180200385,
+        180200191
+      ],
+      "book_list": [
+        {
+          "trial": 180200000,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200001,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180200007,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200002,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180200008,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200003,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180200009,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200004,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180200016,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200005,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180200017,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200006,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180200018,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200010,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180200025,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200011,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180200026,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200012,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180200027,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200013,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180200034,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200014,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180200035,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200015,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180200036,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200019,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180200043,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200020,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180200044,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200021,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180200045,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200022,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180200052,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200023,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180200053,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200024,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180200054,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200028,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180200061,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200029,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180200062,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200030,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180200063,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200031,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180200070,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200032,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180200071,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200033,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180200072,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200037,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180200079,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200038,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180200080,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200039,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180200081,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200040,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180200088,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200041,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180200089,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200042,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180200090,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200046,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180200097,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200047,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180200098,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200048,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180200099,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200049,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180200106,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200050,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180200107,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200051,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180200108,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200055,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180200115,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200056,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180200116,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200057,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180200117,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200058,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180200124,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200059,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180200125,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200060,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180200126,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200064,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180200133,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200065,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180200134,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200066,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180200135,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200067,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180200142,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200068,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180200143,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200069,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180200144,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200073,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180200151,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200074,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180200152,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200075,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180200153,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200076,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180200160,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200077,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180200161,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200078,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180200162,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200082,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180200169,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200083,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180200170,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200084,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180200171,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200085,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180200178,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200086,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180200179,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200087,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180200180,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200091,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180200187,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200092,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180200188,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200093,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180200189,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200094,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180200196,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200095,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180200197,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200096,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180200198,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200100,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180200205,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200101,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180200206,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200102,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180200207,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200103,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180200214,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200104,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180200215,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200105,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180200216,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200109,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180200223,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200110,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180200224,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200111,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180200225,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200112,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180200232,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200113,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180200233,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200114,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180200234,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200118,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180200241,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200119,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180200242,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200120,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180200243,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200121,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180200250,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200122,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180200251,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200123,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180200252,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200127,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180200259,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200128,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180200260,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200129,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180200261,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200130,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180200268,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200131,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180200269,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200132,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180200270,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200136,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180200277,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200137,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180200278,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200138,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180200279,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200139,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180200286,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200140,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180200287,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200141,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180200288,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200145,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180200295,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200146,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180200296,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200147,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180200297,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200148,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180200304,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200149,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180200305,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200150,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180200306,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200154,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180200313,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200155,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180200314,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200156,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180200315,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200157,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180200322,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200158,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180200323,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200159,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180200324,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200163,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180200331,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200164,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180200332,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200165,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180200333,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200166,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180200340,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200167,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180200341,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200168,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180200342,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200172,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180200349,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200173,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180200350,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200174,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180200351,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200175,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180200358,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200176,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180200359,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200177,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180200360,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200181,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180200367,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200182,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        },
+        {
+          "trial": 180200368,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200183,
+          "book": 13920,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+        },
+        {
+          "trial": 180200369,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200184,
+          "book": 36190,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+        },
+        {
+          "trial": 180200376,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200185,
+          "book": 7000,
+          "language": "fi",
+          "path": "data/reference_texts/kalevala_finnish_pg7000.txt"
+        },
+        {
+          "trial": 180200377,
+          "book": 1342,
+          "language": "en",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+        },
+        {
+          "trial": 180200186,
+          "book": 45046,
+          "language": "fi",
+          "path": "data/raw/gutenberg_45046_finnish.txt"
+        },
+        {
+          "trial": 180200378,
+          "book": 5186,
+          "language": "en",
+          "path": "data/reference_texts/kalevala_english_pg5186.txt"
+        },
+        {
+          "trial": 180200190,
+          "book": 11940,
+          "language": "fi",
+          "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt"
+        },
+        {
+          "trial": 180200385,
+          "book": 1400,
+          "language": "en",
+          "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt"
+        },
+        {
+          "trial": 180200191,
+          "book": 13691,
+          "language": "fi",
+          "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+        }
+      ],
+      "language_counts": {
+        "en": 128,
+        "fi": 128
+      }
+    }
+  },
+  "thresholds": {
+    "corner": "b>=110.904 and S2<=66",
+    "triple": "corner and C6>=32.5091324",
+    "onset_corner": "triple and defined E8<=.227",
+    "six_scalar_targets": {
+      "flatness": 155.4469328140214,
+      "b": 110.9041095890411,
+      "bc": 92.26900584795321,
+      "T_b": 7116.508650519031,
+      "T_bc": 6863.093117408906,
+      "EW_b": 0.08782557042401293
+    },
+    "structure": {
+      "passages": 18,
+      "extras": 13,
+      "max_offsets": 4,
+      "closures": 69,
+      "noncommuting": 119,
+      "triangle_agreements": 25
+    },
+    "triangle": "triangle_agreements>=25 and triangle_failures==0",
+    "structure_floor": {
+      "pilot": 4,
+      "screen": 13,
+      "confirm": 26
+    },
+    "S2": 66,
+    "E8": 0.22727272727272727,
+    "counter155_targets": {
+      "count_fraction_early": 0.06060606060606061,
+      "count_fraction_late": 0.5151515151515151,
+      "midpoint_log_rate_slope": 0.010473108393564188,
+      "early_over_flat_ratio": 0.4958886780518659
+    }
+  },
+  "central95": {
+    "ranks": {
+      "pilot": [
+        1,
+        32
+      ],
+      "screen": [
+        4,
+        125
+      ],
+      "confirm": [
+        7,
+        250
+      ]
+    },
+    "rule": "Inclusive inverse empirical ceil(.025*n),ceil(.975*n); no interpolation. Missing/undefined and infinite values reported separately, never zero-filled. Finite-only descriptive quantiles report n and ranks; any missing/nonfinite packet makes the corresponding binding containment fail, retaining a fixed-cohort gate. Structural UNKNOWN does not count as a hit."
+  },
+  "pilot": "Primary capability: WH8-full-WH2 triangle-hit indicator. Exact one-sided conditional Binomial(discordant,.5), inclusive tail <=.05. Also every structure hit>=4/32, S2 central95 contains66, zero mechanical failures/doubles. Scalar/E8/155 pilot summaries descriptive. Failure stops study without screen/confirmation or replacement draws.",
+  "screen": "128 paired trials. WH8 advances only if six scalar containments, S2 AND E8 containments, six structure floors>=13/128, zero doubles/mechanical failures, all four155 marginal containments. All arms reported. Any fail means no fresh confirmation.",
+  "confirmation": "256 disjoint paired trials. Same cohort gates with structure>=26/256. Provisional joint candidate additionally onset_corner>=5/256; task-specific screen label only, no adopted card or SIGNAL.",
+  "counter155": {
+    "definition": "c1/S2,c4/S2; opportunity-weighted OLS of log((c+.5)/o) at2.5,6.5,12.5,24.5; fourth early/flat ratio exactly copied counter.py. None if no primary returns/opportunities; inf convention preserved and serialized as Infinity.",
+    "published_counts": [
+      4,
+      11,
+      17,
+      34,
+      17
+    ],
+    "published_opportunities": [
+      144,
+      144,
+      288,
+      576,
+      1152
+    ],
+    "no_packet_v5_box": true,
+    "separate": "D66 and171 rate-ratio/index-slope quantities are descriptive, not155 marginals."
+  },
+  "runs": "Descriptive164 Lmax,N4,N8,RF in64-lag window; missing opportunities break runs and no joining pairs. Also171 whole-overlap maximum and pairs>=8, labelled separately. Neither statistic is first-return hazard.",
+  "controls": "Paired full-WH2 is material mechanism control; TB3 unchanged reference. Shared source/structure blocks retained. Semantic SPACE fixed in every primary arm. No shuffled-SPACE/null diagnostic used.",
+  "validation": {
+    "all_packets": "independent physical scatter decode, length/range/permutation, opening tree and no doubles before advancing; source/basekey/timer pairs checked",
+    "first_eight": "Every stage first8 complete trial groups independently rescore every scalar/lag/structure and redetect windows before advance",
+    "sixteen_selection": "Final stage first2 EN and first2 FI groups all3 arms (12), third EN group all3 arms (3), third FI WH8 (1).",
+    "seed_replay": "Final-stage first8 trial groups, all3arms, all saved source/key/ciphertext/scalar/status/lag fields exact."
+  },
+  "software": {
+    "python": "3.12.15",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "scipy": "1.18.1",
+    "numpy": "2.5.4",
+    "node": "v24.21.0"
+  },
+  "resources": "One serial worker, numerical pools1, Node single-threaded/v8-pool1, no agents. Caches/temp/bulk local generated, other clones read-only, bytecode disabled. No Eye arrays/pair table/cache/private fixture/historical answer/173-177 outputs. No Eye fitting, decoder/solver/recovery gate follows.",
+  "forecast": 1635.1255545336753,
+  "pins": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/RETURN_RUN_DISCRIMINATOR_20261029.md",
+      "bytes": 16325,
+      "sha256": "827d8ea3f26bc37ec3d9fde2e9494aadaf3887c0dcbd04a8f61f16f118066ec1"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/fingerprint_catalogue_20261029/PROTOCOL.json",
+      "bytes": 22499,
+      "sha256": "3b4f0739d628279181fb83ac1c5150abd83910ce2245ae20baeb5ffdc0385e05"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon13_20261029/encoders.cjs",
+      "bytes": 3327,
+      "sha256": "6cdd9eceaea81b4ad5a3e366e0114a6959858b4403341d7424d544c83fd98c0e"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon13_20261029/worker.cjs",
+      "bytes": 4670,
+      "sha256": "a5995d403d2a32a69917e5fc0583e1307c6574197b122b93a256ff3aec995b08"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon14_20261029/CATALOG.json",
+      "bytes": 12008,
+      "sha256": "6f7899f81b9aa8e997bb0e6d73e88683aaf9127e68960d41e5dfd13dfd7a4f64"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon14_20261029/GENERATED_MANIFEST.json",
+      "bytes": 4052,
+      "sha256": "66bd5fb1a5a0fe7c6746780960a9723d19851a4188d9f93d3d5392b21abe1d21"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon14_20261029/HAND_CHECKS.json",
+      "bytes": 1645,
+      "sha256": "9bd41df25b227d842763166e14a4061e138e5cffa4d99559f08183c8369d90cf"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon14_20261029/MODULE_PINS.json",
+      "bytes": 15978,
+      "sha256": "930ddbab81244b9bc2ef5365f6467a2676ed59969990660d6ef16b94eb6923ee"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon14_20261029/OVERLAP.json",
+      "bytes": 140757,
+      "sha256": "2e9328864d0455fd0d9c23eaa559d00626d54d0ffb886ec88fa87d76063e1809"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon14_20261029/PRECHECK.json",
+      "bytes": 5122,
+      "sha256": "2fa9c556dde81dbc3805eb2cb35766b56035a48c4cf5a36eb33c64f3dc91a956"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon14_20261029/V5_REGION.json",
+      "bytes": 999,
+      "sha256": "63bc678b90ac7d97c8a5319b1f7fe7dc2fead2b51b618302ba31a39a2d728391"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon14_20261029/catalog.py",
+      "bytes": 9118,
+      "sha256": "ebb06c9265bfaf52a211400dcec60698de18716f9df17e859ad881c82075d75c"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon14_20261029/common.py",
+      "bytes": 2829,
+      "sha256": "29ee09bae1415aa3a19b3a320ec03af415380fcca897059f62f15f559cbb0261"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon14_20261029/encoders.cjs",
+      "bytes": 4083,
+      "sha256": "60c61dae29eb20413cc7eb9971a7eb2f122b58c9a7a8200d4839b93425559efe"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon14_20261029/freeze.py",
+      "bytes": 8904,
+      "sha256": "f4ddb71e39abbff4cd755f38007837fd735df8b27cb5167242074aad775abb36"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon14_20261029/generated/pilot_packets.jsonl",
+      "bytes": 8987341,
+      "sha256": "cd6841bf10a8cc27b9d06549d17bd95cfe4b07d6b78fe56416111f18fb54a64e"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon14_20261029/generated/pilot_scores.jsonl",
+      "bytes": 457018,
+      "sha256": "e9724c655fe6c29fe07c8412f440a6ae1ee7502836eb9ed831626f890cf6c423"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon14_20261029/hand.cjs",
+      "bytes": 784,
+      "sha256": "c41e45daa224902a50fe0df68135fcfbee2fdeb22c4e28cb30dfa2f39682abe9"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon14_20261029/hand.py",
+      "bytes": 767,
+      "sha256": "abf94f804e235720b4b38f1a140adf392be5227ad4ac380bdf23897a0b00b246"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon14_20261029/independent.py",
+      "bytes": 5168,
+      "sha256": "b453004c9ae147be684da0837cf94a416457ec64b129d3df5171103c7f4f92bb"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon14_20261029/onset.py",
+      "bytes": 1615,
+      "sha256": "83a5a90e4bd4341fe314ce6ebbddc8c2ac1b98dd27372c099dbb2335aba40b1c"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon14_20261029/packet.cjs",
+      "bytes": 2333,
+      "sha256": "857c688ca0d1c2f1fdaf6905271200f8eb322f6646d0707170ef68c211398031"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon14_20261029/precheck.py",
+      "bytes": 2647,
+      "sha256": "71017cbd652a969f36aa67a0f53430037b5076cef333c31b4e8db384e536d1bd"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon14_20261029/protocol.json",
+      "bytes": 27737,
+      "sha256": "d395f460e4dd502fa3f374d640ce9d636e5b06b6e48bf907b9cdd9cfac48ecec"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon14_20261029/protocol.sha256",
+      "bytes": 65,
+      "sha256": "c1d43ba654ee67fdb525b851061b5edbe020dcbde95262d6b6a16ba75f3f9590"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon14_20261029/run.py",
+      "bytes": 12017,
+      "sha256": "b77d6b860c2130b14a868ab1acadb173634fb68729f497ae664f1e89f2f96f9f"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon14_20261029/shape.py",
+      "bytes": 2513,
+      "sha256": "26c04550b193c24b7ea4360fa2c8062dc93f42169e80594af90666b8920640c2"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon14_20261029/worker.cjs",
+      "bytes": 1483,
+      "sha256": "9747bad120ed285a5ed8d4426fdde382de4e50cf791ce5f62a94bb98d0fbfae9"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon8b_20261029/FINGERPRINT_CARD_V2.json",
+      "bytes": 5088,
+      "sha256": "151a873abb487725e5c14b0fb7111d3be36359bb4823c98aa10bf64a5217faeb"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/quarantine_amplitude_dial_20261029/encoders.cjs",
+      "bytes": 2784,
+      "sha256": "5814666aea5703562ca7be45bbf76b770d2d88f83ba0e3ccfe11729c53ab09a3"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/quarantine_amplitude_dial_20261029/generated/pilot_packets.jsonl",
+      "bytes": 14633288,
+      "sha256": "990059c7dd4de887e7c49b798bc93c6f60d2d4e064a7687a11ba0dcce37c45f2"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/quarantine_amplitude_dial_20261029/generated/pilot_scores.jsonl",
+      "bytes": 527280,
+      "sha256": "8e427be1f3bad0b36f93873e7d1731ed12fdf63e79dc2e0d8e66659968aebf78"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/quarantine_amplitude_dial_20261029/independent.py",
+      "bytes": 4916,
+      "sha256": "a41719d92dc64c2fcf3dc24a6d2ec07586ba9aa16827972d531145c65043aace"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/quarantine_amplitude_dial_20261029/legacy_encoders.cjs",
+      "bytes": 3327,
+      "sha256": "6cdd9eceaea81b4ad5a3e366e0114a6959858b4403341d7424d544c83fd98c0e"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/quarantine_amplitude_dial_20261029/protocol.json",
+      "bytes": 24654,
+      "sha256": "0142474de762498828a8f21bd22105e90d566111b212d9ef169b27a028c4adc9"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/quarantine_amplitude_dial_20261029/worker.cjs",
+      "bytes": 3186,
+      "sha256": "793a83f4b6d4a13792a8ea84a8e109f977b597aba662a8906564005f5a21abdc"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/selection_matched_families_20261028/PROTOCOL.json",
+      "bytes": 15407,
+      "sha256": "b72a92b2b9bbdb100a3ff6892c7900652533a0caddb7b22807178926c8c8eb29"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/tc_lag_profile_20261029/generated/saved_shape_scores.jsonl",
+      "bytes": 760468,
+      "sha256": "ff5c7cfb54615e2e07f63a9058e9068610f2eabbf5b0daa9508c0acd317101d0"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/tc_late_onset_20261029/generated/confirm_packets.jsonl",
+      "bytes": 18910235,
+      "sha256": "5b09b19d5a186161110146529c8820e58c90ce779bd105424292aacb67ac74a3"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/tc_late_onset_20261029/generated/confirm_scores.jsonl",
+      "bytes": 674190,
+      "sha256": "8613b50eaf622423e8b4d486bb46cb828900812f21557cde12a2e62e7d6673c5"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/tc_late_onset_20261029/protocol.json",
+      "bytes": 24375,
+      "sha256": "2b48886bfb1cde3f8abe0fbe1faee3e9735af0d6e1f48ed94a7b56eac4173f6a"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/tc_late_onset_20261029/worker.cjs",
+      "bytes": 5948,
+      "sha256": "1193a870ffbb21b509ecccdbae4075ca265f3afacf090b06d5e0e574fc524d84"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/two_class_deck_20261029/worker.cjs",
+      "bytes": 4850,
+      "sha256": "51df14796cc58aeeb3998546fc8c2fe7e4986d323e2509aa590cb0ee7bdde51e"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/wh2_sparse_handoff_20261029/HAND_CHECKS.json",
+      "bytes": 1217,
+      "sha256": "f40dfc85bd0e34e3a3e03d8ffbcb60c56d5a41c4a2cab09d48f8bb1165e29558"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/wh2_sparse_handoff_20261029/INPUT_AUTHENTICATION.json",
+      "bytes": 19550,
+      "sha256": "20d21b7f8ba6985c539e6eba96a6fda49f7897268526d2e3b82d3cc44b2251ea"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/wh2_sparse_handoff_20261029/PLANNING.json",
+      "bytes": 1442,
+      "sha256": "d3ac21e7e9b762bfba749011cde25028cd0f899a19e7f2121f24ca277de4576f"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/wh2_sparse_handoff_20261029/PRECHECK.json",
+      "bytes": 1769,
+      "sha256": "554162eecd6511ebe1080cf13207df47814bfbe8e62a658b6c1e381d83960aeb"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/wh2_sparse_handoff_20261029/PREPARATION_EXTRA.json",
+      "bytes": 2302,
+      "sha256": "db66274ddfb39f19dfb54b12a1429ef7dee92828effdedd9258b23680b6d73b3"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/wh2_sparse_handoff_20261029/PREPARATION_REPAIRS.json",
+      "bytes": 593,
+      "sha256": "0702124e21213103254ac3b4dd797fffe380b394aac8990a473bfd1bf5239977"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/wh2_sparse_handoff_20261029/REHEARSAL.json",
+      "bytes": 146255,
+      "sha256": "c7c1a943e40f5b2da9a4a3e21aa376ebb1a782238ed096491e9e10fd8bf8c738"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/wh2_sparse_handoff_20261029/SAVED_REPLAY.json",
+      "bytes": 3173,
+      "sha256": "85a2a1ff83841bd9714300fbc7ecf6bb8b8cae23d9f890caac788e6d87004610"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/wh2_sparse_handoff_20261029/common.py",
+      "bytes": 4283,
+      "sha256": "615eb0eef4d6cc9386387e828fa93aa9e7a98abc5dcd30661e658bdba552a6f8"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/wh2_sparse_handoff_20261029/counter155.py",
+      "bytes": 3363,
+      "sha256": "aea88b1e20be3d129e3e2ec22890aa6740bd250cce27c23e177a027bbde6c83d"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/wh2_sparse_handoff_20261029/encoders.cjs",
+      "bytes": 4862,
+      "sha256": "88cf7f657e3fc9e5b364cb5fbd20cfb37bf14420567dea8d2741c626416b020e"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/wh2_sparse_handoff_20261029/finalize.py",
+      "bytes": 2415,
+      "sha256": "3b21fe56b989f5235e4a015b090df9b552e9427f07854dfb93791534f30c381f"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/wh2_sparse_handoff_20261029/freeze.py",
+      "bytes": 10563,
+      "sha256": "45df5af641f7e5b49d33c810aa29229c72bf434cbeab4e9a470c5f438550578f"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/wh2_sparse_handoff_20261029/hand.cjs",
+      "bytes": 1039,
+      "sha256": "208b3fd46e3dc7d4f5f09345ad21439fe60b6ae438b6ebae788537e3842f44af"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/wh2_sparse_handoff_20261029/numeric.py",
+      "bytes": 5168,
+      "sha256": "b453004c9ae147be684da0837cf94a416457ec64b129d3df5171103c7f4f92bb"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/wh2_sparse_handoff_20261029/onset.py",
+      "bytes": 1615,
+      "sha256": "83a5a90e4bd4341fe314ce6ebbddc8c2ac1b98dd27372c099dbb2335aba40b1c"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/wh2_sparse_handoff_20261029/packet.cjs",
+      "bytes": 2816,
+      "sha256": "f37fb8a94467931418e4c268a948bdf9ab59fb97c4e320dd11122127054a802d"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/wh2_sparse_handoff_20261029/physical.py",
+      "bytes": 1918,
+      "sha256": "7a8f0bd1b8014105ce7d2f995454d015c7d8ddd611ffbf42484bc9800c2d9449"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/wh2_sparse_handoff_20261029/prepare.py",
+      "bytes": 8572,
+      "sha256": "4b3cf4f9ea69c63cb4d6401e45a8a8c98c01a0c551f5feaf3a01bae07d85a1c0"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/wh2_sparse_handoff_20261029/prepare_extra.py",
+      "bytes": 2138,
+      "sha256": "72723f78a3e11492a759b9bdbdf3433e95426889c1f852faa8f1158c5938257f"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/wh2_sparse_handoff_20261029/receipts.py",
+      "bytes": 1088,
+      "sha256": "98f1e688a7a91c0d8e9c6c7d2d08404c21b44793d474ea1155998e3441d08b77"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/wh2_sparse_handoff_20261029/recount.py",
+      "bytes": 3768,
+      "sha256": "d1cea548551c9e786ee8e56138f96a0e12840377e7197ef5fb6c39aede2fbbdc"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/wh2_sparse_handoff_20261029/reproduce.py",
+      "bytes": 1289,
+      "sha256": "1731b9a21a8d25b006a29b9b694581a2b7e13c82af1ab4f7d7626d7a69152f90"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/wh2_sparse_handoff_20261029/run.py",
+      "bytes": 6008,
+      "sha256": "9edc31ae323df5435522a4b15d1f4cbf928fb1fe44b7956eee78d065e6f95d39"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/wh2_sparse_handoff_20261029/shape.py",
+      "bytes": 2513,
+      "sha256": "26c04550b193c24b7ea4360fa2c8062dc93f42169e80594af90666b8920640c2"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/wh2_sparse_handoff_20261029/stats.py",
+      "bytes": 6891,
+      "sha256": "5fa62f56dcc06268f7c06d85cc38e2882a1c00f1eaaa5dfcaa50a824b37b801a"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/wh2_sparse_handoff_20261029/worker.cjs",
+      "bytes": 1874,
+      "sha256": "da73ad4d93bcbc72c422464912c400a0ea06a0217df3d0868c0e18b07321891c"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/anomaly_scan_20261025.cjs",
+      "bytes": 26350,
+      "sha256": "d992bcc5efa89f0e097cd454013139ae276010ac91b07b68129a4aa9fecced2e"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/card_redteam_20261029.cjs",
+      "bytes": 3731,
+      "sha256": "940d9d1bc8b8f05306cd2bfbf5e4afa7dd2e86951574ccb47b0a3b36e82ffbc6"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/family_discrimination_20261027.cjs",
+      "bytes": 5663,
+      "sha256": "44752a06433f5fe13396b56515a369e19bf9ab5a4eae642348220de9cf983457"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/fingerprint_catalogue_20261029.cjs",
+      "bytes": 8306,
+      "sha256": "29b8ac200fe91e124f56c8408f9919fdc8d75d9ed5ffca4ff69329d425bf033b"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/idea_marathon_5_20261028.cjs",
+      "bytes": 20052,
+      "sha256": "e791baeaab1db4e3bd4af2f4896906e9b7020f12eb47c559322e60cbc096a15c"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/isomorph_selection_matched_20261028.cjs",
+      "bytes": 3953,
+      "sha256": "0969e6ffd96efd6ca8d580a0024d2e4860d7b50f7678c1a313dcd7b2c64e5528"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/map_continuity_20261029.cjs",
+      "bytes": 5627,
+      "sha256": "d611043e541c3b6e7de03b8bb0f8d18c2bc46d244f8b4c3e93a860a4928dd945"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/marathon7_encoders_20261029.cjs",
+      "bytes": 5358,
+      "sha256": "cf05e8374e3e38835e5f59bb7c6cd7fb06e5a6475a4466d5e012e3248976ffe3"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/marathon8b_card_20261029.py",
+      "bytes": 9549,
+      "sha256": "63a17bac5878b6de1cea49c43ca8ed0b92fa4fbf278b370e7b71d754f98b48ab"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/marathon8b_detector_20261029.cjs",
+      "bytes": 1965,
+      "sha256": "1fea672fb215dec38e7c9a64ef6888e5bd05c1059eba9d19ce8efa1c3d53cdaa"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/matched_dose_redteam_20261029.cjs",
+      "bytes": 7019,
+      "sha256": "c514524f3f56ded7c64d53e38b14396a393eab26caea213fc254da60e59a4332"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/mixing_dial_confirmation_20261029.cjs",
+      "bytes": 5673,
+      "sha256": "cf205fe47832090c83b22489c37b7ce2b6c144f02e67b2ea20526d5dbeaafe5e"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/mixing_dial_flatness_20261029.cjs",
+      "bytes": 4737,
+      "sha256": "e824493c5b4481c2fc9edc26c53ac6d5c79afb4fc100bc57ee8b99050d7d387e"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/near_class_hybrid_20261025.cjs",
+      "bytes": 16233,
+      "sha256": "0d02388509bc90fced3fbebdb52a1ef1d692c1a7b461f7f0ba815396da01e87a"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/near_class_hybrid_network_20261025.cjs",
+      "bytes": 6431,
+      "sha256": "462ce8fa0d2a3e8e10b8bab40cd78ccc7805376ed7af2de6bff87e655d321df8"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/post_divergence_returns_20261029.cjs",
+      "bytes": 9014,
+      "sha256": "2fd8ba482e91c5e4797fe552854a95fd82a53df03b03fb7dec72e67aa73a7723"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/related_text_models_20261025.cjs",
+      "bytes": 23981,
+      "sha256": "b7be800538cbc8202ef88093f07d496fdddfb436f39efb8611c37b8fbe9a00c2"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/related_text_models_isomorph_20261025.cjs",
+      "bytes": 5324,
+      "sha256": "3bd28929517d19c71115c2b532cf4410cefaa62d0c5f195ee93c7f1268671942"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/related_text_models_words_20261025.cjs",
+      "bytes": 9848,
+      "sha256": "6bcc7a3e317136a15c4a85385caf1475679241f888934f8efd88d369f15a57ea"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/repeat_map_20261029.cjs",
+      "bytes": 18080,
+      "sha256": "0f0d51990821566a68b05d68f71468d7ff7fcabf73f235a64b135d72c96bc277"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/repeat_map_redteam_null_20261029.cjs",
+      "bytes": 2613,
+      "sha256": "3a41209f875670eff9539ae84f34d6201afdc9f2db1d2561a4b6d7286671e69f"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/repeat_map_redteam_synthetic_20261029.cjs",
+      "bytes": 6206,
+      "sha256": "122428632919251899bee2323602a1b45893d1986922df54561b063e7f227bc1"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/repetition_structure_20261029.cjs",
+      "bytes": 5899,
+      "sha256": "1d18f2c73b79127addfbc5be54be7a5c02b8bf386a38d616c3f01259cfb6f883"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/s2_robust_null_20261029.cjs",
+      "bytes": 5420,
+      "sha256": "b6f5c318f4e66f0e54187af761f717dc0098f92bd1f08659864e446707cbd520"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/selection_matched_families_null_20261028.cjs",
+      "bytes": 5948,
+      "sha256": "58fee3da0ee8d16b27fcd903ab0593ae4ff0a79ac56693b8fcbbe2ef6525b9f6"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/scripts/selection_matched_families_plants_20261028.cjs",
+      "bytes": 7719,
+      "sha256": "f838d5419c35c530b41a84e8ccf6c2df34258c0f07ff08cf58b9dd8fdeb19f2e"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/lag_shape_redteam_20261029/counter.py",
+      "bytes": 3363,
+      "sha256": "aea88b1e20be3d129e3e2ec22890aa6740bd250cce27c23e177a027bbde6c83d"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/data/raw/gutenberg_45046_finnish.txt",
+      "bytes": 539923,
+      "sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/data/reference_texts/kalevala_english_pg5186.txt",
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/data/reference_texts/kalevala_finnish_pg7000.txt",
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+      "bytes": 772386,
+      "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+      "bytes": 878149,
+      "sha256": "0183ad86ab8b1c45547c3faff7b73892886b57d5f19613ff530803bb068c6bdf"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+      "bytes": 937043,
+      "sha256": "8c9bf20b2c61f6928b98273422e93bd3e3f7363ad7e0d76e867feb61195c8888"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt",
+      "bytes": 598274,
+      "sha256": "868485857fa444782287c0f5aa1de826f8f35cc4e007d6c3e3ff8eca51aaa3a9"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/near_class_replication_20261025/generated/sources/pg11940.txt",
+      "bytes": 691477,
+      "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/near_class_replication_20261025/generated/sources/pg1400.txt",
+      "bytes": 1058204,
+      "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/b_decomposition_20261029.cjs",
+      "bytes": 5146,
+      "sha256": "c36c7273fa3b5173833e4cf2a695cea56652b7e5956e300befdb16ba0b52c98f"
+    }
+  ]
+}

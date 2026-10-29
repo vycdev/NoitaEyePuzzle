@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "test": "one-sided exact paired discordance binomial, alpha .05, WH8-full-WH2 triangle indicator",
+  "n": 32,
+  "smallest_p": 2.3283064365386963e-10,
+  "minimum_one_direction_discordance": 5,
+  "material_alternative": {
+    "full_fail_WH8_pass": 0.3,
+    "full_pass_WH8_fail": 0
+  },
+  "power": 0.9811209335758803,
+  "power_formula": "Pr[Binomial(32,.30)>=5]",
+  "deterministic_indicator_fixture": {
+    "n": 32,
+    "table_rows": "full_WH2 fail,pass",
+    "table_columns": "WH8 fail,pass",
+    "table": [
+      [
+        22,
+        10
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "gain": 10,
+    "reverse": 0,
+    "discordant": 10,
+    "p": 0.0009765625,
+    "p_exact_numerator": 1,
+    "p_exact_denominator": 1024,
+    "mean_indicator_difference": 0.3125,
+    "pass_test": true
+  },
+  "fixture_qualification": "Binary inference fixture only; physical attainability separately rehearsed on authenticated saved sources. Not fresh empirical power.",
+  "physical_fixture_mixture": {
+    "gain_atom_saved_trial": 171020004,
+    "both_fail_atom_saved_trial": 171020000,
+    "weights": [
+      0.3,
+      0.7
+    ],
+    "reverse_discordance": 0,
+    "independently_detected_and_recounted": true,
+    "qualification": "A deterministic positive-control mixture of two saved legal source/key packets, not a source-prior estimate. Repeating gain10 and concordant-fail22 also realizes the inference fixture."
+  }
+}
