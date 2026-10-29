@@ -1,0 +1,124 @@
+{
+  "task": "Repetition structure catalogue",
+  "start_utc": "2026-10-29T01:03:15Z",
+  "baseline": "ca0e69bd",
+  "max_cycle_length": 8,
+  "workers": 2,
+  "mechanisms": [
+    "pure_rotation",
+    "cycle83_anchor_site",
+    "cycle83_swap1_100",
+    "cycle83_cycle3_50",
+    "nonabelian_letter_permutations",
+    "U1_register1",
+    "U2_3x5",
+    "U4_packet36"
+  ],
+  "substitutions": [],
+  "structures": {
+    "R1": "One same-source phrase, length uniform24..40; independent Bernoulli(p) perbody, uniform legal position after OPEN+1.",
+    "R2": "k distinct same-source phrases; proposals have independent uniform24..40 length, uniform pair or triple(.25). Reject whole plan if any body overfills; max4096 attempts then UNPACKABLE. Random body-wise order and uniform slack composition. This conditions accepted phrase plans on physical fit; retained triple rate reported. No detector-dependent selection."
+  },
+  "source": {
+    "protocol": "results/fingerprint_catalogue_20261029/PROTOCOL.json",
+    "rule": "Unchanged P.source(trial,0); nine pinned books, book=trial mod9, same normalization and opening tree,12% different-character edits. Excerpts sampled with replacement; no disjoint-book claim."
+  },
+  "seeds": {
+    "master": 202610290103,
+    "source": "step63 source seed + trial*107 unchanged",
+    "phrases": "master+500000000+trial*137+(R2?10000000:0)",
+    "key": "step63 makeKey using trial+3000000",
+    "calibration": "trial10000..10023",
+    "pilot": "trial20000..20063",
+    "main": "trial30000..30255",
+    "controls": "trial40000..40063",
+    "generator_test": "trial4000000..4000127; codec4100000..4100003"
+  },
+  "calibration": {
+    "R1": [
+      0.15,
+      0.3,
+      0.5,
+      0.75
+    ],
+    "R2": [
+      2,
+      4,
+      7,
+      11,
+      16
+    ],
+    "plants_per_dose": 24,
+    "target": 18,
+    "range": [
+      12,
+      26
+    ],
+    "select": "Eligible only if24/24 generated and measured. Minimize abs(median-18), ties lower dose. Freeze all16 choices; calibrated iff median12..26. >=12 ideal;8..11 qualified continuation; <8 stop."
+  },
+  "pilot": {
+    "plants_per_cell": 64,
+    "reference": [
+      0,
+      16
+    ],
+    "calibration": [
+      16,
+      48
+    ],
+    "heldout": [
+      48,
+      64
+    ],
+    "coverage": "Pooled >=90% own-cell containment; report everycell",
+    "separation": "At least one ordered cell pair rejects>=80% heldout; report R1/R2 withinmechanism.",
+    "stop": "Any missing fingerprint or failed coverage/separation stops before main/Eye lookup."
+  },
+  "features": [
+    "log1p_closures_per_passage",
+    "log1p_relations_per_passage",
+    "off_overlap_agree_share",
+    "extras_per_passage",
+    "max_offsets"
+  ],
+  "feature_rules": {
+    "passages_zero": "Use denominator max(1,passages); a zero numerator yields0; include no passages as max_offsets0. Passagecount itself is reported independently.",
+    "above": "If either early threshold crossed, both log-ratio coordinates are +infinity. Other cycle-dependent features censored; off-overlap share has interval[0,1].",
+    "off_share": "Exact off_agree/(off_agree+off_fail); if zero tests use interval[0,1]. Conservatively maximize two-sided rank support over query interval; reference intervals give upper support in each tail. No missing share is silently0.",
+    "caps": "Counter120s and2billionnodes. Any cap is unavailable and blocks pilot; main caps reported and preclude formal cell compatibility."
+  },
+  "acceptance": {
+    "type": "Split conformal joint rank-product depth on log1p ratios and remaining features",
+    "tails": "q_j=min(1,2*min((1+#reference_lo<=query_hi)/(nref+1),(1+#reference_hi>=query_lo)/(nref+1))) inclusive ties; interval support conservative",
+    "score": "T=-sum(log(q_j)); p=(1+#calibration T>=queryT)/(ncal+1); accepted iff p>=.05. Joint central95%, not five uncorrected marginal95% tests.",
+    "main_reference": [
+      0,
+      64
+    ],
+    "main_calibration": [
+      64,
+      256
+    ],
+    "main_joint_p_floor": 0.0051813471502590676,
+    "per_feature_rank_floor": 0.0038910505836575876,
+    "scope": "Finite predictive compatibility in declared conditioned source/mechanism grid; no likelihood/key entropy claim. Composite union uses max(cell p); percell claims no family exclusion."
+  },
+  "main": {
+    "plants_per_cell": 256,
+    "seconds": 4200,
+    "per_packet_cap": 120,
+    "negative": "256paired main trial30000..30255 permechanism,dose0; passagesmedian<=3",
+    "positive": "64anchorR1 p1 main trial30000..30063; all must ABOVE; failures stop before Eye lookup"
+  },
+  "eye": {
+    "lookup_count": 0,
+    "lookup_allowed_only_after_power_and_final_freeze": true,
+    "source": "results/idea_marathon_5_20261028/OBSERVED_STATS.json",
+    "fields": "s1.total,s1.extra,s1.max_offsets,g.timed_closures,r.R4,g.off_time_agreements,g.off_time_failures",
+    "raw_input_forbidden": true,
+    "prior": "Reference vector supplied in task and historical notes; retrospective compatibility, no fresh Eye holdout."
+  },
+  "variance": "Two-way balanced ANOVA of cell means of log1p(closures/passage), mechanism8/structure2/interaction. If any ABOVE in a cell, that cell mean is right-censored: exact split unavailable; report ordinal midrank split as secondary sensitivity, never drop ABOVE. Any control failure stops before Eye lookup.",
+  "bits": "log2(16/compatiblecells), grid concentration only;0survivors gives undefined, not infinity.",
+  "scope": "Synthetic only; no Eye key/text fitting; no recovery gate credit. No raw eyes/privatefixture/scratch search. One executor, two native worker processes plus waiting controller; no external research posting or process/settings intervention."
+}

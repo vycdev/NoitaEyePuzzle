@@ -1,6 +1,6 @@
 # Noita Eye Messages
 
-**Unsolved; no readable Eye text or key recovered.** The [red-team replication](notes/RED_TEAM_REPLICATION_20261029.md) independently reproduces all 18 passages and the published relationship counts. A new bounded exact counter agrees on all 485 completed pilot packets and finishes both formerly crashing trial-0 packets, but reveals a written-length-9 versus implemented-length-8 discrepancy; larger dense packets still time-cap. The reduced random comparison supports the earlier rarity estimates. Next: aggregate exact cycle counts on dense synthetic packets before another catalogue pilot.
+**Unsolved; no readable Eye text or key recovered.** The [repetition-structure catalogue](notes/REPETITION_STRUCTURE_CATALOGUE_20261029.md) stops at dose calibration: only 4/16 cells reach the required passage range, below the eight-cell minimum. The new early-exit counter matches 32 exact tests; sparse phrase packing blocks 296 of 1,728 requested plants. No power pilot, main catalogue or Eye lookup runs. Next: pre-register a packing-feasible sparse-phrase ladder.
 
 ## Earlier October27 ring assignment study
 
