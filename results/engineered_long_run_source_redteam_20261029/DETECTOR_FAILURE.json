@@ -1,0 +1,14 @@
+{
+  "stage": "pre-cohort independent detector comparison",
+  "status": "FAIL_STOP",
+  "reference": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/tc_late_onset_20261029/generated/confirm_packets.jsonl",
+  "reference_sha256": "5b09b19d5a186161110146529c8820e58c90ce779bd105424292aacb67ac74a3",
+  "selection": "first eight TB3 records in file order; development comparison, not the frozen fresh cohort",
+  "reference_hit_counts": [37,31,0,47,29,13,25,57],
+  "candidate_hit_counts": [37,31,0,47,29,13,25,57],
+  "boundary_disagreements": 0,
+  "field_disagreements_by_packet": [1,2,0,0,3,1,0,5],
+  "first_witness": {"trial":121200003,"i":2,"j":7,"start":78,"end":110,"other_start":31,"candidate_literal_equalities":2,"reference_literal_equalities":3,"direct_position_equalities":3},
+  "diagnosis": "Candidate counts distinct fixed arrows while reference counts equal positions. The candidate was not repaired or retested after this failed fixture because the task requires stopping on any failed fixture.",
+  "warning": "The minimum strength 3 filter was inferred while inspecting earlier development comparisons; this detector is informed, not a blind specification-only implementation. Other mismatches and required tests remain unresolved."
+}
