@@ -1,8 +1,21 @@
-On October 29, 2026, we tested weighted pattern matches on artificial messages containing short repeated passages.
-The scorer retained 97.91% of the older detector's training passages, but found only 0.00% of fresh copies between sixteen and twenty-three characters long.
-At the fixed confidence cutoff, correct text matches made up 92.38% and 91.23% of the two artificial cipher groups.
-The complete power test failed, so we did not read the Eye messages or build a new map from them.
-No readable Eye text appeared, and the next task is to measure confidence in whole repeated passages on fresh artificial messages before another attempt.
+On October 29, 2026, we tested whether two artificial deck ciphers could reveal their keys when all the text was supplied.
+Neither cipher recovered a complete key in either of its two short tests, with each search limited to three minutes.
+The short English texts left three letters unused, and the Finnish texts left seven unused, allowing many different keys to fit perfectly.
+We stopped before the longer tests, and no readable text was recovered or Eye data used.
+The next task is to recover one cipher's small disturbances with its common cycle and reading positions supplied.
+
+## Known-plaintext ladder — October 29, 2026
+
+Owner/orchestrator Tier1; synthetic-only exact-key power pilot; both families fail and explicit STOP obeyed. No Eye reads/fit, readable recovery, owner-gate credit or Tier2. [Report](KNOWN_PLAINTEXT_LADDER_20261029.md).
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier1 / KPL-laws | Exact historical cycle3 and full-XGAK laws admit a correctly gauged known-text model. | Canonical moving-card models; two development fixed-key and contradictory-reset controls;4 fresh supplied-key checks. | UNCLEAR for practical solving: development2 SAT/2 UNSAT; fresh3/4 SAT,FI XGAK60s UNKNOWN;all4 physical keys replay800/800. | Unknown-key reset diagnostic also caps15.189s; no supplied-class SAT substitution or relaxation credit. |
+| 2026-10-29 / Tier1 / KPL-cycle3 | Complete text permits exact gauge-key recovery in2/2 short plants with <=600s full projection. | Two fresh EN/FI200-character,2-body plants;exact law;180s/key. | UNCLEAR / pilot FAIL:0/2 keys,0/2 complete witnesses;both UNKNOWN at180.7s;projection unavailable. |3/7 unused actions give>=2^47.276 /2^108.611 gauge-inequivalent keys;post-answer exact certificates,not recovered keys;no family exclusion. |
+| 2026-10-29 / Tier1 / KPL-xgak | Full per-letter permutations can be recovered with complete short plaintext. | Same source draws,independent keys;exact post-update-slot0 law;180s/key. | UNCLEAR / pilot FAIL:0/2 keys,0/2 complete witnesses;all UNKNOWN;full/dose/uplift not run. |Unused tails alone give(82!)^3 /(82!)^7 alternatives;global freedom larger/unknown;98% owner gate unchanged. |
+| 2026-10-29 / Tier1 / KPL-dose | Longer cribs and retractable equality edges support certified plaintext completion. |Conditional opening/32/64/96 ladder and3 wrong cribs per level. | UNCLEAR / NOT_RUN:0 full-size cases;no crib threshold,accuracy,rejection rate or equality uplift measured. |Both pilot failures trigger owner-directed stop;unavailable is not0/8 or0%rejection. |
+
+NEXT: Recover cycle3 perturbations on fresh full-size known-plaintext plants with the common cycle and read bank supplied, targeting legal equivalent keys.
 
 ## Weighted alignment — October 29, 2026
 

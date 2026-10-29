@@ -1,0 +1,158 @@
+{
+  "frozen_utc": "2026-10-29T04:05:41.486408+00:00",
+  "start_utc": "2026-10-29T03:57:37+00:00",
+  "cap_awake_s": 10800,
+  "workers": 2,
+  "solver_threads": 1,
+  "subagents": 0,
+  "pilot_cases": [
+    {
+      "id": "cycle3_en",
+      "family": "cycle3",
+      "mi": 3,
+      "trial": 13000005
+    },
+    {
+      "id": "cycle3_fi",
+      "family": "cycle3",
+      "mi": 3,
+      "trial": 13000008
+    },
+    {
+      "id": "full_xgak_en",
+      "family": "full_xgak",
+      "mi": 4,
+      "trial": 13000005
+    },
+    {
+      "id": "full_xgak_fi",
+      "family": "full_xgak",
+      "mi": 4,
+      "trial": 13000008
+    }
+  ],
+  "pilot": {
+    "characters": 200,
+    "body_lengths": [
+      98,
+      102
+    ],
+    "known": "all",
+    "seconds_per_case": 180,
+    "fixed_key_control_seconds": 60,
+    "outer_grace_seconds": 30,
+    "success": "Exact canonical key equality under the declared position gauge AND exact independent re-encryption.",
+    "continuation": "2/2 exact per family AND measured linear character-count projection <=600s. Projection is a screening heuristic, never a reliable SAT scaling forecast.",
+    "stop": "If both families fail, stop after pilot and closeout; do not run full, dose or equality stages."
+  },
+  "solver": {
+    "engine": "z3 5.3.2",
+    "seed": 291337,
+    "method": "Exact observed-card trajectories; all physical permutations legal; common reset; no key hints.",
+    "cycle3_gauge": "Choose S(p)=p+1 and phi(card0)=0; retain all named read sites and oriented per-letter 3-cycles.",
+    "xgak_gauge": "Only slot relabelings h with h(0)=0; canonical deck swaps card0 with the unknown card initially at slot0.",
+    "selection": "First SAT model; output sealed before answer comparison; UNKNOWN is not UNSAT.",
+    "ambiguity": "Post-answer diagnostic only: exhibit distinct legal keys with identical full given plaintext/ciphertext; never count a planted-key witness as an unknown solve."
+  },
+  "source": "Unchanged step-68 E.eyeVariant; p=.6 motif, cap30, lags30/35; use first two bodies for pilot, all nine if pilot passes. P.makeKey unchanged.",
+  "full_plan": {
+    "cases_per_family": 8,
+    "languages": {
+      "en": 4,
+      "fi": 4
+    },
+    "seconds_per_case": 600,
+    "trials": [
+      13100004,
+      13100005,
+      13100006,
+      13100013,
+      13100007,
+      13100008,
+      13100009,
+      13100010
+    ],
+    "note": "No full plants generated or solved unless that family passes stage1. Book-language balance checked before generation."
+  },
+  "dose_plan": {
+    "levels": [
+      "opening",
+      32,
+      64,
+      96
+    ],
+    "known": "contiguous body prefixes, opening uses the existing OPEN+1 protected prefix",
+    "cases": "same 8 full plants",
+    "seconds_per_case": 60,
+    "wrong_cases_per_level": 3,
+    "success": ">=98% correct; all remaining differences certified by a legal key reproducing every ciphertext; exact re-encryption; no projected invalid decodes.",
+    "completion_count": "first legal witness plus blocked-model search; counts lower bounds unless exhausted",
+    "threshold": "smallest tested level with >=6/8 successes",
+    "prerequisite": "A new stage3 input-only solver protocol and its hash are required before any stage3 solve; no corpus/source restriction invented after answers."
+  },
+  "equality_plan": {
+    "prerequisite": "Stage3 >=6/8 at some L",
+    "level": "next lower level",
+    "edges": "unchanged synthetic direct detector edges, retractable",
+    "control": "equal count random wrong edges"
+  },
+  "inputs": "Explicit scripts, named notes, nine exact source-book paths from historical PROTOCOL; no Eye message/map, private fixture or historical answer files.",
+  "scope": "Tier1 capability experiment, zero owner recovery-gate credit, no Eye run authorized.",
+  "code": [
+    {
+      "path": "scripts/known_plaintext_ladder_20261029.cjs",
+      "bytes": 2686,
+      "sha256": "1632757e9373bb765b2d9d929e8aa2a4cea151680cb51bbc81fb6f091bc0a3a7"
+    },
+    {
+      "path": "scripts/known_plaintext_ladder_solver_20261029.py",
+      "bytes": 6015,
+      "sha256": "224a5082ac7b3759c2123d9cfa3b89a613c15e7918a9a339646730372c6a5779"
+    },
+    {
+      "path": "scripts/known_plaintext_ladder_run_20261029.py",
+      "bytes": 8848,
+      "sha256": "41f4ac05ae41c0b7e267f956856764943c1c3d2106d1b01f0171884827aca874"
+    },
+    {
+      "path": "scripts/known_plaintext_ladder_audit_20261029.py",
+      "bytes": 8302,
+      "sha256": "2626e7d5fa8e59804b62dca8e04886630ca7f53665090470424cfc9a47ddd8f6"
+    },
+    {
+      "path": "scripts/repeat_map_redteam_synthetic_20261029.cjs",
+      "bytes": 6206,
+      "sha256": "122428632919251899bee2323602a1b45893d1986922df54561b063e7f227bc1"
+    },
+    {
+      "path": "scripts/repetition_structure_20261029.cjs",
+      "bytes": 5899,
+      "sha256": "1d18f2c73b79127addfbc5be54be7a5c02b8bf386a38d616c3f01259cfb6f883"
+    },
+    {
+      "path": "scripts/fingerprint_catalogue_20261029.cjs",
+      "bytes": 8306,
+      "sha256": "29b8ac200fe91e124f56c8408f9919fdc8d75d9ed5ffca4ff69329d425bf033b"
+    },
+    {
+      "path": "scripts/family_discrimination_20261027.cjs",
+      "bytes": 5663,
+      "sha256": "44752a06433f5fe13396b56515a369e19bf9ab5a4eae642348220de9cf983457"
+    },
+    {
+      "path": "scripts/near_class_hybrid_20261025.cjs",
+      "bytes": 16233,
+      "sha256": "0d02388509bc90fced3fbebdb52a1ef1d692c1a7b461f7f0ba815396da01e87a"
+    },
+    {
+      "path": "scripts/related_text_models_20261025.cjs",
+      "bytes": 23981,
+      "sha256": "b7be800538cbc8202ef88093f07d496fdddfb436f39efb8611c37b8fbe9a00c2"
+    },
+    {
+      "path": "scripts/anomaly_scan_20261025.cjs",
+      "bytes": 26350,
+      "sha256": "d992bcc5efa89f0e097cd454013139ae276010ac91b07b68129a4aa9fecced2e"
+    }
+  ]
+}

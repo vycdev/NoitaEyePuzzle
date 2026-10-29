@@ -1,0 +1,25 @@
+{
+  "meaning": "Structural key-tuple support, not entropy or number of distinct cipher functions; source RNG seeds are not cryptographic key-space restrictions.",
+  "cycle3_raw": "83! * (83)_A * (82-A)! * (83-A)_A * [1 + 2*choose(83,3) - 81*A]^A",
+  "cycle3_gauge": "83!",
+  "xgak_raw": "83! * (82)_A * (82!)^A",
+  "xgak_gauge": "82!",
+  "rows": [
+    {
+      "A": 27,
+      "legal_active_3cycles": 181575,
+      "cycle3_log2_raw_support": 1439.5373733863198,
+      "cycle3_log2_after_gauge": 1025.638072715911,
+      "full_xgak_log2_raw_support": 11581.733444570187,
+      "full_xgak_log2_after_gauge": 11174.209183331126
+    },
+    {
+      "A": 30,
+      "legal_active_3cycles": 181332,
+      "cycle3_log2_raw_support": 1502.9753687414182,
+      "cycle3_log2_after_gauge": 1089.0760680710093,
+      "full_xgak_log2_raw_support": 12821.570395957624,
+      "full_xgak_log2_after_gauge": 12414.046134718563
+    }
+  ]
+}
