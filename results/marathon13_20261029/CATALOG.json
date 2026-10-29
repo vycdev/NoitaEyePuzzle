@@ -1,0 +1,449 @@
+{
+  "personas": [
+    "vacuum-tube pulse-circuit designer",
+    "chromatographic separation chemist",
+    "elevator dispatcher",
+    "muscle-recruitment physiologist"
+  ],
+  "old_personas_checked": {
+    "M1": [
+      "no role-based personas"
+    ],
+    "M2": [
+      "Game designer",
+      "Classical cryptographer",
+      "Card magician",
+      "Finnish C++ programmer",
+      "Puzzle-hunt writer"
+    ],
+    "M3": [
+      "puzzle-hunt designer",
+      "classical cryptanalyst",
+      "Finnish developer/card magician",
+      "mathematician",
+      "transcription skeptic",
+      "Lua/C++ programmer"
+    ],
+    "M4": [
+      "ARG designer",
+      "Finnish linguist",
+      "Noita modder",
+      "information theorist",
+      "pixel artist",
+      "statistician"
+    ],
+    "M5": [
+      "algebraic topologist",
+      "automated card-sorter engineer",
+      "microcode archivist",
+      "rotor-machine conservator",
+      "grammar-compression theorist"
+    ],
+    "M6": [
+      "Bletchley bombe-menu cryptanalyst",
+      "Hagelin lug-and-pin mechanic",
+      "chess-engine search programmer",
+      "bioinformatics alignment specialist",
+      "CP-SAT modeller",
+      "reversible cellular-automaton designer"
+    ],
+    "M8B": [
+      "change-ringing bell ringer",
+      "telegraph codebook clerk",
+      "speedrunner manipulating RNG",
+      "jacquard-loom weaver",
+      "railway interlocking signalman",
+      "responsorial psalm cantor"
+    ],
+    "M9": [
+      "Rubik speedcuber",
+      "cable knitter",
+      "Noita-era Lua table programmer",
+      "contra-dance caller",
+      "printer compositor",
+      "tide-table computer"
+    ],
+    "M10": [
+      "packet-traffic modeller",
+      "industrial servo engineer",
+      "database replication engineer",
+      "statistical-mechanics modeller"
+    ],
+    "M11": [
+      "seismologist",
+      "immunologist",
+      "queueing-network analyst",
+      "magnetic-recording engineer"
+    ],
+    "M12": [
+      "mechanical-watch escapement designer",
+      "ribosome quality-control biologist",
+      "tape-loop musician",
+      "optical-fibre mode-coupling engineer"
+    ],
+    "M7": [
+      "83-contact rotor-machine engineer",
+      "combinatorial-group theorist",
+      "medieval nomenclator clerk",
+      "puzzle-hunt constructor",
+      "tracker sound/music designer",
+      "two-day game-jam Lua programmer"
+    ],
+    "M8": []
+  },
+  "ideas": [
+    {
+      "id": "D4",
+      "persona": "vacuum-tube pulse-circuit designer",
+      "mechanism": "Delay only the letter perturbation by four ticks; common deck shuffle stays immediate.",
+      "scoped_new": true,
+      "overlap": "IM11 EC delays an inverse; IM10 BR varies size. Neither defers onset of the original perturbation.",
+      "prediction": "BE3 differences dominate 1-3; deferred state damage may suppress lag4 then spread returns across5-32.",
+      "cheapness": 5,
+      "plausibility": 4,
+      "rank_product": 20,
+      "selected": true,
+      "preflight": "SELECTED"
+    },
+    {
+      "id": "PD",
+      "persona": "vacuum-tube pulse-circuit designer",
+      "mechanism": "Four-stage pipeline carries noncommuting letter actions; a clock gate releases the complete ordered batch every fifth tick.",
+      "scoped_new": true,
+      "overlap": "Periodic banks/IM12 W5 select action tables; this queues unreleased input actions.",
+      "prediction": "Low early state separation until release; a fifth-tick comb risks nonflat5-32.",
+      "cheapness": 4,
+      "plausibility": 2,
+      "rank_product": 8,
+      "selected": false,
+      "preflight": "UNTESTED"
+    },
+    {
+      "id": "EI",
+      "persona": "vacuum-tube pulse-circuit designer",
+      "mechanism": "Every perturbation is immediately echoed by its inverse seventeen positions later.",
+      "scoped_new": false,
+      "overlap": "Exact IM11 EC / IM12 T3 conceptual repeat; reject.",
+      "prediction": "May create a narrow late spike rather than a flat plateau.",
+      "cheapness": 5,
+      "plausibility": 1,
+      "rank_product": 5,
+      "selected": false,
+      "preflight": "EXACT_REPEAT_REJECTED"
+    },
+    {
+      "id": "GL",
+      "persona": "vacuum-tube pulse-circuit designer",
+      "mechanism": "A keyed input trigger latches perturbations for four ticks, then releases them one per tick.",
+      "scoped_new": true,
+      "overlap": "IM11 QA resets whole deck; this retains and later replays the action queue.",
+      "prediction": "A refractory latency followed by a release tail; trigger reuse risks periodic peaks.",
+      "cheapness": 3,
+      "plausibility": 2,
+      "rank_product": 6,
+      "selected": false,
+      "preflight": "UNTESTED"
+    },
+    {
+      "id": "CS",
+      "persona": "vacuum-tube pulse-circuit designer",
+      "mechanism": "Two reversible charge accumulators with different leakage clocks choose the read bank.",
+      "scoped_new": false,
+      "overlap": "IM11 SD and LD20 plus phase-bank extensions.",
+      "prediction": "Fast early decorrelation then a lower slow tail; flatness uncertain.",
+      "cheapness": 4,
+      "plausibility": 2,
+      "rank_product": 8,
+      "selected": false,
+      "preflight": "UNTESTED"
+    },
+    {
+      "id": "Q4",
+      "persona": "chromatographic separation chemist",
+      "mechanism": "Four excluded F-card FIFO slots quarantine emitted cards; the remaining37 F and42 N sites share a sparse-cross common permutation.",
+      "scoped_new": true,
+      "overlap": "Closed fixed-rank MTF/MTB lacks a separately shuffled active reservoir and finite four-slot residence. No fixed4core; distinct from concurrent136.",
+      "prediction": "A same-card gap of four is exact; a cross-pair early deficit is only a hypothesis, with reservoir mixing possibly flattening5-32.",
+      "cheapness": 5,
+      "plausibility": 5,
+      "rank_product": 25,
+      "selected": true,
+      "preflight": "SELECTED"
+    },
+    {
+      "id": "QS",
+      "persona": "chromatographic separation chemist",
+      "mechanism": "Output cards enter one of two species-specific four-slot queues selected by decoded letter charge.",
+      "scoped_new": true,
+      "overlap": "Not IM12 B2 key-time charge sort; emitted face now spends time in separate residence queues.",
+      "prediction": "Variable residence smears the early gap and may yield a mixture plateau5-32.",
+      "cheapness": 3,
+      "plausibility": 3,
+      "rank_product": 9,
+      "selected": false,
+      "preflight": "UNTESTED"
+    },
+    {
+      "id": "RT",
+      "persona": "chromatographic separation chemist",
+      "mechanism": "A residence-time tag on each face counts down four ticks; readers skip tagged cards and update a slow TC deck.",
+      "scoped_new": false,
+      "overlap": "State-tagged TTL bank extension of IM11 LR/PQ and the HG4 selected guard.",
+      "prediction": "Early repeats suppressed; tags expire after4, allowing a flatter return floor.",
+      "cheapness": 4,
+      "plausibility": 3,
+      "rank_product": 12,
+      "selected": false,
+      "preflight": "UNTESTED"
+    },
+    {
+      "id": "MTF",
+      "persona": "chromatographic separation chemist",
+      "mechanism": "Plain fixed-rank move-to-front output list.",
+      "scoped_new": false,
+      "overlap": "IDEAS56-rank bound already closes EN27/FI30, map deck-class prior; exact repeat rejected.",
+      "prediction": "Recency effects but short repeat gaps fail the existing capacity certificate.",
+      "cheapness": 5,
+      "plausibility": 1,
+      "rank_product": 5,
+      "selected": false,
+      "preflight": "EXACT_REPEAT_REJECTED"
+    },
+    {
+      "id": "MTB",
+      "persona": "chromatographic separation chemist",
+      "mechanism": "Plain fixed-rank read-card-to-back output list.",
+      "scoped_new": false,
+      "overlap": "Reflection of the same closed MTF capacity bound; exact repeat rejected.",
+      "prediction": "Strong recency prohibition but already incompatible in this exact scope.",
+      "cheapness": 5,
+      "plausibility": 1,
+      "rank_product": 5,
+      "selected": false,
+      "preflight": "EXACT_REPEAT_REJECTED"
+    },
+    {
+      "id": "HG4",
+      "persona": "elevator dispatcher",
+      "mechanism": "Before each TC read, move each of the last four emitted faces out of the reader bank in fixed order.",
+      "scoped_new": true,
+      "overlap": "IM7 excludes one previous face; route locks block routes, not face identities over slow TC actions.",
+      "prediction": "Each body has no repeats within4; cross-pair1-4 may drop, then a stable floor may survive.",
+      "cheapness": 5,
+      "plausibility": 4,
+      "rank_product": 20,
+      "selected": true,
+      "preflight": "SELECTED"
+    },
+    {
+      "id": "TL",
+      "persona": "elevator dispatcher",
+      "mechanism": "Each alphabet reader gets a four-tick berth lease after emission; an alternate keyed berth serves its letter meanwhile.",
+      "scoped_new": true,
+      "overlap": "Nomenclator rotates homophones by count; this is a fixed-time berth occupancy rule over a shared deck.",
+      "prediction": "Short lease exclusion disperses the fork, expiry may restore steady5-32 returns.",
+      "cheapness": 3,
+      "plausibility": 3,
+      "rank_product": 9,
+      "selected": false,
+      "preflight": "UNTESTED"
+    },
+    {
+      "id": "BC",
+      "persona": "elevator dispatcher",
+      "mechanism": "Two opposing FIFO card queues exchange their heads only when a decoded letter occupies both booking classes.",
+      "scoped_new": true,
+      "overlap": "No matching booking-class conjunction queue in reviewed ledger; not ordinary MB/SS regime.",
+      "prediction": "No immediate reverse exchange; random meeting times could approximate a flat tail.",
+      "cheapness": 2,
+      "plausibility": 3,
+      "rank_product": 6,
+      "selected": false,
+      "preflight": "UNTESTED"
+    },
+    {
+      "id": "NB",
+      "persona": "elevator dispatcher",
+      "mechanism": "A deck-site walk carries its previous directed edge and forbids four-step path reversal before selecting a reader.",
+      "scoped_new": true,
+      "overlap": "Old nonzero-step Lua accumulator has no edge state or path constraint.",
+      "prediction": "Early path rejoin suppressed, then edge-state mixing gives a constant coincidence floor.",
+      "cheapness": 3,
+      "plausibility": 2,
+      "rank_product": 6,
+      "selected": false,
+      "preflight": "UNTESTED"
+    },
+    {
+      "id": "IL",
+      "persona": "elevator dispatcher",
+      "mechanism": "Four independent decks emit in round-robin order.",
+      "scoped_new": false,
+      "overlap": "IM10 TI and IM12 T5 interleaves: extension, not selected.",
+      "prediction": "Lag4 comb, not a generic flat5-32 rate.",
+      "cheapness": 5,
+      "plausibility": 2,
+      "rank_product": 10,
+      "selected": false,
+      "preflight": "UNTESTED"
+    },
+    {
+      "id": "TS4",
+      "persona": "muscle-recruitment physiologist",
+      "mechanism": "An ordered product of four recent-letter F-permutations transforms the readers while a slow TC deck evolves.",
+      "scoped_new": true,
+      "overlap": "IM11 DL alternates finite and permanent decks; this composes a fast read-frame over the same permanent deck each tick.",
+      "prediction": "Fast frame difference inhibits1-4; after a short disturbance clears, the slow deck sets the5-32 floor.",
+      "cheapness": 4,
+      "plausibility": 5,
+      "rank_product": 20,
+      "selected": true,
+      "preflight": "SELECTED"
+    },
+    {
+      "id": "MH",
+      "persona": "muscle-recruitment physiologist",
+      "mechanism": "A slow deck plus a one-bit fatigue latch at each reader; latches recover after four unvisited ticks.",
+      "scoped_new": true,
+      "overlap": "Not IM7 adaptive frequency ranker: bounded fatigue with physical reader-specific recovery, no ranking.",
+      "prediction": "Revisited readers are refractory; many recovery clocks may smooth5-32.",
+      "cheapness": 3,
+      "plausibility": 3,
+      "rank_product": 9,
+      "selected": false,
+      "preflight": "UNTESTED"
+    },
+    {
+      "id": "SC",
+      "persona": "muscle-recruitment physiologist",
+      "mechanism": "A fast four-letter frame multiplies a slow abelian phase rather than a physical deck.",
+      "scoped_new": false,
+      "overlap": "Finite-context/phase banks IM9 CH8/CH9/TA extension.",
+      "prediction": "Finite context clears, phase survives; low tail likely but structure risk.",
+      "cheapness": 4,
+      "plausibility": 2,
+      "rank_product": 8,
+      "selected": false,
+      "preflight": "UNTESTED"
+    },
+    {
+      "id": "MR",
+      "persona": "muscle-recruitment physiologist",
+      "mechanism": "Three slow deck replicas vote on a common fast four-letter bank, with deterministic collision-free matching to letters.",
+      "scoped_new": false,
+      "overlap": "IM11 MW replica/voting extension; no exact fresh novelty claimed.",
+      "prediction": "May contract to common input, but high late rejoin could overshoot S2.",
+      "cheapness": 2,
+      "plausibility": 2,
+      "rank_product": 4,
+      "selected": false,
+      "preflight": "UNTESTED"
+    },
+    {
+      "id": "AA",
+      "persona": "muscle-recruitment physiologist",
+      "mechanism": "A per-reader refractory timer inhibits only the action used at the prior fork-independent decoded letter.",
+      "scoped_new": true,
+      "overlap": "Input-action inhibition differs from output-face guard and route exclusion; no fork is observed by machine.",
+      "prediction": "Action reuse delayed about4, but many independent timers may flatten subsequent hazard.",
+      "cheapness": 3,
+      "plausibility": 2,
+      "rank_product": 6,
+      "selected": false,
+      "preflight": "UNTESTED"
+    }
+  ],
+  "counts": {
+    "total": 20,
+    "scoped_new": 12,
+    "selected": 4
+  },
+  "novelty": "Exact repository scopes only, not worldwide or new broad cipher families.",
+  "checked_files": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/RAPID_FIRE_MARATHON_20261025.md",
+      "bytes": 30856,
+      "sha256": "7fc3d3892cfa0aedc03082e980e3429874df44b5e5b31c92a9b4b054c9d3b34d"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/RAPID_FIRE_MARATHON_2_20261025.md",
+      "bytes": 33276,
+      "sha256": "cec67d0698b84bfd2114e03281c2aade2174b63c9ee137adbe9036fc94918a98"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/RAPID_FIRE_MARATHON_3_20261027.md",
+      "bytes": 16135,
+      "sha256": "b516621279b778b7189a92db765ef05778ade1b51ac8e4c5c0fec5d8f9c3b026"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/IDEA_MARATHON_4_20261027.md",
+      "bytes": 19888,
+      "sha256": "2598f91fe087b25ca50f96e74b3935ceedc3aa34d5ed9a355b33ce14bff1a834"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/IDEA_MARATHON_5_20261028.md",
+      "bytes": 21439,
+      "sha256": "d33eda3e9343977a27653dd1b964b6bb619660e9594269e67b5e497cdfeab036"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/IDEA_MARATHON_6_20261029.md",
+      "bytes": 19297,
+      "sha256": "3f3b643ab78a17d9418440e8e59d38d651a2a2e2c75fc8dff1034d62ae14d695"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON7_FINGERPRINT_20261029.md",
+      "bytes": 14938,
+      "sha256": "fa3e680084fd76c8fdaab25bccb3023dd4bfa712e0f89baeaed4375a28df6bcb"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON8_20261029.md",
+      "bytes": 8416,
+      "sha256": "ad8b23552fc520950fba346a224bbdc0fee41909d60f4ac2cbd1cfa5f5cecc42"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON8B_20261029.md",
+      "bytes": 13537,
+      "sha256": "c1cb02a050f5cc9dfc1481d54badfe967fd988c0807b18f9b0efa41ea3e2a8f7"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON9_20261029.md",
+      "bytes": 15879,
+      "sha256": "cd7db5faf6f113eb450643324bf5b7b53391e98faf3cf1d07c132bcee81df9c4"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON10_20261029.md",
+      "bytes": 15456,
+      "sha256": "21246a4e261b7571bdc6a6b0eafd2c4d49026bea0af85ece16e77102087c02b4"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON11_20261029.md",
+      "bytes": 25049,
+      "sha256": "86262d0cab10d8017e5ce5e5fca129a10d2e826e2b70215e4579bbe994297cb5"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON12_20261029.md",
+      "bytes": 13154,
+      "sha256": "8a4a5968fca7e04f0e5608abb52e32f11671ae22130282034b5c71c2b46f116b"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon7_20261029/CATALOG.json",
+      "bytes": 19563,
+      "sha256": "c8a45e09762134c034e4f8994ccaa2f7f09ef7dc2ac2d2765a82d1305a2f0c37"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon8_20261029/ENCODERS.json",
+      "bytes": 141,
+      "sha256": "713277c1840fd83d5569dd2a2a59140a34afcd550777ca5f5a20b781a811fc17"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/IDEAS.md",
+      "bytes": 1226493,
+      "sha256": "4215d0a4e0dd0a03321edb9e93585bbe75b4875256384b77c019df1c255cc4a0"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/data/research-map.json",
+      "bytes": 669144,
+      "sha256": "751f2c4564b723dcd70131529069436bbb2273ce551e932e6656c96c2c3cc996"
+    }
+  ]
+}
