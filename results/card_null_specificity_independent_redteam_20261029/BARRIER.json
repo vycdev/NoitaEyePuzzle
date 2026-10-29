@@ -1,0 +1,65 @@
+{
+  "status": "ISOLATED_FAULTS_PASS",
+  "tests": [
+    {
+      "fixture": "missing_packet",
+      "validator": "missing_packet",
+      "passed": true
+    },
+    {
+      "fixture": "duplicate_packet",
+      "validator": "duplicate_packet",
+      "passed": true
+    },
+    {
+      "fixture": "rehash_wrong_scalar",
+      "validator": "scalar_counts",
+      "passed": true
+    },
+    {
+      "fixture": "protected_block_histogram_preserved",
+      "validator": "protected_block",
+      "passed": true
+    },
+    {
+      "fixture": "histogram_only",
+      "validator": "histogram",
+      "passed": true
+    },
+    {
+      "fixture": "physical_reencryption",
+      "validator": "physical_reencrypt",
+      "passed": true
+    },
+    {
+      "fixture": "opening_mutation",
+      "validator": "protected_opening",
+      "passed": true
+    },
+    {
+      "fixture": "adjacent_double",
+      "validator": "doubles",
+      "passed": true
+    },
+    {
+      "fixture": "complete_physical_seed_substitution",
+      "validator": "seed_regeneration",
+      "passed": true
+    },
+    {
+      "fixture": "all_ties_missing_infinity",
+      "validator": "inference helpers",
+      "passed": true
+    }
+  ],
+  "detector": {
+    "packets": 16,
+    "detector": "pinned shared canonical detector",
+    "ok": true
+  },
+  "packet_count": 16,
+  "limitations": [
+    "edge-state carriers and full reconstruction are checked separately by edge and route stages"
+  ],
+  "seed_replay": "complete regenerated physical packet fields compared semantically"
+}
