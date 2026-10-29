@@ -1,0 +1,60 @@
+{
+  "files": [
+    {
+      "path": "results/isomorph_detector_independent_rebuild_20261030/generated/clean_rebuild/independent.json",
+      "bytes": 1143455,
+      "sha256": "6adc7d748335c3ae0f73270dcca86aa3928d76399a072d699b9b497880ece633"
+    },
+    {
+      "path": "results/isomorph_detector_independent_rebuild_20261030/generated/clean_rebuild/producer.json",
+      "bytes": 1143455,
+      "sha256": "6adc7d748335c3ae0f73270dcca86aa3928d76399a072d699b9b497880ece633"
+    },
+    {
+      "path": "results/isomorph_detector_independent_rebuild_20261030/generated/clean_rebuild/repeated_detector.json",
+      "bytes": 1143455,
+      "sha256": "6adc7d748335c3ae0f73270dcca86aa3928d76399a072d699b9b497880ece633"
+    },
+    {
+      "path": "results/isomorph_detector_independent_rebuild_20261030/generated/control_rebuild/packet.json",
+      "bytes": 118699,
+      "sha256": "83bcc91dc5b89c92028ad0849ca64abda737e6c30253634e6313f6a0114b534e"
+    },
+    {
+      "path": "results/isomorph_detector_independent_rebuild_20261030/generated/control_rebuild/report.json",
+      "bytes": 116,
+      "sha256": "73e4e83e1dd08513d03ca3a68318e7d9a9413d2a4baa5ba66d314fe76d79a48e"
+    },
+    {
+      "path": "results/isomorph_detector_independent_rebuild_20261030/generated/main_independent.jsonl",
+      "bytes": 907886,
+      "sha256": "7f088e4fb88f069df5588cf590974f99a74a3b5359ce4cc261d0d541a3c790cb"
+    },
+    {
+      "path": "results/isomorph_detector_independent_rebuild_20261030/generated/main_input.jsonl",
+      "bytes": 405872,
+      "sha256": "247ad66d31e0d56497bfe5b6f2f44008d56cecdcda4b570e62777258a572d4de"
+    },
+    {
+      "path": "results/isomorph_detector_independent_rebuild_20261030/generated/pilot_independent.jsonl",
+      "bytes": 94282,
+      "sha256": "47a48e69fc3397a58a2cfdea361bd7add19f6162a463e9e1a98e0a79fd4d763d"
+    },
+    {
+      "path": "results/isomorph_detector_independent_rebuild_20261030/generated/pilot_input.jsonl",
+      "bytes": 50948,
+      "sha256": "0dcf0b46397e11e0b0f2c0200970cb5f21e2c06bfb069a4b7d3a67eb0f77d92a"
+    }
+  ],
+  "regeneration_commands_in_order": [
+    "PYTHONDONTWRITEBYTECODE=1 python3 results/isomorph_detector_independent_rebuild_20261030/rebuild.py export",
+    "PYTHONDONTWRITEBYTECODE=1 python3 results/isomorph_detector_independent_rebuild_20261030/rebuild.py checks",
+    "PYTHONDONTWRITEBYTECODE=1 python3 results/isomorph_detector_independent_rebuild_20261030/rebuild.py pilot",
+    "PYTHONDONTWRITEBYTECODE=1 python3 results/isomorph_detector_independent_rebuild_20261030/rebuild.py pilot_validation",
+    "PYTHONDONTWRITEBYTECODE=1 python3 results/isomorph_detector_independent_rebuild_20261030/rebuild.py main",
+    "PYTHONDONTWRITEBYTECODE=1 python3 results/isomorph_detector_independent_rebuild_20261030/validate.py",
+    "PYTHONDONTWRITEBYTECODE=1 python3 results/isomorph_detector_independent_rebuild_20261030/recheck.py",
+    "PYTHONDONTWRITEBYTECODE=1 python3 results/isomorph_detector_independent_rebuild_20261030/supplement.py"
+  ],
+  "note": "Requires authenticated saved lane15 files and 305 pinned factory closure; commands overwrite owned generated outputs and clock receipts. Control rebuild packet is the final intentional bad-map mutation."
+}

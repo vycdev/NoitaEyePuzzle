@@ -1,0 +1,49 @@
+{
+  "utc": "2026-10-29T23:29:07.998516+00:00",
+  "pins": {
+    "rebuild.py": {
+      "bytes": 11823,
+      "sha256": "587e89990173b30d08282599c8e0958d4fb454f74303cea1181f0d4016d102fb"
+    },
+    "SPEC.md": {
+      "bytes": 1453,
+      "sha256": "4e96638a10d5d80512be58f026c852ef22694128e43fcfa62bfc204315a57cff"
+    },
+    "INPUT_PINS.json": {
+      "bytes": 2983,
+      "sha256": "57b21da38328783ff56073c85d2b558fb204974dac964e05730c436854d90ceb"
+    },
+    "WORKING_CLOSURE.json": {
+      "bytes": 10590,
+      "sha256": "315c094ffb2d27f5157b6d020c69120d24ff95f0e07065d75e489b7e904254c4"
+    },
+    "ORACLE.json": {
+      "bytes": 140,
+      "sha256": "1253d8b84b572168ad3cf375a138594b4a4b5ce24b3b84c76776c78f042d9bf6"
+    },
+    "CONTROLS.json": {
+      "bytes": 136,
+      "sha256": "b1be5b92daa9a5fb5b21f2f29286d6d37c6720231acd7b51ec2b4cdcfb31e4a5"
+    },
+    "SERIALIZED_CONTROLS.json": {
+      "bytes": 161,
+      "sha256": "ae93eb4978c737fe57da3fb1fcb71a5de944b9af2bc87a3e94e3f48c4a38cbfd"
+    },
+    "PILOT_VALIDATION.json": {
+      "bytes": 111,
+      "sha256": "efa41157f64d079e566f132ef0350598d505227d9883f5be43943dde9695984a"
+    },
+    "PILOT_TIMING.json": {
+      "bytes": 63,
+      "sha256": "8faaf2bd693c50ffedc77236a6c4a841b0d5bd23923b805c3779f16a3ec2f674"
+    }
+  },
+  "pilot_timings_seconds": [
+    18.876765416,
+    19.606415458
+  ],
+  "forecast_seconds": 898.045294656,
+  "forecast_basis": "twice pilot-scaled two complete detector passes plus physical replay, exhaustive oracle and 60 seconds reporting",
+  "delivery_reserve_seconds": 1200,
+  "rule": "stop on failed controls; compare complete ordered endpoint/map sets, validate kernels and protected blocks"
+}
