@@ -1,0 +1,86 @@
+{
+  "external_downloads_or_installs": 0,
+  "historical_scientific_inputs": [
+    {
+      "bytes": 9970,
+      "path": "notes/EQUIVALENCE_CLASS_CRIB_SOLVER_20261029.md",
+      "sha256": "4d20624490879c554fe039ff0093c72c10b9f5c9b57dc099d38ed5857eceaa8f"
+    },
+    {
+      "bytes": 12774,
+      "path": "notes/SOFT_PRIOR_CRIB_SOLVER_20261029.md",
+      "sha256": "6576cef8af6df973a589c1f702f55afdcf34588b75acb971b1b9d9981632a03e"
+    },
+    {
+      "bytes": 20847,
+      "path": "notes/DIFFERENTIAL_CRIB_SOLVER_20261029.md",
+      "sha256": "550ad61f57652afbd73b683d50c3c1167c82cf07344cbd6f11dafd867546dd57"
+    },
+    {
+      "bytes": 14878,
+      "path": "notes/DIFFERENTIAL_REJOIN_20261029.md",
+      "sha256": "d689811ac6097927a9529517e66350c6cb66c6baad02837160beaa26dea12b7c"
+    },
+    {
+      "bytes": 5469,
+      "path": "notes/DIFFERENTIAL_INFORMATION_REDTEAM_20261029.md",
+      "sha256": "5ba6eebae22019caa00094ff04d63da8c8fd3a6c755a029d59c94a9ad34c8db0"
+    },
+    {
+      "bytes": 8881,
+      "path": "results/equivalence_class_crib_solver_20261029/CLASS_CALIBRATION.json",
+      "sha256": "1d01927169df38180fcd99b6cb2d1a63875cbca40f5de2da3cf9b48f86611fa8"
+    },
+    {
+      "bytes": 834,
+      "path": "results/equivalence_class_crib_solver_20261029/FINITE_GAPS.csv",
+      "sha256": "c35468d04568c209d565705c0ff709a30098f5ca9cd6537c789abdd3f6674979"
+    },
+    {
+      "bytes": 7701,
+      "path": "results/differential_crib_solver_20261029/model.py",
+      "sha256": "f5aea27a1ededc0a6dd5ddb7ee131ef086c6429977fe18135997eb01fd47e4c5"
+    },
+    {
+      "bytes": 9704,
+      "path": "results/differential_rejoin_20261029/PROTOCOL.json",
+      "sha256": "eb36d41d77c81a1127ba2bffe533a0ec2dbd0fe25be8051d4c6195573b25184f"
+    },
+    {
+      "bytes": 50669,
+      "path": "results/differential_rejoin_20261029/TINY.json",
+      "sha256": "354e3b3ad98a4ac22596e8b2e734106534249ebca731cf6a3dfe4fc6ae9d6917"
+    },
+    {
+      "bytes": 1218,
+      "path": "results/differential_information_redteam_20261029/PROTOCOL.json",
+      "sha256": "deabced0ec164f23a66acc0380b35ad2d571ea0d8852f91f57ee98fbd7f1713e"
+    },
+    {
+      "bytes": 11465,
+      "path": "results/differential_information_redteam_20261029/COMPARISONS.json",
+      "sha256": "7e17a49003463bf28034627f5260bb0780efa93a5a6a40271348f26ea73e2d57"
+    },
+    {
+      "bytes": 5117,
+      "path": "results/known_text_deck_rung_20261029/LAW.md",
+      "sha256": "e8e1304199c685d45a779920ce4dbd7aecdc5eaf3d96d56e50afbbe4af273e68"
+    },
+    {
+      "bytes": 61415,
+      "path": "results/known_text_deck_rung_20261029/INFORMATION.json",
+      "sha256": "a87aaedc9b9c0a4f48a3e9d63513e82eb3e1507b9c62f58a3d5ec8595b965b1d"
+    }
+  ],
+  "input_review_deviations": [
+    "Initial filename-only rg --files results discovery was broader than the exact-path rule; no scratch/private/raw/truth content was opened or hashed.",
+    "The step170 common.py path/clock utility and PROTOCOL.json were read while locating the permitted step142 model; no generated packet, key or answer was opened. This utility was not imported or used for inference.",
+    "A lookup of nonexistent soft-prior CALIBRATION_V2.json and the unavailable python alias failed without computation; subsequent commands use the explicit venv interpreter."
+  ],
+  "no_generated_historical_answers_or_keys_read": true,
+  "other_clones_written": false,
+  "recovery_or_gate_runs": 0,
+  "shared_ledgers_read_only": true,
+  "subagents": 0,
+  "worker_processes_max": 1
+}

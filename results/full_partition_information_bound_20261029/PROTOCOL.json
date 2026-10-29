@@ -1,0 +1,38 @@
+{
+  "task": "step181 full equality partition information census",
+  "start_utc": "2026-10-29T16:02:33Z",
+  "cap_awake_seconds": 12600,
+  "delivery_reserve_seconds": 1200,
+  "workers": 1,
+  "scope": "Synthetic enumeration only. No ciphertext-only search, calibration, recovery, natural source, Eye inputs, prior generated keys/answers, or running-step outputs.",
+  "main": {
+    "N": 5,
+    "A": 2,
+    "bodies": 2,
+    "length": 4,
+    "source": "Uniform distinct ordered binary body tuples with x[0]=y[0], x[1]!=y[1]; four remaining symbols independent uniform. Exactly64 tuples, independent of mechanics. No motif, BE, book or TC prior.",
+    "mechanics": "Uniform distinct LEGAL factorized tuples (S,r0,r1,T0,T1): S any N-cycle, ordered injective readers, each T one transposition, U_a=S composed with T_a, require U_a(r_b)!=r_a for every a,b. D0 independent uniform over N! bijective site-to-label decks, integrated analytically.",
+    "encoder": "Emit D(r_a), then D becomes D composed with U_a. Reset both bodies to one common D0. Permutation lists map input site to output site.",
+    "effective_targets": {
+      "actions": "Ordered pair F=(U0,U1), retaining the induced factorized-prior multiplicity and marginalizing readers.",
+      "encoder": "E=(r0,r1,U0,U1), retaining all distinct factorized representations and their multiplicities. Coordinate names are retained; no original-key claim.",
+      "plaintext": "P=first-occurrence canonical form of the concatenated ordered bodies under ONE global binary-letter permutation. Class probabilities SUM member masses."
+    },
+    "observations_nested": [
+      "Q: first-occurrence canonical equality partition of all8 ciphertext outputs in body-major order; includes every within/cross-body/cross-clock equality and inequality",
+      "M=(opening length, return at clocks strictly AFTER first mismatch through overlap); opening is always1; return clocks are zero-based2,3",
+      "R=(same opening metadata, number of those returns)",
+      "Z: constant information-destroying control"
+    ],
+    "statistics": "All masses exact integer numerators over K*64 for partitions. Named C likelihood1/(N)_r when compatible. H, H(target|observation), MI and increments use base2 logs of rational masses, reported numerically; rational tables are authoritative. Export all joint cells under ignored generated/ and compact marginal/posterior summaries. Compute support distributions, pair-collision probabilities, exact Bayes plaintext-class success and optimal >=98% aligned8-character ball success (radius0).",
+    "validation": "Independent key/source construction and second source-outer loop using explicit physical deck evolution must reproduce full integer joint cells, all marginals and selected posterior cells; every exported collision witness has legal explicit keys and common named ciphertext, independently re-encrypted."
+  },
+  "pilot_before_main": {
+    "auxiliary": "Same model at N4. First enumerator constructs cycles from orderings starting at0 and swaps from endpoint pairs; second filters all permutations for cycles/swaps and all binary4 body pairs for source support. Compare keys, sources, induced multiplicities and exact joint observations. Explicitly enumerate every D0 permutation for each distinct generated site path; verify exact likelihood, normalization and all global label permutations. Nonuniform independent point-mass D0 counterexample must expose lost label information. Contradictory all-equal/invalid-opening input has zero mass.",
+    "capability": "Construct binary path domain x=01010232, y=01210232 (two length4 bodies, N4), uniform latent bit and uniform D0; same return mask/opening, distinct full partitions. Must detect exactly1bit versus0bit and Bayes1 versus1/2. Also seek legal auxiliary witness. Deliberately drop cross-clock equality and demonstrate a collision.",
+    "timing": "Time first128 lexicographic main legal factorized keys times all64 sources, without computing main aggregates. Forecast full enumeration plus independent validation using at least10x pilot per-key rate and include setup. Require forecast under remaining research budget before main. On capability/control failure STOP; no larger random replacement."
+  },
+  "negative_controls": "Fixed zero-prior all-equal/invalid-opening Q and constant Z. Deterministic controls only, never null readability.",
+  "freeze": "Protocol and implementation hashes recorded before pilot and main. Any implementation correction must be disclosed and revalidated; no finite prior or observation change.",
+  "delivery": "Owned task directory, task note, step181 pending only. Bulk ignored with size/SHA256 manifest. Staged artifact budget, commit own files, push origin main with rebase on concurrent rejection."
+}
