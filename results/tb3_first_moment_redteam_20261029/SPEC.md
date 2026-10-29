@@ -1,0 +1,5 @@
+# Independent finite specification, step 160
+
+Sites and labels are distinct sets. A deck D maps site to label; an action U maps sites to sites. Emit D[r(q)] then replace D by D∘U. Starting from the same deck, apply fork letters a and b, then Δ=U_a⁻¹∘U_b. Before each shared letter q, physical equality is equivalent to Δ fixing r(q). After emission Δ becomes U_q⁻¹∘Δ∘U_q. One- and two-letter suffixes are exhaustively enumerated, checking equality before each update. Independently calculate M[i,j] as the fraction of letters with U_q(i)=j and w as the normalized reader histogram; lag l expectation is wᵀ M^(l−1) v, with v the initial fixed-site indicator. Compare enumerated physical probabilities to 1e-12. Lag 1 is the first emission after the fork; prior returns are retained.
+
+Require permutations, complete saved-message physical replay, universal no-double U_a[r(b)] != r(a), and explicit controls for closed orbits, identity and moved support, noncommuting actions, and a reversed-composition witness. Stop on missing authenticated keys or pins or unresolved mismatch. Exact algebra and statistical acceptance are separate.
