@@ -1,0 +1,6 @@
+{
+  "status": "INCOMPLETE_BINDING_PRECHECK",
+  "reason": "The timestamped PRECHECK_PASS correctly reports the saved packet comparisons, but overstates completion of the requested full rehearsal. The saved rehearsal exercised generation, score, aggregate, scatter, lag/D66, a b sign calculation and a small manifest, but did not rehearse the exact full pilot controller including both sign tests, the exact main seal/controller, the eight-pair validation-replay command, or the actual final delivery/manifest commands end-to-end before fresh generation. Therefore PRECHECK_PASS is preserved as a component receipt, not accepted as the requested binding gate.",
+  "late_implementation": "posthoc_key_audit.py and its additional checks were written after scientific commands. They do not alter or regrade the sealed data; under the requested rule the late scientific validation implementation prevents a complete-freeze claim.",
+  "consequence": "The pilot and fresh cohort are preserved as descriptive synthetic results, not a fully binding independent confirmation. No Eye run or recovery-gate credit is authorized."
+}
