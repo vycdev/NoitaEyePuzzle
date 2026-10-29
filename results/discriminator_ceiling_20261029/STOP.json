@@ -1,0 +1,18 @@
+{
+  "utc": "2026-10-29T21:32:59.784237+00:00",
+  "verdict": "instrument invalid",
+  "positive_AUC": 1.0,
+  "negative_AUC": 0.6357421875,
+  "primary": "all-block nested grouped-CV logistic",
+  "rule": "User Stage2: If either control fails, STOP",
+  "stages": {
+    "1": "complete",
+    "2": "complete; negative control failed",
+    "3": "not run: explicit Stage2 STOP rule",
+    "4": "not run: explicit Stage2 STOP rule"
+  },
+  "main_sealed_test_generated": false,
+  "eye_reads": 0,
+  "readable_eye_text": false,
+  "no_model_selection_or_seed_replacement_after_failure": true
+}

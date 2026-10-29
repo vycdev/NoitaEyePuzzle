@@ -1,0 +1,62 @@
+{
+  "utc": "2026-10-29T21:29:48.722817+00:00",
+  "namespace": 320000000,
+  "groups": 32,
+  "EN": 16,
+  "FI": 16,
+  "max_seconds": 1800,
+  "primary": "all-block nested-CV logistic; second arm positive",
+  "positive": "K0/FA16 AUC >= .90",
+  "negative": "K0/K0-independent AUC <= .60",
+  "companion": "rank-kNN, no gate or winner selection",
+  "penalties": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "k_grid": [
+    3,
+    7,
+    15,
+    31
+  ],
+  "code": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/discriminator_ceiling_20261029/study.py",
+      "bytes": 9996,
+      "sha256": "f7eab8ee9d3e2088bc22b84d5f443358d3128414190574db2c0bd40296ae4ec5"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/discriminator_ceiling_20261029/learn.py",
+      "bytes": 5150,
+      "sha256": "6131d8dda7f8db090457aca22bc0b5147976e6bb11f4c574f4d6ae7ce652286b"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/discriminator_ceiling_20261029/features.py",
+      "bytes": 8533,
+      "sha256": "99c52bbd44f7e94db9edde46162be3cf073160eadf7d28974fe8c180b658fab5"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/discriminator_ceiling_20261029/worker.cjs",
+      "bytes": 3365,
+      "sha256": "302a86156abe6f64b76596890eda81bdd5de19fb1f884385cd490170bea31f9d"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/discriminator_ceiling_20261029/physical.py",
+      "bytes": 3166,
+      "sha256": "ddfcb2a36537d77f4136195cf89dac337597e3ae2fb2d73d73628fa7e19f0019"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/discriminator_ceiling_20261029/card_reference.py",
+      "bytes": 10780,
+      "sha256": "9b38c0f5504d8f1b4c63ec71072842afdb38dd666a9653ad80f128f3bbf2e663"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/discriminator_ceiling_20261029/common.py",
+      "bytes": 2693,
+      "sha256": "d690284f97f1695a39f63e0684024b1773fc10d8e8e7ff7b80cdad8510bc77d7"
+    }
+  ]
+}

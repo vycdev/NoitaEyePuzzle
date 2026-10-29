@@ -1,0 +1,175 @@
+{
+  "code_pins_unchanged": true,
+  "feature_count": 189,
+  "blocks": {
+    "P": 54,
+    "T": 58,
+    "S": 50,
+    "C": 27
+  },
+  "groups": 32,
+  "arm_counts": {
+    "K0": 32,
+    "LF4": 32,
+    "LF3": 32,
+    "TB3": 32,
+    "FA16": 32,
+    "SR12": 32,
+    "TB3-S90": 32,
+    "K0-independent": 32
+  },
+  "outer_fold_EN_FI": {
+    "0": {
+      "en": 4,
+      "fi": 4
+    },
+    "1": {
+      "en": 4,
+      "fi": 4
+    },
+    "2": {
+      "en": 4,
+      "fi": 4
+    },
+    "3": {
+      "en": 4,
+      "fi": 4
+    }
+  },
+  "group_leakage": 0,
+  "matched_K0_LF_core_checks": 64,
+  "independent_K0_seed_checks": 32,
+  "rank_AUC_checks": [
+    {
+      "pair": "K0/FA16",
+      "features": "out",
+      "classifier": "logistic",
+      "independent_rank_AUC": 1.0
+    },
+    {
+      "pair": "K0/FA16",
+      "features": "out",
+      "classifier": "knn",
+      "independent_rank_AUC": 1.0
+    },
+    {
+      "pair": "K0/FA16",
+      "features": "all",
+      "classifier": "logistic",
+      "independent_rank_AUC": 1.0
+    },
+    {
+      "pair": "K0/FA16",
+      "features": "all",
+      "classifier": "knn",
+      "independent_rank_AUC": 1.0
+    },
+    {
+      "pair": "K0/K0-independent",
+      "features": "out",
+      "classifier": "logistic",
+      "independent_rank_AUC": 0.599609375
+    },
+    {
+      "pair": "K0/K0-independent",
+      "features": "out",
+      "classifier": "knn",
+      "independent_rank_AUC": 0.61083984375
+    },
+    {
+      "pair": "K0/K0-independent",
+      "features": "all",
+      "classifier": "logistic",
+      "independent_rank_AUC": 0.6357421875
+    },
+    {
+      "pair": "K0/K0-independent",
+      "features": "all",
+      "classifier": "knn",
+      "independent_rank_AUC": 0.65771484375
+    },
+    {
+      "pair": "K0/LF4",
+      "features": "out",
+      "classifier": "logistic",
+      "independent_rank_AUC": 0.8232421875
+    },
+    {
+      "pair": "K0/LF4",
+      "features": "out",
+      "classifier": "knn",
+      "independent_rank_AUC": 0.849609375
+    },
+    {
+      "pair": "K0/LF4",
+      "features": "all",
+      "classifier": "logistic",
+      "independent_rank_AUC": 0.8525390625
+    },
+    {
+      "pair": "K0/LF4",
+      "features": "all",
+      "classifier": "knn",
+      "independent_rank_AUC": 0.8662109375
+    },
+    {
+      "pair": "K0/TB3",
+      "features": "out",
+      "classifier": "logistic",
+      "independent_rank_AUC": 0.865234375
+    },
+    {
+      "pair": "K0/TB3",
+      "features": "out",
+      "classifier": "knn",
+      "independent_rank_AUC": 0.8173828125
+    },
+    {
+      "pair": "K0/TB3",
+      "features": "all",
+      "classifier": "logistic",
+      "independent_rank_AUC": 0.8779296875
+    },
+    {
+      "pair": "K0/TB3",
+      "features": "all",
+      "classifier": "knn",
+      "independent_rank_AUC": 0.83056640625
+    },
+    {
+      "pair": "LF4/TB3",
+      "features": "out",
+      "classifier": "logistic",
+      "independent_rank_AUC": 0.724609375
+    },
+    {
+      "pair": "LF4/TB3",
+      "features": "out",
+      "classifier": "knn",
+      "independent_rank_AUC": 0.6767578125
+    },
+    {
+      "pair": "LF4/TB3",
+      "features": "all",
+      "classifier": "logistic",
+      "independent_rank_AUC": 0.7783203125
+    },
+    {
+      "pair": "LF4/TB3",
+      "features": "all",
+      "classifier": "knn",
+      "independent_rank_AUC": 0.7216796875
+    }
+  ],
+  "runtime_closure_supplement": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/marathon7_encoders_20261029.cjs",
+      "bytes": 5358,
+      "sha256": "cf05e8374e3e38835e5f59bb7c6cd7fb06e5a6475a4466d5e012e3248976ffe3"
+    }
+  ],
+  "closure_note": "One declared lazy factory dependency, marathon7_encoders, was not hashed in INPUTS before draw. Its runtime hash was closed with packets before analysis. Retained as a freeze-closure limitation; no posthoc substitution/regrading. Pilot already fails.",
+  "eye_reads": 0,
+  "main_draws": 0,
+  "stop": "instrument invalid: negative-control primary all-block AUC .6357421875 > .60"
+}
