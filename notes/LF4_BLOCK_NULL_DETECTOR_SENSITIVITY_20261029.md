@@ -1,0 +1,44 @@
+# LF4 passage detector and block-null sensitivity — step 309
+
+Synthetic-only descriptive measurement, no Eye arrays or key fitting and no readable text. Sixteen originals in eight matched source/base-key groups produced 732 canonical passages; 4,080 all-original-block-conditioned nulls had 14–129 passages. All 4,080 null totals were at least their parent total, a descriptive observation under this conditioning, not a calibrated negative result. The original's count of extras beyond its entire protected set H is identically zero. The 732 original kernels are protected in every corresponding draw, even though the count and endpoints of reported maximal windows can change.
+
+Started 2026-10-29 20:58:00 UTC; production sealed at 21:35:52 UTC, reload completed at 21:40:34, replay completed by 21:47:21. Mac awake-time assumption follows the task environment. One worker and one numerical thread were intended. During initial fixture startup a fixture process briefly overlapped the initial pilot process for about one second; it was immediately interrupted, and subsequent computational stages ran serially. An initial partial pilot used two Finnish trial IDs; it was stopped, retained as an ignored partial receipt and replaced before any pilot analysis by the predeclared disjoint 309010000 FI and 309010005 EN. Neither partial output informed selection.
+
+The code, source, factory pins, seed adapter, estimands, and pilot forecast were sealed in PREMAIN_SEAL.json before production. Trials are four EN (309100005, 006, 007, 014) and four FI (309100000–003). Each group uses the same realized TB3 A+BE3 source and TC8 base key in both arms; source and base-key hashes matched within all eight pairs, and independent inverse-location re-encoding and decoding verified 16,432 original characters. No output-based group selection or rejection was used. Each null starts from its original; the unmodified 295 draw receives ID `arm:309:index`, so its RNG hashes `[295000000,"block-null",trial,id]`. These are not sequential draws from a shared chain.
+
+The two-group pilot had original LF4/K0 counts FI 21/23 and EN 33/38; null ranges respectively 22–41/23–33 and 38–57/38–53. All 124 nulls were distinct and both scanners agreed on all 128 packets. The positive full-size carrier exposed an unprotected passage; a broken carrier removed it, and overlapping/relabeled, zero-free-position, rejection-cap and valid-hash semantic-corruption controls passed. Exhaustive 21,844 short binary pairs plus 4,096 periodic length-24 pairs, full-size carriers, all production packets, and 2,430 independently checked original/selected-null candidate witnesses support detector agreement. The short pairs fall below the 24-character threshold and are not by themselves a nontrivial detection test.
+
+The canonical detector enumerates two-sided maximal bijective windows after per-message prefix trimming, ordered pairs and offsets, retaining i<j, length ≥24, repeat strength ≥3 and literal equality fraction ≤1/4. Each window is a reportable maximal passage, not an independent discovery. Candidate windows of at least 24 are retained before filtering, with endpoints, filter quantities and boundary or explicit conflicting-pair witnesses. Intervals are half-open. Inherited means contained in a same-pair/same-offset original H interval; overlap means intersecting such an interval without containment; outside means no intersection on that diagonal. Protection is the union of both endpoints of every original H, plus the fixed opening/fork positions; each block's whole equality kernel is preserved by a single common label permutation. All endpoint coordinates and union multiplicities were audited: the protected block unions cover 229–482 sites, with 175–421 sites in overlapping blocks, per original.
+
+Correction to the pre-main protocol wording: common relabeling preserves literal equality *inside* every protected block; it cannot by itself make that block fail its original filter. A newly extended maximal window can have a different literal-equality fraction, and maximal windows can overlap, so preservation of kernels must not be conflated with preservation of exact accepted-window records. The observed 255/255 exceedances for every parent are empirical; no general theorem that filtered null totals must always exceed original totals is claimed.
+
+## Group results
+
+Each null column gives min/median/max over 255 draws; the taxonomy column gives the three marginal medians inherited/overlap/outside, so its components need not sum to the median total. Difference is null total minus its own original, min/median/max. Every H kernel is forced in every draw; H count equals the original column. Rank is 255 of 255 null totals ≥ original in all 16 rows; including the original gives a 256-way rank grid of 1/256, not an iid or calibrated p-value.
+
+| Trial | Language | Arm | Original / forced H | Null total | Inherited / overlap / outside | Difference | Free sites | Changed range |
+|---|---|---|---:|---:|---:|---:|---:|---:|
+| 309100005 | EN | LF4 | 39 | 39/50/72 | 18/32/0 | 0/11/33 | 589 | 605–690 |
+| 309100005 | EN | K0 | 38 | 38/46/59 | 26/20/0 | 0/8/21 | 565 | 624–733 |
+| 309100006 | EN | LF4 | 48 | 48/58/74 | 16/42/0 | 0/10/26 | 549 | 631–754 |
+| 309100006 | EN | K0 | 56 | 56/66/87 | 34/31/0 | 0/10/31 | 413 | 411–501 |
+| 309100007 | EN | LF4 | 28 | 29/38/60 | 5/32/1 | 1/10/32 | 628 | 723–806 |
+| 309100007 | EN | K0 | 33 | 33/40/50 | 22/18/1 | 0/7/17 | 566 | 639–716 |
+| 309100014 | EN | LF4 | 14 | 14/21/41 | 2/19/0 | 0/7/27 | 638 | 712–784 |
+| 309100014 | EN | K0 | 22 | 22/27/38 | 10/17/0 | 0/5/16 | 569 | 638–743 |
+| 309100000 | FI | LF4 | 65 | 66/74/88 | 44/30/0 | 1/9/23 | 500 | 501–586 |
+| 309100000 | FI | K0 | 69 | 69/74/83 | 57/17/0 | 0/5/14 | 405 | 381–444 |
+| 309100001 | FI | LF4 | 61 | 64/78/113 | 34/44/0 | 3/17/52 | 502 | 553–654 |
+| 309100001 | FI | K0 | 69 | 72/95/129 | 23/72/0 | 3/26/60 | 453 | 481–561 |
+| 309100002 | FI | LF4 | 58 | 58/67/80 | 31/37/0 | 0/9/22 | 543 | 573–674 |
+| 309100002 | FI | K0 | 49 | 51/62/90 | 35/28/0 | 2/13/41 | 531 | 545–639 |
+| 309100003 | FI | LF4 | 34 | 34/37/46 | 18/19/0 | 0/3/12 | 617 | 729–808 |
+| 309100003 | FI | K0 | 49 | 50/59/74 | 25/34/1 | 1/10/25 | 475 | 510–625 |
+
+Pooled min/median/max by language and arm are recorded in SUMMARY.json; its per-group distributions and the closed records give the full taxonomy and within-parent comparisons. The frozen same-diagonal outside count was 740 across 532 null packets. A post-seal union audit clarified that all 740 touch at least one position outside the protected block union; only three are wholly outside that union at both endpoints. These are detector windows, not 740 independent new structures. Zero same-diagonal outside windows in a given draw is descriptive, not evidence against the family. Accepted transpositions ranged 3–188 of 2,048 proposals; free sites 405–638 and changed sites 381–808. The largest per-body rejection attempt was 51; no production draw hit the cap. There were 4,080 distinct whole-packet hashes globally, hence no observed duplicates, but distinct outputs do not establish mixing or independence.
+
+Production reloaded from a closed, hashed file into a new owned destination. Its independent checker validated fixed sites, histograms, no adjacent duplicates and all protected H sites against the common permutation on every null; the two scanners agreed on all 4,096 packets. The separately preselected 309100005 EN and 309100000 FI complete replays matched 1,024 records byte for byte. A separate equality-kernel witness checker audited every original and one added/overlap-bearing null per parent. The instrument can respond to added passages, but that alone does not demonstrate LF4/K0 discrimination. There are no iid-stationarity, binomial-interval, family-weight, physical-cipher, source-law likelihood, strategy, or recovery-gate claims.
+
+The exposed Eye reference of 18 is commensurate only as a raw same-convention detector count, subject to the very different synthetic source and protected-null conditioning; it is not a fitted threshold or independent observation here. The published 13 extras and .0051 pertain to conditioning on five blocks, not all original detected blocks; neither is an estimand or p-value replicated here. The visible counts and coarse ranks do not validate a mixing law.
+
+Exact commands and bulk hashes/sizes are in REPRODUCE.md and GENERATED_MANIFEST.json. Pinned inputs are read-only from the authorized lane-1 step-295 factory and step-271 dependencies; no prior drivers write to their destinations. All research outputs and temporary files are in this lane. An initial interrupted fixture process and the initial pilot correction are explicitly retained above; no private fixture, actual Eye input or fitted key was accessed.

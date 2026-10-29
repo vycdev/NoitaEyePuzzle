@@ -1,0 +1,10 @@
+'use strict';
+const fs=require('fs'), crypto=require('crypto');
+const root='/Users/vycdev/code/NoitaEyePuzzle', dir=__dirname;
+const E=require(root+'/results/marathon19_covariant_forgetting_20261029/encoders.cjs'),T=require(root+'/results/marathon18_late_resync_20261029/source.cjs'),D=require(root+'/scripts/marathon8b_detector_20261029.cjs'),B=require(root+'/results/marathon19_covariant_forgetting_20261029/block_null.cjs');
+const {oracle,coords,validate,tax,packet,hash}=require('./pilot.cjs');
+const eq=(a,b)=>{if(JSON.stringify(a)!==JSON.stringify(b))throw Error('agreement');};
+let [mode,out]=process.argv.slice(2),trials=mode==='main'?[309100005,309100006,309100007,309100014,309100000,309100001,309100002,309100003]:mode==='replay'?[309100005,309100000]:mode==='pilot'?[309010000,309010005]:[];
+if(!trials.length||!out)throw Error('mode or output');let fd=fs.openSync(out,'wx'),begin=Date.now();
+for(let trial of trials){let base=T.packet({id:'TB3',trial,source_trial:trial,key_trial:trial,m:16,level:3,c:.015673386,stage:'step309'});for(let arm of ['LF4','K0']){let p=packet(trial,arm,base),k=E.key(arm,base.key,trial);p.pt=base.pt;p.key=k;p.trace=base.pt.map(x=>({guards:E.engine(k).codec(x).guards}));let scan=oracle(p.S,24,true);eq(coords(p.H),scan.accepted);p.candidates=scan.candidates;fs.writeSync(fd,JSON.stringify({kind:'original',...p})+'\n');for(let n=0;n<(mode==='pilot'?31:255);n++){let z=B.draw({...p,id:arm+':309:'+n});validate(p.S,z.S,p.H,z.null_receipt);let H=D.detect(z.S).canonical;let scan=oracle(z.S,24,true);try{eq(coords(H),scan.accepted);}catch(e){fs.writeFileSync(out+'.discrepancy.json',JSON.stringify({trial,arm,n,pinned:coords(H),oracle:oracle(z.S)}));throw e;}fs.writeSync(fd,JSON.stringify({kind:'null',trial,arm,n,S:z.S,H,candidates:scan.candidates,tax:tax(p.H,H),receipt:z.null_receipt})+'\n');}process.stderr.write(JSON.stringify({trial,arm,seconds:(Date.now()-begin)/1000})+'\n');}}
+fs.closeSync(fd);let bytes=fs.readFileSync(out);fs.writeFileSync(out+'.seal.json',JSON.stringify({sha256:crypto.createHash('sha256').update(bytes).digest('hex'),bytes:bytes.length,mode,seconds:(Date.now()-begin)/1000})+'\n',{flag:'wx'});

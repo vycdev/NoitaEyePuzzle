@@ -1,0 +1,152 @@
+{
+  "start_utc": "2026-10-29T20:58:00Z",
+  "recorded_validation_utc": "2026-10-29T21:49:30.050516+00:00",
+  "pilot_seal": {
+    "sha256": "f4c63b7000a05c9ac76d63d9e6f31b6f5edb3ddfe2f6a2b1037cbc6c3874241b",
+    "bytes": 2724834,
+    "mode": "pilot",
+    "seconds": 52.105
+  },
+  "main_seal": {
+    "sha256": "5c66250eff07b70404b1a0bfb0643e5e9eac909880316a72a4c344332a23e3e4",
+    "bytes": 133400021,
+    "mode": "main",
+    "seconds": 1980.52
+  },
+  "replay_seal": {
+    "sha256": "4177ec33c8e553bcafdc19ae99821bb31e1b49f0f40b6f29286fc112a3dc5c52",
+    "bytes": 33095453,
+    "mode": "replay",
+    "seconds": 378.192
+  },
+  "fixture": {
+    "binary_pairs": 21844,
+    "periodic_length24_pairs": 4096,
+    "positive_hits": 6,
+    "positive": {
+      "i": 0,
+      "j": 1,
+      "start": 45,
+      "end": 79,
+      "other_start": 60,
+      "other_end": 94,
+      "offset": 15,
+      "length": 34,
+      "strength": 16,
+      "distinct": 18,
+      "literal_equalities": 0,
+      "arrows": [
+        [
+          0,
+          30
+        ],
+        [
+          1,
+          31
+        ],
+        [
+          2,
+          32
+        ],
+        [
+          3,
+          33
+        ],
+        [
+          5,
+          35
+        ],
+        [
+          6,
+          36
+        ],
+        [
+          7,
+          37
+        ],
+        [
+          8,
+          38
+        ],
+        [
+          10,
+          40
+        ],
+        [
+          11,
+          41
+        ],
+        [
+          12,
+          42
+        ],
+        [
+          13,
+          43
+        ],
+        [
+          14,
+          44
+        ],
+        [
+          15,
+          45
+        ],
+        [
+          30,
+          53
+        ],
+        [
+          47,
+          70
+        ],
+        [
+          64,
+          4
+        ],
+        [
+          81,
+          21
+        ]
+      ]
+    },
+    "broken": true,
+    "relabeled": true,
+    "no_free": 0,
+    "rejection_cap": true,
+    "valid_hash_semantic_corruption_rejected": true
+  },
+  "pilot_physical": {
+    "originals_characters_independently_encoded_and_decoded": 4108
+  },
+  "main_physical": {
+    "originals_characters_independently_encoded_and_decoded": 16432
+  },
+  "pilot_witness": {
+    "original_packets": 4,
+    "selected_added_null_packets": 4,
+    "candidate_witnesses_checked": 335
+  },
+  "main_witness": {
+    "original_packets": 16,
+    "selected_added_null_packets": 16,
+    "candidate_witnesses_checked": 2430
+  },
+  "pair_replay": {
+    "paired_groups": 8,
+    "replayed_lines": 1024,
+    "targets": [
+      309100000,
+      309100005
+    ]
+  },
+  "nulls_checked": 4080,
+  "scanners_agree_packets": 4096,
+  "reload_valid_hash_semantic_corruption": "rejected",
+  "all_parent_exceedances": 255,
+  "duplicates_global": 0,
+  "conditioning": "all original H kernels protected; zero original extras beyond H is definition",
+  "mixing_certified": false,
+  "brief_worker_overlap": "initial fixture process overlapped initial pilot about one second, then stopped; all later compute serial",
+  "initial_partial_pilot": "two FI trials, stopped before analysis and replaced by one FI and one EN"
+}
