@@ -36,7 +36,7 @@ def row(q,i,j):
  if z is None:return {'trial':q['trial'],'arm':q['id'],'language':q['language'],'i':i,'j':j,'eligible':False}
  d,e,r=z; assert (d,r)==stream(a,b)
  mask=len(e)>=25 and e[:25]==[False]*4+[True]*4+[False]*4+[True]*13
- return {'trial':q['trial'],'arm':q['id'],'language':q['language'],'i':i,'j':j,'eligible':True,'d':d,'opportunities':len(e)-1,'mask_eligible':len(e)>=25,'mask':mask,'strict24':mask and d==24,'extended':mask and len(e)>25 and e[25],'runs':r,'Lmax':max([x[1] for x in r],default=0),'N4':sum(n>=4 for _,n in r),'N8':sum(n>=8 for _,n in r),'RF':sum(e[1:])}
+ return {'trial':q['trial'],'arm':q['id'],'language':q['language'],'i':i,'j':j,'eligible':True,'d':d,'opportunities':len(e)-1,'mask_eligible':len(e)>=25,'mask':mask,'strict24':mask and d==24,'extended':mask and len(e)>25 and e[25],'runs':r,'Lmax':max([x[1] for x in r],default=0),'N4':sum(n>=4 for _,n in r),'N8':sum(n>=8 for _,n in r),'returns':sum(e[1:]),'RF_numerator':sum(n for _,n in r if n>=2)}
 def controls():
  for n in range(1,12):
   for bits in itertools.product([0,1],repeat=n):
@@ -74,7 +74,7 @@ def aggregate(rows,ids):
    x=[r for r in rows if r['arm']==arm and (lang=='all' or r['language']==lang)];ts=sorted(set(r['trial'] for r in x));gs=[[r for r in x if r['trial']==t] for t in ts];n=len(ts)
    ev=sum(any(r.get('Lmax',0)>=13 for r in g) for g in gs);mh=sum(any(r.get('mask',False) for r in g) for g in gs)
    hist=collections.Counter(n for r in x for _,n in r.get('runs',[]))
-   out[arm][lang]={'groups':n,'run_groups':ev,'run_ci':interval(ev,n),'mask_groups':mh,'mask_ci':interval(mh,n),'eligible_pairs':sum(r['eligible'] for r in x),'mask_eligible_pairs':sum(r.get('mask_eligible',False) for r in x),'mask_pairs':sum(r.get('mask',False) for r in x),'strict24_pairs':sum(r.get('strict24',False) for r in x),'extended_pairs':sum(r.get('extended',False) for r in x),'max':max((r.get('Lmax',0) for r in x),default=0),'hist':dict(sorted(hist.items())),'N4':sum(r.get('N4',0) for r in x),'N8':sum(r.get('N8',0) for r in x),'RF':sum(r.get('RF',0) for r in x)}
+   out[arm][lang]={'groups':n,'run_groups':ev,'run_ci':interval(ev,n),'mask_groups':mh,'mask_ci':interval(mh,n),'eligible_pairs':sum(r['eligible'] for r in x),'mask_eligible_pairs':sum(r.get('mask_eligible',False) for r in x),'mask_pairs':sum(r.get('mask',False) for r in x),'strict24_pairs':sum(r.get('strict24',False) for r in x),'extended_pairs':sum(r.get('extended',False) for r in x),'max':max((r.get('Lmax',0) for r in x),default=0),'hist':dict(sorted(hist.items())),'N4':sum(r.get('N4',0) for r in x),'N8':sum(r.get('N8',0) for r in x),'returns':sum(r.get('returns',0) for r in x),'RF_numerator':sum(r.get('RF_numerator',0) for r in x),'RF':(sum(r.get('RF_numerator',0) for r in x)/sum(r.get('returns',0) for r in x) if sum(r.get('returns',0) for r in x) else None)}
  return out
 def pin(p):
  b=Path(p).read_bytes();return {'path':str(p),'bytes':len(b),'sha256':hashlib.sha256(b).hexdigest()}

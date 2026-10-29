@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "exhaustive": {
+    "binary_masks": 4094,
+    "boundary_and_plants": "PASS"
+  },
+  "fixture_packets": 32,
+  "failure_injections": {
+    "missing": true,
+    "duplicate": true,
+    "truncated": true,
+    "scientific_corruption_valid_file_hash": true
+  },
+  "instrument_plants": "13/17 mask plants detected; broken plants rejected; altered instrument ciphertexts only",
+  "pilot_packets": 32,
+  "pilot_independent_recount": 1152,
+  "pilot_seed_replay": 32,
+  "pilot_witnesses": 8,
+  "noncommuting_packets": 32,
+  "guard_activations": 12135,
+  "twice_pilot_forecast_seconds": 217.68263165839016,
+  "scope": "legal fixture and pilot packets use physical verifier; altered instruments intentionally bypass physical legality and are labelled."
+}
