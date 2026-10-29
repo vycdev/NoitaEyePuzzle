@@ -1,0 +1,40 @@
+{
+  "frozen_utc": "2026-10-29T18:42:42.182652+00:00",
+  "pins": {
+    "inputs.py": "d96ac2098b078327c0914e247153cfc0c8fb63fb96efb7f9515873b1d924b973",
+    "INPUTS.json": "4cbc26c41d0749504de526ec49270b52444e8c436ceb2c7647e25ee0df411c62",
+    "rebuild.py": "f80f40fb7e1943684f3b0cb7b6f33cc640e1d41398b9a38bce717c848a4173e4",
+    "test_rebuild.py": "9655909fa048b8fc3daa214557cc32fad2750fdf9a8d428dbd2d02cca62628b7",
+    "audit.py": "8dd8870d765bb5e94e1e3f9ed113c0ea0d7e69b2e717dfe9162a10a16905b150",
+    "compare.py": "3ac010e91bffb3acb2c05d1f7faff12d99166028ab223c3d7132812b5c8c3e94",
+    "finalize.py": "536e8be3d837df4c14b848f6068a0232c9b7522b6d8b8c1c6ab3ef2333b15e11",
+    "test_export.py": "81e3c087b3ebd681a9147b6b6e586899d84689d32b187627d5778cce5734f1b4"
+  },
+  "spec": "C-order B-by-n arrays. Draw EN B-by-n/2 then FI B-by-n/2, interleave columns; BC4 and SG4 share indices, LR4 separate; arms BC4 SG4 LR4 each draw S2 then early uniform arrays, including integer adjustments. Integer/Fraction inclusive tails, tie tolerance 1e-12, strict Holm p<.01, positive means; both directions required. 4096 each, seeds 238900001+n, plus check 250900001+n. All three CP95 lower >= .80 required.",
+  "uncertainty": "Monte Carlo check: |p1-p2| <= 3*sqrt(2*pooled*(1-pooled)/4096), interpreted as a predeclared approximate 3-standard-error diagnostic, not a significance claim.",
+  "pilot": "128 per n; all verdicts audited, >=16 full resamples scalar; strong and tie controls pass. Pilot takes 2.2s; forecast full plus all scalar audits and independent rerun comfortably under 3h.",
+  "development_history": "First scalar audit used NumPy integer booleans, resulting in overflow; corrected to Python ints and repeated full pilot before this freeze.",
+  "saved_tie_floors": [
+    {
+      "arm": "BC4",
+      "nonzero": 30,
+      "ties": 2,
+      "raw": 9.313225746154785e-10,
+      "holm_first": 2.7939677238464355e-09
+    },
+    {
+      "arm": "SG4",
+      "nonzero": 32,
+      "ties": 0,
+      "raw": 2.3283064365386963e-10,
+      "holm_first": 6.984919309616089e-10
+    },
+    {
+      "arm": "LR4",
+      "nonzero": 32,
+      "ties": 0,
+      "raw": 2.3283064365386963e-10,
+      "holm_first": 6.984919309616089e-10
+    }
+  ]
+}

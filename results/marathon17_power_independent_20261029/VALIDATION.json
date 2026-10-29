@@ -1,0 +1,144 @@
+{
+  "historical_comparison": "PASS all six counts, powers, CP bounds, means (floating tolerance 1e-13), containment, floors and all-arm decision",
+  "exact_regeneration": "PASS every exported array element and every scientific JSON byte",
+  "oracle_audit": "PASS all 24576 arm verdicts, 64 replicates per n adjusted exact p-values",
+  "alternate_seed_comparison": [
+    {
+      "n": 32,
+      "arm": "BC4",
+      "historical": 0.070556640625,
+      "alternate": 0.072509765625,
+      "difference": 0.001953125,
+      "three_se": 0.01708414715101368,
+      "within": true
+    },
+    {
+      "n": 32,
+      "arm": "SG4",
+      "historical": 0.445556640625,
+      "alternate": 0.4443359375,
+      "difference": 0.001220703125,
+      "three_se": 0.03294409475168285,
+      "within": true
+    },
+    {
+      "n": 32,
+      "arm": "LR4",
+      "historical": 0.07080078125,
+      "alternate": 0.07568359375,
+      "difference": 0.0048828125,
+      "three_se": 0.017271102429120007,
+      "within": true
+    },
+    {
+      "n": 64,
+      "arm": "BC4",
+      "historical": 0.2763671875,
+      "alternate": 0.274658203125,
+      "difference": 0.001708984375,
+      "three_se": 0.029617096208868092,
+      "within": true
+    },
+    {
+      "n": 64,
+      "arm": "SG4",
+      "historical": 0.910888671875,
+      "alternate": 0.912109375,
+      "difference": 0.001220703125,
+      "three_se": 0.018828183135152138,
+      "within": true
+    },
+    {
+      "n": 64,
+      "arm": "LR4",
+      "historical": 0.281005859375,
+      "alternate": 0.26953125,
+      "difference": 0.011474609375,
+      "three_se": 0.029608958583729098,
+      "within": true
+    }
+  ],
+  "generated_manifest": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane6/results/marathon17_power_independent_20261029/generated/historical/n32.json",
+      "bytes": 882,
+      "sha256": "f2ff31d030071d7aa77ac197b101be040b49c847d08d1c58657740b24e0c51aa"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane6/results/marathon17_power_independent_20261029/generated/historical/n32.npz",
+      "bytes": 2065233,
+      "sha256": "1d1f90caae5d7cd01ebef2cbf1c1f2d429fc929b7d655093847a04084f014ed3"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane6/results/marathon17_power_independent_20261029/generated/historical/n64.json",
+      "bytes": 885,
+      "sha256": "7987d94116cb53d99229fc9202ba357070800a67f77b852a405e5792ad2589c3"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane6/results/marathon17_power_independent_20261029/generated/historical/n64.npz",
+      "bytes": 4097381,
+      "sha256": "63d60e7669cc9544a4f0411de2d3d7b65b4890a7d468852660f2252a92e85f68"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane6/results/marathon17_power_independent_20261029/generated/montecarlo/n32.json",
+      "bytes": 884,
+      "sha256": "154e6084c14f33479d35eb5984cd6411da75fc9ec0f9e7c7f6a768c752b7a533"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane6/results/marathon17_power_independent_20261029/generated/montecarlo/n32.npz",
+      "bytes": 2064426,
+      "sha256": "5decbd87011df9abfc4a130ca89cf8c94e772ad24e2661a6b7d7e5fbefb7b78b"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane6/results/marathon17_power_independent_20261029/generated/montecarlo/n64.json",
+      "bytes": 882,
+      "sha256": "82450abe4689f8dae6e6015fc39c27eedde253197b13794f7a4c4d9d97ffef2f"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane6/results/marathon17_power_independent_20261029/generated/montecarlo/n64.npz",
+      "bytes": 4097052,
+      "sha256": "b280cbe6c1565f3376a21e867a0771bc5990bdba87c356c420cd8dbcea85021f"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane6/results/marathon17_power_independent_20261029/generated/pilot/n32.json",
+      "bytes": 833,
+      "sha256": "41918edb9513503b3119ddbb2b50ae05d37083152d0c8507266c70947b229024"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane6/results/marathon17_power_independent_20261029/generated/pilot/n32.npz",
+      "bytes": 76633,
+      "sha256": "8a1e202b3d7f17a33ba91a25d904019a7f4ea1fdad8a11896c77218dbc36c8aa"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane6/results/marathon17_power_independent_20261029/generated/pilot/n64.json",
+      "bytes": 842,
+      "sha256": "9629db0314cf167f1ca79c481efca0b044959d4849ba87713b10db2c9021ac34"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane6/results/marathon17_power_independent_20261029/generated/pilot/n64.npz",
+      "bytes": 141266,
+      "sha256": "566b888f3de7b308a766a07ad1a8329377d014530592ae68a44d7c7cbb7f41c2"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane6/results/marathon17_power_independent_20261029/generated/regeneration/n32.json",
+      "bytes": 882,
+      "sha256": "f2ff31d030071d7aa77ac197b101be040b49c847d08d1c58657740b24e0c51aa"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane6/results/marathon17_power_independent_20261029/generated/regeneration/n32.npz",
+      "bytes": 2065233,
+      "sha256": "1d1f90caae5d7cd01ebef2cbf1c1f2d429fc929b7d655093847a04084f014ed3"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane6/results/marathon17_power_independent_20261029/generated/regeneration/n64.json",
+      "bytes": 885,
+      "sha256": "7987d94116cb53d99229fc9202ba357070800a67f77b852a405e5792ad2589c3"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane6/results/marathon17_power_independent_20261029/generated/regeneration/n64.npz",
+      "bytes": 4097381,
+      "sha256": "63d60e7669cc9544a4f0411de2d3d7b65b4890a7d468852660f2252a92e85f68"
+    }
+  ],
+  "scope": "Published historical expectations were visible; independent implementation, not blind."
+}
