@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "qualification": "Frozen validator stopped on a ten-second exact-closure timeout. The separate continuation retained the frozen result and all 48 threshold decisions agreed; an additional 300-second cap produced exact totals for all five previously censored cases. Supplemental orchestration was written after the main seal; neither study results nor the original validation history were changed.",
+  "packets": 192,
+  "characters_per_direction": 197184,
+  "structure_packets": 48,
+  "replayed_groups": 8,
+  "structure_groups": [
+    249100002,
+    249100003,
+    249100004,
+    249100011,
+    249100000,
+    249100001,
+    249100005,
+    249100006
+  ],
+  "frozen_closure_timeouts": 5,
+  "supplemental_exact_closures": [
+    {
+      "trial": 249100004,
+      "arm": "LR4",
+      "control": true,
+      "frozen_10_second_status": "UNKNOWN",
+      "frozen_10_second_count": 483478,
+      "supplemental_seconds": 300,
+      "count": 561288,
+      "status": "EXACT",
+      "nodes": 801231
+    },
+    {
+      "trial": 249100006,
+      "arm": "BC4",
+      "control": false,
+      "frozen_10_second_status": "UNKNOWN",
+      "frozen_10_second_count": 527350,
+      "supplemental_seconds": 300,
+      "count": 2588338,
+      "status": "EXACT",
+      "nodes": 4765268
+    },
+    {
+      "trial": 249100006,
+      "arm": "BC4",
+      "control": true,
+      "frozen_10_second_status": "UNKNOWN",
+      "frozen_10_second_count": 324097,
+      "supplemental_seconds": 300,
+      "count": 425999,
+      "status": "EXACT",
+      "nodes": 818530
+    },
+    {
+      "trial": 249100006,
+      "arm": "LR4",
+      "control": false,
+      "frozen_10_second_status": "UNKNOWN",
+      "frozen_10_second_count": 638674,
+      "supplemental_seconds": 300,
+      "count": 4217875,
+      "status": "EXACT",
+      "nodes": 7100777
+    },
+    {
+      "trial": 249100006,
+      "arm": "LR4",
+      "control": true,
+      "frozen_10_second_status": "UNKNOWN",
+      "frozen_10_second_count": 801101,
+      "supplemental_seconds": 300,
+      "count": 2010618,
+      "status": "EXACT",
+      "nodes": 2637279
+    }
+  ],
+  "summary_reproduced": true,
+  "mismatches": [],
+  "sources": [
+    "POST_FREEZE_DISCREPANCY.json",
+    "SUPPLEMENT_VALIDATION249.json",
+    "generated/supplement_long_closures.jsonl"
+  ]
+}

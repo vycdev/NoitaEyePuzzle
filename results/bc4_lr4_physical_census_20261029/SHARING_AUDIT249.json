@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "stages": {
+    "pilot": {
+      "groups": 8,
+      "packets": 48,
+      "strata": {
+        "en": 4,
+        "fi": 4
+      },
+      "reference_groups_original": 8,
+      "reference_groups_control": 8,
+      "each_arm_paired_contrasts_per_assignment": 8
+    },
+    "main": {
+      "groups": 32,
+      "packets": 192,
+      "strata": {
+        "en": 16,
+        "fi": 16
+      },
+      "reference_groups_original": 32,
+      "reference_groups_control": 32,
+      "each_arm_paired_contrasts_per_assignment": 32
+    }
+  },
+  "scope": "All source, base key, reader/deck/reservoir, candidate core and assignment sharing; no additional draws."
+}

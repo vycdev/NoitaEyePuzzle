@@ -1,0 +1,6 @@
+{
+  "development_only": true,
+  "entries": [
+    {"utc": "2026-10-29T18:44:51Z", "check": "saved 229 versus regenerated 121 key dictionary equality", "outcome": "FAIL", "cause": "The saved 229 TB3-S0 wrapper adds id and H metadata; the source, physical key fields and ciphertext were unchanged. The initial replay asserted whole-dictionary equality.", "resolution": "Compare physical key after removing only the wrapper's id and H fields; retain initial generated replay and test the corrected comparison separately. No study draws occurred."}
+  ]
+}

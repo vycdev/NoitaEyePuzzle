@@ -1,0 +1,21 @@
+# Step 249 reproducibility
+
+Serial execution; Python 3.12 from `/Users/vycdev/eyeloop/venv/bin/python`, Node, NumPy and standard library. Set `PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 NUMEXPR_NUM_THREADS=1 UV_THREADPOOL_SIZE=1`; Node is invoked with `--single-threaded --v8-pool-size=1`. `TMPDIR` and cache are task-local. The controller charges elapsed UTC against 2026-10-29 18:40:08 UTC, cap 10,800 s. No Eye or private fixture data are runtime inputs.
+
+`PROTOCOL249.json`, its hash and `ALLOWLIST249.json` define the pinned source, exact model, candidate and control keys, trial lists, selectors and code. Runtime Node IO logs authenticate dependencies; pilot/main input files, base keys, source edits and rejection counts, candidate cores/rejections, raw packets and closed packet/scores are under ignored `generated/`; SHA256 and size manifest is `GENERATED_MANIFEST.json`. Two historical synthetic packet and score files in the main checkout are read-only; all nine historical public source paths are exactly pinned.
+
+The saved fixtures are produced by `node results/bc4_lr4_physical_census_20261029/oracle_fixture.cjs` (exclusive destination), and checked by `check_fixture.py`, `tiny_test.py`, `replay_saved.py`, `census.py fixture`, `boundary_test.py`, `extra_preflight.py`, `final_preflight.py` and `report_rehearse.py`. Development failure history is preserved. These routines write task-local outputs exclusively; use a new task-local generated directory or move existing task-owned generated paths before running them again.
+
+The controlling sequence after all preflight receipts is `run249.py freeze`, `run249.py pilot`, `run249.py main`, `validate249.py`, `planning_variance.py`, and `close249.py`. Never rerun in-place over sealed outputs. A full regeneration requires a fresh clone or copies of the task-owned scripts and inputs with paths consistently relocated, an explicitly new output directory, a fresh execution clock and the same frozen trial IDs; it is a replay of these plants, not a new cohort. Pilot/main output creates files exclusively and enforces pins; main follows the pilot mechanical check and main freeze, independent of effects or floors. `validate249.py` independently rebuilds scores and summaries into a fresh task-local directory, checks full structures on the frozen first-four-per-language selector and replays the same eight source and key seeds. Report and comparison are recomputable from the sealed scores and pinned saved proxies by `report249.py` once the validation receipt exists.
+
+The ten-second exact-closure timeout was preserved in `POST_FREEZE_DISCREPANCY.json`. The post-seal continuation is `continue_validation249.py`, followed by `supplement_closures249.py` (five separate 300-second exact attempts), `aggregate_validation249.py` and `sharing_audit249.py`. These are supplemental and cannot be substituted for the frozen validation history. Exact 300-second results and full denominators are included in `VALIDATION249.json` and `SHARING_AUDIT249.json`.
+
+To reproduce all main scientific summaries and all 32 sealed source/key/packet groups, from the repository root, choose a new nonexistent task-local destination and run:
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 NUMEXPR_NUM_THREADS=1 UV_THREADPOOL_SIZE=1 /Users/vycdev/eyeloop/venv/bin/python results/bc4_lr4_physical_census_20261029/reproduce249.py results/bc4_lr4_physical_census_20261029/generated/replay_new --full
+```
+
+This exact command is for one execution; use another nonexistent destination for a repeat. `--full` regenerates the previously fixed seeds and compares every source/base key and candidate packet; it does not create a fresh statistical cohort. `SEED_LEDGER249.json` identifies the independently derived seed and rejection ledger; supplementary bulk files are covered by `SUPPLEMENT_GENERATED_MANIFEST.json`.
+
+A post-seal audit, `supplement_distinct249.py`, found 25 distinct patterns among the 32 pre-draw cases because eight zero-return cases were identical. Its 32 distinct supplemental fixtures passed, but occurred after sealing and do not repair the missed pre-draw condition. The historical preflight and sealed study are retained without regrading.
