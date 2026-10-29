@@ -16,5 +16,13 @@
   "AGENTS_unchanged": true,
   "Eye_reads": 0,
   "helpers": "all own worker sessions exited normally; no persistent helpers launched",
-  "checkpoint": 867.931429
+  "checkpoint": {
+    "stage": "delivery receipt correction; before Git integration/push",
+    "utc": "2026-10-29T08:32:00.750481+00:00",
+    "utc_seconds": 905.75045,
+    "monotonic_seconds": 905.747254,
+    "charged_seconds": 905.75045,
+    "remaining_seconds": 9894.24955
+  },
+  "delivery_note_erratum": "A post-check helper treated clock() returned elapsed seconds as a record and failed only while appending a delivery note. Scientific stages, checks, report tables and first commit were unaffected. This receipt and note use the saved clock record."
 }
