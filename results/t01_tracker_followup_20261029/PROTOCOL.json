@@ -1,0 +1,170 @@
+{
+  "frozen_utc": "2026-10-29T07:41:04.902088+00:00",
+  "launch_commit": "e641296a1b8c3295dc447328e1467487453672b7",
+  "task": "T01 tracker follow-up",
+  "owned_paths": [
+    "scripts/t01_tracker*",
+    "notes/T01_TRACKER_FOLLOWUP_20261029.md",
+    "results/t01_tracker_followup_20261029/",
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "research-map.html"
+  ],
+  "source_books": [
+    {
+      "language": "en",
+      "book": 1400,
+      "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+      "bytes": 1058204,
+      "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+    },
+    {
+      "language": "en",
+      "book": 1342,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+      "bytes": 772386,
+      "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+    },
+    {
+      "language": "en",
+      "book": 5186,
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    {
+      "language": "fi",
+      "book": 11940,
+      "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+      "bytes": 691477,
+      "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+    },
+    {
+      "language": "fi",
+      "book": 13691,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+      "bytes": 878149,
+      "sha256": "0183ad86ab8b1c45547c3faff7b73892886b57d5f19613ff530803bb068c6bdf"
+    },
+    {
+      "language": "fi",
+      "book": 13920,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+      "bytes": 937043,
+      "sha256": "8c9bf20b2c61f6928b98273422e93bd3e3f7363ad7e0d76e867feb61195c8888"
+    },
+    {
+      "language": "fi",
+      "book": 36190,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt",
+      "bytes": 598274,
+      "sha256": "868485857fa444782287c0f5aa1de826f8f35cc4e007d6c3e3ff8eca51aaa3a9"
+    },
+    {
+      "language": "fi",
+      "book": 7000,
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    },
+    {
+      "language": "fi",
+      "book": 45046,
+      "path": "data/raw/gutenberg_45046_finnish.txt",
+      "bytes": 539923,
+      "sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2"
+    }
+  ],
+  "data_root_read_only": "/Users/vycdev/code/NoitaEyePuzzle",
+  "sampler": "unchanged step76 totalEye(trial,.6); fresh balanced trials; no outcome-based packet replacement",
+  "pins": [
+    {
+      "path": "scripts/mixing_dial_confirmation_20261029.cjs",
+      "sha256": "cf205fe47832090c83b22489c37b7ce2b6c144f02e67b2ea20526d5dbeaafe5e",
+      "bytes": 5673
+    },
+    {
+      "path": "scripts/marathon7_encoders_20261029.cjs",
+      "sha256": "cf05e8374e3e38835e5f59bb7c6cd7fb06e5a6475a4466d5e012e3248976ffe3",
+      "bytes": 5358
+    },
+    {
+      "path": "scripts/marathon7_20261029.cpp",
+      "sha256": "64d70a1f79ec4187de4e601f3728e6538a88798cd6a4327be3a81708401addfb",
+      "bytes": 2861
+    },
+    {
+      "path": "scripts/repetition_counter_20261029.cpp",
+      "sha256": "13f686064d06d86ce65b32f73ea37b982590bce8aab6dbb253658a78f4ccb8a2",
+      "bytes": 4773
+    },
+    {
+      "path": "scripts/isomorph_selection_matched_20261028.cjs",
+      "sha256": "0969e6ffd96efd6ca8d580a0024d2e4860d7b50f7678c1a313dcd7b2c64e5528",
+      "bytes": 3953
+    },
+    {
+      "path": "scripts/t01_tracker_followup_20261029.cjs",
+      "sha256": "bdb297e0a53bbaf0e6678749921b0bbb707f66fe2552d6dcef3204106f309876",
+      "bytes": 2816
+    },
+    {
+      "path": "results/marathon7_20261029/FINGERPRINT_CARD.json",
+      "sha256": "a0fedbd60f4910c3f06693886c10c44e4d87a513369d78df200c3b166e70f8e3",
+      "bytes": 4975
+    }
+  ],
+  "variants": [
+    "T_v2",
+    "T_v4",
+    "T01",
+    "T_v16",
+    "T_no_steal",
+    "T_no_amp",
+    "T_no_space"
+  ],
+  "variant_definitions": {
+    "T_v2/v4/v16": "same T01 key and initialization with V=2/4/16",
+    "T_no_steal": "space also replaces t mod8; amplitude release retained",
+    "T_no_amp": "all energy weights1, ignoring stored amplitude; other updates unchanged",
+    "T_no_space": "space treated as ordinary letter (cyclic replacement, amplitude1+a mod7)"
+  },
+  "stages": {
+    "2": {
+      "pilot_n": 32,
+      "pilot_base": 34000000,
+      "tests": "two-sided Fisher, variants x6items x2controls Bonferroni84; compare each variant with paired-source T01 and shuffled outputs; proceed if any corrected p<.05",
+      "main_n": 128,
+      "main_base": 34100000
+    },
+    "3": {
+      "n": 64,
+      "base": 34200000,
+      "laws": [
+        "T01",
+        "full",
+        "m8"
+      ],
+      "power": "exact unconditional binomial power at n400 each; observed64plant success proportions treated as plug-in truth; two-sided Fisher alpha .05/6 per item; >=.8 on any item triggers Stage4"
+    },
+    "4": {
+      "n": 400,
+      "base": 34300000,
+      "laws": [
+        "T01",
+        "full",
+        "m8",
+        "G02"
+      ],
+      "balance": "200EN/200FI, same source trials across all laws",
+      "primary": "T01 joint all-six threshold success rate > full, one-sided Fisher at .05, sole primary",
+      "secondary": "six per-item two-sided Fisher tests Bonferroni6; paired discordance/McNemar descriptive",
+      "scalar_ranks": "inclusive add-one two-sided ranks, 2min(1+#<=,1+#>=)/(n+1); Bonferroni4 laws per item; floor8/401=.0199501; different items descriptive",
+      "structure_rule": "ceil(.1*n) per card item; triangle requires zero timed failures; joint success requires all six thresholds"
+    }
+  },
+  "counter": "unchanged length8 lexical exact counter;3s/packet cap; capped closures unknown, never silently counted as failure; joint outcome known if lower bound reaches threshold or another item fails",
+  "stage5": "One mechanism-derived deterministic feature; exact definition/code hash/reference size frozen in separate protocol before synthetic pilot and any Eye read; pilot failure forbids Eye access",
+  "scope": "Synthetic only stages1-4. No key/plaintext inference or recovery-gate credit. All-nine fingerprint historically exposed; no fresh target claim.",
+  "workers": "sequential controller plus one single-threaded Node or native child; numerical pools1; max6 total"
+}

@@ -1,0 +1,24 @@
+{
+  "frozen_utc": "2026-10-29T07:41:50.405329+00:00",
+  "sizes": [
+    [
+      7,
+      2
+    ],
+    [
+      11,
+      2
+    ],
+    [
+      13,
+      3
+    ]
+  ],
+  "plaintext_alphabet": "0=note,1=space",
+  "keys": "all common nonzero phase steps1..N-1 and all N cyclic priority orders; fixed notes0,1; arbitrary common output labelling and initial phases factored by proved covariance",
+  "initial_states": "all2^V pitch/amplitude configurations; all V! distinct age orders; all V cyclic clock positions; all N previous coordinates or reset; initial phase normalized0; ages replaced by ranks without changing comparisons",
+  "segments": "all16 period4 words, repeated to40 emissions",
+  "synchronization": "earliest suffix with >=16observations admitting a fixed cyclic relabelling, separately an arbitrary bijection; finite horizon, censored beyond24, not an eventual-synchronization theorem",
+  "proof_checks": "all one-step phase/previous covariance transitions; overwrite every initial voice after V ordinary notes; exhaustive additive triangle composition",
+  "code_sha256": "7ed033c5013d21d01fb1effbbc4d6275e4a982b2b9dacb4638d71dee5e1e0276"
+}

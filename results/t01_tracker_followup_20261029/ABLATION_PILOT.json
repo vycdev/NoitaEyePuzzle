@@ -1,0 +1,1926 @@
+{
+  "status": "COMPLETE",
+  "multiplicity": 84,
+  "rows": [
+    {
+      "id": "T_v2",
+      "pilot_pass": true,
+      "card": {
+        "n": 32,
+        "items": [
+          {
+            "item": "flatness",
+            "central95": [
+              77.86173320350535,
+              171.93378773125607
+            ],
+            "eye": 155.447,
+            "rank_le": 31,
+            "rank_ge": 1,
+            "raw_p": 0.12121212121212122,
+            "corrected_4laws_p": 0.48484848484848486,
+            "passes": true
+          },
+          {
+            "item": "b",
+            "central95": [
+              56.897260273972606,
+              113.74657534246575
+            ],
+            "eye": 110.904,
+            "rank_le": 30,
+            "rank_ge": 2,
+            "raw_p": 0.18181818181818182,
+            "corrected_4laws_p": 0.7272727272727273,
+            "passes": true
+          },
+          {
+            "item": "bc",
+            "central95": [
+              56.897260273972606,
+              97.80061349693251
+            ],
+            "eye": 92.269,
+            "rank_le": 29,
+            "rank_ge": 3,
+            "raw_p": 0.24242424242424243,
+            "corrected_4laws_p": 0.9696969696969697,
+            "passes": true
+          },
+          {
+            "item": "T_b",
+            "central95": [
+              6629.805074971165,
+              8262.617070357555
+            ],
+            "eye": 7116.509,
+            "rank_le": 14,
+            "rank_ge": 18,
+            "raw_p": 0.9090909090909091,
+            "corrected_4laws_p": 1,
+            "passes": true
+          },
+          {
+            "item": "T_bc",
+            "central95": [
+              6704.830769230769,
+              7571.81199538639
+            ],
+            "eye": 6863.093,
+            "rank_le": 10,
+            "rank_ge": 22,
+            "raw_p": 0.6666666666666666,
+            "corrected_4laws_p": 1,
+            "passes": true
+          },
+          {
+            "item": "EW_b",
+            "central95": [
+              -0.1767757840326883,
+              0.2226552158922006
+            ],
+            "eye": 0.088,
+            "rank_le": 24,
+            "rank_ge": 8,
+            "raw_p": 0.5454545454545454,
+            "corrected_4laws_p": 1,
+            "passes": true
+          },
+          {
+            "item": "doubles",
+            "total": 0,
+            "passes": true
+          },
+          {
+            "item": "passages",
+            "hits": 26,
+            "unknown": 0,
+            "n": 32,
+            "eye": 18,
+            "passes": true,
+            "possible_pass": true
+          },
+          {
+            "item": "extras",
+            "hits": 27,
+            "unknown": 0,
+            "n": 32,
+            "eye": 13,
+            "passes": true,
+            "possible_pass": true
+          },
+          {
+            "item": "max_offsets",
+            "hits": 26,
+            "unknown": 0,
+            "n": 32,
+            "eye": 4,
+            "passes": true,
+            "possible_pass": true
+          },
+          {
+            "item": "closures",
+            "hits": 26,
+            "unknown": 0,
+            "n": 32,
+            "eye": 69,
+            "passes": true,
+            "possible_pass": true
+          },
+          {
+            "item": "noncommuting",
+            "hits": 17,
+            "unknown": 0,
+            "n": 32,
+            "eye": 119,
+            "passes": true,
+            "possible_pass": true
+          },
+          {
+            "item": "triangle_agreements",
+            "hits": 26,
+            "unknown": 0,
+            "n": 32,
+            "eye": 25,
+            "passes": true,
+            "possible_pass": true
+          }
+        ],
+        "joint_hits": 15,
+        "joint_unknown": 0,
+        "roundtrips": 32,
+        "counter_caps": 0,
+        "languages": {
+          "en": 16,
+          "fi": 16
+        }
+      },
+      "tests": [
+        {
+          "item": "passages",
+          "control": "T01",
+          "success_a": 26,
+          "success_b": 7,
+          "raw_p": 3.646432404080907e-06,
+          "corrected_p": 0.00030630032194279617
+        },
+        {
+          "item": "passages",
+          "control": "shuffled",
+          "success_a": 26,
+          "success_b": 0,
+          "raw_p": 3.0128174548438213e-12,
+          "corrected_p": 2.5307666620688097e-10
+        },
+        {
+          "item": "extras",
+          "control": "T01",
+          "success_a": 27,
+          "success_b": 10,
+          "raw_p": 3.3198930544340086e-05,
+          "corrected_p": 0.002788710165724567
+        },
+        {
+          "item": "extras",
+          "control": "shuffled",
+          "success_a": 27,
+          "success_b": 0,
+          "raw_p": 4.757080191858666e-13,
+          "corrected_p": 3.995947361161279e-11
+        },
+        {
+          "item": "max_offsets",
+          "control": "T01",
+          "success_a": 26,
+          "success_b": 4,
+          "raw_p": 4.147840931687325e-08,
+          "corrected_p": 3.4841863826173527e-06
+        },
+        {
+          "item": "max_offsets",
+          "control": "shuffled",
+          "success_a": 26,
+          "success_b": 0,
+          "raw_p": 3.0128174548438213e-12,
+          "corrected_p": 2.5307666620688097e-10
+        },
+        {
+          "item": "closures",
+          "control": "T01",
+          "success_a": 26,
+          "success_b": 7,
+          "raw_p": 3.646432404080907e-06,
+          "corrected_p": 0.00030630032194279617
+        },
+        {
+          "item": "closures",
+          "control": "shuffled",
+          "success_a": 26,
+          "success_b": 0,
+          "raw_p": 3.0128174548438213e-12,
+          "corrected_p": 2.5307666620688097e-10
+        },
+        {
+          "item": "noncommuting",
+          "control": "T01",
+          "success_a": 17,
+          "success_b": 6,
+          "raw_p": 0.008468657978443442,
+          "corrected_p": 0.7113672701892491
+        },
+        {
+          "item": "noncommuting",
+          "control": "shuffled",
+          "success_a": 17,
+          "success_b": 0,
+          "raw_p": 8.202623634133882e-07,
+          "corrected_p": 6.890203852672462e-05
+        },
+        {
+          "item": "triangle_agreements",
+          "control": "T01",
+          "success_a": 26,
+          "success_b": 5,
+          "raw_p": 2.1372877084143457e-07,
+          "corrected_p": 1.7953216750680503e-05
+        },
+        {
+          "item": "triangle_agreements",
+          "control": "shuffled",
+          "success_a": 26,
+          "success_b": 0,
+          "raw_p": 3.0128174548438213e-12,
+          "corrected_p": 2.5307666620688097e-10
+        }
+      ]
+    },
+    {
+      "id": "T_v4",
+      "pilot_pass": true,
+      "card": {
+        "n": 32,
+        "items": [
+          {
+            "item": "flatness",
+            "central95": [
+              80.93281402142162,
+              141.22297955209348
+            ],
+            "eye": 155.447,
+            "rank_le": 32,
+            "rank_ge": 0,
+            "raw_p": 0.06060606060606061,
+            "corrected_4laws_p": 0.24242424242424243,
+            "passes": false
+          },
+          {
+            "item": "b",
+            "central95": [
+              51.02283105022831,
+              95.17579908675799
+            ],
+            "eye": 110.904,
+            "rank_le": 32,
+            "rank_ge": 0,
+            "raw_p": 0.06060606060606061,
+            "corrected_4laws_p": 0.24242424242424243,
+            "passes": false
+          },
+          {
+            "item": "bc",
+            "central95": [
+              50.98502495840266,
+              93.98533007334963
+            ],
+            "eye": 92.269,
+            "rank_le": 31,
+            "rank_ge": 1,
+            "raw_p": 0.12121212121212122,
+            "corrected_4laws_p": 0.48484848484848486,
+            "passes": true
+          },
+          {
+            "item": "T_b",
+            "central95": [
+              6661.2053056516725,
+              8121.316032295271
+            ],
+            "eye": 7116.509,
+            "rank_le": 20,
+            "rank_ge": 12,
+            "raw_p": 0.7878787878787878,
+            "corrected_4laws_p": 1,
+            "passes": true
+          },
+          {
+            "item": "T_bc",
+            "central95": [
+              6565.579406631763,
+              7964.314878892734
+            ],
+            "eye": 6863.093,
+            "rank_le": 13,
+            "rank_ge": 19,
+            "raw_p": 0.8484848484848485,
+            "corrected_4laws_p": 1,
+            "passes": true
+          },
+          {
+            "item": "EW_b",
+            "central95": [
+              -0.2501378258273991,
+              0.23779581261762717
+            ],
+            "eye": 0.088,
+            "rank_le": 27,
+            "rank_ge": 5,
+            "raw_p": 0.36363636363636365,
+            "corrected_4laws_p": 1,
+            "passes": true
+          },
+          {
+            "item": "doubles",
+            "total": 0,
+            "passes": true
+          },
+          {
+            "item": "passages",
+            "hits": 17,
+            "unknown": 0,
+            "n": 32,
+            "eye": 18,
+            "passes": true,
+            "possible_pass": true
+          },
+          {
+            "item": "extras",
+            "hits": 18,
+            "unknown": 0,
+            "n": 32,
+            "eye": 13,
+            "passes": true,
+            "possible_pass": true
+          },
+          {
+            "item": "max_offsets",
+            "hits": 16,
+            "unknown": 0,
+            "n": 32,
+            "eye": 4,
+            "passes": true,
+            "possible_pass": true
+          },
+          {
+            "item": "closures",
+            "hits": 17,
+            "unknown": 0,
+            "n": 32,
+            "eye": 69,
+            "passes": true,
+            "possible_pass": true
+          },
+          {
+            "item": "noncommuting",
+            "hits": 8,
+            "unknown": 0,
+            "n": 32,
+            "eye": 119,
+            "passes": true,
+            "possible_pass": true
+          },
+          {
+            "item": "triangle_agreements",
+            "hits": 16,
+            "unknown": 0,
+            "n": 32,
+            "eye": 25,
+            "passes": true,
+            "possible_pass": true
+          }
+        ],
+        "joint_hits": 7,
+        "joint_unknown": 0,
+        "roundtrips": 32,
+        "counter_caps": 0,
+        "languages": {
+          "en": 16,
+          "fi": 16
+        }
+      },
+      "tests": [
+        {
+          "item": "passages",
+          "control": "T01",
+          "success_a": 17,
+          "success_b": 7,
+          "raw_p": 0.019230848323509638,
+          "corrected_p": 1
+        },
+        {
+          "item": "passages",
+          "control": "shuffled",
+          "success_a": 17,
+          "success_b": 0,
+          "raw_p": 8.202623634133882e-07,
+          "corrected_p": 6.890203852672462e-05
+        },
+        {
+          "item": "extras",
+          "control": "T01",
+          "success_a": 18,
+          "success_b": 10,
+          "raw_p": 0.07692467049216234,
+          "corrected_p": 1
+        },
+        {
+          "item": "extras",
+          "control": "shuffled",
+          "success_a": 18,
+          "success_b": 0,
+          "raw_p": 2.6178586066384734e-07,
+          "corrected_p": 2.1990012295763177e-05
+        },
+        {
+          "item": "max_offsets",
+          "control": "T01",
+          "success_a": 16,
+          "success_b": 4,
+          "raw_p": 0.002514409181299678,
+          "corrected_p": 0.21121037122917294
+        },
+        {
+          "item": "max_offsets",
+          "control": "shuffled",
+          "success_a": 16,
+          "success_b": 0,
+          "raw_p": 2.460787090240165e-06,
+          "corrected_p": 0.00020670611558017385
+        },
+        {
+          "item": "closures",
+          "control": "T01",
+          "success_a": 17,
+          "success_b": 7,
+          "raw_p": 0.019230848323509638,
+          "corrected_p": 1
+        },
+        {
+          "item": "closures",
+          "control": "shuffled",
+          "success_a": 17,
+          "success_b": 0,
+          "raw_p": 8.202623634133882e-07,
+          "corrected_p": 6.890203852672462e-05
+        },
+        {
+          "item": "noncommuting",
+          "control": "T01",
+          "success_a": 8,
+          "success_b": 6,
+          "raw_p": 0.7632677690957278,
+          "corrected_p": 1
+        },
+        {
+          "item": "noncommuting",
+          "control": "shuffled",
+          "success_a": 8,
+          "success_b": 0,
+          "raw_p": 0.004752782205583423,
+          "corrected_p": 0.39923370526900753
+        },
+        {
+          "item": "triangle_agreements",
+          "control": "T01",
+          "success_a": 16,
+          "success_b": 5,
+          "raw_p": 0.007001291078818746,
+          "corrected_p": 0.5881084506207747
+        },
+        {
+          "item": "triangle_agreements",
+          "control": "shuffled",
+          "success_a": 16,
+          "success_b": 0,
+          "raw_p": 2.460787090240165e-06,
+          "corrected_p": 0.00020670611558017385
+        }
+      ]
+    },
+    {
+      "id": "T01",
+      "pilot_pass": false,
+      "card": {
+        "n": 32,
+        "items": [
+          {
+            "item": "flatness",
+            "central95": [
+              79.47809152872443,
+              159.3261927945472
+            ],
+            "eye": 155.447,
+            "rank_le": 31,
+            "rank_ge": 1,
+            "raw_p": 0.12121212121212122,
+            "corrected_4laws_p": 0.48484848484848486,
+            "passes": true
+          },
+          {
+            "item": "b",
+            "central95": [
+              53.10730593607306,
+              109.57762557077625
+            ],
+            "eye": 110.904,
+            "rank_le": 32,
+            "rank_ge": 0,
+            "raw_p": 0.06060606060606061,
+            "corrected_4laws_p": 0.24242424242424243,
+            "passes": false
+          },
+          {
+            "item": "bc",
+            "central95": [
+              53.748051948051945,
+              109.29806451612903
+            ],
+            "eye": 92.269,
+            "rank_le": 25,
+            "rank_ge": 7,
+            "raw_p": 0.48484848484848486,
+            "corrected_4laws_p": 1,
+            "passes": true
+          },
+          {
+            "item": "T_b",
+            "central95": [
+              6567.00461361015,
+              7775.913494809689
+            ],
+            "eye": 7116.509,
+            "rank_le": 23,
+            "rank_ge": 9,
+            "raw_p": 0.6060606060606061,
+            "corrected_4laws_p": 1,
+            "passes": true
+          },
+          {
+            "item": "T_bc",
+            "central95": [
+              6535.737614678899,
+              7446.21107266436
+            ],
+            "eye": 6863.093,
+            "rank_le": 18,
+            "rank_ge": 14,
+            "raw_p": 0.9090909090909091,
+            "corrected_4laws_p": 1,
+            "passes": true
+          },
+          {
+            "item": "EW_b",
+            "central95": [
+              -0.21384679282673122,
+              0.3122321458588328
+            ],
+            "eye": 0.088,
+            "rank_le": 20,
+            "rank_ge": 12,
+            "raw_p": 0.7878787878787878,
+            "corrected_4laws_p": 1,
+            "passes": true
+          },
+          {
+            "item": "doubles",
+            "total": 0,
+            "passes": true
+          },
+          {
+            "item": "passages",
+            "hits": 7,
+            "unknown": 0,
+            "n": 32,
+            "eye": 18,
+            "passes": true,
+            "possible_pass": true
+          },
+          {
+            "item": "extras",
+            "hits": 10,
+            "unknown": 0,
+            "n": 32,
+            "eye": 13,
+            "passes": true,
+            "possible_pass": true
+          },
+          {
+            "item": "max_offsets",
+            "hits": 4,
+            "unknown": 0,
+            "n": 32,
+            "eye": 4,
+            "passes": true,
+            "possible_pass": true
+          },
+          {
+            "item": "closures",
+            "hits": 7,
+            "unknown": 0,
+            "n": 32,
+            "eye": 69,
+            "passes": true,
+            "possible_pass": true
+          },
+          {
+            "item": "noncommuting",
+            "hits": 6,
+            "unknown": 0,
+            "n": 32,
+            "eye": 119,
+            "passes": true,
+            "possible_pass": true
+          },
+          {
+            "item": "triangle_agreements",
+            "hits": 5,
+            "unknown": 0,
+            "n": 32,
+            "eye": 25,
+            "passes": true,
+            "possible_pass": true
+          }
+        ],
+        "joint_hits": 3,
+        "joint_unknown": 0,
+        "roundtrips": 32,
+        "counter_caps": 0,
+        "languages": {
+          "en": 16,
+          "fi": 16
+        }
+      },
+      "tests": [
+        {
+          "item": "passages",
+          "control": "T01",
+          "success_a": 7,
+          "success_b": 7,
+          "raw_p": 1.0,
+          "corrected_p": 1
+        },
+        {
+          "item": "passages",
+          "control": "shuffled",
+          "success_a": 7,
+          "success_b": 0,
+          "raw_p": 0.010836343428730202,
+          "corrected_p": 0.910252848013337
+        },
+        {
+          "item": "extras",
+          "control": "T01",
+          "success_a": 10,
+          "success_b": 10,
+          "raw_p": 1.0,
+          "corrected_p": 1
+        },
+        {
+          "item": "extras",
+          "control": "shuffled",
+          "success_a": 10,
+          "success_b": 0,
+          "raw_p": 0.0008517973303513145,
+          "corrected_p": 0.07155097574951041
+        },
+        {
+          "item": "max_offsets",
+          "control": "T01",
+          "success_a": 4,
+          "success_b": 4,
+          "raw_p": 1.0,
+          "corrected_p": 1
+        },
+        {
+          "item": "max_offsets",
+          "control": "shuffled",
+          "success_a": 4,
+          "success_b": 0,
+          "raw_p": 0.11319281811085091,
+          "corrected_p": 1
+        },
+        {
+          "item": "closures",
+          "control": "T01",
+          "success_a": 7,
+          "success_b": 7,
+          "raw_p": 1.0,
+          "corrected_p": 1
+        },
+        {
+          "item": "closures",
+          "control": "shuffled",
+          "success_a": 7,
+          "success_b": 0,
+          "raw_p": 0.010836343428730202,
+          "corrected_p": 0.910252848013337
+        },
+        {
+          "item": "noncommuting",
+          "control": "T01",
+          "success_a": 6,
+          "success_b": 6,
+          "raw_p": 1.0,
+          "corrected_p": 1
+        },
+        {
+          "item": "noncommuting",
+          "control": "shuffled",
+          "success_a": 6,
+          "success_b": 0,
+          "raw_p": 0.024173381494859682,
+          "corrected_p": 1
+        },
+        {
+          "item": "triangle_agreements",
+          "control": "T01",
+          "success_a": 5,
+          "success_b": 5,
+          "raw_p": 1.0,
+          "corrected_p": 1
+        },
+        {
+          "item": "triangle_agreements",
+          "control": "shuffled",
+          "success_a": 5,
+          "success_b": 0,
+          "raw_p": 0.05282331511839708,
+          "corrected_p": 1
+        }
+      ]
+    },
+    {
+      "id": "T_v16",
+      "pilot_pass": false,
+      "card": {
+        "n": 32,
+        "items": [
+          {
+            "item": "flatness",
+            "central95": [
+              89.82278481012658,
+              166.92307692307693
+            ],
+            "eye": 155.447,
+            "rank_le": 31,
+            "rank_ge": 1,
+            "raw_p": 0.12121212121212122,
+            "corrected_4laws_p": 0.48484848484848486,
+            "passes": true
+          },
+          {
+            "item": "b",
+            "central95": [
+              60.30821917808219,
+              110.33561643835617
+            ],
+            "eye": 110.904,
+            "rank_le": 32,
+            "rank_ge": 0,
+            "raw_p": 0.06060606060606061,
+            "corrected_4laws_p": 0.24242424242424243,
+            "passes": false
+          },
+          {
+            "item": "bc",
+            "central95": [
+              60.30821917808219,
+              107.4931506849315
+            ],
+            "eye": 92.269,
+            "rank_le": 23,
+            "rank_ge": 9,
+            "raw_p": 0.6060606060606061,
+            "corrected_4laws_p": 1,
+            "passes": true
+          },
+          {
+            "item": "T_b",
+            "central95": [
+              6676.905420991926,
+              7352.010380622837
+            ],
+            "eye": 7116.509,
+            "rank_le": 28,
+            "rank_ge": 4,
+            "raw_p": 0.30303030303030304,
+            "corrected_4laws_p": 1,
+            "passes": true
+          },
+          {
+            "item": "T_bc",
+            "central95": [
+              6672.099143206854,
+              7352.010380622837
+            ],
+            "eye": 6863.093,
+            "rank_le": 10,
+            "rank_ge": 22,
+            "raw_p": 0.6666666666666666,
+            "corrected_4laws_p": 1,
+            "passes": true
+          },
+          {
+            "item": "EW_b",
+            "central95": [
+              -0.19293243366453117,
+              0.21995038849549042
+            ],
+            "eye": 0.088,
+            "rank_le": 24,
+            "rank_ge": 8,
+            "raw_p": 0.5454545454545454,
+            "corrected_4laws_p": 1,
+            "passes": true
+          },
+          {
+            "item": "doubles",
+            "total": 0,
+            "passes": true
+          },
+          {
+            "item": "passages",
+            "hits": 0,
+            "unknown": 0,
+            "n": 32,
+            "eye": 18,
+            "passes": false,
+            "possible_pass": false
+          },
+          {
+            "item": "extras",
+            "hits": 0,
+            "unknown": 0,
+            "n": 32,
+            "eye": 13,
+            "passes": false,
+            "possible_pass": false
+          },
+          {
+            "item": "max_offsets",
+            "hits": 0,
+            "unknown": 0,
+            "n": 32,
+            "eye": 4,
+            "passes": false,
+            "possible_pass": false
+          },
+          {
+            "item": "closures",
+            "hits": 0,
+            "unknown": 0,
+            "n": 32,
+            "eye": 69,
+            "passes": false,
+            "possible_pass": false
+          },
+          {
+            "item": "noncommuting",
+            "hits": 0,
+            "unknown": 0,
+            "n": 32,
+            "eye": 119,
+            "passes": false,
+            "possible_pass": false
+          },
+          {
+            "item": "triangle_agreements",
+            "hits": 0,
+            "unknown": 0,
+            "n": 32,
+            "eye": 25,
+            "passes": false,
+            "possible_pass": false
+          }
+        ],
+        "joint_hits": 0,
+        "joint_unknown": 0,
+        "roundtrips": 32,
+        "counter_caps": 0,
+        "languages": {
+          "en": 16,
+          "fi": 16
+        }
+      },
+      "tests": [
+        {
+          "item": "passages",
+          "control": "T01",
+          "success_a": 0,
+          "success_b": 7,
+          "raw_p": 0.010836343428730202,
+          "corrected_p": 0.910252848013337
+        },
+        {
+          "item": "passages",
+          "control": "shuffled",
+          "success_a": 0,
+          "success_b": 0,
+          "raw_p": 1.0,
+          "corrected_p": 1
+        },
+        {
+          "item": "extras",
+          "control": "T01",
+          "success_a": 0,
+          "success_b": 10,
+          "raw_p": 0.0008517973303513145,
+          "corrected_p": 0.07155097574951041
+        },
+        {
+          "item": "extras",
+          "control": "shuffled",
+          "success_a": 0,
+          "success_b": 0,
+          "raw_p": 1.0,
+          "corrected_p": 1
+        },
+        {
+          "item": "max_offsets",
+          "control": "T01",
+          "success_a": 0,
+          "success_b": 4,
+          "raw_p": 0.11319281811085091,
+          "corrected_p": 1
+        },
+        {
+          "item": "max_offsets",
+          "control": "shuffled",
+          "success_a": 0,
+          "success_b": 0,
+          "raw_p": 1.0,
+          "corrected_p": 1
+        },
+        {
+          "item": "closures",
+          "control": "T01",
+          "success_a": 0,
+          "success_b": 7,
+          "raw_p": 0.010836343428730202,
+          "corrected_p": 0.910252848013337
+        },
+        {
+          "item": "closures",
+          "control": "shuffled",
+          "success_a": 0,
+          "success_b": 0,
+          "raw_p": 1.0,
+          "corrected_p": 1
+        },
+        {
+          "item": "noncommuting",
+          "control": "T01",
+          "success_a": 0,
+          "success_b": 6,
+          "raw_p": 0.024173381494859682,
+          "corrected_p": 1
+        },
+        {
+          "item": "noncommuting",
+          "control": "shuffled",
+          "success_a": 0,
+          "success_b": 0,
+          "raw_p": 1.0,
+          "corrected_p": 1
+        },
+        {
+          "item": "triangle_agreements",
+          "control": "T01",
+          "success_a": 0,
+          "success_b": 5,
+          "raw_p": 0.05282331511839708,
+          "corrected_p": 1
+        },
+        {
+          "item": "triangle_agreements",
+          "control": "shuffled",
+          "success_a": 0,
+          "success_b": 0,
+          "raw_p": 1.0,
+          "corrected_p": 1
+        }
+      ]
+    },
+    {
+      "id": "T_no_steal",
+      "pilot_pass": false,
+      "card": {
+        "n": 32,
+        "items": [
+          {
+            "item": "flatness",
+            "central95": [
+              85.94352482960078,
+              159.3261927945472
+            ],
+            "eye": 155.447,
+            "rank_le": 31,
+            "rank_ge": 1,
+            "raw_p": 0.12121212121212122,
+            "corrected_4laws_p": 0.48484848484848486,
+            "passes": true
+          },
+          {
+            "item": "b",
+            "central95": [
+              53.10730593607306,
+              107.30365296803653
+            ],
+            "eye": 110.904,
+            "rank_le": 32,
+            "rank_ge": 0,
+            "raw_p": 0.06060606060606061,
+            "corrected_4laws_p": 0.24242424242424243,
+            "passes": false
+          },
+          {
+            "item": "bc",
+            "central95": [
+              53.748051948051945,
+              107.74816983894583
+            ],
+            "eye": 92.269,
+            "rank_le": 25,
+            "rank_ge": 7,
+            "raw_p": 0.48484848484848486,
+            "corrected_4laws_p": 1,
+            "passes": true
+          },
+          {
+            "item": "T_b",
+            "central95": [
+              6551.304498269897,
+              7744.513264129181
+            ],
+            "eye": 7116.509,
+            "rank_le": 21,
+            "rank_ge": 11,
+            "raw_p": 0.7272727272727273,
+            "corrected_4laws_p": 1,
+            "passes": true
+          },
+          {
+            "item": "T_bc",
+            "central95": [
+              6560.7137614678895,
+              7383.410611303345
+            ],
+            "eye": 6863.093,
+            "rank_le": 18,
+            "rank_ge": 14,
+            "raw_p": 0.9090909090909091,
+            "corrected_4laws_p": 1,
+            "passes": true
+          },
+          {
+            "item": "EW_b",
+            "central95": [
+              -0.15430182023960679,
+              0.2375736588449397
+            ],
+            "eye": 0.088,
+            "rank_le": 21,
+            "rank_ge": 11,
+            "raw_p": 0.7272727272727273,
+            "corrected_4laws_p": 1,
+            "passes": true
+          },
+          {
+            "item": "doubles",
+            "total": 0,
+            "passes": true
+          },
+          {
+            "item": "passages",
+            "hits": 8,
+            "unknown": 0,
+            "n": 32,
+            "eye": 18,
+            "passes": true,
+            "possible_pass": true
+          },
+          {
+            "item": "extras",
+            "hits": 10,
+            "unknown": 0,
+            "n": 32,
+            "eye": 13,
+            "passes": true,
+            "possible_pass": true
+          },
+          {
+            "item": "max_offsets",
+            "hits": 4,
+            "unknown": 0,
+            "n": 32,
+            "eye": 4,
+            "passes": true,
+            "possible_pass": true
+          },
+          {
+            "item": "closures",
+            "hits": 8,
+            "unknown": 0,
+            "n": 32,
+            "eye": 69,
+            "passes": true,
+            "possible_pass": true
+          },
+          {
+            "item": "noncommuting",
+            "hits": 6,
+            "unknown": 0,
+            "n": 32,
+            "eye": 119,
+            "passes": true,
+            "possible_pass": true
+          },
+          {
+            "item": "triangle_agreements",
+            "hits": 5,
+            "unknown": 0,
+            "n": 32,
+            "eye": 25,
+            "passes": true,
+            "possible_pass": true
+          }
+        ],
+        "joint_hits": 3,
+        "joint_unknown": 0,
+        "roundtrips": 32,
+        "counter_caps": 0,
+        "languages": {
+          "en": 16,
+          "fi": 16
+        }
+      },
+      "tests": [
+        {
+          "item": "passages",
+          "control": "T01",
+          "success_a": 8,
+          "success_b": 7,
+          "raw_p": 1.0,
+          "corrected_p": 1
+        },
+        {
+          "item": "passages",
+          "control": "shuffled",
+          "success_a": 8,
+          "success_b": 0,
+          "raw_p": 0.004752782205583423,
+          "corrected_p": 0.39923370526900753
+        },
+        {
+          "item": "extras",
+          "control": "T01",
+          "success_a": 10,
+          "success_b": 10,
+          "raw_p": 1.0,
+          "corrected_p": 1
+        },
+        {
+          "item": "extras",
+          "control": "shuffled",
+          "success_a": 10,
+          "success_b": 0,
+          "raw_p": 0.0008517973303513145,
+          "corrected_p": 0.07155097574951041
+        },
+        {
+          "item": "max_offsets",
+          "control": "T01",
+          "success_a": 4,
+          "success_b": 4,
+          "raw_p": 1.0,
+          "corrected_p": 1
+        },
+        {
+          "item": "max_offsets",
+          "control": "shuffled",
+          "success_a": 4,
+          "success_b": 0,
+          "raw_p": 0.11319281811085091,
+          "corrected_p": 1
+        },
+        {
+          "item": "closures",
+          "control": "T01",
+          "success_a": 8,
+          "success_b": 7,
+          "raw_p": 1.0,
+          "corrected_p": 1
+        },
+        {
+          "item": "closures",
+          "control": "shuffled",
+          "success_a": 8,
+          "success_b": 0,
+          "raw_p": 0.004752782205583423,
+          "corrected_p": 0.39923370526900753
+        },
+        {
+          "item": "noncommuting",
+          "control": "T01",
+          "success_a": 6,
+          "success_b": 6,
+          "raw_p": 1.0,
+          "corrected_p": 1
+        },
+        {
+          "item": "noncommuting",
+          "control": "shuffled",
+          "success_a": 6,
+          "success_b": 0,
+          "raw_p": 0.024173381494859682,
+          "corrected_p": 1
+        },
+        {
+          "item": "triangle_agreements",
+          "control": "T01",
+          "success_a": 5,
+          "success_b": 5,
+          "raw_p": 1.0,
+          "corrected_p": 1
+        },
+        {
+          "item": "triangle_agreements",
+          "control": "shuffled",
+          "success_a": 5,
+          "success_b": 0,
+          "raw_p": 0.05282331511839708,
+          "corrected_p": 1
+        }
+      ]
+    },
+    {
+      "id": "T_no_amp",
+      "pilot_pass": true,
+      "card": {
+        "n": 32,
+        "items": [
+          {
+            "item": "flatness",
+            "central95": [
+              92.0856864654333,
+              143.32424537487827
+            ],
+            "eye": 155.447,
+            "rank_le": 32,
+            "rank_ge": 0,
+            "raw_p": 0.06060606060606061,
+            "corrected_4laws_p": 0.24242424242424243,
+            "passes": false
+          },
+          {
+            "item": "b",
+            "central95": [
+              60.87671232876713,
+              96.88127853881278
+            ],
+            "eye": 110.904,
+            "rank_le": 32,
+            "rank_ge": 0,
+            "raw_p": 0.06060606060606061,
+            "corrected_4laws_p": 0.24242424242424243,
+            "passes": false
+          },
+          {
+            "item": "bc",
+            "central95": [
+              57.422680412371136,
+              95.44660194174757
+            ],
+            "eye": 92.269,
+            "rank_le": 29,
+            "rank_ge": 3,
+            "raw_p": 0.24242424242424243,
+            "corrected_4laws_p": 0.9696969696969697,
+            "passes": true
+          },
+          {
+            "item": "T_b",
+            "central95": [
+              6676.905420991926,
+              8027.115340253748
+            ],
+            "eye": 7116.509,
+            "rank_le": 19,
+            "rank_ge": 13,
+            "raw_p": 0.8484848484848485,
+            "corrected_4laws_p": 1,
+            "passes": true
+          },
+          {
+            "item": "T_bc",
+            "central95": [
+              6676.905420991926,
+              7571.790697674419
+            ],
+            "eye": 6863.093,
+            "rank_le": 15,
+            "rank_ge": 17,
+            "raw_p": 0.9696969696969697,
+            "corrected_4laws_p": 1,
+            "passes": true
+          },
+          {
+            "item": "EW_b",
+            "central95": [
+              -0.2477165877489318,
+              0.1923545625392558
+            ],
+            "eye": 0.088,
+            "rank_le": 22,
+            "rank_ge": 10,
+            "raw_p": 0.6666666666666666,
+            "corrected_4laws_p": 1,
+            "passes": true
+          },
+          {
+            "item": "doubles",
+            "total": 0,
+            "passes": true
+          },
+          {
+            "item": "passages",
+            "hits": 8,
+            "unknown": 0,
+            "n": 32,
+            "eye": 18,
+            "passes": true,
+            "possible_pass": true
+          },
+          {
+            "item": "extras",
+            "hits": 12,
+            "unknown": 0,
+            "n": 32,
+            "eye": 13,
+            "passes": true,
+            "possible_pass": true
+          },
+          {
+            "item": "max_offsets",
+            "hits": 4,
+            "unknown": 0,
+            "n": 32,
+            "eye": 4,
+            "passes": true,
+            "possible_pass": true
+          },
+          {
+            "item": "closures",
+            "hits": 10,
+            "unknown": 0,
+            "n": 32,
+            "eye": 69,
+            "passes": true,
+            "possible_pass": true
+          },
+          {
+            "item": "noncommuting",
+            "hits": 4,
+            "unknown": 0,
+            "n": 32,
+            "eye": 119,
+            "passes": true,
+            "possible_pass": true
+          },
+          {
+            "item": "triangle_agreements",
+            "hits": 6,
+            "unknown": 0,
+            "n": 32,
+            "eye": 25,
+            "passes": true,
+            "possible_pass": true
+          }
+        ],
+        "joint_hits": 2,
+        "joint_unknown": 0,
+        "roundtrips": 32,
+        "counter_caps": 0,
+        "languages": {
+          "en": 16,
+          "fi": 16
+        }
+      },
+      "tests": [
+        {
+          "item": "passages",
+          "control": "T01",
+          "success_a": 8,
+          "success_b": 7,
+          "raw_p": 1.0,
+          "corrected_p": 1
+        },
+        {
+          "item": "passages",
+          "control": "shuffled",
+          "success_a": 8,
+          "success_b": 0,
+          "raw_p": 0.004752782205583423,
+          "corrected_p": 0.39923370526900753
+        },
+        {
+          "item": "extras",
+          "control": "T01",
+          "success_a": 12,
+          "success_b": 10,
+          "raw_p": 0.792808399497203,
+          "corrected_p": 1
+        },
+        {
+          "item": "extras",
+          "control": "shuffled",
+          "success_a": 12,
+          "success_b": 0,
+          "raw_p": 0.0001375018751300864,
+          "corrected_p": 0.011550157510927257
+        },
+        {
+          "item": "max_offsets",
+          "control": "T01",
+          "success_a": 4,
+          "success_b": 4,
+          "raw_p": 1.0,
+          "corrected_p": 1
+        },
+        {
+          "item": "max_offsets",
+          "control": "shuffled",
+          "success_a": 4,
+          "success_b": 0,
+          "raw_p": 0.11319281811085091,
+          "corrected_p": 1
+        },
+        {
+          "item": "closures",
+          "control": "T01",
+          "success_a": 10,
+          "success_b": 7,
+          "raw_p": 0.572231300449338,
+          "corrected_p": 1
+        },
+        {
+          "item": "closures",
+          "control": "shuffled",
+          "success_a": 10,
+          "success_b": 0,
+          "raw_p": 0.0008517973303513145,
+          "corrected_p": 0.07155097574951041
+        },
+        {
+          "item": "noncommuting",
+          "control": "T01",
+          "success_a": 4,
+          "success_b": 6,
+          "raw_p": 0.7322807637953657,
+          "corrected_p": 1
+        },
+        {
+          "item": "noncommuting",
+          "control": "shuffled",
+          "success_a": 4,
+          "success_b": 0,
+          "raw_p": 0.11319281811085091,
+          "corrected_p": 1
+        },
+        {
+          "item": "triangle_agreements",
+          "control": "T01",
+          "success_a": 6,
+          "success_b": 5,
+          "raw_p": 1.0,
+          "corrected_p": 1
+        },
+        {
+          "item": "triangle_agreements",
+          "control": "shuffled",
+          "success_a": 6,
+          "success_b": 0,
+          "raw_p": 0.024173381494859682,
+          "corrected_p": 1
+        }
+      ]
+    },
+    {
+      "id": "T_no_space",
+      "pilot_pass": true,
+      "card": {
+        "n": 32,
+        "items": [
+          {
+            "item": "flatness",
+            "central95": [
+              86.2667964946446,
+              193.269717624148
+            ],
+            "eye": 155.447,
+            "rank_le": 30,
+            "rank_ge": 2,
+            "raw_p": 0.18181818181818182,
+            "corrected_4laws_p": 0.7272727272727273,
+            "passes": true
+          },
+          {
+            "item": "b",
+            "central95": [
+              56.897260273972606,
+              110.52511415525115
+            ],
+            "eye": 110.904,
+            "rank_le": 32,
+            "rank_ge": 0,
+            "raw_p": 0.06060606060606061,
+            "corrected_4laws_p": 0.24242424242424243,
+            "passes": false
+          },
+          {
+            "item": "bc",
+            "central95": [
+              56.897260273972606,
+              98.22913719943423
+            ],
+            "eye": 92.269,
+            "rank_le": 27,
+            "rank_ge": 5,
+            "raw_p": 0.36363636363636365,
+            "corrected_4laws_p": 1,
+            "passes": true
+          },
+          {
+            "item": "T_b",
+            "central95": [
+              6582.7047289504035,
+              7791.613610149942
+            ],
+            "eye": 7116.509,
+            "rank_le": 19,
+            "rank_ge": 13,
+            "raw_p": 0.8484848484848485,
+            "corrected_4laws_p": 1,
+            "passes": true
+          },
+          {
+            "item": "T_bc",
+            "central95": [
+              6562.259532595326,
+              7352.010380622837
+            ],
+            "eye": 6863.093,
+            "rank_le": 14,
+            "rank_ge": 18,
+            "raw_p": 0.9090909090909091,
+            "corrected_4laws_p": 1,
+            "passes": true
+          },
+          {
+            "item": "EW_b",
+            "central95": [
+              -0.24221966120092128,
+              0.22190424976365927
+            ],
+            "eye": 0.088,
+            "rank_le": 26,
+            "rank_ge": 6,
+            "raw_p": 0.42424242424242425,
+            "corrected_4laws_p": 1,
+            "passes": true
+          },
+          {
+            "item": "doubles",
+            "total": 0,
+            "passes": true
+          },
+          {
+            "item": "passages",
+            "hits": 11,
+            "unknown": 0,
+            "n": 32,
+            "eye": 18,
+            "passes": true,
+            "possible_pass": true
+          },
+          {
+            "item": "extras",
+            "hits": 14,
+            "unknown": 0,
+            "n": 32,
+            "eye": 13,
+            "passes": true,
+            "possible_pass": true
+          },
+          {
+            "item": "max_offsets",
+            "hits": 8,
+            "unknown": 0,
+            "n": 32,
+            "eye": 4,
+            "passes": true,
+            "possible_pass": true
+          },
+          {
+            "item": "closures",
+            "hits": 11,
+            "unknown": 0,
+            "n": 32,
+            "eye": 69,
+            "passes": true,
+            "possible_pass": true
+          },
+          {
+            "item": "noncommuting",
+            "hits": 7,
+            "unknown": 0,
+            "n": 32,
+            "eye": 119,
+            "passes": true,
+            "possible_pass": true
+          },
+          {
+            "item": "triangle_agreements",
+            "hits": 6,
+            "unknown": 0,
+            "n": 32,
+            "eye": 25,
+            "passes": true,
+            "possible_pass": true
+          }
+        ],
+        "joint_hits": 3,
+        "joint_unknown": 0,
+        "roundtrips": 32,
+        "counter_caps": 0,
+        "languages": {
+          "en": 16,
+          "fi": 16
+        }
+      },
+      "tests": [
+        {
+          "item": "passages",
+          "control": "T01",
+          "success_a": 11,
+          "success_b": 7,
+          "raw_p": 0.40476440530610014,
+          "corrected_p": 1
+        },
+        {
+          "item": "passages",
+          "control": "shuffled",
+          "success_a": 11,
+          "success_b": 0,
+          "raw_p": 0.0003470285419949799,
+          "corrected_p": 0.029150397527578312
+        },
+        {
+          "item": "extras",
+          "control": "T01",
+          "success_a": 14,
+          "success_b": 10,
+          "raw_p": 0.43896946073984755,
+          "corrected_p": 1
+        },
+        {
+          "item": "extras",
+          "control": "shuffled",
+          "success_a": 14,
+          "success_b": 0,
+          "raw_p": 1.9702380297674525e-05,
+          "corrected_p": 0.0016549999450046601
+        },
+        {
+          "item": "max_offsets",
+          "control": "T01",
+          "success_a": 8,
+          "success_b": 4,
+          "raw_p": 0.3371964462157505,
+          "corrected_p": 1
+        },
+        {
+          "item": "max_offsets",
+          "control": "shuffled",
+          "success_a": 8,
+          "success_b": 0,
+          "raw_p": 0.004752782205583423,
+          "corrected_p": 0.39923370526900753
+        },
+        {
+          "item": "closures",
+          "control": "T01",
+          "success_a": 11,
+          "success_b": 7,
+          "raw_p": 0.40476440530610014,
+          "corrected_p": 1
+        },
+        {
+          "item": "closures",
+          "control": "shuffled",
+          "success_a": 11,
+          "success_b": 0,
+          "raw_p": 0.0003470285419949799,
+          "corrected_p": 0.029150397527578312
+        },
+        {
+          "item": "noncommuting",
+          "control": "T01",
+          "success_a": 7,
+          "success_b": 6,
+          "raw_p": 1.0,
+          "corrected_p": 1
+        },
+        {
+          "item": "noncommuting",
+          "control": "shuffled",
+          "success_a": 7,
+          "success_b": 0,
+          "raw_p": 0.010836343428730202,
+          "corrected_p": 0.910252848013337
+        },
+        {
+          "item": "triangle_agreements",
+          "control": "T01",
+          "success_a": 6,
+          "success_b": 5,
+          "raw_p": 1.0,
+          "corrected_p": 1
+        },
+        {
+          "item": "triangle_agreements",
+          "control": "shuffled",
+          "success_a": 6,
+          "success_b": 0,
+          "raw_p": 0.024173381494859682,
+          "corrected_p": 1
+        }
+      ]
+    }
+  ],
+  "survivors": [
+    "T_v2",
+    "T_v4",
+    "T_no_amp",
+    "T_no_space"
+  ],
+  "shuffled": {
+    "n": 32,
+    "items": [
+      {
+        "item": "flatness",
+        "central95": [
+          77.86173320350535,
+          160.45764362220058
+        ],
+        "eye": 155.447,
+        "rank_le": 31,
+        "rank_ge": 1,
+        "raw_p": 0.12121212121212122,
+        "corrected_4laws_p": 0.48484848484848486,
+        "passes": true
+      },
+      {
+        "item": "b",
+        "central95": [
+          81.91095890410959,
+          145.39269406392694
+        ],
+        "eye": 110.904,
+        "rank_le": 12,
+        "rank_ge": 20,
+        "raw_p": 0.7878787878787878,
+        "corrected_4laws_p": 1,
+        "passes": true
+      },
+      {
+        "item": "bc",
+        "central95": [
+          81.91095890410959,
+          145.39269406392694
+        ],
+        "eye": 92.269,
+        "rank_le": 4,
+        "rank_ge": 28,
+        "raw_p": 0.30303030303030304,
+        "corrected_4laws_p": 1,
+        "passes": true
+      },
+      {
+        "item": "T_b",
+        "central95": [
+          6619.659649122807,
+          7031.327102803738
+        ],
+        "eye": 7116.509,
+        "rank_le": 32,
+        "rank_ge": 0,
+        "raw_p": 0.06060606060606061,
+        "corrected_4laws_p": 0.24242424242424243,
+        "passes": false
+      },
+      {
+        "item": "T_bc",
+        "central95": [
+          6619.659649122807,
+          7031.327102803738
+        ],
+        "eye": 6863.093,
+        "rank_le": 17,
+        "rank_ge": 15,
+        "raw_p": 0.9696969696969697,
+        "corrected_4laws_p": 1,
+        "passes": true
+      },
+      {
+        "item": "EW_b",
+        "central95": [
+          -0.062195074158542,
+          0.38832457195413056
+        ],
+        "eye": 0.088,
+        "rank_le": 3,
+        "rank_ge": 29,
+        "raw_p": 0.24242424242424243,
+        "corrected_4laws_p": 0.9696969696969697,
+        "passes": true
+      },
+      {
+        "item": "doubles",
+        "total": 375,
+        "passes": false
+      },
+      {
+        "item": "passages",
+        "hits": 0,
+        "unknown": 0,
+        "n": 32,
+        "eye": 18,
+        "passes": false,
+        "possible_pass": false
+      },
+      {
+        "item": "extras",
+        "hits": 0,
+        "unknown": 0,
+        "n": 32,
+        "eye": 13,
+        "passes": false,
+        "possible_pass": false
+      },
+      {
+        "item": "max_offsets",
+        "hits": 0,
+        "unknown": 0,
+        "n": 32,
+        "eye": 4,
+        "passes": false,
+        "possible_pass": false
+      },
+      {
+        "item": "closures",
+        "hits": 0,
+        "unknown": 0,
+        "n": 32,
+        "eye": 69,
+        "passes": false,
+        "possible_pass": false
+      },
+      {
+        "item": "noncommuting",
+        "hits": 0,
+        "unknown": 0,
+        "n": 32,
+        "eye": 119,
+        "passes": false,
+        "possible_pass": false
+      },
+      {
+        "item": "triangle_agreements",
+        "hits": 0,
+        "unknown": 0,
+        "n": 32,
+        "eye": 25,
+        "passes": false,
+        "possible_pass": false
+      }
+    ],
+    "joint_hits": 0,
+    "joint_unknown": 0,
+    "roundtrips": 0,
+    "counter_caps": 0,
+    "languages": {
+      "en": 16,
+      "fi": 16
+    }
+  }
+}

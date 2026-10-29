@@ -1,3 +1,31 @@
+On October 29, 2026, we tested why a music-based encoder preserves repeated artificial messages.
+A mathematical rule explains some repeated tails, but a small exact example proves that two starting states need never synchronize.
+Two and four voices kept the required patterns in the new small comparisons, while removing loudness or space behavior lost some of them.
+The larger comparison found all six patterns together in 10 tracker packets and 317–318 full-shuffle packets out of four hundred each.
+No readable Eye text appeared, and a weak power pilot prevented any new Eye measurement; the next task is to compare shorter-memory encoders across controlled copy lengths and spacing.
+
+## Tracker mechanism and paired confirmation — October 29, 2026
+
+Owner/orchestrator Tier1. [Report](T01_TRACKER_FOLLOWUP_20261029.md); [compact summary](../results/t01_tracker_followup_20261029/SUMMARY.json). No readable Eye text, fitting, gate credit or Tier2.
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier1 / T01-mechanism | Repeated inputs synchronize tracker states under a fixed relabelling. | Three tiny exhaustive sizes;5,455,872trajectories;independent periodic oracle;32full-size packets. | UNCLEAR:conditional rotation law passes8,716,800transitions;universal bound disproved by period56;975/996copied tails align. | Restricted reduced prior;only5/219whole detected maps cyclic;no Eye fit. |
+| 2026-10-29 / Tier1 / T01-T_v2 | Tracker ingredient retains the six structure thresholds. |32pilot;Bonferroni84;128fresh only if pilotpasses. | UNCLEAR:87/92/83/86/59/83/128;pilot PASS. | Source-conditional;nominal upper1171.074EN/1207.491FIbits;no necessity or recovered entropy claim. |
+| 2026-10-29 / Tier1 / T01-T_v4 | Tracker ingredient retains the six structure thresholds. |32pilot;Bonferroni84;128fresh only if pilotpasses. | UNCLEAR:62/72/58/64/41/58/128;pilot PASS. | Source-conditional;nominal upper1171.074EN/1207.491FIbits;no necessity or recovered entropy claim. |
+| 2026-10-29 / Tier1 / T01-T01 | Tracker ingredient retains the six structure thresholds. |32pilot;Bonferroni84;128fresh only if pilotpasses. | UNCLEAR:fresh main NOT_RUN after pilot;pilot STOP. | Source-conditional;nominal upper1171.074EN/1207.491FIbits;no necessity or recovered entropy claim. |
+| 2026-10-29 / Tier1 / T01-T_v16 | Tracker ingredient retains the six structure thresholds. |32pilot;Bonferroni84;128fresh only if pilotpasses. | UNCLEAR:fresh main NOT_RUN after pilot;pilot STOP. | Source-conditional;nominal upper1171.074EN/1207.491FIbits;no necessity or recovered entropy claim. |
+| 2026-10-29 / Tier1 / T01-T_no_steal | Tracker ingredient retains the six structure thresholds. |32pilot;Bonferroni84;128fresh only if pilotpasses. | UNCLEAR:fresh main NOT_RUN after pilot;pilot STOP. | Source-conditional;nominal upper1171.074EN/1207.491FIbits;no necessity or recovered entropy claim. |
+| 2026-10-29 / Tier1 / T01-T_no_amp | Tracker ingredient retains the six structure thresholds. |32pilot;Bonferroni84;128fresh only if pilotpasses. | UNCLEAR:27/37/13/29/11/14/128;pilot PASS. | Source-conditional;nominal upper1171.074EN/1207.491FIbits;no necessity or recovered entropy claim. |
+| 2026-10-29 / Tier1 / T01-T_no_space | Tracker ingredient retains the six structure thresholds. |32pilot;Bonferroni84;128fresh only if pilotpasses. | UNCLEAR:23/33/10/25/11/18/128;pilot PASS. | Source-conditional;nominal upper1171.074EN/1207.491FIbits;no necessity or recovered entropy claim. |
+| 2026-10-29 / Tier1 / T01-power | The planned400-plant comparison can distinguish tracker/full structure rates. |64eachT01/full/m8;exactFisherpower and100000pairedresamples. | NOTHING / PASS:fiveitems effectively100%power;paired99%lower.999934;oneclosureUNKNOWN. | Plug-in64-plant prior,not population guarantee. |
+| 2026-10-29 / Tier1 / T01-confirm | T01 is more likely than full XGAK to meet all6structure items jointly. |400eachT01/full/m8/G02;paired200EN/200FI;primaryone-sidedFisher. | NOTHING:joint 10/400 vs317–318/400;p≈1 forbothcompletions;scalarcorrectedfloor8/401. | Exact counter caps remain unknown;threshold-only finite certificates;all card items reported. |
+| 2026-10-29 / Tier1 / T01-feature | Washed-out passage maps share ring rotations more consistently than full decks. |Frozen8-positiontrim/common-arrow disagreement feature;64eachpilot;planned512references/law. | NOTHING / NOT_COMPUTED:packet power2.91227e-11;required.8;Eye reads=0. | Single-packetpowercannot be replaced bytwo-samplep;no recovery or SIGNAL. |
+
+NEXT: Compare the two-voice tracker and full XGAK across frozen copy-length and spacing doses on fresh paired synthetic packets.
+
+## Previous daily summary and ledger
+
 On October 29, 2026, we tested twelve ways to encode artificial messages against a fixed list of Eye patterns.
 Six methods were new in this repository, three failed the early checks, and nine matched only part of the list.
 All 1,920 encryption and decryption checks worked without consecutive identical symbols, but no method matched the whole list.

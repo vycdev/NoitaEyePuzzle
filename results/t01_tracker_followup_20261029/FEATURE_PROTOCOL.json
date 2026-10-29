@@ -1,0 +1,58 @@
+{
+  "frozen_utc": "2026-10-29T07:46:29.586843+00:00",
+  "feature": "Tail-map coincidence-triggered disagreements",
+  "definition": "Run unchanged iteration58 detector on c1 bodies. For each canonical passage discard its first8aligned positions, build its remaining partial bijection. For every unordered pair of these maps, if any common-domain label has the same nonidentity image in both, add the number of common-domain labels whose images disagree. Sum, with no normalization. Lower values predicted for T01.",
+  "motivation": "Conditional same-voice-state phase law gives powers of one common83cycle; shared arrow then forces equal power. First8positions removed because8ordinary notes overwrite the voices. Spaces and incidental isomorphs can defeat the condition, hence powered pilot required.",
+  "pins": [
+    {
+      "path": "scripts/t01_tracker_feature_20261029.py",
+      "sha256": "f75f348737742502338a371ae8901e8c8debac14fc6a60b710da311d7f342255",
+      "bytes": 932
+    },
+    {
+      "path": "scripts/isomorph_selection_matched_20261028.cjs",
+      "sha256": "0969e6ffd96efd6ca8d580a0024d2e4860d7b50f7678c1a313dcd7b2c64e5528",
+      "bytes": 3953
+    }
+  ],
+  "pilot": {
+    "n": 64,
+    "base": 34400000,
+    "laws": [
+      "T01",
+      "full",
+      "m8"
+    ],
+    "rule": "At least80% plug-in probability for an independent T01 packet to reject full via a two-sided inclusive add-one rank with Bonferroni3 at planned512reference packets. Exact binomial integration over reference draws from frozen64-plant empirical distributions. Reverse direction and two-sample separation reported descriptively. If less80%, no Eye read/value.",
+    "limitation": "Pilot estimated distributions supply plug-in power, not a population guarantee."
+  },
+  "reference": {
+    "n": 512,
+    "base": 34500000,
+    "laws": [
+      "T01",
+      "full",
+      "m8"
+    ],
+    "balance": "256EN/256FI; paired source trials; fresh disjoint from pilot",
+    "test": "inclusive add-one two-sided ranks versus each law, Bonferroni3 across laws; report all3; corrected floor6/513",
+    "corrected_floor": 0.011695906432748537
+  },
+  "target": {
+    "path": "data/derived/messages.json",
+    "names": [
+      "E1",
+      "W1",
+      "E2",
+      "W2",
+      "E3",
+      "W3",
+      "E4",
+      "W4",
+      "E5"
+    ],
+    "indexing": "drop c0, all c1bodies; one read after successful power gate and completed references",
+    "operations": "only detector and this single statistic; no scalar adapter/counter/fit/hash of raw Eye input; seal scalar immediately, no rerun"
+  },
+  "prior_exposure": "All9messages and fingerprint exposed historically; Stage1-4synthetic only this run. Existing map facts known. No fresh/unexposed target claim."
+}

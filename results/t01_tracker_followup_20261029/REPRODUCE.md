@@ -1,0 +1,13 @@
+# Reproduce in a new isolated checkout
+
+Use the delivered commit, Python3.12 at `/Users/vycdev/eyeloop/venv/bin/python`, NumPy/SciPy, Node and clang++17. No new package is required. The9public book paths/hashes are in SOURCE_AUDIT; point NOITA_DATA_ROOT to the read-only main checkout. Do not copy private fixtures or historical answers. Set numerical/UV/V8pools1 and TMPDIR/XDG_CACHE_HOME to this run's generated/tmp and generated/cache.
+
+Preserve the historical result files. In a new replica, archive its tracked result receipts before regenerating, create generated/{tmp,cache,build,logs}, and re-anchor CLOCK_BASE with the same absolute venv Python for UTC and monotonic. Charge the greater elapsed clock, three-hour cap. Initial original run used a conservative120-second initial charge.
+
+Run `python scripts/t01_tracker_followup_20261029.py freeze` and `freeze5`. Freeze the adapter pin and paired-power/certificate supplements from their committed definitions before the corresponding pilots. Compile `scripts/t01_tracker_tiny_20261029.cpp` with `clang++ -O3 -std=c++17` and repository-local TMPDIR, run to generated/tiny.jsonl; run `python scripts/t01_tracker_witness_20261029.py`. Generate mechanism_jobs from balanced(33900000,32), then run the single-threaded Node mechanism adapter. TINY_RESULTS expands normalized pair counts by N^2 and adds same-normalized-state phase pairs at onset0, as described in the receipt.
+
+Run driver commands `stage2`, `stage3`, `stage4` in order. Stage4 must remain NOT_RUN if Stage3fails. Run `python scripts/t01_tracker_certify_20261029.py` after a completed Stage4; preserve original cap receipts. Run `python scripts/t01_tracker_comparison_bounds_20261029.py` to propagate every unresolved Boolean outcome through the frozen tests. Then `stage5`; never call the Eye adapter or generate a target feature if its power gate fails. The original run's feature pilot failed; the guarded Eye adapter was not invoked.
+
+Trial bases and variants are frozen in PROTOCOL and FEATURE_PROTOCOL. balanced(base,n) interleaves n/2English and n/2Finnish trials from the pinned9-book cycle. Main rows and source/key hashes are in PACKET_STATISTICS.tsv; original full numeric ciphertexts/detected maps and exact regeneration jobs are ignored with hashes/sizes in GENERATED_MANIFEST. One compute child at a time after the optional independent tiny/pilot overlap; all helpers awaited. Do not rerun into historical files.
+
+For documentation regeneration on a replica use `python scripts/t01_tracker_closeout_20261029.py` once, followed by research-map build/tests and the staged artifact check. It prepends the daily ledger once; repeated execution would duplicate it.
