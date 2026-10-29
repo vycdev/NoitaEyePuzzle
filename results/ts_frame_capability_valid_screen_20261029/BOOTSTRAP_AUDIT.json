@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "resamples": 9999,
+  "strata": [
+    32,
+    32
+  ],
+  "checks": [
+    {
+      "h": 2,
+      "statistic": "S2",
+      "central95": [
+        8.40625,
+        13.0625
+      ],
+      "whole_trial_scalar_loop": true
+    },
+    {
+      "h": 3,
+      "statistic": "S2",
+      "central95": [
+        0.078125,
+        4.203906249999989
+      ],
+      "whole_trial_scalar_loop": true
+    },
+    {
+      "h": 6,
+      "statistic": "S2",
+      "central95": [
+        0.578125,
+        4.6875
+      ],
+      "whole_trial_scalar_loop": true
+    }
+  ],
+  "source": "independent scalar summation, ordering and linear-percentile interpolation; same declared NumPy random index stream",
+  "engineering_only": true
+}

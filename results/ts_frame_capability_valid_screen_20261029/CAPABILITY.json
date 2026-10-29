@@ -1,0 +1,39 @@
+{
+  "design": {
+    "declared_utc": "2026-10-29T16:55:49Z",
+    "n": 32,
+    "alternative": "D=5+5R, independent Rademacher, common across three arms; perfect structure and mechanics",
+    "null": "D=5R, independent Rademacher, common across three arms",
+    "effect_threshold": 3,
+    "sign_vectors": 9999,
+    "sign_seed": 205000001,
+    "simulation_seed": 205000003,
+    "replicates": 4096,
+    "rule": "inclusive two-sided add-one sign test; Holm across three arms, adjusted p<0.01; |mean|>=3; all six structures >=4; mechanics and zero doubles",
+    "acceptance": "power >=0.8 and familywise false advancement <=0.01; otherwise stop before fresh draws",
+    "purpose": "sensitivity to prespecified mean 5 SD 5, not power at the 3-return boundary"
+  },
+  "power_successes": 4046,
+  "power": 0.98779296875,
+  "power_95_exact_binomial_interval": [
+    0.9839378753351092,
+    0.9909265023332808
+  ],
+  "null_advances": 5,
+  "null_rate": 0.001220703125,
+  "null_95_exact_binomial_interval": [
+    0.00039647402462204937,
+    0.0028463956393403956
+  ],
+  "sign_only_successes": [
+    4054,
+    11
+  ],
+  "effect_only_exact_power_ceiling": 0.9899691964965314,
+  "exact_null_upper_bound_from_effect_filter": 0.0005350527353584766,
+  "zero_p": 1.0,
+  "constant_p": 0.0001,
+  "interpretation": "Common-arm perfect-structure sensitivity only. Exact null bound uses |mean|>=3 and applies regardless of fixed sign vectors; null is the declared +/-5 symmetric law.",
+  "utc": "2026-10-29T16:56:29.844539+00:00",
+  "pass": true
+}
