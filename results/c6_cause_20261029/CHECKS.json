@@ -1,0 +1,56 @@
+{
+  "verdict": "PASS",
+  "commands": {
+    "map_current": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/build_research_map.py",
+        "--check"
+      ],
+      "returncode": 0,
+      "stdout": "{\"status\": \"PASS\", \"output\": \"research-map.html\", \"nodes\": 229, \"routes\": 7, \"scoped_exclusions\": 67}"
+    },
+    "whitespace": {
+      "command": [
+        "git",
+        "diff",
+        "--cached",
+        "--check"
+      ],
+      "returncode": 0,
+      "stdout": ""
+    },
+    "staged_artifact_budget": {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-B",
+        "scripts/check_artifact_budget.py"
+      ],
+      "returncode": 0,
+      "stdout": "Staged results: 18 files; new 137,212 bytes; largest 30,405 bytes.\nPASS: artifact budget (metadata only; historical unchanged blobs not inspected)."
+    }
+  },
+  "research_map_build": {
+    "status": "PASS",
+    "nodes": 229,
+    "routes": 7,
+    "scoped_exclusions": 67
+  },
+  "research_map_tests": {
+    "command": "node tests/test_research_map.cjs",
+    "tests": 11,
+    "passed": 11,
+    "failed": 0,
+    "observed_utc": "2026-10-29T11:36:00+00:00"
+  },
+  "frozen_pins_unchanged": true,
+  "AGENTS_unchanged": true,
+  "pending_fragments_present": [],
+  "versions": {
+    "python": "3.12.15",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "node": "v24.21.0"
+  }
+}

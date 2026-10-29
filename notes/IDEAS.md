@@ -1,3 +1,47 @@
+On October 29, 2026, we tested why artificial messages can reinforce one another’s symbol counts after their shared beginnings.
+Both independent continuation text and independently reset card decks removed most of that reinforcement, and the same reading held for two shuffle strengths.
+The published Eye count measure fell outside all three saved references with stronger shuffling, even though its short-range return count fit them.
+All replay and decoding checks passed, no new calculation was made on the Eye messages, and no readable Eye text appeared.
+We incorporated the available lane handoffs, and the next useful test is to separate shared background text from deliberately inserted copies.
+
+## C6 cause and finite-m check — October 29, 2026
+
+Owner/orchestrator Tier1, step96/lane1. [Report](C6_CAUSE_20261029.md); [protocol](../results/c6_cause_20261029/PROTOCOL.json). Synthetic-only ablations, published Eye C6/S2 constants only; no Eye read/hash/computation, fitted key, readable Eye text, SIGNAL, Tier2 or recovery credit.
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier1 / C6-oracles | Frozen C6 reproduces saved controls and both sources agree. | Authenticate complete step93/92 files;8 exact C6 checks;1024 full source/key/cipher replays. | NOTHING / PASS8/8 exact unrounded C6; step92 default equals step93; no extra m16 baseline needed. | Other clone read-only; no new Eye computation. |
+| 2026-10-29 / Tier1 / C6-m-reference | Finite-m references contain published Eye C6 and add information beyond S2. | Saved256 per m, inclusive7/250 and add-one two-sided ranks. | UNCLEAR / m16[-19.4132,28.5297],rank.0389105; m24[-18.4658,25.1187],.0155642; m32[-21.4977,25.8767],.0466926: C6 outside all3; S2 inside all3. | Spearman C6–S2 .002067/.098621/.007556; source-conditional, historical card verdict unchanged. |
+| 2026-10-29 / Tier1 / C6-pilot | Ablations have enough power to distinguish lower C6. |64 m8/arm,32EN32FI,one-sided MW Holm3; fixed full64 positive control. | NOTHING / PASS: Holm A1=1.98331e-8,A2=2.06363e-9,A3=2.78093e-11; full p4.72987e-9. | Binding gate, no relaxed threshold or outcome-selected replacement. |
+| 2026-10-29 / Tier1 / C6-m8-cause | Shared text and carried deck state cause the synthetic covariance excess. | Fresh192/arm; collapse≥half13.6438 baseline/full gap plus Holm p<.01. | UNCLEAR / BOTH: A0/A1/A2/A3 medians12.7066/-.368721/-1.60046/-1.41096; A2/A3 Holm3.54750e-21/1.12154e-20. | Wrapper-conditional mechanism; A2 changes continuation plus copies; A3 disrupts label alignment. A1 descriptive only,120/192 S2 missing. |
+| 2026-10-29 / Tier1 / C6-m16-cause | m16 shows the same descriptive causal reading. | Saved256 A0 versus fresh128 A2/128 A3,halfEN/FI. | UNCLEAR / BOTH agrees: C6 medians2.379/-2.07420/-.842466; Holm.00104921/.00213751; S2 medians102/48/47,66 inside all3. | Unpaired historical A0,descriptive; Eye C6 outside all3. |
+| 2026-10-29 / Tier1 / C6-validation | Recorded keys/reset decks and statistics reproduce exactly. |1280 fresh supplied-key packets,1024 saved replays,20 NumPy checks,16 complete byte replays; independent Python physical audit of all fresh. | NOTHING / PASS1,314,560 fresh chars,zero doubles; max1.29674e-13;500084 replay bytes exact;478 proposals/384 reset packets,max4. | A1 ciphertext-tree exception only; conditional structural reset rejection frozen. |
+
+NEXT: Separate shared continuation text from inserted-copy effects on C6 using fresh m8/m16 ablations.
+
+## Integrated lane handoffs for step96
+
+# Step94 pending Tier1 rows
+
+The fresh comparison leaves the uniform fitting band empty because m12 misses the return count and m16 and m20 fail the b item; both frequency-dependent variants fit, but neither meets the declared rule for beating m16. The nine-book synthetic study produces no readable Eye plaintext, fitted key, new Eye statistic or recovery-gate credit.
+
+| Tier | Hypothesis / expected observation | Test | Result / numerical evidence |
+| --- | --- | --- | --- |
+| 1 | m12/m20 return contrast is resolvable | Binding64/law pilot,32EN/32FI | PASS: MW(m12>m20) p=1.99212261545e-18;8 byte-exact historical packets,4 wrapper keys. |
+| 1 | m12 jointly fits card-v2 and S2 |256 fresh,128EN/128FI,9books,paired source | NOTHING under frozen joint rule; card failures none; joint 177/256; S2 152 [87–226]; b tail 15/256 (5.859%; CP95 3.316–9.48%); corner 0/256 (0%; CP95 0–1.431%). |
+| 1 | m16 jointly fits card-v2 and S2 |256 fresh,128EN/128FI,9books,paired source | NOTHING under frozen joint rule; card failures b; joint 178/256; S2 103 [50–180]; b tail 6/256 (2.344%; CP95 0.8649–5.031%); corner 0/256 (0%; CP95 0–1.431%). |
+| 1 | m20 jointly fits card-v2 and S2 |256 fresh,128EN/128FI,9books,paired source | NOTHING under frozen joint rule; card failures b; joint 194/256; S2 81 [37–141]; b tail 3/256 (1.172%; CP95 0.2423–3.386%); corner 1/256 (0.3906%; CP95 0.009889–2.157%). |
+| 1 | N1 jointly fits card-v2 and S2 |256 fresh,128EN/128FI,9books,paired source | FITS; card failures none; joint 192/256; S2 96 [43–182]; b tail 10/256 (3.906%; CP95 1.889–7.066%); corner 4/256 (1.562%; CP95 0.4273–3.952%). |
+| 1 | N2 jointly fits card-v2 and S2 |256 fresh,128EN/128FI,9books,paired source | FITS; card failures none; joint 181/256; S2 126 [60–223]; b tail 9/256 (3.516%; CP95 1.62–6.569%); corner 0/256 (0%; CP95 0–1.431%). |
+| 1 | m16 fit robust to language/book mix | EN/FI and9leave-one-book-out descriptive splits | Flips: leave_book_1342, leave_book_13920, leave_book_7000, leave_book_45046; no independent-book claim. |
+
+Report: notes/FINITE_M_REFINE_20261029.md; receipts: results/finite_m_refine_20261029/. No cipher SIGNAL or Tier2 promotion; all historical results preserved.
+
+NEXT: Compare m16, N1 and N2 with full card-v2 and S2 under the unchanged no-copy source, using fresh paired synthetic packets.
+
+
+## Previous daily summary and ledger
+
 On October 29, 2026, we split the uneven symbol counts after the shared beginnings into six measures and tested them on artificial messages.
 Two measures passed the pilot, but only the agreement of symbol imbalances across different messages distinguished the Eye from full scrambling in the final comparison.
 The Eye fit the slowly scrambled examples on that measure, while the early-versus-late difference fit all three tested encoders.
