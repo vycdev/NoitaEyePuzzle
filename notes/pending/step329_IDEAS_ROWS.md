@@ -2,6 +2,6 @@
 
 | Tier | Item | Result | Evidence / limits |
 |---|---|---|---|
-| 1 | Independent CG8 finite-key transfer development | INCOMPLETE | New integer transfer computes mask masses 1, 1, 23152974019/68719476736 and corresponding 13-run masses 1, 1, 68703187/134217728; exposed reference, not blind confirmation. End-to-end rehearsal and fixed-cohort audit not performed. |
+| 1 | CG8 independent fixed-cohort and finite-key audit | DISCREPANCY, guard counter semantics | Exact mask masses 1, 1, 23152974019/68719476736; all screen counts/intervals, ciphertexts, nulls and eight physical witnesses agree. All 144 CG8 guard traces differ because bank activations (8,360) and selected emissions changed (378) were counted differently. Full-size guard is not universally inactive. [Report](../CG8_INDEPENDENT_REDTEAM_20261029.md). |
 
-A separate tiny calculation reproduces the previously exposed exact fractions, with a small exhaustive oracle and an inverse-location check. The full physical packet and matched-null replication remains unverified because the required rehearsal and pilot were not completed.
+The fixed 16-group reconstruction and clean replay agree with the prior screen on its measurements, and the eight long runs used decks that had never become unequal. An independent guard audit found a trace-definition discrepancy and active full-size guard banks, while the exact toy fractions agree; this is not a new population test or Eye recovery.

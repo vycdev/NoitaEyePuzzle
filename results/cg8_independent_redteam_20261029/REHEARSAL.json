@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "fixtures": [
+    "serialized exact 13 and 17",
+    "broken 49-mask",
+    "d=0",
+    "d=24",
+    "no divergence",
+    "unequal lengths",
+    "whole suffix beyond lag 64",
+    "equal and unequal deck plus cancellation: test_toy329.py"
+  ],
+  "rejections": [
+    "missing",
+    "duplicate",
+    "truncated",
+    "semantic mutation after recomputed SHA-256"
+  ],
+  "mutation_sha256": "a93226a2a56eea875b15a899a14d9d6dcdd7b4682a55d28b8addec932744c4ea",
+  "pilot_replay_byte_identical": true,
+  "pilot_report_byte_identical": true,
+  "report_all_six_arms_and_ten_items": true,
+  "initial_report_python_vs_json_key_failure": "Preserved in DEVELOPMENT_FAILURES; Python integer keys were compared to JSON string keys. Compare serialized reports."
+}
