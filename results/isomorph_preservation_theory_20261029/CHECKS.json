@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "main_code_and_theory_pins_unchanged": true,
+  "structure_predictions": "9/9 saved informed comparisons",
+  "conditional_lengths": "8166/8166 exact; zero-character tolerance",
+  "independent_reencoding_characters": 295776,
+  "canonical_detector_hits": 4445,
+  "original_packet_manifest_matches": 6,
+  "fold": "19 new handoffs /30 rows;11 already integrated;30 pending deleted; idempotent replay PASS",
+  "daily_summary_sentences": 5,
+  "added_local_markdown_links": "PASS",
+  "research_map": {
+    "command": "python scripts/build_research_map.py",
+    "status": "PASS",
+    "nodes": 229,
+    "routes": 7,
+    "scoped_exclusions": 67
+  },
+  "map_tests": {
+    "command": "node tests/test_research_map.cjs (single-threaded options)",
+    "passed": 11,
+    "failed": 0
+  },
+  "artifact_budget": {
+    "command": "python scripts/check_artifact_budget.py",
+    "status": "PASS; staged check repeated before commit"
+  },
+  "git_diff_check": "PASS",
+  "AGENTS_unchanged": true,
+  "scope": "No Eye inputs/fitting, new random plants, external posts, settings changes or other-process intervention. Supplied saved synthetic keys only.",
+  "priority": "Sandbox denied below-normal setpriority; continued with one serial worker.",
+  "readable_Eye_text": false
+}

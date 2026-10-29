@@ -1,4 +1,0 @@
-|2026-10-29 /14 /173a|Independent QM8 fixed-law rebuild and replay|Saved 8 original+8 control QM8, 4 Q4+4 TB3 anchors; separate mixer/FIFO/scatter, independent lag/card checks|PASS saved precheck; source adapter failure corrected before freeze, capability TB3/O3 p=.00007/.00048/.00001/.00001|[report](../QM8_INDEPENDENT_V5_REDTEAM_20261029.md)|
-|2026-10-29 /14 /173b|Frozen QM8 pilot under step155 definitions|32 paired fresh cases, balanced languages; structure>=4 each and S2 central95 contains66 required|TOO WEAK: mechanics and structure pass; S2 33 [9,63] excludes66; original 28/23/3/2, controls 26/24/2/0; main NOT RUN|[decision](../../results/qm8_independent_v5_redteam_20261029/PILOT_DECISION.json)|
-
-The independent rebuild reproduced the saved synthetic packets and passed the mechanical checks, but the fresh pilot's S2 interval did not reach 66. The predeclared stop prevented a 256-pair confirmation, so no new main-cohort v4 or v5 reading was made.

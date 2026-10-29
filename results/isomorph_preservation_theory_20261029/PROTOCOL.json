@@ -1,0 +1,14 @@
+{
+  "capability": "Deterministic small invariant/failing machines, exhaustive equality-kernel checks; no stochastic draws",
+  "code_sha256": "fb36a7266797fa2ba3b777b205490363263b3d4520d74c626389135b7d5cbf85",
+  "lengths": "All maximal exactly equal supplied-plaintext runs of length>=24, after each body longest-prefix cut. All body pairs and offsets. Compare from start and after declared burn-in. End-of-run right censoring retained.",
+  "mechanisms": 9,
+  "packets": 288,
+  "prediction_method": "Independent label-to-site forward machine using saved keys and plaintext; partial-injection live-state automaton. Store prediction before measuring stored ciphertext.",
+  "predictions": "Four fixed/right-action or synchronized-frame laws retain structure; five moving-bank/restoration laws lose at least one structure floor. This is a prior-conditional prediction, not necessity for floors.",
+  "scope": "Saved synthetic data only; retrospective mechanism selection, no held-out population accuracy claim",
+  "selector": "First16 EN and first16 FI by trial in each named original cohort; no replacements",
+  "structure": "Unchanged step172 counter on saved canonical detector hits; cohort floor ceil(.1n)=4 per item; closure UNKNOWN earns no hit.",
+  "theory_sha256": "c4eb4a59959bd27a72df55bae8549cb295c15a4340d2305a5d39f215475e426d",
+  "tolerance": "Zero characters for exact conditional predictions; no fitted parameter tolerance. Independent no-double approximation is diagnostic; report errors without accepting it as a universal rate."
+}

@@ -1,5 +1,0 @@
-The saved full-size TC confirmation keys all reach every coordinate from their readers, so this particular all-word inaccessible-action mechanism yields no nontrivial bound in the 512-key census. A continuation completed the rehearsal and exactly replayed all 512 records; the original pre-census sequencing limitation remains, so the result is descriptive rather than a prospective blind validation.
-
-| Date / tier / idea | Hypothesis | Scoped test | Result | Limits |
-|---|---|---|---|---|
-| 2026-10-29 / Tier 1 / 174 reachability | Full-size TC reader banks leave action regions unreachable for all words. | Authenticate 256 step121 TB3 and 256 step141 TB3 confirmation keys; BFS/orbit closure and physical replays. | Descriptive NOTHING: 512/512 reach 83/83, 0 inaccessible action cells; unrestricted fixed-R completion benchmark 1. | Rehearsal and independent-verifier seal followed the initial census; finite observed paths and other equivalences remain open. No Eye data or gate credit. [Report](../TC_READER_REACHABILITY_CENSUS_20261029.md). |

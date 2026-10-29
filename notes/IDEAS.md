@@ -1,3 +1,304 @@
+On October 29, 2026, we proved when copied artificial text keeps the same pattern of repeated output symbols.
+Checks on nine saved mechanisms matched all nine structure predictions and 8,166 passage lengths exactly.
+TS4 needed four shared letters to settle, while the simpler random-bank calculation explained four short-survival mechanisms.
+We folded 19 new finished handoffs containing 30 research rows, removed 30 accounted-for pending files, and recorded three explicit interpretation corrections.
+No readable Eye plaintext was sought or found, and the next useful task is to test the exact symmetry condition on saved non-deck route and context traces.
+
+## Isomorph preservation theory and lane1 fold — October 29, 2026
+
+Owner/orchestrator step198/lane1; synthetic Tier1, saved packets only. [Report](ISOMORPH_PRESERVATION_THEORY_20261029.md), [saved validation](../results/isomorph_preservation_theory_20261029/VALIDATION.json), [classification](../results/isomorph_preservation_theory_20261029/CLASSIFICATION.md), [fold receipt](../results/isomorph_preservation_theory_20261029/LEDGER_FOLD.json). No Eye read/hash/fit, new source/key draws, readable Eye plaintext, cipher SIGNAL, Tier2 promotion or recovery-gate credit.
+
+Owner corrections applied without rewriting historical notes or sealed receipts:
+
+- **158:** the “EMPTY implies family-wide exclusion” branch is withdrawn. The reduced inverse model also misses the known TC+BE(3) control; its empty region excludes no physical cipher family.
+- **175:** the published count 1 is the historical **CORNER+E8** predicate, omitting C6. **Current onset (TRIPLE+E8) is 0/256**; onset+D66 is 0. Preparation remains descriptive/incomplete.
+- **156/171:** their F values and bin-index slope are **156's rate-based diagnostics**, not 155's count fractions and bin-midpoint slope. They must not be treated as 155 marginal containments or packet-v5 evidence.
+
+| Date / tier / ID | Hypothesis / expected observation | Test | Result / numerical line | Limits |
+| --- | --- | --- | --- | --- |
+|2026-10-29 / Tier1 / IP198-theory|A fixed output relabelling survives exactly when the paired continuation states remain output-compatible.|Equality-kernel theorem, greatest fixed-sigma bisimulation, label-action commuting proof, no-double killed-chain recurrence.|NOTHING / conditional theory established; 7,380 kernel pairs,511 fixed-action words,15 exhaustive no-double recurrence checks; planted failure at symbol3.|Preservation alone implies none of the six frequency floors; face/clock dependence is not a universal refutation.|
+|2026-10-29 / Tier1 / IP198-saved|Fixed actions or synchronized frames retain copied passages; unrelated moving banks shorten them.|32 balanced saved originals per9 mechanisms; independent forward state machine, sealed length predictions, separate equality-kernel measurement and canonical detector.|NOTHING / informed validation PASS:9/9 cohort predictions,8,166 lengths with0-character error,295,776 characters and4,445 detector hits replayed; TS4 all998 suffixes survive after4letters.|Retrospective selected saved cohorts, dependent copies, supplied synthetic keys; no blind population accuracy or recovery claim.|
+|2026-10-29 / Tier1 / IP198-classification|The historical failures have distinct transition, frame, source or graph causes.|Classify documented screens/re-screens100–192; retain stops and unexecuted variants.|UNCLEAR for cipher identity; WH8 actually passes six floors, refrain retains TC but changes source, and four hash/rebuild means8.857–8.995 agree with independent-bank8.910 within.09character.|Non-TC equivariant machines and compatible sparse interruptions remain open; no new encoder built.|
+|2026-10-29 / Tier1 / IP198-fold|Finished handoffs can be integrated once and pending copies retired.|Fixed30-file snapshot, origin blob checks, exact SHA markers, three owner corrections, idempotent replay.|NOTHING / documentation PASS:19 new handoffs/30rows,11already integrated,30pending files removed;187and193+excluded.|Original notes/receipts and Git history preserved; no new AGENTS completed section.|
+
+### Finished lane handoffs in the fixed step198 snapshot
+
+<!-- step198-fold sha256:6d16e0c350ce36765a4ecf3b404073629f7bbd36757591dc00e5739b2164abac step:173 -->
+
+### Step 173 handoff
+
+|2026-10-29 /14 /173a|Independent QM8 fixed-law rebuild and replay|Saved 8 original+8 control QM8, 4 Q4+4 TB3 anchors; separate mixer/FIFO/scatter, independent lag/card checks|PASS saved precheck; source adapter failure corrected before freeze, capability TB3/O3 p=.00007/.00048/.00001/.00001|[report](QM8_INDEPENDENT_V5_REDTEAM_20261029.md)|
+|2026-10-29 /14 /173b|Frozen QM8 pilot under step155 definitions|32 paired fresh cases, balanced languages; structure>=4 each and S2 central95 contains66 required|TOO WEAK: mechanics and structure pass; S2 33 [9,63] excludes66; original 28/23/3/2, controls 26/24/2/0; main NOT RUN|[decision](../results/qm8_independent_v5_redteam_20261029/PILOT_DECISION.json)|
+
+The independent rebuild reproduced the saved synthetic packets and passed the mechanical checks, but the fresh pilot's S2 interval did not reach 66. The predeclared stop prevented a 256-pair confirmation, so no new main-cohort v4 or v5 reading was made.
+
+Source report: [QM8_INDEPENDENT_V5_REDTEAM_20261029.md](QM8_INDEPENDENT_V5_REDTEAM_20261029.md).
+
+<!-- /step198-fold -->
+
+<!-- step198-fold sha256:225fc68236eca4b49c4e07065a36e73e7c3003e42f6172a7eb5f9d1f85038354 step:174 -->
+
+### Step 174 handoff
+
+The saved full-size TC confirmation keys all reach every coordinate from their readers, so this particular all-word inaccessible-action mechanism yields no nontrivial bound in the 512-key census. A continuation completed the rehearsal and exactly replayed all 512 records; the original pre-census sequencing limitation remains, so the result is descriptive rather than a prospective blind validation.
+
+| Date / tier / idea | Hypothesis | Scoped test | Result | Limits |
+|---|---|---|---|---|
+| 2026-10-29 / Tier 1 / 174 reachability | Full-size TC reader banks leave action regions unreachable for all words. | Authenticate 256 step121 TB3 and 256 step141 TB3 confirmation keys; BFS/orbit closure and physical replays. | Descriptive NOTHING: 512/512 reach 83/83, 0 inaccessible action cells; unrestricted fixed-R completion benchmark 1. | Rehearsal and independent-verifier seal followed the initial census; finite observed paths and other equivalences remain open. No Eye data or gate credit. [Report](TC_READER_REACHABILITY_CENSUS_20261029.md). |
+
+Source report: [TC_READER_REACHABILITY_CENSUS_20261029.md](TC_READER_REACHABILITY_CENSUS_20261029.md).
+
+<!-- /step198-fold -->
+
+<!-- step198-fold sha256:f28ca323009bc4515e1939b07ca4ec04da220731f834e07dd20d971d5c1624c0 step:175 -->
+
+### Step 175 handoff
+
+The informed m24-L3 reconstruction reproduced all 16 saved synthetic packets and produced a fresh cohort with 100 corners and 71 triples in 256 trials, but one historical CORNER+E8 case (current onset: 0) and none inside the D66 shape cutoff. The required full pre-draw rehearsal was incomplete and an additional validator was written late, so these results are descriptive and do not count as a binding confirmation or authorize an Eye run.
+
+| Tier 1 | Informed m24-L3 factory and fresh paired cohort | DESCRIPTIVE / BINDING PRECHECK INCOMPLETE | Saved 8 TC + 8 uniform match; pilot p=.0001 for both b and C6; TC 100/71 corner/triple of 256; historical CORNER+E8 count 1; current onset count 0, onset+D66 0; ordinary core met, v3 E8 containment and v4 fail. Exact end-to-end rehearsal missing before draws; late transcript audit prevents complete-freeze claim. [Report](TC_M24_COMPLETE_REDTEAM_20261029.md). |
+
+
+Owner correction in this fold: the old onset count 1 uses CORNER+E8 without C6; the current triple+E8 onset count is 0. The original note and sealed receipts remain historical.
+
+Source report: [TC_M24_COMPLETE_REDTEAM_20261029.md](TC_M24_COMPLETE_REDTEAM_20261029.md).
+
+<!-- /step198-fold -->
+
+<!-- step198-fold sha256:41b73e8df575c5780c9ae1182510128ca17656fcb2293374e1905ddabc7bc883 step:176 -->
+
+### Step 176 handoff
+
+The fixed-key Q4 law shows high single-fork shared-letter occupancy, while exact eight-tick TS4 binary returns depend on history and guard state. All saved Q4 and TS4 original profiles reconcile, and an expanded rehearsal followed by a same-rules replay completed the checks; the replay is non-blind because the original outputs were already visible.
+
+| 2026-10-29 / Tier1 / step176 Q4 and TS4 moments | Fixed-key one-fork Q4 occupancy and TS4 binary finite-state enumeration. | 16 Q4 and 16 TS4 keys; 384 saved original cohort recounts; exhaustive three-letter full-alphabet Q4 and 256 binary paths. | COMPLETE deterministic replay, original pre-main sequencing qualified; exact finite checks pass, saved profile discrepancies 0, Q4 maximum matrix error 1.11e-16. | No iid-to-BE3 transport, no Eye access or recovery credit; fast history prevents general 83-state closure. |
+
+Source report: [Q4_TS4_FIXED_KEY_MOMENTS_20261029.md](Q4_TS4_FIXED_KEY_MOMENTS_20261029.md).
+
+<!-- /step198-fold -->
+
+<!-- step198-fold sha256:e569272c528161ebf0213f4212324ac9c068c2f20d082292b1aae24f1b6203af step:177 -->
+
+### Step 177 handoff
+
+|2026-10-29 /15 /177a|Independent saved run census and resolution audit|2,432 authenticated saved packets, two counters, 160 tails, 40 Holm4 groups; first32 TB3/Q4 pilot|PASS replay: all 29,184 packet fields,160 ranks and40 rates match; n≤256 cannot attain .02 Holm4|[report](RETURN_RUN_CENSUS_REDTEAM_20261029.md)|
+|2026-10-29 /15 /177b|Conditional support path audit|Exhaustive seven-site supports, eight saved-key shared paths, iid13 threshold|PASS for these checks: k17 .05082249, k18 .04167335; uniform support orientation and iid global mixing are assumptions, not Eye support inference|[report](RETURN_RUN_CENSUS_REDTEAM_20261029.md)|
+
+The independent saved-packet census reproduces the reported run frequencies and adjusted decisions, but the historical samples cannot reach the chosen rejection threshold. A separately sealed follow-up replay supplies the missing fixtures and confirms every historical packet field; the original seal and empty-group discrepancy remain documented.
+
+Source report: [RETURN_RUN_CENSUS_REDTEAM_20261029.md](RETURN_RUN_CENSUS_REDTEAM_20261029.md).
+
+<!-- /step198-fold -->
+
+<!-- step198-fold sha256:a0d624e165f88aa84e50c1c898332b68631b65d9c5621ad3c7aab9c98db01f90 step:178 -->
+
+### Step 178 handoff
+
+| Date / Tier / Idea | Hypothesis and test | Result and numerical evidence | Scope |
+|---|---|---|---|
+|2026-10-29 / Tier1 / step178 TS4 complete preparation|Rebuild the entire saved H={2,3,4,6} pipeline before fresh paired sampling; replay real121 anchors with121's adapter.|ENGINEERING PASS:16 TS4 originals+4controls+8TB3 full packets;108 traces;64 H/control independent fixture decodes/rescores;8 complete groups replayed;9999-cluster bootstrap, independent recount and all finalizer branches pass;79 actual runtime read files,44 historical commitments matched.|Source/base-key/detector/card shared. Two development assertions preserved/repaired; final complete rehearsal passes. A finished166 prose note was accidentally read during155 filename discovery, with no166 data/code/result used; documented scope deviation.|
+|2026-10-29 / Tier1 / step178 binding pilot capability|Power the actual abs mean>=5 +9999-sign/Holm3 +structure/mechanics rule at n32 for declared shift5/SD5.|INCOMPLETE_CAPABILITY: D=5+5R benchmark exact effect-rule ceiling.569974967046; full rule2329/4096=.568603515625, below required.80. Zero differences p1; zero-shift full null0/4096. No formal freeze; pilot/main/advancing H/S2/structure/card counts/uncertainty NOT_RUN.|No new source plants,159 partial-pilot reuse, Eye access, readable Eye text, cipher exclusion, equivalence or owner-gate credit. [Report](TS_FRAME_COMPLETE_SCREEN_20261029.md).|
+
+Step178 completed the saved-data machinery, including the correct121 source replay, independent all-H mechanics, full inference, paired bootstrap and delivery rehearsal. The required capability benchmark fails because its true shift equals the observed advancement threshold, so no fresh pilot or main was drawn and no H advanced.
+
+NEXT: Design and analytically validate a paired pilot rule whose tested shift is separated from its advancement threshold, using saved/synthetic fixtures only, before any newly authorized fresh H screen.
+
+Source report: [TS_FRAME_COMPLETE_SCREEN_20261029.md](TS_FRAME_COMPLETE_SCREEN_20261029.md).
+
+<!-- /step198-fold -->
+
+<!-- step198-fold sha256:bc9bdc275466f2096576ca222ec5a227f851c95f9b40eca377330bf6e3e50371 step:179 -->
+
+### Step 179 handoff
+
+### Step179 Tier1 handoff — training versus functional key freedom
+
+The 12 authenticated step123 plants have 45 to 3.7977×10^59 distinct training-equivalent transducers in the restricted constructive classes (5.49–197.92 log2 cardinality units), proved using unchanged actions whose reader closure covers all 83 sites. A deterministic 1464-key menu gives 1464 distinct response signatures, 1452 behavior-changing alternatives, shortest witnesses of 2–5 letters and 0 UNKNOWNs; no readable text was recovered and no Eye or recovery-gate run occurred.
+
+| Date / tier / idea | Hypothesis | Test | Result / numerical evidence | Scope / receipt |
+|---|---|---|---|---|
+| 2026-10-29 / Tier1 / step179-restricted-class | Training-layer freedoms combine as distinct actions and independent unused-D permutations. | Regenerate only12 existing full main tags, authenticate INPUT hashes, independently trace every repeated occurrence/layer and count deduplicated actions. | PASS:12/12 hashes/counts reproduced; exact restricted counts45–3.7977256819669587×10^59;5.491853–197.918893 log2. Context minimum10.52 omitted the45-key packet. | Known-key constructive lower counts, not entropy; [report](TRAINING_VS_FUNCTIONAL_KEY_FREEDOM_20261029.md). |
+| 2026-10-29 / Tier1 / step179-capability-census | Synchronized pull-site BFS can certify all-word equivalence or shortest future distinctions with correct word reversal. | Four fixtures,36 exhaustive tiny action pairs/full paired-deck closure; frozen base+≤128 alternatives per plant and physical replays. | PASS:1464 menu keys/signatures;1452/1452 alternatives differ from base;1608 shortest witnesses of length2–5;0 equivalent alternatives/0 UNKNOWNs;1,503,528 training and177,675 probe characters checked. | Gauge negative control equivalent; greedy3–28 probes only finite-menu teaching upper bounds; [receipts](../results/training_vs_functional_key_freedom_20261029/CENSUS.json). |
+| 2026-10-29 / Tier1 / step179-functional-injection | Unchanged actions reaching every site force distinct restricted physical tuples to have distinct transducers. | Construct common-action reader-closure parent certificates and prove equal all-word outputs force D and every U to agree. | PASS:12/12 full83-site closures using13–27 common actions; full restricted physical and certified functional lower counts coincide;83! gauge excluded. | No original-TC-prior mass, population failure, actual-Eye bit reduction, decoder or98% gate implication; [proof certificates](../results/training_vs_functional_key_freedom_20261029/INJECTION_CERTIFICATES.json). |
+
+NEXT: Derive and test a constructive common-action probe basis separating the entire restricted training class with a proved query-size bound on these same authenticated synthetic packets.
+
+Source report: [TRAINING_VS_FUNCTIONAL_KEY_FREEDOM_20261029.md](TRAINING_VS_FUNCTIONAL_KEY_FREEDOM_20261029.md).
+
+<!-- /step198-fold -->
+
+<!-- step198-fold sha256:55fbe4f332fbaab9d53d249b8b7deca053170f1305722b6fab469c4436966fad step:180 -->
+
+### Step 180 handoff
+
+Restoring eight fixed deck sites at each unchanged word-timer handoff produced eleven triangle hits in thirty-two synthetic packets, versus seven for full restoration, but six gains and two losses did not pass the paired test (p = 0.14453125). No readable Eye text appeared, occupancy fell across the lag bins, and the binding pilot stop left screen and confirmation unrun.
+
+| Date / Tier / ID | Hypothesis | Test / expectation | Result | Receipt |
+|---|---|---|---|---|
+|2026-10-29 /1 /180a|Eight fixed F-site repairs retain more triangle structure than full WH2 handoffs|Unchanged TC/guard/semantic SPACE/parities/two-word/eight-tick timer/BE(3);32 paired WH8/full-WH2/TB3,16EN16FI;one-sided exact paired triangle test≤.05 plus floors and S2|NOTHING for declared capability:table19/6/2/5,gain6/reverse2,p37/256=.14453125;triangle11/7/20of32;all WH8 structure floors andS2[20,83] pass,0doubles;screen/confirm NOT_RUN|[report](WH2_SPARSE_HANDOFF_20261029.md),[pilot](../results/wh2_sparse_handoff_20261029/PILOT.json)|
+|2026-10-29 /1 /180b|Sparse handoff also retains rising occupancy and profile shape|Separate descriptive171 bin-index slope,155 count fractions/midpoint slope/early-flat ratio,D66,16464-lag runs|UNCLEAR finite prior,not family exclusion:WH8/full/TB3 slopes−.394453/−.049621/−.500128;WH8 pooledD66=27.73363;all4 broad155 pilot containments;no packet-v5 box or hazard claim|[cases](../results/wh2_sparse_handoff_20261029/CASES.csv),[protocol](../results/wh2_sparse_handoff_20261029/protocol.json)|
+|2026-10-29 /1 /180c|The changed handoff remains exactly decodable and reproducible|Independent label-position scatter,83-site traces,8WH2+8TB3 actual saved adapters,complete saved-source rehearsal,final16recounts+8complete-group replays|PASS:96fresh packets/98,592characters,0mechanical failures/doubles;all107pins unchanged;checker-only four-bin regression repair before formal PRECHECK;0Eye reads/recovery credit/SIGNAL|[validation](../results/wh2_sparse_handoff_20261029/VALIDATION.json),[precheck](../results/wh2_sparse_handoff_20261029/PRECHECK.json)|
+
+NEXT: Audit the eight saved WH8/full-WH2 triangle-discordant trial groups at their accepted handoffs, without new draws or parameter changes. Not started.
+
+Source report: [WH2_SPARSE_HANDOFF_20261029.md](WH2_SPARSE_HANDOFF_20261029.md).
+
+<!-- /step198-fold -->
+
+<!-- step198-fold sha256:14deb708a58457bcede79730f4c9b19fc0c7e25b1b360bdea4115708f1cd658e step:181 -->
+
+### Step 181 handoff
+
+The exact N=5 census shows that full ciphertext equality retains 1.171704409 more bits about global plaintext classes and 0.417216294 more bits about effective action pairs than same-clock return masks. Both enumerators agree on all 732,000 integer joint cells; the finite plaintext decision success rises from 131/2816 to 889/5632, while every full observation remains ambiguous and no readable text or recovery result appeared.
+
+| Tier | ID / falsifiable prediction | Finite test and result | Reading and limits | Evidence |
+|---|---|---|---|---|
+| 1 | step181-contract: a common independent uniform reset deck reduces named ciphertext to its complete equality partition for inference on mechanics/source | Exact likelihood 1/(N)_r for compatible named outputs, zero otherwise; N4 all 768 keys ×64 sources ×24 decks, 1,944 paths, exact normalization/invariance; legal nonuniform-D0 fixture breaks sufficiency | VERIFIED under stated conditional-uniform and label-independent-path assumptions; no original-key bit reduction or TC-prior claim | [Report](FULL_PARTITION_INFORMATION_BOUND_20261029.md), [AUXILIARY](../results/full_partition_information_bound_20261029/AUXILIARY.json), [nonuniform](../results/full_partition_information_bound_20261029/NONUNIFORM_LEGAL.json) |
+| 1 | step181-information: cross-clock equality adds information beyond aligned return observations | Frozen N5/A2, two length4 bodies, 21,120 legal factorized keys ×64 sources; Q/M/R support136/4/3; I(P)1.272685788/.100981379/.066795158 bits; I(actions).469504871/.052288576/.047764679 | Exact finite POSITIVE difference; class success889/5632 vs131/2816; all136 Q cells support4–30 P classes; no recovery, null-readability study or extrapolation to83 | [SUMMARY](../results/full_partition_information_bound_20261029/SUMMARY.json), [validation](../results/full_partition_information_bound_20261029/VALIDATION.json), [witnesses](../results/full_partition_information_bound_20261029/WITNESSES.json) |
+| 1 | step181-capacity: consistent partition counts bound observation capacity without independent pair-bit assumptions | All136 partitions satisfying shared first output, fork inequality, adjacent inequalities and <=5 labels occur; H(Q|M)=5.224023526 bits bounds target information loss; independent tables match732,000 cells /1,351,680 mass | Upper bounds only; effective-description multiplicities integrated; step170 all20 finite gaps still favor truth, two starts immobile; owner gate unchanged | [Bounds](../results/full_partition_information_bound_20261029/BOUNDS_AND_COLLISIONS.json), [freeze](../results/full_partition_information_bound_20261029/FREEZE.json) |
+
+NEXT: Derive certified full-partition versus return-mask capacity bounds for step 157's reduced N=11 nine-body opening tree, retaining its source/legality assumptions and factorized-prior qualifications; no recovery search.
+
+Source report: [FULL_PARTITION_INFORMATION_BOUND_20261029.md](FULL_PARTITION_INFORMATION_BOUND_20261029.md).
+
+<!-- /step198-fold -->
+
+<!-- step198-fold sha256:508959c6006548898cc2c215e641d8e1959a6767377a398aa5c20e64ef6b44fa step:182 -->
+
+### Step 182 handoff
+
+| 2026-10-29 / Tier1 / IM11-CR step182 | Rolling 16 physical slots, rebuilt in slot order with the guarded common-clock m16 bank. | 32 paired synthetic pilot groups, 16 EN/16 FI; 8 independently decoded/recounted groups. | TOO WEAK; Holm S2 .2810, E8 .1002; all six structure hits 0/32 versus floor 4; main NOT_RUN. | Explicit bounded extension; finite traces differ from EX16, no family exclusion or Eye fit. |
+| 2026-10-29 / Tier1 / IM11-PQ step182 | One refreshed 16-tick lease per letter, applied by refresh order to the guarded common-clock m16 bank. | 32 paired synthetic pilot groups, 16 EN/16 FI; 8 independently decoded/recounted groups. | TOO WEAK; Holm S2 .0000009853 and E8 .00005790, structure 0/1/0/0/0/0 versus floor 4; main NOT_RUN. | Explicit bounded extension; finite traces differ from EX16, no family exclusion or Eye fit. |
+
+The rolling-slot model did not produce a statistically significant change and both models fell short of all six required structure counts. The refreshed-lease model did change the measured return pattern, but neither model qualified for a larger screen and no readable text appeared.
+
+Source report: [CR_PQ_FINITE_MEMORY_SCREEN_20261029.md](CR_PQ_FINITE_MEMORY_SCREEN_20261029.md).
+
+<!-- /step198-fold -->
+
+<!-- step198-fold sha256:18f0888fd651d9cd600088bf52c9858f77cdf00688ffacaabbc50da3e955a2a0 step:183 -->
+
+### Step 183 handoff
+
+### Step 183 Tier 1 handoff
+
+| Step | Result | Scope and limitation |
+|---|---|---|
+| 183 | Saved TC support-path census: 512 packets, 18,432 pairs, 1,179,648 lag positions, 28,521 returns; 433,596/665,196 unequal updates change support. | Synthetic saved 121/141 TB3 only; independent 525,824-character replay and all 9,216 step164 fork rows pass. Equal updates preserve support/cycle type; no Eye fit or recovery credit. |
+| 183 | On 576 first-fork states, action closure is all 83 sites and the exact shared-iid Cesàro plateau equals 1−k/83; mean absolute finite-tick error is .078758 at 1 and .011136 at 64. | Conditional shared-uniform-iid law only; actual edited source paths have memory and differing letters, and 16,989/36,864 actual returns differ from the fixed shared-left-path counterfactual. No run law, uniqueness or Eye support estimate. |
+
+Support usually grows substantially after the first fork because later source letters differ, while even the fixed shared-letter model has reader-dependent transients. The plateau is exact only as a Cesàro average under the specified uniform shared-source law, and the saved real source paths are not draws from that law.
+
+Source report: [TC_SUPPORT_PATH_CENSUS_20261029.md](TC_SUPPORT_PATH_CENSUS_20261029.md).
+
+<!-- /step198-fold -->
+
+<!-- step198-fold sha256:de640efd35e7354e65b0764571f18a0d58586bf65ef0079a6514f0e7471be25f step:184 -->
+
+### Step 184 handoff
+
+| 2026-10-29 / Tier1 / supplied-SR-action-local | Measure legal first-factor action alternatives with S, readers and nine plaintext bodies supplied. | Eight authenticated saved TB3 packets, four frequent letters each, 3,403 unordered factor replacements per menu; 27 training and nine descriptive test pairs. | UNCLEAR / finite census: 21,940 training-R and 16,126 all-R survivors among 107,984 legal actions, versus 32 full-ciphertext survivors, one per menu. | Conditional one-factor neighbourhoods only; no Eye fit, recovery-gate credit, all-word equivalence or ciphertext-only theorem. [Report](SUPPLIED_SR_ACTION_AMBIGUITY_20261029.md). |
+
+Many alternative actions reproduce the observed return patterns when the shuffle, readers and plaintext are supplied. In these small fixed neighbourhoods, the complete labelled ciphertext distinguishes every alternative, but that does not establish uniqueness across the full key space.
+
+Source report: [SUPPLIED_SR_ACTION_AMBIGUITY_20261029.md](SUPPLIED_SR_ACTION_AMBIGUITY_20261029.md).
+
+<!-- /step198-fold -->
+
+<!-- step198-fold sha256:9f24ec0a97fd8a5e775ebc241e1e2926ea33ab59489221d8040cee8587c282dd step:185 -->
+
+### Step 185 handoff
+
+| 2026-10-29 / Tier 1 / step185 | Do saved encoder cohorts reproduce the wholly unlinked self-isomorph? | Fixed six 128-packet selections; independent self/cross window detector and source grading. | **STOP / unvalidated:** executor ran the census before completing the gate; three later special-fixture assertions failed. Preliminary fixed E1/lag28 0/768, any-body 3/768, without required independent rescans or codec roundtrips; no family conclusion or recovery-gate credit. [Report](SELF_WINDOW_ENCODER_SCREEN_20261029.md). |
+
+The preliminary screen found three candidate synthetic packets and no fixed-position match, but its required capability checks were incomplete when it ran. Three later fixture assertions failed, so the counts remain unvalidated and cannot establish whether these encoder families reproduce the feature.
+
+Source report: [SELF_WINDOW_ENCODER_SCREEN_20261029.md](SELF_WINDOW_ENCODER_SCREEN_20261029.md).
+
+<!-- /step198-fold -->
+
+<!-- step198-fold sha256:16b8d96f2b7a18236ec928ece553eec294dd4e721a1a6c442bdda657abdccb92 step:186 -->
+
+### Step 186 handoff
+
+| 2026-10-29 / Tier1 / TC fixed verse-refrain | One same-book eight-token fragment copied at body positions 32, 64, 96 where complete, over accepted TB3, paired with unchanged TC-m16-L3. | TOO WEAK, pilot32: S2 p=.16864, E8 p=.24779 (Holm2 .01); structure hits 1/3/1/0/1/3 versus floor4, S2 interval19–79. Main NOT_RUN by frozen rule. Pre-seal end-to-end rehearsal and transitive pin verification were incomplete, so treat as diagnostic; all64 pilot packets independently rescored and four pairs fully replayed afterward. [report](TC_VERSE_REFRAIN_SCREEN_20261029.md). |
+
+The fixed refrain changed 5,690 of 6,144 covered synthetic characters but did not pass the pilot's paired change or structure floors. No Eye data were read, no readable Eye text appeared, and the failure covers only this schedule and source/deck prior.
+
+Source report: [TC_VERSE_REFRAIN_SCREEN_20261029.md](TC_VERSE_REFRAIN_SCREEN_20261029.md).
+
+<!-- /step198-fold -->
+
+<!-- step198-fold sha256:5e09cf033f3ac61230cd88fc757fcd84e35a92972ad8b3476c511367aee157bb step:188 -->
+
+### Step 188 handoff
+
+| 2026-10-29 / Tier1 / training-functional-redteam | Independent test of restricted training-key physical and functional counts. | Same 12 authenticated synthetic plants; sealed independent primitives, paired-state and rooted-closure checks. | All 12 counts agree: 45 to 379772568196695874521936794892864615430342311936000000000000; 1,464 distinct menu signatures, 1,608 shortest witnesses, 83/83 closure in every class. | Exposed deterministic replication; malformed-certificate mutation and finalizer rehearsal had pre-census sequencing limitations; no recovery or Eye claim. [Report](TRAINING_FUNCTIONAL_COUNTS_REDTEAM_20261029.md). |
+
+The same synthetic training data admit many distinct future behaviors even after fixing the supplied generating key coordinates. The independent audit agrees with the reported counts and points out that one stronger malformed-certificate test happened after the census.
+
+Source report: [TRAINING_FUNCTIONAL_COUNTS_REDTEAM_20261029.md](TRAINING_FUNCTIONAL_COUNTS_REDTEAM_20261029.md).
+
+<!-- /step198-fold -->
+
+<!-- step198-fold sha256:ccc3249ceb192fcd0c113aa6e5acb40e69ba9673140f84a7dc153e9d1dcf2187 step:189 -->
+
+### Step 189 handoff
+
+The LR16 pilot produced large paired differences from EX16 but failed all six required structure floors, so its 64-pair main screen was not run. Preparation did not establish the exact step 182 comparison definitions or complete the planted-change and full-finalizer rehearsals before the draw, so the pilot is exploratory and does not earn clean gate credit.
+
+| Idea | Test | Result |
+|---|---|---|
+| Sixteen letter-addressed age-tagged leases, colliding at a mod 16, rebuild a common-clock bank | 32 paired synthetic LR16/EX16 trials, exact sign tests and six structure floors | **PILOT STOP:** S2 32/32 positive and E8 3/32 positive, Holm p=9.31e-10 and 2.56e-6; structure hits 1/1/0/1/0/2 versus minimum 4; zero doubles. Main NOT_RUN; comparison to step182's exact CR/PQ definitions remains uncertified. [Report](LR16_AGE_TAGGED_LEASE_SCREEN_20261029.md). |
+
+Source report: [LR16_AGE_TAGGED_LEASE_SCREEN_20261029.md](LR16_AGE_TAGGED_LEASE_SCREEN_20261029.md).
+
+<!-- /step198-fold -->
+
+<!-- step198-fold sha256:cdfa5e88bd5460721ea517fdb4dd2314bb0b3c4b6fcd3ff0fa5dc428585f2200 step:190 -->
+
+### Step 190 handoff
+
+| 2026-10-29 / Tier 1 / step 190 | Saved synthetic encoders can produce incompatible passage maps at the same pair and offset. | Frozen canonical detector on 64 originals in each of six cohorts; direct two-agreement-plus-disagreement event, source grading and pair-specific graph certificates. | UNCLEAR for Eye interpretation: event in 37–62/64 packets by cohort; 7 paired events have both complete plaintext windows equal; 2,521 exact graph bounds and no caps. | Synthetic, dependent observations; positional overlap forces most agreements, source provenance is sometimes unknown; no new Eye statistic, readable text, key fit or gate credit. [Report](SAME_OFFSET_CHART_CENSUS_20261029.md). |
+
+The saved synthetic encoders frequently produced conflicting maps at the same message offset, mostly with agreements forced by overlapping windows. Seven conflicting pairs had both full aligned plaintext windows equal, but these descriptive results do not identify the Eye cipher or establish a global chart count.
+
+Source report: [SAME_OFFSET_CHART_CENSUS_20261029.md](SAME_OFFSET_CHART_CENSUS_20261029.md).
+
+<!-- /step198-fold -->
+
+<!-- step198-fold sha256:ec17e164a6ee1d528bdf42a507e51faad11f2109ab9afec7733462fc0fe80ee4 step:191 -->
+
+### Step 191 handoff
+
+| 2026-10-29 / Tier1 / S01F-191 | A fixed 41-face penalty might raise S01 b while retaining route-lock structure. | Frozen 32 paired EN/FI pilot, exact sign and card/S2 floors; independent replay and decode. | PILOT STOP: b signs 22/10, p=.0250512; b interval contains reference but S2 [6,63] misses 66 and all six structure hits 0/32; main NOT_RUN. | F occupancy 53.72% vs 48.85% paired S01; fixed construction and nine-book prior only, no Eye fit or gate credit. |
+
+The fixed face preference raised b on average but destroyed the detected passage structure in this pilot, and its b sign test did not meet the frozen threshold. The stopped result applies only to this one bias and source prior; no readable text appeared.
+
+Source report: [S01_FAVOURED_FACE_SCREEN_20261029.md](S01_FAVOURED_FACE_SCREEN_20261029.md).
+
+<!-- /step198-fold -->
+
+<!-- step198-fold sha256:d86a291b0f964ca9880280a0b654f07ed4fbe9ce5add3cea9dbdca1a704e8071 step:192 -->
+
+### Step 192 handoff
+
+### Step 192 pending Tier 1 row
+
+The four W1→E2 maps have no fixed-offset coset obstruction in the tested length-four menu, and no separate 83-cycle fixed-point obstruction. The independent full composition audit was implemented after target access, so this bounded target result is exploratory and does not satisfy the requested pre-target validation sequence.
+
+| Hypothesis | Expected observation and test | Tier 1 result and numerical line |
+| --- | --- | --- |
+| Fixed offset/5 exponents form restrictions of h composed with g powers | Zero-exponent difference words and commutators must fix all defined points; 83-cycle also excludes nontrivial power fixed points. | UNCLEAR: 12 differences, 512 nonempty zero-exponent words / 2,488 defined points, 144 commutators / 80 points, no obstruction; cycle-only none. Pilot 0/32 false positives, 26/32 random rejections; main 0/128 and 103/128. Full independent audit post-target, sequencing deviation; no key or plaintext claim. [Report](W1_E2_COSET_CERTIFICATE_SCREEN_20261029.md). |
+
+Continuation: The independent checker now agrees on all 612 small planted h,g pairs and all 1,296 full N=3 tuples, and an explicit full-domain noncommuting positive coset corrects the original partial-dictionary fixture claim. This synthetic validation remains post-target; the frozen pre-target requirement and one-screen rule prevent retroactively validating or repeating the target screen. [Audit receipt](../results/w1_e2_coset_certificate_screen_20261029/INDEPENDENT_EXHAUSTIVE.json).
+
+Source report: [W1_E2_COSET_CERTIFICATE_SCREEN_20261029.md](W1_E2_COSET_CERTIFICATE_SCREEN_20261029.md).
+
+<!-- /step198-fold -->
+
+### Previous daily summary retained
+
 On October 29, 2026, we checked 3,200 saved artificial message sets without drawing new cases or fitting the Eye messages.
 The original onset counts reproduced, and four separately identified groups passed the complete comparison that adds the four published shape ranges.
 Those broad ranges do not show that the Eye messages are typical, equivalent to the artificial cases, or solved.

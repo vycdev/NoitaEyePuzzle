@@ -1,3 +1,0 @@
-| 2026-10-29 / Tier1 / S01F-191 | A fixed 41-face penalty might raise S01 b while retaining route-lock structure. | Frozen 32 paired EN/FI pilot, exact sign and card/S2 floors; independent replay and decode. | PILOT STOP: b signs 22/10, p=.0250512; b interval contains reference but S2 [6,63] misses 66 and all six structure hits 0/32; main NOT_RUN. | F occupancy 53.72% vs 48.85% paired S01; fixed construction and nine-book prior only, no Eye fit or gate credit. |
-
-The fixed face preference raised b on average but destroyed the detected passage structure in this pilot, and its b sign test did not meet the frozen threshold. The stopped result applies only to this one bias and source prior; no readable text appeared.
