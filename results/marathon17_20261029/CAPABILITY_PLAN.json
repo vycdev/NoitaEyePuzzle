@@ -1,0 +1,28 @@
+{
+  "seed": 238900001,
+  "replications": 4096,
+  "sample_sizes": [
+    32,
+    64
+  ],
+  "targets": {
+    "E8_reference_minus_candidate": 0.1,
+    "S2_candidate_minus_reference": 15
+  },
+  "test": "actual inclusive sign with tolerance1e-12, Holm3; S2 sign diagnostic only",
+  "power_rule": "each arm joint lower95 ClopperPearson>=.80",
+  "resampling": "balanced16/16 or32/32 EN/FI; shared index for saved229 DP2/GX; independent214 DP2",
+  "centering": "add candidateE8=mean(saved refE8-candidateE8)-.1; add candidateS2=15-mean(saved candidateS2-refS2), stochastic integer counts; early count stochastic rounding; no clipping",
+  "frozen_before_power_utc": "2026-10-29T18:17:35.412205+00:00",
+  "capability_code_pin": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon17_20261029/capability.py",
+    "bytes": 6839,
+    "sha256": "14976acf3db74ea9e5ca52712a78d294eac73289783b484e7687effa19a929ca"
+  },
+  "theory_pin": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon17_20261029/theory.md",
+    "bytes": 5997,
+    "sha256": "1639e05139d4b1ed3ffcc93c7b889c86d5c52b834ba1faab12ffe9ad84cec23d"
+  },
+  "preliminary_preview": "Continuous centered-noise calculations inspected before this exact count-level plan; explicitly preserved. No fresh data or model selection occurred."
+}

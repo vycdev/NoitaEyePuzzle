@@ -1,0 +1,28 @@
+{
+  "priority_probe_own_process_only": {
+    "before": 10,
+    "after": 10,
+    "status": "DENIED: [Errno 1] Operation not permitted"
+  },
+  "corrections": [
+    {
+      "issue": "Manifest basename matched nested rehearsal pilot_scores instead of top-level file",
+      "fix": "Exact absolute path used; both saved score files authenticate against published manifest",
+      "fresh_credit": 0
+    },
+    {
+      "issue": "numpy int64 in tied-score counters could not serialize",
+      "fix": "Convert saved contrasts to Python floats; same seed replay before any fresh group",
+      "fresh_credit": 0
+    },
+    {
+      "issue": "Independent SG4 verifier reused physical-letter variable as site-loop variable",
+      "fix": "Rename verifier loop variable; same saved fixtures pass without generator/model change",
+      "fresh_credit": 0
+    }
+  ],
+  "power_rule_unchanged": true,
+  "model_laws_unchanged": true,
+  "worker_limit": 1,
+  "priority_conclusion": "The executor and helpers inherit nice10, already below-normal; a further +5 request is denied. Subsequent helpers retain inherited10."
+}
