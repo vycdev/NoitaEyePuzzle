@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "matrix_cases": [
+    {
+      "kF": 40,
+      "kN": 42,
+      "alpha": 0.96,
+      "z": 0.96,
+      "r": 0.9263536726023249,
+      "max_error": 1.1102230246251565e-16
+    },
+    {
+      "kF": 39,
+      "kN": 41,
+      "alpha": 0.2,
+      "z": 0.98,
+      "r": 0.99,
+      "max_error": 5.204170427930421e-16
+    },
+    {
+      "kF": 20,
+      "kN": 20,
+      "alpha": -0.012195121951219513,
+      "z": 0.0,
+      "r": 0.5,
+      "max_error": 1.1102230246251565e-16
+    },
+    {
+      "kF": 38,
+      "kN": 42,
+      "alpha": 0.0,
+      "z": 1.0,
+      "r": 0.95,
+      "max_error": 6.938893903907228e-17
+    },
+    {
+      "kF": 40,
+      "kN": 42,
+      "alpha": 0.0,
+      "z": 0.0,
+      "r": 0.5,
+      "max_error": 3.8163916471489756e-17
+    },
+    {
+      "kF": 0,
+      "kN": 0,
+      "alpha": 1.0,
+      "z": 1.0,
+      "r": 0.0,
+      "max_error": 0.0
+    }
+  ],
+  "independent_affine_LP_cases": 144,
+  "positive_prefix_controls": 12,
+  "max_matrix_error": 5.204170427930421e-16,
+  "no_rng": true,
+  "full_grid_receipts_consistent": true,
+  "limitations": "The full grid was not duplicated in a second solver. LP checks verify selected deterministic boundary and near-target cases."
+}

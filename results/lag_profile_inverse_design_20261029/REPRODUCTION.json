@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "analytic_json_exact": true,
+  "cells": [
+    {
+      "cell": "uniform-m16-shared",
+      "expected": [
+        0.4910104938271605,
+        0.48445930885307126,
+        0.48194016122520644,
+        0.481916408398651,
+        0.4819277113113548
+      ],
+      "obtained": [
+        0.4910104938271605,
+        0.48445930885307126,
+        0.48194016122520644,
+        0.481916408398651,
+        0.4819277113113548
+      ],
+      "exact_float_match": true,
+      "independent_vector_max_error": 1.3322676295501878e-15
+    },
+    {
+      "cell": "tc-m16-shared",
+      "expected": [
+        0.43357191358024694,
+        0.43466017405578417,
+        0.4391373961690894,
+        0.43838294503197506,
+        0.4369353725952576
+      ],
+      "obtained": [
+        0.43357191358024694,
+        0.43466017405578417,
+        0.4391373961690894,
+        0.43838294503197506,
+        0.4369353725952576
+      ],
+      "exact_float_match": true,
+      "independent_vector_max_error": 1.3322676295501878e-15
+    }
+  ],
+  "clarification": "ANALYTIC has no fixed-key cells; reproduce it fully plus two FORMULA_VALIDATION fixed-key cells.",
+  "inputs": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/flat_hazard_theory_20261029/model.py",
+      "bytes": 5518,
+      "sha256": "af2fcfae0371f04380175080fd58aa2fde5b49c71d8db6327a00b39a64b4474b"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/flat_hazard_theory_20261029/analytic.py",
+      "bytes": 4275,
+      "sha256": "efac6950bdcbb88a83a0b302bc04b1fbc0a9e68c9b6be66dd6d4def891e3ce64"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/flat_hazard_theory_20261029/ANALYTIC.json",
+      "bytes": 13072,
+      "sha256": "4fc068228126b879b9158e3126dc4f0e4aae909c2a8cb9baa789bce6a4e3014e"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/flat_hazard_theory_20261029/FORMULA_VALIDATION.json",
+      "bytes": 39409,
+      "sha256": "a499e7ab18e95135d939eccb1565550329634168a7f35110e276c6ae2c1d9be3"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/flat_hazard_theory_20261029/generated/KEYS.json",
+      "bytes": 626045,
+      "sha256": "8f605137a7e0214c6d724679077c53accb200913c6e8a11b722b5f07625d7bf8"
+    }
+  ],
+  "historical_writes": false
+}

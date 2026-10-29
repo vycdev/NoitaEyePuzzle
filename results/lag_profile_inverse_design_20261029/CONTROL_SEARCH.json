@@ -1,0 +1,66 @@
+{
+  "target": "control",
+  "grid_points_examined": 37282501,
+  "continuous_r_intervals": 0,
+  "feasible": false,
+  "best": null,
+  "projection": {},
+  "closest_least_squares_diagnostic": {
+    "kF": 40,
+    "kN": 42,
+    "alpha": 0.865,
+    "z": 0.965,
+    "r": 0.9131274711495546,
+    "profile": [
+      0.07468720236557358,
+      0.050714717744971716,
+      0.03271818600078605,
+      0.020025914707915204,
+      0.014583492247687048
+    ],
+    "S2": 39.01564093590403,
+    "standardized_squared_error": 1.9598884887143024,
+    "outside": [
+      "5-8",
+      "9-16",
+      "17-32"
+    ]
+  },
+  "sequential_survivors": {
+    "1-4": 2567928,
+    "5-8": 61756,
+    "9-16": 786,
+    "17-32": 0,
+    "33-64": 0,
+    "S2": 0
+  },
+  "trade": {
+    "points_first_four": 0,
+    "min_late": null,
+    "max_S2": null,
+    "min_early_with_bins2to5_and_S2": null
+  },
+  "conflicting_bounds": {
+    "33-64 lower r / physical r upper r": 34207436,
+    "33-64 lower r / 1-4 upper r": 2409778,
+    "5-8 lower r / 5-8 upper r": 362942,
+    "33-64 lower r / 5-8 upper r": 128888,
+    "33-64 lower r / 9-16 upper r": 97763,
+    "physical r lower r / 33-64 upper r": 50307,
+    "1-4 lower r / 33-64 upper r": 18502,
+    "33-64 lower r / 17-32 upper r": 4691,
+    "9-16 lower r / 9-16 upper r": 860,
+    "physical r lower r / 1-4 upper r": 567,
+    "1-4 lower r / 17-32 upper r": 289,
+    "physical r lower r / 17-32 upper r": 192,
+    "5-8 lower r / 33-64 upper r": 135,
+    "17-32 lower r / 1-4 upper r": 62,
+    "1-4 lower r / 9-16 upper r": 44
+  },
+  "full_set": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/lag_profile_inverse_design_20261029/generated/control_feasible.csv",
+    "bytes": 25,
+    "sha256": "d5fb71e2a90554b2a847d91b5554481e95a1620a335553d91ada56045d990646"
+  },
+  "certificate": "All points exhaustively intersect six affine inequalities and physical r bounds, expanded by 1e-12. Scope is this finite alpha/z/support grid, all r in [0,1]."
+}

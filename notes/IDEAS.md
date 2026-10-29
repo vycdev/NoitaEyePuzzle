@@ -1,8 +1,92 @@
-On October 29, 2026, we combined 40 lane handoffs containing 111 research rows and studied what a steady return rate can reveal.
-A single changed letter can produce steady returns, so that pattern alone does not reveal how many physical sites changed or how many later letters differ.
-Of 157 simulation settings, 133 met the strict comparison in every lag bin and 24 failed it, with every failure retained.
-The two-group deck with short source edits remains a conditional lead, while later lane checks still fail to explain the full return shape.
-No readable Eye text appeared, and the next test should measure whether return patterns identify the hidden letter actions when other parts of the cipher are given.
+On October 29, 2026, the inverse-design check reproduced two saved deck calculations and the full earlier analytic result exactly.
+Its simple five-parameter model could not keep enough returns in the middle while reducing them sufficiently at later positions.
+The model also failed to reproduce the known two-group deck control, so this is a limit of the method and does not rule out that cipher.
+We folded 6 new lane handoffs containing 13 research rows, retaining their incomplete checks, stops and qualified findings.
+No readable Eye text appeared, and the next useful calculation must include the later source edits before trying inverse design again.
+
+## Inverse return-lag design — October 29, 2026
+
+Owner/orchestrator step158/lane1, synthetic Tier1. [Report](LAG_PROFILE_INVERSE_DESIGN_20261029.md), [freeze](../results/lag_profile_inverse_design_20261029/FROZEN.json), [interval certificate](../results/lag_profile_inverse_design_20261029/INTERVAL_CERTIFICATE.json). No Eye array read/hash/fit or step156/Q4 output access; no cipher SIGNAL, Tier2 promotion or owner recovery-gate credit.
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result | Limits |
+| --- | --- | --- | --- | --- |
+|2026-10-29 / Tier1 / LPI158-replay|The published first-moment implementation reproduces its saved predictions.|Original analytic.main plus uniform16/tc16 shared cells; independent83-state recursion.|NOTHING / PASS:full ANALYTIC object and2/2 five-bin predictions exact.|No historical outputs overwritten; local list/array adapter error corrected before comparison.|
+|2026-10-29 / Tier1 / LPI158-grid|A two-class/fork/refractory moment law reaches all five lag envelopes at S2 in50..84.|Freeze5 parameters;37,282,501 spectral/support combinations; reader overlap continuous.|UNCLEAR / EMPTY finite grid:395,519 first-four survivors,late minimum.026207 exceeds.023627 upper;outward interval verification passes.|Annealed single-fork reduction only;not a continuum or TC-family exclusion;negative-roundoff boundary subset distinguished in report.|
+|2026-10-29 / Tier1 / LPI158-control|The same inverse reduction must contain known TC+BE3 parameters.|Same grid against exact pooled121 counts; six matrix checks,144 independent affine LP cases.|UNCLEAR / UNRELIABLE:control region empty,17–32 binds;matrix max error5.21e-16.|Missing later differing letters/source state and fixed-key reuse;cannot select a physical encoder or claim support inference.|
+|2026-10-29 / Tier1 / LPI158-gate|A reliable feasible point should separate in32+32 pilot,then128-cardv4 screen.|Binding stage2 gate.|NOT_RUN:0pilot/0screen/0confirmation packets;no readable text.|No F_early/F_late/slope/D66/JOINT/structure or hit counts;no shape lead;stop respected.|
+
+NEXT: Derive a source-state-augmented first-moment model for the exact TC+BE(3) law and validate its pooled profile analytically before another inverse-design search.
+
+## Lane handoffs folded during step158 — October 29, 2026
+
+Documentation only; original stops and qualifiers retained.
+
+### Step 150 handoff
+
+The step 150 synthetic screen stopped before any fresh cases because the executor's pinned replay copy missed a dynamically loaded module. QA, CB, EC and SS remain untested, and no readable text appeared.
+
+| Date / Tier / ID | Mechanism | Test | Result |
+| --- | --- | --- | --- |
+| 2026-10-29 / Tier 1 / QA | Keyed ordered three-token post-emission reset | Frozen full-profile pilot and screen | INCOMPLETE: runtime closure missing before replay; no draws. |
+| 2026-10-29 / Tier 1 / CB | Keyed workload with post-emission zero reset | Same | INCOMPLETE: no draws. |
+| 2026-10-29 / Tier 1 / EC | Current perturbation and delayed inverse | Same | INCOMPLETE: no draws. |
+| 2026-10-29 / Tier 1 / SS | 20-bit syndrome reset of deck and phase | Same | INCOMPLETE: no draws. |
+
+[Report](MARATHON11_REMAINDER_SCREEN_20261029.md); no negative coverage or gate credit.
+
+Source report: [MARATHON11_REMAINDER_SCREEN_20261029.md](MARATHON11_REMAINDER_SCREEN_20261029.md).
+
+### Step 151 handoff
+
+| Tier | Idea | Result | Evidence |
+| --- | --- | --- | --- |
+| 1 | O3 independent factory and sequenced replay | INCOMPLETE: task-owned factory reproduces 16 O3 and 8 TC saved cases numerically; independent physical-mechanics prerequisite was not met before replay. Pilot descriptive only; confirmation excluded. | notes/O3_SEQUENCED_FACTORY_REDTEAM_20261029.md |
+
+The new O3 key factory reproduced the saved synthetic cases, but the worker's physical codec remained inherited and the new scatter helper was not an independent inverse-site implementation. The binding gate is therefore incomplete, and the earlier qualified low-return result remains unchanged.
+
+Source report: [O3_SEQUENCED_FACTORY_REDTEAM_20261029.md](O3_SEQUENCED_FACTORY_REDTEAM_20261029.md).
+
+### Step 152 handoff
+
+| Task | Status | Result |
+| --- | --- | --- |
+| Four-site core sequenced screen | INCOMPLETE | Saved-only diagnostics pass for 16 historical packets, six development packets, six historical main packets, D66 hand fixtures and eight TB3 saved profiles; the complete frozen binding precheck was not implemented, so no pilot or main draw was made. |
+
+The saved checks agree on the tested return counters, card values and physical decodes, but they do not establish the required complete precheck. No readable text appeared, and no new result is claimed about the four-site construction.
+
+Source report: [FOUR_SITE_CORE_SEQUENCED_SCREEN_20261029.md](FOUR_SITE_CORE_SEQUENCED_SCREEN_20261029.md).
+
+### Step 153 handoff
+
+| 2026-10-29 / Tier 1 / effective return controls | Match deletion masks to return positions surviving the opening mask; test unnormalized signed C6 contrast on saved synthetic m8 and UR. | First 64 per cohort, 200 masks each, paired fixed-location histogram resampling; both frozen pilot tests pass (MW p=6.28e-7; paired sign permutation p=.0001). | INCOMPLETE: only 128 total saved UR screen packets, leaving 64 rather than the required 128 disjoint cases; pre-pilot hand-fixture and full runtime-closure qualifications also incomplete. No Eye data or main test. |
+
+Matching the number of positions actually removed made every pilot control feasible, and the synthetic pilot showed a clear difference between the tested groups. The requested independent-size follow-up could not be run from the authorized saved UR file, so the result does not establish calibration or say what causes the Eye statistics.
+
+Source report: [RETURN_ANATOMY_EFFECTIVE_CONTROLS_20261029.md](RETURN_ANATOMY_EFFECTIVE_CONTROLS_20261029.md).
+
+### Step 154 handoff
+
+Tier 1 | Hierarchical multiscale block edits (16/8/4/2/1) vs BE3 | INCOMPLETE: saved step121 packets record accepted plans and aggregate rejection counts, but lack individual discarded plans for direct historical authentication; full precheck and pilot not run. No Eye input or readable text; no source-law conclusion.
+
+The two saved confirmation archives authenticated, and the selected 16 packets contain four aggregate rejected attempts. The requested full precheck was not completed, so no fresh synthetic cases or shape comparison were run.
+
+Source report: [TC_MULTISCALE_SOURCE_SCREEN_20261029.md](TC_MULTISCALE_SOURCE_SCREEN_20261029.md).
+
+### Step 155 handoff
+
+The Eye's fitted-template D66 extremity is not confirmed by the four requested marginal shape statistics, and removing E1/W1 preserves its rank1/257 D66 against TB3/TB6. The requested PAIR-CARRIED rule formally fires for35/36 deletions, but the uncut Eye is already inside all four TB3 central95% intervals, so this does not identify a carrying pair; no readable text appeared.
+
+| Date / Tier / ID | Hypothesis | Test / expectation | Result | Receipt |
+|---|---|---|---|---|
+|2026-10-29 /1 /155a|Independent lag conventions reproduce saved profiles|16 TB3+16 O3; full5 bins, opportunities,S2,D66; TB3 all64 lags|PASS, all32; Eye published-count S2=66,D66=.568639415451; no discrepancy|[report](LAG_SHAPE_REDTEAM_20261029.md), [gate](../results/lag_shape_redteam_20261029/STAGE0.json)|
+|2026-10-29 /1 /155b|Own-template selection explains D66 rank1|Self-derived early/flat template; S2>=20; rank1 versus same-cohort peers|UNCLEAR overall: TB3 11/239=.046025; TB6 13/221=.058824 SELECTION-EXPLAINED;141 9/233=.038627; drops17/35/23|[selection](../results/lag_shape_redteam_20261029/STAGE1.json)|
+|2026-10-29 /1 /155c|Non-Eye-fitted marginals confirm shape obstruction|Frozen F_early,F_late,weighted log slope,R_early/R_flat;99,999-permutation pilot;8 cohorts,2 S2 modes;Holm64|UNCLEAR, obstruction NOT CONFIRMED; pilot p=.00007/.00048/.00001/.00001; uncut TB3 all4 raw central95;no corrected central98 exclusion|[ranks](../results/lag_shape_redteam_20261029/rank_tables.csv)|
+|2026-10-29 /1 /155d|One pair carries the shape obstruction|One authorised published pair-count pass;36 pair+9 message deletions matched on all synthetic packets|Formal PAIR-CARRIED35/36 under requested rule, non-localizing because baseline already central95; drop E1/W1 counts3/8/12/25/16,S2=48,D66=.601768 still1/257 TB3/TB6|[profiles](../results/lag_shape_redteam_20261029/STAGE3.json), [deletion ranks](../results/lag_shape_redteam_20261029/deletion_rank_tables.csv)|
+|2026-10-29 /1 /155e|E1/W1's13 equal ticks behave like flat independent occupancy|Direct saved TB3 fixed-window count, relative-deck support identity on shared tokens|UNCLEAR:0/25613-equal windows and0/25613-step reader-avoidance paths;only1 shared-plaintext window(0/1),so no stable shared-source probability;one-time p_t law is not a run probability|[run receipt](../results/lag_shape_redteam_20261029/RUN13.json)|
+
+NEXT: Calibrate longest contiguous return runs, correcting for pair and window selection, on fresh TC+BE(3) packets with source-matched controls. Not started.
+
+Source report: [LAG_SHAPE_REDTEAM_20261029.md](LAG_SHAPE_REDTEAM_20261029.md).
 
 ## Flat return-rate theory — October 29, 2026
 
