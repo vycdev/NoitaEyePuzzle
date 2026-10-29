@@ -2,7 +2,7 @@
 from pathlib import Path
 import subprocess,hashlib,json,re
 O=Path(__file__).resolve().parent;R=O.parents[1];ledger=(R/'notes/IDEAS.md').read_text();checks=[]
-for name in ['LEDGER_FOLD.json','LEDGER_FOLD_LATE.json','LEDGER_FOLD_CLOSEOUT.json','LEDGER_FOLD_FINAL.json']:
+for name in ['LEDGER_FOLD.json','LEDGER_FOLD_LATE.json','LEDGER_FOLD_CLOSEOUT.json','LEDGER_FOLD_FINAL.json','LEDGER_FOLD_SYNC.json']:
  for rec in json.loads((O/name).read_text())['handoffs']:
   path=rec['path']
   try:raw=subprocess.check_output(['git','show','HEAD:'+path],cwd=R,stderr=subprocess.DEVNULL)
@@ -14,6 +14,6 @@ for name in ['LEDGER_FOLD.json','LEDGER_FOLD_LATE.json','LEDGER_FOLD_CLOSEOUT.js
   lines=[s for s in content.splitlines() if s.strip() and not s.startswith('#')]
   missing=[s for s in lines if s not in ledger];assert not missing,(path,missing)
   checks.append({'step':rec['step'],'source_sha256_matches':True,'all_original_nonheading_lines_preserved':True,'lines':len(lines)})
-assert len(checks)==30 and len({x['step'] for x in checks})==30
+assert len(checks)==33 and len({x['step'] for x in checks})==33
 (O/'FOLD_INTEGRITY.json').write_text(json.dumps({'handoffs':len(checks),'original_nonheading_lines':sum(x['lines'] for x in checks),'all_pass':True,'checks':checks},indent=2)+'\n')
 print(json.dumps({'handoffs':len(checks),'original_nonheading_lines':sum(x['lines'] for x in checks),'all_pass':True}))

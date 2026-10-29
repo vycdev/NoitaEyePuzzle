@@ -38,4 +38,4 @@ Every Monte Carlo cell has4,000 independent pair or packet units. Supplied suppo
 
 The finite audit directly enumerates870 unequal letter pairs per eight fixed keys,5,040 seven-site permutations and144 class-preserving3/4-site permutations. Its deterministic checks do not depend on Monte Carlo z-scores.
 
-The `fold*.py` files document already completed ledger mutations. **Do not rerun them as research reproduction**: their original inputs were explicitly deleted after folding, as requested. Fold receipts preserve the original handoff hashes and counts; Git retains their original content.
+The `fold*.py` and `update_ledger.py` files document already completed ledger mutations. **Do not rerun them as research reproduction**: their original inputs were explicitly deleted after folding, as requested. Fold receipts preserve the original handoff hashes and counts; Git retains their original content.

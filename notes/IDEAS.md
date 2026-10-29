@@ -1,4 +1,4 @@
-On October 29, 2026, we combined thirty lane handoffs containing seventy-four research rows and studied what a steady return rate can reveal.
+On October 29, 2026, we combined thirty-three lane handoffs containing eighty-one research rows and studied what a steady return rate can reveal.
 A single changed letter can produce steady returns, so that pattern alone does not reveal how many physical sites changed or how many later letters differ.
 Of 157 simulation settings, 133 met the strict comparison in every lag bin and 24 failed it, with every failure retained.
 The two-group deck with short source edits remains a conditional lead, while later lane checks still fail to explain the full return shape.
@@ -17,13 +17,51 @@ Owner/orchestrator step122/lane1, synthetic Tier1. [Report](FLAT_HAZARD_THEORY_2
 |2026-10-29 / Tier1 / FHT122-single|One legal fork may produce flat returns without later differences.|Legal m8/12/16/20 uniform+TC witnesses withk3;additionaluniform20k78;4000pairs each.|NOTHING / pathwise equality equals fixed-reader choice onall36000pairs;flatp1/16,0lateredits;7/9every-bin2SE,2fail.|Artificial two-letter source and unusual keys;logical existence only,not full Eye explanation.|
 |2026-10-29 / Tier1 / FHT122-bits|A valid stationary-reader assumption would restrict support choices.|Exact iid total+shape proxy95 rule; parity/distance counts;5040global+144class permutations.|UNCLEAR / globalmixk77–79,m20only,28.605supportbits or22.230after83rotations;unconditionalbounds77.605/82.908/~83/~83bits.|Flatness alone gives no lowerk bound or this reduction; support bits are not key entropy; no actual solver domain pruned.|
 |2026-10-29 / Tier1 / FHT122-geometry|Published pair censoring must be accounted for before a rate comparison.|All36published lengths/prefixes,windows16/32/64.|NOTHING /576/1152/2304opportunities,0censor,minavailable73;window32rate.0572917,late64half.0147569.|Published constants only;flat applieswindow32;initial35-entry/group transcription stopped before scores and was corrected prospectively for table.|
-|2026-10-29 / Tier1 / FHT122-fold|Shared ledger must retain lane verdicts and stops.|Fold30handoffs/74rows with original hashes,including late119/121/124–140;source reports linked.|NOTHING / documentation only;113proceduralINCOMPLETE,114WEAK,111WINDOW-STABLE,112/115/117stops preserved alongside qualified later followups.|No rerun or retrospective gate credit;AGENTS unchanged.|
+|2026-10-29 / Tier1 / FHT122-fold|Shared ledger must retain lane verdicts and stops.|Fold33handoffs/81rows with original hashes,including late119/121/124–143;source reports linked.|NOTHING / documentation only;113proceduralINCOMPLETE,114WEAK,111WINDOW-STABLE,112/115/117stops preserved alongside qualified later followups.|No rerun or retrospective gate credit;AGENTS unchanged.|
 
 NEXT: Measure action-key identifiability with S and readers supplied on fresh TC+BE(3) differential-return plants against same-source wrong-key and lag-only controls.
 
-## Lane handoffs 104 and 109–140 — October 29, 2026
+## Lane handoffs 104 and 109–143 — October 29, 2026
 
 Steps 118 and 120 arrived on the first pull/rebase and are included. Documentation fold only; original verdicts, stop conditions and scope are retained below. No experiment was rerun and no recovery credit is added.
+
+### Step 143 handoff
+
+The selected m24-L3 red-team stopped before the mandatory precheck passed, so it produced no fresh pilot or confirmation and no readable Eye text. A conditional mechanics smoke test passed, but it does not reproduce the historical seeded key and reader law or validate the selected screen.
+
+| Tier | Task | Test | Result | Scope |
+|---|---|---|---|---|
+| 1 | m24-L3 independent red-team | Spec-first reconstruction and pinned historical replay required before fresh draws | INCOMPLETE; no PRECHECK_PASS, pilot or main | Conditional 27-action/729-exclusion/1027-symbol physical smoke check passed; historical selected 55/40/0 of 128 is not independently confirmed. [Report](TC_M24_SELECTED_REDTEAM_20261029.md). |
+
+Source report: [Tc M24 Selected Redteam 20261029](TC_M24_SELECTED_REDTEAM_20261029.md).
+
+### Step 141 handoff
+
+The independent TC plus BE(3) rebuild passes its complete pre-draw replay and binding pilot, then meets the stricter confirmation thresholds with 173 corners, 139 triples and 11 onset corners out of 256. Both languages contain the published S2 count, but the pooled lag profile still declines strongly; no readable Eye plaintext appeared and no Eye data was read or fitted.
+
+| Date / tier / ID | Hypothesis | Test | Result | Scope |
+|---|---|---|---|---|
+|2026-10-29 /Tier1 /141-precheck|An independent implementation reproduces the TC+BE lead before new draws.|Authenticated first8 TB3+8 TB6 saved confirmations; independent ciphertext/scatter/source-plan/key-transcript/scalar/onset/structure replay; all controls hashed before pilot.|PASS16/16;16,432 characters;2,592 numeric comparisons; max error7.674e-13; complete precheck14:31:04UTC before first draw14:31:23UTC.|Frozen detector and nine books shared; RNG algorithm shared but ported; all other executable components rebuilt; two explained pre-draw corrections preserved.|
+|2026-10-29 /Tier1 /141-pilot|BE(3) lowers TC E8 while keeping structure.|32 paired TB3/T0, namespace141000000, balanced EN/FI; inherited one-sided tie/continuity MW; every structure item>=4/32.|PASS U297,p=.001986136; E8 medians.471217/.583890; both structure28,30,32,27,30,20; TB3 b median147.667. Descriptive paired sign p=.0550921.|Binding MW passes; sign test supplies no separate significance claim; all saved checks precede fresh draws.|
+|2026-10-29 /Tier1 /141-confirm|TC+BE(3) independently reaches the frozen onset-corner thresholds.|256 fresh TB3,128EN/128FI, all9books; sealed scores; onset>=10,corner>=160,triple>=120,pooled JOINT and every structure>=26.|REPLICATED:173 corners/139 triples/11 onset corners; JOINT true; structure239,247,247,232,243,149; doubles/UNKNOWN0.|Prior-conditional synthetic compatibility, no cipher SIGNAL/Tier2/recovery credit; unchanged rounded thresholds.|
+|2026-10-29 /Tier1 /141-language|S2 compatibility survives separate language reports.|Descriptive inverse-ECDF ranks4/125 on128 per language.|EN S2[15,77],FI[18,73],both contain66; EN corners/triples/onsets89/73/4,FI84/66/7.|Not part of the pooled verdict; no book or language selection.|
+|2026-10-29 /Tier1 /141-lag|The onset-corner lead also explains the full pooled return profile.|Descriptive pooled lags1–4/5–8/9–16/17–32/33–64 vs supplied Eye counts.|Synthetic rates.07378472/.05552843/.03386773/.01874457/.01426188 vs Eye.02777778/.07638889/.05902778/.05902778/.01475694; declining shape remains unexplained.|No profile significance claim, new Eye computation or score-based rejection; source conditioning247 opening rejects for256 accepted.|
+
+Report: [TC_BE3_REDTEAM_20261029.md](TC_BE3_REDTEAM_20261029.md). Compact receipts: `results/tc_be3_redteam_20261029/`. Shared ledgers/maps/README/AGENTS unchanged; all320 new supplied-key packets pass framing/key/physical checks,328,640 characters,zero guards/doubles.
+
+NEXT: Test a frozen multiscale block-edit source on fresh synthetic TC packets, with the full lag profile and complete pre-draw replay as binding gates.
+
+Source report: [Tc Be3 Redteam 20261029](TC_BE3_REDTEAM_20261029.md).
+
+### Step 137 handoff
+
+| Tier | Task | Result | Evidence |
+| --- | --- | --- | --- |
+| 1 | Audit opening-tree rejection versus first-proposal column rollback for fixed TB3 / TC-m16-L3 | 256 paired trials: corner 179 vs 179, paired difference 0.000 [−0.0391, 0.0391]; onset 14 vs 18, difference −0.0156 [−0.0430, 0.0117]. Neither meets the frozen materiality rule. | [Report](BE_TREE_CONDITIONING_20261029.md); [receipts](../results/be_tree_conditioning_20261029/) |
+
+Replaying the historical packets and the new pilot passed; in the main cohort 126 of 256 first proposals violated the tree. The comparison includes changed edit severity and does not isolate rejection or establish equivalence; no readable text or Eye fit appeared.
+
+Source report: [Be Tree Conditioning 20261029](BE_TREE_CONDITIONING_20261029.md).
 
 ### Step 140 handoff
 
