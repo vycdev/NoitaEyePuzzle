@@ -1,0 +1,209 @@
+{
+  "grid": {
+    "6": {
+      "0": {
+        "n64": 0.2794873203400643,
+        "n128": 0.6528688501476787,
+        "n512": 0.9997497079174074,
+        "first_n80": 176
+      },
+      "1": {
+        "n64": 0.3792702095146674,
+        "n128": 0.8293713697039754,
+        "n512": 0.9999982021148508,
+        "first_n80": 128
+      },
+      "2": {
+        "n64": 0.703020741673466,
+        "n128": 0.9974525304110856,
+        "n512": 0.9999999999999998,
+        "first_n80": 80
+      }
+    },
+    "8": {
+      "0": {
+        "n64": 0.5981781190704305,
+        "n128": 0.9348703702501081,
+        "n512": 0.99999999412918,
+        "first_n80": 96
+      },
+      "1": {
+        "n64": 0.7296730183786828,
+        "n128": 0.9853935656495867,
+        "n512": 0.9999999999993274,
+        "first_n80": 80
+      },
+      "2": {
+        "n64": 0.9682523921493592,
+        "n128": 0.999997055263883,
+        "n512": 1.0,
+        "first_n80": 64
+      }
+    },
+    "10": {
+      "0": {
+        "n64": 0.8346118753437137,
+        "n128": 0.9944089578612142,
+        "n512": 0.9999999999999937,
+        "first_n80": 64
+      },
+      "1": {
+        "n64": 0.9245694478489422,
+        "n128": 0.9994465722859049,
+        "n512": 1.0,
+        "first_n80": 64
+      },
+      "2": {
+        "n64": 0.9985483969208225,
+        "n128": 0.9999999991168123,
+        "n512": 0.9999999999999994,
+        "first_n80": 64
+      }
+    }
+  },
+  "sensitivity": {
+    "TB3-S0": {
+      "empirical128": 0.0,
+      "one_pair_perturbation_min": 0.0,
+      "one_pair_perturbation_max": 0.10734875056369671,
+      "interpretation": "local one-observation sensitivity, not a confidence interval"
+    },
+    "DP2-S0": {
+      "empirical128": 0.9348703702501081,
+      "one_pair_perturbation_min": 0.5320090276632188,
+      "one_pair_perturbation_max": 0.9994465722859049,
+      "interpretation": "local one-observation sensitivity, not a confidence interval"
+    },
+    "GX-S0": {
+      "empirical128": 0.9994465722859049,
+      "one_pair_perturbation_min": 0.9348703702501081,
+      "one_pair_perturbation_max": 0.9999999999999211,
+      "interpretation": "local one-observation sensitivity, not a confidence interval"
+    },
+    "TB3-S1": {
+      "empirical128": 0.10734875056369671,
+      "one_pair_perturbation_min": 0.0,
+      "one_pair_perturbation_max": 0.6945290012091242,
+      "interpretation": "local one-observation sensitivity, not a confidence interval"
+    },
+    "DP2-S1": {
+      "empirical128": 0.9994465722859049,
+      "one_pair_perturbation_min": 0.9348703702501081,
+      "one_pair_perturbation_max": 0.9999999999999211,
+      "interpretation": "local one-observation sensitivity, not a confidence interval"
+    },
+    "GX-S1": {
+      "empirical128": 0.9994465722859049,
+      "one_pair_perturbation_min": 0.9348703702501081,
+      "one_pair_perturbation_max": 0.9999999999999211,
+      "interpretation": "local one-observation sensitivity, not a confidence interval"
+    }
+  },
+  "physical": [
+    {
+      "cohort": 1,
+      "table": [
+        42,
+        1,
+        20,
+        1
+      ],
+      "counts": {
+        "reference": 2,
+        "candidate": 21,
+        "discordance": 21
+      },
+      "clopper_pearson95": {
+        "reference": [
+          0.0038071813818723694,
+          0.10837052222451712
+        ],
+        "candidate": [
+          0.21587199889372466,
+          0.45687678677855953
+        ],
+        "discordance": [
+          0.21587199889372466,
+          0.45687678677855953
+        ]
+      },
+      "summaries": {
+        "TB3-S0": {
+          "b_median": 201.86301369863014,
+          "C6_median": 79.40981735159818,
+          "S2_median": 35.5,
+          "E8_median": 0.4161255411255411,
+          "E8_undefined": 0,
+          "S2_range": [
+            11,
+            100
+          ]
+        },
+        "DP2-S0": {
+          "b_median": 159.51027397260276,
+          "C6_median": 40.37328767123287,
+          "S2_median": 17.5,
+          "E8_median": 0.22474747474747475,
+          "E8_undefined": 0,
+          "S2_range": [
+            6,
+            44
+          ]
+        }
+      }
+    },
+    {
+      "cohort": 2,
+      "table": [
+        48,
+        2,
+        13,
+        1
+      ],
+      "counts": {
+        "reference": 3,
+        "candidate": 14,
+        "discordance": 15
+      },
+      "clopper_pearson95": {
+        "reference": [
+          0.009773074954456548,
+          0.13093573724140584
+        ],
+        "candidate": [
+          0.12506827371524631,
+          0.3396963118152601
+        ],
+        "discordance": [
+          0.13751547844059608,
+          0.356934110396266
+        ]
+      },
+      "summaries": {
+        "TB3-S0": {
+          "b_median": 198.83105022831052,
+          "C6_median": 85.09474885844749,
+          "S2_median": 34.0,
+          "E8_median": 0.4444444444444444,
+          "E8_undefined": 0,
+          "S2_range": [
+            10,
+            66
+          ]
+        },
+        "DP2-S0": {
+          "b_median": 155.6255707762557,
+          "C6_median": 36.48858447488585,
+          "S2_median": 19.0,
+          "E8_median": 0.25,
+          "E8_undefined": 0,
+          "S2_range": [
+            4,
+            49
+          ]
+        }
+      }
+    }
+  ],
+  "checks": "actual CSV exports: 128 unique complete rows per cohort; duplicate and missing identities rejected"
+}
