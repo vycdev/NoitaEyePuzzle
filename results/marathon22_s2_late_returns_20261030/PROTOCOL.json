@@ -1,0 +1,112 @@
+{
+  "step": 370,
+  "namespace": 370000000,
+  "synthetic_only": true,
+  "main_data_root": "/Users/vycdev/code/NoitaEyePuzzle",
+  "source": "Unchanged271 A+BE3 with exact opening trie, nine pinned books; EDIT_NAMESPACE271000000, fresh trial IDs; no source intervention.",
+  "arms": [
+    "LF4",
+    "K0",
+    "TC4",
+    "DP8",
+    "NT8",
+    "IP8"
+  ],
+  "selection": [
+    "TC4",
+    "DP8",
+    "NT8",
+    "IP8"
+  ],
+  "added_key_bits": 0,
+  "main": {
+    "n": 32,
+    "english": 16,
+    "finnish": 16,
+    "seeds": [
+      370200006,
+      370200000,
+      370200007,
+      370200001,
+      370200008,
+      370200002,
+      370200015,
+      370200003,
+      370200016,
+      370200004,
+      370200017,
+      370200005,
+      370200024,
+      370200009,
+      370200025,
+      370200010,
+      370200026,
+      370200011,
+      370200033,
+      370200012,
+      370200034,
+      370200013,
+      370200035,
+      370200014,
+      370200042,
+      370200018,
+      370200043,
+      370200019,
+      370200044,
+      370200020,
+      370200051,
+      370200021
+    ],
+    "success": {
+      "S2_median_band": [
+        55,
+        80
+      ],
+      "E8_median_max": 0.227,
+      "joint_six_floor_minimum": 4,
+      "zero_doubles": true,
+      "floors": "No one-sided exact paired floor deterioration test rejects at .05 after Holm across all six floors times the surviving candidate arms. This operational no-detected-worsening rule is not a zero-margin noninferiority proof."
+    },
+    "S2_test": "Exact one-sided paired sign test for positive arm-minus-LF4 S2, remove exact zero ties, Holm over all main candidate arms; report even though the success band is the binding S2 criterion.",
+    "pareto": "Minimize absolute median S2 distance from66 and E8; maximize joint six-floor pass rate and ten-item card coverage. No run/mask endpoint."
+  },
+  "pilot": {
+    "n": 8,
+    "english": 4,
+    "finnish": 4,
+    "seeds": [
+      370100000,
+      370100001,
+      370100007,
+      370100002,
+      370100008,
+      370100003,
+      370100009,
+      370100004
+    ],
+    "separation": "Project n32 exact paired-sign power from empirical pilot positive/negative/tie probabilities, at conservative alpha .05/4. Advance each arm with projected power>=.8 and more positive than negative differences. If none, PILOT_STOP. No E8/floor screen or parameter tuning at pilot."
+  },
+  "plant": {
+    "shift": 20,
+    "namespace": 370050000,
+    "replicates": 2048,
+    "planned_groups": 32,
+    "method": "Artificial LF4 S2 count shift+20 in late available lag cells; balanced whole-group resamples enter serialized production finalizer, detect at conservative .0125; exact one-sided95 detection lower bound>=.8. Not a physical cipher plant."
+  },
+  "null": "One own null for every original; all original detected block kernels under common feasible relabelling, exact per-body histograms, opening+fork sites fixed, no doubles;2048 feasible transposition proposals plus residual shuffle. Not mixing-certified, no independent negative-control p-value.",
+  "budgets": {
+    "total_awake": 12600,
+    "stage1_max": 2700,
+    "stage2_max": 2400,
+    "delivery_reserve": 600
+  },
+  "verdicts": [
+    "CANDIDATE",
+    "PARTIAL",
+    "NONE",
+    "PILOT_STOP",
+    "IDEAS_ONLY"
+  ],
+  "recovery_gate": "98% plus proven equivalence remains unchanged and untested",
+  "scopes": "No Eye input/read/hash/fit; published scalar references only. No13-run/mask analysis, lane371 or prohibited running-step paths."
+}

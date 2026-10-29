@@ -1,0 +1,77 @@
+{
+  "planned_groups": 32,
+  "alpha_family": 0.05,
+  "conservative_per_arm_alpha": 0.0125,
+  "method": "Exact plug-in multinomial projection of pilot whole-group sign outcomes; no guarantee against pilot uncertainty.",
+  "arms": {
+    "TC4": {
+      "n": 8,
+      "positive": 8,
+      "negative": 0,
+      "ties": 0,
+      "nonzero": 8,
+      "numerator": 1,
+      "denominator": 256,
+      "p": 0.00390625,
+      "raw_floor": 0.00390625,
+      "median_difference": 40.5,
+      "Holm_p": 0.015625,
+      "projected_power": 1.0,
+      "separable": true
+    },
+    "DP8": {
+      "n": 8,
+      "positive": 8,
+      "negative": 0,
+      "ties": 0,
+      "nonzero": 8,
+      "numerator": 1,
+      "denominator": 256,
+      "p": 0.00390625,
+      "raw_floor": 0.00390625,
+      "median_difference": 99.5,
+      "Holm_p": 0.015625,
+      "projected_power": 1.0,
+      "separable": true
+    },
+    "NT8": {
+      "n": 8,
+      "positive": 8,
+      "negative": 0,
+      "ties": 0,
+      "nonzero": 8,
+      "numerator": 1,
+      "denominator": 256,
+      "p": 0.00390625,
+      "raw_floor": 0.00390625,
+      "median_difference": 133.0,
+      "Holm_p": 0.015625,
+      "projected_power": 1.0,
+      "separable": true
+    },
+    "IP8": {
+      "n": 8,
+      "positive": 2,
+      "negative": 6,
+      "ties": 0,
+      "nonzero": 8,
+      "numerator": 247,
+      "denominator": 256,
+      "p": 0.96484375,
+      "raw_floor": 0.00390625,
+      "median_difference": -2.0,
+      "Holm_p": 0.96484375,
+      "projected_power": 3.410731025675672e-08,
+      "separable": false
+    }
+  },
+  "plant": {
+    "shift": 20,
+    "replicates": 2048,
+    "detections": 2048,
+    "projected_power": 1.0,
+    "lower_one_sided95": 0.9985383094126193,
+    "passes": true,
+    "scope": "Artificial S2 count fixture, not a realizable cipher. Balanced whole-group resampling; serialized production main finalizer used."
+  }
+}
