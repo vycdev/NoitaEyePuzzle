@@ -1,0 +1,3 @@
+# Regeneration and preservation
+
+Do not overwrite or reseal this failed run. `generated/selected.json` and `generated/predictions.jsonl` are ignored task-local bulk; their size and SHA-256 are in GENERATED_MANIFEST.json. The scripts were frozen in PREPARATION_SEAL.json. Given the exact authenticated cross-clone inputs and pinned codec closure, `node census.cjs select` and `node census.cjs pilot` reconstruct the selection and pilot; `node validate.cjs pilot` checks it. A new prediction run must use a separately named output location and a new protocol, wait for the writer's successful exit before computing the seal, and must not treat this exposed exercise as blind. This archived failure cannot be regraded.
