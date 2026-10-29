@@ -1,0 +1,194 @@
+{
+  "status": "PASS",
+  "rows": 3200,
+  "cohorts": 19,
+  "max_abs_error": {
+    "flatness": 2.2737367544323206e-13,
+    "b": 2.2737367544323206e-13,
+    "C6": 2.2737367544323206e-13,
+    "S2": 0.0
+  },
+  "independent_rank_tables": 19,
+  "physical_cohorts": 19,
+  "physical_witnesses": 5,
+  "unexpected": [],
+  "relation_changes": [
+    {
+      "uid": "tc_late_onset|confirm|TB6|none|121200141",
+      "source": "201",
+      "field": "b",
+      "fraction": [
+        8096,
+        73
+      ],
+      "exact_relation": [
+        false,
+        true,
+        false
+      ],
+      "float_relation": [
+        false,
+        false,
+        true
+      ],
+      "reason": "exact mathematical tie or rounded published reference"
+    },
+    {
+      "uid": "tc_leak_m_screen|screen|TC-m24-L1|none|134100010",
+      "source": "201",
+      "field": "b",
+      "fraction": [
+        8096,
+        73
+      ],
+      "exact_relation": [
+        false,
+        true,
+        false
+      ],
+      "float_relation": [
+        false,
+        false,
+        true
+      ],
+      "reason": "exact mathematical tie or rounded published reference"
+    },
+    {
+      "uid": "tc_leak_m_screen|screen|TC-m20-L1|none|134100094",
+      "source": "201",
+      "field": "flatness",
+      "fraction": [
+        159644,
+        1027
+      ],
+      "exact_relation": [
+        false,
+        true,
+        false
+      ],
+      "float_relation": [
+        false,
+        false,
+        true
+      ],
+      "reason": "exact mathematical tie or rounded published reference"
+    },
+    {
+      "uid": "marathon13|screen|TS4|shuffle|148100085",
+      "source": "201",
+      "field": "b",
+      "fraction": [
+        8096,
+        73
+      ],
+      "exact_relation": [
+        false,
+        true,
+        false
+      ],
+      "float_relation": [
+        false,
+        false,
+        true
+      ],
+      "reason": "exact mathematical tie or rounded published reference"
+    },
+    {
+      "uid": "marathon13|confirm|TS4|shuffle|148200128",
+      "source": "201",
+      "field": "flatness",
+      "fraction": [
+        159644,
+        1027
+      ],
+      "exact_relation": [
+        false,
+        true,
+        false
+      ],
+      "float_relation": [
+        false,
+        false,
+        true
+      ],
+      "reason": "exact mathematical tie or rounded published reference"
+    }
+  ],
+  "rank_changes": [
+    {
+      "cohort": "tc_late_onset|confirm|TB6|none",
+      "field": "b",
+      "source": "201",
+      "exact": {
+        "lower": 67,
+        "equal": 1,
+        "upper": 188
+      },
+      "legacy": {
+        "lower": 67,
+        "equal": 0,
+        "upper": 189
+      }
+    },
+    {
+      "cohort": "tc_leak_m_screen|screen|TC-m20-L1|none",
+      "field": "flatness",
+      "source": "201",
+      "exact": {
+        "lower": 96,
+        "equal": 1,
+        "upper": 31
+      },
+      "legacy": {
+        "lower": 96,
+        "equal": 0,
+        "upper": 32
+      }
+    },
+    {
+      "cohort": "tc_leak_m_screen|screen|TC-m24-L1|none",
+      "field": "b",
+      "source": "201",
+      "exact": {
+        "lower": 117,
+        "equal": 1,
+        "upper": 10
+      },
+      "legacy": {
+        "lower": 117,
+        "equal": 0,
+        "upper": 11
+      }
+    },
+    {
+      "cohort": "marathon13|screen|TS4|shuffle",
+      "field": "b",
+      "source": "201",
+      "exact": {
+        "lower": 97,
+        "equal": 1,
+        "upper": 30
+      },
+      "legacy": {
+        "lower": 97,
+        "equal": 0,
+        "upper": 31
+      }
+    },
+    {
+      "cohort": "marathon13|confirm|TS4|shuffle",
+      "field": "flatness",
+      "source": "201",
+      "exact": {
+        "lower": 162,
+        "equal": 1,
+        "upper": 93
+      },
+      "legacy": {
+        "lower": 162,
+        "equal": 0,
+        "upper": 94
+      }
+    }
+  ]
+}
