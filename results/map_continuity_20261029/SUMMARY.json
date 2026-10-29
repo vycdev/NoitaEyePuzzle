@@ -1,0 +1,111 @@
+{
+  "verdict": "TOO WEAK AT EYE LENGTH: detected cross-break configurations too rare",
+  "qualification": {
+    "m8": 3,
+    "m16": 0,
+    "full": 0
+  },
+  "denominator": 64,
+  "pilot_A": {
+    "S1": {
+      "stat": "S1",
+      "full_upper95": 0,
+      "laws": {
+        "m8": {
+          "n": 64,
+          "missing": 61,
+          "quantiles": {
+            "0.05": 0,
+            "0.5": 0,
+            "0.95": 0
+          },
+          "qualifying": 3,
+          "qualifying_rate": 0.046875,
+          "hits": 2,
+          "power": 0.03125
+        },
+        "m16": {
+          "n": 64,
+          "missing": 64,
+          "quantiles": {
+            "0.05": 0,
+            "0.5": 0,
+            "0.95": 0
+          },
+          "qualifying": 0,
+          "qualifying_rate": 0.0,
+          "hits": 0,
+          "power": 0.0
+        },
+        "full": {
+          "n": 64,
+          "missing": 64,
+          "quantiles": {
+            "0.05": 0,
+            "0.5": 0,
+            "0.95": 0
+          },
+          "qualifying": 0,
+          "qualifying_rate": 0.0
+        }
+      }
+    },
+    "S2": {
+      "stat": "S2",
+      "full_upper95": 27,
+      "laws": {
+        "m8": {
+          "n": 64,
+          "missing": 0,
+          "quantiles": {
+            "0.05": 149,
+            "0.5": 222,
+            "0.95": 318
+          },
+          "qualifying": 3,
+          "qualifying_rate": 0.046875,
+          "hits": 64,
+          "power": 1.0
+        },
+        "m16": {
+          "n": 64,
+          "missing": 0,
+          "quantiles": {
+            "0.05": 55,
+            "0.5": 95,
+            "0.95": 163
+          },
+          "qualifying": 0,
+          "qualifying_rate": 0.0,
+          "hits": 64,
+          "power": 1.0
+        },
+        "full": {
+          "n": 64,
+          "missing": 0,
+          "quantiles": {
+            "0.05": 7,
+            "0.5": 12,
+            "0.95": 27
+          },
+          "qualifying": 0,
+          "qualifying_rate": 0.0
+        }
+      }
+    }
+  },
+  "selected": "S2",
+  "pilot_B": {
+    "default": null,
+    "no_copies": null
+  },
+  "references": "NOT_RUN",
+  "Eye": "NOT_COMPUTED",
+  "full_mixing_rejected": false,
+  "m8_disfavoured": false,
+  "m16_disfavoured": false,
+  "reading": "No Eye compatibility or model-disfavour conclusion is available; false flags mean not tested, not accepted.",
+  "readable_Eye_text": false,
+  "gate_credit": 0,
+  "NEXT": "Calibrate prefix-rejoin counts as a standalone m8-versus-m16 discriminator across default and no-copy synthetic sources, without Eye access."
+}

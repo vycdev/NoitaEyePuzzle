@@ -1,3 +1,24 @@
+On October 29, 2026, we tested whether nearby repeated passages preserve the same symbol mapping across a short break.
+Only three of sixty-four artificial packets with eight swaps contained a usable passage pair, and none did with sixteen swaps or full mixing.
+A separate count of matching symbols after a shared beginning separated both swap models from full mixing in all sixty-four examples, but this first sample does not confirm that result.
+The required passage availability check failed, so we stopped before the second sample and made no new measurement on the Eye messages.
+All 192 artificial packets decoded correctly with their supplied keys, no readable Eye text appeared, and the next task is to test whether the simpler matching count can distinguish eight swaps from sixteen.
+
+## Map continuity across a break — October 29, 2026
+
+Owner/orchestrator Tier1, step83/lane1. [Report](MAP_CONTINUITY_20261029.md); [summary](../results/map_continuity_20261029/SUMMARY.json). No new Eye value/read, readable Eye text, fitting, SIGNAL or recovery-gate credit.
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier1 / MC-oracles | A preserved relation gives agreement1, random relations agree at chance, and one-position shifts remain eligible. | Freeze S1/S2, G8/offset1; exact/shift/random/identity/missing controls. | NOTHING / PASS: exact1;shift1;random61/4608=.013238 vs1/83;identity3;offset2/gap9excluded. | Hand relation maps; shared detector/source/key priors retained. |
+| 2026-10-29 / Tier1 / MC-crossbreak | Eye-length detected nearby segments supply enough map comparisons to separate m8 from full. | Fresh64/law m8/m16/full; default totalEye; all missing retained. | NOTHING / STOP: qualifying3/64m8,0/64m16,0/64full;S1 powers2/64=3.125%,0/64. | 3<32mandatory qualification gate;too few detected configurations under frozen source,not mechanism exclusion. |
+| 2026-10-29 / Tier1 / MC-prefix | Prefix identity returns retain sparse-action continuity. | Same PilotA;32positions after first mismatch;strictlyabovefull95point27;choosehighestm8power. | UNCLEAR / S2 SELECTED:64/64m8 and64/64m16;medians222/95/full12. | Qualification gate stillfails;PilotB default/no-copy,refs,T_v2andEyeNOT_RUN;nofullrejectionorm8/m16disfavour. |
+| 2026-10-29 / Tier1 / MC-validation | Independent reconstruction reproduces new statistics and packet validity. | Rebuild arrowsfromciphertext/pairconditions inPython;seeded16sample;allroundtrips. | NOTHING / PASS:80fieldchecks0differences;192packets/197184chars;0doubles. | Synthetic supplied keys only;zeroowner-gatecredit. |
+
+NEXT: Calibrate prefix-rejoin counts as a standalone m8-versus-m16 discriminator across default and no-copy synthetic sources, without Eye access.
+
+## Previous daily summary and ledger
+
 On October 29, 2026, we independently rebuilt the published checklist from the original Eye glyphs and matched every requested value.
 We regenerated all 2,800 older artificial packets exactly and reproduced every known checklist decision, while one older closure count remained unresolved.
 Both newly written encoders passed their small checks and correctly decoded every new artificial packet.
