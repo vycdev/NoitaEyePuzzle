@@ -1,6 +1,183 @@
 On October 29, 2026, we tested nine sparse temporary reader charts on synthetic messages from public English and Finnish books.
 Two charts kept all six repeated-pattern requirements in a fresh screen, but their final comparison did not establish a reliable improvement.
 The small exact calculations had no disagreements, and all 336 generated message sets decoded, re-encrypted, and replayed exactly.
+We folded 14 arriving handoffs containing 23 new row versions, preserving their limits and unfinished work, after an empty initial ledger fold.
+No readable Eye text appeared, and the next useful test must compare each chart against the same persistent deck rules to remove the baseline mismatch.
+
+## Step283 lane1 handoff fold — October29,2026
+
+14 handoffs / 23 new row versions; full caveats retained.
+
+<!-- step283-fold sha256:b6e7c378c12cfe639bf32f1b35487ab25ee6144b424596f881bf64e4bb1f4717 path:notes/pending/step187_IDEAS_ROWS.md -->
+
+We built a deck propagator and checked that it finds exactly every consistent key in the declared tiny models. It found no full-size development key in four 45-minute runs, so fresh held-out tests and nulls were not run and no readable text was recovered.
+
+| ID / tier | Hypothesis and expected observation | Test | Result and numerical line | Scope / receipts |
+|---|---|---|---|---|
+| 187a / Tier1 | Partial-permutation propagation preserves every legal key class and enumerates every consistent tiny tuple. | Independent complete-key physical enumeration versus complete solver solution sets at N5/N7/N9, m0/m1/m2 and corruptions. | UNCLEAR for recovery; implementation PASS: pre-batch10/10, 40,264,800 legal gauge-key evaluations, positive counts1/2/8/1/4, zero corrupted survivors;16 restart controls and1152 Delta checks pass. | Tiny alphabets A1/A2; complete declared models, not full-size power. TINY.json, CONTROLS.json. |
+| 187b / Tier1 | A purpose-built exact-m deck propagator can recover a legal key from full-size known text, with no component supplied. Expected>=3/4 exact three-body fits. | Frozen code/inputs/caps, step123 pilot_0..3, N83/m8,317 characters each,2700s/case, one worker. | UNCLEAR for the family; capability FAIL0/4, all UNKNOWN;99,305,276 nodes, zero complete-key leaves; max depths1259/794/1494/1162. Exact-m distance rejects60,134,398 nodes; element/card paths30,597,311. Full-prefix nogoods give0 recorded prunes. | No causal component ablation or model exclusion. DEVELOPMENT.json, SEARCH_STALL.json, OUTPUT_SEALS.jsonl. |
+| 187c / Tier1 | Passing the known-text development rung supports a frozen fresh held-out prediction test. | Apply the task's stop-on-failure rule; audit frozen pins, seals and full-size supplied-key controls. | NOT_RUN gated: fresh0/4 attempted; held-out accuracy unmeasured; fresh nulls0/2 attempted/outcomes unmeasured; m16 probe not run. Post-seal3/3 N83 supplied keys replay3081 characters,6/6 corruption/parity controls reject,6/6 broader arbitrary-S tiny set comparisons match. | Zero Eye reads/hashes/fits, owner-gate credit, new cipher SIGNAL or recovered readable text. FRESH_RUNG.json, VALIDATION.json. |
+
+Report: [KNOWN_TEXT_PROPAGATOR_RUNG_20261029.md](KNOWN_TEXT_PROPAGATOR_RUNG_20261029.md). Compact receipts: results/known_text_propagator_rung_20261029/. Shared ledgers/maps/rules and historical artifacts are unchanged; bulk/temp/cache stay task-local and ignored. macOS refused nice; below-normal priority is unconfirmed. No package installation, private fixture/historical evaluator key, game/saves/login/contact/external research post, other-process intervention, settings or power/event logs.
+
+NEXT: Test the same m8 propagator on the four development packets with S and readers supplied.
+
+<!-- /step283-fold -->
+
+<!-- step283-fold sha256:f776eab529ae389bdfddb5014a895249a6ecd7bf9d3e8838aeda11be4e987d75 path:notes/pending/step270_IDEAS_ROWS.md -->
+
+### Step270 lane5 handoff
+
+The bounded ciphertext-only TC sampler reproduced both exact N7 oracles, passed all three controls on 8/8 packets, and reached 98% on 7/8 development packets. The fresh rung passed with 4/4 plants and 0/4 accepted nulls; larger-N results are descriptive, with no readable text or owner-gate credit.
+
+| Tier | Hypothesis / expected observation | Test | Result | Numerical receipt |
+|---|---|---|---|---|
+| 1 | A bounded factorized-prior search can reach the exact reduced N7 ciphertext posterior without full tuple enumeration. |2 exact oracle replays,3 required controls,8 development packets at468 characters. |PASS; 7/8 at98%. |Oracle2/2; supplied/corruption/yield8/8 each; search/info misses0/1; 483.278s. |
+| 1 | Frozen N7 recovery rejects opening/no-double matched random nulls. |4 fresh plants+4 nulls; exact posterior/census after output seal. |PASS: plants4/4, nulls accepted0/4. |Nulls4/4 certified no TC key; search/info misses0/0; 482.629s. |
+| 1 | The identical search remains productive at N9/11. |2 fresh plants each, 476/548 characters, same caps. |UNCLEAR for information; descriptive scaling. |N9 >=98%: 1/2 (100%/96.2185%); N11: 0/2 outputs (one 180s scoring cap, one no complete witness); 3 search-labelled misses, 0 information-labelled; no exact oracle. |
+
+Report: [CIPHERTEXT_ONLY_RUNG_N7_20261029.md](CIPHERTEXT_ONLY_RUNG_N7_20261029.md).
+
+NEXT: Aggregate N9/N11 plaintext classes and prior counts inside the native search before representative-key verification and exact source scoring, then repeat the scaling probe.
+
+<!-- /step283-fold -->
+
+<!-- step283-fold sha256:1c513d45a5fe72ad289e1a0d349dfe74cbda128812b16448e865f0674892f8db path:notes/pending/step272_IDEAS_ROWS.md -->
+
+The independent synthetic check reproduced the short-prefix calculation and all eight selected full-message posterior calculations. No readable text appeared; every selected case had a legal set of alternatives covering all of its posterior probability within the 98% accuracy radius.
+
+| Tier | Hypothesis / test | Result | Numerical line |
+|---|---|---|---|
+| 1 | Independently rebuild the actual weighted N=7 TC prefix and eight saved full-source posteriors with physical re-encryption, exact fractions and separate distance checks. | NOTHING for a new cipher signal; exact historical fields agree. | 390,168,576 prefix cases, normalized mass 1; 8/8 complete posteriors, 8/8 legal ball mass 1, zero exact comparison differences; synthetic only, no gate credit. [Report](TC_N7_POSTERIOR_INDEPENDENT_20261029.md) |
+
+<!-- /step283-fold -->
+
+<!-- step283-fold sha256:ee6bab758eb22214dccf7fdac387703e15f92410250f333b408832e5d6cb3416 path:notes/pending/step274_IDEAS_ROWS.md -->
+
+### Step 274 handoff
+
+The independent Boolean model returned valid witnesses for all four previously exposed small synthetic known-text packets, and an independent physical audit found no mismatches across 576 ticks. Both N=20 cases took much longer than step 259's CP-SAT implementation, and exact planted-key matches do not establish uniqueness or imply an Eye solution.
+
+| Tier | Hypothesis / test | Result | Evidence and limits |
+| --- | --- | --- | --- |
+| 1 | Independently encode the same four small cycle3 R1 known-text cases in Boolean CNF with full legal actions and common reset. | UNCLEAR: 4/4 SAT, exact old/planted keys; solve 0.062/0.089/263.823/277.435s; 576/576 physical ticks and 104/104 ejection inequalities pass. | 600-key, 256-packet exhaustive barrier; 2/2 fresh N8 pilots; exposed toys, no uniqueness, no Eye fit or recovery credit. [Report](CYCLE3_R1_CNF_SECOND_ENCODING_20261029.md). |
+
+<!-- /step283-fold -->
+
+<!-- step283-fold sha256:6cfa38b5632257f6d4fadc9ade912aea3c513aa13c550dd6d95099b128bafe64 path:notes/pending/step276_IDEAS_ROWS.md -->
+
+### Step 276 — Tier 1 handoff
+
+An independent, informed rebuild reproduces the frozen fork-relative kernel's 9/28 external-cell failure, with 26/28 S2 and 10/28 E8 passes. The fit and total forecasts were sealed before evaluation, but a cell-ID correction was required after freeze and lag-bin/table reconstruction followed historical numerical exposure, so this is computational reproduction rather than a fully pre-frozen blind validation.
+
+| Date / tier / ID | Hypothesis / expected observation | Test | Result / numerical line | Limit |
+|---|---|---|---|---|
+| 2026-10-29 / Tier 1 / step276 independent kernel | An independent implementation reproduces step260's negative forecast result. | 144/144 split, 448 external candidates, 736 physical replays, scalar clock/probability oracle and historical comparison. | NOTHING / KERNEL FAIL 9/28 both versus 22 required; S2 26/28, E8 10/28; maximum coefficient difference 6.56e-15 and packet forecast difference 1.85e-13. | Exposed saved cohorts; post-freeze cell-ID repair and post-exposure bin/table reconstruction; within-group dependence and ratio-of-expectations qualification. No Eye input, readable text, recovery credit or family-wide exclusion. [Report](FORK_KERNEL_INDEPENDENT_REBUILD_20261029.md). |
+
+<!-- /step283-fold -->
+
+<!-- step283-fold sha256:8dc0f69a79a4b3ea1e21bb06a4cb41100796ed4b40f76933ed2d92364b7853f6 path:notes/pending/step278_IDEAS_ROWS.md -->
+
+| 2026-10-29 / Tier1 / cyclic bank independent rebuild | Independent synthetic physical, interval and covariance replay of the four saved mechanisms. | 224 pinned packets, 6,575 runs, 190,335 ticks; separately validated, then compared after seal. | 2,849 visited / 788 fixed-bank survivors; 2,015,125 historical scientific fields match. | Exposed selected cohort; no Eye fit, population inference or gate credit; pipeline controls are narrower than requested. |
+
+The independent rebuild reproduces the saved study's survivor and suffix results, including unequal suffix starts despite equal existence totals. Its comparison is informed by exposed aggregates, and its serial exporter did not test a worker-supervisor or hashed-footer failure path.
+
+<!-- /step283-fold -->
+
+<!-- step283-fold sha256:ea0870fd17f936a3a3dddee21a134ab7416426960c7aadbb28410b02947c48cc path:notes/pending/step279_IDEAS_ROWS.md -->
+
+| Tier | Step | Result | Evidence |
+|---|---|---|---|
+| 1 | 279 independent ten-set Eye fingerprint | PASS within fingerprint scope; 1,804 historical field checks, zero discrepancies, 28 nonzero float differences within frozen tolerance; full 18 passages and both masks independently rebuilt. | [Report](EYE_DELETION_INDEPENDENT_REBUILD_20261029.md) |
+| 1 | 279 deletion dependencies | E1/W1 removal eliminates the 13-run; W1 S2=39/896; E3 gives largest absolute b/fixed-bc/C6 changes; six deletions have different masks. | [Tables](../results/eye_deletion_independent_rebuild_20261029/TABLES.md) |
+
+The full nine-message fingerprint and nine single-message deletions were independently reconstructed and matched the exposed historical results within the frozen comparison rules. Removing individual messages changes some descriptive statistics and masks, but these observations do not establish where a cause lies or identify a cipher.
+
+<!-- /step283-fold -->
+
+<!-- step283-fold sha256:494f336a875783ba4944b22ec0e472aa384626f53576565931b8366f88c3e1b0 path:notes/pending/step280_IDEAS_ROWS.md -->
+
+### Step 280 — informed saved fork-history continuation (incomplete)
+
+The saved selection and 3,200 original identities authenticated, while 256 V2 identities were reconstructed and reuse groups retained. Synthetic pair counters and count-law response checks passed, but the complete pipeline and physical pilot remain unfinished, so no saved fork-history or return findings are claimed.
+
+| Tier | Question | Method | Result | Limits |
+| --- | --- | --- | --- | --- |
+| 1 | Can the saved fork-history census be completed after disclosed scorer exposure? | Authenticate pinned selection and identity inventory; new synthetic counter and count-law preflight. | INCOMPLETE: 3,200 original identities match, 256 V2 reconstructed; 50,625 short quadruples agree; both count-law powers 2,048/2,048. | Shared fork helper; full pipeline rehearsal, physical pilot, census and comparator not run; prior scorer exposure persists. [Report](SAVED_FORK_HISTORY_INFORMED_COMPLETION_20261029.md). |
+
+<!-- /step283-fold -->
+
+<!-- step283-fold sha256:70ae5384719781a3944040fdf2eb97ccae494110f89bf13e103eef39d41e0b03 path:notes/pending/step281_IDEAS_ROWS.md -->
+
+|Date / Tier|Hypothesis|Expected observation / test|Result|Limits / report|
+|---|---|---|---|---|
+|2026-10-29 /Tier1 /step281 toy113 scope|Injectively labelled input FIFO registers make output equality exactly a last-k input-agreement predicate.|A2/3,k1..6,common prehistory; UPDATED versus OLD emission, explicit inverse/flush and exact window proof.|PASS exact theorem and physical implementation; no cipher SIGNAL.|Toy output alphabet A^k; no83-card construction or actual Eye plaintext equality. [Report](FINITE_MEMORY_MASK_ENUMERATION_20261029.md).|
+|2026-10-29 /Tier1 /step281 enumeration|The quoted24=,4≠,4=,4≠,13= mask has finitely enumerable edit preimages after24 fixed input agreements.|Complete accepting DAG plus independent window/backtracking counts, all25 later edit bits; physical min/different-edit witnesses and empty certificates.|UPDATED k1/2/3/4 feasible:1/4/1/1 masks,8 /4–6 /4 /2 edits; P=z8 /z4+2z5+z6 /z4 /z2. UPDATED k5/6 and OLD k1..6 impossible;0 UNKNOWN. Conditional right counts A3=256/144/16/4.|OLD first mismatch cannot occur at25 under copied24-input prefix. Source-law probabilities separately named, no fitted likelihood or bits. [Cells](../results/finite_memory_mask_enumeration_20261029/CELLS.json).|
+|2026-10-29 /Tier1 /step281 instrument|Exact toy enumeration survives independent physical/window/recursive graph verification.|All binary pairs throughN8/all initial states; A3 throughN4; short-mask and planted oracles; actual60-cell full49 pilot/export/finalizer and valid-hash mutations.|PASS38,140,116 paired physical cases;49,164 short cells;64 feasible+64 impossible plants;60 pilot cells;14 corruption rejections;main12/12 certified;clean regeneration identical.|Deterministic instrument response, no family-discrimination power or recovery-gate credit. Q4's particular output-FIFO R2 boundary exclusion is not universal. [Validation](../results/finite_memory_mask_enumeration_20261029/VALIDATION.json).|
+
+A register that emits its whole updated input memory can produce the quoted mask with two to eight changed inputs, depending on its memory length; emitting the old memory shifts the effect one tick and makes every cell impossible under the fixed prefix. All counts and impossibility certificates were independently checked, and no readable text or conclusion about the actual Eye plaintext was produced.
+
+NEXT: Prove which finite-memory mask certificates survive one fixed, explicitly specified noninjective output map, with exhaustive tiny controls and no Eye fitting.
+
+<!-- /step283-fold -->
+
+<!-- step283-fold sha256:c0d2393a0a6c789e4fce2a4f184434323edc5bc9da43acad5bc47b8185e81a52 path:notes/pending/step282_IDEAS_ROWS.md -->
+
+We damaged detected passages in 64 saved synthetic TB3 packets and measured all six structure floors at five selection quotas. The combined hit fell from 43 of 64 with no edits to 13 of 64 at the 75% quota, while overlaps meant a median 96.6% of original witnesses were broken; a continuation completed the missing controls and reproduced the same data, which had already been exposed.
+
+| Tier | Idea | Result | Limits |
+| --- | --- | --- | --- |
+| 1 | Measure sensitivity of six frozen structure floors to controlled passage corruption | 320/320 observations and same-data replay; pooled joint 43/35/21/18/13 at quotas 0/.1/.25/.5/.75; 0 UNKNOWN; physical 64/64, independent detector/graph 80/80, p0 saved comparison 64/64 and clean replay pass. | Synthetic observation damage, not physical cipher robustness or Eye fit; initial controls had an ordering defect, and the completed-control continuation used already exposed cases. [Report](STRUCTURE_FLOOR_CORRUPTION_SENSITIVITY_20261029.md). |
+
+<!-- /step283-fold -->
+
+<!-- step283-fold sha256:3265d72b7a48c2e9a094adbe9f9b24ffb2d9308944d26c3847620ad1e4cadd6d path:notes/pending/step284_IDEAS_ROWS.md -->
+
+### Step 284 — independent Marathon 18 rebuild (incomplete)
+
+Tier 1: The physical precheck round-tripped 10 synthetic packets in two matched groups, but the production pilot and full 80-packet comparison did not run. Preliminary candidate spans and historical numbers do not establish new structure results; the pre-seal scorer-hash and brief worker-overlap deviations are recorded in the [task note](MARATHON18_SCREEN_INDEPENDENT_REBUILD_20261029.md).
+
+<!-- /step283-fold -->
+
+<!-- step283-fold sha256:ba44471c17ace549a77087654e631daa8f725c3a6374fed0ceb99151fe8d717b path:notes/pending/step285_IDEAS_ROWS.md -->
+
+### Step 285 handoff
+
+The fresh fixed-arm long-return census is incomplete because its main producer started before all required end-to-end controls were frozen; it was interrupted before any main packet was written. The 32-packet pilot passed physical replay and two-counter agreement, but no 64-group rates or Eye inference are available.
+
+| Tier | Idea / result | Evidence and limit | Next |
+| --- | --- | --- | --- |
+| 1 | Fresh fixed-arm long-return census | INCOMPLETE; pre-main sequencing failure, zero main packets written. Eight-group pilot any-13 TB3/RP16/FA16/SR12 = 0/2/2/3, mask = 0/0/0/0; pilot is not a main estimate. [Report](FIXED_ARM_LONG_RETURN_CENSUS_20261029.md). | Rebuild and rehearse all controls and independent state replay, then freeze fresh IDs before a new census. |
+
+<!-- /step283-fold -->
+
+<!-- step283-fold sha256:79e171864c2bb309ae31d9e594e09cf33237bb23fdd8123ca8a38765eb7dc964 path:notes/pending/step286_IDEAS_ROWS.md -->
+
+### Step 286 pending Tier 1 rows
+
+The frozen 18 ciphertext passage pairs have lengths 25–34, and each core's immediately adjacent labels conflict with its partial bijection on both sides. Separately reset neighbouring equality patterns extend 5–22 labels left and 7–15 right, but none is compatible with its core; these are descriptive reused-data measurements, not evidence of equal plaintext.
+
+| Tier 1 measurement | Expected observation / test | Result |
+| --- | --- | --- |
+| Frozen isomorph context atlas | Verify step273's 18 fixed passages, partial maps, both cut conventions and core/reset flanks; no detector search or key fitting. | **DESCRIPTIVE**: 18/18 rows and catalogue witnesses pass; 36/36 core sides stop at an adjacent conflict; 35/36 reset flanks end at pattern conflict, one at a boundary; 363 distinct endpoint positions in two overlap components. 153,811 exhaustive short pairs and full 18-row synthetic export controls pass; one public input read; cached regeneration identical. [Report](EYE_PASSAGE_CONTEXT_ATLAS_20261029.md). No plaintext, SIGNAL, holdout, localization or gate credit. |
+
+<!-- /step283-fold -->
+
+<!-- step283-fold sha256:feaea76ac883ffe3c89b8816ea7d723f4eda858e86ab436e12fe72cfc95c84d2 path:notes/pending/step287_IDEAS_ROWS.md -->
+
+### Step 287 handoff
+
+The saved-stream count instrument detected all 512 strong synthetic late-shift controls, with an exact one-sided lower confidence bound of 0.994; this measures instrument response only. The fixed-arm replication remains incomplete because the full pipeline and physical pilot were not implemented, so no fresh arm comparison was made.
+
+| Tier 1 item | Test | Result |
+| --- | --- | --- |
+| 287 fixed-arm late-shape replication | Frozen FA16 and RA12 versus TB3 on 128 fresh matched groups, after full controls and pilot. | **INCOMPLETE**: 55 dependency pins and the authenticated saved stream match; 512/512 count-level strong controls, mean shift 0.099454, lower bound 0.994166; no fresh pilot or main, no arm inference. [Report](FIXED_ARM_LATE_SHAPE_REPLICATION_20261029.md). |
+
+<!-- /step283-fold -->
+
+On October 29, 2026, we tested nine sparse temporary reader charts on synthetic messages from public English and Finnish books.
+Two charts kept all six repeated-pattern requirements in a fresh screen, but their final comparison did not establish a reliable improvement.
+The small exact calculations had no disagreements, and all 336 generated message sets decoded, re-encrypted, and replayed exactly.
 We folded 0 arriving handoffs containing 0 new row versions, preserving their limits and unfinished work, after an empty initial ledger fold.
 No readable Eye text appeared, and the next useful test must compare each chart against the same persistent deck rules to remove the baseline mismatch.
 
