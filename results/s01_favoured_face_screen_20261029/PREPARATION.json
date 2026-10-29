@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "saved_original_packets": 16,
+  "historical": 8,
+  "default": 8,
+  "packet_fields_exact": true,
+  "score_max_error": 0,
+  "zero_penalty_saved_parity": 16,
+  "independent_list_decoder": 32,
+  "trace_event_totals": {
+    "fav": 17137,
+    "denied": 16510,
+    "granted": 16354,
+    "expired": 32000,
+    "ties": 0,
+    "wraps": 18920,
+    "prev_excluded": 32576,
+    "space": 4866,
+    "lock_order": 32864,
+    "F_crossings": 32864
+  },
+  "tie_note": "With 83 penalty an exact within-status tie requires 8*(p-q)=83; impossible for integer priorities. Zero penalty also has unique priorities. Tie-break is nevertheless specified.",
+  "complete_scorer_occupancy_fixture": {
+    "original_b": 88.92237442922375,
+    "biased_b": 988.6575342465753,
+    "note": "synthetic histogram concentration fixture, not a mechanical study arm"
+  },
+  "sign_test": {
+    "n": 32,
+    "critical_positive": 24,
+    "minimum_p": 2.3283064365386963e-10,
+    "power_at_p_0_9": 0.9967046191562958
+  },
+  "bootstrap_and_json_exercised": true
+}
