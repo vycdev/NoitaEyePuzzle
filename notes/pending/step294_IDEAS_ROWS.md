@@ -1,5 +1,0 @@
-Two independent exact representations agree across 20 preselected synthetic cases and reproduce all supplied sparse-chart survival and reader-occupancy fractions under the stated conventions. The result depends on those conventions and does not measure Eye plaintext or establish all 171 historical rows.
-
-| Date / Tier / ID | Hypothesis | Check | Scope | Result |
-|---|---|---|---|---|
-| 2026-10-29 / Tier1 / 294 sparse-chart | Fixed per-letter sparse charts admit exact killed-injection and occupancy sums. | Independently compare pull arrays and physical card locations, plus equality-kernel survival; audit exact fractions and clean regeneration. | N3–7, 20 preselected of 171 cases, 27,619 tapes, 440,074 short words, 939,046 periodic ticks; exposed N7 main targets. | CONDITIONAL PASS: zero engine differences; survival 1, 30/121, 1957/14641; reader changes early 0,49/242,437/2662 and late 0,14/121,1583/29282; conventions and preflight sequencing qualified. No Eye fit, readable text, family exclusion or gate credit. [Report](../SPARSE_CHART_THEORY_INDEPENDENT_20261029.md). |

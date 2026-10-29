@@ -4,6 +4,109 @@ A new reader rule called LF4 kept the required repeated patterns and lowered ear
 No tested rule produced the needed thirteen-symbol return or its full equality pattern, and no readable Eye text appeared.
 Independent checks and a complete replay agreed, and the next useful step is an independent LF4 long-return census on fresh synthetic messages.
 
+## Step295 post-rebase handoff fold — October29,2026
+
+9 newly arrived handoffs integrated; all caveats, stop rules and unrun stages retained. 2 prohibited running-step paths remain untouched. [Receipt](../results/marathon19_covariant_forgetting_20261029/POST_REBASE_FOLD.json).
+
+<!-- step295-postrebase sha256:35a97d177bb51dc83cbff7976881d7848049891622f0656d4dea1a318079e7f0 path:notes/pending/step257_IDEAS_ROWS.md -->
+
+# Step 257 handoff
+
+Tier 1 | TB3 onset/structure association | 256 completed replacement packets, 11 onset (5 EN/6 FI); pooled floor hits onset/non-onset 11/11 vs 229/245 passages, 11/11 vs 238/245 extras, 10/11 vs 240/245 offsets, 11/11 vs 226/245 closures, 11/11 vs 232/245 noncommuting, 5/11 vs 131/245 triangles. No Holm-9 rejection at .01; all-six 4/11 vs 122/245. Serial power pilot passes; no Eye fit or recovery credit. Aggregate hash recorded only after interpretation and three unlisted local audit/validation files were read; preserve both deviations.
+
+The rare onset packets retained most individual structure floors, while only four of eleven met all six; these descriptive counts and nonsignificant tests do not prove equivalence or preservation. Selection on b/C6/S2 and within-language book/source heterogeneity limit interpretation, and the aggregate sealing and input-access deviations qualify protocol compliance.
+
+
+<!-- /step295-postrebase -->
+
+<!-- step295-postrebase sha256:252fcc09bbb056137d64cbfe23fb88337ddbc27524890a05a9641dfe03017d8b path:notes/pending/step269_IDEAS_ROWS.md -->
+
+| Tier | Task | Result | Evidence |
+|---|---|---|---|
+| 1 | Independent saved-cohort v5 stability reconstruction | INCOMPLETE for exact independent stream: 121 arms match 24,576 ordered draws; abbreviated seed labels changed the other four streams. An informed post-seal replay of all 73,728 historical index lists matches 147,456 verdicts and 1,769,472 endpoints, without selecting a replacement seed. | notes/COHORT_V5_STABILITY_INDEPENDENT_20261029.md |
+
+The independent scorer reproduces the earlier scientific outputs when given its published selections, and the synthetic physical and capability checks passed. Four independently generated streams used incorrect seed labels, so the frozen no-replacement rule prevents claiming exact independent replication in this run.
+
+
+<!-- /step295-postrebase -->
+
+<!-- step295-postrebase sha256:0d38bb8e4a6a1b4e06793fadd0c9ebf5507ea5e24e781346d3c7d58f63152de8 path:notes/pending/step280_IDEAS_ROWS.md -->
+
+### Step 280 — informed saved fork-history census
+
+The saved census covers 3,456 synthetic packets and 124,416 fully eligible pairs, with zero source/cipher fork-clock differences and zero discrepancies against the 263, 172 and 234 return receipts. The pilot and independent clean rebuild passed; prior scorer exposure and two earlier post-seal comparisons remain, so this is descriptive informed arithmetic and no readable Eye text or recovery credit resulted.
+
+| Tier | Question | Method | Result | Limits |
+| --- | --- | --- | --- | --- |
+| 1 | What are the saved plaintext disagreement histories after ciphertext forks? | Frozen first-fork clocks; D_post and fork-inclusive histories, five lag bins, packet-level exact intervals, physical pilot and clean independent rebuild. | COMPLETE: 3,456 packets / 124,416 pairs, no censoring through 64; pooled-cohort median packet D_post(32) ranges 10.806–17.458; all 263/172/234 return vectors match. | Informed repeat with shared source/key/book dependence; no source-law claim, Eye fitting, cipher signal or recovery credit. [Report](../SAVED_FORK_HISTORY_INFORMED_COMPLETION_20261029.md). |
+
+
+<!-- /step295-postrebase -->
+
+<!-- step295-postrebase sha256:df9f8f68dbde4ad5ad5daa170d3122069c4450b3fcc2af137bcae1c4935caed1 path:notes/pending/step287_IDEAS_ROWS.md -->
+
+# Step 287 handoff
+
+On 128 fresh balanced matched groups, both fixed arms had lower E8 than TB3 in the two-test exact paired comparison, while their S2 amplitudes remained much smaller. The result measures fixed-arm synthetic return shape and does not repair the earlier failed structure floors or establish an Eye likelihood.
+
+| Tier 1 item | Test | Result |
+| --- | --- | --- |
+| 287 fixed-arm late-return shape | FA16 and RA12 versus matched TB3, 128 fresh groups, 64 EN/64 FI; count instrument, full exporter rehearsal, physical pilot and tied floors before main. | **MEASURED**: E8 medians FA16 .1225, RA12 .18899, TB3 .43590; S2 medians 14, 23, 37.5. No E8 ties, actual Holm floor 5.88e−39; Holm p 9.67e−13 and 8.59e−16. All 384 packets and 8 preselected replay triplets passed independent physical/count checks; no Eye arrays or recovery work. Prior structure/S2 failures remain. [Report](../FIXED_ARM_LATE_SHAPE_REPLICATION_20261029.md). |
+
+
+<!-- /step295-postrebase -->
+
+<!-- step295-postrebase sha256:a34fe0e67ec74150aa86ae6f75c48cb156a4c7d761cb84687c50bc379ab92ba8 path:notes/pending/step293_IDEAS_ROWS.md -->
+
+| 2026-10-29 / Tier 1 / provenance-aware repeat-map soft cribs | Can the 18 observed local isomorphs be represented without promoting them into hard plaintext facts? | Freeze schema, rehearse 18-row full carrier, one public-input read, seal, independent graph/path audit and historical comparison. | COMPLETE conditional inventory: passage 363 positions / 111 classes / 252 merges, 365 direct / 482 closure pairs; opening 151 / 42 / 109; combined 514 / 153 / 361; no count or passage-class differences. | All hypotheses disabled, weights unset, no hard constraints; every direct origin and closure path carries premise IDs. No validated hard crib or unsupported converse; no solver, plaintext or gate credit. |
+
+The frozen ciphertext passages can be inventoried with the assumptions needed for each proposed plaintext equality and a checkable chain for each indirect consequence. The published graph counts match, but the patterns alone do not establish equal plaintext and the file imposes no hard constraints.
+
+
+<!-- /step295-postrebase -->
+
+<!-- step295-postrebase sha256:202292e08e5c9bb1b25688b358ebee8aa3603ee3af2ff65141b6f3463f80c81b path:notes/pending/step294_IDEAS_ROWS.md -->
+
+Two independent exact representations agree across 20 preselected synthetic cases and reproduce all supplied sparse-chart survival and reader-occupancy fractions under the stated conventions. The result depends on those conventions and does not measure Eye plaintext or establish all 171 historical rows.
+
+| Date / Tier / ID | Hypothesis | Check | Scope | Result |
+|---|---|---|---|---|
+| 2026-10-29 / Tier1 / 294 sparse-chart | Fixed per-letter sparse charts admit exact killed-injection and occupancy sums. | Independently compare pull arrays and physical card locations, plus equality-kernel survival; audit exact fractions and clean regeneration. | N3–7, 20 preselected of 171 cases, 27,619 tapes, 440,074 short words, 939,046 periodic ticks; exposed N7 main targets. | CONDITIONAL PASS: zero engine differences; survival 1, 30/121, 1957/14641; reader changes early 0,49/242,437/2662 and late 0,14/121,1583/29282; conventions and preflight sequencing qualified. No Eye fit, readable text, family exclusion or gate credit. [Report](../SPARSE_CHART_THEORY_INDEPENDENT_20261029.md). |
+
+
+<!-- /step295-postrebase -->
+
+<!-- step295-postrebase sha256:e256b76903fa08bbcf78e5622ddd04d806c4e7a94253cfd6ab8c367e6f93bc77 path:notes/pending/step296_IDEAS_ROWS.md -->
+
+### Step 296 handoff
+
+The original step 283 files authenticate as 336 packets in 88 paired groups, including development-only arms and zero-chart diagnostics. The independent lag and run census was stopped before its production seal because one historical packet measurement was accidentally exposed during preparation, so no new scientific census or recovery claim is available.
+
+| Date / Tier / ID | Question and method | Result | Boundary |
+|---|---|---|---|
+| 2026-10-29 / Tier1 / 296 | Authenticate the saved step 283 stream before a separate lag/run census. | INCOMPLETE: 96 development, 48 screen, 96 calibration, 96 pilot packets; 8/16/32/32 paired triples. | Historical per-packet measurement exposed before new closure; production seal and census not run. See [report](../SPARSE_CHART_SAVED_LAG_CENSUS_20261029.md). |
+
+
+<!-- /step295-postrebase -->
+
+<!-- step295-postrebase sha256:07600ffd03b0ac676652a77e9aa632c9d4b1805d8d5d124eb66bc772dbed555d path:notes/pending/step298_IDEAS_ROWS.md -->
+
+| 2026-10-29 / Tier1 / step298-FIFO83 | Synthetic fixed noninjective 83-label FIFO, k1–6 and five shared openings; compare identical and independent suffixes with matched no-double nulls. | 64 groups per opening, all arms and regimes; full state and guard witnesses. | EXPLORATORY: every identical-suffix cell had 64/64 >=13 returns; independent and null cells 0/64. The required altered-fixture clean reload occurred after, not before, main. | All 1,920 long-run onsets had equal FIFO but unequal previous outputs; all aligned pairs later reached full state, without later divergence. No Eye fit, readable text or gate credit. [Report](../FIFO83_MEMORY_LONG_RUN_BASELINE_20261029.md). |
+
+This toy shows long equality runs depend strongly on whether the two input suffixes are identical, and finite output equality does not itself prove that the full states have merged. A pre-main fixture reload was omitted, so the measured results are exploratory even though the later replay and checks passed.
+
+
+<!-- /step295-postrebase -->
+
+<!-- step295-postrebase sha256:6c197c841b6e2c2fffc5d6caddc04c936f27aacc7ee84beb767b6c668ee4787a path:notes/pending/step300_IDEAS_ROWS.md -->
+
+| 2026-10-29 / Tier 1 / conditional soft-crib premise audit | Conditional repeat-map origins enable an edge by OR, with AND within each origin; closure requires an active path. | Independent graph rebuild, 65,536 graph/mask cells, 32 planted carriers, 1,815 schedules; compare sealed inventory to step 293. | UNCLEAR procedural compliance: all graph/core comparisons match and 1,444 old witnesses pass, but the old-format adapter was written after seal and the pilot omitted a labelled cross-layer case. | False enabled premises contaminate closure; graph logic cannot validate Eye assumptions. No decoder or gate credit. |
+
+The reconstructed conditional graphs match the earlier inventory, and active graph consequences agree across two reachability calculations. A false premise can still produce false consequences, and the comparison adapter was written after the required code freeze, so the run does not fully meet its planned barrier.
+
+
+<!-- /step295-postrebase -->
+
 ## Marathon19 covariant forgetting — October29,2026
 
 12 ideas /7 scoped new /12 toy survivors; synthetic verdict **CANDIDATE** for LF4, no cipher SIGNAL or recovery credit. [Report](MARATHON19_COVARIANT_FORGETTING_20261029.md).

@@ -136,4 +136,6 @@ Ranges are conditional empirical synthetic distributions, not uncertainty interv
 
 [Reproduction](../results/marathon19_covariant_forgetting_20261029/REPRODUCE.md), [case table](../results/marathon19_covariant_forgetting_20261029/CASES.csv), [exact toy receipts](../results/marathon19_covariant_forgetting_20261029/TOY.json), [independent audit](../results/marathon19_covariant_forgetting_20261029/INDEPENDENT_AUDIT.json), [power](../results/marathon19_covariant_forgetting_20261029/CAPABILITY.json), [clock](../results/marathon19_covariant_forgetting_20261029/CLOCK.jsonl), and [ignored-bulk manifest](../results/marathon19_covariant_forgetting_20261029/GENERATED_MANIFEST.json) give the complete compact record. Delivery checks and ledger-fold exceptions are recorded separately.
 
+The delivery rebase brought 9 additional eligible handoffs; all were folded verbatim with link repairs and original qualifications, then their pending copies were removed. Steps275/290 remain explicitly deferred without content access. POST_REBASE_FOLD.json records path hashes and integration status. Their linked science was not opened, and the scientific experiment and validation had already finished before this administrative read.
+
 NEXT: Independently replicate LF4 in a fresh synthetic long-return census against matched K0, retaining the six floors and measuring the13-run deficit.
