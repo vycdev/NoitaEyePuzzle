@@ -1,0 +1,59 @@
+{
+  "cells": {
+    "m8": {
+      "card_pass": true,
+      "failed_card_items": [],
+      "joint_structure": [
+        183,
+        183
+      ],
+      "primary66_inside": false,
+      "drop48_inside": false,
+      "FITS": false
+    },
+    "m16": {
+      "card_pass": true,
+      "failed_card_items": [],
+      "joint_structure": [
+        192,
+        192
+      ],
+      "primary66_inside": true,
+      "drop48_inside": true,
+      "FITS": true
+    },
+    "m24": {
+      "card_pass": false,
+      "failed_card_items": [
+        "b",
+        "T_b"
+      ],
+      "joint_structure": [
+        178,
+        178
+      ],
+      "primary66_inside": true,
+      "drop48_inside": true,
+      "FITS": false
+    },
+    "m32": {
+      "card_pass": false,
+      "failed_card_items": [
+        "b",
+        "T_b"
+      ],
+      "joint_structure": [
+        195,
+        195
+      ],
+      "primary66_inside": true,
+      "drop48_inside": true,
+      "FITS": false
+    }
+  },
+  "fitting_m": [
+    "m16"
+  ],
+  "rule": "m FITS iff every card item passes AND66 lies inside inclusive S2 central95 ranks7/250. Primary output is set of fitting m; do not interpolate/tune. Pair-removal48 is descriptive robustness and cannot rescue/kill primary FIT.",
+  "interpolation_or_tuning": false
+}

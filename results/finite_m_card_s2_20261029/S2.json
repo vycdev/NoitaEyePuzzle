@@ -1,0 +1,221 @@
+{
+  "cells": {
+    "m8": {
+      "primary": {
+        "n": 256,
+        "missing": 0,
+        "median": 230,
+        "central95": [
+          136,
+          340
+        ],
+        "ranks": [
+          7,
+          250
+        ],
+        "eye": 66,
+        "inside": false,
+        "upper_add_one": {
+          "numerator": 257,
+          "denominator": 257,
+          "p": 1.0
+        },
+        "lower_add_one": {
+          "numerator": 1,
+          "denominator": 257,
+          "p": 0.0038910505836575876
+        },
+        "maximum": 383
+      },
+      "drop_E1W1": {
+        "n": 256,
+        "missing": 0,
+        "median": 225,
+        "central95": [
+          135,
+          337
+        ],
+        "ranks": [
+          7,
+          250
+        ],
+        "eye": 48,
+        "inside": false,
+        "upper_add_one": {
+          "numerator": 257,
+          "denominator": 257,
+          "p": 1.0
+        },
+        "lower_add_one": {
+          "numerator": 1,
+          "denominator": 257,
+          "p": 0.0038910505836575876
+        },
+        "maximum": 373
+      }
+    },
+    "m16": {
+      "primary": {
+        "n": 256,
+        "missing": 0,
+        "median": 102,
+        "central95": [
+          51,
+          187
+        ],
+        "ranks": [
+          7,
+          250
+        ],
+        "eye": 66,
+        "inside": true,
+        "upper_add_one": {
+          "numerator": 231,
+          "denominator": 257,
+          "p": 0.8988326848249028
+        },
+        "lower_add_one": {
+          "numerator": 28,
+          "denominator": 257,
+          "p": 0.10894941634241245
+        },
+        "maximum": 223
+      },
+      "drop_E1W1": {
+        "n": 256,
+        "missing": 0,
+        "median": 99,
+        "central95": [
+          48,
+          183
+        ],
+        "ranks": [
+          7,
+          250
+        ],
+        "eye": 48,
+        "inside": true,
+        "upper_add_one": {
+          "numerator": 251,
+          "denominator": 257,
+          "p": 0.9766536964980544
+        },
+        "lower_add_one": {
+          "numerator": 8,
+          "denominator": 257,
+          "p": 0.0311284046692607
+        },
+        "maximum": 220
+      }
+    },
+    "m24": {
+      "primary": {
+        "n": 256,
+        "missing": 0,
+        "median": 60,
+        "central95": [
+          26,
+          117
+        ],
+        "ranks": [
+          7,
+          250
+        ],
+        "eye": 66,
+        "inside": true,
+        "upper_add_one": {
+          "numerator": 104,
+          "denominator": 257,
+          "p": 0.4046692607003891
+        },
+        "lower_add_one": {
+          "numerator": 156,
+          "denominator": 257,
+          "p": 0.6070038910505836
+        },
+        "maximum": 186
+      },
+      "drop_E1W1": {
+        "n": 256,
+        "missing": 0,
+        "median": 59,
+        "central95": [
+          25,
+          116
+        ],
+        "ranks": [
+          7,
+          250
+        ],
+        "eye": 48,
+        "inside": true,
+        "upper_add_one": {
+          "numerator": 183,
+          "denominator": 257,
+          "p": 0.7120622568093385
+        },
+        "lower_add_one": {
+          "numerator": 76,
+          "denominator": 257,
+          "p": 0.29571984435797666
+        },
+        "maximum": 185
+      }
+    },
+    "m32": {
+      "primary": {
+        "n": 256,
+        "missing": 0,
+        "median": 40,
+        "central95": [
+          13,
+          81
+        ],
+        "ranks": [
+          7,
+          250
+        ],
+        "eye": 66,
+        "inside": true,
+        "upper_add_one": {
+          "numerator": 25,
+          "denominator": 257,
+          "p": 0.09727626459143969
+        },
+        "lower_add_one": {
+          "numerator": 234,
+          "denominator": 257,
+          "p": 0.9105058365758755
+        },
+        "maximum": 101
+      },
+      "drop_E1W1": {
+        "n": 256,
+        "missing": 0,
+        "median": 39,
+        "central95": [
+          13,
+          80
+        ],
+        "ranks": [
+          7,
+          250
+        ],
+        "eye": 48,
+        "inside": true,
+        "upper_add_one": {
+          "numerator": 84,
+          "denominator": 257,
+          "p": 0.32684824902723736
+        },
+        "lower_add_one": {
+          "numerator": 179,
+          "denominator": 257,
+          "p": 0.6964980544747081
+        },
+        "maximum": 100
+      }
+    }
+  },
+  "rule": "Use all eligible nonempty-prefix pairs, 32 positions strictly AFTER first mismatch to min length. Report primary66 and whole-pair E1/W1 removal48: median, central95, inclusive upper=(1+#>=Eye)/(n+1),lower=(1+#<=Eye)/(n+1), containment; endpoints7/250 at256,4/125 at128. Missing held as +infinity, no drop or zero imputation."
+}

@@ -1,0 +1,54 @@
+{
+  "pass_checks": true,
+  "IO": [
+    {
+      "file": "main_packets.jsonl.IO.json",
+      "read_count": 41,
+      "all_synthetic_or_code_or_protocol_or_public_books": true
+    },
+    {
+      "file": "oracles_node.json.IO.json",
+      "read_count": 43,
+      "all_synthetic_or_code_or_protocol_or_public_books": true
+    },
+    {
+      "file": "pilot_packets.jsonl.IO.json",
+      "read_count": 41,
+      "all_synthetic_or_code_or_protocol_or_public_books": true
+    },
+    {
+      "file": "secondary_armB_packets.jsonl.IO.json",
+      "read_count": 41,
+      "all_synthetic_or_code_or_protocol_or_public_books": true
+    },
+    {
+      "file": "secondary_routes_packets.jsonl.IO.json",
+      "read_count": 40,
+      "all_synthetic_or_code_or_protocol_or_public_books": true
+    },
+    {
+      "file": "validation_replay_packets.jsonl.IO.json",
+      "read_count": 41,
+      "all_synthetic_or_code_or_protocol_or_public_books": true
+    }
+  ],
+  "all_fresh_denominators_exact": [
+    1152,
+    1120
+  ],
+  "fresh_packets": 1792,
+  "main_cards_and_S2_receipts_recomputed": true,
+  "main_keys_globally_distinct": true,
+  "pilot_main_disjoint": true,
+  "zero_main_timed_triangle_failures": true,
+  "syntax": [
+    "run.py",
+    "deliver.py",
+    "worker.cjs"
+  ],
+  "code_and_protocol_pins_unchanged": true,
+  "helpers": "One waited single-thread Node child; no helpers left running",
+  "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]",
+  "node": "v24.21.0",
+  "platform": "macOS-27.0.1-arm64-arm-64bit"
+}
