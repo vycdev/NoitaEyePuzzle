@@ -205,7 +205,7 @@ def ledger():
         h['folded'].append(dict(**B.pin(path),table_rows=count));h['folded_rows']+=count
         content=content.replace('../../results/','../results/');content=re.sub(r'\]\(\.\./([A-Z][A-Z0-9_]+\.md)\)',r'](\1)',content)
         blocks.append(content);deletions.append(path)
-    h.update(owner='lane1',origin_start='bc14cbde',AGENTS_unchanged=True,new_Tier1_rows=6)
+    h.update(owner='lane1',origin_start='bc14cbde',origin_integrated_before_delivery=B.subprocess.check_output(['git','rev-parse','origin/main'],cwd=B.ROOT,text=True).strip(),AGENTS_unchanged=True,new_Tier1_rows=6)
     B.save('HOUSEKEEPING.json',h)
     path=B.ROOT/'notes/IDEAS.md';old=path.read_text()
     if '## C6 cause and finite-m check — October 29, 2026' not in old:
@@ -230,7 +230,9 @@ Owner/orchestrator Tier1, step96/lane1. [Report](C6_CAUSE_20261029.md); [protoco
 
 NEXT: '''+NEXT+'\n'
         path.write_text(summary+'\n'+section+'\n## Integrated lane handoffs for step96\n\n'+'\n\n'.join(blocks)+'\n\n## Previous daily summary and ledger\n\n'+old)
-    elif blocks:path.write_text(old+'\n\n## Additional step96 lane handoffs\n\n'+'\n\n'.join(blocks)+'\n')
+    elif blocks:
+        marker='\n\n## Previous daily summary and ledger\n\n'
+        path.write_text(old.replace(marker,'\n\n'+'\n\n'.join(blocks)+marker,1))
     mp=B.ROOT/'data/research-map.json';data=json.loads(mp.read_text());node=next(n for n in data['nodes'] if n['id']=='fingerprint-catalogue')
     if not any(e['path']=='notes/C6_CAUSE_20261029.md' for e in node['evidence']):
         node['description']+=' Step96 freezes C6 source/key/state wrappers and replays finite-m references, with no new Eye computation.'
@@ -248,6 +250,10 @@ NEXT: '''+NEXT+'\n'
             # Only link a report that actually exists; preserve the exact handoff in IDEAS.
             report=B.ROOT/'notes/MARATHON9_20261029.md'
             if report.exists():node['evidence'].append(dict(path='notes/MARATHON9_20261029.md',label='Step95 folded marathon handoff'))
+        if 'step97_' in item['path'] and not any(e['path']=='notes/B_S2_SOURCE_SWEEP_20261029.md' for e in node['evidence']):
+            node['observed']+=' Step97 handoff:4672synthetic packets,20independentaudits,8freshbyte replays pass;TENSION ROBUST source-law reading. No tested B/C/D/E cell fully fits the frozen card/S2 rule;independent-continuation C lowersS2 to14-16,while maximum-agreement E raises it to193-491 across the four handed-off strengths.'
+            node['limits']+=' Step97 results are integrated documentation only in step96: no new m12/m20 cohort or Eye computation is run by lane1;source-conditional tension is not a universal exclusion or parameter estimate.'
+            node['evidence'].append(dict(path='notes/B_S2_SOURCE_SWEEP_20261029.md',label='Step97 source-law sweep handoff received at delivery'))
     mp.write_text(json.dumps(data,indent=2)+'\n')
     for path in deletions:path.unlink()
     B.clock('Stage5 ledger checkpoint',folded_rows=h['folded_rows'],fragments=len(h['folded']))
