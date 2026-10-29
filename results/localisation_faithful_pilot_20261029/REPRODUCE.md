@@ -1,0 +1,5 @@
+# Step 129 stopped-run reproduction
+
+The frozen protocol and SHA, code hashes, reference trial IDs, saved-case IDs, stop receipt and ignored-bulk manifest document the actual execution. The run used `/Users/vycdev/eyeloop/venv/bin/python -B results/localisation_faithful_pilot_20261029/step129_run.py`, with single-thread numerical and Node pools and task-local temporary/cache paths. It must not be rerun in place: it writes frozen receipts and generated files, and it contains the documented premature cut-scoring defect. The code and scores are preserved as evidence, not a valid pilot recipe. Do not invoke historical Eye/main stages or read Eye files.
+
+Check the exact SHA and byte sizes in PROTOCOL.json and GENERATED_MANIFEST.json before any independently authorized analysis. The saved-case matching checks are descriptive implementation evidence; the incomplete hand precheck and scoring-order violation preclude fresh feasibility credit. A new pilot requires a separately frozen protocol and disjoint namespace, including a rule resolving balanced selection before generating cases.
