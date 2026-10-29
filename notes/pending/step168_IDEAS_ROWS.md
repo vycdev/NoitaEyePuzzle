@@ -1,0 +1,3 @@
+| 168 | Reduced-source likelihood independent red team | DISCREPANCY | Frozen pilot stopped before scoring: generator fork tuples compare unequal to JSON lists, although JSON-normalized case 157000100 packet matches. No full-suite, score, partition or certificate replication; step157 remains 2/8 strict calibration. |
+
+The independent implementation was written, but a packet comparison representation error stopped the frozen pilot before any likelihood score was checked. The tiny fixtures were partial and do not establish the requested full numerical capability; no readable text or recovery-gate credit resulted.
