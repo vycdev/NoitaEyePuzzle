@@ -1,0 +1,271 @@
+{
+  "allocation": "Within each law preserve packet file order: first 128 references, remaining candidates. Rank inclusive empirical b-rank minus S2-rank descending, ties trial ascending. Top48 shuffled with Random(115000001+law_index), first16 calibration null, remaining32 validation null. Remaining candidates sorted midpoint distance |rb-.5|+|rs-.5|, ties trial; first8 calibration positives, next8 validation positives, next4 pilot. Disjoint packets; target is seeded separately for each packet.",
+  "calibration": "tau=max Z of 32 calibration nulls; threshold strict Z>tau; positives informational. Seal tau and SHA before validation.",
+  "cap_awake_seconds": 9000,
+  "clusters": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      4
+    ],
+    [
+      6,
+      7,
+      8
+    ]
+  ],
+  "cuts": [
+    {
+      "id": "UNCUT",
+      "remove": []
+    },
+    {
+      "id": "L-E1",
+      "remove": [
+        0
+      ]
+    },
+    {
+      "id": "L-W1",
+      "remove": [
+        1
+      ]
+    },
+    {
+      "id": "L-E2",
+      "remove": [
+        2
+      ]
+    },
+    {
+      "id": "L-W2",
+      "remove": [
+        3
+      ]
+    },
+    {
+      "id": "L-E3",
+      "remove": [
+        4
+      ]
+    },
+    {
+      "id": "L-W3",
+      "remove": [
+        5
+      ]
+    },
+    {
+      "id": "L-E4",
+      "remove": [
+        6
+      ]
+    },
+    {
+      "id": "L-W4",
+      "remove": [
+        7
+      ]
+    },
+    {
+      "id": "L-E5",
+      "remove": [
+        8
+      ]
+    },
+    {
+      "id": "LC-E1+W1+E2",
+      "remove": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "LC-W2+W3",
+      "remove": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "LC-E4+W4+E5",
+      "remove": [
+        6,
+        7,
+        8
+      ]
+    }
+  ],
+  "edit": "Step102 edit exactly: Random(115000010+law_index*100+partition_index), target uniform 0..8; donor uniform among other same cluster, or maximal LCP partners for singleton. Preserve through fork, shuffle donor tail, truncate/cyclic pad, repair repeats by increment modulo83. No resampling. Verify opening matrix, lengths and zero doubles.",
+  "inputs": {
+    "packet_manifest": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/finite_m_refine_20261029/GENERATED_MANIFEST.json",
+    "packets": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/finite_m_refine_20261029/generated/main_packets.jsonl",
+    "saved_cut_receipt": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/corner_localisation_20261029/COHORTS.json",
+    "saved_cut_scores": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/corner_localisation_20261029/generated/cohort_cuts.jsonl",
+    "step102_protocol": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/corner_localisation_20261029/PROTOCOL.json"
+  },
+  "lengths": [
+    98,
+    102,
+    117,
+    101,
+    136,
+    123,
+    118,
+    119,
+    113
+  ],
+  "names": [
+    "E1",
+    "W1",
+    "E2",
+    "W2",
+    "E3",
+    "W3",
+    "E4",
+    "W4",
+    "E5"
+  ],
+  "open": [
+    24,
+    24,
+    24,
+    5,
+    9,
+    5,
+    20,
+    20,
+    20
+  ],
+  "opening_pair_matrix": [
+    [
+      0,
+      24,
+      24,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      24,
+      0,
+      24,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      24,
+      24,
+      0,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      2,
+      2,
+      2,
+      0,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    [
+      2,
+      2,
+      2,
+      5,
+      0,
+      5,
+      9,
+      9,
+      9
+    ],
+    [
+      2,
+      2,
+      2,
+      5,
+      5,
+      0,
+      5,
+      5,
+      5
+    ],
+    [
+      2,
+      2,
+      2,
+      5,
+      9,
+      5,
+      0,
+      20,
+      20
+    ],
+    [
+      2,
+      2,
+      2,
+      5,
+      9,
+      5,
+      20,
+      0,
+      20
+    ],
+    [
+      2,
+      2,
+      2,
+      5,
+      9,
+      5,
+      20,
+      20,
+      0
+    ]
+  ],
+  "pilot": "8 disjoint positive bases, 4/law; require 6/8 top cuts equal exact singleton or exact cluster. Failure stops.",
+  "score": "Each cut reference corner compares reference cut b >= candidate cut b and reference cut S2 <= candidate cut S2. Subtract reference uncut corner proportion evaluated against candidate uncut b,S2. Z=max of 12 differences; ties by frozen cut order. Inclusive comparisons; separately by law.",
+  "seed_namespace": 115000000,
+  "source_hashes": {
+    "/Users/vycdev/code/NoitaEyePuzzle-lane10/results/localisation_calibration_20261029/step115_independent.py": "1c367cc5a7c1efe5036969c88b5a3222b8a91611bc78b8d491069188772ca6e4",
+    "/Users/vycdev/code/NoitaEyePuzzle-lane10/results/localisation_calibration_20261029/step115_run.py": "26299ea3804aebaff663b69ac2b9e206d253752383dbcecb2455f88ae3d92aae",
+    "/Users/vycdev/code/NoitaEyePuzzle-lane10/results/localisation_calibration_20261029/step115_worker.cjs": "9c12beb71dfd9c2be956d15211999d3294b0eb3e54ec06c44a71efd79f2deb6a",
+    "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/finite_m_refine_20261029/GENERATED_MANIFEST.json": "4c420c7b6023977a58cf1c56cfc67f08f6b3ed65ef870d54175ce26357560086",
+    "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/finite_m_refine_20261029/generated/main_packets.jsonl": "50f0bb7b98fdd05bc4b70a02484cf395ef965baea55abcf8b601a4f5483617b8",
+    "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/corner_localisation_20261029/COHORTS.json": "f89dee931982d015a7d59227f067589553b15b5ac5edb16530d43ca30808a51f",
+    "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/corner_localisation_20261029/ORACLES.json": "db247fe77fa0e54557711851d84d76494de5329519e911c0f7fbfb59a825645d",
+    "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/corner_localisation_20261029/PILOT.json": "1db5c95b8bdef4f43fffcb42c29301396ef34c33c2c766ba40b7a3572b0cb8bd",
+    "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/corner_localisation_20261029/PROTOCOL.json": "24dd4419f0c03e9692cdce173a86d52c0c58634799befb669a4d1f73dcec948a",
+    "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/corner_localisation_20261029/PROTOCOL.sha256": "b17f2539caa0ecd903b228d513fdc03b5f13c104cec94acdcc6f0d3404eff018",
+    "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/corner_localisation_20261029/REPRODUCE.md": "191dd12d3b1f5c7ca47742ddaae8dc31741caae6f15e89b3618a9ecacc6d7eaf",
+    "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/corner_localisation_20261029/generated/cohort_cuts.jsonl": "63a5d907bf7bc45928662d1ad335051bcf40bc02e3df6a5cdb9f2aeb0c6ec247",
+    "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/corner_localisation_20261029/independent.py": "1c367cc5a7c1efe5036969c88b5a3222b8a91611bc78b8d491069188772ca6e4",
+    "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/corner_localisation_20261029/worker.cjs": "9c12beb71dfd9c2be956d15211999d3294b0eb3e54ec06c44a71efd79f2deb6a"
+  },
+  "start_utc": "2026-10-29T13:52:11+00:00",
+  "task": "step115 synthetic localisation calibration",
+  "validation": "64 selected nulls, 16 edited positives; pass <=3 false flags and >=12 flagged positives with correctly named singleton/cluster. Independent arithmetic audit 16 validation cases. Clopper Pearson equal-tail 95%. No Eye inputs."
+}
