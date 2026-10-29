@@ -1,0 +1,32 @@
+{
+  "frozen_utc": "2026-10-29T14:54:31.238412+00:00",
+  "start_utc": "2026-10-29T14:52:26Z",
+  "cap_seconds": 10800,
+  "delivery_reserve_seconds": 1200,
+  "namespace": 147000000,
+  "arms": [
+    "TC m16 L3 arm A",
+    "uniform m16 level0 arm A",
+    "TC m16 L3 TB3"
+  ],
+  "trials": "pilot from 147020000; main from 147100000; choose first n/2 of each language by trial modulo 9 and interleave, paired across arms",
+  "n_pilot_per_arm": 32,
+  "n_main_per_arm": 128,
+  "source": "step109 A unchanged; step121 TB3 unchanged, retaining step121 source edit salt and step109 key salt; background edits and copies retained",
+  "c": 0.015673386,
+  "bootstrap": "5000 seeds 147500000 through 147504999, independent Python Random per replicate, resample entire trials within language strata; percentile 2.5/97.5%; projected pilot draws 64 per language",
+  "power": "each arm direct and closure projected half-width <=0.10 and >=24/32 packets with direct edges",
+  "prerequisite": "direct lower 95% >=0.90 pooled and in each language for each arm; >=50 packets with edges per arm",
+  "code_sha256": {
+    "spec_detector.py": "f296e8f389bf0af2d6be58cd2ff0aee09194a474a9ca0b6ebc7decc3ad3a8621",
+    "precheck.py": "79158769d9bac973347e38c13f3ee9e618a8c20b6540759758e3783416db2cee",
+    "fixtures.py": "d4c97324d06e0f3516ee938d3f6591b40409964ba2edf6d304af2c6ed4138b72",
+    "analyze.py": "091fda0ba80c11a930c7cebc4b43000631d30025265fcb1346e29d6a66e1a61a",
+    "stats.py": "23b7a1a226828780424194bbf98858fce7b3860be4a34cc37b4b868a8624cb0e",
+    "jobs.py": "7bcb0d8506fc49612c1295980648a7f9670f3a9b4b6c3d375aa587ac683c23e5",
+    "validate.py": "292b58c73475044093701d1a13e28415a9187e3d3710b595ac993eb5e13a220e"
+  },
+  "separation": "production packet includes truth but graph sealing process uses only S,H, lengths and identifiers; grading is a subsequent process after graph hash committed; not isolated blinding",
+  "independent_validation": "first eight trials in each arm, full exhaustive detector, graph and physical scatter decode; BFS for every graph",
+  "limitations": "no filters or fitting; trial-cluster bootstrap not individual-pair intervals; boundary intervals and sparse bins are descriptive"
+}
