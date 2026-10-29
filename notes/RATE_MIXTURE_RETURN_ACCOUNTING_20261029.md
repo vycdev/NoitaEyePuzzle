@@ -1,0 +1,35 @@
+# Saved substitution-rate pilot: exact return accounting — 29 October 2026
+
+**PILOT STOP remains in force; no readable text appeared.** The requested binding capability gate is **procedurally incomplete**, despite numerical checks passing: the primary traversal was frozen before it ran, but the separate 155-marginal comparison and complete replay code were frozen only after the initial capability receipt and census. This ordering error cannot be repaired by a later pass. The following is a descriptive audit of already exposed saved results, not a prospectively gated result, population claim, or permission for an Eye run.
+
+Start 15:36:41 UTC; conservative awake-time cap 2.5 hours on the specified never-sleeping Mac. Stage checkpoints are in [CLOCK](../results/rate_mixture_return_accounting_20261029/CLOCK.jsonl). One worker and one-thread numeric pools were used. No new plants, rates, resampling, Eye input or fitted key. The source replay reproduces the exact saved jobs and deterministic streams; it does not select new seeds. The original 32-pair pilot had p=.0920, failing its p<.01 rule; its 128-case main was not run. The uniform rate menu has mean 11%, BASE is 12%, and conditional RNG consumption changes downstream source draws; neither a pure variance effect nor a general failure of mixtures follows.
+
+## Physical accounting and validation
+
+For each pair, deck maps physical sites to labels and the pre-emission relative map is Δ=D_a⁻¹D_b. With the actual two source letters and their stored pull actions, Δ′=U_a⁻¹ΔU_b; a return occurs exactly when Δ(r_b)=r_a. Start at the first ciphertext mismatch, omit that tick, and count every subsequent equality through lag 64, even after earlier returns. Physical deck emission and independent relative-map evolution agree at every visited position; the two reader sites may differ even when labels agree. Hand fixtures cover shared conjugation, different actions, unequal readers/equal labels, and corrupted action/lag; doubling the first-four counts with opportunities fixed leaves D66 unchanged. On four fixed saved pairs and then all 64 packets, physical emission, scatter decoding, saved plaintext, integer lags, scalar values and D66 agree. Separate step155 code agrees with all four marginal formulas for every packet within 1e-9; 64 exact saved-job replays reproduce complete source trees, edits, keys, plaintext, ciphertext and fields. These are checks of descriptive computation, not power. See [capability](../results/rate_mixture_return_accounting_20261029/CAPABILITY.json), [independent comparison](../results/rate_mixture_return_accounting_20261029/INDEPENDENT.json), and [replay](../results/rate_mixture_return_accounting_20261029/SOURCE_REPLAY.json). The primary and supplementary code freezes and their ordering are explicit in their hash receipts. The supplemental checks were not frozen in time for the requested binding gate.
+
+All 32 complete trial/arm keys occur once, with 15/6/11 MIX rates 0/3/30 and 16 English/16 Finnish. The saved proposal data contain accepted fork, parent, children, members, length, position, source start, tokens, changed and masked fields, plus attempts and rejection counts; rejected proposal identities are not saved. All paired keys, books, motif events and accepted plans match. Four individual `changed` counters differ because they count source-dependent overwrites; these are not four changed edit plans. Mean directly compared final plaintext differences per pair are 73.13, 94.33 and 236.82 for the three rate groups; these are not counts of substitution events. [Input pins](../results/rate_mixture_return_accounting_20261029/INPUT_PINS.json) authenticate all 84 original protocol pins and the manifest-named pilot files. The requested `PRECHECK_PASS.json` is actually `PRECHECK.json` with PASS; the former is the clock label in the exact reproduction code.
+
+## Return changes
+
+| Lag bin | BASE returns | MIX returns | Gained | Lost | Both return | Neither return | Net |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1–4 | 301 | 344 | 84 | 41 | 260 | 4,223 | +43 |
+| 5–8 | 159 | 233 | 130 | 56 | 103 | 4,319 | +74 |
+| 9–16 | 327 | 419 | 248 | 156 | 171 | 8,641 | +92 |
+| 17–32 | 324 | 490 | 395 | 229 | 95 | 17,713 | +166 |
+| 33–64 | 501 | 733 | 703 | 471 | 30 | 35,660 | +232 |
+
+Every net equals the saved MIX-minus-BASE bin total. The complete table, including all three rate groups and the joint BASE/MIX equal-versus-unequal plaintext status at each opportunity, is [BIN_ACCOUNTING.json](../results/rate_mixture_return_accounting_20261029/BIN_ACCOUNTING.json); this is not an iid replacement of nonshared letters. [PAIRS.json](../results/rate_mixture_return_accounting_20261029/PAIRS.json) retains every full trial/arm comparison and per-packet shape, S2 and source differences.
+
+| MIX rate (n; EN/FI) | Mean BASE → MIX S2 | Mean BASE → MIX D66 | Mean ΔD66 | Contribution to realised mean | Mean BASE → MIX early fraction | Mean BASE → MIX late fraction |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0% (15; 8/7) | 37.53 → 61.53 | 46.25 → 35.61 | −10.64 | −4.987 | .2760 → .2330 | .3088 → .3316 |
+| 3% (6; 3/3) | 31.50 → 43.17 | 39.18 → 29.26 | −9.92 | −1.860 | .1801 → .1738 | .3515 → .3103 |
+| 30% (11; 5/6) | 32.64 → 27.64 | 70.23 → 71.01 | +0.78 | +0.269 | .3196 → .3215 | .2630 → .3754 |
+
+Early and late fractions are C1/S2 and C4/S2, averaged per packet; all four step155 marginal means and group bins are in [SUMMARY.json](../results/rate_mixture_return_accounting_20261029/SUMMARY.json). Individual changes vary substantially: trial 146020010 at 30% is −45.62, while trial 146020042 at 30% is +66.17; trial 146020034 at 0% is +62.33. Group means therefore do not describe every pair.
+
+The realised 15/6/11 weighted packet means are BASE 53.1684, MIX 46.5899, Δ −6.5784. Equal weighting of the three observed group means gives BASE 51.8883, MIX 45.2955, Δ −6.5928; this is a descriptive reweighting of the same 32 pairs, not a fresh equal-rate sample or the omitted main study. Pooled first-four return mass rises from 1,111 to 1,486; its normalized proportions move from (.2709,.1431,.2943,.2916) to (.2315,.1568,.2820,.3297). Thus this particular saved mixture changes both amplitude and normalized shape. Raw pooled rates weight group rates by their opportunities; normalized profiles weight group profiles by their return mass. D66 is nonlinear: D66 of the pooled profile is 34.8636 → 24.7974, distinct from the mean packet D66 above. Both weighting identities were reconstructed independently.
+
+The natural-source paths have dependent letters, readers and evolving decks, with rate-dependent RNG consumption and shared motifs and edits. The iid first-moment matrix M in step122 therefore cannot predict these natural-source returns by multiplying independent one-step averages. Exact path accounting is conditional on these saved texts and keys; step155's selection and pair-influence qualifications still apply. No family obstruction, new source law, scoreboard change, recovery credit or Eye authorization follows.
