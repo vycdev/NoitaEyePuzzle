@@ -1,0 +1,98 @@
+{
+  "start_utc": "2026-10-29T20:03:51Z",
+  "checkpoint_utc": "2026-10-29T20:07:03.108446+00:00",
+  "status": "PREPARATION INCOMPLETE; MAIN NOT AUTHORIZED",
+  "fixture_namespace": 284000000,
+  "input_pins": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon18_late_resync_20261029/MECHANISMS.json",
+      "bytes": 4004,
+      "sha256": "bca13d649351e8475e1dd9250c146b10ea30444a03a55a232b3a741e78c89fa7"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon18_late_resync_20261029/STUDY_SEAL.json",
+      "bytes": 13351,
+      "sha256": "87003682e89305c74c3fc64b0ad4be1ddd4c1bc8b95786eea945373da54f598d"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon18_late_resync_20261029/SCREEN_CLOSED_SEAL.json",
+      "bytes": 854,
+      "sha256": "0bd4208bc9cb8805e4c8958a793ce6a756ed1e4af0a2b0b2d7c4878315fce4a2"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon18_late_resync_20261029/GENERATED_MANIFEST.json",
+      "bytes": 12690,
+      "sha256": "d5efb8b76ae8665417779c23e7a9fd603dbd0a73d80f04472e7178bab402a190"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon18_late_resync_20261029/generated/screen_packets.jsonl",
+      "bytes": 2136658,
+      "sha256": "89a242a45533a02fb3ad68936804522b45ed143af26dca65f923ba6a5a2e892a"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon18_late_resync_20261029/encoders.cjs",
+      "bytes": 2906,
+      "sha256": "0dc92d14014a7af9fca18ddb41d4eef5f3030c155eea834ed1d31cc915173880"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon18_late_resync_20261029/tc109.cjs",
+      "bytes": 4822,
+      "sha256": "f06c6ec2ef93f2f4e5c4788f8788d78060a91d8e165e7c0dad0c55c6371b9937"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon18_late_resync_20261029/physical.py",
+      "bytes": 2906,
+      "sha256": "17affdcc39e11879bcf1e80a5ee2b05153e5949bfcc29e67ae7e7d6c02d55fc5"
+    },
+    {
+      "path": "results/canonical_saved_card_census_20261029/DEFINITIONS.md",
+      "bytes": 7203,
+      "sha256": "b534696c70f895a717ffbfbf5f9bfd517cb89d1ba6dec8c53092840f44ad3014"
+    }
+  ],
+  "generated": [
+    {
+      "path": "results/marathon18_screen_independent_rebuild_20261029/generated/prep.log",
+      "bytes": 923,
+      "sha256": "019a9d78633266cbe63af4281b2c7b9a773a6ee73d147b4be18c8502147de8e2"
+    },
+    {
+      "path": "results/marathon18_screen_independent_rebuild_20261029/generated/partial_pilot.json",
+      "bytes": 8892,
+      "sha256": "3fdfc87cdc1514a6e192ca9518f8bc6da2f52a36347fa9b2aad9a5590129d067"
+    },
+    {
+      "path": "results/marathon18_screen_independent_rebuild_20261029/generated/partial_pilot.log",
+      "bytes": 397,
+      "sha256": "b7fef9729ac3dde28ed16511118b6e2c39264e236ecd3ec093c4b7c05585afdb"
+    }
+  ],
+  "physical_precheck": {
+    "groups": 2,
+    "packets": 10,
+    "characters": 10270,
+    "guards_by_arm": [
+      0,
+      658,
+      526,
+      294,
+      710,
+      0,
+      757,
+      529,
+      427,
+      711
+    ]
+  },
+  "lag_fixture_binary_pairs": 1024,
+  "historical_scores_opened": false,
+  "historical_numeric_comparison": "NOT RUN",
+  "gate": "NOT PASSED",
+  "main": "NOT RUN",
+  "known_deviations": [
+    "Two preparation processes overlapped for approximately 1\u20132 seconds, contrary to one-worker rule.",
+    "Pin audit hashed predecessor scorer files before a new seal; no scorer implementation was imported or displayed.",
+    "A broad notes/ search returned unrelated note excerpts; no named prohibited live result directory was opened.",
+    "First periodic-identical passage fixture assertion was wrong: shifted nonliteral matches exist; corrected to a constant sequence."
+  ]
+}
