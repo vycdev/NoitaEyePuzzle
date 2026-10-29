@@ -1,0 +1,5 @@
+# Model written before physical primitive import
+
+Each body starts with the same 83-site permutation G, injective letter readers r, and context (A,A,A). To encrypt a, output G[r[a]], then replace G[x] by G[U(x)] and append a to the length-three context. A context's chart p is a keyed permutation of the sites. For each (context, a), choose alpha uniformly from 1..82 (AC3) or {1,82} (DC3), beta uniformly from 0..82, and define U(x)=p[(alpha*p^-1(x)+beta) mod 83]. Reject the entire choice unless r[a] is absent from U(r[b]) over all letters b, with 100000 tries. Keep the same U whenever the pair repeats. Reset between bodies; there is no online rejection. Three shared decoded letters synchronize the contexts, after which two deck states differ by a fixed permutation of output labels.
+
+Sampling uses the authenticated 214 SHA-256 compact-JSON tags, first 32 bits little endian, Mulberry32 and Fisher–Yates. Step 258's new chart/action/control namespace is 258000000; prior source/base salts persist and do not establish independent sources. This is informed reuse: 225's implementation and outcomes were exposed.
