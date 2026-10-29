@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Bounded process orchestration and independent receipt validation."""
-import json,os,subprocess,sys,time,hashlib,datetime
+import json,os,subprocess,sys,time,hashlib,datetime,select
 from pathlib import Path
 from model235 import HERE,SRC,canonical,key_with_pairs,replay
 from sat235 import Encoder
@@ -14,6 +14,8 @@ def process(case,backend,limit=900):
  p=subprocess.Popen([sys.executable,str(HERE/'worker275.py'),str(case),backend],stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True,env=env)
  t=time.monotonic()
  try:
+  ready,_,_=select.select([p.stdout],[],[],120)
+  if not ready:raise TimeoutError('model build exceeded 120 seconds')
   head=p.stdout.readline();meta=json.loads(head);rest,err=p.communicate(timeout=limit)
   if p.returncode!=0: return {'status':'ERROR','reason':err[-1000:],'meta':meta}
   raw=json.loads(rawpath.read_text());return {'status':'COMPLETE','meta':meta,'raw':raw,'wall_seconds':time.monotonic()-t}
@@ -21,6 +23,8 @@ def process(case,backend,limit=900):
   p.kill();p.communicate();return {'status':'TIMEOUT','meta':meta,'wall_seconds':time.monotonic()-t}
  except Exception as e:
   p.kill();p.communicate();return {'status':'ERROR','reason':str(e),'wall_seconds':time.monotonic()-t}
+ except BaseException:
+  p.kill();p.communicate();raise
 def audit(case,backend,receipt,check_limit=60):
  if not isinstance(receipt,dict):return {'status':'ERROR','reason':'missing receipt'}
  if receipt.get('status')=='TIMEOUT':return {'status':'UNKNOWN','reason':'timeout'}
@@ -29,7 +33,7 @@ def audit(case,backend,receipt,check_limit=60):
   c=json.loads((SRC/f'generated/case_{case}.json').read_text());meta=receipt['meta'];raw=receipt['raw'];path=g/f'{case}_{backend}.model' if backend=='cp' else g/f'{case}_{backend}.cnf'
   if digest(path)!=meta['sha256'] or raw['model_sha256']!=meta['sha256']:raise ValueError('model digest mismatch')
   if backend=='cp':
-   m,dom,_,_=build(c['key'],c['ciphertext'],[c['truth']]);expected=hashlib.sha256(str(m.proto).encode()).hexdigest()
+   m,dom,idx,_=build(c['key'],c['ciphertext'],[c['truth']]);from ortools.sat.python import cp_model;m.add_decision_strategy(idx,cp_model.CHOOSE_FIRST,cp_model.SELECT_MAX_VALUE);expected=hashlib.sha256(str(m.proto).encode()).hexdigest()
   else:
    e=Encoder(c['key'],c['ciphertext'],[c['truth']]);tmp=g/f'{case}_{backend}.audit.cnf';expected=e.export(tmp)['sha256']
   domains=dom if backend=='cp' else e.dom

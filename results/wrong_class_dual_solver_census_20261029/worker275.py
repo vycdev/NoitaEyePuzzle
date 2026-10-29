@@ -8,7 +8,7 @@ from pysat.solvers import Solver
 
 tempfile.tempdir=str(HERE/'generated'); caseid=int(sys.argv[1]); backend=sys.argv[2]; g=HERE/'generated'; b=time.monotonic(); c=json.loads((SRC/f'generated/case_{caseid}.json').read_text());k=c['key'];ct=c['ciphertext']
 if backend=='cp':
- m,dom,indices,texts=build(k,ct,[c['truth']]); data=str(m.proto).encode();path=g/f'{caseid}_cp.model';path.write_bytes(data); meta={'sha256':hashlib.sha256(data).hexdigest(),'bytes':len(data),'domain_sizes':[len(x) for x in dom],'build_seconds':time.monotonic()-b};s=cp_model.CpSolver();s.parameters.num_search_workers=1;s.parameters.max_time_in_seconds=900;s.parameters.random_seed=275
+ m,dom,indices,texts=build(k,ct,[c['truth']]);m.add_decision_strategy(indices,cp_model.CHOOSE_FIRST,cp_model.SELECT_MAX_VALUE); data=str(m.proto).encode();path=g/f'{caseid}_cp.model';path.write_bytes(data); meta={'sha256':hashlib.sha256(data).hexdigest(),'bytes':len(data),'domain_sizes':[len(x) for x in dom],'build_seconds':time.monotonic()-b};s=cp_model.CpSolver();s.parameters.num_search_workers=1;s.parameters.max_time_in_seconds=900;s.parameters.random_seed=27509;s.parameters.search_branching=cp_model.FIXED_SEARCH
  print(json.dumps(meta),flush=True);start=time.monotonic();status=s.solve(m);raw={'status':s.status_name(status),'solver_seconds':time.monotonic()-start,'branches':s.num_branches,'conflicts':s.num_conflicts}
  if status in (cp_model.FEASIBLE,cp_model.OPTIMAL):
   pairs=[dom[i][s.value(z)][1] for i,z in enumerate(indices)];key=key_with_pairs(k,pairs);rows=[[s.value(x) for x in row] for row in texts];assert replay(key,rows)==ct and canonical(rows)!=canonical(c['truth']);raw.update(pairs=key['pairs'],plaintext=rows)
