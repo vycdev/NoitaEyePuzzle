@@ -1,0 +1,7 @@
+{
+  "utc": "2026-10-29T14:30:18.762765+00:00",
+  "fresh_draws": 0,
+  "attempt1": "Saved TB3 121200003 source fragment offsets differed by 1 at forks9/20/24. Root cause: excluded final legal fragment start. Written uniform valid same-book offset law requires below(len(text)-L+1). This is a rebuild bug, not a step121 discrepancy. Preserve attempt1 protocol/code and rerun ALL checks before any new draw.",
+  "required_action": "Change fragment sampler endpoint, refreeze, full precheck from beginning.",
+  "attempt2": "Primary score fields, source plans, ciphertext and detector agree. Supplemental historical25 uses lag0..24 (divergence-inclusive), not lag1..25; rebuild also needs historical_rows/opportunity fields and supplemental b. Add those legacy fields without changing primary S2/E8 definitions. Full gate rerun required; still zero fresh draws."
+}

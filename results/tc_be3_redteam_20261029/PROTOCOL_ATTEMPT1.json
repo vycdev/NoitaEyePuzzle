@@ -1,0 +1,490 @@
+{
+  "task": "step141 independent TC + BE(3) onset-corner red-team",
+  "frozen_utc": "2026-10-29T14:29:33.880598+00:00",
+  "start_utc": "2026-10-29T14:21:56+00:00",
+  "cap_seconds": 12600,
+  "namespace": 141000000,
+  "synthetic_only": true,
+  "shared": {
+    "books": "Nine exact pinned public books; own normalization implementation",
+    "rng": "Mulberry32 algorithm reimplemented in Python; historical seed salts for baseline and key, new trials",
+    "detector": "trimStarts/detect copied verbatim from frozen marathon8b_detector_20261029.cjs; self-contained local lcp, no historical dependency imports",
+    "baseline": "Frozen step76 natural-source/tree/12%-substitution/copied-motif algorithm ported into Python; original adapters consulted for exact stream and normalization details",
+    "scores": "No scorer imports. Card source consulted to clarify masks, elementary cycle scope8 and AT_LEAST semantics. All scalar/onset/structure counters rewritten."
+  },
+  "key": {
+    "N": 83,
+    "m": 16,
+    "c": 0.015673386,
+    "F": 41,
+    "G": 42,
+    "read": "uniform injective A readers, all in F",
+    "deck": "uniform independent F/G label partition, within-region deck",
+    "shuffle": "uniform within F/G plus disjoint random41cross-region matching pairs independently swapped at c",
+    "letter": "16 independent ordered transpositions, x uniform83, cross probability c; y uniform eligible same or opposite region; pull U=S[T]",
+    "rejection": "whole transcript until every U[r]!=read[a] for all readers; fixed action reused, no state-dependent repair",
+    "stream": "SHA256 compact JSON [109000000,key,16,3,trial], first32LE into Mulberry32",
+    "independence": "New sampler uses its own exchangeable draw order, does not claim historical seed-to-key identity; saved key transcripts are validated directly",
+    "bernoulli": "below(1e9)<c*1e9; discrete threshold matches c exactly to 1e-9"
+  },
+  "BE": "At forks2,5,9,20,24 choose uniform child; same-book fragment of L letters begins immediately AFTER fork. Later descendant blocks override; do not reinsert motifs. Whole plans reject only opening-tree failure or ciphertext double. No score rejection.",
+  "framing": {
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "open": [
+      24,
+      24,
+      24,
+      5,
+      9,
+      5,
+      20,
+      20,
+      20
+    ],
+    "prefix": [
+      24,
+      24,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      24,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      9,
+      9,
+      9,
+      5,
+      5,
+      5,
+      20,
+      20,
+      20
+    ],
+    "forks": [
+      [
+        2,
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        ]
+      ],
+      [
+        5,
+        [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          [
+            3
+          ],
+          [
+            4,
+            6,
+            7,
+            8
+          ],
+          [
+            5
+          ]
+        ]
+      ],
+      [
+        9,
+        [
+          4,
+          6,
+          7,
+          8
+        ],
+        [
+          [
+            4
+          ],
+          [
+            6,
+            7,
+            8
+          ]
+        ]
+      ],
+      [
+        20,
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ]
+        ]
+      ],
+      [
+        24,
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      ]
+    ]
+  },
+  "books": [
+    {
+      "language": "en",
+      "book": 1400,
+      "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+      "bytes": 1058204,
+      "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8",
+      "resolved": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/near_class_replication_20261025/generated/sources/pg1400.txt"
+    },
+    {
+      "language": "en",
+      "book": 1342,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+      "bytes": 772386,
+      "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75",
+      "resolved": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt"
+    },
+    {
+      "language": "en",
+      "book": 5186,
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "resolved": "/Users/vycdev/code/NoitaEyePuzzle-lane4/data/reference_texts/kalevala_english_pg5186.txt"
+    },
+    {
+      "language": "fi",
+      "book": 11940,
+      "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+      "bytes": 691477,
+      "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7",
+      "resolved": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/near_class_replication_20261025/generated/sources/pg11940.txt"
+    },
+    {
+      "language": "fi",
+      "book": 13691,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+      "bytes": 878149,
+      "sha256": "0183ad86ab8b1c45547c3faff7b73892886b57d5f19613ff530803bb068c6bdf",
+      "resolved": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt"
+    },
+    {
+      "language": "fi",
+      "book": 13920,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+      "bytes": 937043,
+      "sha256": "8c9bf20b2c61f6928b98273422e93bd3e3f7363ad7e0d76e867feb61195c8888",
+      "resolved": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt"
+    },
+    {
+      "language": "fi",
+      "book": 36190,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt",
+      "bytes": 598274,
+      "sha256": "868485857fa444782287c0f5aa1de826f8f35cc4e007d6c3e3ff8eca51aaa3a9",
+      "resolved": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt"
+    },
+    {
+      "language": "fi",
+      "book": 7000,
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631",
+      "resolved": "/Users/vycdev/code/NoitaEyePuzzle-lane4/data/reference_texts/kalevala_finnish_pg7000.txt"
+    },
+    {
+      "language": "fi",
+      "book": 45046,
+      "path": "data/raw/gutenberg_45046_finnish.txt",
+      "bytes": 539923,
+      "sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2",
+      "resolved": "/Users/vycdev/code/NoitaEyePuzzle-lane4/data/raw/gutenberg_45046_finnish.txt"
+    }
+  ],
+  "replay": {
+    "n": 16,
+    "selection": "first8 TB3 and first8 TB6 in manifest order; balanced4EN4FI each",
+    "checks": "authenticate full files; encode saved plaintext with saved keys; inverse/scatter decode; validate all key transcripts; regenerate baseline and BE including accepted plans/reject counts using historical121 namespace; frozen detector full H; all saved scalar/onset/structure/status/hit fields tolerance1e-9; saved per-pair S2 fields",
+    "saved": [
+      {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/tc_late_onset_20261029/generated/confirm_packets.jsonl",
+        "bytes": 18910235,
+        "sha256": "5b09b19d5a186161110146529c8820e58c90ce779bd105424292aacb67ac74a3"
+      },
+      {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/tc_late_onset_20261029/generated/confirm_scores.jsonl",
+        "bytes": 674190,
+        "sha256": "8613b50eaf622423e8b4d486bb46cb828900812f21557cde12a2e62e7d6673c5"
+      }
+    ]
+  },
+  "controls": "ALL pre-draw: deterministic RNG vectors versus Node; saved16 ciphertext/source/edit/key/score replays; fixed tiny onset/mask/structure cases and physical inverse/pull controls from saved data. No new random plant until PRECHECK_PASS + hash exists.",
+  "pilot": {
+    "n_per_arm": 32,
+    "base": 141020000,
+    "arms": [
+      "T0",
+      "TB3"
+    ],
+    "paired": true,
+    "language": "16EN/16FI, all9books",
+    "gate": "one-sided asymptotic tie/continuity-corrected Mann-Whitney TB3 E8<T0 p<.01, each structure item>=4/32 in both arms; median TB3 b>=95 as inherited step121 safeguard. Otherwise STOP; no replacement/tuning.",
+    "paired_sign_test": "descriptive exact sign test on nonzero paired E8 differences, no effect on gate"
+  },
+  "confirm": {
+    "n": 256,
+    "base": 141200000,
+    "arm": "TB3",
+    "language": "128EN/128FI all9books",
+    "thresholds": {
+      "onset_corner": 10,
+      "corner": 160,
+      "triple": 120
+    },
+    "REPLICATED": "onset>=10 AND corner>=160 AND triple>=120 AND pooled JOINT AND each structure>=26",
+    "WEAKER": "original step121 lead: onset>=5/256 AND pooled JOINT AND each structure>=26, but stricter replication counts fail",
+    "DISCREPANCY": "any unexplained replay/mechanics error, pilot gate failure, or confirmation no longer meets original lead rule; name component",
+    "JOINT": "Six exact card-v2 constants and S2=66 within inclusive inverse-ECDF ranks7/250; zero doubles; every structure item>=26. E8 not scalar containment requirement.",
+    "per_language": "S2 intervals ranks4/125 and containment of66 descriptive only",
+    "lag": "pooled counts/opportunities bins1-4,5-8,9-16,17-32,33-64 vs published4/144,11/144,17/288,34/576,17/1152; descriptive only"
+  },
+  "statistics": {
+    "corner": "b>=110.904 AND S2<=66",
+    "triple": "corner AND C6>=32.5091324",
+    "onset_corner": "triple AND E8<=.227",
+    "S2": "sum same-clock equality returns at lags1..32 strictly after first mismatch, pairs with nonempty common prefix",
+    "E8": "lag1..8 equality count / lag1..32 count; exact15/66 is not substituted",
+    "undefined": "any missing primary E8/scalar aborts; no dropping",
+    "closure": "bounded simple message cycles scope8; cap10s, AT_LEAST69 or EXACT, UNKNOWN never hit"
+  },
+  "resources": "one active computation at a time; inert Python controller awaits Node single-threaded/V8pool1; all numerical/UV pools1; task-local tmp/cache; own priority nice10 if permitted",
+  "delivery": "Only task-owned paths and step141 pending handoff. No shared ledgers/maps. No Eye data access/hash/fit or recovery credit.",
+  "pins": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/tc_be3_redteam_20261029/run.py",
+      "bytes": 22715,
+      "sha256": "0625d6990efafae0f5a402c095fcf062282d7353558295219007c21206895fa7"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/tc_be3_redteam_20261029/model.py",
+      "bytes": 11626,
+      "sha256": "ce68dd5c683c33d66eef39f101e691a13f91ea9eb848f6f5f4d683ebea190267"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/tc_be3_redteam_20261029/metrics.py",
+      "bytes": 10137,
+      "sha256": "8521bc172f4c880fa503cdda26de0621a43254591f3715e796cd18f5d01e8f6f"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/tc_be3_redteam_20261029/detector.cjs",
+      "bytes": 2007,
+      "sha256": "24d4b42e0ce168917c5034b60e806625571617607f4f939afe8893353c2e1d79"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/notes/TC_LATE_ONSET_20261029.md",
+      "bytes": 13865,
+      "sha256": "c74883d451bb4b0efb77938edeb5d4877e0e1095daadaa746e18f0245fa8cc98"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/notes/TWO_CLASS_DECK_20261029.md",
+      "bytes": 13303,
+      "sha256": "196f091bc62da3a77ef1704d417b9c32ee1aa5400e34ffcfaf65219773af65f5"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/notes/RETURN_ONSET_20261029.md",
+      "bytes": 14192,
+      "sha256": "207993c7623f89ccd83f1c5ab47220a196ec0303d6ac31230f381bbf07d05bf6"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/notes/TWO_CLASS_REDTEAM_20261029.md",
+      "bytes": 8063,
+      "sha256": "380554902dfe69e7fd5ebfdea943ea8e4c9ab43bdea91703a98e4a216bb3d0fc"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/notes/STATIC_BIAS_REDTEAM_20261029.md",
+      "bytes": 2315,
+      "sha256": "1c049f300e08bdd701ad4555fa9cf598d68fe6750036df441bf91f2115e2d1e3"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/tc_late_onset_20261029/protocol.json",
+      "bytes": 24375,
+      "sha256": "2b48886bfb1cde3f8abe0fbe1faee3e9735af0d6e1f48ed94a7b56eac4173f6a"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/marathon8b_20261029/FINGERPRINT_CARD_V2.json",
+      "bytes": 5088,
+      "sha256": "151a873abb487725e5c14b0fb7111d3be36359bb4823c98aa10bf64a5217faeb"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/scripts/marathon8b_detector_20261029.cjs",
+      "bytes": 1965,
+      "sha256": "1fea672fb215dec38e7c9a64ef6888e5bd05c1059eba9d19ce8efa1c3d53cdaa"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/scripts/marathon8b_card_20261029.py",
+      "bytes": 9549,
+      "sha256": "63a17bac5878b6de1cea49c43ca8ed0b92fa4fbf278b370e7b71d754f98b48ab"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/scripts/fingerprint_catalogue_20261029.cjs",
+      "bytes": 8306,
+      "sha256": "29b8ac200fe91e124f56c8408f9919fdc8d75d9ed5ffca4ff69329d425bf033b"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/scripts/mixing_dial_confirmation_20261029.cjs",
+      "bytes": 5673,
+      "sha256": "cf205fe47832090c83b22489c37b7ce2b6c144f02e67b2ea20526d5dbeaafe5e"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/scripts/idea_marathon_5_20261028.cjs",
+      "bytes": 20052,
+      "sha256": "e791baeaab1db4e3bd4af2f4896906e9b7020f12eb47c559322e60cbc096a15c"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/scripts/anomaly_scan_20261025.cjs",
+      "bytes": 26350,
+      "sha256": "d992bcc5efa89f0e097cd454013139ae276010ac91b07b68129a4aa9fecced2e"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/scripts/related_text_models_20261025.cjs",
+      "bytes": 23981,
+      "sha256": "b7be800538cbc8202ef88093f07d496fdddfb436f39efb8611c37b8fbe9a00c2"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/near_class_replication_20261025/generated/sources/pg1400.txt",
+      "bytes": 1058204,
+      "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+      "bytes": 772386,
+      "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/data/reference_texts/kalevala_english_pg5186.txt",
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/near_class_replication_20261025/generated/sources/pg11940.txt",
+      "bytes": 691477,
+      "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+      "bytes": 878149,
+      "sha256": "0183ad86ab8b1c45547c3faff7b73892886b57d5f19613ff530803bb068c6bdf"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+      "bytes": 937043,
+      "sha256": "8c9bf20b2c61f6928b98273422e93bd3e3f7363ad7e0d76e867feb61195c8888"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt",
+      "bytes": 598274,
+      "sha256": "868485857fa444782287c0f5aa1de826f8f35cc4e007d6c3e3ff8eca51aaa3a9"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/data/reference_texts/kalevala_finnish_pg7000.txt",
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/data/raw/gutenberg_45046_finnish.txt",
+      "bytes": 539923,
+      "sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/tc_late_onset_20261029/generated/confirm_packets.jsonl",
+      "bytes": 18910235,
+      "sha256": "5b09b19d5a186161110146529c8820e58c90ce779bd105424292aacb67ac74a3"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/tc_late_onset_20261029/generated/confirm_scores.jsonl",
+      "bytes": 674190,
+      "sha256": "8613b50eaf622423e8b4d486bb46cb828900812f21557cde12a2e62e7d6673c5"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/tc_late_onset_20261029/GENERATED_MANIFEST.json",
+      "bytes": 4641,
+      "sha256": "c5bde5b8b5a9ea251dc070e4fae188c20c6f6814687619406136a2f5ee653dfb"
+    }
+  ]
+}
