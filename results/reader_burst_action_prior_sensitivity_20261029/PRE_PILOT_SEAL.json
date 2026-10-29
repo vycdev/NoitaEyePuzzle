@@ -1,0 +1,47 @@
+{
+  "utc": "2026-10-29T22:59:13.632132+00:00",
+  "files": {
+    "PROTOCOL.json": "8b6a572ca9237dd59174ae002ad7f1166d4ac53c65c2812f1d30efa32fe625a0",
+    "factory.cjs": "e8e822381658b985a9c7a7b9844e7b4560798b176f9eb173c8adda8dd591c4ab",
+    "physical.cjs": "7968c4f6174a66c847194b7cf0f64f1b4d222c01cfeb4f7a0e658da9cbcb1e7c",
+    "export.cjs": "53bd99363de8648c076e106a1fffd9bd1bdfb2afaa5ec565722a12aa3c34b035",
+    "validate.cjs": "3fd35d88448019cb7afcc91d0c5e141cf8d756698f59ff42268b3bf921b83e42",
+    "finalize.py": "cb248ea5140d96699891c935cd342b006c7531e6516b4151183f20e054db1f3b",
+    "runfinal.sh": "ff32416705d7fd290154a6ca58afa8d5e1e20acb8e6407c6a9fa5816e5b536c5",
+    "report.py": "5d73d5c1c60a4f9b80a3bfa4e531bb97c5d39989261a28d95b98578497f8fdc6",
+    "fixtures.py": "f2cf5276f972ae18fbe15fe96f059c896168e0af3787a18e1a3104e086344aa6",
+    "mutation.cjs": "177293dcdcdec535c028a5de98f0945d11f7ab9cf376801b3839d4633bec51a8",
+    "calibration.py": "a290f3d926beabee9ec4509c13013bc81b6880cb0815951696e67a3a6dfb9da4"
+  },
+  "fixture_records": 64,
+  "physical_validator": {
+    "groups": 64,
+    "pairs": 2688,
+    "guard_ticks": {
+      "wrong": 72912,
+      "core": 56683
+    },
+    "guard_unsafe_actions": {
+      "wrong": 651,
+      "core": 0
+    },
+    "seconds": 1.681
+  },
+  "mutations": {
+    "detected": [
+      "wrong full seed",
+      "swapped labels",
+      "missing row",
+      "duplicate row",
+      "valid-hash semantic corruption",
+      "altered action recipe",
+      "wrong reader",
+      "wrong update",
+      "guard fault"
+    ]
+  },
+  "calibration": "2000 serialized groups, shift .5/.6 and self .5/.5; positive shift pointwise 95% [0.0869875,0.114], self [0,0]",
+  "reconstruction": "fixture TABLES.json and REPORT.md byte-identical in clean destination",
+  "first_failure": "mixed fixture initially 48 ticks, rejected, repaired and repeated before pilot",
+  "status": "pre-pilot barrier passed"
+}

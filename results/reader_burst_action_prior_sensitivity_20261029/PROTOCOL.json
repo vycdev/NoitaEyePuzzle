@@ -1,0 +1,20 @@
+{
+  "stage": "352 paired descriptive sensitivity; no Eye inputs",
+  "start_utc": "2026-10-29T22:54:18Z",
+  "deadline_utc": "2026-10-30T01:54:18Z",
+  "delivery_reserve_seconds": 1200,
+  "workers": 1,
+  "fixture_namespace": 352000000,
+  "pilot_namespace": 352010000,
+  "main_namespace": 352100000,
+  "source_stream": "SHA256 JSON [339, namespace, replicate], Mulberry32; source and edit draws in original exporter order",
+  "bootstrap_seed": 352200000,
+  "bootstrap": "1000 whole-replicate draws independently within each language, same indexes for all readers/cells/priors/metrics; percentile pointwise intervals",
+  "source": "Pinned 339 exporter normalization and sequential source/edit RNG, balanced language by replicate parity; seven cells k0 k1 k2 k3 k4 fixed2 free_text; 49 ticks, 24 shared; fixed2 ticks 25/33, replacements uniform among all other letters; free text is an independent 25-character window",
+  "pairing": "Both action factories share TC109 read sites, region, deck, shuffle and all source and edit draws. WRONG8 takes first eight swaps of each accepted full16 recipe; CORE8 uses separately tagged 271 eight-swap rejection-conditioned stream. Keep guard-active cases.",
+  "pilot": "128 replicates, 64 per language, 5376 prior-pairs; preconditioned on all fixtures, disk finalizer, mutation, positive-control and independent physical checks. Must pass k0 and same-prior identity, independent replay, and 2x forecast for main export/replay/bootstrap/report within deadline less 20 minute reserve.",
+  "main": "2000 replicates, 1000 per language, 84000 prior-pairs; fixed regardless of observed differences",
+  "statistics": "exact 24=4!4=4!13= mask; any13 wholly in last25; return13 after first output divergence; complete equality-flanked inequality run bins 1..24 and >=25, right-censored counts, opportunities. Per-language Clopper-Pearson 95% event bounds; balanced rates and changes; paired event 2x2; pointwise bootstrap changes. No inference of equivalence or family preference.",
+  "positive_control": "Serialized 2000 groups made from independently checked physical event-positive/negative LF4/k2 carriers; WRONG8 any13 = 50%, CORE8 = 60%, same-prior zero shift. Instrument calibration, not natural-prior power.",
+  "seal": "hash code, protocol, all fresh rows, tables and scientific report before opening original 339 outcome tables or 327 CELLS.csv/STRATIFIED_INTERVALS.json"
+}
