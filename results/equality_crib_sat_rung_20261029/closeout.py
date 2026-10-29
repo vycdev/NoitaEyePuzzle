@@ -1,0 +1,15 @@
+"""Post-STOP delivery only: no new synthetic draws, solver calls, or grading."""
+from pathlib import Path
+import datetime,hashlib,json
+H=Path(__file__).resolve().parent;R=H.parents[1];G=H/'generated'
+def dump(p,x):p.write_text(json.dumps(x,sort_keys=True,indent=2)+'\n')
+def digest(p):return {'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()}
+now=datetime.datetime.now(datetime.timezone.utc);start=datetime.datetime.fromisoformat('2026-10-29T21:34:47+00:00')
+rows=json.loads((H/'REHEARSAL_GRADE.json').read_text())['rows'];small=json.loads((H/'CORRESPONDENCE.json').read_text())['rows']
+assessment={'verdicts':{'K0':'INVALID','LF4':'INVALID'},'reason':'Mandatory stage1 STOP: added full-size control requires guard_activations>0 for K0, contrary to legal K0 ejection invariant; supplied witness replay itself passed. LF4 full-size control not reached. No repair/restart in this run.','correspondence_comparisons':len(small),'correspondence_mismatches':sum(r['mismatches'] for r in small),'brute_keys_per_fibre':{'N4':600,'N5':27000,'N6':784080},'rehearsal_pairs':2,'rehearsal_outputs':len(rows),'rehearsal_witnesses_checked':sum(r['classes_found'] for r in rows),'rehearsal_physical_ticks':sum(r['physical_ticks'] for r in rows),'rehearsal_seed_replays':len(rows),'main_size':None,'main_length':None,'pilot_pairs':0,'main_pairs':0,'main_class_counts':None,'main_minimum_accuracy':None,'main_null_UNSAT_rate':None,'main_caps':None,'readable_text':False,'recovery_gate_credit':0,'priority':'nice -n10 denied by macOS sandbox; continued with one serial worker, no system-setting changes','end_research_utc':'2026-10-29T21:39:47.213398+00:00','delivery_checkpoint_utc':now.isoformat(),'elapsed_awake_s':(now-start).total_seconds(),'unreached_branches':['LF4 full-size supplied witness','stage1 final success receipt','stage2 pilot','stage3 freeze/main'],'note':'Rehearsal summary verdict fields are mechanical 12-case threshold output on two development pairs; NOT main verdicts. Overall INVALID supersedes them.'}
+dump(H/'ASSESSMENT.json',assessment)
+dump(H/'CODE_AND_ENVIRONMENT.json',{'code':{p.name:digest(p) for p in sorted(H.glob('*.py'))},'historical_copies':{'encoding308.py':digest(R/'results/lf_reader_known_text_rung_20261029/encoding308.py'),'physical.py':digest(R/'results/lf_reader_known_text_rung_20261029/physical.py')},'python':'/Users/vycdev/eyeloop/venv/bin/python (3.12.15)','python_sat':'1.9.dev17','thread_pools':1,'workers':1,'packages_installed':False})
+# Preserve the original exception with an accessible compact receipt.
+(H/'FAILURE.txt').write_text((G/'controls.log').read_text())
+dump(H/'GENERATED_MANIFEST.json',{'files':[{'path':str(p.relative_to(H)),**digest(p)} for p in sorted(G.rglob('*')) if p.is_file()],'regeneration':'See REPRODUCE.md. Outputs are development only; no main seeds were drawn.'})
+with (H/'CLOCK.jsonl').open('a') as f:f.write(json.dumps({'stage':'INVALID closeout checkpoint','utc':now.isoformat(),'awake_s':(now-start).total_seconds(),'remaining_s':14400-(now-start).total_seconds()})+'\n')

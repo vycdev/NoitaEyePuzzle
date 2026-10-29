@@ -1,8 +1,19 @@
-On October 29, 2026, we added six delivered research handoffs to the shared record.
-An independent reader comparison met its numerical targets, with a later validation repair qualifying the result.
-The saved chart and finite return checks agreed, while the full merger study retained an incomplete rehearsal warning.
-Two measurement studies failed to select a cipher family, and one stopped after its negative control failed.
-No readable Eye text appeared, and the next study tests whether repeated positions alone identify small synthetic messages.
+On October 29, 2026, we built a small synthetic test of whether repeated positions can identify a message without known letters.
+All thirty-six exhaustive comparisons agreed, and the saved rehearsal messages passed independent physical replay.
+The rehearsal then stopped because an added check required behavior that the direct reader cannot produce.
+No fresh pilot or main study was started, and ten delivered handoffs were added to the shared record.
+No readable Eye text appeared, and the next task is to correct that check and repeat the complete rehearsal before a new study.
+
+
+## Step322 equality-crib SAT rung — October29,2026
+
+|Date / Tier / ID|Hypothesis and expected observation|Test|Result and limits|
+|---|---|---|---|
+|2026-10-29 / Tier1 / 322-counter|Unknown one-hot plaintext plus positional equalities can be counted without using known letters or merging named plaintext classes.|Six N4–N6 fibres per reader per C0/C1/C2; exhaustive physical decoding against complete projected SAT sets.|**CONTROL PASS, finite scope:**36 exact set/count comparisons,0 mismatches;600/27,000/784,080 legal keys per N4/N5/N6 fibre. Complete observed-card/action/plaintext projection; separate renaming counts. [Counts](../results/equality_crib_sat_rung_20261029/CORRESPONDENCE.json).|
+|2026-10-29 / Tier1 / 322-rehearsal|Equality-only cribs reduce unknown toy-key/plaintext ambiguity; a four-symbol anchor may resolve naming.|Two throwaway N8/A3 paired plants at24 symbols, three crib levels plus matched nulls;24 outputs closed before grading.|**INVALID overall / mandatory stage1 STOP:**all24 seed replays and385 witnesses/9,240 physical symbols pass; then an added N12/A4 K0 positive-guard assertion fails, because legal K0 guard count is structurally zero. LF4 full-size branch and final success receipt not reached. Development C0/C1 each reader≥32 classes/≥5bits in2/2; C2 K0 counts2/3 (worst accuracy75%), LF4 1/4 (worst45.8333%); C1/C2 nulls2/2UNSAT each. Not a main verdict. [Report](EQUALITY_CRIB_SAT_RUNG_20261029.md).|
+|2026-10-29 / Tier1 / 322-main|At least9/12 complete equality-only class sets retain≥98% named plaintext and≥9/12 matched nulls reject.|Planned pilot-selected size/length and frozen12-pair K0/LF4 C0/C1/C2 study, main namespace322000000.|**NOT RUN under binding INVALID stop:**0 pilot/main draws; no size selection, freeze, main class counts/accuracy/null rates, cipher SIGNAL, readable text, actual Eye access or owner-gate credit. Prospective runner retained as unvalidated scaffolding; no repair/restart in this run.|
+
+The internal guard-control assertion was erroneous, rather than a cipher correspondence failure. The legal K0 ejection condition places the previous output outside every input read site, so its guard is always inactive; LF4 needs a separate active-guard control. All historical sources and owner98%-plus-proven-equivalence rules remain unchanged. Ten delivered handoffs were folded in separate administrative commits, including four received in the first push rebase; no other task source or receipt was edited. **NEXT:**Correct reader-specific guard controls and rerun the equality-crib rung from fresh complete rehearsals before any pilot or main; requires new direction.
 
 
 ## Step322 late delivered handoffs received during stage0 rebase

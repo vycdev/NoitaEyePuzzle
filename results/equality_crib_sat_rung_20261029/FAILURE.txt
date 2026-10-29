@@ -1,0 +1,9 @@
+nice: setpriority: Operation not permitted
+Traceback (most recent call last):
+  File "/Users/vycdev/code/NoitaEyePuzzle/results/equality_crib_sat_rung_20261029/controls.py", line 64, in <module>
+    correspondence();rehearsal();clock('stage1 complete checkpoint')
+                     ^^^^^^^^^^^
+  File "/Users/vycdev/code/NoitaEyePuzzle/results/equality_crib_sat_rung_20261029/controls.py", line 58, in rehearsal
+    phys=validate(p,o['witnesses'][0]);assert phys['guard_activations']>0;controls.append({'mode':mode,**phys,'solve_s':o['whole_s']})
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
