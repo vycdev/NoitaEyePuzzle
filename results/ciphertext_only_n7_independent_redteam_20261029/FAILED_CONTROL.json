@@ -1,0 +1,14 @@
+{
+  "status": "FAIL: production rehearsal finalizer certificate equality",
+  "location": "pipeline290.py verify_rows",
+  "fixture_tag": 290090000,
+  "exception": "AssertionError: (290090000, 'certificate')",
+  "cause": "Independent evaluate() produces tuple alignment permutation; JSON roundtrip stores it as a list. Direct structure equality rejects the otherwise unmodified synthetic fixture.",
+  "consequence": "Explicit stop-on-failed-control rule; no freeze, pilot, main or retuning.",
+  "checkpoint": {
+    "stage": "failed_control_stop",
+    "utc": "2026-10-29T20:14:47.571828+00:00",
+    "awake_seconds": 284.57109154202044,
+    "remaining_seconds": 10515.42890845798
+  }
+}
