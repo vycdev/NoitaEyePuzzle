@@ -1,0 +1,7 @@
+'use strict';
+const fs=require('fs'),C=require('./census.cjs'),R=require('./replay.cjs'),I=require('./independent.cjs'),X=require('./exporter.cjs');
+function check(file,mode){let ps=X.selected(C.packets(),mode),seal=X.finalize(file,ps.map(z=>X.id(z.x)),0),lines=fs.readFileSync(file,'utf8').trimEnd().split('\n').map(JSON.parse);lines.pop();let count=0,ticks=0;for(let n=0;n<ps.length;n++){let z=ps[n],row=lines[n];C.assert(row.identity===X.id(z.x),'packet order');let states=z.p.S.map(s=>R.trace(z.k,s,true).states),cuts=C.cuts(z.pt),seen=[];
+ for(let i=0;i<z.pt.length;i++)for(let j=i+1;j<z.pt.length;j++)for(let [d,s,l] of C.runs2(z.pt[i],z.pt[j],cuts[i],cuts[j]))seen.push({pair:[i,j],offset:d,start:s,length:l,cuts:[cuts[i],cuts[j]]});C.assert(row.runs.length===seen.length,'run count');
+ for(let t=0;t<seen.length;t++){let identity=seen[t],saved=row.runs[t],{pair:[i,j],start:s,offset:d,length:l}=identity,expected={...identity,...I.measure(z.k,states[i].slice(s,s+l),states[j].slice(s+d,s+d+l))};C.assert(C.same(saved,expected),'scientific mismatch '+row.identity+'/'+t);C.assert((saved.first_arrow_conflict?.at??null)===C.kernel(z.p.S[i].slice(s,s+l),z.p.S[j].slice(s+d,s+d+l)),'ciphertext equality kernel');count++;ticks+=l}}
+ return {...seal,independently_checked_rows:count,independently_checked_ticks:ticks}}
+if(require.main===module){let result=check(process.argv[2],process.argv[3]);fs.writeFileSync(process.argv[2]+'.validation.json',JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result))}module.exports={check};
