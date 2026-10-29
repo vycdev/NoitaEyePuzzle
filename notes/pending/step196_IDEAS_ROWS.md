@@ -1,0 +1,3 @@
+| 2026-10-29 / Tier1 / WH8 independent partial rehearsal | Spec-first gather/scatter physical machines with temporary previous-face guard and eight selected-site restoration. | Four saved groups, 12 packets, 12,324 characters; 9,841 tiny words. | INCOMPLETE / STOP: physical ciphertext and aggregate trace counts agree; full observer capability and 32-group independent comparison not completed. | No new draws, Eye fit or recovery credit; producer's 6/2 discordance and STOP remain historical reports. |
+
+The independent physical rehearsal reproduced the saved outputs and aggregate mechanics for four groups. The full pilot was not independently rebuilt because the required observer and all-branch rehearsal were unfinished, so the pilot gate was not advanced.
