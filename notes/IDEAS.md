@@ -1,17 +1,40 @@
-On October 29, 2026, we combined ten lane handoffs covering deck differences, return timing, two-class actions and small synthetic solvers.
+On October 29, 2026, we combined twelve lane handoffs covering deck differences, return timing, two-class actions and small synthetic solvers.
 The two-class audit produced 16 corner cases and 13 stronger cases out of 256, but a late required check leaves its replication procedurally incomplete and its returns still occur too early.
 Changing the return window did not remove the finite-deck mismatch, and the favourite-label test failed its random-control calibration.
 Other audits stopped for missing paired inputs, a weak feasibility pilot or incomplete controls, while all five resumed encoder screens remained partial.
 No readable Eye text appeared, and the next task is to derive which deck differences can sustain a flat return rate using synthetic data only.
 
-## Lane handoffs 104 and 109–117 — October 29, 2026
+## Lane handoffs 104 and 109–120 — October 29, 2026
 
-Documentation fold only; original verdicts, stop conditions and scope are retained below. No experiment was rerun and no recovery credit is added.
+Steps 118 and 120 arrived on the first pull/rebase and are included. Documentation fold only; original verdicts, stop conditions and scope are retained below. No experiment was rerun and no recovery credit is added.
+
+### Step 120 handoff
+
+| Idea | Result | Scope / next |
+| --- | --- | --- |
+| Return-onset tracker versus finite decks, paired A and BE(3) | TOO WEAK: t=1/7; tracker flags 16/32 and 14/32, below 26/32 in both; deck flags 0/0/0/1, zero abstentions. | Synthetic T_v2/m8/m16 and nine-book priors only; validation NOT_RUN; no family exclusion or Eye test. |
+| Block-edit onset confound | BE(3) m16 median E8 0.465 versus 0.596 under A; m16 S2 median 28 versus 113. | Paired descriptive pilot; BE(3) conditioning unchanged; no general source-effect claim. |
+
+The fixed cutoff separated many synthetic tracker packets from these finite decks, but missed too many trackers for the requested single-packet test. Short block edits shifted the deck distribution enough to matter, so the result does not support a source-robust Eye comparison.
+
+Source report: [TRACKER_ONSET_POWER_20261029.md](TRACKER_ONSET_POWER_20261029.md).
+
+### Step 118 handoff
+
+| Hypothesis | Test | Result |
+|---|---|---|
+| The step 104 tiny differential-return information counts are reproducible with independent physical decks. | Re-export historical synthetic fixtures, enumerate distinct legal actions and joint K/E/U constraints with explicit two-deck updates; independently replay all return observations. | **REPLICATED within the frozen tiny model:** 16/16 priors and 192/192 joint counts agree exactly; 8 historical capped cells remain UNKNOWN. U's zero reduction is restricted to the short reader-supplied return-bit contract. [Audit](DIFFERENTIAL_INFORMATION_REDTEAM_20261029.md). |
+
+All 16 previously exact tiny cases reproduced with two physical decks, including their joint known-text, equality-mask and return-only counts. The return-only result does not describe the information in all equality relations across nine full ciphertexts, and no readable text or Eye fit resulted.
+
+Source report: [DIFFERENTIAL_INFORMATION_REDTEAM_20261029.md](DIFFERENTIAL_INFORMATION_REDTEAM_20261029.md).
 
 ### Step 117 handoff
 
 The tiny two-voice solver replayed all eight artificial training cases and decoded every held-out token, while rejecting all eight matched nulls by complete enumeration. The result is incomplete because the independent supplied-key check was late and the repeated-block source was artificial rather than natural; two legal keys also predict different outputs on a fresh reset word.
 
+| Date / tier / ID | Hypothesis | Test | Result | Limits |
+| --- | --- | --- | --- | --- |
 | 2026-10-29 / Tier1 / step117-tiny-tracker | Supplied priority and full known plaintext may constrain a tiny tracker. | N7,V2,A3; deterministic label-bijection propagation, four pilot and eight main synthetic cases. | INCOMPLETE / pilot 4/4 and main 8/8 training, 4608/4608 held tokens, 0/12 null witnesses; exhaustive nulls. | Late independent supplied-key check and artificial motif source violate requested controls; case 204 has two training-valid keys with different predictions. No Eye fit or recovery-gate credit. [Report](TINY_TRACKER_SOLVER_20261029.md). |
 
 Source report: [Tiny Tracker Solver](TINY_TRACKER_SOLVER_20261029.md).
@@ -52,6 +75,8 @@ Source report: [Favoured Set Preflight](FAVOURED_SET_PREFLIGHT_20261029.md).
 
 ### Step 113 handoff
 
+| Audit | Test | Result |
+| --- | --- | --- |
 | Independent fixed-action TC-m16-L3 audit | Synthetic paired pilot 64 and confirmation 256, step109 source and frozen rounded cutoffs; independent key rewrite. | **INCOMPLETE protocol order; numerical criteria met:** pilot paired b/C6 p=.0001 each, confirmation 16 corners/13 triples, card+S2 pass; E8=.227 below central95 [0.37234,0.83529]. Full saved-score comparison matched but was late. |
 
 The rebuilt key and ciphertext transcripts matched 24 saved cases, and fresh synthetic data reproduced the numerical corner and card/S2 thresholds. A saved-score comparison was completed after confirmation, so the result needs a clean, correctly ordered repeat; the E8 mismatch and mixed key regimes remain important limits.
@@ -60,6 +85,8 @@ Source report: [Two Class Redteam](TWO_CLASS_REDTEAM_20261029.md).
 
 ### Step 112 handoff
 
+| Date / tier / ID | Idea | Test | Result | Limits |
+| --- | --- | --- | --- | --- |
 | 2026-10-29 / Tier1 / step112 reset availability | Count observed reset contexts for step95 S1 and Hankel S2. | Pre-control input-contract audit; authenticated A/B m8/m16 archives. | INCOMPLETE: A has plaintext/key in 256/256 records per cohort; B has neither in 0/256 per cohort. Pilot and 512-packet screen NOT RUN. | Plaintext is an oracle advantage; no Eye input, solver recovery, gate credit, or fixed availability reading. |
 
 The requested B archives preserve ciphertext but omit the paired plaintext and key needed for the audit and post-seal validation. The missing-input stop was applied before creating controls or natural results; no readable text appeared.
@@ -79,6 +106,8 @@ Source report: [Return Window Redteam](RETURN_WINDOW_REDTEAM_20261029.md).
 
 ### Step 110 handoff
 
+| Step | Test | Result | Evidence |
+| --- | --- | --- | --- |
 | 110 | Static bias independent red-team | INCOMPLETE | Saved supplied-key replay: 16 Hb-m20 and 8 zero-strength packets 24/24 ciphertext and roundtrip; direct b/S2 exact, C6 max error 3.411e-13, S2 opportunity rows 24/24; fixed detector and published scores 16/16 m8 controls. No fresh pilot or confirmation; source/key factory and scatter decoder remain to be independently rebuilt. |
 
 The saved synthetic results replay accurately with their supplied keys, and the structure detector passed its saved positive controls. This does not establish fresh replication of the historical 174/256 corner and 144/256 triple counts, and no readable text appeared.
