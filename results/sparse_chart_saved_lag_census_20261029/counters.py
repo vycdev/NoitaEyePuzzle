@@ -17,11 +17,14 @@ def scan(a,b):
  try: d=flags.index(0)
  except ValueError: d=None
  bits=([None]*64 if d is None or d==0 else (flags[d+1:d+65]+[None]*64)[:64])
+ return d,bits,run_bits(bits)
+
+def run_bits(bits):
  runs=[]; start=None
  for i,v in enumerate(bits+[None],1):
   if v==1 and start is None: start=i
   if v!=1 and start is not None: runs.append([start,i-1]); start=None
- return d,bits,runs
+ return runs
 
 def packet(messages):
  pairs=[]; counts=[0]*64; opp=[0]*64; hist={}
@@ -52,4 +55,4 @@ def summary(row):
   return a/b
  r1=div(frac(cs[0],os[0]),frac(sum(cs[1:4]),sum(os[1:4])));r4=div(frac(cs[3],os[3]),frac(sum(cs[1:3]),sum(os[1:3])));rf=div(r1,r4)
  lengths=[int(k) for k,v in row['runs'].items() for _ in range(v)]
- return {'bins':cs,'bin_opportunities':os,'S2':s,'early':cs[0]+cs[1],'E8':frac(cs[0]+cs[1],s),'F_early':f1,'F_late':f4,'slope':slope,'R_early_over_R_flat':rf,'RF':frac(sum(v*int(k) for k,v in row['runs'].items() if int(k)>=2),sum(c)),'Lmax':max(lengths,default=0),'N4':sum(v for k,v in row['runs'].items() if int(k)>=4),'N8':sum(v for k,v in row['runs'].items() if int(k)>=8)}
+ return {'bins':cs,'bin_opportunities':os,'S2':s if sum(os[:4]) else None,'early':cs[0]+cs[1] if sum(os[:2]) else None,'E8':frac(cs[0]+cs[1],s),'F_early':f1,'F_late':f4,'slope':slope,'R_early_over_R_flat':rf,'RF':frac(sum(v*int(k) for k,v in row['runs'].items() if int(k)>=2),sum(c)),'Lmax':max(lengths,default=0),'N4':sum(v for k,v in row['runs'].items() if int(k)>=4),'N8':sum(v for k,v in row['runs'].items() if int(k)>=8)}

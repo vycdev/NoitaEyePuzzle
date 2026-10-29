@@ -1,0 +1,39 @@
+{
+  "chart_pair_legality_checked_packets": 336,
+  "code_pin": {
+    "bytes": 2319,
+    "sha256": "b54ead6bad4c1c8f7a3489723b31378692f2eeab5d41bcc29b13fecf47be26ec"
+  },
+  "lag_window_sensitivity": {
+    "calibration": {
+      "events13_lags_1_63": 0,
+      "events13_lags_1_64": 0,
+      "max_lags_1_63": 7,
+      "max_lags_1_64": 7,
+      "n": 96
+    },
+    "development": {
+      "events13_lags_1_63": 0,
+      "events13_lags_1_64": 0,
+      "max_lags_1_63": 5,
+      "max_lags_1_64": 5,
+      "n": 96
+    },
+    "pilot": {
+      "events13_lags_1_63": 0,
+      "events13_lags_1_64": 0,
+      "max_lags_1_63": 6,
+      "max_lags_1_64": 6,
+      "n": 96
+    },
+    "screen": {
+      "events13_lags_1_63": 0,
+      "events13_lags_1_64": 0,
+      "max_lags_1_63": 6,
+      "max_lags_1_64": 6,
+      "n": 48
+    }
+  },
+  "note": "Step 283 all-packet audit summary does not itself specify its window; scored 320 packet full run values match the lags1..64 census. Lags1..63 sensitivity is shown separately.",
+  "postseal_comparator_fixtures": "pass full, absent and deliberately altered scalar"
+}

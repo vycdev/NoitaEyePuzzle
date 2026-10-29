@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "completed_utc": "2026-10-29T20:42:45.064294+00:00",
+  "failure_history": [
+    "Initial RF label represented the 155 early/flat ratio rather than run fraction; repaired and complete rehearsal rerun.",
+    "Initial no-opportunity S2 was represented as zero; repaired to missing and full rehearsal plus pilot rerun.",
+    "Initial physical action audit erroneously used inherited TC16 pairs for TC8 chart arms; corrected to core_pairs and reran the complete 42-packet pilot.",
+    "One historical packet measurement was accidentally displayed before stream closure; irreparable ordering deviation disclosed, not treated as technical blinding.",
+    "Historical physical helper was consulted outside source-clone read scope; separately written card-location code is not source-blind."
+  ],
+  "checks": [
+    {
+      "binary_masks": 8190,
+      "lag64": true,
+      "planted13_17": true,
+      "zero_undefined": true
+    },
+    {
+      "full_shaped_rows": 336,
+      "tables": 63,
+      "corruptions_rejected": 8,
+      "event_interval_boundaries": true
+    },
+    {
+      "export_reload": 336,
+      "clean_table_comparison": 63,
+      "interrupted_opportunity": true,
+      "actual_finalizer_13_17_and_lag_plant": true,
+      "clopper_pearson_equations": true
+    },
+    {
+      "actual_report_rows": 63,
+      "paired_rebuild_rows": 176,
+      "rehash_semantic_corruption_rejected": true
+    },
+    {
+      "actual_comparator_fixture": true,
+      "mismatch_and_missing_routes": true
+    }
+  ],
+  "log_sha256": "6bc0b711ecae305efcce6ad5e933ade067e361c23d9732e045aff483d4d903ff"
+}

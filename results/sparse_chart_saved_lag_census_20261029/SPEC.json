@@ -1,0 +1,13 @@
+{
+  "framing": "Synthetic packet S is c1 body; unordered pairs with positive common prefix and a genuine first mismatch d; equality opportunities at d+1 through d+64, clipped at the shorter body. Missing opportunities break runs. Count all returns, not first-return hazards.",
+  "bins": [[1,4],[5,8],[9,16],[17,32],[33,64]],
+  "S2": "sum of return counts at lags 1 through 32; missing if there are no opportunities; zero if opportunities exist and no equality",
+  "early": "sum at lags 1 through 8",
+  "E8": "early/S2; undefined when S2=0",
+  "step155": "F_early=C1/S2; F_late=C4/S2; slope weighted OLS of log((Ci+0.5)/Oi) against 2.5,6.5,12.5,24.5 weighted by Oi; R_early/R_flat=[(C1/O1)/((C2+C3+C4)/(O2+O3+O4))]/[(C4/O4)/((C2+C3)/(O2+O3))]. All 0/0 omitted; positive/zero infinity; missing opportunity means missing.",
+  "run": "Maximal consecutive equalities clipped to lags1..64, per pair. Lmax zero with no returns; N4/N8 count runs at least 4/8. RF is positions in runs length >=2 / all returns at lags1..64; zero returns undefined.",
+  "intervals": "Two-sided 95% Clopper-Pearson beta quantiles, per arm and language only, for group event >=13; interpret under independent common-probability group assumption. Fixed balanced pooled strata lack automatic iid interpretation. Lag positions have no binomial intervals. Finite sample ranges are descriptive.",
+  "paired": "Within original stage and trial where all three named arms exist, report TB3 minus each selected arm for E8, S2, Lmax; no p-values.",
+  "selector": "Original jobs in file order, one packet per job. Pilot uses first two distinct trial IDs within each stage and every arm in those groups; complete census includes those same records once.",
+  "tolerances": "Counts, ratios, identities and hashes exact; finite floating slopes and beta endpoints 1e-12 absolute; fixtures/resampling namespace 296000000."
+}

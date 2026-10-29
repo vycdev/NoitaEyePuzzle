@@ -2,3 +2,22 @@
 {"stage":"scope_checkpoint","utc":"2026-10-29T20:34:15Z","status":"336 original jobs and packet streams authenticated; 88 paired groups"}
 {"stage":"rehearsal_started","utc":"2026-10-29T20:34:35Z","status":"counter fixtures underway; no production seal"}
 {"stage":"preparation_halt","utc":"2026-10-29T20:36:27Z","status":"historical per-packet values exposed before closure; production seal and census not run"}
+{"stage": "pilot_start", "utc": "2026-10-29T20:40:16.311932+00:00"}
+{"stage": "pilot_complete", "utc": "2026-10-29T20:40:27.033667+00:00", "records": 42, "groups": {"development": [283010004, 283010000], "screen": [283100004, 283100000], "calibration": [283150000, 283150002], "pilot": [283200003, 283200000]}, "characters": 43134, "seconds": 10.690337333013304, "counters_equal": true, "physical_roundtrip": true, "record_pin": {"bytes": 320667, "sha256": "b674894ee3fa0d5568703ed4f78da7fb7f3f8fb4b64fa673b22072876a7a0248"}, "forecast_seconds": 1371.0453973282129}
+{"stage": "pilot_start", "utc": "2026-10-29T20:42:08.354120+00:00"}
+{"stage": "pilot_start", "utc": "2026-10-29T20:42:27.894009+00:00"}
+{"stage": "pilot_complete", "utc": "2026-10-29T20:42:38.174280+00:00", "records": 42, "groups": {"development": [283010004, 283010000], "screen": [283100004, 283100000], "calibration": [283150000, 283150002], "pilot": [283200003, 283200000]}, "characters": 43134, "seconds": 10.244487541960552, "counters_equal": true, "physical_roundtrip": true, "record_pin": {"bytes": 320667, "sha256": "b674894ee3fa0d5568703ed4f78da7fb7f3f8fb4b64fa673b22072876a7a0248"}, "forecast_seconds": 1363.9118006713688}
+{"stage": "freeze", "utc": "2026-10-29T20:42:47.666761+00:00", "files": 11}
+{"stage": "census_start", "utc": "2026-10-29T20:42:53.071922+00:00"}
+{"stage": "census_closed", "utc": "2026-10-29T20:44:04.304981+00:00", "rows": 336, "characters": 345072}
+{"stage": "finalize_start", "utc": "2026-10-29T20:44:11.101032+00:00"}
+{"stage": "finalize_complete", "utc": "2026-10-29T20:44:14.070400+00:00", "records": 336}
+{"stage": "clean_rebuild_start", "utc": "2026-10-29T20:44:18.478696+00:00"}
+{"stage": "clean_rebuild_complete", "utc": "2026-10-29T20:44:19.342106+00:00", "tables": 63}
+{"stage": "historical_compare_start", "utc": "2026-10-29T20:44:24.552142+00:00"}
+{"stage": "historical_compare_complete", "utc": "2026-10-29T20:44:26.175312+00:00", "mismatches": 414, "run_matches": true}
+{"stage": "postseal_comparator_start", "utc": "2026-10-29T20:44:51.484919+00:00"}
+{"stage": "postseal_comparator_complete", "utc": "2026-10-29T20:44:52.329146+00:00", "mismatches": 0, "rows": 320}
+{"stage": "supplemental_qualification_start", "utc": "2026-10-29T20:45:38.256714+00:00"}
+{"stage": "supplemental_qualification_complete", "utc": "2026-10-29T20:45:39.910520+00:00", "packets": 336}
+{"stage":"delivery_start","utc":"2026-10-29T20:46:49Z","status":"frozen pins and generated manifest verified; prepare staged checks and push"}
