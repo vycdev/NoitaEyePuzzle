@@ -1,12 +1,188 @@
-On October 29, 2026, we combined twelve lane handoffs covering deck differences, return timing, two-class actions and small synthetic solvers.
+On October 29, 2026, we combined twenty-five lane handoffs covering deck differences, return timing, two-class actions and small synthetic solvers.
 The two-class audit produced 16 corner cases and 13 stronger cases out of 256, but a late required check leaves its replication procedurally incomplete and its returns still occur too early.
 Changing the return window did not remove the finite-deck mismatch, and the favourite-label test failed its random-control calibration.
 Other audits stopped for missing paired inputs, a weak feasibility pilot or incomplete controls, while all five resumed encoder screens remained partial.
 No readable Eye text appeared, and the next task is to derive which deck differences can sustain a flat return rate using synthetic data only.
 
-## Lane handoffs 104 and 109–120 — October 29, 2026
+## Lane handoffs 104 and 109–134 — October 29, 2026
 
 Steps 118 and 120 arrived on the first pull/rebase and are included. Documentation fold only; original verdicts, stop conditions and scope are retained below. No experiment was rerun and no recovery credit is added.
+
+### Step 134 handoff
+
+| ID | Test | Result |
+| --- | --- | --- |
+| 2026-10-29 / Tier 1 / TC fixed-source m12,m20,m24 L1–L3 | Frozen leak and source, paired pilot and 128 fresh plants/cell | SCREEN CANDIDATE: m24-L3 has 55/128 corner, 40/128 triple and 0/128 onset corner; m20-L2/L3 and m24-L1/L2/L3 pass the original candidate rule. Eight of nine cells fail exact E8 containment; m24-L1 instead fails card scalar T_b. [Report](TC_LEAK_M_SCREEN_20261029.md). |
+
+The fixed-source screen found its largest observed triple count at m24-L3, but that selected maximum needs fresh confirmation and fails the onset containment check. All three pilots, the saved-packet prerequisite, and the independent validation passed; no Eye input was fitted or decoded.
+
+Source report: [Tc Leak M Screen 20261029](TC_LEAK_M_SCREEN_20261029.md).
+
+### Step 133 handoff
+
+Two-class saved-packet sensitivity changes one screen corner count when the published b decimal replaces the rounded cutoff; all three confirmation counts stay unchanged. The result is a boundary arithmetic check, with no new cipher finding or readable text.
+
+| ID | Test | Reading | Result |
+|---|---|---|---|
+| step133-TC-constants | Paired rounded/published threshold audit on 12 authenticated saved TC cohorts, 1,728 packets | CHANGED (one screen trial) | Step109 m16-L2 screen corner 9→8/128; confirmations 10/7, 15/10 and step113 16/13 unchanged; E8 .227 versus 15/66 unchanged. Step113 late prerequisite remains incomplete. |
+
+Report: [TC_EXACT_CONSTANT_SENSITIVITY_20261029.md](TC_EXACT_CONSTANT_SENSITIVITY_20261029.md).
+
+Source report: [Tc Exact Constant Sensitivity 20261029](TC_EXACT_CONSTANT_SENSITIVITY_20261029.md).
+
+### Step 132 handoff
+
+| Item | Reading | Scope / evidence |
+|---|---|---|
+| Marathon9 missing provenance receipt reconciliation | RECONCILED; named receipt ABSENT IN AUDITED LOCATIONS | 113/113 claim/path checks, 106 distinct paths, eight packet/score files and 20 selected replay lines authenticate; no conflicts. [Report](MARATHON9_PROVENANCE_RECONCILIATION_20261029.md). |
+
+The missing standalone receipt was not found in the fifteen checked clones or their available Git histories, but the required historical replay identities are authenticated from the surviving protocol, manifests and commits. This is a provenance finding only and does not change the five earlier PARTIAL screens or establish a cipher defect.
+
+Source report: [Marathon9 Provenance Reconciliation 20261029](MARATHON9_PROVENANCE_RECONCILIATION_20261029.md).
+
+### Step 131 handoff
+
+The alternative-source comparison stopped before drawing packets because the permitted historical inputs do not pin the step 93 C6 mask or provide case-level C6 oracle values. The nine books and all checked historical inputs authenticated, but no pilot or new window result is available.
+
+| Date / Tier / ID | Hypothesis | Test | Result | Scope |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier1 / RW131-alt | The three-window joint rarity rule may persist under the historical 30% substitution source. | Authenticate step 97/111 inputs and require saved-case S32, b and C6 controls before fresh paired plants. | INCOMPLETE: 95/95 input hash checks pass; C6 mask pin and saved case-level C6 oracle values unavailable in the specified inputs; pilot and main not run. | No Eye computation, source-family exclusion, card compatibility claim or recovery-gate credit. [Report](RETURN_WINDOW_ALTSOURCE_20261029.md). |
+
+Source report: [Return Window Altsource 20261029](RETURN_WINDOW_ALTSOURCE_20261029.md).
+
+### Step 130 handoff
+
+| Date / tier / ID | Hypothesis | Test | Result | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier1 / step130-tiny-tracker-sequenced | Repeat the supplied-priority tiny tracker with prospective controls and balanced or public-book blocks. | N7/V2/A3; source contracts checked before pilot. | IMPLEMENTATION INCOMPLETE: balanced development case exhausted 10,000 attempts because the frozen opening-tree validator contains contradictory position-5 constraints; pilot and main not run. | No prospective control pass, null or held-out results, readable text, Eye fit, or recovery-gate credit. [Report](TINY_TRACKER_SEQUENCED_RUNG_20261029.md). |
+
+A frozen checker incorrectly required the first pair to differ at a position where the original opening tree requires them to match, so the prospective control stopped the run. No pilot or main cases were generated, and a new independently frozen attempt is needed to evaluate the idea.
+
+Source report: [Tiny Tracker Sequenced Rung 20261029](TINY_TRACKER_SEQUENCED_RUNG_20261029.md).
+
+### Step 129 handoff
+
+| ID | Tier | Test | Evidence | Reading | Report |
+| --- | --- | --- | --- | --- | --- |
+| 129a | 1 | Faithful step 102 synthetic ranking implementation check | 32 saved cases matched all cut statistics, integer counts and original ranking; maximum scalar error 3.70e-13; cross-cohort hand ranking check incomplete | IMPLEMENTATION INCOMPLETE | [Report](LOCALISATION_FAITHFUL_PILOT_20261029.md) |
+| 129b | 1 | Fresh disjoint intervention feasibility | Uncut midpoint selection selected 3 FI/1 EN in m16; adapter also computed cuts before selection was sealed; no edited cases evaluated | INCOMPLETE, no feasibility or calibration verdict | [Stop](../results/localisation_faithful_pilot_20261029/STOP.json) |
+
+Thirty-two historical synthetic cases matched the original ranking, but the hand checks were incomplete. The fresh pilot stopped before editing because selection was unbalanced and cut scores were computed too early; Eye localisation remains unknown.
+
+Source report: [Localisation Faithful Pilot 20261029](LOCALISATION_FAITHFUL_PILOT_20261029.md).
+
+### Step 128 handoff
+
+| Date / tier / ID | Hypothesis | Test | Result | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier1 / step128 reset restoration | Recover the exact archived B truth and audit observed reset queries. | Four A/B m8/m16 archives authenticated; step97 B RNG/source/key replay, independent scatter decode; synthetic only. | Restoration PASS: 512/512 full-record exact replays; 32/32 independent nine-body decodes. Capability pilot stopped before controls on an import error; natural audit NOT RUN. | No S1/Hankel availability reading, Eye access, recovery-gate credit or cipher SIGNAL. The audit supplies all synthetic plaintext and is stronger than the real problem. |
+
+The missing plaintext and keys for all 512 archived B trials were regenerated into local sidecars and matched the archived ciphertexts and metadata exactly. The availability audit did not run because its frozen capability pilot failed at import; this says nothing about whether natural reset queries are scarce.
+
+Source report: [Reset Context Restored Audit 20261029](RESET_CONTEXT_RESTORED_AUDIT_20261029.md).
+
+### Step 127 handoff
+
+| Tier / ID | Test | Result | Evidence / scope |
+| --- | --- | --- | --- |
+| 1 | Synthetic favourite-label held-out calibration | CALIBRATED AND ESTIMABLE under frozen step98 uniform and step109 TC-L3 priors: strict tau 0.0494031, uniform 5/256, TC 150/256, TC median F overlap 29.5/41; nominal uniform 12/256. | notes/FAVOURED_SET_CALIBRATION_20261029.md |
+
+A threshold frozen on 256 new uniform packets met the held-out control and favourite-recovery criteria on separate synthetic packets. The source and key laws differ between arms, so the original random-subset over-flagging has no established cause and this does not authorize an Eye run.
+
+Source report: [Favoured Set Calibration 20261029](FAVOURED_SET_CALIBRATION_20261029.md).
+
+### Step 126 handoff
+
+Step 126 completed every saved replay comparison before generating new cases and then repeated the fixed two-class test. The v2 compatibility and corner lead replicated, but E8 remained early, so this does not establish a full fingerprint or recover a message.
+
+| Idea | Frozen synthetic test | Tier 1 result |
+|---|---|---|
+| Sequenced TC-m16-L3 red-team | 16 saved TC + 8 uniform replay before draws; 64 paired pilot; 256 paired confirmations; same source and key prior. | **COMPATIBILITY and CORNER LEAD REPLICATED:** pilot b/C6 p=.0001; card-v2 and S2 pass, 13/256 corners and 9/256 triples (109: 15/10; 113: 16/13). E8 median .5833, central95 [.3797,.8174], 0/256 <=.227: v3 E8 fails. No Eye fit or gate credit. |
+
+Source: [Sequenced two-class red-team](TWO_CLASS_SEQUENCED_REDTEAM_20261029.md).
+
+Source report: [Two Class Sequenced Redteam 20261029](TWO_CLASS_SEQUENCED_REDTEAM_20261029.md).
+
+### Step 125 handoff
+
+Step 125's frozen variance-standardized two-level mixture score calibrated on b-matched uniform decks with 0/75 validation flags, but detected only 2/49 TC-L3 and 9/107 UR plants. The power gate failed, so no Eye statistic, ranks or high-label set was computed, and no readable text appeared.
+
+| Tier | Hypothesis | Expected observation | Test | Result and numerical receipt |
+| --- | --- | --- | --- | --- |
+| 1 | A static favourite-label preference makes the pooled83-label count profile look like two levels after mean/variance removal. | A frozen profile-mixture likelihood score flags≥60% of both TC-L3 and UR while flagging≤5% of b-matched uniform controls. | Fixed b opening mask876positions; b∈[100.9,120.9];68training set strict T>4.099341353548098,75validation; independent positive namespaces. | **NOTHING / insufficient power**: null0/75; TC-L3 2/49(4.08%),UR9/107(8.41%); no Eye access, reading or high-label set. Separate32-profile recount max error7.11e-14. [Report](LABEL_PREFERENCE_SHAPE_20261029.md); [protocol](../results/label_preference_shape_20261029/protocol.json); [power](../results/label_preference_shape_20261029/POWER.json). |
+
+NEXT: Test a b-matched synthetic-only discriminator using label-count consistency across message clusters, with disjoint threshold and power data.
+
+Source report: [Label Preference Shape 20261029](LABEL_PREFERENCE_SHAPE_20261029.md).
+
+### Step 124 handoff
+
+Twenty ideas from four new personas include eleven scoped-new mechanisms; six fixed-action encoders screened and O3/O1 confirmed, retaining card-v2 structure while producing too few diagonal returns. No readable Eye text appeared, and the frozen reading is WEAK with no Eye read/fit or recovery-gate credit.
+
+| Tier1 ID | Hypothesis / expected observation | Test | Result and numerical line | Scope |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier1 / IM12-W1 | Two geared class rings: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | 64paired EN/FI arm-A,cardv2/S2/C6/E8/structure; exact decoder | UNCLEAR / synthetic screen;corner/triple/onset=56/25/10 of64; E8median=0.218254 | Scoped-new exact mechanism; Rotor R01 uses three plaintext-stepped readout wheels; this uses fixed right actions of the entire deck, two quasi-invariant regions and full-support relative shifts. Family-level rotor/TC extension; no exact earlier law found. |
+| 2026-10-29 / Tier1 / IM12-W2 | Maximal paired escapement: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | NOT RUN;0packets | UNCLEAR / UNTESTED;0executions,0negative coverage | Declared extension; Involutive and adjacent-matching action shapes already covered; class placement alone is an extension. |
+| 2026-10-29 / Tier1 / IM12-W3 | Stable two-pile riffle: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | 64paired EN/FI arm-A,cardv2/S2/C6/E8/structure; exact decoder | UNCLEAR / synthetic screen;corner/triple/onset=47/24/2 of64; E8median=0.41886 | Declared extension; Variable-riffle, M05 k-run literal riffles and TC exist. New stochastic classwise riffle law but conservative extension credit. |
+| 2026-10-29 / Tier1 / IM12-W4 | Hierarchical tooth tree: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | NOT RUN;0packets | UNCLEAR / UNTESTED;0executions,0negative coverage | Scoped-new exact mechanism; No tree-automorphism deck action in reviewed ledger. Unlike phrase tries the binary tree permutes sites, stores no source history and never parses words. |
+| 2026-10-29 / Tier1 / IM12-W5 | Tick-selected escapement: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | NOT RUN;0packets | UNCLEAR / UNTESTED;0executions,0negative coverage | Declared extension; RG regime and old periodic-phase banks; extension, with phase-dependent passage premises. |
+| 2026-10-29 / Tier1 / IM12-B1 | Triplet translocation: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | NOT RUN;0packets | UNCLEAR / UNTESTED;0executions,0negative coverage | Declared extension; C3 matched action-shape study already exists; adding TC classes is an extension. |
+| 2026-10-29 / Tier1 / IM12-B2 | Codon charge stable sort: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | NOT RUN;0packets | UNCLEAR / UNTESTED;0executions,0negative coverage | Scoped-new exact mechanism; Not old LZ78/adaptive ranker: charge arrays are key-time constants, sorting never inspects deck faces or source history. Fixed dense action can disperse a fork immediately. |
+| 2026-10-29 / Tier1 / IM12-B3 | Ribosomal sorting corridor: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | NOT RUN;0packets | UNCLEAR / UNTESTED;0executions,0negative coverage | Scoped-new exact mechanism; AT is one disjoint adjacent matching; this is a layered noncommuting circuit traversing a region. No deck-content comparator or online repair. |
+| 2026-10-29 / Tier1 / IM12-B4 | Single shared transfer receptor: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | 64paired EN/FI arm-A,cardv2/S2/C6/E8/structure; exact decoder | UNCLEAR / synthetic screen;corner/triple/onset=55/14/8 of64; E8median=0.263158 | Scoped-new exact mechanism; TC has independently scattered transpositions and a random number of common cross swaps. One quenched portal gives a distinct conductance law and maximal within-class relative dispersion; not a resync/reset. |
+| 2026-10-29 / Tier1 / IM12-B5 | Proofreading overwrite: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | NOT RUN;0packets | UNCLEAR / UNTESTED;0executions,0negative coverage | Declared extension; CR/LD20/nilpotent healing predecessors; extension and weak whole-passage premise. |
+| 2026-10-29 / Tier1 / IM12-T1 | Unequal splice loop: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | 64paired EN/FI arm-A,cardv2/S2/C6/E8/structure; exact decoder | UNCLEAR / synthetic screen;corner/triple/onset=51/17/10 of64; E8median=0.238095 | Scoped-new exact mechanism; BR rotates one contiguous run; BX exchanges equal contiguous blocks. This reassembles unequal four-way partitions as a fixed full-deck action. |
+| 2026-10-29 / Tier1 / IM12-T2 | Conjugate head placement: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | NOT RUN;0packets | UNCLEAR / UNTESTED;0executions,0negative coverage | Scoped-new exact mechanism; CC is a commutator of two5cycles; M04 is a reversal commutator. Here all weak transfers share a conjugacy class, correlating eigenstructure without delayed cancellation. |
+| 2026-10-29 / Tier1 / IM12-T3 | Delayed inverse overdub: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | NOT RUN;0packets | UNCLEAR / UNTESTED;0executions,0negative coverage | Declared extension; Marathon11 EC echo-cancellation proposal; exact conceptual alias, untested here. |
+| 2026-10-29 / Tier1 / IM12-T4 | Segment polarity loop: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | NOT RUN;0packets | UNCLEAR / UNTESTED;0executions,0negative coverage | Scoped-new exact mechanism; Full reversal and reversal commutators exist; independent local polarities on unequal segments are a different fixed action prior, not a conjugated rotation. |
+| 2026-10-29 / Tier1 / IM12-T5 | Two playback heads: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | NOT RUN;0packets | UNCLEAR / UNTESTED;0executions,0negative coverage | Declared extension; TI interleave/PV and previous-letter chart banks; extension. State-conditioned isomorph premises must be checked. |
+| 2026-10-29 / Tier1 / IM12-O1 | Butterfly mode router: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | 64paired EN/FI arm-A,cardv2/S2/C6/E8/structure; exact decoder | UNCLEAR / synthetic screen;corner/triple/onset=59/25/11 of64; E8median=0.264245;confirm256=212/84/31,E8=0.298148,S2[7, 42],JOINTfail | Scoped-new exact mechanism; Random transposition products have no layered xor topology; no prior butterfly permutation circuit was located. Fixed circuit addresses rapid fork dispersion while class leakage is separately controlled. |
+| 2026-10-29 / Tier1 / IM12-O2 | Rectangular mode shears: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | NOT RUN;0packets | UNCLEAR / UNTESTED;0executions,0negative coverage | Scoped-new exact mechanism; Old affine two-register shear changes source registers/readout. These are nonlinear keyed row/column tables acting as full site permutations with puncture cycle walking. |
+| 2026-10-29 / Tier1 / IM12-O3 | Affine/projective two-mode fibre: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | 64paired EN/FI arm-A,cardv2/S2/C6/E8/structure; exact decoder | UNCLEAR / synthetic screen;corner/triple/onset=55/21/14 of64; E8median=0.210526;confirm256=218/88/44,E8=0.224747,S2[7, 46],JOINTfail | Declared extension; Marathon7 G02 is a punctured projective walk, plus older affine/projective constraints. New split-size implementation, conservative extension credit. |
+| 2026-10-29 / Tier1 / IM12-O4 | Weighted coupling graph: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | NOT RUN;0packets | UNCLEAR / UNTESTED;0executions,0negative coverage | Declared extension; Biased-transposition TC and existing sparse action laws; extension, no novelty claim. |
+| 2026-10-29 / Tier1 / IM12-O5 | Regular nonabelian mode bundle: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | NOT RUN;0packets | UNCLEAR / UNTESTED;0executions,0negative coverage | Scoped-new exact mechanism; Old translation/dihedral necessary restrictions act on all83 labels; here a regular nonabelian42-point block and independent41-point block are coupled by a fixed low-conductance action. No exact two-block law found. |
+
+| Date / tier / ID | Hypothesis | Test | Result | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier1 / IM12-pilot | BE3 positive must separate fromTC by bothE8 and binarytriple. |32POS/32TC/32m16,paired source/key; MW twoone-sided tests. | NOTHING / PASS;E8p8.7344e-5,triplep.000360852;triple12vs1/32. | Control only; nevercandidate. |
+| 2026-10-29 / Tier1 / IM12-audit | Fixed action,exact decoder and scoring receipts reproduce. |1632fresh packets,32random+12all-law saved checks,18replays. | NOTHING / PASS1676064chars,0doubles,maxerror1.03e-12;44independentcheckinvocations. | Supplemental unusedlegacy metadata pin disclosed; scientific freeze unchanged;0recoverycredit. |
+
+Report: [MARATHON12_20261029.md](MARATHON12_20261029.md). Receipts: results/marathon12_20261029/. Frozen reading WEAK; no SIGNAL or Tier2 promotion.
+
+NEXT: Screen a fixed-action TC deck with a shared four-site action core to raise the late return floor while retaining dense within-class mixing. Requires new direction; not started here.
+
+Source report: [Marathon12 20261029](MARATHON12_20261029.md).
+
+### Step 121 handoff
+
+Combining the fixed two-class deck with three- or six-letter source edits produces fresh synthetic packets that jointly match the structure thresholds, numerical corner and late-onset cutoff. No readable Eye plaintext appeared; the three-letter arm is more stable across books and languages, while the full return-rate shape remains unresolved.
+
+| Hypothesis | Frozen test | Tier1 result and numerical line |
+|---|---|---|
+| TC-m16-L3 plus BE(3) can return late while keeping structure and the corner. | Paired32 pilot;128 fresh screen;256 fresh balanced EN/FI confirmation; frozen E8/b/structure gate. | **UNCLEAR as cipher; ONSET-CORNER LEAD under frozen synthetic prior.** Pilot p=2.193075e-6, E8 .440588 vsT0 .626600, b161.879; screen95/71/6 and confirm191/151/19 corner/triple/onset. Confirm E8 .428571,b203.568; JOINT true, all structure counts≥147/256, EN/FI JOINT true,0/9 LOBO flips. |
+| TC-m16-L3 plus BE(6) supplies the same onset corner. | Same fixed design and allocations, separate fresh-source edit stream. | **UNCLEAR as cipher; pooled ONSET-CORNER LEAD.** Pilot p=.00384435,E8 .544231,b149.656; screen92/75/5 and confirm183/149/9. Confirm E8 .478251,b210.864; pooled JOINT true, all structure≥144/256; English S2 and omit5186 fail containment,1/9 LOBO JOINT flip. |
+| A fixed6–12-letter difference plus common 64-letter continuation flattens timing without losing structure. | Hierarchical latent-tail interpretation frozen because nested forks and finite body lengths prevent the literal uninterrupted rule;32 pilot only. | **NOTHING under binding pilot.** p=6.86506e-12,E8 .303746,b168.417; structure0,4,0,0,20,0/32; corner/triple/onset20/14/3. No screen or confirmation. |
+| Motif-protected sparse variable8–32-letter disturbance bursts retain structure and delay returns. | Source-only .5 edits, fixed letter actions,32 pilot. | **NOTHING under binding pilot.** p=.226047,E8 .608403,b159.226; structure30,30,30,30,30,21/32; corner/triple/onset18/16/0. E8 side fails; no screen or confirmation. |
+| TC-only replay/control anchors the combination test. | Authenticate step109 bulk;8 exact saved replays before new draws;32 fresh control. | **Calibration PASS.** Saved packets and all scores match exactly; control E8 .626600, b170.312,corner/triple/onset1/1/0.928 new packets /953056 roundtrip characters;0 doubles/guards;32 independent confirmation structure rescoring checks pass. |
+
+Report: [TC_LATE_ONSET_20261029.md](TC_LATE_ONSET_20261029.md). Compact receipts: `results/tc_late_onset_20261029/`; namespace 121000000. The aggregate lag1–32 profiles still decline: a frozen onset-corner pass does not reproduce a flat full curve or authorize Eye fitting. No shared ledger/map/AGENTS write; no recovery-gate credit, cipher SIGNAL or Tier2 promotion.
+
+NEXT: Independently replicate TC plus BE(3) on a fresh namespace, with per-language S2 containment and the full lag profile checked under a frozen protocol.
+
+Source report: [Tc Late Onset 20261029](TC_LATE_ONSET_20261029.md).
+
+### Step 119 handoff
+
+The fresh biased-deck replication met its core corner and triple thresholds, closely matching the earlier counts. All six scalar intervals and S2 contained their reference values, but every structure item failed, so the full card remains a poor fit.
+
+| Tier | Idea / test | Frozen rule | Result |
+| --- | --- | --- | --- |
+| 1 | Fresh Hb m20 w1.6 paired synthetic replication | Pilot 32 pairs: both one-sided paired permutation p<.01; confirmation 256 pairs: corner≥96 and triple≥64 | CORE REPLICATED: pilot p=.0001 for both; corner 175/256 and triple 143/256 versus historical 174/144. Scatter validation 32/32; no Eye fit or recovery credit. |
+| 1 | Fixed card and S2 under the same fresh Hb cohort | Six scalar intervals ranks 7/250 and S2 contain reference values; each structure item ≥26/256 | Six scalars and S2 contain their references; all six structure items 0/256, so full card fails. |
+
+Receipt: notes/STATIC_BIAS_REDTEAM_COMPLETION_20261029.md and results/static_bias_redteam_completion_20261029/.
+
+Source report: [Static Bias Redteam Completion 20261029](STATIC_BIAS_REDTEAM_COMPLETION_20261029.md).
 
 ### Step 120 handoff
 

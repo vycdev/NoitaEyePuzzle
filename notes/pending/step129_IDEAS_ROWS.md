@@ -1,4 +1,0 @@
-| 129a | 1 | Faithful step 102 synthetic ranking implementation check | 32 saved cases matched all cut statistics, integer counts and original ranking; maximum scalar error 3.70e-13; cross-cohort hand ranking check incomplete | IMPLEMENTATION INCOMPLETE | [Report](../LOCALISATION_FAITHFUL_PILOT_20261029.md) |
-| 129b | 1 | Fresh disjoint intervention feasibility | Uncut midpoint selection selected 3 FI/1 EN in m16; adapter also computed cuts before selection was sealed; no edited cases evaluated | INCOMPLETE, no feasibility or calibration verdict | [Stop](../../results/localisation_faithful_pilot_20261029/STOP.json) |
-
-Thirty-two historical synthetic cases matched the original ranking, but the hand checks were incomplete. The fresh pilot stopped before editing because selection was unbalanced and cut scores were computed too early; Eye localisation remains unknown.

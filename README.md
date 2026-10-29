@@ -1,6 +1,6 @@
 # Noita Eye Messages
 
-**Unsolved; no readable Eye text or key recovered.** The [lane handoff fold](notes/IDEAS.md#lane-handoffs-104-and-109120--october-29-2026) preserves twelve audits: the two-class repeat gives 16 corners and 13 triples /256 but remains procedurally incomplete and returns too early; return-window mismatch is WINDOW-STABLE; favourite-label calibration is WEAK. Missing-input, weak-pilot and late-control stops remain in force. Next: derive the conditional flat-return theory on synthetic decks. See the [research map](research-map.html) and source reports in the ledger.
+**Unsolved; no readable Eye text or key recovered.** The [lane handoff fold](notes/IDEAS.md#lane-handoffs-104-and-109134--october-29-2026) preserves twenty-five audits: the two-class repeat gives 16 corners and 13 triples /256 but remains procedurally incomplete and returns too early; return-window mismatch is WINDOW-STABLE; favourite-label calibration is WEAK. Missing-input, weak-pilot and late-control stops remain in force. Next: derive the conditional flat-return theory on synthetic decks. See the [research map](research-map.html) and source reports in the ledger.
 
 ## Earlier October27 ring assignment study
 
