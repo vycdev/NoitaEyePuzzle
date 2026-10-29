@@ -1,0 +1,283 @@
+{
+  "step": 125,
+  "lane": 5,
+  "start_utc": "2026-10-29T14:01:00+00:00",
+  "cap_awake_seconds": 10800,
+  "freeze_utc": "2026-10-29T14:06:03.113391+00:00",
+  "question": "Does the label-count shape distinguish static preference from no-preference decks, conditional on b?",
+  "prior_exposure": "Published all-nine b=110.9, C6/S2 corner, step114 failed opening-only top41 heldout test; no new Eye counts or count-shape scores inspected before this freeze. All-nine results are descriptive, not a reserved-message test.",
+  "framing": {
+    "names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "c0": "exclude exactly once; use c1 bodies"
+  },
+  "mask": {
+    "name": "b",
+    "opening_excluded_t_less_than": [
+      24,
+      24,
+      24,
+      5,
+      9,
+      5,
+      20,
+      20,
+      20
+    ],
+    "repeat_endpoint_exclusions": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "retained": 876,
+    "rule": "The card b mask is opening-only. Keep first fork and every repeat endpoint; bc is not used. Same fixed positions for every packet."
+  },
+  "statistic": {
+    "name": "variance-standardized two-level Gaussian profile likelihood gain",
+    "counts": "All83 labels including zeros, pooled over fixed876 retained positions",
+    "formula": "z=(count-mean)/population_sd; T=2 max(0,max_r sum_a log[q exp(-(z_a+p*d)^2/(2v))+p exp(-(z_a-q*d)^2/(2v))] -(83/2)log(v) + sum_a z_a^2/2)",
+    "constants": {
+      "high_weight_p": "41/83",
+      "low_weight_q": "42/83",
+      "grid_r": "j/200, j=0..199",
+      "d": "r/sqrt(p*q)",
+      "v": "1-r^2"
+    },
+    "meaning": "Higher favors two levels after removing mean and variance. Gaussian mixture is a profile-shape score, not a probability model for correlated deck counts. No chi-square reference or asymptotic p-value. No model, direction, grid or threshold tuning on Eye.",
+    "constant_profile_value": 0
+  },
+  "b_match": {
+    "center": 110.9,
+    "half_width": 10,
+    "inclusive_interval": [
+      100.9,
+      120.9
+    ],
+    "formula": "(83*sum counts^2-N^2)/N"
+  },
+  "cohorts": [
+    {
+      "cohort": "armA-m8",
+      "task": "finite_m_redteam_20261029",
+      "file": "main_m8.jsonl",
+      "filter": {
+        "law": "m8"
+      },
+      "role": "control",
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/finite_m_redteam_20261029/generated/main_m8.jsonl"
+    },
+    {
+      "cohort": "armA-m12",
+      "task": "finite_m_redteam_20261029",
+      "file": "main_m12.jsonl",
+      "filter": {
+        "law": "m12"
+      },
+      "role": "control",
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/finite_m_redteam_20261029/generated/main_m12.jsonl"
+    },
+    {
+      "cohort": "armA-m16",
+      "task": "finite_m_redteam_20261029",
+      "file": "main_m16.jsonl",
+      "filter": {
+        "law": "m16"
+      },
+      "role": "control",
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/finite_m_redteam_20261029/generated/main_m16.jsonl"
+    },
+    {
+      "cohort": "TC-uniform-m16",
+      "task": "two_class_deck_20261029",
+      "file": "pilot_packets.jsonl",
+      "filter": {
+        "id": "UNIFORM-m16"
+      },
+      "role": "control",
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/two_class_deck_20261029/generated/pilot_packets.jsonl"
+    },
+    {
+      "cohort": "Hb-base-m20",
+      "task": "static_label_bias_20261029",
+      "file": "pilot_packets.jsonl",
+      "filter": {
+        "id": "BASE-m20"
+      },
+      "role": "control",
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/static_label_bias_20261029/generated/pilot_packets.jsonl"
+    },
+    {
+      "cohort": "TC-m16-L2",
+      "task": "two_class_deck_20261029",
+      "file": "confirm_packets.jsonl",
+      "filter": {
+        "id": "TC-m16-L2"
+      },
+      "role": "reference",
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/two_class_deck_20261029/generated/confirm_packets.jsonl"
+    },
+    {
+      "cohort": "TC-m16-L3",
+      "task": "two_class_deck_20261029",
+      "file": "confirm_packets.jsonl",
+      "filter": {
+        "id": "TC-m16-L3"
+      },
+      "role": "power",
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/two_class_deck_20261029/generated/confirm_packets.jsonl"
+    },
+    {
+      "cohort": "Hb-m20-L3",
+      "task": "static_label_bias_20261029",
+      "file": "confirm_packets.jsonl",
+      "filter": {
+        "id": "Hb-m20-L3"
+      },
+      "role": "reference",
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/static_label_bias_20261029/generated/confirm_packets.jsonl"
+    },
+    {
+      "cohort": "UR",
+      "task": "marathon10_20261029",
+      "file": "confirm_packets.jsonl",
+      "filter": {
+        "id": "UR"
+      },
+      "role": "power",
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon10_20261029/generated/confirm_packets.jsonl"
+    }
+  ],
+  "split": "Within each control cohort in saved manifest order, zero-based even ordinal=threshold training, odd ordinal=calibration validation. Paired armA sources share ordinal/split. Positive confirmation trial namespaces disjoint from every control namespace. No positive packet used to choose threshold.",
+  "threshold": "T > inverse-ECDF 95th percentile of b-matched training controls (strict greater). Numeric threshold sealed in THRESHOLD.json before validation statistics are computed; inverseECDF index ceil(.95*n)-1.",
+  "calibration_gate": "At least64 b-matched validation controls AND at least64 b-matched threshold-training controls, then validation flags/n <= .05. Report both denominators, all cohort strata and exact binomial intervals; no population guarantee.",
+  "fallback": {
+    "condition": "Either control split has fewer64 b-matched plants",
+    "namespace": 125000000,
+    "rule": "Generate uniform m8/m12 using pinned step98 source/key law, sequential trial IDs125000000+i, law m8 for i%4<2 else m12, even i train odd i validation, keep all draws and stop as soon as both selected splits have64. Maximum4096 plants or charge9000s; insufficiency=STOP, no Eye.",
+    "implementation": "Task-local copy of step98 generator functions, pinned before any fresh generation; no source or key tuning."
+  },
+  "power_gate": "Only after calibration PASS: on disjoint saved confirmation packets within same b window, T>sealed threshold in >=60% of TC-m16-L3 AND >=60% of UR, each n>0. Hb and L2 descriptive. Any failed gate stops; no alternative statistic, threshold or Eye access.",
+  "eye": {
+    "path": "data/derived/messages.json",
+    "access": "Only after both gates PASS, one raw read and one primary T computation. Independent implementation reuses cached exact bodies. No plaintext inference.",
+    "rank": "Against each full cohort and each b-matched cohort: inclusive <=, >= counts, add-one tails; intervals inverse ECDF.",
+    "reading": {
+      "TWO-LEVEL": "T>threshold and inside inclusive central95 of b-matched TC-L3 OR UR",
+      "ONE-LEVEL": "Inside inclusive central90 of b-matched validation controls and T below BOTH TC-L3 and UR b-matched tenth percentiles",
+      "AMBIGUOUS": "otherwise"
+    },
+    "high_labels": "Publish exactly41 labels with highest b-mask pooled counts, ties lower numeric label; publish numeric-sorted set and ranked counts. This descriptive set is frozen by rule, not used by statistic or any fit. No set on failed gate."
+  },
+  "audit": "Second separately written scalar implementation recomputes32 control values (round-robin first available per cohort), plus cached Eye value only if authorized. Exact counts and absolute error<1e-9 required.",
+  "input_pins": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/finite_m_redteam_20261029/generated/main_m8.jsonl",
+      "bytes": 4133678,
+      "sha256": "fe979b005c6644ba9c6defffc478f7169eb1a5fc30301b753ff2cbe20928e08f"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/finite_m_redteam_20261029/GENERATED_MANIFEST.json",
+      "bytes": 4088,
+      "sha256": "ea412b2506981a1b8e0bac6c017f2b5f27d26ec0ed35dc2af932eb56768467a8"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/finite_m_redteam_20261029/generated/main_m12.jsonl",
+      "bytes": 4359497,
+      "sha256": "8c916efc91fa5ce4ec5b9c14de1b9d52fdb38138e9a929c434a46ae8d549ab92"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/finite_m_redteam_20261029/generated/main_m16.jsonl",
+      "bytes": 4585056,
+      "sha256": "1a241f6e19aecef94ac6d4fc95d01ca80f5f4e858ec475e3998f2bfdbe52c66d"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/two_class_deck_20261029/generated/pilot_packets.jsonl",
+      "bytes": 8510031,
+      "sha256": "fe9a27a273b8f99ce5e37340f4fea3ff1f570c7fbf3e046cc51eb1e5128ddd3e"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/two_class_deck_20261029/GENERATED_MANIFEST.json",
+      "bytes": 4489,
+      "sha256": "b6bb39274e80f2ad167b9209b179822f6fb758b57b5add02522299065423d7dc"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/static_label_bias_20261029/generated/pilot_packets.jsonl",
+      "bytes": 21310963,
+      "sha256": "dfa5249dbe1e7a5b7491d292e51779dd5888e80f3dfb067574221b5e95c718c5"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/static_label_bias_20261029/GENERATED_MANIFEST.json",
+      "bytes": 4511,
+      "sha256": "802223ee98a765630501b68e02eb5bcaad7c58836d3ef2347c43b97235d2a359"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/two_class_deck_20261029/generated/confirm_packets.jsonl",
+      "bytes": 17890838,
+      "sha256": "a393429b6b606fe9c648cbf027a3459a50ccf73d56046f7bcd84ac75878fcb3a"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/static_label_bias_20261029/generated/confirm_packets.jsonl",
+      "bytes": 12170070,
+      "sha256": "fb4d8a7b7f003b24933ddf74e5e9793c5b96371827433aa1b8fd3501ae3469c9"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon10_20261029/generated/confirm_packets.jsonl",
+      "bytes": 14931984,
+      "sha256": "dd15402777a28c66df093e5c171f7597230de0cf5ecc7d9439a7c6ed986205df"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon10_20261029/GENERATED_MANIFEST.json",
+      "bytes": 4331,
+      "sha256": "1602c8b84f0c6782400b0214a9e677fa3e6a421d9d5474e12cde1e3f37a0b539"
+    }
+  ],
+  "code_pins": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane5/results/label_preference_shape_20261029/shape.py",
+      "bytes": 2464,
+      "sha256": "86ed5015ce9f2a8ec55f0a7fc93b1ea0dc2453caa7d62f7b62965f29a8698b67"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane5/results/label_preference_shape_20261029/run.py",
+      "bytes": 18057,
+      "sha256": "4a8bf0d13a0a1062cb2955489ed2ecf2acfb9518e1ca7ea45811e75e59d40b25"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane5/results/label_preference_shape_20261029/recount.py",
+      "bytes": 2379,
+      "sha256": "8e7dede1188db9c78624909313481ecd9c66346b63ed44ae43cee205891e3e77"
+    }
+  ],
+  "owned_paths": [
+    "results/label_preference_shape_20261029/",
+    "notes/LABEL_PREFERENCE_SHAPE_20261029.md",
+    "notes/pending/step125_IDEAS_ROWS.md"
+  ],
+  "safety": "Single sequential worker; numerical threads1; no subagents. No scratch/private fixture/historical answers/game/saves/logins/contact/external posts/settings/process intervention. Cross-clone reads only exact synthetic paths; all writes local. No recovery-gate credit or shared-ledger edits."
+}
