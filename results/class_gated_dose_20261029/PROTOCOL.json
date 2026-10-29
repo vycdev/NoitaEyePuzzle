@@ -1,0 +1,125 @@
+{
+  "step": 328,
+  "namespace": [
+    328000000,
+    328999999
+  ],
+  "workers": 1,
+  "threads": 1,
+  "synthetic_only": true,
+  "arms": [
+    "CG8",
+    "R25",
+    "R375",
+    "R50",
+    "R625",
+    "R75",
+    "R875",
+    "TOP50",
+    "RARE50",
+    "K0",
+    "LF4"
+  ],
+  "gates": "GATES.json, fixed full-book frequency rank with alphabet-index tie break. Nested rank-mod8 residue sets minimize source-only squared mass error. CG8 extra exact index3mod4 replication. TOP50/RARE50 nearest cumulative .5 mass.",
+  "theory": {
+    "toys": [
+      [
+        6,
+        2
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        9,
+        4
+      ]
+    ],
+    "weights": [
+      [
+        6,
+        4
+      ],
+      [
+        5,
+        3,
+        2
+      ],
+      [
+        4,
+        3,
+        2,
+        1
+      ],
+      [
+        4,
+        3,
+        2,
+        1
+      ]
+    ],
+    "covariance": "317 exhaustive relative-face permutation checker, all length2 prefix pairs and fixed32 common continuation; all candidate arms zero mismatches before screen. Direct universal guard ejection certified. LF4 burn3.",
+    "probabilities": "317 exact integer killed pair-state full49 mask and four-different+13-common run DP, extended to source weights. Independent inverse-location DP and short recursive enumeration. Separately enumerate q**13 using binomial multiplicities of unequal pair categories. These source persistence probabilities are sufficient events, not exact natural packet rates."
+  },
+  "screen": {
+    "n": 16,
+    "en": 8,
+    "fi": 8,
+    "start": 328000000,
+    "source": "Unchanged317/295 natural A+BE3 TB3, source EDIT_NAMESPACE271000000, common source/base key for every arm",
+    "null": "317 block_null.cjs, 2048 feasible transposition proposals, exact opening/fork/histogram/isomorph preservation and no doubles",
+    "selection": {
+      "six_floor_hits_at_least": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "floor_order": [
+        "passages",
+        "extras",
+        "max_offsets",
+        "closures",
+        "noncommuting",
+        "triangle_agreements"
+      ],
+      "coverage_at_least": 8,
+      "S2_median_at_most": 132,
+      "run13_at_least": 2,
+      "null_run13_at_most": 1,
+      "doubles": 0,
+      "choose": "eligible candidate with greatest run13, then coverage, then lower S2, then ARMS order; at most one. LF4/K0 reference arms cannot be selected"
+    },
+    "floor_interpretation": "At least317 selection thresholds (each>=2/16), not its realized CG8 counts15/16/16/15/15/6. Realized counts also compared descriptively."
+  },
+  "pilot": {
+    "n": 16,
+    "en": 8,
+    "fi": 8,
+    "start": 328050000,
+    "rule": "Selected arm/LF4/K0 plus nulls. Exact paired test projection at64: multinomial resampling of four observed paired binary outcomes, probability of one-sided exact paired p<.01/2 (conservative Holm over LF4/K0)>=.8 for LF4. Require positive arm-LF4 discordance. Exact distribution enumerated, no fitted threshold."
+  },
+  "main": {
+    "n": 64,
+    "en": 32,
+    "fi": 32,
+    "start": 328100000,
+    "primary": "Any aligned13-run anywhere after first ciphertext divergence. One-sided exact paired binomial test vs LF4 and K0, Holm2, alpha .01.",
+    "secondary": "six floor hits>=7/64; coverage>=8/10; S2median<=132; zero doubles; candidate run13>null run13. Report masks/E8/F_late.",
+    "success": "SWEET_SPOT iff both Holm p<.01 and secondary thresholds kept; otherwise FRONTIER. Finalizer JSON round-trip rehearsal on serialized pilot required before main seal."
+  },
+  "verdicts": {
+    "FRONTIER": "No arm meets screen or main, with quantified tradeoff and exact source-persistence theory checks. Conditional finite family result, not strict universal exclusion.",
+    "THEORY_FAIL": "Exact covariance/formula/oracle checks disagree, or frozen directional scaling predictions fail strongly as specified in THEORY.md.",
+    "CAPPED": "12600-second charged cap prevents required stage."
+  },
+  "theory_comparison": "source-only q persists equal decks; no claim q alone determines S2 or F_late. Directional approximation should have negative rank correlation of actual gate mass with S2 across six ranked arms; a reversed correlation>=+.5 is THEORY_FAIL. F_late has a conditional source/mixture formula, no universal monotone prediction. Low-dose run rate expected higher, assessed descriptively because16 groups are noisy.",
+  "access": "Task files only; no Eye data, private fixture, running steps291/309/316/322/326 or step327 paths; no shared ledger edits."
+}

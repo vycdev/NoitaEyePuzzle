@@ -1,0 +1,116 @@
+{
+  "dimensions": [
+    "maximize packet13 count",
+    "maximize card coverage",
+    "minimize medianS2"
+  ],
+  "rows": [
+    {
+      "id": "CG8",
+      "run13": 6,
+      "coverage": 3,
+      "S2": 395.0,
+      "pareto": true,
+      "dominated_by": []
+    },
+    {
+      "id": "R25",
+      "run13": 6,
+      "coverage": 1,
+      "S2": 381.5,
+      "pareto": true,
+      "dominated_by": []
+    },
+    {
+      "id": "R375",
+      "run13": 1,
+      "coverage": 4,
+      "S2": 301.5,
+      "pareto": false,
+      "dominated_by": [
+        "R50",
+        "TOP50"
+      ]
+    },
+    {
+      "id": "R50",
+      "run13": 1,
+      "coverage": 9,
+      "S2": 225.0,
+      "pareto": true,
+      "dominated_by": []
+    },
+    {
+      "id": "R625",
+      "run13": 0,
+      "coverage": 9,
+      "S2": 139.0,
+      "pareto": false,
+      "dominated_by": [
+        "LF4"
+      ]
+    },
+    {
+      "id": "R75",
+      "run13": 0,
+      "coverage": 7,
+      "S2": 122.0,
+      "pareto": false,
+      "dominated_by": [
+        "LF4"
+      ]
+    },
+    {
+      "id": "R875",
+      "run13": 0,
+      "coverage": 6,
+      "S2": 99.5,
+      "pareto": false,
+      "dominated_by": [
+        "K0",
+        "LF4"
+      ]
+    },
+    {
+      "id": "TOP50",
+      "run13": 3,
+      "coverage": 6,
+      "S2": 240.5,
+      "pareto": true,
+      "dominated_by": []
+    },
+    {
+      "id": "RARE50",
+      "run13": 0,
+      "coverage": 5,
+      "S2": 152.0,
+      "pareto": false,
+      "dominated_by": [
+        "R625",
+        "R75",
+        "R875",
+        "K0",
+        "LF4"
+      ]
+    },
+    {
+      "id": "K0",
+      "run13": 0,
+      "coverage": 6,
+      "S2": 95.5,
+      "pareto": false,
+      "dominated_by": [
+        "LF4"
+      ]
+    },
+    {
+      "id": "LF4",
+      "run13": 0,
+      "coverage": 10,
+      "S2": 41.0,
+      "pareto": true,
+      "dominated_by": []
+    }
+  ],
+  "scope": "Descriptive finite16-group frontier; empirical coverage can change nonmonotonically with sample extrema. No continuum/universal impossibility claim."
+}
