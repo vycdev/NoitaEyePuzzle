@@ -1,0 +1,58 @@
+{
+  "status": "COMPLETE",
+  "selected": "TB3-S1",
+  "n": 128,
+  "simulations": 2000,
+  "seed": 229900000,
+  "pilot_table": [
+    29,
+    0,
+    1,
+    2
+  ],
+  "probabilities": [
+    0.90625,
+    0.0,
+    0.03125,
+    0.0625
+  ],
+  "detections": 184,
+  "estimated_power": 0.092,
+  "lower_one_sided95": 0.0815678691563549,
+  "pass_capability": false,
+  "attainable_n_floor": 2.938735877055719e-39,
+  "test_rule": "strict p<.01; exact inclusive McNemar through actual test",
+  "scope": "Empirical paired-table bootstrap conditional on pilot; does not account for pilot uncertainty",
+  "pilot_mcnemar": {
+    "table": [
+      29,
+      0,
+      1,
+      2
+    ],
+    "table_order": [
+      "neither",
+      "reference_only",
+      "selected_only",
+      "both"
+    ],
+    "n": 32,
+    "selected_onsets": 3,
+    "reference_onsets": 2,
+    "wins": 1,
+    "losses": 0,
+    "discordant": 1,
+    "numerator": 1,
+    "denominator": 2,
+    "p": 0.5,
+    "attainable_conditional_floor": 0.5,
+    "attainable_n_floor": 2.3283064365386963e-10,
+    "test": "exact one-sided McNemar inclusive binomial upper tail; concordant pairs omitted"
+  },
+  "needed_n": {
+    "n": 304,
+    "exact_empirical_power": 0.8392784875518671,
+    "search": "multiples of16, n>=128, first exact empirical power>=.82, cap4096",
+    "pilot_bootstrap_only": true
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "authenticated": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon16_20261029/generated/pilot_packets.jsonl",
+      "bytes": 6711356,
+      "sha256": "f6649ee5a77c2fe894efb691982f816b21a62fbf605cc3c8580962df33aa59c9"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon16_20261029/generated/pilot_scores.jsonl",
+      "bytes": 612729,
+      "sha256": "cb3a37e92583b85347aa0eefdc3ad55f2c3ef3c9303a37648157e093161e496d"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/tc_late_onset_20261029/generated/confirm_packets.jsonl",
+      "bytes": 18910235,
+      "sha256": "5b09b19d5a186161110146529c8820e58c90ce779bd105424292aacb67ac74a3"
+    }
+  ],
+  "saved214_exact_mechanism_null_replays": 8,
+  "saved121_exact_packet_replays": 2,
+  "independent_physical_packets": 24,
+  "independent_scalar_packets": 24,
+  "independent155_packets": 24,
+  "tiny": {
+    "status": "PASS",
+    "models": {
+      "DP2": {
+        "n": 5,
+        "alphabet": 2,
+        "H": 2,
+        "all_permutation_states": 120,
+        "all_output_symmetries": 120,
+        "all_contexts": 4,
+        "legal_context_edges": 8,
+        "exhaustive_commuting_squares": 115200,
+        "all_context_pair_common_words": 256,
+        "all_binary_eight_tick_roundtrips": 256,
+        "tables": 14,
+        "charts": 0,
+        "attempts": 63,
+        "max_attempts": 13
+      },
+      "GX": {
+        "n": 5,
+        "alphabet": 2,
+        "H": 2,
+        "all_permutation_states": 120,
+        "all_output_symmetries": 120,
+        "all_contexts": 4,
+        "legal_context_edges": 8,
+        "exhaustive_commuting_squares": 115200,
+        "all_context_pair_common_words": 256,
+        "all_binary_eight_tick_roundtrips": 256,
+        "tables": 8,
+        "charts": 0,
+        "attempts": 26,
+        "max_attempts": 7,
+        "dp_ticks": 3332,
+        "tc_ticks": 2820,
+        "dp_contexts": 4,
+        "total_contexts": 9
+      }
+    }
+  },
+  "no_fresh229_draws": true,
+  "lane2_generator_identical": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/tc_late_onset_20261029/worker.cjs",
+      "bytes": 5948,
+      "sha256": "1193a870ffbb21b509ecccdbae4075ca265f3afacf090b06d5e0e574fc524d84"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/tc_late_onset_20261029/worker.cjs",
+      "bytes": 5948,
+      "sha256": "1193a870ffbb21b509ecccdbae4075ca265f3afacf090b06d5e0e574fc524d84"
+    }
+  ]
+}

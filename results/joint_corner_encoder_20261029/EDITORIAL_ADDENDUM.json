@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "frozen_protocol_unchanged": true,
+  "no_new_draws": true,
+  "independent_copy_packets": 384,
+  "source_summary": {
+    "S0": {
+      "n": 32,
+      "optional_events_mean": 4.125,
+      "optional_events_minmax": [
+        2,
+        7
+      ],
+      "surviving_fraction_mean": 0.22447054527750732,
+      "surviving_fraction_median": 0.23369036027263876,
+      "source_union_fraction_mean": 0.22480525803310614,
+      "fixed_events": 4
+    },
+    "S1": {
+      "n": 32,
+      "optional_events_mean": 8.59375,
+      "optional_events_minmax": [
+        5,
+        12
+      ],
+      "surviving_fraction_mean": 0.3225109542356378,
+      "surviving_fraction_median": 0.3476144109055501,
+      "source_union_fraction_mean": 0.3229369522882181,
+      "fixed_events": 4
+    }
+  },
+  "realised_optional_event_ratio": 2.0833333333333335,
+  "realised_surviving_fraction_mean_ratio": 1.436762911752745,
+  "hypothesis": "Dense context mismatches may disturb too many sites, leaving too few fixed output labels once contexts agree. Extra copying then creates more repeated spans without enough same-clock returns. This is a post-result mechanism hypothesis, not a fitted explanation or a new test.",
+  "next": "Decompose S2 by copied-span provenance and reader-path fixed points on the saved paired TB3/DP2/GX packets, to distinguish source placement from dense context disturbance."
+}

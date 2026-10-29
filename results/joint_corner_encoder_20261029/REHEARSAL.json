@@ -1,0 +1,124 @@
+{
+  "status": "PASS",
+  "saved_analysis": true,
+  "selection_ties_and_catalog": true,
+  "all_eligibility_rejections": [
+    "passages",
+    "extras",
+    "max_offsets",
+    "closures",
+    "noncommuting",
+    "triangle_agreements",
+    "doubles",
+    "S2"
+  ],
+  "exact_McNemar_boundary_7_vs6": true,
+  "capability_bootstrap_B2000_positive_negative": true,
+  "needed_n_branches": true,
+  "branches": [
+    {
+      "branch": "PILOT STOP",
+      "production_finalizer": true,
+      "scientific_credit": 0
+    },
+    {
+      "branch": "POWER STOP",
+      "production_finalizer": true,
+      "scientific_credit": 0
+    },
+    {
+      "branch": "NONE",
+      "production_finalizer": true,
+      "scientific_credit": 0
+    },
+    {
+      "branch": "SHIFT ONLY",
+      "production_finalizer": true,
+      "scientific_credit": 0
+    },
+    {
+      "branch": "JOINT-CORNER ENCODER",
+      "production_finalizer": true,
+      "scientific_credit": 0
+    },
+    {
+      "branch": "NONE SIGNIFICANT BELOW20",
+      "production_finalizer": true,
+      "scientific_credit": 0
+    },
+    {
+      "branch": "V5 VETO",
+      "production_finalizer": true,
+      "scientific_credit": 0
+    }
+  ],
+  "missing_infinity_onset_boundaries": true,
+  "closure_statuses": [
+    "EXACT",
+    "AT_LEAST",
+    "UNKNOWN"
+  ],
+  "positive_fixtures_not_evidence": true,
+  "actual_controller_branches": [
+    {
+      "branch": "pilot-stop",
+      "stage_controllers": [
+        "pilot",
+        "capability",
+        "main",
+        "finalize"
+      ],
+      "actual_McNemar_and_capability": true,
+      "routing_payload_injected": true,
+      "scientific_credit": 0
+    },
+    {
+      "branch": "power-stop",
+      "stage_controllers": [
+        "pilot",
+        "capability",
+        "main",
+        "finalize"
+      ],
+      "actual_McNemar_and_capability": true,
+      "routing_payload_injected": true,
+      "scientific_credit": 0
+    },
+    {
+      "branch": "positive-main",
+      "stage_controllers": [
+        "pilot",
+        "capability",
+        "main",
+        "finalize"
+      ],
+      "actual_McNemar_and_capability": true,
+      "routing_payload_injected": true,
+      "scientific_credit": 0
+    },
+    {
+      "branch": "shift-main",
+      "stage_controllers": [
+        "pilot",
+        "capability",
+        "main",
+        "finalize"
+      ],
+      "actual_McNemar_and_capability": true,
+      "routing_payload_injected": true,
+      "scientific_credit": 0
+    },
+    {
+      "branch": "none-main",
+      "stage_controllers": [
+        "pilot",
+        "capability",
+        "main",
+        "finalize"
+      ],
+      "actual_McNemar_and_capability": true,
+      "routing_payload_injected": true,
+      "scientific_credit": 0
+    }
+  ]
+}

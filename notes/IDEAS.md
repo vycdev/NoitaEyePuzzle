@@ -1,8 +1,28 @@
-On October 29, 2026, lane one integrated eleven more finished research handoffs containing sixteen research rows.
-The fold preserves incomplete checks and stopped experiments, so it does not turn them into successful results.
-Each handoff has a content hash, and repeating the fold leaves the ledger unchanged.
-Running steps remain outside this fixed fold, including the separate source-copy estimate.
-No readable Eye text appeared, and the next authorized work tests artificial context encoders at two fixed copying levels.
+On October 29, 2026, lane one integrated eleven finished research handoffs containing sixteen rows and kept all stopped or incomplete conclusions intact.
+We tested three artificial encoders at two fixed copying levels, without reading or fitting the Eye messages.
+The context encoders produced more promising onset patterns, but their total returns still fell below the target range.
+The selected heavier-copy reference had only three onset cases against two, and its power check stopped the larger experiment.
+No readable Eye text appeared, and the next useful task is to trace which copied spans and fixed reader paths account for the missing returns.
+
+## Joint-corner encoder step229 — October 29, 2026
+
+Synthetic Tier1; **NONE / binding capability STOP**, no main draw, Eye read/hash/fit, readable discovery, SIGNAL, family exclusion or recovery-gate credit. [Report](JOINT_CORNER_ENCODER_20261029.md), [pilot](../results/joint_corner_encoder_20261029/PILOT.json), [capability](../results/joint_corner_encoder_20261029/CAPABILITY.json), [validation](../results/joint_corner_encoder_20261029/VALIDATION.json). Frozen protocol SHA256 `d56491d5ba882b0e513413edfbd7011fd8b2f488ffdd4b2a09c1b97ac4a97991`.
+
+| Date / tier / ID | Hypothesis / expected observation | Finite test | Result / numerical line | Limit |
+|---|---|---|---|---|
+|2026-10-29 / Tier1 / JC229-TB3-S0|The TB3-S0 cell can retain S2=66 containment while increasing onset-corner incidence.|32freshpaired groups; six structure floors, zero doubles, frozen central95/card/onset code; matched alphabet-key nulls.|NOTHING / onset2/32;S2median37.5,95%[13, 84];bmedian271.409;E8median0.459936;copyfractionmedian0.23369;v3/v5True/True;pilot eligible|Descriptive source/key prior only; no retuning or family exclusion.|
+|2026-10-29 / Tier1 / JC229-DP2-S0|The DP2-S0 cell can retain S2=66 containment while increasing onset-corner incidence.|32freshpaired groups; six structure floors, zero doubles, frozen central95/card/onset code; matched alphabet-key nulls.|NOTHING / onset8/32;S2median16.0,95%[9, 38];bmedian152.215;E8median0.22479;copyfractionmedian0.23369;v3/v5False/False;S2 interval excludes66|Descriptive source/key prior only; no retuning or family exclusion.|
+|2026-10-29 / Tier1 / JC229-GX-S0|The GX-S0 cell can retain S2=66 containment while increasing onset-corner incidence.|32freshpaired groups; six structure floors, zero doubles, frozen central95/card/onset code; matched alphabet-key nulls.|NOTHING / onset10/32;S2median18.0,95%[8, 59];bmedian188.977;E8median0.33125;copyfractionmedian0.23369;v3/v5False/False;S2 interval excludes66|Descriptive source/key prior only; no retuning or family exclusion.|
+|2026-10-29 / Tier1 / JC229-TB3-S1|The TB3-S1 cell can retain S2=66 containment while increasing onset-corner incidence.|32freshpaired groups; six structure floors, zero doubles, frozen central95/card/onset code; matched alphabet-key nulls.|NOTHING / onset3/32;S2median36.0,95%[18, 82];bmedian271.03;E8median0.5;copyfractionmedian0.347614;v3/v5True/True;pilot eligible|Descriptive source/key prior only; no retuning or family exclusion.|
+|2026-10-29 / Tier1 / JC229-DP2-S1|The DP2-S1 cell can retain S2=66 containment while increasing onset-corner incidence.|32freshpaired groups; six structure floors, zero doubles, frozen central95/card/onset code; matched alphabet-key nulls.|NOTHING / onset10/32;S2median17.0,95%[6, 43];bmedian161.879;E8median0.226343;copyfractionmedian0.347614;v3/v5False/False;S2 interval excludes66|Descriptive source/key prior only; no retuning or family exclusion.|
+|2026-10-29 / Tier1 / JC229-GX-S1|The GX-S1 cell can retain S2=66 containment while increasing onset-corner incidence.|32freshpaired groups; six structure floors, zero doubles, frozen central95/card/onset code; matched alphabet-key nulls.|NOTHING / onset10/32;S2median19.0,95%[7, 59];bmedian190.683;E8median0.289916;copyfractionmedian0.347614;v3/v5False/False;S2 interval excludes66|Descriptive source/key prior only; no retuning or family exclusion.|
+|2026-10-29 / Tier1 / JC229-capability|The selected onset contrast is detectable at n128 with lower95% power≥.80.|2000paired-table bootstrap draws through exactone-sidedMcNemar.|NOTHING / selectedTB3-S1;pilot3vs2,p=.5;184/2000detections,power.092,lower.0815679;STOP;mainp/countsNOT_RUN;conditionalneededn304.|No underpowered main or unconditional power claim.|
+|2026-10-29 / Tier1 / JC229-validation|The context mixture is covariant, physically invertible and numerically reproducible.|230400tinycommuting squares/512context-pairwords/512roundtrips;all384freshpackets independentlydecoded+reencrypted;16scalarrecounts/8seedreplays.|NOTHING / allPASS;394368physicalcharacters;384independentcopyprovenancerecounts;survivingmeanfractionratio1.43676.|Supplied synthetic plaintext, no recovery credit.|
+|2026-10-29 / Tier1 / JC229-fold|Finished handoffs enter the ledger exactly once.|Fixed11files,contenthashes,fulltransformedprose,no-opreplay.|NOTHING /11handoffs,16rows,11deletions,0duplicates;running187/197/218–224excluded.|Original incomplete/stopped conclusions preserved;AGENTS unchanged.|
+
+Dense context mismatches may disturb too many sites, leaving too few fixed output labels once contexts agree. Extra copying then creates more repeated spans without enough same-clock returns. This is a post-result mechanism hypothesis, not a fitted explanation or a new test.
+
+NEXT: Decompose S2 by copied-span provenance and reader-path fixed points on the saved paired TB3/DP2/GX packets, to distinguish source placement from dense context disturbance.
 
 ## Step229 lane1 ledger fold — October 29, 2026
 
