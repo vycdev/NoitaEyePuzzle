@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "snapshot_head": "42b217a9df82087a3be36502f5e7930090029b62",
+  "entries": [
+    {
+      "step": 254,
+      "path": "notes/pending/step254_IDEAS_ROWS.md",
+      "sha256": "50af3b06da2ca1db7284faab6374e891c05bdb04abea2c0ccb67f53e1bc4e6da",
+      "bytes": 990,
+      "new_rows": 2,
+      "integrated_text": "### Step 254 pending Tier 1 rows\n\n| Tier | Idea | Outcome | Evidence |\n|---|---|---|---|\n| 1 | Exact sample-size map for S2 empirical-interval containment under the preserved 229 and 234 synthetic proxies | Conditional only: 234 TB3 balanced plug-in first reaches 80% at n=192 and 95% at n=1024; simultaneous tail uncertainty can reverse the 80% conclusion. | notes/S2_CONTAINMENT_POWER_MAP_20261029.md; results/s2_containment_power_map_20261029/ |\n| 1 | Prospective 64-packet TB3 prediction check | Pooled 60/0/4 below/equal/above, interval [15,77]; FI 29/0/3 missed two linked presealed count intervals. | Same report and PREDICTIONS.json / FRESH_RESULT.json |\n\nThe number of packets needed depends strongly on the underlying synthetic distribution, and the saved samples leave its tail probabilities uncertain. The fresh 64-packet pooled interval contained 66, while the Finnish tail count exceeded its pre-draw prediction; this single cohort does not validate the full probability curve.",
+      "source_commit": "4d0e4172c5b96a6cc2cc080acef0f0bee145c591"
+    }
+  ],
+  "excluded_steps": [
+    187,
+    197,
+    231,
+    235,
+    237,
+    241,
+    245,
+    246,
+    247,
+    248
+  ],
+  "excluded_files": [
+    "step237_IDEAS_ROWS.md",
+    "step241_IDEAS_ROWS.md",
+    "step245_IDEAS_ROWS.md",
+    "step246_IDEAS_ROWS.md",
+    "step247_IDEAS_ROWS.md",
+    "step248_IDEAS_ROWS.md"
+  ],
+  "new_rows": 2,
+  "ledger_before_sha256": "5dc48094a53582536f298ca0d4dc09cd2d63c84b9faf652f8ab6bab0df4039f4",
+  "ledger_after_sha256": "71a8caae009cdca42b8490e5441166aec99cdb84361e1db776fc19e7676419bf"
+}

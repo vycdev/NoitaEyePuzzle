@@ -4,6 +4,23 @@ The reader-weighted formula reproduced every checked cell exactly because each s
 The drift control failed, although physical replay and independent checks passed for the analyzed artificial messages.
 No readable Eye text appeared, finished handoffs were preserved in the ledger, and the next useful test is a fork-relative source law with a verified late-return control.
 
+## Step252 publication-rebase handoff arrivals — October 29, 2026
+
+1 additional finished handoff files and 2 rows integrated after rebase; listed running steps remain excluded. [Receipt](../results/source_agreement_inversion_20261029/POST_REBASE_FOLD.json).
+
+<!-- step252-fold sha256:50af3b06da2ca1db7284faab6374e891c05bdb04abea2c0ccb67f53e1bc4e6da step:254 -->
+
+### Step 254 pending Tier 1 rows
+
+| Tier | Idea | Outcome | Evidence |
+|---|---|---|---|
+| 1 | Exact sample-size map for S2 empirical-interval containment under the preserved 229 and 234 synthetic proxies | Conditional only: 234 TB3 balanced plug-in first reaches 80% at n=192 and 95% at n=1024; simultaneous tail uncertainty can reverse the 80% conclusion. | notes/S2_CONTAINMENT_POWER_MAP_20261029.md; results/s2_containment_power_map_20261029/ |
+| 1 | Prospective 64-packet TB3 prediction check | Pooled 60/0/4 below/equal/above, interval [15,77]; FI 29/0/3 missed two linked presealed count intervals. | Same report and PREDICTIONS.json / FRESH_RESULT.json |
+
+The number of packets needed depends strongly on the underlying synthetic distribution, and the saved samples leave its tail probabilities uncertain. The fresh 64-packet pooled interval contained 66, while the Finnish tail count exceeded its pre-draw prediction; this single cohort does not validate the full probability curve.
+
+<!-- /step252-fold -->
+
 ## Source-agreement inversion step252 — October 29, 2026
 
 Synthetic Tier1; **INFEASIBLE for the frozen source grid**, with a failed drift capability check and no new Eye fact, readable discovery, fitted key or recovery credit. [Report](SOURCE_AGREEMENT_INVERSION_20261029.md), [grid](../results/source_agreement_inversion_20261029/GRID.csv), [decision](../results/source_agreement_inversion_20261029/DECISION.json).

@@ -165,4 +165,6 @@ Analyzed corrected pilot112 candidate/control groups plus main448 groups emit **
 
 [GRID.csv](../results/source_agreement_inversion_20261029/GRID.csv) is the compact30-cell table; [GRID.json](../results/source_agreement_inversion_20261029/GRID.json) includes every metric interval, predicted/observed bins and split summaries. The conditional law matches448/448 candidate packets, S2 medians28/28 and four-bin medians112/112, exactly by construction; this is not evidence of predictive power. [REPRODUCE](../results/source_agreement_inversion_20261029/REPRODUCE.md) and the generated manifest preserve seeds, inputs and bulk hashes. The lane1 ledger fold preserves finished handoffs and their stops while excluding187,197,231,235,237,241,245,246,247,248; see LEDGER_FOLD.json. No new AGENTS completed section is added.
 
+Publication rebase brought the finished step254 handoff. Its two rows and full qualification were folded without regrading; total6 finished handoffs /27 rows across the initial and arrival receipts. The prescribed running exclusions remain unchanged. [Arrival receipt](../results/source_agreement_inversion_20261029/POST_REBASE_FOLD.json).
+
 NEXT: Test a fork-relative delayed-reagreement source law with a verified late-return positive control on fresh TB3 synthetic packets.
