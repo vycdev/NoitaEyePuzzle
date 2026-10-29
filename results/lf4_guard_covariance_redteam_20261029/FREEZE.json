@@ -1,0 +1,160 @@
+{
+  "decision": "All four verdict branches in pipeline.py; correctness stop or repaired full barrier; forecast stop before main; fully reachable physical burn3 failure is GUARANTEE_COUNTEREXAMPLE to unconditional settling, conditional complete-state theorem retained",
+  "finite": {
+    "NA": [
+      [
+        6,
+        2
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        9,
+        4
+      ]
+    ],
+    "actions": "S swaps(a,a+A); U_a exchanges images(r,r+A) in S at r=(a+1)%A",
+    "all_shorter_prefixes": true,
+    "burns": [
+      0,
+      3
+    ],
+    "guards": [
+      true,
+      false
+    ],
+    "history": "empty, sum zero",
+    "initial_deck": "identity",
+    "max_common_lengths": [
+      10,
+      7,
+      6,
+      6
+    ],
+    "modes": [
+      "LF4",
+      "K0"
+    ],
+    "prefix_lengths": [
+      2,
+      2
+    ],
+    "previous": "absent",
+    "read": "a",
+    "spare": "A",
+    "weighting": "none for census; template only factorial(N) exact orbit expansion"
+  },
+  "implementation": {
+    "DESIGN.json": {
+      "bytes": 1779,
+      "sha256": "ed3c2bf84dc3cbddb9ca8f479c732f3ec56b7c094db2b029d92f7912b9a987d5"
+    },
+    "INPUTS.json": {
+      "bytes": 7237,
+      "sha256": "9d8217dc7c4fc0423062d099b67e3571042618a510f4ee4d5d8a868204c44708"
+    },
+    "SCOPE.json": {
+      "bytes": 3054,
+      "sha256": "a7066bb878cc31c5cc128a3385765b1f6a905daa26f746dbd217154368c6cd36"
+    },
+    "THEORY.md": {
+      "bytes": 7668,
+      "sha256": "5a3d78439a5374fc8a9fc313acc81e769ae796ef68a3f68f7037374ef65b5641"
+    },
+    "barrier.py": {
+      "bytes": 6375,
+      "sha256": "d39aa356e5ac2449cdeb2247e2d9f9c0ea02d30d912d872f005c7510fe0979c1"
+    },
+    "census.cpp": {
+      "bytes": 5809,
+      "sha256": "000ff3dfc71c674904f97baa1b8cd559eb46f7bdd5d04a2cb0ca1aeef00ff252"
+    },
+    "clock.py": {
+      "bytes": 773,
+      "sha256": "f301a99f1591e92c1263385261d2d8ee08eaeac8765fa5f8040b2355de1d1e07"
+    },
+    "draw.cjs": {
+      "bytes": 2074,
+      "sha256": "3bf14a0ab28f64b0a3b9053101690078bd05a1a254c4a981fe953155ab5271b4"
+    },
+    "factories.cjs": {
+      "bytes": 6822,
+      "sha256": "4d48b70e4a93527665f4f6dd17931fdf6c78ffc790aa4a6a12ea32fb8fe5e748"
+    },
+    "freeze.py": {
+      "bytes": 4280,
+      "sha256": "442f4808883173362bca9416f74905dbab096a6f50fb13d0762a3606eeda6146"
+    },
+    "physical.py": {
+      "bytes": 8019,
+      "sha256": "e0a14d2c5a363038877d8fe359af8b4503ab82cc86c20f2ec67ecdbd66a4c93b"
+    },
+    "pilot_check.py": {
+      "bytes": 1450,
+      "sha256": "56573ba2fe43447e67343f7d42f8ca0ebb52b2cbbf91abda591fc5d74ab955f4"
+    },
+    "pipeline.py": {
+      "bytes": 7329,
+      "sha256": "9a13fc4a7f5197cbe59b84aa1b9cace2905eda44990f5b3fad9b3113a2dc2497"
+    },
+    "prepare.py": {
+      "bytes": 4536,
+      "sha256": "4120ab89e77cf920658360a9c4af15a94bf6e8c49bc2d28af99dc56ebbd86710"
+    },
+    "report.py": {
+      "bytes": 7852,
+      "sha256": "b1b0ff22dabde61062bc752b8a28772d401fc1cf3130e9c459340ca4ffa589d0"
+    },
+    "run.py": {
+      "bytes": 1851,
+      "sha256": "67f11ae99a31a97c4eb4cfe2a7d93ae5c06eb60a9b275f4e462c817ded19b9cd"
+    },
+    "templates.py": {
+      "bytes": 3309,
+      "sha256": "b89f794fb6f7109797ef9d75311471ae5408c58b18e897ad8524ec2d2a236890"
+    }
+  },
+  "outcome_exposure": "198/328/329 headlines and written theory known; their implementations and detailed328 covariance remain closed until new scientific report seal",
+  "pilot": {
+    "bytes": 3587,
+    "sha256": "ce2121da7b3ad5d83f1354eb7f7a19fc006e74d997b802dbd4dcceb42f57690e"
+  },
+  "template": "(t*t+floor(t/3)+t)%A for t0..31, all prefix pairs, factorial relative-face weights",
+  "transport": {
+    "arms": "LF4/K0 and guard on/off, arrays and input shared",
+    "controls": "global nonidentity relabel of COMPLETE left state, including previous face",
+    "keys": 32,
+    "language": [
+      16,
+      16
+    ],
+    "length_pairs": [
+      [
+        0,
+        0
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        32,
+        32
+      ]
+    ],
+    "namespace": 343100000,
+    "source": "DESIGN.json",
+    "suffix": 96
+  },
+  "utc": "2026-10-29T22:45:07.898807+00:00"
+}

@@ -1,0 +1,1122 @@
+{
+  "empty_directory_byte_identity": {
+    "REPORT.md": true,
+    "SUMMARY.json": true,
+    "TABLES.csv": true,
+    "jobs.jsonl": true,
+    "traces.jsonl": true
+  },
+  "mixed_histogram_keys": {
+    "13": 32,
+    "2": 32,
+    "censored": 32
+  },
+  "paths": 110,
+  "reachable_witness": {
+    "end_left": {
+      "D": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "h": [
+        1,
+        0,
+        1
+      ],
+      "last": 0
+    },
+    "end_right": {
+      "D": [
+        2,
+        3,
+        0,
+        1,
+        4,
+        5
+      ],
+      "h": [
+        1,
+        0,
+        1
+      ],
+      "last": 2
+    },
+    "id": "343000000:reachable_burn3_conflict",
+    "job": {
+      "control": "ordinary",
+      "guard": true,
+      "id": "343000000:reachable_burn3_conflict",
+      "key": {
+        "S": [
+          2,
+          3,
+          0,
+          1,
+          4,
+          5
+        ],
+        "actions": [
+          [
+            2,
+            1,
+            0,
+            3,
+            4,
+            5
+          ],
+          [
+            0,
+            3,
+            2,
+            1,
+            4,
+            5
+          ]
+        ],
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "read": [
+          0,
+          1
+        ]
+      },
+      "language": "fixture",
+      "left": [
+        0,
+        0
+      ],
+      "mode": "LF4",
+      "right": [
+        0,
+        1
+      ],
+      "suffix": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    "measure": {
+      "0": {
+        "all_letter_conflict": 1,
+        "doubles": [
+          0,
+          0
+        ],
+        "effective_bank_failure": 1,
+        "effective_map": [
+          3,
+          2,
+          0,
+          1,
+          4,
+          5
+        ],
+        "guard_activations": [
+          1,
+          4
+        ],
+        "histories_equal": false,
+        "previous_raw_compatible": false,
+        "raw_bank_failure": 0,
+        "raw_map": [
+          2,
+          3,
+          0,
+          1,
+          4,
+          5
+        ],
+        "selected_changes": [
+          0,
+          2
+        ],
+        "visited": {
+          "arrows": [
+            [
+              2,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "censored": false,
+          "first_conflict": 3,
+          "positions": [
+            1,
+            3
+          ],
+          "survival": 3
+        }
+      },
+      "3": {
+        "all_letter_conflict": 2,
+        "doubles": [
+          0,
+          0
+        ],
+        "effective_bank_failure": 2,
+        "effective_map": [
+          3,
+          2,
+          0,
+          1,
+          4,
+          5
+        ],
+        "guard_activations": [
+          1,
+          2
+        ],
+        "histories_equal": true,
+        "previous_raw_compatible": false,
+        "raw_bank_failure": 0,
+        "raw_map": [
+          2,
+          3,
+          0,
+          1,
+          4,
+          5
+        ],
+        "selected_changes": [
+          0,
+          1
+        ],
+        "visited": {
+          "arrows": [
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "censored": false,
+          "first_conflict": 2,
+          "positions": [
+            0,
+            2
+          ],
+          "survival": 2
+        }
+      }
+    },
+    "prefix_trace_left": [
+      {
+        "after": {
+          "D": [
+            2,
+            1,
+            0,
+            3,
+            4,
+            5
+          ],
+          "h": [
+            0
+          ],
+          "last": 0
+        },
+        "bank": [
+          0,
+          1
+        ],
+        "before": {
+          "D": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "h": [],
+          "last": -1
+        },
+        "effective_reader": 0,
+        "face": 0,
+        "full_effective": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "guard_bank_activation": false,
+        "input": 0,
+        "raw_face": 0,
+        "requested_reader": 0,
+        "selected_emission_change": false
+      },
+      {
+        "after": {
+          "D": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "h": [
+            0,
+            0
+          ],
+          "last": 2
+        },
+        "bank": [
+          2,
+          1
+        ],
+        "before": {
+          "D": [
+            2,
+            1,
+            0,
+            3,
+            4,
+            5
+          ],
+          "h": [
+            0
+          ],
+          "last": 0
+        },
+        "effective_reader": 0,
+        "face": 2,
+        "full_effective": [
+          2,
+          1,
+          0,
+          3,
+          4,
+          5
+        ],
+        "guard_bank_activation": false,
+        "input": 0,
+        "raw_face": 2,
+        "requested_reader": 0,
+        "selected_emission_change": false
+      }
+    ],
+    "prefix_trace_right": [
+      {
+        "after": {
+          "D": [
+            2,
+            1,
+            0,
+            3,
+            4,
+            5
+          ],
+          "h": [
+            0
+          ],
+          "last": 0
+        },
+        "bank": [
+          0,
+          1
+        ],
+        "before": {
+          "D": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "h": [],
+          "last": -1
+        },
+        "effective_reader": 0,
+        "face": 0,
+        "full_effective": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "guard_bank_activation": false,
+        "input": 0,
+        "raw_face": 0,
+        "requested_reader": 0,
+        "selected_emission_change": false
+      },
+      {
+        "after": {
+          "D": [
+            2,
+            3,
+            0,
+            1,
+            4,
+            5
+          ],
+          "h": [
+            0,
+            1
+          ],
+          "last": 1
+        },
+        "bank": [
+          2,
+          1
+        ],
+        "before": {
+          "D": [
+            2,
+            1,
+            0,
+            3,
+            4,
+            5
+          ],
+          "h": [
+            0
+          ],
+          "last": 0
+        },
+        "effective_reader": 1,
+        "face": 1,
+        "full_effective": [
+          2,
+          1,
+          0,
+          3,
+          4,
+          5
+        ],
+        "guard_bank_activation": false,
+        "input": 1,
+        "raw_face": 1,
+        "requested_reader": 1,
+        "selected_emission_change": false
+      }
+    ],
+    "start_left": {
+      "D": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "h": [
+        0,
+        0
+      ],
+      "last": 2
+    },
+    "start_right": {
+      "D": [
+        2,
+        3,
+        0,
+        1,
+        4,
+        5
+      ],
+      "h": [
+        0,
+        1
+      ],
+      "last": 1
+    },
+    "suffix_trace_left": [
+      {
+        "after": {
+          "D": [
+            2,
+            1,
+            0,
+            3,
+            4,
+            5
+          ],
+          "h": [
+            0,
+            0,
+            0
+          ],
+          "last": 0
+        },
+        "bank": [
+          0,
+          1
+        ],
+        "before": {
+          "D": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "h": [
+            0,
+            0
+          ],
+          "last": 2
+        },
+        "effective_reader": 0,
+        "face": 0,
+        "full_effective": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "guard_bank_activation": false,
+        "input": 0,
+        "raw_face": 0,
+        "requested_reader": 0,
+        "selected_emission_change": false
+      },
+      {
+        "after": {
+          "D": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "h": [
+            0,
+            0,
+            0
+          ],
+          "last": 2
+        },
+        "bank": [
+          2,
+          1
+        ],
+        "before": {
+          "D": [
+            2,
+            1,
+            0,
+            3,
+            4,
+            5
+          ],
+          "h": [
+            0,
+            0,
+            0
+          ],
+          "last": 0
+        },
+        "effective_reader": 0,
+        "face": 2,
+        "full_effective": [
+          2,
+          1,
+          0,
+          3,
+          4,
+          5
+        ],
+        "guard_bank_activation": false,
+        "input": 0,
+        "raw_face": 2,
+        "requested_reader": 0,
+        "selected_emission_change": false
+      },
+      {
+        "after": {
+          "D": [
+            2,
+            1,
+            0,
+            3,
+            4,
+            5
+          ],
+          "h": [
+            0,
+            0,
+            0
+          ],
+          "last": 0
+        },
+        "bank": [
+          0,
+          1
+        ],
+        "before": {
+          "D": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "h": [
+            0,
+            0,
+            0
+          ],
+          "last": 2
+        },
+        "effective_reader": 0,
+        "face": 0,
+        "full_effective": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "guard_bank_activation": false,
+        "input": 0,
+        "raw_face": 0,
+        "requested_reader": 0,
+        "selected_emission_change": false
+      },
+      {
+        "after": {
+          "D": [
+            2,
+            3,
+            0,
+            1,
+            4,
+            5
+          ],
+          "h": [
+            0,
+            0,
+            1
+          ],
+          "last": 1
+        },
+        "bank": [
+          2,
+          1
+        ],
+        "before": {
+          "D": [
+            2,
+            1,
+            0,
+            3,
+            4,
+            5
+          ],
+          "h": [
+            0,
+            0,
+            0
+          ],
+          "last": 0
+        },
+        "effective_reader": 1,
+        "face": 1,
+        "full_effective": [
+          2,
+          1,
+          0,
+          3,
+          4,
+          5
+        ],
+        "guard_bank_activation": false,
+        "input": 1,
+        "raw_face": 1,
+        "requested_reader": 1,
+        "selected_emission_change": false
+      },
+      {
+        "after": {
+          "D": [
+            0,
+            3,
+            2,
+            1,
+            4,
+            5
+          ],
+          "h": [
+            0,
+            1,
+            0
+          ],
+          "last": 3
+        },
+        "bank": [
+          3,
+          2
+        ],
+        "before": {
+          "D": [
+            2,
+            3,
+            0,
+            1,
+            4,
+            5
+          ],
+          "h": [
+            0,
+            0,
+            1
+          ],
+          "last": 1
+        },
+        "effective_reader": 1,
+        "face": 3,
+        "full_effective": [
+          3,
+          2,
+          0,
+          1,
+          4,
+          5
+        ],
+        "guard_bank_activation": false,
+        "input": 0,
+        "raw_face": 3,
+        "requested_reader": 1,
+        "selected_emission_change": false
+      },
+      {
+        "after": {
+          "D": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "h": [
+            1,
+            0,
+            1
+          ],
+          "last": 0
+        },
+        "bank": [
+          2,
+          0
+        ],
+        "before": {
+          "D": [
+            0,
+            3,
+            2,
+            1,
+            4,
+            5
+          ],
+          "h": [
+            0,
+            1,
+            0
+          ],
+          "last": 3
+        },
+        "effective_reader": 0,
+        "face": 0,
+        "full_effective": [
+          2,
+          0,
+          3,
+          1,
+          4,
+          5
+        ],
+        "guard_bank_activation": true,
+        "input": 1,
+        "raw_face": 0,
+        "requested_reader": 0,
+        "selected_emission_change": false
+      }
+    ],
+    "suffix_trace_right": [
+      {
+        "after": {
+          "D": [
+            0,
+            3,
+            2,
+            1,
+            4,
+            5
+          ],
+          "h": [
+            0,
+            1,
+            0
+          ],
+          "last": 3
+        },
+        "bank": [
+          3,
+          2
+        ],
+        "before": {
+          "D": [
+            2,
+            3,
+            0,
+            1,
+            4,
+            5
+          ],
+          "h": [
+            0,
+            1
+          ],
+          "last": 1
+        },
+        "effective_reader": 1,
+        "face": 3,
+        "full_effective": [
+          3,
+          2,
+          0,
+          1,
+          4,
+          5
+        ],
+        "guard_bank_activation": false,
+        "input": 0,
+        "raw_face": 3,
+        "requested_reader": 1,
+        "selected_emission_change": false
+      },
+      {
+        "after": {
+          "D": [
+            2,
+            3,
+            0,
+            1,
+            4,
+            5
+          ],
+          "h": [
+            1,
+            0,
+            0
+          ],
+          "last": 2
+        },
+        "bank": [
+          2,
+          0
+        ],
+        "before": {
+          "D": [
+            0,
+            3,
+            2,
+            1,
+            4,
+            5
+          ],
+          "h": [
+            0,
+            1,
+            0
+          ],
+          "last": 3
+        },
+        "effective_reader": 2,
+        "face": 2,
+        "full_effective": [
+          2,
+          0,
+          3,
+          1,
+          4,
+          5
+        ],
+        "guard_bank_activation": true,
+        "input": 0,
+        "raw_face": 3,
+        "requested_reader": 1,
+        "selected_emission_change": true
+      },
+      {
+        "after": {
+          "D": [
+            0,
+            3,
+            2,
+            1,
+            4,
+            5
+          ],
+          "h": [
+            0,
+            0,
+            0
+          ],
+          "last": 3
+        },
+        "bank": [
+          3,
+          0
+        ],
+        "before": {
+          "D": [
+            2,
+            3,
+            0,
+            1,
+            4,
+            5
+          ],
+          "h": [
+            1,
+            0,
+            0
+          ],
+          "last": 2
+        },
+        "effective_reader": 1,
+        "face": 3,
+        "full_effective": [
+          3,
+          0,
+          2,
+          1,
+          4,
+          5
+        ],
+        "guard_bank_activation": true,
+        "input": 0,
+        "raw_face": 3,
+        "requested_reader": 1,
+        "selected_emission_change": false
+      },
+      {
+        "after": {
+          "D": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "h": [
+            0,
+            0,
+            1
+          ],
+          "last": 2
+        },
+        "bank": [
+          0,
+          2
+        ],
+        "before": {
+          "D": [
+            0,
+            3,
+            2,
+            1,
+            4,
+            5
+          ],
+          "h": [
+            0,
+            0,
+            0
+          ],
+          "last": 3
+        },
+        "effective_reader": 2,
+        "face": 2,
+        "full_effective": [
+          0,
+          2,
+          3,
+          1,
+          4,
+          5
+        ],
+        "guard_bank_activation": true,
+        "input": 1,
+        "raw_face": 3,
+        "requested_reader": 1,
+        "selected_emission_change": true
+      },
+      {
+        "after": {
+          "D": [
+            2,
+            1,
+            0,
+            3,
+            4,
+            5
+          ],
+          "h": [
+            0,
+            1,
+            0
+          ],
+          "last": 1
+        },
+        "bank": [
+          1,
+          0
+        ],
+        "before": {
+          "D": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "h": [
+            0,
+            0,
+            1
+          ],
+          "last": 2
+        },
+        "effective_reader": 1,
+        "face": 1,
+        "full_effective": [
+          1,
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        "guard_bank_activation": false,
+        "input": 0,
+        "raw_face": 1,
+        "requested_reader": 1,
+        "selected_emission_change": false
+      },
+      {
+        "after": {
+          "D": [
+            2,
+            3,
+            0,
+            1,
+            4,
+            5
+          ],
+          "h": [
+            1,
+            0,
+            1
+          ],
+          "last": 2
+        },
+        "bank": [
+          0,
+          2
+        ],
+        "before": {
+          "D": [
+            2,
+            1,
+            0,
+            3,
+            4,
+            5
+          ],
+          "h": [
+            0,
+            1,
+            0
+          ],
+          "last": 1
+        },
+        "effective_reader": 0,
+        "face": 2,
+        "full_effective": [
+          0,
+          2,
+          1,
+          3,
+          4,
+          5
+        ],
+        "guard_bank_activation": true,
+        "input": 1,
+        "raw_face": 2,
+        "requested_reader": 0,
+        "selected_emission_change": false
+      }
+    ]
+  },
+  "rejections": {
+    "duplicate_path": {
+      "reason": "missing/duplicate/unexpected path",
+      "rejected": true
+    },
+    "guard_activation": {
+      "reason": "physical replay or derived-measure discrepancy",
+      "rejected": true
+    },
+    "guard_restoration": {
+      "reason": "physical replay or derived-measure discrepancy",
+      "rejected": true
+    },
+    "map_direction": {
+      "reason": "physical replay or derived-measure discrepancy",
+      "rejected": true
+    },
+    "missing_path": {
+      "reason": "missing path",
+      "rejected": true
+    },
+    "persistent_update_timing": {
+      "reason": "physical replay or derived-measure discrepancy",
+      "rejected": true
+    },
+    "previous_face": {
+      "reason": "physical replay or derived-measure discrepancy",
+      "rejected": true
+    }
+  },
+  "report_sensitivity": "32/32 broken at tick2, 32/32 broken at tick13, 32/32 preserving; explicitly nonphysical carriers",
+  "status": "PASS",
+  "verdict_branches": 4
+}

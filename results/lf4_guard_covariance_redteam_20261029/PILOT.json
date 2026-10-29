@@ -1,0 +1,97 @@
+{
+  "barrier": {
+    "bytes": 18794,
+    "sha256": "4b6bd4aa63e11bbd650277f67ec8c2df013bc885a08b1459c354cda138c0a34b"
+  },
+  "byte_identical_empty_regeneration": {
+    "draws.jsonl": {
+      "bytes": 61813,
+      "sha256": "312242475c78e99c485069cd34e6d4bc17ba2b3ac8d08d64457c9050bc189569"
+    },
+    "finite/finite.csv": {
+      "bytes": 1563,
+      "sha256": "d7268ca1db2f844c659f53bdebef1635e2cfbd2af9a43b288f1296ed0456c21a"
+    },
+    "finite/finite_hist.csv": {
+      "bytes": 1963,
+      "sha256": "1cc2b84866703563370ed411b744d39a6c1caeb8c4bcd4f8eee71b8d3a542a9a"
+    },
+    "finite/finite_validation.json": {
+      "bytes": 134,
+      "sha256": "8fcc1b57413f84484ceeee797f21fda3df1631d7e7e4fd800fa1883d0a81e8b4"
+    },
+    "templates/REPORT.md": {
+      "bytes": 2945,
+      "sha256": "9a6c63c2b7647efde4ddca88acf60a3b4d3791bad001ecd7cedc9e9a08e00966"
+    },
+    "templates/SUMMARY.json": {
+      "bytes": 20375,
+      "sha256": "8ac41555fe2bbcd4f8cb947e7c4f6c1e9ffcc05b744f6eac0c6c7cc7271547db"
+    },
+    "templates/TABLES.csv": {
+      "bytes": 2955,
+      "sha256": "5b8bf26bd98316bbd8df4c14f45dbfad280583b9fd8bc5321e5c7f6de598766e"
+    },
+    "templates/TEMPLATES.json": {
+      "bytes": 3669,
+      "sha256": "160c80fd8f1907067bbe0a552cf39a873fbb4ef99c9c6617517630cfa8c96441"
+    },
+    "templates/jobs.jsonl": {
+      "bytes": 46208,
+      "sha256": "5cfc8d905fb658717c03b80d1c1fc25adfe316d12c27e21f0e758ca9cfafc0e0"
+    },
+    "templates/traces.jsonl": {
+      "bytes": 2644048,
+      "sha256": "169b279b46f91b5607131a9aee88af273b80d0114e14bdb0608a929504e02e26"
+    },
+    "transport/REPORT.md": {
+      "bytes": 5074,
+      "sha256": "f5c9c8a8172692beefe90b8c849a66b9a7d97ad82ca6a1d31fd34a6416a95061"
+    },
+    "transport/SUMMARY.json": {
+      "bytes": 109385,
+      "sha256": "22367337fe3fff529182a34b3addb639d9f2b87a9d47b5e3d34ccd39835c9230"
+    },
+    "transport/TABLES.csv": {
+      "bytes": 17252,
+      "sha256": "e0904e84116acebf58e66f1634e7b785d8761dd88b537062efeed7a096b63d2c"
+    },
+    "transport/jobs.jsonl": {
+      "bytes": 1831580,
+      "sha256": "f77d9f8c758054d5c55fab27a591b85430c33ef4968151df1eaf2f69b02ec010"
+    },
+    "transport/traces.jsonl": {
+      "bytes": 30930599,
+      "sha256": "444faf1f7d947774363f1ac3ff79f7f3ab6e8694b75c78c054b3bcdbad3f8d72"
+    }
+  },
+  "correctness": "Both physical machines and inverse roundtrips, independent visited counters, semantic disk faults, complete-state controls; exhaustive independent Python/C++ pilot CSV check passes.",
+  "delivery_reserve_seconds": 1200,
+  "elapsed_before_main_seconds": 823.898807,
+  "finite_edge_ratio": 1522.8661417322835,
+  "fits": true,
+  "forecast_two_complete_runs_with_2x_margin_seconds": 1251.8817659525612,
+  "four_fresh_final_pilot_ids": [
+    343010106,
+    343010100,
+    343010107,
+    343010101
+  ],
+  "initial_pilot": "343010000 cohort used before template-comparator repair; final four-key cohort343010100 namespace, no output-based selection or parameter optimization",
+  "python_finite_crosscheck": {
+    "all_fields_equal": true,
+    "csv_cells": 44,
+    "physical_path_replays": 15808,
+    "status": "PASS"
+  },
+  "runtime": {
+    "draw_seconds": 0.10182266600895673,
+    "finite_seconds": 0.15111383306793869,
+    "template_seconds": 0.32682637497782707,
+    "total_seconds": 5.901634790934622,
+    "transport_seconds": 4.948736416990869,
+    "workers": 1
+  },
+  "sensitivity": "109 then110 serialized fixtures, explicit32-key nonphysical preserving and broken carriers; mixed2/13/censored histogram; physical reachable burn3 conflict",
+  "status": "PASS"
+}

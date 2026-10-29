@@ -1,0 +1,33 @@
+{
+  "books": [
+    {
+      "language": "en",
+      "book": 1400,
+      "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+      "bytes": 1058204,
+      "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+    },
+    {
+      "language": "fi",
+      "book": 11940,
+      "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+      "bytes": 691477,
+      "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+    }
+  ],
+  "normalization": "Strip Gutenberg START/END wrappers; uppercase; replace maximal non A-Z (EN) / non A-Z \u00c4\u00d6\u00c5 (FI) runs with one space; trim. Same JS normalize definition as inherited source.",
+  "alphabet": {
+    "en": "ABCDEFGHIJKLMNOPQRSTUVWXYZ ",
+    "fi": "ABCDEFGHIJKLMNOPQRSTUVWXYZ\u00c4\u00d6\u00c5 "
+  },
+  "selector": "Ascending IDs from namespace, select first half with trial%9<3 for EN and first half otherwise FI; interleave EN,FI.",
+  "pilot_namespace": 343010000,
+  "pilot_keys": 4,
+  "main_namespace": 343100000,
+  "main_keys": 32,
+  "fixture_namespace": 343000000,
+  "key_law": "TC109.makeKey({m:16,level:3,c:.015673386,trial},A), then 271 encoders.key(RA12,base,trial); RA12 TC8 actions and inherited base deck/read arrays. Only these factory definitions reused.",
+  "source_law": "For each fixed length pair (0,0),(3,8),(8,3),(32,32), independent uniform corpus start offsets for left prefix, right prefix and common 96-token suffix, keyed by SHA256 namespace343 natural-source tags; no conditioning or resampling.",
+  "guard_off": "Allowed adjacent equal faces, reported.",
+  "independence": "Physical machines, covariance and visited counters newly implemented. Shared inherited factory definitions limit independence."
+}

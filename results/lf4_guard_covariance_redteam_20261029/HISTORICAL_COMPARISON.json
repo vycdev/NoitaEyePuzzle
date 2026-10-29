@@ -1,0 +1,89 @@
+{
+  "all_four_LF4_template_cells_exact": [
+    {
+      "A": 2,
+      "N": 6,
+      "actions_match_exactly": true,
+      "historical_local_bank_mismatches": 0,
+      "historical_local_cells": 1440,
+      "historical_witness_exact_physical_replay": true,
+      "new_and_historical_weighted_conflicts": 5760,
+      "new_and_historical_weighted_paths": 11520,
+      "new_unique_prefix_pairs": 16,
+      "relative_weight": 720
+    },
+    {
+      "A": 3,
+      "N": 7,
+      "actions_match_exactly": true,
+      "historical_local_bank_mismatches": 0,
+      "historical_local_cells": 15120,
+      "historical_witness_exact_physical_replay": true,
+      "new_and_historical_weighted_conflicts": 181440,
+      "new_and_historical_weighted_paths": 408240,
+      "new_unique_prefix_pairs": 81,
+      "relative_weight": 5040
+    },
+    {
+      "A": 4,
+      "N": 8,
+      "actions_match_exactly": true,
+      "historical_local_bank_mismatches": 0,
+      "historical_local_cells": 161280,
+      "historical_witness_exact_physical_replay": true,
+      "new_and_historical_weighted_conflicts": 3144960,
+      "new_and_historical_weighted_paths": 10321920,
+      "new_unique_prefix_pairs": 256,
+      "relative_weight": 40320
+    },
+    {
+      "A": 4,
+      "N": 9,
+      "actions_match_exactly": true,
+      "historical_local_bank_mismatches": 0,
+      "historical_local_cells": 1451520,
+      "historical_witness_exact_physical_replay": true,
+      "new_and_historical_weighted_conflicts": 28304640,
+      "new_and_historical_weighted_paths": 92897280,
+      "new_unique_prefix_pairs": 256,
+      "relative_weight": 362880
+    }
+  ],
+  "historical_pins": {
+    "results/class_gated_dose_20261029/COVARIANCE.json": {
+      "bytes": 26974,
+      "sha256": "1e80ed62635af45f4a8989a49c9ba26eee5380ed838eecfe272c0220609d9a83"
+    },
+    "results/class_gated_dose_20261029/encoders.cjs": {
+      "bytes": 2666,
+      "sha256": "9f3cb7b2eae92c2662aaa26996cc0d1226e1b09972827c131636bd6dec5b31ff"
+    },
+    "results/class_gated_dose_20261029/theory_check.cjs": {
+      "bytes": 5002,
+      "sha256": "0ba98ce64d96b2be9e65aa429003752d216b471c2dcb39236789ef3135b5a53e"
+    },
+    "results/class_gated_dose_20261029/toy.cjs": {
+      "bytes": 6252,
+      "sha256": "58948545821c8dec0fea7d8a94569d36b9dfae5520e4c970a632e38a607416c1"
+    }
+  },
+  "independence": "No historical code executed. Historical implementations read only after complete new tables/report/witness seal; comparison cannot retroactively repair prior claims. Shared key factories limit independence.",
+  "interpretation": "Zero local mismatches tests COMPLETE-state global relabelling from reset and one input. It does not test history-only synchronization of unrelated reachable prefix starts. The latter can have incompatible previous faces under the raw persistent deck map. All328 LF4 witness ciphertexts and exact action arrays replay independently.",
+  "literal_N6_new_machine_check": {
+    "denominators": "visited=6!*2^4, local=6!*2, local cell checks entire two-letter NEXT bank after one common input from globally related reset states",
+    "local_bank_mismatches": 0,
+    "local_cells": 1440,
+    "next_bank_letter_comparisons": 2880,
+    "physical_left_template_paths": 4,
+    "physical_right_template_paths": 2880,
+    "prefix_pair_relative_permutation_cells": 11520,
+    "prefix_pairs": 16,
+    "relative_permutations": 720,
+    "visited_conflicts": 5760
+  },
+  "qualification_198": "Group-action and common-right-action sufficient statements remain correct. The finite-reader choose-a-map-after-guard argument needs previous-face/raw-map compatibility for temporary exclusion. The198 note explicitly confines its retained-physical-swap suffix guarantee to a persistent-swap law; that retained-swap statement and its saved TS4 results are not refuted here. An unconditional transfer to LF4 is refuted.",
+  "readable_unknown_text": false,
+  "stage": "post-new-result-seal informed comparison",
+  "utc": "2026-10-29T22:51:57.480768+00:00",
+  "verdict": "GUARANTEE_COUNTEREXAMPLE"
+}
