@@ -49,7 +49,7 @@ def main():
          target_region=False,control_region=False,certificate='finite declared legal grid, continuous r',
          search_combinations=37282501,certified_legal_combinations=37280700,
          pilot='NOT_RUN',screen='NOT_RUN',confirmation='NOT_RUN',fresh_packets=0,
-         handoffs=fold['new_handoffs'],handoff_rows=fold['new_research_rows'],readable_text=False,
+         handoffs=fold['new_handoffs'],handoff_rows=fold['new_research_rows'],blocked_handoffs=fold['blocked'],readable_text=False,
          owner_gate_credit=False,AGENTS_changed=False,charged_awake_seconds=clock('final_checkpoint')['charged_awake_seconds']))
 
 if __name__=='__main__':main()

@@ -1,7 +1,7 @@
 On October 29, 2026, the inverse-design check reproduced two saved deck calculations and the full earlier analytic result exactly.
 Its simple five-parameter model could not keep enough returns in the middle while reducing them sufficiently at later positions.
 The model also failed to reproduce the known two-group deck control, so this is a limit of the method and does not rule out that cipher.
-We folded 6 new lane handoffs containing 13 research rows, retaining their incomplete checks, stops and qualified findings.
+We folded 11 new lane handoffs containing 19 research rows, retaining their incomplete checks, stops and qualified findings.
 No readable Eye text appeared, and the next useful calculation must include the later source edits before trying inverse design again.
 
 ## Inverse return-lag design — October 29, 2026
@@ -18,6 +18,61 @@ Owner/orchestrator step158/lane1, synthetic Tier1. [Report](LAG_PROFILE_INVERSE_
 NEXT: Derive a source-state-augmented first-moment model for the exact TC+BE(3) law and validate its pooled profile analytically before another inverse-design search.
 
 ## Lane handoffs folded during step158 — October 29, 2026
+
+### Step 157 handoff
+
+The unchanged step-142 N=11 generator and known-action control reproduce exactly, and an exact marginal soft source score was calibrated on eight fresh plants with 64 wrong-key controls each. The strict key-ranking gate stops at 2/8 because six plants admit identical-plaintext physical alternatives; no recovery/null search or Eye access occurred, and no readable text appeared.
+
+| Idea / hypothesis | Expected observation | Test | Result | Numerical line |
+|---|---|---|---|---|
+| Step157: marginal arm-A+.12/motif/BE/opening prior ranks the true N11 physical key above prefix-matched and corrupted-action controls | True key strictly best in >=7/8 and gap grows with corruption | Frozen source likelihood; 8 fresh plants,64 controls/plant,16 prefix+48 oracle-initialized local optima; exact full-ciphertext decode | UNCLEAR / TOO WEAK for strict-key calibration; no SIGNAL | 2/8 strict best;0/512 wrong outputs better;114 same-plaintext ties,111 all-plaintext graph certificates;126 full wrong decodes;6 positive-source different texts lower by12.313–35.523nats |
+| Step157: corruption supplies progressively larger source-score gaps | Median gap increases from1 to4 corrupted factors | 128 terminal local optima per level; invalid decode has infinite gap; report finite subset separately | UNCLEAR: hard-consistency attrition, no demonstrated finite source-gap growth | Extended medians0,+inf,+inf;finite medians0,0,0;full decodes69/34/5;all384 terminal optima certified in wrong-key domain |
+
+Report: [SOFT_PRIOR_CRIB_SOLVER_20261029.md](SOFT_PRIOR_CRIB_SOLVER_20261029.md). Receipts: [PRECHECK.json](../results/soft_prior_crib_solver_20261029/PRECHECK.json), [CALIBRATION.json](../results/soft_prior_crib_solver_20261029/CALIBRATION.json), [AUDIT.json](../results/soft_prior_crib_solver_20261029/AUDIT.json), [RECOVERY.json](../results/soft_prior_crib_solver_20261029/RECOVERY.json).
+
+Construction correction: original t=6 prefix sampler exhausted20000 draws on excluded case157000000 before completing calibration; original seal retained, only prefix controls shortened, replacement suite157000100–107 freshly frozen. No objective/search/pass-rule tuning; both protocol hashes retained.
+
+Implementation controls:4/4 historical packets+keys and14/14 known actions exact;160 independent probability comparisons,5 normalization checks,512 independent JavaScript key checks/18358 re-encrypted characters,882 class reconstructions pass. Recovery0attempted,accuracyN/A,nulls0attempted,N17notrun;owner98%+proven-equivalence gate unchanged and receives0credit.
+
+NEXT: Calibrate the same source posterior on distinct plaintext equivalence classes with complete-decoding wrong-key controls at N=11, using fresh controls before any recovery rung.
+
+Source report: [SOFT_PRIOR_CRIB_SOLVER_20261029.md](SOFT_PRIOR_CRIB_SOLVER_20261029.md).
+
+### Step 159 handoff
+
+Step 159 reproduced the saved H=4 TS4 hand and eight confirmation rows, including independent decoding and lag/D66 checks. The frame-length screen is incomplete because the sealed code omitted the promised trial-cluster uncertainty calculation; the partial pilot was interrupted and supplies no result.
+
+| Date / Tier / idea | Test | Outcome | Scope |
+|---|---|---|---|
+| 2026-10-29 / Tier1 / TS4 frame length | H=2,3,4,6 paired synthetic screen, unchanged slow deck; required complete pre-draw freeze | INCOMPLETE: H=4 hand and 8 saved rows replayed, but uncertainty code missing from freeze; 112/256 pilot packets interrupted, unscored and unsealed; no advancing arm or S2/joint result | No Eye access, cipher exclusion or gate credit; use entirely fresh disjoint seeds after a complete new freeze. |
+
+Source report: [TS_FRAME_LENGTH_SCREEN_20261029.md](TS_FRAME_LENGTH_SCREEN_20261029.md).
+
+### Step 160 handoff
+
+| 2026-10-29 / Tier1 / TB3-160 | Independently check fixed-key occupancy first moment with simultaneous intervals. | Four authenticated TB3 keys, two forks, uniform iid suffix; 8 cells, 32,768 trajectories each and 40 bins. | CONDITIONAL NUMERICAL REPLICATION; 40/40 simultaneous intervals contain exact means; finite path checks pass, old 2SE 39/40. | Synthetic fixed keys and iid shared continuations only; no natural-source or coupled-nine-body prediction, action recovery, Eye fit or gate credit. |
+
+Four saved synthetic keys passed independent physical and finite algebra checks, and all 40 predeclared simultaneous intervals included the corresponding exact first moments. The result is conditional on those keys and uniform independent shared letters; it does not establish a cipher solution or revise the historical 2SE failures.
+
+Source report: [TB3_FIRST_MOMENT_REDTEAM_20261029.md](TB3_FIRST_MOMENT_REDTEAM_20261029.md).
+
+### Step 161 handoff
+
+| Tier | Question | Method | Outcome |
+| --- | --- | --- | --- |
+| 1 | Does the frozen favoured-label score vary across source arms A–D? | Synthetic paired 32-trial pilot, TC and uniform; unchanged step149 statistic and threshold. | **STOP INCOMPLETE**: TC flags 15/11/12/13 and uniform 0/0/0/0 across A/B/C/D; A paired p=.0000305, power simulation 1000/1000. Validation and receipt-repair code were not frozen before pilot, so no main run or source-effect claim. [Report](FAVOURED_SOURCE_ARMS_AUDIT_20261029.md). |
+
+The pilot met its numerical conditions and suggests source sensitivity needs a properly frozen follow-up. A procedural omission stopped the study before its main cohort, so these small pilot counts cannot establish a material source effect or invariance.
+
+Source report: [FAVOURED_SOURCE_ARMS_AUDIT_20261029.md](FAVOURED_SOURCE_ARMS_AUDIT_20261029.md).
+
+### Step 162 handoff
+
+| 2026-10-29 / Tier1 / step162 TS4 independent rebuild | Reconstruct fast keys and transitions before saved replay and a paired replication. | Hand and 12 TS4 originals pass; eight TB3 anchors physically decode and rescore, but copied-runtime first TB3 seed attempt mismatches after using the wrong historical source namespace. | DISCREPANCY / INCOMPLETE; stop before fresh pilot or main; no replication, family exclusion, readable text, Eye fit or gate credit. |
+
+The rebuilt TS4 mechanism agreed with the hand fixture and 12 saved TS4 cases. A TB3 seed replay used the wrong historical source namespace and failed, so the required stop rule prevented a new pilot or replication.
+
+Source report: [TS4_SEQUENCED_REDTEAM_20261029.md](TS4_SEQUENCED_REDTEAM_20261029.md).
 
 Documentation only; original stops and qualifiers retained.
 

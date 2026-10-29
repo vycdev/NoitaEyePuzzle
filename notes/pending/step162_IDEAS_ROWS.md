@@ -1,3 +1,0 @@
-| 2026-10-29 / Tier1 / step162 TS4 independent rebuild | Reconstruct fast keys and transitions before saved replay and a paired replication. | Hand and 12 TS4 originals pass; eight TB3 anchors physically decode and rescore, but copied-runtime first TB3 seed attempt mismatches after using the wrong historical source namespace. | DISCREPANCY / INCOMPLETE; stop before fresh pilot or main; no replication, family exclusion, readable text, Eye fit or gate credit. |
-
-The rebuilt TS4 mechanism agreed with the hand fixture and 12 saved TS4 cases. A TB3 seed replay used the wrong historical source namespace and failed, so the required stop rule prevented a new pilot or replication.
