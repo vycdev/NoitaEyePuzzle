@@ -1,3 +1,29 @@
+On October 29, 2026, we tested whether fully scrambled artificial messages could match the Eye messages after their shared beginnings ended.
+None of four hundred full-scrambling references in any of five text-source conditions reached the Eye count of sixty-six, and the result survived removing the strongest message pair.
+The two-voice model passed the initial comparison but lost that result when the strongest pair was removed under the most similar text source.
+All 3,952 artificial packets decoded correctly with their supplied keys, and no readable Eye text appeared.
+The next task is to derive a mathematical bound on these matching counts while accounting for the dependence between message pairs.
+
+## Full-only post-divergence return test — October 29, 2026
+
+Owner/orchestrator Tier 1, step 90/lane 1. [Report](S2_FULL_REJECTION_20261029.md); [protocol](../results/s2_full_rejection_20261029/PROTOCOL.json). One authorized deterministic Eye read, no key fitting, readable Eye plaintext, cipher SIGNAL, Tier 2 promotion or recovery-gate credit. Earlier failed step 86/88 gates remain unchanged; this is a separately authorized full-only protocol.
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier 1 / S2FR-oracles | Unchanged sources, physical codecs and S2 reproduce established controls. | Exact step 88 oracles plus first eight arm-E trial seeds across full/T_v2/m16. | NOTHING / PASS: 192 step 83 score replays, 16 step 86 ciphertext/source/key replays, 24/24 step 88 values exact; hand32/random1599/131072/m8=30. | Replays supply validation only; no new power pilot. [Oracles](../results/s2_full_rejection_20261029/ORACLES.json). |
+| 2026-10-29 / Tier 1 / S2FR-gate | Full mixing has upper95≤40 in every source arm. | First64 fresh full packets/arm, 32 EN/32 FI; inverse-ECDF rank61. | UNCLEAR / gate PASS: A24, B25, C26, D27, E21. | Only full binding; first64 retained among400. [Gate](../results/s2_full_rejection_20261029/GATE.json). |
+| 2026-10-29 / Tier 1 / S2FR-primary | Eye returns exceed the full-XGAK upper tail under every tested source law. | Freeze before plants; 400full/arm A–E, one Eye read, 25-window first, inclusive upper add-one intersection-union. | UNCLEAR / empirical prior REJECT: historical56/900 exact, S2=66/1152; ge=0/400 in all5; each p=1/401=.00249377. | Rejects frozen source/key priors, including maximum-agreement E; not every legal key, all ciphers or an independent discovery. [Ranks](../results/s2_full_rejection_20261029/RANKS.json). |
+| 2026-10-29 / Tier 1 / S2FR-tracker | Tracker returns remain below the Eye under A and E. | Non-binding400T_v2/arm A,E; same rule, no chance bound. | UNCLEAR / empirical secondary passes: ge1/400 and12/400; p=.00498753/.03241895; medians11/9, upper95=27/54, maxima76/214. | Source-sensitive heavy arm-E tail; no universal tracker rejection. |
+| 2026-10-29 / Tier 1 / S2FR-robust | The verdicts survive removing the entire E1/W1 comparison. | Recompute Eye and every reference with pair0/1 removed. | UNCLEAR / full survives: Eye48/1120; p A=.00748130,B=.00249377,C=.00249377,D=.00498753,E=.00249377. Tracker DOES NOT survive: A=.01496259,E=.07231920. | No extra pair exclusion or tuning. [Robustness](../results/s2_full_rejection_20261029/ROBUSTNESS.json). |
+| 2026-10-29 / Tier 1 / S2FR-descriptive | Fixed finite-swap source laws may contain the Eye count. | 128 each m8/m16/m32 in A,D,E; inverse-ECDF central95. | UNCLEAR / containing cells A/m16[55,174], A/m32[16,85], D/m16[32,123], E/m32[60,144]. | Conditional on source laws; NOT an m bracket or inferred encoder. All9 cells complete. |
+| 2026-10-29 / Tier 1 / S2FR-validation | Independent counting and seed replay reproduce the completed experiment. | Python all fields on16 random packets and saved Eye; all packet roundtrips; three reference-file byte replays. | NOTHING / PASS: 3952 packets,4058704chars,0doubles; all independent fields exact; 3 files/6630262bytes byte-identical; all9books/equal languages/unique keys/source pairing. | One raw Eye read; saved bodies used for replay. [Validation](../results/s2_full_rejection_20261029/VALIDATION.json), [seed replay](../results/s2_full_rejection_20261029/SEED_REPLAY.json). |
+
+Lane 1 fetched origin/main before closeout: no step 84, step 89 or other pending IDEAS fragments were present, so zero rows were folded or deleted.
+
+NEXT: Derive a dependency-aware tail bound for S2 under the frozen full-XGAK key prior, using synthetic checks only.
+
+## Previous daily summary and ledger
+
 On October 29, 2026, we tested matching symbols after artificial message branches and integrated another lane's tests of twelve scrambling methods and four context rules.
 Full scrambling had a ninety-fifth percentile of twenty matches, but the two-voice model reached fifty-nine and failed the required limit of forty.
 All thirty-two examples with sixteen swaps exceeded the full-scrambling threshold, and all ninety-six artificial packets decoded correctly.

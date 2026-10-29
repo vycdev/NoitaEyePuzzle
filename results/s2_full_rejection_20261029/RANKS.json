@@ -1,0 +1,159 @@
+{
+  "Eye_S2": 66,
+  "cells": {
+    "full": {
+      "A": {
+        "n": 400,
+        "ge": 0,
+        "upper_p": 0.0024937655860349127,
+        "reject": true
+      },
+      "B": {
+        "n": 400,
+        "ge": 0,
+        "upper_p": 0.0024937655860349127,
+        "reject": true
+      },
+      "C": {
+        "n": 400,
+        "ge": 0,
+        "upper_p": 0.0024937655860349127,
+        "reject": true
+      },
+      "D": {
+        "n": 400,
+        "ge": 0,
+        "upper_p": 0.0024937655860349127,
+        "reject": true
+      },
+      "E": {
+        "n": 400,
+        "ge": 0,
+        "upper_p": 0.0024937655860349127,
+        "reject": true
+      }
+    },
+    "T_v2": {
+      "A": {
+        "n": 400,
+        "ge": 1,
+        "upper_p": 0.004987531172069825,
+        "reject": true
+      },
+      "E": {
+        "n": 400,
+        "ge": 12,
+        "upper_p": 0.032418952618453865,
+        "reject": true
+      }
+    }
+  },
+  "rejected": {
+    "full": true,
+    "T_v2": true
+  },
+  "max_p": {
+    "full": 0.0024937655860349127,
+    "T_v2": 0.032418952618453865
+  },
+  "rule": "intersection-union; inclusive upper add-one p<.05 in EVERY required arm; T_v2 non-binding and source-sensitive",
+  "descriptive_table": [
+    {
+      "arm": "A",
+      "law": "m8",
+      "n": 128,
+      "central95": [
+        154,
+        339
+      ],
+      "contains": false
+    },
+    {
+      "arm": "A",
+      "law": "m16",
+      "n": 128,
+      "central95": [
+        55,
+        174
+      ],
+      "contains": true
+    },
+    {
+      "arm": "A",
+      "law": "m32",
+      "n": 128,
+      "central95": [
+        16,
+        85
+      ],
+      "contains": true
+    },
+    {
+      "arm": "D",
+      "law": "m8",
+      "n": 128,
+      "central95": [
+        84,
+        231
+      ],
+      "contains": false
+    },
+    {
+      "arm": "D",
+      "law": "m16",
+      "n": 128,
+      "central95": [
+        32,
+        123
+      ],
+      "contains": true
+    },
+    {
+      "arm": "D",
+      "law": "m32",
+      "n": 128,
+      "central95": [
+        8,
+        62
+      ],
+      "contains": false
+    },
+    {
+      "arm": "E",
+      "law": "m8",
+      "n": 128,
+      "central95": [
+        403,
+        591
+      ],
+      "contains": false
+    },
+    {
+      "arm": "E",
+      "law": "m16",
+      "n": 128,
+      "central95": [
+        180,
+        343
+      ],
+      "contains": false
+    },
+    {
+      "arm": "E",
+      "law": "m32",
+      "n": 128,
+      "central95": [
+        60,
+        144
+      ],
+      "contains": true
+    }
+  ],
+  "source_conditional_containing_cells": [
+    "A_m16",
+    "A_m32",
+    "D_m16",
+    "E_m32"
+  ],
+  "not_an_m_bracket": true
+}
