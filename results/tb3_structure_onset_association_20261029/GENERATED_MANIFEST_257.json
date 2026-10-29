@@ -1,0 +1,57 @@
+{
+  "created_utc": "2026-10-29T20:32:40.727695+00:00",
+  "files": [
+    {
+      "path": "results/tb3_structure_onset_association_20261029/generated/aggregate.json",
+      "bytes": 12574,
+      "sha256": "5c8021e44ed2aa4db3dd02531ca569b84112946eb5c80186af53a176239ec0cc"
+    },
+    {
+      "path": "results/tb3_structure_onset_association_20261029/generated/census.jsonl",
+      "bytes": 89098,
+      "sha256": "5e5f13ca009f275dfd48d506075d3d04c4b20c2531e4d739a96f730c954807a7"
+    },
+    {
+      "path": "results/tb3_structure_onset_association_20261029/generated/clean/aggregate.json",
+      "bytes": 12574,
+      "sha256": "5c8021e44ed2aa4db3dd02531ca569b84112946eb5c80186af53a176239ec0cc"
+    },
+    {
+      "path": "results/tb3_structure_onset_association_20261029/generated/clean/census.jsonl",
+      "bytes": 89098,
+      "sha256": "5e5f13ca009f275dfd48d506075d3d04c4b20c2531e4d739a96f730c954807a7"
+    },
+    {
+      "path": "results/tb3_structure_onset_association_20261029/generated/power.log",
+      "bytes": 2818,
+      "sha256": "42763aeff55ae5279dc8f9c7baee27cdf0c0f132b463190aebe9964940bfac7c"
+    },
+    {
+      "path": "results/tb3_structure_onset_association_20261029/generated/reproduction/aggregate.json",
+      "bytes": 12574,
+      "sha256": "5c8021e44ed2aa4db3dd02531ca569b84112946eb5c80186af53a176239ec0cc"
+    },
+    {
+      "path": "results/tb3_structure_onset_association_20261029/generated/reproduction/census.jsonl",
+      "bytes": 89098,
+      "sha256": "5e5f13ca009f275dfd48d506075d3d04c4b20c2531e4d739a96f730c954807a7"
+    },
+    {
+      "path": "results/tb3_structure_onset_association_20261029/generated/route.jsonl",
+      "bytes": 80786,
+      "sha256": "285beafbb7e7510bcca00f8de9fafc577a2d9fd46f5da9c77fe97eb074d8de25"
+    },
+    {
+      "path": "results/tb3_structure_onset_association_20261029/generated/route_result.json",
+      "bytes": 10729,
+      "sha256": "a536332466946a43372c1aaa8bda03d66ee479fdf32308efc5382c251a48624a"
+    }
+  ],
+  "commands": {
+    "rebuild_census_and_aggregate_without_overwriting_receipts": "PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 /Users/vycdev/eyeloop/venv/bin/python results/tb3_structure_onset_association_20261029/reproduce_257.py",
+    "recheck_exact_distribution": "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python results/tb3_structure_onset_association_20261029/exact_tests_257.py",
+    "rerun_power_in_isolated_copy": "mkdir -p results/tb3_structure_onset_association_20261029/generated/power_replay && cp results/tb3_structure_onset_association_20261029/{power_257.py,exact_tests_257.py} results/tb3_structure_onset_association_20261029/generated/power_replay/ && PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 /Users/vycdev/eyeloop/venv/bin/python results/tb3_structure_onset_association_20261029/generated/power_replay/power_257.py",
+    "production_fault_fixture": "PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 /Users/vycdev/eyeloop/venv/bin/python results/tb3_structure_onset_association_20261029/preparation_257.py"
+  },
+  "caution": "The fault-fixture command overwrites PREPARATION_257.json and route files, and therefore must be run only in a copy if the recorded freeze is to be preserved. Power replay time metadata and log bytes can differ; seeded scientific outcomes should match. The original lane-8 sealed inputs must remain at their recorded absolute paths. The census regeneration leaves original receipts unchanged."
+}

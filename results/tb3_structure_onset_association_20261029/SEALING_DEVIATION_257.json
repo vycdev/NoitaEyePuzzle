@@ -1,0 +1,5 @@
+{
+  "status": "SEALING_ORDER_DEVIATION",
+  "description": "All 256 individual exported census rows were closed and SHA-256 sealed before aggregate calculation and interpretation. The aggregate JSON was closed and independently reproduced byte-for-byte, but no separate aggregate hash was recorded until after its table was inspected. The aggregate values and their exact tests were not changed; the sealed row data and frozen analysis determine them. This does not meet the requested requirement to seal full outputs before interpreting tables, and the later aggregate hash is not represented as an earlier seal.",
+  "preserved": true
+}
