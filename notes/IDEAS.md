@@ -1,8 +1,36 @@
-On October 29, 2026, we tested whether fully scrambled artificial messages could match the Eye messages after their shared beginnings ended.
-None of four hundred full-scrambling references in any of five text-source conditions reached the Eye count of sixty-six, and the result survived removing the strongest message pair.
-The two-voice model passed the initial comparison but lost that result when the strongest pair was removed under the most similar text source.
-All 3,952 artificial packets decoded correctly with their supplied keys, and no readable Eye text appeared.
-The next task is to derive a mathematical bound on these matching counts while accounting for the dependence between message pairs.
+On October 29, 2026, we independently rebuilt the count of matches between Eye messages after their shared beginnings end.
+The new artificial references confirmed the earlier full-scrambling result under both tested text sources, and every planned sensitivity check passed.
+A reversed update rule produced repeated neighbouring symbols and failed the required model condition.
+No readable Eye text appeared, and we also incorporated a parallel study of when simpler encoders return to matching states.
+The next task is to check the chance-return assumption by testing every key in small artificial examples.
+
+## Independent post-divergence red-team — October 29, 2026
+
+Owner/orchestrator Tier 1, step 91/lane 1. [Report](S2_REDTEAM_20261029.md); [frozen protocol](../results/s2_redteam_20261029/PROTOCOL.json). Fresh independent implementation; one deterministic Eye recount, no key fit or readable Eye plaintext. No cipher SIGNAL, Tier 2 promotion or recovery-gate credit.
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier 1 / S2RT-recount | Independent base-five/c1 parsing reproduces the published return definition. | Sole raw read; historical25, primary32, drop-pair and frozen variants; compare every pair row. | NOTHING / PASS: 56/900, 66/1152, 48/1120; all36 S2 rows exact. | All-nine and totals historically known; cached schema fix before scores, no reread or new holdout. [Recount](../results/s2_redteam_20261029/EYE_RECOUNT.json). |
+| 2026-10-29 / Tier 1 / S2RT-encoders | Fresh physical implementations roundtrip and preserve opening geometry; right reader rule forbids doubles. | 16 hand transcripts, 16 full cases x3laws; every production key independently decoded. | NOTHING / V1/P valid; literal V2 INVALID: frozen legal counterexample gives00→1,1; all800 V2 references contain doubles (4984 B/4909 E). | Left fixed actions do not inherit right reader condition; diagnostic numbers retained without repair/filtering. Valid no-double V2 secondary blocked by specification. |
+| 2026-10-29 / Tier 1 / S2RT-gate | Independent full priors have upper95≤40 and m16 positive control has≥80% power in E. | 64/law/arm B,E; first64 retained once; rank61 threshold. | UNCLEAR / binding PASS: V1 B24/E26; P E64/64 above26. V2 numerical B21/E30, model invalid. | Empirical plug-in power; finite P and full have separate key priors. [Gate](../results/s2_redteam_20261029/GATE.json). |
+| 2026-10-29 / Tier 1 / S2RT-primary | Independent full-XGAK references fail to reproduce Eye66 in both source arms. | 400 V1/arm B,E, 200 EN/200 FI, all9books; inclusive upper ranks. | UNCLEAR / frozen-prior REJECT: B median13/upper95=28/max46; E12/27/47; ge0/400, p1/401=.00249377 both. | Conditional sampled key/source priors; no universal full-action impossibility or finite swap cap. Literal V2 diagnostics B13/26/44,E13/29/48,p1/401 each; invalid no-double secondary. [Ranks](../results/s2_redteam_20261029/RANKS.json). |
+| 2026-10-29 / Tier 1 / S2RT-old-comparison | Independent V1 distribution agrees with step90. | Old scalar files authenticated by committed manifest; no old encoder call; median difference/two-sided KS. | NOTHING / no clear mismatch: BΔmedian+1,D=.080,p=.154613; EΔ0,D=.065,p=.367086. | No result below predeclared .005 mismatch threshold; non-rejection does not prove code identity; discrete KS conservative. |
+| 2026-10-29 / Tier 1 / S2RT-bound | Chance returns admit a dependence-aware supporting bound. | Exact binomial benchmark, linearity+Markov proof, whole-packet zero-hit bound. | UNCLEAR / binomial1.6394e-24; arbitrary-dependence chance bound≤.210296; per-arm95% tail upper≤.00746136 from0/400. | Markov assumes each marginal≤1/83, unproved for reused full actions; unconditional analytic ceiling1. Same-sample packet bound is not independent evidence. [Proof](../results/s2_redteam_20261029/ANALYTIC_BOUND.md). |
+| 2026-10-29 / Tier 1 / S2RT-robustness | Rejection survives every frozen tree/pair removal and16/48window. | Four internal-tree removals, three largest pair removals (tie rule), two windows; every V1 reference. | UNCLEAR / all9 rows pass both arms; maxp3/401=.00748130 in E/window16; no fragile row. | Remove all incident pairs; E1/W1 duplicate reported once; no added variants or fresh structure claim. [Rows](../results/s2_redteam_20261029/ROBUSTNESS.json). |
+| 2026-10-29 / Tier 1 / S2RT-validation | Independent scoring, keys and source generation are reproducible. | Every production roundtrip/geometry; vector score check; two64-packet byte replays. | NOTHING / 1728packets/1774656chars; V1/P0doubles; all-source pairing/unique keys/all9books;3334222bytes exact replay. | V2 doubles explicitly retained; no Eye decryption or recovery credit. [Validation](../results/s2_redteam_20261029/VALIDATION.json). |
+
+## Route-lock follow-up — folded step 89, October 29, 2026
+
+S01/S02 preserve a proved conditional phase-conjugacy law, but it explains only 39/588 and 131/1,034 complete detected passages; the default b failure replicates at pooled 6/384 and 3/384 under the frozen rule. Neither fixed copy dose moves b at the binding threshold, so both fresh dose-card arms stop as “dose too weak to tell”; no readable Eye plaintext, fitted key or new Eye statistic appears.
+
+| Tier | Scope | Result | Evidence / limit |
+| --- | --- | --- | --- |
+| 1 | Step 89 route-lock synchronization, supplied-key synthetic 32 per encoder | Informative mechanism failure: strict whole-passage law 6.63% S01/12.67% S02; medians 5/1 shared characters among synchronized runs; no universal finite state-convergence length | 588/1034 partial bijections; law-group maps commute, all 2602/6901 noncommuting failures involve a noncyclic map; timed triangles positional. No cipher SIGNAL. |
+| 1 | Step 89 fresh default 256 each + step 87 main 128 each | Both fail only b; all six structure items pass; joint 26/256 and 119/256 | Pooled b 6/384=1.5625% (95% CP 0.5755–3.3697%) and 3/384=.78125% (.1614–2.2661%); frozen point-fraction replication, not universal exclusion. |
+| 1 | Step 89 fixed D1/D2 source-dose pilot 64 per control/arm | Binding lever fails all four comparisons, minimum one-sided MW p=.117197 | D1=.6→1.2 optional membership (saturates 1); D2 one length 25–30/lag 28–35 in-body repeat/body. All fresh 128 dose cards SKIPPED, no arm selected or retuned. |
+
+Report: notes/ROUTE_LOCK_FOLLOWUP_20261029.md. Receipts: results/route_lock_followup_20261029/. Synthetic-only; no recovery-gate credit, Eye fitting/statistics, or Tier 2 promotion. NEXT: Decompose noncyclic detected passages into copied cores, exclusion boundaries and incidental matches on fresh synthetic packets with matched controls.
+
 
 ## Full-only post-divergence return test — October 29, 2026
 

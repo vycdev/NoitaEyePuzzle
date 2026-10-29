@@ -1,0 +1,179 @@
+{
+  "packets": 1728,
+  "characters": 1774656,
+  "cells": {
+    "V1_B": {
+      "n": 400,
+      "languages": {
+        "en": 200,
+        "fi": 200
+      },
+      "books": [
+        1342,
+        1400,
+        5186,
+        7000,
+        11940,
+        13691,
+        13920,
+        36190,
+        45046
+      ],
+      "unique_keys": 400,
+      "adjacent_doubles": 0,
+      "packets_with_doubles": 0,
+      "all_roundtrip": true,
+      "all_exact_36_pair_geometry": true
+    },
+    "V1_E": {
+      "n": 400,
+      "languages": {
+        "en": 200,
+        "fi": 200
+      },
+      "books": [
+        1342,
+        1400,
+        5186,
+        7000,
+        11940,
+        13691,
+        13920,
+        36190,
+        45046
+      ],
+      "unique_keys": 400,
+      "adjacent_doubles": 0,
+      "packets_with_doubles": 0,
+      "all_roundtrip": true,
+      "all_exact_36_pair_geometry": true
+    },
+    "V2_B": {
+      "n": 400,
+      "languages": {
+        "en": 200,
+        "fi": 200
+      },
+      "books": [
+        1342,
+        1400,
+        5186,
+        7000,
+        11940,
+        13691,
+        13920,
+        36190,
+        45046
+      ],
+      "unique_keys": 400,
+      "adjacent_doubles": 4984,
+      "packets_with_doubles": 400,
+      "all_roundtrip": true,
+      "all_exact_36_pair_geometry": true
+    },
+    "V2_E": {
+      "n": 400,
+      "languages": {
+        "en": 200,
+        "fi": 200
+      },
+      "books": [
+        1342,
+        1400,
+        5186,
+        7000,
+        11940,
+        13691,
+        13920,
+        36190,
+        45046
+      ],
+      "unique_keys": 400,
+      "adjacent_doubles": 4909,
+      "packets_with_doubles": 400,
+      "all_roundtrip": true,
+      "all_exact_36_pair_geometry": true
+    },
+    "P_B": {
+      "n": 64,
+      "languages": {
+        "en": 32,
+        "fi": 32
+      },
+      "books": [
+        1342,
+        1400,
+        5186,
+        7000,
+        11940,
+        13691,
+        13920,
+        36190,
+        45046
+      ],
+      "unique_keys": 64,
+      "adjacent_doubles": 0,
+      "packets_with_doubles": 0,
+      "all_roundtrip": true,
+      "all_exact_36_pair_geometry": true
+    },
+    "P_E": {
+      "n": 64,
+      "languages": {
+        "en": 32,
+        "fi": 32
+      },
+      "books": [
+        1342,
+        1400,
+        5186,
+        7000,
+        11940,
+        13691,
+        13920,
+        36190,
+        45046
+      ],
+      "unique_keys": 64,
+      "adjacent_doubles": 0,
+      "packets_with_doubles": 0,
+      "all_roundtrip": true,
+      "all_exact_36_pair_geometry": true
+    }
+  },
+  "source_pairing": true,
+  "unique_keys_across_all_cells": true,
+  "all_source_pins_exact": true,
+  "small_hand_packets": 16,
+  "full_size_control_packets": 48,
+  "independent_numpy_score_audits": "every production packet at32;48 full controls and saved sole-read Eye at16/32/48",
+  "raw_eye_reads": 1,
+  "all_36_eye_rows_exact": true,
+  "seed_replays": [
+    {
+      "path": "results/s2_redteam_20261029/generated/pilot_V1_B.jsonl",
+      "replay": "results/s2_redteam_20261029/generated/replay_pilot_V1_B.jsonl",
+      "bytes": 1681431,
+      "sha256": "fd8cc4da3e3e9e6b0d41e8a1ee6bac88713ae9a613e964262827ac67c39cf18e",
+      "exact": true
+    },
+    {
+      "path": "results/s2_redteam_20261029/generated/pilot_V2_E.jsonl",
+      "replay": "results/s2_redteam_20261029/generated/replay_pilot_V2_E.jsonl",
+      "bytes": 1652791,
+      "sha256": "52e8c0ba0ba161d785c4338a503a028fdf8fab196da9a96cc56e13e061b38463",
+      "exact": true
+    }
+  ],
+  "all_robustness_ranks_recounted": true,
+  "V2_specification_block": "Universal doubles-free constraint incompatible with literal left law and fixed full random keys;counterexample frozen before scores. All V2 outputs retained; numerical secondary invalid for doubles-free model.",
+  "parser_fix": "After sole raw read, parsed cached trigram objects through digits field;before any score. No raw reread or definition change.",
+  "dependencies": {
+    "python": "3.12.15",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  },
+  "workers": 1,
+  "helper_processes": 0,
+  "protocol_unchanged": true
+}

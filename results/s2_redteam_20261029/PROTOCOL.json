@@ -1,0 +1,227 @@
+{
+  "task": "step91 lane1 independent red-team of post-divergence returns",
+  "start_utc": "2026-10-29T10:44:49+00:00",
+  "frozen_utc": "2026-10-29T10:48:22.581746+00:00",
+  "cap_awake_seconds": 10800,
+  "worker_limit": 2,
+  "independence": "Fresh Python implementation; no import, copy, call or reading of step82/83/86/88/90 scripts or encoders. Written notes/BOUND/PROTOCOL only. Committed step90 EYE_S2/REFERENCES/RANKS used for comparisons only.",
+  "framing": {
+    "names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ],
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "pair_prefixes": [
+      24,
+      24,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      24,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      9,
+      9,
+      9,
+      5,
+      5,
+      5,
+      20,
+      20,
+      20
+    ],
+    "reset": "Common fresh deck before c1 each message; all body events ordinary inputs; total1027"
+  },
+  "S2": "Parse base-five trigrams in fixed east1,west1,east2,west2,east3,west3,east4,west4,east5 order. Remove first trigram c0, retain c1 bodies. For each i<j, d is first unequal body index. Eligible iff 0<d<min lengths. Count every equality at indices d+1 through min(d+w,min lengths-1), inclusive, w=32. No mismatch equality counted; prefix-only pairs excluded. Sum counts and actual opportunities, no normalization.",
+  "historical25": "All36 pairs with a mismatch, including empty prefixes; indices [d,min(d+25,min lengths)). Must equal56/900. S2 must equal66/1152, dropping pair0,1 must equal48/1120. Compare every step90 S2 per-pair field and historical row; any discrepancy STOP later research.",
+  "Eye_access": "Exactly one raw file read, after freeze. Cache bodies ignored. Compute all frozen variants in that read; never fit or search plaintext/key. All9 and66 historically known, no heldout claim.",
+  "composition": "Functions map indices to labels; (f o g)[p]=f[g[p]]. D is a permutation, reset per body. Emit D[r_b] BEFORE update.",
+  "V1": "Full-XGAK reparameterized: Dnext=D o S o T_b. Initial D uniform. S uniform83-cycle. R ordered distinct uniformly sampled nonzero sites. Independently sample U_b uniformly among permutations with U_b(0)=r_b, and set T_b=S^-1 o U_b. Thus T_b uniform conditional on S(T_b(0))=r_b, the reader constraint; no unconditioned-uniform/no-double claim. Equivalent to historical update-first-slot0 full law by D=E o U_previous. First emit uses initial pre-read D; random D absorbs first action. Distinct r_b and shared reset preserve opening tree.",
+  "reader_rule": "Universal right-update no-double rule: r_b is absent from S(T_b(R)) for every emitted letter b. Next output reads one of those images, so cannot equal D[r_b]. V1 ensures this because0 is outside R and S(T_b(0))=r_b. Finite P enforces it by rejecting an entire letter product, never by filtering ciphertext packets.",
+  "V2": "Literal left-composition variant Dnext=T_b o D o S, same sampled keys as V1 with independent key RNG. This is invertible and injective, but the right-update reader constraint does NOT universally prevent doubles. Pre-outcome counterexample: n5,R=[1,3],S=+1,T0=swap(1,2),T1=swap(0,2),D=identity. Both right constraints and S(T_b(0))=r_b hold, yet V2 encodes00 as1,1. No legal silent repair preserves all requested equations. Because V2 never blocks, run requested unfiltered V2 diagnostic pilots/references, report doubles and gate numbers, but secondary no-double-family verdict INVALID if any doubles. V1/P remain binding and must have zero doubles. This is a disclosed specification incompatibility before any scores, not an outcome-driven amendment.",
+  "P": "Dnext=D o S o T_b, emit D[r_b]. S uniform83-cycle; R uniform independent set size A on cycle then uniformly assigned to letters. Draw16 independent transpositions per letter (distinct endpoints each; overlap/cancellation allowed), reject complete T_b until r_b absent from S(T_b(R)); max10000 draws then STOP. Initial D uniform. Positive control only, not identical key prior to full.",
+  "sources": {
+    "books": [
+      {
+        "language": "en",
+        "book": 1400,
+        "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+        "bytes": 1058204,
+        "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+      },
+      {
+        "language": "en",
+        "book": 1342,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+        "bytes": 772386,
+        "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+      },
+      {
+        "language": "en",
+        "book": 5186,
+        "path": "data/reference_texts/kalevala_english_pg5186.txt",
+        "bytes": 870311,
+        "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+      },
+      {
+        "language": "fi",
+        "book": 11940,
+        "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+        "bytes": 691477,
+        "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+      },
+      {
+        "language": "fi",
+        "book": 13691,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+        "bytes": 878149,
+        "sha256": "0183ad86ab8b1c45547c3faff7b73892886b57d5f19613ff530803bb068c6bdf"
+      },
+      {
+        "language": "fi",
+        "book": 13920,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+        "bytes": 937043,
+        "sha256": "8c9bf20b2c61f6928b98273422e93bd3e3f7363ad7e0d76e867feb61195c8888"
+      },
+      {
+        "language": "fi",
+        "book": 36190,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt",
+        "bytes": 598274,
+        "sha256": "868485857fa444782287c0f5aa1de826f8f35cc4e007d6c3e3ff8eca51aaa3a9"
+      },
+      {
+        "language": "fi",
+        "book": 7000,
+        "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+        "bytes": 658382,
+        "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+      },
+      {
+        "language": "fi",
+        "book": 45046,
+        "path": "data/raw/gutenberg_45046_finnish.txt",
+        "bytes": 539923,
+        "sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2"
+      }
+    ],
+    "normalization": "Decode UTF8, strip between first Gutenberg START line end and last END line start where present, uppercase, replace characters outside ABCDEFGHIJKLMNOPQRSTUVWXYZ plus SPACE (EN), or ABCDEFGHIJKLMNOPQRSTUVWXYZÅÄÖ plus SPACE (FI), with SPACE; collapse whitespace; trim. Use uniform contiguous base window max136, no motif copies.",
+    "B": "Nine copies of the same natural base, independently substitute each body/position with probability.12 to uniform DIFFERENT letter. Then enforce full opening tree chronologically: at time t group messages by required prefix>t (same child); if multiple children at a parent split, assign distinct fork symbols by retaining first child base symbol and replacing sibling collisions uniformly among unused letters. At nonfork shared nodes use common base symbol. Once singleton, retain independent substitutions except mandatory later global fork positions. No copied motifs.",
+    "E": "Same natural base across all bodies; enforce exact opening tree using only required distinct fork labels. At any split assign common base to first child and distinct uniform others. Outside global fork coordinates every body remains identical. No substitutions/copies/filtering.",
+    "tree_generation": "At each t through24 partition messages by equivalence PREFIX[i,j]>t. Parent classes are previous partitions; each parent with>=2children is fork. Set child shared prefix values from base, choose sibling-distinct labels at fork; after singleton no constraints. Exact36 plaintext/ciphertext prefix audit."
+  },
+  "namespace": {
+    "base": 91000000,
+    "B": 91000000,
+    "E": 91010000,
+    "validation": 91900000,
+    "allocation": "For each arm packet k0..399, language=k%2 (EN0/FI1); book index in language=(k//2)%3 or%6, all9books. trial=armbase+k. Source random.Random(trial*1009+1), V1 key seed=trial*1009+101,V2=+202,P=+303. Validation trial91900000+k. No replacement/reseeding; first64 per law/arm count once."
+  },
+  "checks": "Before pilot16 small n7/A2/length8..12 hand-auditable packets, cycling V1,V2,P with identity and chosen permutations; full transcripts and independent card-position decode. Also16 full-size source/key controls all3laws. Every actual plant supplied-key roundtrip and exact geometry; V1/P zero doubles mandatory; V2 doubles recorded invalid rather than hidden.",
+  "pilot": {
+    "n_per_law_arm": 64,
+    "laws": [
+      "V1",
+      "V2",
+      "P"
+    ],
+    "arms": [
+      "B",
+      "E"
+    ],
+    "gate": "V1 inverseECDF upper95 rankceil(.95*64)=61 <=40 in BOTH arms; P E strictly above V1 E upper95 in >=52/64 (>=80%). If fail STOP. V2 never blocks. Report V2 upper95/descriptive gate<=40 separately."
+  },
+  "references": {
+    "n_per_law_arm": 400,
+    "laws": [
+      "V1",
+      "V2"
+    ],
+    "arms": [
+      "B",
+      "E"
+    ],
+    "languages": "200EN200FI, all9books,distinct keys. Pilot included once; P stops64."
+  },
+  "decision": "Inclusive add-one p=(1+count reference>=Eye)/(n+1), primary passes iff V1 p<.05 in BOTH B,E. V2 same numerical secondary plus model-validity flag; invalid V2 cannot reject a no-double family. Conditional sampled priors only, not universal exclusion, recovery or cipher SIGNAL.",
+  "step90_comparison": "Compare V1 B/E all400 S2 to committed full B/E; median difference and scipy two-sided KS statistic/p exact. Clear distribution mismatch predeclared p<.01/2=.005 in either arm; report unresolved implementation/prior discrepancy, do not tune or adjudicate.",
+  "robustness": {
+    "tree_removals": {
+      "drop_E1_W1_E2": [
+        0,
+        1,
+        2
+      ],
+      "drop_W2_E3_W3_E4_W4_E5": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "drop_E3_E4_W4_E5": [
+        4,
+        6,
+        7,
+        8
+      ],
+      "drop_E4_W4_E5": [
+        6,
+        7,
+        8
+      ]
+    },
+    "meaning": "Remove all incident pairs for removed messages; leave remaining original pairs and first mismatches unchanged. Internal opening-tree nodes only; no singleton deletion.",
+    "pair_removals": "Drop each of the3largest Eye32 per-pair counts individually, ties lexicographic(i,j), same named pairs removed in EVERY reference. Include requested drop_E1W1 separately (may duplicate largest).",
+    "windows": [
+      16,
+      48
+    ],
+    "rank_rule": "All800 V1 refs and Eye; same two-arm p<.05; if any row fails call primary verdict FRAGILE; report every row with opportunities, not just failures. No additional variants."
+  },
+  "analytic": {
+    "cap_seconds": 1800,
+    "plan": "Compute binomial.sf(65,1152,1/83) as independent chance benchmark. Prove Markov tail bound M/(83*66) allowing arbitrary dependence PROVIDED each chance marginal<=1/83, explicitly not a proved V1 marginal theorem. Without that assumption only trivial bound1 is guaranteed. Give exact per-arm95% Clopper-Pearson upper bound for iid packet tail rate using400 V1 scores; no within-packet independence, same-data support only. Check empirical tails satisfy chance-Markov ceiling and report means."
+  },
+  "missing": "Any missing reference retained as+infinity for quantiles/ranks. Missing Eye cannot reject. No output repair or filtering.",
+  "stage_order": "0freeze,1Eye recount and all variants,2independent controls+pilots+gate,3references+ranks+KS,4analytic<=1800s,5frozen robustness ranks,6fetch/foldledger/map/tests/artifactbudget/commit/push. Clock before/after every stage. No new stages after hard cap.",
+  "outputs": "Compact requested JSON/MD plus ignored full packets and SHA256/size manifest. Owned script s2_redteam_20261029.py, own results/note; lane1 shared ledger/map/pending folding. AGENTS unchanged. All temp/cache repository-local; max2workers and numerical pools1; no private fixture/scratch searches/other-process intervention/setting changes/external posts."
+}

@@ -1,0 +1,92 @@
+{
+  "cells": {
+    "V1_B": {
+      "n": 400,
+      "median": 13,
+      "upper95": 28,
+      "maximum": 46,
+      "ge66": 0,
+      "p": 0.0024937655860349127
+    },
+    "V1_E": {
+      "n": 400,
+      "median": 12,
+      "upper95": 27,
+      "maximum": 47,
+      "ge66": 0,
+      "p": 0.0024937655860349127
+    },
+    "V2_B": {
+      "n": 400,
+      "median": 13,
+      "upper95": 26,
+      "maximum": 44,
+      "ge66": 0,
+      "p": 0.0024937655860349127
+    },
+    "V2_E": {
+      "n": 400,
+      "median": 13,
+      "upper95": 29,
+      "maximum": 48,
+      "ge66": 0,
+      "p": 0.0024937655860349127
+    }
+  },
+  "primary": true,
+  "V2_numerical_secondary": true,
+  "V2_no_double_valid": false,
+  "step90_comparison": {
+    "B": {
+      "step90": {
+        "n": 400,
+        "median": 12,
+        "upper95": 26,
+        "maximum": 46,
+        "ge66": 0,
+        "p": 0.0024937655860349127
+      },
+      "median_difference": 1,
+      "KS_D": 0.08000000000000002,
+      "KS_p": 0.15461291961180293,
+      "clear_mismatch": false
+    },
+    "E": {
+      "step90": {
+        "n": 400,
+        "median": 12,
+        "upper95": 26,
+        "maximum": 41,
+        "ge66": 0,
+        "p": 0.0024937655860349127
+      },
+      "median_difference": 0,
+      "KS_D": 0.06499999999999995,
+      "KS_p": 0.3670864569817871,
+      "clear_mismatch": false
+    }
+  },
+  "step90_scalar_file_pins": [
+    {
+      "path": "results/s2_full_rejection_20261029/generated/reference_full_first64_B_packets.jsonl",
+      "bytes": 530473,
+      "sha256": "f11a9c281422ee226ad2769d401997bda727d3631894fcd1615bf6b742023465"
+    },
+    {
+      "path": "results/s2_full_rejection_20261029/generated/reference_full_rest336_B_packets.jsonl",
+      "bytes": 2783650,
+      "sha256": "9b77c8e8a6292e44d9bbf9243de84cdc296d1b109a93daa612e3763e7b7104aa"
+    },
+    {
+      "path": "results/s2_full_rejection_20261029/generated/reference_full_first64_E_packets.jsonl",
+      "bytes": 530344,
+      "sha256": "43673f223270172124ff5314c395681733b4fe915ff90a901317719bae66fee7"
+    },
+    {
+      "path": "results/s2_full_rejection_20261029/generated/reference_full_rest336_E_packets.jsonl",
+      "bytes": 2783152,
+      "sha256": "3cd33db0dc841b1a7464a2d36c11b725c1466358eecc94bf6d208a24b31ae9c7"
+    }
+  ],
+  "clear_step90_mismatch": false
+}
