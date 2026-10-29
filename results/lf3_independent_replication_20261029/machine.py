@@ -1,7 +1,7 @@
 """Independent positional LF3 machine and inverse-location cross-check."""
 from itertools import product, permutations
 
-def machine(deck, read, actions, values, decode=False, guard=True):
+def machine(deck, read, actions, values, decode=False, guard=True, mode="LF3"):
     deck=list(deck); history=[0,0]; previous=None; out=[]; activations=0
     amax=len(read)
     for value in values:
@@ -10,16 +10,16 @@ def machine(deck, read, actions, values, decode=False, guard=True):
             bank[bank.index(previous)]=deck[next(p for p in range(len(deck)) if p not in read)]
             activations+=1
         if decode:
-            j=bank.index(value); a=(sum(history)-j)%amax; c=value
+            j=bank.index(value); a=(sum(history)-j)%amax if mode=="LF3" else j; c=value
         else:
-            a=value; c=bank[(sum(history)-a)%amax]
+            a=value; c=bank[(sum(history)-a)%amax if mode=="LF3" else a]
         out.append(a if decode else c)
         previous=c
         deck=[deck[p] for p in actions[a]]
         history=[history[1],a]
     return out,activations
 
-def location(deck,read,actions,values,decode=False,guard=True):
+def location(deck,read,actions,values,decode=False,guard=True,mode="LF3"):
     pos=[0]*len(deck)
     for i,v in enumerate(deck): pos[v]=i
     h0=h1=0; prev=None; out=[]; count=0; A=len(read)
@@ -29,9 +29,9 @@ def location(deck,read,actions,values,decode=False,guard=True):
         if guard and prev is not None and pos[prev] in positions:
             positions[positions.index(pos[prev])]=spare; count+=1
         if decode:
-            site=pos[v]; j=positions.index(site); a=(h0+h1-j)%A; c=v
+            site=pos[v]; j=positions.index(site); a=(h0+h1-j)%A if mode=="LF3" else j; c=v
         else:
-            a=v; site=positions[(h0+h1-a)%A]; c=pos.index(site)
+            a=v; site=positions[(h0+h1-a)%A if mode=="LF3" else a]; c=pos.index(site)
         out.append(a if decode else c); prev=c
         inverse=[0]*len(pos)
         for dst,src in enumerate(actions[a]): inverse[src]=dst

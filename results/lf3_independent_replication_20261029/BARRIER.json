@@ -1,0 +1,102 @@
+{
+  "fixture_trial": 334000002,
+  "records": 6,
+  "detector_spans_brute": 40,
+  "return_fixtures": {
+    "lag_boundaries": [
+      1,
+      8,
+      32,
+      64
+    ],
+    "missing_denominator": true,
+    "mixed_histogram_keys": [
+      2,
+      13,
+      17
+    ],
+    "clipped_and_full_suffix": true,
+    "template_fixture": true,
+    "exact_tie": true
+  },
+  "machine_fixtures": {
+    "cases": 30480,
+    "guard_activations": 27840,
+    "guard_off_cases": 15240,
+    "guard_witness": {
+      "deck": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "word": [
+        1,
+        0,
+        0
+      ],
+      "output": [
+        2,
+        1,
+        0
+      ],
+      "activations": 1
+    },
+    "alphabet_sizes": [
+      27,
+      30
+    ],
+    "noncommuting": true
+  },
+  "full_nine_histogram": {
+    "2": 1,
+    "13": 1,
+    "17": 1
+  },
+  "finite_undefined_infinite_ratios": true,
+  "graph_no_opportunity_and_unknown": true,
+  "mutations_rejected": {
+    "missing": true,
+    "duplicate": true,
+    "key": true,
+    "seed": true,
+    "lag_shift": true,
+    "count_changed": true,
+    "history": true,
+    "guard_off": true,
+    "wrong_update": true,
+    "wrong_order": true,
+    "protected": true
+  },
+  "report_scenarios": {
+    "success": "REPLICATES",
+    "failure": "DOES_NOT_REPLICATE",
+    "undefined": "DOES_NOT_REPLICATE",
+    "capped": "CAPPED"
+  },
+  "late_shift": {
+    "early_E8": [
+      8,
+      8
+    ],
+    "late_E8": [
+      0,
+      8
+    ],
+    "scope": "counting sensitivity only, not physical LF3 power"
+  },
+  "regeneration_bytes_equal": true,
+  "reconstructed_report_equal": true,
+  "actual_fixture_verdict": "DOES_NOT_REPLICATE",
+  "seconds": 46.7576805409044,
+  "seal": {
+    "records": 6,
+    "closed": {
+      "path": "results/lf3_independent_replication_20261029/generated/barrier6_closed.jsonl",
+      "bytes": 162135,
+      "sha256": "1982a2fb05c1a6b80e4f93924af7eb7165e25c73b69650c26472dab79315f2d9"
+    },
+    "inference_started": false
+  }
+}
