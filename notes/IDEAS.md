@@ -1,8 +1,21 @@
-On October 29, 2026, we compared two ways of repeating phrases in artificial messages.
-Shorter phrases fixed the packing problem and ten combinations of repetition style and cipher mechanism reached the planned range.
-Phrase structure changed the number of closed connections much more than the cipher mechanism did, although their effects on the other ratio were similar.
-Two combinations remained compatible with the published fingerprint, but every combination missed its four different shifts in one message pair and no readable Eye text appeared.
-The next task is to test phrases shared by smaller groups of messages using fresh artificial examples.
+On October 29, 2026, we tested whether matching ciphertext patterns identify repeated hidden text.
+Artificial examples gave 91.37% accuracy for direct matches and separated 95 of 96 held-out plant and shuffled cases.
+Under this assumption, the Eye passages link 363 positions into 111 groups and require two short repeats inside individual messages.
+The same-message implications were less reliable in artificial examples, so the book census cannot by itself rule out prose.
+No readable Eye text appeared, and the next task is to test the reliability of whole repeated sections on fresh artificial examples.
+
+## Repeat map — October 29, 2026
+
+Owner/orchestrator Tier1; no fitted Eye key/text, readable output, recovery credit or Tier2. Published window-table exposure before freeze is recorded. [Report](REPEAT_MAP_20261029.md).
+
+| Date / tier / ID | Hypothesis | Test | Result | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier 1 / RM-pilot | Detected passages reliably imply plaintext equality. | 96 plants;96 shuffled-order nulls;200 packing plans. | UNCLEAR / gates PASS:91.371% direct, 85.57% closure;95/96 test classification;26/32 multi-copy offset success. | Same-body variant precision 73.13%; no recovery credit. |
+| 2026-10-29 / Tier 1 / RM-graph | The18 passages imply repeated text within bodies. | Position union-find; separate opening layer; independent BFS. | UNCLEAR / conditional:363 positions,111 classes,252 merges;W1 lag30/span25;E2 lag35/span25;no lag5. | Transitive isomorphs supply no independent evidence;29.07% free-copy budget. |
+| 2026-10-29 / Tier 1 / RM-self | Self-isomorphs add unsupported structure. | Frozen maximal self scan;8192 block nulls;ESS/Rhat recertification. | UNCLEAR:5 not-fully-linked windows,4 core extensions,1 wholly new; p=0.00012206;certification UNCERTIFIED. | New-core conservative descriptive p=0.00073233; no five-independent-discovery claim. |
+| 2026-10-29 / Tier 1 / RM-prose | The implied repeats are common in natural text. | Exact lag/span census in9 pinned books. | UNCLEAR / conditional: 19 total matching starts across18 book/repeat cells;6,114,921 positions. | Finite books, normalization and unreliable equality premise limit any prose inference. |
+
+NEXT: Measure whole-component and same-message repeat precision on fresh multi-copy synthetic plants before using inferred Eye repeats as plaintext constraints.
 
 ## Matched-dose ratios — October 29, 2026
 

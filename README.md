@@ -1,6 +1,6 @@
 # Noita Eye Messages
 
-**Unsolved; no readable Eye text or key recovered.** The [matched-dose ratio study](notes/MATCHED_DOSE_RATIOS_20261029.md) completes packing, calibration, power and 1,280 main fingerprints without caps. Global motifs give median closures per passage of 10.75–15.53; sparse pair phrases give 0.23–0.25, versus the published 3.83. The frozen joint lookup keeps 2/10 cells, both using global motifs, while every cell misses four offsets in one pair. Structure dominates closure-rank variation; relation-rank structure and mechanism effects are similar. Next: test a packing-feasible ladder of motifs shared by smaller groups, with synthetic four-offset controls.
+**Unsolved; no readable Eye text or key recovered.** The [repeat-map study](notes/REPEAT_MAP_20261029.md) passes its synthetic direct-equality and separation gates, then conditionally links 363 Eye positions into 111 groups. It implies 25-character repeats at W1 lag30 and E2 lag35, with a 29.07% copied-material budget. Same-body precision is only 73.13% in multi-copy controls, and four of five self windows extend already implied cores; these limits qualify the book census and null result. Next: test whole-component and same-message repeat reliability on fresh synthetic plants.
 
 ## Earlier October27 ring assignment study
 

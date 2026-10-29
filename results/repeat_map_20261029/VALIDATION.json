@@ -1,0 +1,42 @@
+{
+  "pass_rule": true,
+  "independent_BFS_synthetic_packets": 96,
+  "independent_null_graphs": 96,
+  "independent_eye_graph": true,
+  "independent_same_body_spans": true,
+  "same_body_precision_post_gate_diagnostic": {
+    "cycle3_R1": {
+      "true": 6,
+      "total": 22,
+      "precision": 0.2727272727272727
+    },
+    "full_xgak_R1": {
+      "true": 2,
+      "total": 19,
+      "precision": 0.10526315789473684
+    },
+    "multi_copy": {
+      "true": 1818,
+      "total": 2486,
+      "precision": 0.7312952534191473
+    }
+  },
+  "pure_classes_post_gate_diagnostic": {
+    "cycle3_R1": {
+      "pure": 1661,
+      "total": 2129,
+      "fraction": 0.7801784875528417
+    },
+    "full_xgak_R1": {
+      "pure": 1529,
+      "total": 1909,
+      "fraction": 0.8009429020429544
+    },
+    "multi_copy": {
+      "pure": 1303,
+      "total": 1709,
+      "fraction": 0.7624341720304272
+    }
+  },
+  "qualification": "Diagnostic labels do not retune gates or certify Eye components. Source known plaintext is synthetic only."
+}

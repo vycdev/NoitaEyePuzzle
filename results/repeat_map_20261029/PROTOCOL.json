@@ -1,0 +1,212 @@
+{
+  "task": "repeat_map_20261029",
+  "tier": 1,
+  "start_utc": "2026-10-29T01:38:38+00:00",
+  "cap_awake_s": 10800,
+  "freeze_utc": "2026-10-29T01:41:09.009314+00:00",
+  "source_books": [
+    {
+      "language": "en",
+      "book": 1400,
+      "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+      "bytes": 1058204,
+      "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+    },
+    {
+      "language": "en",
+      "book": 1342,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+      "bytes": 772386,
+      "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+    },
+    {
+      "language": "en",
+      "book": 5186,
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    {
+      "language": "fi",
+      "book": 11940,
+      "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+      "bytes": 691477,
+      "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+    },
+    {
+      "language": "fi",
+      "book": 13691,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+      "bytes": 878149,
+      "sha256": "0183ad86ab8b1c45547c3faff7b73892886b57d5f19613ff530803bb068c6bdf"
+    },
+    {
+      "language": "fi",
+      "book": 13920,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+      "bytes": 937043,
+      "sha256": "8c9bf20b2c61f6928b98273422e93bd3e3f7363ad7e0d76e867feb61195c8888"
+    },
+    {
+      "language": "fi",
+      "book": 36190,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt",
+      "bytes": 598274,
+      "sha256": "868485857fa444782287c0f5aa1de826f8f35cc4e007d6c3e3ff8eca51aaa3a9"
+    },
+    {
+      "language": "fi",
+      "book": 7000,
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    },
+    {
+      "language": "fi",
+      "book": 45046,
+      "path": "data/raw/gutenberg_45046_finnish.txt",
+      "bytes": 539923,
+      "sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2"
+    }
+  ],
+  "code_pins": [
+    {
+      "path": "scripts/isomorph_selection_matched_20261028.cjs",
+      "sha256": "0969e6ffd96efd6ca8d580a0024d2e4860d7b50f7678c1a313dcd7b2c64e5528"
+    },
+    {
+      "path": "scripts/matched_dose_structure_20261029.cjs",
+      "sha256": "570aab303267054b841906f316f07cff012729ab02238dfc7df560804d34f439"
+    },
+    {
+      "path": "scripts/repetition_structure_20261029.cjs",
+      "sha256": "1d18f2c73b79127addfbc5be54be7a5c02b8bf386a38d616c3f01259cfb6f883"
+    },
+    {
+      "path": "scripts/fingerprint_catalogue_20261029.cjs",
+      "sha256": "29b8ac200fe91e124f56c8408f9919fdc8d75d9ed5ffca4ff69329d425bf033b"
+    },
+    {
+      "path": "scripts/family_discrimination_20261027.cjs",
+      "sha256": "44752a06433f5fe13396b56515a369e19bf9ab5a4eae642348220de9cf983457"
+    },
+    {
+      "path": "scripts/related_text_models_20261025.cjs",
+      "sha256": "b7be800538cbc8202ef88093f07d496fdddfb436f39efb8611c37b8fbe9a00c2"
+    },
+    {
+      "path": "scripts/selection_matched_families_null_20261028.cjs",
+      "sha256": "58fee3da0ee8d16b27fcd903ab0593ae4ff0a79ac56693b8fcbbe2ef6525b9f6"
+    }
+  ],
+  "prior_exposure": "Task supplies passage count and W1/E2 offsets. During setup, historical detector note including published window table was read before this freeze; this is a literal pre-freeze published-table exposure. No MAPS.json, raw ciphertext, new equality graphs or pilot results read. No fresh Eye holdout or strict before-any-Eye-information freeze is claimed. Exact named Eye inputs remain gated.",
+  "eye_sources": [
+    "results/passage_map_group_structure_20261029/MAPS.json",
+    "data/derived/messages.json"
+  ],
+  "indexing": "zero-based c1, ends exclusive; report c0 conversion explicitly",
+  "detector": {
+    "module": "scripts/isomorph_selection_matched_20261028.cjs",
+    "minimum_length": 24,
+    "minimum_strength": 3,
+    "literal_equality_fraction_max": 0.25,
+    "windows": "two-sided maximal bijective, original longest-earlier-prefix cuts",
+    "cross": "all i<j canonical",
+    "self": "all i=j, positive lag >=1, unchanged cuts and other filters"
+  },
+  "equality_graph": {
+    "nodes": "all c1 body positions, not cipher labels",
+    "first_order": "deduplicated unordered aligned position pairs from canonical detected passages; no equal-label edges within windows",
+    "closure": "union-find; every unordered distinct pair within each nontrivial component",
+    "precision": "true known-plaintext equalities / all asserted positional pairs; edge-weight pooled across all plants, first-order and transitive reported separately",
+    "opening_layer": "separate same-offset prefix equalities under common-reset repeated-text premise; report passage-only and combined graph separately",
+    "same_body": "all same-body connected position pairs grouped into maximal consecutive start spans for each positive lag; transitive isomorphs are sanity checks only",
+    "conditionality": "isomorphism alone does not prove plaintext equality; gates test this modelling inference"
+  },
+  "pilot": {
+    "groups": [
+      {
+        "name": "cycle3_R1",
+        "mechanism": "cycle83_cycle3_50",
+        "n": 32,
+        "trials": [
+          8820000,
+          8820031
+        ]
+      },
+      {
+        "name": "full_xgak_R1",
+        "mechanism": "nonabelian_letter_permutations",
+        "n": 32,
+        "trials": [
+          8820000,
+          8820031
+        ]
+      },
+      {
+        "name": "multi_copy",
+        "mechanisms": "cycle3 first16/full_xgak last16",
+        "n": 32,
+        "trials": [
+          8830000,
+          8830031
+        ]
+      }
+    ],
+    "plant": "unchanged step66 R1 p=.6",
+    "packing": {
+      "trials": [
+        8810000,
+        8810199
+      ],
+      "n": 200,
+      "minimum_fit": 180,
+      "no_encryption": true
+    },
+    "variant": "Start R1 p.6. Select uniform feasible body pair; replace original pair events by two intact nonoverlapping copies each of the same motif, lag max(30,motif_length), hence30..40. Keep other memberships/positions. Rebuild from unchanged P.source(trial,0). If zero original copies or fewer than two feasible bodies, UNPACKABLE; no outcome-conditioned resampling. Uniform legal first start in pair bodies. Other R1 memberships retained.",
+    "variant_seed": 202610290138,
+    "null": "one matched shuffled-order ciphertext packet per plant; preserve opening through OPEN[i] inclusive and exact per-body counts; uniformly shuffle remaining labels and reject adjacent doubles, max100000 attempts; no detector-conditioned rejection",
+    "null_seed": "202610290138+900000000+trial*149+mechanical_index*1009",
+    "gateA": "at least90% pooled first-order precision; zero denominator fails",
+    "gateB": "pooled null transitive equality count at most20% of plant count AND >=80% held-out balanced classification accuracy. First16/group train an integer high-count threshold maximizing balanced accuracy, ties smallest threshold; last16/group test, ties deterministic high-count rule. Paired dependence disclosed, no population CI.",
+    "recall": "all pairwise matching character positions among planted copies; fraction connected in detected passage graph; first-order separately; copy covered if all positions connected to another planted event",
+    "stop": "if packing or A or B fails, do not open Eye source, write NOT_RUN receipts for stages2-4; no retune"
+  },
+  "self_null": {
+    "sampler": "unchanged independent step60 block-preserving sampler, A-E blocks only, openings/counts/no-doubles preserved",
+    "chains": 4,
+    "draws_per_chain": 2048,
+    "burn": 65536,
+    "thin": 256,
+    "seed": 202610290138,
+    "per_null_pipeline": "redetect cross passages; build passage equality graph; count self hits not fully implied by its own graph, same as Eye",
+    "endpoint": "total canonical self hits with at least one aligned pair not connected by passage graph",
+    "p": "upper-tail (1+null>=Eye)/(8192+1), one global endpoint corrects all searched lags/windows, no per-hit significance",
+    "diagnostics": "rank/folded split Rhat<=1.05 and bulk ESS>=400 for non-implied hit count, total self hits, changed positions; constant-statistic ESS follows historical convention but explicitly flagged",
+    "failure": "uncertified p descriptive only; no significance claim",
+    "time_budget_s": 3600
+  },
+  "plausibility": {
+    "repeats": "every maximal same-body lag/span from passage-only graph; combined-opening sensitivity separate",
+    "text": "all9 pinned books, unchanged normalizer including spaces",
+    "rate": "count starting positions whose exact same-book self-repeat at lag L has length>=span, per million eligible starts; overlapping starts retained; also opportunities and counts",
+    "statistics": [
+      "per-repeat per-book counts/rates",
+      "minimum maximum book rate",
+      "joint copied budget passage-only and marginal after opening contraction"
+    ],
+    "periodicity": "span>L forces periodicity over union length L+span; avoid claiming verse/list based on rate alone",
+    "rough_entropy_bits_per_character": 1.5,
+    "free_positions": 867,
+    "copied_budget": "marginal union rank after contracting separately-labelled protected opening tree divided by867; also passage-only rank on free endpoints",
+    "no_corpus_phrase_output": true
+  },
+  "budget_stages_s": {
+    "packing_and_pilot": 1800,
+    "eye_map": 900,
+    "self_null": 3600,
+    "plausibility": 1200,
+    "remaining_closeout": true
+  },
+  "forbidden": "No key/mechanism/plaintext fit to eyes, private fixture/scratch searches, contacts/posts/game/settings/other processes; no subagents; all work local, <=6 total workers/threads"
+}
