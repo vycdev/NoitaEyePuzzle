@@ -1,0 +1,29 @@
+{
+  "balanced": "n/2 per language",
+  "book_sensitivity": "largest-remainder allocation separately in each language according to 234 observed nine-book frequencies",
+  "controls": "stop on scientific discrepancy; no replacing misses",
+  "fresh": "64 independent TB3 only, 32 each language; source and key purpose seeds distinct; no score rejection",
+  "grid": [
+    32,
+    48,
+    64,
+    96,
+    128,
+    192,
+    256,
+    384,
+    512,
+    768,
+    1024
+  ],
+  "measure": "S2 counts equalities d+k k=1..32 for each positive shared prefix with genuine mismatch and actual clipping",
+  "namespace": 254000000,
+  "nulls": "fixed measurement laws and historical assignment controls; no fresh T0 or fresh context",
+  "pilot": "eight separate identities; fixed laws below and on both sides; not power for natural families",
+  "probability": "exact convolution of independent binomial marginals: disjoint tails P(L>=kU), P(L+E<kL)",
+  "ranks": "ceil(.025n),ceil(.975n), one-based inclusive",
+  "references": "conditional plug-in probabilities, not Eye probabilities",
+  "streams": "namespace 254000000; trial=254200000 balanced, source=254500000 plus indexed multiples of nine and trial residue, key=254800000 plus index; pilot separate 254100000,254400000,254700000",
+  "uncertainty": "per proxy 95% simultaneous Bonferroni Clopper-Pearson bounds on p<66 and p<=66 in each language; monotone marginal tail bounds combined by union bound",
+  "validation": "all roundtrip/re-encrypt/recount, plans, key actions, openings, eight replay, full clean regeneration"
+}

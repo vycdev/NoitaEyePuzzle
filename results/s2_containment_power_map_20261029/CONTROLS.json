@@ -1,0 +1,30 @@
+{
+  "ceil_boundaries": true,
+  "monte_carlo_draws": 16384,
+  "pilot": {
+    "below-128": {
+      "correct": 1.0,
+      "exact": 0.0,
+      "inclusion": 0.0
+    },
+    "below-64": {
+      "correct": 1.0,
+      "exact": 0.0,
+      "inclusion": 0.0
+    },
+    "sides-128": {
+      "correct": 1.0,
+      "exact": 0.9999999976851321,
+      "inclusion": 1.0
+    },
+    "sides-64": {
+      "correct": 0.99993896484375,
+      "exact": 0.9999893289270498,
+      "inclusion": 0.99993896484375
+    }
+  },
+  "simultaneous_hoeffding_error_bound": 0.024,
+  "status": "PASS",
+  "tiny_exhaustive": true,
+  "unequal_strata_rational": true
+}
