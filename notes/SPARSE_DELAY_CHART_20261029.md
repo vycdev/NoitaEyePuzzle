@@ -91,6 +91,6 @@ The two synthetic selected charts show that sparse temporary charts can coexist 
 
 Compact protocols, code, closures, exact receipts and CSV are committed; bulk packets, executable, raw theory sums and logs are ignored with SHA256/size manifests. REPRODUCE.md gives the exact order and safe replay procedure. Ledger/map tests and staged artifact budget are recorded in DELIVERY.json. No new Completed section was added to AGENTS.md.
 
-Final administrative fold total: **14 handoff versions /23 new row versions**; original limitations retained.
+Final administrative fold total: **15 handoff versions /24 new row versions**; original limitations retained.
 
 NEXT: Freeze a common-TC8 baseline comparison for the two selected sparse charts, resolving the persistent-core confound before any new significance test.

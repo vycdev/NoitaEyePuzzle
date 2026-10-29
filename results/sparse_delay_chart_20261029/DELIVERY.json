@@ -15,13 +15,13 @@
         "tests/test_research_map.cjs"
       ],
       "exit_code": 0,
-      "output": "\u2714 ledger is one rooted tree with every node reachable and no orphan or cycle (0.848292ms)\n\u2714 search returns a matching leaf and its ancestors, without unrelated leaves (2.260541ms)\n\u2714 scoped-exclusion filtering keeps open ancestors visible (0.438958ms)\n\u2714 focus and pinned filters select only their own matches while retaining paths (0.702042ms)\n\u2714 calibration and capped Eye evidence stay separate and the root remains unsolved (0.109375ms)\n\u2714 every branch has a concrete entry condition and stopped searches have a revisit gate (46.815875ms)\n\u2714 rule paths preserve scope and route coverage accounts for every descendant once (0.687708ms)\n\u2714 guided steps retain ancestors and immediate choices without pulling in other branches (0.098042ms)\n\u2714 child groups preserve direct parent choices and subtree counts keep statuses separate (0.806667ms)\n\u2714 page script references only IDs present in the HTML template (0.16575ms)\n\u2714 actual page script renders, selects details, filters, and pins through DOM events (24.822959ms)\n\u2139 tests 11\n\u2139 suites 0\n\u2139 pass 11\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 81.082417\n"
+      "output": "\u2714 ledger is one rooted tree with every node reachable and no orphan or cycle (0.861125ms)\n\u2714 search returns a matching leaf and its ancestors, without unrelated leaves (2.265459ms)\n\u2714 scoped-exclusion filtering keeps open ancestors visible (0.452917ms)\n\u2714 focus and pinned filters select only their own matches while retaining paths (0.729709ms)\n\u2714 calibration and capped Eye evidence stay separate and the root remains unsolved (0.106916ms)\n\u2714 every branch has a concrete entry condition and stopped searches have a revisit gate (47.0775ms)\n\u2714 rule paths preserve scope and route coverage accounts for every descendant once (0.70275ms)\n\u2714 guided steps retain ancestors and immediate choices without pulling in other branches (0.098792ms)\n\u2714 child groups preserve direct parent choices and subtree counts keep statuses separate (0.724166ms)\n\u2714 page script references only IDs present in the HTML template (0.177083ms)\n\u2714 actual page script renders, selects details, filters, and pins through DOM events (25.711417ms)\n\u2139 tests 11\n\u2139 suites 0\n\u2139 pass 11\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 81.444417\n"
     }
   ],
   "artifact_budget": {
     "status": "PASS",
-    "command": "/Users/vycdev/eyeloop/venv/bin/python scripts/check_artifact_budget.py",
-    "scope": "staged changes, checked again after this receipt update"
+    "command": "scripts/check_artifact_budget.py",
+    "scope": "staged changes checked after this receipt update"
   },
   "science_elapsed_seconds": 560.96183,
   "independent_audit_elapsed_seconds": 664.35614,
@@ -29,16 +29,16 @@
   "fold": {
     "status": "PASS",
     "initial_handoffs": 0,
-    "handoff_versions": 14,
-    "new_rows": 23,
+    "handoff_versions": 15,
+    "new_rows": 24,
     "own_rows": 16,
     "retained_full_text": true
   },
   "original_scientific_seals_intact": true,
   "AGENTS_unchanged": true,
   "helpers_running": false,
-  "final_clock_utc": "2026-10-29T20:09:51.296208+00:00",
-  "charged_seconds_before_commit": 1192.29621,
   "post_rebase_frozen_pins": "PASS",
-  "fold_text_replay": "PASS: all14 original texts retained and all14 consumed handoff paths absent"
+  "final_clock_utc": "2026-10-29T20:10:46.520505+00:00",
+  "charged_seconds_before_commit": 1247.520545,
+  "fold_text_replay": "All consumed handoff texts retained in ledger, including revised285; original version remains in prior fold receipt"
 }
