@@ -1,0 +1,41 @@
+{
+  "counts": {
+    "combined": {
+      "classes": 153,
+      "closure": 722,
+      "direct": 605,
+      "positions": 514,
+      "rank": 361,
+      "singletons": 513
+    },
+    "opening": {
+      "classes": 42,
+      "closure": 240,
+      "direct": 240,
+      "positions": 151,
+      "rank": 109,
+      "singletons": 876
+    },
+    "passage": {
+      "classes": 111,
+      "closure": 482,
+      "direct": 365,
+      "positions": 363,
+      "rank": 252,
+      "singletons": 664
+    }
+  },
+  "errors": [],
+  "old_disabled_policy": "PASS",
+  "old_sha256": "92078f473552a0c95bd09274da1bf06002c0973b477bae6ad5686d1ad0b3f158",
+  "old_witnesses_checked": 1444,
+  "schema_differences": [
+    "new uses flat integer positions plus explicit body offsets; old uses [body,c1]",
+    "new has c0 start fields, old does not",
+    "new premise IDs reverse passage kind/id order and identify opening body pairs; old uses Oij",
+    "new stores origin premise bundles and path vertices; old stores edge-level conservative premise unions and path edges",
+    "new has explicit conditional status, body lengths and layer nested object; old has top-level layers and premise records with enabled flags",
+    "new closure paths do not include a precomputed premise union; derive a sufficient bundle per active edge at use time",
+    "new emits schedule results separately; old does not"
+  ]
+}
