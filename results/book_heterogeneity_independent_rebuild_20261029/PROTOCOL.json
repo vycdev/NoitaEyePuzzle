@@ -1,0 +1,65 @@
+{
+  "task": 267,
+  "start_utc": "2026-10-29T19:22:02Z",
+  "hard_seconds": 12600,
+  "delivery_reserve_seconds": 1200,
+  "worker_processes": 1,
+  "numerical_threads": 1,
+  "source_closure": "../onset_book_heterogeneity_20261029/INPUT_CLOSURE.json",
+  "menu": "exact 20-cohort 40-test menu from 253 PROTOCOL.json; all 3200 canonical rows plus only completed 234 replacement-V2 256 TB3 rows",
+  "predicates": {
+    "corner": "b>=13863/125 AND S2<=66",
+    "onset": "corner AND C6>=81272831/2500000 AND S2>0 AND 1000*early<=227*S2"
+  },
+  "null": "whole paired vectors exchangeable over fixed book slots within cohort/language conditional on margins and response totals; assumed exchangeability, not randomized assignment",
+  "units": "connected under semantic key, exact plaintext, baseline source or available source/key trial identity within cohort; reject non-singleton exchange units rather than splitting",
+  "statistic": "exact Fraction Pearson 2-column contingency statistic summed over languages; all-zero/all-one or one-book strata contribute zero",
+  "tail": "inclusive >=; exact integer rational ordering",
+  "exact": "weighted hypergeometric count allocations when joint support <=250000; independent polynomial-coefficient Fraction engine recomputes every tail and maximum-tie attainable floor",
+  "MC": {
+    "draws": 131071,
+    "seed": "PCG64 SeedSequence([267000000,3,sorted cohort index])",
+    "sampler": "uniform labelled whole-row permutations, same indices for both response columns",
+    "p": "(1+exceedances)/131072",
+    "uncertainty": "two-sided 95% Clopper-Pearson on the exceedance probability",
+    "arithmetic_floor": "1/131072, distinct from attainable tied-statistic floors",
+    "audit": "first four fixed labelled draws per simulated cohort, both response Fraction tail/tie decisions; complete score histograms close MC tail counts"
+  },
+  "multiplicity": "Holm40 at .01 including degeneracies; no test independence required",
+  "preparation": {
+    "tiny": "all event totals and labelled subsets on ns=(2,2),(1,2,2),(3),(1,1),(2,3,1),(1,3); complementary labels; confounded languages; duplicate units; exact inclusive ties",
+    "independent_sampler": "65536 Python random.shuffle draws; every joint category within simultaneous Hoeffding sqrt(log(2*m/.001)/(2*65536)); additional production tiny sampler within same predeclared band",
+    "rehearsal": "complete artificial 40-test grids; PASS/all-degenerate and explicit missing book/test/footer, duplicate row/unit, valid-hash corrupt margin/statistic/tail/decision, truncated rows/MC and worker failure; actual comparator synthetic historical-schema PASS and exact-tail discrepancy"
+  },
+  "pilot": {
+    "designs": [
+      "tc_late_onset|confirm|TB3|none",
+      "tb3_fresh_onset_baseline|main_v2|TB3|none"
+    ],
+    "replicates_per_design_effect_control": 512,
+    "effect_probabilities": [
+      0.1,
+      0.2,
+      0.35,
+      0.6
+    ],
+    "other_probability": 0.01,
+    "target_book": "lowest numeric authenticated book ID in each language",
+    "control": "independent homogeneous binomial draws at effect-weighted expected language probability",
+    "seed": "plants PCG64([267000000,1,design,effect index,control]); cached conditional laws PCG64([267000000,2,design,EN total,FI total])",
+    "conditional_null": "exact if <=10000 allocations, otherwise 16383 NumPy multivariate-hypergeometric count draws; plus-one inclusive p",
+    "cutoff": 0.00025,
+    "capability": "both .60 plants one-sided 95% exact lower power bound >=.80; otherwise stop study",
+    "fixed_audit": "first eight decisions per design/effect/control, independent cell statistic and exact mass or integer histogram tally; first four conditional allocations audited",
+    "forecast": "actual 131071-draw paired MC/export/finalizer benchmark; max(120 seconds,60*benchmark) <3600 and hard cap leaves1200 delivery seconds"
+  },
+  "comparison": {
+    "exposure": "schema-only projections allowed; no historical numerical tables until closed output seal; aggregate note outcomes known; no blindness or fresh population evidence",
+    "deterministic": "all book/language/cohort margins, exact Fraction statistics/tails, deterministic table fields and unit receipt agree; exact rational equality, floats 1e-12 where only float is available",
+    "MC": "new stream retained; pairwise overlap of Clopper-Pearson intervals with alpha=.01/80 per interval, at most80 intervals for both streams; family coverage >=.99 by union bound",
+    "disputed_rejection": "any decision difference remains unresolved; no tuning or substitution",
+    "differences": "recursive numerical-difference ledger for every common numerical field in BOOK_TABLE/COHORT_TABLE/ALL_TESTS, including representation/roundoff and independent-stream changes"
+  },
+  "preserved_qualifications": "source/book confounding; sparse nonrejection not homogeneity; all 172/234/253 exposure, chronology, seed-allowlist and T0-only rank qualifications; no new cohort/source mixture/statistic/ranking/Eye access",
+  "attainable_floor": "all tests: exact maximum-score tie mass via count DP; independent strict-convex vertex enumeration audit; not the Monte Carlo arithmetic floor"
+}

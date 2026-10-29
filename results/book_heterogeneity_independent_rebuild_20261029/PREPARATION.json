@@ -1,0 +1,365 @@
+{
+  "independent_sampler": {
+    "categories": 2,
+    "draws": 65536,
+    "family_error_bound": 0.001,
+    "max_deviation": 0.0017639160156249778,
+    "predeclared_Hoeffding_band": 0.007954783275873104
+  },
+  "rehearsals": {
+    "MC_PASS": {
+      "book_cells": 240,
+      "exact_tails_second_engine": 0,
+      "labelled_sample_decisions": 160,
+      "rows": 240,
+      "status": "PASS",
+      "tests": 40
+    },
+    "PASS": {
+      "book_cells": 240,
+      "exact_tails_second_engine": 40,
+      "labelled_sample_decisions": 0,
+      "rows": 240,
+      "status": "PASS",
+      "tests": 40
+    },
+    "all_degenerate": {
+      "book_cells": 240,
+      "exact_tails_second_engine": 40,
+      "labelled_sample_decisions": 0,
+      "rows": 240,
+      "status": "PASS",
+      "tests": 40
+    },
+    "corrupt_MC_tail_valid_hash": {
+      "reasons": [
+        "MC tail mismatch"
+      ],
+      "status": "DISCREPANCY"
+    },
+    "corrupt_decision_valid_hash": {
+      "reasons": [
+        "decision mismatch"
+      ],
+      "status": "DISCREPANCY"
+    },
+    "corrupt_margin_valid_hash": {
+      "reasons": [
+        "book margin mismatch"
+      ],
+      "status": "DISCREPANCY"
+    },
+    "corrupt_statistic_valid_hash": {
+      "reasons": [
+        "statistic mismatch"
+      ],
+      "status": "DISCREPANCY"
+    },
+    "corrupt_tail_valid_hash": {
+      "reasons": [
+        "exact tail mismatch"
+      ],
+      "status": "DISCREPANCY"
+    },
+    "duplicate_row": {
+      "reasons": [
+        "missing/extra row"
+      ],
+      "status": "DISCREPANCY"
+    },
+    "duplicate_unit": {
+      "reasons": [
+        "duplicate whole unit"
+      ],
+      "status": "DISCREPANCY"
+    },
+    "missing_book": {
+      "reasons": [
+        "[Errno 2] No such file or directory: '/Users/vycdev/code/NoitaEyePuzzle-lane4/results/book_heterogeneity_independent_rebuild_20261029/generated/rehearsal/missing_book/BOOK_TABLE.json'"
+      ],
+      "status": "INCOMPLETE"
+    },
+    "missing_footer": {
+      "reasons": [
+        "[Errno 2] No such file or directory: '/Users/vycdev/code/NoitaEyePuzzle-lane4/results/book_heterogeneity_independent_rebuild_20261029/generated/rehearsal/missing_footer/footer.json'"
+      ],
+      "status": "INCOMPLETE"
+    },
+    "missing_test": {
+      "reasons": [
+        "missing/duplicate test"
+      ],
+      "status": "DISCREPANCY"
+    },
+    "truncated_MC_valid_hash": {
+      "reasons": [
+        "truncated MC stream"
+      ],
+      "status": "DISCREPANCY"
+    },
+    "truncated_rows": {
+      "reasons": [
+        "Unterminated string starting at: line 1 column 204 (char 203)"
+      ],
+      "status": "DISCREPANCY"
+    },
+    "worker_failure": {
+      "reasons": [
+        "worker failure"
+      ],
+      "status": "DISCREPANCY"
+    }
+  },
+  "status": "PASS",
+  "tiny_cases": [
+    {
+      "K": 0,
+      "labelled_subsets": 1,
+      "ns": [
+        2,
+        2
+      ]
+    },
+    {
+      "K": 1,
+      "labelled_subsets": 4,
+      "ns": [
+        2,
+        2
+      ]
+    },
+    {
+      "K": 2,
+      "labelled_subsets": 6,
+      "ns": [
+        2,
+        2
+      ]
+    },
+    {
+      "K": 3,
+      "labelled_subsets": 4,
+      "ns": [
+        2,
+        2
+      ]
+    },
+    {
+      "K": 4,
+      "labelled_subsets": 1,
+      "ns": [
+        2,
+        2
+      ]
+    },
+    {
+      "K": 0,
+      "labelled_subsets": 1,
+      "ns": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "K": 1,
+      "labelled_subsets": 5,
+      "ns": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "K": 2,
+      "labelled_subsets": 10,
+      "ns": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "K": 3,
+      "labelled_subsets": 10,
+      "ns": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "K": 4,
+      "labelled_subsets": 5,
+      "ns": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "K": 5,
+      "labelled_subsets": 1,
+      "ns": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "K": 0,
+      "labelled_subsets": 1,
+      "ns": [
+        3
+      ]
+    },
+    {
+      "K": 1,
+      "labelled_subsets": 3,
+      "ns": [
+        3
+      ]
+    },
+    {
+      "K": 2,
+      "labelled_subsets": 3,
+      "ns": [
+        3
+      ]
+    },
+    {
+      "K": 3,
+      "labelled_subsets": 1,
+      "ns": [
+        3
+      ]
+    },
+    {
+      "K": 0,
+      "labelled_subsets": 1,
+      "ns": [
+        1,
+        1
+      ]
+    },
+    {
+      "K": 1,
+      "labelled_subsets": 2,
+      "ns": [
+        1,
+        1
+      ]
+    },
+    {
+      "K": 2,
+      "labelled_subsets": 1,
+      "ns": [
+        1,
+        1
+      ]
+    },
+    {
+      "K": 0,
+      "labelled_subsets": 1,
+      "ns": [
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "K": 1,
+      "labelled_subsets": 6,
+      "ns": [
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "K": 2,
+      "labelled_subsets": 15,
+      "ns": [
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "K": 3,
+      "labelled_subsets": 20,
+      "ns": [
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "K": 4,
+      "labelled_subsets": 15,
+      "ns": [
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "K": 5,
+      "labelled_subsets": 6,
+      "ns": [
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "K": 6,
+      "labelled_subsets": 1,
+      "ns": [
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "K": 0,
+      "labelled_subsets": 1,
+      "ns": [
+        1,
+        3
+      ]
+    },
+    {
+      "K": 1,
+      "labelled_subsets": 4,
+      "ns": [
+        1,
+        3
+      ]
+    },
+    {
+      "K": 2,
+      "labelled_subsets": 6,
+      "ns": [
+        1,
+        3
+      ]
+    },
+    {
+      "K": 3,
+      "labelled_subsets": 4,
+      "ns": [
+        1,
+        3
+      ]
+    },
+    {
+      "K": 4,
+      "labelled_subsets": 1,
+      "ns": [
+        1,
+        3
+      ]
+    }
+  ]
+}
