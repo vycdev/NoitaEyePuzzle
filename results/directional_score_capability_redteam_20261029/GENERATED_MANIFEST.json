@@ -1,0 +1,20 @@
+{
+  "files": [
+    {
+      "path": "results/directional_score_capability_redteam_20261029/generated/auth_stdout.json",
+      "bytes": 1676,
+      "sha256": "1dca70a760070105d340208ad905308ee9e734f14cc16524f7e6f31b45f1a6d1"
+    },
+    {
+      "path": "results/directional_score_capability_redteam_20261029/generated/bad.json",
+      "bytes": 1,
+      "sha256": "021fb596db81e6d02bf3d2586ee3981fe519f275c0ac9ca76bbcf2ebb4097d96"
+    },
+    {
+      "path": "results/directional_score_capability_redteam_20261029/generated/fixture.json",
+      "bytes": 1708,
+      "sha256": "c07e3a4bb5589bf6f63b2ea311503b7275be1cd93e9cdc147f637db82d5db3d4"
+    }
+  ],
+  "regenerate": "mkdir -p results/directional_score_capability_redteam_20261029/generated; OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 /Users/vycdev/eyeloop/venv/bin/python results/directional_score_capability_redteam_20261029/redteam.py; OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 /Users/vycdev/eyeloop/venv/bin/python results/directional_score_capability_redteam_20261029/authenticate.py > results/directional_score_capability_redteam_20261029/generated/auth_stdout.json"
+}
