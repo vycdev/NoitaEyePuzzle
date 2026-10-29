@@ -6,6 +6,30 @@ No readable Eye text was reported by this ledger operation, and the current rese
 
 ## Step239 lane1 finished-handoff fold — October 29, 2026
 
+Post-pull snapshot: 2 new handoffs, 1 new research rows, 2 integrated pending files removed. Excluded running steps187,197,231,238. Original stops and incomplete conclusions preserved. [Fold receipt](../results/s2_provenance_attribution_20261029/LEDGER_FOLD_FINAL.json).
+
+<!-- step239-fold sha256:b11025933ab949ab34fae625075ef2b02ffafde2e56dda2b2a9ddbff9a799f44 step:240 -->
+
+### Step 240 handoff
+
+| 240 | Onset discordance power and two fresh physical cohorts | Synthetic paired TB3/DP2 study; 256 packets physically verified; [42,1,20,1] and [48,2,13,1]. Exact and simulated power depends strongly on overlap, with 2/32 vs 6/32 requiring n80–176 across overlap 2–0; both cohorts' totals lie within conditional pilot plug-in predictive ranges. No Eye evaluation or recovery credit. | [Report](ONSET_DISCORDANCE_POWER_MAP_20261029.md) |
+
+The same onset rates can have very different power because paired overlap changes the number and direction of discordances. Two balanced synthetic cohorts passed physical verification and fell within approximate pilot-based count ranges, but they do not measure power or establish a joint-card pass.
+
+<!-- /step239-fold -->
+
+<!-- step239-fold sha256:da52990ae3d4e02a54ca1a8add5568492ff88b8f4f2b89a057c23cca6267a509 step:242 -->
+
+### Step 242 handoff
+
+The saved grid has no detected 13-character return or exact mask, even when the rest of each body is included; its paired cells cannot be treated as independent samples. This exposed check does not repair step 226's unaccepted map, support a population exclusion, reveal Eye bits, or earn recovery credit.
+
+Continuation: The remaining physical control and independent validation now pass in a complete, frozen-before-replay exposed rerun; all 544 outputs and summaries reproduce byte for byte. The original first-exposure ordering cannot be changed, so the original strict pre-access protocol remains incomplete and the history is preserved.
+
+<!-- /step239-fold -->
+
+## Step239 lane1 finished-handoff fold — October 29, 2026
+
 Post-pull snapshot: 5 new handoffs, 6 new research rows, 5 integrated pending files removed. Excluded running steps187,197,231,238. Original stops and incomplete conclusions preserved. [Fold receipt](../results/s2_provenance_attribution_20261029/LEDGER_FOLD_ARRIVALS.json).
 
 <!-- step239-fold sha256:9c0b395c27a165c6536af192842e23324d9395915e0654481a0b1f35e7d96c33 step:217 -->

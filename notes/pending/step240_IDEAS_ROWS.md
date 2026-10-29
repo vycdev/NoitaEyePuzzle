@@ -1,3 +1,0 @@
-| 240 | Onset discordance power and two fresh physical cohorts | Synthetic paired TB3/DP2 study; 256 packets physically verified; [42,1,20,1] and [48,2,13,1]. Exact and simulated power depends strongly on overlap, with 2/32 vs 6/32 requiring n80–176 across overlap 2–0; both cohorts' totals lie within conditional pilot plug-in predictive ranges. No Eye evaluation or recovery credit. | [Report](../ONSET_DISCORDANCE_POWER_MAP_20261029.md) |
-
-The same onset rates can have very different power because paired overlap changes the number and direction of discordances. Two balanced synthetic cohorts passed physical verification and fell within approximate pilot-based count ranges, but they do not measure power or establish a joint-card pass.

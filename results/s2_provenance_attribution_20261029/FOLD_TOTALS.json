@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "batches": 3,
+  "handoff_versions": 23,
+  "distinct_steps": 20,
+  "new_handoff_versions": 23,
+  "new_rows": 29,
+  "duplicate_rows": 1,
+  "distinct_pending_files_integrated": 20,
+  "updated_handoffs": {
+    "233": [
+      "574689691afcf035c70a237331f0797e9d39277674818b4ee5442d095f511359",
+      "1a4b529769d55530eacf39ca0e99bf4c1f704e922087116c7fe8dfa3e3ece6b6"
+    ],
+    "234": [
+      "0316711fdb2164a51747909e55ce473020544a266d3fb3c3a45ac70248f45531",
+      "a6bf3da3c4de09ca0d583397947215a78b944b498914874e0646ea7087d44b24"
+    ],
+    "242": [
+      "6d1ef69f2d575ee8bfa9f6b2c5b7fbeff7481641df9224e587ce4e167605644f",
+      "da52990ae3d4e02a54ca1a8add5568492ff88b8f4f2b89a057c23cca6267a509"
+    ]
+  },
+  "rebase_resolution": "Concurrent newer step233/234/242 pending versions were retained during modify/delete rebases, then folded in later separate commits. Earlier snapshot texts remain historical; no newer handoff was lost.",
+  "excluded_steps": [
+    187,
+    197,
+    231,
+    238
+  ],
+  "separate_fold_commits": true
+}
