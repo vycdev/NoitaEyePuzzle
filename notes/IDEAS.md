@@ -1,8 +1,18 @@
-On October 29, 2026, we added four finished research handoffs to the shared record.
-The small ciphertext-only pilot recovered its planted message, but a report replay error stopped its main test.
-The larger toy solver missed half its development messages, so its fresh recovery test was not run.
-A saved-message census found no thirteen-character return, and the late-return study left its full-model bound unresolved.
-No readable Eye text appeared, and the next study compares the LF and direct readers on paired synthetic known-text toys.
+On October 29, 2026, we added four delivered studies to the shared record and compared two readers on paired synthetic messages.
+The finite checks and complete rehearsals passed without a cipher correspondence or key replay error.
+Both readers left exactly one key class in all sixteen pilot outputs, even with only half the known text.
+The reader using recent input was faster in three of four full-length pairs and one of four shorter pairs, but the pilot was too weak and its mandatory rule stopped the main test.
+No readable Eye text appeared, and the next task is to find shorter synthetic prefixes that retain several key classes before comparing the readers again.
+
+
+## Step318 LF reader known-text rung — October29,2026
+
+|Date / Tier / ID|Hypothesis and expected observation|Test|Result and limits|
+|---|---|---|---|
+|2026-10-29 / Tier1 / 318-counter|The LF reader's deterministic known history changes no key dimension; projected class blocking counts only distinct observed-card/action keys.|Repeat N4/A2 raw fibre correspondence, then brute-force six N4–N6 fibres per reader and two complete throwaway pair rehearsals.|**CONTROL PASS / UNCLEAR as cipher.** Zero mismatches in 14 selected raw fibres plus eight empty fibres; exact class counts 25/25/2/1/1/1 per reader; all eight rehearsal outputs match planted keys and reject scientific corruption. [Receipt](../results/lf_reader_known_text_rung_20261029/CORRESPONDENCE.json).|
+|2026-10-29 / Tier1 / 318-pilot|LF4 makes the same planted deck/action key easier or harder to identify than guarded K0 at fixed known lengths.|Four fresh N12/A4 pairs, body lengths20/24/28 and40/48/56, first SAT cap300s, count-query cap30s, count cap16; close all16 outputs before grading.|**UNCLEAR / TOO WEAK TO TELL; mandated STOP.** All16 outputs have one class/0bits and exactly match planted keys; LF faster full3/4 and half1/4; K0/LF medians full.213051/.185429s, half.155356/.373541s; zero caps, 1,728 pilot physical ticks pass. Estimated 2x-cost sign power.528; no main seeds drawn, no N16/N20, Eye fit, readable text, signal or recovery-gate credit. Delivery-only label-count metadata corrected on the same seals. [Report](LF_READER_KNOWN_TEXT_RUNG_20261029.md).|
+
+The shorter tested rung already identifies the key in both pilot arms, so these counts cannot separate the readers' ambiguity. All preparation and physical checks pass, and the required all-unique pilot stop takes precedence over running the twelve-pair main.
 
 
 ## Step318 lane-1 delivered handoff fold — October29,2026

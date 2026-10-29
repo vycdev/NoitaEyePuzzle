@@ -1,0 +1,49 @@
+{
+  "code_at_pilot_and_delivery": {
+    "cnf.py": {
+      "bytes": 2040,
+      "sha256": "ebf1912f698a8a84026bc0ef9eebfdc31b34a5fa96730e5224c8ff686a666218"
+    },
+    "encoding308.py": {
+      "bytes": 16738,
+      "sha256": "074f7d3b7c52f5a2a370ecfcbb385528987b94542d72686fd0355d76933199fa"
+    },
+    "experiment.py": {
+      "bytes": 34463,
+      "sha256": "1550e7aa2b9bbfc2d4d8f2a872fb136d394182b2f26a59b6ec3ab35b1e74b07c"
+    },
+    "physical.py": {
+      "bytes": 2587,
+      "sha256": "b0a39745c57c6cbf5f4297f81a2cc7ccb8f0a9b7958ffb092f89245770edac66"
+    }
+  },
+  "delivery_metadata_correction": "The first finish.py invocation passed all closed-output key/seed/physical checks, then failed a new assertion that every packet observes all N card labels. Two half packets observe 11/12 labels; one absent label has factorial(1)=1 labelling orbit. The metadata assertion/report wording were corrected and the same seals re-audited. No solver, class-count, rehearsal or physical replay result changed.",
+  "initial_launch_note": "An initial os.nice(10) increment was sandbox-denied before stage1 began. The inherited own nice level was already 10; the runnable code asserts that value instead.",
+  "input_discovery_deviation": "An initial depth-three repository-wide AGENTS.md filename discovery was broader than the exact-path research rule. It printed only the root AGENTS.md; no scratch/results input file content or hash was opened by that discovery. Subsequent research file reads were explicitly allowlisted, and no prohibited private fixture was opened/hashed/searched.",
+  "no_main_seeds_generated": [
+    318000000,
+    318000001,
+    318000002,
+    318000003,
+    318000004,
+    318000005,
+    318000006,
+    318000007,
+    318000008,
+    318000009,
+    318000010,
+    318000011
+  ],
+  "own_nice": 10,
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "prepilot_development": "After a passed rehearsal, a pilot-wide deadline guard was added; the entire preparation and both throwaway pairs were rerun before the pilot. No mismatch or rehearsal failure occurred.",
+  "python": "3.12.15",
+  "source": "results/lf_reader_known_text_cnf_benchmark_20261029/experiment.py",
+  "source_copy_digest": {
+    "bytes": 16738,
+    "sha256": "074f7d3b7c52f5a2a370ecfcbb385528987b94542d72686fd0355d76933199fa"
+  },
+  "source_copy_matches": true,
+  "timing_clock": "UTC; owner says Mac never sleeps",
+  "worker_policy": "One single-threaded child at a time; supervising parent blocks on IPC; all children joined."
+}

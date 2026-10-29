@@ -1,0 +1,246 @@
+{
+  "all_branches": [
+    "generation",
+    "JSON serialization",
+    "seed replay",
+    "first solve",
+    "blocking and uniqueness",
+    "cap-16 counter",
+    "planted key grading",
+    "exact gather re-encryption",
+    "independent scatter/decode replay",
+    "aggregate writer",
+    "report writer",
+    "corrupted witness with recomputed hash rejected",
+    "missing and duplicate rows rejected",
+    "real first-query timeout"
+  ],
+  "outputs": 8,
+  "pairs": 2,
+  "passed": true,
+  "seal": {
+    "bytes": 4812,
+    "sha256": "89c051ebf842b4d770e217425672ab48deea07856026ffe84ac72802413f4bd2"
+  },
+  "seeds": [
+    318020000,
+    318020001
+  ],
+  "summary": {
+    "cells": [
+      {
+        "a": 3,
+        "bits_left": [
+          0.0,
+          0.0
+        ],
+        "classes": [
+          1,
+          1
+        ],
+        "count_caps": 0,
+        "first_caps": 0,
+        "fraction": "half",
+        "lengths": [
+          20,
+          24,
+          28
+        ],
+        "median_first_s": 0.0031925414805300534,
+        "mode": "K0",
+        "n": 8,
+        "relations": [
+          "=",
+          "="
+        ]
+      },
+      {
+        "a": 3,
+        "bits_left": [
+          0.0,
+          0.0
+        ],
+        "classes": [
+          1,
+          1
+        ],
+        "count_caps": 0,
+        "first_caps": 0,
+        "fraction": "half",
+        "lengths": [
+          20,
+          24,
+          28
+        ],
+        "median_first_s": 0.0038970414898358285,
+        "mode": "LF4",
+        "n": 8,
+        "relations": [
+          "=",
+          "="
+        ]
+      },
+      {
+        "a": 3,
+        "bits_left": [
+          0.0,
+          0.0
+        ],
+        "classes": [
+          1,
+          1
+        ],
+        "count_caps": 0,
+        "first_caps": 0,
+        "fraction": "full",
+        "lengths": [
+          40,
+          48,
+          56
+        ],
+        "median_first_s": 0.005742666486185044,
+        "mode": "K0",
+        "n": 8,
+        "relations": [
+          "=",
+          "="
+        ]
+      },
+      {
+        "a": 3,
+        "bits_left": [
+          0.0,
+          0.0
+        ],
+        "classes": [
+          1,
+          1
+        ],
+        "count_caps": 0,
+        "first_caps": 0,
+        "fraction": "full",
+        "lengths": [
+          40,
+          48,
+          56
+        ],
+        "median_first_s": 0.007879957905970514,
+        "mode": "LF4",
+        "n": 8,
+        "relations": [
+          "=",
+          "="
+        ]
+      }
+    ],
+    "conflicting_9_pair_rules": false,
+    "first_unique_grid": [
+      {
+        "first_tested_lengths": [
+          20,
+          24,
+          28
+        ],
+        "fraction": "half",
+        "meaning": "first among two tested prefix lengths; shorter lengths untested",
+        "mode": "K0",
+        "pair": 0
+      },
+      {
+        "first_tested_lengths": [
+          20,
+          24,
+          28
+        ],
+        "fraction": "half",
+        "meaning": "first among two tested prefix lengths; shorter lengths untested",
+        "mode": "LF4",
+        "pair": 0
+      },
+      {
+        "first_tested_lengths": [
+          20,
+          24,
+          28
+        ],
+        "fraction": "half",
+        "meaning": "first among two tested prefix lengths; shorter lengths untested",
+        "mode": "K0",
+        "pair": 1
+      },
+      {
+        "first_tested_lengths": [
+          20,
+          24,
+          28
+        ],
+        "fraction": "half",
+        "meaning": "first among two tested prefix lengths; shorter lengths untested",
+        "mode": "LF4",
+        "pair": 1
+      }
+    ],
+    "fractions": {
+      "full": {
+        "LF_faster": 0,
+        "LF_faster_or_fewer": 0,
+        "LF_fewer_classes": 0,
+        "LF_more_classes": 0,
+        "LF_slower": 2,
+        "LF_slower_or_more": 2,
+        "both_first_capped": 0,
+        "class_ties": 2,
+        "class_undetermined": 0,
+        "detail": [
+          {
+            "class_comparison_known": true,
+            "class_direction_LF": 0,
+            "pair": 0,
+            "time_direction_LF": -1
+          },
+          {
+            "class_comparison_known": true,
+            "class_direction_LF": 0,
+            "pair": 1,
+            "time_direction_LF": -1
+          }
+        ],
+        "one_sided_p_LF_faster": 1.0,
+        "one_sided_p_LF_slower": 0.25,
+        "pairs": 2,
+        "time_ties": 0
+      },
+      "half": {
+        "LF_faster": 1,
+        "LF_faster_or_fewer": 1,
+        "LF_fewer_classes": 0,
+        "LF_more_classes": 0,
+        "LF_slower": 1,
+        "LF_slower_or_more": 1,
+        "both_first_capped": 0,
+        "class_ties": 2,
+        "class_undetermined": 0,
+        "detail": [
+          {
+            "class_comparison_known": true,
+            "class_direction_LF": 0,
+            "pair": 0,
+            "time_direction_LF": 1
+          },
+          {
+            "class_comparison_known": true,
+            "class_direction_LF": 0,
+            "pair": 1,
+            "time_direction_LF": -1
+          }
+        ],
+        "one_sided_p_LF_faster": 0.75,
+        "one_sided_p_LF_slower": 0.75,
+        "pairs": 2,
+        "time_ties": 0
+      }
+    },
+    "verdict": "NEUTRAL"
+  },
+  "witnesses": 8
+}
