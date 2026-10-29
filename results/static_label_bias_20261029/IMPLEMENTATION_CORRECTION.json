@@ -1,0 +1,25 @@
+{
+  "stage": "Stage3 confirmation summary only",
+  "error": "TypeError: unhashable type: dict at sorted({x['book'] for x in a})",
+  "book_schema": {
+    "id": "integer book ID",
+    "language": "en/fi",
+    "start": "natural source offset"
+  },
+  "repair": "Group leave-one-book-out rows by book.id, not by source-offset metadata object.",
+  "frozen_run_unchanged": true,
+  "all512_packets_and_scores_preserved": true,
+  "no_new_plants": true,
+  "no_rescoring": true,
+  "score_seal": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/static_label_bias_20261029/generated/confirm_scores.jsonl",
+    "sha256": "d5fa80f17e1a98a2aaa2b4eb46e4ae63d5b65f72f7b11e0c6f1025f4da49157d",
+    "bytes": 418486
+  },
+  "correction_code": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/static_label_bias_20261029/aggregate_confirm.py",
+    "sha256": "db998d4833d30a263a972c3fb2f33b8f0bd59f94d124997991dd940980273364",
+    "bytes": 2774
+  },
+  "settings_readings_selection_unchanged": true
+}

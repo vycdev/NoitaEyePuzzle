@@ -1,0 +1,66 @@
+{
+  "n": 256,
+  "T_b": {
+    "n": 256,
+    "median": 6849.606689734717,
+    "central95": [
+      6645.505190311419,
+      7085.108419838523
+    ],
+    "ranks": [
+      7,
+      250
+    ]
+  },
+  "T_bc": {
+    "n": 256,
+    "median": 6849.606689734717,
+    "central95": [
+      6645.505190311419,
+      7085.108419838523
+    ],
+    "ranks": [
+      7,
+      250
+    ]
+  },
+  "identical_per_packet": 254,
+  "identical_pair_mask_counts": 254,
+  "packets_without_detector_hits": 254,
+  "mask_applied": true,
+  "independent_counter_exact": true,
+  "saved_scores_exact": true,
+  "reading": "NO CODE ISSUE",
+  "explanation": "The bc passage mask is correctly applied and independently recreated. 254 of256 packets have no passage mask and identical Tb/Tbc; two packets change. Those two changes leave the averaged middle ranks128/129 and nearest-rank central95 endpoints7/250 unchanged, producing identical reported medians6849.606689734717 and intervals. No CODE ISSUE.",
+  "fresh_local_detector_replay": {
+    "n": 256,
+    "all_masks_byte_identical": true,
+    "empty_masks": 254
+  },
+  "changed_packets": [
+    {
+      "trial": 101200266,
+      "H": 1,
+      "all_positions": 1027,
+      "b_positions": 876,
+      "bc_positions": 818,
+      "b_pairs": 867,
+      "bc_pairs": 807,
+      "repeat_positions": 58,
+      "T_b": 6881.006920415225,
+      "T_bc": 6943.574969021066
+    },
+    {
+      "trial": 101200184,
+      "H": 1,
+      "all_positions": 1027,
+      "b_positions": 876,
+      "bc_positions": 828,
+      "b_pairs": 867,
+      "bc_pairs": 817,
+      "repeat_positions": 48,
+      "T_b": 6865.306805074971,
+      "T_bc": 6805.386780905753
+    }
+  ]
+}
