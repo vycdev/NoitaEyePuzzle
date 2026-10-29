@@ -1,0 +1,10 @@
+{
+  "status": "preliminary; main must not run until all instrument routes and capability checks pass and a full study seal is written",
+  "selector": "ascending IDs in each reserved interval, select first n/2 IDs with trial mod 9 in 0..2 and first n/2 with trial mod 9 in 3..8; interleave",
+  "pilot": {"start":305010000,"groups":8},
+  "calibration": {"start":305020000,"groups":16},
+  "main": {"start":305100000,"groups":64,"alpha":0.01,"endpoint":"one-sided exact sign tail for rational LF4 E8 < K0 E8, exact ties removed"},
+  "planted_shift": "move floor(S2/10) early events from lags 1..8 to currently unoccupied 9..32 opportunities in deterministic ascending pair/lag order; compare exact paired E8; control is an instrument plant, not a physical cipher",
+  "power": "conditional probability of significance averaged over Binomial(64, 1-pilot tie rate) non-tied groups, then Binomial(n, 0.8) favorable signs, exact one-sided alpha .01; this is an assumed directional model, not a physical power assertion",
+  "stop": "Do not run main unless all routes pass, projected tie floor < .01, assumed-sign power >= .8, planted shift detected, and conservative runtime forecast fits inside cap with 20 minutes reserved for delivery."
+}

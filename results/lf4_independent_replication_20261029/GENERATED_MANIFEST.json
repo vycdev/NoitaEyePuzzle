@@ -1,0 +1,29 @@
+{
+  "files": [
+    {
+      "path": "results/lf4_independent_replication_20261029/generated/pilot.jsonl",
+      "bytes": 87193,
+      "sha256": "0425f737d462b08514711900f1aea81ce623b8e4d3936104308291e4d3ef96a9",
+      "regenerate": "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python results/lf4_independent_replication_20261029/pilot.py pilot"
+    },
+    {
+      "path": "results/lf4_independent_replication_20261029/generated/calibration.jsonl",
+      "bytes": 173915,
+      "sha256": "d77e35656eff24413041936bc2470efac3c36fe69a45fb1270f2a72ddf024ae7",
+      "regenerate": "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python results/lf4_independent_replication_20261029/pilot.py calibration"
+    },
+    {
+      "path": "results/lf4_independent_replication_20261029/generated/tmp/factory_fixture.json",
+      "bytes": 29568,
+      "sha256": "68a5b28cf9933ed2565010a5b0c5582a6ad0b4761d79f8b8ffa99d3e3d73a855",
+      "regenerate": "EDIT_NAMESPACE=305000000 NOITA_DATA_ROOT=/Users/vycdev/code/NoitaEyePuzzle UV_THREADPOOL_SIZE=1 node --single-threaded --v8-pool-size=1 results/lf4_independent_replication_20261029/factory.cjs 305000000 > results/lf4_independent_replication_20261029/generated/tmp/factory_fixture.json"
+    },
+    {
+      "path": "results/lf4_independent_replication_20261029/generated/tmp/export_fixtures.json",
+      "bytes": 1410,
+      "sha256": "372bef644f9f4dfb3da1c604b1a398399d15c43a215835570b63ebe17db35c78",
+      "regenerate": "PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python results/lf4_independent_replication_20261029/export_control.py"
+    }
+  ],
+  "note": "pilot.py uses exclusive creation; move existing outputs within this generated directory before regenerating."
+}
