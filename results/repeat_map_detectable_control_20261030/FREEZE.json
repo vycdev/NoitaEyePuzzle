@@ -1,0 +1,23 @@
+{
+  "utc": "2026-10-29T23:52:40.534276+00:00",
+  "stage": "sealed before pilot",
+  "pins": {
+    "run374.py": "c3979134b046be6b674c7fd645de43b30bafd7923fb4094a6f500959c918d62a",
+    "study.py": "e81e7596fef43d27edf6098356e3c70f061a46f312e24362a61a50fda117adb8",
+    "factory.cjs": "a56f0a35b44f1d4ad7838d1f1b3811e41c240a80fb80ffd1c72dba79b6b14d90",
+    "source.cjs": "5dc182fc859c054cb77780407b194574564b91e1aabb23a408040d595dc0ab47",
+    "tc109.cjs": "f06c6ec2ef93f2f4e5c4788f8788d78060a91d8e165e7c0dad0c55c6371b9937",
+    "encoders.cjs": "0dc92d14014a7af9fca18ddb41d4eef5f3030c155eea834ed1d31cc915173880",
+    "instrument.py": "4affe5058b01bd807b401bf093a635bc8bbb94e2c731151557d50fc7d42b49b3",
+    "block_null.py": "1422ba860b2a36fb143f3c0dbc4505a0630cab0715e609985339e9cca6b66613",
+    "detector_audit.py": "0262178f15528303de220c3ee4e832c4bb0d9fbed6c0fa195a572d00d96d22d8",
+    "detect.cjs": "3e935460c9cde259c66a438387fff8e7f1d2880cbb3944aab7be1fce878676d5",
+    "INPUTS.json": "0b6a341844988bbd11a742de7b4a9a9ad7bab53aaf138be2e0b1fad0f74b4d10",
+    "BARRIER.json": "1959d22b565d065b2b60695999ed53bd459a2583e0d9bf6b02608b9b36b99fff"
+  },
+  "pilot": "eight balanced selected IDs from 374010000; eight supplied-state physical/baseline pairs; require >=8/8 detected, 1000 language-stratified whole-pair n32 resamples with two-sided exact sign p<.01 in >=800; zero differences omitted from sign test; full physical/graph/null agreement; conservative twice forecast plus 1200 seconds",
+  "main": "32 groups from 374100000 balanced by inherited book selector, three originals and own 2048-proposal nulls; no physical controls; 2000 language-stratified whole-group bootstraps seeded 374200000",
+  "physical_control": "bodies 0,1,2 share body 0 source prefix [0:25], start from conjugate deck label charts shifts 0,17,34 and carry all state, same 64-input continuation [0,1,2,3]*16 versus each original body continuation; original suffix and other six bodies; no tuning; reset each body; witness [25:89], detector may extend; no main opening constraint on fixture",
+  "definition": "canonical inherited 354 scanner and null law; no Eye arrays; published R/J/M point only descriptive if main runs",
+  "rule": "pilot failure stops main; no tuning"
+}
