@@ -33,6 +33,12 @@ def checks():
     assert decide(rows)['verdict']=='REPLICATED'
     assert decide([dict(r,sr=1) for r in rows])['verdict']=='NO_REPLICATION_EVIDENCE'
     assert decide([dict(r,floors=[False]*6) for r in rows])['verdict']=='STRUCTURE_FAILURE'
+    boundary=[dict(r,floors=[i<4]*6) for i,r in enumerate(rows)]
+    assert decide(boundary)['verdict']=='REPLICATED'
+    for column in range(6):
+        bad=[dict(r,floors=[(i<3 if j==column else True) for j in range(6)]) for i,r in enumerate(rows)]
+        assert decide(bad)['verdict']=='STRUCTURE_FAILURE'
+    assert decide([dict(r,doubles=1 if i==0 else 0) for i,r in enumerate(rows)])['verdict']=='STRUCTURE_FAILURE'
     for corrupt in (dict(rows[0],sr=None),dict(rows[0],sr=float('inf')),dict(rows[0],trial=1),dict(rows[0],floors=[True]*5)):
         try: decide([corrupt]+rows[1:])
         except ValueError: pass
