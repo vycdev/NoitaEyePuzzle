@@ -1,0 +1,64 @@
+{
+  "start_utc": "2026-10-29T17:38:08Z",
+  "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "seed": 222000000,
+  "input_root": "/Users/vycdev/code/NoitaEyePuzzle-lane8/results/coset_finite_cycle_certificates_20261029",
+  "generated": {
+    "barrier.json": {
+      "sha256": "6bd69558a3af6440259cb94fd16d0843c030739af60a9e18a17c93b85a0cc961",
+      "bytes": 466
+    },
+    "barrier_extra.json": {
+      "sha256": "33de247138e610f823651204e9b0ba2b4efc2a39d3f103764faf8b59b986e7af",
+      "bytes": 146
+    },
+    "forecast.json": {
+      "sha256": "cf1eafe78b4f3cbb65b1d4d868c9f1a066b5d5c21ca67cfeb79baee347f89bf8",
+      "bytes": 155
+    },
+    "edge_cases.json": {
+      "sha256": "f4437ff9727225a3069cee9ecc228fc0d1cc65ae0b9af7d3959d6afd958814c6",
+      "bytes": 128
+    },
+    "finalizer_barrier.json": {
+      "sha256": "0b500f160bb447ff940cfd200599de074d78be86e3bc63cccb6de4cafbf520bd",
+      "bytes": 114
+    },
+    "freeze.sha256": {
+      "sha256": "676696376b29a49eecdf35746522e2208f1c89b573c189d93a55760fc651ec03",
+      "bytes": 389
+    },
+    "comparisons.json": {
+      "sha256": "8948347cf02076ed2d78d581d1df33bdd5e30316018c09458411c5f4b60eae52",
+      "bytes": 85522
+    },
+    "synthetic_summary.json": {
+      "sha256": "db50204c001204ddbf203d079adfeab68aee02acb0158a7c14e17790ff8cbb06",
+      "bytes": 871
+    },
+    "extra.json": {
+      "sha256": "be290ff02dbe6608fa24fe667646ddd6f681fe0fdea6890970aa5d0e51caa187",
+      "bytes": 366
+    },
+    "synthetic_seal.sha256": {
+      "sha256": "c11d248435c6b0fddf06deb4a4b94791f1dc37e99c5bc85be3abfdc4f116f157",
+      "bytes": 429
+    },
+    "baseline_rehearsal.json": {
+      "sha256": "40d0c8eeb3b752c37be4d284452a9dec479378263a4ed0c0ff4a3677c04673e9",
+      "bytes": 542
+    },
+    "checkpoints.txt": {
+      "sha256": "03229562659b5ed9e4d248aa81ffb1632f5565b5e2ae9655600c21cfceddf592",
+      "bytes": 178
+    }
+  },
+  "commands": [
+    "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 /Users/vycdev/eyeloop/venv/bin/python results/finite_cycle_certificate_redteam_20261029/audit222.py",
+    "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 /Users/vycdev/eyeloop/venv/bin/python results/finite_cycle_certificate_redteam_20261029/check_exports222.py",
+    "/Users/vycdev/eyeloop/venv/bin/python results/finite_cycle_certificate_redteam_20261029/extra222.py",
+    "/Users/vycdev/eyeloop/venv/bin/python results/finite_cycle_certificate_redteam_20261029/baseline_and_rehearsal222.py"
+  ],
+  "note": "Timing, clock checkpoints and freeze/seal files are historical receipts and are not byte-reproducible; initial barrier functions are invoked as documented in report."
+}

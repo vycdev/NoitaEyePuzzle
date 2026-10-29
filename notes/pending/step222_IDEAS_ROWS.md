@@ -1,0 +1,3 @@
+Step 222 independently checked all 448 saved synthetic finite-cycle certificates and found no disagreements, but did not audit the target because its required pre-audit barrier was completed out of order. Local surviving lengths remain necessary conditions only, and no readable text appeared.
+
+| 2026-10-29 / Tier 1 / independent finite-cycle audit | Recompute local cycle constraints and inspect exported witnesses | 448/448 synthetic cases agree; 55,975 eliminations checked; N=3 exact confusion 36 true survivors, 1,260 true rejections, zero errors. | Target UNVERIFIED due to incomplete pre-audit sequencing; three rehearsal map sources absent from their exports; no compatibility or recovery claim. [Report](../FINITE_CYCLE_CERTIFICATE_REDTEAM_20261029.md). |
