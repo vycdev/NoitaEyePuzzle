@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "disagreements": 0,
+  "controls": [
+    {
+      "N": 4,
+      "impossible": "UNSAT",
+      "supplied_legal_key": "SAT"
+    },
+    {
+      "N": 5,
+      "impossible": "UNSAT",
+      "supplied_legal_key": "SAT"
+    },
+    {
+      "N": 6,
+      "impossible": "UNSAT",
+      "supplied_legal_key": "SAT"
+    }
+  ],
+  "negative_word": [
+    [
+      0,
+      1,
+      0,
+      2
+    ],
+    [
+      0,
+      3,
+      1,
+      2
+    ]
+  ],
+  "source": [
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0
+    ]
+  ],
+  "negative_proof": "repeated0 sees A,B,A,C; a fixed permutation returning A after2 steps must emit B at step3, not C",
+  "joint_action_law_witness": {
+    "P": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "Q": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "marginals_identical": true,
+    "coupled_return_probability": 1,
+    "anticoupled_return_probability": 0
+  }
+}

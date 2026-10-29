@@ -1,0 +1,95 @@
+{
+  "status": "PASS",
+  "label": null,
+  "packets": 64,
+  "lag_integer_checks": 4096,
+  "scalar_fraction_checks": 128,
+  "physical_roundtrip_characters": 65728,
+  "saved_score_records": 64,
+  "max_count_error": 0,
+  "max_fraction_error": 0,
+  "bin_intervals": [
+    {
+      "bin": [
+        1,
+        4
+      ],
+      "predicted_total": 677,
+      "saved_total": 677,
+      "mean_per_packet": 10.578125,
+      "cluster_mean_95": [
+        8.277601948436093,
+        12.878648051563907
+      ],
+      "difference": 0,
+      "pass_95": true
+    },
+    {
+      "bin": [
+        5,
+        8
+      ],
+      "predicted_total": 482,
+      "saved_total": 482,
+      "mean_per_packet": 7.53125,
+      "cluster_mean_95": [
+        6.113333778478714,
+        8.949166221521285
+      ],
+      "difference": 0,
+      "pass_95": true
+    },
+    {
+      "bin": [
+        9,
+        16
+      ],
+      "predicted_total": 571,
+      "saved_total": 571,
+      "mean_per_packet": 8.921875,
+      "cluster_mean_95": [
+        7.378641985081616,
+        10.465108014918384
+      ],
+      "difference": 0,
+      "pass_95": true
+    },
+    {
+      "bin": [
+        17,
+        32
+      ],
+      "predicted_total": 666,
+      "saved_total": 666,
+      "mean_per_packet": 10.40625,
+      "cluster_mean_95": [
+        9.16506785242454,
+        11.64743214757546
+      ],
+      "difference": 0,
+      "pass_95": true
+    },
+    {
+      "bin": [
+        33,
+        64
+      ],
+      "predicted_total": 1061,
+      "saved_total": 1061,
+      "mean_per_packet": 16.578125,
+      "cluster_mean_95": [
+        15.327335896736251,
+        17.82891410326375
+      ],
+      "difference": 0,
+      "pass_95": true
+    }
+  ],
+  "scores_input": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane8/results/tb3_fresh_onset_baseline_20261029/generated/main_v2_scores.jsonl",
+    "bytes": 780851,
+    "sha256": "12a23155e68b434c5f4d15be8a6ba646d73bb431b479d87b8529d9e7cc64695d"
+  },
+  "interval_scope": "packet-cluster descriptive mean t intervals; deterministic conditional prediction has no sampling error",
+  "limitation": "conditional path identity validation, not unconditional S0 population forecast"
+}

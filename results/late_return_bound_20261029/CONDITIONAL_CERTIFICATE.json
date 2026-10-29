@@ -1,0 +1,43 @@
+{
+  "status": "EXACT_SEQUENCE_RELAXATION",
+  "conditions": [
+    "equal 36 opportunities per lag",
+    "h1>=...>=h32>=0",
+    "S2>=40"
+  ],
+  "dual": "sum_l1..16 (h_l-h_(l+16))>=0 implies L<=S2/2",
+  "maximum_F_late_fraction": [
+    1,
+    2
+  ],
+  "primal_constant_h_fraction": [
+    5,
+    144
+  ],
+  "primal_counts": [
+    "5",
+    "5",
+    "10",
+    "20"
+  ],
+  "secondary_slope_max": -0.0001186645710791418,
+  "secondary_slope_attainer_h": 1,
+  "Eye_F_late_fraction": [
+    17,
+    33
+  ],
+  "margin_fraction": [
+    1,
+    66
+  ],
+  "perturbation_bound": "F_late <= 1/2 + (36*sum epsilon_l)/(2*S2) when |h_l-g_l|<=epsilon_l for a non-increasing reference g",
+  "total_error_mass_for_strict_obstruction_at_floor": [
+    40,
+    33
+  ],
+  "mean_per_opportunity_error_threshold": [
+    5,
+    4752
+  ],
+  "limitation": "not a certificate for the containing action/reader/S0 class; the non-increasing premise is false in general and not established at S0"
+}
