@@ -1,3 +1,0 @@
-| 273 | Fixed leave-one-message-out Eye fingerprint | DESCRIPTIVE COMPLETE; INPUT-READ DEVIATION | Full baseline and all ten fixed cuts reconciled; E1/W1 removals destroy the 13-run, and W1 removes 27 of 66 S2 returns. Three target reads across the failed attempt and two owner-directed replays exceeded the original single-read request; no localization inference or gate credit. |
-
-The complete descriptive census shows that removing E1 or W1 destroys the 13-run, while removing E3 gives the largest absolute b, fixed-mask bc and C6 changes. Replays corrected numerical validation and a primary-mask implementation error, but required three target reads in total; the failed step102 localization pilot and the scopes of steps155 and164 remain unchanged.

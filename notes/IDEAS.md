@@ -1,6 +1,64 @@
 On October 29, 2026, we generated twenty-four ideas for mechanisms that might make repeated symbols return later after a split.
 We tested four frozen mechanisms on sixteen shared source and key groups each, and all four lowered the early-return share but failed every structure requirement.
 The planted measurement control passed all 2,048 trials, while the fresh messages and scores replayed exactly.
+We folded 14 handoff versions containing 16 new row versions while preserving their limitations and unfinished stages.
+No readable Eye text appeared, and the next useful test is a sparse temporary reader chart that leaves more short repeated passages intact.
+
+## Step271 lane1 handoff fold — October29,2026
+
+4 handoffs / 6 new rows; original stop conditions and incomplete stages preserved. [Receipt](../results/marathon18_late_resync_20261029/POST_REBASE_FOLD.json).
+
+<!-- step271-fold sha256:186306c82e72c93682ed98814573082df23be9b2c62952a54c284aaff44adabe path:notes/pending/step267_IDEAS_ROWS.md -->
+
+Independent reconstruction of 3,456 saved synthetic rows in twenty separate cohorts confirms 0/40 Holm rejections, minimum adjusted p=.1831014147, all 360 book cells, 26/26 exact tails and 14/14 independent-stream Monte Carlo uncertainty checks. Count-level power remains weak at .10 and .20 effects; the frozen comparator retains 26 additive-versus-subtracted constant flags, diagnosed separately after sealing, with all forty exact statistics and decisions equal and no readable text or Eye access.
+
+| Tier | Hypothesis | Expected observation | Test | Result | Numerical line |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Step 253's saved book-association non-rejections survive an independent data-to-inference reconstruction | Authenticated margins/exact tails agree and independent simulations are compatible | New exact ciphertext b/C6 and 64-lag counters, source/key connected units, whole-vector conditional sampler, Fraction mass engines and full Holm40 menu | NOTHING for detected association; not homogeneity | 3,456 rows / 20 cohorts / 40 tests; 0 rejections; min Holm=.1831014147; 360 cells, 26 exact tails, 14 MC checks agree; 1,024 cross-cohort reuse groups preserved |
+| 1 | Original n256 count margins identify large but not moderate sparse-onset book differences | .60 lower power >=.80 in both designs, smaller effects may fail | 512 replicates/design/effect/control at .10/.20/.35/.60 versus .01, lowest numeric book per language, cutoff .00025 | UNCLEAR for moderate differences; large-effect capability passes | .10 hits52/57; .20 hits383/401; .35 hits510/510; .60 hits512/512 of512/design, lower=.994166; homogeneous0/4,096; 128 fixed decisions and336 allocations audited |
+| 1 | A frozen comparator distinguishes equivalent statistic representations | Same Pearson value despite opposite constant-sign metadata | Complete artificial grids, then closed-seal historical comparison and separately labelled convention diagnosis | UNCLEAR for controlling comparator certification; retained preparation gap | Frozen raw comparator DISCREPANCY with26 flags; post-seal documented convention gives40/40 exact statistic and decision agreement; no inference rerun or repaired frozen PASS |
+
+Report: [BOOK_HETEROGENEITY_INDEPENDENT_REBUILD_20261029.md](BOOK_HETEROGENEITY_INDEPENDENT_REBUILD_20261029.md). Compact receipts and code: [results](../results/book_heterogeneity_independent_rebuild_20261029/REPRODUCE.md). All original 172/234/253 exposure and chronology qualifications remain; this is informed saved-data arithmetic, not fresh population evidence or recovery-gate credit.
+
+NEXT: Build and freeze a schema-aware comparator with opposite-sign constant fixtures, then audit these existing sealed outputs without new inference or Eye access.
+
+<!-- /step271-fold -->
+
+<!-- step271-fold sha256:d4cf94a0f90f87f2d48c0e015a5046314bceae73b6d56f71cbee3995ed167727 path:notes/pending/step268_IDEAS_ROWS.md -->
+
+### Step 268 pending Tier 1 handoff
+
+| Tier | Item | Result | Evidence |
+|---|---|---|---|
+| 1 | Saved joint-corner census numerical rebuild | All 384 saved packets rebuilt and 96 independently checked for detector/graph; zero mismatches in compared step-236 exported fields. The historical 229 scorer was opened before sealing, full 121 source replay was post-seal, and the complete production finalizer was not rehearsed before freeze, so this is not a clean independent replication. | notes/JOINT_CORNER_SAVED_INDEPENDENT_CENSUS_20261029.md |
+
+The saved census reproduced the six original onset counts and return endpoints, with structural assignment controls and no readable Eye text. The original late-control discrepancy and this executor's pre-seal scorer exposure remain material process limitations; no new population evidence or recovery credit follows.
+
+<!-- /step271-fold -->
+
+<!-- step271-fold sha256:5a344c126bec58af3aea823ef95ad8edf1c16c28de7a523eef257201e2de04b2 path:notes/pending/step273_IDEAS_ROWS.md -->
+
+| 273 | Fixed leave-one-message-out Eye fingerprint | DESCRIPTIVE COMPLETE; INPUT-READ DEVIATION | Full baseline and all ten fixed cuts reconciled; E1/W1 removals destroy the 13-run, and W1 removes 27 of 66 S2 returns. Three target reads across the failed attempt and two owner-directed replays exceeded the original single-read request; no localization inference or gate credit. |
+
+The complete descriptive census shows that removing E1 or W1 destroys the 13-run, while removing E3 gives the largest absolute b, fixed-mask bc and C6 changes. Replays corrected numerical validation and a primary-mask implementation error, but required three target reads in total; the failed step102 localization pilot and the scopes of steps155 and164 remain unchanged.
+
+<!-- /step271-fold -->
+
+<!-- step271-fold sha256:d7fe3a87f43cbb4fe6d9560e69f89eb8468b37c9b10e6fd2cbe56f6d1f441fc7 path:notes/pending/step277_IDEAS_ROWS.md -->
+
+### Step 277 — saved fork-history preparation (partial)
+
+All 13 selection pins authenticated, and the inventory selection contains 3,456 synthetic packets across 20 cohorts. A pre-seal historical-scorer exposure broke the requested access boundary, so the full census and its physical pilot were not run and no fork-history or return results are claimed.
+
+| Tier | Question | Method | Result | Limits |
+| --- | --- | --- | --- | --- |
+| 1 | Can the saved cohort selection be authenticated for a fork-history census? | Check 263 pins and match 172 inventory trial, source, phase, arm, control and language; select completed V2 TB3. | PARTIAL: 13/13 pins match, 3,200 + 256 selected, 20 cohorts; 35,876 preliminary counter checks agree. | Historical numerical scorer displayed before seal; required complete-PASS gate fails. No saved-packet census, physical pilot, return comparison, Eye access or recovery credit. [Report](SAVED_FORK_HISTORY_CENSUS_20261029.md). |
+
+<!-- /step271-fold -->
+
+On October 29, 2026, we generated twenty-four ideas for mechanisms that might make repeated symbols return later after a split.
+We tested four frozen mechanisms on sixteen shared source and key groups each, and all four lowered the early-return share but failed every structure requirement.
+The planted measurement control passed all 2,048 trials, while the fresh messages and scores replayed exactly.
 We folded 10 pending handoffs containing 10 new research rows while preserving their limitations and unfinished stages.
 No readable Eye text appeared, and the next useful test is a sparse temporary reader chart that leaves more short repeated passages intact.
 
