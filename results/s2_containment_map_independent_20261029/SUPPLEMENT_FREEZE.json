@@ -1,0 +1,44 @@
+{
+  "deadline_utc": "2026-10-29T22:12:41Z",
+  "exposure": "All 254 report, main numeric tables and scientific results were previously exposed; one development packet and the two historical control receipts were also compared before this supplemental freeze. No blind claim. The supplemental comparator and final 64/8 replay are frozen before execution and comparison of their results.",
+  "jobs": [
+    {
+      "bytes": 11523,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane13/results/s2_containment_map_independent_20261029/generated/supplement/jobs.json",
+      "sha256": "e395e47399f44c11eed4f15111f48b2ab2888e2cbe57da49e6e9a5315c6be0ce"
+    },
+    {
+      "bytes": 1443,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane13/results/s2_containment_map_independent_20261029/generated/supplement/jobs8.json",
+      "sha256": "1cb10b21150fc89461e294633fba864585ad48f63dd709393bd55aab4a42739b"
+    }
+  ],
+  "scope": [
+    "complete JSON equality of independently regenerated 64 records and 8 separately replayed records against saved main, clean and replay records",
+    "reconstruct all 64 accepted and 61 rejected edit plans, independently validate physical keys and opening relations, hash witnesses",
+    "compare all fresh-result fields, treating historical elapsed_seconds as a positive measured run duration checked against historical UTC stage span, not equality with a new run",
+    "compare 254 MAP_STATUS and INDEPENDENT_AUDIT semantic fields, full rehearsal map and bound fields, control and simulation receipts including deterministic seed replays and CP intervals",
+    "verify all final seals, generated manifest and 234 input closure; compare main and clean finalizer rows; check historical rehearsal failure injections and runtime receipt as provenance",
+    "1e-10 floating tolerance for numerical receipts, exact integers, identities and statuses; saved packet regeneration must match decoded JSON exactly",
+    "seal results and files before comparing"
+  ],
+  "scripts": [
+    {
+      "bytes": 13449,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane13/results/s2_containment_map_independent_20261029/supplement265.py",
+      "sha256": "66607526c7cb1e9e5e83451f4dc960696d894864d1aa5205f406b935ffe6254f"
+    },
+    {
+      "bytes": 4021,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane13/results/s2_containment_map_independent_20261029/replay265.cjs",
+      "sha256": "cdea6712626d79bd013c5dd3b36639dfd618c360170a0f7154c0ff60eab23b6a"
+    },
+    {
+      "bytes": 22338,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane13/results/s2_containment_map_independent_20261029/rebuild265.py",
+      "sha256": "f46d9034ec1a71db978dc9aaa5fb0273e40cea275d8cf11db4c2cd2edd6274ad"
+    }
+  ],
+  "status": "SEALED",
+  "utc": "2026-10-29T19:21:49.925889+00:00"
+}
