@@ -1,8 +1,21 @@
-On October 29, 2026, we independently rebuilt the published map of repeated Eye patterns and matched every reported count and window.
-The map still joins 363 positions into 111 groups, but these are assumptions about hidden text rather than recovered words.
-Fresh artificial messages showed that entire groups are often wrong even when about 90 percent of direct matches are right.
-The stricter random-message check passed, but no tested collection of hard text matches met the required accuracy in every group.
-No readable Eye text appeared, and the next task is to validate a way of filtering unreliable matches before building a solver.
+On October 29, 2026, we tested weighted pattern matches on artificial messages containing short repeated passages.
+The scorer retained 97.91% of the older detector's training passages, but found only 0.00% of fresh copies between sixteen and twenty-three characters long.
+At the fixed confidence cutoff, correct text matches made up 92.38% and 91.23% of the two artificial cipher groups.
+The complete power test failed, so we did not read the Eye messages or build a new map from them.
+No readable Eye text appeared, and the next task is to measure confidence in whole repeated passages on fresh artificial messages before another attempt.
+
+## Weighted alignment — October 29, 2026
+
+Owner/orchestrator Tier 1; frozen synthetic-only power gate, no Eye read/fit, recovery credit or Tier 2. [Report](WEIGHTED_ALIGNMENT_20261029.md).
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier 1 / WA-local | Pattern likelihood retains old passages while allowing imperfect matches. | Two mechanisms, 16 training plants; all offsets and self lags >=8; intervals 12–64. | UNCLEAR for useful attack: 515/526 = 97.91% retained; packing 200/200 each; 12 finite oracles/2323 windows agree. | Candidate retention before filtering; no decode or new Eye signal. |
+| 2026-10-29 / Tier 1 / WA-short | Short copies reach 80% recall at <=10% control FDR. | Frozen discovery line 0.975; 16 fresh plants +16 controls per mechanism. | NOTHING at required operating point: 0/63 = 0.00% recall; control FDR 43.45%; within-plant FDR 11.59%. | This scorer fails; 24 is not a proved information floor. |
+| 2026-10-29 / Tier 1 / WA-edge | One posterior cutoff improves equality precision in both mechanisms. | Train-only tau 0.8; fresh edge truth; detector-matched recall curve. | UNCLEAR / overall gate FAIL: cycle3 P/R 92.38%/53.15%; XGAK 91.23%/59.38%; equal-recall P 91.55%/90.68% versus historical90.3%. | Same-cohort baselines and candidate-domain denominator in report; no threshold retuning. |
+| 2026-10-29 / Tier 1 / WA-eye | Validated weights support one frozen soft Eye skeleton. | Require all power conditions before 64-per-law validation and Eye access. | UNCLEAR / NOT_RUN:0 main plants,0 Eye reads; skeleton/NEW count/p/E1 scores unavailable. | Failed-power stop obeyed; fresh pilot reliability is diagnostic only. |
+
+NEXT: Calibrate a separate alignment-level repeat probability against no-copy controls, then test short-copy localization on fresh synthetic plants.
 
 ## Repeat-map red-team replication — October 29, 2026
 

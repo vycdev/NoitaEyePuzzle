@@ -1,0 +1,163 @@
+{
+  "task": "weighted alignment, Tier1; synthetic only until all gates pass",
+  "frozen_utc": "2026-10-29T03:41:00.421543+00:00",
+  "clock": {
+    "start_utc": "2026-10-29T03:37:43+00:00",
+    "initial_seconds": 197.421543,
+    "monotonic": 921026.491751041,
+    "cap_seconds": 10800,
+    "delivery_reserve_seconds": 600
+  },
+  "inputs": {
+    "allowed": "named method notes/scripts/protocols and exact nine public book pins from fingerprint_catalogue; task synthetic packets",
+    "forbidden_until_stage4": "data/derived/messages.json and all Eye message/map data packets",
+    "private": "never read/hash/search private fixture; no scratch search",
+    "prior_exposure": "all-nine historical published summary already known; no fresh holdout claim"
+  },
+  "plants": {
+    "mechanisms": [
+      "cycle83_cycle3_50",
+      "nonabelian_letter_permutations"
+    ],
+    "base": "unchanged step68 eyeVariant: R1 p .6, motif<=30, in-body copies lags30/35 in bodies1/2; retain other memberships",
+    "short": "2+trial%3 extra phrases, length12+(trial+5*j)%12, two nonoverlapping slots across or within bodies; self lag>=8; reserve openings/base copies; public book chunks; max4096 whole-plan geometry attempts before encryption",
+    "packing": "200 each eye/short, >=190 fit each; if short fails shrink to2extras length12..19 then2extras length12..15 using disjoint pilot IDs; otherwise stop",
+    "controls": "same public-source/opening tree, no planted R1 or short copies; accidental natural repeats retained",
+    "audits": "every packet supplied-key decode, length, exact openings, copy-content and no-double checks"
+  },
+  "trials": {
+    "packing_eye": [
+      12000000,
+      12000199
+    ],
+    "packing_short": [
+      12001000,
+      12001199
+    ],
+    "packing_retry1": [
+      12002000,
+      12002199
+    ],
+    "packing_retry2": [
+      12003000,
+      12003199
+    ],
+    "training": [
+      12100000,
+      12100015
+    ],
+    "pilot_cycle3": [
+      12200000,
+      12200015
+    ],
+    "pilot_full": [
+      12201000,
+      12201015
+    ],
+    "pilot_control_cycle3": [
+      12202000,
+      12202015
+    ],
+    "pilot_control_full": [
+      12203000,
+      12203015
+    ],
+    "main_cycle3": [
+      12300000,
+      12300063
+    ],
+    "main_full": [
+      12301000,
+      12301063
+    ],
+    "main_control_cycle3": [
+      12302000,
+      12302031
+    ],
+    "main_control_full": [
+      12303000,
+      12303031
+    ],
+    "disjoint": "all new IDs>=12000000; stages66-68 IDs<=9280063"
+  },
+  "scoring": {
+    "domain": "c1 trimmed longest earlier opening; every ordered pair/offset, self lag>=8; canonical inverses once",
+    "events": "aligned position-pairs separations2..31, bins2..3/4..7/8..15/16..31; four outcomes neither/both/left-only/right-only repeats; distance1 excluded as deterministic no doubles",
+    "likelihood": "Jeffreys .5 smoothing per bin/outcome, true-repeat versus unrelated probabilities separately per mechanism; mean log ratios across mechanisms for unknown mechanism; imperfect bijectivity admitted",
+    "training": "16 short plants total8/mechanism; true events from explicit planted phrase pairs; background256 deterministic windows/plant length12..40 with<50% character agreement",
+    "windows": "ungapped max internal sum of pair-event LLR over all intervals length12..64 each diagonal; positive score candidates optimal for BOTH start and end; ties shorter/earlier",
+    "retry": "one repair if training refind<95%: union intervals optimal for EITHER start or end, unchanged weights; no further changes",
+    "features": [
+      "window score",
+      "score/length",
+      "column incident LLR",
+      "log length",
+      "literal equality fraction",
+      "contradictions/length",
+      "both-repeat count/length"
+    ],
+    "aggregation": "unique physical pair: best covering window by score, shorter/earlier tie break",
+    "calibration": "pooled ridge logistic, scipy minimize, standardized features, unpenalized intercept, .5*sum(beta^2); all rows up to deterministic sample200000/plant; no test or Eye labels"
+  },
+  "stage1": {
+    "refind": "same pair/offset; candidate covers>=95% detector passage, candidate length<=2*passage; pooled>=95% on16training plants; before posterior threshold",
+    "stop": "after second failure no pilot/main/Eye"
+  },
+  "selection": {
+    "grid": [
+      0.5,
+      0.6,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.925,
+      0.95,
+      0.975,
+      0.99,
+      0.995,
+      0.999
+    ],
+    "tau": "training only: smallest grid achieving precision>=92% and recall>=50% separately; else highest minimum precision among thresholds with>=50% recall both, smaller tie; else .9",
+    "edge_truth": "plaintext character equality; recall denominator union frozen-detector direct edges and explicit planted pairs beyond cuts; all predictions count for precision",
+    "alignment_truth": "same intended pair/offset and>=80% target coverage and>=80% candidate overlap identical span; short bins by target length",
+    "alignment_probability": "mean calibrated edge posteriors within window",
+    "FDR_line": "smallest grid cutoff with>=90% true training alignments else .999; de-duplicate same pair/offset windows at IoU>=.5 by posterior then score",
+    "control_FDR": "selected control alignments / (selected plant+selected control alignments), normalize per packet when sample sizes differ; every control alignment conservatively false; report within-plant truth FDR too",
+    "equal_recall": "evaluate pilot ranked precision at achieved frozen-detector recall on same independent truth denominator; diagnostic curve interpolation, not deployment tuning; require>.903 AND >same-cohort detector precision"
+  },
+  "stage2": {
+    "plants_per_mechanism": 16,
+    "controls_per_mechanism": 16,
+    "gate_a": "16..23 repeat recall>=.80 and control_FDR<=.10",
+    "gate_b": "single frozen tau precision>=.90 and recall>=.50 separately in each mechanism",
+    "gate_c": "equal-recall precision>.903 and >same-cohort detector precision",
+    "failure": "STOP; report information-floor limitations; no main or Eye"
+  },
+  "stage3": {
+    "plants_per_mechanism": 64,
+    "controls_total": 64,
+    "report": "decile reliability with2000 trial-cluster bootstrap seed202610290329; precision/recall mechanism/classsize; entirely-correct classes; short recall12..15/16..19/20..23; control FDR",
+    "amendment": "hash tau and FDR line before any Eye message/map read; no heldout retuning"
+  },
+  "stage4": {
+    "conditional": "gates pass and validation complete within cap",
+    "read": "single data/derived/messages.json read; score nine trimmed c1 bodies; no fit",
+    "outputs": "soft skeleton all candidate edges/posteriors/source and classes>=tau; ranked above-FDR known18/extension/NEW; E1 lag28/E1-W1/E2/partner focus",
+    "null": "reuse actual step68 null packets if stored; traces insufficient; else4chains*2048 burn262144 thin1024, ESS>=400 Rhat<=1.01 endpoints and changed-position guard; plusone p for NEW count, floor1/8193; if insufficient time report p unavailable"
+  },
+  "limits": [
+    "conditional on nine-book manufactured source prior",
+    "soft equality is not decode or cipher SIGNAL",
+    "candidate-domain recall distinguished from all true text equalities",
+    "not-run and undefined values null"
+  ],
+  "resources": {
+    "max_workers_threads": 6,
+    "compute_workers": 1,
+    "thread_limits": "BLAS/OMP1; Node V8 pool1; repository local caches/temp; no subagents",
+    "clock": "check before/after every stage; stop research at cap minus600s"
+  },
+  "delivery": "note compact receipts/generated manifest; pending rows fold/delete; Tier1 ledger five-sentence summary; map build/test; staged artifact budget; commit/push origin main, pull--rebase if rejected; AGENTS unchanged"
+}

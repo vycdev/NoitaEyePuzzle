@@ -1,0 +1,81 @@
+{
+  "status": "POWER_GATE_FAIL_STOP",
+  "gate": {
+    "a": false,
+    "b": true,
+    "c": true
+  },
+  "tau": 0.8,
+  "FDR_line": 0.975,
+  "short_16_23": {
+    "n": 63,
+    "detected": 0,
+    "recall": 0.0
+  },
+  "control_FDR": 0.4344660194174757,
+  "per_mechanism": {
+    "3": {
+      "predictions": 10886,
+      "correct": 10057,
+      "recovered": 8990,
+      "reference_true": 16915,
+      "detector_predictions": 13059,
+      "detector_correct": 11925,
+      "detector_recovered": 11925,
+      "precision": 0.9238471431196031,
+      "recall": 0.5314809340821756,
+      "detector_precision": 0.9131633356305996,
+      "detector_recall": 0.7049955660656222
+    },
+    "4": {
+      "predictions": 9079,
+      "correct": 8283,
+      "recovered": 8244,
+      "reference_true": 13883,
+      "detector_predictions": 12450,
+      "detector_correct": 11178,
+      "detector_recovered": 11178,
+      "precision": 0.912325145941183,
+      "recall": 0.5938197795865447,
+      "detector_precision": 0.8978313253012048,
+      "detector_recall": 0.8051573867319743
+    }
+  },
+  "equal_recall": {
+    "3": {
+      "target_recovered": 11925,
+      "target_recall": 0.7049955660656222,
+      "attainable": true,
+      "predictions": 14990,
+      "precision": 0.9154769846564377,
+      "detector_precision": 0.9131633356305996
+    },
+    "4": {
+      "target_recovered": 11178,
+      "target_recall": 0.8051573867319743,
+      "attainable": true,
+      "predictions": 12430,
+      "precision": 0.9067578439259856,
+      "detector_precision": 0.8978313253012048
+    }
+  },
+  "not_run": {
+    "reason": "Stage2 power gate failed; owner explicitly requires stopping before main/held-out/Eye stages",
+    "stage3": "NOT_RUN",
+    "stage4": "NOT_RUN",
+    "eye_message_reads": 0,
+    "eye_map_reads": 0,
+    "eye_fits": 0,
+    "soft_skeleton_edges_at_tau": null,
+    "new_alignments": null,
+    "new_alignment_p_value": null,
+    "E1_lag28": null,
+    "E1_W1_E2": null,
+    "E1_partner_copy": null,
+    "block_null_scoring": "NOT_RUN",
+    "smallest_attainable_p": null,
+    "qualification": "Unavailable measurements are not zero findings; historical E1 significance is not reused for the new score."
+  },
+  "readable_Eye_text": false,
+  "NEXT": "Calibrate a separate alignment-level repeat probability against no-copy controls, then test short-copy localization on fresh synthetic plants."
+}
