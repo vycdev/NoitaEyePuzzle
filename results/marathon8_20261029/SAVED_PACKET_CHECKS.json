@@ -1,0 +1,105 @@
+{
+  "synthetic_packets_checked": 384,
+  "flatness_integer_checks": 384,
+  "double_checks": 384,
+  "source_paired_trials": 128,
+  "per_body_full_shuffle_multiset_checks": 1152,
+  "distinct_key_hashes_per_arm": {
+    "m8": 128,
+    "full": 128,
+    "shuffled": 128
+  },
+  "all_pass": true,
+  "scoring_AST_functions_identical_to_step82": [
+    "quantile",
+    "flat",
+    "midranks",
+    "rho",
+    "scalars",
+    "exact_ae",
+    "directed",
+    "noncommuting",
+    "triangles",
+    "closures",
+    "score",
+    "summarize"
+  ],
+  "native_scope8_checks": [
+    {
+      "id": "m8",
+      "trial": 85000005,
+      "status": "ok",
+      "closures": 3818,
+      "closure_threshold_matches": true,
+      "noncommuting": 765,
+      "noncommuting_matches": true
+    },
+    {
+      "id": "full",
+      "trial": 85000005,
+      "status": "ok",
+      "closures": 6260,
+      "closure_threshold_matches": true,
+      "noncommuting": 1281,
+      "noncommuting_matches": true
+    },
+    {
+      "id": "shuffled",
+      "trial": 85000005,
+      "status": "ok",
+      "closures": 0,
+      "closure_threshold_matches": true,
+      "noncommuting": 0,
+      "noncommuting_matches": true
+    },
+    {
+      "id": "m8",
+      "trial": 85000000,
+      "status": "ok",
+      "closures": 75,
+      "closure_threshold_matches": true,
+      "noncommuting": 197,
+      "noncommuting_matches": true
+    },
+    {
+      "id": "full",
+      "trial": 85000000,
+      "status": "ok",
+      "closures": 153,
+      "closure_threshold_matches": true,
+      "noncommuting": 219,
+      "noncommuting_matches": true
+    },
+    {
+      "id": "shuffled",
+      "trial": 85000000,
+      "status": "ok",
+      "closures": 0,
+      "closure_threshold_matches": true,
+      "noncommuting": 0,
+      "noncommuting_matches": true
+    },
+    {
+      "id": "m8",
+      "trial": 85000006,
+      "status": "ok",
+      "closures": 81002,
+      "closure_threshold_matches": true,
+      "noncommuting": 1625,
+      "noncommuting_matches": true
+    },
+    {
+      "id": "full",
+      "trial": 85000006,
+      "status": "ok",
+      "closures": 7410,
+      "closure_threshold_matches": true,
+      "noncommuting": 892,
+      "noncommuting_matches": true
+    }
+  ],
+  "shuffled_roundtrip_scope": "Checks occur on original full ciphertext before shuffling. Shuffled outputs are negative controls, not claimed decryptions.",
+  "distinct_supplied_key_packets": 256,
+  "codec_roundtrip_invocations_including_repeated_full": 384,
+  "total_roundtrip_characters_including_repeated_full": 394368
+}

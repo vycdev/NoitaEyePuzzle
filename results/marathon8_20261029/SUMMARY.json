@@ -1,0 +1,62 @@
+{
+  "verdict": "STAGE_A_STOP",
+  "controls": {
+    "m8": {
+      "n": 128,
+      "failed": [],
+      "joint": [
+        99,
+        99
+      ],
+      "doubles": 0
+    },
+    "full": {
+      "n": 128,
+      "failed": [
+        "flatness",
+        "b",
+        "T_b"
+      ],
+      "joint": [
+        107,
+        107
+      ],
+      "doubles": 0
+    },
+    "shuffled": {
+      "n": 128,
+      "failed": [
+        "flatness",
+        "T_b",
+        "passages",
+        "extras",
+        "max_offsets",
+        "closures",
+        "noncommuting",
+        "triangle_agreements",
+        "doubles"
+      ],
+      "joint": [
+        0,
+        0
+      ],
+      "doubles": 1612
+    }
+  },
+  "card_sha256": "a0fedbd60f4910c3f06693886c10c44e4d87a513369d78df200c3b166e70f8e3",
+  "stop_reason": "full also fails flatness because the frozen three-decimal display exceeds the equal stored-exact upper endpoint by 0.00006718597859389774",
+  "new_encoders": {
+    "built": 0,
+    "new": 0,
+    "killed": 0,
+    "partial": 0,
+    "candidate": 0
+  },
+  "source_laws": "NOT RUN",
+  "context_decks": "NOT RUN",
+  "probes": "NOT RUN",
+  "readable_eye_plaintext": false,
+  "control_codec_roundtrip_invocations": 384,
+  "distinct_supplied_key_packets": 256,
+  "raw_eye_reads": 0
+}
