@@ -1,0 +1,717 @@
+{
+  "status": "COMPLETE",
+  "utc": "2026-10-29T08:28:11.782984+00:00",
+  "oracle_status": "PASS",
+  "primary_V": "Canonical iteration58 passage maps, first8aligned positions removed. For each unordered tail-map pair f,g: if they share a nonidentity arrow, add the number of common-domain disagreements; also add the number of starts with both compositions defined and unequal. Sum unnormalized.",
+  "pilot": {
+    "status": "FAIL_STOP_STAGE4",
+    "n": 64,
+    "planned_reference_n": 400,
+    "rank_correction": 3,
+    "reject_reference_count_max": 2,
+    "tests": [
+      {
+        "tracker": "T_v2",
+        "comparisons": [
+          {
+            "deck": "m8",
+            "tracker_against_deck": 7.398400379505588e-05,
+            "deck_against_tracker": 0.7047061533982244
+          },
+          {
+            "deck": "full",
+            "tracker_against_deck": 7.406015419543785e-05,
+            "deck_against_tracker": 0.7828404014169832
+          }
+        ],
+        "conservative_forward": 7.398400379505588e-05,
+        "conservative_reverse": 0.7047061533982244,
+        "passes": false
+      },
+      {
+        "tracker": "T_v4",
+        "comparisons": [
+          {
+            "deck": "m8",
+            "tracker_against_deck": 6.935986589905302e-05,
+            "deck_against_tracker": 0.7031342632416089
+          },
+          {
+            "deck": "full",
+            "tracker_against_deck": 6.940564450863172e-05,
+            "deck_against_tracker": 0.7672108079081219
+          }
+        ],
+        "conservative_forward": 6.935986589905302e-05,
+        "conservative_reverse": 0.7031342632416089,
+        "passes": false
+      }
+    ],
+    "distributions": {
+      "T_v2": {
+        "n": 64,
+        "min": 0,
+        "central95": [
+          0,
+          332
+        ],
+        "median": 15.5,
+        "max": 366,
+        "zeros": 16,
+        "mean": 49.765625
+      },
+      "T_v4": {
+        "n": 64,
+        "min": 0,
+        "central95": [
+          0,
+          351
+        ],
+        "median": 26.0,
+        "max": 375,
+        "zeros": 15,
+        "mean": 58.078125
+      },
+      "m8": {
+        "n": 64,
+        "min": 0,
+        "central95": [
+          0,
+          3376
+        ],
+        "median": 795.0,
+        "max": 3818,
+        "zeros": 2,
+        "mean": 955.984375
+      },
+      "full": {
+        "n": 64,
+        "min": 0,
+        "central95": [
+          0,
+          3182
+        ],
+        "median": 946.5,
+        "max": 3624,
+        "zeros": 2,
+        "mean": 1094.0
+      }
+    },
+    "interpretation": "Empirical plug-in power only, independent reference-count variation integrated exactly. Conservative minimum across both deck priors in each direction; either qualifying direction opens Stage4."
+  },
+  "card": {
+    "T_v2": {
+      "n": 400,
+      "passes": true,
+      "failed": [],
+      "items": [
+        {
+          "item": "flatness",
+          "eye": 155.447,
+          "central95": [
+            84.16553067185978,
+            158.35637779941578
+          ],
+          "rank_le": 386,
+          "rank_ge": 14,
+          "passes": true
+        },
+        {
+          "item": "b",
+          "eye": 110.904,
+          "central95": [
+            56.32876712328767,
+            111.662100456621
+          ],
+          "rank_le": 389,
+          "rank_ge": 11,
+          "passes": true
+        },
+        {
+          "item": "bc",
+          "eye": 92.269,
+          "central95": [
+            56.92574257425743,
+            105.74712643678161
+          ],
+          "rank_le": 332,
+          "rank_ge": 68,
+          "passes": true
+        },
+        {
+          "item": "T_b",
+          "eye": 7116.509,
+          "central95": [
+            6661.2053056516725,
+            7713.113033448673
+          ],
+          "rank_le": 254,
+          "rank_ge": 146,
+          "passes": true
+        },
+        {
+          "item": "T_bc",
+          "eye": 6863.093,
+          "central95": [
+            6662.842880523732,
+            7348.712746858168
+          ],
+          "rank_le": 123,
+          "rank_ge": 277,
+          "passes": true
+        },
+        {
+          "item": "EW_b",
+          "eye": 0.088,
+          "central95": [
+            -0.22502027826692725,
+            0.23431794854707616
+          ],
+          "rank_le": 307,
+          "rank_ge": 93,
+          "passes": true
+        },
+        {
+          "item": "doubles",
+          "total": 0,
+          "packets_with_doubles": 0,
+          "passes": true
+        },
+        {
+          "item": "passages",
+          "threshold": 18,
+          "hits": 266,
+          "unknown": 0,
+          "hit_bounds": [
+            266,
+            266
+          ],
+          "passes": true,
+          "possible_pass": true,
+          "central95": [
+            0,
+            62
+          ]
+        },
+        {
+          "item": "extras",
+          "threshold": 13,
+          "hits": 287,
+          "unknown": 0,
+          "hit_bounds": [
+            287,
+            287
+          ],
+          "passes": true,
+          "possible_pass": true,
+          "central95": [
+            0,
+            62
+          ]
+        },
+        {
+          "item": "max_offsets",
+          "threshold": 4,
+          "hits": 250,
+          "unknown": 0,
+          "hit_bounds": [
+            250,
+            250
+          ],
+          "passes": true,
+          "possible_pass": true,
+          "central95": [
+            0,
+            4
+          ]
+        },
+        {
+          "item": "closures",
+          "threshold": 69,
+          "hits": 265,
+          "unknown": 0,
+          "hit_bounds": [
+            265,
+            265
+          ],
+          "passes": true,
+          "possible_pass": true,
+          "central95": [
+            0,
+            264472
+          ]
+        },
+        {
+          "item": "noncommuting",
+          "threshold": 119,
+          "hits": 170,
+          "unknown": 0,
+          "hit_bounds": [
+            170,
+            170
+          ],
+          "passes": true,
+          "possible_pass": true,
+          "central95": [
+            0,
+            646
+          ]
+        },
+        {
+          "item": "triangle_agreements",
+          "threshold": 25,
+          "hits": 277,
+          "unknown": 0,
+          "hit_bounds": [
+            277,
+            277
+          ],
+          "passes": true,
+          "possible_pass": true,
+          "central95": [
+            0,
+            31
+          ]
+        }
+      ],
+      "joint_hits": 150,
+      "joint_unknown": 0,
+      "V": {
+        "n": 400,
+        "min": 0,
+        "central95": [
+          0,
+          285
+        ],
+        "median": 22.5,
+        "max": 681,
+        "zeros": 98,
+        "mean": 58.595
+      },
+      "languages": {
+        "en": 200,
+        "fi": 200
+      },
+      "roundtrips": 400,
+      "counter_caps": 0
+    },
+    "T_v4": {
+      "n": 400,
+      "passes": false,
+      "failed": [
+        "flatness",
+        "b"
+      ],
+      "items": [
+        {
+          "item": "flatness",
+          "eye": 155.447,
+          "central95": [
+            82.06426484907497,
+            152.53748782862706
+          ],
+          "rank_le": 392,
+          "rank_ge": 8,
+          "passes": false
+        },
+        {
+          "item": "b",
+          "eye": 110.904,
+          "central95": [
+            56.897260273972606,
+            105.0296803652968
+          ],
+          "rank_le": 392,
+          "rank_ge": 8,
+          "passes": false
+        },
+        {
+          "item": "bc",
+          "eye": 92.269,
+          "central95": [
+            58.704081632653065,
+            107.03469079939669
+          ],
+          "rank_le": 338,
+          "rank_ge": 62,
+          "passes": true
+        },
+        {
+          "item": "T_b",
+          "eye": 7116.509,
+          "central95": [
+            6645.505190311419,
+            7524.711649365629
+          ],
+          "rank_le": 281,
+          "rank_ge": 119,
+          "passes": true
+        },
+        {
+          "item": "T_bc",
+          "eye": 6863.093,
+          "central95": [
+            6645.505190311419,
+            7332.434194341943
+          ],
+          "rank_le": 181,
+          "rank_ge": 219,
+          "passes": true
+        },
+        {
+          "item": "EW_b",
+          "eye": 0.088,
+          "central95": [
+            -0.20104216971143843,
+            0.2223293865725251
+          ],
+          "rank_le": 309,
+          "rank_ge": 91,
+          "passes": true
+        },
+        {
+          "item": "doubles",
+          "total": 0,
+          "packets_with_doubles": 0,
+          "passes": true
+        },
+        {
+          "item": "passages",
+          "threshold": 18,
+          "hits": 215,
+          "unknown": 0,
+          "hit_bounds": [
+            215,
+            215
+          ],
+          "passes": true,
+          "possible_pass": true,
+          "central95": [
+            0,
+            58
+          ]
+        },
+        {
+          "item": "extras",
+          "threshold": 13,
+          "hits": 230,
+          "unknown": 0,
+          "hit_bounds": [
+            230,
+            230
+          ],
+          "passes": true,
+          "possible_pass": true,
+          "central95": [
+            0,
+            58
+          ]
+        },
+        {
+          "item": "max_offsets",
+          "threshold": 4,
+          "hits": 191,
+          "unknown": 0,
+          "hit_bounds": [
+            191,
+            191
+          ],
+          "passes": true,
+          "possible_pass": true,
+          "central95": [
+            0,
+            4
+          ]
+        },
+        {
+          "item": "closures",
+          "threshold": 69,
+          "hits": 217,
+          "unknown": 0,
+          "hit_bounds": [
+            217,
+            217
+          ],
+          "passes": true,
+          "possible_pass": true,
+          "central95": [
+            0,
+            177035
+          ]
+        },
+        {
+          "item": "noncommuting",
+          "threshold": 119,
+          "hits": 129,
+          "unknown": 0,
+          "hit_bounds": [
+            129,
+            129
+          ],
+          "passes": true,
+          "possible_pass": true,
+          "central95": [
+            0,
+            500
+          ]
+        },
+        {
+          "item": "triangle_agreements",
+          "threshold": 25,
+          "hits": 186,
+          "unknown": 0,
+          "hit_bounds": [
+            186,
+            186
+          ],
+          "passes": true,
+          "possible_pass": true,
+          "central95": [
+            0,
+            30
+          ]
+        }
+      ],
+      "joint_hits": 101,
+      "joint_unknown": 0,
+      "V": {
+        "n": 400,
+        "min": 0,
+        "central95": [
+          0,
+          233
+        ],
+        "median": 8.0,
+        "max": 613,
+        "zeros": 150,
+        "mean": 39.985
+      },
+      "languages": {
+        "en": 200,
+        "fi": 200
+      },
+      "roundtrips": 400,
+      "counter_caps": 0
+    },
+    "m8": {
+      "n": 400,
+      "passes": true,
+      "failed": [],
+      "items": [
+        {
+          "item": "flatness",
+          "eye": 155.447,
+          "central95": [
+            110.67380720545277,
+            207.49367088607596
+          ],
+          "rank_le": 209,
+          "rank_ge": 191,
+          "passes": true
+        },
+        {
+          "item": "b",
+          "eye": 110.904,
+          "central95": [
+            65.61415525114155,
+            123.97945205479452
+          ],
+          "rank_le": 359,
+          "rank_ge": 41,
+          "passes": true
+        },
+        {
+          "item": "bc",
+          "eye": 92.269,
+          "central95": [
+            67.90421455938697,
+            130.46315789473684
+          ],
+          "rank_le": 202,
+          "rank_ge": 198,
+          "passes": true
+        },
+        {
+          "item": "T_b",
+          "eye": 7116.509,
+          "central95": [
+            6739.705882352941,
+            7509.011534025375
+          ],
+          "rank_le": 255,
+          "rank_ge": 145,
+          "passes": true
+        },
+        {
+          "item": "T_bc",
+          "eye": 6863.093,
+          "central95": [
+            6742.947115384615,
+            7721.648
+          ],
+          "rank_le": 53,
+          "rank_ge": 347,
+          "passes": true
+        },
+        {
+          "item": "EW_b",
+          "eye": 0.088,
+          "central95": [
+            -0.14776353666541728,
+            0.27740898853304213
+          ],
+          "rank_le": 229,
+          "rank_ge": 171,
+          "passes": true
+        },
+        {
+          "item": "doubles",
+          "total": 0,
+          "packets_with_doubles": 0,
+          "passes": true
+        },
+        {
+          "item": "passages",
+          "threshold": 18,
+          "hits": 320,
+          "unknown": 0,
+          "hit_bounds": [
+            320,
+            320
+          ],
+          "passes": true,
+          "possible_pass": true,
+          "central95": [
+            1,
+            73
+          ]
+        },
+        {
+          "item": "extras",
+          "threshold": 13,
+          "hits": 330,
+          "unknown": 0,
+          "hit_bounds": [
+            330,
+            330
+          ],
+          "passes": true,
+          "possible_pass": true,
+          "central95": [
+            1,
+            73
+          ]
+        },
+        {
+          "item": "max_offsets",
+          "threshold": 4,
+          "hits": 321,
+          "unknown": 0,
+          "hit_bounds": [
+            321,
+            321
+          ],
+          "passes": true,
+          "possible_pass": true,
+          "central95": [
+            1,
+            4
+          ]
+        },
+        {
+          "item": "closures",
+          "threshold": 69,
+          "hits": 310,
+          "unknown": 0,
+          "hit_bounds": [
+            310,
+            310
+          ],
+          "passes": true,
+          "possible_pass": true,
+          "central95": null,
+          "central95_endpoint_bounds": [
+            [
+              0,
+              0
+            ],
+            [
+              529625,
+              578838
+            ]
+          ],
+          "null_upper_bound_means": "unbounded",
+          "exact_count_caps": 2
+        },
+        {
+          "item": "noncommuting",
+          "threshold": 119,
+          "hits": 324,
+          "unknown": 0,
+          "hit_bounds": [
+            324,
+            324
+          ],
+          "passes": true,
+          "possible_pass": true,
+          "central95": [
+            0,
+            2940
+          ]
+        },
+        {
+          "item": "triangle_agreements",
+          "threshold": 25,
+          "hits": 322,
+          "unknown": 0,
+          "hit_bounds": [
+            322,
+            322
+          ],
+          "passes": true,
+          "possible_pass": true,
+          "central95": [
+            0,
+            33
+          ]
+        }
+      ],
+      "joint_hits": 292,
+      "joint_unknown": 0,
+      "V": {
+        "n": 400,
+        "min": 0,
+        "central95": [
+          0,
+          2907
+        ],
+        "median": 709.5,
+        "max": 5662,
+        "zeros": 30,
+        "mean": 881.7425
+      },
+      "languages": {
+        "en": 200,
+        "fi": 200
+      },
+      "roundtrips": 400,
+      "counter_caps": 2
+    }
+  },
+  "Eye": {
+    "status": "NOT_COMPUTED",
+    "reason": "too weak at eye length",
+    "Eye_reads": 0
+  },
+  "synthetic_packets": 1456,
+  "supplied_key_roundtrips": 1456,
+  "synthetic_characters": 1495312,
+  "exact_counter_caps": 2,
+  "remaining_closure_threshold_unknown": 0,
+  "readable_Eye_text": false,
+  "unknown_key_fits": 0,
+  "recovery_gate_credit": 0,
+  "new_cipher_SIGNAL": false,
+  "Tier2_promotions": 0,
+  "next_agent_only": "Calibrate an aligned-tail passage selector on fresh two-voice/four-voice tracker and deck plants, measuring map purity and packet-level power before any Eye use."
+}

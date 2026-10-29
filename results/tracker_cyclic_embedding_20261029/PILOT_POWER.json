@@ -1,0 +1,96 @@
+{
+  "status": "FAIL_STOP_STAGE4",
+  "n": 64,
+  "planned_reference_n": 400,
+  "rank_correction": 3,
+  "reject_reference_count_max": 2,
+  "tests": [
+    {
+      "tracker": "T_v2",
+      "comparisons": [
+        {
+          "deck": "m8",
+          "tracker_against_deck": 7.398400379505588e-05,
+          "deck_against_tracker": 0.7047061533982244
+        },
+        {
+          "deck": "full",
+          "tracker_against_deck": 7.406015419543785e-05,
+          "deck_against_tracker": 0.7828404014169832
+        }
+      ],
+      "conservative_forward": 7.398400379505588e-05,
+      "conservative_reverse": 0.7047061533982244,
+      "passes": false
+    },
+    {
+      "tracker": "T_v4",
+      "comparisons": [
+        {
+          "deck": "m8",
+          "tracker_against_deck": 6.935986589905302e-05,
+          "deck_against_tracker": 0.7031342632416089
+        },
+        {
+          "deck": "full",
+          "tracker_against_deck": 6.940564450863172e-05,
+          "deck_against_tracker": 0.7672108079081219
+        }
+      ],
+      "conservative_forward": 6.935986589905302e-05,
+      "conservative_reverse": 0.7031342632416089,
+      "passes": false
+    }
+  ],
+  "distributions": {
+    "T_v2": {
+      "n": 64,
+      "min": 0,
+      "central95": [
+        0,
+        332
+      ],
+      "median": 15.5,
+      "max": 366,
+      "zeros": 16,
+      "mean": 49.765625
+    },
+    "T_v4": {
+      "n": 64,
+      "min": 0,
+      "central95": [
+        0,
+        351
+      ],
+      "median": 26.0,
+      "max": 375,
+      "zeros": 15,
+      "mean": 58.078125
+    },
+    "m8": {
+      "n": 64,
+      "min": 0,
+      "central95": [
+        0,
+        3376
+      ],
+      "median": 795.0,
+      "max": 3818,
+      "zeros": 2,
+      "mean": 955.984375
+    },
+    "full": {
+      "n": 64,
+      "min": 0,
+      "central95": [
+        0,
+        3182
+      ],
+      "median": 946.5,
+      "max": 3624,
+      "zeros": 2,
+      "mean": 1094.0
+    }
+  },
+  "interpretation": "Empirical plug-in power only, independent reference-count variation integrated exactly. Conservative minimum across both deck priors in each direction; either qualifying direction opens Stage4."
+}

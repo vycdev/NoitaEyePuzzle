@@ -1,3 +1,25 @@
+On October 29, 2026, we tested whether repeated passages from two music-based encoders obey one shared circular ordering.
+The fixed test passed its three small examples, but its pilot could not distinguish individual artificial packets reliably enough to measure the Eye messages.
+In four hundred new packets per encoder, all six structural patterns appeared together 150 times with two voices, 101 times with four voices, and 292 times with the deck model.
+The complete pattern checklist passed for two voices, failed for four voices, and passed for the deck model.
+No readable Eye text appeared, and the next task is to identify aligned passage tails more accurately using artificial messages before any Eye measurement.
+
+## Tracker cyclic-embedding test — October 29, 2026
+
+Owner/orchestrator Tier1. [Report](TRACKER_CYCLIC_EMBEDDING_TEST_20261029.md); [summary](../results/tracker_cyclic_embedding_20261029/SUMMARY.json). No readable Eye text or unknown-key fit.
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier1 / TCE-oracles | Shared cycle powers yield zero trimmed-map obstructions. | Freeze one V before plants; three hand oracles, 256 independent and relabel checks. | NOTHING / PASS: V=0,2,165; wrapper=2. | Necessary proxy, not exact deletion distance; no Eye use. |
+| 2026-10-29 / Tier1 / TCE-power | One packet separates tracker and deck laws with >=80% power. | 64 fresh each T_v2/T_v4/m8/full; both rank directions, corrected3, planned400 reference. | NOTHING / FAIL: forward 0.00006936–0.00007406; reverse 0.70313–0.78284. | Too weak at eye length; Stage4 NOT_COMPUTED, Eye reads=0. |
+| 2026-10-29 / Tier1 / TCE-T_v2 | Frozen tracker/deck law meets the full fingerprint at n400. | 200 EN/200 FI, source-paired, unchanged card/sampler/counter. | UNCLEAR / PASS: six hits 266/287/250/265/170/277; joint 150+0 unknown /400; failures none; zero doubles. | Nine-book manufactured prior; capped closure uncertainty retained; no universal family exclusion or recovery credit. |
+| 2026-10-29 / Tier1 / TCE-T_v4 | Frozen tracker/deck law meets the full fingerprint at n400. | 200 EN/200 FI, source-paired, unchanged card/sampler/counter. | UNCLEAR / PARTIAL: six hits 215/230/191/217/129/186; joint 101+0 unknown /400; failures flatness, b; zero doubles. | Nine-book manufactured prior; capped closure uncertainty retained; no universal family exclusion or recovery credit. |
+| 2026-10-29 / Tier1 / TCE-m8 | Frozen tracker/deck law meets the full fingerprint at n400. | 200 EN/200 FI, source-paired, unchanged card/sampler/counter. | UNCLEAR / PASS: six hits 320/330/321/310/324/322; joint 292+0 unknown /400; failures none; zero doubles. | Nine-book manufactured prior; capped closure uncertainty retained; no universal family exclusion or recovery credit. |
+
+NEXT: Calibrate an aligned-tail passage selector on fresh two-voice/four-voice tracker and deck plants, measuring map purity and packet-level power before any Eye use.
+
+## Previous daily summary and ledger
+
 On October 29, 2026, we tested why a music-based encoder preserves repeated artificial messages.
 A mathematical rule explains some repeated tails, but a small exact example proves that two starting states need never synchronize.
 Two and four voices kept the required patterns in the new small comparisons, while removing loudness or space behavior lost some of them.
