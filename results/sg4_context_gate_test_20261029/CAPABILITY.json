@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "pass_capability": true,
+  "pilot_n": 48,
+  "by_n": {
+    "48": {
+      "n": 48,
+      "E8_detections": 3626,
+      "E8_power": 0.88525390625,
+      "lower95": 0.8767362549023916,
+      "pass_power": true,
+      "S2_detections": 4095,
+      "S2_power": 0.999755859375,
+      "joint_detections": 3625,
+      "joint_power": 0.885009765625,
+      "joint_lower95": 0.8764846738703831,
+      "mean_E8_decrease": 0.10060002651914378,
+      "mean_S2_increase": 14.979242960611979,
+      "planted_ties": {
+        "min": 0,
+        "max": 0
+      },
+      "magnitude": {
+        "detections": 3565,
+        "power": 0.870361328125,
+        "lower95": 0.861410260921472,
+        "all_exact_decisions_certified": true,
+        "replications": 4096,
+        "max_scale": 1000000,
+        "seconds": 2.490433208993636
+      },
+      "integer_counts_and_opportunity_caps": true
+    },
+    "64": {
+      "n": 64,
+      "E8_detections": 3966,
+      "E8_power": 0.96826171875,
+      "lower95": 0.9633786602325697,
+      "pass_power": true,
+      "S2_detections": 4096,
+      "S2_power": 1.0,
+      "joint_detections": 3966,
+      "joint_power": 0.96826171875,
+      "joint_lower95": 0.9633786602325697,
+      "mean_E8_decrease": 0.1006627482101769,
+      "mean_S2_increase": 15.055007934570312,
+      "planted_ties": {
+        "min": 0,
+        "max": 0
+      },
+      "magnitude": {
+        "detections": 3902,
+        "power": 0.95263671875,
+        "lower95": 0.9468108184231314,
+        "all_exact_decisions_certified": true,
+        "replications": 4096,
+        "max_scale": 100000,
+        "seconds": 2.6374669999349862
+      },
+      "integer_counts_and_opportunity_caps": true
+    }
+  },
+  "actual_tied_floor": {
+    "n": 32,
+    "complete": 32,
+    "missing": 0,
+    "positive": 25,
+    "negative": 7,
+    "ties": 0,
+    "mean_difference": 0.14657167948961608,
+    "median_difference": 0.16542832167832172,
+    "p": 0.0010512007866054773,
+    "numerator": 4514873,
+    "denominator": 4294967296,
+    "attainable_raw_floor": 2.3283064365386963e-10,
+    "test": "one-sided exact paired sign test, TB3 E8 minus arm E8; ties removed at fixed1e-12 tolerance; binomial(positive+negative,.5) inclusive upper tail"
+  },
+  "TB3_self_floor": 1.0,
+  "proxy_variance": {
+    "E8": 0.03963849392138457,
+    "S2": 243.47479838709677,
+    "sample_n": 32,
+    "orientation": "GX-S0 minus TB3-S0"
+  },
+  "scope": "conditional score-level proxy planning, no fresh physical packets"
+}

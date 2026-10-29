@@ -1,0 +1,24 @@
+{
+  "replications": 4096,
+  "seed": 248900001,
+  "sample_sizes": [
+    48,
+    64
+  ],
+  "alternative": {
+    "E8_decrease": 0.1,
+    "S2_increase": 15
+  },
+  "proxy": "unchanged saved GX-S0 versus TB3-S0",
+  "integer_rounding": "same as238; S2 stochastic rounding then early stochastic rounding; no clipping",
+  "balance": "equal EN/FI with replacement within strata",
+  "binding": "E8 positive mean and exact inclusive paired sign p<.01; one-sided95 CP power lower>=.80",
+  "S2": "sign diagnostic and joint power also reported; not binding",
+  "magnitude": "exact rational paired sign-flip permutation decisions certified by integer-DP bounds; diagnostic only",
+  "code_pin": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/sg4_context_gate_test_20261029/capability.py",
+    "bytes": 7029,
+    "sha256": "10d817645f5e59dc74f5c4a33e3e299268bf92241349c460e78c04798f56ac61"
+  },
+  "frozen_before_power_utc": "2026-10-29T18:38:31.278658+00:00"
+}
