@@ -1,0 +1,5 @@
+'use strict';
+const fs=require('fs');let rows=fs.readFileSync(process.argv[2],'utf8').trim().split('\n').map(JSON.parse),g={};
+for(const p of rows){let s=p.identity,key=[s.id,s.language,s.stage].join('/');let o=g[key]||(g[key]={packets:0,runs:0,ticks:0,visited:0,bank:0,visitedOnly:0,contextBankFailure:0,contextOmissionFailure:0,contextRawFailure:0,contextSuffix:0,rawSuffix:0,bankSuffix:0,contextRawUnequal:0,rawBankUnequal:0,tokenEqual:0,phaseEqual:0});o.packets++;
+ for(const r of p.runs){o.runs++;o.ticks+=r.length;let visited=r.firstArrow===null,bank=r.firstBank===null;o.visited+=visited;o.bank+=bank;o.visitedOnly+=visited&&!bank;o.contextBankFailure+=r.ticks.some(t=>t.context&&!t.instantBank);o.contextOmissionFailure+=r.ticks.some(t=>t.context&&!t.instantOmission);o.contextRawFailure+=r.ticks.some(t=>t.context&&!t.instantRaw);o.contextSuffix+=r.contextSuffix!==null;o.rawSuffix+=r.rawSuffix!==null;o.bankSuffix+=r.bankSuffix!==null;o.contextRawUnequal+=r.contextSuffix!==r.rawSuffix;o.rawBankUnequal+=r.rawSuffix!==r.bankSuffix;o.tokenEqual+=r.ticks.filter(t=>t.token).length;o.phaseEqual+=r.ticks.filter(t=>t.phase).length;}}
+console.log(JSON.stringify(g,null,2));

@@ -1,0 +1,3 @@
+| 2026-10-29 / Tier1 / cyclic bank independent rebuild | Independent synthetic physical, interval and covariance replay of the four saved mechanisms. | 224 pinned packets, 6,575 runs, 190,335 ticks; separately validated, then compared after seal. | 2,849 visited / 788 fixed-bank survivors; 2,015,125 historical scientific fields match. | Exposed selected cohort; no Eye fit, population inference or gate credit; pipeline controls are narrower than requested. |
+
+The independent rebuild reproduces the saved study's survivor and suffix results, including unequal suffix starts despite equal existence totals. Its comparison is informed by exposed aggregates, and its serial exporter did not test a worker-supervisor or hashed-footer failure path.
