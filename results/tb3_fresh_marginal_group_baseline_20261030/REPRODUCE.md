@@ -7,3 +7,12 @@ PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python -B results/tb3_f
 ```
 
 The original run used `PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python -B results/tb3_fresh_marginal_group_baseline_20261030/run_366.py` after the fixture and 16-record V2 preparation replay; it is not safe to rerun into existing names. Extra checks are `.../audit_366.py`, `.../extra_fixture_366.py`, and `.../rehash_audit_366.py`; the latter two require their own nonexistent generated destinations. Historical named replay used `worker_historical_366.cjs`, EDIT_NAMESPACE=121000000 and the exact lane-8 `generated/replay_jobs.json` and `generated/replay_packets.jsonl`.
+
+The continuation accepts an empty destination under this task’s `generated/` directory. For example, from the repository root:
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python -B results/tb3_fresh_marginal_group_baseline_20261030/continuation_366.py results/tb3_fresh_marginal_group_baseline_20261030/generated/NEW_CONTINUATION
+PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python -B results/tb3_fresh_marginal_group_baseline_20261030/render_366.py results/tb3_fresh_marginal_group_baseline_20261030/generated/NEW_CONTINUATION/main results/tb3_fresh_marginal_group_baseline_20261030/generated/NEW_CONTINUATION/report.md
+```
+
+The continuation reconstructs the original frozen jobs, not fresh draws. Its regenerated report and status seal cannot retroactively precede exposure of the original results.
