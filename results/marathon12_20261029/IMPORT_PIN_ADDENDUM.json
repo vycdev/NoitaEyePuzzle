@@ -1,0 +1,14 @@
+{
+  "utc": "2026-10-29T14:13:04.384923+00:00",
+  "status": "DISCLOSED pre-run metadata pin omission; no protocol rewrite",
+  "file": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/selection_matched_families_20261028/PROTOCOL.json",
+    "bytes": 15407,
+    "sha256": "b72a92b2b9bbdb100a3ff6892c7900652533a0caddb7b22807178926c8c8eb29"
+  },
+  "matches_preexisting_git_blob": true,
+  "git_blob": "e969bfd7bbe65c8861028c0f93236b8d07bbdde8",
+  "call_site": "scripts/selection_matched_families_plants_20261028.cjs:8 reads .laws at module initialization",
+  "usage": "LAWS is used only by that module key()/run(), neither called by step124. The imported module is reached through fingerprint_catalogue. Step124 calls Q.source(A), K.makeKey(16), our fixed key factories, D.detect, Q.measure(S2) and B.measure(C6); no selection_matched_families source/key/packet/run is called.",
+  "effect": "The omitted list cannot select any tested model/source/key on these call paths. Scientific code, actual source manifests/books, card, settings and selection rules were pinned before generation. Original protocol/hash retained; this file is a later provenance supplement, not retroactive freeze credit."
+}

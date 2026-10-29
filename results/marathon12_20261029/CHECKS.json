@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "protocol_sha256": "8c76fc443f82403bc83d4597989f4300fc62bcbd811ef8ebbb5f5534db36e56b",
+  "worker_syntax": "node --check PASS",
+  "python_syntax_files": 9,
+  "diff_whitespace": "git diff --check PASS",
+  "scientific_checks": [
+    "VALIDATION.json",
+    "SAVED_AUDIT.json"
+  ],
+  "freeze_preserved": true,
+  "import_pin_omission": "Disclosed unused legacy LAWS metadata, unchanged preexisting Git blob",
+  "map_build": "NOT RUN side lane instruction",
+  "shared_ledger_writes": false,
+  "resources": "All awaited task workers exited; no detached helpers",
+  "research_complete_seconds": 492.507121,
+  "saved_audit_complete_seconds": 563.942919,
+  "delivery_clock": 825.537007,
+  "artifact_budget": {
+    "command": "python scripts/check_artifact_budget.py",
+    "status": "PASS",
+    "initial_staged_results_files": 27,
+    "initial_staged_results_bytes": 535850,
+    "largest_blob": 196080
+  },
+  "staged_whitespace": "PASS",
+  "only_owned_paths_staged": true,
+  "precommit_head": "b888ed637b66f5bddb88432acf81fe532d205571"
+}
