@@ -1,0 +1,6 @@
+import json,time
+import runner345 as R,report345 as P
+R.clock('pilot clean replay start');t=time.monotonic();ids=[345010000,345010005];p=R.export('pilot_rebuild',ids,'pilot');r=R.process(p,ids,'pilot_rebuild');s=R.process(R.G/'pilot_packets.jsonl',ids,'pilot_rescored');assert (R.G/'pilot_packets.jsonl').read_bytes()==p.read_bytes();assert json.loads((R.G/'pilot_rebuild_scores.json').read_text())==json.loads((R.G/'pilot_rescored_scores.json').read_text());assert json.loads((R.G/'pilot_rebuild_report.json').read_text())==json.loads((R.G/'pilot_rescored_report.json').read_text());a=P.render('pilot_rebuild');P.render('pilot_rescored');assert json.loads((R.G/'pilot_rebuild_rendered.json').read_text())==json.loads((R.G/'pilot_rescored_rendered.json').read_text());elapsed=time.monotonic()-t
+# Upper bound charges 2x the two-group original+clean replay; delivery reserve 1200s.
+initial=74.435;forecast=2*(initial+elapsed)*8
+R.dump(R.P/'PILOT.json',{'ids':ids,'language':['fi','en'],'original_plus_null':48,'physical_characters':r['physical_chars'],'initial_seconds':initial,'rebuild_and_double_rescore_seconds':elapsed,'conservative_2x_16group_forecast_seconds':forecast,'actual_remaining_before_pilot':10290,'delivery_reserve_seconds':1200,'identical_packets_scores_and_report':True,'advance':forecast<10290-1200});R.clock('pilot replay checkpoint')
