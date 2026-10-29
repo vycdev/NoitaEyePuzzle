@@ -148,7 +148,7 @@ The frozen **NO SHIFT** condition holds: EyeN6 andN3 are inside every requested 
 
 Same-seed replay SHA-256 `939d58fe719a04a140b04a6a67e27abbe558db06316d42cbe2d5ec3a46952e26`. All explicit research inputs are preserved and rechecked. Packet data,job arrays,logs,temp/cache remain ignored under generated/,with GENERATED_MANIFEST.json and REPRODUCE.md.
 
-Delivery handoffs folded into IDEAS and the research map,then deleted: step102_IDEAS_ROWS.md(6rows);6 total rows,plus5own rows.
+Delivery handoffs folded into IDEAS and the research map,then deleted: step102_IDEAS_ROWS.md(6rows), step101_IDEAS_ROWS.md(20rows);26 total rows,plus5own rows.
 
 No private fixture,scratch search,historical plaintext answer,game/save/login,download/install,contact,external research post,other-process intervention,system/power setting or event-log access occurs. No readable Eye plaintext,key fit,cipher SIGNAL,Tier2 promotion or recovery-gate credit is claimed. The owner98%-plus-proven-equivalence gate remains unchanged.
 

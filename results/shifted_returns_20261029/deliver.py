@@ -2,6 +2,7 @@
 import importlib.util
 import json
 import math
+import os
 from pathlib import Path
 import re
 import sys
@@ -16,12 +17,20 @@ def cell(d):return f"{fmt(d['median'])} [{fmt(d['central95'][0])}, {fmt(d['centr
 def table(headers,rows):return '\n'.join(['| '+' | '.join(headers)+' |','| '+' | '.join(['---']*len(headers))+' |']+['| '+' | '.join(map(str,r))+' |' for r in rows])
 def row_count(text):
     return sum(1 for line in text.splitlines() if line.startswith('|') and
-      line.split('|')[1].strip().lower() not in ['id','tier','date','date / tier / id'] and
+      line.split('|')[1].strip().lower() not in ['id','tier','tier1 row','date','date / tier / id'] and
       not re.match(r'^\|[\s:|-]+\|?$',line))
+def normalize_links(text,parent):
+    def fix(m):
+        target=m.group(1)
+        if '://' in target:return m.group(0)
+        p=(parent/target).resolve()
+        if p.is_relative_to(ROOT) and p.is_file():return ']('+os.path.relpath(p,ROOT/'notes')+')'
+        return m.group(0)
+    return re.sub(r'\]\(([^)]+)\)',fix,text)
 def integrate():
     folded=[];texts=[]
     for p in sorted((ROOT/'notes/pending').glob('*_IDEAS_ROWS.md')):
-        b,pin=M.blob(p);text=b.decode();lines=text.splitlines()
+        b,pin=M.blob(p);text=normalize_links(b.decode(),p.parent);lines=text.splitlines()
         count=row_count(text)
         folded.append(dict(**pin,rows=count));texts.append(text);p.unlink()
     ledger=ROOT/'notes/IDEAS.md';old=M.blob(ledger)[0].decode()
@@ -64,9 +73,10 @@ def late():
     M.clock('Stage5 late handoff before');h=M.read(OUT/'HOUSEKEEPING.json');texts=[]
     data=M.read('data/research-map.json');node=next(n for n in data['nodes'] if n['id']=='fingerprint-catalogue')
     for p in sorted((ROOT/'notes/pending').glob('*_IDEAS_ROWS.md')):
-        b,pin=M.blob(p);text=b.decode();h['folded'].append(dict(**pin,rows=row_count(text)));texts.append(text)
+        b,pin=M.blob(p);text=normalize_links(b.decode(),p.parent);h['folded'].append(dict(**pin,rows=row_count(text)));texts.append(text)
         # This is a documentation handoff, not a recomputation or research-input read.
-        node['observed']+=' '+p.stem+' handoff: '+text.split('\n\n')[0]
+        paragraph=next(v.strip() for v in text.split('\n\n') if v.strip() and not v.lstrip().startswith(('#','|')))
+        node['observed']+=' '+p.stem+' handoff: '+paragraph
         node['limits']+=' '+p.stem+' integrated as documentation only; step103 computes no message/cluster cuts and reruns no handoff research.'
         for target in re.findall(r'\]\(([^)]+\.md)\)',text):
             target=(ROOT/'notes'/target).resolve()
