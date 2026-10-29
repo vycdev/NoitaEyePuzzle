@@ -1,5 +1,5 @@
 | Step | Tier | Idea | Outcome | Evidence |
 |---|---|---|---|---|
-| 360 | 1 | Fresh independent replication of structure-floor corruption sensitivity | INCOMPLETE; no scientific draws or floor counts | [Preparation and limitations](../STRUCTURE_FLOOR_DAMAGE_FRESH_REPLICATION_20261030.md) |
+| 360 | 1 | Fresh independent replication of structure-floor corruption sensitivity under step 234 V2 TB3 | Descriptive replication: all-six 35/64 at zero to 14/64 at 3/4 selection; no Eye fit or exclusion | [Report](../STRUCTURE_FLOOR_DAMAGE_FRESH_REPLICATION_20261030.md) |
 
-The 234 V2 dependency closure and balanced fresh seed lists were checked, and initial independent damage-policy checks passed. The required production rehearsal and scientific replication were not completed, so this adds no evidence about floor sensitivity.
+The fresh synthetic cohort showed fewer all-six floor hits at high selection, with substantial overlap effects and later witness restorations. Independent audits and full seed regeneration passed, but the result remains conditional on the fixed source and shared books and says nothing about legal damaged ciphertext or Eye plaintext.

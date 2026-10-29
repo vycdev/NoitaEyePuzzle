@@ -20,13 +20,14 @@ def damage(original,witnesses,trial,quota):
  for idx in ids[:n]:
   h=witnesses[idx];j=h['j'];row=p[j]
   if not kernel(p,h):log.append({'id':idx,'status':'already_broken','edits':[]});continue
-  sites=range(max(h['other_start'],cuts[j]),h['other_end']);choice=None
+  sites=range(max(h['other_start'],cuts[j]),h['other_end']);choice=None;attempts=[]
   for prefer in (True,False):
    for t in sites:
     old=row[t]
     for v in range(83):
      if v==old:continue
-     row[t]=v;ok=(not prefer or no_double(row,t)) and not kernel(p,h);row[t]=old
+     row[t]=v;eligible=not prefer or no_double(row,t);broken=not kernel(p,h) if eligible else None;row[t]=old
+     attempts.append([int(prefer),t,v,eligible,broken]);ok=eligible and broken
      if ok:choice=[(t,v)];break
     if choice:break
    if choice:break
@@ -40,7 +41,9 @@ def damage(original,witnesses,trial,quota):
       for w in range(83):
        if w==b:continue
        row[u]=w
-       if (not prefer or (no_double(row,t) and no_double(row,u))) and not kernel(p,h):choice=[(t,v),(u,w)]
+       eligible=not prefer or (no_double(row,t) and no_double(row,u));broken=not kernel(p,h) if eligible else None
+       attempts.append([int(prefer),t,v,u,w,eligible,broken])
+       if eligible and broken:choice=[(t,v),(u,w)]
        row[u]=b
        if choice:break
       row[t]=a
@@ -50,7 +53,7 @@ def damage(original,witnesses,trial,quota):
   changes=[]
   if choice:
    for t,v in choice:changes.append([j,t,row[t],v]);row[t]=v
-  log.append({'id':idx,'status':'broken' if choice else 'UNBREAKABLE','edits':changes})
+  log.append({'id':idx,'status':'broken' if choice else 'UNBREAKABLE','edits':changes,'attempts':attempts})
  broken=[i for i,h in enumerate(witnesses) if not kernel(p,h)]
  for e in log:e['final_broken']=e['id'] in broken
  return p,log,broken
