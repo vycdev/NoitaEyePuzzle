@@ -1,0 +1,110 @@
+[
+  {
+    "id": "C3",
+    "persona": "Rubik speedcuber",
+    "spec": "Common S followed on its input sites by disjoint 3-cycles; adjacent cycle-count mixture matches frozen m16 displaced-point mean.",
+    "new": true,
+    "overlap": "IDEAS IM6-M04; marathon8b B01; earlier cycle3 is a single cycle, not this matched-support multi-cycle prior.",
+    "nondeck": false,
+    "no_double": "LC repairs the next read bank; other decks enforce U[a](R) excludes r[a]"
+  },
+  {
+    "id": "BR",
+    "persona": "Cable knitter",
+    "spec": "Common S with one rotation of a contiguous cyclic run; run-length mixture matches frozen support mean; random nonzero internal rotation.",
+    "new": true,
+    "overlap": "IDEAS marathon2 M03 packet reversal and IM6-M15 reversal; neither is a matched-support contiguous-run rotation prior.",
+    "nondeck": false,
+    "no_double": "LC repairs the next read bank; other decks enforce U[a](R) excludes r[a]"
+  },
+  {
+    "id": "AT",
+    "persona": "Noita-era Lua table programmer",
+    "spec": "Common S with a sampled disjoint matching of adjacent site transpositions on the 83-ring; matching-size mixture matches support mean.",
+    "new": true,
+    "overlap": "IDEAS IM8B-B01 uses 24 place-notation rows plus a lead, not a single calibrated disjoint adjacent matching.",
+    "nondeck": false,
+    "no_double": "LC repairs the next read bank; other decks enforce U[a](R) excludes r[a]"
+  },
+  {
+    "id": "LC",
+    "persona": "Noita-era Lua table programmer",
+    "spec": "Emit D[r[a]]; literal left update T[a] composed D composed S, then smallest cyclic site rotation whose read bank excludes the emitted face.",
+    "new": true,
+    "overlap": "IDEAS S2RT V2 literal left composition emits doubles; this deterministic post-update repair changes that law.",
+    "nondeck": false,
+    "no_double": "LC repairs the next read bank; other decks enforce U[a](R) excludes r[a]"
+  },
+  {
+    "id": "CH8",
+    "persona": "Noita-era Lua table programmer",
+    "spec": "M08 previous-letter chart plus cumulative phase; enumerate full chart with readers first, exclude last face, take first A as injective bank.",
+    "new": false,
+    "overlap": "IDEAS IM6-M08 and M8B-D_M08; explicit repair extension, not a new context mechanism.",
+    "nondeck": true,
+    "no_double": "Each current bank is injective and excludes previous output"
+  },
+  {
+    "id": "CH9",
+    "persona": "Noita-era Lua table programmer",
+    "spec": "M09 two-letter shift plus cumulative phase; enumerate readers then remaining sites, exclude last face, take first A.",
+    "new": false,
+    "overlap": "IDEAS IM6-M09 and M8B-D_M09; explicit repair extension.",
+    "nondeck": true,
+    "no_double": "Each current bank is injective and excludes previous output"
+  },
+  {
+    "id": "RG",
+    "persona": "Contra-dance caller",
+    "spec": "Two legal 16-transposition action tables share one common S/read bank; apply current table and toggle regime after SPACE.",
+    "new": true,
+    "overlap": "IDEAS IM8B-J02 alternating sheds and IM6-M05 word charts do not use two shared-S sparse action tables.",
+    "nondeck": false,
+    "no_double": "LC repairs the next read bank; other decks enforce U[a](R) excludes r[a]"
+  },
+  {
+    "id": "CC",
+    "persona": "Rubik speedcuber",
+    "spec": "Common S perturbed by a commutator of two random 5-cycles for each letter; reject illegal reader transition.",
+    "new": false,
+    "overlap": "IDEAS IM6-M04 already tests a commutator prior; this restricted move variant receives no novelty credit.",
+    "nondeck": false,
+    "no_double": "LC repairs the next read bank; other decks enforce U[a](R) excludes r[a]"
+  },
+  {
+    "id": "PS",
+    "persona": "Printer compositor",
+    "spec": "Bounded eight-directive LIFO imposition stack: nonspace pushes a keyed fold, SPACE pops; reconstruct folded signature order, phase-shift, exclude last face.",
+    "new": true,
+    "overlap": "IDEAS IM7-H02 LZ78 phrase trie and IM6-M16 bounded phrase cache do not implement a LIFO fold-stack bank.",
+    "nondeck": true,
+    "no_double": "Each current bank is injective and excludes previous output"
+  },
+  {
+    "id": "TA",
+    "persona": "Tide-table computer",
+    "spec": "Letter-driven phases modulo 7,11,13 add rounded harmonic components to an 83-phase bank; exclude last face.",
+    "new": false,
+    "overlap": "IDEAS IM6-M13 two pin wheels; harmonic multi-component form is an extension.",
+    "nondeck": true,
+    "no_double": "Each current bank is injective and excludes previous output"
+  },
+  {
+    "id": "RB",
+    "persona": "Noita-era Lua table programmer",
+    "spec": "Seven-slot overwrite ring with two tapped cells and letter-driven accumulator; injective bank excludes last face.",
+    "new": false,
+    "overlap": "IDEAS IM5-U3 / IM7-L01 finite register and accumulator; storage/transition variant receives no novelty credit.",
+    "nondeck": true,
+    "no_double": "Each current bank is injective and excludes previous output"
+  },
+  {
+    "id": "BX",
+    "persona": "Cable knitter",
+    "spec": "Per letter exchange two contiguous equal stitch groups of random width 5..16, followed by common S, with legal readers.",
+    "new": true,
+    "overlap": "IDEAS marathon1 pile gather and marathon2 M03 packet reversal operate on whole packs, not one keyed local two-group crossing.",
+    "nondeck": false,
+    "no_double": "LC repairs the next read bank; other decks enforce U[a](R) excludes r[a]"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "candidate": "C3",
+  "formula": "83! * 82! * [83/(83-A) * C(83-A,A) * A!] * [sum(k=8,9) 83!/((83-3k)! 3^k k!)]^A",
+  "qualification": "Parameter-support upper bounds for the mechanical model, NOT key entropy, PRNG seed complexity or a count of distinct cipher functions. Reader-legality rejection and factorization duplicates can only reduce them. C3 is conjugation invariant, so its free slot gauge removes exactly83! parameter tuples. No actual key fitted; no newly deduced key bits.",
+  "cells": {
+    "EN": {
+      "A": 27,
+      "deck_bits": 413.8993006704089,
+      "common_cycle_bits": 407.5242612390619,
+      "ordered_independent_reader_bits": 146.4180334789361,
+      "per_letter_action_bits": 132.5131791167294,
+      "raw_mechanical_upper_bits": 4545.6974315401,
+      "after_free_slot_gauge_upper_bits": 4131.798130869692,
+      "deduced_key_bits": 0
+    },
+    "FI": {
+      "A": 30,
+      "deck_bits": 413.8993006704089,
+      "common_cycle_bits": 407.5242612390619,
+      "ordered_independent_reader_bits": 157.50334763667038,
+      "per_letter_action_bits": 132.5131791167294,
+      "raw_mechanical_upper_bits": 4954.322283048023,
+      "after_free_slot_gauge_upper_bits": 4540.422982377614,
+      "deduced_key_bits": 0
+    }
+  }
+}

@@ -1,0 +1,28 @@
+# Step95 Tier1 rows for lane1 integration
+
+We tested twelve new or repaired scrambling rules on artificial messages and found one rule with disjoint three-cycles that passes the joint card-and-return screen. Matching the average number of moved points did not make the three action shapes agree, and no readable Eye text or recovered Eye key appeared.
+
+| Date / tier / ID | Hypothesis | Test | Result | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier1 / M9-oracles | Saved m16 references remain exact. | Four step92 complete packet byte replays and exact card/S2 rescoring. | PASS4/4; frozen displacement mean3035/114=26.622807. | No new m16/full reference draws; synthetic only. |
+| 2026-10-29 / Tier1 / M9-C3 | Frozen C3 encoder meets joint card-v2/S2. | 32pilot +128main, exact decoder, zero doubles. | CANDIDATE; S2 median111 [55,188]; failures none. | New scoped mechanism; source/key prior only, no Eye fit or recovery credit. |
+| 2026-10-29 / Tier1 / M9-BR | Frozen BR encoder meets joint card-v2/S2. | 32pilot +128main, exact decoder, zero doubles. | PARTIAL; S2 median102 [53,175]; failures b, T_b. | New scoped mechanism; source/key prior only, no Eye fit or recovery credit. |
+| 2026-10-29 / Tier1 / M9-AT | Frozen AT encoder meets joint card-v2/S2. | 32pilot +128main, exact decoder, zero doubles. | PARTIAL; S2 median130 [76,211]; failures S2. | New scoped mechanism; source/key prior only, no Eye fit or recovery credit. |
+| 2026-10-29 / Tier1 / M9-LC | Frozen LC encoder meets joint card-v2/S2. | 32pilot +128main, exact decoder, zero doubles. | PARTIAL; S2 median47 [14,101]; failures b, passages, extras, max_offsets, closures, noncommuting, triangle_agreements. | New scoped mechanism; source/key prior only, no Eye fit or recovery credit. |
+| 2026-10-29 / Tier1 / M9-CH8 | Frozen CH8 encoder meets joint card-v2/S2. | 32pilot +128main, exact decoder, zero doubles. | PARTIAL; S2 median11 [3,50]; failures flatness, b, S2. | Extension; source/key prior only, no Eye fit or recovery credit. |
+| 2026-10-29 / Tier1 / M9-CH9 | Frozen CH9 encoder meets joint card-v2/S2. | 32pilot +0main, exact decoder, zero doubles. | CUT; S2 median9 [2,22]; failures six-arm cap. | Extension; source/key prior only, no Eye fit or recovery credit. |
+| 2026-10-29 / Tier1 / M9-RG | Frozen RG encoder meets joint card-v2/S2. | 32pilot +128main, exact decoder, zero doubles. | PARTIAL; S2 median87 [36,159]; failures b. | New scoped mechanism; source/key prior only, no Eye fit or recovery credit. |
+| 2026-10-29 / Tier1 / M9-CC | Frozen CC encoder meets joint card-v2/S2. | 32pilot +0main, exact decoder, zero doubles. | KILL; S2 median668 [575,856]; failures T_bc median outside expanded envelope. | Extension; source/key prior only, no Eye fit or recovery credit. |
+| 2026-10-29 / Tier1 / M9-PS | Frozen PS encoder meets joint card-v2/S2. | 32pilot +0main, exact decoder, zero doubles. | CUT; S2 median11 [4,44]; failures six-arm cap. | New scoped mechanism; source/key prior only, no Eye fit or recovery credit. |
+| 2026-10-29 / Tier1 / M9-TA | Frozen TA encoder meets joint card-v2/S2. | 32pilot +0main, exact decoder, zero doubles. | CUT; S2 median15 [4,32]; failures six-arm cap. | Extension; source/key prior only, no Eye fit or recovery credit. |
+| 2026-10-29 / Tier1 / M9-RB | Frozen RB encoder meets joint card-v2/S2. | 32pilot +0main, exact decoder, zero doubles. | CUT; S2 median10 [4,91]; failures six-arm cap. | Extension; source/key prior only, no Eye fit or recovery credit. |
+| 2026-10-29 / Tier1 / M9-BX | Frozen BX encoder meets joint card-v2/S2. | 32pilot +0main, exact decoder, zero doubles. | CUT; S2 median153 [84,263]; failures six-arm cap. | New scoped mechanism; source/key prior only, no Eye fit or recovery credit. |
+| 2026-10-29 / Tier1 / M9-B1 | Mean displacement alone determines joint fit. | Fresh128 each C3/BR/AT at means26.629934/26.634868/26.617325. | NOT SUPPORTED: C3passes; BRfailsb,T_b; ATfailsS2. b tails5/128,2/128,8/128; savedm16=9/256. | Shape-conditioned priors, not universal exclusions; C3drop48outside[51,185]. C3mechanical upperbits4131.798EN/4540.423FI after gauge; deduced0. |
+| 2026-10-29 / Tier1 / M9-solver-S1 | Matched reset-prefix transport avoids card paths. | N11/13/17,A5/6/7,m2/3/3;8cases each; chosen terminal reset-crib oracle. | Exact24/24; N17median.003973s,1911knownchars/336resets; all-word equivalence and256/256holdout. | Strong chosen-query input; no step84 speedup or owner-gate claim. |
+| 2026-10-29 / Tier1 / M9-solver-S2 | Binary Hankel bases realize deck actions. | Same24tinykeys, fixed8Nby8Nprefix/suffix budget. | Exact21/24; deficient ranks12/13,15/17,14/17; N17median.278582s. | Chosen reset queries; evaluator-only model-membership certificate, not inferredS. |
+| 2026-10-29 / Tier1 / M9-probes | Optional independent Eye probes. | Zero definitions selected in primary freeze. | SKIPPED;0rawEye reads. | Not NO SIGNAL or UNDERPOWERED; no new Eye statistic. |
+| 2026-10-29 / Tier1 / M9-validation | Physical codecs and stored scores are reproducible. | 1152roundtrips/1183104chars;36byte replays; independent physical decoder and32random score checks. | PASS;0doubles;36physicalpackets/36972chars; all source/model pins preserved. | Native audit early-stop adapter corrected without model/threshold change; bulk ignored. |
+
+Report: [MARATHON9_20261029.md](../MARATHON9_20261029.md). Receipts: results/marathon9_20261029/. No shared ledger/map/README/AGENTS files changed.
+
+NEXT: Replicate the frozen matched 3-cycle joint card-and-S2 fit on independent pinned English/Finnish books alongside m16, using synthetic packets only.

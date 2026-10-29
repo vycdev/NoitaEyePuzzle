@@ -1,0 +1,446 @@
+{
+  "cells": {
+    "C3": {
+      "verdict": "CANDIDATE",
+      "failed": [],
+      "n": 128,
+      "mean_displaced": 26.629934210526315,
+      "b_tail": {
+        "k": 5,
+        "n": 128
+      },
+      "S2": {
+        "n": 128,
+        "median": 111,
+        "central95": [
+          55,
+          188
+        ],
+        "eye": 66,
+        "inside": true,
+        "ge": 119,
+        "le": 9,
+        "ranks": [
+          4,
+          125
+        ]
+      },
+      "drop": {
+        "n": 128,
+        "median": 108,
+        "central95": [
+          51,
+          185
+        ],
+        "eye": 48,
+        "inside": false,
+        "ge": 125,
+        "le": 3,
+        "ranks": [
+          4,
+          125
+        ]
+      }
+    },
+    "BR": {
+      "verdict": "PARTIAL",
+      "failed": [
+        "b",
+        "T_b"
+      ],
+      "n": 128,
+      "mean_displaced": 26.63486842105263,
+      "b_tail": {
+        "k": 2,
+        "n": 128
+      },
+      "S2": {
+        "n": 128,
+        "median": 102,
+        "central95": [
+          53,
+          175
+        ],
+        "eye": 66,
+        "inside": true,
+        "ge": 120,
+        "le": 10,
+        "ranks": [
+          4,
+          125
+        ]
+      },
+      "drop": {
+        "n": 128,
+        "median": 101,
+        "central95": [
+          49,
+          174
+        ],
+        "eye": 48,
+        "inside": false,
+        "ge": 125,
+        "le": 3,
+        "ranks": [
+          4,
+          125
+        ]
+      }
+    },
+    "AT": {
+      "verdict": "PARTIAL",
+      "failed": [
+        "S2"
+      ],
+      "n": 128,
+      "mean_displaced": 26.61732456140351,
+      "b_tail": {
+        "k": 8,
+        "n": 128
+      },
+      "S2": {
+        "n": 128,
+        "median": 130,
+        "central95": [
+          76,
+          211
+        ],
+        "eye": 66,
+        "inside": false,
+        "ge": 125,
+        "le": 3,
+        "ranks": [
+          4,
+          125
+        ]
+      },
+      "drop": {
+        "n": 128,
+        "median": 127,
+        "central95": [
+          74,
+          211
+        ],
+        "eye": 48,
+        "inside": false,
+        "ge": 127,
+        "le": 1,
+        "ranks": [
+          4,
+          125
+        ]
+      }
+    },
+    "m16_saved_reference": {
+      "n": 256,
+      "verdict": "joint FIT in step92",
+      "b_tail": {
+        "k": 9,
+        "n": 256
+      },
+      "S2": {
+        "n": 256,
+        "missing": 0,
+        "median": 102,
+        "central95": [
+          51,
+          187
+        ],
+        "ranks": [
+          7,
+          250
+        ],
+        "eye": 66,
+        "inside": true,
+        "upper_add_one": {
+          "numerator": 231,
+          "denominator": 257,
+          "p": 0.8988326848249028
+        },
+        "lower_add_one": {
+          "numerator": 28,
+          "denominator": 257,
+          "p": 0.10894941634241245
+        },
+        "maximum": 223
+      },
+      "card": {
+        "n": 256,
+        "scalars": {
+          "flatness": {
+            "central95": [
+              94.83349561830575,
+              179.69230769230768
+            ],
+            "central50": [
+              116.8159688412853,
+              143.809152872444
+            ],
+            "median": 130.55501460564753,
+            "eye": 155.4469328140214,
+            "pass": true,
+            "le": 222,
+            "ge": 34
+          },
+          "b": {
+            "central95": [
+              58.22374429223744,
+              111.85159817351598
+            ],
+            "central50": [
+              73.00456621004567,
+              92.90182648401826
+            ],
+            "median": 82.6689497716895,
+            "eye": 110.9041095890411,
+            "pass": true,
+            "le": 248,
+            "ge": 9
+          },
+          "bc": {
+            "central95": [
+              60.23021582733813,
+              112.70934256055364
+            ],
+            "central50": [
+              72.04245283018868,
+              92.5764705882353
+            ],
+            "median": 83.83140495867768,
+            "eye": 92.26900584795321,
+            "pass": true,
+            "le": 189,
+            "ge": 67
+          },
+          "T_b": {
+            "central95": [
+              6645.505190311419,
+              7163.608996539792
+            ],
+            "central50": [
+              6771.106113033448,
+              6943.80738177624
+            ],
+            "median": 6849.606689734717,
+            "eye": 7116.508650519031,
+            "pass": true,
+            "le": 245,
+            "ge": 14
+          },
+          "T_bc": {
+            "central95": [
+              6628.35294117647,
+              7281.097297297298
+            ],
+            "central50": [
+              6798.121649484536,
+              6980.250535331906
+            ],
+            "median": 6882.319587628866,
+            "eye": 6863.093117408906,
+            "pass": true,
+            "le": 111,
+            "ge": 145
+          },
+          "EW_b": {
+            "central95": [
+              -0.182097386186609,
+              0.265731758413341
+            ],
+            "central50": [
+              -0.058914341376293686,
+              0.09382389258484841
+            ],
+            "median": 0.021067453557806346,
+            "eye": 0.08782557042401293,
+            "pass": true,
+            "le": 185,
+            "ge": 71
+          }
+        },
+        "structure": {
+          "passages": {
+            "hits": [
+              208,
+              208
+            ],
+            "required": 26,
+            "pass": true
+          },
+          "extras": {
+            "hits": [
+              213,
+              213
+            ],
+            "required": 26,
+            "pass": true
+          },
+          "max_offsets": {
+            "hits": [
+              215,
+              215
+            ],
+            "required": 26,
+            "pass": true
+          },
+          "closures": {
+            "hits": [
+              204,
+              204
+            ],
+            "required": 26,
+            "pass": true
+          },
+          "noncommuting": {
+            "hits": [
+              212,
+              212
+            ],
+            "required": 26,
+            "pass": true
+          },
+          "triangle_agreements": {
+            "hits": [
+              209,
+              209
+            ],
+            "required": 26,
+            "pass": true
+          }
+        },
+        "joint": [
+          192,
+          192
+        ],
+        "doubles": 0,
+        "failed": [],
+        "pass": true
+      },
+      "calibration_mean": 26.62280701754386,
+      "reference_redrawn": false
+    }
+  },
+  "conclusion": "Frozen joint verdict differs by action shape at matched mean displaced-point count: C3 passes, BR fails b/T_b, AT fails S2. Equal mean support alone is insufficient for this sampled comparison. This does not equalize spectral mixing, parity or Cayley length, or establish a universal shape exclusion.",
+  "calibration": {
+    "method": "Empirical T=S^-1 U supports from the four saved step92 m16 oracle keys; no fresh reference key or plant.",
+    "letters": 114,
+    "sum": 3035,
+    "mean": 26.62280701754386,
+    "values": [
+      26,
+      26,
+      28,
+      28,
+      29,
+      30,
+      29,
+      24,
+      29,
+      25,
+      27,
+      27,
+      22,
+      24,
+      25,
+      29,
+      28,
+      27,
+      29,
+      27,
+      26,
+      26,
+      26,
+      30,
+      29,
+      23,
+      30,
+      25,
+      28,
+      23,
+      24,
+      27,
+      27,
+      23,
+      27,
+      27,
+      29,
+      25,
+      25,
+      25,
+      24,
+      29,
+      28,
+      30,
+      27,
+      27,
+      28,
+      25,
+      27,
+      30,
+      26,
+      29,
+      28,
+      26,
+      27,
+      26,
+      22,
+      24,
+      25,
+      27,
+      29,
+      28,
+      27,
+      30,
+      29,
+      26,
+      27,
+      25,
+      26,
+      28,
+      27,
+      26,
+      29,
+      30,
+      26,
+      28,
+      29,
+      28,
+      25,
+      24,
+      25,
+      23,
+      22,
+      24,
+      28,
+      26,
+      26,
+      25,
+      26,
+      26,
+      29,
+      28,
+      23,
+      28,
+      27,
+      25,
+      27,
+      25,
+      28,
+      25,
+      28,
+      27,
+      26,
+      26,
+      25,
+      26,
+      27,
+      25,
+      30,
+      27,
+      30,
+      26,
+      25,
+      25
+    ]
+  }
+}

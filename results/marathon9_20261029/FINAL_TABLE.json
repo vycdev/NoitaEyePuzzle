@@ -1,0 +1,597 @@
+{
+  "rows": [
+    {
+      "id": "C3",
+      "new": true,
+      "nondeck": false,
+      "verdict": "CANDIDATE",
+      "pilot_n": 32,
+      "main_n": 128,
+      "failed": [],
+      "pilot_medians": {
+        "flatness": 127.96884128529697,
+        "T_bc": 6867.916129032258
+      },
+      "S2": {
+        "n": 128,
+        "median": 111,
+        "central95": [
+          55,
+          188
+        ],
+        "eye": 66,
+        "inside": true,
+        "ge": 119,
+        "le": 9,
+        "ranks": [
+          4,
+          125
+        ]
+      },
+      "drop": {
+        "n": 128,
+        "median": 108,
+        "central95": [
+          51,
+          185
+        ],
+        "eye": 48,
+        "inside": false,
+        "ge": 125,
+        "le": 3,
+        "ranks": [
+          4,
+          125
+        ]
+      },
+      "roundtrip_packets": 160
+    },
+    {
+      "id": "BR",
+      "new": true,
+      "nondeck": false,
+      "verdict": "PARTIAL",
+      "pilot_n": 32,
+      "main_n": 128,
+      "failed": [
+        "b",
+        "T_b"
+      ],
+      "pilot_medians": {
+        "flatness": 139.12171372930865,
+        "T_bc": 6842.806267806268
+      },
+      "S2": {
+        "n": 128,
+        "median": 102,
+        "central95": [
+          53,
+          175
+        ],
+        "eye": 66,
+        "inside": true,
+        "ge": 120,
+        "le": 10,
+        "ranks": [
+          4,
+          125
+        ]
+      },
+      "drop": {
+        "n": 128,
+        "median": 101,
+        "central95": [
+          49,
+          174
+        ],
+        "eye": 48,
+        "inside": false,
+        "ge": 125,
+        "le": 3,
+        "ranks": [
+          4,
+          125
+        ]
+      },
+      "roundtrip_packets": 160
+    },
+    {
+      "id": "AT",
+      "new": true,
+      "nondeck": false,
+      "verdict": "PARTIAL",
+      "pilot_n": 32,
+      "main_n": 128,
+      "failed": [
+        "S2"
+      ],
+      "pilot_medians": {
+        "flatness": 118.91723466407011,
+        "T_bc": 6934.596059113301
+      },
+      "S2": {
+        "n": 128,
+        "median": 130,
+        "central95": [
+          76,
+          211
+        ],
+        "eye": 66,
+        "inside": false,
+        "ge": 125,
+        "le": 3,
+        "ranks": [
+          4,
+          125
+        ]
+      },
+      "drop": {
+        "n": 128,
+        "median": 127,
+        "central95": [
+          74,
+          211
+        ],
+        "eye": 48,
+        "inside": false,
+        "ge": 127,
+        "le": 1,
+        "ranks": [
+          4,
+          125
+        ]
+      },
+      "roundtrip_packets": 160
+    },
+    {
+      "id": "LC",
+      "new": true,
+      "nondeck": false,
+      "verdict": "PARTIAL",
+      "pilot_n": 32,
+      "main_n": 128,
+      "failed": [
+        "b",
+        "passages",
+        "extras",
+        "max_offsets",
+        "closures",
+        "noncommuting",
+        "triangle_agreements"
+      ],
+      "pilot_medians": {
+        "flatness": 120.53359298928919,
+        "T_bc": 6802.506343713956
+      },
+      "S2": {
+        "n": 128,
+        "median": 47,
+        "central95": [
+          14,
+          101
+        ],
+        "eye": 66,
+        "inside": true,
+        "ge": 26,
+        "le": 102,
+        "ranks": [
+          4,
+          125
+        ]
+      },
+      "drop": {
+        "n": 128,
+        "median": 45,
+        "central95": [
+          13,
+          100
+        ],
+        "eye": 48,
+        "inside": true,
+        "ge": 56,
+        "le": 74,
+        "ranks": [
+          4,
+          125
+        ]
+      },
+      "roundtrip_packets": 160
+    },
+    {
+      "id": "CH8",
+      "new": false,
+      "nondeck": true,
+      "verdict": "PARTIAL",
+      "pilot_n": 32,
+      "main_n": 128,
+      "failed": [
+        "flatness",
+        "b",
+        "S2"
+      ],
+      "pilot_medians": {
+        "flatness": 119.40214216163584,
+        "T_bc": 6950.166374781086
+      },
+      "S2": {
+        "n": 128,
+        "median": 11,
+        "central95": [
+          3,
+          50
+        ],
+        "eye": 66,
+        "inside": false,
+        "ge": 2,
+        "le": 126,
+        "ranks": [
+          4,
+          125
+        ]
+      },
+      "drop": {
+        "n": 128,
+        "median": 11,
+        "central95": [
+          3,
+          50
+        ],
+        "eye": 48,
+        "inside": true,
+        "ge": 4,
+        "le": 124,
+        "ranks": [
+          4,
+          125
+        ]
+      },
+      "roundtrip_packets": 160
+    },
+    {
+      "id": "CH9",
+      "new": false,
+      "nondeck": true,
+      "verdict": "CUT",
+      "pilot_n": 32,
+      "main_n": 0,
+      "failed": [
+        "six-arm cap"
+      ],
+      "pilot_medians": {
+        "flatness": 107.76436222005842,
+        "T_bc": 6925.783034257749
+      },
+      "S2": {
+        "n": 32,
+        "median": 9,
+        "central95": [
+          2,
+          22
+        ],
+        "eye": 66,
+        "inside": false,
+        "ge": 0,
+        "le": 32,
+        "ranks": [
+          1,
+          32
+        ]
+      },
+      "drop": {
+        "n": 32,
+        "median": 9,
+        "central95": [
+          1,
+          22
+        ],
+        "eye": 48,
+        "inside": false,
+        "ge": 0,
+        "le": 32,
+        "ranks": [
+          1,
+          32
+        ]
+      },
+      "roundtrip_packets": 32
+    },
+    {
+      "id": "RG",
+      "new": true,
+      "nondeck": false,
+      "verdict": "PARTIAL",
+      "pilot_n": 32,
+      "main_n": 128,
+      "failed": [
+        "b"
+      ],
+      "pilot_medians": {
+        "flatness": 127.64556962025317,
+        "T_bc": 6861.230452674897
+      },
+      "S2": {
+        "n": 128,
+        "median": 87,
+        "central95": [
+          36,
+          159
+        ],
+        "eye": 66,
+        "inside": true,
+        "ge": 99,
+        "le": 29,
+        "ranks": [
+          4,
+          125
+        ]
+      },
+      "drop": {
+        "n": 128,
+        "median": 85,
+        "central95": [
+          32,
+          158
+        ],
+        "eye": 48,
+        "inside": true,
+        "ge": 118,
+        "le": 11,
+        "ranks": [
+          4,
+          125
+        ]
+      },
+      "roundtrip_packets": 160
+    },
+    {
+      "id": "CC",
+      "new": false,
+      "nondeck": false,
+      "verdict": "KILL",
+      "pilot_n": 32,
+      "main_n": 0,
+      "failed": [
+        "T_bc median outside expanded envelope"
+      ],
+      "pilot_medians": {
+        "flatness": 266.97565725413824,
+        "T_bc": 14570.531992687385
+      },
+      "S2": {
+        "n": 32,
+        "median": 668,
+        "central95": [
+          575,
+          856
+        ],
+        "eye": 66,
+        "inside": false,
+        "ge": 32,
+        "le": 0,
+        "ranks": [
+          1,
+          32
+        ]
+      },
+      "drop": {
+        "n": 32,
+        "median": 658,
+        "central95": [
+          564,
+          847
+        ],
+        "eye": 48,
+        "inside": false,
+        "ge": 32,
+        "le": 0,
+        "ranks": [
+          1,
+          32
+        ]
+      },
+      "roundtrip_packets": 32
+    },
+    {
+      "id": "PS",
+      "new": true,
+      "nondeck": true,
+      "verdict": "CUT",
+      "pilot_n": 32,
+      "main_n": 0,
+      "failed": [
+        "six-arm cap"
+      ],
+      "pilot_medians": {
+        "flatness": 114.06815968841285,
+        "T_bc": 6888.691554467564
+      },
+      "S2": {
+        "n": 32,
+        "median": 11,
+        "central95": [
+          4,
+          44
+        ],
+        "eye": 66,
+        "inside": false,
+        "ge": 0,
+        "le": 32,
+        "ranks": [
+          1,
+          32
+        ]
+      },
+      "drop": {
+        "n": 32,
+        "median": 10,
+        "central95": [
+          4,
+          44
+        ],
+        "eye": 48,
+        "inside": false,
+        "ge": 0,
+        "le": 32,
+        "ranks": [
+          1,
+          32
+        ]
+      },
+      "roundtrip_packets": 32
+    },
+    {
+      "id": "TA",
+      "new": false,
+      "nondeck": true,
+      "verdict": "CUT",
+      "pilot_n": 32,
+      "main_n": 0,
+      "failed": [
+        "six-arm cap"
+      ],
+      "pilot_medians": {
+        "flatness": 114.55306718597858,
+        "T_bc": 6802.506343713956
+      },
+      "S2": {
+        "n": 32,
+        "median": 15,
+        "central95": [
+          4,
+          32
+        ],
+        "eye": 66,
+        "inside": false,
+        "ge": 0,
+        "le": 32,
+        "ranks": [
+          1,
+          32
+        ]
+      },
+      "drop": {
+        "n": 32,
+        "median": 13,
+        "central95": [
+          4,
+          32
+        ],
+        "eye": 48,
+        "inside": false,
+        "ge": 0,
+        "le": 32,
+        "ranks": [
+          1,
+          32
+        ]
+      },
+      "roundtrip_packets": 32
+    },
+    {
+      "id": "RB",
+      "new": false,
+      "nondeck": true,
+      "verdict": "CUT",
+      "pilot_n": 32,
+      "main_n": 0,
+      "failed": [
+        "six-arm cap"
+      ],
+      "pilot_medians": {
+        "flatness": 112.45180136319377,
+        "T_bc": 6909.395348837209
+      },
+      "S2": {
+        "n": 32,
+        "median": 10,
+        "central95": [
+          4,
+          91
+        ],
+        "eye": 66,
+        "inside": true,
+        "ge": 1,
+        "le": 31,
+        "ranks": [
+          1,
+          32
+        ]
+      },
+      "drop": {
+        "n": 32,
+        "median": 10,
+        "central95": [
+          3,
+          91
+        ],
+        "eye": 48,
+        "inside": true,
+        "ge": 1,
+        "le": 31,
+        "ranks": [
+          1,
+          32
+        ]
+      },
+      "roundtrip_packets": 32
+    },
+    {
+      "id": "BX",
+      "new": true,
+      "nondeck": false,
+      "verdict": "CUT",
+      "pilot_n": 32,
+      "main_n": 0,
+      "failed": [
+        "six-arm cap"
+      ],
+      "pilot_medians": {
+        "flatness": 142.19279454722493,
+        "T_bc": 6936.809210526316
+      },
+      "S2": {
+        "n": 32,
+        "median": 153,
+        "central95": [
+          84,
+          263
+        ],
+        "eye": 66,
+        "inside": false,
+        "ge": 32,
+        "le": 0,
+        "ranks": [
+          1,
+          32
+        ]
+      },
+      "drop": {
+        "n": 32,
+        "median": 152,
+        "central95": [
+          83,
+          261
+        ],
+        "eye": 48,
+        "inside": false,
+        "ge": 32,
+        "le": 0,
+        "ranks": [
+          1,
+          32
+        ]
+      },
+      "roundtrip_packets": 32
+    }
+  ],
+  "counts": {
+    "CANDIDATE": 1,
+    "PARTIAL": 5,
+    "CUT": 5,
+    "KILL": 1
+  },
+  "new": 7,
+  "nondeck": 5,
+  "packets": 1152,
+  "readable_Eye_plaintext": false
+}
