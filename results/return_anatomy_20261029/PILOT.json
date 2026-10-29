@@ -1,0 +1,58 @@
+{
+  "status": "TOO WEAK",
+  "tests": {
+    "UR_vs_m8": {
+      "status": "UNAVAILABLE",
+      "p": null
+    },
+    "m8_vs_resampled": {
+      "status": "UNAVAILABLE",
+      "p": null
+    }
+  },
+  "cohorts": {
+    "m8": {
+      "n": 61,
+      "missing": 3,
+      "median": 1.1833354470287805,
+      "central95": [
+        -13.468218632014517,
+        7.531060132289009
+      ],
+      "ranks": [
+        2,
+        60
+      ]
+    },
+    "resampled": {
+      "n": 61,
+      "missing": 3,
+      "median": 0.17445931608908713,
+      "central95": [
+        -4.953822233980454,
+        33.192249950267666
+      ],
+      "ranks": [
+        2,
+        60
+      ]
+    },
+    "UR": {
+      "n": 64,
+      "missing": 0,
+      "median": 0.21694012528039358,
+      "central95": [
+        -0.38816082207888714,
+        1.042766154277883
+      ],
+      "ranks": [
+        2,
+        63
+      ]
+    }
+  },
+  "resampled_closer_zero": null,
+  "selection": "First64 saved92m8 armA and101screenUR in original file order.",
+  "derived_control": "Resample only original R labels IID from same message retained histogram,with replacement;freeze original R/N/opening and same matched-mask RNG for paired original/control.No legal cipher claim.",
+  "rule": "Both raw two-sided asymptotic tie/continuity-corrected MW p<.01,else STOP."
+}

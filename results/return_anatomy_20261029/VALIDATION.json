@@ -1,0 +1,73 @@
+{
+  "saved_oracles": {
+    "status": "PASS",
+    "packets": 512,
+    "cohorts": [
+      "92_A_m8",
+      "98_A_m16"
+    ],
+    "checks": "All64lag counts/opportunities and bins/S2 exactly match independent106 and sealed106 profiles; independent centered-count C6 within1e-10.",
+    "examples": [
+      {
+        "cohort": "92_A_m8",
+        "trial": 92100006,
+        "b": 98.58675799086757,
+        "C6": 20.19178082191777,
+        "S2": 257
+      },
+      {
+        "cohort": "92_A_m8",
+        "trial": 92100000,
+        "b": 90.81735159817356,
+        "C6": 4.273972602739688,
+        "S2": 254
+      },
+      {
+        "cohort": "92_A_m8",
+        "trial": 92100007,
+        "b": 63.34018264840188,
+        "C6": -9.180365296803691,
+        "S2": 322
+      },
+      {
+        "cohort": "92_A_m8",
+        "trial": 92100001,
+        "b": 85.1324200913242,
+        "C6": 8.442922374429186,
+        "S2": 216
+      },
+      {
+        "cohort": "98_A_m16",
+        "trial": 98100370,
+        "b": 98.96575342465758,
+        "C6": 15.454337899543342,
+        "S2": 216
+      },
+      {
+        "cohort": "98_A_m16",
+        "trial": 98100371,
+        "b": 102.94520547945206,
+        "C6": 20.570776255707724,
+        "S2": 114
+      },
+      {
+        "cohort": "98_A_m16",
+        "trial": 98100378,
+        "b": 63.90867579908672,
+        "C6": -16.00228310502287,
+        "S2": 76
+      },
+      {
+        "cohort": "98_A_m16",
+        "trial": 98100379,
+        "b": 82.28995433789953,
+        "C6": -1.4109589041096275,
+        "S2": 113
+      }
+    ]
+  },
+  "derived_schema_packets": 64,
+  "derived_range_and_disjoint_classes": true,
+  "freeze_unchanged": true,
+  "scope": "Verification only after binding stop;no Eye re-read/recompute,no new scores,no masked-rank rescue."
+}

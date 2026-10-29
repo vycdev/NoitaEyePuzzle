@@ -1,0 +1,34 @@
+"""Run once, before any Eye computation or Stage1 scoring."""
+from common import *
+GEN.mkdir(exist_ok=True)
+if not (OUT/'CLOCK.jsonl').exists():
+    (OUT/'CLOCK.jsonl').write_text(json.dumps(dict(stage='start recorded',utc=START.isoformat(),monotonic=time.monotonic(),setup_charged_by_UTC=True))+'\n')
+clock('Stage0 before definition and code freeze')
+assert not (OUT/'PROTOCOL.json').exists()
+p=dict(task='step108 lane1 Return anatomy',start_utc=START.isoformat(),frozen_utc=dt.datetime.now(dt.timezone.utc).isoformat(),cap_seconds=10800,
+    authorization='Owner/orchestrator explicitly authorizes these deterministic Eye statistics once after freeze;no unknown-key fit or recovery.',
+    existing_Eye_information='All9 exposed historically;b110.9041095890411,C6 32.50913242009133,S2 66,bins4/11/17/34/17;step93/96/99/106/107 results used for design.No held-out claim.',
+    framing='Nine ordered c1 body arrays: values[1:];fixed step93 opening removal thresholds24,24,24,5,9,5,20,20,20.Original indices never compressed after removal.',
+    R='Union of both message-position endpoints of same-clock equality at s+k,k1..64,for every pair with first mismatch0<s<min(lengths).s is excluded;lag1 is s+1.Each endpoint counted once regardless pair multiplicity.',
+    N='Union of both endpoints of opportunities s+k,k1..64 in eligible pairs,minus R and minus every shared opening (positions below first mismatch of ANY pair,including ineligible complete-prefix pairs).',
+    deletion='Compute unchanged step93 b/C6 on opening-removed counts with R removed.Recompute per-row n_i and total N after deletion;no renormalization to876. R is literal union,including any endpoint excluded by step93 opening mask;report raw/effective/opening counts.',
+    controls='200 IID random masks;within each mask sample WITHOUT replacement exactly |R_i| from N_i,independently across9messages.Original indices.Independent masks may overlap. If insufficient N_i,report unavailable rather than replacement,shrinking R or choosing different packets.',
+    rho='(mean(C6 after control removal)-C6 after R removal)/original C6;signed,two-sided,no clipping or absolute denominator.Same for b.Zero baseline gives missing. Report full control sample central95,SD and mean SE;these are mask variation,not population CIs.',
+    hazard='Lag1..64 returns/opportunities over same eligible pairs.OLS unweighted rates on lag5..64 with intercept,omit zero-opportunity lags.Sustained literal share: returns17..64 in pairs whose first return1..64 is<=8,divided by S2=sum1..32.Also bounded primary-window share17..32/S2 to distinguish numerator windows;literal share may exceed1.Both frozen before access.',
+    identity='Before masked Eye values,verify b exactly110.9041095890411,C6 within1e-10 of32.50913242009133,S2=66,bins4/11/17/34/17.Stop on mismatch. First verify all512 packets in two saved106 cohorts92m8 and98m16 against independent106 recount and sealed profiles;all64counts/opportunities,bins,S2 must match.',
+    sole_Eye='After saved identities pass,one raw read data/derived/messages.json,one frozen Stage0 computation.Cached arrays for identity assertions within stage;seal EYE.json before pilot.No later Eye recomputation.',
+    pilot='First64 stored92armA m8 versus first64 saved101screen UR.Two-sided asymptotic Mann-Whitney with tie/continuity correction,p<.01.Two-sided m8 versus64derived controls also p<.01.Both required,otherwise STOP TOO WEAK;no Stage2 cohort ranks or frozen main reading.',
+    derived_control='Only permitted new plants:64derived copies of m8 pilot.Resample every ORIGINAL R endpoint IID with replacement from same-message original step93 retained histogram.Fixed original R,N,opening and hazard classes for paired measurement,same200mask seed as original.This intervention tests location attribution,not valid-key/source legality.Report whether median absolute rho moves towards0.No re-detection of R after intervention.',
+    cohort_selection='At most first256stored per exact historical cohort:92m8/m16;94m12/m16/m20;98m8/m12/m16/m20;106BE m8L3/m12L3;100C3-16;101UR/SR screen and confirmation separately;97CH8 main;89S01 default;90T_v2 armA first256of400. Never pool duplicates or select corner cases.Original manifest authentication required.Missing skipped,not regenerated.',
+    seeds='NumPy default_rng PCG64.Eye108000000.Pilot m8 108010000+index;UR108020000+index;resampling108030000+index;paired original/control mask seed equal.Main108100000+1000*cohort-order+index.',
+    rank='Inclusive central95 order ranks ceil(.025n),ceil(.975n);median average middle2.Inclusive add-one lower=(1+#<=Eye)/(n+1),two-sided=min(1,2*(1+min(#<=,#>=))/(n+1)).Missing counted explicitly.',
+    reading='After pilotPASS,RETURN-CARRIED iff Eye rho insidecentral95 of>=2 finite-m/BE/C3cohorts;otherwise OFF-RETURN iff strictly belowlower2.5endpoint of EVERY deckcohort with no missing masks;otherwise MIXED.Off-return ranks additionally reported inUR,CH8,S01,T_v2.Allcohort ranks reported separately.Signed nearzero denominators may destabilize rho;no repair/tuning.',
+    flat='Descriptive FLAT iff Eye OLSslope strictly above97.5endpoint in EVERY finite-m/BE/C3deckcohort;otherwise notFLAT by this rule.Also report individual ranks.Does not test a zero slope or establish decay statistically.',
+    theory='No new encoder:constant pair difference under right composition and uniform aligned reader givesp~fix(Delta)/83.Using frozen Eye bin counts/opportunities derive effective fixed sites83p;displaced sites83(1-p);under independent uniform distinct-endpoint random m-transposition actions first-fork pair difference has nonconstant-mode factor lambda^(2m),lambda=1-2/82=40/41;d differing input positions imply effective f~1+82lambda^(2md),conditional random-walk inversion.Report expected counts and bounds,caveats,alignment opportunities66/p for S2 and observedrate range.Compare savedplant S2/rates only if pilotPASS;no new packet scoring afterSTOP.',
+    forbidden='Never access scratch/private fixture,historical answers,game,saves,login,external posting,otherprocesses,settings,power/eventlogs;never read/write104/105research folders.Otherclone reads only named task paths.Read-only rescore,no new encoders,plaintext fit or readability search.',
+    resource='One single-thread Python process,no helpers/subagents;alltemp/cache/bulk under own generated;UTC/monotonic conservative clock before/checkpoint after each stage.',
+    implementation=[pin(OUT/n) for n in ['common.py','anatomy.py','run.py','freeze.py']],reference_definition=pin(ROOT/'results/return_onset_20261029/onset.py'))
+save('PROTOCOL.json',p)
+(OUT/'PROTOCOL.sha256').write_text(hashlib.sha256((OUT/'PROTOCOL.json').read_bytes()).hexdigest()+'\n')
+clock('Stage0 frozen checkpoint')
+print((OUT/'PROTOCOL.sha256').read_text().strip())
