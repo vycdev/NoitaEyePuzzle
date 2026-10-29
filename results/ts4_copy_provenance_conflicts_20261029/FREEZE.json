@@ -1,0 +1,32 @@
+{
+  "utc": "2026-10-29T16:59:13.874070+00:00",
+  "namespace": 204000000,
+  "source": "historical H4 armA/BE3, TC m16 L3, fixed historical background/motif and key salts",
+  "pilot": "32 balanced fixed before draws",
+  "main": "128 balanced fixed before pilot; disjoint",
+  "predicate": "190 canonical maximal windows, same pair and offset, at least two distinct agreeing source arrows and at least one disagreeing source arrow",
+  "shared_copy": "every aligned token pair in both windows descends from the same source occurrence; equality of characters or book addresses alone does not establish common ancestry",
+  "zero_event_rule": "one-sided 95% packet-level bound 1-0.05**(1/n), conditional on law and sampling",
+  "runtime": "single worker, stop if correctness or 3h cap jeopardized",
+  "hashes": {
+    "MAIN_IDS.json": "53fe8bc745a1992ccaf962030ab99df8a2304dd2c9c488182f4773a3c03292de",
+    "PILOT_IDS.json": "560f9e6f54dae2c371966596c7ceace691470eeafd383007c482446da5351d72",
+    "step204_books.py": "312eedd8d98470728548049f4c56236e9eb479a3c3e447e37c2d0a653bbdd32f",
+    "step204_detector.cjs": "24d4b42e0ce168917c5034b60e806625571617607f4f939afe8893353c2e1d79",
+    "step204_direct.py": "f3a942f04e8402f8744030d1ee03519a4f7ed99d6fbf9407cea9998b820f7a23",
+    "step204_draw.cjs": "452d73bdf61ef4d4c6823934d7847d42b3ddec884c2e7569b929f7a560b66533",
+    "step204_finalize.py": "c0d02b33d4d62dc570a1b4650246d77faa4d6c42b23fe6966502b3daeaeca46d",
+    "step204_fixtures.py": "1644ed1babd36c924e8fda9321904cf4be5f45f21524c1a2fc346519a24b46cb",
+    "step204_grade.py": "dd7dae741912041c6cbee11daf1d98ec638970832aeb0b27f9368165950823ce",
+    "step204_report.py": "4d4f224b7624da8babb98bca339291382280d9102ffae02250991c088924877d",
+    "step204_scatter.py": "5e32a26aca6d566c75561ba434405f4e20559b007d8d917d6824f138581a986c",
+    "step204_source.cjs": "a22e40a520c7d0a870008d7f91ad5035082591f610b4077bbbed692d47a5e4b6"
+  },
+  "historical_validation": {
+    "packets": 8,
+    "original_both_equal_events": 7,
+    "fixtures_log_sha256": "54c4a4870a11ab213aae7a8bc4c9662b232f4e06680a2959a0e357388c98103e",
+    "rehearsal_report_sha256": "56f4c069e6e3c9411f1446a94dee3452599357c2be2a2c18ba8d9f189b718292",
+    "empty_report_sha256": "1f13e974702ed021acb47917fbafefc0262975d85022fbd7ceab5a94306cd31c"
+  }
+}
