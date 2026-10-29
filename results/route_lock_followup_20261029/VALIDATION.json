@@ -1,0 +1,195 @@
+{
+  "all_pass": true,
+  "packet_roundtrips": 1344,
+  "roundtrip_characters": 1380288,
+  "zero_adjacent_doubles": true,
+  "every_passage_is_partial_bijection": true,
+  "paired_source_hashes": true,
+  "cohorts": [
+    {
+      "stage": "historical",
+      "cohort": "default/S02",
+      "n": 128,
+      "languages": {
+        "en": 64,
+        "fi": 64
+      }
+    },
+    {
+      "stage": "historical",
+      "cohort": "default/S01",
+      "n": 128,
+      "languages": {
+        "en": 64,
+        "fi": 64
+      }
+    },
+    {
+      "stage": "mechanism",
+      "cohort": "default/S01",
+      "n": 32,
+      "languages": {
+        "en": 16,
+        "fi": 16
+      }
+    },
+    {
+      "stage": "mechanism",
+      "cohort": "default/S02",
+      "n": 32,
+      "languages": {
+        "en": 16,
+        "fi": 16
+      }
+    },
+    {
+      "stage": "pilot_data",
+      "cohort": "default/S01",
+      "n": 64,
+      "languages": {
+        "en": 32,
+        "fi": 32
+      }
+    },
+    {
+      "stage": "pilot_data",
+      "cohort": "default/S02",
+      "n": 64,
+      "languages": {
+        "en": 32,
+        "fi": 32
+      }
+    },
+    {
+      "stage": "pilot_data",
+      "cohort": "default/m8",
+      "n": 64,
+      "languages": {
+        "en": 32,
+        "fi": 32
+      }
+    },
+    {
+      "stage": "pilot_data",
+      "cohort": "default/full",
+      "n": 64,
+      "languages": {
+        "en": 32,
+        "fi": 32
+      }
+    },
+    {
+      "stage": "pilot_data",
+      "cohort": "D1/m8",
+      "n": 64,
+      "languages": {
+        "en": 32,
+        "fi": 32
+      }
+    },
+    {
+      "stage": "pilot_data",
+      "cohort": "D1/full",
+      "n": 64,
+      "languages": {
+        "en": 32,
+        "fi": 32
+      }
+    },
+    {
+      "stage": "pilot_data",
+      "cohort": "D2/m8",
+      "n": 64,
+      "languages": {
+        "en": 32,
+        "fi": 32
+      }
+    },
+    {
+      "stage": "pilot_data",
+      "cohort": "D2/full",
+      "n": 64,
+      "languages": {
+        "en": 32,
+        "fi": 32
+      }
+    },
+    {
+      "stage": "default_data",
+      "cohort": "default/S01",
+      "n": 256,
+      "languages": {
+        "en": 128,
+        "fi": 128
+      }
+    },
+    {
+      "stage": "default_data",
+      "cohort": "default/S02",
+      "n": 256,
+      "languages": {
+        "en": 128,
+        "fi": 128
+      }
+    }
+  ],
+  "independent_scalar_packets": 20,
+  "independent_scalar_values": 60,
+  "max_absolute_error": 9.094947017729282e-13,
+  "seed_replay": [
+    {
+      "reference": "reference_S01.jsonl",
+      "bytes": 1106260,
+      "sha256": "0652f544d8490906d720904878b63220b7c369f1e36b6cbd3c03fa1088464c83",
+      "packet_lines": 128,
+      "byte_identical": true
+    },
+    {
+      "reference": "reference_S02.jsonl",
+      "bytes": 2033842,
+      "sha256": "df6dbc2bdc600ceb5f3b5c3f85bbec1ad1d13883e487bb6a39ccd5f0a5c593da",
+      "packet_lines": 128,
+      "byte_identical": true
+    }
+  ],
+  "source_pins": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/near_class_replication_20261025/generated/sources/pg1400.txt",
+      "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+      "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/data/reference_texts/kalevala_english_pg5186.txt",
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/near_class_replication_20261025/generated/sources/pg11940.txt",
+      "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+      "sha256": "0183ad86ab8b1c45547c3faff7b73892886b57d5f19613ff530803bb068c6bdf"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+      "sha256": "8c9bf20b2c61f6928b98273422e93bd3e3f7363ad7e0d76e867feb61195c8888"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt",
+      "sha256": "868485857fa444782287c0f5aa1de826f8f35cc4e007d6c3e3ff8eca51aaa3a9"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/data/reference_texts/kalevala_finnish_pg7000.txt",
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/data/raw/gutenberg_45046_finnish.txt",
+      "sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2"
+    }
+  ],
+  "protocol_and_imported_code_hashes_unchanged": true,
+  "no_eye_packet_read_or_statistic": true
+}

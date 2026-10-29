@@ -1,0 +1,74 @@
+{
+  "task": "step89 route-lock followup",
+  "freeze_utc": "2026-10-29T10:31:23.348712+00:00",
+  "start_utc": "2026-10-29T10:27:34+00:00",
+  "cap_seconds": 10800,
+  "synthetic_only": true,
+  "code": [
+    {
+      "path": "scripts/marathon8b_encoders_20261029.cjs",
+      "bytes": 5790,
+      "sha256": "3a1447a5a57a191d4350ccb74175ed77d8d60903d6212dc6cde39dd3186cc24e"
+    },
+    {
+      "path": "scripts/marathon8b_sampler_20261029.cjs",
+      "bytes": 2839,
+      "sha256": "6c526e72a263802146fdb33d2ea8cf2adbfe51d72d705b4262d376eb9ea46ae8"
+    },
+    {
+      "path": "scripts/marathon8b_deckkeys_20261029.cjs",
+      "bytes": 1837,
+      "sha256": "5629873b08d5f360eb60a01aebb71e4996530d032cdd039f4d8c2b4e8b2e945b"
+    },
+    {
+      "path": "scripts/marathon8b_detector_20261029.cjs",
+      "bytes": 1965,
+      "sha256": "1fea672fb215dec38e7c9a64ef6888e5bd05c1059eba9d19ce8efa1c3d53cdaa"
+    },
+    {
+      "path": "scripts/card_redteam_20261029.cjs",
+      "bytes": 3731,
+      "sha256": "940d9d1bc8b8f05306cd2bfbf5e4afa7dd2e86951574ccb47b0a3b36e82ffbc6"
+    },
+    {
+      "path": "scripts/marathon8b_card_20261029.py",
+      "bytes": 9549,
+      "sha256": "63a17bac5878b6de1cea49c43ca8ed0b92fa4fbf278b370e7b71d754f98b48ab"
+    },
+    {
+      "path": "results/marathon8b_20261029/FINGERPRINT_CARD_V2.json",
+      "bytes": 5088,
+      "sha256": "151a873abb487725e5c14b0fb7111d3be36359bb4823c98aa10bf64a5217faeb"
+    }
+  ],
+  "reuse": "Import historical codecs, sampler, detector and card-v2 scorer unchanged. Rebind scorer output/clock paths only. Step82 deckCodec for m8/full; unchanged step87 key prior.",
+  "namespaces": {
+    "mechanism": 89000000,
+    "pilot": 89100000,
+    "confirmation": 89200000,
+    "dose": 89300000
+  },
+  "sizes": {
+    "mechanism_per_encoder": 32,
+    "pilot_default_per_encoder": 64,
+    "pilot_dose_per_arm_control": 64,
+    "confirmation_per_route": 256,
+    "dose_per_arm_cipher": 128,
+    "historical_main_per_route": 128
+  },
+  "balanced": "equal EN/FI; balanced(base,n) interleaves book-index trial residues 0..2 English and3..8 Finnish, as step87; trial-major pairing across cipher and pilot arm",
+  "arms": {
+    "default": "unchanged totalEye(trial,.6)",
+    "D1": "unchanged totalEye(trial,1.2): doubles optional per-body membership .6; Bernoulli probability saturates at1 (all on). No other change. Same seeded streams; new optional placements may change random consumption, as sampler specifies.",
+    "D2": "Start totalEye(trial,.6). For each body independently, RNG R.A.rng(202610298902+trial*163), length=25+below(6), lag=28+below(8), start=OPEN[i]+1+below(body_length-OPEN[i]-length-lag). Copy left-to-right for t=0..length-1: body[start+lag+t]=body[start+t]. The causal copy guarantees an exact repeated substring even in the possible 1-2-position overlap. One repeat per body; original motif may be overwritten; protected openings and lengths retained."
+  },
+  "power_rule": "For each D1,D2 and m8,full: arm median b > default median b AND one-sided asymptotic Mann-Whitney U(arm > default) p<.01. At least one of four must pass for Stage4; no multiple-test adjustment specified; report all four. If none, skip Stage4 as dose too weak to tell.",
+  "pooled_tail": "For each S01,S02 pool fresh256 confirmation with regenerated step87 main128 only (n384). For each b,flatness,T_b count >= stored exact Eye scalar, fraction k/n, exact two-sided95% Clopper-Pearson. b fraction<.025: REPLICATED b failure; >=.025: cohort-level, WHOLE-CARD COMPATIBLE on b only, without overriding other items.",
+  "card_rules": "Use unchanged card-v2 summarize: inclusive inverse-CDF endpoints ceil(.025n),ceil(.975n); structure >=ceil(.1n); triangle zero timed failures; hard zero adjacent doubles; unknown closures retained as ranges. Every item required for whole-card pass. No arm selection.",
+  "mechanism": "32 balanced supplied-key packets each. Trace exact route state before emissions independently; prove conditional phase-conjugacy and sufficient synchronisation conditions. Report whole passages, entirely proved-law passages, plus maximal same-plaintext-run tails/onsets separately; no extrapolation from tails to whole passages. Whole-passage explained fraction>=.8 success, otherwise informative failure. Timed triangles checked as positional identities; partial-map and noncommutation measured unchanged.",
+  "oracles": "Regenerate step87 main128 S01 and128 S02 from pinned job order; 8 preselected packets first4 of each codec compared bit-for-bit stored packet and card score fields, plus full selected reference files reconstructed from exact all-route-line order. No old outputs modified.",
+  "validation": "Every packet roundtrip, lengths/opening tree, zero adjacent doubles, every passage partial bijection; independently compute b,T_b,flatness on seeded20 random packets; byte-for-byte replay of two complete task-owned reference files; sources paired across each trial arm/cipher. No Eye packet read/hash/statistic; only stored card exact values.",
+  "verdict": "Mechanism and b verdict independent. Any S01/S02 whole-card dose pass is finite-n CANDIDATE needing n400 fresh confirmation; do not run it here. No cipher identification, fitted recovery or owner-gate credit.",
+  "threads": 2,
+  "outputs": "Task-owned results directory, requested notes report, step89 pending rows only"
+}

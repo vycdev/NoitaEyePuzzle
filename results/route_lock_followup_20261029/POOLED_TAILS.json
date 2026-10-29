@@ -1,0 +1,83 @@
+{
+  "rule": "For each S01,S02 pool fresh256 confirmation with regenerated step87 main128 only (n384). For each b,flatness,T_b count >= stored exact Eye scalar, fraction k/n, exact two-sided95% Clopper-Pearson. b fraction<.025: REPLICATED b failure; >=.025: cohort-level, WHOLE-CARD COMPATIBLE on b only, without overriding other items.",
+  "encoders": {
+    "S01": {
+      "b": {
+        "k": 6,
+        "n": 384,
+        "fraction": 0.015625,
+        "clopper_pearson95": [
+          0.005755127098390292,
+          0.0336972402342209
+        ],
+        "eye": 110.9041095890411,
+        "fresh_k": 3,
+        "historical_k": 3
+      },
+      "flatness": {
+        "k": 13,
+        "n": 384,
+        "fraction": 0.033854166666666664,
+        "clopper_pearson95": [
+          0.018146713459086285,
+          0.05719593984260624
+        ],
+        "eye": 155.4469328140214,
+        "fresh_k": 9,
+        "historical_k": 4
+      },
+      "T_b": {
+        "k": 93,
+        "n": 384,
+        "fraction": 0.2421875,
+        "clopper_pearson95": [
+          0.2001675836335234,
+          0.28823244452996183
+        ],
+        "eye": 7116.508650519031,
+        "fresh_k": 60,
+        "historical_k": 33
+      },
+      "b_verdict": "REPLICATED"
+    },
+    "S02": {
+      "b": {
+        "k": 3,
+        "n": 384,
+        "fraction": 0.0078125,
+        "clopper_pearson95": [
+          0.0016140321987286892,
+          0.022660548845367032
+        ],
+        "eye": 110.9041095890411,
+        "fresh_k": 2,
+        "historical_k": 1
+      },
+      "flatness": {
+        "k": 12,
+        "n": 384,
+        "fraction": 0.03125,
+        "clopper_pearson95": [
+          0.016249503951793524,
+          0.053950810993106696
+        ],
+        "eye": 155.4469328140214,
+        "fresh_k": 8,
+        "historical_k": 4
+      },
+      "T_b": {
+        "k": 329,
+        "n": 384,
+        "fraction": 0.8567708333333334,
+        "clopper_pearson95": [
+          0.8176825160363954,
+          0.8902432162845109
+        ],
+        "eye": 7116.508650519031,
+        "fresh_k": 218,
+        "historical_k": 111
+      },
+      "b_verdict": "REPLICATED"
+    }
+  }
+}

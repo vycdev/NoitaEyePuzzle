@@ -1,0 +1,131 @@
+{
+  "descriptive_only": true,
+  "frozen_whole_passage_metric_unchanged": true,
+  "encoders": {
+    "S01": {
+      "proved_tails_ge24": 177,
+      "proved_tails_ge8": 282,
+      "all_noncommuting_failures": 2602,
+      "predicted_sigma_pair_failures": 0,
+      "predicted_sigma_pair_comparison_opportunities": 241,
+      "map_pairs_with_failure_and_at_least_one_not_predicted_sigma": 2125
+    },
+    "S02": {
+      "proved_tails_ge24": 509,
+      "proved_tails_ge8": 563,
+      "all_noncommuting_failures": 6901,
+      "predicted_sigma_pair_failures": 0,
+      "predicted_sigma_pair_comparison_opportunities": 1235,
+      "map_pairs_with_failure_and_at_least_one_not_predicted_sigma": 5672
+    }
+  },
+  "key_bits": {
+    "S01": {
+      "en": {
+        "mechanical_parameter_encoding_upper_bits": 1005.8275448968529,
+        "after_exact_h0_output_label_gauge_upper_bits": 999.452505465506,
+        "ciphertext_key_bits_recovered_in_this_study": 0
+      },
+      "fi": {
+        "mechanical_parameter_encoding_upper_bits": 1024.900200910707,
+        "after_exact_h0_output_label_gauge_upper_bits": 1018.5251614793601,
+        "ciphertext_key_bits_recovered_in_this_study": 0
+      }
+    },
+    "S02": {
+      "en": {
+        "mechanical_parameter_encoding_upper_bits": 591.9282442264441,
+        "after_exact_h0_output_label_gauge_upper_bits": 585.5532047950971,
+        "ciphertext_key_bits_recovered_in_this_study": 0
+      },
+      "fi": {
+        "mechanical_parameter_encoding_upper_bits": 611.0009002402984,
+        "after_exact_h0_output_label_gauge_upper_bits": 604.6258608089514,
+        "ciphertext_key_bits_recovered_in_this_study": 0
+      }
+    }
+  },
+  "key_bit_scope": "Conservative encoding upper bounds, not entropy or cryptanalytic work factors. S01 uses L,P,step,h; S02 uses L,step,h. Generated seed/warp/punch/init and S02 P are unused and excluded. h0 is exactly absorbed into L; equivalences and unused portions may reduce bounds further. No fitted key or attacker lower bound established.",
+  "S01_nonconvergent_queue_witness": {
+    "request_repeated": 0,
+    "period": 4,
+    "paired_cycle": [
+      {
+        "t": 0,
+        "left": [
+          -1,
+          -1,
+          -1
+        ],
+        "right": [
+          -1,
+          -1,
+          0
+        ]
+      },
+      {
+        "t": 1,
+        "left": [
+          -1,
+          -1,
+          0
+        ],
+        "right": [
+          -1,
+          0,
+          -1
+        ]
+      },
+      {
+        "t": 2,
+        "left": [
+          -1,
+          0,
+          -1
+        ],
+        "right": [
+          0,
+          -1,
+          -1
+        ]
+      },
+      {
+        "t": 3,
+        "left": [
+          0,
+          -1,
+          -1
+        ],
+        "right": [
+          -1,
+          -1,
+          -1
+        ]
+      }
+    ],
+    "scope": "Reachable grant/deny queues never coalesce; refutes universal finite lock-state synchronization, not arbitrary relabelling of a single repeated-symbol stream."
+  },
+  "S02_nonconvergent_exclusion_witness": {
+    "ordinary_letter": 0,
+    "legal_step": 82,
+    "combined_increment": 0,
+    "period": 2,
+    "paired_cycle": [
+      {
+        "t": 0,
+        "left_previous": 0,
+        "right_previous": 1,
+        "left_output": 1,
+        "right_output": 0
+      },
+      {
+        "t": 1,
+        "left_previous": 1,
+        "right_previous": 0,
+        "left_output": 0,
+        "right_output": 1
+      }
+    ],
+    "scope": "Previous-output normalized states alternate and do not converge under the predicted phase relabelling; a different transposition can still explain this constant-letter stream."
+  }
+}
