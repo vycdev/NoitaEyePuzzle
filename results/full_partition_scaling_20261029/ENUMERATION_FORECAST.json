@@ -1,0 +1,61 @@
+{
+  "N7_measured_cases": 390168576,
+  "N7_measured_primary_seconds": 37.0275,
+  "cells": {
+    "5": {
+      "N5_boundary_extension": true,
+      "S_action_tuples_fixed_readers": 5640,
+      "action_domain": 10,
+      "forecast_hours_primary": 8.02864887817106e-06,
+      "forecast_seconds_primary": 0.02890313596141582,
+      "legal_T_in": 2,
+      "legal_T_out": 7,
+      "prefix3_key_class_cases": 304560,
+      "prefix3_source_classes": 54,
+      "source_class_support_lower_log2": 90.92782504182705
+    },
+    "7": {
+      "N5_boundary_extension": false,
+      "S_action_tuples_fixed_readers": 7225344,
+      "action_domain": 21,
+      "forecast_hours_primary": 0.010285416666666668,
+      "forecast_seconds_primary": 37.0275,
+      "legal_T_in": 4,
+      "legal_T_out": 18,
+      "prefix3_key_class_cases": 390168576,
+      "prefix3_source_classes": 54,
+      "source_class_support_lower_log2": 84.58797503894242
+    },
+    "9": {
+      "N5_boundary_extension": false,
+      "S_action_tuples_fixed_readers": 16613195160960,
+      "action_domain": 547,
+      "forecast_hours_primary": 23649.204023382696,
+      "forecast_seconds_primary": 85137134.48417771,
+      "legal_T_in": 168,
+      "legal_T_out": 463,
+      "prefix3_key_class_cases": 897112538691840,
+      "prefix3_source_classes": 54,
+      "source_class_support_lower_log2": 87.75790004038474
+    },
+    "11": {
+      "N5_boundary_extension": false,
+      "S_action_tuples_fixed_readers": 17190164282926521600,
+      "action_domain": 1321,
+      "forecast_hours_primary": 87006331401.54091,
+      "forecast_seconds_primary": 313222793045547.25,
+      "legal_T_in": 315,
+      "legal_T_out": 1141,
+      "prefix3_key_class_cases": 3300511542321892147200,
+      "prefix3_source_classes": 192,
+      "source_class_support_lower_log2": 137.41503749927884
+    }
+  },
+  "checkpoint": {
+    "awake_seconds": 1462.7527356249047,
+    "remaining_seconds": 11137.247264375095,
+    "stage": "enumeration_forecast_checkpoint",
+    "utc": "2026-10-29T17:07:40.757479+00:00"
+  },
+  "conclusion": "Even prefix3N9/11 exceeds the cap in this pipeline. Full source direct enumeration has astronomical positive support even for one fixed legal key. Certified bounds required."
+}

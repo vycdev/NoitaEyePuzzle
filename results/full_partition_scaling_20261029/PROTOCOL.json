@@ -1,0 +1,34 @@
+{
+  "task": "197 full partition scaling: certified intervals, with exact pilots",
+  "namespace": 197000000,
+  "cap_seconds": 12600,
+  "workers": 1,
+  "input_allowlist": [
+    "AGENTS.md",
+    "notes/FULL_PARTITION_INFORMATION_BOUND_20261029.md",
+    "notes/SOFT_PRIOR_CRIB_SOLVER_20261029.md",
+    "notes/EQUIVALENCE_CLASS_CRIB_SOLVER_20261029.md",
+    "results/full_partition_information_bound_20261029/{census.py,verify.py,PROTOCOL.json,SUMMARY.json,START.json,BOUNDS_AND_COLLISIONS.json}",
+    "results/soft_prior_crib_solver_20261029/{common.py,objective.py,PROTOCOL_V2.json}",
+    "results/differential_crib_solver_20261029/model.py"
+  ],
+  "contract": {
+    "source": "Step142 source used unchanged by157: anonymous uniform base, .12 substitutions, shared four-copy motif, five BE overwrites, condition on the same nine-body opening tree. Body lengths multiplied by scales1,2,4; fork times, alphabet, motif lengths/offsets and block lengths stay fixed at params(N).",
+    "mechanical_prior": "Actual nonuniform step142 TC generation law, including per-letter universal-no-double rejection, not157's different uniform-factorized fitting prior. Independent uniform reset deck is lifted before its gauge absorption. All bodies share the deck.",
+    "N5_boundary_extension": "Literal params(5) has a=3,f=2 and cannot sample a key. For the scaling matrix only, use f=max(a,N//2), hence f=3 atN5; every other setting stays unchanged. This is an explicit extension, never the historical181 model. N7,9,11 are unmodified.",
+    "Q": "One first-occurrence equality partition across all body-major indexed ciphertext positions, including cross-clock relations.",
+    "M": "Opening metadata and every same-clock equality strictly after the first mismatch, for each body pair through overlap. Known tree is public; no pair independence assumption.",
+    "P": "One globally canonical plaintext class, modulo simultaneous global anonymous-letter renaming. Other observed-C equivalent classes remain separate distance alternatives. Quotienting all texts compatible with a givenC would make the target observation-dependent and collapse the question. Any constructed alternate is only certified by legal exact re-encryption.",
+    "98_ball": "A Hamming ball of radius floor(.02 total_chars) after one global letter alignment. Posterior concentration .98 is distinct from prior-averaged Bayes success .98, and from passing the owner's3/4 recovery gate."
+  },
+  "stage1": "Run181 make(5)/analyze without invoking its writing/clock entry points; compare every integer plaintext posterior and the reported MI and action increment. Export only task-local results.",
+  "stage2": {
+    "exact_pilots": "Historical binary N5/7, length4, with cyclic-coordinate gauge; and actual TC N7 prefix-length3 of all nine bodies. Exact rational masses; prefix is a projection, not a replacement nine-body opening tree. N5 boundary-extension prefix is an extra check.",
+    "enumeration_forecast": "Count legal prefix key-source work atN7 and unconditioned support ceilings atN9/11; include a lower bound from independent unoverwritten source coordinates. Do not mistake support for entropy.",
+    "bound_method": "Finite-support empirical entropy intervals using exact downward-bias bound log2(1+(S-1)/m) and McDiarmid bounded difference h2(1/m). Joint-law total-variation bound gives Bayes success interval. In the exact pilots, multinomial counts shortcut iid sampling using the exact law; account for floating probability rounding by m times exact TV. Main uses actual independent draws and conservative support ceilings. Intersect with deterministic source/key entropy bounds.",
+    "binding_tolerance": "Both MI intervals must contain exact N5 and N7 pilot values and each endpoint be within .05bit; Bayes interval endpoints within .005. Pilot multinomial sample size2^28, failure allocation1e-4 per entropy/TV event. On failure STOP with no main. No claim that pilot resolution transports to the large support."
+  },
+  "stage3": "ForN5,7,9,11 and length scales1,2,4, report certified intervals rather than unsupported point estimates. Main2048 independent draws/cell. Compute exact background-column entropy and source entropy sandwich by conditioning on motif placement/BE choices. Intersect entropy intervals and use legal key support to bound H(P|Q). Report uninformative Bayes/ball bounds honestly. An interval containing both attainment and nonattainment is UNKNOWN, never an impossibility theorem.",
+  "stage4": "Fit an explicitly heuristic information-budget law to entropy bounds and finite key support, showing its uncertainty. Explain the fixedN long-length entropy-rate result separately. Any1027-character extrapolation is for this reduced prior only, never Eye information or gate credit.",
+  "preservation": "Only task directory, named task note and step197 pending file. Synthetic only, no Eye/raw/scratch/private/historical-answer content, no external research or posts, no installation, no other-clone writes, no power/settings/event/process intervention. Compile/run sequentially; no workers/subagents."
+}

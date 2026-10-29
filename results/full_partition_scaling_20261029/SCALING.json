@@ -1,0 +1,660 @@
+{
+  "attainability98": "No full-length tested cell certifies attainment or nonattainment. Exact N5(extension)/N7 prefix3 and allN prefix2 exclude98% posterior balls at those short projections.",
+  "checkpoint": {
+    "awake_seconds": 6992.601491457899,
+    "remaining_seconds": 5607.398508542101,
+    "stage": "stage4_scaling_checkpoint",
+    "utc": "2026-10-29T18:39:50.626606+00:00"
+  },
+  "extrapolation_1027": {
+    "N": 11,
+    "gate_verdict": "UNKNOWN: neither these bits nor the fitted law establish98% posterior concentration or3/4 recovery.",
+    "lengths": [
+      97,
+      105,
+      120,
+      97,
+      135,
+      120,
+      120,
+      120,
+      113
+    ],
+    "reduced_model_I_full_bits": [
+      910.9290746387709,
+      1001.6295931138105
+    ],
+    "scope": "Hypothetical extended N11 anonymous prior only. No N83 or actual Eye information result. N83 changes alphabet, transposition count, block length and fork geometry; this implementation does not silently extrapolate those changes.",
+    "source_entropy": {
+      "H_P_lower": 983.1936139983035,
+      "H_P_upper": 1001.6295931038105,
+      "H_background": 985.7768089608846,
+      "H_conditional_text": 987.7785764990247,
+      "H_geometry": 18.43597910550701,
+      "H_noisy_columns": [
+        0.0,
+        2.0,
+        3.1115853115975005,
+        4.025560156679483,
+        4.81947496102566,
+        5.572546071882847,
+        6.306310660122997,
+        7.0321016612956555,
+        7.754345354281511,
+        8.475085526327002
+      ],
+      "log2_global_orbit": 4.584962500721156,
+      "opens": [
+        5,
+        5,
+        5,
+        2,
+        3,
+        2,
+        4,
+        4,
+        4
+      ],
+      "per_cell_noise_entropy": 0.7195563653739031,
+      "positive_source_support_lower_log2": 1922.0,
+      "tree_acceptance": "1/6"
+    },
+    "total": 1027
+  },
+  "fitted_information_law": "I_full is in [max(0,H_source_lower-B_N),H_source_upper]. Heuristic budget ansatz I_full~max(0,H_source(N,L)-kappa_N),0<=kappa_N<=B_N; H_source(N,L)=h_N*L+O(logL). The unknown conditional entropy need not decay. For fixedN, rigorously I_full/L -> h_N as lengths grow proportionally; this does not imply exact or98% recovery.",
+  "key_penalties": {
+    "5": {
+      "bits": 15.783407542173519,
+      "count": 56400
+    },
+    "7": {
+      "bits": 27.913917862502487,
+      "count": 252887040
+    },
+    "9": {
+      "bits": 50.3097122250732,
+      "count": 1395508393520640
+    },
+    "11": {
+      "bits": 72.26453934953254,
+      "count": 5672754213365752128000
+    }
+  },
+  "key_penalty_fit_to_N_log2_N": {
+    "R_squared": 0.9913517172918204,
+    "intercept": -11.789629125438658,
+    "residuals": [
+      2.2486259329907483,
+      -3.1627471892243335,
+      -0.13241735046404557,
+      1.0465386066976095
+    ],
+    "slope": 2.1813260100847294
+  },
+  "refined_cells": [
+    {
+      "Bayes_full_98ball_success": [
+        1.773049645390071e-05,
+        1.0
+      ],
+      "Bayes_full_class_success": [
+        1.773049645390071e-05,
+        1.0
+      ],
+      "Bayes_full_lower_exact": "1/56400",
+      "Bayes_mask_class_success": [
+        9.014973370365e-56,
+        1.0
+      ],
+      "Bayes_mask_log2_lower": -182.8556500836541,
+      "H_P_bits": [
+        79.15949668641795,
+        87.32942170786025
+      ],
+      "I_full_bits": [
+        63.376089144244425,
+        87.32942170786025
+      ],
+      "I_mask_bits": [
+        0.16599964848415633,
+        87.32942170786025
+      ],
+      "L": 117,
+      "N": 5,
+      "key_fiber_bits": 15.783407542173519,
+      "posterior_98_ball_attainability": "UNKNOWN",
+      "scale": 1,
+      "source_conditional_entropy": 81.74445919713911
+    },
+    {
+      "Bayes_full_98ball_success": [
+        1.773049645390071e-05,
+        1.0
+      ],
+      "Bayes_full_class_success": [
+        1.773049645390071e-05,
+        1.0
+      ],
+      "Bayes_full_lower_exact": "1/56400",
+      "Bayes_mask_class_success": [
+        1.3544957478064696e-111,
+        1.0
+      ],
+      "Bayes_mask_log2_lower": -368.2962626680294,
+      "H_P_bits": [
+        175.63199634459838,
+        187.97684704854137
+      ],
+      "I_full_bits": [
+        159.84858880242487,
+        187.97684704854137
+      ],
+      "I_mask_bits": [
+        0.16599964848415633,
+        187.97684704854137
+      ],
+      "L": 234,
+      "N": 5,
+      "key_fiber_bits": 15.783407542173519,
+      "posterior_98_ball_attainability": "UNKNOWN",
+      "scale": 2,
+      "source_conditional_entropy": 178.21695885531955
+    },
+    {
+      "Bayes_full_98ball_success": [
+        1.773049645390071e-05,
+        1.0
+      ],
+      "Bayes_full_class_success": [
+        1.773049645390071e-05,
+        1.0
+      ],
+      "Bayes_full_lower_exact": "1/56400",
+      "Bayes_mask_class_success": [
+        3.057764551376515e-223,
+        1.0
+      ],
+      "Bayes_mask_log2_lower": -739.1774878367798,
+      "H_P_bits": [
+        368.71955716676126,
+        383.7420116976078
+      ],
+      "I_full_bits": [
+        352.93614962458776,
+        383.7420116976078
+      ],
+      "I_mask_bits": [
+        0.16599964848415633,
+        383.7420116976078
+      ],
+      "L": 468,
+      "N": 5,
+      "key_fiber_bits": 15.783407542173519,
+      "posterior_98_ball_attainability": "UNKNOWN",
+      "scale": 4,
+      "source_conditional_entropy": 371.3045196774824
+    },
+    {
+      "Bayes_full_98ball_success": [
+        3.954334710074506e-09,
+        1.0
+      ],
+      "Bayes_full_class_success": [
+        3.954334710074506e-09,
+        1.0
+      ],
+      "Bayes_full_lower_exact": "1/252887040",
+      "Bayes_mask_class_success": [
+        9.014973370365e-56,
+        1.0
+      ],
+      "Bayes_mask_log2_lower": -182.8556500836541,
+      "H_P_bits": [
+        78.71807183488664,
+        86.4729593570501
+      ],
+      "I_full_bits": [
+        50.80415397238415,
+        86.4729593570501
+      ],
+      "I_mask_bits": [
+        0.2761200970609163,
+        86.4729593570501
+      ],
+      "L": 117,
+      "N": 7,
+      "key_fiber_bits": 27.913917862502487,
+      "posterior_98_ball_attainability": "UNKNOWN",
+      "scale": 1,
+      "source_conditional_entropy": 81.3030343456078
+    },
+    {
+      "Bayes_full_98ball_success": [
+        3.954334710074506e-09,
+        1.0
+      ],
+      "Bayes_full_class_success": [
+        3.954334710074506e-09,
+        1.0
+      ],
+      "Bayes_full_lower_exact": "1/252887040",
+      "Bayes_mask_class_success": [
+        1.3544957478064696e-111,
+        1.0
+      ],
+      "Bayes_mask_log2_lower": -368.2962626680294,
+      "H_P_bits": [
+        175.12240039271867,
+        188.19921600976951
+      ],
+      "I_full_bits": [
+        147.2084825302162,
+        188.19921600976951
+      ],
+      "I_mask_bits": [
+        0.2761200970609163,
+        188.19921600976951
+      ],
+      "L": 234,
+      "N": 7,
+      "key_fiber_bits": 27.913917862502487,
+      "posterior_98_ball_attainability": "UNKNOWN",
+      "scale": 2,
+      "source_conditional_entropy": 177.70736290343984
+    },
+    {
+      "Bayes_full_98ball_success": [
+        3.954334710074506e-09,
+        1.0
+      ],
+      "Bayes_full_class_success": [
+        3.954334710074506e-09,
+        1.0
+      ],
+      "Bayes_full_lower_exact": "1/252887040",
+      "Bayes_mask_class_success": [
+        3.057764551376515e-223,
+        1.0
+      ],
+      "Bayes_mask_log2_lower": -739.1774878367798,
+      "H_P_bits": [
+        368.2086719378681,
+        384.12846638670726
+      ],
+      "I_full_bits": [
+        340.2947540753656,
+        384.12846638670726
+      ],
+      "I_mask_bits": [
+        0.2761200970609163,
+        384.12846638670726
+      ],
+      "L": 468,
+      "N": 7,
+      "key_fiber_bits": 27.913917862502487,
+      "posterior_98_ball_attainability": "UNKNOWN",
+      "scale": 4,
+      "source_conditional_entropy": 370.7936344485892
+    },
+    {
+      "Bayes_full_98ball_success": [
+        7.165847261421073e-16,
+        1.0
+      ],
+      "Bayes_full_class_success": [
+        7.165847261421073e-16,
+        1.0
+      ],
+      "Bayes_full_lower_exact": "1/1395508393520640",
+      "Bayes_mask_class_success": [
+        1.001663707818326e-56,
+        1.0
+      ],
+      "Bayes_mask_log2_lower": -186.02557508509642,
+      "H_P_bits": [
+        81.51903870765454,
+        86.68896372909684
+      ],
+      "I_full_bits": [
+        31.20932648258134,
+        86.68896372909684
+      ],
+      "I_mask_bits": [
+        0.05984139776154323,
+        86.68896372909684
+      ],
+      "L": 119,
+      "N": 9,
+      "key_fiber_bits": 50.3097122250732,
+      "posterior_98_ball_attainability": "UNKNOWN",
+      "scale": 1,
+      "source_conditional_entropy": 84.1040012183757
+    },
+    {
+      "Bayes_full_98ball_success": [
+        7.165847261421073e-16,
+        1.0
+      ],
+      "Bayes_full_class_success": [
+        7.165847261421073e-16,
+        1.0
+      ],
+      "Bayes_full_lower_exact": "1/1395508393520640",
+      "Bayes_mask_class_success": [
+        1.6722169726005556e-113,
+        1.0
+      ],
+      "Bayes_mask_log2_lower": -374.63611267091403,
+      "H_P_bits": [
+        180.95212244918477,
+        192.83629298829322
+      ],
+      "I_full_bits": [
+        130.6424102241116,
+        192.83629298829322
+      ],
+      "I_mask_bits": [
+        0.05984139776154323,
+        192.83629298829322
+      ],
+      "L": 238,
+      "N": 9,
+      "key_fiber_bits": 50.3097122250732,
+      "posterior_98_ball_attainability": "UNKNOWN",
+      "scale": 2,
+      "source_conditional_entropy": 183.53708495990594
+    },
+    {
+      "Bayes_full_98ball_success": [
+        7.165847261421073e-16,
+        1.0
+      ],
+      "Bayes_full_class_success": [
+        7.165847261421073e-16,
+        1.0
+      ],
+      "Bayes_full_lower_exact": "1/1395508393520640",
+      "Bayes_mask_class_success": [
+        4.66051600575587e-227,
+        1.0
+      ],
+      "Bayes_mask_log2_lower": -751.8571878425491,
+      "H_P_bits": [
+        380.37738195215945,
+        395.22678707310723
+      ],
+      "I_full_bits": [
+        330.06766972708624,
+        395.22678707310723
+      ],
+      "I_mask_bits": [
+        0.05984139776154323,
+        395.22678707310723
+      ],
+      "L": 476,
+      "N": 9,
+      "key_fiber_bits": 50.3097122250732,
+      "posterior_98_ball_attainability": "UNKNOWN",
+      "scale": 4,
+      "source_conditional_entropy": 382.9623444628806
+    },
+    {
+      "Bayes_full_98ball_success": [
+        1.7628121409594462e-22,
+        1.0
+      ],
+      "Bayes_full_class_success": [
+        1.7628121409594462e-22,
+        1.0
+      ],
+      "Bayes_full_lower_exact": "1/5672754213365752128000",
+      "Bayes_mask_class_success": [
+        7.906648457422765e-82,
+        1.0
+      ],
+      "Bayes_mask_log2_lower": -269.41503749927887,
+      "H_P_bits": [
+        118.72996052883835,
+        125.69236680064122
+      ],
+      "I_full_bits": [
+        46.4654211793058,
+        125.69236680064122
+      ],
+      "I_mask_bits": [
+        0.18789735587003248,
+        125.69236680064122
+      ],
+      "L": 137,
+      "N": 11,
+      "key_fiber_bits": 72.26453934953254,
+      "posterior_98_ball_attainability": "UNKNOWN",
+      "scale": 1,
+      "source_conditional_entropy": 123.3149230395595
+    },
+    {
+      "Bayes_full_98ball_success": [
+        1.7628121409594462e-22,
+        1.0
+      ],
+      "Bayes_full_class_success": [
+        1.7628121409594462e-22,
+        1.0
+      ],
+      "Bayes_full_lower_exact": "1/5672754213365752128000",
+      "Bayes_mask_class_success": [
+        2.604795409552886e-164,
+        1.0
+      ],
+      "Bayes_mask_log2_lower": -543.4150374992788,
+      "H_P_bits": [
+        251.5951268509091,
+        264.9274234275986
+      ],
+      "I_full_bits": [
+        179.33058750137656,
+        264.9274234275986
+      ],
+      "I_mask_bits": [
+        0.18789735587003248,
+        264.9274234275986
+      ],
+      "L": 274,
+      "N": 11,
+      "key_fiber_bits": 72.26453934953254,
+      "posterior_98_ball_attainability": "UNKNOWN",
+      "scale": 2,
+      "source_conditional_entropy": 256.1800893616303
+    },
+    {
+      "Bayes_full_98ball_success": [
+        1.7628121409594462e-22,
+        1.0
+      ],
+      "Bayes_full_class_success": [
+        1.7628121409594462e-22,
+        1.0
+      ],
+      "Bayes_full_lower_exact": "1/5672754213365752128000",
+      "Bayes_mask_class_success": [
+        0.0,
+        1.0
+      ],
+      "Bayes_mask_log2_lower": -1091.415037499279,
+      "H_P_bits": [
+        517.751177997923,
+        534.0220919719081
+      ],
+      "I_full_bits": [
+        445.4866386483905,
+        534.0220919719081
+      ],
+      "I_mask_bits": [
+        0.18789735587003248,
+        534.0220919719081
+      ],
+      "L": 548,
+      "N": 11,
+      "key_fiber_bits": 72.26453934953254,
+      "posterior_98_ball_attainability": "UNKNOWN",
+      "scale": 4,
+      "source_conditional_entropy": 522.3361405086442
+    }
+  ],
+  "short_prefix_capacity": {
+    "5": {
+      "prefix2": {
+        "Bayes": 0.3333333333333333,
+        "I_full": 0.0,
+        "I_mask": 0.0,
+        "chars": 18,
+        "class_probabilities": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "maximum_posterior": 0.3333333333333333,
+        "posterior98": "UNATTAINABLE"
+      },
+      "prefix3": {
+        "Bayes_full_upper": 0.8888888888888888,
+        "MI_full_upper": 5.584962500721156,
+        "Q_partition_capacity": 48,
+        "chars": 27,
+        "source_classes": 54,
+        "source_entropy": 5.754887502163468
+      }
+    },
+    "7": {
+      "prefix2": {
+        "Bayes": 0.3333333333333333,
+        "I_full": 0.0,
+        "I_mask": 0.0,
+        "chars": 18,
+        "class_probabilities": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "maximum_posterior": 0.3333333333333333,
+        "posterior98": "UNATTAINABLE"
+      },
+      "prefix3": {
+        "Bayes_full_upper": 1.0,
+        "MI_full_upper": 5.906890595608519,
+        "Q_partition_capacity": 60,
+        "chars": 27,
+        "source_classes": 54,
+        "source_entropy": 5.754887502163468
+      }
+    },
+    "9": {
+      "prefix2": {
+        "Bayes": 0.3333333333333333,
+        "I_full": 0.0,
+        "I_mask": 0.0,
+        "chars": 18,
+        "class_probabilities": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "maximum_posterior": 0.3333333333333333,
+        "posterior98": "UNATTAINABLE"
+      },
+      "prefix3": {
+        "Bayes_full_upper": 1.0,
+        "MI_full_upper": 5.906890595608519,
+        "Q_partition_capacity": 60,
+        "chars": 27,
+        "source_classes": 54,
+        "source_entropy": 5.754887502163468
+      }
+    },
+    "11": {
+      "prefix2": {
+        "Bayes": 0.5,
+        "I_full": 0.0,
+        "I_mask": 0.0,
+        "chars": 18,
+        "class_probabilities": [
+          0.25,
+          0.25,
+          0.5
+        ],
+        "maximum_posterior": 0.5,
+        "posterior98": "UNATTAINABLE"
+      },
+      "prefix3": {
+        "Bayes_full_upper": 0.3125,
+        "MI_full_upper": 5.906890595608519,
+        "Q_partition_capacity": 60,
+        "chars": 27,
+        "source_classes": 192,
+        "source_entropy": 7.584962500721156
+      }
+    }
+  },
+  "source_rates": {
+    "5": {
+      "exact_fixed_N_asymptotic_bits_per_character": 0.8252213064668051,
+      "exact_leading_bits_per_length_scale": 96.5508928566162,
+      "heuristic_source_midpoint_fit": {
+        "R_squared": 0.9999883417722363,
+        "intercept": -13.968722170668258,
+        "residuals": [
+          -0.38479460903523943,
+          0.5771919135529515,
+          -0.19239730451755577
+        ],
+        "slope": 0.8341707348448085
+      },
+      "note": "Fit is to source-entropy interval midpoints, not measured mutual information. Key penalty only brackets the unknown conditional plaintext entropy."
+    },
+    "7": {
+      "exact_fixed_N_asymptotic_bits_per_character": 0.8252213064668051,
+      "exact_leading_bits_per_length_scale": 96.5508928566162,
+      "heuristic_source_midpoint_fit": {
+        "R_squared": 0.9999789851312113,
+        "intercept": -14.658364884553436,
+        "residuals": [
+          -0.517546321358239,
+          0.7763194820374224,
+          -0.2587731606791408
+        ],
+        "slope": 0.8356532205288894
+      },
+      "note": "Fit is to source-entropy interval midpoints, not measured mutual information. Key penalty only brackets the unknown conditional plaintext entropy."
+    },
+    "9": {
+      "exact_fixed_N_asymptotic_bits_per_character": 0.8379900660341052,
+      "exact_leading_bits_per_length_scale": 99.72081785805852,
+      "heuristic_source_midpoint_fit": {
+        "R_squared": 0.9999673209201229,
+        "intercept": -16.34993717857145,
+        "residuals": [
+          -0.667505172404617,
+          1.0012577586069256,
+          -0.3337525862022517
+        ],
+        "slope": 0.8497600299945526
+      },
+      "note": "Fit is to source-entropy interval midpoints, not measured mutual information. Key penalty only brackets the unknown conditional plaintext entropy."
+    },
+    "11": {
+      "exact_fixed_N_asymptotic_bits_per_character": 0.9714384688726461,
+      "exact_leading_bits_per_length_scale": 133.08707023555252,
+      "heuristic_source_midpoint_fit": {
+        "R_squared": 0.9999830455720022,
+        "intercept": -11.601516258091124,
+        "residuals": [
+          -0.6392661576237515,
+          0.9588992364356841,
+          -0.31963307881187575
+        ],
+        "slope": 0.9814010662806909
+      },
+      "note": "Fit is to source-entropy interval midpoints, not measured mutual information. Key penalty only brackets the unknown conditional plaintext entropy."
+    }
+  }
+}

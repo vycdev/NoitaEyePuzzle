@@ -1,0 +1,372 @@
+{
+  "N": 11,
+  "certified": {
+    "M": {
+      "Bayes_98pct_ball_success": [
+        7.906648457422765e-82,
+        1.0
+      ],
+      "Bayes_class_success": [
+        7.906648457422765e-82,
+        1.0
+      ],
+      "MI_bits": [
+        0.0,
+        125.69236679064123
+      ],
+      "posterior_98pct_ball_attainability": "UNKNOWN: bounds admit both outcomes"
+    },
+    "Q": {
+      "Bayes_98pct_ball_success": [
+        2.4929815915014617e-23,
+        1.0
+      ],
+      "Bayes_class_success": [
+        2.4929815915014617e-23,
+        1.0
+      ],
+      "MI_bits": [
+        43.64348658625096,
+        125.69236679064123
+      ],
+      "posterior_98pct_ball_attainability": "UNKNOWN: bounds admit both outcomes"
+    }
+  },
+  "clock": {
+    "awake_seconds": 1634.0253037499497,
+    "remaining_seconds": 10965.97469625005,
+    "stage": "main_N11_scale1_checkpoint",
+    "utc": "2026-10-29T17:10:32.030753+00:00"
+  },
+  "confidence_failure_upper": 0.0008,
+  "empirical_diagnostics": {
+    "M": {
+      "Bayes": [
+        0.0,
+        1.0
+      ],
+      "MI": [
+        0.0,
+        209.92835874798308
+      ],
+      "TV_radius": 1.0,
+      "empirical_Bayes": 1.0,
+      "empirical_MI": 11.0,
+      "entropy_intervals": {
+        "O": [
+          10.388190428276406,
+          209.92835874798308
+        ],
+        "P": [
+          10.388190428276406,
+          269.41503749927887
+        ],
+        "PO": [
+          10.388190428276406,
+          479.3433962472619
+        ]
+      },
+      "failure_probability_upper": 0.0004
+    },
+    "Q": {
+      "Bayes": [
+        0.0,
+        1.0
+      ],
+      "MI": [
+        0.0,
+        269.41503749927887
+      ],
+      "TV_radius": 1.0,
+      "empirical_Bayes": 1.0,
+      "empirical_MI": 11.0,
+      "entropy_intervals": {
+        "O": [
+          10.388190428276406,
+          448.6916390200467
+        ],
+        "P": [
+          10.388190428276406,
+          269.41503749927887
+        ],
+        "PO": [
+          10.388190428276406,
+          718.1066765193256
+        ]
+      },
+      "failure_probability_upper": 0.0004
+    }
+  },
+  "key_fiber_capacity": {
+    "action_domain": 1321,
+    "bits": 75.08647395258738,
+    "proof": "Canonicalize ordered readers by global letter permutation. Absorb any reset-label bijection into legal conjugate S/read/actions. For a fixed canonical named ciphertext each such key decodes at most one class. Count allS and exact-m effective factor products, ignoring no-double restrictions and factor collisions.",
+    "support": 40112610675064006464000
+  },
+  "parameters": {
+    "a": 4,
+    "block_length": 1,
+    "c": 0.015673386,
+    "f": 5,
+    "forks": [
+      [
+        1,
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        ]
+      ],
+      [
+        2,
+        [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          [
+            3
+          ],
+          [
+            4,
+            6,
+            7,
+            8
+          ],
+          [
+            5
+          ]
+        ]
+      ],
+      [
+        3,
+        [
+          4,
+          6,
+          7,
+          8
+        ],
+        [
+          [
+            4
+          ],
+          [
+            6,
+            7,
+            8
+          ]
+        ]
+      ],
+      [
+        4,
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ]
+        ]
+      ],
+      [
+        5,
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      ]
+    ],
+    "lengths": [
+      13,
+      14,
+      16,
+      13,
+      18,
+      16,
+      16,
+      16,
+      15
+    ],
+    "m": 2,
+    "motif_max": 4,
+    "motif_min": 3,
+    "motif_offsets": [
+      4,
+      5
+    ],
+    "n": 11,
+    "prefix": [
+      5,
+      5,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      5,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      2,
+      2,
+      2,
+      4,
+      4,
+      4
+    ]
+  },
+  "radius_98pct": 2,
+  "sample_unique_Q": 2048,
+  "sample_unique_plaintexts": 2048,
+  "samples": 2048,
+  "scale": 1,
+  "seconds": 7.43061537493486,
+  "source_attempt_histogram": {
+    "1": 345,
+    "2": 307,
+    "3": 256,
+    "4": 192,
+    "5": 153,
+    "6": 149,
+    "7": 116,
+    "8": 90,
+    "9": 68,
+    "10": 63,
+    "11": 46,
+    "12": 42,
+    "13": 29,
+    "14": 30,
+    "15": 33,
+    "16": 24,
+    "17": 15,
+    "18": 14,
+    "19": 20,
+    "20": 6,
+    "21": 10,
+    "22": 10,
+    "23": 2,
+    "24": 4,
+    "25": 3,
+    "26": 5,
+    "28": 4,
+    "29": 3,
+    "30": 2,
+    "31": 1,
+    "32": 2,
+    "33": 1,
+    "39": 1,
+    "48": 1,
+    "52": 1
+  },
+  "source_entropy": {
+    "H_P_lower": 118.72996053883834,
+    "H_P_upper": 125.69236679064123,
+    "H_background": 121.06546206818881,
+    "H_conditional_text": 123.3149230395595,
+    "H_geometry": 6.96240625180289,
+    "H_noisy_columns": [
+      0.0,
+      2.0,
+      3.1115853115975005,
+      4.025560156679483,
+      4.81947496102566,
+      5.572546071882847,
+      6.306310660122997,
+      7.0321016612956555,
+      7.754345354281511,
+      8.475085526327002
+    ],
+    "log2_global_orbit": 4.584962500721156,
+    "opens": [
+      5,
+      5,
+      5,
+      2,
+      3,
+      2,
+      4,
+      4,
+      4
+    ],
+    "per_cell_noise_entropy": 0.7195563653739031,
+    "positive_source_support_lower_log2": 142.0,
+    "tree_acceptance": "1/6"
+  },
+  "support_caps": {
+    "M": {
+      "log2": 209.92835874798308
+    },
+    "P": {
+      "log2": 269.41503749927887
+    },
+    "Q": {
+      "log2": 448.6916390200467
+    },
+    "return_binary_slots": 406
+  },
+  "total_characters": 137
+}
