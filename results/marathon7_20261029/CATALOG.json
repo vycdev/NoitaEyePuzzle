@@ -1,0 +1,224 @@
+{
+  "frozen_utc": "2026-10-29T07:06:59.609703+00:00",
+  "ideas": [
+    {
+      "id": "R01",
+      "persona": "83-contact rotor-machine engineer",
+      "name": "Three-wheel plaintext-stepped rotor",
+      "scoped_new": true,
+      "equation_and_state": "Three random83-contact rotors with conjugated phase,letter-dependent fast-wheel advances and two carry notches. Rank encoder removes last output from the instantaneous contact order.",
+      "checked_IDEAS_rows": "IM6-M13 two7/11pin wheels;U2 3x5odometer;PMG conditional affine rotor restrictions. Actual three full wired rotors/carries differ from those exact encoders.",
+      "non_deck": true,
+      "no_double_proof": "Instantaneous contact list is a permutation and explicitly removes previous output before selecting an injective plaintext rank. L01/G01 instead use distinct nonzero increments1..82;N01/N02 use disjoint pools with>=2faces and skip previous. Consequently any adjacent equal output is an implementation bug,not an expected finite-memory collision.",
+      "decoder": "Recompute exactly the same pre-emission state/order/pool;invert the current injective letter bank,then update using recovered letter. All messages reset;no key inference.",
+      "mechanical_encoding_upper_bits": {
+        "27": 1859.1263039630585,
+        "30": 1878.1989599769126
+      },
+      "key_bits_limit": "Nominal used-parameter encoding bound,not uniform distinct-key entropy. Nonuniform initial phases,unused-state equivalences and conjugation freedoms can lower it. No card-derived recovered key bits;0 certified bit restrictions."
+    },
+    {
+      "id": "R02",
+      "persona": "83-contact rotor-machine engineer",
+      "name": "Cycle-walked seven-bit Feistel wheel",
+      "scoped_new": true,
+      "equation_and_state": "Six unequal3/4-bit Feistel rounds on128contacts;cycle walk until inside83. Plaintext-dependent phase changes the round functions after emission.",
+      "checked_IDEAS_rows": "IM6-M01 affine cocycle/M03 cubic chart/M04 permutation commutator;no128-contact cycle-walked Feistel construction in checked ledger.",
+      "non_deck": true,
+      "no_double_proof": "Instantaneous contact list is a permutation and explicitly removes previous output before selecting an injective plaintext rank. L01/G01 instead use distinct nonzero increments1..82;N01/N02 use disjoint pools with>=2faces and skip previous. Consequently any adjacent equal output is an implementation bug,not an expected finite-memory collision.",
+      "decoder": "Recompute exactly the same pre-emission state/order/pool;invert the current injective letter bank,then update using recovered letter. All messages reset;no key inference.",
+      "mechanical_encoding_upper_bits": {
+        "27": 615.9282442264441,
+        "30": 635.0009002402983
+      },
+      "key_bits_limit": "Nominal used-parameter encoding bound,not uniform distinct-key entropy. Nonuniform initial phases,unused-state equivalences and conjugation freedoms can lower it. No card-derived recovered key bits;0 certified bit restrictions."
+    },
+    {
+      "id": "L01",
+      "persona": "two-day game-jam Lua programmer",
+      "name": "Nonzero82-step Lua accumulator",
+      "scoped_new": false,
+      "equation_and_state": "Output lab[(last_coordinate+1+(rank+phase mod82))mod83];update phase by letter step modulo82. Each increment in1..82 excludes previous.",
+      "checked_IDEAS_rows": "Marathon3 P1 nonzero random-rank ring steps;IM6-M02 additive displacement. New bounded source/card screen,not new mechanism.",
+      "non_deck": true,
+      "no_double_proof": "Instantaneous contact list is a permutation and explicitly removes previous output before selecting an injective plaintext rank. L01/G01 instead use distinct nonzero increments1..82;N01/N02 use disjoint pools with>=2faces and skip previous. Consequently any adjacent equal output is an implementation bug,not an expected finite-memory collision.",
+      "decoder": "Recompute exactly the same pre-emission state/order/pool;invert the current injective letter bank,then update using recovered letter. All messages reset;no key inference.",
+      "mechanical_encoding_upper_bits": {
+        "27": 591.9282442264441,
+        "30": 611.0009002402983
+      },
+      "key_bits_limit": "Nominal used-parameter encoding bound,not uniform distinct-key entropy. Nonuniform initial phases,unused-state equivalences and conjugation freedoms can lower it. No card-derived recovered key bits;0 certified bit restrictions."
+    },
+    {
+      "id": "L02",
+      "persona": "two-day game-jam Lua programmer",
+      "name": "Dissipative83-site sandpile interpreter",
+      "scoped_new": true,
+      "equation_and_state": "Stable83-site path with threshold3;add1..3grains at a keyed letter site,topple3sending1to each neighbor and dissipating remainder. Sort sites by stable height/priority,rotate by plaintext accumulator,exclude previous.",
+      "checked_IDEAS_rows": "IM6-M12 two-register shear andM13pin wheels;no persistent83-site chip-firing load state. Unlike a hash/cutoff change,the whole local toppling state evolves.",
+      "non_deck": true,
+      "no_double_proof": "Instantaneous contact list is a permutation and explicitly removes previous output before selecting an injective plaintext rank. L01/G01 instead use distinct nonzero increments1..82;N01/N02 use disjoint pools with>=2faces and skip previous. Consequently any adjacent equal output is an implementation bug,not an expected finite-memory collision.",
+      "decoder": "Recompute exactly the same pre-emission state/order/pool;invert the current injective letter bank,then update using recovered letter. All messages reset;no key inference.",
+      "mechanical_encoding_upper_bits": {
+        "27": 1082.420415726562,
+        "30": 1099.7640178643078
+      },
+      "key_bits_limit": "Nominal used-parameter encoding bound,not uniform distinct-key entropy. Nonuniform initial phases,unused-state equivalences and conjugation freedoms can lower it. No card-derived recovered key bits;0 certified bit restrictions."
+    },
+    {
+      "id": "H01",
+      "persona": "puzzle-hunt constructor",
+      "name": "Adaptive bigram frequency ranker",
+      "scoped_new": true,
+      "equation_and_state": "Persistent A-by-A online transition counts,initially1;rank letters by the row for preceding plaintext,ties by keyed order. Emit through rotating no-repeat83contact pool.",
+      "checked_IDEAS_rows": "A80 global cumulative character-frequency list;IM6-M11 fixed four-character suffix. Per-context learned transition tables are a different state architecture,not another initial alphabet.",
+      "non_deck": true,
+      "no_double_proof": "Instantaneous contact list is a permutation and explicitly removes previous output before selecting an injective plaintext rank. L01/G01 instead use distinct nonzero increments1..82;N01/N02 use disjoint pools with>=2faces and skip previous. Consequently any adjacent equal output is an implementation bug,not an expected finite-memory collision.",
+      "decoder": "Recompute exactly the same pre-emission state/order/pool;invert the current injective letter bank,then update using recovered letter. All messages reset;no key inference.",
+      "mechanical_encoding_upper_bits": {
+        "27": 513.4111809309355,
+        "30": 527.9834074437292
+      },
+      "key_bits_limit": "Nominal used-parameter encoding bound,not uniform distinct-key entropy. Nonuniform initial phases,unused-state equivalences and conjugation freedoms can lower it. No card-derived recovered key bits;0 certified bit restrictions."
+    },
+    {
+      "id": "H02",
+      "persona": "puzzle-hunt constructor",
+      "name": "LZ78 phrase-trie rank encoder",
+      "scoped_new": true,
+      "equation_and_state": "Unbounded learned character trie;known children lead the letter order. Follow known edge,otherwise create a new phrase node and reset to root. Node index selects83contact rotation;exclude previous.",
+      "checked_IDEAS_rows": "IM6-M16 bounded16whole-word cache selecting3fixedcharts;U3 fixed grammar copies. Persistent character LZ78 insertion/parsing is distinct from those closed tests.",
+      "non_deck": true,
+      "no_double_proof": "Instantaneous contact list is a permutation and explicitly removes previous output before selecting an injective plaintext rank. L01/G01 instead use distinct nonzero increments1..82;N01/N02 use disjoint pools with>=2faces and skip previous. Consequently any adjacent equal output is an implementation bug,not an expected finite-memory collision.",
+      "decoder": "Recompute exactly the same pre-emission state/order/pool;invert the current injective letter bank,then update using recovered letter. All messages reset;no key inference.",
+      "mechanical_encoding_upper_bits": {
+        "27": 513.4111809309355,
+        "30": 527.9834074437292
+      },
+      "key_bits_limit": "Nominal used-parameter encoding bound,not uniform distinct-key entropy. Nonuniform initial phases,unused-state equivalences and conjugation freedoms can lower it. No card-derived recovered key bits;0 certified bit restrictions."
+    },
+    {
+      "id": "N01",
+      "persona": "medieval nomenclator clerk",
+      "name": "Rotating homophone nomenclator",
+      "scoped_new": false,
+      "equation_and_state": "83labels distributed overA disjoint cyclic pools of2or3faces;running plaintext sum rotates which letter owns each pool. Advance selected pool cursor,skip last output.",
+      "checked_IDEAS_rows": "A51 literal triple homophones,G01marathon2 dropped;complete stationary homophone bounds do not cover changing pool meanings. Non-new twist on known homophony.",
+      "non_deck": true,
+      "no_double_proof": "Instantaneous contact list is a permutation and explicitly removes previous output before selecting an injective plaintext rank. L01/G01 instead use distinct nonzero increments1..82;N01/N02 use disjoint pools with>=2faces and skip previous. Consequently any adjacent equal output is an implementation bug,not an expected finite-memory collision.",
+      "decoder": "Recompute exactly the same pre-emission state/order/pool;invert the current injective letter bank,then update using recovered letter. All messages reset;no key inference.",
+      "mechanical_encoding_upper_bits": {
+        "27": 420.2743401017558,
+        "30": 420.2743401017558
+      },
+      "key_bits_limit": "Nominal used-parameter encoding bound,not uniform distinct-key entropy. Nonuniform initial phases,unused-state equivalences and conjugation freedoms can lower it. No card-derived recovered key bits;0 certified bit restrictions."
+    },
+    {
+      "id": "N02",
+      "persona": "medieval nomenclator clerk",
+      "name": "Previous-letter nomenclator columns",
+      "scoped_new": false,
+      "equation_and_state": "Same disjoint homophone pools;previous plaintext letter+1 selects the next ownership rotation instead of cumulative sum. Cursor emits next unused face.",
+      "checked_IDEAS_rows": "IM6-M05/M11 finite context charts andN01samepool machinery;no new mechanism credit. Exact stationary-pool exclusion is inapplicable because meanings change.",
+      "non_deck": true,
+      "no_double_proof": "Instantaneous contact list is a permutation and explicitly removes previous output before selecting an injective plaintext rank. L01/G01 instead use distinct nonzero increments1..82;N01/N02 use disjoint pools with>=2faces and skip previous. Consequently any adjacent equal output is an implementation bug,not an expected finite-memory collision.",
+      "decoder": "Recompute exactly the same pre-emission state/order/pool;invert the current injective letter bank,then update using recovered letter. All messages reset;no key inference.",
+      "mechanical_encoding_upper_bits": {
+        "27": 420.2743401017558,
+        "30": 420.2743401017558
+      },
+      "key_bits_limit": "Nominal used-parameter encoding bound,not uniform distinct-key entropy. Nonuniform initial phases,unused-state equivalences and conjugation freedoms can lower it. No card-derived recovered key bits;0 certified bit restrictions."
+    },
+    {
+      "id": "T01",
+      "persona": "tracker sound/music designer",
+      "name": "Eight-voice tracker with voice stealing",
+      "scoped_new": true,
+      "equation_and_state": "Eight voices hold keyed pitches,ages,amplitudes. Contact order follows summed triangular pitch energy;letters replace one voice,space releases oldest. Running interval phase and exclusion give83outputs.",
+      "checked_IDEAS_rows": "IM6-M12 register/M13pin wheels/M16phrasecache;new multi-voice age/amplitude/voice-stealing state,not fixedperiod or changed hash.",
+      "non_deck": true,
+      "no_double_proof": "Instantaneous contact list is a permutation and explicitly removes previous output before selecting an injective plaintext rank. L01/G01 instead use distinct nonzero increments1..82;N01/N02 use disjoint pools with>=2faces and skip previous. Consequently any adjacent equal output is an implementation bug,not an expected finite-memory collision.",
+      "decoder": "Recompute exactly the same pre-emission state/order/pool;invert the current injective letter bank,then update using recovered letter. All messages reset;no key inference.",
+      "mechanical_encoding_upper_bits": {
+        "27": 1171.0743198512503,
+        "30": 1207.4905780028503
+      },
+      "key_bits_limit": "Nominal used-parameter encoding bound,not uniform distinct-key entropy. Nonuniform initial phases,unused-state equivalences and conjugation freedoms can lower it. No card-derived recovered key bits;0 certified bit restrictions."
+    },
+    {
+      "id": "T02",
+      "persona": "tracker sound/music designer",
+      "name": "Sixteen-row tracker phase table",
+      "scoped_new": false,
+      "equation_and_state": "Keyed16row note-offset pattern plus plaintext-driven running phase,read alphabet rank from cyclic contact order excluding previous.",
+      "checked_IDEAS_rows": "U2 odometer andIM6-M13 two plaintext pin wheels;new literal16-row schedule,not new state family.",
+      "non_deck": true,
+      "no_double_proof": "Instantaneous contact list is a permutation and explicitly removes previous output before selecting an injective plaintext rank. L01/G01 instead use distinct nonzero increments1..82;N01/N02 use disjoint pools with>=2faces and skip previous. Consequently any adjacent equal output is an implementation bug,not an expected finite-memory collision.",
+      "decoder": "Recompute exactly the same pre-emission state/order/pool;invert the current injective letter bank,then update using recovered letter. All messages reset;no key inference.",
+      "mechanical_encoding_upper_bits": {
+        "27": 522.2749710033066,
+        "30": 522.2749710033066
+      },
+      "key_bits_limit": "Nominal used-parameter encoding bound,not uniform distinct-key entropy. Nonuniform initial phases,unused-state equivalences and conjugation freedoms can lower it. No card-derived recovered key bits;0 certified bit restrictions."
+    },
+    {
+      "id": "G01",
+      "persona": "combinatorial-group theorist",
+      "name": "Latin isotope nonzero-step transducer",
+      "scoped_new": false,
+      "equation_and_state": "A keyed83-row permutation chooses a phase inZ82 from previous ciphertext;letter rank chooses nonzero83increment through a common label permutation.",
+      "checked_IDEAS_rows": "IM6-M01 affine andM02 scalar displacement;L01feedback is a nearby implementation. No novelty from a Latin/quasigroup label.",
+      "non_deck": true,
+      "no_double_proof": "Instantaneous contact list is a permutation and explicitly removes previous output before selecting an injective plaintext rank. L01/G01 instead use distinct nonzero increments1..82;N01/N02 use disjoint pools with>=2faces and skip previous. Consequently any adjacent equal output is an implementation bug,not an expected finite-memory collision.",
+      "decoder": "Recompute exactly the same pre-emission state/order/pool;invert the current injective letter bank,then update using recovered letter. All messages reset;no key inference.",
+      "mechanical_encoding_upper_bits": {
+        "27": 827.7986013408178,
+        "30": 827.7986013408178
+      },
+      "key_bits_limit": "Nominal used-parameter encoding bound,not uniform distinct-key entropy. Nonuniform initial phases,unused-state equivalences and conjugation freedoms can lower it. No card-derived recovered key bits;0 certified bit restrictions."
+    },
+    {
+      "id": "G02",
+      "persona": "combinatorial-group theorist",
+      "name": "Punctured projective-group walk",
+      "scoped_new": false,
+      "equation_and_state": "State inSL(2,83),right multiply by keyed letter shear pair. Fractional-linear action on84projective points,cycle walk past infinity to83contacts,exclude previous.",
+      "checked_IDEAS_rows": "Existing projective/affine conditional coordinate screens,IM6-M01/M12;different punctured84point encoder,new exact source/card test but conservative no new-family credit.",
+      "non_deck": true,
+      "no_double_proof": "Instantaneous contact list is a permutation and explicitly removes previous output before selecting an injective plaintext rank. L01/G01 instead use distinct nonzero increments1..82;N01/N02 use disjoint pools with>=2faces and skip previous. Consequently any adjacent equal output is an implementation bug,not an expected finite-memory collision.",
+      "decoder": "Recompute exactly the same pre-emission state/order/pool;invert the current injective letter bank,then update using recovered letter. All messages reset;no key inference.",
+      "mechanical_encoding_upper_bits": {
+        "27": 585.5532047950971,
+        "30": 604.6258608089514
+      },
+      "key_bits_limit": "Nominal used-parameter encoding bound,not uniform distinct-key entropy. Nonuniform initial phases,unused-state equivalences and conjugation freedoms can lower it. No card-derived recovered key bits;0 certified bit restrictions."
+    }
+  ],
+  "built": 12,
+  "scoped_new": 6,
+  "personas": [
+    "83-contact rotor-machine engineer",
+    "two-day game-jam Lua programmer",
+    "puzzle-hunt constructor",
+    "medieval nomenclator clerk",
+    "tracker sound/music designer",
+    "combinatorial-group theorist"
+  ],
+  "persona_novelty_limit": "Owner-selected Lua role overlaps marathon3 Lua/C++ programmer;rotor engineering is close to marathon5 rotor-machine conservator. Six requested perspectives used,not six historically new occupations. No subagents.",
+  "novelty": "Repository-scoped mechanisms,not worldwide novelty. Checked IDEAS rows plus research map before implementation. Six genuine state/encoder architectures versus exact closed tests;other6explicit extensions charged to menu.",
+  "card_sha256": "a0fedbd60f4910c3f06693886c10c44e4d87a513369d78df200c3b166e70f8e3",
+  "protocol_sha256": "05523762def6bbc9d2c199fb34bff2a2f79adf232ab2b363d9e0a66a6820e4cd",
+  "code": [
+    {
+      "path": "scripts/marathon7_encoders_20261029.cjs",
+      "bytes": 5358,
+      "sha256": "cf05e8374e3e38835e5f59bb7c6cd7fb06e5a6475a4466d5e012e3248976ffe3"
+    },
+    {
+      "path": "scripts/marathon7_20261029.cjs",
+      "bytes": 1236,
+      "sha256": "09c934d441d0989c0f2a5cb63ad4c0ffbfc50df88d2ab3d8a7874a41b903bad5"
+    }
+  ],
+  "selection": "All12 retained;no retuning after plants;roundtrip32pilot each. Scalar separations use Bonferroni12 per encoder,or all6structure items >=4/32. Cheap uses32fresh;survivors128fresh,paired sources across laws. No fitted-key work or recovery-gate credit."
+}

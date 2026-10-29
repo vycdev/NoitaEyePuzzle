@@ -1,0 +1,361 @@
+{
+  "status": "FAIL_STOP_B",
+  "rows": [
+    {
+      "id": "m8",
+      "n": 128,
+      "control_pass": true,
+      "native_complete": 128,
+      "roundtrips": 128,
+      "card": {
+        "passes": true,
+        "items": [
+          {
+            "item": "flatness",
+            "passes": true,
+            "central95": [
+              115.0379746835443,
+              217.8383641674781
+            ],
+            "eye": 155.447
+          },
+          {
+            "item": "b",
+            "passes": true,
+            "central95": [
+              65.80365296803653,
+              129.28538812785388
+            ],
+            "eye": 110.904
+          },
+          {
+            "item": "bc",
+            "passes": true,
+            "central95": [
+              68.0909090909091,
+              130.76267748478702
+            ],
+            "eye": 92.269
+          },
+          {
+            "item": "T_b",
+            "passes": true,
+            "central95": [
+              6739.705882352941,
+              7587.512110726643
+            ],
+            "eye": 7116.509
+          },
+          {
+            "item": "T_bc",
+            "passes": true,
+            "central95": [
+              6724.388349514563,
+              7760.592039800995
+            ],
+            "eye": 6863.093
+          },
+          {
+            "item": "EW_b",
+            "passes": true,
+            "central95": [
+              -0.16701358768696922,
+              0.30430289113219694
+            ],
+            "eye": 0.088
+          },
+          {
+            "item": "doubles",
+            "passes": true,
+            "total": 0
+          },
+          {
+            "item": "passages",
+            "passes": true,
+            "hits": 105,
+            "n": 128,
+            "threshold": 18
+          },
+          {
+            "item": "extras",
+            "passes": true,
+            "hits": 108,
+            "n": 128,
+            "threshold": 13
+          },
+          {
+            "item": "max_offsets",
+            "passes": true,
+            "hits": 105,
+            "n": 128,
+            "threshold": 4
+          },
+          {
+            "item": "closures",
+            "passes": true,
+            "hits": 103,
+            "n": 128,
+            "threshold": 69
+          },
+          {
+            "item": "noncommuting",
+            "passes": true,
+            "hits": 105,
+            "n": 128,
+            "threshold": 119
+          },
+          {
+            "item": "triangle_agreements",
+            "passes": true,
+            "hits": 105,
+            "n": 128,
+            "threshold": 25
+          }
+        ],
+        "failed": []
+      }
+    },
+    {
+      "id": "full",
+      "n": 128,
+      "control_pass": false,
+      "native_complete": 127,
+      "roundtrips": 128,
+      "card": {
+        "passes": false,
+        "items": [
+          {
+            "item": "flatness",
+            "passes": true,
+            "central95": [
+              87.88315481986368,
+              164.6601752677702
+            ],
+            "eye": 155.447
+          },
+          {
+            "item": "b",
+            "passes": false,
+            "central95": [
+              58.602739726027394,
+              105.40867579908675
+            ],
+            "eye": 110.904
+          },
+          {
+            "item": "bc",
+            "passes": true,
+            "central95": [
+              57.36377952755905,
+              108.37869822485207
+            ],
+            "eye": 92.269
+          },
+          {
+            "item": "T_b",
+            "passes": false,
+            "central95": [
+              6614.104959630911,
+              7038.008073817762
+            ],
+            "eye": 7116.509
+          },
+          {
+            "item": "T_bc",
+            "passes": true,
+            "central95": [
+              6594.816296296296,
+              7048.589632829374
+            ],
+            "eye": 6863.093
+          },
+          {
+            "item": "EW_b",
+            "passes": true,
+            "central95": [
+              -0.24024520000478017,
+              0.23049760196966632
+            ],
+            "eye": 0.088
+          },
+          {
+            "item": "doubles",
+            "passes": true,
+            "total": 0
+          },
+          {
+            "item": "passages",
+            "passes": true,
+            "hits": 110,
+            "n": 128,
+            "threshold": 18
+          },
+          {
+            "item": "extras",
+            "passes": true,
+            "hits": 113,
+            "n": 128,
+            "threshold": 13
+          },
+          {
+            "item": "max_offsets",
+            "passes": true,
+            "hits": 113,
+            "n": 128,
+            "threshold": 4
+          },
+          {
+            "item": "closures",
+            "passes": true,
+            "hits": 109,
+            "n": 128,
+            "threshold": 69
+          },
+          {
+            "item": "noncommuting",
+            "passes": true,
+            "hits": 113,
+            "n": 128,
+            "threshold": 119
+          },
+          {
+            "item": "triangle_agreements",
+            "passes": true,
+            "hits": 111,
+            "n": 128,
+            "threshold": 25
+          }
+        ],
+        "failed": [
+          "b",
+          "T_b"
+        ]
+      }
+    },
+    {
+      "id": "shuffled",
+      "n": 128,
+      "control_pass": true,
+      "native_complete": 128,
+      "roundtrips": 0,
+      "card": {
+        "passes": false,
+        "items": [
+          {
+            "item": "flatness",
+            "passes": true,
+            "central95": [
+              87.88315481986368,
+              164.6601752677702
+            ],
+            "eye": 155.447
+          },
+          {
+            "item": "b",
+            "passes": true,
+            "central95": [
+              84.75342465753425,
+              150.8881278538813
+            ],
+            "eye": 110.904
+          },
+          {
+            "item": "bc",
+            "passes": true,
+            "central95": [
+              84.75342465753425,
+              150.8881278538813
+            ],
+            "eye": 92.269
+          },
+          {
+            "item": "T_b",
+            "passes": false,
+            "central95": [
+              6677.780885780886,
+              7067.737704918033
+            ],
+            "eye": 7116.509
+          },
+          {
+            "item": "T_bc",
+            "passes": true,
+            "central95": [
+              6677.780885780886,
+              7067.737704918033
+            ],
+            "eye": 6863.093
+          },
+          {
+            "item": "EW_b",
+            "passes": true,
+            "central95": [
+              -0.030993691957426527,
+              0.3949280243716248
+            ],
+            "eye": 0.088
+          },
+          {
+            "item": "doubles",
+            "passes": false,
+            "total": 1597
+          },
+          {
+            "item": "passages",
+            "passes": false,
+            "hits": 0,
+            "n": 128,
+            "threshold": 18
+          },
+          {
+            "item": "extras",
+            "passes": false,
+            "hits": 0,
+            "n": 128,
+            "threshold": 13
+          },
+          {
+            "item": "max_offsets",
+            "passes": false,
+            "hits": 0,
+            "n": 128,
+            "threshold": 4
+          },
+          {
+            "item": "closures",
+            "passes": false,
+            "hits": 0,
+            "n": 128,
+            "threshold": 69
+          },
+          {
+            "item": "noncommuting",
+            "passes": false,
+            "hits": 0,
+            "n": 128,
+            "threshold": 119
+          },
+          {
+            "item": "triangle_agreements",
+            "passes": false,
+            "hits": 0,
+            "n": 128,
+            "threshold": 25
+          }
+        ],
+        "failed": [
+          "T_b",
+          "doubles",
+          "passages",
+          "extras",
+          "max_offsets",
+          "closures",
+          "noncommuting",
+          "triangle_agreements"
+        ]
+      }
+    }
+  ],
+  "seconds": 15.893791999999962,
+  "candidate_build_authorized": false
+}

@@ -1,0 +1,3721 @@
+{
+  "status": "COMPLETE",
+  "built": 12,
+  "new": 6,
+  "rows": [
+    {
+      "id": "R01",
+      "name": "Three-wheel plaintext-stepped rotor",
+      "scoped_new": true,
+      "roundtrips": 192,
+      "pilot": {
+        "n": 32,
+        "separates": true,
+        "reproduces_structure": false,
+        "tests": [
+          {
+            "item": "flatness",
+            "control": "m8",
+            "raw_p": 0.014683897739414354,
+            "corrected_p": 0.17620677287297226
+          },
+          {
+            "item": "flatness",
+            "control": "full",
+            "raw_p": 5.110869542047735e-06,
+            "corrected_p": 6.133043450457282e-05
+          },
+          {
+            "item": "b",
+            "control": "m8",
+            "raw_p": 0.13709890362458912,
+            "corrected_p": 1.0
+          },
+          {
+            "item": "b",
+            "control": "full",
+            "raw_p": 2.0544886145269155e-06,
+            "corrected_p": 2.4653863374322985e-05
+          },
+          {
+            "item": "bc",
+            "control": "m8",
+            "raw_p": 0.16890997274630215,
+            "corrected_p": 1.0
+          },
+          {
+            "item": "bc",
+            "control": "full",
+            "raw_p": 3.2226434559157244e-06,
+            "corrected_p": 3.8671721470988695e-05
+          },
+          {
+            "item": "T_b",
+            "control": "m8",
+            "raw_p": 0.41990153015652265,
+            "corrected_p": 1.0
+          },
+          {
+            "item": "T_b",
+            "control": "full",
+            "raw_p": 2.285035947867467e-12,
+            "corrected_p": 2.7420431374409608e-11
+          },
+          {
+            "item": "T_bc",
+            "control": "m8",
+            "raw_p": 0.8947933756555758,
+            "corrected_p": 1.0
+          },
+          {
+            "item": "T_bc",
+            "control": "full",
+            "raw_p": 7.66615202823166e-12,
+            "corrected_p": 9.19938243387799e-11
+          },
+          {
+            "item": "EW_b",
+            "control": "m8",
+            "raw_p": 0.7636150707086414,
+            "corrected_p": 1.0
+          },
+          {
+            "item": "EW_b",
+            "control": "full",
+            "raw_p": 0.0028064992797682525,
+            "corrected_p": 0.03367799135721903
+          }
+        ],
+        "card": {
+          "passes": false,
+          "items": [
+            {
+              "item": "flatness",
+              "passes": true,
+              "central95": [
+                84.3271665043817,
+                200.7049659201558
+              ],
+              "eye": 155.447
+            },
+            {
+              "item": "b",
+              "passes": true,
+              "central95": [
+                60.118721461187214,
+                123.22146118721462
+              ],
+              "eye": 110.904
+            },
+            {
+              "item": "bc",
+              "passes": true,
+              "central95": [
+                60.118721461187214,
+                123.22146118721462
+              ],
+              "eye": 92.269
+            },
+            {
+              "item": "T_b",
+              "passes": true,
+              "central95": [
+                6692.60553633218,
+                7917.214532871973
+              ],
+              "eye": 7116.509
+            },
+            {
+              "item": "T_bc",
+              "passes": true,
+              "central95": [
+                6692.60553633218,
+                7917.214532871973
+              ],
+              "eye": 6863.093
+            },
+            {
+              "item": "EW_b",
+              "passes": true,
+              "central95": [
+                -0.14771788005898237,
+                0.27458642659745813
+              ],
+              "eye": 0.088
+            },
+            {
+              "item": "doubles",
+              "passes": true,
+              "total": 0
+            },
+            {
+              "item": "passages",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 18
+            },
+            {
+              "item": "extras",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 13
+            },
+            {
+              "item": "max_offsets",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 4
+            },
+            {
+              "item": "closures",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 69
+            },
+            {
+              "item": "noncommuting",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 119
+            },
+            {
+              "item": "triangle_agreements",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 25
+            }
+          ],
+          "failed": [
+            "passages",
+            "extras",
+            "max_offsets",
+            "closures",
+            "noncommuting",
+            "triangle_agreements"
+          ]
+        },
+        "counter_caps": 0
+      },
+      "cheap": {
+        "n": 32,
+        "doubles": 0,
+        "flatness_median": 145.82960077896786,
+        "T_bc_median": 7045.858131487889,
+        "killed": false,
+        "reasons": []
+      },
+      "main": {
+        "n": 128,
+        "card": {
+          "passes": false,
+          "items": [
+            {
+              "item": "flatness",
+              "passes": true,
+              "central95": [
+                104.69328140214216,
+                201.99805258033106
+              ],
+              "eye": 155.447
+            },
+            {
+              "item": "b",
+              "passes": true,
+              "central95": [
+                76.03652968036529,
+                136.10730593607306
+              ],
+              "eye": 110.904
+            },
+            {
+              "item": "bc",
+              "passes": true,
+              "central95": [
+                76.03652968036529,
+                136.675799086758
+              ],
+              "eye": 92.269
+            },
+            {
+              "item": "T_b",
+              "passes": true,
+              "central95": [
+                6802.506343713956,
+                7775.913494809689
+              ],
+              "eye": 7116.509
+            },
+            {
+              "item": "T_bc",
+              "passes": true,
+              "central95": [
+                6802.506343713956,
+                7775.913494809689
+              ],
+              "eye": 6863.093
+            },
+            {
+              "item": "EW_b",
+              "passes": true,
+              "central95": [
+                -0.0866990862759894,
+                0.29684754802569085
+              ],
+              "eye": 0.088
+            },
+            {
+              "item": "doubles",
+              "passes": true,
+              "total": 0
+            },
+            {
+              "item": "passages",
+              "passes": false,
+              "hits": 0,
+              "n": 128,
+              "threshold": 18
+            },
+            {
+              "item": "extras",
+              "passes": false,
+              "hits": 0,
+              "n": 128,
+              "threshold": 13
+            },
+            {
+              "item": "max_offsets",
+              "passes": false,
+              "hits": 0,
+              "n": 128,
+              "threshold": 4
+            },
+            {
+              "item": "closures",
+              "passes": false,
+              "hits": 0,
+              "n": 128,
+              "threshold": 69
+            },
+            {
+              "item": "noncommuting",
+              "passes": false,
+              "hits": 0,
+              "n": 128,
+              "threshold": 119
+            },
+            {
+              "item": "triangle_agreements",
+              "passes": false,
+              "hits": 0,
+              "n": 128,
+              "threshold": 25
+            }
+          ],
+          "failed": [
+            "passages",
+            "extras",
+            "max_offsets",
+            "closures",
+            "noncommuting",
+            "triangle_agreements"
+          ]
+        },
+        "counter_caps": 0,
+        "doubles": 0
+      },
+      "verdict": "PARTIAL",
+      "failed_items": [
+        "passages",
+        "extras",
+        "max_offsets",
+        "closures",
+        "noncommuting",
+        "triangle_agreements"
+      ]
+    },
+    {
+      "id": "R02",
+      "name": "Cycle-walked seven-bit Feistel wheel",
+      "scoped_new": true,
+      "roundtrips": 64,
+      "pilot": {
+        "n": 32,
+        "separates": true,
+        "reproduces_structure": false,
+        "tests": [
+          {
+            "item": "flatness",
+            "control": "m8",
+            "raw_p": 2.5462998047762743e-18,
+            "corrected_p": 3.055559765731529e-17
+          },
+          {
+            "item": "flatness",
+            "control": "full",
+            "raw_p": 2.452165474354776e-18,
+            "corrected_p": 2.942598569225731e-17
+          },
+          {
+            "item": "b",
+            "control": "m8",
+            "raw_p": 2.4482827018453067e-18,
+            "corrected_p": 2.937939242214368e-17
+          },
+          {
+            "item": "b",
+            "control": "full",
+            "raw_p": 2.4496687363744647e-18,
+            "corrected_p": 2.939602483649358e-17
+          },
+          {
+            "item": "bc",
+            "control": "m8",
+            "raw_p": 2.4542479330082973e-18,
+            "corrected_p": 2.945097519609957e-17
+          },
+          {
+            "item": "bc",
+            "control": "full",
+            "raw_p": 2.4545257208729297e-18,
+            "corrected_p": 2.9454308650475155e-17
+          },
+          {
+            "item": "T_b",
+            "control": "m8",
+            "raw_p": 2.4096378899040092e-18,
+            "corrected_p": 2.891565467884811e-17
+          },
+          {
+            "item": "T_b",
+            "control": "full",
+            "raw_p": 2.349220453558332e-18,
+            "corrected_p": 2.8190645442699985e-17
+          },
+          {
+            "item": "T_bc",
+            "control": "m8",
+            "raw_p": 2.4541090502589882e-18,
+            "corrected_p": 2.944930860310786e-17
+          },
+          {
+            "item": "T_bc",
+            "control": "full",
+            "raw_p": 2.453970174964545e-18,
+            "corrected_p": 2.944764209957454e-17
+          },
+          {
+            "item": "EW_b",
+            "control": "m8",
+            "raw_p": 2.4545257208729297e-18,
+            "corrected_p": 2.9454308650475155e-17
+          },
+          {
+            "item": "EW_b",
+            "control": "full",
+            "raw_p": 2.4545257208729297e-18,
+            "corrected_p": 2.9454308650475155e-17
+          }
+        ],
+        "card": {
+          "passes": false,
+          "items": [
+            {
+              "item": "flatness",
+              "passes": false,
+              "central95": [
+                245.47809152872443,
+                1136.0915287244402
+              ],
+              "eye": 155.447
+            },
+            {
+              "item": "b",
+              "passes": false,
+              "central95": [
+                193.1461187214612,
+                867.568493150685
+              ],
+              "eye": 110.904
+            },
+            {
+              "item": "bc",
+              "passes": false,
+              "central95": [
+                193.1461187214612,
+                867.568493150685
+              ],
+              "eye": 92.269
+            },
+            {
+              "item": "T_b",
+              "passes": false,
+              "central95": [
+                11732.342560553634,
+                19346.898500576703
+              ],
+              "eye": 7116.509
+            },
+            {
+              "item": "T_bc",
+              "passes": false,
+              "central95": [
+                11732.342560553634,
+                19346.898500576703
+              ],
+              "eye": 6863.093
+            },
+            {
+              "item": "EW_b",
+              "passes": false,
+              "central95": [
+                0.49548316607712267,
+                0.8424656123125295
+              ],
+              "eye": 0.088
+            },
+            {
+              "item": "doubles",
+              "passes": true,
+              "total": 0
+            },
+            {
+              "item": "passages",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 18
+            },
+            {
+              "item": "extras",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 13
+            },
+            {
+              "item": "max_offsets",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 4
+            },
+            {
+              "item": "closures",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 69
+            },
+            {
+              "item": "noncommuting",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 119
+            },
+            {
+              "item": "triangle_agreements",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 25
+            }
+          ],
+          "failed": [
+            "flatness",
+            "b",
+            "bc",
+            "T_b",
+            "T_bc",
+            "EW_b",
+            "passages",
+            "extras",
+            "max_offsets",
+            "closures",
+            "noncommuting",
+            "triangle_agreements"
+          ]
+        },
+        "counter_caps": 0
+      },
+      "cheap": {
+        "n": 32,
+        "doubles": 0,
+        "flatness_median": 578.9328140214216,
+        "T_bc_median": 14683.96424452134,
+        "killed": true,
+        "reasons": [
+          "flatness median outside expanded reference envelope",
+          "T_bc median outside expanded reference envelope"
+        ]
+      },
+      "verdict": "KILL",
+      "failed_items": [
+        "flatness median outside expanded reference envelope",
+        "T_bc median outside expanded reference envelope"
+      ]
+    },
+    {
+      "id": "L01",
+      "name": "Nonzero82-step Lua accumulator",
+      "scoped_new": false,
+      "roundtrips": 192,
+      "pilot": {
+        "n": 32,
+        "separates": true,
+        "reproduces_structure": false,
+        "tests": [
+          {
+            "item": "flatness",
+            "control": "m8",
+            "raw_p": 1.150568816829347e-10,
+            "corrected_p": 1.3806825801952164e-09
+          },
+          {
+            "item": "flatness",
+            "control": "full",
+            "raw_p": 0.6588402676958418,
+            "corrected_p": 1.0
+          },
+          {
+            "item": "b",
+            "control": "m8",
+            "raw_p": 2.1682663549020912e-05,
+            "corrected_p": 0.00026019196258825097
+          },
+          {
+            "item": "b",
+            "control": "full",
+            "raw_p": 0.43625207047837133,
+            "corrected_p": 1.0
+          },
+          {
+            "item": "bc",
+            "control": "m8",
+            "raw_p": 8.365395726209656e-06,
+            "corrected_p": 0.00010038474871451588
+          },
+          {
+            "item": "bc",
+            "control": "full",
+            "raw_p": 0.34146763465236707,
+            "corrected_p": 1.0
+          },
+          {
+            "item": "T_b",
+            "control": "m8",
+            "raw_p": 2.2116728540078e-13,
+            "corrected_p": 2.65400742480936e-12
+          },
+          {
+            "item": "T_b",
+            "control": "full",
+            "raw_p": 0.3720764890647803,
+            "corrected_p": 1.0
+          },
+          {
+            "item": "T_bc",
+            "control": "m8",
+            "raw_p": 1.7725139415786333e-13,
+            "corrected_p": 2.12701672989436e-12
+          },
+          {
+            "item": "T_bc",
+            "control": "full",
+            "raw_p": 0.11205427407271853,
+            "corrected_p": 1.0
+          },
+          {
+            "item": "EW_b",
+            "control": "m8",
+            "raw_p": 0.003957502344650895,
+            "corrected_p": 0.04749002813581074
+          },
+          {
+            "item": "EW_b",
+            "control": "full",
+            "raw_p": 0.7026196165486327,
+            "corrected_p": 1.0
+          }
+        ],
+        "card": {
+          "passes": false,
+          "items": [
+            {
+              "item": "flatness",
+              "passes": true,
+              "central95": [
+                80.28627069133398,
+                171.12560856864656
+              ],
+              "eye": 155.447
+            },
+            {
+              "item": "b",
+              "passes": false,
+              "central95": [
+                57.27625570776256,
+                109.95662100456622
+              ],
+              "eye": 110.904
+            },
+            {
+              "item": "bc",
+              "passes": true,
+              "central95": [
+                57.27625570776256,
+                111.0170731707317
+              ],
+              "eye": 92.269
+            },
+            {
+              "item": "T_b",
+              "passes": false,
+              "central95": [
+                6551.304498269897,
+                7069.40830449827
+              ],
+              "eye": 7116.509
+            },
+            {
+              "item": "T_bc",
+              "passes": true,
+              "central95": [
+                6551.304498269897,
+                7052.405672009864
+              ],
+              "eye": 6863.093
+            },
+            {
+              "item": "EW_b",
+              "passes": true,
+              "central95": [
+                -0.2531138542776962,
+                0.1986450720424987
+              ],
+              "eye": 0.088
+            },
+            {
+              "item": "doubles",
+              "passes": true,
+              "total": 0
+            },
+            {
+              "item": "passages",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 18
+            },
+            {
+              "item": "extras",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 13
+            },
+            {
+              "item": "max_offsets",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 4
+            },
+            {
+              "item": "closures",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 69
+            },
+            {
+              "item": "noncommuting",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 119
+            },
+            {
+              "item": "triangle_agreements",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 25
+            }
+          ],
+          "failed": [
+            "b",
+            "T_b",
+            "passages",
+            "extras",
+            "max_offsets",
+            "closures",
+            "noncommuting",
+            "triangle_agreements"
+          ]
+        },
+        "counter_caps": 0
+      },
+      "cheap": {
+        "n": 32,
+        "doubles": 0,
+        "flatness_median": 115.68451801363193,
+        "T_bc_median": 6787.748114186851,
+        "killed": false,
+        "reasons": []
+      },
+      "main": {
+        "n": 128,
+        "card": {
+          "passes": false,
+          "items": [
+            {
+              "item": "flatness",
+              "passes": true,
+              "central95": [
+                90.79259980525804,
+                157.0632911392405
+              ],
+              "eye": 155.447
+            },
+            {
+              "item": "b",
+              "passes": false,
+              "central95": [
+                55.949771689497716,
+                107.4931506849315
+              ],
+              "eye": 110.904
+            },
+            {
+              "item": "bc",
+              "passes": true,
+              "central95": [
+                56.55721393034826,
+                107.4931506849315
+              ],
+              "eye": 92.269
+            },
+            {
+              "item": "T_b",
+              "passes": false,
+              "central95": [
+                6614.104959630911,
+                6975.2076124567475
+              ],
+              "eye": 7116.509
+            },
+            {
+              "item": "T_bc",
+              "passes": true,
+              "central95": [
+                6603.270337922403,
+                6993.0105124835745
+              ],
+              "eye": 6863.093
+            },
+            {
+              "item": "EW_b",
+              "passes": true,
+              "central95": [
+                -0.22989178042562702,
+                0.17909041233804107
+              ],
+              "eye": 0.088
+            },
+            {
+              "item": "doubles",
+              "passes": true,
+              "total": 0
+            },
+            {
+              "item": "passages",
+              "passes": false,
+              "hits": 0,
+              "n": 128,
+              "threshold": 18
+            },
+            {
+              "item": "extras",
+              "passes": false,
+              "hits": 0,
+              "n": 128,
+              "threshold": 13
+            },
+            {
+              "item": "max_offsets",
+              "passes": false,
+              "hits": 0,
+              "n": 128,
+              "threshold": 4
+            },
+            {
+              "item": "closures",
+              "passes": false,
+              "hits": 0,
+              "n": 128,
+              "threshold": 69
+            },
+            {
+              "item": "noncommuting",
+              "passes": false,
+              "hits": 0,
+              "n": 128,
+              "threshold": 119
+            },
+            {
+              "item": "triangle_agreements",
+              "passes": false,
+              "hits": 2,
+              "n": 128,
+              "threshold": 25
+            }
+          ],
+          "failed": [
+            "b",
+            "T_b",
+            "passages",
+            "extras",
+            "max_offsets",
+            "closures",
+            "noncommuting",
+            "triangle_agreements"
+          ]
+        },
+        "counter_caps": 0,
+        "doubles": 0
+      },
+      "verdict": "PARTIAL",
+      "failed_items": [
+        "b",
+        "T_b",
+        "passages",
+        "extras",
+        "max_offsets",
+        "closures",
+        "noncommuting",
+        "triangle_agreements"
+      ]
+    },
+    {
+      "id": "L02",
+      "name": "Dissipative83-site sandpile interpreter",
+      "scoped_new": true,
+      "roundtrips": 192,
+      "pilot": {
+        "n": 32,
+        "separates": true,
+        "reproduces_structure": false,
+        "tests": [
+          {
+            "item": "flatness",
+            "control": "m8",
+            "raw_p": 7.214900598979428e-11,
+            "corrected_p": 8.657880718775314e-10
+          },
+          {
+            "item": "flatness",
+            "control": "full",
+            "raw_p": 0.4451125551132118,
+            "corrected_p": 1.0
+          },
+          {
+            "item": "b",
+            "control": "m8",
+            "raw_p": 0.0011173034256888696,
+            "corrected_p": 0.013407641108266435
+          },
+          {
+            "item": "b",
+            "control": "full",
+            "raw_p": 0.46310407430479106,
+            "corrected_p": 1.0
+          },
+          {
+            "item": "bc",
+            "control": "m8",
+            "raw_p": 0.0010928329856538996,
+            "corrected_p": 0.013113995827846794
+          },
+          {
+            "item": "bc",
+            "control": "full",
+            "raw_p": 0.4079173793593882,
+            "corrected_p": 1.0
+          },
+          {
+            "item": "T_b",
+            "control": "m8",
+            "raw_p": 1.1168518166871218e-09,
+            "corrected_p": 1.3402221800245462e-08
+          },
+          {
+            "item": "T_b",
+            "control": "full",
+            "raw_p": 0.07530451504857034,
+            "corrected_p": 0.9036541805828442
+          },
+          {
+            "item": "T_bc",
+            "control": "m8",
+            "raw_p": 1.3286505778624405e-09,
+            "corrected_p": 1.5943806934349284e-08
+          },
+          {
+            "item": "T_bc",
+            "control": "full",
+            "raw_p": 0.13265372917573828,
+            "corrected_p": 1.0
+          },
+          {
+            "item": "EW_b",
+            "control": "m8",
+            "raw_p": 0.001832309324507762,
+            "corrected_p": 0.021987711894093147
+          },
+          {
+            "item": "EW_b",
+            "control": "full",
+            "raw_p": 0.5865199098434013,
+            "corrected_p": 1.0
+          }
+        ],
+        "card": {
+          "passes": false,
+          "items": [
+            {
+              "item": "flatness",
+              "passes": true,
+              "central95": [
+                84.4888023369036,
+                174.51996105160663
+              ],
+              "eye": 155.447
+            },
+            {
+              "item": "b",
+              "passes": false,
+              "central95": [
+                54.81278538812786,
+                103.13470319634703
+              ],
+              "eye": 110.904
+            },
+            {
+              "item": "bc",
+              "passes": true,
+              "central95": [
+                54.81278538812786,
+                103.13470319634703
+              ],
+              "eye": 92.269
+            },
+            {
+              "item": "T_b",
+              "passes": false,
+              "central95": [
+                6582.7047289504035,
+                7069.40830449827
+              ],
+              "eye": 7116.509
+            },
+            {
+              "item": "T_bc",
+              "passes": true,
+              "central95": [
+                6582.7047289504035,
+                7069.40830449827
+              ],
+              "eye": 6863.093
+            },
+            {
+              "item": "EW_b",
+              "passes": true,
+              "central95": [
+                -0.26522037649651053,
+                0.1562463538327201
+              ],
+              "eye": 0.088
+            },
+            {
+              "item": "doubles",
+              "passes": true,
+              "total": 0
+            },
+            {
+              "item": "passages",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 18
+            },
+            {
+              "item": "extras",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 13
+            },
+            {
+              "item": "max_offsets",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 4
+            },
+            {
+              "item": "closures",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 69
+            },
+            {
+              "item": "noncommuting",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 119
+            },
+            {
+              "item": "triangle_agreements",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 25
+            }
+          ],
+          "failed": [
+            "b",
+            "T_b",
+            "passages",
+            "extras",
+            "max_offsets",
+            "closures",
+            "noncommuting",
+            "triangle_agreements"
+          ]
+        },
+        "counter_caps": 0
+      },
+      "cheap": {
+        "n": 32,
+        "doubles": 0,
+        "flatness_median": 121.26095423563778,
+        "T_bc_median": 6810.356401384082,
+        "killed": false,
+        "reasons": []
+      },
+      "main": {
+        "n": 128,
+        "card": {
+          "passes": false,
+          "items": [
+            {
+              "item": "flatness",
+              "passes": false,
+              "central95": [
+                87.23661148977605,
+                151.4060370009737
+              ],
+              "eye": 155.447
+            },
+            {
+              "item": "b",
+              "passes": false,
+              "central95": [
+                58.981735159817354,
+                103.89269406392694
+              ],
+              "eye": 110.904
+            },
+            {
+              "item": "bc",
+              "passes": true,
+              "central95": [
+                58.981735159817354,
+                103.89269406392694
+              ],
+              "eye": 92.269
+            },
+            {
+              "item": "T_b",
+              "passes": false,
+              "central95": [
+                6661.2053056516725,
+                7053.7081891580165
+              ],
+              "eye": 7116.509
+            },
+            {
+              "item": "T_bc",
+              "passes": true,
+              "central95": [
+                6661.2053056516725,
+                7053.7081891580165
+              ],
+              "eye": 6863.093
+            },
+            {
+              "item": "EW_b",
+              "passes": true,
+              "central95": [
+                -0.2274738670604195,
+                0.1911802058766015
+              ],
+              "eye": 0.088
+            },
+            {
+              "item": "doubles",
+              "passes": true,
+              "total": 0
+            },
+            {
+              "item": "passages",
+              "passes": false,
+              "hits": 0,
+              "n": 128,
+              "threshold": 18
+            },
+            {
+              "item": "extras",
+              "passes": false,
+              "hits": 0,
+              "n": 128,
+              "threshold": 13
+            },
+            {
+              "item": "max_offsets",
+              "passes": false,
+              "hits": 0,
+              "n": 128,
+              "threshold": 4
+            },
+            {
+              "item": "closures",
+              "passes": false,
+              "hits": 0,
+              "n": 128,
+              "threshold": 69
+            },
+            {
+              "item": "noncommuting",
+              "passes": false,
+              "hits": 0,
+              "n": 128,
+              "threshold": 119
+            },
+            {
+              "item": "triangle_agreements",
+              "passes": false,
+              "hits": 0,
+              "n": 128,
+              "threshold": 25
+            }
+          ],
+          "failed": [
+            "flatness",
+            "b",
+            "T_b",
+            "passages",
+            "extras",
+            "max_offsets",
+            "closures",
+            "noncommuting",
+            "triangle_agreements"
+          ]
+        },
+        "counter_caps": 0,
+        "doubles": 0
+      },
+      "verdict": "PARTIAL",
+      "failed_items": [
+        "flatness",
+        "b",
+        "T_b",
+        "passages",
+        "extras",
+        "max_offsets",
+        "closures",
+        "noncommuting",
+        "triangle_agreements"
+      ]
+    },
+    {
+      "id": "H01",
+      "name": "Adaptive bigram frequency ranker",
+      "scoped_new": true,
+      "roundtrips": 192,
+      "pilot": {
+        "n": 32,
+        "separates": true,
+        "reproduces_structure": false,
+        "tests": [
+          {
+            "item": "flatness",
+            "control": "m8",
+            "raw_p": 2.8270739186519192e-14,
+            "corrected_p": 3.392488702382303e-13
+          },
+          {
+            "item": "flatness",
+            "control": "full",
+            "raw_p": 0.40069812056938303,
+            "corrected_p": 1.0
+          },
+          {
+            "item": "b",
+            "control": "m8",
+            "raw_p": 5.397333841024095e-05,
+            "corrected_p": 0.0006476800609228914
+          },
+          {
+            "item": "b",
+            "control": "full",
+            "raw_p": 0.9795798717896738,
+            "corrected_p": 1.0
+          },
+          {
+            "item": "bc",
+            "control": "m8",
+            "raw_p": 6.131310852648968e-05,
+            "corrected_p": 0.0007357573023178761
+          },
+          {
+            "item": "bc",
+            "control": "full",
+            "raw_p": 0.9761783634088438,
+            "corrected_p": 1.0
+          },
+          {
+            "item": "T_b",
+            "control": "m8",
+            "raw_p": 9.660427682655963e-10,
+            "corrected_p": 1.1592513219187156e-08
+          },
+          {
+            "item": "T_b",
+            "control": "full",
+            "raw_p": 5.563909816937006e-18,
+            "corrected_p": 6.676691780324407e-17
+          },
+          {
+            "item": "T_bc",
+            "control": "m8",
+            "raw_p": 1.2737063049389396e-06,
+            "corrected_p": 1.5284475659267275e-05
+          },
+          {
+            "item": "T_bc",
+            "control": "full",
+            "raw_p": 5.6026569120588645e-18,
+            "corrected_p": 6.723188294470637e-17
+          },
+          {
+            "item": "EW_b",
+            "control": "m8",
+            "raw_p": 0.01311810316681034,
+            "corrected_p": 0.15741723800172408
+          },
+          {
+            "item": "EW_b",
+            "control": "full",
+            "raw_p": 0.7185048140451673,
+            "corrected_p": 1.0
+          }
+        ],
+        "card": {
+          "passes": false,
+          "items": [
+            {
+              "item": "flatness",
+              "passes": false,
+              "central95": [
+                88.85296981499513,
+                138.79844206426486
+              ],
+              "eye": 155.447
+            },
+            {
+              "item": "b",
+              "passes": false,
+              "central95": [
+                62.013698630136986,
+                105.40867579908675
+              ],
+              "eye": 110.904
+            },
+            {
+              "item": "bc",
+              "passes": true,
+              "central95": [
+                59.080684596577015,
+                105.40867579908675
+              ],
+              "eye": 92.269
+            },
+            {
+              "item": "T_b",
+              "passes": true,
+              "central95": [
+                6912.407151095733,
+                7870.114186851211
+              ],
+              "eye": 7116.509
+            },
+            {
+              "item": "T_bc",
+              "passes": false,
+              "central95": [
+                6912.407151095733,
+                7870.114186851211
+              ],
+              "eye": 6863.093
+            },
+            {
+              "item": "EW_b",
+              "passes": true,
+              "central95": [
+                -0.14578745378913924,
+                0.2382080049325929
+              ],
+              "eye": 0.088
+            },
+            {
+              "item": "doubles",
+              "passes": true,
+              "total": 0
+            },
+            {
+              "item": "passages",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 18
+            },
+            {
+              "item": "extras",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 13
+            },
+            {
+              "item": "max_offsets",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 4
+            },
+            {
+              "item": "closures",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 69
+            },
+            {
+              "item": "noncommuting",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 119
+            },
+            {
+              "item": "triangle_agreements",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 25
+            }
+          ],
+          "failed": [
+            "flatness",
+            "b",
+            "T_bc",
+            "passages",
+            "extras",
+            "max_offsets",
+            "closures",
+            "noncommuting",
+            "triangle_agreements"
+          ]
+        },
+        "counter_caps": 0
+      },
+      "cheap": {
+        "n": 32,
+        "doubles": 0,
+        "flatness_median": 118.10905550146057,
+        "T_bc_median": 7383.410611303345,
+        "killed": false,
+        "reasons": []
+      },
+      "main": {
+        "n": 128,
+        "card": {
+          "passes": false,
+          "items": [
+            {
+              "item": "flatness",
+              "passes": false,
+              "central95": [
+                88.52969814995132,
+                155.2852969814995
+              ],
+              "eye": 155.447
+            },
+            {
+              "item": "b",
+              "passes": false,
+              "central95": [
+                61.82420091324201,
+                107.87214611872146
+              ],
+              "eye": 110.904
+            },
+            {
+              "item": "bc",
+              "passes": true,
+              "central95": [
+                58.22374429223744,
+                107.87214611872146
+              ],
+              "eye": 92.269
+            },
+            {
+              "item": "T_b",
+              "passes": true,
+              "central95": [
+                7022.307958477509,
+                7791.613610149942
+              ],
+              "eye": 7116.509
+            },
+            {
+              "item": "T_bc",
+              "passes": false,
+              "central95": [
+                6990.907727797001,
+                7778.096932515337
+              ],
+              "eye": 6863.093
+            },
+            {
+              "item": "EW_b",
+              "passes": true,
+              "central95": [
+                -0.19803123338817072,
+                0.24134832666390826
+              ],
+              "eye": 0.088
+            },
+            {
+              "item": "doubles",
+              "passes": true,
+              "total": 0
+            },
+            {
+              "item": "passages",
+              "passes": false,
+              "hits": 0,
+              "n": 128,
+              "threshold": 18
+            },
+            {
+              "item": "extras",
+              "passes": false,
+              "hits": 1,
+              "n": 128,
+              "threshold": 13
+            },
+            {
+              "item": "max_offsets",
+              "passes": false,
+              "hits": 0,
+              "n": 128,
+              "threshold": 4
+            },
+            {
+              "item": "closures",
+              "passes": false,
+              "hits": 1,
+              "n": 128,
+              "threshold": 69
+            },
+            {
+              "item": "noncommuting",
+              "passes": false,
+              "hits": 1,
+              "n": 128,
+              "threshold": 119
+            },
+            {
+              "item": "triangle_agreements",
+              "passes": false,
+              "hits": 2,
+              "n": 128,
+              "threshold": 25
+            }
+          ],
+          "failed": [
+            "flatness",
+            "b",
+            "T_bc",
+            "passages",
+            "extras",
+            "max_offsets",
+            "closures",
+            "noncommuting",
+            "triangle_agreements"
+          ]
+        },
+        "counter_caps": 0,
+        "doubles": 0
+      },
+      "verdict": "PARTIAL",
+      "failed_items": [
+        "flatness",
+        "b",
+        "T_bc",
+        "passages",
+        "extras",
+        "max_offsets",
+        "closures",
+        "noncommuting",
+        "triangle_agreements"
+      ]
+    },
+    {
+      "id": "H02",
+      "name": "LZ78 phrase-trie rank encoder",
+      "scoped_new": true,
+      "roundtrips": 192,
+      "pilot": {
+        "n": 32,
+        "separates": true,
+        "reproduces_structure": false,
+        "tests": [
+          {
+            "item": "flatness",
+            "control": "m8",
+            "raw_p": 1.7795239789918467e-15,
+            "corrected_p": 2.1354287747902158e-14
+          },
+          {
+            "item": "flatness",
+            "control": "full",
+            "raw_p": 2.850960745705859e-18,
+            "corrected_p": 3.421152894847031e-17
+          },
+          {
+            "item": "b",
+            "control": "m8",
+            "raw_p": 9.047324119626043e-16,
+            "corrected_p": 1.0856788943551251e-14
+          },
+          {
+            "item": "b",
+            "control": "full",
+            "raw_p": 5.807396762452795e-18,
+            "corrected_p": 6.968876114943354e-17
+          },
+          {
+            "item": "bc",
+            "control": "m8",
+            "raw_p": 5.368768582646377e-16,
+            "corrected_p": 6.442522299175652e-15
+          },
+          {
+            "item": "bc",
+            "control": "full",
+            "raw_p": 4.002668267624469e-18,
+            "corrected_p": 4.8032019211493633e-17
+          },
+          {
+            "item": "T_b",
+            "control": "m8",
+            "raw_p": 2.6985335380551852e-18,
+            "corrected_p": 3.238240245666222e-17
+          },
+          {
+            "item": "T_b",
+            "control": "full",
+            "raw_p": 2.3493536994354884e-18,
+            "corrected_p": 2.819224439322586e-17
+          },
+          {
+            "item": "T_bc",
+            "control": "m8",
+            "raw_p": 6.03919581391265e-18,
+            "corrected_p": 7.247034976695181e-17
+          },
+          {
+            "item": "T_bc",
+            "control": "full",
+            "raw_p": 2.4541090502589882e-18,
+            "corrected_p": 2.944930860310786e-17
+          },
+          {
+            "item": "EW_b",
+            "control": "m8",
+            "raw_p": 5.718835330773557e-13,
+            "corrected_p": 6.862602396928268e-12
+          },
+          {
+            "item": "EW_b",
+            "control": "full",
+            "raw_p": 3.398000371102687e-16,
+            "corrected_p": 4.0776004453232245e-15
+          }
+        ],
+        "card": {
+          "passes": false,
+          "items": [
+            {
+              "item": "flatness",
+              "passes": false,
+              "central95": [
+                167.24634858812075,
+                298.81791626095423
+              ],
+              "eye": 155.447
+            },
+            {
+              "item": "b",
+              "passes": true,
+              "central95": [
+                102.18721461187215,
+                223.46575342465752
+              ],
+              "eye": 110.904
+            },
+            {
+              "item": "bc",
+              "passes": false,
+              "central95": [
+                102.18721461187215,
+                223.46575342465752
+              ],
+              "eye": 92.269
+            },
+            {
+              "item": "T_b",
+              "passes": false,
+              "central95": [
+                7603.2122260668975,
+                10994.437139561707
+              ],
+              "eye": 7116.509
+            },
+            {
+              "item": "T_bc",
+              "passes": false,
+              "central95": [
+                7603.2122260668975,
+                10994.437139561707
+              ],
+              "eye": 6863.093
+            },
+            {
+              "item": "EW_b",
+              "passes": true,
+              "central95": [
+                0.020331497349512805,
+                0.5420588243293836
+              ],
+              "eye": 0.088
+            },
+            {
+              "item": "doubles",
+              "passes": true,
+              "total": 0
+            },
+            {
+              "item": "passages",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 18
+            },
+            {
+              "item": "extras",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 13
+            },
+            {
+              "item": "max_offsets",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 4
+            },
+            {
+              "item": "closures",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 69
+            },
+            {
+              "item": "noncommuting",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 119
+            },
+            {
+              "item": "triangle_agreements",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 25
+            }
+          ],
+          "failed": [
+            "flatness",
+            "bc",
+            "T_b",
+            "T_bc",
+            "passages",
+            "extras",
+            "max_offsets",
+            "closures",
+            "noncommuting",
+            "triangle_agreements"
+          ]
+        },
+        "counter_caps": 0
+      },
+      "cheap": {
+        "n": 32,
+        "doubles": 0,
+        "flatness_median": 206.44303797468353,
+        "T_bc_median": 8975.499408970749,
+        "killed": false,
+        "reasons": []
+      },
+      "main": {
+        "n": 128,
+        "card": {
+          "passes": false,
+          "items": [
+            {
+              "item": "flatness",
+              "passes": true,
+              "central95": [
+                149.4664070107108,
+                298.81791626095423
+              ],
+              "eye": 155.447
+            },
+            {
+              "item": "b",
+              "passes": true,
+              "central95": [
+                88.92237442922375,
+                191.06164383561645
+              ],
+              "eye": 110.904
+            },
+            {
+              "item": "bc",
+              "passes": true,
+              "central95": [
+                89.49086757990868,
+                201.86301369863014
+              ],
+              "eye": 92.269
+            },
+            {
+              "item": "T_b",
+              "passes": false,
+              "central95": [
+                7713.113033448673,
+                10711.83506343714
+              ],
+              "eye": 7116.509
+            },
+            {
+              "item": "T_bc",
+              "passes": false,
+              "central95": [
+                7751.062735257215,
+                10865.19188191882
+              ],
+              "eye": 6863.093
+            },
+            {
+              "item": "EW_b",
+              "passes": true,
+              "central95": [
+                0.06394919213312611,
+                0.451285959124115
+              ],
+              "eye": 0.088
+            },
+            {
+              "item": "doubles",
+              "passes": true,
+              "total": 0
+            },
+            {
+              "item": "passages",
+              "passes": false,
+              "hits": 0,
+              "n": 128,
+              "threshold": 18
+            },
+            {
+              "item": "extras",
+              "passes": false,
+              "hits": 0,
+              "n": 128,
+              "threshold": 13
+            },
+            {
+              "item": "max_offsets",
+              "passes": false,
+              "hits": 0,
+              "n": 128,
+              "threshold": 4
+            },
+            {
+              "item": "closures",
+              "passes": false,
+              "hits": 0,
+              "n": 128,
+              "threshold": 69
+            },
+            {
+              "item": "noncommuting",
+              "passes": false,
+              "hits": 0,
+              "n": 128,
+              "threshold": 119
+            },
+            {
+              "item": "triangle_agreements",
+              "passes": false,
+              "hits": 0,
+              "n": 128,
+              "threshold": 25
+            }
+          ],
+          "failed": [
+            "T_b",
+            "T_bc",
+            "passages",
+            "extras",
+            "max_offsets",
+            "closures",
+            "noncommuting",
+            "triangle_agreements"
+          ]
+        },
+        "counter_caps": 0,
+        "doubles": 0
+      },
+      "verdict": "PARTIAL",
+      "failed_items": [
+        "T_b",
+        "T_bc",
+        "passages",
+        "extras",
+        "max_offsets",
+        "closures",
+        "noncommuting",
+        "triangle_agreements"
+      ]
+    },
+    {
+      "id": "N01",
+      "name": "Rotating homophone nomenclator",
+      "scoped_new": false,
+      "roundtrips": 192,
+      "pilot": {
+        "n": 32,
+        "separates": true,
+        "reproduces_structure": false,
+        "tests": [
+          {
+            "item": "flatness",
+            "control": "m8",
+            "raw_p": 2.642227669308936e-15,
+            "corrected_p": 3.1706732031707235e-14
+          },
+          {
+            "item": "flatness",
+            "control": "full",
+            "raw_p": 0.002026210122906118,
+            "corrected_p": 0.024314521474873417
+          },
+          {
+            "item": "b",
+            "control": "m8",
+            "raw_p": 2.6980784140002976e-06,
+            "corrected_p": 3.237694096800357e-05
+          },
+          {
+            "item": "b",
+            "control": "full",
+            "raw_p": 0.16561441636556395,
+            "corrected_p": 1.0
+          },
+          {
+            "item": "bc",
+            "control": "m8",
+            "raw_p": 2.7865316182130356e-06,
+            "corrected_p": 3.343837941855643e-05
+          },
+          {
+            "item": "bc",
+            "control": "full",
+            "raw_p": 0.27858271445469673,
+            "corrected_p": 1.0
+          },
+          {
+            "item": "T_b",
+            "control": "m8",
+            "raw_p": 2.5983802874364705e-18,
+            "corrected_p": 3.1180563449237645e-17
+          },
+          {
+            "item": "T_b",
+            "control": "full",
+            "raw_p": 2.349087214850023e-18,
+            "corrected_p": 2.8189046578200274e-17
+          },
+          {
+            "item": "T_bc",
+            "control": "m8",
+            "raw_p": 4.001997284647514e-18,
+            "corrected_p": 4.802396741577017e-17
+          },
+          {
+            "item": "T_bc",
+            "control": "full",
+            "raw_p": 2.453970174964545e-18,
+            "corrected_p": 2.944764209957454e-17
+          },
+          {
+            "item": "EW_b",
+            "control": "m8",
+            "raw_p": 2.7997102947087058e-11,
+            "corrected_p": 3.359652353650447e-10
+          },
+          {
+            "item": "EW_b",
+            "control": "full",
+            "raw_p": 2.60571588929701e-14,
+            "corrected_p": 3.126859067156412e-13
+          }
+        ],
+        "card": {
+          "passes": false,
+          "items": [
+            {
+              "item": "flatness",
+              "passes": false,
+              "central95": [
+                74.62901655306719,
+                152.86075949367088
+              ],
+              "eye": 155.447
+            },
+            {
+              "item": "b",
+              "passes": true,
+              "central95": [
+                40.60045662100457,
+                114.31506849315069
+              ],
+              "eye": 110.904
+            },
+            {
+              "item": "bc",
+              "passes": true,
+              "central95": [
+                40.60045662100457,
+                114.31506849315069
+              ],
+              "eye": 92.269
+            },
+            {
+              "item": "T_b",
+              "passes": false,
+              "central95": [
+                7964.314878892734,
+                10272.231833910035
+              ],
+              "eye": 7116.509
+            },
+            {
+              "item": "T_bc",
+              "passes": false,
+              "central95": [
+                7964.314878892734,
+                10272.231833910035
+              ],
+              "eye": 6863.093
+            },
+            {
+              "item": "EW_b",
+              "passes": true,
+              "central95": [
+                -0.004338990183111213,
+                0.5655058026814791
+              ],
+              "eye": 0.088
+            },
+            {
+              "item": "doubles",
+              "passes": true,
+              "total": 0
+            },
+            {
+              "item": "passages",
+              "passes": false,
+              "hits": 1,
+              "n": 32,
+              "threshold": 18
+            },
+            {
+              "item": "extras",
+              "passes": false,
+              "hits": 1,
+              "n": 32,
+              "threshold": 13
+            },
+            {
+              "item": "max_offsets",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 4
+            },
+            {
+              "item": "closures",
+              "passes": false,
+              "hits": 1,
+              "n": 32,
+              "threshold": 69
+            },
+            {
+              "item": "noncommuting",
+              "passes": false,
+              "hits": 1,
+              "n": 32,
+              "threshold": 119
+            },
+            {
+              "item": "triangle_agreements",
+              "passes": false,
+              "hits": 3,
+              "n": 32,
+              "threshold": 25
+            }
+          ],
+          "failed": [
+            "flatness",
+            "T_b",
+            "T_bc",
+            "passages",
+            "extras",
+            "max_offsets",
+            "closures",
+            "noncommuting",
+            "triangle_agreements"
+          ]
+        },
+        "counter_caps": 0
+      },
+      "cheap": {
+        "n": 32,
+        "doubles": 0,
+        "flatness_median": 103.40019474196689,
+        "T_bc_median": 8788.570934256055,
+        "killed": false,
+        "reasons": []
+      },
+      "main": {
+        "n": 128,
+        "card": {
+          "passes": false,
+          "items": [
+            {
+              "item": "flatness",
+              "passes": true,
+              "central95": [
+                74.62901655306719,
+                167.08471275559884
+              ],
+              "eye": 155.447
+            },
+            {
+              "item": "b",
+              "passes": true,
+              "central95": [
+                52.917808219178085,
+                130.42237442922374
+              ],
+              "eye": 110.904
+            },
+            {
+              "item": "bc",
+              "passes": true,
+              "central95": [
+                49.38035264483627,
+                112.76674937965261
+              ],
+              "eye": 92.269
+            },
+            {
+              "item": "T_b",
+              "passes": false,
+              "central95": [
+                8262.617070357555,
+                10130.930795847751
+              ],
+              "eye": 7116.509
+            },
+            {
+              "item": "T_bc",
+              "passes": false,
+              "central95": [
+                7849.823357664233,
+                9839.414906832299
+              ],
+              "eye": 6863.093
+            },
+            {
+              "item": "EW_b",
+              "passes": true,
+              "central95": [
+                0.023896680196278674,
+                0.5633135924640935
+              ],
+              "eye": 0.088
+            },
+            {
+              "item": "doubles",
+              "passes": true,
+              "total": 0
+            },
+            {
+              "item": "passages",
+              "passes": false,
+              "hits": 8,
+              "n": 128,
+              "threshold": 18
+            },
+            {
+              "item": "extras",
+              "passes": false,
+              "hits": 12,
+              "n": 128,
+              "threshold": 13
+            },
+            {
+              "item": "max_offsets",
+              "passes": false,
+              "hits": 5,
+              "n": 128,
+              "threshold": 4
+            },
+            {
+              "item": "closures",
+              "passes": false,
+              "hits": 9,
+              "n": 128,
+              "threshold": 69
+            },
+            {
+              "item": "noncommuting",
+              "passes": false,
+              "hits": 11,
+              "n": 128,
+              "threshold": 119
+            },
+            {
+              "item": "triangle_agreements",
+              "passes": true,
+              "hits": 21,
+              "n": 128,
+              "threshold": 25
+            }
+          ],
+          "failed": [
+            "T_b",
+            "T_bc",
+            "passages",
+            "extras",
+            "max_offsets",
+            "closures",
+            "noncommuting"
+          ]
+        },
+        "counter_caps": 0,
+        "doubles": 0
+      },
+      "verdict": "PARTIAL",
+      "failed_items": [
+        "T_b",
+        "T_bc",
+        "passages",
+        "extras",
+        "max_offsets",
+        "closures",
+        "noncommuting"
+      ]
+    },
+    {
+      "id": "N02",
+      "name": "Previous-letter nomenclator columns",
+      "scoped_new": false,
+      "roundtrips": 64,
+      "pilot": {
+        "n": 32,
+        "separates": true,
+        "reproduces_structure": false,
+        "tests": [
+          {
+            "item": "flatness",
+            "control": "m8",
+            "raw_p": 2.5462998047762743e-18,
+            "corrected_p": 3.055559765731529e-17
+          },
+          {
+            "item": "flatness",
+            "control": "full",
+            "raw_p": 2.452165474354776e-18,
+            "corrected_p": 2.942598569225731e-17
+          },
+          {
+            "item": "b",
+            "control": "m8",
+            "raw_p": 2.4482827018453067e-18,
+            "corrected_p": 2.937939242214368e-17
+          },
+          {
+            "item": "b",
+            "control": "full",
+            "raw_p": 2.4496687363744647e-18,
+            "corrected_p": 2.939602483649358e-17
+          },
+          {
+            "item": "bc",
+            "control": "m8",
+            "raw_p": 6.753759493480304e-18,
+            "corrected_p": 8.104511392176365e-17
+          },
+          {
+            "item": "bc",
+            "control": "full",
+            "raw_p": 3.195148568292899e-18,
+            "corrected_p": 3.834178281951479e-17
+          },
+          {
+            "item": "T_b",
+            "control": "m8",
+            "raw_p": 2.4096378899040092e-18,
+            "corrected_p": 2.891565467884811e-17
+          },
+          {
+            "item": "T_b",
+            "control": "full",
+            "raw_p": 2.349220453558332e-18,
+            "corrected_p": 2.8190645442699985e-17
+          },
+          {
+            "item": "T_bc",
+            "control": "m8",
+            "raw_p": 2.5486042082242906e-18,
+            "corrected_p": 3.058325049869149e-17
+          },
+          {
+            "item": "T_bc",
+            "control": "full",
+            "raw_p": 2.4541090502589882e-18,
+            "corrected_p": 2.944930860310786e-17
+          },
+          {
+            "item": "EW_b",
+            "control": "m8",
+            "raw_p": 2.4545257208729297e-18,
+            "corrected_p": 2.9454308650475155e-17
+          },
+          {
+            "item": "EW_b",
+            "control": "full",
+            "raw_p": 2.4545257208729297e-18,
+            "corrected_p": 2.9454308650475155e-17
+          }
+        ],
+        "card": {
+          "passes": false,
+          "items": [
+            {
+              "item": "flatness",
+              "passes": false,
+              "central95": [
+                235.45666991236612,
+                504.41869522882183
+              ],
+              "eye": 155.447
+            },
+            {
+              "item": "b",
+              "passes": false,
+              "central95": [
+                203.94748858447488,
+                416.56392694063925
+              ],
+              "eye": 110.904
+            },
+            {
+              "item": "bc",
+              "passes": false,
+              "central95": [
+                103.71111111111111,
+                405.4019607843137
+              ],
+              "eye": 92.269
+            },
+            {
+              "item": "T_b",
+              "passes": false,
+              "central95": [
+                9754.128027681661,
+                14558.363321799308
+              ],
+              "eye": 7116.509
+            },
+            {
+              "item": "T_bc",
+              "passes": false,
+              "central95": [
+                8355.209523809524,
+                14472.567701863354
+              ],
+              "eye": 6863.093
+            },
+            {
+              "item": "EW_b",
+              "passes": false,
+              "central95": [
+                0.7270423574494396,
+                0.936522335212102
+              ],
+              "eye": 0.088
+            },
+            {
+              "item": "doubles",
+              "passes": true,
+              "total": 0
+            },
+            {
+              "item": "passages",
+              "passes": false,
+              "hits": 1,
+              "n": 32,
+              "threshold": 18
+            },
+            {
+              "item": "extras",
+              "passes": false,
+              "hits": 1,
+              "n": 32,
+              "threshold": 13
+            },
+            {
+              "item": "max_offsets",
+              "passes": false,
+              "hits": 1,
+              "n": 32,
+              "threshold": 4
+            },
+            {
+              "item": "closures",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 69
+            },
+            {
+              "item": "noncommuting",
+              "passes": false,
+              "hits": 1,
+              "n": 32,
+              "threshold": 119
+            },
+            {
+              "item": "triangle_agreements",
+              "passes": false,
+              "hits": 2,
+              "n": 32,
+              "threshold": 25
+            }
+          ],
+          "failed": [
+            "flatness",
+            "b",
+            "bc",
+            "T_b",
+            "T_bc",
+            "EW_b",
+            "passages",
+            "extras",
+            "max_offsets",
+            "closures",
+            "noncommuting",
+            "triangle_agreements"
+          ]
+        },
+        "counter_caps": 0
+      },
+      "cheap": {
+        "n": 32,
+        "doubles": 0,
+        "flatness_median": 318.61830574488806,
+        "T_bc_median": 11755.892733564015,
+        "killed": true,
+        "reasons": [
+          "T_bc median outside expanded reference envelope"
+        ]
+      },
+      "verdict": "KILL",
+      "failed_items": [
+        "T_bc median outside expanded reference envelope"
+      ]
+    },
+    {
+      "id": "T01",
+      "name": "Eight-voice tracker with voice stealing",
+      "scoped_new": true,
+      "roundtrips": 192,
+      "pilot": {
+        "n": 32,
+        "separates": true,
+        "reproduces_structure": false,
+        "tests": [
+          {
+            "item": "flatness",
+            "control": "m8",
+            "raw_p": 4.4697239461848804e-10,
+            "corrected_p": 5.363668735421857e-09
+          },
+          {
+            "item": "flatness",
+            "control": "full",
+            "raw_p": 0.503022890331849,
+            "corrected_p": 1.0
+          },
+          {
+            "item": "b",
+            "control": "m8",
+            "raw_p": 0.0008899185481265709,
+            "corrected_p": 0.01067902257751885
+          },
+          {
+            "item": "b",
+            "control": "full",
+            "raw_p": 0.5997831817568176,
+            "corrected_p": 1.0
+          },
+          {
+            "item": "bc",
+            "control": "m8",
+            "raw_p": 6.356561007337759e-05,
+            "corrected_p": 0.0007627873208805311
+          },
+          {
+            "item": "bc",
+            "control": "full",
+            "raw_p": 0.9778794722928751,
+            "corrected_p": 1.0
+          },
+          {
+            "item": "T_b",
+            "control": "m8",
+            "raw_p": 0.007089305872969176,
+            "corrected_p": 0.0850716704756301
+          },
+          {
+            "item": "T_b",
+            "control": "full",
+            "raw_p": 0.0027829830580371594,
+            "corrected_p": 0.03339579669644591
+          },
+          {
+            "item": "T_bc",
+            "control": "m8",
+            "raw_p": 2.6232927695272156e-05,
+            "corrected_p": 0.0003147951323432659
+          },
+          {
+            "item": "T_bc",
+            "control": "full",
+            "raw_p": 0.0056685622493531556,
+            "corrected_p": 0.06802274699223787
+          },
+          {
+            "item": "EW_b",
+            "control": "m8",
+            "raw_p": 0.0011781404196072075,
+            "corrected_p": 0.01413768503528649
+          },
+          {
+            "item": "EW_b",
+            "control": "full",
+            "raw_p": 0.4618245500932856,
+            "corrected_p": 1.0
+          }
+        ],
+        "card": {
+          "passes": false,
+          "items": [
+            {
+              "item": "flatness",
+              "passes": true,
+              "central95": [
+                87.39824732229796,
+                165.14508276533593
+              ],
+              "eye": 155.447
+            },
+            {
+              "item": "b",
+              "passes": false,
+              "central95": [
+                56.897260273972606,
+                110.14611872146119
+              ],
+              "eye": 110.904
+            },
+            {
+              "item": "bc",
+              "passes": true,
+              "central95": [
+                56.465592972181554,
+                99.86899563318778
+              ],
+              "eye": 92.269
+            },
+            {
+              "item": "T_b",
+              "passes": true,
+              "central95": [
+                6567.00461361015,
+                7650.312572087659
+              ],
+              "eye": 7116.509
+            },
+            {
+              "item": "T_bc",
+              "passes": true,
+              "central95": [
+                6567.00461361015,
+                7571.81199538639
+              ],
+              "eye": 6863.093
+            },
+            {
+              "item": "EW_b",
+              "passes": true,
+              "central95": [
+                -0.2015832570100665,
+                0.2995141887830804
+              ],
+              "eye": 0.088
+            },
+            {
+              "item": "doubles",
+              "passes": true,
+              "total": 0
+            },
+            {
+              "item": "passages",
+              "passes": true,
+              "hits": 6,
+              "n": 32,
+              "threshold": 18
+            },
+            {
+              "item": "extras",
+              "passes": true,
+              "hits": 7,
+              "n": 32,
+              "threshold": 13
+            },
+            {
+              "item": "max_offsets",
+              "passes": false,
+              "hits": 3,
+              "n": 32,
+              "threshold": 4
+            },
+            {
+              "item": "closures",
+              "passes": true,
+              "hits": 6,
+              "n": 32,
+              "threshold": 69
+            },
+            {
+              "item": "noncommuting",
+              "passes": true,
+              "hits": 5,
+              "n": 32,
+              "threshold": 119
+            },
+            {
+              "item": "triangle_agreements",
+              "passes": false,
+              "hits": 3,
+              "n": 32,
+              "threshold": 25
+            }
+          ],
+          "failed": [
+            "b",
+            "max_offsets",
+            "triangle_agreements"
+          ]
+        },
+        "counter_caps": 0
+      },
+      "cheap": {
+        "n": 32,
+        "doubles": 0,
+        "flatness_median": 115.84615384615384,
+        "T_bc_median": 6880.9300408338295,
+        "killed": false,
+        "reasons": []
+      },
+      "main": {
+        "n": 128,
+        "card": {
+          "passes": false,
+          "items": [
+            {
+              "item": "flatness",
+              "passes": false,
+              "central95": [
+                78.02336903602726,
+                148.49659201557935
+              ],
+              "eye": 155.447
+            },
+            {
+              "item": "b",
+              "passes": false,
+              "central95": [
+                59.550228310502284,
+                108.63013698630137
+              ],
+              "eye": 110.904
+            },
+            {
+              "item": "bc",
+              "passes": true,
+              "central95": [
+                57.132850241545896,
+                103.92909535452323
+              ],
+              "eye": 92.269
+            },
+            {
+              "item": "T_b",
+              "passes": true,
+              "central95": [
+                6629.805074971165,
+                7509.011534025375
+              ],
+              "eye": 7116.509
+            },
+            {
+              "item": "T_bc",
+              "passes": true,
+              "central95": [
+                6620.342298288509,
+                7326.2311495673675
+              ],
+              "eye": 6863.093
+            },
+            {
+              "item": "EW_b",
+              "passes": true,
+              "central95": [
+                -0.17520959438270808,
+                0.2623870030357248
+              ],
+              "eye": 0.088
+            },
+            {
+              "item": "doubles",
+              "passes": true,
+              "total": 0
+            },
+            {
+              "item": "passages",
+              "passes": true,
+              "hits": 24,
+              "n": 128,
+              "threshold": 18
+            },
+            {
+              "item": "extras",
+              "passes": true,
+              "hits": 36,
+              "n": 128,
+              "threshold": 13
+            },
+            {
+              "item": "max_offsets",
+              "passes": true,
+              "hits": 14,
+              "n": 128,
+              "threshold": 4
+            },
+            {
+              "item": "closures",
+              "passes": true,
+              "hits": 25,
+              "n": 128,
+              "threshold": 69
+            },
+            {
+              "item": "noncommuting",
+              "passes": true,
+              "hits": 14,
+              "n": 128,
+              "threshold": 119
+            },
+            {
+              "item": "triangle_agreements",
+              "passes": true,
+              "hits": 19,
+              "n": 128,
+              "threshold": 25
+            }
+          ],
+          "failed": [
+            "flatness",
+            "b"
+          ]
+        },
+        "counter_caps": 0,
+        "doubles": 0
+      },
+      "verdict": "PARTIAL",
+      "failed_items": [
+        "flatness",
+        "b"
+      ]
+    },
+    {
+      "id": "T02",
+      "name": "Sixteen-row tracker phase table",
+      "scoped_new": false,
+      "roundtrips": 192,
+      "pilot": {
+        "n": 32,
+        "separates": true,
+        "reproduces_structure": false,
+        "tests": [
+          {
+            "item": "flatness",
+            "control": "m8",
+            "raw_p": 0.00040559112843320587,
+            "corrected_p": 0.004867093541198471
+          },
+          {
+            "item": "flatness",
+            "control": "full",
+            "raw_p": 7.2716443463309516e-06,
+            "corrected_p": 8.725973215597142e-05
+          },
+          {
+            "item": "b",
+            "control": "m8",
+            "raw_p": 0.8527815959848606,
+            "corrected_p": 1.0
+          },
+          {
+            "item": "b",
+            "control": "full",
+            "raw_p": 0.00122254643917341,
+            "corrected_p": 0.01467055727008092
+          },
+          {
+            "item": "bc",
+            "control": "m8",
+            "raw_p": 0.6743543039790142,
+            "corrected_p": 1.0
+          },
+          {
+            "item": "bc",
+            "control": "full",
+            "raw_p": 0.002085647280332551,
+            "corrected_p": 0.02502776736399061
+          },
+          {
+            "item": "T_b",
+            "control": "m8",
+            "raw_p": 7.45595221933327e-17,
+            "corrected_p": 8.947142663199924e-16
+          },
+          {
+            "item": "T_b",
+            "control": "full",
+            "raw_p": 2.349220453558332e-18,
+            "corrected_p": 2.8190645442699985e-17
+          },
+          {
+            "item": "T_bc",
+            "control": "m8",
+            "raw_p": 1.0270168066696193e-13,
+            "corrected_p": 1.2324201680035432e-12
+          },
+          {
+            "item": "T_bc",
+            "control": "full",
+            "raw_p": 2.5486042082242906e-18,
+            "corrected_p": 3.058325049869149e-17
+          },
+          {
+            "item": "EW_b",
+            "control": "m8",
+            "raw_p": 0.896482509755883,
+            "corrected_p": 1.0
+          },
+          {
+            "item": "EW_b",
+            "control": "full",
+            "raw_p": 0.02848985783274501,
+            "corrected_p": 0.3418782939929401
+          }
+        ],
+        "card": {
+          "passes": false,
+          "items": [
+            {
+              "item": "flatness",
+              "passes": true,
+              "central95": [
+                104.20837390457643,
+                207.33203505355405
+              ],
+              "eye": 155.447
+            },
+            {
+              "item": "b",
+              "passes": true,
+              "central95": [
+                65.80365296803653,
+                140.8447488584475
+              ],
+              "eye": 110.904
+            },
+            {
+              "item": "bc",
+              "passes": true,
+              "central95": [
+                65.03197674418605,
+                153.32056194125158
+              ],
+              "eye": 92.269
+            },
+            {
+              "item": "T_b",
+              "passes": false,
+              "central95": [
+                7242.109573241061,
+                10492.033448673586
+              ],
+              "eye": 7116.509
+            },
+            {
+              "item": "T_bc",
+              "passes": false,
+              "central95": [
+                7119.418670438473,
+                10812.305699481865
+              ],
+              "eye": 6863.093
+            },
+            {
+              "item": "EW_b",
+              "passes": true,
+              "central95": [
+                -0.26345387090296124,
+                0.29842836775278864
+              ],
+              "eye": 0.088
+            },
+            {
+              "item": "doubles",
+              "passes": true,
+              "total": 0
+            },
+            {
+              "item": "passages",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 18
+            },
+            {
+              "item": "extras",
+              "passes": false,
+              "hits": 1,
+              "n": 32,
+              "threshold": 13
+            },
+            {
+              "item": "max_offsets",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 4
+            },
+            {
+              "item": "closures",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 69
+            },
+            {
+              "item": "noncommuting",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 119
+            },
+            {
+              "item": "triangle_agreements",
+              "passes": false,
+              "hits": 3,
+              "n": 32,
+              "threshold": 25
+            }
+          ],
+          "failed": [
+            "T_b",
+            "T_bc",
+            "passages",
+            "extras",
+            "max_offsets",
+            "closures",
+            "noncommuting",
+            "triangle_agreements"
+          ]
+        },
+        "counter_caps": 0
+      },
+      "cheap": {
+        "n": 32,
+        "doubles": 0,
+        "flatness_median": 138.07108081791625,
+        "T_bc_median": 7957.257400703415,
+        "killed": false,
+        "reasons": []
+      },
+      "main": {
+        "n": 128,
+        "card": {
+          "passes": false,
+          "items": [
+            {
+              "item": "flatness",
+              "passes": true,
+              "central95": [
+                97.25803310613438,
+                195.20934761441092
+              ],
+              "eye": 155.447
+            },
+            {
+              "item": "b",
+              "passes": true,
+              "central95": [
+                65.61415525114155,
+                138.76027397260273
+              ],
+              "eye": 110.904
+            },
+            {
+              "item": "bc",
+              "passes": true,
+              "central95": [
+                62.51063829787234,
+                141.35838150289018
+              ],
+              "eye": 92.269
+            },
+            {
+              "item": "T_b",
+              "passes": false,
+              "central95": [
+                7304.910034602076,
+                9502.926182237601
+              ],
+              "eye": 7116.509
+            },
+            {
+              "item": "T_bc",
+              "passes": false,
+              "central95": [
+                7079.444444444444,
+                9732.315068493152
+              ],
+              "eye": 6863.093
+            },
+            {
+              "item": "EW_b",
+              "passes": true,
+              "central95": [
+                -0.13199168972088415,
+                0.3473883225477719
+              ],
+              "eye": 0.088
+            },
+            {
+              "item": "doubles",
+              "passes": true,
+              "total": 0
+            },
+            {
+              "item": "passages",
+              "passes": false,
+              "hits": 0,
+              "n": 128,
+              "threshold": 18
+            },
+            {
+              "item": "extras",
+              "passes": false,
+              "hits": 0,
+              "n": 128,
+              "threshold": 13
+            },
+            {
+              "item": "max_offsets",
+              "passes": false,
+              "hits": 0,
+              "n": 128,
+              "threshold": 4
+            },
+            {
+              "item": "closures",
+              "passes": false,
+              "hits": 0,
+              "n": 128,
+              "threshold": 69
+            },
+            {
+              "item": "noncommuting",
+              "passes": false,
+              "hits": 0,
+              "n": 128,
+              "threshold": 119
+            },
+            {
+              "item": "triangle_agreements",
+              "passes": false,
+              "hits": 10,
+              "n": 128,
+              "threshold": 25
+            }
+          ],
+          "failed": [
+            "T_b",
+            "T_bc",
+            "passages",
+            "extras",
+            "max_offsets",
+            "closures",
+            "noncommuting",
+            "triangle_agreements"
+          ]
+        },
+        "counter_caps": 0,
+        "doubles": 0
+      },
+      "verdict": "PARTIAL",
+      "failed_items": [
+        "T_b",
+        "T_bc",
+        "passages",
+        "extras",
+        "max_offsets",
+        "closures",
+        "noncommuting",
+        "triangle_agreements"
+      ]
+    },
+    {
+      "id": "G01",
+      "name": "Latin isotope nonzero-step transducer",
+      "scoped_new": false,
+      "roundtrips": 64,
+      "pilot": {
+        "n": 32,
+        "separates": true,
+        "reproduces_structure": false,
+        "tests": [
+          {
+            "item": "flatness",
+            "control": "m8",
+            "raw_p": 1.915589378481167e-11,
+            "corrected_p": 2.2987072541774004e-10
+          },
+          {
+            "item": "flatness",
+            "control": "full",
+            "raw_p": 9.429043652379589e-18,
+            "corrected_p": 1.1314852382855506e-16
+          },
+          {
+            "item": "b",
+            "control": "m8",
+            "raw_p": 8.590276246652724e-17,
+            "corrected_p": 1.0308331495983269e-15
+          },
+          {
+            "item": "b",
+            "control": "full",
+            "raw_p": 6.741112294506238e-18,
+            "corrected_p": 8.089334753407485e-17
+          },
+          {
+            "item": "bc",
+            "control": "m8",
+            "raw_p": 1.2110741251885566e-16,
+            "corrected_p": 1.453288950226268e-15
+          },
+          {
+            "item": "bc",
+            "control": "full",
+            "raw_p": 7.552064733457195e-18,
+            "corrected_p": 9.062477680148634e-17
+          },
+          {
+            "item": "T_b",
+            "control": "m8",
+            "raw_p": 2.40991088601289e-18,
+            "corrected_p": 2.891893063215468e-17
+          },
+          {
+            "item": "T_b",
+            "control": "full",
+            "raw_p": 2.34948695248175e-18,
+            "corrected_p": 2.8193843429781e-17
+          },
+          {
+            "item": "T_bc",
+            "control": "m8",
+            "raw_p": 2.4543868232127783e-18,
+            "corrected_p": 2.945264187855334e-17
+          },
+          {
+            "item": "T_bc",
+            "control": "full",
+            "raw_p": 2.4542479330082973e-18,
+            "corrected_p": 2.945097519609957e-17
+          },
+          {
+            "item": "EW_b",
+            "control": "m8",
+            "raw_p": 2.930926551800925e-15,
+            "corrected_p": 3.51711186216111e-14
+          },
+          {
+            "item": "EW_b",
+            "control": "full",
+            "raw_p": 2.4604336700850106e-17,
+            "corrected_p": 2.9525204041020125e-16
+          }
+        ],
+        "card": {
+          "passes": false,
+          "items": [
+            {
+              "item": "flatness",
+              "passes": true,
+              "central95": [
+                145.587147030185,
+                441.05744888023366
+              ],
+              "eye": 155.447
+            },
+            {
+              "item": "b",
+              "passes": true,
+              "central95": [
+                92.71232876712328,
+                281.26255707762556
+              ],
+              "eye": 110.904
+            },
+            {
+              "item": "bc",
+              "passes": false,
+              "central95": [
+                92.71232876712328,
+                281.26255707762556
+              ],
+              "eye": 92.269
+            },
+            {
+              "item": "T_b",
+              "passes": false,
+              "central95": [
+                11418.340253748558,
+                19598.10034602076
+              ],
+              "eye": 7116.509
+            },
+            {
+              "item": "T_bc",
+              "passes": false,
+              "central95": [
+                11418.340253748558,
+                19598.10034602076
+              ],
+              "eye": 6863.093
+            },
+            {
+              "item": "EW_b",
+              "passes": false,
+              "central95": [
+                0.0970258114750189,
+                0.5298918828754368
+              ],
+              "eye": 0.088
+            },
+            {
+              "item": "doubles",
+              "passes": true,
+              "total": 0
+            },
+            {
+              "item": "passages",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 18
+            },
+            {
+              "item": "extras",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 13
+            },
+            {
+              "item": "max_offsets",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 4
+            },
+            {
+              "item": "closures",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 69
+            },
+            {
+              "item": "noncommuting",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 119
+            },
+            {
+              "item": "triangle_agreements",
+              "passes": false,
+              "hits": 0,
+              "n": 32,
+              "threshold": 25
+            }
+          ],
+          "failed": [
+            "bc",
+            "T_b",
+            "T_bc",
+            "EW_b",
+            "passages",
+            "extras",
+            "max_offsets",
+            "closures",
+            "noncommuting",
+            "triangle_agreements"
+          ]
+        },
+        "counter_caps": 0
+      },
+      "cheap": {
+        "n": 32,
+        "doubles": 0,
+        "flatness_median": 223.89970788704966,
+        "T_bc_median": 14691.814302191466,
+        "killed": true,
+        "reasons": [
+          "T_bc median outside expanded reference envelope"
+        ]
+      },
+      "verdict": "KILL",
+      "failed_items": [
+        "T_bc median outside expanded reference envelope"
+      ]
+    },
+    {
+      "id": "G02",
+      "name": "Punctured projective-group walk",
+      "scoped_new": false,
+      "roundtrips": 192,
+      "pilot": {
+        "n": 32,
+        "separates": true,
+        "reproduces_structure": true,
+        "tests": [
+          {
+            "item": "flatness",
+            "control": "m8",
+            "raw_p": 1.081623860709964e-12,
+            "corrected_p": 1.2979486328519568e-11
+          },
+          {
+            "item": "flatness",
+            "control": "full",
+            "raw_p": 0.6237285970435132,
+            "corrected_p": 1.0
+          },
+          {
+            "item": "b",
+            "control": "m8",
+            "raw_p": 5.8026944431099525e-05,
+            "corrected_p": 0.0006963233331731943
+          },
+          {
+            "item": "b",
+            "control": "full",
+            "raw_p": 0.7619788952749963,
+            "corrected_p": 1.0
+          },
+          {
+            "item": "bc",
+            "control": "m8",
+            "raw_p": 3.960587492315752e-06,
+            "corrected_p": 4.752704990778902e-05
+          },
+          {
+            "item": "bc",
+            "control": "full",
+            "raw_p": 0.43126066537297236,
+            "corrected_p": 1.0
+          },
+          {
+            "item": "T_b",
+            "control": "m8",
+            "raw_p": 1.3824132280691792e-12,
+            "corrected_p": 1.658895873683015e-11
+          },
+          {
+            "item": "T_b",
+            "control": "full",
+            "raw_p": 0.3053961371498777,
+            "corrected_p": 1.0
+          },
+          {
+            "item": "T_bc",
+            "control": "m8",
+            "raw_p": 9.73879050518652e-12,
+            "corrected_p": 1.1686548606223823e-10
+          },
+          {
+            "item": "T_bc",
+            "control": "full",
+            "raw_p": 0.4868525919078729,
+            "corrected_p": 1.0
+          },
+          {
+            "item": "EW_b",
+            "control": "m8",
+            "raw_p": 0.008123049705068611,
+            "corrected_p": 0.09747659646082334
+          },
+          {
+            "item": "EW_b",
+            "control": "full",
+            "raw_p": 0.816161637355745,
+            "corrected_p": 1.0
+          }
+        ],
+        "card": {
+          "passes": false,
+          "items": [
+            {
+              "item": "flatness",
+              "passes": true,
+              "central95": [
+                89.49951314508276,
+                156.57838364167478
+              ],
+              "eye": 155.447
+            },
+            {
+              "item": "b",
+              "passes": false,
+              "central95": [
+                56.897260273972606,
+                100.29223744292237
+              ],
+              "eye": 110.904
+            },
+            {
+              "item": "bc",
+              "passes": true,
+              "central95": [
+                53.8188679245283,
+                95.50920245398773
+              ],
+              "eye": 92.269
+            },
+            {
+              "item": "T_b",
+              "passes": false,
+              "central95": [
+                6535.604382929642,
+                7069.40830449827
+              ],
+              "eye": 7116.509
+            },
+            {
+              "item": "T_bc",
+              "passes": true,
+              "central95": [
+                6561.583333333333,
+                7036.810766721044
+              ],
+              "eye": 6863.093
+            },
+            {
+              "item": "EW_b",
+              "passes": true,
+              "central95": [
+                -0.2649722268866558,
+                0.21647198914126672
+              ],
+              "eye": 0.088
+            },
+            {
+              "item": "doubles",
+              "passes": true,
+              "total": 0
+            },
+            {
+              "item": "passages",
+              "passes": true,
+              "hits": 20,
+              "n": 32,
+              "threshold": 18
+            },
+            {
+              "item": "extras",
+              "passes": true,
+              "hits": 24,
+              "n": 32,
+              "threshold": 13
+            },
+            {
+              "item": "max_offsets",
+              "passes": true,
+              "hits": 18,
+              "n": 32,
+              "threshold": 4
+            },
+            {
+              "item": "closures",
+              "passes": true,
+              "hits": 20,
+              "n": 32,
+              "threshold": 69
+            },
+            {
+              "item": "noncommuting",
+              "passes": true,
+              "hits": 21,
+              "n": 32,
+              "threshold": 119
+            },
+            {
+              "item": "triangle_agreements",
+              "passes": true,
+              "hits": 23,
+              "n": 32,
+              "threshold": 25
+            }
+          ],
+          "failed": [
+            "b",
+            "T_b"
+          ]
+        },
+        "counter_caps": 0
+      },
+      "cheap": {
+        "n": 32,
+        "doubles": 0,
+        "flatness_median": 110.43135345666991,
+        "T_bc_median": 6774.360693017372,
+        "killed": false,
+        "reasons": []
+      },
+      "main": {
+        "n": 128,
+        "card": {
+          "passes": false,
+          "items": [
+            {
+              "item": "flatness",
+              "passes": false,
+              "central95": [
+                87.88315481986368,
+                154.47711781888998
+              ],
+              "eye": 155.447
+            },
+            {
+              "item": "b",
+              "passes": false,
+              "central95": [
+                51.970319634703195,
+                105.40867579908675
+              ],
+              "eye": 110.904
+            },
+            {
+              "item": "bc",
+              "passes": true,
+              "central95": [
+                56.214285714285715,
+                104.5
+              ],
+              "eye": 92.269
+            },
+            {
+              "item": "T_b",
+              "passes": false,
+              "central95": [
+                6598.404844290658,
+                7022.307958477509
+              ],
+              "eye": 7116.509
+            },
+            {
+              "item": "T_bc",
+              "passes": true,
+              "central95": [
+                6544.05132192846,
+                7040.617940199336
+              ],
+              "eye": 6863.093
+            },
+            {
+              "item": "EW_b",
+              "passes": true,
+              "central95": [
+                -0.26069558218905947,
+                0.20607601603554396
+              ],
+              "eye": 0.088
+            },
+            {
+              "item": "doubles",
+              "passes": true,
+              "total": 0
+            },
+            {
+              "item": "passages",
+              "passes": true,
+              "hits": 70,
+              "n": 128,
+              "threshold": 18
+            },
+            {
+              "item": "extras",
+              "passes": true,
+              "hits": 86,
+              "n": 128,
+              "threshold": 13
+            },
+            {
+              "item": "max_offsets",
+              "passes": true,
+              "hits": 67,
+              "n": 128,
+              "threshold": 4
+            },
+            {
+              "item": "closures",
+              "passes": true,
+              "hits": 70,
+              "n": 128,
+              "threshold": 69
+            },
+            {
+              "item": "noncommuting",
+              "passes": true,
+              "hits": 80,
+              "n": 128,
+              "threshold": 119
+            },
+            {
+              "item": "triangle_agreements",
+              "passes": true,
+              "hits": 87,
+              "n": 128,
+              "threshold": 25
+            }
+          ],
+          "failed": [
+            "flatness",
+            "b",
+            "T_b"
+          ]
+        },
+        "counter_caps": 1,
+        "doubles": 0
+      },
+      "verdict": "PARTIAL",
+      "failed_items": [
+        "flatness",
+        "b",
+        "T_b"
+      ]
+    }
+  ],
+  "counts": {
+    "KILL": 3,
+    "PARTIAL": 9,
+    "CANDIDATE": 0,
+    "UNTESTABLE": 0
+  },
+  "supplied_key_roundtrips": 1920,
+  "last_child_budget_seconds": 600,
+  "clock_reference": "Actual elapsed stage checkpoints are in CLOCK.jsonl;last_child_budget_seconds is a helper timeout,not elapsed time."
+}

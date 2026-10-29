@@ -1,0 +1,118 @@
+{
+  "status": "PASS",
+  "tolerance": 1e-09,
+  "precision_rule": "Task numbers are published three-decimal displays. Reproduce display by round(stored,3), and reproduce unrounded scalar via stored independent audit to1e-9. Card scores retain task displayed numbers exactly; exact stored values are separately retained.",
+  "rows": [
+    {
+      "item": "flatness",
+      "task_display": 155.447,
+      "stored": 155.4469328140214,
+      "independent": 155.44693281402144,
+      "error": 2.842170943040401e-14,
+      "display_error": 0.0,
+      "pass_item": true
+    },
+    {
+      "item": "b",
+      "task_display": 110.904,
+      "stored": 110.9041095890411,
+      "independent": 110.9041095890411,
+      "error": 0.0,
+      "display_error": 0.0,
+      "pass_item": true
+    },
+    {
+      "item": "bc",
+      "task_display": 92.269,
+      "stored": 92.26900584795321,
+      "independent": 92.26900584795322,
+      "error": 1.4210854715202004e-14,
+      "display_error": 0.0,
+      "pass_item": true
+    },
+    {
+      "item": "T_b",
+      "task_display": 7116.509,
+      "stored": 7116.508650519031,
+      "independent": 7116.508650519032,
+      "error": 9.094947017729282e-13,
+      "display_error": 0.0,
+      "pass_item": true
+    },
+    {
+      "item": "T_bc",
+      "task_display": 6863.093,
+      "stored": 6863.093117408906,
+      "independent": 6863.093117408907,
+      "error": 9.094947017729282e-13,
+      "display_error": 0.0,
+      "pass_item": true
+    },
+    {
+      "item": "EW_b",
+      "task_display": 0.088,
+      "stored": 0.08782557042401293,
+      "independent": 0.08782557042401291,
+      "error": 1.3877787807814457e-17,
+      "display_error": 0.0,
+      "pass_item": true
+    },
+    {
+      "item": "doubles",
+      "stored": 0,
+      "expected": 0,
+      "error": 0,
+      "pass_item": true
+    },
+    {
+      "item": "passages",
+      "stored": 18,
+      "expected": 18,
+      "error": 0,
+      "pass_item": true
+    },
+    {
+      "item": "extras",
+      "stored": 13,
+      "expected": 13,
+      "error": 0,
+      "pass_item": true
+    },
+    {
+      "item": "max_offsets",
+      "stored": 4,
+      "expected": 4,
+      "error": 0,
+      "pass_item": true
+    },
+    {
+      "item": "closures",
+      "stored": 69,
+      "expected": 69,
+      "error": 0,
+      "pass_item": true
+    },
+    {
+      "item": "noncommuting",
+      "stored": 119,
+      "expected": 119,
+      "error": 0,
+      "pass_item": true
+    },
+    {
+      "item": "triangle_agreements",
+      "stored": 25,
+      "expected": 25,
+      "error": 0,
+      "pass_item": true
+    }
+  ],
+  "source_scalar_fields": [
+    "EYE_SCALARS.values/independent_values",
+    "EYE_FINGERPRINT.observed named fields",
+    "GROUPOID_TABLE.counts.timed_closures",
+    "EYE_STRUCTURE.maps/commutation_failures_extra",
+    "ISOMORPH_SIGMA note25/25"
+  ],
+  "no_new_eye_computation": true
+}

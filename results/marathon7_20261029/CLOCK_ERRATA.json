@@ -1,0 +1,10 @@
+{
+  "invalid_row": {
+    "stage": "A before scalar receipt audit",
+    "utc": "2026-10-29T06:39:18.756443+00:00",
+    "claimed_awake_seconds": 931943.3038293329
+  },
+  "reason": "Incompatible monotonic origins observed between system python3 (105212583ns at initial baseline) and venv Python (931841213142291ns at06:41:15UTC). Cause unknown;no power/event logs audited. False cap precedes any research computation.",
+  "correction": "Original UTCstart06:33:27Z unchanged. Preserve initialbaseline;re-anchor once using venv only,charge full UTCelapsed asinitial elapsed and max(UTC,persistentvenvmonotonic). All valid subsequentresearchcheckpoints<10800s.",
+  "exclusion": "Only the named impossible initial clock row is invalid;do not drop any real elapsed interval."
+}
