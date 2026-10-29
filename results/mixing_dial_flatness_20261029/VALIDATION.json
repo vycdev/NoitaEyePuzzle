@@ -1,0 +1,323 @@
+{
+  "status": "PASS",
+  "synthetic_packets": 1452,
+  "physical_and_roundtrip_characters": 1491204,
+  "adjacent_doubles": 0,
+  "independent_flatness_max_error": 3.410605131648481e-13,
+  "independent_stage1_statistic_comparisons": 903,
+  "cohorts": [
+    {
+      "cohort": "stage1",
+      "n": 128,
+      "groups": [
+        {
+          "m": "cycle3",
+          "n": 64,
+          "EN": 32,
+          "FI": 32,
+          "books": [
+            1342,
+            1400,
+            5186,
+            7000,
+            11940,
+            13691,
+            13920,
+            36190,
+            45046
+          ],
+          "balanced": true
+        },
+        {
+          "m": "full",
+          "n": 64,
+          "EN": 32,
+          "FI": 32,
+          "books": [
+            1342,
+            1400,
+            5186,
+            7000,
+            11940,
+            13691,
+            13920,
+            36190,
+            45046
+          ],
+          "balanced": true
+        }
+      ]
+    },
+    {
+      "cohort": "pilot",
+      "n": 64,
+      "groups": [
+        {
+          "m": 2,
+          "n": 32,
+          "EN": 16,
+          "FI": 16,
+          "books": [
+            1342,
+            1400,
+            5186,
+            7000,
+            11940,
+            13691,
+            13920,
+            36190,
+            45046
+          ],
+          "balanced": true
+        },
+        {
+          "m": 16,
+          "n": 32,
+          "EN": 16,
+          "FI": 16,
+          "books": [
+            1342,
+            1400,
+            5186,
+            7000,
+            11940,
+            13691,
+            13920,
+            36190,
+            45046
+          ],
+          "balanced": true
+        }
+      ]
+    },
+    {
+      "cohort": "sweep",
+      "n": 896,
+      "groups": [
+        {
+          "m": 1,
+          "n": 128,
+          "EN": 64,
+          "FI": 64,
+          "books": [
+            1342,
+            1400,
+            5186,
+            7000,
+            11940,
+            13691,
+            13920,
+            36190,
+            45046
+          ],
+          "balanced": true
+        },
+        {
+          "m": 2,
+          "n": 128,
+          "EN": 64,
+          "FI": 64,
+          "books": [
+            1342,
+            1400,
+            5186,
+            7000,
+            11940,
+            13691,
+            13920,
+            36190,
+            45046
+          ],
+          "balanced": true
+        },
+        {
+          "m": 4,
+          "n": 128,
+          "EN": 64,
+          "FI": 64,
+          "books": [
+            1342,
+            1400,
+            5186,
+            7000,
+            11940,
+            13691,
+            13920,
+            36190,
+            45046
+          ],
+          "balanced": true
+        },
+        {
+          "m": 8,
+          "n": 128,
+          "EN": 64,
+          "FI": 64,
+          "books": [
+            1342,
+            1400,
+            5186,
+            7000,
+            11940,
+            13691,
+            13920,
+            36190,
+            45046
+          ],
+          "balanced": true
+        },
+        {
+          "m": 16,
+          "n": 128,
+          "EN": 64,
+          "FI": 64,
+          "books": [
+            1342,
+            1400,
+            5186,
+            7000,
+            11940,
+            13691,
+            13920,
+            36190,
+            45046
+          ],
+          "balanced": true
+        },
+        {
+          "m": 32,
+          "n": 128,
+          "EN": 64,
+          "FI": 64,
+          "books": [
+            1342,
+            1400,
+            5186,
+            7000,
+            11940,
+            13691,
+            13920,
+            36190,
+            45046
+          ],
+          "balanced": true
+        },
+        {
+          "m": "full",
+          "n": 128,
+          "EN": 64,
+          "FI": 64,
+          "books": [
+            1342,
+            1400,
+            5186,
+            7000,
+            11940,
+            13691,
+            13920,
+            36190,
+            45046
+          ],
+          "balanced": true
+        }
+      ]
+    },
+    {
+      "cohort": "confirm",
+      "n": 364,
+      "groups": [
+        {
+          "m": 8,
+          "n": 364,
+          "EN": 200,
+          "FI": 164,
+          "books": [
+            1342,
+            1400,
+            5186,
+            7000,
+            11940,
+            13691,
+            13920,
+            36190,
+            45046
+          ],
+          "balanced": false
+        }
+      ]
+    }
+  ],
+  "synthetic_IO_checks": [
+    {
+      "mode": "batch",
+      "files": [
+        "results/selection_matched_families_20261028/PROTOCOL.json",
+        "results/fingerprint_catalogue_20261029/PROTOCOL.json",
+        "results/mixing_dial_flatness_20261029/generated/stage1_jobs.json",
+        "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+        "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+        "data/reference_texts/kalevala_english_pg5186.txt",
+        "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+        "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+        "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+        "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt",
+        "data/reference_texts/kalevala_finnish_pg7000.txt",
+        "data/raw/gutenberg_45046_finnish.txt"
+      ]
+    },
+    {
+      "mode": "packing",
+      "files": [
+        "results/selection_matched_families_20261028/PROTOCOL.json",
+        "results/fingerprint_catalogue_20261029/PROTOCOL.json",
+        "results/mixing_dial_flatness_20261029/generated/packing_jobs.json",
+        "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+        "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+        "data/reference_texts/kalevala_english_pg5186.txt",
+        "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+        "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+        "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+        "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt",
+        "data/reference_texts/kalevala_finnish_pg7000.txt",
+        "data/raw/gutenberg_45046_finnish.txt"
+      ]
+    },
+    {
+      "mode": "batch",
+      "files": [
+        "results/selection_matched_families_20261028/PROTOCOL.json",
+        "results/fingerprint_catalogue_20261029/PROTOCOL.json",
+        "results/mixing_dial_flatness_20261029/generated/pilot_jobs.json",
+        "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+        "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+        "data/reference_texts/kalevala_english_pg5186.txt",
+        "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+        "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+        "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+        "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt",
+        "data/reference_texts/kalevala_finnish_pg7000.txt",
+        "data/raw/gutenberg_45046_finnish.txt"
+      ]
+    },
+    {
+      "mode": "batch",
+      "files": [
+        "results/selection_matched_families_20261028/PROTOCOL.json",
+        "results/fingerprint_catalogue_20261029/PROTOCOL.json",
+        "results/mixing_dial_flatness_20261029/generated/sweep_jobs.json",
+        "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+        "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+        "data/reference_texts/kalevala_english_pg5186.txt",
+        "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+        "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+        "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+        "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt",
+        "data/reference_texts/kalevala_finnish_pg7000.txt",
+        "data/raw/gutenberg_45046_finnish.txt"
+      ]
+    }
+  ],
+  "eye_audit": "Only saved stage1 packet, identical frozen b/c/bc and persistence summaries; no further original input read, key inference or text recovery.",
+  "historical_pins_unchanged": true,
+  "owner_gate_credit": 0
+}

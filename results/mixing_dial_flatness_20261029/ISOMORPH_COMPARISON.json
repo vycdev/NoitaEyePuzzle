@@ -1,0 +1,96 @@
+{
+  "m_star": 8,
+  "rows": [
+    {
+      "feature": "passages",
+      "selected_median": 35,
+      "reference_ranges": [
+        [
+          1,
+          63
+        ],
+        [
+          2,
+          80
+        ]
+      ],
+      "verdict": "INSIDE"
+    },
+    {
+      "feature": "pairs_ge4",
+      "selected_median": 1,
+      "reference_ranges": [],
+      "verdict": "UNAVAILABLE"
+    },
+    {
+      "feature": "max_offsets",
+      "selected_median": 4,
+      "reference_ranges": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "verdict": "INSIDE"
+    },
+    {
+      "feature": "extras_ratio",
+      "selected_median": 1,
+      "reference_ranges": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "verdict": "INSIDE"
+    },
+    {
+      "feature": "closures",
+      "selected_median_bounds": [
+        1146,
+        "Infinity"
+      ],
+      "reference_ranges": [
+        [
+          0,
+          "Infinity"
+        ],
+        [
+          0,
+          "Infinity"
+        ]
+      ],
+      "verdict": "INDETERMINATE_CENSORING"
+    },
+    {
+      "feature": "relations",
+      "selected_median_bounds": [
+        2,
+        "Infinity"
+      ],
+      "reference_ranges": [
+        [
+          0,
+          "Infinity"
+        ],
+        [
+          0,
+          "Infinity"
+        ]
+      ],
+      "verdict": "INDETERMINATE_CENSORING"
+    }
+  ],
+  "noncommuting_proven": 127,
+  "n": 128,
+  "overall": "Common passage/offset/extras median overlap is reported per feature; full fingerprint survival is not established because the historical pair-count reference is unavailable and closure/relation distributions are censored.",
+  "reference": "Saved step74 eye-law rows only; no retired joint lookup or stability rerun."
+}

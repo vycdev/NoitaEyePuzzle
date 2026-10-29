@@ -1,3 +1,24 @@
+On October 29, 2026, we tested how increasingly strong letter-specific card shuffles change artificial English and Finnish messages.
+Removing openings left a small excess in the Eye symbol counts, while removing both openings and repeated regions removed the clear label-persistence effect.
+The middle of the fixed shuffle grid best matched the overall count pattern at 8 random swaps per letter.
+The larger confirmation stopped when the inherited artificial-text sampler produced an unpackable case, so its four corrected comparisons remain unavailable.
+No readable Eye text appeared, and the next task is to define the sampler at that boundary before a fresh confirmation.
+
+## Mixing dial and flatness — October 29, 2026
+
+Owner/orchestrator Tier 1; no fitted Eye keys/text, readable Eye output, owner-gate credit or Tier 2. [Report](MIXING_DIAL_FLATNESS_20261029.md).
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier 1 / MDF-decomposition | Excess flatness remains after shared openings and repeat-map endpoints are removed. | 64 fresh cycle3 and 64 full plants; identical deterministic masks and999 label permutations.  | UNCLEAR: b=110.904,c=175.000; frozen persistent verdict; union=92.269 inside full; clean E/W rho=-0.0247. | No proof of enduring label bias; descriptive known-target ranks. |
+| 2026-10-29 / Tier 1 / MDF-power | Two versus sixteen transpositions visibly changes flatness. | 200 packing per dose;32 independent plants per pilot arm. | NOTHING / no implementation discrepancy; pilot PASS p=7.84e-12;64roundtrips/0doubles. | No key recovery or owner-gate credit. |
+| 2026-10-29 / Tier 1 / MDF-sweep | Intermediate action strength reaches Eye flatness and preserves isomorph features. | Seven fixed grid values,128balanced plants each; frozen detector/native length8. | UNCLEAR: medians 1:241.28, 2:213.47, 4:178.40, 8:149.79, 16:131.85, 32:118.43, full:120.21;m*=8;full fingerprint survival unestablished. | Missing old pair-count scalar and censored native totals; no joint lookup. |
+| 2026-10-29 / Tier 1 / MDF-confirm | Fresh400/cell permits corrected flatness testing. | m*,two neighbours,independent full;Bonferroni4;128 per sensitivity dose. | UNCLEAR / STOP_SOURCE:364/1600;0/4complete cells;all p-values and sensitivities unavailable;planned floor8/401=.0199501. | Zero optional-copy boundary in inherited source;no replacement/retry;no verdict. |
+
+NEXT: Freeze a total version of eyeVariant that handles zero optional-copy draws, then run four fresh confirmatory cohorts without replacing failed draws.
+
+## Previous daily summary and ledger
+
 On October 29,2026, we independently checked the earlier five-way deck-cipher comparison using artificial English and Finnish text.
 All eighty saved test packets and all five earlier scores matched exactly.
 Two results changed with the requested source, and three changed in a fresh check using the original source, showing that the earlier ranking is fragile.
