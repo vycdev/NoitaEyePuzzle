@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "checks": {
+    "flatness": true,
+    "b": true,
+    "bc": true,
+    "T_b": true,
+    "T_bc": true,
+    "EW_b": true,
+    "C6": true,
+    "lengths": true,
+    "passages": true,
+    "lag_counts": true,
+    "opportunities": true,
+    "S2": true,
+    "E8": true,
+    "runs": true,
+    "marginals": true,
+    "structures": true
+  },
+  "input_sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08",
+  "input_bytes": 1027,
+  "scalars": {
+    "flatness": 155.4469328140214,
+    "b": 110.9041095890411,
+    "bc": 92.26900584795321,
+    "T_b": 7116.508650519031,
+    "T_bc": 6863.093117408906,
+    "EW_b": 0.08782557042401293,
+    "C6": 32.509132420091326,
+    "characters_all": 1027,
+    "characters_b": 876,
+    "characters_bc": 513,
+    "transitions_all": 1018,
+    "transitions_b": 867,
+    "transitions_bc": 494,
+    "doubles": 0
+  },
+  "lag": {
+    "counts": [
+      4,
+      11,
+      17,
+      34,
+      17
+    ],
+    "opportunities": [
+      144,
+      144,
+      288,
+      576,
+      1152
+    ],
+    "S2": 66,
+    "E8": 0.22727272727272727,
+    "marginals": [
+      0.06060606060606061,
+      0.5151515151515151,
+      0.01047310839356419,
+      0.4958886780518659
+    ],
+    "Lmax": 13,
+    "N4": 2,
+    "N8": 1,
+    "RF": 0.3132530120481928,
+    "RF_numerator": 26,
+    "RF_denominator": 83
+  },
+  "structure": {
+    "passages": 18,
+    "extras": 13,
+    "max_offsets": 4,
+    "closures": 69,
+    "closure_status": "AT_LEAST",
+    "noncommuting": 119,
+    "triangle_agreements": 25,
+    "triangle_failures": 0
+  },
+  "prefix_cuts": {
+    "0": 0,
+    "1": 24,
+    "2": 24,
+    "3": 2,
+    "4": 5,
+    "5": 5,
+    "6": 9,
+    "7": 20,
+    "8": 20
+  }
+}
