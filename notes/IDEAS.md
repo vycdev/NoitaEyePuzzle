@@ -1,3 +1,70 @@
+On October 29, 2026, we tested whether shared text placed away from the first differences could reproduce the Eye messages' uneven symbol counts without adding many early returns.
+None of the three fixed changes passed the small trial, so the required stopping rule prevented a larger experiment.
+The saved comparison confirmed that a common continuation can retain shared symbol imbalances even after all deliberately inserted copies are removed.
+Every artificial message decoded correctly, independent checks passed, and no readable Eye text appeared.
+We incorporated the available research handoffs, and the next useful test is to delay a common continuation until after every short return-counting window.
+
+## Displaced shared text — October 29, 2026
+
+Owner/orchestrator step99/lane1, Tier1; synthetic only. [Report](DISPLACED_TEXT_C6_20261029.md); [frozen protocol](../results/displaced_text_c6_20261029/PROTOCOL.json). No Eye read/hash/computation/fit, readable Eye text, cipher SIGNAL, Tier2 or recovery credit.
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier1 / DT-oracles | Preserved C6 reproduces saved A0/A2 and B is copies-off. | Authenticate full files;4A0+4A2 exactC6; trace step90/88/86 source. | NOTHING / PASS8/8 exact; B=P1, same12% substitutions/shared continuation, all optional+forced copies off. | No new Eye computation or source/key edits. |
+| 2026-10-29 / Tier1 / DT-references | Saved source laws can enter the high-b/high-C6/low-S2 corner. | Recompute4736C6 across19cells; verify4352storedb/4096S2+drop values. | UNCLEAR / 16B–E cells: b-corners0–5/256,triple0–3/256; m12A0/256; m8P1C6median19.0548. | Historical/source-conditional references; no main decoupler verdict. |
+| 2026-10-29 / Tier1 / DT-pilot | Copies-only, displaced copies or shared-window text lift C6 above A2. |64m8/arm,32EN32FI; one-sided MW vs savedA2main192,Holm3; savedpositive64/64. | NOTHING / NO DECOUPLER(pilot): rawP2/P3/P4=.317515/.716052/.560425; Holm=.952544/1/1; positivep1.03182e-9; zero192 b/triple corners. | Binding futility stop; all6maincells unrun; attributionundefined, no pilot substitution. |
+| 2026-10-29 / Tier1 / DT-validation | Recorded keys, copy provenance, offsets and statistics reproduce. |192physicalroundtrips,20NumPychecks,16byte replays; independentcopyunion/keyhash audit. | NOTHING / PASS197184chars,0doubles,0structuralrejections; max1.49214e-13;261397replaybytes; P3copy/A0ratio1.0,allP4spacing>=50. | P3onecopy/body fraction match,not baseline motif multiplicity; P4retains12%substitutions; scoped priors only. |
+
+NEXT: Test delayed, position-aligned shared continuations beginning after all 32-position return windows on fresh m8 synthetic packets, with a binding power pilot.
+
+## Integrated lane handoffs for step99
+
+# Step95 Tier1 rows for lane1 integration
+
+We tested twelve new or repaired scrambling rules on artificial messages and found one rule with disjoint three-cycles that passes the joint card-and-return screen. Matching the average number of moved points did not make the three action shapes agree, and no readable Eye text or recovered Eye key appeared.
+
+| Date / tier / ID | Hypothesis | Test | Result | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier1 / M9-oracles | Saved m16 references remain exact. | Four step92 complete packet byte replays and exact card/S2 rescoring. | PASS4/4; frozen displacement mean3035/114=26.622807. | No new m16/full reference draws; synthetic only. |
+| 2026-10-29 / Tier1 / M9-C3 | Frozen C3 encoder meets joint card-v2/S2. | 32pilot +128main, exact decoder, zero doubles. | CANDIDATE; S2 median111 [55,188]; failures none. | New scoped mechanism; source/key prior only, no Eye fit or recovery credit. |
+| 2026-10-29 / Tier1 / M9-BR | Frozen BR encoder meets joint card-v2/S2. | 32pilot +128main, exact decoder, zero doubles. | PARTIAL; S2 median102 [53,175]; failures b, T_b. | New scoped mechanism; source/key prior only, no Eye fit or recovery credit. |
+| 2026-10-29 / Tier1 / M9-AT | Frozen AT encoder meets joint card-v2/S2. | 32pilot +128main, exact decoder, zero doubles. | PARTIAL; S2 median130 [76,211]; failures S2. | New scoped mechanism; source/key prior only, no Eye fit or recovery credit. |
+| 2026-10-29 / Tier1 / M9-LC | Frozen LC encoder meets joint card-v2/S2. | 32pilot +128main, exact decoder, zero doubles. | PARTIAL; S2 median47 [14,101]; failures b, passages, extras, max_offsets, closures, noncommuting, triangle_agreements. | New scoped mechanism; source/key prior only, no Eye fit or recovery credit. |
+| 2026-10-29 / Tier1 / M9-CH8 | Frozen CH8 encoder meets joint card-v2/S2. | 32pilot +128main, exact decoder, zero doubles. | PARTIAL; S2 median11 [3,50]; failures flatness, b, S2. | Extension; source/key prior only, no Eye fit or recovery credit. |
+| 2026-10-29 / Tier1 / M9-CH9 | Frozen CH9 encoder meets joint card-v2/S2. | 32pilot +0main, exact decoder, zero doubles. | CUT; S2 median9 [2,22]; failures six-arm cap. | Extension; source/key prior only, no Eye fit or recovery credit. |
+| 2026-10-29 / Tier1 / M9-RG | Frozen RG encoder meets joint card-v2/S2. | 32pilot +128main, exact decoder, zero doubles. | PARTIAL; S2 median87 [36,159]; failures b. | New scoped mechanism; source/key prior only, no Eye fit or recovery credit. |
+| 2026-10-29 / Tier1 / M9-CC | Frozen CC encoder meets joint card-v2/S2. | 32pilot +0main, exact decoder, zero doubles. | KILL; S2 median668 [575,856]; failures T_bc median outside expanded envelope. | Extension; source/key prior only, no Eye fit or recovery credit. |
+| 2026-10-29 / Tier1 / M9-PS | Frozen PS encoder meets joint card-v2/S2. | 32pilot +0main, exact decoder, zero doubles. | CUT; S2 median11 [4,44]; failures six-arm cap. | New scoped mechanism; source/key prior only, no Eye fit or recovery credit. |
+| 2026-10-29 / Tier1 / M9-TA | Frozen TA encoder meets joint card-v2/S2. | 32pilot +0main, exact decoder, zero doubles. | CUT; S2 median15 [4,32]; failures six-arm cap. | Extension; source/key prior only, no Eye fit or recovery credit. |
+| 2026-10-29 / Tier1 / M9-RB | Frozen RB encoder meets joint card-v2/S2. | 32pilot +0main, exact decoder, zero doubles. | CUT; S2 median10 [4,91]; failures six-arm cap. | Extension; source/key prior only, no Eye fit or recovery credit. |
+| 2026-10-29 / Tier1 / M9-BX | Frozen BX encoder meets joint card-v2/S2. | 32pilot +0main, exact decoder, zero doubles. | CUT; S2 median153 [84,263]; failures six-arm cap. | New scoped mechanism; source/key prior only, no Eye fit or recovery credit. |
+| 2026-10-29 / Tier1 / M9-B1 | Mean displacement alone determines joint fit. | Fresh128 each C3/BR/AT at means26.629934/26.634868/26.617325. | NOT SUPPORTED: C3passes; BRfailsb,T_b; ATfailsS2. b tails5/128,2/128,8/128; savedm16=9/256. | Shape-conditioned priors, not universal exclusions; C3drop48outside[51,185]. C3mechanical upperbits4131.798EN/4540.423FI after gauge; deduced0. |
+| 2026-10-29 / Tier1 / M9-solver-S1 | Matched reset-prefix transport avoids card paths. | N11/13/17,A5/6/7,m2/3/3;8cases each; chosen terminal reset-crib oracle. | Exact24/24; N17median.003973s,1911knownchars/336resets; all-word equivalence and256/256holdout. | Strong chosen-query input; no step84 speedup or owner-gate claim. |
+| 2026-10-29 / Tier1 / M9-solver-S2 | Binary Hankel bases realize deck actions. | Same24tinykeys, fixed8Nby8Nprefix/suffix budget. | Exact21/24; deficient ranks12/13,15/17,14/17; N17median.278582s. | Chosen reset queries; evaluator-only model-membership certificate, not inferredS. |
+| 2026-10-29 / Tier1 / M9-probes | Optional independent Eye probes. | Zero definitions selected in primary freeze. | SKIPPED;0rawEye reads. | Not NO SIGNAL or UNDERPOWERED; no new Eye statistic. |
+| 2026-10-29 / Tier1 / M9-validation | Physical codecs and stored scores are reproducible. | 1152roundtrips/1183104chars;36byte replays; independent physical decoder and32random score checks. | PASS;0doubles;36physicalpackets/36972chars; all source/model pins preserved. | Native audit early-stop adapter corrected without model/threshold change; bulk ignored. |
+
+Report: [MARATHON9_20261029.md](MARATHON9_20261029.md). Receipts: results/marathon9_20261029/. No shared ledger/map/README/AGENTS files changed.
+
+NEXT: Replicate the frozen matched 3-cycle joint card-and-S2 fit on independent pinned English/Finnish books alongside m16, using synthetic packets only.
+
+
+# Step98 Tier1 rows for lane1
+
+Fresh independent code reproduced the rare high-b/low-S2 corner: m8/m12/m16/m20 gave0/0/0/3 hits in256 each, meeting the frozen REPLICATED rule. Scorers and physical encoders agree on shared inputs, while a documented opening-fork source difference accompanies higher fresh S2 distributions; no readable Eye plaintext appeared.
+
+| ID | Hypothesis / expected observation | Test | Result | Numerical receipt |
+| --- | --- | --- | --- | --- |
+| S98-01 | A shared scorer bug could create the b–S2 tension; independent recount would disagree. | Fresh b,T_b,flatness,S2/drop; authorized Eye recount and authenticated saved armA packets. | NOTHING: no scorer difference. | Eye b110.9041095890411,S2=66/1152,drop48/1120;1280/1280 saved packets exact on all5 scores. |
+| S98-02 | Independent finite-m code should retain power against m20/full controls. |32 validation packets;64pilot per m8/m20/full, halfEN/FI and9books. | NOTHING: no power failure. | MW S2(m8>m20)p8.522999e-23; b(full<m8)p3.667054e-5. |
+| S98-03 | A shared lineage bug could remove the rare joint corner in fresh code. |256fresh each m8/m12/m16/m20; predeclared count/IQR reading. | NOTHING: frozen REPLICATED; no cipher SIGNAL. | Corners0/0/0/3; b tails42/20/10/11; S2 medians256.5/168/111.5/87; all8medians inside savedIQR. |
+| S98-04 | S2 shifts may arise from source or encoder choices. | Post-seal64trial×4m×2source×2key crossover; pre-step82 imports only. | UNCLEAR quantitative attribution; source-rule difference identified, encoder/scorer agree. | Historical encoder256/256exact;9/9normalized books identical; source swap lowers7/8S2medians; no main regrade. |
+
+Report: [FINITE_M_REDTEAM_20261029.md](FINITE_M_REDTEAM_20261029.md). Receipts: [task directory](../results/finite_m_redteam_20261029). Synthetic supplied-key compatibility only; no structure/closure/C6/action-shape work, Eye fit, gate credit or Tier2 promotion.
+
+
+## Previous daily summary and ledger
+
 On October 29, 2026, we tested why artificial messages can reinforce one another’s symbol counts after their shared beginnings.
 Both independent continuation text and independently reset card decks removed most of that reinforcement, and the same reading held for two shuffle strengths.
 The published Eye count measure fell outside all three saved references with stronger shuffling, even though its short-range return count fit them.

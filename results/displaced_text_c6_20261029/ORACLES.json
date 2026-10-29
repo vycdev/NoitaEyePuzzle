@@ -1,0 +1,131 @@
+{
+  "verdict": "PASS",
+  "exact_C6": 8,
+  "authenticated_file": {
+    "path": "results/c6_cause_20261029/generated/main_m8_packets.jsonl",
+    "bytes": 23989794,
+    "sha256": "1bff5ecc553929f7114a8d74afaf3e9be856f7ef8227c1652692df6f68cc6bb8",
+    "status": "PASS",
+    "expected": {
+      "path": "results/c6_cause_20261029/generated/main_m8_packets.jsonl",
+      "bytes": 23989794,
+      "sha256": "1bff5ecc553929f7114a8d74afaf3e9be856f7ef8227c1652692df6f68cc6bb8"
+    }
+  },
+  "checks": [
+    {
+      "id": "oracle_A0",
+      "trial": 96100002,
+      "arm": "A0",
+      "m": 8,
+      "values": {
+        "b": 107.30365296803653,
+        "C6": 28.340182648401882,
+        "S2": 251,
+        "S2_opportunities": 1152,
+        "drop_E1W1": 244
+      },
+      "exact": true
+    },
+    {
+      "id": "oracle_A0",
+      "trial": 96100000,
+      "arm": "A0",
+      "m": 8,
+      "values": {
+        "b": 59.92922374429224,
+        "C6": -13.538812785388133,
+        "S2": 224,
+        "S2_opportunities": 1152,
+        "drop_E1W1": 215
+      },
+      "exact": true
+    },
+    {
+      "id": "oracle_A0",
+      "trial": 96100003,
+      "arm": "A0",
+      "m": 8,
+      "values": {
+        "b": 98.01826484018265,
+        "C6": 16.780821917808332,
+        "S2": 310,
+        "S2_opportunities": 1152,
+        "drop_E1W1": 306
+      },
+      "exact": true
+    },
+    {
+      "id": "oracle_A0",
+      "trial": 96100001,
+      "arm": "A0",
+      "m": 8,
+      "values": {
+        "b": 93.84931506849315,
+        "C6": 12.99086757990884,
+        "S2": 252,
+        "S2_opportunities": 1152,
+        "drop_E1W1": 251
+      },
+      "exact": true
+    },
+    {
+      "id": "oracle_A2",
+      "trial": 96100002,
+      "arm": "A2",
+      "m": 8,
+      "values": {
+        "b": 47.23287671232877,
+        "C6": -25.666666666666497,
+        "S2": 75,
+        "S2_opportunities": 1152,
+        "drop_E1W1": 74
+      },
+      "exact": true
+    },
+    {
+      "id": "oracle_A2",
+      "trial": 96100000,
+      "arm": "A2",
+      "m": 8,
+      "values": {
+        "b": 80.39497716894977,
+        "C6": -1.2214611872146772,
+        "S2": 75,
+        "S2_opportunities": 1152,
+        "drop_E1W1": 75
+      },
+      "exact": true
+    },
+    {
+      "id": "oracle_A2",
+      "trial": 96100003,
+      "arm": "A2",
+      "m": 8,
+      "values": {
+        "b": 81.72146118721462,
+        "C6": 5.7899543378994895,
+        "S2": 123,
+        "S2_opportunities": 1152,
+        "drop_E1W1": 122
+      },
+      "exact": true
+    },
+    {
+      "id": "oracle_A2",
+      "trial": 96100001,
+      "arm": "A2",
+      "m": 8,
+      "values": {
+        "b": 74.89954337899543,
+        "C6": -3.4954337899543266,
+        "S2": 81,
+        "S2_opportunities": 1152,
+        "drop_E1W1": 81
+      },
+      "exact": true
+    }
+  ],
+  "arm_B_equals_copies_off": true,
+  "proof": "Step90 calls unedited step88 source. B is P.source(trial,0). A is totalEye(trial,.6), whose p is the identical P.source(trial,0); it copies p.pt, overwrites only its recorded copy intervals, and otherwise changes no tokens. P.source0 retains baseline12% substitutions and shared continuation. Therefore B is exactly A with all optional AND four forced copy events disabled. forceZero in totalEye only disables optional events and is not B. Label B=P1."
+}
