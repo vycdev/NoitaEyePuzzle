@@ -1,6 +1,11 @@
 {
   "files": [
     {
+      "path": "results/directional_score_capability_redteam_20261029/generated/RECOUNT_INDEPENDENT.json",
+      "bytes": 157953,
+      "sha256": "20428901d3e67f86c1c7e760be379e30fe3af3ad0a64ce5914b56e886899ed46"
+    },
+    {
       "path": "results/directional_score_capability_redteam_20261029/generated/auth_stdout.json",
       "bytes": 1676,
       "sha256": "1dca70a760070105d340208ad905308ee9e734f14cc16524f7e6f31b45f1a6d1"
@@ -11,10 +16,35 @@
       "sha256": "021fb596db81e6d02bf3d2586ee3981fe519f275c0ac9ca76bbcf2ebb4097d96"
     },
     {
+      "path": "results/directional_score_capability_redteam_20261029/generated/exact_100.json",
+      "bytes": 234,
+      "sha256": "0c57673d02d3690db95f587954370a1b3df6c478dcb3ab47e16a694bfa503f95"
+    },
+    {
+      "path": "results/directional_score_capability_redteam_20261029/generated/fail_257.json",
+      "bytes": 234,
+      "sha256": "41b86d75bc217013f3b8c88f3913cfb88302d4fe03406f7d8441c7c310aa62be"
+    },
+    {
       "path": "results/directional_score_capability_redteam_20261029/generated/fixture.json",
       "bytes": 1708,
       "sha256": "c07e3a4bb5589bf6f63b2ea311503b7275be1cd93e9cdc147f637db82d5db3d4"
+    },
+    {
+      "path": "results/directional_score_capability_redteam_20261029/generated/pass_257.json",
+      "bytes": 233,
+      "sha256": "a33807fd26cf3979cc40f1a93cbc0dced1afdbe9b697cd33eed6feb7818a3619"
+    },
+    {
+      "path": "results/directional_score_capability_redteam_20261029/generated/reader.json",
+      "bytes": 3223,
+      "sha256": "540e903467139ace13296f65a28a0b2100320d89d38c93177181bb894e653097"
+    },
+    {
+      "path": "results/directional_score_capability_redteam_20261029/generated/training_writer_pilot.json",
+      "bytes": 2444,
+      "sha256": "43af83e994f3b54bcf2f2efecf0d38d776c4319a42b5e7c87006b2159a4a3a41"
     }
   ],
-  "regenerate": "mkdir -p results/directional_score_capability_redteam_20261029/generated; OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 /Users/vycdev/eyeloop/venv/bin/python results/directional_score_capability_redteam_20261029/redteam.py; OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 /Users/vycdev/eyeloop/venv/bin/python results/directional_score_capability_redteam_20261029/authenticate.py > results/directional_score_capability_redteam_20261029/generated/auth_stdout.json"
+  "regeneration_command": "see REPRODUCE.md; outputs with timestamps in tracked receipts may vary"
 }
