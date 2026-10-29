@@ -1,0 +1,175 @@
+{
+  "rung": "R0",
+  "wrong": false,
+  "rows": [
+    {
+      "id": "cycle3_en0",
+      "status": "SAT",
+      "seconds": 0.00151246,
+      "nodes": 384,
+      "steps": 380,
+      "max_assigned_actions": 27,
+      "max_events": 316,
+      "max_bound_deck_entries": 79,
+      "propagation_steps_per_second": 251246,
+      "reencrypts": true,
+      "heldout_valid": true,
+      "heldout_accuracy": 0.9572649572649573,
+      "success": false,
+      "fixed_key_replay": true,
+      "diagnostics": {
+        "unused_letters": [
+          5,
+          23,
+          24,
+          25
+        ],
+        "unused_names": [
+          "F",
+          "X",
+          "Y",
+          "Z"
+        ],
+        "heldout_characters_on_unused_letters": 1,
+        "heldout_cipher_labels_unseen_in_training": 11,
+        "undetermined_actions": "Unused actions are explicitly counted; no exact action-identifiability claim is made for used actions.",
+        "certificate": {
+          "path": "results/cycle3_propagation_solver_20261029/generated/outputs/R0_cycle3_en0_certificate.json",
+          "bytes": 3338,
+          "sha256": "42df33351780985d541975d19b31f5e5d9d9741c491a720ca12670a2be9ac70b"
+        }
+      }
+    },
+    {
+      "id": "cycle3_en1",
+      "status": "SAT",
+      "seconds": 0.00109208,
+      "nodes": 372,
+      "steps": 368,
+      "max_assigned_actions": 27,
+      "max_events": 316,
+      "max_bound_deck_entries": 79,
+      "propagation_steps_per_second": 336971,
+      "reencrypts": true,
+      "heldout_valid": true,
+      "heldout_accuracy": 1.0,
+      "success": true,
+      "fixed_key_replay": true,
+      "diagnostics": {
+        "unused_letters": [
+          25
+        ],
+        "unused_names": [
+          "Z"
+        ],
+        "heldout_characters_on_unused_letters": 0,
+        "heldout_cipher_labels_unseen_in_training": 5,
+        "undetermined_actions": "Unused actions are explicitly counted; no exact action-identifiability claim is made for used actions.",
+        "certificate": {
+          "path": "results/cycle3_propagation_solver_20261029/generated/outputs/R0_cycle3_en1_certificate.json",
+          "bytes": 3348,
+          "sha256": "13520db39037d93a7926bfe9685d02d5197f20b60473f32d1205f971568ac15b"
+        }
+      }
+    },
+    {
+      "id": "cycle3_fi0",
+      "status": "SAT",
+      "seconds": 0.265871,
+      "nodes": 220160,
+      "steps": 220156,
+      "max_assigned_actions": 30,
+      "max_events": 316,
+      "max_bound_deck_entries": 78,
+      "propagation_steps_per_second": 828057,
+      "reencrypts": true,
+      "heldout_valid": true,
+      "heldout_accuracy": 0.9145299145299145,
+      "success": false,
+      "fixed_key_replay": true,
+      "diagnostics": {
+        "unused_letters": [
+          16,
+          22,
+          23,
+          25,
+          26,
+          28
+        ],
+        "unused_names": [
+          "Q",
+          "W",
+          "X",
+          "Z",
+          "\u00c4",
+          "\u00c5"
+        ],
+        "heldout_characters_on_unused_letters": 2,
+        "heldout_cipher_labels_unseen_in_training": 19,
+        "undetermined_actions": "Unused actions are explicitly counted; no exact action-identifiability claim is made for used actions.",
+        "certificate": {
+          "path": "results/cycle3_propagation_solver_20261029/generated/outputs/R0_cycle3_fi0_certificate.json",
+          "bytes": 3403,
+          "sha256": "4e1cb27bfeaef39be7d08182ae5431dd4a566d0b0cc32e478655a649fca9483b"
+        }
+      }
+    },
+    {
+      "id": "cycle3_fi1",
+      "status": "SAT",
+      "seconds": 0.000984334,
+      "nodes": 321,
+      "steps": 317,
+      "max_assigned_actions": 30,
+      "max_events": 316,
+      "max_bound_deck_entries": 79,
+      "propagation_steps_per_second": 322045,
+      "reencrypts": true,
+      "heldout_valid": true,
+      "heldout_accuracy": 0.9743589743589743,
+      "success": false,
+      "fixed_key_replay": true,
+      "diagnostics": {
+        "unused_letters": [
+          2,
+          3,
+          16,
+          22,
+          23,
+          24,
+          25,
+          28
+        ],
+        "unused_names": [
+          "C",
+          "D",
+          "Q",
+          "W",
+          "X",
+          "Y",
+          "Z",
+          "\u00c5"
+        ],
+        "heldout_characters_on_unused_letters": 2,
+        "heldout_cipher_labels_unseen_in_training": 4,
+        "undetermined_actions": "Unused actions are explicitly counted; no exact action-identifiability claim is made for used actions.",
+        "certificate": {
+          "path": "results/cycle3_propagation_solver_20261029/generated/outputs/R0_cycle3_fi1_certificate.json",
+          "bytes": 3445,
+          "sha256": "9eb62ab7aa25dcd8b9e5277ec1aea9803b6cb22dffe62142e870bc17cd746ff0"
+        }
+      }
+    }
+  ],
+  "successes": 1,
+  "reencrypting_keys": 4,
+  "plants": 4,
+  "median_seconds": 0.00130227,
+  "clock": {
+    "stage": "R0 evaluated checkpoint",
+    "utc": "2026-10-29T04:26:48.422417+00:00",
+    "awake_seconds": 436.422685957906,
+    "remaining_s": 10363.577314042093
+  },
+  "passes": false
+}

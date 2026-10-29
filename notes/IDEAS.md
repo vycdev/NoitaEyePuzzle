@@ -1,8 +1,21 @@
-On October 29, 2026, we tested whether two artificial deck ciphers could reveal their keys when all the text was supplied.
-Neither cipher recovered a complete key in either of its two short tests, with each search limited to three minutes.
-The short English texts left three letters unused, and the Finnish texts left seven unused, allowing many different keys to fit perfectly.
-We stopped before the longer tests, and no readable text was recovered or Eye data used.
-The next task is to recover one cipher's small disturbances with its common cycle and reading positions supplied.
+On October 29, 2026, we built a faster solver for an artificial deck cipher and tested it using public English and Finnish books.
+It found valid keys in all four tests when every reading position and card move was supplied, but only one test recovered at least 98 percent of the unseen text.
+Unseen deck entries allowed several different texts to fit exactly, so the required first check stopped the harder searches.
+Eight wrong-text controls were rejected, and the larger cipher's key counts did not prove that its text was unrecoverable.
+Only artificial text became readable, no Eye data was used, and the next task is to rank the compatible deck completions on fresh tests.
+
+## Cycle3 propagation solver — October 29, 2026
+
+Owner/orchestrator Tier1; synthetic-only; strict R0 stop-and-debug obeyed; readable supplied-component synthetic text only, no Eye access/fit, owner-gate credit or Tier2. [Report](CYCLE3_PROPAGATION_SOLVER_20261029.md).
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result and numerical receipt | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier1 / C3P-xgak | Eye-length full_xgak key counts establish plaintext ambiguity. | 4 fresh1027-character plants; no-search unary forward pass and oracle-path completion certificate. | UNCLEAR:0 numeric entries forced; certified residual21.206/258.556 EN,490.394/546.288 FI bits; prior bounds5318.027/6557.864 exceed constraint4493.165–5006.665. | Oracle counts preserve same plaintext; ideal-prior probabilistic bounds do not prove different source-valid plaintexts. |
+| 2026-10-29 / Tier1 / C3P-native | First-use exact propagation returns only legal consistent keys. | C++ deck/label bijection;24 tiny finite exhaustive controls;4 full supplied-key replays. | NOTHING / no implementation discrepancy:24/24 oracles agree;4/4 physical keys replay4108chars. | Tiny action branching verified; R1/R2 runtime unmeasured. |
+| 2026-10-29 / Tier1 / C3P-R0 | Supplied readers/actions permit4/4>=98% held-out recovery within10s. | 4 fresh2EN/2FI;200known plus117ciphertext-only; first legal key sealed. | NOTHING at required target:1/4>=98%,4/4reencrypt;median.001302s;112/117/107/114correct;8wrong UNSAT,0/8false consistency. |7–19unknown deck entries;exact training5040–19!completions;three cases7/10/8 distinct legal held-out texts;not a search timeout. |
+| 2026-10-29 / Tier1 / C3P-ladder | Unknown-action rungs support full shape and dose curve. | R0 stop then R1/R2/Stage2 conditional gates. | UNCLEAR / NOT_RUN:R1/R2,full,doses;no working dose. | User's throughout98% target overrides pre-plant consistency-only sanity interpretation;no owner-gate credit or Eye run. |
+
+NEXT: Freeze a public-corpus language scorer for selecting among R0 deck completions, then validate it on fresh synthetic plants.
 
 ## Known-plaintext ladder — October 29, 2026
 
