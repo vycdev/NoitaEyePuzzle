@@ -1,3 +1,14 @@
+On October 29, 2026, Marathon 19 began a synthetic test of temporary readers that can forget recent history.
+The first comparison will separate the persistent deck change from the sparse chart change in the previous experiment.
+The ledger fold found no eligible handoffs, and the two running-step handoffs remain untouched under this task’s explicit path restriction.
+The research map was rebuilt before new science, and all historical qualifications remain in the ledger.
+No Eye messages are being fitted or decoded in this run, and no readable Eye text has appeared.
+
+## Step295 initial administrative checkpoint
+
+Folded 0 eligible handoffs; deferred 2 explicitly forbidden running-step paths. [Receipt](../results/marathon19_covariant_forgetting_20261029/LEDGER_FOLD.json).
+
+
 On October 29, 2026, we tested nine sparse temporary reader charts on synthetic messages from public English and Finnish books.
 Two charts kept all six repeated-pattern requirements in a fresh screen, but their final comparison did not establish a reliable improvement.
 The small exact calculations had no disagreements, and all 336 generated message sets decoded, re-encrypted, and replayed exactly.

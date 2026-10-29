@@ -7,3 +7,5 @@ Exact toy checks had zero disagreements; all336 packets physically decoded, re-e
 The [ledger](notes/IDEAS.md), [research map](research-map.html) and [98% plus certified-equivalence gate](AGENTS.md) retain all prior limits. Bulk is ignored and manifested.
 
 Build the map with `python scripts/build_research_map.py` and check it with `node tests/test_research_map.cjs`.
+
+Marathon 19 started with an administrative ledger checkpoint; the two prohibited running-step handoffs were deferred. Its synthetic common-core comparison follows separately.
