@@ -1,0 +1,456 @@
+{
+  "cap_seconds": 9000,
+  "controls": "direct scorer vs onset.py on 32 authenticated saved packets; hand mismatch/censor/zero; all fresh roundtrips, exact tree, no doubles; independent forward reencryption and direct E8 first 16/cell; no resampling failed packets",
+  "delivery_reserve_seconds": 1200,
+  "freeze_utc": "2026-10-29T13:59:41.967472+00:00",
+  "keys": "trial seeds unchanged per encoder; T_v2 and m8/m16 factories",
+  "namespace": 120000000,
+  "pilot": "32/cell, 16 EN/FI, t=min four deck cells second-smallest nonmissing E8, require >=31 valid each. Flag E8<t. Every deck <=1/32, tracker >=26/32 each, and tracker-low one-sided Mann Whitney AUC>=.80 p<.01 vs each matching deck. Abstentions fail tracker count; MW uses nonmissing and reports denominator. Any fail TOO WEAK; incomplete controls INCOMPLETE.",
+  "pilot_trials": [
+    120000006,
+    120000000,
+    120000007,
+    120000001,
+    120000008,
+    120000002,
+    120000015,
+    120000003,
+    120000016,
+    120000004,
+    120000017,
+    120000005,
+    120000024,
+    120000009,
+    120000025,
+    120000010,
+    120000026,
+    120000011,
+    120000033,
+    120000012,
+    120000034,
+    120000013,
+    120000035,
+    120000014,
+    120000042,
+    120000018,
+    120000043,
+    120000019,
+    120000044,
+    120000020,
+    120000051,
+    120000021
+  ],
+  "pins": [
+    {
+      "bytes": 26350,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/anomaly_scan_20261025.cjs",
+      "sha256": "d992bcc5efa89f0e097cd454013139ae276010ac91b07b68129a4aa9fecced2e"
+    },
+    {
+      "bytes": 3731,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/card_redteam_20261029.cjs",
+      "sha256": "940d9d1bc8b8f05306cd2bfbf5e4afa7dd2e86951574ccb47b0a3b36e82ffbc6"
+    },
+    {
+      "bytes": 1767,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/card_redteam_samekey_20261029.cjs",
+      "sha256": "496d0e5b7d849c7d9dbf8f92f3519aef6a9d01e4c1bc4ffc19fd11222991527e"
+    },
+    {
+      "bytes": 5663,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/family_discrimination_20261027.cjs",
+      "sha256": "44752a06433f5fe13396b56515a369e19bf9ab5a4eae642348220de9cf983457"
+    },
+    {
+      "bytes": 8306,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/fingerprint_catalogue_20261029.cjs",
+      "sha256": "29b8ac200fe91e124f56c8408f9919fdc8d75d9ed5ffca4ff69329d425bf033b"
+    },
+    {
+      "bytes": 20052,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/idea_marathon_5_20261028.cjs",
+      "sha256": "e791baeaab1db4e3bd4af2f4896906e9b7020f12eb47c559322e60cbc096a15c"
+    },
+    {
+      "bytes": 3953,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/isomorph_selection_matched_20261028.cjs",
+      "sha256": "0969e6ffd96efd6ca8d580a0024d2e4860d7b50f7678c1a313dcd7b2c64e5528"
+    },
+    {
+      "bytes": 5358,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/marathon7_encoders_20261029.cjs",
+      "sha256": "cf05e8374e3e38835e5f59bb7c6cd7fb06e5a6475a4466d5e012e3248976ffe3"
+    },
+    {
+      "bytes": 7019,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/matched_dose_redteam_20261029.cjs",
+      "sha256": "c514524f3f56ded7c64d53e38b14396a393eab26caea213fc254da60e59a4332"
+    },
+    {
+      "bytes": 5673,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/mixing_dial_confirmation_20261029.cjs",
+      "sha256": "cf205fe47832090c83b22489c37b7ce2b6c144f02e67b2ea20526d5dbeaafe5e"
+    },
+    {
+      "bytes": 4737,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/mixing_dial_flatness_20261029.cjs",
+      "sha256": "e824493c5b4481c2fc9edc26c53ac6d5c79afb4fc100bc57ee8b99050d7d387e"
+    },
+    {
+      "bytes": 16233,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/near_class_hybrid_20261025.cjs",
+      "sha256": "0d02388509bc90fced3fbebdb52a1ef1d692c1a7b461f7f0ba815396da01e87a"
+    },
+    {
+      "bytes": 6431,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/near_class_hybrid_network_20261025.cjs",
+      "sha256": "462ce8fa0d2a3e8e10b8bab40cd78ccc7805376ed7af2de6bff87e655d321df8"
+    },
+    {
+      "bytes": 23981,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/related_text_models_20261025.cjs",
+      "sha256": "b7be800538cbc8202ef88093f07d496fdddfb436f39efb8611c37b8fbe9a00c2"
+    },
+    {
+      "bytes": 5324,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/related_text_models_isomorph_20261025.cjs",
+      "sha256": "3bd28929517d19c71115c2b532cf4410cefaa62d0c5f195ee93c7f1268671942"
+    },
+    {
+      "bytes": 9848,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/related_text_models_words_20261025.cjs",
+      "sha256": "6bcc7a3e317136a15c4a85385caf1475679241f888934f8efd88d369f15a57ea"
+    },
+    {
+      "bytes": 18080,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/repeat_map_20261029.cjs",
+      "sha256": "0f0d51990821566a68b05d68f71468d7ff7fcabf73f235a64b135d72c96bc277"
+    },
+    {
+      "bytes": 2613,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/repeat_map_redteam_null_20261029.cjs",
+      "sha256": "3a41209f875670eff9539ae84f34d6201afdc9f2db1d2561a4b6d7286671e69f"
+    },
+    {
+      "bytes": 6206,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/repeat_map_redteam_synthetic_20261029.cjs",
+      "sha256": "122428632919251899bee2323602a1b45893d1986922df54561b063e7f227bc1"
+    },
+    {
+      "bytes": 5899,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/repetition_structure_20261029.cjs",
+      "sha256": "1d18f2c73b79127addfbc5be54be7a5c02b8bf386a38d616c3f01259cfb6f883"
+    },
+    {
+      "bytes": 5948,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/selection_matched_families_null_20261028.cjs",
+      "sha256": "58fee3da0ee8d16b27fcd903ab0593ae4ff0a79ac56693b8fcbbe2ef6525b9f6"
+    },
+    {
+      "bytes": 7719,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/selection_matched_families_plants_20261028.cjs",
+      "sha256": "f838d5419c35c530b41a84e8ccf6c2df34258c0f07ff08cf58b9dd8fdeb19f2e"
+    },
+    {
+      "bytes": 2816,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/t01_tracker_followup_20261029.cjs",
+      "sha256": "bdb297e0a53bbaf0e6678749921b0bbb707f66fe2552d6dcef3204106f309876"
+    },
+    {
+      "bytes": 5790,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/marathon8b_encoders_20261029.cjs",
+      "sha256": "3a1447a5a57a191d4350ccb74175ed77d8d60903d6212dc6cde39dd3186cc24e"
+    },
+    {
+      "bytes": 1837,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/marathon8b_deckkeys_20261029.cjs",
+      "sha256": "5629873b08d5f360eb60a01aebb71e4996530d032cdd039f4d8c2b4e8b2e945b"
+    },
+    {
+      "bytes": 5146,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/b_decomposition_20261029.cjs",
+      "sha256": "c36c7273fa3b5173833e4cf2a695cea56652b7e5956e300befdb16ba0b52c98f"
+    },
+    {
+      "bytes": 1058204,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/near_class_replication_20261025/generated/sources/pg1400.txt",
+      "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+    },
+    {
+      "bytes": 772386,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+      "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+    },
+    {
+      "bytes": 870311,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/data/reference_texts/kalevala_english_pg5186.txt",
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    {
+      "bytes": 691477,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/near_class_replication_20261025/generated/sources/pg11940.txt",
+      "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+    },
+    {
+      "bytes": 878149,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+      "sha256": "0183ad86ab8b1c45547c3faff7b73892886b57d5f19613ff530803bb068c6bdf"
+    },
+    {
+      "bytes": 937043,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+      "sha256": "8c9bf20b2c61f6928b98273422e93bd3e3f7363ad7e0d76e867feb61195c8888"
+    },
+    {
+      "bytes": 598274,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt",
+      "sha256": "868485857fa444782287c0f5aa1de826f8f35cc4e007d6c3e3ff8eca51aaa3a9"
+    },
+    {
+      "bytes": 658382,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/data/reference_texts/kalevala_finnish_pg7000.txt",
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    },
+    {
+      "bytes": 539923,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/data/raw/gutenberg_45046_finnish.txt",
+      "sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2"
+    },
+    {
+      "bytes": 5420,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/s2_robust_null_20261029.cjs",
+      "sha256": "b6f5c318f4e66f0e54187af761f717dc0098f92bd1f08659864e446707cbd520"
+    },
+    {
+      "bytes": 9014,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/post_divergence_returns_20261029.cjs",
+      "sha256": "2fd8ba482e91c5e4797fe552854a95fd82a53df03b03fb7dec72e67aa73a7723"
+    },
+    {
+      "bytes": 5627,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/map_continuity_20261029.cjs",
+      "sha256": "d611043e541c3b6e7de03b8bb0f8d18c2bc46d244f8b4c3e93a860a4928dd945"
+    },
+    {
+      "bytes": 2839,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/marathon8b_sampler_20261029.cjs",
+      "sha256": "6c526e72a263802146fdb33d2ea8cf2adbfe51d72d705b4262d376eb9ea46ae8"
+    },
+    {
+      "bytes": 15562,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/scripts/s2_full_rejection_20261029.py",
+      "sha256": "6fab9e5e6a65af085da98c0698260a820041780ee533ab8e9048748f63df3502"
+    },
+    {
+      "bytes": 2826,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/mixing_dial_confirmation_20261029/SAMPLER.diff",
+      "sha256": "1d45a243e38e7cc1751d9f2c9d3c5f72b782d3bfece35839309a4bf0cc0a3a78"
+    },
+    {
+      "bytes": 5088,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon8b_20261029/FINGERPRINT_CARD_V2.json",
+      "sha256": "151a873abb487725e5c14b0fb7111d3be36359bb4823c98aa10bf64a5217faeb"
+    },
+    {
+      "bytes": 22499,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/fingerprint_catalogue_20261029/PROTOCOL.json",
+      "sha256": "3b4f0739d628279181fb83ac1c5150abd83910ce2245ae20baeb5ffdc0385e05"
+    },
+    {
+      "bytes": 19278,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/b_decomposition_20261029/PROTOCOL.json",
+      "sha256": "639e6985970a2c3513028656f9192efcd88323dbd354c5f8475668f8caf759b6"
+    },
+    {
+      "bytes": 4839,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/b_decomposition_20261029/GENERATED_MANIFEST.json",
+      "sha256": "d2432afdfee9779770d9871c18fd90421a95cd5b8bc7d63e8099524da9195471"
+    },
+    {
+      "bytes": 5607,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/c6_cause_20261029/worker.cjs",
+      "sha256": "af0f7169396e01f2192861d9e0a94e2e030dd8caaf78f6810ea3f1ea1c332764"
+    },
+    {
+      "bytes": 23760,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/c6_cause_20261029/run.py",
+      "sha256": "c59d5403ebf69e24e8f8af4debd12722ac6668c0049ef710ea9ed22e43ade35a"
+    },
+    {
+      "bytes": 4749,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/return_onset_20261029/worker.cjs",
+      "sha256": "d98afe5f59e961f266fa5b02db57e75eddf5be0383958e466caae13f57776eca"
+    },
+    {
+      "bytes": 1615,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/return_onset_20261029/onset.py",
+      "sha256": "83a5a90e4bd4341fe314ce6ebbddc8c2ac1b98dd27372c099dbb2335aba40b1c"
+    },
+    {
+      "bytes": 15276,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/return_onset_20261029/PROTOCOL.json",
+      "sha256": "12a63dc36ccb20718e462f6b2cde0a7b3933b4412484f9cea2ba79b1f06903e4"
+    },
+    {
+      "bytes": 16562,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/s2_full_rejection_20261029/GENERATED_MANIFEST.json",
+      "sha256": "efeeac57eccfa2f6e1b90ccee299d8748c9c7b6471bc88add809d6ef5032a1e3"
+    },
+    {
+      "bytes": 178425,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/marathon11_20261029/SAVED_RESCREEN.json",
+      "sha256": "dcb1c5ddf369bd543bb287f300c04fd4c963ce8f8eb5c535a24f5fb70e497c2e"
+    },
+    {
+      "bytes": 1626,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane14/results/tracker_onset_power_20261029/step120_worker.cjs",
+      "sha256": "b43bd4664c556dbf300026806ab3729ebc365b59e1af502a8a572f21dd619949"
+    },
+    {
+      "bytes": 10574,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane14/results/tracker_onset_power_20261029/step120_run.py",
+      "sha256": "adefea4cd5f36d9c8cedaa79579186b2183766a72981398a64419f55fd072d0d"
+    },
+    {
+      "bytes": 3310722,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/s2_full_rejection_20261029/generated/reference_T_v2_A_packets.jsonl",
+      "sha256": "71d3ca99c6be5b78fd8f30057e129a38c290f429e1c2822e5a1a7c95905b39b1"
+    }
+  ],
+  "scope": "synthetic only; conditional discrimination, not tracker identification or family exclusion; no Eye read/hash/statistic, unknown-key fit or gate",
+  "source_laws": "paired unchanged totalEye(trial,.6), and unchanged step106 BE L=3, including its m8-conditioned opening/no-double rejection and RNG 106000000+197*trial; no source replacement",
+  "start_utc": "2026-10-29T13:58:29+00:00",
+  "statistic": "all 36 pairs with 0<s<min length; compare s+k for k=1..32 without bridging; E8=sum k1..8 / S2. S2=0 abstains",
+  "task": "step120 tracker/deck return onset",
+  "validation": "only on pilot PASS: 128/cell, 64 EN/FI, disjoint trials, fixed t; tracker >=103 both, deck <=6 each, abstentions <=6 each; else NOT CONFIRMED. Exact binomial intervals and language strata.",
+  "validation_trials": [
+    120100005,
+    120100000,
+    120100006,
+    120100001,
+    120100007,
+    120100002,
+    120100014,
+    120100003,
+    120100015,
+    120100004,
+    120100016,
+    120100008,
+    120100023,
+    120100009,
+    120100024,
+    120100010,
+    120100025,
+    120100011,
+    120100032,
+    120100012,
+    120100033,
+    120100013,
+    120100034,
+    120100017,
+    120100041,
+    120100018,
+    120100042,
+    120100019,
+    120100043,
+    120100020,
+    120100050,
+    120100021,
+    120100051,
+    120100022,
+    120100052,
+    120100026,
+    120100059,
+    120100027,
+    120100060,
+    120100028,
+    120100061,
+    120100029,
+    120100068,
+    120100030,
+    120100069,
+    120100031,
+    120100070,
+    120100035,
+    120100077,
+    120100036,
+    120100078,
+    120100037,
+    120100079,
+    120100038,
+    120100086,
+    120100039,
+    120100087,
+    120100040,
+    120100088,
+    120100044,
+    120100095,
+    120100045,
+    120100096,
+    120100046,
+    120100097,
+    120100047,
+    120100104,
+    120100048,
+    120100105,
+    120100049,
+    120100106,
+    120100053,
+    120100113,
+    120100054,
+    120100114,
+    120100055,
+    120100115,
+    120100056,
+    120100122,
+    120100057,
+    120100123,
+    120100058,
+    120100124,
+    120100062,
+    120100131,
+    120100063,
+    120100132,
+    120100064,
+    120100133,
+    120100065,
+    120100140,
+    120100066,
+    120100141,
+    120100067,
+    120100142,
+    120100071,
+    120100149,
+    120100072,
+    120100150,
+    120100073,
+    120100151,
+    120100074,
+    120100158,
+    120100075,
+    120100159,
+    120100076,
+    120100160,
+    120100080,
+    120100167,
+    120100081,
+    120100168,
+    120100082,
+    120100169,
+    120100083,
+    120100176,
+    120100084,
+    120100177,
+    120100085,
+    120100178,
+    120100089,
+    120100185,
+    120100090,
+    120100186,
+    120100091,
+    120100187,
+    120100092,
+    120100194,
+    120100093
+  ]
+}
