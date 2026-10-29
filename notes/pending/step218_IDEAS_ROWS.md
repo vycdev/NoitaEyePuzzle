@@ -1,3 +1,0 @@
-| 2026-10-29 / Tier1 / SR-fresh-218 | Fresh independent SR versus TB3 pilot | 32 fresh matched groups, balanced EN/FI, 128 packets including key shuffles; fixed single-arm sign-flip and six structure floors | REPLICATED under frozen rule: mean Lmax +.75, p=.001511365; floors 28/29/28/27/28/21, zero doubles; 128 independent roundtrips and run recounts pass. | [report](../SR_FRESH_PILOT_REDTEAM_20261029.md) |
-
-The fresh synthetic spatial-ring sample showed longer maximum return runs than its paired TB3 controls under the frozen test. This prior-dependent result does not decode the Eye messages, establish a new Eye fact, or exclude a cipher family.

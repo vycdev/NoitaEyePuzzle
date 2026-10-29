@@ -1,8 +1,218 @@
-On October 29, 2026, lane one integrated eleven finished research handoffs containing sixteen rows and kept all stopped or incomplete conclusions intact.
-We tested three artificial encoders at two fixed copying levels, without reading or fitting the Eye messages.
-The context encoders produced more promising onset patterns, but their total returns still fell below the target range.
-The selected heavier-copy reference had only three onset cases against two, and its power check stopped the larger experiment.
-No readable Eye text appeared, and the next useful task is to trace which copied spans and fixed reader paths account for the missing returns.
+On October 29, 2026, lane one integrated the finished research handoffs available after updating from the shared repository.
+The ledger keeps successful checks, failed experiments, and unfinished audits distinct.
+Several independent artificial-message checks reproduced earlier results, while other attempts stopped because their preparation or tests were incomplete.
+Duplicate rows were skipped, and handoffs for the four excluded running tasks were left alone.
+No readable Eye text was reported by this ledger operation, and the current research task concerns the cause of returns in artificial messages.
+
+## Step239 lane1 finished-handoff fold — October 29, 2026
+
+Post-pull snapshot: 16 new handoffs, 22 new research rows, 16 integrated pending files removed. Excluded running steps187,197,231,238. Original stops and incomplete conclusions preserved. [Fold receipt](../results/s2_provenance_attribution_20261029/LEDGER_FOLD.json).
+
+<!-- step239-fold sha256:0bf2999d4f343cb9d7a641c344acbd6ce8e3174f5e5edbd144d9a620a44acfd9 step:218 -->
+
+### Step 218 handoff
+
+| 2026-10-29 / Tier1 / SR-fresh-218 | Fresh independent SR versus TB3 pilot | 32 fresh matched groups, balanced EN/FI, 128 packets including key shuffles; fixed single-arm sign-flip and six structure floors | REPLICATED under frozen rule: mean Lmax +.75, p=.001511365; floors 28/29/28/27/28/21, zero doubles; 128 independent roundtrips and run recounts pass. | [report](SR_FRESH_PILOT_REDTEAM_20261029.md) |
+
+The fresh synthetic spatial-ring sample showed longer maximum return runs than its paired TB3 controls under the frozen test. This prior-dependent result does not decode the Eye messages, establish a new Eye fact, or exclude a cipher family.
+
+<!-- /step239-fold -->
+
+<!-- step239-fold sha256:ef194d57da34a06843e654a76717b424924dbcef4cde75954c34c7f723da54c0 step:219 -->
+
+### Step 219 handoff
+
+| 2026-10-29 / Tier 1 / step219-class-prior-redteam | Independently reconstruct the book-trained class LM and certify support of step212's 24 synthetic packets. | KN2/3, A2–8, exhaustive global namings; 64 descriptive pairs/A; 24 support certificates and 56 independent pilot recomputations. | PARTIAL / informed replication: A4/A6 model arrays exact and entropy matches after learning whole-book ranks and pooled training; 24/24 zero motif support; historical shuffle wins not independently replayed. | Historical purpose-seed derivation missing from written protocol under access restrictions; first predicate needed informed body-index correction; no Eye data, readable text, gate credit, or altered step212 verdict. |
+
+The published language-model probabilities and entropies reproduce after clarifying how training books are ranked and pooled, and every supplied packet has a verified zero-support motif certificate. The original pilot's exact shuffle wins remain unverified because its purpose-seed derivation was not specified in the allowed written protocol; the new shuffle results are descriptive only.
+
+<!-- /step239-fold -->
+
+<!-- step239-fold sha256:43e3c1f015bf81025d0cbc90f18c47b7d42ccf947a32d497a7d413d517d86137 step:220 -->
+
+### Step 220 handoff
+
+| 2026-10-29 / Tier1 / fresh H2 vs H4 TS frame | 32 independent synthetic paired groups, 16 EN/16 FI, frozen exact one-sided test and same source/base key; four packets per group | STOP: mean S2 H2−H4 +3.71875, p=.04147994; six H2 structure hits 18/20/18/19/19/20, all >=4; zero doubles/mechanics failures. Independent physical, scalar and 8-group complete detector checks pass. | Shared source/base-key factories, detector/card for the remainder, and symmetric-sign assumption limit interpretation; no Eye fit, readability, exclusion or gate credit. |
+
+The fresh synthetic test produced a positive average difference, but its one-sided p-value did not meet the prespecified threshold. The physical and selected complete-structure checks passed, while the shared synthetic prior and statistical assumptions limit what this says about the Eye messages.
+
+<!-- /step239-fold -->
+
+<!-- step239-fold sha256:f1362e88507dbc490fd997ba606a93716a544aaccdfe7630a6352ddf362bf2a2 step:221 -->
+
+### Step 221 handoff
+
+| 2026-10-29 / Tier1 / step221-independent-census | Independently test the sixteen supplied-key physical and functional class counts. | Spec-first independent reverse walk, small-domain replay and fixed pilot. | INCOMPLETE: pilot_0 physical replay fails at position 18 after an alleged unused-deck swap; the walk omitted the shared shuffle. No independent row counts, closure certificates, historical comparisons or reachable-action diagnostic are certified. | Input regeneration also preceded the complete barrier; preserve failure and restart prospectively with a new implementation and seal. [Report](TRAINING_FUNCTIONAL_SIXTEEN_REDTEAM_20261029.md). |
+
+The independent implementation failed its pilot because it overlooked part of the key's action, so the sixteen reported counts remain unaudited by this run. A small-domain test passed on a restricted identity-shuffle domain, which did not exercise the missing step.
+
+<!-- /step239-fold -->
+
+<!-- step239-fold sha256:93d02f63e79933c6354252a86187abf3af149a0841472a05fd07541d84be7325 step:222 -->
+
+### Step 222 handoff
+
+Step 222 independently checked all 448 saved synthetic finite-cycle certificates and found no disagreements, but did not audit the target because its required pre-audit barrier was completed out of order. Local surviving lengths remain necessary conditions only, and no readable text appeared.
+
+| 2026-10-29 / Tier 1 / independent finite-cycle audit | Recompute local cycle constraints and inspect exported witnesses | 448/448 synthetic cases agree; 55,975 eliminations checked; N=3 exact confusion 36 true survivors, 1,260 true rejections, zero errors. | Target UNVERIFIED due to incomplete pre-audit sequencing; three rehearsal map sources absent from their exports; no compatibility or recovery claim. [Report](FINITE_CYCLE_CERTIFICATE_REDTEAM_20261029.md). |
+
+<!-- /step239-fold -->
+
+<!-- step239-fold sha256:4bb8606cc360151837af1cfa0c0991b8000d5866fb0e83b7f56a35803fa2dbab step:223 -->
+
+### Step 223 handoff
+
+Step 223 exactly reproduced step 212's held-out entropy, 51/64 anonymous pilot, and productive-case rank, then froze a tree-conditioned language scorer with the motif prior removed. Simultaneous two- and three-factor moves produced 16 wrong classes in three of four A=4 plants but none in four A=6 plants, so the binding generator gate stopped the power and margin suites.
+
+| Tier | Idea / hypothesis | Expected observation | Test | Result / numerical receipt |
+|---|---|---|---|---|
+| 1 | A tree-conditioned anonymous order-3 language prior puts natural truth first among complete-consistent wrong classes, with a zero consistency baseline. | At least 7/8 strict first plants, positive median margin, and at most 2/4 strict first nulls after both binding pilots pass. | Frozen step223 scorer and implemented power, margin and scaling branches; fresh execution subject to generator gate. | UNCLEAR: generator gate failed; power, eight ranks, margin, null ranks, differing-token bits and scaling not run. Exact precheck: A4 CE 1.965125/1.943712; A6 historical anonymous 51/64; case212002100 rank3 and margin−0.448663 nats. |
+| 1 | Simultaneous changes to two or three action factors cross the complete-decoding barriers that isolated single-factor walks. | At least 16 verified wrong classes within 240 seconds in at least 3/4 plants at each of A4 and A6. | Four fresh natural plants per A; supplied S/readers, N11, two transpositions per letter; one worker; no language-guided proposals or census. | NOTHING for the joint productivity rule: A4 yields16/16/0/16, A6 yields0/0/0/0; 9,909,133,630 proposals and48 wrong classes. Independent replay102 witnesses/13,974 characters; no readable decryption or Eye access. Finite sampler failure is not a family exclusion. |
+
+Report: [LM_COMPLETE_ALTERNATIVES_V2_20261029.md](LM_COMPLETE_ALTERNATIVES_V2_20261029.md). Receipts: `results/lm_complete_alternatives_v2_20261029/`.
+
+NEXT: Build a SAT/CP sampler of complete-consistent wrong classes for the stalled A=6 natural plants, starting with supplied-key replay controls.
+
+<!-- /step239-fold -->
+
+<!-- step239-fold sha256:45adc76f28493f78e9cd1156baa1324057c43879094233340d974f530e5e357e step:224 -->
+
+### Step 224 handoff
+
+A frozen copy estimator tracked increasing repetition on average but could not reliably recover the amount copied in individual synthetic packets. No readable Eye text appeared, and the failed pilot prevented an Eye estimate or a change to the two leading family weights.
+
+| Tier | Hypothesis | Expected observation | Test | Result | Numerical evidence |
+|---|---|---|---|---|---|
+| 1 | Canonical repeat-map rank estimates an explicit earlier-passage copy fraction over source arms A–E. | Isotonic heldout error≤.07 in≥80% at each c.2/.3/.4. | Frozen scalar (R−J)/1027;32 grouped packets per6 c×3 mechanisms;16 groups train/16 test. | NOTHING for frozen estimator capability; no family exclusion. | TC8/16,11/16,15/16 at c.2/.3/.4, each requires13/16;576 pilot packets. Eye estimate/interval NOT_RUN. |
+| 1 | The copy estimator transfers with small mechanism bias. | Matched O3/Q4 predictions stay close to TC at equal c. | Same TC curve on paired heldout keys;12 conditional mean-bias bounds. | UNCLEAR at this sample size. | O3 mean−.0076..+.0098;Q4−.0358..+.0643;simultaneous95% Hoeffding half-width.43925. |
+| 1 | The copied fraction supports a plaintext-bits and scoreboard update. | Validated Eye estimate supplies a source-qualified information reduction. | Binding gate before any published Eye-count calculation. | UNCLEAR; no Eye bits or weight update. | Conditional A6 bookkeeping2.48bits/copied class token; c.3 would mean308tokens/763.84bits before location/model costs. Recommend shift0: TC33/source30. |
+
+Report: [COPY_FRACTION_ESTIMATOR_20261029.md](COPY_FRACTION_ESTIMATOR_20261029.md). Compact receipts: results/copy_fraction_estimator_20261029/. 180 prechecks plus576 pilot packets pass776,412 independently replayed characters,756 BFS/return audits and15 full detector comparisons; all copies/no-doubles/openings pass. No Eye arrays/count evaluation, fitted key, prohibited step187/197/208/214/223 result, private fixture or shared-ledger/map edit.
+
+NEXT: Calibrate copy-graph rank on independent-source packets with a frozen copy topology, then test transfer to the five historical source arms.
+
+<!-- /step239-fold -->
+
+<!-- step239-fold sha256:6874089cbf25c828cec957ce447571433b6eaa8755bc7e89cd8188b5ae2731ec step:225 -->
+
+### Step 225 handoff
+
+### Step 225 handoff
+
+Independent synthetic AC3/DC3 atlases show lower E8 than paired TB3 while b, C6 and S2 medians also fall, across 32 balanced groups from nine books. The result is descriptive because the pre-census measurement gate accidentally counted repeated fixture patterns; 32 distinct saved-packet perturbations passed only afterward.
+
+| Tier | Item | Outcome | Evidence / limitation |
+| --- | --- | --- | --- |
+| 1 | Fresh affine/reflecting context-atlas replication | DESCRIPTIVE; preparation gate incomplete | AC3/DC3 paired E8 means .1744/.2424; 192 physical/scalar replays and eight-group structure checks pass; distinct injection fixtures were post-census. See notes/CONTEXT_ATLAS_FRESH_REDTEAM_20261029.md. |
+
+<!-- /step239-fold -->
+
+<!-- step239-fold sha256:521687493a0816aaa51e9c39835bc8857dfa016431507246260311e25176e414 step:226 -->
+
+### Step 226 handoff
+
+### Step 226 pending Tier 1 handoff
+
+| Item | Result | Evidence |
+|---|---|---|
+| BE event-rate/length under fixed TC | UNACCEPTED: 512 cells / 32 paired groups; pre-grid late-return capability was incomplete and 352 stratum edit-missing fields are wrong. No Eye fit or readable Eye text. | [Report](BE_RATE_LENGTH_MAP_20261029.md) |
+
+The synthetic map suggests that larger event rates reduce the observed return counts and E8 medians, while longer blocks can increase opening-tree rejection. The results are provisional because the pre-grid controls were not all late-return injections and the frozen finalizer has a stratum metadata error.
+
+<!-- /step239-fold -->
+
+<!-- step239-fold sha256:b0dcf81ebc8b538535751f5997d8ff1bd3b17d5256e917abb5cbf61da5a3c4d5 step:227 -->
+
+### Step 227 handoff
+
+### Step 227 pending Tier 1 rows
+
+| Task | Result | Evidence |
+| --- | --- | --- |
+| Exact rational saved-packet scalar census | PASS for 3,200 synthetic packets in 19 preserved cohorts; three b and two flatness exact ties explain all five step 201 float-rank discrepancies. The rounded C6 reference remains limited and no historical verdict is overwritten. | [Report](EXACT_RATIONAL_SCALAR_CENSUS_20261029.md) |
+| Preseal exporter and independent validation | Tiny exact tests, 38-packet pilot, all five witnesses, 19 independent cohort rank tables and 19 physical codec controls pass; an initial uninspected partial writer was stopped and resealed after expanded fixtures. | [Validation](../results/exact_rational_scalar_census_20261029/VALIDATION.json) |
+
+Exact arithmetic reconciles the five differences: the prior independent float calculation placed genuine ties just above its reference. No readable text appeared, and this saved-data check is not a new cipher or recovery result.
+
+<!-- /step239-fold -->
+
+<!-- step239-fold sha256:57b5d9fa4a3f4b39d7b2d8f576fefe6acfa00744f07807a510e93302e005e7de step:228 -->
+
+### Step 228 handoff
+
+| Tier | Task | Result | Evidence |
+| --- | --- | --- | --- |
+| 1 | Independent selected-pair S01F copied-window trace rebuild | 8 saved pairs, 526 eligible windows; 347 S01 and 415 S01F failures. First failure positions and compared physical states agree with 209; 17 earlier-arrow choices differ at simultaneous valid collisions. | [Report](S01F_TRACE_SELECTED_REDTEAM_20261029.md) |
+
+Eight saved synthetic pairs reproduced both ciphertext arms and all eligible first-failure positions; overlapping windows are dependent and do not establish a general failure rate. The independent checker and the prior trace chose different valid earlier conflicting arrows in 17 cases, while the separately rebuilt opening controls were checked only after the prior census was opened.
+
+<!-- /step239-fold -->
+
+<!-- step239-fold sha256:bbb10ef2a75f7bdc913c7a63a4df5ad1f75d81802bfae3e768d391dff3c80860 step:230 -->
+
+### Step 230 handoff
+
+| Step | Tier | Result | Evidence |
+|---|---|---|---|
+| 230 | 1 | Independent exposed Q4 long-return replication: 254 R3 + 5 R4 at lags 1–64; 255 R3 + 5 R4 over bodies; 130 synthetic packets, 523 scoped runs, zero historical run or classification disagreements. | [Report](LONG_RETURN_RELATIONS_REDTEAM_20261029.md) |
+
+The saved long returns are mostly shared-plaintext paths that avoid an entering deck discrepancy, with five compensated different-plaintext runs in each scope. The result checks the recorded synthetic mechanisms and gives no natural-source likelihood, Eye key information, family exclusion, or recovery-gate credit.
+
+<!-- /step239-fold -->
+
+<!-- step239-fold sha256:f87cd8c2bcad33a500da88de1c41786a9b179867e67876aa31651e03b9d56f63 step:232 -->
+
+### Step 232 handoff
+
+| Tier | Work | Result |
+|---|---|---|
+| 1 | Step 232 exposed four-bank independent rebuild | INCOMPLETE: 224 synthetic packets, 230,048 characters, 6,575 run identities and first arrow-conflict positions match the earlier output, including 4,572 authenticated-prefix and 2,003 exposed tail rows. A wrong initial map definition causes bank/context differences in 6,063 runs; sealed output preserved, no reseal or regrade. Further synthetic cyclic-map fixtures and causal mutation checks pass within their finite scope. [Report](SAVED_BANK_SYMMETRY_REDTEAM_20261029.md). |
+
+All saved synthetic packets replayed exactly, and run identities and first arrow-conflict positions match the earlier output; additional synthetic controls exercised the four laws. The bank census remains incomplete because its sealed map was wrong and the frozen rules forbid rerunning or resealing after a mismatch; no Eye text was sought or appeared.
+
+<!-- /step239-fold -->
+
+<!-- step239-fold sha256:574689691afcf035c70a237331f0797e9d39277674818b4ee5442d095f511359 step:233 -->
+
+### Step 233 handoff
+
+| Tier | Step | Result | Evidence |
+|---|---|---|---|
+| 1 | 233 | Independent pre-seal work: 80/80 ciphertext recounts and 10/10 physical packet replays pass; the saved pilot census remains unrun because original pilot identities are absent from the permitted pre-seal receipts. | notes/DIRECTIONAL_SCORE_CAPABILITY_REDTEAM_20261029.md |
+
+All 1,152 selected packets passed source and key hash and component checks, and the pinned TB3 split kept shared source and key hashes together. Independent training fits and synthetic rank, export and boundary rehearsals passed, but the historical numerical stop has not been independently replicated and the original procedural failure remains unchanged.
+
+<!-- /step239-fold -->
+
+<!-- step239-fold sha256:0316711fdb2164a51747909e55ce473020544a266d3fb3c3a45ac70248f45531 step:234 -->
+
+### Step 234 handoff
+
+### Step 234 handoff — incomplete
+
+The attempted fresh TB3 baseline stopped because its preparation seal was issued before all required checks had passed. The 16 saved-case replays and 32-pair pilot checks are partial computational evidence only; the interrupted 233-line main output is quarantined and gives no baseline counts or verdict.
+
+| Tier | Task | Result | Evidence |
+| --- | --- | --- | --- |
+| 1 | Fresh TB3 baseline with one onset predicate | INCOMPLETE; no main score, no corner/onset interval or v3/v5 verdict; premature seal and incomplete prechecks prohibit continuation. | [Report](TB3_FRESH_ONSET_BASELINE_20261029.md) |
+| 1 | 121 saved TB3/TB6 replay | 16/16 exact packet and available card-field replays; 64 lag counts and opportunities agree. | [Receipt](../results/tb3_fresh_onset_baseline_20261029/REPLAY.json) |
+
+<!-- /step239-fold -->
+
+<!-- step239-fold sha256:f776d9bdae9363a485fa36ca88889ebcc9fd29472801de9f2292bb318bcf3d0e step:236 -->
+
+### Step 236 handoff
+
+### Step 236 pending Tier 1 handoff
+
+The fresh six-cell replication is incomplete: only independent physical and scalar primitives plus the fixed saved-packet replay were completed, and no fresh pilot or census was drawn. All 24 saved EN/FI packets replayed exactly and their b, C6, S2 and surviving copy counts matched; this supplied-key check gives no evidence about fresh onset rates or the reported tension.
+
+| Tier | Item | Result | Evidence |
+|---|---|---|---|
+| 1 | Fresh joint-corner six-cell replication | INCOMPLETE; 0 fresh groups; no inference or gate credit | [Report](JOINT_CORNER_FRESH_REDTEAM_20261029.md) |
+| 1 | Independent 229 supplied-key physical replay | PASS 24/24 packets, including assignment controls; b/C6/S2 and copy-union counts agree; partial pre-freeze validation only | [Receipt](../results/joint_corner_fresh_redteam_20261029/REPLAY.json) |
+
+<!-- /step239-fold -->
 
 ## Joint-corner encoder step229 — October 29, 2026
 
