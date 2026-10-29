@@ -1,3 +1,0 @@
-| TS frame H screen with capability-valid pilot | 32 paired synthetic groups, H2/3/6 versus H4; |mean S2 shift| >=3 and fixed 9,999 sign flips, Holm3 p<.01, six structure floors and mechanics | **UNCLEAR; PILOT STOP**: H2 +6.28125, raw p=.0039/Holm=.0117; H3 +.9375, Holm=.5946; H6 -2.28125, Holm=.535. None advanced; main and bootstrap NOT_RUN. [Report](../TS_FRAME_CAPABILITY_VALID_SCREEN_20261029.md) |
-
-The revised pilot had 98.78% simulated sensitivity to the declared mean-5 alternative with perfect structure, while the declared symmetric null has a 0.05351% exact advancement upper bound. None of the three fresh H arms met the full pilot rule, so no main cohort was generated and the result does not exclude the family or authorize Eye fitting.

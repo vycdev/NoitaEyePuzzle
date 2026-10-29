@@ -1,3 +1,244 @@
+On October 29, 2026, we folded eleven finished research handoffs containing thirty-seven ledger rows, preserved a later two-row revision, and removed their pending copies.
+We proposed twenty artificial cipher mechanisms, including fifteen with new concrete rules compared with the existing research.
+All three tested mechanisms kept the required copied patterns, and two substantially reduced the share of returns near a message split.
+The larger tests still lost too much of the target symbol concentration and did not produce a full candidate.
+No readable Eye text appeared, and the next useful task is to test whether small changes between related context states can retain both concentration and delayed returns.
+
+## Marathon16 completed screen — October 29, 2026
+
+Owner/orchestrator step214/lane1; synthetic Tier1. **NONE**, no readable Eye text, Eye input/hash/fit, cipher SIGNAL, Tier2 promotion or recovery-gate credit. [Report](MARATHON16_20261029.md), [pilot](../results/marathon16_20261029/PILOT.json), [main](../results/marathon16_20261029/MAIN.json), [validation](../results/marathon16_20261029/VALIDATION.json).20ideas/15scoped new; top3frozen before draws. No change to the owner’s98%plus proven-equivalence gate. Main current-onset counts AC3/DC3=0/1of128 versus pairedTB3=10/128; both fail card-v3/cohort-v5. This is finite source/key-prior evidence only.
+
+| Date / tier / ID | Hypothesis / expected observation | Test | Result / numerical line | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier1 / IM16-AC3 | Three-letter conjugated affine atlas: For each last-three-letter context choose a keyed site chart; each context/letter selects a chart-conjugated affine map over F83, conditioned to eject the emitted site from the next reader bank. If paired contexts match, both permutation states right-compose the same U, so G2 G1^-1 is a fixed output relabelling under every next letter; 3 common decoded letters synchronize the sliding context. A fork changes several successive charts, dispersing early occupancy; after context alignment common transport resumes. This should lower E8; full affine spreading risks b and C6 below their tails. | 32fresh paired groups and block-preserving assignment nulls vs exact121TB3;128main only after binding pass | NOTHING / E8decrease0.269455,rawp0.0010512008,Holm3p0.0021024016;sixfloors22/22/21/21/22/18;main128 onset0,v3/v5False/False,maxrun2;NONE | CH8/9 move cyclic read banks; O3 has fixed two-mode letter actions. Here context selects the update chart itself, with no common global affine coordinate or fixed per-letter action. |
+| 2026-10-29 / Tier1 / IM16-DP2 | Dense context reservoirs: Each two-letter context/letter gets an independent dense permutation inside a41/42 site partition, followed by Bernoulli .015673386 matched cross exchanges; reject a whole map unless it ejects the just-read site. If paired contexts match, both permutation states right-compose the same U, so G2 G1^-1 is a fixed output relabelling under every next letter; 2 common decoded letters synchronize the sliding context. Changing dense maps during the two-letter mismatch should suppress early returns; a persistent reader-rich reservoir can keep b and C6 high while sparse crossings keep S2 finite. | 32fresh paired groups and block-preserving assignment nulls vs exact121TB3;128main only after binding pass | NOTHING / E8decrease0.230738,rawp0.010030804,Holm3p0.010030804;sixfloors29/30/28/29/28/12;bindingSTOP;mainNOT_RUN | TC uses a common shuffle and16 private fixed-letter swaps. These dense context transitions have no common shuffle or private sparse transcript; a non-TC context extension, not a new broad class. |
+| 2026-10-29 / Tier1 / IM16-DC3 | Three-letter reflecting atlas: Each three-letter context defines a keyed site chart; context/letter updates are random rotations or reflections in that chart, conditioned on reader ejection. If paired contexts match, both permutation states right-compose the same U, so G2 G1^-1 is a fixed output relabelling under every next letter; 3 common decoded letters synchronize the sliding context. Reflections and delayed chart agreement spread mismatch effects past the earliest lags; fewer group elements than AC3 may retain more frequency concentration and larger b. | 32fresh paired groups and block-preserving assignment nulls vs exact121TB3;128main only after binding pass | NOTHING / E8decrease0.291631,rawp9.6505973e-06,Holm3p2.8951792e-05;sixfloors25/26/24/25/24/22;main128 onset1,v3/v5False/False,maxrun3;NONE | RG toggles two tables and CH8/9 use cyclic output banks. This uses overlapping context-dependent conjugate dihedral subgroups as deck updates, not one global dihedral action. |
+| 2026-10-29 / Tier1 / IM16-HC | Curvature-square atlas: Use context/letter commutators of two chart-conjugated affine generators, conditioned on reader ejection. If paired contexts match, both permutation states right-compose the same U, so G2 G1^-1 is a fixed output relabelling under every next letter; 2 common decoded letters synchronize the sliding context. Commutator loops can preserve large quiet regions yet disperse initial mismatch, potentially raising b while reducing E8. | NOT RUN;0packets,0negativecoverage | UNCLEAR / UNTESTED | Old CC fixes one commutator per letter; this changes the conjugacy chart with decoded context. |
+| 2026-10-29 / Tier1 / IM16-ST | Staggered transition charts: Use a two-letter chart on odd decoded vowel-count parity and a three-letter chart on even parity, provided both copies have the same parity. Equal parity plus synchronized suffix makes both updates identical; a common suffix alone need not align parity. Conditional preservation only. Alternating charts may create two return time scales and broaden late occupancy. | NOT RUN;0packets,0negativecoverage | UNCLEAR / UNTESTED | PV/RG and finite-context frame extensions; arbitrary entry parities are not forced to align. Conditional fixed-sigma relation only. |
+| 2026-10-29 / Tier1 / IM16-BA | Barycentric bank flag: A synchronized three-letter context selects an ordered flag of nested site subsets; transport is uniform in the flag stabilizer with reader ejection. If paired contexts match, both permutation states right-compose the same U, so G2 G1^-1 is a fixed output relabelling under every next letter; 3 common decoded letters synchronize the sliding context. Nested escape scales can retain b while delaying E8 beyond the first flag change. | NOT RUN;0packets,0negativecoverage | UNCLEAR / UNTESTED | Six-chamber PC is fixed per letter; no context-varying nested flag stabilizer prior found. |
+| 2026-10-29 / Tier1 / IM16-VP | Alternating valve ports: A two-letter context names one of three keyed dense bipartite port matchings; current letter selects a product of two, legally conditioned. If paired contexts match, both permutation states right-compose the same U, so G2 G1^-1 is a fixed output relabelling under every next letter; 2 common decoded letters synchronize the sliding context. A two-stage port crossing should reduce early occupancy while preserving biased residence times. | NOT RUN;0packets,0negativecoverage | UNCLEAR / UNTESTED | AT is one fixed adjacent matching and B4 a fixed portal action; here port choice is synchronized context dependent. |
+| 2026-10-29 / Tier1 / IM16-RC | Reciprocal chamber pressure: Context/letter transitions use a dense three-chamber permutation whose crossing matrix is symmetric, conditioned on ejection. If paired contexts match, both permutation states right-compose the same U, so G2 G1^-1 is a fixed output relabelling under every next letter; 2 common decoded letters synchronize the sliding context. Balanced exchange can preserve b while suppressing immediate directional returns. | NOT RUN;0packets,0negativecoverage | UNCLEAR / UNTESTED | TC/PC lack a context-dependent symmetric chamber-crossing contingency constraint. |
+| 2026-10-29 / Tier1 / IM16-HB | Hysteretic valve state: A seven-state saturated workload chooses one of two dense reader-reservoir maps. If paired contexts match, both permutation states right-compose the same U, so G2 G1^-1 is a fixed output relabelling under every next letter; workload equality is an additional premise, not guaranteed from an arbitrary shared passage. Workload coalescence might postpone returns and preserve b. | NOT RUN;0packets,0negativecoverage | UNCLEAR / UNTESTED | ER3 saturation is existing. Only synchronized workload states obey fixed-sigma continuation; no uniform burn-in proved. |
+| 2026-10-29 / Tier1 / IM16-CF | Capacity-constrained flow: Three-letter contexts select dense permutations with exactly two sites transferred per reservoir boundary. If paired contexts match, both permutation states right-compose the same U, so G2 G1^-1 is a fixed output relabelling under every next letter; 3 common decoded letters synchronize the sliding context. Fixed low leakage could lift b/C6 while successive context changes push E8 later. | NOT RUN;0packets,0negativecoverage | UNCLEAR / UNTESTED | TC has Bernoulli swaps and PC fixed portals; exact context-selected crossing counts are a new prior. |
+| 2026-10-29 / Tier1 / IM16-PR | Prism relay atlas: Two independent context charts alternate according to the last decoded letter category; each performs a conjugated reflection/rotation. If paired contexts match, both permutation states right-compose the same U, so G2 G1^-1 is a fixed output relabelling under every next letter; 2 common decoded letters synchronize the sliding context. Separate orientation and chart changes may disperse the earliest returns while avoiding full random mixing. | NOT RUN;0packets,0negativecoverage | UNCLEAR / UNTESTED | Not TI independent decks or HY punctuation latch; the current category is synchronized after one letter and charts update one shared group state. |
+| 2026-10-29 / Tier1 / IM16-NS | Nested mirror sectors: A two-letter context chooses one of six small dihedral sector actions and a common sector rotation, legally conditioned. If paired contexts match, both permutation states right-compose the same U, so G2 G1^-1 is a fixed output relabelling under every next letter; 2 common decoded letters synchronize the sliding context. Sector confinement may lift b and a multi-stage rotation may lower E8. | NOT RUN;0packets,0negativecoverage | UNCLEAR / UNTESTED | SR has fixed site rings; here reflected sectors are selected by context, not fixed16-swap local circuits. |
+| 2026-10-29 / Tier1 / IM16-CW | Cyclic-only atlas: One fixed output chart with context-dependent additive phase increments and legal complementary banks. If paired contexts match, both permutation states right-compose the same U, so G2 G1^-1 is a fixed output relabelling under every next letter; 3 common decoded letters synchronize the sliding context. An H3 context delay can lower E8, but commuting passage maps risk the noncommuting floor. | NOT RUN;0packets,0negativecoverage | UNCLEAR / UNTESTED | CH8/9 and T01 cyclic/context bank extension; reject as a weak duplicate direction. |
+| 2026-10-29 / Tier1 / IM16-OM | Opposite mirror pair: Two permanently coupled orientation frames share a context-dependent swap; output uses a synchronized category selector. If paired contexts match, both permutation states right-compose the same U, so G2 G1^-1 is a fixed output relabelling under every next letter; 2 common decoded letters synchronize the sliding context. Correlated frames may retain b while delaying the return of an orientation. | NOT RUN;0packets,0negativecoverage | UNCLEAR / UNTESTED | TI alternates unrelated decks; here one compatible label relation is imposed on both frames and preserved by every common transition. |
+| 2026-10-29 / Tier1 / IM16-SU | Suffix quotient actions: The longest suffix in a fixed finite prefix tree selects a dense ejection-conditioned update. If paired contexts match, both permutation states right-compose the same U, so G2 G1^-1 is a fixed output relabelling under every next letter; 4 common decoded letters synchronize the sliding context. Different suffix depths postpone return eligibility at different lags, broadening E8. | NOT RUN;0packets,0negativecoverage | UNCLEAR / UNTESTED | CH8/9 use fixed-order charts; no variable suffix-tree action prior found. H4 suffices when the trie is depth4. |
+| 2026-10-29 / Tier1 / IM16-SY | Syndrome permission reset: A three-token zero syndrome triggers clock restoration. Requires both current decks and restoration targets related by the same fixed sigma at the reset; without this compatibility there is no general guarantee. Delayed reset might lower E8 and raise S2. | NOT RUN;0packets,0negativecoverage | UNCLEAR / UNTESTED | Existing SS/QA reset proposal; fixed-sigma only on compatible target states, not all arbitrary clock offsets. |
+| 2026-10-29 / Tier1 / IM16-AD | Automaton edge atlas: A synchronizing four-state DFA driven by decoded categories chooses a conjugated update atlas. Once the DFA states synchronize, both decks use the same right actions and G2 G1^-1 stays fixed; no uniform H4 guarantee without a synchronizing word. A synchronizing word delays stable common transport; late occupancy may increase without resets. | NOT RUN;0packets,0negativecoverage | UNCLEAR / UNTESTED | TS4 uses a recent-letter read frame; this uses synchronizing DFA edge-dependent updates. Fixed-sigma requires equal DFA state, reached only after a synchronizing suffix. |
+| 2026-10-29 / Tier1 / IM16-BD | Bounded delayed update: Delay all fixed letter actions by four ticks with a covariant guard. If paired contexts match, both permutation states right-compose the same U, so G2 G1^-1 is a fixed output relabelling under every next letter; 4 common decoded letters synchronize the sliding context. Queue turnover suppresses the earliest returns. | NOT RUN;0packets,0negativecoverage | UNCLEAR / UNTESTED | Exact D4 conceptual repeat; no implementation or new coverage. |
+| 2026-10-29 / Tier1 / IM16-SL | Slip-plane atlas: Context/letter maps are products of two long disjoint interval slides in a context-specific site chart. If paired contexts match, both permutation states right-compose the same U, so G2 G1^-1 is a fixed output relabelling under every next letter; 2 common decoded letters synchronize the sliding context. Slip-plane correlations could keep b high but move disturbance off short reader paths. | NOT RUN;0packets,0negativecoverage | UNCLEAR / UNTESTED | BR/BX and reciprocal transcript ordering are fixed per letter; these slides change chart under a synchronized context. |
+| 2026-10-29 / Tier1 / IM16-GB | Grain-boundary switch: Use the last two decoded classes to choose a keyed three-grain site partition, with independent dense within-grain transport and one legal boundary portal. If paired contexts match, both permutation states right-compose the same U, so G2 G1^-1 is a fixed output relabelling under every next letter; 2 common decoded letters synchronize the sliding context. Metastable grains may raise b/C6 while context changes postpone E8; small grains risk large S2. | NOT RUN;0packets,0negativecoverage | UNCLEAR / UNTESTED | PC chambers are fixed for the key. Here the grain partition changes with a finite decoded context. |
+|2026-10-29 / Tier1 / IM16-covariance|Finite decoded context aligns identical right-actions, preserving one full output relabelling.|Universal commuting proof; production five-site exhaustive implementation; independent Python PRF/scatter.|NOTHING /576000 commuting squares,4352context-pair words,768roundtrips;H3/H2burn-in explicit.|Preservation does not prove six frequency floors, full target card, or readable text.|
+|2026-10-29 / Tier1 / IM16-power|The paired E8 test resolves and detects an expected.05 thinning shift at n32.|Floor before draws;1024simulations/arm through exact sign/Holm3selector.|NOTHING /1024/1024 each;lower95=.997079;rawfloor2^-32,Holm3floor6.98492e-10.|Strongly coupled monotone numerical alternative only;no arbitrary-noise or physical-iid-return power claim.|
+|2026-10-29 / Tier1 / IM16-main|A synchronized-context non-TC law can retain the full frequency and late-return card.|AC3/DC3 fresh128paired groups with all scalar/four155marginal containments,structure and onset.|NOTHING /AC3/DC3 S2intervals[5,29]/[4,32],bupper105.030/106.925,C6upper23.224/24.929;onset0/1versusTB3 10;bothNONE.|All six floors pass;no broad-family exclusion. FreshTB3 passesv3 but its early/flat marginal missesv5;finite-cohort variability retained.|
+|2026-10-29 / Tier1 / IM16-fold|Finished lane handoffs should enter the ledger exactly once.|Fixed11-file snapshot;exact source hashes/transformed prose;no-op replay.|NOTHING /11new handoffs,37research rows,11pending deletions,0duplicates;187/197/202/212excluded.|Historical incomplete audits/capability stops retained;no AGENTS growth or later-arrival fold.|
+
+### Concurrent step201 revision preserved during push rebase
+
+The first fold above retained the original incomplete handoff. Step201 subsequently completed its census and reported a numerical rank discrepancy, so this later version is preserved separately; it does not retroactively repair its original receipt or change Marathon16. This adds two row versions for one existing handoff, not two new independent research ideas.
+
+<!-- step214-rebase-fold sha256:840c0e27e1b080a9131622262392411dd787fc055dc7b2c9a31c707b3dc6a392 step:201 -->
+
+An independent saved-only recount matched the 3,200 row scores and the 19 cohort decisions, but five inclusive lower ranks differ by one because floating-point formulas place exact mathematical ties on opposite sides of the published reference. The 11-handoff/40-row fold is preserved and idempotent, and a direct recount of the pinned ledger confirms the cumulative 62 handoffs and 170 rows.
+
+| Tier1 ID | Idea and falsifiable prediction | Finite test and numerical result | Reading and limits | Evidence |
+|---|---|---|---|---|
+|step201-census|Independent census can reproduce every saved card field and inclusive rank|3,200 rows/19 cohorts; all available row scores agree within 1e-9, 5 scalar lower counts differ by 1; all five exact-rational witnesses physically decode|DISCREPANCY; post-seal stop, no repair or PASS. Onsets and cohort-v5 decisions agree; no new Eye result or recovery credit|[Report](CANONICAL_CENSUS_FOLD_REDTEAM_20261029.md)|
+|step201-fold|The pinned fold preserves all handoff text, rows and verdicts and is idempotent|11 hashes/markers, 40/40 rows and full handoff text retained; prior ledger suffix and map history preserved; repeat marker fold no-op|PASS for represented ledger counts and this fold; earlier original receipts remain outside scope; historical 173 access deviation and this audit's early fold-receipt read remain disclosed|[Report](CANONICAL_CENSUS_FOLD_REDTEAM_20261029.md)|
+
+<!-- /step214-rebase-fold -->
+
+### Earlier folded handoffs and prior summaries retained
+
+## Marathon16 lane1 ledger fold — October 29, 2026
+
+Fixed start snapshot: 11 new handoffs, 37 research rows, 11 integrated pending files removed. Historical conclusions and procedural limits retained. Steps187,197,202,212 excluded; no later arrivals folded. [Receipt](../results/marathon16_20261029/LEDGER_FOLD.json).
+
+<!-- step214-fold sha256:4e8f003d4c75df8bd7625af4fb2f91870f471142010f68db5ed70952cf222920 step:193 -->
+
+### Step 193 handoff
+
+| Full partition versus return-mask information, independently rebuilt finite prior. | Independent N4 orbit and N5 factorized-recipe enumeration, full integer-table comparison, legal nonuniform counterexample and physical witness replay. | **FINITE CORROBORATION:** 21,120 recipes, 1,351,680 cases, 732,000 matching joint cells; Q adds 1.171704409 bits about anonymous plaintext classes and 0.417216294 bits about effective actions over M. Conditional uniform reset-label assumption is essential; no Eye fit, readable text or recovery-gate credit. See notes/FULL_PARTITION_INFORMATION_REDTEAM_20261029.md. |
+
+An independent synthetic calculation reproduced the full finite table and checked the published physical examples. Its information gains apply only to the declared small-model prior and do not establish a full-size key reduction or a plaintext recovery.
+
+<!-- /step214-fold -->
+
+<!-- step214-fold sha256:62ced8771acbebcb6195caea03986aafb49a6e02487d2438455901026074ad6f step:194 -->
+
+### Step 194 handoff
+
+| Tier | Task | Outcome | Evidence |
+|---|---|---|---|
+| 1 | Independently reconstruct TC relative support paths | 512 synthetic packets, 1,179,648 positions and 576 conditional laws agree with available step 183 records; unequal updates increase/decrease support 260,216/173,380 times. | notes/TC_SUPPORT_PATH_REDTEAM_20261029.md |
+
+Independent physical decks reproduce the saved support paths and conditional curves, while later unequal updates often change support. All selected keys have one 83-site orbit, but finite-tick behavior differs from its Cesàro limit and the iid law does not model the saved source memory; the pre-seal comparison rehearsal was incomplete.
+
+<!-- /step214-fold -->
+
+<!-- step214-fold sha256:98b265415664a1d6ae0ad13f37860c149906347d5d7f312bbb4e21b675e636f4 step:195 -->
+
+### Step 195 handoff
+
+| 2026-10-29 / Tier1 / supplied-SR-action-census-redteam | Independently enumerate supplied-reader one-factor menus and distinguish returns from named ciphertext. | Eight supplied synthetic packets, four frequent symbols each, 107,984 legal actions; all candidates get physical and Delta evaluation, fixed 27/9 pair split, no Eye fit. | 21,940 train-R / 16,126 all-R / 32 full-C local survivors; 326,597 historical comparison checks agree; 25/32 first-training-nonmatching controls reach ≥.95 held-out BA. | Rehearsal did not exercise every finalizer/export branch before sealing, contrary to the binding capability stop; descriptive audit only, no gate or global uniqueness claim. [Report](SUPPLIED_SR_ACTION_CENSUS_REDTEAM_20261029.md) |
+
+Independent enumeration and both return evaluators agree across all 32 supplied synthetic action menus; complete named ciphertext leaves one action per local menu even though return-only observations often leave many. Strong held-out prediction also occurs for wrong controls, and an incomplete pre-seal rehearsal limits the procedural status of the audit.
+
+<!-- /step214-fold -->
+
+<!-- step214-fold sha256:e1c26f2471eb8795584b6506838fb25543a6c7eaa0f493744798fe88242a825d step:196 -->
+
+### Step 196 handoff
+
+| 2026-10-29 / Tier1 / WH8 complete pilot independent rebuild | Rebuild frozen sparse eight-site handoff mechanics, detector, graph, numerical exports and paired inference on supplied synthetic packets. | 32 saved groups / 96 packets / 98,592 characters; 9,841 tiny words; all 64 lags. | NOTHING / pilot STOP reproduced: 11 vs 7 triangle hits; 6 gains, 2 reversals; exact p=37/256; all six WH8 floors and S2 [20,83] pass. | No new draws or Eye fit. Spec-first but historical outcome exposed; shared source, key and conventions. Detailed historical handoff traces unavailable; restricted pins not re-read. |
+
+The independent rebuild reproduces every saved packet's ciphertext, aggregate physical trace and score, including the six-to-two triangle discordance and binding pilot STOP. The result applies to the fixed synthetic prior and test, and does not establish full-state healing or exclude other source families.
+
+<!-- /step214-fold -->
+
+<!-- step214-fold sha256:7e72b6129dbcefa306a38d68fb2965fc8e39c60d236b9bf92596a92fc343a5c7 step:199 -->
+
+### Step 199 handoff
+
+### Step199 Marathon15 Tier1 handoff
+
+Marathon15 considered20 ideas (13 scoped new) from five personas and built DW, SR and PC as fixed letter-action mechanisms on unchanged TC+BE(3) synthetic sources. The binding32-pair pilot selected no mechanism; final exploratory verdict NONE, with no readable Eye text, Eye input or recovery-gate credit.
+
+| Date / tier / ID | Hypothesis and expected observation | Test | Result | Limits |
+| --- | --- | --- | --- | --- |
+| 2026-10-29 / Tier1 / IM15-DW | Linked transposition chain: Keep the TC common shuffle and partition, but make each sixteen-swap letter transcript a walk: the next swap starts at the previous endpoint. This is still one fixed permutation per letter, so a shared passage transports one fixed label map. Connected support should leave longer quiet reader paths than sixteen independently placed swaps, increasing Lmax; lower effective displacement can raise S2 and b, while E8 may become earlier rather than later. The run tail is the sole targeted benefit; those adverse shifts remain visible. | 32paired originals/key-shuffles versus freshsame-source/base-keyTB3;screen128 onlyifpass | Pilot32 meanLmaxshift0.53125,Holm3p0.0819273,structure28/31/31/25/29/19;STOP | TC has independent transposition endpoints; no linked-endpoint sixteen-edge transcript found. Not the shared four-site core: no common small support and every letter has its own walk. |
+| 2026-10-29 / Tier1 / IM15-SR | Spatial ring switches: Replace the random common within-class permutation by one forward step on two quenched site rings, and use sixteen adjacent ring swaps per letter with rare cross-ring switches. Each accepted letter permutation is fixed, preserving copied-passage maps. Slowly transported spatial disturbance patches may create longer return runs and higher S2; retained class bias may raise b, while a patch moving past a reader may spread late returns and lower E8. Locality is a hypothesis, not a promise that support heals. | 32paired originals/key-shuffles versus freshsame-source/base-keyTB3;screen128 onlyifpass | Pilot32 meanLmaxshift0.625,Holm3p0.0267559,structure27/29/28/24/28/23;STOP | IM12-W1 uses per-letter rotations on two rings, and AT uses one adjacent matching. This combines a common one-step rotation with an ordered sixteen-swap local circuit; no identical tested prior found. |
+| 2026-10-29 / Tier1 / IM15-PC | Six porous chambers: Split the forty-one and forty-two site regions into three chambers each; common within-chamber mixing and one portal cycle connect all six, while each letter has sixteen mostly within-chamber swaps. The actions remain fixed and noncommuting, so copied passages retain a fixed label map. Metastable chamber occupancy can make return runs longer, raise S2 and b, and spread late returns enough to lower E8. More than two effective classes may overshoot flatness, so all card scalars must be reported. | 32paired originals/key-shuffles versus freshsame-source/base-keyTB3;screen128 onlyifpass | Pilot32 meanLmaxshift-0.28125,Holm3p0.891719,structure27/30/29/28/27/24;STOP | TC has two regions; B4 has one cross-region receptor with dense whole-region mixing. Here there are six mesoscopic random chambers and one six-way common portal cycle, with no four-site fixed core or selected action bank. |
+| 2026-10-29 / Tier1 / IM15-BR | Balanced cut bridges: Give every letter a fixed pair of equal-length block cuts whose signed displacements sum to zero, plus TC transport. Fixed actions keep passage maps; balanced local motion could lower b and extend quiet run intervals, with S2 likely higher and E8 uncertain. This differs from erasing a previous action: no history or inverse lease is consulted. | NOT RUN | UNCLEAR / UNTESTED;0packets,0negativecoverage | Old BR rotates a run and BX swaps blocks; the paired zero-net-displacement constraint is a new key prior, but broad block-permutation extension. |
+| 2026-10-29 / Tier1 / IM15-GI | Grammatical inverse pairs: Pair selected plaintext categories at key time and constrain their actions to be mutual inverses, retaining fixed letter readers and legal no-double rejection. A shared passage still has a fixed action. Natural alternating endings might cancel local disturbance, extending runs and moving E8 later; low mixing risks larger b and S2. This depends on category priors and must not infer categories from Eye text. | NOT RUN | UNCLEAR / UNTESTED;0packets,0negativecoverage | IM10-RC recycles an inverse based on previous input. This is a static inverse-paired alphabet action prior, not an online cancellation rule. |
+| 2026-10-29 / Tier1 / IM15-WP | Self-avoiding transcript: A letter uses a fixed sixteen-edge self-avoiding site walk. Copied passages retain exact maps because the walk is key-time only. Support becomes a simple seventeen-site cycle; quiet reader paths may lengthen runs, likely raising S2 and b and making E8 earlier. This is not selected because it is close to DW and would spend the menu on a correlated support-size variant. | NOT RUN | UNCLEAR / UNTESTED;0packets,0negativecoverage | Extension of new DW; no independent novelty credit beyond the changed walk conditioning. |
+| 2026-10-29 / Tier1 / IM15-LP | Lollipop support graph: Each fixed letter action walks a short cycle then a long stem in site space. A copied passage has a fixed map. A trapped stem may increase long quiet runs and S2, preserve high b, and broaden E8, but common shuffles can erase the intended geometry. This needs a graph-preserving common action rather than merely drawing graph-shaped swaps. | NOT RUN | UNCLEAR / UNTESTED;0packets,0negativecoverage | No lollipop graph site-action prior found; graph mixing and sparse transpositions are older families. |
+| 2026-10-29 / Tier1 / IM15-TT | Tension threshold: A running decoded charge releases queued swaps at a threshold. Shared passages have fixed actions only when the hidden charge matches, so structure is at risk. Bursty release could lower E8, extend long returns, and raise b and S2 between bursts. Saturating work and charge queues overlap ER3/CB/PD; do not execute an exact alias. | NOT RUN | UNCLEAR / UNTESTED;0packets,0negativecoverage | Existing ER3, CB and queued-release mechanisms cover the central idea; rejected conceptual overlap. |
+| 2026-10-29 / Tier1 / IM15-EC | Edge-colour circuit: A letter is a fixed ordered product of two of five perfect matchings on a quenched cubic-plus graph. Passage maps survive without a clock or history switch. Large structured support could reduce S2 and E8, while graph bottlenecks lengthen runs and preserve b; the direction depends on the graph and no parameter is selected here. | NOT RUN | UNCLEAR / UNTESTED;0packets,0negativecoverage | O1 butterfly has layered xor topology; a sparse edge-coloured nonbinary graph is a different fixed circuit prior. |
+| 2026-10-29 / Tier1 / IM15-DU | Duplicated defect rails: Apply the same fixed local letter permutation to two equal site rails plus a separate odd spare cycle. Fixed letters preserve copied maps. Correlated rails can create quiet paths and long runs, increasing S2; one spare transfer could keep b near baseline and delay E8. Prime eighty-three forces an explicit spare convention, so the idea is less cheap. | NOT RUN | UNCLEAR / UNTESTED;0packets,0negativecoverage | TI has separate time-interleaved decks; this is one deck with diagonal paired site actions, not multiple reader banks. |
+| 2026-10-29 / Tier1 / IM15-BC | Bit-reversed crossing: A common bit-reversal and keyed local switches route eighty-three punctured sites. Fixed actions preserve passage maps; fast dispersion should lower S2 and E8, leave b dependent on class leakage, and probably shorten runs. Butterfly O1 and punctured shear O2 already capture this direction; no test is justified by another wiring order. | NOT RUN | UNCLEAR / UNTESTED;0packets,0negativecoverage | Extension/near repeat of O1/O2; untested, no new negative coverage. |
+| 2026-10-29 / Tier1 / IM15-PR | Periodic repair raster: Restore a few sites to common-clock labels every eight ticks. A passage sees phase-dependent rather than fixed letter actions, endangering maps. Repair can lengthen runs and lower E8, but likely increases b and S2. PR/SR and WH8 already cover this pattern; reject without execution. | NOT RUN | UNCLEAR / UNTESTED;0packets,0negativecoverage | Existing partial servo reset/WH8 overlap; explicitly not selected. |
+| 2026-10-29 / Tier1 / IM15-ES | Unequal seasonal corridors: Fixed letter actions use a common portal permutation connecting chambers of sizes seven, eleven, twenty-three, and forty-two. The chamber sizes are key-independent and actions stay fixed, keeping passage maps. Unequal escape times may broaden E8 and lengthen runs; small chambers may raise b and S2. This is a multiscale transport prior, not a changing source schedule. | NOT RUN | UNCLEAR / UNTESTED;0packets,0negativecoverage | New unequal mesoscopic partition prior, conservative extension of PC and TC, not a separate broad cipher family. |
+| 2026-10-29 / Tier1 / IM15-VR | Voter replacement: A decoded class overwrites one state cell and a majority selects readers. The operation is not a fixed full-deck action, so copied maps need not survive. Forgetting may lower E8 and extend runs but also increases S2 and b. CR/MR/nilpotent reader histories overlap strongly; do not build. | NOT RUN | UNCLEAR / UNTESTED;0packets,0negativecoverage | Existing replacement and majority families, no fresh mechanism credit. |
+| 2026-10-29 / Tier1 / IM15-MP | Migration parity gates: Constrain every fixed letter permutation to cross each chamber boundary an even number of times. Copied maps remain exact. Correlated crossings may leave long quiet reader paths and raise runs and S2; b may rise and E8 may remain early. No claim that even crossing implies reconvergence is made. | NOT RUN | UNCLEAR / UNTESTED;0packets,0negativecoverage | TC Bernoulli cross swaps lack per-boundary parity coupling; no exact prior found. |
+| 2026-10-29 / Tier1 / IM15-RF | Literal refrain source: Copy one source fragment into periodic tail positions. Fixed cipher actions still apply, but replacing planted copied passages can destroy their source isomorphs. It might increase S2 and runs, b is uncertain, and E8 can move either way. The fixed refrain screen already exists and is explicitly excluded here. | NOT RUN | UNCLEAR / UNTESTED;0packets,0negativecoverage | Exact conceptual repeat of step186 refrain; rejected without execution. |
+| 2026-10-29 / Tier1 / IM15-CO | Consonant orbit agreement: Constrain category actions to share a quotient permutation while retaining distinct noncommuting within-fibre actions. Fixed letters retain passage maps. A repeated category refrain can align quotient paths and lengthen runs without literal source edits, possibly reducing E8; reduced diversity may raise b and S2. No category inference from ciphertext is allowed. | NOT RUN | UNCLEAR / UNTESTED;0packets,0negativecoverage | Unlike 107 banks, every letter has a distinct full action and no selected update bank. Quotient equality need not imply output equality; untested. |
+| 2026-10-29 / Tier1 / IM15-HY | Hyphen alternation latch: Alternate two read frames at decoded punctuation. Copied passages retain a fixed map only for matching latch state. Latch alignment may extend runs and lower E8, while b and S2 can rise. Previous-category/frame families already cover the mechanism; semantic naming alone is not novelty. | NOT RUN | UNCLEAR / UNTESTED;0packets,0negativecoverage | Extension of previous-letter and periodic frame banks; untested. |
+| 2026-10-29 / Tier1 / IM15-RT | Reciprocal transcript ordering: For each letter, choose a fixed multiset of sixteen swaps and order it so consecutive edges alternately touch and avoid the previous edge. Fixed action composition preserves passage maps. Alternating support growth may prolong quiet runs, raise S2, retain b and spread E8. Unlike an involution, the whole ordered product need not square to identity. | NOT RUN | UNCLEAR / UNTESTED;0packets,0negativecoverage | New ordering prior; random transposition, single matching and block-swap menus lack alternating edge-intersection constraints. |
+| 2026-10-29 / Tier1 / IM15-QA | Quenched action audit: Choose a key only when its supplied plaintext produces one long run. Fixed actions would preserve maps, but score conditioning would manufacture the desired Lmax, S2 and E8 and distort b. This is a selection-bias diagnostic, not an admissible source/key law for the pilot; reject without draws. | NOT RUN | UNCLEAR / UNTESTED;0packets,0negativecoverage | Rejected score-conditioned proposal, not experimental coverage or novelty credit. |
+
+Validation PASS: 256 fresh packets/262912 characters; 8 independent physical/scalar checks, 512 run checks, 8 full seed replays; zero doubles. Report: [MARATHON15_20261029.md](MARATHON15_20261029.md); compact receipts: results/marathon15_20261029/.
+
+NEXT: Test source-memory killed-support run predictions for the exact TB3 law on saved synthetic keys before proposing another mechanism.
+
+<!-- /step214-fold -->
+
+<!-- step214-fold sha256:b4c4c78b8ccae43fd956c5d7cdee7cf0231af48ce10a269ddde8c716e81d4736 step:200 -->
+
+### Step 200 handoff
+
+### Step200 — joint tail depth, lane4
+
+The frozen eight-scalar rank-Mahalanobis depth detects Q4 differences and a large planted joint shift, but fails its required TB3/O3 power check, so the study stops before evaluating the Eye. The121/141/166 target p values, driving Eye scalar combination and knob direction remain undetermined; no readable text appeared or was sought.
+
+| Tier | Hypothesis / expected observation | Test | Result | Numerical receipt |
+|---|---|---|---|---|
+|1|An eight-scalar rank depth distinguishes TB3 from O3 before any Eye interpretation.|64 random saved queries per family, both orientations, fully recomputed LOO references; frozen median p≤.05 and≥32/64 rejection requirement.|UNCLEAR — power failure; mandatory STOP, no Eye joint-tail claim.|TB3→O3 1/64 at p≤.05, median.355422; O3→TB3 9/64, median.322266; complete n255/248.|
+|1|The same frozen depth distinguishes TB3 from Q4.|Same64-query test, references TB3 n255/Q4 n128.|NOTHING about the cipher — synthetic contrast PASS.|TB3→Q4 60/64, median p.00775194; reverse0/64, median.125.|
+|1|The depth detects a substantial planted dependence violation.|Shift64 saved TB3 rank vectors by6SD along the smallest covariance eigenvector, clip and map back to observed marginal quantiles.|NOTHING about the cipher — positive control PASS.|64/64 p≤.05; median.0078125; direction mainly+b/−C6, not an Eye finding or encoder knob.|
+|1|A failed power pilot must not support target compatibility or misfit.|Frozen gate audit and independent calculation replay.|UNCLEAR —121/141/166 p values NOT COMPUTED; no decomposition/direction/pilot.|48 independent packet vectors agree to2.274e−13;48 depth checks to1.277e−15.|
+
+Report: [TC_JOINT_TAIL_DEPTH_20261029.md](TC_JOINT_TAIL_DEPTH_20261029.md).
+Receipts: [PILOT](../results/tc_joint_tail_depth_20261029/PILOT.json),
+[VALIDATION](../results/tc_joint_tail_depth_20261029/VALIDATION.json),
+[PROTOCOL](../results/tc_joint_tail_depth_20261029/PROTOCOL.md).
+No shared ledger/map/AGENTS/README edit, no raw Eye access, no new recovery credit.
+
+NEXT: Pre-register a directional rank-copula test and validate TB3/O3 power on saved synthetic packets before evaluating any published Eye scalars.
+
+<!-- /step214-fold -->
+
+<!-- step214-fold sha256:abc7c49e671a5810fb3ed616311ad2f562d4232b3ec95b409603a0e838af7aed step:201 -->
+
+### Step 201 handoff
+
+The independent audit remains incomplete: a 38-packet lag pilot agreed with available producer fields, but the detector, physical decoder, full verification fixtures and 3,200-packet census were not completed. A pinned fold check found all 40 rows and 11 markers, while cumulative history and complete prose preservation remain unverified.
+
+| Tier1 ID | Idea and falsifiable prediction | Finite test and numerical result | Reading and limits | Evidence |
+|---|---|---|---|---|
+|step201-census|Independent census can reproduce every saved card field|1,364 tiny bijection fixtures; 38 fixed pilot packets across 19 cohorts agree on available lag fields|INCOMPLETE; full detector, physical decode, fixtures and census not run; no v5 or onset totals verified|[Report](CANONICAL_CENSUS_FOLD_REDTEAM_20261029.md)|
+|step201-fold|The pinned fold preserves all handoff rows and is idempotent|11 input hashes and markers, 40/40 rows found; prior IDEAS retained; marker replay no-op|INCOMPLETE; full prose/map and cumulative 62/170 remain unverified; historical 173 access deviation persists|[Report](CANONICAL_CENSUS_FOLD_REDTEAM_20261029.md)|
+
+<!-- /step214-fold -->
+
+<!-- step214-fold sha256:1e93be4ff7c30d3c7c82095a21ba236bf5fd033a721a264917d9207d1a0d9dd6 step:203 -->
+
+### Step 203 handoff
+
+| 203 | TC reader/action path decomposition | Tier 1 | 512 saved synthetic TB3 packets; 1,179,648 positions; pooled left R2 −311,578, H2 −705,642, I +281,982; right R2 −312,223, H2 −707,539, I +282,563. 16-packet physical checks pass and prior 16,989/36,864 discrepancy reproduces. | Descriptive reference-dependent contrasts only; no Eye run, return law, key inference, readable text or recovery-gate credit. | notes/TC_READER_ACTION_DECOMPOSITION_20261029.md |
+
+Across the saved synthetic paths, accumulated actions accounted for more of the pooled signed change than current-reader differences, although the earliest lag bin favored the reader contrast. Reversing the reference barely changed the pooled ranking, and interaction and cancellation make these controlled comparisons unsuitable as a natural-source or Eye probability.
+
+<!-- /step214-fold -->
+
+<!-- step214-fold sha256:f44177b5737c425a2c0223b56b73176a566187d28c0a432b4d6c645a0854a612 step:204 -->
+
+### Step 204 handoff
+
+### Step 204 — Tier 1 rows
+
+| Direction | Result | Status |
+|---|---|---|
+| TS4 H4 equal-plaintext map conflicts with complete copy provenance | Fixed fresh 128 synthetic packets: 92 opportunity/conflict packets, 78 direct-event packets; 45 both-equal window pairs in 17 packets, of which 37 pairs in 15 packets share ancestry at every aligned position. All 461 event pairs overlap; 2,393/2,402 equal-event position observations share a recorded source occurrence. | Descriptive synthetic persistence; no Eye run, SIGNAL, family rejection or recovery credit. |
+
+The frozen TS4 source produced equal-plaintext conflicting maps in 17 of 128 synthetic packets, and most of those window pairs traced every character to shared copying. Overlapping maximal windows force agreeing arrows and can conflict at their fringes, so these counts do not imply independent mechanisms or reveal an Eye plaintext.
+
+<!-- /step214-fold -->
+
+<!-- step214-fold sha256:1e4b16b9ff968938bd5a2b787af4d2f1b49d3ab3d8a87c7a7a2e2d203a14433e step:205 -->
+
+### Step 205 handoff
+
+| TS frame H screen with capability-valid pilot | 32 paired synthetic groups, H2/3/6 versus H4; |mean S2 shift| >=3 and fixed 9,999 sign flips, Holm3 p<.01, six structure floors and mechanics | **UNCLEAR; PILOT STOP**: H2 +6.28125, raw p=.0039/Holm=.0117; H3 +.9375, Holm=.5946; H6 -2.28125, Holm=.535. None advanced; main and bootstrap NOT_RUN. [Report](TS_FRAME_CAPABILITY_VALID_SCREEN_20261029.md) |
+
+The revised pilot had 98.78% simulated sensitivity to the declared mean-5 alternative with perfect structure, while the declared symmetric null has a 0.05351% exact advancement upper bound. None of the three fresh H arms met the full pilot rule, so no main cohort was generated and the result does not exclude the family or authorize Eye fitting.
+
+<!-- /step214-fold -->
+
+<!-- step214-fold sha256:d414823cd8f08fcc93aa796d310d8f5ffb13cfc1545b08fd80d39f934cc768b5 step:206 -->
+
+### Step 206 handoff
+
+### Step206 lane4 handoff — joint tail placement v2
+
+The pooled121/141/166 TB3 reference has766 complete packets and arithmetic floor
+1/767=.001304, but the directional orthant capability pilot fails because272/383
+LOO depths are zero, raising the actual pilot minimum p to.7109375. Own-reference,
+moderate-shift and Q4→TB3 detection rates are0/64 each, both O3 orientations are0/64,
+and the required stop leaves the Eye, secondaries, coordinate drivers and knob
+direction uncomputed; no readable text appeared.
+
+| Date / tier / ID | Hypothesis | Test / expected observation | Result and numerical line | Scope / receipt |
+|---|---|---|---|---|
+|2026-10-29 / Tier1 / TCJT2-reference|The three TB3 cohorts share one configuration and permit a single sub.01 reference floor.|Authenticate172 manifest/producer protocols; complete-case pooling.|NOTHING / method check PASS:768 saved,766 complete; arithmetic minimum1/767=.001303781; same TC-m16-L3+BE(3).|141 independent exchangeable implementation;768 unique key/text hashes; no new draws.|
+|2026-10-29 / Tier1 / TCJT2-capability|A self-calibrated own-orthant depth detects moderate tail shifts and a saved failing cohort against TB3.|383 pilot-reference rows disjoint from64 queries; fixed2 marginal rank-SD(+b,-S2,+C6,-E8); Q4 original preselected by name.|NOTHING / STOP: (a)0/64 PASS,(b)0/64 FAIL,(c)Q4→TB3 0/64 FAIL;272/383 LOO T=0 implies global p floor273/384=.7109375.|Arithmetic floor is insufficient; primary eight-way dominance too sparse. No target result or exclusion.|
+|2026-10-29 / Tier1 / TCJT2-O3|The new directional statistic separates O3/TB3 in either orientation.|64 saved held-out queries each;383 TB3/124 O3 reference rows.|UNCLEAR / inseparable:O3→TB3 0/64,TB3→O3 0/64;O3 own0/64.|Test speaks to both equally; no distributional-equivalence claim.|
+|2026-10-29 / Tier1 / TCJT2-audit|An independently written exact-rank scorer and all finalizer branches agree.|Bisect/integer-rank/Fraction scorer;507 LOO counts,384 query p values;four branch fixtures.|NOTHING / numerical PASS:all counts and p values exact;boundary/tie/infinity checks pass.|Routing fixtures with injected numerators explicitly labelled;Eye p NOT_COMPUTED.|
+
+Report: [TC_JOINT_TAIL_DEPTH_V2_20261029.md](TC_JOINT_TAIL_DEPTH_V2_20261029.md).
+Receipts: [CAPABILITY](../results/tc_joint_tail_depth_v2_20261029/CAPABILITY.json),
+[independent](../results/tc_joint_tail_depth_v2_20261029/INDEPENDENT.json),
+[reference](../results/tc_joint_tail_depth_v2_20261029/REFERENCE.json).
+No shared ledger/map/README/AGENTS edit or map build; no cipher SIGNAL/Tier2,
+readable text, raw Eye access, key/source/cipher draw, recovery credit or gate change.
+
+NEXT: Pre-register and power-test a continuous directional rank score on disjoint
+saved TB3/Q4 packets, including its actual tied-score floor, before any Eye access.
+
+<!-- /step214-fold -->
+
 On October 29, 2026, we proved when copied artificial text keeps the same pattern of repeated output symbols.
 Checks on nine saved mechanisms matched all nine structure predictions and 8,166 passage lengths exactly.
 TS4 needed four shared letters to settle, while the simpler random-bank calculation explained four short-survival mechanisms.

@@ -1,0 +1,172 @@
+{
+  "status": "PASS",
+  "saved_packets": 8,
+  "saved_full256_lag_recounts": 256,
+  "historical_TB3_onsets": 19,
+  "authenticated": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/tc_late_onset_20261029/generated/confirm_packets.jsonl",
+      "bytes": 18910235,
+      "sha256": "5b09b19d5a186161110146529c8820e58c90ce779bd105424292aacb67ac74a3"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/tc_late_onset_20261029/generated/confirm_scores.jsonl",
+      "bytes": 674190,
+      "sha256": "8613b50eaf622423e8b4d486bb46cb828900812f21557cde12a2e62e7d6673c5"
+    }
+  ],
+  "saved_source_mechanism_packets": 16,
+  "all_independent_PRF_physical_decodes": true,
+  "all_independent_scalars": true,
+  "block_witnesses": [
+    {
+      "spans": 85,
+      "post_synchronization_characters": 1197,
+      "burn_in": 3
+    },
+    {
+      "spans": 85,
+      "post_synchronization_characters": 1197,
+      "burn_in": 3
+    },
+    {
+      "spans": 85,
+      "post_synchronization_characters": 1282,
+      "burn_in": 2
+    },
+    {
+      "spans": 85,
+      "post_synchronization_characters": 1282,
+      "burn_in": 2
+    },
+    {
+      "spans": 85,
+      "post_synchronization_characters": 1197,
+      "burn_in": 3
+    },
+    {
+      "spans": 85,
+      "post_synchronization_characters": 1197,
+      "burn_in": 3
+    },
+    {
+      "spans": 85,
+      "post_synchronization_characters": 1452,
+      "burn_in": 0
+    },
+    {
+      "spans": 85,
+      "post_synchronization_characters": 1452,
+      "burn_in": 0
+    },
+    {
+      "spans": 84,
+      "post_synchronization_characters": 1207,
+      "burn_in": 3
+    },
+    {
+      "spans": 84,
+      "post_synchronization_characters": 1207,
+      "burn_in": 3
+    },
+    {
+      "spans": 84,
+      "post_synchronization_characters": 1291,
+      "burn_in": 2
+    },
+    {
+      "spans": 84,
+      "post_synchronization_characters": 1291,
+      "burn_in": 2
+    },
+    {
+      "spans": 84,
+      "post_synchronization_characters": 1207,
+      "burn_in": 3
+    },
+    {
+      "spans": 84,
+      "post_synchronization_characters": 1207,
+      "burn_in": 3
+    },
+    {
+      "spans": 84,
+      "post_synchronization_characters": 1459,
+      "burn_in": 0
+    },
+    {
+      "spans": 84,
+      "post_synchronization_characters": 1459,
+      "burn_in": 0
+    }
+  ],
+  "fixtures": {
+    "lag_boundaries": 9,
+    "exact_paired_sign_and_Holm": true,
+    "missing_infinity": true,
+    "onset_C6_boundaries": true
+  },
+  "tiny": {
+    "status": "PASS",
+    "models": {
+      "AC3": {
+        "n": 5,
+        "alphabet": 2,
+        "H": 3,
+        "all_permutation_states": 120,
+        "all_output_symmetries": 120,
+        "all_contexts": 8,
+        "legal_context_edges": 16,
+        "exhaustive_commuting_squares": 230400,
+        "all_context_pair_common_words": 2048,
+        "all_binary_eight_tick_roundtrips": 256,
+        "tables": 30,
+        "charts": 15,
+        "attempts": 50,
+        "max_attempts": 7
+      },
+      "DP2": {
+        "n": 5,
+        "alphabet": 2,
+        "H": 2,
+        "all_permutation_states": 120,
+        "all_output_symmetries": 120,
+        "all_contexts": 4,
+        "legal_context_edges": 8,
+        "exhaustive_commuting_squares": 115200,
+        "all_context_pair_common_words": 256,
+        "all_binary_eight_tick_roundtrips": 256,
+        "tables": 14,
+        "charts": 0,
+        "attempts": 63,
+        "max_attempts": 13
+      },
+      "DC3": {
+        "n": 5,
+        "alphabet": 2,
+        "H": 3,
+        "all_permutation_states": 120,
+        "all_output_symmetries": 120,
+        "all_contexts": 8,
+        "legal_context_edges": 16,
+        "exhaustive_commuting_squares": 230400,
+        "all_context_pair_common_words": 2048,
+        "all_binary_eight_tick_roundtrips": 256,
+        "tables": 30,
+        "charts": 15,
+        "attempts": 53,
+        "max_attempts": 6
+      }
+    }
+  },
+  "hand": {
+    "status": "PASS",
+    "independent_PRF_tables_and_all_states": true,
+    "models": [
+      "AC3",
+      "DP2",
+      "DC3"
+    ],
+    "ticks_each": 48
+  }
+}
