@@ -1,0 +1,46 @@
+{
+  "checkpoint": {
+    "awake_seconds": 106.70950637501664,
+    "remaining_seconds": 14293.290493624983,
+    "stage": "stage1_before",
+    "utc": "2026-10-29T21:17:41.709852+00:00"
+  },
+  "classifier": "DISCOVERY if planted class absent from pooled catalogue; otherwise NOISE if seed neighborhood sets disagree or pooled mass reverses original selection; INFORMATION only when all4 seed neighborhoods agree, chosen center is outside planted98% ball and pooled selected-minus-planted ball difference exceeds seed SD with bootstrap lower95%>0. Otherwise UNRESOLVED. Missing requested replicates cannot establish INFORMATION.",
+  "exact": "Exact source likelihood is available at allN. N7 exact prior coefficients/oracle available; finite sampled N9 catalogue alone does not make complete class posteriors exact. Report N9 posterior as estimated, never recipe-score proxy.",
+  "native_seconds": 120,
+  "pins": {
+    "common.py": "50b5c8b2e5b1bdae8ed30234ff3f18f4bd63a2185b4afc62b52d16b44c1336d6",
+    "experiment316.py": "a28e9bfa5a460036e566f5926a490a9c04dc4028ff0d292d38b2110c42ff32cb",
+    "search289.cpp": "89b2aa4cc33b6c3f9e23d369e025a2325130041a5fb456f4d2ab73a729f0d5d8",
+    "solver270.py": "20edd6f51bf9e5827db6fab5e3a4b890b4b368f91c18c8279ee8112168d44ddb",
+    "solver289.py": "5e435b293a039ddb46944627166b4b7af02d8ad2e8eca59729310e519cf72c7b"
+  },
+  "requested_replicates": 4,
+  "resource_conflict": "72 N9 runs times120s =8640 native seconds >4500 stage seconds, before scoring/control. Preserve per-run budget; execute deterministic priority schedule until stage cap, report missing replications, never claim full requested experiment.",
+  "schedule": "Four seeds for each of the four289 misses, four seeds for N7 control197450000, one seed for each remaining packet. Additional replications only if4500s permits a whole210s case.",
+  "seed_formula": "316010000 + 10*index_in_tags + replicate; N7control316019000+replicate",
+  "stage_limit_seconds": 4500,
+  "stage_start_monotonic": 984427.539803208,
+  "tags": [
+    289100000,
+    289100001,
+    289100002,
+    289100003,
+    289100004,
+    289100005,
+    289100006,
+    289100007,
+    270400000,
+    270400001,
+    316100000,
+    316100001,
+    316100002,
+    316100003,
+    316100004,
+    316100005,
+    316100006,
+    316100007
+  ],
+  "uncertainty": "Draw-count-weighted raw class estimates. Exact exhaustive seed bootstrap for m<=4 (m^m ordered resamples), percentile95% intervals. Class/ball seed spread = sample SD of normalized estimates. Compare full radius9 neighborhood sets, not merely center strings.",
+  "whole_case_seconds": 210
+}
