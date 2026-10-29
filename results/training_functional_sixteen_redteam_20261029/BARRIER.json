@@ -1,0 +1,18 @@
+{
+  "status": "INCOMPLETE",
+  "n_max": 4,
+  "restriction": "single action/reader, identity shuffle, exactly two factors, unary training words of lengths 0..3; all legal transcripts and decks in that domain",
+  "classes": 120,
+  "deck_cases": 2448,
+  "members_replayed": 77688,
+  "product_graph_pairs": 7808,
+  "product_graph_domain": "N=2,3, two fixed readers, two arbitrary permutation actions, all right decks with left deck identity",
+  "malformed_parent_cases_rejected": 4,
+  "ordering": "Input regeneration happened before barrier; packet contents were not inspected before the barrier.",
+  "not_tested": [
+    "full requested multi-action N<=4 tuple domain",
+    "all requested branch and mutation rehearsals",
+    "late distinguishing word",
+    "separately implemented final verifier"
+  ]
+}
