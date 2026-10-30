@@ -12,6 +12,15 @@
   "input_preservation": "DELIVERY_INPUT_PRESERVATION.json PASS",
   "map_change_audit": "MAP_CHANGE_AUDIT.json PASS",
   "no_main_or_weight": true,
+  "post_rebase": {
+    "administrative_handoffs": 1,
+    "all_scientific_inputs_unchanged": true,
+    "map_build": "PASS231nodes",
+    "map_tests": "11PASS0FAIL",
+    "origin_base": "305a002d1c5e9fbf8b9e807ae6ae32d1f3ee231b",
+    "scientific_use_of_new_rows": false,
+    "status": "PASS"
+  },
   "research_map_build": {
     "nodes": 231,
     "routes": 7,
@@ -24,5 +33,5 @@
   },
   "scientific_verdict": "FAILED_CONTROL",
   "status": "PASS",
-  "whitespace_check": "PASS after owner-permitted catalogue EOF formatting-only repair3"
+  "whitespace_check": "Initial owned scientific files PASS after catalogue EOF repair3; post-rebase verbatim administrative handoff fold has one expected terminal blank separator in IDEAS.md. Separator retained; no row or scientific value changed. This advisory is not a required research/map/artifact gate."
 }
