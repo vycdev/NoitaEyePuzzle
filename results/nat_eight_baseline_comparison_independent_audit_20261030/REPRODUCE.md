@@ -13,3 +13,12 @@ PY
 ```
 
 Compare result.json with the SHA256 in GENERATED_MANIFEST.json. Running development.py requires an absent generated/development directory and is a simplified schema rehearsal with the limitations recorded in the report. Postseal.py needs the sealed result and step430's comparison receipts. Input and output hashes, sizes and frozen script hashes are in GENERATED_MANIFEST.json, FREEZE.json and the step430 manifest; no unpinned library or external download is required.
+
+The follow-up v2 full-schema rehearsal and replay have hard-coded fresh destinations. To repeat them, first move `generated/full_schema_rehearsal_v2` and `generated/supplementary_v2` to distinct backup names within this task's ignored generated directory, then run the following from the repository root with the same single-thread environment shown above:
+
+```sh
+/Users/vycdev/eyeloop/venv/bin/python results/nat_eight_baseline_comparison_independent_audit_20261030/full_schema_rehearsal_v2.py
+/Users/vycdev/eyeloop/venv/bin/python results/nat_eight_baseline_comparison_independent_audit_20261030/supplementary_replay_v2.py
+```
+
+The rehearsal regenerates its synthetic carriers and the replay reauthenticates the step430 carriers. The rehearsal receipt includes a clock, so its hash changes on rerun; make a new supplementary freeze with that receipt's updated hash before running the pinned replay. Compare result content apart from clocks and elapsed timings; the originally frozen v2 receipt and its recorded hashes remain the evidence of this run. The earlier supplementary v1 was retained as a flawed preliminary rehearsal, not credited as full-schema coverage.
