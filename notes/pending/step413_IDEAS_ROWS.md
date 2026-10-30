@@ -1,0 +1,3 @@
+| 413 | Tier 1 | Independent saved late-source pilot lag and closing-triangle recount | INCOMPLETE protocol; 64 records, 384/384 selected producer fields match | Reducers, physical/null invariants and empty rebuild pass; required sensitivity instruments did not traverse the actual final report before pilot, so no post-pilot repair or overall MATCH. |
+
+The saved synthetic pilot's independent return counts and realized triangle support agree with the producer on every selected field. The required end-to-end sensitivity instrument was not exercised before the pilot seal, so the recount is incomplete despite the matching measurements.
