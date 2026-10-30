@@ -1,0 +1,96 @@
+{
+  "alternative": {
+    "cohorts": 10000,
+    "wins": 9533,
+    "rate": 0.9533,
+    "interval95": [
+      0.9489805699809373,
+      0.9573528889925174
+    ]
+  },
+  "null": {
+    "cohorts": 10000,
+    "wins": 334,
+    "rate": 0.0334,
+    "interval95": [
+      0.029964814622755746,
+      0.03711029033374138
+    ]
+  },
+  "status": "PASS",
+  "alternative_exact_power": 0.9512228463372947,
+  "null_exact_size": 0.03350562073969767,
+  "cases": [
+    {
+      "counts": [
+        256,
+        0,
+        0,
+        0
+      ],
+      "valid": true,
+      "expected": "ADVANTAGE_UNRESOLVED"
+    },
+    {
+      "counts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "valid": true,
+      "expected": "ADVANTAGE_UNRESOLVED"
+    },
+    {
+      "counts": [
+        0,
+        0,
+        8,
+        0
+      ],
+      "valid": true,
+      "expected": "QT_CORNER_ADVANTAGE"
+    },
+    {
+      "counts": [
+        0,
+        8,
+        0,
+        0
+      ],
+      "valid": true,
+      "expected": "ADVANTAGE_UNRESOLVED"
+    },
+    {
+      "counts": [],
+      "valid": true,
+      "expected": "INVALID_INPUT"
+    },
+    {
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "valid": true,
+      "expected": "EMPTY_INPUT"
+    },
+    {
+      "counts": null,
+      "valid": true,
+      "expected": "MISSING_INPUT"
+    },
+    {
+      "counts": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "valid": false,
+      "expected": "FAILED_CONTROL"
+    }
+  ],
+  "note": "Each serialized cohort traverses the same JSON/Markdown producer and consumer as the verdict."
+}

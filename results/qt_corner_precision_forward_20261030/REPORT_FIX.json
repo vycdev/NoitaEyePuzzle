@@ -1,0 +1,15 @@
+{
+  "utc": "2026-10-30T09:41:33.136266+00:00",
+  "bug": "bootstrap and quota audit grouped by full book object including starting offset",
+  "fix": "use fixed book id within language; rerun pilot and main report and validation",
+  "primary_test_affected": false,
+  "prior_main_report": "generated/main/tables_before_book_strata_fix",
+  "prior_validation": "generated/validation/validation_before_book_strata_fix.json",
+  "status": "FIXED_RERUN",
+  "additional_fault_harness_fix": {
+    "description": "Original queue fault injected incorrect symbols while still shifting, rather than failing to shift. After the main run, corrected it to leave the queue unshifted and reran all physical and measurement controls; 5,940 toy cases detect it. This specific prespecified fault was therefore not correctly exercised before the pilot. The normal machine branch and all observed packets are unchanged.",
+    "prior_control": "generated/controls_before_fault_fix.json",
+    "prior_physical": "generated/physical_before_fault_fix.json",
+    "status": "FIXED_RERUN_POST_MAIN_PROTOCOL_DEVIATION"
+  }
+}

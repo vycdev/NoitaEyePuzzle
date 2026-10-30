@@ -1,0 +1,14 @@
+{
+  "utc": "2026-10-30T09:39:45.456615+00:00",
+  "status": "PASS",
+  "pilot_blocks": 16,
+  "full_physical_roundtrips": 32,
+  "independent_slow_recounts": 32,
+  "table_rebuild": "byte-identical",
+  "full_rule_power": 0.9512228463372947,
+  "pilot_elapsed_including_launch_and_idle_seconds": 22.28837,
+  "bootstrap_rebuild_seconds": 0.016390583012253046,
+  "forecast_seconds": 1955.5489911660245,
+  "formula": "2*(pilot elapsed*16 + pilot elapsed*.5 for eight-block independent replay + measured table bootstrap rebuild + 10 seconds) + 1200 second reserve",
+  "criterion": "instrument correctness and prespecified power/runtime only, not observed prevalence"
+}

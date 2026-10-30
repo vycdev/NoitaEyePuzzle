@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "toy_words": 6132,
+  "toy_characters": 43032,
+  "archive_packets": 32,
+  "archive_characters": 32864,
+  "fault_detections": {
+    "queue_not_shifted": 5940,
+    "persistent_guard": 1434
+  },
+  "archive_recount": 32,
+  "lag_boundaries": "PASS",
+  "structure_predicate_boundaries": "PASS",
+  "first_return_fault": "detected",
+  "lag_off_by_one_fault": "detected",
+  "packet_plant": {
+    "S2": [
+      8,
+      8
+    ],
+    "early_hits": [
+      8,
+      0
+    ],
+    "C": [
+      false,
+      false
+    ],
+    "spans": [
+      0,
+      0
+    ],
+    "pipeline": "canonical discovery, independent raw counts, graph, C, JSON/Markdown consumer"
+  }
+}
