@@ -1,0 +1,7 @@
+{
+ "prewritten": "2026-10-30T08:33:37Z before any synthetic groups",
+ "lag": ["no returns: S2=0 and E8=null", "events at 4,5,8,64 enter bins 1-4,5-8,5-8,33-64", "recurrent hits count at every matching lag while first-return count records only earliest"],
+ "triangle": ["support 24 fails threshold 25", "support 25 succeeds only with zero global conflict", "one conflict anywhere fails triangle even with support >=25"],
+ "closure": "certified >=69 passes; timeout or cap UNKNOWN fails",
+ "machine": "N7,N8,N9, binary words 0..8; inverse and pull state must agree at every tick; exact decode and bijective relabeling; guarded early equalities and post-flush guard exceptions may occur; unguarded isolated fork has no returns within d"
+}

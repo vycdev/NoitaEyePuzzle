@@ -1,0 +1,17 @@
+{
+  "start_utc": "2026-10-30T08:33:37Z",
+  "cap_seconds": 10800,
+  "delivery_reserve_seconds": 1200,
+  "cells": ["K0", "LF4_TC6", "QT_K0_2", "QT_TC6_2", "QT_TC6_3"],
+  "source": "582 TB3/A+BE3, pinned 65-file INPUTS closure, source/key generator only",
+  "tapes": "core eight pairs and prefix six; same deck, read sites, S and core per matched block",
+  "reader": "QT shift=sum(a+1) over nonblank queued symbols modulo alphabet size; K0 unshifted; LF4 reversed sum of last three symbols",
+  "commit": "emit before update; QT commits oldest symbol after emission, blank commits S; K0 and LF4 commit current symbol; queue blank on each body reset",
+  "guard": "replace prior output if in read bank with face at first site outside read set, without changing deck",
+  "pilot_base": 597000000,
+  "main_base": 597100000,
+  "fresh_directions": "each QT early occupancy 1-4 minus K0 <0; QT_K0_2 minus QT_TC6_2 occupancy 9-64 <0; 10000 whole-block bootstrap percentile intervals, seed 597400000",
+  "floors": "current: passages>=18, extras>=13, closures>=69, noncommuting>=119, triangle>=25 with no global conflict; historical joint adds max_offsets>=4; UNKNOWN closure fails",
+  "controls": "synthetic only; no protected-block nulls; instrument sensitivity >=0.80 with 1000 n=64 whole-packet resamples, alpha .05",
+  "reselection_or_verdict": false
+}

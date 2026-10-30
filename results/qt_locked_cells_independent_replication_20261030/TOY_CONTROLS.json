@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "toy_words": 6132,
+  "characters": 43032,
+  "sizes": [
+    7,
+    8,
+    9
+  ],
+  "delays": [
+    2,
+    3
+  ],
+  "guards": [
+    false,
+    true
+  ],
+  "checks": "every tick pull vs inverse, exact decode, relabel equivariance",
+  "lag_fixtures": "PASS",
+  "triangle_fixtures": "PASS",
+  "fork_counts": {
+    "unguarded_early_equal": 0,
+    "guarded_early_equal": 368,
+    "guarded_post_flush_failure": 640,
+    "post_flush_checks": 34560
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "purpose": "instrument sensitivity only, not family-origin or floor gate",
+  "packet": "nine bodies of historical lengths totaling 1027, labels in 0..82, no adjacent doubles, one paired fork shares initial symbol and all other first labels differ; eight equality events at lags 1..8 versus 17..24, all other post-fork pair symbols differ; independent uniform relabelings",
+  "statistic": "paired difference in count of equality events at lags 1..8",
+  "resampling": "1000 independently constructed samples of 64 matched packets, exact two-sided sign-flip test alpha .05; fresh whole packets are sampled, never individual positions",
+  "expected_effect": "8 events per packet; detection >=0.80",
+  "fixed_seed": 597000987
+}
