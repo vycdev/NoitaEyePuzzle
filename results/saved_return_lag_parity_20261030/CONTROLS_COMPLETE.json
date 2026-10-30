@@ -1,0 +1,39 @@
+{
+  "finite_fixtures": "PASS",
+  "full_allocation_2000_draw_rehearsal": {
+    "all_draws_correct": true,
+    "blocks": 4096,
+    "draws": 2000,
+    "effect": 0.20000000000000004,
+    "independent_cells_draws_markdown": true,
+    "roles": 3,
+    "seconds": 45.134047625004314,
+    "status": "PASS"
+  },
+  "repairs": [
+    "CONTROL_REPAIR.json",
+    "CONTROL_REPAIR_2.json",
+    "REPLAY_ADAPTER_REPAIR.json",
+    "REPLAY_ENV_REPAIR.json"
+  ],
+  "serialized_fault_controls": {
+    "faults_detected": {
+      "denominator_omission": true,
+      "event_instead_of_block_resampling": true,
+      "lag_shift": true,
+      "parity_reversal": true,
+      "pool_before_condition": true,
+      "role_swap": true,
+      "trial_swap": true,
+      "undefined_to_zero": true
+    },
+    "full_size_planted_primary": 0.20000000000000004,
+    "independent_json_markdown": true,
+    "language_book_confounded_selection": true,
+    "missing": [],
+    "reverse_storage": true,
+    "simpson_group_mean": 0.14999999999999997,
+    "simpson_pooled_D": -0.4636363636363636,
+    "status": "PASS"
+  }
+}

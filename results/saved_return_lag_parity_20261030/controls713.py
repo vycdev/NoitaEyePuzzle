@@ -48,5 +48,6 @@ b1=literal(*case(5,{1})); b2=literal(*case(5,{2}))
 assert [x+y for x,y in zip(a1[1],a2[1])]==[x+y for x,y in zip(b1[1],b2[1])]
 assert [x+y for x,y in zip(a1[3],a2[3])]!=[x+y for x,y in zip(b1[3],b2[3])]
 receipt={'equal_occupancy_different_hazards':{'population_a':[a1,a2],'population_b':[b1,b2]},'status':'PARTIAL','fixtures':{k:{'a':v[0],'b':v[1],'expected':{'fork':v[2][0],'hits':v[2][1],'opportunities':v[2][2],'first':v[2][3],'risk':v[2][4],'S2':sum(v[2][1][:32]),'E8':sum(v[2][1][:8])/sum(v[2][1][:32]) if sum(v[2][1][:32]) else None}} for k,v in fixtures.items()},'not_tested':['complete allocation and report consumers','faulty consumers','full-allocation planted effects','pilot physical/replay/render timing']}
-(P/'CONTROLS_PARTIAL.json').write_text(json.dumps(receipt,indent=2,sort_keys=True)+'\n')
-print('PASS 8 finite fixtures; controls incomplete; census not released')
+if __name__ == '__main__':
+ (P/'CONTROLS_PARTIAL.json').write_text(json.dumps(receipt,indent=2,sort_keys=True)+'\n')
+ print('PASS 8 finite fixtures; controls incomplete; census not released')
