@@ -1,0 +1,44 @@
+{
+  "exhaustive_graphs": 1098,
+  "fixtures": [
+    "singleton exclusion",
+    "merge",
+    "five floors",
+    "inclusive occupancy and lower S2",
+    "unknown/conflict",
+    "zero interval"
+  ],
+  "missing": [
+    "full boundary and wrong-denominator fixtures",
+    "paired transition, wrong-rounding, swapped-role, missing-row, duplicate-ID, extra-opening-edge mutants",
+    "full allocation paired-event rehearsal and independent report consumer"
+  ],
+  "status": "PARTIAL",
+  "thresholds": {
+    "70": [
+      255,
+      78,
+      177
+    ],
+    "80": [
+      291,
+      89,
+      202
+    ],
+    "90": [
+      327,
+      100,
+      227
+    ],
+    "95": [
+      345,
+      106,
+      240
+    ],
+    "100": [
+      363,
+      111,
+      252
+    ]
+  }
+}
