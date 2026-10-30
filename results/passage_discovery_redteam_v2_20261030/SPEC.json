@@ -1,0 +1,10 @@
+{
+  "freeze_utc": "2026-10-30T07:23:39Z",
+  "settings": {"minimum_lengths": [22,23,24,25,26], "prefix_cuts": ["independent", "pair"], "maximality": "maximal before quality", "literal_equality_max_fraction": "1/4", "minimum_repeat_excess": 3},
+  "independent_cut": "each body is cut by its maximum exact prefix with any earlier body",
+  "pair_cut": "both bodies are cut by their mutual exact prefix",
+  "floors": {"passages":18,"extras":13,"max_offsets":4,"closures":69,"noncommuting":119,"triangle_agreements":25},
+  "baseline_anchors": [[6,7,67,70,34],[7,8,33,32,33],[7,8,67,65,33],[1,2,28,33,28],[6,8,67,68,30]],
+  "fragility": "At 23 or 25 either cut, an Eye floor passed at 24 under the same cut fails, or K0 joint count changes by more than 25 percent relative to the same cut at 24.",
+  "offset_criterion": "At least 95 percent of K0 groups pass threshold 4 and the Eye maximum distinct signed offsets per pair equals 4."
+}
