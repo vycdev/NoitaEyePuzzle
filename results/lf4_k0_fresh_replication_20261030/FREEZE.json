@@ -1,0 +1,37 @@
+{
+  "allocation": "64 fresh groups per family, 32 EN and 32 FI; matching trial seeds and book residue quotas: 11,11,10,6,6,5,5,5,5. Alternating EN/FI; seeds selected sequentially at or above 570000000 with those quotas. Pilot is first eight per family and included in main.",
+  "cohorts": "consecutive disjoint balanced groups of 8, 16, or 32; nearest-rank percentiles of their medians; no resampling; pilot is part of main",
+  "controls": "two seed replays each; compare S2 E8 64 counts and six floor flags to saved scores; Eye projection hash and scalar values; 559 truth toys",
+  "direction": "LF4-TC6 if E8 <= threshold; otherwise K0",
+  "eye_placement": {
+    "E8": 0.227,
+    "S2": 66,
+    "delta": 0.04861111111111111,
+    "early": 0.027777777777777776,
+    "late": 0.0763888888888889
+  },
+  "families": [
+    "LF4-TC6",
+    "K0"
+  ],
+  "freeze_utc": "2026-10-30T07:18:37.530833+00:00",
+  "limit_seconds": 10800,
+  "pilot": "at least 7/8 per family at individual threshold; if too slow reduce to largest even feasible n >=32, same quota proportions and allocation; report pilot failure without modifying threshold",
+  "start_utc": "2026-10-30T07:17:40Z",
+  "statistics": [
+    "S2",
+    "E8",
+    "early",
+    "late",
+    "delta",
+    "64 lag counts",
+    "six 559 floors and leave-one-out"
+  ],
+  "thresholds": {
+    "16": 0.3169818754925138,
+    "32": 0.27586206896551724,
+    "8": 0.30351386202450037,
+    "individual": 0.27586206896551724
+  },
+  "verdict": "FLOORS_COLLAPSE if zero joint; else FRESH_SHIFTS if S2 or E8 outside 32-group band; else FRESH_CONFIRMS if S2, E8, late inside and joint >=4/64; otherwise INDETERMINATE. FAILED_CONTROL on regeneration failure."
+}

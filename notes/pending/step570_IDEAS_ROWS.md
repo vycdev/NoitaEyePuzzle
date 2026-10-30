@@ -1,0 +1,3 @@
+| 570 | Tier 1 | Fresh LF4-TC6 versus K0, matched book/language allocation and frozen 564 E8 thresholds | FRESH_SHIFTS: 64 fresh groups per family; Eye S2 outside LF4 32-group band, E8 inside; K0 excludes Eye E8; 12/64 versus 30/64 joint six-floor passes; triangle most binding. Individual E8 correct 41/64 versus 57/64; disjoint 32-group medians 2/2 per family. Two medians per family give unstable descriptive bands, not a population interval. | notes/LF4_K0_FRESH_REPLICATION_20261030.md |
+
+Fresh matched samples retained the E8 separation at disjoint cohort sizes, but the Eye's S2 and late occupancy fell outside the observed LF4 32-group range. The range contains only two cohort medians per family, so a larger independent sample is needed to assess its stability.
