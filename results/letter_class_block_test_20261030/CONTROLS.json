@@ -1,0 +1,103 @@
+{
+  "formatting_repairs": 0,
+  "logic_repairs": 1,
+  "receipts": {
+    "MI": {
+      "balanced_iid_transition_fixture": 0.0,
+      "cross_body_fault_caught": true,
+      "cross_body_fault_value": 0.2516291673878228,
+      "iid_known_partition": 0.0007592484008322372,
+      "within_body_expected": 1.0
+    },
+    "Q": {
+      "deterministic": true,
+      "independent_MI": true,
+      "known_partition_expected": 0.0007592484008322372,
+      "restricted": 0.0007592484008322379,
+      "unrestricted": 0.025188967568720935
+    },
+    "X": {
+      "actual": {
+        "cp_seconds": 0.0011970000000000001,
+        "exact": true,
+        "lower": 19,
+        "partition": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "seconds": 0.0021647500107064843,
+        "selected": [
+          0,
+          1
+        ],
+        "status": "OPTIMAL",
+        "upper": 19
+      },
+      "caught_faults": [
+        "wrong_block_size",
+        "mis_scored_bridge"
+      ],
+      "exhaustive_cases": 40,
+      "known_bridge_expected": 19
+    },
+    "finalizer": {
+      "all_branches": true,
+      "fixtures": [
+        {
+          "actual": "FAILED_CONTROL",
+          "expected": "FAILED_CONTROL",
+          "html": "4968c21e89225a731cfbb441504f76be5609826790eb73913d75491a365ca343",
+          "json": "ed0e9fee596ff16627f559d12f5fb7513ecd709da72c041706c56526f5ffee9e",
+          "markdown": "0512fbe4a5681e2d1b1f9b6160b88218d45b997303df5b9245244622666f4b40"
+        },
+        {
+          "actual": "LEMMA_FAILS",
+          "expected": "LEMMA_FAILS",
+          "html": "54eb3ff124f43ea5db89812ea66a3ff369dbbe65e059324f79fccec4932db4de",
+          "json": "932c1ddeb0fd225dcf0e93ee5d781d58d5bd55245214440535409b450daa9cb4",
+          "markdown": "03c55083836e87785bb521af7fb01976d734a25f5ee7b7367da95995e728e888"
+        },
+        {
+          "actual": "BLOCK_TEST_POWERED",
+          "expected": "BLOCK_TEST_POWERED",
+          "html": "6ee1a66ce37c86cc2a05ebf0b264e8088800ba931772c4a964502c939d53b7d2",
+          "json": "17cf1195427f150c6e765a56011ef59440bd490a208f4b61362b21ca2123f864",
+          "markdown": "5782583967411b9c85d15396d207dac36820d106bdfd9aaaf585f4f6eaf3a619"
+        },
+        {
+          "actual": "BLOCK_TEST_PARTIAL",
+          "expected": "BLOCK_TEST_PARTIAL",
+          "html": "5227bae1d631803c119287bf86493431c45f11631be1175c78b5975c86839ec8",
+          "json": "a38e16201a0c01e68e5a68fb2c25c96e12f735a399b6d47ec694617c843b742e",
+          "markdown": "81c50cbac163182b36d9ac388178bd462b2408b6ccfce4eaef13f79d08646688"
+        },
+        {
+          "actual": "STATISTIC_WEAK",
+          "expected": "STATISTIC_WEAK",
+          "html": "28a92f430208bda8b34ccee4ae96fb403123b077e7a00d6f252c053615ff2f61",
+          "json": "5f941a98bd8bbf2d60bb3b850a9b660fa9c141c4b5820b291752b2c3b5ceb4b6",
+          "markdown": "86968bf239edb375c4fd58e8533d985bced816b378c50d0fb76c256ea303ac34"
+        },
+        {
+          "actual": "STATISTIC_WEAK",
+          "expected": "STATISTIC_WEAK",
+          "html": "6b988b8d5f43afef13781b5a916c6be18754d311bbe03bfe048b9fbc2fee1c29",
+          "json": "ac8d66acd0a007e27ea34f337e4cf2bcf4fa64cac6777ff8c7b80e2df54965a1",
+          "markdown": "0df8f2edb376c97ead0ac43ad6470411cd171cdb5f467ce91127202ca0925ec6"
+        }
+      ],
+      "real_writer_and_renderer": true,
+      "row_order": [
+        "DP24",
+        "K0",
+        "R_6_3",
+        "DP24_NULL"
+      ]
+    }
+  },
+  "status": "PASS"
+}
