@@ -1,0 +1,103 @@
+{
+  "expected": "all ten original fixture tables exactly canonical-equal; long_count_z positive controls detect; within-only <=0; identity rises 0",
+  "fixture_count": 15,
+  "fixture_independent_audit": {
+    "cases": 15,
+    "expected": "all 135 shuffle-count exact numerators and denominators agree and probability >= 1/1000; protected prefix and histograms equal; all tails have no doubles; six witness bounds positive and met",
+    "failures": [],
+    "status": "PASS",
+    "tail_checks": 135
+  },
+  "fixture_results": {
+    "551_32": {
+      "detect": true,
+      "long_count_z": 146.0,
+      "long_count_z_rise": 146.0
+    },
+    "551_36": {
+      "detect": true,
+      "long_count_z": 146.0,
+      "long_count_z_rise": 146.0
+    },
+    "551_40": {
+      "detect": true,
+      "long_count_z": 146.0,
+      "long_count_z_rise": 146.0
+    },
+    "551_44": {
+      "detect": true,
+      "long_count_z": 146.0,
+      "long_count_z_rise": 146.0
+    },
+    "551_48": {
+      "detect": true,
+      "long_count_z": 146.0,
+      "long_count_z_rise": 146.0
+    },
+    "551_52": {
+      "detect": true,
+      "long_count_z": 146.0,
+      "long_count_z_rise": 146.0
+    },
+    "551_identity": {
+      "detect": false,
+      "long_count_z": 0.0,
+      "long_count_z_rise": 0.0
+    },
+    "cross16": {
+      "detect": false,
+      "long_count_z": 0.0,
+      "long_count_z_rise": 0.0
+    },
+    "cross24": {
+      "detect": false,
+      "long_count_z": 0.0,
+      "long_count_z_rise": 0.0
+    },
+    "cross32": {
+      "detect": true,
+      "long_count_z": 66.0,
+      "long_count_z_rise": 66.0
+    },
+    "cross40": {
+      "detect": true,
+      "long_count_z": 80.0,
+      "long_count_z_rise": 80.0
+    },
+    "cross48": {
+      "detect": true,
+      "long_count_z": 98.0,
+      "long_count_z_rise": 98.0
+    },
+    "cross_two_pairs": {
+      "detect": true,
+      "long_count_z": 132.0,
+      "long_count_z_rise": 132.0
+    },
+    "identity": {
+      "detect": false,
+      "long_count_z": 0.0,
+      "long_count_z_rise": 0.0
+    },
+    "within_only": {
+      "detect": false,
+      "long_count_z": 0.0,
+      "long_count_z_rise": 0.0
+    }
+  },
+  "harness_fixes": [
+    "Paused early development generation to restrict confirmation score output and record stage transition; pilot retained, development rerun.",
+    "Invalid fallback selected an ineligible statistic; stopped before confirmation scoring and reran development after fixing selection.",
+    "Packet verifier had a parse-time missing parenthesis; fixed before execution and reran once."
+  ],
+  "max_shuffle_proposals": 252,
+  "original_table_mismatches": [],
+  "packet_independent_audit": {
+    "expected": "all packets: exact independently decoded plaintext; 1027 symbols; no adjacent ciphertext doubles; same source and key by trial; copy spans valid and disjoint; protected openings unchanged; exact dose union",
+    "fail": [],
+    "group_count": 40,
+    "packet_count": 160,
+    "status": "PASS"
+  },
+  "status": "PASS"
+}

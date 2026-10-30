@@ -1,0 +1,93 @@
+{
+  "detector": "Scan cross-body and same-body positive-offset alignments on fixed post domain. Maximal forward bijective windows, emit only changes of right endpoint; L>=24,strength=L-distinct>=3,literal_equalities*4<=L. Same-body overlap legal. Coverage union in867 post positions.",
+  "doses": [
+    0,
+    5,
+    10,
+    20
+  ],
+  "expected_controls": {
+    "long_count_z": "detect cross32, cross40, cross48, cross_two_pairs; within-only <=0; identity rises exactly 0",
+    "original_ten": "exactly reproduce 561 raw rises, positive z and detections",
+    "packet": "1027 characters; protected openings unchanged; no adjacent ciphertext doubles; exact re-encryption",
+    "rebuild": "canonical JSON identical after round trip"
+  },
+  "frozen_utc": "2026-10-30T07:24:31.537348+00:00",
+  "hard_awake_minutes": 180,
+  "menu": [
+    {
+      "definition": "Post union of cross-body maximal bijection windows L>=24, strength>=3, literal equalities<=L/4, L*strength>=97",
+      "name": "legacy97"
+    },
+    {
+      "definition": "Same union with L*strength>=300",
+      "name": "coverage300"
+    },
+    {
+      "definition": "Same union with L>=32 and L*strength>=97",
+      "name": "coverage32"
+    },
+    {
+      "definition": "Maximum L*strength of accepted L>=24 windows, or0; NEW maximum evidence",
+      "name": "top1"
+    },
+    {
+      "definition": "Sum eight largest L*strength, missing entries zero; NEW sparse evidence aggregation",
+      "name": "top8"
+    },
+    {
+      "definition": "(top8-mean(top8 of16 own protected shuffles))/max(1,sample SD of same); NEW within-packet normalization",
+      "name": "top8_z"
+    },
+    {
+      "definition": "top8 cross-body minus top8 same-body times ratio of eligible cross/same aligned position pairs; NEW opportunity-matched contrast",
+      "name": "cross_same"
+    },
+    {
+      "definition": "Post union coverage L>=40 divided by max(1,coverage L>=24); NEW inherited-baseline ratio",
+      "name": "long_fraction"
+    },
+    {
+      "definition": "Post union coverage L>=40 minus half post union coverage24<=L<32; NEW spectral contrast",
+      "name": "long_short"
+    },
+    {
+      "definition": "Z-score of cross_same against16 own protected shuffles, denominator max(1,sample SD); NEW conditional contrast",
+      "name": "top8_z_contrast"
+    },
+    {
+      "definition": "z-score against 16 own protected-tail shuffles with sample SD floor 1 of union post-domain positions covered by accepted cross-body windows length >=32",
+      "name": "long_count_z"
+    }
+  ],
+  "pilot_formula": "mean_y (k^8+8*k^7*(8-k))/8^8; k counts baseline scores strictly below y",
+  "plant": {
+    "construction": "Copy existing earlier same-packet plaintext span into a later different body. Both endpoints wholly post, nonoverlapping across all events; source lexicographically earlier(body,at). Uniform feasible source then uniform later target. Count both endpoints. Requested copy construction differs from532 external-book double insertion but retains length law.",
+    "endpoints": {
+      "0": 0,
+      "10": 104,
+      "20": 206,
+      "30": 308,
+      "5": 52
+    },
+    "length_law": "Same532 uniform feasible24..40 partition of half endpoint target: remainder zero or>=24 excluding41..47. Exact489 RNG tags plant/trial/level.",
+    "retry": "No packet replacement. Packing cap10000/motif -> FAILED_CONTROL. Source/key shared across arms."
+  },
+  "power_formula": "mean_y (k^32+32*k^31*(32-k))/32^32; k counts baseline scores strictly below y",
+  "proposal_cap": 10000,
+  "selection": "minimum dose with development power >=0.8, then lower leave-one-out baseline false exceedance, then menu order",
+  "shuffle_count": 16,
+  "stage_caps_minutes": [
+    40,
+    50,
+    70
+  ],
+  "synthetic_only": true,
+  "threads": 1,
+  "verdicts": {
+    "FAILED_CONTROL": "fixture, packet, or rebuild control fails",
+    "STATISTIC_FOUND": "confirmation power >=0.8 at dose <=10% and zero-dose false exceedance <=0.10",
+    "STATISTIC_INSENSITIVE": "pilot gate fails or no confirmed power >=0.8 at any dose",
+    "STATISTIC_WEAK": "confirmation power >=0.8 only at 20%"
+  }
+}
