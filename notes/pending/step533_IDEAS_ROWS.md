@@ -1,3 +1,0 @@
-| 533 | Independent saved N7 ambiguity census | FAILED_CONTROL: the original proposed N5 empty fibre had 391 classes, so the frozen rule prohibits the saved pilot; all 160 inputs remain unrun. Later synthetic controls check native enumeration, exact coefficients, sealing, source/key regeneration, historical-schema mutations and selection; the N7 profile remains unmeasured. | Tier 1 |
-
-The original empty test case had many legal decodings, and the frozen rule requires stopping after that failure. Later corrected controls and synthetic rebuilds passed, but they do not reset the original failure or establish the N7 ambiguity profile.

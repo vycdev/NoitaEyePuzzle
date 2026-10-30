@@ -1,3 +1,0 @@
-| 536 | Protected-image quotient independent audit | AGREES (exact finite comparisons); numerical bounds limited | All 8 fixed carriers, 678 feasible P and 113 quotient states agree on checked counts, completions, floor laws and h0/1/2 exact packet masses; long-horizon independent bounds are valid but loose. Initial pilot and one producer row were exposed before the repaired rehearsal, so no outcome-blind binding-pilot credit is claimed. |
-
-The ideal uniform-index quotient and completion conditioning were independently reconstructed, and the checked finite producer values agree. The continuation rebuilt the census and reports from empty storage, while preserving the early-exposure caveat; no readable text appeared.

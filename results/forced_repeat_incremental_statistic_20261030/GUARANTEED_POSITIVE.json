@@ -1,0 +1,25 @@
+{
+  "baseline_top1": 0.0,
+  "independent_counter_diagnostic": "Post-stop fixed-fixture enumeration only; no rehearsal PASS or downstream credit",
+  "null_failure_proof": "Body0 free tail has37 copies of one label and36 of another. Only one of C(73,37) distinct orders has no adjacent double. The protected boundary is a different label. Therefore each uniform Fisher-Yates proposal succeeds with probability1/C(73,37); union-bound probability of any success in10000 proposals <=10000/C(73,37).",
+  "positive_top1": 5183.0,
+  "proof": "The baseline has zero qualifying windows, independently exhaustively enumerated. In bodies0/1, the73 positions starting25 alternate two disjoint label pairs. They admit a bijection with2 distinct symbols,0 literal equalities,length73,strength71 and product5183. Any maximal extension has at least that length and strength, so an emitted cross-body window gives top1>=5183>0. This guarantees the scalar increase; it does not guarantee the16-shuffle normalization route terminates.",
+  "shuffle_10000_success_probability_upper_bound": 1.1453897210492773e-17,
+  "shuffle_one_attempt_probability": "1/873065282167813104916",
+  "status": "COUNTER_GUARANTEE_ONLY; full-route fixture FAILED_CONTROL",
+  "witness": {
+    "bodies": [
+      0,
+      1
+    ],
+    "distinct": 2,
+    "length": 73,
+    "literal_equalities": 0,
+    "score_lower_bound": 5183,
+    "starts": [
+      25,
+      25
+    ],
+    "strength": 71
+  }
+}

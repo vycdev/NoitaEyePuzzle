@@ -1,3 +1,21 @@
+On October 30, 2026, we froze ten ways to measure extra copied passages before testing any new book-based packets.
+The made-up positive packet increased one repeat score from zero to 5,183, but its alternating two-symbol tails could not complete the required random-shuffle check.
+Because the fixed control rule requires a stop on that failure, the study ended before measuring detection power or natural reference bands.
+No real Eye input was opened, no readable unknown text appeared, and the family scores were unchanged.
+This line is parked for ten further steps, while the next useful task is to verify incremental inverse-card constraints on small made-up examples.
+
+## Step541 power-first incremental repeat statistic — October30,2026
+
+|Date / Tier / ID|Hypothesis and test|Result and limits|
+|---|---|---|
+|2026-10-30 / Tier1 /541-freeze|Compare ten frozen whole-packet repeat statistics, including top-window, conditional shuffle, cross/same contrast and spectral ratio candidates, before one-vs-32 exact bootstrap power.|Protocol frozen06:35:41UTC before any new packet;51 exact532 public/synthetic pins authenticated; source/key factory, BE3 tree and1027/867 domains retained. No natural draw or Eye read/hash.|
+|2026-10-30 / Tier1 /541-control|Guaranteed-positive serialized exporter must finish statistic,16 protected shuffles,bootstrap and finalizer before development.|**FAILED_CONTROL:** NULL_CAP at10000 proposals in positive body0. Random zero fixture completes one row;positive top1 guarantee0->5183 independently verified after stop. Body0 has37/36 alternating labels, per-proposal valid probability1/C(73,37)=1.14539e-21;10000-success probability<=1.14539e-17. Counter increase is guaranteed but full normalization is infeasible. No repaired/regraded fixture PASS.|
+|2026-10-30 / Tier1 /541-stop|Any fixture mismatch stops stages2–5 and parks forced-repeat ten steps.|No selected statistic,development/confirmed MDD or0% false-exceedance estimate. K0/LF4 bands NOT GENERATED;Eye value,dose,null rank NOT MEASURED;cache read/hash/application0/0/0. Fault and full bootstrap/finalizer rehearsal NOT RUN after stop;failed-report empty rebuild passes. Scoreboard unchanged;forced-repeat parked through551inclusive. No readable text,SIGNAL,exclusion or recovery credit. [Report](FORCED_REPEAT_INCREMENTAL_STATISTIC_20261030.md).|
+
+NEXT: Build and verify incremental inverse-card propagation on tiny synthetic packets while forced-repeat remains parked through step551.
+
+## Previous daily summary retained
+
 On October 30, 2026, we checked whether the fixed repeat counter could notice extra copied material in made-up messages drawn from ordinary books.
 Every packet already crossed the detection threshold before any extra copy was added, and all thirty-two packets at each of the three added-copy levels also crossed it.
 The exact whole-message resampling calculation gave only a 0.0336 percent chance of passing the required ten-percent-copy pilot, so the frozen rule stopped the study.
@@ -15156,3 +15174,138 @@ An independent check reproduced the uniform-source maximum and its exact proof c
 | 1 | Independent 515 all-book K0 recount | STOPPED: first physical pilot assertion used the wrong supplied-key pair field; no main groups or band comparison | [Step 529 report](K0_ALL_BOOK_REFERENCE_INDEPENDENT_RECOUNT_20261030.md) |
 
 The pinned 384-group raw stream was available and synthetic aggregate fixture checks passed. The physical pilot stopped on an implementation error, so the reference bands and their uncertainty remain independently unverified by this run.
+
+
+## Step541 received administrative handoff: step528_IDEAS_ROWS.md
+
+# Step 528 handoff
+
+An independent replay matched the complete frozen affine-register census and its uniform-source bound, after repairing an absorbed-path error found in the first attempt. No Eye inputs were used and no inferred readable text appeared; the result does not prove a natural-path or rise-ratio optimum.
+
+| Tier | Hypothesis / test | Result |
+|---|---|---|
+| 1 | Independently rebuild affine-register natural, absorbed and uniform moments and audit the arbitrary-affine uniform bound. | **PASS after preserved correction**: 5,775,609 occurrence pairs, 92,409,744 pair/key combinations; all 9,216 per-book lag counts, 1,536 rational curve entries, 24 menu maxima and argmax cells match the producer, and the full independent rebuild is byte-identical. Uniform ambient S2 maximum 744.676461212043 agrees; noncyclic exact-generated groups have a strict upper bound only. An initial absorbed-counter fault was caught and fixed before the corrected freeze; full producer-shaped rehashed fault rehearsal was post-seal. |
+
+
+## Step541 received administrative handoff: step531_IDEAS_ROWS.md
+
+| Step 531 / Tier 1 | Frozen B2 selects truth more often than chance on material A ties at N7. | Conditional-on-ties exact power prediction, gated sealed pilot/rung; one N9 timing packet. | PRIOR_TOO_WEAK_N7; p_POS=0.65, power=0.31431374040917237; N9 seconds/packet=269.704. | [Report](LANGUAGE_PRIOR_TIEBREAK_CONDITIONAL_N7_20261030.md); no literal readable text or owner-gate credit. |
+
+We measured how much the frozen language prior helps when the exact baseline leaves materially different synthetic texts tied, and applied the frozen power stop. The verdict is PRIOR_TOO_WEAK_N7; no literal readable text appeared, and the separate N9 probe measured the cost of a larger exact catalogue.
+
+
+## Step541 received administrative handoff: step533_IDEAS_ROWS.md
+
+| 533 | Independent saved N7 ambiguity census | FAILED_CONTROL: a proposed N5 empty fibre had 391 classes; saved pilot and all 160 census identities unrun. Corrected diagnostics match a literal oracle but the full semantic preflight is incomplete. | Tier 1 |
+
+An intended empty test case actually had many legal decodings, so the run stopped before the saved census. A later corrected small test passed, but it does not repair the failed control or establish the N7 ambiguity profile.
+
+
+## Step541 received administrative handoff: step535_IDEAS_ROWS.md
+
+# Step 535 pending Tier 1 row
+
+| Task | Outcome | Evidence | Limit |
+|---|---|---|---|
+| Independent K0 complete-trajectory pilot recount | FAILED_CONTROL | Partial controls and first EN/FI carrier physics and historical lag-counter agreement; 144 pair records, 9,216 pair-lag positions | Required pre-pilot end-to-end fault suite incomplete; carriers were opened prematurely; no full recount, historical comparison, inference or gate credit. |
+
+An independent reconstruction was started, but two saved groups were processed before the complete required control suite was in place. The fixed stop rule prevents claiming a completed census or revising the earlier FAILED_CONTROL chronology.
+
+
+## Step541 received administrative handoff: step536_IDEAS_ROWS.md
+
+| 536 | Protected-image quotient independent audit | BOUNDED_INCOMPLETE | Uniform-index factorial lifts, lumpability and completion conditioning independently derived; exploratory N3/N6 endpoints agree internally. Required actual producer-schema rehearsal was missed before pilot, so the binding pilot, six remaining carriers and producer comparison remain uncredited. |
+
+The protected-image quotient is valid for ideal uniform ordered proposals, but successful packets are generally weighted by both completion success and how annotations collapse. The audit stopped before the full census because the required producer-format rehearsal was not completed before the pilot outputs were seen; no readable text appeared.
+
+
+## Step541 received administrative handoff after rebase: step523_IDEAS_ROWS.md
+
+Marathon 30 tested twelve mechanisms, including eight new concrete laws, and four covariant small-register machines completed a passing pilot and 32 fresh groups each. DICE24 improved six-floor joints to 18/32 and whole-card corners to 9/32 versus K0’s9/32 and 2/32, but all four arms receive the frozen NULL_REACHES veto and no readable unknown text or family-weight credit.
+
+|Date / Tier / ID|Hypothesis / expected observation|Test and result|Novelty / limit|
+|---|---|---|---|
+|2026-10-30 /Tier 1 /IM30-DICE24|Three independent regular S4 voices (24 labels each) plus C11. Readers in even S4 elements; every input right-multiplies every S4 voice by a public seeded odd permutation. C11 steps are 3..8. Letter routes are fixed.|198 proof; 8-group pilot survives; 32-group main:floor hits 26/27/19/27/26/25, joints 18/32, corners 9/32, S2 69.5, E8 0.181818, occ 0.034722/0.038194; **NULL_REACHES**.|new scoped; nearest IM12-O5; mechanical D 413.8993 bits, deduced 0. [Report](MARATHON30_NONDECK_MACHINES_20261030.md)|
+|2026-10-30 /Tier 1 /IM30-DICE_NEIGHBOR|Four square orientations q_j in D4. For input a, j=a mod 4, update q_j <- q_j*q_(j+1)*h_a. Emit the first A labels of a cyclic 83-list shifted by sum(8^j*q_j)+2 a; move a repeated previous label to first unused site.|NOTHING for universal 198: explicit native N83/A27 and A30 covariance counterexamples; no packet cohort.|new scoped; nearest IM12-O2; mechanical D 413.8993 bits, deduced 0. [Report](MARATHON30_NONDECK_MACHINES_20261030.md)|
+|2026-10-30 /Tier 1 /IM30-DICE_ECHO|State is last two output coordinates (u,v). Public row T[u,v] is a seeded ordered sample of A distinct labels excluding v; emit T[u,v][a], shift (u,v)<-(v,output).|NOTHING for universal 198: explicit native N83/A27 and A30 covariance counterexamples; no packet cohort.|extension; nearest IM28-TAB83; mechanical D 413.8993 bits, deduced 0. [Report](MARATHON30_NONDECK_MACHINES_20261030.md)|
+|2026-10-30 /Tier 1 /IM30-HARP83|Regular H27, S4 and D16 voices on 27+24+32 labels. H27 readers have x=0 and updates x!=0; S4 even readers/odd updates; D16 rotation readers/reflection updates. All three advance on every letter.|198 proof; 8-group pilot survives; 32-group main:floor hits 25/27/17/25/26/25, joints 12/32, corners 2/32, S2 40.0, E8 0.192593, occ 0.017361/0.020833; **NULL_REACHES**.|new scoped; nearest IM12-O5; mechanical D 413.8993 bits, deduced 0. [Report](MARATHON30_NONDECK_MACHINES_20261030.md)|
+|2026-10-30 /Tier 1 /IM30-CUE_ODOM|Three cue counters mod 7,11,13; input a increments counter a mod 3 by 1+floor(a/3), with overflow adding one to the next counter. Bank is cyclic coordinates 2 a+q0+7 q1+77 q2 mod 83; replace previous-coordinate collision with first unused coordinate.|NOTHING for universal 198: explicit native N83/A27 and A30 covariance counterexamples; no packet cohort.|new scoped; nearest U2; mechanical D 413.8993 bits, deduced 0. [Report](MARATHON30_NONDECK_MACHINES_20261030.md)|
+|2026-10-30 /Tier 1 /IM30-CUE_ROLL|Three fixed seeded 83-permutations P_j; emit P_q[a], q <- (q+a+1) mod 3; if the bank contains the previous label replace it by first unused label.|NOTHING for universal 198: explicit native N83/A27 and A30 covariance counterexamples; no packet cohort.|extension; nearest IM10-TI; mechanical D 413.8993 bits, deduced 0. [Report](MARATHON30_NONDECK_MACHINES_20261030.md)|
+|2026-10-30 /Tier 1 /IM30-LOCK18|Four regular S3 x C3 locks (18 each), plus C11. Each letter drives its fixed owner and the next lock cyclically; the other three remain still. The owner step is uniform among n-card(R) legal no-double steps.|198 proof; 8-group pilot survives; 32-group main:floor hits 22/23/11/21/22/23, joints 9/32, corners 2/32, S2 46.0, E8 0.304109, occ 0.034722/0.034722; **NULL_REACHES**.|new scoped; nearest IM12-O5; mechanical D 413.8993 bits, deduced 0. [Report](MARATHON30_NONDECK_MACHINES_20261030.md)|
+|2026-10-30 /Tier 1 /IM30-LOCK_RESERVOIR|Four levels z_j mod 5. Input a sets j=a mod 4, z_j <- z_j+z_(j+1)+1+floor(a/4) mod 5. Before updating emit cyclic bank shift sum(5^j*z_j) with previous-face hole.|NOTHING for universal 198: explicit native N83/A27 and A30 covariance counterexamples; no packet cohort.|new scoped; nearest IM28-PAPERPAIR; mechanical D 413.8993 bits, deduced 0. [Report](MARATHON30_NONDECK_MACHINES_20261030.md)|
+|2026-10-30 /Tier 1 /IM30-LOCK_ROUTE|Two cyclic wheels mod 41,42. Input a reads wheel (a+q0 mod 2) mod 2 at floor(a/2), then increments both wheels by a+1; resolve bank collisions/previous-face collision by first unused coordinates.|NOTHING for universal 198: explicit native N83/A27 and A30 covariance counterexamples; no packet cohort.|new scoped; nearest IM20-DD4; mechanical D 413.8993 bits, deduced 0. [Report](MARATHON30_NONDECK_MACHINES_20261030.md)|
+|2026-10-30 /Tier 1 /IM30-DUET83|Two regular cyclic voices C41 and C42; fixed letter-routed readers, all letters advance both, owner step chosen among all legal n-card(R) steps.|198 proof; 8-group pilot survives; 32-group main:floor hits 24/25/20/24/15/20, joints 12/32, corners 1/32, S2 18.5, E8 0.127005, occ 0.006944/0.006944; **NULL_REACHES**.|extension; nearest IM28-PAPERPAIR; mechanical D 413.8993 bits, deduced 0. [Report](MARATHON30_NONDECK_MACHINES_20261030.md)|
+|2026-10-30 /Tier 1 /IM30-CREST_SUM|Two 83-registers u,v; emit D[(u+v+2 a) mod 83], u<-u+a+1, v<-2 v+a+1 mod 83, bank previous-face hole.|NOTHING for universal 198: explicit native N83/A27 and A30 covariance counterexamples; no packet cohort.|extension; nearest IM16-PR; mechanical D 413.8993 bits, deduced 0. [Report](MARATHON30_NONDECK_MACHINES_20261030.md)|
+|2026-10-30 /Tier 1 /IM30-CREST_LATCH|A four-output heraldic border h; bank starts at sum((j+1)*h_j) mod 83 and contains successive A coordinates excluding last. Emit its a-th coordinate, shift the output into h.|NOTHING for universal 198: explicit native N83/A27 and A30 covariance counterexamples; no packet cohort.|new scoped; nearest IM22-EF4; mechanical D 413.8993 bits, deduced 0. [Report](MARATHON30_NONDECK_MACHINES_20261030.md)|
+
+Controls: 291,596 encoder calls/1,261,968 characters; 216,447 algebra and 216,447 covariance checks; 6,516 no-double letter pairs; 2,304 exact-vs 83² moments agree within 3.1 e-16; 48 pre-pilot finalizer fixtures; 400 byte-identical replay packets. Catalogue-only N8 routing degeneracy and its pre-pilot controller correction are preserved; no selected-arm mismatch or post-result retuning.
+
+Power: 8 paired K0/null groups; noncommutation exact sign-flip p=.0078125, joint p=.5, PASS; K0 joints 4/8; 0 pilot kills. Main all original/null arms: 0 doubles,0 UNKNOWN closures,0/32 thirteen-runs; E1/W1 masks are synthetic only.
+
+Bookkeeping:NULL_REACHES for DICE24/HARP83/LOCK18/DUET83 =>no weight change. No Eye array/hash/fit, unknown recovery, gate credit, new SIGNAL or Tier 2; owner 98%+equivalence gate unchanged.
+
+NEXT: Audit DICE24 guaranteed-versus-accidental passage maps on fresh synthetic groups.
+
+
+## Step541 received administrative handoff after rebase: step533_IDEAS_ROWS.md
+
+| 533 | Independent saved N7 ambiguity census | FAILED_CONTROL: the original proposed N5 empty fibre had 391 classes, so the frozen rule prohibits the saved pilot; all 160 inputs remain unrun. Later synthetic controls check native enumeration, exact coefficients, sealing, source/key regeneration, historical-schema mutations and selection; the N7 profile remains unmeasured. | Tier 1 |
+
+The original empty test case had many legal decodings, and the frozen rule requires stopping after that failure. Later corrected controls and synthetic rebuilds passed, but they do not reset the original failure or establish the N7 ambiguity profile.
+
+
+## Step541 received administrative handoff after rebase: step535_IDEAS_ROWS.md
+
+# Step 535 pending Tier 1 row
+
+| Task | Outcome | Evidence | Limit |
+|---|---|---|---|
+| Independent K0 complete-trajectory pilot recount | Retrospective fixed census agrees | 8 paired groups, 576 pairs, 36,864 lag bits; raw statistics, historical report and six paired bootstrap intervals match; exact factory packet replay | Initial two groups exposed before full controls; frozen wrapper used wrong late bin, corrected post-seal; step 519 remains FAILED_CONTROL, no prospective main or gate credit. |
+
+The saved synthetic pilot's physics, pair counts and reported statistics were independently reconstructed and matched. The recount is retrospective: its control sequencing and an independently found bootstrap-bin error prevent it from validating the original prospective pilot or identifying memory causally.
+
+
+## Step541 received administrative handoff after rebase: step536_IDEAS_ROWS.md
+
+| 536 | Protected-image quotient independent audit | AGREES (exact finite comparisons); numerical bounds limited | All 8 fixed carriers, 678 feasible P and 113 quotient states agree on checked counts, completions, floor laws and h0/1/2 exact packet masses; long-horizon independent bounds are valid but loose. Initial pilot and one producer row were exposed before the repaired rehearsal, so no outcome-blind binding-pilot credit is claimed. |
+
+The ideal uniform-index quotient and completion conditioning were independently reconstructed, and the checked finite producer values agree. The continuation rebuilt the census and reports from empty storage, while preserving the early-exposure caveat; no readable text appeared.
+
+
+## Step541 received administrative handoff after rebase: step537_IDEAS_ROWS.md
+
+# Step 537 pending Tier 1 rows
+
+| Status | Item | Result |
+|---|---|---|
+| VERIFIED, conditional; chronology qualified | Whole-group duration precision | All 48 saved carriers replay exactly and all 490 count vectors agree; expected lags agree within 1.11e−16. Balanced K0-natural empirical-plan expected Z=.08616759382938, gap to 4/144=.05838981605160; sufficient even n=2164 under fixed-key independent whole-group Hoeffding. |
+| VERIFIED / LIMIT | Physical dependence controls | A legal N=7/A=3 deck gives a 162-path group distribution and dependent tails; the old 522 N=3 toy's covariance/convolution arithmetic reproduces, but its actions violate universal no-double. A post-seal overlap control passes, though it was not run before the first pilot. |
+
+The 48-carrier and empty-store reconstructions agree, but the derivation was exposed to step 490 code and the corrected census followed an initial post-seal comparison, so this is not a blind independent audit. The conditional bound supplies no fresh-key, fresh-K, H-ratio or Eye-population power claim; step 490 remains UNPOWERED.
+
+
+## Step541 received administrative handoff after rebase: step538_IDEAS_ROWS.md
+
+| Step 538: independent dihedral physical/provenance audit | FAILED_CONTROL; incomplete | Hashes of the four saved jobs/packet streams match their seals and manifest; design and cells match both freezes. An early producer scoring/physical-code exposure invalidated the blind audit, so no packet replay or numerical comparison was attempted. |
+
+The saved input files passed the limited integrity checks. The reported S2 and window-provenance results still need a fresh blind independent audit.
+
+
+## Step541 received administrative handoff after rebase: step539_IDEAS_ROWS.md
+
+| Tier | Task | Result | Evidence |
+| --- | --- | --- | --- |
+| 1 | Independent fixed-duration letter-law census, step 539 | FAILED CONTROL; mandatory stop before freeze or target pilot; no independent comparison or gate credit | `notes/LETTER_LAW_FIXED_CENSUS_INDEPENDENT_AUDIT_20261030.md` |
+
+Nine pinned books were independently recounted, and preliminary rational and physical fixtures included a large planted contrast through Holm correction. A JSON round-trip comparator control failed, so the specified stop rule prevented the 96-carrier audit; no readable text appeared.
+
+
+## Step541 received administrative handoff after rebase: step540_IDEAS_ROWS.md
+
+# Step 540 pending IDEAS rows
+
+| Tier | Result | Evidence | Limitation |
+|---|---|---|---|
+| 1 | All-book K0 physical and lag recount; stopped | 384/384 packets, 394,368 characters and both 64-lag counters agree; sealed bands and four-window misses match the fields compared | Frozen shared-floor adapter swapped two thresholds; 646 resulting discrepancies, stop rule prevented full rebuild and complete comparison. |
+
+The saved synthetic packets physically replayed and their lag statistics agreed with the historical values checked. A mistake in the frozen floor comparator stopped the audit before the required full rebuild, so this does not establish independent floor or complete uncertainty agreement.
