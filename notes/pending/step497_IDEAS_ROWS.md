@@ -1,3 +1,0 @@
-| 497 | Tier 1 | Independent recurrent post-fork occupancy recount | FAILED_CONTROL: frozen step 487 comparison setting names were wrong and its route was not rehearsed; all three pair sets' 64 lag rows match in a labeled post-seal diagnostic. FULL recurrent bins 4/144, 11/144, 17/288, 34/576, 17/1152; first-event risk in first two bins 140/124. | notes/EYE_POSTFORK_OCCUPANCY_INDEPENDENT_RECOUNT_20261030.md |
-
-The census reproduces the exposed recurrent occupancy counts, and deleting the E1–W1 dyad reduces the first bin to 3/140. A frozen comparison adapter failed, so the independent diagnostic is not a passing control; masked synthetic first-observed events can replace hidden physical first returns.

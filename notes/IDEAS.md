@@ -14376,3 +14376,235 @@ The two levers moved repeat counts in opposite directions, and suffix edits pres
 |1|Structured keys plus prefix-preserving late suffix edits can jointly reach the Eye scalar corner while retaining six floors.|Frozen 20-cell, 8-group map; 10 × 16-group S2-only positive-dose calibrations; 8-group fresh pilot with own block nulls and independent physical replay.|UNCLEAR — FAILED_CONTROL at Stage 3; no main or family exclusion.|SUF endpoint S2 shifts−45.5/−68/−155.5/−259. Selected OR4/SUF.375,OR3/SUF.875,OR2/FULL.3125 pilot S2/E8=60/.4400,62.5/.2971,79.5/.2073; each joint 1/8 and corner 0/8. K0-NAT E8=.325054<.33 frozen floor. See [report](../KEY_SOURCE_TWO_LEVER_CORNER_20261030.md) and [receipts](../../results/key_source_two_lever_corner_20261030/VERDICT.json).|
 
 NEXT: Validate the K0-NAT pilot E8 window on 64 fresh language-balanced synthetic groups using the unchanged factories.
+
+
+<!-- step483 delivery fold sha256:16758e6153e74557784e1b7d60d4a121dcb6ddaa004d21b024b56903e2957235 path:notes/pending/step470_IDEAS_ROWS.md -->
+
+## Step483 received administrative handoff: step470_IDEAS_ROWS.md
+
+| Tier | Idea / result | Evidence and limit |
+|---|---|---|
+| 1 | Independent step 462 source-dose recount | Saved 864 records across 18 group IDs; 261,335 initial and 4,978 additional numerical comparisons agree, with independent first-event and no-double counters, regenerated resampling, 14 rehashed corruption tests and empty rebuild. These expanded controls ran after freeze and comparison, so the mandated pre-freeze ordering cannot be certified; graph flags remain shared. |
+
+The saved pilot's three zero-dose arms copy NAT and have S2 96.5, so the mandatory control fails and no main groups were run. The follow-up matches the saved numerical outcomes and exercises the missing controls, but their post-freeze timing cannot satisfy the original pre-freeze requirement.
+
+
+<!-- step483 delivery fold sha256:1e5980ba163584ff5c19910379f338d245ae0faca4fe6552fcfe31724a3b1053 path:notes/pending/step477_IDEAS_ROWS.md -->
+
+## Step483 received administrative handoff: step477_IDEAS_ROWS.md
+
+# Step 477 handoff
+
+| Tier | Idea / test | Outcome | Evidence |
+|---|---|---|---|
+| 1 | Independently exhaust fresh tiny v5 source-pruning spaces | INCOMPLETE: 2 fresh pilot cases agree exactly, but the frozen plant had zero source rejections; no outcome-conditioned replacement and no main cases. | [Step 477 report](../N11_PRUNING_FRESH_EXHAUSTIVE_REPLICATION_20261030.md) |
+
+The independent complete-key enumerator agreed with both archived searches on both pilot cases, but neither pilot exercised source pruning. A later reproducible mutation audit and a passing runtime forecast cannot satisfy the frozen active-rejection pilot condition retroactively, so no main case was generated.
+
+
+<!-- step483 delivery fold sha256:65312d76f56f0bf208af584cf311b4acac0a4648876dd39ee37a06bcb952762b path:notes/pending/step478_IDEAS_ROWS.md -->
+
+## Step483 received administrative handoff: step478_IDEAS_ROWS.md
+
+The synthetic completion study found legal fillings at every sampled production state and very small cap-failure bounds under its declared independent-shuffle model. Completion multiplicities vary across sampled states, but these measurements do not establish a uniform packet law, mixing, or any Eye result; no readable text appeared.
+
+| Tier | Hypothesis / expected observation | Test | Result | Numerical receipt |
+|---|---|---|---|---|
+| 1 | Production protected-block bases might materially change completion success and multiplicity. | Fixed64 synthetic originals, horizons0/256/2048,9 bodies,512 auxiliary probes per cell; pilot excluded; simultaneous conditional intervals. | UNCLEAR for production packet law; sampled multiplicity variation detected, no cipher SIGNAL or readable text. | 192 positions/191 distinct states;884,736 trials/318,964 legal;1,728 positive cells; zero proved zeros; conditional worst failure<=exp(-1728.0333);46/64 sampled ratio intervals exclude1,18 uncertain. |
+| 1 | Exact short-body counts and negative instruments should detect construction/count/report faults. | Six444 carriers plus1,027-position q=1/3,2/3,0,1 instruments; whole-word second enumeration, two legal checkers,256/512 sensitivity. | NOTHING new about the cipher; calibration passes,428 stop/444 limited result preserved. | 30 feasible P,7 components,1,672 annotations/483 packets;11/11 semantic faults detected; exact twofold q shift detected in all9 bodies at both sizes;26 exact production counts,1,702 UNKNOWN caps. |
+| 1 | The frozen route should reproduce from the read-only answer-free projection in empty storage. | Reauthenticate/reexport and rebuild main, excluded pilot, all artificial measurements, tables and prose. | NOTHING new about the cipher; zero reconstruction differences. | See REBUILD.json for exact file count/runtime; pilot14.133s, main279.012s; one worker/thread; shared ledgers/maps unchanged. |
+
+Report: notes/PRODUCTION_NULL_COMPLETION_PROFILE_20261030.md. Receipts: results/production_null_completion_profile_20261030/. No Eye access,393 recount,228 regrade, new law, fitted recovery, deterministic-PRNG confidence claim or production mixing claim.
+
+NEXT: Derive and validate the exact quotient chain on protected-label images using fresh synthetic packets.
+
+
+<!-- step483 delivery fold sha256:d9f91d3a74364c0ddf66693ef6960e23fba40d16ddc24c90c797bfe8f98df627 path:notes/pending/step479_IDEAS_ROWS.md -->
+
+## Step483 received administrative handoff: step479_IDEAS_ROWS.md
+
+# Step 479 pending Tier 1 rows
+
+| Tier | Result | Evidence | Limit |
+|---|---|---|---|
+| 1 | Marathon27 independent synthetic tree/passage recount: RI3, STB, CGE NULL_REACHES | 256/256 saved passage maps, trees, S2/E8 and masks agree; B0 contrasts 9.425076, .558185, 847.90625; own-null differences 0, 0, -50.21875 | Shared graph floor arithmetic only; pre-pilot control chronology incomplete; no new cipher or recovery credit. |
+
+An independent pass over the saved synthetic ciphertexts reproduces all three published primary results and their null verdicts. The graph floors still depend on producer metadata, and late preparation of several controls prevents calling this a fully blinded protocol-compliant confirmation.
+
+
+<!-- step483 delivery fold sha256:b859ff116ef0cea3623d80f576058ea154b2459ef1d513783eb3c190faaf90c6 path:notes/pending/step480_IDEAS_ROWS.md -->
+
+## Step483 received administrative handoff: step480_IDEAS_ROWS.md
+
+| 480 | WF11 versus injective WFD11 first-return hazard, fresh paired synthetic pilot | PILOT_STOP | 8 excluded groups; conditional nested power 77/200 = 38.5% < 80%; main 32 not run. Pilot pooled H contrast 0.308, 95% [−0.381, 1.317]; no family conclusion or gate credit. | [Report](../WF_FIRST_HAZARD_FRESH_REPLICATION_20261030.md) |
+
+The fresh pilot did not support proceeding with the frozen main experiment because its estimated power was too low. The two independent counters and physical replay agreed, but the pilot contrast is uncertain and does not establish a WF11 hazard-shape mismatch.
+
+
+<!-- step483 delivery fold sha256:f08cf6ea445e496586fde43a140489f88135fbde6f0067b0bb484fcbb65827ab path:notes/pending/step481_IDEAS_ROWS.md -->
+
+## Step483 received administrative handoff: step481_IDEAS_ROWS.md
+
+| Step | Tier | Result | Evidence |
+|---|---|---|---|
+| 481 | 1 | Independent 52-stage count/selection/FAILED_CONTROL recount agrees; pre-pilot control/comparator ordering incomplete, so protocol compliance is not claimed. | notes/KEY_SOURCE_GRID_INDEPENDENT_RECOUNT_20261030.md |
+
+The recount covers 1,000 originals and 1,000 null carriers from 176 groups, reproduces all three chosen cells and the failed reference control, and rebuilds byte identically. A post-seal producer comparison found no discrepancies, but some required pre-pilot corruption checks and the semantic comparator were not completed before the pilot, and graph discovery and null-law mixing remain shared or unproved.
+
+
+<!-- step483 delivery fold sha256:870db948c05eb1f660978780920b01479847ea8ba6b93bcab11be434fd07b482 path:notes/pending/step484_IDEAS_ROWS.md -->
+
+## Step483 received administrative handoff: step484_IDEAS_ROWS.md
+
+| 484 | Tier 1 | Fresh calibrated-window key/source pilot and 32-group main | TWO_LEVER_PARTIAL; OR2/FULL .3125 median S2 67, E8 .233438, 3/32 joint floors, 0/32 complete corners; own null 0/32 corners. | notes/KEY_SOURCE_CALIBRATED_WINDOW_FRESH_RUN_20261030.md |
+
+A fresh synthetic pilot passed the calibrated eight-group E8 reference and instrument power checks, and the main comparison found no escaping retained cell. The closest cell narrowly missed the E8 median threshold, while its uncertainty interval overlapped it; this partial result does not exclude the broader model family.
+
+
+<!-- step483 delivery fold sha256:ae2c2a2e9a38e7a6530df3f410beed2e5a02d9a9ecf29692a6fe4df08fe01100 path:notes/pending/step485_IDEAS_ROWS.md -->
+
+## Step483 received administrative handoff: step485_IDEAS_ROWS.md
+
+# Step 485 — Tier 1 pending rows
+
+| Tier | Idea / finite scope | Result | Receipt |
+| --- | --- | --- | --- |
+| 1 | Sparse support-selector trajectory circuit for known-text identity/oriented-cycle3 model, preserving all 274 exactly-one constraints and complete unused entries | PROVED complete physical-key projection equivalence; all 600 N4 keys and 256 fibres (148 empty) match both arms; 586 local transport checks and serialized full-certificate/fault controls pass | notes/CYCLE3_SPARSE_TRAJECTORY_FACTORIZATION_20261030.md; results/cycle3_sparse_trajectory_factorization_20261030/DESIGN.md; BARRIER.json; PREPARATION.json |
+| 1 | Frozen serial paired N20/A6 seed 485 structural/runtime benchmark on eight fresh packets 485100000–007, 300s whole-arm cap | PILOT PASS; 16/16 main physical SAT/complete certificates, 8/8 solved pairs, 16/16 planted-key matches without uniqueness claim; all 8 formula pairs active; clauses 8,992,522→6,503,672 (−27.676885%), variables 811,654→860,356 (+6.000340%); whole costs 79.660048s→42.440811s, capped B/V 1.876968, solved-pair GM 1.499728; five faster/three slower; no population law | same note; PROTOCOL.json; PILOT.json; OUTPUT_SEAL.json; PAIRED.json; REBUILD.json; COMPLETION_AUDIT.json |
+
+One sparse cycle3 factorization was proved before packets and passed complete projected-key, physical, auxiliary-certificate and empty-reconstruction controls while retaining baseline exclusivity. On eight fresh known-text plants it saved 27.68% of clauses and 46.72% of aggregate measured whole-arm time with 6.00% more variables; no unknown readable text appeared and no Eye, recovery-gate, recovered-bit or exclusion credit is claimed.
+
+NEXT: Independently audit the sparse circuit's complete-key projection proof and sealed N20 certificates.
+
+
+<!-- step483 delivery fold sha256:d29044dd230f802452e410338a87b57ca936f41632fa1e6991cfed384bd9e4df path:notes/pending/step486_IDEAS_ROWS.md -->
+
+## Step483 received administrative handoff: step486_IDEAS_ROWS.md
+
+# Step 486 pending Tier 1 rows
+
+| Tier | Observation | Scope and status |
+|---|---|---|
+| 1 | Independent full A3 fork census and physical support | A2 0/8,192; A3 7,776/1,594,323. Both N=4 and N=5 check all 7,776 original/scaled assignments and 32 fresh plants; all 36 original and scaled openings agree with 402. A corrective full-route replay now passes with rehearsal and synthetic real-schema adapter before freeze; it reuses original seeds and follows prior 402 access, so it adds no fresh blind evidence. |
+| 1 | Restricted binary refinement | Three additional forks are necessary and sufficient preserving nine leaves and ancestor order; this implementation's code ordering yields 267 total scaled characters and 234 unique positions, versus 402's valid different ordering with 270. No claim about changed resets or leaf deletion. |
+
+The independent census reproduces the published framing and physically realizes every A3 fork assignment without reading Eye symbols. A single-process corrective replay completed the missing rehearsal and schema-adapter stages in order and reproduced the seal; the original order and process-overlap defects remain historical facts.
+
+
+<!-- step483 delivery fold sha256:7d9cc0ff30d1a86eccaf2462e5b36e100dc99bb8537b5991010209b4a649c9ee path:notes/pending/step487_IDEAS_ROWS.md -->
+
+## Step483 received administrative handoff: step487_IDEAS_ROWS.md
+
+# Step 487 pending Tier 1 rows
+
+| Tier | Task | Result | Evidence |
+|---|---|---|---|
+| 1 | Schema-safe independent first-return hazard recount | COMPLETE descriptive; full unmasked 4/140 versus 5/124, H=175/124; exact 437 receipt match; pair/mask sensitivity reported | notes/EYE_FIRST_HAZARD_SCHEMA_SAFE_RECOUNT_20261030.md |
+
+The corrected long-key adapter cached and authenticated the single authorized target read and validated all 18 frozen passage witnesses. Two counters and a cache-only independent-mask rebuild agree across all nine settings; masked results measure first observed returns and no unknown readable text appeared.
+
+
+<!-- step483 delivery fold sha256:a7dbbbf75604ac89d893660ae3013c84a0d04ce3aec67f3740802cb20eed3819 path:notes/pending/step488_IDEAS_ROWS.md -->
+
+## Step483 received administrative handoff: step488_IDEAS_ROWS.md
+
+| 488 | N11 same-action base mass independent audit | CAPPED: prerequisite pilot/seal sequencing failed. Independent N4–N11 support and N4/N5 path-mass checks agree; exposed002/006 each give 1 shuffle, 7 F extensions and exact mass 72579565371508206807176008063683312210644383/5670000000000000000000000000000000000000000000000000, matching476. Fresh12 and partial empty rebuild are exploratory, not a frozen complete validation. No Eye input, readable unknown text, recovery or gate credit. |
+
+Independent finite counts and exact proposal mass reproduce the earlier seven-base subset and its 78.1 million draw expectation. The required complete corruption-tested pilot was not finished before fresh controls, so the audit is capped and needs a new disjoint frozen run.
+
+
+<!-- step483 delivery fold sha256:9da2dcf8255ddf24b02b6bced86406b331104596915032cf5e8f5d6a34b538fa path:notes/pending/step489_IDEAS_ROWS.md -->
+
+## Step483 received administrative handoff: step489_IDEAS_ROWS.md
+
+|Step|Tier|Test|Result|Evidence / limits|
+|---|---|---|---|---|
+|489|1|Forced equal-plaintext coverage: nonrepeat-K0 maximum-statistic calibration and two gated dose pilots|ESTIMATOR_INVALID.1,999 calibration groups give score threshold97; sole repair421. Repaired validity0/5/10/20/40%:8/7/8/8/8 of8;10% median0 equals zero-dose95th0, so power also fails. No Eye read or readable discovery.|[Report](../FORCED_PLAINTEXT_SKELETON_20261030.md);2,079 physical packets/2,135,133 characters, zero doubles, two detectors agree. Positive-dose comparator is new-copy coverage, while unchanged source retains substantial inherited sharing; significant maximal spans also have false extensions. Natural-reference/Eye/pair/bit stages blocked by second validity failure, not measured as zero.|
+
+The calibrated whole-passage estimator failed its required lower-bound gate twice, and the repaired10% pilot lacked power. The audit distinguishes genuine inherited repetition from false span extensions; no Eye plaintext, coverage estimate, natural-reference verdict or recovery-gate credit was produced.
+
+
+<!-- step483 delivery fold sha256:ee8a4df088350850fa5cf7cc2a9a18cb3455bb50cd64ff3a9fd4f2584472c713 path:notes/pending/step490_IDEAS_ROWS.md -->
+
+## Step483 received administrative handoff: step490_IDEAS_ROWS.md
+
+# Step490 — lane2 Tier1 handoff
+
+The theory proves that a deck mechanism can delay returns while preserving copied passages, and a separate exact check agreed across 91,281 action sets. The eight-group natural-duration pilot stopped as UNPOWERED because its whole-group K0 interval includes the published Eye early rate, so it gives no family verdict and recovered no unknown plaintext.
+
+|ID|Hypothesis / expected observation|Screen and result|Status|
+|---|---|---|---|
+|step490 T1 read-site early floor|A sparse relative action may force early aligned occupancy after one differing letter.|PROVED: o_[1,4]≥(o1+3max(0,1−s wmax))/4 under the stated iid reader law; exact fixed-point moment uses wᵀM^(ell−1)v. Support/cycle type alone is insufficient.|THEORY — conditional theorem; no family exclusion.|
+|step490 T2 rising hazard|Stationary common inputs might forbid rising first-return hazard while preserving isomorphs.|COUNTEREXAMPLE: minimal declared N7 witness hE=13/32,hL=45/92,H=360/299; all common right actions keep one fixed label map.91,281 class-labelled sets/23,367,936 suffix paths/186,943,488 ticks agree with the independent oracle; no theory repair.|THEORY — positive mechanism capability, no Eye SIGNAL.|
+|step490 T3 mechanism/source separation|The early-return deficit might force a prolonged differing plaintext run.|Full-rail N83 rotations give zero common-suffix returns after K=1 with injective readers and no doubles; COR38 proves a two-lag zero floor. Natural-K/S2 universal conjunction and k* remain OPEN; finite failures cannot imply SOURCE_REQUIRED or IMPOSSIBLE.|UNCLEAR — source-only necessity is unsupported.|
+|step490 duration-only power pilot|K0, frozen437 WF11 or COR38 could be separated at eight dependent nine-body groups with natural post-fork duration laws.|5,775,609 repeated-phrase fork pairs in 9 pinned books; truncated meanK13.3313EN/13.7686FI.48 fresh groups; exact 49,296-character replay and 150,576 covariance checks pass. Natural conditional predicted early/late K0.086168/.030628,WF11.067324/.034751,COR38.023740/.025823 versus published.027778/.076389; observed.051215/.022569,.089410/.041667,.038194/.026910. K0 binomial proxy p=.00433764 but whole-group97.5 interval[.010417,.118056] includes Eye early; UNPOWERED. Natural S2 medians38/57.5/28. No replacement draws or family verdict.|UNPOWERED — binding pilot stop.|
+
+Report: [RISING_HAZARD_THEORY_20261030.md](../RISING_HAZARD_THEORY_20261030.md). Compact receipts: results/rising_hazard_theory_20261030/. No Eye arrays/hash/fit, unknown-key recovery, readable unknown text, recovery-gate credit or Tier2 promotion.
+
+NEXT: Derive a dependence-aware sample-size bound for the frozen duration-only K0 pilot using its eight whole-group rows and exact conditional moments, without new draws or Eye access.
+
+
+<!-- step483 delivery fold sha256:95198e09e502a0323e93d4c1a3b13d109a77d6262e2dc33e896013a8e0051d18 path:notes/pending/step491_IDEAS_ROWS.md -->
+
+## Step483 received administrative handoff: step491_IDEAS_ROWS.md
+
+| 2026-10-30 / Tier1 / step491 Marathon28 two-cohort recount | Independently recount both saved synthetic cohorts under their historical null rules. | 64 groups / 768 packets; all compared rows and selected aggregates agree at 1e-9; original and amended verdicts reproduced; graph, detector, null and source shared. | MATCH with chronology limitation: required serialized floor-loss and rehashed prose controls completed after pilot; no blind confirmation, graph discovery, family exclusion or recovery-gate credit. |
+
+Both cohorts' saved synthetic measurements and their respective historical verdicts reproduce, including HASH8's zero floor hits in both. The complete instrument and prose comparator were finished only after pilot exposure, so the recount is an informed replication with a documented preparation defect.
+
+
+<!-- step483 delivery fold sha256:537a6c0273d3ded2a19c2a17e41ead537aa23f310c39e1c254fea0bf019285c1 path:notes/pending/step492_IDEAS_ROWS.md -->
+
+## Step483 received administrative handoff: step492_IDEAS_ROWS.md
+
+| 2026-10-30 / Tier 1 / HASH8 fixed memory windows | Five fixed history lengths on fresh paired synthetic source/key groups with K0 and own protected-block nulls. | Four excluded pilot groups; 16 balanced main groups; paired whole-group descriptive resampling; independent replay. | **NOTHING for the joint fingerprint:** every window 0/16 joint and 0/16 on every individual floor; ≥13-run counts 13/8/7/6/5 for w4/6/8/12/16. | [Full report](../HASH8_FIXED_WINDOW_SCREEN_20261030.md); not an Eye fit, family exclusion, significance claim, recovery-gate credit or Tier 2 promotion. |
+
+The five memory lengths produced different run and return summaries, but none met the joint structural fingerprint in 16 paired synthetic groups. The pilot and empty rebuild passed; the protected-block null is not known to mix uniformly, and the sample does not establish power for an unknown effect.
+
+
+<!-- step483 delivery fold sha256:766ab97fe51e035e591646dc0f70d5faa8990285044f18be8ee2150fdb39bbe7 path:notes/pending/step493_IDEAS_ROWS.md -->
+
+## Step483 received administrative handoff: step493_IDEAS_ROWS.md
+
+| 2026-10-30 / Tier 1 / step493 K0 window independent recount | Independent schedule and synthetic aggregation controls; first two-cohort pilot | STOP: frozen S2 sum-of-64 assumption gives 57 versus saved 45 on first pilot row; no full recount or bootstrap. | notes/K0_NAT_WINDOW_TABLES_INDEPENDENT_RECOUNT_20261030.md |
+
+The independent reducer failed its first pilot lag-vector check, so the published cohort windows remain unverified by this run. The failure is in the audit's assumed formula and does not establish a producer error; no Eye data or readable text was involved.
+
+
+<!-- step483 delivery fold sha256:486a8b9c88e7950fca38830bc3ec8d99905d7c4b45310ac7c581812376348833 path:notes/pending/step494_IDEAS_ROWS.md -->
+
+## Step483 received administrative handoff: step494_IDEAS_ROWS.md
+
+| Tier | Idea | Result |
+|---|---|---|
+| 1 | K0 coordinate and named-map census with replacement radix-N encoding | Completed continuation: 12/12, 864/864, 1296/1296, 51840/51600 and 1658880/1658880 coordinate/maps. Full partitions match the earlier owned census; full N<=4 physical checks and sampled N5 checks agree. Producer code and counts were already exposed before the replacement freeze, so this is not blinded. |
+| 1 | Legal WF11 selector identifiability | A3 N4/N5 are empty and N6–N12 each have one map. Exhaustive affine probes and factorized selector probes support exactly 6806×2^(A−3) named maps at N83 for the full legal tuple family; no sampler-image, unicity or gate claim. |
+
+The differently encoded replacement reproduced the finite counts and exact class memberships, and its empty-storage reconstruction matched the sealed tables, probes, signatures and report. The first attempt's packing failure and pilot-ordering deviation remain documented, and the continuation was not blinded to the producer implementation or published numbers.
+
+
+<!-- step483 delivery fold sha256:21b7a5e1f8582585decd4dbb078bbb202deebe838a1445508820f87e6939a950 path:notes/pending/step495_IDEAS_ROWS.md -->
+
+## Step483 received administrative handoff: step495_IDEAS_ROWS.md
+
+| 2026-10-30 / Tier 1 / step495 | Independent cycle3 auxiliary exclusivity elimination, synthetic projection and incomplete pilot. | All 256 N4 packets match complete physical key sets in both arms: 600 keys, 108 nonempty; separate N4/N5/N6 fibres have 150/72/1,402 matching keys. | INCOMPLETE: preparation was late and one supplied-key pilot arm was interrupted UNKNOWN; the fixed pilot gate prevents main. | Seven other pilot SAT witnesses physically replay; variable and clause savings active, timing descriptive only. [Report](../CYCLE3_AUXILIARY_ELIMINATION_INDEPENDENT_20261030.md). |
+
+Both encodings matched every physical key in the finite test cases, including cases with unused components and oriented actions. The larger replication cannot pass its frozen pilot because a supplied-key control was interrupted and required preparation came after the freeze.
+
+
+<!-- step483 delivery fold sha256:8511f37861945b55ba016909a5e8270bd772f7ed172eb19301d18ddbec7aa90e path:notes/pending/step497_IDEAS_ROWS.md -->
+
+## Step483 received administrative handoff: step497_IDEAS_ROWS.md
+
+| 497 | Tier 1 | Independent recurrent post-fork occupancy recount | FAILED_CONTROL: frozen step 487 comparison setting names were wrong and its route was not rehearsed; all three pair sets' 64 lag rows match in a labeled post-seal diagnostic. FULL recurrent bins 4/144, 11/144, 17/288, 34/576, 17/1152; first-event risk in first two bins 140/124. | notes/EYE_POSTFORK_OCCUPANCY_INDEPENDENT_RECOUNT_20261030.md |
+
+The census reproduces the exposed recurrent occupancy counts, and deleting the E1–W1 dyad reduces the first bin to 3/140. A frozen comparison adapter failed, so the independent diagnostic is not a passing control; masked synthetic first-observed events can replace hidden physical first returns.
+
+
+<!-- step483 delivery fold sha256:90778be83ec3f2c9ce2c9b1d31ec82acba82582ac8e49d6279441ea8ed93062d path:notes/pending/step499_IDEAS_ROWS.md -->
+
+## Step483 received administrative handoff: step499_IDEAS_ROWS.md
+
+| Tier 1 | Step 499 independent tiny-catalogue preparation | PARTIAL: specified pilot requires an N7 null from twelve cases, but both nulls are N6 and both N7 cases are plants; main census NOT_RUN. | Twelve synthetic packets regenerated; N4 unpruned oracle agrees on 60 decodes and an impossible fixture; ambient-centre fixture exposes four tied zero-source maxima. | No class, mass, posterior or centre comparison of actual catalogues; no N11 or gate inference. |
+
+The requested pilot cannot be completed with the specified twelve inputs because none is an N7 null. Preliminary independent physical and centre checks are recorded, but no actual catalogue was completed or compared.

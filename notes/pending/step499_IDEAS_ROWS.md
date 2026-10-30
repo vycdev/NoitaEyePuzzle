@@ -1,3 +1,0 @@
-| Tier 1 | Step 499 independent tiny-catalogue preparation | PARTIAL: specified pilot requires an N7 null from twelve cases, but both nulls are N6 and both N7 cases are plants; main census NOT_RUN. | Twelve synthetic packets regenerated; N4 unpruned oracle agrees on 60 decodes and an impossible fixture; ambient-centre fixture exposes four tied zero-source maxima. | No class, mass, posterior or centre comparison of actual catalogues; no N11 or gate inference. |
-
-The requested pilot cannot be completed with the specified twelve inputs because none is an N7 null. Preliminary independent physical and centre checks are recorded, but no actual catalogue was completed or compared.

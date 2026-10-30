@@ -1,3 +1,0 @@
-| 488 | N11 same-action base mass independent audit | CAPPED: prerequisite pilot/seal sequencing failed. Independent N4–N11 support and N4/N5 path-mass checks agree; exposed002/006 each give 1 shuffle, 7 F extensions and exact mass 72579565371508206807176008063683312210644383/5670000000000000000000000000000000000000000000000000, matching476. Fresh12 and partial empty rebuild are exploratory, not a frozen complete validation. No Eye input, readable unknown text, recovery or gate credit. |
-
-Independent finite counts and exact proposal mass reproduce the earlier seven-base subset and its 78.1 million draw expectation. The required complete corruption-tested pilot was not finished before fresh controls, so the audit is capped and needs a new disjoint frozen run.
