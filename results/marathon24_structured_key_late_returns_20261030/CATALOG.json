@@ -1,0 +1,272 @@
+{
+  "before_any_natural_full_size_draw": true,
+  "personas": [
+    "Change-ringing method composer",
+    "Satellite phase-code designer",
+    "Loom dobby programmer",
+    "Chess endgame tablebase curator"
+  ],
+  "entries": [
+    {
+      "id": "AP10",
+      "novelty": "extension",
+      "persona": "Change-ringing method composer",
+      "law": "A shared ten-site aperture at even anchor2w; letters0/1/2 use shifts0/2/4, other letters choose0/2/4.",
+      "closest_prior_and_distinction": "Exact397 witness family, now with an explicit small key prior and natural prose.",
+      "spec": "A repeated zero input follows the83-cycle; a fork moves only the early aperture. Natural switching can break that corridor.",
+      "key_count_en": "71121970735718382",
+      "key_count_fi": "1920293209864396314",
+      "formula_en": "6806*37*3^(A-3)",
+      "formula_fi": "6806*37*3^(A-3)",
+      "bits_en": 55.981144818901704,
+      "bits_fi": 60.736032321065174,
+      "exact_distinct_named_keys": true,
+      "selected": true
+    },
+    {
+      "id": "SA10",
+      "novelty": "new",
+      "persona": "Change-ringing method composer",
+      "law": "Letter a uses aperture at2*((w+5a) mod37); letters0/1/2 fixed0/2/4, others choose2/4.",
+      "closest_prior_and_distinction": "IM23-SF8 proposed output-independent support packing, not this fixed arithmetic family of translated ten-origin rotations.",
+      "spec": "Overlapping translated apertures spread relative damage while Q supplies a long orbit; dense natural switching may revisit it early.",
+      "key_count_en": "4224872087552",
+      "key_count_fi": "33798976700416",
+      "formula_en": "6806*37*2^(A-3)",
+      "formula_fi": "6806*37*2^(A-3)",
+      "bits_en": 41.94204480159396,
+      "bits_fi": 44.94204480159396,
+      "exact_distinct_named_keys": true,
+      "selected": true
+    },
+    {
+      "id": "PC9",
+      "novelty": "new",
+      "persona": "Satellite phase-code designer",
+      "law": "One9-cycle on consecutive even sites at2w; exponent c0+c1*a+c2*a\u00b2 mod9, c2 a unit.",
+      "closest_prior_and_distinction": "IM6 affine cocycles and IM22 shared-pair codes do not restrict raw K0 tapes to this27-bit quadratic cyclic action prior.",
+      "spec": "Eight-swap cyclic generators almost commute; low-degree letter coupling limits disturbance while the83-cycle transports reads.",
+      "key_count_en": "109154628",
+      "key_count_fi": "109154628",
+      "formula_en": "6806*33*81*6",
+      "formula_fi": "6806*33*81*6",
+      "bits_en": 26.701798058929242,
+      "bits_fi": 26.701798058929242,
+      "exact_distinct_named_keys": true,
+      "selected": true
+    },
+    {
+      "id": "IR9",
+      "novelty": "new",
+      "persona": "Satellite phase-code designer",
+      "law": "PC9 plus readers r_a=2*((u*a+v) mod41), u nonzero.",
+      "closest_prior_and_distinction": "Earlier moving/context affine readers modify mechanisms; these are one fixed affine-injection read bank and the same PC9 tapes.",
+      "spec": "Read interlacing spreads demand around the even coset while preserving raw legality; long-lag return control remains measured.",
+      "key_count_en": "179013589920",
+      "key_count_fi": "179013589920",
+      "formula_en": "6806*33*81*6*1640",
+      "formula_fi": "6806*33*81*6*1640",
+      "bits_en": 37.38127815843469,
+      "bits_fi": 37.38127815843469,
+      "exact_distinct_named_keys": true,
+      "selected": true
+    },
+    {
+      "id": "OR10",
+      "novelty": "new",
+      "persona": "Loom dobby programmer",
+      "law": "One ten-site aperture; its five even sites rotate by e and odd sites by -e, e in0/1/2 with first three fixed.",
+      "closest_prior_and_distinction": "IM15 duplicated rails and397 same-direction parity rotations lack this tied opposite-phase finite key prior.",
+      "spec": "Opposed phases delay fixed-face encounters as Q crosses parity rails; all nontrivial tapes still have exactly8 swaps.",
+      "key_count_en": "71121970735718382",
+      "key_count_fi": "1920293209864396314",
+      "formula_en": "6806*37*3^(A-3)",
+      "formula_fi": "6806*37*3^(A-3)",
+      "bits_en": 55.981144818901704,
+      "bits_fi": 60.736032321065174,
+      "exact_distinct_named_keys": true,
+      "selected": true
+    },
+    {
+      "id": "ER82",
+      "novelty": "new",
+      "persona": "Chess endgame tablebase curator",
+      "law": "PC9 on an82-cycle Q with one fixed spare site; readers remain even0..2(A-1).",
+      "closest_prior_and_distinction": "Long83-cycle and independent chamber shuffles are older; an82-cycle with an inaccessible spare and quadratic9-cycle actions is a new finite prior.",
+      "spec": "The82-site orbit exceeds25; parity alternation has no83-wrap discontinuity. Missing one face may spoil the marginals.",
+      "key_count_en": "109154628",
+      "key_count_fi": "109154628",
+      "formula_en": "6806*33*81*6",
+      "formula_fi": "6806*33*81*6",
+      "bits_en": 26.701798058929242,
+      "bits_fi": 26.701798058929242,
+      "exact_distinct_named_keys": true,
+      "selected": true
+    },
+    {
+      "id": "DB8",
+      "novelty": "extension",
+      "persona": "Loom dobby programmer",
+      "law": "Eight shared disjoint even-site transpositions, all selected or all absent per letter; first two fixed absent/present.",
+      "closest_prior_and_distinction": "Direct low-entropy plain-K0 variant of IM22-DP8; no new shared-Boolean-subgroup principle.",
+      "spec": "Common involutions preserve a long Q orbit but may concentrate damage near the shared matching.",
+      "key_count_en": "228371464192",
+      "key_count_fi": "1826971713536",
+      "formula_en": "6806*2^(A-2)",
+      "formula_fi": "6806*2^(A-2)",
+      "bits_en": 37.732591435965006,
+      "bits_fi": 40.732591435965006,
+      "exact_distinct_named_keys": true,
+      "selected": false
+    },
+    {
+      "id": "RF10",
+      "novelty": "extension",
+      "persona": "Change-ringing method composer",
+      "law": "Even-axis reflections of one ten-site aperture, axis0 or2; first two letters use distinct axes.",
+      "closest_prior_and_distinction": "Restricted dihedral subgroups are explicitly suggested by the task and exist in prior algebra screens.",
+      "spec": "Two reflections couple nearby origins without shortening the long Q orbit; their many fixed faces may permit early matches.",
+      "key_count_en": "8449744175104",
+      "key_count_fi": "67597953400832",
+      "formula_en": "6806*37*2^(A-2)",
+      "formula_fi": "6806*37*2^(A-2)",
+      "bits_en": 42.94204480159396,
+      "bits_fi": 45.94204480159396,
+      "exact_distinct_named_keys": true,
+      "selected": false
+    },
+    {
+      "id": "CG10",
+      "novelty": "extension",
+      "persona": "Satellite phase-code designer",
+      "law": "AP10 exponents are ((u*a+v) mod A) mod3 instead of independent trits; u in1..A-1, v in0..A-1.",
+      "closest_prior_and_distinction": "Low-entropy affine letter-code extension of AP10 and old shared generator proposals.",
+      "spec": "A tiny global code reduces key bits, but aliased alphabet classes may cause early coalescence.",
+      "key_count_en": "2021382",
+      "key_count_fi": "2021382",
+      "formula_en": "6806*(37*(distinct codewords-1)+1), codewords=9",
+      "formula_fi": "6806*(37*(distinct codewords-1)+1), codewords=9",
+      "bits_en": 20.946910556765776,
+      "bits_fi": 20.946910556765776,
+      "exact_distinct_named_keys": true,
+      "selected": false
+    },
+    {
+      "id": "WT10",
+      "novelty": "new",
+      "persona": "Satellite phase-code designer",
+      "law": "A public ten-site aperture rotates by2 iff parity(a & mask)=1, mask in1..31.",
+      "closest_prior_and_distinction": "IM22-DP8 has an eight-bit shared-pair bank; this is one cyclic rotation selected by a nonzero Walsh character with no independent per-letter switches.",
+      "spec": "A sparse character-defined action class can preserve long motion; parity collisions may enlarge fixed-face sets.",
+      "key_count_en": "210986",
+      "key_count_fi": "210986",
+      "formula_en": "6806*31",
+      "formula_fi": "6806*31",
+      "bits_en": 17.686787746351882,
+      "bits_fi": 17.686787746351882,
+      "exact_distinct_named_keys": true,
+      "selected": false
+    },
+    {
+      "id": "ID83",
+      "novelty": "extension",
+      "persona": "Loom dobby programmer",
+      "law": "All perturbations identity, with one fixed affine-injection even read bank.",
+      "closest_prior_and_distinction": "Explicit pure-rotation baseline extension, already familiar; no new scope claimed.",
+      "spec": "Maximal read orbit with zero key damage, expected to fail return lateness or noncommutation.",
+      "key_count_en": "11161840",
+      "key_count_fi": "11161840",
+      "formula_en": "6806*1640",
+      "formula_fi": "6806*1640",
+      "bits_en": 23.412071535470453,
+      "bits_fi": 23.412071535470453,
+      "exact_distinct_named_keys": true,
+      "selected": false
+    },
+    {
+      "id": "NT9",
+      "novelty": "new",
+      "persona": "Chess endgame tablebase curator",
+      "law": "Nine consecutive even sites split into three3-cycles, rotated together by per-letter trit; first three trits fixed.",
+      "closest_prior_and_distinction": "Prior shared matchings and single generators lack this tied three-component6-swap action prior padded to raw8.",
+      "spec": "Three short action cycles sit inside a long83 transport orbit; source changes may expose short revisits.",
+      "key_count_en": "63433109034559638",
+      "key_count_fi": "1712693943933110226",
+      "formula_en": "6806*33*3^(A-3)",
+      "formula_fi": "6806*33*3^(A-3)",
+      "bits_en": 55.81608557263121,
+      "bits_fi": 60.57097307479468,
+      "exact_distinct_named_keys": true,
+      "selected": false
+    }
+  ],
+  "new": 7,
+  "extensions": 5,
+  "selected": [
+    "AP10",
+    "SA10",
+    "PC9",
+    "IR9",
+    "OR10",
+    "ER82"
+  ],
+  "predictions": {
+    "AP10": {
+      "E8": 0.24,
+      "S2": 100,
+      "triangle": 25,
+      "joint": 3
+    },
+    "SA10": {
+      "E8": 0.3,
+      "S2": 80,
+      "triangle": 26,
+      "joint": 4
+    },
+    "PC9": {
+      "E8": 0.32,
+      "S2": 120,
+      "triangle": 24,
+      "joint": 2
+    },
+    "IR9": {
+      "E8": 0.27,
+      "S2": 90,
+      "triangle": 26,
+      "joint": 3
+    },
+    "OR10": {
+      "E8": 0.25,
+      "S2": 80,
+      "triangle": 25,
+      "joint": 3
+    },
+    "ER82": {
+      "E8": 0.3,
+      "S2": 110,
+      "triangle": 25,
+      "joint": 3
+    },
+    "K0": {
+      "E8": 0.45,
+      "S2": 100,
+      "triangle": 27,
+      "joint": 3
+    }
+  },
+  "counts": "Admissible independent parameter family, not a claim of exhaustive PRNG seed coverage. Initial deck restricted to6806 affine label permutations and fully counted. Physical site naming is fixed; no arbitrary hidden conjugation or alphabet permutation is omitted.",
+  "selection": "Six concrete priors selected for complementary397 elements before toy outcomes; all must pass exact engines and raw legality; toy probabilities do not tune parameters.",
+  "toy": {
+    "N": [
+      7,
+      8,
+      9
+    ],
+    "A": 3,
+    "draws_per_family_size": 100000,
+    "namespace": 406010000,
+    "source": "iid common eight-symbol suffix after0/1 fork, quenched key",
+    "no_double_legality": "raw complete-bank fraction before conditioning",
+    "scaled_laws": "N7\u20139 uses maximal safe parity aperture and3-cycle polynomial modulus; DB uses two parity-preserving pairs; NT reduces to one3-cycle. Tiny dimensions can collapse distinct full-size priors. This is engine/possibility control, not a full-size prediction."
+  }
+}
