@@ -1,0 +1,30 @@
+{
+  "utc": "2026-10-30T12:18:50.865893+00:00",
+  "status": "PARTIAL",
+  "identity_fixtures": [
+    "duplicate",
+    "missing",
+    "illegal role",
+    "source plaintext",
+    "deck"
+  ],
+  "weight_expected": [
+    "1/8",
+    "1/8",
+    "1/4",
+    "1/4",
+    "1/4"
+  ],
+  "equal_band_boundary": true,
+  "all_tied_leverage": true,
+  "injected_serialized_mutants": [
+    "rank",
+    "quantile",
+    "renderer"
+  ],
+  "limitations": [
+    "The role-swap fixture does not yet verify a legal-looking swapped source/key.",
+    "Mutants are altered result objects, not faulty implementations injected into the real pipeline.",
+    "Actual Markdown renderer and whole report consumer are not implemented."
+  ]
+}

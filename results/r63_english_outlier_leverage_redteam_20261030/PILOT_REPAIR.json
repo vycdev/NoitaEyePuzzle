@@ -1,0 +1,7 @@
+{
+  "utc": "2026-10-30T12:22:09.220387+00:00",
+  "bug": "Counter missing tie returned integer 0 instead of Fraction(0), changing canonical JSON type; no numeric discrepancy in first three witnesses",
+  "fix": "normalize Counter tie mass to Fraction",
+  "pilot_rebuild_only_rerun": "PASS",
+  "gate": "FAILED_CONTROL: diagnostic full pilot repeated the unresolved mismatch; no dependent release"
+}

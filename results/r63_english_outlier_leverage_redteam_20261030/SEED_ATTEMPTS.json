@@ -1,0 +1,7 @@
+{
+  "first_attempt": "FAILED_SETUP: jobs outside the factory's guarded mirror path; no output generated",
+  "first_fix": "Place jobs and outputs inside owned mirror.",
+  "second_attempt": "DISCREPANCY at trial 644200002 R_6_3: pt, source_hash, S, H differ; key and book match. EDIT_NAMESPACE was omitted, so the source factory used its 271000000 default instead of frozen 644000000.",
+  "second_fix": "Set EDIT_NAMESPACE=644000000 and regenerate into a new empty directory; retain the mismatching output.",
+  "control_gate": "The earlier repeated report mismatch already set FAILED_CONTROL; this separate seed check cannot release the main census."
+}
