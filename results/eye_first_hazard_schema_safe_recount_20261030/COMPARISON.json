@@ -1,0 +1,54 @@
+[
+  {
+    "checks": {
+      "early_events": {
+        "equal": true,
+        "historical": 4,
+        "recount": 4
+      },
+      "early_risk": {
+        "equal": true,
+        "historical": 140,
+        "recount": 140
+      },
+      "h1_4": {
+        "equal": true,
+        "historical": "1/35",
+        "recount": "1/35"
+      },
+      "h5_8": {
+        "equal": true,
+        "historical": "5/124",
+        "recount": "5/124"
+      },
+      "late_events": {
+        "equal": true,
+        "historical": 5,
+        "recount": 5
+      },
+      "late_risk": {
+        "equal": true,
+        "historical": 124,
+        "recount": 124
+      }
+    },
+    "setting": "FULL/none",
+    "source": "437 HAZARD.json exact first_h_windows"
+  },
+  {
+    "checks": {
+      "h1_4": {
+        "compatible": true,
+        "historical_rounded": "0.0286",
+        "recount": "1/35"
+      },
+      "h5_8": {
+        "compatible": true,
+        "historical_rounded": "0.0403",
+        "recount": "5/124"
+      }
+    },
+    "setting": "FULL/none",
+    "source": "449 report rounded reference"
+  }
+]
