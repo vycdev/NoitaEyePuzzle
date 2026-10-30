@@ -4,7 +4,7 @@ import sys
 from pathlib import Path
 
 stage = sys.argv[1]
-if stage not in ('pilot', 'main'):
+if stage not in ('pilot', 'main', 'rerun_pilot', 'rerun_main'):
     raise ValueError(stage)
 root = Path(__file__).parent
 with (root / 'generated' / f'{stage}_records.jsonl').open() as stream:
