@@ -1,5 +1,0 @@
-Step 543 derived the sufficient conveyor condition, counted the tiny fork box and reproduced all 864 exact primary moments, but a post-freeze Q80 register-word control failed because the independent adapter used the wrong multiplication direction. The mandated stop leaves the campaign FAILED_CONTROL; the corrected-action diagnostic agrees on all 18 register/book phase curves, and no Eye input or readable text was involved.
-
-| Date / Tier | Idea | Test | Result | Scope |
-|---|---|---|---|---|
-| 2026-10-30 / Tier 1 / conveyor theorem independent audit | Audit transported-reader identity, tiny witnesses and K phase accounting. | Complete symmetry-reduced N6–N8 fork/suffix census, exact paired K/pi phase curves, two-tree rebuild, post-seal producer and physical-register checks. | **FAILED_CONTROL**: Q80 adapter order fails a concrete word. Weighted 00001111 cells 0/0/1,209,600; 864/864 exact totals agree with 504, and corrected-action diagnostic preserves 18/18 register phase pairs. | Sufficient condition only; THROAT and CREASE prove positive rise, no arm proves 1.5 by this bound. No Eye fit, family exclusion, recovery credit or change to 504 stop. |

@@ -1,0 +1,44 @@
+{
+  "arms": [
+    "PIPE6",
+    "PIPE4",
+    "PIPE2",
+    "WB1",
+    "WB4"
+  ],
+  "candidate": "corner count strictly greater than K0 and own null, joints>=K0.",
+  "corner": "All six floors jointly AND45<=S2<=95 AND occ1_4<=6/144 AND occ5_8>=8/144.",
+  "hosts": {
+    "PIPE2": "Context",
+    "PIPE4": "Context",
+    "PIPE6": "Context",
+    "WB1": "Letter-dependent",
+    "WB4": "Letter-dependent"
+  },
+  "interval": "Exact empirical whole-group bootstrap over all8^8 ordered resamples via6435 count vectors, percentile2.5/97.5; full width upper-lower. Planning n=ceil(8*(width/abs(mean))^2), at least6 for exact two-sided signs. Conditional plug-in estimate, not guaranteed power.",
+  "main_base": 548100000,
+  "null_reach": "At least one original joint; own null joints>=K0 joints AND (null median S2 in band OR null median rise leg). Conservative inherited partial-OR veto fixed before pilot.",
+  "partial": "joints>=K0 and S2 median in band with rise leg missing; OR all six medians meet floors and S2 median in band and rise medians meet thresholds but no group corners.",
+  "pilot_base": 548010000,
+  "pilot_kills": "Doubles first; then0/8 joints with K0>=2/8. No retuning.",
+  "power": "K0 vs K0_NULL exact two-sided paired sign-flip p<=.05 on joint floors OR noncommutation. Separately every non-killed arm must have abs(mean early arm-K0 contrast)>full width of its exact group-bootstrap95% percentile interval; any failure stops all as UNPOWERED.",
+  "ranking": "All five eligible frozen arms kept. Distance abs(E[S2]-66)/50 + max(0,early-6/144)/(6/144) + max(0,8/144-late)/(8/144). Exact finite-sum WB moments; fixed8192-fork/book PIPE surrogate forecast. Stable IDS ties.",
+  "source": "Verbatim 511/523 TB3/A+BE3, level3; fresh source/key namespace548000000; one common reset per group.",
+  "verdict_order": [
+    "DOUBLES_KILL",
+    "FLOOR_KILL",
+    "NULL_REACHES",
+    "CANDIDATE",
+    "PARTIAL",
+    "NONE"
+  ],
+  "weights": {
+    "CANDIDATE": "host+3, Heavy-2, next-largest other-1",
+    "FAILED_CONTROL": "none",
+    "NONE": "Heavy+1, Unknown-1",
+    "NO_COVARIANT_ARM": "Heavy+1, Unknown-1",
+    "NULL_REACHES": "none",
+    "PARTIAL": "host+1, Heavy-1",
+    "UNPOWERED": "none"
+  }
+}

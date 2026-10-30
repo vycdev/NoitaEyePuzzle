@@ -1,3 +1,275 @@
+On October 30, 2026, we tested five delayed-update and queued-reader machines using made-up messages from public books.
+Delaying updates alone makes equal resumed letters match during the delay, while a moving reader queue can prevent those early matches after a single changed letter.
+The independent encoders and the complete counting and shuffle controls passed, but the eight-group pilot was too uncertain under its fixed power rule.
+The main experiment stopped without changing family scores, reading any Eye input, or finding readable unknown text.
+The next task is to explain the tradeoff between queue delay, copied-passage survival and later returns before running a larger comparison.
+
+## Step548 Marathon31 — delayed commit and pipelined state
+
+|Date / Tier / ID|Hypothesis / test|Result and limits|
+|---|---|---|
+|2026-10-30 / Tier1 / IM31-WB|Emit D[2a]; afterwards D <- D S T_(oldest); d-letter FIFO, blank T=I. d=1,2,3,4,6. Extension; nearest IM16-BD / IM13-PD.|UNPOWERED pilot. Finite-context covariance afterd common letters;0 extra secret action bits,0 inferred bits. [Report](MARATHON31_DELAYED_COMMIT_20261030.md).|
+|2026-10-30 / Tier1 / IM31-SPLIT|Emit D[2a]; D <- D S A_a B_(oldest), where A_a swaps even sites 2a and 2(a+1 mod41), B_a swaps their odd partners; d=4. New scoped; nearest IM16-BD / IM23-LC8.|CATALOGUE ONLY / NOT RUN. Finite-context covariance after4 common letters;0 extra secret action bits,0 inferred bits. [Report](MARATHON31_DELAYED_COMMIT_20261030.md).|
+|2026-10-30 / Tier1 / IM31-RATCHET|Emit D[2a]; D <- D S T_(sum(last4 letters+1) mod A); shift input into last4. Empty entries contribute0. Extension; nearest IM23-AS8 / IM16-SU.|CATALOGUE ONLY / NOT RUN. Finite-context covariance after4 common letters;0 extra secret action bits,0 inferred bits. [Report](MARATHON31_DELAYED_COMMIT_20261030.md).|
+|2026-10-30 / Tier1 / IM31-PIPE_SUM|Emit D[2((a+sum(pending letters+1)) mod41)]; commit D <- D S T_(oldest); pending d-letter FIFO. d=2,4,6. New scoped; nearest IM21-LF4 / IM16-BD.|UNPOWERED pilot. Finite-context covariance afterd common letters;0 extra secret action bits,0 inferred bits. [Report](MARATHON31_DELAYED_COMMIT_20261030.md).|
+|2026-10-30 / Tier1 / IM31-PIPE_ALT|Emit D[2((a+sum((-1)^j(q_j+1))) mod41)]; same delayed commits, d=4, oldest j=0, blanks contribute0. New scoped; nearest IM21-LF4 / IM16-PR.|CATALOGUE ONLY / NOT RUN. Finite-context covariance after4 common letters;0 extra secret action bits,0 inferred bits. [Report](MARATHON31_DELAYED_COMMIT_20261030.md).|
+|2026-10-30 / Tier1 / IM31-FORWARD|Materialize F=D U_q0 ... U_q(d-1), emit F[2a], shift oldest into D and enqueue a; d=4, blank U=I. Extension; nearest IM13-PD / IM16-BD.|CATALOGUE ONLY / NOT RUN. Finite-context covariance after0 common letters;0 extra secret action bits,0 inferred bits. [Report](MARATHON31_DELAYED_COMMIT_20261030.md).|
+|2026-10-30 / Tier1 / IM31-DUE_TAG|Emit D[2a]; advance S, then apply all due T jobs in increasing insertion order; a queues T_a with deadline t+1+(a mod3). New scoped; nearest IM13-PD / IM16-BD.|CATALOGUE ONLY / NOT RUN. Finite-context covariance after3 common letters;0 extra secret action bits,0 inferred bits. [Report](MARATHON31_DELAYED_COMMIT_20261030.md).|
+|2026-10-30 / Tier1 / IM31-PAIR_STAMP|Emit D[2a]; D <- D S T_((q0+2q1+3) mod A), q=(last2 input letters), initial(-1,-1), then shift a. New scoped; nearest IM13-PD / IM16-SU.|CATALOGUE ONLY / NOT RUN. Finite-context covariance after2 common letters;0 extra secret action bits,0 inferred bits. [Report](MARATHON31_DELAYED_COMMIT_20261030.md).|
+|2026-10-30 / Tier1 / IM31-SORT_WINDOW|Emit D[2a]; D <- D S T_(median_lower(last4) mod A); blanks=-1 mapped to identity; shift a. New scoped; nearest IM13-PD / IM23-LQ8.|CATALOGUE ONLY / NOT RUN. Finite-context covariance after4 common letters;0 extra secret action bits,0 inferred bits. [Report](MARATHON31_DELAYED_COMMIT_20261030.md).|
+|2026-10-30 / Tier1 / IM31-DARK_EXPOSURE|Emit D[2a]; D <- D S (T_q0 T_q1 T_q0^-1), q=last2, blank T=I; shift a. New scoped; nearest IM16-SU / IM23-CW8.|CATALOGUE ONLY / NOT RUN. Finite-context covariance after2 common letters;0 extra secret action bits,0 inferred bits. [Report](MARATHON31_DELAYED_COMMIT_20261030.md).|
+|2026-10-30 / Tier1 / IM31-DARK_DRY|Emit D[2a]; if last3 inputs all equal, D <- D S T_a; otherwise D <- D S; shift a. Extension; nearest IM16-SU / IM14-EB.|CATALOGUE ONLY / NOT RUN. Finite-context covariance after3 common letters;0 extra secret action bits,0 inferred bits. [Report](MARATHON31_DELAYED_COMMIT_20261030.md).|
+|2026-10-30 / Tier1 / IM31-PIPE_ENDPOINT|Emit D[2((a+q_newest-q_oldest) mod41)]; commit oldest, d=4; blanks=-1 contribute0 to each endpoint via x+1. New scoped; nearest IM21-LF4 / IM16-BD.|CATALOGUE ONLY / NOT RUN. Finite-context covariance after4 common letters;0 extra secret action bits,0 inferred bits. [Report](MARATHON31_DELAYED_COMMIT_20261030.md).|
+|2026-10-30 / Tier1 /548-theory|Test early-zero and settling for delayed commits; exact490 moment clock.|Unconditional early-zero REFUTED: K=1 gives equality1 at lags1..d for WB. PIPE moving-reader queue gives0 under isolated K=1; fixed relabelling after d common letters. Passage suffix loses up to d letters;18/13 floors must be recounted.|
+|2026-10-30 / Tier1 /548-controls|Independent encoders, exact moments, serialized finalizer and actual null fixtures before pilot.|PASS1,384,299 toy cases/9,714,474characters;295,740 fixed-map transitions;2,736 PIPE-zero and396 WB-one ticks;70 finalizer paths and5 originals+5 full null routes pass.|
+|2026-10-30 / Tier1 /548-pilot|8whole groups/arm, paired K0 and own protected-block null; exact signs plus early-contrast width gate.|UNPOWERED: K0NC p=.0078125, but PIPE4/6 mean early contrast−.051215 has interval width.097222; planning29groups, PIPE2 planning52. PIPE4 joint5/8,K0=5/8,own-null5/8; S2=106,E8=.059285,occ0/.048611. No32-group main, retuning, weight change, Eye fit or readable unknown text.|
+
+NEXT: Derive a source-conditioned bound linking PIPE4/PIPE6 queue settling, passage-floor survival and delayed return mass before a larger synthetic cohort.
+
+## Incoming lane handoffs folded at step548
+
+The following are administrative imports; their original limits and historical NEXT statements remain scoped to their source tasks.
+
+### Imported step527_IDEAS_ROWS
+
+On the original 64 paired groups, LF4’s four fixed S2 strata contain 26, 26, 11 and 1 groups, and the return gap is exactly 2,703 = 5,258 K0-only losses minus 2,555 LF4-only gains on common persistent deck paths. The lowest two strata have similar normalized reader-bank coincidence availability, while LF4 passes all six floors in 4 of 26 low-tail groups and every one of the 10 low-tail K0-only joint successes includes a triangle-support failure; this is fixed-cohort description with shared factories/discovery/evaluation and a preserved initial-pilot metadata-freeze qualification.
+
+| Date / step | Tier | Idea / scope | Result | Controls / limits | Evidence |
+|---|---|---|---|---|---|
+| 2026-10-30 / 527, queue166 | 1 | Conditional low-S2 anatomy on the original 64 step305 paired K0/LF4 groups; fixed 0–44 / 45–66 / 67–95 / >=96 strata, all 36 dyads, lags1–32 split1–8/9–32 | DESCRIPTIVE; no cipher SIGNAL. n26/26/11/1; K0/LF4 S2 5915/3212, gap2703=5258−2555, both657/neither65258 on73728 common opportunities. Equal-effective-reader contribution+3013 (111.47%), different-reader−310 (−11.47%); low-tail+1357−66=1291. Low/middle reader-bank densities2.0876%/2.0776%, same-site densities12.686%/13.722%. | Actual source/key closure authenticated and regenerated; paired persistent paths identical at every tick; independent inverse-location/decode and ciphertext-only counters agree. Conditioning is not causal or independent replication; no new draws, law/reader repair, dose or Eye access. | [Report](LF4_LOW_S2_PAIRED_ANATOMY_20261030.md), [tables](../results/lf4_low_s2_paired_anatomy_20261030/TABLES.json), [group rows](../results/lf4_low_s2_paired_anatomy_20261030/GROUPS.csv) |
+| 2026-10-30 / 527, queue166 | 1 | Own-passage structure-floor intersection and overlap density | LF4 joint4/26,6/26,3/11,0/1 versus K0 12/26,14/26,6/11,0/1. All23 K0-only joint groups fail LF4 triangle support;19 solely triangle, low-tail10/10 and9/10. Own positive triangles6660K0/4559LF4, zero geometric conflicts; low-tail mean overlap26.605/24.948 and density.768/.786. | Passage detection and six-floor graph evaluator shared; own ciphertext witnesses and independently recomputed arrows/triangle geometry. No transferred witness; agrees with380 support-versus-conflict scope, not independent mechanism evidence. | [Numerical report](../results/lf4_low_s2_paired_anatomy_20261030/NUMERICAL_REPORT.md), [group rows](../results/lf4_low_s2_paired_anatomy_20261030/GROUPS.csv) |
+| 2026-10-30 / 527, queue166 | 1 | Full serialized instrument, original-field reproduction and empty rebuild | Legal fixtures cover all four return classes, both gap signs, requested/effective reader distinctions, empty/unequal histories, guards, fork/lag bounds and zeroS2.13 structural/semantic faults rejected;128 original closed rows and all paired raw fields exact;128 CSV rows×26columns,6 original aggregate cells and3 sign dictionaries exact. Complete source/key/physical/opportunity/stratum/floor/table/prose rebuild and standalone replay pass. | Initial pilot stopped on dictionary book metadata; corrected controls and replacement freeze precede completed pilot/census, but not all initial pilot physical values. Initial code/seal/partial outputs preserved, no unqualified initial-freeze claim. One post-seal exact CSV-format code read preceded its allowlist addendum. No failed arithmetic/sensitivity was promoted; sparse strata remain sparse. | [Controls](../results/lf4_low_s2_paired_anatomy_20261030/CONTROLS.json), [freeze](../results/lf4_low_s2_paired_anatomy_20261030/FREEZE.json), [historical tables](../results/lf4_low_s2_paired_anatomy_20261030/HISTORICAL_TABLES.json), [standalone](../results/lf4_low_s2_paired_anatomy_20261030/STANDALONE_REPRODUCTION.json) |
+
+NEXT: Lane 1 integrate these pending rows and close queue166 with its fixed-cohort limitations; do not reopen reader repair or draw more sparse-tail groups.
+
+### Imported step530_IDEAS_ROWS
+
+| 530 | Tier 1 | Independent N=3 coset local-spectrum census | Complete 1,336,336 partial-map tuples; 0 false general or single-cycle rejections; 0 and 6,804 globally impossible local survivors, respectively; full census rebuild agrees. | Finite necessary-condition verification only; no N=83 completion or recovery claim. |
+| 530 | Tier 1 | Step 210 target certificate replay | 11 component spectra match on 81 receipt-derived arrows; 91 witness arithmetics conditionally pass. | INCOMPLETE: permitted TARGET.json lacks two original arrows and the original map file is forbidden; independent full-target validation is blocked. |
+
+All three-label partial-map combinations were checked and the full count was reproduced, with no valid examples rejected. The later 83-label receipt is missing two original arrows, so its complete local spectra and certificates could not be independently verified against the original maps.
+
+### Imported step534_IDEAS_ROWS
+
+# Step534 lane4 handoff
+
+| Tier | Idea | Result | Scope and report |
+|---|---|---|---|
+| 1 / step534 | Retain unused-image inverse-index weight classes in the protected-null quotient | PROVED sufficient iid orbit quotient with ∏d_c! lifts, unused/unused color swaps, exact stationary/component and zero-weight treatment; not claimed minimal. Final frozen21-case N3–N6 census:2508 full P,229 augmented states,85488 ordered index settings; all84 rational horizons and168 C1/C3 packet comparisons have discrepancy0. | [Report](WEIGHTED_INDEX_NULL_QUOTIENT_AND_BOUNDS_20261030.md); full rebuild and10 deterministic controls/8 rehashed semantic faults pass. A preliminary overlap was preserved and replaced before the final fresh-suite freeze; no fresh credit for that preliminary run. |
+| 1 / step534 | Bound iid floor-index versus ideal-index paths without a mixing assumption | N83,M2^32 exact proposal-path TV upper≤0.000004924663979610 at2048 and≤0.000019698655918440 at8192, uniformly over original-H feasibility. Separate full-call fill bound and explicit conditioning inequality; only a vacuous production success lower is supplied. | No production packet/physical horizon study, Eye read/regrade, literal-PRNG probability/mixing, uniform-packet claim, family-weight or recovery-gate credit. |
+
+The weighted quotient is exact for the stated iid laws, and its finite implementation reproduces every full-state transition and tested horizon while sometimes reducing the state space substantially. The iid floor bias is tightly bounded before filling, but weighted fills and successful-packet conditioning need their own bounds, and a fixed PRNG tag receives no probability certificate.
+
+NEXT: Derive a feasibility-aware lower bound on finite-cap completion success, first on fresh synthetic finite carriers, to make the iid successful-packet TV bound informative without changing the sampler.
+
+### Imported step542_IDEAS_ROWS
+
+# Step 542 handoff
+
+Tier 1 | Repeat estimator power and provenance | QUALIFIED AGREES | 128 synthetic packets; 955764/2847396321 = 106196/316377369 conditional power, 2,952 accepted windows match, byte-identical regenerated packets; post-exposure tests pass. Source ancestry traces inherited, added, incidental and false support in complete Venn cells; pre-pilot freeze and blinded ordering were incomplete, so no downstream or recovery-gate credit.
+
+All zero-dose packets have accepted windows, and most zero-dose raw post endpoints have verified inherited support. Added-copy support rises while inherited support falls across matched arms, helping explain the small union increment in these saved groups without establishing a causal cipher-family result.
+
+### Imported step543_IDEAS_ROWS
+
+Step 543 derived the sufficient conveyor condition, counted the tiny fork box and reproduced all 864 exact primary moments, but a post-freeze Q80 register-word control failed because the independent adapter used the wrong multiplication direction. The mandated stop leaves the campaign FAILED_CONTROL; the corrected-action diagnostic agrees on all 18 register/book phase curves, and no Eye input or readable text was involved.
+
+| Date / Tier | Idea | Test | Result | Scope |
+|---|---|---|---|---|
+| 2026-10-30 / Tier 1 / conveyor theorem independent audit | Audit transported-reader identity, tiny witnesses and K phase accounting. | Complete symmetry-reduced N6–N8 fork/suffix census, exact paired K/pi phase curves, two-tree rebuild, post-seal producer and physical-register checks. | **FAILED_CONTROL**: Q80 adapter order fails a concrete word. Weighted 00001111 cells 0/0/1,209,600; 864/864 exact totals agree with 504, and corrected-action diagnostic preserves 18/18 register phase pairs. | Sufficient condition only; THROAT and CREASE prove positive rise, no arm proves 1.5 by this bound. No Eye fit, family exclusion, recovery credit or change to 504 stop. |
+
+### Imported step544_IDEAS_ROWS
+
+| Tier | Item | Result |
+|---|---|---|
+| 1 | Independent minimum faithful register escape audit, step 544 | FAILED_CONTROL: frozen certificate consumer rejects its own tuple/list JSON round trip; 144 provisional collision tuples are not certified, and comparison/rebuild stopped. |
+
+A global faithful nonabelian action with full future coverage requires at least six states; at six, the escape requires at least three inputs and five outputs. The frozen audit failed its serialization control, so its numerical census and the earlier witness have not been independently certified in this run.
+
+### Imported step545_IDEAS_ROWS
+
+# Step 545 pending Tier 1 handoff
+
+| Step | Finding | Verdict | Receipt |
+|---|---|---|---|
+| 545 | Independent finite K0 labelled-map refinement reproduces 51,600 maps from 51,840 N5/A2 representatives (240 doubletons) and 1,658,880 singleton maps at N5/A3; physical samples and replay agree. | Numerical agreement; prospective freeze failed because initial census preceded controls and freeze. | notes/K0_WF11_MAP_COUNTS_INDEPENDENT_AUDIT_20261030.md |
+| 545 | WF11 N83 selector maps are identifiable by reset anchors and anchor continuations: 6806×2^(A−3) for legal A3–A41; N4/N5 A3 remain empty. | Analytic proof and enumerated A3–A5 agreement; no Eye-length unicity or recovery credit. | results/k0_wf11_map_counts_independent_audit_20261030/ |
+
+The independent counts match step 482, including its empty small WF11 supports, and the WF11 identification experiment distinguishes all legal selector tuples on its stated domain. The first numerical census ran before the requested freeze, so the subsequent reproducible rebuild cannot be treated as a prospective frozen-control pass.
+
+### Imported step549_IDEAS_ROWS
+
+| Step 549 / Tier 1 | Independently recount the N7 language-prior tie-break and calculate exact prospective power. | Reimplemented A/B2 scoring and material tie classification on saved synthetic catalogues; exact rational null, repeated observed widths, and all-width-two sensitivity. | MATCH: 40/88 ties, 26 wins versus 19.333 expected, p=.0245203, threshold 28 and power 31.4314%; 80% n*=561/182/90/52/33 for true win rates .55/.60/.65/.70/.75. | [Report](N7_TIEBREAK_INDEPENDENT_RECOUNT_20261030.md); no readable text or recovery-gate credit. |
+
+An independent analysis reproduced step 531's reported N7 tie-break numbers using its saved synthetic catalogues and model. Exact power projections depend on the assumed tie-width schedule and win rate; no readable text appeared.
+
+### Imported step550_IDEAS_ROWS
+
+# Step 550 handoff
+
+| Tier | Idea | Outcome | Evidence |
+|---|---|---|---|
+| 1 | Natural sharing spectrum under exact step 532 source without planting | Exact source conflicts with no planting; supplemental 288-packet unplanted diagnostic completed | [report](NATURAL_SHARING_SPECTRUM_20261030.md) |
+
+The exact step 532 source deliberately inserts repeated motifs, so it cannot simultaneously be the requested unplanted baseline. A separately labeled reconstruction passes controls and a 16-packet pilot; across 288 packets its median length-8 total coverage is 61.71% English and 61.65% Finnish, dominated by aligned common-base sharing.
+
+### Imported step551_IDEAS_ROWS
+
+| 551 | Feasible positive repeat fixtures | Tier 1 synthetic control | PASS: exact boundary-aware multiset DP; six count-matched positives, minimum shuffle p 0.01545; 16 shuffles/body pass, infeasible tail NULL_CAP, null unchanged; eight JSON artifacts rebuild exactly. No Eye input or readable text. |
+
+Step 541's tail has only one valid order, making its 10,000-proposal shuffle practically certain to fail. Six new synthetic fixtures preserve their protected prefixes and body counts while providing provable repeat-score increases and feasible shuffle probabilities; they do not establish power on natural packets.
+
+### Imported step553_IDEAS_ROWS
+
+| Tier | Result | Evidence |
+|---|---|---|
+| 1 | Faithful global nonabelian collision escape: minimal six-state S3 witness uses five outputs and three inputs; 144 fixed-representative reader/update tuples certified. Same-input merging is impossible; cross-input update collisions can immediately rejoin. | [Step 553](MINIMUM_FAITHFUL_REGISTER_ESCAPE_V2_20261030.md) |
+| 1 | Step 496 minimum and witness independently agree; generated finite-window or disconnected maps are a different scope. | [Step 553](MINIMUM_FAITHFUL_REGISTER_ESCAPE_V2_20261030.md) |
+
+The repaired audit confirms the six-state example and its 144 counted variants under the stated global symmetry rules. It finds no readable text and does not test the Eye messages.
+
+### Imported step556_IDEAS_ROWS
+
+# Step 556 pending Tier 1 rows
+
+| Tier | Result | Scope | Evidence |
+|---|---|---|---|
+| 1 | RISE_DIFFUSE | Unmasked Eye occupancy rises 4/144 to 11/144; all single pair/body removals retain the rise. Five pairs or three bodies are the minimum carrier sets; opening and endpoint masks alter the result. Descriptive, exposed, not cipher evidence. | `notes/EYE_OCCUPANCY_RISE_JACKKNIFE_20261030.md`; `results/eye_occupancy_rise_jackknife_20261030/` |
+
+The early rise is spread across several pairs and bodies, although E1/W1 and E4/E5 each have the largest pair-level effect. Removing fixed openings and repeat endpoints changes which removals erase the rise, so the diffuse verdict applies to the unmasked census only.
+
+### Imported step557_IDEAS_ROWS
+
+# Step 557 pending Tier 1 rows
+
+| Tier | Finding | Evidence | Status |
+|---|---|---|---|
+| 1 | Canonical K0 all-book stream run-statistic band | 1/384 Lmax ≥13 (95% descriptive CP .0066%–1.4423%); nearest-rank Lmax 2/3/7; joint Lmax ≥13 and RF ≥26/83 0/384; pair-deleted 1/384 | K0_13RUN_RARE under the requested fixed-stream rule; no automatic scoreboard promotion |
+
+The saved K0 stream produced one run of at least 13 in 384 synthetic groups, and its RF was below the Eye's 26/83 threshold. This is a descriptive reference for the fixed books and source law; it does not establish a cipher exclusion or recover readable text.
+
+### Imported step558_IDEAS_ROWS
+
+# Step 558 pending IDEAS rows
+
+| Tier | Finding | Status | Evidence |
+|---|---|---|---|
+| 1 | Literal cross-body sharing in nine pinned books under independent windows, consecutive chunks, and a minimal shared-opening skeleton; letter and word shuffles | SPECTRUM_MEASURED; descriptive synthetic baseline, no Eye comparison | [Report](NATURAL_SHARING_SPECTRUM_UNPLANTED_20261030.md); [per-book summaries](../results/natural_sharing_spectrum_unplanted_20261030/SUMMARY.json) |
+
+Ordinary prose frequently contains cross-body repeats of eight characters, particularly in consecutive chunks, while median coverage at 16 and 32 characters is zero in both unplanted sources. The explicit shared-opening skeleton creates about 12.85% median coverage at length 16, and word shuffling often retains some eight-character sharing; these results do not compare or fit Eye ciphertext.
+
+### Imported step559_IDEAS_ROWS
+
+# Step 559 pending Tier 1 rows
+
+| Tier | Result | Evidence |
+|---|---|---|
+| 1 | FLOORS_AGREE: 384/384 synthetic graph records and decisions match; six passes 359/377/369/347/366/192, joint 179. | notes/K0_FLOOR_TRUTH_TABLE_BANDS_20261030.md |
+| 1 | Triangle floor binds most: 337 pass without it; passages/closure strongest pair phi 0.808140. | results/k0_floor_truth_table_bands_20261030/SUMMARY.json |
+
+An independent recount matched all six recorded floor statistics and decisions across the synthetic reference stream. Triangle support was the main constraint, and passage count and closure were strongly associated; the stream and passage discovery remain shared dependencies.
+
+### Imported step560_IDEAS_ROWS
+
+# Step 560 pending IDEAS rows
+
+| Tier | Idea | Result | Evidence |
+|---|---|---|---|
+| 1 | Separate phrase order from vocabulary in canonical K0 on paired natural, word-shuffled and letter-shuffled sources. | UNPOWERED: the eight-group pilot's NAT−LSH S2 mean was −2.5 (SD 29.86); projected 32-pair p=.639, so the frozen gate stopped the main experiment. Order and occupancy verdicts remain UNPOWERED. | [Report](K0_WORD_ORDER_SOURCE_SPLIT_20261030.md) |
+
+The pilot could not reliably distinguish natural prose from letter-shuffled prose at the proposed sample size. The requested word-order and occupancy comparisons therefore remain unanswered; independent scorer and shuffle controls passed, and no readable text appeared.
+
+### Imported step561_IDEAS_ROWS
+
+| 561 | Cross-body repeat fixtures and 541 menu rehearsal | Tier 1 synthetic control | MENU_PARTIAL: six feasible positives have proven contrast rises 72–144 and measured 72–594; both cross-body contrast entries detect all six; within-only and identity controls pass; all 17 artifacts rebuild. Long-fraction z is dead because its range is [0,1] with SD floor 1. No Eye input or readable text. |
+
+Six synthetic cross-body examples now test the opportunity-matched contrast without the within-body periodicity that overwhelmed step 551's fixtures. The full statistic menu completes, but its long-window fraction can never meet the stated z ≥ 2 detection rule, so the menu needs a separately authorized revision before use.
+
+### Imported step562_IDEAS_ROWS
+
+# Step 562 handoff
+
+| Tier | Idea / test | Result | Evidence |
+|---|---|---|---|
+| 1 | Independent nine-book natural fork-duration census | NATURAL_K_AGREES: all 5,775,609 fork counts and every per-book histogram match 490; equal-book EN/FI mean K 13.3313/13.7686 and P(K≤4) .28487/.29939. | notes/NATURAL_FORK_DURATION_RECOUNT_20261030.md; results/natural_fork_duration_recount_20261030/ |
+| 1 | Natural U1/U2 cross-body initial-prefix fork durations, 512 packets per language/source | Early 1–4 mass exceeds late 5–8 in all four descriptive samples; Finnish early mass is about four points below the whole-book equal-book mixture. | results/natural_fork_duration_recount_20261030/FRAMED.json |
+
+An independent counter reproduced the earlier book counts and duration distributions exactly, after fixing an unintended repeated-padding control fixture. Naturally shared body prefixes also showed more short than longer divergences in these samples, but the comparison uses different selection rules and does not test Eye ciphertext.
+
+### Imported step563_IDEAS_ROWS
+
+| Tier | Task | Result | Evidence |
+|---|---|---|---|
+| 1 | K0 all-book post-fork occupancy and E8 decomposition | E8_EXCESS_BROAD; rise 211/384; pooled E8 13477/32005 | [Step 563](K0_POSTFORK_LAG_PROFILE_20261030.md) |
+
+Across 384 synthetic K0 groups, just over half rose from lags 1–4 to 5–8, and the pooled return share through lag 8 was 42.1%. The excess over the 22.7% reference was spread across early lags rather than meeting the stated lag-1/2 spike rule; this is descriptive and does not fit a key to the Eyes.
+
+### Imported step564_IDEAS_ROWS
+
+# Step 564 pending IDEAS rows
+
+| Tier | Task | Result | Evidence |
+|---|---|---|---|
+| 1 | LF4-TC6 versus K0 cohort-median bands by group size | SEPARATES_BY_16; E8 held-out resample accuracy 99.1% / 99.95% / 100% at 8 / 16 / 32, conditional on 32 LF4 and 384 K0 saved groups | notes/LF4_K0_BAND_WIDTHS_BY_GROUP_SIZE_20261030.md |
+
+The saved synthetic groups have separated E8 median bands at all three sizes, while S2 and occupancy-difference bands overlap. The train and test bootstrap cohorts reuse the same original groups, so independent matched-source groups are needed to assess generalization.
+
+### Imported step565_IDEAS_ROWS
+
+| 2026-10-30 / Tier1 / step565 | Independent discovery detector against specified stage-1 controls. | Eye deterministic count and synthetic 0/3/10, shuffled and length-boundary fixtures. | FAILED_CONTROL; Eye 18 and five A–E coordinates, but planted 10 produced 8 initially and the single corrected rerun produced 15/190 for expected 3/10. | Fixture design error; stage gate forbids recount or definition verdict; no fit or recovery credit. [Report](PASSAGE_DISCOVERY_REDTEAM_20261030.md). |
+
+The Eye control found 18 passages including the five named coordinate tuples, but the synthetic planted-passage controls failed on both attempts. No 384-group recount or sensitivity measurement was authorized after that failure.
+
+### Imported step567_IDEAS_ROWS
+
+# Step 567 — pending Tier 1 rows
+
+| Tier | Test | Result | Interpretation |
+|---|---|---|---|
+| 1 | Natural cross-body sharing in step 515 K0 and step 381 LF4 TC5/TC6 source plaintexts, with planned pair openings masked | REFERENCE_PASSAGE_REUSE; all 384 K0 and 80 LF4 arm records exceed the corresponding step 558 U2 unmasked ≥16 p95. Masked ≥16 medians EN/FI: K0 33.30/34.27%; LF4 33.89/35.44%. | BEYOND on these fixed synthetic sources; source sharing is substantial, with no Eye fit or gate credit. |
+| 1 | K0 groupwise masked ≥16 sharing against saved S2, E8 and reconstructed step 557 Lmax | Spearman +.0710, −.0637, +.0305, respectively (n=384). | Weak associations do not explain groupwise variation; no causal exclusion. |
+
+The reference streams share far more text outside their planned openings than the step 558 U2 comparison threshold. This sharing measure has little rank association with the three saved K0 statistics, so the measurements do not establish that it explains their variation.
+
+### Imported step568_IDEAS_ROWS
+
+# Step 568 pending Tier 1 rows
+
+| Tier | Observation | Evidence | Scope |
+|---|---|---|---|
+| 1 | SAME_MECHANISM: insufficient distinct labels on aligned triangle overlaps classified 188/192 K0 and 22/24 LF4-TC6 triangle failures. | Independent counter matches 384 K0 flags, 32 TC6 values, Eye 25/0 and toy expectations; complete rebuild matches. | Descriptive, fixed saved groups and detector, no family weights or Eye fit. |
+| 1 | Joint floor passes K0/TC6 are 329/384 and 21/32 at triangle 20; 179/384 and 6/32 at 25; 12/384 and 0/32 at 30. | Zero or one allowed directed conflict gives the same results; Eye support margins +5, 0, -5. | Threshold sensitivity, not a recovery gate or cipher signal. |
+
+Both families usually fail because no aligned triangle carries 25 distinct labels, although that classification does not prove the underlying cause. The K0–TC6 joint-floor gap changes with the chosen threshold and remains positive at all three tested thresholds.
+
+### Imported step570_IDEAS_ROWS
+
+| 570 | Tier 1 | Fresh LF4-TC6 versus K0, matched book/language allocation and frozen 564 E8 thresholds | FRESH_SHIFTS: 64 fresh groups per family; Eye S2 outside LF4 32-group band, E8 inside; K0 excludes Eye E8; 12/64 versus 30/64 joint six-floor passes; triangle most binding. Individual E8 correct 41/64 versus 57/64; disjoint 32-group medians 2/2 per family. Two medians per family give unstable descriptive bands, not a population interval. | notes/LF4_K0_FRESH_REPLICATION_20261030.md |
+
+Fresh matched samples retained the E8 separation at disjoint cohort sizes, but the Eye's S2 and late occupancy fell outside the observed LF4 32-group range. The range contains only two cohort medians per family, so a larger independent sample is needed to assess its stability.
+
+### Imported step572_IDEAS_ROWS
+
+# Step 572 pending IDEAS rows
+
+| Tier | Task | Result | Evidence |
+|---|---|---|---|
+| 1 | Eye post-fork lag bins versus K0 and LF4-TC6 | EYE_LAGS_FIT_NEITHER under independent-tick parametric bootstrap; leave-one-group-out accuracy 89.45%; empirical Eye upper-tail ranks .491/.697 show the independent-tick reference is not group-calibrated | notes/EYE_LAG_PROFILE_VS_FAMILIES_20261030.md |
+
+The Eye's lag 2 deficit drives its largest K0 deviance contribution, while its lag 9–16 deficit drives the largest LF4-TC6 contribution. Both saved-family empirical distributions contain the Eye's deviance comfortably, so the bootstrap verdict cannot establish a family exclusion.
+
+### Imported step574_IDEAS_ROWS
+
+# Step 574 pending Tier 1 rows
+
+| Tier | Idea / test | Result | Evidence |
+|---|---|---|---|
+| 1 | Fixed cross-body ciphertext isomorph coverage with pair openings masked, compared with K0 and LF4-TC6 source factories | REFERENCE_UNDERSHARES for both at selected C24; proxy gate K0 rho=.3822, Eye 69.666% versus K0 25.672–64.011% and LF4 16.903–41.009%. Matched sample counts 10 and 0 are too few. Descriptive only; no readable text or recovery credit. | [Report](CIPHERTEXT_ISOMORPH_COVERAGE_SPECTRUM_20261030.md) |
+
+The Eye's length-24 pattern coverage is higher than the central bands of both saved factories, and the proxy correlates with synthetic plaintext sharing under those factories. Very few groups match the Eye's coverage, so the associated S2 and E8 bands cannot support a useful matched comparison.
+
+## Previous daily summary retained
+
 On October 30, 2026, we froze ten ways to measure extra copied passages before testing any new book-based packets.
 The made-up positive packet increased one repeat score from zero to 5,183, but its alternating two-symbol tails could not complete the required random-shuffle check.
 Because the fixed control rule requires a stop on that failure, the study ended before measuring detection power or natural reference bands.

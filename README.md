@@ -1,9 +1,9 @@
 # Noita Eye Messages
 
-**Unsolved; no readable Eye text or key recovered.** [Step541](notes/FORCED_REPEAT_INCREMENTAL_STATISTIC_20261030.md) stops **FAILED_CONTROL** before development or Eye access.
+**Unsolved; no readable Eye text or key recovered.** [Step548: Marathon31](notes/MARATHON31_DELAYED_COMMIT_20261030.md) stops **UNPOWERED** after its synthetic eight-group pilot.
 
-Ten candidate repeat statistics were frozen, but the positive fixture exhausted its 10,000-proposal protected-shuffle cap. Its repeat score increases from0 to5,183 as guaranteed; its two-symbol tails make the full normalization route impractical. No statistic was selected, no detection dose or natural band was measured, and Eye cache reads remain0. The scoreboard is unchanged and forced-repeat is parked through step551 inclusive.
+Five delayed-update and queued-reader arms passed exact encoder and complete null controls. Plain update delay does not ensure zero early returns; the moving-reader variant proves it for an isolated one-letter fork. PIPE4 retained K0's5/8 joint-floor rate but had S2=106 and late occupancy7/144, while its early-effect uncertainty failed the fixed power rule. No main cohort, Eye access or family-score change followed.
 
-[Step532](notes/FORCED_REPEAT_EYE_VS_NATURAL_V2_20261030.md) remains ESTIMATOR_INSENSITIVE, [step517](notes/CIPHERTEXT_ONLY_N11_LAZY_PATH_DISCOVERY_20261030.md) remains NO_DISCOVERY_GAIN, and [step510](notes/W1_E2_COSET_PACKED_GEN_DECISION_20261030.md) remains UNINFORMATIVE. Their outcomes are preserved. Lane1 folds incoming administrative handoffs into the [ledger](notes/IDEAS.md), retaining each reported control and timing limit.
+Lane1 folded26 pending handoffs into the [research ledger](notes/IDEAS.md), preserving their control, source and timing qualifications. Earlier forced-repeat, solver and coset results and rest rules remain recorded there. See the [research map](research-map.html) and [98% plus proven-equivalence gate](AGENTS.md).
 
-Next: verify incremental inverse-card constraints on tiny synthetic examples while forced-repeat rests. See the [research map](research-map.html) and [98% plus proven-equivalence gate](AGENTS.md).
+Next: derive a source-conditioned bound connecting queue settling, passage survival and delayed return mass before a larger synthetic comparison.

@@ -1,3 +1,0 @@
-| 551 | Feasible positive repeat fixtures | Tier 1 synthetic control | PASS: exact boundary-aware multiset DP; six count-matched positives, minimum shuffle p 0.01545; 16 shuffles/body pass, infeasible tail NULL_CAP, null unchanged; eight JSON artifacts rebuild exactly. No Eye input or readable text. |
-
-Step 541's tail has only one valid order, making its 10,000-proposal shuffle practically certain to fail. Six new synthetic fixtures preserve their protected prefixes and body counts while providing provable repeat-score increases and feasible shuffle probabilities; they do not establish power on natural packets.

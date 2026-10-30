@@ -1,4 +1,0 @@
-| 530 | Tier 1 | Independent N=3 coset local-spectrum census | Complete 1,336,336 partial-map tuples; 0 false general or single-cycle rejections; 0 and 6,804 globally impossible local survivors, respectively; full census rebuild agrees. | Finite necessary-condition verification only; no N=83 completion or recovery claim. |
-| 530 | Tier 1 | Step 210 target certificate replay | 11 component spectra match on 81 receipt-derived arrows; 91 witness arithmetics conditionally pass. | INCOMPLETE: permitted TARGET.json lacks two original arrows and the original map file is forbidden; independent full-target validation is blocked. |
-
-All three-label partial-map combinations were checked and the full count was reproduced, with no valid examples rejected. The later 83-label receipt is missing two original arrows, so its complete local spectra and certificates could not be independently verified against the original maps.

@@ -1,0 +1,180 @@
+{
+  "Eye_input_reads_hashes_fits": 0,
+  "authoritative": true,
+  "diagnostic_labels": "PILOT_SUMMARY six-way arm labels are arithmetic diagnostics only. They do not override the binding global UNPOWERED stop or authorize weights.",
+  "family_weights_changed": false,
+  "gate_credit": 0,
+  "main": "NOT_RUN_RULE_STOP",
+  "pilot": {
+    "K0_joint_count": 5,
+    "baseline_powered": true,
+    "early_contrasts": {
+      "PIPE2": {
+        "bootstrap_count_vectors": 6435,
+        "differences": [
+          0.020833333333333336,
+          -0.006944444444444441,
+          -0.04861111111111111,
+          -0.1736111111111111,
+          -0.034722222222222224,
+          0.048611111111111105,
+          -0.0625,
+          -0.013888888888888888
+        ],
+        "interval95": [
+          -0.08072916666666666,
+          0.005208333333333333
+        ],
+        "interval_width": 0.08593749999999999,
+        "mean_difference": -0.033854166666666664,
+        "needed_groups_observed_width": 52,
+        "ordered_resamples": 16777216,
+        "pass_gate": false,
+        "scope": "Exact empirical whole-group bootstrap; conditional observed-effect planning, no universal power claim."
+      },
+      "PIPE4": {
+        "bootstrap_count_vectors": 6435,
+        "differences": [
+          -0.006944444444444441,
+          -0.05555555555555555,
+          -0.0625,
+          -0.18055555555555555,
+          -0.09027777777777778,
+          0.013888888888888895,
+          -0.09027777777777778,
+          0.0625
+        ],
+        "interval95": [
+          -0.10069444444444443,
+          -0.0034722222222222203
+        ],
+        "interval_width": 0.09722222222222221,
+        "mean_difference": -0.051215277777777776,
+        "needed_groups_observed_width": 29,
+        "ordered_resamples": 16777216,
+        "pass_gate": false,
+        "scope": "Exact empirical whole-group bootstrap; conditional observed-effect planning, no universal power claim."
+      },
+      "PIPE6": {
+        "bootstrap_count_vectors": 6435,
+        "differences": [
+          -0.006944444444444441,
+          -0.05555555555555555,
+          -0.0625,
+          -0.18055555555555555,
+          -0.09027777777777778,
+          0.013888888888888895,
+          -0.09027777777777778,
+          0.0625
+        ],
+        "interval95": [
+          -0.10069444444444443,
+          -0.0034722222222222203
+        ],
+        "interval_width": 0.09722222222222221,
+        "mean_difference": -0.051215277777777776,
+        "needed_groups_observed_width": 29,
+        "ordered_resamples": 16777216,
+        "pass_gate": false,
+        "scope": "Exact empirical whole-group bootstrap; conditional observed-effect planning, no universal power claim."
+      },
+      "WB1": {
+        "bootstrap_count_vectors": 6435,
+        "differences": [
+          0.013888888888888888,
+          0.11805555555555555,
+          0.11805555555555555,
+          0.15277777777777776,
+          0.125,
+          0.0069444444444444475,
+          0.2222222222222222,
+          0.125
+        ],
+        "interval95": [
+          0.06510416666666667,
+          0.1545138888888889
+        ],
+        "interval_width": 0.08940972222222222,
+        "mean_difference": 0.11024305555555555,
+        "needed_groups_observed_width": 6,
+        "ordered_resamples": 16777216,
+        "pass_gate": true,
+        "scope": "Exact empirical whole-group bootstrap; conditional observed-effect planning, no universal power claim."
+      },
+      "WB4": {
+        "bootstrap_count_vectors": 6435,
+        "differences": [
+          0.10416666666666669,
+          0.22916666666666666,
+          0.13194444444444445,
+          0.16666666666666666,
+          0.18055555555555552,
+          0.1388888888888889,
+          0.2222222222222222,
+          0.125
+        ],
+        "interval95": [
+          0.13368055555555555,
+          0.19270833333333331
+        ],
+        "interval_width": 0.05902777777777776,
+        "mean_difference": 0.1623263888888889,
+        "needed_groups_observed_width": 6,
+        "ordered_resamples": 16777216,
+        "pass_gate": true,
+        "scope": "Exact empirical whole-group bootstrap; conditional observed-effect planning, no universal power claim."
+      }
+    },
+    "eligible_before_power": [
+      "PIPE6",
+      "PIPE4",
+      "PIPE2",
+      "WB1",
+      "WB4"
+    ],
+    "n": 8,
+    "pilot_kills": {},
+    "rule": "K0 vs K0_NULL exact two-sided paired sign-flip p<=.05 on joint floors OR noncommutation. Separately every non-killed arm must have abs(mean early arm-K0 contrast)>full width of its exact group-bootstrap95% percentile interval; any failure stops all as UNPOWERED.",
+    "status": "UNPOWERED",
+    "surviving_arms": [],
+    "tests": {
+      "joint_floor": {
+        "differences": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        "exact_two_sided_sign_flip_p": 1.0,
+        "mean_difference": -0.125,
+        "needed_groups_2SE_observed_effect": 32,
+        "planning_caveat": "Observed-effect plug-in, not guaranteed power. At least6 nonzero pairs needed for two-sided exact p<=.05.",
+        "standard_error": 0.125
+      },
+      "noncommuting": {
+        "differences": [
+          -2992,
+          -769,
+          -587,
+          -1643,
+          -382,
+          -1284,
+          -192,
+          -74
+        ],
+        "exact_two_sided_sign_flip_p": 0.0078125,
+        "mean_difference": -990.375,
+        "needed_groups_2SE_observed_effect": 6,
+        "planning_caveat": "Observed-effect plug-in, not guaranteed power. At least6 nonzero pairs needed for two-sided exact p<=.05.",
+        "standard_error": 342.7207806394921
+      }
+    }
+  },
+  "readable_unknown_text": false,
+  "reason": "K0/null instrument sensitivity passes; mandatory queued-arm early contrast width gate fails.",
+  "status": "UNPOWERED"
+}
