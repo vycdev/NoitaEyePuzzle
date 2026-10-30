@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "rejected_faults": [
+    "missing",
+    "duplicate",
+    "S2",
+    "null_histogram",
+    "key",
+    "action",
+    "null_block"
+  ],
+  "byte_identical": [
+    "packets.jsonl",
+    "scores.jsonl",
+    "tables.json",
+    "final.json",
+    "bootstrap.json",
+    "report.md"
+  ],
+  "score_boundaries": [
+    "54",
+    "55",
+    "80",
+    "81",
+    ".227",
+    ".22700001",
+    "joint3/32",
+    "joint4/32",
+    "global triangle conflict despite qualifying triangle"
+  ],
+  "triangle_fixture": {
+    "passages": 6,
+    "extras": 6,
+    "max_offsets": 1,
+    "closures": 2,
+    "closure_status": "EXACT",
+    "noncommuting": 0,
+    "triangle_agreements": 30,
+    "triangle_failures": 12,
+    "hits": {
+      "passages": false,
+      "extras": false,
+      "max_offsets": false,
+      "closures": false,
+      "noncommuting": false,
+      "triangle_agreements": false
+    },
+    "joint": false
+  }
+}
