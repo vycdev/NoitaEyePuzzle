@@ -24,3 +24,19 @@ node --single-threaded --v8-pool-size=1 results/disjoint_component_eye_reading_2
 The 4-block pilot seed replay was originally called between pilot676 and the run652 controls using `run652.replay(s, 4, 'pilot676')` serially for 582, 597, 598, 632; replaypilot676.py records that same call for reproduction. Initial archive hashes and the job audit were run as short Python snippets; their complete results are in AUTH and JOBS_AUDIT. The separate consumer was applied to the pilot *after* the census, as recorded in PILOT_REPORT_POSTHOC. This chronology is a defect: running the same commands again cannot make the original pre-main requirement true. A new valid run would need to rehearse its independent pilot consumer before its own census, with independent control evidence and newly measured component timings.
 
 The console output, checkpoints and relevant owned generated files are retained; copied source closure receipts and replay packet comparisons are under `generated/replay/`. `package676.py` marks the historical pilot `CHRONOLOGY_DEFECT` after the run, so it is not a command to rerun before census. For the actual delivery run the staged artifact-budget and whitespace checks, commit and push were performed separately; no shared map build or shared ledger changes were made.
+
+## Continuation and final census
+
+The original run was continued after the owner directed completion. Its incomplete status and the out-of-order initial report remain preserved in STATUS, PILOT and the first commit. The following new scripts use the same frozen archives, arms, priors and bootstrap seed. The forecast script reproduces the exact inline formula that was executed before the final census; it charges the separately measured packet setup that the first continuation forecast missed. The final scripts create fresh `generated/final676` outputs and separate replay tags. Existing tags and directories must be absent before reproduction.
+
+```sh
+/Users/vycdev/eyeloop/venv/bin/python -B results/disjoint_lower_tail_redteam_20261030/continuation_controls676.py
+/Users/vycdev/eyeloop/venv/bin/python -B results/disjoint_lower_tail_redteam_20261030/continuation_pilot676.py
+/Users/vycdev/eyeloop/venv/bin/python -B results/disjoint_lower_tail_redteam_20261030/continuation_census676.py
+/Users/vycdev/eyeloop/venv/bin/python -B results/disjoint_lower_tail_redteam_20261030/continuation_validation676.py
+/Users/vycdev/eyeloop/venv/bin/python -B results/disjoint_lower_tail_redteam_20261030/final_forecast676.py
+/Users/vycdev/eyeloop/venv/bin/python -B results/disjoint_lower_tail_redteam_20261030/final_census676.py
+/Users/vycdev/eyeloop/venv/bin/python -B results/disjoint_lower_tail_redteam_20261030/final_validation676.py
+```
+
+CONTINUATION_CONTROLS and CONTINUATION_PILOT record the full-shape independent-consumer rehearsal and pilot. FINAL_PILOT_DECISION precedes FINAL_CENSUS; FINAL_VALIDATION includes actual block/arm/book coverage and a separate saved-row report rebuild. FINAL_GENERATED_MANIFEST covers all current ignored outputs, including earlier versions. The earlier unrestricted read of the 638 note remains a disclosed scope deviation and is not erased by the rerun.
