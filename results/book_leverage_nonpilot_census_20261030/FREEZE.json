@@ -1,0 +1,69 @@
+{
+  "utc": "2026-10-30T09:37:53.541824+00:00",
+  "population": "384 515 K0, 56 570 matched nonpilot pairs, 64 582 matched blocks in five arms; total 816",
+  "weights": "EN/FI 1/2, equal books within language, equal trial blocks within book",
+  "bootstrap": "1000 whole trial blocks within study/language/book, joint families; random seed 6262026",
+  "quantiles": "first value whose CDF >= p, observed weights renormalized for missing values",
+  "gate": "all controls and pilot routes pass, twice projected runtime plus 1200 seconds reserve within 7200 seconds from 09:24:20Z",
+  "files": {
+    "precheck626.py": {
+      "bytes": 3488,
+      "sha256": "e1c0651bb960bfb2579d4856eff271cc6bdb60275649b9c848867d49bc341e02"
+    },
+    "instrument626.py": {
+      "bytes": 4090,
+      "sha256": "6b09df9102a6d70d87d6371cb58a4415a6efacdf73097ed6890f21245623dd15"
+    },
+    "physical626.py": {
+      "bytes": 1195,
+      "sha256": "a9c8a40993e94db1b67c65de95485e2e9826cdcef27c68d492ce837041e36c7c"
+    },
+    "oracle626.py": {
+      "bytes": 2758,
+      "sha256": "85a24f9a21e24742aec8f217e6520d27f7241389e6ed7a308d35e7f93f88a66f"
+    },
+    "reduce626.py": {
+      "bytes": 5729,
+      "sha256": "7063ef54dee1969d16b18fd705e40c0b1f5bc60235a81d11594ffa2b091cae14"
+    },
+    "rebuild626.py": {
+      "bytes": 3869,
+      "sha256": "0f842e4c62cb686f1ec6619343de5904dfaa8041625ac5b676ee6475c5faaf01"
+    },
+    "control626.py": {
+      "bytes": 5871,
+      "sha256": "48b7528ab86f2b1b68ba6a1ab9e761488ef809f26e4a9e31435560c30e29506d"
+    },
+    "census626.py": {
+      "bytes": 4389,
+      "sha256": "edcaaf05cfecb753724c05f19f1023bbf35aeb2a3b7e45015c4dfeafca75926a"
+    },
+    "regenerate_lf626.cjs": {
+      "bytes": 717,
+      "sha256": "a029f8c2af9e81b1e8a15f0eaf03cd18762aa80b31a6d481511c3c23df41b28a"
+    },
+    "PRECHECK.json": {
+      "bytes": 4731,
+      "sha256": "fcc5daae4142dc6353499f3ff038a0ecce0a7bee3b854eb37746f0a9ce8ff24c"
+    },
+    "CONTROLS.json": {
+      "bytes": 332,
+      "sha256": "ddcc0a7b71e7d83e54b26009bf2a5c5ff0b47583dede9c9f9bc2697db80bdb2a"
+    },
+    "DEPENDENCY_PINS.json": {
+      "bytes": 2101,
+      "sha256": "ecce1329465f6c42512c292186441168f932fb76b76cde1f43c2aa233e016b95"
+    },
+    "replay626.py": {
+      "bytes": 2261,
+      "sha256": "ff8992c58cd522e0de5b42ee4e8628709f31807c4ab33888f0d45df97b4b87c3"
+    }
+  },
+  "development_exposure": "16 packets per family/language were examined before all fixtures and freeze; this is an exposed saved-cohort census, not blind validation",
+  "revision": "Post-recount reporting completeness fix: explicit per-book UNKNOWN/conflict counts, deletion ranges and signs; initial results were exposed. Controls, pilot, census and rebuild rerun; scientific counters and populations unchanged.",
+  "delivery_whitespace_only": {
+    "executed_sha256": "cd2f9e1a43a9fcb7b231e9a5d127b3d787d8b86ca4f290a8aefe9dc816dbd9b4",
+    "delivered_sha256": "edcaaf05cfecb753724c05f19f1023bbf35aeb2a3b7e45015c4dfeafca75926a",
+    "note": "Removed surplus terminal blank line after completed rebuild; no executable change."
+  }
+}

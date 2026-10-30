@@ -1,0 +1,82 @@
+{
+  "files": [
+    {
+      "path": "generated/empty_rebuild/BOOTSTRAP.json",
+      "bytes": 43987,
+      "sha256": "5367f149a35ff609989abb6ab7f31c2c1b5f22a7504a2c41cb8c0baccb270792"
+    },
+    {
+      "path": "generated/empty_rebuild/RANKS.json",
+      "bytes": 50885,
+      "sha256": "727c487f81f2eaa6e1d2c18b326a4a003888f831816781f956f516da4a468ece"
+    },
+    {
+      "path": "generated/empty_rebuild/TABLES.json",
+      "bytes": 1396719,
+      "sha256": "814b140dbb1ee0baaa55c6a4279f270cbea89ae938893f31da4a59273900c3dc"
+    },
+    {
+      "path": "generated/empty_rebuild/TABLES.md",
+      "bytes": 958,
+      "sha256": "dbc5b580ea09fcc865dc5d2a4f37f7a3092e8fc90d7b4b343c1e6f1ee54caa33"
+    },
+    {
+      "path": "generated/lf_physical.jsonl",
+      "bytes": 1168296,
+      "sha256": "f1290f38354a8bd15322d5038aed847b6b1f3bdea61840ec7ce4d61bfa9fa547"
+    },
+    {
+      "path": "generated/lf_physical_replay.jsonl",
+      "bytes": 1168296,
+      "sha256": "f1290f38354a8bd15322d5038aed847b6b1f3bdea61840ec7ce4d61bfa9fa547"
+    },
+    {
+      "path": "generated/pilot_initial.json",
+      "bytes": 3416,
+      "sha256": "c3ec93fdbfc9b89fba0a9ad68c9c24510c08d89d53bb9c58917fe9e2ed0ce325"
+    },
+    {
+      "path": "generated/prior_pass/MAIN.json",
+      "bytes": 164,
+      "sha256": "1d288d97b11b2ec672ad4b70580830caf00cacc634d36367aa3f480a90f5def5"
+    },
+    {
+      "path": "generated/prior_pass/REBUILD.json",
+      "bytes": 545,
+      "sha256": "b4225063aaff7ec87c6694d83bb351b83f8c57a74a9c3ba72826784648afa6f2"
+    },
+    {
+      "path": "generated/prior_pass/empty_rebuild/BOOTSTRAP.json",
+      "bytes": 43987,
+      "sha256": "5367f149a35ff609989abb6ab7f31c2c1b5f22a7504a2c41cb8c0baccb270792"
+    },
+    {
+      "path": "generated/prior_pass/empty_rebuild/RANKS.json",
+      "bytes": 50885,
+      "sha256": "727c487f81f2eaa6e1d2c18b326a4a003888f831816781f956f516da4a468ece"
+    },
+    {
+      "path": "generated/prior_pass/empty_rebuild/TABLES.json",
+      "bytes": 1254610,
+      "sha256": "51363697234a62402a63f0fb463f4978c47a34d81ae269f644c07f09542479b6"
+    },
+    {
+      "path": "generated/prior_pass/empty_rebuild/TABLES.md",
+      "bytes": 958,
+      "sha256": "dbc5b580ea09fcc865dc5d2a4f37f7a3092e8fc90d7b4b343c1e6f1ee54caa33"
+    },
+    {
+      "path": "generated/rows.json",
+      "bytes": 586123,
+      "sha256": "aaedb457e6d8b7722d4856e57ec54ba4f437273bacf9f408a60a773b6486659e"
+    }
+  ],
+  "commands": [
+    "node --single-threaded --v8-pool-size=1 results/book_leverage_nonpilot_census_20261030/regenerate_lf626.cjs results/lf4_k0_fresh_replication_20261030/generated/main_jobs.json results/book_leverage_nonpilot_census_20261030/generated/lf_physical.jsonl",
+    "same command to lf_physical_replay.jsonl",
+    "/Users/vycdev/eyeloop/venv/bin/python results/book_leverage_nonpilot_census_20261030/census626.py main",
+    "/Users/vycdev/eyeloop/venv/bin/python results/book_leverage_nonpilot_census_20261030/replay626.py"
+  ],
+  "environment": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1",
+  "note": "prior_pass retains pre-reporting-fix outputs; empty_rebuild must not already exist for replay."
+}
