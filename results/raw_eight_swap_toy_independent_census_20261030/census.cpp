@@ -1,0 +1,17 @@
+#include <algorithm>
+#include <array>
+#include <cstdint>
+#include <cstdio>
+#include <cstdlib>
+#include <vector>
+using namespace std;
+using P=array<int,7>;
+struct Key {int n,a,q; array<int,3>b; array<array<P,3>,3>u;};
+P id(int n){P p{};for(int i=0;i<n;i++)p[i]=i;return p;}
+Key make(int n,int a,int q,array<int,3>b){Key k{n,a,q,b,{}};for(int s=0;s<a;s++){P t=id(n);for(int j=0;j<8;j++){int x=(s+j*(b[s]+1))%n,y=(x+1+(s+j+b[s])%(n-1))%n;swap(t[x],t[y]);if(j==0||j==1||j==7){int h=j==0?0:j==1?1:2;for(int i=0;i<n;i++)k.u[h][s][i]=(t[i]+q)%n;}}}return k;}
+bool legal(const Key&k){for(int s=0;s<k.a;s++)for(int r=0;r<k.a;r++)if(k.u[2][s][r]==s)return false;return true;}
+struct State {P p; vector<int> h; int last=-1;};
+int tick(State &st,const Key&k,int arm,int a,bool inverse){int n=k.n,A=k.a;int sum=0;for(int v:st.h)sum+=v;int reader=a,action=a,core=2,lim=0;if(arm>=1&&arm<=3){reader=((sum-a)%A+A)%A;core=arm-1;lim=3;}if(arm>=4){action=(a+sum)%A;lim=arm==4?2:3;}int face;if(!inverse)face=st.p[reader];else {face=0;while(st.p[face]!=reader)face++;}if(arm>=1&&arm<=3&&face==st.last){if(!inverse)face=st.p[A];else {face=0;while(st.p[face]!=A)face++;}}P u=k.u[core][action];if(arm>=4){bool found=false;array<bool,7> seen{};for(int r=0;r<A;r++){seen[u[r]]=true;if(u[r]==a)found=true;}if(found){int spare=0;while(seen[spare])spare++;for(int i=0;i<n;i++){if(u[i]==a)u[i]=spare;else if(u[i]==spare)u[i]=a;}}}P next{};if(!inverse){for(int i=0;i<n;i++)next[i]=st.p[u[i]];}else {P inv{};for(int i=0;i<n;i++)inv[u[i]]=i;for(int f=0;f<n;f++)next[f]=inv[st.p[f]];}st.p=next;if(lim){st.h.push_back(a);if((int)st.h.size()>lim)st.h.erase(st.h.begin());}st.last=face;return face;}
+struct Tot {uint64_t draws=0,pmf[6]{},rho=0,early=0,total=0,aligned=0,alignedpmf[6]{},alignedrho=0,alignedearly=0,alignedtotal=0;};
+void add(Tot &z,const array<int,8>&x,const array<int,8>&y){int mask=0,rho=0;for(int i=3;i<8;i++){mask|=1<<x[i];if(i>=4){bool v=false;for(int j=max(3,i-2);j<i;j++)v|=x[j]==x[i];rho+=v;}}int supp=__builtin_popcount((unsigned)mask),e=0,t=0;bool align=true;for(int i=0;i<8;i++){if(x[i]==y[i]){t++;if(i<2)e++;}}for(int i=3;i<8;i++)for(int j=3;j<i;j++)if((x[i]==x[j])!=(y[i]==y[j]))align=false;z.draws++;z.pmf[supp]++;z.rho+=rho;z.early+=e;z.total+=t;if(align){z.aligned++;z.alignedpmf[supp]++;z.alignedrho+=rho;z.alignedearly+=e;z.alignedtotal+=t;}}
+int main(int argc,char**argv){if(argc!=4)return 2;int n=atoi(argv[1]),A=atoi(argv[2]),inverse=atoi(argv[3]);int combos=1,words=1;for(int i=0;i<A;i++)combos*=4;for(int i=0;i<8;i++)words*=A;Tot z[6];int retained=0;for(int q=0;q<n;q++)for(int code=0;code<combos;code++){int v=code;array<int,3>b{};for(int i=0;i<A;i++){b[i]=v%4;v/=4;}Key k=make(n,A,q,b);if(!legal(k))continue;retained++;for(int arm=0;arm<6;arm++)for(int w=0;w<words;w++){State s0{id(n)},s1{id(n)};tick(s0,k,arm,0,inverse);tick(s1,k,arm,1,inverse);array<int,8>x{},y{};v=w;for(int i=0;i<8;i++){int a=v%A;v/=A;x[i]=tick(s0,k,arm,a,inverse);y[i]=tick(s1,k,arm,a,inverse);}add(z[arm],x,y);}}for(int arm=0;arm<6;arm++){auto &t=z[arm];printf("%d,%d,%d,%d,%d,%llu",n,A,arm,n*combos,retained,(unsigned long long)t.draws);for(auto x:t.pmf)printf(",%llu",(unsigned long long)x);printf(",%llu,%llu,%llu,%llu",(unsigned long long)t.rho,(unsigned long long)t.early,(unsigned long long)t.total,(unsigned long long)t.aligned);for(auto x:t.alignedpmf)printf(",%llu",(unsigned long long)x);printf(",%llu,%llu,%llu\n",(unsigned long long)t.alignedrho,(unsigned long long)t.alignedearly,(unsigned long long)t.alignedtotal);} }
