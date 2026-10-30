@@ -1,0 +1,16 @@
+{
+  "step": 576,
+  "start_utc": "2026-10-30T07:30:57Z",
+  "freeze_utc": "2026-10-30T07:31:17Z",
+  "cap_seconds": 10800,
+  "workers": 1,
+  "source": "558 U3 independent natural windows and ordered prefix copies; OPEN9 omits final 20 copy, preserves same windows and key",
+  "pilot": "16 paired groups, 8 each language, seed namespace 576000000",
+  "main": "256 paired groups, 128 each language, cyclic books, namespace 576100000, no redraw",
+  "masks": "none; b planned cuts; bc union of b and each group's canonical full-set passage spans",
+  "primary": "E4/E5 <=1 returns lags 1-4 and >=3 returns 5-8 with all four opportunities in both bins; missing opportunities count failure",
+  "secondary": "any of three pairs, exact binomial 95% interval, conditional eligibility; paired 2000 whole-group bootstrap",
+  "verdict": "OPEN20 any bc lower >=.05 routine; upper <.05 rare; else unresolved",
+  "pilot_power": "1000 independent whole-group simulations, 20% positive toy, n=256, exact binomial one-sided .05 at alpha .01, >=.8",
+  "replay": "16 main pairs spanning all nine books; sorted JSON equality; rebuild tables from rows"
+}
