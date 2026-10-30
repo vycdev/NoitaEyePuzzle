@@ -1,6 +1,6 @@
 # Marathon26: return timing — step437
 
-**STAGE1_COMPLETE.** No readable unknown text appeared or was sought.
+**STAGE2_COMPLETE.** No readable unknown text appeared or was sought.
 
 Start:2026-10-30T02:28:33Z. UTC elapsed is charged as awake; cap14,400s. One serial computational worker and one numerical thread. Synthetic experiments only; the sole Eye-array access is the authorized Stage1 descriptive opportunity census. No key fitting or recovery-gate credit.
 
@@ -91,6 +91,300 @@ Binomial intervals are reference intervals conditional on independent at-risk ti
 
 K0 pooled recurrent E8=0.49666666666666665; reweighted with Eye opportunities=0.49666666666666665; bootstrap95=[0.4520710466004584, 0.5374197032573476]. Opportunity-limited criterion: False.
 Reweighting changes no recurrent E8 because all36 pairs are observable at every lag1–64. Survival-conditioned first-return risk does change after an agreement; that is an outcome of cipher/source jointly, not an independently manipulable source exposure. The wide first-return reference intervals do not establish a refractory onset in the Eye. Mechanism flatness/falling is cell-specific; see all64 lag estimates and intervals in HAZARD.json.
+
+## Theory
+
+```json
+{
+  "claim": "REFUTED",
+  "counterexamples": [
+    {
+      "N": 7,
+      "A": 3,
+      "seed": 437020000,
+      "attempt": 2,
+      "key": {
+        "read": [
+          0,
+          2,
+          4
+        ],
+        "actions": [
+          [
+            5,
+            3,
+            4,
+            6,
+            2,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            4,
+            3,
+            6,
+            0,
+            5
+          ],
+          [
+            3,
+            5,
+            6,
+            1,
+            0,
+            2,
+            4
+          ]
+        ]
+      },
+      "exact": {
+        "risk": [
+          3,
+          6,
+          12,
+          27,
+          51,
+          93,
+          183,
+          348
+        ],
+        "first_returns": [
+          1,
+          2,
+          3,
+          10,
+          20,
+          32,
+          67,
+          107
+        ],
+        "h": [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.25,
+          0.37037037037037035,
+          0.39215686274509803,
+          0.34408602150537637,
+          0.366120218579235,
+          0.3074712643678161
+        ],
+        "window_risk": [
+          16038,
+          3111
+        ],
+        "window_returns": [
+          5184,
+          1136
+        ],
+        "enumerated_words": 6561
+      },
+      "early4": 0.32323232323232326,
+      "late4": 0.3651558984249437,
+      "physical_covariance_ticks": 52488,
+      "stationary_iid_tokens": true,
+      "merges": 0,
+      "universal_no_double": true
+    },
+    {
+      "N": 8,
+      "A": 3,
+      "seed": 437020000,
+      "attempt": 1,
+      "key": {
+        "read": [
+          0,
+          2,
+          4
+        ],
+        "actions": [
+          [
+            5,
+            3,
+            1,
+            7,
+            6,
+            2,
+            0,
+            4
+          ],
+          [
+            4,
+            7,
+            0,
+            5,
+            1,
+            2,
+            6,
+            3
+          ],
+          [
+            0,
+            5,
+            6,
+            7,
+            1,
+            2,
+            4,
+            3
+          ]
+        ]
+      },
+      "exact": {
+        "risk": [
+          3,
+          9,
+          24,
+          57,
+          150,
+          396,
+          1020,
+          2670
+        ],
+        "first_returns": [
+          0,
+          1,
+          5,
+          7,
+          18,
+          56,
+          130,
+          338
+        ],
+        "h": [
+          0.0,
+          0.1111111111111111,
+          0.20833333333333334,
+          0.12280701754385964,
+          0.12,
+          0.1414141414141414,
+          0.12745098039215685,
+          0.12659176029962546
+        ],
+        "window_risk": [
+          23571,
+          13344
+        ],
+        "window_returns": [
+          2511,
+          1718
+        ],
+        "enumerated_words": 6561
+      },
+      "early4": 0.10652920962199312,
+      "late4": 0.12874700239808154,
+      "physical_covariance_ticks": 52488,
+      "stationary_iid_tokens": true,
+      "merges": 0,
+      "universal_no_double": true
+    },
+    {
+      "N": 9,
+      "A": 3,
+      "seed": 437020000,
+      "attempt": 2,
+      "key": {
+        "read": [
+          0,
+          2,
+          4
+        ],
+        "actions": [
+          [
+            5,
+            6,
+            1,
+            4,
+            7,
+            3,
+            8,
+            0,
+            2
+          ],
+          [
+            6,
+            3,
+            7,
+            4,
+            8,
+            1,
+            5,
+            0,
+            2
+          ],
+          [
+            5,
+            1,
+            0,
+            3,
+            8,
+            4,
+            6,
+            2,
+            7
+          ]
+        ]
+      },
+      "exact": {
+        "risk": [
+          3,
+          9,
+          15,
+          33,
+          75,
+          147,
+          276,
+          510
+        ],
+        "first_returns": [
+          0,
+          4,
+          4,
+          8,
+          26,
+          55,
+          106,
+          176
+        ],
+        "h": [
+          0.0,
+          0.4444444444444444,
+          0.26666666666666666,
+          0.24242424242424243,
+          0.3466666666666667,
+          0.3741496598639456,
+          0.38405797101449274,
+          0.34509803921568627
+        ],
+        "window_risk": [
+          19440,
+          4686
+        ],
+        "window_returns": [
+          4536,
+          1691
+        ],
+        "enumerated_words": 6561
+      },
+      "early4": 0.23333333333333334,
+      "late4": 0.3608621425522834,
+      "physical_covariance_ticks": 52488,
+      "stationary_iid_tokens": true,
+      "merges": 0,
+      "universal_no_double": true
+    }
+  ],
+  "restricted_theorem": "Constant hazard from quasi-stationary initialization; decreasing hazard for fixed geometric mixtures only.",
+  "smallest_structure": "No new dynamical state required; action/read-bank localization breaks isotropic averaging.",
+  "theory_file": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon26_return_timing_20261030/THEORY.md",
+    "bytes": 2866,
+    "sha256": "b457d297ff51206cad27c1601ca146854d255168d8c837c0fb58b0fc399131bb"
+  },
+  "report_scope": "See THEORY.md for derivation, proof and limits."
+}
+```
 
 All copies, seeds, per-group score rows, lag numerators/denominators and generated-file hashes are retained in the task directory. Whole-group bootstrap intervals are conditional on the frozen source/key law. First-return hazard and recurrent E8 intensity have distinct denominators; a literal agreement is not merger of complete deck states. No universal family exclusion follows from a finite pilot.
 
