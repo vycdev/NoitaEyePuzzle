@@ -1,0 +1,7 @@
+{
+  "phase": "before freeze and before any pilot packet",
+  "issue": "Exporter byte replay failed because sorted JSON keys changed table arm order",
+  "correction": "Render actual arm names in fixed protocol order before and after serialization",
+  "scientific_settings_changed": false,
+  "initial_outputs_preserved": "generated/control_preparation_first"
+}

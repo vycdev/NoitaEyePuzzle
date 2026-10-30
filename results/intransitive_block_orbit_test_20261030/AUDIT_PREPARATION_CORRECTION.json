@@ -1,0 +1,6 @@
+{
+  "issue": "Same-seed scientific packets and scores were byte identical; replay initially compared IO receipts literally, including their intentionally different jobs directory",
+  "correction": "Normalize only the jobs parent directory before comparing IO path lists; retain byte equality for jobs, packets, scores, numerical summary and report",
+  "pilot_results_or_rules_changed": false,
+  "completed_replay_preserved": "generated/pilot_replay"
+}
