@@ -1,0 +1,19 @@
+{
+  "step": 583,
+  "start_utc": "2026-10-30T07:56:43Z",
+  "cap_seconds": 10800,
+  "workers": 1,
+  "lengths": [16, 24, 32],
+  "primary_length": 24,
+  "eligible": "L minus distinct labels at least 3 in both windows",
+  "strata": [[3, 4], [5, 7], [8, null]],
+  "numerator": "endpoint union, restricted to positions after each body's opening and fork",
+  "protected_lengths": [25, 25, 25, 6, 10, 6, 21, 21, 21],
+  "pair_opening_exclusion": "24 within first three, 20 within last three, 9 within 4/6/7/8, 5 within 3-8, 2 otherwise; zero-based indices",
+  "rate": "matching eligible window pairs divided by all eligible window pairs, missing if denominator zero",
+  "bands": "nearest rank individual group 2.5%, 50%, 97.5%; 1000 whole-block bootstrap samples for median and correlation",
+  "proxy": "both factory family Spearman rho >= .30 and whole-block bootstrap lower limit > 0",
+  "main": "64 fresh blocks, 32 per language, cyclic books, namespace 583100000+, excluded 8-block pilot",
+  "sensitivity": "16 paired positive/negative 83-label packet controls, 1000 whole-packet resamples, n=64, one-sided paired sign test alpha .05, minimum power .80",
+  "eye": "one reading only after controls, runtime pilot, and frozen synthetic summaries"
+}
