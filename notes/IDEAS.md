@@ -1,3 +1,21 @@
+On October 30, 2026, we tested whether four published passages can share one pair of hidden rearrangement rules.
+The checker agreed with all 2,108 small examples whose answers could be counted exactly.
+In the pilot, the older check accepted 1 of 32 examples from the reference cipher and all 32 examples in each of two positive groups.
+The broader solver found rules for only 16 of 32 known valid examples, so its required power test failed and the larger study and Eye checks were stopped.
+No readable unknown text appeared, and the next task is a faster complete checker tested on fresh made-up messages.
+
+## Step483 W1→E2 global coset completion — October30,2026
+
+|Date / Tier / ID|Hypothesis and test|Result and limits|
+|---|---|---|
+|2026-10-30 / Tier1 /483-controls|Global G83 packing and unrestricted permutation-power GEN must agree with brute force.|PASS2,108 cases,0 mismatches; all SAT witnesses verified;8 finalizer branches.|
+|2026-10-30 / Tier1 /483-pilot|Geometry-matched K0 versus coset positives;32 each,120s caps; require>=31 applicable positives, K0 joint upper95<.5 and>=90% finished.|**POWER_FAIL:** K0 component/G83/GEN=1/1/1 of32; SUPPORT=0/0/0; POS83=32/32/32; POSGEN=32/16/16, GEN UNKNOWN16. Support shuffle preserves prototype supports but can break geometric relations.|
+|2026-10-30 / Tier1 /483-stop|Only a passing synthetic pilot releases main calibration and the sealed four maps.|Main0 cases; Eye G83/GEN NOT RUN; no Stage4 arrow opening or decode. Pilot-only component separation is conditional, not a validated Eye-surprise verdict, exclusion, SIGNAL or recovery credit. [Report](W1_E2_COSET_GLOBAL_COMPLETION_20261030.md).|
+
+NEXT: Develop an exact GEN solver that packs cycle components, and validate it before a fresh power pilot.
+
+## Previous daily summary retained
+
 On October 30, 2026, we let a constraint solver choose the deck, actions, and made-up text together instead of drawing starting decks at random.
 All twelve complete small examples matched the old solver's valid answers, exact probabilities, and best accuracy groups, including two empty null examples.
 For each larger diagnostic example, seven certified starting bases need about 78.1 million expected random draws to reach, although other equivalent bases could make discovery faster.
