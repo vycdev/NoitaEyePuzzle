@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "excluded": true,
+  "original_complete_cohort_seconds": 322.9055699589662,
+  "full_regeneration_seconds": 323.79634629096836,
+  "projected_three_complete_plus_regenerated_cohorts": 1940.1057487498038,
+  "required_twice_projection_plus_delivery_seconds": 5680.2114974996075,
+  "remaining_seconds": 13430.656244,
+  "controls": {
+    "pass": true,
+    "negative_AUC": {
+      "out": 0.51416015625,
+      "all": 0.53662109375
+    },
+    "positive_AUC": {
+      "out": 1.0,
+      "all": 1.0
+    },
+    "reference_null95": {
+      "out": 0.5848388671875,
+      "all": 0.5846435546875
+    }
+  },
+  "reconstruction": {
+    "status": "PASS",
+    "source_key_witnesses_byte_identical": true,
+    "full_and_omission_arrays_exact": true,
+    "all_typicality_parameters_exact": true,
+    "max_prediction_difference": 0.0,
+    "max_coefficient_difference": 0.0,
+    "prediction_tolerance": 1e-08,
+    "models_with_byte_differences": [
+      "generated/models_frozen.pkl",
+      "generated/final_models.pkl"
+    ],
+    "deterministic_tables_report_exact": true,
+    "model_byte_note": "Clock-bearing per-fit certificates differ; numerical arrays/predictions separately checked"
+  },
+  "conservative_formula": "2*3*(complete original cohort + complete regeneration cost)+1800; stricter than max-pass estimate stated in CODE_FREEZE",
+  "no_smaller_outcome_selected_study": true,
+  "pilot_eye_output": "excluded/descriptive"
+}

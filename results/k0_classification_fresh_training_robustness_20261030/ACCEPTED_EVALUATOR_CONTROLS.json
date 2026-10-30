@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "branches": [
+    "ALL MISFIT",
+    "INDISTINGUISHABLE",
+    "SEPARABLE-FAVOURS K0",
+    "SEPARABLE-UNDECIDED",
+    "SEPARABLE-FAVOURS LF",
+    "SEPARABLE-UNDECIDED"
+  ],
+  "equal_distance_ties": true,
+  "reordered_mapping_canonicalized": true,
+  "rejections": [
+    "missing",
+    "nonfinite",
+    "duplicate feature JSON key",
+    "missing group",
+    "duplicate group"
+  ],
+  "serialized_export_reload_tables_final_prose_empty_reconstruction": true,
+  "instrument_sensitivity": {
+    "K0_FA16_shift": {
+      "out": {
+        "AUC": 1.0,
+        "selected_penalty": 0.01,
+        "cv_losses": [
+          1.4456536055902946e-05,
+          0.0001174073086539685,
+          0.0009089482992910075,
+          0.006543036041301528,
+          0.04179390406156348
+        ]
+      },
+      "all": {
+        "AUC": 1.0,
+        "selected_penalty": 0.01,
+        "cv_losses": [
+          1.2545238156989354e-05,
+          0.00010215811347226356,
+          0.0007939783097704084,
+          0.005750023161165805,
+          0.037110850820867264
+        ]
+      }
+    },
+    "identical_law_labels": {
+      "out": {
+        "AUC": 0.5,
+        "selected_penalty": 0.01,
+        "cv_losses": [
+          0.6931471805599453,
+          0.6931471805599453,
+          0.6931471805599453,
+          0.6931471805599453,
+          0.6931471805599453
+        ]
+      },
+      "all": {
+        "AUC": 0.5,
+        "selected_penalty": 0.01,
+        "cv_losses": [
+          0.6931471805599453,
+          0.6931471805599453,
+          0.6931471805599453,
+          0.6931471805599453,
+          0.6931471805599453
+        ]
+      }
+    }
+  },
+  "interpretation": "Artificial instrument sensitivity only; no small physical-difference power claim"
+}
