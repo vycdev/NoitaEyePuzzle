@@ -1,0 +1,34 @@
+{
+  "bugs": [
+    {
+      "failure": "Free inequality-only singleton endpoints retained original tokens without entering donor rejection ordering; an assigned neighbor could collide. Producer assertion stopped before output.",
+      "fix": "Visit all inequality endpoints after kin links; candidate assignment now covers every free endpoint. Frozen donor-law wording updated before any pilot.",
+      "id": "donor_inequality_endpoint",
+      "rerun_limit": 1,
+      "scientific_outputs_before_fix": 0,
+      "stage": "prepilot_controls",
+      "utc": "2026-10-30T08:51:48.684044+00:00"
+    },
+    {
+      "failure": "Independent book normalizer expected id instead of pinned factory book field.",
+      "fix": "Read pinned book field; no change to source, seeds, layout, keys, thresholds or donor law.",
+      "id": "book_metadata_field",
+      "rerun_limit": 1,
+      "stage": "prepilot_extended_donor_control"
+    },
+    {
+      "failure": "Pilot started from an older PASS receipt after validation code had changed; it aborted on the new donor-check metadata bug before any complete block or pilot outcome.",
+      "fix": "PASS controls now authenticate all pipeline code and protocol hashes; pilot rejects stale receipts. Rerun all controls then identical excluded pilot seeds. Aborted attempts preserved.",
+      "id": "stale_controls_guard",
+      "rerun_limit": 1,
+      "stage": "aborted_pilot"
+    },
+    {
+      "failure": "Final retained links were checked literally, but truncated component histogram and implied-extra statistics included only kin equality edges.",
+      "fix": "Include every retained passage edge in the independent component traversal. Re-audit all existing packets, rebuild compact summaries, and replay. Ciphertexts, selected source law, lag/graph/floor results unchanged.",
+      "id": "truncated_component_audit",
+      "rerun_limit": 1,
+      "stage": "postmain_report_review"
+    }
+  ]
+}
