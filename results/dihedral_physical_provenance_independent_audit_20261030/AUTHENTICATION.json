@@ -1,0 +1,92 @@
+{
+  "scope": "hash-only; packet contents, jobs, scores and producer details not parsed",
+  "checks": [
+    {
+      "file": "DESIGN511.json",
+      "producer_sha256": "e5754e944da71351dbfa69b1fb901b003e3a83c8fc8aa2c274ce480287ea116d",
+      "tracked_copy_equal": true
+    },
+    {
+      "file": "CELLS.json",
+      "producer_sha256": "be82901bcd2f064c877a0ea0d4d9b18c02b7a8b3c041dec3970ab88149538e7c",
+      "tracked_copy_equal": true
+    },
+    {
+      "file": "PILOT_FREEZE511.json",
+      "producer_sha256": "c21b74ef2bab38b2f06886aae9bd53de45c4d54364a409027425bc794dfc0db7",
+      "tracked_copy_equal": true
+    },
+    {
+      "file": "PILOT_SEAL511.json",
+      "producer_sha256": "df38a0848d517fcfc5591829be3e944c3cecde6ba0a52e7f11623d193112451e",
+      "tracked_copy_equal": true
+    },
+    {
+      "file": "MAIN_FREEZE511.json",
+      "producer_sha256": "c21b74ef2bab38b2f06886aae9bd53de45c4d54364a409027425bc794dfc0db7",
+      "tracked_copy_equal": true
+    },
+    {
+      "file": "MAIN_SEAL511.json",
+      "producer_sha256": "6581344dc78254e5d3da4686df4cedfc1358476f243b72dd6c6344bee1cf138f",
+      "tracked_copy_equal": true
+    },
+    {
+      "file": "GENERATED_MANIFEST.json",
+      "producer_sha256": "4e4aa2df17ddb2f0805702077ae3311472575e36b0f806443c5c6316b6278d5f",
+      "tracked_copy_equal": true
+    },
+    {
+      "file": "DESIGN511.json",
+      "authority": "pilot_freeze",
+      "match": true
+    },
+    {
+      "file": "DESIGN511.json",
+      "authority": "main_freeze",
+      "match": true
+    },
+    {
+      "file": "CELLS.json",
+      "authority": "pilot_freeze",
+      "match": true
+    },
+    {
+      "file": "CELLS.json",
+      "authority": "main_freeze",
+      "match": true
+    },
+    {
+      "file": "generated/pilot/jobs.json",
+      "exists": true,
+      "sha256": "be955602545fb2cfefbc831d0b1eb80225906a52d35be52df9e32df2cbcc5f41",
+      "bytes": 2498,
+      "manifest_match": true,
+      "seal_match": true
+    },
+    {
+      "file": "generated/pilot/packets.jsonl",
+      "exists": true,
+      "sha256": "6576e5a97414d412d4b7f2429fe47a51ff87f9c6c70c282fa709507316a49186",
+      "bytes": 1363400,
+      "manifest_match": true,
+      "seal_match": true
+    },
+    {
+      "file": "generated/main/jobs.json",
+      "exists": true,
+      "sha256": "1e9804200562c98c8db2f617d43ad9c5f7849d761c953439ed508b4b4f18dcc4",
+      "bytes": 4739,
+      "manifest_match": true,
+      "seal_match": true
+    },
+    {
+      "file": "generated/main/packets.jsonl",
+      "exists": true,
+      "sha256": "81b9d0cfe28129096170e9566e7e8d669efd94ac0520868888b2219d90a136fc",
+      "bytes": 2481308,
+      "manifest_match": true,
+      "seal_match": true
+    }
+  ]
+}
