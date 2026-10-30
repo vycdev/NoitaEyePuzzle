@@ -312,4 +312,8 @@ Each reported fork is an arity-three group with three unordered fork-pair compar
 
 Every per-group floor value is in PILOT_CASES.csv; aggregate floor hits/conflicts and empirical central95 ranges are in PILOT.json. All six floor medians and2,000-resample intervals are in PILOT_BOOTSTRAP.json. Bin medians need not add to median S2. Supplied-token equal/unequal return partitions are in PILOT_EQUAL_TOKEN.json.
 
+## Stage3 disposition
+
+No frozen2x2 cell satisfies E8≤.30 and S2≤150 together. All calibrated controls and five A-separability checks passed; every cell also has≥3/8 triangle hits. The advancement rule forbids generating a main cohort. This is a completed pilot stop, not a data, implementation or time blocker.
+
 NEXT: Test a read-bank-aware transport prior that controls agreement-set exposure, with fresh synthetic groups and the same paired nulls.
