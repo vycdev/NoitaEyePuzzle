@@ -1,0 +1,32 @@
+{
+  "cap_seconds_per_engine_including_build": 60,
+  "case_spec": "two each N4/m1,N4/m2,N5/m1,N5/m2, A2; 3 reset bodies 9/11/13, common prefix; second body first output +1 modulo N",
+  "forecast": "twice 26 times slowest full pilot cost plus 1200 delivery seconds",
+  "forecast_seconds": 3514.2918565506116,
+  "fresh_seeds": [
+    385100000,
+    385100001,
+    385100002,
+    385100003,
+    385100004,
+    385100005,
+    385100006,
+    385100007
+  ],
+  "pilot_n9_exposed": true,
+  "provisional_freeze_discarded": "missing pilot companion; census interrupted before any fresh main plant; full controls and complete pilot rerun",
+  "rule": "MATCH iff all 26 complete oracle=F1=F2 projected sets and all binding controls pass; otherwise MISMATCH or INCOMPLETE",
+  "source_sha256": {
+    "audit.py": "ec792cae4be9d5d273625afa2f9d43c9bb7de8f3cfaf45791a9fc231cd052842",
+    "census.py": "2e6c2f9adf549df96490476463dee7948ebbbd1486feb632044ec7d962264731",
+    "common.py": "f7e21468b7a8e3b1e7eedf331304747924d3665c2ce93f194c5ffd61e22c27f4",
+    "compact.py": "f99f98140d85724abf4eaeb4d02ae6e80fec2b01a605c9a0c0907e7a0ff7ed37",
+    "controls.py": "9de8aa4d236535e1a2cc16d4931452a127f333cf34bb639bc1fb3b1f33c88d55",
+    "edge_controls.py": "04563538683e1e09d250a41840818755c94bab7a3f8609d118a17565fd6e8bdb",
+    "oracle.py": "5bd152f9410619bae3e97488229f24c4e149f2da766e8bfa34cc3a446bd25827",
+    "runner.py": "b55596d799dab6ce5da87406af604b65d1602941a85a0b34c46c085b898f65b4",
+    "setup_pilot.py": "3078a160a221ae651810747c604af773fd940935b52bf2fd85f170a685d001d4"
+  },
+  "start_utc": "2026-10-30T00:19:33Z",
+  "utc": "2026-10-30T00:24:49.586369+00:00"
+}
