@@ -1,0 +1,96 @@
+{
+  "barrier": {
+    "bytes": 298,
+    "sha256": "92781badf8a5377cbc43266465ba4a718a80d9be831446acf394a48e99a3592b"
+  },
+  "baseline_byte_identical": true,
+  "cap_s": 300,
+  "code": {
+    "DESIGN.md": {
+      "bytes": 7294,
+      "sha256": "42eb24e23c0f73d9b502eec94efc752c711fb1eceeae1c6644965e68ebdd4042"
+    },
+    "baseline_274.py": {
+      "bytes": 19879,
+      "sha256": "8ee8944ec4d97b2810adc6c0ff583595b5ec52edaf11a71ee86599c58e4d6d8e"
+    },
+    "certificate_checker.py": {
+      "bytes": 4489,
+      "sha256": "ba558bd8b54d3e28e2d5640c17a1b4f822a03f928863304a9b1ce2d73f45dc9f"
+    },
+    "experiment.py": {
+      "bytes": 32982,
+      "sha256": "d2dc3e1c156cb0f98b33fdbeecc12cc08afc263abbdfcea14996cacd3255e4fb"
+    },
+    "fault_controls.py": {
+      "bytes": 12314,
+      "sha256": "7a2eedd2005c712f156456403ecdfc30ee3c97c680db45859c302a95a2476bdd"
+    },
+    "physical_audit.py": {
+      "bytes": 3268,
+      "sha256": "068b9fa644dd390687f867f2079d61c3f72b3c33f0e18454b010ee3750e1310f"
+    },
+    "variant_485.py": {
+      "bytes": 1570,
+      "sha256": "ffb1365239273eb0553dd1475933499789342d93c38a9e3ebe9619bacac614df"
+    }
+  },
+  "forecast": "16 capped arms + twice measured full-route forecast + twice measured main reconstruction overhead +1200 reserve",
+  "frozen_utc": "2026-10-30T04:47:45.113046+00:00",
+  "grading": "all outputs sealed before independent audits and evaluator answer reads; free workers packet only",
+  "main_seeds": [
+    485100000,
+    485100001,
+    485100002,
+    485100003,
+    485100004,
+    485100005,
+    485100006,
+    485100007
+  ],
+  "model": "unchanged274 generator; N20/A6; readers2a; shuffle+1; oriented3cycles or identity; universal legality; bodies40/48/56; supplied words",
+  "numerical_pools": 1,
+  "order": "alternate baseline-first even,variant-first odd",
+  "pilot_pass": "all controls valid; >=1 freeN20 solve PER ARM; changed CNFs; >=5% vars OR clauses reduction per pair OR >=10% lower total pilot paired E2E; forecast fits",
+  "pilot_specs": [
+    [
+      485000000,
+      8,
+      3,
+      "free"
+    ],
+    [
+      485000001,
+      20,
+      6,
+      "supplied"
+    ],
+    [
+      485000002,
+      20,
+      6,
+      "free"
+    ],
+    [
+      485000003,
+      20,
+      6,
+      "free"
+    ]
+  ],
+  "preparation": {
+    "bytes": 3141,
+    "sha256": "73d2c776b6f31694f6296ca821183f1d5b296b007543e6e8289bb22e640b1374"
+  },
+  "pysat": "1.9.dev17",
+  "scope": "synthetic only; no Eye/recovery gate/exclusion credit",
+  "selection": "first witness, no tuning or retries",
+  "solver": "CaDiCaL195",
+  "solver_seed": 485,
+  "source_hashes": {
+    "baseline": "7544e7a76b181e602631d80c69639f5d37d6e702156b8ae2700e5de288917c2c",
+    "variant": "8e2ab8deecd03a53baa65b35f61e710c67252e53f1c94b8f222aa86e70c4df2e"
+  },
+  "variant": "support-selector sparse trajectories; all baseline exactly-one constraints retained",
+  "workers": 1
+}
