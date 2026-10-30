@@ -1,0 +1,22 @@
+# N9 catalogue and grading red-team — step 721
+
+**INCOMPLETE.** This run independently reduced the saved anonymous score rows, but did not build or run the requested independent exhaustive enumerator. Consequently it supplies **0/16 independent catalogue completeness or coefficient agreements** and cannot give AGREES_FINITE or DISAGREES. No unknown readable text appeared; only three anonymous synthetic symbols were examined. This is an execution shortfall, not a scientific disagreement or a runtime projection.
+
+Start 2026-10-30 13:21:22 UTC; one worker, no fresh cases. The allowed filenames were constructed from the frozen equality and raw-grading receipts before reading the lane 2 bulk files; [INPUT_MANIFEST.json](../results/n9_catalogue_grading_redteam_20261030/INPUT_MANIFEST.json) records 16 saved catalogue inputs, two separate oracle packets, the 60 pooled identities, exact path, size and SHA-256. The frozen B2 model bytes were verified against the 613 generated manifest, whose model hash matches the protocol's `d69c62ed11563544df6923ff99a370eaf7d82ffaaf4c8d811bd3bb8816fd40e6`. IDEAS and research map were checked read-only; step 547 and 613 remain the relevant prior rows.
+
+The independent reducer canonicalizes named symbols by first appearance, takes exact Fraction A maxima, requires planted membership and the frozen material-distance rule over all six global renamings, selects the global B2 maximum with lexical tie breaking, normalizes across all classes using `math.fsum`, and compares every width, win, margin and gain to the saved raw-grading receipt. It uses the **saved A weights and B2 scores** and therefore does not independently recompute either source likelihood or B2. The 8 historical and 52 fresh identities give **40/60 wins**, widths **56 of 2 and 4 of 3**, chance expectation **88/3**, inclusive exact Poisson-binomial tail **7786150010478383/1945555039024054272** (approximately 0.00400202). All 60 rows agree with the recorded grades. The complete per-row receipt is [GRADING_RECONSTRUCTION.json](../results/n9_catalogue_grading_redteam_20261030/GRADING_RECONSTRUCTION.json).
+
+Independent forward deck replay of the **29 archived catalogue representatives** across the 16 packets exactly reproduces their respective ciphertexts. The archived 547 and 613 TSVs also have identical class-to-integer-coefficient maps for all 16 saved packets and both oracle packets; deliberate deletion and coefficient modification are detected by this archive comparator. This is **archival consistency**, not an independently enumerated completeness check. Witness identity is not compared. [ARCHIVAL_COMPARISON.json](../results/n9_catalogue_grading_redteam_20261030/ARCHIVAL_COMPARISON.json) gives the counts.
+
+For model context: each message starts with the initial deck, emits the card at the selected reader, then updates the deck by the corresponding action; three distinct reader sites are canonically named by first use in each concatenated plaintext. The common shuffle and one transposition per letter define each action; legal actions must not map a reader position to that letter's reader. A coefficient cell tracks key multiplicity by the stated shuffle/transpose categories; unused actions still contribute multiplicity. A full independent proof of these cells and all key gauges was not completed here.
+
+The mandatory tiny exhaustive controls, faulty-consumer battery, separate serialized 60-row rehearsal, own simple enumerator, preselected slow pilot and remainder projection were not implemented. No pilot or main independent census was started and the archived comparisons cannot substitute for them. Frozen B2 bytes were authenticated but B2 was not independently evaluated. No fresh calibration, N11 search, Eye access, fitting, recovery-gate run, weight change, or new authorization occurred; the frozen 613 PRIOR_TOO_WEAK_N9 decision remains unchanged. No claim of a time-cap or external-data block is made.
+
+Reproduce from the repository root with the lane 2 archive present:
+
+```sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python results/n9_catalogue_grading_redteam_20261030/reconstruct.py
+PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python results/n9_catalogue_grading_redteam_20261030/archive_compare.py
+```
+
+NEXT: Build and validate the independent physical N9 enumerator and mandatory fault controls against the pinned packets before any pilot.
