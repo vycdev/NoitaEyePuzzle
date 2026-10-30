@@ -1,0 +1,15 @@
+{
+  "status": "FAILED_CONTROL",
+  "stage": "pre-pilot literal lag/opportunity fixture",
+  "first_expected_hits": [2, 0, 0, 0],
+  "first_expected_opportunities": [2, 1, 1, 0],
+  "first_result": "FAIL at lag_routes_and_opportunities",
+  "single_repair": "Changed first expected opportunity from 2 to 3 and reran entire harness.",
+  "rerun_result": "FAIL at the same lag_routes_and_opportunities assertion",
+  "post_stop_diagnostic_only": {"route_1_hits": [2, 0, 0, 0], "route_1_opportunities": [3, 1, 0, 0], "route_2_equal": true},
+  "explanation": "The expected third opportunity was also wrong: the longest eligible pair ends before that lag. This is the same distinct fixture-expectation bug on the rerun. No second repair or dependent work was performed.",
+  "pilot": "NOT_RUN",
+  "main_census": "NOT_RUN",
+  "physical_and_seed_replay": "NOT_RUN",
+  "independent_summary_rebuild": "NOT_RUN"
+}

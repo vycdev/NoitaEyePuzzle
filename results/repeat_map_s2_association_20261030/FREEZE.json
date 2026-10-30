@@ -1,0 +1,18 @@
+{
+  "start_utc": "2026-10-30T11:39:29Z",
+  "hard_awake_seconds": 10800,
+  "target_awake_seconds": 5400,
+  "delivery_reserve_seconds": 1200,
+  "populations": ["K0_full", "R_8_0_full", "K0_common_R_8_0"],
+  "scopes": ["all", "en", "fi"],
+  "high_J": "J >= 111; passage-position alignment edges only, no isolated nodes",
+  "S2": "raw same-position returns at lags 1..32 after first divergence, valid pair opportunities only",
+  "band": "45 <= S2 <= 95",
+  "G": "five frozen floors and closure/triangle validity from 661",
+  "corner": "G AND band AND early occupancy <= 6/144 AND next occupancy >= 8/144",
+  "undefined": "rho undefined for fewer than two rows or constant ranks; rates undefined for zero denominator; undefined bootstrap draws retained and excluded from pointwise quantiles with counts reported",
+  "resampling": "2000 draws with seed 68820261030, source blocks within language/book, same draw on common paired support; percentile 2.5 and 97.5; ranks recomputed",
+  "table_order": "population then scope all/en/fi, low/high J; books numeric ascending; truth table G/band/early/next lexicographic",
+  "rounding": "JSON retains full precision; Markdown rates and rho to six decimals",
+  "control_repair": "one fix and rerun per distinct harness bug; repeated failure stops dependent work FAILED_CONTROL"
+}
