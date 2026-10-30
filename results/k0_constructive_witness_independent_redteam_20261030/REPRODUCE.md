@@ -11,3 +11,7 @@ export PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
 ```
 
 There is no RNG or seed in the completed reconstruction. The witness JSON contains no timestamps or filesystem paths. Its first serialization and regeneration after deletion both had SHA-256 `4a9ccfa7543f01206faf02e1483ac1c98cf8228d9de6377538741a0e37e4e383`. The production witness was exposed before this seal; rebuilding cannot undo that exposure.
+
+## Interrupted continuation
+
+The task-local `census407.py dev` and `report407.py dev` commands build two development groups and their report; `controls407.py` runs the completed subset of controls. Use the environment above. Do not run `pilot`, `main` or `replay` as a continuation of the frozen experiment: the pilot was begun before required controls were established and was interrupted. The `CENSUS_FREEZE.json` records the prematurely frozen source hashes and parameters. The completed controls are a partial implementation check, not the complete pre-pilot rehearsal.

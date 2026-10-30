@@ -6,3 +6,5 @@
 | Canonical eligibility | All three supplied full-size edges fail identity and repeat-excess; no canonical edges are detected in the three-body samples. | A supplied triangle is not a detected floor, and this does not evaluate the nine-body floors. |
 
 The reconstructed synthetic witness reproduces the producer's actions, texts and listed return statistics after accidental exposure of the producer values. The required pre-exposure seal was missed, so no blind replication, nine-body census, natural-language conclusion or Eye recovery credit is claimed.
+
+Continuation: two development groups passed the implemented physical, null and measurement replay checks, but the pilot was started before all mandated controls were ready and was interrupted before a completed group. The post-start no-patching rule blocks a valid continuation of this frozen pilot; no nine-body floor result is claimed.
