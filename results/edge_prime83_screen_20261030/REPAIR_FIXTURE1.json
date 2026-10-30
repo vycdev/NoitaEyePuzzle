@@ -1,0 +1,27 @@
+{
+  "bug": "Positive discovery tie fixture began with three literal equalities, causing canonical earlier-prefix trim to remove three positions before the intended24-character threshold test.",
+  "dependent_rerun": "Entire supplementary explicit-oracle suite. Existing full n256 sensitivity consumer did not use this fixture.",
+  "fix": "Rotate the21 distinct labels to start at4, retain exactly6/7 literal equalities and strength3 at24; opening LCP is now0 in both cases.",
+  "preserved": "generated/repairs/fixture1/supplement704_before.py and failure.log",
+  "receipt": {
+    "bytes": 110,
+    "path": "results/edge_prime83_screen_20261030/DISCOVERY_FIXTURES.json",
+    "sha256": "5d861d31c5684b96238547fcd99dc3e9afb59acd63cde32a40a2e9722eb4f17f"
+  },
+  "result": {
+    "positive_passages": 13,
+    "status": "PASS",
+    "ties": [
+      {
+        "equalities": 6,
+        "passages": 1
+      },
+      {
+        "equalities": 7,
+        "passages": 0
+      }
+    ]
+  },
+  "status": "PASS_AFTER_ONE_FIX_AND_FULL_DEPENDENT_RERUN",
+  "unchanged": "No detector, law, source, key, null, floor, quantile, census or statistical setting changed. No natural packet sampled yet."
+}

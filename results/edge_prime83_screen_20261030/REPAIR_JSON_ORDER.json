@@ -1,0 +1,85 @@
+{
+  "bug": "Literal discovery audit compared JSON.stringify object insertion order against sorted-key saved packets. First nonempty H at704100006/EDGE_SUM was falsely unequal.",
+  "classification": "formatting/serialization comparison",
+  "diagnosis": {
+    "canonical_semantic_equality": true,
+    "passages_fast": 36,
+    "passages_literal": 36
+  },
+  "fix": "Canonical recursive object-key ordering for equality; array/passage/arrow order remains exact.",
+  "pilot_measurement": {
+    "all_null_constraints": true,
+    "encode_and_decode": true,
+    "independent_lag_first_risk_arrays": 96,
+    "null_caps": 0,
+    "null_successes": 48,
+    "original_characters": 49296,
+    "originals": 48,
+    "seconds": 5.284590082941577,
+    "status": "PASS"
+  },
+  "preserved": "generated/repairs/json_order/",
+  "rerun": "All96 pilot physical/null/counter/slow checks on original16 blocks, actual seed replay, saved-row report rebuild and forecast.",
+  "saved_rows_unchanged": true,
+  "seed_replay": {
+    "distinct_blocks": 8,
+    "initial_directory_empty": true,
+    "seconds": 9.467013375018723,
+    "source_key_null_streams_regenerated": true,
+    "status": "PASS",
+    "trials": [
+      704100006,
+      704100000,
+      704100007,
+      704100001,
+      704100008,
+      704100002,
+      704100015,
+      704100003
+    ],
+    "whole_packets_keys_rows": 48
+  },
+  "slow_audit": {
+    "books": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "carrier_attempts": 96,
+    "carrier_successes": 96,
+    "checks": "literal canonical discovery; independent BFS graph, floor/cycle/noncommutation, rational flatness; lag/first/risk/run arrays; nested events",
+    "distinct_blocks": 16,
+    "languages": {
+      "en": 8,
+      "fi": 8
+    },
+    "seconds": 62.94924037496094,
+    "status": "PASS",
+    "trials": [
+      704100006,
+      704100000,
+      704100007,
+      704100001,
+      704100008,
+      704100002,
+      704100015,
+      704100003,
+      704100016,
+      704100004,
+      704100017,
+      704100005,
+      704100024,
+      704100009,
+      704100025,
+      704100010
+    ]
+  },
+  "status": "PASS_AFTER_ONE_FIX_AND_FULL_DEPENDENT_RERUN",
+  "unchanged": "No numeric result, detector algorithm, codec, source, key, null, floor or allocated case changes."
+}

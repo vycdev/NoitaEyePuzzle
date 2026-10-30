@@ -1,0 +1,38 @@
+{
+  "all_M_identity": true,
+  "all_generated_manifest_entries_reverified": 202,
+  "all_nested_E": true,
+  "artifact_budget": "PASS: staged metadata checker; no generated files staged, each results blob<1MiB and total<5MiB",
+  "book_pins": 9,
+  "changed_paths_owned": true,
+  "copy_bytes_equal": true,
+  "distinct_main_plaintext_hashes": 256,
+  "distinct_main_trials": 256,
+  "git_packing_threads": 1,
+  "helpers": "Every task worker is serial and completed before this script.",
+  "independent_resample_plan": {
+    "byte_equal": true,
+    "seed": 704090000,
+    "shape": [
+      2000,
+      256
+    ],
+    "strata": 18
+  },
+  "input_preservation_files": 93,
+  "main_packets": 960,
+  "main_rows": 960,
+  "minor_scope": "A syntax-only precheck briefly emitted task-owned bytecode under the result root. Those cache files were moved into ignored generated/cache/compilation before staging; subsequent Python runs suppressed bytecode. No path outside the owned repository was used, and no cache file is committed.",
+  "original_unknown_readable_text": false,
+  "runtime": {
+    "node": "v24.21.0",
+    "numpy": "2.5.4",
+    "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]",
+    "scipy": "1.18.1"
+  },
+  "shared_ledger_map_build": "Not run: lane1 owns shared files.",
+  "status": "PASS",
+  "syntax": "PASS: all owned Python ASTs and JavaScript node --check",
+  "table_in_report_exact": true,
+  "whitespace": "PASS: git diff --cached --check"
+}

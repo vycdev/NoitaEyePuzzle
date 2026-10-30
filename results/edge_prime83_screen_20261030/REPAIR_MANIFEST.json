@@ -1,0 +1,15 @@
+{
+  "bug": "Manifest hashed its still-open delivery log before the final clock checkpoint appended to that log; independent final SHA audit finds exactlyone stale file.",
+  "classification": "artifact bookkeeping only",
+  "fix": "Write the final validation checkpoint before hashing generated artifacts; make manifest serialization the final silent operation.",
+  "mismatches": [
+    "results/edge_prime83_screen_20261030/generated/delivery.log"
+  ],
+  "mismatches_after_fix": [],
+  "preserved": "generated/repairs/manifest/",
+  "rerun": "Final delivery helper and independent verification of every generated file size/SHA, then required staged artifact budget and whitespace checks.",
+  "status": "PASS_AFTER_ONE_FIX_AND_COMPLETE_SHA_RERUN",
+  "unchanged": "No scientific data, code, settings, summaries, intervals or numerical comparisons change.",
+  "verified_bytes": 101403195,
+  "verified_files": 202
+}

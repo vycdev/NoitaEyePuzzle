@@ -1,0 +1,20 @@
+|Scope|Role|Allocated / success / caps|Floor hits P/X/C/NC/T; binding|Joint|Corner|Q|E|R/J/M median|S2/E8 median|13-run|
+|---|---|---|---|---|---|---|---|---|---|---|
+|all|EDGE_SUM|16/16/0|14/14/14/10/13;noncommuting|10/16|1/16|0/16|0/16|302/38/262|10/0.1|1/16|
+|all|EDGE_SUM_NULL|16/16/0|14/14/14/14/14;passages,extras,closures,noncommuting,triangle_agreements|14/16|0/16|0/16|0/16|341/41/275|10/0.16666666666666666|0/16|
+|all|EDGE_FOLD|16/16/0|14/14/14/11/14;noncommuting|10/16|0/16|0/16|0/16|296/39/243|8/0.1875|0/16|
+|all|EDGE_FOLD_NULL|16/16/0|14/15/14/12/15;noncommuting|12/16|0/16|0/16|0/16|315/45/272|11/0.2222222222222222|0/16|
+|all|K0|16/16/0|16/16/16/16/6;triangle_agreements|6/16|0/16|0/16|0/16|318/55/265|74/0.41935483870967744|0/16|
+|all|K0_NULL|16/16/0|16/16/16/16/12;triangle_agreements|12/16|1/16|0/16|0/16|341/54/280|29/0.2786885245901639|0/16|
+|en|EDGE_SUM|8/8/0|7/7/7/6/7;noncommuting|6/8|0/8|0/8|0/8|308/38/269|10/0.1|0/8|
+|en|EDGE_SUM_NULL|8/8/0|7/7/7/7/7;passages,extras,closures,noncommuting,triangle_agreements|7/8|0/8|0/8|0/8|351/43/310|8/0.125|0/8|
+|en|EDGE_FOLD|8/8/0|7/7/7/7/7;passages,extras,closures,noncommuting,triangle_agreements|7/8|0/8|0/8|0/8|320/36/276|8/0.1875|0/8|
+|en|EDGE_FOLD_NULL|8/8/0|7/7/7/7/7;passages,extras,closures,noncommuting,triangle_agreements|7/8|0/8|0/8|0/8|346/43/297|12/0.09090909090909091|0/8|
+|en|K0|8/8/0|8/8/8/8/4;triangle_agreements|4/8|0/8|0/8|0/8|318/61/266|87/0.42528735632183906|0/8|
+|en|K0_NULL|8/8/0|8/8/8/8/6;triangle_agreements|6/8|0/8|0/8|0/8|341/70/280|39/0.35294117647058826|0/8|
+|fi|EDGE_SUM|8/8/0|7/7/7/4/6;noncommuting|4/8|1/8|0/8|0/8|241/33/214|9/0.0|1/8|
+|fi|EDGE_SUM_NULL|8/8/0|7/7/7/7/7;passages,extras,closures,noncommuting,triangle_agreements|7/8|0/8|0/8|0/8|260/34/233|13/0.2|0/8|
+|fi|EDGE_FOLD|8/8/0|7/7/7/4/7;noncommuting|3/8|0/8|0/8|0/8|267/42/219|7/0.11764705882352941|0/8|
+|fi|EDGE_FOLD_NULL|8/8/0|7/8/7/5/8;noncommuting|5/8|0/8|0/8|0/8|297/46/233|9/0.2222222222222222|0/8|
+|fi|K0|8/8/0|8/8/8/8/2;triangle_agreements|2/8|0/8|0/8|0/8|231/36/201|65/0.4166666666666667|0/8|
+|fi|K0_NULL|8/8/0|8/8/8/8/6;triangle_agreements|6/8|1/8|0/8|0/8|250/40/219|22/0.11764705882352941|0/8|
