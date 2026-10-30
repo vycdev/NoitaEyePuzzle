@@ -1,0 +1,39 @@
+{
+  "checkpoint": {
+    "awake_seconds": 8566.587130874977,
+    "remaining_seconds": 5833.412869125023,
+    "stage": "finalizer_checkpoint",
+    "utc": "2026-10-30T11:18:46.603440+00:00"
+  },
+  "decision_input": {
+    "control": true,
+    "display": {
+      "blocker": "Frozen resource/uncertainty rule; rest rung(c)>=5Solsteps; no third calibration",
+      "chance": "88/3",
+      "fresh_packets": 171,
+      "fresh_ties": 52,
+      "hours": 0.6915649699879526,
+      "interval": [
+        0.5331273252571694,
+        0.7831305545688297
+      ],
+      "margin": 0.412060282863308,
+      "n_star": 78,
+      "next": "After at least five Sol steps of rest for rung (c), audit a substantively different source model using existing synthetic receipts; do not run a third N9 calibration.",
+      "p_hat": "2/3",
+      "pooled_ties": 60,
+      "wins": "40/60"
+    },
+    "power": {
+      "chance_rate_exact": "22/45",
+      "lower_p": "19207936186953741/36028797018963968",
+      "plugin": {
+        "hours": 0.6915649699879526,
+        "n_star": 78
+      }
+    },
+    "ties": 60
+  },
+  "rendered": "verdict: PRIOR_TOO_WEAK_N9\nfresh_packets: 171\nfresh_ties: 52\npooled_ties: 60\nwins: 40/60\nchance: 88/3\np_hat: 2/3\ninterval: [0.5331273252571694, 0.7831305545688297]\nmargin: 0.412060282863308\nn_star: 78\nhours: 0.6915649699879526\nblocker: Frozen resource/uncertainty rule; rest rung(c)>=5Solsteps; no third calibration\nnext: After at least five Sol steps of rest for rung (c), audit a substantively different source model using existing synthetic receipts; do not run a third N9 calibration.\n",
+  "verdict": "PRIOR_TOO_WEAK_N9"
+}
