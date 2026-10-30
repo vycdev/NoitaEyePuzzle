@@ -1,0 +1,56 @@
+{
+  "step": 419,
+  "synthetic_only": true,
+  "stage_caps_seconds": [
+    2100,
+    2400,
+    3000,
+    4200,
+    900
+  ],
+  "total_cap": 14400,
+  "pilot": {
+    "n": 8,
+    "EN": 4,
+    "FI": 4,
+    "K0_E8": [
+      0.23,
+      0.57
+    ],
+    "joint_min": 2,
+    "injected397_E8_max": 0.3,
+    "endpoint_paired_bootstrap95_excludes_zero_both_metrics": true,
+    "advance": {
+      "E8_max": 0.3,
+      "S2_max": 150,
+      "triangle_hits_min": 3,
+      "paired_arm_minus_null_E8_upper95_below_zero": true
+    },
+    "max_advance": 3
+  },
+  "main": {
+    "n": 32,
+    "EN": 16,
+    "FI": 16,
+    "bootstrap": 2000,
+    "E8_max": 0.227,
+    "E8_reference_inside_central95": true,
+    "S2": [
+      55,
+      80
+    ],
+    "triangle_min": 25,
+    "triangle_conflicts": 0,
+    "joint_min": 10,
+    "b_and_four_marginals_inside_central95": true
+  },
+  "verdicts": [
+    "FRONTIER_HITS_CORNER",
+    "FRONTIER_PARTIAL",
+    "FRONTIER_MISSES",
+    "PILOT_STOP",
+    "FAILED_CONTROL"
+  ],
+  "selection_order": "Eligible levels sorted by abs(S2-66)/66 + abs(E8-.227)/.227; arm id tie break. No tuning after pilot.",
+  "null_inference": "Paired bootstrap of difference of arm and own-null medians; upper95<0 is required. Endpoints use difference of medians with matched whole-group indices."
+}

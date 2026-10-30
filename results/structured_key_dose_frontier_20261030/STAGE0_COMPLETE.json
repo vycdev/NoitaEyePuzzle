@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "seconds": 369.618125,
+  "replay": {
+    "status": "PASS",
+    "records": 64,
+    "groups": 8,
+    "arms": [
+      "K0",
+      "OR10",
+      "AP10",
+      "SA10"
+    ],
+    "serialized_packet_and_score_records_byte_identical": true,
+    "pins": [
+      {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/structured_key_dose_frontier_20261030/generated/replay406_packets.jsonl",
+        "bytes": 1580077,
+        "sha256": "5e809994f780cae0ccc31a46a51232270e22fb8b894844181581bd8b7583f094"
+      },
+      {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/structured_key_dose_frontier_20261030/generated/replay406_scores.jsonl",
+        "bytes": 93556,
+        "sha256": "4d023fce1246aa3db9ec7a1085007c558bebe87a23b745591c1887e1d761efb0"
+      }
+    ],
+    "aggregate_cells_exact": true
+  },
+  "rehearsal": {
+    "status": "PASS",
+    "artificial_groups": 2,
+    "full_serialized_export_validator_finalizer_report": true,
+    "branches": {
+      "FRONTIER_HITS_CORNER": "PASS",
+      "FRONTIER_PARTIAL": "PASS",
+      "FRONTIER_MISSES": "PASS",
+      "PILOT_STOP": "PASS",
+      "FAILED_CONTROL": "PASS"
+    },
+    "rejected_faults": [
+      "missing",
+      "duplicate",
+      "S2",
+      "support",
+      "key",
+      "null_histogram",
+      "null_permutation"
+    ]
+  }
+}

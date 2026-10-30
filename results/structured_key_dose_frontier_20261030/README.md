@@ -1,0 +1,1 @@
+Step 419 owned files. Synthetic-only dose-frontier study. Historical step 406 is read-only. New bulk, logs and caches are under ignored generated/. Stage records include timestamps and SHA-256 manifests.
