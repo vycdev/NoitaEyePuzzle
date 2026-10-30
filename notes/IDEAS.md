@@ -1,7 +1,7 @@
 On October 30, 2026, we tested the unchanged small-cipher solver on larger made-up messages containing 548 symbols.
 The controls reproduced both earlier results exactly, and the pilot compared the two budgets fixed in advance.
 The larger experiment recovered 0 of eight development messages to the required accuracy, with search and pipeline failures recorded separately.
-The cost comparison cannot establish a dependable rule for larger messages, and 35 incoming research notes were filed with their original limits.
+The cost comparison cannot establish a dependable rule for larger messages, and 39 incoming research notes were filed with their original limits.
 No readable unknown text appeared, and the next task is to reduce the large catalogues while preserving the exact source probabilities.
 
 ## Step425 ciphertext-only N11 v4 — October30,2026
@@ -14027,3 +14027,36 @@ Step449 reproduced the frozen WF00, WF11 and K0 pilot packets and scores exactly
 |---|---|
 |WF449-R: frozen WF pilot replay|PASS:24 original and24 null packets/scores byte-identical;24,648 physical characters, zero doubles. Historical replay only.|
 |WF449-C: near-corner confirmation with distinct-action control|FAILED_CONTROL in Stage0: E8 median.35 paired with interval[.18,.28] in the SHRINK fixture; the earlier EYE_CONSISTENT branch fires. All fresh stages gate-forbidden; no new cipher evidence or recovery credit. [Report](WF_CORNER_CONFIRMATION_20261030.md).|
+
+## Step425 delivery-rebase handoffs
+
+<!-- step425 fold: step448_IDEAS_ROWS.md; sha256:2748584660d0f2672c21f2baf7e1e1e608d1c1399c659fa9eebd4249e5277c12 -->
+
+# Step448 pending Tier1 rows
+
+Step 448 repaired the N9 language likelihood by summing latent background, motif, BE, fork and edit origins while keeping the frozen 349 key masses and search. P0’s ten-case mean was undefined (missing truth class), with 6/10 positive gains; verdict PRIOR_MISSPECIFIED, with no human-readable text or Eye run.
+
+| Tier | Task | Result | Evidence |
+|---|---|---|---|
+| 1 | Diagnose 436 emitted-token language prior | Historical truth drops −12.572602/−16.431212 bits reproduced; BE/fork terms and competing namings dominate; six-name sum is algebraically correct. | [Report](LANGUAGE_PRIOR_RUNG_C_V2_N9_20261030.md), DIAGNOSIS.json |
+| 1 | Latent-source Markov prior B2, fresh full-length P0 | Ten-case mean undefined (missing truth class); 6/10 positive; PRIOR_MISSPECIFIED. Finite nine-case mean +0.015290 bits; one DISCOVERY miss; fresh A/B2 each 5/8 at 98%. Exact latent marginalization and uniform-349/toy normalization controls pass. | P0.json, P0_DIAGNOSIS.json, FINAL_AUDIT.json |
+
+No shared ledger, map or AGENTS edits; no cipher SIGNAL, actual-input fit, unicity/crib-bit law or owner recovery-gate credit.
+
+<!-- step425 fold: step451_IDEAS_ROWS.md; sha256:12afd59c83d9e90aa5242e0c8f61438c06496718a9b4b9061f13fb6b75725ba7 -->
+
+| 2026-10-30 / Tier1 / 451-first-return | Independent first-event and Boolean-survival census; exact fixed-action counterexamples. | PARTIAL: 336 historical groups, 42 cells, 113,481 compared values, 0 discrepancies; 19,683 exact words, N7/N8/N9 rising windows. | Mandatory controls and full-pipeline timing came after the pilot; census exploratory despite sealing before comparison. No Eye recount, readable text, family exclusion or recovery credit. [Report](FIRST_RETURN_THEORY_INDEPENDENT_RECOUNT_20261030.md). |
+
+The two counters agreed on all saved synthetic groups, and the three supplied small machines each have a provably larger late than early first-return hazard. The pilot was not fully prevalidated, so the historical census remains exploratory and no new Eye inference follows.
+
+<!-- step425 fold: step453_IDEAS_ROWS.md; sha256:d6c4da7a39b289767410298857fa057e5ac9f6997a3b09a6d6abc7c6e55c76fb -->
+
+| 2026-10-30 / Tier1 / step453 WF-SF engine rebuild | Rebuild three exposed pilot arms from supplied explicit action laws and independently replay their physical updates. | Independent direct-deck and inverse-location engines; 64-lag recount; shared source factory, detector and graph scorer; 24 historical originals. | QUALIFIED REPLAY: 24/24 source/action/ciphertext/count comparisons match; WF00 E8 .245953, S2 67, triangle 27.5, joint 7/8; WF11 .254754, 57.5, 28, 8/8; SF11 .278685, 69.5, 28.5, 3/8. Historical-comparison wrapper was written after rehearsal freeze, so full-route prespecification failed. No fresh confirmation, Eye fit, readable unknown text or gate credit. [Report](WF_SF_ENGINES_INDEPENDENT_REBUILD_20261030.md). |
+
+The independently constructed actions and two physical replays matched all 24 saved synthetic cases, and the original three numerical summaries were reproduced. The historical comparison wrapper was added after the rehearsal freeze, so this is a qualified retrospective replay rather than a fully prespecified independent verification.
+
+<!-- step425 fold: step455_IDEAS_ROWS.md; sha256:0f06f855adfbe651b78176fa961311ef9d8a1f7c46535a787816ac9eced5c4b0 -->
+
+Independent full physical frontiers reproduce all 30 cells of the fixed toy mask grid: 10 positive, 20 zero and no unknowns. This is a synthetic fixed-machine check and does not imply a result for the Eye messages.
+
+| 2026-10-30 / Tier1 / step455 finite mask certificates | Independently certify fixed N5–9/A2–4 K0/LF4 mask arithmetic with full physical frontiers. | All 30 stored layer sets consumed independently; 128,041 entries, 485,299 edges; separate recursion, 10 witnesses, 20 first-empty certificates, and empty reconstruction. | PASS finite audit; 30/30 agree with step433, 0 discrepancies; no cipher SIGNAL. | Published headline was exposed; 1 GiB disk checks did not intercept tiny table/cache writes, though measured generated storage was 17.1 MB. [Report](FINITE_MASK_FRONTIER_INDEPENDENT_CERTIFICATION_20261030.md). |

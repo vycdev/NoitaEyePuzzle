@@ -116,4 +116,6 @@ Lane1 folds pending administrative rows into IDEAS, updates README and rebuilds/
 
 Delivery rebase folded **35** handoffs (2 early,33 newly published), preserving their original stops and procedural qualifications. This is administrative integration only; the new418/436/445 language/replication summaries did not enter425 budget selection, grading or scaling. All frozen pins and seals were rechecked after rebase. [Delivery receipt](../results/ciphertext_only_n11_v4_20261030/DELIVERY_REBASE.json).
 
+Final delivery rebase adds4 handoffs448/451/453/455 (**39 total**), preserving prior-misspecification and procedural/finite-scope limits. This changes no425 experiment, fit or verdict. [Final delivery receipt](../results/ciphertext_only_n11_v4_20261030/DELIVERY_FINAL.json).
+
 NEXT: Build exact source-support pruning inside N11 v4 search, with exhaustive tiny weighted-posterior controls.
