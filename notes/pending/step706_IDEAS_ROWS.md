@@ -1,0 +1,6 @@
+Step 706 measured the actual saved-row decision rule on 6,000 synthetic allocations and confirmed the old nearest-rank endpoint counterexample. The additional full transition sweep and expanded mutants were run after the simulations, so the results are descriptive rather than a fully prevalidated power certificate; both historical pilot MAP_KILLs remain binding.
+
+| Tier / step | Task | Result |
+|---|---|---|
+| 1 / 706 | Audit 685 quantile and whole-rule power through the copied actual finalizer. | C40/E1 fails; E2 and E39 pass; E40 fails. Old planning single-arm 1,996/2,000, exact 95% [.99489,.99945]; selected-best 1,999/2,000 [.99722,.99999]; stress selected 1,451/2,000 [.70537,.74497]. Supplemental controls ran after simulation; no new power certificate or historical verdict change. [Report](../WHOLE_RULE_POWER_REDTEAM_20261030.md). |
+| 1 / 706-validation | Independent arithmetic oracle, outcome reconstruction, replay and impact trace. | 33,153 two-valued quantile cases; 1,885 later finalizer boundary/neighbor cases; 20 complete seed replays. Two separate fixture repairs and full reruns documented. 661's power has no band gate; 680 prompt endpoint convention is ambiguous, with no implementation inspected. |

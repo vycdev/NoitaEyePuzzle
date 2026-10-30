@@ -1,0 +1,12 @@
+{
+  "frozen_before_pilot_utc": "2026-10-30T12:47:45Z",
+  "scope": "Synthetic planning distributions only; no physical encoders, source draws, Eye input, pilot kill reopening or recovery gate.",
+  "allocation": "4096 balanced trials and 1024 paired null-subset trials; two arms, K0, and two own nulls; independent whole-machine categories; each arm row is shared between its K0 and own-null comparisons. Each machine nested categories not-joint, joint-no-corner, corner-no-E, E.",
+  "planning": {"arm": [0.5,0.36,0.133,0.007], "K0_and_null": [0.5,0.47,0.0287,0.0013]},
+  "negative": {"arm_and_K0_and_null": [0.5,0.47,0.0287,0.0013]},
+  "stress": {"arm": [0.5,0.39,0.106,0.004], "K0_and_null": [0.5,0.47,0.0287,0.0013]},
+  "coordinates": "Non-E low=(361,110,251); E high=(365,112,253); M=R-J; the model assumes perfect coordinate correlation.",
+  "seeds": "pilot 706010000+i; main 706100000+10000*scenario_index+i; scenario order planning, negative, stress; 2000 each",
+  "decision": "Actual unmodified saved-row finalizer; report pooled single PORTAL41 candidate, pooled selected-best CANDIDATE, either arm, each component, verdict overlap and language decisions. Pilot kills are excluded and remain binding historically.",
+  "timing": "100-case pilot, all-tied and strong positive; release iff twice extrapolated total plus 1200 s reserve fits 10800 s from start. No adaptive rate or size tuning."
+}
