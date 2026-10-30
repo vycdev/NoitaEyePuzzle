@@ -1,0 +1,3 @@
+| 2026-10-30 / Tier 1 / selected top-two census | Recount step 598's 256 paired LF4/K0 synthetic blocks using the two largest return pairs separately in each group. | Selected T2 ≥29/66: 1/256 in each family; fixed E1/W1+E4/E5 D2 ≥29/66: 0/256 in each. LF4−K0 mean T2 −.00628, paired bootstrap 95% [−.01532, +.00278]. | Descriptive, exploratory; fixed book quotas/reuse limit CP assumptions, step 598 control ordering failed; no Eye input or family-weight update. [Report](../TOP_TWO_PAIR_CONCENTRATION_CENSUS_20261030.md). |
+
+The selected top-two threshold was reached once in each family, while the two fixed roles never reached it. This saved-cohort comparison is descriptive and does not establish an Eye mechanism or a meaningful difference between the families.
