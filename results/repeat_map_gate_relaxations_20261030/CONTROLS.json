@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "control_logs": [
+    "generated/controls.log",
+    "generated/full_controls_final.log",
+    "generated/controls_q_final.log",
+    "generated/controls_boundary.log"
+  ],
+  "coverage": [
+    "full 45056-record serialized allocation with single-failure patterns and exact independent counts",
+    "Q-false and multi-failure fixtures",
+    "all numeric threshold boundaries, exact occupancy ties and zero denominators",
+    "closure EXACT, AT_LEAST and UNKNOWN; no-double and triangle-conflict safeguards",
+    "independent valid-position-pairs lag oracle and separate scan",
+    "union-find and BFS graphs including target-coordinate boundaries, merges and singleton nodes",
+    "actual wrong gate, occupancy denominator, summary denominator and paired-role consumers rejected",
+    "missing, duplicate and swapped ordered roles rejected by the actual consumer",
+    "empty strata and zero-denominator ratios",
+    "independent point table, paired table, bootstrap and Markdown reconstruction"
+  ],
+  "repairs": [
+    "CONTROL_RECEIPT.json: initial lag expected-vector repair",
+    "CONTROL_REPAIR_2.json: ordered-role identity repair",
+    "REPORTING_REPAIR.json: undefined/excluded and Q-and-not-C denominator repair",
+    "CONTROL_REPAIR_3.json: actual consumer mutants and graph boundary fixtures",
+    "CONTROL_REPAIR_4.json: add requested paired Q summary",
+    "RESAMPLE_REPAIR.json: synchronize Q resample draws and fix missing test-fixture fields",
+    "PRESENTATION_REPAIR.json: deterministic Markdown order"
+  ],
+  "qualification": "No repeated failure of the same recorded bug; unchanged carrier graph, lag and gate reductions were run after the initial passing pilot, and all corrected consumers and supplemental controls were rerun before final reporting. The first supplemental Q shell continued to its pilot after a failing fixture; its main attempt was interrupted before output, then corrected controls and pilot were rerun.",
+  "supplemental_pilot_sensitivity": "PILOT_SENSITIVITY.json"
+}

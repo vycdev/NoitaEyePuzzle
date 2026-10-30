@@ -1,0 +1,6 @@
+{
+  "issue": "The Q-only supplemental bootstrap initially grouped blocks by Q outcome alone, so its fixed-seed draws were valid paired block resamples but differed from the draws used for the other outcomes.",
+  "fix": "Group by the full frozen per-block outcome vector, as in the main bootstrap, and project the same multinomial draw weights onto the Q paired indicators. Reconstruct both paths independently and rerun the exact controls, pilot and main Q tables. All reported event intervals now use the same 2000 resampled source-block draws.",
+  "numerical_scope": "No event predicates, target, arm, source or point counts changed. Prior Q-only resamples are preserved in generated/PAIRED_Q_before_draw_sync.json.",
+  "fixture_repair": "The first synchronized-draw control lacked the eligible/fail/reasons fields required by the full block-vector function and failed with KeyError eligible. The shell continued into the pilot despite that failure; the subsequent full attempt was immediately interrupted before it could write results. The fixture was corrected once, and controls, pilot and main are rerun sequentially with shell failure propagation."
+}
