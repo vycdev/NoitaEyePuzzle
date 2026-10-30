@@ -1,0 +1,5 @@
+|Step|Tier|Test|Result|Evidence / limits|
+|---|---|---|---|---|
+|489|1|Forced equal-plaintext coverage: nonrepeat-K0 maximum-statistic calibration and two gated dose pilots|ESTIMATOR_INVALID.1,999 calibration groups give score threshold97; sole repair421. Repaired validity0/5/10/20/40%:8/7/8/8/8 of8;10% median0 equals zero-dose95th0, so power also fails. No Eye read or readable discovery.|[Report](../FORCED_PLAINTEXT_SKELETON_20261030.md);2,079 physical packets/2,135,133 characters, zero doubles, two detectors agree. Positive-dose comparator is new-copy coverage, while unchanged source retains substantial inherited sharing; significant maximal spans also have false extensions. Natural-reference/Eye/pair/bit stages blocked by second validity failure, not measured as zero.|
+
+The calibrated whole-passage estimator failed its required lower-bound gate twice, and the repaired10% pilot lacked power. The audit distinguishes genuine inherited repetition from false span extensions; no Eye plaintext, coverage estimate, natural-reference verdict or recovery-gate credit was produced.
