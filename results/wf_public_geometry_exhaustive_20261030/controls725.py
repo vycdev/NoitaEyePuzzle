@@ -9,7 +9,10 @@ def record(name,fn):
     try:v=fn()
     except Exception as e:
         attempts.append({'name':name,'status':'FAULT','error':repr(e),'seconds':time.monotonic()-t});save(D/'CONTROL_ATTEMPTS.json',attempts);raise
-    attempts.append({'name':name,'status':'PASS','value':v,'seconds':time.monotonic()-t});save(D/'CONTROL_ATTEMPTS.json',attempts);print(name,'PASS',flush=True);return v
+    logged=v
+    if name=='unchanged_factory_short_generation':
+        logged=[{'id':p['id'],'geometry':p['geometry'],'A':p['A'],'trial':p['trial'],'key_sha256':hashlib.sha256(canonical(p['key']).encode()).hexdigest()} for p in v]
+    attempts.append({'name':name,'status':'PASS','value':logged,'seconds':time.monotonic()-t});save(D/'CONTROL_ATTEMPTS.json',attempts);print(name,'PASS',flush=True);return v
 def geometry_control():
     geom=read(G/'geometry.json');checks=0
     for cell in geom:
