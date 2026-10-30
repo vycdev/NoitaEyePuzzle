@@ -6,7 +6,21 @@ def deliver():
         p=OUT/(name.upper()+'.json')
         if p.exists():b[name]=read(p.name)
     if (OUT/'DESIGN.json').exists():b['catalog']=read('DESIGN.json')['catalog_with_selection']
-    doc=render426(b);doc=doc.rsplit('\nNEXT:',1)[0];extra=[]
+    compact={k:v for k,v in b.items() if k not in ['dial_table','power','selection','placement']}
+    doc=render426(compact);doc=doc.rsplit('\nNEXT:',1)[0];extra=[]
+    if 'dial_table' in b:
+        extra+=['','## Pilot dial factorial','','Cells below are median E8 / median S2, in the order A low/high × B low/high. All use the same eight source groups.','','|Family|A0B0|A0B1|A1B0|A1B1|','|---|---|---|---|---|']
+        for f,cc in b['dial_table']['cells'].items():
+            extra.append('|'+f+'|'+'|'.join(f"{cc[c]['E8']:.6g} / {cc[c]['S2']:.6g}" for c in ['00','01','10','11'])+'|')
+        extra+=['','|Family|A effect on S2 [paired95]|A cross-effect on E8|B effect on E8 [paired95]|B cross-effect on S2|','|---|---|---:|---|---:|']
+        for f,pp in b['dial_table']['effects'].items():
+            a=pp['dials']['A']['effects'];v=pp['dials']['B']['effects'];fmt=lambda q:f"{q['estimate']:.6g} [{q['bootstrap95'][0]:.6g}, {q['bootstrap95'][1]:.6g}]"
+            extra.append(f"|{f}|{fmt(a['S2'])}|{a['E8']['estimate']:.6g}|{fmt(v['E8'])}|{v['S2']['estimate']:.6g}|")
+        extra+=['','All five A effects exclude zero and pass the frozen normalized less-than-half cross-effect rule. None of the five B effects on E8 excludes zero. This is evidence for an amplitude lever under these priors, with no demonstrated timing lever; it is not a proof that B has no effect. Complete paired group contrasts and normalized ratios are in DIAL_TABLE.json.']
+    if 'power' in b:
+        q=b['power'];extra+=['','## Calibrated controls and advancement','',f"Injected397 E8={q['injected397']['E8']}; K0 E8={q['K0_E8']:.9g}; OR0−K0 S2={q['OR0_minus_K0_S2']:.9g}. All three calibrated controls pass; no eight-group floor gate was applied. Family-level A separation passes5/5. No cell meets E8≤.30 and S2≤150 together, so there are no advancing arms. Main was not generated; no main estimate or32-group floor count is imputed."]
+    if 'placement' in b:
+        extra+=['','## Placement','',b['placement']['interpretation'],'',f"Every fixed new-family cell has exactly {b['placement']['key_counts']['en']} English keys and {b['placement']['key_counts']['fi']} Finnish keys ({b['placement']['key_bits']['en']:.9g}/{b['placement']['key_bits']['fi']:.9g} bits), both below2^40. The key count includes all6806 affine face decks and independent binary choices for every non-anchor letter. No corner arm exists and no exhaustive search or cheap-check decoder was built."]
     if (OUT/'DESIGN.json').exists():
         d=read('DESIGN.json');extra+=['','## Frozen pre-fullsize predictions','','|Cell|Dial A/B|Predicted E8|Predicted S2|Predicted triangle|','|---|---|---:|---:|---:|']
         for a,p in d['levels'].items():extra.append(f"|{a}|{p.get('dial_A','—')}/{p.get('dial_B','—')}|{p['pred_E8']}|{p['pred_S2']}|{p['pred_triangle']}|")
