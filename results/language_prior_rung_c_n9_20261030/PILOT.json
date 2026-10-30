@@ -1,0 +1,179 @@
+{
+  "case_times": [
+    {
+      "seconds": 122.3860319579253,
+      "tag": 436100000
+    },
+    {
+      "seconds": 120.09619270800613,
+      "tag": 436100001
+    },
+    {
+      "seconds": 240.09254908398725,
+      "tag": 436100002
+    }
+  ],
+  "checkpoint": {
+    "awake_seconds": 1035.0146284170914,
+    "remaining_seconds": 13364.985371582909,
+    "stage": "PILOT_checkpoint",
+    "utc": "2026-10-30T02:38:58.016279+00:00"
+  },
+  "mean_entropy_bits_gained": 1.9569583609166885,
+  "null_rows": [
+    {
+      "complete_decrypts": 0,
+      "interpretation": "Incomplete random-key decryption scores -Infinity; a finite selected score exceeds an all-incomplete cutoff. This is the requested rule, not a calibrated natural-language classifier.",
+      "random_keys": 200,
+      "readable": {
+        "A": false,
+        "B": false,
+        "O": false
+      },
+      "tag": 436100002,
+      "threshold_log2": "-Infinity"
+    }
+  ],
+  "nulls": 1,
+  "nulls_readable": {
+    "A": 0,
+    "B": 0,
+    "O": 0
+  },
+  "oracle_separating_plants": 0,
+  "plants": 2,
+  "power_pass": false,
+  "rows": [
+    {
+      "arms": {
+        "A": {
+          "accuracy": 1.0,
+          "arm": "A",
+          "certificate_sha256": "ba4b11c703f9bfc2a833916faf362debd209cd340f0dfa5750e715108ae29b2d",
+          "classes": 648,
+          "crib_classes_removed": null,
+          "distance": 0,
+          "entropy_bits": 3.083300394257743,
+          "exact_reencryption": true,
+          "miss_cause": null,
+          "planted_class_discovered": true,
+          "planted_posterior": 0.14997389518985246,
+          "planted_rank": 4,
+          "residual_equivalence_certified": true,
+          "selected_exact_class": true,
+          "success": true,
+          "tag": 436100000
+        },
+        "B": {
+          "accuracy": 0.9810924369747899,
+          "arm": "B",
+          "certificate_sha256": "9cd00067302ae193ba4e6e2d8ad026787a22332236162ffc4a3c002c018ed540",
+          "classes": 648,
+          "crib_classes_removed": 0,
+          "distance": 9,
+          "entropy_bits": 0.05980715476593324,
+          "exact_reencryption": true,
+          "miss_cause": null,
+          "planted_class_discovered": true,
+          "planted_posterior": 2.4619842035469995e-05,
+          "planted_rank": 4,
+          "residual_equivalence_certified": true,
+          "selected_exact_class": false,
+          "success": true,
+          "tag": 436100000
+        },
+        "O": {
+          "accuracy": 0.9810924369747899,
+          "arm": "O",
+          "certificate_sha256": "f40871750ff1641d2dcddc142b5aad1b3f144f176a738947639953e3b969d85d",
+          "classes": 648,
+          "crib_classes_removed": 0,
+          "distance": 9,
+          "entropy_bits": 0.953090000610394,
+          "exact_reencryption": true,
+          "miss_cause": null,
+          "planted_class_discovered": true,
+          "planted_posterior": 0.629191224661556,
+          "planted_rank": 1,
+          "residual_equivalence_certified": true,
+          "selected_exact_class": false,
+          "success": true,
+          "tag": 436100000
+        }
+      },
+      "entropy_bits_gained": 3.0234932394918097,
+      "oracle_separates": false,
+      "planted_log2_posterior_gained": -12.572602277911198,
+      "tag": 436100000
+    },
+    {
+      "arms": {
+        "A": {
+          "accuracy": 0.9810924369747899,
+          "arm": "A",
+          "certificate_sha256": "e516c8705509ad6094ebedc24cd620bcbda612d2f57f2cf106d3383cbc0fa545",
+          "classes": 2,
+          "crib_classes_removed": null,
+          "distance": 9,
+          "entropy_bits": 0.8904916402194798,
+          "exact_reencryption": true,
+          "miss_cause": null,
+          "planted_class_discovered": true,
+          "planted_posterior": 0.3076923076922977,
+          "planted_rank": 2,
+          "residual_equivalence_certified": true,
+          "selected_exact_class": false,
+          "success": true,
+          "tag": 436100001
+        },
+        "B": {
+          "accuracy": 0.9810924369747899,
+          "arm": "B",
+          "certificate_sha256": "e516c8705509ad6094ebedc24cd620bcbda612d2f57f2cf106d3383cbc0fa545",
+          "classes": 2,
+          "crib_classes_removed": 0,
+          "distance": 9,
+          "entropy_bits": 6.815787791258847e-05,
+          "exact_reencryption": true,
+          "miss_cause": null,
+          "planted_class_discovered": true,
+          "planted_posterior": 3.4820004956267888e-06,
+          "planted_rank": 2,
+          "residual_equivalence_certified": true,
+          "selected_exact_class": false,
+          "success": true,
+          "tag": 436100001
+        },
+        "O": {
+          "accuracy": 0.9810924369747899,
+          "arm": "O",
+          "certificate_sha256": "e516c8705509ad6094ebedc24cd620bcbda612d2f57f2cf106d3383cbc0fa545",
+          "classes": 2,
+          "crib_classes_removed": 0,
+          "distance": 9,
+          "entropy_bits": 0.9404094627538,
+          "exact_reencryption": true,
+          "miss_cause": null,
+          "planted_class_discovered": true,
+          "planted_posterior": 0.3572885779519475,
+          "planted_rank": 2,
+          "residual_equivalence_certified": true,
+          "selected_exact_class": false,
+          "success": true,
+          "tag": 436100001
+        }
+      },
+      "entropy_bits_gained": 0.8904234823415672,
+      "oracle_separates": false,
+      "planted_log2_posterior_gained": -16.431212442841275,
+      "tag": 436100001
+    }
+  ],
+  "seconds": 482.64932012499776,
+  "status": "ORACLE_CANNOT_SEPARATE",
+  "successes": {
+    "A": 2,
+    "B": 2,
+    "O": 2
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "binary_sha256": "7c90839a136c4b218085ef169d6c5dfe38750d9571d9aab5bb2ade0783fa7708",
+  "command": [
+    "clang++",
+    "-std=c++17",
+    "-O3",
+    "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/language_prior_rung_c_n9_20261030/search349.cpp",
+    "-o",
+    "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/language_prior_rung_c_n9_20261030/generated/search349"
+  ],
+  "source_sha256": "f12e03c18dcf5e99d39334ef5a1844e845fb2a844b4400360490d7f72297158d",
+  "stderr": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/language_prior_rung_c_n9_20261030/search349.cpp:114:134: warning: unqualified call to 'std::move' [-Wunqualified-std-cast-call]\n  114 |   if(selected<0||possible.size()<options.size()||(possible.size()==options.size()&&blocked[j]>blocked[selected])){selected=j;options=move(possible);selected_rejected=rejected;}\n      |                                                                                                                                      ^\n      |                                                                                                                                      std::\n/Users/vycdev/code/NoitaEyePuzzle-lane3/results/language_prior_rung_c_n9_20261030/search349.cpp:224:61: warning: unqualified call to 'std::move' [-Wunqualified-std-cast-call]\n  224 |    if(cache.size()<200000){auto inserted=cache.emplace(base,move(local));result=&inserted.first->second;}\n      |                                                             ^\n      |                                                             std::\n2 warnings generated.\n"
+}
