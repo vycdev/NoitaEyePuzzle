@@ -6,3 +6,7 @@
 | 1 | Reachable six-state, five-output S3 fork certified by complete paired graphs and global lifts. | Same report and INSTRUMENT.json | The fork emits different outputs and rejoins immediately; six/five lower bounds have the stated global-action and three-reader scope. Four-state disconnected examples do not refute those bounds. |
 
 The independently sealed finite census matches the producer after accounting for a difference in which aliased machines each field counts. The requested actual-route tamper rehearsal was performed after, not before, the blind freeze, so the stronger procedural claim remains unverified despite the successful later test.
+
+## Continuation
+
+The complete 43-cell serialized comparison and numerical-prose route has now been rehearsed, frozen and rebuilt from empty storage; eight rehashed semantic mutations were rejected and the rebuilt certificate matched. The continuation is non-blind because the producer's detailed rows were already exposed after the original independent seal; the original chronology and limitation are preserved in notes/TINY_REGISTER_CENSUS_CONTINUATION_20261030.md.

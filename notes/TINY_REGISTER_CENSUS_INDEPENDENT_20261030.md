@@ -30,3 +30,5 @@ The pre-pilot instrument checked cyclic and nonabelian global actions, the disco
 The owned independent counts and initial numerical report were sealed at 05:43:12–05:43:20 UTC before the producer JSON census, replay, fork and supplement were opened. Start was 05:38:42 UTC; the owner-described never-sleeping clock is charged as awake. All compute used one worker and numerical pools of one, with generated data in ignored task-local storage. The independent census, literal oracle, raw count checker, instrument and reconstruction are under [task receipts](../results/tiny_register_census_independent_20261030/). No shared ledger or map was edited.
 
 NEXT: Design and rehearse the real serialized census-to-comparison-to-report validation route before any fresh blind census freeze, including semantic tampering and an empty rebuild.
+
+**Continuation:** The subsequently completed full-route rehearsal and all-cell empty-storage rebuild are documented in [the continuation report](TINY_REGISTER_CENSUS_CONTINUATION_20261030.md). The original chronology and the non-blind status of that continuation remain as stated there.

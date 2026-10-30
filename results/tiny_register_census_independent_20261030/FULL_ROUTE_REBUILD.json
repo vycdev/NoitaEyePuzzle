@@ -1,0 +1,260 @@
+{
+  "cells": 43,
+  "comparisons": {
+    "cells": 43,
+    "checked_witnesses": 5,
+    "differences": [],
+    "matched_fields": [
+      "machines",
+      "covered",
+      "aliases",
+      "guaranteed",
+      "nonabelian",
+      "connected",
+      "connected_nonabelian",
+      "merging",
+      "group_orders",
+      "actual_noncommuting_pairs",
+      "bounded_disagreements",
+      "banks",
+      "replay_machines"
+    ]
+  },
+  "continuation_blinding": "not blind: producer rows were exposed after original independent seal and before this continuation",
+  "numerical_prose": "Unrestricted: 38 cells, 61,525,672 tables, 53,124,626 covered, 35,475,422 covered and minimized, 6,530 guaranteed, 4,032 nonabelian, 4,226 connected guarantees and 0 same-input merges.\nObservable: 5 cells, 21,859 tables, 21,819 covered, 21,819 covered and minimized, 1,539 guaranteed, 360 nonabelian, 1,539 connected guarantees and 0 same-input merges.\nComparison: 43 cells, 0 differences and 5 checked producer witnesses. S3: 6 maps, 9 noncommuting unordered pairs, 6 states with full coverage; all lifts and fork rejoin: True and True.\n",
+  "rebuild_from_empty": true,
+  "s3_certificate": {
+    "all_lift": true,
+    "analysis": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      6
+    ],
+    "bank": [
+      [
+        0,
+        3,
+        1
+      ],
+      [
+        2,
+        4,
+        1
+      ],
+      [
+        2,
+        3,
+        0
+      ],
+      [
+        0,
+        4,
+        2
+      ],
+      [
+        1,
+        4,
+        0
+      ],
+      [
+        1,
+        3,
+        2
+      ]
+    ],
+    "coverage": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    ],
+    "fork_rejoins": true,
+    "maps": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        1,
+        0,
+        4,
+        3
+      ],
+      [
+        2,
+        0,
+        1,
+        3,
+        4
+      ],
+      [
+        0,
+        2,
+        1,
+        4,
+        3
+      ],
+      [
+        1,
+        0,
+        2,
+        4,
+        3
+      ],
+      [
+        1,
+        2,
+        0,
+        3,
+        4
+      ]
+    ],
+    "noncommuting_pairs": 9,
+    "transitions": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        3
+      ],
+      [
+        4,
+        4,
+        5
+      ],
+      [
+        5,
+        5,
+        4
+      ],
+      [
+        2,
+        2,
+        1
+      ],
+      [
+        3,
+        3,
+        0
+      ]
+    ]
+  },
+  "semantic_mutations": [
+    {
+      "mutation": "table_count",
+      "reason": "census mismatch",
+      "rejected": true
+    },
+    {
+      "mutation": "covered_count",
+      "reason": "census mismatch",
+      "rejected": true
+    },
+    {
+      "mutation": "group_order_histogram",
+      "reason": "census mismatch",
+      "rejected": true
+    },
+    {
+      "mutation": "witness_transition",
+      "reason": "certificate",
+      "rejected": true
+    },
+    {
+      "mutation": "witness_coverage_flag",
+      "reason": "certificate",
+      "rejected": true
+    },
+    {
+      "mutation": "witness_group_order",
+      "reason": "certificate",
+      "rejected": true
+    },
+    {
+      "mutation": "comparison",
+      "reason": "comparison",
+      "rejected": true
+    },
+    {
+      "mutation": "numerical_prose",
+      "reason": "prose",
+      "rejected": true
+    }
+  ],
+  "status": "PASS",
+  "summary": [
+    {
+      "cells": 38,
+      "connected": 4226,
+      "covered": 53124626,
+      "guaranteed": 6530,
+      "minimized": 35475422,
+      "nonabelian": 4032,
+      "observable": false,
+      "same_input_merges": 0,
+      "tables": 61525672
+    },
+    {
+      "cells": 5,
+      "connected": 1539,
+      "covered": 21819,
+      "guaranteed": 1539,
+      "minimized": 21819,
+      "nonabelian": 360,
+      "observable": true,
+      "same_input_merges": 0,
+      "tables": 21859
+    }
+  ],
+  "utc": "2026-10-30T06:06:22.277467+00:00"
+}
