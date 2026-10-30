@@ -1,0 +1,40 @@
+{
+  "branches": [
+    "empty",
+    "zero",
+    "missing",
+    "duplicate",
+    "FAILED_CONTROL",
+    "exhausted_budget"
+  ],
+  "canonical_independent_discovery": 8,
+  "full_packet_controls": 8,
+  "independent_counter_agreement": 8,
+  "instrument": {
+    "coherent_J5_C5": true,
+    "different_reference_set_extras_change": 1,
+    "fixture_arm": "R_6_3",
+    "fixture_trial": 662900001,
+    "identical_arms_zero": true,
+    "table_blocks": 128,
+    "wrong_lag_S2_mean": -2.0
+  },
+  "mutants": [
+    "wrong commit",
+    "wrong reader",
+    "disabled guard",
+    "wrong lag",
+    "ignored conflict",
+    "unknown closure",
+    "reference-set insertion"
+  ],
+  "note": "Repeated independently checked actual full-packet fixture; 128 blocks test report sensitivity, not a natural sample or forecast. Conflict/UNKNOWN are injected measured-state mutants.",
+  "paired_outcomes": [
+    "00",
+    "01",
+    "10",
+    "11"
+  ],
+  "seconds": 7.035807167063467,
+  "status": "PASS"
+}

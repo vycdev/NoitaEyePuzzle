@@ -1,0 +1,860 @@
+{
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 663380000,
+    "type": "descriptive percentile",
+    "unit": "paired whole block, resampled within language and book"
+  },
+  "discrepancies": [],
+  "scopes": {
+    "all": {
+      "arms": {
+        "K0": {
+          "C5": 3,
+          "E8_median": 0.38376623376623376,
+          "J5": 53,
+          "S2_median": 73.0,
+          "UNKNOWN": 0,
+          "bins": [
+            {
+              "hits": 1957,
+              "opportunities": 18432
+            },
+            {
+              "hits": 2193,
+              "opportunities": 18432
+            },
+            {
+              "hits": 3147,
+              "opportunities": 36864
+            },
+            {
+              "hits": 2802,
+              "opportunities": 73728
+            },
+            {
+              "hits": 2666,
+              "opportunities": 147456
+            }
+          ],
+          "books": {
+            "11940": 11,
+            "1342": 21,
+            "13691": 11,
+            "13920": 10,
+            "1400": 22,
+            "36190": 10,
+            "45046": 11,
+            "5186": 21,
+            "7000": 11
+          },
+          "conflicts": 0,
+          "doubles": 0,
+          "floor_hits": {
+            "closures": 120,
+            "extras": 126,
+            "noncommuting": 125,
+            "passages": 122,
+            "triangle_agreements": 58
+          }
+        },
+        "R_6_3": {
+          "C5": 23,
+          "E8_median": 0.19836065573770492,
+          "J5": 71,
+          "S2_median": 55.5,
+          "UNKNOWN": 0,
+          "bins": [
+            {
+              "hits": 475,
+              "opportunities": 18432
+            },
+            {
+              "hits": 1057,
+              "opportunities": 18432
+            },
+            {
+              "hits": 3339,
+              "opportunities": 36864
+            },
+            {
+              "hits": 2679,
+              "opportunities": 73728
+            },
+            {
+              "hits": 2467,
+              "opportunities": 147456
+            }
+          ],
+          "books": {
+            "11940": 11,
+            "1342": 21,
+            "13691": 11,
+            "13920": 10,
+            "1400": 22,
+            "36190": 10,
+            "45046": 11,
+            "5186": 21,
+            "7000": 11
+          },
+          "conflicts": 0,
+          "doubles": 0,
+          "floor_hits": {
+            "closures": 85,
+            "extras": 88,
+            "noncommuting": 84,
+            "passages": 85,
+            "triangle_agreements": 77
+          }
+        }
+      },
+      "contrasts": {
+        "C5": {
+          "interval95": [
+            0.0859375,
+            0.234375
+          ],
+          "mean": 0.15625,
+          "n_defined": 128
+        },
+        "E8": {
+          "interval95": [
+            -0.2293839909844423,
+            -0.17603182087484615
+          ],
+          "mean": -0.20187602120280976,
+          "n_defined": 128
+        },
+        "J5": {
+          "interval95": [
+            0.03125,
+            0.25
+          ],
+          "mean": 0.140625,
+          "n_defined": 128
+        },
+        "S2": {
+          "interval95": [
+            -24.7662109375,
+            -15.296484375000002
+          ],
+          "mean": -19.9140625,
+          "n_defined": 128
+        },
+        "UNKNOWN": {
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_defined": 128
+        },
+        "bin0": {
+          "interval95": [
+            -0.09228651258680555,
+            -0.06824951171875
+          ],
+          "mean": -0.08040364583333333,
+          "n_defined": 128
+        },
+        "bin1": {
+          "interval95": [
+            -0.07427571614583334,
+            -0.04909667968750001
+          ],
+          "mean": -0.06163194444444445,
+          "n_defined": 128
+        },
+        "bin2": {
+          "interval95": [
+            -0.005616590711805557,
+            0.015787760416666664
+          ],
+          "mean": 0.005208333333333332,
+          "n_defined": 128
+        },
+        "bin3": {
+          "interval95": [
+            -0.005262586805555555,
+            0.0018466525607638779
+          ],
+          "mean": -0.0016682942708333333,
+          "n_defined": 128
+        },
+        "bin4": {
+          "interval95": [
+            -0.0027737087673611106,
+            6.951226128471598e-06
+          ],
+          "mean": -0.0013495551215277775,
+          "n_defined": 128
+        },
+        "closures": {
+          "interval95": [
+            -23.39140625,
+            -13.3671875
+          ],
+          "mean": -18.1328125,
+          "n_defined": 128
+        },
+        "doubles": {
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_defined": 128
+        },
+        "extras": {
+          "interval95": [
+            -15.9220703125,
+            -9.913085937500005
+          ],
+          "mean": -12.8359375,
+          "n_defined": 128
+        },
+        "floor_closures": {
+          "interval95": [
+            -0.3515625,
+            -0.203125
+          ],
+          "mean": -0.2734375,
+          "n_defined": 128
+        },
+        "floor_extras": {
+          "interval95": [
+            -0.375,
+            -0.21875
+          ],
+          "mean": -0.296875,
+          "n_defined": 128
+        },
+        "floor_noncommuting": {
+          "interval95": [
+            -0.3984375,
+            -0.2421875
+          ],
+          "mean": -0.3203125,
+          "n_defined": 128
+        },
+        "floor_passages": {
+          "interval95": [
+            -0.3671875,
+            -0.2109375
+          ],
+          "mean": -0.2890625,
+          "n_defined": 128
+        },
+        "floor_triangle_agreements": {
+          "interval95": [
+            0.0390625,
+            0.2578125
+          ],
+          "mean": 0.1484375,
+          "n_defined": 128
+        },
+        "max_offsets": {
+          "interval95": [
+            -1.328125,
+            -0.828125
+          ],
+          "mean": -1.078125,
+          "n_defined": 128
+        },
+        "noncommuting": {
+          "interval95": [
+            -1181.93828125,
+            -734.5191406250003
+          ],
+          "mean": -940.1328125,
+          "n_defined": 128
+        },
+        "passages": {
+          "interval95": [
+            -15.9220703125,
+            -9.913085937500005
+          ],
+          "mean": -12.8359375,
+          "n_defined": 128
+        },
+        "triangle_agreements": {
+          "interval95": [
+            -5.9064453125,
+            -2.140429687500001
+          ],
+          "mean": -3.9765625,
+          "n_defined": 128
+        },
+        "triangle_failures": {
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_defined": 128
+        }
+      },
+      "n": 128
+    },
+    "en": {
+      "arms": {
+        "K0": {
+          "C5": 2,
+          "E8_median": 0.41089466089466087,
+          "J5": 28,
+          "S2_median": 80.0,
+          "UNKNOWN": 0,
+          "bins": [
+            {
+              "hits": 1086,
+              "opportunities": 9216
+            },
+            {
+              "hits": 1260,
+              "opportunities": 9216
+            },
+            {
+              "hits": 1680,
+              "opportunities": 18432
+            },
+            {
+              "hits": 1449,
+              "opportunities": 36864
+            },
+            {
+              "hits": 1309,
+              "opportunities": 73728
+            }
+          ],
+          "books": {
+            "1342": 21,
+            "1400": 22,
+            "5186": 21
+          },
+          "conflicts": 0,
+          "doubles": 0,
+          "floor_hits": {
+            "closures": 61,
+            "extras": 64,
+            "noncommuting": 64,
+            "passages": 62,
+            "triangle_agreements": 30
+          }
+        },
+        "R_6_3": {
+          "C5": 12,
+          "E8_median": 0.1951219512195122,
+          "J5": 35,
+          "S2_median": 56.0,
+          "UNKNOWN": 0,
+          "bins": [
+            {
+              "hits": 247,
+              "opportunities": 9216
+            },
+            {
+              "hits": 540,
+              "opportunities": 9216
+            },
+            {
+              "hits": 1699,
+              "opportunities": 18432
+            },
+            {
+              "hits": 1344,
+              "opportunities": 36864
+            },
+            {
+              "hits": 1231,
+              "opportunities": 73728
+            }
+          ],
+          "books": {
+            "1342": 21,
+            "1400": 22,
+            "5186": 21
+          },
+          "conflicts": 0,
+          "doubles": 0,
+          "floor_hits": {
+            "closures": 40,
+            "extras": 41,
+            "noncommuting": 41,
+            "passages": 40,
+            "triangle_agreements": 39
+          }
+        }
+      },
+      "contrasts": {
+        "C5": {
+          "interval95": [
+            0.046875,
+            0.265625
+          ],
+          "mean": 0.15625,
+          "n_defined": 64
+        },
+        "E8": {
+          "interval95": [
+            -0.25278161468135646,
+            -0.17410497218520574
+          ],
+          "mean": -0.2137862808304227,
+          "n_defined": 64
+        },
+        "J5": {
+          "interval95": [
+            -0.046875,
+            0.265625
+          ],
+          "mean": 0.109375,
+          "n_defined": 64
+        },
+        "S2": {
+          "interval95": [
+            -33.859765625,
+            -17.640234375000002
+          ],
+          "mean": -25.703125,
+          "n_defined": 64
+        },
+        "UNKNOWN": {
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_defined": 64
+        },
+        "bin0": {
+          "interval95": [
+            -0.11165364583333333,
+            -0.07139756944444445
+          ],
+          "mean": -0.0910373263888889,
+          "n_defined": 64
+        },
+        "bin1": {
+          "interval95": [
+            -0.10091145833333333,
+            -0.056640625
+          ],
+          "mean": -0.078125,
+          "n_defined": 64
+        },
+        "bin2": {
+          "interval95": [
+            -0.015688747829861113,
+            0.018391927083333332
+          ],
+          "mean": 0.0010308159722222203,
+          "n_defined": 64
+        },
+        "bin3": {
+          "interval95": [
+            -0.008383517795138887,
+            0.0025783962673611035
+          ],
+          "mean": -0.0028483072916666665,
+          "n_defined": 64
+        },
+        "bin4": {
+          "interval95": [
+            -0.003133138020833333,
+            0.0010311550564236095
+          ],
+          "mean": -0.001057942708333333,
+          "n_defined": 64
+        },
+        "closures": {
+          "interval95": [
+            -28.344921875,
+            -13.842578125000006
+          ],
+          "mean": -20.9375,
+          "n_defined": 64
+        },
+        "doubles": {
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_defined": 64
+        },
+        "extras": {
+          "interval95": [
+            -19.671875,
+            -10.390234375000002
+          ],
+          "mean": -14.84375,
+          "n_defined": 64
+        },
+        "floor_closures": {
+          "interval95": [
+            -0.4375,
+            -0.21875
+          ],
+          "mean": -0.328125,
+          "n_defined": 64
+        },
+        "floor_extras": {
+          "interval95": [
+            -0.484375,
+            -0.25
+          ],
+          "mean": -0.359375,
+          "n_defined": 64
+        },
+        "floor_noncommuting": {
+          "interval95": [
+            -0.484375,
+            -0.25
+          ],
+          "mean": -0.359375,
+          "n_defined": 64
+        },
+        "floor_passages": {
+          "interval95": [
+            -0.453125,
+            -0.234375
+          ],
+          "mean": -0.34375,
+          "n_defined": 64
+        },
+        "floor_triangle_agreements": {
+          "interval95": [
+            -0.0003906249999999778,
+            0.296875
+          ],
+          "mean": 0.140625,
+          "n_defined": 64
+        },
+        "max_offsets": {
+          "interval95": [
+            -1.5625,
+            -0.828125
+          ],
+          "mean": -1.1875,
+          "n_defined": 64
+        },
+        "noncommuting": {
+          "interval95": [
+            -1385.671484375,
+            -658.7757812500003
+          ],
+          "mean": -986.359375,
+          "n_defined": 64
+        },
+        "passages": {
+          "interval95": [
+            -19.671875,
+            -10.390234375000002
+          ],
+          "mean": -14.84375,
+          "n_defined": 64
+        },
+        "triangle_agreements": {
+          "interval95": [
+            -6.734375,
+            -1.5
+          ],
+          "mean": -3.953125,
+          "n_defined": 64
+        },
+        "triangle_failures": {
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_defined": 64
+        }
+      },
+      "n": 64
+    },
+    "fi": {
+      "arms": {
+        "K0": {
+          "C5": 1,
+          "E8_median": 0.36644772851669405,
+          "J5": 25,
+          "S2_median": 66.0,
+          "UNKNOWN": 0,
+          "bins": [
+            {
+              "hits": 871,
+              "opportunities": 9216
+            },
+            {
+              "hits": 933,
+              "opportunities": 9216
+            },
+            {
+              "hits": 1467,
+              "opportunities": 18432
+            },
+            {
+              "hits": 1353,
+              "opportunities": 36864
+            },
+            {
+              "hits": 1357,
+              "opportunities": 73728
+            }
+          ],
+          "books": {
+            "11940": 11,
+            "13691": 11,
+            "13920": 10,
+            "36190": 10,
+            "45046": 11,
+            "7000": 11
+          },
+          "conflicts": 0,
+          "doubles": 0,
+          "floor_hits": {
+            "closures": 59,
+            "extras": 62,
+            "noncommuting": 61,
+            "passages": 60,
+            "triangle_agreements": 28
+          }
+        },
+        "R_6_3": {
+          "C5": 11,
+          "E8_median": 0.20673076923076922,
+          "J5": 36,
+          "S2_median": 54.5,
+          "UNKNOWN": 0,
+          "bins": [
+            {
+              "hits": 228,
+              "opportunities": 9216
+            },
+            {
+              "hits": 517,
+              "opportunities": 9216
+            },
+            {
+              "hits": 1640,
+              "opportunities": 18432
+            },
+            {
+              "hits": 1335,
+              "opportunities": 36864
+            },
+            {
+              "hits": 1236,
+              "opportunities": 73728
+            }
+          ],
+          "books": {
+            "11940": 11,
+            "13691": 11,
+            "13920": 10,
+            "36190": 10,
+            "45046": 11,
+            "7000": 11
+          },
+          "conflicts": 0,
+          "doubles": 0,
+          "floor_hits": {
+            "closures": 45,
+            "extras": 47,
+            "noncommuting": 43,
+            "passages": 45,
+            "triangle_agreements": 38
+          }
+        }
+      },
+      "contrasts": {
+        "C5": {
+          "interval95": [
+            0.0625,
+            0.25
+          ],
+          "mean": 0.15625,
+          "n_defined": 64
+        },
+        "E8": {
+          "interval95": [
+            -0.22763667509484117,
+            -0.15485314461880592
+          ],
+          "mean": -0.18996576157519682,
+          "n_defined": 64
+        },
+        "J5": {
+          "interval95": [
+            0.03125,
+            0.3125
+          ],
+          "mean": 0.171875,
+          "n_defined": 64
+        },
+        "S2": {
+          "interval95": [
+            -19.90625,
+            -8.671875
+          ],
+          "mean": -14.125,
+          "n_defined": 64
+        },
+        "UNKNOWN": {
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_defined": 64
+        },
+        "bin0": {
+          "interval95": [
+            -0.08420410156250001,
+            -0.05588107638888889
+          ],
+          "mean": -0.06976996527777778,
+          "n_defined": 64
+        },
+        "bin1": {
+          "interval95": [
+            -0.05870496961805556,
+            -0.03211805555555556
+          ],
+          "mean": -0.04513888888888889,
+          "n_defined": 64
+        },
+        "bin2": {
+          "interval95": [
+            -0.004020182291666666,
+            0.022191026475694438
+          ],
+          "mean": 0.009385850694444444,
+          "n_defined": 64
+        },
+        "bin3": {
+          "interval95": [
+            -0.004584418402777777,
+            0.003635660807291663
+          ],
+          "mean": -0.0004882812499999999,
+          "n_defined": 64
+        },
+        "bin4": {
+          "interval95": [
+            -0.0032416449652777775,
+            -1.356336805555533e-05
+          ],
+          "mean": -0.001641167534722222,
+          "n_defined": 64
+        },
+        "closures": {
+          "interval95": [
+            -22.189453125,
+            -8.71875
+          ],
+          "mean": -15.328125,
+          "n_defined": 64
+        },
+        "doubles": {
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_defined": 64
+        },
+        "extras": {
+          "interval95": [
+            -14.546875,
+            -6.749609375000002
+          ],
+          "mean": -10.828125,
+          "n_defined": 64
+        },
+        "floor_closures": {
+          "interval95": [
+            -0.3125,
+            -0.125
+          ],
+          "mean": -0.21875,
+          "n_defined": 64
+        },
+        "floor_extras": {
+          "interval95": [
+            -0.34375,
+            -0.140625
+          ],
+          "mean": -0.234375,
+          "n_defined": 64
+        },
+        "floor_noncommuting": {
+          "interval95": [
+            -0.390625,
+            -0.18710937500000213
+          ],
+          "mean": -0.28125,
+          "n_defined": 64
+        },
+        "floor_passages": {
+          "interval95": [
+            -0.34375,
+            -0.140625
+          ],
+          "mean": -0.234375,
+          "n_defined": 64
+        },
+        "floor_triangle_agreements": {
+          "interval95": [
+            0.015234375000000022,
+            0.3125
+          ],
+          "mean": 0.15625,
+          "n_defined": 64
+        },
+        "max_offsets": {
+          "interval95": [
+            -1.296875,
+            -0.6402343750000021
+          ],
+          "mean": -0.96875,
+          "n_defined": 64
+        },
+        "noncommuting": {
+          "interval95": [
+            -1162.34140625,
+            -626.2222656250002
+          ],
+          "mean": -893.90625,
+          "n_defined": 64
+        },
+        "passages": {
+          "interval95": [
+            -14.546875,
+            -6.749609375000002
+          ],
+          "mean": -10.828125,
+          "n_defined": 64
+        },
+        "triangle_agreements": {
+          "interval95": [
+            -6.75,
+            -1.4367187500000043
+          ],
+          "mean": -4.0,
+          "n_defined": 64
+        },
+        "triangle_failures": {
+          "interval95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_defined": 64
+        }
+      },
+      "n": 64
+    }
+  }
+}

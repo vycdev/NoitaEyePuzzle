@@ -1,0 +1,11 @@
+'use strict';
+const assert=require('assert'),fs=require('fs'),p=require('./physical.cjs');
+const k={kind:'RAIL',deck:[0,1,2,3,4],read:[0,2],d:3,S:[1,2,3,4,0],actions:[[0,1,2,3,4],[4,3,2,1,0]],guard:false};
+const short=[0,1],next=[0,1,0,1];
+assert.deepStrictEqual(p.encode(k,[]).out,[]);
+assert.deepStrictEqual(p.encode(k,short).out,[0,1]);
+assert.deepStrictEqual(p.encode(k,next).out,[0,1,4,0]);
+assert.deepStrictEqual(p.decode(k,[0,1]),short);
+assert.deepStrictEqual(p.decode(k,[0,1,4,0]),next);
+assert.notDeepStrictEqual(p.encode(k,short.concat(next)).out.slice(short.length),p.encode(k,next).out);
+fs.writeFileSync(process.argv[2],JSON.stringify({status:'PASS',timing:'supplemental after main',empty_body_no_output:true,short_body_exact:[0,1],next_reset_body_exact:[0,1,4,0],concatenated_history_differs:true},null,2)+'\n');
