@@ -1,0 +1,173 @@
+{
+  "actual_consumer": "analysis739.kill_arm shared by run739.pilot",
+  "cases": [
+    {
+      "case": "NONE",
+      "observed": {
+        "J5": 256,
+        "K0_J5": 256,
+        "all_triggers": [],
+        "floor_test": {
+          "losses": 0,
+          "n": 256,
+          "p": 1.0,
+          "ties": 256,
+          "wins": 0,
+          "zero_discordance": true
+        },
+        "gap": {
+          "OUT": false,
+          "lower_tail": 1.0,
+          "n": 256,
+          "p": 1.0,
+          "upper_tail": 1.0
+        },
+        "kill": null,
+        "medianS2": 80.0,
+        "paired_median_J_difference": 0.0
+      }
+    },
+    {
+      "case": "NO_DOUBLE_KILL",
+      "observed": {
+        "J5": 256,
+        "K0_J5": 256,
+        "all_triggers": [
+          "NO_DOUBLE_KILL"
+        ],
+        "floor_test": {
+          "losses": 0,
+          "n": 256,
+          "p": 1.0,
+          "ties": 256,
+          "wins": 0,
+          "zero_discordance": true
+        },
+        "gap": {
+          "OUT": false,
+          "lower_tail": 1.0,
+          "n": 256,
+          "p": 1.0,
+          "upper_tail": 1.0
+        },
+        "kill": "NO_DOUBLE_KILL",
+        "medianS2": 80.0,
+        "paired_median_J_difference": 0.0
+      }
+    },
+    {
+      "case": "GAP_KILL",
+      "observed": {
+        "J5": 256,
+        "K0_J5": 256,
+        "all_triggers": [
+          "GAP_KILL"
+        ],
+        "floor_test": {
+          "losses": 0,
+          "n": 256,
+          "p": 1.0,
+          "ties": 256,
+          "wins": 0,
+          "zero_discordance": true
+        },
+        "gap": {
+          "OUT": true,
+          "lower_tail": 1.0,
+          "n": 256,
+          "p": 0.007782101167315175,
+          "upper_tail": 0.0038910505836575876
+        },
+        "kill": "GAP_KILL",
+        "medianS2": 80.0,
+        "paired_median_J_difference": 0.0
+      }
+    },
+    {
+      "case": "MAP_KILL",
+      "observed": {
+        "J5": 256,
+        "K0_J5": 256,
+        "all_triggers": [
+          "MAP_KILL"
+        ],
+        "floor_test": {
+          "losses": 0,
+          "n": 256,
+          "p": 1.0,
+          "ties": 256,
+          "wins": 0,
+          "zero_discordance": true
+        },
+        "gap": {
+          "OUT": false,
+          "lower_tail": 1.0,
+          "n": 256,
+          "p": 1.0,
+          "upper_tail": 1.0
+        },
+        "kill": "MAP_KILL",
+        "medianS2": 80.0,
+        "paired_median_J_difference": -11.0
+      }
+    },
+    {
+      "case": "BAND_KILL",
+      "observed": {
+        "J5": 256,
+        "K0_J5": 256,
+        "all_triggers": [
+          "BAND_KILL"
+        ],
+        "floor_test": {
+          "losses": 0,
+          "n": 256,
+          "p": 1.0,
+          "ties": 256,
+          "wins": 0,
+          "zero_discordance": true
+        },
+        "gap": {
+          "OUT": false,
+          "lower_tail": 1.0,
+          "n": 256,
+          "p": 1.0,
+          "upper_tail": 1.0
+        },
+        "kill": "BAND_KILL",
+        "medianS2": 44.0,
+        "paired_median_J_difference": 0.0
+      }
+    },
+    {
+      "case": "FLOOR_KILL",
+      "observed": {
+        "J5": 49,
+        "K0_J5": 256,
+        "all_triggers": [
+          "FLOOR_KILL"
+        ],
+        "floor_test": {
+          "losses": 0,
+          "n": 256,
+          "p": 4.861730685829017e-63,
+          "ties": 49,
+          "wins": 207,
+          "zero_discordance": false
+        },
+        "gap": {
+          "OUT": false,
+          "lower_tail": 1.0,
+          "n": 256,
+          "p": 1.0,
+          "upper_tail": 1.0
+        },
+        "kill": "FLOOR_KILL",
+        "medianS2": 80.0,
+        "paired_median_J_difference": 0.0
+      }
+    }
+  ],
+  "faulty_consumer_receipt": "CONTROLS.json",
+  "status": "PASS"
+}

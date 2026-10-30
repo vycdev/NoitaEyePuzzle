@@ -1,0 +1,14 @@
+|Law/dial|Below .2 /64|EN /32|FI /32|MASS_GAP_KILL|
+|---|---:|---:|---:|---|
+|K0|0|0|0|False|
+|R_6_3|64|32|32|True|
+|FRAME_SUM_c41|64|32|32|True|
+|FRAME_PRODUCT_c41|64|32|32|True|
+|SUFFIX_SHUTTER_c41|64|32|32|True|
+|DESCENT_SHUTTER_c41|30|6|24|False|
+|CAGE_COMMUTATOR_c41|0|0|0|False|
+|FRAME_SUM_c32|0|0|0|False|
+|FRAME_PRODUCT_c32|0|0|0|False|
+|SUFFIX_SHUTTER_c32|0|0|0|False|
+|DESCENT_SHUTTER_c32|0|0|0|False|
+|CAGE_COMMUTATOR_c32|0|0|0|False|
