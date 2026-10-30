@@ -3,6 +3,8 @@
 Unlike historical stage controllers, this delivery reproducer has a fresh local
 deadline and never changes the experiment clock, settings, or result receipts.
 """
+import sys
+sys.dont_write_bytecode=True
 from common523 import *
 import argparse,subprocess
 import study523 as S

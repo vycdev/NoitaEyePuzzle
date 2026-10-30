@@ -11,7 +11,7 @@ and caches belong under this task's ignored generated/ directory.
 For a complete deterministic reconstruction into a **new empty directory**:
 
 ```sh
-/Users/vycdev/eyeloop/venv/bin/python results/marathon30_nondeck_machines_20261030/reconstruct523.py --output generated/reconstruction
+/Users/vycdev/eyeloop/venv/bin/python -B results/marathon30_nondeck_machines_20261030/reconstruct523.py --output generated/reconstruction
 ```
 
 The initial execution of that command is already retained at that path. For a
@@ -28,17 +28,17 @@ Historical execution sequence (the controllers intentionally retain their
 original UTC start and stop outside the original cap):
 
 ```sh
-/Users/vycdev/eyeloop/venv/bin/python results/marathon30_nondeck_machines_20261030/bootstrap523.py
-/Users/vycdev/eyeloop/venv/bin/python results/marathon30_nondeck_machines_20261030/design523.py
-/Users/vycdev/eyeloop/venv/bin/python results/marathon30_nondeck_machines_20261030/predict523.py
-/Users/vycdev/eyeloop/venv/bin/python results/marathon30_nondeck_machines_20261030/controls523.py encoders
-/Users/vycdev/eyeloop/venv/bin/python results/marathon30_nondeck_machines_20261030/controls523.py moments
-/Users/vycdev/eyeloop/venv/bin/python results/marathon30_nondeck_machines_20261030/controls523.py rejected
-/Users/vycdev/eyeloop/venv/bin/python results/marathon30_nondeck_machines_20261030/fixtures523.py
-/Users/vycdev/eyeloop/venv/bin/python results/marathon30_nondeck_machines_20261030/study523.py pilot
-/Users/vycdev/eyeloop/venv/bin/python results/marathon30_nondeck_machines_20261030/study523.py main
-/Users/vycdev/eyeloop/venv/bin/python results/marathon30_nondeck_machines_20261030/audit523.py
-/Users/vycdev/eyeloop/venv/bin/python results/marathon30_nondeck_machines_20261030/deliver523.py
+/Users/vycdev/eyeloop/venv/bin/python -B results/marathon30_nondeck_machines_20261030/bootstrap523.py
+/Users/vycdev/eyeloop/venv/bin/python -B results/marathon30_nondeck_machines_20261030/design523.py
+/Users/vycdev/eyeloop/venv/bin/python -B results/marathon30_nondeck_machines_20261030/predict523.py
+/Users/vycdev/eyeloop/venv/bin/python -B results/marathon30_nondeck_machines_20261030/controls523.py encoders
+/Users/vycdev/eyeloop/venv/bin/python -B results/marathon30_nondeck_machines_20261030/controls523.py moments
+/Users/vycdev/eyeloop/venv/bin/python -B results/marathon30_nondeck_machines_20261030/controls523.py rejected
+/Users/vycdev/eyeloop/venv/bin/python -B results/marathon30_nondeck_machines_20261030/fixtures523.py
+/Users/vycdev/eyeloop/venv/bin/python -B results/marathon30_nondeck_machines_20261030/study523.py pilot
+/Users/vycdev/eyeloop/venv/bin/python -B results/marathon30_nondeck_machines_20261030/study523.py main
+/Users/vycdev/eyeloop/venv/bin/python -B results/marathon30_nondeck_machines_20261030/audit523.py
+/Users/vycdev/eyeloop/venv/bin/python -B results/marathon30_nondeck_machines_20261030/deliver523.py
 ```
 
 Stage2's catalogue-only tiny-scaling assertion correction is disclosed in
@@ -61,3 +61,5 @@ complete synthetic E1/W1 masks, control receipts, finalizers and proofs are
 committed. Preserving a protected block is deliberately part of the null;
 neither its mixing nor its uniformity is certified. Deterministic replay is
 not a fresh statistical cohort or independent passage-graph discovery.
+
+All commands suppress Python bytecode caches. Seven transient task-local bytecode files from the initial invocation were moved into ignored `generated/cache/initial_python_bytecode` during delivery; no cache or binary is staged. The standalone reconstruct entry point also suppresses bytecode before importing helpers.
