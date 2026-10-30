@@ -1,0 +1,212 @@
+{
+  "actual_mutants_rejected": [
+    "label",
+    "opening",
+    "omitted_position",
+    "collapsed_role",
+    "duplicate_edge_count"
+  ],
+  "duplicate_overlap_signed_role": true,
+  "five_node_graphs_exhaustive": 1024,
+  "fixture_metrics": [
+    {
+      "J": 35,
+      "M": 35,
+      "R": 70,
+      "classes": 992,
+      "closure": 35,
+      "direct": 35,
+      "histogram": {
+        "1": 957,
+        "2": 35
+      },
+      "singletons": 957
+    },
+    {
+      "J": 0,
+      "M": 0,
+      "R": 0,
+      "classes": 1027,
+      "closure": 0,
+      "direct": 0,
+      "histogram": {
+        "1": 1027
+      },
+      "singletons": 1027
+    }
+  ],
+  "fixture_spans": [
+    [
+      {
+        "arrows": [
+          [
+            0,
+            29
+          ],
+          [
+            1,
+            30
+          ],
+          [
+            2,
+            31
+          ],
+          [
+            3,
+            32
+          ],
+          [
+            4,
+            33
+          ],
+          [
+            5,
+            34
+          ],
+          [
+            6,
+            35
+          ],
+          [
+            7,
+            36
+          ],
+          [
+            8,
+            37
+          ],
+          [
+            9,
+            38
+          ],
+          [
+            10,
+            39
+          ],
+          [
+            11,
+            40
+          ]
+        ],
+        "distinct": 12,
+        "end": 65,
+        "i": 0,
+        "j": 1,
+        "length": 35,
+        "literal_equalities": 0,
+        "offset": 10,
+        "other_end": 75,
+        "other_start": 40,
+        "start": 30,
+        "strength": 23
+      }
+    ],
+    []
+  ],
+  "literal_partitions": [
+    [
+      [],
+      [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4
+        ]
+      ]
+    ]
+  ],
+  "planned_128_fixture": "DICE24 and own null positive 70/35/35; K0 and own null zero; all 128 positive exceed, contrast means and intervals 70/35/35",
+  "status": "PASS",
+  "writer_empty_zero_missing_FAIL_undefined_malformed_control_budget": true
+}
