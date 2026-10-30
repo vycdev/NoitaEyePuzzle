@@ -1,0 +1,5 @@
+{
+ "reason": "The first forecast multiplied fixed pilot costs, including a 16384-row table rebuild, physical checks and seed replay, by 16384/28. This estimates a fictitious 16384 physical/replay jobs and is a harness error.",
+ "frozen_before_rerun": "Two times (two complete packet-file reads + metadata read + per-packet scanner timing scaled to 16384 + four times four-block physical/null checks + twice four-block seed replay + one full allocation table and independent consumer cost + fixed 30 seconds) plus 1200 seconds delivery reserve must fit 5400 seconds and remaining cap. Pilot output/rebuild timing is recorded but superseded for full table cost by the full-allocation instrument measurement. The entire additional-controls duration conservatively bounds one full table plus independent consumer.",
+ "treatment": "One fix and rerun for this distinct forecast harness bug; preserve first stop receipt. A failed rerun instrument or corrected runtime gate stops before census."
+}

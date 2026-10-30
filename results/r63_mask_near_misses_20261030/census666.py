@@ -212,7 +212,7 @@ def pilot():
  receipt={'status':'PASS' if forecast+RESERVE<5400 and forecast+RESERVE<remaining else 'STOP_RUNTIME','pilot_blocks':wanted,'packets':n,'elapsed_seconds':elapsed,'twice_full_linear_forecast_seconds':forecast,'delivery_reserve':RESERVE,'remaining_seconds':remaining,'instrument':'one fault in segment 3 detected exactly; full allocation serialized plant exercised'};write(D/'PILOT.json',receipt)
  if receipt['status']!='PASS':raise RuntimeError('pilot runtime stop')
 def census():
- if json.loads((D/'PILOT.json').read_text())['status']!='PASS':raise RuntimeError('pilot stop forbids census')
+ if json.loads((D/'PILOT_RERUN.json').read_text())['status']!='PASS':raise RuntimeError('pilot stop forbids census')
  stamp('census_before');t=time.monotonic();jobs,ids=allocation();meta=loadmeta();seen=collections.defaultdict(set);count=0
  path=G/'scans.jsonl'
  with path.open('x') as f:
