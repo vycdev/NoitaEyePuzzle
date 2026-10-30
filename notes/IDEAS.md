@@ -17358,3 +17358,56 @@ The corrected synthetic passage-pair instrument passed its full-sized controls a
 |2026-10-30 / Tier 1 / step724 | Saved content-clock cohort: test whether long returns concentrate in one body pair with clipped 64-tick runs and 32-tick return shares. | STOP / INVALID CENSUS SEQUENCE: scan stopped at 14,768/15,360 because the common-support original-arm comparison had not been rehearsed before the scan; no confinement counts, own-null contrasts, or recovery credit released. [Report](../CONTENT_CLOCK_PAIR_CONCENTRATION_20261030.md). |
 
 The pilot and synthetic allocation controls passed, but the full pre-census validation sequence was incomplete when the saved-cohort scan began. Its partial output cannot answer whether long returns are confined to one passage pair, and no readable text appeared.
+
+
+| 2026-10-30 / Tier 1 / 711-independent-E | Independent corner and repeat-map E rebuild on saved complete-arm 661/680 cohorts. | INCOMPLETE_RUNTIME: provisional 512-block/3,584-packet census agrees on all reconstructed fields and physical replays, and 8 complete seed blocks regenerate; a late fault-harness repair requires a full census rerun but doubled measured runtime plus reserve exceeds the original cap. Selected historical E packets 25/56; outside-support E packets 18/106 unaudited; no scientific verdict or weight change. [Report](../CORNER_MAP_E_INDEPENDENT_REBUILD_20261030.md). |
+
+The exposed selection included every saved positive on complete arm support and then filled balanced language and book quotas. The corrected controls and 16-block pilot pass, but the time gate prevents the required post-correction full census, so the earlier agreement is provisional.
+
+
+| 2026-10-30 / Tier 1 / 733 | Author-disjoint public-book R63/K0 replication | 1024/1024 pairs, 12 authors/books (6 EN, 6 FI), C5 R/K 185/36, standardized +0.145543 [+0.119242, +0.171934]; largest author deletion leverage 0.008176. All 2048 originals physically replayed, 32 slow audited and 16 regenerated; qualified: corrected fixture expectation, unused export and late explicit graph-summary fixture audit; no Eye fit or recovery credit. [Report](../R63_AUTHOR_DISJOINT_REPLICATION_20261030.md). |
+
+The fixed synthetic comparison was repeated on six English and six Finnish books by twelve authors excluded from the prior cohorts. Its paired contrast and author-deletion results describe this purposive bibliography and do not establish a cipher-family probability.
+
+
+# Step736 lane3 Tier1 handoff
+
+No key or readable text appeared in the single frozen 40-cell Eye run, which completed with 1,405,679 nodes in 0.370307 solver seconds and excluded only those affine-deck cells. Deck injectivity yields a proved necessary condition for arbitrary decks; 64 full-size supplied-witness controls and 90 exact toy feasibility fixtures pass both encoders, while Stage B is RELAXATION_WEAK and excludes 0 arbitrary-deck cells.
+
+|ID|Hypothesis|Expected observation|Test|Result|Numbers|
+|---|---|---|---|---|---|
+|736A|A frozen public-geometry affine-deck cell fits all common-reset c1 bodies under the sole admitted reading.|At least one legal key cube exactly re-encrypts all bodies.|Single authorized unchanged 40-cell catalogue search after integrity/adapter/consumer rehearsal.|NOTHING: NO_KEY_COMPLETE.|40/40 complete; 1,405,679 nodes; 466,985 selector branches; 0.370307 seconds; 0 keys; 0 readable.|
+|736B|Deck-free short-gap equations can exclude the same machines with arbitrary decks.|All legal plants SAT and at least 90% of K0 controls UNSAT per tested cell, then dual-UNSAT Eye cells.|Gap-12 letter/selector relaxation; CP-SAT and CNF; exact toy oracles and prewritten pilot stop.|UNCLEAR: RELAXATION_WEAK.|64/64 plants both SAT; 23,720 toy word/key checks; 90 exact pattern fixtures; 5 faulty consumers caught; 0 arbitrary-deck cells excluded; 0 scoreboard weight/0 Eye bits.|
+
+Report: [WF_FROZEN_EYE_RUN_20261030.md](../WF_FROZEN_EYE_RUN_20261030.md). Compact receipts: results/wf_frozen_eye_run_20261030/. No shared ledger or map edits.
+
+NEXT: Compile exact short-gap relation tables and overlap constraints, then measure their feasibility power on saved K0 controls before any Eye application.
+
+
+# Step737 Tier1 handoff — lane2 Marathon36
+
+Marathon36 reviewed twelve mechanisms, six scoped new, and ended NO_ELIGIBLE_ARM before source cohorts: seven support-key gap kills, four legal adjacent-double witnesses, and one FI30 packing failure. No readable unknown text appeared; the prime17 census, independent physical replay and committed-receipt signature check passed, with no key-bit, scoreboard or recovery-gate credit.
+
+|Tier1 / proposal|Rule and nearest prior|Result / exact scope|
+|---|---|---|
+|737-FRAME_IDLE|Emit D[a]. Maintain u in Z3, add a mod3; only a=0 closes, applying D<-D T_u and resetting u=0. No transport between closes. Nearest: IM13-PD, IM23-DB8, 650-BATCH|NO_DOUBLE_KILL; new=False; native predictedOmega=No universal native prediction; double witness decides; prime17 identity/activeOmega=0.45454545454545453/0.45454545454545453. No natural cohort. [Report](../MARATHON36_20261030.md).|
+|737-FRAME_SUM|Emit D[a]. Add a to u mod3. On a=0 set V=T_u and reset u=0; otherwise V=I. Every tick D<-D C V. Nearest: IM13-PD, 650-BATCH, 710-PAIR_CAGE|THEORY_GAP_KILL; new=True; native predictedOmega=0; prime17 identity/activeOmega=0.0/0.022222222222222223. No natural cohort. [Report](../MARATHON36_20261030.md).|
+|737-FRAME_PRODUCT|Emit D[a]. For nonzero a, Q<-Q P_a, V=I. For a=0, V=Q then reset Q=I. Every tick D<-D C V. Nearest: IM13-PD, IM23-DB8, IM18-DT|THEORY_GAP_KILL; new=True; native predictedOmega=0; prime17 identity/activeOmega=0.0/0.0. No natural cohort. [Report](../MARATHON36_20261030.md).|
+|737-SUFFIX_SHUTTER|Keep h=(last3 letters), initially000. Emit D[a]. If a=0 choose V=T_(h0+2h1+h2+a mod3), otherwise I. D<-D C V; shift h and append a. Nearest: IM16-AC3, IM18-DT, 710-PAIR_CAGE|THEORY_GAP_KILL; new=True; native predictedOmega=0; prime17 identity/activeOmega=0.0/0.0. No natural cohort. [Report](../MARATHON36_20261030.md).|
+|737-DESCENT_SHUTTER|Keep previous input h, h0=0. Emit D[a]; use V=T_h,a if h>a and V=I otherwise. D<-D C V; h<-a. Nearest: 710-PAIR_CAGE, IM31-PAIR_STAMP|THEORY_GAP_KILL; new=False; native predictedOmega=0; prime17 identity/activeOmega=0.0/0.0. No natural cohort. [Report](../MARATHON36_20261030.md).|
+|737-TWO_BANK_INVOLUTION|X=even sites0..N-3, Y=odd sites1..N-2; H swaps each neighboring pair and fixes N-1. Emit D[2a], then D<-D H T_a; T preserves X,Y and spare. Nearest: 650-BATCH, IM32-RESERVOIR82|THEORY_GAP_KILL; new=False; native predictedOmega=0; prime17 identity/activeOmega=0.0/0.0. No natural cohort. [Report](../MARATHON36_20261030.md).|
+|737-LEFT_CYCLIC|Emit D[a], then D<-L_a D C T_a, where L_a(y)=y+a+1 modN acts on labels. Nearest: IP198-theory, IM16-PR, 710-PAIR_HINGE|NO_DOUBLE_KILL; new=True; native predictedOmega=No universal native prediction; double witness decides; prime17 identity/activeOmega=0.9986263736263736/0.38409297959859756. No natural cohort. [Report](../MARATHON36_20261030.md).|
+|737-LEFT_DIHEDRAL|Emit D[a], then D<-L_a D C T_a, where L_a(y)=a-y modN; left group is contained in D_N. Nearest: IP198-theory, IM16-NS, IM16-PR|NO_DOUBLE_KILL; new=True; native predictedOmega=No universal native prediction; double witness decides; prime17 identity/activeOmega=0.3449153750585552/0.3394883433051372. No natural cohort. [Report](../MARATHON36_20261030.md).|
+|737-CONJUGATE_ONLY|Emit D[a], then D<-L_a D L_a^-1, L_a is translation by a+1 on labels and sites. Nearest: 710-PAIR_GAUGE, IP198-theory, slot-gauge|NO_DOUBLE_KILL; new=False; native predictedOmega=No universal native prediction; double witness decides; prime17 identity/activeOmega=0.45454545454545453/0.47262203157704336. No natural cohort. [Report](../MARATHON36_20261030.md).|
+|737-CENTRAL_TRANSLATIONS|Restrict D_q(x)=x+q modN. Left translation a+1 and right translation floor(N/2)-a-1 give D_next=D_(q+floor(N/2)). Emit D_q(a). Nearest: IM28-SUM83, 710-DIGIT_MOD83, IP198-theory|THEORY_GAP_KILL, ALIAS_DROP; new=False; native predictedOmega=0; prime17 identity/activeOmega=0.0/0.0. No natural cohort. [Report](../MARATHON36_20261030.md).|
+|737-THREE_BANK_TURNSTILE|Static deck D, phase p0=0. Emit D[p*A+a], then p<-p+1 mod3. Requires three disjoint A-site banks in N sites; unused sites stay unused. Nearest: IM16-AC3, IM28-TAB83, 650-BATCH|INVALID_CHANNEL; new=False; native predictedOmega=1946/3838 under iid EN27; FI30 invalid; prime17 identity/activeOmega=0.6363636363636364/0.6363636363636364. No natural cohort. [Report](../MARATHON36_20261030.md).|
+|737-CAGE_COMMUTATOR|P0=I, other P_a in K. Keep h0=0. Emit D[a]; V=P_h^-1 P_a^-1 P_h P_a; D<-D C V; h<-a. Nearest: 710-PAIR_HINGE, IM16-AC3, IM29-BRAID|THEORY_GAP_KILL; new=True; native predictedOmega=0; prime17 identity/activeOmega=0.0/0.0. No natural cohort. [Report](../MARATHON36_20261030.md).|
+|737-Q1_KEYWISE_ODD_FLOOR|Classify guard-free prime83 fixed-reader actions with a proved positive odd-gap floor at every supported key; start with exact reader-intersection spectra, then demand common-input covariance. No conditioning on an exposed Eye score. Nearest: 490-T1, 685-theory, 737-SUFFIX_SHUTTER|UNBUILT/UNTESTED;30min, cheapness×plausibility6.00;0 empirical/exclusion credit.|
+|737-Q2_LEFT_OBSERVABLE_CENTRALIZER|Compute the exact reachable-reader quotient of the C83/D83 centralizer condition; seek a two-sided no-double law with a genuine output-compatible symmetry beyond full-deck commutation. Nearest: IP198-theory, 737-LEFT_CYCLIC|UNBUILT/UNTESTED;45min, cheapness×plausibility4.00;0 empirical/exclusion credit.|
+|737-Q3_BOUNDED_PRODUCT_SHUTTER|Replace unbounded delimiter debt by a sliding three-letter noncommuting product, while choosing a transport/action support with an analytic odd-gap floor. Prove s<=3 and physical no-double first. Nearest: IM18-DT, 737-FRAME_PRODUCT, 737-SUFFIX_SHUTTER|UNBUILT/UNTESTED;60min, cheapness×plausibility3.00;0 empirical/exclusion credit.|
+|737-Q4_THREE_PHASE_OVERLAP|Allow three30-reader phase charts to overlap at83 sites, and classify update certificates that avoid equal adjacent labels despite those overlaps; retain injective decoding and phase-independent covariance. Nearest: IM16-AC3, 737-THREE_BANK_TURNSTILE|UNBUILT/UNTESTED;60min, cheapness×plausibility2.00;0 empirical/exclusion credit.|
+|737-Q5_UNIFORM_SETTLING_CERTIFIER|Build a finite equality-kernel bisimulation checker that returns either a uniform settling bound or an arbitrary-delay lasso for content-delimited permutation machines. Validate on the explicit prime17/83 counterexamples before proposing new frames. Nearest: IP198-theory, 737-FRAME_SUM|UNBUILT/UNTESTED;90min, cheapness×plausibility1.33;0 empirical/exclusion credit.|
+
+DESCENT is an architectural extension with a different key prior, not an exact710 alias; the correction is preserved beside frozen originals. All requested natural-group S2/E8/J/joints/corners/E/intervals and null comparisons are NOT_APPLICABLE, not0/n.
+
+NEXT: Construct a guard-free prime83 action law with a proved per-key odd-gap floor and exact common-input covariance before another cohort.

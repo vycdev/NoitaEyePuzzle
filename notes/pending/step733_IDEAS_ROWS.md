@@ -1,3 +1,0 @@
-| 2026-10-30 / Tier 1 / 733 | Author-disjoint public-book R63/K0 replication | 1024/1024 pairs, 12 authors/books (6 EN, 6 FI), C5 R/K 185/36, standardized +0.145543 [+0.119242, +0.171934]; largest author deletion leverage 0.008176. All 2048 originals physically replayed, 32 slow audited and 16 regenerated; qualified: corrected fixture expectation, unused export and late explicit graph-summary fixture audit; no Eye fit or recovery credit. [Report](../R63_AUTHOR_DISJOINT_REPLICATION_20261030.md). |
-
-The fixed synthetic comparison was repeated on six English and six Finnish books by twelve authors excluded from the prior cohorts. Its paired contrast and author-deletion results describe this purposive bibliography and do not establish a cipher-family probability.
