@@ -1,5 +1,0 @@
-| Date / tier / test | Hypothesis | Test | Result | Limit |
-|---|---|---|---|---|
-| 2026-10-30 / Tier1 / primary-toy independent recount | Primary toy density fit and saved-arm transfer survive an independent implementation. | Two physical engines, 36 exhaustive cells, 99,187,920 key/word cases, complete fresh reconstruction, 8 saved arms and B-only/drop-E ablations. | MATCH numerical reproducibility: 0 engine or published-statistic discrepancies; all three rules 8/8; 143 saved positive-group predictions agree. Artificial comparator and physical wrong-order controls pass. | Producer values were exposed in first attempt before final sealed rerun; producer omits some raw integer totals. Shared saved data and positive-triangle selection; no universal law or SIGNAL. |
-
-An independent recount reproduces the toy fit and all eight saved-arm results, while the occupancy-only baseline also hits all eight. The completed controls and sealed rerun establish reproducibility after prior exposure, not a new blind validation or a universal law.

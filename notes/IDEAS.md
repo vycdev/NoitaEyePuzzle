@@ -13486,3 +13486,149 @@ Report: [K0_CLASSIFICATION_FRESH_TRAINING_ROBUSTNESS_20261030.md](K0_CLASSIFICAT
 | 404 | Independent six-fibre nested equality-crib census | AGREEMENT (exposed, re-sealed) | After the first preparation failed, a new seal fixed and verified the integrated report and mutation controls; the same six exposed fibres gave 60/60 physical, SAT and historical set agreements, with clean reconstruction. One selected true-crib example reduced joint support 16→4; the other five showed zero final true-crib gain. | [report](NESTED_CRIB_SIX_FIBRE_INDEPENDENT_REDTEAM_20261030.md) |
 
 The completed re-sealed census agrees across both physical and SAT routes and the historical sets, but all six inputs were already exposed and the first preparation failure remains documented. These tiny synthetic controls provide no Eye claim, population power, entropy estimate, family weight or recovery-gate credit.
+
+
+<!-- step408 rebase administrative fold: step377_IDEAS_ROWS.md; sha256:f5845dff1d963a95e3998593a7cd3df0369d7d773439e0477a275808873a1c5b -->
+
+# Step 377 pending Tier 1 row
+
+| Tier | Task | Outcome | Evidence |
+| --- | --- | --- | --- |
+| 1 | Passage-definition sensitivity on disjoint saved synthetic packets | SPEC_SENSITIVE: prefix cuts change 21/128 records (40 removed, 50 added); threshold ordering agrees on these packets but a synthetic carrier distinguishes it. | [Report](PASSAGE_DEFINITION_SENSITIVITY_20261030.md); exact finite controls, sealed census, reference subset and empty-directory rebuild pass. |
+
+The choice of how to remove shared beginnings changes some detected passages in these saved synthetic messages, even when total counts happen to match. The two ways of ordering the quality test agree on this particular sample but differ on a constructed example, so neither finite agreement nor this measurement identifies the cipher.
+
+
+<!-- step408 rebase administrative fold: step394_IDEAS_ROWS.md; sha256:a84fca25dcde6362558ef2ff2f477002a25210005fa088f735a333e281bb56c6 -->
+
+| 394 | K0 feature-block attribution | Tier 1 descriptive / exposed | The saved step 346 mixture's K0 probability changes from 0.99516 to 0.39728 out-of-card and from 0.97939 to 0.35758 all-feature when T is dropped; K0 typicalities become 0.08462 and 0.02308, respectively. All ten sealed rows rebuild exactly; no new classifier verdict or cipher evidence. | notes/K0_CLASSIFICATION_FEATURE_BLOCK_ATTRIBUTION_20261030.md |
+
+Removing T greatly reduced the saved vector's K0 probability in both fitted feature sets, while dropping the other blocks had smaller effects. These are descriptions of the already exposed synthetic mixture, and the unsaved leave-one-message-out vectors remain unavailable.
+
+
+<!-- step408 rebase administrative fold: step395_IDEAS_ROWS.md; sha256:bd916a514141e44d62f4028e77a7d00e3175099628f72b39c9110a9c918cb207 -->
+
+# Step 395 continuation pending Tier 1 handoff
+
+| Status | Scope | Result |
+|---|---|---|
+| Non-blind continuation passes; original protocol INCOMPLETE | Same frozen IDs and implementation; combined veto before repeated pilot | 64 repeated packets and a 64-packet clean rebuild match all original seals and producer comparisons; 128 slow-detector checks pass. Original pre-pilot ordering and blindness cannot be restored. |
+
+The missing conflict-veto control passed before a non-blind repetition, which reproduced all selected packets and measurements. The control was late for the original pilot, so the original protocol remains incomplete and earns no recovery or family-discrimination credit.
+
+
+<!-- step408 rebase administrative fold: step406_IDEAS_ROWS.md; sha256:d9f24570419fff838154f2d00ff9b5ae975541ec540a576fdb9287ce80a7df04 -->
+
+# Step406 Tier1 handoff — Marathon24
+
+Marathon24 tested12 structured K0 key priors, selected six at26.7–60.7 bits including their restricted affine initial decks, and completed3.9million scaled toy draws plus the balanced56-original/56-null natural-prose pilot. The mandatory K0 E8 power band failed (0.366667 versus[.38,.52]), so the verdict is FAILED_CONTROL and main/bootstraps/conditional ablations were not run; no readable unknown text or Eye fit occurred.
+
+|Date / tier / idea|Hypothesis and expected observation|Test|Result and numerical line|Scope / receipt|
+|---|---|---|---|---|
+|2026-10-30 / Tier1 / IM24-AP10|A shared ten-site aperture at even anchor2w; letters0/1/2 use shifts0/2/4, other letters choose0/2/4. A repeated zero input follows the83-cycle; a fork moves only the early aperture. Natural switching can break that corridor.|N7–9/A3,100000 draws/size; 4EN4FI plus one own block null/original.|FAILED_CONTROL / descriptive pilot: E8=0.228595942; S2=452.5; triangle median=26.5, hits7/8; joint7/8.|extension; EN/FI key bits55.981/60.736; conditional finite priors; no gate credit; [report](MARATHON24_STRUCTURED_KEY_LATE_RETURNS_20261030.md).|
+|2026-10-30 / Tier1 / IM24-SA10|Letter a uses aperture at2*((w+5a) mod37); letters0/1/2 fixed0/2/4, others choose2/4. Overlapping translated apertures spread relative damage while Q supplies a long orbit; dense natural switching may revisit it early.|N7–9/A3,100000 draws/size; 4EN4FI plus one own block null/original.|FAILED_CONTROL / descriptive pilot: E8=0.356428571; S2=173.5; triangle median=27.5, hits7/8; joint6/8.|new; EN/FI key bits41.942/44.942; conditional finite priors; no gate credit; [report](MARATHON24_STRUCTURED_KEY_LATE_RETURNS_20261030.md).|
+|2026-10-30 / Tier1 / IM24-PC9|One9-cycle on consecutive even sites at2w; exponent c0+c1*a+c2*a² mod9, c2 a unit. Eight-swap cyclic generators almost commute; low-degree letter coupling limits disturbance while the83-cycle transports reads.|N7–9/A3,100000 draws/size; 4EN4FI plus one own block null/original.|FAILED_CONTROL / descriptive pilot: E8=0.2271743; S2=454.5; triangle median=28.0, hits6/8; joint6/8.|new; EN/FI key bits26.702/26.702; conditional finite priors; no gate credit; [report](MARATHON24_STRUCTURED_KEY_LATE_RETURNS_20261030.md).|
+|2026-10-30 / Tier1 / IM24-IR9|PC9 plus readers r_a=2*((u*a+v) mod41), u nonzero. Read interlacing spreads demand around the even coset while preserving raw legality; long-lag return control remains measured.|N7–9/A3,100000 draws/size; 4EN4FI plus one own block null/original.|FAILED_CONTROL / descriptive pilot: E8=0.201883925; S2=473.0; triangle median=27.0, hits7/8; joint6/8.|new; EN/FI key bits37.381/37.381; conditional finite priors; no gate credit; [report](MARATHON24_STRUCTURED_KEY_LATE_RETURNS_20261030.md).|
+|2026-10-30 / Tier1 / IM24-OR10|One ten-site aperture; its five even sites rotate by e and odd sites by -e, e in0/1/2 with first three fixed. Opposed phases delay fixed-face encounters as Q crosses parity rails; all nontrivial tapes still have exactly8 swaps.|N7–9/A3,100000 draws/size; 4EN4FI plus one own block null/original.|FAILED_CONTROL / descriptive pilot: E8=0.183773283; S2=454.5; triangle median=28.5, hits7/8; joint7/8.|new; EN/FI key bits55.981/60.736; conditional finite priors; no gate credit; [report](MARATHON24_STRUCTURED_KEY_LATE_RETURNS_20261030.md).|
+|2026-10-30 / Tier1 / IM24-ER82|PC9 on an82-cycle Q with one fixed spare site; readers remain even0..2(A-1). The82-site orbit exceeds25; parity alternation has no83-wrap discontinuity. Missing one face may spoil the marginals.|N7–9/A3,100000 draws/size; 4EN4FI plus one own block null/original.|FAILED_CONTROL / descriptive pilot: E8=0.233616409; S2=436.0; triangle median=28.0, hits7/8; joint6/8.|new; EN/FI key bits26.702/26.702; conditional finite priors; no gate credit; [report](MARATHON24_STRUCTURED_KEY_LATE_RETURNS_20261030.md).|
+|2026-10-30 / Tier1 / IM24-DB8|Eight shared disjoint even-site transpositions, all selected or all absent per letter; first two fixed absent/present. Common involutions preserve a long Q orbit but may concentrate damage near the shared matching.|N7–9/A3,100000 draws/size; not selected for full size.|NOT RUN: catalogue-only proposal; no new full-size coverage.|extension; EN/FI key bits37.733/40.733; conditional finite priors; no gate credit; [report](MARATHON24_STRUCTURED_KEY_LATE_RETURNS_20261030.md).|
+|2026-10-30 / Tier1 / IM24-RF10|Even-axis reflections of one ten-site aperture, axis0 or2; first two letters use distinct axes. Two reflections couple nearby origins without shortening the long Q orbit; their many fixed faces may permit early matches.|N7–9/A3,100000 draws/size; not selected for full size.|NOT RUN: catalogue-only proposal; no new full-size coverage.|extension; EN/FI key bits42.942/45.942; conditional finite priors; no gate credit; [report](MARATHON24_STRUCTURED_KEY_LATE_RETURNS_20261030.md).|
+|2026-10-30 / Tier1 / IM24-CG10|AP10 exponents are ((u*a+v) mod A) mod3 instead of independent trits; u in1..A-1, v in0..A-1. A tiny global code reduces key bits, but aliased alphabet classes may cause early coalescence.|N7–9/A3,100000 draws/size; not selected for full size.|NOT RUN: catalogue-only proposal; no new full-size coverage.|extension; EN/FI key bits20.947/20.947; conditional finite priors; no gate credit; [report](MARATHON24_STRUCTURED_KEY_LATE_RETURNS_20261030.md).|
+|2026-10-30 / Tier1 / IM24-WT10|A public ten-site aperture rotates by2 iff parity(a & mask)=1, mask in1..31. A sparse character-defined action class can preserve long motion; parity collisions may enlarge fixed-face sets.|N7–9/A3,100000 draws/size; not selected for full size.|NOT RUN: catalogue-only proposal; no new full-size coverage.|new; EN/FI key bits17.687/17.687; conditional finite priors; no gate credit; [report](MARATHON24_STRUCTURED_KEY_LATE_RETURNS_20261030.md).|
+|2026-10-30 / Tier1 / IM24-ID83|All perturbations identity, with one fixed affine-injection even read bank. Maximal read orbit with zero key damage, expected to fail return lateness or noncommutation.|N7–9/A3,100000 draws/size; not selected for full size.|NOT RUN: catalogue-only proposal; no new full-size coverage.|extension; EN/FI key bits23.412/23.412; conditional finite priors; no gate credit; [report](MARATHON24_STRUCTURED_KEY_LATE_RETURNS_20261030.md).|
+|2026-10-30 / Tier1 / IM24-NT9|Nine consecutive even sites split into three3-cycles, rotated together by per-letter trit; first three trits fixed. Three short action cycles sit inside a long83 transport orbit; source changes may expose short revisits.|N7–9/A3,100000 draws/size; not selected for full size.|NOT RUN: catalogue-only proposal; no new full-size coverage.|new; EN/FI key bits55.816/60.571; conditional finite priors; no gate credit; [report](MARATHON24_STRUCTURED_KEY_LATE_RETURNS_20261030.md).|
+
+Proposed research-map entry for lane1 (shared data/research-map.json and research-map.html intentionally untouched):
+
+```json
+{
+  "id": "step406-marathon24-structured-k0",
+  "title": "Marathon24 structured K0 keys: FAILED_CONTROL",
+  "tier": 1,
+  "status": "FAILED_CONTROL",
+  "date": "2026-10-30",
+  "report": "notes/MARATHON24_STRUCTURED_KEY_LATE_RETURNS_20261030.md",
+  "results": "results/marathon24_structured_key_late_returns_20261030",
+  "parents": [
+    "step397-support-lateness-tradeoff",
+    "step172-canonical-saved-card-census",
+    "step368-six-floor-scorer",
+    "step380-triangle-support",
+    "step382-six-floor-scorer"
+  ],
+  "summary": "12 finite key priors;6 arms at26.7\u201360.7 bits;3.9M toy draws;56 originals+56 own nulls;baseline E8 .366667 misses[.38,.52],joint4/8;397 control E8 0/support32/S2 66;main forbidden.",
+  "readable": false,
+  "gate_credit": false
+}
+```
+
+Map parent labels above are semantic handoff references; lane1 should resolve them to current map node IDs. No shared map build was run.
+
+NEXT: Quantify eight-group K0 E8 calibration variability on fresh balanced EN/FI synthetic cohorts.
+
+
+<!-- step408 rebase administrative fold: step407_IDEAS_ROWS.md; sha256:2f694f5f6a5ac53c71017c75ff84704dd4774f5831d4d06f2025b33e9427f2c1 -->
+
+## Step 407 — K0 constructive witness, exposed-value check (Tier 1)
+
+| Scope | Outcome | Limitation |
+|---|---|---|
+| Three synthetic K0 witnesses | INCOMPLETE; exposed-value physical reconstruction matches the committed producer on three cases, including full-size support 32, S2 66 and E8 0. | Producer values were displayed before sealing, invalidating the required blind comparison; the pilot and nine-body census were stopped. |
+| Canonical eligibility | All three supplied full-size edges fail identity and repeat-excess; no canonical edges are detected in the three-body samples. | A supplied triangle is not a detected floor, and this does not evaluate the nine-body floors. |
+
+The reconstructed synthetic witness reproduces the producer's actions, texts and listed return statistics after accidental exposure of the producer values. The required pre-exposure seal was missed, so no blind replication, nine-body census, natural-language conclusion or Eye recovery credit is claimed.
+
+Continuation: two development groups passed the implemented physical, null and measurement replay checks, but the pilot was started before all mandated controls were ready and was interrupted before a completed group. The post-start no-patching rule blocks a valid continuation of this frozen pilot; no nine-body floor result is claimed.
+
+Direct mutation of the actual frozen comparator confirms it misses changes to lag opportunities, edge identity and repeat-excess, and errors instead of returning INCOMPLETE for a missing case. The post-start stop-without-patching rule therefore applies to a demonstrated failure, and the interrupted pilot remains ungraded.
+
+
+<!-- step408 rebase administrative fold: step409_IDEAS_ROWS.md; sha256:3f213fc87e32fb088558087b2fc3c490576abd474c4225afcc8f96488c82fe80 -->
+
+| Date / tier / test | Hypothesis | Test | Result | Limit |
+|---|---|---|---|---|
+| 2026-10-30 / Tier1 / primary-toy independent recount | Primary toy density fit and saved-arm transfer survive an independent implementation. | Two physical engines, 36 exhaustive cells, 99,187,920 key/word cases, complete fresh reconstruction, 8 saved arms and B-only/drop-E ablations. | MATCH numerical reproducibility: 0 engine or published-statistic discrepancies; all three rules 8/8; 143 saved positive-group predictions agree. Artificial comparator and physical wrong-order controls pass. | Producer values were exposed in first attempt before final sealed rerun; producer omits some raw integer totals. Shared saved data and positive-triangle selection; no universal law or SIGNAL. |
+
+An independent recount reproduces the toy fit and all eight saved-arm results, while the occupancy-only baseline also hits all eight. The completed controls and sealed rerun establish reproducibility after prior exposure, not a new blind validation or a universal law.
+
+
+<!-- step408 rebase administrative fold: step411_IDEAS_ROWS.md; sha256:5f0e3991eb8423f474414a55a1dabd12f92d97fea4a0e10b25bef3e85f6ea01a -->
+
+| 411 | Independent raw-eight-swap toy census | INCOMPLETE protocol: pilot exposed before seal; continuation matched producer in all 24 cells and 396 available comparisons. | No cipher signal or recovery credit. |
+
+An independent raw-key reconstruction found 39/96, 42/384, 57/112 and 94/448 legal named tuples for N6/A2, N6/A3, N7/A2 and N7/A3; both physical representations agreed across 5,501,232 draws each. No readable text appeared, and the exposed pilot and missing pre-sealed controls prevent a fully compliant validation claim.
+
+Supplemental post-seal checks detect altered tape, legality, PMF, update order, exclusion and reset faults; fresh counts, comparison and generated verdict prose reproduce. The original pre-seal exposure remains irreversible.
+
+
+<!-- step408 rebase administrative fold: step412_IDEAS_ROWS.md; sha256:b631e0ea9d9418abd7c52cb1d3f97b3954d2b4e947a6e4b8018e52fb0e21b7fb -->
+
+| Step 412 | Tier 1 | Saved K0 cohort n8 median sampling variability | 370: 59/200 and 393: 48/200 outside inclusive [.38,.52]; independent 96/96 count agreement; conditional empirical resampling only, no gate change or Eye fit. |
+
+Balanced eight-group medians can fall outside the planning window even when sampled from either saved synthetic K0 cohort. These results describe variability conditional on those cohorts, not fresh-key population coverage or a retrospective change to step 398.
+
+
+<!-- step408 rebase administrative fold: step413_IDEAS_ROWS.md; sha256:8a3b5322ed57a3fbc9a6201790c0c10a806a8c56e623a9ba5b8da09ecb266206 -->
+
+| 413 | Tier 1 | Independent saved late-source pilot lag and closing-triangle recount | INCOMPLETE protocol; 64 records, 384/384 selected producer fields match | Reducers, physical/null invariants and empty rebuild pass; required sensitivity instruments did not traverse the actual final report before pilot, so no post-pilot repair or overall MATCH. |
+
+The saved synthetic pilot's independent return counts and realized triangle support agree with the producer on every selected field. The required end-to-end sensitivity instrument was not exercised before the pilot seal, so the recount is incomplete despite the matching measurements.
+
+
+<!-- step408 rebase administrative fold: step417_IDEAS_ROWS.md; sha256:0aefbf208860ab5c5c41336c13aa2884ec92b53d0a49f86f21238cc83713a7bb -->
+
+| Tier | Item | Scope | Result | Limitation |
+|---|---|---|---|---|
+| 1 | step417 independent historical sampler profile | Six authorized step289 input-only exports, manifest authentication | INCOMPLETE: 6/6 size and SHA-256 checks pass; no sampler or pilot run | Implementation and required rehearsal unfinished; no rates, timings, reconstruction or recovery evidence. [Receipt](../results/historical_sampler_stall_independent_profile_20261030/PRECHECK.json). |
+
+The six historical synthetic input packets match their producer's manifest. The independent fixed-work profiler was not completed, so this check does not reproduce the historical stall pattern or provide new cipher evidence.
+
+
+<!-- step408 rebase administrative fold: step419_IDEAS_ROWS.md; sha256:18927b37eb54aad304dc3ec642ca69340a97a47ed2bec530d0c730d955597661 -->
+
+The synthetic dose pilot stopped because the random-key control passed all six structure floors in only one of eight groups, below the required two. Both paths reduced the number of returns while making them earlier, and no readable unknown text appeared.
+
+|Tier1 hypothesis|Expected observation / test|Result|
+|---|---|---|
+|Replacing OR10/AP10 aperture actions by random K0 actions may reach lateE8 and lowS2 together.|Seven levels per path,8matched4EN/4FI groups each, own block-preserving nulls, frozen406 pipeline.|UNCLEAR / PILOT_STOP: K0E8=.323928,S2=79,joint1/8; required≥2/8. Endpoints separate in both metrics. No fresh main authorized.|
+|Shared plaintext drives excess aperture returns.|Saved406 physical state / token attribution.|OR/AP excessS2=3308/3154; equal-token contribution3360/3187, unequal-token−52/−33. S2 has no within-body terms.|
