@@ -1,5 +1,0 @@
-# Step 350 pending handoff
-
-Tier 1: Independent LF4 transport across contiguous/unigram/first-order Markov fixed-book sources — **PILOT_STOP / PILOT_STOP** for E8/floor transport in all three. Fresh 12-group signs were 8–4 / 4–8 / 6–6, zero ties or missing; projected n=32 powers .115327 / .000000268 / .001051; no main. Every original and matched-null pilot arm had 0/0/0/0/0/0 floors, joint zero, doubles zero, and no full-suffix 13-run or d=24 mask. All 144 closed records, 72 physical originals, 72 nulls and tables passed full clean regeneration; the post-seal comparison matched prior counters on 144 records after a documented auxiliary read-guard correction. These are conditional pilot descriptions, not universal exclusion or gate credit.
-
-The independently rebuilt fixed-source pilot did not have enough projected power to justify any main run, and none of its synthetic arms reached a structural floor. The validation and seed replay passed, while the null's mixing and the fair-sign assumption remain unproven.

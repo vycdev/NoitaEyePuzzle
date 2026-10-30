@@ -31,7 +31,7 @@ For a full workflow audit in a new owned copy, also copy `PREASSERT_SUPPLIED.jso
 3. `stages.pilot()`; curve24/48/72/108 atN8/A3,3pairs/point, then fourth-pair/300s selection and separate C0 diagnostic.
 4. After a PASS pilot, `budget_supplied.measure()`, then `budget_rehearsal.budget_rehearsal()` through the same `pipeline.execute_cohort` entry.
 5. `stages.mainrun()`; only after the full144-output seal does it grade and finalize.
-6. `curve_analysis.analyze()`, `rehearsal_bits.analyze()`, `pilot_counterexamples.analyze()`, `projection_summary.analyze()`, `main_bounds.analyze()`, `main_counterexamples.analyze()`.
+6. `curve_analysis.analyze()`, `rehearsal_bits.analyze()`, `pilot_counterexamples.analyze()`, `projection_summary.analyze()`, `main_bounds.analyze()`, `main_counterexamples.analyze()`, `information_limits.analyze()`.
 7. `deliver.render_note()`/`deliver.update_ledger()` for the original delivery only; do not edit the shared ledger for a replay.
 8. `stages.manifest()` under the same fresh deadline origin.
 

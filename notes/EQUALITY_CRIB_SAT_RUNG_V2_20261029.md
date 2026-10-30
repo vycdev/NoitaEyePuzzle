@@ -2,7 +2,7 @@
 
 **K0: CRIBS_PARTIAL; LF4: CRIBS_IDENTIFY.** No readable text appeared or was sought. The fresh frozen study used N8/A3, three bodies of 24 symbols (**72 total**),12 paired plants, all three crib levels and matched nulls. These uniform-symbol toys provide no owner recovery-gate credit or Eye-input authorization.
 
-Started **2026-10-29T21:49:15Z**; delivery checkpoint **2026-10-30T00:07:36.083918+00:00**, 8301.084 measured awake seconds, within 14,400s. Stage 0 integrated final steps 288/291 in its own commit; Stage 2 took 3145.028s of its3,600s allowance. [Clock](../results/equality_crib_sat_rung_v2_20261029/CLOCK.jsonl), [protocol](../results/equality_crib_sat_rung_v2_20261029/PROTOCOL_DEVELOPMENT.md), [freeze](../results/equality_crib_sat_rung_v2_20261029/FREEZE.json), [reproduce](../results/equality_crib_sat_rung_v2_20261029/REPRODUCE.md).
+Started **2026-10-29T21:49:15Z**; delivery checkpoint **2026-10-30T00:20:18.496096+00:00**, 9063.496 measured awake seconds, within 14,400s. Stage 0 integrated final steps 288/291 in its own commit; Stage 2 took 3145.028s of its3,600s allowance. [Clock](../results/equality_crib_sat_rung_v2_20261029/CLOCK.jsonl), [protocol](../results/equality_crib_sat_rung_v2_20261029/PROTOCOL_DEVELOPMENT.md), [freeze](../results/equality_crib_sat_rung_v2_20261029/FREEZE.json), [reproduce](../results/equality_crib_sat_rung_v2_20261029/REPRODUCE.md).
 
 ## Guard and exactness controls
 
@@ -87,4 +87,6 @@ All 50 completed planted main sets have the same number of distinct named plaint
 
 Synthetic uniform A3 symbols supply no readable-language evidence and do not model natural-source ambiguity at Eye scale. No Eye read/hash/fit, private fixture, historical answer, game, saves, login, download, installation, contact, external research post, other-process intervention, settings or power/event logs occurred. Historical 322 sources/receipts and excluded running-task research files remain unchanged. Lane1 also integrated the delivered309/325 administrative handoffs, preserving the latter’s INCOMPLETE status; their notes/source/results were not edited. All helper children were joined/stopped. The sandbox denied attempts to lower the solver child priority; the single-worker limit was maintained. Python import caches briefly appeared in the new result root during bootstrap and were moved into ignored generated storage; subsequent commands disable bytecode writes. Task data/temp/cache remain repository-local. The owner98%-plus-proven-equivalence gate remains unchanged and unpassed.
 
-**NEXT:** Build a direct-transition CNF for the same N8/A3 toy, validate all 42 exact fibres, and repeat the censored C0/C1 curve.
+Administrative closeout integrated a further52 committed handoffs received in the final rebase, with every qualification preserved. No other lane’s report/source/results content was opened or edited. [Handoff index](../results/equality_crib_sat_rung_v2_20261029/REBASE_HANDOFF_INDEX.md). The delivered step 331 handoff reports48 exact unknown-text fibre agreements; the proposed NEXT uses that existing counter rather than assuming a new encoding is needed. That counter was not run in step 332.
+
+**NEXT:** Use step 331’s independent counter to complete the 19 capped C0 fibres and certify the missing C0–C1 bit gains.
