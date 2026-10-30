@@ -1,0 +1,3 @@
+| Step 531 / Tier 1 | Frozen B2 selects truth more often than chance on material A ties at N7. | Conditional-on-ties exact power prediction, gated sealed pilot/rung; one N9 timing packet. | PRIOR_TOO_WEAK_N7; p_POS=0.65, power=0.31431374040917237; N9 seconds/packet=269.704. | [Report](../LANGUAGE_PRIOR_TIEBREAK_CONDITIONAL_N7_20261030.md); no literal readable text or owner-gate credit. |
+
+We measured how much the frozen language prior helps when the exact baseline leaves materially different synthetic texts tied, and applied the frozen power stop. The verdict is PRIOR_TOO_WEAK_N7; no literal readable text appeared, and the separate N9 probe measured the cost of a larger exact catalogue.
