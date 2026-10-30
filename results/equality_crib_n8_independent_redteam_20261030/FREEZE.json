@@ -1,0 +1,73 @@
+{
+  "caps_seconds": {
+    "C1/plant": 180,
+    "C2/plant": 60,
+    "null": 15
+  },
+  "class_cap": 256,
+  "code": {
+    "adapter.py": {
+      "bytes": 745,
+      "sha256": "73455f7d866ada16f14afbbdd77894e2b9c7cfa8876af54ea0bfdc950ed66237"
+    },
+    "comparator.py": {
+      "bytes": 977,
+      "sha256": "a938980124b0d5fa5054b938afc01f3d43be571b181da751eb01bb99582fde7d"
+    },
+    "oracle.py": {
+      "bytes": 7974,
+      "sha256": "1d4f413388bff28a17fdf93ebb50d11b90f2e1bed89389429a665aa12b5c6e05"
+    },
+    "route_check.py": {
+      "bytes": 2998,
+      "sha256": "2a4cbcc728d936c85618460d73b3d22e9ff29d262b93ccb945823127cf00db9a"
+    },
+    "run.py": {
+      "bytes": 5141,
+      "sha256": "68bdebf261480db18fbdb037d5f1b4b38bf103bc8439f26a9f0a3cca539416f9"
+    }
+  },
+  "definition_closure": {
+    "encoding308.py": {
+      "ast_sha256": "66ac32fff5d0bb0fe60ab789a55e03e43759f68e0a4053b61d60e57e9e099869",
+      "definitions": [
+        "actions"
+      ],
+      "full_file": {
+        "bytes": 16738,
+        "sha256": "074f7d3b7c52f5a2a370ecfcbb385528987b94542d72686fd0355d76933199fa"
+      }
+    },
+    "experiment.py": {
+      "ast_sha256": "ad352cff95f173fae169f9813e05e7bc2a0988e1ce5f3ac2257321a7f367da74",
+      "definitions": [
+        "cribmap",
+        "make"
+      ],
+      "full_file": {
+        "bytes": 13584,
+        "sha256": "4cfadf3e576fc5a65d1998fd06a5aa799a928b3ffb661b5567fb73c8fdef6106"
+      }
+    }
+  },
+  "gate": "both plant levels complete per reader, both null levels exhausted UNSAT per reader, replay valid, and 2x measured remaining work fits before 1200-second reserve",
+  "levels": [
+    "C1",
+    "C2"
+  ],
+  "main_seeds": [
+    332000000,
+    332000001,
+    332000002,
+    332000003,
+    332000004,
+    332000005
+  ],
+  "pilot_seed": 392010000,
+  "projection": "observed card initial positions, all named actions and named plaintext; quotient absent cards only",
+  "reader": [
+    "K0",
+    "LF4"
+  ],
+  "utc": "2026-10-30T00:50:52.750433+00:00"
+}
