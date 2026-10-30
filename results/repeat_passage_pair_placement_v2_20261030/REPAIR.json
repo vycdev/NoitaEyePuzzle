@@ -1,0 +1,5 @@
+{
+  "issue": "Pre-census review found that reverse storage order had been exercised on tables and renderer, but not the 2000-draw bootstrap or selector. This was a control-coverage error, not an observed numerical mismatch.",
+  "action": "The first census was interrupted during supplied-key verification before any census output or result; no incomplete groups are credited. Added actual reversed selector and full mixed-population bootstrap comparisons, and explicit independent slow-route corner comparison. Rerun all controls and the complete pilot; retain initial freeze, pilot and seed replay.",
+  "repair_count": 1
+}
