@@ -1,0 +1,11 @@
+# Failed pre-census control, step 610
+
+Start: 2026-10-30 08:57:58 UTC. UTC elapsed is conservatively charged as awake time. One Python process at a time, numerical thread limits set to one. The serialized synthetic specifications are from commit 38a503f0. No producer implementation was imported. Published numerical summaries were read at the outset; this is not a blinded test.
+
+Before running the pilot, CONTROLS_EXPECTED.md recorded the intended checks. The first pilot invocation failed at its first multi-gap mistaken expected count: source 01012, known row ?1?1?, has three distinct residual words, all three legal, not one legal. The same expected-control table also incorrectly asserted that source 010 with known row ?10 had no legal completion; the sole completion is 010. The frozen first version is retained in generated/pilot_before_fix.py.
+
+One edit corrected the first expectation and replaced the second example. The required rerun again stopped at the same assertion: source 001 with known row ?1? has the sole completion 010, not zero. These are errors in the hand-authored expected control table, not established discrepancies in the producer's bounds. The required repeated-failure rule gives FAILED_CONTROL. There was no successful pilot, runtime forecast, finite census, N83 panel, exact producer comparison, or empty reconstruction. No planned scientific result is inferred from this abort. Subsequent small literal diagnostic confirmed a valid feasible zero-completion example: source 01010 and partial row ??1?? has four distinct residual words and zero legal completions. It was not substituted into a third pilot.
+
+An earlier attempt to start replicate.py with system python3 exited before calculation because that interpreter lacks set_int_max_str_digits; the subsequent commands use the specified Python 3.12 virtual environment. The explicit pre-census harness failure occurred after that startup failure. No persistent process remains.
+
+The code is retained as unfinished work and is not validated. In particular, neither its endpoint sampler nor N83 candidate enumeration, probability aggregation, packet law, exporter, or lower-bound comparison has passed the required pilot. Do not use its numerical output as a certificate.

@@ -1,0 +1,11 @@
+# Independent completion-bound replication — step 610
+
+**FAILED_CONTROL; no replication verdict. No readable text appeared or was sought.** The pre-census harness twice asserted incorrect hand-computed counts for known-site bodies. The required repeated-failure rule stopped the run before the pilot or census. This is a control-table error, not a counterexample to the step 588 mathematical claim.
+
+For source 01012 with known row ?1?1?, literal distinct-word enumeration gives 3 orders and 3 legal completions, while the first harness expected 1 legal. The first harness also expected 0 for 010 at ?10, whose only completion is 010. After one edit, the rerun expected 0 for 001 at ?1?, but its only completion is likewise 010. A separate diagnostic finds a real zero-completion partial row: 01010 at ??1?? has 4 orders and 0 legal completions. These diagnostics do not constitute a successful pilot.
+
+The independently authored draft implementation and serialized synthetic specifications are retained for inspection, but are **unvalidated**. No pilot carrier or N83 panel completed; no finite cells, exact packet TVs, inequalities, producer rational comparisons, placement certificates, informative/vacuous counts, or empty rebuild were checked. The expected 253/360 and 32/48 counts remain the producer's published claims, not replicated findings. The N83 aggregation and all 360 finite cells remain unrun. No conclusion about mixing, production nulls, Eye data, a cipher family, or the recovery gate follows.
+
+Start was 08:57:58 UTC on 2026-10-30, charged conservatively as awake time. One serial worker was used. Only public synthetic specifications and the named pinned report/proof/freeze/start files were used; the published producer summary was visible, so no blindness is claimed. No Eye input, production packet, private fixture, historical answer, game data, external post, or other process was accessed. [Failure details and commands](../results/completion_bound_independent_replication_20261030/FAILURE.md); [control expectations](../results/completion_bound_independent_replication_20261030/CONTROLS_EXPECTED.md).
+
+NEXT: Rebuild and independently verify the boundary-control expectations, then start a new frozen pilot for the finite and short-body N83 replication.
