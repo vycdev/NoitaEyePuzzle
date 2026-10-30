@@ -1,8 +1,20 @@
-On October 30, 2026, we checked whether delayed letter actions preserve the Eye repeat map.
-One deterministic recount reproduced 363 constrained positions in 111 connected groups, with 252 independent joins.
-In 512 reused pairs, the delayed model lost 21.85 groups on average, and the final descriptive partition assigned 87.4 percent of that signed loss to short passages.
-Fresh paired simulations gave 21 baseline and 1 delayed-model hits on the combined rare event, for the frozen verdict TENSION_HOLDS.
-No readable Eye text appeared, and the next useful test needs copy spacing that permits complete donor continuation.
+On October 30, 2026, we tested whether a one-letter delay or longer, more widely spaced copies preserve both published message patterns.
+The new source kept 3927 of 4181 copy events, and both one-letter-delay mechanisms passed their legality checks.
+The exposed passage counts showed that short source runs with chance fringes occur, but did not establish the earlier claim that trimming explains most of the lost connections.
+Fresh simulations were completed, but the full three-candidate decision rule had less than eighty percent power and therefore received the underpowered label.
+No readable Eye text appeared, and the next useful task is to test whether a fixed reading position preserves more repeated passages under a one-letter delay.
+
+## Step 680 repeat-map repair frontier
+
+|Date / Tier / ID|Hypothesis, expected observation, and test|Result and limits|
+|---|---|---|
+|2026-10-30 / Tier 1 /680-law-legality|A d=1 rail bank should decode, avoid doubles and become covariant after one common letter; a shifted donor-extension source should retain≥80% of events.|PASS: both doses/alphabets, 2400 decoded characters, 800 covariant ticks; four mutant classes. S3 is a new law and retains 3927/4181 events (93.9249%). [Report](REPEAT_MAP_REPAIR_FRONTIER_20261030.md).|
+|2026-10-30 / Tier 1 /680-anatomy|K0-only spans in 512 exposed pairs should distinguish source core length and incidental fringe.|DESCRIPTIVE: R63 core≥24/15065, core<24/2127; 12.3720% short. Does not establish 87.42% signed J-loss attribution or proportionality with delay.|
+|2026-10-30 / Tier 1 /680-controls-power|Actual serialized finalizer/renderer and full qualification-plus-confirmation or all-candidate-below rule must run before fresh groups.|UNCLEAR / UNPOWERED: minimum complete-rule simulated lower 95% power 0.737325; one Stage 3 vector-conjunction fix, full rerun; all verdicts and zero ties checked.|
+|2026-10-30 / Tier 1 /680-census|Fresh paired S0 d1/K0/R80 and shifted S3/S3x should measure corner plus repeat-map event E.|UNCLEAR / UNPOWERED:110592 main packets; S0K0 corners/E516/26; R812929/24; R612887/26; S3R633942/6. E rare in K0 too; weights none, no 701/gate credit or exclusion.|
+|2026-10-30 / Tier 1 /680-validation|All E physical replay, 16 distinct balanced blocks across all arms, 8 seed regenerations and empty-table comparison should agree.|PASS:314262physical characters, 144slow packets, 72seed packets; rawEyes unopened, historical pins and ownergate unchanged.|
+
+NEXT: Test a fixed-read-bank d=1 rail mechanism against the current queue-rotated bank on fresh paired synthetic controls, with the full rule powered first.
 
 ## Step661 repeat-map delay tension
 
@@ -16712,3 +16724,256 @@ Step 677 independently checked physical encoding, decoding and lag counts on eig
 | 2026-10-30 / Tier1 / 677-delay-redteam | Independently rebuild the exposed fixed six-swap FIFO delay curve. | Eight saved blocks, 48 packets; 105 generated-manifest paths checked. | INCOMPLETE: 49,296 supplied-key characters and pilot lag arrays agree; three timing/history mutations detected. | Independent graph, exporter rehearsals, 384-packet census, discovery and seed-regeneration audits not completed; no AGREES verdict or Eye fit. [Report](../R6_DELAY_SWEEP_REDTEAM_20261030.md). |
 
 <!-- /step661 administrative -->
+
+
+<!-- Administrative fold: step613_IDEAS_ROWS.md -->
+| Step 613 / Tier 1 | Is a faster exact N9 enumerator enough to finish B2 language-prior power calibration? | Synthetic N9/L13 POS; frozen A/B2 and material ties; exact catalogue equality and power. | PRIOR_TOO_WEAK_N9; 23.463x speed-up, 31 oracle classes + 16 saved catalogues exact; 52 fresh/60 pooled ties, B2 40/60 vs 88/3 chance; p-hat=0.666667, CP95% [0.533127,0.783131], margin +0.412060 bits vs N7+.645841; n*=78, 0.6915649699879526h. | [Report](../LANGUAGE_PRIOR_N9_CALIBRATION_FAST_20261030.md); no Eye access, scoreboard change or owner-gate credit. |
+
+We independently validated a faster complete N9 enumerator, then collected and sealed a fresh synthetic calibration under the unchanged language prior. The pooled decision is PRIOR_TOO_WEAK_N9; no literal readable text appeared, and calibration ties remain permanently excluded from rung evidence.
+
+
+<!-- Administrative fold: step662_IDEAS_ROWS.md -->
+# Step 662 Tier 1 handoff
+
+DICE24’s 72-label parity lock was proved and checked; the single Eye graph reading was LOCK_ABSENT with U=82 and OCT bounds [24, 50]. The fresh corner comparison ended DP_LOCK_DEPENDENT; no unknown readable text appeared, and unresolved OCT searches are retained as bounds.
+
+| Row | Hypothesis / test | Result and limits |
+|---|---|---|
+| 662-PARITY | DICE24 has 72 fixed-parity labels with common resets; exact OCT controls and 64×10 synthetic census. | 278/640 reference optima proved; certified intervals for the rest. LOCK_ABSENT; no fitting or whole-family exclusion. |
+| 662-DP24 | All-reader/nonidentity-step DP24 removes the compulsory S4 parity clock while preserving decode, no doubles and covariance; paired protected-null corner cohort. | DP_LOCK_DEPENDENT; details and all counts in the report. No recovery-gate or weight credit. |
+
+Report: [DICE_PARITY_LOCK_20261030](../DICE_PARITY_LOCK_20261030.md).
+
+NEXT: Run a matched-prototype parity-breaking dose study to locate which DICE24 constraint drives the synthetic corner advantage.
+
+
+<!-- Administrative fold: step668_IDEAS_ROWS.md -->
+| Tier | Item | Result | Evidence |
+|---|---|---|---|
+| 1 | English C6 and EW_bc fixed-book deletion anatomy | Exposed 644 cohort: EN-corner R C6 q=.975342, deletion .972222–.979508; K EW_bc q=.015873, deletion 0–.025641; band changes occur, and book 1400 gives the largest EN-corner rank change for both. | [Step 668](../R63_ENGLISH_OUTLIER_LEVERAGE_20261030.md) |
+
+Book deletion can move both reported English outliers inside their central bands, while the largest rank change for each comes from deleting book 1400. This is an exposed fixed-book descriptive census, and the strict allocation-versus-equal-book reversal control was added only after the census.
+
+
+<!-- Administrative fold: step670_IDEAS_ROWS.md -->
+# Step670 Tier1 handoff
+
+We measured how sixteen features move together in synthetic messages and found that several overlap strongly. No unknown text was recovered, and these results do not change the card or count its features as independent tests.
+
+|Tier|Hypothesis|Expected observation|Test|Result|Numerical line|
+|---|---|---|---|---|---|
+|1|Frozen H coordinates share information within each arm's own corners.|Correlations and common-case rank spectra change under corner conditioning.|Authenticated16384-carrier census, exact H order,42cohorts,2000paired source-block bootstrap draws, own two-route H and independent rank/matrix consumers.|NOTHING for readable plaintext; descriptive dependence measured, no family test or gate credit.|R6 corner strongest first_event_H/rise rho=0.953394044, N=758; full sizes/PR/undefined masses in [report](../R63_H_FEATURE_DEPENDENCE_20261030.md).16384secondrecounts,112literalcarriers/16balancedblocks,56seedpackets/8blocks; family weights and the card unchanged.|
+
+NEXT: Audit joint tail co-occurrence of the frozen H coordinates within the same synthetic corners, using source-block conditional summaries without revising the card or placing the Eye.
+
+
+<!-- Administrative fold: step671_IDEAS_ROWS.md -->
+| Tier | Item | Result | Evidence |
+|---|---|---|---|
+| 1 | Independent 644 main R_6_3/K0/own-null corner and book-leverage recount | J5 2244/1974/2691 and C5 758/128/36 of 4096 reproduced; no sign or contrast-ranking reversal on any of nine single-book deletions. | notes/R63_MAIN_BOOK_LEVERAGE_REDTEAM_20261030.md |
+
+The larger fixed synthetic cohort reproduces the previously reported corner counts and retains positive paired contrasts after removing any one of its nine books. This is an exposed-book descriptive result; shared discovery and source factories, selected-cell ancestry and unproved null mixing limit what it can establish.
+
+
+<!-- Administrative fold: step672_IDEAS_ROWS.md -->
+| Tier | Item | Result | Evidence |
+|---|---|---|---|
+| 1 | Explain saved 644 post-fork runs ≥13 using source and physical state | 17 intervals in 17 carriers; 15 originals have equal source and effective site for all 218 run ticks, but different decks and full states; two null intervals are protected-block ciphertext controls with undefined physical mechanisms. | [Step 672](../R63_SAVED_LONG_RUN_ANATOMY_20261030.md) |
+| 1 | Independent census and regeneration | 1,142,551 intervals agree between scanners; 56 balanced-pilot plus 78 event-block packets reproduce; after the initial exposure, the full consumer passed controls before a complete repeat pilot and census; repeated raw results were byte-identical. | [Validation](../../results/r63_saved_long_run_anatomy_20261030/VALIDATION.json) |
+
+The saved returns share source tokens and reader sites while their original deck states remain different. The nulls preserve selected ciphertext blocks, and the full consumer and coherent plant now pass before a complete repeat, which remains exposed.
+
+
+<!-- Administrative fold: step673_IDEAS_ROWS.md -->
+| Step / Tier | Question | Result |
+|---|---|---|
+| 673 / Tier 1 | Larger fresh R_8_0 held-out corner reference | RUNTIME STOP: excluded pilot 64 paired blocks/arm passed physical and recount checks; conservative forecast 4,480.66 s, doubled plus delivery 10,161.31 s > 5,400 s. Main 0/4096; no published placement or family verdict. [Report](../R80_HELD_OUT_CARD_20261030.md). |
+
+The excluded pilot and controls completed, but the required runtime gate prevented the larger fresh reference from running. Startup was overcharged in the frozen forecast; a noisy post-stop setup adjustment still exceeds the cap and does not waive the stop.
+
+
+<!-- Administrative fold: step674_IDEAS_ROWS.md -->
+| 674 | Independent exposed 644 source-held-out depth rebuild | AGREES: 1,295 saved corners, 147 cells and all 2,590 target-scope vectors match 667 exactly; independent 64-packet discovery/codec audit, 56-packet seed replay and 196 literal depth checks pass. | No Eye inputs, fresh-frequency claim, new family verdict or recovery credit. |
+
+The independent rebuild reproduces the saved synthetic confusion table, including the paired bootstrap, and found no scientific discrepancies. Its conclusions remain conditional on the exposed cohort and fixed reference populations; independently generated reference uncertainty was not measured.
+
+
+<!-- Administrative fold: step675_IDEAS_ROWS.md -->
+| Step | Tier | Direction | Result | Evidence / limits |
+|---|---|---|---|---|
+| 675 | 1 | Independently rebuild the saved near-full K0 inheritance dose census | AGREES; J5 13/15/16/29 and C5 0/2/1/2 across q90/95/98/100 | 64 matched blocks, all 256 physical replays and dual raw recounts; 16 blocks slow discovery and 8 seed-regenerated; all scientific fields and IDs match 653. Fixed books, manufactured openings, shared factory and exposed history; descriptive only, no Eye fit or signal. |
+
+The independent measurements reproduce the saved dose curve, including two J5 reversals at 95→98 and 13 gains at 98→100. The source selection dose changes several properties together, so the result does not establish a causal copying effect or a breakpoint.
+
+
+<!-- Administrative fold: step676_IDEAS_ROWS.md -->
+# Step 676 pending Tier 1 rows
+
+| Step | Tier | Result | Evidence | Limit |
+|---|---|---|---|---|
+| 676 | 1 | AGREES on all 2,176 exposed synthetic component/floor/geometry rows and compared summaries after a complete post-pilot rerun | [Red-team report](../DISJOINT_LOWER_TAIL_REDTEAM_20261030.md) | The initial census was out of order and was rerun; the initial read also opened all of the 638 note rather than definitions alone. No Eye array or fit; shared factories and fixed books limit independence. |
+
+Two independent graph routes and a direct physical replay reproduced the archived synthetic census, including all 512 null controls and the low-F anatomy. The missing pilot-consumer checks and setup charge were completed before a full census and validation rerun, while the earlier chronology and note-scope deviations remain documented.
+
+
+<!-- Administrative fold: step677_IDEAS_ROWS.md -->
+Step 677 independently rebuilt the exposed fixed six-swap delay census and found that its physical traces, graph rows, lag arrays, report tables and paired intervals agree with step 654. The result remains conditional on the same nine public books and manufactured source, with no matched null comparison or Eye fit.
+
+| 2026-10-30 / Tier1 / 677-delay-redteam | Independently rebuild the exposed fixed six-swap FIFO delay curve. | 64 blocks, 384 packets, 394,368 supplied-key characters; 96 slow-discovery packets and 48 seed-regenerated packets. | AGREES: pooled J K0/d1–d5 30/42/37/37/29/24; C 4/7/15/15/3/0; S2 local reversal counts 29/37/33. Full margin/reversal IDs and paired intervals match. | Rehearsal fixture corrected and complete pipeline rerun; historical 654 sequencing qualification remains. Shared nine books, source/discovery definitions, no matched null, no family or gate claim. [Report](../R6_DELAY_SWEEP_REDTEAM_20261030.md). |
+
+
+<!-- Administrative fold: step678_IDEAS_ROWS.md -->
+| Tier | Idea | Result | Evidence |
+|---|---|---|---|
+| 1 | Independently rebuild the delay-three strength curve | AGREES on the frozen 64-block synthetic cohort; 448 physical replays, 112 discovery audits, 56 seed regenerations and independently replayed bootstrap statistics match. | notes/R63_STRENGTH_SWEEP_REDTEAM_20261030.md |
+
+The independent rebuild reproduces the seven-arm counts, slope and paired contrasts without reading or fitting the Eye input. Shared generators and detectors, fixed books, selected-cell ancestry and the exposed finite cohort limit the conclusion.
+
+
+<!-- Administrative fold: step679_IDEAS_ROWS.md -->
+Step 679 completed separate legal EN27/FI30 crossings of four sources by 32 keys, preserving actual source/key reuse and K0/R_6_3 core/deck pairing across 512 original packets. All physical, counter, slow discovery, seed and matrix/bootstrap replays pass; the components describe eight finite source draws and supply no Eye fit, new family preference or recovery credit.
+
+|Step|Tier|Idea|Result|Evidence|
+|---|---|---|---|---|
+|679|1|Legal EN source/key variation, K0 vs R_6_3|COMPLETE descriptive; J5 K/R=31/45, C5 K/R=2/20 per128; source/key/interaction retained, no family weight or gate credit|[Report](../SOURCE_KEY_VARIANCE_STRATIFIED_20261030.md)|
+|679|1|Legal FI source/key variation, K0 vs R_6_3|COMPLETE descriptive; J5 K/R=51/47, C5 K/R=5/14 per128; source/key/interaction retained, no family weight or gate credit|[Report](../SOURCE_KEY_VARIANCE_STRATIFIED_20261030.md)|
+
+
+<!-- Administrative fold: step681_IDEAS_ROWS.md -->
+| Tier | Idea | Result | Evidence |
+|---|---|---|---|
+| 1 | Independently recount the step 661 repeat-map/corner tension | INCOMPLETE: 80/80 exposed pilot packets match, but the doubled remaining-work forecast plus delivery reserve was 6,190.166 s, above the frozen 5,400 s ceiling; no full recount or new verdict. | notes/REPEAT_MAP_TENSION_REDTEAM_20261030.md |
+
+The pilot reproduced the archived measurements for 16 synthetic source blocks across five arms and nine books. The required time gate failed, so the full comparison and its physical and regeneration audits were not run.
+
+Continuation: the full-allocation synthetic arm/trial swap, missing and duplicate controls now pass, including a 20:0 planted paired effect and a tied control. The original pilot remains failed under its explicit stop rule; full recount and validation are still incomplete (notes/REPEAT_MAP_TENSION_REDTEAM_CONTINUATION_20261030.md).
+
+
+<!-- Administrative fold: step682_IDEAS_ROWS.md -->
+| 2026-10-30 / Tier 1 / step682 labelled rail counts | Exactly count formal labelled keys for strengths 4/6/8 at each fixed delay 0–3, with 41/42-site rail matchings and 83 labelled cards. | CERTIFIED abstract support: 102016359900 / 5307095074717800 / 124335286797372958125 actions per letter; 36.570009573 / 52.236843818 / 66.752797694 bits per letter, plus 413.899300670 deck bits. All 12 cells, 36 tiny supports, 384 N83 specimens, independent recurrence and consumer mutants pass. | Fixed delay adds no key choice; finite-seed reachability and ciphertext equivalence remain unresolved. No Eye fit, weight change or recovery credit. [Report](../RAIL_LABELLED_KEY_COUNTS_20261030.md). |
+
+The labelled count grows with the number of selected disjoint pairs, and is the same for each fixed delay. These counts describe a formal abstract key space; they do not establish how many keys the seeded sampler reaches or how many ciphertexts can be distinguished.
+
+
+<!-- Administrative fold: step683_IDEAS_ROWS.md -->
+# Step 683 — pending Tier 1 rows
+
+| Tier | Item | Result | Evidence |
+|---|---|---|---|
+| 1 | Exposed 661 low-passage mode | INCOMPLETE: corrected coherent full-allocation controls ran after pilot; K0 L 90/16,384 and Z 11/16,384; R6d3 L 3,617/16,384 and Z 1,655/16,384. | [Report](../REPEAT_MAP_LOW_PASSAGE_MODE_20261030.md) |
+| 1 | Source/key attribution | Within-arm source and deck/read/S core are unique by trial; source-versus-key effects are not identifiable. | [Reuse receipt](../../results/repeat_map_low_passage_mode_20261030/REUSE.json) |
+
+The saved R6d3 carriers have many more low-passage and zero-component cases than K0, while their paired J mean and median also differ. This exposed census has shared factories and fixed books, and its paired source/key allocation cannot separate source effects from key effects.
+
+
+<!-- Administrative fold: step684_IDEAS_ROWS.md -->
+| Tier | Item | Result | Evidence |
+|---|---|---|---|
+| 1 | Published passage-length spike in saved 661 synthetic corners | FAILED_CONTROL: actual consumer-mutation harness remained inadequate after one repair; provisional 45,056-group census and 80-packet validation cannot support an assessment. | notes/REPEAT_PASSAGE_LENGTH_SHAPE_20261030.md |
+
+The published length shares landed within all five provisional empirical central bands, but the required mutation controls failed and the placements remain unvalidated. No readable text appeared, no Eye input was read or fitted, and no cipher weight or recovery credit changed.
+
+
+<!-- Administrative fold: step685_IDEAS_ROWS.md -->
+Marathon34 proved a scoped support cost and tested immediate-settling synthetic machines, but both eligible arms lost the repeat map in the pilot. No readable unknown text appeared, and a second logic fault in whole-rule power makes FAILED_CONTROL authoritative with no main cohort or weight change.
+
+|Tier|Idea / scope|Result|
+|---|---|---|
+|1 /685-theory|Fixed-reader guard-free right actions: suppress lags1..L iff every short-word reader image lies in the fork moved set.|PROVED scoped cost: support>=Q_L>=A; common-S k-swap actions need4k>=Q_L. No naturalS2 bound, theorem weight or family exclusion.|
+|1 /685-menu|Frozen16 mechanisms,10 scoped new,4 unused personas; nearest-prior/key accounting columns, no source change.|PASS catalogue; four built. Variable LATIN matching key bits clarified separately while preserving frozen menu. [Report](../MARATHON34_RETURN_DELAY_WITHOUT_PASSAGE_DELAY_20261030.md).|
+|1 /685-lock-covariance|Required DICE24/batch positives and guardedK0 negative; independent N7-N9 words, covariance and exact-onset census.|Two edge accumulators barred by composite residue blocks;0 covariance bars. PORTAL41 s0/onset4 atN83; LATIN_SAFE s0/onsetinfinity. Exactly2 survive, so no conditional refill.|
+|1 /685-pilot|256 fresh paired blocks/arm,128EN128FI;64 own-null blocks; K0,R63,independentK0 controls.|MAP_KILL both: PORTAL41 joints/corners/E56/0/0, medianJ0, pairedmedianloss37; LATIN_SAFE188/0/0,J39,loss13.5; K0121/4/0,J61; R63148/51/0,J36. Candidate E0/256 exact95% upper1.4306%; K0:arm E LR unidentified[0,infinity]. Both languages lose map.|
+|1 /685-control-stop|One K0-fixture repair then independent exact whole-rule power audit.|FAILED_CONTROL: simulator admits C40/E1 band endpoint rejected by actual finalizer; second logic fault, no repair or main, weightsnone. Instruments themselves pass p2.1684e-19 and R63 pairedmedianJ-24 vsindependentK0+1.|
+|1 /685-replay|Independent physical/null/slow/seed/empty-table delivery audit of existing data.|PASS1280 originals/1,314,560characters,192nulls,16distinct balanced blocks/128carriers,8seedblocks/64carriers. One formatting-only dictionary-order repair; all numerical values unchanged. No rawEye, key fit or recovery credit.|
+
+NEXT: Independently rebuild whole-rule CANDIDATE power against the saved-row finalizer, exhaustively auditing quantile and count boundaries before another mechanism pilot.
+
+
+<!-- Administrative fold: step686_IDEAS_ROWS.md -->
+|Date / Tier / ID|Hypothesis, expected observation, and test|Result and limits|
+|---|---|---|
+|2026-10-30 / Tier1 /686-anatomy|Describe rare repeat-map successes within the saved return corners, using independent reducers and whole-source-block resampling.|INCOMPLETE: the doubled runtime forecast plus delivery reserve exceeded the 90-minute target by 120.91 seconds, so the main census did not run. [Report](REPEAT_MAP_EVENT_ANATOMY_20261030.md).|
+
+The saved 45,056 synthetic carriers and their paired source/book identities authenticated, and an 18-block pilot passed independent reducer comparisons and a planted-shift writer test. The runtime gate stopped the event census, so the published 21/1/18/2/1 counts remain unverified here and E8≤0.227 counts and event anatomy are unmeasured.
+
+
+<!-- Administrative fold: step687_IDEAS_ROWS.md -->
+| Tier | Idea | Test | Result | Receipt |
+|---|---|---|---|---|
+| 1 | Place the published passage-pair spread and maximum concentration within saved synthetic corners. | Whole-block pair counts, fixed arms and books, independent validation before census. | **FAILED_CONTROL**: validation selection assertion failed twice; no census or arm placement. Published P/A/B/F = 18/8/4/2⁄9; full-allocation synthetic tie and strict-shift controls passed. | [Step 687 report](../REPEAT_PASSAGE_PAIR_PLACEMENT_20261030.md) |
+
+The published table has 18 passages on eight pairs, with four on its busiest pair. The requested synthetic comparison remains unknown because a repeated validation selection failure stopped the run before the census.
+
+
+<!-- Administrative fold: step688_IDEAS_ROWS.md -->
+## Step 688: repeat-map size and S2 association
+
+| Date / Tier / ID | Hypothesis and test | Result and limits |
+|---|---|---|
+| 2026-10-30 / Tier 1 / 688-auth | Authenticate the 661 K0 and undelayed rail carriers and common source blocks before a synthetic association census. | PASS file hashes and identities: 16,384 K0, 4,096 R_8_0, 4,096 paired source blocks, nine books. This does not validate scientific counters. [Report](../REPEAT_MAP_S2_ASSOCIATION_20261030.md). |
+| 2026-10-30 / Tier 1 / 688-controls | Validate independent passage graph and raw-lag reducers and actual consumers before pilot. | FAILED_CONTROL: the same literal lag opportunity expectation failed after its one allowed repair/rerun. Pilot, main association, replay and bootstrap were not run; no association claim or recovery credit. |
+
+The saved synthetic inputs and their common source pairs authenticated, but the lag fixture had a repeated expectation error. The run stopped at the required control gate, so it did not establish whether repeat-map size and S2 are associated.
+
+NEXT: Rebuild the step 688 control harness with independently enumerated literal lag opportunities, then run its frozen pilot and census under a new direction.
+
+
+<!-- Administrative fold: step689_IDEAS_ROWS.md -->
+| Step | Tier | Idea and scope | Result | Receipt |
+|---|---|---|---|---|
+| 689 | 1 | Exposed five-point repeat-map threshold sensitivity on the saved 661 synthetic carriers, unchanged corner and detector | COMPLETE_DESCRIPTIVE: K0 E=21/30/41/82/135 and R_6_3 E=1/2/4/23/71 as p=100/95/90/80/70; most additions occur in later shells. All 45,056 UF/BFS and saved fields agree; 80 independent physical/discovery audits and 40 full seed replays pass. No new verdict, cutoff, Eye fit or recovery credit. | [Report](../REPEAT_MAP_THRESHOLD_SLOPE_20261030.md) |
+
+The saved synthetic event counts increase across several thresholds, with the largest additions generally in the lower two shells. These exposed comparisons use fixed books and shared machinery, so they do not change the historical conclusion or reveal unknown readable text.
+
+
+<!-- Administrative fold: step690_IDEAS_ROWS.md -->
+|2026-10-30 / Tier 1 / 690|Measure corner and repeat-map sensitivity to all three-book deletions in the separate 644 and 661 saved populations.|INCOMPLETE: six main files match committed manifests; 61,440 packet/row identities and paired source metadata agree. Independent controls, pilot, census and deletion comparisons remain undone. [Report](../THREE_BOOK_CORNER_REPEAT_STABILITY_20261030.md).|
+
+The two archived populations have matching main-file hashes and consistent paired source metadata. The requested three-book stability analysis was not performed, so no sensitivity conclusion can be drawn.
+
+
+<!-- Administrative fold: step691_IDEAS_ROWS.md -->
+| Tier | Study | Status | Result |
+|---|---|---|---|
+| 1 | Step 691 undelayed protected-null repeat-map point | TIME_GATE_FAILED | Excluded 64 paired blocks completed all 256 roles, with zero caps; doubled full-pipeline forecast plus reserve 6,592.730 s exceeds 5,400 s, so no main census. |
+
+Both protected nulls reached the published repeat-map point in the excluded timing cohort, while none of its four roles reached the point and return corner together. The required safety-margin timing gate failed, so these small pilot counts do not replace the planned 4,096-block study or support a family verdict.
+
+
+<!-- Administrative fold: step693_IDEAS_ROWS.md -->
+Step 693 authenticated the complete saved allocation and reproduced one five-arm synthetic block, but did not reach a qualified relaxation measurement. The prototype controls and unfinished scope are recorded so that no gate attribution is inferred from this partial work.
+
+| Tier | Item | Result | Evidence |
+|---|---|---|---|
+| 1 | Repeat-map corner gate relaxations | INCOMPLETE; all 45,056 identities and shared source arrays checked, 4,096 five-arm and 12,288 two-arm trials; no relaxation census. | [Report](../REPEAT_MAP_GATE_RELAXATIONS_20261030.md) |
+
+
+<!-- Administrative fold: step695_IDEAS_ROWS.md -->
+| 2026-10-30 / Tier 1 / step 695 independent rail count red-team | Reconstruct the formal labelled partial-matching action support and check exact counts independently. | AGREES_FORMAL: per-letter counts 102016359900 / 5307095074717800 / 124335286797372958125; complete n=0..10 images, 44,100 two-rail images, 384 full-size action specimens and independent table reconstruction pass. | Conditional on arbitrary shuffle choices; seed reachability, weights, ciphertext equivalence and recoverable entropy remain unresolved. [Report](../RAIL_LABELLED_KEY_COUNTS_REDTEAM_20261030.md). |
+
+Independent counting and synthetic action checks reproduce the three formal per-letter counts and the separate 83! deck factor. These abstract counts do not establish how many choices the finite seeded generator reaches or how much information ciphertext reveals.
+
+
+<!-- Administrative rebase fold of updated pending version: notes/pending/step683_IDEAS_ROWS.md -->
+# Step 683 — pending Tier 1 rows
+
+| Tier | Item | Result | Evidence |
+|---|---|---|---|
+| 1 | Exposed 661 low-passage mode | COMPLETE_DESCRIPTIVE on ordered replay of the already-exposed cohort; K0 L 90/16,384 and Z 11/16,384; R6d3 L 3,617/16,384 and Z 1,655/16,384. | [Report](../REPEAT_MAP_LOW_PASSAGE_MODE_20261030.md) |
+| 1 | Source/key attribution | Within-arm source and deck/read/S core are unique by trial; source-versus-key effects are not identifiable. | [Reuse receipt](../../results/repeat_map_low_passage_mode_20261030/REUSE.json) |
+
+The saved R6d3 carriers have many more low-passage and zero-component cases than K0, while their paired J mean and median also differ. This exposed census has shared factories and fixed books, and its paired source/key allocation cannot separate source effects from key effects.
+
+
+<!-- Administrative rebase fold of updated pending version: notes/pending/step686_IDEAS_ROWS.md -->
+|Date / Tier / ID|Hypothesis, expected observation, and test|Result and limits|
+|---|---|---|
+|2026-10-30 / Tier1 /686-anatomy|Describe rare repeat-map successes in the saved return corners using own graph and return reducers and whole-block resampling.|COMPLETE_DESCRIPTIVE: 45,056 rows reproduce E=21/1/18/2/1 in K0/R63/R80/R62/R43; E8≤227/1000 counts 3/1/4/1/1. All 43 E physical replays and 80 balanced-block discovery audits pass; no E Lmax exceeds 7. One-event strata have severe resolution limits. [Report](REPEAT_MAP_EVENT_ANATOMY_20261030.md).|
+
+The saved synthetic event membership reproduced exactly, and the event tables preserve exact fractions and paired source-block resampling. These exposed selected-group contrasts do not establish source causation, fresh event rates, a cipher recovery or model weights.
+
+
+<!-- Administrative updated pending fold during sync -->
+|2026-10-30 / Tier 1 / 690|Measure corner and repeat-map sensitivity to every three-book deletion in the separate exposed 644 and 661 synthetic populations.|COMPLETE_DESCRIPTIVE: 61,440 carriers; R63−K0 C ranges +0.146100 to +0.164435 in 644 and +0.152417 to +0.162333 in 661, no pooled sign reversal; E remains below K0. 644 R63−null C stays positive and E remains tied at zero. Empty English is undefined. [Report](../THREE_BOOK_CORNER_REPEAT_STABILITY_20261030.md).|
+
+The corner advantage and the R63-versus-K0 repeat-map event ordering persist across all three-book deletions in these two exposed, fixed synthetic populations. This is a finite-book sensitivity result, not validation on unseen books or evidence for a cipher family.

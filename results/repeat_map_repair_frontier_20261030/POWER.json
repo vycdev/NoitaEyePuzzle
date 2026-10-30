@@ -1,0 +1,310 @@
+{
+  "counts": {
+    "S0_R_6_1": 16384,
+    "S0_R_8_1": 16384,
+    "S3_R_6_3": 16384
+  },
+  "language": "Pooled power binds; separate language verdicts receive no additional80% power claim.",
+  "method": "Simulation of exact discrete paired tests and the complete count/rate/corner/band predicates, plus independent fresh confirmation. No asymptotic p-values. Monte Carlo precision intervals are exact binomial intervals, not an exact analytic power claim.",
+  "minimum_tested_lower95": 0.7373248946091259,
+  "planning_a": {
+    "K0_E": 0.0013,
+    "K0_corners": 0.03,
+    "candidate_E": 0.0025,
+    "candidate_corners": 0.1
+  },
+  "planning_assumptions": "Marginal rates do not specify a unique whole-rule power: paired dependence and within-corner R/J/M are unspecified. We explicitly complete these using three 3x3 coupling laws and the legal coordinate distribution in draw_a. The below branch requires every available candidate, with shared same-source K0 and tested cross-source dependence. These are conditional planning powers, not distribution-free guarantees.",
+  "planning_b": {
+    "K0_E": 0.001,
+    "candidate_E": 0.0001
+  },
+  "qualification_and_confirmation": [
+    {
+      "Monte_Carlo_exact95": [
+        0.9948924572218089,
+        0.9955030537818066
+      ],
+      "arm": "S0_R_8_1",
+      "confirmation_power": 1.0,
+      "confirmation_ties": {
+        "E_zero_discordance": 0,
+        "band_failures": 0,
+        "corner_zero_discordance": 0
+      },
+      "coupling": "independent",
+      "n": 16384,
+      "qualifying_power": 0.995205,
+      "ties": {
+        "E_zero_discordance": 0,
+        "band_failures": 0,
+        "corner_zero_discordance": 0
+      },
+      "whole_qualify_and_confirm_power": 0.995205
+    },
+    {
+      "Monte_Carlo_exact95": [
+        0.9999815557728263,
+        1.0
+      ],
+      "arm": "S0_R_8_1",
+      "confirmation_power": 1.0,
+      "confirmation_ties": {
+        "E_zero_discordance": 0,
+        "band_failures": 0,
+        "corner_zero_discordance": 0
+      },
+      "coupling": "positive",
+      "n": 16384,
+      "qualifying_power": 1.0,
+      "ties": {
+        "E_zero_discordance": 0,
+        "band_failures": 0,
+        "corner_zero_discordance": 0
+      },
+      "whole_qualify_and_confirm_power": 1.0
+    },
+    {
+      "Monte_Carlo_exact95": [
+        0.995119444990347,
+        0.9957160558957154
+      ],
+      "arm": "S0_R_8_1",
+      "confirmation_power": 1.0,
+      "confirmation_ties": {
+        "E_zero_discordance": 0,
+        "band_failures": 0,
+        "corner_zero_discordance": 0
+      },
+      "coupling": "negative",
+      "n": 16384,
+      "qualifying_power": 0.995425,
+      "ties": {
+        "E_zero_discordance": 0,
+        "band_failures": 0,
+        "corner_zero_discordance": 0
+      },
+      "whole_qualify_and_confirm_power": 0.995425
+    },
+    {
+      "Monte_Carlo_exact95": [
+        0.9947377856652122,
+        0.9953577320931106
+      ],
+      "arm": "S0_R_6_1",
+      "confirmation_power": 1.0,
+      "confirmation_ties": {
+        "E_zero_discordance": 0,
+        "band_failures": 0,
+        "corner_zero_discordance": 0
+      },
+      "coupling": "independent",
+      "n": 16384,
+      "qualifying_power": 0.995055,
+      "ties": {
+        "E_zero_discordance": 0,
+        "band_failures": 0,
+        "corner_zero_discordance": 0
+      },
+      "whole_qualify_and_confirm_power": 0.995055
+    },
+    {
+      "Monte_Carlo_exact95": [
+        0.9999815557728263,
+        1.0
+      ],
+      "arm": "S0_R_6_1",
+      "confirmation_power": 1.0,
+      "confirmation_ties": {
+        "E_zero_discordance": 0,
+        "band_failures": 0,
+        "corner_zero_discordance": 0
+      },
+      "coupling": "positive",
+      "n": 16384,
+      "qualifying_power": 1.0,
+      "ties": {
+        "E_zero_discordance": 0,
+        "band_failures": 0,
+        "corner_zero_discordance": 0
+      },
+      "whole_qualify_and_confirm_power": 1.0
+    },
+    {
+      "Monte_Carlo_exact95": [
+        0.9949388730976921,
+        0.9955466358574974
+      ],
+      "arm": "S0_R_6_1",
+      "confirmation_power": 1.0,
+      "confirmation_ties": {
+        "E_zero_discordance": 0,
+        "band_failures": 0,
+        "corner_zero_discordance": 0
+      },
+      "coupling": "negative",
+      "n": 16384,
+      "qualifying_power": 0.99525,
+      "ties": {
+        "E_zero_discordance": 0,
+        "band_failures": 0,
+        "corner_zero_discordance": 0
+      },
+      "whole_qualify_and_confirm_power": 0.99525
+    },
+    {
+      "Monte_Carlo_exact95": [
+        0.9950833220833207,
+        0.9956821804301151
+      ],
+      "arm": "S3_R_6_3",
+      "confirmation_power": 1.0,
+      "confirmation_ties": {
+        "E_zero_discordance": 0,
+        "band_failures": 0,
+        "corner_zero_discordance": 0
+      },
+      "coupling": "independent",
+      "n": 16384,
+      "qualifying_power": 0.99539,
+      "ties": {
+        "E_zero_discordance": 0,
+        "band_failures": 0,
+        "corner_zero_discordance": 0
+      },
+      "whole_qualify_and_confirm_power": 0.99539
+    },
+    {
+      "Monte_Carlo_exact95": [
+        0.9999815557728263,
+        1.0
+      ],
+      "arm": "S3_R_6_3",
+      "confirmation_power": 1.0,
+      "confirmation_ties": {
+        "E_zero_discordance": 0,
+        "band_failures": 0,
+        "corner_zero_discordance": 0
+      },
+      "coupling": "positive",
+      "n": 16384,
+      "qualifying_power": 1.0,
+      "ties": {
+        "E_zero_discordance": 0,
+        "band_failures": 0,
+        "corner_zero_discordance": 0
+      },
+      "whole_qualify_and_confirm_power": 1.0
+    },
+    {
+      "Monte_Carlo_exact95": [
+        0.9947893347620661,
+        0.9954061807569222
+      ],
+      "arm": "S3_R_6_3",
+      "confirmation_power": 1.0,
+      "confirmation_ties": {
+        "E_zero_discordance": 0,
+        "band_failures": 0,
+        "corner_zero_discordance": 0
+      },
+      "coupling": "negative",
+      "n": 16384,
+      "qualifying_power": 0.995105,
+      "ties": {
+        "E_zero_discordance": 0,
+        "band_failures": 0,
+        "corner_zero_discordance": 0
+      },
+      "whole_qualify_and_confirm_power": 0.995105
+    }
+  ],
+  "seed": 680030000,
+  "simulations_per_scenario": 200000,
+  "status": "UNPOWERED",
+  "whole_below_branch": [
+    {
+      "Monte_Carlo_exact95": [
+        0.7875863066405152,
+        0.7911653023372653
+      ],
+      "overlap_E": 0,
+      "source_dependence": "shared_baseline",
+      "whole_NOT_REPAIRED_power": 0.78938,
+      "zero_discordance": {
+        "S0_R_6_1": 0,
+        "S0_R_8_1": 0,
+        "S3_R_6_3": 0
+      }
+    },
+    {
+      "Monte_Carlo_exact95": [
+        0.7373248946091259,
+        0.7411781687358847
+      ],
+      "overlap_E": 0,
+      "source_dependence": "independent_source_baseline",
+      "whole_NOT_REPAIRED_power": 0.739255,
+      "zero_discordance": {
+        "S0_R_6_1": 0,
+        "S0_R_8_1": 0,
+        "S3_R_6_3": 0
+      }
+    },
+    {
+      "Monte_Carlo_exact95": [
+        0.8697943773533261,
+        0.8727348527641389
+      ],
+      "overlap_E": 5e-05,
+      "source_dependence": "shared_baseline",
+      "whole_NOT_REPAIRED_power": 0.87127,
+      "zero_discordance": {
+        "S0_R_6_1": 0,
+        "S0_R_8_1": 0,
+        "S3_R_6_3": 0
+      }
+    },
+    {
+      "Monte_Carlo_exact95": [
+        0.843863310515677,
+        0.8470366701074763
+      ],
+      "overlap_E": 5e-05,
+      "source_dependence": "independent_source_baseline",
+      "whole_NOT_REPAIRED_power": 0.845455,
+      "zero_discordance": {
+        "S0_R_6_1": 0,
+        "S0_R_8_1": 0,
+        "S3_R_6_3": 0
+      }
+    },
+    {
+      "Monte_Carlo_exact95": [
+        0.9830338102102584,
+        0.9841521097986418
+      ],
+      "overlap_E": 0.0001,
+      "source_dependence": "shared_baseline",
+      "whole_NOT_REPAIRED_power": 0.9836,
+      "zero_discordance": {
+        "S0_R_6_1": 0,
+        "S0_R_8_1": 0,
+        "S3_R_6_3": 0
+      }
+    },
+    {
+      "Monte_Carlo_exact95": [
+        0.9774896731791825,
+        0.9787764165884348
+      ],
+      "overlap_E": 0.0001,
+      "source_dependence": "independent_source_baseline",
+      "whole_NOT_REPAIRED_power": 0.97814,
+      "zero_discordance": {
+        "S0_R_6_1": 0,
+        "S0_R_8_1": 0,
+        "S3_R_6_3": 0
+      }
+    }
+  ]
+}

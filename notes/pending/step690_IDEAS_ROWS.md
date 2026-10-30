@@ -1,3 +1,0 @@
-|2026-10-30 / Tier 1 / 690|Measure corner and repeat-map sensitivity to every three-book deletion in the separate exposed 644 and 661 synthetic populations.|COMPLETE_DESCRIPTIVE: 61,440 carriers; R63−K0 C ranges +0.146100 to +0.164435 in 644 and +0.152417 to +0.162333 in 661, no pooled sign reversal; E remains below K0. 644 R63−null C stays positive and E remains tied at zero. Empty English is undefined. [Report](../THREE_BOOK_CORNER_REPEAT_STABILITY_20261030.md).|
-
-The corner advantage and the R63-versus-K0 repeat-map event ordering persist across all three-book deletions in these two exposed, fixed synthetic populations. This is a finite-book sensitivity result, not validation on unseen books or evidence for a cipher family.

@@ -1,0 +1,39 @@
+{
+  "checks": [
+    {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "scripts/build_research_map.py"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "{\"status\": \"PASS\", \"output\": \"research-map.html\", \"nodes\": 231, \"routes\": 7, \"scoped_exclusions\": 67}\n"
+    },
+    {
+      "command": [
+        "node",
+        "--single-threaded",
+        "--v8-pool-size=1",
+        "tests/test_research_map.cjs"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "\u2714 ledger is one rooted tree with every node reachable and no orphan or cycle (1.23ms)\n\u2714 search returns a matching leaf and its ancestors, without unrelated leaves (2.688917ms)\n\u2714 scoped-exclusion filtering keeps open ancestors visible (0.613209ms)\n\u2714 focus and pinned filters select only their own matches while retaining paths (0.682791ms)\n\u2714 calibration and capped Eye evidence stay separate and the root remains unsolved (0.10625ms)\n\u2714 every branch has a concrete entry condition and stopped searches have a revisit gate (57.834834ms)\n\u2714 rule paths preserve scope and route coverage accounts for every descendant once (0.902166ms)\n\u2714 guided steps retain ancestors and immediate choices without pulling in other branches (0.123666ms)\n\u2714 child groups preserve direct parent choices and subtree counts keep statuses separate (1.247833ms)\n\u2714 page script references only IDs present in the HTML template (0.255333ms)\n\u2714 actual page script renders, selects details, filters, and pins through DOM events (34.571209ms)\n\u2139 tests 11\n\u2139 suites 0\n\u2139 pass 11\n\u2139 fail 0\n\u2139 cancelled 0\n\u2139 skipped 0\n\u2139 todo 0\n\u2139 duration_ms 105.77775\n"
+    },
+    {
+      "command": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "scripts/check_artifact_budget.py"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "Staged results: 134 files; new 1,066,261 bytes; largest 52,850 bytes.\nPASS: artifact budget (metadata only; historical unchanged blobs not inspected).\n"
+    }
+  ],
+  "daily_summary_sentences": 5,
+  "owner_gate_preserved": true,
+  "pending_fold_administrative": true,
+  "raw_Eye_reads": 0,
+  "status": "PASS",
+  "target_receipt_identity": true
+}

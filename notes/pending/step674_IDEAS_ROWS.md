@@ -1,3 +1,0 @@
-| 674 | Independent exposed 644 source-held-out depth rebuild | AGREES: 1,295 saved corners, 147 cells and all 2,590 target-scope vectors match 667 exactly; independent 64-packet discovery/codec audit, 56-packet seed replay and 196 literal depth checks pass. | No Eye inputs, fresh-frequency claim, new family verdict or recovery credit. |
-
-The independent rebuild reproduces the saved synthetic confusion table, including the paired bootstrap, and found no scientific discrepancies. Its conclusions remain conditional on the exposed cohort and fixed reference populations; independently generated reference uncertainty was not measured.

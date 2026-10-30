@@ -1,11 +1,11 @@
 # Noita Eye Messages
 
-**Unsolved; no readable Eye text or key recovered.** The [repeat-map delay test](notes/REPEAT_MAP_DELAY_TENSION_20261030.md) reproduced the published point **363/111/252** exactly.
+**Unsolved; no readable Eye text or key recovered.** The [repeat-map repair frontier](notes/REPEAT_MAP_REPAIR_FRONTIER_20261030.md) tested two legal one-letter-delay mechanisms and a new source law that retained 3927/4181 copy events (93.92%).
 
-Fresh paired groups gave K0 **477 corners /21 combined rare events** and R_6_3 **3041 /1**, from 16,384 groups each. Frozen verdict: **TENSION_HOLDS**; English **TENSION_HOLDS**, Finnish **TENSION_HOLDS**. E is rare in K0 too.
+The complete rule was **UNPOWERED**: requiring every available candidate to fall below its baseline reduced planned power below 80%. All 110592 requested synthetic packets were nevertheless completed as a descriptive census. S0 K0 corners/E:516/26; R_8_1:2929/24; R_6_1:2887/26; S3 R_6_3:3942/6. E is rare in K0 too.
 
-Exposed anatomy attributes 87.4% of the signed component loss to passages falling below the minimum length. No repair source satisfies both exact donor continuation and unchanged copy geometry; the conflict is documented.
+Exposed core/fringe histograms do not establish the earlier claim that trimming explains most component loss. Independent physical, slow detector, seed and empty-table checks pass; raw Eyes were never opened. No weight, 701 opening, family exclusion or recovery-gate credit follows.
 
-Weight changes: {'Context': -2, 'Letter-dependent': 2}. Independent physical, slow-detector, seed and empty-table checks passed; this structural result supplies no recovery-gate credit. See the [report](notes/REPEAT_MAP_DELAY_TENSION_20261030.md), [ledger](notes/IDEAS.md), [research map](research-map.html), and unchanged [98% plus proven-equivalence gate](AGENTS.md).
+See the [report](notes/REPEAT_MAP_REPAIR_FRONTIER_20261030.md), [ledger](notes/IDEAS.md), [research map](research-map.html) and unchanged [98% plus proven-equivalence gate](AGENTS.md).
 
-Next: Test a donor-continuation source with copy spacing adjusted to prevent overlap, paired against K0, explicitly treating the changed spacing as a new source law.
+Next: Test a fixed reading bank under a one-letter delay against the current rotating bank, with a fully powered frozen rule.

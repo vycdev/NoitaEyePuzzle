@@ -1,0 +1,83 @@
+{
+  "E": "Inherited five-floor/S2/occupancy corner AND each R/J/M at least T",
+  "R80": "report only; d=0 is Letter-dependent",
+  "candidates": [
+    "S0_R_8_1",
+    "S0_R_6_1",
+    "S3_R_6_3"
+  ],
+  "confirmation": [
+    "16384 fresh pairs per pooled qualifier",
+    "E>=4",
+    "E not below K0 at exact one-sided paired p<.01",
+    "corners above K0 at exact one-sided paired p<.01"
+  ],
+  "confirmation_namespace": 680400000,
+  "forbidden": "Raw eyes and specified excluded steps never opened; existing target receipt only",
+  "intervals": "Two-sided exact95% CP; ratio uses simultaneous97.5% marginal exact intervals",
+  "language": "Separate descriptive application of same rule; a split qualifies the pooled label in prose, never changes the rule. Confirmation triggered by pooled qualification.",
+  "main_counts": {
+    "S0_K0": 16384,
+    "S0_R_6_1": 16384,
+    "S0_R_6_3": 4096,
+    "S0_R_8_0": 16384,
+    "S0_R_8_1": 16384,
+    "S3_K0": 16384,
+    "S3_R_6_3": 16384,
+    "S3x_K0": 4096,
+    "S3x_R_6_3": 4096
+  },
+  "other_weights": {},
+  "prune_order": [
+    "drop S3x",
+    "halve R_8_0",
+    "halve R_6_1",
+    "halve S3"
+  ],
+  "qualification": [
+    "E count >=4",
+    "E rate >=same-source paired subset K0 rate",
+    "exact one-sided paired corner p<.01",
+    "T inside within-corner central95% nearest-rank band on each R/J/M"
+  ],
+  "quantiles": "Nearest rank, equality included",
+  "repair_budget": "Stage3 controls/power: one logic/numerical fix-and-rerun; at most3 formatting-only repairs. Stage1 assembly corrections disclosed separately.",
+  "row_order": [
+    "S0_K0",
+    "S0_R_8_1",
+    "S0_R_6_1",
+    "S0_R_8_0",
+    "S0_R_6_3",
+    "S3_K0",
+    "S3_R_6_3",
+    "S3x_K0",
+    "S3x_R_6_3"
+  ],
+  "target": {
+    "J": 111,
+    "M": 252,
+    "R": 363
+  },
+  "verdict_precedence": [
+    "FAILED_CONTROL",
+    "UNPOWERED",
+    "REPAIRED_MECHANISM",
+    "REPAIRED_SOURCE",
+    "UNCONFIRMED",
+    "NOT_REPAIRED",
+    "INCONCLUSIVE"
+  ],
+  "weights": {
+    "REPAIRED_MECHANISM": {
+      "Context": 2,
+      "Heavy": -1,
+      "Letter-dependent": -1
+    },
+    "REPAIRED_SOURCE": {
+      "Context": 1,
+      "Heavy": 1,
+      "Letter-dependent": -2
+    }
+  },
+  "zero": "Zero is an upper bound, not population rate; zero discordant pairs p=1"
+}

@@ -1,0 +1,1151 @@
+{
+  "all": {
+    "available_candidates": [
+      "S0_R_8_1",
+      "S0_R_6_1",
+      "S3_R_6_3"
+    ],
+    "comparisons": [
+      {
+        "E": 24,
+        "E_below_K0": {
+          "both": 0,
+          "losses": 24,
+          "n": 16384,
+          "neither": 16334,
+          "p": 0.4438624136703915,
+          "ties": 16334,
+          "wins": 26,
+          "zero_discordance": false
+        },
+        "K0_E": 26,
+        "T_inside": {
+          "J": false,
+          "M": true,
+          "R": true
+        },
+        "arm": "S0_R_8_1",
+        "bands": {
+          "J": [
+            30,
+            99
+          ],
+          "M": [
+            187,
+            357
+          ],
+          "R": [
+            221,
+            437
+          ]
+        },
+        "baseline": "S0_K0",
+        "corner_test": {
+          "both": 138,
+          "losses": 378,
+          "n": 16384,
+          "neither": 13077,
+          "p": 0.0,
+          "ties": 13215,
+          "wins": 2791,
+          "zero_discordance": false
+        },
+        "failed_conditions": [
+          "E rate below same-source K0",
+          "T outside within-corner band: J"
+        ],
+        "likelihood_ratio": {
+          "conservative_exact95": [
+            0.4249107474428226,
+            2.7769027674971714
+          ],
+          "estimate": 1.0833333333333333,
+          "method": "P(E|same-source K0)/P(E|arm); simultaneous 97.5% marginal exact intervals; at least95% coverage despite pairing."
+        },
+        "n": 16384,
+        "qualifies": false
+      },
+      {
+        "E": 26,
+        "E_below_K0": {
+          "both": 0,
+          "losses": 26,
+          "n": 16384,
+          "neither": 16332,
+          "p": 0.5550580173617314,
+          "ties": 16332,
+          "wins": 26,
+          "zero_discordance": false
+        },
+        "K0_E": 26,
+        "T_inside": {
+          "J": false,
+          "M": true,
+          "R": true
+        },
+        "arm": "S0_R_6_1",
+        "bands": {
+          "J": [
+            30,
+            100
+          ],
+          "M": [
+            186,
+            362
+          ],
+          "R": [
+            221,
+            442
+          ]
+        },
+        "baseline": "S0_K0",
+        "corner_test": {
+          "both": 165,
+          "losses": 351,
+          "n": 16384,
+          "neither": 13146,
+          "p": 0.0,
+          "ties": 13311,
+          "wins": 2722,
+          "zero_discordance": false
+        },
+        "failed_conditions": [
+          "T outside within-corner band: J"
+        ],
+        "likelihood_ratio": {
+          "conservative_exact95": [
+            0.3989614237307754,
+            2.50650799931678
+          ],
+          "estimate": 1.0,
+          "method": "P(E|same-source K0)/P(E|arm); simultaneous 97.5% marginal exact intervals; at least95% coverage despite pairing."
+        },
+        "n": 16384,
+        "qualifies": false
+      },
+      {
+        "E": 30,
+        "E_below_K0": {
+          "both": 0,
+          "losses": 30,
+          "n": 16384,
+          "neither": 16328,
+          "p": 0.7477981199885873,
+          "ties": 16328,
+          "wins": 26,
+          "zero_discordance": false
+        },
+        "K0_E": 26,
+        "T_inside": {
+          "J": true,
+          "M": true,
+          "R": true
+        },
+        "arm": "S0_R_8_0",
+        "bands": {
+          "J": [
+            31,
+            117
+          ],
+          "M": [
+            199,
+            405
+          ],
+          "R": [
+            239,
+            513
+          ]
+        },
+        "baseline": "S0_K0",
+        "corner_test": {
+          "both": 71,
+          "losses": 445,
+          "n": 16384,
+          "neither": 15024,
+          "p": 2.6711439253823945e-29,
+          "ties": 15095,
+          "wins": 844,
+          "zero_discordance": false
+        },
+        "failed_conditions": [],
+        "likelihood_ratio": {
+          "conservative_exact95": [
+            0.3559084718101244,
+            2.0925287836749145
+          ],
+          "estimate": 0.8666666666666667,
+          "method": "P(E|same-source K0)/P(E|arm); simultaneous 97.5% marginal exact intervals; at least95% coverage despite pairing."
+        },
+        "n": 16384,
+        "qualifies": true
+      },
+      {
+        "E": 1,
+        "E_below_K0": {
+          "both": 0,
+          "losses": 1,
+          "n": 4096,
+          "neither": 4086,
+          "p": 0.0107421875,
+          "ties": 4086,
+          "wins": 9,
+          "zero_discordance": false
+        },
+        "K0_E": 9,
+        "T_inside": {
+          "J": false,
+          "M": true,
+          "R": true
+        },
+        "arm": "S0_R_6_3",
+        "bands": {
+          "J": [
+            30,
+            83
+          ],
+          "M": [
+            176,
+            325
+          ],
+          "R": [
+            209,
+            390
+          ]
+        },
+        "baseline": "S0_K0",
+        "corner_test": {
+          "both": 33,
+          "losses": 104,
+          "n": 4096,
+          "neither": 3283,
+          "p": 8.134828425932752e-104,
+          "ties": 3316,
+          "wins": 676,
+          "zero_discordance": false
+        },
+        "failed_conditions": [
+          "fewer than four E",
+          "E rate below same-source K0",
+          "T outside within-corner band: J"
+        ],
+        "likelihood_ratio": {
+          "conservative_exact95": [
+            0.5714802956515829,
+            1459.5405049898004
+          ],
+          "estimate": 9.0,
+          "method": "P(E|same-source K0)/P(E|arm); simultaneous 97.5% marginal exact intervals; at least95% coverage despite pairing."
+        },
+        "n": 4096,
+        "qualifies": false
+      },
+      {
+        "E": 6,
+        "E_below_K0": {
+          "both": 1,
+          "losses": 5,
+          "n": 16384,
+          "neither": 16344,
+          "p": 1.2149539543315768e-06,
+          "ties": 16345,
+          "wins": 34,
+          "zero_discordance": false
+        },
+        "K0_E": 35,
+        "T_inside": {
+          "J": false,
+          "M": true,
+          "R": true
+        },
+        "arm": "S3_R_6_3",
+        "bands": {
+          "J": [
+            31,
+            81
+          ],
+          "M": [
+            172,
+            338
+          ],
+          "R": [
+            209,
+            400
+          ]
+        },
+        "baseline": "S3_K0",
+        "corner_test": {
+          "both": 188,
+          "losses": 522,
+          "n": 16384,
+          "neither": 11920,
+          "p": 0.0,
+          "ties": 12108,
+          "wins": 3754,
+          "zero_discordance": false
+        },
+        "failed_conditions": [
+          "E rate below same-source K0",
+          "T outside within-corner band: J"
+        ],
+        "likelihood_ratio": {
+          "conservative_exact95": [
+            1.626319345501335,
+            27.041828076576664
+          ],
+          "estimate": 5.833333333333333,
+          "method": "P(E|same-source K0)/P(E|arm); simultaneous 97.5% marginal exact intervals; at least95% coverage despite pairing."
+        },
+        "n": 16384,
+        "qualifies": false
+      },
+      {
+        "E": 0,
+        "E_below_K0": {
+          "both": 0,
+          "losses": 0,
+          "n": 4096,
+          "neither": 4082,
+          "p": 6.103515625e-05,
+          "ties": 4082,
+          "wins": 14,
+          "zero_discordance": false
+        },
+        "K0_E": 14,
+        "T_inside": {
+          "J": false,
+          "M": true,
+          "R": true
+        },
+        "arm": "S3x_R_6_3",
+        "bands": {
+          "J": [
+            33,
+            86
+          ],
+          "M": [
+            165,
+            318
+          ],
+          "R": [
+            201,
+            380
+          ]
+        },
+        "baseline": "S3x_K0",
+        "corner_test": {
+          "both": 28,
+          "losses": 106,
+          "n": 4096,
+          "neither": 3325,
+          "p": 1.82060121202068e-93,
+          "ties": 3353,
+          "wins": 637,
+          "zero_discordance": false
+        },
+        "failed_conditions": [
+          "fewer than four E",
+          "E rate below same-source K0",
+          "T outside within-corner band: J"
+        ],
+        "likelihood_ratio": {
+          "conservative_exact95": [
+            1.594402916053731,
+            "INF"
+          ],
+          "estimate": "INF",
+          "method": "P(E|same-source K0)/P(E|arm); simultaneous 97.5% marginal exact intervals; at least95% coverage despite pairing."
+        },
+        "n": 4096,
+        "qualifies": false
+      }
+    ],
+    "confirmations": [],
+    "confirmed": [],
+    "failed_conditions": {
+      "S0_R_6_1": [
+        "T outside within-corner band: J"
+      ],
+      "S0_R_8_1": [
+        "E rate below same-source K0",
+        "T outside within-corner band: J"
+      ],
+      "S3_R_6_3": [
+        "E rate below same-source K0",
+        "T outside within-corner band: J"
+      ]
+    },
+    "opens701": null,
+    "qualifying": [],
+    "verdict": "UNPOWERED",
+    "weights": {},
+    "winner": null
+  },
+  "en": {
+    "available_candidates": [
+      "S0_R_8_1",
+      "S0_R_6_1",
+      "S3_R_6_3"
+    ],
+    "comparisons": [
+      {
+        "E": 15,
+        "E_below_K0": {
+          "both": 0,
+          "losses": 15,
+          "n": 8192,
+          "neither": 8169,
+          "p": 0.95343017578125,
+          "ties": 8169,
+          "wins": 8,
+          "zero_discordance": false
+        },
+        "K0_E": 8,
+        "T_inside": {
+          "J": false,
+          "M": true,
+          "R": true
+        },
+        "arm": "S0_R_8_1",
+        "bands": {
+          "J": [
+            30,
+            100
+          ],
+          "M": [
+            186,
+            364
+          ],
+          "R": [
+            221,
+            441
+          ]
+        },
+        "baseline": "S0_K0",
+        "corner_test": {
+          "both": 58,
+          "losses": 187,
+          "n": 8192,
+          "neither": 6528,
+          "p": 1.0683301155134102e-234,
+          "ties": 6586,
+          "wins": 1419,
+          "zero_discordance": false
+        },
+        "failed_conditions": [
+          "T outside within-corner band: J"
+        ],
+        "likelihood_ratio": {
+          "conservative_exact95": [
+            0.11533798819104858,
+            2.2123253459941634
+          ],
+          "estimate": 0.5333333333333333,
+          "method": "P(E|same-source K0)/P(E|arm); simultaneous 97.5% marginal exact intervals; at least95% coverage despite pairing."
+        },
+        "n": 8192,
+        "qualifies": false
+      },
+      {
+        "E": 14,
+        "E_below_K0": {
+          "both": 0,
+          "losses": 14,
+          "n": 8192,
+          "neither": 8170,
+          "p": 0.9330997467041016,
+          "ties": 8170,
+          "wins": 8,
+          "zero_discordance": false
+        },
+        "K0_E": 8,
+        "T_inside": {
+          "J": false,
+          "M": true,
+          "R": true
+        },
+        "arm": "S0_R_6_1",
+        "bands": {
+          "J": [
+            30,
+            99
+          ],
+          "M": [
+            184,
+            363
+          ],
+          "R": [
+            219,
+            443
+          ]
+        },
+        "baseline": "S0_K0",
+        "corner_test": {
+          "both": 77,
+          "losses": 168,
+          "n": 8192,
+          "neither": 6617,
+          "p": 9.365391122469219e-225,
+          "ties": 6694,
+          "wins": 1330,
+          "zero_discordance": false
+        },
+        "failed_conditions": [
+          "T outside within-corner band: J"
+        ],
+        "likelihood_ratio": {
+          "conservative_exact95": [
+            0.12127327081341507,
+            2.435963658666022
+          ],
+          "estimate": 0.5714285714285714,
+          "method": "P(E|same-source K0)/P(E|arm); simultaneous 97.5% marginal exact intervals; at least95% coverage despite pairing."
+        },
+        "n": 8192,
+        "qualifies": false
+      },
+      {
+        "E": 14,
+        "E_below_K0": {
+          "both": 0,
+          "losses": 14,
+          "n": 8192,
+          "neither": 8170,
+          "p": 0.9330997467041016,
+          "ties": 8170,
+          "wins": 8,
+          "zero_discordance": false
+        },
+        "K0_E": 8,
+        "T_inside": {
+          "J": true,
+          "M": true,
+          "R": true
+        },
+        "arm": "S0_R_8_0",
+        "bands": {
+          "J": [
+            32,
+            115
+          ],
+          "M": [
+            198,
+            405
+          ],
+          "R": [
+            236,
+            506
+          ]
+        },
+        "baseline": "S0_K0",
+        "corner_test": {
+          "both": 38,
+          "losses": 207,
+          "n": 8192,
+          "neither": 7509,
+          "p": 2.700903417844435e-20,
+          "ties": 7547,
+          "wins": 438,
+          "zero_discordance": false
+        },
+        "failed_conditions": [],
+        "likelihood_ratio": {
+          "conservative_exact95": [
+            0.12127327081341507,
+            2.435963658666022
+          ],
+          "estimate": 0.5714285714285714,
+          "method": "P(E|same-source K0)/P(E|arm); simultaneous 97.5% marginal exact intervals; at least95% coverage despite pairing."
+        },
+        "n": 8192,
+        "qualifies": true
+      },
+      {
+        "E": 1,
+        "E_below_K0": {
+          "both": 0,
+          "losses": 1,
+          "n": 2048,
+          "neither": 2043,
+          "p": 0.1875,
+          "ties": 2043,
+          "wins": 4,
+          "zero_discordance": false
+        },
+        "K0_E": 4,
+        "T_inside": {
+          "J": false,
+          "M": true,
+          "R": true
+        },
+        "arm": "S0_R_6_3",
+        "bands": {
+          "J": [
+            30,
+            78
+          ],
+          "M": [
+            176,
+            339
+          ],
+          "R": [
+            209,
+            394
+          ]
+        },
+        "baseline": "S0_K0",
+        "corner_test": {
+          "both": 17,
+          "losses": 50,
+          "n": 2048,
+          "neither": 1649,
+          "p": 1.7374092376468256e-52,
+          "ties": 1666,
+          "wins": 332,
+          "zero_discordance": false
+        },
+        "failed_conditions": [
+          "fewer than four E",
+          "E rate below same-source K0",
+          "T outside within-corner band: J"
+        ],
+        "likelihood_ratio": {
+          "conservative_exact95": [
+            0.13818484267762163,
+            895.0889272484374
+          ],
+          "estimate": 4.0,
+          "method": "P(E|same-source K0)/P(E|arm); simultaneous 97.5% marginal exact intervals; at least95% coverage despite pairing."
+        },
+        "n": 2048,
+        "qualifies": false
+      },
+      {
+        "E": 3,
+        "E_below_K0": {
+          "both": 1,
+          "losses": 2,
+          "n": 8192,
+          "neither": 8179,
+          "p": 0.019287109375,
+          "ties": 8180,
+          "wins": 10,
+          "zero_discordance": false
+        },
+        "K0_E": 11,
+        "T_inside": {
+          "J": false,
+          "M": true,
+          "R": true
+        },
+        "arm": "S3_R_6_3",
+        "bands": {
+          "J": [
+            31,
+            82
+          ],
+          "M": [
+            171,
+            341
+          ],
+          "R": [
+            208,
+            405
+          ]
+        },
+        "baseline": "S3_K0",
+        "corner_test": {
+          "both": 90,
+          "losses": 251,
+          "n": 8192,
+          "neither": 5961,
+          "p": 1.009150788766e-310,
+          "ties": 6051,
+          "wins": 1890,
+          "zero_discordance": false
+        },
+        "failed_conditions": [
+          "fewer than four E",
+          "E rate below same-source K0",
+          "T outside within-corner band: J"
+        ],
+        "likelihood_ratio": {
+          "conservative_exact95": [
+            0.5067489192417143,
+            44.39335869061973
+          ],
+          "estimate": 3.6666666666666665,
+          "method": "P(E|same-source K0)/P(E|arm); simultaneous 97.5% marginal exact intervals; at least95% coverage despite pairing."
+        },
+        "n": 8192,
+        "qualifies": false
+      },
+      {
+        "E": 0,
+        "E_below_K0": {
+          "both": 0,
+          "losses": 0,
+          "n": 2048,
+          "neither": 2042,
+          "p": 0.015625,
+          "ties": 2042,
+          "wins": 6,
+          "zero_discordance": false
+        },
+        "K0_E": 6,
+        "T_inside": {
+          "J": false,
+          "M": true,
+          "R": true
+        },
+        "arm": "S3x_R_6_3",
+        "bands": {
+          "J": [
+            32,
+            81
+          ],
+          "M": [
+            165,
+            323
+          ],
+          "R": [
+            201,
+            392
+          ]
+        },
+        "baseline": "S3x_K0",
+        "corner_test": {
+          "both": 13,
+          "losses": 52,
+          "n": 2048,
+          "neither": 1664,
+          "p": 2.9230315508710947e-48,
+          "ties": 1677,
+          "wins": 319,
+          "zero_discordance": false
+        },
+        "failed_conditions": [
+          "fewer than four E",
+          "E rate below same-source K0",
+          "T outside within-corner band: J"
+        ],
+        "likelihood_ratio": {
+          "conservative_exact95": [
+            0.428952584288671,
+            "INF"
+          ],
+          "estimate": "INF",
+          "method": "P(E|same-source K0)/P(E|arm); simultaneous 97.5% marginal exact intervals; at least95% coverage despite pairing."
+        },
+        "n": 2048,
+        "qualifies": false
+      }
+    ],
+    "confirmations": [],
+    "confirmed": [],
+    "failed_conditions": {
+      "S0_R_6_1": [
+        "T outside within-corner band: J"
+      ],
+      "S0_R_8_1": [
+        "T outside within-corner band: J"
+      ],
+      "S3_R_6_3": [
+        "fewer than four E",
+        "E rate below same-source K0",
+        "T outside within-corner band: J"
+      ]
+    },
+    "opens701": null,
+    "qualifying": [],
+    "verdict": "UNPOWERED",
+    "weights": {},
+    "winner": null
+  },
+  "fi": {
+    "available_candidates": [
+      "S0_R_8_1",
+      "S0_R_6_1",
+      "S3_R_6_3"
+    ],
+    "comparisons": [
+      {
+        "E": 9,
+        "E_below_K0": {
+          "both": 0,
+          "losses": 9,
+          "n": 8192,
+          "neither": 8165,
+          "p": 0.06103906035423279,
+          "ties": 8165,
+          "wins": 18,
+          "zero_discordance": false
+        },
+        "K0_E": 18,
+        "T_inside": {
+          "J": false,
+          "M": true,
+          "R": true
+        },
+        "arm": "S0_R_8_1",
+        "bands": {
+          "J": [
+            30,
+            96
+          ],
+          "M": [
+            188,
+            355
+          ],
+          "R": [
+            222,
+            430
+          ]
+        },
+        "baseline": "S0_K0",
+        "corner_test": {
+          "both": 80,
+          "losses": 191,
+          "n": 8192,
+          "neither": 6549,
+          "p": 1.1865177393270824e-220,
+          "ties": 6629,
+          "wins": 1372,
+          "zero_discordance": false
+        },
+        "failed_conditions": [
+          "E rate below same-source K0",
+          "T outside within-corner band: J"
+        ],
+        "likelihood_ratio": {
+          "conservative_exact95": [
+            0.5366260325362324,
+            8.249715479204026
+          ],
+          "estimate": 2.0,
+          "method": "P(E|same-source K0)/P(E|arm); simultaneous 97.5% marginal exact intervals; at least95% coverage despite pairing."
+        },
+        "n": 8192,
+        "qualifies": false
+      },
+      {
+        "E": 12,
+        "E_below_K0": {
+          "both": 0,
+          "losses": 12,
+          "n": 8192,
+          "neither": 8162,
+          "p": 0.18079730402678257,
+          "ties": 8162,
+          "wins": 18,
+          "zero_discordance": false
+        },
+        "K0_E": 18,
+        "T_inside": {
+          "J": false,
+          "M": true,
+          "R": true
+        },
+        "arm": "S0_R_6_1",
+        "bands": {
+          "J": [
+            30,
+            100
+          ],
+          "M": [
+            189,
+            361
+          ],
+          "R": [
+            224,
+            441
+          ]
+        },
+        "baseline": "S0_K0",
+        "corner_test": {
+          "both": 88,
+          "losses": 183,
+          "n": 8192,
+          "neither": 6529,
+          "p": 1.5054969312044257e-230,
+          "ties": 6617,
+          "wins": 1392,
+          "zero_discordance": false
+        },
+        "failed_conditions": [
+          "E rate below same-source K0",
+          "T outside within-corner band: J"
+        ],
+        "likelihood_ratio": {
+          "conservative_exact95": [
+            0.44073191722043414,
+            5.364499187251333
+          ],
+          "estimate": 1.5,
+          "method": "P(E|same-source K0)/P(E|arm); simultaneous 97.5% marginal exact intervals; at least95% coverage despite pairing."
+        },
+        "n": 8192,
+        "qualifies": false
+      },
+      {
+        "E": 16,
+        "E_below_K0": {
+          "both": 0,
+          "losses": 16,
+          "n": 8192,
+          "neither": 8158,
+          "p": 0.4320831202203408,
+          "ties": 8158,
+          "wins": 18,
+          "zero_discordance": false
+        },
+        "K0_E": 18,
+        "T_inside": {
+          "J": true,
+          "M": true,
+          "R": true
+        },
+        "arm": "S0_R_8_0",
+        "bands": {
+          "J": [
+            30,
+            118
+          ],
+          "M": [
+            202,
+            412
+          ],
+          "R": [
+            239,
+            514
+          ]
+        },
+        "baseline": "S0_K0",
+        "corner_test": {
+          "both": 33,
+          "losses": 238,
+          "n": 8192,
+          "neither": 7515,
+          "p": 1.824744351402127e-11,
+          "ties": 7548,
+          "wins": 406,
+          "zero_discordance": false
+        },
+        "failed_conditions": [
+          "E rate below same-source K0"
+        ],
+        "likelihood_ratio": {
+          "conservative_exact95": [
+            0.35810337515096713,
+            3.5774446684433547
+          ],
+          "estimate": 1.125,
+          "method": "P(E|same-source K0)/P(E|arm); simultaneous 97.5% marginal exact intervals; at least95% coverage despite pairing."
+        },
+        "n": 8192,
+        "qualifies": false
+      },
+      {
+        "E": 0,
+        "E_below_K0": {
+          "both": 0,
+          "losses": 0,
+          "n": 2048,
+          "neither": 2043,
+          "p": 0.03125,
+          "ties": 2043,
+          "wins": 5,
+          "zero_discordance": false
+        },
+        "K0_E": 5,
+        "T_inside": {
+          "J": false,
+          "M": true,
+          "R": true
+        },
+        "arm": "S0_R_6_3",
+        "bands": {
+          "J": [
+            30,
+            85
+          ],
+          "M": [
+            175,
+            316
+          ],
+          "R": [
+            208,
+            386
+          ]
+        },
+        "baseline": "S0_K0",
+        "corner_test": {
+          "both": 16,
+          "losses": 54,
+          "n": 2048,
+          "neither": 1634,
+          "p": 4.5442089534158225e-53,
+          "ties": 1650,
+          "wins": 344,
+          "zero_discordance": false
+        },
+        "failed_conditions": [
+          "fewer than four E",
+          "E rate below same-source K0",
+          "T outside within-corner band: J"
+        ],
+        "likelihood_ratio": {
+          "conservative_exact95": [
+            0.3094302198209849,
+            "INF"
+          ],
+          "estimate": "INF",
+          "method": "P(E|same-source K0)/P(E|arm); simultaneous 97.5% marginal exact intervals; at least95% coverage despite pairing."
+        },
+        "n": 2048,
+        "qualifies": false
+      },
+      {
+        "E": 3,
+        "E_below_K0": {
+          "both": 0,
+          "losses": 3,
+          "n": 8192,
+          "neither": 8165,
+          "p": 2.4616718292236328e-05,
+          "ties": 8165,
+          "wins": 24,
+          "zero_discordance": false
+        },
+        "K0_E": 24,
+        "T_inside": {
+          "J": false,
+          "M": true,
+          "R": true
+        },
+        "arm": "S3_R_6_3",
+        "bands": {
+          "J": [
+            31,
+            81
+          ],
+          "M": [
+            173,
+            334
+          ],
+          "R": [
+            210,
+            393
+          ]
+        },
+        "baseline": "S3_K0",
+        "corner_test": {
+          "both": 98,
+          "losses": 271,
+          "n": 8192,
+          "neither": 5959,
+          "p": 3.9947013186957355e-292,
+          "ties": 6057,
+          "wins": 1864,
+          "zero_discordance": false
+        },
+        "failed_conditions": [
+          "fewer than four E",
+          "E rate below same-source K0",
+          "T outside within-corner band: J"
+        ],
+        "likelihood_ratio": {
+          "conservative_exact95": [
+            1.477923362171255,
+            79.06580580710475
+          ],
+          "estimate": 8.0,
+          "method": "P(E|same-source K0)/P(E|arm); simultaneous 97.5% marginal exact intervals; at least95% coverage despite pairing."
+        },
+        "n": 8192,
+        "qualifies": false
+      },
+      {
+        "E": 0,
+        "E_below_K0": {
+          "both": 0,
+          "losses": 0,
+          "n": 2048,
+          "neither": 2040,
+          "p": 0.00390625,
+          "ties": 2040,
+          "wins": 8,
+          "zero_discordance": false
+        },
+        "K0_E": 8,
+        "T_inside": {
+          "J": false,
+          "M": true,
+          "R": true
+        },
+        "arm": "S3x_R_6_3",
+        "bands": {
+          "J": [
+            33,
+            88
+          ],
+          "M": [
+            165,
+            308
+          ],
+          "R": [
+            202,
+            375
+          ]
+        },
+        "baseline": "S3x_K0",
+        "corner_test": {
+          "both": 15,
+          "losses": 54,
+          "n": 2048,
+          "neither": 1661,
+          "p": 6.109035738711179e-47,
+          "ties": 1676,
+          "wins": 318,
+          "zero_discordance": false
+        },
+        "failed_conditions": [
+          "fewer than four E",
+          "E rate below same-source K0",
+          "T outside within-corner band: J"
+        ],
+        "likelihood_ratio": {
+          "conservative_exact95": [
+            0.6922039007962592,
+            "INF"
+          ],
+          "estimate": "INF",
+          "method": "P(E|same-source K0)/P(E|arm); simultaneous 97.5% marginal exact intervals; at least95% coverage despite pairing."
+        },
+        "n": 2048,
+        "qualifies": false
+      }
+    ],
+    "confirmations": [],
+    "confirmed": [],
+    "failed_conditions": {
+      "S0_R_6_1": [
+        "E rate below same-source K0",
+        "T outside within-corner band: J"
+      ],
+      "S0_R_8_1": [
+        "E rate below same-source K0",
+        "T outside within-corner band: J"
+      ],
+      "S3_R_6_3": [
+        "fewer than four E",
+        "E rate below same-source K0",
+        "T outside within-corner band: J"
+      ]
+    },
+    "opens701": null,
+    "qualifying": [],
+    "verdict": "UNPOWERED",
+    "weights": {},
+    "winner": null
+  }
+}

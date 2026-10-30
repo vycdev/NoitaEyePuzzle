@@ -1,0 +1,6 @@
+'use strict';
+const V=__dirname+'/reused611/vendor',P=require(V+'/scripts/fingerprint_catalogue_20261029.cjs'),B=require(V+'/scripts/repetition_structure_20261029.cjs'),OPEN=require(V+'/scripts/idea_marathon_5_20261028.cjs').OPEN;
+function plan(b){let out=[],dropped=[];for(let body=0;body<9;body++){let end=0;const events=(b.baseline_events||[]).map((e,index)=>({...e,index})).filter(e=>e.body===body).sort((a,b)=>a.at-b.at||a.index-b.index);for(const e of events){const at=Math.max(e.at,end),length=e.tokens.length+3;if(at+length>b.pt[body].length){dropped.push(e.index);continue;}out.push({...e,original_at:e.at,at,length});end=at+length;}}return {events:out,dropped};}
+function filler(b,t){const pt=P.source(t,0).pt;for(const e of b.edits||[])for(const i of e.members)pt[i].splice(e.at,e.L,...e.tokens);for(let i=0;i<9;i++)pt[i].splice(0,OPEN[i]+1,...b.pt[i].slice(0,OPEN[i]+1));return pt;}
+function repair(b,t,law){const z=plan(b),pt=filler(b,t),book=B.load()[t%9];for(const e of z.events){const length=law==='S3'?e.length:e.tokens.length,tokens=Array.from(book.text.slice(e.source,e.source+length),c=>book.alphabet.indexOf(c));if(tokens.length!==length)throw Error('donor continuation overflow');pt[e.body].splice(e.at,length,...tokens);}return {...b,pt};}
+module.exports={plan,filler,repair};
