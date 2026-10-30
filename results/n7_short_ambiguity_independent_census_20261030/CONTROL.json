@@ -1,0 +1,84 @@
+{
+  "status": "FAILED_CONTROL",
+  "start_utc": "2026-10-30T06:27:17Z",
+  "checkpoint_utc": "2026-10-30T06:29:25.605839+00:00",
+  "first_failure": {
+    "fixture": "empty",
+    "ciphertext": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        4,
+        3,
+        2,
+        1,
+        0,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    ],
+    "expected": "empty fibre",
+    "observed_classes": 391,
+    "observed_legal_keys": 558,
+    "legal_keys_visited": 56400,
+    "error": "AssertionError: empty fixture is not empty",
+    "meaning": "The test fixture was incorrectly assumed empty; not a mismatch between the two enumerators."
+  },
+  "subsequent_diagnostic": {
+    "fixtures": [
+      {
+        "fixture": "used",
+        "classes": 185,
+        "legal_keys_visited": 56400,
+        "consistent_keys": 4238,
+        "coefficient_cells": 1126,
+        "witnesses_reencrypted": 185,
+        "exact_match": true
+      },
+      {
+        "fixture": "unused",
+        "classes": 5,
+        "legal_keys_visited": 56400,
+        "consistent_keys": 21060,
+        "coefficient_cells": 50,
+        "witnesses_reencrypted": 5,
+        "exact_match": true
+      },
+      {
+        "fixture": "empty",
+        "classes": 0,
+        "legal_keys_visited": 56400,
+        "consistent_keys": 0,
+        "coefficient_cells": 0,
+        "witnesses_reencrypted": 0,
+        "exact_match": true
+      }
+    ],
+    "elapsed_seconds": 19.322431208915077
+  },
+  "stop": "Saved-input pilot and census prohibited after failed control; diagnostic rerun does not reset verdict.",
+  "not_done": [
+    "complete N7 enumerator",
+    "Fraction TC prior and source reduction",
+    "grading and materiality route",
+    "historical schema adapter and mutation controls",
+    "pilot",
+    "full census",
+    "truth regeneration",
+    "historical comparison",
+    "empty rebuild"
+  ]
+}
