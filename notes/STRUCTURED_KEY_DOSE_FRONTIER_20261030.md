@@ -2,7 +2,7 @@
 
 **PILOT_STOP. No readable unknown text appeared or was sought.** Mandatory pilot power failed: K0_joint. Main is forbidden.
 
-Synthetic data only. Start 2026-10-30T01:27:33Z; four-hour limit, charging UTC elapsed as awake on the nonsleeping Mac. One serial computational worker, one numerical thread, below-normal priority. The owner recovery gate remains unchanged and untested. No Eye arrays, fitting, private fixture or historical answer access. Only the specified published fingerprint scalars are comparison targets.
+Synthetic data only. Start 2026-10-30T01:27:33Z; four-hour limit, charging UTC elapsed as awake on the nonsleeping Mac. One serial computational worker and one numerical thread; the closeout process reports nice10. A further priority increment was denied by the sandbox. The owner recovery gate remains unchanged and untested. No Eye arrays, fitting, private fixture or historical answer access. Only the specified published fingerprint scalars are comparison targets.
 
 The encoder, source factory, scorer, exporter structure, independent physical replay, triangle audit, independent detector and own isomorph-block-preserving null are inherited from step 406. Exact copies and historical dependency pins are checked before each scientific stage. New key/experiment seeds are 419000000+. Corpora are read only from the main checkout. The historical sampler is rejection-sampled random TC8, not a uniform distribution on all legal keys.
 
@@ -83,27 +83,16 @@ Stage0 controls: {"artificial_groups": 2, "branches": {"FAILED_CONTROL": "PASS",
   },
   "K0_E8": 0.32392825896762906,
   "K0_joint": 1,
+  "required_K0_joint": "at least2/8",
   "injected397": {
     "n": 8,
     "E8": 0.0,
     "S2": 66.0,
     "support": 32,
     "physical": true,
-    "scope": "Correlated affine relabellings of the committed three-body witness; instrument response only, no natural-nine-body power credit.",
-    "pins": [
-      {
-        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/structured_key_dose_frontier_20261030/generated/injected397_packets.jsonl",
-        "bytes": 77914,
-        "sha256": "a35c0eed5ae89a9c11bd9346e722001cf54dc6eddddddb36013e2682039ec549"
-      },
-      {
-        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/structured_key_dose_frontier_20261030/generated/injected397_scores.jsonl",
-        "bytes": 400,
-        "sha256": "a7eb4142a8282a63329808a455acb6bee9093eb6bda750a11bee02459bd53bdf"
-      }
-    ]
+    "scope": "Correlated affine relabellings of the committed three-body witness; instrument response only, no natural-nine-body power credit."
   },
-  "endpoints": {
+  "endpoint_paired95": {
     "OR": {
       "E8": {
         "estimate": -0.13199852150303776,
@@ -151,284 +140,41 @@ Stage0 controls: {"artificial_groups": 2, "branches": {"FAILED_CONTROL": "PASS",
   "selected": [],
   "eligible_ignoring_power": [],
   "power_pass": false,
-  "screen": {
-    "OR0": {
-      "pass_": false,
-      "checks": {
-        "E8": true,
-        "S2": false,
-        "triangle": true,
-        "below_own_null": true
-      },
-      "arm_minus_null_E8": {
-        "estimate": -0.12980289883115181,
-        "bootstrap95": [
-          -0.1817102887588339,
-          -0.04518510536437173
-        ]
-      }
-    },
-    "OR1": {
-      "pass_": false,
-      "checks": {
-        "E8": true,
-        "S2": false,
-        "triangle": true,
-        "below_own_null": true
-      },
-      "arm_minus_null_E8": {
-        "estimate": -0.15431803800057955,
-        "bootstrap95": [
-          -0.17614388508176776,
-          -0.020291501655521654
-        ]
-      }
-    },
-    "OR2": {
-      "pass_": false,
-      "checks": {
-        "E8": true,
-        "S2": false,
-        "triangle": true,
-        "below_own_null": false
-      },
-      "arm_minus_null_E8": {
-        "estimate": -0.07944106808523282,
-        "bootstrap95": [
-          -0.1163219888183249,
-          0.07721043831754251
-        ]
-      }
-    },
-    "OR3": {
-      "pass_": false,
-      "checks": {
-        "E8": false,
-        "S2": false,
-        "triangle": true,
-        "below_own_null": false
-      },
-      "arm_minus_null_E8": {
-        "estimate": -0.00286109208613905,
-        "bootstrap95": [
-          -0.14246387415401496,
-          0.1673519377132359
-        ]
-      }
-    },
-    "OR4": {
-      "pass_": false,
-      "checks": {
-        "E8": false,
-        "S2": true,
-        "triangle": true,
-        "below_own_null": false
-      },
-      "arm_minus_null_E8": {
-        "estimate": 0.08464285714285719,
-        "bootstrap95": [
-          0.01814341319058299,
-          0.19642857142857145
-        ]
-      }
-    },
-    "AP0": {
-      "pass_": false,
-      "checks": {
-        "E8": true,
-        "S2": false,
-        "triangle": true,
-        "below_own_null": false
-      },
-      "arm_minus_null_E8": {
-        "estimate": -0.10463227452507218,
-        "bootstrap95": [
-          -0.15606820899627757,
-          0.031771759811190264
-        ]
-      }
-    },
-    "AP1": {
-      "pass_": false,
-      "checks": {
-        "E8": true,
-        "S2": false,
-        "triangle": true,
-        "below_own_null": false
-      },
-      "arm_minus_null_E8": {
-        "estimate": -0.1345942283041206,
-        "bootstrap95": [
-          -0.19660397259648785,
-          0.052670087606767335
-        ]
-      }
-    },
-    "AP2": {
-      "pass_": false,
-      "checks": {
-        "E8": true,
-        "S2": false,
-        "triangle": true,
-        "below_own_null": false
-      },
-      "arm_minus_null_E8": {
-        "estimate": -0.029494297719087625,
-        "bootstrap95": [
-          -0.21006016042780745,
-          0.12055532174344699
-        ]
-      }
-    },
-    "AP3": {
-      "pass_": false,
-      "checks": {
-        "E8": false,
-        "S2": false,
-        "triangle": false,
-        "below_own_null": false
-      },
-      "arm_minus_null_E8": {
-        "estimate": 0.13876936316695357,
-        "bootstrap95": [
-          -0.1176582736688756,
-          0.19642857142857145
-        ]
-      }
-    },
-    "AP4": {
-      "pass_": false,
-      "checks": {
-        "E8": false,
-        "S2": true,
-        "triangle": false,
-        "below_own_null": false
-      },
-      "arm_minus_null_E8": {
-        "estimate": 0.0022330170984502518,
-        "bootstrap95": [
-          -0.1170510997645623,
-          0.2515873015873016
-        ]
-      }
-    },
-    "R8": {
-      "pass_": false,
-      "checks": {
-        "E8": false,
-        "S2": true,
-        "triangle": false,
-        "below_own_null": false
-      },
-      "arm_minus_null_E8": {
-        "estimate": 0.0889518879165126,
-        "bootstrap95": [
-          -0.05087944590104841,
-          0.2525258323765786
-        ]
-      }
-    }
-  },
   "reason": "Frozen E8\u2264.30,S2\u2264150,triangle hits\u22653/8 and upper paired95 arm-minus-null E8<0. At most3, sorted by frozen normalized distance. Mandatory power failure forbids main."
 }
 ```
 
-## Interpolation
+## Placement
 
 ```json
 {
-  "OR": {
-    "method": "Piecewise-linear interpolation through pilot arm medians; no extrapolation. Final scaffold transition is discrete.",
-    "levels": [
-      "OR0",
-      "OR1",
-      "OR2",
-      "OR3",
-      "OR4",
-      "R8",
-      "K0"
-    ],
-    "doses": [
-      0,
-      0.125,
-      0.25,
-      0.5,
-      0.75,
-      0.875,
-      1
-    ],
-    "measured": {
-      "E8": [
-        0.1919297374645913,
-        0.21634730130587473,
-        0.256971975393028,
-        0.31338028169014087,
-        0.3846428571428572,
-        0.3871975019516003,
-        0.32392825896762906
-      ],
-      "S2": [
-        533.0,
-        414.0,
-        255.5,
-        175.5,
-        119.5,
-        72.0,
-        79.0
-      ]
+  "basis": "Descriptive pilot only; mandatory power failed, no main population verdict.",
+  "closest_arm": "K0",
+  "closest_E8": 0.32392825896762906,
+  "closest_S2": 79.0,
+  "closest_late_arm": "OR1",
+  "closest_late_E8": 0.21634730130587473,
+  "closest_late_S2": 414.0,
+  "distance_rule": "abs(S2-66)/66+abs(E8-.227)/.227 (same frozen pilot selection distance)",
+  "search": {
+    "en": {
+      "key_bits": 3078.219099986188,
+      "remaining_factorized_bits": 2664.319799315779,
+      "physical_lower_bound_bits": 2586.433259879507,
+      "exhaustive_within_2pow40": false
     },
-    "S2_crossings80": [
-      0.8539473684210527
-    ],
-    "monotone_E8_increasing": false,
-    "monotone_S2_decreasing": false
+    "fi": {
+      "key_bits": 3323.9184031642744,
+      "remaining_factorized_bits": 2910.0191024938654,
+      "physical_lower_bound_bits": 2832.1325630575934,
+      "exhaustive_within_2pow40": false
+    }
   },
-  "AP": {
-    "method": "Piecewise-linear interpolation through pilot arm medians; no extrapolation. Final scaffold transition is discrete.",
-    "levels": [
-      "AP0",
-      "AP1",
-      "AP2",
-      "AP3",
-      "AP4",
-      "R8",
-      "K0"
-    ],
-    "doses": [
-      0,
-      0.125,
-      0.25,
-      0.5,
-      0.75,
-      0.875,
-      1
-    ],
-    "measured": {
-      "E8": [
-        0.19377067387787622,
-        0.21176234979973296,
-        0.24448529411764708,
-        0.31734079173838214,
-        0.3821295433364399,
-        0.3871975019516003,
-        0.32392825896762906
-      ],
-      "S2": [
-        505.5,
-        433.5,
-        238.5,
-        173.5,
-        123.5,
-        72.0,
-        79.0
-      ]
-    },
-    "S2_crossings80": [
-      0.8555825242718447
-    ],
-    "monotone_E8_increasing": false,
-    "monotone_S2_decreasing": false
-  }
+  "cheapest_structured_after_affine_deck_supplied_bits": {
+    "en": 43.24855338293669,
+    "fi": 48.00344088510016
+  },
+  "cost_caveat": "These are exact factorized family cardinalities and rigorous physical-count bounds, not algorithmic time lower bounds. No \u22642^40 shortcut or cheap-check implementation is proved. The generator PRNG is a simulation device, not a claimed exhaustive keyspace or cryptographic entropy source. No unknown-key search was run."
 }
 ```
 
@@ -436,8 +182,73 @@ Main: NOT RUN. Mandatory pilot power failed: K0_joint. Main is forbidden.
 
 The frozen main corner requires median E8≤.227 and .227 inside empirical nearest-rank central95, median S2 in[55,80], median triangle distinct-label support≥25 with zero conflicts, and joint six-floor pass≥10/32. Full escape also requires published b and all four 155 marginals inside central95. Partial requires all corner conditions except b or a marginal. Main confidence intervals use 2,000 language-stratified whole-group bootstrap resamples; pilot endpoint and arm-minus-null comparisons use the same paired whole-group design. The six floors are18/13/4/69/119/25; UNKNOWN closure searches cannot pass. Nulls preserve inherited block kernels, per-body histograms, openings/forks and no doubles, but have no mixing certificate.
 
+## What the pilot can establish
+
+The mandatory power failure is K0 joint floors1/8<2/8; its triangle floor passes2/8, but only one of those groups passes every floor. The K0 E8 window and injected witness pass, and both endpoint E8/S2 intervals exclude zero. Even ignoring the binding power stop, no dose satisfies all advancement conditions. No main cohort was exported, generated or scored. The verdict remains PILOT_STOP; these descriptive curves are not a powered FRONTIER_MISSES result or a K0-family exclusion.
+
+Across the ring-only portion (dose0 through.875), E8 rises and S2 falls monotonically on both paths. The final switch to the full K0 scaffold reverses both trends, so neither complete curve is globally monotone. Piecewise-linear S2=80 crossings occur at dose.853947 (OR) and.855583 (AP), where interpolated E8 is about.387. The pre-draw prediction was no crossing80. Interpolation is descriptive through the measured medians, with no extrapolation or population guarantee. The final scaffold switch is discrete and does not measure a smooth homotopy of arbitrary K0 keys.
+
+The two paths are distinct OR10/AP10 starting laws under the same letter-contamination intervention, rather than independent perturbation mechanisms. Both retain the ring scaffold at intermediate levels and explicitly release it at the full K0 endpoint; the R8 bridge prevents confusing that scaffold change with the action dose. The randomized letter list is public3..(2+m); no letter-frequency fitting, per-tick action change or output-conditioned selection was used.
+
+## Fingerprint details
+
+|Arm|Five lag-bin medians1–4/5–8/9–16/17–32/33–64|b / bc medians|Four155 marginal medians|Published b + four marginals inside central95|
+|---|---|---|---|---|
+|K0|13/14.5/25/21.5/22.5|304.95 / 245.178|0.176559 / 0.270757 / -0.0444451 / 3.7665|yes/yes/no/no/no|
+|K0_NULL|0.5/4/11/12.5/17.5|304.95 / 228.914|0.0172414 / 0.398073 / 0.0214985 / 0.0864198|yes/yes/yes/yes/yes|
+|OR0|34/70/180.5/247/257.5|162.258 / 185.237|0.058961 / 0.471368 / 0.00742752 / 0.638711|no/yes/yes/yes/yes|
+|OR0_NULL|12.5/22.5/56.5/14/20|162.258 / 163.738|0.109034 / 0.196123 / -0.0635181 / 5.89768|no/yes/no/no/yes|
+|OR1|28.5/67.5/154/179/138|131.37 / 130.938|0.0656068 / 0.432622 / 0.000466653 / 0.7832|yes/yes/no/yes/yes|
+|OR1_NULL|12/24/50/13/24|131.37 / 130.939|0.103544 / 0.178231 / -0.0727806 / 6.28846|yes/yes/no/yes/yes|
+|OR2|20.5/46.5/90.5/96/81|107.872 / 106.759|0.0866105 / 0.346118 / -0.0182428 / 1.38529|yes/yes/yes/yes/yes|
+|OR2_NULL|8/11/33/17.5/18.5|107.872 / 112.388|0.105051 / 0.221248 / -0.0368882 / 2.69883|yes/yes/no/yes/yes|
+|OR3|21.5/29.5/57/63.5/37|91.8596 / 93.3758|0.133803 / 0.348043 / -0.0284269 / 2.14317|yes/yes/no/no/no|
+|OR3_NULL|8/6/15/18/19.5|91.8596 / 98.303|0.0980615 / 0.35474 / -0.015516 / 1.85594|yes/yes/yes/yes/yes|
+|OR4|19/21/43.5/31.5/25.5|98.7763 / 89.6069|0.142118 / 0.274485 / -0.042963 / 2.51708|yes/yes/no/no/no|
+|OR4_NULL|1.5/3/15/9.5/16.5|98.7763 / 92.2085|0.093554 / 0.333841 / -0.00678973 / 2.05882|yes/yes/yes/yes/yes|
+|AP0|25/70.5/187.5/222.5/216|148.709 / 163.039|0.0517469 / 0.440157 / 0.00150775 / 0.658998|yes/yes/yes/yes/yes|
+|AP0_NULL|7/24/54/19.5/19.5|148.709 / 155.242|0.053867 / 0.214362 / -0.0361868 / 1.90008|yes/yes/no/yes/yes|
+|AP1|23/64.5/165.5/180/120|134.686 / 133.153|0.0581842 / 0.412328 / -0.00628886 / 0.753529|yes/yes/no/yes/yes|
+|AP1_NULL|8/24.5/51/13/20|134.686 / 129.81|0.0638578 / 0.139299 / -0.0525013 / 2.91191|yes/yes/no/yes/yes|
+|AP2|16/43.5/97.5/84/48|102.187 / 105.742|0.0834744 / 0.367763 / -0.0168411 / 1.24679|yes/yes/no/no/no|
+|AP2_NULL|1/11.5/20.5/14/17|102.187 / 116.418|0.0359848 / 0.24902 / -0.0175615 / 1.03502|yes/yes/yes/yes/yes|
+|AP3|14/27/64/53/33|100.008 / 95.9913|0.102764 / 0.310198 / -0.0337371 / 1.66838|yes/yes/no/no/no|
+|AP3_NULL|1.5/8.5/21/12.5/15.5|100.008 / 87.815|0.0532822 / 0.373775 / 0.00026861 / 1.02626|yes/yes/yes/yes/yes|
+|AP4|17/19/58/31.5/21.5|96.6918 / 94.7858|0.110672 / 0.268232 / -0.0491921 / 2.77866|yes/yes/no/no/no|
+|AP4_NULL|1.5/1/12.5/6/14|96.6918 / 91.2123|0.0365854 / 0.24375 / -0.0228495 / 3.13158|yes/yes/yes/yes/yes|
+|R8|10.5/13.5/24.5/19.5/17.5|80.6792 / 82.7632|0.147025 / 0.283766 / -0.0525945 / 3.23999|no/no/no/no/no|
+|R8_NULL|1/0/5/7.5/16|80.6792 / 82.0282|0.0763158 / 0.427193 / -0.00310164 / 0.794444|no/yes/yes/yes/yes|
+
+|Saved406 arm|Read-bank agreement fraction by five lag windows|Shared-run≥2 returns withinS2|
+|---|---|---:|
+|K0|0.437/0.186/0.123/0.053/0.020|450|
+|OR10|0.851/0.808/0.779/0.719/0.524|2994|
+|AP10|0.891/0.848/0.790/0.668/0.484|2858|
+
+Shared-run≥2 means at least two consecutive equal planted tokens after the first divergence. Such returns account for2,544/3,308 of OR excess and2,408/3,154 of AP excess; residual excess764/746 includes isolated equal-token returns and unequal-text background. This is an observed-token partition, not an assertion of unrecorded source provenance. At lags17–32 the mean read-bank agreement is.719/.668 underOR/AP versus.053 underK0.
+
+Marginal order: F_early, F_late, log-rate slope, R_early/R_flat. Bin medians need not add to median S2. PILOT.json records all empirical central95 ranges, floor hits, conflicts and pooled lag counts; PILOT_CASES.csv records each group. PILOT_BOOTSTRAP.json records2,000 language-stratified whole-group bootstrap intervals and every arm-minus-own-null contrast. Original and null groups are paired, not independent body samples. All192 scored packets pass the independent return, triangle and detector checks; all96 original keys re-encrypt and decode exactly; all96 own nulls pass inherited-block, histogram, opening and no-double invariants.
+
+## Exact key counts and placement
+
+Let N=sum over even d≤8 of c(83,83−d), F=sum over even d≤8 of c(82,82−d), where c is the unsigned Stirling number of the first kind. Let L_out=N−A(N−F)/82 and L_in=(83−A)(N−F)/82. A permutation is legal for a letter when the inverse action sends its last output outside the read bank. For a fixed target outside/inside that bank, these are exactly the two counts of even permutations with transposition distance≤8. Cancelling pairs realize every such permutation with exactly eight swaps.
+
+The structured and mixed spaces are exactly6806·37·3^(A−3−m)·(L_out−149)^m, with m fixed by the dose; the fixed first three actions identify the aperture. The149 exclusions are identity plus four nonidentity AP/OR permutations per37 apertures. The ring-random space is6806·L_out^A. For full K0 the exact factorized count is (83!)²·A!·sum_h C(A,h)C(83−A,A−h)L_in^h L_out^(A−h). All exact integers, not only rounded bits, are in DESIGN.json and PLACEMENT.json. The full count follows by selecting the preimage reader set, bijecting it to the named readers and complement, then counting ordered read banks and initial face permutations. Finite exhaustive controls check the single-action and full-Q formulas.
+
+The full K0 count includes common-Q factorization multiplicity; arbitrary slot naming contributes an exact83! free gauge. Removing that gauge leaves2664.320 EN /2910.019 FI factorized bits. A physical action bank has at most N common-Q factorizations, giving at least2586.433 /2832.133 physical bits after slot gauge. Even the cheapest structured endpoint, with its affine face deck supplied for free, retains43.249 /48.003 action bits. Exhaustive enumeration exceeds2^40. No algorithmic lower bound or accelerated search claim follows from a key count, and no cheap-check recovery algorithm or actual-input run is authorized by this study.
+
+## Controls, scope and reproducibility
+
+Stage0 required406 replay:64 packet records and64 score records are byte identical for K0/OR10/AP10/SA10, with exact aggregate cells. Two artificial nine-body groups pass the complete serialized exporter→validator→finalizer→report path. Every named scientific verdict branch is exercised using artificial aggregate fixtures; seven corrupted inputs are rejected. These controls earn no recovery-gate credit. The final deterministic reconstruction matches all4 rehearsal and192 pilot packet/score records byte for byte, and checks2,054+98,592 physical characters. The injected397 response is a correlated three-body physical witness, not a nine-body natural-source power sample.
+
+Closeout corrected one receipt-name collision: the inherited wrapper initially saved the rehearsal aggregate as REHEARSAL.json, then rehearsal metadata reused that name. Its prepilot report had already passed and packet/score streams stayed sealed. REHEARSAL_FINALIZED.json restores the aggregate from those same scores; the initial closeout metadata comparison and corrected full replay are retained in CLOSEOUT_CORRECTIONS.json. No scientific setting, output or verdict changed.
+
+The frozen legacy scorer carries additional historical scalar/flag columns; no such column is used for a task prediction, gate, dose choice, distance or conclusion. No Eye arrays or file hashes were accessed. Public prose is supplied synthetic input, and no unknown readable text was decrypted. Exact key counts concern the ideal factorized family; a32-bit generator is a simulation mechanism, not an exhaustive coverage or entropy claim.
+
+CLOCK.jsonl records each stage, packet scoring and checkpoint. Stage0 finished328.686 charged seconds after the start; Stage1 ended651.495 seconds after the start. Stage2 finished668.259 seconds after the start. Stage3 has a rule-based NOT_RUN receipt; there is no missing implementation or unavailable-input blocker. Stage4 and closeout stayed inside the same four-hour cap. All stage checkpoints were committed and pushed, rebasing only when another lane pushed first. No shared ledger or map build was edited/run.
+
 All new writes are task-owned or the single pending handoff; shared ledgers, historical sources and receipts are unchanged. No external post, contact, game, login, installation, settings change, power/event-log access or other-process intervention. The initial filename-only discovery was broader than the exact-path rule; no discovered forbidden task content or raw/private data was read.
 
 [Compact receipts and regeneration](../results/structured_key_dose_frontier_20261030/REPRODUCE.md).
 
-NEXT: Test a smaller non-anchor action-contamination dose on fresh synthetic groups, keeping the ring scaffold and measuring equal-token read-bank agreement.
+NEXT: Calibrate K0’s joint six-floor pass rate on64 fresh language-balanced synthetic groups with the unchanged406 source, encoder and counters.

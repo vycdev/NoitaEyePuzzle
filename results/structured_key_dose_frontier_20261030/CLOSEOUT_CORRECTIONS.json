@@ -1,0 +1,14 @@
+{
+  "scientific_changes": false,
+  "explanation": "The inherited stage wrapper wrote the rehearsal aggregate to REHEARSAL.json, then the rehearsal metadata reused that name. The full serialized report path had passed before the metadata write. Closeout restored the aggregate from unchanged sealed score records under REHEARSAL_FINALIZED.json. The first closeout replay compared an aggregate to metadata and stopped after matching stream hashes; the comparison path is corrected. No draw, key, threshold, score, decision or original bytes changed.",
+  "failed_replay_log": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/structured_key_dose_frontier_20261030/generated/closeout_replay.log",
+    "bytes": 650,
+    "sha256": "296e0c398789f02e3a3d2397e45219ea57362d87a7ed0be481b20e005f9c927f"
+  },
+  "priority_disclosure": "A further priority increment was denied by the sandbox. Readback for the own closeout diagnostic process is nice10; past worker values were not queried. No elevated retry or other-process intervention.",
+  "unused_adapters_removed": [
+    "run419.py",
+    "setup419.py"
+  ]
+}
