@@ -1,0 +1,427 @@
+{
+  "B2_model": "Exact variable elimination under the order5 Markov window surrogate of436; literal plant windows are sampled from heldout books and are not exactly Markov. Original edits/forks/geometry/rejection retained.",
+  "DP_unit_tests": {
+    "DP_exhaustive_lengths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "distinct_outputs": 1458,
+    "max_abs_error": 5.551115123125783e-17,
+    "status": "PASS",
+    "toy_source_normalizer": 1.000000000000008
+  },
+  "attribution": "Exact telescoping posterior attribution: first remove coupled A source; then add six origin groups in declared order, summing six namings after each group. Origin labels come only from deterministic replay of sealed historical plants. Context includes earlier tokens of any origin. Group values are order-dependent, not causal fractions; coupled A source is explicitly separate. No origin labels enter B2.",
+  "checkpoint": {
+    "awake_seconds": 304.64855974994134,
+    "remaining_seconds": 14095.351440250059,
+    "stage": "DIAGNOSIS_checkpoint",
+    "utc": "2026-10-30T02:55:14.648963+00:00"
+  },
+  "rows": [
+    {
+      "A_truth_log2_posterior": -2.7372166912174407,
+      "B2_gain_bits": 0.22308118330022353,
+      "B2_seconds": 2.8978806670056656,
+      "B2_truth_log2_posterior": -2.514135507917217,
+      "B_drop_bits": -12.572602277911187,
+      "B_truth_log2_posterior": -15.309818969128628,
+      "classes": 648,
+      "naming": {
+        "fixed_planted_name_truth_log2_posterior": -1.3844071443404573,
+        "marginal_minus_fixed_posterior_bits": -13.92541182478817,
+        "named": [
+          {
+            "perm": [
+              0,
+              1,
+              2
+            ],
+            "planted_naming": false,
+            "truth_log2_likelihood": -733.2843022062594,
+            "truth_log2_posterior": -36.889150468976254,
+            "truth_origin_log2": {
+              "BE": -18.71829122097183,
+              "background": -512.2221415211462,
+              "edit": -94.92787527421869,
+              "fork": -73.26028083845027,
+              "motif": -14.817915061577954,
+              "opening": -19.33779828989439
+            }
+          },
+          {
+            "perm": [
+              0,
+              2,
+              1
+            ],
+            "planted_naming": false,
+            "truth_log2_likelihood": -1421.6310080029132,
+            "truth_log2_posterior": -743.1297492690754,
+            "truth_origin_log2": {
+              "BE": -31.0274218745344,
+              "background": -1100.1977893817452,
+              "edit": -154.98805200674647,
+              "fork": -41.8517807201173,
+              "motif": -27.39731782000141,
+              "opening": -66.16864619976802
+            }
+          },
+          {
+            "perm": [
+              1,
+              0,
+              2
+            ],
+            "planted_naming": true,
+            "truth_log2_likelihood": -693.8011726491516,
+            "truth_log2_posterior": -1.3844071443404573,
+            "truth_origin_log2": {
+              "BE": -18.076230881158413,
+              "background": -452.44963547291104,
+              "edit": -109.61038882030198,
+              "fork": -73.91268700214015,
+              "motif": -20.91521021284566,
+              "opening": -18.837020259794286
+            }
+          },
+          {
+            "perm": [
+              1,
+              2,
+              0
+            ],
+            "planted_naming": false,
+            "truth_log2_likelihood": -1425.8454784528712,
+            "truth_log2_posterior": -740.1483040803009,
+            "truth_origin_log2": {
+              "BE": -31.934397843974956,
+              "background": -1106.9638695090184,
+              "edit": -159.70930259413382,
+              "fork": -35.60018869271909,
+              "motif": -25.990882403074224,
+              "opening": -65.64683740995079
+            }
+          },
+          {
+            "perm": [
+              2,
+              0,
+              1
+            ],
+            "planted_naming": false,
+            "truth_log2_likelihood": -1597.2071651588826,
+            "truth_log2_posterior": -885.915645701798,
+            "truth_origin_log2": {
+              "BE": -10.291792735105657,
+              "background": -1273.8796437571493,
+              "edit": -96.9221325920167,
+              "fork": -152.47433501919195,
+              "motif": -30.111242309888414,
+              "opening": -33.528018745530474
+            }
+          },
+          {
+            "perm": [
+              2,
+              1,
+              0
+            ],
+            "planted_naming": false,
+            "truth_log2_likelihood": -1605.2407816811294,
+            "truth_log2_posterior": -897.984978353343,
+            "truth_origin_log2": {
+              "BE": -11.093315513653753,
+              "background": -1262.800386550844,
+              "edit": -110.4161298411706,
+              "fork": -158.3310098942122,
+              "motif": -29.071921135718128,
+              "opening": -33.528018745530474
+            }
+          }
+        ],
+        "planted_naming": [
+          1,
+          0,
+          2
+        ],
+        "six_name_truth_log2_posterior": -15.309818969128628,
+        "truth_naming_posteriors": [
+          1.3013486941702016e-12,
+          7.968706279261859e-220,
+          0.9999999999986604,
+          4.2924554658978977e-221,
+          1.1160868519957802e-272,
+          4.259302106890294e-275
+        ]
+      },
+      "origin_counts": {
+        "BE": 7,
+        "background": 376,
+        "edit": 41,
+        "fork": 25,
+        "motif": 12,
+        "opening": 15
+      },
+      "sequential_attribution": [
+        {
+          "component": "remove_A_joint_source",
+          "posterior_bits": -4.867017507953606,
+          "truth_log2_posterior": -7.604234199171047
+        },
+        {
+          "component": "background",
+          "posterior_bits": 1.6677232872843755,
+          "truth_log2_posterior": -5.936510911886671
+        },
+        {
+          "component": "motif",
+          "posterior_bits": 0.0,
+          "truth_log2_posterior": -5.936510911886671
+        },
+        {
+          "component": "BE",
+          "posterior_bits": -7.876716547483511,
+          "truth_log2_posterior": -13.813227459370182
+        },
+        {
+          "component": "edit",
+          "posterior_bits": 1.8483820045432822,
+          "truth_log2_posterior": -11.9648454548269
+        },
+        {
+          "component": "fork",
+          "posterior_bits": -7.514057128785339,
+          "truth_log2_posterior": -19.47890258361224
+        },
+        {
+          "component": "opening",
+          "posterior_bits": 4.169083614483611,
+          "truth_log2_posterior": -15.309818969128628
+        }
+      ],
+      "tag": 436100000
+    },
+    {
+      "A_truth_log2_posterior": -1.7004397181411264,
+      "B2_gain_bits": 0.1370729072854715,
+      "B2_seconds": 0.011879957979544997,
+      "B2_truth_log2_posterior": -1.5633668108556549,
+      "B_drop_bits": -16.431212442841286,
+      "B_truth_log2_posterior": -18.131652160982412,
+      "classes": 2,
+      "naming": {
+        "fixed_planted_name_truth_log2_posterior": 0.0,
+        "marginal_minus_fixed_posterior_bits": -18.131652160982412,
+        "named": [
+          {
+            "perm": [
+              0,
+              1,
+              2
+            ],
+            "planted_naming": true,
+            "truth_log2_likelihood": -731.5119526437445,
+            "truth_log2_posterior": 0.0,
+            "truth_origin_log2": {
+              "BE": -11.879331713146074,
+              "background": -479.9458637019159,
+              "edit": -140.5111137526506,
+              "fork": -64.71083880950071,
+              "motif": -12.901393125814657,
+              "opening": -21.563411540716512
+            }
+          },
+          {
+            "perm": [
+              0,
+              2,
+              1
+            ],
+            "planted_naming": false,
+            "truth_log2_likelihood": -1528.6156487895248,
+            "truth_log2_posterior": -79.42135110187496,
+            "truth_origin_log2": {
+              "BE": -37.34281451375688,
+              "background": -1202.466365121808,
+              "edit": -149.48625841369235,
+              "fork": -67.58105298862185,
+              "motif": -44.224088223513775,
+              "opening": -27.515069528131956
+            }
+          },
+          {
+            "perm": [
+              1,
+              0,
+              2
+            ],
+            "planted_naming": false,
+            "truth_log2_likelihood": -805.404646690639,
+            "truth_log2_posterior": -92.02434118440328,
+            "truth_origin_log2": {
+              "BE": -10.846578737829315,
+              "background": -581.8842857445584,
+              "edit": -117.94305342703545,
+              "fork": -60.84823022325666,
+              "motif": -18.770897278417404,
+              "opening": -15.111601279541764
+            }
+          },
+          {
+            "perm": [
+              1,
+              2,
+              0
+            ],
+            "planted_naming": false,
+            "truth_log2_likelihood": -1372.0951472688062,
+            "truth_log2_posterior": -8.73808210515972,
+            "truth_origin_log2": {
+              "BE": -34.117849570116306,
+              "background": -1039.444093394639,
+              "edit": -158.61618553813165,
+              "fork": -64.09886604848849,
+              "motif": -42.11386112949057,
+              "opening": -33.704291587940254
+            }
+          },
+          {
+            "perm": [
+              2,
+              0,
+              1
+            ],
+            "planted_naming": false,
+            "truth_log2_likelihood": -1485.8867453831854,
+            "truth_log2_posterior": 0.0,
+            "truth_origin_log2": {
+              "BE": -17.259177142570383,
+              "background": -995.5404874818034,
+              "edit": -214.83307542103856,
+              "fork": -152.46584462562893,
+              "motif": -33.796215116418146,
+              "opening": -71.99194559572595
+            }
+          },
+          {
+            "perm": [
+              2,
+              1,
+              0
+            ],
+            "planted_naming": false,
+            "truth_log2_likelihood": -1405.6510707076134,
+            "truth_log2_posterior": -0.009922893098519125,
+            "truth_origin_log2": {
+              "BE": -28.675520476907305,
+              "background": -899.5816536327385,
+              "edit": -235.54033209233035,
+              "fork": -147.34545081782034,
+              "motif": -28.810818767249884,
+              "opening": -65.6972949205669
+            }
+          }
+        ],
+        "planted_naming": [
+          0,
+          1,
+          2
+        ],
+        "six_name_truth_log2_posterior": -18.131652160982412,
+        "truth_naming_posteriors": [
+          1.0,
+          1.1165490477096967e-240,
+          5.70272765463447e-23,
+          1.4629978894318338e-193,
+          8.138781938446104e-228,
+          1.1585218052166913e-203
+        ]
+      },
+      "origin_counts": {
+        "BE": 7,
+        "background": 364,
+        "edit": 53,
+        "fork": 25,
+        "motif": 12,
+        "opening": 15
+      },
+      "sequential_attribution": [
+        {
+          "component": "remove_A_joint_source",
+          "posterior_bits": 2.842170943040401e-14,
+          "truth_log2_posterior": -1.700439718141098
+        },
+        {
+          "component": "background",
+          "posterior_bits": -0.4734669597310983,
+          "truth_log2_posterior": -2.1739066778721963
+        },
+        {
+          "component": "motif",
+          "posterior_bits": 0.0,
+          "truth_log2_posterior": -2.1739066778721963
+        },
+        {
+          "component": "BE",
+          "posterior_bits": -3.1158228307623403,
+          "truth_log2_posterior": -5.289729508634537
+        },
+        {
+          "component": "edit",
+          "posterior_bits": 0.0,
+          "truth_log2_posterior": -5.289729508634537
+        },
+        {
+          "component": "fork",
+          "posterior_bits": -10.115559592882732,
+          "truth_log2_posterior": -15.405289101517269
+        },
+        {
+          "component": "opening",
+          "posterior_bits": -2.726363059465143,
+          "truth_log2_posterior": -18.131652160982412
+        }
+      ],
+      "tag": 436100001
+    }
+  ],
+  "seconds": 3.435280125006102,
+  "status": "COMPLETE",
+  "uniform_frozen349_checks": [
+    {
+      "both_zero_support": true,
+      "index": 0,
+      "tag": 436100000,
+      "uniform_log2_error": null
+    },
+    {
+      "both_zero_support": false,
+      "index": 137,
+      "tag": 436100000,
+      "uniform_log2_error": 2.2737367544323206e-13
+    },
+    {
+      "both_zero_support": true,
+      "index": 647,
+      "tag": 436100000,
+      "uniform_log2_error": null
+    },
+    {
+      "both_zero_support": false,
+      "index": 0,
+      "tag": 436100001,
+      "uniform_log2_error": 1.7053025658242404e-13
+    },
+    {
+      "both_zero_support": false,
+      "index": 1,
+      "tag": 436100001,
+      "uniform_log2_error": 1.7053025658242404e-13
+    }
+  ]
+}
