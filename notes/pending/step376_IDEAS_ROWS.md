@@ -1,6 +1,6 @@
 # Step 376 handoff
 
-Opening-consistent removal on saved synthetic packets produced a strong descriptive pilot contrast, but the actual masks were sealed with scores rather than before scoring, so the prescribed gate did not pass and the reserved slice was not run. The new reference matches the retained return count and samples all retained positions, and it supplies no Eye or recovery conclusion.
+Opening-consistent removal produced a strong descriptive synthetic pilot contrast, and new mask-first and report-rebuild helpers passed fixtures while a retrospective audit verified all 25,600 pilot masks. The masks were originally sealed with scores rather than before scoring, so the frozen rule forbids the reserved run and supplies no Eye or recovery conclusion.
 
 | Tier | Idea / result | Status | Evidence |
 | --- | --- | --- | --- |
