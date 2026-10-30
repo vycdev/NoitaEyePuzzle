@@ -1,0 +1,132 @@
+{
+  "affine_label_equivalence": "For any valid F(c)=u*c+v mod83, relabelling is absorbed by alpha_prime=u*alpha mod83 and beta_prime=u*beta+v mod83. Equivalent conventions share one exhaustive run; recovered keys transform by the inverse face map. The sole admitted convention here is identity.",
+  "authorized_by_gate": "37c56648cb511d3bb4ec03d0250fa8418d2a88255566306e160cc64bcfc8fdf1",
+  "canonical_A": "1+largest decoded reader index; unobserved higher alphabet extensions represented by rule, not enumerated",
+  "catalogue": [
+    "BG00",
+    "BG01",
+    "BG10",
+    "BG11",
+    "DG00",
+    "DG01",
+    "DG10",
+    "DG11",
+    "SF00",
+    "SF01",
+    "SF10",
+    "SF11",
+    "SL00",
+    "SL01",
+    "SL10",
+    "SL11",
+    "WF00",
+    "WF01",
+    "WF10",
+    "WF11",
+    "CG00",
+    "CG01",
+    "CG10",
+    "CG11",
+    "RF00",
+    "RF01",
+    "RF10",
+    "RF11",
+    "AP00",
+    "AP01",
+    "AP10",
+    "AP11",
+    "NT00",
+    "NT01",
+    "NT10",
+    "NT11",
+    "SP00",
+    "SP01",
+    "SP10",
+    "SP11"
+  ],
+  "convention_audit": {
+    "candidate_count": 720,
+    "digit_orders": 6,
+    "global_digit_relabellings": 120,
+    "legal_count": 1,
+    "public_domain_rule": "A convention must map every public canonical label0..82 into0..82, without observing target support. The exhaustive720 audit leaves only the primary identity convention. No observed-label filtering, rank remapping or offset normalization is part of this menu.",
+    "scope_limitation": "This audits recodings of the repository canonical83-label alphabet. It does not infer or fit a new raw-glyph transcription rule.",
+    "table": "DIGIT_CONVENTIONS.json",
+    "table_sha256": "6286cb0dea235f627746baf65b59aef53e2852e51c60a34ca46929f7e362cb5c"
+  },
+  "gate_protocol_sha256": "79b91cb2027628096a22ee243d123c72b6d6fde766097dfdcec5fb1663eabea5",
+  "legal_alphabets": [
+    1,
+    41
+  ],
+  "named_alternates": [],
+  "negative_scope": "A completed NO_KEY result excludes only this40-cell catalogue with common resets, affine decks, the admitted reading and the fixed legal selector rules. It excludes no arbitrary-deck, wider-dial, non-reset or other cipher family.",
+  "output": {
+    "capped_cell": "UNKNOWN_BUDGET with visited nodes and time; never NO_KEY",
+    "complete_cell_with_keys": "KEYS, all returned cubes: geometry, alpha,beta,A, fixed selector bits and independent free bits, decoded index bodies, independent legal-key exact physical re-encryption certificate for every body",
+    "complete_cell_zero_keys": "NO_KEY, geometry, visited-node count, selector branches if available, elapsed time, complete=true",
+    "readability": "report index text first. Monoalphabetic reading may still be needed because indices name readers, not language letters. No fitted language scorer, crib or plaintext selection enters this run.",
+    "remaining_cells_after_global_cap": "NOT_RUN"
+  },
+  "primary_reading": {
+    "digit_order": [
+      0,
+      1,
+      2
+    ],
+    "digit_relabelling": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "name": "order_012_digits_01234",
+    "rule": "published canonical base5 trigram value25*d0+5*d1+d2, represented by repository canonical face labels0..82; width3 leading zeros retained"
+  },
+  "prohibitions": "Do not access private fixtures, historical answers or running-step outputs; do not change or tune the frozen solver on the Eye packet. Do not run any target access during step725.",
+  "reader_indices": "anonymous symbols naming public readers, not automatically letters",
+  "scope": "one later run of exactly the40-cell public catalogue with common resets and affine initial decks",
+  "settings": {
+    "binary_sha256": "981e7ba4e492fb8db1feb9b5e46d30cb12a1dd323f0928509e88285f30f91ba1",
+    "budget_seconds": 300,
+    "case_budget": "300seconds for the whole catalogue under the sole admitted reading; same frozen setting as planted gate",
+    "fault_mode": "none",
+    "geometry_sha256": "ff11356f40a77c36a427b8c468c579063f91116aacda8f13554dce22956dd606",
+    "priority": "attempt below-normal priority; record sandbox rejection without changing system settings",
+    "solver_sha256": "11eeba51ce7db562c38eb4ec1fb4988ead53ce1e2e4d80871a663bbd701ff116",
+    "solver_source": "solver725.cpp",
+    "worker_threads": 1
+  },
+  "standard_repository_loader": {
+    "JSON_pointer_pattern": "/messages/{name}/values",
+    "array": "raw.messages[name].values.slice(1)",
+    "body_lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "c0": "opaque metadata excluded; c1 index0 is the first encoded character",
+    "file": "data/derived/messages.json",
+    "loader": "JSON.parse(fs.readFileSync(file,utf8))",
+    "names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ]
+  },
+  "status": "written only; no target read or run; later owner/orchestrator task required",
+  "validation_sha256": "4548b1b01b4d6f754ab164dfbcb0773d085ae50156cece628639d68afb3b47f1"
+}
