@@ -1,0 +1,36 @@
+[
+  {
+    "bug": "tiny602 checked reverse-edge symmetry while later rows were still empty",
+    "observed_utc": "2026-10-30T08:54:35Z",
+    "failure": "AssertionError at edges[Q][P]==n before full kernel construction",
+    "fix": "Move symmetry assertion after all transition rows are built; no specification or expected value changed.",
+    "rerun": "controls602.py controls",
+    "policy": "One fix-and-rerun for this bug. A repeated symmetry failure stops dependent stages."
+  },
+  {
+    "bug": "Manual disconnected S2 expectation omitted the single lag1 return after the first fork.",
+    "failure": "Expected0 versus actual1; exact literal original0101/0202 has equality at position2. Alternative1010/1212 has the same single return.",
+    "fix": "Correct expectation to1 before rerunning; no production or inference rule changed.",
+    "rerun": "controls602.py controls",
+    "repeated_failure_action": "Stop dependent stages."
+  },
+  {
+    "bug": "Pre-execution inspection:548 uses derived opening rather than the older constant OPEN in tiny fixtures.",
+    "fix": "Explicit fixture-only fixed-mask substitution to the declared OPEN=-1; production code unchanged.",
+    "rerun": "First forced fixture execution follows; no prior forced fixture ran."
+  },
+  {
+    "bug": "All-FAIL report rebuild exposed lexical versus numeric horizon ordering after JSON reload.",
+    "failure": "Summary matched but table(load(summary)) differed from table(in-memory summary). No pilot draws occurred; freeze was absent and pilot stopped before generation.",
+    "fix": "Sort table keys explicitly by family and integer horizon. Preserve failed addendum under generated/addendum; rerun once as addendum_fix.",
+    "repeated_failure_action": "Stop dependent stages."
+  },
+  {
+    "prepilot_scope_clarification": "Task says current five floors and historical offset>=4 secondary. Primary corner582 therefore retains582 S2/onset thresholds with current five-floor joint; exact old six-floor corner is a separate secondary. This clarification precedes all pilot draws and final freeze."
+  },
+  {
+    "bug": "Post-measurement publication formatting: the Markdown cleanup joined two adjacent tables, and a receipt used publication time instead of the already recorded reconstruction finish.",
+    "fix": "Restore the table boundary, use the raw completion timestamp, and sort failure-table horizons numerically. Frozen code/estimands, data, gate and intervals unchanged.",
+    "rerun": "deliver602.py then publication602.py; reporting only."
+  }
+]

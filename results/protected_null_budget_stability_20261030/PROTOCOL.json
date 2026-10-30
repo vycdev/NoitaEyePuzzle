@@ -1,0 +1,76 @@
+{
+  "step": 602,
+  "queue": 661,
+  "start_utc": "2026-10-30T08:45:45Z",
+  "cap_seconds": 10800,
+  "reserve_seconds": 1200,
+  "workers": 1,
+  "numerical_threads": 1,
+  "synthetic_only": true,
+  "families": [
+    "K0",
+    "QT_TC6_3"
+  ],
+  "horizons": [
+    512,
+    2048,
+    8192,
+    32768
+  ],
+  "streams": 4,
+  "seed_derivation": "Original rng SHA256(JSON.stringify([370000000,'block-null',parent_trial,'602:budget:stream:'+stream])) first LE uint32, original Mulberry32 and floor conversion. Same four stream tags across paired families, different tags per stream. Check all initial states distinct per parent; no independent completion seed.",
+  "source": "Unchanged582 TB3/A+BE3 nine books, EDIT_NAMESPACE=582000000; fresh602 trial for source/key. K0 and QT_TC6_3 share parent source/core/read/S and nested tapes.",
+  "allocation": "alternate EN/FI; select exact residue quotas: pilot EN books[0,1,2,0],FI[3,4,5,6]; main EN cyclic[0,1,2]16 draws, FI cyclic[3,4,5,6,7,8]16 draws, first unused trial >= base with that residue. Counts differ <=1 within language.",
+  "pilot": {
+    "n": 8,
+    "EN": 4,
+    "FI": 4,
+    "base": 602000000,
+    "excluded": true
+  },
+  "main": {
+    "n": 32,
+    "EN": 16,
+    "FI": 16,
+    "base": 602100000
+  },
+  "null": "Original548 block_null.cjs copied unchanged. Only proposal horizon and explicit seed identity vary. Original-H union, dynamically derived inclusive fixed openings/forks, identity P start, ordered self/reject ticks, PRNG, base feasibility, ascending residual pool, descending Fisher-Yates, increasing free positions, body order0..8 and100000 cap unchanged. FAIL yields no packet; no redraw.",
+  "coupling": "Advance placement-only P and full PRNG state through common prefix32768. At every h clone P, counters and full PRNG into completion; leave chain unconsumed by completion. Compare each result and every call against separate from-start original algorithm at h.",
+  "floors": {
+    "passages": 18,
+    "extras": 13,
+    "closures": 69,
+    "noncommuting": 119,
+    "triangle_agreements": 25,
+    "triangle_conflicts_required": 0
+  },
+  "five_floors": "All five inclusive floors and zero triangle conflicts. Historical max_offsets>=4 only separate secondary six-floor joint.",
+  "corner": "582 S2 in[45,95],occupancy1..4<=6/144,occupancy5..8>=8/144, with current five-floor joint. Exact old six-floor corner is a separate secondary (corner582_sixfloor).",
+  "primary_metrics": [
+    "S2",
+    "noncommutation/max(1,parent_noncommutation)",
+    "five_floor_joint",
+    "582_corner"
+  ],
+  "margins": [
+    5,
+    0.1,
+    0.1,
+    0.05
+  ],
+  "primary_contrasts": "h minus32768 at h2048 and8192, both families:16 simultaneous contrasts.512 secondary.",
+  "estimands": "Per parent/family/h metric averages over four streams. Continuous contrasts conditional on matched success at both h and32768, missing if zero matched streams; average equally over defined parents, disclose denominators. Binary floor/corner FAIL=0 unconditional with conditional-success summaries also. Failure probabilities per stream and all-stream parent event reported separately; no literal-PRNG independence assertion.",
+  "uncertainty": "20000 stratified whole-parent bootstrap resamples (EN and FI separately, retaining both families/all horizons/four streams). Simultaneous fixed-margin max error: q95 of max_j abs(bootstrap_mean_j-observed_mean_j)/margin_j; CI mean +/-q95*margin. Undefined original contrasts -> undefined interval and UNRESOLVED; no nonsignificance-as-equivalence. Boundary/constant contrasts retain bootstrap degeneracy explicitly; empirical inference conditional on observed parent support. Main seed602701,pilot602702.",
+  "failure_bounds": "95% Clopper-Pearson on independent whole-parent any-failure events per family/h; stream failure proportions descriptive with whole-parent bootstrap95. No binomial independence assumption for four streams. Zero parent failures bound via exact CP.",
+  "pilot_power": "2000 simulations at n32. Resample complete pilot parent contrast vectors within language and center each column; add a declared drift of +2*its margin to all16 contrasts. Recompute simultaneous max-error intervals using 1000 stratified bootstrap resamples per simulation. Pass only if each contrast lower endpoint>its margin in >=80% simulations (also record exact lower95 CP). This is an additive contrast-level instrument plant using whole-parent observed noise, not a physical mechanism claim; no probability clipping or pilot tuning. Undefined column -> UNPOWERED.",
+  "runtime_gate": "2*(pilot full measured seconds/8)*(32 main+4 empty regeneration parents)+1200 fits remaining charged cap at pilot checkpoint. Main forbidden if any power<.80 or runtime fails; no shrink/drop/replacement.",
+  "controls": "All before pilot. Expected values serialized before fixtures; one fix-and-rerun per harness bug, repeated failure stops dependents. Own lag/graph/floor/diagnostic reducers; shared canonical detector and unchanged source/key generator named. Independent444 archived2048 call replay; own exact enumeration of positive_weight_variation and disconnected_histograms. Mutation controls openings/forks/hist/bijection/protection/doubles/ticks/caps/duplicate streams, bootstrap/undefined/verdict route rehearsal.",
+  "verdict_order": [
+    "FAILED_CONTROL",
+    "UNPOWERED or RUNTIME_STOP before main",
+    "BUDGET_DRIFT if any primary simultaneous interval wholly exceeds positive or negative margin",
+    "OBSERVABLES_STABLE only if all16 primary intervals strictly inside their margins",
+    "UNRESOLVED otherwise"
+  ],
+  "limitations": "Finite placement chain followed by fresh finite-cap completion from the cloned literal continuation. Empirical observables/starts/corpora/seeds only; no mixing/connectivity/uniformity/stationary packet law/historical Eye p-value, family weight,key bit,recovery credit. No R-hat/convergence claim."
+}
