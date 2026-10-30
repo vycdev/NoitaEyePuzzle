@@ -1,0 +1,64 @@
+{
+  "assumptions": "independent normally distributed paired differences yield exact t null; empirical centered pilot differences, shared books and source/key priors condition this calibration; not uniform null validity",
+  "differences": [
+    -0.01686507936507936,
+    -0.04117063492063492,
+    -0.027281746031746032,
+    -0.04117063492063492,
+    -0.05952380952380953,
+    -0.045634920634920625,
+    -0.029265873015873016,
+    -0.06051587301587302,
+    -0.04067460317460318,
+    -0.06299603174603174,
+    -0.060019841269841265,
+    -0.04613095238095238,
+    -0.04166666666666667,
+    -0.029265873015873016,
+    -0.016865079365079368,
+    -0.06448412698412698
+  ],
+  "elapsed_seconds": 469.943244,
+  "finalizer_seconds": 0.03586045803967863,
+  "forecast_seconds": 48.16849299813621,
+  "pilot_generate_seconds": 5.05,
+  "pilot_score_seconds": 4.07,
+  "rates": {
+    "negative_null": {
+      "count": 564,
+      "rate": 0.0282,
+      "wilson95": [
+        0.025994756174318685,
+        0.03058644904822163
+      ]
+    },
+    "negative_shift_power": {
+      "count": 19998,
+      "rate": 0.9999,
+      "wilson95": [
+        0.9996354263863794,
+        0.9999725759647273
+      ]
+    },
+    "positive_shift_promotion": {
+      "count": 0,
+      "rate": 0.0,
+      "wilson95": [
+        0.0,
+        0.00019203605610462553
+      ]
+    },
+    "two_sided_null": {
+      "count": 1037,
+      "rate": 0.05185,
+      "wilson95": [
+        0.04886226819656871,
+        0.05500985372051786
+      ]
+    }
+  },
+  "seed": 625400000,
+  "simulations": 20000,
+  "slow_seconds": 1.2125255829887465,
+  "status": "PASS"
+}

@@ -1,0 +1,5 @@
+'use strict';
+const fs=require('fs'),{run}=require('./engine625.cjs'),path=require('path');const hist=require(path.resolve(__dirname,'../../results/lf4_k0_fresh_replication_20261030/encoders.cjs'));
+const qs=fs.readFileSync(process.argv[2],'utf8').trim().split('\n').map(JSON.parse);let result={};
+for(const q of qs){const {key:k,pt,S}=q;let correct=JSON.stringify(S),wrong=pt.map(x=>run(k,x,false,'empty').out),timing=pt.map(x=>run(k,x,false,'timing').out);let reversed={...k,actions:k.tapes.map(t=>hist.pull(k.deck.length,t.slice().reverse()).map(i=>k.S[i]))};let rev=pt.map(x=>run(reversed,x).out);let joined=run(k,pt.flat()).out;result[q.id]={empty_queue_mutation_detected:JSON.stringify(wrong)!==correct,emission_timing_mutation_detected:JSON.stringify(timing)!==correct,prefix_reversal_detected:JSON.stringify(rev)!==correct,body_reset_detected:JSON.stringify(joined)!==JSON.stringify(S.flat())};if(!Object.values(result[q.id]).every(Boolean))throw Error(JSON.stringify(result));}
+console.log(JSON.stringify(result));
