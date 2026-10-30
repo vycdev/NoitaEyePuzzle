@@ -64,6 +64,7 @@ def neighborhood_hash(keys,centre,radius=9):
 def classify(discovered, success, n, agreement, lower, delta, sd, disagree, reversal):
  if not discovered: return 'DISCOVERY'
  if success: return 'SUCCESS'
+ if n<4: return 'UNRESOLVED'
  if n==8 and agreement>=7 and lower is not None and lower>0: return 'STABLE-INFORMATION'
  if disagree or reversal: return 'NOISE'
  if n==4 and agreement==4 and lower is not None and lower>0 and delta is not None and sd is not None and delta>sd: return 'INFORMATION'
