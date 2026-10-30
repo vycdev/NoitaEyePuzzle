@@ -1,0 +1,31 @@
+{
+  "start_utc": "2026-10-30T06:15:46Z",
+  "freeze_utc": "2026-10-30T06:17:27.617052+00:00",
+  "limit_seconds": 10800,
+  "reserve_seconds": 1200,
+  "producer_pins": {
+    "FREEZE.json": "d9cc51cde72af9b93d9ebd56a94dbfc6d78c9743da2b2246a3ad2b6f5425ea4b",
+    "JOBS.json": "98c95129523f70d05fde9688565841a63bd02a6957ec19eeef104802699ec8ba",
+    "BOOKS.json": "16b7bc650a40ebf55a5535a6081093e455d53884117f69904e9c6c82dc873c27",
+    "MAIN_CHECKPOINT.json": "ce6e031b776ae862b55723b4fd265cba230c04be011e050a2781486e5c0d840f",
+    "generated/main/raw.jsonl": "98da68d09bce05e98777d2be3065fdb3cea47e58018a9e711c7f95a10d320dc5"
+  },
+  "implementation_sha256": "b8d1eef2f708188775c0d238c79ed5714854bb460d461318368ac5e0d78ae377",
+  "controls": {
+    "checks": [
+      "384 disk fixture shifted and unshifted",
+      "nested book.id and fixed quotas",
+      "missing duplicate same-set swap wrong quota",
+      "lags 8 9 32 33 64 zero denominator",
+      "ties and union median trap",
+      "literal paired-block finite resampling",
+      "two lag counters",
+      "UNKNOWN and triangle conflict",
+      "rehashed semantic and prose faults",
+      "empty fixture rebuild"
+    ],
+    "elapsed_seconds": 2.0895620000083,
+    "status": "PASS"
+  },
+  "spec": "Original fixed jobs order: 48 consecutive cohorts of eight, 24 consecutive pairs form sixteen-group unions. Four EN/four FI per cohort; book quotas 64/64/64/32/32/32/32/32/32. Median of all group values in each union. Nearest rank ceil(n*p), p=.025,.5,.975; ties retained. E8 undefined at S2 zero; complete cohort E8 undefined if any group missing, excluded from finite ECDF/miss denominator and counted missing. Windows inclusive; UNKNOWN floor does not pass. Clopper-Pearson 95% intervals descriptive. 4000 paired-block draws with replacement, seed 529009000 numpy PCG64; nearest rank endpoints. Separate seed implies bootstrap endpoint Monte Carlo differences. No Eye fit."
+}
