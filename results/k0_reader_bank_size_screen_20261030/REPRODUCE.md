@@ -25,3 +25,23 @@ node --single-threaded --v8-pool-size=1 "$D/discovery642.cjs" "$D/generated/main
 ```
 
 The original pilot replay job takes the first eight interleaved pilot IDs and `stage: pilot`. Main replay takes the first eight interleaved main IDs and retains `stage: main`. Reproduction runs the graph control before pilot, but the original execution ran it after main; it cannot retroactively satisfy the preregistered ordering. The original complete-packet calibration first used a repetitive fixture that made graph enumeration impractically slow, was interrupted, and was replaced before the pilot. Its first revised writer assertion expected eight early events in a four-lag bin; the corrected expectation is four. A Python syntax typo and a missing `python` shell alias were fixed before the successful calibration. No scientific packet or outcome was replaced.
+
+## Control-first continuation
+
+The continuation uses the original job files and namespace after creating empty `generated/continuation/{controls,pilot,main,validation,tmp,cache}` directories. It does not replace the original samples. In the same single-thread environment above:
+
+```sh
+export TMPDIR="$PWD/$D/generated/continuation/tmp"
+node --single-threaded --v8-pool-size=1 "$D/control_packet642.cjs" "$D/generated/continuation/controls/packets.jsonl"
+node --single-threaded --v8-pool-size=1 "$D/discovery642.cjs" "$D/generated/continuation/controls/packets.jsonl"
+/Users/vycdev/eyeloop/venv/bin/python "$D/graph_controls642.py"
+node --single-threaded --v8-pool-size=1 "$D/toys642.cjs" "$D/generated/continuation/controls/toys.jsonl"
+/Users/vycdev/eyeloop/venv/bin/python "$D/continuation_controls642.py"
+node --single-threaded --v8-pool-size=1 "$D/driver642.cjs" "$D/generated/pilot/jobs.json" "$D/generated/continuation/pilot/packets.jsonl"
+/Users/vycdev/eyeloop/venv/bin/python "$D/continuation_check642.py" pilot
+node --single-threaded --v8-pool-size=1 "$D/driver642.cjs" "$D/generated/main/jobs.json" "$D/generated/continuation/main/packets.jsonl"
+/Users/vycdev/eyeloop/venv/bin/python "$D/continuation_check642.py" main
+node --single-threaded --v8-pool-size=1 "$D/driver642.cjs" "$D/generated/validation/jobs.json" "$D/generated/continuation/validation/packets.jsonl"
+node --single-threaded --v8-pool-size=1 "$D/discovery642.cjs" "$D/generated/continuation/validation/packets.jsonl"
+/Users/vycdev/eyeloop/venv/bin/python "$D/continuation_check642.py" validation
+```
