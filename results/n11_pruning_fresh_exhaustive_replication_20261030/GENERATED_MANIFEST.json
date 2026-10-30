@@ -21,6 +21,71 @@
       "sha256": "db50c63af94675d3910ca9c3e7b3c96829f2779489842000c000584b75f4296b"
     },
     {
+      "path": "generated/continuation_audit/altered_normalization.json",
+      "size": 333,
+      "sha256": "c78c8b9945c5c3fe9ffc6f4a131932225d51d74910fa03007fd532bf821d1a37"
+    },
+    {
+      "path": "generated/continuation_audit/altered_source.json",
+      "size": 21,
+      "sha256": "e9d275afb716c963b97ea70aededdd01251900969e971f15f4093076dfc612b3"
+    },
+    {
+      "path": "generated/continuation_audit/baseline.tsv",
+      "size": 236,
+      "sha256": "9990dec1c3b324c3c335fd05f74b1cb2c433702b232061d41cc8096dc6f5519e"
+    },
+    {
+      "path": "generated/continuation_audit/duplicate.tsv",
+      "size": 354,
+      "sha256": "fee9dd96ecc930b1415d670addab1001c9e938de8c1b75a8e3e3c7fdd3842335"
+    },
+    {
+      "path": "generated/continuation_audit/evil",
+      "size": 119656,
+      "sha256": "04add83d5871b3b2e41ed9be9b17f8ea1a56f60bce85f8c3cdbad2ff64847a85"
+    },
+    {
+      "path": "generated/continuation_audit/evil.cpp",
+      "size": 10315,
+      "sha256": "23a5fc8813c8fc71357787fa96c49c78e67b2800b151ade6825eb81b2ad26c27"
+    },
+    {
+      "path": "generated/continuation_audit/evil.tsv",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "generated/continuation_audit/missing.tsv",
+      "size": 118,
+      "sha256": "4c92caa2e4a092ffb7f8778d70b8094a927039e56047fe98d3c4c6bc46d936cd"
+    },
+    {
+      "path": "generated/continuation_audit/native.in",
+      "size": 411,
+      "sha256": "e9e3a7c3901ba833305e5f60d8b9542b88465f7f37f83a4e9ec13826ef8bea18"
+    },
+    {
+      "path": "generated/continuation_audit/oracle",
+      "size": 39112,
+      "sha256": "3d72e25b177b6eaa2007ac1bbbbd00827755de31c196bb4b7dfce8eb233f2e7e"
+    },
+    {
+      "path": "generated/continuation_audit/packet.in",
+      "size": 200,
+      "sha256": "2cfcdf261fe0bf4843e7a5c166784fb4bd2e26b123546007122faf95543e29bf"
+    },
+    {
+      "path": "generated/continuation_audit/report_changed.json",
+      "size": 299,
+      "sha256": "a401a25fca4372312232706c9f51b99cb0b2d18dc23133cefb61ee7972272dcc"
+    },
+    {
+      "path": "generated/continuation_audit/tie_test.json",
+      "size": 567,
+      "sha256": "c6e3c1eaa611866865e0ad52366b7f97513c7979f607ebb3f20795f74f7da6ee"
+    },
+    {
       "path": "generated/development/duplicate.tsv",
       "size": 354,
       "sha256": "060a537c65decf2b33027266950d2113063b94eac20159bf1d8a0d00c9f75fbf"
@@ -498,5 +563,6 @@
   ],
   "scientific_regeneration": "env PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 /Users/vycdev/eyeloop/venv/bin/python results/n11_pruning_fresh_exhaustive_replication_20261030/reproduce477.py",
   "note": "Recreates compiled harnesses and each frozen pilot packet, raw three-route catalogue, seal, rational products, replays, rejection audit and numerical prose in a fresh task-owned directory. Development-only mutation intermediate files are retained as evidence, not scientific pilot inputs.",
-  "reproduction_command_verified": true
+  "reproduction_command_verified": true,
+  "continuation_regeneration": "env AUDIT477_REPLAY=1 PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 /Users/vycdev/eyeloop/venv/bin/python results/n11_pruning_fresh_exhaustive_replication_20261030/audit477_continuation.py"
 }

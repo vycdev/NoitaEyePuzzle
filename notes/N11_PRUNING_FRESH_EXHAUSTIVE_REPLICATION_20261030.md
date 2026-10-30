@@ -82,3 +82,32 @@ oracle does not use its enumeration, mass reducer or pruning predicate, and no
 evaluator/truth path was read. Future work must extract the named harness
 without importing that unlisted module, and complete the missing pre-freeze
 fault-injection checks before selecting a new fixed pilot schedule.
+
+## Continuation after owner direction
+
+A separate post-freeze audit now regenerates the exposed development packet
+and exhaustive key catalogue from pinned inputs without importing either
+`controls463.py` or its unlisted `controls349.py` dependency. It parses only
+the literal harness from the named archived file. Recomputed products detect
+rehash-preserving missing and duplicate contributions, a reducer with each
+no-double normalizer doubled (positive class mass changes by 1/8), a changed
+source-support decision, a reversed compiled pruning predicate, and a forged
+numerical report. The ball calculation also returns both tied centres for two
+independently replayed legal keys given equal artificial weights. One of those
+keys has zero probability under the frozen source, so this is a legal-centre
+unit test rather than a demonstrated tied positive-source posterior. The audit
+was independently rerun; its scientific receipt matched.
+[Continuation audit](../results/n11_pruning_fresh_exhaustive_replication_20261030/CONTINUATION_AUDIT.json).
+
+These additional checks happened **after** the pilot freeze and cannot be
+retroactively counted as the required pre-pilot route. They do not change the
+original input-boundary qualification or establish an active-rejection fresh
+pilot. The requested 2× runtime forecast is 2,249.49 seconds including the
+900-second delivery reserve, within the approximately 10,250.62 seconds then
+remaining. Runtime is therefore not the blocker. The frozen
+[route](../results/n11_pruning_fresh_exhaustive_replication_20261030/route477.py)
+explicitly asserts that the specified planted pilot must reject at least one
+prefix before it will start the main, and the frozen plan forbids replacing
+that plant based on its outcome. Both conditions cannot be met by the existing
+pilot. The twelve main cases remain ungenerated; no frozen setting was changed.
+[Forecast receipt](../results/n11_pruning_fresh_exhaustive_replication_20261030/CONTINUATION_FORECAST.json).
