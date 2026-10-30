@@ -1,0 +1,109 @@
+{
+  "arms": [
+    "NAT",
+    "INDEP",
+    "KIN",
+    "KINP-E",
+    "KINP-S"
+  ],
+  "background_split": "every K0 main arm background band excludes37/1088 and >=one LF4-TC6 main arm contains it; NOT_EVALUATED without main",
+  "binding": "most often failed individual corner term; fixed order S2, designated_share, background, E8, occ_1_4, occ_5_8 then floor order resolves ties; floor binding reported separately",
+  "calibration": {
+    "languages": "32EN32FI per length; round robin books",
+    "lengths": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "n_pairs": 256,
+    "namespace": 581010000,
+    "per_length": 64,
+    "selection": "nearest mean K0 returns to11/32, tie shortest; this is an Eye-count-set source dial; seal before pilot"
+  },
+  "cap_seconds": 10800,
+  "controls": {
+    "distinct_tails_S2": 0,
+    "exact_mask_pair_hits": 17,
+    "exact_mask_pair_opportunities": 32,
+    "full_group_opportunities": 1152,
+    "identical_tails_S2": 1152,
+    "physical": "one pilot group per arm per family, independent forward/reverse physical encoder and canonical roundtrip; all kin masks and copy links audited",
+    "toy_pair_hits": [
+      2,
+      2,
+      2
+    ]
+  },
+  "corner": {
+    "E8_max": 0.3,
+    "S2": [
+      45,
+      95
+    ],
+    "background_max": 0.05,
+    "designated_share_min": 0.25,
+    "floors": {
+      "closures": 69,
+      "extras": 13,
+      "max_offsets": 4,
+      "noncommuting": 119,
+      "passages": 18,
+      "triangle_agreements": 25
+    },
+    "occ_1_4_max": 0.041666666666666664,
+    "occ_5_8_min": 0.05555555555555555
+  },
+  "endpoints": [
+    "S2",
+    "background",
+    "designated_share",
+    "role_E1W1_share",
+    "role_E4E5_share",
+    "long_share",
+    "E8",
+    "occ_1_4",
+    "occ_5_8",
+    "Lmax",
+    "lag_bins",
+    "six_floors",
+    "masked_plaintext_coverage16"
+  ],
+  "failure": "one documented fix-and-rerun per harness bug; repeated failure FAILED_CONTROL and stop",
+  "families": [
+    "K0",
+    "LF4-TC6"
+  ],
+  "group_bands": "nearest-rank 2.5/50/97.5 individual-group percentiles; whole groups only; no bootstrap of ticks",
+  "kin": "E1/W1 equality mask 24=4!=4=4!=13=, independent from49. Reference E1 from INDEP. Each differing fragment contiguous from same book with every edited position unequal; first fork token also differs from third sibling. E4/E5 edit at20, share through52 inclusive.",
+  "main": {
+    "languages": "16EN16FI, round robin within each language; pilot excluded",
+    "n_per_arm_family": 32,
+    "namespace": 581200000
+  },
+  "passages": "Union equality links from 18 layout entries, dropping links if either endpoint in retained first25 or kin spans. Fresh same-book fragment per entry; first visiting fragment assigns each equality component, later overlaps inherit. This composite law enforces all retained links simultaneously. E fixed coordinates; S independent uniform legal unordered pair and uniform starts >=25, same length multiset. Kin takes priority.",
+  "pilot": {
+    "gate": "KIN-NAT designated_pair_share >0, one-sided exact paired signed rank p<=.01 in BOTH families; zeros dropped, average tied ranks, enumerate all signs. Runtime forecast 2*(pilot generation+scoring)*4 +1200seconds must fit remaining cap. Any failure stops main. No resemblance gate.",
+    "languages": "4EN4FI",
+    "n_per_arm_family": 8,
+    "namespace": 581100000
+  },
+  "pins": {
+    "FACTORY_PINS.json": "931af42c259fe3003ddb36c73f3e8b5f692526e75fb5bc52402d61f74d72ff6e",
+    "LAYOUT.json": "2d039b083612a45cbfe76c4d99887f8e91b339bc1966aff81dc774b99319f019",
+    "counters581.py": "8dfea09d371459d8949c6c27f833cbc5a07e6cef35552654149211d89bf0f604",
+    "generate581.cjs": "39af9e695cf1687712b5c39dcfe04e89782074302ed669133e34ba4c43f7d87d",
+    "graph581.py": "c30b2ee441c218e938084cecf07e9cc00f777d65252a03daca8f5ed87258052a"
+  },
+  "prohibited": "no Eye ciphertext/hash/key fit/plaintext search; no548/552/573/576 outputs; no private fixture; no other process intervention",
+  "source": "step515 TB3 pinned closure; first25 retained for INDEP; same source/trial/key across arms and matched source across families",
+  "start_utc": "2026-10-30T07:42:54+00:00",
+  "step": 581,
+  "validation": "8 regenerated group packets spanning families/arms in empty directory; compact-row table canonical rebuild",
+  "verdicts": [
+    "CANDIDATE if E>=4/32 and S<E/2",
+    "LAYOUT_DEPENDENT if E>=4/32 otherwise",
+    "PARTIAL if every KIN marginal except floors contains Eye, or KIN joint without floors>=4/32",
+    "NONE otherwise"
+  ]
+}

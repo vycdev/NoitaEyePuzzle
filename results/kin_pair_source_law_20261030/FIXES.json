@@ -1,0 +1,38 @@
+[
+  {
+    "attempt": 1,
+    "bug": "The step515 K0 wrapper does not support TC6; the first pilot aborted on TC6 key construction after one K0 NAT packet. No pilot scores or gate were computed.",
+    "fix": "Dispatch TC6 key and codec to exact copied step570 encoders; K0 path, calibration, source laws, seeds and thresholds unchanged.",
+    "pins": {
+      "encoders581.cjs": "d571fde8e58c80e20d3e4f386b65056226ea2b092ea248e73cdcf286a8a25682",
+      "generate581.cjs": "81659b1509013bbdfff26af829ad6cae4fb8a2c215c3e645de2ec45c82317090"
+    },
+    "repeat_policy": "Any repeat of this failure => FAILED_CONTROL and stop",
+    "utc": "2026-10-30T08:05:01.127996+00:00"
+  },
+  {
+    "attempt": 1,
+    "bug": "Second E1/W1 edit at32 mistakenly also rejected a token equal to E2[32], though this is not an opening fork.",
+    "fix": "Apply sibling inequality only at forks24 and20; no extra condition at32.",
+    "pilot_outcomes_examined": false
+  },
+  {
+    "attempt": 1,
+    "bug": "Binding tie order depended on dictionary insertion order and could change after sorted JSON reload.",
+    "fix": "Use the fixed corner and floor order already declared in PROTOCOL."
+  },
+  {
+    "implementation": "Exact C++ translation of bounded closure DFS to avoid Python runtime overhead; same traversal and 20million-node cap. No endpoint or cap change. Interrupted own scoring worker before completed pilot results. Added per-packet scoring checkpoints.",
+    "validation": "Full graph comparisons to reference on eight saved K0 groups and 24 tiny graph cases; calibration replay unchanged."
+  },
+  {
+    "attempt": 1,
+    "bug": "New tiny closure control supplied fewer than nine bodies to the inherited nine-body scorer.",
+    "fix": "Embed each 2/3/4-body graph in nine bodies; numerical graph expectations unchanged. Entire closure validation rerun."
+  },
+  {
+    "attempt": 1,
+    "bug": "PARTIAL marginal-containment code omitted the eight lag-bin marginals from the all-marginals rule.",
+    "fix": "Include all eight lag bands; Lmax remains report-only and plaintext coverage has no Eye value. No change to joint-corner thresholds, generation or source dial. Initial aggregate preserved ignored."
+  }
+]
