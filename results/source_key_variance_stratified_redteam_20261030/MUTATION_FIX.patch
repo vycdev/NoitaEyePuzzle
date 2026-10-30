@@ -1,0 +1,11 @@
+--- initial-mutation/controls697.py
++++ fixed-mutation/controls697.py
+@@ -127,7 +127,7 @@
+  rr=plant('key');rr[2]['row'],rr[2]['column']=rr[2]['column'],rr[2]['row'];reject('transposition_serialized_matrix',lambda:M.summary(rr))
+  # Deliberately faulty denominators applied to the real predicate consumer.
+  g={**I.FLOOR,'closure_status':'EXACT','triangle_failures':0,'max_offsets':0};h=[0]*64;h[0]=6;h[4]=8;h[8]=31;o=[36]*64
+- bad=I.decision(g,h,[1]*64,0);reject('wrong_opportunity_denominator',lambda:compare({'C5':1},{'C5':bad['C5']}))
++ bad=I.decision(g,h,[32]*64,0);reject('wrong_opportunity_denominator',lambda:compare({'C5':1},{'C5':bad['C5']}))
+  z=M.summary(plant('source'));bad=copy.deepcopy(z);bad['strata']['en']['J5'][VIEWS[2]]['full']['total']=bad['strata']['en']['J5'][VIEWS[2]]['full']['mean'];reject('mean_difference_for_variance',lambda:compare(z,bad))
+  # K=e, R=-e: Var(R-K)=4, whereas Var(R)-Var(K)=0.
+  rs=plant('source')

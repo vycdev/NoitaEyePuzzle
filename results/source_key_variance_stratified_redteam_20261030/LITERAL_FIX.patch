@@ -1,0 +1,14 @@
+--- initial/controls697.py
++++ fixed/controls697.py
+@@ -59,7 +59,10 @@
+  check('triangle_conflict_fails',dict(g,triangle_failures=1),h,o,0,0,0)
+  check('offset_not_a_floor',dict(g,max_offsets=99),h,o,0,1,1)
+  for s2 in [44,95,96]:
+-  hh=list(h);hh[8]=s2-14;hh[9]=max(0,hh[8]-36);hh[8]=min(36,hh[8]);check('S2_'+str(s2),g,hh,o,0,1,int(45<=s2<=95))
++  hh=list(h);remaining=s2-14
++  for index in range(8,32):hh[index]=min(36,remaining);remaining-=hh[index]
++  assert remaining==0
++  check('S2_'+str(s2),g,hh,o,0,1,int(45<=s2<=95))
+  hh=h.copy();hh[0]=7;check('early_just_above',g,hh,o,0,1,0)
+  hh=h.copy();hh[4]=7;hh[8]+=1;check('next_just_below',g,hh,o,0,1,0)
+  check('one_double',g,h,o,1,1,0)

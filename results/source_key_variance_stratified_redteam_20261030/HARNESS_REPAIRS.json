@@ -1,0 +1,21 @@
+{
+  "repairs": [
+    {
+      "bug": "literal-S2-fixture-opportunity-overflow",
+      "failure_log": "generated/controls_first.log",
+      "cause": "S2=95/96 fixture put81/82 late hits into only two36-opportunity positions, violating own instrument admissibility",
+      "fix": "Distribute late hits over as many36-opportunity lag positions as needed; boundaries and expectations unchanged",
+      "rerun": "all controls from start",
+      "count": 1
+    },
+    {
+      "bug": "wrong-denominator-mutation-construction",
+      "failure_log": "generated/controls_fixed.log",
+      "cause": "Deliberately wrong opportunities1per lag were rejected as impossible before the expected comparison-failure wrapper ran; the mutation harness had no valid bad-row result to compare",
+      "fix": "Use wrong but individually admissible opportunities32per lag, changing C5 at its exact threshold; final comparison must detect it",
+      "count": 1,
+      "rerun": "all controls from start, with all previous serialized outputs retained at identical fixture paths; deterministic values unchanged"
+    }
+  ],
+  "environment_note": "Bare python shell alias is unavailable; absolute Python used for execution. An intended optional raw-output edit did not execute until reissued with absolute Python."
+}
