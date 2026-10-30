@@ -1,8 +1,8 @@
-On October 30, 2026, we compared eight controlled source types while keeping the deck cipher fixed.
-A small-model formula showed why the timing of shared text alone cannot predict matching cipher symbols.
-The pilot produced sixty-four synthetic originals and their matched controls, all passing physical and frequency checks.
-The baseline return score fell just below the required range, so the mandatory rule stopped the larger experiment even though the late-source control worked.
-No unknown readable text appeared, and no Eye input or key was fitted.
+On October 30, 2026, we compared eight kinds of made-up source text while keeping the deck cipher fixed.
+The timing of shared text alone could not predict matching cipher symbols, but a formula including the deck agreement sites worked closely on small examples.
+All sixty-four synthetic originals and their matched controls passed physical checks, and the complete pilot regenerated exactly.
+The baseline score was just below the required range, so the larger experiment was stopped despite a successful late-source control.
+No unknown readable text appeared, and the best next task is an independent reconstruction of the source and key generators.
 
 
 
@@ -10,8 +10,17 @@ No unknown readable text appeared, and no Eye input or key was fitted.
 
 |Date / Tier / ID|Hypothesis and test|Result and limits|
 |---|---|---|
-|2026-10-30 / Tier1 /398-theory|Q predicts K0 lateness; finite legal-key toys and exact source expectation.|UNCLEAR: Q alone insufficient, same-Q E8 differs1/6; augmented boundary kernel max error.001761714 over36cells; exact audit passes.|
-|2026-10-30 / Tier1 /398-source|Eight exact-frequency source arms under fixed K0,8balanced groups each and own block nulls; main gated on baseline and.10 shift.|FAILED_CONTROL: baseline E8.378406709 <.38; plant mean shift−.197626976 with bootstrap95[−.293634192,−.085961687].64original/64null replay pass;0main groups. Pilot AIM/PLANT E8.1572/.1789 butS218/21,joint2/0of8. No Eye read, readable unknown text, exclusion or recovery credit. [Report](K0_SOURCE_SIDE_LATENESS_20261030.md).|
+|2026-10-30 / Tier1 /398-theory|Q predicts K0 lateness; legal-key toys with exact common-source expectations.|UNCLEAR for Q-only forecasting: same-Q E8 differs1/6; augmented kernel max error.001761714 across36cells, independent exact audit passes. No production-prior accuracy claim.|
+|2026-10-30 / Tier1 /398-gate|Eight frequency-preserving source arms;8balanced groups and own block nulls; baseline/power gate before32-group main.|FAILED_CONTROL: baseline.378406709 <.38; detected physical plant mean shift−.197626976, bootstrap95[−.293634192,−.085961687].64original/64null physics and byte replay pass;0main groups. No Eye read, unknown readable text, exclusion or recovery credit. [Report](K0_SOURCE_SIDE_LATENESS_20261030.md).|
+|2026-10-30 / Tier1 /398-NAT|Fixed K0 source-only arm; frozen E8 prediction0.450; exact body counts and prefix tree.|PILOT ONLY: E80.378407, S299.5, joint3/8, triangle25.0, conflicts0. Overall FAILED_CONTROL; no arm promotion.|
+|2026-10-30 / Tier1 /398-M0|Fixed K0 source-only arm; frozen E8 prediction0.250; exact body counts and prefix tree.|PILOT ONLY: E80.284921, S241.5, joint3/8, triangle24.0, conflicts0. Overall FAILED_CONTROL; no arm promotion.|
+|2026-10-30 / Tier1 /398-M1|Fixed K0 source-only arm; frozen E8 prediction0.300; exact body counts and prefix tree.|PILOT ONLY: E80.270255, S247.5, joint3/8, triangle23.5, conflicts0. Overall FAILED_CONTROL; no arm promotion.|
+|2026-10-30 / Tier1 /398-M3|Fixed K0 source-only arm; frozen E8 prediction0.400; exact body counts and prefix tree.|PILOT ONLY: E80.296774, S240.5, joint3/8, triangle23.5, conflicts0. Overall FAILED_CONTROL; no arm promotion.|
+|2026-10-30 / Tier1 /398-LATE|Fixed K0 source-only arm; frozen E8 prediction0.200; exact body counts and prefix tree.|PILOT ONLY: E80.258333, S217.5, joint0/8, triangle23.5, conflicts0. Overall FAILED_CONTROL; no arm promotion.|
+|2026-10-30 / Tier1 /398-REFRAIN|Fixed K0 source-only arm; frozen E8 prediction0.400; exact body counts and prefix tree.|PILOT ONLY: E80.457895, S261.0, joint3/8, triangle23.5, conflicts0. Overall FAILED_CONTROL; no arm promotion.|
+|2026-10-30 / Tier1 /398-AIM|Fixed K0 source-only arm; frozen E8 prediction0.227; exact body counts and prefix tree.|PILOT ONLY: E80.157201, S218.0, joint2/8, triangle23.0, conflicts0. Overall FAILED_CONTROL; no arm promotion.|
+|2026-10-30 / Tier1 /398-PLANT|Fixed K0 source-only arm; frozen E8 prediction0.100; exact body counts and prefix tree.|PILOT ONLY: E80.178947, S221.0, joint0/8, triangle22.5, conflicts0. Overall FAILED_CONTROL; no arm promotion.|
+
 
 ## Step391 equal-plaintext value — October30,2026
 
@@ -13323,4 +13332,31 @@ The saved packet files authenticated, and independent run counters passed exhaus
 | Independent AS8/EQ8 pilot rebuild | INCOMPLETE | 82,816 toy arm/key/word cases; 4,096 face relabeling cases; historical comparison not run | Preparation only; physical routes share action/reader selection, so no independent pilot claim or gate credit. |
 
 The toy controls agree after correcting an action-ejection bug and a mistaken fixture expectation. The historical eight-group reproduction, nulls, support counting, sealed comparison and full regeneration remain unimplemented and unrun; no readable unknown text appeared.
+
+
+
+<!-- step398 administrative fold: step397_IDEAS_ROWS.md; sha256:7b0984454c35be9969426dbfc41fcb4eaecacc1d967b502922b15192c804dea7 -->
+
+# Step397 pending Tier1 rows
+
+The requested frontier admits late returns with high support: its sealed toy-only density predictor hits8/8 saved arm medians, and fixed eight-swap K0 witnesses have E8=0 and32-label triangles. The predeclared decomposition power check fails6/8, so the descriptive123% LF4 and167.5% autokey length shares are exploratory; an occupancy-only ablation also hits8/8 and no readable unknown text appeared.
+
+|Step|Hypothesis / expected observation|Test|Tier1 result|Numerical receipt|
+|---|---|---|---|---|
+|397a|LF4 loses support mainly through density; autokeys through aligned length.|Preregistered exact log decomposition on every saved original/own null, unchanged380 triangle counter.|UNCLEAR — power failed; no causal decomposition claim.|816 rows; first8 LF4 density signs6/8<7/8. Step370 positive29/32:123.0% length/−23.0% density. Autokey positive23/32:167.5%/−67.5%.|
+|397b|Support is exact occupancy of a quenched read-face walk after a fork.|General visited-set recurrence; full N6–9/A2–4 finite uniform-key enumeration for K0, LF4 k1/k2/k8 and AS lag2/3; independent simulation.|UNCLEAR — exact toy theory and controls pass, no Eye implication.|144 cells,355,558,830 exact key/word cases,14.4million Monte Carlo draws; all3SE controls pass, maxz2.796174.|
+|397c|A single toy-trained density frontier transfers to held-out arm medians.|Seal delta_hat/B=1.026708926+.059450249E−.330419440rho; fixed±15%; TC4–7 main and AS8/LC8/EQ8/CW8 pilot.|UNCLEAR — operational FRONTIER_ADMITS, not necessary trade-off law.|8/8 originals and8/8 own-null medians hit; post-test B-only and drop-E ablations each8/8.|
+|397d|Fixed per-letter action length forces late returns to lose25-label support.|Explicit legal common83-cycle plus exactly8-swap tapes; independent physical engines and380 geometry.|NOTHING — universal mandatory price refuted; source-side K0 escape exists.|N83/A27 andA30 three-body witnesses: E8=0, support32/L32, rho1–16=0 inside overlap, zero conflicts; not nine-body S2/all-floor models.|
+
+Full scope, length-parameter placement and receipts: [SUPPORT_LATENESS_TRADEOFF_20261030.md](../SUPPORT_LATENESS_TRADEOFF_20261030.md). Actual Eye overlap lengths were outside the authorized scalar allowlist, so placement is conditional on L; at L32 require density≥.78125 and overlap rho31≤7/31. No cipher SIGNAL, fit, recovery credit or actual-input run.
+
+NEXT: Test a frozen long-read-orbit K0 source arm on fresh nine-body synthetic plants, targeting all six floors while preserving late equality returns.
+
+
+
+<!-- step398 administrative fold: step401_IDEAS_ROWS.md; sha256:0b88eaabd292481b369c9b48b8418f8d3ab8e5f02d4748c20f31d63dc9e80327 -->
+
+| 401 | K0 own-null return-lag anatomy | Tier 1, FAILED_CONTROL | Six-group pilot metrics were produced before the required full serialized report/rebuild rehearsal and forecast; the 72-group census was not run. Historical median group E8 is smaller for own-null in each specified study, which means a later-shaped share. |
+
+The historical E8 medians describe the share of returns in the first eight lags, not the total early or late hit counts. The new accounting cannot be interpreted because the required pre-pilot workflow was incomplete, and the saved pilot receives no credit.
 

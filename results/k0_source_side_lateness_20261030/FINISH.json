@@ -1,0 +1,24 @@
+{
+  "status": "COMPLETE_WITH_MANDATED_STOP",
+  "verdict": "FAILED_CONTROL",
+  "main": "NOT_RUN: baseline gate forbids main",
+  "elapsed_seconds": 1479.92174,
+  "stages": {
+    "setup": "PASS under30minutes",
+    "toy": "augmented kernel PASS; unrestrictedQ-only premise refuted; under60minutes",
+    "pilot": "complete under60minutes; mandatory baseline gate FAIL",
+    "main": "0groups; prohibited byfailedgate",
+    "interpretation": "complete under15minutes"
+  },
+  "reproduction": {
+    "status": "PASS",
+    "new_trials": 0,
+    "groups": 8,
+    "originals": 64,
+    "nulls": 64,
+    "closed_stream_hashes_match": true,
+    "all_published_tables_match": true,
+    "task_verdict": "FAILED_CONTROL",
+    "main_run": false
+  }
+}
