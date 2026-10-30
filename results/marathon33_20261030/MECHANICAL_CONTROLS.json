@@ -1,0 +1,857 @@
+{
+  "status": "PASS",
+  "arms": {
+    "R_BATCH_SUM": {
+      "codec_words": 45012,
+      "codec_characters": 360536,
+      "doubles": 0,
+      "second_mismatches": 0,
+      "decode_mismatches": 0,
+      "same_phase_cases": 83968,
+      "same_phase_violations": 0,
+      "cross_phase_cases": 251904,
+      "cross_phase_violations": 193756,
+      "toys": [
+        {
+          "N": 7,
+          "same_phase_cases": 18432,
+          "same_phase_violations": 0,
+          "cross_phase_cases": 55296,
+          "cross_phase_violations": 43740,
+          "witness": {
+            "word": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "phases": [
+              0,
+              3
+            ],
+            "starts": [
+              0,
+              0
+            ],
+            "after_settling_outputs": [
+              [
+                2,
+                3,
+                2,
+                3,
+                2
+              ],
+              [
+                1,
+                2,
+                3,
+                2,
+                3
+              ]
+            ],
+            "contradiction": {
+              "tick": 2,
+              "left": 2,
+              "right": 3,
+              "prior_right": 1
+            }
+          }
+        },
+        {
+          "N": 8,
+          "same_phase_cases": 32768,
+          "same_phase_violations": 0,
+          "cross_phase_cases": 98304,
+          "cross_phase_violations": 75008,
+          "witness": {
+            "word": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "phases": [
+              0,
+              3
+            ],
+            "starts": [
+              0,
+              0
+            ],
+            "after_settling_outputs": [
+              [
+                2,
+                3,
+                2,
+                3,
+                2
+              ],
+              [
+                1,
+                2,
+                3,
+                2,
+                3
+              ]
+            ],
+            "contradiction": {
+              "tick": 2,
+              "left": 2,
+              "right": 3,
+              "prior_right": 1
+            }
+          }
+        },
+        {
+          "N": 9,
+          "same_phase_cases": 32768,
+          "same_phase_violations": 0,
+          "cross_phase_cases": 98304,
+          "cross_phase_violations": 75008,
+          "witness": {
+            "word": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "phases": [
+              0,
+              3
+            ],
+            "starts": [
+              0,
+              0
+            ],
+            "after_settling_outputs": [
+              [
+                2,
+                3,
+                2,
+                3,
+                2
+              ],
+              [
+                1,
+                2,
+                3,
+                2,
+                3
+              ]
+            ],
+            "contradiction": {
+              "tick": 2,
+              "left": 2,
+              "right": 3,
+              "prior_right": 1
+            }
+          }
+        }
+      ],
+      "conditional_mask": [
+        {
+          "N": 7,
+          "source_law": "Shared alternating24, independent uniform binary4 left block and complement right, shared uniform binary4, another independent uniform4/complement fork, shared alternating13.",
+          "exact_mask_numerator": 576,
+          "exact_mask_denominator": 4096,
+          "constructed_0101_1010_probability": 1,
+          "source_law_is_not_TB3": true
+        },
+        {
+          "N": 8,
+          "source_law": "Shared alternating24, independent uniform binary4 left block and complement right, shared uniform binary4, another independent uniform4/complement fork, shared alternating13.",
+          "exact_mask_numerator": 1024,
+          "exact_mask_denominator": 4096,
+          "constructed_0101_1010_probability": 1,
+          "source_law_is_not_TB3": true
+        },
+        {
+          "N": 9,
+          "source_law": "Shared alternating24, independent uniform binary4 left block and complement right, shared uniform binary4, another independent uniform4/complement fork, shared alternating13.",
+          "exact_mask_numerator": 1024,
+          "exact_mask_denominator": 4096,
+          "constructed_0101_1010_probability": 1,
+          "source_law_is_not_TB3": true
+        }
+      ],
+      "native_witness": {
+        "period": [
+          1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "discarded": 256,
+        "checked": 1744,
+        "contradiction": {
+          "tick": 2,
+          "left": 22,
+          "right": 26,
+          "prior_right": 18
+        },
+        "second_match": true
+      }
+    },
+    "R_BATCH_XOR": {
+      "codec_words": 24552,
+      "codec_characters": 196656,
+      "doubles": 0,
+      "second_mismatches": 0,
+      "decode_mismatches": 0,
+      "same_phase_cases": 24576,
+      "same_phase_violations": 0,
+      "cross_phase_cases": 73728,
+      "cross_phase_violations": 55296,
+      "toys": [
+        {
+          "N": 7,
+          "same_phase_cases": 8192,
+          "same_phase_violations": 0,
+          "cross_phase_cases": 24576,
+          "cross_phase_violations": 18432,
+          "witness": {
+            "word": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "phases": [
+              0,
+              3
+            ],
+            "starts": [
+              0,
+              0
+            ],
+            "after_settling_outputs": [
+              [
+                2,
+                3,
+                2,
+                3,
+                2
+              ],
+              [
+                1,
+                2,
+                3,
+                2,
+                3
+              ]
+            ],
+            "contradiction": {
+              "tick": 2,
+              "left": 2,
+              "right": 3,
+              "prior_right": 1
+            }
+          }
+        },
+        {
+          "N": 8,
+          "same_phase_cases": 8192,
+          "same_phase_violations": 0,
+          "cross_phase_cases": 24576,
+          "cross_phase_violations": 18432,
+          "witness": {
+            "word": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "phases": [
+              0,
+              3
+            ],
+            "starts": [
+              0,
+              0
+            ],
+            "after_settling_outputs": [
+              [
+                2,
+                3,
+                2,
+                3,
+                2
+              ],
+              [
+                1,
+                2,
+                3,
+                2,
+                3
+              ]
+            ],
+            "contradiction": {
+              "tick": 2,
+              "left": 2,
+              "right": 3,
+              "prior_right": 1
+            }
+          }
+        },
+        {
+          "N": 9,
+          "same_phase_cases": 8192,
+          "same_phase_violations": 0,
+          "cross_phase_cases": 24576,
+          "cross_phase_violations": 18432,
+          "witness": {
+            "word": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "phases": [
+              0,
+              3
+            ],
+            "starts": [
+              0,
+              0
+            ],
+            "after_settling_outputs": [
+              [
+                2,
+                3,
+                2,
+                3,
+                2
+              ],
+              [
+                1,
+                2,
+                3,
+                2,
+                3
+              ]
+            ],
+            "contradiction": {
+              "tick": 2,
+              "left": 2,
+              "right": 3,
+              "prior_right": 1
+            }
+          }
+        }
+      ],
+      "conditional_mask": [
+        {
+          "N": 7,
+          "source_law": "Shared alternating24, independent uniform binary4 left block and complement right, shared uniform binary4, another independent uniform4/complement fork, shared alternating13.",
+          "exact_mask_numerator": 4096,
+          "exact_mask_denominator": 4096,
+          "constructed_0101_1010_probability": 1,
+          "source_law_is_not_TB3": true
+        },
+        {
+          "N": 8,
+          "source_law": "Shared alternating24, independent uniform binary4 left block and complement right, shared uniform binary4, another independent uniform4/complement fork, shared alternating13.",
+          "exact_mask_numerator": 4096,
+          "exact_mask_denominator": 4096,
+          "constructed_0101_1010_probability": 1,
+          "source_law_is_not_TB3": true
+        },
+        {
+          "N": 9,
+          "source_law": "Shared alternating24, independent uniform binary4 left block and complement right, shared uniform binary4, another independent uniform4/complement fork, shared alternating13.",
+          "exact_mask_numerator": 4096,
+          "exact_mask_denominator": 4096,
+          "constructed_0101_1010_probability": 1,
+          "source_law_is_not_TB3": true
+        }
+      ],
+      "native_witness": {
+        "period": [
+          0,
+          1,
+          1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "discarded": 256,
+        "checked": 1744,
+        "contradiction": {
+          "tick": 2,
+          "left": 0,
+          "right": 0,
+          "prior_left": 2
+        },
+        "second_match": true
+      }
+    },
+    "R_BATCH_MOMENT": {
+      "codec_words": 45012,
+      "codec_characters": 360536,
+      "doubles": 0,
+      "second_mismatches": 0,
+      "decode_mismatches": 0,
+      "same_phase_cases": 83968,
+      "same_phase_violations": 0,
+      "cross_phase_cases": 251904,
+      "cross_phase_violations": 199584,
+      "toys": [
+        {
+          "N": 7,
+          "same_phase_cases": 18432,
+          "same_phase_violations": 0,
+          "cross_phase_cases": 55296,
+          "cross_phase_violations": 44064,
+          "witness": {
+            "word": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "phases": [
+              0,
+              3
+            ],
+            "starts": [
+              0,
+              0
+            ],
+            "after_settling_outputs": [
+              [
+                4,
+                5,
+                4,
+                5,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                2,
+                3
+              ]
+            ],
+            "contradiction": {
+              "tick": 2,
+              "left": 4,
+              "right": 3,
+              "prior_right": 1
+            }
+          }
+        },
+        {
+          "N": 8,
+          "same_phase_cases": 32768,
+          "same_phase_violations": 0,
+          "cross_phase_cases": 98304,
+          "cross_phase_violations": 77760,
+          "witness": {
+            "word": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "phases": [
+              0,
+              3
+            ],
+            "starts": [
+              0,
+              0
+            ],
+            "after_settling_outputs": [
+              [
+                4,
+                5,
+                4,
+                5,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                2,
+                3
+              ]
+            ],
+            "contradiction": {
+              "tick": 2,
+              "left": 4,
+              "right": 3,
+              "prior_right": 1
+            }
+          }
+        },
+        {
+          "N": 9,
+          "same_phase_cases": 32768,
+          "same_phase_violations": 0,
+          "cross_phase_cases": 98304,
+          "cross_phase_violations": 77760,
+          "witness": {
+            "word": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "phases": [
+              0,
+              3
+            ],
+            "starts": [
+              0,
+              0
+            ],
+            "after_settling_outputs": [
+              [
+                4,
+                5,
+                4,
+                5,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                2,
+                3
+              ]
+            ],
+            "contradiction": {
+              "tick": 2,
+              "left": 4,
+              "right": 3,
+              "prior_right": 1
+            }
+          }
+        }
+      ],
+      "conditional_mask": [
+        {
+          "N": 7,
+          "source_law": "Shared alternating24, independent uniform binary4 left block and complement right, shared uniform binary4, another independent uniform4/complement fork, shared alternating13.",
+          "exact_mask_numerator": 576,
+          "exact_mask_denominator": 4096,
+          "constructed_0101_1010_probability": 1,
+          "source_law_is_not_TB3": true
+        },
+        {
+          "N": 8,
+          "source_law": "Shared alternating24, independent uniform binary4 left block and complement right, shared uniform binary4, another independent uniform4/complement fork, shared alternating13.",
+          "exact_mask_numerator": 1024,
+          "exact_mask_denominator": 4096,
+          "constructed_0101_1010_probability": 1,
+          "source_law_is_not_TB3": true
+        },
+        {
+          "N": 9,
+          "source_law": "Shared alternating24, independent uniform binary4 left block and complement right, shared uniform binary4, another independent uniform4/complement fork, shared alternating13.",
+          "exact_mask_numerator": 1024,
+          "exact_mask_denominator": 4096,
+          "constructed_0101_1010_probability": 1,
+          "source_law_is_not_TB3": true
+        }
+      ],
+      "native_witness": {
+        "period": [
+          1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "discarded": 256,
+        "checked": 1744,
+        "contradiction": {
+          "tick": 2,
+          "left": 32,
+          "right": 38,
+          "prior_right": 26
+        },
+        "second_match": true
+      }
+    },
+    "D_BATCH_SUM": {
+      "codec_words": 12276,
+      "codec_characters": 98328,
+      "doubles": 0,
+      "second_mismatches": 0,
+      "decode_mismatches": 0,
+      "same_phase_cases": 98304,
+      "same_phase_violations": 0,
+      "cross_phase_cases": 294912,
+      "cross_phase_violations": 213760,
+      "toys": [
+        {
+          "N": 7,
+          "same_phase_cases": 32768,
+          "same_phase_violations": 0,
+          "cross_phase_cases": 98304,
+          "cross_phase_violations": 69632,
+          "witness": {
+            "word": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "phases": [
+              0,
+              1
+            ],
+            "starts": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "after_settling_outputs": [
+              [
+                4,
+                1,
+                0,
+                1,
+                0
+              ],
+              [
+                1,
+                0,
+                1,
+                0,
+                1
+              ]
+            ],
+            "contradiction": {
+              "tick": 2,
+              "left": 0,
+              "right": 1,
+              "prior_left": 4
+            }
+          }
+        },
+        {
+          "N": 8,
+          "same_phase_cases": 32768,
+          "same_phase_violations": 0,
+          "cross_phase_cases": 98304,
+          "cross_phase_violations": 81792,
+          "witness": {
+            "word": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "phases": [
+              0,
+              1
+            ],
+            "starts": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "after_settling_outputs": [
+              [
+                0,
+                7,
+                0,
+                5,
+                0
+              ],
+              [
+                7,
+                0,
+                5,
+                0,
+                5
+              ]
+            ],
+            "contradiction": {
+              "tick": 2,
+              "left": 0,
+              "right": 5,
+              "prior_right": 7
+            }
+          }
+        },
+        {
+          "N": 9,
+          "same_phase_cases": 32768,
+          "same_phase_violations": 0,
+          "cross_phase_cases": 98304,
+          "cross_phase_violations": 62336,
+          "witness": {
+            "word": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "phases": [
+              0,
+              1
+            ],
+            "starts": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "after_settling_outputs": [
+              [
+                2,
+                7,
+                4,
+                1,
+                4
+              ],
+              [
+                7,
+                4,
+                1,
+                4,
+                1
+              ]
+            ],
+            "contradiction": {
+              "tick": 3,
+              "left": 1,
+              "right": 4,
+              "prior_left": 7
+            }
+          }
+        }
+      ],
+      "conditional_mask": [
+        {
+          "N": 7,
+          "source_law": "Shared alternating24, independent uniform binary4 left block and complement right, shared uniform binary4, another independent uniform4/complement fork, shared alternating13.",
+          "exact_mask_numerator": 676,
+          "exact_mask_denominator": 4096,
+          "constructed_0101_1010_probability": 1,
+          "source_law_is_not_TB3": true
+        },
+        {
+          "N": 8,
+          "source_law": "Shared alternating24, independent uniform binary4 left block and complement right, shared uniform binary4, another independent uniform4/complement fork, shared alternating13.",
+          "exact_mask_numerator": 1024,
+          "exact_mask_denominator": 4096,
+          "constructed_0101_1010_probability": 1,
+          "source_law_is_not_TB3": true
+        },
+        {
+          "N": 9,
+          "source_law": "Shared alternating24, independent uniform binary4 left block and complement right, shared uniform binary4, another independent uniform4/complement fork, shared alternating13.",
+          "exact_mask_numerator": 1024,
+          "exact_mask_denominator": 4096,
+          "constructed_0101_1010_probability": 1,
+          "source_law_is_not_TB3": true
+        }
+      ],
+      "native_witness": {
+        "period": [
+          1
+        ],
+        "phases": [
+          0,
+          2
+        ],
+        "discarded": 256,
+        "checked": 1744,
+        "contradiction": {
+          "tick": 2,
+          "left": 60,
+          "right": 40,
+          "prior_right": 4
+        },
+        "second_match": true
+      }
+    }
+  },
+  "scope": "Declared seeded public tapes, all words/states/phases as specified; not all N! keys. Structural proofs cover the admitted tape family.",
+  "mutations": [
+    "commit-every-tick mutant rejected"
+  ]
+}

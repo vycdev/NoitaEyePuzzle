@@ -1,0 +1,128 @@
+{
+  "arm_rule": "Frozen priority R_BATCH_SUM,R_BATCH_XOR,R_BATCH_MOMENT,D_BATCH_SUM; admit phase-conditional covariance to Eye check; drop any arm with same-phase violation. Cross-phase violations are findings, not repairable controls. If none remain, NO_COVARIANT_ARM.",
+  "arms": [
+    "R_BATCH_SUM",
+    "R_BATCH_XOR",
+    "R_BATCH_MOMENT",
+    "D_BATCH_SUM"
+  ],
+  "cap_seconds": 14400,
+  "concentration": "Within lag1..32 postfork per-pair returns; fixed pair(0,1)+(6,8); selected two largest pair counts; tail share>=29/66, S2>0; whole groups unit.",
+  "corner": {
+    "S2": [
+      45,
+      95
+    ],
+    "occupancy_1_4_max": 0.041666666666666664,
+    "occupancy_5_8_min": 0.05555555555555555,
+    "zero_triangle_conflicts": true
+  },
+  "excluded": "No632 rail grid fitted/retuned; R_6_3 reference only. No642 results,548/523/475/504/511/599 arms as experimental candidates, no LF repair,589 register-size census or source-law changes.",
+  "eye": {
+    "K0_base": 650100000,
+    "K0_n": 64,
+    "access": "One raw messages.json read after all Stage2 controls; no hash, key, plaintext, output labels or arrows saved. Only canonical count/starts/residues; require18 maps.",
+    "keep": "Strict batch arms require Eye concentration strictly greater than K0 central95 upper AND residue0 uniquely modal; otherwise drop all strict batch arms. Even a pass is conditional evidence, not proof all detected maps are guaranteed.",
+    "reference": "Fresh EN32/FI32 groups, balanced books, canonical detector; central95 order-statistic interval [sorted index1,index62], freeze before Eye read.",
+    "statistic": "max residue count / number of canonical passages; also report all four residues and every passage pair/starts. Residue is (other_start-start) mod4."
+  },
+  "floors": {
+    "closures": 69,
+    "extras": 13,
+    "noncommuting": 119,
+    "passages": 18,
+    "triangle_agreements": 25
+  },
+  "host": {
+    "D_BATCH_SUM": "Context",
+    "R_BATCH_MOMENT": "Unknown",
+    "R_BATCH_SUM": "Unknown",
+    "R_BATCH_XOR": "Unknown"
+  },
+  "input_safety": "No forbidden step results, scratch/private fixture, game, other-process or system settings access.",
+  "main": {
+    "base": 650300000,
+    "fallback": "If doubled runtime forces256 and whole power<.80, complete cohort DESCRIPTIVE_ONLY and no verdict above NONE.",
+    "fallback_n": 256,
+    "n": 512,
+    "threshold": "7n/64",
+    "validation": "All corners plus first8EN/8FI per arm reencrypt/decode independently;16balanced blocks slow recount; null no-double/protected-block check; empty rebuild canonical JSON.",
+    "whole_power": "exact shared-arm conditional paired corner power at arm9/64,K02/128,null1/128 times independent joint gate with each joint probability51/128; >=.80"
+  },
+  "mask": "Equality positions0..48 exactly24 equal,4 unequal,4 equal,4 unequal,13 equal; do not constrain remainder.",
+  "namespace": 650000000,
+  "one_worker": true,
+  "pilot": {
+    "base": 650200000,
+    "concentration_power": "Exact whole concentration route rule at n512, arm tail probability.10, K0.004, own-null.004; count>=ceil(.05*n), paired p<=.01 vsK0 and arm count>own-null; >=.80 required.",
+    "en": 32,
+    "fi": 32,
+    "instrument": "Exact two-sided paired sign-flip K0-null noncommutation p<=.05; first16 predeclared pairs give the exact instrument; full64 selection scores excluded from main.",
+    "kills": "Any double; joints0/64 with K0>=8/64",
+    "n": 64,
+    "select": "At most2; descending natural exact mask rate, descending concentration-tail rate, descending corners, descending joints, frozen priority; retain best mask/concentration route; retain one non-deck if surviving."
+  },
+  "repair_budget": {
+    "formatting_only": 3,
+    "logic_numerical": 1,
+    "second_logic": "FAILED_CONTROL"
+  },
+  "reserve_seconds": 1200,
+  "row_order": [
+    "K0",
+    "K0_NULL",
+    "QT_TC6_3",
+    "QT_TC6_3_NULL",
+    "R_6_3",
+    "R_6_3_NULL",
+    "R_BATCH_SUM",
+    "R_BATCH_SUM_NULL",
+    "R_BATCH_XOR",
+    "R_BATCH_XOR_NULL",
+    "R_BATCH_MOMENT",
+    "R_BATCH_MOMENT_NULL",
+    "D_BATCH_SUM",
+    "D_BATCH_SUM_NULL"
+  ],
+  "source": "632 unchanged TB3/A+BE3, nine authenticated public books; EDIT_NAMESPACE650000000",
+  "stages_minutes": [
+    60,
+    45,
+    40
+  ],
+  "step": 650,
+  "toy": {
+    "A": 2,
+    "N": [
+      7,
+      8,
+      9
+    ],
+    "covariance": "all binary common words length9, all phase pairs, all scalar-state pairs; ignore first4 outputs; count mapping or inverse-map contradictions. For deck enumerate all two-letter prefixes and all phases with seeded key. Also recurrent periodic witness search.",
+    "phases": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "words": "all binary words lengths0..9"
+  },
+  "verdict_order": [
+    "FAILED_CONTROL",
+    "UNPOWERED",
+    "NO_COVARIANT_ARM",
+    "DOUBLES_KILL",
+    "FLOOR_KILL",
+    "NULL_REACHES if arm corners>=1 and null>=arm",
+    "CANDIDATE",
+    "PARTIAL",
+    "FLOOR_TRADEOFF",
+    "NONE"
+  ],
+  "weights": {
+    "CANDIDATE": "host+3,Heavy-2,next-largest-other-1",
+    "NONE": "Heavy+1,Unknown-1",
+    "PARTIAL": "host+1,Heavy-1",
+    "others": "none"
+  }
+}

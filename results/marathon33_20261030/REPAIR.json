@@ -1,0 +1,8 @@
+{
+  "utc": "2026-10-30T10:25:20.659464+00:00",
+  "logic_repairs_used": 1,
+  "cause": "Finalizer FLOOR_TRADEOFF fixture allowed80 corners but only8 joints, an impossible input summary. Discovered in own audit after first passing control run, before phase reference or Eye.",
+  "fix": "Require every corner to be joint; fixture now has128 joints and80 corners versus K0 256 joints, preserving the intended tradeoff. No experimental arm, source, threshold, statistic or observed result changed.",
+  "replay": "All Stage2 controls rerun from empty owned physical storage; old control artifacts retained under generated/pre_repair.",
+  "remaining_logic_repairs": 0
+}

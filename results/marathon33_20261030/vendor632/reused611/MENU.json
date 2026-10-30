@@ -1,0 +1,310 @@
+{
+  "new_count": 6,
+  "personas": [
+    "Basketry base-weave planner",
+    "Harp pedal technician",
+    "Hydraulic spool-valve designer",
+    "Tubular-key locksmith"
+  ],
+  "rejected_personas": "Railway/Jacquard/compositor already M8B/M9; canal already M30; M31 exclusions honored",
+  "rows": [
+    {
+      "citations": [
+        {
+          "file": "notes/IDEAS.md",
+          "line": 64,
+          "text": "|2026-10-30 / Tier1 / IM31-PIPE_SUM|Emit D[2((a+sum(pending letters+1)) mod41)]; commit D <- D S T_(oldest); pending d-letter FIFO. d=2,4,6. New scoped; nearest IM21-LF4 / IM16-BD.|UNPOWERED pilot. Finite-context covariance afterd common letters;0 extra secret action bits,0 inferred bits. [Report](MARATHON31_DELAYED_COMMIT_20261030.md).|"
+        }
+      ],
+      "covariance": "Common contexts equal after d common letters; subsequent identical right actions give E=sigma D forever. No guard. Current-index tapes settle immediately.",
+      "deduced_bits": 0,
+      "frozen_delay": 0,
+      "id": "SND",
+      "mechanical_action_bits": "b per letter",
+      "mechanical_deck_bits": "log2(83!) formal, naming gauge",
+      "nearest": "548 PIPE_SUM / 582 RAIL; IM12-W2",
+      "novelty": "new",
+      "novelty_reason": "The sharp constrained maximum, independent 20+21 full matchings replaces the public two-edge rail action; no prior complete no-double matching prior.",
+      "persona": "Hydraulic spool-valve designer",
+      "rule": "Independent maximal matchings of X41 and Y42; U_a=S T_a. Queued sum reader; d selected from 0,2,3 by frozen surrogate distance.",
+      "stage2": "Exhaustive N7-N9 for four kept families only; other rows proof/catalogue only, zero empirical coverage",
+      "status": "FORECAST",
+      "structural_no_double": true
+    },
+    {
+      "citations": [
+        {
+          "file": "notes/IDEAS.md",
+          "line": 576,
+          "text": "|2026-10-30 / Tier1 / IM23-NA41|Directed-arc action representation; new; closest IM22-AX7 unordered-pair representation; IM15-DU duplicated rails|Catalogue only|UNCLEAR / NOT RUN;0 packets and0 negative coverage. [Report](MARATHON23_LATE_RETURNS_NO_READER_20261030.md). Synthetic only; no Eye fit, cipher identity, family exclusion or recovery credit.|"
+        },
+        {
+          "file": "notes/IDEAS.md",
+          "line": 3296,
+          "text": "| 2026-10-29 / Tier1 / IM15-DU | Duplicated defect rails: Apply the same fixed local letter permutation to two equal site rails plus a separate odd spare cycle. Fixed letters preserve copied maps. Correlated rails can create quiet paths and long runs, increasing S2; one spare transfer could keep b near baseline and delay E8. Prime eighty-three forces an explicit spare convention, so the idea is less cheap. | NOT RUN | UNCLEAR / UNTESTED;0packets,0negativecoverage | TI has separate time-interleaved decks; this is one deck with diagonal paired site actions, not multiple reader banks. |"
+        }
+      ],
+      "covariance": "Common contexts equal after d common letters; subsequent identical right actions give E=sigma D forever. No guard. Current-index tapes settle immediately.",
+      "deduced_bits": 0,
+      "frozen_delay": 2,
+      "id": "BRIDGE",
+      "mechanical_action_bits": "b per letter",
+      "mechanical_deck_bits": "log2(83!) formal, naming gauge",
+      "nearest": "IM15-DU; 548 PIPE_SUM",
+      "novelty": "new",
+      "novelty_reason": "One legal cross-rail port derived from the exact forbidden-read condition, unlike the separate odd spare cycle or unrestricted sparse crosses.",
+      "persona": "Hydraulic spool-valve designer",
+      "rule": "Each a pairs random x in X with81; pair all remaining40 X and maximal remaining41 Y, U_a=S T_a; d=2.",
+      "stage2": "Exhaustive N7-N9 for four kept families only; other rows proof/catalogue only, zero empirical coverage",
+      "status": "FORECAST",
+      "structural_no_double": true
+    },
+    {
+      "citations": [
+        {
+          "file": "notes/IDEAS.md",
+          "line": 3295,
+          "text": "| 2026-10-29 / Tier1 / IM15-EC | Edge-colour circuit: A letter is a fixed ordered product of two of five perfect matchings on a quenched cubic-plus graph. Passage maps survive without a clock or history switch. Large structured support could reduce S2 and E8, while graph bottlenecks lengthen runs and preserve b; the direction depends on the graph and no parameter is selected here. | NOT RUN | UNCLEAR / UNTESTED;0packets,0negativecoverage | O1 butterfly has layered xor topology; a sparse edge-coloured nonbinary graph is a different fixed circuit prior. |"
+        }
+      ],
+      "covariance": "Common contexts equal after d common letters; subsequent identical right actions give E=sigma D forever. No guard. Current-index tapes settle immediately.",
+      "deduced_bits": 0,
+      "frozen_delay": 2,
+      "id": "WEAVE",
+      "mechanical_action_bits": "base b; conditional sum log2[C(e,16)*16!/(2^8*8!)*2^8] for e20,21; upper bound only",
+      "mechanical_deck_bits": "log2(83!) formal, naming gauge",
+      "nearest": "IM15-EC / IM22-DP8 / IM22-NT8",
+      "novelty": "new",
+      "novelty_reason": "Fixed-weight edge switches within a maximum matching, preserving its edge count and no-double invariant, rather than subset activation or product of graph matchings.",
+      "persona": "Basketry base-weave planner",
+      "rule": "Draw one common maximal matching per rail. For each letter independently choose8 disjoint pairs of base edges per rail and cross-repair their four endpoints. Keep other edges; d=2.",
+      "stage2": "Exhaustive N7-N9 for four kept families only; other rows proof/catalogue only, zero empirical coverage",
+      "status": "FORECAST",
+      "structural_no_double": true
+    },
+    {
+      "citations": [
+        {
+          "file": "notes/IDEAS.md",
+          "line": 576,
+          "text": "|2026-10-30 / Tier1 / IM23-NA41|Directed-arc action representation; new; closest IM22-AX7 unordered-pair representation; IM15-DU duplicated rails|Catalogue only|UNCLEAR / NOT RUN;0 packets and0 negative coverage. [Report](MARATHON23_LATE_RETURNS_NO_READER_20261030.md). Synthetic only; no Eye fit, cipher identity, family exclusion or recovery credit.|"
+        },
+        {
+          "file": "notes/IDEAS.md",
+          "line": 3296,
+          "text": "| 2026-10-29 / Tier1 / IM15-DU | Duplicated defect rails: Apply the same fixed local letter permutation to two equal site rails plus a separate odd spare cycle. Fixed letters preserve copied maps. Correlated rails can create quiet paths and long runs, increasing S2; one spare transfer could keep b near baseline and delay E8. Prime eighty-three forces an explicit spare convention, so the idea is less cheap. | NOT RUN | UNCLEAR / UNTESTED;0packets,0negativecoverage | TI has separate time-interleaved decks; this is one deck with diagonal paired site actions, not multiple reader banks. |"
+        }
+      ],
+      "covariance": "Common contexts equal after d common letters; subsequent identical right actions give E=sigma D forever. No guard. Current-index tapes settle immediately.",
+      "deduced_bits": 0,
+      "frozen_delay": 2,
+      "id": "LIFT",
+      "mechanical_action_bits": "log2 M(41,20) per letter",
+      "mechanical_deck_bits": "log2(83!) formal, naming gauge",
+      "nearest": "IM15-DU; 548 PIPE_SUM",
+      "novelty": "extension",
+      "novelty_reason": "Shared matching is an explicit duplicated-rail extension; no new broad mechanism credit.",
+      "persona": "Basketry base-weave planner",
+      "rule": "Choose one matching of41 addresses; lift every edge to both rails, and pair the unmatched Y address with82. d=2.",
+      "stage2": "Exhaustive N7-N9 for four kept families only; other rows proof/catalogue only, zero empirical coverage",
+      "status": "FORECAST",
+      "structural_no_double": true
+    },
+    {
+      "citations": [
+        {
+          "file": "notes/IDEAS.md",
+          "line": 3195,
+          "text": "| 2026-10-29 / Tier1 / IM16-VP | Alternating valve ports: A two-letter context names one of three keyed dense bipartite port matchings; current letter selects a product of two, legally conditioned. If paired contexts match, both permutation states right-compose the same U, so G2 G1^-1 is a fixed output relabelling under every next letter; 2 common decoded letters synchronize the sliding context. A two-stage port crossing should reduce early occupancy while preserving biased residence times. | NOT RUN;0packets,0negativecoverage | UNCLEAR / UNTESTED | AT is one fixed adjacent matching and B4 a fixed portal action; here port choice is synchronized context dependent. |"
+        }
+      ],
+      "covariance": "Common contexts equal after d common letters; subsequent identical right actions give E=sigma D forever. No guard. Current-index tapes settle immediately.",
+      "deduced_bits": 0,
+      "frozen_delay": 0,
+      "id": "SAFE_PERM",
+      "mechanical_action_bits": "log2[42!*42!]; label gauge separate",
+      "mechanical_deck_bits": "log2(83!) formal, naming gauge",
+      "nearest": "IM16-VP; 490 T3",
+      "novelty": "new",
+      "novelty_reason": "Complete bank-avoiding action prior for unequal41/42 sizes, not keyed three-port bipartite context choices or rotations.",
+      "persona": "Tubular-key locksmith",
+      "rule": "Uniform U_a with U_a(X) subset Y, using random injection X->Y and independent bijection Y to remaining sites. Read fixed2a; d=0.",
+      "stage2": "Exhaustive N7-N9 for four kept families only; other rows proof/catalogue only, zero empirical coverage",
+      "status": "CATALOGUE_ONLY",
+      "structural_no_double": true
+    },
+    {
+      "citations": [
+        {
+          "file": "notes/IDEAS.md",
+          "line": 576,
+          "text": "|2026-10-30 / Tier1 / IM23-NA41|Directed-arc action representation; new; closest IM22-AX7 unordered-pair representation; IM15-DU duplicated rails|Catalogue only|UNCLEAR / NOT RUN;0 packets and0 negative coverage. [Report](MARATHON23_LATE_RETURNS_NO_READER_20261030.md). Synthetic only; no Eye fit, cipher identity, family exclusion or recovery credit.|"
+        },
+        {
+          "file": "notes/IDEAS.md",
+          "line": 3296,
+          "text": "| 2026-10-29 / Tier1 / IM15-DU | Duplicated defect rails: Apply the same fixed local letter permutation to two equal site rails plus a separate odd spare cycle. Fixed letters preserve copied maps. Correlated rails can create quiet paths and long runs, increasing S2; one spare transfer could keep b near baseline and delay E8. Prime eighty-three forces an explicit spare convention, so the idea is less cheap. | NOT RUN | UNCLEAR / UNTESTED;0packets,0negativecoverage | TI has separate time-interleaved decks; this is one deck with diagonal paired site actions, not multiple reader banks. |"
+        }
+      ],
+      "covariance": "Common contexts equal after d common letters; subsequent identical right actions give E=sigma D forever. No guard. Current-index tapes settle immediately.",
+      "deduced_bits": 0,
+      "frozen_delay": 2,
+      "id": "RESERVOIR82",
+      "mechanical_action_bits": "2 log2(41!) per letter",
+      "mechanical_deck_bits": "log2(83!) formal, naming gauge",
+      "nearest": "IM15-DU; IM16-PR",
+      "novelty": "new",
+      "novelty_reason": "Exact two-way crossbar on82 active sites with an inert83rd card. Predicts an impossible-to-hide absent label; differs from DU odd spare cycle.",
+      "persona": "Tubular-key locksmith",
+      "rule": "Keep82 fixed; X=even0..80,Y=odd1..81; choose arbitrary bijections X->Y and Y->X for each U_a; read X and d=2 queued sum.",
+      "stage2": "Exhaustive N7-N9 for four kept families only; other rows proof/catalogue only, zero empirical coverage",
+      "status": "CATALOGUE_ONLY",
+      "structural_no_double": true
+    },
+    {
+      "citations": [
+        {
+          "file": "notes/IDEAS.md",
+          "line": 580,
+          "text": "|2026-10-30 / Tier1 / IM23-IB8|Interval-bound action flow; new; closest IM15-PC six porous chambers; IM16-BA nested flags|Catalogue only|UNCLEAR / NOT RUN;0 packets and0 negative coverage. [Report](MARATHON23_LATE_RETURNS_NO_READER_20261030.md). Synthetic only; no Eye fit, cipher identity, family exclusion or recovery credit.|"
+        },
+        {
+          "file": "notes/IDEAS.md",
+          "line": 3289,
+          "text": "| 2026-10-29 / Tier1 / IM15-PC | Six porous chambers: Split the forty-one and forty-two site regions into three chambers each; common within-chamber mixing and one portal cycle connect all six, while each letter has sixteen mostly within-chamber swaps. The actions remain fixed and noncommuting, so copied passages retain a fixed label map. Metastable chamber occupancy can make return runs longer, raise S2 and b, and spread late returns enough to lower E8. More than two effective classes may overshoot flatness, so all card scalars must be reported. | 32paired originals/key-shuffles versus freshsame-source/base-keyTB3;screen128 onlyifpass | Pilot32 meanLmaxshift-0.28125,Holm3p0.891719,structure27/30/29/28/27/24;STOP | TC has two regions; B4 has one cross-region receptor with dense whole-region mixing. Here there are six mesoscopic random chambers and one six-way common portal cycle, with no four-site fixed core or selected action bank. |"
+        }
+      ],
+      "covariance": "Common contexts equal after d common letters; subsequent identical right actions give E=sigma D forever. No guard. Current-index tapes settle immediately.",
+      "deduced_bits": 0,
+      "frozen_delay": 2,
+      "id": "THREE_SHED",
+      "mechanical_action_bits": "3 log2(27!) per letter; no FI capacity",
+      "mechanical_deck_bits": "log2(83!) formal, naming gauge",
+      "nearest": "IM15-PC; IM15-DU",
+      "novelty": "new",
+      "novelty_reason": "A three-cycle no-double bank certificate and explicit FI capacity failure, not arbitrary six porous chambers.",
+      "persona": "Harp pedal technician",
+      "rule": "Use three disjoint27-site banks plus2 inert sites; S advances bank cyclically, T_a independent bankwise permutations, read0..26. FI30 has no injective bank: reject before groups. d=2.",
+      "stage2": "Exhaustive N7-N9 for four kept families only; other rows proof/catalogue only, zero empirical coverage",
+      "status": "CATALOGUE_ONLY",
+      "structural_no_double": true
+    },
+    {
+      "citations": [
+        {
+          "file": "notes/IDEAS.md",
+          "line": 14417,
+          "text": "|IM26-RF: localized reflection window (extension)|PILOT_STOP; synthetic toy/pilot scope in [report](MARATHON26_RETURN_TIMING_20261030.md). No Eye fit or recovery credit.|"
+        }
+      ],
+      "covariance": "Common contexts equal after d common letters; subsequent identical right actions give E=sigma D forever. No guard. Current-index tapes settle immediately.",
+      "deduced_bits": 0,
+      "frozen_delay": 0,
+      "id": "REFLECT",
+      "mechanical_action_bits": "0 action bits; public",
+      "mechanical_deck_bits": "log2(83!) formal, naming gauge",
+      "nearest": "IM26-RF; IM12-W2",
+      "novelty": "extension",
+      "novelty_reason": "Reflection and rail placement are already proposed.",
+      "persona": "Harp pedal technician",
+      "rule": "On X41 reflect address i to a-i; on Y42 reflect i to a-i; U_a=S T_a, fixed reader2a,d=0.",
+      "stage2": "Exhaustive N7-N9 for four kept families only; other rows proof/catalogue only, zero empirical coverage",
+      "status": "CATALOGUE_ONLY",
+      "structural_no_double": true
+    },
+    {
+      "citations": [
+        {
+          "file": "notes/IDEAS.md",
+          "line": 14958,
+          "text": "|step490 T3 mechanism/source separation|The early-return deficit might force a prolonged differing plaintext run.|Full-rail N83 rotations give zero common-suffix returns after K=1 with injective readers and no doubles; COR38 proves a two-lag zero floor. Natural-K/S2 universal conjunction and k* remain OPEN; finite failures cannot imply SOURCE_REQUIRED or IMPOSSIBLE.|UNCLEAR \u2014 source-only necessity is unsupported.|"
+        }
+      ],
+      "covariance": "Common contexts equal after d common letters; subsequent identical right actions give E=sigma D forever. No guard. Current-index tapes settle immediately.",
+      "deduced_bits": 0,
+      "frozen_delay": 2,
+      "id": "LONG_CYCLE",
+      "mechanical_action_bits": "0 action bits; public",
+      "mechanical_deck_bits": "log2(83!) formal, naming gauge",
+      "nearest": "490 T3; IM26-AP",
+      "novelty": "extension",
+      "novelty_reason": "Full rail-cycle rule already exists; no new coverage.",
+      "persona": "Hydraulic spool-valve designer",
+      "rule": "U_a=S T_a, T_a rotates X41 by a+1 and Y42 by a+1; d=2.",
+      "stage2": "Exhaustive N7-N9 for four kept families only; other rows proof/catalogue only, zero empirical coverage",
+      "status": "CATALOGUE_ONLY",
+      "structural_no_double": true
+    },
+    {
+      "citations": [
+        {
+          "file": "notes/IDEAS.md",
+          "line": 65,
+          "text": "|2026-10-30 / Tier1 / IM31-PIPE_ALT|Emit D[2((a+sum((-1)^j(q_j+1))) mod41)]; same delayed commits, d=4, oldest j=0, blanks contribute0. New scoped; nearest IM21-LF4 / IM16-PR.|CATALOGUE ONLY / NOT RUN. Finite-context covariance after4 common letters;0 extra secret action bits,0 inferred bits. [Report](MARATHON31_DELAYED_COMMIT_20261030.md).|"
+        }
+      ],
+      "covariance": "Common contexts equal after d common letters; subsequent identical right actions give E=sigma D forever. No guard. Current-index tapes settle immediately.",
+      "deduced_bits": 0,
+      "frozen_delay": 3,
+      "id": "SIGNED_READER",
+      "mechanical_action_bits": "b per letter",
+      "mechanical_deck_bits": "log2(83!) formal, naming gauge",
+      "nearest": "IM31-PIPE_ALT",
+      "novelty": "extension",
+      "novelty_reason": "Same signed finite queue reader with stronger tape.",
+      "persona": "Basketry base-weave planner",
+      "rule": "SND full matching; read2*((a+sum((-1)^j(q_j+1))) mod41); d=3.",
+      "stage2": "Exhaustive N7-N9 for four kept families only; other rows proof/catalogue only, zero empirical coverage",
+      "status": "CATALOGUE_ONLY",
+      "structural_no_double": true
+    },
+    {
+      "citations": [
+        {
+          "file": "notes/IDEAS.md",
+          "line": 69,
+          "text": "|2026-10-30 / Tier1 / IM31-SORT_WINDOW|Emit D[2a]; D <- D S T_(median_lower(last4) mod A); blanks=-1 mapped to identity; shift a. New scoped; nearest IM13-PD / IM23-LQ8.|CATALOGUE ONLY / NOT RUN. Finite-context covariance after4 common letters;0 extra secret action bits,0 inferred bits. [Report](MARATHON31_DELAYED_COMMIT_20261030.md).|"
+        }
+      ],
+      "covariance": "Common contexts equal after d common letters; subsequent identical right actions give E=sigma D forever. No guard. Current-index tapes settle immediately.",
+      "deduced_bits": 0,
+      "frozen_delay": 4,
+      "id": "RANK_RELEASE",
+      "mechanical_action_bits": "b per letter",
+      "mechanical_deck_bits": "log2(83!) formal, naming gauge",
+      "nearest": "IM31-SORT_WINDOW",
+      "novelty": "extension",
+      "novelty_reason": "Order-statistic release is already proposed.",
+      "persona": "Tubular-key locksmith",
+      "rule": "SND tapes selected by lower median of last4 decoded letters; read fixed2a; blank commit S; d=4 context.",
+      "stage2": "Exhaustive N7-N9 for four kept families only; other rows proof/catalogue only, zero empirical coverage",
+      "status": "CATALOGUE_ONLY",
+      "structural_no_double": true
+    },
+    {
+      "citations": [
+        {
+          "file": "notes/IDEAS.md",
+          "line": 70,
+          "text": "|2026-10-30 / Tier1 / IM31-DARK_EXPOSURE|Emit D[2a]; D <- D S (T_q0 T_q1 T_q0^-1), q=last2, blank T=I; shift a. New scoped; nearest IM16-SU / IM23-CW8.|CATALOGUE ONLY / NOT RUN. Finite-context covariance after2 common letters;0 extra secret action bits,0 inferred bits. [Report](MARATHON31_DELAYED_COMMIT_20261030.md).|"
+        }
+      ],
+      "covariance": "Common contexts equal after d common letters; subsequent identical right actions give E=sigma D forever. No guard. Current-index tapes settle immediately.",
+      "deduced_bits": 0,
+      "frozen_delay": 2,
+      "id": "CROSS_STITCH",
+      "mechanical_action_bits": "<=b effective per letter, not2b",
+      "mechanical_deck_bits": "log2(83!) formal, naming gauge",
+      "nearest": "IM31-DARK_EXPOSURE; IM15-EC",
+      "novelty": "extension",
+      "novelty_reason": "Conjugating a matching is still a matching and can reproduce SND; formal two-tape bits overcount effective actions.",
+      "persona": "Harp pedal technician",
+      "rule": "Two independent maximal rail matchings P_a,Q_a; T_a=P_a Q_a P_a^-1, U_a=S T_a; d=2.",
+      "stage2": "Exhaustive N7-N9 for four kept families only; other rows proof/catalogue only, zero empirical coverage",
+      "status": "CATALOGUE_ONLY",
+      "structural_no_double": true
+    }
+  ],
+  "scope": "Concrete finite mechanical laws relative to reviewed repository, not worldwide novelty or independent families. Six new rows; six explicit extensions.",
+  "size": 12
+}
