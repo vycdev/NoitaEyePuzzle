@@ -1,0 +1,390 @@
+{
+  "N83": "N83 lies72 sites beyond N11 and uses A27/30 rather than A3. No N83 runtime is inferred.",
+  "cheap_check_count": {
+    "N13_m1_full_upper": 195032981528985600,
+    "N9_A3_m1_containing_first_reader": 474054819840,
+    "below_2pow40": true,
+    "derivation": "choose remaining2 readers from8 *9! common shuffles *choose(9,2)^3 one-swap action recipes; ignores no-double pruning, recipe collisions and SAT overhead; not a new solver reduction",
+    "log2": 38.78626294621413
+  },
+  "checkpoint": {
+    "awake_seconds": 8087.673910707934,
+    "remaining_seconds": 6312.326089292066,
+    "stage": "stage5_checkpoint",
+    "utc": "2026-10-30T21:41:55.704741+00:00"
+  },
+  "fits": {
+    "exhaustion": {
+      "N13_parametric_median": 684.8259214501588,
+      "Ns": [
+        6,
+        7,
+        9,
+        11
+      ],
+      "bootstrap95": [
+        498.8118394793503,
+        921.3403159807312
+      ],
+      "bootstrap_nonconverged_or_boundary": 0,
+      "bootstrap_replicates": 500,
+      "cap_aware_upper": "finite descriptive bootstrap conditional on model",
+      "censored": 0,
+      "empty_no_first_event": 0,
+      "exact": 28,
+      "fit": {
+        "N13_median": 684.8259214501588,
+        "intercept_at_N9": 4.055612718621476,
+        "numerical_boundary": false,
+        "objective": 34.08355191782683,
+        "sigma": 0.8173655767398217,
+        "slope": 0.6183879895186485,
+        "success": true
+      },
+      "model": "log(CPU) = a + b*(N-9) + Normal(0,sigma); right-censored observations enter as survival probabilities, never exact event times",
+      "qualification": "Parametric extrapolation and bootstrap ranges are conditional on pooled source/length/multiplicity geometry. N and geometry are confounded. No distribution-free finite upper completion bound follows from a cap; numerical boundary/optimizer failures are reported rather than removed."
+    },
+    "first": {
+      "N13_parametric_median": 541.4919328732614,
+      "Ns": [
+        6,
+        7,
+        9,
+        11
+      ],
+      "bootstrap95": [
+        388.17973718352914,
+        776.8776080644648
+      ],
+      "bootstrap_nonconverged_or_boundary": 0,
+      "bootstrap_replicates": 500,
+      "cap_aware_upper": "finite descriptive bootstrap conditional on model",
+      "censored": 0,
+      "empty_no_first_event": 2,
+      "exact": 26,
+      "fit": {
+        "N13_median": 541.4919328732614,
+        "intercept_at_N9": 3.6062139750108373,
+        "numerical_boundary": false,
+        "objective": 24.35148425113397,
+        "sigma": 0.6173352886533284,
+        "slope": 0.6720285483945648,
+        "success": true
+      },
+      "model": "log(CPU) = a + b*(N-9) + Normal(0,sigma); right-censored observations enter as survival probabilities, never exact event times",
+      "qualification": "Parametric extrapolation and bootstrap ranges are conditional on pooled source/length/multiplicity geometry. N and geometry are confounded. No distribution-free finite upper completion bound follows from a cap; numerical boundary/optimizer failures are reported rather than removed."
+    }
+  },
+  "post_hoc": true,
+  "rows": [
+    {
+      "L": 99,
+      "N": 6,
+      "bound": 6.168863,
+      "complete": true,
+      "empty": false,
+      "exhaustion": 5.983831,
+      "first": 4.345828,
+      "m": 1,
+      "tag": 463000000
+    },
+    {
+      "L": 99,
+      "N": 6,
+      "bound": 7.484658,
+      "complete": true,
+      "empty": false,
+      "exhaustion": 7.311196000000001,
+      "first": 3.459958,
+      "m": 1,
+      "tag": 463000001
+    },
+    {
+      "L": 99,
+      "N": 6,
+      "bound": 6.795421,
+      "complete": true,
+      "empty": false,
+      "exhaustion": 6.626123,
+      "first": 3.8126200000000003,
+      "m": 1,
+      "tag": 463000002
+    },
+    {
+      "L": 99,
+      "N": 6,
+      "bound": 5.635838999999998,
+      "complete": true,
+      "empty": false,
+      "exhaustion": 5.455486,
+      "first": 4.013579,
+      "m": 1,
+      "tag": 463000003
+    },
+    {
+      "L": 99,
+      "N": 6,
+      "bound": 5.846927000000003,
+      "complete": true,
+      "empty": false,
+      "exhaustion": 5.676340000000001,
+      "first": 3.5086619999999997,
+      "m": 1,
+      "tag": 463000004
+    },
+    {
+      "L": 99,
+      "N": 6,
+      "bound": 7.080722999999996,
+      "complete": true,
+      "empty": false,
+      "exhaustion": 6.911986000000001,
+      "first": 5.1858960000000005,
+      "m": 1,
+      "tag": 463000005
+    },
+    {
+      "L": 99,
+      "N": 6,
+      "bound": 9.893196000000003,
+      "complete": true,
+      "empty": false,
+      "exhaustion": 9.715324,
+      "first": 4.6044599999999996,
+      "m": 1,
+      "tag": 463000006
+    },
+    {
+      "L": 99,
+      "N": 6,
+      "bound": 5.906906999999996,
+      "complete": true,
+      "empty": false,
+      "exhaustion": 5.738314,
+      "first": 3.483206,
+      "m": 1,
+      "tag": 463000007
+    },
+    {
+      "L": 99,
+      "N": 6,
+      "bound": 7.5698620000000005,
+      "complete": true,
+      "empty": true,
+      "exhaustion": 7.399629,
+      "first": null,
+      "m": 1,
+      "tag": 463000008
+    },
+    {
+      "L": 99,
+      "N": 6,
+      "bound": 4.3689209999999985,
+      "complete": true,
+      "empty": true,
+      "exhaustion": 4.199253000000001,
+      "first": null,
+      "m": 1,
+      "tag": 463000009
+    },
+    {
+      "L": 99,
+      "N": 7,
+      "bound": 17.297864999999998,
+      "complete": true,
+      "empty": false,
+      "exhaustion": 17.116640999999998,
+      "first": 10.260843,
+      "m": 1,
+      "tag": 463000010
+    },
+    {
+      "L": 99,
+      "N": 7,
+      "bound": 14.00948199999999,
+      "complete": true,
+      "empty": false,
+      "exhaustion": 13.833829,
+      "first": 4.799053,
+      "m": 1,
+      "tag": 463000011
+    },
+    {
+      "L": 476,
+      "N": 9,
+      "bound": 143.4468740000001,
+      "complete": true,
+      "empty": false,
+      "exhaustion": 143.069065,
+      "first": 60.083903,
+      "m": 2,
+      "tag": 555000000
+    },
+    {
+      "L": 476,
+      "N": 9,
+      "bound": 269.0186090000001,
+      "complete": true,
+      "empty": false,
+      "exhaustion": 268.378089,
+      "first": 45.827543,
+      "m": 2,
+      "tag": 555000001
+    },
+    {
+      "L": 125,
+      "N": 9,
+      "bound": 195.3611599999996,
+      "complete": true,
+      "empty": false,
+      "exhaustion": 195.157928,
+      "first": 25.364186,
+      "m": 1,
+      "tag": 732100000
+    },
+    {
+      "L": 125,
+      "N": 9,
+      "bound": 55.22365500000013,
+      "complete": true,
+      "empty": false,
+      "exhaustion": 55.027271000000006,
+      "first": 41.253515,
+      "m": 1,
+      "tag": 732100001
+    },
+    {
+      "L": 125,
+      "N": 9,
+      "bound": 293.6075469999998,
+      "complete": true,
+      "empty": false,
+      "exhaustion": 293.3809,
+      "first": 183.53495700000002,
+      "m": 1,
+      "tag": 732100002
+    },
+    {
+      "L": 125,
+      "N": 9,
+      "bound": 146.53878100000045,
+      "complete": true,
+      "empty": false,
+      "exhaustion": 146.330659,
+      "first": 125.989418,
+      "m": 1,
+      "tag": 732100003
+    },
+    {
+      "L": 125,
+      "N": 9,
+      "bound": 205.26552200000032,
+      "complete": true,
+      "empty": false,
+      "exhaustion": 205.05486,
+      "first": 56.594024999999995,
+      "m": 1,
+      "tag": 732100008
+    },
+    {
+      "L": 125,
+      "N": 9,
+      "bound": 310.3165609999998,
+      "complete": true,
+      "empty": false,
+      "exhaustion": 310.117744,
+      "first": 174.621153,
+      "m": 1,
+      "tag": 732100009
+    },
+    {
+      "L": 548,
+      "N": 11,
+      "bound": 118.13998399999946,
+      "complete": true,
+      "empty": false,
+      "exhaustion": 117.857157,
+      "first": 105.122483,
+      "m": 2,
+      "tag": 744400000
+    },
+    {
+      "L": 548,
+      "N": 11,
+      "bound": 92.53061600000075,
+      "complete": true,
+      "empty": false,
+      "exhaustion": 92.248378,
+      "first": 89.99118200000001,
+      "m": 2,
+      "tag": 744400001
+    },
+    {
+      "L": 548,
+      "N": 11,
+      "bound": 62.32188399999912,
+      "complete": true,
+      "empty": false,
+      "exhaustion": 62.038839,
+      "first": 61.084188000000005,
+      "m": 2,
+      "tag": 744400002
+    },
+    {
+      "L": 548,
+      "N": 11,
+      "bound": 158.80856300000013,
+      "complete": true,
+      "empty": false,
+      "exhaustion": 158.503806,
+      "first": 157.171687,
+      "m": 2,
+      "tag": 744400003
+    },
+    {
+      "L": 548,
+      "N": 11,
+      "bound": 99.68008800000013,
+      "complete": true,
+      "empty": false,
+      "exhaustion": 99.338055,
+      "first": 96.750791,
+      "m": 2,
+      "tag": 744400004
+    },
+    {
+      "L": 548,
+      "N": 11,
+      "bound": 72.18460599999949,
+      "complete": true,
+      "empty": false,
+      "exhaustion": 71.91238,
+      "first": 70.129463,
+      "m": 2,
+      "tag": 744400005
+    },
+    {
+      "L": 548,
+      "N": 11,
+      "bound": 134.9314990000003,
+      "complete": true,
+      "empty": false,
+      "exhaustion": 134.68362000000002,
+      "first": 130.867638,
+      "m": 2,
+      "tag": 744400006
+    },
+    {
+      "L": 548,
+      "N": 11,
+      "bound": 103.4789670000003,
+      "complete": true,
+      "empty": false,
+      "exhaustion": 103.21243,
+      "first": 94.058213,
+      "m": 2,
+      "tag": 744400007
+    }
+  ],
+  "weights": 0
+}

@@ -1,0 +1,64 @@
+{
+  "N11_A": 3,
+  "N11_N": 11,
+  "N11_cap": "(3000-generation-and-replay-reserve)/8, equal for all packets",
+  "N11_m": 2,
+  "N11_scale": 4,
+  "N11_stage_cap": 3000,
+  "N11_tags": [
+    744400000,
+    744400001,
+    744400002,
+    744400003,
+    744400004,
+    744400005,
+    744400006,
+    744400007
+  ],
+  "N9_pilots": [
+    555000000,
+    555000001
+  ],
+  "N9_saved_tags": [
+    732100000,
+    732100001,
+    732100002,
+    732100003,
+    732100008,
+    732100009,
+    732100010,
+    732100011
+  ],
+  "N9_stage_cap": 3000,
+  "checkpoint": {
+    "awake_seconds": 5461.084453791846,
+    "remaining_seconds": 8938.915546208154,
+    "stage": "preproduction_freeze",
+    "utc": "2026-10-30T20:58:09.104586+00:00"
+  },
+  "files": {
+    "compact744.py": "98f8966adb14d4e4e0486f741fb34f2c2efcfa2df40659ea4b74aaddbaba4219",
+    "controls744.py": "29c630e99991f1661ad7a79e3c6480a1b5d65d708ad0c876d1f3dcc1ea7d0890",
+    "direct744.py": "fb8a4a4fc5189880c6f3b44cab6958afad969dacbfa10ae63ce4620106821c82",
+    "finish744.py": "ecc649b8be3011d51eea0eec9a84aa816a598607ebe6a2f75cb087b30b772726",
+    "ircheck744.py": "c662b64bf80168afe666bd88823d38430f6fe121571308fecd7a52c97e893076",
+    "production744.py": "5364185728086717bce97e2a3ca1b086afe79d9439d0799a5ee7b14cccde71c2",
+    "report744.py": "510c6da85ff827458f178f1f7f898951d3eb51e63da31cdf794d2854e2c3cdfd",
+    "resume744.py": "ab8cbf1b79091613b8d58713f959bfe3ea769516cfda94d7e114d05abd64d65a",
+    "run744.py": "6a6bd61092094cae7e5a80267b4003d609c3bf19715dcedf40588ee7253f1ec0",
+    "runtime744.py": "e44f7185f2ece29a0ad31fb0e3d181a1657b0e3cd6e1088a86b53eaa041afc91",
+    "scale744.py": "a4612d14da4f3980fd3e2ea552e8b1bf92e34b9232ffae471615c1e4a578ef93",
+    "setup744.py": "50a3fa8a27baa4d6aff9a6299c2aff0c9d7be27fa7a2ffef5771654b0e3cdb0b",
+    "solver744.py": "fbd1794dfc154f74c52ea592f63bdf5f4affe284708150dc3cb6c564f70de9b3",
+    "static744.py": "421f29efd6cb10d026c8c69d40746b1904bdafe58f42a54cfe2160970e14e773",
+    "validate744.py": "4e89241f32627374fbcffc7cfaf62d5d263410a0b035d5ec1a04c0d66cc621d2",
+    "worker744.py": "9db45d57ab29df232ed93030a8d489b9bd95f0b6c7f39f0a76522394f116bb42"
+  },
+  "frozen_discovery_labels": true,
+  "grading": "all outputs sealed before answers; exact global alphabet alignment; integer98% gate",
+  "path": "direct",
+  "pilot_cap": 900,
+  "repair_rule": "two no-value fixes; two logic fixes; third fails; legal exclusion immediate failure",
+  "saved_cap": "min(600,max(300,3*median pilot whole-pipeline wall))",
+  "weights": 0
+}

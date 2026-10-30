@@ -1,0 +1,45 @@
+--- /Users/vycdev/code/NoitaEyePuzzle-lane2/results/n11_discovery_new_paradigm_20261030/sat555.py
++++ /Users/vycdev/code/NoitaEyePuzzle-lane2/results/rival_scale_discovery_20261030/discovery/sat555.py
+@@ -136,6 +136,8 @@
+         unused=M.new_bool_var(f'unused{j}');M.add(high<j).only_enforce_if(unused)
+         M.add(high>=j).only_enforce_if(unused.Not());M.add(E.R[j]<E.R[j+1]).only_enforce_if(unused)
+     C=CNF(M);C.sync();built=time.monotonic();classes=[];calls=[];refinements=[];complete=False
++    costs=dict(encoding=built-start,solving=0.,class_blocks=0.,replay=0.)
++    c.save(f'generated/solver/{stem}.progress.json',dict(classes=[],complete=False,costs=costs,seconds=time.monotonic()-start,final_status='UNKNOWN'))
+     from solver270 import physical,legal
+     from source_probability import probability
+     class Values:
+@@ -145,24 +147,29 @@
+         while time.monotonic()-start<cap:
+             C.solver.conf_budget(1000)
+             t=time.monotonic();status=C.solver.solve_limited();seconds=time.monotonic()-t
++            costs['solving']+=seconds
+             calls.append(dict(status='SAT' if status is True else 'INFEASIBLE' if status is False else 'BUDGET',seconds=seconds))
+             if status is False:complete=True;break
+             if status is None:continue
++            replay_start=time.monotonic()
+             values=Values(set(x for x in C.solver.get_model() if x>0));flat=tuple(values.value(x) for x in E.flat)
+             assert flat==c.canon(flat)
+             key=E.witness(values);text=c.history().split(flat,packet['params']['lengths'])
+             observed=physical(key,text)
+             if observed!=norm['ciphertext']:
+-                refinements.append(E.refine(text,observed));C.sync();continue
++                costs['replay']+=time.monotonic()-replay_start
++                refine_start=time.monotonic();refinements.append(E.refine(text,observed));C.sync();costs['encoding']+=time.monotonic()-refine_start;continue
+             key=unnormalize(key,labels,h)
+             assert legal(key) and physical(key,text)==packet['ciphertext']
+             assert c.history().old.encode(key,text)==packet['ciphertext']
+             assert c.history().old.decode(key,packet['ciphertext'])==text
+             likelihood=probability(packet['params'],text);assert likelihood>0
+-            classes.append(dict(plaintext=flat,key=key,source=str(likelihood)))
+-            E.block_class(flat);C.sync()
++            costs['replay']+=time.monotonic()-replay_start
++            classes.append(dict(plaintext=flat,key=key,source=str(likelihood),found_seconds=time.monotonic()-start))
++            c.save(f'generated/solver/{stem}.progress.json',dict(classes=classes,complete=False,costs=costs,seconds=time.monotonic()-start,final_status='UNKNOWN'))
++            block_start=time.monotonic();E.block_class(flat);C.sync();costs['class_blocks']+=time.monotonic()-block_start
+         out=dict(tag=packet['tag'],classes=classes,complete=complete,seconds=time.monotonic()-start,
+-            encoding_seconds=built-start,calls=calls,refinements=refinements,
++            encoding_seconds=built-start,costs=costs,calls=calls,refinements=refinements,
+             final_status='INFEASIBLE' if complete else 'UNKNOWN',sat_variables=C.next,clauses=C.clauses,
+             stats=C.solver.accum_stats(),persistent_solver_instances=1,card_normalization=labels)
+         c.save(f'generated/solver/{stem}.output.json',out);return out

@@ -1,0 +1,107 @@
+{
+  "adapter_differences": [
+    "555 history imports posterior and its historical physical/legal modules;738 supplies copied model518, cached history and physical/legal shim from core738",
+    "738 imports scipy linear assignment in core;555 uses historical posterior dependencies",
+    "555 non-atomic JSON save;738 adjacent atomic JSON save",
+    "workers pass different unused propose seed;Glucose receives no random seed in either path",
+    "555 worker tries nice+5 (denied in historical receipt);738 environment reports own nice10;this task changes neither priority nor affinity"
+  ],
+  "core_class_conclusion": "Neither receipt records CPU residency, affinity, QoS scheduling history or per-core execution. Same Python/OR-Tools and worker count do not establish core class. 555 nice denial does not establish P-core use;738 nice10 does not prove exclusive E-core use. No historical core attribution is possible from these receipts.",
+  "dependencies": [
+    {
+      "copy": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/rival_scale_discovery_20261030/discovery/encoder517.py",
+      "copy_sha256": "69f22de92479473164f17c1923f2f769c7cbc4822e2d8895dda7e0a1d7f30b75",
+      "identical": true,
+      "name": "encoder517.py",
+      "original": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/ciphertext_only_n11_lazy_path_discovery_20261030/encoder517.py",
+      "original_sha256": "69f22de92479473164f17c1923f2f769c7cbc4822e2d8895dda7e0a1d7f30b75"
+    },
+    {
+      "copy": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/rival_scale_discovery_20261030/discovery/encoder476.py",
+      "copy_sha256": "8b56148883e4eb399d85da3b2e7b0c4642cb7980cc379f06e73fa564d07d3d44",
+      "identical": true,
+      "name": "encoder476.py",
+      "original": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/ciphertext_only_n11_constraint_discovery_20261030/encoder476.py",
+      "original_sha256": "8b56148883e4eb399d85da3b2e7b0c4642cb7980cc379f06e73fa564d07d3d44"
+    }
+  ],
+  "environment555": {
+    "ortools": "9.15.6755",
+    "priority": "os.nice(5) denied by sandbox; one worker retained",
+    "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]",
+    "workers": 1
+  },
+  "environment738": {
+    "computational_workers": 1,
+    "executable": "/Users/vycdev/eyeloop/venv/bin/python",
+    "machine": "arm64",
+    "numpy": "2.5.4",
+    "ortools": "9.15.6755",
+    "own_priority": 10,
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]",
+    "python_sat": "1.9.dev17",
+    "scipy": "1.18.1",
+    "syntax_checked": [
+      "audit732.py",
+      "coherence738.py",
+      "common.py",
+      "compact738.py",
+      "controls738.py",
+      "core738.py",
+      "discover738.py",
+      "discovery/common555.py",
+      "discovery/encoder476.py",
+      "discovery/encoder517.py",
+      "discovery/sat555.py",
+      "discovery/source_bounds.py",
+      "discovery/source_probability.py",
+      "discovery/worker738.py",
+      "language436.py",
+      "mechanism738.py",
+      "model518.py",
+      "offline738.py",
+      "precheck738.py",
+      "projection716.py",
+      "run732.py",
+      "run738.py",
+      "source448.py",
+      "source_bounds.py",
+      "source_probability.py",
+      "table_controls738.py",
+      "tables738.py",
+      "toy_worker738.py",
+      "validate738.py",
+      "write738.py"
+    ],
+    "thread_pools": {
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    }
+  },
+  "instrumentation_differences": [
+    "initial cost dictionary and initial progress write after construction/translation",
+    "accumulate solver-call wall seconds",
+    "start replay timer after a SAT status",
+    "separate failed-candidate replay and refinement wall time",
+    "per-accepted-class timestamp after physical replay and positive source scoring",
+    "progress JSON writes after accepted classes",
+    "class block insertion plus incremental translation timer",
+    "cost dictionary added to final output"
+  ],
+  "sat": {
+    "copy_sha256": "9948b391a91b372d4a15b31044d1e35c60f0e9f210d961a9b16241f7be144305",
+    "diff": "CODE_DIFF.patch",
+    "original_sha256": "213c7d8e81b7ba13a99da5ca4ce1bb836bad2b6f185d00120db9665843028454"
+  },
+  "semantic_acceptance_differences": [
+    "555 solver270.legal requires len(F)=n//2;738 core.legal has no F-size check. Both encoders admit packet-declared F>=A; saved732 uses f=A=3 atN9. Owned production validator requires exactly packet.params.f.",
+    "738 checks reader-list length exactly A;555 checks distinct-reader count A. Both witnesses have exactlyA readers.",
+    "555 physical returns None for a failed legality check;738 physical relies on the caller legality check. Both emit before inverse-action updates on legal keys.",
+    "738 physical searches the emitted card with next/enumerate and updates positions in a loop;555 uses pos.index and a list comprehension. Physics agrees on admitted complete keys."
+  ],
+  "semantic_model_differences": []
+}

@@ -1,0 +1,50 @@
+{
+  "formatting_fixes": [],
+  "interruption": {
+    "continuation_observation": "At20:08:30Z the old controller had persisted20 rows and was still advancing despite the missing unified session. No replacement worker was started. Wait for its own fixed stage cutoff before resuming missing cells.",
+    "original_deadline": "2026-10-30T23:27:08Z",
+    "reason": "Owner reports loop restart.18 completed factorial rows preserved; factorial4_738_off has before checkpoint but no sealed output. No production packet has begun. Unified exec session no longer exists; own-specific process inventory is unavailable in sandbox (sysmond absent). No process was modified.",
+    "utc": "2026-10-30T20:06:40.803108+00:00"
+  },
+  "logic_fixes": [
+    {
+      "detail": "Owned production legality adapter now validates F cardinality against packet.params.f. Historical555 helper hardcodes n//2 and would crash on saved732 f=A N9 witnesses. Finite constraints already admit the tested legal witness; no encoder exclusion or production value changed.",
+      "number": 1,
+      "phase": "preproduction",
+      "receipt": "PARAMETERIZED_LEGALITY_CONTROL.json"
+    },
+    {
+      "detail": "F-size control now selects the positive-source saved row (index1), rather than the first legal row whose source weight was zero. Legality, physical replay and wrong-F rejection were unchanged; the source-admission description is now explicitly justified by positive source mass and the finite-model proof.",
+      "number": 2,
+      "phase": "preproduction control fixture",
+      "receipt": "PARAMETERIZED_LEGALITY_CONTROL.json"
+    }
+  ],
+  "postproduction_no_value": [
+    {
+      "detail": "Seed replay compared in-memory tuple-valued forks with JSON lists. Replaced only closeout entrypoint with exact serialized-JSON byte comparison. All8 inputs and answers reproduce byte-for-byte; frozen production744.py and every sealed class output are unchanged.",
+      "helper": "seal_finalize744.py",
+      "number": 1,
+      "sha256": "c840b194955a849581dd07473a40c20907af7d79e75cc9fd6101ac44be197ac9",
+      "values_changed": false
+    }
+  ],
+  "preproduction": [
+    {
+      "detail": "Guard setup entrypoint before importing its copy helper; prevented START/pin resets. No production values existed or changed.",
+      "kind": "no-value wiring correction"
+    },
+    {
+      "detail": "Double-count mutant now performs the erroneous reduction in consumer code rather than extending fixture input. Rehearsal rerun before production.",
+      "kind": "control implementation correction"
+    },
+    {
+      "detail": "One early source-edit helper used python3 rather than the absolute venv path; all research workers and subsequent Python commands use the absolute venv interpreter.",
+      "kind": "execution deviation"
+    },
+    {
+      "detail": "Setup now refuses to overwrite an existing START and records a fresh reproduction start in a new directory. Historical START and all measured rows are unchanged.",
+      "kind": "reproduction helper correction"
+    }
+  ]
+}

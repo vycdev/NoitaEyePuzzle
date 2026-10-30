@@ -1,0 +1,44 @@
+{
+  "amendment": {
+    "previous_tags": [
+      463000000,
+      463000006
+    ],
+    "reason": "Current single baseline translation takes about67CPU seconds. Use six different matched packet blocks rather than duplicating two blocks, so full12 path identities can fit the combined Stage1/2 budget. This is before any factorial ratio is read or factorial run begins; detection controls are still running. Cause definitions unchanged.",
+    "utc": "2026-10-30T19:37:40.822944+00:00"
+  },
+  "calibration": {
+    "native": "hashlib sha256 32MiB buffer, 8 passes",
+    "python": "fixed 800000-iteration integer LCG"
+  },
+  "cause_rule": "CODE_PATH if median matched CPU ratio>=3; LOAD_OR_CORE if ratio<1.5 and (555 wall>=3*12.8 or calibration max/min>=1.5); NOT_REPRODUCED if ratio<1.5 and 555 wall<2*12.8; MIXED otherwise",
+  "detection": "Before reading factorial ratios, run actual triple construction and triple solving; largest added CPU layer must match",
+  "factorial": {
+    "codes": [
+      "555",
+      "738"
+    ],
+    "instrumentation": [
+      false,
+      true
+    ],
+    "note": "Six matched packet blocks per cell, each alternating code/instrumentation order; remaining tiny identities may finish in Stage2 before any production.",
+    "order": [
+      "555_off",
+      "738_on",
+      "738_off",
+      "555_on"
+    ],
+    "repeats": 6,
+    "tags": [
+      463000000,
+      463000006,
+      463000001,
+      463000002,
+      463000003,
+      463000004
+    ]
+  },
+  "frozen_utc": "2026-10-30T19:28:25.127141+00:00",
+  "stage_limit_seconds": 2700
+}

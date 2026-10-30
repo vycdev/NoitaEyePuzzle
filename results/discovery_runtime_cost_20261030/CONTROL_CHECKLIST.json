@@ -1,0 +1,209 @@
+{
+  "checkpoint": {
+    "awake_seconds": 5461.085869750008,
+    "remaining_seconds": 8938.914130249992,
+    "stage": "all_controls_done_before_stage3",
+    "utc": "2026-10-30T20:58:09.105998+00:00"
+  },
+  "descriptive": [
+    {
+      "name": "scale_fit",
+      "receipt": "SCALE_FORECAST.json",
+      "role": "DESCRIPTIVE",
+      "status": "DONE",
+      "timing": "LATE_DESCRIPTIVE"
+    },
+    {
+      "name": "table_rebuild",
+      "receipt": "TABLE_REBUILD.json",
+      "role": "DESCRIPTIVE",
+      "status": "DONE",
+      "timing": "LATE_DESCRIPTIVE"
+    },
+    {
+      "name": "report_consumer",
+      "receipt": "REPORT_DATA.json",
+      "role": "DESCRIPTIVE",
+      "status": "DONE",
+      "timing": "LATE_DESCRIPTIVE"
+    }
+  ],
+  "entries": [
+    {
+      "index": 0,
+      "name": "wall_and_process_cpu_timer",
+      "receipt": "CONTROL_RECEIPTS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    {
+      "index": 1,
+      "name": "exclusive_layer_reducer",
+      "receipt": "CONTROL_RECEIPTS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    {
+      "index": 2,
+      "name": "fault_layer_double_counted",
+      "receipt": "CONTROL_RECEIPTS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    {
+      "index": 3,
+      "name": "class_timestamp_after_replay",
+      "receipt": "CONTROL_RECEIPTS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    {
+      "index": 4,
+      "name": "fault_timestamp_before_replay",
+      "receipt": "CONTROL_RECEIPTS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    {
+      "index": 5,
+      "name": "global_alignment_grader",
+      "receipt": "CONTROL_RECEIPTS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    {
+      "index": 6,
+      "name": "fault_unaligned_alphabet",
+      "receipt": "CONTROL_RECEIPTS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    {
+      "index": 7,
+      "name": "cap_is_unknown",
+      "receipt": "CONTROL_RECEIPTS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    {
+      "index": 8,
+      "name": "fault_cap_as_empty",
+      "receipt": "CONTROL_RECEIPTS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    {
+      "index": 9,
+      "name": "98_boundary",
+      "receipt": "CONTROL_RECEIPTS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    {
+      "index": 10,
+      "name": "fault_rounded98",
+      "receipt": "CONTROL_RECEIPTS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    {
+      "index": 11,
+      "name": "all_cause_label_branches",
+      "receipt": "CONTROL_RECEIPTS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    {
+      "index": 12,
+      "name": "all_discovery_label_branches",
+      "receipt": "CONTROL_RECEIPTS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    {
+      "index": 13,
+      "name": "real_finalizer_renderer_validation_adapter",
+      "receipt": "CONTROL_RECEIPTS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    {
+      "index": 14,
+      "name": "generic_coherence_audit",
+      "receipt": "CONTROL_RECEIPTS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    {
+      "index": 15,
+      "name": "seal_hash_roundtrip",
+      "receipt": "CONTROL_RECEIPTS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    {
+      "index": 16,
+      "name": "own_child_wall_cap",
+      "receipt": "CONTROL_RECEIPTS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    {
+      "name": "parameterized_F_legality_adapter",
+      "receipt": "PARAMETERIZED_LEGALITY_CONTROL.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    {
+      "name": "detection_attribution",
+      "receipt": "DETECTION_CONTROL.json",
+      "role": "VERDICT",
+      "sha256": "0025c1089f3261939f177022861fa6fa0cf1725f5804c18e50063dab26f6fedf",
+      "status": "DONE"
+    },
+    {
+      "name": "tiny_catalogue_identity",
+      "receipt": "STAGE2_RESULT.json",
+      "role": "VERDICT",
+      "sha256": "0c60712363e17561496fe8fa180e593fac9db2b6581ec2f122c03b0492804031",
+      "status": "DONE"
+    },
+    {
+      "name": "physical_replay",
+      "receipt": "PREPRODUCTION_PHYSICAL.json",
+      "role": "VERDICT",
+      "sha256": "4283607f480f8a5575116191a8ce8064076e9f2c81fe1f7afe58d52bd5d5911a",
+      "status": "DONE"
+    },
+    {
+      "name": "seed_replay",
+      "receipt": "SEED_REPLAY.json",
+      "role": "VERDICT",
+      "sha256": "4b252b334b492cdccd2f307b12cc0cea9f61d637235fbb77b9c4413b7e01c6d2",
+      "status": "DONE"
+    },
+    {
+      "name": "all_relied_on_paths_full12_identity",
+      "receipt": "LEGACY_FULL_IDENTITY.json",
+      "role": "VERDICT",
+      "sha256": "fe723e41dccb6198b0012c44187712452b738e3a6a98457d4e0227fb463e66aa",
+      "status": "DONE"
+    },
+    {
+      "name": "direct_finite_relations",
+      "receipt": "DIRECT_IR_IDENTITY.json",
+      "role": "VERDICT",
+      "sha256": "d8f2e6c60574e83d6220cae455dd0522eb4eac68d92dfb21e90267590cb8698b",
+      "status": "DONE"
+    },
+    {
+      "name": "preproduction_freeze",
+      "receipt": "PRODUCTION_PROTOCOL.json",
+      "role": "VERDICT",
+      "sha256": "1e7dbf189a6e1b54a17f516ca434a63eacdff85c9c63b98e45768cbed054a56e",
+      "status": "DONE"
+    }
+  ],
+  "pending_verdict": [],
+  "status": "DONE"
+}
