@@ -1,0 +1,104 @@
+{
+  "status": "PASS",
+  "prime_lock_only": [
+    {
+      "n": 7,
+      "words": 511,
+      "chars": 3586,
+      "block": {
+        "locked": false,
+        "partition": null,
+        "partitions_checked": 875
+      },
+      "periodic": {
+        "locked": false,
+        "deficient": [],
+        "complete_witnesses": true
+      }
+    },
+    {
+      "n": 11,
+      "words": 511,
+      "chars": 3586,
+      "block": {
+        "locked": false,
+        "partition": null,
+        "partitions_checked": 678568
+      },
+      "periodic": {
+        "locked": false,
+        "deficient": [],
+        "complete_witnesses": true
+      }
+    }
+  ],
+  "hand_encode": [
+    0,
+    3,
+    5,
+    1
+  ],
+  "code_roundtrip": true,
+  "terminal_prefix_roundtrip": true,
+  "inside_codeword_digit_fork": {
+    "letters": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "digits": [
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "outputs": [
+      [
+        0,
+        2,
+        5,
+        0
+      ],
+      [
+        0,
+        3,
+        6,
+        1
+      ]
+    ],
+    "fork_tick": 1,
+    "width": 2
+  },
+  "toy_off_phase_count": 2,
+  "faulty_consumers": [
+    {
+      "id": "wrong_phase",
+      "observed": 0,
+      "expected": 2,
+      "rejected": true
+    },
+    {
+      "id": "wrong_width",
+      "observed": 3,
+      "expected": 2,
+      "rejected": true
+    },
+    {
+      "id": "cross_body_join",
+      "rejected": true
+    }
+  ]
+}

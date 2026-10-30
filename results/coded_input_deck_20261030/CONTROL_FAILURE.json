@@ -1,0 +1,24 @@
+{
+  "authoritative_verdict": "FAILED_CONTROL",
+  "fault_number": 2,
+  "rule": "One logic fix-and-rerun; a second logic fault is FAILED_CONTROL, stop.",
+  "first_fault": "Stage2 direct Node invocation lacked the task data-root environment. The owned read guard blocked fallback before book access. Conservatively charged as the one permitted wiring/logic repair in INVOCATION_CORRECTION.json, before pilot.",
+  "second_fault_utc": "2026-10-30T12:52:56.425406+00:00",
+  "second_fault": "validation705.py called RED.independent(S,H,C), but the pinned function signature is independent(S,H,opening=OPEN). The counter module was interpreted as opening; TypeError: 'module' object is not iterable.",
+  "location": "validation705.py:40; reducers644.py:70",
+  "action": "No fix, rerun, new cohort, source tuning or further scientific validation. Delivery and artifact checks only.",
+  "completed_before_fault": {
+    "main_originals_independently_reencrypted_and_decoded": 4096,
+    "physical_characters": 4206592,
+    "coded_ticks_independently_code_decoded_and_reencoded": 2103296,
+    "protected_nulls_independently_checked": 256,
+    "first_slow_detector_packet_matched": true
+  },
+  "unfinished_due_to_rule_stop": [
+    "16-block slow-detector/scalar/graph census",
+    "8-block seed regeneration",
+    "empty-directory canonical main table rebuild",
+    "final realized-source-copy receipt"
+  ],
+  "values": "All frozen main and pilot rows, tables, preliminary verdicts and failed adapter remain preserved. Their numerical results are descriptive; no promotion, weight change, recovery rung or gate credit."
+}

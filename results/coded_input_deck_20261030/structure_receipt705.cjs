@@ -1,0 +1,1 @@
+const fs=require('fs'),C=require('./coded705.cjs');fs.writeFileSync(__dirname+'/OPENING_ARITY.json',JSON.stringify(C.arity(),null,2)+'\n');fs.writeFileSync(__dirname+'/FREQUENCIES.json',JSON.stringify(C.frequencies(),null,2)+'\n');
