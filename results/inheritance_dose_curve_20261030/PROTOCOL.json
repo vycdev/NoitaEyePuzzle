@@ -1,0 +1,25 @@
+{
+  "start_utc": "2026-10-30T08:17:14Z",
+  "awake_cap_seconds": 10800,
+  "research_target_seconds": 5400,
+  "threads": 1,
+  "population": "synthetic TB3 A+BE3, nine pinned books, fresh trial seeds 592000000+ pilot and 592100000+ main; balanced EN/FI with round-robin book residues",
+  "dose": "Generate NAT and 569 INDEP once, seed 569000000:<trial>:INDEP, edit namespace 271000000. Independently SHA256-counter Fisher-Yates shuffle 16-position post-25 blocks per body using 592:<trial>:mask:<body>; concatenate each block's positions in order. First floor(q*T) use NAT, remainder INDEP; q=0,.25,.5,.75,1. No redraw. Same plaintext and same underlying RA12/TC key across families; resets each body.",
+  "measure": "shared canonical passage detector; independently implemented lag, graph floors and pair-specific opening-masked literal run coverage. Lag begins one after first divergence; identical and no-common-opening pairs contribute no opportunities. S2 sums first 32 lags; E8 first eight / S2, null if S2 zero. Five bins 1-4,5-8,9-16,17-32,33-64 use opportunities as denominator; zero denominator null. Coverage: ordered body pairs; mark union in first body of exact matching substrings >=k occurring in second after each pair's actual shared opening; denominator all first-body positions after opening. Report pooled fraction and mean group fraction separately.",
+  "floors": "passages >=18, extra passages >=13, distinct offsets per pair >=4, closures >=69, noncommuting >=119, triangle agreement >=25 with zero triangle failures; 20m-node cap gives unknown closure; joint false if any false else unknown if any unknown. Binding floor: false with all other floors true; unknown excluded and counted.",
+  "tests": "endpoint one-sided exact signed rank, zero differences omitted, tied absolute values doubled midranks, enumerate subset-sum distribution; alpha .025 per family. Pilot n=8 K0 endpoint alpha .05 or prospective n=32 power >=.80 using 10000 seeded resamples of centered pilot differences plus 12, frozen seed 592000001, exact same rank test alpha .025. No enlargement. Runtime twice measured forecast for 32 main and 8 rebuild plus 1200s closeout must fit remaining 10800s and 5400s target.",
+  "uncertainty": "2000 bootstrap samples of entire ten-carrier blocks, fixed seed 592100001; percentile 95% intervals of mean endpoint and adjacent changes. Undefined values excluded pairwise with count and null interval if no valid pairs; pooled ratios kept separate from group ratios.",
+  "controls": "endpoint identity, nesting, exact budgets, fixed prefixes/lengths/books/keys; equal and disjoint synthetic donors; union coverage toy; no fork/identical and lag-2/9 toys; saved 569 and 570 lag/floor comparisons; physical independent deck forward/inverse, no doubles and original opening tree; production finalizer pass/stop/undefined fixtures; a single documented fix/rerun per bug then FAILED_CONTROL. Pilot all packets replay; main all packets replay; regenerate eight main blocks in empty directory and compare canonical packets masks physical traces independent counters; tables rebuilt by production finalizer.",
+  "branches": "FAILED_CONTROL before dependent stage on repeated harness failure; UNPOWERED on failed sensitivity; BUDGET_STOP on runtime condition; main endpoint DOSE_EFFECT_DETECTED iff p<=.025 else ENDPOINT_UNRESOLVED; no model verdict, no monotonicity inference. No gate credit or Eye fit.",
+  "expected_fixture_values": {
+    "identical_and_no_fork_S2": 0,
+    "lag2_and_lag9_single_match": 1,
+    "overlapping_run_union_covered": 8,
+    "overlapping_run_union_denominator": 12,
+    "signed_rank_eight_positive": 0.00390625,
+    "signed_rank_all_zero": 1,
+    "finalizer_pass": "DOSE_EFFECT_DETECTED",
+    "finalizer_stop": "ENDPOINT_UNRESOLVED",
+    "finalizer_undefined": "UNDEFINED"
+  }
+}
