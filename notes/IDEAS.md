@@ -1,3 +1,22 @@
+On October 30, 2026, we added an exact check that removes made-up texts forbidden by the source model.
+All twelve complete small examples kept exactly the same valid answers, probabilities, and best accuracy groups.
+In the two larger pilot examples, neither solver found the planted answer, and the new checks reduced useful discoveries per second.
+A replay with identical sampled starting keys showed that the checks removed final candidates without reducing the main search work, so the larger trials were stopped.
+No readable unknown text appeared, and the next task is to test source constraints earlier in the search before running another timed pilot.
+
+## Step463 N11 v5 exact source-support pruning — October30,2026
+
+|Date / Tier / ID|Hypothesis and test|Result and limits|
+|---|---|---|
+|2026-10-30 / Tier1 /463-controls|Exact prefix-source pruning must preserve full tiny positive class sets, Fraction posteriors, legal98% balls and physical witnesses.|PASS:23 historical pins and8 input hashes;12/12 complete N6/N7 controls,2 nulls/2 empty catalogues,416 witness terms re-encrypt;364 zero-support branches removed.|
+|2026-10-30 / Tier1 /463-power|Matched60s v4/v5 pilot on425200002/006, alternating order; discover>=1 planted class or gain>=10× positive classes/native second.|**NO_DISCOVERY_GAIN:** planted0/2 versus0/2; positive fractions4.036% versus100% on the nonempty packet; native rates12.8134 versus5.6715 (0.442623×). Main cap468s includes measured overhead plus25%; no readable text.|
+|2026-10-30 / Tier1 /463-anatomy|Replay the same base draws and check whether a positive planted branch was rejected.|PASS diagnostic:2/2 positive catalogues and serialized masses match at fixed work;3,294 planted prefixes survive. On002 the exact same72,693,414 nodes/1,338,858,423 endpoint tests take27.438s v4 versus61.773s v5. No measured core-work reduction or information-limit claim.|
+|2026-10-30 / Tier1 /463-stop|Only power PASS releases exposed development, then fresh4+2 rung.|Development NOT RUN/8, rung NOT RUN;0 fresh packets generated. No Eye read/fit, family exclusion, SIGNAL or owner-gate credit. [Report](CIPHERTEXT_ONLY_N11_V5_PRUNING_20261030.md).|
+
+NEXT: Add exact motif-support lookahead to endpoint tests and require reduced endpoint work at fixed base draws before another timed N11 pilot.
+
+## Previous daily summary retained
+
 On October 30, 2026, we tested the unchanged small-cipher solver on larger made-up messages containing 548 symbols.
 The controls reproduced both earlier results exactly, and the pilot compared the two budgets fixed in advance.
 The larger experiment recovered 0 of eight development messages to the required accuracy, with search and pipeline failures recorded separately.
@@ -14081,3 +14100,16 @@ Step450 verified all48 saved WF replay packets and score rows by sealed hashes, 
 | 1 | Independently recount saved 381 K0/LF4/TC5/TC6 floors, original and own-null records, and physically replay originals. | 256/256 records, 128 original witnesses; zero measured score discrepancies. TC5 and TC6 each have triangle 8/32 and joint 6/32; medians S2 73/61.5, E8 .184699/.182757. | DESCRIPTIVE WITH PREPARATION GAPS: second H reducer and combined conflict fixture were post-exposure; frozen renderer lacks a missing-E8 veto, although no original E8 was missing. H acquisition, sources and null mixing are shared; no new replication or gate credit. [Report](LF4_CANDIDATE_FLOORS_INDEPENDENT_RECOUNT_20261030.md). |
 
 The saved TC5 and TC6 candidate floor counts were independently recounted and the compared saved scores matched. This is a conditional audit of the existing synthetic data, with documented preparation gaps, rather than new replication evidence.
+
+
+## Step463 received administrative handoff
+
+<!-- step463 fold: step454_IDEAS_ROWS.md; sha256:2d30bf7d19f00b707f5dfc91e83cd5c901aa10a1116d12efdff993f5b03bc4c1 -->
+
+# Step 454 continuation — Tier 1 handoff
+
+| Tier | Hypothesis and test | Result | Limits |
+|---|---|---|---|
+| 1 | Complete the independent saved-381 candidate-floor audit after fixing the missing-E8 veto and adding a second H-map reducer. | The complete eight-group fixture passes; all 256 saved records, 128 physical original witnesses, score/gate/Holm comparisons, and eight rebuilt products agree. | Continuation froze after the first audit exposed outcomes; H acquisition, sources, null mixing and TC7 test inputs remain shared. No fresh replication, Eye fit or gate credit. [Report](LF4_CANDIDATE_FLOORS_INDEPENDENT_RECOUNT_20261030.md). |
+
+The corrected consumer and full replay reproduce the saved candidate counts with zero measured discrepancies. This resolves the instrument and execution gaps but cannot undo the original outcome exposure.

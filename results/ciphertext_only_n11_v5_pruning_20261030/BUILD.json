@@ -1,0 +1,38 @@
+{
+  "checkpoint": {
+    "awake_seconds": 198.80579470901284,
+    "remaining_seconds": 14201.194205290987,
+    "stage": "stage1_build_checkpoint",
+    "utc": "2026-10-30T03:37:32.806084+00:00"
+  },
+  "rows": [
+    {
+      "binary": "b52c6149396b625c008a67fc5779443c61ef71f12ebd4c5225e49c6e43179a84",
+      "command": [
+        "clang++",
+        "-std=c++17",
+        "-O3",
+        "/Users/vycdev/code/NoitaEyePuzzle/results/ciphertext_only_n9_v4_20261030/search349.cpp",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle/results/ciphertext_only_n11_v5_pruning_20261030/generated/search_v4"
+      ],
+      "source": "f12e03c18dcf5e99d39334ef5a1844e845fb2a844b4400360490d7f72297158d",
+      "stderr": "/Users/vycdev/code/NoitaEyePuzzle/results/ciphertext_only_n9_v4_20261030/search349.cpp:114:134: warning: unqualified call to 'std::move' [-Wunqualified-std-cast-call]\n  114 |   if(selected<0||possible.size()<options.size()||(possible.size()==options.size()&&blocked[j]>blocked[selected])){selected=j;options=move(possible);selected_rejected=rejected;}\n      |                                                                                                                                      ^\n      |                                                                                                                                      std::\n/Users/vycdev/code/NoitaEyePuzzle/results/ciphertext_only_n9_v4_20261030/search349.cpp:224:61: warning: unqualified call to 'std::move' [-Wunqualified-std-cast-call]\n  224 |    if(cache.size()<200000){auto inserted=cache.emplace(base,move(local));result=&inserted.first->second;}\n      |                                                             ^\n      |                                                             std::\n2 warnings generated.\n",
+      "version": "v4"
+    },
+    {
+      "binary": "8ae10b1cfe0ccf2706e97d6221ccb8cefcddf1a3ce595f367302f45e05b8b2e1",
+      "command": [
+        "clang++",
+        "-std=c++17",
+        "-O3",
+        "/Users/vycdev/code/NoitaEyePuzzle/results/ciphertext_only_n11_v5_pruning_20261030/search463.cpp",
+        "-o",
+        "/Users/vycdev/code/NoitaEyePuzzle/results/ciphertext_only_n11_v5_pruning_20261030/generated/search_v5"
+      ],
+      "source": "7b9a3f28658c5805d0cd443efa4edee22d4698b388e1585bcff105bdd48cbdb9",
+      "stderr": "/Users/vycdev/code/NoitaEyePuzzle/results/ciphertext_only_n11_v5_pruning_20261030/search463.cpp:122:134: warning: unqualified call to 'std::move' [-Wunqualified-std-cast-call]\n  122 |   if(selected<0||possible.size()<options.size()||(possible.size()==options.size()&&blocked[j]>blocked[selected])){selected=j;options=move(possible);selected_rejected=rejected;}\n      |                                                                                                                                      ^\n      |                                                                                                                                      std::\n/Users/vycdev/code/NoitaEyePuzzle/results/ciphertext_only_n11_v5_pruning_20261030/search463.cpp:233:61: warning: unqualified call to 'std::move' [-Wunqualified-std-cast-call]\n  233 |    if(cache.size()<200000){auto inserted=cache.emplace(base,move(local));result=&inserted.first->second;}\n      |                                                             ^\n      |                                                             std::\n2 warnings generated.\n",
+      "version": "v5"
+    }
+  ]
+}

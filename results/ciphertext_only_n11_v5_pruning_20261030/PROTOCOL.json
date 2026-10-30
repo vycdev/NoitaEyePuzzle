@@ -1,0 +1,80 @@
+{
+  "bootstrap_stop": 0.8,
+  "cap_formula": "ceil(1.25 * (number_of_seeds * native_seconds + number_of_seeds * measured_cold_overhead)); main uses max4, pilot1",
+  "checkpoint": {
+    "awake_seconds": 748.780030791997,
+    "remaining_seconds": 13651.219969208003,
+    "stage": "stage3_frozen_before_pilot",
+    "utc": "2026-10-30T03:46:42.781746+00:00"
+  },
+  "development_pass": "v5>=7/8 at98%, exact legal physical replay, two-witness residual-equivalence certificate; all exposed packets remain development only",
+  "development_solver_seed_base": 463020000,
+  "development_tags": [
+    425200000,
+    425200001,
+    425200002,
+    425200003,
+    425200004,
+    425200005,
+    425200006,
+    425200007
+  ],
+  "fresh_null_parents": [
+    463100000,
+    463100001
+  ],
+  "fresh_pass": ">=3/4 plants at98%, exact legal physical replay and certified residuals;0/2 nulls with positive selected ball; all null pipelines complete",
+  "fresh_seeds": [
+    463100000,
+    463100001,
+    463100002,
+    463100003,
+    463100004,
+    463100005
+  ],
+  "max_seeds": 4,
+  "measured_overhead_per_seed": 33.578212999156676,
+  "min_seeds": 2,
+  "native_seconds": 60,
+  "null": "Unchanged425/270 first7 preserved, uniform tail excluding predecessor, no redraw",
+  "overhead": "Cold complete47495-row v425 development425200000 catalogue: exact support filtering, independent physical replay, unchanged Fraction source probability and ball selection. Pooling reserve is covered by25% margin.",
+  "owner_gate_credit": 0,
+  "pilot_schedule": [
+    {
+      "seed": 463010002,
+      "tag": 425200002,
+      "version": "v4"
+    },
+    {
+      "seed": 463010002,
+      "tag": 425200002,
+      "version": "v5"
+    },
+    {
+      "seed": 463010006,
+      "tag": 425200006,
+      "version": "v5"
+    },
+    {
+      "seed": 463010006,
+      "tag": 425200006,
+      "version": "v4"
+    }
+  ],
+  "pilot_seeds": 1,
+  "pilot_whole_cap": 117,
+  "postprocessing": "Both arms apply the same proved exact Boolean support test to completed native rows before expensive Fraction source scoring. v4 native catalogue and physical search remain unchanged. Zero rows have no contribution and are omitted from pooling distance matrices.",
+  "power": "v5 discovers planted class in>=1/2 packets OR v5 pooled unique positive classes/native second is>=10 times v4; zero/zero is no gain",
+  "step": 463,
+  "stopping": "Frozen349 min2/max4 whole-seed bootstrap win probability>=.8; exact Fraction positive-source legal ball selection and global alignment unchanged",
+  "synthetic_only": true,
+  "verdict_order": [
+    "FAILED_CONTROL",
+    "NULL_REACHES",
+    "NO_DISCOVERY_GAIN",
+    "DEV_FAIL",
+    "RUNG_FAIL",
+    "RUNG_PASS"
+  ],
+  "whole_cap": 468
+}
