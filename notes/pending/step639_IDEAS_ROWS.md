@@ -1,3 +1,0 @@
-| 2026-10-30 / Tier 1 / step639 | Fresh early/late occupancy dependence in paired K0 and LF4-TC6 joints, 128 synthetic blocks | FAILED_CONTROL (ordering); exploratory K0 J/R/C 60/4/3, LF4 31/40/10; J-conditioned A/D covariance −.0150 / +.0208 with broad bootstrap intervals | [report](../FRESH_OCCUPANCY_GATE_DEPENDENCE_20261030.md); no family, causality, independence or recovery claim |
-
-Fresh synthetic K0 and LF4-TC6 blocks showed different patterns of early and late gate passage, but the joint-conditioned association estimates are uncertain. Some controls and reporting coverage were completed too late for the prescribed preparation order, so the numerical census is exploratory despite successful physical and independent recounts.

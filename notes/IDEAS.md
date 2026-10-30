@@ -16328,3 +16328,112 @@ These imports occurred after the research seal; their content was not used for s
 
 Two saved long returns followed the same source tokens while their decks remained different. Their matching ciphertext is explained tick by tick by the selected sites and relative decks, without establishing why the source tokens agree.
 
+## Incoming lane handoffs folded administratively after step 644 rebase
+
+These imports occurred after the research seal and were not used as research inputs.
+
+### Imported step622_IDEAS_ROWS
+
+Whole-word donor proposals did not improve realized vocabulary preservation after projection onto the united kin and passage graphs. All nine books supported every requested length, but only about 19.9% of offered words survived literally in E and 4.5% in S, and the return/floor changes remained a source-prior trade-off without Eye fitting or recovery credit.
+
+|Date / tier|Idea|Frozen test and coverage|Result|Limits / evidence|
+|---|---|---|---|---|
+|2026-10-30 / Tier 1 / step622|Replace united per-entry character fragments with uniform occurrence-weighted exact-length whole-word spans, then apply unchanged first-visit constraint projection.|Excluded16-block pilot;32 fresh matched blocks,16EN/16FI,9 books,6 E/S CHAR/WORD source arms in K0/LF4-TC6;384 complete main packets. Fixed E, accepted shared S, all515 united links, first25/inequalities, L=2 and caps unchanged.|**COMPLETE_WORD_PROJECTION_TRADEOFF.** WORD–united CHAR complete-token vocabulary Δ E−0.38pp[−1.60,+0.82], S−0.74pp[−2.80,+1.65]. WORD–truncated CHAR E−3.23pp[−4.25,−2.25], S−6.16pp[−8.63,−3.55]. Mean WORD literal/bounded donor survival E19.89%/10.94%, S4.48%/1.55%.|Vocabulary membership is not semantics; proposed spans are not projected quotations. Support63/63 book/length cells; all515 links retained. [Report](../KIN_UNITED_WORD_DONOR_TRADEOFF_20261030.md); [receipts](../../results/kin_united_word_donor_tradeoff_20261030/RESULT.json).|
+|2026-10-30 / Tier 1 / step622, same blocks|Measure the language/floor/return cost of whole-word projection under the complete601 corner.|Same32 matched blocks; independent source/provenance and394,368 characters checked each physical direction;8 balanced blocks/96 packets regenerated, including slow literal graphs, JSON and Markdown numbers;198 current-code controls and32 archived601 CHAR packets.|S five-floor counts CHAR→WORD: K0 16→10 (4 gained/10 lost), LF4-TC6 10→13 (8 gained/5 lost). Full LF4-TC6 S corners1→3, K0 all0; all pooled E1/W1-share Δ intervals cross zero. No source failures/replacements; UNKNOWN closure lower bounds and the unresolved K0 truncated-S floor block622100043 retained.|Sensitivity +.10 instrument10,000/10,000 each layout, Wilson lower .999616; null E5.18%[4.76,5.63], S11.90%[11.28,12.55] limits t-test calibration, no extra cutoff. Same evidence as preceding row, not independent replication. No Eye input, unknown readable recovery, candidate/weight branch, family exclusion, removed bits or gate credit.|
+
+NEXT: Test a frozen boundary-aware donor assignment on fixed united E graphs, measuring intact target words and E1/W1 returns on fresh synthetic blocks without Eye fitting.
+
+### Imported step635_IDEAS_ROWS
+
+# step635 — Tier1 handoff
+
+Two independent synthetic engines and a separate serialized-data consumer agree exactly with the queued-reader iid occupancy formula in all 219,744 cells over 3,924 keys, and the matching-support expectation agrees in all 8 finite cells/382 ordered pairs. No readable unknown text appeared or was sought, and this finite theory check gives no prose crossing, N83 sampler, cipher-family, key-bit or recovery-gate conclusion.
+
+|Tier / step|Hypothesis and expected observation|Check and result|Scope / receipt|
+|---|---|---|---|
+|1 / step635|Independent uniform j-matchings have expected moved support4j−4j²/(m−1).|AGREES_FINITE: recursive pair builder and involution filter; m3/4/5, every legal j;8 cells/382 ordered pairs, exact histograms and rational means,0 discrepancies.|[report](../QUEUED_OCCUPANCY_LAW_INDEPENDENT_CHECK_20261030.md); no finite-bit sampler claim.|
+|1 / step635|The fixed-key ordered-fork iid FIFO marginal is w_d^T M^(ell−d−1)v after flush.|AGREES_FINITE: N7/9,324+3600 keys, both ordered forks,d0/2/3,two rational pi, all prehistories and suffixes to d+3;219,744 exact cells,9,966,960 visits,0 discrepancies/missing cells.|[summary](../../results/queued_occupancy_law_independent_check_20261030/SUMMARY.json); synthetic only, no Eye or632 artifact.|
+|1 / step635|Independent reconstruction and boundary/fault controls can detect convention errors.|PASS:7,848 bank checks;4 actual faulty implementations rejected;5 writer branches; all serialized cells rebuilt into empty storage and fixed stratified physical replay passes;2 logging bugs and1 pilot-gate issue corrected once each, first pass preserved and entire unchanged pipeline rerun.|[controls](../../results/queued_occupancy_law_independent_check_20261030/CONTROLS.json), [consumer](../../results/queued_occupancy_law_independent_check_20261030/CONSUMER.json); no gate/card/family-weight change.|
+
+NEXT: Derive and independently exhaust an exact queue/source-context transfer law for an isolated fork under a specified first-order Markov source on a tiny synthetic panel.
+
+### Imported step638_IDEAS_ROWS
+
+# Step638 Tier1 handoff
+
+No readable text appeared. The single frozen Eye reading gave A/B/F=81/47/3, primary DICE24:K0 LR0.900943 and UNINFORMATIVE after a passing synthetic power gate.
+
+| Hypothesis | Expected observation and test | Result | Numerical line |
+|---|---|---|---|
+| Disjoint passage support separates DICE24 from K0 on the Eye | Frozen F bins with J5-conditioned, equal-language LR; power gate before one Eye read | NOTHING: UNINFORMATIVE, no family-weight change | Pilot p=2.01748e-5; R0 n=180/125; heldout rates=.764137/.655769; Eye81/47/3; LR R0/R1/R2/EN/FI=.900943/.854453/.706755/.719298/1.064; B*=18, zero key bits |
+| Source-aware S2 for regular product registers | Exact source-path identity/return/unequal-reader decomposition and small exhaustive checks | UNCLEAR as a predictor; exact decomposition passes, block size alone is insufficient | 39,168 exhaustive rewards; all1408 main register packets agree; DICE S2mean63.0508 |
+
+Report: [DISJOINT_COMPONENT_EYE_READING_20261030](../DISJOINT_COMPONENT_EYE_READING_20261030.md). NEXT: Validate a source-aware synthetic filter that retains more strictly guaranteed passage edges while keeping accidental cross-block bridges rare.
+
+### Imported step639_IDEAS_ROWS
+
+| 2026-10-30 / Tier 1 / step639 | Fresh early/late occupancy dependence in paired K0 and LF4-TC6 joints, 128 synthetic blocks | FAILED_CONTROL (ordering); exploratory K0 J/R/C 60/4/3, LF4 31/40/10; J-conditioned A/D covariance −.0150 / +.0208 with broad bootstrap intervals | [report](../FRESH_OCCUPANCY_GATE_DEPENDENCE_20261030.md); no family, causality, independence or recovery claim |
+
+Fresh synthetic K0 and LF4-TC6 blocks showed different patterns of early and late gate passage, but the joint-conditioned association estimates are uncertain. Some controls and reporting coverage were completed too late for the prescribed preparation order, so the numerical census is exploratory despite successful physical and independent recounts.
+
+### Imported step640_IDEAS_ROWS
+
+Tier 1 | Saved synthetic corner return-cutoff sensitivity (step 640) | 27 cells, 256 paired K0/LF4-TC6 blocks | Exploratory; no Eye fit or recovery credit | notes/CORNER_RETURN_CUTOFF_SENSITIVITY_20261030.md
+
+Across the grid, K0 corners ranged from 4 to 29 and LF4 corners from 15 to 33, with paired differences from −1.56 to +8.98 percentage points; the frozen reference remained 14 versus 20 corners and 128 versus 59 joints. All 512 arrays and graphs and 16 regenerated packets validated, but the cohort was already exposed, the step 598 chronology faults remain, and the first failed fixture's temporary output was overwritten before preservation.
+
+### Imported step641_IDEAS_ROWS
+
+| 2026-10-30 / Tier 1 / DICE24 and QT pair concentration | Recount 128 DICE four-arm and 64 QT five-arm saved synthetic blocks for selected top-two and fixed E1/W1 plus E4/E5 return shares. | Selected ≥29/66: DICE K0 1/128, DICE24 0/128, their nulls 2/128 and 6/128; QT K0/LF4/QT_K0_2/QT_TC6_2/QT_TC6_3 0/0/2/0/0 of 64. Fixed ≥29/66: 0 in every arm. | 832 complete carriers, independent recount and 72 regenerated packets agree. Undefined-consumer and QT-sized sensitivity checks occurred after pilot; inherited study qualifications and finite null conditioning apply. No Eye fit or family-weight update. [Report](../DICE_QT_PAIR_CONCENTRATION_CENSUS_20261030.md). |
+
+Selected top-two concentration reached the published reference in several synthetic arms, while the same fixed two roles did not reach it in any arm. The result is descriptive for the saved source and key laws; late completion of three control branches limits the claimed validation chronology.
+
+### Imported step642_IDEAS_ROWS
+
+# Step 642 handoff
+
+| Tier | Result | Scope |
+|---|---|---|
+| 1 | K0 reader-bank size synthetic screen: r=10 early occupancy paired difference +0.02561 [0.00087, 0.04884]; r=21 −0.00846 [−0.01932, 0.00239]; 32 matched blocks. | Noninjective forward-only readers, reused public books, no Eye fit or exclusion. [Report](../K0_READER_BANK_SIZE_SCREEN_20261030.md) |
+
+The smaller reader bank can hide input forks, and the observed early-return shift depends on bank size in this finite synthetic sample. Missing graph controls passed before a same-seed replay of the pilot and main, but the original outcomes were already observed and the replay does not erase the initial control-ordering defect or supply an independent cohort.
+
+### Imported step643_IDEAS_ROWS
+
+Step 643 recounted conditional passage-position graph sizes on 128 saved DICE24/K0 blocks and their protected nulls, with all controls preceding the retained pilot and independent partition and seed replay checks passing. The nulls generally had larger maps, and the published reference point is a descriptive comparison only, with no new cipher or recovery claim.
+
+| Tier | Task | Result | Receipt |
+|---|---|---|---|
+| 1 | Saved DICE24/K0 passage repeat-map size census, 128 four-arm blocks | Complete; pooled median R/J/M DICE24 304/40/261, K0 327/60/270, DICE24 null 333/45/284, K0 null 348/63/289; zero missing or FAIL. Componentwise published-point counts 0/1/0/4 of 128. | notes/DICE24_REPEAT_MAP_SIZE_CENSUS_20261030.md |
+
+### Imported step645_IDEAS_ROWS
+
+|2026-10-30 / Tier 1 / 645-independent-rebuild|Independently rebuild R_6_3 and compare paired fresh synthetic groups against guarded K0 and its protected null.|MODEL_MISMATCH before pilot: frozen extras and noncommutation use five Eye-derived reference-passage identities, but the task permits published thresholds alone. Source/key/cipher replay passes 4 authenticated nine-body EN/FI packets; two nulls and both discovery routes match, 9 books normalize identically; n=256 sensitivity whole-power lower bound 0.989882. No new cohort, contrast, Eye read or recovery credit. [Report](../R63_INDEPENDENT_REBUILD_20261030.md).|
+
+The rebuilt synthetic source, keys, discovery and null reproduce the available supplied controls, and the planned comparison is adequately powered under its sensitivity assumptions. The frozen graph counts require Eye-derived reference identities that the task's threshold-only input rule excludes, so no physical pilot or replication result was produced.
+
+### Imported step648_IDEAS_ROWS
+
+# Step 648 pending handoff
+
+| Tier | Task | Result |
+|---|---|---|
+| 1 | R_6_3 saved confirmation gate anatomy | Incomplete pre-pilot: three confirmation files and 11 source/fixture files authenticated; 512 paired blocks inventoried; isolated gate fixtures passed. Independent consumer, physical controls, pilot and census remain unperformed; no new cipher signal or recovery credit. |
+
+The saved inputs match their recorded hashes and contain 512 matched blocks, evenly divided between English and Finnish. The requested independent census has not been run, so the previously published counts remain reconstruction targets rather than new findings.
+
+### Imported step655_IDEAS_ROWS
+
+| 2026-10-30 / Tier 1 / 655 DICE24 first-event H | Census of saved 616 DICE24, K0 and own protected nulls, with dual 64-lag counters, whole-block bootstrap and seed replay. | 512 carriers: 400 finite, 83 infinite, 29 undefined; 250/483 defined at or above published 175/124. Original/null early and late pooled hazard differences are +0.01284/+0.01695 for DICE24 and +0.04998/+0.06044 for K0. Exposed preliminary runs and 616 chronology limit interpretation; no readable text, Eye fit, family verdict or recovery credit. | [Report](../DICE24_FIRST_EVENT_H_CENSUS_20261030.md) |
+
+The saved synthetic groups show a wide range of first-return hazard ratios, including many infinite or undefined ratios. Both counters and a seed replay agree, but the reused books, prototype actions and protected-null sampler limit what the comparisons mean.
+
+### Imported step657_IDEAS_ROWS
+
+# Step 657 handoff
+
+The six saved synthetic input files matched the named pins and original manifest entries. The full-size consumer control failed twice, so the pilot and independent census were stopped and no state-anatomy replication is claimed.
+
+| Tier | Task | Result | Evidence |
+|---|---|---|---|
+| 1 | Independent long-run census and relative-state reconstruction | INCOMPLETE: repeated synthetic fixture assertion failure; pilot and census barred | [Report](../LONG_RUN_STATE_ANATOMY_REDTEAM_20261030.md); [failure receipt](../../results/long_run_state_anatomy_redteam_20261030/FAILED_CONTROLS.md) |
