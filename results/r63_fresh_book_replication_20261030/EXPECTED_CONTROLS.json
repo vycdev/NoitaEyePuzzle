@@ -1,0 +1,24 @@
+{
+  "thresholds": "At18/13/69/119/25, no conflicts/UNKNOWN, early6/144 and next8/144, S2=45 or95: J5/C5 pass. Any structural floor lower fails J5. S2=44/96, early7, next7, doubles1 fail C5. Zero real opportunities or UNKNOWN -> missing. Offset irrelevant.",
+  "unequal_length": "[0,1,2,3] vs[0,9,2] has exactly one opportunity, hit at lag1; no padding",
+  "planned_four_states": {
+    "n": 1024,
+    "states": {
+      "00": 264,
+      "01": 256,
+      "10": 252,
+      "11": 252
+    },
+    "allocation_difference": "-1/256",
+    "equal_language_book_difference": "-1/258",
+    "R_pass": 504,
+    "K_pass": 508
+  },
+  "exact_tie": "512 all00,512 all11 => difference0, discordant0, p=1",
+  "strict_reversal": "EN A384:+1,B64:-1,C64:-1; FI512:0 => allocation1/4, equal-book -1/6, deletionA -1/2; no producer numeric expected values used",
+  "book_shift": "same allocation, EN A:+1, others0 => allocation3/8,equal1/6,deleteA0",
+  "missing": "One missing arm =>1023 complete,1missing and nonzero worst-case width; whole empty planned book=>not estimable; missing language=>explicit status; empty plan=>EMPTY",
+  "identity_swaps": "Swapping a source or key/deck/core identity or metadata must raise, including within otherwise valid full-size rows",
+  "power": "2000 independent1024-block allocations, P10=.20/P01=.05/P11=.05; lower exact95% power>.80; zero P10=P01=.125/P11=.05 reports exact false-alarm interval",
+  "bootstrap_rehearsal": "Full1024 planned allocation with within-book00/01/10/11 cycling: exact point -1/256 allocation,-1/258 standardized; independently regenerate every stratum draw and numeric interval before main."
+}

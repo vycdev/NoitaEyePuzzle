@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "first_whitespace_check": "FAILED: three new blank lines at EOF; artifact budget not yet reached",
+  "single_fix": [
+    {
+      "path": "audit_instrument.py",
+      "old_sha256": "126a7bb7e22880b9f63f0ed1686a0c10badd4d4d09d3a90bdf853a07d964159c",
+      "new_sha256": "0e011ec365b2f934de2cfebff3e69260625e3ae3bebb7f65869ea12ea830a1d7",
+      "change": "remove one blank final line",
+      "AST_identical": true,
+      "original": "generated/delivery_format_before/audit_instrument.py"
+    },
+    {
+      "path": "common.py",
+      "old_sha256": "11a6ca8e658187fbd974b110f41fb6359bd22347fd385c3810f5653288b4b038",
+      "new_sha256": "b2e2f8284f3ad24d241d56158d612956fc8b0a94b729387831b2bcc482145be7",
+      "change": "remove one blank final line",
+      "AST_identical": true,
+      "original": "generated/delivery_format_before/common.py"
+    },
+    {
+      "path": "physical.py",
+      "old_sha256": "aadd4ccc4f4e020d063786cf91168629a0726a4520aa28e133ad294fd8b8f069",
+      "new_sha256": "6f1dbfafecc71670e3bcef0fb1de311cb52487d165c1f9b2f8995c5375c1946b",
+      "change": "remove one blank final line",
+      "AST_identical": true,
+      "original": "generated/delivery_format_before/physical.py"
+    }
+  ],
+  "scientific_code_changed": false,
+  "historical_freeze": "Original pre-pilot byte pins remain unchanged; the whitespace-only originals are preserved under owned generated storage"
+}

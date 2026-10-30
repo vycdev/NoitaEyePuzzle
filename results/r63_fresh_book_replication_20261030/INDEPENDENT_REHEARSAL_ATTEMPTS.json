@@ -1,0 +1,20 @@
+[
+  {
+    "attempt": 1,
+    "error": "AssertionError: serialized JSON differed",
+    "fix": "Independent mean uses exact Fraction, serializing integer iff denominator1; no scientific result or threshold changed",
+    "phase": "full canonical serialization after all numeric object comparisons passed",
+    "reason": "Independent S2 mean encoded an exact integral mean as60.0 while production statistics.mean encoded60",
+    "status": "FAIL"
+  },
+  {
+    "attempt": 2,
+    "blocks": 1024,
+    "bootstrap_json_exact": true,
+    "canonical_markdown_exact": true,
+    "point_deletion_json_exact": true,
+    "rows": 2048,
+    "seconds": 0.361160833039321,
+    "status": "PASS"
+  }
+]

@@ -1,0 +1,7 @@
+| Step / Tier | Question | Result |
+|---|---|---|
+|707 /1|Fresh public prose books for unchanged R_6_3−K0 C5 contrast|12 new books,6EN/6FI; no SOURCE_BLOCKED. 1024/1024 pairs complete, C5=181/39, J5=558/515, states 811/32/174/7. Equal-language/book difference +0.138657,95% [+0.112391, +0.163955]; reference +0.153803, [+0.140873, +0.166741]; change-0.015146, [-0.044589, +0.012807]. Max deletion leverage 0.005734, PG13593 Yksin, no sign reversals. 2048 physical originals/2103296 chars each direction;32 slow packets cover 12books;16 complete objects seed-regenerate; main/reference point/deletion/bootstrap JSON+Markdown independently rebuild. Qualified: full serialized threshold integration late; scalar thresholds pre-pilot pass; zero-event bookkeeping corrected to paired-block unit; one pre-pilot canonical mean-format fix. No Eye fit, weight/key-bit change or recovery credit. [Report](../R63_FRESH_BOOK_REPLICATION_20261030.md).|
+
+The contrast remained positive on the twelve new books in both languages, with a pooled estimate somewhat smaller than the nine-book reference and uncertainty that includes no cohort change. All planned blocks completed and the numerical/physical replays passed, while the report preserves the late serialized threshold-control qualification and bookkeeping correction.
+
+NEXT: Run an author-disjoint English/Finnish public-prose replication of the unchanged paired R_6_3/K0 C5 contrast with a prospectively frozen bibliography and the same block/book uncertainty analyses.

@@ -1,0 +1,51 @@
+{
+  "attempt": 1,
+  "bootstrap_rehearsal": {
+    "full": "-1/258",
+    "interval": {
+      "allocation": {
+        "arm_rates": {
+          "K0": [
+            0.4658203125,
+            0.5263671875
+          ],
+          "R_6_3": [
+            0.462890625,
+            0.5234375
+          ]
+        },
+        "difference": [
+          -0.046875,
+          0.0381103516
+        ]
+      },
+      "equal_language_book": {
+        "arm_rates": {
+          "K0": [
+            0.4657429891,
+            0.5263451892
+          ],
+          "R_6_3": [
+            0.4628667921,
+            0.5234384975
+          ]
+        },
+        "difference": [
+          -0.04687728,
+          0.0383863429
+        ]
+      },
+      "n": 1024,
+      "status": "COMPLETE_AVAILABLE_PAIRS"
+    }
+  },
+  "expected_sha256": "44ca6e409cdda38f4655e19c923f613dfad6efe3cf87be0eb49c9a0a5d017a02",
+  "passed": [
+    "floor/threshold equality, unknown, doubles, offset and actual unequal opportunities",
+    "actual1024-block writer, all paired states, exact tail and full2000-draw bootstrap/deletion rehearsal",
+    "exact ties, missing arms/language/empty strata, source/key/deck/core/book identity swaps",
+    "strict allocation/weight reversal, book-only shift and deletion sign reversal through full1024 consumer"
+  ],
+  "seconds": 5.133165208040737,
+  "status": "PASS"
+}
