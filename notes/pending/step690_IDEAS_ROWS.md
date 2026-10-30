@@ -1,0 +1,3 @@
+|2026-10-30 / Tier 1 / 690|Measure corner and repeat-map sensitivity to all three-book deletions in the separate 644 and 661 saved populations.|INCOMPLETE: six main files match committed manifests; 61,440 packet/row identities and paired source metadata agree. Independent controls, pilot, census and deletion comparisons remain undone. [Report](../THREE_BOOK_CORNER_REPEAT_STABILITY_20261030.md).|
+
+The two archived populations have matching main-file hashes and consistent paired source metadata. The requested three-book stability analysis was not performed, so no sensitivity conclusion can be drawn.
