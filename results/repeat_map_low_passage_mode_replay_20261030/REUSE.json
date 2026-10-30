@@ -1,0 +1,421 @@
+{
+  "all_arm_pair_equal": {
+    "K0__R_4_3": {
+      "equal": {
+        "core": 0,
+        "deck": 4096,
+        "key": 0,
+        "read": 0,
+        "shuffle": 0,
+        "source": 4096
+      },
+      "n": 4096
+    },
+    "K0__R_6_2": {
+      "equal": {
+        "core": 0,
+        "deck": 4096,
+        "key": 0,
+        "read": 0,
+        "shuffle": 0,
+        "source": 4096
+      },
+      "n": 4096
+    },
+    "K0__R_6_3": {
+      "equal": {
+        "core": 0,
+        "deck": 16384,
+        "key": 0,
+        "read": 0,
+        "shuffle": 0,
+        "source": 16384
+      },
+      "n": 16384
+    },
+    "K0__R_8_0": {
+      "equal": {
+        "core": 0,
+        "deck": 4096,
+        "key": 0,
+        "read": 0,
+        "shuffle": 0,
+        "source": 4096
+      },
+      "n": 4096
+    },
+    "R_6_2__R_4_3": {
+      "equal": {
+        "core": 4096,
+        "deck": 4096,
+        "key": 0,
+        "read": 4096,
+        "shuffle": 4096,
+        "source": 4096
+      },
+      "n": 4096
+    },
+    "R_6_3__R_4_3": {
+      "equal": {
+        "core": 4096,
+        "deck": 4096,
+        "key": 0,
+        "read": 4096,
+        "shuffle": 4096,
+        "source": 4096
+      },
+      "n": 4096
+    },
+    "R_6_3__R_6_2": {
+      "equal": {
+        "core": 4096,
+        "deck": 4096,
+        "key": 0,
+        "read": 4096,
+        "shuffle": 4096,
+        "source": 4096
+      },
+      "n": 4096
+    },
+    "R_6_3__R_8_0": {
+      "equal": {
+        "core": 4096,
+        "deck": 4096,
+        "key": 0,
+        "read": 4096,
+        "shuffle": 4096,
+        "source": 4096
+      },
+      "n": 4096
+    },
+    "R_8_0__R_4_3": {
+      "equal": {
+        "core": 4096,
+        "deck": 4096,
+        "key": 0,
+        "read": 4096,
+        "shuffle": 4096,
+        "source": 4096
+      },
+      "n": 4096
+    },
+    "R_8_0__R_6_2": {
+      "equal": {
+        "core": 4096,
+        "deck": 4096,
+        "key": 0,
+        "read": 4096,
+        "shuffle": 4096,
+        "source": 4096
+      },
+      "n": 4096
+    }
+  },
+  "all_rows": {
+    "core": {
+      "max_multiplicity": 4,
+      "repeated_values": 4096,
+      "rows_in_repeated_values": 16384,
+      "unique": 32768
+    },
+    "deck": {
+      "max_multiplicity": 5,
+      "repeated_values": 16384,
+      "rows_in_repeated_values": 45056,
+      "unique": 16384
+    },
+    "key": {
+      "max_multiplicity": 1,
+      "repeated_values": 0,
+      "rows_in_repeated_values": 0,
+      "unique": 45056
+    },
+    "read": {
+      "max_multiplicity": 14336,
+      "repeated_values": 2,
+      "rows_in_repeated_values": 28672,
+      "unique": 16386
+    },
+    "shuffle": {
+      "max_multiplicity": 28672,
+      "repeated_values": 1,
+      "rows_in_repeated_values": 28672,
+      "unique": 16385
+    },
+    "source": {
+      "max_multiplicity": 5,
+      "repeated_values": 16384,
+      "rows_in_repeated_values": 45056,
+      "unique": 16384
+    }
+  },
+  "cross_arm": {
+    "R_4_3": {
+      "n": 4096,
+      "same_trial_equal": {
+        "core": 0,
+        "deck": 4096,
+        "key": 0,
+        "read": 0,
+        "shuffle": 0,
+        "source": 4096
+      }
+    },
+    "R_6_2": {
+      "n": 4096,
+      "same_trial_equal": {
+        "core": 0,
+        "deck": 4096,
+        "key": 0,
+        "read": 0,
+        "shuffle": 0,
+        "source": 4096
+      }
+    },
+    "R_6_3": {
+      "n": 16384,
+      "same_trial_equal": {
+        "core": 0,
+        "deck": 16384,
+        "key": 0,
+        "read": 0,
+        "shuffle": 0,
+        "source": 16384
+      }
+    },
+    "R_8_0": {
+      "n": 4096,
+      "same_trial_equal": {
+        "core": 0,
+        "deck": 4096,
+        "key": 0,
+        "read": 0,
+        "shuffle": 0,
+        "source": 4096
+      }
+    }
+  },
+  "interpretation": "Full-key hash covers arm-specific fields including id and delay. Core means the literal tuple deck/read/S and is not asserted to contain every action or mechanism parameter. Source and core reuse are counted within arms to avoid mistaking paired arm copies for crossed independent trials.",
+  "per_arm": {
+    "K0": {
+      "cores_with_multiple_sources": 0,
+      "fields": {
+        "core": {
+          "max_multiplicity": 1,
+          "repeated_values": 0,
+          "rows_in_repeated_values": 0,
+          "unique": 16384
+        },
+        "deck": {
+          "max_multiplicity": 1,
+          "repeated_values": 0,
+          "rows_in_repeated_values": 0,
+          "unique": 16384
+        },
+        "key": {
+          "max_multiplicity": 1,
+          "repeated_values": 0,
+          "rows_in_repeated_values": 0,
+          "unique": 16384
+        },
+        "read": {
+          "max_multiplicity": 1,
+          "repeated_values": 0,
+          "rows_in_repeated_values": 0,
+          "unique": 16384
+        },
+        "shuffle": {
+          "max_multiplicity": 1,
+          "repeated_values": 0,
+          "rows_in_repeated_values": 0,
+          "unique": 16384
+        },
+        "source": {
+          "max_multiplicity": 1,
+          "repeated_values": 0,
+          "rows_in_repeated_values": 0,
+          "unique": 16384
+        }
+      },
+      "n": 16384,
+      "repeated_source_core_pairs": 0,
+      "sources_with_multiple_cores": 0
+    },
+    "R_4_3": {
+      "cores_with_multiple_sources": 0,
+      "fields": {
+        "core": {
+          "max_multiplicity": 1,
+          "repeated_values": 0,
+          "rows_in_repeated_values": 0,
+          "unique": 4096
+        },
+        "deck": {
+          "max_multiplicity": 1,
+          "repeated_values": 0,
+          "rows_in_repeated_values": 0,
+          "unique": 4096
+        },
+        "key": {
+          "max_multiplicity": 1,
+          "repeated_values": 0,
+          "rows_in_repeated_values": 0,
+          "unique": 4096
+        },
+        "read": {
+          "max_multiplicity": 2048,
+          "repeated_values": 2,
+          "rows_in_repeated_values": 4096,
+          "unique": 2
+        },
+        "shuffle": {
+          "max_multiplicity": 4096,
+          "repeated_values": 1,
+          "rows_in_repeated_values": 4096,
+          "unique": 1
+        },
+        "source": {
+          "max_multiplicity": 1,
+          "repeated_values": 0,
+          "rows_in_repeated_values": 0,
+          "unique": 4096
+        }
+      },
+      "n": 4096,
+      "repeated_source_core_pairs": 0,
+      "sources_with_multiple_cores": 0
+    },
+    "R_6_2": {
+      "cores_with_multiple_sources": 0,
+      "fields": {
+        "core": {
+          "max_multiplicity": 1,
+          "repeated_values": 0,
+          "rows_in_repeated_values": 0,
+          "unique": 4096
+        },
+        "deck": {
+          "max_multiplicity": 1,
+          "repeated_values": 0,
+          "rows_in_repeated_values": 0,
+          "unique": 4096
+        },
+        "key": {
+          "max_multiplicity": 1,
+          "repeated_values": 0,
+          "rows_in_repeated_values": 0,
+          "unique": 4096
+        },
+        "read": {
+          "max_multiplicity": 2048,
+          "repeated_values": 2,
+          "rows_in_repeated_values": 4096,
+          "unique": 2
+        },
+        "shuffle": {
+          "max_multiplicity": 4096,
+          "repeated_values": 1,
+          "rows_in_repeated_values": 4096,
+          "unique": 1
+        },
+        "source": {
+          "max_multiplicity": 1,
+          "repeated_values": 0,
+          "rows_in_repeated_values": 0,
+          "unique": 4096
+        }
+      },
+      "n": 4096,
+      "repeated_source_core_pairs": 0,
+      "sources_with_multiple_cores": 0
+    },
+    "R_6_3": {
+      "cores_with_multiple_sources": 0,
+      "fields": {
+        "core": {
+          "max_multiplicity": 1,
+          "repeated_values": 0,
+          "rows_in_repeated_values": 0,
+          "unique": 16384
+        },
+        "deck": {
+          "max_multiplicity": 1,
+          "repeated_values": 0,
+          "rows_in_repeated_values": 0,
+          "unique": 16384
+        },
+        "key": {
+          "max_multiplicity": 1,
+          "repeated_values": 0,
+          "rows_in_repeated_values": 0,
+          "unique": 16384
+        },
+        "read": {
+          "max_multiplicity": 8192,
+          "repeated_values": 2,
+          "rows_in_repeated_values": 16384,
+          "unique": 2
+        },
+        "shuffle": {
+          "max_multiplicity": 16384,
+          "repeated_values": 1,
+          "rows_in_repeated_values": 16384,
+          "unique": 1
+        },
+        "source": {
+          "max_multiplicity": 1,
+          "repeated_values": 0,
+          "rows_in_repeated_values": 0,
+          "unique": 16384
+        }
+      },
+      "n": 16384,
+      "repeated_source_core_pairs": 0,
+      "sources_with_multiple_cores": 0
+    },
+    "R_8_0": {
+      "cores_with_multiple_sources": 0,
+      "fields": {
+        "core": {
+          "max_multiplicity": 1,
+          "repeated_values": 0,
+          "rows_in_repeated_values": 0,
+          "unique": 4096
+        },
+        "deck": {
+          "max_multiplicity": 1,
+          "repeated_values": 0,
+          "rows_in_repeated_values": 0,
+          "unique": 4096
+        },
+        "key": {
+          "max_multiplicity": 1,
+          "repeated_values": 0,
+          "rows_in_repeated_values": 0,
+          "unique": 4096
+        },
+        "read": {
+          "max_multiplicity": 2048,
+          "repeated_values": 2,
+          "rows_in_repeated_values": 4096,
+          "unique": 2
+        },
+        "shuffle": {
+          "max_multiplicity": 4096,
+          "repeated_values": 1,
+          "rows_in_repeated_values": 4096,
+          "unique": 1
+        },
+        "source": {
+          "max_multiplicity": 1,
+          "repeated_values": 0,
+          "rows_in_repeated_values": 0,
+          "unique": 4096
+        }
+      },
+      "n": 4096,
+      "repeated_source_core_pairs": 0,
+      "sources_with_multiple_cores": 0
+    }
+  }
+}
