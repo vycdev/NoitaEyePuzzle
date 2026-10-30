@@ -30,3 +30,13 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 /Users/vycdev/
 ```
 
 The verify command reconstructs from the string definitions and compares the complete serialized result against ignored generated storage; it is not an empty-storage physical rebuild. [MANIFEST.json](../results/triangle_composition_independent_certification_20261030/MANIFEST.json) records the ignored receipt's size and SHA-256. No other clone was written.
+
+## Continuation: test of the specification gap
+
+At 2026-10-30 03:39:25 UTC the audit resumed within the original three-hour window. The [specification check](../results/triangle_composition_independent_certification_20261030/specification_check_460.py) verifies all 24 projected cell identities, identity decks, read-bank sizes, and action permutations. It also exhibits two functions for each A=2 and A=3: f(h₁,h₂,h₃)=(h₁+h₂+h₃) mod A and g(h₁,h₂,h₃)=(h₁+h₂+h₃+1) mod A. Both are Latin in each history coordinate, but at history (0,0,0) select bank indices 0 and 1. The keys supply no Latin function or selector distinguishing them. Thus the permitted description cannot determine even that reader choice; similarly it does not settle initialization and timing. These functions are mathematical witnesses of under-specification, not new reader variants or results on physical outputs.
+
+The independent physical count seal cannot legitimately be made by choosing one arbitrary function: that would change an unspecified model and would not certify the named 380 domain. The instruction to keep the 380 implementation unread until after that seal, together with the enumerated read-only inputs, prevents using that implementation to resolve the missing law first. A complete written transition specification supplied as an additional authorized input would remove this particular circularity; the prior aggregate-count exposure would still need to be disclosed. No physical pilot or count was invented in this continuation. The specification check is reproducible with:
+
+```sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 /Users/vycdev/eyeloop/venv/bin/python results/triangle_composition_independent_certification_20261030/specification_check_460.py
+```
