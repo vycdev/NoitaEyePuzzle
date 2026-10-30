@@ -98,7 +98,7 @@ def resamples(rows,base=P):
  save('BOOTSTRAP.json',result,base);np.save(G/('resamples.npy' if base==P else 'rebuild_resamples.npy'),arr);np.save(G/('resample_plan.npy' if base==P else 'rebuild_plan.npy'),plan);return result
 
 def run():
- clock('stage4_before');stage_start=time.monotonic();tab=load(P/'CENSUS_TABLES.json');assert tab['644/R_6_3/all/all']['raw']['band']['OUT'];assert load(P/'LEGALITY.json')['status']=='PASS'
+ clock('stage4_before');stage_start=time.monotonic()-max(0,time.time()-datetime.datetime.fromisoformat('2026-10-30T15:34:31.963221+00:00').timestamp());tab=load(P/'CENSUS_TABLES.json');assert tab['644/R_6_3/all/all']['raw']['band']['OUT'];assert load(P/'LEGALITY.json')['status']=='PASS'
  rows,pilot=generate('pilot',32);ids=[q['trial'] for q in load(G/'pilot/jobs.json')];pa=audit('pilot',ids[:16]);save('PILOT_VALIDATION.json',pa)
  elapsed=time.monotonic()-stage_start;estimate=(pilot['worker_seconds']+pilot['score_physical_null_seconds'])*2 # pilot includes own nulls on every block; conservative for main
  available=min(4800-elapsed,clock('stage4_forecast_before'))

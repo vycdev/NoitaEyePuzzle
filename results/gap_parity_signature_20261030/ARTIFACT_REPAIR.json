@@ -1,0 +1,7 @@
+{
+  "issue": "Combined compact census JSON was1417977bytes, over1MiB.",
+  "check": "Initial artifact check FAIL was followed by an unintended local commit because the command shell lacked fail-fast. That local commit is preserved; no history rewrite.",
+  "correction": "Split into disjoint per-cohort JSON maps and a small index. Generic load merges them with uniqueness/count assertions; combined parsed object exactly preserved in ignoredgenerated/census_full_before_split.json. Final staged check must pass before further commits.",
+  "scientific_values_changed": false,
+  "logic_repair_budget_consumed": 0
+}

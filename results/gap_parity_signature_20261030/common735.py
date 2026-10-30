@@ -11,7 +11,14 @@ FLOORS={'passages':18,'extras':13,'closures':69,'noncommuting':119,'triangle_agr
 WEIGHTS={'NO_LEGAL_ARM':{'Context':-2,'Letter-dependent':2},'ARM_STILL_LOCKED':{'Context':-2,'Letter-dependent':2},'LOCK_CARRIES_EDGE':{'Context':-4,'Letter-dependent':3,'Unknown':1},'EDGE_SHRINKS':{'Context':-2,'Letter-dependent':2},'EDGE_SURVIVES':{'Context':1,'Heavy':-1}}
 def save(name,x,base=P):
  p=base/name;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(x,sort_keys=True,indent=2,allow_nan=False)+'\n')
-def load(p):return json.loads(pathlib.Path(p).read_text())
+def load(p):
+ p=pathlib.Path(p);x=json.loads(p.read_text())
+ if isinstance(x,dict) and x.get('_kind')=='cohort_table_index':
+  out={}
+  for name in x['_parts']:
+   part=json.loads((p.parent/name).read_text());assert not(set(out)&set(part));out.update(part)
+  assert len(out)==x['tables'];return out
+ return x
 def stream(p):
  with pathlib.Path(p).open() as f:
   for l in f:

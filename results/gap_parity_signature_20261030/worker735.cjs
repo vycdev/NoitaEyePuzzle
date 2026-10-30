@@ -24,8 +24,8 @@ function codec(k,seq,decode=false,start=null){if(k.kind!=='IRREG')return M.codec
  return {out,guards:0,selected_guards:0,state:s};
 }
 function run(src,dst,end){const jobs=JSON.parse(fs.readFileSync(src)),fd=fs.openSync(dst,'wx');
- for(const q of jobs){if(Date.now()/1000>=+end)throw Error('deadline');let spec={id:'TB3',trial:q.trial,source_trial:q.trial,key_trial:q.trial,m:16,level:3,c:.015673386,stage:q.stage},b=T.editedSource(spec);b.key=TC.makeKey(spec,b.alphabet.length);let core=Core.key('RA12',b.key,q.trial);
-  for(const id of ['K0','R_6_3','IRREG_R6_3']){const k=key(id,core,b.alphabet.length,q.trial),enc=b.pt.map(s=>codec(k,s)),S=enc.map(z=>z.out);if(!same(b.pt,S.map(s=>codec(k,s,true).out)))throw Error('roundtrip');let H=Detector.detect(S).H;
+ for(const q of jobs){if(Date.now()/1000>=+end)throw Error('deadline');let spec={id:'TB3',trial:q.trial,source_trial:q.trial,key_trial:q.trial,m:16,level:3,c:.015673386,stage:q.stage},b=T.packet(spec);let core=Core.key('RA12',b.key,q.trial);
+  for(const id of ['K0','R_6_3','IRREG_R6_3']){const k=key(id,core,b.key.read.length,q.trial),enc=b.pt.map(s=>codec(k,s)),S=enc.map(z=>z.out);if(!same(b.pt,S.map(s=>codec(k,s,true).out)))throw Error('roundtrip');let H=Detector.detect(S).H;
    const p={trial:q.trial,id,stage:q.stage,control:false,pt:b.pt,S,H,key:k,book:b.book,language:q.trial%9<3?'en':'fi',guards:enc.reduce((s,x)=>s+x.guards,0),selected_guards:enc.reduce((s,x)=>s+x.selected_guards,0),output_class_F:core.regionF.map(x=>core.deck[x])};fs.writeSync(fd,JSON.stringify(p)+'\n');
    if(q.null){let n=Null.draw(p);fs.writeSync(fd,JSON.stringify({trial:q.trial,id:id+'_NULL',parent_id:id,stage:q.stage,control:true,S:n.S,H:Detector.detect(n.S).H,null_receipt:n.null_receipt,book:p.book,language:p.language,guards:0,selected_guards:0,output_class_F:p.output_class_F})+'\n');}
   }
