@@ -1,3 +1,3 @@
-| 533 | Independent saved N7 ambiguity census | FAILED_CONTROL: a proposed N5 empty fibre had 391 classes; saved pilot and all 160 census identities unrun. Corrected diagnostics match a literal oracle but the full semantic preflight is incomplete. | Tier 1 |
+| 533 | Independent saved N7 ambiguity census | FAILED_CONTROL: the original proposed N5 empty fibre had 391 classes, so the frozen rule prohibits the saved pilot; all 160 inputs remain unrun. Later synthetic controls check the independent native enumerator, exact coefficient equations, global alignment and semantic mutations; full census remains unmeasured. | Tier 1 |
 
-An intended empty test case actually had many legal decodings, so the run stopped before the saved census. A later corrected small test passed, but it does not repair the failed control or establish the N7 ambiguity profile.
+The original empty test case had many legal decodings, and the frozen rule requires stopping after that failure. Later corrected tests and a small synthetic rebuild passed, but they do not reset the original failure or establish the N7 ambiguity profile.
