@@ -1,0 +1,18 @@
+{
+ "step": 662, "namespace": 662000000,
+ "start_utc": "2026-10-30T10:41:25Z", "hard_awake_seconds": 10800, "delivery_reserve_seconds": 1200,
+ "worker_processes": 1, "numerical_threads": 1,
+ "input_scope": "Synthetic only until reference table seal. One raw read of data/derived/messages.json in a separate Eye-only process. No fitting, raw hash, recovered text, or repeated Eye read.",
+ "bodies": "c1: remove first marker, reset position zero independently in every body; within-body adjacent undirected edges including loops",
+ "statistic": "U counts labels occurring at both body-position parities; OCT is minimum vertex deletion to bipartite. CP-SAT optimization, one search worker, checked feasible colouring, separate checked vertex-disjoint odd-cycle packing.",
+ "reference": {"blocks":64,"languages":{"en":32,"fi":32},"prototypes_per_alphabet":4,"prototype_rotation":"language-local ordinal mod4","source":"646 TB3/A+BE3, one-position within-language book rotation for baseline and edit donors","initial_solver_seconds_per_graph":2,"stage_limit_seconds":2400,"unresolved_policy":"Retain certified intervals, use remaining stage time for unresolved optimizations; report exactness shortfall at stage time limit, never turn a solver bound into an exact value."},
+ "eye": {"cap_seconds":1200,"LOCK_ABSENT":"certified lower >=12","LOCK_PRESENT":"checked upper <=11","LOCK_UNRESOLVED":"bounds straddle11","on_present":"stop; deleted-label counts and colouring sizes only"},
+ "DP24": "Same S4,S4,S4,C11 and EN8/8/8/3, FI9/9/9/3 routes as DICE24. S4 reader samples from all24 without replacement, steps sampled uniformly among nonidentity elements subject to exact original routed-voice guard all(mul[h][p]!=read[a] for p in readers). C11 readers and steps3..8 unchanged. All voices update on every letter. Four independently seeded public prototypes per alphabet, shared initial identity and output lookup across nine bodies.",
+ "main": {"initial_blocks":1024,"fallback_blocks":512,"balanced_languages":true,"arms":["DICE24","DP24","DP24_NULL","K0"],"pilot_blocks_excluded":16,"forecast":"2*pilot_seconds*(1024/16), plus1200 delivery seconds; if unavailable choose512 and recompute power","null":"646 protected-block,2048 proposals,100000 residual attempts, fail retained without replacement","C5":"five floors18/13/69/119/25 with no triangle conflict and no UNKNOWN closure AND S2 in45..95 AND occupancy1..4<=6/144 AND occupancy5..8>=8/144 on actual opportunities","threshold":0.01,"minimum_DP_C5":4,"null_missing_p":"worse exact paired p over both binary completions of every missing DP null","null_failure_limit":"strictly more than1%", "descriptive_OCT_seconds":0.05},
+ "verdict_order":["FAILED_CONTROL","READING_WRONG","LOCK_PRESENT","INCONCLUSIVE_NULL","UNPOWERED","DP_SURVIVES","DP_LOCK_DEPENDENT","DP_EQUIVOCAL"],
+ "survives":"DP24 C5 above DP24_NULL and K0, each one-sided exact paired p<.01, DP24 C5>=4",
+ "lock_dependent":"DICE24 above DP24 at one-sided exact paired p<.01 and DP_SURVIVES failed",
+ "planning":"independent Bernoulli outcomes across four arms at rates .13/.12/.03/.035; exact whole-rule power via paired count distribution and serialized cohorts through actual finalizer; correlation assumptions explicit; language split descriptive",
+ "validation":"physical re-encryption and decode all C5 and stated others; slow detector and independent floors/lag/U/certificates on16 balanced distinct blocks all4arms;8seed-regenerated balanced blocks; empty table rebuild canonical equality; Eye-derived receipt only in rebuild",
+ "repairs":"one logic fix-and-rerun (already consumed in cross-body fault fixture), at most3 formatting-only fixes with identical numeric values; second control logic failure stops"
+}

@@ -1,0 +1,9 @@
+{
+  "logic_repair": 1,
+  "stage": "stage1, before synthetic census and Eye access",
+  "initial_fault_fixture": [[0, 1], [0, 2]],
+  "failure": "Injected cross-body edge {0,1} duplicated a genuine within-body edge, so its edge-set discrepancy assertion could not detect it.",
+  "repair": "Use disjoint bodies [[0,1],[2,3]], whose cross-body edge {1,2} is new. Rerun the entire control suite.",
+  "statistic_or_solver_values_changed": false,
+  "remaining_logic_repairs": 0
+}
