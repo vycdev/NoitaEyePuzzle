@@ -1,0 +1,25 @@
+{
+  "incidents": [
+    {
+      "id": "even_only_tape_check",
+      "finding": "The first authentication harness incorrectly required both endpoints of every swap to be on the even rail; legal swaps can also lie within its complement.",
+      "first_output": "generated/CENSUS_FIRST_FAILED.json",
+      "fix": "Check both endpoints belong to the same rail class and rerun once; no failures.",
+      "status": "fixed"
+    },
+    {
+      "id": "incoherent_instrument_joint_flags",
+      "finding": "The first four report instruments marked all graph floors as passing while setting J and C false; their initial pass could not establish coherent report behavior.",
+      "first_output": "generated/first_sequence/REHEARSAL_INCOHERENT.json",
+      "first_main": "generated/first_sequence/MAIN.json",
+      "fix": "Set J and C true for the floor-passing corner instruments; test all-no-joint separately with a failing passage floor. The full corrected rehearsal, pilot, runtime gate and main audit were rerun once in sequence.",
+      "status": "fixed"
+    },
+    {
+      "id": "interrupted_corrected_rehearsal",
+      "finding": "The first corrected rehearsal was intentionally interrupted while computing paired bootstrap, before it wrote a receipt, to prewrite explicit d-versus-3 values and assert them in the harness. The interrupted traceback ended in KeyboardInterrupt at exporter.py paired bootstrap.",
+      "fix": "Write all four contrast vectors before the final rehearsal, vector-index the same trial resamples, then run the full suite. The final scientific output matches the separate consumer and step 654.",
+      "status": "rerun_pass"
+    }
+  ]
+}

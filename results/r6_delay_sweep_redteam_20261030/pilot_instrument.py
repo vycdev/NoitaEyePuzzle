@@ -1,0 +1,3 @@
+import datetime,json,pathlib
+from audit import OLD,loadlines
+D=pathlib.Path(__file__).resolve().parent;trials=json.loads((D/'PILOT_FULL_CHECKPOINT.json').read_text())['blocks'];p={(x['trial'],x['id']):x for x in loadlines(OLD/'generated/main/packets.jsonl') if x['trial'] in trials};change={f'R_6_{d}':sum(p[t,f'R_6_{d}']['S']!=p[t,'R_6_3']['S'] for t in trials) for d in (1,2,4,5)};assert all(n>0 for n in change.values());out={'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'status':'PASS','changed_from_d3':change,'scope':'pilot sensitivity; not a monotonicity or advantage requirement'};(D/'PILOT_INSTRUMENT_CHECKPOINT.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps(out))

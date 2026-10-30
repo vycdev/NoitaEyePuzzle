@@ -1,0 +1,493 @@
+{
+  "utc": "2026-10-30T11:34:04.736691+00:00",
+  "status": "PASS",
+  "inherited_files": 84,
+  "unchanged_historical": 77,
+  "adapted": 7,
+  "code_freeze": [
+    {
+      "path": "FREEZE.json",
+      "matches_frozen": true
+    },
+    {
+      "path": "PRECHECK.md",
+      "matches_frozen": true
+    },
+    {
+      "path": "control.cjs",
+      "matches_frozen": true
+    },
+    {
+      "path": "worker.cjs",
+      "matches_frozen": true
+    },
+    {
+      "path": "fixtures.cjs",
+      "matches_frozen": true
+    },
+    {
+      "path": "sensitivity.cjs",
+      "matches_frozen": true
+    },
+    {
+      "path": "preflight.py",
+      "matches_frozen": true
+    },
+    {
+      "path": "codec.py",
+      "matches_frozen": true
+    },
+    {
+      "path": "reducer.py",
+      "matches_frozen": true
+    },
+    {
+      "path": "audit.py",
+      "matches_frozen": true
+    },
+    {
+      "path": "slow_discovery.py",
+      "matches_frozen": true,
+      "documented_trailing_whitespace_only": true
+    },
+    {
+      "path": "report.py",
+      "matches_frozen": true
+    },
+    {
+      "path": "cohort.py",
+      "matches_frozen": true
+    },
+    {
+      "path": "regenerate.py",
+      "matches_frozen": true
+    },
+    {
+      "path": "generated/worker621.cjs",
+      "matches_frozen": true
+    }
+  ],
+  "checks": [
+    {
+      "path": "AUTHENTICATION_PUBLIC_FIXTURE.json",
+      "matches_632": true,
+      "matches_historical_pin": false
+    },
+    {
+      "path": "PROTOCOL.json",
+      "matches_632": true,
+      "matches_historical_pin": false
+    },
+    {
+      "path": "THEORY.md",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "audit621.py",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "controls621.cjs",
+      "matches_632": true,
+      "matches_historical_pin": false
+    },
+    {
+      "path": "controls621.py",
+      "matches_632": true,
+      "matches_historical_pin": false
+    },
+    {
+      "path": "ledger621.py",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "pilot621.py",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/AUTHENTICATION.json",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/FREEZE.json",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/INPUTS.json",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/MENU.json",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/PROTOCOL.json",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/audit611.py",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/auth611.py",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/common599.py",
+      "matches_632": true,
+      "matches_historical_pin": false
+    },
+    {
+      "path": "reused611/constructions599.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/control599.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/controls599.py",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/extend611.py",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/finalizer599.py",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/finalizer611.py",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/guard_controls611.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/ledger611.py",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/machines599.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/prepare611.py",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/report611.py",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/reproduce611.py",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/run611.py",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/second599.py",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/study599.py",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/results/canonical_saved_card_census_20261029/counters.py",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/results/fingerprint_catalogue_20261029/PROTOCOL.json",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/results/lf4_k0_fresh_replication_20261030/encoders.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/results/lf4_k0_fresh_replication_20261030/k0_generate.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/results/lf4_k0_fresh_replication_20261030/lf_generate.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/results/lf4_k0_fresh_replication_20261030/tc109.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/results/marathon18_late_resync_20261029/encoders.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/results/marathon19_covariant_forgetting_20261029/encoders.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/results/marathon22_s2_late_returns_20261030/encoders.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/results/marathon31_delayed_commit_20261030/block_null.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/results/marathon31_delayed_commit_20261030/common548.py",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/results/marathon31_delayed_commit_20261030/core.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/results/marathon31_delayed_commit_20261030/counters.py",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/results/marathon31_delayed_commit_20261030/detector.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/results/marathon31_delayed_commit_20261030/encoders.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/results/marathon31_delayed_commit_20261030/k0.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/results/marathon31_delayed_commit_20261030/machines548.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/results/marathon31_delayed_commit_20261030/second548.py",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/results/marathon31_delayed_commit_20261030/source.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/results/marathon31_delayed_commit_20261030/study548.py",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/results/marathon31_delayed_commit_20261030/tc109.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/results/selection_matched_families_20261028/PROTOCOL.json",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/results/sparse_delay_chart_20261029/encoders.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/scripts/anomaly_scan_20261025.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/scripts/b_decomposition_20261029.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/scripts/card_redteam_20261029.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/scripts/family_discrimination_20261027.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/scripts/fingerprint_catalogue_20261029.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/scripts/idea_marathon_5_20261028.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/scripts/isomorph_selection_matched_20261028.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/scripts/map_continuity_20261029.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/scripts/marathon7_encoders_20261029.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/scripts/marathon8b_detector_20261029.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/scripts/matched_dose_redteam_20261029.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/scripts/mixing_dial_confirmation_20261029.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/scripts/mixing_dial_flatness_20261029.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/scripts/near_class_hybrid_20261025.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/scripts/near_class_hybrid_network_20261025.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/scripts/post_divergence_returns_20261029.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/scripts/related_text_models_20261025.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/scripts/related_text_models_isomorph_20261025.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/scripts/related_text_models_words_20261025.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/scripts/repeat_map_20261029.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/scripts/repeat_map_redteam_null_20261029.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/scripts/repeat_map_redteam_synthetic_20261029.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/scripts/repetition_structure_20261029.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/scripts/s2_robust_null_20261029.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/scripts/selection_matched_families_null_20261028.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/vendor/scripts/selection_matched_families_plants_20261028.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "reused611/worker599.cjs",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "setup621.py",
+      "matches_632": true,
+      "matches_historical_pin": true
+    },
+    {
+      "path": "study621.py",
+      "matches_632": true,
+      "matches_historical_pin": false
+    },
+    {
+      "path": "worker621.cjs",
+      "matches_632": true,
+      "matches_historical_pin": false
+    }
+  ],
+  "scope": "exact 632 inherited dependency manifest and 654 code freeze; unrelated 632 bulk outputs excluded"
+}
