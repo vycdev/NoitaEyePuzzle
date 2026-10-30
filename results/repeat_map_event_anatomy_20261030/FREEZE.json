@@ -1,0 +1,14 @@
+{
+  "stage": "before pilot and main",
+  "target": {"R": 363, "J": 111, "M": 252},
+  "corner": "five floors passages>=18, extras>=13, closures>=69, noncommuting>=119, triangle_agreements>=25, no triangle conflicts or unknown closure; S2 45..95 inclusive; first-bin occupancy <=6/144 and second-bin occupancy >=8/144 using actual opportunities",
+  "E": "corner and all three target coordinates inclusive",
+  "features": ["R", "J", "M", "S2", "E8", "early_occupancy", "next_occupancy", "occupancy_difference", "passages_margin", "extras_margin", "closures_margin", "noncommuting_margin", "triangle_margin", "Lmax"],
+  "graph": "1027 passage positions; cross-body aligned canonical windows only; no opening, label, or self-window edges",
+  "return": "per pair with positive common prefix and first mismatch before end, lags 1..64 after first mismatch; maximal contiguous matching runs; opening is separate",
+  "missing": "zero denominator is null; empty subset is undefined, never zero; unknown closure and triangle conflict fail corner",
+  "tables": "arm order K0,R_6_3,R_8_0,R_6_2,R_4_3; scope all,en,fi; group E then C-minus-E; nearest-rank median and central 95 percent",
+  "bootstrap": "2000 source-block resamples within language/book, seed 6862026; retain available arm rows, recompute subsets; record undefined counts",
+  "membership_comparison": "sorted unique (trial,arm) identities after own rows are written; discrepancies retained",
+  "comparison_targets_only": {"K0": 21, "R_6_3": 1, "R_8_0": 18, "R_6_2": 2, "R_4_3": 1}
+}
