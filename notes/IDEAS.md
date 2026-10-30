@@ -14617,3 +14617,14 @@ The requested pilot cannot be completed with the specified twelve inputs because
 | 500 | Tier 1 | Independent repeat-coverage calibration recount | PARTIAL / retrospective FAILED_CONTROL/PILOT_STOP | Independent 2,079-packet arithmetic reproduces rank 96, cutoff 97, 17 exceedances and repair 421; full scan rebuild matches. Preparation did not freeze or test the real comparison path and seed regeneration before historical exposure, so this is exploratory and cannot claim COMPLETE_RECOUNT; ESTIMATOR_INVALID and no-Eye stop remain binding. |
 
 The independent arithmetic reproduced the failed calibration and both pilot tables, including the false-extension diagnostic. The required pre-census control was incomplete, so the result is a partial recount rather than a fully controlled confirmation.
+
+
+<!-- step483 delivery fold sha256:4c2e1519f6e5f03eb39d29411d4023f91f352cf09269f41b1b1a485972102514 path:notes/pending/step498_IDEAS_ROWS.md -->
+
+## Step483 received administrative handoff: step498_IDEAS_ROWS.md
+
+| Step | Tier | Result | Evidence |
+|---|---|---|---|
+| 498 | 1 | FAILED_CONTROL: repeat-erased total coverage chance-extension correction; calibration q all/post 0/48, pilot 8/8 and main 32/32 validity each dose, both-domain power, but prerequisite full end-to-end fixture rehearsal was incomplete. | notes/REPEAT_ERASED_TOTAL_COVERAGE_CALIBRATION_20261030.md |
+
+The repeat-erased synthetic pilot and main met the requested numerical thresholds with the fixed correction, but the pre-calibration control was incomplete and the experiment cannot be credited as a protocol pass. No Eye symbols or unknown readable text were sought; repeat the full rehearsal before a fresh disjoint calibration.

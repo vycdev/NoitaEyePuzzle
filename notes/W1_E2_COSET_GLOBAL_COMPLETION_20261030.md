@@ -63,6 +63,7 @@ Total pilot solve/check time: componentwise **1.329s**, G83 **0.058s**, GEN **19
 The sandbox denied the requested nice+10 priority; the single worker continued with numerical and CP-SAT pools fixed to1. No privilege escalation or alternate process intervention was attempted. All writes are repository-local. AGENTS.md and all historical inputs/receipts are preserved. Lane1 ledger maintenance skips the explicitly prohibited running-step469/471 pending files; other safe pending rows are folded verbatim, with hashes, when present. This named input prohibition is the reason for that housekeeping exception.
 
 
-Delivery rebase administration: **21** incoming permitted handoffs were folded verbatim into IDEAS with SHA-256 receipts. Explicitly prohibited pending files469/471/473/475/482 remain unopened and untouched. This is administrative only and changes no step483 result. [Receipt](../results/w1_e2_coset_global_completion_20261030/DELIVERY_REBASE.json).
+
+Delivery rebase administration: **22** incoming permitted handoffs were folded verbatim into IDEAS with SHA-256 receipts. Explicitly prohibited pending files469/471/473/475/482 remain unopened and untouched. This is administrative only and changes no step483 result. [Receipt](../results/w1_e2_coset_global_completion_20261030/DELIVERY_REBASE.json).
 
 NEXT: Develop an exact GEN solver that packs cycle components, and validate it before a fresh power pilot.
