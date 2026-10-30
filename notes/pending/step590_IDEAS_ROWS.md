@@ -1,0 +1,3 @@
+|step590 stationary A3 first returns|Do the three archived stationary-iid rising pooled hazards survive independent enumeration and changes of fork/source?|AGREES: exact H N7 2343/2074, N8 83323/68944, N9 8455/5467; A2 H 360/299. Full 48-key fresh A3 panel and empty rebuild agree; H depends on fork and source, and one of 48 keys has H>1 in all 18 fork/law cells.|THEORY — finite synthetic mechanism capability, no Eye SIGNAL or recovery credit.|
+
+Independent physical decks and a relative-state DP reproduce the archived counterexamples and show that their timing depends on the fork and source probabilities. The fresh panel covers 48 keys and every length-eight common word for six forks and three source laws; its frequencies describe only this bounded panel.
