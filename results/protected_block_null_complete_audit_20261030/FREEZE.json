@@ -1,0 +1,363 @@
+{
+  "before_pilot": true,
+  "carriers": [
+    {
+      "H": [],
+      "N": 3,
+      "OPEN": [
+        -1,
+        -1,
+        -1
+      ],
+      "S": [
+        [
+          0,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          2
+        ]
+      ],
+      "cap": 100000,
+      "id": "K0",
+      "language": "artificial",
+      "name": "no_blocks",
+      "trial": 444000000
+    },
+    {
+      "H": [
+        {
+          "i": 0,
+          "j": 1,
+          "length": 1,
+          "other_start": 0,
+          "start": 0
+        }
+      ],
+      "N": 3,
+      "OPEN": [
+        -1,
+        -1,
+        -1
+      ],
+      "S": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cap": 100000,
+      "id": "K0",
+      "language": "artificial",
+      "name": "zero_fill_boundary",
+      "trial": 444000001
+    },
+    {
+      "H": [
+        {
+          "i": 0,
+          "j": 1,
+          "length": 1,
+          "other_start": 0,
+          "start": 0
+        }
+      ],
+      "N": 3,
+      "OPEN": [
+        -1,
+        -1,
+        -1
+      ],
+      "S": [
+        [
+          0,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          2
+        ]
+      ],
+      "cap": 100000,
+      "id": "K0",
+      "language": "artificial",
+      "name": "positive_weight_variation",
+      "trial": 444000002
+    },
+    {
+      "H": [
+        {
+          "i": 0,
+          "j": 1,
+          "length": 3,
+          "other_start": 1,
+          "start": 1
+        },
+        {
+          "i": 0,
+          "j": 2,
+          "length": 3,
+          "other_start": 2,
+          "start": 2
+        }
+      ],
+      "N": 4,
+      "OPEN": [
+        0,
+        0,
+        0
+      ],
+      "S": [
+        [
+          0,
+          1,
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          1,
+          3
+        ]
+      ],
+      "cap": 100000,
+      "id": "K0",
+      "language": "artificial",
+      "name": "overlapping_windows",
+      "trial": 444000003
+    },
+    {
+      "H": [
+        {
+          "i": 0,
+          "j": 1,
+          "length": 3,
+          "other_start": 0,
+          "start": 0
+        },
+        {
+          "i": 1,
+          "j": 2,
+          "length": 3,
+          "other_start": 1,
+          "start": 1
+        }
+      ],
+      "N": 5,
+      "OPEN": [
+        0,
+        1,
+        0
+      ],
+      "S": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          0
+        ]
+      ],
+      "cap": 100000,
+      "id": "K0",
+      "language": "artificial",
+      "name": "fixed_block_intersections",
+      "trial": 444000004
+    },
+    {
+      "H": [
+        {
+          "i": 0,
+          "j": 2,
+          "length": 1,
+          "other_start": 1,
+          "start": 2
+        },
+        {
+          "i": 0,
+          "j": 1,
+          "length": 1,
+          "other_start": 3,
+          "start": 0
+        }
+      ],
+      "N": 3,
+      "OPEN": [
+        -1,
+        -1,
+        -1
+      ],
+      "S": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          2,
+          1
+        ]
+      ],
+      "cap": 100000,
+      "id": "K0",
+      "language": "artificial",
+      "name": "disconnected_histograms",
+      "trial": 444000005
+    }
+  ],
+  "code": {
+    "ATTRIBUTION.json": {
+      "bytes": 2660,
+      "sha256": "751d74463d2ead4362fb3a4ec7a69714c0add55514af81d14121deb8bb2ad037"
+    },
+    "IMPORTS_BEFORE_SOURCE.json": {
+      "bytes": 276,
+      "sha256": "902ac63d2b158bf8181d4be5d37dc2c2a7d79cfc41ab34aeffdb1fbf1cffb1e9"
+    },
+    "PROTOCOL.json": {
+      "bytes": 7686,
+      "sha256": "1de7dbf95e88fd0b0f4b81ef9886511d61f289fdffb20e63b4a392a2eea2e2be"
+    },
+    "SOURCE_PINS.json": {
+      "bytes": 2157,
+      "sha256": "0f61ea7af9ce6f4f73b18d4307fa2141852e9986d03b757c5ceea9aeb2ae39ab"
+    },
+    "audit.py": {
+      "bytes": 33220,
+      "sha256": "b3fac9bb18ed348d4ae6f2ca6cd862b9713417bcfc1d4a1f4de915a0d4a22972"
+    },
+    "block_null.cjs": {
+      "bytes": 2992,
+      "sha256": "a7ba99856cd822031f3c5d745592b699d988487bd35a3c4fd554018e90b90e7d"
+    },
+    "construction.py": {
+      "bytes": 1205,
+      "sha256": "2d7d0842cb12632907a275640803523d2da8bd53e5b5b6242e8ac4541f20b935"
+    },
+    "contract.py": {
+      "bytes": 4793,
+      "sha256": "78e886cbea48ac75607142d1b6df65a152d68a422ed7cecb468d4fc931df75e3"
+    },
+    "direct_enumerator.py": {
+      "bytes": 2462,
+      "sha256": "1f1e165502e40a34cdb77f1694914c778f0fb3a0801cbd431b21b34aeadaab8b"
+    },
+    "encoders.cjs": {
+      "bytes": 346,
+      "sha256": "491eece1173093cd089a82ec690e4b15165c6cabf597d5ea08cc30d30846f0a9"
+    },
+    "inputs.py": {
+      "bytes": 3940,
+      "sha256": "2cf826992d884cc7558892204a2ea0cce2b22871e2cb2b65bfdcaf9402b7b714"
+    },
+    "interpreter.py": {
+      "bytes": 7875,
+      "sha256": "73c11a4e778fabb45c5eaf862a22e20d43697fdf6262488002a6edbedcc5ff12"
+    },
+    "reconstruct.py": {
+      "bytes": 3077,
+      "sha256": "94a30b6a3c16eec3444f88668f4a0a7dc5552056dc999c5fd3da76bf78375aea"
+    },
+    "reporting.py": {
+      "bytes": 5783,
+      "sha256": "210c7f5283bc54f1477ee8034e4a19ffffa97640d8f9902f7429067f7a55e3fa"
+    },
+    "tiny_oracle.py": {
+      "bytes": 18738,
+      "sha256": "30e2d7297745231f8d09d07c4295d141676ecb2dbf71e1c2409d5ddd1141e79b"
+    },
+    "trace.cjs": {
+      "bytes": 1470,
+      "sha256": "1f331ce81e8c6c8a3717e7d4958d43e450721e3349e23c8a5b9ffe2b99a3420d"
+    }
+  },
+  "dependencies": {
+    "node": "v24.21.0",
+    "numpy": "2.5.4",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]"
+  },
+  "development": {
+    "bytes": 10111,
+    "sha256": "8b9f03a917c5a26e076e2e58abdf2601a2f385aa35fb0411c079b31a3dba5fb7"
+  },
+  "new_protocol_not_resume428": true,
+  "prior_exposures": [
+    "User prompt including393/414 headline and428 stop/first pair counts",
+    "Three named completed notes read before implementation",
+    "Completed428 code/protocol/TOY_AUDIT/SOURCE_PINS/STOP; prior oracle read for attribution/context, never imported/executed",
+    "Pinned393 allowed metadata/source closure, plus all64 answer-free projected S/H/null_receipt export before freeze; first H schema and nine synthetic lengths inspected",
+    "No blindness or unexamined historical-outcome claim"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "all_pre_pilot_controls": "COMPLETE",
+  "correctness_gate": "PASS",
+  "forecast": {
+    "available_seconds": 12866.03868,
+    "development_seconds": 20.85415479191579,
+    "forecast_seconds": 1787.4732332327403,
+    "formula": "2*[(pair_seconds/4)*132+2*six_toy_seconds+development_seconds+2*pilot_total]+1200",
+    "gate": "PASS",
+    "label": "binding post-pilot doubled forecast",
+    "pair_seconds": 7.704980083042756,
+    "pilot_total_seconds": 8.182198374997824,
+    "six_toy_seconds": 1.1268611670238897
+  },
+  "ids": [
+    393100002,
+    393100003,
+    393100000,
+    393100001
+  ],
+  "independent_pair_timing": {
+    "pair_seconds": [
+      1.497319707996212,
+      1.8454288750654086,
+      1.7673828749684617,
+      1.6748045000713319
+    ]
+  },
+  "pair_seconds": 7.704980083042756,
+  "pairs": {
+    "H_common_changed_arrow_lists": 98,
+    "H_original_only_geometries": 61,
+    "H_saved_only_geometries": 84,
+    "H_unequal_pairs": 4,
+    "accepted": 296,
+    "caps": 0,
+    "differences": 0,
+    "first_witness": null,
+    "invariant_failures": 0,
+    "languages": {
+      "en": 2,
+      "fi": 2
+    },
+    "pairs": 4,
+    "proposal_decisions": 8192,
+    "requested_pairs": 4,
+    "status": "MATCH",
+    "trace_calls": 24545
+  },
+  "total_seconds": 8.182198374997824
+}

@@ -1,0 +1,1976 @@
+{
+  "oracles": [
+    {
+      "M_by_P": [
+        216,
+        216,
+        216,
+        216,
+        216,
+        216
+      ],
+      "N": 3,
+      "annotated_count": 1296,
+      "annotation_multiplicities": [
+        6
+      ],
+      "completion_count_vectors": [
+        [
+          6,
+          6,
+          6
+        ],
+        [
+          6,
+          6,
+          6
+        ],
+        [
+          6,
+          6,
+          6
+        ],
+        [
+          6,
+          6,
+          6
+        ],
+        [
+          6,
+          6,
+          6
+        ],
+        [
+          6,
+          6,
+          6
+        ]
+      ],
+      "components": [
+        6
+      ],
+      "detailed_balance_uniform_P": true,
+      "distinct_packets": 216,
+      "error_budget": {
+        "TV_allowance": 1e-10,
+        "combined_TV_bound": 1.774906752185269e-11,
+        "formula": "eps=expm1(h*(n+3)*u/(1-(n+3)*u)); TV <= 2*eps/.49+32*annotated*u/.49+4*B*exp(-C/1024)/.49",
+        "maximum_h": 2048,
+        "minimum_positive_q_bound": "1/1024",
+        "normalization_lower_bound": 0.49,
+        "packet_rounding_allowance": 9.396565158623367e-12,
+        "positive_cap_failure_bound": 1.1629224547705382e-42,
+        "propagation_L1_bound": 2.0463630789911844e-12,
+        "u": 1.1102230246251565e-16
+      },
+      "feasible_P": 6,
+      "finite_cap_formula": "A_C(P)=product_i(1-(1-q_i(P))^C); exact zeros, positive factors rounded to 1 within stated bound",
+      "horizons": {
+        "iid_floor_words:0": {
+          "P_TV_global_uniform": 0.8333333333333334,
+          "P_TV_reachable_uniform": 0.8333333333333334,
+          "P_law": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "TV_error_bound": 1.774906752185269e-11,
+          "annotated_TV_reachable_uniform": 0.8333333333333333,
+          "packet_TV_global_uniform": 1.0348027990048081e-10,
+          "packet_TV_reachable_uniform": 1.0348027990048081e-10,
+          "success_conditioned_P_law": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_floor_words:1": {
+          "P_TV_global_uniform": 0.33333333333333337,
+          "P_TV_reachable_uniform": 0.33333333333333337,
+          "P_law": [
+            0.3333333333333333,
+            0.22222222211874193,
+            0.22222222227396238,
+            0.0,
+            0.0,
+            0.22222222227396238
+          ],
+          "TV_error_bound": 1.774906752185269e-11,
+          "annotated_TV_reachable_uniform": 0.3333333333333333,
+          "packet_TV_global_uniform": 1.0348030071716252e-10,
+          "packet_TV_reachable_uniform": 1.0348030071716252e-10,
+          "success_conditioned_P_law": [
+            0.3333333333333333,
+            0.22222222211874193,
+            0.22222222227396238,
+            0.0,
+            0.0,
+            0.22222222227396238
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_floor_words:16": {
+          "P_TV_global_uniform": 1.9358810998681975e-08,
+          "P_TV_reachable_uniform": 1.9358810998681975e-08,
+          "P_law": [
+            0.16666668602547757,
+            0.16666666279490433,
+            0.1666666627949045,
+            0.16666666279490444,
+            0.16666666279490444,
+            0.1666666627949045
+          ],
+          "TV_error_bound": 1.774906752185269e-11,
+          "annotated_TV_reachable_uniform": 1.93588109618191e-08,
+          "packet_TV_global_uniform": 1.0348030071716252e-10,
+          "packet_TV_reachable_uniform": 1.0348030071716252e-10,
+          "success_conditioned_P_law": [
+            0.1666666860254776,
+            0.16666666279490436,
+            0.16666666279490452,
+            0.16666666279490447,
+            0.16666666279490447,
+            0.16666666279490452
+          ],
+          "success_probability": 0.9999999999999998,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_floor_words:2048": {
+          "P_TV_global_uniform": 2.7755575615628914e-17,
+          "P_TV_reachable_uniform": 2.7755575615628914e-17,
+          "P_law": [
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666669,
+            0.16666666666666669
+          ],
+          "TV_error_bound": 1.774906752185269e-11,
+          "annotated_TV_reachable_uniform": 1.0348029551299209e-10,
+          "packet_TV_global_uniform": 1.0348027990048081e-10,
+          "packet_TV_reachable_uniform": 1.0348027990048081e-10,
+          "success_conditioned_P_law": [
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666669,
+            0.16666666666666669
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_floor_words:256": {
+          "P_TV_global_uniform": 2.7755575615628914e-17,
+          "P_TV_reachable_uniform": 2.7755575615628914e-17,
+          "P_law": [
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666669,
+            0.16666666666666669
+          ],
+          "TV_error_bound": 1.774906752185269e-11,
+          "annotated_TV_reachable_uniform": 1.0348029551299209e-10,
+          "packet_TV_global_uniform": 1.0348027990048081e-10,
+          "packet_TV_reachable_uniform": 1.0348027990048081e-10,
+          "success_conditioned_P_law": [
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666669,
+            0.16666666666666669
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_ideal_indices:0": {
+          "P_TV_global_uniform": 0.8333333333333334,
+          "P_TV_reachable_uniform": 0.8333333333333334,
+          "P_law": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "TV_error_bound": 1.774906752185269e-11,
+          "annotated_TV_reachable_uniform": 0.8333333333333333,
+          "packet_TV_global_uniform": 0.0,
+          "packet_TV_reachable_uniform": 0.0,
+          "success_conditioned_P_law": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_ideal_indices:1": {
+          "P_TV_global_uniform": 0.3333333333333333,
+          "P_TV_reachable_uniform": 0.3333333333333333,
+          "P_law": [
+            0.3333333333333333,
+            0.2222222222222222,
+            0.2222222222222222,
+            0.0,
+            0.0,
+            0.2222222222222222
+          ],
+          "TV_error_bound": 1.774906752185269e-11,
+          "annotated_TV_reachable_uniform": 0.3333333333333333,
+          "packet_TV_global_uniform": 9.367506770274758e-17,
+          "packet_TV_reachable_uniform": 9.367506770274758e-17,
+          "success_conditioned_P_law": [
+            0.3333333333333333,
+            0.2222222222222222,
+            0.2222222222222222,
+            0.0,
+            0.0,
+            0.2222222222222222
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_ideal_indices:16": {
+          "P_TV_global_uniform": 1.935881120684879e-08,
+          "P_TV_reachable_uniform": 1.935881120684879e-08,
+          "P_law": [
+            0.16666668602547743,
+            0.16666666279490433,
+            0.16666666279490433,
+            0.16666666279490433,
+            0.16666666279490433,
+            0.16666666279490433
+          ],
+          "TV_error_bound": 1.774906752185269e-11,
+          "annotated_TV_reachable_uniform": 1.9358810968324314e-08,
+          "packet_TV_global_uniform": 0.0,
+          "packet_TV_reachable_uniform": 0.0,
+          "success_conditioned_P_law": [
+            0.16666668602547757,
+            0.16666666279490447,
+            0.16666666279490447,
+            0.16666666279490447,
+            0.16666666279490447,
+            0.16666666279490447
+          ],
+          "success_probability": 0.9999999999999991,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_ideal_indices:2048": {
+          "P_TV_global_uniform": 1.0824674490095276e-15,
+          "P_TV_reachable_uniform": 1.0824674490095276e-15,
+          "P_law": [
+            0.1666666666666663,
+            0.1666666666666663,
+            0.1666666666666663,
+            0.1666666666666663,
+            0.1666666666666663,
+            0.1666666666666663
+          ],
+          "TV_error_bound": 1.774906752185269e-11,
+          "annotated_TV_reachable_uniform": 0.0,
+          "packet_TV_global_uniform": 0.0,
+          "packet_TV_reachable_uniform": 0.0,
+          "success_conditioned_P_law": [
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "success_probability": 0.9999999999999978,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_ideal_indices:256": {
+          "P_TV_global_uniform": 1.0824674490095276e-15,
+          "P_TV_reachable_uniform": 1.0824674490095276e-15,
+          "P_law": [
+            0.1666666666666663,
+            0.1666666666666663,
+            0.1666666666666663,
+            0.1666666666666663,
+            0.1666666666666663,
+            0.1666666666666663
+          ],
+          "TV_error_bound": 1.774906752185269e-11,
+          "annotated_TV_reachable_uniform": 0.0,
+          "packet_TV_global_uniform": 0.0,
+          "packet_TV_reachable_uniform": 0.0,
+          "success_conditioned_P_law": [
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "success_probability": 0.9999999999999978,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        }
+      },
+      "identity_component": 6,
+      "independent_propagation_max_L1_difference": 5.906386491005833e-14,
+      "lengths": [
+        4,
+        4,
+        4
+      ],
+      "max_floor_conditional_body_TV_exact": "1/12884901888",
+      "name": "no_blocks",
+      "packet_enumeration": "EXACT",
+      "positive_M_values": [
+        216
+      ],
+      "product_limit": 200000,
+      "reachable_distinct_packets": 216,
+      "scope": "finite artificial carriers only, never N83 connectivity or mixing",
+      "stationary_ideal_infinite_cap_packet_TV_exact": "0/1",
+      "success_conditioning": "mu_h(P)*A_C(P)/Z; ideal annotation mass divides by M(P); distinct packets sum over compatible P",
+      "zero_completion_P": []
+    },
+    {
+      "M_by_P": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "N": 3,
+      "annotated_count": 2,
+      "annotation_multiplicities": [
+        2
+      ],
+      "completion_count_vectors": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "components": [
+        4
+      ],
+      "detailed_balance_uniform_P": true,
+      "distinct_packets": 1,
+      "error_budget": {
+        "TV_allowance": 1e-10,
+        "combined_TV_bound": 6.510891599113032e-12,
+        "formula": "eps=expm1(h*(n+3)*u/(1-(n+3)*u)); TV <= 2*eps/.49+32*annotated*u/.49+4*B*exp(-C/1024)/.49",
+        "maximum_h": 2048,
+        "minimum_positive_q_bound": "1/1024",
+        "normalization_lower_bound": 0.49,
+        "packet_rounding_allowance": 1.4500872158369392e-14,
+        "positive_cap_failure_bound": 1.1629224547705382e-42,
+        "propagation_L1_bound": 1.5916157281038922e-12,
+        "u": 1.1102230246251565e-16
+      },
+      "feasible_P": 4,
+      "finite_cap_formula": "A_C(P)=product_i(1-(1-q_i(P))^C); exact zeros, positive factors rounded to 1 within stated bound",
+      "horizons": {
+        "iid_floor_words:0": {
+          "P_TV_global_uniform": 0.75,
+          "P_TV_reachable_uniform": 0.75,
+          "P_law": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "TV_error_bound": 6.510891599113032e-12,
+          "annotated_TV_reachable_uniform": 0.5,
+          "packet_TV_global_uniform": 0.0,
+          "packet_TV_reachable_uniform": 0.0,
+          "success_conditioned_P_law": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 1.5916157281038922e-12
+        },
+        "iid_floor_words:1": {
+          "P_TV_global_uniform": 0.30555555560729575,
+          "P_TV_reachable_uniform": 0.30555555560729575,
+          "P_law": [
+            0.5555555556072957,
+            0.22222222211874193,
+            0.22222222227396238,
+            0.0
+          ],
+          "TV_error_bound": 6.510891599113032e-12,
+          "annotated_TV_reachable_uniform": 0.21428571439975377,
+          "packet_TV_global_uniform": 0.0,
+          "packet_TV_reachable_uniform": 0.0,
+          "success_conditioned_P_law": [
+            0.7142857143997537,
+            0.2857142856002462,
+            0.0,
+            0.0
+          ],
+          "success_probability": 0.7777777777260377,
+          "success_probability_error_bound": 1.5916157281038922e-12
+        },
+        "iid_floor_words:16": {
+          "P_TV_global_uniform": 4.1172754741830575e-05,
+          "P_TV_reachable_uniform": 4.1172754741830575e-05,
+          "P_law": [
+            0.2500411727545581,
+            0.249999999999816,
+            0.25000000000018413,
+            0.24995882724544258
+          ],
+          "TV_error_bound": 6.510891599113032e-12,
+          "annotated_TV_reachable_uniform": 4.116936462980614e-05,
+          "packet_TV_global_uniform": 0.0,
+          "packet_TV_reachable_uniform": 0.0,
+          "success_conditioned_P_law": [
+            0.5000411693646298,
+            0.4999588306353702,
+            0.0,
+            0.0
+          ],
+          "success_probability": 0.5000411727543741,
+          "success_probability_error_bound": 1.5916157281038922e-12
+        },
+        "iid_floor_words:2048": {
+          "P_TV_global_uniform": 1.4988010832439613e-15,
+          "P_TV_reachable_uniform": 1.4988010832439613e-15,
+          "P_law": [
+            0.2500000000000008,
+            0.2500000000000007,
+            0.2500000000000008,
+            0.2500000000000007
+          ],
+          "TV_error_bound": 6.510891599113032e-12,
+          "annotated_TV_reachable_uniform": 5.551115123125783e-17,
+          "packet_TV_global_uniform": 5.551115123125783e-17,
+          "packet_TV_reachable_uniform": 5.551115123125783e-17,
+          "success_conditioned_P_law": [
+            0.5,
+            0.4999999999999999,
+            0.0,
+            0.0
+          ],
+          "success_probability": 0.5000000000000016,
+          "success_probability_error_bound": 1.5916157281038922e-12
+        },
+        "iid_floor_words:256": {
+          "P_TV_global_uniform": 1.4988010832439613e-15,
+          "P_TV_reachable_uniform": 1.4988010832439613e-15,
+          "P_law": [
+            0.2500000000000008,
+            0.2500000000000007,
+            0.2500000000000008,
+            0.2500000000000007
+          ],
+          "TV_error_bound": 6.510891599113032e-12,
+          "annotated_TV_reachable_uniform": 5.551115123125783e-17,
+          "packet_TV_global_uniform": 5.551115123125783e-17,
+          "packet_TV_reachable_uniform": 5.551115123125783e-17,
+          "success_conditioned_P_law": [
+            0.5,
+            0.4999999999999999,
+            0.0,
+            0.0
+          ],
+          "success_probability": 0.5000000000000016,
+          "success_probability_error_bound": 1.5916157281038922e-12
+        },
+        "iid_ideal_indices:0": {
+          "P_TV_global_uniform": 0.75,
+          "P_TV_reachable_uniform": 0.75,
+          "P_law": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "TV_error_bound": 6.510891599113032e-12,
+          "annotated_TV_reachable_uniform": 0.5,
+          "packet_TV_global_uniform": 0.0,
+          "packet_TV_reachable_uniform": 0.0,
+          "success_conditioned_P_law": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 1.5916157281038922e-12
+        },
+        "iid_ideal_indices:1": {
+          "P_TV_global_uniform": 0.3055555555555556,
+          "P_TV_reachable_uniform": 0.3055555555555556,
+          "P_law": [
+            0.5555555555555556,
+            0.2222222222222222,
+            0.2222222222222222,
+            0.0
+          ],
+          "TV_error_bound": 6.510891599113032e-12,
+          "annotated_TV_reachable_uniform": 0.2142857142857143,
+          "packet_TV_global_uniform": 0.0,
+          "packet_TV_reachable_uniform": 0.0,
+          "success_conditioned_P_law": [
+            0.7142857142857143,
+            0.2857142857142857,
+            0.0,
+            0.0
+          ],
+          "success_probability": 0.7777777777777778,
+          "success_probability_error_bound": 1.5916157281038922e-12
+        },
+        "iid_ideal_indices:16": {
+          "P_TV_global_uniform": 4.117275449655455e-05,
+          "P_TV_reachable_uniform": 4.117275449655455e-05,
+          "P_law": [
+            0.25004117275449655,
+            0.24999999999999986,
+            0.24999999999999986,
+            0.24995882724550372
+          ],
+          "TV_error_bound": 6.510891599113032e-12,
+          "annotated_TV_reachable_uniform": 4.1169364384419094e-05,
+          "packet_TV_global_uniform": 5.551115123125783e-17,
+          "packet_TV_reachable_uniform": 5.551115123125783e-17,
+          "success_conditioned_P_law": [
+            0.5000411693643844,
+            0.4999588306356155,
+            0.0,
+            0.0
+          ],
+          "success_probability": 0.5000411727544964,
+          "success_probability_error_bound": 1.5916157281038922e-12
+        },
+        "iid_ideal_indices:2048": {
+          "P_TV_global_uniform": 9.71445146547012e-17,
+          "P_TV_reachable_uniform": 9.71445146547012e-17,
+          "P_law": [
+            0.25,
+            0.24999999999999994,
+            0.24999999999999994,
+            0.24999999999999992
+          ],
+          "TV_error_bound": 6.510891599113032e-12,
+          "annotated_TV_reachable_uniform": 8.326672684688674e-17,
+          "packet_TV_global_uniform": 0.0,
+          "packet_TV_reachable_uniform": 0.0,
+          "success_conditioned_P_law": [
+            0.5000000000000001,
+            0.49999999999999994,
+            0.0,
+            0.0
+          ],
+          "success_probability": 0.49999999999999994,
+          "success_probability_error_bound": 1.5916157281038922e-12
+        },
+        "iid_ideal_indices:256": {
+          "P_TV_global_uniform": 9.71445146547012e-17,
+          "P_TV_reachable_uniform": 9.71445146547012e-17,
+          "P_law": [
+            0.25,
+            0.24999999999999994,
+            0.24999999999999994,
+            0.24999999999999992
+          ],
+          "TV_error_bound": 6.510891599113032e-12,
+          "annotated_TV_reachable_uniform": 8.326672684688674e-17,
+          "packet_TV_global_uniform": 0.0,
+          "packet_TV_reachable_uniform": 0.0,
+          "success_conditioned_P_law": [
+            0.5000000000000001,
+            0.49999999999999994,
+            0.0,
+            0.0
+          ],
+          "success_probability": 0.49999999999999994,
+          "success_probability_error_bound": 1.5916157281038922e-12
+        }
+      },
+      "identity_component": 4,
+      "independent_propagation_max_L1_difference": 8.232303727595536e-14,
+      "lengths": [
+        3,
+        3,
+        3
+      ],
+      "max_floor_conditional_body_TV_exact": "0/1",
+      "name": "zero_fill_boundary",
+      "packet_enumeration": "EXACT",
+      "positive_M_values": [
+        1
+      ],
+      "product_limit": 200000,
+      "reachable_distinct_packets": 1,
+      "scope": "finite artificial carriers only, never N83 connectivity or mixing",
+      "stationary_ideal_infinite_cap_packet_TV_exact": "0/1",
+      "success_conditioning": "mu_h(P)*A_C(P)/Z; ideal annotation mass divides by M(P); distinct packets sum over compatible P",
+      "zero_completion_P": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "M_by_P": [
+        96,
+        96,
+        6,
+        6,
+        6,
+        6
+      ],
+      "N": 3,
+      "annotated_count": 216,
+      "annotation_multiplicities": [
+        2
+      ],
+      "completion_count_vectors": [
+        [
+          4,
+          4,
+          6
+        ],
+        [
+          4,
+          4,
+          6
+        ],
+        [
+          1,
+          1,
+          6
+        ],
+        [
+          1,
+          1,
+          6
+        ],
+        [
+          1,
+          1,
+          6
+        ],
+        [
+          1,
+          1,
+          6
+        ]
+      ],
+      "components": [
+        6
+      ],
+      "detailed_balance_uniform_P": true,
+      "distinct_packets": 108,
+      "error_budget": {
+        "TV_allowance": 1e-10,
+        "combined_TV_bound": 9.918596556333218e-12,
+        "formula": "eps=expm1(h*(n+3)*u/(1-(n+3)*u)); TV <= 2*eps/.49+32*annotated*u/.49+4*B*exp(-C/1024)/.49",
+        "maximum_h": 2048,
+        "minimum_positive_q_bound": "1/1024",
+        "normalization_lower_bound": 0.49,
+        "packet_rounding_allowance": 1.5660941931038942e-12,
+        "positive_cap_failure_bound": 1.1629224547705382e-42,
+        "propagation_L1_bound": 2.0463630789911844e-12,
+        "u": 1.1102230246251565e-16
+      },
+      "feasible_P": 6,
+      "finite_cap_formula": "A_C(P)=product_i(1-(1-q_i(P))^C); exact zeros, positive factors rounded to 1 within stated bound",
+      "horizons": {
+        "iid_floor_words:0": {
+          "P_TV_global_uniform": 0.8333333333333334,
+          "P_TV_reachable_uniform": 0.8333333333333334,
+          "P_law": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "TV_error_bound": 9.918596556333218e-12,
+          "annotated_TV_reachable_uniform": 0.5555555555555556,
+          "packet_TV_global_uniform": 0.11111111111111113,
+          "packet_TV_reachable_uniform": 0.11111111111111113,
+          "success_conditioned_P_law": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_floor_words:1": {
+          "P_TV_global_uniform": 0.33333333333333337,
+          "P_TV_reachable_uniform": 0.33333333333333337,
+          "P_law": [
+            0.3333333333333333,
+            0.22222222211874193,
+            0.22222222227396238,
+            0.0,
+            0.0,
+            0.22222222227396238
+          ],
+          "TV_error_bound": 9.918596556333218e-12,
+          "annotated_TV_reachable_uniform": 0.3888888889923692,
+          "packet_TV_global_uniform": 0.33333333343681365,
+          "packet_TV_reachable_uniform": 0.33333333343681365,
+          "success_conditioned_P_law": [
+            0.3333333333333333,
+            0.22222222211874193,
+            0.22222222227396238,
+            0.0,
+            0.0,
+            0.22222222227396238
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_floor_words:16": {
+          "P_TV_global_uniform": 1.9358810998681975e-08,
+          "P_TV_reachable_uniform": 1.9358810998681975e-08,
+          "P_law": [
+            0.16666668602547757,
+            0.16666666279490433,
+            0.1666666627949045,
+            0.16666666279490444,
+            0.16666666279490444,
+            0.1666666627949045
+          ],
+          "TV_error_bound": 9.918596556333218e-12,
+          "annotated_TV_reachable_uniform": 0.5555555400685069,
+          "packet_TV_global_uniform": 0.5555555400685069,
+          "packet_TV_reachable_uniform": 0.5555555400685069,
+          "success_conditioned_P_law": [
+            0.1666666860254776,
+            0.16666666279490436,
+            0.16666666279490452,
+            0.16666666279490447,
+            0.16666666279490447,
+            0.16666666279490452
+          ],
+          "success_probability": 0.9999999999999998,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_floor_words:2048": {
+          "P_TV_global_uniform": 2.7755575615628914e-17,
+          "P_TV_reachable_uniform": 2.7755575615628914e-17,
+          "P_law": [
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666669,
+            0.16666666666666669
+          ],
+          "TV_error_bound": 9.918596556333218e-12,
+          "annotated_TV_reachable_uniform": 0.5555555555555556,
+          "packet_TV_global_uniform": 0.5555555555555556,
+          "packet_TV_reachable_uniform": 0.5555555555555556,
+          "success_conditioned_P_law": [
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666669,
+            0.16666666666666669
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_floor_words:256": {
+          "P_TV_global_uniform": 2.7755575615628914e-17,
+          "P_TV_reachable_uniform": 2.7755575615628914e-17,
+          "P_law": [
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666669,
+            0.16666666666666669
+          ],
+          "TV_error_bound": 9.918596556333218e-12,
+          "annotated_TV_reachable_uniform": 0.5555555555555556,
+          "packet_TV_global_uniform": 0.5555555555555556,
+          "packet_TV_reachable_uniform": 0.5555555555555556,
+          "success_conditioned_P_law": [
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666669,
+            0.16666666666666669
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_ideal_indices:0": {
+          "P_TV_global_uniform": 0.8333333333333334,
+          "P_TV_reachable_uniform": 0.8333333333333334,
+          "P_law": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "TV_error_bound": 9.918596556333218e-12,
+          "annotated_TV_reachable_uniform": 0.5555555555555556,
+          "packet_TV_global_uniform": 0.1111111111111111,
+          "packet_TV_reachable_uniform": 0.1111111111111111,
+          "success_conditioned_P_law": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_ideal_indices:1": {
+          "P_TV_global_uniform": 0.3333333333333333,
+          "P_TV_reachable_uniform": 0.3333333333333333,
+          "P_law": [
+            0.3333333333333333,
+            0.2222222222222222,
+            0.2222222222222222,
+            0.0,
+            0.0,
+            0.2222222222222222
+          ],
+          "TV_error_bound": 9.918596556333218e-12,
+          "annotated_TV_reachable_uniform": 0.38888888888888884,
+          "packet_TV_global_uniform": 0.3333333333333333,
+          "packet_TV_reachable_uniform": 0.3333333333333333,
+          "success_conditioned_P_law": [
+            0.3333333333333333,
+            0.2222222222222222,
+            0.2222222222222222,
+            0.0,
+            0.0,
+            0.2222222222222222
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_ideal_indices:16": {
+          "P_TV_global_uniform": 1.935881120684879e-08,
+          "P_TV_reachable_uniform": 1.935881120684879e-08,
+          "P_law": [
+            0.16666668602547743,
+            0.16666666279490433,
+            0.16666666279490433,
+            0.16666666279490433,
+            0.16666666279490433,
+            0.16666666279490433
+          ],
+          "TV_error_bound": 9.918596556333218e-12,
+          "annotated_TV_reachable_uniform": 0.5555555400685068,
+          "packet_TV_global_uniform": 0.5555555400685067,
+          "packet_TV_reachable_uniform": 0.5555555400685067,
+          "success_conditioned_P_law": [
+            0.16666668602547757,
+            0.16666666279490447,
+            0.16666666279490447,
+            0.16666666279490447,
+            0.16666666279490447,
+            0.16666666279490447
+          ],
+          "success_probability": 0.9999999999999991,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_ideal_indices:2048": {
+          "P_TV_global_uniform": 1.0824674490095276e-15,
+          "P_TV_reachable_uniform": 1.0824674490095276e-15,
+          "P_law": [
+            0.1666666666666663,
+            0.1666666666666663,
+            0.1666666666666663,
+            0.1666666666666663,
+            0.1666666666666663,
+            0.1666666666666663
+          ],
+          "TV_error_bound": 9.918596556333218e-12,
+          "annotated_TV_reachable_uniform": 0.5555555555555556,
+          "packet_TV_global_uniform": 0.5555555555555556,
+          "packet_TV_reachable_uniform": 0.5555555555555556,
+          "success_conditioned_P_law": [
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "success_probability": 0.9999999999999978,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_ideal_indices:256": {
+          "P_TV_global_uniform": 1.0824674490095276e-15,
+          "P_TV_reachable_uniform": 1.0824674490095276e-15,
+          "P_law": [
+            0.1666666666666663,
+            0.1666666666666663,
+            0.1666666666666663,
+            0.1666666666666663,
+            0.1666666666666663,
+            0.1666666666666663
+          ],
+          "TV_error_bound": 9.918596556333218e-12,
+          "annotated_TV_reachable_uniform": 0.5555555555555556,
+          "packet_TV_global_uniform": 0.5555555555555556,
+          "packet_TV_reachable_uniform": 0.5555555555555556,
+          "success_conditioned_P_law": [
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "success_probability": 0.9999999999999978,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        }
+      },
+      "identity_component": 6,
+      "independent_propagation_max_L1_difference": 5.906386491005833e-14,
+      "lengths": [
+        4,
+        4,
+        4
+      ],
+      "max_floor_conditional_body_TV_exact": "1/5726623062",
+      "name": "positive_weight_variation",
+      "packet_enumeration": "EXACT",
+      "positive_M_values": [
+        6,
+        96
+      ],
+      "product_limit": 200000,
+      "reachable_distinct_packets": 108,
+      "scope": "finite artificial carriers only, never N83 connectivity or mixing",
+      "stationary_ideal_infinite_cap_packet_TV_exact": "5/9",
+      "success_conditioning": "mu_h(P)*A_C(P)/Z; ideal annotation mass divides by M(P); distinct packets sum over compatible P",
+      "zero_completion_P": []
+    },
+    {
+      "M_by_P": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "N": 4,
+      "annotated_count": 12,
+      "annotation_multiplicities": [
+        1
+      ],
+      "completion_count_vectors": [
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          1
+        ]
+      ],
+      "components": [
+        6
+      ],
+      "detailed_balance_uniform_P": true,
+      "distinct_packets": 12,
+      "error_budget": {
+        "TV_allowance": 1e-10,
+        "combined_TV_bound": 8.439507596179541e-12,
+        "formula": "eps=expm1(h*(n+3)*u/(1-(n+3)*u)); TV <= 2*eps/.49+32*annotated*u/.49+4*B*exp(-C/1024)/.49",
+        "maximum_h": 2048,
+        "minimum_positive_q_bound": "1/1024",
+        "normalization_lower_bound": 0.49,
+        "packet_rounding_allowance": 8.700523295021634e-14,
+        "positive_cap_failure_bound": 1.1629224547705382e-42,
+        "propagation_L1_bound": 2.0463630789911844e-12,
+        "u": 1.1102230246251565e-16
+      },
+      "feasible_P": 6,
+      "finite_cap_formula": "A_C(P)=product_i(1-(1-q_i(P))^C); exact zeros, positive factors rounded to 1 within stated bound",
+      "horizons": {
+        "iid_floor_words:0": {
+          "P_TV_global_uniform": 0.8333333333333334,
+          "P_TV_reachable_uniform": 0.8333333333333334,
+          "P_law": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "TV_error_bound": 8.439507596179541e-12,
+          "annotated_TV_reachable_uniform": 0.8333333333333334,
+          "packet_TV_global_uniform": 0.8333333333333334,
+          "packet_TV_reachable_uniform": 0.8333333333333334,
+          "success_conditioned_P_law": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_floor_words:1": {
+          "P_TV_global_uniform": 0.4583333333333333,
+          "P_TV_reachable_uniform": 0.4583333333333333,
+          "P_law": [
+            0.625,
+            0.125,
+            0.125,
+            0.0,
+            0.0,
+            0.125
+          ],
+          "TV_error_bound": 8.439507596179541e-12,
+          "annotated_TV_reachable_uniform": 0.4583333333333333,
+          "packet_TV_global_uniform": 0.4583333333333333,
+          "packet_TV_reachable_uniform": 0.4583333333333333,
+          "success_conditioned_P_law": [
+            0.625,
+            0.125,
+            0.125,
+            0.0,
+            0.0,
+            0.125
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_floor_words:16": {
+          "P_TV_global_uniform": 0.0003614007629669236,
+          "P_TV_reachable_uniform": 0.0003614007629669236,
+          "P_law": [
+            0.1670280674296336,
+            0.16666666662786156,
+            0.16666666662786156,
+            0.16648596634339086,
+            0.16648596634339086,
+            0.16666666662786156
+          ],
+          "TV_error_bound": 8.439507596179541e-12,
+          "annotated_TV_reachable_uniform": 0.0003614007629669236,
+          "packet_TV_global_uniform": 0.0003614007629669236,
+          "packet_TV_reachable_uniform": 0.0003614007629669236,
+          "success_conditioned_P_law": [
+            0.1670280674296336,
+            0.16666666662786156,
+            0.16666666662786156,
+            0.16648596634339086,
+            0.16648596634339086,
+            0.16666666662786156
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_floor_words:2048": {
+          "P_TV_global_uniform": 2.7755575615628914e-16,
+          "P_TV_reachable_uniform": 2.7755575615628914e-16,
+          "P_law": [
+            0.16666666666666677,
+            0.16666666666666677,
+            0.16666666666666677,
+            0.16666666666666674,
+            0.16666666666666674,
+            0.1666666666666667
+          ],
+          "TV_error_bound": 8.439507596179541e-12,
+          "annotated_TV_reachable_uniform": 5.551115123125783e-17,
+          "packet_TV_global_uniform": 5.551115123125783e-17,
+          "packet_TV_reachable_uniform": 5.551115123125783e-17,
+          "success_conditioned_P_law": [
+            0.16666666666666669,
+            0.16666666666666669,
+            0.16666666666666669,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666663
+          ],
+          "success_probability": 1.0000000000000004,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_floor_words:256": {
+          "P_TV_global_uniform": 2.7755575615628914e-16,
+          "P_TV_reachable_uniform": 2.7755575615628914e-16,
+          "P_law": [
+            0.16666666666666677,
+            0.16666666666666677,
+            0.16666666666666677,
+            0.16666666666666674,
+            0.16666666666666674,
+            0.1666666666666667
+          ],
+          "TV_error_bound": 8.439507596179541e-12,
+          "annotated_TV_reachable_uniform": 5.551115123125783e-17,
+          "packet_TV_global_uniform": 5.551115123125783e-17,
+          "packet_TV_reachable_uniform": 5.551115123125783e-17,
+          "success_conditioned_P_law": [
+            0.16666666666666669,
+            0.16666666666666669,
+            0.16666666666666669,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666663
+          ],
+          "success_probability": 1.0000000000000004,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_ideal_indices:0": {
+          "P_TV_global_uniform": 0.8333333333333334,
+          "P_TV_reachable_uniform": 0.8333333333333334,
+          "P_law": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "TV_error_bound": 8.439507596179541e-12,
+          "annotated_TV_reachable_uniform": 0.8333333333333334,
+          "packet_TV_global_uniform": 0.8333333333333334,
+          "packet_TV_reachable_uniform": 0.8333333333333334,
+          "success_conditioned_P_law": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_ideal_indices:1": {
+          "P_TV_global_uniform": 0.4583333333333333,
+          "P_TV_reachable_uniform": 0.4583333333333333,
+          "P_law": [
+            0.625,
+            0.125,
+            0.125,
+            0.0,
+            0.0,
+            0.125
+          ],
+          "TV_error_bound": 8.439507596179541e-12,
+          "annotated_TV_reachable_uniform": 0.4583333333333333,
+          "packet_TV_global_uniform": 0.4583333333333333,
+          "packet_TV_reachable_uniform": 0.4583333333333333,
+          "success_conditioned_P_law": [
+            0.625,
+            0.125,
+            0.125,
+            0.0,
+            0.0,
+            0.125
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_ideal_indices:16": {
+          "P_TV_global_uniform": 0.0003614007629669236,
+          "P_TV_reachable_uniform": 0.0003614007629669236,
+          "P_law": [
+            0.1670280674296336,
+            0.16666666662786156,
+            0.16666666662786156,
+            0.16648596634339086,
+            0.16648596634339086,
+            0.16666666662786156
+          ],
+          "TV_error_bound": 8.439507596179541e-12,
+          "annotated_TV_reachable_uniform": 0.0003614007629669236,
+          "packet_TV_global_uniform": 0.0003614007629669236,
+          "packet_TV_reachable_uniform": 0.0003614007629669236,
+          "success_conditioned_P_law": [
+            0.1670280674296336,
+            0.16666666662786156,
+            0.16666666662786156,
+            0.16648596634339086,
+            0.16648596634339086,
+            0.16666666662786156
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_ideal_indices:2048": {
+          "P_TV_global_uniform": 2.7755575615628914e-16,
+          "P_TV_reachable_uniform": 2.7755575615628914e-16,
+          "P_law": [
+            0.16666666666666677,
+            0.16666666666666677,
+            0.16666666666666677,
+            0.16666666666666674,
+            0.16666666666666674,
+            0.1666666666666667
+          ],
+          "TV_error_bound": 8.439507596179541e-12,
+          "annotated_TV_reachable_uniform": 5.551115123125783e-17,
+          "packet_TV_global_uniform": 5.551115123125783e-17,
+          "packet_TV_reachable_uniform": 5.551115123125783e-17,
+          "success_conditioned_P_law": [
+            0.16666666666666669,
+            0.16666666666666669,
+            0.16666666666666669,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666663
+          ],
+          "success_probability": 1.0000000000000004,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_ideal_indices:256": {
+          "P_TV_global_uniform": 2.7755575615628914e-16,
+          "P_TV_reachable_uniform": 2.7755575615628914e-16,
+          "P_law": [
+            0.16666666666666677,
+            0.16666666666666677,
+            0.16666666666666677,
+            0.16666666666666674,
+            0.16666666666666674,
+            0.1666666666666667
+          ],
+          "TV_error_bound": 8.439507596179541e-12,
+          "annotated_TV_reachable_uniform": 5.551115123125783e-17,
+          "packet_TV_global_uniform": 5.551115123125783e-17,
+          "packet_TV_reachable_uniform": 5.551115123125783e-17,
+          "success_conditioned_P_law": [
+            0.16666666666666669,
+            0.16666666666666669,
+            0.16666666666666669,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.16666666666666663
+          ],
+          "success_probability": 1.0000000000000004,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        }
+      },
+      "identity_component": 6,
+      "independent_propagation_max_L1_difference": 2.3869795029440866e-15,
+      "lengths": [
+        6,
+        6,
+        6
+      ],
+      "max_floor_conditional_body_TV_exact": "0/1",
+      "name": "overlapping_windows",
+      "packet_enumeration": "EXACT",
+      "positive_M_values": [
+        2
+      ],
+      "product_limit": 200000,
+      "reachable_distinct_packets": 12,
+      "scope": "finite artificial carriers only, never N83 connectivity or mixing",
+      "stationary_ideal_infinite_cap_packet_TV_exact": "0/1",
+      "success_conditioning": "mu_h(P)*A_C(P)/Z; ideal annotation mass divides by M(P); distinct packets sum over compatible P",
+      "zero_completion_P": []
+    },
+    {
+      "M_by_P": [
+        24,
+        24,
+        24,
+        24,
+        24,
+        24
+      ],
+      "N": 5,
+      "annotated_count": 144,
+      "annotation_multiplicities": [
+        1
+      ],
+      "completion_count_vectors": [
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          2,
+          2
+        ]
+      ],
+      "components": [
+        6
+      ],
+      "detailed_balance_uniform_P": true,
+      "distinct_packets": 144,
+      "error_budget": {
+        "TV_allowance": 1e-10,
+        "combined_TV_bound": 9.396565158631921e-12,
+        "formula": "eps=expm1(h*(n+3)*u/(1-(n+3)*u)); TV <= 2*eps/.49+32*annotated*u/.49+4*B*exp(-C/1024)/.49",
+        "maximum_h": 2048,
+        "minimum_positive_q_bound": "1/1024",
+        "normalization_lower_bound": 0.49,
+        "packet_rounding_allowance": 1.0440627954025963e-12,
+        "positive_cap_failure_bound": 1.1629224547705382e-42,
+        "propagation_L1_bound": 2.0463630789911844e-12,
+        "u": 1.1102230246251565e-16
+      },
+      "feasible_P": 6,
+      "finite_cap_formula": "A_C(P)=product_i(1-(1-q_i(P))^C); exact zeros, positive factors rounded to 1 within stated bound",
+      "horizons": {
+        "iid_floor_words:0": {
+          "P_TV_global_uniform": 0.8333333333333334,
+          "P_TV_reachable_uniform": 0.8333333333333334,
+          "P_law": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "TV_error_bound": 9.396565158631921e-12,
+          "annotated_TV_reachable_uniform": 0.8333333333333333,
+          "packet_TV_global_uniform": 0.8333333333333333,
+          "packet_TV_reachable_uniform": 0.8333333333333333,
+          "success_conditioned_P_law": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_floor_words:1": {
+          "P_TV_global_uniform": 0.5933333334450921,
+          "P_TV_reachable_uniform": 0.5933333334450921,
+          "P_law": [
+            0.7600000001117587,
+            0.07999999996274709,
+            0.07999999996274709,
+            0.0,
+            0.0,
+            0.07999999996274709
+          ],
+          "TV_error_bound": 9.396565158631921e-12,
+          "annotated_TV_reachable_uniform": 0.593333333445092,
+          "packet_TV_global_uniform": 0.593333333445092,
+          "packet_TV_reachable_uniform": 0.593333333445092,
+          "success_conditioned_P_law": [
+            0.7600000001117587,
+            0.07999999996274709,
+            0.07999999996274709,
+            0.0,
+            0.0,
+            0.07999999996274709
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_floor_words:16": {
+          "P_TV_global_uniform": 0.008263739510988619,
+          "P_TV_reachable_uniform": 0.008263739510988619,
+          "P_law": [
+            0.17493040617765532,
+            0.1666619034290095,
+            0.1666619034290095,
+            0.16254194176765813,
+            0.16254194176765813,
+            0.16666190342900947
+          ],
+          "TV_error_bound": 9.396565158631921e-12,
+          "annotated_TV_reachable_uniform": 0.008263739510988629,
+          "packet_TV_global_uniform": 0.008263739510988629,
+          "packet_TV_reachable_uniform": 0.008263739510988629,
+          "success_conditioned_P_law": [
+            0.17493040617765532,
+            0.1666619034290095,
+            0.1666619034290095,
+            0.16254194176765813,
+            0.16254194176765813,
+            0.16666190342900947
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_floor_words:2048": {
+          "P_TV_global_uniform": 3.608224830031759e-16,
+          "P_TV_reachable_uniform": 3.608224830031759e-16,
+          "P_law": [
+            0.16666666666666682,
+            0.1666666666666668,
+            0.1666666666666668,
+            0.16666666666666674,
+            0.16666666666666674,
+            0.16666666666666677
+          ],
+          "TV_error_bound": 9.396565158631921e-12,
+          "annotated_TV_reachable_uniform": 1.5522041638127426e-10,
+          "packet_TV_global_uniform": 1.5522041638127426e-10,
+          "packet_TV_reachable_uniform": 1.5522041638127426e-10,
+          "success_conditioned_P_law": [
+            0.1666666666666667,
+            0.16666666666666669,
+            0.16666666666666669,
+            0.16666666666666663,
+            0.16666666666666663,
+            0.16666666666666666
+          ],
+          "success_probability": 1.0000000000000007,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_floor_words:256": {
+          "P_TV_global_uniform": 3.608224830031759e-16,
+          "P_TV_reachable_uniform": 3.608224830031759e-16,
+          "P_law": [
+            0.16666666666666682,
+            0.1666666666666668,
+            0.1666666666666668,
+            0.16666666666666674,
+            0.16666666666666674,
+            0.16666666666666677
+          ],
+          "TV_error_bound": 9.396565158631921e-12,
+          "annotated_TV_reachable_uniform": 1.5522041638127426e-10,
+          "packet_TV_global_uniform": 1.5522041638127426e-10,
+          "packet_TV_reachable_uniform": 1.5522041638127426e-10,
+          "success_conditioned_P_law": [
+            0.1666666666666667,
+            0.16666666666666669,
+            0.16666666666666669,
+            0.16666666666666663,
+            0.16666666666666663,
+            0.16666666666666666
+          ],
+          "success_probability": 1.0000000000000007,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_ideal_indices:0": {
+          "P_TV_global_uniform": 0.8333333333333334,
+          "P_TV_reachable_uniform": 0.8333333333333334,
+          "P_law": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "TV_error_bound": 9.396565158631921e-12,
+          "annotated_TV_reachable_uniform": 0.8333333333333334,
+          "packet_TV_global_uniform": 0.8333333333333334,
+          "packet_TV_reachable_uniform": 0.8333333333333334,
+          "success_conditioned_P_law": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_ideal_indices:1": {
+          "P_TV_global_uniform": 0.5933333333333334,
+          "P_TV_reachable_uniform": 0.5933333333333334,
+          "P_law": [
+            0.76,
+            0.08,
+            0.08,
+            0.0,
+            0.0,
+            0.08
+          ],
+          "TV_error_bound": 9.396565158631921e-12,
+          "annotated_TV_reachable_uniform": 0.5933333333333333,
+          "packet_TV_global_uniform": 0.5933333333333333,
+          "packet_TV_reachable_uniform": 0.5933333333333333,
+          "success_conditioned_P_law": [
+            0.76,
+            0.08,
+            0.08,
+            0.0,
+            0.0,
+            0.08
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_ideal_indices:16": {
+          "P_TV_global_uniform": 0.008263739491523953,
+          "P_TV_reachable_uniform": 0.008263739491523953,
+          "P_law": [
+            0.17493040615819067,
+            0.16666190342904227,
+            0.16666190342904227,
+            0.1625419417773413,
+            0.1625419417773413,
+            0.16666190342904225
+          ],
+          "TV_error_bound": 9.396565158631921e-12,
+          "annotated_TV_reachable_uniform": 0.008263739491523966,
+          "packet_TV_global_uniform": 0.008263739491523966,
+          "packet_TV_reachable_uniform": 0.008263739491523966,
+          "success_conditioned_P_law": [
+            0.17493040615819067,
+            0.16666190342904227,
+            0.16666190342904227,
+            0.1625419417773413,
+            0.1625419417773413,
+            0.16666190342904225
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_ideal_indices:2048": {
+          "P_TV_global_uniform": 1.5265566588595902e-16,
+          "P_TV_reachable_uniform": 1.5265566588595902e-16,
+          "P_law": [
+            0.16666666666666674,
+            0.1666666666666667,
+            0.1666666666666667,
+            0.16666666666666669,
+            0.16666666666666669,
+            0.1666666666666667
+          ],
+          "TV_error_bound": 9.396565158631921e-12,
+          "annotated_TV_reachable_uniform": 1.249000902703301e-16,
+          "packet_TV_global_uniform": 1.249000902703301e-16,
+          "packet_TV_reachable_uniform": 1.249000902703301e-16,
+          "success_conditioned_P_law": [
+            0.16666666666666666,
+            0.16666666666666663,
+            0.16666666666666663,
+            0.1666666666666666,
+            0.1666666666666666,
+            0.16666666666666663
+          ],
+          "success_probability": 1.0000000000000004,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        },
+        "iid_ideal_indices:256": {
+          "P_TV_global_uniform": 1.5265566588595902e-16,
+          "P_TV_reachable_uniform": 1.5265566588595902e-16,
+          "P_law": [
+            0.16666666666666674,
+            0.1666666666666667,
+            0.1666666666666667,
+            0.16666666666666669,
+            0.16666666666666669,
+            0.1666666666666667
+          ],
+          "TV_error_bound": 9.396565158631921e-12,
+          "annotated_TV_reachable_uniform": 1.249000902703301e-16,
+          "packet_TV_global_uniform": 1.249000902703301e-16,
+          "packet_TV_reachable_uniform": 1.249000902703301e-16,
+          "success_conditioned_P_law": [
+            0.16666666666666666,
+            0.16666666666666663,
+            0.16666666666666663,
+            0.1666666666666666,
+            0.1666666666666666,
+            0.16666666666666663
+          ],
+          "success_probability": 1.0000000000000004,
+          "success_probability_error_bound": 2.0463630789911844e-12
+        }
+      },
+      "identity_component": 6,
+      "independent_propagation_max_L1_difference": 4.0023540037736893e-14,
+      "lengths": [
+        6,
+        6,
+        6
+      ],
+      "max_floor_conditional_body_TV_exact": "1/6442450944",
+      "name": "fixed_block_intersections",
+      "packet_enumeration": "EXACT",
+      "positive_M_values": [
+        24
+      ],
+      "product_limit": 200000,
+      "reachable_distinct_packets": 144,
+      "scope": "finite artificial carriers only, never N83 connectivity or mixing",
+      "stationary_ideal_infinite_cap_packet_TV_exact": "0/1",
+      "success_conditioning": "mu_h(P)*A_C(P)/Z; ideal annotation mass divides by M(P); distinct packets sum over compatible P",
+      "zero_completion_P": []
+    },
+    {
+      "M_by_P": [
+        1,
+        1
+      ],
+      "N": 3,
+      "annotated_count": 2,
+      "annotation_multiplicities": [
+        1
+      ],
+      "completion_count_vectors": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "components": [
+        1,
+        1
+      ],
+      "detailed_balance_uniform_P": true,
+      "distinct_packets": 2,
+      "error_budget": {
+        "TV_allowance": 1e-10,
+        "combined_TV_bound": 4.654779962839215e-12,
+        "formula": "eps=expm1(h*(n+3)*u/(1-(n+3)*u)); TV <= 2*eps/.49+32*annotated*u/.49+4*B*exp(-C/1024)/.49",
+        "maximum_h": 2048,
+        "minimum_positive_q_bound": "1/1024",
+        "normalization_lower_bound": 0.49,
+        "packet_rounding_allowance": 1.4500872158369392e-14,
+        "positive_cap_failure_bound": 1.1629224547705382e-42,
+        "propagation_L1_bound": 1.1368683772168071e-12,
+        "u": 1.1102230246251565e-16
+      },
+      "feasible_P": 2,
+      "finite_cap_formula": "A_C(P)=product_i(1-(1-q_i(P))^C); exact zeros, positive factors rounded to 1 within stated bound",
+      "horizons": {
+        "iid_floor_words:0": {
+          "P_TV_global_uniform": 0.5,
+          "P_TV_reachable_uniform": 0.0,
+          "P_law": [
+            1.0,
+            0.0
+          ],
+          "TV_error_bound": 4.654779962839215e-12,
+          "annotated_TV_reachable_uniform": 0.0,
+          "packet_TV_global_uniform": 0.5,
+          "packet_TV_reachable_uniform": 0.0,
+          "success_conditioned_P_law": [
+            1.0,
+            0.0
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 1.1368683772168071e-12
+        },
+        "iid_floor_words:1": {
+          "P_TV_global_uniform": 0.5,
+          "P_TV_reachable_uniform": 0.0,
+          "P_law": [
+            1.0,
+            0.0
+          ],
+          "TV_error_bound": 4.654779962839215e-12,
+          "annotated_TV_reachable_uniform": 0.0,
+          "packet_TV_global_uniform": 0.5,
+          "packet_TV_reachable_uniform": 0.0,
+          "success_conditioned_P_law": [
+            1.0,
+            0.0
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 1.1368683772168071e-12
+        },
+        "iid_floor_words:16": {
+          "P_TV_global_uniform": 0.5,
+          "P_TV_reachable_uniform": 0.0,
+          "P_law": [
+            1.0,
+            0.0
+          ],
+          "TV_error_bound": 4.654779962839215e-12,
+          "annotated_TV_reachable_uniform": 0.0,
+          "packet_TV_global_uniform": 0.5,
+          "packet_TV_reachable_uniform": 0.0,
+          "success_conditioned_P_law": [
+            1.0,
+            0.0
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 1.1368683772168071e-12
+        },
+        "iid_floor_words:2048": {
+          "P_TV_global_uniform": 0.5,
+          "P_TV_reachable_uniform": 0.0,
+          "P_law": [
+            1.0,
+            0.0
+          ],
+          "TV_error_bound": 4.654779962839215e-12,
+          "annotated_TV_reachable_uniform": 0.0,
+          "packet_TV_global_uniform": 0.5,
+          "packet_TV_reachable_uniform": 0.0,
+          "success_conditioned_P_law": [
+            1.0,
+            0.0
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 1.1368683772168071e-12
+        },
+        "iid_floor_words:256": {
+          "P_TV_global_uniform": 0.5,
+          "P_TV_reachable_uniform": 0.0,
+          "P_law": [
+            1.0,
+            0.0
+          ],
+          "TV_error_bound": 4.654779962839215e-12,
+          "annotated_TV_reachable_uniform": 0.0,
+          "packet_TV_global_uniform": 0.5,
+          "packet_TV_reachable_uniform": 0.0,
+          "success_conditioned_P_law": [
+            1.0,
+            0.0
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 1.1368683772168071e-12
+        },
+        "iid_ideal_indices:0": {
+          "P_TV_global_uniform": 0.5,
+          "P_TV_reachable_uniform": 0.0,
+          "P_law": [
+            1.0,
+            0.0
+          ],
+          "TV_error_bound": 4.654779962839215e-12,
+          "annotated_TV_reachable_uniform": 0.0,
+          "packet_TV_global_uniform": 0.5,
+          "packet_TV_reachable_uniform": 0.0,
+          "success_conditioned_P_law": [
+            1.0,
+            0.0
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 1.1368683772168071e-12
+        },
+        "iid_ideal_indices:1": {
+          "P_TV_global_uniform": 0.5,
+          "P_TV_reachable_uniform": 0.0,
+          "P_law": [
+            1.0,
+            0.0
+          ],
+          "TV_error_bound": 4.654779962839215e-12,
+          "annotated_TV_reachable_uniform": 0.0,
+          "packet_TV_global_uniform": 0.5,
+          "packet_TV_reachable_uniform": 0.0,
+          "success_conditioned_P_law": [
+            1.0,
+            0.0
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 1.1368683772168071e-12
+        },
+        "iid_ideal_indices:16": {
+          "P_TV_global_uniform": 0.5,
+          "P_TV_reachable_uniform": 0.0,
+          "P_law": [
+            1.0,
+            0.0
+          ],
+          "TV_error_bound": 4.654779962839215e-12,
+          "annotated_TV_reachable_uniform": 0.0,
+          "packet_TV_global_uniform": 0.5,
+          "packet_TV_reachable_uniform": 0.0,
+          "success_conditioned_P_law": [
+            1.0,
+            0.0
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 1.1368683772168071e-12
+        },
+        "iid_ideal_indices:2048": {
+          "P_TV_global_uniform": 0.5,
+          "P_TV_reachable_uniform": 0.0,
+          "P_law": [
+            1.0,
+            0.0
+          ],
+          "TV_error_bound": 4.654779962839215e-12,
+          "annotated_TV_reachable_uniform": 0.0,
+          "packet_TV_global_uniform": 0.5,
+          "packet_TV_reachable_uniform": 0.0,
+          "success_conditioned_P_law": [
+            1.0,
+            0.0
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 1.1368683772168071e-12
+        },
+        "iid_ideal_indices:256": {
+          "P_TV_global_uniform": 0.5,
+          "P_TV_reachable_uniform": 0.0,
+          "P_law": [
+            1.0,
+            0.0
+          ],
+          "TV_error_bound": 4.654779962839215e-12,
+          "annotated_TV_reachable_uniform": 0.0,
+          "packet_TV_global_uniform": 0.5,
+          "packet_TV_reachable_uniform": 0.0,
+          "success_conditioned_P_law": [
+            1.0,
+            0.0
+          ],
+          "success_probability": 1.0,
+          "success_probability_error_bound": 1.1368683772168071e-12
+        }
+      },
+      "identity_component": 1,
+      "independent_propagation_max_L1_difference": 0.0,
+      "lengths": [
+        4,
+        4,
+        4
+      ],
+      "max_floor_conditional_body_TV_exact": "0/1",
+      "name": "disconnected_histograms",
+      "packet_enumeration": "EXACT",
+      "positive_M_values": [
+        1
+      ],
+      "product_limit": 200000,
+      "reachable_distinct_packets": 1,
+      "scope": "finite artificial carriers only, never N83 connectivity or mixing",
+      "stationary_ideal_infinite_cap_packet_TV_exact": "0/1",
+      "success_conditioning": "mu_h(P)*A_C(P)/Z; ideal annotation mass divides by M(P); distinct packets sum over compatible P",
+      "zero_completion_P": []
+    }
+  ],
+  "pairs": {
+    "H_common_changed_arrow_lists": 1493,
+    "H_original_only_geometries": 924,
+    "H_saved_only_geometries": 1402,
+    "H_unequal_pairs": 64,
+    "accepted": 9450,
+    "caps": 0,
+    "differences": 0,
+    "first_witness": null,
+    "invariant_failures": 0,
+    "languages": {
+      "en": 32,
+      "fi": 32
+    },
+    "pairs": 64,
+    "proposal_decisions": 131072,
+    "requested_pairs": 64,
+    "status": "MATCH",
+    "trace_calls": 465456
+  },
+  "sensitivity": {
+    "asymmetric_proposal_detected": true,
+    "completion_weight_change_TV_exact": "5/9",
+    "instrument_only": true,
+    "witness": {
+      "forward": "2/9",
+      "reverse": "0/1",
+      "state_indices": [
+        0,
+        1
+      ]
+    }
+  }
+}
