@@ -1,0 +1,24 @@
+{"stage": "start and input authentication", "start_utc": "2026-10-30T11:01:23Z", "utc": "2026-10-30T11:01:48.106859+00:00", "monotonic": 1033873.824361666, "pass": true}
+{"stage": "controls_start", "utc": "2026-10-30T11:02:11.160571+00:00", "monotonic": 1033896.87830225}
+{"stage": "controls_end", "utc": "2026-10-30T11:02:11.163041+00:00", "monotonic": 1033896.880510791}
+{"stage": "extended_controls_start", "utc": "2026-10-30T11:02:35.461166+00:00", "monotonic": 1033921.178762083}
+{"stage": "extended_controls_start", "utc": "2026-10-30T11:02:43.381480+00:00", "monotonic": 1033929.099109833}
+{"stage": "extended_controls_end", "utc": "2026-10-30T11:03:01.779610+00:00", "monotonic": 1033947.4970015}
+{"stage": "pilot_start", "utc": "2026-10-30T11:03:33.403901+00:00", "monotonic": 1033979.121466791}
+{"stage": "pilot_end", "utc": "2026-10-30T11:04:27.738587+00:00", "monotonic": 1034033.45582675, "status": "PASS", "blocks": 8, "packets": 56, "physical_full_roundtrip": 48, "null_constraints": 8, "all_scanner_intervals": 3979, "true_seed_regeneration_seconds": 11.532323459046893, "scanning_physical_null_seconds": 2.106739875045605, "serialized_full_consumer_seconds": 17.017741875024512, "forecast_seconds": 2582.102508081489, "remaining_cap_seconds": 7015.262259, "formula": "2*(pilot scan plus full physical/null path scaled to all carriers + five times 8-block regeneration + full consumer) + 1200s reserve", "seconds": 54.33333791594487}
+{"stage": "main_start", "utc": "2026-10-30T11:04:46.061790+00:00", "monotonic": 1034051.7792035}
+{"stage": "main_end", "utc": "2026-10-30T11:06:15.765165+00:00", "monotonic": 1034141.482224625, "seconds": 89.69232504197862, "intervals": 1142551}
+{"stage": "trace_start", "utc": "2026-10-30T11:06:49.007709+00:00", "monotonic": 1034174.724946416}
+{"stage": "trace_end", "utc": "2026-10-30T11:07:31.195007+00:00", "monotonic": 1034216.911934541, "physical": 15, "nulls": 2}
+{"stage": "event_regeneration_end", "utc": "2026-10-30T11:07:46.404398+00:00", "monotonic": 1034232.121299166, "seconds": 15.182927666930482, "blocks": 14, "packets": 78}
+{"stage": "validation_end", "utc": "2026-10-30T11:07:46.416985+00:00", "monotonic": 1034232.133883875, "status": "PASS", "qualifying_original_carriers_full_encode_decode": 15, "qualifying_null_carriers_constraints": 2, "full_direct_inverse_trajectories": 30, "event_blocks": 14, "pilot_blocks": 8, "overlap_blocks": 0, "event_regenerated_additional_blocks": 14, "event_regenerated_additional_packets": 78, "pilot_regenerated_packets": 56, "all_available_event_block_arms_compared": true, "full_sources_keys_nulls_maps_packet_equality": true, "regenerated_intervals_agree": true, "records": 17, "seconds": 57.408129833987914}
+{"stage": "consumer_start", "utc": "2026-10-30T11:08:06.238916+00:00", "monotonic": 1034251.956004791}
+{"stage": "consumer_end", "utc": "2026-10-30T11:08:16.719305+00:00", "monotonic": 1034262.436159333, "status": "PASS", "raw_intervals_consumed": 1142551, "table_cells_reconstructed": 336, "trace_categories_reconstructed": 17, "markdown_byte_equal": true, "seconds": 10.479216457926668, "chronology": "The pre-pilot rehearsal used a simpler serialized consumer; this final independent consumer and Markdown reconstruction were completed after the census, so the required full-consumer pre-pilot ordering was not met."}
+{"stage": "audit_start", "utc": "2026-10-30T11:08:46.380019+00:00", "monotonic": 1034292.097061375}
+{"stage": "audit_end", "utc": "2026-10-30T11:09:42.858557+00:00", "monotonic": 1034348.5752595, "status": "PASS"}
+{"stage": "endpoint_start", "utc": "2026-10-30T11:09:49.663319+00:00", "monotonic": 1034355.380225583}
+{"stage": "endpoint_end", "utc": "2026-10-30T11:09:49.938822+00:00", "monotonic": 1034355.655514375, "witnesses": 15}
+{"stage": "details_start", "utc": "2026-10-30T11:10:06.598989+00:00", "monotonic": 1034372.315855416}
+{"stage": "details_end", "utc": "2026-10-30T11:10:06.617204+00:00", "monotonic": 1034372.333860125}
+{"stage": "manifest_start", "utc": "2026-10-30T11:10:51.951396+00:00", "monotonic": 1034417.668204083}
+{"stage": "manifest_end", "utc": "2026-10-30T11:10:52.287892+00:00", "monotonic": 1034418.00447525, "files": 95}

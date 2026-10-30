@@ -1,0 +1,31 @@
+# Saved 644 long-return anatomy — step 672
+
+No readable text appeared or was sought. The synthetic, exposed 644 census contains **17 qualifying maximal intervals in 17 carriers**, after scanning all 36 unordered body pairs in each of 16,384 carriers. Both scanners agree on all **1,142,551** maximal intervals, including short intervals. This is a finite description of selected saved data, not a fresh rate study, causal conclusion, Eye fit, family preference or recovery result.
+
+|Arm|Carriers with a run ≥13|Intervals ≥13|All carriers|
+|---|---:|---:|---:|
+|R_6_3|4|4|4,096|
+|R_6_3_NULL|2|2|4,096|
+|K0|2|2|4,096|
+|LF4_TC6|2|2|1,024|
+|QT_TC6_3|0|0|1,024|
+|R_4_3|7|7|1,024|
+|R_8_0|0|0|1,024|
+
+A pair qualifies only with a positive common prefix followed by an actual first mismatch at zero-based position `d`. The window is `d+1` through `min(d+64, last common position)` inclusive; lag zero is excluded. Each interval is maximal within its own pair and window, and separate pairs are never joined. Identical and prefix-only pairs have no event. The interval inventory was closed before comparison to the historical arm totals. [All denominator cells](../results/r63_saved_long_run_anatomy_20261030/TABLES.json) include arm, language, book and pair; [witness table](../results/r63_saved_long_run_anatomy_20261030/WITNESSES.md) and [physical details](../results/r63_saved_long_run_anatomy_20261030/DETAILS.md) retain the positions, forks and categories.
+
+## Original physical witnesses
+
+The 15 original intervals comprise 218 ticks. Every tick has equal source tokens and equal effective reader sites, but the decks differ and complete states differ at all 218 ticks. Both histories/queues agree throughout each interval; one LF4 tick selects the guarded spare site. The pre-emission relative permutation has between 41 and 69 fixed sites across witnesses, and its fixed-site count is constant within each run. The observed and source forks coincide in these 15 examples. No paired state coalesces later through the last common body position or at its post-emission endpoint. These are selected observations, not proof that shared source caused the return.
+
+For pre-emission decks `D_left` and `D_right`, the independently checked identity is `(inverse(D_left) ∘ D_right)(effective_right) = effective_left` exactly when outputs agree. Direct-deck and inverse-location routes agree on both complete trajectories, including every run and adjacent tick. Each body resets to its shared initial key: empty LF history, blank delayed queue and no previous output. At a tick, select the reader and apply any previous-output guard before emission, then commit the current or queued token and update history, queue and previous output. [Ignored traces](../results/r63_saved_long_run_anatomy_20261030/GENERATED_MANIFEST.json) retain relative permutations, reader sites, guard, queue, history and commits; they do not represent recovered Eye keys. Full independent encode/decode passes all nine bodies of all 15 original carriers.
+
+The two null intervals correspond to 644200137 and 644201438. All their run positions in both bodies lie outside openings but inside protected blocks; neither is a movable residual position. The construction applies one feasible common label permutation to protected blocks and a histogram-conditioned shuffle elsewhere, with 2,048 proposals and no proved mixing guarantee. Both satisfy independently checked histogram, opening/fork, protected-block permutation and no-double constraints. These randomized ciphertexts have no certified legal parent key; physical-state and source-mechanism claims for them are **undefined**. A parent's source is not their generating truth.
+
+## Authentication, checks and limitation
+
+The three main files match the committed sizes and SHA-256 hashes. All 12,288 original key hashes, 146 authenticated closure entries, nine positional body lengths, source hashes and within-block shared initial decks pass. There are nine public books; arm allocations and language/book totals are in [IDENTITIES](../results/r63_saved_long_run_anatomy_20261030/IDENTITIES.json) and [CENSUS](../results/r63_saved_long_run_anatomy_20261030/CENSUS.json). Eight distinct balanced complete seven-arm blocks regenerate exactly from shared seeds (56 packets). All available arms of the 14 distinct event-bearing blocks also regenerate exactly (78 packets); there is no overlap with the eight. Full packet equality includes sources, keys, nulls and maps, and regenerated intervals agree. The [independent consumer](../results/r63_saved_long_run_anatomy_20261030/CONSUMER.json) rebuilds 336 table cells and 17 trace categories from the sealed raw inventory, with byte-identical witness Markdown.
+
+**Control-order limitation:** The pre-pilot controls used a simpler serialized consumer, including a 16,384-carrier rehearsal and empty, missing, failure, budget and discrepancy branches. The final table/trace consumer and its independent Markdown reconstruction were implemented after the census, not before the exposed pilot as required. Their later agreement does not repair that chronology, so the prescribed pre-pilot control gate is incomplete. A delayed-queue fixture initially expected 14 ticks; its actual 13-tick result was corrected once and the controls rerun, as recorded in [CONTROL_FIX](../results/r63_saved_long_run_anatomy_20261030/CONTROL_FIX.json). Synthetic controls also caught inverse, post-emission timing, FIFO, history, guard and composition faults. The full final trace consumer was not part of the pre-pilot coherent-plant rehearsal.
+
+Start 2026-10-30 11:01:23 UTC; the pilot's conservative forecast was 2,582 seconds including the 1,200-second reserve, within 90 minutes and the two-hour awake cap. One worker and numerical thread; all generated material remains local and ignored. No Eye input, unknown-key fit, recovery-gate credit, weight change, private fixture, game, login, download, contact, external research post, system/power change or other-process intervention. Shared source/key/null factory, exposed selection, book reuse and unproved null mixing constrain interpretation. [Reproduction and seed commands](../results/r63_saved_long_run_anatomy_20261030/REPRODUCE.md).
