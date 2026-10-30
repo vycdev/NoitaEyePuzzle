@@ -17330,3 +17330,15 @@ The Eye gap-4 count of 26 is not exceptional in these saved synthetic population
 | 2026-10-30 / Tier 1 / 733 | Author-disjoint public-book R63/K0 replication | INCOMPLETE: frozen 12 author-disjoint books (6 EN, 6 FI) acquired and exceed 50,000 normalized characters; 84/84 inherited closure pins match. Adapter proof, independent pre-pilot controls, pilot and 1,024-pair main remain outstanding; no C5 result or recovery credit. [Report](../R63_AUTHOR_DISJOINT_REPLICATION_20261030.md). |
 
 Twelve public books were acquired from twelve authors outside the earlier author set, but the synthetic comparison was not run. The copied factory must pass the historical object comparison and the full pre-pilot instrument controls before any pilot or main results can be interpreted.
+
+# Step 715 pending Tier 1 handoff
+
+The corrected synthetic passage-pair instrument passed its full-sized controls and an 80-group independent physical, discovery and replay pilot, but its doubled runtime projection plus delivery reserve exceeded the remaining cap. No full family placement, corner denominator, language comparison or readable text was obtained.
+
+| Tier | Task | Result | Evidence |
+|---|---|---|---|
+| 1 | Passage-pair spread and concentration after the failed selector | RUNTIME_GATE_FAILED: 16 distinct balanced five-arm blocks, 80 independent physical/discovery checks, 40 regenerated complete objects; 7,244.816 s projected including reserve versus 6,048.941 s remaining. Full 45,056-role census not completed; no A/F ranks or inference. | [Report](../REPEAT_PASSAGE_PAIR_PLACEMENT_V2_20261030.md) |
+
+|2026-10-30 / Tier 1 / step724 | Saved content-clock cohort: test whether long returns concentrate in one body pair with clipped 64-tick runs and 32-tick return shares. | STOP / INVALID CENSUS SEQUENCE: scan stopped at 14,768/15,360 because the common-support original-arm comparison had not been rehearsed before the scan; no confinement counts, own-null contrasts, or recovery credit released. [Report](../CONTENT_CLOCK_PAIR_CONCENTRATION_20261030.md). |
+
+The pilot and synthetic allocation controls passed, but the full pre-census validation sequence was incomplete when the saved-cohort scan began. Its partial output cannot answer whether long returns are confined to one passage pair, and no readable text appeared.
