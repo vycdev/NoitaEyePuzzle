@@ -1,9 +1,11 @@
 # Noita Eye Messages
 
-**Unsolved; no readable Eye text or key recovered.** [Marathon32, step599](notes/MARATHON32_STRUCTURAL_NO_DOUBLE_20261030.md) proves that a 41-site reader supports 41 disjoint swap pairs per letter with no adjacent doubles or last-output guard. Covariance is exact after the finite queue settles; an 83-site universal bank cannot meet the condition.
+**Unsolved; no readable Eye text or key recovered.** The [Marathon32 rerun, step611](notes/MARATHON32_RERUN_20261030.md) repaired table ordering and completed 128 fresh synthetic groups per retained arm: SND_0, BRIDGE_2 and LIFT_2.
 
-Twelve mechanisms included six scoped-new rules. Four passed 85,932 word encoder checks and 15,288 settling paths with zero doubles or relabelling failures, plus seven full original/null controls. The run receives **FAILED_CONTROL** because a serialized report changed table row order after the single permitted preparation fix. No pilot/main cohort, empirical guard-effect answer or family-weight change follows.
+Best SND_0 passed the five structural floors in **109/128** groups, versus K0's **51/128**, but had **0/128 corners** and median S2 **20**, below the required 45–95 range. Its own null also had zero corners, giving **NULL_REACHES** and no weight change.
 
-Lane1's [ledger](notes/IDEAS.md) includes delivered handoffs with their original qualifications. See the [research map](research-map.html) and unchanged [98% plus proven-equivalence recovery gate](AGENTS.md).
+The paired guard-only contrast gives **GUARD_NOT_MAIN_CAUSE**: switching QT's guard off reduced triangle-floor hits from **31 to23/128**, effect **−6.25 percentage points**, paired95% **[−10.94,−1.56]**. Guard-off outputs average24.54doubles per group. All physical replays, independent recounts and table rebuilds passed.
 
-Next: Make the serialized full-card table renderer deterministic in row order, then rerun the frozen Marathon32 controls and power pilot before any main cohort.
+Lane1's [ledger](notes/IDEAS.md) preserves incoming handoffs and their original limits. See the [research map](research-map.html) and unchanged [98% plus proven-equivalence recovery gate](AGENTS.md).
+
+Next: Separate action-strength effects from reader and delay at fixed settings on fresh synthetic groups.

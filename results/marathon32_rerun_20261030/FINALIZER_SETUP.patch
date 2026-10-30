@@ -1,0 +1,13 @@
+--- a/finalizer599.py
++++ b/finalizer599.py
+@@ -7 +7 @@
+- r=copy.deepcopy(base);r.update(id=name,trial=599900000+t,language='en' if t%2==0 else 'fi',doubles=int(double),closure_status='AT_LEAST',triangle_failures=0)
++ r=copy.deepcopy(base);r.update(id=name,trial=611900000+t,language='en' if t%2==0 else 'fi',doubles=int(double),closure_status='AT_LEAST',triangle_failures=0)
+@@ -22 +22 @@
+- clock('stage2_finalizer_before');base=T.score(T.rows(G/'physical'/'packets.jsonl')[0]);g=G/'finalizer';g.mkdir(exist_ok=True);receipts=[]
++ clock('stage1_finalizer_before');base=T.score(T.rows(G/'physical'/'packets.jsonl')[0]);g=G/'finalizer';g.mkdir(exist_ok=True);receipts=[]
+@@ -42,2 +42,2 @@
+- save('CONTROLS.json',dict(status='PASS',scientific_mismatches=0,fix_and_rerun_count=0,receipts=['ENCODER_CONTROLS.json','ISOMORPH_CONTROLS.json','PHYSICAL_CONTROLS.json','FULL_FINALIZER_FIXTURES.json']))
+- clock('stage2_checkpoint');seal('FREEZE.json')
++ save('CONTROLS.json',dict(status='PASS',scientific_mismatches=0,fix_and_rerun_count=0,formatting_repairs=1,receipts=['ENCODER_CONTROLS.json','ISOMORPH_CONTROLS.json','PHYSICAL_CONTROLS.json','FULL_FINALIZER_FIXTURES.json']))
++ clock('stage1_checkpoint')

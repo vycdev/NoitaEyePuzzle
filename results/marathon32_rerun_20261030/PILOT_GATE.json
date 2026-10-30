@@ -1,0 +1,99 @@
+{
+  "main_size": {
+    "choice_uses_only_runtime": true,
+    "decision_utc": "2026-10-30T08:57:39.363864+00:00",
+    "doubled_forecasts": {
+      "128": 109.53750485020379,
+      "64": 54.768752425101894
+    },
+    "n": 128,
+    "pilot_elapsed_seconds": 7.899339292082004,
+    "pilot_rows": 240,
+    "remaining_research_seconds": 12629.636237,
+    "seconds_per_row": 0.03291391371700835,
+    "status": "FROZEN",
+    "worst_case_kept_arms": 3
+  },
+  "needed_group_counts": {
+    "noncommutation": 7,
+    "planted_effect": 6
+  },
+  "selection": {
+    "kept": [
+      "BRIDGE_2",
+      "SND_0",
+      "LIFT_2"
+    ],
+    "kills": {},
+    "ranking": [
+      {
+        "cell": "BRIDGE_2",
+        "distance": 0.651500204248366
+      },
+      {
+        "cell": "SND_0",
+        "distance": 0.6736818553178847
+      },
+      {
+        "cell": "LIFT_2",
+        "distance": 0.674321245543672
+      },
+      {
+        "cell": "WEAVE_2",
+        "distance": 0.6787428513071896
+      }
+    ],
+    "status": "SELECTED"
+  },
+  "status": "PASS",
+  "tests": {
+    "noncommutation": {
+      "differences": [
+        -631,
+        0,
+        -711,
+        -632,
+        -145,
+        -865,
+        -299,
+        -326,
+        -535,
+        -179,
+        -1731,
+        -384,
+        -73,
+        -227,
+        -165,
+        -294
+      ],
+      "exact_two_sided_p": 6.103515625e-05,
+      "mean_difference": -449.8125,
+      "needed_groups_observed_effect": 7,
+      "planning_scope": "Plug-in normal 80% power estimate, not guaranteed power; at least6 nonzero pairs for a two-sided exact test."
+    },
+    "planted_effect": {
+      "differences": [
+        -0.05555555555555555,
+        -0.0625,
+        -0.013888888888888888,
+        -0.048611111111111105,
+        -0.09722222222222221,
+        -0.11805555555555555,
+        -0.1875,
+        -0.06944444444444445,
+        -0.13194444444444445,
+        -0.1388888888888889,
+        -0.08333333333333334,
+        -0.1111111111111111,
+        -0.25,
+        -0.09722222222222222,
+        -0.027777777777777776,
+        0.0069444444444444475
+      ],
+      "exact_two_sided_p": 6.103515625e-05,
+      "mean_difference": -0.09288194444444445,
+      "needed_groups_observed_effect": 6,
+      "planning_scope": "Plug-in normal 80% power estimate, not guaranteed power; at least6 nonzero pairs for a two-sided exact test."
+    }
+  }
+}

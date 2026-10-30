@@ -1,0 +1,1045 @@
+{
+  "offset_report_only_case": true,
+  "receipts": [
+    {
+      "branch": "DOUBLES_KILL",
+      "cell": "SND_0",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 0,
+          "one_sided_p": 1.0,
+          "ties": 64,
+          "wins": 0
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 1.0,
+          "ties": 64,
+          "wins": 0
+        },
+        "shape_vs_K0": {
+          "higher": 0,
+          "lower": 0,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 1.0,
+          "ties": 64
+        }
+      },
+      "verdict": "DOUBLES_KILL",
+      "weights": {}
+    },
+    {
+      "branch": "FLOOR_KILL",
+      "cell": "SND_0",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 0,
+          "one_sided_p": 1.0,
+          "ties": 64,
+          "wins": 0
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 1.0,
+          "ties": 64,
+          "wins": 0
+        },
+        "shape_vs_K0": {
+          "higher": 0,
+          "lower": 0,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 1.0,
+          "ties": 64
+        }
+      },
+      "verdict": "FLOOR_KILL",
+      "weights": {}
+    },
+    {
+      "branch": "NULL_REACHES",
+      "cell": "SND_0",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 0,
+          "one_sided_p": 1.0,
+          "ties": 64,
+          "wins": 0
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 1.0,
+          "ties": 64,
+          "wins": 0
+        },
+        "shape_vs_K0": {
+          "higher": 0,
+          "lower": 0,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 1.0,
+          "ties": 64
+        }
+      },
+      "verdict": "NULL_REACHES",
+      "weights": {}
+    },
+    {
+      "branch": "CANDIDATE",
+      "cell": "SND_0",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 0,
+          "one_sided_p": 0.000244140625,
+          "ties": 52,
+          "wins": 12
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 0.000244140625,
+          "ties": 52,
+          "wins": 12
+        },
+        "shape_vs_K0": {
+          "higher": 0,
+          "lower": 12,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 0.000244140625,
+          "ties": 52
+        }
+      },
+      "verdict": "CANDIDATE",
+      "weights": {
+        "Context": -1,
+        "Heavy": -2,
+        "Letter-dependent": 3
+      }
+    },
+    {
+      "branch": "PARTIAL_shape",
+      "cell": "SND_0",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 1,
+          "one_sided_p": 1.0,
+          "ties": 63,
+          "wins": 0
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 0.5,
+          "ties": 63,
+          "wins": 1
+        },
+        "shape_vs_K0": {
+          "higher": 1,
+          "lower": 62,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 6.938893903907228e-18,
+          "ties": 1
+        }
+      },
+      "verdict": "PARTIAL",
+      "weights": {
+        "Heavy": -1,
+        "Letter-dependent": 1
+      }
+    },
+    {
+      "branch": "PARTIAL_corner",
+      "cell": "SND_0",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 0,
+          "one_sided_p": 0.015625,
+          "ties": 58,
+          "wins": 6
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 0.015625,
+          "ties": 58,
+          "wins": 6
+        },
+        "shape_vs_K0": {
+          "higher": 0,
+          "lower": 6,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 0.015625,
+          "ties": 58
+        }
+      },
+      "verdict": "PARTIAL",
+      "weights": {
+        "Heavy": -1,
+        "Letter-dependent": 1
+      }
+    },
+    {
+      "branch": "FLOOR_TRADEOFF",
+      "cell": "SND_0",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 1,
+          "one_sided_p": 1.0,
+          "ties": 63,
+          "wins": 0
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 0.5,
+          "ties": 63,
+          "wins": 1
+        },
+        "shape_vs_K0": {
+          "higher": 1,
+          "lower": 62,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 6.938893903907228e-18,
+          "ties": 1
+        }
+      },
+      "verdict": "FLOOR_TRADEOFF",
+      "weights": {}
+    },
+    {
+      "branch": "NONE",
+      "cell": "SND_0",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 1,
+          "one_sided_p": 1.0,
+          "ties": 63,
+          "wins": 0
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 0.5,
+          "ties": 63,
+          "wins": 1
+        },
+        "shape_vs_K0": {
+          "higher": 1,
+          "lower": 0,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 1.0,
+          "ties": 63
+        }
+      },
+      "verdict": "NONE",
+      "weights": {
+        "Heavy": 1,
+        "Unknown": -1
+      }
+    },
+    {
+      "branch": "NONE_nonsignificant_corner",
+      "cell": "SND_0",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 0,
+          "one_sided_p": 0.5,
+          "ties": 63,
+          "wins": 1
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 0.5,
+          "ties": 63,
+          "wins": 1
+        },
+        "shape_vs_K0": {
+          "higher": 0,
+          "lower": 1,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 0.5,
+          "ties": 63
+        }
+      },
+      "verdict": "NONE",
+      "weights": {
+        "Heavy": 1,
+        "Unknown": -1
+      }
+    },
+    {
+      "branch": "DOUBLES_KILL",
+      "cell": "WEAVE_2",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 0,
+          "one_sided_p": 1.0,
+          "ties": 64,
+          "wins": 0
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 1.0,
+          "ties": 64,
+          "wins": 0
+        },
+        "shape_vs_K0": {
+          "higher": 0,
+          "lower": 0,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 1.0,
+          "ties": 64
+        }
+      },
+      "verdict": "DOUBLES_KILL",
+      "weights": {}
+    },
+    {
+      "branch": "FLOOR_KILL",
+      "cell": "WEAVE_2",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 0,
+          "one_sided_p": 1.0,
+          "ties": 64,
+          "wins": 0
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 1.0,
+          "ties": 64,
+          "wins": 0
+        },
+        "shape_vs_K0": {
+          "higher": 0,
+          "lower": 0,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 1.0,
+          "ties": 64
+        }
+      },
+      "verdict": "FLOOR_KILL",
+      "weights": {}
+    },
+    {
+      "branch": "NULL_REACHES",
+      "cell": "WEAVE_2",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 0,
+          "one_sided_p": 1.0,
+          "ties": 64,
+          "wins": 0
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 1.0,
+          "ties": 64,
+          "wins": 0
+        },
+        "shape_vs_K0": {
+          "higher": 0,
+          "lower": 0,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 1.0,
+          "ties": 64
+        }
+      },
+      "verdict": "NULL_REACHES",
+      "weights": {}
+    },
+    {
+      "branch": "CANDIDATE",
+      "cell": "WEAVE_2",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 0,
+          "one_sided_p": 0.000244140625,
+          "ties": 52,
+          "wins": 12
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 0.000244140625,
+          "ties": 52,
+          "wins": 12
+        },
+        "shape_vs_K0": {
+          "higher": 0,
+          "lower": 12,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 0.000244140625,
+          "ties": 52
+        }
+      },
+      "verdict": "CANDIDATE",
+      "weights": {
+        "Context": 3,
+        "Heavy": -2,
+        "Letter-dependent": -1
+      }
+    },
+    {
+      "branch": "PARTIAL_shape",
+      "cell": "WEAVE_2",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 1,
+          "one_sided_p": 1.0,
+          "ties": 63,
+          "wins": 0
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 0.5,
+          "ties": 63,
+          "wins": 1
+        },
+        "shape_vs_K0": {
+          "higher": 1,
+          "lower": 62,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 6.938893903907228e-18,
+          "ties": 1
+        }
+      },
+      "verdict": "PARTIAL",
+      "weights": {
+        "Context": 1,
+        "Heavy": -1
+      }
+    },
+    {
+      "branch": "PARTIAL_corner",
+      "cell": "WEAVE_2",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 0,
+          "one_sided_p": 0.015625,
+          "ties": 58,
+          "wins": 6
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 0.015625,
+          "ties": 58,
+          "wins": 6
+        },
+        "shape_vs_K0": {
+          "higher": 0,
+          "lower": 6,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 0.015625,
+          "ties": 58
+        }
+      },
+      "verdict": "PARTIAL",
+      "weights": {
+        "Context": 1,
+        "Heavy": -1
+      }
+    },
+    {
+      "branch": "FLOOR_TRADEOFF",
+      "cell": "WEAVE_2",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 1,
+          "one_sided_p": 1.0,
+          "ties": 63,
+          "wins": 0
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 0.5,
+          "ties": 63,
+          "wins": 1
+        },
+        "shape_vs_K0": {
+          "higher": 1,
+          "lower": 62,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 6.938893903907228e-18,
+          "ties": 1
+        }
+      },
+      "verdict": "FLOOR_TRADEOFF",
+      "weights": {}
+    },
+    {
+      "branch": "NONE",
+      "cell": "WEAVE_2",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 1,
+          "one_sided_p": 1.0,
+          "ties": 63,
+          "wins": 0
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 0.5,
+          "ties": 63,
+          "wins": 1
+        },
+        "shape_vs_K0": {
+          "higher": 1,
+          "lower": 0,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 1.0,
+          "ties": 63
+        }
+      },
+      "verdict": "NONE",
+      "weights": {
+        "Heavy": 1,
+        "Unknown": -1
+      }
+    },
+    {
+      "branch": "NONE_nonsignificant_corner",
+      "cell": "WEAVE_2",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 0,
+          "one_sided_p": 0.5,
+          "ties": 63,
+          "wins": 1
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 0.5,
+          "ties": 63,
+          "wins": 1
+        },
+        "shape_vs_K0": {
+          "higher": 0,
+          "lower": 1,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 0.5,
+          "ties": 63
+        }
+      },
+      "verdict": "NONE",
+      "weights": {
+        "Heavy": 1,
+        "Unknown": -1
+      }
+    },
+    {
+      "branch": "DOUBLES_KILL",
+      "cell": "BRIDGE_2",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 0,
+          "one_sided_p": 1.0,
+          "ties": 64,
+          "wins": 0
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 1.0,
+          "ties": 64,
+          "wins": 0
+        },
+        "shape_vs_K0": {
+          "higher": 0,
+          "lower": 0,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 1.0,
+          "ties": 64
+        }
+      },
+      "verdict": "DOUBLES_KILL",
+      "weights": {}
+    },
+    {
+      "branch": "FLOOR_KILL",
+      "cell": "BRIDGE_2",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 0,
+          "one_sided_p": 1.0,
+          "ties": 64,
+          "wins": 0
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 1.0,
+          "ties": 64,
+          "wins": 0
+        },
+        "shape_vs_K0": {
+          "higher": 0,
+          "lower": 0,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 1.0,
+          "ties": 64
+        }
+      },
+      "verdict": "FLOOR_KILL",
+      "weights": {}
+    },
+    {
+      "branch": "NULL_REACHES",
+      "cell": "BRIDGE_2",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 0,
+          "one_sided_p": 1.0,
+          "ties": 64,
+          "wins": 0
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 1.0,
+          "ties": 64,
+          "wins": 0
+        },
+        "shape_vs_K0": {
+          "higher": 0,
+          "lower": 0,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 1.0,
+          "ties": 64
+        }
+      },
+      "verdict": "NULL_REACHES",
+      "weights": {}
+    },
+    {
+      "branch": "CANDIDATE",
+      "cell": "BRIDGE_2",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 0,
+          "one_sided_p": 0.000244140625,
+          "ties": 52,
+          "wins": 12
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 0.000244140625,
+          "ties": 52,
+          "wins": 12
+        },
+        "shape_vs_K0": {
+          "higher": 0,
+          "lower": 12,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 0.000244140625,
+          "ties": 52
+        }
+      },
+      "verdict": "CANDIDATE",
+      "weights": {
+        "Context": 3,
+        "Heavy": -2,
+        "Letter-dependent": -1
+      }
+    },
+    {
+      "branch": "PARTIAL_shape",
+      "cell": "BRIDGE_2",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 1,
+          "one_sided_p": 1.0,
+          "ties": 63,
+          "wins": 0
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 0.5,
+          "ties": 63,
+          "wins": 1
+        },
+        "shape_vs_K0": {
+          "higher": 1,
+          "lower": 62,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 6.938893903907228e-18,
+          "ties": 1
+        }
+      },
+      "verdict": "PARTIAL",
+      "weights": {
+        "Context": 1,
+        "Heavy": -1
+      }
+    },
+    {
+      "branch": "PARTIAL_corner",
+      "cell": "BRIDGE_2",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 0,
+          "one_sided_p": 0.015625,
+          "ties": 58,
+          "wins": 6
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 0.015625,
+          "ties": 58,
+          "wins": 6
+        },
+        "shape_vs_K0": {
+          "higher": 0,
+          "lower": 6,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 0.015625,
+          "ties": 58
+        }
+      },
+      "verdict": "PARTIAL",
+      "weights": {
+        "Context": 1,
+        "Heavy": -1
+      }
+    },
+    {
+      "branch": "FLOOR_TRADEOFF",
+      "cell": "BRIDGE_2",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 1,
+          "one_sided_p": 1.0,
+          "ties": 63,
+          "wins": 0
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 0.5,
+          "ties": 63,
+          "wins": 1
+        },
+        "shape_vs_K0": {
+          "higher": 1,
+          "lower": 62,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 6.938893903907228e-18,
+          "ties": 1
+        }
+      },
+      "verdict": "FLOOR_TRADEOFF",
+      "weights": {}
+    },
+    {
+      "branch": "NONE",
+      "cell": "BRIDGE_2",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 1,
+          "one_sided_p": 1.0,
+          "ties": 63,
+          "wins": 0
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 0.5,
+          "ties": 63,
+          "wins": 1
+        },
+        "shape_vs_K0": {
+          "higher": 1,
+          "lower": 0,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 1.0,
+          "ties": 63
+        }
+      },
+      "verdict": "NONE",
+      "weights": {
+        "Heavy": 1,
+        "Unknown": -1
+      }
+    },
+    {
+      "branch": "NONE_nonsignificant_corner",
+      "cell": "BRIDGE_2",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 0,
+          "one_sided_p": 0.5,
+          "ties": 63,
+          "wins": 1
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 0.5,
+          "ties": 63,
+          "wins": 1
+        },
+        "shape_vs_K0": {
+          "higher": 0,
+          "lower": 1,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 0.5,
+          "ties": 63
+        }
+      },
+      "verdict": "NONE",
+      "weights": {
+        "Heavy": 1,
+        "Unknown": -1
+      }
+    },
+    {
+      "branch": "DOUBLES_KILL",
+      "cell": "LIFT_2",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 0,
+          "one_sided_p": 1.0,
+          "ties": 64,
+          "wins": 0
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 1.0,
+          "ties": 64,
+          "wins": 0
+        },
+        "shape_vs_K0": {
+          "higher": 0,
+          "lower": 0,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 1.0,
+          "ties": 64
+        }
+      },
+      "verdict": "DOUBLES_KILL",
+      "weights": {}
+    },
+    {
+      "branch": "FLOOR_KILL",
+      "cell": "LIFT_2",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 0,
+          "one_sided_p": 1.0,
+          "ties": 64,
+          "wins": 0
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 1.0,
+          "ties": 64,
+          "wins": 0
+        },
+        "shape_vs_K0": {
+          "higher": 0,
+          "lower": 0,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 1.0,
+          "ties": 64
+        }
+      },
+      "verdict": "FLOOR_KILL",
+      "weights": {}
+    },
+    {
+      "branch": "NULL_REACHES",
+      "cell": "LIFT_2",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 0,
+          "one_sided_p": 1.0,
+          "ties": 64,
+          "wins": 0
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 1.0,
+          "ties": 64,
+          "wins": 0
+        },
+        "shape_vs_K0": {
+          "higher": 0,
+          "lower": 0,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 1.0,
+          "ties": 64
+        }
+      },
+      "verdict": "NULL_REACHES",
+      "weights": {}
+    },
+    {
+      "branch": "CANDIDATE",
+      "cell": "LIFT_2",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 0,
+          "one_sided_p": 0.000244140625,
+          "ties": 52,
+          "wins": 12
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 0.000244140625,
+          "ties": 52,
+          "wins": 12
+        },
+        "shape_vs_K0": {
+          "higher": 0,
+          "lower": 12,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 0.000244140625,
+          "ties": 52
+        }
+      },
+      "verdict": "CANDIDATE",
+      "weights": {
+        "Context": 3,
+        "Heavy": -2,
+        "Letter-dependent": -1
+      }
+    },
+    {
+      "branch": "PARTIAL_shape",
+      "cell": "LIFT_2",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 1,
+          "one_sided_p": 1.0,
+          "ties": 63,
+          "wins": 0
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 0.5,
+          "ties": 63,
+          "wins": 1
+        },
+        "shape_vs_K0": {
+          "higher": 1,
+          "lower": 62,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 6.938893903907228e-18,
+          "ties": 1
+        }
+      },
+      "verdict": "PARTIAL",
+      "weights": {
+        "Context": 1,
+        "Heavy": -1
+      }
+    },
+    {
+      "branch": "PARTIAL_corner",
+      "cell": "LIFT_2",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 0,
+          "one_sided_p": 0.015625,
+          "ties": 58,
+          "wins": 6
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 0.015625,
+          "ties": 58,
+          "wins": 6
+        },
+        "shape_vs_K0": {
+          "higher": 0,
+          "lower": 6,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 0.015625,
+          "ties": 58
+        }
+      },
+      "verdict": "PARTIAL",
+      "weights": {
+        "Context": 1,
+        "Heavy": -1
+      }
+    },
+    {
+      "branch": "FLOOR_TRADEOFF",
+      "cell": "LIFT_2",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 1,
+          "one_sided_p": 1.0,
+          "ties": 63,
+          "wins": 0
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 0.5,
+          "ties": 63,
+          "wins": 1
+        },
+        "shape_vs_K0": {
+          "higher": 1,
+          "lower": 62,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 6.938893903907228e-18,
+          "ties": 1
+        }
+      },
+      "verdict": "FLOOR_TRADEOFF",
+      "weights": {}
+    },
+    {
+      "branch": "NONE",
+      "cell": "LIFT_2",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 1,
+          "one_sided_p": 1.0,
+          "ties": 63,
+          "wins": 0
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 0.5,
+          "ties": 63,
+          "wins": 1
+        },
+        "shape_vs_K0": {
+          "higher": 1,
+          "lower": 0,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 1.0,
+          "ties": 63
+        }
+      },
+      "verdict": "NONE",
+      "weights": {
+        "Heavy": 1,
+        "Unknown": -1
+      }
+    },
+    {
+      "branch": "NONE_nonsignificant_corner",
+      "cell": "LIFT_2",
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 0,
+          "one_sided_p": 0.5,
+          "ties": 63,
+          "wins": 1
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 0.5,
+          "ties": 63,
+          "wins": 1
+        },
+        "shape_vs_K0": {
+          "higher": 0,
+          "lower": 1,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 0.5,
+          "ties": 63
+        }
+      },
+      "verdict": "NONE",
+      "weights": {
+        "Heavy": 1,
+        "Unknown": -1
+      }
+    }
+  ],
+  "rows_each": 192,
+  "scope": "Arithmetic full rows exercise validation, aggregate, exact paired tests, classification, weights and delivery table. Physical encoders/detectors/null routes are a separate construction-backed control.",
+  "serialized_fixtures": 36,
+  "status": "PASS"
+}

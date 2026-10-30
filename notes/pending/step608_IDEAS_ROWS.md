@@ -1,3 +1,0 @@
-| 608 | Tier 1 | Prospective paired LF4/K0 corner replication, frozen 256-pair interval-and-test success rule | UNPOWERED: exact complete-rule power .544119 despite test-only .951223 for discordances 5/64 and 1/64; no pilot or main generated. | [Report](../LF4_K0_CORNER_RATE_FORWARD_REPLICATION_20261030.md); [power receipt](../../results/lf4_k0_corner_rate_forward_replication_20261030/POWER.json). |
-
-The required conservative interval makes the complete success rule much less sensitive than the test alone, so the fixed 256-pair study cannot proceed. The archived inputs authenticated, but the physical and renderer prerequisites were not executed after the power stop; no readable text appeared.

@@ -1,8 +1,19 @@
-On October 30, 2026, we proved that a forty-one-site reader can use forty-one swap pairs per letter and forbid adjacent repeated symbols without checking its previous output.
-Twelve proposed mechanisms included six new concrete rules, and four passed their mathematical and small-message checks.
-Two independent encoders agreed on 85,932 test words, with no adjacent repeats or failures of the predicted relabelling after the queues settled.
-The run stopped before its larger experiment because its report failed a serialization check after the single allowed repair, so it produced no measured improvement, readable unknown text or change in family weights.
-We also filed incoming lane reports with their original limits, and the next task is to make the table order reproducible before repeating the frozen controls and power pilot.
+On October 30, 2026, we repaired the table ordering and completed the frozen synthetic Marathon32 experiment with 128 fresh groups per retained mechanism.
+The strongest structural mechanism passed all five structural checks in 109 of 128 groups, but none reached the required combined pattern because repeats were too scarce.
+Switching off the comparison mechanism's guard reduced successful triangle checks from 31 to 23, so the guard was not the main cause of its deficit in this experiment.
+All physical replays and independent recounts passed, and no readable unknown text, cipher solution, or family-weight change appeared.
+We filed incoming lane reports with their original qualifications, and the next task is to separate action strength from reader and delay effects using fresh synthetic groups.
+
+## Step611 Marathon32 rerun — frozen arms and direct guard contrast
+
+|Date / Tier / ID|Hypothesis and test|Result and limits|
+|---|---|---|
+|2026-10-30 / Tier1 / 611-controls|Deterministic arm-list tables survive sorted JSON, and unchanged detectors can measure paired QT guard on/off with doubles.|PASS: 108 serialized main fixtures and 5 guard fixtures; 85,932 structural toy words, zero doubles; 26 doubles accepted in full-size NG control. One formatting repair, zero logic/numerical repairs. [Report](MARATHON32_RERUN_20261030.md).|
+|2026-10-30 / Tier1 / 611-SND_0|Frozen maximal 41-pair action, fixed rail reader and d0 can retain five floors while reaching the repeat corner; fresh paired pilot/main and own block null.|NULL_REACHES: five-floor hits113/116/112/116/115, joints109/128, corner0/128 exact95%[0,2.8408%]; S2=20, E8=.208711, occ1–4/5–8/9–16=.006944/.013889/.017361. Own null corners0/128, joints114/128. No weights or cipher SIGNAL. [Report](MARATHON32_RERUN_20261030.md).|
+|2026-10-30 / Tier1 / 611-BRIDGE_2|Frozen admissible bridge port plus d2 reader/actions, measured without retuning.|NULL_REACHES: joints88/128, corners0/128, S2=21; own null corners0/128. Changes reader/action/delay together, so no guard-only attribution. [Report](MARATHON32_RERUN_20261030.md).|
+|2026-10-30 / Tier1 / 611-LIFT_2|Frozen lifted matching plus d2 reader/actions, measured without retuning.|NULL_REACHES: joints78/128, corners0/128, S2=19.5; own null corners0/128. No family exclusion or recovery credit. [Report](MARATHON32_RERUN_20261030.md).|
+|2026-10-30 / Tier1 / 611-WEAVE_2|Frozen common matching with edge switches in the unchanged 16-group power/selection pilot.|PILOT_ONLY: joints13/16, corners0/16; fourth frozen distance .678743, unselected, not killed. No main estimate or negative family coverage. [Report](MARATHON32_RERUN_20261030.md).|
+|2026-10-30 / Tier1 / 611-guard|Paired identical QT_TC6_3 key/source with guard alone off measures whether guard explains half the K0 triangle-hit deficit.|GUARD_NOT_MAIN_CAUSE: GAP22/128; EFFECT−8/128, paired95%[−14/128,−2/128]. Joints also−8/128. NG3141doubles, mean24.5391/group,128/128groups; report-only, no null/kill/selection/weight. [Report](MARATHON32_RERUN_20261030.md).|
 
 
 ## Step599 Marathon32 — structural no-double strong actions
@@ -15957,3 +15968,122 @@ The independently rebuilt queued readers reproduce the archived groups and show 
 | 598 | Tier 1 | LF4-TC6 versus K0 paired corner precision | FAILED_CONTROL (late historical authentication and missing pre-main table-render rehearsal); exploratory ADVANTAGE_UNRESOLVED: five-floor corners 20/256 vs 14/256, paired p=.1808; five-floor joints 59/256 vs 128/256. | [Report](LF4_K0_CORNER_RATE_PRECISION_20261030.md); [receipts](../results/lf4_k0_corner_rate_precision_20261030/MAIN_TABLES.json). |
 
 The main results are exploratory because two required pre-main checks were not completed in order; LF4 had a modest corner-rate lead, but the paired interval includes zero and the test did not establish an advantage. LF4 also had a significant joint-floor deficit under the repeated-book synthetic prior; no readable text appeared.
+
+
+## Step611 delivery administrative handoffs
+
+These incoming rows were folded only after this run was sealed; their research content did not inform its settings or conclusions.
+
+### Administrative intake: step547_IDEAS_ROWS.md
+
+| Step 547 / Tier 1 | Does B2 gain enough on exact N9 material ties for an affordable rung (c)? | Frozen N9/L13 POS source; exhaustive catalogues, exact A weights and 1/w chance/power. | INCOMPLETE: 24 complete + 1 capped packet; 8 ties, all width 2; B2 7/8 vs 4 chance, p=.03515625; p̂=.875, CP95% [.473490329,.996840276]; mean margin +.562232154 bits vs N7 +.645841173; plug-in n*=17 / 3.831545 h, lower-bound n* not finite. | [Report](LANGUAGE_PRIOR_N9_CALIBRATION_20261030.md); fewer than 30 ties, no rung authorization or owner-gate credit. |
+
+We completed 24 fresh synthetic N9 catalogues and found eight material ties; the frozen language prior selected truth in seven, but the sample is below the required 30 ties. The verdict is INCOMPLETE, no literal readable text appeared, and the next useful task is a faster independently validated exact enumerator before another calibration.
+
+### Administrative intake: step595_IDEAS_ROWS.md
+
+| Tier | Idea | Result | Evidence |
+|---|---|---|---|
+| 1 | Independent forward synthetic replication of repeat-conditioned L24 isomorph coverage | SCOPED INCOMPLETE: primary summary rehearsal preceded production but the separate final placement and language-interval program did not; numerical placement agrees. Factory K0/TC6 conditioned bands 148/316/426 and 102/237/340 per 867 contain the published 254; U3 bands 0/0/48 and 0/0/0 are below it. | [Report](REPEAT_CONDITIONED_COVERAGE_FORWARD_REPLICATION_20261030.md) |
+
+Fresh synthetic packets reproduce the previously reported relative placement, with the published repeat-conditioned value inside both factory ranges and above both independent-window ranges. The proxy association passes its numerical rule, but the finalizer-order limitation and exposed Eye scalar make this descriptive rather than new Eye evidence.
+
+### Administrative intake: step600_IDEAS_ROWS.md
+
+# Step 600 — Tier 1 handoff
+
+Fixed-effort sequential Monte Carlo reproduced the finite and iid deep-tail controls, and the order-3 source passed the reachable-rate checks. The binding independent physical-key control then gave 32/32 extinctions, so the pilot and all family likelihood cells were stopped without evidence weights or readable unknown text.
+
+|ID|Tier|Idea / scope|Result|Weights|Evidence|
+|---|---|---|---|---|---|
+|600|1|Synthetic rare-event likelihood instrument for K0, LF4-TC6, QT_TC6_3; no Eye fit|FAILED_CONTROL: independent K0-key T1 mean 0 from 32/32 extinct 4,096-particle systems versus iid log10 P −32.661; no family P or ratio measured|none|[Report](MASK_RARE_EVENT_LIKELIHOOD_20261030.md); [controls](../results/mask_rare_event_likelihood_20261030/CONTROL_TABLE.json); [verdict](../results/mask_rare_event_likelihood_20261030/VERDICT.json)|
+|600a|1|Persistent-state versus iid rare-tail power qualification|Finite LF4 .001656/.001628 and CG8 .336968/.336920 pass; iid tails down to 1.8e−19 pass; physical control fails mostly in first equal gap 29/32; zero does not bound the physical probability|none|[Theory](../results/mask_rare_event_likelihood_20261030/THEORY.md); [replay](../results/mask_rare_event_likelihood_20261030/REPLAY.json)|
+
+Pilot gates are unassessed; all 24 family/language/cell rows are explicitly unavailable. No “13-run unexplained” line is replaced and no recovery-gate credit is earned.
+
+NEXT: Validate weighted conditional-reader/look-ahead proposals on independent physical-key deep tails before retrying family likelihoods.
+
+### Administrative intake: step603_IDEAS_ROWS.md
+
+| Step / Tier | Test | Result | Scope |
+|---|---|---|---|
+| 603 / 1 | Saved 570, 582 and 586 signed-offset five/six-floor census | OFFSET_EFFECT_PRESENT in queued-reader and DICE24; DICE24 joint rankings reverse against K0 in both languages. | 896 synthetic carriers; shared passage discovery; no Eye fit, family weight or fresh replication. [Report](OFFSET_FLOOR_CROSS_FAMILY_CENSUS_20261030.md) |
+
+Removing the offset floor leaves the 570 joint counts unchanged and causes small changes in the 582 grid. It raises DICE24 joint passes from 13 to 24 of 32 versus K0’s unchanged 16, while the protected DICE24 null rises from 15 to 26.
+
+### Administrative intake: step604_IDEAS_ROWS.md
+
+| Step | Hypothesis / task | Result | Limits |
+|---|---|---|---|
+| 604 / Tier 1 | Calibrate body and pair cuts under identically deleted fresh K0 and LF4 groups. | FAILED_CONTROL: 128 paired EN/FI blocks physically replayed; W1 maximum loss 27 has whole-group maximum upper ranks 83/129 K0 and 47/129 LF4; E1/W1 pair-cut S2 lower ranks 12/129 and 44/129. | Main reporting wrote the published-scalar placements together with synthetic summaries instead of sealing summaries first; no origin, exclusion or recovery claim. [Report](MATCHED_BODY_PAIR_DELETION_20261030.md). |
+
+Identically deleted synthetic references show how body and pair cuts change counts and rates, and a whole-group maximum accounts for choosing the largest body loss after observing it. The reporting sequence failed the requested seal-before-placement control, so the measurements remain descriptive and the task needs a clean repeat.
+
+### Administrative intake: step605_IDEAS_ROWS.md
+
+| Tier | Idea | Outcome | Evidence |
+|---|---|---|---|
+| 1 | Language-balanced book deletion across saved 515/570/582 cohorts | FAILED_CONTROL: 570's 64 per family contains eight pilot trials; excluding all pilots leaves 56, so the required population cannot be assembled. Census was stopped before scoring. | [Step 605 report](BOOK_LEVERAGE_SAVED_COHORTS_20261030.md); [identity receipt](../results/book_leverage_saved_cohorts_20261030/PRECHECK.json) |
+
+The saved cohorts cannot meet both the requested 64-per-family and no-pilot rules for study 570. No leverage, family-ranking or stability conclusion was calculated; a future run needs an explicit choice of population.
+
+
+## Step611 delivery administrative handoffs
+
+These incoming rows were folded only after this run was sealed; their research content did not inform its settings or conclusions.
+
+### Administrative intake: step595_IDEAS_ROWS.md
+
+| Tier | Idea | Result | Evidence |
+|---|---|---|---|
+| 1 | Independent forward synthetic replication of repeat-conditioned L24 isomorph coverage | REPLICATION_AGREES: after complete finalizer rehearsal, fresh factory K0/TC6 conditioned bands 156/301/434 and 0/236/347 per 867 contain published 254; both U3 bands are 0/0/0. Both factory proxy correlations pass; the historical step 583 ordering remains unrepaired. | [Report](REPEAT_CONDITIONED_COVERAGE_FORWARD_REPLICATION_20261030.md) |
+
+Fresh synthetic packets reproduce the previously reported relative placement, with the published repeat-conditioned value inside both factory ranges and above both independent-window ranges. Full controls and finalizer rehearsal preceded the new cohort, but the exposed Eye scalar remains descriptive rather than new Eye evidence.
+
+### Administrative intake: step601_IDEAS_ROWS.md
+
+All six synthetic source arms were feasible; both united arms retained all515 passage links, and all384 main packets passed independent constraints/physical/lag checks. U-S increased five-floor matches from4→14/32 forK0 and2→13/32 forLF4-TC6, but complete five/six-floor corners remained0/32 and1/32; no unknown readable plaintext appeared.
+
+| Date / tier / idea | Hypothesis and expected observation | Test | Result / numerical receipt | Scope |
+|---|---|---|---|---|
+|2026-10-30 / Tier1 / KINP-U-E|Union all kin and fixed-layout passage constraints before assignment; dropping60 links may have hidden floor support.|Excluded16-block pilot then32 fresh paired16EN16FI blocks, K0/LF4-TC6, inheritedL2, independent full packet/source/lag checks.|**UNCLEAR / COMPLETE_TRADEOFF**:515/515 vs455/515 links; five-floor joints K0 4vs2/32, LF4 0vs0/32; six joints4vs0 and0vs0. PairedS2 Δ+1.7500 K0,+.90625 LF4; complete corners0/32 in both. [Report](KIN_PASSAGE_UNITED_SOURCE_20261030.md).|E layout support built in; L2 is Eye-count-fitted; no exclusion/preference/candidate/gate credit.|
+|2026-10-30 / Tier1 / KINP-U-S|Full union under random legal placement may repair graph floors without preserving the return corner.|Same paired blocks/keys; original uniform proposal conditioned only on certified union feasibility; paired truncated assignment uses identical accepted layout.|**UNCLEAR / COMPLETE_TRADEOFF**:515/515 links; main8 rejected proposals all independently certified,32 accepted,0 caps. Five joints14vs4/32 K0 and13vs2/32 LF4; six13vs3 and12vs2. PairedS2 Δ+2.71875 and+3.65625; complete corners0vs0 and1vs1/32. Median largest component433/1027 positions.|Paired S control is feasibility-conditioned, not unconditional581 S; composite passages; zero/negative gains retained.|
+|2026-10-30 / Tier1 / united-source pipeline controls|A complete retained-link and independent reduction pipeline can distinguish impossible constraints from sampler/closure caps.|37 controls;4 archived E/S-family packets exact,24 full physical packets,16-block excluded power pilot,8-block96-packet main regeneration, all tables canonical rebuild.|**PASS with qualifications**: all4 planted+10 S2 power tests10000/10000 detections, Wilson lower.999616. Four harness fixes logged; aborted stale-receipt pilot disclosed; all576 pilot/main packets re-audited after component-only correction with non-component rows unchanged.|No raw Eye/projection/historical detector/private input; own artifacts only. Final audit seals and compact certificates retained.|
+
+### Administrative intake: step607_IDEAS_ROWS.md
+
+| Step | Tier | Result | Evidence |
+|---|---|---|---|
+| 607 immediate-commit nested tape | 1 | UNPOWERED: excluded 16-block pilot planned-effect power .9926, simulated null size .0504 exceeded the frozen .05 ceiling; no main or directional verdict. | [Report](IMMEDIATE_COMMIT_TAPE_STRENGTH_20261030.md) |
+
+A stronger immediate tape had fewer late repeats in the small synthetic pilot, but that pilot cannot establish the main result. The planned simulation gate narrowly failed its preset false-positive limit, so the study stopped before generating the main cases.
+
+### Administrative intake: step608_IDEAS_ROWS.md
+
+| 608 | Tier 1 | Prospective paired LF4/K0 corner replication, frozen 256-pair interval-and-test success rule | UNPOWERED: exact complete-rule power .544119 despite test-only .951223 for discordances 5/64 and 1/64; no pilot or main generated. | [Report](LF4_K0_CORNER_RATE_FORWARD_REPLICATION_20261030.md); [power receipt](../results/lf4_k0_corner_rate_forward_replication_20261030/POWER.json). |
+
+The required conservative interval makes the complete success rule much less sensitive than the test alone, so the fixed 256-pair study cannot proceed. The archived inputs authenticated, but the physical and renderer prerequisites were not executed after the power stop; no readable text appeared.
+
+### Administrative intake: step609_IDEAS_ROWS.md
+
+| Tier | Idea / check | Result | Scope |
+|---|---|---|---|
+| 1 | Independently reconstruct six-state register rejoin census using literal S3 permutations and physical pair traversal. | CENSUS_REPLICATES: 34,590 visited / 570 legal; all C/D depth-six counts, 35 event witnesses and 17,100 ordered observability pairs agree. | Synthetic only; no Eye fit, readable text, recovery credit or family exclusion. |
+
+An independent implementation reproduced the published distinction between equal output and equal state, including strict state rejoins at every tested update 2–6. All legal tables passed literal depth-four checks, and an empty-storage physical-table rebuild reproduced every depth-six count.
+
+### Administrative intake: step610_IDEAS_ROWS.md
+
+| Tier | Hypothesis / task | Result | Evidence |
+|---|---|---|---|
+| 1 | Independently reconstruct the finite-cap completion bounds and short-body N83 placement aggregation. | FAILED_CONTROL: the pre-census harness twice had incorrect hand-computed known-site legal counts. No pilot, census or producer comparison completed; no bound discrepancy is established. | [Report](COMPLETION_BOUND_INDEPENDENT_REPLICATION_20261030.md) |
+
+Two hand-written boundary examples counted legal completions incorrectly, and the single permitted correction still contained a wrong expected count. The required stop rule left the finite and N83 replication unrun; no readable text was sought or found.
+
+### Administrative intake: step615_IDEAS_ROWS.md
+
+| Tier | Task | Result | Receipt |
+|---|---|---|---|
+| 1 | 615 fine inheritance doses, K0 and LF4-TC6 | FAILED_CONTROL: prospective gate-writer, independently regenerated mask and independent reducer requirements unmet; pilot interrupted, main not run. | [Report](FINE_INHERITANCE_DOSE_CURVE_20261030.md) |
+
+The saved physical endpoint fixture and arithmetic power calculations passed, but they did not cover all required independent and pre-pilot checks. No dose curve was estimated and no Eye data were accessed.
