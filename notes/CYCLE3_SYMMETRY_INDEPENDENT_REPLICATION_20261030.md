@@ -1,0 +1,43 @@
+# Independent cycle3 unobserved-face symmetry replication — 30 October 2026
+
+No readable text appeared: all inputs were supplied synthetic tokens. Independently written physical and SAT models reproduce every complete projected key fibre on both finite frames, including an active three-unseen-face case. All 16 fresh N20 arms returned physically valid SAT witnesses; their symmetry was inactive, so the larger cases supply no speed evidence.
+
+## Scope and proof
+
+The model is N cards, named supplied inputs and readers `r[a]=2a`, fixed `S(p)=p+1`, emission before `D_next[p]=D[(T_a(p)+1) mod N]`, and one complete identity or oriented three-cycle action per input. Every `(T_a(r[b])+1) mod N != r[a]` is required. Reset uses the same permutation deck in each body. No guard/read variants, planted coordinates in free clauses, Eye input, language prior, recovery gate, N83 extension or family inference was used.
+
+The independent encoder selects a full legal action, encodes its positional pull map, initial permutation and observed-face trajectories, and blocks complete deck/action projections rather than auxiliary SAT assignments. A physical gather engine and an inverse-location replay independently check every step. For absent labels U, relabel only faces in U; actions, sites, readers, input names and observed faces stay fixed. Relabelling commutes with every pull, so emissions are unchanged. The action is free on permutation decks; each orbit contains `|U|!` complete physical keys, and assigning sorted U to their occupied initial sites in increasing order gives exactly one representative. The proof explicitly re-extends sequential-counter auxiliaries for the new one-hot assignments; it does not assume they are literal automorphisms. Site/action relabelling is not authorized by this symmetry: the fixed shift and reader sites need not be preserved. [Proof and frozen protocol](../results/cycle3_symmetry_independent_replication_20261030/PROOF_AND_PROTOCOL.md).
+
+The source hash was recorded at 04:12:06 UTC and its seal file created at 04:12:19 UTC, before reading reference code, after exposure to the published 452 note, design, protocol and barrier including their conclusions and counts. This is independent implementation, not a blind replication. The copied 452 baseline, harness and physical auditor match the published SHA-256 pins; they were used only after the independent seal for reference comparison. Sibling 469 was not an input. [Encoder seal](../results/cycle3_symmetry_independent_replication_20261030/ENCODER_SEAL.json), [reference comparison](../results/cycle3_symmetry_independent_replication_20261030/REFERENCE_FINITE.json).
+
+## Complete finite fibres
+
+| Frame and supplied words | Packets | Nonempty / empty | Complete physical and baseline keys | Canonical / symmetry keys |
+| --- | ---: | ---: | ---: | ---: |
+| N4/A2, `[[0,1],[1,0]]` | 256 | 108 / 148 | 600 | 552 |
+| N5/A2, `[[0],[1]]` | 25 | 20 / 5 | 27,000 | 4,500 |
+
+For every packet, physical enumeration equals the independent baseline projected SAT keys; canonicalizing those keys equals the independent symmetry projection. Both copied reference encodings reproduce those complete sets packet by packet. Every full relabelled trajectory was checked for every group element and key, including complete actions never queried in the short frames. Every empty fibre is certified by exhaustive physical enumeration. The N5 frame has three unseen faces on each nonempty packet, so each such fibre has 1,350 physical keys and 225 representatives; division by `3!` is essential. This deliberately short frame is not the standard N20 generator. The published 452 N4 totals agree; its other finite frame was N3/A1, so there is no published N5 count for direct comparison. [Finite seal](../results/cycle3_symmetry_independent_replication_20261030/FINITE_SEAL.json).
+
+The initial pre-freeze metadata accidentally counted empty `defaultdict` entries as nonempty; the serialized fibres and projected-key totals were unaffected. The summary was corrected by counting the serialized nonempty fibres before the finite comparison seal. Pre-freeze tests covered missing and duplicate packets/keys, illegal actions, bad ordering, noncommuting actions, reset/emission/inverse-orientation faults, site relabelling, a rehashed malformed key set, false counts/prose, empty physical rebuild and actual process cancellation. The full set of individually rehashed packet/key/action/order/count/report mutations was checked in a separate post-freeze follow-up, not before the freeze as originally requested; all eight were rejected. [Controls](../results/cycle3_symmetry_independent_replication_20261030/CONTROLS.json), [follow-up](../results/cycle3_symmetry_independent_replication_20261030/TAMPER.json).
+
+## Pilot and four fresh cases
+
+The initial excluded pilot stopped after a missing output-directory error on its first arm. Those outputs are preserved; the controller was repaired and all four arms passed a fresh-directory development preflight. The independent scientific source did not change. A re-frozen excluded pilot used fresh seeds 473010003–005, with free N8/A3, supplied-key N20/A6 and free N20/A6. All 12 arms returned valid SAT witnesses. The independent free N20 arms took 68.878 and 68.559 seconds; the corresponding reference arms took 50.524 and 51.650 seconds. The frozen forecast, including twice the measured four-case route, capped-attempt and reconstruction reserves and the 1,200-second delivery reserve, was 5,377 seconds against the 10,800-second awake limit. [Pilot](../results/cycle3_symmetry_independent_replication_20261030/PILOT.json).
+
+All four standard N20/A6 seeds were fixed and their free packets sealed before searching, with separated evaluator answers. The deterministic seeds and generator regenerate the planted answers exactly, but the pre-search input seal recorded packet hashes only, not separate hashes of the answer files; this limits the answer-commitment evidence. Outputs were sealed before independent grading. Arm order alternated and every cap covered the full route. Every SAT witness passed physical replay and all 16 matched the planted complete key; the latter is not a uniqueness claim. UNKNOWN and SAT would not establish equal status, but no main arm timed out.
+
+| Seed | Unseen labels | Independent base / symmetry | Reference base / symmetry |
+| --- | --- | --- | --- |
+| 473100000 | none | SAT 85.986s / SAT 91.167s | SAT 80.093s / SAT 81.539s |
+| 473100001 | none | SAT 64.486s / SAT 61.320s | SAT 29.110s / SAT 32.826s |
+| 473100002 | 15 | SAT 22.634s / SAT 22.650s | SAT 17.559s / SAT 18.342s |
+| 473100003 | none | SAT 47.731s / SAT 55.506s | SAT 28.969s / SAT 28.321s |
+
+Three cases observed all 20 labels; seed 473100002 observed 19 and left label 15 unseen. Thus `|U|` was at most one, every symmetry clause count was zero, and no active-case speed or count conclusion follows for N20. Independent CNF clause counts for the four cases were 1,625,280 / 1,625,280 / 1,559,472 / 1,625,280 per arm; reference counts were 1,135,376 / 1,134,005 / 1,095,160 / 1,236,830 per arm. The independent and reference encodings differ, so these counts are not a performance comparison. [Sealed status and audit](../results/cycle3_symmetry_independent_replication_20261030/MAIN.json).
+
+## Reconstruction and boundaries
+
+From empty owned storage, reconstruction regenerated both complete finite physical fibres, rebuilt all four finite CNFs per packet, regenerated the pilot and main packets and planted keys, rebuilt the pilot and main CNFs, and replayed all complete saved witnesses. All 28 serialized pilot/main CNF byte streams matched their saved hashes, and the status/key-grade table was reconstructed from sealed outputs without repeating searches. [Rebuild](../results/cycle3_symmetry_independent_replication_20261030/REBUILD.json), [byte audit](../results/cycle3_symmetry_independent_replication_20261030/FINAL_AUDIT.json). Ignored bulk inputs, answers, CNFs and outputs are enumerated by size and SHA-256 in the [manifest](../results/cycle3_symmetry_independent_replication_20261030/GENERATED_MANIFEST.json).
+
+Started 04:11:45 UTC at monotonic 1009270.950455208; reconstruction and byte audit completed by 04:36:17 UTC, about 24.5 minutes measured awake, within the three-hour cap. One solver worker ran at a time with numerical pools set to one. No private fixture, historical answer, Eye input/hash/fit, game, login, download, external contact/post, other-process intervention or system/power setting was used. This is supplied-token model correctness, not ciphertext-only capability, original-key uniqueness, a recovery-gate run or recovered unknown text.
