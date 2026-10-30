@@ -1,0 +1,31 @@
+{
+  "status": "ENGINEERING_LOOKUP_FIXED",
+  "utc": "2026-10-30T00:31:53.445490+00:00",
+  "before_repeat_replay": true,
+  "initial_error": "replay.py compared the rehearsal numerical aggregate against REHEARSAL.json, which intentionally contains the engineering-control summary after the prepilot rehearsal. The correct aggregate is retained in sealed scores and the prepilot table.",
+  "observed_mismatches": "No packet, score, physical replay or table mismatch; failure was receipt schema/type.",
+  "repair": "Separate replay_delivery.py skips the mistaken compact-receipt comparison for rehearsal only, compares its closed score stream and exact prepilot table, and preserves every scientific validator and all other receipt comparisons.",
+  "no_scientific_or_gate_change": true,
+  "original_frozen_checker": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon23_late_returns_no_reader_20261030/replay.py",
+    "bytes": 1775,
+    "sha256": "0ff66d6f868491dcc8aea50cff7589740339e99a8c95ed71fa82cae8607442db"
+  },
+  "corrected_checker": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon23_late_returns_no_reader_20261030/replay_delivery.py",
+    "bytes": 2024,
+    "sha256": "3b5674b49cf1e1bd318f606759f294d85d65e303fb27231c5f129dd7b65a1a76"
+  },
+  "rehearsal_packet_identity": {
+    "original": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon23_late_returns_no_reader_20261030/generated/rehearsal_packets.jsonl",
+      "bytes": 588888,
+      "sha256": "55b65dd5e6bed4484b04867fff5702b7a60acc8f88871aec8ccd9c575aede9e1"
+    },
+    "regenerated": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon23_late_returns_no_reader_20261030/generated/replay/rehearsal_packets.jsonl",
+      "bytes": 588888,
+      "sha256": "55b65dd5e6bed4484b04867fff5702b7a60acc8f88871aec8ccd9c575aede9e1"
+    }
+  }
+}

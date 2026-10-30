@@ -1,0 +1,116 @@
+{
+  "step": 386,
+  "namespace": 386000000,
+  "synthetic_only": true,
+  "catalogue": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon23_late_returns_no_reader_20261030/CATALOG.json",
+    "bytes": 17549,
+    "sha256": "df73e573b10b11639fd15ca0d3851fe7e4541775a7126006db5ac2ab5892e892"
+  },
+  "arms": [
+    "AS8",
+    "LC8",
+    "EQ8",
+    "CW8"
+  ],
+  "baselines": [
+    "K0",
+    "LF4"
+  ],
+  "selected_before_draw": true,
+  "source": "Unchanged370 factory:271 A+BE3, EDIT_NAMESPACE271000000, nine pinned public books through main-checkout data root",
+  "no_exclusion_or_history_reader": true,
+  "action_completion": "after current decoded input, swap read[a] origin with smallest origin outside U(R) only if necessary; reader unchanged; no ciphertext face or previous output consulted",
+  "pilot": {
+    "trials": [
+      386100000,
+      386100003,
+      386100001,
+      386100004,
+      386100002,
+      386100005,
+      386100009,
+      386100006
+    ],
+    "n": 8,
+    "EN": 4,
+    "FI": 4,
+    "power": "same8 groups: LF4 lower E8 than K0 in >=7/8 and artificial+20 S2 detected by serialized production finalizer at exact sign p<=.05",
+    "advance": "E8 median<=.30 and triangle hits>=3/8; at most3, catalogue order; no tuning"
+  },
+  "main": {
+    "trials": [
+      386200000,
+      386200002,
+      386200001,
+      386200003,
+      386200008,
+      386200004,
+      386200009,
+      386200005,
+      386200010,
+      386200006,
+      386200017,
+      386200007,
+      386200018,
+      386200011,
+      386200019,
+      386200012,
+      386200026,
+      386200013,
+      386200027,
+      386200014,
+      386200028,
+      386200015,
+      386200035,
+      386200016,
+      386200036,
+      386200020,
+      386200037,
+      386200021,
+      386200044,
+      386200022,
+      386200045,
+      386200023
+    ],
+    "n": 32,
+    "EN": 16,
+    "FI": 16,
+    "bootstrap": 2000,
+    "bootstrap_seed": 386300000,
+    "pass_rule": {
+      "E8_max": 0.227,
+      "S2_band": [
+        55,
+        80
+      ],
+      "joint_min": 12,
+      "triangle_min": 12,
+      "doubles": 0
+    },
+    "partial_rule": "E8 and joint pass but S2 misses, OR E8 and S2 pass and joint8..11; otherwise NONE",
+    "signal": "Any arm passes every condition"
+  },
+  "null": "One own isomorph-preserving block null per original;370 algorithm with fresh386 RNG,2048 feasible proposals, histograms/openings/forks and no doubles, no mixing/uniformity certificate",
+  "rehearsal": {
+    "trials": [
+      386090001,
+      386090000
+    ],
+    "full_export_table_report": true,
+    "branches": [
+      "SIGNAL",
+      "PARTIAL_S2",
+      "PARTIAL_JOINT",
+      "NONE",
+      "POWER_STOP",
+      "IDEAS_ONLY",
+      "TIME_LIMIT"
+    ]
+  },
+  "cap": 14400,
+  "stage1_max": 3600,
+  "workers": 1,
+  "threads": 1,
+  "recovery_gate": "unchanged98%+proven equivalence, untested"
+}
