@@ -1,0 +1,20 @@
+{
+  "actual_wrong_code": "def paired(a,b):\n    assert len(a)==len(b)\n    w=sum(bool(x) and not bool(y) for x,y in zip(a,b));l=sum(bool(y) and not bool(x) for x,y in zip(a,b));n=w+l\n    return dict(wins=w,losses=l,ties=len(a)-n,n=len(a),p=float(binom.sf(w,n,.5)) if n else 1.)\n",
+  "consumer": "paired",
+  "expected_rejection": "mutant omits equality in exact tail",
+  "item": "exact paired p",
+  "mutant": {
+    "losses": 0,
+    "n": 3,
+    "p": 0.0,
+    "ties": 0,
+    "wins": 3
+  },
+  "production": {
+    "losses": 0,
+    "n": 3,
+    "p": 0.125,
+    "ties": 0,
+    "wins": 3
+  }
+}

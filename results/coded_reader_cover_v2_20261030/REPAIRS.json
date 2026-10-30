@@ -1,0 +1,11 @@
+[
+  {
+    "type": "logic",
+    "number": 1,
+    "utc": "2026-10-30T13:45:35.855889+00:00",
+    "stage": "stage1_original_instrumentation",
+    "fault": "The inserted accepted counter matched the suffix of reader_maps_before_free_valid rather than the original valid increment. Rejection reasons and candidate generation unaffected; accepted diagnostic was wrong.",
+    "fix": "Assign accepted from original valid after the loop. Rerun the complete original audit; preserve discarded output in generated.",
+    "budget": "One wrong-value repair consumed; any second wrong-value fault is FAILED_CONTROL."
+  }
+]

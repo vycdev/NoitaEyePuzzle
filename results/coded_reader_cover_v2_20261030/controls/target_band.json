@@ -1,0 +1,8 @@
+{
+  "actual_wrong_code": "def target_band(bands):return any(bands[f]['q025']<=v<=bands[f]['q975'] for f,v in TARGET.items())\n",
+  "consumer": "target_band",
+  "expected_rejection": "mutant checks any component",
+  "item": "T band",
+  "mutant": true,
+  "production": false
+}

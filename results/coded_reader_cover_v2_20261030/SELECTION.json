@@ -1,0 +1,113 @@
+{
+  "chosen": [
+    "C1_A5_m8",
+    "TW_A5_m8_L2"
+  ],
+  "instrument": {
+    "K0_corners": 9,
+    "R_6_3_corners": 49,
+    "passes": true
+  },
+  "kills": {
+    "C1_A5_m8": {
+      "J5": 131,
+      "K0_J5": 127,
+      "floor_test": {
+        "losses": 52,
+        "n": 256,
+        "p": 0.6913502932053737,
+        "ties": 156,
+        "wins": 48
+      },
+      "kill": null,
+      "median_S2": 46.0,
+      "median_paired_J": 23.0
+    },
+    "CL_A5_m12": {
+      "J5": 143,
+      "K0_J5": 127,
+      "floor_test": {
+        "losses": 59,
+        "n": 256,
+        "p": 0.9540811608654588,
+        "ties": 154,
+        "wins": 43
+      },
+      "kill": "BAND_KILL",
+      "median_S2": 33.0,
+      "median_paired_J": 23.0
+    },
+    "CL_A5_m8": {
+      "J5": 146,
+      "K0_J5": 127,
+      "floor_test": {
+        "losses": 60,
+        "n": 256,
+        "p": 0.9769779665353286,
+        "ties": 155,
+        "wins": 41
+      },
+      "kill": "BAND_KILL",
+      "median_S2": 42.0,
+      "median_paired_J": 24.0
+    },
+    "TW_A5_m8_L2": {
+      "J5": 129,
+      "K0_J5": 127,
+      "floor_test": {
+        "losses": 53,
+        "n": 256,
+        "p": 0.6156040949306638,
+        "ties": 152,
+        "wins": 51
+      },
+      "kill": null,
+      "median_S2": 70.0,
+      "median_paired_J": 26.0
+    }
+  },
+  "mechanism": {
+    "C1_A5_m8": {
+      "eligible": true,
+      "passes": true,
+      "test": {
+        "losses": 16,
+        "p": 1.7480216790545192e-52,
+        "ties": 1,
+        "wins": 239
+      }
+    },
+    "CL_A5_m12": {
+      "eligible": false,
+      "passes": true,
+      "test": {
+        "losses": 6,
+        "p": 2.4291578916925965e-65,
+        "ties": 3,
+        "wins": 247
+      }
+    },
+    "CL_A5_m8": {
+      "eligible": false,
+      "passes": true,
+      "test": {
+        "losses": 8,
+        "p": 7.082217889049303e-63,
+        "ties": 1,
+        "wins": 247
+      }
+    },
+    "TW_A5_m8_L2": {
+      "eligible": true,
+      "passes": true,
+      "test": {
+        "losses": 74,
+        "p": 9.269662766164545e-11,
+        "ties": 8,
+        "wins": 174
+      }
+    }
+  },
+  "selection": "Kills first; paired early decrease p<.01; descending corners, then J5, then frozen menu order; at most2.",
+  "status": "SELECTED"
+}

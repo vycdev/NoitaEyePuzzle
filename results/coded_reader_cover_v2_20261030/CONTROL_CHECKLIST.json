@@ -1,0 +1,184 @@
+{
+  "complete_before_pilot": "2026-10-30T13:59:04.192860+00:00",
+  "created_before_execution": "2026-10-30T13:50:40.454224+00:00",
+  "extra_adapters": {
+    "bytes": 26101,
+    "path": "results/coded_reader_cover_v2_20261030/PHYSICAL_EXTRA_VALIDATION.json",
+    "sha256": "3155c08a344afe9b1af56f95fa49828d06bd818b3451b0006418aed4c0c93356"
+  },
+  "faulty_consumers_completed_utc": "2026-10-30T13:52:28.509307+00:00",
+  "items": {
+    "13-run census": {
+      "expected_rejection": "mutant includes common opening",
+      "receipt": {
+        "bytes": 775,
+        "path": "results/coded_reader_cover_v2_20261030/controls/run_events.json",
+        "sha256": "6b93dacfeaccaa19fbf910e442d4fef125ca8e5d760941ee47da3b40d508ff0b"
+      },
+      "status": "DONE"
+    },
+    "BAND_KILL": {
+      "expected_rejection": "mutant excludes endpoint45",
+      "receipt": {
+        "bytes": 234,
+        "path": "results/coded_reader_cover_v2_20261030/controls/band_kill.json",
+        "sha256": "4a29e3e35d842a1ffd869f0720654c01990acf5b0ef8fdd0b28dd38b1cf97337"
+      },
+      "status": "DONE"
+    },
+    "E conjunction reducer": {
+      "expected_rejection": "mutant uses any R/J/M component",
+      "receipt": {
+        "bytes": 270,
+        "path": "results/coded_reader_cover_v2_20261030/controls/event.json",
+        "sha256": "4bcc8806c829f3b280c72c8b4fb13b276ad859d757f584f30c496f2a0665a750"
+      },
+      "status": "DONE"
+    },
+    "E with E8 <= .227": {
+      "expected_rejection": "mutant drops E requirement",
+      "receipt": {
+        "bytes": 250,
+        "path": "results/coded_reader_cover_v2_20261030/controls/event_e8.json",
+        "sha256": "22333eca0941b0f2937ee7e5a2356874f5563d95d03fc3dc48808e669a6aa073"
+      },
+      "status": "DONE"
+    },
+    "FLOOR_KILL": {
+      "expected_rejection": "mutant kills exactly half",
+      "receipt": {
+        "bytes": 227,
+        "path": "results/coded_reader_cover_v2_20261030/controls/floor_kill.json",
+        "sha256": "7bd964b991e550b7b1cafef492ef1be52abb401a9e7e81527c1c6dfebac1e280"
+      },
+      "status": "DONE"
+    },
+    "J5": {
+      "expected_rejection": "mutant uses any floor",
+      "receipt": {
+        "bytes": 196,
+        "path": "results/coded_reader_cover_v2_20261030/controls/j5.json",
+        "sha256": "3fe1264160f3c68736cececbae15123c1cbd1bf96edfdcba27693a270c54c414"
+      },
+      "status": "DONE"
+    },
+    "MAP_KILL": {
+      "expected_rejection": "mutant kills exact -10 tie",
+      "receipt": {
+        "bytes": 225,
+        "path": "results/coded_reader_cover_v2_20261030/controls/map_kill.json",
+        "sha256": "14dedcb36712ec6f025c16d1bb166c02fe2d4931dfcbecff76a83dbe7c2fbceb"
+      },
+      "status": "DONE"
+    },
+    "R/J/M": {
+      "expected_rejection": "mutant substitutes R for M",
+      "receipt": {
+        "bytes": 188,
+        "path": "results/coded_reader_cover_v2_20261030/controls/rjm.json",
+        "sha256": "45c06faf0e7a15b26e25bb178d6aa4fbd1cba648974ed909d456991f9b457c56"
+      },
+      "status": "DONE"
+    },
+    "S2 reducer": {
+      "expected_rejection": "mutant includes lag33",
+      "receipt": {
+        "bytes": 193,
+        "path": "results/coded_reader_cover_v2_20261030/controls/s2.json",
+        "sha256": "bb1026569514829d2f7eeddd828b8bdd275c429bf7a0c10fb3c4d7bafb287bbf"
+      },
+      "status": "DONE"
+    },
+    "T band": {
+      "expected_rejection": "mutant checks any component",
+      "receipt": {
+        "bytes": 275,
+        "path": "results/coded_reader_cover_v2_20261030/controls/target_band.json",
+        "sha256": "146fd41051afc27aa892b56e3d74c149dd9f53b5aa9f23953c503cd8c6c969be"
+      },
+      "status": "DONE"
+    },
+    "combined corner reducer": {
+      "expected_rejection": "mutant uses OR for component conjunction",
+      "receipt": {
+        "bytes": 318,
+        "path": "results/coded_reader_cover_v2_20261030/controls/corner.json",
+        "sha256": "c1c8576c2d24c4f984da91343b47ac0e55fb45a9bbcc7f05fc54906825ddf044"
+      },
+      "status": "DONE"
+    },
+    "early-occupancy check": {
+      "expected_rejection": "mutant rejects inclusive endpoint",
+      "receipt": {
+        "bytes": 239,
+        "path": "results/coded_reader_cover_v2_20261030/controls/early_check.json",
+        "sha256": "fa06035aaefce6252f792f15db57f0343afa5a03a12b4b5c988b020a3eb9b7e0"
+      },
+      "status": "DONE"
+    },
+    "exact paired p": {
+      "expected_rejection": "mutant omits equality in exact tail",
+      "receipt": {
+        "bytes": 587,
+        "path": "results/coded_reader_cover_v2_20261030/controls/paired.json",
+        "sha256": "9f41954c985f8b8cdcf510bf2d404ad7bca79811a77f1ba70392358f0fdc5880"
+      },
+      "status": "DONE"
+    },
+    "mask count": {
+      "expected_rejection": "mutant shortens one unequal run",
+      "receipt": {
+        "bytes": 254,
+        "path": "results/coded_reader_cover_v2_20261030/controls/mask_count.json",
+        "sha256": "41f1bf2013b33fc4d540b32b028719513750204bd7ef6703757975005c33c6e3"
+      },
+      "status": "DONE"
+    },
+    "median rise": {
+      "expected_rejection": "mutant permits equality",
+      "receipt": {
+        "bytes": 262,
+        "path": "results/coded_reader_cover_v2_20261030/controls/median_rise.json",
+        "sha256": "7cbd2b197ad4709babb236e8c06b4eff1acc215bb9a627a852a9b1db95bfffa1"
+      },
+      "status": "DONE"
+    },
+    "no-double kill": {
+      "expected_rejection": "mutant ignores one double",
+      "receipt": {
+        "bytes": 247,
+        "path": "results/coded_reader_cover_v2_20261030/controls/no_double_kill.json",
+        "sha256": "dc293c69491bc2de819095699090e04bf4e3ff2815f4dfba9f0fe9f0e21844de"
+      },
+      "status": "DONE"
+    },
+    "occupancy bins": {
+      "expected_rejection": "mutant shifts bin endpoint",
+      "receipt": {
+        "bytes": 348,
+        "path": "results/coded_reader_cover_v2_20261030/controls/occupancy.json",
+        "sha256": "a954602199ad15759c23b653343ac81a8b2fec09856ddb412e7e6528ea4f0e13"
+      },
+      "status": "DONE"
+    },
+    "own-null comparison": {
+      "expected_rejection": "mutant requires two null corners",
+      "receipt": {
+        "bytes": 255,
+        "path": "results/coded_reader_cover_v2_20261030/controls/null_reaches.json",
+        "sha256": "cdaf8e5b559fa3f3cbcbe202d20832614b3945956f54c12cbc0007dee4d126aa"
+      },
+      "status": "DONE"
+    }
+  },
+  "physical_adapters": {
+    "bytes": 43569,
+    "path": "results/coded_reader_cover_v2_20261030/PHYSICAL_VALIDATION.json",
+    "sha256": "c56588c663982e3cefcb6042fa99a2d87335984a1da9982bbbc252d6fda4a0b2"
+  },
+  "real_finalizer_and_renderers": {
+    "bytes": 5684,
+    "path": "results/coded_reader_cover_v2_20261030/FINALIZER_REHEARSAL.json",
+    "sha256": "4ba2f58db9274c287b9e2c0f7d1686c90b418e20abb6e6cf9cf071759ca63b58"
+  }
+}

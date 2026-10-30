@@ -1,0 +1,31 @@
+{
+  "action": "Stop cohort work. Preserve the unscored partial main; report validated pilot only. Complete mechanical preservation checks, ledger, artifact checks, commit and push.",
+  "binding_input": {
+    "arm": "TW_A5_m8_L2",
+    "trial": 726200115
+  },
+  "certificate": {
+    "bytes": 1093,
+    "path": "results/coded_reader_cover_v2_20261030/NULL_INFEASIBILITY_CERTIFICATE.json",
+    "sha256": "f3a679d7107d7a3f812d8466f8439f90e62c70691620906e7ff8bb2fb9c481bf"
+  },
+  "fault": "Frozen protected-null permutation feasibility accepts a permutation whose residual no-double completion is impossible.",
+  "no_value_repairs_after_pilot_used": 0,
+  "partial_main": {
+    "completed_paired_blocks": 153,
+    "manifest": {
+      "bytes": 28824981,
+      "path": "results/coded_reader_cover_v2_20261030/generated/main_packets.jsonl",
+      "sha256": "2775ee71887489473d558794011ead40a42048a4a4f09b060692d4135e2c0c88"
+    },
+    "nulls": 615,
+    "originals": 616,
+    "packets": 1231,
+    "partial_block": 154,
+    "score_rows": 0
+  },
+  "repair_assessment": "No-value repair cannot complete this fixed state. Raising the cap cannot help. Altering/rejecting/rolling back the label permutation, substituting identity or resampling changes the frozen null law; dropping the block changes the frozen inputs/allocation. Those are not permitted values-unchanged crash repairs. No such change was made.",
+  "stage": "fresh_main_generation_before_any_main_score",
+  "status": "FAILED_CONTROL",
+  "wrong_value_repairs_used": 1
+}

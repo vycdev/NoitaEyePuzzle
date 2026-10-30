@@ -1,0 +1,97 @@
+{
+  "E": "corner and R>=363,J>=111,M>=252",
+  "arms": {
+    "arms": [
+      "C1_A5_m8",
+      "CL_A5_m8",
+      "CL_A5_m12",
+      "TW_A5_m8_L2"
+    ],
+    "coverage_scope": "COVERL reports largest attained in32 valid constructive candidates, not a proven global maximum at distance m.",
+    "dropped": [],
+    "proof_kills": "Strict TOWER onset>=3 is GAP_KILL: gap2 has5 Eye pairs. Onset2 remains, but suppresses only lag1.",
+    "selection_rule_before_natural_groups": "Use A5 to pair exactly with exposed705 P5_BASE code and source, include each surviving shape, use m8 for its direct comparison to705, and allocate the fourth slot to higher-dose m12 COVERL. A3/4/6 and m4 are catalogue-only, not screened or negatively covered. A2 barred by arity3; no fixed widths.",
+    "source": "705 code-aware P5 source verbatim, duration divisor unchanged after realized-coverage ratio.9497278391490833; fresh child-digit assignment at each717 trial. All arms and P5_BASE share exactly the same digit source per trial.",
+    "spec": {
+      "C1_A5_m8": {
+        "A": 5,
+        "m": 8,
+        "shape": "COVER1"
+      },
+      "CL_A5_m12": {
+        "A": 5,
+        "m": 12,
+        "shape": "COVERL"
+      },
+      "CL_A5_m8": {
+        "A": 5,
+        "m": 8,
+        "shape": "COVERL"
+      },
+      "TW_A5_m8_L2": {
+        "A": 5,
+        "m": 8,
+        "onset": 2,
+        "shape": "TOWER"
+      }
+    }
+  },
+  "constructor_correction": {
+    "bytes": 1879,
+    "path": "results/coded_reader_cover_v2_20261030/CONSTRUCTOR_CORRECTION.json",
+    "sha256": "a6a04b6d9353ebe06dbd6bea56b1050a1f2e3fcd45e51ad26c5da70b7f8c2f2e"
+  },
+  "corner": "Pinned661 five floors,S2in45..95,early<=6/144,late>=8/144",
+  "exposed": [
+    "all task-published constants",
+    "705 main P5/K0 joints801/945,corners0/64,E0/2,J82/61,S280/78,early.265734/.118679",
+    "P5 nullJ92 and nearby K0nullJ65",
+    "685 and709 support theorem",
+    "frozen gap table2..12, gap2count5"
+  ],
+  "finalizer_order": [
+    "FAILED_CONTROL",
+    "NO_ELIGIBLE_ARM",
+    "KILLED",
+    "NO_MECHANISM",
+    "NULL_REACHES",
+    "UNPOWERED_COHORT",
+    "CODED_CANDIDATE",
+    "CODED_PARTIAL",
+    "MAP_TRADEOFF",
+    "NONE"
+  ],
+  "main": {
+    "base": 726200000,
+    "max_n": 8192,
+    "min_n": 2048,
+    "null_n": 512
+  },
+  "mask": "first49 aligned E1/W1 ticks exactly24=,4!=,4=,4!=,13=; suffix unconstrained",
+  "namespace": 726000000,
+  "nominal_only": "log2(83!)+A*m*log2(C(83,2)) plus reader/code/shared-S descriptions; seeded constructive prior is nonuniform and correlated, no effective key-entropy or inferred Eye bits.",
+  "pilot": {
+    "base": 726100000,
+    "n": 256,
+    "null_n": 64
+  },
+  "planning": {
+    "K0_E": 0.0015,
+    "K0_corner": 0.03,
+    "arm_E": 0.0025,
+    "arm_corner": 0.08,
+    "null_corner": 0.03
+  },
+  "posthoc": true,
+  "repair_budget": {
+    "formatting": 3,
+    "no_value_after_pilot": 2,
+    "no_value_before_pilot": "unlimited within time, logged",
+    "wrong_value": 1
+  },
+  "selection": "Kills first, then mechanism exact paired sign p<.01 drop versus P5_BASE; retain at most2 by corners then J5 then menu order.",
+  "source_rescale": "none",
+  "step": 726,
+  "tests": "exact one-sided McNemar for corner binaries; exact paired sign for occupancy decrease; groups are units; own-null tests only512 matched pairs; pooled positive rule, language splits reported",
+  "validation": "16 distinct8EN8FI blocks with all arms;8 truly seed-regenerated; physical all originals; independent coverage; empty-directory canonical table rebuild; every adapter rehearsed beforepilot"
+}

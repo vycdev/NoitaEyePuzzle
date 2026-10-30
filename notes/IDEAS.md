@@ -1,8 +1,32 @@
-On October 30, 2026, Marathon35 reviewed twelve machine designs from four new perspectives and retained seven concrete new ideas after checking for repeats.
-Two immediate two-letter deck machines passed the proof checks and all four pilot kill rules.
-We then completed 8,192 fresh paired source blocks per machine and baseline, plus 512 protected null blocks each, with the full decision rule powered at the stated planning point.
-The final review found a missing pre-run control, so the result is FAILED_CONTROL and the cohort counts remain descriptive.
-No readable Eye text appeared, and the next useful task is to complete the missing E and corner control tests before another cohort.
+On October 30, 2026, we repaired and tested four ways for a deck cipher to move its reading positions.
+All four could be built quickly, and all four reduced early repeats compared with the earlier coded baseline.
+In the pilot, two designs reduced total repeats too far and neither survivor produced the desired rise after the opening.
+The main run stopped because the frozen comparison generator demanded an impossible arrangement, so the result is FAILED_CONTROL.
+No readable Eye text appeared, and the next task is to repair that comparison generator before another cohort.
+
+## Step 726 reader-covering coded decks: constructor repair, pilot, null factory stop
+
+|Date /Tier /ID|Hypothesis, expected observation and test|Result and scope|
+|---|---|---|
+|2026-10-30 /Tier1 /726-factory|Reader-covering laws should admit fresh full-size legal keys fast enough for paired cohorts; instrument unchanged717 on failing+16 fresh seeds, make one correction, census256 keys/arm.|PASS construction: original CL m8 all20000 fail transitivity,0 cover losses; orbit-bridging correction retains all4 arms,1.844/60.305/60.242/5.719 attempts per full key;1536 independent key recounts. Biased key prior, not K0 conditioning. [Report](CODED_READER_COVER_V2_20261030.md).|
+|2026-10-30 /Tier1 /726-controls|Actual faulty consumers, prime parser/code/deck tests, actual finalizer/renderers and all full-size adapters should pass before pilot.|PASS finite controls:18 wrong consumers,28080 physical code frames,480 parser forks,16 balanced excluded blocks,8 true seed replays and empty rebuilds. One instrumentation-counter logic repair; overall FAILED_CONTROL later at a rare null factory state.|
+|2026-10-30 /Tier1 /726-pilot-C1_A5_m8|Paired256 fresh EN/FI blocks should lower early occupancy versus P5_BASE while retaining S2band/map;64 own nulls.|DESCRIPTIVE /survives pilot kills: early0.119439,S246,J81,J5131,corners2/256,E0; ownnull corners0/64. All early-drop p<.01; no rising curve or K0 corner gain. FAILED_CONTROL preempts inference.|
+|2026-10-30 /Tier1 /726-pilot-CL_A5_m8|Paired256 fresh EN/FI blocks should lower early occupancy versus P5_BASE while retaining S2band/map;64 own nulls.|DESCRIPTIVE /BAND_KILL: early0.087538,S242,J79,J5146,corners5/256,E0; ownnull corners1/64. All early-drop p<.01; no rising curve or K0 corner gain. FAILED_CONTROL preempts inference.|
+|2026-10-30 /Tier1 /726-pilot-CL_A5_m12|Paired256 fresh EN/FI blocks should lower early occupancy versus P5_BASE while retaining S2band/map;64 own nulls.|DESCRIPTIVE /BAND_KILL: early0.061334,S233,J80,J5143,corners1/256,E0; ownnull corners0/64. All early-drop p<.01; no rising curve or K0 corner gain. FAILED_CONTROL preempts inference.|
+|2026-10-30 /Tier1 /726-pilot-TW_A5_m8_L2|Paired256 fresh EN/FI blocks should lower early occupancy versus P5_BASE while retaining S2band/map;64 own nulls.|DESCRIPTIVE /survives pilot kills: early0.200548,S270,J83,J5129,corners0/256,E0; ownnull corners1/64. All early-drop p<.01; no rising curve or K0 corner gain. FAILED_CONTROL preempts inference.|
+|2026-10-30 /Tier1 /726-planning|Frozen complete rule at corners.08/.03,E.0025/.0015 should reach80% power within main40min; doubled forecast by component.|UNPOWERED_COHORT planning:4096 largest fitting n,1900.6s doubled; minimum conditional whole-rule power lower95%.737388 across3 stated couplings. No all-arms rare-event branch. No score delta.|
+|2026-10-30 /Tier1 /726-null-stop|The frozen protected-null factory must admit a no-double histogram/block-preserving completion for every planned block.|FAILED_CONTROL: trial726200115/TOWER/body1 has sole free position25 forced to18 next to fixed18 at26. Unlimited rejection cannot help; changing P changes frozen null law. Main stops after153 full+1partial blocks,616 originals/615 nulls preserved,0 main score rows. Pilot validated; no Eye read, readable unknown text, fit or recovery credit.|
+
+| 2026-10-30 / Tier 1 / two-fork source 718 | Can unchanged 632 TB3/A+BE3 supply the opening two-fork geometry and 701 batch-compatible address mask? | COMPLETE SOURCE CENSUS; legal G witness, fresh control-complete 27/65,536 primary G groups (14 EN, 13 FI), A=0/27 for all four arms; any-pair/window G=175 in 174 groups, A=0/175. Zero A-group one-sided 95% upper bound 0.004571%. | Synthetic pinned source only; bounded support of A remains unresolved, no Eye fit, readable unknown text, source change, exclusion or recovery-gate credit. |
+
+The frozen source can produce the two-fork plaintext form, but none of the sampled examples had the required address pattern. This is a measured bottleneck under these books and draws, not a proof that the pattern is impossible.
+
+| Date / Tier / test | Prediction | Observation |
+|---|---|---|
+| 2026-10-30 / Tier 1 / 719-auth | Authenticate the saved K0 and R_8_0 packets and common source blocks before a synthetic association recount. | PASS authentication: 16,384 K0, 4,096 R_8_0, 4,096 common blocks; hashes and joins match. Scientific counters were not validated by authentication. [Report](../REPEAT_MAP_S2_ASSOCIATION_V2_20261030.md). |
+| 2026-10-30 / Tier 1 / 719-control | A coherent full-allocation fixture and independently rebuilt 2,000-draw consumer should pass before the natural pilot. | FAILED_CONTROL: after one repair and full rerun for inconsistent C flags, the same defect remained in 100/200 separate composition-fixture rows; stop rule prevented pilot and census. No rho or natural high/low-J corner/band counts, Eye fit, gate credit or weight change. |
+
+The saved packet identities and common source blocks were authenticated, and the old short lag fixture was derived position by position. A repeated inconsistency in synthetic corner flags stopped the work before any natural association could be measured.
 
 ## Step710 Marathon35 — immediate pair actions and machine-shape kills
 

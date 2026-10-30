@@ -1,0 +1,8 @@
+{
+  "actual_wrong_code": "def event(r):return r['group_corner'] and any(r[f]>=v for f,v in TARGET.items())\n",
+  "consumer": "event",
+  "expected_rejection": "mutant uses any R/J/M component",
+  "item": "E conjunction reducer",
+  "mutant": true,
+  "production": false
+}

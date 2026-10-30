@@ -1,0 +1,17 @@
+{
+  "actual_wrong_code": "def run_events(S):\n    out=[]\n    for i,j in itertools.combinations(range(len(S)),2):\n        d=0\n        while d<min(len(S[i]),len(S[j])) and S[i][d]==S[j][d]:d+=1\n        t=0\n        while t<min(len(S[i]),len(S[j])):\n            if S[i][t]!=S[j][t]:t+=1;continue\n            start=t\n            while t<min(len(S[i]),len(S[j])) and S[i][t]==S[j][t]:t+=1\n            if t-start>=13:out.append(dict(i=i,j=j,start=start,end=t,length=t-start,lag=start-d))\n    return out\n",
+  "consumer": "run_events",
+  "expected_rejection": "mutant includes common opening",
+  "item": "13-run census",
+  "mutant": [
+    {
+      "end": 20,
+      "i": 0,
+      "j": 1,
+      "lag": -20,
+      "length": 20,
+      "start": 0
+    }
+  ],
+  "production": []
+}

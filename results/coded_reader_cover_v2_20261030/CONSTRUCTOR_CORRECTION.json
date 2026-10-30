@@ -1,0 +1,16 @@
+{
+  "correction": "For each free transposition, calculate the current group orbits of all partially completed digit actions. If disconnected, choose reader-exterior endpoints in different orbits, favouring the old COVERL frontier for x when possible and retaining the old class preference for y when possible. Otherwise use the old free-pair sampler. All forced reader assignments are built before free pairs, needed to see the joint action graph. No other constructor correction is made.",
+  "key_law": "Connectivity-conditioned sequential transpositions, exactly m per action. Bridge swaps override the class/frontier law as needed. Not K0, not a uniform conditional key law, and not recovered key information. COVERL still chooses the lexicographic best of exactly32 valid candidates.",
+  "new": {
+    "bytes": 4724,
+    "path": "results/coded_reader_cover_v2_20261030/machines726.cjs",
+    "sha256": "e256312c974394574b53e3176973344c585e6ac68165152764662a3a24f613ef"
+  },
+  "original": {
+    "bytes": 6443,
+    "path": "results/coded_reader_cover_v2_20261030/original_machines717.cjs",
+    "sha256": "dcdf4cdd5fbca4c7c7a5705eaf3540262a30888699a6a05cf2a51bd8084a62b1"
+  },
+  "original_failure": "All20,000 failing-seed COVERL m8 attempts lack transitivity;10,040 first fail noDouble and9,960 first fail orbit. No cover1 loss or reader-image changes. The proposed reader-image overwrite is false: free pairs swap domain entries outside R, regardless of the image values.",
+  "proof": "Swapping two outgoing images in one permutation at vertices from different joint orbits splices two cycles. Removing their old edges leaves paths connecting each old cycle, so no old component splits, and the cross edges merge exactly two joint components. Reader-exterior swaps leave every T(reader) unchanged. Final no-double, cover1, transitivity and tower gap2 tests remain mandatory."
+}

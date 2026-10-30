@@ -1,0 +1,20 @@
+{
+  "actual_wrong_code": "def occupancy(lags,opps):return [sum(lags[a:b+1])/sum(opps[a:b]) for a,b in EDGES]\n",
+  "consumer": "occupancy",
+  "expected_rejection": "mutant shifts bin endpoint",
+  "item": "occupancy bins",
+  "mutant": [
+    0.25,
+    0.25,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "production": [
+    0,
+    0.25,
+    0,
+    0,
+    0
+  ]
+}

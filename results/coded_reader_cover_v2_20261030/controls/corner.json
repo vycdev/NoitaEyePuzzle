@@ -1,0 +1,8 @@
+{
+  "actual_wrong_code": "def corner(r):return r['joint'] or 45<=r['S2']<=95 and early_check(r['occupancy_1_4']) and r['occupancy_5_8']>=8/144\n",
+  "consumer": "corner",
+  "expected_rejection": "mutant uses OR for component conjunction",
+  "item": "combined corner reducer",
+  "mutant": true,
+  "production": false
+}

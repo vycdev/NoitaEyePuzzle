@@ -1,0 +1,118 @@
+{
+  "actual_production_classifier": {
+    "bytes": 7044,
+    "path": "results/coded_reader_cover_v2_20261030/analysis726.py",
+    "sha256": "fb25db2a329833788c1fe1fb47cbffb66eae895b531c76aa4970945fbb6b1f44"
+  },
+  "couplings": "independent corners; maximally nested corners; arm corners disjoint from baseline/null corners. Every E sampled conditionally within its own corner, independently between models. Paired nulls use the first512 blocks. One selected arm is assessed per rule, never requiring both selected arms to exceed rare counts.",
+  "exact_tail_boundary_totals": 8193,
+  "gate": "Conservative minimum lower two-sided95% Monte Carlo power bound over the three stated couplings >=.80",
+  "independent_integer_tail_boundary_checks": 516,
+  "largest_fitting_n": 4096,
+  "method": "Each simulated paired count state passes through the actual production classify() used by finalize(); count boundaries exhaust all discordant totals0..8192. Production quantile boundaries1..8192 and serialized full finalize()/renderer branches were checked before pilot.",
+  "nuisance_assumptions": "S2 band, median J, within-corner central95% R/J/M bands and median rise all pass with probability1 at this conditional planning point. Not an unconditional prose-source power guarantee.",
+  "planning_point": {
+    "K0_E": 0.0015,
+    "K0_corner": 0.03,
+    "arm_E": 0.0025,
+    "arm_corner": 0.08,
+    "own_null_corner": 0.03
+  },
+  "power_status": "UNPOWERED_COHORT",
+  "quantile_boundary_receipt": {
+    "bytes": 887,
+    "path": "results/coded_reader_cover_v2_20261030/STAGE2_VALIDATION.json",
+    "sha256": "46672a126ab2eb0f8ccd224aa3e829dfe5753207c15035c1313faceadd5bc8a5"
+  },
+  "results": {
+    "2048": {
+      "disjoint": {
+        "exact95": [
+          0.6600176026366711,
+          0.673133937326534
+        ],
+        "power": 0.6666,
+        "reps": 20000,
+        "successes": 13332,
+        "verdict_counts": {
+          "CODED_CANDIDATE": 13332,
+          "NONE": 3772,
+          "NULL_REACHES": 2896
+        }
+      },
+      "independent": {
+        "exact95": [
+          0.6722780551738387,
+          0.685269933578708
+        ],
+        "power": 0.6788,
+        "reps": 20000,
+        "successes": 13576,
+        "verdict_counts": {
+          "CODED_CANDIDATE": 13576,
+          "NONE": 3821,
+          "NULL_REACHES": 2603
+        }
+      },
+      "nested": {
+        "exact95": [
+          0.7731842634440015,
+          0.7847345264020644
+        ],
+        "power": 0.779,
+        "reps": 20000,
+        "successes": 15580,
+        "verdict_counts": {
+          "CODED_CANDIDATE": 15580,
+          "NONE": 4420
+        }
+      }
+    },
+    "4096": {
+      "disjoint": {
+        "exact95": [
+          0.7373876247815208,
+          0.7495415184403698
+        ],
+        "power": 0.7435,
+        "reps": 20000,
+        "successes": 14870,
+        "verdict_counts": {
+          "CODED_CANDIDATE": 14870,
+          "NONE": 2142,
+          "NULL_REACHES": 2988
+        }
+      },
+      "independent": {
+        "exact95": [
+          0.7581024373692506,
+          0.7699207140550051
+        ],
+        "power": 0.76405,
+        "reps": 20000,
+        "successes": 15281,
+        "verdict_counts": {
+          "CODED_CANDIDATE": 15281,
+          "NONE": 2217,
+          "NULL_REACHES": 2502
+        }
+      },
+      "nested": {
+        "exact95": [
+          0.8730793653247229,
+          0.8822105282293938
+        ],
+        "power": 0.8777,
+        "reps": 20000,
+        "successes": 17554,
+        "verdict_counts": {
+          "CODED_CANDIDATE": 17554,
+          "NONE": 2446
+        }
+      }
+    }
+  },
+  "seed": 726050000,
+  "status": "PASS",
+  "whole_rule_power_lower": 0.7373876247815208
+}

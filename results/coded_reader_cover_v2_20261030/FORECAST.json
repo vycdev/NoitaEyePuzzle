@@ -1,0 +1,186 @@
+{
+  "coupling": "Whole paired source blocks, half EN/half FI;512 matched nulls per arm/reference, no null allocation scaled down.",
+  "forecasts": {
+    "2048": {
+      "components_seconds": {
+        "P5_key": 2.312874496000033,
+        "base_source_and_core": 83.29018649599989,
+        "baseline_packet": 54.87749299199994,
+        "coded_and_null_detector": 164.07778099200004,
+        "coded_physical_codec": 7.229886720000536,
+        "coded_source": 37.006442496000055,
+        "cover_key:COVER1": 3.0123097599999595,
+        "cover_key:TOWER": 7.415530496000137,
+        "independent_validation_and_rebuild": 120,
+        "protected_null": 28.294224127999904,
+        "residual": 9.144087295999839,
+        "scoring_nulls": 13.66124015301466,
+        "scoring_originals": 46.30425602197647
+      },
+      "doubled_seconds": 1153.2526240939828,
+      "fits_overall_research": true,
+      "fits_stage4_40_minutes": true
+    },
+    "4096": {
+      "components_seconds": {
+        "P5_key": 4.625748992000066,
+        "base_source_and_core": 166.58037299199978,
+        "baseline_packet": 109.75498598399987,
+        "coded_and_null_detector": 287.1361167360001,
+        "coded_physical_codec": 14.459773440001072,
+        "coded_source": 74.01288499200011,
+        "cover_key:COVER1": 6.024619519999919,
+        "cover_key:TOWER": 14.831060992000275,
+        "independent_validation_and_rebuild": 120,
+        "protected_null": 28.294224127999904,
+        "residual": 18.288174591999677,
+        "scoring_nulls": 13.66124015301466,
+        "scoring_originals": 92.60851204395294
+      },
+      "doubled_seconds": 1900.5554291299368,
+      "fits_overall_research": true,
+      "fits_stage4_40_minutes": true
+    },
+    "8192": {
+      "components_seconds": {
+        "P5_key": 9.251497984000132,
+        "base_source_and_core": 333.16074598399956,
+        "baseline_packet": 219.50997196799975,
+        "coded_and_null_detector": 533.2527882240001,
+        "coded_physical_codec": 28.919546880002144,
+        "coded_source": 148.02576998400022,
+        "cover_key:COVER1": 12.049239039999838,
+        "cover_key:TOWER": 29.66212198400055,
+        "independent_validation_and_rebuild": 120,
+        "protected_null": 28.294224127999904,
+        "residual": 36.576349183999355,
+        "scoring_nulls": 13.66124015301466,
+        "scoring_originals": 185.21702408790588
+      },
+      "doubled_seconds": 3395.1610392018442,
+      "fits_overall_research": true,
+      "fits_stage4_40_minutes": false
+    }
+  },
+  "largest_fitting_n": 4096,
+  "observed": {
+    "components": {
+      "P5_key": {
+        "calls": 8,
+        "seconds": 0.009034666000000129
+      },
+      "base_source_and_core": {
+        "calls": 8,
+        "seconds": 0.32535229099999957
+      },
+      "baseline_packet": {
+        "calls": 8,
+        "seconds": 0.21436520699999975
+      },
+      "coded_and_null_detector": {
+        "calls": 56,
+        "seconds": 1.1216254560000003
+      },
+      "coded_physical_codec": {
+        "calls": 432,
+        "seconds": 0.028241745000002094
+      },
+      "coded_source": {
+        "calls": 8,
+        "seconds": 0.14455641600000022
+      },
+      "cover_key:COVER1": {
+        "calls": 8,
+        "seconds": 0.011766834999999842
+      },
+      "cover_key:TOWER": {
+        "calls": 8,
+        "seconds": 0.028966916000000537
+      },
+      "protected_null": {
+        "calls": 32,
+        "seconds": 0.4420972519999985
+      }
+    },
+    "wall_seconds": 2.3617258750000003
+  },
+  "per_unit": {
+    "P5_key": {
+      "per_block": 0.001129333250000016
+    },
+    "base_source_and_core": {
+      "per_block": 0.040669036374999946
+    },
+    "baseline_packet": {
+      "per_block": 0.02679565087499997
+    },
+    "coded_and_null_detector": {
+      "per_coded_or_null_packet": 0.020029026000000005
+    },
+    "coded_physical_codec": {
+      "per_block": 0.0035302181250002618
+    },
+    "coded_source": {
+      "per_block": 0.018069552000000027
+    },
+    "cover_key:COVER1": {
+      "per_block": 0.0014708543749999802
+    },
+    "cover_key:TOWER": {
+      "per_block": 0.003620864500000067
+    },
+    "protected_null": {
+      "per_null": 0.013815539124999953
+    },
+    "residual": {
+      "per_block": 0.004464886374999921
+    }
+  },
+  "profile_blocks": [
+    726020001,
+    726020000,
+    726020002,
+    726020004,
+    726020003,
+    726020005,
+    726020010,
+    726020006
+  ],
+  "profile_full_packet_identity": true,
+  "reserve_seconds": 1500,
+  "score_components": {
+    "C1_A5_m8": {
+      "calls": 8,
+      "seconds": 0.04475783312227577
+    },
+    "C1_A5_m8_NULL": {
+      "calls": 8,
+      "seconds": 0.051249668234959245
+    },
+    "K0": {
+      "calls": 8,
+      "seconds": 0.046893041813746095
+    },
+    "K0_NULL": {
+      "calls": 8,
+      "seconds": 0.06589358404744416
+    },
+    "P5_BASE": {
+      "calls": 8,
+      "seconds": 0.04938466695602983
+    },
+    "P5_BASE_NULL": {
+      "calls": 8,
+      "seconds": 0.05243962607346475
+    },
+    "TW_A5_m8_L2": {
+      "calls": 8,
+      "seconds": 0.03984045819379389
+    },
+    "TW_A5_m8_L2_NULL": {
+      "calls": 8,
+      "seconds": 0.0438739990349859
+    }
+  },
+  "status": "PASS"
+}

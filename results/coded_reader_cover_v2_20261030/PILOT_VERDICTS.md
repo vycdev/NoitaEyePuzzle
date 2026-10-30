@@ -1,0 +1,14 @@
+|Scope|Arm|Verdict|p vs K0|p vs own null|
+|---|---|---|---:|---:|
+|all|C1_A5_m8|NONE|0.99414062|1|
+|all|CL_A5_m8|NULL_REACHES|0.91021729|1|
+|all|CL_A5_m12|NONE|0.99902344|0.5|
+|all|TW_A5_m8_L2|NULL_REACHES|1|1|
+|en|C1_A5_m8|NONE|0.96875|1|
+|en|CL_A5_m8|NULL_REACHES|0.7734375|1|
+|en|CL_A5_m12|NONE|0.96875|0.5|
+|en|TW_A5_m8_L2|NULL_REACHES|1|1|
+|fi|C1_A5_m8|NONE|0.984375|1|
+|fi|CL_A5_m8|NONE|0.9375|1|
+|fi|CL_A5_m12|NONE|1|1|
+|fi|TW_A5_m8_L2|NONE|1|1|
