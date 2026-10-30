@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "<stdin>", line 8, in <module>
+  File "/Users/vycdev/code/NoitaEyePuzzle-lane8/results/k0_nat_all_books_transfer_replication_20261030/analysis502.py", line 22, in run
+    rr=[x for x in rows if x['book']['book']==b['book']];books[str(b['book'])]={'language':b['language'],'n':len(rr),'S2':c.quant([x['S2'] for x in rr]),'E8':c.quant([x['E8'] for x in rr]),'joint':sum(x['joint'] is True for x in rr),'unknown':sum(x['joint'] is None for x in rr),'floor_pass':{k:sum(x['hits'][k] is True for x in rr) for k in c.GRAPH.NAMES}}
+                           ~~~~~~~~~^^^^^^^^
+KeyError: 'book'
