@@ -47,6 +47,26 @@ def render(b):
         if name not in b:continue
         out+=['', '## '+name.title(),'']
         if name in ['hazard','pilot','dials']:out+=b[name].get('report',[])
+        elif name=='theory':
+            z=b[name];out+=['The proposed non-increasing-hazard claim is **'+z['claim']+'**. See [the derivation and restricted theorem](../results/marathon26_return_timing_20261030/THEORY.md). Fixed label map sigma is invariant on a common suffix; the relative site permutation is conjugated. Agreement depends on the fixed-point set’s position relative to the read bank, not only its size. A fork-conditioned killed chain need not start in a quasi-stationary law.','','|Exact stationary iid example|h1–4|h5–8|Enumerated suffix words|','|---|---:|---:|---:|']
+            for c in z['counterexamples']:out.append(f"|N{c['N']}/A3|{c['early4']:.6g}|{c['late4']:.6g}|{c['exact']['enumerated_words']}|")
+            out+=['',z['restricted_theorem'],'',z['smallest_structure']]
+        elif name=='catalog':
+            out+=['Ten concrete families; six receive scoped geometry novelty, four are explicit extensions. Four reasoning perspectives used by one executor: '+', '.join(b[name]['personas'])+'.','','|ID|Family|Scope|Nearest prior|','|---|---|---|---|']
+            for c in b[name]['families']:out.append(f"|{c['id']}|{c['title']}|{c['novelty']}|{c['nearest_prior']}|")
+            out+=['','All families emit D(r_a), then apply fixed right action S T_a. Readers are even sites0,2,…; S is the83-cycle+1; T preserves both41-site parity rails and fixes82. The no-double guard is universally inactive. A changes fixed-hole width13→5; B moves the action geometry offset24→32 while holding the reader and S fixed. Every family therefore satisfies198’s fixed-sigma criterion on shared words and cannot merge unequal decks there. These are intended dials; statistical separability is a measured outcome.']
+            for c in b[name]['families']:out+=['',f"**{c['id']}:** {c['law']} Persona: {c['persona']}."]
+        elif name=='toy':
+            out+=[f"Exact enumeration: {b[name]['words']:,} suffix words, {b[name]['fork_pairs']:,} fork-pair paths. All40 cells at N7,N8,N9; A3, all3^8 length-eight common suffixes. Tiny rails use width3/3/4, holes0/1 and offsets0/1; some fullsize distinctions collapse. Every path checks no doubles and fixed-sigma covariance. All suffix tokens are equal by construction. Per-lag first hazards, recurrent counts, initial equal-deck pairs and distinct support are in TOY.json.",'','|Cell|Early2/total8|Recurrent return/equal tick|Any rejoin/pair|Minimum distinct support mean|','|---|---|---:|---:|---:|']
+            grouped=collections.defaultdict(list)
+            for c in b[name]['cases']:grouped[c['id']].append(c)
+            for a,cs in grouped.items():
+                early=sum(c['early2'] for c in cs);total=sum(c['total8'] for c in cs);pairs=sum(c['fork_pairs'] for c in cs)
+                out.append(f"|{a}|{early}/{total}|{total/(pairs*8):.6g}|{sum(c['any_rejoin_rate']*c['fork_pairs'] for c in cs)/pairs:.6g}|{sum(c['minimum_distinct_support_mean'] for c in cs)/len(cs):.6g}|")
+        elif name=='design':
+            z=b[name];out+=['Five frozen families: '+', '.join(z['families'])+'; all four A/B settings on8 matched groups,4EN/4FI, plus K0 and OR0. Every original has its own inherited isomorph-block null. No null mixing certificate is claimed. Public natural text is supplied planted input. No key recovery or readability search is performed.','','|Cell|Predicted E8|Predicted S2|Predicted h1–4/h5–8|Predicted triangle|','|---|---:|---:|---:|---:|']
+            for a,p in z['predictions'].items():out.append(f"|{a}|{p['pred_E8']}|{p['pred_S2']}|{p['pred_h14_over_h58']}|{p['pred_triangle']}|")
+            out+=['',z['power'],'',z['advance'],'','Main requires32 fresh groups16EN/16FI,2,000 whole-group resamples: medianE8≤.227 with.227 inside empirical central95, medianS2∈[55,80], median triangle≥25 with zero conflicts, and six-floor joint rate≥K0−.15. Six floors are18 passages,13 extras,4 signed offsets,69 closure certificate,119 noncommutations,25 distinct triangle labels. UNKNOWN closures cannot pass. b,bc,four155 marginals and five-window lag counts are descriptive.','', 'Baseline point predictions for h/triangle were not separately written in the prepilot DESIGN; only the inherited K0 E8 calibration interval and OR0−K0 S2 bound were frozen. This is a protocol reporting omission, not a baseline fit or a changed threshold.']
         else:out+=['```json',json.dumps(clean(b[name]),indent=2,allow_nan=False),'```']
     out+=['','All copies, seeds, per-group score rows, lag numerators/denominators and generated-file hashes are retained in the task directory. Whole-group bootstrap intervals are conditional on the frozen source/key law. First-return hazard and recurrent E8 intensity have distinct denominators; a literal agreement is not merger of complete deck states. No universal family exclusion follows from a finite pilot.','','NEXT: '+b.get('next',NEXT)]
     return '\n'.join(out)+'\n'
