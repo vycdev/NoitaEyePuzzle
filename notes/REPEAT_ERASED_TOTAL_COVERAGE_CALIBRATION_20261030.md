@@ -26,3 +26,7 @@ The control defect is specific: synthetic arithmetic fixtures tested the indepen
 Numerical data and prose are sealed before reconstruction. Independent repeat-four-gram and interval-union calculations reproduce saved rows and summaries from serialized packets; the physical and detector audit independently replays all saved packets. See REBUILD.json and the generated audit receipts for the exact scope. These checks do not close the failed pre-calibration gate. The pinned runtime and source closure, commands, ignored bulk manifest and timings accompany this report.
 
 NEXT: Rebuild the complete serialized end-to-end fixture rehearsal before rerunning this frozen repeat-erased calibration on fresh disjoint trial IDs.
+
+## Fresh rerun after completing the prerequisite
+
+The owner directed continuation. A completed pre-calibration rehearsal and a new disjoint-seed rerun subsequently gave **SYNTHETIC_CALIBRATION_PASS**, with 31/32 zero-dose and 32/32 positive-dose joint validity in the main cohort and both-domain power. The earlier failed-control result above remains unchanged as a historical record; see [the fresh rerun report](../results/repeat_erased_total_coverage_calibration_20261030/rerun/REPORT.md) and its [final reconstruction receipt](../results/repeat_erased_total_coverage_calibration_20261030/rerun/FINAL.json). The original sealed version of this report remains at `generated/rebuild/report.md` and is pinned by the original seal.
