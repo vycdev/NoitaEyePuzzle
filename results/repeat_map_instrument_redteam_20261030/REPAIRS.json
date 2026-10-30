@@ -1,0 +1,54 @@
+{
+  "entries": [
+    {
+      "finding": "Random flanks extended a planted35 passage to39; both independent detectors agreed on78/39/39, contradicting the hand expectation70/35/35.",
+      "fix": "Add explicit inconsistent repeated-letter boundary pairs around the35 core. No saved cohort value was scored or changed; all controls rerun.",
+      "kind": "fixture construction, conservatively charged logic1",
+      "when": "before first full-scan row"
+    },
+    {
+      "finding": "REPAIRED fixture gave repair arm exactly the same corner set as K0, so correctly returned TENSION_HOLDS.",
+      "fix": "Give its repair arm80 corners per language versus20 baseline, proving the actual corner-improvement branch. No historical or measured value changed.",
+      "kind": "fixture construction, conservatively charged logic2",
+      "when": "before first full-scan row"
+    },
+    {
+      "finding": "An ad-hoc public-book availability listing requested nonexistent metadata field id and raised KeyError before returning a value.",
+      "fix": "Read the committed book schema and use its book field in the not-yet-run regeneration download fallback. No measurement, fixture result or saved cohort value changed.",
+      "kind": "no-value repair1",
+      "when": "after first full-scan row, metadata-only precheck"
+    },
+    {
+      "finding": "Dense prose joined words to numbers.",
+      "fix": "Insert whitespace only, preserving every non-whitespace byte and every scientific value.",
+      "kind": "formatting-only repair1",
+      "proof": [
+        {
+          "after_sha256": "d399270c67976ad9976cc3218c5e0613920ed1d91c03f5b30825b606612d19ca",
+          "before_sha256": "d4c476199074ac2f294fa656bf5b5f3a840210660f76ecee0552a96af85481c9",
+          "non_whitespace_exactly_equal": true,
+          "path": "notes/REPEAT_MAP_INSTRUMENT_REDTEAM_20261030.md"
+        },
+        {
+          "after_sha256": "a144281f0bb29c17b70398aadc5ce056018eca28b70b3e03cfb2a449ac877908",
+          "before_sha256": "eb1236225c60637acbdcca96a2b49cdbcb0d865fe0c88b75e3520b26df5f7a09",
+          "non_whitespace_exactly_equal": true,
+          "path": "notes/pending/step746_IDEAS_ROWS.md"
+        }
+      ],
+      "when": "delivery prose only"
+    },
+    {
+      "after_sha256": "938c9ef1284a15809856f1233fdd5fd5637cdc0e467f87c587b5d79e6023dc47",
+      "before_sha256": "d399270c67976ad9976cc3218c5e0613920ed1d91c03f5b30825b606612d19ca",
+      "finding": "Whitespace formatter separated the ISO UTC date T/Z markers.",
+      "fix": "Restore ISO UTC spelling; every non-whitespace byte and every value remains identical.",
+      "kind": "formatting-only repair2",
+      "non_whitespace_exactly_equal": true,
+      "when": "delivery formatting review"
+    }
+  ],
+  "formatting_repairs": 2,
+  "logic_repairs_charged": 2,
+  "no_value_repairs": 1
+}

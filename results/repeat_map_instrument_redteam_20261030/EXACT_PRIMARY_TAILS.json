@@ -1,0 +1,121 @@
+{
+  "same_decisions_as_sealed_float_tests": true,
+  "status": "DESCRIPTIVE precision supplement, no numerical/logic repair",
+  "tails": {
+    "banded_context_corner": {
+      "own_null_all_common": {
+        "decimal_p_45digits": "0.0001235438923004039679653942584991455078125",
+        "exact_denominator_hex": "0x80000000000",
+        "exact_numerator_hex": "0x40c5c7d1",
+        "exact_p_lt_01": true,
+        "float_p": 0.00012354389230040397,
+        "float_underflow": false,
+        "losses": 10,
+        "method": "sum binomial coefficients with arbitrary integers /2^(wins+losses), reduced exactly; decimal is presentation only",
+        "n": 4096,
+        "wins": 35
+      },
+      "vs_K0": {
+        "decimal_p_45digits": "1.00000000000000000000000000000000000000000000",
+        "exact_denominator_hex": "0x20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "exact_numerator_hex": "0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff100286c4d18a322fd26481695e49823b61bcce2e592fffa9693c698898fc6cb790c78fe74f8821defa43900acfbdcf4df7a2dac22d0c546acbb12fd0fbcfb4f45765351958a3560b6e7c73c2ff",
+        "exact_p_lt_01": false,
+        "float_p": 1.0,
+        "float_underflow": false,
+        "losses": 1507,
+        "method": "sum binomial coefficients with arbitrary integers /2^(wins+losses), reduced exactly; decimal is presentation only",
+        "n": 16384,
+        "wins": 123
+      },
+      "vs_own_null_in_band_common": {
+        "decimal_p_45digits": "1",
+        "exact_denominator_hex": "0x1",
+        "exact_numerator_hex": "0x1",
+        "exact_p_lt_01": false,
+        "float_p": 1.0,
+        "float_underflow": false,
+        "losses": 4,
+        "method": "sum binomial coefficients with arbitrary integers /2^(wins+losses), reduced exactly; decimal is presentation only",
+        "n": 167,
+        "wins": 0
+      }
+    },
+    "group_corner": {
+      "own_null_all_common": {
+        "decimal_p_45digits": "5.87880561873681800175476096824266483995682473E-193",
+        "exact_denominator_hex": "0x2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "exact_numerator_hex": "0x55d456809c860d4b69e249afb90695",
+        "exact_p_lt_01": true,
+        "float_p": 5.87880561873682e-193,
+        "float_underflow": false,
+        "losses": 18,
+        "method": "sum binomial coefficients with arbitrary integers /2^(wins+losses), reduced exactly; decimal is presentation only",
+        "n": 4096,
+        "wins": 740
+      },
+      "vs_K0": {
+        "decimal_p_45digits": "8.58418168253154969840873164766812810787394059E-496",
+        "exact_denominator_hex": "0x4000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "exact_numerator_hex": "0x2af8fd100255a60be28a05105594e2b144b7ff7cfc127857c340d8fd75c4510da610257b9de3923cdfc33e2f7261eda3536fc595700edd0c4c21ee3aa613178165f28633aab9b25f59c062c6d6155c0ccccfde8253ee7b3ed38f1d3a80fb08af8be6fdc4fa228aa5ec8fd085fb878c880f1197485752e1b7714881e4e860fb0aeb2154bf6d8f85d022614d794c4c8f37d5b2a01150fc7ad8e639780faf1846555554a709137b37db81ca3881998568e61dd7e548bc20742fea06e17adbb6f64ac769d1168474984515182994f5b5",
+        "exact_p_lt_01": true,
+        "float_p": 0.0,
+        "float_underflow": true,
+        "losses": 365,
+        "method": "sum binomial coefficients with arbitrary integers /2^(wins+losses), reduced exactly; decimal is presentation only",
+        "n": 16384,
+        "wins": 2929
+      },
+      "vs_own_null_in_band_common": {
+        "decimal_p_45digits": "0.000024616718292236328125",
+        "exact_denominator_hex": "0x1000000",
+        "exact_numerator_hex": "0x19d",
+        "exact_p_lt_01": true,
+        "float_p": 2.4616718292236328e-05,
+        "float_underflow": false,
+        "losses": 3,
+        "method": "sum binomial coefficients with arbitrary integers /2^(wins+losses), reduced exactly; decimal is presentation only",
+        "n": 167,
+        "wins": 24
+      }
+    },
+    "tension": {
+      "all": {
+        "decimal_p_45digits": "0.0000054836273193359375",
+        "exact_denominator_hex": "0x400000",
+        "exact_numerator_hex": "0x17",
+        "exact_p_lt_01": true,
+        "float_p": 5.4836273193359375e-06,
+        "float_underflow": false,
+        "losses": 1,
+        "method": "sum binomial coefficients with arbitrary integers /2^(wins+losses), reduced exactly; decimal is presentation only",
+        "n": 16384,
+        "wins": 21
+      },
+      "en": {
+        "decimal_p_45digits": "0.00390625",
+        "exact_denominator_hex": "0x100",
+        "exact_numerator_hex": "0x1",
+        "exact_p_lt_01": true,
+        "float_p": 0.00390625,
+        "float_underflow": false,
+        "losses": 0,
+        "method": "sum binomial coefficients with arbitrary integers /2^(wins+losses), reduced exactly; decimal is presentation only",
+        "n": 8192,
+        "wins": 8
+      },
+      "fi": {
+        "decimal_p_45digits": "0.00091552734375",
+        "exact_denominator_hex": "0x4000",
+        "exact_numerator_hex": "0xf",
+        "exact_p_lt_01": true,
+        "float_p": 0.00091552734375,
+        "float_underflow": false,
+        "losses": 1,
+        "method": "sum binomial coefficients with arbitrary integers /2^(wins+losses), reduced exactly; decimal is presentation only",
+        "n": 8192,
+        "wins": 13
+      }
+    }
+  },
+  "zero_float_is_not_exact_zero": true
+}

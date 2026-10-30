@@ -1,0 +1,126 @@
+{
+  "readable_unknown_text": false,
+  "receipts": {
+    "actual_corner_and_band_faults": {
+      "S2_45_strict_lower_caught": true,
+      "S2_67_upper_removed_caught": true
+    },
+    "band_branches": [
+      {
+        "actual": "EDGE_HOLDS",
+        "expected": "EDGE_HOLDS"
+      },
+      {
+        "actual": "CROSSING_ONLY",
+        "expected": "CROSSING_ONLY"
+      },
+      {
+        "actual": "K0_EDGE_LOST",
+        "expected": "K0_EDGE_LOST"
+      },
+      {
+        "actual": "UNPOWERED",
+        "expected": "UNPOWERED"
+      },
+      {
+        "actual": "INCOMPLETE",
+        "expected": "INCOMPLETE"
+      },
+      {
+        "actual": "FAILED_CONTROL",
+        "expected": "FAILED_CONTROL"
+      }
+    ],
+    "descriptive_consumers": "summary, band, cross, census, 2000 block bootstrap, sensitivity, empty rebuild PASS",
+    "detector_packet": {
+      "J": 35,
+      "M": 35,
+      "R": 70,
+      "passages": 1
+    },
+    "faulty_graph_consumers": {
+      "opening": true,
+      "rank": true,
+      "singleton": true
+    },
+    "faulty_identity_report_consumers": {
+      "duplicate": "caught",
+      "report_row_order": "caught by frozen order",
+      "reversed_storage": "same finalizer",
+      "within_block_arm_swap": "caught by role digest"
+    },
+    "floors_kills_conjunctions": "PASS",
+    "graph_oracles": {
+      "UF_BFS": true,
+      "graphs": 1024
+    },
+    "replication_branches": [
+      "FAILED_CONTROL",
+      "INCOMPLETE",
+      "DISAGREES_VERDICT",
+      "DISAGREES_COUNT",
+      "AGREES_SUBSET",
+      "AGREES_ALL"
+    ],
+    "tails_quantiles_intervals": "PASS",
+    "tension_branches": [
+      {
+        "actual": [
+          "TENSION_HOLDS",
+          "TENSION_HOLDS",
+          "TENSION_HOLDS"
+        ],
+        "expected": "TENSION_HOLDS"
+      },
+      {
+        "actual": [
+          "REPAIRED",
+          "REPAIRED",
+          "REPAIRED"
+        ],
+        "expected": "REPAIRED"
+      },
+      {
+        "actual": [
+          "NO_TENSION",
+          "NO_TENSION",
+          "NO_TENSION"
+        ],
+        "expected": "NO_TENSION"
+      },
+      {
+        "actual": [
+          "INCONCLUSIVE",
+          "INCONCLUSIVE",
+          "INCONCLUSIVE"
+        ],
+        "expected": "INCONCLUSIVE"
+      },
+      {
+        "actual": [
+          "FAILED_CONTROL",
+          "FAILED_CONTROL",
+          "FAILED_CONTROL"
+        ],
+        "expected": "FAILED_CONTROL"
+      },
+      {
+        "actual": [
+          "UNPOWERED",
+          "UNPOWERED",
+          "UNPOWERED"
+        ],
+        "expected": "UNPOWERED"
+      },
+      {
+        "actual": [
+          "DEFINITION_ARTEFACT",
+          "DEFINITION_ARTEFACT",
+          "DEFINITION_ARTEFACT"
+        ],
+        "expected": "DEFINITION_ARTEFACT"
+      }
+    ]
+  },
+  "status": "PASS"
+}

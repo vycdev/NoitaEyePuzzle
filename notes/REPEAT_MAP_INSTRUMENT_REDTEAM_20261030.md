@@ -1,0 +1,98 @@
+# Repeat-map independent instrument red team — step 746, lane 3
+
+**AGREES_ALL; 0 archived numerical discrepancies. No readable unknown Eye text appeared or was sought.** The independently rebuilt 661 rule returns {'all': 'TENSION_HOLDS', 'en': 'TENSION_HOLDS', 'fi': 'TENSION_HOLDS'}. This is an instrument check on fully exposed saved cohorts, not fresh cipher evidence, a model exclusion, fitted key, key-bit reduction, SIGNAL or recovery-gate credit.
+
+The task's corner premise conflicts with the archive. PROTOCOL_661, the 632/644 notes and the actual 661 scoring path define a five-floor corner with **45≤S2≤95**, occupancy 1–4≤6/144 and occupancy 5–8≥8/144. That corner has neither b≥110.904 nor S2≤66. The older scalar card uses **b≥110.904 and S2≤66**; these are distinct objects. Step 729 explicitly documents the same distinction. I froze both conventions before scanning: preserve the archived corner for replication; separately evaluate the task's inferred **scalar corner AND five-floor joint**, then its S2≥45 subset. Scalar-only counts are also saved. The inferred conjunction is labelled as an interpretation, never substituted into 661. This definition conflict requires lead review before any scoreboard use.
+
+Start **2026-10-30T20:41:50Z**, measured awake conservatively as UTC elapsed on the owner-described nonsleeping Mac. Hard cap 12600 s;1500 s delivery reserve. Research/report checkpoint 2026-10-30T21:24:42.504708+00:00, 2572.505 s charged. One serial numerical worker, absolute interpreter `/Users/vycdev/eyeloop/venv/bin/python`, all numerical thread settings 1. No new cipher/source/key/null cohort or Eye fit. All new files are task-owned; synthetic audit/replay bulk, copied factory code/public books and caches are ignored under generated/. No shared ledger/map/README/AGENTS edit or other-clone write.
+
+## Controls, freeze and sizing
+
+The independent instrument imports or copies no producer or 681 measurement code. Python parses packet/row identities, checks passage maps and constructs positional union-find plus a separate BFS on all 1027 nodes. A separately authored native library counts the five floors/cycles/triangles and literally rebuilds maximal bijection windows from each start. The slow Python detector independently rediscovers complete passages. Physical replay uses direct card arrays; only existing-seed regeneration reuses authenticated historical source/key factories.
+
+All VERDICT entries are DONE in the sealed [CONTROL_CHECKLIST.json](../results/repeat_map_instrument_redteam_20261030/CONTROL_CHECKLIST.json) before the first full-scan row. The real finalizers read that on-disk ledger and verify its SHA seal, with no fixture-default pass flag. Pre-scan controls include 1024 exhaustive five-node graphs, a hand 70/35/35 packet, a triangle/cycle fixture, all five detector minima, a closed-form 1027-character physical round trip, an exact 1152/.25 lag oracle, every floor boundary, UNKNOWN/triangle-conflict exclusions, all occupancy/band cutoffs, exact paired tails through 20 discordances, zero-discordancep 1, rank/interval endpoints, every tension/replication/band label, serialization, renderer and validation adapter. Actual faulty graph formulas count singletons, add opening edges and shift rank; actual wrong corner/band formulas drop≤66 or use>45. An inline faulty identity consumer swaps output arm labels in one block and is rejected by the role digest; an incorrectly ordered renderer call is rejected by the frozen order check. Input fixture files are not edited to fabricate those catches. See [CONTROLS.json](../results/repeat_map_instrument_redteam_20261030/CONTROLS.json) and [ADDITIONAL_CONTROLS.json](../results/repeat_map_instrument_redteam_20261030/ADDITIONAL_CONTROLS.json).
+
+The 16,384-row fixture has 4096 blocks×4 roles. Expectations were written before execution: R63 has 64 scalar/floor corners,16 below 45, hence 48 banded; K0 and own null each 8. Raw R63:null discordances 56:0; banded R63:K0 discordances 40:0; both-in-band own-null discordances 8:0. The real serialized finalizer detects the planted effect. [FIXTURE_EXPECTATIONS.json](../results/repeat_map_instrument_redteam_20261030/FIXTURE_EXPECTATIONS.json).
+
+Two fixture-construction logic repairs were conservatively charged, both before the first full-scan row: random flanks extended the purported 35 window to 39 (both independent detectors agreed); the initial REPAIRED fixture gave no corner advantage over K0. Explicit inconsistent boundaries and an actual corner advantage corrected those fixtures; all controls reran. One metadata-only no-value precheck used id instead of the public-book schema's book field and was corrected before regeneration. No saved cohort or scientific result was changed. No subsequent wrong-value repair occurred. [REPAIRS.json](../results/repeat_map_instrument_redteam_20261030/REPAIRS.json). New presentation-only wrappers are **LATE_DESCRIPTIVE**, with no verdict/selection input: [PRESENTATION_SCOPE.json](../results/repeat_map_instrument_redteam_20261030/PRESENTATION_SCOPE.json).
+
+Trial order is frozen by SHA256 of canonical[746000000,cohort,trial], with its file hash in [FROZEN_ORDER.json](../results/repeat_map_instrument_redteam_20261030/FROZEN_ORDER.json). Timing 64 complete balanced blocks per archive measured 6.068 s/320 packets and 7.273 s/448 packets; full forecast 1120.432 s. This sized the run and was never a stop gate. All primary rows fit, with no prefix cut. [TIMING.json](../results/repeat_map_instrument_redteam_20261030/TIMING.json).
+
+## Full recount and audit
+
+Recounted **45,056 rows from 661 and 16,384 rows from 644**, preserving source/key/block joins and EN/FI metadata. These are 16,384 and 4096 source blocks respectively, with paired arms, not 61,440 independent observations. Field-by-field canonical comparisons cover R,J,M,S2,E8, all floor/joint/corner fields and occupancies;661 additionally has component/passage histograms and explicit point/E fields. For 644, point is compared with archived repeat_point and E with archived group_corner AND repeat_point. Its rows do not contain a component histogram: the histogram is newly rebuilt and UF/BFS checked, rather than falsely claimed as a comparison against a nonexistent archived field. [DISCREPANCIES.json](../results/repeat_map_instrument_redteam_20261030/DISCREPANCIES.json), [644_DERIVED_EVENT_COMPARISON.json](../results/repeat_map_instrument_redteam_20261030/644_DERIVED_EVENT_COMPARISON.json).
+
+All 661 aggregate event counts/intervals, R/J/M/S2/E8 central bands and pooled histograms agree canonically, pooled and by language;644 event counts and bands are checked too. The point is taken only from the committed passage_only receipt during this stage and matches **T=(363,111,252)**. The frozen pooled E contrast is 21 wins, 1 losses, n=16384, one-sided exact p≈5.4836273193E-6. Delayed-arm repair eligibility is independently recomputed with 661's historical denominator rule, without retuning. [REPLICATION.json](../results/repeat_map_instrument_redteam_20261030/REPLICATION.json), [RECOUNT_661.md](../results/repeat_map_instrument_redteam_20261030/RECOUNT_661.md), [RECOUNT_644.md](../results/repeat_map_instrument_redteam_20261030/RECOUNT_644.md).
+
+Independent direct physical encode/decode passes all **43 archived E carriers**, 44,161 characters. Slow Python passage rediscovery and both graph algorithms pass **111 packets**, including all 43, with declared IDs and arm/language coverage. True regeneration passes **40 distinct existing blocks**,20 per archive and 10 EN/10 FI within each, **128 full packet objects** and independently rescored rows. No new seeds/nulls were introduced. [AUDIT_IDS.json](../results/repeat_map_instrument_redteam_20261030/AUDIT_IDS.json), [AUDIT_PHYSICAL_SLOW.json](../results/repeat_map_instrument_redteam_20261030/AUDIT_PHYSICAL_SLOW.json), [SEED_REPLAY.json](../results/repeat_map_instrument_redteam_20261030/SEED_REPLAY.json).
+
+All six reader-side jobs/packets/rows hashes match the two committed manifests; both large packet files were streamed in place without copying. They are rechecked after the primary table rebuild. [INPUT_HASHES.json](../results/repeat_map_instrument_redteam_20261030/INPUT_HASHES.json).
+
+## Post hoc band split
+
+The supplied band split, its thresholds 45/66/95, the five L values and class-size statistics are post hoc. All 661/644 counts were exposed before freezing, so this does not create fresh confirmatory evidence. A bounded search of relevant committed repeat-map/R63/band notes found no prior matching banded/common-band table for these cohorts;741 already published its analogous table on a different cohort. No 744/745 notes/results were used. [BAND_NOVELTY_CHECK.json](../results/repeat_map_instrument_redteam_20261030/BAND_NOVELTY_CHECK.json).
+
+Archived 661 corners split as <45 /45–66 /67–95: **R63 0/1687/1354; K0 0/288/189**. The below 45 cell is necessarily zero because of the actual archived lower bound. Archived E splits are R63 0/0/1, K0 0/12/9. The inferred scalar/floor corner splits <45 /45–66 as **R63 58/137; K0 349/1521**. All five arms, both languages, exact event intervals, bin-conditional intervals and per-bin paired K0 tests are in [BAND_SPLIT.json](../results/repeat_map_instrument_redteam_20261030/BAND_SPLIT.json) and [BAND_SPLIT.md](../results/repeat_map_instrument_redteam_20261030/BAND_SPLIT.md).
+
+**banded_context_corner: K0_EDGE_LOST**. Against K0: 123 wins, 1507 losses, n=16384, one-sided exact p≈1.0000000000E+0. Against own null on both-in-band common blocks: 0 wins, 4 losses, n=167, one-sided exact p≈1.0000000000E+0. Across all matched null blocks: 35 wins, 10 losses, n=4096, one-sided exact p≈1.2354389230E-4.
+**group_corner: EDGE_HOLDS**. Against K0: 2929 wins, 365 losses, n=16384, one-sided exact p≈8.5841816825E-496. Against own null on both-in-band common blocks: 24 wins, 3 losses, n=167, one-sided exact p≈2.4616718292E-5. Across all matched null blocks: 740 wins, 18 losses, n=4096, one-sided exact p≈5.8788056187E-193.
+
+The labels use the same frozen one-sided exactp<.01 rule. Six favorable discordances can only givep=1/64; seven can give 1/128. Necessary-test cap 2^(-n) and fixed-marginal independent-plugin/maximally nested paired tables were saved **before** reading the test tables at actual and both-in-band n, pooled and by language. Tiny IEEE underflow outputs are explicitly marked; the exact exponent is retained. A report-only arbitrary-integer evaluation supplies exact reduced rational tails and 45-digit decimal presentations, with identical decisions; numeric float 0 is never called exact zero. These are reachability caps, not 80% power guarantees or an assumption of independent roles. [NECESSARY_TEST_CAPS.json](../results/repeat_map_instrument_redteam_20261030/NECESSARY_TEST_CAPS.json), [EXACT_PRIMARY_TAILS.json](../results/repeat_map_instrument_redteam_20261030/EXACT_PRIMARY_TAILS.json), [BAND_TESTS.md](../results/repeat_map_instrument_redteam_20261030/BAND_TESTS.md).
+
+On 644, original-in/null-out blocks send **2694 nulls below 45** and **0 above 95**. The original/null both-in-band cell has n=167, with archived corner discordances 24:3. A null below 45 cannot reach the archived corner because 45 is a real predicate. For the separately inferred≤66 corner, low S2 alone helps but b and floors still matter: below-band nulls have b-pass 168/3816, five-floor passes 2506, and their conjunction produces 124 context corners. These are descriptive cross-tabs, not causal effects. [NULL_BAND_CROSS_644.json](../results/repeat_map_instrument_redteam_20261030/NULL_BAND_CROSS_644.json), [NULL_BAND_CROSS_644.md](../results/repeat_map_instrument_redteam_20261030/NULL_BAND_CROSS_644.md).
+
+**K0 own-null is unavailable:**644 jobs explicitly set null=false for K0 and contain no K0_NULL rows. Creating one would be a forbidden new draw. This genuine missing-data subcomparison is not replaced by another arm's null. The R63 label is evaluable using its actual 4096 own nulls. The supplemental archived-row-only IRREG_R6_3, WF11 and pair-action tables all completed, in 15.224 s; none was skipped. Each role has 512 common original/null blocks. Their original-in/null-below counts are 311,254,293 CAGE and 326 HINGE, with no corresponding above 95 exit. Both-in-band original:null discordances are 1:0 on 26 IRREG blocks,0:1 on 14 WF11 blocks,0:4 on 41 CAGE blocks and 1:6 on 38 HINGE blocks. These are report-only inherited fields/reductions, not an independent recount or passing control credit for the parent studies. [EXTRA_ARCHIVED_BAND_CROSS.json](../results/repeat_map_instrument_redteam_20261030/EXTRA_ARCHIVED_BAND_CROSS.json). Every primary band contrast has 2000 whole-paired-block resamples, pooled/by language, carrying the paired roles together. [BAND_BOOTSTRAP.json](../results/repeat_map_instrument_redteam_20261030/BAND_BOOTSTRAP.json).
+
+## Report-only detector sensitivity
+
+After controls and recounts, the standard JSON loader opened the raw Eye file **once**, dropped c0 and ran the independent deterministic detector; no raw hash/body dump, language scoring or fitted key. T24 first matched exactly. There is no unexamined Eye prediction or holdout claim. All later use is the receipt. [EYE_ACCESS_DECLARATION.json](../results/repeat_map_instrument_redteam_20261030/EYE_ACCESS_DECLARATION.json), [EYE_L_RECEIPT.json](../results/repeat_map_instrument_redteam_20261030/EYE_L_RECEIPT.json).
+
+|L|T.R|T.J|T.M|Nontrivial component histogram|
+|---:|---:|---:|---:|---|
+|22|395|109|286|{'2': 30, '3': 26, '4': 30, '5': 5, '6': 16, '8': 2}|
+|23|384|109|275|{'2': 41, '3': 15, '4': 30, '5': 5, '6': 16, '8': 2}|
+|24|363|111|252|{'2': 41, '3': 17, '4': 35, '5': 18}|
+|25|363|111|252|{'2': 41, '3': 17, '4': 35, '5': 18}|
+|26|333|131|202|{'2': 88, '3': 15, '4': 28}|
+
+**DEFINITION_SENSITIVE**, broken L=['24', '25', '26']. All **512** complete common K0/R63/R80 blocks fit the frozen order, with language counts{'en': 240, 'fi': 272}. The rule requires Eye J above R63 q 97.5 and inside K0 central 95 at every L marginally. Full R/J/M medians/central 95, placements and the same summaries within each packet's fixed L24 archived corner are reported; no L-specific corner reselection. [SENSITIVITY.json](../results/repeat_map_instrument_redteam_20261030/SENSITIVITY.json), [SENSITIVITY_TABLES.md](../results/repeat_map_instrument_redteam_20261030/SENSITIVITY_TABLES.md). This is report-only and changes no scoreboard automatically.
+
+|L|Eye J|K0 J q97.5|R63 J q97.5|
+|---:|---:|---:|---:|
+|22|109|123|87|
+|23|109|120|86|
+|24|111|109|86|
+|25|111|103|85|
+|26|131|99|80|
+
+Every L retains Eye J above the R63 upper band. Failures 24/25/26 come from Eye J exceeding K0's upper band in this frozen 512-block subset; at 24 the gap is only 2 classes. The finite-subset endpoint matters: this is not a disagreement with the full 16,384-row recount or a claim that R63 begins fitting at another L.
+
+## Report-only per-packet class-size census
+
+Eye has 2:41,3:17,4:35,5:18, **mean 363/111=3.27027027**, maximum 5. This is one observation, not an estimated rate. The table gives each 661 arm's marginal maximum≤5 event, exact 95 interval, median per-packet mean class size and central 95 band. Empty maps have undefined R/J and are counted separately; maximum≤5 itself includes empty maps. The joint J≥111 event prevents mistaking empty graphs for an Eye-like class census.
+
+|Arm|Maximum≤5 count|n|Exact95 interval|Median per-packet mean size|Central95|Empty maps|Maximum≤5 AND J≥111 count|
+|---|---:|---:|---|---:|---|---:|---:|
+|K0|444|16384|[0.024667027920430705, 0.029701958524238063]|5.309859154929577|[3.0823529411764707, 9.333333333333334]|11|72|
+|R_6_3|5098|16384|[0.30407168714230925, 0.31830986024550967]|6.083333333333333|[2.0, 9.473684210526315]|1655|34|
+|R_8_0|648|4096|[0.14715198628765666, 0.16974409055464393]|4.985294117647059|[2.0, 9.870967741935484]|45|75|
+|R_6_2|1068|4096|[0.24734923591592717, 0.27447720046199703]|5.902439024390244|[2.0, 9.709677419354838]|283|16|
+|R_4_3|1292|4096|[0.3012126333934179, 0.3299104458955384]|6.046511627906977|[2.0, 9.4375]|424|6|
+
+**0 of 5450 archived 661 corner rows have maximum class≤5**, including 0 of all 43 E carriers. These are paired arm rows, not 5450 independent source blocks. Per-arm zero-event upper 95 bounds are 0.7704% K0,0.1212% R63,1.5641% R80,0.3585% R62 and 0.5483% R43; zero is a bound, not a population-zero rate. This posthoc conditional class-size gap receives no automatic weight or family exclusion.
+
+For every arm/language and for corners/E separately, [CLASS_SIZE_CENSUS.json](../results/repeat_map_instrument_redteam_20261030/CLASS_SIZE_CENSUS.json) gives median counts at sizes 2..9 and 10+, median classes>5, mean-size median/central 95 and exact distribution-free median confidence intervals, and both maximum≤5 event intervals. The 644 own nulls and other saved references are included. Zero observations are upper confidence bounds, not population-zero rates. [CLASS_SIZE_TABLES.md](../results/repeat_map_instrument_redteam_20261030/CLASS_SIZE_TABLES.md). These conditional source/key/detector distributions do not establish a causal source property; the keep-the-source nulls share the planted source and much protected structure. Their draws are feasibility-conditioned and have no certified mixing claim.
+
+## Validation, scope and unbuilt ideas
+
+All primary tables/finalizers were rebuilt from serialized owned rows in a fresh empty directory with canonical JSON and Markdown agreement. This includes 2000-draw block-resample contrasts, class census, sensitivity placements and both band conventions. All frozen measurement/control files remain byte-identical. The first compiler invocation did not explicitly pin its compiler-managed transient TMPDIR, so that initial transient-file containment is not certified; subsequent entry points and reproduction pin owned temporary/cache paths. This administrative scope limitation changes no measurement. [SCOPE_LIMITS.json](../results/repeat_map_instrument_redteam_20261030/SCOPE_LIMITS.json); [EMPTY_REBUILD.json](../results/repeat_map_instrument_redteam_20261030/EMPTY_REBUILD.json); reproduction [REPRODUCE.md](../results/repeat_map_instrument_redteam_20261030/REPRODUCE.md); ignored bulk hashes/sizes [GENERATED_MANIFEST.json](../results/repeat_map_instrument_redteam_20261030/GENERATED_MANIFEST.json).
+
+The lead alone applies any frozen scoreboard update after review. The replication result does not reverse 661. A K0_EDGE_LOST or CROSSING_ONLY label must be read with its exact definition; the supplied≤66 premise is not the gate that generated 661/644/632's archived corner edge. No recovery gate was run or changed; the 98%-plus-proven-equivalence rule remains intact. No private fixture/historical answer, game/save/login, contact/external research post, installation, unrelated process, system/power setting or power/event log was used.
+
+Unbuilt ideas, ranked by cheapness times plausibility:
+
+1. Audit the committed corner-definition lineage and identify exactly which gate each existing Context scoreboard row refers to; use only committed code/protocols and repair no historical receipt.
+2. On existing synthetic packets, census true plaintext equality-component sizes before encryption and compare to detector-derived sizes, conditioning on J rather than declaring a causal explanation.
+3. Extend the frozen L22..26 comparison to all 4096 already available common blocks and quantify endpoint variability using the saved Eye L receipt; no new Eye read, cohort or key search.
+
+NEXT: Audit the committed corner-definition lineage and resolve which gate the Context scoreboard intends.

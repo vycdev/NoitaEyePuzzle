@@ -1,0 +1,106 @@
+{
+  "conventions": {
+    "banded_context_corner": {
+      "cap": {
+        "arm_events": 167,
+        "baseline_events": 0,
+        "independent_plugin": {
+          "both": 0,
+          "losses": 0,
+          "p": 5.345529420184391e-51,
+          "reachable_at_fixed_margins": true,
+          "wins": 167
+        },
+        "maximally_nested": {
+          "both": 0,
+          "losses": 0,
+          "p": 5.345529420184391e-51,
+          "reachable_at_fixed_margins": true,
+          "wins": 167
+        },
+        "minimum_favorable_discordances": 7,
+        "n": 167,
+        "unconstrained_minimum_p": 5.345529420184391e-51,
+        "underflow_if_zero": false
+      },
+      "field": "banded_context_corner",
+      "label": "K0_EDGE_LOST",
+      "own_null_all_common": {
+        "both": 0,
+        "losses": 10,
+        "n": 4096,
+        "neither": 4051,
+        "p": 0.00012354389230040397,
+        "wins": 35
+      },
+      "vs_K0": {
+        "both": 14,
+        "losses": 1507,
+        "n": 16384,
+        "neither": 14740,
+        "p": 1.0,
+        "wins": 123
+      },
+      "vs_own_null_in_band_common": {
+        "both": 0,
+        "losses": 4,
+        "n": 167,
+        "neither": 163,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "group_corner": {
+      "cap": {
+        "arm_events": 167,
+        "baseline_events": 0,
+        "independent_plugin": {
+          "both": 0,
+          "losses": 0,
+          "p": 5.345529420184391e-51,
+          "reachable_at_fixed_margins": true,
+          "wins": 167
+        },
+        "maximally_nested": {
+          "both": 0,
+          "losses": 0,
+          "p": 5.345529420184391e-51,
+          "reachable_at_fixed_margins": true,
+          "wins": 167
+        },
+        "minimum_favorable_discordances": 7,
+        "n": 167,
+        "unconstrained_minimum_p": 5.345529420184391e-51,
+        "underflow_if_zero": false
+      },
+      "field": "group_corner",
+      "label": "EDGE_HOLDS",
+      "own_null_all_common": {
+        "both": 18,
+        "losses": 18,
+        "n": 4096,
+        "neither": 3320,
+        "p": 5.87880561873682e-193,
+        "wins": 740
+      },
+      "vs_K0": {
+        "both": 112,
+        "losses": 365,
+        "n": 16384,
+        "neither": 12978,
+        "p": 0.0,
+        "wins": 2929
+      },
+      "vs_own_null_in_band_common": {
+        "both": 18,
+        "losses": 3,
+        "n": 167,
+        "neither": 122,
+        "p": 2.4616718292236328e-05,
+        "wins": 24
+      }
+    }
+  },
+  "definition_conflict": "archived corner already requires45<=S2<=95; task scalar/floor<=66 corner is separately labelled, never substituted into661",
+  "scoreboard": "lead review only; no automatic weight applied"
+}
