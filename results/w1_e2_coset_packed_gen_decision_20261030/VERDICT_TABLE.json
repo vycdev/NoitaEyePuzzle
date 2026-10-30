@@ -1,0 +1,29 @@
+{
+  "frozen_before_new_solve": true,
+  "ordered": [
+    [
+      "REFUTED_GEN",
+      "powered GEN proves UNSAT"
+    ],
+    [
+      "REFUTED_G83",
+      "G83 proves UNSAT and GEN is SAT or unpowered"
+    ],
+    [
+      "SURPRISING",
+      "powered SAT and add-one p <= .01"
+    ],
+    [
+      "WEAK",
+      "powered SAT and .01 < p <= .05"
+    ],
+    [
+      "UNINFORMATIVE",
+      "SAT with p > .05, or any unresolved UNKNOWN"
+    ],
+    [
+      "sensitivity",
+      "If arm verdicts differ, final verdict is WEAK at most; refutations are arm independent"
+    ]
+  ]
+}

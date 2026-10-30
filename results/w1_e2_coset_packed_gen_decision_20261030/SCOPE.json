@@ -1,0 +1,91 @@
+{
+  "TC": {
+    "c": 0.015673386,
+    "level": 3,
+    "m": 16
+  },
+  "cap_seconds": 14400,
+  "exponents": [
+    -5,
+    1,
+    2,
+    8
+  ],
+  "freeze": "SCOPE before all solves; solver pins before fresh pilot generation; FREEZE including null rates before target opening",
+  "geometry": [
+    20,
+    21,
+    22,
+    20
+  ],
+  "lane": 1,
+  "main_counts": {
+    "level2": 64,
+    "level3": 256
+  },
+  "owned_paths": [
+    "results/w1_e2_coset_packed_gen_decision_20261030",
+    "scripts/w1_e2_coset_packed_gen_decision_20261030.py",
+    "scripts/w1_e2_coset_packed_generators_20261030.cjs",
+    "notes/W1_E2_COSET_PACKED_GEN_DECISION_20261030.md",
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "research-map.html"
+  ],
+  "p": "(1 + K0 joint SAT count)/(1 + arm size); joint = componentwise survival AND decider SAT",
+  "pending_policy": "Fold all safe incoming rows; do not touch named running-step paths",
+  "pilot_counts": {
+    "K0": 32,
+    "POS83": 32,
+    "POSGEN": 32
+  },
+  "power": "G83 POS83>=31; GEN POS83>=31 and POSGEN>=31 and <=1 UNKNOWN/96. G83-only fallback allowed.",
+  "prohibited_running_steps": [
+    496,
+    504,
+    501,
+    502,
+    503
+  ],
+  "seeds": {
+    "main_level3": 510100000,
+    "pilot_K0": 510000000,
+    "pilot_POS83": 510010000,
+    "pilot_POSGEN": 510020000,
+    "sensitivity_level2": 510200000
+  },
+  "solve_cap_seconds": 120,
+  "stage0_cap_seconds": 1200,
+  "start_utc": "2026-10-30T05:13:16+00:00",
+  "step": 510,
+  "synthetic_until_stage4": true,
+  "target": "Only four previously sealed W1 to E2 maps; no body decode",
+  "unknown_null_policy": "Report UNKNOWN separately; p uses requested SAT count with conservative (SAT+UNKNOWN) bound alongside it. Any null UNKNOWN prevents a SURPRISING or WEAK significance claim.",
+  "verdict_table": [
+    [
+      "REFUTED_GEN",
+      "powered GEN proves UNSAT"
+    ],
+    [
+      "REFUTED_G83",
+      "G83 proves UNSAT and GEN is SAT or unpowered"
+    ],
+    [
+      "SURPRISING",
+      "powered SAT and add-one p <= .01"
+    ],
+    [
+      "WEAK",
+      "powered SAT and .01 < p <= .05"
+    ],
+    [
+      "UNINFORMATIVE",
+      "SAT with p > .05, or any unresolved UNKNOWN"
+    ],
+    [
+      "sensitivity",
+      "If arm verdicts differ, final verdict is WEAK at most; refutations are arm independent"
+    ]
+  ],
+  "workers": 1
+}

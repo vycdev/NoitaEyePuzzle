@@ -1,0 +1,60 @@
+# W1→E2 cycle-packed GEN decision — step 510
+
+**UNINFORMATIVE. No readable unknown text appeared or was sought.** The Eye results are componentwise **SAT** (necessary survival only), G83 **SAT**, GEN **SAT**. Every SAT completion replays all four original maps exactly; no completion was used to decode a body. Main add-one p-values are G83 **0.0622568093385214**, GEN **0.09727626459143969**; sensitivity values are **0.1076923076923077**, **0.15384615384615385**. Both arms give **UNINFORMATIVE**. This is a finite coset compatibility decision conditional on these passages and the frozen null, not plaintext recovery, cipher identification, a family exclusion, SIGNAL, or owner recovery-gate credit.
+
+## Scope, sequence and preservation
+
+Start **2026-10-30T05:13:16+00:00**, four-hour measured-awake cap. UTC elapsed is charged conservatively on the owner-described never-sleeping Mac. [CLOCK](../results/w1_e2_coset_packed_gen_decision_20261030/CLOCK.jsonl) records a check before each stage and a checkpoint after each. Stage 0 completed within 20 minutes. [SCOPE](../results/w1_e2_coset_packed_gen_decision_20261030/SCOPE.json) and the ordered [verdict table](../results/w1_e2_coset_packed_gen_decision_20261030/VERDICT_TABLE.json) were written before any new solve. All 12 inherited source/receipt pins and the 654-byte arrow payload hash matched. The payload SHA-256 is `5456670af70a5789a016ccd413898aad96d77ee63490fbe0795d3a2d33d67de2`. Stage 0 hashed its bytes without decoding them. Stage 4 read and decoded this seal exactly once; the exclusive TARGET_OPEN marker prevents a second call. No MAPS.json reader was rerun, no other Eye map was read, and no arrow values were printed. The original step210 reader, its pins and the step483 seal remain unchanged. As step483 already documented, these passages were historically exposed; this is no claim of a previously unseen target.
+
+The original geometry, offsets k=(-5,1,2,8), map sizes 20/21/22/20, shared 25-character core and 3/2-character prefixes are unchanged. [GEOMETRY](../results/w1_e2_coset_packed_gen_decision_20261030/GEOMETRY.json) copies only the inherited metadata. Owned paths are listed in SCOPE. No write was made to step 483 or to the five named running-step paths. All new temporary/cache/bulk writes are under this step's ignored generated directory. AGENTS.md did not grow. No private fixture, historical answer, raw Eye body, game/saves/login, download/installation, contact/external post, unrelated-process intervention, settings or power/event logs were accessed.
+
+## Exact cycle-packing theorem and implementation
+
+Use distinct vertex roles s(x), the physical site labelled x, and o(z), the physical preimage h^(-1)(z). The arrow x→z in map i imposes o(z)=g^(k_i)(s(x)). Each edge therefore joins positions in the same cycle of g; following a path proves that every connected component lies within one g-cycle. This does not require different components to occupy different cycles, nor does the repeated numeral in s(x) and o(x) equate those roles.
+
+Choose a spanning tree in each bipartite component and lift its edge increments to integer potentials a(v), with root potential 0. For every edge u→v of increment k, the closure residual is a(u)+k−a(v). Let D be the gcd of the absolute residuals, including D=0 when every residual is zero. A cycle length L satisfies every edge precisely when L divides D (every positive L divides 0). The coordinate of each vertex is then a(v)+shift modulo L. Local admissibility also requires distinct site vertices to have distinct residues and distinct output vertices to have distinct residues; cross-role coincidence is permitted. These conditions are precomputed for every L=1..N.
+
+The exact search fixes a deterministic component order. It assigns each component either to an already occupied cycle of admissible length L, enumerating every legal shift, or to a new cycle with every admissible L consistent with the total site budget. Occupancy is stored as two bitmasks, one for sites and one for output preimages. A placement is allowed precisely when its corresponding masks do not intersect the masks already in that cycle. The sum of occupied cycle lengths may not exceed N. Remaining sites are filled by singleton cycles, which is equivalent to choosing a full partition of N: any entirely unconstrained cycles can be replaced by singleton cycles without affecting any arrow. G83 uses step 483's unchanged independently validated packing solver, and a verified G83 witness is also an immediate GEN witness.
+
+**Soundness.** Allocate the chosen cycle coordinate slots, fill all unused slots with the unused site labels, and define g as successor in each cycle. Assign h at the coordinate of o(z) to z. Separate site/output injectivity makes these assignments well-defined and injective; fill the remaining h images arbitrarily. Each edge then has exactly the required displacement, hence h(g^(k_i)(x))=z for every original arrow. Explicit independent permutation-power replay is required before any SAT result is accepted.
+
+**Completeness.** Any legal h,g pair supplies a cycle length, coordinate and shift for every component. Its lengths pass closure and local injectivity, and its placements pass the two mask checks. The search enumerates those choices. Each cycle's origin may be rotated so the first assigned component has shift0. Cycles are named in first-use order, removing permutations of equal-length cycle labels. Existing cycles with identical length and occupancy are equivalent for all future components and visited once. These symmetry reductions preserve at least one representative of every completion. Thus exhausted search is UNSAT; a deadline is UNKNOWN. There is no cap on cycle lengths or number of occupied cycles beyond N.
+
+## Solver gate and power pilot
+
+[CONTROLS](../results/w1_e2_coset_packed_gen_decision_20261030/CONTROLS.json): **2109 cases, 0 mismatches**, including all 36 N3 and 576 N4 h,g plants with the inherited partial domains; all1,296 complete N3 four-map tuples; 200 inherited seeded N5/N6 plants/random injections; and the N3 strict-improvement supplement. Both inherited G83 routes agree with exhaustive truth. Direct GEN finished and agreed in **2109** cases, and all SAT witnesses replay. The strict supplement has every component admitting length 3 but G3 UNSAT and GEN SAT, establishing the distinction between local survival and a global completion. Ten finalizer tests cover both refutations, UNKNOWN, G83-only fallback and new p cutoffs. The old step 483 finalizer is reused through a threshold adapter for definite SAT branches; the newly ordered protocol governs refutation and UNKNOWN precedence.
+
+The [solver freeze](../results/w1_e2_coset_packed_gen_decision_20261030/SOLVER_FREEZE.json) preceded fresh pilot generation. Namespace 510000000 supplies K0 seeds 510000000..031, POS83 seeds 510010000..031 and POSGEN seeds 510020000..031. Every search has 120 seconds and one worker. GEN passed all 64 applicable positive plants and had **0/96 UNKNOWN**; POS83 G83 passed **32/32**, so both deciders are powered. POSGEN need not satisfy G83, because arbitrary permutations can have several cycles.
+
+|Arm|Componentwise survival|G83 SAT|GEN SAT|
+|---|---|---|---|
+|pilot K0|4/32; U=0|1/32; U=0|4/32; U=0|
+|pilot POS83|32/32; U=0|32/32; U=0|32/32; U=0|
+|pilot POSGEN|32/32; U=0|10/32; U=0|32/32; U=0|
+|K0_L2|9/64; U=0|6/64; U=0|9/64; U=0|
+|K0_L3|24/256; U=0|15/256; U=0|24/256; U=0|
+
+The largest fresh-pilot GEN time was **0.010476s**, versus the inherited direct solver's 120-second timeouts; largest G83 time was **0.002493s**. Each instance's measured timing and witnesses are retained in ignored PILOT_ROWS/MAIN_ROWS; compact totals are in [TIMING](../results/w1_e2_coset_packed_gen_decision_20261030/TIMING.json). The new solver's failure mode remains UNKNOWN at its cap, even though none occurred here.
+
+The [independent audit](../results/w1_e2_coset_packed_gen_decision_20261030/INDEPENDENT_AUDIT.json) regenerated 36 K0 packets exactly and independently replayed 7,884 synthetic characters in both directions, rebuilding every action from its raw eight-swap tape. All 64 positive packets regenerated exactly. Fresh direct GEN comparisons use a separate 0.1-second search cap; all 96 calls were UNKNOWN, so they supply no additional direct-comparison evidence. These diagnostic timeouts change no frozen score. The substantive direct comparison is the 2,109 finished small controls.
+
+## Main null, sensitivity and single Eye result
+
+The prospective [main protocol](../results/w1_e2_coset_packed_gen_decision_20261030/MAIN_PROTOCOL.json) fixed 256 K0 level 3 cases at 510100000 and 64 level 2 cases at 510200000, each alternating English/Finnish 50/50. The RA12 eight-swap key factory, source loader, geometry extraction and no-double/re-encryption checks are step 483's original code. The wrapper compiles that exact pinned source at its original filename; level 3 is unchanged, and level 2 replaces only the one literal TC level. No generator settings were chosen using the target. As inherited, TC uses m16,c=.015673386, public-book windows, and rejection until the specified geometry and map sizes hold. Attempts total **13063** at level 3 and **2796** at level 2. This conditions on a modified natural-text geometry and size prior, not all possible Eye sources, keys or the full nine-message opening structure. The source books are inherited, not fresh independent books.
+
+[FREEZE](../results/w1_e2_coset_packed_gen_decision_20261030/FREEZE.json), containing the null survival rates, all source/solver/input pins, pilot outcome and verdict rules, was written before Stage 4. Every null was scored by componentwise,G83,GEN; all finished. Global SAT implies componentwise survival, and the reported joint counts verify this per packet rather than multiplying marginal rates. The componentwise column is a necessary screen, not an independently certified h,g completion. It adds no new independent evidence when a global completion is SAT.
+
+The single authorized Eye results are **componentwise SAT, G83 SAT, GEN SAT**. Witnesses are saved only in an ignored sealed receipt, hashed in [TARGET](../results/w1_e2_coset_packed_gen_decision_20261030/TARGET.json), and were never applied to any body. For a SAT result, p=(1+joint-null-SAT)/(N+1); sensitivity uses 65 rather than 257.
+
+|Null arm|Componentwise p (descriptive)|G83 p|GEN p|Arm verdict|
+|---|---|---|---|---|
+|K0_L2|0.153846154|0.107692308|0.153846154|UNINFORMATIVE|
+|K0_L3|0.097276265|0.062256809|0.097276265|UNINFORMATIVE|
+
+Ordered verdicts: GEN UNSAT refutes GEN; otherwise G83 UNSAT with GEN SAT/unpowered refutes G83; powered SAT with p≤.01 is SURPRISING, .01<p≤.05 is WEAK, p>.05 or unresolved UNKNOWN is UNINFORMATIVE. If arm verdicts flip, final strength is WEAK at most. Both arms here are **UNINFORMATIVE**. Null UNKNOWN counts are 0, so requested SAT-count p and the conservative SAT+UNKNOWN bounds coincide. These conditional Monte Carlo ranks do not assert that the frozen null is the true Eye-generating law.
+
+## Delivery
+
+Safe pending rows are folded verbatim with hashes in [LEDGER_FOLD](../results/w1_e2_coset_packed_gen_decision_20261030/LEDGER_FOLD.json); named running-step paths are excluded if present. The daily summary contains five plain-English sentences. The existing saved-map research node is updated rather than adding a duplicate calibration node. Reproduction commands, dependencies, seeds and one-use target restrictions are in [REPRODUCE](../results/w1_e2_coset_packed_gen_decision_20261030/REPRODUCE.md). Generated bulk is ignored and inventoried by size/SHA-256. One-worker pools were fixed throughout; nice+10 was denied once by the sandbox and no escalation was attempted. Required map/artifact checks and Git delivery are recorded separately. All historical sources, receipts and owner recovery-gate provisions remain intact.
+
+NEXT: Develop and power-test a shared-action state-path consistency check on fresh synthetic passages that already admit a global coset completion; keep all Eye inputs sealed.

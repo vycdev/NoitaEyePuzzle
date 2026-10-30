@@ -1,0 +1,157 @@
+{
+  "frozen_before_target": true,
+  "input_sha256": "ff3d322406e3cff91f804410f3d3d9674e7406ea1f031c1e24f8467656099d05",
+  "main_protocol": {
+    "cap_seconds": 120,
+    "languages": "alternating en,fi, exactly 50/50",
+    "main": {
+      "TC_level": 3,
+      "count": 256,
+      "seed": 510100000
+    },
+    "mode": "BOTH",
+    "sensitivity": {
+      "TC_level": 2,
+      "count": 64,
+      "seed": 510200000
+    },
+    "solver_freeze_sha256": "4f22975c1ee52cc417f4b0a310cb5bb44f82eb70b4d74444350a0ab8fbb1b35c",
+    "verdict_table_sha256": "7d8b71ee63f17559b66efc1257a6e5511ea590339d41a2944c594fa4ba85dccd",
+    "workers": 1
+  },
+  "main_sha256": "c345ff417af13bddb78e5abe145f43026eac569811fff1cfd32d4deed9cae13a",
+  "null_summary": {
+    "K0_L2": {
+      "G83": {
+        "SAT": 6,
+        "UNKNOWN": 0,
+        "UNRESOLVED": 0,
+        "UNSAT": 58,
+        "n": 64,
+        "rate": 0.09375
+      },
+      "GEN": {
+        "SAT": 9,
+        "UNKNOWN": 0,
+        "UNRESOLVED": 0,
+        "UNSAT": 55,
+        "n": 64,
+        "rate": 0.140625
+      },
+      "componentwise": {
+        "SAT": 9,
+        "UNKNOWN": 0,
+        "UNRESOLVED": 0,
+        "UNSAT": 55,
+        "n": 64,
+        "rate": 0.140625
+      },
+      "seconds": {
+        "G83": {
+          "max": 0.0012672499287873507,
+          "total": 0.00772645918186754
+        },
+        "GEN": {
+          "max": 0.0013277919497340918,
+          "total": 0.031852286076173186
+        },
+        "componentwise": {
+          "max": 0.020825832965783775,
+          "total": 0.634816458914429
+        }
+      }
+    },
+    "K0_L3": {
+      "G83": {
+        "SAT": 15,
+        "UNKNOWN": 0,
+        "UNRESOLVED": 0,
+        "UNSAT": 241,
+        "n": 256,
+        "rate": 0.05859375
+      },
+      "GEN": {
+        "SAT": 24,
+        "UNKNOWN": 0,
+        "UNRESOLVED": 0,
+        "UNSAT": 232,
+        "n": 256,
+        "rate": 0.09375
+      },
+      "componentwise": {
+        "SAT": 24,
+        "UNKNOWN": 0,
+        "UNRESOLVED": 0,
+        "UNSAT": 232,
+        "n": 256,
+        "rate": 0.09375
+      },
+      "seconds": {
+        "G83": {
+          "max": 0.002247750060632825,
+          "total": 0.022691171383485198
+        },
+        "GEN": {
+          "max": 0.0012322920374572277,
+          "total": 0.11658796609845012
+        },
+        "componentwise": {
+          "max": 0.0164191669318825,
+          "total": 2.3317653849953786
+        }
+      }
+    }
+  },
+  "pilot_sha256": "e83d131c02b13706d6d30a36e04dfb69da87ef6a53becec6952fe2f2e1da8c6a",
+  "solver_freeze": {
+    "before_fresh_pilot_generation": true,
+    "scope_sha256": "ecae4008d1323ec5a24ad1b12e66af657137cfe8a02e3fc6945e3a5c15efd4fa",
+    "sha256": {
+      "scripts/w1_e2_coset_packed_gen_decision_20261030.py": "326f0348d155165cb8a5918e80a1f81d91d548362eb9e9618917c6b426379629",
+      "scripts/w1_e2_coset_packed_generators_20261030.cjs": "d236f1857a8b0cac318bf765f32ebacc5f41ce39f496673eb2a96c25361c0c4e"
+    },
+    "solver": "exact explicit component cycle/length/shift search; G83 shortcut; one worker; 120s/case; no target tuning"
+  },
+  "source_sha256": {
+    "results/coset_finite_cycle_certificates_20261029/finite210.py": "8018a6f3b51b8b87285f04a7038637cb30d73b5b627a40c02e63b4f1d0f8fdd5",
+    "results/coset_finite_cycle_certificates_20261029/run210.py": "f04b8079d76fb8fc03217a5771f703e0146c6c7636bc3bd716c82733ad5920b6",
+    "results/key_source_two_lever_corner_20261030/tc109.cjs": "f06c6ec2ef93f2f4e5c4788f8788d78060a91d8e165e7c0dad0c55c6371b9937",
+    "results/marathon18_late_resync_20261029/encoders.cjs": "0dc92d14014a7af9fca18ddb41d4eef5f3030c155eea834ed1d31cc915173880",
+    "results/marathon22_s2_late_returns_20261030/encoders.cjs": "21ad64b67912a1bb097acd661cc0731fbe1499f3e02c89bbaf07e1eea2583048",
+    "results/w1_e2_coset_global_completion_20261030/ARROW_SEAL.json": "0c9519dc8a02e3095eb88f0ac8b0e158ed3991c149449d2b69074d49fed41f7c",
+    "results/w1_e2_coset_global_completion_20261030/CONTROLS.json": "e98fdf06eb06dad97984a7a6d8ba09010b63d12e42e31fcf8983d95cf7ac12a1",
+    "results/w1_e2_coset_global_completion_20261030/GEOMETRY.json": "5c38bb5983e776d1265ed3f0d478d40a6a9b325befd1444152b0c1ae57299702",
+    "results/w1_e2_coset_global_completion_20261030/INDEPENDENT_AUDIT.json": "300e5bfc7ad0ca4c513bdcac8efc35add993d028c830b8beb7dd404d91ee7055",
+    "scripts/passage_map_group_structure_20261029.cjs": "2647e09aa3b687c1d0c7b7f44718d749152515fc28f3dd2f871c29e4d24672b1",
+    "scripts/w1_e2_coset_global_completion_20261030.py": "17dc4ca30976aa6492c89527d5414df1b3280ab7bc911a79b6bf854e93d13f8a",
+    "scripts/w1_e2_coset_global_generators_20261030.cjs": "bb231f20084b511d3573bbd6e851f8124a00dae795b66c07aa5badfcbf0ed91e"
+  },
+  "target_payload_decodes": 0,
+  "utc": "2026-10-30T05:17:33.463686+00:00",
+  "verdict_table": [
+    [
+      "REFUTED_GEN",
+      "powered GEN proves UNSAT"
+    ],
+    [
+      "REFUTED_G83",
+      "G83 proves UNSAT and GEN is SAT or unpowered"
+    ],
+    [
+      "SURPRISING",
+      "powered SAT and add-one p <= .01"
+    ],
+    [
+      "WEAK",
+      "powered SAT and .01 < p <= .05"
+    ],
+    [
+      "UNINFORMATIVE",
+      "SAT with p > .05, or any unresolved UNKNOWN"
+    ],
+    [
+      "sensitivity",
+      "If arm verdicts differ, final verdict is WEAK at most; refutations are arm independent"
+    ]
+  ]
+}

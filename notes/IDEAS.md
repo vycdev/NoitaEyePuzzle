@@ -1,3 +1,22 @@
+On October 30, 2026, we built a faster exact checker for whether four published Eye passages can share two hidden rearrangement rules.
+It agreed with all 2,109 small examples whose answers were known exactly.
+It then found valid rules for all 64 made-up positive examples, with no unfinished results.
+The real passages passed both global checks, but comparable examples from the reference cipher passed often enough that neither the main comparison nor the sensitivity check was surprising.
+No readable unknown text appeared, and no message body was decoded.
+
+## Step510 W1→E2 packed GEN decision — October30,2026
+
+|Date / Tier / ID|Hypothesis and test|Result and limits|
+|---|---|---|
+|2026-10-30 / Tier1 /510-controls|Exact component cycle-length/shift packing with separate all-different site/output preimages.|PASS2,109 controls,0 mismatches;2,109 direct GEN finishes agree; N3 strict supplement G3 UNSAT/GEN SAT; every SAT witness replayed.|
+|2026-10-30 / Tier1 /510-power|Fresh namespace510000000;32 K0/32 POS83/32 POSGEN;120s,one worker.|BOTH powered. K0 component/G83/GEN=4/1/4; POS83=32/32/32; POSGEN=32/10/32. UNKNOWN0/96 GEN; max GEN0.010476s.|
+|2026-10-30 / Tier1 /510-null|Freeze256 level3 and64 level2 K0 sets, EN/FI50/50, inherited geometry and RA12/TC factory.|L3 component/G83/GEN=24/15/24 of256; L2=9/6/9 of64; all UNKNOWN0. Geometry/size-conditioned inherited-book prior, not universal cipher/source law.|
+|2026-10-30 / Tier1 /510-eye|Open only sealed four maps once after FREEZE; no body decode.|**UNINFORMATIVE:** component SAT (necessary survival), G83 SAT, GEN SAT; main pG83=0.0622568093385214,pGEN=0.09727626459143969; sensitivity=0.1076923076923077/0.15384615384615385. Witnesses replay all arrows. No readable text, recovery credit, SIGNAL or family exclusion. [Report](W1_E2_COSET_PACKED_GEN_DECISION_20261030.md).|
+
+NEXT: Develop and power-test a shared-action state-path consistency check on fresh synthetic passages that already admit a global coset completion; keep all Eye inputs sealed.
+
+## Previous daily summary retained
+
 On October 30, 2026, we tested whether four published passages can share one pair of hidden rearrangement rules.
 The checker agreed with all 2,108 small examples whose answers could be counted exactly.
 In the pilot, the older check accepted 1 of 32 examples from the reference cipher and all 32 examples in each of two positive groups.
@@ -14628,3 +14647,96 @@ The independent arithmetic reproduced the failed calibration and both pilot tabl
 | 498 | 1 | FAILED_CONTROL: repeat-erased total coverage chance-extension correction; calibration q all/post 0/48, pilot 8/8 and main 32/32 validity each dose, both-domain power, but prerequisite full end-to-end fixture rehearsal was incomplete. | notes/REPEAT_ERASED_TOTAL_COVERAGE_CALIBRATION_20261030.md |
 
 The repeat-erased synthetic pilot and main met the requested numerical thresholds with the fixed correction, but the pre-calibration control was incomplete and the experiment cannot be credited as a protocol pass. No Eye symbols or unknown readable text were sought; repeat the full rehearsal before a fresh disjoint calibration.
+
+
+<!-- step510 fold sha256:3d2d8d1ce2d03157a8379f5716852e0073b46eb05a75a48eafa1ec5619390db7 path:notes/pending/step469_IDEAS_ROWS.md -->
+
+## Step510 received administrative handoff: step469_IDEAS_ROWS.md
+
+Step 469 proved that auxiliary map and trajectory exclusivity constraints can be replaced by forward reachability with fully fixed observation rows, preserving every complete physical key. Exhaustive 600-key/256-packet checks and all sixteen fresh N20 arms pass; the smaller variant is slower overall, with no readable text, Eye input or recovery-gate credit.
+
+| Tier | Idea / exact scope | Status | Evidence / limits |
+| --- | --- | --- | --- |
+| Tier 1 | Cycle3 auxiliary exactly-one elimination; supplied synthetic N20/A6; unchanged274 source and full universal legality | PROVED_REPRESENTATION; ACTIVE_SIZE_REDUCTION; NO_SPEED_BENEFIT | Complete projected fibres match all 600 N4/A2 keys and all 256 packets, including 148 empty; 600 supplied-key checks per arm; N5/N6 orientation and 150-key unused-component fibres pass. Pilot controls and both free N20 pairs solve per arm, size gate passes. Main baseline/variant 8/8 SAT and exact planted keys; variables -34.8–36.2%, clauses -9.2–9.5%; total E2E49.195864/72.786704s, all-case capped B/V .675891, solved-pair geometric B/V .649379 over8/8. Empty reconstruction and semantic corruption controls pass; no recovery/uniqueness/exclusion/Eye-bit credit. [Report](../CYCLE3_AUXILIARY_ELIMINATION_20261030.md); compact receipts results/cycle3_auxiliary_elimination_20261030/. |
+
+NEXT: Prove and benchmark sparse factorization of the N² forward trajectory clauses using oriented-three-cycle support, preserving complete-key projection on fresh N20 supplied-text plants.
+
+
+<!-- step510 fold sha256:536aa67c3e63b510706e8800c80c5c532b09f5125aea28f178e18a7ca532e8a1 path:notes/pending/step471_IDEAS_ROWS.md -->
+
+## Step510 received administrative handoff: step471_IDEAS_ROWS.md
+
+| Tier | Step | Result | Evidence |
+|---|---|---|---|
+| 1 | 471 | Fixed K0 NAT baseline, 64 independent 8-group and paired 32 16-group cohorts: S2 [50,85] misses 19/64 and 8/32; E8 [.33,.60] misses 1/64 and 0/32. | notes/K0_NAT_COHORT_TRANSFER_CALIBRATION_20261030.md |
+
+The historical S2 window missed nearly 30% of these eight-group cohorts, while the E8 window missed one; the 16-group table shares the same groups. The schedule repeatedly used seven of nine pinned books, so these rates describe this fixed schedule and source, not a family-wide probability or a new gate.
+
+
+<!-- step510 fold sha256:a52a5f5497c1aa38ab3118228a91019faec21494883e0e790ffef454b0f3fe83 path:notes/pending/step473_IDEAS_ROWS.md -->
+
+## Step510 received administrative handoff: step473_IDEAS_ROWS.md
+
+| Tier | Idea / result | Evidence and boundary |
+| --- | --- | --- |
+| 1 | Independently verify cycle3 absent-face symmetry and full projected fibres | N4: 600 keys / 552 orbits over 256 packets; N5: 27,000 / 4,500 over 25 packets, with 3 unseen faces in every nonempty N5 fibre; all independent/reference projected fibres agree. |
+| 1 | Four fresh N20 supplied-token checks across independent and reference arms | 16/16 physically valid SAT; unseen counts 0, 0, 1, 0, so zero active symmetry clauses and no speed conclusion; no Eye fit or recovery-gate credit. |
+
+A separately written encoder and physical replay confirmed the symmetry on every small test case, including cases where three unseen labels can be permuted. Four larger synthetic cases also produced valid solutions in all four solver arms, but the symmetry never became active there.
+
+
+<!-- step510 fold sha256:640a667f8284d414dbd6f09eceef9ef3c0552548f3a4fbe80cc7d778f7e94e80 path:notes/pending/step475_IDEAS_ROWS.md -->
+
+## Step510 received administrative handoff: step475_IDEAS_ROWS.md
+
+# Step475 pending Tier1 rows
+
+Marathon28 reviewed18 programmer-style generators, including9 scoped new after a conservative overlap audit, and tested five with K0 after a passing eight-group pilot. The fresh replacement cohort found no candidate or readable unknown text: two new arms are NULL_REACHES, three are NONE; the narrow initial null rule and excluded first main are preserved in the report.
+
+|Tier / ID|Hypothesis / test|Numerical outcome|Result / limits|
+|---|---|---|---|
+|1 / step475-K0|Synthetic83-label generator;32 balanced fresh groups plus own protected-block null; six canonical floors.|E8=0.428480, S2=72.0, joint16/32; doubles0.|PARTIAL; no Eye fit/recovery credit; [report](../MARATHON28_GAME_DEV_CIPHERS_20261030.md).|
+|1 / step475-SUM83|Synthetic83-label generator;32 balanced fresh groups plus own protected-block null; six canonical floors.|E8=undefined, S2=9.0, joint18/32; doubles0.|NULL_REACHES; no Eye fit/recovery credit; [report](../MARATHON28_GAME_DEV_CIPHERS_20261030.md).|
+|1 / step475-AFF83|Synthetic83-label generator;32 balanced fresh groups plus own protected-block null; six canonical floors.|E8=0.265000, S2=14.0, joint22/32; doubles0.|NULL_REACHES; no Eye fit/recovery credit; [report](../MARATHON28_GAME_DEV_CIPHERS_20261030.md).|
+|1 / step475-HASH8|Synthetic83-label generator;32 balanced fresh groups plus own protected-block null; six canonical floors.|E8=0.035292, S2=69.5, joint0/32; doubles0.|NONE; no Eye fit/recovery credit; [report](../MARATHON28_GAME_DEV_CIPHERS_20261030.md).|
+|1 / step475-TAB83|Synthetic83-label generator;32 balanced fresh groups plus own protected-block null; six canonical floors.|E8=0.085455, S2=23.5, joint0/32; doubles0.|NONE; no Eye fit/recovery credit; [report](../MARATHON28_GAME_DEV_CIPHERS_20261030.md).|
+|1 / step475-LCG82|Synthetic83-label generator;32 balanced fresh groups plus own protected-block null; six canonical floors.|E8=0.322917, S2=16.5, joint0/32; doubles0.|NONE; no Eye fit/recovery credit; [report](../MARATHON28_GAME_DEV_CIPHERS_20261030.md).|
+
+|Catalogue ID|Concrete idea and nearest existing row|Scope / status|
+|---|---|---|
+|IM28-SUM83|nonzero cumulative letter steps; nearest SMF-pure_rotation; cyclic83 autokey; map saved passage groupoid.|extension; BUILT.|
+|IM28-AFF83|two-register affine composition; nearest Plaintext changes hidden multiplier / IDEAS line12372; map affine-shuffle and saved passage groupoid.|extension; BUILT.|
+|IM28-HASH8|eight-character polynomial hash bank; nearest IM9-CH8/CH9; width-four rolling-sum witness; finite_memory.|extension; BUILT.|
+|IM28-TAB83|seed-generated 83-state transition rows; nearest IM10-OA previous-output size autokey; U1_register1.|new scoped; BUILT.|
+|IM28-LCG82|plaintext-absorbing LCG with previous-label hole; nearest game-style RNG shuffled83 table / IDEAS line13133; IM10-OA.|new scoped; BUILT.|
+|IM28-DIO83|reflection-and-step register; nearest IM24-RF10; affine multiplier starter.|extension; CATALOGUE ONLY / NOT RUN.|
+|IM28-FLETCH|Fletcher pair drives exclusion bank; nearest width-four rolling-sum; IM9-CH8.|extension; CATALOGUE ONLY / NOT RUN.|
+|IM28-ADLER|byte checksum drives modular bank; nearest mod101-sliding-window-states; finite_memory.|new scoped; CATALOGUE ONLY / NOT RUN.|
+|IM28-NIBBLE|rotate-xor nibble state; nearest IM11-LD20 nilpotent shift; U1_register1.|new scoped; CATALOGUE ONLY / NOT RUN.|
+|IM28-GRAY|Gray-coded LCG phase; nearest game-style RNG shuffled83 table; autonomous-recurrence.|new scoped; CATALOGUE ONLY / NOT RUN.|
+|IM28-WORDRESET|space resets a hand wheel; nearest IM11-SPACE full reset; pure_rotation.|extension; CATALOGUE ONLY / NOT RUN.|
+|IM28-DIGITS5|three base-five carries with forbidden symbols; nearest affine-coordinate; Gaussian-base menus.|new scoped; DROPPED: 83-label fixed-length channel invalid.|
+|IM28-ROTORCOUNT|per-letter tally plus public wheel; nearest IM9-RB ring accumulators; recency.|extension; CATALOGUE ONLY / NOT RUN.|
+|IM28-LAGXOR|lagged plaintext XORs seed; nearest finite_memory; IM21-LF4 reader.|new scoped; CATALOGUE ONLY / NOT RUN.|
+|IM28-MIX32|integer avalanche after every input; nearest IM27-HSH hash avalanche child keys; IM18-RA12 chart.|new scoped; CATALOGUE ONLY / NOT RUN.|
+|IM28-PAPERPAIR|two small additive wheels; nearest U2_3x5; mod101 sliding window.|extension; CATALOGUE ONLY / NOT RUN.|
+|IM28-HISTSEED|hash entire text then seed RNG output; nearest game-style RNG; IM27-HSH.|new scoped; DROPPED: noninjective whole-text hash channel.|
+|IM28-COUNTERONLY|clock-only LCG; nearest autonomous-recurrence; game-style RNG.|extension; DROPPED: not text-dependent; not reversible.|
+
+NEXT: Prove and tiny-check when one observable register forces all copied-passage maps to commute, identifying the extra hidden state needed to evade that obstruction.
+
+
+<!-- step510 fold sha256:fbceab970cf01569ddb807f7c2b6b5f1862cb72e2d959ecb9c1577142819e271 path:notes/pending/step482_IDEAS_ROWS.md -->
+
+## Step510 received administrative handoff: step482_IDEAS_ROWS.md
+
+# Step482 lane2 handoff
+
+Tier1 synthetic-only exact K0 counts are 1,296 at N4/A3 and 1,658,880 at N5/A3; all80 ambiguity curves agree with independent physical enumeration, but the required unchanged WF11 law has empty legal support at both sizes. NR ambiguity remains at median23/5 by60 and the scaling/power diagnostics fail, so no Eye-length unicity interval is issued; conditional scoreboarding capacities and corrected full-alphabet order2 entropy estimates are reported.
+
+|Tier|Idea / test|Result|Scope / next|Report|
+|---|---|---|---|---|
+|1|482: K0/WF11 A3 framed unicity|FAILED_CONTROL required WF11 domain; independent K0 key census and80 ambiguity curves complete|N4/N5 K_eff 1296/1658880; WF11 legal counts0/0, N6 A3 count1. NR L* censored at60; no valid N83 extrapolation.|[Report](../EYE_SIZE_UNICITY_K0_WF11_20261030.md)|
+|1|482: scoreboard bit capacity and entropy provenance|Conditional arithmetic only;436 h=1.128 is3-class cross-entropy|Use E867/918/1027, correct ciphertext denominator, label overhead and actual full-alphabet bigram baseline separately; no family exclusion or owner-gate credit.|[Report](../EYE_SIZE_UNICITY_K0_WF11_20261030.md)|
+
+NEXT: Define a parameter-consistent WF11 toy prior at legal sizes and measure source-asymmetric plaintext ambiguity separately from named-key uniqueness before attempting an Eye-length extrapolation.
