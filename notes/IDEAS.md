@@ -1,3 +1,23 @@
+On October 30, 2026, we let a constraint solver choose the deck, actions, and made-up text together instead of drawing starting decks at random.
+All twelve complete small examples matched the old solver's valid answers, exact probabilities, and best accuracy groups, including two empty null examples.
+For each larger diagnostic example, seven certified starting bases need about 78.1 million expected random draws to reach, although other equivalent bases could make discovery faster.
+The new solver found no valid class in either sixty-second larger pilot, so the eight-example development test and fresh trials were not run.
+No readable unknown text appeared, and the next task is to reduce the solver's full deck tables while keeping the exact small-example checks.
+
+## Step476 N11 constraint discovery — October30,2026
+
+|Date / Tier / ID|Hypothesis and test|Result and limits|
+|---|---|---|
+|2026-10-30 / Tier1 /476-base|Quantify compatible base draws on exposed425200002/006 before replacing random-base sampling.|Exact same-effective-action subfamily:1 shuffle×7 regions per packet, proposal mass1.2800628813e−8, expected78,121,162.217 draws to that subset. Full-class expected draws certified only in[1,78,121,162.217]; alternative action/read families unresolved. All33 historical freeze pins and8 packet hashes match.|
+|2026-10-30 / Tier1 /476-controls|Joint CP-SAT key/source search, canonical plaintext blocks, independent exact key-fibre integration, unchanged Fraction source and98% ball rule.|PASS12/12 class sets,12/12 Fraction posteriors,12/12 all centre sets,12/12 final UNSAT completions;2 empty nulls.28 positive class/fibre witnesses re-encrypt. No random base draws.|
+|2026-10-30 / Tier1 /476-power|Frozen60s/seed pilots; pass by>=1 planted class,>=1 complete catalogue, or>=56.7 positive classes/native second.|**NO_DISCOVERY_GAIN:**0/2 plants,0/2 complete catalogues,0 classes/native second versus v5 5.67.316,085 conflicts and1,067,215,049 Boolean propagations; timed UNKNOWN, not exclusion. Pilot whole cap76s; gated main cap376s includes exact-fibre allocation and25% margin.|
+|2026-10-30 / Tier1 /476-stall|Exposed post-seal supplied-component probes at5s/group; no tuning or gate credit.|Effective actions supplied:.341870s; plaintext supplied:2.710530s; full key:.084026s; S+R supplied UNKNOWN during5.012s presolve. Coupled action/trajectory/source bottleneck; no causal per-variable hardness proof.|
+|2026-10-30 / Tier1 /476-stop|Release development then fresh rung only after power PASS.|Development NOT RUN/8, fresh rung NOT RUN/4+2;0 fresh packets. No Eye access, readable text, SIGNAL, exclusion or owner-gate credit. [Report](CIPHERTEXT_ONLY_N11_CONSTRAINT_DISCOVERY_20261030.md).|
+
+NEXT: Replace the full deck tableau with lazy inverse-card path constraints, retaining exact tiny catalogue and posterior controls before a new N11 power pilot.
+
+## Previous daily summary retained
+
 On October 30, 2026, we added an exact check that removes made-up texts forbidden by the source model.
 All twelve complete small examples kept exactly the same valid answers, probabilities, and best accuracy groups.
 In the two larger pilot examples, neither solver found the planted answer, and the new checks reduced useful discoveries per second.

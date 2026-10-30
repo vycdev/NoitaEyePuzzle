@@ -1,0 +1,64 @@
+{
+  "checkpoint": {
+    "awake_seconds": 636.3929421249777,
+    "remaining_seconds": 13763.607057875022,
+    "stage": "postseal_stall_checkpoint",
+    "utc": "2026-10-30T04:14:00.394783+00:00"
+  },
+  "rows": [
+    {
+      "binary_propagations": 0,
+      "branches": 0,
+      "cap": 5,
+      "conflicts": 0,
+      "group": "base_S_R",
+      "independent_replay_and_Fraction_scoring": false,
+      "integer_propagations": 0,
+      "seconds": 5.06565520807635,
+      "solver_seconds": 5.011681,
+      "status": "UNKNOWN",
+      "witness_sha256": null
+    },
+    {
+      "binary_propagations": 0,
+      "branches": 0,
+      "cap": 5,
+      "conflicts": 0,
+      "group": "effective_actions_U",
+      "independent_replay_and_Fraction_scoring": true,
+      "integer_propagations": 0,
+      "seconds": 0.40673770790454,
+      "solver_seconds": 0.34187,
+      "status": "OPTIMAL",
+      "witness_sha256": "76df2c68b343369d5025903ee0f37a429919783e5c355e036eb8842e75d97051"
+    },
+    {
+      "binary_propagations": 5001750,
+      "branches": 313084,
+      "cap": 5,
+      "conflicts": 56,
+      "group": "plaintext_P",
+      "independent_replay_and_Fraction_scoring": true,
+      "integer_propagations": 0,
+      "seconds": 2.7749042080249637,
+      "solver_seconds": 2.7105300000000003,
+      "status": "OPTIMAL",
+      "witness_sha256": "855fe3b8776aabe85b133508705bd68b35982d260b182d07fdb7a49d2805e0ce"
+    },
+    {
+      "binary_propagations": 0,
+      "branches": 0,
+      "cap": 5,
+      "conflicts": 0,
+      "group": "full_key",
+      "independent_replay_and_Fraction_scoring": true,
+      "integer_propagations": 0,
+      "seconds": 0.1471295839874074,
+      "solver_seconds": 0.084026,
+      "status": "OPTIMAL",
+      "witness_sha256": "76df2c68b343369d5025903ee0f37a429919783e5c355e036eb8842e75d97051"
+    }
+  ],
+  "scope": "Post-pilot exposed supplied-component diagnostics, not ciphertext-only recovery, not fresh, not a causal complexity proof; frozen pilot and binding stop unchanged",
+  "tag": 425200002
+}
