@@ -1,0 +1,3 @@
+| 2026-10-30 / Tier 1 / 416-toy-mask | Measure the quoted equality mask for the fixed N5..9/A2..4 two-body K0/LF4 toy grid. | **PARTIAL_CAPPED, forecast stop:** N5/A2 K0 and LF4 each exactly 0/33,554,432, empty at position 29; 28 cells UNKNOWN and unrun. The declared N5/A4 action violates the proposed bank-set premise, although K0 guard inactivity follows by induction. [Report](../TOY_K0_LF4_EXACT_MASK_RATES_20261030.md). |
+
+Both tested toy readers gave zero for the quoted mask under a periodic left word and a copied prefix with a uniform random suffix. The remaining toy cells were not measured because an excessively conservative frozen work bound stopped the grid; this says nothing about natural text or the Eye plaintext.
