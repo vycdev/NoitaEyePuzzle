@@ -1,0 +1,35 @@
+{
+  "failures": [
+    {
+      "failure": "pretty printed multiline JSON fed to a line reader; JSON.parse rejected first line",
+      "fix": "write one canonical JSON object plus newline",
+      "name": "pretty_JSONL",
+      "one_fix": true,
+      "retained_directory": "generated/failures/pretty_jsonl"
+    },
+    {
+      "failure": "all nine long periodic bodies generated an oversized window set and ultimately failed F<=3",
+      "fix": "use fixed Random(65298) ordinary tails with36position hand motif only in bodies0/1",
+      "name": "periodic_low_F_fixture",
+      "one_fix": true,
+      "retained_directory": "generated/failures/periodic_fixture"
+    }
+  ],
+  "final_controls": {
+    "bytes": 258639,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane4/results/disjoint_lower_tail_census_20261030/CONTROLS.json",
+    "sha256": "2ba43e4f99bb77ac6fbb63e38a117d4806dbb3a4da264be1bda09d3b60fd2448"
+  },
+  "final_unchanged_control_rerun": "2026-10-30T10:32:37.853655Z to10:32:41.080350Z; PASS beforepilot",
+  "helper": {
+    "closed_log_verified_utc": "2026-10-30T10:32:22Z",
+    "concurrency_exception": "bounded control rerun10:26:36.359637\u201310:26:40.084709 overlapped oversized own helper, about3.73seconds",
+    "further_numerical_work": "held until oversized helper naturally failed/exited",
+    "own_pid": 61289,
+    "remaining_helpers": false,
+    "scope": "lsof and failed ps/pgrep attempts targeted own task helper/log only; no unrelated process inventory",
+    "signal_attempt": "TERM rejected: operation not permitted; no signal delivered"
+  },
+  "scientific_disagreement": false,
+  "status": "PASS_AFTER_TWO_DISTINCT_HARNESS_FIXES"
+}
