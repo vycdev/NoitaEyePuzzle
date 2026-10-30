@@ -1,0 +1,130 @@
+{
+  "controls": {
+    "BASELINE__K0": {
+      "Omega": {
+        "OUT": false,
+        "lower_inclusive": 147,
+        "n": 256,
+        "two_sided": 0.8560311284046692,
+        "undefined": 0,
+        "upper_inclusive": 109
+      },
+      "baseline_J5": 34,
+      "cell_J5": 33,
+      "fires": [],
+      "flags": {
+        "BAND_KILL": false,
+        "FLOOR_KILL": false,
+        "GAP_KILL": false,
+        "MAP_KILL": false,
+        "MAP_OVERSHOOT_KILL": false,
+        "NO_DOUBLE_KILL": false
+      },
+      "floor_exact_median_test": {
+        "median": 61.0,
+        "minus": 22,
+        "n": 256,
+        "p": 1.0,
+        "plus": 234,
+        "ties": 0
+      },
+      "marginal_q025": {
+        "M": 146,
+        "R": 182
+      },
+      "paired_median_J_change": -1.0
+    },
+    "BASELINE__R_6_3": {
+      "Omega": {
+        "OUT": true,
+        "lower_inclusive": 256,
+        "n": 256,
+        "two_sided": 0.007782101167315175,
+        "undefined": 0,
+        "upper_inclusive": 0
+      },
+      "baseline_J5": 34,
+      "cell_J5": 0,
+      "fires": [
+        "GAP_KILL",
+        "MAP_KILL"
+      ],
+      "flags": {
+        "BAND_KILL": false,
+        "FLOOR_KILL": false,
+        "GAP_KILL": true,
+        "MAP_KILL": true,
+        "MAP_OVERSHOOT_KILL": false,
+        "NO_DOUBLE_KILL": false
+      },
+      "floor_exact_median_test": {
+        "median": 17.0,
+        "minus": 81,
+        "n": 256,
+        "p": 0.999999998203365,
+        "plus": 173,
+        "ties": 2
+      },
+      "marginal_q025": {
+        "M": 0,
+        "R": 0
+      },
+      "paired_median_J_change": -25.0
+    },
+    "UNIFORM__K0": {
+      "Omega": {
+        "OUT": false,
+        "lower_inclusive": 135,
+        "n": 256,
+        "two_sided": 0.9494163424124513,
+        "undefined": 0,
+        "upper_inclusive": 121
+      },
+      "baseline_J5": 34,
+      "cell_J5": 0,
+      "fires": [
+        "MAP_KILL",
+        "BAND_KILL",
+        "FLOOR_KILL"
+      ],
+      "flags": {
+        "BAND_KILL": true,
+        "FLOOR_KILL": true,
+        "GAP_KILL": false,
+        "MAP_KILL": true,
+        "MAP_OVERSHOOT_KILL": false,
+        "NO_DOUBLE_KILL": false
+      },
+      "floor_exact_median_test": {
+        "median": -63.0,
+        "minus": 256,
+        "n": 256,
+        "p": 8.636168555094445e-78,
+        "plus": 0,
+        "ties": 0
+      },
+      "marginal_q025": {
+        "M": 0,
+        "R": 0
+      },
+      "paired_median_J_change": -63.0
+    }
+  },
+  "inputs": [
+    {
+      "bytes": 1725106,
+      "path": "results/marathon37_20261030/generated/rule_controls/rows.jsonl",
+      "sha256": "fea8cd722b0819d900ba66f46b33da107c9f697cada05a29dde052bdad93c97a"
+    },
+    {
+      "bytes": 610608,
+      "path": "results/marathon37_20261030/generated/rule_reference/rows.jsonl",
+      "sha256": "cd629bbc2e3a06b6dedd3eecd611560b2dfcc59fc8d6e86ecf5c95c10755b2d9"
+    }
+  ],
+  "overshoot_enabled": true,
+  "overshoot_saved_K0": false,
+  "overshoot_saved_RECORD": true,
+  "reuse": "permitted743 saved rows, unchanged hash-pinned machines and counters; no new study draw",
+  "status": "PASS"
+}

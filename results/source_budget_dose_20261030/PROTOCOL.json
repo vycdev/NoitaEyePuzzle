@@ -1,0 +1,74 @@
+{
+  "corner": "unchanged743 C5 includes45<=S2<=95; banded_C5=C5 AND S2>=45; banded_E=E AND S2>=45",
+  "curve_labels": [
+    "FRONTIER_REACHES_T",
+    "TRADE_IN_SOURCE",
+    "MIXED"
+  ],
+  "curve_rule": "First match: any S2-in-band setting with T in each marginal95% R/J/M band; else every in-band setting pairedJ<=10 or overshoot; else MIXED. Empty in-band set satisfies every.",
+  "exact_mask": "report-only",
+  "frontier_eligibility": "45<=median S2<=95; median paired J change>10; no overshoot",
+  "frontier_n": 64,
+  "frontier_rank": "descending banded corners, ascending absolute medianR-363, settings order",
+  "kills": "unchanged743 five kills plus marginalR/M q025 above T when enabled",
+  "main": {
+    "max_cells": 2,
+    "n": 2048,
+    "null_n": 512,
+    "shrink": 1024
+  },
+  "overshoot_enabled": true,
+  "pilot_n": 256,
+  "pilot_null_n": 64,
+  "planning": "Freeze empirical planning after frontier and before pilot from Stage1/4 rates; both independent and nested couplings binding",
+  "quantile": "nearest rank ceil(p*n); inclusive target",
+  "readable": "no unknown-input recovery attempted",
+  "repair_budget": {
+    "formatting": 3,
+    "postblock_no_value": 2,
+    "wrong_value_logic": 2
+  },
+  "scoreboard": "lead only after review; no removed Eye/key bits",
+  "settings": [
+    "RECORD_RETURN_1",
+    "RECORD_RETURN_2",
+    "RECORD_RETURN_3",
+    "RECORD_RETURN_4",
+    "RECORD_RETURN_5",
+    "RECORD_RETURN_6",
+    "PAIR_RETURN_1",
+    "PAIR_RETURN_2",
+    "PAIR_RETURN_3",
+    "PAIR_RETURN_4",
+    "PAIR_RETURN_5",
+    "PAIR_RETURN_6"
+  ],
+  "source_n": 64,
+  "source_selection": "No source or key selected from Eye letters; no fitted keys",
+  "stage_caps_minutes": [
+    25,
+    40,
+    35,
+    25,
+    35,
+    50
+  ],
+  "status": "FROZEN_BEFORE_SOURCE_CURVES",
+  "targets": {
+    "J": 111,
+    "M": 252,
+    "R": 363
+  },
+  "validation": "all original physical encode/decode; all nulls; slow16 balanced all cells; seed8; empty canonical tables and2000 whole block resamples",
+  "verdict_order": [
+    "FAILED_CONTROL",
+    "NO_ELIGIBLE_ARM",
+    "KILLED",
+    "NULL_REACHES",
+    "UNPOWERED_COHORT",
+    "CANDIDATE",
+    "PARTIAL",
+    "MAP_TRADEOFF",
+    "NONE"
+  ]
+}
