@@ -1,0 +1,22 @@
+{
+  "bounds": "inclusive 45,95 and floors tested in CONTROLS",
+  "explanation": "the 512-block planted and identical allocations pass through report and whole-block bootstrap in CONTROLS; per-role resampling breaks exact paired zero on nonconstant identical indicators",
+  "faulty_consumers": [
+    "S2_horizon",
+    "early_next_swapped",
+    "floor_strict",
+    "corner_or",
+    "Q_vs_E",
+    "report_order",
+    "unpaired_bootstrap"
+  ],
+  "fixture_flags": "derived afresh from primitives",
+  "join": [
+    "swapped_control",
+    "missing",
+    "duplicated",
+    "source_identity",
+    "full_vs_subset"
+  ],
+  "status": "PASS"
+}
