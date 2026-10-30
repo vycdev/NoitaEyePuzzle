@@ -19,7 +19,7 @@ def bootstrap(rows,arms,draws=2000,seed=6602026):
     xx=cache[id(x)][k];yy=cache[id(y)][k]
     if xx is None or yy is None:missing+=1
     else:delta.append(xx-yy)
-   out.append(None if missing else statistics.mean(delta))
+   out.append(None if missing or not delta else statistics.mean(delta))
  return indices,vals
 
 def reconstruct(indices,rows,arms):

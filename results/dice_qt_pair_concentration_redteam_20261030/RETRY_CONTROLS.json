@@ -1,0 +1,136 @@
+{
+  "prior_bootstrap_empty_bug_fix": "Code review found an empty draw would raise StatisticsError; changed it to undefined and added explicit planned-block alignment. The complete controls were rerun before the final pilot.",
+  "results": {
+    "dice": {
+      "T2_bootstrap_interval": [
+        0.196969696969697,
+        0.196969696969697
+      ],
+      "draws": 2000,
+      "edge_cases": {
+        "FAIL": {
+          "bootstrap_undefined_draws": 16,
+          "interval": null,
+          "missing_or_fail": 128,
+          "planned": 128,
+          "undefined": 0
+        },
+        "FAILED_CONTROL": {
+          "bootstrap_undefined_draws": 16,
+          "interval": null,
+          "missing_or_fail": 128,
+          "planned": 128,
+          "undefined": 0
+        },
+        "empty": {
+          "bootstrap_undefined_draws": 16,
+          "interval": null,
+          "missing_or_fail": 128,
+          "planned": 128,
+          "undefined": 0
+        },
+        "missing": {
+          "bootstrap_undefined_draws": 16,
+          "interval": null,
+          "missing_or_fail": 128,
+          "planned": 128,
+          "undefined": 0
+        },
+        "runtime-stop": {
+          "bootstrap_undefined_draws": 16,
+          "interval": null,
+          "missing_or_fail": 128,
+          "planned": 128,
+          "undefined": 0
+        },
+        "zero": {
+          "bootstrap_undefined_draws": 16,
+          "interval": null,
+          "missing_or_fail": 0,
+          "planned": 128,
+          "undefined": 128
+        }
+      },
+      "exact_D2_quantiles": [
+        0.4393939393939394,
+        0.4393939393939394,
+        0.4393939393939394
+      ],
+      "exact_T2_quantiles": [
+        0.4393939393939394,
+        0.6363636363636364,
+        0.8333333333333334
+      ],
+      "markdown_rebuild": "PASS",
+      "n": 128,
+      "whole_missing_block_undefined_draws": 60,
+      "zero_planned_empty": "PASS"
+    },
+    "qt": {
+      "T2_bootstrap_interval": [
+        0.196969696969697,
+        0.196969696969697
+      ],
+      "draws": 2000,
+      "edge_cases": {
+        "FAIL": {
+          "bootstrap_undefined_draws": 16,
+          "interval": null,
+          "missing_or_fail": 64,
+          "planned": 64,
+          "undefined": 0
+        },
+        "FAILED_CONTROL": {
+          "bootstrap_undefined_draws": 16,
+          "interval": null,
+          "missing_or_fail": 64,
+          "planned": 64,
+          "undefined": 0
+        },
+        "empty": {
+          "bootstrap_undefined_draws": 16,
+          "interval": null,
+          "missing_or_fail": 64,
+          "planned": 64,
+          "undefined": 0
+        },
+        "missing": {
+          "bootstrap_undefined_draws": 16,
+          "interval": null,
+          "missing_or_fail": 64,
+          "planned": 64,
+          "undefined": 0
+        },
+        "runtime-stop": {
+          "bootstrap_undefined_draws": 16,
+          "interval": null,
+          "missing_or_fail": 64,
+          "planned": 64,
+          "undefined": 0
+        },
+        "zero": {
+          "bootstrap_undefined_draws": 16,
+          "interval": null,
+          "missing_or_fail": 0,
+          "planned": 64,
+          "undefined": 64
+        }
+      },
+      "exact_D2_quantiles": [
+        0.4393939393939394,
+        0.4393939393939394,
+        0.4393939393939394
+      ],
+      "exact_T2_quantiles": [
+        0.4393939393939394,
+        0.6363636363636364,
+        0.8333333333333334
+      ],
+      "markdown_rebuild": "PASS",
+      "n": 64,
+      "whole_missing_block_undefined_draws": 66,
+      "zero_planned_empty": "PASS"
+    }
+  },
+  "status": "PASS"
+}

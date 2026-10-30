@@ -1,0 +1,105 @@
+{
+  "bootstrap_indices": "generated/complete_main_indices.json",
+  "measurements_seconds": {
+    "archive_and_pair_comparison": 0.32361258298624307,
+    "authentication": 2.4545792910503224,
+    "boolean_counter": 0.3887212333502248,
+    "integer_counter": 0.23962018184829503,
+    "null_validation": 0.3553613416152075,
+    "physical_replay": 14.687385255238041,
+    "scan_total": 15.683439083979465,
+    "seed_regeneration": 14.489953749929555,
+    "summary_markdown_bootstrap_reconstruction_strata": 29.848320666933432,
+    "total": 63.23485249991063
+  },
+  "nulls": 256,
+  "original_physical_replays": 576,
+  "pair_rows": 29952,
+  "producer_comparison": {
+    "all_group_pooled_comparisons": 27,
+    "paired_means": {
+      "dice/DICE24-DICE24_NULL/D2": -0.0016179129786566373,
+      "dice/DICE24-DICE24_NULL/T2": -0.03219975893622533,
+      "dice/DICE24-K0_NULL/D2": 0.0024922129907128925,
+      "dice/DICE24-K0_NULL/T2": -0.0020894789544741218,
+      "dice/K0-DICE24/D2": 0.016513522109850864,
+      "dice/K0-DICE24/T2": -0.017622457045203294,
+      "dice/K0-DICE24_NULL/D2": 0.014895609131194228,
+      "dice/K0-DICE24_NULL/T2": -0.04982221598142862,
+      "dice/K0-K0_NULL/D2": 0.019005735100563758,
+      "dice/K0-K0_NULL/T2": -0.019711935999677417,
+      "dice/K0_NULL-DICE24_NULL/D2": -0.00411012596936953,
+      "dice/K0_NULL-DICE24_NULL/T2": -0.030110279981751205,
+      "qt/K0-LF4_TC6/D2": 0.01533316043385949,
+      "qt/K0-LF4_TC6/T2": 0.002436090530949185,
+      "qt/K0-QT_K0_2/D2": 0.0036965806219659515,
+      "qt/K0-QT_K0_2/T2": -0.007319960281438755,
+      "qt/K0-QT_TC6_2/D2": 0.016704358618441134,
+      "qt/K0-QT_TC6_2/T2": 0.013562335780081002,
+      "qt/K0-QT_TC6_3/D2": 0.015616146715876439,
+      "qt/K0-QT_TC6_3/T2": 0.006379462338381949,
+      "qt/LF4_TC6-QT_K0_2/D2": -0.011636579811893538,
+      "qt/LF4_TC6-QT_K0_2/T2": -0.009756050812387939,
+      "qt/LF4_TC6-QT_TC6_2/D2": 0.0013711981845816426,
+      "qt/LF4_TC6-QT_TC6_2/T2": 0.011126245249131816,
+      "qt/LF4_TC6-QT_TC6_3/D2": 0.0002829862820169489,
+      "qt/LF4_TC6-QT_TC6_3/T2": 0.003943371807432764,
+      "qt/QT_K0_2-QT_TC6_2/D2": 0.013007777996475182,
+      "qt/QT_K0_2-QT_TC6_2/T2": 0.020882296061519756,
+      "qt/QT_K0_2-QT_TC6_3/D2": 0.011919566093910488,
+      "qt/QT_K0_2-QT_TC6_3/T2": 0.013699422619820703,
+      "qt/QT_TC6_2-QT_TC6_3/D2": -0.0010882119025646937,
+      "qt/QT_TC6_2-QT_TC6_3/T2": -0.007182873441699052
+    },
+    "strata_comparisons": 36
+  },
+  "raw_pairs": "generated/complete_main_rows.json",
+  "regeneration": [
+    {
+      "command": [
+        "node",
+        "--single-threaded",
+        "--v8-pool-size=1",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane12/results/dice_qt_pair_concentration_redteam_20261030/generated/worker/worker523.cjs",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane12/results/dice_qt_pair_concentration_redteam_20261030/generated/worker/jobs_complete_main.json",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane12/results/dice_qt_pair_concentration_redteam_20261030/generated/regen_complete_main_dice/packets.jsonl",
+        "1793361692"
+      ],
+      "namespace": "523000000",
+      "packets": 32,
+      "trials": [
+        616100004,
+        616100005,
+        616100006,
+        616100013,
+        616100000,
+        616100001,
+        616100002,
+        616100003
+      ]
+    },
+    {
+      "command": [
+        "node",
+        "--single-threaded",
+        "--v8-pool-size=1",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane12/results/qt_locked_cells_independent_replication_20261030/generate597.cjs",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane12/results/dice_qt_pair_concentration_redteam_20261030/generated/regen_complete_main_qt/jobs.json",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane12/results/dice_qt_pair_concentration_redteam_20261030/generated/regen_complete_main_qt/packets.jsonl"
+      ],
+      "namespace": "597000000",
+      "packets": 40,
+      "trials": [
+        597100005,
+        597100006,
+        597100007,
+        597100014,
+        597100000,
+        597100001,
+        597100002,
+        597100003
+      ]
+    }
+  ],
+  "status": "PASS"
+}

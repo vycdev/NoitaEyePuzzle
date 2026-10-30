@@ -1,0 +1,56 @@
+{
+  "carriers": 36,
+  "measurements_seconds": {
+    "archive_and_pair_comparison": 0.09181229106616229,
+    "authentication": 2.4975901659345254,
+    "boolean_counter": 0.01666045479942113,
+    "full_saved_rebuild_and_producer_checks": 17.372480332967825,
+    "full_validation_comparison": 0.2041293749352917,
+    "integer_counter": 0.010326497140340507,
+    "null_validation": 0.011395208770409226,
+    "physical_replay": 0.7902272910578176,
+    "scan_total": 0.8292220421135426,
+    "seed_regeneration": 5.758184166974388,
+    "summary_markdown_bootstrap_reconstruction_strata": 2.5017367920372635,
+    "total": 29.28197300003376
+  },
+  "pass": true,
+  "projection_law": "2*(auth + 32*(scan + consumers + comparison) + 4*two-block regeneration + measured full comparison + full saved-data rebuild and producer checks) + 1200; conservative scale factor 32 for both studies",
+  "projection_seconds_including_delivery": 1505.2712250973564,
+  "scope": "both counters individually timed; replay, null, all report/bootstrap/reconstruction/strata and comparison consumers; sample regeneration from both studies",
+  "seeds": [
+    {
+      "command": [
+        "node",
+        "--single-threaded",
+        "--v8-pool-size=1",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane12/results/dice_qt_pair_concentration_redteam_20261030/generated/worker/worker523.cjs",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane12/results/dice_qt_pair_concentration_redteam_20261030/generated/worker/jobs_complete_pilot.json",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane12/results/dice_qt_pair_concentration_redteam_20261030/generated/regen_complete_pilot_dice/packets.jsonl",
+        "1793361598"
+      ],
+      "namespace": "523000000",
+      "packets": 8,
+      "trials": [
+        616100004,
+        616100000
+      ]
+    },
+    {
+      "command": [
+        "node",
+        "--single-threaded",
+        "--v8-pool-size=1",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane12/results/qt_locked_cells_independent_replication_20261030/generate597.cjs",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane12/results/dice_qt_pair_concentration_redteam_20261030/generated/regen_complete_pilot_qt/jobs.json",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane12/results/dice_qt_pair_concentration_redteam_20261030/generated/regen_complete_pilot_qt/packets.jsonl"
+      ],
+      "namespace": "597000000",
+      "packets": 10,
+      "trials": [
+        597100005,
+        597100000
+      ]
+    }
+  ]
+}
