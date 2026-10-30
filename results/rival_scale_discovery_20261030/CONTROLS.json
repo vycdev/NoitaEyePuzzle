@@ -1,0 +1,949 @@
+{
+  "checkpoint": {
+    "awake_seconds": 851.4058902082033,
+    "remaining_seconds": 13548.594109791797,
+    "stage": "stage2_controls_checkpoint",
+    "utc": "2026-10-30T16:19:24.406689+00:00"
+  },
+  "enumerator_sha256": "53be8b0176b88128f794d350b1b499f421480aa64a53ae5acc3d18085b7df035",
+  "expected_roots": 82,
+  "fixtures": [
+    {
+      "correct": 2,
+      "expected_changed": 2,
+      "gate": false,
+      "id": "global",
+      "total": 4
+    },
+    {
+      "correct": 18,
+      "expected_changed": 9,
+      "gate": false,
+      "id": "shared",
+      "total": 27
+    },
+    {
+      "correct": 1007,
+      "expected_changed": 20,
+      "gate": true,
+      "id": "boundary1007",
+      "total": 1027
+    },
+    {
+      "correct": 1006,
+      "expected_changed": 21,
+      "gate": false,
+      "id": "boundary1006",
+      "total": 1027
+    }
+  ],
+  "found_roots": 82,
+  "mutants": [
+    {
+      "name": "off_by_one",
+      "rejected": true
+    },
+    {
+      "name": "per_body_naming",
+      "rejected": true,
+      "wrong": 0
+    },
+    {
+      "correct": 9,
+      "name": "shared_nodes_once",
+      "rejected": true,
+      "wrong": 1
+    },
+    {
+      "name": "update_before_emit",
+      "rejected": true
+    },
+    {
+      "name": "rounded_boundary",
+      "rejected": true
+    }
+  ],
+  "planted_twists": [
+    {
+      "A": 27,
+      "changed": 27,
+      "found": true,
+      "id": 0,
+      "pair": [
+        0,
+        1
+      ]
+    },
+    {
+      "A": 27,
+      "changed": 41,
+      "found": true,
+      "id": 1,
+      "pair": [
+        0,
+        1
+      ]
+    },
+    {
+      "A": 27,
+      "changed": 24,
+      "found": true,
+      "id": 2,
+      "pair": [
+        0,
+        1
+      ]
+    },
+    {
+      "A": 27,
+      "changed": 29,
+      "found": true,
+      "id": 3,
+      "pair": [
+        0,
+        1
+      ]
+    },
+    {
+      "A": 30,
+      "changed": 29,
+      "found": true,
+      "id": 4,
+      "pair": [
+        0,
+        1
+      ]
+    },
+    {
+      "A": 30,
+      "changed": 36,
+      "found": true,
+      "id": 5,
+      "pair": [
+        0,
+        1
+      ]
+    },
+    {
+      "A": 30,
+      "changed": 21,
+      "found": true,
+      "id": 6,
+      "pair": [
+        0,
+        1
+      ]
+    },
+    {
+      "A": 30,
+      "changed": 19,
+      "found": true,
+      "id": 7,
+      "pair": [
+        0,
+        1
+      ]
+    }
+  ],
+  "root_key_fixtures": [
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 0,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 1,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 2,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 3,
+      "fixture": 3,
+      "found": 3
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 4,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 1,
+      "fixture": 5,
+      "found": 1
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 6,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 1,
+      "fixture": 7,
+      "found": 1
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 8,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 9,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 10,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 1,
+      "fixture": 11,
+      "found": 1
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 12,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 13,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 1,
+      "fixture": 14,
+      "found": 1
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 15,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 16,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 17,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 18,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 1,
+      "fixture": 19,
+      "found": 1
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 20,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 21,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 2,
+      "fixture": 22,
+      "found": 2
+    },
+    {
+      "A": 27,
+      "expected": 1,
+      "fixture": 23,
+      "found": 1
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 24,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 1,
+      "fixture": 25,
+      "found": 1
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 26,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 1,
+      "fixture": 27,
+      "found": 1
+    },
+    {
+      "A": 27,
+      "expected": 1,
+      "fixture": 28,
+      "found": 1
+    },
+    {
+      "A": 27,
+      "expected": 1,
+      "fixture": 29,
+      "found": 1
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 30,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 1,
+      "fixture": 31,
+      "found": 1
+    },
+    {
+      "A": 27,
+      "expected": 2,
+      "fixture": 32,
+      "found": 2
+    },
+    {
+      "A": 27,
+      "expected": 1,
+      "fixture": 33,
+      "found": 1
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 34,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 35,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 2,
+      "fixture": 36,
+      "found": 2
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 37,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 1,
+      "fixture": 38,
+      "found": 1
+    },
+    {
+      "A": 27,
+      "expected": 1,
+      "fixture": 39,
+      "found": 1
+    },
+    {
+      "A": 27,
+      "expected": 1,
+      "fixture": 40,
+      "found": 1
+    },
+    {
+      "A": 27,
+      "expected": 1,
+      "fixture": 41,
+      "found": 1
+    },
+    {
+      "A": 27,
+      "expected": 1,
+      "fixture": 42,
+      "found": 1
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 43,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 1,
+      "fixture": 44,
+      "found": 1
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 45,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 46,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 1,
+      "fixture": 47,
+      "found": 1
+    },
+    {
+      "A": 27,
+      "expected": 1,
+      "fixture": 48,
+      "found": 1
+    },
+    {
+      "A": 27,
+      "expected": 1,
+      "fixture": 49,
+      "found": 1
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 50,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 51,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 3,
+      "fixture": 52,
+      "found": 3
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 53,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 54,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 1,
+      "fixture": 55,
+      "found": 1
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 56,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 57,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 2,
+      "fixture": 58,
+      "found": 2
+    },
+    {
+      "A": 27,
+      "expected": 1,
+      "fixture": 59,
+      "found": 1
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 60,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 61,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 62,
+      "found": 0
+    },
+    {
+      "A": 27,
+      "expected": 0,
+      "fixture": 63,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 0,
+      "fixture": 0,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 1,
+      "fixture": 1,
+      "found": 1
+    },
+    {
+      "A": 30,
+      "expected": 1,
+      "fixture": 2,
+      "found": 1
+    },
+    {
+      "A": 30,
+      "expected": 0,
+      "fixture": 3,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 0,
+      "fixture": 4,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 0,
+      "fixture": 5,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 0,
+      "fixture": 6,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 1,
+      "fixture": 7,
+      "found": 1
+    },
+    {
+      "A": 30,
+      "expected": 0,
+      "fixture": 8,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 0,
+      "fixture": 9,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 0,
+      "fixture": 10,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 2,
+      "fixture": 11,
+      "found": 2
+    },
+    {
+      "A": 30,
+      "expected": 2,
+      "fixture": 12,
+      "found": 2
+    },
+    {
+      "A": 30,
+      "expected": 1,
+      "fixture": 13,
+      "found": 1
+    },
+    {
+      "A": 30,
+      "expected": 1,
+      "fixture": 14,
+      "found": 1
+    },
+    {
+      "A": 30,
+      "expected": 0,
+      "fixture": 15,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 0,
+      "fixture": 16,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 1,
+      "fixture": 17,
+      "found": 1
+    },
+    {
+      "A": 30,
+      "expected": 1,
+      "fixture": 18,
+      "found": 1
+    },
+    {
+      "A": 30,
+      "expected": 0,
+      "fixture": 19,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 0,
+      "fixture": 20,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 2,
+      "fixture": 21,
+      "found": 2
+    },
+    {
+      "A": 30,
+      "expected": 0,
+      "fixture": 22,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 1,
+      "fixture": 23,
+      "found": 1
+    },
+    {
+      "A": 30,
+      "expected": 1,
+      "fixture": 24,
+      "found": 1
+    },
+    {
+      "A": 30,
+      "expected": 2,
+      "fixture": 25,
+      "found": 2
+    },
+    {
+      "A": 30,
+      "expected": 1,
+      "fixture": 26,
+      "found": 1
+    },
+    {
+      "A": 30,
+      "expected": 2,
+      "fixture": 27,
+      "found": 2
+    },
+    {
+      "A": 30,
+      "expected": 1,
+      "fixture": 28,
+      "found": 1
+    },
+    {
+      "A": 30,
+      "expected": 0,
+      "fixture": 29,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 0,
+      "fixture": 30,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 0,
+      "fixture": 31,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 0,
+      "fixture": 32,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 2,
+      "fixture": 33,
+      "found": 2
+    },
+    {
+      "A": 30,
+      "expected": 1,
+      "fixture": 34,
+      "found": 1
+    },
+    {
+      "A": 30,
+      "expected": 0,
+      "fixture": 35,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 0,
+      "fixture": 36,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 2,
+      "fixture": 37,
+      "found": 2
+    },
+    {
+      "A": 30,
+      "expected": 1,
+      "fixture": 38,
+      "found": 1
+    },
+    {
+      "A": 30,
+      "expected": 2,
+      "fixture": 39,
+      "found": 2
+    },
+    {
+      "A": 30,
+      "expected": 1,
+      "fixture": 40,
+      "found": 1
+    },
+    {
+      "A": 30,
+      "expected": 2,
+      "fixture": 41,
+      "found": 2
+    },
+    {
+      "A": 30,
+      "expected": 0,
+      "fixture": 42,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 0,
+      "fixture": 43,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 0,
+      "fixture": 44,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 0,
+      "fixture": 45,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 0,
+      "fixture": 46,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 3,
+      "fixture": 47,
+      "found": 3
+    },
+    {
+      "A": 30,
+      "expected": 0,
+      "fixture": 48,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 1,
+      "fixture": 49,
+      "found": 1
+    },
+    {
+      "A": 30,
+      "expected": 0,
+      "fixture": 50,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 2,
+      "fixture": 51,
+      "found": 2
+    },
+    {
+      "A": 30,
+      "expected": 1,
+      "fixture": 52,
+      "found": 1
+    },
+    {
+      "A": 30,
+      "expected": 1,
+      "fixture": 53,
+      "found": 1
+    },
+    {
+      "A": 30,
+      "expected": 0,
+      "fixture": 54,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 0,
+      "fixture": 55,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 2,
+      "fixture": 56,
+      "found": 2
+    },
+    {
+      "A": 30,
+      "expected": 1,
+      "fixture": 57,
+      "found": 1
+    },
+    {
+      "A": 30,
+      "expected": 1,
+      "fixture": 58,
+      "found": 1
+    },
+    {
+      "A": 30,
+      "expected": 0,
+      "fixture": 59,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 0,
+      "fixture": 60,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 0,
+      "fixture": 61,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 0,
+      "fixture": 62,
+      "found": 0
+    },
+    {
+      "A": 30,
+      "expected": 1,
+      "fixture": 63,
+      "found": 1
+    }
+  ],
+  "root_theory": [
+    {
+      "A": 27,
+      "exact": "7579458941139954876451731678127414909331835709/16328808285728860091217567025000000000000000000",
+      "expected_root_rivals": 0.46417710395707756,
+      "independent_binomial_sum_equal": true
+    },
+    {
+      "A": 30,
+      "exact": "23690494893658130222362507184882660323704119771/43306551876552254120565536477000000000000000000",
+      "expected_root_rivals": 0.5470418185495167,
+      "independent_binomial_sum_equal": true
+    }
+  ],
+  "source_factory_fixture_id": 661200000,
+  "stage4_labels": [
+    "COST_IN_CERTIFICATION",
+    "FIRST_CLASS_USEFUL",
+    "DISCOVERY_CAPPED",
+    "MIXED",
+    "NOT_RUN"
+  ],
+  "status": "PASS",
+  "verdicts": [
+    "FAILED_CONTROL",
+    "FINDER_WEAK",
+    "RIVAL_OVER_BUDGET",
+    "RIVAL_WITHIN_BUDGET",
+    "CONTROL_LAW_ONLY",
+    "NO_N83_RIVAL"
+  ]
+}

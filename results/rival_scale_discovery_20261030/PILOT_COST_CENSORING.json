@@ -1,0 +1,25 @@
+{
+  "status": "PRE_SOLVE_CAPPED",
+  "rows": [
+    {
+      "tag": 555000000,
+      "inclusive_cap_seconds": 300,
+      "observed_process_seconds": 300.0240914169699,
+      "accepted_classes": 0,
+      "initial_pre_solve_checkpoint_written": false,
+      "worker_log_bytes": 0,
+      "complete": false
+    },
+    {
+      "tag": 555000001,
+      "inclusive_cap_seconds": 300,
+      "observed_process_seconds": 300.0245979591273,
+      "accepted_classes": 0,
+      "initial_pre_solve_checkpoint_written": false,
+      "worker_log_bytes": 0,
+      "complete": false
+    }
+  ],
+  "interpretation": "The first progress checkpoint is written after construction/CNF translation and before entering the solver loop. Both jobs cap without reaching it. Whole-pipeline time is pre-solve, including interpreter/import startup; startup and encoding cannot be separately measured in these censored jobs. No empty-catalogue or search-exhaustion conclusion.",
+  "N11_blocker": "Required stop after a saved N9 pilot has no first legal class by300seconds"
+}
