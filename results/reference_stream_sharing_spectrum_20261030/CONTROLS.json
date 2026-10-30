@@ -1,0 +1,149 @@
+{
+  "baseline_64": {
+    "en/U1": {
+      "16": 0.0,
+      "32": 0.0,
+      "8": 0.09006815968841286
+    },
+    "en/U3": {
+      "16": 0.12852969814995133,
+      "32": 0.0,
+      "8": 0.2005842259006816
+    },
+    "fi/U1": {
+      "16": 0.0,
+      "32": 0.0,
+      "8": 0.033106134371957155
+    },
+    "fi/U3": {
+      "16": 0.12852969814995133,
+      "32": 0.0,
+      "8": 0.17429406037000975
+    }
+  },
+  "fixes": [
+    "Control fixture corrected to shuffle each distinct-symbol background before planting; numerical expectation unchanged. Entire harness rerun once."
+  ],
+  "tests": [
+    {
+      "actual": {
+        "16": 1.0,
+        "32": 1.0,
+        "8": 1.0
+      },
+      "expected": {
+        "16": 1.0,
+        "32": 1.0,
+        "8": 1.0
+      },
+      "name": "identical",
+      "pass_": true
+    },
+    {
+      "actual": {
+        "16": 0.1111111111111111,
+        "32": 0.0,
+        "8": 0.1111111111111111
+      },
+      "expected": {
+        "16": 0.1111111111111111,
+        "32": 0.0,
+        "8": 0.1111111111111111
+      },
+      "name": "planted 20 in nine",
+      "pass_": true
+    },
+    {
+      "actual": 0.0,
+      "expected": 0.0,
+      "name": "shuffled",
+      "pass_": true
+    },
+    {
+      "actual": {
+        "16": 0.0,
+        "32": 0.0,
+        "8": 0.0
+      },
+      "expected": {
+        "16": 0.0,
+        "32": 0.0,
+        "8": 0.0
+      },
+      "name": "mask excludes opening",
+      "pass_": true
+    },
+    {
+      "actual": 0.09006815968841286,
+      "expected": "0 <= median <= 0.18252190847127556",
+      "name": "558 en U1 8",
+      "pass_": true
+    },
+    {
+      "actual": 0.0,
+      "expected": "0 <= median <= 0.0311587147030185",
+      "name": "558 en U1 16",
+      "pass_": true
+    },
+    {
+      "actual": 0.0,
+      "expected": "0 <= median <= 0.0",
+      "name": "558 en U1 32",
+      "pass_": true
+    },
+    {
+      "actual": 0.2005842259006816,
+      "expected": "0.1 <= median <= 0.27599805258033105",
+      "name": "558 en U3 8",
+      "pass_": true
+    },
+    {
+      "actual": 0.12852969814995133,
+      "expected": "0.1 <= median <= 0.1417721518987341",
+      "name": "558 en U3 16",
+      "pass_": true
+    },
+    {
+      "actual": 0.0,
+      "expected": "0 <= median <= 0.0",
+      "name": "558 en U3 32",
+      "pass_": true
+    },
+    {
+      "actual": 0.033106134371957155,
+      "expected": "0 <= median <= 0.10516066212268745",
+      "name": "558 fi U1 8",
+      "pass_": true
+    },
+    {
+      "actual": 0.0,
+      "expected": "0 <= median <= 0.0311587147030185",
+      "name": "558 fi U1 16",
+      "pass_": true
+    },
+    {
+      "actual": 0.0,
+      "expected": "0 <= median <= 0.0",
+      "name": "558 fi U1 32",
+      "pass_": true
+    },
+    {
+      "actual": 0.17429406037000975,
+      "expected": "0.1 <= median <= 0.22297955209347614",
+      "name": "558 fi U3 8",
+      "pass_": true
+    },
+    {
+      "actual": 0.12852969814995133,
+      "expected": "0.1 <= median <= 0.1655306718597858",
+      "name": "558 fi U3 16",
+      "pass_": true
+    },
+    {
+      "actual": 0.0,
+      "expected": "0 <= median <= 0.0",
+      "name": "558 fi U3 32",
+      "pass_": true
+    }
+  ]
+}
