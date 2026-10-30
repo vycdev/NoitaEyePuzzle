@@ -1,0 +1,252 @@
+{
+  "actual_finalizer": true,
+  "checkpoint": {
+    "awake_seconds": 592.2030756250024,
+    "remaining_seconds": 10207.796924374998,
+    "stage": "additional_controls_checkpoint",
+    "utc": "2026-10-30T06:55:08.204831+00:00"
+  },
+  "fixtures": {
+    "GUARANTEED_LOSS": {
+      "interval95": {
+        "conservative_lower": "0",
+        "lower": 0.0,
+        "lower_bracket": [
+          "0",
+          "0"
+        ],
+        "method": "Exact two-sided Clopper-Pearson 95%, certified 2^-56 endpoint brackets from rational binomial inversion",
+        "upper": 0.11570330822202782,
+        "upper_bracket": [
+          "8337302012708129/72057594037927936",
+          "4168651006354065/36028797018963968"
+        ]
+      },
+      "metric": {
+        "margin_bits": -1.0,
+        "width": 2,
+        "win": false
+      },
+      "p_hat": "0",
+      "power": {
+        "chance_rate_exact": "1/2",
+        "lower": {
+          "hours": null,
+          "n_star": null,
+          "p": "0",
+          "proof": "Each alternative Bernoulli p is at most each null1/w, so every upper-tail test has alternative power below.01.",
+          "status": "NO_FINITE_N_BY_STOCHASTIC_DOMINANCE"
+        },
+        "lower_p": "0",
+        "plugin": {
+          "hours": null,
+          "n_star": null,
+          "p": "0",
+          "proof": "Each alternative Bernoulli p is at most each null1/w, so every upper-tail test has alternative power below.01.",
+          "status": "NO_FINITE_N_BY_STOCHASTIC_DOMINANCE"
+        }
+      },
+      "trials": 30,
+      "verdict": "PRIOR_TOO_WEAK_N9",
+      "wins": 0
+    },
+    "GUARANTEED_WIN": {
+      "interval95": {
+        "conservative_lower": "31860146012609903/36028797018963968",
+        "lower": 0.8842966917779722,
+        "lower_bracket": [
+          "31860146012609903/36028797018963968",
+          "63720292025219807/72057594037927936"
+        ],
+        "method": "Exact two-sided Clopper-Pearson 95%, certified 2^-56 endpoint brackets from rational binomial inversion",
+        "upper": 1.0,
+        "upper_bracket": [
+          "1",
+          "1"
+        ]
+      },
+      "metric": {
+        "margin_bits": 1.0,
+        "width": 2,
+        "win": true
+      },
+      "p_hat": "1",
+      "power": {
+        "chance_rate_exact": "1/2",
+        "lower": {
+          "hours": 0.85,
+          "minimum": {
+            "critical_wins": 14,
+            "hours": 0.85,
+            "n": 17,
+            "null_tail_at_critical": "417/65536",
+            "power": 0.8748631414079865,
+            "power_exact": "15880569871553535902923374319608404775965741098927332972940588400882350977430294434216273522162402761005300517608694421595862248023692924899981372124174048874595928880305388164319922212589647804508833899474983894608494152359213482194627084306758352295979757070404428925005521677523/18152061871066687778296661354368903321914797383537530017770652579540291225102592450502542901564408576535628952517004065557306948798155587253306037366972590646764780767180906664339433713797579795779287057890032192456881698082005372169886461674177955114893128728688280185836979355648"
+          },
+          "n_star": 17,
+          "p": "31860146012609903/36028797018963968",
+          "prior_n_plateau_certificates": [
+            {
+              "critical_wins": 2,
+              "exact_fraction_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+              "n": 1,
+              "power": 0.0,
+              "power_below_four_fifths": true
+            },
+            {
+              "critical_wins": 3,
+              "exact_fraction_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+              "n": 2,
+              "power": 0.0,
+              "power_below_four_fifths": true
+            },
+            {
+              "critical_wins": 4,
+              "exact_fraction_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+              "n": 3,
+              "power": 0.0,
+              "power_below_four_fifths": true
+            },
+            {
+              "critical_wins": 5,
+              "exact_fraction_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+              "n": 4,
+              "power": 0.0,
+              "power_below_four_fifths": true
+            },
+            {
+              "critical_wins": 6,
+              "exact_fraction_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+              "n": 5,
+              "power": 0.0,
+              "power_below_four_fifths": true
+            },
+            {
+              "critical_wins": 7,
+              "exact_fraction_sha256": "7bdfe91548aeee3cea8fe143b130dc34a833c63463334f4679443d10b8d080b9",
+              "n": 7,
+              "power": 0.42284967586896177,
+              "power_below_four_fifths": true
+            },
+            {
+              "critical_wins": 8,
+              "exact_fraction_sha256": "e3d1cc448d85634449281d530516adf053417d144001c965e2f47a9e7bc60315",
+              "n": 8,
+              "power": 0.3739245694903107,
+              "power_below_four_fifths": true
+            },
+            {
+              "critical_wins": 9,
+              "exact_fraction_sha256": "fcdfd98130f2039a873fa174c57e6a1a6e056bed58758df2128c061ed0f474a9",
+              "n": 9,
+              "power": 0.33066025977478425,
+              "power_below_four_fifths": true
+            },
+            {
+              "critical_wins": 10,
+              "exact_fraction_sha256": "2c92aba22b54f61e97616efbe9ae645286230432de3a711c3481514c64e31c79",
+              "n": 11,
+              "power": 0.6307202994324065,
+              "power_below_four_fifths": true
+            },
+            {
+              "critical_wins": 11,
+              "exact_fraction_sha256": "c2cd0d3f6c837442d4ecc93f55347464e010fd0f693090d453188b2a1782e6ee",
+              "n": 12,
+              "power": 0.5876612695218005,
+              "power_below_four_fifths": true
+            },
+            {
+              "critical_wins": 12,
+              "exact_fraction_sha256": "678f6f900f3f2d9f7ce9c8a91720089fe8f3af6b86e16fff1beb0b2f81b42909",
+              "n": 14,
+              "power": 0.7848830941014276,
+              "power_below_four_fifths": true
+            },
+            {
+              "critical_wins": 13,
+              "exact_fraction_sha256": "b436fd48230bb1cd6597f2857cfa6ab4236b2c1d9be6578b994a4f175fd0c67a",
+              "n": 15,
+              "power": 0.7526535081974943,
+              "power_below_four_fifths": true
+            },
+            {
+              "critical_wins": 14,
+              "exact_fraction_sha256": "9955af859e1d1aa69f3dd17538c0cad2450ca2c2b1472c3d862523572383c11d",
+              "n": 16,
+              "power": 0.7197682972064686,
+              "power_below_four_fifths": true
+            }
+          ],
+          "search_cap": 4096,
+          "status": "FINITE"
+        },
+        "lower_p": "31860146012609903/36028797018963968",
+        "plugin": {
+          "hours": 0.35,
+          "minimum": {
+            "critical_wins": 7,
+            "hours": 0.35,
+            "n": 7,
+            "null_tail_at_critical": "1/128",
+            "power": 1.0,
+            "power_exact": "1"
+          },
+          "n_star": 7,
+          "p": "1",
+          "prior_n_plateau_certificates": [
+            {
+              "critical_wins": 2,
+              "exact_fraction_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+              "n": 1,
+              "power": 0.0,
+              "power_below_four_fifths": true
+            },
+            {
+              "critical_wins": 3,
+              "exact_fraction_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+              "n": 2,
+              "power": 0.0,
+              "power_below_four_fifths": true
+            },
+            {
+              "critical_wins": 4,
+              "exact_fraction_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+              "n": 3,
+              "power": 0.0,
+              "power_below_four_fifths": true
+            },
+            {
+              "critical_wins": 5,
+              "exact_fraction_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+              "n": 4,
+              "power": 0.0,
+              "power_below_four_fifths": true
+            },
+            {
+              "critical_wins": 6,
+              "exact_fraction_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+              "n": 5,
+              "power": 0.0,
+              "power_below_four_fifths": true
+            },
+            {
+              "critical_wins": 7,
+              "exact_fraction_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+              "n": 6,
+              "power": 0.0,
+              "power_below_four_fifths": true
+            }
+          ],
+          "search_cap": 4096,
+          "status": "FINITE"
+        }
+      },
+      "trials": 30,
+      "verdict": "POWERED_N9",
+      "wins": 30
+    }
+  },
+  "independent_binomial_checks": 596,
+  "status": "PASS"
+}
