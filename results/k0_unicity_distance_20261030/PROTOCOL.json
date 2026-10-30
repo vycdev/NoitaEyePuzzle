@@ -1,0 +1,62 @@
+{
+  "stage1_cap_seconds": 4500,
+  "stage2_cap_seconds": 3600,
+  "stage3_cap_seconds": 2700,
+  "stage1_start_utc": "2026-10-30T00:26:05+00:00",
+  "cells": [
+    [
+      5,
+      2
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      7,
+      2
+    ]
+  ],
+  "optional_cells": [
+    [
+      7,
+      3
+    ],
+    [
+      8,
+      2
+    ]
+  ],
+  "support": "positive dimension-scaled TC4/TC8 two-reservoir support; same-parity universally no-double complete action tuples for mandatory cells, TC4 radius proof required for N7/A2",
+  "effective_key_definition": "distinct named input-to-named-output encryption maps after physical site coordinate gauge; initial face relabelling is a symmetry of free support, not a gauge for named maps",
+  "thresholds": {
+    "fit": "first integer L with exact no-double support fraction <=0.5",
+    "tail": "first integer L with fraction <0.001",
+    "unicity": "first L with exact expected spurious (effective key, typical word) solutions <=1, only after complete Stage1 gate"
+  },
+  "scaling_preregistration": {
+    "formula": "L=log2(K_eff)/(log2(N-1)-h)",
+    "free_h": "log2(A), NOT zero",
+    "decision": "ACCEPTED iff every measured threshold differs by <=20% from the unadjusted prediction; no fitted intercept/coefficient or posthoc exclusions",
+    "rejected": "no N83 extrapolation"
+  },
+  "language_plan": {
+    "order": 1,
+    "transition": "P(same)=q; other letters each (1-q)/(A-1); stationary uniform",
+    "q": [
+      0.5,
+      0.8,
+      0.95
+    ],
+    "A3_q_near_uniform": 0.3333333333333333,
+    "typical_band": "|(-log2 P(word))/L-h| <= 0.15 bits/character; finite-length initial entropy included explicitly",
+    "true_prior": "uniform effective key and Markov word conditioned on typical set; distinguish named keys from distinct plaintext ambiguity"
+  },
+  "gates": "Exact completed mandatory-cell curves and independent N5 word controls required before language and fitting. Missing exact computation at Stage1 deadline fails the required curve gate and prohibits extrapolation. A mismatch stops immediately as FAILED_CONTROL.",
+  "inputs": "only exact named 379/362/372 definition and receipt paths; published body lengths/opening tree; no Eye symbols/hash and no live332/349/373/385 paths",
+  "resources": "one serial worker, numerical threads1, generated-local temp/cache; no other-process actions; use own-process lower priority if permitted"
+}

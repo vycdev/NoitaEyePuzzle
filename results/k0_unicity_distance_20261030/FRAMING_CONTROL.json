@@ -1,0 +1,149 @@
+{
+  "status": "FAILED_CONTROL",
+  "cause": "The required distinct-fork planted framing fixture has empty plaintext support for every mandatory A2 cell. This is a domain contradiction, not an encoder/decider mismatch.",
+  "maximum_fork_arity": 3,
+  "minimum_input_alphabet": 3,
+  "nodes": [
+    {
+      "fork_offset": 2,
+      "parent_bodies_1based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "children_bodies_1based": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      ],
+      "required_distinct_inputs": 2
+    },
+    {
+      "fork_offset": 5,
+      "parent_bodies_1based": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "children_bodies_1based": [
+        [
+          4
+        ],
+        [
+          5,
+          7,
+          8,
+          9
+        ],
+        [
+          6
+        ]
+      ],
+      "required_distinct_inputs": 3
+    },
+    {
+      "fork_offset": 9,
+      "parent_bodies_1based": [
+        5,
+        7,
+        8,
+        9
+      ],
+      "children_bodies_1based": [
+        [
+          5
+        ],
+        [
+          7,
+          8,
+          9
+        ]
+      ],
+      "required_distinct_inputs": 2
+    },
+    {
+      "fork_offset": 20,
+      "parent_bodies_1based": [
+        7,
+        8,
+        9
+      ],
+      "children_bodies_1based": [
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ]
+      ],
+      "required_distinct_inputs": 3
+    },
+    {
+      "fork_offset": 24,
+      "parent_bodies_1based": [
+        1,
+        2,
+        3
+      ],
+      "children_bodies_1based": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "required_distinct_inputs": 3
+    }
+  ],
+  "binary_three_fork_assignments_checked": 8,
+  "binary_three_fork_assignments_legal": 0,
+  "affected_mandatory_cells": [
+    [
+      5,
+      2
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      7,
+      2
+    ]
+  ],
+  "scaling": "Any order-preserving proportional scaling that retains all forks retains three-child forks. Coalescing internal fork levels contracts edges and can increase, but cannot reduce, the maximum required arity. Truncating away a fork changes the requested framing.",
+  "framed_support": "zero for any ciphertext packet with the retained exact shared-opening tree; the required planted K0 framing control cannot be instantiated",
+  "stop_rule": "Stage1 exact curves plus all controls must pass before Stage2; otherwise stop with FAILED_CONTROL.",
+  "checkpoint": {
+    "stage": "Stage1 framing gate FAILED_CONTROL; all later stages prohibited",
+    "utc": "2026-10-30T00:36:54.633155+00:00",
+    "charged_seconds": 649.633155,
+    "remaining_seconds": 13750.366845
+  }
+}
