@@ -1,0 +1,9 @@
+# Owned paths and input allowlist
+
+Owned writes: `results/frame_amplitude_dose_20261030/**`, `notes/FRAME_AMPLITUDE_DOSE_20261030.md`, and `notes/pending/step741_IDEAS_ROWS.md`. Temporary/cache/bulk storage is owned `generated/**`; an initial interpreter bytecode-cache location exception and relocation are recorded in REPAIRS. No other clone was written or needed for reads. Shared ledger, map, README and AGENTS are not edited.
+
+Context reads: root AGENTS.md; notes/CAGE_TYPICAL_KEY_20261030.md; notes/MARATHON35_20261030.md; results/cage_typical_key_20261030/{THEORY.md,THEORY_ADDENDUM.md,REPAIRED_SCREEN_SUPPLEMENT.md,REPAIRED_CONTROL_CHECKLIST.json,COMPLETE_ADAPTER_REHEARSAL.json,REPRODUCE.md}. The exact copied code/public-book closure is enumerated by path/hash/size in AUTHENTICATION.json and checked by INPUT_CHECK.json. Saved numerical inputs are exactly the739 replacement screen's generated/{packets.jsonl,rows.jsonl,jobs.json}, separately pinned in ANATOMY.json. The saved packet is copied into owned generated storage before the inherited read guard consumes it.
+
+Eye access is limited to committed results/coded_reader_cover_20261030/EYE_GAPS.json, plus the already exposed fractions/thresholds explicitly listed in the owner task and frozen PROTOCOL. No raw Eye file is opened or hashed. No private fixture, scratch traversal, truth/historical-answer data, running step740 notes/results, game/save/login, process inventory, system settings or power/event logs are read. No external research post/contact, download, global install, subagent or unrelated-process intervention occurs.
+
+All new source/key IDs are741000000+. Unchanged historical consumer fixtures retain their original IDs as pinned replays; these are not new natural draws. The serial numerical worker uses one thread; Python waits for its single-thread Node child. Public corpus bytes are copied from this clone's available739 bulk and hash authenticated, with no source substitution.

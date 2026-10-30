@@ -1,0 +1,29 @@
+[
+  {
+    "stage": "stage1 before any new blocks",
+    "type": "NO_VALUE_PRE_BLOCK",
+    "reason": "Pinned read guard correctly rejected direct old saved-packet path; copied allowlisted packet inside owned generated and reran; no counted value produced"
+  },
+  {
+    "stage": "before first natural block",
+    "type": "NO_VALUE_CACHE_LOCATION",
+    "reason": "Initial parent interpreter read PYTHONDONTWRITEBYTECODE too late and wrote bytecode only in owned task __pycache__; moved it into generated and set startup flag for all later commands; no numerical values changed",
+    "utc": "2026-10-30T18:21:54.073524+00:00",
+    "nested_caches_also_relocated": [
+      {
+        "source": "results/frame_amplitude_dose_20261030/reused611/__pycache__",
+        "destination": "results/frame_amplitude_dose_20261030/generated/preblock_nested_cache_0"
+      },
+      {
+        "source": "results/frame_amplitude_dose_20261030/reused611/vendor/results/marathon31_delayed_commit_20261030/__pycache__",
+        "destination": "results/frame_amplitude_dose_20261030/generated/preblock_nested_cache_1"
+      }
+    ]
+  },
+  {
+    "type": "FORMATTING_ONLY",
+    "number": 1,
+    "utc": "2026-10-30T19:18:47.799878+00:00",
+    "reason": "Add normal prose spacing; exact sequence of all numeric tokens unchanged; no JSON or scientific code changed"
+  }
+]

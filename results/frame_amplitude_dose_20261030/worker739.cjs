@@ -1,0 +1,14 @@
+'use strict';
+const fs=require('fs'),crypto=require('crypto'),M=require('./machines739.cjs'),W=require('./reference739.cjs'),N=require('./reused611/vendor/results/marathon31_delayed_commit_20261030/block_null.cjs'),R=require('./reused611/vendor/scripts/related_text_models_20261025.cjs');
+const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b),sha=x=>crypto.createHash('sha256').update(JSON.stringify(x)).digest('hex');
+function packet(q,b,core){if(!q.id.includes('_c')){if(q.id==='K0_INDEPENDENT'){const TC=require('./reused611/vendor/results/marathon31_delayed_commit_20261030/tc109.cjs'),Core=require('./reused611/vendor/results/marathon31_delayed_commit_20261030/core.cjs');let tt=q.trial+739900000,bb=TC.makeKey({trial:tt,m:16,level:3,c:.015673386},b.key.read.length),cc=Core.key('RA12',bb,tt),k=W.key('K0',cc,b.key.read.length,tt);let enc=b.pt.map(p=>W.M.codec(k,p)),S=enc.map(x=>x.out);return {...q,control:false,key:k,pt:b.pt,S,H:W.canonical(S),source_hash:sha(b.pt),key_hash:sha(k),book:b.book,language:q.trial%9<3?'en':'fi',output_class_F:k.output_class_F,guards:enc.reduce((n,x)=>n+x.guards,0),selected_guards:enc.reduce((n,x)=>n+x.selected_guards,0)};}return W.packet(q,b,core);}
+ let k=M.key(q.id,b.key.read.length,q.trial,core.deck),prep=M.prepare(k),S=b.pt.map(s=>M.codec(k,s,false,null,prep).out);
+ for(let i=0;i<9;i++)if(!same(M.codec(k,S[i],true,null,prep).out,b.pt[i]))throw Error('roundtrip');if(!same(S.flatMap((s,i)=>S.slice(i+1).map(t=>R.lcp(s,t))),R.PREFIX))throw Error('tree');
+ return {...q,control:false,key:k,output_class_F:k.deck.slice(0,41),pt:b.pt,S,H:W.canonical(S),source_hash:sha(b.pt),key_hash:sha(k),book:b.book,language:q.trial%9<3?'en':'fi',guards:0,selected_guards:0};}
+function run(src,dst,deadline){let jobs=JSON.parse(fs.readFileSync(src)),fd=fs.openSync(dst,'wx'),last=-1,b,core,done=0,times={source:0,original:0,null:0};
+ for(let q of jobs){if(Date.now()/1000>+deadline)throw Error('deadline');let t=performance.now();if(q.trial!==last){({base:b,core}=W.base(q.trial,q.stage));last=q.trial;times.source+=performance.now()-t;}
+ t=performance.now();let p=packet(q,b,core);fs.writeSync(fd,JSON.stringify(p)+'\n');times.original+=performance.now()-t;
+ if(q.null){t=performance.now();let z=N.draw(p);fs.writeSync(fd,JSON.stringify({...q,id:q.id+'_NULL',parent_id:q.id,control:true,output_class_F:p.output_class_F,S:z.S,H:W.canonical(z.S),null_receipt:z.null_receipt,source_hash:p.source_hash,book:p.book,language:p.language,guards:0,selected_guards:0})+'\n');times.null+=performance.now()-t;}
+ if(++done%128===0)process.stderr.write(JSON.stringify({done,total:jobs.length,utc:new Date().toISOString()})+'\n');}
+ fs.closeSync(fd);fs.writeFileSync(dst+'.TIMING.json',JSON.stringify(times,null,2)+'\n');}
+module.exports={packet,run};if(require.main===module)run(...process.argv.slice(2));

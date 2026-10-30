@@ -1,0 +1,117 @@
+{
+  "actual_consumer": "analysis739.finalizer, serialized complete planning rows, all three scopes; pooled CANDIDATE probability",
+  "boundary_receipt": "FINALIZER_CONTROLS.json",
+  "couplings": "Independent,nested positive,disjoint negative; E nested in own corner; per-arm law shared for each chosen arm, never an all-arms conjunction; R=J+M. Conditional planning distribution, not measured source power.",
+  "n": 2048,
+  "null_n": 512,
+  "planning": {
+    "K0_E": 0.0015,
+    "K0_corner": 0.03,
+    "Omega": "uniform[.35,.55] coupled to coordinate shape U",
+    "S2": 80,
+    "arm_E": 0.0025,
+    "arm_corner": 0.08,
+    "coordinates_E": [
+      370,
+      115,
+      255
+    ],
+    "coordinates_nonE": [
+      [
+        350,
+        120,
+        230
+      ],
+      [
+        380,
+        100,
+        280
+      ],
+      [
+        350,
+        105,
+        245
+      ]
+    ],
+    "null_corner": 0.01,
+    "rise": [
+      0.02,
+      0.08
+    ]
+  },
+  "reports": [
+    {
+      "coupling": "independent",
+      "exact95": [
+        0.7240157794869064,
+        0.7784918701625332
+      ],
+      "flag_counts": {
+        "E_gate": 753,
+        "Omega_OK": 1000,
+        "S2_band": 1000,
+        "gain": 999,
+        "map_band": 1000,
+        "null_reaches": 1,
+        "rise": 1000
+      },
+      "power": 0.752,
+      "samples": 1000,
+      "successes": 752,
+      "verdict_counts": {
+        "CANDIDATE": 752,
+        "NONE": 247,
+        "NULL_REACHES": 1
+      }
+    },
+    {
+      "coupling": "nested_positive",
+      "exact95": [
+        0.8582331362071747,
+        0.8994990762518321
+      ],
+      "flag_counts": {
+        "E_gate": 880,
+        "Omega_OK": 1000,
+        "S2_band": 1000,
+        "gain": 1000,
+        "map_band": 1000,
+        "null_reaches": 0,
+        "rise": 1000
+      },
+      "power": 0.88,
+      "samples": 1000,
+      "successes": 880,
+      "verdict_counts": {
+        "CANDIDATE": 880,
+        "NONE": 120
+      }
+    },
+    {
+      "coupling": "disjoint_negative",
+      "exact95": [
+        0.7509430816188933,
+        0.8034090737361161
+      ],
+      "flag_counts": {
+        "E_gate": 778,
+        "Omega_OK": 1000,
+        "S2_band": 1000,
+        "gain": 999,
+        "map_band": 1000,
+        "null_reaches": 1,
+        "rise": 1000
+      },
+      "power": 0.778,
+      "samples": 1000,
+      "successes": 778,
+      "verdict_counts": {
+        "CANDIDATE": 778,
+        "NONE": 221,
+        "NULL_REACHES": 1
+      }
+    }
+  ],
+  "seed": 741090000,
+  "status": "UNPOWERED_COHORT"
+}
