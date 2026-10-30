@@ -16977,3 +16977,41 @@ The saved synthetic event membership reproduced exactly, and the event tables pr
 |2026-10-30 / Tier 1 / 690|Measure corner and repeat-map sensitivity to every three-book deletion in the separate exposed 644 and 661 synthetic populations.|COMPLETE_DESCRIPTIVE: 61,440 carriers; R63−K0 C ranges +0.146100 to +0.164435 in 644 and +0.152417 to +0.162333 in 661, no pooled sign reversal; E remains below K0. 644 R63−null C stays positive and E remains tied at zero. Empty English is undefined. [Report](../THREE_BOOK_CORNER_REPEAT_STABILITY_20261030.md).|
 
 The corner advantage and the R63-versus-K0 repeat-map event ordering persist across all three-book deletions in these two exposed, fixed synthetic populations. This is a finite-book sensitivity result, not validation on unseen books or evidence for a cipher family.
+<!-- Administrative late fold: step694_IDEAS_ROWS.md -->
+| 2026-10-30 / Tier 1 / 694 | Independent retained-body flatness recount of the 644 paired R_6_3/K0 originals. | INCOMPLETE instrument-order qualification; numerical descriptive agreement: 4,096 pairs, K−R b 283.106443 = 49.036282 self + 234.070161 signed cross; own corners 758/128, paired intersection 26. All 8,192 supplied-key packets physically roundtrip; 32 packets get full rational term audit; 16 seed-regenerated packets agree. Detailed Markdown and explicit opening-only/permutation-covariance checks were completed only after census, so no fully pre-census instrument claim. [Report](../R63_FLATNESS_DECOMPOSITION_REDTEAM_20261030.md). |
+
+The independent recount matches the earlier descriptive breakdown and reproduces the unusual corner denominators and median rounding caveat. Some requested checks and the detailed renderer were completed too late to satisfy the frozen-instrument order, so this does not validate a cipher mechanism or recovery method.
+
+
+<!-- Administrative late fold: step696_IDEAS_ROWS.md -->
+| Tier | Direction | Result | Scope |
+|---|---|---|---|
+| 1 | Independently rebuild fixed-book English C6 and EW_bc placement | **FAILED_CONTROL**: pilot JSON zero-tie serialization mismatch recurred before repair; no main census or independent rank/deletion result. | 4,096 paired inputs authenticated; 18-block pilot assertions and synthetic harness tests only. [Report](../R63_ENGLISH_OUTLIER_LEVERAGE_REDTEAM_20261030.md). |
+
+The independent check authenticated the paired inputs and exercised the measurement tools, but stopped before the full analysis because its two report writers disagreed on how to serialize a zero tie mass. The later local repair and eight-block seed replay do not turn this stopped run into independent confirmation of the published ranks.
+
+
+<!-- Administrative late fold: step697_IDEAS_ROWS.md -->
+Step697 independently reproduces step679’s legal English and Finnish source/key rectangles and all finite variance results, including complete physical replay, raw counters, exact decompositions and crossed intervals. No unknown readable text appeared; agreement supports finite algebra and empirical mixtures, with four source rows/singleton books insufficient for causal or unseen-book claims.
+
+|Step / Tier|Hypothesis / test|Result and exact scope|
+|---|---|---|
+|697 / Tier1 / legal-design|Authenticate679 at1fff7f9c and derive scientific source/key identities within each language.|PASS:8 sources,64 cores,128 arm keys,256 paired cells,512 originals; fixed4×32 rectangles per language, actual paired core/deck; EN27/FI30 cannot share a key domain.18 proposals/10 opening-tree rejections; no new draws.|
+|697 / Tier1 / controls-pilot|Independent full512-row consumers and2000-draw instruments must identify source/key/interaction truth, constants and missingness before census.|PASS:12 allocations,8 authenticated632 fixtures, literal floors/opportunities/UNKNOWN,22 original/supplemental mutation checks;2 distinct construction fixes each fully rerun. Identifier2×4×2 pilot passes independent report comparison and runtime1956.846s versus13802.113s remaining.|
+|697 / Tier1 / census|Recompute all physical/raw observations and finite source/key decompositions.|AGREES_FINITE:525824 characters each direction; all512 rows,24 exact point decompositions and48000 bootstrap metric/view draw records match. EN J5 K/R31/45,C5 2/20; FI51/47,5/14. Paired J5 interaction68.236/69.104%,C5 78.175/68.974%; paired key31.413/29.552% and16.995/19.045%.|
+|697 / Tier1 / validation|Slow rediscovery, genuine empty-storage seed reconstruction and standalone column-first consumers must agree.|PASS:32 distinct cells/64 packets rediscovered;8sources/64cores/128arm keys regenerated with complete histories;8 paired cells/16 packets replayed; full fresh-root command also reproduces own rows/reports/objects byte-identically. No causal/population, family-weight, Eye or recovery-gate credit. [Report](../SOURCE_KEY_VARIANCE_STRATIFIED_REDTEAM_20261030.md).|
+
+NEXT: Derive exact cross-arm covariance certificates explaining paired J5/C5 source/key/interaction magnitudes on these same legal rectangles, without new source draws.
+
+
+<!-- Administrative late fold: step698_IDEAS_ROWS.md -->
+# Step 698 — lane 3 handoff
+
+Fixed letter routes provably project output labels to plaintext letter classes for DICE24, DP24, HARP83, DUET83 and LOCK18. The frozen synthetic 32-block pilot stopped STATISTIC_WEAK because broad certified X bounds and unproved X-optimal sets prevented either X or Q from passing the conservative paired gate; no main or Eye reading followed.
+
+|ID|Tier|Idea / scope|Result|Evidence / limit|
+|---|---|---|---|---|
+|698-LCLASS|1|Fixed-route disjoint-voice output class projection|PROVED, synthetic|30,480 exhaustive toy word/state cases; ten full-size EN/FI carriers; exact blocks 24/24/24/11,27/24/32,41/42,18/18/18/18/11. State-independent quotient leakage, not a plaintext decoder or key-bit reduction.|
+|698-XQ|1|Best compatible passage subset X and passage-conditioned adjacent-class MI Q|STATISTIC_WEAK, pilot stop|32 fresh paired blocks,128 groups; fresh DP24 prototype per block; conservative sign-flip p=1 for both. X exact DP24/K0/R_6_3/null=3/0/9/3 of 32; DP24 J5=25/32; unrestricted-minus-restricted Q Q50=.116813 bits. No main/power/Eye fit/weight move or recovery credit.|
+
+Report: [LETTER_CLASS_BLOCK_TEST_20261030](../LETTER_CLASS_BLOCK_TEST_20261030.md). Compact protocol, pins, certificates, arm rows and validation are in results/letter_class_block_test_20261030/. X/Q differ from 662's parity/OCT and 638's F;661/662 repeat-map letter names have different meanings. NEXT: develop a faster exact synthetic passage-subset solver to close X bounds before another frozen pilot.
