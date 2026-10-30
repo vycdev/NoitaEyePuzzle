@@ -1,3 +1,22 @@
+On October 30, 2026, we checked whether the fixed repeat counter could notice extra copied material in made-up messages drawn from ordinary books.
+Every packet already crossed the detection threshold before any extra copy was added, and all thirty-two packets at each of the three added-copy levels also crossed it.
+The exact whole-message resampling calculation gave only a 0.0336 percent chance of passing the required ten-percent-copy pilot, so the frozen rule stopped the study.
+No real Eye input was opened, no natural-reference band or Eye coverage was measured, and no readable unknown text appeared.
+The next task is to test a statistic that separates added copies from sharing already present in related prose, while the earlier solver and passage-consistency lines remain unopened.
+
+## Step532 forced repeat coverage V2 — October30,2026
+
+|Date / Tier / ID|Hypothesis and test|Result and limits|
+|---|---|---|
+|2026-10-30 / Tier1 /532-freeze|Keep exact498b/524 detector, score>=97, corrections0/48 and domains1027/867; predict the natural-source pilot on fresh physical489 K0 packets before fixture selection.|All prior code/book/source hashes match. Positive rule predeclared as first accepted20% packet by trial ID; not executed after binding Stage1 stop. No Eye read/hash.|
+|2026-10-30 / Tier1 /532-detectability|32 consecutive uniform seeds532900000–031, matched0/5/10/20% arms on UNERASED pinned prose; count packets with accepted windows and corrected versus total truth.|0/5/10/20% each32/32 accepted. Corrected post medians259.5/244/255.5/311.5; true post medians722/726/731.5/737.5.128/128 corrected<=total in both domains;128 physical packets/131456characters exactly replay. Acceptance already100% at0%, so it is not specific detection of the added copies. [Report](FORCED_REPEAT_EYE_VS_NATURAL_V2_20261030.md).|
+|2026-10-30 / Tier1 /532-power|Exact whole-group paired empirical bootstrap for binding8-group pilot:4EN/4FI, cutoff=max8 unplanted, >=6 positives above it.|**ESTIMATOR_INSENSITIVE:**955764/2847396321 ordered samples pass; reduced106196/316377369=0.00033566244114 (0.033566%). Independent integer calculation and exhaustive256-sample toy oracle agree. Conditional on11EN/21FI observed groups, not a population guarantee. Matched post median increments5/10/20%=16/17.5/52.|
+|2026-10-30 / Tier1 /532-stop|Power<0.5 stops every downstream scientific stage without tuning.|Stage2 rehearsal NOT RUN; K0/LF4 natural bands NOT GENERATED; pilots NOT RUN, not0/8; Eye corrected all/post, equivalent dose/interval and200shuffled nulls NOT MEASURED. Eye reads0, no readable text, scoreboard change, exclusion, SIGNAL or recovery credit. Stage1 actual detector/counter/renderer empty rebuild passes byte-for-byte; no Stage2 credit. Solver/coset lines not reopened.|
+
+NEXT: Build and power-test a whole-packet incremental-repeat statistic on fresh unerased natural-source pairs, with inherited sharing controlled and all Eye inputs sealed.
+
+## Previous daily summary retained
+
 On October 30, 2026, we prepared a fixed way to compare repeated character positions in the Eye messages with ordinary book prose.
 The made-up positive example contained the requested copied material, but it did not cross the fixed detection threshold, so the required rehearsal failed.
 The failure stopped the natural-prose reference, the power pilot, and every planned measurement of the real messages.
@@ -15092,3 +15111,12 @@ A conservative bound needs 2,164 synthetic groups under the specifically defined
 | Step 525 / Tier 1 | Short N7 texts and a pre-registered material-tie hurdle allow B2 to add information beyond A. | Exact exhaustive N7 catalogues; Q1 then Q2; POS/NEG/REAL power pilot before a fresh rung. | UNPOWERED: L13: A 23/32, median 2, material 15/32; L15: A 24/32, median 1.5, material 11/32; L17: A 22/32, median 2, material 15/32; L19: A 26/32, median 2, material 13/32; L30: A 25/32, median 2, material 14/32. | [Report](LANGUAGE_PRIOR_RUNG_C_N7_SHORT_TIEBREAK_20261030.md); no literal readable text or owner-gate credit. |
 
 We measured how often short synthetic texts leave genuinely different plaintext classes tied under the exact baseline, then applied the frozen pilot decision. The verdict is UNPOWERED; no literal readable text appeared and no Eye input was used.
+
+
+<!-- step532 fold sha256:52a414b9a0b1586062ea33d248693635676357dbc1cf35c494903c2cb15959ff path:notes/pending/step521_IDEAS_ROWS.md -->
+
+## Step532 received administrative handoff: step521_IDEAS_ROWS.md
+
+Step 521 independently rebuilt all twelve synthetic onset predictions and found no discrepancy with step 504: all 864 exact primary fractions and 6,912 floating lag values agree. No arm passed the balanced gate; COR30's balanced ratio is 1.452238 and its Finnish-only ratio is 1.512106, with no readable text sought or produced.
+
+| 2026-10-30 / Tier1 / step521 independent onset replay | Independently check step504's finite onset predictions. | 108 book/arm curves, 864 exact primary fractions, 12 gate decisions; matched producer values after independent seal; max floating difference 6.94e-16. | UNCLEAR / synthetic informed replay; 0/12 passes, eight smaller rises; no signal, recovery or family-weight credit. | [Report](MARATHON29_MOMENTS_INDEPENDENT_REPLAY_20261030.md); physical cohorts remain unrun under step504's stop. |
