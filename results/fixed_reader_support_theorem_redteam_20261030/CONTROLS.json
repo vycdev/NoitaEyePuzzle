@@ -1,0 +1,86 @@
+{
+  "composition_fault_control": {
+    "correct": 0,
+    "reversed": 2
+  },
+  "forecast_pass": true,
+  "hand_trace": [
+    {
+      "decks": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "output": 1
+    },
+    {
+      "decks": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "output": 1
+    }
+  ],
+  "off_by_one_fixture": {
+    "U": [
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        2,
+        0,
+        1
+      ]
+    ],
+    "expected": [
+      true,
+      false
+    ],
+    "q": [
+      2,
+      3
+    ],
+    "r": [
+      0,
+      1
+    ]
+  },
+  "pilot_forecast_seconds": 15.451513232740885,
+  "relabel_and_conjugation_fixtures": 120,
+  "remaining_seconds": 10799.715593333007,
+  "serialized_branches": [
+    "success",
+    "refutation",
+    "empty",
+    "budget",
+    "count_fault",
+    "scope_fault"
+  ]
+}
