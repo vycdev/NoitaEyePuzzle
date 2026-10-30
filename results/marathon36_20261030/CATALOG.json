@@ -1,0 +1,240 @@
+[
+  {
+    "covariance": "Conditional s=first common0 position+1; identity tables give s0. No uniform delimiter wait bound.",
+    "id": "FRAME_IDLE",
+    "inferred_key_bits": 0,
+    "key_law": "K = S(R) x S(R-complement), R=0..A-1. D0 uniform S_N; all indicated K tables independent uniform, with explicitly fixed identity entries. This is a full finite mathematical law, not a claim about a 32-bit PRNG image. T0=I; T1,T2 uniform K.",
+    "lateness_purchase": "A fork is held until a closing0.",
+    "nearest_IDEAS_rows": [
+      "IM13-PD",
+      "IM23-DB8",
+      "650-BATCH"
+    ],
+    "novelty_reason": "Literal content-close version of the old batch primitive; conservative extension.",
+    "passage_preservation": "Common right actions resume after a common close.",
+    "persona": "Sterilization autoclave cycle engineer",
+    "post_hoc": true,
+    "predicted_gap_spectrum": "During a nonclosing frame, repeated input emits the same label at every gap, including gap1; an update-only-at-close deck cannot forbid adjacent aa.",
+    "rank": 0,
+    "rule": "Emit D[a]. Maintain u in Z3, add a mod3; only a=0 closes, applying D<-D T_u and resetting u=0. No transport between closes.",
+    "scoped_new": false
+  },
+  {
+    "covariance": "Conditional s=first common0 position+1; no uniform finite bound for the full key support (lasso proof in THEORY).",
+    "id": "FRAME_SUM",
+    "inferred_key_bits": 0,
+    "key_law": "K = S(R) x S(R-complement), R=0..A-1. D0 uniform S_N; all indicated K tables independent uniform, with explicitly fixed identity entries. This is a full finite mathematical law, not a claim about a 32-bit PRNG image. u0=0; T0=I; T1,T2 uniform K.",
+    "lateness_purchase": "Nonclosing letters accumulate without a content tape; only the close releases their fork.",
+    "nearest_IDEAS_rows": [
+      "IM13-PD",
+      "650-BATCH",
+      "710-PAIR_CAGE"
+    ],
+    "novelty_reason": "Content-delimited scalar debt with immediate safe transport and a single content commit, rather than fixed-phase batches or oldest-letter writes.",
+    "passage_preservation": "After a common close, accumulator agrees and subsequent right actions agree.",
+    "persona": "Sterilization autoclave cycle engineer",
+    "post_hoc": true,
+    "predicted_gap_spectrum": "Identity content tables have positive probability: U=C, C(x)=x+floor(N/2). At N83, A27/30, gaps 3,5,7,9,11 impossible; gap 2j has iid-uniform equality probability (A-j)/A^2, j1..6. Omega=0 for this support key. Other keys: exact finite-state transfer formula in THEORY; no natural mean predicted.",
+    "rank": 80,
+    "rule": "Emit D[a]. Add a to u mod3. On a=0 set V=T_u and reset u=0; otherwise V=I. Every tick D<-D C V.",
+    "scoped_new": true
+  },
+  {
+    "covariance": "Conditional s=first common0 position+1; no uniform finite bound in full support.",
+    "id": "FRAME_PRODUCT",
+    "inferred_key_bits": 0,
+    "key_law": "K = S(R) x S(R-complement), R=0..A-1. D0 uniform S_N; all indicated K tables independent uniform, with explicitly fixed identity entries. This is a full finite mathematical law, not a claim about a 32-bit PRNG image. Q0=I; P0=I; other P_a uniform K.",
+    "lateness_purchase": "The entire ordered frame action is withheld until its delimiter.",
+    "nearest_IDEAS_rows": [
+      "IM13-PD",
+      "IM23-DB8",
+      "IM18-DT"
+    ],
+    "novelty_reason": "An ordered noncommuting frame product released at a content delimiter; distinct from scalar aggregate signatures and fixed-period release.",
+    "passage_preservation": "A shared delimiter clears the pending group element; later right actions agree.",
+    "persona": "Sterilization autoclave cycle engineer",
+    "post_hoc": true,
+    "predicted_gap_spectrum": "Identity content tables have positive probability: U=C, C(x)=x+floor(N/2). At N83, A27/30, gaps 3,5,7,9,11 impossible; gap 2j has iid-uniform equality probability (A-j)/A^2, j1..6. Omega=0 for this support key. Other keys: exact finite-state transfer formula in THEORY; no natural mean predicted.",
+    "rank": 70,
+    "rule": "Emit D[a]. For nonzero a, Q<-Q P_a, V=I. For a=0, V=Q then reset Q=I. Every tick D<-D C V.",
+    "scoped_new": true
+  },
+  {
+    "covariance": "s<=3 for arbitrary prefix lengths and phases.",
+    "id": "SUFFIX_SHUTTER",
+    "inferred_key_bits": 0,
+    "key_law": "K = S(R) x S(R-complement), R=0..A-1. D0 uniform S_N; all indicated K tables independent uniform, with explicitly fixed identity entries. This is a full finite mathematical law, not a claim about a 32-bit PRNG image. T0=I; T1,T2 uniform K.",
+    "lateness_purchase": "A changed letter only influences a content action if a closing0 arrives before its three-letter expiry.",
+    "nearest_IDEAS_rows": [
+      "IM16-AC3",
+      "IM18-DT",
+      "710-PAIR_CAGE"
+    ],
+    "novelty_reason": "Finite sliding content shutter, with no absolute batch phase or unbounded frame debt; distinct concrete trigger and checksum law.",
+    "passage_preservation": "After3 shared letters h agrees; all subsequent right actions agree.",
+    "persona": "Bat echolocation gap analyst",
+    "post_hoc": true,
+    "predicted_gap_spectrum": "Identity content tables have positive probability: U=C, C(x)=x+floor(N/2). At N83, A27/30, gaps 3,5,7,9,11 impossible; gap 2j has iid-uniform equality probability (A-j)/A^2, j1..6. Omega=0 for this support key. Other keys: exact finite-state transfer formula in THEORY; no natural mean predicted.",
+    "rank": 100,
+    "rule": "Keep h=(last3 letters), initially000. Emit D[a]. If a=0 choose V=T_(h0+2h1+h2+a mod3), otherwise I. D<-D C V; shift h and append a.",
+    "scoped_new": true
+  },
+  {
+    "covariance": "s<=1.",
+    "id": "DESCENT_SHUTTER",
+    "inferred_key_bits": 0,
+    "key_law": "K = S(R) x S(R-complement), R=0..A-1. D0 uniform S_N; all indicated K tables independent uniform, with explicitly fixed identity entries. This is a full finite mathematical law, not a claim about a 32-bit PRNG image. Independent T_h,a only for h>a.",
+    "lateness_purchase": "Only descending pairs activate a content disturbance.",
+    "nearest_IDEAS_rows": [
+      "710-PAIR_CAGE",
+      "IM31-PAIR_STAMP"
+    ],
+    "novelty_reason": "A gated sublaw of the existing ordered-pair cage; do not count sparse table entries as a new cipher principle.",
+    "passage_preservation": "One shared input synchronizes the previous-letter register.",
+    "persona": "Bat echolocation gap analyst",
+    "post_hoc": true,
+    "predicted_gap_spectrum": "Identity content tables have positive probability: U=C, C(x)=x+floor(N/2). At N83, A27/30, gaps 3,5,7,9,11 impossible; gap 2j has iid-uniform equality probability (A-j)/A^2, j1..6. Omega=0 for this support key. Other keys: exact finite-state transfer formula in THEORY; no natural mean predicted.",
+    "rank": 60,
+    "rule": "Keep previous input h, h0=0. Emit D[a]; use V=T_h,a if h>a and V=I otherwise. D<-D C V; h<-a.",
+    "scoped_new": false
+  },
+  {
+    "covariance": "s0.",
+    "id": "TWO_BANK_INVOLUTION",
+    "inferred_key_bits": 0,
+    "key_law": "D0 uniform S_N; T0=I; other T_a independent uniform S_X x S_Y; spare fixed; A<=(N-1)/2.",
+    "lateness_purchase": "Alternation prevents immediate and odd-gap returns.",
+    "nearest_IDEAS_rows": [
+      "650-BATCH",
+      "IM32-RESERVOIR82"
+    ],
+    "novelty_reason": "Known bank-avoidance mechanism with involution transport, catalogued as an extension and used only as a structural comparison.",
+    "passage_preservation": "Fixed current-letter right actions preserve one label map immediately.",
+    "persona": "Bat echolocation gap analyst",
+    "post_hoc": true,
+    "predicted_gap_spectrum": "All keys alternate two fixed disjoint output banks. All odd gaps impossible, even gaps can return; Omega=0. Identity tapes give iid probability1/A at every even gap.",
+    "rank": 0,
+    "rule": "X=even sites0..N-3, Y=odd sites1..N-2; H swaps each neighboring pair and fixes N-1. Emit D[2a], then D<-D H T_a; T preserves X,Y and spare.",
+    "scoped_new": false
+  },
+  {
+    "covariance": "Exact full-state condition sigma_next=L_a sigma L_a^-1. s0 if sigma centralizes every future L_a. No general finite-s claim; output witness enumeration is report-only.",
+    "id": "LEFT_CYCLIC",
+    "inferred_key_bits": 0,
+    "key_law": "K = S(R) x S(R-complement), R=0..A-1. D0 uniform S_N; all indicated K tables independent uniform, with explicitly fixed identity entries. This is a full finite mathematical law, not a claim about a 32-bit PRNG image. T0=I; other T_a uniform K.",
+    "lateness_purchase": "Left and right disturbances might cancel after longer forks.",
+    "nearest_IDEAS_rows": [
+      "IP198-theory",
+      "IM16-PR",
+      "710-PAIR_HINGE"
+    ],
+    "novelty_reason": "A genuine two-sided label/site update with left group C_N, not a right chart conjugation.",
+    "passage_preservation": "Requires reachable relative label maps to centralize the common left-action subgroup, rather than automatic right-action covariance.",
+    "persona": "Sabre fencing simultaneity referee",
+    "post_hoc": true,
+    "predicted_gap_spectrum": "No compulsory parity or gap-zero signature under arbitrary D. Exact toy counts scheduled. A legal D cancels the safe right shift on00 and creates a gap1 equality.",
+    "rank": 50,
+    "rule": "Emit D[a], then D<-L_a D C T_a, where L_a(y)=y+a+1 modN acts on labels.",
+    "scoped_new": true
+  },
+  {
+    "covariance": "sigma_next=L_a sigma L_a^-1; s0 if sigma centralizes generated future left subgroup. No unproved universal settling claim.",
+    "id": "LEFT_DIHEDRAL",
+    "inferred_key_bits": 0,
+    "key_law": "K = S(R) x S(R-complement), R=0..A-1. D0 uniform S_N; all indicated K tables independent uniform, with explicitly fixed identity entries. This is a full finite mathematical law, not a claim about a 32-bit PRNG image. T0=I; other T_a uniform K.",
+    "lateness_purchase": "Paired reflections cancel their left rotation when alternating content sums match.",
+    "nearest_IDEAS_rows": [
+      "IP198-theory",
+      "IM16-NS",
+      "IM16-PR"
+    ],
+    "novelty_reason": "Noncommuting left reflections coupled to safe right actions; distinct C_N versus D_N covariance restrictions.",
+    "passage_preservation": "Same centralizer condition; small left group does not itself grant a fixed relabelling.",
+    "persona": "Sabre fencing simultaneity referee",
+    "post_hoc": true,
+    "predicted_gap_spectrum": "No compulsory parity or fixed gap residue under arbitrary D. Exact toy counts scheduled. A reflection can cancel the safe right shift and make00 a double.",
+    "rank": 40,
+    "rule": "Emit D[a], then D<-L_a D C T_a, where L_a(y)=a-y modN; left group is contained in D_N.",
+    "scoped_new": true
+  },
+  {
+    "covariance": "Same conjugation condition as LEFT_CYCLIC; s0 on the identity-deck sublaw, otherwise conditional.",
+    "id": "CONJUGATE_ONLY",
+    "inferred_key_bits": 0,
+    "key_law": "D0 uniform S_N; L_a public fixed translations; identity deck has positive mass1/N!.",
+    "lateness_purchase": "The conjugation product may cancel on aggregate-equal forks.",
+    "nearest_IDEAS_rows": [
+      "710-PAIR_GAUGE",
+      "IP198-theory",
+      "slot-gauge"
+    ],
+    "novelty_reason": "A chart/conjugation extension, not a new state dimension.",
+    "passage_preservation": "Full-state relative maps are conjugated by common L; centralizer is needed.",
+    "persona": "Sabre fencing simultaneity referee",
+    "post_hoc": true,
+    "predicted_gap_spectrum": "Identity initial deck stays identity, so constant letters repeat at every gap including1. Other initial decks: exact toy counts.",
+    "rank": 0,
+    "rule": "Emit D[a], then D<-L_a D L_a^-1, L_a is translation by a+1 on labels and sites.",
+    "scoped_new": false
+  },
+  {
+    "covariance": "s0.",
+    "id": "CENTRAL_TRANSLATIONS",
+    "inferred_key_bits": 0,
+    "key_law": "q0 uniform Z_N; no action key; arbitrary full-permutation naming is not permitted in this restricted two-sided law.",
+    "lateness_purchase": "No content-dependent relative fork at all; this loses the intended late-return lever.",
+    "nearest_IDEAS_rows": [
+      "IM28-SUM83",
+      "710-DIGIT_MOD83",
+      "IP198-theory"
+    ],
+    "novelty_reason": "The centralizing restriction repairs two-sided covariance by collapsing to an old scalar wheel; exact alias.",
+    "passage_preservation": "All translations commute.",
+    "persona": "Superconducting flux-loop technician",
+    "post_hoc": true,
+    "predicted_gap_spectrum": "Exact cyclic wheel: gap2j probability(A-j)/A^2 under iid letters; native odd gaps3..11 impossible, Omega=0.",
+    "rank": 0,
+    "rule": "Restrict D_q(x)=x+q modN. Left translation a+1 and right translation floor(N/2)-a-1 give D_next=D_(q+floor(N/2)). Emit D_q(a).",
+    "scoped_new": false
+  },
+  {
+    "covariance": "s0 for legal3A<=N, for any starting phases.",
+    "id": "THREE_BANK_TURNSTILE",
+    "inferred_key_bits": 0,
+    "key_law": "D uniform S_N; public phase0 reset; law required at both A27 and A30 at N83.",
+    "lateness_purchase": "First possible recurrence is gap3.",
+    "nearest_IDEAS_rows": [
+      "IM16-AC3",
+      "IM28-TAB83",
+      "650-BATCH"
+    ],
+    "novelty_reason": "A three-phase disjoint-bank extension; the FI30 packing constraint must be checked, not silently reduced.",
+    "passage_preservation": "Relative phase is a fixed bank rotation; static deck maps remain fixed.",
+    "persona": "Superconducting flux-loop technician",
+    "post_hoc": true,
+    "predicted_gap_spectrum": "Three disjoint phase banks imply equalities only at gaps divisible by3. iid probability1/A at those gaps; native raw expected Omega=(1000+946)/(1000+973+946+919)=1946/3838, about.507.",
+    "rank": 10,
+    "rule": "Static deck D, phase p0=0. Emit D[p*A+a], then p<-p+1 mod3. Requires three disjoint A-site banks in N sites; unused sites stay unused.",
+    "scoped_new": false
+  },
+  {
+    "covariance": "s<=1.",
+    "id": "CAGE_COMMUTATOR",
+    "inferred_key_bits": 0,
+    "key_law": "K = S(R) x S(R-complement), R=0..A-1. D0 uniform S_N; all indicated K tables independent uniform, with explicitly fixed identity entries. This is a full finite mathematical law, not a claim about a 32-bit PRNG image. P0=I; P_a independent uniform K for a>0.",
+    "lateness_purchase": "A differing adjacent context can induce a group commutator, while constant contexts carry only transport.",
+    "nearest_IDEAS_rows": [
+      "710-PAIR_HINGE",
+      "IM16-AC3",
+      "IM29-BRAID"
+    ],
+    "novelty_reason": "A commutator action has exact diagonal identity and reciprocal group structure, unlike independent pair tables or a single conjugated letter tape.",
+    "passage_preservation": "After one shared letter both contexts and common right commutators agree.",
+    "persona": "Superconducting flux-loop technician",
+    "post_hoc": true,
+    "predicted_gap_spectrum": "Identity content tables have positive probability: U=C, C(x)=x+floor(N/2). At N83, A27/30, gaps 3,5,7,9,11 impossible; gap 2j has iid-uniform equality probability (A-j)/A^2, j1..6. Omega=0 for this support key. Other keys: exact finite-state transfer formula in THEORY; no natural mean predicted.",
+    "rank": 90,
+    "rule": "P0=I, other P_a in K. Keep h0=0. Emit D[a]; V=P_h^-1 P_a^-1 P_h P_a; D<-D C V; h<-a.",
+    "scoped_new": true
+  }
+]
