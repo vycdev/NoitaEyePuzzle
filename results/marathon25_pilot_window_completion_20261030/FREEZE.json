@@ -1,0 +1,43 @@
+{
+  "budget_seconds": 10800,
+  "code": {
+    "audit443.py": "d124a6543e11ac6ed17abdeb0b4fd24a0b781f1f6e1d5a2e8427b4ee13b74386",
+    "preflight443.py": "18e7cb8f8b1cf286afe87a3cf68ae675e36c092fcb681fcfdb2e286d34209762"
+  },
+  "controls": "generated/preflight_final/CONTROL_RECEIPT.json and generated/basic_controls/controls.json",
+  "draws": "50000 each construction and validation, 4 per language with replacement, frozen 422 seeds",
+  "reserve_seconds": 1200,
+  "selector": {
+    "426_ids": [
+      426100005,
+      426100000,
+      426100006,
+      426100001,
+      426100007,
+      426100002,
+      426100014,
+      426100003
+    ],
+    "arm": "K0",
+    "control": false,
+    "projection": [
+      "id",
+      "trial",
+      "language",
+      "S"
+    ],
+    "quota": "4 en + 4 fi pilot; 16/16,32/32,16/16 references",
+    "reference_selector": "frozen main trials, K0 originals, trial sorted",
+    "references": [
+      370,
+      393,
+      381
+    ],
+    "stage": "pilot"
+  },
+  "utc": "2026-10-30T03:08:43.105505+00:00",
+  "window": [
+    0.23,
+    0.57
+  ]
+}
