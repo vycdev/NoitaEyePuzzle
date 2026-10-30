@@ -1,0 +1,1 @@
+Independent saved pilot 1/1, oracles 2/2 exact; pooled grading 40/60, widths 56/4, chance 88/3, inclusive tail 7786150010478383/1945555039024054272. Saved A/B2 scores were not independently recomputed.
