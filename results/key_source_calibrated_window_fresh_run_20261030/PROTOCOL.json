@@ -1,0 +1,100 @@
+{
+  "task": 484,
+  "start_utc": "2026-10-30T04:39:14Z",
+  "cap_seconds": 10800,
+  "reserve_seconds": 1200,
+  "pilot_trials": [
+    484050006,
+    484050000,
+    484050007,
+    484050001,
+    484050008,
+    484050002,
+    484050015,
+    484050003
+  ],
+  "main_trials": [
+    484100001,
+    484100000,
+    484100002,
+    484100004,
+    484100003,
+    484100005,
+    484100010,
+    484100006,
+    484100011,
+    484100007,
+    484100012,
+    484100008,
+    484100019,
+    484100009,
+    484100020,
+    484100013,
+    484100021,
+    484100014,
+    484100028,
+    484100015,
+    484100029,
+    484100016,
+    484100030,
+    484100017,
+    484100037,
+    484100018,
+    484100038,
+    484100022,
+    484100039,
+    484100023,
+    484100046,
+    484100024
+  ],
+  "settings": {
+    "NAT": {
+      "key_level": "K0",
+      "source_path": "NAT",
+      "dose": 0
+    },
+    "OR4_SUF_0.375": {
+      "key_level": "OR4",
+      "source_path": "SUF",
+      "dose": 0.375
+    },
+    "OR3_SUF_0.875": {
+      "key_level": "OR3",
+      "source_path": "SUF",
+      "dose": 0.875
+    },
+    "OR2_FULL_0.3125": {
+      "key_level": "OR2",
+      "source_path": "FULL",
+      "dose": 0.3125
+    }
+  },
+  "pilot_extra": {
+    "PLANT_FULL": {
+      "key_level": "K0",
+      "source_path": "PLANT",
+      "dose": 1
+    }
+  },
+  "window_inclusive": [
+    0.3344155844155844,
+    0.5120736237757514
+  ],
+  "S2_control": [
+    45,
+    95
+  ],
+  "reference_S2": "descriptive only",
+  "null": "unchanged own isomorph block, 2048 conditioned proposals",
+  "bootstrap_reps": 4000,
+  "bootstrap_seed": 474005000,
+  "power_seeds": [
+    484009000,
+    484009001
+  ],
+  "power": "2000 outer stratified resamples size 16+16, 1000 inner stratified resamples; nearest-rank 97.5% upper <0; >=80% rejection",
+  "forecast": "twice measured pilot per-group cost for 32 main groups plus 1200 seconds delivery",
+  "decision": "474 fixed kill-first rules; UNKNOWN never passes",
+  "edit_namespace": 271000000,
+  "no_cell_dropping": true
+}

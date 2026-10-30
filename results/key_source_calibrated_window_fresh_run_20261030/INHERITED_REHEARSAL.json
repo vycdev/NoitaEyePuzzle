@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "branches": [
+    {
+      "branch": "FAILED_CONTROL",
+      "status": "PASS",
+      "original_corner": 0,
+      "null_corner": 0,
+      "qualifiers": []
+    },
+    {
+      "branch": "NULL_REACHES",
+      "status": "PASS",
+      "original_corner": 32,
+      "null_corner": 32,
+      "qualifiers": []
+    },
+    {
+      "branch": "NO_TWO_LEVER_ESCAPE",
+      "status": "PASS",
+      "original_corner": 3,
+      "null_corner": 0,
+      "qualifiers": []
+    },
+    {
+      "branch": "TWO_LEVER_ESCAPE",
+      "status": "PASS",
+      "original_corner": 32,
+      "null_corner": 0,
+      "qualifiers": [
+        "HAZARD_SHAPE_MISMATCH"
+      ]
+    },
+    {
+      "branch": "TWO_LEVER_PARTIAL",
+      "status": "PASS",
+      "original_corner": 16,
+      "null_corner": 0,
+      "qualifiers": []
+    },
+    {
+      "branch": "PILOT_STOP",
+      "status": "PASS",
+      "original_corner": 0,
+      "null_corner": 0,
+      "qualifiers": []
+    },
+    {
+      "branch": "S2_UNREACHABLE",
+      "status": "PASS",
+      "original_corner": 0,
+      "null_corner": 0,
+      "qualifiers": []
+    },
+    {
+      "branch": "SUF_INERT",
+      "status": "PASS",
+      "original_corner": 0,
+      "null_corner": 0,
+      "qualifiers": []
+    }
+  ],
+  "identical_empty_rebuilds": 8,
+  "rejected_corruptions": 24,
+  "repairs": [
+    "Preparation validator key-equality loop now skips artificial measurement rows; first failed rehearsal retained in generated/preparation_failed_validator. No scientific draw occurred."
+  ]
+}
