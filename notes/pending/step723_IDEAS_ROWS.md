@@ -1,5 +1,0 @@
-|Step / Tier|Test|Result and scope|
-|---|---|---|
-|723 / Tier1|Fresh fixed-prototype DP24 versus K0 combined repeat-map/C5 event and exposed frozen644 H placement.|COMPLETE_DESCRIPTIVE:4096 paired blocks,8 exact662 prototypes,1024 common-support own null blocks. DP24/K0/DP-null/K-null C5=249/133/14/55;Q=6/128/4/62;E=1/5/0/1.8192 originals physically verified,2048 nulls checked,64 slow audits,32 full seed objects,independent2000-resample/report/depth rebuild. One ineffective-mutant-fixture and one pilot-book-allocation repair retained; all controls and credited pilot pass before main. No weights/Eye fit/gate credit. [Report](../DP24_REPEAT_MAP_CARD_20261030.md).|
-
-The fresh DP24 and K0 cohorts were measured with the correct passage-position map and the frozen held-out card, preserving all eight prototypes and both legal key laws. The rare combined-event estimates and sparse corner strata remain conditional on these fixed books and prototypes; no unknown readable text appeared or family verdict was assigned.

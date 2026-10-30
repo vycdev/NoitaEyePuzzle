@@ -17289,3 +17289,44 @@ The saved anonymous score rows reproduce the pooled 40-of-60 grading claim, and 
 The planned dose sweep stopped before natural data because its stated S2 definition conflicts with the predecessor's implementation and corner rule. The two definitions give different answers even on a simple no-double example, so the missing dose results should not be treated as negative findings.
 
 <!-- /Step710 rebase administrative fold -->
+
+## Administrative handoffs received during step 726 Git delivery
+
+# Step 714 pending IDEAS rows
+
+| Tier | Topic | Result | Evidence |
+|---|---|---|---|
+| 1 | Ordered directed adjacent-pair coverage | Complete descriptive screen; Eye D=843, C=301, within=9, cross=292; 15,360 reference roles, no family exclusion or recovery credit. | notes/ORDERED_DIGRAPH_COVERAGE_SCREEN_20261030.md |
+
+The nine messages use 843 distinct directed neighboring pairs, with most repeated-pair collisions occurring across bodies rather than within one body. The measurements sit near opposite ends of the selected DP24 reference distributions, but the references and metrics are correlated and do not identify the cipher or recover text.
+
+| Step 716 / Tier1 | Is the N9 language tie-break near the exact POS-source ceiling, and what do its tied rivals change? | Authenticate 60 N9/40 N7 saved ties; exact source posterior, independent scorer 16 ties,8 catalogue rebuilds,2,000 whole-tie bootstraps and report-only LOO prose transplant. | DESCRIPTIVE_ONLY: C_N9=.6642922741 predicts 39.8575 wins vs 40; C_N7=.6518724473 predicts 26.0749 vs 26; all 100 B2/I choices identical; n*_N9=83>60. All 108 rivals change 9 copies of the shared root. | [Report](../LANGUAGE_PRIOR_TIE_CEILING_N9_20261030.md); solver audit, zero weight/key-bit/rung/owner-gate credit. |
+
+We authenticated 100 saved synthetic ties and found that B2 is already the matched source posterior to numerical precision, with ideal N9 predicted wins 39.86 against 40 observed. Every rival changes nine shared-root copies, and the audit is DESCRIPTIVE_ONLY because its 60-tie discrimination test is underpowered; no readable cipher plaintext or rung credit resulted.
+
+| Step 721 / Tier 1 | Independently rebuild saved N9 catalogues and pooled grading. | Synthetic saved inputs, physical-position enumerator, exact coefficient census and frozen score rows. | RUNTIME_BLOCKED: 2/2 toy and 1/1 preselected main pilot match exactly; 15 main catalogues withheld by twice-projected runtime rule. Thirty-two independent cell witnesses replay, all 60 saved-score grades reproduce 40 wins, widths 56/4, chance 88/3, p=.00400202. | [Report](../N9_CATALOGUE_GRADING_REDTEAM_20261030.md); no Eye access or gate credit. |
+
+The independently enumerated pilot and two toy catalogues match the archived class and coefficient counts, and the saved score rows reproduce the pooled 40-of-60 grading. The required conservative runtime projection blocks the other 15 catalogues, so catalogue completeness across all 16 is not established independently.
+
+|Step / Tier|Test|Result and scope|
+|---|---|---|
+|723 / Tier1|Fresh fixed-prototype DP24 versus K0 combined repeat-map/C5 event and exposed frozen644 H placement.|COMPLETE_DESCRIPTIVE:4096 paired blocks,8 exact662 prototypes,1024 common-support own null blocks. DP24/K0/DP-null/K-null C5=249/133/14/55;Q=6/128/4/62;E=1/5/0/1.8192 originals physically verified,2048 nulls checked,64 slow audits,32 full seed objects,independent2000-resample/report/depth rebuild. One ineffective-mutant-fixture and one pilot-book-allocation repair retained; all controls and credited pilot pass before main. No weights/Eye fit/gate credit. [Report](../DP24_REPEAT_MAP_CARD_20261030.md).|
+
+The fresh DP24 and K0 cohorts were measured with the correct passage-position map and the frozen held-out card, preserving all eight prototypes and both legal key laws. The rare combined-event estimates and sparse corner strata remain conditional on these fixed books and prototypes; no unknown readable text appeared or family verdict was assigned.
+
+|2026-10-30 / Tier1 /728-DIGIT-S5|All independent S5^3 coordinate permutations preserving the base-five representations of 0..82; literal emit-site and fixed arbitrary naming analyzed separately.|EXACT: 1,728,000 products, 432 stabilizers, orbit sizes 9,6,9,6,27,18,3,2,3. The 662 receipt's 82 used-at-both-parities labels contradict a common-reset single-fixed-site emission, but not multiple reader banks or unlinked resets. Census 8,192 synthetic K0 blocks; no family weight or recovery credit. Prelaunch timing/pilot and one-worker procedural limitations are documented. [Report](../DIGIT_STABILIZER_REDTEAM_20261030.md).|
+
+Independent base-five digit permutations preserving the allowed 83 labels form 432 actions and nine separate banks; a single fixed output site cannot produce the 82 labels recorded at both parities under a common reset. A saved synthetic census was independently rebuilt, but the result does not rule out multiple readers or other digit mechanisms, and the run did not complete the prescribed prelaunch pilot and forecast.
+
+# Step 730 pending Tier 1 rows
+
+The Eye gap-4 count of 26 is not exceptional in these saved synthetic populations, and the largest count over gaps 2–12 is also common in most populations. The committed opening receipts do not locate the equal pairs needed to remove duplicated openings, so adjusted Eye ranks remain unavailable; conservative gap-4 bounds are 0–26 after removal and 7–26 after node-pair deduplication.
+
+| Tier | Item | Outcome | Receipt |
+|---|---|---|---|
+| 1 | Gap-four excess after selection | Post hoc raw placements: gap 4 upper ranks .0893–.6449; maximum .3634–.9863 across seven separate populations. No new signal or family odds. | [report](../GAP_SELECTION_OPENING_DEDUP_20261030.md) |
+| 1 | Shared-opening multiplicity | Synthetic opening reductions counted; Eye adjusted ranks unavailable from committed positional receipts. | [bounds](../../results/gap_selection_opening_dedup_20261030/EYE_OPENING_BOUNDS.json) |
+
+| 2026-10-30 / Tier 1 / 733 | Author-disjoint public-book R63/K0 replication | INCOMPLETE: frozen 12 author-disjoint books (6 EN, 6 FI) acquired and exceed 50,000 normalized characters; 84/84 inherited closure pins match. Adapter proof, independent pre-pilot controls, pilot and 1,024-pair main remain outstanding; no C5 result or recovery credit. [Report](../R63_AUTHOR_DISJOINT_REPLICATION_20261030.md). |
+
+Twelve public books were acquired from twelve authors outside the earlier author set, but the synthetic comparison was not run. The copied factory must pass the historical object comparison and the full pre-pilot instrument controls before any pilot or main results can be interpreted.
