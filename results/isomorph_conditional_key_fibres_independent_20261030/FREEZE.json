@@ -1,0 +1,42 @@
+{
+  "carriers": [
+    "same reset opening",
+    "shifted overlap",
+    "overlapping constraints",
+    "independent prefix/common tail"
+  ],
+  "cells": [
+    [
+      5,
+      2
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      6,
+      3
+    ]
+  ],
+  "counter_cap_seconds_per_variant": 120,
+  "length": 8,
+  "readers": [
+    "TC",
+    "LF4"
+  ],
+  "rebuild": "independent fresh process, normalized exact comparison",
+  "replacement": "redraw selected plaintext block once under the same legal key, retain the asserted equalities",
+  "seed_rule": "466000000 + 100*cell_index + 10*reader_index + carrier_index; Python Random, no retry",
+  "sources": {
+    "CONTROLS.json": "2d88f6ec656a3a4d1e3fac45394c80f2f25c4942682ec57051413a95dbd79f5f",
+    "DESIGN.md": "64410a43dbd47451311c591b78e3d3c2e2ff6935269d52bce6d0c73f286570ef",
+    "REHEARSAL.json": "8125ce33ff734fb4d22af01dc715d7d39faa884de446b13f14950f0fe8a6dc94",
+    "counter.cpp": "eacd22d963598520710ab410dbcbce8715c232ba5dfe5416b564960c90f67caa",
+    "experiment.py": "44823e99ad3bff94a5717fc51e6238b358e2f0f399c4aa3deaf131fa25ab579a",
+    "report.py": "0a0bc5fea6b1ae513715158ba28cadb782eebfb881820a31f02d50a5558e7bbf"
+  },
+  "storage_cap_MiB": 512,
+  "theory": "fixed-c CEI=CE on observed predicate, otherwise CEI=0; no generic LF4 gauge",
+  "utc": "2026-10-30T03:49:57.189948+00:00"
+}

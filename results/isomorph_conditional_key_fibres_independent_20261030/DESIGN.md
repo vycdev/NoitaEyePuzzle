@@ -1,0 +1,9 @@
+# Step 466 fixed-frame finite contract, written before producer
+
+For fixed named ciphertext c, legal keys are distinct (D,U_0,...,U_(A-1)), D a permutation, S(i)=i+1 mod N, R_a=2a, U_a=S T_a with T_a a single transposition. Require R disjoint S(R), and U_a(R_b)!=R_a for every a,b. Letter actions may coincide; tuples are uniformly counted, not recipes. TC emits D(R_a), then gathers D U_a. LF4 uses R_((sum(last three inputs)-a) mod A), temporarily moves the previous emitted face from a reader to the first nonreader when needed, emits and restores, then gathers D U_a. Each body resets all state.
+
+C0 consists of all legal keys which inverse-decode every symbol. CE additionally imposes all literal decoded passage equalities simultaneously. CEI additionally tests observed ciphertext kernels, injections and any supplied sigma: these predicates depend only on c, so CEI=CE if they pass and CEI=0 otherwise. CE=0 makes log2(C0/CE) infinite if C0>0; 0/0 is undefined, not zero bits. Positive CE with a passing observed predicate adds zero observed-isomorph bits after c is fixed.
+
+Independently enumerate every D and legal action tuple, inverse-decode by card-position scattering; and enumerate actions and all admissible input strings by tracking initial-face injections, using (N-r)! deck completions at leaves. Global face equality and inequality constraints hold across all bodies. Compare canonical decoded-plaintext class multiplicities and total counts, never quotient by N!.
+
+For each a the forbidden transpositions are exactly (R_b,S^-1(R_a)) for b=0,...,A-1, since S^-1(R_a) lies outside R. Thus m=binom(N,2)-A legal distinct actions per letter and K=N! m^A. Analytic K: N5/A2 7680; N6/A2 121680; N6/A3 1244160. N5/A3 R includes 4 and S(4)=0, so the independent-bank support is empty (indeed an odd five-cycle has independence number two). N4/A2 has m=4, K=384. No generic coordinate gauge is used.
