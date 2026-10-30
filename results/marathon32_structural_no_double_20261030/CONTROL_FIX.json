@@ -1,0 +1,12 @@
+{
+  "utc": "2026-10-30T08:37:35.046674+00:00",
+  "fix_number": 1,
+  "stage": "physical-control aggregation, before any pilot",
+  "symptom": "KeyError: tuple mask lookup in two aggregate expressions",
+  "cause": "An overly broad text replacement intended for the CSV field list also expanded two E1W1 dictionary lookups.",
+  "fix": "Restore those two scalar mask lookups and narrow the code-generation replacement to the complete CSV tail.",
+  "settings_changed": false,
+  "encoder_or_scientific_comparison_mismatches": 0,
+  "failed_code_and_log": "generated/failed_control/",
+  "rerun": "Full exhaustive encoders, independent isomorph census, full physical/null controls, then complete finalizer; a second uncorrected control failure stops."
+}

@@ -1,0 +1,1 @@
+No pilot groups were generated. The binding FAILED_CONTROL stop follows the serialized summary/table mismatch after the single permitted fix-and-rerun. No arm selection, power p-value, main floor/corner estimate or family-weight change is available.

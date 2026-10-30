@@ -1,8 +1,31 @@
-On October 30, 2026, we tested sixteen ways to delay a moving reader’s updates using made-up messages from nine public books.
-The completed checks passed, and three selected designs each ran sixty-four fresh groups alongside matched shuffles and two reference designs.
-Stronger update tapes reduced later repeats, but the best design passed all six structure requirements in only sixteen of sixty-four groups, compared with thirty-five for the standard reference.
-Its five whole-card successes versus one for the reference gave the predeclared PARTIAL result, with no statistically clear improvement and no readable unknown text.
-We also filed 14 reports from other research lanes, and the next task is to explain the missing triangle support from the saved groups before changing the reader or source.
+On October 30, 2026, we proved that a forty-one-site reader can use forty-one swap pairs per letter and forbid adjacent repeated symbols without checking its previous output.
+Twelve proposed mechanisms included six new concrete rules, and four passed their mathematical and small-message checks.
+Two independent encoders agreed on 85,932 test words, with no adjacent repeats or failures of the predicted relabelling after the queues settled.
+The run stopped before its larger experiment because its report failed a serialization check after the single allowed repair, so it produced no measured improvement, readable unknown text or change in family weights.
+We also filed incoming lane reports with their original limits, and the next task is to make the table order reproducible before repeating the frozen controls and power pilot.
+
+
+## Step599 Marathon32 — structural no-double strong actions
+
+|Date / Tier / ID|Hypothesis and test|Result and limits|
+|---|---|---|
+|2026-10-30 / Tier1 /599-theory|A strong bank-avoiding action can forbid doubles without a last-output guard and regain exact output covariance after its finite queue.|PROVED: maximum41disjoint pairs for41reachable sites;83-site universal bank impossible.166.878416formal rail action bits/letter; covariance exact afterd common letters. Two-class flatness formula retained. [Report](MARATHON32_STRUCTURAL_NO_DOUBLE_20261030.md).|
+|2026-10-30 / Tier1 /IM32-SND|Independent maximal matchings of X41 and Y42; U_a=S T_a. Queued sum reader; d selected from 0,2,3 by frozen surrogate distance. new; nearest 548 PIPE_SUM / 582 RAIL; IM12-W2;0inferred bits.|CONTROL_ONLY; independent mechanics pass, but FAILED_CONTROL before pilot/main; no negative family coverage. [Menu](../results/marathon32_structural_no_double_20261030/MENU.json).|
+|2026-10-30 / Tier1 /IM32-BRIDGE|Each a pairs random x in X with81; pair all remaining40 X and maximal remaining41 Y, U_a=S T_a; d=2. new; nearest IM15-DU; 548 PIPE_SUM;0inferred bits.|CONTROL_ONLY; independent mechanics pass, but FAILED_CONTROL before pilot/main; no negative family coverage. [Menu](../results/marathon32_structural_no_double_20261030/MENU.json).|
+|2026-10-30 / Tier1 /IM32-WEAVE|Draw one common maximal matching per rail. For each letter independently choose8 disjoint pairs of base edges per rail and cross-repair their four endpoints. Keep other edges; d=2. new; nearest IM15-EC / IM22-DP8 / IM22-NT8;0inferred bits.|CONTROL_ONLY; independent mechanics pass, but FAILED_CONTROL before pilot/main; no negative family coverage. [Menu](../results/marathon32_structural_no_double_20261030/MENU.json).|
+|2026-10-30 / Tier1 /IM32-LIFT|Choose one matching of41 addresses; lift every edge to both rails, and pair the unmatched Y address with82. d=2. extension; nearest IM15-DU; 548 PIPE_SUM;0inferred bits.|CONTROL_ONLY; independent mechanics pass, but FAILED_CONTROL before pilot/main; no negative family coverage. [Menu](../results/marathon32_structural_no_double_20261030/MENU.json).|
+|2026-10-30 / Tier1 /IM32-SAFE_PERM|Uniform U_a with U_a(X) subset Y, using random injection X->Y and independent bijection Y to remaining sites. Read fixed2a; d=0. new; nearest IM16-VP; 490 T3;0inferred bits.|CATALOGUE_ONLY;0packets,0empirical coverage. [Menu](../results/marathon32_structural_no_double_20261030/MENU.json).|
+|2026-10-30 / Tier1 /IM32-RESERVOIR82|Keep82 fixed; X=even0..80,Y=odd1..81; choose arbitrary bijections X->Y and Y->X for each U_a; read X and d=2 queued sum. new; nearest IM15-DU; IM16-PR;0inferred bits.|CATALOGUE_ONLY;0packets,0empirical coverage. [Menu](../results/marathon32_structural_no_double_20261030/MENU.json).|
+|2026-10-30 / Tier1 /IM32-THREE_SHED|Use three disjoint27-site banks plus2 inert sites; S advances bank cyclically, T_a independent bankwise permutations, read0..26. FI30 has no injective bank: reject before groups. d=2. new; nearest IM15-PC; IM15-DU;0inferred bits.|CATALOGUE_ONLY;0packets,0empirical coverage. [Menu](../results/marathon32_structural_no_double_20261030/MENU.json).|
+|2026-10-30 / Tier1 /IM32-REFLECT|On X41 reflect address i to a-i; on Y42 reflect i to a-i; U_a=S T_a, fixed reader2a,d=0. extension; nearest IM26-RF; IM12-W2;0inferred bits.|CATALOGUE_ONLY;0packets,0empirical coverage. [Menu](../results/marathon32_structural_no_double_20261030/MENU.json).|
+|2026-10-30 / Tier1 /IM32-LONG_CYCLE|U_a=S T_a, T_a rotates X41 by a+1 and Y42 by a+1; d=2. extension; nearest 490 T3; IM26-AP;0inferred bits.|CATALOGUE_ONLY;0packets,0empirical coverage. [Menu](../results/marathon32_structural_no_double_20261030/MENU.json).|
+|2026-10-30 / Tier1 /IM32-SIGNED_READER|SND full matching; read2*((a+sum((-1)^j(q_j+1))) mod41); d=3. extension; nearest IM31-PIPE_ALT;0inferred bits.|CATALOGUE_ONLY;0packets,0empirical coverage. [Menu](../results/marathon32_structural_no_double_20261030/MENU.json).|
+|2026-10-30 / Tier1 /IM32-RANK_RELEASE|SND tapes selected by lower median of last4 decoded letters; read fixed2a; blank commit S; d=4 context. extension; nearest IM31-SORT_WINDOW;0inferred bits.|CATALOGUE_ONLY;0packets,0empirical coverage. [Menu](../results/marathon32_structural_no_double_20261030/MENU.json).|
+|2026-10-30 / Tier1 /IM32-CROSS_STITCH|Two independent maximal rail matchings P_a,Q_a; T_a=P_a Q_a P_a^-1, U_a=S T_a; d=2. extension; nearest IM31-DARK_EXPOSURE; IM15-EC;0inferred bits.|CATALOGUE_ONLY;0packets,0empirical coverage. [Menu](../results/marathon32_structural_no_double_20261030/MENU.json).|
+|2026-10-30 / Tier1 /599-controls|Independent exhaustive encoders, covariance, real protected-block null and serialized whole-card finalizer.|85,932words/688,296characters;15,288paths/45,864settled ticks;0doubles or covariance failures.7originals+7nulls,7,189characters pass. First aggregation lookup fixed once; next sorted-JSON table-order mismatch triggers FAILED_CONTROL before pilot. No further repair.|
+|2026-10-30 / Tier1 /599-verdict|Keep K0 floors and queued early suppression with strong guard-free actions; frozen five-floor corner and exact paired tests.|FAILED_CONTROL;0pilot/0main groups; no best-arm rates, guard-effect estimate, readable unknown text, weight change, cipher SIGNAL or recovery credit. All14physical carriers byte-replay and65pins pass. The binding report-control stop, not time/data, prevents later stages.|
+
+NEXT: Make the serialized full-card table renderer deterministic in row order, then rerun complete frozen Marathon32 controls and power pilot in a new authorized step.
 
 ## Step582 queued reader × tape strength grid
 
@@ -15815,3 +15838,122 @@ Independent physical decks and a relative-state DP reproduce the archived counte
 | 591 | Tier 1 | Original-arrow four-map coset spectrum replication | FULL_SPECTRUM_AGREES: 83/83 arrows, 13/13 spectra, 91/91 historical witnesses; 0 finite false rejections. General and single-83 local tests UNRESOLVED. | Local compatibility is necessary only; no new global conclusion, exclusion, readable text or recovery credit. [Report](FOUR_MAP_COSET_SPECTRUM_FULL_REPLAY_20261030.md) |
 
 The original four maps confirm all thirteen previously reported component spectra, including the two singleton arrows missing from the earlier independent replay. Every component admits an 83-cycle length, which leaves both local tests unresolved and does not establish a global key.
+
+## Step599 delivery administrative handoffs
+
+These handoffs were filed after the599 research stop. They did not change its frozen theory, arms, controls or verdict.
+
+### Administrative import step581_IDEAS_ROWS
+
+Kin sharing increased the designated-pair share in both families, but none of the five arms matched the full corner in 32 fresh main groups per family. K0 is NONE and LF4-TC6 is PARTIAL because four KIN groups match without floors; every background band contains the Eye and no unknown readable text appeared.
+
+|Step|Tier|Idea|Outcome|Evidence|
+|---|---|---|---|---|
+|581|1|Two post-opening kin pairs plus fixed or random placed passages under K0|NONE; complete corner NAT/INDEP/KIN/KINP-E/KINP-S = 0/0/0/0/0 of32; KIN without floors1/32; pilot p=.00390625; designated share binds overall|notes/KIN_PAIR_SOURCE_LAW_20261030.md; results/kin_pair_source_law_20261030/TABLES.json|
+|581|1|Same paired source intervention under LF4-TC6|PARTIAL; complete corner0/0/0/0/0 of32; KIN without floors4/32; pilot p=.00390625; triangle floor binds overall; BACKGROUND_SPLIT false|results/kin_pair_source_law_20261030/PILOT.json; TABLES.json; REPLAY.json|
+|581|1|Independent pair/background decomposition and validation|66=18+11+37 over1152; Eye background37/1088 inside saved K0/LF4/NAT/INDEP and all10 main-arm bands; eight seed packets and compact-table rebuild exact; no cipher signal/recovery credit|results/kin_pair_source_law_20261030/DECOMPOSITION.json; REPLAY.json|
+
+NEXT: Test a frozen same-book word-substitution kin law for E1/W1’s 18/32 return rate and low early occupancy on fresh supplied-key K0 and LF4-TC6 pairs.
+
+### Administrative import step587_IDEAS_ROWS
+
+| Tier | Task | Result | Evidence |
+|---|---|---|---|
+| 1 | Independent lazy inverse-card check, step 587 | Tiny AGREES: 12/12 complete, 28 positive occurrences, two empty nulls, exact masses/posteriors/centres and clean rebuild agree; N11 0/2 classes, UNKNOWN, with seed and pre-run normalization caveats. No readable text or gate credit. | notes/LAZY_INVERSE_CARD_INDEPENDENT_CHECK_20261030.md |
+
+The independently coded forward and inverse synthetic checks agreed on the complete tiny catalogues and their exact posterior calculations. Both N11 searches remained incomplete; the first had a shortened corrected-seed budget, and a normalization error was discovered only after those searches.
+
+### Administrative import step593_IDEAS_ROWS
+
+| Tier | Task | Result | Evidence |
+|---|---|---|---|
+| 1 | Independent locked disjoint-window filter, DICE24 vs K0 | FILTER_REPLICATES conditional on fixed synthetic prior: 16-pair pilot p=0.0017395, 64-pair main p=7.4216e-10; both language effects positive. | [Step 593 report](DISJOINT_FILTER_INDEPENDENT_REPLICATION_20261030.md) |
+
+The filter retained 21/2,292 DICE cross-block edges but only 2,973/12,691 DICE and 3,191/22,658 K0 strictly guaranteed edges, so separation accompanies major genuine-edge loss. Nine pairs spanning all nine books rebuilt exactly after the owner explicitly authorized continuation following the recorded repeated helper failure; no Eye or recovery conclusion follows.
+
+## Step599 delivery administrative handoffs
+
+These handoffs were filed after the599 research stop. They did not change its frozen theory, arms, controls or verdict.
+
+### Administrative import step579_IDEAS_ROWS
+
+| Tier | Item | Result | Evidence |
+|---|---|---|---|
+| 1 | Independent repeat-erased total coverage calibration | ESTIMATOR_INVALID: fresh q 0/0; pilot joint validity 8/7/8/7/3 of 8 at 0/5/10/20/40%, power passed, main not run. | notes/REPEAT_ERASED_CALIBRATION_INDEPENDENT_20261030.md |
+
+A fresh zero-dose calibration gave a smaller post-opening correction than the prior run, and the pilot's corrected bound exceeded total repeat coverage in several planted cases. Independent physical replay, complete table rebuild and detector comparison passed; this finite synthetic result does not measure natural-source sensitivity or give recovery credit.
+
+### Administrative import step583_IDEAS_ROWS
+
+| 1 | Repeat-conditioned fixed-window ciphertext isomorph coverage on matched factory and independent-prose references | PROTOCOL_INCOMPLETE: full nine-body sensitivity controls passed only after the single permitted Eye reading. Two synthetic cohorts place the prior Eye conditioned L24 coverage 254/867 inside both factory bands, versus unrestricted 604/867 above both; proxy correlations meet the numerical rule under the pinned source laws. | [Report](REPEAT_CONDITIONED_ISOMORPH_COVERAGE_20261030.md) |
+
+Requiring at least three repeats removes the observed length-24 coverage mismatch against both factory samples, although the Eye remains above both independent-prose samples. The requested forward order cannot be restored after the one permitted Eye reading; no readable text appeared.
+
+### Administrative import step588_IDEAS_ROWS
+
+# Step588 lane4 handoff — queue620
+
+| Tier | Idea | Result | Scope / receipt |
+|---|---|---|---|
+| 1 / step588 | Feasibility-aware finite-cap completion-success lower bound | INFORMATIVE_BOUND: exact legal-distinct-word DP; indexed-path lower/complement ratios and coupling bound; valid cap/body/placement aggregation, zero-completion states and FAIL preserved.40 N3–N7 carriers,10,692 full P,360 exact cells:360 alpha improvements,253 informative upper bounds;180/180 word32 informative. Finite alpha .003350826964–.995790132308; upper0–1. | [Report](FINITE_CAP_COMPLETION_SUCCESS_BOUND_20261030.md), [proof](../results/finite_cap_completion_success_bound_20261030/PROOF.md), [census](../results/finite_cap_completion_success_bound_20261030/CENSUS.json). No mixing, uniform-packet or literal-PRNG inference. |
+| 1 / step588 | Synthetic N83 nine-short-body certificate | Four fully predeclared length9 panels;13 feasible injections/two zero-completion placements;32/48 informative cells. Balanced sparse h2048/C8 alpha .007781884775, upper .0006425616333; dense near-saturation alpha1. Overall N83 alpha7.54275e−18–1, upper1.39698e−9–1. | Short-body certification only; sparse near-saturation remains vacuous because success mass is tiny. General long-body count/injection scaling remains untested; no production geometry or saved packet. |
+| 1 / step588 | Independent exact instruments and empty reconstruction | Nine hand bodies×three caps, dependency controls and overclaimed lower rejection; three pilot carriers27/27 informative;40-carrier separate literal permutation/path rebuild and117 N83 body checks agree exactly, canonical JSON/prose equal. One integer-export bug preserved, fixed once and rerun before main. | [Rebuild](../results/finite_cap_completion_success_bound_20261030/REBUILD.json), [reproduce](../results/finite_cap_completion_success_bound_20261030/REPRODUCE.md). Initial named534 auxiliary reads preceded persistent allowlist receipt; completed506 closure allowlisted before opening; no forbidden input. |
+
+The finite-cap successful-packet bound is now informative on all180 declared32-bit finite cells and32 of48 separate synthetic N83 cells, with zero-completion placements counted correctly. Exact independent reconstruction passed; no readable text, Eye access, recovery/gate credit, family-weight change or historical p-value claim followed.
+
+NEXT: Develop symmetry-compressed legal-completion counts and certified placement-mass bounds for longer fully synthetic N83 bodies under the unchanged iid sampler and FAIL semantics.
+
+### Administrative import step589_IDEAS_ROWS
+
+# Step 589 — lane 5 pending Tier 1 rows
+
+Common inputs after the initial fork permit immediate-or-never state rejoin, while equal outputs can first return at every tested lag 1–6 without any state merge. An independently rebuilt census of 570 legal six-state tuples attains genuine first state coalescence at every update 2–6 when later input pairs may differ, including strict no-earlier-output-match witnesses with five labels and two inputs; no readable text appeared.
+
+| Tier | Hypothesis / expected observation | Test | Result |
+|---|---|---|---|
+| 1 | Common suffixes might permit delayed state rejoin in a faithful global nonabelian register. | Prove right-update bijectivity; independently reconstruct all faithful S3 output actions on <=5 labels and <=3 named inputs; distinguish state, output and universal-future equality. | NOTHING for delayed state rejoin under common inputs: K=1 or never by theorem. Across 570 legal tuples, 288 immediate ordered forks and 2,580 noncoalescing ordered forks; output-only first returns exist at each lag 1–6. |
+| 1 | Further unequal input pairs can produce genuine delayed state coalescence, possibly without an earlier equal output. | Frozen exact depth-6 census with relative-group DP, independent literal product-state rebuild, all-tuple depth-4 literal checks, physical witness replay and flag/timing mutations. | CERTIFIED synthetic result: 34,590 visited / 570 legal tuples; 432 legal / 144 immediate-collision tuples in the 553 reference cell. K=2..6 first-coalescence prefixes: 3,276 / 27,876 / 171,900 / 1,338,324 / 9,638,748; strict subsets 2,256 / 15,024 / 78,960 / 509,712 / 3,109,968. Six states attain the qualified global lower bound; two inputs suffice for delayed rejoin, five labels for the strict six-state minimum. No Eye fit, readable text, cipher SIGNAL or gate credit. |
+
+Report: [DELAYED_REGISTER_REJOIN_CENSUS_20261030.md](DELAYED_REGISTER_REJOIN_CENSUS_20261030.md). Compact receipts and independent code: [results](../results/delayed_register_rejoin_census_20261030/REPRODUCE.md). No shared ledger/map edits; lane 1 owns integration.
+
+NEXT: Determine whether strict first-coalescence delays are unbounded in the certified two-input S3 machines using exact paired-graph cycles.
+
+### Administrative import step592_IDEAS_ROWS
+
+| Tier | Task | Result | Receipt |
+|---|---|---|---|
+| 1 | 592 inheritance dose, K0 and LF4-TC6 | Synthetic 32 paired blocks: endpoint S2 +17.09 and +10.91, joint floors 0→11/32 and 0→4/32; pre-pilot physical control and input hash chronology incomplete, so qualified. | [Report](INHERITANCE_DOSE_CURVE_20261030.md) |
+
+Increasing the fraction of factory-source tail positions changed synthetic S2 and floor counts for both models, alongside other changes to shared text, edits, and motifs. Physical replay and regeneration passed, but the late control and input-hash recording prevent treating this as a clean prospective result.
+
+### Administrative import step594_IDEAS_ROWS
+
+# Step 594 pending IDEAS row
+
+| Tier | Task | Result | Evidence |
+|---|---|---|---|
+| 1 | Independent whole-group lag-deviance calibration | BINOMIAL_OVERREJECTS for K0 and LF4-TC6: tick 109/128 and 85/128 versus group 1/128 and 2/128 at .01 | notes/LAG_DEVIANCE_PREDICTIVE_CALIBRATION_20261030.md |
+
+The independent-tick reference rejected most fresh synthetic groups, while language-specific whole-group ranks rejected only one or two. This exposes a calibration failure under the tested source and key law, not a family-origin or cipher-exclusion result.
+
+### Administrative import step596_IDEAS_ROWS
+
+| 2026-10-30 / 1 / step596 | Queued-reader flush/guard triangle attribution | Independent original-coordinate trace and triangle diagnostic on saved step582 synthetic carriers, with controls before four-group pilot and full recount | INCOMPLETE: short physical and arithmetic controls pass; physical full-packet sensitivity, pilot, baseline comparison and full attribution not run; no explanatory verdict or gate credit | [checkpoint](QT_TRIANGLE_FLUSH_GUARD_ATTRIBUTION_20261030.md) |
+
+A small synthetic trace rehearsal distinguishes whole-bank breaks from breaks of the selected output and shows covariance can resume after a later matching output. The required full-packet physical controls and the pilot remain unfinished, so no conclusion about the saved triangle losses is supported.
+
+### Administrative import step597_IDEAS_ROWS
+
+# Step 597 handoff
+
+The independently rebuilt queued readers reproduce the archived groups and show the same early suppression and stronger-tape late reduction in 64 fresh matched groups. Triangle support is the binding current floor in every cell and language; this synthetic result neither validates a null law nor recovers readable Eye text.
+
+| Tier | Task | Result | Evidence |
+|---|---|---|---|
+| 1 | Locked queued-reader five-cell independent replication | ARCHIVED_REPLAY_AGREES; DIRECTION_CONFIRMED; no weight change | [Report](QT_LOCKED_CELLS_INDEPENDENT_REPLICATION_20261030.md); 16 archived groups, 64 fresh matched blocks, 8-block independent recount |
+
+### Administrative import step598_IDEAS_ROWS
+
+| 598 | Tier 1 | LF4-TC6 versus K0 paired corner precision | FAILED_CONTROL (late historical authentication and missing pre-main table-render rehearsal); exploratory ADVANTAGE_UNRESOLVED: five-floor corners 20/256 vs 14/256, paired p=.1808; five-floor joints 59/256 vs 128/256. | [Report](LF4_K0_CORNER_RATE_PRECISION_20261030.md); [receipts](../results/lf4_k0_corner_rate_precision_20261030/MAIN_TABLES.json). |
+
+The main results are exploratory because two required pre-main checks were not completed in order; LF4 had a modest corner-rate lead, but the paired interval includes zero and the test did not establish an advantage. LF4 also had a significant joint-floor deficit under the repeated-book synthetic prior; no readable text appeared.

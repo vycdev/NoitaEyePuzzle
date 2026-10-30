@@ -1,0 +1,29 @@
+{
+  "action": "No further repair, pilot, arm selection or main permitted in this run",
+  "arithmetic_values_changed": false,
+  "assertion": "Stored pre-serialization table equals real table regenerated from sorted-key serialized aggregate",
+  "case": "SND_0_DOUBLES_KILL",
+  "cause": "aggregate dict insertion order before serialization differs from alphabetical JSON key order after serialization; table renderer iterates dict order",
+  "complete_verdict_rehearsal": false,
+  "difference": [
+    "--- before_sorted_JSON",
+    "+++ after_sorted_JSON",
+    "@@ -1,5 +1,5 @@",
+    " |Cell|Five floor hits P/X/C/NC/T|Joints|Corners|S2|E8|Occ1\u20134 /5\u20138 /9\u201316|Shape|",
+    " |---|---|---:|---:|---:|---:|---|---:|",
+    "+|K0|64/64/64/64/40|40/64|0/64|72.000000|0.333333|0.083333 / 0.083333 / 0.083333|0.141614|",
+    " |SND_0|64/64/64/64/40|40/64|0/64|72.000000|0.333333|0.083333 / 0.083333 / 0.083333|0.141614|",
+    "-|K0|64/64/64/64/40|40/64|0/64|72.000000|0.333333|0.083333 / 0.083333 / 0.083333|0.141614|",
+    " |SND_0_NULL|64/64/64/64/40|40/64|0/64|72.000000|0.333333|0.083333 / 0.083333 / 0.083333|0.141614|"
+  ],
+  "failed_fixture_pin": {
+    "bytes": 9135,
+    "path": "results/marathon32_structural_no_double_20261030/generated/finalizer/SND_0_DOUBLES_KILL.summary.json",
+    "sha256": "c197816f89022dbd8da464d3e8c5f1b81fe76dbab862e703f76d930d7d89aa3f"
+  },
+  "first_fix": "CONTROL_FIX.json",
+  "fix_budget_exhausted": true,
+  "frozen_binding_rule": "One documented fix-and-rerun permitted; uncorrected second mismatch -> FAILED_CONTROL and stop; nonzero covariance is recorded finding, no retuned arm.",
+  "stage": "Serialized full-row -> aggregate -> verdict -> summary JSON -> real table",
+  "status": "FAILED_CONTROL"
+}

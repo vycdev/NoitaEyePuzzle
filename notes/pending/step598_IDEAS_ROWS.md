@@ -1,3 +1,0 @@
-| 598 | Tier 1 | LF4-TC6 versus K0 paired corner precision | FAILED_CONTROL (late historical authentication and missing pre-main table-render rehearsal); exploratory ADVANTAGE_UNRESOLVED: five-floor corners 20/256 vs 14/256, paired p=.1808; five-floor joints 59/256 vs 128/256. | [Report](../LF4_K0_CORNER_RATE_PRECISION_20261030.md); [receipts](../../results/lf4_k0_corner_rate_precision_20261030/MAIN_TABLES.json). |
-
-The main results are exploratory because two required pre-main checks were not completed in order; LF4 had a modest corner-rate lead, but the paired interval includes zero and the test did not establish an advantage. LF4 also had a significant joint-floor deficit under the repeated-book synthetic prior; no readable text appeared.
