@@ -1,0 +1,13 @@
+{
+  "axes": "Mean common overlap length and mean distinct labels across undirected triangles; null when none. Spearman across groups with non-null axes. Also record passage-pair overlaps on same body.",
+  "classification_order": [
+    "F1: fewer than three passages (minimum needed for any triangle)",
+    "F3: otherwise any global conflict",
+    "F2: otherwise at least one aligned triangle and maximum distinct labels on its common overlap <25",
+    "F4: otherwise (including no aligned triangle)"
+  ],
+  "counterfactual": "Other five stored floor flags fixed; test raw triangle support >=20,25,30 and conflict allowances 0 or 1; report all six combinations. Unknown other flags do not pass.",
+  "frozen_utc": "2026-10-30T07:19:23Z",
+  "triangle": "Directed closed three-edge paths with distinct vertices, zero net offset and nonempty common aligned interval; six orientations per undirected triangle. Count conflicting distinct labels in all directed traversals, matching stored counter. Raw support is maximum distinct labels of a wholly agreeing triangle; floor requires support >=25 and zero global conflicts. Effective support is zero with any conflict.",
+  "verdict": "Same class >=60% of failures in each family, otherwise DIFFERENT_MECHANISM; any control mismatch FAILED_CONTROL."
+}
