@@ -1,0 +1,72 @@
+{
+  "start_utc": "2026-10-30T02:00:04Z",
+  "limit_awake_seconds": 10800,
+  "checkpoints": [
+    {
+      "stage": "start",
+      "utc": "2026-10-30T02:00:04+00:00",
+      "time_basis": "declared start"
+    },
+    {
+      "stage": "export",
+      "utc": "2026-10-30T02:01:13.476680+00:00",
+      "time_basis": "retrospective file modification time, not a contemporaneous stage clock"
+    },
+    {
+      "stage": "initial_controls",
+      "utc": "2026-10-30T02:01:41.058689+00:00",
+      "time_basis": "retrospective file modification time, not a contemporaneous stage clock"
+    },
+    {
+      "stage": "pilot_pool",
+      "utc": "2026-10-30T02:01:52.358830+00:00",
+      "time_basis": "retrospective file modification time, not a contemporaneous stage clock"
+    },
+    {
+      "stage": "pool_seal",
+      "utc": "2026-10-30T02:02:19.207446+00:00",
+      "time_basis": "retrospective file modification time, not a contemporaneous stage clock"
+    },
+    {
+      "stage": "plant_metadata",
+      "utc": "2026-10-30T02:02:28.234771+00:00",
+      "time_basis": "retrospective file modification time, not a contemporaneous stage clock"
+    },
+    {
+      "stage": "ordered_enumeration",
+      "utc": "2026-10-30T02:02:40.638758+00:00",
+      "time_basis": "retrospective file modification time, not a contemporaneous stage clock"
+    },
+    {
+      "stage": "measurements",
+      "utc": "2026-10-30T02:03:07.260612+00:00",
+      "time_basis": "retrospective file modification time, not a contemporaneous stage clock"
+    },
+    {
+      "stage": "historical_comparison",
+      "utc": "2026-10-30T02:03:36.544184+00:00",
+      "time_basis": "retrospective file modification time, not a contemporaneous stage clock"
+    },
+    {
+      "stage": "64_fixture_repair",
+      "utc": "2026-10-30T02:03:57.183843+00:00",
+      "time_basis": "retrospective file modification time, not a contemporaneous stage clock"
+    },
+    {
+      "stage": "alignment_check",
+      "utc": "2026-10-30T02:04:40.636647+00:00",
+      "time_basis": "retrospective file modification time, not a contemporaneous stage clock"
+    },
+    {
+      "stage": "empty_rebuild",
+      "utc": "2026-10-30T02:05:44.708143+00:00",
+      "time_basis": "retrospective file modification time, not a contemporaneous stage clock"
+    },
+    {
+      "stage": "boundaries",
+      "utc": "2026-10-30T02:06:02.893251+00:00",
+      "time_basis": "retrospective file modification time, not a contemporaneous stage clock"
+    }
+  ],
+  "limitations": "Only selected stages received contemporaneous clock checks; file times reconstruct the remainder. Mac was stated never to sleep; monotonic elapsed was not recorded across the full run."
+}
