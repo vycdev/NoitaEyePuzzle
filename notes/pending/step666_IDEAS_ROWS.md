@@ -1,0 +1,3 @@
+|2026-10-30 / Tier 1 / 666-fixed-mask-near-misses|Direct fixed E1/W1 five-segment census on authenticated saved 644 synthetic cohort.|STOP_RUNTIME before census: pilot 28 packets took 84.487 s and its incorrectly scaled twice-full forecast was 98,873 s; the explicit runtime gate forbids proceeding. Pilot only: per-arm closest distances 14/14/17/15/16/15/17, exact 0/4 each; full-cohort distances unknown. [Report](../R63_MASK_NEAR_MISSES_20261030.md).|
+
+The four-block pilot reproduced all 28 packets and checked the physical and null constraints, but its forecast wrongly scaled fixed setup and validation work to every carrier. The full census was not run, and the required segment-shift, mutant, independent-consumer, and full validation instruments remain incomplete.
