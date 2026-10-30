@@ -1,0 +1,3 @@
+'use strict';
+const fs=require('fs'),crypto=require('crypto'),S=require('./source718.cjs');
+let path='/Users/vycdev/code/NoitaEyePuzzle-lane2/results/content_clocked_batch_20261030/generated/main/source_rows.jsonl';let rows=fs.readFileSync(path,'utf8').trim().split('\n').slice(0,32).map(JSON.parse),seen=[];for(const r of rows){let p=S.editedSource({id:'TB3',trial:r.trial,source_trial:r.trial}),hash=crypto.createHash('sha256').update(JSON.stringify(p.pt)).digest('hex');if(hash!==r.source_hash)throw Error('source mismatch '+r.trial);seen.push({trial:r.trial,hash,book:p.book.id});}console.log(JSON.stringify({status:'PASS',n:seen.length,replays:seen}));

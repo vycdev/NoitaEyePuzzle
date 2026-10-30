@@ -1,0 +1,5 @@
+# Control repair and release conditions
+
+An injected A=false mutation initially left closed=true and was rejected by the real consumer before the intended summary comparison. This was a fault-fixture bug, preserved in generated/control_before_fix.cjs; the fix also changes the dependent closure flag. The entire control script was rerun successfully. The initial source-extraction seed mismatch was caused by omitting 701's EDIT_NAMESPACE; replay with the authenticated namespace reproduces 32 source hashes.
+
+The frozen G/A/closure definitions, source allocation and summaries are in FREEZE.md and instrument718.cjs. The controls include 6,561 four-letter fork pairs, 52,488 trace comparisons, shared closing triggers, overlaps and broken shared intervals, two independent summary consumers, a 256-group balanced allocation rehearsal and the fault cases recorded in CONTROL_PARTIAL.json. The synthetic boundary search is not a source witness. The complete instrument remains subject to pilot timing, reproducibility and the independent source-trace validation specified in the task.

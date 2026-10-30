@@ -1,0 +1,3 @@
+| 2026-10-30 / Tier 1 / two-fork source 718 | Can unchanged 632 TB3/A+BE3 supply the opening two-fork geometry and 701 batch-compatible address mask? | COMPLETE SOURCE CENSUS; a legal source draw witnesses G, 26/65,536 primary G groups (13/32,768 each language), A=0/26 for all four arms; any-pair/window G=151/65,536 groups, A=0/151. Zero A-group one-sided 95% upper bound 0.004571%. | Synthetic pinned source only; bounded support of A remains unresolved, no Eye fit, readable unknown text, source change, exclusion or recovery-gate credit. |
+
+The frozen source can produce the two-fork plaintext form, but none of the sampled examples had the required address pattern. This is a measured bottleneck under these books and draws, not a proof that the pattern is impossible.

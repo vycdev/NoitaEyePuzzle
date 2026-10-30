@@ -1,0 +1,10 @@
+'use strict';
+const common=[...Array(24).keys(),28,29,30,31,...Array.from({length:13},(_,i)=>36+i)],fork=[24,25,26,27,32,33,34,35];
+function literal(a,b){let out=[];for(let s=0;s+49<=Math.min(a.length,b.length);s++)if(a[s+24]!==b[s+24]&&a[s+32]!==b[s+32]&&common.every(t=>a[s+t]===b[s+t]))out.push(s);return out;}
+function events(a,b){let runs=[],n=Math.min(a.length,b.length),start=0;while(start<n){let eq=a[start]===b[start],end=start+1;while(end<n&&(a[end]===b[end])===eq)end++;if(eq)runs.push([start,end]);start=end;}let out=[];for(let [s,e] of runs)for(let x=s;x+24<=e&&x+49<=n;x++)if(a[x+24]!==b[x+24]&&a[x+32]!==b[x+32]&&runs.some(([u,v])=>u<=x+28&&v>=x+32)&&runs.some(([u,v])=>u<=x+36&&v>=x+49))out.push(x);return out;}
+function trace(a,A,d,m){let q=0,h=0,z=0,addr=[],st=[[0,0,0]];for(const x of a){addr.push((q+h+x)%83);z=(z+x)%m;const c=d==='UP'?x>=h:x<=h;q=(q+A+(c?z:0))%83;if(c)z=0;h=x;st.push([q,h,z]);}return {addr,st};}
+function trace2(a,A,d,m){let p=[0],start=0,acc=0,addr=[],st=[];for(const x of a)p.push(p[p.length-1]+x);for(let t=0;t<a.length;t++){let h=t?a[t-1]:0,q=(A*t+acc)%83,z=(p[t]-p[start])%m;st.push([q,h,z]);addr.push((q+h+a[t])%83);if(d==='UP'?a[t]>=h:a[t]<=h){acc+=(p[t+1]-p[start])%m;start=t+1;}}st.push([(A*a.length+acc)%83,a.length?a[a.length-1]:0,(p[a.length]-p[start])%m]);return {addr,st};}
+const eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+function flags(a,b,A,s){let res={};for(let d of ['UP','DOWN'])for(let m of [2,24]){let x=trace(a,A,d,m),y=trace(b,A,d,m),u=trace2(a,A,d,m),v=trace2(b,A,d,m);if(!eq(x,u)||!eq(y,v))throw Error('trace mismatch');let mask=common.every(t=>x.addr[s+t]===y.addr[s+t])&&fork.every(t=>x.addr[s+t]!==y.addr[s+t]);let c32=eq(x.st[s+32],y.st[s+32]),c49=eq(x.st[s+49],y.st[s+49]);res[d+m]={A:mask,c32,c49,closed:mask&&c32&&c49};}return res;}
+function scan(pt,A){let result=[];for(let i=0;i<pt.length;i++)for(let j=i+1;j<pt.length;j++){let a=literal(pt[i],pt[j]),b=events(pt[i],pt[j]);if(!eq(a,b))throw Error('scanner mismatch');for(const s of a)result.push({i,j,s,flags:flags(pt[i],pt[j],A,s)});}return result;}
+module.exports={literal,events,trace,trace2,flags,scan};
