@@ -1,6 +1,16 @@
 {
   "files": [
     {
+      "path": "generated/adapter_controls.json",
+      "bytes": 253,
+      "sha256": "795fba810a16e10cb338e52dd7102d4e24d04f2671f0b4793a0dd1243f975519"
+    },
+    {
+      "path": "generated/batch_controls.json",
+      "bytes": 297,
+      "sha256": "d25016024571597436f9f2495fa5173081b32d5015cab58a00177baec41b89be"
+    },
+    {
       "path": "generated/coefficient_control.json",
       "bytes": 151,
       "sha256": "9ee9962697fb3833469c384aaf0fccb6755a09497ba5c52fda074588917dac06"
@@ -14,6 +24,11 @@
       "path": "generated/pipeline_control.json",
       "bytes": 370,
       "sha256": "d97251da9ec25bf64c9b937f371dfac36276e85f6b3479895643d7f4e751d240"
+    },
+    {
+      "path": "generated/profile_controls.json",
+      "bytes": 192,
+      "sha256": "3f21fa9cfb9ad1b028e7c1f56ea65f97d0c7a82c6ada5058f242d536bec61b49"
     },
     {
       "path": "generated/semantic_control.json",
@@ -43,7 +58,10 @@
     "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 /Users/vycdev/eyeloop/venv/bin/python -B results/n7_short_ambiguity_independent_census_20261030/synthetic_end_to_end.py > results/n7_short_ambiguity_independent_census_20261030/generated/synthetic_end_to_end.json",
     "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 /Users/vycdev/eyeloop/venv/bin/python -B results/n7_short_ambiguity_independent_census_20261030/pipeline_control.py > results/n7_short_ambiguity_independent_census_20261030/generated/pipeline_control.json",
     "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 /Users/vycdev/eyeloop/venv/bin/python -B results/n7_short_ambiguity_independent_census_20261030/coefficient_control.py > results/n7_short_ambiguity_independent_census_20261030/generated/coefficient_control.json",
-    "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 /Users/vycdev/eyeloop/venv/bin/python -B results/n7_short_ambiguity_independent_census_20261030/semantic_control.py > results/n7_short_ambiguity_independent_census_20261030/generated/semantic_control.json"
+    "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 /Users/vycdev/eyeloop/venv/bin/python -B results/n7_short_ambiguity_independent_census_20261030/semantic_control.py > results/n7_short_ambiguity_independent_census_20261030/generated/semantic_control.json",
+    "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 /Users/vycdev/eyeloop/venv/bin/python -B results/n7_short_ambiguity_independent_census_20261030/batch_controls.py > results/n7_short_ambiguity_independent_census_20261030/generated/batch_controls.json",
+    "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 /Users/vycdev/eyeloop/venv/bin/python -B results/n7_short_ambiguity_independent_census_20261030/adapter_controls.py > results/n7_short_ambiguity_independent_census_20261030/generated/adapter_controls.json",
+    "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 /Users/vycdev/eyeloop/venv/bin/python -B results/n7_short_ambiguity_independent_census_20261030/profile_controls.py > results/n7_short_ambiguity_independent_census_20261030/generated/profile_controls.json"
   ],
-  "note": "Elapsed seconds vary; hashes document the recorded executions. These commands run synthetic diagnostics only, not the stopped saved census."
+  "note": "Elapsed seconds vary; hashes document the recorded executions. Commands run synthetic diagnostics only, not the stopped saved census."
 }

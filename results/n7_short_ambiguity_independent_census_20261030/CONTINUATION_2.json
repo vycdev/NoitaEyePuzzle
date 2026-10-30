@@ -1,0 +1,56 @@
+{
+  "continuation_start_utc": "2026-10-30T06:34:33Z",
+  "checkpoint_utc": "2026-10-30T06:36:29.727482+00:00",
+  "status": "FAILED_CONTROL",
+  "rule": "Any failed control stops the saved census as FAILED_CONTROL; the previously recorded empty-fibre assertion failed. The user retained the same frozen rules.",
+  "saved_cases_completed": 0,
+  "saved_cases_unrun": 160,
+  "diagnostic_results": {
+    "batch_controls": {
+      "status": "PASS_DIAGNOSTIC_ONLY",
+      "synthetic_source_factory_replayed": true,
+      "class_count": 2,
+      "witnesses": 2,
+      "empty_rebuild_equal": true,
+      "seal_tamper_rejected": true,
+      "saved_input_gate": "FAILED_CONTROL: frozen rule stops saved census",
+      "elapsed_seconds": 5.849128915928304
+    },
+    "adapter_controls": {
+      "status": "PASS_DIAGNOSTIC_ONLY",
+      "manufactured_catalogue_records": 1,
+      "manufactured_profile_rows": 1,
+      "mutations_rejected": [
+        "class",
+        "count",
+        "mass",
+        "identity",
+        "accuracy",
+        "strict misses",
+        "tie misses",
+        "material ties",
+        "tie widths",
+        "selection"
+      ]
+    },
+    "profile_controls": {
+      "status": "PASS_DIAGNOSTIC_ONLY",
+      "checks": [
+        "Q1 precedence",
+        "Q2 fallback",
+        "no qualified length",
+        "four-case timing requirement",
+        "double census and rebuild forecast",
+        "delivery reserve"
+      ]
+    }
+  },
+  "limitations": [
+    "Saved inputs and historical detailed results were not read in this continuation.",
+    "Synthetic source/key factory uses the historical generation logic and is not independent source validation.",
+    "Full binding pilot, all-input orchestration, actual-input timing forecast and historical comparison remain unexecuted.",
+    "The historical catalogue and profile adapters were tested only with manufactured records.",
+    "An early development invocation of profile_controls failed with SyntaxError; it was corrected and the diagnostic reran successfully.",
+    "The original run did not capture a monotonic start; UTC is a conservative elapsed proxy on the stated never-sleep Mac."
+  ]
+}
