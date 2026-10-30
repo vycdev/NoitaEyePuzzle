@@ -1,0 +1,54 @@
+{
+  "arithmetic": "independently enumerated 4 positive, 1 negative, 1 zero; deletion changes language book count",
+  "corrections": [
+    "Fixture expected equal-book 1/4 but independently enumerated value is 0; deletion expected -1/4 corrected to -1/2, once.",
+    "Fixture attempted to read weight sum when deleting the sole Finnish book; corrected to expect MISSING_LANGUAGE, once.",
+    "512-block instrument initially had Finnish negative differences that canceled the desired positive overall direction; changed Finnish rows to neutral, once.",
+    "Physical fixture expected missing language, but selected two blocks are one per language; corrected expected SUCCESS, once.",
+    "Zero opportunity previously yielded false instead of undefined; corrected measurement and production writer and added explicit zero-denominator fixture; restarted controls, pilot and census in sequence."
+  ],
+  "fixture": "PASS",
+  "physical": {
+    "corner_block": 632300004,
+    "noncorner_block": 632300000,
+    "null_checks": 16,
+    "original_physical_checks": 16,
+    "recounted_carriers": 6,
+    "regenerated_blocks": [
+      632300000,
+      632300001,
+      632300002,
+      632300003,
+      632300004,
+      632300005,
+      632300006,
+      632300013
+    ],
+    "regenerated_packets_exact": 32
+  },
+  "sensitivity": {
+    "blocks": 512,
+    "correct_paired_outcomes": {
+      "(0, 0)": 150,
+      "(0, 1)": 22,
+      "(1, 0)": 192,
+      "(1, 1)": 148
+    },
+    "faulty_reducers_rejected": [
+      "book assignment",
+      "pairing",
+      "conditional denominator",
+      "deletion normalization",
+      "weight normalization"
+    ],
+    "serializer": "production writer + JSON parse",
+    "status": "PASS"
+  },
+  "writer_branches": [
+    "SUCCESS",
+    "EMPTY",
+    "MISSING",
+    "FAILED_CONTROL",
+    "BUDGET"
+  ]
+}
