@@ -1,0 +1,54 @@
+{
+  "checkpoint": {
+    "awake_seconds": 5452.143747708993,
+    "remaining_seconds": 8947.856252291007,
+    "stage": "DEVELOPMENT_before_draw",
+    "utc": "2026-10-30T00:17:07.142537+00:00"
+  },
+  "gate": ">=6/8 at98%; <=1 miss labelled DISCOVERY or NOISE (UNRESOLVED conservatively counts); STABLE-INFORMATION counts as accuracy failure",
+  "null_rule": "270 first7 cells preserved, remaining labels uniform except previous label; no redraw",
+  "seeds": [
+    349210000,
+    349210001,
+    349210002,
+    349210003,
+    349210004,
+    349210005,
+    349210006,
+    349210007
+  ],
+  "solver": {
+    "actual_input": false,
+    "added_rule": "STABLE-INFORMATION overrides NOISE when>=7/8 seeds select the same pooled non98% ball and bootstrap2.5% selected-minus-planted ball mass>0. DISCOVERY has priority.",
+    "bootstrap": "Same whole-seed resampling law as316; exact multinomial multiplicities compress8^8 ordered draws into6435 count vectors. Float64 diagnostic only, not posterior exactness.",
+    "checkpoint": {
+      "awake_seconds": 1486.86023720901,
+      "remaining_seconds": 12913.13976279099,
+      "stage": "v4_protocol_fixed",
+      "utc": "2026-10-29T23:11:01.858012+00:00"
+    },
+    "clarification_of316": "316 prepared exactly4 seeds and reported .8 stability without an early stop. This task explicitly requests a stop rule; this preregistered min2/max4 sequential interpretation is frozen before fresh packets.",
+    "classifier316": "DISCOVERY if planted exact class absent; otherwise NOISE for disagreeing selected radius9 neighborhoods or pooled reversal of original choice; INFORMATION when all4 agree on non98% ball, delta>seedSD and bootstrap lower>0; otherwise UNRESOLVED, conservatively a search/noise miss in dev gate.",
+    "max_seeds": 4,
+    "min_seeds": 2,
+    "native_seconds_per_seed": 60,
+    "owner_recovery_gate_credit": 0,
+    "pooling": "Unchanged exact Fraction maximum radius floor(L/50) positive-source legal discovered centre; lexicographic tie rule",
+    "stopping": "After2,3,4 independent seeds, pool raw conditional class means weighted by draw count; stop as soon as bootstrap probability of same selected ball>=.8, otherwise stop at4 seeds. No1-seed stopping.",
+    "unchanged": "270 source likelihood, TC prior, legality,9 resets, anonymous alignment,98% ball and any legal positive-source witness null rule",
+    "whole_case_seconds": 420
+  },
+  "source": "unchanged generator N9 scale4 L476",
+  "stage_seconds": 3600,
+  "success": ">=98% globally aligned characters; all residual differences certified by two legal full exact reencryptions",
+  "tags": [
+    349200000,
+    349200001,
+    349200002,
+    349200003,
+    349200004,
+    349200005,
+    349200006,
+    349200007
+  ]
+}
