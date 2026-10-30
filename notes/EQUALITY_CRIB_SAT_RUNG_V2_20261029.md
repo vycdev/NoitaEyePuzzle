@@ -89,4 +89,6 @@ Synthetic uniform A3 symbols supply no readable-language evidence and do not mod
 
 Administrative closeout integrated a further52 committed handoffs received in the final rebase, with every qualification preserved. No other lane’s report/source/results content was opened or edited. [Handoff index](../results/equality_crib_sat_rung_v2_20261029/REBASE_HANDOFF_INDEX.md). The delivered step 331 handoff reports48 exact unknown-text fibre agreements; the proposed NEXT uses that existing counter rather than assuming a new encoding is needed. That counter was not run in step 332.
 
+Additional administrative batch2 integrated5 later published handoffs with qualifications preserved. [Index](../results/equality_crib_sat_rung_v2_20261029/REBASE2_HANDOFF_INDEX.md).
+
 **NEXT:** Use step 331’s independent counter to complete the 19 capped C0 fibres and certify the missing C0–C1 bit gains.

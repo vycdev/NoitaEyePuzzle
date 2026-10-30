@@ -14,6 +14,73 @@ No readable text appeared, and the next task is to try the independent counter o
 |2026-10-29 /Tier1 /332-info|Measure C0−C1 information loss without subtracting censored bounds as estimates.|All5 exact main paired comparisons0bits;19 C0 sets time-capped,so true main gain unidentified.24-symbol rehearsal only:K0 3.478/≥2.678bits,LF4 2.624/3.233bits removed.No source/cipher exclusion.|
 
 
+## Step332 later administrative deliveries — batch2
+
+Original qualifications are preserved verbatim; no experiment was rerun or promoted.
+
+<!-- step332-followup2 sha256:b5cc6e71673ff2b8dde303bb221212a2cc7f8edd19e0bab61964af748a4fd731 commit:43da272597a45cdcb670f50b3a1aa6d6973eca53 path:notes/pending/step376_IDEAS_ROWS.md -->
+
+# Step 376 handoff
+
+Opening-consistent removal produced a strong descriptive synthetic pilot contrast, and new mask-first and report-rebuild helpers passed fixtures while a retrospective audit verified all 25,600 pilot masks. The masks were originally sealed with scores rather than before scoring, so the frozen rule forbids the reserved run and supplies no Eye or recovery conclusion.
+
+| Tier | Idea / result | Status | Evidence |
+| --- | --- | --- | --- |
+| 1 | Opening-consistent random-position reference for return removal | Pilot numerical tests pass; procedural seal failure, main stopped | [Report](RETURN_REMOVAL_EFFECTIVE_DELETION_20261030.md) |
+| 1 | Separate pre-score mask serialization and full report-route rehearsal | NEXT; use new synthetic pilot before any reserved run | [Protocol and checks](../results/return_removal_effective_deletion_20261030/PROTOCOL.json) |
+
+<!-- /step332-followup -->
+
+<!-- step332-followup2 sha256:bce13c0273d7cccb6e906f07de4ecd23f79f82b07ffe7ca046a5f1345d3e4e24 commit:e0d11e4502cd40f9d9ab05262309dfe61a5c9db4 path:notes/pending/step378_IDEAS_ROWS.md -->
+
+| Tier | Direction | Result | Evidence |
+|---|---|---|---|
+| 1 | Independent two-book action-prior sensitivity with new tagged factories and event counters | TRACED_DISCREPANCY: event flags and run spectra agree; run-start and divergent-pair opportunity denominators differ by definition. Fresh LF4/k2 any13 473→469/2000, return13 6→2/2000, exact masks 0→0; no equivalence or family-preference claim. | [Step 378 report](ACTION_PRIOR_SENSITIVITY_INDEPENDENT_REPLICATION_20261030.md) |
+
+An independent synthetic replication found small paired differences between the two action priors and no exact masks, with wide uncertainty for rare returns. Its counters match the earlier implementation on the fresh streams, while their differently defined opportunity denominators are now reported separately.
+
+<!-- /step332-followup -->
+
+<!-- step332-followup2 sha256:e2f316cbd7b13d303af88f21aaac9836eab314ffe7868808e8e354eec2393c54 commit:1b65d992f4b2f1bcff20cf1c3d3cb06dba982f37 path:notes/pending/step379_IDEAS_ROWS.md -->
+
+# Step379 lane3 handoff
+
+Every short no-double ciphertext in the three toy cells can be produced by K0 and LF4, but that does not prove the same at Eye size. The three source-free label pivots fail the power gate, so no Eye input was read and the scoreboard stays unchanged.
+
+|Step / Tier|Hypothesis and expected observation|Test|Result and numerical line|Scope / report|
+|---|---|---|---|---|
+|379-support / Tier1|K0 has a short ciphertext-only support obstruction.|Exhaust all no-double kernels through10 under dimension-scaled TC4/8 support; independently scatter-replay every witness; compare LF4.|UNCLEAR at N83; finite SURJECTIVE for both models: N5/A2 11,051/11,051; N6/A2 and N6/A3 18,002/18,002 each at length10;94,110 witnesses.|No further exact invariant in these finite single-word cells; no N83 surjectivity claim. [Report](K0_SOURCE_INDEPENDENT_TEST_20261030.md).|
+|379-structural / Tier1|First-return lag, revealed map cycles and observed fixed-point counts are source-free once fork actions are fixed.|All2,592 legal same-parity N5/A2 keys, fixed fork, five8-token continuations.|NOTHING as universal exact pivots; maximum distribution TV .083333/.335648/.060185;103,680 constant-sigma checks.|Visitation depends on word; toy uniform-key result is not production-prior pivotality. No false source-free theorem.|
+|379-pilot / Tier1|True global-face pivots discriminate K0 from LF4/LF3/TB3 at one Eye packet.|Sealed320 K0 calibration;80 K0 across5 sources×2 priors;16 per contrast; all serialized verdict routes rehearsed.|UNPOWERED: T1 spread.125/max power.125; T2/T3 spread0/power0; selected0;448 byte-identical regenerated packets.|Conditional label symmetry is shared by all models; T3 conditions on third-face availability,0 missing. No general impossibility theorem.|
+|379-Eye / Tier1|A powered source-free pivot licenses one descriptive Eye check.|Mandatory Stage2 gate, no candidate passes both criteria.|NOT RUN under owner stop rule:0 Eye reads/hashes/fits; all Eye/LOO values unmeasured; no readable text, gate credit or scoreboard change.|Stage3/main/segment plant and Stage4 blocked by explicit task rule, not missing data/implementation.|
+
+NEXT: Develop a constructive realization or certified obstruction test for N83/TC8 ciphertext support on fresh synthetic Eye-shaped packets.
+
+<!-- /step332-followup -->
+
+<!-- step332-followup2 sha256:b2c16e569bbca75795f210e6edd6edf098da16768fd1e30f7cd3fde934b56847 commit:52d370a5d53975b119d75ca58709128eeb8e061e path:notes/pending/step380_IDEAS_ROWS.md -->
+
+LF4's sixth-floor deficit is insufficient distinct-label support, with zero conflicts: all 14 LF4-only joint failures fail that floor, and 12 fail it alone. Exact geometric passage maps must compose on their closing overlap, so the requested conflict-tag gate has no defined denominator and the run stops DIFFUSE without reader variants or fresh pilot/main draws.
+
+|Step / Tier|Status|Idea and exact scope|Evidence|Limits / next|Report|
+|---|---|---|---|---|---|
+|380 / Tier1|DIFFUSE — premise corrected|Exact LF4/K0 triangle-floor anatomy, unchanged step370 32-group factory replay, conditional covariance and overlap-composition theorem|128 packet records byte-identical and 128 scores field-exact;65,728 independently decoded/re-encrypted original characters;14/14 LF4-only failures have triangle deficit,12/14 solely;0 conflicts across 23,632 geometric triangles;9,659,100 toy triple/word checks and9,488,256 shifted-subinterval alignments pass; LF4/K0 joint 4/32 versus 17/32, E8 .234286 versus .468027, S2 47.5 versus 78|No dominant conflict tag/share; all inherited null-triangle supports preserved; explicit Stage1 stop rule blocks reader/pilot/main, not missing implementation. Synthetic saved cohort, no Eye or recovery credit. NEXT: supplied-state history-only/exclusion-only counterfactuals on K0 triangle witnesses.|[Report](LF_READER_TRIANGLE_FLOOR_20261030.md)|
+
+<!-- /step332-followup -->
+
+<!-- step332-followup2 sha256:0ac5eadc72819bedb486c1f48b67e06a5bec17090a5f03389cc208ad6db72f3a commit:a6805467c260df902b15aaf4b0f15249c307ef1b path:notes/pending/step382_IDEAS_ROWS.md -->
+
+# Step 382 — Tier 1 rows for lane 1
+
+| Tier | Task | Result | Evidence |
+|---|---|---|---|
+| 1 | Fixed six-floor threshold neighbourhood on reconstructed 305 K0/LF4 originals and their saved nulls | 64 groups / 256 observations; 128 physical originals replayed twice, 128 own nulls validated, zero baseline discrepancies; 217 closure counts saturated at 70 and zero UNKNOWN. Raising max offsets 4 to 5 reduces pooled original hits K0 63→0 and LF4 49→0, with joint hits 32→0 and 13→0. | [Report](THRESHOLD_NEIGHBOURHOOD_CENSUS_20261030.md) |
+
+The 13 fixed threshold configurations show a large maximum-offset boundary movement in this exposed synthetic cohort, with exact physical replay and a clean report rebuild. The shared detector and factory and feasibility-conditioned nulls limit the interpretation; this is not a new recovery or family-classification result.
+
+<!-- /step332-followup -->
+
+
 ## Step332 final-rebase delivered handoffs — October30,2026
 
 These are administrative integrations of published handoffs, including their incomplete, invalid, capped and procedural qualifications. No experiments were rerun and no result was promoted.
