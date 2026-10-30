@@ -1,3 +1,26 @@
+On October 30, 2026, we tested the unchanged small-cipher solver on larger made-up messages containing 548 symbols.
+The controls reproduced both earlier results exactly, and the pilot compared the two budgets fixed in advance.
+The larger experiment recovered 0 of eight development messages to the required accuracy, with search and pipeline failures recorded separately.
+The cost comparison includes unsuccessful searches, but three sizes cannot establish a dependable rule for still larger messages.
+No readable unknown text appeared, and the next task is to reduce the large catalogues while preserving the exact source probabilities.
+
+## Step425 ciphertext-only N11 v4 — October30,2026
+
+|Date / Tier / ID|Hypothesis and test|Result and limits|
+|---|---|---|
+|2026-10-30 / Tier1 /425-controls|Unchanged349 source and generator must reproduce frozen N9 controls before increasing size.|PASS:19/19 pins; both packet hashes, selected class hashes and distances0/9 match; physical replay and residual certificates pass.|
+|2026-10-30 / Tier1 /425-pilot|Fresh N11 scale4, nine bodies548cells; fixed60s and120s native budget arms plus unchanged270 null.|UNCLEAR: POWER_PASS; B1 chosen by frozen rule. Native discovery and pipeline timeouts are recorded separately; no readable text.|
+|2026-10-30 / Tier1 /425-dev|Eight fresh plants must reach≥7/8 certified98% before a fresh4+4 rung.|FAIL: 0/8; misses {'DISCOVERY': 7, 'INFORMATION': 0, 'NOISE': 1, 'STABLE-INFORMATION': 0, 'UNRESOLVED': 0}; rung NOT RUN. No Eye fit or owner recovery-gate credit. [Report](CIPHERTEXT_ONLY_N11_V4_20261030.md).|
+|2026-10-30 / Tier1 /425-scaling|Matched60s v4 N7/N9/N11 first-seed costs; clock-only observational replay and censored exponential/power fits.|UNCLEAR: both empirical fits andN13/N17 work forecasts recorded; only3sizes and packet/source geometry changes. First arbitrary class is not planted-class recovery. [Receipts](../results/ciphertext_only_n11_v4_20261030/SCALING.json).|
+
+NEXT: Build exact source-support pruning inside N11 v4 search, with exhaustive tiny weighted-posterior controls.
+
+## Step425 delivered administrative handoffs
+
+The step414 and step417 rows are preserved in the received administrative handoffs section below, with original hashes in the [fold receipt](../results/ciphertext_only_n11_v4_20261030/LEDGER_FOLD.json).
+
+## Previous daily summary retained
+
 On October 30, 2026, we repaired the sampler so it gives every allowed made-up text and key pair exactly the intended chance.
 All 120,000 checked examples obeyed the rules and reproduced their ciphertexts exactly.
 Two separate counters then agreed on all 132 comparisons across twelve new small examples.
@@ -13648,3 +13671,19 @@ The saved eight-record pilot matched the earlier lag counts, but the required pr
 | 418 | 1 | Fresh independent N9 replication of frozen v4 | INCOMPLETE before pilot. Sixteen artificial physical controls and the compressed-bootstrap check passed; provisional 8+4 finalizer sensitivity checks passed. Required end-to-end and finite adversarial controls remain unfinished, so no pilot, main cohort, recovery result, or gate credit. | [report](N9_V4_FRESH_INDEPENDENT_REPLICATION_20261030.md) |
 
 The copied solver kernels compile and basic independent physical checks pass on sixteen artificial packets. The replication itself has not started because its required pre-pilot controls and full reconstruction route remain incomplete.
+
+## Step425 received administrative handoffs
+
+<!-- step425 administrative fold: step414_IDEAS_ROWS.md; sha256:3eb6ae9b3f3638416eb52268345b6f1ff1ddc71e5ab4369154ba93752e6b5ebb -->
+
+| 414 | Independent saved K0 joint-corner recount | RECOUNT_MATCH, retrospective development qualification | 64 balanced groups: original 0/64 and own null 0/64 joint events; all 128 producer lag/S2/E8 projections match, exact rebuild. Supplementary end-to-end development checks passed only after the pilot, under explicit continuation direction; original pre-pilot ordering was not met. |
+
+An independent recount matched the earlier zero counts in both arms, with 0/32 per language, and rebuilt its measurements and descriptive bootstrap. The one-arm simultaneous language upper bound is 0.108881 and the four-strata simultaneous bound is 0.127976; the late completion of development checks prevents a fully prospective protocol claim.
+
+<!-- step425 administrative fold: step417_IDEAS_ROWS.md; sha256:1614962dd26817cf4a0f64b58123220bb47b39e070239d225c2dca22ffaacc77 -->
+
+| Tier | Item | Scope | Result | Limitation |
+|---|---|---|---|---|
+| 1 | step417 independent historical sampler profile | Six authenticated synthetic packet inputs; fixed-work 65,536-proposal excluded N7/N9 pilots and empty-directory repeats | PILOT_STOP: pilot hits 1/65,536 and 913/65,536; exact repeat and physical witness checks pass. Doubled frozen forecast plus reserve 13,325.662s exceeds 10,422.164s remaining. | 0/12 main streams; no N11 measurement or six-packet comparison. Forecast deliberately conservative; kernel and exact source scorer shared. [Report](HISTORICAL_SAMPLER_STALL_INDEPENDENT_PROFILE_20261030.md). |
+
+The two excluded pilot streams reproduced their counts, witnesses, anonymous classes and source scores exactly. Their frozen runtime forecast exceeded the allowed budget, so the requested main profile did not run and no new cipher or recovery conclusion follows.

@@ -1,0 +1,274 @@
+{
+  "actual_input": false,
+  "alternative": {
+    "name": "B2",
+    "native_seconds": 120,
+    "whole_case_seconds": 480
+  },
+  "body_count": 9,
+  "bootstrap_stop_probability": 0.8,
+  "budget_choice": "B1 unless B1 finds no complete plant class and B2 does; B2 only if twice the conservative16-case Stages2/3 forecast fits remaining minus1800s; otherwise B1",
+  "checkpoint": {
+    "awake_seconds": 368.0080631249584,
+    "remaining_seconds": 14031.991936875042,
+    "stage": "stage1_protocol_before_generation",
+    "utc": "2026-10-30T01:54:42.008559+00:00"
+  },
+  "classifier": "Exactly349 analyze349: exact planted class absent=>DISCOVERY;8 seeds and>=7 agree plus positive lower delta=>STABLE-INFORMATION; disagreeing balls=>NOISE;4 same seeds with delta>SD and positive bootstrap lower=>INFORMATION;otherwiseUNRESOLVED. No eight-seed stability claim under max4.",
+  "development_pass": ">=7/8 plants at98% with exact physical reencryption and two-witness residual equivalence",
+  "development_solver_seeds": [
+    425210000,
+    425210001,
+    425210002,
+    425210003,
+    425210004,
+    425210005,
+    425210006,
+    425210007
+  ],
+  "development_tags": [
+    425200000,
+    425200001,
+    425200002,
+    425200003,
+    425200004,
+    425200005,
+    425200006,
+    425200007
+  ],
+  "first_discovery": "Unchanged349 has only end-of-seed counters; first event recovered separately by an observational clock probe in Stage4, never inferred from final counters",
+  "max_seeds": 4,
+  "min_seeds": 2,
+  "null": "270 unchanged: preserve first7 cells per body, uniform subsequent labels excluding previous; no redraw",
+  "owner_gate_credit": 0,
+  "params": {
+    "a": 4,
+    "block_length": 1,
+    "c": 0.015673386,
+    "f": 5,
+    "forks": [
+      [
+        1,
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        ]
+      ],
+      [
+        2,
+        [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          [
+            3
+          ],
+          [
+            4,
+            6,
+            7,
+            8
+          ],
+          [
+            5
+          ]
+        ]
+      ],
+      [
+        3,
+        [
+          4,
+          6,
+          7,
+          8
+        ],
+        [
+          [
+            4
+          ],
+          [
+            6,
+            7,
+            8
+          ]
+        ]
+      ],
+      [
+        4,
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ]
+        ]
+      ],
+      [
+        5,
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      ]
+    ],
+    "lengths": [
+      52,
+      56,
+      64,
+      52,
+      72,
+      64,
+      64,
+      64,
+      60
+    ],
+    "m": 2,
+    "motif_max": 4,
+    "motif_min": 3,
+    "motif_offsets": [
+      4,
+      5
+    ],
+    "n": 11,
+    "prefix": [
+      5,
+      5,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      5,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      2,
+      2,
+      2,
+      4,
+      4,
+      4
+    ]
+  },
+  "pilot_null_parent": 425100000,
+  "pilot_solver_seeds": {
+    "B1": [
+      425110000,
+      425110001,
+      425110002
+    ],
+    "B2": [
+      425120000,
+      425120001,
+      425120002
+    ]
+  },
+  "pilot_tags": [
+    425100000,
+    425100001,
+    425100002
+  ],
+  "pooling": "Unchanged exact Fraction discovered mass and legal positive-source 98% ball; global anonymous alignment",
+  "power": "At least one plant finds a complete class under either arm; if neither does, skip development/rung",
+  "primary": {
+    "name": "B1",
+    "native_seconds": 60,
+    "whole_case_seconds": 240
+  },
+  "rung_pass": ">=3/4 plants at98% with exact physical reencryption and certificate,0/4 accepted nulls and4/4 completed null pipelines",
+  "rung_solver_seeds": [
+    425310000,
+    425310001,
+    425310002,
+    425310003,
+    425310004,
+    425310005,
+    425310006,
+    425310007
+  ],
+  "rung_tags": [
+    425300000,
+    425300001,
+    425300002,
+    425300003,
+    425300004,
+    425300005,
+    425300006,
+    425300007
+  ],
+  "scale": 4,
+  "scaling": "60s native matched-budget349 N7 validation and N9 development receipts plus425 B1; B2 separate; interval/right censoring retained; descriptive fits, not population laws",
+  "seal": "All cohort output files sealed and hashed before any answer grading; evaluator files outside solver directory; process/dataflow withholding, not permission isolation",
+  "solver": "Unmodified349 code in place; common425 path/clock adapter and unused import shims only",
+  "step": 425,
+  "synthetic_only": true,
+  "timeout": "Strict whole-pipeline wall cap includes source/pooling overhead; no completed output=>failure; retained complete seed outputs diagnostic only",
+  "total_length": 548
+}
