@@ -1,0 +1,151 @@
+{
+  "artifacts": {
+    "audit.json": {
+      "bytes": 206,
+      "sha256": "6679754b2805ed61f21209da2b024f189b404a7f1f0f1525753a6f12bd1fe39f"
+    },
+    "fixture/fixtures.json": {
+      "bytes": 327,
+      "sha256": "e0d02cda5c12426c2825644f78f65fe4b5368f11bc69a6063ec05268a3ce71ae"
+    },
+    "pilot/pilot.json": {
+      "bytes": 1262,
+      "sha256": "b979575d7011aac41b7b5cb03c08f0b3df7908be7c9029268c4fbcc99d559a76"
+    },
+    "run/counts.json": {
+      "bytes": 152003,
+      "sha256": "cdbc27751106ba8b0af8dbf807be9e7c5a8bc8444c831f7d6e138509f3efa91d"
+    },
+    "run/summary.txt": {
+      "bytes": 908,
+      "sha256": "d49a0dd97ae2a7a6af23f45b7fe77bbdc8928613f56be63533094b1cecf758c1"
+    }
+  },
+  "first_pc9_early": {
+    "equal": [
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      true,
+      false
+    ],
+    "left": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      0,
+      1
+    ],
+    "right": [
+      3,
+      2,
+      5,
+      4,
+      1,
+      6,
+      0,
+      3
+    ],
+    "word": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "k0": {
+    "bank_ranges": {
+      "early": {
+        "max": 9477,
+        "min": 0
+      },
+      "no_early": {
+        "max": 6561,
+        "min": 0
+      },
+      "no_early_later": {
+        "max": 4897,
+        "min": 0
+      },
+      "support": {
+        "max": 39334,
+        "min": 29667
+      },
+      "total": {
+        "max": 32523,
+        "min": 0
+      }
+    },
+    "multiplicity_histogram": {
+      "1": 256
+    },
+    "rejected": 1067,
+    "unique_banks": 256
+  },
+  "legal_rejected_named": {
+    "AP10": [
+      1,
+      0
+    ],
+    "K0": [
+      256,
+      1067
+    ],
+    "OR10": [
+      1,
+      0
+    ],
+    "PC9": [
+      18,
+      0
+    ]
+  },
+  "seconds": {
+    "census": 172.71001075,
+    "pilot": 3.226835334,
+    "reconstruction": 168.494188709
+  },
+  "source_pins": {
+    "CATALOG.json": "232031e467dea170b39cbd6e68aed2bee69c7ce08af31bb997b8b304314e4c85",
+    "MARATHON24_STRUCTURED_KEY_LATE_RETURNS_20261030.md": "a111a4ff0d84dc3b339592895dd050ed610268504c32c75d05651d6de3fda16f"
+  },
+  "stage_times_utc": {
+    "census_end": "2026-10-30T02:04:14Z",
+    "census_start": "2026-10-30T02:01:21Z",
+    "fixtures_pass": "2026-10-30T02:01:07Z",
+    "pilot_end": "2026-10-30T02:01:14Z",
+    "pilot_start": "2026-10-30T02:01:11Z",
+    "reconstruction_end": "2026-10-30T02:07:04Z",
+    "reconstruction_start": "2026-10-30T02:04:16Z",
+    "start": "2026-10-30T02:00:02Z"
+  },
+  "structured_effective_banks": {
+    "AP10": 1,
+    "OR10": 1,
+    "PC9": 18
+  },
+  "walk": {
+    "distinct_weights": 8,
+    "identity_weight": 40088391,
+    "max_weight": 40088391,
+    "min_weight": 11529602,
+    "states": 2520,
+    "total": 37822859361,
+    "weights_by_distance": {
+      "0": 40088391,
+      "2": 4190971890,
+      "4": 25290485640,
+      "6": 8301313440
+    }
+  }
+}
