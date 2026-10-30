@@ -89,4 +89,3 @@ def slow_lags(S):
    for pos in range(d+1,min(len(a),len(b),d+65)):
     k=pos-d-1;opp[k]+=1;hits[k]+=a[pos]==b[pos]
  return hits,opp
-

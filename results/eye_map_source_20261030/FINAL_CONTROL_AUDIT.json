@@ -20,7 +20,12 @@
         }
       }
     ],
-    "formatting": [],
+    "formatting": [
+      {
+        "fix": "Trim EOF only; identical AST proves every function and measured value unchanged. No data redraw or numerical test repetition.",
+        "issue": "git diff --check found an extra blank line at EOF in the independent slow scanner."
+      }
+    ],
     "postblock_no_value": [
       {
         "classification": "Conservatively charged after the initial excluded screen, although no corrected cipher value existed.",
@@ -54,7 +59,7 @@
     "complete": true,
     "construction_limited": true,
     "controls_pass": true,
-    "formatting_repairs": 0,
+    "formatting_repairs": 1,
     "instrument_pass": false,
     "logic_repairs": 1,
     "no_value_repairs": 2,
