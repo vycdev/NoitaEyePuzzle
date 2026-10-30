@@ -1,0 +1,52 @@
+{
+  "A": "mean random C6 minus targeted C6; b descriptive; ratios signed no epsilon",
+  "R": "eligible first mismatch 0<s<min length; same-clock s+1..s+64 equality union endpoints",
+  "authenticated": [
+    {
+      "bytes": 5425,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/finite_m_card_s2_20261029/GENERATED_MANIFEST.json",
+      "sha256": "bb04e0b1c965c5231b741996b94d8caaf6080d5bf6af944a755e912fe77d2d30"
+    },
+    {
+      "bytes": 20623953,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/finite_m_card_s2_20261029/generated/main_packets.jsonl",
+      "sha256": "3b657c2538b05c2bc92653a359d8cfa67afd27883b0e269c55128b9b2a6f5edf"
+    },
+    {
+      "bytes": 4331,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon10_20261029/GENERATED_MANIFEST.json",
+      "sha256": "1602c8b84f0c6782400b0214a9e677fa3e6a421d9d5474e12cde1e3f37a0b539"
+    },
+    {
+      "bytes": 48454928,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon10_20261029/generated/screen_packets.jsonl",
+      "sha256": "03d2d288360e548c3c4872eb65616ef2e488f84472f783baf75fc9f68d7bacf8"
+    }
+  ],
+  "bootstrap": "whole packet, paired intervention together; seed 376030000 pilot and 376200000 main",
+  "code_sha256": "d41e35a2d1b9416ce0ebfd16c8654fa950ca78f16daf23bdd2262adfdc852784",
+  "cohort_order_sha256": [
+    "e06a05693098576de34e981e8fcc22606fc126889c4ba26f240f7725fb8d431b",
+    "ba90a96cdbfc042d16931213feb6350b3c83226b0db010f7dc256124c45b2eb7"
+  ],
+  "gate": "all defined; two-sided tie/continuity asymptotic MW p<.01; exact two-sided sign excluding zero p<.01 and median positive; both 1000 resample detections >=.80",
+  "intervention": "IID replacement at original R_eff from original retained message histogram, fixed sets and masks",
+  "main": "indices 64:128",
+  "mask_count": 200,
+  "opening": [
+    24,
+    24,
+    24,
+    5,
+    9,
+    5,
+    20,
+    20,
+    20
+  ],
+  "pilot": "first 64",
+  "reference": "d=|R intersect U| uniformly without replacement from U, permits overlap R; 200 independent masks",
+  "seed_scheme": "pilot mask 376010000 + 1000*group + index, intervention 376020000 + index; main 376100000/376110000 analogously",
+  "tests_sha256": "18a046bf977464229f9b4cd076e56cc3ad2aa9a2ac8d57897d32f83fafeedef7",
+  "tolerance": 1e-10
+}
