@@ -1,15 +1,17 @@
-On October 30, 2026, we began a controlled test of whether the source text makes the fixed deck cipher return too early.
-The reporting rehearsal passed every decision branch using two artificial examples.
-Two larger synthetic examples also passed independent encryption and decryption checks.
-The next stage will compare the timing of shared plaintext with the timing of matching cipher symbols.
-No unknown readable text appeared, and the Eye messages were not opened.
+On October 30, 2026, we tested how shared plaintext controls returns in a fixed deck cipher.
+The same time of plaintext reunion can still give different cipher returns because the deck visits different agreement sites.
+A formula that includes those sites predicted thirty-six small synthetic comparisons with a largest error below two tenths of a percentage point.
+Delaying the shared text shortened the observed overlap but did not impose a mathematical limit on its distinct labels.
+No unknown readable text appeared, and the next stage is a frozen comparison of eight source types.
+
 
 
 ## Step398 K0 source-side lateness — October30,2026
 
 |Date / Tier / ID|Hypothesis and test|Result and limits|
 |---|---|---|
-|2026-10-30 / Tier1 /398-setup|Hold K0 fixed and vary source re-convergence, checking full serialized controls first.|Stage0 PASS:4 verdict branches,12 rejected corruptions,2 independent physical packets; pilot pending. [Report](K0_SOURCE_SIDE_LATENESS_20261030.md).|
+|2026-10-30 / Tier1 /398-controls|Fixed K0 source study with full disk/report rehearsal.|PASS:4 verdict branches,12 rejected corruptions,2 physical baseline packets.|
+|2026-10-30 / Tier1 /398-theory|Q alone predicts return timing; exact toy law and independent simulation.|UNCLEAR for source forecasting: same-Q E8 differs1/6. Augmented kernel max heldout error.001761714 over36cells;5,184 exhaustive legal N5/A2 banks and165,888 physical paths pass. No Eye or recovery credit. [Report](K0_SOURCE_SIDE_LATENESS_20261030.md).|
 
 ## Step391 equal-plaintext value — October30,2026
 
@@ -13258,3 +13260,55 @@ The saved cohort and completion documents matched their published byte pins, and
 The natural-source grid changes long-return counts strongly, while every fixed-mask cell stays at zero with limited resolution; no readable Eye text was sought or recovered. Realized sharing is not monotone in the nominal dose because copies overwrite inherited motifs, so the result is conditional on this source law and supplies no Eye likelihood, mechanism selection or recovery-gate credit.
 
 <!-- /step304-finalfold -->
+
+
+<!-- step398 administrative fold: step375_IDEAS_ROWS.md; sha256:68d0f832f6d58ba3f92d347123c4af13f7182b96e4025ce5eb779690ddc123e5 -->
+
+# Step 375 pending Tier 1 rows
+
+| Status | Task | Result | Evidence |
+|---|---|---|---|
+| DESCRIPTIVE; prospective fixture limitation | Fresh K0/LF4/TB3 lag windows and whole-group uncertainty | 32 matched groups, 96 originals and 96 own nulls; physical, lag, null and numerical regeneration pass. Post-outcome serialized artificial-vector and carrier-to-counter fixtures, plus standalone pilot/main reproduction, pass; original prospective fixture ordering remains unfulfilled. | [Report](../THREE_FAMILY_FRESH_LAG_WINDOWS_20261030.md), [results](../../results/three_family_fresh_lag_windows_20261030/RESULT.json) |
+
+The three synthetic families show different five-window return rates under the same matched source and key scheme, with uncertainty calculated by resampling whole groups. The findings are conditional on those books and keys, and the constrained null's mixing is not certified.
+
+
+
+<!-- step398 administrative fold: step388_IDEAS_ROWS.md; sha256:ebed688f7b17a5cace7d223db68a93faa4050cc6879e773964a03d6517036e5c -->
+
+# Step388 — lane3 handoff
+
+The exact N5/A2 single-stream census has 51,600 effective encryption maps, free-fit half-threshold 15 and fraction below .001 at 24, with independent physical controls passing. The mandatory Eye-shaped binary framing cannot be planted because the published tree has three-child forks, so the required Stage1 gate fails and no language-prior or N83 extrapolation is authorized.
+
+| Tier1 ID | Question / model | Result | Evidence and limits | Direct weight / recovery credit |
+|---|---|---|---|---|
+|388-T1-01|Fixed-key deterministic decoding, pinned K0 and LF4|PROVED|Distinct readers; LF4 common temporary guard and bijective history reader. Same reset-prefix tree and fork arities in plaintext/ciphertext. See step388 THEORY.|None; support theorem only|
+|388-T1-02|N5/A2 TC4/TC8 exact free single-stream support|EXACT_FINITE|K_eff 51,600 /15.655083 bits versus 51,840 coordinate representatives and 373,248,000 legal factorized physical tuples. L_fit 15; f24=.00089844813. Independent 234,046-kernel comparison through 12, 64/64 plants, 2,048 corruption decisions and exact replay pass.|None; no Eye input or extrapolation|
+|388-T1-03|Mandatory A2 exact Eye-shaped shared-opening framing|FAILED_CONTROL|Three-child forks at 5, 20, 24 require A>=3; 0/8 binary assignments legal. Required framed plant does not exist. Stage2/3, L_uni, remaining toy curves and N83 predictions prohibited by task gate.|None; no K0/LF4 family exclusion|
+
+Report: [K0_UNICITY_DISTANCE_20261030.md](../K0_UNICITY_DISTANCE_20261030.md).
+Compact receipts: [study directory](../../results/k0_unicity_distance_20261030/REPRODUCE.md).
+The 98%-plus-equivalence recovery gate remains unchanged; no readable text appeared or was sought.
+
+NEXT: Specify a fork-compatible toy framing with at least three input letters, then rerun the exact free-fit and language-prior threshold grid.
+
+
+
+<!-- step398 administrative fold: step393_IDEAS_ROWS.md; sha256:b0f83020fcaca0ab1dae2f591ae726fcbea622437c7f8f0eafa54663cf191adb -->
+
+| Step | Tier | Idea | Outcome |
+|---|---|---|---|
+| 393 | 1 | Fresh K0 joint S2/E8 census under the frozen 370 source and own protected-block null | 0/64 originals and 0/64 nulls in the joint band; equal-language Bonferroni exact upper bound .10888, synthetic conditional census only. |
+
+In 64 fresh balanced synthetic groups, no K0 original or own null simultaneously met the S2 band and low E8 threshold. This does not rule out the event or the model; the conservative equal-language 95% upper bound is 10.89% and the recovery gate was not tested.
+
+
+
+<!-- step398 administrative fold: step396_IDEAS_ROWS.md; sha256:a1d65507bb438bcff7d099fc586eb4ef88a63f4af51190ffedc3a2400dfec849 -->
+
+| Step | Tier | Item | Result |
+|---|---|---|---|
+| 396 | 1 | Saved-packet post-divergence run-length census | PILOT STOP: sealed physical replay disagreed with saved ciphertext; no 384-packet census, medians or gate credit. Diagnostic repair passed 48 same pilot originals but was not sealed or regraded. |
+
+The saved packet files authenticated, and independent run counters passed exhaustive small tests and planted-length instruments. The sealed physical replay carried a temporary guard swap into the later deck action, so the required fail-closed rule stopped the census; a separate repair is only diagnostic.
+
