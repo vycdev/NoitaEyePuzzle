@@ -1,3 +1,0 @@
-The fresh DICE24 corner study stopped at INCOMPLETE_NULL because one of 256 protected nulls exhausted its residual-attempt cap. The 255 complete pairs had 32 versus 5 C5 discordances; the known failed original gives full-cohort difference bounds of +0.10156 to +0.10547, with no formal primary verdict.
-
-| 646 | 1 | Fresh DICE24 versus own protected-null C5 with complete pre-pilot runner controls | **INCOMPLETE_NULL**: 34/256 DICE24 versus 7/255 null C5; 32/5 discordances on complete pairs, sharp bounds +.10156 to +.10547. | One residual-cap failure; writer's wider bound and subgroup verdict explicitly corrected without altering its output. No pooled p or replication claim. [Report](../DICE24_CORNER_FORWARD_REPLICATION_V2_20261030.md) |

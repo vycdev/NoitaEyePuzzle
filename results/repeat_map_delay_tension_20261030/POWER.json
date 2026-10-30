@@ -1,0 +1,63 @@
+{
+  "language_power": "Pooled allocation binds; language results separately descriptive and no additional power claim.",
+  "minimum_exact_power": 0.8903697519286939,
+  "n": 16384,
+  "paired_dependence": "Frechet endpoints and midpoint tested; joint0 is the lowest tested power. No inferred paired correlation from exposed data.",
+  "paired_overlap_sensitivity": [
+    {
+      "Monte_Carlo_exact95": [
+        0.8902552415057617,
+        0.8914784934585254
+      ],
+      "exact_finite_power": 0.8903697519286939,
+      "joint_E": 0.0,
+      "omitted_probability_bound": 1.1102230246251565e-16,
+      "power": 0.890868,
+      "verdict_counts": {
+        "INCONCLUSIVE": 74643,
+        "NO_TENSION": 34489,
+        "TENSION_HOLDS": 890868
+      },
+      "zero_discordance": 0
+    },
+    {
+      "Monte_Carlo_exact95": [
+        0.9387890799326295,
+        0.9397263737688845
+      ],
+      "exact_finite_power": 0.9392314172625454,
+      "joint_E": 5e-05,
+      "omitted_probability_bound": 4.440892098500626e-16,
+      "power": 0.939259,
+      "verdict_counts": {
+        "INCONCLUSIVE": 43992,
+        "NO_TENSION": 16749,
+        "TENSION_HOLDS": 939259
+      },
+      "zero_discordance": 0
+    },
+    {
+      "Monte_Carlo_exact95": [
+        0.9908503481946324,
+        0.9912207991906097
+      ],
+      "exact_finite_power": 0.9910605637107381,
+      "joint_E": 0.0001,
+      "omitted_probability_bound": 0.0,
+      "power": 0.991037,
+      "verdict_counts": {
+        "INCONCLUSIVE": 8155,
+        "NO_TENSION": 808,
+        "TENSION_HOLDS": 991037
+      },
+      "zero_discordance": 0
+    }
+  ],
+  "planning_K0": 0.001,
+  "planning_R63": 0.0001,
+  "planning_other_delayed_arms": "Zero E for literal verdict counts; union directional power unaffected by any alternative delayedarm planning distribution.",
+  "power_event": "Whole-rule directional conclusion in{TENSION_HOLDS,REPAIRED}. With no source repair feasible, delayedarms may change which successful label is emitted but cannot change membership in that union. Exact p and all zero ties handled; no count threshold added toTENSION_HOLDS.",
+  "seed": 661030000,
+  "simulation_samples": 1000000,
+  "status": "PASS"
+}

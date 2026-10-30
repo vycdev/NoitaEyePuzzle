@@ -1,3 +1,0 @@
-| 2026-10-30 / Tier 1 / Independent DICE24 first-event hazard census | Recount all 512 exposed 616 synthetic carriers with independent counters, report reconstruction, physical/null checks and eight-block seed replay. | AGREES with 655: 400 finite, 83 infinite, 29 undefined; arm placements 60/127, 62/128, 64/107, 64/121. No Eye fit, readable unknown text, family verdict or recovery credit. | [Report](../DICE24_FIRST_EVENT_H_REDTEAM_20261030.md) |
-
-An independent recount reproduced the exposed census and its paired point comparisons, including all 512 carrier arrays. The underlying generator and finite null sampler remain shared and unproved for mixing or uniformity; the exposed preliminary-run chronology remains part of the evidence.

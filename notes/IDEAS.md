@@ -1,8 +1,20 @@
-On October 30, 2026, we tested whether the six-swap mechanism also matches features that did not select it.
-The saved-data instrument passed, with 5 of 90 candidate corners and 11 of 18 baseline corners flagged at the planned threshold.
-Fresh groups produced 758 candidate corners, 36 randomized-control corners and 128 baseline corners, from 4096 groups each.
-The held-out verdict was ADMITS_BOTH, with candidate rank 0.69920844 and baseline rank 0.6875, and the frozen weight changes were {}.
-No readable unknown text appeared, and the next task is an independent replication on fresh public books.
+On October 30, 2026, we checked whether delayed letter actions preserve the Eye repeat map.
+One deterministic recount reproduced 363 constrained positions in 111 connected groups, with 252 independent joins.
+In 512 reused pairs, the delayed model lost 21.85 groups on average, and the final descriptive partition assigned 87.4 percent of that signed loss to short passages.
+Fresh paired simulations gave 21 baseline and 1 delayed-model hits on the combined rare event, for the frozen verdict TENSION_HOLDS.
+No readable Eye text appeared, and the next useful test needs copy spacing that permits complete donor continuation.
+
+## Step661 repeat-map delay tension
+
+|Date / Tier / ID|Hypothesis, expected observation, and test|Result and limits|
+|---|---|---|
+|2026-10-30 / Tier1 /661-definition|A passage-only graph on1,027 body positions should reproduce the published repeat point; ownUF/BFS, exhaustive smallgraphs, fullpacket fixtures, mutations,64 savedrows, then one Eye recount.|NOTHING / no definition discrepancy: T363/111/252,18passages, size histogram41×2/17×3/35×4/18×5. No opening/equal-label edges, fit or hash. [Report](REPEAT_MAP_DELAY_TENSION_20261030.md).|
+|2026-10-30 / Tier1 /661-anatomy|Paired exposed source intervals should show whether short-passsage loss explains delayed J; exact signed graph-edit decomposition on512 blocks.|UNCLEAR / descriptive: R63 loses21.84765625J/block; belowminimum 87.416562%; R43 loses21.53125, R80 gains4.08203125. Source extension blocked by conflicting donor overlaps382/512 and bodyoverflow185/512; repairarms none under unchanged source laws.|
+|2026-10-30 / Tier1 /661-controls-power|Whole-rule exact paired tails and actual serialized finalizer/Markdown must precede freshgroups; planning .10%/.01%.|PASS: lowest tested exact power .890369751929; three million simulations, zero ties counted; all7verdict branches,560physical toycharacters. One conservative adapter-import repair; no second logic repair.|
+|2026-10-30 / Tier1 /661-fresh|E is frozen corner plus componentwiseR/J/M≥T; fresh paired K0/R63n16384 and three referencesn4096.|UNCLEAR / TENSION_HOLDS: K0corners/E477/21, R633041/1; pairedp5.4836273193359375e-06; ENTENSION_HOLDS, FITENSION_HOLDS; weights{'Context': -2, 'Letter-dependent': 2}. E rare in K0 too; no cipherSIGNAL/exclusion/recoverycredit.|
+|2026-10-30 / Tier1 /661-validation|EveryE and declaredothers physically replay; independent slow detector/floors/RJM on16 distinct balancedblocks all arms;8seedblocks and emptytables.|PASS: 126321characters,80slowpackets,40seed-replayed packets; allcanonical tables/finalizers and exposedanatomy rebuild. Onlyone deterministic rawEye read; ownergate unchanged.|
+
+NEXT: Test a donor-continuation source with copy spacing adjusted to prevent overlap, paired against K0, explicitly treating the changed spacing as a new source law.
 
 ## Step644 R_6_3 held-out card
 
@@ -16445,3 +16457,258 @@ The six saved synthetic input files matched the named pins and original manifest
 | 2026-10-30 / Tier 1 / step649 | Saved 632 confirmation five-arm triangle support 23/25/27 sensitivity; physical switch controls and matched whole-block descriptive recount. | DESCRIPTIVE, pilot forecast timing incomplete and standalone fault mutants: R J 316/282/180, C 102/90/49; K0 J 361/239/95, C 25/18/10; own null J 341/337/298, C 9/9/8. Full 2560 graph/lag recount and 16-block regeneration match; no Eye input, weight change or recovery credit. | [Report](../R63_TRIANGLE_SENSITIVITY_CENSUS_20261030.md) |
 
 The saved synthetic confirmation's joint comparison with K0 changes from negative at triangle support 23 to positive at 25 and 27; its corner comparison stays positive across those thresholds. Physical packets demonstrate the threshold switch, but pilot timing omitted measuring some later checks before forecasting, so this remains a qualified descriptive recount.
+
+
+## Incoming lane handoffs folded administratively at step661
+
+These imports occurred after the research seal; their content was not used for this study.
+
+<!-- step661 administrative sha256:e5bcb0f45ea441511e92e001b48bdb76dfea80622c3052f4d77c2e5a4131907b path:notes/pending/step646_IDEAS_ROWS.md -->
+
+The fresh DICE24 corner study stopped at INCOMPLETE_NULL because one of 256 protected nulls exhausted its residual-attempt cap. The 255 complete pairs had 32 versus 5 C5 discordances; the known failed original gives full-cohort difference bounds of +0.10156 to +0.10547, with no formal primary verdict.
+
+| 646 | 1 | Fresh DICE24 versus own protected-null C5 with complete pre-pilot runner controls | **INCOMPLETE_NULL**: 34/256 DICE24 versus 7/255 null C5; 32/5 discordances on complete pairs, sharp bounds +.10156 to +.10547. | One residual-cap failure; writer's wider bound and subgroup verdict explicitly corrected without altering its output. No pooled p or replication claim. [Report](../DICE24_CORNER_FORWARD_REPLICATION_V2_20261030.md) |
+
+<!-- /step661 administrative -->
+
+<!-- step661 administrative sha256:90f53fc1187fc3c9ab95653284f9b7c996860dd8dd3723a70bb4232a5afbc3cd path:notes/pending/step648_IDEAS_ROWS.md -->
+
+# Step 648 pending handoff
+
+| Tier | Task | Result |
+|---|---|---|
+| 1 | R_6_3 saved confirmation gate anatomy | Exposed 512-block census: R_6_3/null/K0 J5 282/337/239, R 181/11/36, C5 90/9/18. Independent full lag recount, 16-block discovery/graph and 8-block regeneration pass; no new cipher signal or recovery credit. |
+
+The saved synthetic groups reproduce their published joint and corner totals, with 90 R_6_3 corners compared with nine matched-null and 18 K0 corners. These are selected descriptive results: the fixed books and finite protected null limit interpretation, and no unknown readable text appeared.
+
+<!-- /step661 administrative -->
+
+<!-- step661 administrative sha256:240ffd827df1f7e972fa697e004071fc2daf65f3e985b64e7fcc9aee20320732 path:notes/pending/step650_IDEAS_ROWS.md -->
+
+# Step650 Tier1 handoff — Marathon33
+
+Marathon33 reviewed16 mechanisms, eight scoped new from four unused personas, and tested one deck and three non-deck batch machines with exact same-phase covariance and constructed mask reachability. No readable unknown text appeared; the single frozen Eye reading gave modulo4 residues3/6/5/4 within K0's central95% range, so all four arms were dropped as NO_COVARIANT_ARM before pilot or main, with no family-weight change.
+
+|Tier1 row|Hypothesis and expected observation|Test and result|Limits|
+|---|---|---|---|
+|650-BATCH|A four-letter aggregate commit can preserve the exact mask and favor pairs with aggregate-equivalent source forks.|Four selected arms; 126,852 exhaustive toy words, zero doubles; 290,816 same-phase covariance cases pass, 662,396/872,448 cross-phase cases violate; native witnesses after256 common letters.|NO_COVARIANT_ARM; strict phase premise unsupported; no whole-family exclusion.|
+|650-MASK|Equal four-letter signatures let pointwise-unequal forks rejoin at once.|Exact N83 mask construction for all4 arms; binary analogue exact probabilities SUM/MOMENT9/64 atN7 and1/4 atN8/9, XOR1, deck169/1024 atN7 and1/4 atN8/9.|MASK_CONDITIONAL only on stated constructed fork; natural rate unknown [0,1], no cohort denominator.|
+|650-PHASE|Canonical Eye passage offsets should show batch phase concentration beyond K0.|One counts-only Eye read: residues0/1/2/3=3/6/5/4, max1/3; fresh64 K0 central95 [.263157895,.592592593], add-one upper tail31/65.|No plaintext/key fit;0raw hashes; one control-fixture logic repair followed by all-control rerun before reference/Eye; no pilot/main.|
+
+Report: [MARATHON33_MASK_AND_CONCENTRATION_20261030](../MARATHON33_MASK_AND_CONCENTRATION_20261030.md). NEXT: Derive and test a content-clocked batch rule whose phase is forgotten after a bounded common passage, while retaining aggregate-collision mask reachability.
+
+<!-- /step661 administrative -->
+
+<!-- step661 administrative sha256:b3a1d432a10882fdd5e2f817a9d5947bf8b0e67d9186478de5e882a621766e6e path:notes/pending/step656_IDEAS_ROWS.md -->
+
+Step 656 independently remeasured the exposed 616 synthetic DICE24 corner and obtained the same checked counts and paired transitions as step 634. The result remains INCOMPLETE because the actual entrypoint's injected control-failure and budget-stop paths were not tested before the pilot; the finite protected null and historical pilot qualifications remain.
+
+| 2026-10-30 / Tier 1 / step 656 | Independent saved DICE24 corner remeasurement | DICE24/null J5 97/103, R 32/4, C5 23/4; C5 transitions 102/3/22/1; checked raw fields and transitions agree. | INCOMPLETE: repeated pre-pilot harness coverage gap stops dependent work; 512 lag recounts, 32-carrier graph/seed replay; fixed exposed source and shared generator. No Eye fit, new signal or recovery credit. [Report](../DICE24_CORNER_CLASSIFICATION_REDTEAM_20261030.md). |
+
+<!-- /step661 administrative -->
+
+
+## Incoming lane amendments folded administratively after step 661 rebase
+
+These bytes arrived after the research seal. Earlier imported versions remain marked by their old hashes; amended versions below are preserved without interpreting or using their research.
+
+<!-- step661 administrative sha256:07006093b7f150a0af2bf0c91ed674dc453513e06b805d3a1ec69c32661f85cb path:notes/pending/step647_IDEAS_ROWS.md -->
+
+| 2026-10-30 / Tier 1 / 647 | Book leverage of exposed 632 R_6_3 confirmation: independent matched 512-block census, 9 trial-derived books, three arms and 5,000 within-book block resamples. | DESCRIPTIVE: C5 R_6_3/K0/null 90/18/9, J5 282/239/337; primary allocation +0.140625 and equal-book +0.140659, deletion ranges +0.129787–0.149254 and +0.128930–0.150469. Secondary +0.158203/+0.158238, deletion ranges +0.151064–0.168443/+0.150449–0.169608; no sign or contrast-ranking reversal. [Report](../R63_BOOK_LEVERAGE_CENSUS_20261030.md). |
+| 2026-10-30 / Tier 1 / 647 validation | Verify saved-source identity, independent lag/graph counters, exact weights and physical regeneration. | PASS: 1,536 carriers and 64-lag arrays, 16 distinct balanced blocks/48 independently rediscovered carriers across nine books, eight seed-regenerated blocks/32 complete packets, exact-rational deletions and independent full JSON/Markdown rebuild; zero score discrepancies. Exposed cohort, corrected fixture chronology; no Eye fit, unknown readable text or recovery credit. |
+
+The saved synthetic contrast remains positive after each single-book deletion, with similar English and Finnish differences. This measures sensitivity within the exposed source allocation and does not establish how the contrast will behave on new books.
+
+<!-- /step661 administrative -->
+
+<!-- step661 administrative sha256:163ea06a7f5c230000a1d7360804c9d4988ad9bfec68e19222717e36586107bc path:notes/pending/step651_IDEAS_ROWS.md -->
+
+|2026-10-30 / Tier 1 / 651-fine-strength|Descriptively measure paired delay-three strengths k3–8 and K0 on 64 matched groups using frozen J5/C5 and whole-block language/book bootstrap.|DESCRIPTIVE; J5 k3–8 35/38/34/34/31/35 and C5 4/15/13/9/6/5; S2 medians 114.5/87/66/58.5/47/40, E8 .1388/.1726/.2075/.2127/.2303/.2529. R6 is not a sample C5 local peak; paired k5−k6 0.0625 [0,0.140625], k7−k6 −0.046875 [−0.125,0.03125], no equivalence verdict. Zero doubles/UNKNOWN; 448 physical packets, 16 distinct seven-arm slow blocks and eight seed replays pass. Synthetic only; no Eye fit, signal, weight/card change or recovery credit.|
+
+The matched synthetic sweep shows C5 counts falling from k5 through k7, while S2 also falls with increasing strength. The paired intervals are broad enough that this small descriptive sample does not settle whether the curve is locally flat; all physical and independent replay checks passed.
+
+<!-- /step661 administrative -->
+
+<!-- step661 administrative sha256:b6bf593741a544f3cbc0e12e718d4f1d5205985ee62bda6e80774ebc521fa5ee path:notes/pending/step652_IDEAS_ROWS.md -->
+
+# Step652 Tier1 handoff
+
+This synthetic-only census independently recounted2,176 completed carriers across four separate studies and described the explicitly post-hoc disjoint-support lower tail. All graphs/raw arrays,16balanced-block slow audits per study,8balanced-block full seed regenerations per study and canonical report/bootstrap rebuilds passed; no readable unknown text, Eye read, family-weight change or recovery credit occurred.
+
+| Date / Tier | Study / arm | F≤3 all | F≤3 within J5 | B≤47 all | B≤47 within J5 | Scope |
+|---|---|---:|---:|---:|---:|---|
+|2026-10-30 / Tier1 /652|582 K0|5/64|0/36|10/64|1/36|Descriptive, post hoc; fixed books/source/null law; inherited chronology/audit limits retained; [report](../DISJOINT_LOWER_TAIL_CENSUS_20261030.md).|
+|2026-10-30 / Tier1 /652|582 LF4_TC6|12/64|0/18|27/64|1/18|Descriptive, post hoc; fixed books/source/null law; inherited chronology/audit limits retained; [report](../DISJOINT_LOWER_TAIL_CENSUS_20261030.md).|
+|2026-10-30 / Tier1 /652|582 QT_K0_2|9/64|0/24|18/64|1/24|Descriptive, post hoc; fixed books/source/null law; inherited chronology/audit limits retained; [report](../DISJOINT_LOWER_TAIL_CENSUS_20261030.md).|
+|2026-10-30 / Tier1 /652|582 QT_TC6_2|8/64|1/18|21/64|2/18|Descriptive, post hoc; fixed books/source/null law; inherited chronology/audit limits retained; [report](../DISJOINT_LOWER_TAIL_CENSUS_20261030.md).|
+|2026-10-30 / Tier1 /652|582 QT_TC6_3|8/64|0/16|25/64|2/16|Descriptive, post hoc; fixed books/source/null law; inherited chronology/audit limits retained; [report](../DISJOINT_LOWER_TAIL_CENSUS_20261030.md).|
+|2026-10-30 / Tier1 /652|597 K0|3/64|0/28|14/64|2/28|Descriptive, post hoc; fixed books/source/null law; inherited chronology/audit limits retained; [report](../DISJOINT_LOWER_TAIL_CENSUS_20261030.md).|
+|2026-10-30 / Tier1 /652|597 LF4_TC6|12/64|4/13|27/64|0/13|Descriptive, post hoc; fixed books/source/null law; inherited chronology/audit limits retained; [report](../DISJOINT_LOWER_TAIL_CENSUS_20261030.md).|
+|2026-10-30 / Tier1 /652|597 QT_K0_2|7/64|1/20|20/64|1/20|Descriptive, post hoc; fixed books/source/null law; inherited chronology/audit limits retained; [report](../DISJOINT_LOWER_TAIL_CENSUS_20261030.md).|
+|2026-10-30 / Tier1 /652|597 QT_TC6_2|10/64|0/18|22/64|1/18|Descriptive, post hoc; fixed books/source/null law; inherited chronology/audit limits retained; [report](../DISJOINT_LOWER_TAIL_CENSUS_20261030.md).|
+|2026-10-30 / Tier1 /652|597 QT_TC6_3|13/64|1/14|27/64|1/14|Descriptive, post hoc; fixed books/source/null law; inherited chronology/audit limits retained; [report](../DISJOINT_LOWER_TAIL_CENSUS_20261030.md).|
+|2026-10-30 / Tier1 /652|598 K0|16/256|2/128|55/256|14/128|Descriptive, post hoc; fixed books/source/null law; inherited chronology/audit limits retained; [report](../DISJOINT_LOWER_TAIL_CENSUS_20261030.md).|
+|2026-10-30 / Tier1 /652|598 LF4_TC6|45/256|1/59|114/256|11/59|Descriptive, post hoc; fixed books/source/null law; inherited chronology/audit limits retained; [report](../DISJOINT_LOWER_TAIL_CENSUS_20261030.md).|
+|2026-10-30 / Tier1 /652|632 R_6_3|201/512|16/282|188/512|11/282|Descriptive, post hoc; fixed books/source/null law; inherited chronology/audit limits retained; [report](../DISJOINT_LOWER_TAIL_CENSUS_20261030.md).|
+|2026-10-30 / Tier1 /652|632 R_6_3_NULL|190/512|23/337|153/512|2/337|Descriptive, post hoc; fixed books/source/null law; inherited chronology/audit limits retained; [report](../DISJOINT_LOWER_TAIL_CENSUS_20261030.md).|
+
+NEXT: Independently generate matched cohorts from new public books under the same frozen source/key laws and describe the same F≤3 tail without an Eye reading.
+
+<!-- /step661 administrative -->
+
+<!-- step661 administrative sha256:b20c977baef06f9bcbb2089574ed8d616f631e4221421dc111af6d8aafb43085 path:notes/pending/step653_IDEAS_ROWS.md -->
+
+# Step 653 Tier 1 rows
+
+Across 64 fresh synthetic K0 blocks (32 English and 32 Finnish), J5 counts were 13/15/16/29 and C5 counts were 0/2/1/2 at 90/95/98/100% donor doses, with 2 adjacent J5 reversals. All 16 excluded pilot blocks, 256 main physical packets, 16 balanced slow-discovery blocks and eight balanced regenerated blocks passed their audits; no readable Eye text appeared, and no Eye inputs or recovery-gate credit were used.
+
+| Tier | Task | Result | Limits / report |
+|---|---|---|---|
+| 1 / step653 | Fine K0 NAT donor doses near full inheritance, 64 paired blocks | COMPLETE_DESCRIPTIVE; J5 13/15/16/29, C5 0/2/1/2; 90→100 effect 0.250000, 95% language/book-stratified whole-block interval [0.15625, 0.359375]; multiple passage/extra/closure/noncommuting/triangle predicates change; every reversal, ID and support margin retained | Fixed books/shared generator; dose changes edits, motifs and arrangement together, no causal copying or family verdict, historical pooling or recovery credit. [Report](../K0_NEAR_FULL_INHERITANCE_DOSE_20261030.md). |
+
+<!-- /step661 administrative -->
+
+<!-- step661 administrative sha256:0992c8df710bffead686a6b00164a9cedff0c787926d214c41b459013c2494d4 path:notes/pending/step654_IDEAS_ROWS.md -->
+
+| 2026-10-30 / Tier1 /654-fixed-six-delay | Does the return profile move with FIFO delay at fixed six-swap action? | DESCRIPTIVE, SEQUENCING LIMITATION: 64 paired EN/FI blocks; J=42/37/37/29/24, C=7/15/15/3/0, median S2=91/67/55/47.5/41.5 for d1–5; individual S2 reversals 29/37/33 blocks at d2/3/4. All 384 originals physically checked, 96 slow audits and 48 seed-regenerated packets passed. Supplemental margin/reversal/rise exporter was written after the main began, so its own pre-pilot rehearsal requirement was missed. [Report](../R6_FIXED_STRENGTH_DELAY_SWEEP_20261030.md). |
+
+With the six-swap action fixed, longer delays shifted the synthetic return profile and reduced median S2 in this sample, though individual blocks often reversed direction. This is conditional on the fixed source and books; the late supplemental exporter missed the requested pre-pilot sequencing, and no unknown text was recovered.
+
+<!-- /step661 administrative -->
+
+<!-- step661 administrative sha256:602810e6fc816e3a30ef8cc08cb51fe9c8d787aa711a6cb024b3e0a4f10a5243 path:notes/pending/step656_IDEAS_ROWS.md -->
+
+Step 656 independently remeasured the exposed 616 synthetic DICE24 corner and reproduced the archived classification and checked paired transitions. After the first run was reported incomplete, the actual entrypoint and serialized-table controls were completed before a continuation pilot and census; the prior chronology and finite protected-null limitations remain.
+
+| 2026-10-30 / Tier 1 / step 656 | Independent saved DICE24 corner remeasurement | CLASSIFICATION_REPLICATES on exposed data: DICE24/null J5 97/103, R 32/4, C5 23/4; C5 transitions 102/3/22/1. | 512 lag recounts, 32-carrier independent graph and shared-generator replay, no discrepancies; earlier pilot control gap repaired before continuation. Fixed source/books; no Eye fit, new signal or recovery credit. [Report](../DICE24_CORNER_CLASSIFICATION_REDTEAM_20261030.md). |
+
+<!-- /step661 administrative -->
+
+<!-- step661 administrative sha256:03c305634999d38b252ae1f08d5e6f09648a50e1f96760e70e7ba85ab17b0913 path:notes/pending/step657_IDEAS_ROWS.md -->
+
+# Step 657 handoff
+
+The independent synthetic census found only the two exposed long runs and reproduced their relative-state predicates; neither pair's available suffix coalesces in deck or complete state. The full pipeline was rerun after consumer and keyed controls were added, but earlier exposure, shared books and generators, and historical study-order limitations remain.
+
+| Tier | Task | Result | Evidence |
+|---|---|---|---|
+| 1 | Independent long-run census and relative-state reconstruction | ANATOMY_REPLICATES: 2 runs among 832 carriers; 29,952 pairs; both state representations replay 854,464 characters | [Report](../LONG_RUN_STATE_ANATOMY_REDTEAM_20261030.md); [census](../../results/long_run_state_anatomy_redteam_20261030/CENSUS.json) |
+
+<!-- /step661 administrative -->
+
+<!-- step661 administrative sha256:081166849363d1b9216203e628f86dc8ee211d22556f91a836bc9448030c1443 path:notes/pending/step658_IDEAS_ROWS.md -->
+
+Step 658 independently replicated the conditional passage-position graph census on all 512 saved synthetic carriers, including every canonical partition and edge-origin list. The protected nulls generally had larger maps; these exposed-target results are computational replication, not new population or cipher evidence.
+
+| Tier | Idea | Result | Receipt |
+|---|---|---|---|
+| 1 | Independent DICE24/K0 passage-position graph and repeat-map census | REPEAT_MAP_REPLICATES; medians R/J/M 304/40/261, 327/60/270, 333/45/284 and 348/63/289; published-point joint counts 0/1/0/4 of 128. All 512 rows and partitions match, with eight balanced seed-replayed blocks. | notes/DICE24_REPEAT_MAP_REDTEAM_20261030.md |
+
+<!-- /step661 administrative -->
+
+<!-- step661 administrative sha256:5f003a89ab754b4dcbec5715e32822624cd3eaa8d08cd221938a59442793ae84 path:notes/pending/step659_IDEAS_ROWS.md -->
+
+| 2026-10-30 / Tier 1 / Independent DICE24 first-event hazard census | Recount all 512 exposed 616 synthetic carriers with independent counters, report reconstruction, physical/null checks and eight-block seed replay. | AGREES with 655: 400 finite, 83 infinite, 29 undefined; arm placements 60/127, 62/128, 64/107, 64/121. No Eye fit, readable unknown text, family verdict or recovery credit. | [Report](../DICE24_FIRST_EVENT_H_REDTEAM_20261030.md) |
+
+An independent recount reproduced the exposed census and its paired point comparisons, including all 512 carrier arrays. The underlying generator and finite null sampler remain shared and unproved for mixing or uniformity; the exposed preliminary-run chronology remains part of the evidence.
+
+<!-- /step661 administrative -->
+
+<!-- step661 administrative sha256:7ef35d6f29c44aa2360a0645171bf66032945268c1ffcd2f2a337d1d6e4ab2b1 path:notes/pending/step660_IDEAS_ROWS.md -->
+
+| 2026-10-30 / Tier 1 / step 660 | Independent selected and fixed pair-return concentration recount of saved 616 and 597 synthetic cohorts. | AGREES after continuation: 832 carriers/29,952 pair rows agree with 641; selected 29/66 reaches DICE 1/0/2/6 of 128, QT 0/0/2/0/0 of 64; fixed 0 in all arms. | Final controls precede a fully timed pilot and rerun; first scan preceded complete timing, preserved as a chronology limitation. All 576 originals and 256 nulls checked; 72 regenerated packets match. Exposed shared-generator populations; no Eye fit or fresh rate confirmation. [Report](../DICE_QT_PAIR_CONCENTRATION_REDTEAM_20261030.md). |
+
+The saved synthetic pair-return results matched the earlier census, including selected pairs, ties and fixed-pair results. After the initial timing omission, the completed controls, timed pilot and rerun passed on the same already exposed data.
+
+<!-- /step661 administrative -->
+
+<!-- step661 administrative sha256:06405dbf7fe6b3e8fc8350779fe48fd57fe83cf21a2baeae2ac5c90edc7a66b6 path:notes/pending/step663_IDEAS_ROWS.md -->
+
+| Date / Tier / experiment | Question | Result |
+|---|---|---|
+| 2026-10-30 / Tier 1 / 663 encoder rebuild | Independently rebuild R_6_3/K0 physical encoding and card counters on fresh paired synthetic groups. | ENCODER_MEASUREMENT_REPLICATES, control-order qualified: 128 main blocks, 256 packets and 262,912 characters physically agree; all independent counter fields agree. R_6_3 vs K0 J5 71/128 vs 53/128, C5 23/128 vs 3/128, median S2 55.5 vs 73 and median E8 .198361 vs .383766; no doubles, conflicts or UNKNOWN. Sixteen distinct main blocks, 32 arm packets, cover all nine books in slow discovery; eight blocks / 16 packets seed-replay in empty storage. One seed-selection harness failure was fixed and rerun; explicit tiny queue-reset check was late, after main (full-packet resets checked before pilot). Shared source/key factory and canonical discovery limit independence. No Eye fit, new family weight, exclusion or recovery credit. [Report](../R63_ENCODER_REBUILD_20261030.md). |
+
+Independent synthetic encoding and measurements matched for all 256 main packets; the selected R_6_3 arm met the full C5 rule in 23 paired blocks versus three for K0. The result tests implementation agreement under shared source and key factories, and does not recover or evaluate unknown Eye text.
+
+<!-- /step661 administrative -->
+
+<!-- step661 administrative sha256:f713781101c22a1116339e8c7f57df3492a1a9e1c5a55291c4f2da9baedd15f7 path:notes/pending/step664_IDEAS_ROWS.md -->
+
+| 2026-10-30 / Tier 1 / step 664 | Protected-null cap failures and sharp no-replacement bounds | QUALIFIED SYNTHETIC CENSUS: 0/256 cap failures in each of DICE24 and K0; exact marginal 95% upper bound 0.01431 per arm; C5 bounds DICE24 [39/256,39/256], K0 [−6/256,−6/256]. | 512 original replays, 512 null checks, eight four-role seed replays and independent table rebuild pass. The full definition hash cross-check occurred after main, and pre-pilot fixture calls did not exercise the production CLI entry path; no mixing, rate-precision or cipher claim. [Report](../PROTECTED_NULL_CAP_FAILURES_20261030.md). |
+
+Neither null arm hit its cap in 256 fresh synthetic attempts, leaving an exact conditional upper failure-rate bound of about 1.43% per arm rather than proof of safety. All C5 outcomes were observed, but the production-entry fault test and some definition authentication did not precede the pilot, so the census has a validation-order qualification.
+
+<!-- /step661 administrative -->
+
+<!-- step661 administrative sha256:e80a9165ff956ec983e7f2987ba3ff607bd944b517793ff9bfd46846b897c4d6 path:notes/pending/step665_IDEAS_ROWS.md -->
+
+## Step 665 handoff
+
+|Date / tier / item|Question and method|Result|
+|---|---|---|
+|2026-10-30 / Tier 1 / 665|Decompose saved paired R_6_3 and K0 retained-body Pearson flatness into self and signed cross-body terms, with saved corner conditioning.|DESCRIPTIVE WITH INSTRUMENT LIMIT: 4,096 paired blocks; all-pair K−R mean 283.106443 = 49.036282 self + 234.070161 cross; own-corner medians 84.563927 and 135.917808 (historical K 135.917810 differs by 0.000001781). 26 both-corner pairs; 732/102 discordant. 8,192 independent recounts, 16 distinct two-arm physical blocks, eight two-arm seed regenerations and table reconstruction pass. Some actual writer mutants and complete reporting were added after census, so no fully passing frozen-instrument claim. [Report](../R63_FLATNESS_DECOMPOSITION_20261030.md).|
+
+Most of the paired mean difference appears in signed cross-body alignment, while the marginal corner medians describe different subsets. This is a synthetic histogram accounting result; no readable unknown text or recovery credit appeared.
+
+<!-- /step661 administrative -->
+
+<!-- step661 administrative sha256:b5ddc428a75db8f8ba33408d29a10deac005cbc51e3c31268bf680208001c255 path:notes/pending/step666_IDEAS_ROWS.md -->
+
+|2026-10-30 / Tier 1 / 666-fixed-mask-near-misses|Direct fixed E1/W1 five-segment census on authenticated saved 644 synthetic cohort.|All 16,384 scans agree with two scanners and 644; nearest distances R/null/K0/LF4/QT/R4/R8 = 4/4/7/3/6/7/10, exact 0/4096 for first three and 0/1024 for the rest. The last 13-equal segment has zero exact occurrences in each arm; prefix and joint signatures are reported, with no new signal or recovery credit. Sixteen balanced preselected blocks covered seven books; a disclosed four-block post-census metadata-only supplement covers the other two. [Report](../R63_MASK_NEAR_MISSES_20261030.md).|
+
+The direct census measured the fixed pair and found no exact masks; the last 13-position segment is the common binding segment in this saved cohort. A corrected runtime forecast passed after the first pilot's fixed-cost scaling bug, and physical/null replay, 56 seed-regenerated packets and an independent summary rebuild passed under the conditional historical source and null laws.
+
+<!-- /step661 administrative -->
+
+<!-- step661 administrative sha256:27315dc576af61ce75d1857fee98e095039e5602bf611048bfd7b0cd22f863a0 path:notes/pending/step667_IDEAS_ROWS.md -->
+
+| Tier | Study | Question | Result | Limits |
+|---|---|---|---|---|
+| 1 | 667 / source-held-out depth confusion | How often does the frozen 644 depth reject saved synthetic corners from each arm? | Pooled R→R 25/758 and 7/758, K→K 5/128 and 2/128, K→R 84/128 and 59/128, R→K 227/758 and 27/758 at p<.05/.01. | Exposed saved prior, whole-source holdout, fixed-reference block bootstrap; missing-row and nonempty no-corner branch rehearsals completed after census, not before; no Eye fit or family verdict. [Report](../R63_DEPTH_CONFUSION_20261030.md). |
+
+The depth statistic has asymmetric sensitivity between these saved R and K corners, and many targets are accepted by both references. Its uncertainty intervals condition on fitted references, so fresh-source replication and reference-population uncertainty remain open.
+
+<!-- /step661 administrative -->
+
+<!-- step661 administrative sha256:d0f2767501160ecec873624099778d88f26ff95fdfdc542d4c4424c682c53d8a path:notes/pending/step669_IDEAS_ROWS.md -->
+
+# Step669 ledger intake — lane4
+
+The requested bilingual source-by-key experiment stopped before main because the unchanged English and Finnish factories require different key dimensions, so one actual key cannot be reused legally across all eight sources. All nine public books and the inherited implementation were authenticated, and independent physical checks plus a complete seed replay confirmed the excluded legality probes; no readable unknown text appeared.
+
+|Step|Tier|Hypothesis / expected observation|Test|Result / numerical line|Report|
+|---|---|---|---|---|---|
+|669|1|Cross8 sources with32 actual fixed keys under unchanged632/644 K0/R_6_3 laws, separating source/key variation if one legal token/key domain exists.|Authenticate closure/books; freeze quotas/seeds/admissibility; independently audit common-domain legality before main.|UNCLEAR / STOPPED_ILLEGAL_CROSSING: EN27 versus FI30 read/action dimensions have disjoint conditional key supports. Nine excluded sources/four independent cores/eight arm keys give72 admissions:36 legal,24 out-of-domain,12 off-law dimension;36 legal packets/36,972 characters each direction physically pass; all sources/keys/records/packets replay exactly. Main0/256 paired cells; J5/C5, variance fractions and missingness UNMEASURED, not zero; no weights, key bits, family preference or recovery credit.|[SOURCE_KEY_VARIANCE_20261030.md](../SOURCE_KEY_VARIANCE_20261030.md)|
+
+NEXT: Separate within-language4-source by32-key crossings using legal EN27 and FI30 key banks, with fixed-language reporting and no pooled common-key component; requires new direction.
+
+<!-- /step661 administrative -->
+
+<!-- step661 administrative sha256:0fd4b3835f4265c0f622075bb4a2ce0f75fd2bf0da64341bf03300c021044e22 path:notes/pending/step672_IDEAS_ROWS.md -->
+
+| Tier | Item | Result | Evidence |
+|---|---|---|---|
+| 1 | Explain saved 644 post-fork runs ≥13 using source and physical state | 17 intervals in 17 carriers; 15 originals have equal source and effective site for all 218 run ticks, but different decks and full states; two null intervals are protected-block ciphertext controls with undefined physical mechanisms. | [Step 672](../R63_SAVED_LONG_RUN_ANATOMY_20261030.md) |
+| 1 | Independent census and regeneration | 1,142,551 intervals agree between scanners; 56 balanced-pilot plus 78 event-block packets reproduce; final consumer rebuilt after exposure, so the required pre-pilot full-consumer gate remains incomplete. | [Validation](../../results/r63_saved_long_run_anatomy_20261030/VALIDATION.json) |
+
+The saved returns share source tokens and reader sites while their original deck states remain different. The nulls preserve selected ciphertext blocks, and the final consumer was completed too late to satisfy the requested control order.
+
+<!-- /step661 administrative -->
+
+<!-- step661 administrative sha256:48d51afc094ac16f1422cee3b70d857a8a59cc47b88fab82712def68d48fcac6 path:notes/pending/step673_IDEAS_ROWS.md -->
+
+| Step / Tier | Question | Result |
+|---|---|---|
+| 673 / Tier 1 | Larger fresh R_8_0 held-out corner reference | INCOMPLETE PREFLIGHT: no pilot or main cohort, no corner counts or placement. The two-arm schema-only depth checks pass; the independent physical/scientific instrument and full controls remain to be built. [Report](../R80_HELD_OUT_CARD_20261030.md). |
+
+The completed prior implementation and nine books were authenticated, and proposed balanced paired jobs were prepared. Tiny fixtures exposed two documented edge cases in the historical reducers; the larger fresh reference was not run and no unknown readable text appeared.
+
+<!-- /step661 administrative -->
+
+<!-- step661 administrative sha256:2979de72c50e54df4d554bf74f7582142868cadd7ee047099c82d631102478f2 path:notes/pending/step677_IDEAS_ROWS.md -->
+
+Step 677 independently checked physical encoding, decoding and lag counts on eight saved synthetic blocks, but did not complete the independent graph/report rebuild. The delay-curve replication is incomplete and does not change the historical sequencing limitation or establish a cipher-family preference.
+
+| 2026-10-30 / Tier1 / 677-delay-redteam | Independently rebuild the exposed fixed six-swap FIFO delay curve. | Eight saved blocks, 48 packets; 105 generated-manifest paths checked. | INCOMPLETE: 49,296 supplied-key characters and pilot lag arrays agree; three timing/history mutations detected. | Independent graph, exporter rehearsals, 384-packet census, discovery and seed-regeneration audits not completed; no AGREES verdict or Eye fit. [Report](../R6_DELAY_SWEEP_REDTEAM_20261030.md). |
+
+<!-- /step661 administrative -->

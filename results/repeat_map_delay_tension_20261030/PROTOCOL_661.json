@@ -1,0 +1,62 @@
+{
+  "E": "group_corner AND R>=T.R AND J>=T.J AND M>=T.M",
+  "balance": "HalfEN/FI; within-language book quotas differ<=1; alternating pairedblocks inC0.balanced order.",
+  "corner": "Unmodified632/644 five floors18/13/69/119/25 with closure UNKNOWN/triangle conflicts excluded; S2 inclusive45..95; occupancy1..4<=6/144 and5..8>=8/144.",
+  "decision": "REPAIRED if R6d3 belowK0 and delayedarm d>0 E>=4, E rate>=K0 on common paired blocks, corners greater atpairedp<.01; else TENSION_HOLDS if below; NO_TENSION if notbelow and R6d3 E>=4; elseINCONCLUSIVE. Each scope independently; globalpower override applies to language scopes.",
+  "decision_order": [
+    "FAILED_CONTROL",
+    "UNPOWERED",
+    "DEFINITION_ARTEFACT",
+    "REPAIRED(arm)",
+    "TENSION_HOLDS",
+    "NO_TENSION",
+    "INCONCLUSIVE"
+  ],
+  "formatting_repair_budget": 3,
+  "intervals": "Two-sided95% exact ClopperPearson. Ratio interval: divide97.5% exact marginal intervals, union-bound simultaneous coverage>=95%, valid for paired dependence; infinity retained. Zero count is an upper bound.",
+  "logic_repair_budget": 1,
+  "main_base": 661200000,
+  "main_counts": {
+    "K0": 16384,
+    "R_4_3": 4096,
+    "R_6_2": 4096,
+    "R_6_3": 16384,
+    "R_8_0": 4096
+  },
+  "planning": "K0E=.001;R6d3E=.0001. Simulate paired multinomial at jointE probabilities0,.00005,.0001 using exact McNemar tails. Binding whole-rule success is in{TENSION_HOLDS,REPAIRED}; irrespective of other-arm repair conditions, this union is exactly theprimaryp<.01. For emitted planning counts otherdelayedarms have zeroE, so repaired is impossible. Exact finite sums audit each scenario. Minimum across tested paired overlaps binds.",
+  "power_samples": 1000000,
+  "power_seed": 661030000,
+  "rail_order_namespace": 661000000,
+  "repair_arms": [],
+  "row_order": [
+    "K0",
+    "R_6_3",
+    "R_8_0",
+    "R_6_2",
+    "R_4_3"
+  ],
+  "secondary": "point alone; each coordinate alone; J>=T.J within corners; no secondary test or weight",
+  "source_EDIT_NAMESPACE": 661000000,
+  "step": 661,
+  "target": {
+    "J": 111,
+    "M": 252,
+    "R": 363
+  },
+  "test": "One-sided exact McNemar (binomial1/2 tail) on E discordant paired blocks; ndiscordant0 =>p1. R6d3 below K0 atp<.01.",
+  "timing": "64 excluded groups per arm; double measured generation+score extrapolation; reserveatleast900validation and1500delivery. DropR8d0,dropR6d2,halveK0/R6d3 to8192 and recompute power in that order. Repairarms not dropped.",
+  "timing_base": 661100000,
+  "unequal_denominators": "For corner tests use the intersection of paired trials. For delayedarm E rate>=K0 compare the full frozen baseline K0 cohort rate, as the owner rule states. Both denominators are explicit.",
+  "validation": "Independent inverse-location physical encode/decode of every E plus first4/language/arm others; slow independent detector/floors/BFS on16 distinct balanced full blocks, allarms;8 regenerated balanced blocks, allarms; empty canonical table/finalizer rebuild.",
+  "weights": {
+    "REPAIRED": {
+      "Context": 2,
+      "Heavy": -1,
+      "Letter-dependent": -1
+    },
+    "TENSION_HOLDS": {
+      "Context": -2,
+      "Letter-dependent": 2
+    }
+  }
+}

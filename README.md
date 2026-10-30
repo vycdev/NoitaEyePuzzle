@@ -1,11 +1,11 @@
 # Noita Eye Messages
 
-**Unsolved; no readable Eye text or key recovered.** The [held-out card test](notes/R63_HELD_OUT_CARD_20261030.md) checks the R_6_3 mechanism beyond the features that selected it.
+**Unsolved; no readable Eye text or key recovered.** The [repeat-map delay test](notes/REPEAT_MAP_DELAY_TENSION_20261030.md) reproduced the published point **363/111/252** exactly.
 
-In 4,096 fresh groups per main arm, R_6_3 produced 758 corners and 2,244 structural passes; its randomized control produced 36 and 2,691; K0 produced 128 and 1,974. The saved-corner size and power gates passed.
+Fresh paired groups gave K0 **477 corners /21 combined rare events** and R_6_3 **3041 /1**, from 16,384 groups each. Frozen verdict: **TENSION_HOLDS**; English **TENSION_HOLDS**, Finnish **TENSION_HOLDS**. E is rare in K0 too.
 
-Held-out verdict: **ADMITS_BOTH**; p(R_6_3)=0.69920844, p(K0)=0.6875. English: ADMITS_BOTH; Finnish: ADMITS_BOTH. Frozen weight changes: {}. These synthetic-source results supply no recovery-gate credit.
+Exposed anatomy attributes 87.4% of the signed component loss to passages falling below the minimum length. No repair source satisfies both exact donor continuation and unchanged copy geometry; the conflict is documented.
 
-The exact action count and a constructive rare-mask witness describe legal reach, not event probability. Independent physical, null and saved-table checks passed. See the [report](notes/R63_HELD_OUT_CARD_20261030.md), [ledger](notes/IDEAS.md), [research map](research-map.html), and unchanged [98% plus proven-equivalence gate](AGENTS.md).
+Weight changes: {'Context': -2, 'Letter-dependent': 2}. Independent physical, slow-detector, seed and empty-table checks passed; this structural result supplies no recovery-gate credit. See the [report](notes/REPEAT_MAP_DELAY_TENSION_20261030.md), [ledger](notes/IDEAS.md), [research map](research-map.html), and unchanged [98% plus proven-equivalence gate](AGENTS.md).
 
-Next: Independently replicate R_6_3 and the held-out card on fresh English and Finnish public books.
+Next: Test a donor-continuation source with copy spacing adjusted to prevent overlap, paired against K0, explicitly treating the changed spacing as a new source law.
