@@ -1,0 +1,15 @@
+# R_6_3 gate anatomy: incomplete pre-pilot work
+
+Step 648, lane 13. Started 2026-10-30 10:14:36 UTC. This is an exposed-data synthetic-only task. No unknown readable text appeared, no Eye input or fitted key was used, and no recovery-gate credit is claimed. The complete requested census was **not performed**: independent raw discovery and graph reducers, physical controls, the final consumer, pilot, forecast, census, bootstrap, regeneration, and independent validation remain outstanding. These are implementation work, not an external-data blocker. Do not treat this note as an anatomy result.
+
+## Authentication and partial fixtures
+
+The three exact step-632 confirmation inputs matched their recorded byte sizes and SHA-256 hashes. The 11 public-source/fixture files matched their authenticated hashes, and 81 tracked Python/JavaScript code files in the step-632 directory matched commit 50a3a0b0. The role inventory contains 512 unique confirmation trials, 256 per language, with exactly K0, R_6_3 and its null in the expected on-disk relative order and 1,536 retained carriers. Their source hash, book metadata, original plaintext, initial deck and nine body lengths agree as applicable. The check does not independently reconstruct source passage or key generation, nor authenticate book IDs against the generator source list. Full details: `results/r63_gate_anatomy_census_20261030/AUTHENTICATION.json` and `auth648.py`.
+
+The first authentication attempt incorrectly assigned the three roles to variables and failed the control-role assertion. The role order was corrected and the script rerun successfully; no research measurements depended on the failed attempt. A second invocation of the original script was inadvertently started before its earlier invocation's completion was retrieved; the one-worker requirement was therefore not demonstrably maintained during that short authentication interval. No process other than the task's own was touched.
+
+A standalone predicate fixture checks S2 44/45/95/96, occupancy equality and zero denominators, triangle 24/25 and conflict, closure 68/69 and UNKNOWN, report-only offset and a pair of four-row tables with identical J/R marginals and different intersections. See `gates648.py` and `GATE_FIXTURES.json`. This is **not** the final consumer or its requested fault-injection and physical control suite, and provides no permission to advance to the pilot. No observed cohort scores were aggregated by this work.
+
+For context only, the already published step-632 saved J5/C5 totals were R_6_3 282/90, its null 337/9 and K0 239/18, each out of 512. These are reconstruction targets, not independently verified results of this step; R totals, paired transitions and failure overlaps were not measured here. The prior slow-validation selection-trial sample of 16 packets with no selected arm was not 16 independent blocks. The finite protected null has no mixing or uniformity proof, and fixed books and conditional selection limit inference.
+
+NEXT: Complete and validate the independent counters and real consumer controls on the authenticated saved 632 confirmation data before attempting the balanced pilot.
