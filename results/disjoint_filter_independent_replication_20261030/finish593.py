@@ -19,14 +19,14 @@ def ratio(rows,arm,metric,pooled):
 def replay():
  clock('rebuild_before');original=[json.loads(x) for x in (G/'main'/'packets.jsonl').read_text().splitlines()];seen=set(); trials=[]
  for q in original[::2]:
-  book=json.dumps(q['book'],sort_keys=True)
+  book=(q['book']['language'],q['book']['id'])
   if book not in seen:seen.add(book);trials.append(q['trial'])
  assert len(seen)==9
  dest=G/'rebuild';generate('main',593100000,len(trials),dest,trials);rows,chars=process(dest);new=[json.loads(x) for x in (dest/'packets.jsonl').read_text().splitlines()];lookup={(q['id'],q['trial']):q for q in original}
  oldrows=json.loads((G/'main'/'rows.json').read_text());oldprov=json.loads((G/'main'/'provenance.json').read_text());newprov=json.loads((dest/'provenance.json').read_text());ix={(q['id'],q['trial']):i for i,q in enumerate(original)}
  for q,r,p in zip(new,rows,newprov):
   k=(q['id'],q['trial']);assert q==lookup[k] and r==oldrows[ix[k]] and p==oldprov[ix[k]]
- save('REPLAY.json',{'status':'PASS','pairs':len(trials),'books':sorted(seen),'languages':['en','fi'],'characters':chars,'packet_edges_classifications_measurements':'canonical JSON equal','oracle':'all regenerated carriers'});clock('rebuild_checkpoint')
+ save('REPLAY.json',{'status':'PASS','pairs':len(trials),'books':sorted([list(x) for x in seen]),'languages':['en','fi'],'characters':chars,'packet_edges_classifications_measurements':'canonical JSON equal','oracle':'all regenerated carriers'});clock('rebuild_checkpoint')
 def summarize():
  clock('summary_before');rows=json.loads((D/'MAIN_ROWS.json').read_text());pairs=list(zip(rows[::2],rows[1::2]));assert all(a['trial']==b['trial'] and a['language']==b['language'] and a['book']==b['book'] for a,b in pairs)
  result={'verdict':finalizer(True,True,rows),'cohorts':{},'retention':{},'paired':{}}

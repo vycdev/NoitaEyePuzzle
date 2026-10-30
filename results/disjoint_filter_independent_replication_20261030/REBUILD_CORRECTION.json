@@ -1,1 +1,16 @@
-{"stage":"rebuild selector","first_failure":"TypeError: book metadata is an unhashable dictionary before regeneration began","one_correction":"Use canonical JSON for book identity when selecting one main pair per book.","rerun_failure":"AssertionError: expected nine identities; metadata also includes a changing passage start, so the corrected selector still does not identify books.","rerun_count":1,"verdict":"FAILED_CONTROL","action":"Stopped as required; no regenerated main blocks and no further experiment.","scientific_packet_filter_and_main_results_changed":false}
+{
+  "action": "Stopped as required; no regenerated main blocks and no further experiment.",
+  "continuation": {
+    "authorization": "Owner explicitly directed continuation after the stop",
+    "repair": "Select by (language, book ID), excluding passage start",
+    "result": "PASS: nine book pairs rebuilt; original failure and stop preserved",
+    "scientific_settings_or_cohorts_changed": false
+  },
+  "first_failure": "TypeError: book metadata is an unhashable dictionary before regeneration began",
+  "one_correction": "Use canonical JSON for book identity when selecting one main pair per book.",
+  "rerun_count": 1,
+  "rerun_failure": "AssertionError: expected nine identities; metadata also includes a changing passage start, so the corrected selector still does not identify books.",
+  "scientific_packet_filter_and_main_results_changed": false,
+  "stage": "rebuild selector",
+  "verdict": "FAILED_CONTROL"
+}
