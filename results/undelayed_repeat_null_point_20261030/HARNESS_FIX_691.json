@@ -1,0 +1,11 @@
+{
+  "after_sha256": "93765cf1253ce706a580c9f2c37092a818450824b6c9aebd96745cff3b06738d",
+  "before_sha256": "bd2b0904d8453b36da24fc25417c8ecbf90c268d38de84cbc72566298170534e",
+  "bug": "The injected lag-denominator fault also modified the hit numerator, so it did not isolate the denominator fault as required.",
+  "note": "The pre-pilot freeze retains the original harness hash; this records its one explicit test-only fix after the timing cohort.",
+  "pilot_regraded": false,
+  "rerun": "PASS; all harness controls rerun, including real scorer-to-consumer fault path and historical 64-row replay.",
+  "single_fix": "Change only lag-5..8 opportunity denominators, leaving hit counts unchanged.",
+  "timing_and_scientific_code_changed": false,
+  "utc": "2026-10-30T12:01:18.628073+00:00"
+}
