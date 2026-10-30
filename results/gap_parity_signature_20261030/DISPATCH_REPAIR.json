@@ -1,0 +1,11 @@
+{
+  "kind": "assertion crash with no returned DP value",
+  "cause": "662 saved JSON-array rows are sorted differently from its packet stream; positional join correctly failed its ID assertion.",
+  "repair": "Join that JSON array by unique (trial,id), assert uniqueness, retain same actual primitive/corner and gap consumers.",
+  "wrong_value_logic_fixes": 0,
+  "original_logs": [
+    "generated/shard0.log",
+    "generated/shard1.log"
+  ],
+  "resume": "Complete650/661 shard rows retained; partial uncompleted cohorts discarded from canonical rows and preserved separately."
+}
