@@ -1,0 +1,68 @@
+{
+  "barrier_agrees": true,
+  "baseline": {
+    "clauses": 8992522,
+    "phases": {
+      "audit_s": 1.9260607077740133,
+      "build_s": 2.7733977501047775,
+      "extract_s": 0.19665220729075372,
+      "load_s": 1.2336754582356662,
+      "serialization_s": 2.0279799598501995,
+      "solver_s": 71.22413462609984
+    },
+    "sat": 8,
+    "total_s": 79.6600479579065,
+    "variables": 811654
+  },
+  "detailed_report_comparisons": "16 audit rows, 16 paired rows and 8 count rows agree; exact-key fields ignored",
+  "differences": {
+    "clause_reduction_percent": 27.67688530536817,
+    "clauses_saved": 2488850,
+    "ratio": 1.8769681009795192,
+    "time_reduction_percent": 46.72258950601571,
+    "time_saved_s": 37.2192372076679,
+    "variables_added": 48702
+  },
+  "no_timing_rerun": true,
+  "producer_report_keys": {
+    "audit": [
+      "rows"
+    ],
+    "completion": [
+      "aggregate_clause_reduction",
+      "aggregate_variable_change",
+      "all_case_capped_ratio",
+      "empty_destination",
+      "from_compact_receipts",
+      "independent_closed_counts",
+      "independent_totals",
+      "metrics_file",
+      "no_SAT_timing_rerun",
+      "note_verified",
+      "raw_DIMACS_full_certificates_checked",
+      "reconstruction",
+      "rehashed_prose_rejected",
+      "solved_pair_geomean",
+      "utc"
+    ],
+    "paired": [
+      "rows",
+      "summary"
+    ]
+  },
+  "saved_barrier_fibres": "original missing in both clones; count file independently reconstructed and manifest hash matched by rebuild_check",
+  "variant": {
+    "clauses": 6503672,
+    "phases": {
+      "audit_s": 1.444596042856574,
+      "build_s": 2.2582227932289243,
+      "extract_s": 0.13379891822114587,
+      "load_s": 0.9121792101068422,
+      "serialization_s": 1.4471133751794696,
+      "solver_s": 36.04726487293374
+    },
+    "sat": 8,
+    "total_s": 42.4408107502386,
+    "variables": 860356
+  }
+}
