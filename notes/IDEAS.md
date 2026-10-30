@@ -1,8 +1,20 @@
-On October 30, 2026, we prepared a fixed experiment with 31 action strengths and delays and completed all controls after one documented harness repair.
-Both checks in the sixteen-group pilot worked, and the weakest immediate action produced about 301 more repeat returns per group than the strongest.
-The required planning rate equals the final success threshold, so neither allowed sample size can reach eighty percent power; even perfect structural results give only about fifty-two to fifty-three percent.
-We therefore stopped before selecting or confirming a mechanism, leaving the repeat crossings and best eligible strength unknown.
-Physical replay, independent recounts and report rebuilds passed, incoming lane handoffs were filed administratively, and no readable unknown text or cipher solution appeared.
+On October 30, 2026, we measured how 31 synthetic mechanisms change repeated outputs as their actions become stronger.
+The target range of repeat returns began at eight swaps with no delay, six swaps with a two-letter delay, and four swaps with a three-letter delay, matching the predicted direction.
+The frozen selection rule chose six swaps with a three-letter delay for a separate test on 512 fresh groups.
+The selected mechanism passed all five structural requirements in 282 of 512 groups and reached the full repeat-and-onset target in 90, compared with 18 for the baseline and 9 for its randomized control.
+No readable unknown text appeared, all required replays and independent checks passed, and the next task is to replicate the selected mechanism on new public books.
+
+## Step 632 action-strength dose — repaired power and fresh selection
+
+|Date / Tier / ID|Hypothesis, expected observation, and test|Result and limits|
+|---|---|---|
+|2026-10-30 / Tier 1 / 632-controls|Authenticate 621 source against 7640baa0; unchanged nested action grid should retain bank safety, covariance, fixture identities and real finalizer behavior.|PASS: 84 authenticated code/config files, 1539 bank checks, 720 covariance ticks, 1368 nesting checks, 136 physical packets, 310 serialized finalizers, all three mutations caught; no repairs. [Report](ACTION_STRENGTH_DOSE_V2_20261030.md).|
+|2026-10-30 / Tier 1 / 632-power|Planning above the unchanged 7n/64 corner threshold should give at least 80% whole-rule power at n512; fresh instruments must detect dose and null sensitivity.|PASS: exact full-rule power 0.933502968303 at arm9/64; report-only 0.827963236485 at8/64 and 0.493918409987 at7/64. Fresh sign-flip p0.000030517578125 for dose, p0.000244140625 for K0/null noncommutation. Instrument floors never aggregated; all later groups fresh.|
+|2026-10-30 / Tier 1 / 632-selection|Stronger nested action should lower S2 and occupancy, allowing local reversals; measure128 groups per cell and select by frozen eligibility/corner/shape/k order.|Five eligible cells; selected R_6_3 with69/128 joints,33/128 corners, S2=61. Cross95/below45 at k8/12,6/12,4/8 for delays0/2/3; paired bootstrap intervals recorded. Endpoint directions match; small local reversals retained. 8704 packets; selection spent, no confirmatory tests on it.|
+|2026-10-30 / Tier 1 / 632-confirmation|Confirm selected R_6_3 on512 fresh paired groups against K0, own null and references, using exact one-sided McNemar and unchanged joint/count rule.|CANDIDATE: floors 324/354/325/332/311; joints 282/512; corners 90/512 versus K018 and null9; pK0=8.2670125e-14, pnull=9.997877e-19; S2=57.0, E8=0.1833, occ1–4/5–8=0.0138889/0.0555556. Weights {'Context': 3, 'Heavy': -2, 'Letter-dependent': -1}; not a solver result.|
+|2026-10-30 / Tier 1 / 632-validation|Physical re-encryption/decode, deterministic packet/null replay, slow counters and an empty saved-row rebuild should reproduce every declared statistic.|PASS: 14024 packets replayed, 2592148 original characters independently encoded/decoded, 7012 null constraints, 16 slow blocks, all saved tables and 310 finalizers rebuilt canonically; synthetic-only, no Eye fitting, readable unknown text or recovery-gate credit. [Receipts](../results/action_strength_dose_v2_20261030/REPLAY.json).|
+
+NEXT: Independently replicate R_6_3 on new English and Finnish public books with the same frozen floors, corner rule and protected-block null.
 
 ## Step621 action-strength dose — binding whole-rule power stop
 
@@ -16160,3 +16172,122 @@ Across these saved synthetic groups, only one LF4 group had a return run of at l
 | 2026-10-30 / Tier 1 / selected top-two census | Recount step 598's 256 paired LF4/K0 synthetic blocks using the two largest return pairs separately in each group. | Selected T2 ≥29/66: 1/256 in each family; fixed E1/W1+E4/E5 D2 ≥29/66: 0/256 in each. LF4−K0 mean T2 −.00628, paired bootstrap 95% [−.01532, +.00278]. | Descriptive, exploratory; fixed book quotas/reuse limit CP assumptions, step 598 control ordering failed; no Eye input or family-weight update. [Report](TOP_TWO_PAIR_CONCENTRATION_CENSUS_20261030.md). |
 
 The selected top-two threshold was reached once in each family, while the two fixed roles never reached it. This saved-cohort comparison is descriptive and does not establish an Eye mechanism or a meaningful difference between the families.
+
+
+## Step 632 delivery administrative handoffs
+
+Copied only for lane-one ledger duty after the research seal; no incoming research content informed this run.
+
+### Administrative intake: step623_IDEAS_ROWS.md
+
+| 2026-10-30 / Tier 1 / step623 fresh controlled continuation | Frozen 23/25/27 paired synthetic thresholds; complete pre-main packet, power and pilot source/core checks; 128 fresh blocks. | LF4_CORNER_LEAD_AT23: LF4 16/128 vs K0 4/128, 16/4 discordances, p=.005909; joint 55/128 vs 95/128. | Conditional public-book/source/key law; no family preference, threshold change, weights or recovery credit. [Report](TRIANGLE_THRESHOLD_FORWARD_TEST_20261030.md). |
+
+A fresh packet-controlled test found more LF4 corners at support 23, while LF4 passed fewer five-floor joints than K0. All pilot checks preceded the fresh main and all 256 main packets replayed physically; the earlier exploratory cohort and its late-audit qualification remain separate.
+
+| 2026-10-30 / Tier 1 / step623 fresh triangle thresholds | Frozen paired K0/LF4-TC6 source and key law; fresh 128 blocks, physical 24-support sensitivity packet, exact McNemar at 23. | INCOMPLETE: pilot source-pair audit late; exploratory LF4_CORNER_LEAD_AT23: 14/128 versus 6/128; 12 LF4-only/4 K0-only, p=.0384064. Five-floor joints 65/128 versus 93/128; 25/27 corner contrasts secondary. | Conditional synthetic source/book/key law only; no family preference, weights or recovery credit. [Report](TRIANGLE_THRESHOLD_FORWARD_TEST_20261030.md). |
+
+A complete synthetic packet with certified maximum support 24 passes the joint at 23 and fails at 25 and 27, and all main packets replay physically. The frozen 23 test gives a nominal corner increase while LF4 has a lower joint rate, but the full pilot source-pair audit ran after main, so the result remains exploratory; recurring books and shared source/discovery limit generalization.
+
+### Administrative intake: step625_IDEAS_ROWS.md
+
+| 625 immediate tape forward | 1 | FAILED_CONTROL: pilot calibration passed, but keyed physical reversed-arm contrast and failure branches were not rehearsed before pilot; main is descriptive only. | [Report](IMMEDIATE_TAPE_STRENGTH_FORWARD_20261030.md) |
+
+A fresh synthetic comparison found lower late occupancy for core8 than TC4, but the prespecified control sequence was incomplete, so it cannot support a formal reduction verdict. All main packets round-tripped and eight balanced blocks regenerated and recounted successfully.
+
+
+## Step 632 delivery administrative handoffs
+
+Copied only for lane-one ledger duty after the research seal; no incoming research content informed this run.
+
+### Administrative intake: step602_IDEAS_ROWS.md
+
+|2026-10-30 / Tier1 /602-budget-instrument|Fresh paired K0/QT_TC6_3 protected null at512/2048/8192/32768,4 streams; frozen16-contrast whole-parent simultaneous bands and margins5/.10/.10/.05.|UNPOWERED; pilot8paired parents,256null calls,0FAIL; minimum n32 planted power0.0465; runtime PASS; main0/32.|Original-H invariant/path consumers pass;4paired empty regenerations exact; no Eye fit/readable text/mixing/pvalue/recovery/weight credit. [Report](PROTECTED_NULL_BUDGET_STABILITY_20261030.md)|
+
+Step602 measured excluded-pilot budget sensitivity under the unchanged protected-block null and checked every literal PRNG continuation against a from-start run. The binding pilot gate is UNPOWERED; no main carriers were generated, and the result supplies no mixing or Eye inference.
+
+NEXT: Design a larger whole-parent budget-sensitivity instrument with conservative rare-event power for the protected null, freezing a fresh study before draws.
+
+### Administrative intake: step612_IDEAS_ROWS.md
+
+# Step 612 — Tier 1 handoff
+
+The new estimator passed 47 of 48 comparisons with exact probabilities from persistent keys. One required precision check failed and the independent-key support bound remained unresolved, so no family probabilities or readable unknown text were produced.
+
+|ID|Tier|Idea and scope|Result|Weights|Evidence|
+|---|---|---|---|---|---|
+|612|1|Synthetic one-step mask likelihood; K0, LF4-TC6, QT_TC6_3; no Eye fit|FAILED_CONTROL; T1 exact zeros 2/16, other bounds incomplete; T2 supported in 16/16 independent-key units; pilot/main barred|none|[Report](MASK_RARE_EVENT_ADAPTED_20261030.md); [census](../results/mask_rare_event_adapted_20261030/CENSUS_RESULT.json); [controls](../results/mask_rare_event_adapted_20261030/CONTROL_TABLE.json)|
+|612a|1|Exact one-step conditional-mass estimator and independent-key support qualification|Control gate FAILED_CONTROL; no iid-to-physical support inference; computational retry deviation documented|none|[Theory](../results/mask_rare_event_adapted_20261030/ADAPTED_THEORY.md); [audit](../results/mask_rare_event_adapted_20261030/BOUND_AUDIT.md); [replay](../results/mask_rare_event_adapted_20261030/REPLAY.json)|
+
+NEXT: Build a factorized exact independent-K0 T1 support census that bounds the fresh-key expected path count before another likelihood gate.
+
+### Administrative intake: step624_IDEAS_ROWS.md
+
+# Step 624 pending Tier 1 row
+
+| Date / Tier | Hypothesis | Result |
+|---|---|---|
+| 2026-10-30 / Tier 1 / 624 fine NAT donor-position doses | Compare paired 40–100% doses under K0 and LF4-TC6 with independent validation. | **FAILED_CONTROL:** separate independent literal-map and alternate lag/run audit was first implemented after main and omitted from the pilot forecast; its later pass cannot repair prospective chronology. Exploratory K0 five-floor counts 0/1/0/2/5/16 and LF4-TC6 0/0/0/1/1/8 of 32 at 40/60/70/80/90/100%; K0 endpoint +16/−0, p=0.00001526. No clean verdict or gate credit. [Report](FINE_INHERITANCE_DOSE_FORWARD_20261030.md). |
+
+Synthetic results show more joint-floor passes at the highest donor-position dose, though the counts are not monotonic across intermediate doses. A required independent check was added too late for the prospective pilot and runtime gate, so the result remains exploratory despite passing the later audit.
+
+### Administrative intake: step626_IDEAS_ROWS.md
+
+| 2026-10-30 / 626, queue684 | 1 | Saved-book sensitivity on corrected nonpilot populations | COMPLETE_BOOK_SENSITIVITY: 515 384, 570 56 matched nonpilot pairs, 582 64 blocks × five arms; 816 physical round trips. Largest standardized five-floor deletion effect 5.758 percentage points (582 K0, English 1400); matched 582 corner and six-floor rankings reverse under some deletions. | [Report](BOOK_LEVERAGE_NONPILOT_CENSUS_20261030.md); [tables](../results/book_leverage_nonpilot_census_20261030/TABLES.json); [rebuild](../results/book_leverage_nonpilot_census_20261030/REBUILD.json) |
+
+Deleting a single reused book can change the apparent ordering of several matched synthetic model summaries, especially sparse corner rates. These estimates condition on the saved books and trials, and 570's historical included-pilot exposure and the current development exposure limit any interpretation as fresh evidence.
+
+### Administrative intake: step627_IDEAS_ROWS.md
+
+# Step 627 handoff
+
+| Tier | Idea | Result | Evidence |
+|---|---|---|---|
+| 1 | Remove only LF4_TC6's transient guard on fresh paired public-book sources and keys | GUARD_EFFECT_UNRESOLVED: triangle 25/128 in each arm, 4 discordances each way, exact p=1.0; NG 3,153 adjacent doubles versus 0 guarded. Structural joints 24/128 in both arms, legal joints 0/128 NG versus 24/128 guarded. | [Report](LF4_GUARD_REMOVAL_FORWARD_20261030.md) |
+
+The guard intervention did not resolve a change in triangle support in this synthetic study, though removing it produced adjacent doubles in every NG packet. All 256 original packets passed independent physical replay and eight balanced blocks passed regeneration and independent recount; bootstrap grouping was corrected after the main run, and individual rejected key proposals are not archived by the shared factory.
+
+### Administrative intake: step628_IDEAS_ROWS.md
+
+| Tier | Item | Result | Evidence |
+|---|---|---|---|
+| 1 | Independent finite-cap completion success bound | REPLICATION_AGREES: 360/360 finite and 48/48 N83 cells match pinned numerical receipts; 253 and 32 informative respectively. Full endpoint/packet laws and N83 placement minima independently reconstructed. | `notes/COMPLETION_BOUND_FORWARD_REPLICATION_20261030.md` |
+
+An independent synthetic rebuild reproduced the finite success and conditional-TV certificates, including failures, weighted placements and short-body N83 injection minima. The result does not test the Eye messages or establish production, mixing, or longer-body claims.
+
+### Administrative intake: step629_IDEAS_ROWS.md
+
+# Step 629 pending Tier 1 rows
+
+| Task | Result | Evidence and limitation |
+|---|---|---|
+| Fresh QT_TC6_3 versus K0 corner precision | ADVANTAGE_UNRESOLVED | 256 matched synthetic blocks; C 16 versus 14, QT-only/K0-only 15/13, exact one-sided p=.425277; J 55 versus 116. The corrected unshifted-queue fault test was performed after main rather than before pilot. |
+
+The fresh comparison did not establish a QT corner advantage, and QT met the joint structural floors in fewer cases. Physical replay and independent rebuilding passed, with the control-order deviation documented in the full report.
+
+### Administrative intake: step630_IDEAS_ROWS.md
+
+| 2026-10-30 / Tier1 / 630-first-event-H | First-event hazard distributions on authenticated saved 597/598 cohorts, independent dual counters and seed replay. | COMPLETED, with documented post-output harness corrections: 832 carriers, 770 finite, 62 positive infinity, 0 undefined; family placement at or above 175/124 ranges 29–47/64 in 597 and 115–176/256 in 598. No Eye input, readable text, model exclusion or recovery credit. | [Report](SAVED_FIRST_EVENT_H_CENSUS_20261030.md) |
+
+First-return hazard ratios vary widely and sometimes are infinite, even within the same saved synthetic family; the results retain all of those cases. The published Eye ratio is a descriptive reference only, and the reused books and historical exploratory chronology limit inference.
+
+### Administrative intake: step631_IDEAS_ROWS.md
+
+| 631 | Tier 1 | Saved LF4/K0 conditional passage-position graph census | FAILED_CONTROL (ordering), exploratory 512-carrier census: K0 median R/J/M 319/62/260; LF4 244/36/206; paired mean difference −86.89/−21.72/−65.16. Eight seed-replayed blocks and all 512 BFS partitions match. | [Report](SAVED_REPEAT_MAP_SIZE_CENSUS_20261030.md) |
+
+The saved synthetic LF4 graphs generally cover fewer positions than their matched K0 graphs under the same discovery procedure. These are conditional graph hypotheses, and the control-ordering defect and reused books prevent treating the census as a controlled family confirmation.
+
+### Administrative intake: step633_IDEAS_ROWS.md
+
+| Step | Tier | Experiment | Result | Limits and receipt |
+|---|---|---|---|---|
+| 633 | 1 | Fresh DICE24 versus protected-null C5 corner, rotated within-language books | **FAILED_CONTROL**: incomplete actual-runner fault and budget-stop injection was discovered after the excluded pilot began; pilot stopped, no main and no replication verdict. | Exact n=256 instrument power .98387145; symmetric size .03676334. [Report](DICE24_CORNER_FORWARD_REPLICATION_20261030.md). |
+
+The planned comparison did not reach its main sample because the preflight checklist incorrectly accepted surrogate checks before pilot generation. The power instrument passed, but neither the incomplete pilot nor the historical control establishes a fresh replication.
+
+### Administrative intake: step634_IDEAS_ROWS.md
+
+| Tier | Step | Finding | Limits |
+|---|---|---|---|
+| 1 | 634 DICE24 gate anatomy | On the 128 saved matched blocks, DICE24/null J5 = 97/103, R = 32/4 and C5 = 23/4; paired C5 original-only/null-only = 22/3. S2 and late-return individual gates both show contrasts, while early occupancy favors nulls. | Exposed synthetic census; overlapping failures, fixed books and feasibility-conditioned null without a mixing certificate; no Eye fit, recovery-gate credit or causal conclusion. |
+
+The saved DICE24 corner difference appears in more than one return condition and becomes 23 original versus 4 null corners when the conditions are combined. Independent lag and graph recounts, eight-block physical replay and seed regeneration reproduced the saved results; the prior ordering qualification and null limitations still apply.

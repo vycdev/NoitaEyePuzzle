@@ -1,0 +1,50 @@
+{
+  "binding": {
+    "K0_corner_rate": 0.015625,
+    "arm_and_K0_joint_rate": 0.3984375,
+    "arm_corner_rate": 0.140625,
+    "corner_rule_power": 0.9844702657016624,
+    "count_only_power": 0.9844702657016621,
+    "joint_condition_power": 0.948228708195083,
+    "meets_80_percent": true,
+    "method": "Exact finite binomial summation with integer McNemar rejection cutoffs; conditional independence of K0/null corners given shared arm count; independent Bin(512,51/128) arm/K0 joints and independent corner/joint draws; double precision probabilities. Joint condition JK-JA<=25; no extra interval conjunction.",
+    "n": 512,
+    "null_corner_rate": 0.0078125,
+    "threshold": 56,
+    "whole_rule_power": 0.9335029683027575
+  },
+  "calculated_before_selection": true,
+  "report_only": [
+    {
+      "K0_corner_rate": 0.015625,
+      "arm_and_K0_joint_rate": 0.3984375,
+      "arm_corner_rate": 0.125,
+      "corner_rule_power": 0.8731682866481181,
+      "count_only_power": 0.8731682866481181,
+      "joint_condition_power": 0.948228708195083,
+      "meets_80_percent": true,
+      "method": "Exact finite binomial summation with integer McNemar rejection cutoffs; conditional independence of K0/null corners given shared arm count; independent Bin(512,51/128) arm/K0 joints and independent corner/joint draws; double precision probabilities. Joint condition JK-JA<=25; no extra interval conjunction.",
+      "n": 512,
+      "null_corner_rate": 0.0078125,
+      "threshold": 56,
+      "whole_rule_power": 0.8279632364852589
+    },
+    {
+      "K0_corner_rate": 0.015625,
+      "arm_and_K0_joint_rate": 0.3984375,
+      "arm_corner_rate": 0.109375,
+      "corner_rule_power": 0.5208853156606902,
+      "count_only_power": 0.5208853156606901,
+      "joint_condition_power": 0.948228708195083,
+      "meets_80_percent": false,
+      "method": "Exact finite binomial summation with integer McNemar rejection cutoffs; conditional independence of K0/null corners given shared arm count; independent Bin(512,51/128) arm/K0 joints and independent corner/joint draws; double precision probabilities. Joint condition JK-JA<=25; no extra interval conjunction.",
+      "n": 512,
+      "null_corner_rate": 0.0078125,
+      "threshold": 56,
+      "whole_rule_power": 0.49391840998672426
+    }
+  ],
+  "required_power": 0.8,
+  "selection_runs_regardless": true,
+  "status": "POWERED"
+}

@@ -1,3 +1,0 @@
-| 2026-10-30 / Tier1 / 630-first-event-H | First-event hazard distributions on authenticated saved 597/598 cohorts, independent dual counters and seed replay. | COMPLETED, with documented post-output harness corrections: 832 carriers, 770 finite, 62 positive infinity, 0 undefined; family placement at or above 175/124 ranges 29–47/64 in 597 and 115–176/256 in 598. No Eye input, readable text, model exclusion or recovery credit. | [Report](../SAVED_FIRST_EVENT_H_CENSUS_20261030.md) |
-
-First-return hazard ratios vary widely and sometimes are infinite, even within the same saved synthetic family; the results retain all of those cases. The published Eye ratio is a descriptive reference only, and the reused books and historical exploratory chronology limit inference.
