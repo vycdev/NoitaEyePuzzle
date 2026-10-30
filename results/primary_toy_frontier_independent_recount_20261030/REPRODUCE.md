@@ -45,3 +45,21 @@ for r in rows: print(r['arm'],r['positive'],r['absent'],r['observed'],[(round(x[
 print('key-cells',sum(c['keys'] for c in readrows(P/'CELLS.jsonl')),'words-per-arm',sum(a**8 for n,a,arm in CELLS),'draws',sum(c['draws'] for c in readrows(P/'CELLS.jsonl')))
 PY
 ```
+
+## Completed continuation
+
+The first engineering fixture invocation had a filename collision, fixed before the final freeze. The final run uses the same physics and parameters, and a separate output namespace. It was conducted after the first producer comparison had already exposed the values. The final tested comparison itself reads the seven input files listed in `INPUT_SHA256.txt`, the exact 36-cell list in `continuation_final/CELLS.jsonl`, and the eight IDs in `pipeline409.py`. The selected list covers 143 positive GROUPS and PREDICTIONS rows and eight original HELDOUT rows. `continuation_final/CODE_SEAL.sha256`, `PRECHECK.json`, `PILOT.json`, `CELL_SEAL.json`, `TRANSFER_SEAL.json`, `REPLAY.json`, `COMPARISON.json`, `VERDICT.txt`, and `CLOCK.jsonl` record the final run.
+
+From the root, after compiling the original two executables and running `pipeline409.py prep` as above, reproduce the continuation in fresh task-owned generated storage:
+
+```sh
+D=results/primary_toy_frontier_independent_recount_20261030
+TMPDIR="$PWD/$D/generated/tmp" clang++ -O3 -std=c++17 "$D/wrong_order409.cpp" -o "$D/generated/wrong_order409"
+rm -rf "$D/generated/continuation_final_artificial" "$D/generated/continuation_final_reconstruction"
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 /Users/vycdev/eyeloop/venv/bin/python "$D/continuation_final409.py" fixture
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 /Users/vycdev/eyeloop/venv/bin/python "$D/continuation_final409.py" pilot
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 /Users/vycdev/eyeloop/venv/bin/python "$D/continuation_final409.py" census
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 /Users/vycdev/eyeloop/venv/bin/python "$D/continuation_final409.py" transfer
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 /Users/vycdev/eyeloop/venv/bin/python "$D/continuation_final409.py" replay
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 /Users/vycdev/eyeloop/venv/bin/python "$D/continuation_final409.py" compare
+```

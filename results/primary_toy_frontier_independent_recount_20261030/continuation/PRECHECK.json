@@ -1,0 +1,75 @@
+{
+  "all_prose_statuses": "PASS",
+  "artificial_namespace_start": 409000000,
+  "comparison_mutations": {
+    "duplicate_cell": {
+      "rehashed_sha256": "26deb1351c3f8afafbe95d4d1bfcceb39f76532759d4e2168b8bea43088aa162",
+      "rejected": true
+    },
+    "duplicate_prediction": {
+      "rehashed_sha256": "082466ec2f267e5b56207903577db6a9f41733bf13c7033418b0b749b5544b13",
+      "rejected": true
+    },
+    "fit": {
+      "rehashed_sha256": "a278589e9175af8ea5eff407b862b628c488a110fabf7979eaaee6f9669b7ab1",
+      "rejected": true
+    },
+    "missing_cell": {
+      "rehashed_sha256": "29ac64bacb14de24dbf7c4b2f2fca1983c34cd2fcf0987eb9dc528adeebda196",
+      "rejected": true
+    },
+    "missing_prediction": {
+      "rehashed_sha256": "59b7cfda34721b3b46b5e2d2ac19659fc5c4c70ef920161a832db6bb8c1d2a80",
+      "rejected": true
+    },
+    "pmf": {
+      "rehashed_sha256": "a6b33aed90772e531d8c10f86fe45c2f885ba7cef4c8e845a522d6b7f75de73f",
+      "rejected": true
+    },
+    "swapped_arm": {
+      "rehashed_sha256": "65bbc6c7621520a30d11dfcc86666906d4389192944fe500ddebd13c736994ed",
+      "rejected": true
+    },
+    "transfer": {
+      "rehashed_sha256": "603cca6b2adc9e721061d5b6a5ded78fdf1cd030f9738f12839c81cd091e11df",
+      "rejected": true
+    },
+    "wrong_order": {
+      "rehashed_sha256": "3f6580da7149e821e9cacdc227bb967e47d7023d563f854ff9ea833ee6f70cf4",
+      "rejected": true
+    }
+  },
+  "empty_rebuild": "PASS",
+  "physical_precheck": {
+    "active_exclusions": 47736,
+    "core_differences": 528,
+    "noncommuting_sites": 1306,
+    "relabel_steps": 621600,
+    "steps": 621600,
+    "wrong_order_detected": 279720
+  },
+  "scope": "Wrong-order physical detector exercised by precheck409; comparator mutation checks consequential changed value.",
+  "transfer_boundary_inside_outside": [
+    [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  ],
+  "zero_denominators": "PASS"
+}
