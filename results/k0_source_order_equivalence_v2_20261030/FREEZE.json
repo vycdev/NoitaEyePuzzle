@@ -1,0 +1,13 @@
+{
+ "start_utc":"2026-10-30T07:17:29Z", "awake_limit_seconds":10800,
+ "arms":"NAT, WSH word permutation, LSH character permutation installed in both book caches as step 560; INDEP retains factory positions 0..24 then independent random same-book windows per body, removing all post-opening factory copying and edits",
+ "pairing":"48 EN and 48 FI trials, namespace 569000000 upward, matched factory and key trial; first 16 included in main; raise to 192 balanced if minimum S2 TOST power at zero is below .8 and time permits",
+ "rng":"step 560 SHA256 counter Fisher-Yates; arm shuffle seed 569000000:trial:arm; independent starts 569000000:trial:INDEP; TB3 edit namespace 271000000; RA12/K0",
+ "metrics":"S2, E8, occupancy 1-4 and 5-8 rates, late minus early (5-8 minus 1-4), six floor indicators and joint floor; occupancy normalized by actual opportunities",
+ "margins":{"S2":8,"E8":0.03,"occupancy_1_4":0.015,"occupancy_5_8":0.015,"late_minus_early":0.015},
+ "inference":"paired mean differences, t 95% confidence intervals and two-sided paired t, exact two-sided sign test excluding ties, TOST alpha .05 with one-sided paired t tests; median and percentile bootstrap 95% interval, 2000 resamples, seed 569000001; floors descriptive only",
+ "power":"first 16 pairs sample SD, TOST power at true difference zero, noncentral t integration using exact common variance; compute detectable 80% power equivalence margin at selected n; no margin changes",
+ "verdict":"ORDER_IRRELEVANT if both WSH and LSH TOST pass; ORDER_MATTERS if either paired t p<.05 and its point estimate lies outside margin; otherwise UNRESOLVED; if S2 power remains below .8 report UNPOWERED alongside observed verdict. INHERITANCE_CARRIES_S2 if NAT-INDEP mean >=15 and paired t p<.01; INHERITANCE_NOT_NEEDED if TOST passes, else UNRESOLVED. Occupancy rise if median late-minus-early >=.03",
+ "controls":"identity NAT canonical equality excluding arm and seed; WSH words and LSH characters preserved; INDEP cross-body exact >=16-character run coverage after position 25, report chance matches and source interval overlap; scorer matches 515 first eight; canonical sorted JSON comparison",
+ "replay":"empty generated/rebuild directory, regenerate all selected groups, compare all score rows and deterministic tables by canonical JSON; checkpoint each stage"
+}

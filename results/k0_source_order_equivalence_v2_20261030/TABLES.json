@@ -1,0 +1,413 @@
+{
+  "n": 192,
+  "arms": {
+    "NAT": {
+      "S2": {
+        "median": 77.5,
+        "median_95_bootstrap": [
+          71.0,
+          86.0
+        ]
+      },
+      "E8": {
+        "median": 0.4166666666666667,
+        "median_95_bootstrap": [
+          0.3960312615612283,
+          0.44610281923714756
+        ]
+      },
+      "occupancy_1_4": {
+        "median": 0.09722222222222222,
+        "median_95_bootstrap": [
+          0.09027777777777778,
+          0.10416666666666667
+        ]
+      },
+      "occupancy_5_8": {
+        "median": 0.1111111111111111,
+        "median_95_bootstrap": [
+          0.10416666666666667,
+          0.1284722222222222
+        ]
+      },
+      "late_minus_early": {
+        "median": 0.024305555555555546,
+        "median_95_bootstrap": [
+          0.010416666666666668,
+          0.041666666666666664
+        ]
+      },
+      "floors": {
+        "passages": 183,
+        "extras": 190,
+        "max_offsets": 189,
+        "closures": 178,
+        "noncommuting": 187,
+        "triangle_agreements": 97
+      },
+      "joint_true": 92,
+      "joint_unknown": 0,
+      "occupancy_rise": false
+    },
+    "WSH": {
+      "S2": {
+        "median": 80.0,
+        "median_95_bootstrap": [
+          76.0,
+          86.0
+        ]
+      },
+      "E8": {
+        "median": 0.43050193050193053,
+        "median_95_bootstrap": [
+          0.3982154476834982,
+          0.45403857745629894
+        ]
+      },
+      "occupancy_1_4": {
+        "median": 0.09722222222222222,
+        "median_95_bootstrap": [
+          0.08680555555555555,
+          0.11458333333333333
+        ]
+      },
+      "occupancy_5_8": {
+        "median": 0.125,
+        "median_95_bootstrap": [
+          0.11805555555555555,
+          0.1388888888888889
+        ]
+      },
+      "late_minus_early": {
+        "median": 0.013888888888888895,
+        "median_95_bootstrap": [
+          0.0,
+          0.027777777777777776
+        ]
+      },
+      "floors": {
+        "passages": 181,
+        "extras": 187,
+        "max_offsets": 190,
+        "closures": 180,
+        "noncommuting": 187,
+        "triangle_agreements": 85
+      },
+      "joint_true": 84,
+      "joint_unknown": 0,
+      "occupancy_rise": false
+    },
+    "LSH": {
+      "S2": {
+        "median": 80.5,
+        "median_95_bootstrap": [
+          76.0,
+          85.5
+        ]
+      },
+      "E8": {
+        "median": 0.4081088472583071,
+        "median_95_bootstrap": [
+          0.38509316770186336,
+          0.4348484848484848
+        ]
+      },
+      "occupancy_1_4": {
+        "median": 0.10416666666666667,
+        "median_95_bootstrap": [
+          0.09027777777777778,
+          0.1111111111111111
+        ]
+      },
+      "occupancy_5_8": {
+        "median": 0.11805555555555555,
+        "median_95_bootstrap": [
+          0.09722222222222222,
+          0.13194444444444445
+        ]
+      },
+      "late_minus_early": {
+        "median": 0.0069444444444444475,
+        "median_95_bootstrap": [
+          -0.0069444444444444475,
+          0.02083333333333333
+        ]
+      },
+      "floors": {
+        "passages": 176,
+        "extras": 180,
+        "max_offsets": 181,
+        "closures": 174,
+        "noncommuting": 180,
+        "triangle_agreements": 94
+      },
+      "joint_true": 90,
+      "joint_unknown": 0,
+      "occupancy_rise": false
+    },
+    "INDEP": {
+      "S2": {
+        "median": 63.5,
+        "median_95_bootstrap": [
+          58.5,
+          70.5
+        ]
+      },
+      "E8": {
+        "median": 0.43861331871745685,
+        "median_95_bootstrap": [
+          0.4155844155844156,
+          0.4746449418301141
+        ]
+      },
+      "occupancy_1_4": {
+        "median": 0.09027777777777778,
+        "median_95_bootstrap": [
+          0.0763888888888889,
+          0.09722222222222222
+        ]
+      },
+      "occupancy_5_8": {
+        "median": 0.09027777777777778,
+        "median_95_bootstrap": [
+          0.0798611111111111,
+          0.10425347222222175
+        ]
+      },
+      "late_minus_early": {
+        "median": 0.0069444444444444475,
+        "median_95_bootstrap": [
+          0.0,
+          0.020833333333333322
+        ]
+      },
+      "floors": {
+        "passages": 0,
+        "extras": 0,
+        "max_offsets": 0,
+        "closures": 0,
+        "noncommuting": 0,
+        "triangle_agreements": 0
+      },
+      "joint_true": 0,
+      "joint_unknown": 0,
+      "occupancy_rise": false,
+      "cross_body_coverage": {
+        "covered": 243,
+        "denominator": 590016,
+        "source_interval_overlap": 41
+      }
+    }
+  },
+  "contrasts": {
+    "WSH": {
+      "S2": {
+        "mean": -3.3125,
+        "ci95": [
+          -8.223014199126009,
+          1.5980141991260082
+        ],
+        "paired_t_p": 0.1849170664811312,
+        "sign_p": 0.6642959893958238,
+        "positive": 92,
+        "negative": 99,
+        "tost_p": 0.030618312679732067,
+        "equivalent": true
+      },
+      "E8": {
+        "mean": 0.0024822369291556366,
+        "ci95": [
+          -0.01890446408376395,
+          0.023868937942075223
+        ],
+        "paired_t_p": 0.8191660644686654,
+        "sign_p": 0.34817116713181917,
+        "positive": 89,
+        "negative": 103,
+        "tost_p": 0.0059749057686026095,
+        "equivalent": true
+      },
+      "occupancy_1_4": {
+        "mean": -0.009620949074074072,
+        "ci95": [
+          -0.021500591665965324,
+          0.0022586935178171806
+        ],
+        "paired_t_p": 0.11182185755461757,
+        "sign_p": 0.13907617727643098,
+        "positive": 81,
+        "negative": 102,
+        "tost_p": 0.1864578014675739,
+        "equivalent": false
+      },
+      "occupancy_5_8": {
+        "mean": -0.0018084490740740745,
+        "ci95": [
+          -0.015290563025587312,
+          0.011673664877439162
+        ],
+        "paired_t_p": 0.7916183558083406,
+        "sign_p": 1.0,
+        "positive": 92,
+        "negative": 92,
+        "tost_p": 0.02754708568152491,
+        "equivalent": true
+      },
+      "late_minus_early": {
+        "mean": 0.007812499999999999,
+        "ci95": [
+          -0.007580417164920641,
+          0.02320541716492064
+        ],
+        "paired_t_p": 0.3180447468315177,
+        "sign_p": 0.1902914841459104,
+        "positive": 104,
+        "negative": 85,
+        "tost_p": 0.17910283984328454,
+        "equivalent": false
+      }
+    },
+    "LSH": {
+      "S2": {
+        "mean": -2.578125,
+        "ci95": [
+          -7.6891828197373195,
+          2.5329328197373195
+        ],
+        "paired_t_p": 0.32101876061920603,
+        "sign_p": 0.46707926387408544,
+        "positive": 89,
+        "negative": 100,
+        "tost_p": 0.01886148681428664,
+        "equivalent": true
+      },
+      "E8": {
+        "mean": 0.012789093754197746,
+        "ci95": [
+          -0.008738573632775635,
+          0.034316761141171125
+        ],
+        "paired_t_p": 0.24273920197990478,
+        "sign_p": 0.4273545893965868,
+        "positive": 102,
+        "negative": 90,
+        "tost_p": 0.05823196967579544,
+        "equivalent": false
+      },
+      "occupancy_1_4": {
+        "mean": -0.00557002314814815,
+        "ci95": [
+          -0.018321859725388842,
+          0.0071818134290925414
+        ],
+        "paired_t_p": 0.3900019865141486,
+        "sign_p": 0.295352405876935,
+        "positive": 82,
+        "negative": 97,
+        "tost_p": 0.07315408527555657,
+        "equivalent": false
+      },
+      "occupancy_5_8": {
+        "mean": 0.00394241898148148,
+        "ci95": [
+          -0.00923884522994689,
+          0.017123683192909852
+        ],
+        "paired_t_p": 0.5559222185357933,
+        "sign_p": 0.6609484635151927,
+        "positive": 97,
+        "negative": 90,
+        "tost_p": 0.049816765444063105,
+        "equivalent": true
+      },
+      "late_minus_early": {
+        "mean": 0.009512442129629628,
+        "ci95": [
+          -0.007275691121833813,
+          0.026300575381093066
+        ],
+        "paired_t_p": 0.26512863643770995,
+        "sign_p": 0.21977161105088094,
+        "positive": 105,
+        "negative": 87,
+        "tost_p": 0.25993430105891663,
+        "equivalent": false
+      }
+    },
+    "INDEP": {
+      "S2": {
+        "mean": 14.364583333333334,
+        "ci95": [
+          12.977527674873093,
+          15.751638991793575
+        ],
+        "paired_t_p": 6.298763361915784e-50,
+        "sign_p": 9.262560194799192e-44,
+        "positive": 181,
+        "negative": 8,
+        "tost_p": 0.9999999999999999,
+        "equivalent": false
+      },
+      "E8": {
+        "mean": -0.014616851651111823,
+        "ci95": [
+          -0.023085312651987933,
+          -0.006148390650235714
+        ],
+        "paired_t_p": 0.0008076767150721533,
+        "sign_p": 0.02501609692725938,
+        "positive": 80,
+        "negative": 112,
+        "tost_p": 0.00021550909947071166,
+        "equivalent": true
+      },
+      "occupancy_1_4": {
+        "mean": 0.010886863425925928,
+        "ci95": [
+          0.009058867282765937,
+          0.01271485956908592
+        ],
+        "paired_t_p": 2.472890596259172e-24,
+        "sign_p": 9.596243937526397e-23,
+        "positive": 135,
+        "negative": 19,
+        "tost_p": 7.656656197458302e-06,
+        "equivalent": true
+      },
+      "occupancy_5_8": {
+        "mean": 0.023184317129629633,
+        "ci95": [
+          0.020650356782142887,
+          0.02571827747711638
+        ],
+        "paired_t_p": 3.844699155701464e-43,
+        "sign_p": 1.1665636106301007e-40,
+        "positive": 170,
+        "negative": 8,
+        "tost_p": 0.9999999993136744,
+        "equivalent": false
+      },
+      "late_minus_early": {
+        "mean": 0.012297453703703701,
+        "ci95": [
+          0.009339670587447854,
+          0.015255236819959548
+        ],
+        "paired_t_p": 3.428598661089851e-14,
+        "sign_p": 1.5654765248120866e-10,
+        "positive": 127,
+        "negative": 44,
+        "tost_p": 0.03654124662039328,
+        "equivalent": true
+      }
+    }
+  },
+  "verdicts": {
+    "S2": "ORDER_IRRELEVANT",
+    "E8": "UNRESOLVED",
+    "occupancy_1_4": "UNRESOLVED",
+    "occupancy_5_8": "ORDER_IRRELEVANT",
+    "late_minus_early": "UNRESOLVED",
+    "inheritance": "UNRESOLVED"
+  }
+}

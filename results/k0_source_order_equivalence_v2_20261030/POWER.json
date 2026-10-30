@@ -1,0 +1,31 @@
+{
+  "n_pilot": 16,
+  "contrasts": {
+    "WSH": {
+      "mean": 6.0625,
+      "sd": 38.53910351837469,
+      "power_n96": 0.29200405776142835,
+      "power_n192": 0.7780151291996174,
+      "detectable_margin_80pct": 8.168270015596098
+    },
+    "LSH": {
+      "mean": -3.5625,
+      "sd": 30.517686128975548,
+      "power_n96": 0.6346683693381088,
+      "power_n192": 0.951686262509867,
+      "detectable_margin_80pct": 6.468149951485865
+    },
+    "INDEP": {
+      "mean": 17.4375,
+      "sd": 10.689363872560424,
+      "power_n96": 0.9999999824717785,
+      "power_n192": 0.999999999990022,
+      "detectable_margin_80pct": 2.2655848848275153
+    }
+  },
+  "selected_n": 192,
+  "selection": "192 if any S2 contrast power below .8 at 96",
+  "unpowered_contrasts": [
+    "WSH"
+  ]
+}
