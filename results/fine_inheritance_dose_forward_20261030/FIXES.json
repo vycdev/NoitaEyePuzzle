@@ -1,0 +1,32 @@
+[
+  {
+    "stage": "first pre-pilot controls",
+    "bug": "Historical 592 archives encode dose as indices 0..4; adapter incorrectly looked for 100.",
+    "failure": "StopIteration before historical endpoint replay; no pilot generated.",
+    "fix": "Map index 4 to 100 percent in historical adapter only; preserve first packet and rerun all controls once."
+  },
+  {
+    "stage": "second pre-pilot controls",
+    "bug": "Historical 592 compact rows predate selected_count and tail_count fields required by the report writer.",
+    "failure": "KeyError in full physical endpoint report rehearsal; no pilot generated.",
+    "fix": "Populate endpoint counts directly from the physically replayed archive packet; rerun complete controls once."
+  },
+  {
+    "stage": "pre-pilot audit of writer coverage",
+    "bug": "Gate outcomes had been checked as return values but had no shared JSON/Markdown writer on the live path.",
+    "failure": "Requirement gap detected before pilot; no pilot generated.",
+    "fix": "Add shared serialized gate writer, call it in the pilot gate, rehearse pass, failed-control, unpowered, budget-stop and empty main JSON/Markdown, and rerun full controls."
+  },
+  {
+    "stage": "pre-pilot full-packet audit",
+    "bug": "Primary decision writer allowed a 32-ID input lacking non-primary dose/family rows; prior endpoint fixture did not exercise full physical packet.",
+    "failure": "Requirement gap detected before pilot; no pilot generated.",
+    "fix": "Full report rejects any missing dose/family row; test complete physical 12-row packet, 384-row sensitivity and a one-row deletion through real JSON/Markdown writers; rerun all controls."
+  },
+  {
+    "stage": "pre-pilot protocol audit",
+    "bug": "The common five-floor onset corner C5 was omitted while the historical six-floor C6 was present.",
+    "failure": "Requirement gap detected before pilot; no pilot generated.",
+    "fix": "Freeze, compute and report both C5 and C6; add offset-only boundary fixture and rerun all controls."
+  }
+]

@@ -1,0 +1,44 @@
+{"stage":"start_and_preparation","utc":"2026-10-30T09:24:19Z","awake_cap_seconds":10800,"target_seconds":5400,"reserve_seconds":1200}
+{"stage":"factory_pin","utc":"2026-10-30T09:25:00Z","result":"55 files compared with 592 pins; one documented 570 export deviation"}
+{"stage":"mask_lag_literal_implementation","utc":"2026-10-30T09:25:24Z","status":"PREPARATION_NOT_CONTROL_PASS"}
+{"stage":"preparation_seal","utc":"2026-10-30T09:27:20Z","status":"frozen_before_controls"}
+{"stage": "before_controls", "utc": "2026-10-30T09:27:20.865504+00:00", "monotonic": 1028206.592628583}
+{"stage":"control_fix_1","utc":"2026-10-30T09:27:42Z","failure":"592 dose is index 4 rather than percent 100","rerun":"full control suite"}
+{"stage": "before_controls", "utc": "2026-10-30T09:27:42.724987+00:00", "monotonic": 1028228.45206075}
+{"stage":"control_fix_2","utc":"2026-10-30T09:27:57Z","failure":"592 row lacks donor count fields","rerun":"full control suite"}
+{"stage": "before_controls", "utc": "2026-10-30T09:27:57.576063+00:00", "monotonic": 1028243.303088583}
+{"stage": "controls_complete", "utc": "2026-10-30T09:28:03.925770+00:00", "monotonic": 1028249.652544041, "historical_592_trial": 592100002}
+{"stage":"fresh_controls_authentication","utc":"2026-10-30T09:28:11Z","status":"PASS"}
+{"stage": "before_power", "utc": "2026-10-30T09:28:11.716780+00:00", "monotonic": 1028257.44375425}
+{"stage": "power_complete", "utc": "2026-10-30T09:28:27.198443+00:00", "monotonic": 1028272.925161666, "passed": true}
+{"stage":"control_fix_3","utc":"2026-10-30T09:28:39Z","failure":"actual gate serialization not exercised","rerun":"full control suite and power"}
+{"stage": "before_controls", "utc": "2026-10-30T09:28:39.409337+00:00", "monotonic": 1028285.136279083}
+{"stage": "controls_complete", "utc": "2026-10-30T09:28:45.626558+00:00", "monotonic": 1028291.353236041, "historical_592_trial": 592100002}
+{"stage":"control_fix_4","utc":"2026-10-30T09:29:01Z","failure":"missing non-primary packet rows not rejected","rerun":"full control suite and power"}
+{"stage": "before_controls", "utc": "2026-10-30T09:29:01.581582+00:00", "monotonic": 1028307.30843175}
+{"stage": "controls_complete", "utc": "2026-10-30T09:29:09.864993+00:00", "monotonic": 1028315.591610958, "historical_592_trial": 592100002}
+{"stage":"pre_pilot_report_completion","utc":"2026-10-30T09:29:18Z","note":"added descriptive paired effects for each requested metric; rerun full controls and power"}
+{"stage": "before_controls", "utc": "2026-10-30T09:29:18.168259+00:00", "monotonic": 1028323.895111166}
+{"stage": "controls_complete", "utc": "2026-10-30T09:29:52.975792+00:00", "monotonic": 1028358.702306916, "historical_592_trial": 592100002}
+{"stage":"pre_pilot_report_rebuild_completion","utc":"2026-10-30T09:30:11Z","note":"complete narrative writer consumes compact-row tables and is rebuilt bytewise; rerun full controls"}
+{"stage": "before_controls", "utc": "2026-10-30T09:30:11.835062+00:00", "monotonic": 1028377.56176325}
+{"stage": "controls_complete", "utc": "2026-10-30T09:30:46.140564+00:00", "monotonic": 1028411.866942958, "historical_592_trial": 592100002}
+{"stage":"control_fix_5","utc":"2026-10-30T09:30:59Z","failure":"five-floor common onset corner omitted","rerun":"full controls and power"}
+{"stage": "before_controls", "utc": "2026-10-30T09:31:00.041643+00:00", "monotonic": 1028425.768185833}
+{"stage": "controls_complete", "utc": "2026-10-30T09:31:33.774511+00:00", "monotonic": 1028459.50076925, "historical_592_trial": 592100002}
+{"stage":"pre_pilot_source_audit_completion","utc":"2026-10-30T09:31:44Z","note":"independently regenerate INDEP starts and audit every public-book coordinate; rerun full controls"}
+{"stage": "before_controls", "utc": "2026-10-30T09:31:44.314608+00:00", "monotonic": 1028470.041077625}
+{"stage": "controls_complete", "utc": "2026-10-30T09:32:19.077199+00:00", "monotonic": 1028504.803345875, "historical_592_trial": 592100002}
+{"stage":"final_precontrol_seal","utc":"2026-10-30T09:32:27Z","note":"source checks and complete runtime forecast frozen before clean all-controls rerun"}
+{"stage": "before_controls", "utc": "2026-10-30T09:32:28.049840+00:00", "monotonic": 1028513.776170208}
+{"stage": "controls_complete", "utc": "2026-10-30T09:33:03.596036+00:00", "monotonic": 1028549.322694916, "historical_592_trial": 592100002}
+{"stage": "before_power", "utc": "2026-10-30T09:33:09.157216+00:00", "monotonic": 1028554.884476}
+{"stage": "power_complete", "utc": "2026-10-30T09:33:24.692057+00:00", "monotonic": 1028570.418967458, "passed": true}
+{"stage": "before_pilot", "utc": "2026-10-30T09:33:27.359673+00:00", "monotonic": 1028573.086824916}
+{"stage": "pilot_complete", "utc": "2026-10-30T09:33:55.982880+00:00", "monotonic": 1028601.709804375, "passed": true, "seconds": 28.61848020798061}
+{"stage": "before_main", "utc": "2026-10-30T09:34:00.858491+00:00", "monotonic": 1028606.585646666}
+{"stage": "main_complete", "utc": "2026-10-30T09:35:49.033519+00:00", "monotonic": 1028714.760200208, "seconds": 88.64366795797832}
+{"stage": "before_rebuild", "utc": "2026-10-30T09:35:53.206104+00:00", "monotonic": 1028718.9330345}
+{"stage": "rebuild_complete", "utc": "2026-10-30T09:36:48.118748+00:00", "monotonic": 1028773.845287875, "seconds": 32.176498917047866}
+{"stage":"additional_postmain_independent_audit_start","utc":"2026-10-30T09:37:19Z","note":"post-main supplement; frozen controls unchanged"}
+{"stage":"process_audit","utc":"2026-10-30T09:40:39Z","status":"FAILED_CONTROL","reason":"required independent literal-map and alternate lag/run validator first implemented after main and omitted from pilot runtime forecast"}
