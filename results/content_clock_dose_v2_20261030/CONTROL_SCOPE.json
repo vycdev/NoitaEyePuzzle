@@ -1,0 +1,8 @@
+{
+  "status": "PASS_WITH_RECORDED_REPAIRS",
+  "lag_definition": "S2 is lags 1..32; 33..64 is diagnostic",
+  "fixture": "512 duplicated artificial packet blocks, 11 original and 128 matched-null roles; planted S2 20 to 36, J 0 to 35 and run false to true; instrument sensitivity only",
+  "harness_repairs": ["HARNESS_REPAIR.json", "HARNESS_REPAIR_2.json", "FIXTURE_REPAIR.json", "PACKET_ADAPTER_REPAIR.json", "BOOTSTRAP_ADAPTER_REPAIR.json"],
+  "post_measurement_reporting_repairs": ["CAP_REPAIR.json", "NULL_MISSING_REPAIR.json", "MISSING_SUMMARY_REPAIR.json"],
+  "validation": "All main allocations complete; zero closure UNKNOWN. Independent scientific row, report, bootstrap, literal and seed checks passed."
+}

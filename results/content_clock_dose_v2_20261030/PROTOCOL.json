@@ -1,0 +1,109 @@
+{
+  "A": "Number of aligned source windows per nine-message block with shared24, three-letter fork plus shared trigger, shared4, another such fork, shared13; each fork closes with equal aggregate and no internal close. Deterministic source-window count, conditional expected compatible opportunities given this source realization.",
+  "alpha_per_arm": 0.025,
+  "arms": [
+    "UP_SUM24",
+    "DOWN_SUM24",
+    "UP_SUM2",
+    "DOWN_SUM2"
+  ],
+  "corner_not_below": "Reject only if exact one-sided paired K0>arm corner sign test p<=.025; no nonsignificant-superiority claim",
+  "descriptive_only": "cohort runs but verdict capped at NONE except earlier control/kill/null/source rule outcomes",
+  "excluded": [
+    "all R_k_d candidate rails",
+    "S3",
+    "DICE24",
+    "DP24",
+    "PORTAL",
+    "LATIN",
+    "EDGE",
+    "source changes"
+  ],
+  "joint_gate": "arm joints>=K0 joints minus5 percentage points",
+  "kills": [
+    "any double",
+    "zerojoints/256 whileK0>=32/256",
+    "paired medianJ difference<-10 unless >=3 run13 groups or >=1 exactmask: MAP_LOSS_EXPOSED"
+  ],
+  "lock": "685 checker, primeN7/N11 binding and prime83 proof; N8/N9 report-only",
+  "main": {
+    "n": 4096,
+    "null_n": 1024,
+    "reference_n": 1024
+  },
+  "map_gate": "paired median(armJ-K0J)>=-10",
+  "namespace": 701000000,
+  "no_raw_eye": true,
+  "pilot": {
+    "EN": 128,
+    "FI": 128,
+    "n": 256,
+    "null_n": 64,
+    "reference_n": 256
+  },
+  "planning": {
+    "K0_exact": 0.0002,
+    "arm_corners": "at K0",
+    "arm_exact": 0.003,
+    "arm_joints": "at K0",
+    "null_exact": 0.0002
+  },
+  "positive_controls": [
+    "DICE24",
+    "R_BATCH_SUM (all650 arms control-only)"
+  ],
+  "power": "actual frozen finalizer on simulated rows, count and nearest-rank boundaries checked before simulations; >=.80",
+  "primary_mask": "1111111111111111111111110000111100001111111111111",
+  "repair_budget": {
+    "formatting": 3,
+    "logic": 1
+  },
+  "row_order": [
+    "K0",
+    "UP_SUM24",
+    "UP_SUM24_NULL",
+    "DOWN_SUM24",
+    "DOWN_SUM24_NULL",
+    "UP_SUM2",
+    "UP_SUM2_NULL",
+    "DOWN_SUM2",
+    "DOWN_SUM2_NULL",
+    "K0_NULL",
+    "R_6_3"
+  ],
+  "run": "maximal aligned equal runs after first fork, within64 post-fork ticks; opening runs separately listed",
+  "selection": "Descending exact-mask groups, run13 groups, corners, medianJ; stable frozen rank ties; keep<=2",
+  "shape": "4!=,4=,4!=,at least13= anywhere after shared opening",
+  "source": "Unchanged632 TB3/A+BE3",
+  "source_limited": "constructive holds AND sumA<1",
+  "step": 701,
+  "target": {
+    "J": 111,
+    "M": 252,
+    "R": 363
+  },
+  "verdict_order": [
+    "FAILED_CONTROL",
+    "NO_COVARIANT_ARM",
+    "DOUBLES_KILL",
+    "FLOOR_KILL",
+    "MAP_KILL",
+    "NULL_REACHES",
+    "SOURCE_LIMITED",
+    "MASK_CANDIDATE",
+    "MASK_PARTIAL",
+    "MASK_MAP_LOSS",
+    "NONE"
+  ],
+  "weights": {
+    "MASK_CANDIDATE": {
+      "Heavy": -2,
+      "Letter-dependent": -1,
+      "Unknown": 3
+    },
+    "MASK_PARTIAL": {
+      "Heavy": -1,
+      "Unknown": 1
+    }
+  }
+}
