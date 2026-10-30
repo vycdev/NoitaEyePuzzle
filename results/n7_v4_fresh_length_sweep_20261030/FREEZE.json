@@ -1,0 +1,101 @@
+{
+  "checkpoint": {
+    "awake_seconds": 90.23553937498946,
+    "remaining_seconds": 14309.76446062501,
+    "stage": "before_pilot_freeze",
+    "utc": "2026-10-30T02:36:10.235881+00:00"
+  },
+  "forecast": "2 * (9 * 420 + deterministic measured input/decision reconstruction) + 1200 reserve",
+  "hashes": {
+    "V4_PROTOCOL.json": "09f11fdfda017bc985ad83e3d6da0b0652d0e1081475a10be11f108f0c2c5c9b",
+    "common.py": "75508dc468b7ed3b8f980100b5507b113e204a52b030f6b8ebbc7cdf3ac44b14",
+    "kernels/confidence.py": "367f5564830795d608c4e4055d4766d9e8e0d5013fc9158ecaa7c5019204290d",
+    "kernels/likelihood_signature.py": "f01fbab3832720f6337c90f2bb2f57503ef70a96a12c992da92aa615e91521ad",
+    "kernels/model.py": "f5aea27a1ededc0a6dd5ddb7ee131ef086c6429977fe18135997eb01fd47e4c5",
+    "kernels/posterior.py": "3aaf5453f7b572e84eaa9abcc8bc5fa622db4469f0d231cc2c9f112e3f0806c8",
+    "kernels/prefix.py": "a88c19797493920c98b518dea1f76f66ae27ff1264bec2c21acb69cd67db6f6b",
+    "kernels/regression.py": "231c5ead119f66c39f8c7287992a5aaefa126bc665f607fb0fbcb2c2cd3dca41",
+    "kernels/source_bounds.py": "d4f11a2b6bdfef7888b9d695acbd0b43fe57ca41d91b8dcda8f49b113c794123",
+    "kernels/source_probability.py": "1b638c3c714cc94332d640bbfccdaecdf1b57d5cb8676964911c322cba3b9173",
+    "pool349.py": "50494bd8cf1197dc23e6511555b900d036de78ae554fee511fbb63a592540daf",
+    "prior270.py": "fc044a9970dd39c9b799d441b774ba2f50e44f7ae4a48a604b14580c6cd5ff17",
+    "run435.py": "bfbd4320c471178ef320c5ce3c0fc9a824d3755e1dba8a6b3e18d486c5bbd71a",
+    "search349.cpp": "f12e03c18dcf5e99d39334ef5a1844e845fb2a844b4400360490d7f72297158d",
+    "solver270.py": "20edd6f51bf9e5827db6fab5e3a4b890b4b368f91c18c8279ee8112168d44ddb",
+    "solver349.py": "f0d0821725c923c725e19f8a6d2418ba317ea6c250c0d99b7d3519edc0907f40",
+    "solver_single349.py": "92242c9aa6fcb608b710e6231727c23da2f21b7a57db0e4f03812a407c8b087e"
+  },
+  "max_seeds": 4,
+  "min_seeds": 2,
+  "native_seconds": 60,
+  "null": "first seven preserved, rest uniform except previous",
+  "pilot": {
+    "null": 435010001,
+    "plant": 435010000,
+    "seeds": [
+      435110000,
+      435110010
+    ]
+  },
+  "reserve_seconds": 1200,
+  "schedule": [
+    {
+      "case": 0,
+      "scale": 2,
+      "seed": 435120000,
+      "tag": 435100000
+    },
+    {
+      "case": 1,
+      "scale": 2,
+      "seed": 435120010,
+      "tag": 435100001
+    },
+    {
+      "case": 2,
+      "scale": 2,
+      "seed": 435120020,
+      "tag": 435101000
+    },
+    {
+      "case": 0,
+      "scale": 4,
+      "seed": 435120100,
+      "tag": 435100010
+    },
+    {
+      "case": 1,
+      "scale": 4,
+      "seed": 435120110,
+      "tag": 435100011
+    },
+    {
+      "case": 2,
+      "scale": 4,
+      "seed": 435120120,
+      "tag": 435101001
+    },
+    {
+      "case": 0,
+      "scale": 8,
+      "seed": 435120200,
+      "tag": 435100020
+    },
+    {
+      "case": 1,
+      "scale": 8,
+      "seed": 435120210,
+      "tag": 435100021
+    },
+    {
+      "case": 2,
+      "scale": 8,
+      "seed": 435120220,
+      "tag": 435101002
+    }
+  ],
+  "seed_rule": "native seeds base+replicate; unchanged v4 selection",
+  "stability": 0.8,
+  "success": "global A permutation >=98%, every residual two legal witnesses exact reencrypt",
+  "whole_case_seconds": 420
+}

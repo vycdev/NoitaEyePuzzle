@@ -1,0 +1,20 @@
+{
+  "status": "FAILED_CONTROL",
+  "reason": "Pilot started before all explicitly required controls were completed; the controller incorrectly labeled its partial checks PASS. Pilot was interrupted before completing first native seed. Main inputs were not generated and no main cases ran.",
+  "partial_control_receipt": "CONTROLS.json is a partial-check record only; its PASS status is invalid.",
+  "missing_controls": [
+    "actual certified >=98% boundary witness with every difference independently certified",
+    "changed-and-rehashed key/text/output through final report",
+    "missing and duplicate case handling",
+    "empty-storage deterministic rebuild and sealed-catalogue/report replay",
+    "full physical/null/report pipeline controls"
+  ],
+  "scientific_results": null,
+  "post_freeze_changes": "run435.py is disabled after the abort; its hash no longer matches the pre-pilot freeze intentionally.",
+  "checkpoint": {
+    "stage": "failed_control_closeout",
+    "utc": "2026-10-30T02:36:56.819381+00:00",
+    "awake_seconds": 136.81895412493031,
+    "remaining_seconds": 14263.18104587507
+  }
+}
