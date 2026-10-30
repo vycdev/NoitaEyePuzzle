@@ -15581,3 +15581,80 @@ Nine pinned books were independently recounted, and preliminary rational and phy
 | 1 | All-book K0 physical and lag recount; stopped | 384/384 packets, 394,368 characters and both 64-lag counters agree; sealed bands and four-window misses match the fields compared | Frozen shared-floor adapter swapped two thresholds; 646 resulting discrepancies, stop rule prevented full rebuild and complete comparison. |
 
 The saved synthetic packets physically replayed and their lag statistics agreed with the historical values checked. A mistake in the frozen floor comparator stopped the audit before the required full rebuild, so this does not establish independent floor or complete uncertainty agreement.
+
+
+### Imported step520_IDEAS_ROWS
+
+| Date / Tier / task | Hypothesis | Result | Status | Interpretation |
+|---|---|---|---|---|
+| 2026-10-30 / Tier 1 / step520 fixed corridor moments | A fixed inverse-rail corridor menu may satisfy the balanced early/late and isolated S2 thresholds. | 312 distinct action tables, 10 exact-certified passes, 302 failures, zero UNKNOWN; best passing ratio 1.597944 and S2 71.228 at width39/m3, both offsets. | MOMENT CANDIDATES; physical nine-body and floors unmeasured. | Finite independent-K/order-0 surrogate only; no recovery or family exclusion. |
+
+Ten fixed corridor cells pass the balanced surrogate screen, and the full table and exact certificates reproduced. These are moment candidates only: no physical prose groups, structural floors, Eye fit or recovery gate was tested.
+
+### Imported step546_IDEAS_ROWS
+
+Step546 proves that guaranteed passage arrows cannot cross fixed covariance blocks, but the eight-group pilot fails to separate DICE24 from K0 (a p=.28515625,b p=.09765625). Accidental bridges can join small blocks into81–82-label components, so the frozen rule stops main/Eye work with NOT_SEPARABLE and no exclusion or readable unknown text.
+
+|Tier|ID / hypothesis|Test and numerical result|Disposition / reference|
+|---|---|---|---|
+|1|IBO-lemma: guaranteed block-preserving covariance arrows stay inside blocks.|Setwise-block proof; native bounds24/18/32/42; physical-deck audit40groups and26,086arrows passes.|NOTHING for an unconditional detected-map bound; [report](INTRANSITIVE_BLOCK_ORBIT_TEST_20261030.md).|
+|1|IBO-power: union component(a) or support≥2 component(b) separates DICE24 from K0.|8paired groups/arm,4EN4FI; medians a/b DICE68.5/40.5,LOCK76/42,HARP78.5/50,DUET79.5/71,K067/60; exact rank73/256,25/256.|UNCLEAR / NOT_SEPARABLE. Main, bound B* and Eye reading stopped by frozen gate.|
+|1|IBO-accidents: accidental cross-block detected arrows can merge voices.|4arms19,635arrows;1,148cross-block(5.85%);950unique edges,171survive support≥2; largest detected a82/80/82/82 versus guaranteed24/18/32/42.|NOTHING for direct intransitive exclusion; local equal-input anatomy distinguishes54.82%strict uncertified from8.61%without any equal-input witness.|
+
+NEXT: Validate an overlap-disjoint passage-support filter on fresh synthetic DICE24/K0 groups before any Eye reading.
+
+### Imported step554_IDEAS_ROWS
+
+# Step554 Tier1 handoff
+
+Exact D83 path accounting shows that collision mass and the rotation/reflection split do not determine S2, and an isolated natural-source group achieves S2=47 with all six floors. The frozen pilot matches4/4 arms, but the32-group main reaches only0/1/0 band joints across the three frontier arms, so the verdict is NONE with Hidden -1 and Letter-dependent +1.
+
+|Tier|Idea / family|Result|Evidence and limits|Weight change|
+|---|---|---|---|---|
+|1|D83 source-aware collision/noncommutation bound|COUNTEREXAMPLE to a source-independent positive update-floor bound|Exact relative/source functional;96 tiny assignments,38,064 ordered word pairs,11,232 transitions; zero discrepancies; distinct legal reflections have zero collisions and351/435 noncommuting update pairs; full ordered source paths are necessary|No separate move|
+|1|D83 zero-collision finite frontier versus511 majority|NONE|Pilot4/4; main floors22/32,22/32,19/32 but same-group S2-band joints0/32,1/32,0/32; medians12,13,12.5; majority514 and0/32 joints; K0 median90,12/32 floors,5/32 band joints; one S2=47 witness disproves a deterministic flooding rule; no global exclusion, readable recovery, SIGNAL or gate credit|Hidden -1; Letter-dependent +1; Single-83 unchanged|
+
+Report: [D83_SOURCE_COLLISION_BOUND_20261030.md](D83_SOURCE_COLLISION_BOUND_20261030.md). Compact receipts: [results/d83_source_collision_bound_20261030](../results/d83_source_collision_bound_20261030/).
+
+NEXT: Optimize intermediate D83 update-collision partitions against the frozen full-source return functional, selecting on actual detected noncommutation and triangle support before a fresh8/32 band-joint test.
+
+### Imported step566_IDEAS_ROWS
+
+# Step 566 pending Tier 1 row
+
+| Tier | Test | Result | Interpretation |
+|---|---|---|---|
+| 1 | K0 synthetic edit-pair 13-run screen | Single-1 EN 62/512, FI 49/512; exact 4/4 mask 0/512 in each; 8 traced 13-run pairs all have nonidentity deck differences | EDIT_PAIR_13RUN_ROUTINE for the declared single-edit source law; exact-mask arm remains rare within this sample, not an exclusion or Eye fit |
+
+A one-character edit can produce 13 consecutive matching ciphertext positions under the tested K0 key and book law without the two deck states becoming identical. The exact two-edit 4/4 pattern produced no such runs in either 512-pair language sample, and no unknown readable text appeared.
+
+### Imported step569_IDEAS_ROWS
+
+# Step 569 Tier 1 rows
+
+| Tier | Synthetic task | Result | Receipt |
+|---|---|---|---|
+| 1 | K0 source order versus inherited copying, 192 paired groups | S2 ORDER_IRRELEVANT by both frozen shuffle TOSTs (WSH pilot power .778); NAT−INDEP +14.36 [12.98, 15.75], inheritance verdict UNRESOLVED against ≥15 rule. | [Report](K0_SOURCE_ORDER_EQUIVALENCE_V2_20261030.md) |
+| 1 | K0 occupancy order and independent-source split | 5–8 occupancy ORDER_IRRELEVANT; early and late−early UNRESOLVED; no arm median rise ≥.03. | [Tables](../results/k0_source_order_equivalence_v2_20261030/TABLES.json) |
+
+Shuffling words or letters preserved S2 within the frozen equivalence margin, although the word-shuffle power estimate was slightly below the target. Removing shared post-opening factory material lowered S2 substantially, but the effect fell just short of the predeclared categorical threshold and no arm produced the specified occupancy rise.
+
+### Imported step571_IDEAS_ROWS
+
+# Step 571 pending IDEAS rows
+
+| Tier | Result | Evidence |
+|---|---|---|
+| 1 | Forced-repeat menu power screen: no eligible development selection; verdict unclassified under frozen rules. | Pilot passed; best development power 0.578 at 20%; no confirmation. See notes/FORCED_REPEAT_MENU_POWER_SCREEN_20261030.md. |
+
+The repaired long-window count detected the requested synthetic fixture copies, but none of the pilot-passing statistics reached the development power required for selection. The frozen verdict rules did not specify this outcome, so confirmation and its false-exceedance rate remain unmeasured.
+
+### Imported step575_IDEAS_ROWS
+
+# Step 575 pending Tier 1 row
+
+| Step | Result | Evidence and limit |
+|---|---|---|
+| 575 pair S2 attribution | ATTRIBUTION_UNSTABLE | Eye 18/66 E1/W1 and 35/66 in six intended long-opening pairs exceed the individual-group 97.5th percentiles in all four saved/fresh reference sets. LF4 largest-share and concentration placement changes from above saved to inside fresh; all 544 group sums and 36 Eye pairs match saved counts, fixed-total controls and original-packet rebuild pass. No family exclusion, weight update, Eye fit, or readable text. |
+
+The Eye's returns are concentrated in two pairs, with E1/W1 contributing 18 and E4/E5 11 of the 66. The qualitative comparison is unstable for two LF4 concentration measures between the saved and fresh samples, while the Eye's designated and long-opening shares remain above both families' observed central ranges.
