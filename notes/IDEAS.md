@@ -14113,3 +14113,178 @@ The saved TC5 and TC6 candidate floor counts were independently recounted and th
 | 1 | Complete the independent saved-381 candidate-floor audit after fixing the missing-E8 veto and adding a second H-map reducer. | The complete eight-group fixture passes; all 256 saved records, 128 physical original witnesses, score/gate/Holm comparisons, and eight rebuilt products agree. | Continuation froze after the first audit exposed outcomes; H acquisition, sources, null mixing and TC7 test inputs remain shared. No fresh replication, Eye fit or gate credit. [Report](LF4_CANDIDATE_FLOORS_INDEPENDENT_RECOUNT_20261030.md). |
 
 The corrected consumer and full replay reproduce the saved candidate counts with zero measured discrepancies. This resolves the instrument and execution gaps but cannot undo the original outcome exposure.
+
+
+<!-- step463 delivery fold: step444_IDEAS_ROWS.md; sha256:7ff11d3c21f6efba984644fa33f04970ce89b58d0fe83ce542c3f5380713c67c -->
+
+Step444 completes the corrected synthetic protected-block null audit: all 64 saved original/own-null pairs match every random call, S, P and receipt field, with zero invariant failures/caps despite64 unequal original/saved-null H lists. Two independent tiny-state enumerators reproduce the six exact carriers, including zero-fill states, disconnected components and the 96-versus6 completion-weight counterexample; this establishes path fidelity and finite-carrier sensitivity, not production mixing or Eye evidence.
+
+| Tier | Hypothesis | Expected observation | Test | Result | Numerical receipt |
+|---|---|---|---|---|---|
+| 1 | Separating original construction H from saved-null detector H resolves428's extra harness assertion without changing the null law. | Exact saved paths and original-H invariants can pass while H metadata differs. | New frozen protocol; complete serialized rehearsal before four-pair pilot; independent pinned-JS/Python RNG/path comparison of all 64 pairs. | NOTHING for a saved-path construction discrepancy; complete audit, no readable unknown text or cipher SIGNAL. | 64/64 (32 en/32 fi);465,456 calls;131,072 proposals;9,450 accepted;0 S/P/receipt differences, invariant failures or caps;64 H differences; original/saved H entries2,428/2,906;1,493 common changed-arrow lists. |
+| 1 | Symmetric feasible-P proposals alone do not establish uniform completed packets or connectivity. | Tiny exact carriers expose completion-success/multiplicity and component effects. | New primary graph/completion oracle plus separate Cartesian whole-body and direct packet enumeration; iid ideal/floor-word horizons0/1/16/256/2048; exact mutation instruments. | UNCLEAR for production N83; finite counterexamples verified, no family odds or Eye-null regrade. | Six carriers;30 feasible P;7 components;1,672 annotated/483 distinct outputs;two zero-fill states;96-versus6 M and5/9 stationary packet TV;two singleton components/global TV1/2;asymmetry2/9 vs0. |
+
+Report: `notes/PROTECTED_BLOCK_NULL_COMPLETE_AUDIT_20261030.md`. Receipts: `results/protected_block_null_complete_audit_20261030/`. New444 protocol;428 stays stopped. The conditional Eye-extras portion of queue238 remains unreleased. No393 joint-corner recount,228 conditional regrade, replacement null law, Eye input, N83 connectivity/mixing certificate or recovery-gate credit. Shared ledgers/maps/README/AGENTS untouched.
+
+Prospective development:109/109 artificial scientific products rebuild identically; complete serialized negative, CAP, UNKNOWN and corrupted/rehashed-report routes pass before pilot. Freeze03:32:13 UTC; pilot4/4,24,545 calls,8.182s total; doubled forecast 1,787.47s including1,200s reserve versus12,866.04s available. Complete64 measurements 118.130s; full empty reconstruction 139.371s and146/146 scientific products match with zero byte differences. The documented standalone delivery reconstruction also matches146/146 products in137.110s. Final checks are in `PUBLIC_RECONSTRUCTION.json` and `DELIVERY_CHECKS.json`; commit/push delivery follows this handoff in the same changeset.
+
+NEXT: Bound completion-success and multiplicity bias on production-sized synthetic protected-block packets under the unchanged sampler. Requires new owner/orchestrator direction.
+
+
+<!-- step463 delivery fold: step452_IDEAS_ROWS.md; sha256:812c6896ae0ae73e768f9ed5c81a5941e8b90fee894da4ea52fcf9bbe1614d84 -->
+
+# Step 452 — lane 4 pending Tier 1 rows
+
+| Tier | Hypothesis / test | Result | Scope and evidence |
+| --- | --- | --- | --- |
+| 1 | Canonicalize initial sites of ciphertext-unobserved card labels in the cycle3 known-text CNF, preserving supplied readers/shuffle and complete legal actions. | UNCLEAR for performance; proved sound naming quotient. N4: 600 keys /256 packets, 108 SAT/148 empty; variant 552 representatives. Smallest N3:12 keys/9 packets,3 SAT/6 empty,6 representatives. | Every tiny key, complete projected fiber and transformed trajectory checked; N5/N6 orientation controls and serialized semantic tamper routes pass. [Report](CYCLE3_SYMMETRY_SMOKE_TEST_20261030.md). |
+| 1 | Frozen same-machine N20/A6 matched baseline/variant smoke test on eight fresh supplied-text plants, 300s end-to-end per arm. | 8/8 valid and exact original keys in both arms; 83.924973/84.309308s total, B/V capped ratio .995441; all8/8 solved pairs. Symmetry active0/8; all paired DIMACS/search counters identical, no demonstrated improvement. | Pilot6/6 valid; independently checked2,304 ticks/576 legality inequalities, zero residuals. Empty reconstruction and byte-exact CNF/report rebuild pass. Supplied-pilot count bookkeeping corrected separately without changing or rerunning frozen searches. No Eye, readability, owner-gate or family-exclusion credit. |
+
+The unobserved-face naming symmetry is sound, but every main plant exposes all 20 card labels, so it leaves the eight N20 comparisons unchanged. Both arms recover eight legal exact planted keys, and their small timing differences give no evidence of a useful reduction; no readable Eye text appeared.
+
+NEXT: Prove and benchmark a nontrivial auxiliary-map redundancy reduction in the N20 cycle3 known-text CNF on fresh synthetic plants, preserving complete physical action semantics.
+
+
+<!-- step463 delivery fold: step456_IDEAS_ROWS.md; sha256:f980aa50368d26f79ef67d972d87cd96c92ec95a1005ff535f7e8cdb65692979 -->
+
+| 456 | Saved-family hazard census v2 | STOP: a post-freeze audit found that changed-and-rehashed rows and indices were compared to baselines rather than semantically rebuilt, and fixture and production selector modes differ. Pilot 20/20 quotas and dual counts passed, but full results and rebuild have no credit. |
+
+The lowercase selector reached the intended synthetic records, but the frozen validation did not prove the required corruption checks. A new protocol and fresh pilot are needed before any family hazard estimates can be used.
+
+
+<!-- step463 delivery fold: step457_IDEAS_ROWS.md; sha256:5ae0618adc98e1d46aba03a78aea65965754b2117e8f8b282a37e048b4162f66 -->
+
+# Step 457 pending IDEAS rows
+
+| Tier | Result | Scope |
+|---|---|---|
+| 1 | Independent B2/P0 arithmetic agrees within 1e-9 bits on the saved finite catalogues; all ten source-replayed inputs match their seals. | Synthetic source-only replay; no Eye access. |
+| 1 | P0's ten-case gain is undefined because 448000005 has an empty catalogue; six gains are positive and the nine finite gains average +0.015290 bits. | Discovery absence is not evidence of prior error. |
+
+The independent calculation agrees with the saved scores and reproduces the missing-catalogue stop. The exploratory pilot preceded the final implementation seal, and the reported 98% successes are shared producer metadata rather than independently certified results.
+
+
+<!-- step463 delivery fold: step458_IDEAS_ROWS.md; sha256:defe2966c28fca73144065549c164fba00fdb4067837fe576e54b9761c4b3f26 -->
+
+# Step 458 pending Tier 1 rows
+
+| Tier | Finding | Evidence and scope |
+|---|---|---|
+| 1 | Saved fresh test signed-offset floors | Seven step 346 families, 64 groups each; ≥4 counts K0 61, LF4 53, LF3 57, TB3 62, FA16 0, SR12 0, TB3-S90 62; ≥5 is 0 for all. Shared saved passage discovery; independent coordinate validation and two reducers. See `notes/FRESH_TEST_SIGNED_OFFSET_CENSUS_20261030.md`. |
+
+The floor-5 collapse appears in all seven fresh test families, although two families had no floor-4 hits to lose. This descriptive recount is separate from step 382's older K0/LF4 and conditioned-null cohort, and does not establish a null law or a preferred threshold.
+
+
+<!-- step463 delivery fold: step459_IDEAS_ROWS.md; sha256:e775aa5eb6468c6ffa75c8e7cbf44f832f295d9c60ea6ea3e0d77fa2534022bf -->
+
+# Step 459 pending Tier 1 row
+
+| Task | Result | Limit |
+|---|---|---|
+| Independent fixed leave-one-message-out scalar recount | REPRODUCED after synthetic controls and a single authenticated Eye read: all ten masks, b/bc/C6, denominators, lag bins, S2, runs and rankings agree with step 273; empty rebuild matches | Original witness files were displayed before their hashes were recorded, and one detector dependency search exceeded the strict scalar-definition read scope. Discovery was shared; no new inference, decoder or gate credit. |
+
+Removing E1 or W1 removes the sole 13-run; W1 has the largest S2 drop, 27, while E3 has the largest absolute b, bc and C6 changes. No readable text appeared, and these exposed-data deletions do not establish localization or causality.
+
+
+<!-- step463 delivery fold: step460_IDEAS_ROWS.md; sha256:cb21f28da0a728fbf50442d99e556d5c9219799a9d77c8c84439b5afd56968f8 -->
+
+| Tier | Step | Finding | Scope / limit |
+|---|---|---|---|
+| 1 | 460 | Exact triangle maps compose on distinct labels realized in their common geometric overlap; six orientations agree. | Independent proof and exhaustive length-three binary string audit: 1,688,768 closing exact triangles, 51,264 nonempty, zero conflicts; not a physical toy census. |
+| 1 | 460 | Closing exact passages can disagree off overlap. | Explicit arbitrary-string singleton witness with empty overlap; no physical witness claimed. |
+
+Exact passages with closing offsets must agree on the labels actually seen in their common overlap, and a finite arbitrary-string audit found no counterexample. The requested physical 24-cell audit was not run because the permitted key and theory inputs do not fully specify the reader transition, and prior aggregate counts were inadvertently exposed before a physical seal.
+
+Continuation: two distinct functions satisfy the stated Latin property for both A=2 and A=3 yet select different sites at the same history; the literal keys do not distinguish them. Reading the producer implementation before a valid full-count seal is prohibited, so choosing either would not certify step 380's physical domain.
+
+
+<!-- step463 delivery fold: step461_IDEAS_ROWS.md; sha256:5dec853a06a889481c0a76b2af5428bfa2af6a6fd0734df2f45f0cf8af411632 -->
+
+# Step461 Tier1 handoff — Marathon27 opening tree
+
+Fifteen ideas were catalogued (nine scoped new, six extensions), and ternary indicators, a binary copy stemma and cyclic key epochs completed the pilot and32-group main. All three are NULL_REACHES because protected nulls retain their signatures; no readable Eye text appeared, and none reproduces the complete published tree or E1/W1 mask.
+
+|Tier1 / rank / ID|Hypothesis and differing prediction|New / nearest closed row|Test and result|
+|---|---|---|---|
+|1 / 1 / IM27-RI3|Ternary indicator trie: Independent three-trit message indicators select nested face relabelings at three cumulative geometric(1/8) epochs during a32-token common leader. Prediction: More indicator-shaped rooted clades and variable depths than the conditioned B0 tree; short same-clock isomorphs after key release.|new; [IM21-SHARED; divergence-profile opening-tree row](MARATHON21_SOURCE_LAW_13RUN_20261029.md)|8-group pilot →32 main+own null; NULL_REACHES. Primary Δ9.42508, bootstrap95[9.01333,9.79786], p=2.32831e-10; floors 26/30/26/25/26/16, joint12/32; tree0/32, mask0/32.|
+|1 / 2 / IM27-STB|Random binary copy stemma: Random nonempty binary splits recursively copy a common32-token leader; cumulative geometric(1/8) branch lengths and distinct child fork letters. Prediction: Higher binary-node fraction, random labeled clades and depths; K0 keeps long later copied motifs.|new; [IM21-AS2; related-text genealogy triples/all](MARATHON21_SOURCE_LAW_13RUN_20261029.md)|8-group pilot →32 main+own null; NULL_REACHES. Primary Δ0.558185, bootstrap95[0.512481,0.590327], p=4.65661e-10; floors 25/29/27/23/28/14, joint11/32; tree0/32, mask0/32.|
+|1 / 3 / IM27-CGE|Cyclic key epochs: A common uniform83-cycle face permutation, independent uniform message exponents and one geometric(1/8) release clock act on a common32-token leader. Prediction: An early multifurcation and long nonliteral aligned header maps; same-clock maps form powers of one generator before the leader ends.|new; [step210 finite-cycle coset; IM20-CG8](COSET_FINITE_CYCLE_CERTIFICATES_20261029.md)|8-group pilot →32 main+own null; NULL_REACHES. Primary Δ847.906, bootstrap95[682.223,995.705], p=4.65661e-10; floors 30/31/28/30/30/21, joint19/32; tree0/32, mask0/32.|
+|1 / 4 / IM27-HSH|Hash avalanche child keys: Each child indicator hashes its parent deck to an unrelated starting deck after a public leader. Prediction: A star of divergences at release and loss of cross-clade resumed covariance unless the shared actions stay fixed.|new; [IM18-RA12 chart; IM20-RK0](MARATHON20_MERGEABLE_DECKS_20261029.md)|CATALOGUE ONLY / NOT RUN; no new empirical coverage. Child keys depend on parent indicators, rather than context charts or an identical reset deck.|
+|1 / 5 / IM27-FIF|Key-sheet queue inheritance: Messages consume nested prefixes of a FIFO queue of seed updates; queue exhaustion releases child-specific decks. Prediction: Depth gaps quantized by key-sheet chunk size; siblings share queue-tail maps.|new; [IM17-Q4; IM20-RK0](THIRTEEN_RUN_THEORY_20261029.md)|CATALOGUE ONLY / NOT RUN; no new empirical coverage. Q4 is per-letter mutable state; this queue manages per-message initialization.|
+|1 / 6 / IM27-COW|Copy-on-write RNG state: A seed tree clones PRNG state, then each leaf skips a sampled number of draws before deriving its deck. Prediction: Clades follow common draw histories; seed skip distances predict coset-like maps only for linear output permutations.|new; [A81 RNG rejection; IM24-ID83](IDEAS.md)|CATALOGUE ONLY / NOT RUN; no new empirical coverage. Historical RNG work directly emits labels; this generates correlated legal deck keys.|
+|1 / 7 / IM27-WRH|Wreath-product indicator blocks: An indicator permutes disjoint face blocks and independently rotates each block at release. Prediction: Divergence outputs localize to moved blocks and partial passage maps share a block system.|new; [IM20-IS8; step210 coset](MARATHON20_MERGEABLE_DECKS_20261029.md)|CATALOGUE ONLY / NOT RUN; no new empirical coverage. Block system belongs to correlated message-key space, not a single action island.|
+|1 / 8 / IM27-CAD|Codebook accession prefix: A variable-length prefix code encodes an accession path before all bodies return to the common K0 channel. Prediction: Kraft-constrained depth inventory and rejoined common channel, unlike continued source forks.|new; [terminal wrapper completion; opening-tree carrier-capacity I1](IDEAS.md)|CATALOGUE ONLY / NOT RUN; no new empirical coverage. Prior wrappers concern suffix checksums/carrier capacity, not a generative prefix code.|
+|1 / 9 / IM27-DAG|Build-dependency key cache: Message keys are cached at dependency nodes and reused until a parent content hash changes. Prediction: Tree-shaped openings can have cross-tree identical key states and non-tree covariance cycles.|new; [IM20-DD4; related-text templates](MARATHON20_MERGEABLE_DECKS_20261029.md)|CATALOGUE ONLY / NOT RUN; no new empirical coverage. This is a content-addressed message-key DAG rather than a routing deck.|
+|1 / 10 / IM27-BRN|Fixed edited root triples: Two fixed source roots receive independent sparse edits under reset K0. Prediction: Given the tree, no new key-management prediction.|extension; [related-text genealogy triples/all; step393 A+BE3](K0_S2_E8_JOINT_CENSUS_20261030.md)|CATALOGUE ONLY / NOT RUN; no new empirical coverage. Explicit baseline extension; catalogue only.|
+|1 / 11 / IM27-REF|Repeated telegraph refrain: A fixed repeated phrase follows each changed address under K0. Prediction: Copied phrase isomorphs; does not force equal ciphertext or the full mask.|extension; [IM21-REFRAIN](MARATHON21_SOURCE_LAW_13RUN_20261029.md)|CATALOGUE ONLY / NOT RUN; no new empirical coverage. Same source principle, no new prediction.|
+|1 / 12 / IM27-RST|Periodic deck reset: At fixed token boundaries every message resets to the common deck. Prediction: Shared tails can rejoin exactly, but covariance can break across reset boundaries.|extension; [IM20-RK0; IM18 resynchronization](MARATHON20_MERGEABLE_DECKS_20261029.md)|CATALOGUE ONLY / NOT RUN; no new empirical coverage. Changed clock trigger only; no new principle credit.|
+|1 / 13 / IM27-ANAG|Anagram ancestor edits: Descendants reorder equal-length words in an inherited source opening. Prediction: Equal end states only when the ordered action products coincide.|extension; [IM21-ANAG4/WORD/BLOCK8](MARATHON21_SOURCE_LAW_13RUN_20261029.md)|CATALOGUE ONLY / NOT RUN; no new empirical coverage. Closed source-reordering principle.|
+|1 / 14 / IM27-GEO|Sparse action discrepancy: All messages share one key; differing source tokens perturb a small action support. Prediction: Shared continuation can avoid discrepancy support and resume literal agreements.|extension; [IM20-IS8; thirteen-run R3](THIRTEEN_RUN_THEORY_20261029.md)|CATALOGUE ONLY / NOT RUN; no new empirical coverage. Known transported-reader avoidance, not new tree generation.|
+|1 / 15 / IM27-LAT|Common source with Latin reader: A short input register permutes the semantic read bank. Prediction: Local finite-memory differences without a new tree prior.|extension; [IM21-LF4; IM22-LF4](MARATHON21_SOURCE_LAW_13RUN_20261029.md)|CATALOGUE ONLY / NOT RUN; no new empirical coverage. Existing reader family; catalogue only.|
+
+Report: [MARATHON27_OPENING_TREE_20261030.md](MARATHON27_OPENING_TREE_20261030.md). Compact receipts: results/marathon27_opening_tree_20261030/. Statistical intervals are conditional whole-group bootstrap intervals; Eye placement is descriptive and B0 plants the target tree. The owner98% plus proven-equivalence recovery gate is unchanged and untested.
+
+NEXT: Build a fresh common-leader factorial control separating source copying from indicator key branching while preserving the later planted motif blocks.
+
+
+<!-- step463 delivery fold: step462_IDEAS_ROWS.md; sha256:cadcabd0c8b99c7fbbcde44b79edb573b976d06eb471dbc531a2af1d0cbaada9 -->
+
+# Step462 — lane2 Tier1 handoff
+
+K0’s calibrated NAT E8 window and both lateness plants pass, but the source ladder stops because zero-dose LATE/AIM/PLANT transfer from development S2=79.5 to pilot96.5, above the frozen85 ceiling. Positive M0/M1/M3 doses reach pilot S2=81/69/74.5 with E8=.3860/.4129/.3449; no main or readable unknown text follows.
+
+|ID|Hypothesis / expected observation|Screen and result|Status|
+|---|---|---|---|
+|step462 K0 source S2-matched ladder v2|A source-only dose can preserve S2≈66 while shifting returns to E8≤.227 with all six floors.|Six S2-only development doses per late arm, fixed REFRAIN, fresh4EN4FI pilot and own block nulls. FAILED_CONTROL: LATE/AIM/PLANT select0, then pilot S2=96.5>85; main0/32. NAT E8=.3403; fullPLANT paired median shift−.2634, mean95[−.3115,−.1847]; exact.10 plant passes. M0 d.125 S2/E8=81/.3860, M1 d.25 69/.4129, M3 d.125 74.5/.3449; joint2/2/3of8. All432 original-carrier and432 null replays match; retained post-freeze JSON-key wrapper failure documented.|UNCLEAR — pilot control stop; no source escape or family exclusion.|
+
+Report: [K0_SOURCE_S2_MATCHED_LADDER_20261030.md](K0_SOURCE_S2_MATCHED_LADDER_20261030.md). Compact receipts: results/k0_source_s2_matched_ladder_20261030/. No Eye input/hash/fit, unknown-key recovery, gate credit or readable unknown text.
+
+NEXT: On synthetic K0 groups, test a continuous prefix-preserving late-gap dose and validate its S2 calibration on a separate development cohort before another fresh pilot.
+
+
+<!-- step463 delivery fold: step464_IDEAS_ROWS.md; sha256:3b2b5e43b1d3fd7892dbd83834f5af7e5506d876c295ebe593e517807edcd4b7 -->
+
+|2026-10-30 / Tier1 /464-pilot|Independent reconstruction of saved N11 grading and censored cost fits.|INCOMPLETE: procedural control/freeze order failed; pilot 425200000 had 47,495 classes including the plant but no completed selection; 425200001 had no observed class. Full grading and fits remain unaudited. [Report](N11_GRADING_COST_INDEPENDENT_RECONSTRUCTION_20261030.md).|
+
+Two sampled development rows agree with the archived native count and miss labels, but neither produced a completed selection. The audit stopped because the complete required control suite was not in place before the pilot; the full-data conclusions were not independently verified.
+
+
+<!-- step463 delivery fold: step465_IDEAS_ROWS.md; sha256:74b266557bafa65c79091e602d9d5e401c7b524b80d93f121472854612d61287 -->
+
+The fresh 32-group WF confirmation has a literal zero-versus-zero null pass-rate result, so its ordered verdict is NULL_REACHES rather than a corner confirmation. WF11 has a lower late-versus-early first-return hazard in this synthetic cohort, while the injective WF-D comparison does not reach the registered action-alias threshold; no readable unknown text appeared or was sought.
+
+|Tier1 hypothesis|Test and result|
+|---|---|
+|WF465: stratified confirmation and distinct-action control|32 balanced groups; WF11 E8 .3054, S2 83.5, joint 24/32, H .3511 [bootstrap .2185,.5308]; original/null main pass 0/2000 each, NULL_REACHES, HAZARD_SHAPE_MISMATCH. WF-D minus WF11 E8 .000073, S2 −8; no identical-action qualifier. [Report](WF_CORNER_CONFIRMATION_V3_20261030.md).|
+
+
+<!-- step463 delivery fold: step466_IDEAS_ROWS.md; sha256:294484a390ef3b8c852bb5af8513d7410524ab0f6ab1785874b2c852e1ec3b89 -->
+
+# Step 466 handoff
+
+The finite fixed-ciphertext tests show that observed isomorph predicates either leave the plaintext-equality key fibre unchanged or eliminate it, while assuming equal plaintext can itself reduce the fibre. Two independent exhaustive counters and an empty-storage rebuild agree across 24 synthetic carriers and 24 replacement controls, including every plaintext-class multiplicity; no readable text appeared.
+
+| Tier | Finding | Evidence / limits |
+|---|---|---|
+| 1 | Fixed-c CEI=CE when the observed predicate passes; CEI=0 otherwise. | 48 exhaustive synthetic variants, 40 passes and 8 failures, including 2 failures with CE>0; wrong full sigma always gives zero. N5/A2, N6/A2 and N6/A3 fixed-frame only; N5/A3 empty. |
+| 1 | Literal plaintext equalities are separate key-dependent constraints. | 30 positive CE, 18 exhausted zeros; 17 positive CE strictly below C0; finite reductions 0–4.826214 bits. Independent class multiplicities and rebuild match. No Eye fit or gate credit. |
+
+Report: notes/ISOMORPH_CONDITIONAL_KEY_FIBRES_INDEPENDENT_20261030.md; receipts: results/isomorph_conditional_key_fibres_independent_20261030/.
+
+
+<!-- step463 delivery fold: step467_IDEAS_ROWS.md; sha256:b01537f4e12b805b03cc28ef9d6b6cc3e32b002dd45067dc3393b323e35b3e8f -->
+
+| Tier | Idea / test | Result | Evidence |
+|---|---|---|---|
+| 1 | Freeze the entire WF00/WF11/SF11 producer-versus-independent comparison before fresh carriers | Qualified: 24/24 matched; original Python 3.9 instead of requested venv; Python 3.12 rebuild matched; shared components, no Eye or gate credit | notes/WF_SF_FRESH_FROZEN_COMPARISON_20261030.md |
+
+A fully frozen comparison reproduced both engines on eight fresh matched synthetic groups, with no discrepancies in 24 records. The original interpreter differed from the requested venv, but a Python 3.12 rebuild matched; the shared source factory, detector and scorer limit this to an engine check; it does not establish the Eye mechanism or recover any unknown text.
+
+
+<!-- step463 delivery fold: step468_IDEAS_ROWS.md; sha256:7e63d4e6b9f3efca5967a129b9fabc42faa5ed13181115da74bc653a63a05a26 -->
+
+| Step | Tier | Result | Evidence |
+|---|---|---|---|
+| 468 | 1 | INCOMPLETE: pre-freeze candidate file authentication and partial synthetic arithmetic controls only; no historical classification or stopping census. | `notes/N9_CLASSIFIER_FULL_SAVED_RECONSTRUCTION_20261030.md` |
+
+All 146 authentication checks across 114 distinct sealed or manifest-listed files matched their recorded hashes. The independent reconstruction was not completed, so no conclusion about the 20 historical cases or recovery gate is justified.

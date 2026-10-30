@@ -1,3 +1,0 @@
-|2026-10-30 / Tier1 /464-pilot|Independent reconstruction of saved N11 grading and censored cost fits.|INCOMPLETE: procedural control/freeze order failed; pilot 425200000 had 47,495 classes including the plant but no completed selection; 425200001 had no observed class. Full grading and fits remain unaudited. [Report](../N11_GRADING_COST_INDEPENDENT_RECONSTRUCTION_20261030.md).|
-
-Two sampled development rows agree with the archived native count and miss labels, but neither produced a completed selection. The audit stopped because the complete required control suite was not in place before the pilot; the full-data conclusions were not independently verified.
