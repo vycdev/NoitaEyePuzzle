@@ -1,0 +1,5 @@
+# Step 427 stopped checkpoint
+
+The original run is a binding PILOT_STOP: do not repair its verifier and regrade the exposed pilot. The frozen scripts and protocol record what was attempted, not a completed audit. The authorized original source path and authentication are in PROTOCOL.md. Only the 24 allowed records were exported; the saved generated exports are ignored.
+
+With the source available, the pre-freeze synthetic rehearsal may be reproduced using `/Users/vycdev/eyeloop/venv/bin/python results/structured_return_token_attribution_redteam_20261030/rehearse427.py`. It produces local ignored development files and checks. `audit427.py export` and `measure` expose historical pilot data and are documented by the frozen code; they must not be run to circumvent the stop. The diagnostic and timing are summarized in STOP.json. The SHA-256 and size manifest covers retained generated files, which include synthetic plaintext/key exports; it is a historical receipt rather than permission to expose more records.

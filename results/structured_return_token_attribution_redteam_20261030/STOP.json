@@ -1,0 +1,14 @@
+{
+  "status": "PILOT_STOP",
+  "start_utc": "2026-10-30T02:13:07Z",
+  "freeze_utc": "2026-10-30T02:15:12Z",
+  "failure_utc": "2026-10-30T02:15:13Z",
+  "diagnostic_utc": "2026-10-30T02:15:18Z",
+  "scope": "24 authenticated originals exported; first K0/en pilot fails before physical replay completes or any independent result is sealed; zero of six pilot records completed, zero of 24 attribution records completed",
+  "failing_assertion": "act[read[j]] not in read",
+  "first_record": ["K0", 406100000, "en"],
+  "diagnostic": "All six pilot records have exact action/tape composition and no action fixes its own named read site. K0/en has 14 actions whose own read site maps into another named read site; K0/fi has 23. None of the four OR10/AP10 records have this overlap. This frozen verifier imposed an unjustified stronger condition than universal no-double legality.",
+  "producer_comparison": "not opened; no pilot seal",
+  "forecast": "unavailable: complete pilot measurement and comparison timing did not occur",
+  "binding_rule": "Pilot correctness failure; do not repair or regrade exposed data, or proceed to full attribution."
+}
