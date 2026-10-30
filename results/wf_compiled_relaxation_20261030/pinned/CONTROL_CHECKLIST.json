@@ -1,0 +1,63 @@
+{
+  "before_B_eye": true,
+  "cohorts": "64 N83 plants; 4 saved K0 and 4 uniform pilot blocks across 3 cells; no cohort over256",
+  "crash_without_value": "log and repair, not a logic-value attempt",
+  "encoders_share": "input construction and proved sound reducer; local-equation evaluators and constraint encodings separate",
+  "items": [
+    {
+      "done": true,
+      "name": "CP-SAT integer/table/element encoder and native solver cp736.py",
+      "receipt": "PLANT_CONTROLS_B.json, EXHAUSTIVE_STATUS_B.json, FINAL_REVISION_REPLAY_B.json"
+    },
+    {
+      "done": true,
+      "name": "CNF one-hot/cardinality encoder and native MiniSat22 solver cnf736.py",
+      "receipt": "PLANT_CONTROLS_B.json, EXHAUSTIVE_STATUS_B.json, FINAL_REVISION_REPLAY_B.json"
+    },
+    {
+      "done": true,
+      "name": "Public prefix-tree builder and equal-chain reducer model736.py",
+      "receipt": "TOY_CONTROLS_B.json, EXHAUSTIVE_STATUS_B.json, RAIL_PROPERTY_CONTROLS_B.json"
+    },
+    {
+      "done": true,
+      "name": "Plant physical encoder and independent forward-site witness checker controls_b736.py",
+      "receipt": "PLANT_CONTROLS_B.json, SOURCE_RECEIPT_B.json"
+    },
+    {
+      "done": true,
+      "name": "Inclusive subprocess solver-call wrapper controls_b736.call_encoder",
+      "receipt": "128 full-size plus18 toy/negative calls in generated/B_calls"
+    },
+    {
+      "done": true,
+      "name": "Wrong-composition, reader+1, gap-off-one, no-reset, dropped-unequal consumers",
+      "receipt": "FAULTY_CONSUMERS_B.json, REPAIR_LOG_B.json"
+    },
+    {
+      "done": true,
+      "name": "Power gate and predeclared futility stop pilot_b736.py",
+      "receipt": "PIPELINE_REHEARSAL_B.json"
+    },
+    {
+      "done": true,
+      "name": "B verdict finalizer and Markdown renderer verdict_b736.py",
+      "receipt": "VERDICT_REHEARSAL_B.json"
+    },
+    {
+      "done": true,
+      "name": "Stage B status-only application and published-gap receipt consumer application_b736.py",
+      "receipt": "PIPELINE_REHEARSAL_B.json; implemented and rehearsed only, no B Eye application"
+    }
+  ],
+  "logic_fix_limit": 2,
+  "post_pilot_addendum": {
+    "done": true,
+    "no_retrospective_gate_credit": true,
+    "receipt": "TOY_SCOPE_ADDENDUM_B.json, CONTROLS_B_COMPLETED.json, REPAIR_LOG_B.json",
+    "timing": "after failed power pilot; before any B Eye use"
+  },
+  "power_stop": "Require90% per cell, hence4of4 planned blocks. After complete matched block stop if maximum final share in any cell is below90%; unstarted NOT_RUN. Both encoders45s. No stronger-gap retry and no B Eye after failure.",
+  "status": "ALL_DONE_WITH_RECEIPTS_BEFORE_PILOT",
+  "third_wrong_value": "FAILED_CONTROL"
+}

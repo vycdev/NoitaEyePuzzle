@@ -1,0 +1,21 @@
+[
+  {
+    "detail": "CpModelProto uses text serialization on installed OR-Tools; hash str(proto).encode() instead of unavailable SerializeToString.",
+    "kind": "no-value API crash",
+    "phase": "before pilot",
+    "wrong_value": false
+  },
+  {
+    "detail": "Use explicit rejected flags in bad-order and bad-seal rehearsals; final replay checks actual rejection. Initial code already rejected both fixtures, so no solver or verdict value changes.",
+    "kind": "rejection-test adapter hardening",
+    "phase": "before pilot",
+    "wrong_value": false
+  },
+  {
+    "kind": "control fixture domain coverage fix 1",
+    "legal_key_excluded": false,
+    "phase": "before pilot",
+    "receipt": "PRE_PILOT_DOMAIN_REPAIR.json",
+    "wrong_solver_value": false
+  }
+]
