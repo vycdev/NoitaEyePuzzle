@@ -1,0 +1,43 @@
+{
+  "status": "PINNED",
+  "rows": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/differential_crib_solver_20261029/model.py",
+      "sha256": "f5aea27a1ededc0a6dd5ddb7ee131ef086c6429977fe18135997eb01fd47e4c5",
+      "bytes": 7701,
+      "imports": [
+        "import hashlib,itertools,json,math,random,time,datetime",
+        "from pathlib import Path"
+      ],
+      "executed": true
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/full_partition_scaling_20261029/source_probability.py",
+      "sha256": "1b638c3c714cc94332d640bbfccdaecdf1b57d5cb8676964911c322cba3b9173",
+      "bytes": 3280,
+      "imports": [
+        "import functools",
+        "import itertools",
+        "import math",
+        "from fractions import Fraction as F",
+        "from source_bounds import openings,old"
+      ],
+      "executed": true
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/results/full_partition_scaling_20261029/source_bounds.py",
+      "sha256": "d4f11a2b6bdfef7888b9d695acbd0b43fe57ca41d91b8dcda8f49b113c794123",
+      "bytes": 6225,
+      "imports": [
+        "import itertools",
+        "import math",
+        "from fractions import Fraction as F",
+        "from common import load"
+      ],
+      "executed": false
+    }
+  ],
+  "blocked_recursive_chain": "source_probability -> source_bounds -> common.load -> model. common is NOT executed; owned shim supplies openings and pinned model only.",
+  "historical_output_access": "NONE",
+  "static_extraction_deviation": "Extracting native_input by next-def boundary accidentally also displayed the controls463 HARNESS constant before seal. No execution or result counts; independently authored enumerator will not use it."
+}
