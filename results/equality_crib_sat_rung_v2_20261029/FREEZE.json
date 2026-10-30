@@ -1,0 +1,88 @@
+{
+  "all_outputs_closed_before_grading": true,
+  "blinding": "Procedural separation only; solver sees ciphertext/declared cribs, no key/text.",
+  "budget_forecast_s": 9840,
+  "budget_rehearsal": {
+    "bytes": 4643,
+    "sha256": "0b95d23a52aa1efb2dd299d68e478e167386e3819da5d32af7cc922213470da5"
+  },
+  "case_caps_s": {
+    "C0/null": 30,
+    "C0/plant": 60,
+    "C1/null": 15,
+    "C1/plant": 180,
+    "C2/null": 15,
+    "C2/plant": 60
+  },
+  "class_cap": 256,
+  "code": {
+    "PROTOCOL_DEVELOPMENT.md": {
+      "bytes": 6713,
+      "sha256": "177b4da0e90034399d59d0ddf7e75119b90f44debd198ec971b5fca82e997207"
+    },
+    "budget_rehearsal.py": {
+      "bytes": 3472,
+      "sha256": "263b467f042f9ae0c1f33ae4b5ac37814f3049d6d37cae5a5879896b46c04137"
+    },
+    "cnf.py": {
+      "bytes": 3031,
+      "sha256": "c6b37a09171dbe9802922c2ae5c4be7bee04e5a8d617f3cf8cc60a8deba25f31"
+    },
+    "controls.py": {
+      "bytes": 7338,
+      "sha256": "6af9461dabc9ad6d6f75f6d4fed79b328a0df5eb5eac97859a907b3b581c36cb"
+    },
+    "encoding308.py": {
+      "bytes": 16738,
+      "sha256": "074f7d3b7c52f5a2a370ecfcbb385528987b94542d72686fd0355d76933199fa"
+    },
+    "experiment.py": {
+      "bytes": 13584,
+      "sha256": "4cfadf3e576fc5a65d1998fd06a5aa799a928b3ffb661b5567fb73c8fdef6106"
+    },
+    "physical.py": {
+      "bytes": 2587,
+      "sha256": "b0a39745c57c6cbf5f4297f81a2cc7ccb8f0a9b7958ffb092f89245770edac66"
+    },
+    "pipeline.py": {
+      "bytes": 2011,
+      "sha256": "3f606c777ed54ed371b735c24299618db7ee4f68fb0ff91a58909c8b9434d7ad"
+    },
+    "stages.py": {
+      "bytes": 9224,
+      "sha256": "0811f11159e7d4f46cd908a87db76da82909515b7ea23e8ed7f994c320c54d4c"
+    }
+  },
+  "cohort_outputs": 144,
+  "freeze_utc": "2026-10-29T22:55:19.051706+00:00",
+  "no_Eye_or_owner_gate_credit": true,
+  "pilot_receipt": {
+    "bytes": 12548,
+    "sha256": "bbb696427d43ed8c4f6769cb21227af0334ed30ea4ff472a09045e063c20f0d0"
+  },
+  "pysat_version": "1.9.dev17",
+  "remaining_s": 10435.948749,
+  "seeds": [
+    332000000,
+    332000001,
+    332000002,
+    332000003,
+    332000004,
+    332000005,
+    332000006,
+    332000007,
+    332000008,
+    332000009,
+    332000010,
+    332000011
+  ],
+  "settings": {
+    "A": 3,
+    "l": 24,
+    "n": 8,
+    "total_length": 72
+  },
+  "solver": "Cadical195 one serial worker",
+  "start_utc": "2026-10-29T21:49:15+00:00",
+  "success_rule": "CAPPED if >4/12 C1 caps; otherwise C1 min accuracy>=.98 in>=9/12 and null UNSAT>=9/12 -> CRIBS_IDENTIFY; else same C2 -> CRIBS_PARTIAL; otherwise CRIBS_INSUFFICIENT."
+}

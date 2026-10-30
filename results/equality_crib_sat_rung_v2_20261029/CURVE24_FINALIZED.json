@@ -1,0 +1,214 @@
+{
+  "all_seed_replays": 6,
+  "closed_before_grading": true,
+  "complete": true,
+  "emission_decode_residuals": 0,
+  "grade": {
+    "bytes": 8641,
+    "sha256": "021bf4a5feaddc3e784505bf27b0b12557160904eff2b9b5f517951320c61db0"
+  },
+  "label": "curve24",
+  "outputs": 6,
+  "physical_ticks": 15600,
+  "seal": {
+    "bytes": 3470,
+    "sha256": "ac6edd4455d4a93a7f050ddeef9f6957bc1658b84870338c3e83d5cfc858f06b"
+  },
+  "summary": {
+    "cells": [
+      {
+        "bits_left": [],
+        "capped": 0,
+        "classes": [],
+        "exact_sets": 0,
+        "level": "C0",
+        "min_accuracy_all": [],
+        "min_accuracy_seen": [],
+        "mode": "K0",
+        "n": 0,
+        "null_UNSAT": 0,
+        "null_capped": 0,
+        "planted_enumerated": 0,
+        "relations": [],
+        "renaming_classes": []
+      },
+      {
+        "bits_left": [
+          8.0,
+          7.118941072723508,
+          6.539158811108031
+        ],
+        "capped": 1,
+        "classes": [
+          256,
+          139,
+          93
+        ],
+        "exact_sets": 2,
+        "level": "C1",
+        "min_accuracy_all": [
+          null,
+          0.08333333333333333,
+          0.08333333333333333
+        ],
+        "min_accuracy_seen": [
+          0.0,
+          0.08333333333333333,
+          0.08333333333333333
+        ],
+        "mode": "K0",
+        "n": 3,
+        "null_UNSAT": 0,
+        "null_capped": 0,
+        "planted_enumerated": 3,
+        "relations": [
+          ">=",
+          "=",
+          "="
+        ],
+        "renaming_classes": [
+          256,
+          139,
+          93
+        ]
+      },
+      {
+        "bits_left": [],
+        "capped": 0,
+        "classes": [],
+        "exact_sets": 0,
+        "level": "C2",
+        "min_accuracy_all": [],
+        "min_accuracy_seen": [],
+        "mode": "K0",
+        "n": 0,
+        "null_UNSAT": 0,
+        "null_capped": 0,
+        "planted_enumerated": 0,
+        "relations": [],
+        "renaming_classes": []
+      },
+      {
+        "bits_left": [],
+        "capped": 0,
+        "classes": [],
+        "exact_sets": 0,
+        "level": "C0",
+        "min_accuracy_all": [],
+        "min_accuracy_seen": [],
+        "mode": "LF4",
+        "n": 0,
+        "null_UNSAT": 0,
+        "null_capped": 0,
+        "planted_enumerated": 0,
+        "relations": [],
+        "renaming_classes": []
+      },
+      {
+        "bits_left": [
+          6.22881869049588,
+          3.584962500721156,
+          6.22881869049588
+        ],
+        "capped": 2,
+        "classes": [
+          75,
+          12,
+          75
+        ],
+        "exact_sets": 1,
+        "level": "C1",
+        "min_accuracy_all": [
+          null,
+          0.16666666666666666,
+          null
+        ],
+        "min_accuracy_seen": [
+          0.08333333333333333,
+          0.16666666666666666,
+          0.041666666666666664
+        ],
+        "mode": "LF4",
+        "n": 3,
+        "null_UNSAT": 0,
+        "null_capped": 0,
+        "planted_enumerated": 3,
+        "relations": [
+          ">=",
+          "=",
+          ">="
+        ],
+        "renaming_classes": [
+          75,
+          12,
+          75
+        ]
+      },
+      {
+        "bits_left": [],
+        "capped": 0,
+        "classes": [],
+        "exact_sets": 0,
+        "level": "C2",
+        "min_accuracy_all": [],
+        "min_accuracy_seen": [],
+        "mode": "LF4",
+        "n": 0,
+        "null_UNSAT": 0,
+        "null_capped": 0,
+        "planted_enumerated": 0,
+        "relations": [],
+        "renaming_classes": []
+      }
+    ],
+    "paired": [
+      {
+        "level": "C0",
+        "pairs": []
+      },
+      {
+        "level": "C1",
+        "pairs": [
+          {
+            "K0": 256,
+            "LF4": 75,
+            "LF_minus_K0": null,
+            "both_exact": false,
+            "pair": 0
+          },
+          {
+            "K0": 139,
+            "LF4": 12,
+            "LF_minus_K0": -127,
+            "both_exact": true,
+            "pair": 1
+          },
+          {
+            "K0": 93,
+            "LF4": 75,
+            "LF_minus_K0": null,
+            "both_exact": false,
+            "pair": 2
+          }
+        ]
+      },
+      {
+        "level": "C2",
+        "pairs": []
+      }
+    ],
+    "physical_ticks": 15600,
+    "readable_text": false,
+    "seed_replays": 6,
+    "verdicts": {
+      "K0": "CRIBS_INSUFFICIENT",
+      "LF4": "CRIBS_INSUFFICIENT"
+    }
+  },
+  "summary_verdict_scope": "main only; other cohort verdict fields are threshold mechanics without scientific verdict status",
+  "table": {
+    "bytes": 470,
+    "sha256": "aa36d2098da051de57abfb4a68eba5c6317356d922da94067047b5e77d571a77"
+  },
+  "witnesses": 650
+}

@@ -1,0 +1,172 @@
+{
+  "K0_zero_proof": "An output at r(a) goes to T_a^-1(r(a)-1); legality T_a(r_j)+1!=r(a) for every bank site excludes all bank positions. First tick has no previous card. Induction gives zero active guards.",
+  "LF4_supplied_s": 0.0058394999941810966,
+  "LF4_verified": {
+    "decode_residuals": 0,
+    "emission_residuals": 0,
+    "guard_activations": 3,
+    "ticks": 24
+  },
+  "LF4_witness": {
+    "key": {
+      "actions": [
+        [
+          0,
+          5,
+          1,
+          3,
+          4,
+          2
+        ],
+        [
+          0,
+          3,
+          2,
+          4,
+          1,
+          5
+        ]
+      ],
+      "deck": [
+        5,
+        1,
+        4,
+        0,
+        3,
+        2
+      ]
+    },
+    "packet": {
+      "cipher": [
+        [
+          4,
+          0,
+          1,
+          0,
+          3,
+          0,
+          4,
+          5
+        ],
+        [
+          4,
+          1,
+          3,
+          4,
+          2,
+          3,
+          5,
+          3
+        ],
+        [
+          4,
+          1,
+          3,
+          2,
+          0,
+          1,
+          2,
+          1
+        ]
+      ],
+      "equalities": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          4,
+          2,
+          6,
+          2
+        ]
+      ],
+      "known": [],
+      "mode": "LF4",
+      "n": 6,
+      "reads": [
+        0,
+        2
+      ],
+      "shuffle": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        0
+      ]
+    },
+    "physical": {
+      "decode_residuals": 0,
+      "emission_residuals": 0,
+      "guard_activations": 3,
+      "ticks": 24
+    },
+    "seed": 332003001,
+    "supplied_classes": 1,
+    "supplied_status": "EXHAUSTED",
+    "words": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "complete": true,
+  "full_shape_controls": [
+    {
+      "decode_residuals": 0,
+      "emission_residuals": 0,
+      "guard_activations": 0,
+      "mode": "K0",
+      "solve_s": 0.13988958299160004,
+      "ticks": 144
+    },
+    {
+      "decode_residuals": 0,
+      "emission_residuals": 0,
+      "guard_activations": 0,
+      "mode": "LF4",
+      "solve_s": 0.1615618329960853,
+      "ticks": 144
+    }
+  ]
+}

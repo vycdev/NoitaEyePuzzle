@@ -1,8 +1,42 @@
-On October 29, 2026, we added two finished solver studies to the shared record.
-One study found that supplying the shuffle and readers still left the tested action search unresolved.
-The other reached its search limit on all thirty-two larger synthetic examples.
-Both results retain their validation limits and provide no evidence against a whole cipher family.
-No readable text appeared, and the current task checks whether repeated positions can identify small synthetic messages.
+On October 29, 2026, we fixed an impossible test and studied short made-up messages with three symbols.
+Every possible key was checked in forty-two small tests, and both trial runs of the full workflow passed.
+One reader passed only after four known symbols were supplied, while the other passed using equality hints in ten completed examples.
+Many searches without the hints timed out, so the full information contributed by those hints remains unknown.
+No readable text appeared, and the next task is a faster way to count the remaining possibilities.
+
+## Step332 equality-crib SAT rung v2 — October29,2026
+
+|Date / Tier / ID|Hypothesis and test|Result and limits|
+|---|---|---|
+|2026-10-29 / Tier1 /332-controls|Correct K0 guard invariant and explicitly active LF4 witness; repeat36 old+6new exact fibre sets and full24-output production rehearsal.|PASS:42/42 set/count matches,0 mismatches;K0 guard0,LF4 active3/24;generation/replay/enumeration/null/report/finalizer/corruption routes complete.|
+|2026-10-29 / Tier1 /332-curve|C1 ambiguity decreases with total length24/48/72/108 atN8/A3,cap256,3paired plants/length; add fourth-pair selection.|SelectedN8/A3,total72;censored lower-bound display slopes K0-0.395685,LF4-0.294060bits/equality position;true slope UNKNOWN under caps;ciphertext length and equalities change together.|
+|2026-10-29 / Tier1 /332-main|Frozen12paired K0/LF4 toys xC0/C1/C2 xmatched null;seal144 outputs before grading;≥9/12 complete min accuracy≥98%and≥9/12 nullUNSAT.|UNCLEAR / K0 **CRIBS_PARTIAL**,LF4 **CRIBS_IDENTIFY**;C1 ≥98% in8/12 vs10/12 complete cases,time caps K0 1/12, LF4 2/12;C2 both12/12 exact;C1/C2 nulls12/12 each;101 witnesses/7,272 symbols.Full counts/bits/accuracy/caps/nulls in[report](EQUALITY_CRIB_SAT_RUNG_V2_20261029.md).No readable text,Eye input,model exclusion,SIGNAL or recovery-gate credit.|
+|2026-10-29 /Tier1 /332-info|Measure C0−C1 information loss without subtracting censored bounds as estimates.|All5 exact main paired comparisons0bits;19 C0 sets time-capped,so true main gain unidentified.24-symbol rehearsal only:K0 3.478/≥2.678bits,LF4 2.624/3.233bits removed.No source/cipher exclusion.|
+
+
+## Step332 late delivered administrative handoffs — October29,2026
+
+<!-- step332-late-fold sha256:7d2f692d81fe31c05226fde2445bcb8246469ba75b1bb9e6b76ed54fd66c2158 path:notes/pending/step309_IDEAS_ROWS.md -->
+
+# Step 309 pending Tier 1 rows
+
+| Queue | Tier | Idea | Outcome | Evidence |
+|---|---|---|---|---|
+| 130 | 1 | LF4 passage-detector and all-original-block null sensitivity | DESCRIPTIVE; the original extra beyond all H is conditioned to zero, and all 4,080 null totals were at least their parent totals. No calibrated p-value, family discrimination or Eye recovery credit. | LF4_BLOCK_NULL_DETECTOR_SENSITIVITY_20261029.md; results/lf4_block_null_detector_sensitivity_20261029/ |
+
+A synthetic passage can remain protected even when the detector reports a different maximal window, and the all-block null naturally preserves the original kernels. The experiment found additional overlapping or outside windows, but its conditional null does not reproduce the Eye's five-block comparison or establish a mixing distribution.
+
+<!-- /step332-late-fold -->
+
+<!-- step332-late-fold sha256:577093b95e59c11bfb2dbe2cf957677bf109736eb9f5c9f9d7e7adb33b5b674d path:notes/pending/step325_IDEAS_ROWS.md -->
+
+# Step 325 handoff
+
+Tier 1 | Independent rebuild of the sealed 189-feature bank | INCOMPLETE | Draft detector passed 3,844 exhaustive short-string pairs; 511 binary run/gap strings and one full-shaped renamed carrier across ten views passed limited checks. Production barrier, planted pilot and main were not run; no reference comparison or scientific verdict.
+
+The independent feature draft and a partial definition freeze are available for continuation. These preliminary tests do not establish that the 189 measurements agree with the sealed producer.
+
+<!-- /step332-late-fold -->
 
 ## Step332 lane-1 final handoff fold — October 29, 2026
 
