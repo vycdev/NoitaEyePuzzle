@@ -1,0 +1,5 @@
+# Receipt reproduction
+
+This run stopped at FAILED_CONTROL. Do not run the interrupted pilot or main as a prospective repetition. `INPUTS.json` records the exact authenticated factory and program bytes before the pilot; `GENERATED_MANIFEST.json` records ignored control and interrupted-pilot packets. The code is preserved for audit and does not meet the requested independence or gate-writer requirements.
+
+With the 592 factory copied to this directory's `generated/factory` and the exact lane-6 569 archive paths in `INPUTS.json`, a clean owned copy of the directory can reproduce the pre-pilot checks with `python3 study.py controls` and `python3 study.py power`. Generation destinations must not already exist. The first interrupted slow control is preserved as `generated/endpoint_control_interrupted`; `generated/endpoint_control` is the completed pre-pilot control. No changed script was run after the pilot started. The next study must implement independent counters and a mask generator, exercise the complete writer and power reducer before any draw, and use fresh namespaces.
