@@ -1,3 +1,0 @@
-| 404 | Independent six-fibre nested equality-crib census | FAILED_CONTROL | The pre-pilot integrated serialized report and corruption rehearsal was incomplete, so the later six-fibre/60-level agreement is exploratory only. In that invalidly continued run physical, SAT and historical sets differed by 0; the exposed positive example reduced joint support 16→4 under true cribs, and false controls became empty. | [report](../NESTED_CRIB_SIX_FIBRE_INDEPENDENT_REDTEAM_20261030.md) |
-
-The planned preparation gate was not completed before the pilot, making the overall run FAILED_CONTROL despite later numerical agreement. The exposed six synthetic fibres do not support an Eye claim, entropy estimate, family weight, or recovery-gate credit.

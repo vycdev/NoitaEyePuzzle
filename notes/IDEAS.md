@@ -13360,3 +13360,55 @@ NEXT: Test a frozen long-read-orbit K0 source arm on fresh nine-body synthetic p
 
 The historical E8 medians describe the share of returns in the first eight lags, not the total early or late hit counts. The new accounting cannot be interpreted because the required pre-pilot workflow was incomplete, and the saved pilot receives no credit.
 
+
+
+<!-- step398 administrative fold: step395_IDEAS_ROWS.md; sha256:3a8b49f07494eb4c5930d183810ca4f1ed4d41bf59c975338f877c9bc7fc1f67 -->
+
+# Step 395 pending Tier 1 handoff
+
+| Status | Scope | Result |
+|---|---|---|
+| INCOMPLETE (pre-pilot control timing) | Independent support anatomy, fixed 16 selected 370 groups; 64 K0/LF4 original/null packets | All eligible producer packet, passage and triangle-audit fields agree; LF4/K0 triangle-floor hits 2/16 and 11/16, nulls 8/16 and 12/16. LF4 has one absent triangle and 13 long repeated-label shortfalls; K0-only joint passes 8, of which support fails in all 8 and alone in 7. The qualifying-support-plus-global-conflict control passed only after the pilot, so the full requested protocol cannot receive MATCH. |
+
+The reconstructed packets and independent triangle measurements agree with the saved producer data for this selected subset, and no readable unknown text appeared. One required conflict-veto fixture was late, so the numerical agreement is descriptive and does not earn protocol, recovery or family-discrimination credit.
+
+
+
+<!-- step398 administrative fold: step399_IDEAS_ROWS.md; sha256:d778fe976c71df027206279e557429fc0c15d39b5558bdb1fbe7bf9ddb2f2ba0 -->
+
+# Step 399 handoff
+
+| Tier | Item | Result | Evidence |
+|---|---|---|---|
+| 1 | Fresh TC5/TC6 frozen-dose replication | PILOT_STOP: TC6 projected sign power 0.736659 < 0.8; no main cohort or replication verdict | notes/LF4_TC5_TC6_FRESH_REPLICATION_20261030.md |
+
+The excluded eight-group pilot did not meet the frozen power requirement, so the larger replication was not run. The artificial count instrument passed and the pilot and development products reconstructed exactly; neither result establishes a full-card success.
+
+
+
+<!-- step398 administrative fold: step400_IDEAS_ROWS.md; sha256:8abb512103a0c2470519abe774f70e18b13905e3df25d8e0a4b0242751e2c78f -->
+
+# Step 400 pending Tier 1 row
+
+| Task | Status | Evidence | Scope |
+|---|---|---|---|
+| AS8/EQ8 independent historical pilot red-team | DISCREPANCY | 64/64 sources/read banks match through originals; 0/64 ciphertexts and 0/32 null receipts match. Adapter used m=8 where the producer used m=16 before deriving its eight-swap core. | Full sealed eight-group census and empty-directory regeneration completed; the result does not independently validate the producer's four-arm pilot. |
+
+The independent AS8 and EQ8 medians were S2 43/58, E8 .544231/.482639 and triangle support 0/24, versus producer 41.5/69.5, .503788/.547651 and 10/22 on the same eight groups. The discrepancy is attributable to the incorrectly selected inherited base-key input; no sealed result was tuned or regraded and no readable unknown text appeared.
+
+
+
+<!-- step398 administrative fold: step404_IDEAS_ROWS.md; sha256:d5c0acf0d63c75b0447357bb4cc9bec7e12447e9ce6584ecf1c62f9985839814 -->
+
+| 404 | Independent six-fibre nested equality-crib census | FAILED_CONTROL | The pre-pilot integrated serialized report and corruption rehearsal was incomplete, so the later six-fibre/60-level agreement is exploratory only. In that invalidly continued run physical, SAT and historical sets differed by 0; the exposed positive example reduced joint support 16→4 under true cribs, and false controls became empty. | [report](../NESTED_CRIB_SIX_FIBRE_INDEPENDENT_REDTEAM_20261030.md) |
+
+The planned preparation gate was not completed before the pilot, making the overall run FAILED_CONTROL despite later numerical agreement. The exposed six synthetic fibres do not support an Eye claim, entropy estimate, family weight, or recovery-gate credit.
+
+
+
+<!-- step398 administrative fold: step405_IDEAS_ROWS.md; sha256:a48b1cff92f49333f6b7cd03d3da41948ab424bae69db556956e581182056f9b -->
+
+| 405 | Tier 1 | Supplied-state K0 triangle controls and pilot | FAILED_CONTROL: two paired pilot groups replay exactly and 00/11 match originals; frozen bootstrap accepts empty lowercase-language strata, so main stopped. |
+
+Both saved pilot pairs passed physical and fixed-state endpoint checks, but the frozen bootstrap mishandles their language labels and the finalizer fails to catch it. No historical support estimates, contribution estimates or readable text resulted.
+
