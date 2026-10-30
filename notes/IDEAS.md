@@ -2,7 +2,7 @@ On October 30, 2026, we tested sixteen ways to delay a moving reader’s updates
 The completed checks passed, and three selected designs each ran sixty-four fresh groups alongside matched shuffles and two reference designs.
 Stronger update tapes reduced later repeats, but the best design passed all six structure requirements in only sixteen of sixty-four groups, compared with thirty-five for the standard reference.
 Its five whole-card successes versus one for the reference gave the predeclared PARTIAL result, with no statistically clear improvement and no readable unknown text.
-The next task is to explain the missing triangle support from the saved groups before changing the reader or source.
+We also filed 14 reports from other research lanes, and the next task is to explain the missing triangle support from the saved groups before changing the reader or source.
 
 ## Step582 queued reader × tape strength grid
 
@@ -15708,3 +15708,110 @@ The repaired long-window count detected the requested synthetic fixture copies, 
 | 575 pair S2 attribution | ATTRIBUTION_UNSTABLE | Eye 18/66 E1/W1 and 35/66 in six intended long-opening pairs exceed the individual-group 97.5th percentiles in all four saved/fresh reference sets. LF4 largest-share and concentration placement changes from above saved to inside fresh; all 544 group sums and 36 Eye pairs match saved counts, fixed-total controls and original-packet rebuild pass. No family exclusion, weight update, Eye fit, or readable text. |
 
 The Eye's returns are concentrated in two pairs, with E1/W1 contributing 18 and E4/E5 11 of the 66. The qualitative comparison is unstable for two LF4 concentration measures between the saved and fresh samples, while the Eye's designated and long-opening shares remain above both families' observed central ranges.
+
+## Step582 delivery rebase handoffs
+
+The following prose arrived from other lanes during the completed study and was folded administratively after the main verdict and replay. It did not change step582 settings or conclusions.
+
+### Imported step555_IDEAS_ROWS
+
+# Step555 Tier1 handoff
+
+We built two synthetic discovery methods and both exactly matched all twelve tiny controls; P2 completed the two fresh N9 catalogues with 102 and 303 classes and both planted classes included. Its median speedup lower bound is 2.182×, below the required 5× release threshold, so the verdict is NO_PARADIGM_GAIN, all N11 runs are withheld and the discovery line rests through step565; no readable text or Eye-input work occurred.
+
+|Tier|Hypothesis / test|Result and numbers|Scope / evidence|
+|---|---|---|---|
+|1 /555-regression|Step517 can be replayed without changing its catalogue.|PASS:50 source/freeze pins,12 exact tiny packet/reference/output comparisons,2 N11 input hashes;28 positive class occurrences.|Canonical JSON round-trip comparisons; full historical files separately hash-authenticated.|
+|1 /555-P1|Isomorph-forced relative-action enumeration eliminates the unknown-shuffle discovery bottleneck.|Tiny12/12 exact; median0.044738s, descriptive288.644× versus517. N9 complete0/2; power pass=False.|Direct effective-action/common-factor enumeration; no posterior weights or Eye fit.|
+|1 /555-P2|Symmetry breaking and persistent learned SAT clauses improve action discovery.|Tiny12/12 exact; median12.804197s, descriptive1.009× versus517. N9 complete2/2;102/303 classes, both plants included;2.182× speedup lower bound, below5×.|Exact CNF, physical replay, canonical class blocks; retained one SAT instance across refinements.|
+|1 /555-stop|Only >=5× median N9 gain releases N11 discovery.|NO_PARADIGM_GAIN; N11 status=NOT_RUN_POWER_STOP. No scoreboard weight, cipher SIGNAL, family exclusion or recovery-gate credit.|[Report](N11_DISCOVERY_NEW_PARADIGM_20261030.md); [pilot](../results/n11_discovery_new_paradigm_20261030/POWER_PILOT.json).|
+
+NEXT: Independently audit P2’s sealed N9 catalogue and completeness proof, with no new solver-discovery runs before step566.
+
+### Imported step573_IDEAS_ROWS
+
+# Step 573 pending Tier 1 rows
+
+| Item | Status | Evidence |
+|---|---|---|
+| Independent passage detector | DETECTOR_AGREES | Full finite references and 19 carriers pass; 384/384 canonical passage lists agree, six counts 359/377/369/347/366/192, joint 179. |
+| Passage definition | DEFINITION_ROBUST within the frozen 23/25 test | Both prefix cuts preserve all Eye floors at 23 and 25; joint changes at most 2/384; length 26 loses four Eye floors. |
+| 632: offset floor | OFFSET_FLOOR_NONDISCRIMINATING | 369/384 K0 groups have maximum 4 distinct signed offsets per pair and pass threshold 4; Eye maximum is exactly 4. |
+
+The independent detector reproduced all canonical passage lists in 384 synthetic groups and passed the exhaustive and planted controls. The requested nearby definition changes were robust, while the offset floor passed 96.09% of these K0 groups and the Eye sat exactly on its threshold.
+
+### Imported step577_IDEAS_ROWS
+
+# Step 577 handoff
+
+Fresh logged synthetic repeat ancestry is **ANCESTRY_INCOMPLETE**: 32 balanced EN/FI matched groups at four doses yielded median post raw/corrected increments 18/0/53.5, while median inherited-supported changes were −32/−74.5/−143.5 and 88 post endpoints remained unresolved. All 128 packets replay physically and their summaries rebuild, but the complete fixture-by-fixture detector/partition exercise was performed after the main rather than before it, so the prospective control ordering is incomplete and the results are exploratory.
+
+| Tier | Item | Result | Scope |
+|---|---|---|---|
+| 1 | Fresh repeat-source ancestry, step 577 | ANCESTRY_INCOMPLETE; 91 all / 88 post endpoint occurrences unresolved; +10% aggregate entered 1750, exited 1691, delta +59 | Synthetic TB3 A+BE3/K0, 32 matched groups, no Eye access; post-main completion of fixture detector/partition controls limits prospective status. |
+
+Continuation: **FAILED_CONTROL** before the replacement pilot and main; the added unsupported-equal alignment assertion failed on the rerun designated by the continuation freeze as its sole permitted harness correction. The preliminary four-group pilot passed replay/physical/detector checks but cannot authorize main; the original 32-group exploratory cohort remains qualified as above.
+
+### Imported step578_IDEAS_ROWS
+
+# Step 578 — Tier 1 pending rows
+
+| Direction | Result | Evidence |
+|---|---|---|
+| N7 tie-power schedule and win-rate uncertainty | SCHEDULE_SENSITIVE; WIN_RATE_UNCERTAINTY_DOMINATES | 256 fresh schedules: fixed-p first crossing ranges 448–655 (.55) and 69–109 (.65); uniform/Jeffreys posterior-predictive ranges 132–206 / 128–193. Original-order 561/182/90/52/33 reproduced; 96 simulation checks and empty rebuild passed. Pilot full-summary rebuild occurred after main. |
+
+The number of ties needed varies with both the widths and the true win rate, and the assumed win rate makes the larger difference in this comparison. Posterior-predictive power averages over uncertainty under a shared-probability model and does not guarantee future power; no readable text appeared.
+
+### Imported step580_IDEAS_ROWS
+
+| 580 | Exact synthetic isomorph information replication | Tier 1 | GAUGE_QUALIFIED: N5 full 1,843,200-key support and restricted N6/N7 supports 518,400/25,401,600; independent exact routes agree, TC witness 480/480 and LF4 160/120. Ciphertext-only assertions contribute no additional information conditional on the ciphertext; LF4 coordinate freedom requires preserving the first nonreader. |
+
+The two independent toy counters reproduced the earlier witness counts and showed that false ciphertext assertions have empty fibres. The coordinate-gauge correction holds for the stated closed supports, but neither these toy counts nor analytic N83 coordinate freedoms measure Eye plaintext information.
+
+### Imported step583_IDEAS_ROWS
+
+| 1 | Repeat-conditioned fixed-window ciphertext isomorph coverage on matched factory and independent-prose references | PROTOCOL_INCOMPLETE: required nine-body sensitivity controls were only run after the single Eye reading. Descriptively Eye L24 conditioned coverage 254/867 is within both factory bands, versus unrestricted 604/867 above both; proxy correlations meet the numerical rule but are conditional on the source laws. | [Report](REPEAT_CONDITIONED_ISOMORPH_COVERAGE_20261030.md) |
+
+Requiring at least three repeats removes the previously observed length-24 coverage mismatch against these two factory samples, although the Eye remains above both independent-prose samples. The pre-Eye sensitivity control used isolated windows instead of full packets, so the experiment cannot receive clean gate credit; no readable text appeared.
+
+### Imported step584_IDEAS_ROWS
+
+| 584 | LF4-TC6 opening-only masked rise | Tier 1 | OPENING_ONLY_RARE_LF4: LF4 OPEN20 any bc 0/256, exact 95% 0–1.43%; LF4 OPEN9 and both paired fresh K0 arms also 0/256. All branch opportunities eligible; zero paired discordances leave cipher/source contrasts unresolved. | [report](LF4_OPENING_MASKED_RISE_20261030.md) |
+
+In these synthetic opening-only sources, the E4/E5-style event was rare under the tested LF4 and K0 laws. The shared detector and reused public books limit the inference, and no readable text or recovery credit resulted.
+
+### Imported step585_IDEAS_ROWS
+
+| 585 | Disjoint passage support | FILTER_SEPARATES on 32 fresh paired synthetic DICE24/K0 groups; locked F_DISJOINT signed-rank p=.0044168662 after excluded pilot p=.0078125. | Main DICE A/B/F component medians 75.5/44/19; K0 77/60.5/27. Cross-block retention 5/1056, strict guaranteed-edge retention 1552/6158; K0 guaranteed retention 1178/10093. Finite 523 source/prototype prior only; no Eye data or family exclusion. | [Report](DISJOINT_PASSAGE_SUPPORT_FILTER_20261030.md) |
+
+The filter removed almost all synthetic cross-block bridges and produced a statistically separated component size in the fresh main sample. It also discarded about three quarters of DICE24's guaranteed edges, so the separation comes with a substantial loss of genuine structure.
+
+### Imported step586_IDEAS_ROWS
+
+# Step 586 pending Tier 1 row
+
+DICE24 showed lower E8 than paired K0 in both English and Finnish synthetic cohorts, with later returns more frequent. Protected-block nulls retained many six-floor joint passes, and language remains confounded with books, alphabet and prototype actions.
+
+| Step | Tier | Question | Result | Scope and receipt |
+|---|---|---|---|---|
+| 586 | 1 | DICE24 versus K0 language split, fresh paired synthetic cohorts | Pilot PASS; main EN/FI paired K0-minus-DICE E8 +.280/+.230, 95% whole-block CIs [.225,.339]/[.153,.311]. DICE joints 5/16, 8/16; nulls 6/16, 9/16; corners 4/16, 5/16, nulls 0/16, 1/16. | Nine reused books; alphabet/prototype/source confounded; detector shared; feasibility-conditioned null, no Eye fit or family exclusion. [Report](DICE24_LANGUAGE_SPLIT_20261030.md) |
+
+### Imported step587_IDEAS_ROWS
+
+| Tier | Task | Result | Evidence |
+|---|---|---|---|
+| 1 | Independent lazy inverse-card check, step 587 | INCOMPLETE: finite one-body subcase only; historical tiny controls 0/12, N11 not run; no readable text or gate credit. | notes/LAZY_INVERSE_CARD_INDEPENDENT_CHECK_20261030.md |
+
+An independent small physical and inverse-card enumeration agreed for a legal synthetic input and an impossible null, after correcting a reader-order weight error. The required nine-body audit and bounded N11 replay remain unfinished, so the earlier results have not been independently confirmed.
+
+### Imported step590_IDEAS_ROWS
+
+|step590 stationary A3 first returns|Do the three archived stationary-iid rising pooled hazards survive independent enumeration and changes of fork/source?|AGREES: exact H N7 2343/2074, N8 83323/68944, N9 8455/5467; A2 H 360/299. Full 48-key fresh A3 panel and empty rebuild agree; H depends on fork and source, and one of 48 keys has H>1 in all 18 fork/law cells.|THEORY — finite synthetic mechanism capability, no Eye SIGNAL or recovery credit.|
+
+Independent physical decks and a relative-state DP reproduce the archived counterexamples and show that their timing depends on the fork and source probabilities. The fresh panel covers 48 keys and every length-eight common word for six forks and three source laws; its frequencies describe only this bounded panel.
+
+### Imported step591_IDEAS_ROWS
+
+| 591 | Tier 1 | Original-arrow four-map coset spectrum replication | FULL_SPECTRUM_AGREES: 83/83 arrows, 13/13 spectra, 91/91 historical witnesses; 0 finite false rejections. General and single-83 local tests UNRESOLVED. | Local compatibility is necessary only; no new global conclusion, exclusion, readable text or recovery credit. [Report](FOUR_MAP_COSET_SPECTRUM_FULL_REPLAY_20261030.md) |
+
+The original four maps confirm all thirteen previously reported component spectra, including the two singleton arrows missing from the earlier independent replay. Every component admits an 83-cycle length, which leaves both local tests unresolved and does not establish a global key.

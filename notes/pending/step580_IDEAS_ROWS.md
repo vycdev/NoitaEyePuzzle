@@ -1,3 +1,0 @@
-| 580 | Exact synthetic isomorph information replication | Tier 1 | GAUGE_QUALIFIED: N5 full 1,843,200-key support and restricted N6/N7 supports 518,400/25,401,600; independent exact routes agree, TC witness 480/480 and LF4 160/120. Ciphertext-only assertions contribute no additional information conditional on the ciphertext; LF4 coordinate freedom requires preserving the first nonreader. |
-
-The two independent toy counters reproduced the earlier witness counts and showed that false ciphertext assertions have empty fibres. The coordinate-gauge correction holds for the stated closed supports, but neither these toy counts nor analytic N83 coordinate freedoms measure Eye plaintext information.

@@ -1,3 +1,0 @@
-| 585 | Disjoint passage support | FILTER_SEPARATES on 32 fresh paired synthetic DICE24/K0 groups; locked F_DISJOINT signed-rank p=.0044168662 after excluded pilot p=.0078125. | Main DICE A/B/F component medians 75.5/44/19; K0 77/60.5/27. Cross-block retention 5/1056, strict guaranteed-edge retention 1552/6158; K0 guaranteed retention 1178/10093. Finite 523 source/prototype prior only; no Eye data or family exclusion. | [Report](../DISJOINT_PASSAGE_SUPPORT_FILTER_20261030.md) |
-
-The filter removed almost all synthetic cross-block bridges and produced a statistically separated component size in the fresh main sample. It also discarded about three quarters of DICE24's guaranteed edges, so the separation comes with a substantial loss of genuine structure.

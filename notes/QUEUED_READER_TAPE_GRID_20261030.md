@@ -8,7 +8,7 @@ Owner/orchestrator Tier1, lane1, namespace582000000+. Start **2026-10-30T07:47:0
 
 One active numerical worker and one numerical thread; Python is the absolute `/Users/vycdev/eyeloop/venv/bin/python`, Node is single-threaded, and inherited nice10 is checked. A redundant nice command initially warned; the verified inherited priority was used thereafter. No agents, downloads or installations were used. All temporary/cache/bulk writes are local ignored generated storage. The source is unchanged548 **TB3/A+BE3**, nine pinned public books, fresh582 seeds; no source change or new guard/reader repair. K0, TC6 and TC4 share deck/read/S and nested8/6/4-pair prefixes, independently checked in every cohort. RAIL retains548's public two-transposition parity action and modulo41 even reader with no guard. QT uses modulusA and the exact inherited nonpersistent spare-bank guard. LF4-TC6 has the inherited three-letter reader history and no commit lag.
 
-INPUTS authenticates65 exact pipeline/source files. No Eye body, array, hash or fit; private fixture, historical answer, game/save/login, process inspection/intervention, settings/power/event log or external post/contact was accessed. No running-step research output547/552/554/555/573/581 was consulted. At delivery only, pending552/576 handoff prose was folded administratively after research results were sealed; it did not alter any design, source, result or verdict. The98%-plus-proven-equivalence recovery gate is unchanged and untested.
+INPUTS authenticates65 exact pipeline/source files. No Eye body, array, hash or fit; private fixture, historical answer, game/save/login, process inspection/intervention, settings/power/event log or external post/contact was accessed. No running-step research output547/552/554/555/573/581 was consulted. At delivery only, pending handoff prose, including552/555/573/576, was folded administratively after research results were sealed; it did not alter any design, source, result or verdict. The98%-plus-proven-equivalence recovery gate is unchanged and untested.
 
 ## Theory frozen before groups
 
@@ -115,3 +115,5 @@ REPLAY regenerates all **1,216 pilot/main original/null carriers byte-for-byte**
 Lane1 folds all pending handoffs present at delivery, preserving source qualifications and correcting only relative link depth. README and the five-sentence daily ledger summary are updated; the existing fingerprint research-map node is updated without a new calibration node. Research-map tests and staged artifact budget run before commit/push. No AGENTS.md section is added.
 
 NEXT: Attribute the queued-reader triangle-floor losses to guard breaks and queue trimming on the saved step582 groups, without changing the source or reader.
+
+Delivery rebase addendum: the first push was rejected after other lanes advanced main. A clean rebase imported12more pending handoffs; all14total were folded as documentation only. The frozen study and verdict did not change.
