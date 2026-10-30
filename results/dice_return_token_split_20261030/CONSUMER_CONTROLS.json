@@ -1,0 +1,137 @@
+{
+  "allocation_consumers": {
+    "equal": {
+      "equal": 1.0,
+      "integer_sums": {
+        "equal": 1024,
+        "total": 1024,
+        "unequal": 0
+      },
+      "intervals": {
+        "equal": [
+          1.0,
+          1.0
+        ],
+        "total": [
+          1.0,
+          1.0
+        ],
+        "unequal": [
+          0.0,
+          0.0
+        ]
+      },
+      "shares": {
+        "equal": {
+          "interval": [
+            1.0,
+            1.0
+          ],
+          "point": 1.0,
+          "undefined_draws": 0
+        },
+        "unequal": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0,
+          "undefined_draws": 0
+        }
+      },
+      "total": 1.0,
+      "unequal": 0.0
+    },
+    "unequal": {
+      "equal": 0.0,
+      "integer_sums": {
+        "equal": 0,
+        "total": 1024,
+        "unequal": 1024
+      },
+      "intervals": {
+        "equal": [
+          0.0,
+          0.0
+        ],
+        "total": [
+          1.0,
+          1.0
+        ],
+        "unequal": [
+          1.0,
+          1.0
+        ]
+      },
+      "shares": {
+        "equal": {
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "point": 0.0,
+          "undefined_draws": 0
+        },
+        "unequal": {
+          "interval": [
+            1.0,
+            1.0
+          ],
+          "point": 1.0,
+          "undefined_draws": 0
+        }
+      },
+      "total": 1.0,
+      "unequal": 1.0
+    },
+    "zero": {
+      "equal": 0.0,
+      "integer_sums": {
+        "equal": 0,
+        "total": 0,
+        "unequal": 0
+      },
+      "intervals": {
+        "equal": [
+          0.0,
+          0.0
+        ],
+        "total": [
+          0.0,
+          0.0
+        ],
+        "unequal": [
+          0.0,
+          0.0
+        ]
+      },
+      "shares": {
+        "equal": {
+          "interval": null,
+          "point": null,
+          "undefined_draws": 20
+        },
+        "unequal": {
+          "interval": null,
+          "point": null,
+          "undefined_draws": 20
+        }
+      },
+      "total": 0.0,
+      "unequal": 0.0
+    }
+  },
+  "faulty_implementations_detected": {
+    "cross_trial_join": true,
+    "off_by_one_fork": true,
+    "omitted_equal_denominator": true,
+    "pooled_event_bootstrap": true,
+    "same_trial_source_misattachment": true,
+    "swapped_labels": true,
+    "wrong_32_lag_sum": true,
+    "wrong_report_denominator": true
+  },
+  "repair_history": [
+    "Receipt serialization failed because numpy bool is not JSON serializable; converted to native bool; scientific values unchanged."
+  ]
+}

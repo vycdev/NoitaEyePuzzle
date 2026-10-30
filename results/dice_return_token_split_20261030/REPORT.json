@@ -1,0 +1,5514 @@
+{
+  "bootstrap": {
+    "draws": 2000,
+    "method": "whole paired blocks, within language/book; nearest-rank ceil(p*n), ties retained",
+    "seed": 702662,
+    "strata": {
+      "('en', 1342)": 171,
+      "('en', 1400)": 170,
+      "('en', 5186)": 171,
+      "('fi', 11940)": 85,
+      "('fi', 13691)": 85,
+      "('fi', 13920)": 85,
+      "('fi', 36190)": 85,
+      "('fi', 45046)": 86,
+      "('fi', 7000)": 86
+    }
+  },
+  "contrasts": {
+    "DICE24-DP24": {
+      "equal": 21.8994140625,
+      "integer_sums": {
+        "equal": 22425,
+        "total": 27608,
+        "unequal": 5183
+      },
+      "intervals": {
+        "equal": [
+          20.28125,
+          23.41796875
+        ],
+        "total": [
+          25.2841796875,
+          28.546875
+        ],
+        "unequal": [
+          4.5908203125,
+          5.556640625
+        ]
+      },
+      "shares": {
+        "equal": {
+          "interval": [
+            0.7920244228200725,
+            0.8295410449077504
+          ],
+          "point": 0.8122645609968125,
+          "undefined_draws": 0
+        },
+        "unequal": {
+          "interval": [
+            0.1704306912775968,
+            0.20793140407288319
+          ],
+          "point": 0.18773543900318748,
+          "undefined_draws": 0
+        }
+      },
+      "total": 26.9609375,
+      "unequal": 5.0615234375
+    },
+    "DICE24-K0": {
+      "equal": -20.8076171875,
+      "integer_sums": {
+        "equal": -21307,
+        "total": -19412,
+        "unequal": 1895
+      },
+      "intervals": {
+        "equal": [
+          -22.826171875,
+          -18.8017578125
+        ],
+        "total": [
+          -20.98046875,
+          -16.95703125
+        ],
+        "unequal": [
+          1.306640625,
+          2.408203125
+        ]
+      },
+      "shares": {
+        "equal": {
+          "interval": [
+            1.066205720780451,
+            1.1335950818825231
+          ],
+          "point": 1.0976200288481353,
+          "undefined_draws": 0
+        },
+        "unequal": {
+          "interval": [
+            -0.1336234041335089,
+            -0.06631010746298222
+          ],
+          "point": -0.09762002884813517,
+          "undefined_draws": 0
+        }
+      },
+      "total": -18.95703125,
+      "unequal": 1.8505859375
+    },
+    "DP24-K0": {
+      "equal": -42.70703125,
+      "integer_sums": {
+        "equal": -43732,
+        "total": -47020,
+        "unequal": -3288
+      },
+      "intervals": {
+        "equal": [
+          -44.6494140625,
+          -40.73828125
+        ],
+        "total": [
+          -47.8330078125,
+          -43.880859375
+        ],
+        "unequal": [
+          -3.677734375,
+          -2.75
+        ]
+      },
+      "shares": {
+        "equal": {
+          "interval": [
+            0.9197830555920046,
+            0.940055917209147
+          ],
+          "point": 0.9300723096554657,
+          "undefined_draws": 0
+        },
+        "unequal": {
+          "interval": [
+            0.05983181710647999,
+            0.08013702948655976
+          ],
+          "point": 0.06992769034453424,
+          "undefined_draws": 0
+        }
+      },
+      "total": -45.91796875,
+      "unequal": -3.2109375
+    }
+  },
+  "n_blocks": 1024,
+  "opportunity_mismatch_blocks": [],
+  "tables": {
+    "DICE24": {
+      "all": {
+        "bins": [
+          {
+            "equal": {
+              "hits": 3359,
+              "opportunities": 38187,
+              "rate": 0.08796187184120251
+            },
+            "unequal": {
+              "hits": 2174,
+              "opportunities": 109269,
+              "rate": 0.019895853352734992
+            }
+          },
+          {
+            "equal": {
+              "hits": 7447,
+              "opportunities": 86172,
+              "rate": 0.08642018289003389
+            },
+            "unequal": {
+              "hits": 1268,
+              "opportunities": 61284,
+              "rate": 0.020690555446772403
+            }
+          },
+          {
+            "equal": {
+              "hits": 17183,
+              "opportunities": 208289,
+              "rate": 0.08249595513925363
+            },
+            "unequal": {
+              "hits": 1722,
+              "opportunities": 86623,
+              "rate": 0.019879246851298153
+            }
+          },
+          {
+            "equal": {
+              "hits": 25318,
+              "opportunities": 299227,
+              "rate": 0.08461134857482781
+            },
+            "unequal": {
+              "hits": 5902,
+              "opportunities": 290597,
+              "rate": 0.02030991372932274
+            }
+          },
+          {
+            "equal": {
+              "hits": 34072,
+              "opportunities": 402707,
+              "rate": 0.08460741928995523
+            },
+            "unequal": {
+              "hits": 15806,
+              "opportunities": 776941,
+              "rate": 0.020343887116267514
+            }
+          }
+        ],
+        "equal": {
+          "central95_nearest_rank": [
+            17,
+            106
+          ],
+          "mean": 52.0576171875,
+          "median": 49.0
+        },
+        "n": 1024,
+        "total": {
+          "central95_nearest_rank": [
+            30,
+            117
+          ],
+          "mean": 62.8642578125,
+          "median": 60.0
+        },
+        "unequal": {
+          "central95_nearest_rank": [
+            2,
+            29
+          ],
+          "mean": 10.806640625,
+          "median": 9.0
+        }
+      },
+      "book": {
+        "11940": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 261,
+                "opportunities": 3165,
+                "rate": 0.08246445497630332
+              },
+              "unequal": {
+                "hits": 142,
+                "opportunities": 9075,
+                "rate": 0.015647382920110194
+              }
+            },
+            {
+              "equal": {
+                "hits": 539,
+                "opportunities": 7276,
+                "rate": 0.07407916437603079
+              },
+              "unequal": {
+                "hits": 92,
+                "opportunities": 4964,
+                "rate": 0.018533440773569703
+              }
+            },
+            {
+              "equal": {
+                "hits": 1360,
+                "opportunities": 17329,
+                "rate": 0.07848115875122627
+              },
+              "unequal": {
+                "hits": 159,
+                "opportunities": 7151,
+                "rate": 0.022234652496154386
+              }
+            },
+            {
+              "equal": {
+                "hits": 2072,
+                "opportunities": 25144,
+                "rate": 0.08240534521158129
+              },
+              "unequal": {
+                "hits": 511,
+                "opportunities": 23816,
+                "rate": 0.021456163923412833
+              }
+            },
+            {
+              "equal": {
+                "hits": 2624,
+                "opportunities": 32442,
+                "rate": 0.08088280623882621
+              },
+              "unequal": {
+                "hits": 1413,
+                "opportunities": 65478,
+                "rate": 0.021579767250068726
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              19,
+              92
+            ],
+            "mean": 49.78823529411765,
+            "median": 45.0
+          },
+          "n": 85,
+          "total": {
+            "central95_nearest_rank": [
+              23,
+              102
+            ],
+            "mean": 60.423529411764704,
+            "median": 58.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              3,
+              21
+            ],
+            "mean": 10.635294117647058,
+            "median": 10.0
+          }
+        },
+        "1342": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 633,
+                "opportunities": 6566,
+                "rate": 0.09640572646969235
+              },
+              "unequal": {
+                "hits": 354,
+                "opportunities": 18058,
+                "rate": 0.019603499833868644
+              }
+            },
+            {
+              "equal": {
+                "hits": 1225,
+                "opportunities": 14236,
+                "rate": 0.08604945209328463
+              },
+              "unequal": {
+                "hits": 292,
+                "opportunities": 10388,
+                "rate": 0.0281093569503273
+              }
+            },
+            {
+              "equal": {
+                "hits": 3053,
+                "opportunities": 34608,
+                "rate": 0.08821659731853906
+              },
+              "unequal": {
+                "hits": 281,
+                "opportunities": 14640,
+                "rate": 0.01919398907103825
+              }
+            },
+            {
+              "equal": {
+                "hits": 4219,
+                "opportunities": 49693,
+                "rate": 0.0849012939448212
+              },
+              "unequal": {
+                "hits": 1019,
+                "opportunities": 48803,
+                "rate": 0.020879863942790403
+              }
+            },
+            {
+              "equal": {
+                "hits": 5730,
+                "opportunities": 67811,
+                "rate": 0.08449956496733568
+              },
+              "unequal": {
+                "hits": 2657,
+                "opportunities": 129181,
+                "rate": 0.020568040191669055
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              17,
+              109
+            ],
+            "mean": 53.39181286549707,
+            "median": 51.0
+          },
+          "n": 171,
+          "total": {
+            "central95_nearest_rank": [
+              32,
+              116
+            ],
+            "mean": 64.7719298245614,
+            "median": 62.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              1,
+              29
+            ],
+            "mean": 11.380116959064328,
+            "median": 10.0
+          }
+        },
+        "13691": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 345,
+                "opportunities": 3072,
+                "rate": 0.1123046875
+              },
+              "unequal": {
+                "hits": 179,
+                "opportunities": 9168,
+                "rate": 0.019524432809773125
+              }
+            },
+            {
+              "equal": {
+                "hits": 685,
+                "opportunities": 7214,
+                "rate": 0.09495425561408373
+              },
+              "unequal": {
+                "hits": 57,
+                "opportunities": 5026,
+                "rate": 0.011341026661360923
+              }
+            },
+            {
+              "equal": {
+                "hits": 1243,
+                "opportunities": 17114,
+                "rate": 0.07263059483463831
+              },
+              "unequal": {
+                "hits": 130,
+                "opportunities": 7366,
+                "rate": 0.017648655986967146
+              }
+            },
+            {
+              "equal": {
+                "hits": 2080,
+                "opportunities": 24557,
+                "rate": 0.08470089994706194
+              },
+              "unequal": {
+                "hits": 457,
+                "opportunities": 24403,
+                "rate": 0.01872720567143384
+              }
+            },
+            {
+              "equal": {
+                "hits": 2714,
+                "opportunities": 32820,
+                "rate": 0.08269347958561853
+              },
+              "unequal": {
+                "hits": 1230,
+                "opportunities": 65100,
+                "rate": 0.01889400921658986
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              19,
+              101
+            ],
+            "mean": 51.21176470588235,
+            "median": 47.0
+          },
+          "n": 85,
+          "total": {
+            "central95_nearest_rank": [
+              26,
+              112
+            ],
+            "mean": 60.89411764705882,
+            "median": 58.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              3,
+              28
+            ],
+            "mean": 9.68235294117647,
+            "median": 8.0
+          }
+        },
+        "13920": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 239,
+                "opportunities": 3227,
+                "rate": 0.0740625968391695
+              },
+              "unequal": {
+                "hits": 162,
+                "opportunities": 9013,
+                "rate": 0.017974037501386885
+              }
+            },
+            {
+              "equal": {
+                "hits": 679,
+                "opportunities": 7258,
+                "rate": 0.09355194268393496
+              },
+              "unequal": {
+                "hits": 93,
+                "opportunities": 4982,
+                "rate": 0.018667201926936973
+              }
+            },
+            {
+              "equal": {
+                "hits": 1601,
+                "opportunities": 17760,
+                "rate": 0.09014639639639639
+              },
+              "unequal": {
+                "hits": 116,
+                "opportunities": 6720,
+                "rate": 0.017261904761904763
+              }
+            },
+            {
+              "equal": {
+                "hits": 2182,
+                "opportunities": 25135,
+                "rate": 0.08681121941515815
+              },
+              "unequal": {
+                "hits": 477,
+                "opportunities": 23825,
+                "rate": 0.020020986358866736
+              }
+            },
+            {
+              "equal": {
+                "hits": 2958,
+                "opportunities": 32991,
+                "rate": 0.08966081658634173
+              },
+              "unequal": {
+                "hits": 1331,
+                "opportunities": 64929,
+                "rate": 0.020499314635987
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              20,
+              110
+            ],
+            "mean": 55.305882352941175,
+            "median": 52.0
+          },
+          "n": 85,
+          "total": {
+            "central95_nearest_rank": [
+              32,
+              117
+            ],
+            "mean": 65.28235294117647,
+            "median": 61.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              2,
+              24
+            ],
+            "mean": 9.976470588235294,
+            "median": 8.0
+          }
+        },
+        "1400": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 541,
+                "opportunities": 6414,
+                "rate": 0.08434674150296227
+              },
+              "unequal": {
+                "hits": 372,
+                "opportunities": 18066,
+                "rate": 0.020591165725672534
+              }
+            },
+            {
+              "equal": {
+                "hits": 1210,
+                "opportunities": 14201,
+                "rate": 0.08520526723470179
+              },
+              "unequal": {
+                "hits": 186,
+                "opportunities": 10279,
+                "rate": 0.018095145442163636
+              }
+            },
+            {
+              "equal": {
+                "hits": 2724,
+                "opportunities": 34766,
+                "rate": 0.07835241327733992
+              },
+              "unequal": {
+                "hits": 294,
+                "opportunities": 14194,
+                "rate": 0.02071297731435818
+              }
+            },
+            {
+              "equal": {
+                "hits": 4323,
+                "opportunities": 50780,
+                "rate": 0.08513194170933439
+              },
+              "unequal": {
+                "hits": 970,
+                "opportunities": 47140,
+                "rate": 0.020577004666949512
+              }
+            },
+            {
+              "equal": {
+                "hits": 5832,
+                "opportunities": 68209,
+                "rate": 0.08550191323725607
+              },
+              "unequal": {
+                "hits": 2734,
+                "opportunities": 127631,
+                "rate": 0.021421128095838786
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              18,
+              106
+            ],
+            "mean": 51.752941176470586,
+            "median": 48.0
+          },
+          "n": 170,
+          "total": {
+            "central95_nearest_rank": [
+              29,
+              118
+            ],
+            "mean": 62.470588235294116,
+            "median": 60.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              3,
+              28
+            ],
+            "mean": 10.717647058823529,
+            "median": 9.0
+          }
+        },
+        "36190": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 303,
+                "opportunities": 2971,
+                "rate": 0.10198586334567486
+              },
+              "unequal": {
+                "hits": 214,
+                "opportunities": 9269,
+                "rate": 0.02308771172726292
+              }
+            },
+            {
+              "equal": {
+                "hits": 670,
+                "opportunities": 6899,
+                "rate": 0.0971155239889839
+              },
+              "unequal": {
+                "hits": 138,
+                "opportunities": 5341,
+                "rate": 0.02583785807901142
+              }
+            },
+            {
+              "equal": {
+                "hits": 1477,
+                "opportunities": 17114,
+                "rate": 0.08630361107864906
+              },
+              "unequal": {
+                "hits": 170,
+                "opportunities": 7366,
+                "rate": 0.02307901167526473
+              }
+            },
+            {
+              "equal": {
+                "hits": 2072,
+                "opportunities": 24636,
+                "rate": 0.08410456242896575
+              },
+              "unequal": {
+                "hits": 463,
+                "opportunities": 24324,
+                "rate": 0.019034698240420984
+              }
+            },
+            {
+              "equal": {
+                "hits": 2796,
+                "opportunities": 33054,
+                "rate": 0.08458885460156108
+              },
+              "unequal": {
+                "hits": 1202,
+                "opportunities": 64866,
+                "rate": 0.018530509049424968
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              23,
+              89
+            ],
+            "mean": 53.2,
+            "median": 52.0
+          },
+          "n": 85,
+          "total": {
+            "central95_nearest_rank": [
+              37,
+              109
+            ],
+            "mean": 64.78823529411764,
+            "median": 64.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              3,
+              29
+            ],
+            "mean": 11.588235294117647,
+            "median": 10.0
+          }
+        },
+        "45046": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 308,
+                "opportunities": 3244,
+                "rate": 0.09494451294697903
+              },
+              "unequal": {
+                "hits": 141,
+                "opportunities": 9140,
+                "rate": 0.015426695842450766
+              }
+            },
+            {
+              "equal": {
+                "hits": 572,
+                "opportunities": 7254,
+                "rate": 0.07885304659498207
+              },
+              "unequal": {
+                "hits": 73,
+                "opportunities": 5130,
+                "rate": 0.014230019493177388
+              }
+            },
+            {
+              "equal": {
+                "hits": 1338,
+                "opportunities": 17549,
+                "rate": 0.07624366060744202
+              },
+              "unequal": {
+                "hits": 131,
+                "opportunities": 7219,
+                "rate": 0.018146557694971602
+              }
+            },
+            {
+              "equal": {
+                "hits": 2211,
+                "opportunities": 25404,
+                "rate": 0.0870335380255078
+              },
+              "unequal": {
+                "hits": 471,
+                "opportunities": 24132,
+                "rate": 0.019517652909000496
+              }
+            },
+            {
+              "equal": {
+                "hits": 3057,
+                "opportunities": 33576,
+                "rate": 0.09104717655468192
+              },
+              "unequal": {
+                "hits": 1168,
+                "opportunities": 65496,
+                "rate": 0.01783315011603762
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              21,
+              92
+            ],
+            "mean": 51.5,
+            "median": 47.0
+          },
+          "n": 86,
+          "total": {
+            "central95_nearest_rank": [
+              32,
+              105
+            ],
+            "mean": 60.98837209302326,
+            "median": 56.5
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              3,
+              23
+            ],
+            "mean": 9.488372093023257,
+            "median": 8.0
+          }
+        },
+        "5186": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 483,
+                "opportunities": 6374,
+                "rate": 0.07577659240665202
+              },
+              "unequal": {
+                "hits": 439,
+                "opportunities": 18250,
+                "rate": 0.024054794520547946
+              }
+            },
+            {
+              "equal": {
+                "hits": 1255,
+                "opportunities": 14704,
+                "rate": 0.08535092491838955
+              },
+              "unequal": {
+                "hits": 244,
+                "opportunities": 9920,
+                "rate": 0.024596774193548387
+              }
+            },
+            {
+              "equal": {
+                "hits": 2890,
+                "opportunities": 34673,
+                "rate": 0.08335015718282236
+              },
+              "unequal": {
+                "hits": 250,
+                "opportunities": 14575,
+                "rate": 0.017152658662092625
+              }
+            },
+            {
+              "equal": {
+                "hits": 4083,
+                "opportunities": 48902,
+                "rate": 0.08349351764753998
+              },
+              "unequal": {
+                "hits": 1005,
+                "opportunities": 49594,
+                "rate": 0.020264548130822277
+              }
+            },
+            {
+              "equal": {
+                "hits": 5685,
+                "opportunities": 67974,
+                "rate": 0.0836349192338247
+              },
+              "unequal": {
+                "hits": 2714,
+                "opportunities": 129018,
+                "rate": 0.021035824458602675
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              16,
+              98
+            ],
+            "mean": 50.941520467836256,
+            "median": 48.0
+          },
+          "n": 171,
+          "total": {
+            "central95_nearest_rank": [
+              32,
+              113
+            ],
+            "mean": 62.27485380116959,
+            "median": 58.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              1,
+              30
+            ],
+            "mean": 11.333333333333334,
+            "median": 9.0
+          }
+        },
+        "7000": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 246,
+                "opportunities": 3154,
+                "rate": 0.07799619530754598
+              },
+              "unequal": {
+                "hits": 171,
+                "opportunities": 9230,
+                "rate": 0.018526543878656553
+              }
+            },
+            {
+              "equal": {
+                "hits": 612,
+                "opportunities": 7130,
+                "rate": 0.08583450210378682
+              },
+              "unequal": {
+                "hits": 93,
+                "opportunities": 5254,
+                "rate": 0.017700799390940235
+              }
+            },
+            {
+              "equal": {
+                "hits": 1497,
+                "opportunities": 17376,
+                "rate": 0.08615331491712708
+              },
+              "unequal": {
+                "hits": 191,
+                "opportunities": 7392,
+                "rate": 0.025838744588744588
+              }
+            },
+            {
+              "equal": {
+                "hits": 2076,
+                "opportunities": 24976,
+                "rate": 0.08311979500320307
+              },
+              "unequal": {
+                "hits": 529,
+                "opportunities": 24560,
+                "rate": 0.021539087947882736
+              }
+            },
+            {
+              "equal": {
+                "hits": 2676,
+                "opportunities": 33830,
+                "rate": 0.07910138929943837
+              },
+              "unequal": {
+                "hits": 1357,
+                "opportunities": 65242,
+                "rate": 0.020799484994328807
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              17,
+              106
+            ],
+            "mean": 51.52325581395349,
+            "median": 49.5
+          },
+          "n": 86,
+          "total": {
+            "central95_nearest_rank": [
+              30,
+              117
+            ],
+            "mean": 62.96511627906977,
+            "median": 61.5
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              3,
+              29
+            ],
+            "mean": 11.44186046511628,
+            "median": 10.0
+          }
+        }
+      },
+      "language": {
+        "en": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 1657,
+                "opportunities": 19354,
+                "rate": 0.08561537666632221
+              },
+              "unequal": {
+                "hits": 1165,
+                "opportunities": 54374,
+                "rate": 0.02142568139184169
+              }
+            },
+            {
+              "equal": {
+                "hits": 3690,
+                "opportunities": 43141,
+                "rate": 0.08553348322941054
+              },
+              "unequal": {
+                "hits": 722,
+                "opportunities": 30587,
+                "rate": 0.023604799424592145
+              }
+            },
+            {
+              "equal": {
+                "hits": 8667,
+                "opportunities": 104047,
+                "rate": 0.08329889376916201
+              },
+              "unequal": {
+                "hits": 825,
+                "opportunities": 43409,
+                "rate": 0.019005275403718123
+              }
+            },
+            {
+              "equal": {
+                "hits": 12625,
+                "opportunities": 149375,
+                "rate": 0.08451882845188284
+              },
+              "unequal": {
+                "hits": 2994,
+                "opportunities": 145537,
+                "rate": 0.02057208819750304
+              }
+            },
+            {
+              "equal": {
+                "hits": 17247,
+                "opportunities": 203994,
+                "rate": 0.08454660431189152
+              },
+              "unequal": {
+                "hits": 8105,
+                "opportunities": 385830,
+                "rate": 0.02100666096467356
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              16,
+              107
+            ],
+            "mean": 52.029296875,
+            "median": 49.0
+          },
+          "n": 512,
+          "total": {
+            "central95_nearest_rank": [
+              30,
+              118
+            ],
+            "mean": 63.173828125,
+            "median": 59.5
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              1,
+              30
+            ],
+            "mean": 11.14453125,
+            "median": 9.0
+          }
+        },
+        "fi": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 1702,
+                "opportunities": 18833,
+                "rate": 0.09037328094302555
+              },
+              "unequal": {
+                "hits": 1009,
+                "opportunities": 54895,
+                "rate": 0.018380544676200018
+              }
+            },
+            {
+              "equal": {
+                "hits": 3757,
+                "opportunities": 43031,
+                "rate": 0.08730914921800563
+              },
+              "unequal": {
+                "hits": 546,
+                "opportunities": 30697,
+                "rate": 0.01778675440596801
+              }
+            },
+            {
+              "equal": {
+                "hits": 8516,
+                "opportunities": 104242,
+                "rate": 0.0816945185242033
+              },
+              "unequal": {
+                "hits": 897,
+                "opportunities": 43214,
+                "rate": 0.020757162030823343
+              }
+            },
+            {
+              "equal": {
+                "hits": 12693,
+                "opportunities": 149852,
+                "rate": 0.08470357419320396
+              },
+              "unequal": {
+                "hits": 2908,
+                "opportunities": 145060,
+                "rate": 0.02004687715428099
+              }
+            },
+            {
+              "equal": {
+                "hits": 16825,
+                "opportunities": 198713,
+                "rate": 0.08466985048788957
+              },
+              "unequal": {
+                "hits": 7701,
+                "opportunities": 391111,
+                "rate": 0.01969006241194955
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              19,
+              102
+            ],
+            "mean": 52.0859375,
+            "median": 50.0
+          },
+          "n": 512,
+          "total": {
+            "central95_nearest_rank": [
+              28,
+              117
+            ],
+            "mean": 62.5546875,
+            "median": 60.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              3,
+              28
+            ],
+            "mean": 10.46875,
+            "median": 9.0
+          }
+        }
+      },
+      "prototype": {
+        "en:0": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 371,
+                "opportunities": 4708,
+                "rate": 0.07880203908241291
+              },
+              "unequal": {
+                "hits": 271,
+                "opportunities": 13724,
+                "rate": 0.019746429612357914
+              }
+            },
+            {
+              "equal": {
+                "hits": 971,
+                "opportunities": 10697,
+                "rate": 0.09077311395718425
+              },
+              "unequal": {
+                "hits": 233,
+                "opportunities": 7735,
+                "rate": 0.030122818358112476
+              }
+            },
+            {
+              "equal": {
+                "hits": 2107,
+                "opportunities": 25784,
+                "rate": 0.08171734408935774
+              },
+              "unequal": {
+                "hits": 258,
+                "opportunities": 11080,
+                "rate": 0.02328519855595668
+              }
+            },
+            {
+              "equal": {
+                "hits": 3180,
+                "opportunities": 37269,
+                "rate": 0.08532560573130483
+              },
+              "unequal": {
+                "hits": 857,
+                "opportunities": 36459,
+                "rate": 0.023505855892920816
+              }
+            },
+            {
+              "equal": {
+                "hits": 4113,
+                "opportunities": 50586,
+                "rate": 0.08130708101055628
+              },
+              "unequal": {
+                "hits": 2345,
+                "opportunities": 96870,
+                "rate": 0.02420770104263446
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              15,
+              106
+            ],
+            "mean": 51.7890625,
+            "median": 48.5
+          },
+          "n": 128,
+          "total": {
+            "central95_nearest_rank": [
+              32,
+              116
+            ],
+            "mean": 64.4375,
+            "median": 64.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              3,
+              30
+            ],
+            "mean": 12.6484375,
+            "median": 10.5
+          }
+        },
+        "en:1": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 460,
+                "opportunities": 4858,
+                "rate": 0.09468917249897077
+              },
+              "unequal": {
+                "hits": 251,
+                "opportunities": 13574,
+                "rate": 0.018491233240017682
+              }
+            },
+            {
+              "equal": {
+                "hits": 881,
+                "opportunities": 10844,
+                "rate": 0.08124308373293987
+              },
+              "unequal": {
+                "hits": 117,
+                "opportunities": 7588,
+                "rate": 0.015419082762256195
+              }
+            },
+            {
+              "equal": {
+                "hits": 2253,
+                "opportunities": 26045,
+                "rate": 0.08650412747168362
+              },
+              "unequal": {
+                "hits": 189,
+                "opportunities": 10819,
+                "rate": 0.017469267030224604
+              }
+            },
+            {
+              "equal": {
+                "hits": 3128,
+                "opportunities": 36755,
+                "rate": 0.08510406747381309
+              },
+              "unequal": {
+                "hits": 645,
+                "opportunities": 36973,
+                "rate": 0.017445162686284585
+              }
+            },
+            {
+              "equal": {
+                "hits": 4471,
+                "opportunities": 52077,
+                "rate": 0.0858536398026
+              },
+              "unequal": {
+                "hits": 1521,
+                "opportunities": 95379,
+                "rate": 0.015946906551756675
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              23,
+              100
+            ],
+            "mean": 52.515625,
+            "median": 48.0
+          },
+          "n": 128,
+          "total": {
+            "central95_nearest_rank": [
+              33,
+              112
+            ],
+            "mean": 61.90625,
+            "median": 57.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              1,
+              25
+            ],
+            "mean": 9.390625,
+            "median": 8.0
+          }
+        },
+        "en:2": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 419,
+                "opportunities": 4794,
+                "rate": 0.08740091781393408
+              },
+              "unequal": {
+                "hits": 257,
+                "opportunities": 13638,
+                "rate": 0.018844405338026105
+              }
+            },
+            {
+              "equal": {
+                "hits": 891,
+                "opportunities": 10794,
+                "rate": 0.08254585881045025
+              },
+              "unequal": {
+                "hits": 171,
+                "opportunities": 7638,
+                "rate": 0.022388059701492536
+              }
+            },
+            {
+              "equal": {
+                "hits": 2081,
+                "opportunities": 26119,
+                "rate": 0.07967380068149622
+              },
+              "unequal": {
+                "hits": 182,
+                "opportunities": 10745,
+                "rate": 0.016938110749185668
+              }
+            },
+            {
+              "equal": {
+                "hits": 3066,
+                "opportunities": 37869,
+                "rate": 0.08096332092212628
+              },
+              "unequal": {
+                "hits": 712,
+                "opportunities": 35859,
+                "rate": 0.019855545330321536
+              }
+            },
+            {
+              "equal": {
+                "hits": 4129,
+                "opportunities": 49908,
+                "rate": 0.08273222729822874
+              },
+              "unequal": {
+                "hits": 1917,
+                "opportunities": 97548,
+                "rate": 0.019651863697871818
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              16,
+              98
+            ],
+            "mean": 50.4453125,
+            "median": 48.5
+          },
+          "n": 128,
+          "total": {
+            "central95_nearest_rank": [
+              30,
+              109
+            ],
+            "mean": 60.7734375,
+            "median": 60.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              1,
+              27
+            ],
+            "mean": 10.328125,
+            "median": 9.0
+          }
+        },
+        "en:3": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 407,
+                "opportunities": 4994,
+                "rate": 0.08149779735682819
+              },
+              "unequal": {
+                "hits": 386,
+                "opportunities": 13438,
+                "rate": 0.028724512576276232
+              }
+            },
+            {
+              "equal": {
+                "hits": 947,
+                "opportunities": 10806,
+                "rate": 0.08763649824171757
+              },
+              "unequal": {
+                "hits": 201,
+                "opportunities": 7626,
+                "rate": 0.026357199055861525
+              }
+            },
+            {
+              "equal": {
+                "hits": 2226,
+                "opportunities": 26099,
+                "rate": 0.08529062416184528
+              },
+              "unequal": {
+                "hits": 196,
+                "opportunities": 10765,
+                "rate": 0.018207152810032514
+              }
+            },
+            {
+              "equal": {
+                "hits": 3251,
+                "opportunities": 37482,
+                "rate": 0.08673496611706953
+              },
+              "unequal": {
+                "hits": 780,
+                "opportunities": 36246,
+                "rate": 0.02151961595762291
+              }
+            },
+            {
+              "equal": {
+                "hits": 4534,
+                "opportunities": 51423,
+                "rate": 0.08817066293292884
+              },
+              "unequal": {
+                "hits": 2322,
+                "opportunities": 96033,
+                "rate": 0.02417918840398613
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              17,
+              133
+            ],
+            "mean": 53.3671875,
+            "median": 50.0
+          },
+          "n": 128,
+          "total": {
+            "central95_nearest_rank": [
+              30,
+              141
+            ],
+            "mean": 65.578125,
+            "median": 60.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              3,
+              31
+            ],
+            "mean": 12.2109375,
+            "median": 10.0
+          }
+        },
+        "fi:0": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 357,
+                "opportunities": 4571,
+                "rate": 0.0781010719754977
+              },
+              "unequal": {
+                "hits": 253,
+                "opportunities": 13861,
+                "rate": 0.018252651323858306
+              }
+            },
+            {
+              "equal": {
+                "hits": 956,
+                "opportunities": 10607,
+                "rate": 0.09012915998868672
+              },
+              "unequal": {
+                "hits": 122,
+                "opportunities": 7825,
+                "rate": 0.015591054313099042
+              }
+            },
+            {
+              "equal": {
+                "hits": 2123,
+                "opportunities": 26312,
+                "rate": 0.08068561872909699
+              },
+              "unequal": {
+                "hits": 219,
+                "opportunities": 10552,
+                "rate": 0.020754359363153903
+              }
+            },
+            {
+              "equal": {
+                "hits": 3101,
+                "opportunities": 37345,
+                "rate": 0.08303655107778819
+              },
+              "unequal": {
+                "hits": 645,
+                "opportunities": 36383,
+                "rate": 0.01772805980815216
+              }
+            },
+            {
+              "equal": {
+                "hits": 4081,
+                "opportunities": 49405,
+                "rate": 0.08260297540734743
+              },
+              "unequal": {
+                "hits": 1694,
+                "opportunities": 98051,
+                "rate": 0.01727672333785479
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              19,
+              105
+            ],
+            "mean": 51.0703125,
+            "median": 49.0
+          },
+          "n": 128,
+          "total": {
+            "central95_nearest_rank": [
+              23,
+              115
+            ],
+            "mean": 60.75,
+            "median": 59.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              2,
+              24
+            ],
+            "mean": 9.6796875,
+            "median": 8.0
+          }
+        },
+        "fi:1": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 465,
+                "opportunities": 4505,
+                "rate": 0.10321864594894561
+              },
+              "unequal": {
+                "hits": 287,
+                "opportunities": 13927,
+                "rate": 0.02060745314856035
+              }
+            },
+            {
+              "equal": {
+                "hits": 944,
+                "opportunities": 10821,
+                "rate": 0.08723777839386378
+              },
+              "unequal": {
+                "hits": 106,
+                "opportunities": 7611,
+                "rate": 0.013927210616213376
+              }
+            },
+            {
+              "equal": {
+                "hits": 2042,
+                "opportunities": 26121,
+                "rate": 0.07817464875004786
+              },
+              "unequal": {
+                "hits": 253,
+                "opportunities": 10743,
+                "rate": 0.02355021874709113
+              }
+            },
+            {
+              "equal": {
+                "hits": 3224,
+                "opportunities": 37035,
+                "rate": 0.08705278790333468
+              },
+              "unequal": {
+                "hits": 742,
+                "opportunities": 36693,
+                "rate": 0.020221840678058486
+              }
+            },
+            {
+              "equal": {
+                "hits": 4271,
+                "opportunities": 49192,
+                "rate": 0.08682306066026996
+              },
+              "unequal": {
+                "hits": 1870,
+                "opportunities": 98264,
+                "rate": 0.019030367174143123
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              22,
+              100
+            ],
+            "mean": 52.1484375,
+            "median": 47.0
+          },
+          "n": 128,
+          "total": {
+            "central95_nearest_rank": [
+              32,
+              112
+            ],
+            "mean": 62.9921875,
+            "median": 59.5
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              3,
+              29
+            ],
+            "mean": 10.84375,
+            "median": 9.0
+          }
+        },
+        "fi:2": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 389,
+                "opportunities": 4975,
+                "rate": 0.07819095477386935
+              },
+              "unequal": {
+                "hits": 222,
+                "opportunities": 13457,
+                "rate": 0.016496990413910975
+              }
+            },
+            {
+              "equal": {
+                "hits": 874,
+                "opportunities": 11057,
+                "rate": 0.07904494890114859
+              },
+              "unequal": {
+                "hits": 156,
+                "opportunities": 7375,
+                "rate": 0.021152542372881358
+              }
+            },
+            {
+              "equal": {
+                "hits": 2335,
+                "opportunities": 26153,
+                "rate": 0.0892823003097159
+              },
+              "unequal": {
+                "hits": 247,
+                "opportunities": 10711,
+                "rate": 0.023060405190925216
+              }
+            },
+            {
+              "equal": {
+                "hits": 3229,
+                "opportunities": 37910,
+                "rate": 0.08517541545766288
+              },
+              "unequal": {
+                "hits": 872,
+                "opportunities": 35818,
+                "rate": 0.024345301245183984
+              }
+            },
+            {
+              "equal": {
+                "hits": 4177,
+                "opportunities": 49858,
+                "rate": 0.08377792931926671
+              },
+              "unequal": {
+                "hits": 2407,
+                "opportunities": 97598,
+                "rate": 0.024662390622758663
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              19,
+              106
+            ],
+            "mean": 53.3359375,
+            "median": 52.0
+          },
+          "n": 128,
+          "total": {
+            "central95_nearest_rank": [
+              31,
+              117
+            ],
+            "mean": 65.03125,
+            "median": 61.5
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              3,
+              26
+            ],
+            "mean": 11.6953125,
+            "median": 11.0
+          }
+        },
+        "fi:3": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 491,
+                "opportunities": 4782,
+                "rate": 0.102676704307821
+              },
+              "unequal": {
+                "hits": 247,
+                "opportunities": 13650,
+                "rate": 0.018095238095238095
+              }
+            },
+            {
+              "equal": {
+                "hits": 983,
+                "opportunities": 10546,
+                "rate": 0.09321069599848283
+              },
+              "unequal": {
+                "hits": 162,
+                "opportunities": 7886,
+                "rate": 0.02054273395891453
+              }
+            },
+            {
+              "equal": {
+                "hits": 2016,
+                "opportunities": 25656,
+                "rate": 0.07857811038353602
+              },
+              "unequal": {
+                "hits": 178,
+                "opportunities": 11208,
+                "rate": 0.015881513204853676
+              }
+            },
+            {
+              "equal": {
+                "hits": 3139,
+                "opportunities": 37562,
+                "rate": 0.08356850007986795
+              },
+              "unequal": {
+                "hits": 649,
+                "opportunities": 36166,
+                "rate": 0.017945031244815574
+              }
+            },
+            {
+              "equal": {
+                "hits": 4296,
+                "opportunities": 50258,
+                "rate": 0.08547892872776473
+              },
+              "unequal": {
+                "hits": 1730,
+                "opportunities": 97198,
+                "rate": 0.01779872013827445
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              19,
+              92
+            ],
+            "mean": 51.7890625,
+            "median": 52.0
+          },
+          "n": 128,
+          "total": {
+            "central95_nearest_rank": [
+              27,
+              105
+            ],
+            "mean": 61.4453125,
+            "median": 60.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              3,
+              27
+            ],
+            "mean": 9.65625,
+            "median": 9.0
+          }
+        }
+      }
+    },
+    "DP24": {
+      "all": {
+        "bins": [
+          {
+            "equal": {
+              "hits": 1959,
+              "opportunities": 38187,
+              "rate": 0.05130018068976353
+            },
+            "unequal": {
+              "hits": 1257,
+              "opportunities": 109269,
+              "rate": 0.011503720176811356
+            }
+          },
+          {
+            "equal": {
+              "hits": 4081,
+              "opportunities": 86172,
+              "rate": 0.04735877083043216
+            },
+            "unequal": {
+              "hits": 580,
+              "opportunities": 61284,
+              "rate": 0.009464134194895895
+            }
+          },
+          {
+            "equal": {
+              "hits": 10129,
+              "opportunities": 208289,
+              "rate": 0.04862954836789269
+            },
+            "unequal": {
+              "hits": 922,
+              "opportunities": 86623,
+              "rate": 0.010643824388441869
+            }
+          },
+          {
+            "equal": {
+              "hits": 14713,
+              "opportunities": 299227,
+              "rate": 0.04917002810575249
+            },
+            "unequal": {
+              "hits": 3124,
+              "opportunities": 290597,
+              "rate": 0.010750283038021727
+            }
+          },
+          {
+            "equal": {
+              "hits": 19873,
+              "opportunities": 402707,
+              "rate": 0.04934853379752525
+            },
+            "unequal": {
+              "hits": 8180,
+              "opportunities": 776941,
+              "rate": 0.010528469986781494
+            }
+          }
+        ],
+        "equal": {
+          "central95_nearest_rank": [
+            8,
+            69
+          ],
+          "mean": 30.158203125,
+          "median": 27.0
+        },
+        "n": 1024,
+        "total": {
+          "central95_nearest_rank": [
+            13,
+            75
+          ],
+          "mean": 35.9033203125,
+          "median": 33.0
+        },
+        "unequal": {
+          "central95_nearest_rank": [
+            0,
+            18
+          ],
+          "mean": 5.7451171875,
+          "median": 5.0
+        }
+      },
+      "book": {
+        "11940": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 141,
+                "opportunities": 3165,
+                "rate": 0.04454976303317536
+              },
+              "unequal": {
+                "hits": 167,
+                "opportunities": 9075,
+                "rate": 0.018402203856749313
+              }
+            },
+            {
+              "equal": {
+                "hits": 333,
+                "opportunities": 7276,
+                "rate": 0.04576690489279824
+              },
+              "unequal": {
+                "hits": 51,
+                "opportunities": 4964,
+                "rate": 0.010273972602739725
+              }
+            },
+            {
+              "equal": {
+                "hits": 827,
+                "opportunities": 17329,
+                "rate": 0.04772346932887068
+              },
+              "unequal": {
+                "hits": 72,
+                "opportunities": 7151,
+                "rate": 0.010068521885051042
+              }
+            },
+            {
+              "equal": {
+                "hits": 1247,
+                "opportunities": 25144,
+                "rate": 0.049594336621062676
+              },
+              "unequal": {
+                "hits": 233,
+                "opportunities": 23816,
+                "rate": 0.009783338931810548
+              }
+            },
+            {
+              "equal": {
+                "hits": 1693,
+                "opportunities": 32442,
+                "rate": 0.0521854386289378
+              },
+              "unequal": {
+                "hits": 602,
+                "opportunities": 65478,
+                "rate": 0.009193927731451786
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              10,
+              60
+            ],
+            "mean": 29.976470588235294,
+            "median": 28.0
+          },
+          "n": 85,
+          "total": {
+            "central95_nearest_rank": [
+              14,
+              73
+            ],
+            "mean": 36.129411764705885,
+            "median": 34.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              0,
+              23
+            ],
+            "mean": 6.152941176470589,
+            "median": 5.0
+          }
+        },
+        "1342": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 406,
+                "opportunities": 6566,
+                "rate": 0.06183368869936034
+              },
+              "unequal": {
+                "hits": 193,
+                "opportunities": 18058,
+                "rate": 0.010687783807730646
+              }
+            },
+            {
+              "equal": {
+                "hits": 710,
+                "opportunities": 14236,
+                "rate": 0.04987355998876089
+              },
+              "unequal": {
+                "hits": 91,
+                "opportunities": 10388,
+                "rate": 0.00876010781671159
+              }
+            },
+            {
+              "equal": {
+                "hits": 1637,
+                "opportunities": 34608,
+                "rate": 0.047301202034211745
+              },
+              "unequal": {
+                "hits": 139,
+                "opportunities": 14640,
+                "rate": 0.009494535519125684
+              }
+            },
+            {
+              "equal": {
+                "hits": 2548,
+                "opportunities": 49693,
+                "rate": 0.051274827440484574
+              },
+              "unequal": {
+                "hits": 550,
+                "opportunities": 48803,
+                "rate": 0.011269798987767145
+              }
+            },
+            {
+              "equal": {
+                "hits": 3303,
+                "opportunities": 67811,
+                "rate": 0.04870891153352701
+              },
+              "unequal": {
+                "hits": 1481,
+                "opportunities": 129181,
+                "rate": 0.011464534258133936
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              7,
+              81
+            ],
+            "mean": 31.0,
+            "median": 28.0
+          },
+          "n": 171,
+          "total": {
+            "central95_nearest_rank": [
+              11,
+              84
+            ],
+            "mean": 36.69005847953216,
+            "median": 34.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              1,
+              17
+            ],
+            "mean": 5.690058479532164,
+            "median": 5.0
+          }
+        },
+        "13691": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 146,
+                "opportunities": 3072,
+                "rate": 0.047526041666666664
+              },
+              "unequal": {
+                "hits": 71,
+                "opportunities": 9168,
+                "rate": 0.007744328097731239
+              }
+            },
+            {
+              "equal": {
+                "hits": 323,
+                "opportunities": 7214,
+                "rate": 0.044774050457443856
+              },
+              "unequal": {
+                "hits": 52,
+                "opportunities": 5026,
+                "rate": 0.010346199761241544
+              }
+            },
+            {
+              "equal": {
+                "hits": 708,
+                "opportunities": 17114,
+                "rate": 0.041369638892135095
+              },
+              "unequal": {
+                "hits": 82,
+                "opportunities": 7366,
+                "rate": 0.011132229161010046
+              }
+            },
+            {
+              "equal": {
+                "hits": 1166,
+                "opportunities": 24557,
+                "rate": 0.0474813698741703
+              },
+              "unequal": {
+                "hits": 249,
+                "opportunities": 24403,
+                "rate": 0.01020366348399787
+              }
+            },
+            {
+              "equal": {
+                "hits": 1522,
+                "opportunities": 32820,
+                "rate": 0.046374162096282756
+              },
+              "unequal": {
+                "hits": 636,
+                "opportunities": 65100,
+                "rate": 0.009769585253456222
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              8,
+              59
+            ],
+            "mean": 27.564705882352943,
+            "median": 25.0
+          },
+          "n": 85,
+          "total": {
+            "central95_nearest_rank": [
+              11,
+              66
+            ],
+            "mean": 32.90588235294118,
+            "median": 30.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              1,
+              15
+            ],
+            "mean": 5.341176470588235,
+            "median": 4.0
+          }
+        },
+        "13920": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 193,
+                "opportunities": 3227,
+                "rate": 0.05980787108769755
+              },
+              "unequal": {
+                "hits": 60,
+                "opportunities": 9013,
+                "rate": 0.006657050926439588
+              }
+            },
+            {
+              "equal": {
+                "hits": 303,
+                "opportunities": 7258,
+                "rate": 0.041747037751446676
+              },
+              "unequal": {
+                "hits": 42,
+                "opportunities": 4982,
+                "rate": 0.008430349257326376
+              }
+            },
+            {
+              "equal": {
+                "hits": 1079,
+                "opportunities": 17760,
+                "rate": 0.0607545045045045
+              },
+              "unequal": {
+                "hits": 74,
+                "opportunities": 6720,
+                "rate": 0.011011904761904763
+              }
+            },
+            {
+              "equal": {
+                "hits": 1289,
+                "opportunities": 25135,
+                "rate": 0.05128307141436244
+              },
+              "unequal": {
+                "hits": 241,
+                "opportunities": 23825,
+                "rate": 0.010115424973767051
+              }
+            },
+            {
+              "equal": {
+                "hits": 1560,
+                "opportunities": 32991,
+                "rate": 0.04728562335182322
+              },
+              "unequal": {
+                "hits": 639,
+                "opportunities": 64929,
+                "rate": 0.009841519197893084
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              14,
+              68
+            ],
+            "mean": 33.694117647058825,
+            "median": 31.0
+          },
+          "n": 85,
+          "total": {
+            "central95_nearest_rank": [
+              16,
+              72
+            ],
+            "mean": 38.6,
+            "median": 36.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              0,
+              11
+            ],
+            "mean": 4.905882352941177,
+            "median": 4.0
+          }
+        },
+        "1400": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 310,
+                "opportunities": 6414,
+                "rate": 0.048331774243841594
+              },
+              "unequal": {
+                "hits": 283,
+                "opportunities": 18066,
+                "rate": 0.015664784678401416
+              }
+            },
+            {
+              "equal": {
+                "hits": 642,
+                "opportunities": 14201,
+                "rate": 0.04520808393775086
+              },
+              "unequal": {
+                "hits": 99,
+                "opportunities": 10279,
+                "rate": 0.00963128709018387
+              }
+            },
+            {
+              "equal": {
+                "hits": 1797,
+                "opportunities": 34766,
+                "rate": 0.051688431225910374
+              },
+              "unequal": {
+                "hits": 169,
+                "opportunities": 14194,
+                "rate": 0.011906439340566436
+              }
+            },
+            {
+              "equal": {
+                "hits": 2355,
+                "opportunities": 50780,
+                "rate": 0.04637652619141394
+              },
+              "unequal": {
+                "hits": 519,
+                "opportunities": 47140,
+                "rate": 0.011009758167161645
+              }
+            },
+            {
+              "equal": {
+                "hits": 3492,
+                "opportunities": 68209,
+                "rate": 0.05119559002477679
+              },
+              "unequal": {
+                "hits": 1391,
+                "opportunities": 127631,
+                "rate": 0.010898606138007224
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              9,
+              67
+            ],
+            "mean": 30.023529411764706,
+            "median": 25.5
+          },
+          "n": 170,
+          "total": {
+            "central95_nearest_rank": [
+              12,
+              75
+            ],
+            "mean": 36.31764705882353,
+            "median": 32.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              0,
+              20
+            ],
+            "mean": 6.294117647058823,
+            "median": 5.0
+          }
+        },
+        "36190": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 139,
+                "opportunities": 2971,
+                "rate": 0.046785594076068665
+              },
+              "unequal": {
+                "hits": 116,
+                "opportunities": 9269,
+                "rate": 0.012514834394217283
+              }
+            },
+            {
+              "equal": {
+                "hits": 332,
+                "opportunities": 6899,
+                "rate": 0.048122916364690536
+              },
+              "unequal": {
+                "hits": 47,
+                "opportunities": 5341,
+                "rate": 0.008799850215315484
+              }
+            },
+            {
+              "equal": {
+                "hits": 882,
+                "opportunities": 17114,
+                "rate": 0.05153675353511745
+              },
+              "unequal": {
+                "hits": 81,
+                "opportunities": 7366,
+                "rate": 0.010996470268802606
+              }
+            },
+            {
+              "equal": {
+                "hits": 1302,
+                "opportunities": 24636,
+                "rate": 0.05284948855333658
+              },
+              "unequal": {
+                "hits": 247,
+                "opportunities": 24324,
+                "rate": 0.010154579838842296
+              }
+            },
+            {
+              "equal": {
+                "hits": 1580,
+                "opportunities": 33054,
+                "rate": 0.04780056876626127
+              },
+              "unequal": {
+                "hits": 678,
+                "opportunities": 64866,
+                "rate": 0.010452317084451022
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              8,
+              67
+            ],
+            "mean": 31.235294117647058,
+            "median": 28.0
+          },
+          "n": 85,
+          "total": {
+            "central95_nearest_rank": [
+              15,
+              69
+            ],
+            "mean": 37.01176470588236,
+            "median": 34.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              1,
+              18
+            ],
+            "mean": 5.776470588235294,
+            "median": 4.0
+          }
+        },
+        "45046": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 176,
+                "opportunities": 3244,
+                "rate": 0.05425400739827373
+              },
+              "unequal": {
+                "hits": 53,
+                "opportunities": 9140,
+                "rate": 0.0057986870897155365
+              }
+            },
+            {
+              "equal": {
+                "hits": 305,
+                "opportunities": 7254,
+                "rate": 0.042045767852219466
+              },
+              "unequal": {
+                "hits": 42,
+                "opportunities": 5130,
+                "rate": 0.008187134502923977
+              }
+            },
+            {
+              "equal": {
+                "hits": 773,
+                "opportunities": 17549,
+                "rate": 0.04404809390848481
+              },
+              "unequal": {
+                "hits": 74,
+                "opportunities": 7219,
+                "rate": 0.010250727247541211
+              }
+            },
+            {
+              "equal": {
+                "hits": 1144,
+                "opportunities": 25404,
+                "rate": 0.04503227838135727
+              },
+              "unequal": {
+                "hits": 284,
+                "opportunities": 24132,
+                "rate": 0.01176860600033151
+              }
+            },
+            {
+              "equal": {
+                "hits": 1628,
+                "opportunities": 33576,
+                "rate": 0.04848701453419109
+              },
+              "unequal": {
+                "hits": 643,
+                "opportunities": 65496,
+                "rate": 0.009817393428606326
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              9,
+              65
+            ],
+            "mean": 27.88372093023256,
+            "median": 25.0
+          },
+          "n": 86,
+          "total": {
+            "central95_nearest_rank": [
+              16,
+              68
+            ],
+            "mean": 33.151162790697676,
+            "median": 30.5
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              0,
+              13
+            ],
+            "mean": 5.267441860465116,
+            "median": 5.0
+          }
+        },
+        "5186": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 244,
+                "opportunities": 6374,
+                "rate": 0.038280514590524006
+              },
+              "unequal": {
+                "hits": 236,
+                "opportunities": 18250,
+                "rate": 0.012931506849315069
+              }
+            },
+            {
+              "equal": {
+                "hits": 712,
+                "opportunities": 14704,
+                "rate": 0.04842219804134929
+              },
+              "unequal": {
+                "hits": 118,
+                "opportunities": 9920,
+                "rate": 0.01189516129032258
+              }
+            },
+            {
+              "equal": {
+                "hits": 1568,
+                "opportunities": 34673,
+                "rate": 0.04522250742652784
+              },
+              "unequal": {
+                "hits": 158,
+                "opportunities": 14575,
+                "rate": 0.01084048027444254
+              }
+            },
+            {
+              "equal": {
+                "hits": 2350,
+                "opportunities": 48902,
+                "rate": 0.04805529426199338
+              },
+              "unequal": {
+                "hits": 544,
+                "opportunities": 49594,
+                "rate": 0.010969068838972456
+              }
+            },
+            {
+              "equal": {
+                "hits": 3402,
+                "opportunities": 67974,
+                "rate": 0.05004854797422544
+              },
+              "unequal": {
+                "hits": 1415,
+                "opportunities": 129018,
+                "rate": 0.010967461904540452
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              8,
+              66
+            ],
+            "mean": 28.502923976608187,
+            "median": 26.0
+          },
+          "n": 171,
+          "total": {
+            "central95_nearest_rank": [
+              13,
+              69
+            ],
+            "mean": 34.67836257309941,
+            "median": 32.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              1,
+              23
+            ],
+            "mean": 6.175438596491228,
+            "median": 5.0
+          }
+        },
+        "7000": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 204,
+                "opportunities": 3154,
+                "rate": 0.06467977171845275
+              },
+              "unequal": {
+                "hits": 78,
+                "opportunities": 9230,
+                "rate": 0.008450704225352112
+              }
+            },
+            {
+              "equal": {
+                "hits": 421,
+                "opportunities": 7130,
+                "rate": 0.059046283309957925
+              },
+              "unequal": {
+                "hits": 38,
+                "opportunities": 5254,
+                "rate": 0.00723258469737343
+              }
+            },
+            {
+              "equal": {
+                "hits": 858,
+                "opportunities": 17376,
+                "rate": 0.04937845303867403
+              },
+              "unequal": {
+                "hits": 73,
+                "opportunities": 7392,
+                "rate": 0.009875541125541126
+              }
+            },
+            {
+              "equal": {
+                "hits": 1312,
+                "opportunities": 24976,
+                "rate": 0.05253042921204356
+              },
+              "unequal": {
+                "hits": 257,
+                "opportunities": 24560,
+                "rate": 0.010464169381107492
+              }
+            },
+            {
+              "equal": {
+                "hits": 1693,
+                "opportunities": 33830,
+                "rate": 0.050044339343777715
+              },
+              "unequal": {
+                "hits": 695,
+                "opportunities": 65242,
+                "rate": 0.010652647067839735
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              9,
+              84
+            ],
+            "mean": 32.5,
+            "median": 28.5
+          },
+          "n": 86,
+          "total": {
+            "central95_nearest_rank": [
+              16,
+              88
+            ],
+            "mean": 37.68604651162791,
+            "median": 35.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              0,
+              18
+            ],
+            "mean": 5.186046511627907,
+            "median": 4.0
+          }
+        }
+      },
+      "language": {
+        "en": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 960,
+                "opportunities": 19354,
+                "rate": 0.049602149426475145
+              },
+              "unequal": {
+                "hits": 712,
+                "opportunities": 54374,
+                "rate": 0.013094493691838011
+              }
+            },
+            {
+              "equal": {
+                "hits": 2064,
+                "opportunities": 43141,
+                "rate": 0.047843119074662155
+              },
+              "unequal": {
+                "hits": 308,
+                "opportunities": 30587,
+                "rate": 0.010069637427665349
+              }
+            },
+            {
+              "equal": {
+                "hits": 5002,
+                "opportunities": 104047,
+                "rate": 0.048074427902774705
+              },
+              "unequal": {
+                "hits": 466,
+                "opportunities": 43409,
+                "rate": 0.010735101015918357
+              }
+            },
+            {
+              "equal": {
+                "hits": 7253,
+                "opportunities": 149375,
+                "rate": 0.048555648535564856
+              },
+              "unequal": {
+                "hits": 1613,
+                "opportunities": 145537,
+                "rate": 0.011083092272068272
+              }
+            },
+            {
+              "equal": {
+                "hits": 10197,
+                "opportunities": 203994,
+                "rate": 0.04998676431659755
+              },
+              "unequal": {
+                "hits": 4287,
+                "opportunities": 385830,
+                "rate": 0.011111111111111112
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              8,
+              73
+            ],
+            "mean": 29.841796875,
+            "median": 26.0
+          },
+          "n": 512,
+          "total": {
+            "central95_nearest_rank": [
+              12,
+              79
+            ],
+            "mean": 35.89453125,
+            "median": 32.5
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              1,
+              20
+            ],
+            "mean": 6.052734375,
+            "median": 5.0
+          }
+        },
+        "fi": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 999,
+                "opportunities": 18833,
+                "rate": 0.05304518664047151
+              },
+              "unequal": {
+                "hits": 545,
+                "opportunities": 54895,
+                "rate": 0.009928044448492577
+              }
+            },
+            {
+              "equal": {
+                "hits": 2017,
+                "opportunities": 43031,
+                "rate": 0.0468731844484209
+              },
+              "unequal": {
+                "hits": 272,
+                "opportunities": 30697,
+                "rate": 0.008860800729713002
+              }
+            },
+            {
+              "equal": {
+                "hits": 5127,
+                "opportunities": 104242,
+                "rate": 0.049183630398495805
+              },
+              "unequal": {
+                "hits": 456,
+                "opportunities": 43214,
+                "rate": 0.010552135881890128
+              }
+            },
+            {
+              "equal": {
+                "hits": 7460,
+                "opportunities": 149852,
+                "rate": 0.04978245201932573
+              },
+              "unequal": {
+                "hits": 1511,
+                "opportunities": 145060,
+                "rate": 0.010416379429201709
+              }
+            },
+            {
+              "equal": {
+                "hits": 9676,
+                "opportunities": 198713,
+                "rate": 0.048693341653540535
+              },
+              "unequal": {
+                "hits": 3893,
+                "opportunities": 391111,
+                "rate": 0.00995369600957273
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              9,
+              68
+            ],
+            "mean": 30.474609375,
+            "median": 28.0
+          },
+          "n": 512,
+          "total": {
+            "central95_nearest_rank": [
+              14,
+              73
+            ],
+            "mean": 35.912109375,
+            "median": 33.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              0,
+              16
+            ],
+            "mean": 5.4375,
+            "median": 4.0
+          }
+        }
+      },
+      "prototype": {
+        "en:0": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 280,
+                "opportunities": 4708,
+                "rate": 0.059473237043330504
+              },
+              "unequal": {
+                "hits": 203,
+                "opportunities": 13724,
+                "rate": 0.0147916059457884
+              }
+            },
+            {
+              "equal": {
+                "hits": 685,
+                "opportunities": 10697,
+                "rate": 0.06403664578853885
+              },
+              "unequal": {
+                "hits": 77,
+                "opportunities": 7735,
+                "rate": 0.009954751131221719
+              }
+            },
+            {
+              "equal": {
+                "hits": 1564,
+                "opportunities": 25784,
+                "rate": 0.060657772261867825
+              },
+              "unequal": {
+                "hits": 120,
+                "opportunities": 11080,
+                "rate": 0.010830324909747292
+              }
+            },
+            {
+              "equal": {
+                "hits": 2144,
+                "opportunities": 37269,
+                "rate": 0.05752770398991119
+              },
+              "unequal": {
+                "hits": 402,
+                "opportunities": 36459,
+                "rate": 0.011026084094462273
+              }
+            },
+            {
+              "equal": {
+                "hits": 2906,
+                "opportunities": 50586,
+                "rate": 0.057446724390147474
+              },
+              "unequal": {
+                "hits": 1040,
+                "opportunities": 96870,
+                "rate": 0.0107360379890575
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              12,
+              81
+            ],
+            "mean": 36.5078125,
+            "median": 33.0
+          },
+          "n": 128,
+          "total": {
+            "central95_nearest_rank": [
+              18,
+              97
+            ],
+            "mean": 42.7734375,
+            "median": 39.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              1,
+              23
+            ],
+            "mean": 6.265625,
+            "median": 5.0
+          }
+        },
+        "en:1": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 200,
+                "opportunities": 4858,
+                "rate": 0.04116920543433512
+              },
+              "unequal": {
+                "hits": 132,
+                "opportunities": 13574,
+                "rate": 0.009724473257698542
+              }
+            },
+            {
+              "equal": {
+                "hits": 442,
+                "opportunities": 10844,
+                "rate": 0.04075986720767245
+              },
+              "unequal": {
+                "hits": 72,
+                "opportunities": 7588,
+                "rate": 0.009488666315234581
+              }
+            },
+            {
+              "equal": {
+                "hits": 1092,
+                "opportunities": 26045,
+                "rate": 0.04192743328853907
+              },
+              "unequal": {
+                "hits": 110,
+                "opportunities": 10819,
+                "rate": 0.010167298271559294
+              }
+            },
+            {
+              "equal": {
+                "hits": 1522,
+                "opportunities": 36755,
+                "rate": 0.04140933206366481
+              },
+              "unequal": {
+                "hits": 392,
+                "opportunities": 36973,
+                "rate": 0.010602331431044276
+              }
+            },
+            {
+              "equal": {
+                "hits": 2376,
+                "opportunities": 52077,
+                "rate": 0.04562474796935307
+              },
+              "unequal": {
+                "hits": 1062,
+                "opportunities": 95379,
+                "rate": 0.011134526468090461
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              8,
+              58
+            ],
+            "mean": 25.4375,
+            "median": 23.0
+          },
+          "n": 128,
+          "total": {
+            "central95_nearest_rank": [
+              10,
+              64
+            ],
+            "mean": 30.953125,
+            "median": 28.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              1,
+              15
+            ],
+            "mean": 5.515625,
+            "median": 5.0
+          }
+        },
+        "en:2": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 195,
+                "opportunities": 4794,
+                "rate": 0.040675844806007506
+              },
+              "unequal": {
+                "hits": 177,
+                "opportunities": 13638,
+                "rate": 0.012978442586889573
+              }
+            },
+            {
+              "equal": {
+                "hits": 423,
+                "opportunities": 10794,
+                "rate": 0.039188438021122846
+              },
+              "unequal": {
+                "hits": 105,
+                "opportunities": 7638,
+                "rate": 0.013747054202670856
+              }
+            },
+            {
+              "equal": {
+                "hits": 994,
+                "opportunities": 26119,
+                "rate": 0.03805658715877331
+              },
+              "unequal": {
+                "hits": 134,
+                "opportunities": 10745,
+                "rate": 0.012470916705444392
+              }
+            },
+            {
+              "equal": {
+                "hits": 1765,
+                "opportunities": 37869,
+                "rate": 0.046608043518445164
+              },
+              "unequal": {
+                "hits": 471,
+                "opportunities": 35859,
+                "rate": 0.013134777880030118
+              }
+            },
+            {
+              "equal": {
+                "hits": 2305,
+                "opportunities": 49908,
+                "rate": 0.04618498036386952
+              },
+              "unequal": {
+                "hits": 1223,
+                "opportunities": 97548,
+                "rate": 0.012537417476524378
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              8,
+              65
+            ],
+            "mean": 26.3828125,
+            "median": 22.0
+          },
+          "n": 128,
+          "total": {
+            "central95_nearest_rank": [
+              11,
+              71
+            ],
+            "mean": 33.3125,
+            "median": 29.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              0,
+              18
+            ],
+            "mean": 6.9296875,
+            "median": 6.0
+          }
+        },
+        "en:3": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 285,
+                "opportunities": 4994,
+                "rate": 0.057068482178614335
+              },
+              "unequal": {
+                "hits": 200,
+                "opportunities": 13438,
+                "rate": 0.01488316713796696
+              }
+            },
+            {
+              "equal": {
+                "hits": 514,
+                "opportunities": 10806,
+                "rate": 0.04756616694429021
+              },
+              "unequal": {
+                "hits": 54,
+                "opportunities": 7626,
+                "rate": 0.007081038552321007
+              }
+            },
+            {
+              "equal": {
+                "hits": 1352,
+                "opportunities": 26099,
+                "rate": 0.05180275106325913
+              },
+              "unequal": {
+                "hits": 102,
+                "opportunities": 10765,
+                "rate": 0.009475150952159776
+              }
+            },
+            {
+              "equal": {
+                "hits": 1822,
+                "opportunities": 37482,
+                "rate": 0.04860999946641054
+              },
+              "unequal": {
+                "hits": 348,
+                "opportunities": 36246,
+                "rate": 0.009601059427247144
+              }
+            },
+            {
+              "equal": {
+                "hits": 2610,
+                "opportunities": 51423,
+                "rate": 0.050755498512338834
+              },
+              "unequal": {
+                "hits": 962,
+                "opportunities": 96033,
+                "rate": 0.01001738985557048
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              10,
+              78
+            ],
+            "mean": 31.0390625,
+            "median": 27.0
+          },
+          "n": 128,
+          "total": {
+            "central95_nearest_rank": [
+              14,
+              81
+            ],
+            "mean": 36.5390625,
+            "median": 34.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              0,
+              20
+            ],
+            "mean": 5.5,
+            "median": 4.0
+          }
+        },
+        "fi:0": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 233,
+                "opportunities": 4571,
+                "rate": 0.05097352876832203
+              },
+              "unequal": {
+                "hits": 155,
+                "opportunities": 13861,
+                "rate": 0.01118245436837169
+              }
+            },
+            {
+              "equal": {
+                "hits": 449,
+                "opportunities": 10607,
+                "rate": 0.042330536438201186
+              },
+              "unequal": {
+                "hits": 62,
+                "opportunities": 7825,
+                "rate": 0.007923322683706071
+              }
+            },
+            {
+              "equal": {
+                "hits": 1300,
+                "opportunities": 26312,
+                "rate": 0.04940711462450593
+              },
+              "unequal": {
+                "hits": 123,
+                "opportunities": 10552,
+                "rate": 0.0116565579984837
+              }
+            },
+            {
+              "equal": {
+                "hits": 1854,
+                "opportunities": 37345,
+                "rate": 0.04964520016066408
+              },
+              "unequal": {
+                "hits": 370,
+                "opportunities": 36383,
+                "rate": 0.0101695846961493
+              }
+            },
+            {
+              "equal": {
+                "hits": 2355,
+                "opportunities": 49405,
+                "rate": 0.04766724015787876
+              },
+              "unequal": {
+                "hits": 949,
+                "opportunities": 98051,
+                "rate": 0.009678636627877329
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              9,
+              62
+            ],
+            "mean": 29.96875,
+            "median": 28.5
+          },
+          "n": 128,
+          "total": {
+            "central95_nearest_rank": [
+              14,
+              68
+            ],
+            "mean": 35.515625,
+            "median": 34.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              0,
+              18
+            ],
+            "mean": 5.546875,
+            "median": 5.0
+          }
+        },
+        "fi:1": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 223,
+                "opportunities": 4505,
+                "rate": 0.04950055493895671
+              },
+              "unequal": {
+                "hits": 172,
+                "opportunities": 13927,
+                "rate": 0.012350111294607597
+              }
+            },
+            {
+              "equal": {
+                "hits": 371,
+                "opportunities": 10821,
+                "rate": 0.034285186211995194
+              },
+              "unequal": {
+                "hits": 73,
+                "opportunities": 7611,
+                "rate": 0.009591380896071476
+              }
+            },
+            {
+              "equal": {
+                "hits": 1012,
+                "opportunities": 26121,
+                "rate": 0.038742774013246044
+              },
+              "unequal": {
+                "hits": 119,
+                "opportunities": 10743,
+                "rate": 0.011076980359303733
+              }
+            },
+            {
+              "equal": {
+                "hits": 1677,
+                "opportunities": 37035,
+                "rate": 0.04528149048197651
+              },
+              "unequal": {
+                "hits": 392,
+                "opportunities": 36693,
+                "rate": 0.010683236584634671
+              }
+            },
+            {
+              "equal": {
+                "hits": 2206,
+                "opportunities": 49192,
+                "rate": 0.0448446901935274
+              },
+              "unequal": {
+                "hits": 991,
+                "opportunities": 98264,
+                "rate": 0.01008507693560205
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              7,
+              63
+            ],
+            "mean": 25.6484375,
+            "median": 23.0
+          },
+          "n": 128,
+          "total": {
+            "central95_nearest_rank": [
+              11,
+              66
+            ],
+            "mean": 31.5546875,
+            "median": 29.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              1,
+              16
+            ],
+            "mean": 5.90625,
+            "median": 5.0
+          }
+        },
+        "fi:2": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 305,
+                "opportunities": 4975,
+                "rate": 0.061306532663316586
+              },
+              "unequal": {
+                "hits": 150,
+                "opportunities": 13457,
+                "rate": 0.011146615144534444
+              }
+            },
+            {
+              "equal": {
+                "hits": 608,
+                "opportunities": 11057,
+                "rate": 0.05498779053992946
+              },
+              "unequal": {
+                "hits": 69,
+                "opportunities": 7375,
+                "rate": 0.00935593220338983
+              }
+            },
+            {
+              "equal": {
+                "hits": 1464,
+                "opportunities": 26153,
+                "rate": 0.05597828165028869
+              },
+              "unequal": {
+                "hits": 96,
+                "opportunities": 10711,
+                "rate": 0.008962748576230044
+              }
+            },
+            {
+              "equal": {
+                "hits": 1994,
+                "opportunities": 37910,
+                "rate": 0.052598259034555526
+              },
+              "unequal": {
+                "hits": 361,
+                "opportunities": 35818,
+                "rate": 0.0100787313641186
+              }
+            },
+            {
+              "equal": {
+                "hits": 2591,
+                "opportunities": 49858,
+                "rate": 0.05196758794977737
+              },
+              "unequal": {
+                "hits": 987,
+                "opportunities": 97598,
+                "rate": 0.010112912149839136
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              11,
+              77
+            ],
+            "mean": 34.1484375,
+            "median": 30.5
+          },
+          "n": 128,
+          "total": {
+            "central95_nearest_rank": [
+              16,
+              84
+            ],
+            "mean": 39.4296875,
+            "median": 35.5
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              0,
+              18
+            ],
+            "mean": 5.28125,
+            "median": 4.0
+          }
+        },
+        "fi:3": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 238,
+                "opportunities": 4782,
+                "rate": 0.049769970723546636
+              },
+              "unequal": {
+                "hits": 68,
+                "opportunities": 13650,
+                "rate": 0.004981684981684982
+              }
+            },
+            {
+              "equal": {
+                "hits": 589,
+                "opportunities": 10546,
+                "rate": 0.055850559453821357
+              },
+              "unequal": {
+                "hits": 68,
+                "opportunities": 7886,
+                "rate": 0.008622875982754248
+              }
+            },
+            {
+              "equal": {
+                "hits": 1351,
+                "opportunities": 25656,
+                "rate": 0.05265824758341129
+              },
+              "unequal": {
+                "hits": 118,
+                "opportunities": 11208,
+                "rate": 0.010528194147037831
+              }
+            },
+            {
+              "equal": {
+                "hits": 1935,
+                "opportunities": 37562,
+                "rate": 0.05151482881635696
+              },
+              "unequal": {
+                "hits": 388,
+                "opportunities": 36166,
+                "rate": 0.010728308355914394
+              }
+            },
+            {
+              "equal": {
+                "hits": 2524,
+                "opportunities": 50258,
+                "rate": 0.05022086036053962
+              },
+              "unequal": {
+                "hits": 966,
+                "opportunities": 97198,
+                "rate": 0.009938476100331283
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              10,
+              67
+            ],
+            "mean": 32.1328125,
+            "median": 29.0
+          },
+          "n": 128,
+          "total": {
+            "central95_nearest_rank": [
+              18,
+              74
+            ],
+            "mean": 37.1484375,
+            "median": 34.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              0,
+              15
+            ],
+            "mean": 5.015625,
+            "median": 4.0
+          }
+        }
+      }
+    },
+    "K0": {
+      "all": {
+        "bins": [
+          {
+            "equal": {
+              "hits": 16003,
+              "opportunities": 38187,
+              "rate": 0.4190693167831985
+            },
+            "unequal": {
+              "hits": 1532,
+              "opportunities": 109269,
+              "rate": 0.014020444956941127
+            }
+          },
+          {
+            "equal": {
+              "hits": 17303,
+              "opportunities": 86172,
+              "rate": 0.20079608225409645
+            },
+            "unequal": {
+              "hits": 1112,
+              "opportunities": 61284,
+              "rate": 0.018145029697800404
+            }
+          },
+          {
+            "equal": {
+              "hits": 24284,
+              "opportunities": 208289,
+              "rate": 0.11658800992851279
+            },
+            "unequal": {
+              "hits": 1661,
+              "opportunities": 86623,
+              "rate": 0.01917504588850536
+            }
+          },
+          {
+            "equal": {
+              "hits": 17024,
+              "opportunities": 299227,
+              "rate": 0.05689326163748592
+            },
+            "unequal": {
+              "hits": 4866,
+              "opportunities": 290597,
+              "rate": 0.016744839072667647
+            }
+          },
+          {
+            "equal": {
+              "hits": 8831,
+              "opportunities": 402707,
+              "rate": 0.021929094850598574
+            },
+            "unequal": {
+              "hits": 12309,
+              "opportunities": 776941,
+              "rate": 0.01584290184196741
+            }
+          }
+        ],
+        "equal": {
+          "central95_nearest_rank": [
+            29,
+            141
+          ],
+          "mean": 72.865234375,
+          "median": 69.0
+        },
+        "n": 1024,
+        "total": {
+          "central95_nearest_rank": [
+            37,
+            146
+          ],
+          "mean": 81.8212890625,
+          "median": 78.0
+        },
+        "unequal": {
+          "central95_nearest_rank": [
+            1,
+            25
+          ],
+          "mean": 8.9560546875,
+          "median": 8.0
+        }
+      },
+      "book": {
+        "11940": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 1264,
+                "opportunities": 3165,
+                "rate": 0.3993680884676145
+              },
+              "unequal": {
+                "hits": 106,
+                "opportunities": 9075,
+                "rate": 0.011680440771349863
+              }
+            },
+            {
+              "equal": {
+                "hits": 1505,
+                "opportunities": 7276,
+                "rate": 0.20684442001099504
+              },
+              "unequal": {
+                "hits": 87,
+                "opportunities": 4964,
+                "rate": 0.017526188557614827
+              }
+            },
+            {
+              "equal": {
+                "hits": 2002,
+                "opportunities": 17329,
+                "rate": 0.11552888222055514
+              },
+              "unequal": {
+                "hits": 127,
+                "opportunities": 7151,
+                "rate": 0.017759753880576143
+              }
+            },
+            {
+              "equal": {
+                "hits": 1515,
+                "opportunities": 25144,
+                "rate": 0.060252943048043274
+              },
+              "unequal": {
+                "hits": 381,
+                "opportunities": 23816,
+                "rate": 0.015997648639570036
+              }
+            },
+            {
+              "equal": {
+                "hits": 740,
+                "opportunities": 32442,
+                "rate": 0.02280993773503483
+              },
+              "unequal": {
+                "hits": 958,
+                "opportunities": 65478,
+                "rate": 0.014630868383273772
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              28,
+              140
+            ],
+            "mean": 73.95294117647059,
+            "median": 67.0
+          },
+          "n": 85,
+          "total": {
+            "central95_nearest_rank": [
+              36,
+              143
+            ],
+            "mean": 82.2,
+            "median": 78.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              1,
+              23
+            ],
+            "mean": 8.24705882352941,
+            "median": 7.0
+          }
+        },
+        "1342": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 2826,
+                "opportunities": 6566,
+                "rate": 0.4303990252817545
+              },
+              "unequal": {
+                "hits": 250,
+                "opportunities": 18058,
+                "rate": 0.013844279543692547
+              }
+            },
+            {
+              "equal": {
+                "hits": 3009,
+                "opportunities": 14236,
+                "rate": 0.21136555212138242
+              },
+              "unequal": {
+                "hits": 149,
+                "opportunities": 10388,
+                "rate": 0.014343473238351945
+              }
+            },
+            {
+              "equal": {
+                "hits": 4108,
+                "opportunities": 34608,
+                "rate": 0.11870087840961627
+              },
+              "unequal": {
+                "hits": 261,
+                "opportunities": 14640,
+                "rate": 0.017827868852459017
+              }
+            },
+            {
+              "equal": {
+                "hits": 2811,
+                "opportunities": 49693,
+                "rate": 0.056567323365463947
+              },
+              "unequal": {
+                "hits": 812,
+                "opportunities": 48803,
+                "rate": 0.01663832141466713
+              }
+            },
+            {
+              "equal": {
+                "hits": 1466,
+                "opportunities": 67811,
+                "rate": 0.021618911386058308
+              },
+              "unequal": {
+                "hits": 2061,
+                "opportunities": 129181,
+                "rate": 0.01595435861310874
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              32,
+              141
+            ],
+            "mean": 74.58479532163743,
+            "median": 72.0
+          },
+          "n": 171,
+          "total": {
+            "central95_nearest_rank": [
+              39,
+              146
+            ],
+            "mean": 83.19298245614036,
+            "median": 82.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              1,
+              24
+            ],
+            "mean": 8.608187134502923,
+            "median": 7.0
+          }
+        },
+        "13691": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 1314,
+                "opportunities": 3072,
+                "rate": 0.427734375
+              },
+              "unequal": {
+                "hits": 152,
+                "opportunities": 9168,
+                "rate": 0.016579406631762654
+              }
+            },
+            {
+              "equal": {
+                "hits": 1450,
+                "opportunities": 7214,
+                "rate": 0.20099805932908235
+              },
+              "unequal": {
+                "hits": 78,
+                "opportunities": 5026,
+                "rate": 0.015519299641862315
+              }
+            },
+            {
+              "equal": {
+                "hits": 1843,
+                "opportunities": 17114,
+                "rate": 0.10768961084492229
+              },
+              "unequal": {
+                "hits": 130,
+                "opportunities": 7366,
+                "rate": 0.017648655986967146
+              }
+            },
+            {
+              "equal": {
+                "hits": 1283,
+                "opportunities": 24557,
+                "rate": 0.05224579549619253
+              },
+              "unequal": {
+                "hits": 448,
+                "opportunities": 24403,
+                "rate": 0.0183583985575544
+              }
+            },
+            {
+              "equal": {
+                "hits": 729,
+                "opportunities": 32820,
+                "rate": 0.022212065813528338
+              },
+              "unequal": {
+                "hits": 1020,
+                "opportunities": 65100,
+                "rate": 0.01566820276497696
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              31,
+              145
+            ],
+            "mean": 69.29411764705883,
+            "median": 65.0
+          },
+          "n": 85,
+          "total": {
+            "central95_nearest_rank": [
+              41,
+              152
+            ],
+            "mean": 78.8,
+            "median": 73.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              2,
+              25
+            ],
+            "mean": 9.505882352941176,
+            "median": 9.0
+          }
+        },
+        "13920": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 1376,
+                "opportunities": 3227,
+                "rate": 0.42640223117446546
+              },
+              "unequal": {
+                "hits": 156,
+                "opportunities": 9013,
+                "rate": 0.017308332408742928
+              }
+            },
+            {
+              "equal": {
+                "hits": 1533,
+                "opportunities": 7258,
+                "rate": 0.2112152108018738
+              },
+              "unequal": {
+                "hits": 73,
+                "opportunities": 4982,
+                "rate": 0.0146527498996387
+              }
+            },
+            {
+              "equal": {
+                "hits": 2447,
+                "opportunities": 17760,
+                "rate": 0.13778153153153153
+              },
+              "unequal": {
+                "hits": 129,
+                "opportunities": 6720,
+                "rate": 0.019196428571428573
+              }
+            },
+            {
+              "equal": {
+                "hits": 1340,
+                "opportunities": 25135,
+                "rate": 0.05331211458126119
+              },
+              "unequal": {
+                "hits": 376,
+                "opportunities": 23825,
+                "rate": 0.01578174186778594
+              }
+            },
+            {
+              "equal": {
+                "hits": 697,
+                "opportunities": 32991,
+                "rate": 0.021126974023218455
+              },
+              "unequal": {
+                "hits": 997,
+                "opportunities": 64929,
+                "rate": 0.015355234178872306
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              29,
+              157
+            ],
+            "mean": 78.7764705882353,
+            "median": 76.0
+          },
+          "n": 85,
+          "total": {
+            "central95_nearest_rank": [
+              36,
+              161
+            ],
+            "mean": 87.41176470588235,
+            "median": 85.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              0,
+              26
+            ],
+            "mean": 8.635294117647058,
+            "median": 7.0
+          }
+        },
+        "1400": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 2688,
+                "opportunities": 6414,
+                "rate": 0.41908325537885877
+              },
+              "unequal": {
+                "hits": 291,
+                "opportunities": 18066,
+                "rate": 0.01610760544669545
+              }
+            },
+            {
+              "equal": {
+                "hits": 2911,
+                "opportunities": 14201,
+                "rate": 0.20498556439687346
+              },
+              "unequal": {
+                "hits": 175,
+                "opportunities": 10279,
+                "rate": 0.017025002432143204
+              }
+            },
+            {
+              "equal": {
+                "hits": 4087,
+                "opportunities": 34766,
+                "rate": 0.11755738365069321
+              },
+              "unequal": {
+                "hits": 313,
+                "opportunities": 14194,
+                "rate": 0.022051571086374525
+              }
+            },
+            {
+              "equal": {
+                "hits": 3059,
+                "opportunities": 50780,
+                "rate": 0.06024025206774321
+              },
+              "unequal": {
+                "hits": 800,
+                "opportunities": 47140,
+                "rate": 0.01697072549851506
+              }
+            },
+            {
+              "equal": {
+                "hits": 1604,
+                "opportunities": 68209,
+                "rate": 0.023515958304622556
+              },
+              "unequal": {
+                "hits": 2032,
+                "opportunities": 127631,
+                "rate": 0.015920896960769718
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              30,
+              130
+            ],
+            "mean": 74.97058823529412,
+            "median": 72.5
+          },
+          "n": 170,
+          "total": {
+            "central95_nearest_rank": [
+              33,
+              144
+            ],
+            "mean": 84.25882352941177,
+            "median": 82.5
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              1,
+              26
+            ],
+            "mean": 9.288235294117648,
+            "median": 8.0
+          }
+        },
+        "36190": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 1181,
+                "opportunities": 2971,
+                "rate": 0.3975092561427129
+              },
+              "unequal": {
+                "hits": 129,
+                "opportunities": 9269,
+                "rate": 0.013917358938396806
+              }
+            },
+            {
+              "equal": {
+                "hits": 1319,
+                "opportunities": 6899,
+                "rate": 0.19118712856935788
+              },
+              "unequal": {
+                "hits": 95,
+                "opportunities": 5341,
+                "rate": 0.017786931286275977
+              }
+            },
+            {
+              "equal": {
+                "hits": 1860,
+                "opportunities": 17114,
+                "rate": 0.10868294963188033
+              },
+              "unequal": {
+                "hits": 143,
+                "opportunities": 7366,
+                "rate": 0.01941352158566386
+              }
+            },
+            {
+              "equal": {
+                "hits": 1273,
+                "opportunities": 24636,
+                "rate": 0.051672349407371324
+              },
+              "unequal": {
+                "hits": 386,
+                "opportunities": 24324,
+                "rate": 0.015869100476895246
+              }
+            },
+            {
+              "equal": {
+                "hits": 639,
+                "opportunities": 33054,
+                "rate": 0.019332002178253767
+              },
+              "unequal": {
+                "hits": 941,
+                "opportunities": 64866,
+                "rate": 0.014506829463817716
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              29,
+              123
+            ],
+            "mean": 66.27058823529411,
+            "median": 61.0
+          },
+          "n": 85,
+          "total": {
+            "central95_nearest_rank": [
+              37,
+              130
+            ],
+            "mean": 75.12941176470588,
+            "median": 68.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              1,
+              27
+            ],
+            "mean": 8.858823529411765,
+            "median": 6.0
+          }
+        },
+        "45046": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 1430,
+                "opportunities": 3244,
+                "rate": 0.4408138101109741
+              },
+              "unequal": {
+                "hits": 110,
+                "opportunities": 9140,
+                "rate": 0.012035010940919038
+              }
+            },
+            {
+              "equal": {
+                "hits": 1413,
+                "opportunities": 7254,
+                "rate": 0.19478908188585609
+              },
+              "unequal": {
+                "hits": 108,
+                "opportunities": 5130,
+                "rate": 0.021052631578947368
+              }
+            },
+            {
+              "equal": {
+                "hits": 2000,
+                "opportunities": 17549,
+                "rate": 0.11396660778391932
+              },
+              "unequal": {
+                "hits": 141,
+                "opportunities": 7219,
+                "rate": 0.019531791106801494
+              }
+            },
+            {
+              "equal": {
+                "hits": 1447,
+                "opportunities": 25404,
+                "rate": 0.05695953393166431
+              },
+              "unequal": {
+                "hits": 416,
+                "opportunities": 24132,
+                "rate": 0.017238521465274326
+              }
+            },
+            {
+              "equal": {
+                "hits": 709,
+                "opportunities": 33576,
+                "rate": 0.021116273528710983
+              },
+              "unequal": {
+                "hits": 1039,
+                "opportunities": 65496,
+                "rate": 0.015863564187125933
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              34,
+              135
+            ],
+            "mean": 73.13953488372093,
+            "median": 70.0
+          },
+          "n": 86,
+          "total": {
+            "central95_nearest_rank": [
+              44,
+              142
+            ],
+            "mean": 82.15116279069767,
+            "median": 76.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              1,
+              20
+            ],
+            "mean": 9.011627906976743,
+            "median": 8.0
+          }
+        },
+        "5186": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 2728,
+                "opportunities": 6374,
+                "rate": 0.4279887041104487
+              },
+              "unequal": {
+                "hits": 237,
+                "opportunities": 18250,
+                "rate": 0.012986301369863014
+              }
+            },
+            {
+              "equal": {
+                "hits": 2792,
+                "opportunities": 14704,
+                "rate": 0.1898803046789989
+              },
+              "unequal": {
+                "hits": 236,
+                "opportunities": 9920,
+                "rate": 0.02379032258064516
+              }
+            },
+            {
+              "equal": {
+                "hits": 4077,
+                "opportunities": 34673,
+                "rate": 0.11758428748594008
+              },
+              "unequal": {
+                "hits": 286,
+                "opportunities": 14575,
+                "rate": 0.019622641509433963
+              }
+            },
+            {
+              "equal": {
+                "hits": 2905,
+                "opportunities": 48902,
+                "rate": 0.05940452333237904
+              },
+              "unequal": {
+                "hits": 803,
+                "opportunities": 49594,
+                "rate": 0.016191474775174415
+              }
+            },
+            {
+              "equal": {
+                "hits": 1522,
+                "opportunities": 67974,
+                "rate": 0.022390914173066174
+              },
+              "unequal": {
+                "hits": 2109,
+                "opportunities": 129018,
+                "rate": 0.01634655629447054
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              32,
+              131
+            ],
+            "mean": 73.11111111111111,
+            "median": 70.0
+          },
+          "n": 171,
+          "total": {
+            "central95_nearest_rank": [
+              41,
+              143
+            ],
+            "mean": 82.24561403508773,
+            "median": 78.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              1,
+              24
+            ],
+            "mean": 9.134502923976608,
+            "median": 8.0
+          }
+        },
+        "7000": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 1196,
+                "opportunities": 3154,
+                "rate": 0.3792010145846544
+              },
+              "unequal": {
+                "hits": 101,
+                "opportunities": 9230,
+                "rate": 0.01094257854821235
+              }
+            },
+            {
+              "equal": {
+                "hits": 1371,
+                "opportunities": 7130,
+                "rate": 0.19228611500701262
+              },
+              "unequal": {
+                "hits": 111,
+                "opportunities": 5254,
+                "rate": 0.02112676056338028
+              }
+            },
+            {
+              "equal": {
+                "hits": 1860,
+                "opportunities": 17376,
+                "rate": 0.10704419889502763
+              },
+              "unequal": {
+                "hits": 131,
+                "opportunities": 7392,
+                "rate": 0.017721861471861472
+              }
+            },
+            {
+              "equal": {
+                "hits": 1391,
+                "opportunities": 24976,
+                "rate": 0.05569346572709801
+              },
+              "unequal": {
+                "hits": 444,
+                "opportunities": 24560,
+                "rate": 0.01807817589576547
+              }
+            },
+            {
+              "equal": {
+                "hits": 725,
+                "opportunities": 33830,
+                "rate": 0.021430682825894175
+              },
+              "unequal": {
+                "hits": 1152,
+                "opportunities": 65242,
+                "rate": 0.01765733729805953
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              28,
+              127
+            ],
+            "mean": 67.65116279069767,
+            "median": 63.5
+          },
+          "n": 86,
+          "total": {
+            "central95_nearest_rank": [
+              37,
+              131
+            ],
+            "mean": 76.80232558139535,
+            "median": 73.5
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              1,
+              24
+            ],
+            "mean": 9.151162790697674,
+            "median": 7.5
+          }
+        }
+      },
+      "language": {
+        "en": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 8242,
+                "opportunities": 19354,
+                "rate": 0.42585512038855017
+              },
+              "unequal": {
+                "hits": 778,
+                "opportunities": 54374,
+                "rate": 0.014308309118328612
+              }
+            },
+            {
+              "equal": {
+                "hits": 8712,
+                "opportunities": 43141,
+                "rate": 0.2019424677221205
+              },
+              "unequal": {
+                "hits": 560,
+                "opportunities": 30587,
+                "rate": 0.01830843168666427
+              }
+            },
+            {
+              "equal": {
+                "hits": 12272,
+                "opportunities": 104047,
+                "rate": 0.11794669716570397
+              },
+              "unequal": {
+                "hits": 860,
+                "opportunities": 43409,
+                "rate": 0.01981155981478495
+              }
+            },
+            {
+              "equal": {
+                "hits": 8775,
+                "opportunities": 149375,
+                "rate": 0.058744769874476986
+              },
+              "unequal": {
+                "hits": 2415,
+                "opportunities": 145537,
+                "rate": 0.01659371843586167
+              }
+            },
+            {
+              "equal": {
+                "hits": 4592,
+                "opportunities": 203994,
+                "rate": 0.022510465994097867
+              },
+              "unequal": {
+                "hits": 6202,
+                "opportunities": 385830,
+                "rate": 0.016074436928180804
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              31,
+              141
+            ],
+            "mean": 74.220703125,
+            "median": 71.0
+          },
+          "n": 512,
+          "total": {
+            "central95_nearest_rank": [
+              37,
+              146
+            ],
+            "mean": 83.23046875,
+            "median": 81.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              1,
+              25
+            ],
+            "mean": 9.009765625,
+            "median": 8.0
+          }
+        },
+        "fi": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 7761,
+                "opportunities": 18833,
+                "rate": 0.41209578930600543
+              },
+              "unequal": {
+                "hits": 754,
+                "opportunities": 54895,
+                "rate": 0.013735312870024592
+              }
+            },
+            {
+              "equal": {
+                "hits": 8591,
+                "opportunities": 43031,
+                "rate": 0.19964676628477143
+              },
+              "unequal": {
+                "hits": 552,
+                "opportunities": 30697,
+                "rate": 0.01798221324559403
+              }
+            },
+            {
+              "equal": {
+                "hits": 12012,
+                "opportunities": 104242,
+                "rate": 0.11523186431572686
+              },
+              "unequal": {
+                "hits": 801,
+                "opportunities": 43214,
+                "rate": 0.018535659739899107
+              }
+            },
+            {
+              "equal": {
+                "hits": 8249,
+                "opportunities": 149852,
+                "rate": 0.05504764701171823
+              },
+              "unequal": {
+                "hits": 2451,
+                "opportunities": 145060,
+                "rate": 0.01689645663863229
+              }
+            },
+            {
+              "equal": {
+                "hits": 4239,
+                "opportunities": 198713,
+                "rate": 0.021332273177899784
+              },
+              "unequal": {
+                "hits": 6107,
+                "opportunities": 391111,
+                "rate": 0.015614493072299169
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              29,
+              142
+            ],
+            "mean": 71.509765625,
+            "median": 67.0
+          },
+          "n": 512,
+          "total": {
+            "central95_nearest_rank": [
+              36,
+              146
+            ],
+            "mean": 80.412109375,
+            "median": 75.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              1,
+              25
+            ],
+            "mean": 8.90234375,
+            "median": 7.5
+          }
+        }
+      },
+      "prototype": {
+        "en:0": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 1895,
+                "opportunities": 4708,
+                "rate": 0.40250637213254037
+              },
+              "unequal": {
+                "hits": 146,
+                "opportunities": 13724,
+                "rate": 0.010638297872340425
+              }
+            },
+            {
+              "equal": {
+                "hits": 2134,
+                "opportunities": 10697,
+                "rate": 0.19949518556604656
+              },
+              "unequal": {
+                "hits": 117,
+                "opportunities": 7735,
+                "rate": 0.015126050420168067
+              }
+            },
+            {
+              "equal": {
+                "hits": 3022,
+                "opportunities": 25784,
+                "rate": 0.11720446788706175
+              },
+              "unequal": {
+                "hits": 213,
+                "opportunities": 11080,
+                "rate": 0.019223826714801443
+              }
+            },
+            {
+              "equal": {
+                "hits": 1994,
+                "opportunities": 37269,
+                "rate": 0.05350291126673643
+              },
+              "unequal": {
+                "hits": 634,
+                "opportunities": 36459,
+                "rate": 0.017389396308181794
+              }
+            },
+            {
+              "equal": {
+                "hits": 1075,
+                "opportunities": 50586,
+                "rate": 0.021250938994978846
+              },
+              "unequal": {
+                "hits": 1562,
+                "opportunities": 96870,
+                "rate": 0.016124703210488284
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              32,
+              136
+            ],
+            "mean": 70.6640625,
+            "median": 64.5
+          },
+          "n": 128,
+          "total": {
+            "central95_nearest_rank": [
+              40,
+              147
+            ],
+            "mean": 79.3359375,
+            "median": 74.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              1,
+              26
+            ],
+            "mean": 8.671875,
+            "median": 7.5
+          }
+        },
+        "en:1": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 2072,
+                "opportunities": 4858,
+                "rate": 0.4265129682997118
+              },
+              "unequal": {
+                "hits": 231,
+                "opportunities": 13574,
+                "rate": 0.017017828200972446
+              }
+            },
+            {
+              "equal": {
+                "hits": 2208,
+                "opportunities": 10844,
+                "rate": 0.2036149022500922
+              },
+              "unequal": {
+                "hits": 127,
+                "opportunities": 7588,
+                "rate": 0.016736953083816553
+              }
+            },
+            {
+              "equal": {
+                "hits": 2928,
+                "opportunities": 26045,
+                "rate": 0.11242081013630255
+              },
+              "unequal": {
+                "hits": 225,
+                "opportunities": 10819,
+                "rate": 0.020796746464553102
+              }
+            },
+            {
+              "equal": {
+                "hits": 2069,
+                "opportunities": 36755,
+                "rate": 0.056291660998503606
+              },
+              "unequal": {
+                "hits": 604,
+                "opportunities": 36973,
+                "rate": 0.01633624536824169
+              }
+            },
+            {
+              "equal": {
+                "hits": 1157,
+                "opportunities": 52077,
+                "rate": 0.022217101599554506
+              },
+              "unequal": {
+                "hits": 1482,
+                "opportunities": 95379,
+                "rate": 0.015538011511968043
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              34,
+              128
+            ],
+            "mean": 72.4765625,
+            "median": 68.0
+          },
+          "n": 128,
+          "total": {
+            "central95_nearest_rank": [
+              44,
+              132
+            ],
+            "mean": 81.75,
+            "median": 79.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              2,
+              24
+            ],
+            "mean": 9.2734375,
+            "median": 7.0
+          }
+        },
+        "en:2": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 2034,
+                "opportunities": 4794,
+                "rate": 0.42428035043804757
+              },
+              "unequal": {
+                "hits": 201,
+                "opportunities": 13638,
+                "rate": 0.014738231412230532
+              }
+            },
+            {
+              "equal": {
+                "hits": 2280,
+                "opportunities": 10794,
+                "rate": 0.2112284602556976
+              },
+              "unequal": {
+                "hits": 137,
+                "opportunities": 7638,
+                "rate": 0.017936632626341976
+              }
+            },
+            {
+              "equal": {
+                "hits": 3044,
+                "opportunities": 26119,
+                "rate": 0.11654351238561966
+              },
+              "unequal": {
+                "hits": 205,
+                "opportunities": 10745,
+                "rate": 0.01907864122847836
+              }
+            },
+            {
+              "equal": {
+                "hits": 2354,
+                "opportunities": 37869,
+                "rate": 0.06216166257360902
+              },
+              "unequal": {
+                "hits": 604,
+                "opportunities": 35859,
+                "rate": 0.01684374912853119
+              }
+            },
+            {
+              "equal": {
+                "hits": 1157,
+                "opportunities": 49908,
+                "rate": 0.023182656087200448
+              },
+              "unequal": {
+                "hits": 1551,
+                "opportunities": 97548,
+                "rate": 0.015899864682002707
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              32,
+              130
+            ],
+            "mean": 75.875,
+            "median": 75.5
+          },
+          "n": 128,
+          "total": {
+            "central95_nearest_rank": [
+              37,
+              134
+            ],
+            "mean": 84.8359375,
+            "median": 85.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              1,
+              26
+            ],
+            "mean": 8.9609375,
+            "median": 8.0
+          }
+        },
+        "en:3": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 2241,
+                "opportunities": 4994,
+                "rate": 0.4487384861834201
+              },
+              "unequal": {
+                "hits": 200,
+                "opportunities": 13438,
+                "rate": 0.01488316713796696
+              }
+            },
+            {
+              "equal": {
+                "hits": 2090,
+                "opportunities": 10806,
+                "rate": 0.19341106792522672
+              },
+              "unequal": {
+                "hits": 179,
+                "opportunities": 7626,
+                "rate": 0.023472331497508523
+              }
+            },
+            {
+              "equal": {
+                "hits": 3278,
+                "opportunities": 26099,
+                "rate": 0.12559868194183685
+              },
+              "unequal": {
+                "hits": 217,
+                "opportunities": 10765,
+                "rate": 0.020157919182535997
+              }
+            },
+            {
+              "equal": {
+                "hits": 2358,
+                "opportunities": 37482,
+                "rate": 0.06291019689450937
+              },
+              "unequal": {
+                "hits": 573,
+                "opportunities": 36246,
+                "rate": 0.015808640953484523
+              }
+            },
+            {
+              "equal": {
+                "hits": 1203,
+                "opportunities": 51423,
+                "rate": 0.023394201038445833
+              },
+              "unequal": {
+                "hits": 1607,
+                "opportunities": 96033,
+                "rate": 0.01673383107889996
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              25,
+              144
+            ],
+            "mean": 77.8671875,
+            "median": 79.0
+          },
+          "n": 128,
+          "total": {
+            "central95_nearest_rank": [
+              33,
+              153
+            ],
+            "mean": 87.0,
+            "median": 85.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              1,
+              23
+            ],
+            "mean": 9.1328125,
+            "median": 7.0
+          }
+        },
+        "fi:0": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 1778,
+                "opportunities": 4571,
+                "rate": 0.3889739663093415
+              },
+              "unequal": {
+                "hits": 238,
+                "opportunities": 13861,
+                "rate": 0.0171704783204675
+              }
+            },
+            {
+              "equal": {
+                "hits": 2133,
+                "opportunities": 10607,
+                "rate": 0.20109361742245688
+              },
+              "unequal": {
+                "hits": 126,
+                "opportunities": 7825,
+                "rate": 0.01610223642172524
+              }
+            },
+            {
+              "equal": {
+                "hits": 2961,
+                "opportunities": 26312,
+                "rate": 0.11253420492550928
+              },
+              "unequal": {
+                "hits": 179,
+                "opportunities": 10552,
+                "rate": 0.01696360879454132
+              }
+            },
+            {
+              "equal": {
+                "hits": 2094,
+                "opportunities": 37345,
+                "rate": 0.056071763288258136
+              },
+              "unequal": {
+                "hits": 591,
+                "opportunities": 36383,
+                "rate": 0.016243850149795232
+              }
+            },
+            {
+              "equal": {
+                "hits": 1064,
+                "opportunities": 49405,
+                "rate": 0.021536281752859023
+              },
+              "unequal": {
+                "hits": 1494,
+                "opportunities": 98051,
+                "rate": 0.015236968516384331
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              29,
+              127
+            ],
+            "mean": 70.046875,
+            "median": 65.5
+          },
+          "n": 128,
+          "total": {
+            "central95_nearest_rank": [
+              36,
+              132
+            ],
+            "mean": 78.90625,
+            "median": 73.5
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              1,
+              27
+            ],
+            "mean": 8.859375,
+            "median": 7.0
+          }
+        },
+        "fi:1": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 1947,
+                "opportunities": 4505,
+                "rate": 0.43218645948945617
+              },
+              "unequal": {
+                "hits": 176,
+                "opportunities": 13927,
+                "rate": 0.012637323185179867
+              }
+            },
+            {
+              "equal": {
+                "hits": 2115,
+                "opportunities": 10821,
+                "rate": 0.1954532852786249
+              },
+              "unequal": {
+                "hits": 105,
+                "opportunities": 7611,
+                "rate": 0.013795821836815136
+              }
+            },
+            {
+              "equal": {
+                "hits": 2887,
+                "opportunities": 26121,
+                "rate": 0.11052409938363769
+              },
+              "unequal": {
+                "hits": 206,
+                "opportunities": 10743,
+                "rate": 0.01917527692450898
+              }
+            },
+            {
+              "equal": {
+                "hits": 2117,
+                "opportunities": 37035,
+                "rate": 0.057162143917915485
+              },
+              "unequal": {
+                "hits": 592,
+                "opportunities": 36693,
+                "rate": 0.016133867495162563
+              }
+            },
+            {
+              "equal": {
+                "hits": 1087,
+                "opportunities": 49192,
+                "rate": 0.022097088957554075
+              },
+              "unequal": {
+                "hits": 1488,
+                "opportunities": 98264,
+                "rate": 0.015142880403810144
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              32,
+              142
+            ],
+            "mean": 70.828125,
+            "median": 65.0
+          },
+          "n": 128,
+          "total": {
+            "central95_nearest_rank": [
+              42,
+              143
+            ],
+            "mean": 79.2578125,
+            "median": 72.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              1,
+              20
+            ],
+            "mean": 8.4296875,
+            "median": 7.0
+          }
+        },
+        "fi:2": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 2058,
+                "opportunities": 4975,
+                "rate": 0.4136683417085427
+              },
+              "unequal": {
+                "hits": 125,
+                "opportunities": 13457,
+                "rate": 0.009288845953778702
+              }
+            },
+            {
+              "equal": {
+                "hits": 2276,
+                "opportunities": 11057,
+                "rate": 0.2058424527448675
+              },
+              "unequal": {
+                "hits": 145,
+                "opportunities": 7375,
+                "rate": 0.01966101694915254
+              }
+            },
+            {
+              "equal": {
+                "hits": 3348,
+                "opportunities": 26153,
+                "rate": 0.12801590639697166
+              },
+              "unequal": {
+                "hits": 208,
+                "opportunities": 10711,
+                "rate": 0.019419288581831763
+              }
+            },
+            {
+              "equal": {
+                "hits": 2152,
+                "opportunities": 37910,
+                "rate": 0.05676602479556845
+              },
+              "unequal": {
+                "hits": 610,
+                "opportunities": 35818,
+                "rate": 0.017030543302250265
+              }
+            },
+            {
+              "equal": {
+                "hits": 1098,
+                "opportunities": 49858,
+                "rate": 0.02202254402503109
+              },
+              "unequal": {
+                "hits": 1613,
+                "opportunities": 97598,
+                "rate": 0.016526978011844506
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              26,
+              157
+            ],
+            "mean": 76.828125,
+            "median": 71.0
+          },
+          "n": 128,
+          "total": {
+            "central95_nearest_rank": [
+              36,
+              164
+            ],
+            "mean": 85.328125,
+            "median": 81.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              1,
+              22
+            ],
+            "mean": 8.5,
+            "median": 8.0
+          }
+        },
+        "fi:3": {
+          "bins": [
+            {
+              "equal": {
+                "hits": 1978,
+                "opportunities": 4782,
+                "rate": 0.4136344625679632
+              },
+              "unequal": {
+                "hits": 215,
+                "opportunities": 13650,
+                "rate": 0.01575091575091575
+              }
+            },
+            {
+              "equal": {
+                "hits": 2067,
+                "opportunities": 10546,
+                "rate": 0.19599848283709465
+              },
+              "unequal": {
+                "hits": 176,
+                "opportunities": 7886,
+                "rate": 0.022318031955363936
+              }
+            },
+            {
+              "equal": {
+                "hits": 2816,
+                "opportunities": 25656,
+                "rate": 0.10975990021827253
+              },
+              "unequal": {
+                "hits": 208,
+                "opportunities": 11208,
+                "rate": 0.018558172733761598
+              }
+            },
+            {
+              "equal": {
+                "hits": 1886,
+                "opportunities": 37562,
+                "rate": 0.0502103189393536
+              },
+              "unequal": {
+                "hits": 658,
+                "opportunities": 36166,
+                "rate": 0.01819388375822596
+              }
+            },
+            {
+              "equal": {
+                "hits": 990,
+                "opportunities": 50258,
+                "rate": 0.01969835648056031
+              },
+              "unequal": {
+                "hits": 1512,
+                "opportunities": 97198,
+                "rate": 0.015555875635301138
+              }
+            }
+          ],
+          "equal": {
+            "central95_nearest_rank": [
+              29,
+              133
+            ],
+            "mean": 68.3359375,
+            "median": 65.0
+          },
+          "n": 128,
+          "total": {
+            "central95_nearest_rank": [
+              37,
+              140
+            ],
+            "mean": 78.15625,
+            "median": 74.0
+          },
+          "unequal": {
+            "central95_nearest_rank": [
+              2,
+              27
+            ],
+            "mean": 9.8203125,
+            "median": 9.0
+          }
+        }
+      }
+    }
+  }
+}
