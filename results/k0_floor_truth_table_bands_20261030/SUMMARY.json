@@ -1,0 +1,502 @@
+{
+  "bands_nearest_rank": {
+    "closures": {
+      "median": 70,
+      "q025": 16,
+      "q975": 70
+    },
+    "extras": {
+      "median": 36,
+      "q025": 14,
+      "q975": 75
+    },
+    "max_offsets": {
+      "median": 4,
+      "q025": 3,
+      "q975": 4
+    },
+    "noncommuting": {
+      "median": 819,
+      "q025": 75,
+      "q975": 5007
+    },
+    "passages": {
+      "median": 36,
+      "q025": 14,
+      "q975": 75
+    },
+    "triangle_agreements": {
+      "median": 24,
+      "q025": 19,
+      "q975": 30
+    }
+  },
+  "book": {
+    "11940": {
+      "joint": 13,
+      "n": 32,
+      "rate": 0.40625
+    },
+    "1342": {
+      "joint": 25,
+      "n": 64,
+      "rate": 0.390625
+    },
+    "13691": {
+      "joint": 19,
+      "n": 32,
+      "rate": 0.59375
+    },
+    "13920": {
+      "joint": 14,
+      "n": 32,
+      "rate": 0.4375
+    },
+    "1400": {
+      "joint": 27,
+      "n": 64,
+      "rate": 0.421875
+    },
+    "36190": {
+      "joint": 10,
+      "n": 32,
+      "rate": 0.3125
+    },
+    "45046": {
+      "joint": 18,
+      "n": 32,
+      "rate": 0.5625
+    },
+    "5186": {
+      "joint": 36,
+      "n": 64,
+      "rate": 0.5625
+    },
+    "7000": {
+      "joint": 17,
+      "n": 32,
+      "rate": 0.53125
+    }
+  },
+  "closure_status": {
+    "AT_LEAST": 347,
+    "EXACT": 37
+  },
+  "joint": 179,
+  "language": {
+    "en": {
+      "joint": 88,
+      "n": 192,
+      "rate": 0.4583333333333333
+    },
+    "fi": {
+      "joint": 91,
+      "n": 192,
+      "rate": 0.4739583333333333
+    }
+  },
+  "leave_one_out": {
+    "closures": 182,
+    "extras": 179,
+    "max_offsets": 182,
+    "noncommuting": 179,
+    "passages": 179,
+    "triangle_agreements": 337
+  },
+  "n": 384,
+  "nested": {
+    "16": {
+      "at_least_k": {
+        "0": 24,
+        "1": 24,
+        "10": 3,
+        "11": 2,
+        "12": 2,
+        "13": 0,
+        "14": 0,
+        "15": 0,
+        "16": 0,
+        "2": 24,
+        "3": 24,
+        "4": 24,
+        "5": 22,
+        "6": 19,
+        "7": 17,
+        "8": 11,
+        "9": 7
+      },
+      "cohorts": 24,
+      "joint_counts": [
+        7,
+        5,
+        8,
+        8,
+        7,
+        9,
+        5,
+        6,
+        4,
+        10,
+        5,
+        6,
+        4,
+        7,
+        8,
+        9,
+        7,
+        7,
+        12,
+        9,
+        12,
+        8,
+        7,
+        9
+      ]
+    },
+    "8": {
+      "at_least_k": {
+        "0": 48,
+        "1": 47,
+        "2": 47,
+        "3": 38,
+        "4": 26,
+        "5": 15,
+        "6": 6,
+        "7": 0,
+        "8": 0
+      },
+      "cohorts": 48,
+      "joint_counts": [
+        2,
+        5,
+        3,
+        2,
+        4,
+        4,
+        3,
+        5,
+        4,
+        3,
+        5,
+        4,
+        2,
+        3,
+        4,
+        2,
+        2,
+        2,
+        5,
+        5,
+        3,
+        2,
+        3,
+        3,
+        0,
+        4,
+        3,
+        4,
+        2,
+        6,
+        6,
+        3,
+        5,
+        2,
+        3,
+        4,
+        6,
+        6,
+        4,
+        5,
+        6,
+        6,
+        3,
+        5,
+        3,
+        4,
+        4,
+        5
+      ]
+    }
+  },
+  "pairs": [
+    {
+      "excluded_unknown": 0,
+      "floors": [
+        "passages",
+        "extras"
+      ],
+      "phi": 0.5163635344742578,
+      "rows_false_true_columns_false_true": [
+        [
+          7,
+          18
+        ],
+        [
+          0,
+          359
+        ]
+      ]
+    },
+    {
+      "excluded_unknown": 0,
+      "floors": [
+        "passages",
+        "max_offsets"
+      ],
+      "phi": 0.32817053989396605,
+      "rows_false_true_columns_false_true": [
+        [
+          7,
+          18
+        ],
+        [
+          8,
+          351
+        ]
+      ]
+    },
+    {
+      "excluded_unknown": 0,
+      "floors": [
+        "passages",
+        "closures"
+      ],
+      "phi": 0.8081400969643903,
+      "rows_false_true_columns_false_true": [
+        [
+          25,
+          0
+        ],
+        [
+          12,
+          347
+        ]
+      ]
+    },
+    {
+      "excluded_unknown": 0,
+      "floors": [
+        "passages",
+        "noncommuting"
+      ],
+      "phi": 0.6905585348137475,
+      "rows_false_true_columns_false_true": [
+        [
+          15,
+          10
+        ],
+        [
+          3,
+          356
+        ]
+      ]
+    },
+    {
+      "excluded_unknown": 0,
+      "floors": [
+        "passages",
+        "triangle_agreements"
+      ],
+      "phi": 0.1161115590732371,
+      "rows_false_true_columns_false_true": [
+        [
+          18,
+          7
+        ],
+        [
+          174,
+          185
+        ]
+      ]
+    },
+    {
+      "excluded_unknown": 0,
+      "floors": [
+        "extras",
+        "max_offsets"
+      ],
+      "phi": 0.5753693478754435,
+      "rows_false_true_columns_false_true": [
+        [
+          6,
+          1
+        ],
+        [
+          9,
+          368
+        ]
+      ]
+    },
+    {
+      "excluded_unknown": 0,
+      "floors": [
+        "extras",
+        "closures"
+      ],
+      "phi": 0.41729407681890196,
+      "rows_false_true_columns_false_true": [
+        [
+          7,
+          0
+        ],
+        [
+          30,
+          347
+        ]
+      ]
+    },
+    {
+      "excluded_unknown": 0,
+      "floors": [
+        "extras",
+        "noncommuting"
+      ],
+      "phi": 0.6144444630978892,
+      "rows_false_true_columns_false_true": [
+        [
+          7,
+          0
+        ],
+        [
+          11,
+          366
+        ]
+      ]
+    },
+    {
+      "excluded_unknown": 0,
+      "floors": [
+        "extras",
+        "triangle_agreements"
+      ],
+      "phi": 0.0973308036304761,
+      "rows_false_true_columns_false_true": [
+        [
+          6,
+          1
+        ],
+        [
+          186,
+          191
+        ]
+      ]
+    },
+    {
+      "excluded_unknown": 0,
+      "floors": [
+        "max_offsets",
+        "closures"
+      ],
+      "phi": 0.25302675359877735,
+      "rows_false_true_columns_false_true": [
+        [
+          7,
+          8
+        ],
+        [
+          30,
+          339
+        ]
+      ]
+    },
+    {
+      "excluded_unknown": 0,
+      "floors": [
+        "max_offsets",
+        "noncommuting"
+      ],
+      "phi": 0.4004245430682382,
+      "rows_false_true_columns_false_true": [
+        [
+          7,
+          8
+        ],
+        [
+          11,
+          358
+        ]
+      ]
+    },
+    {
+      "excluded_unknown": 0,
+      "floors": [
+        "max_offsets",
+        "triangle_agreements"
+      ],
+      "phi": 0.09408908116364305,
+      "rows_false_true_columns_false_true": [
+        [
+          11,
+          4
+        ],
+        [
+          181,
+          188
+        ]
+      ]
+    },
+    {
+      "excluded_unknown": 0,
+      "floors": [
+        "closures",
+        "noncommuting"
+      ],
+      "phi": 0.5956342098944064,
+      "rows_false_true_columns_false_true": [
+        [
+          16,
+          21
+        ],
+        [
+          2,
+          345
+        ]
+      ]
+    },
+    {
+      "excluded_unknown": 0,
+      "floors": [
+        "closures",
+        "triangle_agreements"
+      ],
+      "phi": 0.1500318007674697,
+      "rows_false_true_columns_false_true": [
+        [
+          27,
+          10
+        ],
+        [
+          165,
+          182
+        ]
+      ]
+    },
+    {
+      "excluded_unknown": 0,
+      "floors": [
+        "noncommuting",
+        "triangle_agreements"
+      ],
+      "phi": 0.09856283612727637,
+      "rows_false_true_columns_false_true": [
+        [
+          13,
+          5
+        ],
+        [
+          179,
+          187
+        ]
+      ]
+    }
+  ],
+  "pass_counts": {
+    "closures": 347,
+    "extras": 377,
+    "max_offsets": 369,
+    "noncommuting": 366,
+    "passages": 359,
+    "triangle_agreements": 192
+  },
+  "triangle_conflicts": 0
+}

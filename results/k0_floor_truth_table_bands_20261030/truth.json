@@ -1,0 +1,863 @@
+{
+  "expected_mutations_detected": 15,
+  "expected_rows": 21,
+  "mutations": [
+    {
+      "actual": true,
+      "expected": true,
+      "swap": [
+        "passages",
+        "extras"
+      ]
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "swap": [
+        "passages",
+        "max_offsets"
+      ]
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "swap": [
+        "passages",
+        "closures"
+      ]
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "swap": [
+        "passages",
+        "noncommuting"
+      ]
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "swap": [
+        "passages",
+        "triangle_agreements"
+      ]
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "swap": [
+        "extras",
+        "max_offsets"
+      ]
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "swap": [
+        "extras",
+        "closures"
+      ]
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "swap": [
+        "extras",
+        "noncommuting"
+      ]
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "swap": [
+        "extras",
+        "triangle_agreements"
+      ]
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "swap": [
+        "max_offsets",
+        "closures"
+      ]
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "swap": [
+        "max_offsets",
+        "noncommuting"
+      ]
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "swap": [
+        "max_offsets",
+        "triangle_agreements"
+      ]
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "swap": [
+        "closures",
+        "noncommuting"
+      ]
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "swap": [
+        "closures",
+        "triangle_agreements"
+      ]
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "swap": [
+        "noncommuting",
+        "triangle_agreements"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "actual": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": false,
+          "triangle_agreements": true
+        },
+        "joint": false
+      },
+      "case": "passages -1",
+      "expected": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": false,
+          "triangle_agreements": true
+        },
+        "joint": false
+      },
+      "input": {
+        "closure_status": "EXACT",
+        "closures": 69,
+        "extras": 13,
+        "max_offsets": 4,
+        "noncommuting": 119,
+        "passages": 17,
+        "triangle_agreements": 25,
+        "triangle_failures": 0
+      }
+    },
+    {
+      "actual": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": true
+      },
+      "case": "passages +0",
+      "expected": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": true
+      },
+      "input": {
+        "closure_status": "EXACT",
+        "closures": 69,
+        "extras": 13,
+        "max_offsets": 4,
+        "noncommuting": 119,
+        "passages": 18,
+        "triangle_agreements": 25,
+        "triangle_failures": 0
+      }
+    },
+    {
+      "actual": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": true
+      },
+      "case": "passages +1",
+      "expected": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": true
+      },
+      "input": {
+        "closure_status": "EXACT",
+        "closures": 69,
+        "extras": 13,
+        "max_offsets": 4,
+        "noncommuting": 119,
+        "passages": 19,
+        "triangle_agreements": 25,
+        "triangle_failures": 0
+      }
+    },
+    {
+      "actual": {
+        "hits": {
+          "closures": true,
+          "extras": false,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": false
+      },
+      "case": "extras -1",
+      "expected": {
+        "hits": {
+          "closures": true,
+          "extras": false,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": false
+      },
+      "input": {
+        "closure_status": "EXACT",
+        "closures": 69,
+        "extras": 12,
+        "max_offsets": 4,
+        "noncommuting": 119,
+        "passages": 18,
+        "triangle_agreements": 25,
+        "triangle_failures": 0
+      }
+    },
+    {
+      "actual": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": true
+      },
+      "case": "extras +0",
+      "expected": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": true
+      },
+      "input": {
+        "closure_status": "EXACT",
+        "closures": 69,
+        "extras": 13,
+        "max_offsets": 4,
+        "noncommuting": 119,
+        "passages": 18,
+        "triangle_agreements": 25,
+        "triangle_failures": 0
+      }
+    },
+    {
+      "actual": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": true
+      },
+      "case": "extras +1",
+      "expected": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": true
+      },
+      "input": {
+        "closure_status": "EXACT",
+        "closures": 69,
+        "extras": 14,
+        "max_offsets": 4,
+        "noncommuting": 119,
+        "passages": 18,
+        "triangle_agreements": 25,
+        "triangle_failures": 0
+      }
+    },
+    {
+      "actual": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": false,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": false
+      },
+      "case": "max_offsets -1",
+      "expected": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": false,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": false
+      },
+      "input": {
+        "closure_status": "EXACT",
+        "closures": 69,
+        "extras": 13,
+        "max_offsets": 3,
+        "noncommuting": 119,
+        "passages": 18,
+        "triangle_agreements": 25,
+        "triangle_failures": 0
+      }
+    },
+    {
+      "actual": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": true
+      },
+      "case": "max_offsets +0",
+      "expected": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": true
+      },
+      "input": {
+        "closure_status": "EXACT",
+        "closures": 69,
+        "extras": 13,
+        "max_offsets": 4,
+        "noncommuting": 119,
+        "passages": 18,
+        "triangle_agreements": 25,
+        "triangle_failures": 0
+      }
+    },
+    {
+      "actual": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": true
+      },
+      "case": "max_offsets +1",
+      "expected": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": true
+      },
+      "input": {
+        "closure_status": "EXACT",
+        "closures": 69,
+        "extras": 13,
+        "max_offsets": 5,
+        "noncommuting": 119,
+        "passages": 18,
+        "triangle_agreements": 25,
+        "triangle_failures": 0
+      }
+    },
+    {
+      "actual": {
+        "hits": {
+          "closures": false,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": false
+      },
+      "case": "closures -1",
+      "expected": {
+        "hits": {
+          "closures": false,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": false
+      },
+      "input": {
+        "closure_status": "EXACT",
+        "closures": 68,
+        "extras": 13,
+        "max_offsets": 4,
+        "noncommuting": 119,
+        "passages": 18,
+        "triangle_agreements": 25,
+        "triangle_failures": 0
+      }
+    },
+    {
+      "actual": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": true
+      },
+      "case": "closures +0",
+      "expected": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": true
+      },
+      "input": {
+        "closure_status": "EXACT",
+        "closures": 69,
+        "extras": 13,
+        "max_offsets": 4,
+        "noncommuting": 119,
+        "passages": 18,
+        "triangle_agreements": 25,
+        "triangle_failures": 0
+      }
+    },
+    {
+      "actual": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": true
+      },
+      "case": "closures +1",
+      "expected": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": true
+      },
+      "input": {
+        "closure_status": "EXACT",
+        "closures": 70,
+        "extras": 13,
+        "max_offsets": 4,
+        "noncommuting": 119,
+        "passages": 18,
+        "triangle_agreements": 25,
+        "triangle_failures": 0
+      }
+    },
+    {
+      "actual": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": false,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": false
+      },
+      "case": "noncommuting -1",
+      "expected": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": false,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": false
+      },
+      "input": {
+        "closure_status": "EXACT",
+        "closures": 69,
+        "extras": 13,
+        "max_offsets": 4,
+        "noncommuting": 118,
+        "passages": 18,
+        "triangle_agreements": 25,
+        "triangle_failures": 0
+      }
+    },
+    {
+      "actual": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": true
+      },
+      "case": "noncommuting +0",
+      "expected": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": true
+      },
+      "input": {
+        "closure_status": "EXACT",
+        "closures": 69,
+        "extras": 13,
+        "max_offsets": 4,
+        "noncommuting": 119,
+        "passages": 18,
+        "triangle_agreements": 25,
+        "triangle_failures": 0
+      }
+    },
+    {
+      "actual": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": true
+      },
+      "case": "noncommuting +1",
+      "expected": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": true
+      },
+      "input": {
+        "closure_status": "EXACT",
+        "closures": 69,
+        "extras": 13,
+        "max_offsets": 4,
+        "noncommuting": 120,
+        "passages": 18,
+        "triangle_agreements": 25,
+        "triangle_failures": 0
+      }
+    },
+    {
+      "actual": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": false
+        },
+        "joint": false
+      },
+      "case": "triangle_agreements -1",
+      "expected": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": false
+        },
+        "joint": false
+      },
+      "input": {
+        "closure_status": "EXACT",
+        "closures": 69,
+        "extras": 13,
+        "max_offsets": 4,
+        "noncommuting": 119,
+        "passages": 18,
+        "triangle_agreements": 24,
+        "triangle_failures": 0
+      }
+    },
+    {
+      "actual": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": true
+      },
+      "case": "triangle_agreements +0",
+      "expected": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": true
+      },
+      "input": {
+        "closure_status": "EXACT",
+        "closures": 69,
+        "extras": 13,
+        "max_offsets": 4,
+        "noncommuting": 119,
+        "passages": 18,
+        "triangle_agreements": 25,
+        "triangle_failures": 0
+      }
+    },
+    {
+      "actual": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": true
+      },
+      "case": "triangle_agreements +1",
+      "expected": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": true
+      },
+      "input": {
+        "closure_status": "EXACT",
+        "closures": 69,
+        "extras": 13,
+        "max_offsets": 4,
+        "noncommuting": 119,
+        "passages": 18,
+        "triangle_agreements": 26,
+        "triangle_failures": 0
+      }
+    },
+    {
+      "actual": {
+        "hits": {
+          "closures": null,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": null
+      },
+      "case": "unknown",
+      "expected": {
+        "hits": {
+          "closures": null,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": null
+      },
+      "input": {
+        "closure_status": "UNKNOWN",
+        "closures": 69,
+        "extras": 13,
+        "max_offsets": 4,
+        "noncommuting": 119,
+        "passages": 18,
+        "triangle_agreements": 25,
+        "triangle_failures": 0
+      }
+    },
+    {
+      "actual": {
+        "hits": {
+          "closures": null,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": null
+      },
+      "case": "lower_bound",
+      "expected": {
+        "hits": {
+          "closures": null,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": true
+        },
+        "joint": null
+      },
+      "input": {
+        "closure_status": "AT_LEAST",
+        "closures": 68,
+        "extras": 13,
+        "max_offsets": 4,
+        "noncommuting": 119,
+        "passages": 18,
+        "triangle_agreements": 25,
+        "triangle_failures": 0
+      }
+    },
+    {
+      "actual": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": false
+        },
+        "joint": false
+      },
+      "case": "conflict",
+      "expected": {
+        "hits": {
+          "closures": true,
+          "extras": true,
+          "max_offsets": true,
+          "noncommuting": true,
+          "passages": true,
+          "triangle_agreements": false
+        },
+        "joint": false
+      },
+      "input": {
+        "closure_status": "EXACT",
+        "closures": 69,
+        "extras": 13,
+        "max_offsets": 4,
+        "noncommuting": 119,
+        "passages": 18,
+        "triangle_agreements": 25,
+        "triangle_failures": 1
+      }
+    }
+  ]
+}
