@@ -1,0 +1,33 @@
+{
+  "all_status_branches": "previous CONTROLS.json",
+  "expected_allocation": {
+    "K0": 16384,
+    "R_4_3": 4096,
+    "R_6_2": 4096,
+    "R_6_3": 16384,
+    "R_8_0": 4096
+  },
+  "limits": "Source IDs are fixture oracles. Within-block arm labels cannot be authenticated by trial/source alone; real arm/key identity needs authenticated job and factory/physical checks.",
+  "markdown_scope_order": [
+    "all",
+    "en",
+    "fi"
+  ],
+  "mutations_caught": [
+    "trial swap",
+    "arm swap",
+    "missing row",
+    "duplicate row"
+  ],
+  "planted_decisive": {
+    "losses": 0,
+    "p": 9.5367431640625e-07,
+    "wins": 20
+  },
+  "reverse_order": true,
+  "rows": 45056,
+  "scope": "full-allocation synthetic controls only, after failed pilot; no re-run of pilot or main",
+  "seconds": 13.058978750021197,
+  "status": "PASS",
+  "zero_discordance_p": 1
+}
