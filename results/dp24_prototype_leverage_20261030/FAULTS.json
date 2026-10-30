@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "utc": "2026-10-30T12:30:00.612482+00:00",
+  "checks": {
+    "wrong_discordant_direction": {
+      "expected": [
+        1012,
+        4,
+        8,
+        0
+      ],
+      "faulty": [
+        1012,
+        8,
+        4,
+        0
+      ]
+    },
+    "lost_pairing": {
+      "expected": [
+        1012,
+        4,
+        8,
+        0
+      ],
+      "faulty": [
+        1013,
+        3,
+        7,
+        1
+      ]
+    },
+    "replica_pool_across_alphabets": {
+      "expected": 8,
+      "faulty": 4
+    },
+    "K0_key_reuse": {
+      "expected": 1024,
+      "faulty": 8
+    },
+    "denominator_substitution": {
+      "expected": false,
+      "faulty": true
+    },
+    "role_swap": {
+      "expected": [
+        992,
+        0,
+        32,
+        0
+      ],
+      "faulty": [
+        992,
+        32,
+        0,
+        0
+      ]
+    },
+    "unknown_closure": {
+      "expected": false,
+      "faulty": true
+    },
+    "triangle_conflict": {
+      "expected": false,
+      "faulty": true
+    },
+    "offset_rebinding": {
+      "expected": true,
+      "faulty": false
+    }
+  },
+  "allocation_reversal": "concentrated fixture, eight gains in EN/0 and four losses in FI; delete EN/0 reverses",
+  "serialized_json_markdown": "PASS"
+}

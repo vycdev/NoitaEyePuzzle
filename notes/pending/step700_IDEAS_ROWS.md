@@ -1,0 +1,3 @@
+| 700 | DP24 saved prototype leverage | Tier 1 descriptive | 1,024 matched synthetic blocks: DP24 57 vs K0 39 C5; every language-specific prototype deletion remains positive, range +1.116 to +2.455 percentage points. Eight fixed prototypes and exposed data limit interpretation; no new card decision or Eye fit. | [DP24 prototype leverage](../DP24_PROTOTYPE_LEVERAGE_20261030.md) |
+
+The saved DP24 advantage is spread across several fixed prototypes, though FI prototype 3 supplies eight of the eighteen net gains. Deleting any one prototype leaves a positive difference, and the pointwise resampling interval for the pooled difference includes zero.
