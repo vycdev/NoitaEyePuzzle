@@ -1,0 +1,217 @@
+{
+  "checkpoint": {
+    "awake_seconds": 2224.374573915964,
+    "remaining_seconds": 10375.625426084036,
+    "stage": "stage4_complete",
+    "utc": "2026-10-30T14:34:05.381246+00:00"
+  },
+  "status": "PASS",
+  "summary": {
+    "SHARED_k2": {
+      "attempted": 16,
+      "beyond_root_packets": 0,
+      "complete": 16,
+      "incomplete": 0,
+      "interval95": {
+        "lower": 0.24651011149057211,
+        "lower_bracket": [
+          "34693213945375/140737488355328",
+          "69386427890751/281474976710656"
+        ],
+        "method": "Clopper-Pearson two-sided 95%, exact rational binomial inversion, outward 2^-48 brackets",
+        "upper": 0.7534898885094279,
+        "upper_bracket": [
+          "212088548819905/281474976710656",
+          "106044274409953/140737488355328"
+        ]
+      },
+      "rate": 0.5,
+      "rival_diff_counts": {
+        "9": 8
+      },
+      "rivals": 8,
+      "runtime": 140.2042327503441,
+      "safe": 8,
+      "threshold": 16,
+      "threshold_met": false,
+      "truth_top": 16,
+      "widths": {
+        "1": 8,
+        "2": 8
+      }
+    },
+    "SHARED_k4": {
+      "attempted": 32,
+      "beyond_root_packets": 0,
+      "complete": 32,
+      "incomplete": 0,
+      "interval95": {
+        "lower": 0.8911188393206437,
+        "lower_bracket": [
+          "250827654544205/281474976710656",
+          "125413827272103/140737488355328"
+        ],
+        "method": "Clopper-Pearson two-sided 95%, exact rational binomial inversion, outward 2^-48 brackets",
+        "upper": 1.0,
+        "upper_bracket": [
+          "1",
+          "1"
+        ]
+      },
+      "rate": 1.0,
+      "rival_diff_counts": {
+        "9": 16
+      },
+      "rivals": 16,
+      "runtime": 334.27506795851514,
+      "safe": 32,
+      "threshold": 29,
+      "threshold_met": true,
+      "truth_top": 32,
+      "widths": {
+        "1": 17,
+        "2": 14,
+        "3": 1
+      }
+    },
+    "TAIL_k2": {
+      "attempted": 16,
+      "beyond_root_packets": 0,
+      "complete": 16,
+      "incomplete": 0,
+      "interval95": {
+        "lower": 0.5435434537683861,
+        "lower_bracket": [
+          "76496940495343/140737488355328",
+          "152993880990687/281474976710656"
+        ],
+        "method": "Clopper-Pearson two-sided 95%, exact rational binomial inversion, outward 2^-48 brackets",
+        "upper": 0.9595262660940556,
+        "upper_bracket": [
+          "135041316701043/140737488355328",
+          "270082633402087/281474976710656"
+        ]
+      },
+      "rate": 0.8125,
+      "rival_diff_counts": {
+        "9": 3
+      },
+      "rivals": 3,
+      "runtime": 163.3850133329397,
+      "safe": 13,
+      "threshold": 16,
+      "threshold_met": false,
+      "truth_top": 16,
+      "widths": {
+        "1": 13,
+        "2": 3
+      }
+    },
+    "TAIL_k4": {
+      "attempted": 32,
+      "beyond_root_packets": 0,
+      "complete": 32,
+      "incomplete": 0,
+      "interval95": {
+        "lower": 0.8911188393206437,
+        "lower_bracket": [
+          "250827654544205/281474976710656",
+          "125413827272103/140737488355328"
+        ],
+        "method": "Clopper-Pearson two-sided 95%, exact rational binomial inversion, outward 2^-48 brackets",
+        "upper": 1.0,
+        "upper_bracket": [
+          "1",
+          "1"
+        ]
+      },
+      "rate": 1.0,
+      "rival_diff_counts": {
+        "9": 11
+      },
+      "rivals": 11,
+      "runtime": 319.37028154346626,
+      "safe": 32,
+      "threshold": 29,
+      "threshold_met": true,
+      "truth_top": 32,
+      "widths": {
+        "1": 21,
+        "2": 11
+      }
+    }
+  },
+  "verdict": "GATE_SAFE_AT_LENGTH",
+  "verdict_data": {
+    "arms": {
+      "SHARED": {
+        "attempted": 32,
+        "beyond_root_packets": 0,
+        "complete": 32,
+        "incomplete": 0,
+        "interval95": {
+          "lower": 0.8911188393206437,
+          "lower_bracket": [
+            "250827654544205/281474976710656",
+            "125413827272103/140737488355328"
+          ],
+          "method": "Clopper-Pearson two-sided 95%, exact rational binomial inversion, outward 2^-48 brackets",
+          "upper": 1.0,
+          "upper_bracket": [
+            "1",
+            "1"
+          ]
+        },
+        "rate": 1.0,
+        "rival_diff_counts": {
+          "9": 16
+        },
+        "rivals": 16,
+        "runtime": 334.27506795851514,
+        "safe": 32,
+        "threshold": 29,
+        "threshold_met": true,
+        "truth_top": 32,
+        "widths": {
+          "1": 17,
+          "2": 14,
+          "3": 1
+        }
+      },
+      "TAIL": {
+        "attempted": 32,
+        "beyond_root_packets": 0,
+        "complete": 32,
+        "incomplete": 0,
+        "interval95": {
+          "lower": 0.8911188393206437,
+          "lower_bracket": [
+            "250827654544205/281474976710656",
+            "125413827272103/140737488355328"
+          ],
+          "method": "Clopper-Pearson two-sided 95%, exact rational binomial inversion, outward 2^-48 brackets",
+          "upper": 1.0,
+          "upper_bracket": [
+            "1",
+            "1"
+          ]
+        },
+        "rate": 1.0,
+        "rival_diff_counts": {
+          "9": 11
+        },
+        "rivals": 11,
+        "runtime": 319.37028154346626,
+        "safe": 32,
+        "threshold": 29,
+        "threshold_met": true,
+        "truth_top": 32,
+        "widths": {
+          "1": 21,
+          "2": 11
+        }
+      }
+    },
+    "control": true
+  }
+}

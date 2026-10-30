@@ -1,0 +1,112 @@
+{
+  "binary_pin": "53be8b0176b88128f794d350b1b499f421480aa64a53ae5acc3d18085b7df035",
+  "checkpoint": {
+    "awake_seconds": 700.8029313749867,
+    "remaining_seconds": 11899.197068625013,
+    "stage": "protocol_before_new_packets",
+    "utc": "2026-10-30T14:08:41.804461+00:00"
+  },
+  "code_pins": {
+    "audit732.py": "462f878c9b0d9431e3d98e7d9d5fa60c437ee060b7f69499b7a5da30f04b9db7",
+    "brute732.cpp": "7d6c1728d68531ddc91e7e8efd485b159182903f63358aae2460f997f15cda26",
+    "common.py": "a0f0332de29b2b4348d83200cdf385215c2478b63fa4174285a5e73c1c6062be",
+    "controls732.py": "038fe2330cebe0d0ca309f248c29dfec7e7c155530066ac78bc556515fbdfdfb",
+    "enumerate732.cpp": "e7e46791c708ccd8e6f9412d7c2be1f10fef0beff02e638b4cb3384714a33adc",
+    "enumerate_fast613.cpp": "7ba446f143b9e662135c2f9b667698303fb8e22f2547e58618e0ec79139c73b5",
+    "generalize732.py": "24960c1c3cb5d0db326281a39c29d8480f9c94ed937c819ebf63604307ee680f",
+    "language436.py": "8c60590735b5f7968f16621f5b3ebd818936e3da6d6586305339f393bdfdc13f",
+    "model518.py": "f5aea27a1ededc0a6dd5ddb7ee131ef086c6429977fe18135997eb01fd47e4c5",
+    "projection716.py": "885583433a406bf64e16f18faab0ee1985295e060f015f91ca6237ecdfdb098a",
+    "run732.py": "eab98bc2e438fc2b597435bd1b52069eae5dd8c0d5f4992ba7a89259ca283482",
+    "source448.py": "b8ed275e8ea99d272760a2edbee243255fdbfa4038ab6f74fce214442233266e",
+    "source_bounds.py": "d4f11a2b6bdfef7888b9d695acbd0b43fe57ca41d91b8dcda8f49b113c794123",
+    "source_probability.py": "1b638c3c714cc94332d640bbfccdaecdf1b57d5cb8676964911c322cba3b9173",
+    "theory732.py": "7794df2d4c87e12ac3cac4a28c72a7090feac597c35489d9c59c2963fddfd829",
+    "workflow732.py": "de0594f79ee97078c5c1bd6e66f45dab0a3f773153fc758cd805cdf8df82a7a4"
+  },
+  "controls": "e0dfe739a9155cc674b433a7339670e6d9e427c8d4a24e7539fb38aedc742e09",
+  "exposure": "All716 and613 readings/results exposed, including saved ties and scalar win counts; hypothesis posthoc. All packets permanently ineligible gate evidence; no rung or Eye authorization.",
+  "hard_seconds": 12600,
+  "input_pins": "8186c20d7b66352222b57adc74295a1b5a8d1f125f584f090b3b1f5616d46002",
+  "main": {
+    "cap": 300,
+    "k2_per_arm": 16,
+    "k4_per_arm": 32,
+    "seed": 732200000,
+    "threshold": "smallest s with exact inclusive binomial tail under p3/4 strictly<1/20; n32s29"
+  },
+  "metric": "minimum fraction correct across exact Fraction A-maximal set, best single global naming for each class; alltop legal physical reencryption; incomplete unsafe; all attempted denominator.",
+  "model_pin": "d69c62ed11563544df6923ff99a370eaf7d82ffaaf4c8d811bd3bb8816fd40e6",
+  "namespace": 732000000,
+  "pilot": {
+    "A": 3,
+    "N": 9,
+    "arms": [
+      "SHARED",
+      "TAIL"
+    ],
+    "cap": 300,
+    "forecast": "32 per arm k4 at maximum pilot runtime plus16 perarm k2 at maximum pilot runtime must fit3000s; if not, try one lowered cap floor((3000/96)*.8), at least1sec; lowercap incomplete rows count attempted.",
+    "k": [
+      1,
+      2,
+      4
+    ],
+    "packets_per_cell": 8,
+    "power": "saved or newk1 rows must include G<98% and G>=98%",
+    "seed": 732100000
+  },
+  "prose": {
+    "alpha": "1/2",
+    "minimum_per_book": 32,
+    "models": [
+      1,
+      2,
+      3
+    ],
+    "seed": 732500000,
+    "shape": "published all9shared2,groups fork5,9,20,24",
+    "source": "Natural heldout contiguous windows sampled within same24prefix group; three windows share24, two groups share20 for678, body4 shares9 with678, body3/5 share5 withgroup4678. Groups may be independently sampled conditioned on shared exact prefix. All9same2. Root posterior computed on latent shared-prefix trie once, not9 independent copies. Order k trained first60% other same-language books; last20%heldout windows; unique positions where possible; no machine output.",
+    "target_windows": 256
+  },
+  "reserve": 1500,
+  "solver_cost": "If neither threshold met and more than half unsafe rows are incomplete",
+  "source": {
+    "SHARED": "613 POS: pooled9book order5 reset Markov base lengthmax(scaled lengths); copy all bodies; uniform distinct fork children at unchanged clocks1..5;12% independent edits strictly after each opening, uniformly other symbols; motif length3 twice in each of bodies1,2, offsets3,4, starts uniform over scaled legal domains; BE reset-unigram overwrites after every fork; reject until exact opening tree, cap10000.",
+    "TAIL": "Same original125-character POS construction, motifs placed within original lengths. Each body then appends its own independent reset-context Markov stream to reach k times original length; no post-tail edit or motif overwrite. This implementation draws independent tails before fork/edit/motif/BE draws, so k1 matches SHARED but k2/4 have their own seed-local random stream. Exact uniform A counterpart uses independent uniform tail cells.",
+    "keys": "613 exactly: F=reader bank,A3; m1; c=.015673386; ordered readers, within-bank shuffle plus independently crossed random matching; transpositions with per-letter no-double rejection100000; deck-label conjugation. WiderA changes A=F only."
+  },
+  "stages": {
+    "controls": 2400,
+    "main": 3000,
+    "pilot": 1800,
+    "saved_theory": 2400,
+    "wide": 2400
+  },
+  "task": 732,
+  "verdicts": [
+    "FAILED_CONTROL",
+    "ENUMERATOR_LIMITED",
+    "GATE_SAFE_AT_LENGTH",
+    "GATE_SAFE_ONE_ARM",
+    "TIES_WIDEN",
+    "SOLVER_COST",
+    "NONE"
+  ],
+  "wide": {
+    "A": [
+      4,
+      5
+    ],
+    "N": [
+      7,
+      9
+    ],
+    "cap": 300,
+    "maximum": 16,
+    "per_cell": 4,
+    "report_only": true,
+    "seed": 732400000
+  },
+  "workers": 1
+}

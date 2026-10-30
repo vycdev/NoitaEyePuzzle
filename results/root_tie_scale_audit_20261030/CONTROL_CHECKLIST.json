@@ -1,0 +1,129 @@
+{
+  "checkpoint": {
+    "awake_seconds": 539.7187018329278,
+    "remaining_seconds": 12060.281298167072,
+    "stage": "stage2_complete",
+    "utc": "2026-10-30T14:06:00.719833+00:00"
+  },
+  "faults": "Real separately executed wrong consumer code for each numeric rule and verdict; inputs stay unchanged. Wrong value: one logic fix-and-rerun maximum, second fails. Before new packets no-value wiring fixes logged; after two. Three identical-value formatting repairs maximum.",
+  "receipts": {
+    "A_top": {
+      "receipt": "generated/controls/A_top.json",
+      "sha256": "cc29975b93638b568120b673b3cdcb61bc1150d34a3269d30e984da308a3fc9c",
+      "status": "DONE"
+    },
+    "attempted_denominator": {
+      "receipt": "generated/controls/attempted_denominator.json",
+      "sha256": "bd4ecb1b54e183a8782182d364fea78178d070797424305e01bf05519ec3563a",
+      "status": "DONE"
+    },
+    "binomial_threshold": {
+      "receipt": "generated/controls/binomial_threshold.json",
+      "sha256": "d40be3cca3d9978569a5a5a25a6cf3004bbb7ec1fc97060ddaaf496646c69f8a",
+      "status": "DONE"
+    },
+    "clock_assignment": {
+      "receipt": "generated/controls/clock_assignment.json",
+      "sha256": "68a14b4f882ab57da78eec16765c2ff2ae0301fa9c7eed9fe8c5075b8115d307",
+      "status": "DONE"
+    },
+    "eight_saved_adapters": {
+      "receipt": "SAVED_ADAPTERS.json",
+      "sha256": "ba316d9aed3d2d6f4f1ceb96f29d0ded805e0843707920750d1d16a5d2fb9877",
+      "status": "DONE"
+    },
+    "per_message_naming": {
+      "receipt": "generated/controls/per_message_naming.json",
+      "sha256": "3f998e7be6c1a72a1a940c394b2cae2b0a6e851a32421f36814352d204b63462",
+      "status": "DONE"
+    },
+    "physical_reencryption": {
+      "receipt": "generated/controls/physical_reencryption.json",
+      "sha256": "89fa5581d2931e9a939a9e6bbcc64a7339d90e63f1ef59aa6dc74a777ec81f67",
+      "status": "DONE"
+    },
+    "rational_boundary": {
+      "receipt": "generated/controls/rational_boundary.json",
+      "sha256": "a45df4a5b6fd435ca9b61e4ec69789e4d4012470e763baab5963e538865a9b83",
+      "status": "DONE"
+    },
+    "serialized_finalizer_renderer": {
+      "receipt": "generated/controls/finalizer_output.json",
+      "sha256": "89bfdaea37fbfc6708368ef6ff0b45b67a3bcdffcb74e17ca5d91e04dd104091",
+      "status": "DONE"
+    },
+    "tie_materiality": {
+      "receipt": "generated/controls/tie_materiality.json",
+      "sha256": "d5ef122f8b41519715aedde2cfdd27d20633a689911e35bbb17fa368667f2677",
+      "status": "DONE"
+    },
+    "tiny_bruteforce": {
+      "receipt": "TINY_BRUTEFORCE.json",
+      "sha256": "8bbeb1d06edb27903f2c37c49c6a36fe157c2a991d01262b6b5551fe81b52193",
+      "status": "DONE"
+    },
+    "verdict_ENUMERATOR_LIMITED": {
+      "receipt": "generated/controls/verdict_ENUMERATOR_LIMITED.json",
+      "sha256": "bb64dd14cb4fd74470b048f503628cafe59dbeb26321649fff2b7305fc7e9378",
+      "status": "DONE"
+    },
+    "verdict_FAILED_CONTROL": {
+      "receipt": "generated/controls/verdict_FAILED_CONTROL.json",
+      "sha256": "b677fa447b996327418edf5140efc2b4849b4e97c25fde7a7be0a2422fa5d57c",
+      "status": "DONE"
+    },
+    "verdict_GATE_SAFE_AT_LENGTH": {
+      "receipt": "generated/controls/verdict_GATE_SAFE_AT_LENGTH.json",
+      "sha256": "99c89bcaea23ad72ad1c7d204709d45b790dcf0ff7635f64d952f92a183f37c7",
+      "status": "DONE"
+    },
+    "verdict_GATE_SAFE_ONE_ARM": {
+      "receipt": "generated/controls/verdict_GATE_SAFE_ONE_ARM.json",
+      "sha256": "6efc42c3d7b271ae23a5e525ffb33903ea67ef069ffce0e44d9f528736077520",
+      "status": "DONE"
+    },
+    "verdict_NONE": {
+      "receipt": "generated/controls/verdict_NONE.json",
+      "sha256": "eb326dbd46b951626b4c6cf5ac2be2450f25a3ffc25ecf0b154c5b337bf4a695",
+      "status": "DONE"
+    },
+    "verdict_SOLVER_COST": {
+      "receipt": "generated/controls/verdict_SOLVER_COST.json",
+      "sha256": "0aeb5737096d24500efaac76e4465184dceef6fb884918dbe3a12ad82b44f56d",
+      "status": "DONE"
+    },
+    "verdict_TIES_WIDEN": {
+      "receipt": "generated/controls/verdict_TIES_WIDEN.json",
+      "sha256": "92bbc3325fada587f3d31f9bcf561930b2040b1f7362e2f6952a6943f67a134d",
+      "status": "DONE"
+    },
+    "wrong_global_naming": {
+      "receipt": "generated/controls/wrong_global_naming.json",
+      "sha256": "39bb857639c1359f953728cabb065db1163223dc3aecae0ca9a1f7a02ec319b3",
+      "status": "DONE"
+    }
+  },
+  "required": [
+    "wrong_global_naming",
+    "per_message_naming",
+    "A_top",
+    "tie_materiality",
+    "clock_assignment",
+    "attempted_denominator",
+    "physical_reencryption",
+    "rational_boundary",
+    "binomial_threshold",
+    "verdict_FAILED_CONTROL",
+    "verdict_ENUMERATOR_LIMITED",
+    "verdict_GATE_SAFE_AT_LENGTH",
+    "verdict_GATE_SAFE_ONE_ARM",
+    "verdict_TIES_WIDEN",
+    "verdict_SOLVER_COST",
+    "verdict_NONE",
+    "tiny_bruteforce",
+    "eight_saved_adapters",
+    "serialized_finalizer_renderer"
+  ],
+  "required_validation": "16 independent G packets,8 canonical seed regenerations,8 saved native catalogue regressions,all tables rebuilt in empty directory",
+  "status": "PASS"
+}

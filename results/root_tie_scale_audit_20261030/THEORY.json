@@ -1,0 +1,39 @@
+{
+  "N83": [
+    {
+      "A": 27,
+      "F": 27,
+      "N": 83,
+      "exact": "7579458941139954876451731678127414909331835709/16328808285728860091217567025000000000000000000",
+      "expected_outside_preimage_pairs": 0.1724498301509072,
+      "expected_root_rivals": 0.46417710395707756,
+      "finite_cap_qualification": "unbounded action rejection idealization; failure per letter at most (1-c/A)^100000; across A30 keys abort probability<6.1e-22, perturbing the displayed expected count by<2e-20; no claim about Eye key law",
+      "law": "613 K0 extension: F=ordered reader bank, one transposition per letter, crossing c=.015673386, independent action rejection until no-double; root uniform by letter symmetry",
+      "m": 1,
+      "zero_shuffle_crossing_reference": 0.4642857142857143
+    },
+    {
+      "A": 30,
+      "F": 30,
+      "N": 83,
+      "exact": "23690494893658130222362507184882660323704119771/43306551876552254120565536477000000000000000000",
+      "expected_outside_preimage_pairs": 0.21371987497334652,
+      "expected_root_rivals": 0.5470418185495167,
+      "finite_cap_qualification": "unbounded action rejection idealization; failure per letter at most (1-c/A)^100000; across A30 keys abort probability<6.1e-22, perturbing the displayed expected count by<2e-20; no claim about Eye key law",
+      "law": "613 K0 extension: F=ordered reader bank, one transposition per letter, crossing c=.015673386, independent action rejection until no-double; root uniform by letter symmetry",
+      "m": 1,
+      "zero_shuffle_crossing_reference": 0.5471698113207547
+    }
+  ],
+  "all_predicate_and_physical": true,
+  "checkpoint": {
+    "awake_seconds": 700.3725822499255,
+    "remaining_seconds": 11899.627417750075,
+    "stage": "stage1_complete",
+    "utc": "2026-10-30T14:08:41.374111+00:00"
+  },
+  "clock1": "After a common unchanged first root a, changing only clock1 from x to y and coalescing at clock2 forces Dprime=D Ua Ux inverse(Uy) inverse(Ua). Both emission equations Dprime(ra)=D(ra), and Dprime(Ua(ry))=D(Ua(rx)) must hold. Second is vx=vy; first additionally requires Ux inverse(Uy) to fix inverse(Ua)(ra). Therefore clock0 lemma alone does not extend. Cost is nine changed characters for one shared clock, eighteen if both change. At1027 these cost0.87634% and1.75268%; at500 cost1.8% and3.6%.",
+  "condition": "For fixed legal readers/actions, Dprime=D composed Ua composed inverse(Ub). Root-only replacement a->b with identical state after update exists iff inverse(Ua)(ra)=inverse(Ub)(rb). This is necessary/sufficient for state coalescence, not for every finite-ciphertext equivalence obtainable with other key changes.",
+  "saved_rivals": 108,
+  "status": "PASS"
+}

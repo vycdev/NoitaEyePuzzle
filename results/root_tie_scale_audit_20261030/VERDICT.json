@@ -1,0 +1,85 @@
+{
+  "checkpoint": {
+    "awake_seconds": 4347.060131665901,
+    "remaining_seconds": 8252.939868334099,
+    "stage": "report_written",
+    "utc": "2026-10-30T15:09:28.073046+00:00"
+  },
+  "decision_input": {
+    "arms": {
+      "SHARED": {
+        "attempted": 32,
+        "beyond_root_packets": 0,
+        "complete": 32,
+        "incomplete": 0,
+        "interval95": {
+          "lower": 0.8911188393206437,
+          "lower_bracket": [
+            "250827654544205/281474976710656",
+            "125413827272103/140737488355328"
+          ],
+          "method": "Clopper-Pearson two-sided 95%, exact rational binomial inversion, outward 2^-48 brackets",
+          "upper": 1.0,
+          "upper_bracket": [
+            "1",
+            "1"
+          ]
+        },
+        "rate": 1.0,
+        "rival_diff_counts": {
+          "9": 16
+        },
+        "rivals": 16,
+        "runtime": 334.27506795851514,
+        "safe": 32,
+        "threshold": 29,
+        "threshold_met": true,
+        "truth_top": 32,
+        "widths": {
+          "1": 17,
+          "2": 14,
+          "3": 1
+        }
+      },
+      "TAIL": {
+        "attempted": 32,
+        "beyond_root_packets": 0,
+        "complete": 32,
+        "incomplete": 0,
+        "interval95": {
+          "lower": 0.8911188393206437,
+          "lower_bracket": [
+            "250827654544205/281474976710656",
+            "125413827272103/140737488355328"
+          ],
+          "method": "Clopper-Pearson two-sided 95%, exact rational binomial inversion, outward 2^-48 brackets",
+          "upper": 1.0,
+          "upper_bracket": [
+            "1",
+            "1"
+          ]
+        },
+        "rate": 1.0,
+        "rival_diff_counts": {
+          "9": 11
+        },
+        "rivals": 11,
+        "runtime": 319.37028154346626,
+        "safe": 32,
+        "threshold": 29,
+        "threshold_met": true,
+        "truth_top": 32,
+        "widths": {
+          "1": 21,
+          "2": 11
+        }
+      }
+    },
+    "control": true
+  },
+  "gate_authorization": false,
+  "readable_ciphertext": false,
+  "report_sha256": "b637a848dd1a3b7c7730a50d6a4e1b76cdb847f2a3c21efef8ba503b92a5256e",
+  "verdict": "GATE_SAFE_AT_LENGTH",
+  "weights": "none"
+}

@@ -1,0 +1,190 @@
+{
+  "checkpoint": {
+    "awake_seconds": 1266.950405707932,
+    "remaining_seconds": 11333.049594292068,
+    "stage": "finite_condition_supplement",
+    "utc": "2026-10-30T14:18:07.954452+00:00"
+  },
+  "comparison": "All108 saved rivals satisfy the stronger universal absorption predicate using their planted actions/readers, as already checked in STAGE1. The broader finite condition adds no saved unmatched case.",
+  "exact_condition": "For fixed readers/actions and proposed finite text, form every queried site s_t=(U_p0 composed ... composed U_p(t-1))(r_pt). A free deck exists iff s_i=s_j exactly when c_i=c_j over all cells. The consistent injective partial site->cipher-label map then completes to a permutation. This is necessary and sufficient; no-double and TC legality are independent deck properties.",
+  "finite_counterexample": {
+    "ciphertext": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "key": {
+      "F": [
+        0,
+        1,
+        2
+      ],
+      "S": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "a": 3,
+      "actions": [
+        [
+          3,
+          1,
+          2,
+          0,
+          4
+        ],
+        [
+          0,
+          4,
+          2,
+          3,
+          1
+        ],
+        [
+          0,
+          1,
+          3,
+          2,
+          4
+        ]
+      ],
+      "deck": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "m": 1,
+      "n": 5,
+      "pairs": [
+        [
+          [
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            3
+          ]
+        ]
+      ],
+      "read": [
+        0,
+        1,
+        2
+      ]
+    },
+    "physical": true,
+    "planted": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "predicate": false,
+    "rival": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "rival_key": {
+      "F": [
+        0,
+        1,
+        2
+      ],
+      "S": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "a": 3,
+      "actions": [
+        [
+          3,
+          1,
+          2,
+          0,
+          4
+        ],
+        [
+          0,
+          4,
+          2,
+          3,
+          1
+        ],
+        [
+          0,
+          1,
+          3,
+          2,
+          4
+        ]
+      ],
+      "deck": [
+        3,
+        0,
+        2,
+        4,
+        1
+      ],
+      "m": 1,
+      "n": 5,
+      "pairs": [
+        [
+          [
+            0,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            3
+          ]
+        ]
+      ],
+      "read": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "status": "PROVED",
+  "universal_absorption": "inverse(Ua)(ra)=inverse(Ub)(rb) is necessary and sufficient for changing only the first token and the initial deck while coalescing the entire deck after its update. It is sufficient but not necessary for finite-ciphertext rivals; it does not characterize arbitrary changes to other key components."
+}

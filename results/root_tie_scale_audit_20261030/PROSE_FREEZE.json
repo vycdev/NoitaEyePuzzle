@@ -1,0 +1,120 @@
+{
+  "alpha": "1/2",
+  "checkpoint": {
+    "awake_seconds": 3898.664730749908,
+    "remaining_seconds": 8701.335269250092,
+    "stage": "prose_windows_frozen",
+    "utc": "2026-10-30T15:01:59.676365+00:00"
+  },
+  "code_sha256": "b0c3e08e0a4f18e4b1987e24fc085e48b97cf23095990f049a270f533ab1a53f",
+  "counts": [
+    {
+      "book": 1400,
+      "eligible20": 30,
+      "eligible24": 9,
+      "eligible5": 10,
+      "eligible9": 14,
+      "eligible_root2": 0,
+      "eligible_root_plans": 0,
+      "language": "en",
+      "windows": 0
+    },
+    {
+      "book": 1342,
+      "eligible20": 12,
+      "eligible24": 2,
+      "eligible5": 0,
+      "eligible9": 0,
+      "eligible_root2": 0,
+      "eligible_root_plans": 0,
+      "language": "en",
+      "windows": 0
+    },
+    {
+      "book": 5186,
+      "eligible20": 140,
+      "eligible24": 74,
+      "eligible5": 18,
+      "eligible9": 38,
+      "eligible_root2": 2,
+      "eligible_root_plans": 18,
+      "language": "en",
+      "windows": 256
+    },
+    {
+      "book": 11940,
+      "eligible20": 5,
+      "eligible24": 2,
+      "eligible5": 1,
+      "eligible9": 2,
+      "eligible_root2": 0,
+      "eligible_root_plans": 0,
+      "language": "fi",
+      "windows": 0
+    },
+    {
+      "book": 13691,
+      "eligible20": 3,
+      "eligible24": 0,
+      "eligible5": 0,
+      "eligible9": 0,
+      "eligible_root2": 0,
+      "eligible_root_plans": 0,
+      "language": "fi",
+      "windows": 0
+    },
+    {
+      "book": 13920,
+      "eligible20": 9,
+      "eligible24": 2,
+      "eligible5": 2,
+      "eligible9": 2,
+      "eligible_root2": 0,
+      "eligible_root_plans": 0,
+      "language": "fi",
+      "windows": 0
+    },
+    {
+      "book": 36190,
+      "eligible20": 11,
+      "eligible24": 5,
+      "eligible5": 0,
+      "eligible9": 2,
+      "eligible_root2": 0,
+      "eligible_root_plans": 0,
+      "language": "fi",
+      "windows": 0
+    },
+    {
+      "book": 7000,
+      "eligible20": 74,
+      "eligible24": 49,
+      "eligible5": 5,
+      "eligible9": 9,
+      "eligible_root2": 3,
+      "eligible_root_plans": 6,
+      "language": "fi",
+      "windows": 256
+    },
+    {
+      "book": 45046,
+      "eligible20": 10,
+      "eligible24": 4,
+      "eligible5": 2,
+      "eligible9": 3,
+      "eligible_root2": 0,
+      "eligible_root_plans": 0,
+      "language": "fi",
+      "windows": 0
+    }
+  ],
+  "law": "256 plans/book sampled uniformly root2 prefix, then compatible24/5 plans, then20/9 descendants, then distinct next letters and occurrence positions; repeats allowed. Exact published tree on nine natural contiguous26-token windows. Last20%heldout only; all training excludes book. This is a conditional window prior, not independent samples of roots or a machine posterior.",
+  "order": [
+    1,
+    2,
+    3
+  ],
+  "score": "Each unique latent prefix-trie token counted once under ordinary order-k Markov model (k-1 previous tokens). One unknown root clock: normalize over allA values. Two unknown shared clocks: normalize overA\u00b2 pairs; report joint MAP and first-token marginal MAP separately.",
+  "status": "FROZEN_BEFORE_SCORING",
+  "windows_sha256": "875fdeb9315197a2d2ccb95e6bd0a2300c2eb9a3cd928dfcba452a4275ec0472"
+}

@@ -1,0 +1,25 @@
+{
+  "formatting": [
+    {
+      "dataset_sha256": "e01da262c078042eba75786f2ab5bab7e3fa3dc2a9cf928c7facb8607f768350",
+      "issue": "Report spacing, explicit unknown anatomy for incomplete cells, and clearer 500-character summary wording",
+      "pass_number": 1,
+      "report_before_sha256": "a241c9402fe369c414d2443ce825812b7b57076222cc2ac643329641c307ebaf",
+      "scientific_values": "unchanged"
+    }
+  ],
+  "logic": [
+    {
+      "fix": "minimum per-letter acceptance c/A, so bound is (1-c/A)^100000; rerun entire theory receipt",
+      "issue": "incorrect conservative finite retry bound in theory prose; displayed expected counts unchanged",
+      "phase": "before_new_packets"
+    }
+  ],
+  "no_value": [
+    {
+      "fix": "use observed two-space marker",
+      "issue": "generalization helper marker indentation caused substring error; no binary or scientific row produced",
+      "phase": "before_new_packets"
+    }
+  ]
+}
