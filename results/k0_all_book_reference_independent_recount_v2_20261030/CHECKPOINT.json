@@ -1,0 +1,13 @@
+{
+  "utc": "2026-10-30T06:44:14.000105+00:00",
+  "status": "STOPPED_POST_FREEZE_COMPARATOR_CONTROL_FAILURE",
+  "physical_groups": 384,
+  "characters": 394368,
+  "main_sealed_before_comparison": true,
+  "rebuild": "not run: post-freeze control failure; explicit stop rule",
+  "discrepancies": 646,
+  "first_witness": "trial 515100006 graph max_offsets=4, extras=58. Frozen adapter applies max_offsets>=13 and extras>=4; pinned producer graph orders extras>=13 and max_offsets>=4, so it reports max_offsets false where producer reports true.",
+  "comparison_scope": "all 646 reported differences occur in shared floor hits, joint counts, or derived floor summaries; no non-floor discrepancy was emitted by frozen comparator.",
+  "bootstrap": "both use 4000 whole paired-16 blocks with replacement; producer uses Python random seed 515009000, own numpy PCG64 seed 540009000; producer reports 3 quantiles and does not expose undefined draw counts; no endpoint equality claim.",
+  "scope_limit": "full comparison and rebuild stopped; no independent floor discovery or full audit claim"
+}

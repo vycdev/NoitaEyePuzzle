@@ -1,0 +1,24 @@
+{
+  "start_utc": "2026-10-30T06:37:27Z",
+  "freeze_utc": "2026-10-30T06:42:37.890651+00:00",
+  "limit_seconds": 10800,
+  "reserve_seconds": 1200,
+  "producer_pins": {
+    "FREEZE.json": "d9cc51cde72af9b93d9ebd56a94dbfc6d78c9743da2b2246a3ad2b6f5425ea4b",
+    "JOBS.json": "98c95129523f70d05fde9688565841a63bd02a6957ec19eeef104802699ec8ba",
+    "BOOKS.json": "16b7bc650a40ebf55a5535a6081093e455d53884117f69904e9c6c82dc873c27",
+    "MAIN_CHECKPOINT.json": "ce6e031b776ae862b55723b4fd265cba230c04be011e050a2781486e5c0d840f",
+    "generated/main/raw.jsonl": "98da68d09bce05e98777d2be3065fdb3cea47e58018a9e711c7f95a10d320dc5"
+  },
+  "consumers": {
+    "recount.py": "6586bc826f0de68b7297bf268b288f504174f1aade3ce6d665f12659712a00af",
+    "historical.py": "f5d733590304ef40d510cc1ee89af54e4f030c6339712e0f34e1ed3a3b5b0908",
+    "replay.py": "855c53dd72964209323bc7db1385a0777b85aafb51771c76dc6c7234cc13f9b1",
+    "preflight.py": "8b6f080249ce0aa1229ba072a90dc1e0232ea4074eda5063039f6d218e37da45",
+    "floor_fixture.py": "4d5ffa988b3dc19a967c9f54496fa310803b1e75585d8a862988014a15bca960",
+    "PREFLIGHT.json": "541eaed400c5494ff6d2963d36b386ea6e1812997e20399ce834249e32b9742d",
+    "FLOOR_FIXTURE.json": "1e9031be853eb366ccd0341920ef318bb24e4289cccb8ddfc0c8115876f06109"
+  },
+  "schema_exposure": "Key/type-only projection of SUMMARY.json, SUPPLEMENT.json, and first scores.jsonl record, with primitive values suppressed; no producer scoring/report code opened. Required named notes contain previously published aggregate values.",
+  "method": "First 16 main groups included pilot; exact original job order; 48 groups of 8 and 24 direct groups of 16, 4 EN and 4 FI per eight; fixed unequal book quotas; S2 hits 1..32, E8 hits 1..8 divided by S2, undefined at zero; complete medians, nearest-rank ceil(n*p); inclusive fixed windows and exact Clopper-Pearson intervals; 4000 paired-16-block bootstrap draws PCG64 seed 540009000; graph floors are shared; independent raw physical and dual lag replay; exact deterministic output comparison; tolerance 1e-10 intervals. Producer bootstrap seed differs, so endpoints are Monte Carlo differences."
+}
