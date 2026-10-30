@@ -1,0 +1,139 @@
+{
+  "actual_group_consumer_mutants_rejected": {
+    "character_weighted": true,
+    "endpoint_inclusive": true,
+    "exclusive_28": true,
+    "fixed_bin_as_max": true
+  },
+  "distinct_bug": "Initial controls checked mutant expressions rather than routing all mutants through consumer. Added this harness once and reran all controls and pilot.",
+  "empty_corner": {
+    "B": {
+      "above": 0,
+      "below": 0,
+      "central95": null,
+      "equal": 0,
+      "in_band": null,
+      "mid_cdf": null,
+      "missing": 0,
+      "n": 0,
+      "resolution": null
+    },
+    "B_share": {
+      "above": 0,
+      "below": 0,
+      "central95": null,
+      "equal": 0,
+      "in_band": null,
+      "mid_cdf": null,
+      "missing": 0,
+      "n": 0,
+      "resolution": null
+    },
+    "Q_share": {
+      "above": 0,
+      "below": 0,
+      "central95": null,
+      "equal": 0,
+      "in_band": null,
+      "mid_cdf": null,
+      "missing": 0,
+      "n": 0,
+      "resolution": null
+    },
+    "at28": {
+      "above": 0,
+      "below": 0,
+      "central95": null,
+      "equal": 0,
+      "in_band": null,
+      "mid_cdf": null,
+      "missing": 0,
+      "n": 0,
+      "resolution": null
+    },
+    "at28_share": {
+      "above": 0,
+      "below": 0,
+      "central95": null,
+      "equal": 0,
+      "in_band": null,
+      "mid_cdf": null,
+      "missing": 0,
+      "n": 0,
+      "resolution": null
+    }
+  },
+  "status": "PASS",
+  "truth": {
+    "B": {
+      "above": 0,
+      "below": 2,
+      "central95": [
+        0.0,
+        8.0
+      ],
+      "equal": 1,
+      "in_band": true,
+      "mid_cdf": 0.8333333333333334,
+      "missing": 0,
+      "n": 3,
+      "resolution": 0.3333333333333333
+    },
+    "B_share": {
+      "above": 1,
+      "below": 0,
+      "central95": [
+        0.4444444444444444,
+        0.75
+      ],
+      "equal": 1,
+      "in_band": true,
+      "mid_cdf": 0.25,
+      "missing": 1,
+      "n": 2,
+      "resolution": 0.5
+    },
+    "Q_share": {
+      "above": 1,
+      "below": 0,
+      "central95": [
+        0.7222222222222222,
+        1.0
+      ],
+      "equal": 1,
+      "in_band": true,
+      "mid_cdf": 0.25,
+      "missing": 1,
+      "n": 2,
+      "resolution": 0.5
+    },
+    "at28": {
+      "above": 0,
+      "below": 2,
+      "central95": [
+        0.0,
+        8.0
+      ],
+      "equal": 1,
+      "in_band": true,
+      "mid_cdf": 0.8333333333333334,
+      "missing": 0,
+      "n": 3,
+      "resolution": 0.3333333333333333
+    },
+    "at28_share": {
+      "above": 0,
+      "below": 1,
+      "central95": [
+        0.25,
+        0.4444444444444444
+      ],
+      "equal": 1,
+      "in_band": true,
+      "mid_cdf": 0.75,
+      "missing": 1,
+      "n": 2,
+      "resolution": 0.5
+    }
+  }
+}

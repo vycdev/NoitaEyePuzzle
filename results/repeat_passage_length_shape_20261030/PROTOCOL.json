@@ -1,0 +1,26 @@
+{
+  "freeze_utc": "2026-10-30T11:34:44.099800+00:00",
+  "unit": "One cross-body canonical passage record, with half-open endpoints; no length deduplication, openings or self-windows.",
+  "target": {
+    "Q_share": "13/18",
+    "B_share": "8/18",
+    "B": 8,
+    "at28": 8,
+    "at28_share": "8/18"
+  },
+  "primary": [
+    "Q_share",
+    "B_share"
+  ],
+  "secondary": [
+    "B",
+    "at28",
+    "at28_share"
+  ],
+  "statistics": "P=count passages; Q=count lengths <=28; B=maximum count across any length. Undefined shares for P=0; B=0. Group-level distributions, not passage-level weighting.",
+  "rank": "mid-CDF=(below+equal/2)/defined n; nearest-rank quantiles ceil(n*p), inclusive central 2.5% to 97.5%; resolution 1/n. Empty distributions have null ranks and bands.",
+  "order": "all, en, fi; K0, R_6_3, R_8_0, R_6_2, R_4_3; metric order Q_share, B_share, B, at28, at28_share.",
+  "resampling": "2000 seed 6841030, whole source blocks within language/book and available-arm allocation strata, recompute archived corner subset, all arms paired, report undefined resamples. Percentile nearest-rank intervals for mid-CDF. Fixed books only.",
+  "condition": "Archived group_corner; independently recalculate on validation sample only; descriptive and exposed, no p-values or likelihoods.",
+  "time": "Start 2026-10-30T11:33:18Z, 3h UTC elapsed conservatively treated as awake; runtime gate 90 minutes including 20 minute delivery reserve."
+}
