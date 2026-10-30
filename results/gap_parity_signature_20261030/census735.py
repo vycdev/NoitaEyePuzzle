@@ -49,7 +49,7 @@ def run():
   for d in load(P/'INPUTS.json'):
    if d['status']=='SKIPPED':audit.append(d);continue
    s=time.monotonic();count=collections.Counter();scored=0;sourcepins=[pin(d['packets'])]+([pin(d['rows'])] if d['rows'] else [])
-   rf=iter(stream(d['rows'])) if d['rows'] else None
+   rf=iter(load(d['rows'])) if d['rows'] and d['rows'].endswith('.json') else iter(stream(d['rows'])) if d['rows'] else None
    for p in stream(d['packets']):
     r=next(rf) if rf else None
     role=p.get('id',p.get('arm'));trial=p.get('trial',p.get('seed'))
@@ -59,6 +59,10 @@ def run():
      count[role+'_UNREADABLE']+=1
      if d['required']:raise ValueError('required unreadable '+role)
      continue
+    if r is None and d['cohort']=='650_lane3':
+     import sys
+     sys.path.insert(0,str(ROOT/'results/r63_held_out_card_20261030'));import study644
+     r=study644.score(p)
     row=packetrow(p,r,d['cohort'],d['extended']);count[role]+=1;allrows.append(row);out.write(json.dumps(row,separators=(',',':'))+'\n');scored+=1
    if rf is not None:assert next(rf,None) is None
    save('CENSUS_CHECKPOINT.json',{'last_cohort':d['cohort'],'completed':audit,'current_counts':dict(count),'elapsed_seconds':time.monotonic()-t})
