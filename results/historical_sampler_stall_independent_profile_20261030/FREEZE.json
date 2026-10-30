@@ -1,0 +1,105 @@
+{
+  "binary_sha256": "9b68673e22050069f2694c71d9a5a84c058cc686dd5a96cc1d4f94a742724634",
+  "cap": "PARTIAL/UNKNOWN on 600-second whole case cap, never counted as a completed null",
+  "code": {
+    "CONTROLS.json": "c922b2c16325b6e489d15388d909281758f1d0dbe196e98cfe49125162a05ca8",
+    "PRECHECK.json": "dccd675236374ea3caa881b843823313656a1a90b378d29973b50d986cbd6d9d",
+    "START.json": "f7e4720f6edd20879a1d429d926a03178bca64cc1de5a501bfbf86a09e7cac4e",
+    "build417.py": "8c995c4da505933f897edd2ebc264142e379b48b90a99ba71ec81c5186bb7ad7",
+    "campaign417.py": "9848eec2b722cf5836fbe7a534d0c6fdac87ef4fecd02d0aa4e1ac6f139f5372",
+    "controls417.py": "ab54c003461990ae30a8ff9e8971ffb8b4597ca5aaf0eebe9aae12534bfff5bb",
+    "kernel417.cpp": "e7663a1617d66a4653f5bd03f722dcc1267ef91d8de542195bda882ca657e3be",
+    "profile417.py": "3ae322225d4826579d0c52dca1143d14cfc0675018f712ef7709f2a56540397e",
+    "report417.py": "16d1bbc2c3076c636c241d09de70bbfb2322523145445cc9efc85b4536f2a3f5",
+    "source_helpers417.py": "4263ab98f637f7d33f1c5e36088d22d57e76159d1ccf062f7ba671de868d08cd",
+    "source_probability417.py": "1918cc2ae95074031d4e52e816fb39b34862ba4dfdc36d79b82bc58db48b3564"
+  },
+  "depth": "zero-based global first failed body-major cell; complete=L; body and tick zero-based",
+  "forecast": "2 * (four N7 + four N9 pilot-scaled complete times plus audit, four N11 at 600s plus 266s audit allowance) + 1200 seconds; must fit remaining",
+  "inputs": [
+    {
+      "a": 3,
+      "bytes": 6390,
+      "length": 468,
+      "n": 7,
+      "sha256": "728b4882a021ef491f3543da6a85512652686345ce55587750354eb857864407",
+      "tag": 197450000
+    },
+    {
+      "a": 3,
+      "bytes": 6390,
+      "length": 468,
+      "n": 7,
+      "sha256": "d5c059d41f97e969afdd1df8107610be17062c3e93177f97ed01074b6ca6304e",
+      "tag": 197450001
+    },
+    {
+      "a": 3,
+      "bytes": 6462,
+      "length": 476,
+      "n": 9,
+      "sha256": "1c96385ea30b11791bebaaf7041609fdfd5a0a5146234629c49ed9fe93981512",
+      "tag": 270400000
+    },
+    {
+      "a": 3,
+      "bytes": 6462,
+      "length": 476,
+      "n": 9,
+      "sha256": "19bf31be8760da547743e65cc64efbec0a8b7bbdff6667511c366bdaa648abcf",
+      "tag": 270400001
+    },
+    {
+      "a": 4,
+      "bytes": 7111,
+      "length": 548,
+      "n": 11,
+      "sha256": "d7c260c59fc42042ce5b7ded18babf6d43251bd7998d820e7811a4281fdcd061",
+      "tag": 270500000
+    },
+    {
+      "a": 4,
+      "bytes": 7159,
+      "length": 548,
+      "n": 11,
+      "sha256": "cad7596fd5192800a0856b5899ab31f921dc78420c43fe299db323354b9bdd0a",
+      "tag": 270500001
+    }
+  ],
+  "interval": "pointwise 95% Clopper-Pearson conditional; multiply by A/N for unconditional",
+  "limits": "no plaintext selection, accuracy, posterior, family comparison, or Eye input",
+  "main": {
+    "i": "0..5 in tag order",
+    "j": "0,1",
+    "proposals": 1048576,
+    "repeat": "each completed stream from empty directory",
+    "seed_formula": "417100000+2*i+j",
+    "tags": [
+      197450000,
+      197450001,
+      270400000,
+      270400001,
+      270500000,
+      270500001
+    ],
+    "whole_case_seconds": 600
+  },
+  "pilot": {
+    "proposals": 65536,
+    "repeat": true,
+    "seeds": [
+      417010000,
+      417010001
+    ],
+    "tags": [
+      197450000,
+      270400000
+    ]
+  },
+  "proposal": "one successful factor proposal conditional on first label in sorted reader bank; action rejection samples within each action; generation cap aborts, no resampled hits",
+  "reconstruction": "lossless uint16 depth trace, hit rows, independent decoder/reducer and physical replay, exact source digest; empty repeat and exact deterministic report",
+  "score": "shared exact source probability once per global anonymous class; no selection",
+  "status": "FROZEN",
+  "timing": "monotonic elapsed phases; controller CPU and native child CPU separately; residuals include scheduling/idle; timing excluded from science equality",
+  "verification": "every unique annotated factor witness individually physically replayed before class inclusion"
+}
