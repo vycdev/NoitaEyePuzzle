@@ -17477,3 +17477,37 @@ The corrected 1–32-lag S2 dose curve completed all 512 paired blocks and 128 m
 |732-WIDE-PROSE|1|Generalize enumeration to A4/5 and score one shared natural root at full alphabet|UNCLEAR (report only): legal N7/A4 rival changes 21 characters beyond the root; no weight or key bits|results/root_tie_scale_audit_20261030/STAGE5_WIDE.json; STAGE5_PROSE.json|
 
 The saved tie changes nine characters and fails the 98% target at 125 characters, while both 500-character tests met that target in every case. No readable cipher text appeared, and the wider-alphabet ambiguities need study before this result can be extended to the full problem.
+
+# Step738 handoff — lane3
+
+A symmetry in the cipher explains how one planted message can have a different legal reading, and shows how the number of changed characters grows with message length. An alternative changing 57 characters appeared only under the comparison key law; no unknown readable text appeared, and no Eye run was authorized.
+
+|Tier|Hypothesis|Test and numerical result|Status|
+|---|---|---|---|
+|1|The N7 rival is a scalable period-two symmetry|107862 involution checks,57591 word replays;8/8 constructed N83 twists found|PROVED mechanism;zero scoreboard weight|
+|1|Measure beyond-root rivals versus length|192 N7/A4 attempts; exact legal/A-top/positive-source splits and UNKNOWN-preserving intervals in report|Report-only;zero weight|
+|1|Check the symmetry on supplied-key N83|30 primary+30 extension packets;CONTROL_LAW_ONLY;root controls82/82|Solver audit;zero weight|
+|1|Separate useful-class discovery from exhaustion|NOT_RUN;stage4 rows and layer times retained|Report-only;no recovery claim|
+
+Report: notes/RIVAL_SCALE_DISCOVERY_20261030.md. Receipts: results/rival_scale_discovery_20261030/. No shared ledger/map/AGENTS edit; suppression-counter work remains retired.
+
+Changing the transport to32 removed the sampled odd-gap deficit from all five laws, but none met the required return-count band in the fresh source rerun after one control-coverage repair. No unknown readable text appeared, and the rare bad-key question for the descent law remains unresolved.
+
+|ID|Tier|Hypothesis / test|Result|Numerical receipt|
+|---|---|---|---|---|
+|739-FRAME_SUM_c41|1|New frozen key-mass rule;64iid keys then64paired fresh TB3/A+BE3 blocks; compare41/32|NOTHING: no eligible screen arm; no family exclusion|mass 64/64; S2 449.5; J 73.0; Omega 0.0; corners/E 0/0|
+|739-FRAME_PRODUCT_c41|1|New frozen key-mass rule;64iid keys then64paired fresh TB3/A+BE3 blocks; compare41/32|NOTHING: no eligible screen arm; no family exclusion|mass 64/64; S2 354.5; J 65.0; Omega 0.004988306712444644; corners/E 0/0|
+|739-SUFFIX_SHUTTER_c41|1|New frozen key-mass rule;64iid keys then64paired fresh TB3/A+BE3 blocks; compare41/32|NOTHING: no eligible screen arm; no family exclusion|mass 64/64; S2 496.5; J 76.0; Omega 0.0; corners/E 0/0|
+|739-DESCENT_SHUTTER_c41|1|New frozen key-mass rule;64iid keys then64paired fresh TB3/A+BE3 blocks; compare41/32|NOTHING: no eligible screen arm; no family exclusion|mass 30/64; S2 17.0; J 45.0; Omega 0.19030851777330648; corners/E 0/0|
+|739-CAGE_COMMUTATOR_c41|1|New frozen key-mass rule;64iid keys then64paired fresh TB3/A+BE3 blocks; compare41/32|NOTHING: no eligible screen arm; no family exclusion|mass 0/64; S2 15.0; J 37.5; Omega 0.3863588446131141; corners/E 0/0|
+|739-FRAME_SUM_c32|1|New frozen key-mass rule;64iid keys then64paired fresh TB3/A+BE3 blocks; compare41/32|NOTHING: no eligible screen arm; no family exclusion|mass 0/64; S2 449.0; J 71.0; Omega 0.5040092372826993; corners/E 0/0|
+|739-FRAME_PRODUCT_c32|1|New frozen key-mass rule;64iid keys then64paired fresh TB3/A+BE3 blocks; compare41/32|NOTHING: no eligible screen arm; no family exclusion|mass 0/64; S2 351.0; J 64.5; Omega 0.5163992869875222; corners/E 0/0|
+|739-SUFFIX_SHUTTER_c32|1|New frozen key-mass rule;64iid keys then64paired fresh TB3/A+BE3 blocks; compare41/32|NOTHING: no eligible screen arm; no family exclusion|mass 0/64; S2 495.5; J 84.0; Omega 0.4846539304729095; corners/E 0/0|
+|739-DESCENT_SHUTTER_c32|1|New frozen key-mass rule;64iid keys then64paired fresh TB3/A+BE3 blocks; compare41/32|NOTHING: no eligible screen arm; no family exclusion|mass 0/64; S2 17.0; J 45.0; Omega 0.49452142295597484; corners/E 0/0|
+|739-CAGE_COMMUTATOR_c32|1|New frozen key-mass rule;64iid keys then64paired fresh TB3/A+BE3 blocks; compare41/32|NOTHING: no eligible screen arm; no family exclusion|mass 0/64; S2 13.5; J 40.0; Omega 0.4150063694267516; corners/E 0/0|
+
+c*=32; hand31 overlap held. SUM/PRODUCT/SUFFIX all-key expected-Omega floors at32 exceed.34; COMMUTATOR supported witnesses below.10. The old full-support quantifier would kill K0 and R_6_3 too. Initial source attempt remains FAILED_CONTROL/uncredited; one allowed logic repair completed full raw-score/whole-validator controls before entirely fresh source IDs. No model, numerical consumer or threshold changed.
+
+Report: [CAGE_TYPICAL_KEY_20261030.md](../CAGE_TYPICAL_KEY_20261030.md); compact receipts: results/cage_typical_key_20261030/. No scoreboard adjustment, cipher SIGNAL, key-bit gain or recovery credit.
+
+NEXT: Test uniformly keyed three-letter delimiters in FRAME_PRODUCT at c32 on fresh synthetic paired blocks with the same map/return controls.
