@@ -183,7 +183,9 @@ Compare exact arm statuses, input hashes, and counts. Runtime/capped search can
 vary by machine or solver version. The general-positive timeout must not become
 UNSAT. Do not invoke the closeout helper during reproduction: it updates ledgers.
 The exact commands originally run were stage0,stage1,stage2generate,stage2 via
-scripts/w1_e2_coset_global_completion_20261030.py, then the closeout helper.
+scripts/w1_e2_coset_global_completion_20261030.py, then
+scripts/w1_e2_coset_global_audit_20261030.py and the closeout helper.
+The delivery helper folds permitted incoming handoffs after a rebase.
 Stage0 is a historically consumed one-use read, not a reproduction instruction.
 ''')
     files=[p for p in GEN.iterdir() if p.is_file() and p.name!='ARROWS_SEALED.json']

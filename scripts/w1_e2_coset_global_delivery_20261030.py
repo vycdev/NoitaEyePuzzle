@@ -21,6 +21,10 @@ def main():
     receipt['reason']='Explicit prohibited running-step paths override general pending-fold housekeeping; no contents/hashes of skipped files read.'
     receipt['upstream']=subprocess.check_output(['git','rev-parse','origin/main'],cwd=ROOT,text=True).strip()
     s.save('DELIVERY_REBASE.json',receipt)
+    checks_path=s.OUT/'DELIVERY_CHECKS.json'
+    checks=json.loads(checks_path.read_text())
+    checks['delivery_handoffs_folded']=len(receipt['folded']);checks['pending_prohibited']=skip
+    s.save('DELIVERY_CHECKS.json',checks)
     data_path=ROOT/'data/research-map.json';data=json.loads(data_path.read_text())
     root=next(n for n in data['nodes'] if n['parent'] is None)
     evidence={'path':'results/w1_e2_coset_global_completion_20261030/DELIVERY_REBASE.json','label':'Step483 lane1 delivery handoffs; source hashes and prohibited-path skips'}
