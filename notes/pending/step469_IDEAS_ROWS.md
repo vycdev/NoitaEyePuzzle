@@ -1,0 +1,7 @@
+Step 469 proved that auxiliary map and trajectory exclusivity constraints can be replaced by forward reachability with fully fixed observation rows, preserving every complete physical key. Exhaustive 600-key/256-packet checks and all sixteen fresh N20 arms pass; the smaller variant is slower overall, with no readable text, Eye input or recovery-gate credit.
+
+| Tier | Idea / exact scope | Status | Evidence / limits |
+| --- | --- | --- | --- |
+| Tier 1 | Cycle3 auxiliary exactly-one elimination; supplied synthetic N20/A6; unchanged274 source and full universal legality | PROVED_REPRESENTATION; ACTIVE_SIZE_REDUCTION; NO_SPEED_BENEFIT | Complete projected fibres match all 600 N4/A2 keys and all 256 packets, including 148 empty; 600 supplied-key checks per arm; N5/N6 orientation and 150-key unused-component fibres pass. Pilot controls and both free N20 pairs solve per arm, size gate passes. Main baseline/variant 8/8 SAT and exact planted keys; variables -34.8–36.2%, clauses -9.2–9.5%; total E2E49.195864/72.786704s, all-case capped B/V .675891, solved-pair geometric B/V .649379 over8/8. Empty reconstruction and semantic corruption controls pass; no recovery/uniqueness/exclusion/Eye-bit credit. [Report](../CYCLE3_AUXILIARY_ELIMINATION_20261030.md); compact receipts results/cycle3_auxiliary_elimination_20261030/. |
+
+NEXT: Prove and benchmark sparse factorization of the N² forward trajectory clauses using oriented-three-cycle support, preserving complete-key projection on fresh N20 supplied-text plants.

@@ -1,0 +1,84 @@
+{
+  "barrier": {
+    "bytes": 298,
+    "sha256": "92781badf8a5377cbc43266465ba4a718a80d9be831446acf394a48e99a3592b"
+  },
+  "baseline_byte_identical": true,
+  "cap_s": 300,
+  "code": {
+    "DESIGN.md": {
+      "bytes": 3656,
+      "sha256": "8313d7c6f93b158a53ad54b4b9c66d8dd963b6ca7a501ece6e3724454347683f"
+    },
+    "baseline_274.py": {
+      "bytes": 19879,
+      "sha256": "8ee8944ec4d97b2810adc6c0ff583595b5ec52edaf11a71ee86599c58e4d6d8e"
+    },
+    "experiment.py": {
+      "bytes": 31955,
+      "sha256": "afed57ca95f6aee7887dfad89bd41f7e17f082cfeac734db938bfaf76fdaaa5f"
+    },
+    "physical_audit.py": {
+      "bytes": 3141,
+      "sha256": "319a0622e949aad48d0131ad8876a91e374cd58f8242575b09aa3cca32159d2e"
+    }
+  },
+  "forecast": "16 capped arms + twice measured full-route forecast + reconstruction +1200 reserve",
+  "frozen_utc": "2026-10-30T04:15:30.720428+00:00",
+  "grading": "all outputs sealed before independent audits and evaluator answer reads; free workers packet only",
+  "main_seeds": [
+    469100000,
+    469100001,
+    469100002,
+    469100003,
+    469100004,
+    469100005,
+    469100006,
+    469100007
+  ],
+  "model": "unchanged274 generator; N20/A6; readers2a; shuffle+1; oriented3cycles or identity; universal legality; bodies40/48/56; supplied words",
+  "numerical_pools": 1,
+  "order": "alternate baseline-first even,variant-first odd",
+  "pilot_pass": "all controls valid; >=1 freeN20 solve PER ARM; changed CNFs; >=5% vars OR clauses reduction per pair OR >=10% lower total pilot paired E2E; forecast fits",
+  "pilot_specs": [
+    [
+      469010000,
+      8,
+      3,
+      "free"
+    ],
+    [
+      469010001,
+      20,
+      6,
+      "supplied"
+    ],
+    [
+      469010002,
+      20,
+      6,
+      "free"
+    ],
+    [
+      469010003,
+      20,
+      6,
+      "free"
+    ]
+  ],
+  "preparation": {
+    "bytes": 1079,
+    "sha256": "826a121909419a252ec918ed10e4a244fc002343ca57f5a23b0a9ac19ce3a351"
+  },
+  "pysat": "1.9.dev17",
+  "scope": "synthetic only; no Eye/recovery gate/exclusion credit",
+  "selection": "first witness, no tuning or retries",
+  "solver": "CaDiCaL195",
+  "solver_seed": 469,
+  "source_hashes": {
+    "baseline": "3520d30d8db063f54bb65995fa9ce02e42d296e9d599270835c4ac59418d4884",
+    "variant": "e3be216ef4ef9a7c8ef9514f76ac933e9fcdc5bcc8d972f42d5be06e3592ce77"
+  },
+  "variant": "reachability auxiliary rows with full observation units",
+  "workers": 1
+}
