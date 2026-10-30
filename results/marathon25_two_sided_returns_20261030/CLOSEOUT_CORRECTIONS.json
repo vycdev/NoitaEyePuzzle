@@ -1,0 +1,15 @@
+{
+  "scientific_settings_changed": false,
+  "corrections": [
+    {
+      "issue": "Stage0 reused REHEARSAL.json for rehearsal metadata after the aggregate was exercised in memory and through all serialized fixtures.",
+      "resolution": "REHEARSAL_FINALIZED.json now retains the aggregate reconstructed from the unchanged sealed rehearsal score stream.",
+      "scientific_effect": "None; packet/score bytes, all rehearsed branches, thresholds, draws and verdict are unchanged."
+    },
+    {
+      "issue": "The enhanced administrative report initially treated clock() return seconds as a clock object.",
+      "resolution": "The renderer now formats the recorded numeric seconds and passes deterministic repeated rendering.",
+      "scientific_effect": "None; no inputs, metrics, gates, selection or verdict changed."
+    }
+  ]
+}

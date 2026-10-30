@@ -7,7 +7,9 @@ def deliver():
         if p.exists():b[name]=read(p.name)
     if (OUT/'DESIGN.json').exists():b['catalog']=read('DESIGN.json')['catalog_with_selection']
     compact={k:v for k,v in b.items() if k not in ['dial_table','power','selection','placement']}
-    doc=render426(compact);doc=doc.rsplit('\nNEXT:',1)[0];extra=[]
+    doc=render426(compact);doc=doc.rsplit('\nNEXT:',1)[0]
+    doc=doc.replace('All task writes are local; other lanes’ artifacts and shared ledgers are preserved.','All retained task artifacts and bulk files are local; other lanes’ artifacts and shared ledgers are preserved.')
+    extra=[]
     if 'dial_table' in b:
         extra+=['','## Pilot dial factorial','','Cells below are median E8 / median S2, in the order A low/high × B low/high. All use the same eight source groups.','','|Family|A0B0|A0B1|A1B0|A1B1|','|---|---|---|---|---|']
         for f,cc in b['dial_table']['cells'].items():
@@ -39,7 +41,9 @@ def deliver():
             extra.append(f"|{a}|{'/'.join(fmt(x) for x in c['lag_profile_medians'])}|{fmt(c['b']['median'])} / {fmt(c['bc']['median'])}|{' / '.join(fmt(c[k]['median']) for k in MARGINALS)}|{ds}|")
         extra+=['','Every per-group floor value is in '+name.upper()+'_CASES.csv; aggregate floor hits/conflicts and empirical central95 ranges are in '+name.upper()+'.json. All six floor medians and2,000-resample intervals are in '+name.upper()+'_BOOTSTRAP.json. Bin medians need not add to median S2. Supplied-token equal/unequal return partitions are in '+name.upper()+'_EQUAL_TOKEN.json.']
     if (OUT/'STAGE3_NOT_RUN.json').exists():extra+=['','## Stage3 disposition','',read('STAGE3_NOT_RUN.json')['reason']]
-    if (OUT/'CLOSEOUT.json').exists():extra+=['','## Delivery validation','',json.dumps(read('CLOSEOUT.json'),sort_keys=True)]
+    if (OUT/'CLOSEOUT.json').exists():
+        c=read('CLOSEOUT.json');r=read('CLOSEOUT_REPLAY.json')
+        extra+=['','## Delivery validation','',f"All {r['pilot_records']} pilot packet records and score records replay byte for byte; {r['physical_characters']:,} original characters independently re-encrypt and decode. The detector, return recount and triangle audit pass every original/null; {r['bootstrap_numeric_cells']} bootstrap cells and all seeded resampling indices replay exactly. A task-local compiler rebuild reproduces the complete 12-million-group toy JSON byte for byte. These are 176 original arm-group packets and 176 own nulls on only eight matched source groups, rather than 176 independent source draws.",'','The original Stage0 rehearsal aggregate was exercised before its filename was reused for metadata. REHEARSAL_FINALIZED.json restores it from unchanged sealed scores; CLOSEOUT_CORRECTIONS.json records this receipt-only fix. No setting, output, selection or verdict changed.','',f"Charged elapsed at final audit: {c['clock']:.3f}s; the hard cap is 14,400s. All own child computations completed. The process inherited nice 10; a further +10 request was denied by the sandbox. The initial compiler invocation did not explicitly redirect inherited TMPDIR; the final rebuild uses task-local temp/cache paths. No outside retained temporary files or other processes were inspected.",'','The unchanged legacy scorer retains extra historical scalar/flag columns for compatibility. Those columns never enter a prediction, dial effect, selection, threshold or verdict in this task; only the authorized fingerprint scalars are used as comparison targets.']
     doc+='\n'+'\n'.join(extra)+'\n\nNEXT: '+b['verdict']['next']+'\n';REPORT.write_text(doc)
     save('REPORT_VALIDATION.json',dict(status='PASS',report=pin(REPORT),base_renderer=pin(OUT/'study426.py'),delivery_renderer=pin(OUT/'delivery426.py')))
     if 'pilot' not in b:

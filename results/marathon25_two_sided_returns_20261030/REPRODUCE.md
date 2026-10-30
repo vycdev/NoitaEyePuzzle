@@ -1,0 +1,23 @@
+# Step426 reproduction and input closure
+
+The authoritative result is `VERDICT.json`: **PILOT_STOP**, all calibrated controls passed, no candidate cell advanced. Do not generate a main cohort from this pilot. No Eye arrays or unknown-key fit are authorized by these results.
+
+All scripts use `/Users/vycdev/eyeloop/venv/bin/python` (the shell's `python` alias was absent), one numerical thread and one serial computational child. The process inherits nice10. Corpora are the nine exact public books in `INPUT_CLOSURE.json`, read only from `/Users/vycdev/code/NoitaEyePuzzle`; all code is from this lane. No package was installed.
+
+The ordered original run was:
+
+1. `control426.py`: historical closure pin check; K0/OR0 saved419 row and own-null byte replay; two artificial groups; all final-branch fixtures and corruption checks. Stage0 checkpoint.
+2. Compile `toy426.cpp` using clang++ `-O2 -std=c++17`; `fixture` exports geometry. Compare every generator/scaffold with `keys426.cjs` and construct80 fullsize key controls. `design426.py prepare` seals ten laws/personas/overlap before toy draws. Execute `toy426 100000` for all40 factor cells and N7/N8/N9. `design426.py freeze` seals five families, all2x2 cells and predictions. Stage1 checkpoint.
+3. `experiment426.py pilot`: additional automatic-decision fault injection;352 serialized original/null packets on8 matched4EN/4FI source groups; independent physical, return, triangle and detector checks;2,000 stratified whole-group bootstraps; supplied397 instrument witnesses; frozen selection. Stage2 checkpoint.
+4. Record `STAGE3_NOT_RUN.json`, asserting empty selection and the binding advancement stop. Stage3 checkpoint;0 fresh main groups and0 main bootstrap resamples.
+5. `placement426.py`: exact physical parameter key counts and descriptive failed-dial placement. `closeout426.py`: task-local compiler rebuild and entire toy byte replay, all original/null pilot byte replay, independent action-choice legality/count check, all bootstrap cells replayed, source archive copies, manifests. `delivery426.py` renders the final note and only this task's pending rows. Stage4 checkpoint.
+
+The generated streams are ignored and inventoried by `GENERATED_MANIFEST.json`. Later replay must run in a new owned output directory with a fresh administrative clock, preserving historical streams/receipts; it may regenerate only these same frozen seeds, not grade a new cohort or rerun stopped main. The original scripts deliberately reject existing exporter destinations and enforce the original four-hour clock. `closeout426.py` expects the original serialized jobs and geometry fixture streams; if missing, regenerate those from the pinned laws and trial lists in a fresh replay directory.
+
+All new experimental namespaces are426000000+. Trials are listed in DESIGN/PILOT_PROTOCOL; bootstrap seed426300000, injection seeds426400000+; the toy counter seed is426010000. Historical source, reference sampler and null salts remain byte unchanged. K0 uses the historical rejection-sampled TC8 generator, not a certified uniform key distribution.
+
+`common419.py`, `study419.py`, `worker419.cjs`, `canonical419.cjs`, `physical419.py`, `triangle419.py`, `block_null419.cjs`, `detector419.cjs`, `keys419.cjs`, and `keys406.cjs` are exact copies. The new exporter changes only the key-sampler import and removes one redundant guessed-alphabet sampler call; the source factory, lengths/prefix tests, canonical codec, null and detector are unchanged. Executed source/counter/detector dependencies retain their original pinned module paths for relative imports; DEPENDENCY_COPIES.json authenticates additional exact local archives. No shared script, shared ledger, map or other step's results were edited.
+
+The compiled toy has independent C++ geometry versus JavaScript fixture checks and pull-deck versus inverse-location physical machines. Tiny alphabet3 makes a three-way fork legal. Each trial creates branches0/1/2, then an eight-token iid common suffix; all three unordered pairs are counted. The toy priors use anchored actions at alphabet3, so the randomness is common words, not random fullsize action banks. Scaling is explicit in TOY_PROTOCOL and has no transfer theorem to83 sites.
+
+Stage0 used the same filename for its in-memory-verified rehearsal aggregate and later metadata. CLOSEOUT_CORRECTIONS.json documents restoration to REHEARSAL_FINALIZED.json from unchanged sealed scores; no scientific effect. The initial compiler did not explicitly override inherited TMPDIR; final rebuilding explicitly sets task-local temporary/cache directories. The final manifest is refreshed after redirected logs close, and its hash is updated in CLOSEOUT.json before final rendering.

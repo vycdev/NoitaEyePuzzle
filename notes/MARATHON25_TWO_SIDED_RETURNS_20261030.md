@@ -134,7 +134,7 @@ Floors in order:18 passages,13 extras,4 offsets,69 closure certificate,119 nonco
 
 Advance every frozen cell with E8≤.30, S2≤150 and triangle hits≥3/8 from a separable family; at most one cell/family, closest normalized corner distance then id. Main corner: median E8≤.227 with.227 inside empirical nearest-rank central95, median S2∈[55,80], median triangle≥25 and zero conflicts, joint six-floor rate≥K0 rate−.15. PARTIAL means exactly one of these four corner conditions fails. b,bc,four155 marginals and five lag windows are descriptive; no additional unstated gate. Main uncertainty uses2,000 whole-group language-stratified bootstrap resamples, shared indices across arms and nulls.
 
-Public prose is supplied planted input, not recovered unknown text. No cipher SIGNAL, exclusion, recovery-gate credit or actual-input authorization follows. All task writes are local; other lanes’ artifacts and shared ledgers are preserved.
+Public prose is supplied planted input, not recovered unknown text. No cipher SIGNAL, exclusion, recovery-gate credit or actual-input authorization follows. All retained task artifacts and bulk files are local; other lanes’ artifacts and shared ledgers are preserved.
 
 
 ## Pilot dial factorial
@@ -162,6 +162,12 @@ All five A effects exclude zero and pass the frozen normalized less-than-half cr
 ## Calibrated controls and advancement
 
 Injected397 E8=0.0; K0 E8=0.494803968; OR0−K0 S2=442.5. All three calibrated controls pass; no eight-group floor gate was applied. Family-level A separation passes5/5. No cell meets E8≤.30 and S2≤150 together, so there are no advancing arms. Main was not generated; no main estimate or32-group floor count is imputed.
+
+## Placement
+
+No cell advanced and no main corner arm exists. The smallest pilot S2 is109 (DS11), with E8=.395238; the lowest candidate E8 is.218540 (GS01), with S2=373. IC10 retains E8=.293407 but S2=167.5 exceeds the150 advancement limit. Dial A reduces S2 by80.6875–130.875 in paired factorial means; it usually raises E8. None of the five B→E8 paired95 intervals excludes zero. Thus agreement-set disturbance has a measurable amplitude response, while common-cycle shear has not supplied the independent lateness lever. The closest frozen normalized corner-distance cell is DS10, at E8=0.346544715,S2=113.5; that is descriptive pilot placement, not a PARTIAL main grade.
+
+Every fixed new-family cell has exactly 114185732096 English keys and 913485856768 Finnish keys (36.7325914/39.7325914 bits), both below2^40. The key count includes all6806 affine face decks and independent binary choices for every non-anchor letter. No corner arm exists and no exhaustive search or cheap-check decoder was built.
 
 ## Frozen pre-fullsize predictions
 
@@ -315,5 +321,15 @@ Every per-group floor value is in PILOT_CASES.csv; aggregate floor hits/conflict
 ## Stage3 disposition
 
 No frozen2x2 cell satisfies E8≤.30 and S2≤150 together. All calibrated controls and five A-separability checks passed; every cell also has≥3/8 triangle hits. The advancement rule forbids generating a main cohort. This is a completed pilot stop, not a data, implementation or time blocker.
+
+## Delivery validation
+
+All 352 pilot packet records and score records replay byte for byte; 180,752 original characters independently re-encrypt and decode. The detector, return recount and triangle audit pass every original/null; 1392 bootstrap cells and all seeded resampling indices replay exactly. A task-local compiler rebuild reproduces the complete 12-million-group toy JSON byte for byte. These are 176 original arm-group packets and 176 own nulls on only eight matched source groups, rather than 176 independent source draws.
+
+The original Stage0 rehearsal aggregate was exercised before its filename was reused for metadata. REHEARSAL_FINALIZED.json restores it from unchanged sealed scores; CLOSEOUT_CORRECTIONS.json records this receipt-only fix. No setting, output, selection or verdict changed.
+
+Charged elapsed at final audit: 1696.655s; the hard cap is 14,400s. All own child computations completed. The process inherited nice 10; a further +10 request was denied by the sandbox. The initial compiler invocation did not explicitly redirect inherited TMPDIR; the final rebuild uses task-local temp/cache paths. No outside retained temporary files or other processes were inspected.
+
+The unchanged legacy scorer retains extra historical scalar/flag columns for compatibility. Those columns never enter a prediction, dial effect, selection, threshold or verdict in this task; only the authorized fingerprint scalars are used as comparison targets.
 
 NEXT: Test a read-bank-aware transport prior that controls agreement-set exposure, with fresh synthetic groups and the same paired nulls.
