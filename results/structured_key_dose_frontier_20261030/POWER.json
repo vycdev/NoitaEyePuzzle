@@ -1,0 +1,69 @@
+{
+  "pass_": false,
+  "checks": {
+    "K0_E8": true,
+    "K0_joint": false,
+    "injected397": true,
+    "endpoint_separation": true
+  },
+  "K0_E8": 0.32392825896762906,
+  "K0_joint": 1,
+  "injected397": {
+    "n": 8,
+    "E8": 0.0,
+    "S2": 66.0,
+    "support": 32,
+    "physical": true,
+    "scope": "Correlated affine relabellings of the committed three-body witness; instrument response only, no natural-nine-body power credit.",
+    "pins": [
+      {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/structured_key_dose_frontier_20261030/generated/injected397_packets.jsonl",
+        "bytes": 77914,
+        "sha256": "a35c0eed5ae89a9c11bd9346e722001cf54dc6eddddddb36013e2682039ec549"
+      },
+      {
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/structured_key_dose_frontier_20261030/generated/injected397_scores.jsonl",
+        "bytes": 400,
+        "sha256": "a7eb4142a8282a63329808a455acb6bee9093eb6bda750a11bee02459bd53bdf"
+      }
+    ]
+  },
+  "endpoints": {
+    "OR": {
+      "E8": {
+        "estimate": -0.13199852150303776,
+        "bootstrap95": [
+          -0.23473692920207534,
+          -0.05392906219136037
+        ],
+        "separated": true
+      },
+      "S2": {
+        "estimate": 454.0,
+        "bootstrap95": [
+          414.5,
+          491.0
+        ],
+        "separated": true
+      }
+    },
+    "AP": {
+      "E8": {
+        "estimate": -0.13015758508975284,
+        "bootstrap95": [
+          -0.22275822370448148,
+          -0.08073613133854096
+        ],
+        "separated": true
+      },
+      "S2": {
+        "estimate": 426.5,
+        "bootstrap95": [
+          403.4375,
+          474.0
+        ],
+        "separated": true
+      }
+    }
+  }
+}
