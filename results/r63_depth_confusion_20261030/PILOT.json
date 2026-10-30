@@ -1,0 +1,31 @@
+{
+  "forecast_seconds": 191.75323257907363,
+  "format_repair": "First pilot detected different Markdown ordering after sorted JSON serialization. Renderer now uses frozen arm/stratum order; one fix-and-rerun for this distinct formatting bug, with fresh pilot rebuild directory.",
+  "full_reference_sizes": {
+    "K0": 128,
+    "LF4_TC6": 64,
+    "QT_TC6_3": 74,
+    "R_4_3": 179,
+    "R_6_3": 758,
+    "R_6_3_NULL": 36,
+    "R_8_0": 56
+  },
+  "full_shift_control": "PASS: exact p=0 and outside=16",
+  "main_targets": 1295,
+  "proceed": true,
+  "remaining_seconds": 10299.071841,
+  "reserve_seconds": 1200,
+  "sample_per_arm_language": 4,
+  "sample_targets": 56,
+  "seconds": {
+    "audit_16_blocks": 143.218,
+    "bootstrap_2000": 0.6164359579561278,
+    "empty_rebuild": 0.024172290926799178,
+    "score": 0.4002585409907624,
+    "seed_replay_bound": 25
+  },
+  "status": "PASS",
+  "timing_note": "First real 56-packet seed replay ran before pilot; packet file birth-to-last-write spans 13 whole UTC seconds. Pilot used a conservative 25-second allowance, rather than recording a high-resolution elapsed time. A second timed replay after census took 10.709 seconds. The pilot empty rebuild exercised the writer; the independent full rebuild followed the census.",
+  "twice_forecast_seconds": 383.50646515814725,
+  "utc": "2026-10-30T10:59:48.928159+00:00"
+}

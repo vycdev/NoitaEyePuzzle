@@ -1,0 +1,42 @@
+# Source-held-out depth confusion — step 667
+
+**Synthetic descriptive study; no readable unknown text appeared or was sought.** The frozen 644 statistic separates these saved R and K corners asymmetrically, with substantial overlap. The cohort was already exposed: this is neither a blind test nor a new Eye placement, family verdict, key fit, or recovery-gate credit.
+
+Start 2026-10-30 10:51:28 UTC; three-hour awake cap, 20-minute delivery reserve. One numerical worker/thread. [Frozen specification](../results/r63_depth_confusion_20261030/FREEZE.json), [clock and checkpoints](../results/r63_depth_confusion_20261030/CLOCK.json), [reproduction](../results/r63_depth_confusion_20261030/REPRODUCE.md).
+
+## Scope and results
+
+All 1,295 saved corners were scored against all seven reference arms, pooled and in their own language, after removing the target's **entire source trial** from each reference, including paired arms. Thus this is a source-held-out modification of 644's target-identity-only rule. The 16-feature order, inclusive nearest-rank central 95% bands, outside count, leave-one-reference-out calibration and upper mid-tail rank are unchanged. References with fewer than three remaining corners are undefined. No reference or threshold was selected after inspecting these outcomes.
+
+The table shows rejection counts at the fixed thresholds; same-arm cells diagnose size and cross-arm cells are directional sensitivity, not posterior classification accuracy. Bracketed values are 95% whole-source bootstrap intervals.
+
+| Scope | Target → reference | p < .05 | p < .01 |
+|---|---|---|---|
+| Pooled | R → R | 25/758 = 3.30% [2.10%, 4.62%] | 7/758 = 0.92% [0.28%, 1.69%] |
+| Pooled | K → K | 5/128 = 3.91% [0.81%, 7.46%] | 2/128 = 1.56% [0%, 4.03%] |
+| Pooled | K → R | 84/128 = 65.63% [57.25%, 73.39%] | 59/128 = 46.09% [37.68%, 55.08%] |
+| Pooled | R → K | 227/758 = 29.95% [26.79%, 33.24%] | 27/758 = 3.56% [2.32%, 5.05%] |
+| EN | K → R | 44/63 = 69.84% | 33/63 = 52.38% |
+| EN | R → K | 57/365 = 15.62% | 9/365 = 2.47% |
+| FI | K → R | 40/65 = 61.54% | 31/65 = 47.69% |
+| FI | R → K | 197/393 = 50.13% | 14/393 = 3.56% |
+
+Other pooled same-arm rejections at .05/.01 were R-null 1/36 and 0/36; LF4 3/64 and 0/64; QT 4/74 and 1/74; R4 7/179 and 2/179; R8 3/56 and 1/56. At .05 the R targets had 517 both accepted, 216 accepted by R/rejected by K, 14 rejected by R/accepted by K and 11 both rejected; K targets had 43, 1, 80 and 4 respectively. The two source-held-out references remain fitted to this exposed population. These numbers describe discrimination under its saved source and key prior; they do not say which law generated the Eyes.
+
+The [147-cell table](../results/r63_depth_confusion_20261030/TABLES.md) gives both thresholds and intervals for all arms and strata. The [full numerical receipt](../results/r63_depth_confusion_20261030/CONFUSION.json) also gives per-cell target n, reference-size distribution, missing/INF mass, p histogram, outside-count distribution, target-weighted leave-one-out count distribution, tied calibration counts and R/K cross-tabs with intervals. The target-weighted calibration histograms count a reference calibration once for each target; they are not independent sample counts. Reference sizes range from 15 to 758; no cell is undefined. The formal half-rank grid is 1/(2n), from 1/30 to 1/1516 across those sizes, but actual ties make attainable values coarser. A zero empirical p is a rank relative to the finite calibration, not zero population likelihood.
+
+The 1,295 corner rows have no missing H values and have 221 INF values in each of first-event hazard ratio and rise. In all 16,384 rows each of those fields has 902 null and 2,421 INF values; the other 14 fields have neither. Nulls are omitted from bands and INF retained. Missing targets count outside even if a band is absent; a defined target is not outside an absent band. There were 2,000 deterministic resamples of whole source-trial blocks within language and book, including blocks with no corner target, with all arm/reference decisions kept together. Intervals **condition on the fitted saved reference populations** and do not include their uncertainty.
+
+## Authentication, controls and validation
+
+The seven 644 files named in the task match commit `5e91fa8c`; all three complete main inputs match the committed SHA-256/size manifest. [Authentication](../results/r63_depth_confusion_20261030/AUTHENTICATION.json) verifies allocations 4096/4096/4096/1024/1024/1024/1024, packet/row uniqueness, paired source hashes, book/language provenance and all 16 field serializations. [Corner identity check](../results/r63_depth_confusion_20261030/CORNER_IDENTITIES.json) reproduces the saved corner predicates for all rows; the five structural floor values themselves were not independently recomputed in this study.
+
+Own accelerated and brute reducers agree on 2,592 enumerated small comparisons with ties, boundary and missing/INF cases, and on 196 balanced target/reference checks covering all 147 real cells. Controls exercise wrong tail, ties, quantile, target and paired-source leakage, arm swap and undefined-as-zero. The actual serialized writer was exercised at all actual allocations and corner counts: identical constant arms agree, and a finite-band shift has 16 outside features and analytically p=0. The initial pre-main rehearsal exercised empty input, missing fields, duplicate rows, failed-control and budget branches, but conflated empty input with a nonempty no-corner population and did not exercise a missing allocated row. That gap was found after the census; the two distinct branches were added and the full-shape harness reran successfully. This is a sequencing deviation from the requested pre-main rehearsal, so the main census is descriptive with that qualification. One faulty fixture expectation about a tied outlier and one independent Markdown ordering bug were also each fixed once and rerun; no repeated failure occurred. [Controls](../results/r63_depth_confusion_20261030/CONTROLS.json), [full-shape controls](../results/r63_depth_confusion_20261030/SERIALIZED_CONTROLS.json), [brute audit](../results/r63_depth_confusion_20261030/BRUTE_AUDIT.json).
+
+The exposed pilot used four EN and four FI targets per arm against full-size references, a 2,000-resample bootstrap, an empty writer rebuild, the 16-block H audit and a real seed replay. Its doubled forecast plus reserve was 1,584 seconds, under 90 minutes and the remaining cap. The first replay's file timestamps span 13 seconds; the pilot conservatively allowed 25 seconds rather than recording a high-resolution timer, and a second timed replay after the census took 10.709 seconds. The independent empty rebuild below occurred after the census. [Pilot receipt](../results/r63_depth_confusion_20261030/PILOT.json).
+
+Independent H arithmetic and a separate slow passage detector checked 64 packets across 16 distinct source trials covering all nine books, including eight complete seven-arm blocks. A separate inverse-location physical encoder/decoder checked the originals; the nulls were checked for histograms, protected relabeling, openings and no doubles. The receipt discloses every trial and arm and the conditioning fields checked. Eight balanced complete seven-arm trials were regenerated from seed into empty owned storage: all 56 entire packets matched, so the independent H audit applies to the regenerated packets. [H audit](../results/r63_depth_confusion_20261030/H_AUDIT.json), [replay](../results/r63_depth_confusion_20261030/REPLAY.json). The old 644 “16 blocks” were 16 packets from only three trials; this new audit qualifies this exposed study and does not retroactively change that earlier scope.
+
+A separate implementation rebuilt every confusion cell, bootstrap interval, cross-tab and Markdown table byte for byte from saved vectors in an empty directory. [Rebuild receipt](../results/r63_depth_confusion_20261030/REBUILD.json). Source data, cached bulk and generated outputs stay in ignored owned storage or the explicitly authorized read-only lane 1 input paths. No Eye arrays, placement files, private fixture, historical answers, game, login, external post, or shared ledger/map changes were used.
+
+NEXT: Independently replicate the source-held-out depth confusion on fresh public-book synthetic blocks with independently generated reference populations, including reference-population uncertainty.

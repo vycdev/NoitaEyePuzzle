@@ -1,0 +1,59 @@
+{
+  "actual_allocations": [
+    4096,
+    4096,
+    4096,
+    1024,
+    1024,
+    1024,
+    1024
+  ],
+  "branches": [
+    "empty",
+    "missing row",
+    "missing field",
+    "duplicate",
+    "nonempty no corners",
+    "FAILED_CONTROL",
+    "exhausted budget"
+  ],
+  "corner_counts": {
+    "K0": [
+      63,
+      65
+    ],
+    "LF4_TC6": [
+      34,
+      30
+    ],
+    "QT_TC6_3": [
+      38,
+      36
+    ],
+    "R_4_3": [
+      88,
+      91
+    ],
+    "R_6_3": [
+      365,
+      393
+    ],
+    "R_6_3_NULL": [
+      16,
+      20
+    ],
+    "R_8_0": [
+      30,
+      26
+    ]
+  },
+  "identical_records": 2590,
+  "note": "constant populations analytical calibration is all zero; finite-band shift has upper mid-tail exactly zero",
+  "repair": "Initial rehearsal conflated empty with no-corners and did not test a missing allocated row; added distinct cases and reran once.",
+  "same_writer": true,
+  "seconds": 10.862397207994945,
+  "shift_outside": 16,
+  "shift_p": 0,
+  "shift_records": 256,
+  "status": "PASS"
+}
