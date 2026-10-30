@@ -1,0 +1,3693 @@
+{
+  "status": "PASS",
+  "bounds": {
+    "N": [
+      5,
+      6,
+      7
+    ],
+    "A": [
+      2,
+      3
+    ],
+    "laws": 2,
+    "arms": [
+      "LF4",
+      "K0"
+    ],
+    "prefix_length": 2,
+    "common_word_lengths": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "initial_decks": "identity representatives; all other initial face namings are exactly conjugate by the proved complete-state label symmetry",
+    "all_keys": false
+  },
+  "cells": [
+    {
+      "N": 5,
+      "A": 2,
+      "law": 0,
+      "arm": "LF4",
+      "key": {
+        "id": "LF4",
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "read": [
+          0,
+          1
+        ],
+        "actions": [
+          [
+            1,
+            2,
+            3,
+            4,
+            0
+          ],
+          [
+            2,
+            3,
+            4,
+            0,
+            1
+          ]
+        ],
+        "H": 3,
+        "N": 5,
+        "A": 2,
+        "law": 0
+      },
+      "by_length": [
+        {
+          "length": 0,
+          "words": 1,
+          "ordered_prefix_pairs": 16,
+          "ordered_prefix_triples": 64,
+          "all_three_isomorphs": 64
+        },
+        {
+          "length": 1,
+          "words": 2,
+          "ordered_prefix_pairs": 32,
+          "ordered_prefix_triples": 128,
+          "all_three_isomorphs": 128
+        },
+        {
+          "length": 2,
+          "words": 4,
+          "ordered_prefix_pairs": 64,
+          "ordered_prefix_triples": 256,
+          "all_three_isomorphs": 256
+        },
+        {
+          "length": 3,
+          "words": 8,
+          "ordered_prefix_pairs": 128,
+          "ordered_prefix_triples": 512,
+          "all_three_isomorphs": 476
+        },
+        {
+          "length": 4,
+          "words": 16,
+          "ordered_prefix_pairs": 256,
+          "ordered_prefix_triples": 1024,
+          "all_three_isomorphs": 340
+        },
+        {
+          "length": 5,
+          "words": 32,
+          "ordered_prefix_pairs": 512,
+          "ordered_prefix_triples": 2048,
+          "all_three_isomorphs": 320
+        },
+        {
+          "length": 6,
+          "words": 64,
+          "ordered_prefix_pairs": 1024,
+          "ordered_prefix_triples": 4096,
+          "all_three_isomorphs": 352
+        }
+      ],
+      "physical_ticks": 3584,
+      "pair_kernel_checks": 2032,
+      "ordered_triples": 8128,
+      "composable_triples": 1936,
+      "composition_conflicts": 0,
+      "covariance_checks": 720,
+      "off_overlap_witness_search_max_words": 16,
+      "off_overlap_physical_witness": {
+        "prefixes": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "word": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "outputs": [
+          [
+            2,
+            3,
+            4,
+            0,
+            1,
+            2
+          ],
+          [
+            4,
+            0,
+            1,
+            3,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            4,
+            0,
+            1,
+            2
+          ]
+        ],
+        "singleton_intervals": [
+          [
+            5,
+            6
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "offsets": [
+          0,
+          0,
+          0
+        ],
+        "arrows": {
+          "AB": [
+            2,
+            3
+          ],
+          "BC": [
+            3,
+            0
+          ],
+          "AC": [
+            2,
+            2
+          ]
+        },
+        "composition": [
+          2,
+          0
+        ],
+        "direct": [
+          2,
+          2
+        ],
+        "common_overlap": []
+      }
+    },
+    {
+      "N": 5,
+      "A": 2,
+      "law": 0,
+      "arm": "K0",
+      "key": {
+        "id": "K0",
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "read": [
+          0,
+          1
+        ],
+        "actions": [
+          [
+            1,
+            2,
+            3,
+            4,
+            0
+          ],
+          [
+            2,
+            3,
+            4,
+            0,
+            1
+          ]
+        ],
+        "H": 0,
+        "N": 5,
+        "A": 2,
+        "law": 0
+      },
+      "by_length": [
+        {
+          "length": 0,
+          "words": 1,
+          "ordered_prefix_pairs": 16,
+          "ordered_prefix_triples": 64,
+          "all_three_isomorphs": 64
+        },
+        {
+          "length": 1,
+          "words": 2,
+          "ordered_prefix_pairs": 32,
+          "ordered_prefix_triples": 128,
+          "all_three_isomorphs": 128
+        },
+        {
+          "length": 2,
+          "words": 4,
+          "ordered_prefix_pairs": 64,
+          "ordered_prefix_triples": 256,
+          "all_three_isomorphs": 256
+        },
+        {
+          "length": 3,
+          "words": 8,
+          "ordered_prefix_pairs": 128,
+          "ordered_prefix_triples": 512,
+          "all_three_isomorphs": 512
+        },
+        {
+          "length": 4,
+          "words": 16,
+          "ordered_prefix_pairs": 256,
+          "ordered_prefix_triples": 1024,
+          "all_three_isomorphs": 1024
+        },
+        {
+          "length": 5,
+          "words": 32,
+          "ordered_prefix_pairs": 512,
+          "ordered_prefix_triples": 2048,
+          "all_three_isomorphs": 2048
+        },
+        {
+          "length": 6,
+          "words": 64,
+          "ordered_prefix_pairs": 1024,
+          "ordered_prefix_triples": 4096,
+          "all_three_isomorphs": 4096
+        }
+      ],
+      "physical_ticks": 3584,
+      "pair_kernel_checks": 2032,
+      "ordered_triples": 8128,
+      "composable_triples": 8128,
+      "composition_conflicts": 0,
+      "covariance_checks": 720,
+      "off_overlap_witness_search_max_words": 16,
+      "off_overlap_physical_witness": null
+    },
+    {
+      "N": 5,
+      "A": 2,
+      "law": 1,
+      "arm": "LF4",
+      "key": {
+        "id": "LF4",
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "read": [
+          0,
+          1
+        ],
+        "actions": [
+          [
+            2,
+            1,
+            3,
+            4,
+            0
+          ],
+          [
+            3,
+            0,
+            4,
+            1,
+            2
+          ]
+        ],
+        "H": 3,
+        "N": 5,
+        "A": 2,
+        "law": 1
+      },
+      "by_length": [
+        {
+          "length": 0,
+          "words": 1,
+          "ordered_prefix_pairs": 16,
+          "ordered_prefix_triples": 64,
+          "all_three_isomorphs": 64
+        },
+        {
+          "length": 1,
+          "words": 2,
+          "ordered_prefix_pairs": 32,
+          "ordered_prefix_triples": 128,
+          "all_three_isomorphs": 128
+        },
+        {
+          "length": 2,
+          "words": 4,
+          "ordered_prefix_pairs": 64,
+          "ordered_prefix_triples": 256,
+          "all_three_isomorphs": 256
+        },
+        {
+          "length": 3,
+          "words": 8,
+          "ordered_prefix_pairs": 128,
+          "ordered_prefix_triples": 512,
+          "all_three_isomorphs": 308
+        },
+        {
+          "length": 4,
+          "words": 16,
+          "ordered_prefix_pairs": 256,
+          "ordered_prefix_triples": 1024,
+          "all_three_isomorphs": 214
+        },
+        {
+          "length": 5,
+          "words": 32,
+          "ordered_prefix_pairs": 512,
+          "ordered_prefix_triples": 2048,
+          "all_three_isomorphs": 236
+        },
+        {
+          "length": 6,
+          "words": 64,
+          "ordered_prefix_pairs": 1024,
+          "ordered_prefix_triples": 4096,
+          "all_three_isomorphs": 310
+        }
+      ],
+      "physical_ticks": 3584,
+      "pair_kernel_checks": 2032,
+      "ordered_triples": 8128,
+      "composable_triples": 1516,
+      "composition_conflicts": 0,
+      "covariance_checks": 720,
+      "off_overlap_witness_search_max_words": 16,
+      "off_overlap_physical_witness": {
+        "prefixes": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "word": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "outputs": [
+          [
+            3,
+            4,
+            0,
+            2,
+            3,
+            4
+          ],
+          [
+            2,
+            1,
+            2,
+            3,
+            4,
+            0
+          ],
+          [
+            3,
+            4,
+            0,
+            2,
+            3,
+            4
+          ]
+        ],
+        "singleton_intervals": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "offsets": [
+          0,
+          0,
+          0
+        ],
+        "arrows": {
+          "AB": [
+            3,
+            2
+          ],
+          "BC": [
+            2,
+            0
+          ],
+          "AC": [
+            3,
+            3
+          ]
+        },
+        "composition": [
+          3,
+          0
+        ],
+        "direct": [
+          3,
+          3
+        ],
+        "common_overlap": []
+      }
+    },
+    {
+      "N": 5,
+      "A": 2,
+      "law": 1,
+      "arm": "K0",
+      "key": {
+        "id": "K0",
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "read": [
+          0,
+          1
+        ],
+        "actions": [
+          [
+            2,
+            1,
+            3,
+            4,
+            0
+          ],
+          [
+            3,
+            0,
+            4,
+            1,
+            2
+          ]
+        ],
+        "H": 0,
+        "N": 5,
+        "A": 2,
+        "law": 1
+      },
+      "by_length": [
+        {
+          "length": 0,
+          "words": 1,
+          "ordered_prefix_pairs": 16,
+          "ordered_prefix_triples": 64,
+          "all_three_isomorphs": 64
+        },
+        {
+          "length": 1,
+          "words": 2,
+          "ordered_prefix_pairs": 32,
+          "ordered_prefix_triples": 128,
+          "all_three_isomorphs": 128
+        },
+        {
+          "length": 2,
+          "words": 4,
+          "ordered_prefix_pairs": 64,
+          "ordered_prefix_triples": 256,
+          "all_three_isomorphs": 256
+        },
+        {
+          "length": 3,
+          "words": 8,
+          "ordered_prefix_pairs": 128,
+          "ordered_prefix_triples": 512,
+          "all_three_isomorphs": 512
+        },
+        {
+          "length": 4,
+          "words": 16,
+          "ordered_prefix_pairs": 256,
+          "ordered_prefix_triples": 1024,
+          "all_three_isomorphs": 1024
+        },
+        {
+          "length": 5,
+          "words": 32,
+          "ordered_prefix_pairs": 512,
+          "ordered_prefix_triples": 2048,
+          "all_three_isomorphs": 2048
+        },
+        {
+          "length": 6,
+          "words": 64,
+          "ordered_prefix_pairs": 1024,
+          "ordered_prefix_triples": 4096,
+          "all_three_isomorphs": 4096
+        }
+      ],
+      "physical_ticks": 3584,
+      "pair_kernel_checks": 2032,
+      "ordered_triples": 8128,
+      "composable_triples": 8128,
+      "composition_conflicts": 0,
+      "covariance_checks": 720,
+      "off_overlap_witness_search_max_words": 16,
+      "off_overlap_physical_witness": null
+    },
+    {
+      "N": 5,
+      "A": 3,
+      "law": 0,
+      "arm": "LF4",
+      "key": {
+        "id": "LF4",
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "read": [
+          0,
+          1,
+          2
+        ],
+        "actions": [
+          [
+            1,
+            2,
+            3,
+            4,
+            0
+          ],
+          [
+            2,
+            3,
+            4,
+            0,
+            1
+          ],
+          [
+            3,
+            4,
+            0,
+            1,
+            2
+          ]
+        ],
+        "H": 3,
+        "N": 5,
+        "A": 3,
+        "law": 0
+      },
+      "by_length": [
+        {
+          "length": 0,
+          "words": 1,
+          "ordered_prefix_pairs": 81,
+          "ordered_prefix_triples": 729,
+          "all_three_isomorphs": 729
+        },
+        {
+          "length": 1,
+          "words": 3,
+          "ordered_prefix_pairs": 243,
+          "ordered_prefix_triples": 2187,
+          "all_three_isomorphs": 2187
+        },
+        {
+          "length": 2,
+          "words": 9,
+          "ordered_prefix_pairs": 729,
+          "ordered_prefix_triples": 6561,
+          "all_three_isomorphs": 6561
+        },
+        {
+          "length": 3,
+          "words": 27,
+          "ordered_prefix_pairs": 2187,
+          "ordered_prefix_triples": 19683,
+          "all_three_isomorphs": 9585
+        },
+        {
+          "length": 4,
+          "words": 81,
+          "ordered_prefix_pairs": 6561,
+          "ordered_prefix_triples": 59049,
+          "all_three_isomorphs": 7479
+        },
+        {
+          "length": 5,
+          "words": 243,
+          "ordered_prefix_pairs": 19683,
+          "ordered_prefix_triples": 177147,
+          "all_three_isomorphs": 6603
+        },
+        {
+          "length": 6,
+          "words": 729,
+          "ordered_prefix_pairs": 59049,
+          "ordered_prefix_triples": 531441,
+          "all_three_isomorphs": 11349
+        }
+      ],
+      "physical_ticks": 73809,
+      "pair_kernel_checks": 88533,
+      "ordered_triples": 796797,
+      "composable_triples": 44493,
+      "composition_conflicts": 0,
+      "covariance_checks": 1080,
+      "off_overlap_witness_search_max_words": 16,
+      "off_overlap_physical_witness": {
+        "prefixes": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "word": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "outputs": [
+          [
+            2,
+            3,
+            4,
+            0,
+            1,
+            2
+          ],
+          [
+            4,
+            0,
+            1,
+            4,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            4,
+            0,
+            1,
+            2
+          ]
+        ],
+        "singleton_intervals": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "offsets": [
+          0,
+          0,
+          0
+        ],
+        "arrows": {
+          "AB": [
+            2,
+            4
+          ],
+          "BC": [
+            4,
+            0
+          ],
+          "AC": [
+            2,
+            2
+          ]
+        },
+        "composition": [
+          2,
+          0
+        ],
+        "direct": [
+          2,
+          2
+        ],
+        "common_overlap": []
+      }
+    },
+    {
+      "N": 5,
+      "A": 3,
+      "law": 0,
+      "arm": "K0",
+      "key": {
+        "id": "K0",
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "read": [
+          0,
+          1,
+          2
+        ],
+        "actions": [
+          [
+            1,
+            2,
+            3,
+            4,
+            0
+          ],
+          [
+            2,
+            3,
+            4,
+            0,
+            1
+          ],
+          [
+            3,
+            4,
+            0,
+            1,
+            2
+          ]
+        ],
+        "H": 0,
+        "N": 5,
+        "A": 3,
+        "law": 0
+      },
+      "by_length": [
+        {
+          "length": 0,
+          "words": 1,
+          "ordered_prefix_pairs": 81,
+          "ordered_prefix_triples": 729,
+          "all_three_isomorphs": 729
+        },
+        {
+          "length": 1,
+          "words": 3,
+          "ordered_prefix_pairs": 243,
+          "ordered_prefix_triples": 2187,
+          "all_three_isomorphs": 2187
+        },
+        {
+          "length": 2,
+          "words": 9,
+          "ordered_prefix_pairs": 729,
+          "ordered_prefix_triples": 6561,
+          "all_three_isomorphs": 6561
+        },
+        {
+          "length": 3,
+          "words": 27,
+          "ordered_prefix_pairs": 2187,
+          "ordered_prefix_triples": 19683,
+          "all_three_isomorphs": 19683
+        },
+        {
+          "length": 4,
+          "words": 81,
+          "ordered_prefix_pairs": 6561,
+          "ordered_prefix_triples": 59049,
+          "all_three_isomorphs": 59049
+        },
+        {
+          "length": 5,
+          "words": 243,
+          "ordered_prefix_pairs": 19683,
+          "ordered_prefix_triples": 177147,
+          "all_three_isomorphs": 177147
+        },
+        {
+          "length": 6,
+          "words": 729,
+          "ordered_prefix_pairs": 59049,
+          "ordered_prefix_triples": 531441,
+          "all_three_isomorphs": 531441
+        }
+      ],
+      "physical_ticks": 73809,
+      "pair_kernel_checks": 88533,
+      "ordered_triples": 796797,
+      "composable_triples": 796797,
+      "composition_conflicts": 0,
+      "covariance_checks": 1080,
+      "off_overlap_witness_search_max_words": 16,
+      "off_overlap_physical_witness": null
+    },
+    {
+      "N": 5,
+      "A": 3,
+      "law": 1,
+      "arm": "LF4",
+      "key": {
+        "id": "LF4",
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "read": [
+          0,
+          1,
+          2
+        ],
+        "actions": [
+          [
+            2,
+            1,
+            3,
+            4,
+            0
+          ],
+          [
+            3,
+            0,
+            4,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3,
+            2,
+            4
+          ]
+        ],
+        "H": 3,
+        "N": 5,
+        "A": 3,
+        "law": 1
+      },
+      "by_length": [
+        {
+          "length": 0,
+          "words": 1,
+          "ordered_prefix_pairs": 81,
+          "ordered_prefix_triples": 729,
+          "all_three_isomorphs": 729
+        },
+        {
+          "length": 1,
+          "words": 3,
+          "ordered_prefix_pairs": 243,
+          "ordered_prefix_triples": 2187,
+          "all_three_isomorphs": 2187
+        },
+        {
+          "length": 2,
+          "words": 9,
+          "ordered_prefix_pairs": 729,
+          "ordered_prefix_triples": 6561,
+          "all_three_isomorphs": 6561
+        },
+        {
+          "length": 3,
+          "words": 27,
+          "ordered_prefix_pairs": 2187,
+          "ordered_prefix_triples": 19683,
+          "all_three_isomorphs": 9045
+        },
+        {
+          "length": 4,
+          "words": 81,
+          "ordered_prefix_pairs": 6561,
+          "ordered_prefix_triples": 59049,
+          "all_three_isomorphs": 7161
+        },
+        {
+          "length": 5,
+          "words": 243,
+          "ordered_prefix_pairs": 19683,
+          "ordered_prefix_triples": 177147,
+          "all_three_isomorphs": 6123
+        },
+        {
+          "length": 6,
+          "words": 729,
+          "ordered_prefix_pairs": 59049,
+          "ordered_prefix_triples": 531441,
+          "all_three_isomorphs": 10725
+        }
+      ],
+      "physical_ticks": 73809,
+      "pair_kernel_checks": 88533,
+      "ordered_triples": 796797,
+      "composable_triples": 42531,
+      "composition_conflicts": 0,
+      "covariance_checks": 1080,
+      "off_overlap_witness_search_max_words": 16,
+      "off_overlap_physical_witness": {
+        "prefixes": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "word": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "outputs": [
+          [
+            3,
+            4,
+            0,
+            2,
+            3,
+            4
+          ],
+          [
+            2,
+            3,
+            2,
+            3,
+            4,
+            0
+          ],
+          [
+            3,
+            4,
+            0,
+            2,
+            3,
+            4
+          ]
+        ],
+        "singleton_intervals": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "offsets": [
+          0,
+          0,
+          0
+        ],
+        "arrows": {
+          "AB": [
+            3,
+            2
+          ],
+          "BC": [
+            2,
+            0
+          ],
+          "AC": [
+            3,
+            3
+          ]
+        },
+        "composition": [
+          3,
+          0
+        ],
+        "direct": [
+          3,
+          3
+        ],
+        "common_overlap": []
+      }
+    },
+    {
+      "N": 5,
+      "A": 3,
+      "law": 1,
+      "arm": "K0",
+      "key": {
+        "id": "K0",
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "read": [
+          0,
+          1,
+          2
+        ],
+        "actions": [
+          [
+            2,
+            1,
+            3,
+            4,
+            0
+          ],
+          [
+            3,
+            0,
+            4,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3,
+            2,
+            4
+          ]
+        ],
+        "H": 0,
+        "N": 5,
+        "A": 3,
+        "law": 1
+      },
+      "by_length": [
+        {
+          "length": 0,
+          "words": 1,
+          "ordered_prefix_pairs": 81,
+          "ordered_prefix_triples": 729,
+          "all_three_isomorphs": 729
+        },
+        {
+          "length": 1,
+          "words": 3,
+          "ordered_prefix_pairs": 243,
+          "ordered_prefix_triples": 2187,
+          "all_three_isomorphs": 2187
+        },
+        {
+          "length": 2,
+          "words": 9,
+          "ordered_prefix_pairs": 729,
+          "ordered_prefix_triples": 6561,
+          "all_three_isomorphs": 6561
+        },
+        {
+          "length": 3,
+          "words": 27,
+          "ordered_prefix_pairs": 2187,
+          "ordered_prefix_triples": 19683,
+          "all_three_isomorphs": 19683
+        },
+        {
+          "length": 4,
+          "words": 81,
+          "ordered_prefix_pairs": 6561,
+          "ordered_prefix_triples": 59049,
+          "all_three_isomorphs": 59049
+        },
+        {
+          "length": 5,
+          "words": 243,
+          "ordered_prefix_pairs": 19683,
+          "ordered_prefix_triples": 177147,
+          "all_three_isomorphs": 177147
+        },
+        {
+          "length": 6,
+          "words": 729,
+          "ordered_prefix_pairs": 59049,
+          "ordered_prefix_triples": 531441,
+          "all_three_isomorphs": 531441
+        }
+      ],
+      "physical_ticks": 73809,
+      "pair_kernel_checks": 88533,
+      "ordered_triples": 796797,
+      "composable_triples": 796797,
+      "composition_conflicts": 0,
+      "covariance_checks": 1080,
+      "off_overlap_witness_search_max_words": 16,
+      "off_overlap_physical_witness": null
+    },
+    {
+      "N": 6,
+      "A": 2,
+      "law": 0,
+      "arm": "LF4",
+      "key": {
+        "id": "LF4",
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "read": [
+          0,
+          1
+        ],
+        "actions": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            0
+          ],
+          [
+            2,
+            3,
+            4,
+            5,
+            0,
+            1
+          ]
+        ],
+        "H": 3,
+        "N": 6,
+        "A": 2,
+        "law": 0
+      },
+      "by_length": [
+        {
+          "length": 0,
+          "words": 1,
+          "ordered_prefix_pairs": 16,
+          "ordered_prefix_triples": 64,
+          "all_three_isomorphs": 64
+        },
+        {
+          "length": 1,
+          "words": 2,
+          "ordered_prefix_pairs": 32,
+          "ordered_prefix_triples": 128,
+          "all_three_isomorphs": 128
+        },
+        {
+          "length": 2,
+          "words": 4,
+          "ordered_prefix_pairs": 64,
+          "ordered_prefix_triples": 256,
+          "all_three_isomorphs": 256
+        },
+        {
+          "length": 3,
+          "words": 8,
+          "ordered_prefix_pairs": 128,
+          "ordered_prefix_triples": 512,
+          "all_three_isomorphs": 512
+        },
+        {
+          "length": 4,
+          "words": 16,
+          "ordered_prefix_pairs": 256,
+          "ordered_prefix_triples": 1024,
+          "all_three_isomorphs": 640
+        },
+        {
+          "length": 5,
+          "words": 32,
+          "ordered_prefix_pairs": 512,
+          "ordered_prefix_triples": 2048,
+          "all_three_isomorphs": 440
+        },
+        {
+          "length": 6,
+          "words": 64,
+          "ordered_prefix_pairs": 1024,
+          "ordered_prefix_triples": 4096,
+          "all_three_isomorphs": 490
+        }
+      ],
+      "physical_ticks": 3584,
+      "pair_kernel_checks": 2032,
+      "ordered_triples": 8128,
+      "composable_triples": 2530,
+      "composition_conflicts": 0,
+      "covariance_checks": 4320,
+      "off_overlap_witness_search_max_words": 16,
+      "off_overlap_physical_witness": {
+        "prefixes": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "word": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "outputs": [
+          [
+            2,
+            3,
+            4,
+            5,
+            1,
+            3
+          ],
+          [
+            4,
+            5,
+            0,
+            2,
+            3,
+            4
+          ],
+          [
+            2,
+            3,
+            4,
+            5,
+            1,
+            3
+          ]
+        ],
+        "singleton_intervals": [
+          [
+            5,
+            6
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "offsets": [
+          0,
+          0,
+          0
+        ],
+        "arrows": {
+          "AB": [
+            3,
+            4
+          ],
+          "BC": [
+            4,
+            2
+          ],
+          "AC": [
+            3,
+            3
+          ]
+        },
+        "composition": [
+          3,
+          2
+        ],
+        "direct": [
+          3,
+          3
+        ],
+        "common_overlap": []
+      }
+    },
+    {
+      "N": 6,
+      "A": 2,
+      "law": 0,
+      "arm": "K0",
+      "key": {
+        "id": "K0",
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "read": [
+          0,
+          1
+        ],
+        "actions": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            0
+          ],
+          [
+            2,
+            3,
+            4,
+            5,
+            0,
+            1
+          ]
+        ],
+        "H": 0,
+        "N": 6,
+        "A": 2,
+        "law": 0
+      },
+      "by_length": [
+        {
+          "length": 0,
+          "words": 1,
+          "ordered_prefix_pairs": 16,
+          "ordered_prefix_triples": 64,
+          "all_three_isomorphs": 64
+        },
+        {
+          "length": 1,
+          "words": 2,
+          "ordered_prefix_pairs": 32,
+          "ordered_prefix_triples": 128,
+          "all_three_isomorphs": 128
+        },
+        {
+          "length": 2,
+          "words": 4,
+          "ordered_prefix_pairs": 64,
+          "ordered_prefix_triples": 256,
+          "all_three_isomorphs": 256
+        },
+        {
+          "length": 3,
+          "words": 8,
+          "ordered_prefix_pairs": 128,
+          "ordered_prefix_triples": 512,
+          "all_three_isomorphs": 512
+        },
+        {
+          "length": 4,
+          "words": 16,
+          "ordered_prefix_pairs": 256,
+          "ordered_prefix_triples": 1024,
+          "all_three_isomorphs": 1024
+        },
+        {
+          "length": 5,
+          "words": 32,
+          "ordered_prefix_pairs": 512,
+          "ordered_prefix_triples": 2048,
+          "all_three_isomorphs": 2048
+        },
+        {
+          "length": 6,
+          "words": 64,
+          "ordered_prefix_pairs": 1024,
+          "ordered_prefix_triples": 4096,
+          "all_three_isomorphs": 4096
+        }
+      ],
+      "physical_ticks": 3584,
+      "pair_kernel_checks": 2032,
+      "ordered_triples": 8128,
+      "composable_triples": 8128,
+      "composition_conflicts": 0,
+      "covariance_checks": 4320,
+      "off_overlap_witness_search_max_words": 16,
+      "off_overlap_physical_witness": null
+    },
+    {
+      "N": 6,
+      "A": 2,
+      "law": 1,
+      "arm": "LF4",
+      "key": {
+        "id": "LF4",
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "read": [
+          0,
+          1
+        ],
+        "actions": [
+          [
+            2,
+            1,
+            3,
+            4,
+            5,
+            0
+          ],
+          [
+            3,
+            5,
+            4,
+            0,
+            1,
+            2
+          ]
+        ],
+        "H": 3,
+        "N": 6,
+        "A": 2,
+        "law": 1
+      },
+      "by_length": [
+        {
+          "length": 0,
+          "words": 1,
+          "ordered_prefix_pairs": 16,
+          "ordered_prefix_triples": 64,
+          "all_three_isomorphs": 64
+        },
+        {
+          "length": 1,
+          "words": 2,
+          "ordered_prefix_pairs": 32,
+          "ordered_prefix_triples": 128,
+          "all_three_isomorphs": 128
+        },
+        {
+          "length": 2,
+          "words": 4,
+          "ordered_prefix_pairs": 64,
+          "ordered_prefix_triples": 256,
+          "all_three_isomorphs": 256
+        },
+        {
+          "length": 3,
+          "words": 8,
+          "ordered_prefix_pairs": 128,
+          "ordered_prefix_triples": 512,
+          "all_three_isomorphs": 332
+        },
+        {
+          "length": 4,
+          "words": 16,
+          "ordered_prefix_pairs": 256,
+          "ordered_prefix_triples": 1024,
+          "all_three_isomorphs": 298
+        },
+        {
+          "length": 5,
+          "words": 32,
+          "ordered_prefix_pairs": 512,
+          "ordered_prefix_triples": 2048,
+          "all_three_isomorphs": 296
+        },
+        {
+          "length": 6,
+          "words": 64,
+          "ordered_prefix_pairs": 1024,
+          "ordered_prefix_triples": 4096,
+          "all_three_isomorphs": 400
+        }
+      ],
+      "physical_ticks": 3584,
+      "pair_kernel_checks": 2032,
+      "ordered_triples": 8128,
+      "composable_triples": 1774,
+      "composition_conflicts": 0,
+      "covariance_checks": 4320,
+      "off_overlap_witness_search_max_words": 16,
+      "off_overlap_physical_witness": {
+        "prefixes": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "word": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "outputs": [
+          [
+            3,
+            4,
+            5,
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            0,
+            1,
+            3,
+            4
+          ],
+          [
+            3,
+            4,
+            5,
+            0,
+            2,
+            3
+          ]
+        ],
+        "singleton_intervals": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "offsets": [
+          0,
+          0,
+          0
+        ],
+        "arrows": {
+          "AB": [
+            3,
+            0
+          ],
+          "BC": [
+            0,
+            5
+          ],
+          "AC": [
+            3,
+            3
+          ]
+        },
+        "composition": [
+          3,
+          5
+        ],
+        "direct": [
+          3,
+          3
+        ],
+        "common_overlap": []
+      }
+    },
+    {
+      "N": 6,
+      "A": 2,
+      "law": 1,
+      "arm": "K0",
+      "key": {
+        "id": "K0",
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "read": [
+          0,
+          1
+        ],
+        "actions": [
+          [
+            2,
+            1,
+            3,
+            4,
+            5,
+            0
+          ],
+          [
+            3,
+            5,
+            4,
+            0,
+            1,
+            2
+          ]
+        ],
+        "H": 0,
+        "N": 6,
+        "A": 2,
+        "law": 1
+      },
+      "by_length": [
+        {
+          "length": 0,
+          "words": 1,
+          "ordered_prefix_pairs": 16,
+          "ordered_prefix_triples": 64,
+          "all_three_isomorphs": 64
+        },
+        {
+          "length": 1,
+          "words": 2,
+          "ordered_prefix_pairs": 32,
+          "ordered_prefix_triples": 128,
+          "all_three_isomorphs": 128
+        },
+        {
+          "length": 2,
+          "words": 4,
+          "ordered_prefix_pairs": 64,
+          "ordered_prefix_triples": 256,
+          "all_three_isomorphs": 256
+        },
+        {
+          "length": 3,
+          "words": 8,
+          "ordered_prefix_pairs": 128,
+          "ordered_prefix_triples": 512,
+          "all_three_isomorphs": 512
+        },
+        {
+          "length": 4,
+          "words": 16,
+          "ordered_prefix_pairs": 256,
+          "ordered_prefix_triples": 1024,
+          "all_three_isomorphs": 1024
+        },
+        {
+          "length": 5,
+          "words": 32,
+          "ordered_prefix_pairs": 512,
+          "ordered_prefix_triples": 2048,
+          "all_three_isomorphs": 2048
+        },
+        {
+          "length": 6,
+          "words": 64,
+          "ordered_prefix_pairs": 1024,
+          "ordered_prefix_triples": 4096,
+          "all_three_isomorphs": 4096
+        }
+      ],
+      "physical_ticks": 3584,
+      "pair_kernel_checks": 2032,
+      "ordered_triples": 8128,
+      "composable_triples": 8128,
+      "composition_conflicts": 0,
+      "covariance_checks": 4320,
+      "off_overlap_witness_search_max_words": 16,
+      "off_overlap_physical_witness": null
+    },
+    {
+      "N": 6,
+      "A": 3,
+      "law": 0,
+      "arm": "LF4",
+      "key": {
+        "id": "LF4",
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "read": [
+          0,
+          1,
+          2
+        ],
+        "actions": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            0
+          ],
+          [
+            2,
+            3,
+            4,
+            5,
+            0,
+            1
+          ],
+          [
+            3,
+            4,
+            5,
+            0,
+            1,
+            2
+          ]
+        ],
+        "H": 3,
+        "N": 6,
+        "A": 3,
+        "law": 0
+      },
+      "by_length": [
+        {
+          "length": 0,
+          "words": 1,
+          "ordered_prefix_pairs": 81,
+          "ordered_prefix_triples": 729,
+          "all_three_isomorphs": 729
+        },
+        {
+          "length": 1,
+          "words": 3,
+          "ordered_prefix_pairs": 243,
+          "ordered_prefix_triples": 2187,
+          "all_three_isomorphs": 2187
+        },
+        {
+          "length": 2,
+          "words": 9,
+          "ordered_prefix_pairs": 729,
+          "ordered_prefix_triples": 6561,
+          "all_three_isomorphs": 6561
+        },
+        {
+          "length": 3,
+          "words": 27,
+          "ordered_prefix_pairs": 2187,
+          "ordered_prefix_triples": 19683,
+          "all_three_isomorphs": 11961
+        },
+        {
+          "length": 4,
+          "words": 81,
+          "ordered_prefix_pairs": 6561,
+          "ordered_prefix_triples": 59049,
+          "all_three_isomorphs": 13347
+        },
+        {
+          "length": 5,
+          "words": 243,
+          "ordered_prefix_pairs": 19683,
+          "ordered_prefix_triples": 177147,
+          "all_three_isomorphs": 11211
+        },
+        {
+          "length": 6,
+          "words": 729,
+          "ordered_prefix_pairs": 59049,
+          "ordered_prefix_triples": 531441,
+          "all_three_isomorphs": 16725
+        }
+      ],
+      "physical_ticks": 73809,
+      "pair_kernel_checks": 88533,
+      "ordered_triples": 796797,
+      "composable_triples": 62721,
+      "composition_conflicts": 0,
+      "covariance_checks": 6480,
+      "off_overlap_witness_search_max_words": 16,
+      "off_overlap_physical_witness": {
+        "prefixes": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "word": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "outputs": [
+          [
+            0,
+            1,
+            2,
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5,
+            2,
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            3,
+            4,
+            5,
+            0,
+            1
+          ]
+        ],
+        "singleton_intervals": [
+          [
+            2,
+            3
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "offsets": [
+          0,
+          0,
+          0
+        ],
+        "arrows": {
+          "AB": [
+            2,
+            2
+          ],
+          "BC": [
+            2,
+            1
+          ],
+          "AC": [
+            2,
+            0
+          ]
+        },
+        "composition": [
+          2,
+          1
+        ],
+        "direct": [
+          2,
+          0
+        ],
+        "common_overlap": []
+      }
+    },
+    {
+      "N": 6,
+      "A": 3,
+      "law": 0,
+      "arm": "K0",
+      "key": {
+        "id": "K0",
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "read": [
+          0,
+          1,
+          2
+        ],
+        "actions": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            0
+          ],
+          [
+            2,
+            3,
+            4,
+            5,
+            0,
+            1
+          ],
+          [
+            3,
+            4,
+            5,
+            0,
+            1,
+            2
+          ]
+        ],
+        "H": 0,
+        "N": 6,
+        "A": 3,
+        "law": 0
+      },
+      "by_length": [
+        {
+          "length": 0,
+          "words": 1,
+          "ordered_prefix_pairs": 81,
+          "ordered_prefix_triples": 729,
+          "all_three_isomorphs": 729
+        },
+        {
+          "length": 1,
+          "words": 3,
+          "ordered_prefix_pairs": 243,
+          "ordered_prefix_triples": 2187,
+          "all_three_isomorphs": 2187
+        },
+        {
+          "length": 2,
+          "words": 9,
+          "ordered_prefix_pairs": 729,
+          "ordered_prefix_triples": 6561,
+          "all_three_isomorphs": 6561
+        },
+        {
+          "length": 3,
+          "words": 27,
+          "ordered_prefix_pairs": 2187,
+          "ordered_prefix_triples": 19683,
+          "all_three_isomorphs": 19683
+        },
+        {
+          "length": 4,
+          "words": 81,
+          "ordered_prefix_pairs": 6561,
+          "ordered_prefix_triples": 59049,
+          "all_three_isomorphs": 59049
+        },
+        {
+          "length": 5,
+          "words": 243,
+          "ordered_prefix_pairs": 19683,
+          "ordered_prefix_triples": 177147,
+          "all_three_isomorphs": 177147
+        },
+        {
+          "length": 6,
+          "words": 729,
+          "ordered_prefix_pairs": 59049,
+          "ordered_prefix_triples": 531441,
+          "all_three_isomorphs": 531441
+        }
+      ],
+      "physical_ticks": 73809,
+      "pair_kernel_checks": 88533,
+      "ordered_triples": 796797,
+      "composable_triples": 796797,
+      "composition_conflicts": 0,
+      "covariance_checks": 6480,
+      "off_overlap_witness_search_max_words": 16,
+      "off_overlap_physical_witness": null
+    },
+    {
+      "N": 6,
+      "A": 3,
+      "law": 1,
+      "arm": "LF4",
+      "key": {
+        "id": "LF4",
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "read": [
+          0,
+          1,
+          2
+        ],
+        "actions": [
+          [
+            2,
+            1,
+            3,
+            4,
+            5,
+            0
+          ],
+          [
+            3,
+            5,
+            4,
+            0,
+            1,
+            2
+          ],
+          [
+            5,
+            0,
+            2,
+            1,
+            3,
+            4
+          ]
+        ],
+        "H": 3,
+        "N": 6,
+        "A": 3,
+        "law": 1
+      },
+      "by_length": [
+        {
+          "length": 0,
+          "words": 1,
+          "ordered_prefix_pairs": 81,
+          "ordered_prefix_triples": 729,
+          "all_three_isomorphs": 729
+        },
+        {
+          "length": 1,
+          "words": 3,
+          "ordered_prefix_pairs": 243,
+          "ordered_prefix_triples": 2187,
+          "all_three_isomorphs": 2187
+        },
+        {
+          "length": 2,
+          "words": 9,
+          "ordered_prefix_pairs": 729,
+          "ordered_prefix_triples": 6561,
+          "all_three_isomorphs": 6561
+        },
+        {
+          "length": 3,
+          "words": 27,
+          "ordered_prefix_pairs": 2187,
+          "ordered_prefix_triples": 19683,
+          "all_three_isomorphs": 11097
+        },
+        {
+          "length": 4,
+          "words": 81,
+          "ordered_prefix_pairs": 6561,
+          "ordered_prefix_triples": 59049,
+          "all_three_isomorphs": 10911
+        },
+        {
+          "length": 5,
+          "words": 243,
+          "ordered_prefix_pairs": 19683,
+          "ordered_prefix_triples": 177147,
+          "all_three_isomorphs": 9951
+        },
+        {
+          "length": 6,
+          "words": 729,
+          "ordered_prefix_pairs": 59049,
+          "ordered_prefix_triples": 531441,
+          "all_three_isomorphs": 15753
+        }
+      ],
+      "physical_ticks": 73809,
+      "pair_kernel_checks": 88533,
+      "ordered_triples": 796797,
+      "composable_triples": 57189,
+      "composition_conflicts": 0,
+      "covariance_checks": 6480,
+      "off_overlap_witness_search_max_words": 16,
+      "off_overlap_physical_witness": {
+        "prefixes": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "word": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "outputs": [
+          [
+            3,
+            4,
+            5,
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            3,
+            4
+          ],
+          [
+            3,
+            4,
+            5,
+            0,
+            2,
+            3
+          ]
+        ],
+        "singleton_intervals": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "offsets": [
+          0,
+          0,
+          0
+        ],
+        "arrows": {
+          "AB": [
+            3,
+            0
+          ],
+          "BC": [
+            0,
+            5
+          ],
+          "AC": [
+            3,
+            3
+          ]
+        },
+        "composition": [
+          3,
+          5
+        ],
+        "direct": [
+          3,
+          3
+        ],
+        "common_overlap": []
+      }
+    },
+    {
+      "N": 6,
+      "A": 3,
+      "law": 1,
+      "arm": "K0",
+      "key": {
+        "id": "K0",
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "read": [
+          0,
+          1,
+          2
+        ],
+        "actions": [
+          [
+            2,
+            1,
+            3,
+            4,
+            5,
+            0
+          ],
+          [
+            3,
+            5,
+            4,
+            0,
+            1,
+            2
+          ],
+          [
+            5,
+            0,
+            2,
+            1,
+            3,
+            4
+          ]
+        ],
+        "H": 0,
+        "N": 6,
+        "A": 3,
+        "law": 1
+      },
+      "by_length": [
+        {
+          "length": 0,
+          "words": 1,
+          "ordered_prefix_pairs": 81,
+          "ordered_prefix_triples": 729,
+          "all_three_isomorphs": 729
+        },
+        {
+          "length": 1,
+          "words": 3,
+          "ordered_prefix_pairs": 243,
+          "ordered_prefix_triples": 2187,
+          "all_three_isomorphs": 2187
+        },
+        {
+          "length": 2,
+          "words": 9,
+          "ordered_prefix_pairs": 729,
+          "ordered_prefix_triples": 6561,
+          "all_three_isomorphs": 6561
+        },
+        {
+          "length": 3,
+          "words": 27,
+          "ordered_prefix_pairs": 2187,
+          "ordered_prefix_triples": 19683,
+          "all_three_isomorphs": 18549
+        },
+        {
+          "length": 4,
+          "words": 81,
+          "ordered_prefix_pairs": 6561,
+          "ordered_prefix_triples": 59049,
+          "all_three_isomorphs": 53001
+        },
+        {
+          "length": 5,
+          "words": 243,
+          "ordered_prefix_pairs": 19683,
+          "ordered_prefix_triples": 177147,
+          "all_three_isomorphs": 154089
+        },
+        {
+          "length": 6,
+          "words": 729,
+          "ordered_prefix_pairs": 59049,
+          "ordered_prefix_triples": 531441,
+          "all_three_isomorphs": 453573
+        }
+      ],
+      "physical_ticks": 73809,
+      "pair_kernel_checks": 88533,
+      "ordered_triples": 796797,
+      "composable_triples": 688689,
+      "composition_conflicts": 0,
+      "covariance_checks": 6480,
+      "off_overlap_witness_search_max_words": 16,
+      "off_overlap_physical_witness": null
+    },
+    {
+      "N": 7,
+      "A": 2,
+      "law": 0,
+      "arm": "LF4",
+      "key": {
+        "id": "LF4",
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "read": [
+          0,
+          1
+        ],
+        "actions": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          [
+            2,
+            3,
+            4,
+            5,
+            6,
+            0,
+            1
+          ]
+        ],
+        "H": 3,
+        "N": 7,
+        "A": 2,
+        "law": 0
+      },
+      "by_length": [
+        {
+          "length": 0,
+          "words": 1,
+          "ordered_prefix_pairs": 16,
+          "ordered_prefix_triples": 64,
+          "all_three_isomorphs": 64
+        },
+        {
+          "length": 1,
+          "words": 2,
+          "ordered_prefix_pairs": 32,
+          "ordered_prefix_triples": 128,
+          "all_three_isomorphs": 128
+        },
+        {
+          "length": 2,
+          "words": 4,
+          "ordered_prefix_pairs": 64,
+          "ordered_prefix_triples": 256,
+          "all_three_isomorphs": 256
+        },
+        {
+          "length": 3,
+          "words": 8,
+          "ordered_prefix_pairs": 128,
+          "ordered_prefix_triples": 512,
+          "all_three_isomorphs": 512
+        },
+        {
+          "length": 4,
+          "words": 16,
+          "ordered_prefix_pairs": 256,
+          "ordered_prefix_triples": 1024,
+          "all_three_isomorphs": 916
+        },
+        {
+          "length": 5,
+          "words": 32,
+          "ordered_prefix_pairs": 512,
+          "ordered_prefix_triples": 2048,
+          "all_three_isomorphs": 932
+        },
+        {
+          "length": 6,
+          "words": 64,
+          "ordered_prefix_pairs": 1024,
+          "ordered_prefix_triples": 4096,
+          "all_three_isomorphs": 736
+        }
+      ],
+      "physical_ticks": 3584,
+      "pair_kernel_checks": 2032,
+      "ordered_triples": 8128,
+      "composable_triples": 3544,
+      "composition_conflicts": 0,
+      "covariance_checks": 30240,
+      "off_overlap_witness_search_max_words": 16,
+      "off_overlap_physical_witness": {
+        "prefixes": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "word": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "outputs": [
+          [
+            4,
+            5,
+            6,
+            1,
+            2,
+            4
+          ],
+          [
+            4,
+            5,
+            0,
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            4,
+            5,
+            0,
+            1
+          ]
+        ],
+        "singleton_intervals": [
+          [
+            5,
+            6
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "offsets": [
+          0,
+          0,
+          0
+        ],
+        "arrows": {
+          "AB": [
+            4,
+            5
+          ],
+          "BC": [
+            5,
+            3
+          ],
+          "AC": [
+            4,
+            2
+          ]
+        },
+        "composition": [
+          4,
+          3
+        ],
+        "direct": [
+          4,
+          2
+        ],
+        "common_overlap": []
+      }
+    },
+    {
+      "N": 7,
+      "A": 2,
+      "law": 0,
+      "arm": "K0",
+      "key": {
+        "id": "K0",
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "read": [
+          0,
+          1
+        ],
+        "actions": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          [
+            2,
+            3,
+            4,
+            5,
+            6,
+            0,
+            1
+          ]
+        ],
+        "H": 0,
+        "N": 7,
+        "A": 2,
+        "law": 0
+      },
+      "by_length": [
+        {
+          "length": 0,
+          "words": 1,
+          "ordered_prefix_pairs": 16,
+          "ordered_prefix_triples": 64,
+          "all_three_isomorphs": 64
+        },
+        {
+          "length": 1,
+          "words": 2,
+          "ordered_prefix_pairs": 32,
+          "ordered_prefix_triples": 128,
+          "all_three_isomorphs": 128
+        },
+        {
+          "length": 2,
+          "words": 4,
+          "ordered_prefix_pairs": 64,
+          "ordered_prefix_triples": 256,
+          "all_three_isomorphs": 256
+        },
+        {
+          "length": 3,
+          "words": 8,
+          "ordered_prefix_pairs": 128,
+          "ordered_prefix_triples": 512,
+          "all_three_isomorphs": 512
+        },
+        {
+          "length": 4,
+          "words": 16,
+          "ordered_prefix_pairs": 256,
+          "ordered_prefix_triples": 1024,
+          "all_three_isomorphs": 1024
+        },
+        {
+          "length": 5,
+          "words": 32,
+          "ordered_prefix_pairs": 512,
+          "ordered_prefix_triples": 2048,
+          "all_three_isomorphs": 2048
+        },
+        {
+          "length": 6,
+          "words": 64,
+          "ordered_prefix_pairs": 1024,
+          "ordered_prefix_triples": 4096,
+          "all_three_isomorphs": 4096
+        }
+      ],
+      "physical_ticks": 3584,
+      "pair_kernel_checks": 2032,
+      "ordered_triples": 8128,
+      "composable_triples": 8128,
+      "composition_conflicts": 0,
+      "covariance_checks": 30240,
+      "off_overlap_witness_search_max_words": 16,
+      "off_overlap_physical_witness": null
+    },
+    {
+      "N": 7,
+      "A": 2,
+      "law": 1,
+      "arm": "LF4",
+      "key": {
+        "id": "LF4",
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "read": [
+          0,
+          1
+        ],
+        "actions": [
+          [
+            2,
+            1,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          [
+            3,
+            5,
+            4,
+            6,
+            0,
+            1,
+            2
+          ]
+        ],
+        "H": 3,
+        "N": 7,
+        "A": 2,
+        "law": 1
+      },
+      "by_length": [
+        {
+          "length": 0,
+          "words": 1,
+          "ordered_prefix_pairs": 16,
+          "ordered_prefix_triples": 64,
+          "all_three_isomorphs": 64
+        },
+        {
+          "length": 1,
+          "words": 2,
+          "ordered_prefix_pairs": 32,
+          "ordered_prefix_triples": 128,
+          "all_three_isomorphs": 128
+        },
+        {
+          "length": 2,
+          "words": 4,
+          "ordered_prefix_pairs": 64,
+          "ordered_prefix_triples": 256,
+          "all_three_isomorphs": 256
+        },
+        {
+          "length": 3,
+          "words": 8,
+          "ordered_prefix_pairs": 128,
+          "ordered_prefix_triples": 512,
+          "all_three_isomorphs": 404
+        },
+        {
+          "length": 4,
+          "words": 16,
+          "ordered_prefix_pairs": 256,
+          "ordered_prefix_triples": 1024,
+          "all_three_isomorphs": 448
+        },
+        {
+          "length": 5,
+          "words": 32,
+          "ordered_prefix_pairs": 512,
+          "ordered_prefix_triples": 2048,
+          "all_three_isomorphs": 374
+        },
+        {
+          "length": 6,
+          "words": 64,
+          "ordered_prefix_pairs": 1024,
+          "ordered_prefix_triples": 4096,
+          "all_three_isomorphs": 472
+        }
+      ],
+      "physical_ticks": 3584,
+      "pair_kernel_checks": 2032,
+      "ordered_triples": 8128,
+      "composable_triples": 2146,
+      "composition_conflicts": 0,
+      "covariance_checks": 30240,
+      "off_overlap_witness_search_max_words": 16,
+      "off_overlap_physical_witness": {
+        "prefixes": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "word": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "outputs": [
+          [
+            6,
+            0,
+            6,
+            2,
+            1,
+            6
+          ],
+          [
+            6,
+            0,
+            6,
+            2,
+            1,
+            6
+          ],
+          [
+            3,
+            4,
+            5,
+            6,
+            0,
+            1
+          ]
+        ],
+        "singleton_intervals": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "offsets": [
+          0,
+          0,
+          0
+        ],
+        "arrows": {
+          "AB": [
+            6,
+            6
+          ],
+          "BC": [
+            6,
+            5
+          ],
+          "AC": [
+            6,
+            1
+          ]
+        },
+        "composition": [
+          6,
+          5
+        ],
+        "direct": [
+          6,
+          1
+        ],
+        "common_overlap": []
+      }
+    },
+    {
+      "N": 7,
+      "A": 2,
+      "law": 1,
+      "arm": "K0",
+      "key": {
+        "id": "K0",
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "read": [
+          0,
+          1
+        ],
+        "actions": [
+          [
+            2,
+            1,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          [
+            3,
+            5,
+            4,
+            6,
+            0,
+            1,
+            2
+          ]
+        ],
+        "H": 0,
+        "N": 7,
+        "A": 2,
+        "law": 1
+      },
+      "by_length": [
+        {
+          "length": 0,
+          "words": 1,
+          "ordered_prefix_pairs": 16,
+          "ordered_prefix_triples": 64,
+          "all_three_isomorphs": 64
+        },
+        {
+          "length": 1,
+          "words": 2,
+          "ordered_prefix_pairs": 32,
+          "ordered_prefix_triples": 128,
+          "all_three_isomorphs": 128
+        },
+        {
+          "length": 2,
+          "words": 4,
+          "ordered_prefix_pairs": 64,
+          "ordered_prefix_triples": 256,
+          "all_three_isomorphs": 256
+        },
+        {
+          "length": 3,
+          "words": 8,
+          "ordered_prefix_pairs": 128,
+          "ordered_prefix_triples": 512,
+          "all_three_isomorphs": 512
+        },
+        {
+          "length": 4,
+          "words": 16,
+          "ordered_prefix_pairs": 256,
+          "ordered_prefix_triples": 1024,
+          "all_three_isomorphs": 1024
+        },
+        {
+          "length": 5,
+          "words": 32,
+          "ordered_prefix_pairs": 512,
+          "ordered_prefix_triples": 2048,
+          "all_three_isomorphs": 2048
+        },
+        {
+          "length": 6,
+          "words": 64,
+          "ordered_prefix_pairs": 1024,
+          "ordered_prefix_triples": 4096,
+          "all_three_isomorphs": 4096
+        }
+      ],
+      "physical_ticks": 3584,
+      "pair_kernel_checks": 2032,
+      "ordered_triples": 8128,
+      "composable_triples": 8128,
+      "composition_conflicts": 0,
+      "covariance_checks": 30240,
+      "off_overlap_witness_search_max_words": 16,
+      "off_overlap_physical_witness": null
+    },
+    {
+      "N": 7,
+      "A": 3,
+      "law": 0,
+      "arm": "LF4",
+      "key": {
+        "id": "LF4",
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "read": [
+          0,
+          1,
+          2
+        ],
+        "actions": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          [
+            2,
+            3,
+            4,
+            5,
+            6,
+            0,
+            1
+          ],
+          [
+            3,
+            4,
+            5,
+            6,
+            0,
+            1,
+            2
+          ]
+        ],
+        "H": 3,
+        "N": 7,
+        "A": 3,
+        "law": 0
+      },
+      "by_length": [
+        {
+          "length": 0,
+          "words": 1,
+          "ordered_prefix_pairs": 81,
+          "ordered_prefix_triples": 729,
+          "all_three_isomorphs": 729
+        },
+        {
+          "length": 1,
+          "words": 3,
+          "ordered_prefix_pairs": 243,
+          "ordered_prefix_triples": 2187,
+          "all_three_isomorphs": 2187
+        },
+        {
+          "length": 2,
+          "words": 9,
+          "ordered_prefix_pairs": 729,
+          "ordered_prefix_triples": 6561,
+          "all_three_isomorphs": 6561
+        },
+        {
+          "length": 3,
+          "words": 27,
+          "ordered_prefix_pairs": 2187,
+          "ordered_prefix_triples": 19683,
+          "all_three_isomorphs": 15633
+        },
+        {
+          "length": 4,
+          "words": 81,
+          "ordered_prefix_pairs": 6561,
+          "ordered_prefix_triples": 59049,
+          "all_three_isomorphs": 22971
+        },
+        {
+          "length": 5,
+          "words": 243,
+          "ordered_prefix_pairs": 19683,
+          "ordered_prefix_triples": 177147,
+          "all_three_isomorphs": 22359
+        },
+        {
+          "length": 6,
+          "words": 729,
+          "ordered_prefix_pairs": 59049,
+          "ordered_prefix_triples": 531441,
+          "all_three_isomorphs": 25377
+        }
+      ],
+      "physical_ticks": 73809,
+      "pair_kernel_checks": 88533,
+      "ordered_triples": 796797,
+      "composable_triples": 95817,
+      "composition_conflicts": 0,
+      "covariance_checks": 45360,
+      "off_overlap_witness_search_max_words": 16,
+      "off_overlap_physical_witness": {
+        "prefixes": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "word": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "outputs": [
+          [
+            6,
+            0,
+            1,
+            0,
+            1,
+            2
+          ],
+          [
+            4,
+            5,
+            1,
+            6,
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ]
+        ],
+        "singleton_intervals": [
+          [
+            2,
+            3
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "offsets": [
+          0,
+          0,
+          0
+        ],
+        "arrows": {
+          "AB": [
+            1,
+            1
+          ],
+          "BC": [
+            1,
+            0
+          ],
+          "AC": [
+            1,
+            6
+          ]
+        },
+        "composition": [
+          1,
+          0
+        ],
+        "direct": [
+          1,
+          6
+        ],
+        "common_overlap": []
+      }
+    },
+    {
+      "N": 7,
+      "A": 3,
+      "law": 0,
+      "arm": "K0",
+      "key": {
+        "id": "K0",
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "read": [
+          0,
+          1,
+          2
+        ],
+        "actions": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          [
+            2,
+            3,
+            4,
+            5,
+            6,
+            0,
+            1
+          ],
+          [
+            3,
+            4,
+            5,
+            6,
+            0,
+            1,
+            2
+          ]
+        ],
+        "H": 0,
+        "N": 7,
+        "A": 3,
+        "law": 0
+      },
+      "by_length": [
+        {
+          "length": 0,
+          "words": 1,
+          "ordered_prefix_pairs": 81,
+          "ordered_prefix_triples": 729,
+          "all_three_isomorphs": 729
+        },
+        {
+          "length": 1,
+          "words": 3,
+          "ordered_prefix_pairs": 243,
+          "ordered_prefix_triples": 2187,
+          "all_three_isomorphs": 2187
+        },
+        {
+          "length": 2,
+          "words": 9,
+          "ordered_prefix_pairs": 729,
+          "ordered_prefix_triples": 6561,
+          "all_three_isomorphs": 6561
+        },
+        {
+          "length": 3,
+          "words": 27,
+          "ordered_prefix_pairs": 2187,
+          "ordered_prefix_triples": 19683,
+          "all_three_isomorphs": 19683
+        },
+        {
+          "length": 4,
+          "words": 81,
+          "ordered_prefix_pairs": 6561,
+          "ordered_prefix_triples": 59049,
+          "all_three_isomorphs": 59049
+        },
+        {
+          "length": 5,
+          "words": 243,
+          "ordered_prefix_pairs": 19683,
+          "ordered_prefix_triples": 177147,
+          "all_three_isomorphs": 177147
+        },
+        {
+          "length": 6,
+          "words": 729,
+          "ordered_prefix_pairs": 59049,
+          "ordered_prefix_triples": 531441,
+          "all_three_isomorphs": 531441
+        }
+      ],
+      "physical_ticks": 73809,
+      "pair_kernel_checks": 88533,
+      "ordered_triples": 796797,
+      "composable_triples": 796797,
+      "composition_conflicts": 0,
+      "covariance_checks": 45360,
+      "off_overlap_witness_search_max_words": 16,
+      "off_overlap_physical_witness": null
+    },
+    {
+      "N": 7,
+      "A": 3,
+      "law": 1,
+      "arm": "LF4",
+      "key": {
+        "id": "LF4",
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "read": [
+          0,
+          1,
+          2
+        ],
+        "actions": [
+          [
+            2,
+            1,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          [
+            3,
+            5,
+            4,
+            6,
+            0,
+            1,
+            2
+          ],
+          [
+            5,
+            6,
+            1,
+            0,
+            2,
+            3,
+            4
+          ]
+        ],
+        "H": 3,
+        "N": 7,
+        "A": 3,
+        "law": 1
+      },
+      "by_length": [
+        {
+          "length": 0,
+          "words": 1,
+          "ordered_prefix_pairs": 81,
+          "ordered_prefix_triples": 729,
+          "all_three_isomorphs": 729
+        },
+        {
+          "length": 1,
+          "words": 3,
+          "ordered_prefix_pairs": 243,
+          "ordered_prefix_triples": 2187,
+          "all_three_isomorphs": 2187
+        },
+        {
+          "length": 2,
+          "words": 9,
+          "ordered_prefix_pairs": 729,
+          "ordered_prefix_triples": 6561,
+          "all_three_isomorphs": 6561
+        },
+        {
+          "length": 3,
+          "words": 27,
+          "ordered_prefix_pairs": 2187,
+          "ordered_prefix_triples": 19683,
+          "all_three_isomorphs": 12609
+        },
+        {
+          "length": 4,
+          "words": 81,
+          "ordered_prefix_pairs": 6561,
+          "ordered_prefix_triples": 59049,
+          "all_three_isomorphs": 15255
+        },
+        {
+          "length": 5,
+          "words": 243,
+          "ordered_prefix_pairs": 19683,
+          "ordered_prefix_triples": 177147,
+          "all_three_isomorphs": 14553
+        },
+        {
+          "length": 6,
+          "words": 729,
+          "ordered_prefix_pairs": 59049,
+          "ordered_prefix_triples": 531441,
+          "all_three_isomorphs": 22113
+        }
+      ],
+      "physical_ticks": 73809,
+      "pair_kernel_checks": 88533,
+      "ordered_triples": 796797,
+      "composable_triples": 74007,
+      "composition_conflicts": 0,
+      "covariance_checks": 45360,
+      "off_overlap_witness_search_max_words": 16,
+      "off_overlap_physical_witness": {
+        "prefixes": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "word": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "outputs": [
+          [
+            6,
+            2,
+            6,
+            2,
+            1,
+            3
+          ],
+          [
+            2,
+            3,
+            4,
+            3,
+            4,
+            5
+          ],
+          [
+            3,
+            4,
+            5,
+            6,
+            0,
+            2
+          ]
+        ],
+        "singleton_intervals": [
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "offsets": [
+          0,
+          0,
+          0
+        ],
+        "arrows": {
+          "AB": [
+            6,
+            4
+          ],
+          "BC": [
+            4,
+            0
+          ],
+          "AC": [
+            6,
+            3
+          ]
+        },
+        "composition": [
+          6,
+          0
+        ],
+        "direct": [
+          6,
+          3
+        ],
+        "common_overlap": []
+      }
+    },
+    {
+      "N": 7,
+      "A": 3,
+      "law": 1,
+      "arm": "K0",
+      "key": {
+        "id": "K0",
+        "deck": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "read": [
+          0,
+          1,
+          2
+        ],
+        "actions": [
+          [
+            2,
+            1,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          [
+            3,
+            5,
+            4,
+            6,
+            0,
+            1,
+            2
+          ],
+          [
+            5,
+            6,
+            1,
+            0,
+            2,
+            3,
+            4
+          ]
+        ],
+        "H": 0,
+        "N": 7,
+        "A": 3,
+        "law": 1
+      },
+      "by_length": [
+        {
+          "length": 0,
+          "words": 1,
+          "ordered_prefix_pairs": 81,
+          "ordered_prefix_triples": 729,
+          "all_three_isomorphs": 729
+        },
+        {
+          "length": 1,
+          "words": 3,
+          "ordered_prefix_pairs": 243,
+          "ordered_prefix_triples": 2187,
+          "all_three_isomorphs": 2187
+        },
+        {
+          "length": 2,
+          "words": 9,
+          "ordered_prefix_pairs": 729,
+          "ordered_prefix_triples": 6561,
+          "all_three_isomorphs": 6561
+        },
+        {
+          "length": 3,
+          "words": 27,
+          "ordered_prefix_pairs": 2187,
+          "ordered_prefix_triples": 19683,
+          "all_three_isomorphs": 19683
+        },
+        {
+          "length": 4,
+          "words": 81,
+          "ordered_prefix_pairs": 6561,
+          "ordered_prefix_triples": 59049,
+          "all_three_isomorphs": 59049
+        },
+        {
+          "length": 5,
+          "words": 243,
+          "ordered_prefix_pairs": 19683,
+          "ordered_prefix_triples": 177147,
+          "all_three_isomorphs": 177147
+        },
+        {
+          "length": 6,
+          "words": 729,
+          "ordered_prefix_pairs": 59049,
+          "ordered_prefix_triples": 531441,
+          "all_three_isomorphs": 531441
+        }
+      ],
+      "physical_ticks": 73809,
+      "pair_kernel_checks": 88533,
+      "ordered_triples": 796797,
+      "composable_triples": 796797,
+      "composition_conflicts": 0,
+      "covariance_checks": 45360,
+      "off_overlap_witness_search_max_words": 16,
+      "off_overlap_physical_witness": null
+    }
+  ],
+  "totals": {
+    "physical_ticks": 928716,
+    "pair_kernel_checks": 1086780,
+    "ordered_triples": 9659100,
+    "composable_triples": 5111646,
+    "covariance_checks": 352800,
+    "composition_conflicts": 0,
+    "engine_discrepancies": 0,
+    "kernel_discrepancies": 0
+  },
+  "scientific_stream_sha256": "0eb5f442458a1f021df1e1197cbbc5e87f9a7d2fbde06c24aaf43db3c3df1e26",
+  "claim": "Composition on genuine realized closing overlaps holds universally; off-overlap witnesses refute only unrestricted map-composition claims. No unconditional history-only settling claim."
+}
