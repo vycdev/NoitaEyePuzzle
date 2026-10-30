@@ -1,0 +1,136 @@
+{
+  "allocation_report": "|Arm|n|Q|corner|E|E8 low|\n|---|---:|---:|---:|---:|---:|\n|661_0|1|0|0|0|0|\n|661_1|1|0|0|0|0|\n|661_2|1|0|0|0|0|\n|661_3|1|0|0|0|0|\n|661_4|1|0|0|0|0|\n|680_0|1|0|0|0|0|\n|680_1|1|0|0|0|0|\n|680_2|1|0|0|0|0|\n|680_3|1|0|0|0|0|\n|680_4|1|0|0|0|0|\n|680_5|1|0|0|0|0|\n|680_6|1|0|0|0|0|\n|680_7|1|0|0|0|0|\n|680_8|1|0|0|0|0|\n|A|2|2|1|1|0|\n|B|1|1|1|1|1|\n|EMPTY|0|0|0|0|0|\n",
+  "empty_report": "|Arm|n|Q|corner|E|E8 low|\n|---|---:|---:|---:|---:|---:|\n|A|0|0|0|0|0|\n",
+  "faults_detected": {
+    "composition_direction": true,
+    "graph_rank": true,
+    "inequality_direction": true,
+    "label_edges": true,
+    "lag_shift": true,
+    "opening_edges": true,
+    "singleton_count": true,
+    "tuple_key_swap": true
+  },
+  "floor_boundaries": {
+    "closures": "below false, at/above true",
+    "extras": "below false, at/above true",
+    "noncommuting": "below false, at/above true",
+    "passages": "below false, at/above true",
+    "triangle_agreements": "below false, at/above true"
+  },
+  "full_allocation_expected": {
+    "661/K0": {
+      "E": 2,
+      "E8low": 1,
+      "Q": 3,
+      "corner": 2,
+      "n": 256
+    },
+    "661/R_4_3": {
+      "E": 0,
+      "E8low": 0,
+      "Q": 0,
+      "corner": 0,
+      "n": 256
+    },
+    "661/R_6_2": {
+      "E": 0,
+      "E8low": 0,
+      "Q": 0,
+      "corner": 0,
+      "n": 256
+    },
+    "661/R_6_3": {
+      "E": 0,
+      "E8low": 0,
+      "Q": 0,
+      "corner": 0,
+      "n": 256
+    },
+    "661/R_8_0": {
+      "E": 0,
+      "E8low": 0,
+      "Q": 0,
+      "corner": 0,
+      "n": 256
+    },
+    "680/S0_K0": {
+      "E": 2,
+      "E8low": 1,
+      "Q": 3,
+      "corner": 2,
+      "n": 256
+    },
+    "680/S0_R_6_1": {
+      "E": 0,
+      "E8low": 0,
+      "Q": 0,
+      "corner": 0,
+      "n": 256
+    },
+    "680/S0_R_6_3": {
+      "E": 0,
+      "E8low": 0,
+      "Q": 0,
+      "corner": 0,
+      "n": 256
+    },
+    "680/S0_R_8_0": {
+      "E": 0,
+      "E8low": 0,
+      "Q": 0,
+      "corner": 0,
+      "n": 256
+    },
+    "680/S0_R_8_1": {
+      "E": 0,
+      "E8low": 0,
+      "Q": 0,
+      "corner": 0,
+      "n": 256
+    },
+    "680/S3_K0": {
+      "E": 0,
+      "E8low": 0,
+      "Q": 0,
+      "corner": 0,
+      "n": 256
+    },
+    "680/S3_R_6_3": {
+      "E": 0,
+      "E8low": 0,
+      "Q": 0,
+      "corner": 0,
+      "n": 256
+    },
+    "680/S3x_K0": {
+      "E": 0,
+      "E8low": 0,
+      "Q": 0,
+      "corner": 0,
+      "n": 256
+    },
+    "680/S3x_R_6_3": {
+      "E": 0,
+      "E8low": 0,
+      "Q": 0,
+      "corner": 0,
+      "n": 256
+    }
+  },
+  "full_allocation_rows": 3584,
+  "graph_fixture": [
+    363,
+    111,
+    252
+  ],
+  "lag_hit_lags": [
+    1,
+    8,
+    9,
+    32,
+    33
+  ],
+  "limits": "The synthetic floor boundary tests exercise predicates; maps and cycles also require pilot and independent slow comparison.",
+  "status": "PASS"
+}

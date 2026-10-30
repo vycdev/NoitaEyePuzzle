@@ -1,0 +1,26 @@
+{
+  "utc": "2026-10-30T13:07:54.549234+00:00",
+  "original_start": "2026-10-30T12:54:49+00:00",
+  "seconds_remaining": 10014.450766,
+  "setup_seconds": 12.105815833085217,
+  "pilot_timings": {
+    "timings": {
+      "fast": 27.929768749978393,
+      "slow": 62.7936493329471,
+      "rebuild": 47.98349612497259
+    },
+    "total": 138.70734704099596
+  },
+  "pilot_reducer_timers": {
+    "physical": 8.46591862407513,
+    "reducers": 9.00681424816139,
+    "report": 0.0006760830292478204,
+    "row_stream": 23.34474054200109,
+    "slow_floor": 6.25218429195229
+  },
+  "remaining_packets": 3472,
+  "projected_remaining_seconds": 1730.8222908306634,
+  "doubled_plus_delivery_reserve_seconds": 4661.644581661327,
+  "release": true,
+  "calculation": "Per-packet fast discovery + reducer + physical replay, plus repeated row stream and 300 seconds regeneration/report allowance; doubled, then 1200 seconds delivery reserve. Pilot slow audit already complete."
+}
