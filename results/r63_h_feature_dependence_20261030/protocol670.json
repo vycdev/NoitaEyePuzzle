@@ -1,0 +1,71 @@
+{
+  "H_ORDER": [
+    "flatness",
+    "b",
+    "bc",
+    "T_b",
+    "T_bc",
+    "EW_raw",
+    "EW_b",
+    "EW_bc",
+    "C6",
+    "F_early",
+    "F_late",
+    "slope",
+    "E8",
+    "P8",
+    "first_event_H",
+    "rise"
+  ],
+  "allowed_inputs": [
+    "MAIN_CHECKPOINT.json",
+    "MAIN_ALLOCATION.json",
+    "GENERATED_MANIFEST.json",
+    "generated/main/jobs.json",
+    "generated/main/packets.jsonl",
+    "generated/main/rows.jsonl",
+    "worker621.cjs",
+    "reused611/vendor",
+    "reused611/machines599.cjs",
+    "reused611/constructions599.cjs",
+    "generated/public"
+  ],
+  "arms": [
+    "R_6_3",
+    "R_6_3_NULL",
+    "K0",
+    "LF4_TC6",
+    "QT_TC6_3",
+    "R_4_3",
+    "R_8_0"
+  ],
+  "bootstrap": {
+    "draws": 2000,
+    "method": "Whole-source block multinomial within fixed language/book/availability-pattern strata, resampling every available arm together. This additionally conditions on selected-arm allocation, preserves all original arm/language/book N. Recompute own corners, weighted tied ranks, pair Ns, constant columns and spectra each draw. Percentile .025/.975 conditional intervals. Undefined draws retained. Spectra/PR summarized separately by exact active column label set; no incompatible averaging.",
+    "seed": 67020261030
+  },
+  "cap_seconds": 10800,
+  "comparison": "Integers/strings/null exact; real-valued H absolute2e-9 and relative2e-10 tolerance for independently evaluated floating expressions. No fitted parameters, score, depth, placement, weights or gate credit.",
+  "controls": "Exact monotone/reverse/duplicate/orthogonal tied ranks; constants, INF, null, nonPSD pairwise example, rank deficiency. Actual serialized consumers reject tie-as-unique, null-as-zero, row alignment, feature/arm-swap mutants. Full16384-carrier-shaped coherent duplicate versus orthogonal instruments with corners and unequal allocations. Empty/no-corner/undefined/FAIL/runtime branches. One documented fix/rerun per distinct harness bug; unresolved repeats stop.",
+  "corners": "Each arm separately: five structural floors passages>=18, extras>=13, closures>=69 with no UNKNOWN cap, noncommuting>=119, triangle_agreements>=25 with zero triangle_failures; 45<=S2<=95; occupancy1_4<=6/144; occupancy5_8>=8/144. No paired intersection.",
+  "exposure": "Initial overly broad read of completed step644 report exposed its published placement section. No Eye arrays opened; placements excluded from code and analysis. This is an exposed descriptive census, with no retroactive freshness or blind claim.",
+  "pilot": "Metadata-only: round robin among first1024 complete source blocks, 8EN across3books and8FI across6books, spanning all9books; all available7arms. First4EN/4FI complete blocks for seed replay. Pilot remains in exposed census.",
+  "rank": "Tied midranks; INF is ordered positive infinity in one tied category; JSON null missing, never zero. Pairwise complete ranks have explicit pair N and no spectral interpretation. Complete-defined cohort excludes rows missing any non-absent H, removes only named constant columns, and is a PSD rank Gram matrix.",
+  "release": "Sensitivity PASS and twice measured full remaining forecast plus1200s reserve fits5400s target and10800s cap; never prune features or arms.",
+  "reserve_seconds": 1200,
+  "scopes": [
+    "all",
+    "en",
+    "fi"
+  ],
+  "source": "/Users/vycdev/code/NoitaEyePuzzle/results/r63_held_out_card_20261030",
+  "spectral": "Eigenvalues ascending, tolerance max(nrows,nfeatures)*machine_epsilon*max_eigenvalue; participation ratio trace(C)^2/trace(C^2). Descriptive spectral dimension only, never tests, entropy, multiplicity or bits.",
+  "start_utc": "2026-10-30T11:01:24+00:00",
+  "subsets": [
+    "overall",
+    "corner"
+  ],
+  "target_seconds": 5400,
+  "task": 670,
+  "validation": "All16384 own H/raw-lag two-route recounts and canonical archived comparison after own rows saved. Sixteen distinct blocks spanning nine books, at least8 complete, independent literal discovery/floors/graph/H and physical/null checks. Eight distinct complete source blocks fourEN/fourFI regenerated in empty owned storage,56packets. Separate rank/weight/matrix consumer reconstructs all primary matrices/spectra/statuses; full2000bootstrap and Markdown canonical replay."
+}

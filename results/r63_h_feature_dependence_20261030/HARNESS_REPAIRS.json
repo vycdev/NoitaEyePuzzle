@@ -1,0 +1,23 @@
+{
+  "formatting_bug_fixes": [
+    {
+      "failed_check": "git diff --cached --check: MATRICES.md:1117 and PAIRS.md:2629 extra blank at EOF",
+      "id": "F001",
+      "rerun": "FORMATTING_REPLAY.json:42independent primary consumers and canonical Markdown replay; three statistical JSON hashes unchanged.",
+      "single_fix": "Normalize EOF to one newline in both actual Markdown consumers and PAIRS writer.",
+      "status": "PASS"
+    }
+  ],
+  "numerical_or_logical_expectation_repairs": [],
+  "performance_bug_fixes": [
+    {
+      "after": "with np.load(...) as archive: arr={key:archive[key] for key in ('N','complete_N','masses')}",
+      "before": "arr=np.load(G/'bootstrap/draws.npz')",
+      "bug": "The new independent weight consumer retained a lazy NpzFile and read archive['N'] inside each pair loop, repeatedly decompressing the complete denominator array.",
+      "failed_attempt": "Owned session15597 interrupted with Ctrl-C, exit130; generated/weights_uncached.log preserved. It produced no PASS receipt and supplies no validation credit.",
+      "id": "W001",
+      "rerun": "One complete rerun from the beginning; result recorded in WEIGHT_RECONSTRUCTION.json and generated/weights.log. A repeated unresolved failure would stop completion.",
+      "single_fix": "Read N, complete_N and masses exactly once into an in-memory dictionary before the loops. Weight, corner, missingness and denominator calculations are unchanged."
+    }
+  ]
+}

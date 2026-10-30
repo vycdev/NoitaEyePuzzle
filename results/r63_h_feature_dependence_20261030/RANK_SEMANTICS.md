@@ -1,0 +1,5 @@
+# Rank and uncertainty semantics
+
+A tie is equality of the reconstructed frozen numeric value; cross-implementation floating comparison tolerance is not used as a fuzzy rank-tie rule. Positive infinity is one highest tied value, and JSON null contributes no rank. Pairwise ranks are recomputed on each pair's defined cohort. Complete-defined spectra require all sixteen coordinates, remove only named constants, and use the reported active Gram matrix. No pairwise matrix is projected to PSD.
+
+Bootstrap intervals are pointwise percentile descriptions under the fixed source/book/language/available-arm design. They are not simultaneous or selection-adjusted intervals for the strongest selected pairs. Undefined draws and exact active-feature labels remain explicit; participation ratios from different active sets are not averaged. Numerical rank uses the reported scale-dependent tolerance and can be limited by cohort size and resampled duplicate rows. None of these quantities counts independent tests, entropy, multiplicity corrections or distinguishable keys.

@@ -1,0 +1,8 @@
+{
+  "status":"DOCUMENTED_BOUNDARY_GAP",
+  "observed_shell_TMPDIR":"/var/folders/hm/mnf_m3g51_d_r70bwck_8pl40000gn/T/",
+  "affected_actions":"The two helper clang++ dynamic-library builds did not explicitly override shell TMPDIR. Compiler transient scratch locations were not logged; they may therefore have used macOS temporary storage outside the task directory.",
+  "known_retained_outputs":"All helper sources and libraries, research data, factory/public mirrors, Python/Node caches, logs, tables and bulk outputs are inside the task repository. Python/Node task modules explicitly set owned TMPDIR and cache locations.",
+  "response":"Disclosed in commentary and final report; reproduction clang++ command explicitly sets owned absolute TMPDIR and XDG_CACHE_HOME. No search, hash, removal or audit of external temporary files or other processes was attempted. No retroactive claim of complete compiler-temp confinement.",
+  "scientific_effect":"No change to the frozen source/card/statistics. The retained helper library is pinned in CENSUS_FREEZE.json and the generated manifest."
+}

@@ -1,0 +1,17 @@
+{
+  "bug": "F001: renderer left a second newline at EOF in MATRICES.md and PAIRS.md",
+  "canonical_Markdown_replay": true,
+  "failed_whitespace_receipt": [
+    "MATRICES.md:1117 new blank line at EOF",
+    "PAIRS.md:2629 new blank line at EOF"
+  ],
+  "independent_primary_cohorts": 42,
+  "scientific_rules_unchanged": true,
+  "single_fix": "rstrip before one trailing newline; same normalization in independent Markdown consumer",
+  "statistical_JSON_sha256_unchanged": {
+    "MATRICES_ALL.json": "749b9376a5cc8c6ee2cd5d40175511b003c9f9d7389a8c1619e816adbc7005eb",
+    "MATRICES_EN.json": "b51a01865f0d53d2acc631f6bbda8a674487b4d5036164c7d39c64499a751cae",
+    "MATRICES_FI.json": "8ddd50e5c72e8be082181634f2b710fa9e4f6dcb22193a12e14575534c32e44b"
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,13 @@
+{
+  "scientific_control_failures": 0,
+  "harness_numerical_repairs": [],
+  "runtime_forecasts": [
+    {"stage":"original pilot", "status":"RUNTIME_STOP", "used_seconds":2151.369066, "full_remaining_seconds":1947.456528924971, "source":"RELEASE_FIRST_FORECAST.json", "action":"No census released; identify duplicate validation and extra detector/bootstrap work."},
+    {"stage":"reuse completed audits; two numerical bootstrap consumers", "status":"RUNTIME_STOP", "used_seconds":2340.331142, "full_feature_seconds":450.6421431899071, "full_remaining_seconds":1037.7351858980255, "total_doubled_forecast_seconds":5615.801513796051, "source":"generated/forecast.log", "action":"No census released; compile serial integer graph counter."},
+    {"stage":"compiled graph", "status":"RUNTIME_STOP", "used_seconds":2452.015051, "full_feature_seconds":299.2350108548999, "full_remaining_seconds":886.3280535630183, "total_doubled_forecast_seconds":5424.671158126037, "source":"RELEASE_GRAPH_ONLY.json", "action":"No census released; compile serial raw counts while keeping Python floating arithmetic unchanged."},
+    {"stage":"compiled graph and raw counts", "status":"PASS", "used_seconds":2609.662363, "full_feature_seconds":146.20000031590462, "full_remaining_seconds":733.2930430240231, "total_doubled_forecast_seconds":5276.248449048046, "source":"RELEASE.json", "action":"Release complete required census.112pilot rows compare canonically exactly; own second feature route and all hand/rank consumers pass."}
+  ],
+  "limits_unchanged":{"target_seconds":5400,"cap_seconds":10800,"reserve_seconds":1200,"bootstrap_draws":2000},
+  "scientific_settings_unchanged":true,
+  "notes":"Timing stops are preserved, not scientific failures or model exclusions. No feature, arm, source, corner, rank, bootstrap or success rule was selected or pruned. The completed16source-block audit is used once with exact input/pilot equality. Canonical saved-draw report replay does not require a third numerical bootstrap computation. Only112canonical/literal rediscoveries are required, not an added all-carrier detector run. A nice launcher reported an unavailable additional own-priority adjustment while the compiler still completed successfully; no system setting or other process was changed."
+}
