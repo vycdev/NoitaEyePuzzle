@@ -1,0 +1,34 @@
+{
+  "harness_bug": "panel completion passed result.name as a keyword to stage(name, ...), causing TypeError after pilot numerical and serialized outputs were written",
+  "failed_stage": "initial pilot completion checkpoint",
+  "exception": "TypeError: stage() got multiple values for argument 'name'",
+  "failure_utc": "2026-10-30T09:57:05Z",
+  "repair": "Exclude the result's name field from stage keyword payload",
+  "fix_and_rerun_allowance_used_per_bug": 1,
+  "failed_receipts": "generated/failed_harness1/",
+  "failed_run_status": "EXCLUDED; replaced by same six-key pilot after controls rerun",
+  "scientific_model_or_panel_change": false,
+  "additional_pre_pilot_control": "Explicit N9-K0010 nonuniform fixed-reader control added; it is already inside the unchanged frozen full panel",
+  "second_harness_bug": {
+    "failed_stage": "forecast completion checkpoint, after passed pilot and empty consumer",
+    "failure_utc": "2026-10-30T09:58:10Z",
+    "exception": "TypeError: dict() got multiple values for keyword argument 'remaining_seconds'",
+    "cause": "forecast payload repeated the clock's remaining_seconds field",
+    "repair": "construct base clock dictionary, then update with payload; rename stage function parameter to stage_name",
+    "failed_receipts": "generated/failed_harness2/",
+    "fix_and_rerun_allowance_used": 1,
+    "scientific_model_or_panel_change": false
+  },
+  "runtime_logging_bug_count": 2,
+  "third_harness_issue": {
+    "issue": "pilot contained an assertion requiring zero scientific discrepancies, contrary to the requested sign-independent continuation rule",
+    "assertion_fired": false,
+    "repair": "remove the assertion; consumer integrity and feasibility determine continuation, while scientific discrepancies remain serialized results",
+    "fix_and_rerun_allowance_used": 1,
+    "retained_sequence": "archive the already completed initial pilot/full/consumer under generated/excluded_pre_gate_fix; rerun the same six-key pilot, empty consumer and forecast, then the entire unchanged full panel and consumer",
+    "blindness_claim": false,
+    "domain_or_sample_size_change": false,
+    "archive": "generated/excluded_pre_gate_fix/"
+  },
+  "total_harness_issues": 3
+}
