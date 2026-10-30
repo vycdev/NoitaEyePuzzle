@@ -1,0 +1,113 @@
+{
+  "step": 406,
+  "synthetic_only": true,
+  "stage_caps": [
+    1800,
+    2700,
+    2700,
+    4500,
+    900
+  ],
+  "source": "unchanged370/271 A+BE3 factory; source keyed trial406+, inherited internals frozen",
+  "canonical": "byte-copy381 K0 physical engine;172/cardv5 counters;368/382 floors;380 triangle",
+  "targets": {
+    "E8": 0.227,
+    "S2": 66,
+    "b": 110.9041095890411,
+    "F_early": 0.06060606060606061,
+    "F_late": 0.5151515151515151,
+    "log_rate_slope": 0.010473108393564188,
+    "R_early_over_R_flat": 0.4958886780518659
+  },
+  "floors": {
+    "passages": 18,
+    "extras": 13,
+    "max_offsets": 4,
+    "closures": 69,
+    "noncommuting": 119,
+    "triangle_agreements": 25
+  },
+  "pilot": {
+    "n": 8,
+    "en": 4,
+    "fi": 4,
+    "trials": [
+      406100000,
+      406100001,
+      406100007,
+      406100002,
+      406100008,
+      406100003,
+      406100009,
+      406100004
+    ],
+    "baseline_E8_band": [
+      0.38,
+      0.52
+    ],
+    "baseline_joint_min": 2,
+    "injected397_E8_max": 0.3,
+    "advance_E8_max": 0.35,
+    "advance_triangle_floor_min": 3
+  },
+  "main": {
+    "n": 32,
+    "en": 16,
+    "fi": 16,
+    "trials": [
+      406200006,
+      406200000,
+      406200007,
+      406200001,
+      406200008,
+      406200002,
+      406200015,
+      406200003,
+      406200016,
+      406200004,
+      406200017,
+      406200005,
+      406200024,
+      406200009,
+      406200025,
+      406200010,
+      406200026,
+      406200011,
+      406200033,
+      406200012,
+      406200034,
+      406200013,
+      406200035,
+      406200014,
+      406200042,
+      406200018,
+      406200043,
+      406200019,
+      406200044,
+      406200020,
+      406200051,
+      406200021
+    ],
+    "bootstrap": 2000,
+    "bootstrap_seed": 406300000,
+    "median_E8_max": 0.227,
+    "E8_reference_inside_central95": true,
+    "median_S2": [
+      55,
+      80
+    ],
+    "median_triangle_min": 25,
+    "conflicts": 0,
+    "joint_min": 10,
+    "marginal_and_b_reference_inside_central95": true
+  },
+  "power_injection": "eight affine relabellings of physical three-body397 witness; no natural-source or nine-body floor credit",
+  "null": "own isomorph blocks/histogram/opening/no-double preserving,2048 proposals, not mixing certified",
+  "verdicts": [
+    "STRUCTURED_ESCAPE",
+    "STRUCTURED_PARTIAL",
+    "NONE",
+    "FAILED_CONTROL"
+  ],
+  "recovery": "untested;98%+proven equivalence unchanged"
+}
