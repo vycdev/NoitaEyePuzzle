@@ -71,4 +71,6 @@ The final audit checks all23 older pins,10 step463 pins,6 task freeze pins, eigh
 
 Lane1 folds pending handoffs verbatim into IDEAS and deletes the pending copies, updates the five-sentence daily summary and README, and rebuilds/tests the existing research-map node. Administrative handoffs supply no new validation to476. No AGENTS growth, Eye/private-fixture/historical Eye-answer access, game/saves/login/download/install/contact/external research posting, other-clone write, unrelated-process intervention, settings or power/event-log access occurs. No SIGNAL, Tier2 promotion, actual-input authorization or recovery-gate credit follows.
 
+Delivery rebase folds **four** received handoffs468/470/472/474 verbatim, retaining their failed-control, incomplete-recount and descriptive-scope qualifications. This is administrative only and changes no476 scientific result. [Delivery receipt](../results/ciphertext_only_n11_constraint_discovery_20261030/DELIVERY_REBASE.json).
+
 NEXT: Replace the full deck tableau with lazy inverse-card path constraints, retaining exact tiny catalogue and posterior controls before a new N11 power pilot.

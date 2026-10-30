@@ -14308,3 +14308,53 @@ A fully frozen comparison reproduced both engines on eight fresh matched synthet
 | 468 | 1 | INCOMPLETE: pre-freeze candidate file authentication and partial synthetic arithmetic controls only; no historical classification or stopping census. | `notes/N9_CLASSIFIER_FULL_SAVED_RECONSTRUCTION_20261030.md` |
 
 All 146 authentication checks across 114 distinct sealed or manifest-listed files matched their recorded hashes. The independent reconstruction was not completed, so no conclusion about the 20 historical cases or recovery gate is justified.
+
+
+<!-- step476 fold sha256:5de6cc5ac0da860c222bf702ab8cf570608175e9166252a5af48d1ec1bcbbc9b path:notes/pending/step468_IDEAS_ROWS.md -->
+
+## Step476 received administrative handoff: step468_IDEAS_ROWS.md
+
+| Step | Tier | Result | Evidence |
+|---|---|---|---|
+| 468 | 1 | Saved 20-packet reconstruction: misses 3 NOISE/1 DISCOVERY; development 7/8 with one UNRESOLVED; rung 3/4 and four completed null rejections. Post-seal metadata and empty-resample repairs limit the freeze claim. | `notes/N9_CLASSIFIER_FULL_SAVED_RECONSTRUCTION_20261030.md` |
+
+The saved candidate data and stopping records were reconstructed, with 48/48 replay artifacts matching and all retained selected witnesses re-encrypting. The final field binding and empty-resample stopping convention were corrected after comparison, so this is not a clean prevalidated or blinded test and adds no owner-gate credit.
+
+
+<!-- step476 fold sha256:b3b95785f5b14135f1ee1baa4b08cfc10b56a4c23d2ffe93174f040a62d11d36 path:notes/pending/step470_IDEAS_ROWS.md -->
+
+## Step476 received administrative handoff: step470_IDEAS_ROWS.md
+
+| Tier | Idea / result | Evidence and limit |
+|---|---|---|
+| 1 | Independent step 462 source-dose recount | Saved 864 records across 18 group IDs; 261,335 comparisons agree, including first-return risk and recurrent lags, selection and FAILED_CONTROL. Pre-freeze end-to-end and semantic mutation rehearsals were incomplete, so this is not a fully validated independent audit; graph flags remain shared. |
+
+The saved pilot's three zero-dose arms copy NAT and have S2 96.5, so the mandatory control fails and no main groups were run. An independent symbol recount matches the saved numerical outcomes, but the missing pre-freeze end-to-end controls limit the audit's certification.
+
+
+<!-- step476 fold sha256:aadbd9f86feb084f85880b670301bcb2f5be98883888b2b76e47d6e3c8d44b83 path:notes/pending/step472_IDEAS_ROWS.md -->
+
+## Step476 received administrative handoff: step472_IDEAS_ROWS.md
+
+# Step 472 pending Tier 1 row
+
+| Status | Direction | Result | Evidence |
+|---|---|---|---|
+| UNKNOWN / incomplete | Independently recount first-return hazard and E1/W1, b/bc sensitivity | One authorized byte read matched SHA-256 but the exact `messages['E1']` projection raised KeyError; frozen abort rule forbade a second read. No target counts, seal, sensitivity or comparison. | notes/EYE_FIRST_HAZARD_INDEPENDENT_RECOUNT_20261030.md |
+
+The synthetic first-event and event-list counters agreed, including an early-to-late change, but the synthetic input failed to model the real target schema. The requested target recount remains unperformed; a fresh directed run should establish the public schema and complete all preaccess controls before any target read.
+
+Continuation: 18 artificial passage witnesses and 36 witness corruption checks pass, as do independent synthetic mask/table rebuild and mock fraction comparison. Target work remains blocked by the frozen no-second-read rule and absence of a cached target projection; no additional Eye access occurred.
+
+
+<!-- step476 fold sha256:d81b50e4b34cd82bcfb32f181a46ee27eb301f6157b706049c39000ac611c410 path:notes/pending/step474_IDEAS_ROWS.md -->
+
+## Step476 received administrative handoff: step474_IDEAS_ROWS.md
+
+The two levers moved repeat counts in opposite directions, and suffix edits preserved the full opening tree while reducing repeat counts substantially. No unknown readable text appeared; the fresh pilot failed its frozen reference control, so the main study was not run.
+
+|Tier|Hypothesis and expected observation|Test|Result|Numerical receipt|
+|---|---|---|---|---|
+|1|Structured keys plus prefix-preserving late suffix edits can jointly reach the Eye scalar corner while retaining six floors.|Frozen 20-cell, 8-group map; 10 × 16-group S2-only positive-dose calibrations; 8-group fresh pilot with own block nulls and independent physical replay.|UNCLEAR — FAILED_CONTROL at Stage 3; no main or family exclusion.|SUF endpoint S2 shifts−45.5/−68/−155.5/−259. Selected OR4/SUF.375,OR3/SUF.875,OR2/FULL.3125 pilot S2/E8=60/.4400,62.5/.2971,79.5/.2073; each joint 1/8 and corner 0/8. K0-NAT E8=.325054<.33 frozen floor. See [report](../KEY_SOURCE_TWO_LEVER_CORNER_20261030.md) and [receipts](../../results/key_source_two_lever_corner_20261030/VERDICT.json).|
+
+NEXT: Validate the K0-NAT pilot E8 window on 64 fresh language-balanced synthetic groups using the unchanged factories.
