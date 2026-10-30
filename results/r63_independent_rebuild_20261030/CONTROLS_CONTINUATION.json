@@ -1,0 +1,93 @@
+{
+  "status": "PARTIAL_PASS",
+  "fixture_audits": [
+    {
+      "trial": 632000000,
+      "arm": "K0",
+      "book": 5186,
+      "language": "en",
+      "characters": 1027,
+      "passages": 50
+    },
+    {
+      "trial": 632000000,
+      "arm": "R_6_3",
+      "book": 5186,
+      "language": "en",
+      "characters": 1027,
+      "passages": 44,
+      "null_exact": true,
+      "null_accepted": 69,
+      "null_attempts": [
+        1,
+        2,
+        2,
+        6,
+        1,
+        8,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "trial": 632000001,
+      "arm": "K0",
+      "book": 11940,
+      "language": "fi",
+      "characters": 1027,
+      "passages": 32
+    },
+    {
+      "trial": 632000001,
+      "arm": "R_6_3",
+      "book": 11940,
+      "language": "fi",
+      "characters": 1027,
+      "passages": 3,
+      "null_exact": true,
+      "null_accepted": 345,
+      "null_attempts": [
+        2,
+        1,
+        2,
+        3,
+        1,
+        3,
+        15,
+        1,
+        4
+      ]
+    }
+  ],
+  "normalized_books": 9,
+  "literal_triangle_boundary": [
+    24,
+    25
+  ],
+  "literal_S2_boundaries": [
+    44,
+    45,
+    95,
+    96
+  ],
+  "triangle_conflict_detected": true,
+  "closure_boundary": [
+    68,
+    69
+  ],
+  "closure_zero_budget": "UNKNOWN",
+  "empty_lag_opportunities": true,
+  "reference_identity_witness": {
+    "extras_without": 2,
+    "extras_with": 0,
+    "nc_without": 3,
+    "nc_with": 0
+  },
+  "no_new_cohorts": true,
+  "not_certified": [
+    "five reference passage identities under threshold-only input rule",
+    "all threshold and wrong-counter controls",
+    "complete actual finalizer"
+  ]
+}

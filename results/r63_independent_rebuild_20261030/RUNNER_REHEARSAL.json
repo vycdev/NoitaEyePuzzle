@@ -1,0 +1,83 @@
+{
+  "cases": [
+    {
+      "verdict": "EMPTY",
+      "n": 0
+    },
+    {
+      "verdict": "FAILED_CONTROL",
+      "n": 0
+    },
+    {
+      "verdict": "MISSING_ARM",
+      "n": 1
+    },
+    {
+      "verdict": "INCOMPLETE_NULL",
+      "n": 1,
+      "bounds": {
+        "best": {
+          "wins": 1,
+          "losses": 0,
+          "p": 0.5,
+          "difference": 1
+        },
+        "worst": {
+          "wins": 0,
+          "losses": 0,
+          "p": 1.0,
+          "difference": 0
+        }
+      }
+    },
+    {
+      "verdict": "CONTRAST_NOT_ESTABLISHED",
+      "n": 1,
+      "tests": [
+        {
+          "arm": "K0",
+          "wins": 0,
+          "losses": 0,
+          "p": 1.0
+        },
+        {
+          "arm": "null",
+          "wins": 0,
+          "losses": 0,
+          "p": 1.0
+        }
+      ]
+    },
+    {
+      "verdict": "REBUILD_CONTRAST_REPLICATES",
+      "n": 8,
+      "tests": [
+        {
+          "arm": "K0",
+          "wins": 8,
+          "losses": 0,
+          "p": 0.00390625
+        },
+        {
+          "arm": "null",
+          "wins": 8,
+          "losses": 0,
+          "p": 0.00390625
+        }
+      ]
+    }
+  ],
+  "preflight_failed_control": {
+    "status": "FAILED_CONTROL",
+    "generate": false
+  },
+  "preflight_exhausted": {
+    "status": "EXHAUSTED_BUDGET",
+    "generate": false
+  },
+  "preflight_model_mismatch": {
+    "status": "MODEL_MISMATCH",
+    "generate": false
+  },
+  "generated_cohorts": 0
+}
