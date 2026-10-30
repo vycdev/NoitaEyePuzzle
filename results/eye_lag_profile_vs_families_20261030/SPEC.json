@@ -1,0 +1,12 @@
+{
+  "bins": [[1,1],[2,2],[3,3],[4,4],[5,8],[9,16],[17,32],[33,64]],
+  "counter": "Nonempty original common prefix followed by mismatch; lag 1 starts after mismatch. Recurrent opportunities include every existing tick. First-event risk includes the first event and stops thereafter.",
+  "distance": "Sum over bins of the two-cell multinomial (binomial) deviance 2*[h log(h/(n p)) + (n-h) log((n-h)/(n(1-p)))], with zero log terms defined as zero. This is the joint multinomial deviance conditional on each bin's fixed occupancy opportunity count; first-event risk is separately reported. Each bin contribution is independently removable.",
+  "rates": "Pooled recurrent hits/opportunities; equal EN/FI weight via arithmetic mean of language-specific pooled rates; both saved samples are balanced and have equal exposures.",
+  "power": "Leave one group out of its own family, retain all groups of other family, recompute language-balanced rates and classify by smaller D. Ties split equally. Equal weight to two families and within each family EN/FI. Pass at >=0.70.",
+  "bands": "Nearest-rank 2.5%, 50%, 97.5% of individual group occupancy rates, not confidence intervals; saved samples balanced by language.",
+  "bootstrap": "2000 independent binomial draws per bin with Eye fixed recurrent opportunities and pooled p; seed 57220261030, NumPy default_rng; p=(1+number Dsim>=Deye)/2001. Reference assumes independent ticks and bins and fixed estimated rates, so descriptive, not calibrated to correlated group process. Empirical rank is (1+number group D>=Eye D)/(1+number groups), family rates fitted to all saved groups.",
+  "sensitivity": "Remove pair E1/W1 only; use same full-family reference and the pair-deleted Eye occupancy denominators. No refit to Eye.",
+  "verdict": "IF power < .70 NOT_SEPARABLE; control failure FAILED_CONTROL; otherwise LF4 p>=.05 and K0 p<.01 -> EYE_LAGS_FIT_LF4; K0 p>=.05 and LF4 p<.01 -> EYE_LAGS_FIT_K0; both p>=.05 -> EYE_LAGS_FIT_BOTH; both p<.01 -> EYE_LAGS_FIT_NEITHER; other combinations -> INDETERMINATE_THRESHOLD_GAP. Largest single D contribution names largest reduction; ties choose earlier bin.",
+  "scope": "Descriptive, no Eye key fit; LF4 and K0 source allocations differ, groups share books, group observations and return ticks are dependent. Results are conditional on saved groups."
+}

@@ -1,0 +1,254 @@
+{
+  "K0_expected": [
+    [
+      6523,
+      55296
+    ],
+    [
+      6954,
+      55296
+    ],
+    [
+      10242,
+      110592
+    ],
+    [
+      8286,
+      221184
+    ],
+    [
+      7658,
+      442368
+    ]
+  ],
+  "K0_observed": [
+    [
+      6523,
+      55296
+    ],
+    [
+      6954,
+      55296
+    ],
+    [
+      10242,
+      110592
+    ],
+    [
+      8286,
+      221184
+    ],
+    [
+      7658,
+      442368
+    ]
+  ],
+  "expected_declared_in": "EXPECTED.json before execution",
+  "eye": {
+    "E8": [
+      15,
+      66
+    ],
+    "drop_pair_expected": [
+      [
+        3,
+        140
+      ],
+      [
+        8,
+        140
+      ],
+      [
+        12,
+        280
+      ],
+      [
+        25,
+        560
+      ],
+      [
+        16,
+        1120
+      ]
+    ],
+    "drop_pair_observed": [
+      [
+        3,
+        140
+      ],
+      [
+        8,
+        140
+      ],
+      [
+        12,
+        280
+      ],
+      [
+        25,
+        560
+      ],
+      [
+        16,
+        1120
+      ]
+    ],
+    "expected_legacy": [
+      [
+        4,
+        144
+      ],
+      [
+        11,
+        144
+      ],
+      [
+        17,
+        288
+      ],
+      [
+        34,
+        576
+      ],
+      [
+        17,
+        1152
+      ]
+    ],
+    "first_event_expected": [
+      [
+        4,
+        140
+      ],
+      [
+        5,
+        124
+      ]
+    ],
+    "first_event_observed": [
+      [
+        4,
+        140
+      ],
+      [
+        5,
+        124
+      ]
+    ],
+    "observed_legacy": [
+      [
+        4,
+        144
+      ],
+      [
+        11,
+        144
+      ],
+      [
+        17,
+        288
+      ],
+      [
+        34,
+        576
+      ],
+      [
+        17,
+        1152
+      ]
+    ],
+    "sha256": "f1d9db4b9c6799bb8f144a04cd97393dcd6a150eff821bab7104165ae951dc0d"
+  },
+  "fixes": [],
+  "score_vector_checks": {
+    "K0": {
+      "groups_checked_all_64": 384,
+      "packet_sha256": "98da68d09bce05e98777d2be3065fdb3cea47e58018a9e711c7f95a10d320dc5",
+      "score_sha256": "300eb654c2e77a5df142b3bdb28ecf464389522f74875e0307e50f333e249330"
+    },
+    "LF4-TC6": {
+      "groups_checked_all_64": 32,
+      "packet_sha256": "9da14eee6030420532970cb46d8cf687cb8b4a5bbcca62f19b0a0cf4f6fed286",
+      "score_sha256": "b00241e7fb3848622f32bdce9ad3ab6691df53b450c5a997d9737bd463396b5e"
+    }
+  },
+  "status": "PASS",
+  "toys": [
+    {
+      "expected": {
+        "first_events": [
+          1
+        ],
+        "first_risk": [
+          1
+        ],
+        "hits": [
+          1,
+          3
+        ],
+        "opportunities": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "name": "returns_at_1_3_after_fork",
+      "observed": {
+        "first_events": [
+          1
+        ],
+        "first_risk": [
+          1
+        ],
+        "hits": [
+          1,
+          3
+        ],
+        "opportunities": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "expected": {
+        "first_events": [
+          2
+        ],
+        "first_risk": [
+          1,
+          2
+        ],
+        "hits": [
+          2
+        ],
+        "opportunities": [
+          1,
+          2,
+          3
+        ]
+      },
+      "name": "censored_first_at_2",
+      "observed": {
+        "first_events": [
+          2
+        ],
+        "first_risk": [
+          1,
+          2
+        ],
+        "hits": [
+          2
+        ],
+        "opportunities": [
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  ]
+}
