@@ -6,6 +6,10 @@ from pathlib import Path
 sys.dont_write_bytecode=True
 OUT=Path(__file__).resolve().parent;ROOT=OUT.parents[1];GEN=OUT/'generated';PY='/Users/vycdev/eyeloop/venv/bin/python'
 START=dt.datetime.fromisoformat('2026-10-30T00:43:02+00:00');CAP=14400
+try:
+ os.nice(10);_priority='own-process nice+10 applied'
+except PermissionError:_priority='own-process nice+10 denied by sandbox; inherited priority retained'
+with (OUT/'PRIORITY.jsonl').open('a') as _f:_f.write(json.dumps(dict(utc=dt.datetime.now(dt.timezone.utc).isoformat(),result=_priority))+'\n')
 ARMS=['NAT','M0','M1','M3','LATE','REFRAIN','AIM','PLANT']
 PLAUSIBLE={'NAT':True,'M0':False,'M1':False,'M3':False,'LATE':False,'REFRAIN':True,'AIM':False,'PLANT':False}
 def load(name,path):
@@ -66,10 +70,16 @@ def validate(qs,ss,arms,trials):
   if q.get('artificial'):continue
   assert tuple(map(len,q['S']))==C.LENGTHS
   assert tuple(C.lcp(a,b) for a,b in itertools.combinations(q['S'],2))==C.PREFIX
+  for h in q['H']:
+   x=q['S'][h['i']][h['start']:h['end']];y=q['S'][h['j']][h['other_start']:h['other_end']]
+   arrows=dict(zip(x,y));assert len(x)==len(y)==h['length'] and len(arrows)==len(set(arrows.values()))
+   assert all(arrows[a]==b for a,b in zip(x,y)) and sorted(map(list,arrows.items()))==h['arrows']
+   assert len(x)>=24 and len(x)-len(arrows)>=3 and 4*sum(a==b for a,b in zip(x,y))<=len(x)
   independent=C.independent_returns(q['S']);assert independent['lag_counts']==s['lag_counts'] and independent['opportunities']==s['opportunities']
   if q['control']:verify_null(q,by[q['parent_id'],q['trial']])
   else:
    assert q['histograms']==q['base_histograms'],'unigram drift'
+   assert [[collections.Counter(p)[a] for a in range(len(q['key']['read']))] for p in q['pt']]==q['histograms']
    for ct,pt in zip(q['S'],q['pt']):
     a,guards=I.scatter(q['key'],ct,mode='K0',decode=True);b,_=I.scatter(q['key'],pt,mode='K0');assert a==pt and b==ct and guards==0;chars+=len(pt)
    for a in range(len(q['key']['read'])):assert all(q['key']['actions'][a][p]!=q['key']['read'][a] for p in q['key']['read'])

@@ -1,0 +1,57 @@
+{
+  "arms": [
+    {
+      "id": "NAT",
+      "predicted_E8": 0.45,
+      "Q_profile": "A+BE3: repeated natural template, mandatory forks and3-symbol branch edits; expect common-run starts concentrated in first8, with later substitution breaks and motifs.",
+      "plausible": true
+    },
+    {
+      "id": "M0",
+      "predicted_E8": 0.25,
+      "Q_profile": "Independent exact-bag iid surrogate after frozen opening/fork and copied motifs; unprotected Q3 approximately (1-q)q^3 with q=sum_a p_i(a)p_j(a).",
+      "plausible": false
+    },
+    {
+      "id": "M1",
+      "predicted_E8": 0.3,
+      "Q_profile": "Exact-bag first-order conditional draws; Q3 follows product of two conditional continuation probabilities, no forced early shared background.",
+      "plausible": false
+    },
+    {
+      "id": "M3",
+      "predicted_E8": 0.4,
+      "Q_profile": "Exact-bag third-order conditional draws; longer within-language runs but no shared random draw beyond fixed openings/motifs.",
+      "plausible": false
+    },
+    {
+      "id": "LATE",
+      "predicted_E8": 0.2,
+      "Q_profile": "Draw gap uniformly9..16. Every pair has zero same-clock plaintext equality, and hence Q3=0, for lag1..gap; prefer original natural text after the protected constraint zone.",
+      "plausible": false
+    },
+    {
+      "id": "REFRAIN",
+      "predicted_E8": 0.4,
+      "Q_profile": "20-character template target from the existing natural root, repeated with exact-count variable fillers; Q3 favored at aligned formulaic positions and inherited motifs.",
+      "plausible": true
+    },
+    {
+      "id": "AIM",
+      "predicted_E8": 0.227,
+      "Q_profile": "Gap9, so Q3=0 atlags1..9. Choice motivated by three gap9 toy cells near.227; preserve the original natural continuation whenever exact counts allow. This is a design extrapolation, not a validated TC8 forecast.",
+      "plausible": false
+    },
+    {
+      "id": "PLANT",
+      "predicted_E8": 0.1,
+      "Q_profile": "Gap24; Q3=0 atlags1..24, leaving common-source restoration in the last8 primary clocks; known strong source-lateness power plant.",
+      "plausible": false
+    }
+  ],
+  "r": 3,
+  "frequency_rule": "Every arm retains every plaintext symbol count separately in each of9bodies, exact1027/867lengths and36prefix lengths; K0 actions/readers/deck identical within group.",
+  "motifs": "M0/M1/M3/REFRAIN preserve all historical motif positions and tokens. Late arms preserve whole motifs only when they start after24+gap; earlier copies may be broken and their floor cost is measured.",
+  "surrogate_rule": "Sequential sampling without replacement from each remaining bag. M1/M3 weights use same-book k-gram counts with.25 smoothing; these are count-conditioned Markov surrogates, not exact unconditioned Markov draws or exact k-gram-preserving shuffles.",
+  "prediction_scope": "Numerical predictions frozen before any pilot source draw; toy-to-TC8 extrapolations, not confidence intervals. Q profiles are structural constraints/formulas; realized64-lag Q is reported for every source."
+}

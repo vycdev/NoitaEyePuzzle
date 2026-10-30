@@ -16,7 +16,7 @@ function surrogate(base,arm,trial){
  const A=base.alphabet.length,r=E.rng('source',trial,arm),book=BOOKS.load()[trial%9],late=['LATE','AIM','PLANT'].includes(arm),gap=arm==='LATE'?9+r.below(8):arm==='AIM'?9:arm==='PLANT'?24:0;
  const frozen=base.pt.map((s,i)=>s.map((_,t)=>!late&&t<=OPEN[i]));
  // The same copied-book motif locations and literal motif tokens are protected.
- for(const e of base.baseline_events||base.events||[])for(let t=e.at;t<e.at+e.tokens.length;t++)frozen[e.body][t]=true;
+ for(const e of base.baseline_events||base.events||[])if(!late||e.at>24+gap)for(let t=e.at;t<e.at+e.tokens.length;t++)frozen[e.body][t]=true;
  const k=arm.startsWith('M')?+arm.slice(1):0,mm=k?model(book,k):null;
  for(let attempt=1;attempt<=1024;attempt++){
   const pt=base.pt.map((s,i)=>s.map((v,t)=>frozen[i][t]?v:null)),bags=base.pt.map(s=>hist(s,A));
@@ -33,7 +33,7 @@ function surrogate(base,arm,trial){
     const weights=options.map(a=>{
      let w=need.reduce((v,i)=>v*bags[i][a],1);
      if(mm)for(const i of need){const row=mm.get(pt[i].slice(Math.max(0,t-k),t).join(','));w*=((row?.[a]||0)+.25);}
-     if(late){const prefer=g.every(i=>base.pt[i][t]===a);w*=prefer?40:1;}
+     if(late){const prefer=g.every(i=>base.pt[i][t]===a);w*=prefer?(t>24+gap?1e9:40):1;}
      if(arm==='REFRAIN'){
       // Formulaic 20-character refrain, with frequency-conditioned variable fillers.
       const target=base.pt[0][25+(t%20)];w*=a===target?80:1;
@@ -51,11 +51,12 @@ function surrogate(base,arm,trial){
  throw Error('source-only feasibility cap '+arm+' trial '+trial);
 }
 function qprofile(pt,r=3){const starts=Array(64).fill(0),occupancy=Array(64).fill(0),runs=[],n=36;for(let i=0;i<9;i++)for(let j=i+1;j<9;j++){const d=R.lcp(pt[i],pt[j]);let L=1;while(d+L<Math.min(pt[i].length,pt[j].length)){if(pt[i][d+L]!==pt[j][d+L]){L++;continue;}const at=L;while(d+L<Math.min(pt[i].length,pt[j].length)&&pt[i][d+L]===pt[j][d+L])L++;const len=L-at;runs.push({i,j,start:at,length:len});if(len>=r&&at<=64)starts[at-1]++;for(let h=at;h<L&&h<=64;h++)occupancy[h-1]++;}}return {r,starts,rate:starts.map(x=>x/n),occupancy,runs};}
-const [src,dst,deadline]=process.argv.slice(2),jobs=JSON.parse(fs.readFileSync(src)),fd=fs.openSync(dst,'wx');let trial=null,base,key;
+function main(){const [src,dst,deadline]=process.argv.slice(2),jobs=JSON.parse(fs.readFileSync(src)),fd=fs.openSync(dst,'wx');let trial=null,base,key;
 for(const q of jobs){if(Date.now()/1000>=+deadline)throw Error('deadline');if(q.trial!==trial){base=SOURCE.editedSource({id:'TB3',trial:q.trial,source_trial:q.trial,key_trial:q.trial,m:16,level:3,c:.015673386});const k16=TC.makeKey({m:16,level:3,trial:q.trial,c:.015673386},base.alphabet.length);key=E.key('K0',BASE.key('RA12',k16,q.trial),q.trial);trial=q.trial;}
  const a=surrogate(base,q.id,q.trial),S=a.pt.map(p=>E.codec(key,p).out);R.eq(S.map(s=>s.length),R.LENGTHS);R.eq(S.flatMap((s,i)=>S.slice(i+1).map(t=>R.lcp(s,t))),R.PREFIX);
  for(let i=0;i<9;i++){R.eq(E.codec(key,S[i],true).out,a.pt[i]);R.assert(S[i].every((x,t)=>!t||x!==S[i][t-1]),'double');}
  const z={...q,control:false,language:q.trial%9<3?'en':'fi',book:base.book,S,pt:a.pt,key,H:D.detect(S).canonical,source_hash:sha(a.pt),base_source_hash:sha(base.pt),histograms:a.pt.map(s=>hist(s,base.alphabet.length)),base_histograms:base.pt.map(s=>hist(s,base.alphabet.length)),key_hash:sha(key),gap:a.gap,source_attempts:a.attempts,Q:qprofile(a.pt)};
  fs.writeSync(fd,JSON.stringify(z)+'\n');const nn=require('./block_null.cjs').draw(z);fs.writeSync(fd,JSON.stringify({...q,id:q.id+'_NULL',control:true,parent_id:q.id,language:z.language,book:z.book,S:nn.S,H:D.detect(nn.S).canonical,source_hash:z.source_hash,key_hash:z.key_hash,null_receipt:nn.null_receipt})+'\n');process.stderr.write(JSON.stringify({trial:q.trial,arm:q.id,attempts:a.attempts})+'\n');
 }
-fs.closeSync(fd);fs.writeFileSync(dst+'.IO.json',JSON.stringify([...seen].sort(),null,2)+'\n');
+fs.closeSync(fd);fs.writeFileSync(dst+'.IO.json',JSON.stringify([...seen].sort(),null,2)+'\n');}
+module.exports={surrogate,qprofile};if(require.main===module)main();

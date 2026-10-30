@@ -1,8 +1,8 @@
-On October 30, 2026, we tested how shared plaintext controls returns in a fixed deck cipher.
-The same time of plaintext reunion can still give different cipher returns because the deck visits different agreement sites.
-A formula that includes those sites predicted thirty-six small synthetic comparisons with a largest error below two tenths of a percentage point.
-Delaying the shared text shortened the observed overlap but did not impose a mathematical limit on its distinct labels.
-No unknown readable text appeared, and the next stage is a frozen comparison of eight source types.
+On October 30, 2026, we compared eight controlled source types while keeping the deck cipher fixed.
+A small-model formula showed why the timing of shared text alone cannot predict matching cipher symbols.
+The pilot produced sixty-four synthetic originals and their matched controls, all passing physical and frequency checks.
+The baseline return score fell just below the required range, so the mandatory rule stopped the larger experiment even though the late-source control worked.
+No unknown readable text appeared, and no Eye input or key was fitted.
 
 
 
@@ -10,8 +10,8 @@ No unknown readable text appeared, and the next stage is a frozen comparison of 
 
 |Date / Tier / ID|Hypothesis and test|Result and limits|
 |---|---|---|
-|2026-10-30 / Tier1 /398-controls|Fixed K0 source study with full disk/report rehearsal.|PASS:4 verdict branches,12 rejected corruptions,2 physical baseline packets.|
-|2026-10-30 / Tier1 /398-theory|Q alone predicts return timing; exact toy law and independent simulation.|UNCLEAR for source forecasting: same-Q E8 differs1/6. Augmented kernel max heldout error.001761714 over36cells;5,184 exhaustive legal N5/A2 banks and165,888 physical paths pass. No Eye or recovery credit. [Report](K0_SOURCE_SIDE_LATENESS_20261030.md).|
+|2026-10-30 / Tier1 /398-theory|Q predicts K0 lateness; finite legal-key toys and exact source expectation.|UNCLEAR: Q alone insufficient, same-Q E8 differs1/6; augmented boundary kernel max error.001761714 over36cells; exact audit passes.|
+|2026-10-30 / Tier1 /398-source|Eight exact-frequency source arms under fixed K0,8balanced groups each and own block nulls; main gated on baseline and.10 shift.|FAILED_CONTROL: baseline E8.378406709 <.38; plant mean shift−.197626976 with bootstrap95[−.293634192,−.085961687].64original/64null replay pass;0main groups. Pilot AIM/PLANT E8.1572/.1789 butS218/21,joint2/0of8. No Eye read, readable unknown text, exclusion or recovery credit. [Report](K0_SOURCE_SIDE_LATENESS_20261030.md).|
 
 ## Step391 equal-plaintext value — October30,2026
 
@@ -13311,4 +13311,16 @@ In 64 fresh balanced synthetic groups, no K0 original or own null simultaneously
 | 396 | 1 | Saved-packet post-divergence run-length census | PILOT STOP: sealed physical replay disagreed with saved ciphertext; no 384-packet census, medians or gate credit. Diagnostic repair passed 48 same pilot originals but was not sealed or regraded. |
 
 The saved packet files authenticated, and independent run counters passed exhaustive small tests and planted-length instruments. The sealed physical replay carried a temporary guard swap into the later deck action, so the required fail-closed rule stopped the census; a separate repair is only diagnostic.
+
+
+
+<!-- step398 administrative fold: step400_IDEAS_ROWS.md; sha256:4e5fb90efc35e1fe68bea3310b02993b2a006cc5540b3d89c1d0127798fb7940 -->
+
+# Step 400 pending Tier 1 row
+
+| Task | Status | Evidence | Scope |
+|---|---|---|---|
+| Independent AS8/EQ8 pilot rebuild | INCOMPLETE | 82,816 toy arm/key/word cases; 4,096 face relabeling cases; historical comparison not run | Preparation only; physical routes share action/reader selection, so no independent pilot claim or gate credit. |
+
+The toy controls agree after correcting an action-ejection bug and a mistaken fixture expectation. The historical eight-group reproduction, nulls, support counting, sealed comparison and full regeneration remain unimplemented and unrun; no readable unknown text appeared.
 
