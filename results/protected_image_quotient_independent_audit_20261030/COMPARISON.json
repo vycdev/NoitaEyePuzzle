@@ -1,0 +1,140 @@
+{
+  "bounds_2048_8192": {
+    "N3_unequal": {
+      "component_size": 6,
+      "formula": "(1 - 1/9^2)^floor(h/2)",
+      "max_distance_to_identity": 2,
+      "scope": "valid upper bound for TV(full endpoint, uniform reachable component); lower=0; paths padded with self proposals"
+    },
+    "N3_zero": {
+      "component_size": 4,
+      "formula": "(1 - 1/9^2)^floor(h/2)",
+      "max_distance_to_identity": 2,
+      "scope": "valid upper bound for TV(full endpoint, uniform reachable component); lower=0; paths padded with self proposals"
+    },
+    "N4_disconnected": {
+      "component_size": 1,
+      "formula": "0",
+      "max_distance_to_identity": 0,
+      "scope": "valid upper bound for TV(full endpoint, uniform reachable component); lower=0; paths padded with self proposals"
+    },
+    "N4_empty": {
+      "component_size": 24,
+      "formula": "(1 - 1/16^3)^floor(h/3)",
+      "max_distance_to_identity": 3,
+      "scope": "valid upper bound for TV(full endpoint, uniform reachable component); lower=0; paths padded with self proposals"
+    },
+    "N5_boundary": {
+      "component_size": 72,
+      "formula": "(1 - 1/25^4)^floor(h/4)",
+      "max_distance_to_identity": 4,
+      "scope": "valid upper bound for TV(full endpoint, uniform reachable component); lower=0; paths padded with self proposals"
+    },
+    "N5_fixed": {
+      "component_size": 18,
+      "formula": "(1 - 1/25^3)^floor(h/3)",
+      "max_distance_to_identity": 3,
+      "scope": "valid upper bound for TV(full endpoint, uniform reachable component); lower=0; paths padded with self proposals"
+    },
+    "N6_overlap": {
+      "component_size": 192,
+      "formula": "(1 - 1/36^5)^floor(h/5)",
+      "max_distance_to_identity": 5,
+      "scope": "valid upper bound for TV(full endpoint, uniform reachable component); lower=0; paths padded with self proposals"
+    },
+    "N6_unequal_lifts": {
+      "component_size": 360,
+      "formula": "(1 - 1/36^5)^floor(h/5)",
+      "max_distance_to_identity": 5,
+      "scope": "valid upper bound for TV(full endpoint, uniform reachable component); lower=0; paths padded with self proposals"
+    }
+  },
+  "carrier_checks": {
+    "N3_unequal": {
+      "cap3_success_h0_h1_h2": [
+        "1183/1458",
+        "469/729",
+        "2569/4374"
+      ],
+      "global_P_tv": "0",
+      "stationary_packet_tv": "5/9"
+    },
+    "N3_zero": {
+      "cap3_success_h0_h1_h2": [
+        "931/1728",
+        "6517/15552",
+        "49343/139968"
+      ],
+      "global_P_tv": "0",
+      "stationary_packet_tv": "0"
+    },
+    "N4_disconnected": {
+      "cap3_success_h0_h1_h2": [
+        "361/729",
+        "361/729",
+        "361/729"
+      ],
+      "global_P_tv": "1/2",
+      "stationary_packet_tv": "1/2"
+    },
+    "N4_empty": {
+      "cap3_success_h0_h1_h2": [
+        "49/64",
+        "49/64",
+        "49/64"
+      ],
+      "global_P_tv": "0",
+      "stationary_packet_tv": "0"
+    },
+    "N5_boundary": {
+      "cap3_success_h0_h1_h2": [
+        "19/27",
+        "98/135",
+        "2507/3375"
+      ],
+      "global_P_tv": "0",
+      "stationary_packet_tv": "1/6"
+    },
+    "N5_fixed": {
+      "cap3_success_h0_h1_h2": [
+        "1",
+        "1",
+        "1"
+      ],
+      "global_P_tv": "0",
+      "stationary_packet_tv": "0"
+    },
+    "N6_overlap": {
+      "cap3_success_h0_h1_h2": [
+        "1",
+        "143/144",
+        "80/81"
+      ],
+      "global_P_tv": "0",
+      "stationary_packet_tv": "3/28"
+    },
+    "N6_unequal_lifts": {
+      "cap3_success_h0_h1_h2": [
+        "676/729",
+        "641/729",
+        "3671/4374"
+      ],
+      "global_P_tv": "0",
+      "stationary_packet_tv": "5/9"
+    }
+  },
+  "deviations": [],
+  "inputs_sha256": {
+    "EXACT.json": "2dc2aa22fd3784d27396e362ca5943add1f3e684514a9f120d0b9c68d763af0f",
+    "NUMERICAL_CERTIFICATE.json": "6d8c3064571685c5df22eb1139226d4e0f56a66e359ae25407f94886cdc31752",
+    "PROTOCOL.json": "3cf9d77888791e65b288029137df2173af5dc581f5a2b2b7fb6e08a495e89bab",
+    "QUOTIENT_ARGUMENT.md": "251295eb16ef69475d0d902cdb1c09cc039b625c1d9bde8f5ca24930578f9965",
+    "SCHEMAS.json": "f7118b0017e149b8302d2e73307aed71aecfcc513eebc1b8ddfd3eab623ace05",
+    "carriers.py": "1c0d4d59a8943e1a7f3b412eef779c7ed5dce24fe56acfeb00c2dd60b6867f0c",
+    "exact.py": "f06282225574fc4fdd5f4e721e5bcd2ddd7c64bede0b282bc290f5fed609e5cc",
+    "quotient.py": "e49adcdbc178b50884062f4efb3ad9e9512174824204cdd1ae709d3908c56daf",
+    "reference.py": "5cc9dbe82df3550ca5e672c7756e664d1b5cae325520a5b338e1fbcb949d152b"
+  },
+  "limitations": "numerical floating-point certificate error envelopes were read and authenticated but their full rounding derivation has not been independently verified; explicit graph contraction bounds are independent and may be loose",
+  "positive_cap_bound_proved": "3*(3/4)^100000 < 3*2^-1022, for all positive per-body ideal and floor success probabilities, since each >=1/4"
+}
