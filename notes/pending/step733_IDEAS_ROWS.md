@@ -1,0 +1,3 @@
+| 2026-10-30 / Tier 1 / 733 | Author-disjoint public-book R63/K0 replication | INCOMPLETE: frozen 12 author-disjoint books (6 EN, 6 FI) acquired and exceed 50,000 normalized characters; 84/84 inherited closure pins match. Adapter proof, independent pre-pilot controls, pilot and 1,024-pair main remain outstanding; no C5 result or recovery credit. [Report](../R63_AUTHOR_DISJOINT_REPLICATION_20261030.md). |
+
+Twelve public books were acquired from twelve authors outside the earlier author set, but the synthetic comparison was not run. The copied factory must pass the historical object comparison and the full pre-pilot instrument controls before any pilot or main results can be interpreted.
