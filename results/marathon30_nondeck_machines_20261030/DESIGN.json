@@ -1,0 +1,41 @@
+{
+  "arms": [
+    "DICE24",
+    "HARP83",
+    "LOCK18",
+    "DUET83"
+  ],
+  "candidate": "Original corner count strictly exceeds both K0 and own null, and original joint count>=K0.",
+  "corner": "six floors jointly AND45<=S2<=95 AND(E8<=.30 OR(occ1_4<=6/144 AND occ5_8>=8/144))",
+  "host": "Multi-voice for all retained coupled-voice arms; register representation is not a transitive83 action. All embed as intransitive block permutations; no representation-independent new family claim.",
+  "main_base": 523100000,
+  "main_floor_kill": "Original zero joints when K0 has >=n/4 joints; pilot floor kill always precedes main.",
+  "main_n": 32,
+  "null_reach": "At least one original joint hit AND own null joint rate>=K0 AND(null median S2 in45..95 OR null median onset leg). This conservative partial-OR null rule includes full corners and prevents a reproduced PARTIAL from being promoted.",
+  "partial": "Original joint count>=K0 AND median S2 in band but median onset absent; OR all six floor medians pass AND median S2 in band AND median onset passes AND original corner_count=0.",
+  "pilot_base": 523010000,
+  "pilot_kills": "Drop originals with doubles; drop original joint_count=0 when paired K0 joint_count>=2. No retuning.",
+  "pilot_n": 8,
+  "power": "8 paired K0 vs own protected-block null; exact two-sided sign-flip p<=.05 on joint-floor indicator OR noncommuting count. Two declared sensitivity endpoints, no arm optimization.",
+  "source": "Verbatim step511/475 TB3/A+BE3, level3; source/key trials >=523000000, EDIT_NAMESPACE523000000; fixed public prototypes per language, fresh D and common reset.",
+  "undefined": "Undefined E8 fails its branch; occupancy alternative still allowed. Median of defined E8 values, count undefined separately.",
+  "verdict_order": [
+    "DOUBLES_KILL",
+    "FLOOR_KILL",
+    "NULL_REACHES",
+    "CANDIDATE",
+    "PARTIAL",
+    "NONE"
+  ],
+  "weight_rule": {
+    "CANDIDATE": "host+3, Heavy-2, next-largest-other-1",
+    "DOUBLES_KILL": "none specified",
+    "FAILED_CONTROL": "none",
+    "FLOOR_KILL": "none specified",
+    "NONE": "Heavy+1, Unknown-1",
+    "NO_COVARIANT_ARM": "Heavy+1, Unknown-1",
+    "NULL_REACHES": "none",
+    "PARTIAL": "host+1, Heavy-1",
+    "UNPOWERED": "none"
+  }
+}

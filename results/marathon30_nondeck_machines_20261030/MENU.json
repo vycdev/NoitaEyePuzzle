@@ -1,0 +1,387 @@
+{
+  "count": 12,
+  "menu": [
+    {
+      "citations": [
+        {
+          "excerpt": "| 2026-10-29 / Tier1 / IM12-O5 | Regular nonabelian mode bundle: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | NOT RUN;0packets | UNCLEAR / UNTESTED;0executions,0negative coverage | Scoped-new exact mechanism; Old translation/dihedral necessary restrictions act on all83 labels; here a regular nonabelian42-point block and independent41-point block are coupled by a fixed low-conductance action. No exact two-block law found. |",
+          "line": 4068,
+          "path": "notes/IDEAS.md"
+        },
+        {
+          "excerpt": "|2026-10-30 / Tier1 / IM29-BRAID|P=(0..20), Q=(20..40); T_a=P^(a+1) Q^((a+1)^2), inverse on second rail.|Exact N\u00b2 natural K/order0 law,9 books; primary8 lags additionally arbitrary-precision rational; no physical groups.|NOTHING for the frozen screen: 0.032516612\u21920.032781387, ratio1.008143; isolated E[S2]=37.766; ratio<1.5. [Report](../MARATHON29_RISING_ONSET_20261030.md)|Scoped new; nearest IM12-O5 / IM26-SF; surrogate only, not a natural-prose exclusion.|",
+          "line": 14836,
+          "path": "notes/IDEAS.md"
+        },
+        {
+          "excerpt": "|2026-10-30 / Tier1 / IM29-D41|State g=(x,p) in dihedral D41, g*h=(x+(-1)^p*y,p xor q). Emit D[g*(a,0)], update g<-g*(a,1). Labels82 fixed/unused.|Exact N\u00b2 natural K/order0 law,9 books; primary8 lags additionally arbitrary-precision rational; no physical groups.|NOTHING for the frozen screen: 0.022447876\u21920.021993208, ratio0.979746; isolated E[S2]=25.402; ratio<1.5. [Report](../MARATHON29_RISING_ONSET_20261030.md)|Extension; nearest IM12-O5 / IM28-SUM83; surrogate only, not a natural-prose exclusion.|",
+          "line": 14842,
+          "path": "notes/IDEAS.md"
+        }
+      ],
+      "covariance": "Fixed blockwise left maps; proved in THEORY.md.",
+      "eligibility": "proved covariant; exact forecast then rank",
+      "exact_rule": "Three independent regular S4 voices (24 labels each) plus C11. Readers in even S4 elements; every input right-multiplies every S4 voice by a public seeded odd permutation. C11 steps are 3..8. Letter routes are fixed.",
+      "host": "Multi-voice",
+      "id": "DICE24",
+      "key_bits": {
+        "deduced_bits": 0,
+        "experiment_D_seed_support_max_bits": 32,
+        "mechanical_output_lookup": 413.8993006704089,
+        "secret_action_bits": 0,
+        "secret_initial_bits": 0
+      },
+      "kind": "non-deck mechanical registers",
+      "nearest_prior": "IM12-O5",
+      "new_scoped": true,
+      "parameters": "N83, A27/30; all public rule coefficients fixed here. Four eligible prototypes use seed SHA256([523000000,prototype,id,A,null]); exact tables in PROTOTYPES.json. Unselected formula rows are catalogue proposals, no whole-group coverage.",
+      "persona": "Tabletop polyhedral dice-table designer"
+    },
+    {
+      "citations": [
+        {
+          "excerpt": "| 2026-10-29 / Tier1 / IM12-O2 | Rectangular mode shears: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | NOT RUN;0packets | UNCLEAR / UNTESTED;0executions,0negative coverage | Scoped-new exact mechanism; Old affine two-register shear changes source registers/readout. These are nonlinear keyed row/column tables acting as full site permutations with puncture cycle walking. |",
+          "line": 4065,
+          "path": "notes/IDEAS.md"
+        },
+        {
+          "excerpt": "|2026-10-30 / Tier1 / IM29-WARD40|On 5x8 rail cells do x+=((a+1)y^2+a) mod5, y+=((a+3)x^2+a) mod8, x+=((a+5)y+a^2) mod5; fix site40; inverse second rail.|Exact N\u00b2 natural K/order0 law,9 books; primary8 lags additionally arbitrary-precision rational; no physical groups.|NOTHING for the frozen screen: 0.027239858\u21920.030673926, ratio1.126068; isolated E[S2]=33.162; ratio<1.5. [Report](../MARATHON29_RISING_ONSET_20261030.md)|Extension; nearest IM12-O2; surrogate only, not a natural-prose exclusion.|",
+          "line": 14838,
+          "path": "notes/IDEAS.md"
+        }
+      ],
+      "covariance": "State-dependent right multiplier: no universal covariance proof; exhaustive N7..9 continuation-tree counterexample scheduled.",
+      "eligibility": "no proof; scheduled finite product-tree check, not admitted to packets",
+      "exact_rule": "Four square orientations q_j in D4. For input a, j=a mod4, update q_j <- q_j*q_(j+1)*h_a. Emit the first A labels of a cyclic 83-list shifted by sum(8^j*q_j)+2a; move a repeated previous label to first unused site.",
+      "host": "Unknown non-deck",
+      "id": "DICE_NEIGHBOR",
+      "key_bits": {
+        "deduced_bits": 0,
+        "experiment_D_seed_support_max_bits": 32,
+        "mechanical_output_lookup": 413.8993006704089,
+        "secret_action_bits": 0,
+        "secret_initial_bits": 0
+      },
+      "kind": "non-deck mechanical registers",
+      "nearest_prior": "IM12-O2",
+      "new_scoped": true,
+      "parameters": "N83, A27/30; all public rule coefficients fixed here. Four eligible prototypes use seed SHA256([523000000,prototype,id,A,null]); exact tables in PROTOTYPES.json. Unselected formula rows are catalogue proposals, no whole-group coverage.",
+      "persona": "Tabletop polyhedral dice-table designer"
+    },
+    {
+      "citations": [
+        {
+          "excerpt": "|IM28-TAB83|seed-generated 83-state transition rows; nearest IM10-OA previous-output size autokey; U1_register1.|new scoped; BUILT.|",
+          "line": 14732,
+          "path": "notes/IDEAS.md"
+        }
+      ],
+      "covariance": "Arbitrary output-feedback rows: exhaustive N7..9 check scheduled.",
+      "eligibility": "no proof; scheduled finite product-tree check, not admitted to packets",
+      "exact_rule": "State is last two output coordinates (u,v). Public row T[u,v] is a seeded ordered sample of A distinct labels excluding v; emit T[u,v][a], shift (u,v)<-(v,output).",
+      "host": "Unknown non-deck",
+      "id": "DICE_ECHO",
+      "key_bits": {
+        "deduced_bits": 0,
+        "experiment_D_seed_support_max_bits": 32,
+        "mechanical_output_lookup": 413.8993006704089,
+        "secret_action_bits": 0,
+        "secret_initial_bits": 0
+      },
+      "kind": "non-deck mechanical registers",
+      "nearest_prior": "IM28-TAB83",
+      "new_scoped": false,
+      "parameters": "N83, A27/30; all public rule coefficients fixed here. Four eligible prototypes use seed SHA256([523000000,prototype,id,A,null]); exact tables in PROTOTYPES.json. Unselected formula rows are catalogue proposals, no whole-group coverage.",
+      "persona": "Tabletop polyhedral dice-table designer"
+    },
+    {
+      "citations": [
+        {
+          "excerpt": "| 2026-10-29 / Tier1 / IM12-O5 | Regular nonabelian mode bundle: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | NOT RUN;0packets | UNCLEAR / UNTESTED;0executions,0negative coverage | Scoped-new exact mechanism; Old translation/dihedral necessary restrictions act on all83 labels; here a regular nonabelian42-point block and independent41-point block are coupled by a fixed low-conductance action. No exact two-block law found. |",
+          "line": 4068,
+          "path": "notes/IDEAS.md"
+        },
+        {
+          "excerpt": "|2026-10-30 / Tier1 / IM29-BRAID|P=(0..20), Q=(20..40); T_a=P^(a+1) Q^((a+1)^2), inverse on second rail.|Exact N\u00b2 natural K/order0 law,9 books; primary8 lags additionally arbitrary-precision rational; no physical groups.|NOTHING for the frozen screen: 0.032516612\u21920.032781387, ratio1.008143; isolated E[S2]=37.766; ratio<1.5. [Report](../MARATHON29_RISING_ONSET_20261030.md)|Scoped new; nearest IM12-O5 / IM26-SF; surrogate only, not a natural-prose exclusion.|",
+          "line": 14836,
+          "path": "notes/IDEAS.md"
+        },
+        {
+          "excerpt": "|2026-10-30 / Tier1 / IM29-D41|State g=(x,p) in dihedral D41, g*h=(x+(-1)^p*y,p xor q). Emit D[g*(a,0)], update g<-g*(a,1). Labels82 fixed/unused.|Exact N\u00b2 natural K/order0 law,9 books; primary8 lags additionally arbitrary-precision rational; no physical groups.|NOTHING for the frozen screen: 0.022447876\u21920.021993208, ratio0.979746; isolated E[S2]=25.402; ratio<1.5. [Report](../MARATHON29_RISING_ONSET_20261030.md)|Extension; nearest IM12-O5 / IM28-SUM83; surrogate only, not a natural-prose exclusion.|",
+          "line": 14842,
+          "path": "notes/IDEAS.md"
+        }
+      ],
+      "covariance": "Fixed blockwise left maps; proved.",
+      "eligibility": "proved covariant; exact forecast then rank",
+      "exact_rule": "Regular H27, S4 and D16 voices on 27+24+32 labels. H27 readers have x=0 and updates x!=0; S4 even readers/odd updates; D16 rotation readers/reflection updates. All three advance on every letter.",
+      "host": "Multi-voice",
+      "id": "HARP83",
+      "key_bits": {
+        "deduced_bits": 0,
+        "experiment_D_seed_support_max_bits": 32,
+        "mechanical_output_lookup": 413.8993006704089,
+        "secret_action_bits": 0,
+        "secret_initial_bits": 0
+      },
+      "kind": "non-deck mechanical registers",
+      "nearest_prior": "IM12-O5",
+      "new_scoped": true,
+      "parameters": "N83, A27/30; all public rule coefficients fixed here. Four eligible prototypes use seed SHA256([523000000,prototype,id,A,null]); exact tables in PROTOTYPES.json. Unselected formula rows are catalogue proposals, no whole-group coverage.",
+      "persona": "Mechanical theatre cue-drum builder"
+    },
+    {
+      "citations": [
+        {
+          "excerpt": "|2026-10-29 /Tier1 /141-pilot|BE(3) lowers TC E8 while keeping structure.|32 paired TB3/T0, namespace141000000, balanced EN/FI; inherited one-sided tie/continuity MW; every structure item>=4/32.|PASS U297,p=.001986136; E8 medians.471217/.583890; both structure28,30,32,27,30,20; TB3 b median147.667. Descriptive paired sign p=.0550921.|Binding MW passes; sign test supplies no separate significance claim; all saved checks precede fresh draws.|",
+          "line": 3856,
+          "path": "notes/IDEAS.md"
+        },
+        {
+          "excerpt": "| 2026-10-29 / Tier 1 / RSC-U2_3x5-R1 | Repetition dose calibrates median passage count near 18. | Frozen ladder 24/dose; nearest full-dose median, lower-dose tie break. | UNCLEAR / outside passage range:chosen dose 0.15, median 0; total gate 4/16 STOP. | No full fingerprint or Eye comparison; R2 k11 valid 11/24, k16 valid 0/24;[ladder](../results/repetition_structure_catalogue_20261029/CALIBRATION.json). |",
+          "line": 5114,
+          "path": "notes/IDEAS.md"
+        },
+        {
+          "excerpt": "| 2026-10-29 / Tier 1 / RSC-U2_3x5-R2 | Repetition dose calibrates median passage count near 18. | Frozen ladder 24/dose; nearest full-dose median, lower-dose tie break. | UNCLEAR / outside passage range:chosen dose 2, median 0; total gate 4/16 STOP. | No full fingerprint or Eye comparison; R2 k11 valid 11/24, k16 valid 0/24;[ladder](../results/repetition_structure_catalogue_20261029/CALIBRATION.json). |",
+          "line": 5115,
+          "path": "notes/IDEAS.md"
+        }
+      ],
+      "covariance": "Carry-dependent banks: exhaustive N7..9 check scheduled.",
+      "eligibility": "no proof; scheduled finite product-tree check, not admitted to packets",
+      "exact_rule": "Three cue counters mod7,11,13; input a increments counter a mod3 by 1+floor(a/3), with overflow adding one to the next counter. Bank is cyclic coordinates 2a+q0+7q1+77q2 mod83; replace previous-coordinate collision with first unused coordinate.",
+      "host": "Unknown non-deck",
+      "id": "CUE_ODOM",
+      "key_bits": {
+        "deduced_bits": 0,
+        "experiment_D_seed_support_max_bits": 32,
+        "mechanical_output_lookup": 413.8993006704089,
+        "secret_action_bits": 0,
+        "secret_initial_bits": 0
+      },
+      "kind": "non-deck mechanical registers",
+      "nearest_prior": "U2",
+      "new_scoped": true,
+      "parameters": "N83, A27/30; all public rule coefficients fixed here. Four eligible prototypes use seed SHA256([523000000,prototype,id,A,null]); exact tables in PROTOTYPES.json. Unselected formula rows are catalogue proposals, no whole-group coverage.",
+      "persona": "Mechanical theatre cue-drum builder"
+    },
+    {
+      "citations": [
+        {
+          "excerpt": "|2026-10-30 / Tier1 / IM23-PA2|Parity-alternating action atlas; extension; closest IM10-TI interleaved decks; IM16-PR prism relay|Catalogue only|UNCLEAR / NOT RUN;0 packets and0 negative coverage. [Report](MARATHON23_LATE_RETURNS_NO_READER_20261030.md). Synthetic only; no Eye fit, cipher identity, family exclusion or recovery credit.|",
+          "line": 201,
+          "path": "notes/IDEAS.md"
+        },
+        {
+          "excerpt": "| 2026-10-29 / Tier1 / IM11-DL | Fast work expires while one slow lane retains history. Permanentm16onequarteroutputs,EX16threequarters. new scoped. | 4 validation+64paired synthetic;all9books;no source/key replacement. | NOTHING / corner1/64,triple1,onsetcorner0;E8median0.454673;not promoted. | IM10-TI interleaves message-specific decks;DL combines permanent deck with deterministic finite-memory reconstruction, no new lane key. |",
+          "line": 4278,
+          "path": "notes/IDEAS.md"
+        },
+        {
+          "excerpt": "| 2026-10-29 / Tier1 / IM11-EC | A delayed inverse echo cancels a past fork. Apply eachkeyedperturbationnow and itsinverse17letterslater;noncommutation may prevent exacthealing. new scoped. | Preflight only;not selected for encoding. | UNCLEAR / NOT_RUN,0plants;no negative coverage. | IM10-TI interleaves message-specific decks;DL combines permanent deck with deterministic finite-memory reconstruction, no new lane key. |",
+          "line": 4283,
+          "path": "notes/IDEAS.md"
+        }
+      ],
+      "covariance": "Input-dependent voice changes: exhaustive N7..9 check scheduled.",
+      "eligibility": "no proof; scheduled finite product-tree check, not admitted to packets",
+      "exact_rule": "Three fixed seeded 83-permutations P_j; emit P_q[a], q <- (q+a+1) mod3; if the bank contains the previous label replace it by first unused label.",
+      "host": "Multi-voice",
+      "id": "CUE_ROLL",
+      "key_bits": {
+        "deduced_bits": 0,
+        "experiment_D_seed_support_max_bits": 32,
+        "mechanical_output_lookup": 413.8993006704089,
+        "secret_action_bits": 0,
+        "secret_initial_bits": 0
+      },
+      "kind": "non-deck mechanical registers",
+      "nearest_prior": "IM10-TI",
+      "new_scoped": false,
+      "parameters": "N83, A27/30; all public rule coefficients fixed here. Four eligible prototypes use seed SHA256([523000000,prototype,id,A,null]); exact tables in PROTOTYPES.json. Unselected formula rows are catalogue proposals, no whole-group coverage.",
+      "persona": "Mechanical theatre cue-drum builder"
+    },
+    {
+      "citations": [
+        {
+          "excerpt": "| 2026-10-29 / Tier1 / IM12-O5 | Regular nonabelian mode bundle: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | NOT RUN;0packets | UNCLEAR / UNTESTED;0executions,0negative coverage | Scoped-new exact mechanism; Old translation/dihedral necessary restrictions act on all83 labels; here a regular nonabelian42-point block and independent41-point block are coupled by a fixed low-conductance action. No exact two-block law found. |",
+          "line": 4068,
+          "path": "notes/IDEAS.md"
+        },
+        {
+          "excerpt": "|2026-10-30 / Tier1 / IM29-BRAID|P=(0..20), Q=(20..40); T_a=P^(a+1) Q^((a+1)^2), inverse on second rail.|Exact N\u00b2 natural K/order0 law,9 books; primary8 lags additionally arbitrary-precision rational; no physical groups.|NOTHING for the frozen screen: 0.032516612\u21920.032781387, ratio1.008143; isolated E[S2]=37.766; ratio<1.5. [Report](../MARATHON29_RISING_ONSET_20261030.md)|Scoped new; nearest IM12-O5 / IM26-SF; surrogate only, not a natural-prose exclusion.|",
+          "line": 14836,
+          "path": "notes/IDEAS.md"
+        },
+        {
+          "excerpt": "|2026-10-30 / Tier1 / IM29-D41|State g=(x,p) in dihedral D41, g*h=(x+(-1)^p*y,p xor q). Emit D[g*(a,0)], update g<-g*(a,1). Labels82 fixed/unused.|Exact N\u00b2 natural K/order0 law,9 books; primary8 lags additionally arbitrary-precision rational; no physical groups.|NOTHING for the frozen screen: 0.022447876\u21920.021993208, ratio0.979746; isolated E[S2]=25.402; ratio<1.5. [Report](../MARATHON29_RISING_ONSET_20261030.md)|Extension; nearest IM12-O5 / IM28-SUM83; surrogate only, not a natural-prose exclusion.|",
+          "line": 14842,
+          "path": "notes/IDEAS.md"
+        }
+      ],
+      "covariance": "Fixed blockwise left maps; proved.",
+      "eligibility": "proved covariant; exact forecast then rank",
+      "exact_rule": "Four regular S3 x C3 locks (18 each), plus C11. Each letter drives its fixed owner and the next lock cyclically; the other three remain still. The owner step is uniform among n-|R| legal no-double steps.",
+      "host": "Multi-voice",
+      "id": "LOCK18",
+      "key_bits": {
+        "deduced_bits": 0,
+        "experiment_D_seed_support_max_bits": 32,
+        "mechanical_output_lookup": 413.8993006704089,
+        "secret_action_bits": 0,
+        "secret_initial_bits": 0
+      },
+      "kind": "non-deck mechanical registers",
+      "nearest_prior": "IM12-O5",
+      "new_scoped": true,
+      "parameters": "N83, A27/30; all public rule coefficients fixed here. Four eligible prototypes use seed SHA256([523000000,prototype,id,A,null]); exact tables in PROTOTYPES.json. Unselected formula rows are catalogue proposals, no whole-group coverage.",
+      "persona": "Canal lock-flight tally clerk"
+    },
+    {
+      "citations": [
+        {
+          "excerpt": "|IM28-PAPERPAIR|two small additive wheels; nearest U2_3x5; mod101 sliding window.|extension; CATALOGUE ONLY / NOT RUN.|",
+          "line": 14744,
+          "path": "notes/IDEAS.md"
+        }
+      ],
+      "covariance": "Noninvertible projected bank: exhaustive N7..9 check scheduled.",
+      "eligibility": "no proof; scheduled finite product-tree check, not admitted to packets",
+      "exact_rule": "Four levels z_j mod5. Input a sets j=a mod4, z_j <- z_j+z_(j+1)+1+floor(a/4) mod5. Before updating emit cyclic bank shift sum(5^j*z_j) with previous-face hole.",
+      "host": "Unknown non-deck",
+      "id": "LOCK_RESERVOIR",
+      "key_bits": {
+        "deduced_bits": 0,
+        "experiment_D_seed_support_max_bits": 32,
+        "mechanical_output_lookup": 413.8993006704089,
+        "secret_action_bits": 0,
+        "secret_initial_bits": 0
+      },
+      "kind": "non-deck mechanical registers",
+      "nearest_prior": "IM28-PAPERPAIR",
+      "new_scoped": true,
+      "parameters": "N83, A27/30; all public rule coefficients fixed here. Four eligible prototypes use seed SHA256([523000000,prototype,id,A,null]); exact tables in PROTOTYPES.json. Unselected formula rows are catalogue proposals, no whole-group coverage.",
+      "persona": "Canal lock-flight tally clerk"
+    },
+    {
+      "citations": [
+        {
+          "excerpt": "|1 / 9 / IM27-DAG|Build-dependency key cache: Message keys are cached at dependency nodes and reused until a parent content hash changes. Prediction: Tree-shaped openings can have cross-tree identical key states and non-tree covariance cycles.|new; [IM20-DD4; related-text templates](MARATHON20_MERGEABLE_DECKS_20261029.md)|CATALOGUE ONLY / NOT RUN; no new empirical coverage. This is a content-addressed message-key DAG rather than a routing deck.|",
+          "line": 14296,
+          "path": "notes/IDEAS.md"
+        }
+      ],
+      "covariance": "State-dependent semantic routing: exhaustive N7..9 check scheduled.",
+      "eligibility": "no proof; scheduled finite product-tree check, not admitted to packets",
+      "exact_rule": "Two cyclic wheels mod41,42. Input a reads wheel (a+q0 mod2) mod2 at floor(a/2), then increments both wheels by a+1; resolve bank collisions/previous-face collision by first unused coordinates.",
+      "host": "Multi-voice",
+      "id": "LOCK_ROUTE",
+      "key_bits": {
+        "deduced_bits": 0,
+        "experiment_D_seed_support_max_bits": 32,
+        "mechanical_output_lookup": 413.8993006704089,
+        "secret_action_bits": 0,
+        "secret_initial_bits": 0
+      },
+      "kind": "non-deck mechanical registers",
+      "nearest_prior": "IM20-DD4",
+      "new_scoped": true,
+      "parameters": "N83, A27/30; all public rule coefficients fixed here. Four eligible prototypes use seed SHA256([523000000,prototype,id,A,null]); exact tables in PROTOTYPES.json. Unselected formula rows are catalogue proposals, no whole-group coverage.",
+      "persona": "Canal lock-flight tally clerk"
+    },
+    {
+      "citations": [
+        {
+          "excerpt": "|IM28-PAPERPAIR|two small additive wheels; nearest U2_3x5; mod101 sliding window.|extension; CATALOGUE ONLY / NOT RUN.|",
+          "line": 14744,
+          "path": "notes/IDEAS.md"
+        }
+      ],
+      "covariance": "Fixed blockwise translations; proved; extension only.",
+      "eligibility": "proved covariant; exact forecast then rank",
+      "exact_rule": "Two regular cyclic voices C41 and C42; fixed letter-routed readers, all letters advance both, owner step chosen among all legal n-|R| steps.",
+      "host": "Multi-voice",
+      "id": "DUET83",
+      "key_bits": {
+        "deduced_bits": 0,
+        "experiment_D_seed_support_max_bits": 32,
+        "mechanical_output_lookup": 413.8993006704089,
+        "secret_action_bits": 0,
+        "secret_initial_bits": 0
+      },
+      "kind": "non-deck mechanical registers",
+      "nearest_prior": "IM28-PAPERPAIR",
+      "new_scoped": false,
+      "parameters": "N83, A27/30; all public rule coefficients fixed here. Four eligible prototypes use seed SHA256([523000000,prototype,id,A,null]); exact tables in PROTOTYPES.json. Unselected formula rows are catalogue proposals, no whole-group coverage.",
+      "persona": "Heraldic blazon compositor"
+    },
+    {
+      "citations": [
+        {
+          "excerpt": "|2026-10-30 / Tier1 / IM23-PA2|Parity-alternating action atlas; extension; closest IM10-TI interleaved decks; IM16-PR prism relay|Catalogue only|UNCLEAR / NOT RUN;0 packets and0 negative coverage. [Report](MARATHON23_LATE_RETURNS_NO_READER_20261030.md). Synthetic only; no Eye fit, cipher identity, family exclusion or recovery credit.|",
+          "line": 201,
+          "path": "notes/IDEAS.md"
+        },
+        {
+          "excerpt": "| 2026-10-29 / Tier1 / IM16-PR | Prism relay atlas: Two independent context charts alternate according to the last decoded letter category; each performs a conjugated reflection/rotation. If paired contexts match, both permutation states right-compose the same U, so G2 G1^-1 is a fixed output relabelling under every next letter; 2 common decoded letters synchronize the sliding context. Separate orientation and chart changes may disperse the earliest returns while avoiding full random mixing. | NOT RUN;0packets,0negativecoverage | UNCLEAR / UNTESTED | Not TI independent decks or HY punctuation latch; the current category is synchronized after one letter and charts update one shared group state. |",
+          "line": 2821,
+          "path": "notes/IDEAS.md"
+        }
+      ],
+      "covariance": "Mixing two projections is not a quotient action; exhaustive N7..9 check scheduled.",
+      "eligibility": "no proof; scheduled finite product-tree check, not admitted to packets",
+      "exact_rule": "Two 83-registers u,v; emit D[(u+v+2a) mod83], u<-u+a+1, v<-2v+a+1 mod83, bank previous-face hole.",
+      "host": "Unknown non-deck",
+      "id": "CREST_SUM",
+      "key_bits": {
+        "deduced_bits": 0,
+        "experiment_D_seed_support_max_bits": 32,
+        "mechanical_output_lookup": 413.8993006704089,
+        "secret_action_bits": 0,
+        "secret_initial_bits": 0
+      },
+      "kind": "non-deck mechanical registers",
+      "nearest_prior": "IM16-PR",
+      "new_scoped": false,
+      "parameters": "N83, A27/30; all public rule coefficients fixed here. Four eligible prototypes use seed SHA256([523000000,prototype,id,A,null]); exact tables in PROTOTYPES.json. Unselected formula rows are catalogue proposals, no whole-group coverage.",
+      "persona": "Heraldic blazon compositor"
+    },
+    {
+      "citations": [
+        {
+          "excerpt": "|2026-10-30 / Tier1 / IM23-EQ8|Equality quotient action selector; extension; closest IM22-EF4 equality-pattern reader; IM16-SU context actions|Frozen toy +8-group pilot, at most3 arms in32-group main|NONE / pilot n8: S2 69.5, E8 0.547651, joint 1/8, triangle hits 2/8, median support 22.0, doubles 0. [Report](MARATHON23_LATE_RETURNS_NO_READER_20261030.md). Synthetic only; no Eye fit, cipher identity, family exclusion or recovery credit.|",
+          "line": 194,
+          "path": "notes/IDEAS.md"
+        }
+      ],
+      "covariance": "Numerically ordered output latch; exhaustive N7..9 check scheduled.",
+      "eligibility": "no proof; scheduled finite product-tree check, not admitted to packets",
+      "exact_rule": "A four-output heraldic border h; bank starts at sum((j+1)*h_j) mod83 and contains successive A coordinates excluding last. Emit its a-th coordinate, shift the output into h.",
+      "host": "Unknown non-deck",
+      "id": "CREST_LATCH",
+      "key_bits": {
+        "deduced_bits": 0,
+        "experiment_D_seed_support_max_bits": 32,
+        "mechanical_output_lookup": 413.8993006704089,
+        "secret_action_bits": 0,
+        "secret_initial_bits": 0
+      },
+      "kind": "non-deck mechanical registers",
+      "nearest_prior": "IM22-EF4",
+      "new_scoped": true,
+      "parameters": "N83, A27/30; all public rule coefficients fixed here. Four eligible prototypes use seed SHA256([523000000,prototype,id,A,null]); exact tables in PROTOTYPES.json. Unselected formula rows are catalogue proposals, no whole-group coverage.",
+      "persona": "Heraldic blazon compositor"
+    }
+  ],
+  "new_count": 8,
+  "nondeck_count": 12,
+  "novelty_scope": "Concrete topology or transition law absent from reviewed ledger, not new abstract group action or worldwide novelty. DUET83 and the feedback/interleave/mixed-register extensions receive no novelty credit.",
+  "persona_audit": "M13 inventory covers M1..12; exact named M14..29 notes and IDEAS checked. Loom, railway, player-piano and reversible-CA roles explicitly rejected as reused. No agents were spawned.",
+  "personas": [
+    "Tabletop polyhedral dice-table designer",
+    "Mechanical theatre cue-drum builder",
+    "Canal lock-flight tally clerk",
+    "Heraldic blazon compositor"
+  ]
+}

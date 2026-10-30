@@ -1,0 +1,33 @@
+{
+  "independent_runs_first_events_and_masks": 400,
+  "preserved_pin_checks": 64,
+  "scope": "Source, detector, structure counters and protected-block null remain the requested shared pipeline. Native small-register encoder and physical second encoder differ; additional runs/first events/masks are independently counted. Deterministic reconstruction is not a fresh statistical replication.",
+  "serialized_finalizer_fixtures_replayed": 48,
+  "stages": [
+    {
+      "packets": 80,
+      "physical_characters": 41080,
+      "replay_packet_pin": {
+        "bytes": 2068748,
+        "path": "results/marathon30_nondeck_machines_20261030/generated/pilot/replay_packets.jsonl",
+        "sha256": "726cf167f6b8a995f3340edb1fd847b8a0e8cad5ff37896164a7e0004dccccf2"
+      },
+      "scores": 80,
+      "stage": "pilot",
+      "status": "BYTE_AND_SEMANTIC_MATCH"
+    },
+    {
+      "packets": 320,
+      "physical_characters": 164320,
+      "replay_packet_pin": {
+        "bytes": 7656890,
+        "path": "results/marathon30_nondeck_machines_20261030/generated/main/replay_packets.jsonl",
+        "sha256": "0c8bf4e2126632685c31f1dec4e303911bb4d32b294d925da1a4ee4dac89ffb6"
+      },
+      "scores": 320,
+      "stage": "main",
+      "status": "BYTE_AND_SEMANTIC_MATCH"
+    }
+  ],
+  "status": "PASS"
+}
