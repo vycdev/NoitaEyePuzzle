@@ -1,0 +1,115 @@
+{
+  "CM": "Unmodified661 five floors, zero doubles inherited corner, 45<=S2<=95, occupancy1-4<=6/144 and5-8>=8/144;327<=R<=399 and100<=J<=122; no M bound",
+  "delivery_reserve_minutes": 25,
+  "dials": [
+    0,
+    16,
+    32,
+    64,
+    128,
+    200
+  ],
+  "fresh_screen_base": 747150000,
+  "instrument": "128 fresh s0 blocks K0 J > R_6_3 J exact one-sided paired sign p<.01",
+  "labels": [
+    "FAILED_CONTROL",
+    "INCOMPLETE",
+    "CONSTRUCTION_LIMITED",
+    "INSTRUMENT_WEAK",
+    "UNPOWERED",
+    "NEITHER_REACHES",
+    "K0_FAVOURED",
+    "CONTEXT_FAVOURED",
+    "NULL_REACHES",
+    "BOTH_REACH",
+    "MIXED"
+  ],
+  "machines": [
+    "K0",
+    "R_6_3",
+    "IRREG_R6_3",
+    "R_8_0",
+    "UP_SUM3",
+    "FRAME_PRODUCT_c32"
+  ],
+  "main_machines": [
+    "K0",
+    "R_6_3",
+    "IRREG_R6_3"
+  ],
+  "main_n": 1024,
+  "main_null_n": 512,
+  "pilot_n": 128,
+  "pilot_null_n": 32,
+  "placement": "Primary weighted PROPORTIONAL; report-only UNIFORM. Sequential run proposals length6..20 with weighted pair selection among free feasible runs, no shared body sites between runs, bounded deterministic retries. Saturation changes realized pair shares, which are reported. Runs may lie beyond S2 horizon; no clock relocation to tune S2.",
+  "placement200": "Logic repair1: weighted fixed16-sweep two-run geometry updates from pre-cipher feasible200 witness,32 proposal attempts per update. Body pair sampled with stated weights among feasible choices, clock uniform. Finite nonstationary sampler; saturation and empirical per-pair budgets are reported. No fixed optimized template.",
+  "prediction": {
+    "FRAME_PRODUCT_c32": {
+      "CM": "possibly rare from accidental detector edges and fixed short-run geometry",
+      "E8": "not calibrated; report by language",
+      "J_retention": "K0 highest; delayed arms lower after first3 letters; FRAME_PRODUCT potentially conditional on close",
+      "S2": "rises with realized sharing; weighted pair saturation may keep it below45"
+    },
+    "IRREG_R6_3": {
+      "CM": "possibly rare from accidental detector edges and fixed short-run geometry",
+      "E8": "not calibrated; report by language",
+      "J_retention": "K0 highest; delayed arms lower after first3 letters; FRAME_PRODUCT potentially conditional on close",
+      "S2": "rises with realized sharing; weighted pair saturation may keep it below45"
+    },
+    "K0": {
+      "CM": "possibly rare from accidental detector edges and fixed short-run geometry",
+      "E8": "not calibrated; report by language",
+      "J_retention": "K0 highest; delayed arms lower after first3 letters; FRAME_PRODUCT potentially conditional on close",
+      "S2": "rises with realized sharing; weighted pair saturation may keep it below45"
+    },
+    "R_6_3": {
+      "CM": "possibly rare from accidental detector edges and fixed short-run geometry",
+      "E8": "not calibrated; report by language",
+      "J_retention": "K0 highest; delayed arms lower after first3 letters; FRAME_PRODUCT potentially conditional on close",
+      "S2": "rises with realized sharing; weighted pair saturation may keep it below45"
+    },
+    "R_8_0": {
+      "CM": "possibly rare from accidental detector edges and fixed short-run geometry",
+      "E8": "not calibrated; report by language",
+      "J_retention": "K0 highest; delayed arms lower after first3 letters; FRAME_PRODUCT potentially conditional on close",
+      "S2": "rises with realized sharing; weighted pair saturation may keep it below45"
+    },
+    "UP_SUM3": {
+      "CM": "possibly rare from accidental detector edges and fixed short-run geometry",
+      "E8": "not calibrated; report by language",
+      "J_retention": "K0 highest; delayed arms lower after first3 letters; FRAME_PRODUCT potentially conditional on close",
+      "S2": "rises with realized sharing; weighted pair saturation may keep it below45"
+    }
+  },
+  "redraw_slow_audit": "16 balanced complete blocks: six machines at a dial rotating by EN/FI pair, plus both UNIFORM roles at dial+3 mod6;128 packets, every machine/dial and both languages; eight seeds regenerate all48 roles. No value-dependent selection. The original optional all48-role slow audit was interrupted only because all initial placements were retired by logic repair1.",
+  "robustness": "direct edge matching and drop largest3 passage lengths; ties ordered ID, 256blocks K0/IRREG",
+  "robustness_run_mask": "All robustness variants keep the original full-map exclusion mask for added same-clock runs; dropping ties does not open new placement sites.",
+  "sampler": {
+    "forks": "hard inequality",
+    "initialization": "per-class uniform legal letters; sequential Gibbs annealing not used",
+    "no24": "Hard Gibbs legality for every24-window intersecting an added run, plus independent final check/redraw; the intended source condition is unchanged. Uniform legal initialization up to1000 attempts.",
+    "order": 3,
+    "redraw": "Reject accidental equal same-clock runs>=24 intersecting an added run; redraw geometry plus letters deterministically, max32 attempts, original book/key trial unchanged.",
+    "scan": "ascending minimum absolute node per equality class",
+    "smoothing": "hierarchical count+10 times lower-order conditional",
+    "sweeps": 32
+  },
+  "scope": "All design numbers exposed; conditional on passage map being plaintext equality. No evidence for map truth; letter-level text, not grammar. No Eye key or machine parameter fitting.",
+  "selection": "per machine PROPORTIONAL feasible medianS2>=45 closest66, tie smaller dial",
+  "shrink": [
+    512,
+    256
+  ],
+  "source_control": {
+    "n": 128,
+    "rule": "no-tie Gibbs versus independently drawn public windows, openings only; K0 S2 median difference<=6 and E8<=.05; one fixed generator repair allowed",
+    "uniform": "letter/order2 divergence should exceed Gibbs"
+  },
+  "stage_limits_minutes": [
+    50,
+    40,
+    25,
+    60,
+    20
+  ]
+}

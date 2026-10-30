@@ -1,9 +1,9 @@
 # Noita Eye Messages
 
-**Unsolved; no unknown text or key recovered.** [Step 740](notes/SPARSE_READER_DOSE_20261030.md) completes a fresh, fully validated synthetic comparison of scattered reader banks and update delays. The primary has 171/1024 corners versus K0's 32 and the parent's 194, retains 85.8% of the parent's excess, and contains the committed Eye odd-gap ratio.
+**Unsolved; no unknown text or key recovered.** [Step747](notes/EYE_MAP_SOURCE_20261030.md) tests synthetic messages tied to the published repeat map under six unchanged machines.
 
-The primary verdict is **UNPOWERED**: at the smaller planning effect, the necessary paired test has a 79.26% power ceiling under one declared coupling. No family weights or reference change apply. The separate dose label is **DOSE_SAME_TRADE**: shorter delays retain paired map counts but miss the frozen late-return condition; the late-return primary still has median J 37 against the committed Eye 111.
+**CONSTRUCTION_LIMITED:** K0 reaches a best median S2 of38.5, below the required45; the two Context references reach33 and30. The frozen rule stops before pilot/main. The detector recovers exact planted map counts in0/128 K0 controls because accidental fringes change its graph.
 
-No raw Eye read, key fit, universal family exclusion or recovery-gate credit occurred. Exact intervals, controls, all-language tables and replay receipts are in the report. See the [ledger](notes/IDEAS.md), [research map](research-map.html) and unchanged [98% plus proven-equivalence gate](AGENTS.md).
+All results are conditional on the map representing plaintext equality. No raw Eye read, fitted key, family exclusion, scoreboard change or recovery-gate credit. See the [ledger](notes/IDEAS.md), [research map](research-map.html) and unchanged [98% plus proven-equivalence gate](AGENTS.md).
 
-Next: Freeze a 2,048-block primary replication only after whole-rule power clears 80% under all three declared corner couplings.
+Next: Separate true planted component retention from detector fringes on the frozen synthetic packets.

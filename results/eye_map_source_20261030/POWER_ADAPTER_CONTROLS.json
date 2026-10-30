@@ -1,0 +1,62 @@
+{
+  "fixtures": {
+    "K0": {
+      "expected_branch": "K0_FAVOURED",
+      "independent": {
+        "count": 2000,
+        "exact95": [
+          0.998157260206594,
+          1.0
+        ],
+        "probability": 1.0
+      },
+      "nested": {
+        "count": 2000,
+        "exact95": [
+          0.998157260206594,
+          1.0
+        ],
+        "probability": 1.0
+      },
+      "reachable": {
+        "BOTH_REACH": false,
+        "CONTEXT_FAVOURED": false,
+        "K0_FAVOURED": true,
+        "NEITHER_REACHES": false
+      }
+    },
+    "zero": {
+      "expected_branch": "NEITHER_REACHES",
+      "independent": {
+        "count": 2000,
+        "exact95": [
+          0.998157260206594,
+          1.0
+        ],
+        "probability": 1.0
+      },
+      "nested": {
+        "count": 2000,
+        "exact95": [
+          0.998157260206594,
+          1.0
+        ],
+        "probability": 1.0
+      },
+      "reachable": {
+        "BOTH_REACH": false,
+        "CONTEXT_FAVOURED": false,
+        "K0_FAVOURED": false,
+        "NEITHER_REACHES": true
+      }
+    }
+  },
+  "from_sealed_production_control_state": true,
+  "production_measurements_unchanged": {
+    "bytes": 1267854,
+    "path": "results/eye_map_source_20261030/generated/controls/rows.jsonl",
+    "sha256": "1cd1ee0e8fe0e4234877bc33eea8cd538b74bb508abf832a9b532c74ad85961a"
+  },
+  "real_production_finalizer": true,
+  "status": "PASS"
+}

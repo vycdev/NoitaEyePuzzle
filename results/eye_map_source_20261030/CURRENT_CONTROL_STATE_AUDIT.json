@@ -1,0 +1,93 @@
+{
+  "all11_labels_rehearsed": true,
+  "faulty_consumers_rehearsed": true,
+  "measurements_unchanged": {
+    "bytes": 1267854,
+    "path": "results/eye_map_source_20261030/generated/controls/rows.jsonl",
+    "sha256": "1cd1ee0e8fe0e4234877bc33eea8cd538b74bb508abf832a9b532c74ad85961a"
+  },
+  "repairs": {
+    "bookkeeping": [
+      {
+        "fix": "Split fixture attribution32+13; strengthen production validator to check per-pair bounds and both designated shares. Rerun all11 serialized finalizer/renderer fixtures and faulty consumers. All measured packets/rows and their hashes remain unchanged; no source/key redraw needed.",
+        "issue": "Serialized finalizer fixture attributed all45 S2 hits to one pair, while real rows already have per-pair counts<=32. This unused attribution did not enter any CM/label calculation."
+      }
+    ],
+    "formatting": [],
+    "postblock_no_value": [
+      {
+        "classification": "Conservatively charged after the initial excluded screen, although no corrected cipher value existed.",
+        "fix": "Redraw the entire geometry plus letters on a failed24-extension check, with deterministic salted placement seed, same book/trial/machine and32-attempt total cap. This implements the requested check-and-redraw source rule. No measured value changes; initial cohort already excluded.",
+        "issue": "Corrected source-only audit reaches the32-letter-redraw cap on a dense geometry: reusing a fixed placement repeatedly favors a chance bridge between two runs. No corrected cipher block exists."
+      },
+      {
+        "fix": "Implement the already-required no24-extension condition directly inside each Gibbs conditional, using every24-window intersecting an added run. Uniform legal initialization is redrawn; fixed32 sweeps, order3 model, geometry/key/book/dials unchanged. Independent final no24 check and whole-source redraw stay enabled. This is conditioning on the requested source constraint, not a new source law. All study draws remain fresh747150000+.",
+        "issue": "The dense corrected source-only audit can still exhaust32 whole-source redraws because the finite Markov sampler strongly favors a chance bridge between nearby same-pair runs. No corrected cipher output exists."
+      }
+    ],
+    "preblock_no_value": [
+      {
+        "fix": "Provide a complete objective-variable hint and disable presolve for the hinted geometry solve; preserve all source/machine dials.",
+        "issue": "Pre-cipher near-capacity template optimizer reached30s without an incumbent despite an authenticated feasible200 witness; no measurements exist."
+      },
+      {
+        "fix": "Reference rehearsal checks direction and flat-fixture rejection; retain exact p. The actual128-fresh-block instrument gate remains unchanged and is run in Stage3. No redraw or value change.",
+        "issue": "Preflight incorrectly demanded the production128-block p<.01 instrument criterion on the16-block codec/reference control. Its unmodified p=.0106353759765625 and13positive/3negative signs have the frozen direction."
+      }
+    ],
+    "wrong_value_logic": [
+      {
+        "fix": "Replace200 fallback by fixed16-sweep two-run updates. Each replacement pair is drawn with18:11:37/34 or uniform weights among legal candidates, clock uniform, second run conditioned feasible;32 attempts then retain old run. All geometry stays outside map/forks, disjoint and total200. No stationary-mixing or exact marginal-quota claim. Fresh full source audit and64 paired screen blocks747150000+ across every machine/dial/placement. Initial screen and partial slow audit are excluded and preserved.",
+        "fresh_namespace": 747150000,
+        "issue": "At200 the initial fixed finite packing optimizer returned its feasible warm-start geometry with zero ties on both emphasized pairs, rather than a weighted placement sampler. Declared counts were correct but this placement did not adequately implement the requested proportional law."
+      }
+    ]
+  },
+  "sealed_production_state": {
+    "complete": true,
+    "construction_limited": false,
+    "controls_pass": true,
+    "formatting_repairs": 0,
+    "instrument_pass": true,
+    "logic_repairs": 1,
+    "no_value_repairs": 2,
+    "powered": true
+  },
+  "status": "PASS",
+  "whole_power_rehearsal": {
+    "K0": {
+      "expected": "K0_FAVOURED",
+      "power": {
+        "count": 2000,
+        "exact95": [
+          0.998157260206594,
+          1.0
+        ],
+        "probability": 1.0
+      },
+      "reach": {
+        "BOTH_REACH": false,
+        "CONTEXT_FAVOURED": false,
+        "K0_FAVOURED": true,
+        "NEITHER_REACHES": false
+      }
+    },
+    "zero": {
+      "expected": "NEITHER_REACHES",
+      "power": {
+        "count": 2000,
+        "exact95": [
+          0.998157260206594,
+          1.0
+        ],
+        "probability": 1.0
+      },
+      "reach": {
+        "BOTH_REACH": false,
+        "CONTEXT_FAVOURED": false,
+        "K0_FAVOURED": false,
+        "NEITHER_REACHES": true
+      }
+    }
+  }
+}
