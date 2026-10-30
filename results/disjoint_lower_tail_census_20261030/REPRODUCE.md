@@ -29,7 +29,7 @@ Neither historical worker drivers nor their report/ledger scripts are invoked.
 
 For each source archive the replay builder copies only exact named files from
 its IO manifest, or step597's declared582 closure plus its three named adapters,
-into generated/replay/<study>/vendor. COPY_CLOSURE receipts authenticate those
+into generated/replay/<study>/vendor. COPIED_CLOSURE receipts authenticate those
 copies. Historical source/key/null seeds, arm order, source namespaces and
 stage strings stay unchanged. Only destination paths and operational deadlines
 change. Source seeds:582000000 for582/598,597000000 for597,632000000 for632;
@@ -64,8 +64,8 @@ Delivery checks (only the three assigned paths are staged):
 git diff --cached --check
 /Users/vycdev/eyeloop/venv/bin/python scripts/check_artifact_budget.py
 git commit -m "Describe disjoint component lower tails across four synthetic cohorts"
-git push origin main
+git -c pack.threads=1 push origin main
 ```
 
-If push is rejected, use `git pull --rebase` followed by `git push origin main`.
+If push is rejected, use `git -c pack.threads=1 -c fetch.parallel=1 pull --rebase` followed by `git -c pack.threads=1 push origin main`.
 Do not run the research-map build or edit the lane1 ledger/maps/README/AGENTS.
