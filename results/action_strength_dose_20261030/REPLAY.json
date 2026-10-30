@@ -1,0 +1,234 @@
+{
+  "audits": [
+    {
+      "floor_hits": {
+        "closures": true,
+        "extras": true,
+        "noncommuting": true,
+        "passages": true,
+        "triangle_agreements": false
+      },
+      "id": "K0",
+      "passages": 33,
+      "trial": 621000000
+    },
+    {
+      "floor_hits": {
+        "closures": true,
+        "extras": true,
+        "noncommuting": true,
+        "passages": true,
+        "triangle_agreements": true
+      },
+      "id": "K0_NULL",
+      "passages": 45,
+      "trial": 621000000
+    },
+    {
+      "floor_hits": {
+        "closures": true,
+        "extras": true,
+        "noncommuting": true,
+        "passages": true,
+        "triangle_agreements": false
+      },
+      "id": "LF4_TC6",
+      "passages": 33,
+      "trial": 621000000
+    },
+    {
+      "floor_hits": {
+        "closures": true,
+        "extras": true,
+        "noncommuting": true,
+        "passages": true,
+        "triangle_agreements": true
+      },
+      "id": "LF4_TC6_NULL",
+      "passages": 39,
+      "trial": 621000000
+    },
+    {
+      "floor_hits": {
+        "closures": true,
+        "extras": true,
+        "noncommuting": true,
+        "passages": true,
+        "triangle_agreements": false
+      },
+      "id": "QT_TC6_3",
+      "passages": 33,
+      "trial": 621000000
+    },
+    {
+      "floor_hits": {
+        "closures": true,
+        "extras": true,
+        "noncommuting": true,
+        "passages": true,
+        "triangle_agreements": true
+      },
+      "id": "QT_TC6_3_NULL",
+      "passages": 45,
+      "trial": 621000000
+    },
+    {
+      "floor_hits": {
+        "closures": true,
+        "extras": true,
+        "noncommuting": true,
+        "passages": true,
+        "triangle_agreements": true
+      },
+      "id": "R_2_0",
+      "passages": 33,
+      "trial": 621000000
+    },
+    {
+      "floor_hits": {
+        "closures": true,
+        "extras": true,
+        "noncommuting": true,
+        "passages": true,
+        "triangle_agreements": true
+      },
+      "id": "R_2_0_NULL",
+      "passages": 34,
+      "trial": 621000000
+    },
+    {
+      "floor_hits": {
+        "closures": true,
+        "extras": true,
+        "noncommuting": true,
+        "passages": true,
+        "triangle_agreements": true
+      },
+      "id": "R_8_2",
+      "passages": 36,
+      "trial": 621000000
+    },
+    {
+      "floor_hits": {
+        "closures": true,
+        "extras": true,
+        "noncommuting": true,
+        "passages": true,
+        "triangle_agreements": true
+      },
+      "id": "R_8_2_NULL",
+      "passages": 39,
+      "trial": 621000000
+    },
+    {
+      "floor_hits": {
+        "closures": false,
+        "extras": false,
+        "noncommuting": false,
+        "passages": false,
+        "triangle_agreements": false
+      },
+      "id": "R_41_3",
+      "passages": 3,
+      "trial": 621000000
+    },
+    {
+      "floor_hits": {
+        "closures": false,
+        "extras": false,
+        "noncommuting": false,
+        "passages": false,
+        "triangle_agreements": false
+      },
+      "id": "R_41_3_NULL",
+      "passages": 3,
+      "trial": 621000000
+    },
+    {
+      "floor_hits": {
+        "closures": true,
+        "extras": true,
+        "noncommuting": true,
+        "passages": true,
+        "triangle_agreements": true
+      },
+      "id": "G_16",
+      "passages": 32,
+      "trial": 621000000
+    },
+    {
+      "floor_hits": {
+        "closures": true,
+        "extras": true,
+        "noncommuting": true,
+        "passages": true,
+        "triangle_agreements": true
+      },
+      "id": "G_16_NULL",
+      "passages": 39,
+      "trial": 621000000
+    },
+    {
+      "floor_hits": {
+        "closures": true,
+        "extras": true,
+        "noncommuting": true,
+        "passages": true,
+        "triangle_agreements": true
+      },
+      "id": "G_41",
+      "passages": 46,
+      "trial": 621000000
+    },
+    {
+      "floor_hits": {
+        "closures": true,
+        "extras": true,
+        "noncommuting": true,
+        "passages": true,
+        "triangle_agreements": true
+      },
+      "id": "G_41_NULL",
+      "passages": 51,
+      "trial": 621000000
+    }
+  ],
+  "canonical_json_equal": true,
+  "cohorts": [
+    {
+      "independent_roundtrip_characters": 69836,
+      "packets": 136,
+      "replay": {
+        "bytes": 4353150,
+        "path": "results/action_strength_dose_20261030/generated/physical/replay.jsonl",
+        "sha256": "52fd65f21122fbb3c8d9117be14ff64bdf39c7440732a28d786970956ca55d3f"
+      },
+      "stage": "physical"
+    },
+    {
+      "independent_roundtrip_characters": 558688,
+      "packets": 1088,
+      "replay": {
+        "bytes": 27802809,
+        "path": "results/action_strength_dose_20261030/generated/pilot/replay.jsonl",
+        "sha256": "e7e14ea13d225483c2d6c6fdb3ed1e8971368288e33b4dd4c807224a372dfa79"
+      },
+      "stage": "pilot"
+    }
+  ],
+  "empty_finalizer_table_rebuilds": 279,
+  "exact_mcnemar_cutoffs_independent_tiny_n": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "originals_independent_reencryption_decode_characters": 628524,
+  "physical_scope": "All68physical and544pilot originals independently encoded and decoded. All612nulls have independent histogram/opening/block/no-double receipt checks and deterministic transformation replay; nulls are randomized controls, not claimed to be ciphertexts under the parent cipher key.",
+  "power_recomputed_equal": true,
+  "protected_null_constraints_checked": 612,
+  "selection_and_confirmation": "No packets: binding UNPOWERED stop. No research continuation.",
+  "slow_recount_blocks": 16,
+  "status": "PASS"
+}

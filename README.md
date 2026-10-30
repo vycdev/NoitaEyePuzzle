@@ -1,11 +1,9 @@
 # Noita Eye Messages
 
-**Unsolved; no readable Eye text or key recovered.** The [Marathon32 rerun, step611](notes/MARATHON32_RERUN_20261030.md) repaired table ordering and completed 128 fresh synthetic groups per retained arm: SND_0, BRIDGE_2 and LIFT_2.
+**Unsolved; no readable Eye text or key recovered.** The [action-strength dose experiment, step621](notes/ACTION_STRENGTH_DOSE_20261030.md) authenticated and implemented31 paired synthetic cells, passed controls after one disclosed repair, and completed a16-group power pilot.
 
-Best SND_0 passed the five structural floors in **109/128** groups, versus K0's **51/128**, but had **0/128 corners** and median S2 **20**, below the required 45–95 range. Its own null also had zero corners, giving **NULL_REACHES** and no weight change.
+The pilot detects the dose contrast: two-pair immediate rail actions have **300.94 more S2 returns per group** than41-pair actions (exact paired p=.0000305). The experiment stops as **UNPOWERED** because its planning rate7/64 equals the CANDIDATE count threshold: even certain structural success gives only **52.95% /52.09% power** at256/512 groups, below80%.
 
-The paired guard-only contrast gives **GUARD_NOT_MAIN_CAUSE**: switching QT's guard off reduced triangle-floor hits from **31 to23/128**, effect **−6.25 percentage points**, paired95% **[−10.94,−1.56]**. Guard-off outputs average24.54doubles per group. All physical replays, independent recounts and table rebuilds passed.
+No selection or confirmation cohort ran. S2 crossings for delays0/2/3 and best eligible strength remain unknown. All1224 packets replay,628524 original characters pass independent encoding/decoding,16blocks pass slow recounts, and279fixture tables rebuild exactly. No family weights or recovery-gate credit changed.
 
-Lane1's [ledger](notes/IDEAS.md) preserves incoming handoffs and their original limits. See the [research map](research-map.html) and unchanged [98% plus proven-equivalence recovery gate](AGENTS.md).
-
-Next: Separate action-strength effects from reader and delay at fixed settings on fresh synthetic groups.
+See the [ledger](notes/IDEAS.md), [research map](research-map.html), and unchanged [98% plus proven-equivalence recovery gate](AGENTS.md). Next: repair prospective power planning above the success boundary before freezing a fresh dose study.

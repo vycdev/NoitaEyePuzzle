@@ -1,0 +1,29 @@
+{
+  "bank_actions": 1539,
+  "covariant_ticks": 720,
+  "expected": "zero bank/covariance/nesting errors; both611 fixture output identities exact; three deliberate mutations rejected",
+  "fixture_identities": [
+    {
+      "byte_identical": true,
+      "characters": 1027,
+      "id": "R_41_0",
+      "reference": "SND_0",
+      "trial": 611000000
+    },
+    {
+      "byte_identical": true,
+      "characters": 1027,
+      "id": "G_8",
+      "reference": "K0",
+      "trial": 611000000
+    }
+  ],
+  "independent_roundtrip_characters": 560,
+  "mutations": [
+    "wrong rail allocation rejected",
+    "unshifted queue rejected by independent codec",
+    "update before emission rejected by independent codec"
+  ],
+  "nested_comparisons": 1368,
+  "status": "PASS"
+}

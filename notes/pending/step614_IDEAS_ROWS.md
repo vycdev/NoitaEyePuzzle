@@ -1,3 +1,0 @@
-| 614 | Triangle near-miss census, exposed 598/597 cohorts | FAILED_CONTROL: complete physical threshold-shift plant absent; independent recount describes fixed cohorts only. | 598 K0/LF4 triangle 197/141 at 23, 130/62 at 25, 54/14 at 27; five-floor joint 189/129, 128/59, 53/14. | [Report](../TRIANGLE_NEAR_MISS_CENSUS_20261030.md) |
-
-The saved synthetic groups show that many threshold-25 failures have support below 23, especially for LF4. The independent recount and replay passed, but the required full-packet sensitivity control was missing, so the census is not a controlled confirmation and does not justify changing the threshold.

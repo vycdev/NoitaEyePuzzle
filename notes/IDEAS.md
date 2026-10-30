@@ -1,8 +1,20 @@
-On October 30, 2026, we repaired the table ordering and completed the frozen synthetic Marathon32 experiment with 128 fresh groups per retained mechanism.
-The strongest structural mechanism passed all five structural checks in 109 of 128 groups, but none reached the required combined pattern because repeats were too scarce.
-Switching off the comparison mechanism's guard reduced successful triangle checks from 31 to 23, so the guard was not the main cause of its deficit in this experiment.
-All physical replays and independent recounts passed, and no readable unknown text, cipher solution, or family-weight change appeared.
-We filed incoming lane reports with their original qualifications, and the next task is to separate action strength from reader and delay effects using fresh synthetic groups.
+On October 30, 2026, we prepared a fixed experiment with 31 action strengths and delays and completed all controls after one documented harness repair.
+Both checks in the sixteen-group pilot worked, and the weakest immediate action produced about 301 more repeat returns per group than the strongest.
+The required planning rate equals the final success threshold, so neither allowed sample size can reach eighty percent power; even perfect structural results give only about fifty-two to fifty-three percent.
+We therefore stopped before selecting or confirming a mechanism, leaving the repeat crossings and best eligible strength unknown.
+Physical replay, independent recounts and report rebuilds passed, incoming lane handoffs were filed administratively, and no readable unknown text or cipher solution appeared.
+
+## Step621 action-strength dose — binding whole-rule power stop
+
+|Date / Tier / ID|Hypothesis and test|Result and limits|
+|---|---|---|
+|2026-10-30 / Tier1 /621-theory|At fixed rail reader/delay, stronger nested matching tapes reduce post-fork returns; derive490/FIFO transport and504 conveyor implications.|PROVED conditional one-fork law: zero1..d, then w_d^T M^(lag-d-1)v; support≤4k. Formal stationary proxy enters band at32; natural prose crossings cannot be predicted numerically. [Report](ACTION_STRENGTH_DOSE_20261030.md).|
+|2026-10-30 / Tier1 /621-controls|31 cells, two independent codecs/detectors, nested prefixes, full-strength611/K0 fixtures, mutations and every actual finalizer branch.|PASS after one empty n1 balancing-harness repair:1539 bank actions,1368 nesting comparisons,720 covariance ticks,136 physical packets,279 serialized finalizers. Zero doubles; zero-corner tie is not NULL_REACHES.|
+|2026-10-30 / Tier1 /621-instruments|16 fresh groups/cell,8EN8FI; R2d0−R41d0 S2 and K0−own-null noncommutation exact paired sign flips.|PASS both p=.000030517578125; mean differences+300.9375 S2 and−371.875 NC. All31cells retained for instruments; no floor aggregation or pilot floor kills.|
+|2026-10-30 / Tier1 /621-power|Exact full corner-count plus both McNemar tests at planted7/64 versus2/128 and1/128, optimistic certain floors; n256/512 require≥.80 power.|UNPOWERED: .529530264614/.520885315661, exact count-only ceilings .529530351178/.520885315661. Planning rate is at success boundary; no selection/confirmation, crossings/best-cell comparisons unestimated, weights unchanged.|
+|2026-10-30 / Tier1 /621-validation|Independent physical replay and slow counters; empty rebuild from serialized rows.|PASS:1224 original/null packets byte replay,628524 original characters independently encoded/decoded,612null constraint checks,16slow whole-block recounts,279table rebuilds. Synthetic only; no readable unknown text, Eye input, SIGNAL, recovery or exclusion credit.|
+
+NEXT: Plan power at a scientifically chosen arm rate strictly above7/64, retaining the current success threshold, then freeze a fresh action-strength dose study.
 
 ## Step611 Marathon32 rerun — frozen arms and direct guard contrast
 
@@ -16087,3 +16099,64 @@ Two hand-written boundary examples counted legal completions incorrectly, and th
 | 1 | 615 fine inheritance doses, K0 and LF4-TC6 | FAILED_CONTROL: prospective gate-writer, independently regenerated mask and independent reducer requirements unmet; pilot interrupted, main not run. | [Report](FINE_INHERITANCE_DOSE_CURVE_20261030.md) |
 
 The saved physical endpoint fixture and arithmetic power calculations passed, but they did not cover all required independent and pre-pilot checks. No dose curve was estimated and no Eye data were accessed.
+
+
+## Step621 delivery administrative handoffs
+
+These rows are copied for lane1 ledger duty only after the research seal; their research content did not inform this run.
+
+### Administrative intake: step596_IDEAS_ROWS.md
+
+| 2026-10-30 / 1 / step596 | Queued-reader flush and guard triangle attribution | Independent original-coordinate trace, passage censoring and triangle correspondence on the saved 582 synthetic pilot/main; no Eye fit | PARTIAL_ATTRIBUTION: 608/608 baseline replays match; all three main QT cells have substantial neither/unclassified lost triangle-label units in both languages; F/G signatures are exposure witnesses, not causal proof. Post-recount conservative unclassified correction disclosed. | [report](QT_TRIANGLE_FLUSH_GUARD_ATTRIBUTION_20261030.md) |
+
+Queue-flush windows and guarded-bank covariance breaks overlap some K0-supported triangle coordinates missing from the queued cells, but the remaining loss is not explained by those signatures. Masking also removes many triangle opportunities in matched K0, and the diagnostic does not establish that repairing a reader would restore its floor.
+
+### Administrative intake: step606_IDEAS_ROWS.md
+
+| Tier | Hypothesis | Test | Result | Scope |
+|---|---|---|---|---|
+| 1 | Whole-word substitutions increase the exact K0 4/4 ciphertext mask relative to matched character fragments. | Frozen paired WORD4, 256 groups/language, nine pinned books. | SOURCE_EFFECT_UNRESOLVED: exact-mask 0/256 both arms in both languages; pooled discordances 0/0, p=1. | Synthetic, fixed book/source prior; no Eye fit or exclusion. |
+| 1 | Equal-length two-token substitutions alter late equality runs relative to mask-matched fragments. | Secondary PHRASE 256 groups/language; independent phrase geometry. | 13-runs and phrase-geometry hits 0/256 in both arms/languages; descriptive only. | Coincident edited coordinates retained; source contexts deliberately spliced. |
+
+Whole-word and short-phrase substitutions produced no 13-runs or complete target/phrase-geometry events in this synthetic sample. The matched comparison is unresolved, and the zero counts do not establish impossibility or recover any message.
+
+### Administrative intake: step614_IDEAS_ROWS.md
+
+| 614 | Triangle near-miss census, exposed 598/597 cohorts | FAILED_CONTROL: complete physical threshold-shift plant absent; independent recount describes fixed cohorts only. | 598 K0/LF4 triangle 197/141 at 23, 130/62 at 25, 54/14 at 27; five-floor joint 189/129, 128/59, 53/14. | [Report](TRIANGLE_NEAR_MISS_CENSUS_20261030.md) |
+
+The saved synthetic groups show that many threshold-25 failures have support below 23, especially for LF4. The independent recount and replay passed, but the required full-packet sensitivity control was missing, so the census is not a controlled confirmation and does not justify changing the threshold.
+
+
+## Step621 delivery administrative handoffs
+
+These rows are copied for lane1 ledger duty only after the research seal; their research content did not inform this run.
+
+### Administrative intake: step616_IDEAS_ROWS.md
+
+DICE24 ranked above K0 under both the five-floor and six-floor cards in fresh synthetic blocks, so the exposed-cohort ranking reversal did not replicate. DICE24's protected null also frequently passed the joint card, while the original exceeded its own null on the common C5 corner; the first pilot started before every required fixture had passed, limiting the validation claim.
+
+| 2026-10-30 / Tier 1 / step 616 | Fresh DICE24 versus K0 five/six-floor rankings and protected-null C5 contrast | 128 paired blocks, 64 per language; J5 DICE24/K0 97/57, J6 70/57, null J5 103/79; DICE24 C5 23 versus null 4. Exact paired Holm-adjusted p=1.49e-8 for gain and 7.83e-5 for C5 original/null. | QUALIFIED SYNTHETIC RESULT: both original rankings favor DICE24, not a reversal; null also reaches joint card. First pilot began before all fixture branches passed, although stopped unscored and rerun after fixes. No Eye fit, new signal, recovery or weight credit. [Report](DICE24_FIVE_SIX_FLOOR_FRESH_20261030.md). |
+
+### Administrative intake: step617_IDEAS_ROWS.md
+
+| 617 | Tier 1 | LF4/K0 paired return-gate anatomy after five-floor joint | Exploratory saved 598 census: J 59/256 LF4 versus 128/256 K0; C/J 20/59 versus 14/128. Among joints D fails 29/59 LF4 and A fails 105/128 K0; overlap retained, no causal or recovery claim. | [report](CORNER_GIVEN_JOINT_CENSUS_20261030.md) |
+
+The saved synthetic pairs show that early return occupancy most often fails for K0 joints, while late occupancy most often fails for LF4 joints. The selected conditional differences do not prove a cause, and the reused books and earlier control-order faults limit the finding.
+
+### Administrative intake: step618_IDEAS_ROWS.md
+
+| 2026-10-30 / Tier1 / step618 | Independent guard-free bank bound and FIFO settling check | QUALIFIED: 11,460 maximal matching census; 1,478,952 queue paths, 24,219,800 post-settling bank entries, zero violations; physical inverse-location rebuild agrees. N83 admits 41 guard-free pairs for 41 universal reader sites; full-site universal reading is impossible. | [Report](GUARD_FREE_THEOREM_INDEPENDENT_REPLICATION_20261030.md) |
+
+The bank bound holds when old and next sites can vary independently, and after a FIFO queue settles both outputs follow one fixed relabelling. An exploratory census preceded the requested preflight, though a complete controlled rerun and independent rebuild agree; this supplies no Eye recovery, floor-rate estimate or guard-causality conclusion.
+
+### Administrative intake: step619_IDEAS_ROWS.md
+
+| 619 | Tier 1 | Saved QT/LF4 return-run and pair-location census | EXPLORATORY / HARNESS ORDERING LIMITATION: 597 K0/LF4/QT-K0-2/QT-TC6-2/QT-TC6-3 each 0/64 run13 and joint; 598 K0 0/256, LF4 1/256 for both. The sole witness is a 14-run E4/E5; 832 dual counters and lag vectors agree. | [Report](SAVED_QT_LF4_RUN_CENSUS_20261030.md) |
+
+Across these saved synthetic groups, only one LF4 group had a return run of at least 13 and also met the fixed RF threshold. The first validation harness missed required mutant and lag checks before the initial census, so the corrected rerun and repeated-book synthetic results are exploratory and do not identify the Eye cipher.
+
+### Administrative intake: step620_IDEAS_ROWS.md
+
+| 2026-10-30 / Tier 1 / selected top-two census | Recount step 598's 256 paired LF4/K0 synthetic blocks using the two largest return pairs separately in each group. | Selected T2 ≥29/66: 1/256 in each family; fixed E1/W1+E4/E5 D2 ≥29/66: 0/256 in each. LF4−K0 mean T2 −.00628, paired bootstrap 95% [−.01532, +.00278]. | Descriptive, exploratory; fixed book quotas/reuse limit CP assumptions, step 598 control ordering failed; no Eye input or family-weight update. [Report](TOP_TWO_PAIR_CONCENTRATION_CENSUS_20261030.md). |
+
+The selected top-two threshold was reached once in each family, while the two fixed roles never reached it. This saved-cohort comparison is descriptive and does not establish an Eye mechanism or a meaningful difference between the families.
