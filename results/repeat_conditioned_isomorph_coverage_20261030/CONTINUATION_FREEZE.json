@@ -1,0 +1,15 @@
+{
+  "purpose": "complete and independently audit the missing nine-body packet sensitivity harness; this is after the Eye reading and cannot restore the original forward order",
+  "parent_freeze": "FREEZE.json",
+  "freeze_utc": "2026-10-30T08:12:29Z",
+  "seed": 583300002,
+  "packets": 16,
+  "labels": 83,
+  "lengths": [98, 102, 117, 101, 136, 123, 118, 119, 113],
+  "positive": "copy a relabelled 24-position equality pattern with exactly three repeats into bodies 0 and 1 at position 30",
+  "negative": "change the final copied repeat in body 1 to a different existing label, retaining the same background",
+  "no_double": "reject complete background and pattern draws if either arm contains an adjacent equality; 10000 attempts per pair",
+  "sensitivity": "1000 resamples of 64 complete paired packets; exact one-sided sign test alpha .05; required power .80",
+  "oracle": "direct bijection and exhaustive window pairs on two positive/negative pairs",
+  "effect_scope": "instrument sensitivity to the guaranteed copied-window gain only"
+}
