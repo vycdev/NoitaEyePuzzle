@@ -1,0 +1,45 @@
+{
+  "conclusion": "The unchanged comparator reports MATCH for lag endpoint, identity and repeat-excess mutations and raises rather than reports INCOMPLETE for a missing case. Frozen required reporting sensitivity is not met.",
+  "mutated_witness_rehashed": true,
+  "results": [
+    {
+      "mutation": "unchanged",
+      "result": "MATCH"
+    },
+    {
+      "mutation": "changed_output",
+      "result": "DISCREPANCY"
+    },
+    {
+      "mutation": "changed_action",
+      "result": "DISCREPANCY"
+    },
+    {
+      "exception": "ValueError",
+      "mutation": "missing_case",
+      "result": "ERROR"
+    },
+    {
+      "mutation": "wrong_support",
+      "result": "DISCREPANCY"
+    },
+    {
+      "mutation": "undefined_E8",
+      "result": "DISCREPANCY"
+    },
+    {
+      "mutation": "changed_lag_endpoint",
+      "result": "MATCH"
+    },
+    {
+      "mutation": "changed_identity",
+      "result": "MATCH"
+    },
+    {
+      "mutation": "changed_strength",
+      "result": "MATCH"
+    }
+  ],
+  "scope": "synthetic rehashed in-memory instrumentation; no pilot output or regrading",
+  "unchanged_comparator": "results/k0_constructive_witness_independent_redteam_20261030/compare.py"
+}
