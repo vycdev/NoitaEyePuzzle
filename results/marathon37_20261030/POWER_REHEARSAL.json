@@ -1,0 +1,87 @@
+{
+  "CANDIDATE_split_is_descriptive": true,
+  "completed_primitive_law": "All S2=66, fixed in-band occupancy; rawOmega target ties. Cell111 components gives333/111/222; rare E uses363/111/252. K0 nonE J40, rare E at target. NullJ50. E sampled inside corners. Whole-rule finalizer on serialized complete rows, not independent Boolean verdict flags.",
+  "n": 64,
+  "null_n": 64,
+  "passes80": false,
+  "planning": {
+    "K0_E": 0.0015,
+    "K0_corner": 0.03,
+    "binding": [
+      "independent",
+      "maximally_nested"
+    ],
+    "cell_E": 0.0025,
+    "cell_corner": 0.08,
+    "disjoint": "descriptive",
+    "gate": "whole-rule probability of PARTIAL or CANDIDATE>=.80 under both binding completed primitive laws; report exact necessary-test upper caps first; CANDIDATE rareE split report-only",
+    "null_corner": 0.01,
+    "null_n": 512
+  },
+  "qualification_lower": 0.0,
+  "results": {
+    "disjoint": {
+      "exact95": [
+        0.0,
+        0.841886116991581
+      ],
+      "necessary_cap": {
+        "K0_test": 0.04959116181865138,
+        "necessary_upper_bound": 0.04959116181865138,
+        "own_null_test": 0.14580249316526644
+      },
+      "power": 0.0,
+      "rare_E_split": {
+        "E_ge3": 0
+      },
+      "reps": 2,
+      "success": 0,
+      "verdicts": {
+        "NONE": 2
+      }
+    },
+    "independent": {
+      "exact95": [
+        0.0,
+        0.841886116991581
+      ],
+      "necessary_cap": {
+        "K0_test": 0.050444295680921125,
+        "necessary_upper_bound": 0.050444295680921125,
+        "own_null_test": 0.14722399365922703
+      },
+      "power": 0.0,
+      "rare_E_split": {
+        "E_ge3": 0
+      },
+      "reps": 2,
+      "success": 0,
+      "verdicts": {
+        "NONE": 1,
+        "NULL_REACHES": 1
+      }
+    },
+    "maximally_nested": {
+      "exact95": [
+        0.0,
+        0.841886116991581
+      ],
+      "necessary_cap": {
+        "K0_test": 0.040296885892821696,
+        "necessary_upper_bound": 0.040296885892821696,
+        "own_null_test": 0.15922686319724141
+      },
+      "power": 0.0,
+      "rare_E_split": {
+        "E_ge3": 0
+      },
+      "reps": 2,
+      "success": 0,
+      "verdicts": {
+        "NONE": 1,
+        "NULL_REACHES": 1
+      }
+    }
+  },
+  "status": "PASS"
+}

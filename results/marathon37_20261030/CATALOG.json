@@ -1,0 +1,621 @@
+{
+  "laws": [
+    {
+      "algorithm": "Nine revisions of a shared64-word master. Prepend1+i%3 private words. Delete master word j when(j+i)%7=0; otherwise insert one private word when(j+2i)%9=0 and emit master word j.",
+      "bits": "Report rank=sum(size-1) over shared donor-coordinate components strictly after each OPEN+1; multiply by log2(A) under an illustrative iid uniform character prior. Conditional equality constraints only, not key bits or Eye bits. Accidental equal letters with different donor coordinates add no bits.",
+      "common_algorithm": "Take the exact pinned TB3 source only; protect each body through its maximum shared prefix plus the first distinct fork character. Rewrite only after OPEN+1. All words sampled uniformly by occurrence from the same normalized public book (EN27/FI30); each includes trailing spaces. Cards are contiguous public-book excerpts starting on a word boundary, truncated only at their declared length. Repeat the stated construction until suffix capacity, truncate at exact body length. No ciphertext, target letters, mask or machine result is consulted. Structural acceptance is deterministic in one outer attempt; inherited baseline retries are separately recorded. Seed SHA256[743000000,source,law,trial], fixed32-bit PRNG in source743.",
+      "id": "REVISION_MASTER",
+      "lateness_and_J": "Indels shift common passages; different entry words defer clock agreement.",
+      "nearest": [
+        {
+          "map_term_present": false,
+          "rows": [
+            [
+              71,
+              "|2026-10-30 /Tier1 /710-BLOCK3_REVERSE|Reverse each disjoint length3 input block, including final short block, before ordinary safe deck encoding; decoder inverts deck then reversal. Nearest:IM27-ANAG; IM21-WORD/BLOCK8; step650 phase gate|COVARIANCE_DROP: Prime counterexample after2 common inputs at unequal block phases. Same-phase theorem retained; no independent phase3 evidence supplied. New:False. [Report](MARATHON35_20261030.md).|"
+            ],
+            [
+              72,
+              "|2026-10-30 /Tier1 /710-BLOCK5_ZIGZAG|Within each length5 block output positions[0,2,4,3,1]; final shorter block uses in-range positions in that order. Feed ordinary safe deck. Nearest:IM27-ANAG; IM21-WORD/BLOCK8; step650 phase gate|COVARIANCE_DROP: Prime counterexample after2 common inputs; same-phase s<=4 only. No independent phase5 evidence supplied. New:True. [Report](MARATHON35_20261030.md).|"
+            ]
+          ],
+          "term": "IM21-MOVE8"
+        },
+        {
+          "map_term_present": false,
+          "rows": [
+            [
+              1130,
+              "|1|Step337 MOVE8_K0: local source reorder plus shared48-token natural donor under persistentTC8|NOTHING for frozen gate: runs0/16,null0/16,masks0;card6/10,S2median79.5;floors9/14/0/10/14/4|[report](MARATHON21_SOURCE_LAW_13RUN_20261029.md),[screen](../results/marathon21_source_law_13run_20261029/SCREEN.json)|"
+            ]
+          ],
+          "term": "Step337 MOVE8_K0"
+        },
+        {
+          "map_term_present": false,
+          "rows": [
+            [
+              744,
+              "|2026-10-30 / Tier1 / IM23-QJ12|Anti-coincidence natural fork patch; new; closest 121-TF variable fork burst and IM21-SHARED alternate phrase|Catalogue only|UNCLEAR / NOT RUN;0 packets and0 negative coverage. [Report](MARATHON23_LATE_RETURNS_NO_READER_20261030.md). Synthetic only; no Eye fit, cipher identity, family exclusion or recovery credit.|"
+            ]
+          ],
+          "term": "IM23-QJ12"
+        }
+      ],
+      "novelty_distinction": "Word-scale repeated edits across the complete message family, rather than one local two-character reorder.",
+      "persona": "Patch-note copy editor",
+      "prediction": {
+        "cross_1_64": "higher than baseline",
+        "same_1_4": "no higher than baseline",
+        "same_5_8": "not necessarily higher than1_4"
+      },
+      "scoped_new": true,
+      "status": "PROPOSED_POST_HOC"
+    },
+    {
+      "algorithm": "Draw four shared contiguous cards of28..36 characters. Per body prepend one private word, uniformly shuffle all four cards and concatenate.",
+      "bits": "Report rank=sum(size-1) over shared donor-coordinate components strictly after each OPEN+1; multiply by log2(A) under an illustrative iid uniform character prior. Conditional equality constraints only, not key bits or Eye bits. Accidental equal letters with different donor coordinates add no bits.",
+      "common_algorithm": "Take the exact pinned TB3 source only; protect each body through its maximum shared prefix plus the first distinct fork character. Rewrite only after OPEN+1. All words sampled uniformly by occurrence from the same normalized public book (EN27/FI30); each includes trailing spaces. Cards are contiguous public-book excerpts starting on a word boundary, truncated only at their declared length. Repeat the stated construction until suffix capacity, truncate at exact body length. No ciphertext, target letters, mask or machine result is consulted. Structural acceptance is deterministic in one outer attempt; inherited baseline retries are separately recorded. Seed SHA256[743000000,source,law,trial], fixed32-bit PRNG in source743.",
+      "id": "CARD_PERMUTE",
+      "lateness_and_J": "Unequal card lengths and order shift shared material; long card interiors may raise map components.",
+      "nearest": [
+        {
+          "map_term_present": false,
+          "rows": [
+            [
+              71,
+              "|2026-10-30 /Tier1 /710-BLOCK3_REVERSE|Reverse each disjoint length3 input block, including final short block, before ordinary safe deck encoding; decoder inverts deck then reversal. Nearest:IM27-ANAG; IM21-WORD/BLOCK8; step650 phase gate|COVARIANCE_DROP: Prime counterexample after2 common inputs at unequal block phases. Same-phase theorem retained; no independent phase3 evidence supplied. New:False. [Report](MARATHON35_20261030.md).|"
+            ],
+            [
+              72,
+              "|2026-10-30 /Tier1 /710-BLOCK5_ZIGZAG|Within each length5 block output positions[0,2,4,3,1]; final shorter block uses in-range positions in that order. Feed ordinary safe deck. Nearest:IM27-ANAG; IM21-WORD/BLOCK8; step650 phase gate|COVARIANCE_DROP: Prime counterexample after2 common inputs; same-phase s<=4 only. No independent phase5 evidence supplied. New:True. [Report](MARATHON35_20261030.md).|"
+            ]
+          ],
+          "term": "IM21-BLOCK8"
+        },
+        {
+          "map_term_present": false,
+          "rows": [
+            [
+              1134,
+              "|1|Step337 BLOCK8_K0: local source reorder plus shared48-token natural donor under persistentTC8|NOTHING for frozen gate: runs0/16,null0/16,masks0;card6/10,S2median82.5;floors10/13/0/11/12/4|[report](MARATHON21_SOURCE_LAW_13RUN_20261029.md),[screen](../results/marathon21_source_law_13run_20261029/SCREEN.json)|"
+            ]
+          ],
+          "term": "Step337 BLOCK8_K0"
+        }
+      ],
+      "novelty_distinction": "Whole variable-length passage permutations across nine bodies; old BLOCK8 exchanges two fixed four-character blocks.",
+      "persona": "Epistolary quest writer",
+      "prediction": {
+        "cross_1_64": "higher than baseline",
+        "same_1_4": "no higher than baseline",
+        "same_5_8": "not necessarily higher than1_4"
+      },
+      "scoped_new": true,
+      "status": "PROPOSED_POST_HOC"
+    },
+    {
+      "algorithm": "Repeat three shared labels/cards cyclically; before label j emit1+(i+j)%2 independently drawn slot words.",
+      "bits": "Report rank=sum(size-1) over shared donor-coordinate components strictly after each OPEN+1; multiply by log2(A) under an illustrative iid uniform character prior. Conditional equality constraints only, not key bits or Eye bits. Accidental equal letters with different donor coordinates add no bits.",
+      "common_algorithm": "Take the exact pinned TB3 source only; protect each body through its maximum shared prefix plus the first distinct fork character. Rewrite only after OPEN+1. All words sampled uniformly by occurrence from the same normalized public book (EN27/FI30); each includes trailing spaces. Cards are contiguous public-book excerpts starting on a word boundary, truncated only at their declared length. Repeat the stated construction until suffix capacity, truncate at exact body length. No ciphertext, target letters, mask or machine result is consulted. Structural acceptance is deterministic in one outer attempt; inherited baseline retries are separately recorded. Seed SHA256[743000000,source,law,trial], fixed32-bit PRNG in source743.",
+      "id": "RECORD_SLOTS",
+      "lateness_and_J": "Variable slots move long common labels to unequal clocks.",
+      "nearest": [
+        {
+          "map_term_present": false,
+          "rows": [
+            [
+              63,
+              "|2026-10-30 /Tier1 /710-CHECKPOINT_LATCH|Deck D and snapshot B start equal. Emit D[a], update D by safe U_a; input0 saves updated D into B; input1 restores B into D; other letters leave B. Test arbitrary histories. Nearest:IM19-AG8; IM13-GL; IM27-TRIE|NO_DOUBLE_KILL: Prime toy legal restore emits an adjacent repeat; arbitrary stored/current relations also lack a universal common-input premise. New:True. [Report](MARATHON35_20261030.md).|"
+            ]
+          ],
+          "term": "IM27-TRIE"
+        },
+        {
+          "map_term_present": true,
+          "rows": [
+            [
+              584,
+              "|2026-10-30 / Tier1 /510-eye|Open only sealed four maps once after FREEZE; no body decode.|**UNINFORMATIVE:** component SAT (necessary survival), G83 SAT, GEN SAT; main pG83=0.0622568093385214,pGEN=0.09727626459143969; sensitivity=0.1076923076923077/0.15384615384615385. Witnesses replay all arrows. No readable text, recovery credit, SIGNAL or family exclusion. [Report](W1_E2_COSET_PACKED_GEN_DECISION_20261030.md).|"
+            ],
+            [
+              1354,
+              "<!-- step332-rebase-fold sha256:805b048e6b47e9fa2a219b9d7bf1f1116ba9a22e60915c1966fae07622a59343 commit:52397d64d8fa442dfd5afe37185948f794cd315a path:notes/pending/step358_IDEAS_ROWS.md -->"
+            ]
+          ],
+          "term": "622"
+        },
+        {
+          "map_term_present": false,
+          "rows": [
+            [
+              744,
+              "|2026-10-30 / Tier1 / IM23-QJ12|Anti-coincidence natural fork patch; new; closest 121-TF variable fork burst and IM21-SHARED alternate phrase|Catalogue only|UNCLEAR / NOT RUN;0 packets and0 negative coverage. [Report](MARATHON23_LATE_RETURNS_NO_READER_20261030.md). Synthetic only; no Eye fit, cipher identity, family exclusion or recovery credit.|"
+            ],
+            [
+              748,
+              "|2026-10-30 / Tier1 / IM23-LX12|Lexical contrast clades; extension; closest 121-TF fork patches; IM21-SHARED|Catalogue only|UNCLEAR / NOT RUN;0 packets and0 negative coverage. [Report](MARATHON23_LATE_RETURNS_NO_READER_20261030.md). Synthetic only; no Eye fit, cipher identity, family exclusion or recovery credit.|"
+            ]
+          ],
+          "term": "IM21-SHARED"
+        }
+      ],
+      "novelty_distinction": "Repeated form labels with occurrence-specific slots, without equality-graph projection.",
+      "persona": "Municipal form drafter",
+      "prediction": {
+        "cross_1_64": "higher than baseline",
+        "same_1_4": "no higher than baseline",
+        "same_5_8": "not necessarily higher than1_4"
+      },
+      "scoped_new": true,
+      "status": "PROPOSED_POST_HOC"
+    },
+    {
+      "algorithm": "Repeat a shared29-character refrain six times. Each occurrence has1+(i+j)%3 new line words before it.",
+      "bits": "Report rank=sum(size-1) over shared donor-coordinate components strictly after each OPEN+1; multiply by log2(A) under an illustrative iid uniform character prior. Conditional equality constraints only, not key bits or Eye bits. Accidental equal letters with different donor coordinates add no bits.",
+      "common_algorithm": "Take the exact pinned TB3 source only; protect each body through its maximum shared prefix plus the first distinct fork character. Rewrite only after OPEN+1. All words sampled uniformly by occurrence from the same normalized public book (EN27/FI30); each includes trailing spaces. Cards are contiguous public-book excerpts starting on a word boundary, truncated only at their declared length. Repeat the stated construction until suffix capacity, truncate at exact body length. No ciphertext, target letters, mask or machine result is consulted. Structural acceptance is deterministic in one outer attempt; inherited baseline retries are separately recorded. Seed SHA256[743000000,source,law,trial], fixed32-bit PRNG in source743.",
+      "id": "VERSE_RUBATO",
+      "lateness_and_J": "Unequal line lengths move a shared refrain; small entry lines might buy delayed common clocks.",
+      "nearest": [
+        {
+          "map_term_present": false,
+          "rows": [
+            [
+              2796,
+              "| 2026-10-29 / Tier1 / IM17-REF | Literal repeated refrain: Could raise late S2 but may also raise early E8; no escape demonstrated. | Not selected; zero packets | UNCLEAR / UNTESTED; zero experimental coverage | Extension/duplicate; no new-family coverage. [Report](MARATHON17_20261029.md); [catalog](../results/marathon17_20261029/CATALOG.json). |"
+            ]
+          ],
+          "term": "IM17-REF"
+        },
+        {
+          "map_term_present": false,
+          "rows": [
+            [
+              3811,
+              "| 2026-10-29 / Tier1 / TC fixed verse-refrain | One same-book eight-token fragment copied at body positions 32, 64, 96 where complete, over accepted TB3, paired with unchanged TC-m16-L3. | TOO WEAK, pilot32: S2 p=.16864, E8 p=.24779 (Holm2 .01); structure hits 1/3/1/0/1/3 versus floor4, S2 interval19\u201379. Main NOT_RUN by frozen rule. Pre-seal end-to-end rehearsal and transitive pin verification were incomplete, so treat as diagnostic; all64 pilot packets independently rescored and four pairs fully replayed afterward. [report](TC_VERSE_REFRAIN_SCREEN_20261029.md). |"
+            ]
+          ],
+          "term": "TC fixed verse-refrain"
+        }
+      ],
+      "novelty_distinction": "Extension of fixed refrain laws: variable complete-word line lengths, no new source principle claimed.",
+      "persona": "Antiphonal chant director",
+      "prediction": {
+        "cross_1_64": "higher than baseline",
+        "same_1_4": "no higher than baseline",
+        "same_5_8": "not necessarily higher than1_4"
+      },
+      "scoped_new": false,
+      "status": "PROPOSED_POST_HOC"
+    },
+    {
+      "algorithm": "A shared ordered sequence of four28..36-character quotations, cycled twice. Prepend1+i%2 private words and insert1+(i+j)%3 new gloss words after quotation j.",
+      "bits": "Report rank=sum(size-1) over shared donor-coordinate components strictly after each OPEN+1; multiply by log2(A) under an illustrative iid uniform character prior. Conditional equality constraints only, not key bits or Eye bits. Accidental equal letters with different donor coordinates add no bits.",
+      "common_algorithm": "Take the exact pinned TB3 source only; protect each body through its maximum shared prefix plus the first distinct fork character. Rewrite only after OPEN+1. All words sampled uniformly by occurrence from the same normalized public book (EN27/FI30); each includes trailing spaces. Cards are contiguous public-book excerpts starting on a word boundary, truncated only at their declared length. Repeat the stated construction until suffix capacity, truncate at exact body length. No ciphertext, target letters, mask or machine result is consulted. Structural acceptance is deterministic in one outer attempt; inherited baseline retries are separately recorded. Seed SHA256[743000000,source,law,trial], fixed32-bit PRNG in source743.",
+      "id": "GLOSS_INTERLEAVE",
+      "lateness_and_J": "Insertion-only annotation history keeps quotation order while shifting their positions.",
+      "nearest": [
+        {
+          "map_term_present": false,
+          "rows": [
+            [
+              71,
+              "|2026-10-30 /Tier1 /710-BLOCK3_REVERSE|Reverse each disjoint length3 input block, including final short block, before ordinary safe deck encoding; decoder inverts deck then reversal. Nearest:IM27-ANAG; IM21-WORD/BLOCK8; step650 phase gate|COVARIANCE_DROP: Prime counterexample after2 common inputs at unequal block phases. Same-phase theorem retained; no independent phase3 evidence supplied. New:False. [Report](MARATHON35_20261030.md).|"
+            ],
+            [
+              72,
+              "|2026-10-30 /Tier1 /710-BLOCK5_ZIGZAG|Within each length5 block output positions[0,2,4,3,1]; final shorter block uses in-range positions in that order. Feed ordinary safe deck. Nearest:IM27-ANAG; IM21-WORD/BLOCK8; step650 phase gate|COVARIANCE_DROP: Prime counterexample after2 common inputs; same-phase s<=4 only. No independent phase5 evidence supplied. New:True. [Report](MARATHON35_20261030.md).|"
+            ]
+          ],
+          "term": "IM21-ECHO"
+        },
+        {
+          "map_term_present": false,
+          "rows": [
+            [
+              1130,
+              "|1|Step337 MOVE8_K0: local source reorder plus shared48-token natural donor under persistentTC8|NOTHING for frozen gate: runs0/16,null0/16,masks0;card6/10,S2median79.5;floors9/14/0/10/14/4|[report](MARATHON21_SOURCE_LAW_13RUN_20261029.md),[screen](../results/marathon21_source_law_13run_20261029/SCREEN.json)|"
+            ]
+          ],
+          "term": "Step337 MOVE8_K0"
+        }
+      ],
+      "novelty_distinction": "Repeated ordered quotation/gloss layers, distinct from one alternate phrase and a common tail.",
+      "persona": "Patch-note copy editor",
+      "prediction": {
+        "cross_1_64": "higher than baseline",
+        "same_1_4": "no higher than baseline",
+        "same_5_8": "not necessarily higher than1_4"
+      },
+      "scoped_new": true,
+      "status": "PROPOSED_POST_HOC"
+    },
+    {
+      "algorithm": "A64-word master on a circle. Body i begins at word(3i)%32 and reads cyclically.",
+      "bits": "Report rank=sum(size-1) over shared donor-coordinate components strictly after each OPEN+1; multiply by log2(A) under an illustrative iid uniform character prior. Conditional equality constraints only, not key bits or Eye bits. Accidental equal letters with different donor coordinates add no bits.",
+      "common_algorithm": "Take the exact pinned TB3 source only; protect each body through its maximum shared prefix plus the first distinct fork character. Rewrite only after OPEN+1. All words sampled uniformly by occurrence from the same normalized public book (EN27/FI30); each includes trailing spaces. Cards are contiguous public-book excerpts starting on a word boundary, truncated only at their declared length. Repeat the stated construction until suffix capacity, truncate at exact body length. No ciphertext, target letters, mask or machine result is consulted. Structural acceptance is deterministic in one outer attempt; inherited baseline retries are separately recorded. Seed SHA256[743000000,source,law,trial], fixed32-bit PRNG in source743.",
+      "id": "RING_CITATION",
+      "lateness_and_J": "Different word-boundary citation entry points create cross-clock common runs. No same-clock rise is guaranteed.",
+      "nearest": [
+        {
+          "map_term_present": false,
+          "rows": [
+            [
+              71,
+              "|2026-10-30 /Tier1 /710-BLOCK3_REVERSE|Reverse each disjoint length3 input block, including final short block, before ordinary safe deck encoding; decoder inverts deck then reversal. Nearest:IM27-ANAG; IM21-WORD/BLOCK8; step650 phase gate|COVARIANCE_DROP: Prime counterexample after2 common inputs at unequal block phases. Same-phase theorem retained; no independent phase3 evidence supplied. New:False. [Report](MARATHON35_20261030.md).|"
+            ],
+            [
+              72,
+              "|2026-10-30 /Tier1 /710-BLOCK5_ZIGZAG|Within each length5 block output positions[0,2,4,3,1]; final shorter block uses in-range positions in that order. Feed ordinary safe deck. Nearest:IM27-ANAG; IM21-WORD/BLOCK8; step650 phase gate|COVARIANCE_DROP: Prime counterexample after2 common inputs; same-phase s<=4 only. No independent phase5 evidence supplied. New:True. [Report](MARATHON35_20261030.md).|"
+            ]
+          ],
+          "term": "IM21-ROT4"
+        },
+        {
+          "map_term_present": true,
+          "rows": [
+            [
+              2655,
+              "|A copy-graph curve identifies added-copy quotas under independent natural suffixes.|At least26/32 within\u00b1.07 at each c=.2/.3/.4.|32 I training and32 heldout groups, six quotas, fixed TC curve.|UNCLEAR: synthetic source capability, no cipher SIGNAL.|TC32/30/29; O3 with TC curve32/30/28; Q4 28/17/6 per32.|"
+            ],
+            [
+              3057,
+              "NEXT: Calibrate copy-graph rank on independent-source packets with a frozen copy topology, then test transfer to the five historical source arms."
+            ]
+          ],
+          "term": "copy-graph"
+        }
+      ],
+      "novelty_distinction": "Whole-document circular excerpts at different word boundaries, not rotations of fixed four-character blocks.",
+      "persona": "Epistolary quest writer",
+      "prediction": {
+        "cross_1_64": "higher than baseline",
+        "same_1_4": "no higher than baseline",
+        "same_5_8": "not necessarily higher than1_4"
+      },
+      "scoped_new": true,
+      "status": "PROPOSED_POST_HOC"
+    },
+    {
+      "algorithm": "Body0 is private. Each later body i starts with1+i%3 private words, quotes34 characters from finalized body floor((i-1)/2), starting at that parent free boundary plus uniform0..7, then appends private words.",
+      "bits": "Report rank=sum(size-1) over shared donor-coordinate components strictly after each OPEN+1; multiply by log2(A) under an illustrative iid uniform character prior. Conditional equality constraints only, not key bits or Eye bits. Accidental equal letters with different donor coordinates add no bits.",
+      "common_algorithm": "Take the exact pinned TB3 source only; protect each body through its maximum shared prefix plus the first distinct fork character. Rewrite only after OPEN+1. All words sampled uniformly by occurrence from the same normalized public book (EN27/FI30); each includes trailing spaces. Cards are contiguous public-book excerpts starting on a word boundary, truncated only at their declared length. Repeat the stated construction until suffix capacity, truncate at exact body length. No ciphertext, target letters, mask or machine result is consulted. Structural acceptance is deterministic in one outer attempt; inherited baseline retries are separately recorded. Seed SHA256[743000000,source,law,trial], fixed32-bit PRNG in source743.",
+      "id": "CHAIN_HANDOFF",
+      "lateness_and_J": "Acyclic message forwarding creates shared unequal-clock quotes with partial transitive ancestry.",
+      "nearest": [
+        {
+          "map_term_present": true,
+          "rows": [
+            [
+              2655,
+              "|A copy-graph curve identifies added-copy quotas under independent natural suffixes.|At least26/32 within\u00b1.07 at each c=.2/.3/.4.|32 I training and32 heldout groups, six quotas, fixed TC curve.|UNCLEAR: synthetic source capability, no cipher SIGNAL.|TC32/30/29; O3 with TC curve32/30/28; Q4 28/17/6 per32.|"
+            ],
+            [
+              3057,
+              "NEXT: Calibrate copy-graph rank on independent-source packets with a frozen copy topology, then test transfer to the five historical source arms."
+            ]
+          ],
+          "term": "copy-graph"
+        },
+        {
+          "map_term_present": true,
+          "rows": [
+            [
+              584,
+              "|2026-10-30 / Tier1 /510-eye|Open only sealed four maps once after FREEZE; no body decode.|**UNINFORMATIVE:** component SAT (necessary survival), G83 SAT, GEN SAT; main pG83=0.0622568093385214,pGEN=0.09727626459143969; sensitivity=0.1076923076923077/0.15384615384615385. Witnesses replay all arrows. No readable text, recovery credit, SIGNAL or family exclusion. [Report](W1_E2_COSET_PACKED_GEN_DECISION_20261030.md).|"
+            ],
+            [
+              1354,
+              "<!-- step332-rebase-fold sha256:805b048e6b47e9fa2a219b9d7bf1f1116ba9a22e60915c1966fae07622a59343 commit:52397d64d8fa442dfd5afe37185948f794cd315a path:notes/pending/step358_IDEAS_ROWS.md -->"
+            ]
+          ],
+          "term": "622"
+        }
+      ],
+      "novelty_distinction": "Extension of241 acyclic earlier-body copy operator, not new in principle.",
+      "persona": "Epistolary quest writer",
+      "prediction": {
+        "cross_1_64": "higher than baseline",
+        "same_1_4": "no higher than baseline",
+        "same_5_8": "not necessarily higher than1_4"
+      },
+      "scoped_new": false,
+      "status": "PROPOSED_POST_HOC"
+    },
+    {
+      "algorithm": "Private complete-word proposals truncated to fill up to absolute clock31, then one common64-word master suffix in every body.",
+      "bits": "Report rank=sum(size-1) over shared donor-coordinate components strictly after each OPEN+1; multiply by log2(A) under an illustrative iid uniform character prior. Conditional equality constraints only, not key bits or Eye bits. Accidental equal letters with different donor coordinates add no bits.",
+      "common_algorithm": "Take the exact pinned TB3 source only; protect each body through its maximum shared prefix plus the first distinct fork character. Rewrite only after OPEN+1. All words sampled uniformly by occurrence from the same normalized public book (EN27/FI30); each includes trailing spaces. Cards are contiguous public-book excerpts starting on a word boundary, truncated only at their declared length. Repeat the stated construction until suffix capacity, truncate at exact body length. No ciphertext, target letters, mask or machine result is consulted. Structural acceptance is deterministic in one outer attempt; inherited baseline retries are separately recorded. Seed SHA256[743000000,source,law,trial], fixed32-bit PRNG in source743.",
+      "id": "RUNIN_REJOIN",
+      "lateness_and_J": "A common suffix starts after private run-ins and may lift later same-clock sharing; little off-clock gain predicted.",
+      "nearest": [
+        {
+          "map_term_present": true,
+          "rows": [
+            [
+              744,
+              "|2026-10-30 / Tier1 / IM23-QJ12|Anti-coincidence natural fork patch; new; closest 121-TF variable fork burst and IM21-SHARED alternate phrase|Catalogue only|UNCLEAR / NOT RUN;0 packets and0 negative coverage. [Report](MARATHON23_LATE_RETURNS_NO_READER_20261030.md). Synthetic only; no Eye fit, cipher identity, family exclusion or recovery credit.|"
+            ],
+            [
+              748,
+              "|2026-10-30 / Tier1 / IM23-LX12|Lexical contrast clades; extension; closest 121-TF fork patches; IM21-SHARED|Catalogue only|UNCLEAR / NOT RUN;0 packets and0 negative coverage. [Report](MARATHON23_LATE_RETURNS_NO_READER_20261030.md). Synthetic only; no Eye fit, cipher identity, family exclusion or recovery credit.|"
+            ]
+          ],
+          "term": "121-TF"
+        },
+        {
+          "map_term_present": false,
+          "rows": [
+            [
+              744,
+              "|2026-10-30 / Tier1 / IM23-QJ12|Anti-coincidence natural fork patch; new; closest 121-TF variable fork burst and IM21-SHARED alternate phrase|Catalogue only|UNCLEAR / NOT RUN;0 packets and0 negative coverage. [Report](MARATHON23_LATE_RETURNS_NO_READER_20261030.md). Synthetic only; no Eye fit, cipher identity, family exclusion or recovery credit.|"
+            ],
+            [
+              748,
+              "|2026-10-30 / Tier1 / IM23-LX12|Lexical contrast clades; extension; closest 121-TF fork patches; IM21-SHARED|Catalogue only|UNCLEAR / NOT RUN;0 packets and0 negative coverage. [Report](MARATHON23_LATE_RETURNS_NO_READER_20261030.md). Synthetic only; no Eye fit, cipher identity, family exclusion or recovery credit.|"
+            ]
+          ],
+          "term": "IM21-SHARED"
+        }
+      ],
+      "novelty_distinction": "Fixed-clock common-tail extension ofTF; retained as an explicit source mechanism comparator.",
+      "persona": "Antiphonal chant director",
+      "prediction": {
+        "cross_1_64": "lower than baseline",
+        "same_1_4": "no higher than baseline",
+        "same_5_8": "higher than1_4"
+      },
+      "scoped_new": false,
+      "status": "PROPOSED_POST_HOC"
+    },
+    {
+      "algorithm": "At item j, emit a private value word then shared master words0..(3+(i+j)%5)-1. Repeat12 items before truncation.",
+      "bits": "Report rank=sum(size-1) over shared donor-coordinate components strictly after each OPEN+1; multiply by log2(A) under an illustrative iid uniform character prior. Conditional equality constraints only, not key bits or Eye bits. Accidental equal letters with different donor coordinates add no bits.",
+      "common_algorithm": "Take the exact pinned TB3 source only; protect each body through its maximum shared prefix plus the first distinct fork character. Rewrite only after OPEN+1. All words sampled uniformly by occurrence from the same normalized public book (EN27/FI30); each includes trailing spaces. Cards are contiguous public-book excerpts starting on a word boundary, truncated only at their declared length. Repeat the stated construction until suffix capacity, truncate at exact body length. No ciphertext, target letters, mask or machine result is consulted. Structural acceptance is deterministic in one outer attempt; inherited baseline retries are separately recorded. Seed SHA256[743000000,source,law,trial], fixed32-bit PRNG in source743.",
+      "id": "CHECKLIST_RATCHET",
+      "lateness_and_J": "Nested cumulative rubrics share differently sized fragments, with private values shifting item starts.",
+      "nearest": [
+        {
+          "map_term_present": false,
+          "rows": [
+            [
+              63,
+              "|2026-10-30 /Tier1 /710-CHECKPOINT_LATCH|Deck D and snapshot B start equal. Emit D[a], update D by safe U_a; input0 saves updated D into B; input1 restores B into D; other letters leave B. Test arbitrary histories. Nearest:IM19-AG8; IM13-GL; IM27-TRIE|NO_DOUBLE_KILL: Prime toy legal restore emits an adjacent repeat; arbitrary stored/current relations also lack a universal common-input premise. New:True. [Report](MARATHON35_20261030.md).|"
+            ]
+          ],
+          "term": "IM27-TRIE"
+        },
+        {
+          "map_term_present": false,
+          "rows": [
+            [
+              2796,
+              "| 2026-10-29 / Tier1 / IM17-REF | Literal repeated refrain: Could raise late S2 but may also raise early E8; no escape demonstrated. | Not selected; zero packets | UNCLEAR / UNTESTED; zero experimental coverage | Extension/duplicate; no new-family coverage. [Report](MARATHON17_20261029.md); [catalog](../results/marathon17_20261029/CATALOG.json). |"
+            ]
+          ],
+          "term": "IM17-REF"
+        }
+      ],
+      "novelty_distinction": "Nested repeated rubric prefixes create a source graph different from a single fixed refrain or imposed kin graph.",
+      "persona": "Municipal form drafter",
+      "prediction": {
+        "cross_1_64": "higher than baseline",
+        "same_1_4": "no higher than baseline",
+        "same_5_8": "not necessarily higher than1_4"
+      },
+      "scoped_new": true,
+      "status": "PROPOSED_POST_HOC"
+    },
+    {
+      "algorithm": "Use two shared28..36-character voice passages. Body class i%3 follows AAB, BAB or BBA cyclically. Before each speech insert1+i%2 private response words.",
+      "bits": "Report rank=sum(size-1) over shared donor-coordinate components strictly after each OPEN+1; multiply by log2(A) under an illustrative iid uniform character prior. Conditional equality constraints only, not key bits or Eye bits. Accidental equal letters with different donor coordinates add no bits.",
+      "common_algorithm": "Take the exact pinned TB3 source only; protect each body through its maximum shared prefix plus the first distinct fork character. Rewrite only after OPEN+1. All words sampled uniformly by occurrence from the same normalized public book (EN27/FI30); each includes trailing spaces. Cards are contiguous public-book excerpts starting on a word boundary, truncated only at their declared length. Repeat the stated construction until suffix capacity, truncate at exact body length. No ciphertext, target letters, mask or machine result is consulted. Structural acceptance is deterministic in one outer attempt; inherited baseline retries are separately recorded. Seed SHA256[743000000,source,law,trial], fixed32-bit PRNG in source743.",
+      "id": "DIALOGUE_CROSSCUT",
+      "lateness_and_J": "Unequal speaker recurrence and responses create off-clock speech reuse.",
+      "nearest": [
+        {
+          "map_term_present": false,
+          "rows": [
+            [
+              2794,
+              "| 2026-10-29 / Tier1 / IM17-ANT | Antiphonal dependency source: Delayed token dependence supplies late return opportunities without increasing every immediate copy; same biased encoder retains b. | Not selected; zero packets | UNCLEAR / UNTESTED; zero experimental coverage | Scoped new prior. [Report](MARATHON17_20261029.md); [catalog](../results/marathon17_20261029/CATALOG.json). |"
+            ]
+          ],
+          "term": "IM17-ANT"
+        },
+        {
+          "map_term_present": false,
+          "rows": [
+            [
+              71,
+              "|2026-10-30 /Tier1 /710-BLOCK3_REVERSE|Reverse each disjoint length3 input block, including final short block, before ordinary safe deck encoding; decoder inverts deck then reversal. Nearest:IM27-ANAG; IM21-WORD/BLOCK8; step650 phase gate|COVARIANCE_DROP: Prime counterexample after2 common inputs at unequal block phases. Same-phase theorem retained; no independent phase3 evidence supplied. New:False. [Report](MARATHON35_20261030.md).|"
+            ],
+            [
+              72,
+              "|2026-10-30 /Tier1 /710-BLOCK5_ZIGZAG|Within each length5 block output positions[0,2,4,3,1]; final shorter block uses in-range positions in that order. Feed ordinary safe deck. Nearest:IM27-ANAG; IM21-WORD/BLOCK8; step650 phase gate|COVARIANCE_DROP: Prime counterexample after2 common inputs; same-phase s<=4 only. No independent phase5 evidence supplied. New:True. [Report](MARATHON35_20261030.md).|"
+            ]
+          ],
+          "term": "IM21-BLOCK8"
+        }
+      ],
+      "novelty_distinction": "Specific repeated two-voice intercut graph; prior antiphonal dependency alone supplies no concrete AAB/BAB/BBA law.",
+      "persona": "Epistolary quest writer",
+      "prediction": {
+        "cross_1_64": "higher than baseline",
+        "same_1_4": "no higher than baseline",
+        "same_5_8": "not necessarily higher than1_4"
+      },
+      "scoped_new": true,
+      "status": "PROPOSED_POST_HOC"
+    },
+    {
+      "algorithm": "Repeat three shared cards cyclically, each preceded by16 characters of fresh word proposals; last word truncated to annotation width.",
+      "bits": "Report rank=sum(size-1) over shared donor-coordinate components strictly after each OPEN+1; multiply by log2(A) under an illustrative iid uniform character prior. Conditional equality constraints only, not key bits or Eye bits. Accidental equal letters with different donor coordinates add no bits.",
+      "common_algorithm": "Take the exact pinned TB3 source only; protect each body through its maximum shared prefix plus the first distinct fork character. Rewrite only after OPEN+1. All words sampled uniformly by occurrence from the same normalized public book (EN27/FI30); each includes trailing spaces. Cards are contiguous public-book excerpts starting on a word boundary, truncated only at their declared length. Repeat the stated construction until suffix capacity, truncate at exact body length. No ciphertext, target letters, mask or machine result is consulted. Structural acceptance is deterministic in one outer attempt; inherited baseline retries are separately recorded. Seed SHA256[743000000,source,law,trial], fixed32-bit PRNG in source743.",
+      "id": "MARGINAL_CATCHUP",
+      "lateness_and_J": "Fixed-width annotations realign same-class bodies at record boundaries; early suppression is uncertain.",
+      "nearest": [
+        {
+          "map_term_present": true,
+          "rows": [
+            [
+              744,
+              "|2026-10-30 / Tier1 / IM23-QJ12|Anti-coincidence natural fork patch; new; closest 121-TF variable fork burst and IM21-SHARED alternate phrase|Catalogue only|UNCLEAR / NOT RUN;0 packets and0 negative coverage. [Report](MARATHON23_LATE_RETURNS_NO_READER_20261030.md). Synthetic only; no Eye fit, cipher identity, family exclusion or recovery credit.|"
+            ],
+            [
+              748,
+              "|2026-10-30 / Tier1 / IM23-LX12|Lexical contrast clades; extension; closest 121-TF fork patches; IM21-SHARED|Catalogue only|UNCLEAR / NOT RUN;0 packets and0 negative coverage. [Report](MARATHON23_LATE_RETURNS_NO_READER_20261030.md). Synthetic only; no Eye fit, cipher identity, family exclusion or recovery credit.|"
+            ]
+          ],
+          "term": "121-TF"
+        },
+        {
+          "map_term_present": true,
+          "rows": [
+            [
+              87,
+              "|2026-10-30 / Tier 1 /680-law-legality|A d=1 rail bank should decode, avoid doubles and become covariant after one common letter; a shifted donor-extension source should retain\u226580% of events.|PASS: both doses/alphabets, 2400 decoded characters, 800 covariant ticks; four mutant classes. S3 is a new law and retains 3927/4181 events (93.9249%). [Report](REPEAT_MAP_REPAIR_FRONTIER_20261030.md).|"
+            ]
+          ],
+          "term": "680-law-legality"
+        }
+      ],
+      "novelty_distinction": "Extension of fixed-width common-tail and donor continuation ideas; no new principle claimed.",
+      "persona": "Municipal form drafter",
+      "prediction": {
+        "cross_1_64": "higher than baseline",
+        "same_1_4": "no higher than baseline",
+        "same_5_8": "higher than1_4"
+      },
+      "scoped_new": false,
+      "status": "PROPOSED_POST_HOC"
+    },
+    {
+      "algorithm": "Prepend1+i%3 private words, quote eight shared words forward, one private turning word, then the shared words in reverse word order; repeat five times.",
+      "bits": "Report rank=sum(size-1) over shared donor-coordinate components strictly after each OPEN+1; multiply by log2(A) under an illustrative iid uniform character prior. Conditional equality constraints only, not key bits or Eye bits. Accidental equal letters with different donor coordinates add no bits.",
+      "common_algorithm": "Take the exact pinned TB3 source only; protect each body through its maximum shared prefix plus the first distinct fork character. Rewrite only after OPEN+1. All words sampled uniformly by occurrence from the same normalized public book (EN27/FI30); each includes trailing spaces. Cards are contiguous public-book excerpts starting on a word boundary, truncated only at their declared length. Repeat the stated construction until suffix capacity, truncate at exact body length. No ciphertext, target letters, mask or machine result is consulted. Structural acceptance is deterministic in one outer attempt; inherited baseline retries are separately recorded. Seed SHA256[743000000,source,law,trial], fixed32-bit PRNG in source743.",
+      "id": "PALINDROME_QUOTE",
+      "lateness_and_J": "Quote and word-reverse quote create two reusable passage orders at variable clocks.",
+      "nearest": [
+        {
+          "map_term_present": false,
+          "rows": [
+            [
+              71,
+              "|2026-10-30 /Tier1 /710-BLOCK3_REVERSE|Reverse each disjoint length3 input block, including final short block, before ordinary safe deck encoding; decoder inverts deck then reversal. Nearest:IM27-ANAG; IM21-WORD/BLOCK8; step650 phase gate|COVARIANCE_DROP: Prime counterexample after2 common inputs at unequal block phases. Same-phase theorem retained; no independent phase3 evidence supplied. New:False. [Report](MARATHON35_20261030.md).|"
+            ],
+            [
+              72,
+              "|2026-10-30 /Tier1 /710-BLOCK5_ZIGZAG|Within each length5 block output positions[0,2,4,3,1]; final shorter block uses in-range positions in that order. Feed ordinary safe deck. Nearest:IM27-ANAG; IM21-WORD/BLOCK8; step650 phase gate|COVARIANCE_DROP: Prime counterexample after2 common inputs; same-phase s<=4 only. No independent phase5 evidence supplied. New:True. [Report](MARATHON35_20261030.md).|"
+            ]
+          ],
+          "term": "IM21-REV4"
+        },
+        {
+          "map_term_present": false,
+          "rows": [
+            [
+              2796,
+              "| 2026-10-29 / Tier1 / IM17-REF | Literal repeated refrain: Could raise late S2 but may also raise early E8; no escape demonstrated. | Not selected; zero packets | UNCLEAR / UNTESTED; zero experimental coverage | Extension/duplicate; no new-family coverage. [Report](MARATHON17_20261029.md); [catalog](../results/marathon17_20261029/CATALOG.json). |"
+            ]
+          ],
+          "term": "IM17-REF"
+        }
+      ],
+      "novelty_distinction": "Extension of reversal and refrain ideas; whole-word mirror is not counted new.",
+      "persona": "Antiphonal chant director",
+      "prediction": {
+        "cross_1_64": "higher than baseline",
+        "same_1_4": "no higher than baseline",
+        "same_5_8": "not necessarily higher than1_4"
+      },
+      "scoped_new": false,
+      "status": "PROPOSED_POST_HOC"
+    }
+  ],
+  "ledger": {
+    "bytes": 2234112,
+    "path": "notes/IDEAS.md",
+    "sha256": "f67106a1dc35a6e166f8a58f0749f2b81936bb5ea1cb77240ea389bbacdddbd1"
+  },
+  "map": {
+    "bytes": 746723,
+    "path": "data/research-map.json",
+    "sha256": "f7969d25f0fbc7e0c616e1672df7c31a3d5d1c484d523a17288ccadbdca7280c"
+  },
+  "personas": [
+    "Patch-note copy editor",
+    "Epistolary quest writer",
+    "Antiphonal chant director",
+    "Municipal form drafter"
+  ],
+  "reviewed_prior_notes": [
+    {
+      "bytes": 25049,
+      "path": "notes/MARATHON26_RETURN_TIMING_20261030.md",
+      "sha256": "dcaa99fcd2276f614b0d2f935a280f3b158cc753bf0b3d826649f418db74e387"
+    },
+    {
+      "bytes": 16030,
+      "path": "notes/MARATHON27_OPENING_TREE_20261030.md",
+      "sha256": "a908426b2f922c9540dbb0155d112142e2eda984bc11d5b0057af88189f64368"
+    },
+    {
+      "bytes": 18925,
+      "path": "notes/MARATHON28_GAME_DEV_CIPHERS_20261030.md",
+      "sha256": "9c224f3236b57e56f3bd07ed1d4befecfb6485b44d653ec0fcb806c8564b8438"
+    },
+    {
+      "bytes": 14585,
+      "path": "notes/MARATHON29_RISING_ONSET_20261030.md",
+      "sha256": "c7e89e77ee5183be2e4c0589d471ec5132f418731d82146ab3b47c38b62289fb"
+    },
+    {
+      "bytes": 21279,
+      "path": "notes/MARATHON30_NONDECK_MACHINES_20261030.md",
+      "sha256": "895f72da2fa7fcbd897db847a5d8060d8f0238714b9c23746fd2be3d829867ac"
+    },
+    {
+      "bytes": 22240,
+      "path": "notes/MARATHON31_DELAYED_COMMIT_20261030.md",
+      "sha256": "dece8917998bf5c724c06a0bff43791a3a4e0f4436ebf4e19b3b4b88a12a364e"
+    },
+    {
+      "bytes": 18917,
+      "path": "notes/MARATHON32_STRUCTURAL_NO_DOUBLE_20261030.md",
+      "sha256": "752f5bb8d5dbb1f97e9000afc98769430ec6d02296619d3b9abbeaa8974e8970"
+    },
+    {
+      "bytes": 13069,
+      "path": "notes/MARATHON32_RERUN_20261030.md",
+      "sha256": "60cb9d535741d918c09ad8d10502cb84ad6187110992adabd6bac755e453b1e6"
+    },
+    {
+      "bytes": 14393,
+      "path": "notes/MARATHON33_MASK_AND_CONCENTRATION_20261030.md",
+      "sha256": "f25a3d1c5d6258c3922088a0e93104771575ad7fbd4a39d45a50ae6615a0a2ed"
+    },
+    {
+      "bytes": 15632,
+      "path": "notes/MARATHON34_RETURN_DELAY_WITHOUT_PASSAGE_DELAY_20261030.md",
+      "sha256": "447d161b08a65de31eaf7c29df69188b3d30901722b46bd6b9734cdbecfd378c"
+    },
+    {
+      "bytes": 15465,
+      "path": "notes/MARATHON35_20261030.md",
+      "sha256": "e6936b2eaa87db081f9306c3c9e49f8d2f1c1bd4231dc381fb9c6102d4278f6e"
+    },
+    {
+      "bytes": 12808,
+      "path": "notes/MARATHON36_20261030.md",
+      "sha256": "a36085b7a6f8d6b78ac96377938f796e8744843627df7965d800a3e50eeaf36d"
+    }
+  ],
+  "scoped_new": 7,
+  "source_code": {
+    "bytes": 8111,
+    "path": "results/marathon37_20261030/source743.cjs",
+    "sha256": "4047b9bc57120896920ed316bd1f1638ea5cec2eb974c361da6346223007d29f"
+  },
+  "total": 12
+}

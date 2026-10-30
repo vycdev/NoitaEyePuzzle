@@ -1,0 +1,22 @@
+{
+  "all_counter_values_unchanged": true,
+  "errors": [
+    {
+      "consumer": "pilot finalizer production control-state adapter",
+      "expected_wrong_value_logic_fixes": 1,
+      "observed_wrong_value_logic_fixes": 0,
+      "reason": "run743.pilot used fixture state() default0 after the source-retry logic correction had been charged. Outcome threshold is unchanged at0 versus1, but the serialized production primitive is factually wrong."
+    }
+  ],
+  "fix_budget": {
+    "formatting_used": 2,
+    "logic_corrections_used": 1,
+    "postblock_no_value_used": 1
+  },
+  "frozen_pipeline_code_unchanged_after_first_study_block": true,
+  "production_state_wrong_value_count": 0,
+  "second_wrong_value_stop": true,
+  "source_retry_corrections": 1,
+  "status": "FAILED_CONTROL",
+  "unfinished_VERDICT_before_first_study_block": []
+}
