@@ -1,0 +1,42 @@
+{
+  "expected_literal_event_scans": true,
+  "finite_5": {
+    "early_hits": 1,
+    "early_risk": 5,
+    "late_hits": 1,
+    "late_risk": 1,
+    "status": "FINITE",
+    "value": [
+      5,
+      1
+    ]
+  },
+  "fixtures": [
+    "first1_5",
+    "repeat",
+    "bounds",
+    "censor",
+    "none",
+    "zero",
+    "infinity",
+    "identical",
+    "zero_prefix"
+  ],
+  "isolated_pair_proof": true,
+  "mutants_rejected": {
+    "144": true,
+    "recurrent": true,
+    "risk": true,
+    "shift": true
+  },
+  "repeat": {
+    "early_hits": 1,
+    "early_risk": 2,
+    "late_hits": 0,
+    "late_risk": 0,
+    "status": "UNDEFINED_RISK",
+    "value": null
+  },
+  "status": "PASS",
+  "writer": "JSON and Markdown: finite, infinity, undefined risk, undefined zero/zero, empty, failure; full packet JSON early-to-late"
+}

@@ -1,0 +1,33 @@
+# Saved QT and LF4 first-event hazard census — step 630
+
+**Synthetic fixed-population census, completed with documented harness corrections. No readable text appeared or was sought.** Across 832 carriers, 770 group H values are finite, 62 are positive infinity, and none is undefined. The published scalar 175/124 (about 1.41) is used only for descriptive placement; it is not an Eye-origin probability or evidence for a family. Neither Eye arrays nor caches were read, and no new family sampling or Eye fit was performed.
+
+|Study / family|Finite|Positive infinity|Undefined|At or above 175/124 / defined|
+|---|---:|---:|---:|---:|
+|597 K0|64|0|0|30/64|
+|597 LF4_TC6|50|14|0|47/64|
+|597 QT_K0_2|61|3|0|29/64|
+|597 QT_TC6_2|63|1|0|34/64|
+|597 QT_TC6_3|56|8|0|32/64|
+|598 K0|256|0|0|115/256|
+|598 LF4_TC6|220|36|0|176/256|
+
+The [language-specific table](../results/saved_first_event_h_census_20261030/TABLE.MD) supplies exact early and late hits/risks, finite-only nearest-rank 2.5%, median and 97.5% quantiles, exceptional masses, pooled H as an exact rational, and placement denominators. Finite quantiles condition on finite H and do not describe the full distribution. Pooled H is the ratio of pooled hazards, not the mean or median of group H. The [paired tables](../results/saved_first_event_h_census_20261030/PAIRED.JSON) cover every within-study family pair, separately overall and by language: differences of pooled early and late hazards, mean finite-complete paired H differences, all status and threshold cross-tabulations, and 1,000 fixed-seed whole-block percentile bootstrap replicates stratified by language and book ID. Undefined-replicate counts are explicit; all are zero here. They are conditional pointwise uncertainty summaries, not hypothesis tests or a family ranking.
+
+## Inputs and definition
+
+The six exact saved main files matched both their original committed manifests and the independent step619 input receipt. [INPUTS](../results/saved_first_event_h_census_20261030/INPUTS.json) records hashes, sizes, every matched trial/arm identity, arm order and book quotas; original INPUTS and REPRODUCE are dependencies. Study 597 has 64 matched blocks and five arms in order K0, LF4_TC6, QT_K0_2, QT_TC6_2, QT_TC6_3; 32 EN and 32 FI; book counts EN 11/11/10 and FI 5/6/6/5/5/5 by ascending book ID. Study 598 has 256 paired K0/LF4_TC6 blocks, 128 per language; EN 43/43/42 and FI 21/21/22/22/21/21 by ascending ID. Source hashes, book/passage metadata and language match within blocks. Role order E1/W1/E2/W2/E3/W3/E4/W4/E5 and lengths 98/102/117/101/136/123/118/119/113 are positional. IDEAS, the research map and both study notes were searched; the existing step619 run-length census and step451 first-event work are not this census. No populations were pooled.
+
+For each of 36 pairs, d is the first mismatch, eligible only for 0 < d < shorter length. Lags 1–64 start at d+1. The at-risk indicator requires observation and no earlier post-fork equality; the first equality is a hit and ends later risk. H divides the late first-hit rate (5–8) by the early rate (1–4), each using summed person-time. Missing risk, zero/zero hits, positive infinity, and finite zero are distinct explicit JSON statuses; no pseudocount, capping, or omission of infinite groups is used. All group arrays and metadata are in the ignored generated main/rows.json, authenticated by the [bulk manifest](../results/saved_first_event_h_census_20261030/GENERATED_MANIFEST.json).
+
+## Controls, chronology and limits
+
+[Controls](../results/saved_first_event_h_census_20261030/CONTROLS.json) use isolated full-nine-body literal fixtures with an independent eligibility check and independently specified event arrays. They cover lag 1, 4, 5, 8 and 64, truncation, zero-prefix and identical pairs, no returns and repeated returns. First events at lags 1 and 5 give H=5; first at 2 and recurrent at 5 gives early 1/2 and zero late risk, hence UNDEFINED_RISK. Real counter mutants for recurrent hits, persistent risk, shifted d and fixed 144 denominator all fail the checker. A serialized nine-body early-to-late instrument traverses parser, counters and actual JSON/Markdown finalizer; finite, infinity, both undefined states, missing, empty and injected failure paths were exercised. This shows sensitivity to that deterministic change only.
+
+The balanced four-block-per-study pilot included all 28 arms, remained in the census, and passed both counters, archived recurrent/opportunity arrays and independent inverse-location encode/decode, including QT queue, LF4 history and transient guard. It timed counting, report/bootstrap and a seed regeneration sample. The doubled conservative full-pipeline estimate, including eight-block regeneration per study and 1,200 seconds delivery, was 1,472.85 seconds, below 5,400 seconds and the three-hour cap. No observed effect was used as a gate. [Pilot receipt](../results/saved_first_event_h_census_20261030/PILOT.json).
+
+All 832 carriers were independently recounted in owned rebuild storage: all four 64-lag arrays and canonical summaries, paired tables and deterministic bootstrap matched. Eight balanced blocks per study were regenerated from original seeds, with 40 and 16 arms respectively matching full original packet JSON and independently decoding and re-encrypting exactly. The original pinned source/key generator is shared, so regeneration is not independent source generation. [Rebuild receipt](../results/saved_first_event_h_census_20261030/REBUILD.json).
+
+The first pilot regeneration hit the historical worker's path allowlist; a task-owned copy was adapted and the pilot rerun before any census. After an initial complete output, the paired table was expanded to every family pair and the writer's missing-field rehearsal strengthened. Review then found that bootstrap strata accidentally included passage start, creating singleton strata; this was corrected to book ID and the entire pilot, census and rebuild rerun. Earlier uncertainty outputs are superseded. The initial complete output had already included the published threshold; the final rerun wrote synthetic-only summaries before inserting that scalar. No blindness is claimed. A manifest clock ordering error was also corrected and the manifest regenerated after the last checkpoint.
+
+Conservative start 09:36:40 UTC; final corrected pilot 09:41:02 and rebuild 09:41:33 UTC, far inside the three-hour awake cap. One numerical thread and one worker were used. Shared source/key law, reused public books, censoring and unstable ratios limit generalization; the original 598 study's exploratory chronology remains. No recovered key, weight change, mechanism exclusion, signal, or recovery-gate credit follows.
