@@ -1,0 +1,7 @@
+# Retained harness attempts
+
+- `generated/pilot_regen_failed_path/worker.log`: copied worker's `../..` resolved to the task directory, producing `MODULE_NOT_FOUND` for its expected repository `scripts/s2_robust_null_20261029.cjs`. Fixed by adapting the owned copy's repository root; first attempted using the authenticated original instead.
+- `generated/pilot_regen_failed_guard/worker.log`: the original worker rejected the owned job path as `outside523 input closure`. Fixed by running the owned worker copy with the owned-generated path permitted. The source/key/null generation law was not changed.
+- `generated/preliminary/`: first complete exposed run, before expanded consumer controls and independent report reconstruction.
+- `generated/attempt2/`: exposed run stopped at comparison because carrier 616100000 DICE24 had `{status: FINITE, value: [140,117]}` locally while 655's otherwise identical H object also had four count fields. The arrays matched; this was a comparison-harness schema error, not a data discrepancy. Corrected the comparison to select status and value; the next run passed it.
+- `generated/attempt3/`, `attempt4/`, `attempt5/`: subsequent exposed passes before, respectively, the independent consumer reconstruction, expanded 65/identical-body fixtures and finite-mean comparison. Final controls and pilot were rerun after each strengthening. Retained outputs and scripts are pinned in the generated manifest.
