@@ -1,0 +1,5 @@
+| Date / tier / test | Hypothesis | Test | Result | Limit |
+|---|---|---|---|---|
+| 2026-10-30 / Tier1 / primary-toy independent recount | Primary toy density fit and saved-arm transfer survive an independent implementation. | Two physical engines, 36 exhaustive cells, 99,187,920 key/word cases, own reconstruction, 8 saved arms and B-only/drop-E ablations. | INCOMPLETE controlled validation: numerical cells and fit match, 0 engine disagreements; 8/8 hits for all three rules; 143 saved positive-group predictions agree. | Required actual comparison/final-report routes were not exercised end-to-end on producer-shaped artificial records before pilot; producer does not publish all integer totals. Exposed transfers and positive-triangle selection; no universal law or SIGNAL. |
+
+An independent recount numerically reproduces the toy fit and all eight saved-arm results, while the occupancy-only baseline also hits all eight. The validation is incomplete because the actual comparison and final-report routes did not receive the required end-to-end artificial pre-pilot test.
