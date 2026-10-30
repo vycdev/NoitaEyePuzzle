@@ -1,0 +1,35 @@
+# K0 named-map count and WF11 selector audit — step 494
+
+**STOP: independence control failed.** No readable text was sought or appeared. After the owned counts, samples, and proof receipts were sealed, the permitted producer-code comparison revealed that the independently written counter and step 482 use the *same three-bit-per-entry key packing in the same order*. The task explicitly required different data structures/packing. The hash-table lookup and byte-array key storage differ from step 482's sorted packed-key lookup, and the physical checker is separately written in Python, but this does not cure the packing violation. In accordance with the instructed stop rule, no replacement census was run. The following are partial replication results, not a fully compliant independent audit.
+
+## Finite counts
+
+| N | A | Coordinate representatives | Named maps | Physical verification |
+|---:|---:|---:|---:|---|
+| 3 | 2 | 12 | 12 | all 12 |
+| 4 | 2 | 864 | 864 | all 864 |
+| 4 | 3 | 1,296 | 1,296 | all 1,296 |
+| 5 | 2 | 51,840 | 51,600 | 128 random keys plus 128 duplicate-class pairs; 384 distinct sampled keys |
+| 5 | 3 | 1,658,880 | 1,658,880 | 128 random keys; no duplicate classes available |
+
+These counts match the producer's table. The partition refinement exhausts the complete named-transducer domain in each cell; the physical N5 checks are samples, **not** a second full physical census. Full key-to-class memberships and exact canonical physical machine signatures are retained under ignored generated storage, with size and SHA-256 seals in [SEAL.json](../results/k0_wf11_exact_map_counts_independent_20261030/SEAL.json); hash equality was not used as class equality. In the A2 N5 physical sample the 384 keys form 256 distinct machines, including the 128 checked duplicate pairs. The stopped control prevents presenting this as the requested fully independent counter.
+
+Here a physical deck D maps sites to named faces; readers are distinct and ordered, reset is normalized to D=id, and each complete update U_a is a permutation with U_a(r_b) != r_a for every a,b. All U_a have the same parity. Normalize a physical state by its current D: reader faces become D(r_b), and actions become D U_b D^-1. After input a, the new reader faces are U_a(r_b), and the new actions are U_a U_b U_a^-1, so the normalized transition preserves every named output of the physical machine. Refining by each *labelled* input's emitted face and successor class gives equality on all finite input words, not equivalence up to input or output relabelling.
+
+At N<=5 every even permutation has transposition distance at most four and can be padded by cancelling swap pairs to the TC4/TC8 length; the common shuffle has full permutation support. Thus for these cells any same-parity complete action tuple has a common shuffle and permitted even relative actions. This coverage argument does not extend to bounded transposition support at N83. Neither coordinate representatives nor encryption maps are counts of factorization recipes.
+
+## WF11 geometry and direct selector argument
+
+For A3, N4 has reader 4 outside the deck; N5 has U_0(4)=0=r_0, violating universal no-double. These are empty supports and negative-only controls. At each N6–N12 the fixed affine parameters and three anchors give one legal tuple and one map. On each of the seven sizes, 32 synthetic 60-token words decode and re-encrypt exactly, with no adjacent repeated face: 13,440 characters total.
+
+At N83, the independently constructed geometry uses reader r_a=2a, the fixed one-step cycle S and three anchored actions. Reset input 0 emits beta; reset input 1 emits 2 alpha + beta mod 83, so the two outputs recover alpha and beta since 2 is invertible. Following input a with 83 anchor-0 inputs exposes D U_a(S^k(0)) for every site k. Since D is a permutation and S is an 83-cycle, any distinct complete U_a changes at least one observed named output. Thus a distinct selector at any optional input changes the map, regardless of the other selectors. Exhaustive reset probes distinguish all 82×83 affine pairs; separate probes distinguish generator from inverse for all 23 optional actions at A26 and all 26 at A29. A supplemental check verifies universal no-double for both alternatives. Consequently the declared full legal tuple family has 6,806×2^(A−3) distinct maps: 57,092,866,048 at A26 and 456,742,928,384 at A29. This is a direct named-map argument, not a 32-bit sampler-image count; it adds no free 83! factor and says nothing about source-based plaintext uniqueness.
+
+## Controls, reconstruction, and limitations
+
+Before the valid preliminary pilot, malformed zsh argument splitting led the duplicate-key guard to reject a zero-alphabet invocation. Dimension validation was added and the original freeze preserved in [PREFLIGHT_AMENDMENT.json](../results/k0_wf11_exact_map_counts_independent_20261030/PREFLIGHT_AMENDMENT.json). A further ordering deviation occurred when signature retention was added **after** a preliminary pilot; the same seeded pilot was replayed, not a fresh blind pilot. Its freeze amendment is explicit in [PILOT_AMENDMENT.json](../results/k0_wf11_exact_map_counts_independent_20261030/PILOT_AMENDMENT.json). The check for legal inverse alternatives was also added after that pilot, as separately frozen supplemental code. Thus the requested all-code-frozen-before-pilot ordering was not met.
+
+The unit controls exercised changed input and output labels, action orientation, an illegal no-double action, an invisible action component producing the same map, duplicate keys, a wrong affine pair, equal class counts with different memberships, and a rehashed false miniature report. They are **unit-level checks**, not a complete pre-pilot end-to-end corruption rehearsal of the full serialized report/rebuild route. The 128 legal duplicate-map pairs provide a separate physical witness after the N5 census. The conservative predeclared forecast was 2,940 seconds and 424,673,280 bytes against the 2 GiB limit; N5 runs took about 0.10 and 4.96 wall seconds. The local `/usr/bin/time -l` could not read the restricted clock-rate sysctl, so no measured peak-memory figure is claimed.
+
+A clean owned rebuild re-enumerated all five domains, complete class tables, pilot and physical sample signatures, reproducing the sealed bytes. It did not independently regenerate a complete standalone numerical report or individual N83 probe transcript; those requested reconstruction/report controls remain incomplete. The test harness and commands are documented in [REPRODUCE.md](../results/k0_wf11_exact_map_counts_independent_20261030/REPRODUCE.md). The specific named ledger/map searches found no existing entry for this audit; the shared ledger and map were not edited. No Eye data were read or fitted, no source law or unicity was estimated, and no recovery-gate conclusion follows.
+
+Start 2026-10-30 04:49:43 UTC; control stop 04:53:04 UTC, conservatively charged as elapsed awake time on the nonsleeping Mac. One worker, serial numerical pools, no installations. The subsequent work is documentation and repository closeout only.

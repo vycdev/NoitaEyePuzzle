@@ -1,0 +1,15 @@
+{
+  "start_utc": "2026-10-30T04:49:43Z",
+  "cap_seconds": 10800,
+  "reserve_seconds": 900,
+  "worker_limit": 1,
+  "memory_limit_bytes": 2147483648,
+  "seeds": "494000000 + N*10 + A for K0 samples; 494000000 + N*100 + word index for WF words",
+  "model": "complete same-parity actions obeying universal no-double; named input and named output transducer equivalence; unchanged WF11 geometry",
+  "cells": [[3,2],[4,2],[4,3],[5,2],[5,3]],
+  "physical_check": "all keys N<=4; random 128 keys and up to 128 duplicate-class pairs per N5 cell; complete canonical minimal-machine signatures",
+  "forecast": "twice both N5 key-count ratios times max(1 second, measured N4/A3 census time), plus 300 seconds; reject if outside remaining less reserve. Reject if conservative 256 bytes per N5/A3 state exceeds 2GiB.",
+  "seal_order": "pilot and controls; forecast; full censuses, samples, exact class files and proof receipts sealed before producer materials; rebuild and compare",
+  "owned_code_sha256": {"count494.cpp":"db0baaf6a1ad8ac1cd145787dc1ad420ac1ce0474f3d891cf1aaa44c206a5d5d", "audit494.py":"5a7cef8955e2fc45d78a03cde1bb013da6d0b4425baaac3c52d4700a3fc6b376", "rebuild494.sh":"6130b8aee51d279e5454c83bcaf254955108e7addad0aa2843931f5e337cff68"},
+  "specification_sha256": {"THEORY.md":"f695f77cb7188e7c06503d33d6003047f5ab39233f641e73b4ddfe383984dd22", "keys437.cjs":"aeeb959b8e2cafe5abe32930e65ac7d8bb4f7f50044d6da79e65f985cc5b8dd4", "keys426.cjs":"2bf7e61f5864e4b1be1a240a5adb2eddfa65b788056af032cb728302e519a5c1", "keys419.cjs":"64b2d5ce91772bfd6b4c5a0ceb2654f6d85e22709cdd3103b415ad8854ae0812", "keys406.cjs":"bc3858622e4ad2b01bfd25534ca92f67cf530f5bc832fd44a7aa3af16587fa2c", "encoders.cjs":"0dc92d14014a7af9fca18ddb41d4eef5f3030c155eea834ed1d31cc915173880"}
+}
