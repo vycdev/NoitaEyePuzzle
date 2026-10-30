@@ -1,0 +1,71 @@
+{
+  "eye": {
+    "16": 0.9838523644752019,
+    "24": 0.6966551326412919,
+    "32": 0.20876585928489041
+  },
+  "fixes": [],
+  "fixture_seed": 57424,
+  "opening_attempt": 1,
+  "plant_attempt": 1,
+  "status": "PASS",
+  "tests": {
+    "eye_direct_equals_cache": {
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    "identical_unmasked": {
+      "actual": {
+        "16": 1.0,
+        "24": 1.0,
+        "32": 1.0
+      },
+      "expected": {
+        "16": 1.0,
+        "24": 1.0,
+        "32": 1.0
+      },
+      "pass": true
+    },
+    "independent_shuffled_unmasked": {
+      "actual": {
+        "16": 0.0,
+        "24": 0.0,
+        "32": 0.0
+      },
+      "expected": {
+        "16": 0.0,
+        "24": 0.0,
+        "32": 0.0
+      },
+      "pass": true
+    },
+    "planted_24_unmasked": {
+      "actual": {
+        "16": 0.3,
+        "24": 0.3,
+        "32": 0.0
+      },
+      "expected": {
+        "16": 0.3,
+        "24": 0.3,
+        "32": 0.0
+      },
+      "pass": true
+    },
+    "shared_opening_pair_masked": {
+      "actual": {
+        "16": 0.0,
+        "24": 0.0,
+        "32": 0.0
+      },
+      "expected": {
+        "16": 0.0,
+        "24": 0.0,
+        "32": 0.0
+      },
+      "pass": true
+    }
+  }
+}

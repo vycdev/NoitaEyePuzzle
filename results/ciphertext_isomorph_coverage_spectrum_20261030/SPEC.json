@@ -1,0 +1,18 @@
+{
+  "step": 574,
+  "start_utc": "2026-10-30T07:22:39Z",
+  "time_cap_seconds": 9000,
+  "thresholds": [16, 24, 32],
+  "body_order": ["E1", "W1", "E2", "W2", "E3", "W3", "E4", "W4", "E5"],
+  "protected_prefix_lengths": [25, 25, 25, 6, 10, 6, 21, 21, 21],
+  "coverage": "For each unordered body pair, only windows starting at or after that pair's step 567 planned opening length in both bodies are eligible. Union positions from all pattern-equivalent length-L windows; intersect union with each body's post-opening-and-fork domain and divide by 867. This is exactly the union of maximal bijective windows of length at least L. Separate windows may use different bijections. All-distinct windows are legitimately isomorphic.",
+  "plaintext_reproduction": "Exact literal runs with same pair masks, coverage divided by 1027 to reproduce step 567.",
+  "proxy_gate": "Spearman average-rank rho >= 0.30 in K0 for C16 or C24. Best L is the greater rho; tie goes to 16. Failure stops before matched-band analysis.",
+  "matching_width": "One half of K0 C_best 75th minus 25th percentile, linearly interpolated; inclusive Eye plus/minus width; freeze this rule prior to cohort measurement.",
+  "bands": "Linearly interpolated empirical 2.5, 50, 97.5 percentiles; Eye percentile is (number less + half number equal)/N. K0/LF4 minimum matching counts 20/6.",
+  "verdict": "SHARING_CALIBRATED if Eye between K0 or LF4 interpolated 2.5th and 97.5th inclusive, REFERENCE_OVERSHARES if below, REFERENCE_UNDERSHARES if above. Invalid gate overrides family verdicts.",
+  "control_expected": {"identical_unmasked": [1, 1, 1], "planted_24_unmasked": [0.3, 0.3, 0], "independent_shuffled_unmasked": [0, 0, 0], "shared_opening_pair_masked": [0, 0, 0], "eye_direct_equals_cache": true},
+  "controls_geometry": "Two 80-label bodies for planted test; 48/160=0.3. Fixtures use small repeating alphabets; deterministic seeded independent shuffled sequences, selected only to meet predeclared isolation premises.",
+  "input_scope": "Only specified saved 515 K0 and 381 main TC6 records and scores, step 487 projection, and data/derived/trigrams.csv. No step 569 input.",
+  "rebuild": "independent invocation using empty owned output directory; eye, all controls, every twelfth K0 (32), every fourth LF4-TC6 main (8); canonical JSON equality."
+}
