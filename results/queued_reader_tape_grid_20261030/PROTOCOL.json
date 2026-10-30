@@ -1,0 +1,152 @@
+{
+  "blank_commit": "S",
+  "cap_awake_seconds": 10800,
+  "cells": [
+    "QT_K0_2",
+    "QT_K0_3",
+    "QT_K0_4",
+    "QT_K0_5",
+    "QT_TC6_2",
+    "QT_TC6_3",
+    "QT_TC6_4",
+    "QT_TC6_5",
+    "QT_TC4_2",
+    "QT_TC4_3",
+    "QT_TC4_4",
+    "QT_TC4_5",
+    "RAIL_2",
+    "RAIL_3",
+    "RAIL_4",
+    "RAIL_5"
+  ],
+  "control_expected": {
+    "deck_map_changes_after_flush": 0,
+    "guard_condition_mismatches": 0,
+    "guard_early_equals": "allowed only when both selected guards fire",
+    "guard_settled_output_violations": "allowed exactly at differing guarded sites; count rather than assert zero",
+    "independent_mismatches": 0,
+    "no_guard_early_equals": 0
+  },
+  "corner": {
+    "S2_inclusive": [
+      45,
+      95
+    ],
+    "joint_six_floors": true,
+    "occupancy_1_4_max": 0.041666666666666664,
+    "occupancy_5_8_min": 0.05555555555555555
+  },
+  "delays": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "emit_then_commit": true,
+  "eye_occupancy_rates": {
+    "17_32": 0.059027777777777776,
+    "1_4": 0.027777777777777776,
+    "33_64": 0.014756944444444444,
+    "5_8": 0.0763888888888889,
+    "9_16": 0.059027777777777776
+  },
+  "floors": {
+    "closures": 69,
+    "extras": 13,
+    "max_offsets": 4,
+    "noncommuting": 119,
+    "passages": 18,
+    "triangle_agreements": 25
+  },
+  "main": {
+    "EN": 32,
+    "FI": 32,
+    "balanced_books": "Within each language counts differ by at most1; trial%9 source assignment; alternateEN/FI",
+    "base": 582200000,
+    "best_cell": "among nonkilled: descending corners, descending joints, ascending median shape, lexicographic id",
+    "corner_interval": "Clopper-Pearson95%",
+    "kills": "any double; or zerojoint/64 while K0>=16/64",
+    "multiplicity": "fixed selection and individual exploratory paired tests; no family exclusion or cipher SIGNAL from this synthetic comparison",
+    "n": 64,
+    "none_real": "NONE_REAL_TAPE supersedes overall verdict; RAIL cell results still shown",
+    "null": "548 protected detected-block common-label permutation,2048 feasibility-conditioned proposals, body histograms, opening/forks,no doubles; no mixing/uniformity claim",
+    "passage_loss": "paired K0 passages minus cell passages,10000 whole-group bootstrap95%",
+    "report_only": [
+      "13-run",
+      "98-bit syntheticE1/W1 mask"
+    ],
+    "tape_contrasts": "stronger-minus-weaker pooled-bin9\u201364 occupancy per group;10000 fixed-seed paired whole-group bootstrap95% per fixed d; main only where both cells kept, otherwise pilot estimates explicitly labelled",
+    "uncertainty_unit": "whole nine-message group",
+    "verdict_order": [
+      "DOUBLES_KILL",
+      "FLOOR_KILL",
+      "NULL_REACHES: own null corner rate>=cell rate including zero ties",
+      "CANDIDATE: >=7/64corners; aboveK0 and ownnull with exact one-sided paired binary sign-flip p<=.05 each; joints>=K0-.05",
+      "PARTIAL: joints>=K0-.05 AND median shape<K0 AND exact one-sided paired sign test for lower shape p<=.01; OR corner rate>K0 without significance",
+      "NONE"
+    ]
+  },
+  "namespace": 582000000,
+  "pilot": {
+    "EN": 8,
+    "FI": 8,
+    "base": 582100000,
+    "failure": "UNPOWERED; no main or tuning; report observed-effect80percent planning count",
+    "kills": [
+      "any double -> DOUBLES_KILL",
+      "zero joint/16 while K0>=4/16 -> FLOOR_KILL"
+    ],
+    "n": 16,
+    "own_cell_nulls": "also collected for instrument completeness; not pilot selection criteria",
+    "paired_K0_and_K0_null": true,
+    "power": [
+      "K0 minus K0-null noncommutation exact two-sided paired sign-flip p<=.05",
+      "RAIL4 minus K0 early occupancy exact two-sided paired sign-flip p<=.05",
+      "1.5 times measured packet cost forecast for64groups*2*(kept+2references) fits research time"
+    ],
+    "rank": "outside-band S2 distance /50 + max(occ1_4-6/144,0) + max(8/144-occ5_8,0) + median group shape distance; ties lexicographic cell name",
+    "selection": "Top3 survivors; replace third by best real-tape survivor if needed. If none real, NONE_REAL_TAPE and still run best surviving RAIL cells."
+  },
+  "reader": "QT: read[(a+sum(q+1)) mod A]; nonpersistent spare-bank guard exactly k0.cjs; RAIL: modulo41 even reader, no guard",
+  "references": [
+    "K0",
+    "LF4_TC6"
+  ],
+  "reserve_seconds": 1500,
+  "runtime_policy": "one worker, all numerical libraries1thread, inheritednice10; stop research before last25minutes; no agents",
+  "shape": "sum over five bins (group_rate-Eye_rate)^2/Eye_rate; secondary only",
+  "source": "Unchanged548 TB3/A+BE3; nine pinned public books; EDIT_NAMESPACE582000000",
+  "start_utc": "2026-10-30T07:47:04+00:00",
+  "step": 582,
+  "synthetic_only": true,
+  "tapes": [
+    "K0 core8",
+    "TC6 prefix6",
+    "TC4 prefix4",
+    "RAIL548 parity rails"
+  ],
+  "weights": {
+    "CANDIDATE": {
+      "Context": 3,
+      "Heavy": -2,
+      "Letter-dependent": -1
+    },
+    "DOUBLES_KILL": {},
+    "FAILED_CONTROL": {},
+    "FLOOR_KILL": {},
+    "NONE": {
+      "Context": -1,
+      "Letter-dependent": 1
+    },
+    "NONE_REAL_TAPE": {
+      "Context": -1,
+      "Letter-dependent": 1
+    },
+    "NULL_REACHES": {},
+    "PARTIAL": {
+      "Context": 1,
+      "Heavy": -1
+    },
+    "UNPOWERED": {}
+  }
+}

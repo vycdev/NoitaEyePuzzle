@@ -1,8 +1,58 @@
-On October 30, 2026, we tested five delayed-update and queued-reader machines using made-up messages from public books.
-Delaying updates alone makes equal resumed letters match during the delay, while a moving reader queue can prevent those early matches after a single changed letter.
-The independent encoders and the complete counting and shuffle controls passed, but the eight-group pilot was too uncertain under its fixed power rule.
-The main experiment stopped without changing family scores, reading any Eye input, or finding readable unknown text.
-The next task is to explain the tradeoff between queue delay, copied-passage survival and later returns before running a larger comparison.
+On October 30, 2026, we tested sixteen ways to delay a moving reader’s updates using made-up messages from nine public books.
+The completed checks passed, and three selected designs each ran sixty-four fresh groups alongside matched shuffles and two reference designs.
+Stronger update tapes reduced later repeats, but the best design passed all six structure requirements in only sixteen of sixty-four groups, compared with thirty-five for the standard reference.
+Its five whole-card successes versus one for the reference gave the predeclared PARTIAL result, with no statistically clear improvement and no readable unknown text.
+The next task is to explain the missing triangle support from the saved groups before changing the reader or source.
+
+## Step582 queued reader × tape strength grid
+
+|Date / Tier / ID|Hypothesis, expected observation and test|Result and limits|
+|---|---|---|
+|2026-10-30 / Tier1 /582-theory|A delayed moving reader may suppress early isolated-fork returns and preserve fixed relabelling after its queue flushes.|NOTHING for unconditional guarded claim: unguarded zero1..d; guarded collision iff both selected spares fire. Deck settles afterd common letters; guarded bank needs equal last locations or both outside read. Reachable toy guard cycle defeats a queue-only deck-map guarantee. [Report](QUEUED_READER_TAPE_GRID_20261030.md).|
+|2026-10-30 / Tier1 /582-controls|Independent encoders, physical/full-null carriers and serialized finalizer must agree before fresh groups.|PASS after disclosed loader preparation and one book-metadata schema fix:49,104toy words/393,312characters,141,120fork paths;0unguarded early hits,30,144guarded hits,44,565post-flush output-map violations,0condition/deck-map discrepancies.18full carriers+18nulls and112full192-row finalizer fixtures pass. No scientific comparison mismatch.|
+|2026-10-30 / Tier1 /582-power|Fresh16whole groups/cell,8EN8FI; binding K0-nullNC and RAIL4-K0early exact sign-flip gates.|PASS bothp=.000030517578125; no kills; fixed top3TC6d3/TC6d2/core8d2. No single weak-cell stop; runtime fits.|
+|2026-10-30 / Tier1 /582-QT_K0_2|Keep floors and rising onset while lowering late repeat background; fixed source, paired synthetic pilot then64fresh if selected.|UNCLEAR / pilot joints7/16,corners3/16,S2=49.500000; fresh64 joints24,corners4,S2=56.500000,E8=0.285749; PARTIAL via nonsignificant corner increase. No Eye input or fitted key. [Tables](../results/queued_reader_tape_grid_20261030/PILOT_TABLE.md).|
+|2026-10-30 / Tier1 /582-QT_K0_3|Keep floors and rising onset while lowering late repeat background; fixed source, paired synthetic pilot then64fresh if selected.|UNCLEAR / pilot joints3/16,corners0/16,S2=41.000000; not kept by frozen rank, no main estimate. No Eye input or fitted key. [Tables](../results/queued_reader_tape_grid_20261030/PILOT_TABLE.md).|
+|2026-10-30 / Tier1 /582-QT_K0_4|Keep floors and rising onset while lowering late repeat background; fixed source, paired synthetic pilot then64fresh if selected.|UNCLEAR / pilot joints4/16,corners1/16,S2=36.500000; not kept by frozen rank, no main estimate. No Eye input or fitted key. [Tables](../results/queued_reader_tape_grid_20261030/PILOT_TABLE.md).|
+|2026-10-30 / Tier1 /582-QT_K0_5|Keep floors and rising onset while lowering late repeat background; fixed source, paired synthetic pilot then64fresh if selected.|UNCLEAR / pilot joints1/16,corners0/16,S2=36.500000; not kept by frozen rank, no main estimate. No Eye input or fitted key. [Tables](../results/queued_reader_tape_grid_20261030/PILOT_TABLE.md).|
+|2026-10-30 / Tier1 /582-QT_TC6_2|Keep floors and rising onset while lowering late repeat background; fixed source, paired synthetic pilot then64fresh if selected.|UNCLEAR / pilot joints6/16,corners3/16,S2=72.500000; fresh64 joints18,corners3,S2=79.000000,E8=0.256963; PARTIAL via nonsignificant corner increase. No Eye input or fitted key. [Tables](../results/queued_reader_tape_grid_20261030/PILOT_TABLE.md).|
+|2026-10-30 / Tier1 /582-QT_TC6_3|Keep floors and rising onset while lowering late repeat background; fixed source, paired synthetic pilot then64fresh if selected.|UNCLEAR / pilot joints6/16,corners4/16,S2=51.000000; fresh64 joints16,corners5,S2=61.500000,E8=0.202564; PARTIAL via nonsignificant corner increase. No Eye input or fitted key. [Tables](../results/queued_reader_tape_grid_20261030/PILOT_TABLE.md).|
+|2026-10-30 / Tier1 /582-QT_TC6_4|Keep floors and rising onset while lowering late repeat background; fixed source, paired synthetic pilot then64fresh if selected.|UNCLEAR / pilot joints2/16,corners1/16,S2=54.500000; not kept by frozen rank, no main estimate. No Eye input or fitted key. [Tables](../results/queued_reader_tape_grid_20261030/PILOT_TABLE.md).|
+|2026-10-30 / Tier1 /582-QT_TC6_5|Keep floors and rising onset while lowering late repeat background; fixed source, paired synthetic pilot then64fresh if selected.|UNCLEAR / pilot joints1/16,corners0/16,S2=39.500000; not kept by frozen rank, no main estimate. No Eye input or fitted key. [Tables](../results/queued_reader_tape_grid_20261030/PILOT_TABLE.md).|
+|2026-10-30 / Tier1 /582-QT_TC4_2|Keep floors and rising onset while lowering late repeat background; fixed source, paired synthetic pilot then64fresh if selected.|UNCLEAR / pilot joints4/16,corners1/16,S2=110.500000; not kept by frozen rank, no main estimate. No Eye input or fitted key. [Tables](../results/queued_reader_tape_grid_20261030/PILOT_TABLE.md).|
+|2026-10-30 / Tier1 /582-QT_TC4_3|Keep floors and rising onset while lowering late repeat background; fixed source, paired synthetic pilot then64fresh if selected.|UNCLEAR / pilot joints4/16,corners2/16,S2=79.000000; not kept by frozen rank, no main estimate. No Eye input or fitted key. [Tables](../results/queued_reader_tape_grid_20261030/PILOT_TABLE.md).|
+|2026-10-30 / Tier1 /582-QT_TC4_4|Keep floors and rising onset while lowering late repeat background; fixed source, paired synthetic pilot then64fresh if selected.|UNCLEAR / pilot joints2/16,corners1/16,S2=75.500000; not kept by frozen rank, no main estimate. No Eye input or fitted key. [Tables](../results/queued_reader_tape_grid_20261030/PILOT_TABLE.md).|
+|2026-10-30 / Tier1 /582-QT_TC4_5|Keep floors and rising onset while lowering late repeat background; fixed source, paired synthetic pilot then64fresh if selected.|UNCLEAR / pilot joints2/16,corners0/16,S2=65.500000; not kept by frozen rank, no main estimate. No Eye input or fitted key. [Tables](../results/queued_reader_tape_grid_20261030/PILOT_TABLE.md).|
+|2026-10-30 / Tier1 /582-RAIL_2|Keep floors and rising onset while lowering late repeat background; fixed source, paired synthetic pilot then64fresh if selected.|UNCLEAR / pilot joints7/16,corners0/16,S2=198.500000; not kept by frozen rank, no main estimate. No Eye input or fitted key. [Tables](../results/queued_reader_tape_grid_20261030/PILOT_TABLE.md).|
+|2026-10-30 / Tier1 /582-RAIL_3|Keep floors and rising onset while lowering late repeat background; fixed source, paired synthetic pilot then64fresh if selected.|UNCLEAR / pilot joints6/16,corners0/16,S2=124.500000; not kept by frozen rank, no main estimate. No Eye input or fitted key. [Tables](../results/queued_reader_tape_grid_20261030/PILOT_TABLE.md).|
+|2026-10-30 / Tier1 /582-RAIL_4|Keep floors and rising onset while lowering late repeat background; fixed source, paired synthetic pilot then64fresh if selected.|UNCLEAR / pilot joints3/16,corners0/16,S2=118.500000; not kept by frozen rank, no main estimate. No Eye input or fitted key. [Tables](../results/queued_reader_tape_grid_20261030/PILOT_TABLE.md).|
+|2026-10-30 / Tier1 /582-RAIL_5|Keep floors and rising onset while lowering late repeat background; fixed source, paired synthetic pilot then64fresh if selected.|UNCLEAR / pilot joints2/16,corners0/16,S2=104.500000; not kept by frozen rank, no main estimate. No Eye input or fitted key. [Tables](../results/queued_reader_tape_grid_20261030/PILOT_TABLE.md).|
+|2026-10-30 / Tier1 /582-main|Joint floor-preserving full-card improvement with own null and pairedK0/LF4-TC6.|UNCLEAR / PARTIAL: bestTC6d3 floors54/58/57/54/56/17of64, joints16versusK035,corners5versus1andownnull1, bothpairedp=.109375; S2=61.5,E8=.202564,occ1–4/5–8/9–16=.024306/.055556/.083333. Triangle binds; no candidate, readable unknown text or recovery credit. Frozen changesContext+1,Heavy−1.|
+|2026-10-30 / Tier1 /582-strength|At fixed delay, nested4→6→8pair tapes should lower9–64occupancy.|UNCLEAR / conditional directional lead: all8nested pilot contrasts negative with pointwise95%below0; freshd2six→eightpairs−1.025391percentage points, paired95%[−1.249380,−.811477]. Does not retain K0joint floors; other steps only16selection groups.1216carriers regenerate byte-for-byte,624416characters independently replay,65pins pass.|
+
+NEXT: Attribute the queued-reader triangle-floor losses to guard breaks and queue trimming on the saved step582 groups, without changing the source or reader.
+
+## Incoming lane handoffs folded at step582
+
+Administrative imports after research completion; their claims and limits remain those of their authors. They did not change the frozen582 study.
+
+### Imported step552_IDEAS_ROWS
+
+| Tier | Direction | Result | Evidence |
+|---|---|---|---|
+| 1 | Synthetic conveyor theorem complete N6–N8 census, 12-arm K-resolved phase and rebuild | Full-graph conveyor counts 0/80,640/46,126,080; rising nonconveyors 611,280/58,101,120/6,249,600,000; minimum 36-pair S2 180/144/144. The ratio-above-lower-bound criterion flags 12/12 by its literal wording, while 0/12 violate the theorem. | [Step 552 audit](CONVEYOR_THEOREM_WITNESS_AUDIT_V2_20261030.md) |
+
+The audit exhausts the finite synthetic space and reproduces all twelve published early/late ratios, including each book’s separate K contributions. The original N8 example is a valid all-zero suffix witness but does not meet the stronger all-readers graph condition; no readable plaintext appeared.
+
+### Imported step576_IDEAS_ROWS
+
+# Step 576 Tier 1 rows
+
+| ID | Screen | Result | Scope |
+|---|---|---|---|
+| 576 | Opening geometry and masked E4/E5 return profile | OPENING_ONLY_RARE: OPEN20 any-branch 0/256, exact 95% upper 1.43%; OPEN9 0/256; inherited-sharing factory 17/384 (95% 2.60–6.99%). | Fresh paired U3/shortened source, fixed K0, b plus each group’s canonical endpoint mask; no Eye fit or recovery credit. |
+
+The Eye’s masked E4/E5 pattern did not occur in either fresh opening-only arm, although it occurred in the separate inherited-sharing reference. This conditional screen does not exclude a cipher or establish whether the prefix length caused a difference.
 
 ## Step548 Marathon31 — delayed commit and pipelined state
 

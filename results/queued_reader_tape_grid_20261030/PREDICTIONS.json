@@ -1,0 +1,53 @@
+{
+  "historical_pilot_medians": {
+    "K0": {
+      "E8": 0.3254901960784313,
+      "S2": 68.5,
+      "occupancy_17_32": 0.040798611111111105,
+      "occupancy_1_4": 0.0763888888888889,
+      "occupancy_33_64": 0.016927083333333336,
+      "occupancy_5_8": 0.07291666666666666,
+      "occupancy_9_16": 0.09722222222222222
+    },
+    "PIPE2": {
+      "E8": 0.16691359487969656,
+      "S2": 205.5,
+      "occupancy_17_32": 0.14930555555555555,
+      "occupancy_1_4": 0.03819444444444445,
+      "occupancy_33_64": 0.0685763888888889,
+      "occupancy_5_8": 0.1840277777777778,
+      "occupancy_9_16": 0.2725694444444444
+    },
+    "PIPE4": {
+      "E8": 0.05928509154315606,
+      "S2": 106.0,
+      "occupancy_17_32": 0.12152777777777778,
+      "occupancy_1_4": 0.0,
+      "occupancy_33_64": 0.051215277777777776,
+      "occupancy_5_8": 0.048611111111111105,
+      "occupancy_9_16": 0.13368055555555555
+    },
+    "PIPE6": {
+      "E8": 0.09166666666666667,
+      "S2": 75.5,
+      "occupancy_17_32": 0.06336805555555555,
+      "occupancy_1_4": 0.0,
+      "occupancy_33_64": 0.04296875,
+      "occupancy_5_8": 0.017361111111111112,
+      "occupancy_9_16": 0.059027777777777776
+    }
+  },
+  "late_background": "For dose m, use the queue/last-location augmented 490 operator in THEORY. The exact expectation is not monotone in m. The pre-group hypothesis is lower 9\u201364 occupancy for TC4 -> TC6 -> K0 at fixed d, while class trapping can keep the stationary background above1/83. RAIL -> TC4 is a mechanism comparison, not a pure dose step.",
+  "output_settling_with_guard": "conditional on equal last locations or both outside read; no finite queue-only bound in general",
+  "pilot_control_predictions": {
+    "K0_minus_null_noncommutation": "nonzero; sign not constrained",
+    "RAIL4_minus_K0_early": "negative",
+    "all_original_and_null_doubles": 0,
+    "guard_bank_condition_mismatch": 0,
+    "independent_encoder_mismatch": 0,
+    "physical_roundtrip": "exact"
+  },
+  "state_settling_common_letters": "d",
+  "zero_early_with_guard": false,
+  "zero_early_without_guard": true
+}

@@ -1,0 +1,59 @@
+{
+  "error": "Whole-card book summary treated inherited book metadata dict as a hashable scalar; fails during construction-carrier table aggregation.",
+  "fix": "Count book.id strings; preserve full original metadata in group rows. Scientific encoders/counters/thresholds unchanged.",
+  "physical_comparisons": "36 originals/null rows passed all encoder, physical, detector, lag and null constraints before report schema exception; no pilot generated.",
+  "preserved": [
+    {
+      "bytes": 2262,
+      "path": "results/queued_reader_tape_grid_20261030/generated/control_fix_initial/common582.py",
+      "sha256": "2667f2c5989bc3e8673dba416151fa158e10f5cc9ea42ca552cdef96aa969403"
+    },
+    {
+      "bytes": 3988,
+      "path": "results/queued_reader_tape_grid_20261030/generated/control_fix_initial/controls.log",
+      "sha256": "646c4610f1162dd81eb4281f29ceff0bb2bcb491c1e1c9d228b4badbf7495d13"
+    },
+    {
+      "bytes": 1388,
+      "path": "results/queued_reader_tape_grid_20261030/generated/control_fix_initial/physical/jobs.json",
+      "sha256": "fa6e9dedef37985a6406431e0a569f716de1035b46c7ef86a6721a14ca3ddfe9"
+    },
+    {
+      "bytes": 1388,
+      "path": "results/queued_reader_tape_grid_20261030/generated/control_fix_initial/physical_pre_schema/jobs.json",
+      "sha256": "fa6e9dedef37985a6406431e0a569f716de1035b46c7ef86a6721a14ca3ddfe9"
+    },
+    {
+      "bytes": 970659,
+      "path": "results/queued_reader_tape_grid_20261030/generated/control_fix_initial/physical_pre_schema/packets.jsonl",
+      "sha256": "2328979fef178c03508423f4fc235d26f922edee05b93459124da2fa0bf91a7e"
+    },
+    {
+      "bytes": 4183,
+      "path": "results/queued_reader_tape_grid_20261030/generated/control_fix_initial/physical_pre_schema/packets.jsonl.IO.json",
+      "sha256": "177ff5241ee7237eaefe343f4e16934796c41453cd0713e174475c00a4597b48"
+    },
+    {
+      "bytes": 4829,
+      "path": "results/queued_reader_tape_grid_20261030/generated/control_fix_initial/physical_schema_failure.log",
+      "sha256": "dd1aff1844ecf8bf2473ef06519fbcbf64b038c110e80c2f42a75d69bcb3b56b"
+    },
+    {
+      "bytes": 1388,
+      "path": "results/queued_reader_tape_grid_20261030/generated/control_fix_initial/physical_second_loader_attempt/jobs.json",
+      "sha256": "fa6e9dedef37985a6406431e0a569f716de1035b46c7ef86a6721a14ca3ddfe9"
+    },
+    {
+      "bytes": 12694,
+      "path": "results/queued_reader_tape_grid_20261030/generated/control_fix_initial/study582_pre_schema.py",
+      "sha256": "fbdbb1df11da41623df726201b31cf2b176304e18fa0c0e4ce72aa43eaa22259"
+    },
+    {
+      "bytes": 3584,
+      "path": "results/queued_reader_tape_grid_20261030/generated/control_fix_initial/worker582.cjs",
+      "sha256": "b4c18bfe3a4cfeeee7374f2cf21946acdfd6bdbe39ce1bd75b9385912eb0abdb"
+    }
+  ],
+  "rerun": "Full controls582.py; any scientific mismatch not fixed by the one allowed documented fix rerun stops.",
+  "utc": "2026-10-30T08:01:02.252615+00:00"
+}

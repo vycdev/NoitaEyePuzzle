@@ -1,0 +1,112 @@
+{
+  "best_cell": "QT_TC6_3",
+  "cells": {
+    "QT_K0_2": {
+      "passage_loss_vs_K0": {
+        "bootstrap95": [
+          1.359375,
+          9.265625
+        ],
+        "mean_difference": 5.265625,
+        "method": "10000 paired whole-group percentile bootstrap resamples",
+        "n": 64,
+        "seed": 582700003
+      },
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 1,
+          "one_sided_p": 0.1875,
+          "ties": 59,
+          "wins": 4
+        },
+        "corner_vs_null": {
+          "losses": 0,
+          "one_sided_p": 0.125,
+          "ties": 61,
+          "wins": 3
+        },
+        "shape_vs_K0": {
+          "higher": 10,
+          "lower": 54,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 9.982491118931073e-09,
+          "ties": 0
+        }
+      },
+      "verdict": "PARTIAL"
+    },
+    "QT_TC6_2": {
+      "passage_loss_vs_K0": {
+        "bootstrap95": [
+          1.4375,
+          9.422265624999994
+        ],
+        "mean_difference": 5.40625,
+        "method": "10000 paired whole-group percentile bootstrap resamples",
+        "n": 64,
+        "seed": 582700002
+      },
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 1,
+          "one_sided_p": 0.3125,
+          "ties": 60,
+          "wins": 3
+        },
+        "corner_vs_null": {
+          "losses": 1,
+          "one_sided_p": 0.3125,
+          "ties": 60,
+          "wins": 3
+        },
+        "shape_vs_K0": {
+          "higher": 14,
+          "lower": 50,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 3.5347437712728393e-06,
+          "ties": 0
+        }
+      },
+      "verdict": "PARTIAL"
+    },
+    "QT_TC6_3": {
+      "passage_loss_vs_K0": {
+        "bootstrap95": [
+          2.75,
+          11.328125
+        ],
+        "mean_difference": 6.9375,
+        "method": "10000 paired whole-group percentile bootstrap resamples",
+        "n": 64,
+        "seed": 582700001
+      },
+      "tests": {
+        "corner_vs_K0": {
+          "losses": 1,
+          "one_sided_p": 0.109375,
+          "ties": 58,
+          "wins": 5
+        },
+        "corner_vs_null": {
+          "losses": 1,
+          "one_sided_p": 0.109375,
+          "ties": 58,
+          "wins": 5
+        },
+        "shape_vs_K0": {
+          "higher": 12,
+          "lower": 52,
+          "method": "exact paired sign test; lower is the improvement",
+          "one_sided_p": 2.2833053502227052e-07,
+          "ties": 0
+        }
+      },
+      "verdict": "PARTIAL"
+    }
+  },
+  "verdict": "PARTIAL",
+  "weights": {
+    "Context": 1,
+    "Heavy": -1
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "cases": 49104,
+  "characters": 393312,
+  "guards": 146278,
+  "counts": {
+    "pairs": 141120,
+    "early_ticks": 602112,
+    "early_equal_with_guard": 30144,
+    "early_equal_without_guard": 0,
+    "settled_ticks": 564480,
+    "settled_violations": 44565,
+    "condition_violations": 0,
+    "deck_map_changes": 0
+  },
+  "first_settling_counterexample": {
+    "N": 7,
+    "tape": "K0",
+    "d": 2,
+    "guard": true,
+    "prefix": [],
+    "common": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "common_index": 2,
+    "left": {
+      "D": [
+        6,
+        2,
+        3,
+        1,
+        5,
+        4,
+        0
+      ],
+      "q": [
+        1,
+        1
+      ],
+      "h": [],
+      "last": 2
+    },
+    "right": {
+      "D": [
+        1,
+        0,
+        3,
+        4,
+        2,
+        6,
+        5
+      ],
+      "q": [
+        1,
+        1
+      ],
+      "h": [],
+      "last": 3
+    },
+    "a": 1,
+    "left_output": 3,
+    "right_output": 0,
+    "sigma": [
+      5,
+      4,
+      0,
+      3,
+      6,
+      2,
+      1
+    ]
+  }
+}
