@@ -1,0 +1,31 @@
+{
+  "C5": "45<=S2<=95, actual-opportunity first bin <=6/144 and second >=8/144, plus five floors",
+  "bounds": "[(s+u-m)/n,(s+u)/n] with original C5 observed",
+  "deadline_utc": "2026-10-30T13:51:45Z",
+  "delivery_reserve_seconds": 1200,
+  "floors": [
+    18,
+    13,
+    69,
+    119,
+    25
+  ],
+  "forecast": "twice pilot extrapolation to 256 plus four full-cap stress calls (fourfold slowest stress) within twice forecast and 1200s reserve; must fit 5400s and remaining cap",
+  "main_blocks": 256,
+  "no_eyes": true,
+  "null": "646 seeded law, 2048 feasibility-conditioned proposals, 100000 residual attempts per body; fail retained without replacement",
+  "pilot_blocks": 16,
+  "pilot_excluded": true,
+  "replays": "two balanced pilot blocks; eight balanced main blocks plus every failed main draw if reserve remains",
+  "roles": [
+    "DICE24",
+    "DICE24_NULL",
+    "K0",
+    "K0_NULL"
+  ],
+  "source": "646 frozen source and base-key factory; one-position book rotation within language; edit namespace 523000000",
+  "start_utc": "2026-10-30T10:51:45Z",
+  "threads": 1,
+  "verdict": "descriptive complete-law contrast only; no primary verdict when any missing; no imputation",
+  "veto": "UNKNOWN closure or triangle conflict fails"
+}

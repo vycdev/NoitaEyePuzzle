@@ -10,7 +10,7 @@ for i in range(256):
     fail_d=(book==0 and i//8<12) or (book==1 and i//8<4)
     fail_k=(book==0 and i//8<4) or (book==2 and i//8<2)
     od=(i//8)%2; ok=(i//8)%2
-    nd=None if fail_d else (i//8)%2
+    nd=None if fail_d else (i//16)%2
     nk=None if fail_k else (i//16)%2
     pop.append({'block':i,'book':book,'DICE24':{'original':od,'null':nd},'K0':{'original':ok,'null':nk}})
 
