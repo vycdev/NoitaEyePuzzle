@@ -1,0 +1,82 @@
+{
+  "barrier": {
+    "bytes": 611,
+    "sha256": "eb9b02732151a8d00e668b9b71a0e72088b86bf5e64fc8ebdb8d981977764317"
+  },
+  "baseline_byte_identical": true,
+  "baseline_source": "results/cycle3_r1_cnf_second_encoding_20261029/experiment.py",
+  "cap_end_to_end_s": 300,
+  "code": {
+    "DESIGN.md": {
+      "bytes": 2443,
+      "sha256": "5a0f8e462d2ff7078d362ecd6c1e5369b9b20c577e864f77911995e6559c83fe"
+    },
+    "baseline_274.py": {
+      "bytes": 19879,
+      "sha256": "8ee8944ec4d97b2810adc6c0ff583595b5ec52edaf11a71ee86599c58e4d6d8e"
+    },
+    "experiment.py": {
+      "bytes": 30209,
+      "sha256": "b615c39d7d27654d9e54774c60afe072247443c7b5e7c049fab52b5a4be01091"
+    },
+    "physical_audit.py": {
+      "bytes": 3141,
+      "sha256": "319a0622e949aad48d0131ad8876a91e374cd58f8242575b09aa3cca32159d2e"
+    }
+  },
+  "development_seeds": [
+    452000000
+  ],
+  "forecast_rebuild_allowance_s": 600,
+  "frozen_utc": "2026-10-30T03:26:30.363009+00:00",
+  "instrumented_source_sha256": "7cc75762f4d57dd7d9e566507493bbca55374bd81ac86073af1c9fff509c2484",
+  "main_seeds": [
+    452100000,
+    452100001,
+    452100002,
+    452100003,
+    452100004,
+    452100005,
+    452100006,
+    452100007
+  ],
+  "model": "N20/A6, readers 2a, shuffle +1, emit-before-pull, identity/oriented 3cycle, universal legality",
+  "numerical_pools": 1,
+  "order": "baseline/variant even case index; variant/baseline odd index; serial",
+  "pilot_gate": "all supplied and N8 controls valid; at least one free N20 arm complete physically valid; barrier/control PASS; forecast fits",
+  "pilot_specs": [
+    [
+      452010000,
+      8,
+      3,
+      "free"
+    ],
+    [
+      452010001,
+      20,
+      6,
+      "supplied"
+    ],
+    [
+      452010002,
+      20,
+      6,
+      "free"
+    ]
+  ],
+  "preparation": {
+    "bytes": 609,
+    "sha256": "7d0512257eb743b3cda517ac34eef5fffcc7739befa244fac7fa40b0838647b2"
+  },
+  "pysat_version": "1.9.dev17",
+  "reserve_s": 1200,
+  "scope": "synthetic known-text smoke only; no Eye or recovery/exclusion credit",
+  "sealing": "all main packets before search; all outputs sealed before independent audits/answer files; free workers only packet",
+  "selection": "first complete SAT witness; no tuning or second reduction",
+  "solver": "CaDiCaL195",
+  "solver_seed": 452,
+  "source_key_law": "baseline274.plant unchanged; body lengths40/48/56",
+  "success_rule": "valid independent complete witness; compare all-case capped end-to-end times and solved-pair ratios with denominator; exact key separately",
+  "unsat_rule": "tiny exhaustive fibers only certified; larger UNSAT uncertified; caps UNKNOWN",
+  "workers": 1
+}

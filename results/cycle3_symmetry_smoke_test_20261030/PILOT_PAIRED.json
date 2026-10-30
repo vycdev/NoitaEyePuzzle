@@ -1,0 +1,194 @@
+{
+  "rows": [
+    {
+      "arms": {
+        "baseline": {
+          "audit_s": 0.00021670805290341377,
+          "build_s": 0.01688670797739178,
+          "capped_s": 0.05526329192798585,
+          "clauses": 84860,
+          "end_to_end_s": 0.05526329192798585,
+          "exact_canonical_key": true,
+          "exact_original_key": true,
+          "load_s": 0.011773500009439886,
+          "physically_valid": true,
+          "serialization_s": 0.017776541993953288,
+          "solve_observed_s": null,
+          "solver_s": 0.0016129580326378345,
+          "stats": {
+            "conflicts": 104,
+            "decisions": 3458,
+            "propagations": 25710,
+            "restarts": 1
+          },
+          "status": "SAT",
+          "variables": 15353
+        },
+        "variant": {
+          "audit_s": 0.00023395800963044167,
+          "build_s": 0.016966417082585394,
+          "capped_s": 0.053140749922022223,
+          "clauses": 84860,
+          "end_to_end_s": 0.053140749922022223,
+          "exact_canonical_key": true,
+          "exact_original_key": true,
+          "load_s": 0.011769625009037554,
+          "physically_valid": true,
+          "serialization_s": 0.017769332975149155,
+          "solve_observed_s": null,
+          "solver_s": 0.001601416035555303,
+          "stats": {
+            "conflicts": 104,
+            "decisions": 3458,
+            "propagations": 25710,
+            "restarts": 1
+          },
+          "status": "SAT",
+          "variables": 15353
+        }
+      },
+      "both_solved": true,
+      "capped_baseline_over_variant": 1.0399418903398654,
+      "seed": 452010000,
+      "solved_pair_ratio": 1.0399418903398654,
+      "unknown_labels": []
+    },
+    {
+      "arms": {
+        "baseline": {
+          "audit_s": 0.0004207079764455557,
+          "build_s": 0.32926966703962535,
+          "capped_s": 0.725154957966879,
+          "clauses": 1150483,
+          "end_to_end_s": 0.725154957966879,
+          "exact_canonical_key": true,
+          "exact_original_key": true,
+          "load_s": 0.12832012493163347,
+          "physically_valid": true,
+          "serialization_s": 0.24026816594414413,
+          "solve_observed_s": null,
+          "solver_s": 0.000599374994635582,
+          "stats": {
+            "conflicts": 0,
+            "decisions": 0,
+            "propagations": 103709,
+            "restarts": 0
+          },
+          "status": "SAT",
+          "variables": 103709
+        },
+        "variant": {
+          "audit_s": 0.00044329208321869373,
+          "build_s": 0.33106945909094065,
+          "capped_s": 0.7279393749777228,
+          "clauses": 1150483,
+          "end_to_end_s": 0.7279393749777228,
+          "exact_canonical_key": true,
+          "exact_original_key": true,
+          "load_s": 0.12762933399062604,
+          "physically_valid": true,
+          "serialization_s": 0.2420499159488827,
+          "solve_observed_s": null,
+          "solver_s": 0.0005971250357106328,
+          "stats": {
+            "conflicts": 0,
+            "decisions": 0,
+            "propagations": 103709,
+            "restarts": 0
+          },
+          "status": "SAT",
+          "variables": 103709
+        }
+      },
+      "both_solved": true,
+      "capped_baseline_over_variant": 0.9961749328219415,
+      "seed": 452010001,
+      "solved_pair_ratio": 0.9961749328219415,
+      "unknown_labels": []
+    },
+    {
+      "arms": {
+        "baseline": {
+          "audit_s": 0.0004141669487580657,
+          "build_s": 0.2921213749796152,
+          "capped_s": 16.47562158294022,
+          "clauses": 1074138,
+          "end_to_end_s": 16.47562158294022,
+          "exact_canonical_key": true,
+          "exact_original_key": true,
+          "load_s": 0.1351653749588877,
+          "physically_valid": true,
+          "serialization_s": 0.22555254201870412,
+          "solve_observed_s": null,
+          "solver_s": 15.794013582984917,
+          "stats": {
+            "conflicts": 153941,
+            "decisions": 886881,
+            "propagations": 304269579,
+            "restarts": 345
+          },
+          "status": "SAT",
+          "variables": 97196
+        },
+        "variant": {
+          "audit_s": 0.00047095806803554296,
+          "build_s": 0.292961125029251,
+          "capped_s": 16.583094166009687,
+          "clauses": 1074138,
+          "end_to_end_s": 16.583094166009687,
+          "exact_canonical_key": true,
+          "exact_original_key": true,
+          "load_s": 0.13576858304440975,
+          "physically_valid": true,
+          "serialization_s": 0.22379708394873887,
+          "solve_observed_s": null,
+          "solver_s": 15.901487999944948,
+          "stats": {
+            "conflicts": 153941,
+            "decisions": 886881,
+            "propagations": 304269579,
+            "restarts": 345
+          },
+          "status": "SAT",
+          "variables": 97196
+        }
+      },
+      "both_solved": true,
+      "capped_baseline_over_variant": 0.9935191477541174,
+      "seed": 452010002,
+      "solved_pair_ratio": 0.9935191477541174,
+      "unknown_labels": []
+    }
+  ],
+  "summary": {
+    "active_reduction_cases": 0,
+    "all_case_capped_ratio": 0.9937725539802398,
+    "arms": {
+      "baseline": {
+        "exact_original_keys": 3,
+        "total_capped_s": 17.256039832835086,
+        "total_end_to_end_s": 17.256039832835086,
+        "uncertified_unsat": 0,
+        "unknown": 0,
+        "valid_solved": 3
+      },
+      "variant": {
+        "exact_original_keys": 3,
+        "total_capped_s": 17.364174290909432,
+        "total_end_to_end_s": 17.364174290909432,
+        "uncertified_unsat": 0,
+        "unknown": 0,
+        "valid_solved": 3
+      }
+    },
+    "both_solved": 3,
+    "cases": 3,
+    "geometric_mean_solved_pair_ratio": 1.0096564896766553,
+    "solved_pair_denominator": 3,
+    "solved_pair_ratios": [
+      1.0399418903398654,
+      0.9961749328219415,
+      0.9935191477541174
+    ]
+  }
+}

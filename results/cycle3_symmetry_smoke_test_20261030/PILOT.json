@@ -1,0 +1,211 @@
+{
+  "forecast": {
+    "delivery_reserve_s": 1200,
+    "elapsed_s": 505.62508,
+    "observed_pilot_arm_total_s": 34.62021412374452,
+    "projected_finish_elapsed_s": 7105.62508,
+    "reconstruction_allowance_s": 600,
+    "worst_case_main_s": 4800
+  },
+  "pass": true,
+  "rows": [
+    {
+      "arm": "baseline",
+      "audit_s": 0.00021670805290341377,
+      "build_s": 0.01688670797739178,
+      "cap_s": 300,
+      "clauses": 84860,
+      "end_to_end_s": 0.05526329192798585,
+      "load_s": 0.011773500009439886,
+      "mode": "free",
+      "packet": {
+        "bytes": 2825,
+        "sha256": "55403cbd88ce6824d6a74ef4bb02735a08e1c1ccd389188410753b544488c7cf"
+      },
+      "physical": {
+        "decode_mismatches": 0,
+        "ejection_checks": 9,
+        "residuals": 0,
+        "ticks": 144,
+        "valid": true
+      },
+      "seed": 452010000,
+      "serialization_s": 0.017776541993953288,
+      "solver_s": 0.0016129580326378345,
+      "stats": {
+        "conflicts": 104,
+        "decisions": 3458,
+        "propagations": 25710,
+        "restarts": 1
+      },
+      "status": "SAT",
+      "unknown_labels": [],
+      "variables": 15353
+    },
+    {
+      "arm": "variant",
+      "audit_s": 0.00023395800963044167,
+      "build_s": 0.016966417082585394,
+      "cap_s": 300,
+      "clauses": 84860,
+      "end_to_end_s": 0.053140749922022223,
+      "load_s": 0.011769625009037554,
+      "mode": "free",
+      "packet": {
+        "bytes": 2825,
+        "sha256": "55403cbd88ce6824d6a74ef4bb02735a08e1c1ccd389188410753b544488c7cf"
+      },
+      "physical": {
+        "decode_mismatches": 0,
+        "ejection_checks": 9,
+        "residuals": 0,
+        "ticks": 144,
+        "valid": true
+      },
+      "seed": 452010000,
+      "serialization_s": 0.017769332975149155,
+      "solver_s": 0.001601416035555303,
+      "stats": {
+        "conflicts": 104,
+        "decisions": 3458,
+        "propagations": 25710,
+        "restarts": 1
+      },
+      "status": "SAT",
+      "unknown_labels": [],
+      "variables": 15353
+    },
+    {
+      "arm": "baseline",
+      "audit_s": 0.0004207079764455557,
+      "build_s": 0.32926966703962535,
+      "cap_s": 300,
+      "clauses": 1150483,
+      "end_to_end_s": 0.725154957966879,
+      "load_s": 0.12832012493163347,
+      "mode": "supplied",
+      "packet": {
+        "bytes": 3022,
+        "sha256": "ee9d2b266c5077aeb4f85014ace4e6f339537405f2e20c26bc3e7c970aa3898d"
+      },
+      "physical": {
+        "decode_mismatches": 0,
+        "ejection_checks": 36,
+        "residuals": 0,
+        "ticks": 144,
+        "valid": true
+      },
+      "seed": 452010001,
+      "serialization_s": 0.24026816594414413,
+      "solver_s": 0.000599374994635582,
+      "stats": {
+        "conflicts": 0,
+        "decisions": 0,
+        "propagations": 103709,
+        "restarts": 0
+      },
+      "status": "SAT",
+      "unknown_labels": [],
+      "variables": 103709
+    },
+    {
+      "arm": "variant",
+      "audit_s": 0.00044329208321869373,
+      "build_s": 0.33106945909094065,
+      "cap_s": 300,
+      "clauses": 1150483,
+      "end_to_end_s": 0.7279393749777228,
+      "load_s": 0.12762933399062604,
+      "mode": "supplied",
+      "packet": {
+        "bytes": 3022,
+        "sha256": "ee9d2b266c5077aeb4f85014ace4e6f339537405f2e20c26bc3e7c970aa3898d"
+      },
+      "physical": {
+        "decode_mismatches": 0,
+        "ejection_checks": 36,
+        "residuals": 0,
+        "ticks": 144,
+        "valid": true
+      },
+      "seed": 452010001,
+      "serialization_s": 0.2420499159488827,
+      "solver_s": 0.0005971250357106328,
+      "stats": {
+        "conflicts": 0,
+        "decisions": 0,
+        "propagations": 103709,
+        "restarts": 0
+      },
+      "status": "SAT",
+      "unknown_labels": [],
+      "variables": 103709
+    },
+    {
+      "arm": "baseline",
+      "audit_s": 0.0004141669487580657,
+      "build_s": 0.2921213749796152,
+      "cap_s": 300,
+      "clauses": 1074138,
+      "end_to_end_s": 16.47562158294022,
+      "load_s": 0.1351653749588877,
+      "mode": "free",
+      "packet": {
+        "bytes": 3027,
+        "sha256": "58dd850c87fd9396d83e24d141a57e07c0701de99eb5d93e0e89713550958334"
+      },
+      "physical": {
+        "decode_mismatches": 0,
+        "ejection_checks": 36,
+        "residuals": 0,
+        "ticks": 144,
+        "valid": true
+      },
+      "seed": 452010002,
+      "serialization_s": 0.22555254201870412,
+      "solver_s": 15.794013582984917,
+      "stats": {
+        "conflicts": 153941,
+        "decisions": 886881,
+        "propagations": 304269579,
+        "restarts": 345
+      },
+      "status": "SAT",
+      "unknown_labels": [],
+      "variables": 97196
+    },
+    {
+      "arm": "variant",
+      "audit_s": 0.00047095806803554296,
+      "build_s": 0.292961125029251,
+      "cap_s": 300,
+      "clauses": 1074138,
+      "end_to_end_s": 16.583094166009687,
+      "load_s": 0.13576858304440975,
+      "mode": "free",
+      "packet": {
+        "bytes": 3027,
+        "sha256": "58dd850c87fd9396d83e24d141a57e07c0701de99eb5d93e0e89713550958334"
+      },
+      "physical": {
+        "decode_mismatches": 0,
+        "ejection_checks": 36,
+        "residuals": 0,
+        "ticks": 144,
+        "valid": true
+      },
+      "seed": 452010002,
+      "serialization_s": 0.22379708394873887,
+      "solver_s": 15.901487999944948,
+      "stats": {
+        "conflicts": 153941,
+        "decisions": 886881,
+        "propagations": 304269579,
+        "restarts": 345
+      },
+      "status": "SAT",
+      "unknown_labels": [],
+      "variables": 97196
+    }
+  ]
+}
