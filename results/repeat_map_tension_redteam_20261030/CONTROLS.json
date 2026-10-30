@@ -1,0 +1,121 @@
+{
+  "full_allocation_cases": [
+    {
+      "expected": "TENSION_HOLDS",
+      "markdown": "|Scope|Verdict|Repair arm|K0-only E|R63-only E|Zero discordance|Paired p|E likelihood ratio K0:R63 (95%)|\n|---|---|---|---:|---:|---|---:|---|\n|all|TENSION_HOLDS|None|20|0|False|9.5367431640625e-07|INF [2.5884050798463094, 'INF']|\n|en|TENSION_HOLDS|None|10|0|False|0.0009765625|INF [0.9768372235010448, 'INF']|\n|fi|TENSION_HOLDS|None|10|0|False|0.0009765625|INF [0.9768372235010448, 'INF']|\n",
+      "paired": {
+        "both": 0,
+        "losses": 0,
+        "n": 16384,
+        "neither": 16364,
+        "p": 9.5367431640625e-07,
+        "ties": 16364,
+        "wins": 20,
+        "zero_discordance": false
+      }
+    },
+    {
+      "expected": "REPAIRED",
+      "markdown": "|Scope|Verdict|Repair arm|K0-only E|R63-only E|Zero discordance|Paired p|E likelihood ratio K0:R63 (95%)|\n|---|---|---|---:|---:|---|---:|---|\n|all|REPAIRED|R_6_2|20|0|False|9.5367431640625e-07|INF [2.5884050798463094, 'INF']|\n|en|REPAIRED|R_6_2|10|0|False|0.0009765625|INF [0.9768372235010448, 'INF']|\n|fi|REPAIRED|R_6_2|10|0|False|0.0009765625|INF [0.9768372235010448, 'INF']|\n",
+      "paired": {
+        "both": 0,
+        "losses": 0,
+        "n": 16384,
+        "neither": 16364,
+        "p": 9.5367431640625e-07,
+        "ties": 16364,
+        "wins": 20,
+        "zero_discordance": false
+      }
+    },
+    {
+      "expected": "NO_TENSION",
+      "markdown": "|Scope|Verdict|Repair arm|K0-only E|R63-only E|Zero discordance|Paired p|E likelihood ratio K0:R63 (95%)|\n|---|---|---|---:|---:|---|---:|---|\n|all|NO_TENSION|None|0|0|True|1.0|1.0 [0.17799353362076586, 5.618181625241545]|\n|en|NO_TENSION|None|0|0|True|1.0|1.0 [0.07807689385630118, 12.80788656680526]|\n|fi|NO_TENSION|None|0|0|True|1.0|1.0 [0.07807689385630118, 12.80788656680526]|\n",
+      "paired": {
+        "both": 8,
+        "losses": 0,
+        "n": 16384,
+        "neither": 16376,
+        "p": 1.0,
+        "ties": 16384,
+        "wins": 0,
+        "zero_discordance": true
+      }
+    },
+    {
+      "expected": "INCONCLUSIVE",
+      "markdown": "|Scope|Verdict|Repair arm|K0-only E|R63-only E|Zero discordance|Paired p|E likelihood ratio K0:R63 (95%)|\n|---|---|---|---:|---:|---|---:|---|\n|all|INCONCLUSIVE|None|0|0|True|1.0|None [0.0, 'INF']|\n|en|INCONCLUSIVE|None|0|0|True|1.0|None [0.0, 'INF']|\n|fi|INCONCLUSIVE|None|0|0|True|1.0|None [0.0, 'INF']|\n",
+      "paired": {
+        "both": 0,
+        "losses": 0,
+        "n": 16384,
+        "neither": 16384,
+        "p": 1.0,
+        "ties": 16384,
+        "wins": 0,
+        "zero_discordance": true
+      }
+    },
+    {
+      "expected": "FAILED_CONTROL",
+      "markdown": "|Scope|Verdict|Repair arm|K0-only E|R63-only E|Zero discordance|Paired p|E likelihood ratio K0:R63 (95%)|\n|---|---|---|---:|---:|---|---:|---|\n|all|FAILED_CONTROL|None|20|0|False|9.5367431640625e-07|INF [2.5884050798463094, 'INF']|\n|en|FAILED_CONTROL|None|10|0|False|0.0009765625|INF [0.9768372235010448, 'INF']|\n|fi|FAILED_CONTROL|None|10|0|False|0.0009765625|INF [0.9768372235010448, 'INF']|\n",
+      "paired": {
+        "both": 0,
+        "losses": 0,
+        "n": 16384,
+        "neither": 16364,
+        "p": 9.5367431640625e-07,
+        "ties": 16364,
+        "wins": 20,
+        "zero_discordance": false
+      }
+    },
+    {
+      "expected": "UNPOWERED",
+      "markdown": "|Scope|Verdict|Repair arm|K0-only E|R63-only E|Zero discordance|Paired p|E likelihood ratio K0:R63 (95%)|\n|---|---|---|---:|---:|---|---:|---|\n|all|UNPOWERED|None|20|0|False|9.5367431640625e-07|INF [2.5884050798463094, 'INF']|\n|en|UNPOWERED|None|10|0|False|0.0009765625|INF [0.9768372235010448, 'INF']|\n|fi|UNPOWERED|None|10|0|False|0.0009765625|INF [0.9768372235010448, 'INF']|\n",
+      "paired": {
+        "both": 0,
+        "losses": 0,
+        "n": 16384,
+        "neither": 16364,
+        "p": 9.5367431640625e-07,
+        "ties": 16364,
+        "wins": 20,
+        "zero_discordance": false
+      }
+    },
+    {
+      "expected": "DEFINITION_ARTEFACT",
+      "markdown": "|Scope|Verdict|Repair arm|K0-only E|R63-only E|Zero discordance|Paired p|E likelihood ratio K0:R63 (95%)|\n|---|---|---|---:|---:|---|---:|---|\n|all|DEFINITION_ARTEFACT|None|20|0|False|9.5367431640625e-07|INF [2.5884050798463094, 'INF']|\n|en|DEFINITION_ARTEFACT|None|10|0|False|0.0009765625|INF [0.9768372235010448, 'INF']|\n|fi|DEFINITION_ARTEFACT|None|10|0|False|0.0009765625|INF [0.9768372235010448, 'INF']|\n",
+      "paired": {
+        "both": 0,
+        "losses": 0,
+        "n": 16384,
+        "neither": 16364,
+        "p": 9.5367431640625e-07,
+        "ties": 16364,
+        "wins": 20,
+        "zero_discordance": false
+      }
+    }
+  ],
+  "full_shape_fixtures": 2,
+  "graphs": 1024,
+  "limitations": "Packet floor and physical codec independently cross-checked during pilot and validation; these controls exercise synthetic fixtures.",
+  "mutants_caught": [
+    "opening_edge",
+    "equal_label_edge",
+    "singleton",
+    "rank_edgecount",
+    "occupancy_denominator",
+    "triangle_conflict",
+    "unknown_closure",
+    "arm_trial_swap",
+    "missing_row",
+    "duplicate_row",
+    "zero_discordance"
+  ],
+  "seconds": 10.827734332997352,
+  "small_binomial_enumeration_n": 10,
+  "status": "PASS"
+}
