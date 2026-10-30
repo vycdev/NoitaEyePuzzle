@@ -1,0 +1,39 @@
+{
+  "book_local_shift": "positive full; zero after deleting book 1400",
+  "bootstrap_draws": 2000,
+  "boundaries": "all five floors, closure UNKNOWN, conflict, S2 44/45/95/96, early 6/7, next 7/8, no-double and zero denominator",
+  "full_shape": 4096,
+  "instrument": {
+    "blocks": 4096,
+    "correct_paired_outcomes": {
+      "(0, 0)": 1196,
+      "(0, 1)": 170,
+      "(1, 0)": 1536,
+      "(1, 1)": 1194
+    },
+    "faulty_reducers_rejected": [
+      "book assignment",
+      "pairing",
+      "conditional denominator",
+      "deletion normalization",
+      "weight normalization"
+    ],
+    "serializer": "production writer + JSON parse",
+    "status": "PASS"
+  },
+  "lag": "first mismatch, unequal lengths, actual opportunities, two independent counters",
+  "limitations": "instrument reuses the independent step 647 fixture and production writer, not 644 reducers",
+  "prior_fixture": {
+    "arithmetic": "independently enumerated 4 positive, 1 negative, 1 zero; deletion changes language book count",
+    "fixture": "PASS",
+    "writer_branches": [
+      "SUCCESS",
+      "EMPTY",
+      "MISSING",
+      "FAILED_CONTROL",
+      "BUDGET"
+    ]
+  },
+  "status": "PASS",
+  "writer_rebuild": "JSON and Markdown"
+}

@@ -1,0 +1,2 @@
+import census as c,json
+c.stamp('canonical_bootstrap_replay_before');rows=json.loads((c.G/'rows.json').read_text());assert c.bootstrap(rows)==json.loads((c.G/'bootstrap.json').read_text());assert c.writer(rows,c.G/'canonical_rebuild')==json.loads((c.G/'census/tables.json').read_text());assert (c.G/'canonical_rebuild/table.md').read_bytes()==(c.G/'census/table.md').read_bytes();c.put(c.D/'CANONICAL_REPLAY.json',{'status':'PASS','bootstrap_draws':2000,'seed':67120261030,'table_and_markdown_match':True});c.stamp('canonical_bootstrap_replay_checkpoint')
