@@ -1,0 +1,3 @@
+| 257 / step518 | Tier1 | N7 exhaustive B2 language-prior rescue | NO_MISS_REGIME | Six independent tiny catalogues: 0 mismatches; 3 saved B2 scores agree within 3.42e-13 bits. L20: 14/16, median 2 classes, L30: 9/16, median 2 classes, L45: 12/16, median 2 classes, L70: 10/16, median 2 classes. Pilot/nulls/rung gated; no weight change. | [Report](../LANGUAGE_PRIOR_RUNG_C_N7_EXHAUSTIVE_20261030.md) |
+
+Exhaustive N7 catalogues include the planted truth in every calibration case; the specified length grid supplies no qualifying baseline-miss regime. The B2 pilot and fresh rung were therefore not generated, so language-prior gain and null readability remain unmeasured.
