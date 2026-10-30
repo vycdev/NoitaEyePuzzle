@@ -1,0 +1,41 @@
+{
+  "before_toy": true,
+  "N": [
+    7,
+    8,
+    9
+  ],
+  "alphabet": 3,
+  "draws_per_N_per_factor_cell": 100000,
+  "families": [
+    "DS",
+    "FL",
+    "IC",
+    "GS",
+    "ZW",
+    "OR",
+    "AP",
+    "NT",
+    "DB",
+    "SA"
+  ],
+  "cells": [
+    "00",
+    "01",
+    "10",
+    "11"
+  ],
+  "fork": "Three branches0/1/2 from identical state, then eight iid common tokens; all three unordered branch pairs counted.",
+  "seed": 426010000,
+  "scaling": "Parity rails floor((N-1)/2), extra sites in Q tail. Disjoint packet count capped at floor(rail/3); distinct-index collision repair increments to next unused site. B shear1 versus rail_size\u22121 (coprime). These are scaled toy laws, not full83 predictions. AtA3 all action choices are anchored, so randomness is in common suffix draws, not a random action bank.",
+  "metrics": [
+    "early2/total8",
+    "return count per fork-pair and per equal-token opportunity",
+    "fork pairs with at least one rejoin",
+    "minimum distinct support across three aligned windows",
+    "no-double legality",
+    "pull/inverse physical replay",
+    "fixed-sigma covariance"
+  ],
+  "kill": "Any covariance or physical mismatch kills arm; raw no-double failure records zero admitted draws. No post-toy tuning."
+}
