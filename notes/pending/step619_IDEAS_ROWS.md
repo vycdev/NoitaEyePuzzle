@@ -1,0 +1,3 @@
+| 619 | Tier 1 | Saved QT/LF4 return-run and pair-location census | EXPLORATORY / HARNESS ORDERING LIMITATION: 597 K0/LF4/QT-K0-2/QT-TC6-2/QT-TC6-3 each 0/64 run13 and joint; 598 K0 0/256, LF4 1/256 for both. The sole witness is a 14-run E4/E5; 832 dual counters and lag vectors agree. | [Report](../SAVED_QT_LF4_RUN_CENSUS_20261030.md) |
+
+Across these saved synthetic groups, only one LF4 group had a return run of at least 13 and also met the fixed RF threshold. The first validation harness missed required mutant and lag checks before the initial census, so the corrected rerun and repeated-book synthetic results are exploratory and do not identify the Eye cipher.

@@ -1,0 +1,25 @@
+{
+  "fixtures": [
+    "zero",
+    "one",
+    "three",
+    "twelve",
+    "thirteen",
+    "fourteen",
+    "five_plus_one",
+    "endpoints",
+    "truncated",
+    "two_pairs",
+    "identical",
+    "ties"
+  ],
+  "mutants_detected": {
+    "endpoint": true,
+    "lag": true,
+    "pair_join": true,
+    "rf_denominator": true
+  },
+  "qualification": "mutated fixtures run through both real counters; compared against prewritten controls",
+  "status": "PASS",
+  "writer": "table, markdown, empty, missing, failure and reordered keys exercised"
+}
