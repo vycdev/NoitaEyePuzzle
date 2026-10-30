@@ -1,0 +1,15 @@
+{
+  "start_utc": "2026-10-30T09:36:11Z",
+  "deadline_utc": "2026-10-30T12:36:11Z",
+  "research_cutoff_utc": "2026-10-30T12:16:11Z",
+  "namespace": 627000000,
+  "pilot": "16 paired blocks: 8 EN, 8 FI; first ascending IDs from 627000000, modulo 9 <3 EN else FI, interleaved",
+  "main": "128 paired blocks: 64 EN, 64 FI; first ascending IDs from 627100000, modulo 9 <3 EN else FI, interleaved",
+  "source": "pinned 597 TB3/A+BE3 source-only adapter, unchanged proposal limits",
+  "key": "pinned RA12 and TC6 generator; same full key across arms",
+  "machine": "LF4: previous three plaintext symbols, reversed sum modulo alphabet; emit then current-symbol action; reset for each body; guard substitutes spare face without persistent deck mutation; NG only disables guard",
+  "endpoint": "triangle support >=25 and zero conflicts, including double-containing packets; two-sided exact McNemar alpha .05",
+  "alternative_power": "NG-only .20, guarded-only .03, 128 blocks; exact unconditional rejection >=.80",
+  "descriptive": "five floors 18/13/69/119/25, zero triangle conflicts; offset >=4 secondary; structural joint and no-double legal joint; onset S2 45..95, occupancy 1..4 <=6/144 and 5..8 >=8/144; block bootstrap stratified language/book",
+  "stop": "FAILED_CONTROL on unresolved control disagreement; UNPOWERED or UNPOWERED_RUNTIME if binding gate fails; no main before gates"
+}
