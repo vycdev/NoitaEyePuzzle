@@ -1,0 +1,3 @@
+|2026-10-30 / Tier 1 / step724 | Saved content-clock cohort: test whether long returns concentrate in one body pair with clipped 64-tick runs and 32-tick return shares. | STOP / INVALID CENSUS SEQUENCE: scan stopped at 14,768/15,360 because the common-support original-arm comparison had not been rehearsed before the scan; no confinement counts, own-null contrasts, or recovery credit released. [Report](../CONTENT_CLOCK_PAIR_CONCENTRATION_20261030.md). |
+
+The pilot and synthetic allocation controls passed, but the full pre-census validation sequence was incomplete when the saved-cohort scan began. Its partial output cannot answer whether long returns are confined to one passage pair, and no readable text appeared.
