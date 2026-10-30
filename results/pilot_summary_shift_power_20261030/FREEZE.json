@@ -1,0 +1,14 @@
+{
+  "utc": "2026-10-30T03:08:50Z",
+  "code_sha256": "b9d1dea4eb6b19ea3040d6e3d024e51e9ce5730599107c58a235a6263a6952d9",
+  "population": "separate K0 ORIGINAL 370,393,381; balanced EN/FI draws with replacement in two independent arms",
+  "n_per_arm": [8,16,32],
+  "E8_shifts": [0,0.025,0.05,0.10,0.15,0.20],
+  "S2_shifts": [0,10,25,50,100],
+  "intervention": "treatment only max(0,value-shift); median treatment minus median baseline",
+  "critical": "ceil(0.05*N) order statistic of null construction differences, inclusive <=; strict < companion, no retuning",
+  "draws": "10000 construction, 10000 independent validation, 20000 effects; pilot 1000 each; independent deterministic streams per cohort/n/metric, common indices across nonzero effects",
+  "rng": "numpy default_rng PCG64 seed = 446000000 + cohort*10000 + n*100 + metric offset (0 E8,40 S2) + stream (0 construction,1 validation,2 effects)",
+  "report": "all critical values, validation and strict rates, all grid powers with exact binomial intervals, population mean and median achieved shifts and clipping, grid 80/90 thresholds; undefined retained; limitations and replay hashes",
+  "controls": "complete before freeze, controls.json and byte-identical empty rebuild; pilot cannot alter grid"
+}
