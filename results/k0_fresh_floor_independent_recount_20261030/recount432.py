@@ -98,3 +98,90 @@ def preflight():
     print(json.dumps({'lag8_9':True,'elementary_cp':True,'full_serialized_instrument':False,'reason':'serialized exporter, comparator, rate/report, and empty rebuild controls are not yet implemented'},sort_keys=True))
 
 if __name__=='__main__':preflight()
+
+# Independent geometric audit: one traversal of each unordered triangle of
+# vertices and one choice of edge per side, retaining only closed offsets.
+def triangle_direct(S,H):
+    pair=collections.defaultdict(list)
+    for h in H:pair[h['i'],h['j']].append(h)
+    best=bad=0
+    for a,b,c in itertools.combinations(range(len(S)),3):
+        for ab,bc,ac in itertools.product(pair[a,b],pair[b,c],pair[a,c]):
+            d,e,v=ab['offset'],bc['offset'],ac['offset']
+            if d+e!=v:continue
+            lo=max(ab['start'],bc['start']-d,ac['start'])
+            hi=min(ab['end'],bc['end']-d,ac['end'])
+            if lo>=hi:continue
+            xmap=dict(zip(S[a][ab['start']:ab['end']],S[b][ab['other_start']:ab['other_end']]))
+            ymap=dict(zip(S[b][bc['start']:bc['end']],S[c][bc['other_start']:bc['other_end']]))
+            zmap=dict(zip(S[a][ac['start']:ac['end']],S[c][ac['other_start']:ac['other_end']]))
+            good=set();wrong=set()
+            for p in range(lo,hi):
+                x=S[a][p]
+                (good if ymap[xmap[x]]==zmap[x] else wrong).add(x)
+            bad+=len(wrong)
+            if not wrong:best=max(best,len(good))
+    return best,6*bad
+
+def direct_returns(S):
+    out=[];possible=[];first=[]
+    for lag in range(1,65):
+        found=0;opts=0
+        for x,y in itertools.combinations(S,2):
+            diffs=[i for i in range(min(len(x),len(y))) if x[i]!=y[i]]
+            if not diffs or diffs[0]==0:continue
+            d=diffs[0]
+            if d+lag<min(len(x),len(y)):
+                opts+=1;found+=int(x[d+lag]==y[d+lag])
+        out.append(found);possible.append(opts)
+    return out,possible
+
+def direct_noncommuting(H):
+    n=0
+    for f,g in itertools.combinations(H,2):
+        if ae(f) and ae(g):continue
+        a=dict(f['arrows']);b=dict(g['arrows'])
+        for x in range(83):
+            if x in a and x in b and b[x] in a and a[x] in b:
+                n+=int(a[b[x]]!=b[a[x]])
+    return n
+
+def supplemental(S,H,r):
+    opens=(24,24,24,5,9,5,20,20,20)
+    def flat(seq,bins):
+        c=collections.Counter(seq);n=sum(c.values())
+        return (bins*sum(x*x for x in c.values())-n*n)/n if n else None
+    masks=[set(range(n)) for n in opens];both=[set(x) for x in masks]
+    for h in H:
+        both[h['i']].update(range(h['start'],h['end']));both[h['j']].update(range(h['other_start'],h['other_end']))
+    def labels(mask):return [v for i,s in enumerate(S) for j,v in enumerate(s) if j not in mask[i]]
+    def pairs(mask):return [(s[j],s[j+1]) for i,s in enumerate(S) for j in range(len(s)-1) if j not in mask[i] and j+1 not in mask[i]]
+    b=flat(labels(masks),83);bc=flat(labels(both),83)
+    bodies=[collections.Counter(s[o:]) for s,o in zip(S,opens)];ns=[len(s)-o for s,o in zip(S,opens)];N=sum(ns)
+    cross=math.fsum(2*(bodies[i][x]-ns[i]/83)*(bodies[j][x]-ns[j]/83) for i in range(9) for j in range(i+1,9) for x in range(83))
+    def ranks(values):
+        return [sum(v<x for v in values)+(sum(v==x for v in values)-1)/2 for x in values]
+    e=ranks([sum(bodies[i][x] for i in range(0,9,2)) for x in range(83)])
+    w=ranks([sum(bodies[i][x] for i in range(1,9,2)) for x in range(83)])
+    em=sum(e)/83;wm=sum(w)/83;den=math.sqrt(math.fsum((x-em)**2 for x in e)*math.fsum((x-wm)**2 for x in w))
+    rho=math.fsum((x-em)*(y-wm) for x,y in zip(e,w))/den if den else None
+    hits=r['lag_counts'];opp=r['opportunities'];edges=((0,4),(4,8),(8,16),(16,32),(32,64))
+    c=[sum(hits[a:z]) for a,z in edges];o=[sum(opp[a:z]) for a,z in edges]
+    first=[]
+    for x,y in itertools.combinations(S,2):
+        d=next((i for i,(a,z) in enumerate(zip(x,y)) if a!=z),min(len(x),len(y)))
+        if not 0<d<min(len(x),len(y)):continue
+        k=next((j for j in range(1,min(33,len(x)-d,len(y)-d)) if x[d+j]==y[d+j]),None)
+        if k is not None:first.append(k)
+    import statistics
+    n=sum(c[:4]);m=[None]*4
+    if n and all(o[:4]):
+        xx=[2.5,6.5,12.5,24.5];yy=[math.log((v+.5)/z) for v,z in zip(c,o)][:4];ww=o[:4]
+        mx=sum(x*z for x,z in zip(xx,ww))/sum(ww);my=sum(y*z for y,z in zip(yy,ww))/sum(ww)
+        slope=sum(z*(x-mx)*(y-my) for x,y,z in zip(xx,yy,ww))/sum(z*(x-mx)**2 for x,z in zip(xx,ww))
+        plateau=sum(c[1:4])/sum(o[1:4]);near=sum(c[1:3])/sum(o[1:3]);early=(c[0]/o[0])/plateau if plateau else None;late=(c[3]/o[3])/near if near else None
+        m=[c[0]/n,c[3]/n,slope,early/late if early is not None and late else None]
+    weights=[o[0]*14/31,*o[1:4]];D=max(0.,132*math.fsum(v/n*math.log(v/n/(z/sum(weights))) for v,z in zip(c,weights) if v)) if n and sum(weights) and all(not v or z for v,z in zip(c,weights)) else 1000000.
+    corner=b>=110.904 and r['S2']<=66;triple=corner and 83*cross/N>=32.5091324
+    onset=triple and r['E8'] is not None and r['E8']<=.227
+    return dict(flatness=flat(itertools.chain.from_iterable(S),83),b=b,bc=bc,T_b=flat(pairs(masks),6806),T_bc=flat(pairs(both),6806),EW_b=rho,C6=83*cross/N,doubles=sum(x==y for s in S for x,y in zip(s,s[1:])),P8=sum(k<=8 for k in first)/len(first) if first else None,median_onset=statistics.median(first) if first else None,pairs_with_returns=len(first),counts=c,bin_opportunities=o,marginals=m,D66=D,corner=corner,triple=triple,onset=onset,onset_134=corner and r['E8'] is not None and r['E8']<=15/66,onset_exact=triple and r['E8'] is not None and r['E8']<=15/66,shape_inside=r['S2']>0 and D<=7.814727903251179,onset_shape=onset and D<=7.814727903251179)
