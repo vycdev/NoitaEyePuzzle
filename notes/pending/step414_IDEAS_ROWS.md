@@ -1,0 +1,3 @@
+| 414 | Independent saved K0 joint-corner recount | RECOUNT_MATCH, retrospective development qualification | 64 balanced groups: original 0/64 and own null 0/64 joint events; all 128 producer lag/S2/E8 projections match, exact rebuild. Supplementary end-to-end development checks passed only after the pilot, under explicit continuation direction; original pre-pilot ordering was not met. |
+
+An independent recount matched the earlier zero counts in both arms, with 0/32 per language, and rebuilt its measurements and descriptive bootstrap. The one-arm simultaneous language upper bound is 0.108881 and the four-strata simultaneous bound is 0.127976; the late completion of development checks prevents a fully prospective protocol claim.

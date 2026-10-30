@@ -1,3 +1,30 @@
+# Continuation: independent saved K0 recount — step 414
+
+**RECOUNT_MATCH**, with a protocol-order qualification: at the user's explicit direction to continue after the incomplete checkpoint, the missing development and comparison checks were completed *after* the historical pilot. The original requirement that all development controls pass before the pilot was therefore not met; this result must not be described as a fully prospective execution of that ordering or as outcome-blind. Frozen scientific reducers, selector, event, inputs, bootstrap seed and bounds were unchanged. No readable unknown text appeared or was sought.
+
+The authenticated saved input contains 64 groups (32 en, 32 fi), with one K0 original and its own K0_NULL, 128 records. Two independent new reducers agree on all 8,192 lag hit cells and 8,192 opportunity cells. They independently counted 4,608 eligible pairs, 294,912 lag opportunities and 10,604 equal-output lag hits. After the full score seal, all 128 producer projections matched on language, all 64 lag counts, S2, E8 and the event derived from the producer's counts. The producer does not separately record opportunity arrays or event flags. All 42 corresponding main summary fields checked across six strata matched, as did the producer's alpha .025 bounds. The producer scores file was also authenticated to its manifest. No physical encryption, null construction, or recovery was independently validated.
+
+The four quadrants below are joint (band and low E8), low only, band only, and neither; E8 was defined in all records. S2 band is inclusive 55–80, and low E8 uses the exact integer condition `1000 * early <= 227 * S2` with S2 positive.
+
+| Arm and language | n / E8 defined | joint | low only | band only | neither | packet median S2 | packet median E8 | pooled early/S2 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Original, pooled | 64 / 64 | 0 | 2 | 19 | 43 | 90 | .422333 | .438136 |
+| Original, en | 32 / 32 | 0 | 1 | 10 | 21 | 93 | .415213 | .448194 |
+| Original, fi | 32 / 32 | 0 | 1 | 9 | 22 | 87 | .430933 | .427072 |
+| Null, pooled | 64 / 64 | 0 | 14 | 11 | 39 | 37.5 | .359211 | .397947 |
+| Null, en | 32 / 32 | 0 | 7 | 7 | 18 | 40.5 | .369396 | .406107 |
+| Null, fi | 32 / 32 | 0 | 7 | 4 | 21 | 32 | .349242 | .388444 |
+
+For each language in each arm, zero of 32 gives an inverted one-sided Clopper–Pearson upper endpoint of **0.10888116067935294** at alpha .025. Averaging the two gives the same equal-language bound, with simultaneous 95% coverage for the two language probabilities **within one specified arm**, under binomial sampling assumptions; it does not automatically cover both arms simultaneously. Separately, Bonferroni alpha .0125 gives **0.12797599984079644** for each language and each equal-language average, simultaneous 95% over all four language-by-arm probabilities. The zero-event identity `1 - alpha**(1/32)` and SciPy beta oracle agree. A finite zero is not impossibility.
+
+Using 2,000 whole-group paired within-language bootstrap draws with seed 414200000, pooled percentile intervals were: original/null S2 median [78, 96]/[31.9875, 43], difference [41.4875, 58.5]; original/null E8 median [.390805, .470149]/[.297297, .444444], difference [.003200, .123685]. Original and null joint-rate intervals and their difference were each [0, 0]; these are conditional descriptive bootstrap intervals, **not upper confidence certificates**. The complete draws, independently replayed indices, and intervals are in ignored generated receipts; the seed differs from the producer's and byte matching is not expected. No new population or family test is claimed.
+
+The sealed original pilot was eight records, all 512 producer lag cells and selected values matching. The conservative doubled forecast after supplementary rehearsal was 2,447.32 seconds including delivery, against 10,597.57 seconds remaining. Subsequent controls exercised serialized nine-body fixtures, both reducers, group tables, bounds, bootstrap, producer comparison, scientific prose and empty-directory rebuild, and caught rehashed score and report corruption, missing/duplicate projections and altered counts. Artificial 64-group count instruments with zero and positive events produced different reports, demonstrating instrument sensitivity, not natural-tail power. As the preserved earlier checkpoint explains, these supplemental controls were late.
+
+After sealing all 128 measurements, an empty owned directory reauthenticated and re-exported the saved packet file and rebuilt both lag tables, summaries, bounds, all 2,000 draws, producer comparisons and generated scientific prose byte-for-byte. A separate tally confirms 32 records in each of the four language/arm strata. The original protected-block law, null packet provenance and null mixing remain shared and unvalidated; no physical factory or recovery claim is made. The Eye was not accessed. The historical headline was already known. See `results/k0_joint_corner_independent_recount_20261030/` for the frozen code, supplementary validation, checks, SHA-256/size manifests and receipts.
+
+---
+
 # Independent K0 joint-corner recount — step 414
 
 **INCOMPLETE. No readable unknown text appeared or was sought.** The intended full 64-group independent recount was not run. The pre-pilot development rehearsal failed to exercise the complete producer-comparison route and did not establish that a rehashed semantic or report corruption is rejected by the end-to-end report check. This gap was noticed after the eight-record pilot had been sealed and compared. The frozen protocol prohibits a scientific patch or regrade after pilot starts and requires all development disk/report controls to pass before enlargement; therefore the remaining 120 measurements, full comparison, bootstrap and empty-directory historical reconstruction were stopped. The control receipt's `corruption: PASS` describes only a weaker byte/semantic inequality assertion and must not be interpreted as the required end-to-end corruption test. Likewise its serialized rebuild did not rehearse the producer comparison. No independent 64-group conclusion is claimed.
