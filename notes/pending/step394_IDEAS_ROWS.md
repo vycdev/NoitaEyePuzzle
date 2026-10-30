@@ -1,0 +1,3 @@
+| 394 | K0 feature-block attribution | Tier 1 descriptive / exposed | The saved step 346 mixture's K0 probability changes from 0.99516 to 0.39728 out-of-card and from 0.97939 to 0.35758 all-feature when T is dropped; K0 typicalities become 0.08462 and 0.02308, respectively. All ten sealed rows rebuild exactly; no new classifier verdict or cipher evidence. | notes/K0_CLASSIFICATION_FEATURE_BLOCK_ATTRIBUTION_20261030.md |
+
+Removing T greatly reduced the saved vector's K0 probability in both fitted feature sets, while dropping the other blocks had smaller effects. These are descriptions of the already exposed synthetic mixture, and the unsaved leave-one-message-out vectors remain unavailable.
