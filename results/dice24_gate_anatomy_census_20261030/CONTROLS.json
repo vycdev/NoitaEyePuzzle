@@ -1,0 +1,52 @@
+{
+  "budget_and_control_gate": "PASS",
+  "corners": [
+    {
+      "null_C5": false,
+      "original": {
+        "C5": true,
+        "S2": 45,
+        "early_hits": 0,
+        "late_hits": 11
+      },
+      "trial": 616100015
+    },
+    {
+      "null_C5": false,
+      "original": {
+        "C5": true,
+        "S2": 45,
+        "early_hits": 0,
+        "late_hits": 9
+      },
+      "trial": 616100009
+    }
+  ],
+  "empty_and_failure": "PASS",
+  "endpoints": {
+    "contradictory_arrow_rejected": true,
+    "touching_endpoints_do_not_overlap": true
+  },
+  "fault_injections": [
+    "sequential_attribution",
+    "fixed_denominator",
+    "swapped_roles",
+    "ignored_conflicts",
+    "ignored_unknown",
+    "offset_in_joint",
+    "off_by_one_lag"
+  ],
+  "graph_fixture": {
+    "closure_status": "EXACT",
+    "closures": 1,
+    "extras": 3,
+    "max_offsets": 1,
+    "noncommuting": 0,
+    "passages": 3,
+    "triangle_agreements": 2,
+    "triangle_failures": 0
+  },
+  "role_reversal": "PASS",
+  "status": "PASS",
+  "two_populations": "PASS"
+}
