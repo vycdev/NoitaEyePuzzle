@@ -1,0 +1,211 @@
+{
+  "detector_harness": {
+    "alignment_range_censor": true,
+    "physical_characters": 1027,
+    "timing_mutation_caught": true,
+    "unmasked_redetection_equal": true,
+    "zero_data": 0
+  },
+  "empty_failure": {
+    "empty": {
+      "rows": 0,
+      "status": "EMPTY_DATA"
+    },
+    "failure": {
+      "reason": "fixture failure",
+      "rows": 0,
+      "status": "FAILED_CONTROL"
+    },
+    "mismatch": {
+      "rows": 1,
+      "status": "COUNTER_DISCREPANCY"
+    },
+    "success": {
+      "rows": 1,
+      "status": "PENDING_ATTRIBUTION"
+    }
+  },
+  "empty_rebuild": {
+    "disk_roundtrip": true,
+    "empty_rows": 0,
+    "summary": [],
+    "verdict": "EMPTY_DATA"
+  },
+  "physical": {
+    "ciphertext_hash": "f9ca10dd5d0fd8c06f0430e6d6995c68a7a64bd8586659617cfb6d1f5f49584a",
+    "detected_passages": 7,
+    "full_packet_characters": 1027,
+    "input_hash": "c10bb7572ad250a218d404b83a6be227c2c86515e11db4709f9674ef789b3bcb",
+    "key_hash": "c5e01418bfb88316f2e9b0b0aac8187accaf58f30240c75d33bddbb180542275",
+    "physical_triangle": {
+      "F": {
+        "conflicts": 0,
+        "segments": 3,
+        "support": 44
+      },
+      "G": {
+        "conflicts": 0,
+        "segments": 3,
+        "support": 42
+      },
+      "baseline": {
+        "conflicts": 0,
+        "segments": 3,
+        "support": 45
+      },
+      "union": {
+        "conflicts": 0,
+        "segments": 3,
+        "support": 42
+      }
+    },
+    "selected_G": 2,
+    "timing_boundary_asserted": true,
+    "triangle_ids": [
+      0,
+      2,
+      5
+    ]
+  },
+  "physical_pair": {
+    "cases": [
+      {
+        "F_censored": 44,
+        "G_censored": 42,
+        "baseline": 45,
+        "characters": 1027,
+        "ciphertext_hash": "f9ca10dd5d0fd8c06f0430e6d6995c68a7a64bd8586659617cfb6d1f5f49584a",
+        "coordinate": 16,
+        "packet": "physical_plant",
+        "signature": "F_only"
+      },
+      {
+        "F_censored": 44,
+        "G_censored": 42,
+        "baseline": 45,
+        "characters": 1027,
+        "ciphertext_hash": "516de35d830285984ac96033f92e27930e09a76846d98e9039bd2d33f88e62c6",
+        "coordinate": 17,
+        "packet": "physical_plant_second",
+        "signature": "G_only"
+      }
+    ],
+    "relationship": "second packet is a label conjugate; sensitivity, not independence"
+  },
+  "qualification": "The two 1,027-character packets are label conjugates, with F-only position 16 and G-only position 17 in a chosen triangle; these are sensitivity checks, not independent population power.",
+  "repair": {
+    "empty_reducer": true,
+    "guard_free_G": 0,
+    "mutation_detected": true,
+    "repair_example": {
+      "F": [
+        0,
+        2,
+        3
+      ],
+      "bank_G": [
+        4,
+        5
+      ],
+      "left": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "restored_at": 6,
+      "right": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "selected_G": [
+        4
+      ]
+    },
+    "serialization_roundtrip": true
+  },
+  "segments": {
+    "arithmetic_full_length_fixture": {
+      "F_only": {
+        "lengths": [
+          30,
+          32,
+          32
+        ],
+        "support": 26
+      },
+      "G_only": {
+        "lengths": [
+          31,
+          32,
+          32
+        ],
+        "support": 26
+      },
+      "baseline": {
+        "lengths": [
+          32,
+          32,
+          32
+        ],
+        "support": 26
+      },
+      "both": {
+        "lengths": [
+          29,
+          32,
+          32
+        ],
+        "support": 26
+      }
+    },
+    "gap_not_joined": true,
+    "qualification": "injected masks, not a physical F-only/G-only plant"
+  },
+  "toy": {
+    "applicable_ticks": 6561,
+    "bank_breaks": 2388,
+    "early_queue_agreements": 26244,
+    "overlap_union_count": 3,
+    "physical_pairs": 59049,
+    "selected_breaks": 1276,
+    "split_lengths": [
+      2,
+      2
+    ],
+    "tests": {
+      "0": {
+        "conflicts": 0,
+        "opportunity": 0,
+        "support": 0
+      },
+      "24": {
+        "conflicts": 0,
+        "opportunity": 24,
+        "support": 24
+      },
+      "25": {
+        "conflicts": 0,
+        "opportunity": 25,
+        "support": 25
+      },
+      "26": {
+        "conflicts": 0,
+        "opportunity": 26,
+        "support": 26
+      },
+      "global_conflict": {
+        "conflicts": 12,
+        "support": 0
+      }
+    }
+  }
+}
