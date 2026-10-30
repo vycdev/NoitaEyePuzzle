@@ -1,0 +1,10 @@
+{
+  "span": {"input": "two length-24 alternating bodies 0,1 and 2,3, aligned offset 0", "expected": {"passages": 1, "offset_cardinality": 1, "extras": 1, "closure": 0, "closure_status": "EXACT", "noncommutation": 0, "triangle_support": 0, "triangle_conflicts": 0}},
+  "lag": {"input": [[0,1,2,3],[0,4,5,3]], "expected_S2": 1, "expected_E8": 1},
+  "offset_only": {"passages": 18, "extras": 13, "closure": 69, "closure_status": "EXACT", "noncommutation": 119, "triangle_support": 25, "triangle_conflicts": 0, "max_offsets": 3, "S2": 45, "occupancy": [0.041666666666666664,0.05555555555555555], "expected": {"J5": true, "J6": false, "C5": true, "C6": false, "gain": true}},
+  "pairs": {"inputs": [[0,0],[0,1],[1,0],[1,1]], "plus": 1, "minus": 1},
+  "zero_events": {"plus": 0, "minus": 0, "p": 1},
+  "failure": {"null_FAIL_attempts": [100000], "expected_retained": true},
+  "identity": {"duplicate": "reject", "missing": "reject", "reordered": "same tables"},
+  "timing": "Additional complete serialized arithmetic and all archived floor/corner comparisons were checked after pilot; see POSTCHECK.json."
+}

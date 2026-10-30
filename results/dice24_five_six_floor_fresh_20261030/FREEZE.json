@@ -1,0 +1,17 @@
+{
+  "start_utc": "2026-10-30T09:03:24Z",
+  "hard_limit_seconds": 10800,
+  "source": "step 586 pinned TB3/A+BE3, nine books, prototypes and K0 laws; EDIT_NAMESPACE=523000000",
+  "trials": {"pilot": "first 8 per language at 616000000+", "main": "first 64 per language at 616100000+", "language_rule": "trial modulo 9 below 3 is English; otherwise Finnish", "pilot_excluded": true},
+  "arms": ["DICE24", "K0", "DICE24_NULL", "K0_NULL"],
+  "null": "2048 feasibility-conditioned proposals; residual cap 100000 per body; retain FAIL, no redraw",
+  "J5": "passages >=18, extras >=13, closures >=69, noncommutation >=119, triangle support >=25 with zero conflicts; UNKNOWN fails",
+  "J6": "J5 and maximum distinct signed offsets per body pair >=4",
+  "C5": "J5 and S2 in [45,95] and actual occupancy rates 1-4 <=6/144 and 5-8 >=8/144",
+  "C6": "C5 and offset floor",
+  "primary": ["one-sided exact paired McNemar DICE24 J5&&!J6 versus K0 gain", "one-sided exact paired McNemar DICE24 C5 versus its own protected null"],
+  "multiplicity": "Holm over two primary tests, alpha .05; pilot exact power uses .025",
+  "power_plants": [[0.30,0.02],[0.20,0.03]],
+  "runtime": "twice projected main including independent discovery, replay and rebuild, plus 1200s reserve <=5400s and remaining hard limit",
+  "constraints": "one worker/numerical thread; synthetic only; no favorable conditioning; no model fitting"
+}

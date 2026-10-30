@@ -1,0 +1,39 @@
+# Fresh DICE24 and K0 five- and six-floor rankings — step 616
+
+No readable text appeared or was sought. In 128 fresh paired synthetic blocks, DICE24 ranked above K0 under both joint cards: J5 was 97 versus 57, and J6 was 70 versus 57. Thus the previously exposed ranking reversal did not replicate, even though the offset-only gain was significantly larger for DICE24. Its own protected null also had many joint passes. Under the separate common C5 corner, DICE24 had 23 passes versus 4 for its null. These results describe the frozen synthetic source and sampler, not a cipher signal or a family-weight rule.
+
+**Qualification:** the first pilot began before all requested fixture branches were rehearsed. It was stopped after 24 unscored carriers, and the missing negative and failure branches were added before a restart of the same pilot; the 24 packets matched the restarted prefix exactly. A pre-pilot fixture also incorrectly assumed the K0 key had an `A` field; it was fixed to use the read-bank length and rerun. The four paired arithmetic outcomes were initially checked in the primary test function, but their full serialized table-writer route and the archived corner comparisons were checked only after the pilot. Consequently the strict requirement that *all* specified fixtures pass before the first pilot was not met; the later checks do not repair that chronology. The sample was not replaced, conditioned, pooled with history, or retuned, and the main results should be read with this qualification.
+
+## Frozen design and main results
+
+[Freeze](../results/dice24_five_six_floor_fresh_20261030/FREEZE.json) declares the six floors, the common 582/603 corner, trial selection, two one-sided primary tests, Holm correction and runtime/power rule. The source, action prototypes, K0, nine public books, null law and edit namespace were pinned to step 586. First 64 IDs of each language at 616100000+ form 128 blocks, each with DICE24, K0 and each one's protected null. The 16 blocks at 616000000+ were an excluded pilot. Language follows the inherited trial modulo 9 rule; each original pair shares its source and base-key draw. No Eye input or fitting was used.
+
+J5 requires passages ≥18, extras ≥13, closures ≥69, noncommutation ≥119, triangle support ≥25 and zero conflicts; UNKNOWN fails. J6 also requires at least four distinct signed offsets within one body pair. C5 and C6 add S2 in [45,95], occupancy 1–4 ≤6/144 and occupancy 5–8 ≥8/144, using actual opportunities. E8 is descriptive only.
+
+| Arm | J5 | J6 | C5 | C6 | J5 but not J6 |
+|---|---:|---:|---:|---:|---:|
+| DICE24 | 97/128 | 70/128 | 23/128 | 17/128 | 27 |
+| K0 | 57/128 | 57/128 | 5/128 | 5/128 | 0 |
+| DICE24 null | 103/128 | 76/128 | 4/128 | 4/128 | 27 |
+| K0 null | 79/128 | 77/128 | 3/128 | 2/128 | 2 |
+
+DICE24 minus K0 was +0.3125 for J5 (95% paired interval [0.2109, 0.4063]) and +0.1016 for J6 ([-0.0078, 0.2109]); the change in that difference was +0.2109 ([0.1406, 0.2813]). Both raw counts rank DICE24 above K0, so this is a change in margin, not reversal. DICE24's null also ranked above K0's null under J5, 103 versus 79, which prevents treating that joint-floor advantage as cipher evidence. Intervals are descriptive; a significance test is not required to agree with an interval.
+
+| Frozen primary comparison | + only | − only | One-sided exact p | Holm-adjusted p |
+|---|---:|---:|---:|---:|
+| DICE24 gain versus K0 gain | 27 | 0 | 0.00000000745 | 0.0000000149 |
+| DICE24 C5 versus own null C5 | 22 | 3 | 0.00007826 | 0.00007826 |
+
+DICE24 C5 minus its own null is +0.1484, paired interval [0.0781, 0.2188]. All 128 pairs are complete; completion bounds therefore collapse to the observed values. Both adjusted p-values are below .05, conditional on the frozen comparison and qualified validation chronology; neither establishes superiority on real ciphertext or a family weight. Main null FAIL, closure UNKNOWN, undefined E8 and undefined early/late occupancy counts are all zero. [Tables](../results/dice24_five_six_floor_fresh_20261030/TABLES.json) retain each language and pooled floor count, support and offset histograms, marginal exact binomial intervals, S2, E8, occupancy and actual opportunities. [Rows](../results/dice24_five_six_floor_fresh_20261030/ROWS.json) and [audit](../results/dice24_five_six_floor_fresh_20261030/AUDIT.json) retain every gain ID. Additional paired C6, original/null and null-family contrasts are in [descriptive intervals](../results/dice24_five_six_floor_fresh_20261030/DESCRIPTIVE.json).
+
+The 95% percentile intervals resample complete four-arm blocks within language, 10,000 times with fixed seeds; marginal intervals are exact binomial intervals. They describe sampling variation under the fixed books, source law, key prior and feasibility-conditioned sampler. Repeated books and shared language-specific alphabet/prototype actions limit independence and prevent separating those causes. Historical 586 and 603 results were exposed when designing this fresh study, but are not pooled.
+
+## Controls, feasibility and replay
+
+All named public/synthetic dependencies and the archived input closure authenticated. A separately written equality-pattern enumerator matched complete canonical span sets for 4,096 exhaustively enumerated small-word pairs and all 16 original/null carriers in four balanced archived blocks. Independent graph, signed-offset and lag reductions validated every main span; archived graph and all six floor and corner decisions matched the prior independent recount. Physical forward/inverse checks replayed all 256 originals, 262,912 characters; the 256 nulls independently satisfied protected prefixes/fork, per-body histograms, no doubles and every protected block under the recorded common relabeling. No main null failed; maximum residual attempts was 62 per body. The unchanged null uses 2,048 feasibility-conditioned proposals and a 100,000-attempt residual cap per body. It is a finite sampler, with neither uniformity nor mixing proved.
+
+At n=128 and one-sided .025, exact paired-test powers under the declared (+only, −only) alternatives (.30,.02) and (.20,.03) were 0.999998 and 0.987851. Ten thousand serialized cohorts with independent endpoint and block outcomes gave marginal powers 1.0000 and 0.9873 and simultaneous rejection 0.9873; symmetric-discordance null rejection rates were 0.0164 and 0.0165. These are strong instrument plants, not forecasts of actual rare-corner power. The complete 16-block pilot had zero null failures, took 64.23 seconds, and its twice-main forecast plus 20-minute reserve was 2,227.65 seconds, below 90 minutes and the remaining hard cap. See [power](../results/dice24_five_six_floor_fresh_20261030/POWER.json), [pilot gate](../results/dice24_five_six_floor_fresh_20261030/PILOT_GATE.json), [fixtures](../results/dice24_five_six_floor_fresh_20261030/FIXTURES.json), [controls](../results/dice24_five_six_floor_fresh_20261030/CONTROLS.json), and [postcheck](../results/dice24_five_six_floor_fresh_20261030/POSTCHECK.json).
+
+Eight balanced main blocks were regenerated into empty owned storage with the same proposal paths: 32 packets, independent passages and rows matched canonically; tables and Markdown rebuilt from the committed rows. [Replay](../results/dice24_five_six_floor_fresh_20261030/REPLAY.json), [bulk manifest](../results/dice24_five_six_floor_fresh_20261030/GENERATED_MANIFEST.json), and [reproduction instructions](../results/dice24_five_six_floor_fresh_20261030/REPRODUCE.md) record scope and commands. Start 2026-10-30 09:03:24 UTC; on the owner-described never-sleeping host UTC elapsed is charged as awake. One worker and numerical thread were used. No solver, recovery-gate, key-bit, family-weight or new signal credit follows.
+
+NEXT: Independently repeat the frozen DICE24-versus-own-null C5 contrast with all reporting and physical fixtures sealed before any pilot, and with fresh source/book allocations.
