@@ -1,0 +1,121 @@
+{
+  "arms": {
+    "SHUFFLE_LEAK_020": {
+      "hold_exact_independent": 0.9999999999999992,
+      "hold_exact_nested": 1.0,
+      "rates": {
+        "K0": 0.015625,
+        "arm": 0.1015625,
+        "null": 0.0625
+      },
+      "vsK0": {
+        "arm_events": 104,
+        "baseline_events": 16,
+        "independent_plugin": {
+          "both": 2,
+          "losses": 14,
+          "p": 5.628535767511063e-18,
+          "reachable_at_fixed_margins": true,
+          "wins": 102
+        },
+        "maximally_nested": {
+          "both": 16,
+          "losses": 0,
+          "p": 3.2311742677852644e-27,
+          "reachable_at_fixed_margins": true,
+          "wins": 88
+        },
+        "minimum_favorable_discordances": 7,
+        "minimum_unconstrained_p_exact": "2^(-1024)",
+        "n": 1024,
+        "scope": "Fixed rounded planning margins only, not an event-count gate; independent and nested are scenarios, not asserted true arm coupling",
+        "unconstrained_minimum_p": 5.562684646268003e-309,
+        "underflow_if_zero": false
+      },
+      "vsNull": {
+        "arm_events": 52,
+        "baseline_events": 32,
+        "independent_plugin": {
+          "both": 3,
+          "losses": 29,
+          "p": 0.015393247910699969,
+          "reachable_at_fixed_margins": false,
+          "wins": 49
+        },
+        "maximally_nested": {
+          "both": 32,
+          "losses": 0,
+          "p": 9.5367431640625e-07,
+          "reachable_at_fixed_margins": true,
+          "wins": 20
+        },
+        "minimum_favorable_discordances": 7,
+        "minimum_unconstrained_p_exact": "2^(-512)",
+        "n": 512,
+        "scope": "Fixed rounded planning margins only, not an event-count gate; independent and nested are scenarios, not asserted true arm coupling",
+        "unconstrained_minimum_p": 7.458340731200207e-155,
+        "underflow_if_zero": false
+      }
+    },
+    "SWAP_CROSS_025": {
+      "hold_exact_independent": 1.0000000000000009,
+      "hold_exact_nested": 0.9999999999999993,
+      "rates": {
+        "K0": 0.015625,
+        "arm": 0.09375,
+        "null": 0.0
+      },
+      "vsK0": {
+        "arm_events": 96,
+        "baseline_events": 16,
+        "independent_plugin": {
+          "both": 2,
+          "losses": 14,
+          "p": 5.038464346211046e-16,
+          "reachable_at_fixed_margins": true,
+          "wins": 94
+        },
+        "maximally_nested": {
+          "both": 16,
+          "losses": 0,
+          "p": 8.271806125530277e-25,
+          "reachable_at_fixed_margins": true,
+          "wins": 80
+        },
+        "minimum_favorable_discordances": 7,
+        "minimum_unconstrained_p_exact": "2^(-1024)",
+        "n": 1024,
+        "scope": "Fixed rounded planning margins only, not an event-count gate; independent and nested are scenarios, not asserted true arm coupling",
+        "unconstrained_minimum_p": 5.562684646268003e-309,
+        "underflow_if_zero": false
+      },
+      "vsNull": {
+        "arm_events": 48,
+        "baseline_events": 0,
+        "independent_plugin": {
+          "both": 0,
+          "losses": 0,
+          "p": 3.552713678800501e-15,
+          "reachable_at_fixed_margins": true,
+          "wins": 48
+        },
+        "maximally_nested": {
+          "both": 0,
+          "losses": 0,
+          "p": 3.552713678800501e-15,
+          "reachable_at_fixed_margins": true,
+          "wins": 48
+        },
+        "minimum_favorable_discordances": 7,
+        "minimum_unconstrained_p_exact": "2^(-512)",
+        "n": 512,
+        "scope": "Fixed rounded planning margins only, not an event-count gate; independent and nested are scenarios, not asserted true arm coupling",
+        "unconstrained_minimum_p": 7.458340731200207e-155,
+        "underflow_if_zero": false
+      }
+    }
+  },
+  "binding": "Only allocation itself binds necessary reachability: exact one-sided p<.01 needs7 favorable discordances. Pilot rare counts never gate. Shared-source coupling is empirical; both independent and nested scenarios reported before the whole-rule simulation.",
+  "main_n": 1024,
+  "null_n": 512
+}

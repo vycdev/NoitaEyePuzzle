@@ -1,0 +1,49 @@
+{
+  "arms": {
+    "SWAP_CROSS_010": {
+      "pair_entropy_bits": 11.187477210997912,
+      "pre_rejection_tape_entropy_change_bits": {
+        "27": 76.79498349924202,
+        "30": 85.32775944360225
+      },
+      "sigma": 0.1
+    },
+    "SWAP_CROSS_025": {
+      "pair_entropy_bits": 11.534991043532466,
+      "pre_rejection_tape_entropy_change_bits": {
+        "27": 151.85797132670575,
+        "30": 168.7310792518953
+      },
+      "sigma": 0.25
+    },
+    "SWAP_CROSS_050": {
+      "pair_entropy_bits": 11.732431755181171,
+      "pre_rejection_tape_entropy_change_bits": {
+        "27": 194.50516504282598,
+        "30": 216.11685004758442
+      },
+      "sigma": 0.5
+    },
+    "SWAP_CROSS_075": {
+      "pair_entropy_bits": 11.55242871574814,
+      "pre_rejection_tape_entropy_change_bits": {
+        "27": 155.62450852529145,
+        "30": 172.91612058365715
+      },
+      "sigma": 0.75
+    },
+    "SWAP_CROSS_100": {
+      "pair_entropy_bits": 10.749869427396844,
+      "pre_rejection_tape_entropy_change_bits": {
+        "27": -17.728297758588738,
+        "30": -19.698108620654153
+      },
+      "sigma": 1.0
+    }
+  },
+  "baseline_pair_entropy_bits": 10.831944879982903,
+  "conditioning": "-log2 acceptance mass is a normalization surprise, not by itself an exact Shannon entropy loss.",
+  "idealization": "Uniform independent proposals at nominal sigma; finite PRNG discretization and seed correlations are not represented.",
+  "meaning": "Exact independent unordered-swap proposal entropy before legality rejection; repeated tape descriptions can represent the same action. Not accepted-key entropy or Eye key bits.",
+  "status": "LATE_DESCRIPTIVE"
+}
