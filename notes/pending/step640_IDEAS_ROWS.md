@@ -1,0 +1,3 @@
+Tier 1 | Saved synthetic corner return-cutoff sensitivity (step 640) | 27 cells, 256 paired K0/LF4-TC6 blocks | Exploratory; no Eye fit or recovery credit | notes/CORNER_RETURN_CUTOFF_SENSITIVITY_20261030.md
+
+Across the grid, K0 corners ranged from 4 to 29 and LF4 corners from 15 to 33, with paired differences from −1.56 to +8.98 percentage points; the frozen reference remained 14 versus 20 corners and 128 versus 59 joints. All 512 arrays and graphs and 16 regenerated packets validated, but the cohort was already exposed, the step 598 chronology faults remain, and the first failed fixture's temporary output was overwritten before preservation.
