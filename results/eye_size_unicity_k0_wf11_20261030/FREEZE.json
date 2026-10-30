@@ -1,0 +1,467 @@
+{
+  "start": "2026-10-30T04:16:31+00:00",
+  "cap_seconds": 14400,
+  "seed_floor": 482000000,
+  "one_worker": true,
+  "sources": {
+    "HR": {
+      "P": [
+        [
+          0.94,
+          0.05,
+          0.01
+        ],
+        [
+          0.02,
+          0.9,
+          0.08
+        ],
+        [
+          0.07,
+          0.03,
+          0.9
+        ]
+      ],
+      "pi": [
+        0.4245810055865922,
+        0.29608938547486036,
+        0.27932960893854747
+      ],
+      "pi_exact": [
+        "76/179",
+        "53/179",
+        "50/179"
+      ],
+      "h": 0.4714476851240734,
+      "D_A": 1.1135148155970827,
+      "H_initial": 1.5585918409385675
+    },
+    "NR": {
+      "P": [
+        [
+          0,
+          0.5,
+          0.5
+        ],
+        [
+          0.5,
+          0,
+          0.5
+        ],
+        [
+          0.5,
+          0.5,
+          0
+        ]
+      ],
+      "pi": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "pi_exact": [
+        "1/3",
+        "1/3",
+        "1/3"
+      ],
+      "h": 1.0,
+      "D_A": 0.5849625007211561,
+      "H_initial": 1.584962500721156
+    }
+  },
+  "typical_set": "P_S(text)>=2^(-H_exact(prefix)-0.15*unique_edges); exclude planted pair only if it belongs to this set",
+  "predictions_before_counts": [
+    {
+      "family": "K0",
+      "N": 4,
+      "source": "HR",
+      "precount_gauge_upper": 1296,
+      "key_bits_proxy": 10.339850002884624,
+      "L_uni_requested_D": 9.285776765655559,
+      "L_uni_support_D": 9.285776765655559
+    },
+    {
+      "family": "K0",
+      "N": 4,
+      "source": "NR",
+      "precount_gauge_upper": 1296,
+      "key_bits_proxy": 10.339850002884624,
+      "L_uni_requested_D": 17.67609033081164,
+      "L_uni_support_D": 17.67609033081164
+    },
+    {
+      "family": "WF11",
+      "N": 4,
+      "source": "HR",
+      "L_uni_requested_D": null,
+      "reason": "N4 out-of-range reader; N5 no-double violation; legal N6 has one map; full positive comparison is undefined"
+    },
+    {
+      "family": "WF11",
+      "N": 4,
+      "source": "NR",
+      "L_uni_requested_D": null,
+      "reason": "N4 out-of-range reader; N5 no-double violation; legal N6 has one map; full positive comparison is undefined"
+    },
+    {
+      "family": "K0",
+      "N": 5,
+      "source": "HR",
+      "precount_gauge_upper": 1658880,
+      "key_bits_proxy": 20.661778097771986,
+      "L_uni_requested_D": 18.555458632755457,
+      "L_uni_support_D": 13.517220115197112
+    },
+    {
+      "family": "K0",
+      "N": 5,
+      "source": "NR",
+      "precount_gauge_upper": 1658880,
+      "key_bits_proxy": 20.661778097771986,
+      "L_uni_requested_D": 35.3215429575394,
+      "L_uni_support_D": 20.661778097771986
+    },
+    {
+      "family": "WF11",
+      "N": 5,
+      "source": "HR",
+      "L_uni_requested_D": null,
+      "reason": "N4 out-of-range reader; N5 no-double violation; legal N6 has one map; full positive comparison is undefined"
+    },
+    {
+      "family": "WF11",
+      "N": 5,
+      "source": "NR",
+      "L_uni_requested_D": null,
+      "reason": "N4 out-of-range reader; N5 no-double violation; legal N6 has one map; full positive comparison is undefined"
+    },
+    {
+      "family": "K0",
+      "N": 6,
+      "source": "HR",
+      "precount_gauge_upper": 1399680000,
+      "key_bits_proxy": 30.38244988459754,
+      "L_uni_requested_D": 27.285177941980084,
+      "L_uni_support_D": 16.418682264506668
+    },
+    {
+      "family": "K0",
+      "N": 6,
+      "source": "NR",
+      "precount_gauge_upper": 1399680000,
+      "key_bits_proxy": 30.38244988459754,
+      "L_uni_requested_D": 51.93914113663921,
+      "L_uni_support_D": 22.98343609013495
+    },
+    {
+      "family": "WF11",
+      "N": 6,
+      "source": "HR",
+      "L_uni_requested_D": 0,
+      "reason": "N4 out-of-range reader; N5 no-double violation; legal N6 has one map; full positive comparison is undefined"
+    },
+    {
+      "family": "WF11",
+      "N": 6,
+      "source": "NR",
+      "L_uni_requested_D": 0,
+      "reason": "N4 out-of-range reader; N5 no-double violation; legal N6 has one map; full positive comparison is undefined"
+    }
+  ],
+  "framing": {
+    "published_lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "scaled_lengths": [
+      25,
+      26,
+      30,
+      26,
+      34,
+      31,
+      30,
+      30,
+      29
+    ],
+    "scaled_lcp_upper_triangle": [
+      6,
+      6,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      6,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      2,
+      2,
+      2,
+      5,
+      5,
+      5
+    ],
+    "scaled_unique_trie_edges": 231,
+    "forks": [
+      {
+        "depth": 1,
+        "published_depth": 2,
+        "groups": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        ]
+      },
+      {
+        "depth": 2,
+        "published_depth": 5,
+        "groups": [
+          [
+            3
+          ],
+          [
+            4,
+            6,
+            7,
+            8
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "depth": 3,
+        "published_depth": 9,
+        "groups": [
+          [
+            4
+          ],
+          [
+            6,
+            7,
+            8
+          ]
+        ]
+      },
+      {
+        "depth": 5,
+        "published_depth": 20,
+        "groups": [
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ]
+        ]
+      },
+      {
+        "depth": 6,
+        "published_depth": 24,
+        "groups": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  "key_definition": "388 distinct named finite-word encryption maps after physical coordinate gauge; factorization is not a key class; initial deck D=id and all ordered readers; same-parity complete actions",
+  "design_limits_before_draw": [
+    "WF11 fixed readers [0,2,4] require N>=5 and small odd-N closure may violate no-double; no replacement geometry or shuffled deck will be imported. Empty legal domains are negative-only and cannot supply pilot plants.",
+    "Pure NR A3 has zero probability on the ternary framed forks. Retain this as a negative control. A separately labelled fork-exception diagnostic draws uniform distinct child labels at all forks; its finite entropy is computed exactly. It cannot validate the unmodified NR source on the framed tree.",
+    "NR source is invariant under all six input renamings. Named key/plaintext pairs therefore have at least five alternatives for every NR-typical planted plaintext. The requested zero-spur threshold may be infinite despite finite random-cipher prediction."
+  ],
+  "stage1_cells": [
+    [
+      3,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      3
+    ]
+  ],
+  "N6_K0_forecast": "enumerate only if measured N5 seconds times exact coordinate-count ratio times 2 fits remaining minus 3600s and 2GB at observed bytes/state; otherwise skip optional N6",
+  "growth_forms": [
+    "b0+b1*N+b2*A",
+    "b0+b1*log2(N!)+b2*A*log2(N!)"
+  ],
+  "growth_train": [
+    [
+      3,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      3
+    ]
+  ],
+  "growth_holdout": [
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      3
+    ]
+  ],
+  "growth_uncertainty": "maximum absolute held-out log2 error; diagnostic fits only unless both pilot gates pass",
+  "pilot": "8 fresh plants per feasible K0 x source x N4/N5 x single-stream length60/framed depth34; NR framed fork-exception diagnostics separately marked; lengths10..60 evaluated on streams and every available framed prefix. WF11 N4/N5 negative-only because required unchanged law has empty legal support. Additional 8 high-redundancy one-bit key-subset plants per N compare uniform first-half classes against full class support.",
+  "power": "K0 and WF11 first-zero median L* differ by >=2 with nonoverlapping percentile bootstrap CIs, OR exactly one-bit support reduction gives >=1-character median L* shift with nonoverlapping CIs; any L* not observed by60 is right-censored, never assigned61 as a measured length.",
+  "validation": "every finite positive median Spur at heldout N5 lengths10..60 must have abs(log2 median - (log2 K_eff - L D_A))<=2; zero medians use prediction<=2 as an upper-bound diagnostic. Near-zero right side does not imply a finite observed L*. Tree uses exact source entropy and unique-edge count. Both sources and unmodified framed laws required for full validation.",
+  "verdict_order": [
+    "FAILED_CONTROL",
+    "PILOT_STOP",
+    "MODEL_INVALID",
+    "EXTRAPOLATION_UNSTABLE",
+    "BOTH_ABOVE",
+    "K0_ABOVE_WF_BELOW",
+    "WF_ABOVE_K0_BELOW",
+    "BOTH_BELOW"
+  ],
+  "stage3": "32 fresh plants per cell and N83 unicity extrapolation ONLY if full required domain, power and validation gates all pass. No N83 extrapolation from an invalid/missing model.",
+  "capacity": "conditional Shannon budget B<=E*(log2 A-h); per-letter update budget (B-log2(83!))/A, clipping negative as impossible under the proxy; also report no fixed labelling overhead and ciphertext-aware log2(82)-h. This is capacity arithmetic, not proof of determinability.",
+  "source_pins": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/k0_unicity_distance_20261030/support.cpp",
+      "sha256": "504290f34608c5875ca65fe360e0d30ebb1d8812cfa7a402172501d937eddf22",
+      "bytes": 7482
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/k0_unicity_distance_20261030/THEORY.md",
+      "sha256": "f695f77cb7188e7c06503d33d6003047f5ab39233f641e73b4ddfe383984dd22",
+      "bytes": 7344
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/k0_unicity_v2_a3_20261030/FRAMING_CONTROL.json",
+      "sha256": "2e7d3ad44839ffd4aaadf90ba91c782ebe6b5cff4af8a8a86224a06227dd3c05",
+      "bytes": 6326
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/wf_corner_confirmation_v3_20261030/keys437.cjs",
+      "sha256": "aeeb959b8e2cafe5abe32930e65ac7d8bb4f7f50044d6da79e65f985cc5b8dd4",
+      "bytes": 3745
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/wf_corner_confirmation_v3_20261030/keys426.cjs",
+      "sha256": "2bf7e61f5864e4b1be1a240a5adb2eddfa65b788056af032cb728302e519a5c1",
+      "bytes": 3635
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/wf_corner_confirmation_v3_20261030/keys419.cjs",
+      "sha256": "64b2d5ce91772bfd6b4c5a0ceb2654f6d85e22709cdd3103b415ad8854ae0812",
+      "bytes": 3159
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/wf_corner_confirmation_v3_20261030/keys406.cjs",
+      "sha256": "bc3858622e4ad2b01bfd25534ca92f67cf530f5bc832fd44a7aa3af16587fa2c",
+      "bytes": 3144
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon18_late_resync_20261029/encoders.cjs",
+      "sha256": "0dc92d14014a7af9fca18ddb41d4eef5f3030c155eea834ed1d31cc915173880",
+      "bytes": 2906
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/language_prior_rung_c_n9_20261030/LM_ENTROPY.json",
+      "sha256": "f1cabaa6c6bb6391d0b6f49dea943402f9f78d782f4c9f19eb1fe361d5199491",
+      "bytes": 3700
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/language_prior_rung_c_n9_20261030/language436.py",
+      "sha256": "8c60590735b5f7968f16621f5b3ebd818936e3da6d6586305339f393bdfdc13f",
+      "bytes": 2308
+    }
+  ],
+  "code_pins": [
+    {
+      "path": "study482.py",
+      "sha256": "25e01c379d1dcc38dea52d459127b680bee2077dc0248f581f4ea4c29ac9ad87"
+    },
+    {
+      "path": "counter482.cpp",
+      "sha256": "f7a8f329b9cb6c9df3526e251954e53b3dfcbb2fe70d71a659f112662c40ef3b"
+    },
+    {
+      "path": "pilot482.cpp",
+      "sha256": "79c0b594d03aa134359e5207577831927e103b4c86f368fba6d35e9830c7c154"
+    },
+    {
+      "path": "wf482.cjs",
+      "sha256": "8ff9832bed4dfb740b0aad12da9f755dfe1c08edfd37cae22650a32761c9e2df"
+    }
+  ],
+  "reachable_checks": {
+    "framing_A3": 7776,
+    "infeasible_A2": "negative only",
+    "positive_WF_required_grid": "UNREACHABLE under unchanged frozen engine; record FAILED_CONTROL, finish independent K0 science",
+    "pilot_bootstrap_sizes": "2-character effect and nonoverlap reachable with8; passed serialized fixture",
+    "NR_ternary_fork": "negative only; fork-exception separately reported"
+  }
+}

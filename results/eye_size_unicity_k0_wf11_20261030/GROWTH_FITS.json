@@ -1,0 +1,89 @@
+{
+  "K0": [
+    {
+      "form": "b0+b1*N+b2*A",
+      "coefficients": [
+        -16.094737505048094,
+        6.169925001442312,
+        0.5849625007211561
+      ],
+      "training_cells": [
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "heldout": [
+        {
+          "N": 5,
+          "A": 2,
+          "pred_bits": 15.924812503605779,
+          "actual_bits": 15.65508344519798,
+          "error_bits": 0.26972905840779937
+        },
+        {
+          "N": 5,
+          "A": 3,
+          "pred_bits": 16.509775004326933,
+          "actual_bits": 20.661778097771986,
+          "error_bits": -4.152003093445053
+        }
+      ],
+      "uncertainty_bits": 4.152003093445053,
+      "N83_evaluated": false
+    },
+    {
+      "form": "b0+b1*log2(N!)+b2*A*log2(N!)",
+      "coefficients": [
+        -4.389549879774004,
+        2.8297968366054116,
+        0.1275828320578738
+      ],
+      "training_cells": [
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "heldout": [
+        {
+          "N": 5,
+          "A": 2,
+          "pred_bits": 16.917948604261912,
+          "actual_bits": 15.65508344519798,
+          "error_bits": 1.2628651590639333
+        },
+        {
+          "N": 5,
+          "A": 3,
+          "pred_bits": 17.799149267163543,
+          "actual_bits": 20.661778097771986,
+          "error_bits": -2.8626288306084433
+        }
+      ],
+      "uncertainty_bits": 2.8626288306084433,
+      "N83_evaluated": false
+    }
+  ],
+  "WF11": {
+    "fit": null,
+    "reason": "required N4/N5 empty; every legal A3 small-N cell has one key, while N83 introduces 6806 affine decks and new geometry"
+  },
+  "extrapolation_permitted": false
+}

@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "branches": [
+    {
+      "expected": "FAILED_CONTROL",
+      "actual": "FAILED_CONTROL",
+      "counter_aggregator_report": true
+    },
+    {
+      "expected": "PILOT_STOP",
+      "actual": "PILOT_STOP",
+      "counter_aggregator_report": true
+    },
+    {
+      "expected": "MODEL_INVALID",
+      "actual": "MODEL_INVALID",
+      "counter_aggregator_report": true
+    },
+    {
+      "expected": "EXTRAPOLATION_UNSTABLE",
+      "actual": "EXTRAPOLATION_UNSTABLE",
+      "counter_aggregator_report": true
+    },
+    {
+      "expected": "EXTRAPOLATION_UNSTABLE",
+      "actual": "EXTRAPOLATION_UNSTABLE",
+      "counter_aggregator_report": true
+    },
+    {
+      "expected": "BOTH_ABOVE",
+      "actual": "BOTH_ABOVE",
+      "counter_aggregator_report": true
+    },
+    {
+      "expected": "K0_ABOVE_WF_BELOW",
+      "actual": "K0_ABOVE_WF_BELOW",
+      "counter_aggregator_report": true
+    },
+    {
+      "expected": "WF_ABOVE_K0_BELOW",
+      "actual": "WF_ABOVE_K0_BELOW",
+      "counter_aggregator_report": true
+    },
+    {
+      "expected": "BOTH_BELOW",
+      "actual": "BOTH_BELOW",
+      "counter_aggregator_report": true
+    }
+  ],
+  "power_fixture": {
+    "n": 8,
+    "Lstars": [
+      10,
+      12
+    ],
+    "CIs": [
+      [
+        10,
+        10
+      ],
+      [
+        12,
+        12
+      ]
+    ]
+  },
+  "scope": "serialized exact-count adapter -> aggregator -> actual finalizer -> numerical report; synthetic arithmetic fixtures only"
+}

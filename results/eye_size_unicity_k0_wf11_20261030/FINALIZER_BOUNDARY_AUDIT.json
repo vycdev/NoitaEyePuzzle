@@ -1,0 +1,136 @@
+{
+  "PASS": true,
+  "post_freeze_correction": true,
+  "original_defect": "Pre-freeze finalizer used1027 for ABOVE after testing867 instability. It misclassified intervals wholly between867 and1027; the original fixtures did not cover that band. Corrected consumer uses867 as specified by the instability rule.",
+  "affected_actual_verdict": false,
+  "scientific_counts_or_thresholds_changed": false,
+  "original_freeze_and_code_preserved": true,
+  "fixtures": [
+    {
+      "expected": "FAILED_CONTROL",
+      "actual": "FAILED_CONTROL",
+      "intervals": [
+        [
+          900,
+          1000
+        ],
+        [
+          900,
+          1000
+        ]
+      ]
+    },
+    {
+      "expected": "PILOT_STOP",
+      "actual": "PILOT_STOP",
+      "intervals": [
+        [
+          900,
+          1000
+        ],
+        [
+          900,
+          1000
+        ]
+      ]
+    },
+    {
+      "expected": "MODEL_INVALID",
+      "actual": "MODEL_INVALID",
+      "intervals": [
+        [
+          900,
+          1000
+        ],
+        [
+          900,
+          1000
+        ]
+      ]
+    },
+    {
+      "expected": "EXTRAPOLATION_UNSTABLE",
+      "actual": "EXTRAPOLATION_UNSTABLE",
+      "intervals": [
+        [
+          800,
+          900
+        ],
+        [
+          300,
+          400
+        ]
+      ]
+    },
+    {
+      "expected": "EXTRAPOLATION_UNSTABLE",
+      "actual": "EXTRAPOLATION_UNSTABLE",
+      "intervals": [
+        [
+          100,
+          201
+        ],
+        [
+          300,
+          400
+        ]
+      ]
+    },
+    {
+      "expected": "BOTH_ABOVE",
+      "actual": "BOTH_ABOVE",
+      "intervals": [
+        [
+          900,
+          1000
+        ],
+        [
+          950,
+          1000
+        ]
+      ]
+    },
+    {
+      "expected": "K0_ABOVE_WF_BELOW",
+      "actual": "K0_ABOVE_WF_BELOW",
+      "intervals": [
+        [
+          900,
+          1000
+        ],
+        [
+          300,
+          400
+        ]
+      ]
+    },
+    {
+      "expected": "WF_ABOVE_K0_BELOW",
+      "actual": "WF_ABOVE_K0_BELOW",
+      "intervals": [
+        [
+          300,
+          400
+        ],
+        [
+          900,
+          1000
+        ]
+      ]
+    },
+    {
+      "expected": "BOTH_BELOW",
+      "actual": "BOTH_BELOW",
+      "intervals": [
+        [
+          300,
+          400
+        ],
+        [
+          500,
+          600
+        ]
+      ]
+    }
+  ]
+}
