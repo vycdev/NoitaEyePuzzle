@@ -9,21 +9,22 @@ def graph(H):
   i,j=h['i'],h['j'];s,t=h['start'],h['other_start'];n=h['length']
   assert 0<=i<j<9 and s>=0 and t>=0 and s+n<=L[i] and t+n<=L[j] and h['end']==s+n and h['other_end']==t+n
   edges.update((OFF[i]+s+k,OFF[j]+t+k) for k in range(n))
- parents=list(range(N));sizes=[1]*N
+ parents={};sizes={};adjacency=collections.defaultdict(list)
  def root(i):
   while parents[i]!=i:
    parents[i]=parents[parents[i]];i=parents[i]
   return i
- adjacency=[[] for _ in range(N)]
  for a,b in edges:
+  if a not in parents:parents[a]=a;sizes[a]=1
+  if b not in parents:parents[b]=b;sizes[b]=1
   adjacency[a].append(b);adjacency[b].append(a)
   x,y=root(a),root(b)
   if x!=y:
    if sizes[x]<sizes[y]:x,y=y,x
    parents[y]=x;sizes[x]+=sizes[y]
- groups=collections.Counter(root(i) for i in range(N));u=sorted(groups.values())
+ groups=collections.Counter(root(i) for i in parents);u=sorted(groups.values())
  seen=set();v=[]
- for i in range(N):
+ for i in adjacency:
   if i in seen:continue
   queue=[i];seen.add(i);n=0
   while queue:
@@ -31,8 +32,9 @@ def graph(H):
    for y in adjacency[x]:
     if y not in seen:seen.add(y);queue.append(y)
   v.append(n)
- assert u==sorted(v)
+ assert u==sorted(v) and sum(u)<=N
  z=[n for n in u if n>1];return {'R':sum(z),'J':len(z),'M':sum(n-1 for n in z)}
+
 def returns(S):
  hits=[0]*64;opp=[0]*64;opening=[];runs=[];hits2=[0]*64;opp2=[0]*64;runs2=[]
  for i,j in itertools.combinations(range(len(S)),2):
@@ -109,5 +111,5 @@ def reduce(p):
  return {'trial':p['trial'],'arm':p['id'],'language':p['language'],'book':p['book']['id'],**g,**r,**f,'C':corner,'E':corner and g['R']>=363 and g['J']>=111 and g['M']>=252}
 def compact(p):
  r=reduce(p)
- for field,n in (('passages',18),('extras',13),('closures',69),('noncommuting',119),('triangle_agreements',25)):r[field+'_margin']=r[field]-n
+ for field,n in (('passages',18),('extras',13),('closures',69),('noncommuting',119),('triangle_agreements',25)):r[('triangle_margin' if field=='triangle_agreements' else field+'_margin')]=r[field]-n
  return r

@@ -1,0 +1,7 @@
+"""Evaluate the predeclared runtime gate against the original awake-time start."""
+import json,pathlib,datetime
+D=pathlib.Path(__file__).resolve().parent;p=json.loads((D/'PILOT_CONTINUED.json').read_text());t=json.loads((D/'TIMING.json').read_text());now=datetime.datetime.now(datetime.timezone.utc);elapsed=(now-datetime.datetime.fromisoformat('2026-10-30T11:39:12+00:00')).total_seconds();left=5400-elapsed
+parts={'all_row_reducers':p['reducers_seconds']/90*45056,'authentication_loading_upper':165,'primary_consumer':p['full_size_2000_resample_consumer_seconds'],'independent_consumer':p['independent_consumer_seconds'],'rediscovery_80':t['pilot_discovery_5_seconds']/5*80,'physical_123':t['pilot_physical_5_seconds']/5*123,'regeneration':t['regeneration_seconds'],'regenerated_summary_40':p['reducers_seconds']/90*40,'additional_io':15}
+total=sum(parts.values());need=2*total+1200;ok=need<=left and need<=10800-elapsed
+v={'status':'PASS' if ok else 'STOP_TIME_GATE','utc':now.isoformat(),'elapsed_seconds':elapsed,'remaining_90min_seconds':left,'components_seconds':parts,'projected_remaining_seconds':total,'double_projection_plus_delivery_seconds':need,'policy':'Original start; 20-minute delivery reserve; capped physical estimate assumes no more than 123 unique packets; 40 regenerated summaries included.'}
+(D/'TIMING_CONTINUED.json').write_text(json.dumps(v,indent=2,sort_keys=True)+'\n');print(json.dumps(v));assert ok

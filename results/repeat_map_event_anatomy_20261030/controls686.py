@@ -49,3 +49,30 @@ with tempfile.TemporaryDirectory(dir=pathlib.Path(__file__).parent/'generated') 
   try:write(altered,d,10,expected);raise AssertionError('bad identity accepted')
   except AssertionError as e:assert 'allocation mismatch' in str(e) or 'duplicate' in str(e)
 print('PASS')
+from events686 import event_inventory,render
+sample={'trial':1,'arm':'K0','language':'en','book':1,'E':True,'R':363,'J':111,'M':252,'S2':1000,'E8_numerator':227,'E8_denominator':1000,'early_hits':1,'early_opportunities':10,'next_hits':2,'next_opportunities':20,'Lmax':0,'maximal_runs':[]}
+z=event_inventory([sample]);assert z['counts']['K0']['all']['at_or_below']==1 and '227/1000' in render(z)
+sample['E8_numerator']=228;assert event_inventory([sample])['counts']['K0']['all']['at_or_below']==0
+sample['E8_denominator']=0;assert event_inventory([sample])['counts']['K0']['all']['undefined']==1
+print('EVENT_WRITER_PASS')
+import independent686 as I
+from consumer686 import summarize,render as summary_render
+expected=summarize(rows,100);alternative=I.run(rows,100);assert expected==alternative and summary_render(expected)==I.markdown(alternative)
+assert I.events([sample])==event_inventory([sample])
+print('INDEPENDENT_CONSUMER_PASS')
+assert I.events_markdown(I.events([sample]))==render(event_inventory([sample]))
+print('INDEPENDENT_EVENT_MARKDOWN_PASS')
+
+with tempfile.TemporaryDirectory(dir=pathlib.Path(__file__).parent/'generated') as d:
+ no_events=copy.deepcopy(rows)
+ for x in no_events:
+  if x['arm']=='R_6_3' and x['language']=='fi':x['E']=False
+ z=write(no_events,d,100);assert z['tables']['R_6_3/fi']['groups']['E']['n']==0 and z['tables']['R_6_3/fi']['groups']['non_E_C']['n']==3
+ assert z['tables']['R_6_3/fi']['differences']['S2']['undefined_resamples']==100
+print('ZERO_EVENT_NONZERO_CORNER_PASS')
+import closure686
+cfixture=copy.deepcopy(rows)
+for x in cfixture:x['closure_status']='AT_LEAST'
+assert closure686.closure(cfixture)==I.closure_counts(cfixture)
+assert closure686.closure(cfixture)['K0/all/E']['AT_LEAST']==2
+print('CLOSURE_STATUS_PASS')
