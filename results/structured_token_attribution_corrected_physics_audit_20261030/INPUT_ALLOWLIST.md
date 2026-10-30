@@ -1,0 +1,3 @@
+# Step 442 input allowlist, fixed before packet payload access
+
+Only `/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon24_structured_key_late_returns_20261030/generated/pilot_packets.jsonl`, authenticated against the step 406 manifest (2,666,414 bytes; SHA-256 bb52df0d9ee882f59389e52fa8f90c04cb87e387ed64913a061bc9e0d070bf12). Export only id, trial, language, pt, key, S for K0, OR10, AP10 at 406100000, 406100001, 406100007, 406100002, 406100008, 406100003, 406100009, 406100004. Pilot is trial 406100000 and 406100001 in each arm. No other stream or factory. Producer anatomy schema-only shape inspection is allowed before freeze; outcome values only after appropriate seals. Historical reports already disclose aggregate targets.
