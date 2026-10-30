@@ -1,0 +1,79 @@
+{
+  "forecast_seconds_including_reserve": 2474.2834129900857,
+  "formula": "2*(two full measurement passes + 16-block literal discovery + 8-block seed replay + four measured report costs) + 1200 reserve",
+  "missing": "At pilot time the separate consumer rebuild was not run; its later match is recorded in PILOT_REPORT_POSTHOC.json.",
+  "original_forecast_decision": "PASS (incorrectly treated report prerequisite as satisfied)",
+  "qualifications": "Replayed 652 report consumer; separate independent report rebuild remains a validation obligation.",
+  "remaining_seconds": 10380.605406999588,
+  "report_seconds": 0.5956706670112908,
+  "seed_replay_seconds": {
+    "582": 21.03,
+    "597": 9.66,
+    "598": 8.77,
+    "632": 23.81
+  },
+  "status": "CHRONOLOGY_DEFECT",
+  "studies": {
+    "582": {
+      "carriers": 20,
+      "discovery": "PASS",
+      "discovery_seconds": 14.801889499998651,
+      "graphs_and_floors": "PASS",
+      "measure_seconds": 1.8951241659233347,
+      "nulls_checked": 0,
+      "physical_characters": 20540,
+      "trials": [
+        582200000,
+        582200001,
+        582200002,
+        582200004
+      ]
+    },
+    "597": {
+      "carriers": 20,
+      "discovery": "PASS",
+      "discovery_seconds": 13.44995816599112,
+      "graphs_and_floors": "PASS",
+      "measure_seconds": 1.8219043751014397,
+      "nulls_checked": 0,
+      "physical_characters": 20540,
+      "trials": [
+        597100000,
+        597100001,
+        597100005,
+        597100006
+      ]
+    },
+    "598": {
+      "carriers": 8,
+      "discovery": "PASS",
+      "discovery_seconds": 8.090897875023074,
+      "graphs_and_floors": "PASS",
+      "measure_seconds": 0.7100439590867609,
+      "nulls_checked": 0,
+      "physical_characters": 8216,
+      "trials": [
+        598100000,
+        598100001,
+        598100004,
+        598100005
+      ]
+    },
+    "632": {
+      "carriers": 8,
+      "discovery": "PASS",
+      "discovery_seconds": 9.63516208389774,
+      "graphs_and_floors": "PASS",
+      "measure_seconds": 0.44717520801350474,
+      "nulls_checked": 4,
+      "physical_characters": 4108,
+      "trials": [
+        632300000,
+        632300001,
+        632300004,
+        632300005
+      ]
+    }
+  },
+  "tail_gate": null
+}
