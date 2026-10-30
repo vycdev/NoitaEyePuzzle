@@ -11,6 +11,58 @@ No readable text appeared, and the next task is to make the plant sampler handle
 |2026-10-30 / Tier1 /391-count|Same-plant nested post-divergence plaintext equalities remove measurable key/plaintext classes; copied openings buy0.|331 independent physical oracle versus332 SAT blocker atN5/N6,A2,three seeds and both readers; exact named projections, absent card names only quotiented.|**UNCLEAR / FAILED_CONTROL overall:**12 fibres,132 exact set matches,0 mismatches,4,866,480 physical key visits; all true/planted/nested and false-strict-shrink checks pass. E_open0bits12/12; N5K0 true largest-level gains0/0/2bits (mean.222222bits/equality), other control cells0. Largest false sets all empty, infinite ratios. These are development controls, not main estimates.|
 |2026-10-30 / Tier1 /391-rehearsal|Full serialized counter/table/report including capped andUNSAT routes must pass before power/main.|Production rehearsal391999000 after12 positive disk-route rebuilds.|**FAILED_CONTROL; mandatory stop.** Both named actions coincide and produce an involution; equal inputs at offsets3/5 must emit equal ciphertext, contradicting sampler conditioning.10,000 attempts then exception; capped/UNSAT/full-report rehearsal not reached.0pilot/main plants, no c fit, heldout law test or Eye bit range; no family-weight/SIGNAL/recovery credit. [Report](EQUAL_PLAINTEXT_VALUE_SCALING_20261030.md).|
 
+## Step391 delivery-rebase handoffs
+
+Four more published administrative handoffs arrived on rebase; every qualification is preserved, and no experiment was rerun or promoted. The step373 administrative row alone was accessed, with its live research paths still excluded.
+
+<!-- step391 delivery fold: step373_IDEAS_ROWS.md; sha256:564491a124421888ee1f61802ea93bdc2f5820d740d4e04badda115557acef3a -->
+
+# Step 373 pending Tier 1 rows
+
+| Tier | Experiment | Result | Evidence |
+| --- | --- | --- | --- |
+| 1 | Fresh corrected three-reset-body Cycle3 CNF scaling replication | N16 4/4 SAT, N20 3/4 SAT and N24 2/4 SAT; remaining cases search UNKNOWN under 600 s native / 660 s worker caps. | [Report](CYCLE3_THREE_BODY_SCALING_REPLICATION_20261030.md) |
+| 1 | Finite N4/A2 projection and controller audit | 600/600 supplied keys, all 256 SAT/empty statuses and complete physical/CNF projected sets agree; production status and corruption rehearsals pass. | [Receipts](../results/cycle3_three_body_scaling_replication_20261030/) |
+
+The corrected three-body experiment reproduced successful searches at all three tested sizes, with three searches reaching the time limit. The small finite model and independent replay checks passed, but four cases per size cannot establish a precise scaling boundary or authorize an Eye run.
+
+<!-- step391 delivery fold: step386_IDEAS_ROWS.md; sha256:501230008fbde31b7e9e753e2d677326da7f0ab02c0e91d8c5edd7a5cc0e8269 -->
+
+Marathon23 tested four fixed-reader action mechanisms from twelve proposals (7 scoped new and 5 extensions), with the verdict NONE. No readable unknown text appeared, and all originals passed physical replay and all nulls passed their invariants under unchanged public source and key pins.
+
+|Date / Tier / ID|Hypothesis / closest prior|Test|Outcome and limits|
+|---|---|---|---|
+|2026-10-30 / Tier1 / IM23-AS8|Additive action autokey; new; closest IM16-AC3 context-conjugated affine atlas; older plaintext-feedback autokey|Frozen toy +8-group pilot, at most3 arms in32-group main|NONE / pilot n8: S2 41.5, E8 0.503788, joint 1/8, triangle hits 1/8, median support 10.0, doubles 0. [Report](MARATHON23_LATE_RETURNS_NO_READER_20261030.md). Synthetic only; no Eye fit, cipher identity, family exclusion or recovery credit.|
+|2026-10-30 / Tier1 / IM23-LC8|Lagged disturbance conjugator; extension; closest IM16-AC3/DC3 context-conjugate atlases; IM16-BD delayed update|Frozen toy +8-group pilot, at most3 arms in32-group main|NONE / pilot n8: S2 56.0, E8 0.641103, joint 0/8, triangle hits 2/8, median support 22.5, doubles 0. [Report](MARATHON23_LATE_RETURNS_NO_READER_20261030.md). Synthetic only; no Eye fit, cipher identity, family exclusion or recovery credit.|
+|2026-10-30 / Tier1 / IM23-EQ8|Equality quotient action selector; extension; closest IM22-EF4 equality-pattern reader; IM16-SU context actions|Frozen toy +8-group pilot, at most3 arms in32-group main|NONE / pilot n8: S2 69.5, E8 0.547651, joint 1/8, triangle hits 2/8, median support 22.0, doubles 0. [Report](MARATHON23_LATE_RETURNS_NO_READER_20261030.md). Synthetic only; no Eye fit, cipher identity, family exclusion or recovery credit.|
+|2026-10-30 / Tier1 / IM23-CW8|Delayed word commutator; new; closest IM16-HC context-curvature atlas; IM18-SY inverse echo; IM13-PD ordered batches|Frozen toy +8-group pilot, at most3 arms in32-group main|NONE / pilot n8: S2 36.0, E8 0.514333, joint 1/8, triangle hits 1/8, median support 22.0, doubles 0. [Report](MARATHON23_LATE_RETURNS_NO_READER_20261030.md). Synthetic only; no Eye fit, cipher identity, family exclusion or recovery credit.|
+|2026-10-30 / Tier1 / IM23-QJ12|Anti-coincidence natural fork patch; new; closest 121-TF variable fork burst and IM21-SHARED alternate phrase|Catalogue only|UNCLEAR / NOT RUN;0 packets and0 negative coverage. [Report](MARATHON23_LATE_RETURNS_NO_READER_20261030.md). Synthetic only; no Eye fit, cipher identity, family exclusion or recovery credit.|
+|2026-10-30 / Tier1 / IM23-SF8|Future-path support packing; new; closest IM22-DS8 read-distance tape selection; IM17-SG4 protected nonreader gates|Catalogue only|UNCLEAR / NOT RUN;0 packets and0 negative coverage. [Report](MARATHON23_LATE_RETURNS_NO_READER_20261030.md). Synthetic only; no Eye fit, cipher identity, family exclusion or recovery credit.|
+|2026-10-30 / Tier1 / IM23-NA41|Directed-arc action representation; new; closest IM22-AX7 unordered-pair representation; IM15-DU duplicated rails|Catalogue only|UNCLEAR / NOT RUN;0 packets and0 negative coverage. [Report](MARATHON23_LATE_RETURNS_NO_READER_20261030.md). Synthetic only; no Eye fit, cipher identity, family exclusion or recovery credit.|
+|2026-10-30 / Tier1 / IM23-LQ8|Nonassociative action autokey; new; closest Plaintext autokey and AS8 additive action bank|Catalogue only|UNCLEAR / NOT RUN;0 packets and0 negative coverage. [Report](MARATHON23_LATE_RETURNS_NO_READER_20261030.md). Synthetic only; no Eye fit, cipher identity, family exclusion or recovery credit.|
+|2026-10-30 / Tier1 / IM23-LX12|Lexical contrast clades; extension; closest 121-TF fork patches; IM21-SHARED|Catalogue only|UNCLEAR / NOT RUN;0 packets and0 negative coverage. [Report](MARATHON23_LATE_RETURNS_NO_READER_20261030.md). Synthetic only; no Eye fit, cipher identity, family exclusion or recovery credit.|
+|2026-10-30 / Tier1 / IM23-PA2|Parity-alternating action atlas; extension; closest IM10-TI interleaved decks; IM16-PR prism relay|Catalogue only|UNCLEAR / NOT RUN;0 packets and0 negative coverage. [Report](MARATHON23_LATE_RETURNS_NO_READER_20261030.md). Synthetic only; no Eye fit, cipher identity, family exclusion or recovery credit.|
+|2026-10-30 / Tier1 / IM23-IB8|Interval-bound action flow; new; closest IM15-PC six porous chambers; IM16-BA nested flags|Catalogue only|UNCLEAR / NOT RUN;0 packets and0 negative coverage. [Report](MARATHON23_LATE_RETURNS_NO_READER_20261030.md). Synthetic only; no Eye fit, cipher identity, family exclusion or recovery credit.|
+|2026-10-30 / Tier1 / IM23-DB8|Delayed batch release; extension; closest IM13-PD four-stage pipeline; IM16-BD delayed actions|Catalogue only|UNCLEAR / NOT RUN;0 packets and0 negative coverage. [Report](MARATHON23_LATE_RETURNS_NO_READER_20261030.md). Synthetic only; no Eye fit, cipher identity, family exclusion or recovery credit.|
+
+NEXT: Trace persistent-action autokey damage on supplied synthetic K0 triangle witnesses to locate loss of overlap support.
+
+<!-- step391 delivery fold: step389_IDEAS_ROWS.md; sha256:cc09e3958a0d228b5d908480285a7feb16551731485f9262bbabdc51c2e6f2b9 -->
+
+| Step | Tier | Result | Evidence |
+|---|---|---|---|
+| 389 | 1 | FAILED_CONTROL: independent K0/LF4 N5/N6 support census stopped during N6 pilot; no main or historical comparison | [report](K0_LF4_EXACT_SUPPORT_INDEPENDENT_REDTEAM_20261030.md) |
+
+An independent toy encoder passed exhaustive short physical controls, but its sealed decomposition validator reversed a noncommuting transposition sequence in the N6 pilot. The required stop rule prevented a support census, so the published cycle contrast remains unverified by this run.
+
+<!-- step391 delivery fold: step390_IDEAS_ROWS.md; sha256:868a4efeabf10556e6b7ed7eac6c884849819a334fab63bfb320503f95e251f6 -->
+
+| Tier | Item | Result |
+|---|---|---|
+| 1 | Independent K0 return-lag, observed-cycle count and observed-fixed-face census | AGREEMENT with step379: 2,592 legal toy keys, five common suffixes, 103,680 invariant-map checks; maximum exact TVs 1/12, 145/432, 13/216. Synthetic uniform complete-action support only; no Eye read, fit or gate credit. |
+
+An independent exhaustive toy calculation confirms that the three observed summaries change their distributions when only the common continuation changes. The result does not establish production-prior power or exclude other source-free tests.
+
 ## Step391 delivered handoffs — administrative Stage0
 
 <!-- step391 administrative fold: step325_IDEAS_ROWS.md; sha256:925496690bfc4409904c835e1ed3d2de200cab18e2a0a21d0cd89a93f48b9370 -->

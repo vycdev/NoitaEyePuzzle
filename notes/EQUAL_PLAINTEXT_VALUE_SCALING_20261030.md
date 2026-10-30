@@ -6,7 +6,9 @@ Start **2026-10-30T00:30:00Z**, four-hour measured-awake cap. Stage0 finished at
 
 ## Stage0: ledger delivery
 
-Five waiting handoffs (325,381,383,385,387) were folded into IDEAS, README and the research map with their qualifications, then removed from pending in commit129daadc. Only the administrative385 handoff was read; no excluded live research paths were opened. An initially misplaced map node caused three map tests to fail; its parent was repaired within the existing stateful route in commit986f2729, after which all11 tests passed. Neither administrative commit added an AGENTS Completed section. [Handoff hashes](../results/equal_plaintext_value_scaling_20261030/STAGE0.json).
+Five waiting handoffs (325,381,383,385,387) were folded into IDEAS, README and the research map with their qualifications, then removed from pending in commit57036dda (original pre-rebase129daadc). Only the administrative385 handoff was read; no excluded live research paths were opened. An initially misplaced map node caused three map tests to fail; its parent was repaired within the existing stateful route in commit8ead4ad8 (original pre-rebase986f2729), after which all11 tests passed. Neither administrative commit added an AGENTS Completed section. [Handoff hashes](../results/equal_plaintext_value_scaling_20261030/STAGE0.json).
+
+Four further published handoffs (373,386,389,390) arrived during the delivery rebase and were folded with all qualifications preserved. Only the administrative373 row was read; its live research paths remain excluded. Nine administrative handoffs in total were integrated. [Delivery hashes](../results/equal_plaintext_value_scaling_20261030/REBASE_HANDOFFS.json).
 
 ## Model, framing and counts
 
@@ -43,7 +45,7 @@ Power pilot N6/A4: **not run,0/2**. Main N5/N6/N7 × A2/A3/A4, optional N8 and L
 
 ## Preservation and reproduction
 
-One serial solver worker at a time; numerical pools1; no subagents. Step332's worker attempts nice+10 and handles sandbox refusal. No Eye symbols/read/hash/fit, private fixture, historical answer, prohibited live paths388/349/385/373, other clone, game/save/login, external contact/research post, installation, system/power setting, unrelated-process intervention or event log access occurred. Only the385 administrative handoff was folded as required by Stage0. All task/cache/temp/bulk writes are repository-local. Historical sources/receipts and the owner's98%-plus-proven-equivalence recovery gate are unchanged. No readable language, cipher SIGNAL, family-weight change, Tier2 promotion or recovery-gate credit.
+One serial solver worker at a time; numerical pools1; no subagents. Step332's worker attempts nice+10 and handles sandbox refusal. No Eye symbols/read/hash/fit, private fixture, historical answer, prohibited live paths388/349/385/373, other clone, game/save/login, external contact/research post, installation, system/power setting, unrelated-process intervention or event log access occurred. Only administrative handoffs for excluded steps385 and373 were folded as required by housekeeping. All task/cache/temp/bulk writes are repository-local. Historical sources/receipts and the owner's98%-plus-proven-equivalence recovery gate are unchanged. No readable language, cipher SIGNAL, family-weight change, Tier2 promotion or recovery-gate credit.
 
 Sources copied verbatim from331/332 and their hashes are pinned in [SCOPE](../results/equal_plaintext_value_scaling_20261030/SCOPE.json). [Reproduction](../results/equal_plaintext_value_scaling_20261030/REPRODUCE.md) explains how to regenerate the same stopped controls in a fresh directory; [manifest](../results/equal_plaintext_value_scaling_20261030/GENERATED_MANIFEST.json) pins ignored sets, packets, seals, tables and logs. The preserved failed driver must not be used as a successful main pipeline.
 
