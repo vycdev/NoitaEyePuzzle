@@ -4,3 +4,24 @@
 {"stage": "pilot_end", "utc": "2026-10-30T06:31:23Z", "monotonic": 1017649.160683791, "seconds": 11.376040832954459, "doubled_census_forecast_seconds": 546.049959981814}
 {"stage": "census_start", "utc": "2026-10-30T06:31:23Z", "monotonic": 1017649.161960416}
 {"stage":"census_interrupted_failed_control","utc":"2026-10-30T06:31:25Z","reason":"Pre-freeze 48-row adapter exercise, empty reconstruction and numerical report were not completed; binding preflight gate was not met. No census rows were sealed."}
+{"stage": "resume_preflight_start", "utc": "2026-10-30T06:33:56Z", "monotonic": 1017802.212279875}
+{"stage": "resume_preflight_end", "utc": "2026-10-30T06:34:07Z", "monotonic": 1017813.582780708, "status": "PASS"}
+{"stage": "resume_pilot_start", "utc": "2026-10-30T06:34:07Z", "monotonic": 1017813.613558875}
+{"stage": "resume_pilot_end", "utc": "2026-10-30T06:34:17Z", "monotonic": 1017823.1487185, "seconds": 9.532317082979716, "doubled_census_forecast_seconds": 457.5512199830264}
+{"stage": "resume_census_start", "utc": "2026-10-30T06:34:17Z", "monotonic": 1017823.149748291}
+{"stage": "resume_census_sealed", "utc": "2026-10-30T06:34:50Z", "monotonic": 1017856.485585333, "rows": 48}
+{"stage": "resume_historical_start", "utc": "2026-10-30T06:34:50Z", "monotonic": 1017856.486190291}
+{"stage": "resume_historical_end", "utc": "2026-10-30T06:34:50Z", "monotonic": 1017856.511431083, "errors": 96, "maxerr": 1.1102230246251565e-16}
+{"stage": "resume_rebuild_start", "utc": "2026-10-30T06:34:50Z", "monotonic": 1017856.512177458}
+{"stage": "resume_rebuild_end", "utc": "2026-10-30T06:35:29Z", "monotonic": 1017895.657468625}
+{"stage": "final_preflight_start", "utc": "2026-10-30T06:35:56Z", "monotonic": 1017922.071025708}
+{"stage": "final_preflight_end", "utc": "2026-10-30T06:36:06Z", "monotonic": 1017932.439877416, "status": "PASS"}
+{"stage": "final_pilot_start", "utc": "2026-10-30T06:36:06Z", "monotonic": 1017932.453553541}
+{"stage": "final_pilot_end", "utc": "2026-10-30T06:36:16Z", "monotonic": 1017941.822286333, "seconds": 9.367766208015382, "doubled_census_forecast_seconds": 449.65277798473835}
+{"stage": "final_census_start", "utc": "2026-10-30T06:36:16Z", "monotonic": 1017941.823389375}
+{"stage": "final_census_sealed", "utc": "2026-10-30T06:36:45Z", "monotonic": 1017970.90053175, "rows": 48}
+{"stage": "final_historical_start", "utc": "2026-10-30T06:36:45Z", "monotonic": 1017970.901080666}
+{"stage": "final_historical_end", "utc": "2026-10-30T06:36:45Z", "monotonic": 1017970.919882, "errors": 0, "maxerr": 1.1102230246251565e-16}
+{"stage": "final_rebuild_start", "utc": "2026-10-30T06:36:45Z", "monotonic": 1017970.920516166}
+{"stage": "final_rebuild_end", "utc": "2026-10-30T06:37:35Z", "monotonic": 1018021.293482541}
+{"stage":"postseal_formula_and_overlap_reconstruction","utc":"2026-10-30T06:38:36Z","status":"PASS; repeated outputs byte-identical; overlap control was after the pilot and historical comparison"}

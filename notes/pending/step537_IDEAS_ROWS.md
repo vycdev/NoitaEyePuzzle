@@ -2,7 +2,7 @@
 
 | Status | Item | Result |
 |---|---|---|
-| FAILED_CONTROL | Independent whole-group duration precision audit | Two authenticated K0-natural pilot carriers replayed exactly, with first-eight direct/matrix moment differences below 1e−11; a legal 7-site toy displays substantial dependence. The 48-carrier census began before all mandated pre-freeze controls and was interrupted without a sealed census or historical comparison. |
-| PROVED, conditional | Balanced whole-group Hoeffding bound | For unit-range Z or L, two-sided half-width is sqrt(log(80)/(2n)); midpoint discrimination of fixed alternatives .01/.02/.04 needs sufficient even n 73778/18446/4612. Fixed-key independent whole groups and the declared balanced sampling law are essential. |
+| VERIFIED, conditional; chronology qualified | Whole-group duration precision | All 48 saved carriers replay exactly and all 490 count vectors agree; expected lags agree within 1.11e−16. Balanced K0-natural empirical-plan expected Z=.08616759382938, gap to 4/144=.05838981605160; sufficient even n=2164 under fixed-key independent whole-group Hoeffding. |
+| VERIFIED / LIMIT | Physical dependence controls | A legal N=7/A=3 deck gives a 162-path group distribution and dependent tails; the old 522 N=3 toy's covariance/convolution arithmetic reproduces, but its actions violate universal no-double. A post-seal overlap control passes, though it was not run before the first pilot. |
 
-The saved packets are whole groups, so 144 tick opportunities do not justify treating them as 144 independent trials. The incomplete audit supplies no fresh-key, fresh-K, Eye-population, H-ratio power or family-exclusion result; step 490 remains UNPOWERED.
+The 48-carrier and empty-store reconstructions agree, but the derivation was exposed to step 490 code and the corrected census followed an initial post-seal comparison, so this is not a blind independent audit. The conditional bound supplies no fresh-key, fresh-K, H-ratio or Eye-population power claim; step 490 remains UNPOWERED.

@@ -1,0 +1,192 @@
+{
+  "adapter_rows": 48,
+  "elapsed": 10.36656262492761,
+  "empty_reconstruction": "PASS",
+  "numerical_report": "K0-natural fixed-key empirical-plan early expectation 0.03125, threshold 0.0277777777777778, gap 0.00347222222222222, sufficient even n 611942.",
+  "report_rehashed_faults": [
+    "n",
+    "range",
+    "report"
+  ],
+  "status": "PASS",
+  "toy": {
+    "A": 3,
+    "N": 7,
+    "actual_tail_ge6": "1/3",
+    "alternative_mean": "4/9",
+    "constant_variance": "0 at constant 1/2",
+    "convolution_n4": {
+      "12": 136048896,
+      "15": 272097792,
+      "18": 204073344,
+      "21": 68024448,
+      "24": 8503056
+    },
+    "cutoff": 8,
+    "distribution": {
+      "3": 108,
+      "6": 54
+    },
+    "full_horizon": [
+      {
+        "expected": [
+          "0",
+          "0",
+          "1",
+          "1/3",
+          "2/3",
+          "5/9",
+          "5/9",
+          "16/27",
+          "5/9"
+        ],
+        "max_error": 2.220446049250313e-16,
+        "paths": 39366
+      },
+      {
+        "expected": [
+          "0",
+          "0",
+          "0",
+          "1/6",
+          "2/3",
+          "4/9",
+          "1/2",
+          "14/27",
+          "13/27"
+        ],
+        "max_error": 2.7755575615628914e-16,
+        "paths": 78732
+      },
+      {
+        "expected": [
+          "0",
+          "0",
+          "1",
+          "5/16",
+          "11/16",
+          "31/64",
+          "43/64",
+          "117/256",
+          "171/256"
+        ],
+        "max_error": 0.0,
+        "paths": 13122
+      }
+    ],
+    "gap": "7/36",
+    "group_tree_paths": 162,
+    "hoeffding_miss_bound": 0.02459414398972381,
+    "legal": true,
+    "mean": "4",
+    "midpoint": "25/72",
+    "n196_miss": 6.102382642356615e-24,
+    "null": "1/4",
+    "perfect_dependence_variance": "1/4 at Bernoulli(1/2)",
+    "prior": "deterministic 7-cycle composed with three fixed swaps of odd output sites; not a typical K0 draw",
+    "required_n": 196,
+    "tick_covariance": [
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "2/9",
+        "0",
+        "0",
+        "2/9",
+        "0",
+        "0",
+        "2/9"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "2/9",
+        "0",
+        "0",
+        "2/9",
+        "0",
+        "0",
+        "2/9"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "2/9",
+        "0",
+        "0",
+        "2/9",
+        "0",
+        "0",
+        "2/9"
+      ]
+    ],
+    "variance": "2",
+    "wrong_iid_tail_ge6": "60964864/387420489"
+  }
+}
