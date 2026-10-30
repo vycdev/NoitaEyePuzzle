@@ -1,5 +1,5 @@
 | Tier | Item | Result | Evidence |
 |---|---|---|---|
-| 1 | Independent reconstruction of all saved step 419 dose-pilot rows | STOPPED at correctness gate; 192-record export authenticated and stratified, 16-record timing pass completed, but required end-to-end pre-pilot fault and rebuild exercises were incomplete. No full recount or independent discrepancy claim. | `notes/STRUCTURED_DOSE_PILOT_ROWS_INDEPENDENT_RECOUNT_20261030.md` |
+| 1 | Independent saved step 419 dose-pilot recount | Continuation measured 192/192 records and 24 rows; zero differences in compared returns, support, conflicts, floors or row summaries. K0 E8 .323928259, S2 79, joint 1/8; historical power stop and empty selection reproduced. Two producer triangle geometry fields remain unmeasured under the frozen reducer. | `notes/STRUCTURED_DOSE_PILOT_ROWS_INDEPENDENT_RECOUNT_20261030.md` |
 
-The saved synthetic packets were authenticated and a 16-record timing pass completed with matching return engines and physically consistent supplied passages. The complete independent recount was stopped because required pre-pilot validation was incomplete, so the published 419 results remain historical claims rather than independently checked results.
+The independently measured saved synthetic records agree with the historical return and floor results, including the K0 pilot stop. Two additional historical triangle geometry fields were not included in the frozen measurement, so they require a fresh prevalidated attempt and the stopped pilot is not a powered family exclusion.
