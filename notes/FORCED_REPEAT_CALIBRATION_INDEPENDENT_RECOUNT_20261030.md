@@ -1,0 +1,33 @@
+# Independent repeat-coverage recount — step 500
+
+**PARTIAL; retrospective FAILED_CONTROL/PILOT_STOP. No unknown readable text appeared or was sought.** The independent arithmetic reproduces the published headline results, but the required preparation gate was not fully satisfied before the census. In particular, the historical-comparison mock did not exercise the actual comparison program and the rehashed seed fault was checked against a fixed packet rather than regenerated from the seed. I mistakenly treated these weaker controls as sufficient and ran the census. The actual comparison program was written only after the independent seal and after historical tables were opened; it was therefore not in the pre-census source freeze. This cannot be cured retroactively on this exposed data. The results below are an exploratory recount, not COMPLETE_RECOUNT. The original **ESTIMATOR_INVALID** and no-Eye stop remain binding.
+
+The task started 2026-10-30 04:57:13 UTC. UTC elapsed is conservatively charged as awake time on this never-sleeping Mac; the cap is 10,800 seconds with a 1,200-second delivery reserve. The fixed 11-packet pilot completed at 05:00 UTC, the independent census at 05:03 UTC, and the full rebuilt scan at 05:06 UTC. One single-threaded Node worker was used at a time. The 2,079 saved synthetic packets and their three jobs files matched the pinned manifest. No private fixture, Eye body/cache, historical answer, active step 498 or other in-flight inputs were used; there was no fitted model, natural-reference run, family-weight change, or recovery-gate credit.
+
+## Arithmetic and pilot
+
+Independent maximal bijection scans agree with the original detector and stored canonical passages on **2,079/2,079 packets**. A separate inverse-location representation forward-emits and decodes **2,135,133/2,135,133 characters**, with exact re-encryption and no adjacent doubles. Four-gram occurrence unions include same-body and overlapping repeats. A second independent full pass from an empty task-owned tree yields identical serialized rows and numerical summary. The comparison program was also rerun on the rebuilt outputs, yielding identical comparison JSON, subject to the late-freeze qualification above.
+
+The 1,999 calibration maxima have rank **1,980 = 96** and acceptance threshold **≥97**; **17/1,999** maxima exceed 96. The full histogram and length/strength frequencies match the historical table. The 1% finite-rank tail is a prospective conditional exchangeability statement; 17/1,999 = 0.8504% is this realized sample's exceedance fraction, not the finite-rank tail itself. The independently derived smallest observed score breakpoint satisfying both first-pilot validity comparisons is **421**, matching the frozen historical repair.
+
+| Dose | Planted endpoints | Initial valid /8 | Initial median | Repaired valid /8 | Repaired median |
+|---|---:|---:|---:|---:|---:|
+| 0% | 0; own repeat comparator | 8 | 332.5 | 8 | 0 |
+| 5% | 52 | 0 | 338 | 7 | 0 |
+| 10% | 104 | 0 | 317 | 8 | 0 |
+| 20% | 206 | 0 | 351 | 8 | 112 |
+| 40% | 410 | 2 | 479 | 8 | 116 |
+
+The initial zero-dose nearest-rank 95th percentile is 391; both 10% and 20% medians fail to exceed it. After repair the zero-dose percentile is 0: 10% equals it and fails, while 20% exceeds it. At least 95% of eight means all eight must be valid, so repaired 5% fails; validity failure takes precedence over power failure. All medians shown are also post-opening numerators. The all/post denominators are 1,027 and 867, respectively: excluding OPEN[i]+1 positions removes 160.
+
+Calibration erased repeats of length four or more outside protected opening/fork positions, whereas the pilot source retained inherited sharing. At positive doses the comparator is the newly planted union alone, while zero dose uses total exact-repeat coverage. An inherited true equality can therefore fall outside the plant. An isomorphic ciphertext window imposes a bijection of ciphertext labels, not a logical proof of equal plaintext at every aligned location; false flank extensions are possible.
+
+## Diagnostic and comparison
+
+For trial **489021014**, the two half-open accepted windows are body 1 [32,69) against body 6 [71,108), and body 1 [33,70) against body 6 [72,109), each score 555. They contribute 74 alignment occurrences, of which **71 are equal and 3 unequal**. Deduplication leaves **76 asserted endpoints**, **72 endpoints touched by true alignments**, **4 touched by false alignments**, and **0 overlap between these two endpoint sets in this packet**. The plant has 52 endpoints; neither the true nor the asserted endpoint set intersects it. The total actual exact-repeat≥4 union is **893** (741 post-opening). True and false endpoint sets can overlap in general; they are kept separately rather than assumed disjoint. The 76 asserted positions exceed the new-copy comparator, not the total true-repeat union.
+
+All 80 historical pilot rows agree for the independently calculated all/post unions, comparator, accepted-window counts, actual repeats and physical character counts. All 31 diagnostic rows agree when the historical `planted_endpoint_overlap` is interpreted as the true-alignment endpoint intersection. The historical field is not explicitly defined in the table: trial 489012036 has true-endpoint intersection **56** and all-asserted intersection **59**, while the historical value is 56. The distinction does not affect trial 489021014, where both are zero. The historical CSV's positional pair/closure columns were not independently compared.
+
+[Freeze](../results/forced_repeat_calibration_independent_recount_20261030/FREEZE.json), [preparation controls](../results/forced_repeat_calibration_independent_recount_20261030/PREPARATION.json), [census seal](../results/forced_repeat_calibration_independent_recount_20261030/CENSUS_SEAL.json), [80 rows](../results/forced_repeat_calibration_independent_recount_20261030/PILOT_RECOUNT.json), [summary and histogram](../results/forced_repeat_calibration_independent_recount_20261030/CALIBRATION_RECOUNT.json), [comparison and input pins](../results/forced_repeat_calibration_independent_recount_20261030/COMPARISON.json), and [bulk manifest](../results/forced_repeat_calibration_independent_recount_20261030/BULK_MANIFEST.json) give the compact receipts. [Reproduction](../results/forced_repeat_calibration_independent_recount_20261030/REPRODUCE.md) specifies the commands and limits.
+
+NEXT: Build and freeze an end-to-end packet-to-comparison fault harness, including seed regeneration and a real coverage mutation, before a fresh sealed recount.

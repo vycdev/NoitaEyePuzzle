@@ -1,0 +1,57 @@
+{
+  "checks": {
+    "calibration": true,
+    "length_strength": true,
+    "pilot1_summary": true,
+    "pilot2_summary": true,
+    "pilot_raw_80": true,
+    "diagnostic_rows": true,
+    "repair": true,
+    "final": true,
+    "empty_rebuild": true
+  },
+  "pilot_rows_compared": 80,
+  "diagnostic_rows_compared": 31,
+  "group_errors": [],
+  "diagnostic_errors": [],
+  "historical_pins": [
+    {
+      "file": "CALIBRATION.json",
+      "bytes": 2003,
+      "sha256": "83a973b08bb83cd34babb7aeecbc1288c7993ea5c04aa0a107f5aaaa3aa139fa"
+    },
+    {
+      "file": "PILOT1.json",
+      "bytes": 1290,
+      "sha256": "13436009decfb358abe91c5f83af78a34409a6b720c710a50de3dc0d7f133910"
+    },
+    {
+      "file": "PILOT2.json",
+      "bytes": 1286,
+      "sha256": "5b3dc487f0a716e75e822b0881aabc6ea842bdccc146ea4fc9780c455f01e158"
+    },
+    {
+      "file": "PILOT_GROUPS.csv",
+      "bytes": 7960,
+      "sha256": "f2a2fc0e276862cbffd0660357c73ac773caa875728caab270d077b61db84684"
+    },
+    {
+      "file": "VALIDITY_DIAGNOSTICS.json",
+      "bytes": 11948,
+      "sha256": "51bf6102bb1a061b3e2266309e6f938185a5f1a90cbdb971a2eac215d630219b"
+    },
+    {
+      "file": "FINAL.json",
+      "bytes": 1843,
+      "sha256": "9ad8cdaf26b81ac5673fc486f8789c7a9099b07db8a395ce15d23ed164436fa9"
+    }
+  ],
+  "overlap_interpretation": {
+    "trial": 489012036,
+    "historical_field": 56,
+    "true_endpoint_intersection": 56,
+    "all_asserted_endpoint_intersection": 59,
+    "qualification": "Historical field lacks an explicit definition; 56 matches true endpoints, not all asserted endpoints."
+  },
+  "comparison_scope": "CSV positional pair and closure counts are outside independent endpoint-union scope and were not compared."
+}

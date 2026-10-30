@@ -1,0 +1,31 @@
+{
+  "utc": "2026-10-30T05:00:13.058Z",
+  "faults": [
+    "seed",
+    "packet",
+    "key",
+    "plant",
+    "score",
+    "union",
+    "rank",
+    "repair",
+    "denominator",
+    "prose",
+    "computed_rank",
+    "computed_repair",
+    "computed_prose"
+  ],
+  "serialized_packet_through_detectors_row_mock_prose_empty_rebuild": true,
+  "coverage_change": {
+    "before": 4,
+    "after": 5,
+    "verdict_before": "UNPOWERED",
+    "verdict_after": "ESTIMATOR_INVALID",
+    "prose_before": "rank 96, threshold 97, repair 97, validity UNPOWERED, power10 false, power20 false",
+    "prose_after": "rank 96, threshold 97, repair undefined, validity ESTIMATOR_INVALID, power10 false, power20 false"
+  },
+  "detector_fixture_passages": 291,
+  "actual_serialized_pipeline_rebuild": true,
+  "fixture_repair": 257,
+  "limitations": "Fixture cohorts use explicit synthetic mock values; full-corpus calculations are separately recomputed."
+}
