@@ -1,0 +1,4 @@
+'use strict';
+const I=require('./independent.cjs'),old=require('./generated/original_engine.cjs'),fixed=require('./generated/original_engine_corrected.cjs'),core=require('../marathon18_late_resync_20261029/encoders.cjs');
+let checked=0;
+for(let A of [27,30])for(let j=0;j<16;j++){let trial=378000000+j,x=I.factory(trial,A),w=old.key(trial,A),c=fixed.key(trial,A),q=core.key('RA12',{read:x.read,deck:x.deck,regionF:x.f,regionN:x.n,S:x.shuffle},trial);for(let [a,b,name] of [[x.read,w.read,'read'],[x.deck,w.deck,'deck'],[x.wrong.out,w.actions,'wrong'],[x.core.out,c.actions,'core'],[x.core.out,q.actions,'271 core'],[x.core.attempts,q.core_attempts,'core rejection'],[x.core.recipes,q.core_pairs,'core recipes']])if(JSON.stringify(a)!==JSON.stringify(b))throw Error(name+' '+A+' '+j);checked++;}console.log(JSON.stringify({keys:checked,priors:checked*2,core_rejection_and_recipes:'exact',wrong_rejection_stream:'not exposed by original engine'}));

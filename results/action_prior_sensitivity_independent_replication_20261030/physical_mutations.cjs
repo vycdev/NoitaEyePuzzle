@@ -1,0 +1,4 @@
+'use strict';
+const P=require('./independent.cjs'),x=P.factory(378000000,27),k={read:x.read,deck:x.deck,act:x.wrong.out};let word=Array.from({length:49},(_,i)=>i%27),original=P.gather(k,word,4).out;let changed=false;
+for(let a=0;a<27&&!changed;a++)for(let p=0;p<82&&!changed;p++){let actions=k.act.map(v=>v.slice());[actions[a][p],actions[a][p+1]]=[actions[a][p+1],actions[a][p]];try{let z=P.gather({...k,act:actions},word,4).out;changed=JSON.stringify(z)!==JSON.stringify(original);}catch(e){changed=true;}}
+if(!changed)throw Error('action mutation invisible');let changedReader=P.gather(k,word,3).out;if(JSON.stringify(original)===JSON.stringify(changedReader))throw Error('reader mutation invisible');let same=P.gather(k,word,4).out;if(JSON.stringify(same)!==JSON.stringify(original))throw Error('same prior control');console.log(JSON.stringify({action_or_update_mutation:'detected',reader_mutation:'detected',same_prior:'exact'}));
