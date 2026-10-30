@@ -1,0 +1,3 @@
+| 403 | Tier 1 | Independent N5/A2 forward kernels and named-map partition | FAILED_CONTROL: reconstruction receipts undercount the files actually checked; diagnostic L14 176,896,400/335,544,320 and K_eff 51,600 are not regraded. Producer receipts lack individual control verdicts. |
+
+The independent synthetic run produced the same exposed curve totals through length 14 and the same named-map count, but a reporting correctness failure prevents a passed audit. Its control totals match the available producer aggregates; those receipts do not contain the individual verdicts needed for the requested per-case comparison.

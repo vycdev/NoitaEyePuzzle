@@ -1,0 +1,10 @@
+{
+  "verdict": "FAILED_CONTROL",
+  "reason": "Reconstruction receipts state an incorrect number of checked files; pilot states 17 for a 19-file loop and full replay states 19 for a 21-file loop. This correctness failure was discovered after the pilot and main run, so the mandated stop applies without regrading.",
+  "actual_file_content_checks": "The executed hash equality loops completed without mismatch; their reported file counts are wrong. Separate curve-summary equality was also checked.",
+  "producer_control_limitation": "The three authorized producer receipts provide aggregate outcomes, not each of 2112 individual plant/corruption verdicts; individual producer comparison is unavailable from these receipts.",
+  "producer_comparison": "Incomplete; do not promote matching diagnostic totals to the requested completed comparison.",
+  "no_readable_text": true,
+  "eye_input_used": false,
+  "recovery_gate_credit": false
+}
