@@ -1,0 +1,11 @@
+Step 496 proved the qualified abelian and same-input merge obstructions, but its initial no-synchronising-escape inference failed: a reachable six-state S3 machine with five outputs and three inputs emits different fork labels while selecting the same successor. The independent tiny checks cover 61,525,672 unrestricted tables and 133,136,880 finite pair/word opportunities; THEOREM_FALSE requires a Stage 2 stop, with no readable text, N83 pilot, Eye access or gate credit.
+
+|ID|Hypothesis / expected observation|Test and scope|Tier1 result|Numerical line|
+|---|---|---|---|---|
+|496-T1|An exhaustive abelian output-symmetry action forces commuting guaranteed maps; finite detected windows need not share that guarantee.|Proof plus all ordered generating tuples for Z2..Z12; contrast S3,D4,Q8,A4; synthetic only.|NOTHING: theorem scoped and proved; no new cipher signal.|Guaranteed abelian noncommutations0; S3/D4/Q8/A4 full-map noncommuting pairs9/12/12/48.|
+|496-T2|A complete plaintext window merges; an output window instead transforms equivariantly.|Proof, minimal two-state fixed-y commutation counterexample,21,023 plaintext-window pair/word checks.|NOTHING: literal output-driven commutation alternative refuted; corrected memory statements proved.|2-state/2-output counterexample;4/4 fixed-y equations fail;pure plaintext-window complete-state model cannot guarantee no doubles.|
+|496-T3|Same-input reversibility might prohibit every synchronising nonabelian escape.|38 complete tiny cells, independent Python cross-census, full group/fork checks; preserve original inference and correction.|UNCLEAR / THEOREM_FALSE: input0/1 can emit different labels and share a successor;mandatory stop after Stage2.|Minimum faithful global escape6 states,S3(order6),5 outputs,3 inputs;6 initial-state keys=log2(6) bits;531,438 fork/suffix checks pass;0 N83 groups.|
+
+Report: [SINGLE_REGISTER_COMMUTATION_20261030.md](../SINGLE_REGISTER_COMMUTATION_20261030.md). Compact receipts: [single_register_commutation_20261030](../../results/single_register_commutation_20261030/).
+
+NEXT: Freeze a reachable N83 dihedral encoder with explicit update-collision forks, then pilot guaranteed versus accidental noncommutations before any main run.
