@@ -1,0 +1,201 @@
+{
+  "all_100_top_classes_material": true,
+  "checkpoint": {
+    "awake_seconds": 251.5291007499909,
+    "remaining_seconds": 10548.47089925001,
+    "stage": "stage1_derivation_checkpoint",
+    "utc": "2026-10-30T13:08:30.529510+00:00"
+  },
+  "edit_probability": "1080863910568919/9007199254740992",
+  "finite_arithmetic_difference": "Saved B2 evaluates unnormalized exp2(log2) Float64 transitions and .88/.06 emissions. The independent-draw execution law uses 53-bit random.random threshold counts, residual third-symbol probability, and an exact uniform choice of the other symbol. K uses the generator threshold probability instead of its decimal rational. These are not algebraically identical weights; certify their ranking and posterior effect with exact arithmetic.",
+  "key_crossing_probability": "35293327674617/2251799813685248",
+  "limits": "All 613 win counts and earlier summary values were exposed before freezing. Audit only; all ties remain ineligible as rung evidence.",
+  "mathematical_equality": "K(c) L_Markov replaces K(c) L_uniform. Equivalently A times the source likelihood ratio L_Markov/L_uniform. All six names are summed, not optimized. Omitting the /6 naming average or the constant source-acceptance normalizer changes only a common factor.",
+  "max_abs_Float64_row_sum_error": 1.1102230246251565e-16,
+  "max_abs_transition_difference": 1.1626204827423076e-16,
+  "model_sha256": "d69c62ed11563544df6923ff99a370eaf7d82ffaaf4c8d811bd3bb8816fd40e6",
+  "nominal_edit_probability": "3/25",
+  "nominal_key_crossing_probability": "7836693/500000000",
+  "order": 5,
+  "parameters": {
+    "a": 3,
+    "block_length": 1,
+    "c": 0.015673386,
+    "f": 3,
+    "forks": [
+      [
+        1,
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        ]
+      ],
+      [
+        2,
+        [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          [
+            3
+          ],
+          [
+            4,
+            6,
+            7,
+            8
+          ],
+          [
+            5
+          ]
+        ]
+      ],
+      [
+        3,
+        [
+          4,
+          6,
+          7,
+          8
+        ],
+        [
+          [
+            4
+          ],
+          [
+            6,
+            7,
+            8
+          ]
+        ]
+      ],
+      [
+        4,
+        [
+          6,
+          7,
+          8
+        ],
+        [
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ]
+        ]
+      ],
+      [
+        5,
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ]
+      ]
+    ],
+    "lengths": [
+      13,
+      13,
+      13,
+      13,
+      21,
+      13,
+      13,
+      13,
+      13
+    ],
+    "m": 1,
+    "motif_max": 3,
+    "motif_min": 3,
+    "motif_offsets": [
+      3,
+      4
+    ],
+    "n": 9,
+    "prefix": [
+      5,
+      5,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      5,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      2,
+      2,
+      2,
+      4,
+      4,
+      4
+    ]
+  },
+  "selection": "For saved material-tie conditioning, retain A-maximal classes having a rival at distance>2%; every top class in every tie qualifies. Posterior is proportional to K*L on this set. Catalogue completeness and key-naming symmetry supply the finite Bayes sum; seed/PRNG correlations are not a source model.",
+  "source_law": "Uniform reader order and F=reader bank of size3; uniform within-bank and complement S permutations; independently crossed random F/G matching with c; per-letter one-swap action, reject until no-double. Uniform deck-label conjugation. Shared reset Markov base of max length21, copies of lengths13 except body4 length21. Uniform distinct fork assignments at clocks1..5; edit each cell t>opening independently with p=.12 to one of the other2 values. Independent reset Markov motif length3; two copies in bodies1,2 at uniform valid starts with offsets3,4. Each fork chooses a child uniformly and overwrites clock t+1 by one independent reset-unigram BE token. Reject entire source until prescribed LCP tree. No further naming draw: ordered readers are symmetric, so class marginal sums six global names.",
+  "source_rejection_acceptance": "1/6",
+  "status": "PASS",
+  "threshold_grid_bits": 53
+}

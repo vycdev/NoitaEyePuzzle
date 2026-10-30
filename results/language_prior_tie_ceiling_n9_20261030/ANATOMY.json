@@ -1,0 +1,121 @@
+{
+  "bootstrap": {
+    "draws": 2000,
+    "interval": "percentile95%, linear quantiles",
+    "seed": 716300000,
+    "unit": "whole tie; all rival rows remain bundled"
+  },
+  "causal_claim": false,
+  "checkpoint": {
+    "awake_seconds": 745.1559684579261,
+    "remaining_seconds": 10054.844031542074,
+    "stage": "stage4_complete_checkpoint",
+    "utc": "2026-10-30T13:16:44.158108+00:00"
+  },
+  "differences": {
+    "best_rival_d": {
+      "N9_minus_N7": 0,
+      "bootstrap95": [
+        0.0,
+        0.0
+      ]
+    },
+    "gain_bits": {
+      "N9_minus_N7": -0.12950827990581715,
+      "bootstrap95": [
+        -0.326126175704205,
+        0.06689107798108702
+      ]
+    },
+    "gain_per_character": {
+      "N9_minus_N7": -0.014389808878424126,
+      "bootstrap95": [
+        -0.03623624174491167,
+        0.0074323419978985575
+      ]
+    },
+    "margin_bits": {
+      "N9_minus_N7": -0.23378089005802843,
+      "bootstrap95": [
+        -0.6873873026141195,
+        0.21586358913479584
+      ]
+    },
+    "margin_per_character": {
+      "N9_minus_N7": -0.02597565445089206,
+      "bootstrap95": [
+        -0.0763763669571244,
+        0.023984843237199537
+      ]
+    },
+    "mean_d": {
+      "N9_minus_N7": 0,
+      "bootstrap95": [
+        0.0,
+        0.0
+      ]
+    },
+    "shared_fraction": {
+      "N9_minus_N7": 0.0,
+      "bootstrap95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "means": {
+    "7": {
+      "best_rival_d": 9,
+      "gain_bits": 0.21958262818502733,
+      "gain_per_character": 0.024398069798336367,
+      "margin_bits": 0.6458411729212912,
+      "margin_per_character": 0.07176013032458792,
+      "mean_d": 9,
+      "shared_fraction": 1.0
+    },
+    "9": {
+      "best_rival_d": 9,
+      "gain_bits": 0.09007434827921017,
+      "gain_per_character": 0.010008260919912242,
+      "margin_bits": 0.41206028286326274,
+      "margin_per_character": 0.04578447587369586,
+      "mean_d": 9,
+      "shared_fraction": 1.0
+    }
+  },
+  "status": "PASS",
+  "summaries": {
+    "7": {
+      "all_shared": 396,
+      "all_unshared": 0,
+      "distance_counts": {
+        "9": 44
+      },
+      "message_count_counts": {
+        "9": 44
+      },
+      "position_patterns": {
+        "0,13,26,39,52,73,86,99,112": 44
+      },
+      "rivals": 44,
+      "same_coefficient_profile": 44,
+      "ties": 40
+    },
+    "9": {
+      "all_shared": 576,
+      "all_unshared": 0,
+      "distance_counts": {
+        "9": 64
+      },
+      "message_count_counts": {
+        "9": 64
+      },
+      "position_patterns": {
+        "0,13,26,39,52,73,86,99,112": 64
+      },
+      "rivals": 64,
+      "same_coefficient_profile": 64,
+      "ties": 60
+    }
+  }
+}

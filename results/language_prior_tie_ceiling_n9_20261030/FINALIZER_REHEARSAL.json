@@ -1,0 +1,194 @@
+{
+  "fixtures": [
+    {
+      "decision_input": {
+        "N9_finished": 60,
+        "N9_width": 0.0,
+        "control": false,
+        "gap_lower": 0.0,
+        "gap_upper": 0.0,
+        "n_lower": 70,
+        "n_upper": 70,
+        "powered": true
+      },
+      "expected": "FAILED_CONTROL",
+      "markdown": "| verdict | FAILED_CONTROL |\n| N9_ceiling | unavailable |\n| N7_ceiling | unavailable |\n| realised_predicted | unavailable |\n| n_star | unavailable |\n| anatomy | unavailable |\n| projection | unavailable |\n| scope | unavailable |\n| next | unavailable |\n",
+      "name": "FAILED_CONTROL",
+      "verdict": "FAILED_CONTROL"
+    },
+    {
+      "decision_input": {
+        "N9_finished": 60,
+        "N9_width": 0.0500001,
+        "control": true,
+        "gap_lower": 0.0,
+        "gap_upper": 0.0,
+        "n_lower": 70,
+        "n_upper": 70,
+        "powered": true
+      },
+      "expected": "CEILING_UNRESOLVED",
+      "markdown": "| verdict | CEILING_UNRESOLVED |\n| N9_ceiling | unavailable |\n| N7_ceiling | unavailable |\n| realised_predicted | unavailable |\n| n_star | unavailable |\n| anatomy | unavailable |\n| projection | unavailable |\n| scope | unavailable |\n| next | unavailable |\n",
+      "name": "CEILING_UNRESOLVED",
+      "verdict": "CEILING_UNRESOLVED"
+    },
+    {
+      "decision_input": {
+        "N9_finished": 60,
+        "N9_width": 0.0,
+        "control": true,
+        "gap_lower": 0.0,
+        "gap_upper": 0.0,
+        "n_lower": 70,
+        "n_upper": 70,
+        "powered": false
+      },
+      "expected": "DESCRIPTIVE_ONLY",
+      "markdown": "| verdict | DESCRIPTIVE_ONLY |\n| N9_ceiling | unavailable |\n| N7_ceiling | unavailable |\n| realised_predicted | unavailable |\n| n_star | unavailable |\n| anatomy | unavailable |\n| projection | unavailable |\n| scope | unavailable |\n| next | unavailable |\n",
+      "name": "DESCRIPTIVE_ONLY",
+      "verdict": "DESCRIPTIVE_ONLY"
+    },
+    {
+      "decision_input": {
+        "N9_finished": 60,
+        "N9_width": 0.0,
+        "control": true,
+        "gap_lower": 0.0,
+        "gap_upper": 0.0,
+        "n_lower": 70,
+        "n_upper": 70,
+        "powered": true
+      },
+      "expected": "CEILING_BINDS",
+      "markdown": "| verdict | CEILING_BINDS |\n| N9_ceiling | unavailable |\n| N7_ceiling | unavailable |\n| realised_predicted | unavailable |\n| n_star | unavailable |\n| anatomy | unavailable |\n| projection | unavailable |\n| scope | unavailable |\n| next | unavailable |\n",
+      "name": "CEILING_BINDS",
+      "verdict": "CEILING_BINDS"
+    },
+    {
+      "decision_input": {
+        "N9_finished": 60,
+        "N9_width": 0.0,
+        "control": true,
+        "gap_lower": 0.05,
+        "gap_upper": 0.06,
+        "n_lower": 60,
+        "n_upper": 59,
+        "powered": true
+      },
+      "expected": "ROOM_EXISTS",
+      "markdown": "| verdict | ROOM_EXISTS |\n| N9_ceiling | unavailable |\n| N7_ceiling | unavailable |\n| realised_predicted | unavailable |\n| n_star | unavailable |\n| anatomy | unavailable |\n| projection | unavailable |\n| scope | unavailable |\n| next | unavailable |\n",
+      "name": "ROOM_EXISTS",
+      "verdict": "ROOM_EXISTS"
+    },
+    {
+      "decision_input": {
+        "N9_finished": 60,
+        "N9_width": 0.0,
+        "control": true,
+        "gap_lower": 0.01,
+        "gap_upper": 0.049999,
+        "n_lower": 60,
+        "n_upper": 59,
+        "powered": true
+      },
+      "expected": "NEAR_CEILING_POWERED",
+      "markdown": "| verdict | NEAR_CEILING_POWERED |\n| N9_ceiling | unavailable |\n| N7_ceiling | unavailable |\n| realised_predicted | unavailable |\n| n_star | unavailable |\n| anatomy | unavailable |\n| projection | unavailable |\n| scope | unavailable |\n| next | unavailable |\n",
+      "name": "NEAR_CEILING_POWERED",
+      "verdict": "NEAR_CEILING_POWERED"
+    },
+    {
+      "decision_input": {
+        "N9_finished": 60,
+        "N9_width": 0.0,
+        "control": true,
+        "gap_lower": 0.0,
+        "gap_upper": 0.0,
+        "n_lower": 61,
+        "n_upper": 59,
+        "powered": true
+      },
+      "expected": "NONE",
+      "markdown": "| verdict | NONE |\n| N9_ceiling | unavailable |\n| N7_ceiling | unavailable |\n| realised_predicted | unavailable |\n| n_star | unavailable |\n| anatomy | unavailable |\n| projection | unavailable |\n| scope | unavailable |\n| next | unavailable |\n",
+      "name": "NONE",
+      "verdict": "NONE"
+    },
+    {
+      "decision_input": {
+        "N9_finished": 0,
+        "N9_width": 0.0,
+        "control": false,
+        "gap_lower": 0.0,
+        "gap_upper": 0.0,
+        "n_lower": 70,
+        "n_upper": 70,
+        "powered": false
+      },
+      "expected": "FAILED_CONTROL",
+      "markdown": "| verdict | FAILED_CONTROL |\n| N9_ceiling | unavailable |\n| N7_ceiling | unavailable |\n| realised_predicted | unavailable |\n| n_star | unavailable |\n| anatomy | unavailable |\n| projection | unavailable |\n| scope | unavailable |\n| next | unavailable |\n",
+      "name": "FAILED_PRECEDENCE",
+      "verdict": "FAILED_CONTROL"
+    },
+    {
+      "decision_input": {
+        "N9_finished": 59,
+        "N9_width": 0.0,
+        "control": true,
+        "gap_lower": 0.0,
+        "gap_upper": 0.0,
+        "n_lower": 70,
+        "n_upper": 70,
+        "powered": true
+      },
+      "expected": "CEILING_UNRESOLVED",
+      "markdown": "| verdict | CEILING_UNRESOLVED |\n| N9_ceiling | unavailable |\n| N7_ceiling | unavailable |\n| realised_predicted | unavailable |\n| n_star | unavailable |\n| anatomy | unavailable |\n| projection | unavailable |\n| scope | unavailable |\n| next | unavailable |\n",
+      "name": "COUNT_BOUNDARY",
+      "verdict": "CEILING_UNRESOLVED"
+    },
+    {
+      "decision_input": {
+        "N9_finished": 60,
+        "N9_width": 0.05,
+        "control": true,
+        "gap_lower": 0.0,
+        "gap_upper": 0.0,
+        "n_lower": 70,
+        "n_upper": 70,
+        "powered": true
+      },
+      "expected": "CEILING_BINDS",
+      "markdown": "| verdict | CEILING_BINDS |\n| N9_ceiling | unavailable |\n| N7_ceiling | unavailable |\n| realised_predicted | unavailable |\n| n_star | unavailable |\n| anatomy | unavailable |\n| projection | unavailable |\n| scope | unavailable |\n| next | unavailable |\n",
+      "name": "WIDTH_BOUNDARY",
+      "verdict": "CEILING_BINDS"
+    },
+    {
+      "decision_input": {
+        "N9_finished": 60,
+        "N9_width": 0.0,
+        "control": true,
+        "gap_lower": 0.049,
+        "gap_upper": 0.051,
+        "n_lower": 60,
+        "n_upper": 59,
+        "powered": true
+      },
+      "expected": "NONE",
+      "markdown": "| verdict | NONE |\n| N9_ceiling | unavailable |\n| N7_ceiling | unavailable |\n| realised_predicted | unavailable |\n| n_star | unavailable |\n| anatomy | unavailable |\n| projection | unavailable |\n| scope | unavailable |\n| next | unavailable |\n",
+      "name": "GAP_STRADDLE",
+      "verdict": "NONE"
+    }
+  ],
+  "format_repairs": 0,
+  "logic_repairs": 0,
+  "row_order": [
+    "verdict",
+    "N9_ceiling",
+    "N7_ceiling",
+    "realised_predicted",
+    "n_star",
+    "anatomy",
+    "projection",
+    "scope",
+    "next"
+  ],
+  "status": "PASS"
+}

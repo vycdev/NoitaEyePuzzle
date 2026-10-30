@@ -1,0 +1,76 @@
+{
+  "brute_force_equal": true,
+  "calibration": {
+    "expected": 811.4810271006928,
+    "lower": {
+      "denominator_bits": 20355,
+      "exact_fraction_sha256": "c5f7e5a945e33d8d72277aed32b604e2fd4e7e27a7deadbdd0f1e89b172f8898",
+      "numerator_bits": 20354,
+      "value": 0.5191489284200091
+    },
+    "realised": 812,
+    "two_sided": {
+      "denominator_bits": 20354,
+      "exact_fraction_sha256": "6c3c4c268a5a2d40f37dbe4608bf0975bd5644ba5cb29d7abd8cc086a5a6a9fd",
+      "numerator_bits": 20354,
+      "value": 0.9981777396321266
+    },
+    "upper": {
+      "denominator_bits": 20355,
+      "exact_fraction_sha256": "83c93aaa1fdb8de432ea73de758fe31ba9b0eee9061a263de492e6bb49e0d1fe",
+      "numerator_bits": 20354,
+      "value": 0.4990888698160633
+    }
+  },
+  "checkpoint": {
+    "awake_seconds": 610.8258656659164,
+    "remaining_seconds": 10189.174134334084,
+    "stage": "stage2_controls_checkpoint",
+    "utc": "2026-10-30T13:14:29.826969+00:00"
+  },
+  "fault_detected": true,
+  "faulty_tempered_consumer": {
+    "expected": 1559.8471795386968,
+    "lower": {
+      "denominator_bits": 234658,
+      "exact_fraction_sha256": "ec78f0dd0b29ee1e4bcbdee7af629e27ae17681e0d21c61e8c0ee5d53c67b9a0",
+      "numerator_bits": 233291,
+      "value": 0.0
+    },
+    "realised": 812,
+    "two_sided": {
+      "denominator_bits": 234657,
+      "exact_fraction_sha256": "65f730dd811cc08b7d3cfe33dff9a8c67e9bf8b59e0c626a94a61fe529735cb6",
+      "numerator_bits": 233291,
+      "value": 0.0
+    },
+    "upper": {
+      "denominator_bits": 234652,
+      "exact_fraction_sha256": "9fff696cd132ddcf891653f5ab939e7961192248c0f2c547b4f6b0fcc0297845",
+      "numerator_bits": 234652,
+      "value": 1.0
+    }
+  },
+  "finalizer_rehearsed": true,
+  "format_repairs": 0,
+  "input_authentication_mutation_detected": true,
+  "logic_fixes": 0,
+  "own_recount_n_star": 78,
+  "power_check": {
+    "alpha": 0.005871188242586528,
+    "alpha_exact": "5871188242586528692303215831934429291252145963654564678539/1000000000000000000000000000000000000000000000000000000000000",
+    "alternative_ceiling": ".85",
+    "critical": 51,
+    "method": "Exact binomial enumeration of all61 outcomes; uniformly most powerful one-sided Bernoulli test. Strict alpha<.01 and power>=.8 match613 tails; this is a conservative operational discrimination check, not an estimate of a population C distribution.",
+    "n": 60,
+    "null_ceiling": ".70",
+    "passed": false,
+    "power": 0.5876984000996406,
+    "power_exact": "677570123697914334003928132888514634491875854838054892722988715591945160943539/1152921504606846976000000000000000000000000000000000000000000000000000000000000"
+  },
+  "seed": 716000001,
+  "status": "PASS",
+  "toy_draws": 2000,
+  "toy_expected_census_C": 0.40576171875,
+  "toy_posterior_classes": 27
+}
