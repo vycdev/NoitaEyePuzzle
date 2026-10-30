@@ -1,0 +1,14 @@
+{
+  "step": 678,
+  "start_utc": "2026-10-30T11:26:34Z",
+  "awake_cap_seconds": 10800,
+  "delivery_reserve_seconds": 1500,
+  "scope": "synthetic only, no Eye input or fitting",
+  "arms": ["K0", "R_3_3", "R_4_3", "R_5_3", "R_6_3", "R_7_3", "R_8_3"],
+  "floors": {"passages": 18, "extras": 13, "closures": 69, "noncommuting": 119, "triangle_agreements": 25},
+  "veto": "UNKNOWN closure and any triangle conflict fail J5",
+  "C5": "J5, zero doubles, 45 <= S2 <= 95, 144*early_hits <= 6*early_opportunities, 144*late_hits >= 8*late_opportunities, positive early and late opportunities",
+  "bootstrap": "10000 paired whole-block resamples, language and book strata, seed 651900321, order statistic indices floor(.025*(n-1)) and floor(.975*(n-1))",
+  "status": "INCOMPLETE_PRE_MAIN_GATE",
+  "release": "All specified controls and full measured pilot must pass, then doubled remaining forecast plus delivery reserve must fit remaining cap. No partial main."
+}
