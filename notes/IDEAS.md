@@ -15120,3 +15120,39 @@ We measured how often short synthetic texts leave genuinely different plaintext 
 Step 521 independently rebuilt all twelve synthetic onset predictions and found no discrepancy with step 504: all 864 exact primary fractions and 6,912 floating lag values agree. No arm passed the balanced gate; COR30's balanced ratio is 1.452238 and its Finnish-only ratio is 1.512106, with no readable text sought or produced.
 
 | 2026-10-30 / Tier1 / step521 independent onset replay | Independently check step504's finite onset predictions. | 108 book/arm curves, 864 exact primary fractions, 12 gate decisions; matched producer values after independent seal; max floating difference 6.94e-16. | UNCLEAR / synthetic informed replay; 0/12 passes, eight smaller rises; no signal, recovery or family-weight credit. | [Report](MARATHON29_MOMENTS_INDEPENDENT_REPLAY_20261030.md); physical cohorts remain unrun under step504's stop. |
+
+## Step532 delivery rebase handoffs
+
+The following are administrative intake of published results, not new experiments or input access by step532. Original failed-control and late-adapter qualifications remain binding.
+
+<!-- step532 rebase fold sha256:854e13b4978ca80fd7f450b5be7cdacd84fd6694488e70d972a385208791b0ae path:notes/pending/step526_IDEAS_ROWS.md -->
+
+### step526_IDEAS_ROWS.md
+
+| Tier | Task | Result | Evidence |
+|---|---|---|---|
+| 1 | Independent cached return-run and shape recount (step 526) | 36/35/21 dyads; full run 13/2/1 and RF 26/83, deletion 3/0/0 and 9/64; published 155 marginals and 487/497 rows match; no new signal. | notes/EYE_RUNS_SHAPE_CACHE_INDEPENDENT_RECOUNT_20261030.md |
+
+The permitted cached bodies reproduce the published run totals and four shape values, and the independent empty rebuild matches. The historical step 497 failure remains unchanged; the extra post-seal comparison adapter was not itself rehearsed before target access.
+
+<!-- step532 rebase fold sha256:7d29f65ea64a7689c3884f3a48083451c94a540b2137b330eb3dc793cc255655 path:notes/pending/step528_IDEAS_ROWS.md -->
+
+### step528_IDEAS_ROWS.md
+
+# Step 528 handoff
+
+An independent check reproduced the uniform-source maximum and its exact proof coefficients, but a flaw in the absorbed-path counter stopped the census before the first book finished. No Eye inputs were used and no inferred readable text appeared; the finite-menu comparison and full rebuild remain open.
+
+| Tier | Hypothesis / test | Result |
+|---|---|---|
+| 1 | Independently check affine-register natural/absorbed/uniform moments and the arbitrary-affine uniform bound. | **FAILED_CONTROL**: absorbed relative state was not frozen at K; 32 keys and nine normalized source hashes checked, 6,561 small paired paths passed, full census and producer comparison not completed. Exact uniform ambient S2 744.676461212043 and coefficients −5.038812766842455 EN / −5.319429989557905 FI agree with published headlines; no natural or ratio optimum claimed. |
+
+<!-- step532 rebase fold sha256:f1a197ef7b62a3e1843827c0a58fbde17c03fac27f83da10321b04400b2bb580 path:notes/pending/step529_IDEAS_ROWS.md -->
+
+### step529_IDEAS_ROWS.md
+
+| Tier | Direction | Result | Evidence |
+|---|---|---|---|
+| 1 | Independent 515 all-book K0 recount | STOPPED: first physical pilot assertion used the wrong supplied-key pair field; no main groups or band comparison | [Step 529 report](K0_ALL_BOOK_REFERENCE_INDEPENDENT_RECOUNT_20261030.md) |
+
+The pinned 384-group raw stream was available and synthetic aggregate fixture checks passed. The physical pilot stopped on an implementation error, so the reference bands and their uncertainty remain independently unverified by this run.
