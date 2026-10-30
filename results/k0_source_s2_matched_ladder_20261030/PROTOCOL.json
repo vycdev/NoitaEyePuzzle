@@ -1,0 +1,190 @@
+{
+  "task": 462,
+  "arms": [
+    "NAT",
+    "M0",
+    "M1",
+    "M3",
+    "LATE",
+    "REFRAIN",
+    "AIM",
+    "PLANT"
+  ],
+  "dosed": [
+    "M0",
+    "M1",
+    "M3",
+    "LATE",
+    "AIM",
+    "PLANT"
+  ],
+  "new_arm": null,
+  "dose_rule": "For each group/arm, generate the exact step398 endpoint from the pinned source398 RNG. Construct a plaintext-only deterministic exact-bag permutation path from NAT: one simultaneous prefix/fork-and-donor bundle, followed by randomly interleaved within-body suffix swaps that fix target positions. Apply floor(d*M) of M bundles, all at d=1. Thus intervention exposure is nested and monotone, not a guarantee of monotone S2 or E8. Prefix bundle can create a discontinuity. d0 and d1 are exact endpoints; all intermediate histograms, lengths and 36 prefix relationships are exact.",
+  "reference": "No new transfer-formula arm. Retain only the eight requested398 arms.",
+  "calibration": {
+    "trials": [
+      462001005,
+      462001000,
+      462001006,
+      462001001,
+      462001007,
+      462001002,
+      462001014,
+      462001003
+    ],
+    "levels": "0,1, then four adaptive midpoints of[0,1]; if observed S2>67 move lower bracket to dose, otherwise upper bracket to dose",
+    "reuse": "same4EN+4FI development groups at all doses",
+    "selection": "closest observed S2 median to67 within inclusive[55,80], ties smaller dose; E8 never enters selection",
+    "unreachable": "drop dose arms without observed in-band setting; REFRAIN measured once at its fixed398 dose1 and retained iff development S2 in band; if none retained NO_S2_MATCH"
+  },
+  "pilot": {
+    "trials": [
+      462010005,
+      462010000,
+      462010006,
+      462010001,
+      462010007,
+      462010002,
+      462010014,
+      462010003
+    ],
+    "NAT_window": [
+      0.33,
+      0.6
+    ],
+    "full_plant": "paired full-dose398PLANT vsNAT: median E8 shift <=-.10 and stratified whole-group bootstrap95 mean shift upper<0",
+    "measurement": "serialized artificial lag-count shift of exactly-.10",
+    "S2_window": [
+      50,
+      85
+    ],
+    "power": "4000 stratified empirical bootstrap samples of16EN+16FI from pilot4+4; half-width=(upper-lower)/2. If every matched arm above.07: PILOT_STOP. Any control failure FAILED_CONTROL. No outcome pruning."
+  },
+  "main": {
+    "trials": [
+      462100005,
+      462100000,
+      462100006,
+      462100001,
+      462100007,
+      462100002,
+      462100014,
+      462100003,
+      462100015,
+      462100004,
+      462100016,
+      462100008,
+      462100023,
+      462100009,
+      462100024,
+      462100010,
+      462100025,
+      462100011,
+      462100032,
+      462100012,
+      462100033,
+      462100013,
+      462100034,
+      462100017,
+      462100041,
+      462100018,
+      462100042,
+      462100019,
+      462100043,
+      462100020,
+      462100050,
+      462100021
+    ],
+    "verdict_order": [
+      "FAILED_CONTROL",
+      "NULL_REACHES",
+      "NO_SOURCE_ESCAPE",
+      "SOURCE_ESCAPE",
+      "SOURCE_PARTIAL"
+    ],
+    "failed": "any physical, no-double, null-invariant, seed-replay, score, serialized validation or pilot-control failure",
+    "best_arm": "largest observed group corner count, then lowest E8 median, then smallest abs(S2median-67), then alphabetic",
+    "corner": "per-group E8<=.227 and55<=S2<=80 and all six floors true; count originals and own nulls identically",
+    "null_reaches": "best-arm null corner count >= original count; literal0>=0 also kills the claim",
+    "no_escape": "all matched-arm bootstrap central95 median E8 lower endpoints>.227",
+    "escape": "some matched-arm E8 median<=.227, S2 median in[55,80], joint six-floor count>=10of32",
+    "partial": "otherwise",
+    "Holm": "exact one-sided sign/binomial tests against median E8=.227, both above and below for every matched arm; Holm across the full2m family. Report separately from explicitly specified median/CI verdict rules; do not silently add a significance condition toSOURCE_ESCAPE."
+  },
+  "uncertainty": "4000 whole-group language-stratified percentile bootstrap replicates for E8/S2 medians; nearest-rank95 endpoints. Joint-floor fractions: exact Clopper-Pearson95, groups as units. No pair/label pseudo-replication.",
+  "floors": {
+    "passages": 18,
+    "extras": 13,
+    "max_offsets": 4,
+    "closures": 69,
+    "noncommuting": 119,
+    "triangle_agreements": 25
+  },
+  "closure": "cap70, UNKNOWN never passes",
+  "null": "398 own isomorph-block-preserving null, new block-null462 namespace including dose; feasibility conditioned2048 proposals, no uniformity/mixing claim",
+  "descriptive": "full measured development dose curves, fixed REFRAIN, NAT, against419 saved pilot frontier (cross-cohort descriptive only). First-return risk hazards pooled at1-4 and5-8, H=h5-8/h1-4; supplied Eye references .0286/.0403 only.",
+  "safety": "synthetic/public sources only, no Eye array/hash/fit, no recovery gate, one worker, all new writes task-owned. Main-clone public data roots read-only.",
+  "rehearsal": {
+    "status": "PASS",
+    "branches": [
+      {
+        "branch": "FAILED_CONTROL",
+        "status": "PASS",
+        "fixture_precomputed": "FAILED_CONTROL",
+        "best_original_corner": 0,
+        "best_null_corner": 0
+      },
+      {
+        "branch": "NULL_REACHES",
+        "status": "PASS",
+        "fixture_precomputed": "NULL_REACHES",
+        "best_original_corner": 32,
+        "best_null_corner": 32
+      },
+      {
+        "branch": "NO_SOURCE_ESCAPE",
+        "status": "PASS",
+        "fixture_precomputed": "NO_SOURCE_ESCAPE",
+        "best_original_corner": 3,
+        "best_null_corner": 0
+      },
+      {
+        "branch": "SOURCE_ESCAPE",
+        "status": "PASS",
+        "fixture_precomputed": "SOURCE_ESCAPE",
+        "best_original_corner": 32,
+        "best_null_corner": 0
+      },
+      {
+        "branch": "SOURCE_PARTIAL",
+        "status": "PASS",
+        "fixture_precomputed": "SOURCE_PARTIAL",
+        "best_original_corner": 16,
+        "best_null_corner": 0
+      },
+      {
+        "branch": "NO_S2_MATCH",
+        "status": "PASS",
+        "fixture_precomputed": "NO_S2_MATCH",
+        "best_original_corner": 0,
+        "best_null_corner": 0
+      },
+      {
+        "branch": "PILOT_STOP",
+        "status": "PASS",
+        "fixture_precomputed": "PILOT_STOP",
+        "best_original_corner": 0,
+        "best_null_corner": 0
+      }
+    ],
+    "empty_rebuilds": 7,
+    "rejected_corruptions": 21,
+    "recorded_repairs": []
+  },
+  "dose_checks": {
+    "status": "PASS",
+    "count": 208
+  },
+  "prep_repairs": [],
+  "initial_environment_note": "python alias absent, used explicit owner venv Python3.12; no scientific draw or change resulted"
+}

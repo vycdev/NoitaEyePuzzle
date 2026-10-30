@@ -1,0 +1,35 @@
+{
+  "chosen": {
+    "M0": 0.125,
+    "M1": 0.25,
+    "M3": 0.125,
+    "LATE": 0.0,
+    "AIM": 0.0,
+    "PLANT": 0.0,
+    "REFRAIN": 1.0
+  },
+  "status": {
+    "M0": "S2_MATCH",
+    "M1": "S2_MATCH",
+    "M3": "S2_MATCH",
+    "LATE": "S2_MATCH",
+    "AIM": "S2_MATCH",
+    "PLANT": "S2_MATCH",
+    "REFRAIN": "S2_MATCH_FIXED"
+  },
+  "selection_fields": [
+    "S2",
+    "dose"
+  ],
+  "rule": "min abs(S2 median-67) among observed [55,80]; tie lower dose",
+  "development_trials": [
+    462001005,
+    462001000,
+    462001006,
+    462001001,
+    462001007,
+    462001002,
+    462001014,
+    462001003
+  ]
+}
