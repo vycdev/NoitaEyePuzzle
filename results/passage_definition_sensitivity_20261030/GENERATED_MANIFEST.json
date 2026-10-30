@@ -1,0 +1,55 @@
+{
+  "commands": [
+    "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 python3 results/passage_definition_sensitivity_20261030/study.py controls",
+    "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 python3 results/passage_definition_sensitivity_20261030/study.py carriers",
+    "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 python3 results/passage_definition_sensitivity_20261030/study.py extras",
+    "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 python3 results/passage_definition_sensitivity_20261030/reproduce.py results/passage_definition_sensitivity_20261030/generated/reproduction",
+    "cp results/passage_definition_sensitivity_20261030/generated/reproduction/main_input.json results/passage_definition_sensitivity_20261030/generated/main_input.json",
+    "cp results/passage_definition_sensitivity_20261030/generated/reproduction/main_output.json results/passage_definition_sensitivity_20261030/generated/main_output.json",
+    "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 python3 results/passage_definition_sensitivity_20261030/post_report.py",
+    "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 python3 results/passage_definition_sensitivity_20261030/reader_recount.py",
+    "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 python3 results/passage_definition_sensitivity_20261030/witness_audit.py"
+  ],
+  "dependencies": "Python standard library only",
+  "files": [
+    {
+      "bytes": 128331,
+      "path": "results/passage_definition_sensitivity_20261030/generated/all_witnesses.json",
+      "sha256": "2c2472bdce406f94bd8e8c4c8b3bbd795084d5bd62d74297ccf89c8b726ad005"
+    },
+    {
+      "bytes": 406034,
+      "path": "results/passage_definition_sensitivity_20261030/generated/main_input.json",
+      "sha256": "84d9a59c7a0d1a269de54e1ce300bbf98ad8e92b8363d9bfd2a18b87221cef3a"
+    },
+    {
+      "bytes": 25409171,
+      "path": "results/passage_definition_sensitivity_20261030/generated/main_output.json",
+      "sha256": "674fc4d96513dde090eacd5dd2827a82443e98f54d83360ba3b13f106e1e2508"
+    },
+    {
+      "bytes": 89851,
+      "path": "results/passage_definition_sensitivity_20261030/generated/minimal_witnesses.json",
+      "sha256": "a7eba967625d8039263cc5d2f483806e10544b174abb4dfe1d4f393c41c52f83"
+    },
+    {
+      "bytes": 50950,
+      "path": "results/passage_definition_sensitivity_20261030/generated/pilot_input.json",
+      "sha256": "f2867c04b0d8cfef25337206e72649ddb2b29d6b50980fbbb871eeeefb89ce30"
+    },
+    {
+      "bytes": 2996723,
+      "path": "results/passage_definition_sensitivity_20261030/generated/pilot_output.json",
+      "sha256": "8ee6b91f195d0554808e707b8d0e13701d0db32b003dc79d259cf1fb929fa67e"
+    },
+    {
+      "bytes": 128781,
+      "path": "results/passage_definition_sensitivity_20261030/generated/witnesses.json",
+      "sha256": "1e5d9b7a4f81085addb853508af30b5730869c7b03b0b837f499d59daa4af442"
+    }
+  ],
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "reproduction": "reproduction must not already exist; pilot_input and pilot_output are reproduced in that directory. Copy those as desired; main witnesses.json equals the reproduction/witnesses.json. Timing receipts and clocks are run-specific.",
+  "runtime": "3.9.6 (default, Aug 25 2026, 21:26:21) \n[Clang 21.0.0 (clang-2100.3.34.2)]",
+  "source_inputs": "See INPUT_PINS.json; exact authenticated lane15 closed packets and study seal required."
+}
