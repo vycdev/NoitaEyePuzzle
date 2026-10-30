@@ -1,0 +1,206 @@
+{
+  "status": "PASS",
+  "utc": "2026-10-30T14:27:00.061338+00:00",
+  "elapsed_seconds": 59.66033883392811,
+  "fixtures": [
+    {
+      "name": "states",
+      "rows": 2048,
+      "pairs": 1024,
+      "all_2000_draws_match": true,
+      "json_equal": true,
+      "markdown_equal": true
+    },
+    {
+      "name": "positive",
+      "rows": 2048,
+      "pairs": 1024,
+      "all_2000_draws_match": true,
+      "json_equal": true,
+      "markdown_equal": true
+    },
+    {
+      "name": "negative",
+      "rows": 2048,
+      "pairs": 1024,
+      "all_2000_draws_match": true,
+      "json_equal": true,
+      "markdown_equal": true
+    },
+    {
+      "name": "tie",
+      "rows": 2048,
+      "pairs": 1024,
+      "all_2000_draws_match": true,
+      "json_equal": true,
+      "markdown_equal": true
+    },
+    {
+      "name": "missing_arm",
+      "rows": 2047,
+      "pairs": 1023,
+      "all_2000_draws_match": true,
+      "json_equal": true,
+      "markdown_equal": true
+    },
+    {
+      "name": "empty_book",
+      "rows": 1876,
+      "pairs": 938,
+      "all_2000_draws_match": true,
+      "json_equal": true,
+      "markdown_equal": true
+    },
+    {
+      "name": "reversal",
+      "rows": 2048,
+      "pairs": 1024,
+      "all_2000_draws_match": true,
+      "json_equal": true,
+      "markdown_equal": true
+    },
+    {
+      "name": "boundary_passages",
+      "rows": 2048,
+      "pairs": 1024,
+      "all_2000_draws_match": true,
+      "json_equal": true,
+      "markdown_equal": true
+    },
+    {
+      "name": "boundary_extras",
+      "rows": 2048,
+      "pairs": 1024,
+      "all_2000_draws_match": true,
+      "json_equal": true,
+      "markdown_equal": true
+    },
+    {
+      "name": "boundary_closures",
+      "rows": 2048,
+      "pairs": 1024,
+      "all_2000_draws_match": true,
+      "json_equal": true,
+      "markdown_equal": true
+    },
+    {
+      "name": "boundary_noncommuting",
+      "rows": 2048,
+      "pairs": 1024,
+      "all_2000_draws_match": true,
+      "json_equal": true,
+      "markdown_equal": true
+    },
+    {
+      "name": "boundary_triangle_agreements",
+      "rows": 2048,
+      "pairs": 1024,
+      "all_2000_draws_match": true,
+      "json_equal": true,
+      "markdown_equal": true
+    },
+    {
+      "name": "boundary_conflict",
+      "rows": 2048,
+      "pairs": 1024,
+      "all_2000_draws_match": true,
+      "json_equal": true,
+      "markdown_equal": true
+    },
+    {
+      "name": "boundary_unknown",
+      "rows": 2048,
+      "pairs": 1023,
+      "all_2000_draws_match": true,
+      "json_equal": true,
+      "markdown_equal": true
+    },
+    {
+      "name": "boundary_double",
+      "rows": 2048,
+      "pairs": 1024,
+      "all_2000_draws_match": true,
+      "json_equal": true,
+      "markdown_equal": true
+    },
+    {
+      "name": "boundary_s2low",
+      "rows": 2048,
+      "pairs": 1024,
+      "all_2000_draws_match": true,
+      "json_equal": true,
+      "markdown_equal": true
+    },
+    {
+      "name": "boundary_s2high",
+      "rows": 2048,
+      "pairs": 1024,
+      "all_2000_draws_match": true,
+      "json_equal": true,
+      "markdown_equal": true
+    },
+    {
+      "name": "boundary_s2upper",
+      "rows": 2048,
+      "pairs": 1024,
+      "all_2000_draws_match": true,
+      "json_equal": true,
+      "markdown_equal": true
+    },
+    {
+      "name": "boundary_early",
+      "rows": 2048,
+      "pairs": 1024,
+      "all_2000_draws_match": true,
+      "json_equal": true,
+      "markdown_equal": true
+    },
+    {
+      "name": "boundary_next",
+      "rows": 2048,
+      "pairs": 1024,
+      "all_2000_draws_match": true,
+      "json_equal": true,
+      "markdown_equal": true
+    },
+    {
+      "name": "boundary_no_early",
+      "rows": 2048,
+      "pairs": 1023,
+      "all_2000_draws_match": true,
+      "json_equal": true,
+      "markdown_equal": true
+    },
+    {
+      "name": "boundary_no_next",
+      "rows": 2048,
+      "pairs": 1023,
+      "all_2000_draws_match": true,
+      "json_equal": true,
+      "markdown_equal": true
+    }
+  ],
+  "detected_identity_mutants": [
+    "source_hash",
+    "deck_hash",
+    "core_hash",
+    "book",
+    "language",
+    "strict_passage_floor",
+    "strict_early_floor",
+    "omitted_double_conjunct",
+    "arm_swap",
+    "trial_only_join"
+  ],
+  "additional_faults": [
+    "strict floor inequality",
+    "strict early inequality",
+    "omitted no-double conjunct",
+    "trial-only source join",
+    "arm reversal",
+    "per-packet denominator",
+    "unpaired bootstrap",
+    "wrong book weights"
+  ],
+  "notes": "All full-size fixtures derive flags from primitives; matched immutable source/deck/core identities checked. Fault demonstrations are primitive assertions; historical 16-carrier and four discovery controls recorded separately."
+}

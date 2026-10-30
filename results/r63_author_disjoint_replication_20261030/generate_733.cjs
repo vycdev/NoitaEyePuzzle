@@ -1,0 +1,9 @@
+'use strict';
+const fs=require('fs'),path=require('path'),crypto=require('crypto');
+const [jobPath,outPath,deadline]=process.argv.slice(2),jobs=JSON.parse(fs.readFileSync(jobPath)), norm=JSON.parse(fs.readFileSync(path.join(__dirname,'NORMALIZATION.json'))).books;
+const factory=path.join(__dirname,'generated','factory');process.env.NOITA_DATA_ROOT=factory+'/public';const W=require(factory+'/worker621.cjs');
+const loaded=require(factory+'/reused611/vendor/scripts/repetition_structure_20261029.cjs').load();
+for(let i=0;i<12;i++){const x=loaded[i],b=norm[i];if(x.book!==b.id||x.text.length!==b.normalized_characters||crypto.createHash('sha256').update(x.text).digest('hex')!==b.normalized_sha256||x.alphabet!==(b.language==='en'?'ABCDEFGHIJKLMNOPQRSTUVWXYZ ':'ABCDEFGHIJKLMNOPQRSTUVWXYZÄÖÅ '))throw Error('source normalization mismatch '+b.id);}
+const fd=fs.openSync(outPath,'wx'), fa=fs.openSync(outPath+'.attempts','wx');
+for(const j of jobs){if(Date.now()/1000>=Number(deadline))throw Error('awake deadline reserve');let t=Date.now();try{const {base,core}=W.base(j.trial,j.stage);if(base.book.id!==j.book||base.book.language!==j.language)throw Error('source selector mismatch');let packets=[];for(const id of ['R_6_3','K0'])packets.push(W.packet({...j,id,null:false,core_hash:crypto.createHash('sha256').update(JSON.stringify(core)).digest('hex')},base,core));for(const p of packets)fs.writeSync(fd,JSON.stringify(p)+'\n');fs.writeSync(fa,JSON.stringify({...j,status:'SUCCESS',structural_attempts:base.structural_attempts,rejections:base.rejections,rejected_plans:base.rejected_plans,key_attempts:base.key.attempts,core_attempts:core.core_attempts,seconds:(Date.now()-t)/1000})+'\n');}catch(e){fs.writeSync(fa,JSON.stringify({...j,status:'MISSING',error:String(e),seconds:(Date.now()-t)/1000})+'\n');}}
+fs.closeSync(fd);fs.closeSync(fa);

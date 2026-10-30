@@ -1,0 +1,6 @@
+import pathlib,json,time,datetime,numpy as np
+import consumer_733 as C,bootstrap_733 as B
+D=pathlib.Path(__file__).resolve().parent;F=D/'generated/fixture_states';rows=json.loads((F/'rows.json').read_text());plan=json.loads((F/'plan.json').read_text());ids={f"{r['trial']}:{r['id']}":{k:r[k] for k in ('source_hash','deck_hash','core_hash','key_hash')} for r in rows};pairs,missing=C.join(rows,plan,ids);assert not missing
+start=time.monotonic();x,n=B.draws(pairs,73320261030,audit=True);assert x['all_total'].shape==(2000,270);assert np.all(x['all_total'][:,:4].sum(axis=1)==1024);assert np.allclose((x['all_standardized'][:,2]-x['all_standardized'][:,1]),(x['all_standardized'][:,138]-x['all_standardized'][:,5] )*-1)
+np.savez_compressed(D/'generated/fixture_expanded_bootstrap.npz',**x)
+(D/'BOOTSTRAP_CONTROL_733.json').write_text(json.dumps({'status':'PASS','utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'seconds':time.monotonic()-start,'resamples':2000,'strata':len(n),'audit':'all primitive summary draws independently re-summed from sampled paired indices in chunks; states, J5, C5, S2, E8, 64 lag hits and opportunities for both arms and all scopes; p is recomputed'},indent=2)+'\n');print('expanded bootstrap PASS')

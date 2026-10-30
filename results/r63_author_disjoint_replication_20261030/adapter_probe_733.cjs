@@ -1,0 +1,2 @@
+'use strict';
+const fs=require('fs'),path=require('path');const [root,jobs,dest]=process.argv.slice(2);const plan=JSON.parse(fs.readFileSync(jobs));process.env.NOITA_DATA_ROOT=path.resolve(root,'public');const W=require(path.resolve(root,'worker621.cjs'));const out=fs.openSync(dest,'wx');for(const j of plan){const {base,core}=W.base(j.trial,j.stage);const packets=['R_6_3','K0'].map(id=>W.packet({...j,id,null:false},base,core));fs.writeSync(out,JSON.stringify({trial:j.trial,source:base,core,packets})+'\n');}fs.closeSync(out);
