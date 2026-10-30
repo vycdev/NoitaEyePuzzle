@@ -1,0 +1,335 @@
+{
+  "cases": [
+    {
+      "arm": "PORTAL41",
+      "case": "CANDIDATE",
+      "expected": "CANDIDATE",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|CANDIDATE|PORTAL41|{'Letter-dependent': 3, 'Heavy': -2, 'Context': -1}|\n|en|CANDIDATE|PORTAL41|{'Letter-dependent': 3, 'Heavy': -2, 'Context': -1}|\n|fi|CANDIDATE|PORTAL41|{'Letter-dependent': 3, 'Heavy': -2, 'Context': -1}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|PORTAL41|CANDIDATE|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|PORTAL41|CANDIDATE|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|PORTAL41|CANDIDATE|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "PORTAL41",
+      "case": "PARTIAL",
+      "expected": "PARTIAL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|PARTIAL|PORTAL41|{'Letter-dependent': 1, 'Heavy': -1}|\n|en|PARTIAL|PORTAL41|{'Letter-dependent': 1, 'Heavy': -1}|\n|fi|PARTIAL|PORTAL41|{'Letter-dependent': 1, 'Heavy': -1}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|PORTAL41|PARTIAL|8.881784197001252e-16 / 2.117582368135751e-22|0.5 [0.01487430790312868, 9.19136295833785]|\n|en|PORTAL41|PARTIAL|2.9802322387695312e-08 / 1.4551915228366852e-11|0.5 [0.001557946708545454, 37.954004819057296]|\n|fi|PORTAL41|PARTIAL|2.9802322387695312e-08 / 1.4551915228366852e-11|0.5 [0.001557946708545454, 37.954004819057296]|\n"
+    },
+    {
+      "arm": "PORTAL41",
+      "case": "MAP_LOSS",
+      "expected": "MAP_LOSS",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|MAP_LOSS|PORTAL41|{}|\n|en|MAP_LOSS|PORTAL41|{}|\n|fi|MAP_LOSS|PORTAL41|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|PORTAL41|MAP_LOSS|7.346839692639297e-40 / 1.7516230804060213e-46|INF [0.03823155606840805, 'INF']|\n|en|PORTAL41|MAP_LOSS|2.710505431213761e-20 / 1.3234889800848443e-23|INF [0.002882805956164202, 'INF']|\n|fi|PORTAL41|MAP_LOSS|2.710505431213761e-20 / 1.3234889800848443e-23|INF [0.002882805956164202, 'INF']|\n"
+    },
+    {
+      "arm": "PORTAL41",
+      "case": "FLOOR_TRADEOFF",
+      "expected": "FLOOR_TRADEOFF",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|FLOOR_TRADEOFF|PORTAL41|{}|\n|en|FLOOR_TRADEOFF|PORTAL41|{}|\n|fi|FLOOR_TRADEOFF|PORTAL41|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|PORTAL41|FLOOR_TRADEOFF|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|PORTAL41|FLOOR_TRADEOFF|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|PORTAL41|FLOOR_TRADEOFF|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "PORTAL41",
+      "case": "NONE",
+      "expected": "NONE",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NONE|PORTAL41|{'Heavy': 1, 'Unknown': -1}|\n|en|NONE|PORTAL41|{'Heavy': 1, 'Unknown': -1}|\n|fi|NONE|PORTAL41|{'Heavy': 1, 'Unknown': -1}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|PORTAL41|NONE|1.0 / 1.0|INF [0.03823155606840805, 'INF']|\n|en|PORTAL41|NONE|1.0 / 1.0|INF [0.002882805956164202, 'INF']|\n|fi|PORTAL41|NONE|1.0 / 1.0|INF [0.002882805956164202, 'INF']|\n"
+    },
+    {
+      "arm": "PORTAL41",
+      "case": "NULL_REACHES",
+      "expected": "NULL_REACHES",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NULL_REACHES|PORTAL41|{}|\n|en|NULL_REACHES|PORTAL41|{}|\n|fi|NULL_REACHES|PORTAL41|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|PORTAL41|NULL_REACHES|7.346839692639297e-40 / 1.0|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|PORTAL41|NULL_REACHES|2.710505431213761e-20 / 1.0|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|PORTAL41|NULL_REACHES|2.710505431213761e-20 / 1.0|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "PORTAL41",
+      "case": "FAILED_CONTROL",
+      "expected": "FAILED_CONTROL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|FAILED_CONTROL|PORTAL41|{}|\n|en|FAILED_CONTROL|PORTAL41|{}|\n|fi|FAILED_CONTROL|PORTAL41|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|PORTAL41|FAILED_CONTROL|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|PORTAL41|FAILED_CONTROL|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|PORTAL41|FAILED_CONTROL|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "PORTAL41",
+      "case": "UNPOWERED",
+      "expected": "UNPOWERED",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|UNPOWERED|PORTAL41|{}|\n|en|UNPOWERED|PORTAL41|{}|\n|fi|UNPOWERED|PORTAL41|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|PORTAL41|UNPOWERED|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|PORTAL41|UNPOWERED|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|PORTAL41|UNPOWERED|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "PORTAL41",
+      "case": "NO_COVARIANT_ARM",
+      "expected": "NO_COVARIANT_ARM",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NO_COVARIANT_ARM|PORTAL41|{}|\n|en|NO_COVARIANT_ARM|PORTAL41|{}|\n|fi|NO_COVARIANT_ARM|PORTAL41|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|PORTAL41|NO_COVARIANT_ARM|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|PORTAL41|NO_COVARIANT_ARM|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|PORTAL41|NO_COVARIANT_ARM|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "PORTAL41",
+      "case": "DOUBLES_KILL",
+      "expected": "DOUBLES_KILL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|DOUBLES_KILL|PORTAL41|{}|\n|en|DOUBLES_KILL|PORTAL41|{}|\n|fi|DOUBLES_KILL|PORTAL41|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|PORTAL41|DOUBLES_KILL|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|PORTAL41|DOUBLES_KILL|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|PORTAL41|DOUBLES_KILL|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "PORTAL41",
+      "case": "FLOOR_KILL",
+      "expected": "FLOOR_KILL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|FLOOR_KILL|PORTAL41|{}|\n|en|FLOOR_KILL|PORTAL41|{}|\n|fi|FLOOR_KILL|PORTAL41|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|PORTAL41|FLOOR_KILL|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|PORTAL41|FLOOR_KILL|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|PORTAL41|FLOOR_KILL|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "PORTAL41",
+      "case": "MAP_KILL",
+      "expected": "MAP_KILL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|MAP_KILL|PORTAL41|{}|\n|en|MAP_KILL|PORTAL41|{}|\n|fi|MAP_KILL|PORTAL41|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|PORTAL41|MAP_KILL|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|PORTAL41|MAP_KILL|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|PORTAL41|MAP_KILL|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "PORTAL41",
+      "case": "DESCRIPTIVE_ONLY",
+      "expected": "NONE",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NONE|PORTAL41|{'Heavy': 1, 'Unknown': -1}|\n|en|NONE|PORTAL41|{'Heavy': 1, 'Unknown': -1}|\n|fi|NONE|PORTAL41|{'Heavy': 1, 'Unknown': -1}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|PORTAL41|NONE|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|PORTAL41|NONE|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|PORTAL41|NONE|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "LATIN_SAFE",
+      "case": "CANDIDATE",
+      "expected": "CANDIDATE",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|CANDIDATE|LATIN_SAFE|{'Letter-dependent': 3, 'Heavy': -2, 'Context': -1}|\n|en|CANDIDATE|LATIN_SAFE|{'Letter-dependent': 3, 'Heavy': -2, 'Context': -1}|\n|fi|CANDIDATE|LATIN_SAFE|{'Letter-dependent': 3, 'Heavy': -2, 'Context': -1}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|LATIN_SAFE|CANDIDATE|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|LATIN_SAFE|CANDIDATE|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|LATIN_SAFE|CANDIDATE|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "LATIN_SAFE",
+      "case": "PARTIAL",
+      "expected": "PARTIAL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|PARTIAL|LATIN_SAFE|{'Letter-dependent': 1, 'Heavy': -1}|\n|en|PARTIAL|LATIN_SAFE|{'Letter-dependent': 1, 'Heavy': -1}|\n|fi|PARTIAL|LATIN_SAFE|{'Letter-dependent': 1, 'Heavy': -1}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|LATIN_SAFE|PARTIAL|8.881784197001252e-16 / 2.117582368135751e-22|0.5 [0.01487430790312868, 9.19136295833785]|\n|en|LATIN_SAFE|PARTIAL|2.9802322387695312e-08 / 1.4551915228366852e-11|0.5 [0.001557946708545454, 37.954004819057296]|\n|fi|LATIN_SAFE|PARTIAL|2.9802322387695312e-08 / 1.4551915228366852e-11|0.5 [0.001557946708545454, 37.954004819057296]|\n"
+    },
+    {
+      "arm": "LATIN_SAFE",
+      "case": "MAP_LOSS",
+      "expected": "MAP_LOSS",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|MAP_LOSS|LATIN_SAFE|{}|\n|en|MAP_LOSS|LATIN_SAFE|{}|\n|fi|MAP_LOSS|LATIN_SAFE|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|LATIN_SAFE|MAP_LOSS|7.346839692639297e-40 / 1.7516230804060213e-46|INF [0.03823155606840805, 'INF']|\n|en|LATIN_SAFE|MAP_LOSS|2.710505431213761e-20 / 1.3234889800848443e-23|INF [0.002882805956164202, 'INF']|\n|fi|LATIN_SAFE|MAP_LOSS|2.710505431213761e-20 / 1.3234889800848443e-23|INF [0.002882805956164202, 'INF']|\n"
+    },
+    {
+      "arm": "LATIN_SAFE",
+      "case": "FLOOR_TRADEOFF",
+      "expected": "FLOOR_TRADEOFF",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|FLOOR_TRADEOFF|LATIN_SAFE|{}|\n|en|FLOOR_TRADEOFF|LATIN_SAFE|{}|\n|fi|FLOOR_TRADEOFF|LATIN_SAFE|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|LATIN_SAFE|FLOOR_TRADEOFF|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|LATIN_SAFE|FLOOR_TRADEOFF|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|LATIN_SAFE|FLOOR_TRADEOFF|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "LATIN_SAFE",
+      "case": "NONE",
+      "expected": "NONE",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NONE|LATIN_SAFE|{'Heavy': 1, 'Unknown': -1}|\n|en|NONE|LATIN_SAFE|{'Heavy': 1, 'Unknown': -1}|\n|fi|NONE|LATIN_SAFE|{'Heavy': 1, 'Unknown': -1}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|LATIN_SAFE|NONE|1.0 / 1.0|INF [0.03823155606840805, 'INF']|\n|en|LATIN_SAFE|NONE|1.0 / 1.0|INF [0.002882805956164202, 'INF']|\n|fi|LATIN_SAFE|NONE|1.0 / 1.0|INF [0.002882805956164202, 'INF']|\n"
+    },
+    {
+      "arm": "LATIN_SAFE",
+      "case": "NULL_REACHES",
+      "expected": "NULL_REACHES",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NULL_REACHES|LATIN_SAFE|{}|\n|en|NULL_REACHES|LATIN_SAFE|{}|\n|fi|NULL_REACHES|LATIN_SAFE|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|LATIN_SAFE|NULL_REACHES|7.346839692639297e-40 / 1.0|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|LATIN_SAFE|NULL_REACHES|2.710505431213761e-20 / 1.0|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|LATIN_SAFE|NULL_REACHES|2.710505431213761e-20 / 1.0|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "LATIN_SAFE",
+      "case": "FAILED_CONTROL",
+      "expected": "FAILED_CONTROL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|FAILED_CONTROL|LATIN_SAFE|{}|\n|en|FAILED_CONTROL|LATIN_SAFE|{}|\n|fi|FAILED_CONTROL|LATIN_SAFE|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|LATIN_SAFE|FAILED_CONTROL|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|LATIN_SAFE|FAILED_CONTROL|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|LATIN_SAFE|FAILED_CONTROL|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "LATIN_SAFE",
+      "case": "UNPOWERED",
+      "expected": "UNPOWERED",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|UNPOWERED|LATIN_SAFE|{}|\n|en|UNPOWERED|LATIN_SAFE|{}|\n|fi|UNPOWERED|LATIN_SAFE|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|LATIN_SAFE|UNPOWERED|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|LATIN_SAFE|UNPOWERED|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|LATIN_SAFE|UNPOWERED|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "LATIN_SAFE",
+      "case": "NO_COVARIANT_ARM",
+      "expected": "NO_COVARIANT_ARM",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NO_COVARIANT_ARM|LATIN_SAFE|{}|\n|en|NO_COVARIANT_ARM|LATIN_SAFE|{}|\n|fi|NO_COVARIANT_ARM|LATIN_SAFE|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|LATIN_SAFE|NO_COVARIANT_ARM|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|LATIN_SAFE|NO_COVARIANT_ARM|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|LATIN_SAFE|NO_COVARIANT_ARM|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "LATIN_SAFE",
+      "case": "DOUBLES_KILL",
+      "expected": "DOUBLES_KILL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|DOUBLES_KILL|LATIN_SAFE|{}|\n|en|DOUBLES_KILL|LATIN_SAFE|{}|\n|fi|DOUBLES_KILL|LATIN_SAFE|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|LATIN_SAFE|DOUBLES_KILL|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|LATIN_SAFE|DOUBLES_KILL|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|LATIN_SAFE|DOUBLES_KILL|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "LATIN_SAFE",
+      "case": "FLOOR_KILL",
+      "expected": "FLOOR_KILL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|FLOOR_KILL|LATIN_SAFE|{}|\n|en|FLOOR_KILL|LATIN_SAFE|{}|\n|fi|FLOOR_KILL|LATIN_SAFE|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|LATIN_SAFE|FLOOR_KILL|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|LATIN_SAFE|FLOOR_KILL|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|LATIN_SAFE|FLOOR_KILL|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "LATIN_SAFE",
+      "case": "MAP_KILL",
+      "expected": "MAP_KILL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|MAP_KILL|LATIN_SAFE|{}|\n|en|MAP_KILL|LATIN_SAFE|{}|\n|fi|MAP_KILL|LATIN_SAFE|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|LATIN_SAFE|MAP_KILL|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|LATIN_SAFE|MAP_KILL|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|LATIN_SAFE|MAP_KILL|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "LATIN_SAFE",
+      "case": "DESCRIPTIVE_ONLY",
+      "expected": "NONE",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NONE|LATIN_SAFE|{'Heavy': 1, 'Unknown': -1}|\n|en|NONE|LATIN_SAFE|{'Heavy': 1, 'Unknown': -1}|\n|fi|NONE|LATIN_SAFE|{'Heavy': 1, 'Unknown': -1}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|LATIN_SAFE|NONE|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|LATIN_SAFE|NONE|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|LATIN_SAFE|NONE|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "EDGE_SUM",
+      "case": "CANDIDATE",
+      "expected": "CANDIDATE",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|CANDIDATE|EDGE_SUM|{'Unknown': 3, 'Heavy': -2, 'Letter-dependent': -1}|\n|en|CANDIDATE|EDGE_SUM|{'Unknown': 3, 'Heavy': -2, 'Letter-dependent': -1}|\n|fi|CANDIDATE|EDGE_SUM|{'Unknown': 3, 'Heavy': -2, 'Letter-dependent': -1}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|EDGE_SUM|CANDIDATE|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|EDGE_SUM|CANDIDATE|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|EDGE_SUM|CANDIDATE|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "EDGE_SUM",
+      "case": "PARTIAL",
+      "expected": "PARTIAL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|PARTIAL|EDGE_SUM|{'Unknown': 1, 'Heavy': -1}|\n|en|PARTIAL|EDGE_SUM|{'Unknown': 1, 'Heavy': -1}|\n|fi|PARTIAL|EDGE_SUM|{'Unknown': 1, 'Heavy': -1}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|EDGE_SUM|PARTIAL|8.881784197001252e-16 / 2.117582368135751e-22|0.5 [0.01487430790312868, 9.19136295833785]|\n|en|EDGE_SUM|PARTIAL|2.9802322387695312e-08 / 1.4551915228366852e-11|0.5 [0.001557946708545454, 37.954004819057296]|\n|fi|EDGE_SUM|PARTIAL|2.9802322387695312e-08 / 1.4551915228366852e-11|0.5 [0.001557946708545454, 37.954004819057296]|\n"
+    },
+    {
+      "arm": "EDGE_SUM",
+      "case": "MAP_LOSS",
+      "expected": "MAP_LOSS",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|MAP_LOSS|EDGE_SUM|{}|\n|en|MAP_LOSS|EDGE_SUM|{}|\n|fi|MAP_LOSS|EDGE_SUM|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|EDGE_SUM|MAP_LOSS|7.346839692639297e-40 / 1.7516230804060213e-46|INF [0.03823155606840805, 'INF']|\n|en|EDGE_SUM|MAP_LOSS|2.710505431213761e-20 / 1.3234889800848443e-23|INF [0.002882805956164202, 'INF']|\n|fi|EDGE_SUM|MAP_LOSS|2.710505431213761e-20 / 1.3234889800848443e-23|INF [0.002882805956164202, 'INF']|\n"
+    },
+    {
+      "arm": "EDGE_SUM",
+      "case": "FLOOR_TRADEOFF",
+      "expected": "FLOOR_TRADEOFF",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|FLOOR_TRADEOFF|EDGE_SUM|{}|\n|en|FLOOR_TRADEOFF|EDGE_SUM|{}|\n|fi|FLOOR_TRADEOFF|EDGE_SUM|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|EDGE_SUM|FLOOR_TRADEOFF|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|EDGE_SUM|FLOOR_TRADEOFF|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|EDGE_SUM|FLOOR_TRADEOFF|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "EDGE_SUM",
+      "case": "NONE",
+      "expected": "NONE",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NONE|EDGE_SUM|{'Heavy': 1, 'Unknown': -1}|\n|en|NONE|EDGE_SUM|{'Heavy': 1, 'Unknown': -1}|\n|fi|NONE|EDGE_SUM|{'Heavy': 1, 'Unknown': -1}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|EDGE_SUM|NONE|1.0 / 1.0|INF [0.03823155606840805, 'INF']|\n|en|EDGE_SUM|NONE|1.0 / 1.0|INF [0.002882805956164202, 'INF']|\n|fi|EDGE_SUM|NONE|1.0 / 1.0|INF [0.002882805956164202, 'INF']|\n"
+    },
+    {
+      "arm": "EDGE_SUM",
+      "case": "NULL_REACHES",
+      "expected": "NULL_REACHES",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NULL_REACHES|EDGE_SUM|{}|\n|en|NULL_REACHES|EDGE_SUM|{}|\n|fi|NULL_REACHES|EDGE_SUM|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|EDGE_SUM|NULL_REACHES|7.346839692639297e-40 / 1.0|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|EDGE_SUM|NULL_REACHES|2.710505431213761e-20 / 1.0|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|EDGE_SUM|NULL_REACHES|2.710505431213761e-20 / 1.0|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "EDGE_SUM",
+      "case": "FAILED_CONTROL",
+      "expected": "FAILED_CONTROL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|FAILED_CONTROL|EDGE_SUM|{}|\n|en|FAILED_CONTROL|EDGE_SUM|{}|\n|fi|FAILED_CONTROL|EDGE_SUM|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|EDGE_SUM|FAILED_CONTROL|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|EDGE_SUM|FAILED_CONTROL|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|EDGE_SUM|FAILED_CONTROL|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "EDGE_SUM",
+      "case": "UNPOWERED",
+      "expected": "UNPOWERED",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|UNPOWERED|EDGE_SUM|{}|\n|en|UNPOWERED|EDGE_SUM|{}|\n|fi|UNPOWERED|EDGE_SUM|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|EDGE_SUM|UNPOWERED|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|EDGE_SUM|UNPOWERED|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|EDGE_SUM|UNPOWERED|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "EDGE_SUM",
+      "case": "NO_COVARIANT_ARM",
+      "expected": "NO_COVARIANT_ARM",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NO_COVARIANT_ARM|EDGE_SUM|{}|\n|en|NO_COVARIANT_ARM|EDGE_SUM|{}|\n|fi|NO_COVARIANT_ARM|EDGE_SUM|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|EDGE_SUM|NO_COVARIANT_ARM|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|EDGE_SUM|NO_COVARIANT_ARM|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|EDGE_SUM|NO_COVARIANT_ARM|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "EDGE_SUM",
+      "case": "DOUBLES_KILL",
+      "expected": "DOUBLES_KILL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|DOUBLES_KILL|EDGE_SUM|{}|\n|en|DOUBLES_KILL|EDGE_SUM|{}|\n|fi|DOUBLES_KILL|EDGE_SUM|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|EDGE_SUM|DOUBLES_KILL|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|EDGE_SUM|DOUBLES_KILL|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|EDGE_SUM|DOUBLES_KILL|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "EDGE_SUM",
+      "case": "FLOOR_KILL",
+      "expected": "FLOOR_KILL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|FLOOR_KILL|EDGE_SUM|{}|\n|en|FLOOR_KILL|EDGE_SUM|{}|\n|fi|FLOOR_KILL|EDGE_SUM|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|EDGE_SUM|FLOOR_KILL|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|EDGE_SUM|FLOOR_KILL|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|EDGE_SUM|FLOOR_KILL|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "EDGE_SUM",
+      "case": "MAP_KILL",
+      "expected": "MAP_KILL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|MAP_KILL|EDGE_SUM|{}|\n|en|MAP_KILL|EDGE_SUM|{}|\n|fi|MAP_KILL|EDGE_SUM|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|EDGE_SUM|MAP_KILL|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|EDGE_SUM|MAP_KILL|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|EDGE_SUM|MAP_KILL|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "EDGE_SUM",
+      "case": "DESCRIPTIVE_ONLY",
+      "expected": "NONE",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NONE|EDGE_SUM|{'Heavy': 1, 'Unknown': -1}|\n|en|NONE|EDGE_SUM|{'Heavy': 1, 'Unknown': -1}|\n|fi|NONE|EDGE_SUM|{'Heavy': 1, 'Unknown': -1}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|EDGE_SUM|NONE|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|EDGE_SUM|NONE|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|EDGE_SUM|NONE|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "EDGE_FOLD",
+      "case": "CANDIDATE",
+      "expected": "CANDIDATE",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|CANDIDATE|EDGE_FOLD|{'Unknown': 3, 'Heavy': -2, 'Letter-dependent': -1}|\n|en|CANDIDATE|EDGE_FOLD|{'Unknown': 3, 'Heavy': -2, 'Letter-dependent': -1}|\n|fi|CANDIDATE|EDGE_FOLD|{'Unknown': 3, 'Heavy': -2, 'Letter-dependent': -1}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|EDGE_FOLD|CANDIDATE|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|EDGE_FOLD|CANDIDATE|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|EDGE_FOLD|CANDIDATE|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "EDGE_FOLD",
+      "case": "PARTIAL",
+      "expected": "PARTIAL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|PARTIAL|EDGE_FOLD|{'Unknown': 1, 'Heavy': -1}|\n|en|PARTIAL|EDGE_FOLD|{'Unknown': 1, 'Heavy': -1}|\n|fi|PARTIAL|EDGE_FOLD|{'Unknown': 1, 'Heavy': -1}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|EDGE_FOLD|PARTIAL|8.881784197001252e-16 / 2.117582368135751e-22|0.5 [0.01487430790312868, 9.19136295833785]|\n|en|EDGE_FOLD|PARTIAL|2.9802322387695312e-08 / 1.4551915228366852e-11|0.5 [0.001557946708545454, 37.954004819057296]|\n|fi|EDGE_FOLD|PARTIAL|2.9802322387695312e-08 / 1.4551915228366852e-11|0.5 [0.001557946708545454, 37.954004819057296]|\n"
+    },
+    {
+      "arm": "EDGE_FOLD",
+      "case": "MAP_LOSS",
+      "expected": "MAP_LOSS",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|MAP_LOSS|EDGE_FOLD|{}|\n|en|MAP_LOSS|EDGE_FOLD|{}|\n|fi|MAP_LOSS|EDGE_FOLD|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|EDGE_FOLD|MAP_LOSS|7.346839692639297e-40 / 1.7516230804060213e-46|INF [0.03823155606840805, 'INF']|\n|en|EDGE_FOLD|MAP_LOSS|2.710505431213761e-20 / 1.3234889800848443e-23|INF [0.002882805956164202, 'INF']|\n|fi|EDGE_FOLD|MAP_LOSS|2.710505431213761e-20 / 1.3234889800848443e-23|INF [0.002882805956164202, 'INF']|\n"
+    },
+    {
+      "arm": "EDGE_FOLD",
+      "case": "FLOOR_TRADEOFF",
+      "expected": "FLOOR_TRADEOFF",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|FLOOR_TRADEOFF|EDGE_FOLD|{}|\n|en|FLOOR_TRADEOFF|EDGE_FOLD|{}|\n|fi|FLOOR_TRADEOFF|EDGE_FOLD|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|EDGE_FOLD|FLOOR_TRADEOFF|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|EDGE_FOLD|FLOOR_TRADEOFF|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|EDGE_FOLD|FLOOR_TRADEOFF|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "EDGE_FOLD",
+      "case": "NONE",
+      "expected": "NONE",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NONE|EDGE_FOLD|{'Heavy': 1, 'Unknown': -1}|\n|en|NONE|EDGE_FOLD|{'Heavy': 1, 'Unknown': -1}|\n|fi|NONE|EDGE_FOLD|{'Heavy': 1, 'Unknown': -1}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|EDGE_FOLD|NONE|1.0 / 1.0|INF [0.03823155606840805, 'INF']|\n|en|EDGE_FOLD|NONE|1.0 / 1.0|INF [0.002882805956164202, 'INF']|\n|fi|EDGE_FOLD|NONE|1.0 / 1.0|INF [0.002882805956164202, 'INF']|\n"
+    },
+    {
+      "arm": "EDGE_FOLD",
+      "case": "NULL_REACHES",
+      "expected": "NULL_REACHES",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NULL_REACHES|EDGE_FOLD|{}|\n|en|NULL_REACHES|EDGE_FOLD|{}|\n|fi|NULL_REACHES|EDGE_FOLD|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|EDGE_FOLD|NULL_REACHES|7.346839692639297e-40 / 1.0|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|EDGE_FOLD|NULL_REACHES|2.710505431213761e-20 / 1.0|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|EDGE_FOLD|NULL_REACHES|2.710505431213761e-20 / 1.0|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "EDGE_FOLD",
+      "case": "FAILED_CONTROL",
+      "expected": "FAILED_CONTROL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|FAILED_CONTROL|EDGE_FOLD|{}|\n|en|FAILED_CONTROL|EDGE_FOLD|{}|\n|fi|FAILED_CONTROL|EDGE_FOLD|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|EDGE_FOLD|FAILED_CONTROL|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|EDGE_FOLD|FAILED_CONTROL|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|EDGE_FOLD|FAILED_CONTROL|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "EDGE_FOLD",
+      "case": "UNPOWERED",
+      "expected": "UNPOWERED",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|UNPOWERED|EDGE_FOLD|{}|\n|en|UNPOWERED|EDGE_FOLD|{}|\n|fi|UNPOWERED|EDGE_FOLD|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|EDGE_FOLD|UNPOWERED|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|EDGE_FOLD|UNPOWERED|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|EDGE_FOLD|UNPOWERED|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "EDGE_FOLD",
+      "case": "NO_COVARIANT_ARM",
+      "expected": "NO_COVARIANT_ARM",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NO_COVARIANT_ARM|EDGE_FOLD|{}|\n|en|NO_COVARIANT_ARM|EDGE_FOLD|{}|\n|fi|NO_COVARIANT_ARM|EDGE_FOLD|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|EDGE_FOLD|NO_COVARIANT_ARM|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|EDGE_FOLD|NO_COVARIANT_ARM|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|EDGE_FOLD|NO_COVARIANT_ARM|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "EDGE_FOLD",
+      "case": "DOUBLES_KILL",
+      "expected": "DOUBLES_KILL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|DOUBLES_KILL|EDGE_FOLD|{}|\n|en|DOUBLES_KILL|EDGE_FOLD|{}|\n|fi|DOUBLES_KILL|EDGE_FOLD|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|EDGE_FOLD|DOUBLES_KILL|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|EDGE_FOLD|DOUBLES_KILL|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|EDGE_FOLD|DOUBLES_KILL|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "EDGE_FOLD",
+      "case": "FLOOR_KILL",
+      "expected": "FLOOR_KILL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|FLOOR_KILL|EDGE_FOLD|{}|\n|en|FLOOR_KILL|EDGE_FOLD|{}|\n|fi|FLOOR_KILL|EDGE_FOLD|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|EDGE_FOLD|FLOOR_KILL|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|EDGE_FOLD|FLOOR_KILL|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|EDGE_FOLD|FLOOR_KILL|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "EDGE_FOLD",
+      "case": "MAP_KILL",
+      "expected": "MAP_KILL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|MAP_KILL|EDGE_FOLD|{}|\n|en|MAP_KILL|EDGE_FOLD|{}|\n|fi|MAP_KILL|EDGE_FOLD|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|EDGE_FOLD|MAP_KILL|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|EDGE_FOLD|MAP_KILL|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|EDGE_FOLD|MAP_KILL|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    },
+    {
+      "arm": "EDGE_FOLD",
+      "case": "DESCRIPTIVE_ONLY",
+      "expected": "NONE",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NONE|EDGE_FOLD|{'Heavy': 1, 'Unknown': -1}|\n|en|NONE|EDGE_FOLD|{'Heavy': 1, 'Unknown': -1}|\n|fi|NONE|EDGE_FOLD|{'Heavy': 1, 'Unknown': -1}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E likelihood ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|EDGE_FOLD|NONE|7.346839692639297e-40 / 1.7516230804060213e-46|0.25 [0.00986940135533233, 2.6700012192101092]|\n|en|EDGE_FOLD|NONE|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n|fi|EDGE_FOLD|NONE|2.710505431213761e-20 / 1.3234889800848443e-23|0.25 [0.0011231736965702014, 7.197020290721761]|\n"
+    }
+  ],
+  "exact_tail_cases": 153,
+  "frozen_row_order": [
+    "K0",
+    "PORTAL41",
+    "PORTAL41_NULL",
+    "LATIN_SAFE",
+    "LATIN_SAFE_NULL",
+    "EDGE_SUM",
+    "EDGE_SUM_NULL",
+    "EDGE_FOLD",
+    "EDGE_FOLD_NULL",
+    "K0_NULL",
+    "R_6_3",
+    "K0_INDEPENDENT"
+  ],
+  "rows_use_actual_arm_names": true,
+  "serialized_cases": 52,
+  "sign_flip_oracles": 4,
+  "status": "PASS"
+}

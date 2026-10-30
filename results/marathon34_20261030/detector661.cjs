@@ -1,0 +1,1 @@
+const fs=require('fs');const C=require('./reused611/vendor/results/marathon31_delayed_commit_20261030/detector.cjs');let text='';process.stdin.on('data',s=>text+=s);process.stdin.on('end',()=>process.stdout.write(JSON.stringify(JSON.parse(text).map(S=>C.detect(S).H))));

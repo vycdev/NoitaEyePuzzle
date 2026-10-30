@@ -1,0 +1,1 @@
+Main cohort: NOT_RUN_RULE_STOP; n=0 for PORTAL41, LATIN_SAFE, K0, own nulls and R_6_3. Both eligible arms hit the frozen pilot MAP_KILL; main counts, intervals and likelihood ratios are unmeasured. The pilot tables are descriptive selection data and do not substitute for a main result.

@@ -1,0 +1,135 @@
+{
+  "E": "corner AND R>=363,J>=111,M>=252",
+  "arms": [
+    "PORTAL41",
+    "LATIN_SAFE",
+    "EDGE_SUM",
+    "EDGE_FOLD"
+  ],
+  "cap_seconds": 14400,
+  "constants": {
+    "E8": 0.227,
+    "S2": 66,
+    "b": 110.904,
+    "occupancy": [
+      0.027777777777777776,
+      0.0763888888888889,
+      0.059027777777777776,
+      0.059027777777777776,
+      0.014756944444444444
+    ],
+    "passage_lengths": {
+      "25": 3,
+      "26": 1,
+      "27": 1,
+      "28": 8,
+      "30": 1,
+      "33": 3,
+      "34": 1
+    }
+  },
+  "corner": "five floors P>=18,X>=13,C>=69,NC>=119,T>=25; closure UNKNOWN or triangle conflict fails; S2 in[45,95],occupancy1..4<=6/144,occupancy5..8>=8/144",
+  "eligibility": "Zero doubles on all declared words; independent inverse-location encoder/decode agrees; covariance fixed relabelling after claimed s on declared arbitrary prefixes; s<=1; some isolated fork onset>2. A false claim is reported and arm barred, never repaired.",
+  "host": {
+    "EDGE_FOLD": "Unknown",
+    "EDGE_SUM": "Unknown",
+    "LATIN_SAFE": "Letter-dependent",
+    "PORTAL41": "Letter-dependent"
+  },
+  "lock": "Before statistics: any proper output-support subset at t mod p,1<=p<=12, or nontrivial block partition bars. Actual DICE24 and R_BATCH_SUM are positive controls; K0 negative. Finite witness saturation proves no periodic support lock. Guarded K0 uses exact physical output witnesses and all effective guard transpositions for the block proof.",
+  "main": {
+    "balance": "half EN/FI; three EN and six FI books balanced within language; deterministic stratified subset",
+    "base": 685200000,
+    "fallback": "drop R63 reference,halve nulls,then halve main in order until doubled component forecast fits; recompute whole-rule power",
+    "n": 4096,
+    "null_n": 1024,
+    "reference_n": 1024
+  },
+  "namespace": 685000000,
+  "next_largest_other": "Context for Letter-dependent host; Letter-dependent for Unknown host",
+  "pilot": {
+    "EN": 128,
+    "FI": 128,
+    "base": 685100000,
+    "instruments": "all64 predeclared null-subset blocks exact two-sided paired sign-flip on NC by integer subset-sum dynamic programming; p<=.05. R63 paired medianJ<-10; independentK0 must not trigger. Failure stops all.",
+    "n": 256,
+    "null_n": 64,
+    "selection": "kill doubles, joints0 with K0>=32, paired median J<-10 vsK0. Keep<=2 by most corners,ties medianJ,rank; always retain best unkilled nondeck. K0 independent draw report-only."
+  },
+  "power": {
+    "dependence": "simulate whole block categories with shared joint indicator; corner and E nested, E conditional within corner; independent arm/K0/null conditional on joint; include own-null subset paired exact test. Report Frechet extreme paired corner variants if useful, no weaker surrogate.",
+    "joint": 0.5,
+    "planning_K0_E": 0.0013,
+    "planning_K0_corner": 0.03,
+    "planning_arm_E": 0.007,
+    "planning_arm_corner": 0.14,
+    "planning_null_E": 0.0013,
+    "planning_null_corner": 0.03,
+    "rule": "all CANDIDATE conjunctions, exact binomial paired tests p<=.025; >=.80. If less, DESCRIPTIVE_ONLY cohort runs, verdict cannot exceed NONE.",
+    "samples": 100000,
+    "seed": 685090000,
+    "within_corner_RJM": "target centrally supported with probability1 in planning model"
+  },
+  "ranking": "Descending frozen rank_score, stable catalogue order. First4; if fewer than2 eligible, next4 once. Unselected catalogue laws are not executed.",
+  "refill": [
+    "PORTAL39",
+    "EDGE_REVERSE",
+    "LATIN_CONJUGATE",
+    "PORTAL_TWIN_EXIT"
+  ],
+  "repair_budget": {
+    "formatting_only": 3,
+    "logic_numerical": 1
+  },
+  "reserve_seconds": 1200,
+  "row_order": [
+    "K0",
+    "PORTAL41",
+    "PORTAL41_NULL",
+    "LATIN_SAFE",
+    "LATIN_SAFE_NULL",
+    "EDGE_SUM",
+    "EDGE_SUM_NULL",
+    "EDGE_FOLD",
+    "EDGE_FOLD_NULL",
+    "K0_NULL",
+    "R_6_3",
+    "K0_INDEPENDENT"
+  ],
+  "source": "Unchanged632 TB3/A+BE3 and all nine pinned books; source EDIT_NAMESPACE685000000. All sources paired by whole block; no source conditioning or change.",
+  "stage_limits_minutes": [
+    60,
+    45,
+    40
+  ],
+  "start": "2026-10-30T11:30:47+00:00",
+  "step": 685,
+  "target": {
+    "J": 111,
+    "M": 252,
+    "R": 363
+  },
+  "toy": "N7,N8,N9; A2; all binary words of lengths0..9; all distinct binary prefix pairs of lengths0..3 followed by every binary common word of length9. Fixed public actions, not all keys. Exact onset via reachable-site BFS to saturation. Periodic lock support witnessed by all binary motifs lengths1..8 repeated to144 ticks. Exhaustive partition invariance on all N-site set partitions when presentation is fixed actions.",
+  "validation": "Every E plus at least512 other distinct blocks including corners physically reencrypted/decoded;16 distinct balanced blocks all arms slow detector,floors,RJM;8 distinct balanced seed-regenerated blocks; independent null no-double/protected blocks; empty canonical rebuild of all tables.",
+  "verdict": "Apply owner text literally. NULL_REACHES if selected best has at least1corner and own null count>=arm count on same subset; zero tie NONE. Candidate corners>=7n/64,significantly aboveK0/full and ownnull/subset, joint>=K0-.05, E>=4 and E rate>=K0, within-corner central95 band contains each target coordinate. Partial joint gate, corner aboveK0,p<=.025,E>=2 and E rate>=K0. MapLoss samejoint/corner but E belowK0 or<2. FloorTradeoff corner aboveK0 but joint gate fails. Best arm chosen by highest maincorners,tiesmedianJ,frozenrank; otherarm outcomes separately.",
+  "verdict_order": [
+    "FAILED_CONTROL",
+    "UNPOWERED",
+    "NO_COVARIANT_ARM",
+    "DOUBLES_KILL(all)",
+    "FLOOR_KILL(all)",
+    "MAP_KILL(all)",
+    "NULL_REACHES",
+    "CANDIDATE",
+    "PARTIAL",
+    "MAP_LOSS",
+    "FLOOR_TRADEOFF",
+    "NONE"
+  ],
+  "weights": {
+    "CANDIDATE": "host+3,Heavy-2,next-largest other-1",
+    "NONE": "Heavy+1,Unknown-1",
+    "PARTIAL": "host+1,Heavy-1",
+    "others": "none"
+  }
+}

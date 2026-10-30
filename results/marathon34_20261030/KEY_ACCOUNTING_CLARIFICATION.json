@@ -1,0 +1,27 @@
+{
+  "EDGE_FOLD": {
+    "formal_mechanical_bits": 413.899301,
+    "public_actions_bits": 0,
+    "seed_naming_support_upper_bits": 32
+  },
+  "EDGE_SUM": {
+    "formal_mechanical_bits": 413.899301,
+    "public_actions_bits": 0,
+    "seed_naming_support_upper_bits": 32
+  },
+  "LATIN_SAFE": {
+    "action_seed_support_upper_bits": 32,
+    "formal_mechanical_bits": "log2(83!)+log2(number of legal safe perfect matchings), at most827.798602",
+    "naming_plus_action_seed_support_upper_bits": 64
+  },
+  "PORTAL41": {
+    "formal_mechanical_bits": 413.899301,
+    "public_actions_bits": 0,
+    "seed_naming_support_upper_bits": 32
+  },
+  "deduced_bits_everywhere": 0,
+  "explanation": "The original blanket 0-extra-action-bits column incorrectly treated LATIN_SAFE S as fixed public data although it varies with trial. This corrects catalogue accounting only; no mechanism, source, seed, output, statistic or verdict is repaired or regraded.",
+  "frozen_menu_retained": true,
+  "other_menu_corrections": "LATIN_CONJUGATE,PAIRING_BCH,VOICER_PATCH inherit the LATIN_SAFE variable action key. PAIRING_AVOID has at most A*log2(83!) action bits in addition to naming; its unexecuted seed support is not certified.",
+  "status": "DELIVERY_ACCOUNTING_CLARIFICATION"
+}

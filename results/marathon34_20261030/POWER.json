@@ -1,0 +1,31 @@
+{
+  "Monte_Carlo_exact95": [
+    0.9982616544780097,
+    0.9987486948732718
+  ],
+  "component_passes": {
+    "E_gate": 99999,
+    "band_gate": 99852,
+    "corner_and_tests": 100000,
+    "joint_gate": 100000
+  },
+  "coordinate_model": "Perfectly correlated R/J/M=T+1 for E and T-1 for nonE corners; band inclusion is counted, not assumed.",
+  "dependence": "Independent arm/K0 categories with exact nested corner/E/joints; shared arm across both paired tests. Whole groups independent. Conditional planning power, not universal worst-case dependence power.",
+  "n": 4096,
+  "null_n": 1024,
+  "planning": {
+    "K0_E": 0.0013,
+    "K0_corner": 0.03,
+    "K0_joint": 0.5,
+    "arm_E": 0.007,
+    "arm_corner": 0.14,
+    "arm_joint": 0.5,
+    "null_corner": 0.03
+  },
+  "power": 0.99852,
+  "simulations": 100000,
+  "status": "PASS",
+  "successes": 99852,
+  "weights": "No theorem or power weight",
+  "whole_rule": "Count threshold, exact paired p<=.025 againstK0 and ownnull subset, joint-.05, E>=4/rate, central95 three coordinate bands all included. Null veto implied absent by paired superiority. No marginal-test proxy."
+}
