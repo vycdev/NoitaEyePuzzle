@@ -1,13 +1,25 @@
 [
   {
-    "logic_fix": 1,
-    "utc": "2026-10-30T15:34:42.295485+00:00",
+    "all64_legal_plants_both_SAT": true,
     "before_pilot_or_B_Eye": true,
-    "failed_expectation": "The no-reset wrong consumer should change within-body equality patterns. It changed none.",
     "cause": "A common left permutation at a body start cancels from every within-body site equality; that comparator cannot detect no-reset.",
+    "failed_expectation": "The no-reset wrong consumer should change within-body equality patterns. It changed none.",
     "fix": "Execute the real no-reset physical consumer and compare its entire emitted ciphertext against the planted ciphertext, including body resets. Same exact-byte expectation for wrong composition and reader+1.",
     "legal_key_excluded": false,
+    "logic_fix": 1,
     "solver_wrong_value": false,
-    "all64_legal_plants_both_SAT": true
+    "utc": "2026-10-30T15:34:42.295485+00:00"
+  },
+  {
+    "cause": "The constructor limits its distinct-later-action check to N83.",
+    "failed_expectation": "Two degenerate N11 A4 cells were classified as illegal and omitted by the original exhaustive-control enumerator.",
+    "fix": "Include both bits in both omitted cells; exhaust1024additional word/key cases and30exact pattern fixtures in both unchanged encoders. Original receipts remain historical.",
+    "gate_credit": 0,
+    "legal_key_excluded_by_relaxation": false,
+    "logic_fix": 2,
+    "post_pilot_before_any_B_Eye": true,
+    "power_verdict_unchanged": "RELAXATION_WEAK",
+    "solver_wrong_value": false,
+    "utc": "2026-10-30T15:56:24.614793+00:00"
   }
 ]

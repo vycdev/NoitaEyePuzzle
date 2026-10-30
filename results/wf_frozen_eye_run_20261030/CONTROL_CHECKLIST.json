@@ -51,6 +51,12 @@
     }
   ],
   "logic_fix_limit": 2,
+  "post_pilot_addendum": {
+    "done": true,
+    "no_retrospective_gate_credit": true,
+    "receipt": "TOY_SCOPE_ADDENDUM_B.json, CONTROLS_B_COMPLETED.json, REPAIR_LOG_B.json",
+    "timing": "after failed power pilot; before any B Eye use"
+  },
   "power_stop": "Require90% per cell, hence4of4 planned blocks. After complete matched block stop if maximum final share in any cell is below90%; unstarted NOT_RUN. Both encoders45s. No stronger-gap retry and no B Eye after failure.",
   "status": "ALL_DONE_WITH_RECEIPTS_BEFORE_PILOT",
   "third_wrong_value": "FAILED_CONTROL"
