@@ -1,0 +1,15 @@
+{
+  "stage": 2,
+  "sizes": {"N": [6,7,8,9], "A": [2,3,4]},
+  "key_prior": "Uniform tuples (q,b_0,...,b_A-1), q in 0..N-1 and b_a in {0,1}; all N*2^A named keys enumerated. This is a restricted toy key family, not uniform over S_N action banks. Initial face naming quotiented by exact relabelling symmetry.",
+  "tape": "x=(a+j*(b_a+1)) mod N; y=x+1+((a+j+b_a) mod (N-1)) mod N, j=0..7. U=rotation(q) composed with first k swaps; full8 actions use deterministic positional ejection of current read face.",
+  "arms": ["K0/core8", "LF4/core1", "LF4/core2", "LF4/TC8", "AS/lag2", "AS/lag3"],
+  "fork": "One different token, 0 vs 1, followed by eight iid uniform common tokens; every A^8 word enumerated for every key.",
+  "support": "Emission occupancy over final five common tokens (first three flushed); exact marginal law plus equality-kernel-aligned conditional mean. No claim every common-input window is a detected passage.",
+  "toy_lateness": "Ratio expected equal outputs in common ticks 1..2 over ticks 1..8; full-size analogy 1..8 over 1..32, not identical distributions.",
+  "rho": "within final-five window, fraction of four noninitial ticks repeating a face within preceding two ticks; full-size analogy rho8",
+  "validation": "100000 independent uniform key/common-word draws per cell, independently written inverse-site simulator; support mean, rho mean and lateness ratio each within 3 estimated standard errors; any miss is FAILED_CONTROL, never reseeded.",
+  "seed": 397000001,
+  "fit_eligible": [0,1,3],
+  "not_universal": "This finite family cannot imply exclusion of every deck mechanism. General recurrence in THEORY applies to arbitrary frozen keys."
+}

@@ -1,0 +1,214 @@
+{
+  "verdict": "FRONTIER_ADMITS",
+  "published": {
+    "E8_max": 0.227,
+    "S2": 66,
+    "floors": {
+      "passages": 18,
+      "extras": 13,
+      "max_offsets": 4,
+      "closures": 69,
+      "noncommuting": 119,
+      "triangle_support": 25
+    }
+  },
+  "heldout_hits": 8,
+  "heldout_arms": 8,
+  "decomposition": {
+    "LF4_step370_main": {
+      "total_pairs": 32,
+      "positive_pairs": 29,
+      "zero_pairs": 3,
+      "log_support": -0.08397490542003237,
+      "log_length": -0.10328096038919866,
+      "log_density": 0.019306054969166292,
+      "length_share": 1.229902670001231,
+      "density_share": -0.22990267000123105,
+      "scope": "exploratory: Stage1 power failed; selected best triangles; signed shares may exceed 100% when the other component compensates"
+    },
+    "autokey_step386_pilot": {
+      "total_pairs": 32,
+      "positive_pairs": 23,
+      "zero_pairs": 9,
+      "log_support": -0.09288793691185161,
+      "log_length": -0.15557773506463,
+      "log_density": 0.06268979815277836,
+      "length_share": 1.674897088222225,
+      "density_share": -0.6748970882222247,
+      "scope": "exploratory: Stage1 power failed; selected best triangles; signed shares may exceed 100% when the other component compensates"
+    }
+  },
+  "length_parameter_table": [
+    {
+      "L": 25,
+      "required_density": 1.0,
+      "exact_overlap_rho_all_history_max": 0.0,
+      "necessary_overlap_rho8_max": 0.0,
+      "nominal_fitted_rho8_max": -0.30407966865770786,
+      "lower15_fitted_rho8_max": -0.9132935572668303,
+      "feasible_in_exact_occupancy": true
+    },
+    {
+      "L": 28,
+      "required_density": 0.8928571428571429,
+      "exact_overlap_rho_all_history_max": 0.1111111111111111,
+      "necessary_overlap_rho8_max": 0.1111111111111111,
+      "nominal_fitted_rho8_max": 0.011830174265040535,
+      "lower15_fitted_rho8_max": -0.5416349185341859,
+      "feasible_in_exact_occupancy": true
+    },
+    {
+      "L": 30,
+      "required_density": 0.8333333333333334,
+      "exact_overlap_rho_all_history_max": 0.1724137931034483,
+      "necessary_overlap_rho8_max": 0.1724137931034483,
+      "nominal_fitted_rho8_max": 0.187014187542016,
+      "lower15_fitted_rho8_max": -0.3355360793848027,
+      "feasible_in_exact_occupancy": true
+    },
+    {
+      "L": 32,
+      "required_density": 0.78125,
+      "exact_overlap_rho_all_history_max": 0.22580645161290322,
+      "necessary_overlap_rho8_max": 0.22580645161290322,
+      "nominal_fitted_rho8_max": 0.3400619206717158,
+      "lower15_fitted_rho8_max": -0.1554799227616255,
+      "feasible_in_exact_occupancy": true
+    },
+    {
+      "L": 34,
+      "required_density": 0.7352941176470589,
+      "exact_overlap_rho_all_history_max": 0.2727272727272727,
+      "necessary_overlap_rho8_max": 0.2727272727272727,
+      "nominal_fitted_rho8_max": 0.4748815716507116,
+      "lower15_fitted_rho8_max": 0.003131431331309997,
+      "feasible_in_exact_occupancy": true
+    },
+    {
+      "L": 40,
+      "required_density": 0.625,
+      "exact_overlap_rho_all_history_max": 0.38461538461538464,
+      "necessary_overlap_rho8_max": 0.38461538461538464,
+      "nominal_fitted_rho8_max": 0.7973261813313361,
+      "lower15_fitted_rho8_max": 0.38247803095557414,
+      "feasible_in_exact_occupancy": true
+    }
+  ],
+  "overlap_length_scope": "Actual Eye overlap lengths are not in the authorized scalar allowlist; they were not read or inferred from arrays. Placement is conditional on L, with the universal floor requirement L>=25. Table lengths are synthetic design examples, not claimed Eye measurements.",
+  "design": "Require a guaranteed aligned window L>=32 with >=25 distinct visited faces, equivalently window rho31<=7/31 for L=32; rho8<=7/31 is necessary but not sufficient. Preserve a read orbit >=25 and control repeats at ALL lags up to L-1, while arranging post-fork relative fixed faces outside the early window. No history-dependent reader is required by the witness.",
+  "period9_control": {
+    "length": 32,
+    "rho8": 0.0,
+    "support": 9,
+    "conclusion": "Even rho8=0 does not ensure 25 distinct faces; long-lag revisits must be controlled."
+  },
+  "ablation": [
+    {
+      "arm": "TC4",
+      "model": "B_only",
+      "relative_error": 0.07788427312014745,
+      "hit": true
+    },
+    {
+      "arm": "TC4",
+      "model": "drop_E_without_refit",
+      "relative_error": 0.06167827039469387,
+      "hit": true
+    },
+    {
+      "arm": "TC5",
+      "model": "B_only",
+      "relative_error": 0.0741633365846821,
+      "hit": true
+    },
+    {
+      "arm": "TC5",
+      "model": "drop_E_without_refit",
+      "relative_error": 0.05804749384136754,
+      "hit": true
+    },
+    {
+      "arm": "TC6",
+      "model": "B_only",
+      "relative_error": 0.06162273963875564,
+      "hit": true
+    },
+    {
+      "arm": "TC6",
+      "model": "drop_E_without_refit",
+      "relative_error": 0.042537430902325646,
+      "hit": true
+    },
+    {
+      "arm": "TC7",
+      "model": "B_only",
+      "relative_error": 0.0661125829897663,
+      "hit": true
+    },
+    {
+      "arm": "TC7",
+      "model": "drop_E_without_refit",
+      "relative_error": 0.05135854405327944,
+      "hit": true
+    },
+    {
+      "arm": "AS8",
+      "model": "B_only",
+      "relative_error": 0.03751321987079381,
+      "hit": true
+    },
+    {
+      "arm": "AS8",
+      "model": "drop_E_without_refit",
+      "relative_error": 0.018474562141805095,
+      "hit": true
+    },
+    {
+      "arm": "LC8",
+      "model": "B_only",
+      "relative_error": 0.023283096140370718,
+      "hit": true
+    },
+    {
+      "arm": "LC8",
+      "model": "drop_E_without_refit",
+      "relative_error": 0.0356970825473415,
+      "hit": true
+    },
+    {
+      "arm": "EQ8",
+      "model": "B_only",
+      "relative_error": 0.04660840394320487,
+      "hit": true
+    },
+    {
+      "arm": "EQ8",
+      "model": "drop_E_without_refit",
+      "relative_error": 0.035879753040388374,
+      "hit": true
+    },
+    {
+      "arm": "CW8",
+      "model": "B_only",
+      "relative_error": 0.035307639943856994,
+      "hit": true
+    },
+    {
+      "arm": "CW8",
+      "model": "drop_E_without_refit",
+      "relative_error": 0.02181800517336474,
+      "hit": true
+    }
+  ],
+  "ablation_hits": {
+    "B_only": 8,
+    "drop_E_without_refit": 8
+  },
+  "cautions": [
+    "The frozen frontier is a modest density predictor conditional on an existing triangle and L. It is not a universal inequality or an existence predictor.",
+    "The successful \u00b115% grade is too permissive to establish a necessary lateness effect: inspect the post-test ablations.",
+    "No source/key prior or eight-arm empirical test can justify universal fixed-action-length exclusion; explicit fixed8 counterexamples refute that conclusion.",
+    "S2 and the other five structure floors are not outputs of this density law. The three-body counterexample is not a nine-body Eye model.",
+    "Source-side heavy repetition with plain K0 escapes any mandatory tradeoff by traversing a long read orbit; its natural-source probability is unmeasured."
+  ]
+}

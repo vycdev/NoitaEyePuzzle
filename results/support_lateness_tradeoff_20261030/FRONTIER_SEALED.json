@@ -1,0 +1,38 @@
+{
+  "form": "delta_hat = B(N,L) * (c0 + cE*E + cR*rho); B=[N-(N-1)*((N-2)/(N-1))^(L-1)]/L",
+  "coefficients": [
+    1.0267089262004112,
+    0.05945024870796014,
+    -0.3304194396744656
+  ],
+  "tolerance_relative": 0.15,
+  "prediction_clipping": "none",
+  "fit": "unweighted OLS over 36 exact K0/core8, LF4/core1 and LF4/TC8 cells only; numerical mean support, rho2 within final-five suffix, E2of8. No full-size fits, no nonlinear feature selection.",
+  "toy_alias": "LF4 denotes the reader; core1 is its low-core toy dose; TC8 denotes its full eight-swap core. Historical full-size LF4 is TC8.",
+  "toy_training_rmse": 0.01072986073444643,
+  "toy_training_max_relative_error": 0.023232716882467933,
+  "toy_file": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/support_lateness_tradeoff_20261030/TOY_CELLS.jsonl",
+    "bytes": 47206,
+    "sha256": "b9ae0fa58dcb5b2bceededed3a0d85decddfc159e15430148a4367b4ef9e4b59"
+  },
+  "code": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/support_lateness_tradeoff_20261030/freeze_frontier397.py",
+    "bytes": 2319,
+    "sha256": "4c9c80a09a24ec2530568dc2f34ef6231dcaecc3210efe1fa8b851c5d8ddef6f"
+  },
+  "heldout": [
+    "381/main/TC4",
+    "381/main/TC5",
+    "381/main/TC6",
+    "381/main/TC7",
+    "386/pilot/AS8",
+    "386/pilot/LC8",
+    "386/pilot/EQ8",
+    "386/pilot/CW8"
+  ],
+  "rule": "For each named arm, predict each group with a triangle, using its N=83, L, E8 and whole-body rho8; compare median observed positive-triangle delta to median delta_hat. Hit if relative absolute difference <=.15. Zero-triangle groups excluded from density, recorded separately; support and no-triangle rates retained. PASS >=6/8. Own-null arm medians are a separately reported diagnostic with no effect on grade.",
+  "exposure": "Stage1 has already described these saved data as explicitly requested. This is a sealed toy-only transfer test, not a blind fresh validation.",
+  "scope": "Finite-ensemble predictive relation only. No universal fixed-action-length exclusion follows, even if 8/8 hit.",
+  "utc": "2026-10-30T00:43:47.559454+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "inherited_TMPDIR": "/var/folders/hm/mnf_m3g51_d_r70bwck_8pl40000gn/T/",
+  "issue": "Initial clang invocations inherited the system temporary directory; compiler intermediates may have been created outside the requested repository-local generated area. No external temporary file paths were inspected or persistent output intentionally written there.",
+  "correction": "common397 now sets TMPDIR, XDG_CACHE_HOME and CLANG_MODULE_CACHE_PATH to owned generated paths before every serial child invocation; reproduction commands specify the same. Final verification is repeated with these settings.",
+  "scientific_changes": false
+}
