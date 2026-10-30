@@ -1,0 +1,5 @@
+# Control failures and stop
+
+Two sequential attempts failed the same assertion in `fixtures`, before pilot or main. Both raised `AssertionError` at the full-832 synthetic consumer assertion `len(hits)==1 and (hits[0]['start'],hits[0]['end'])==(2,12)`. The first attempt constructed every role as zero (`S=[[0]*n for n in LENS]`). The sole fix changed the construction to distinct role labels (`S=[[x]*n for x,n in enumerate(LENS)]; S[1][0]=0`); the resulting second attempt still raised the same assertion. This file and the current source preserve the initial line, fix and failed assertion. The actual hit lists were not printed, so the remaining cause is not established. The user directed a repeat failure to stop dependent stages; no third attempt was made.
+
+Earlier assertions in that function passed on both attempts: literal run lengths 10–14, the inclusive window boundary, truncation, zero and identical prefix, and a no-return example. This does not establish all required control coverage. The physical fixture and fault-injection suite, actual failure-state writer rehearsals, pilot and main were not completed.
