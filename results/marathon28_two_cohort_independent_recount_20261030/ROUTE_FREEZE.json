@@ -1,0 +1,39 @@
+{
+  "files": {
+    "INPUT_SEALS.json": {
+      "bytes": 2196,
+      "sha256": "53c31099de1b54da9c635c2e6efc293d2e33bc4108e0e99f91248c97ff3be3ed"
+    },
+    "PREPARATION.json": {
+      "bytes": 540,
+      "sha256": "59802504fa2a623a731f3c6cbd8d85a910b8e3e3962e35aa71003e83bd1c78fb"
+    },
+    "controls491.py": {
+      "bytes": 6181,
+      "sha256": "2598b87e0a06526d5c05c5ce95ae3d93fe37115c0e14c7512623cd5c97c62524"
+    },
+    "execute491.py": {
+      "bytes": 4170,
+      "sha256": "4e5fc6f6be43f0eb514213a9e3baf881ab522642ff682680d11753186acb3770"
+    },
+    "recount491.py": {
+      "bytes": 4852,
+      "sha256": "1ddafca2de9f75287fdeed33e70ad0b991a63574c6a2a8879f3567823f9c387a"
+    },
+    "route491.py": {
+      "bytes": 5277,
+      "sha256": "38d628be09281537edcfe3d913075e878d2e34588779a144b22d2f5bef29121d"
+    },
+    "shared_graph491.py": {
+      "bytes": 3122,
+      "sha256": "a84bae32d412e0127ef784b8e21bdc29ed6bb8a25a091bb028402ad756dada83"
+    }
+  },
+  "notes": "Graph certificates calculated by pinned copy of producer structure_count, separately serialized; scorer independently checks supplied H and independently computes returns and histograms.",
+  "rules": {
+    "amended": "same except null partial OR",
+    "original": "double kill; null full AND original joint >=1; original partial OR; full candidate else partial",
+    "undefined_E8": "threshold fails; cohort median undefined if any group undefined"
+  },
+  "utc": "2026-10-30T04:51:55Z"
+}

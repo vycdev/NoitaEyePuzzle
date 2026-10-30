@@ -1,0 +1,7 @@
+# Preparation correction after pilot
+
+`PREPARATION.json` was written as PASS before the pilot. That status is incorrect. The delayed-return/floor-loss experiment invokes `score` on the planted packets in memory, 32 times; its floor-rich and floor-loss packets were not serialized and passed through projection, aggregation, producer comparison and renderer. The separate 384-row empty rebuild uses serialized packets but does not carry that floor-loss plant through the complete route. The artificial mutation check also does not establish that a deliberately rehashed wrong numerical prose artifact is rejected by a producer-prose semantic comparator. The pilot was therefore opened despite incomplete required preparation. No later test can make this a pre-pilot control. The owner-directed stop rule prohibits proceeding to census; the pilot match is descriptive only.
+
+The timestamp string in ROUTE_FREEZE.json was entered manually as 04:51:55Z; the actual freeze command was executed immediately before the pilot command, after the 04:52:06Z clock check. Treat the time string as erroneous, not as evidence for that exact second. The seal hashes identify the route actually executed. No producer main summaries were opened by this recount.
+
+After the pilot, a trailing blank line was removed from `shared_graph491.py` solely to satisfy the whitespace check. The exact frozen bytes remain at ignored `generated/shared_graph491_frozen.py` and match ROUTE_FREEZE; executable statements are unchanged.
