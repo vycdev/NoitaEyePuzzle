@@ -13632,3 +13632,19 @@ The synthetic dose pilot stopped because the random-key control passed all six s
 |---|---|---|
 |Replacing OR10/AP10 aperture actions by random K0 actions may reach lateE8 and lowS2 together.|Seven levels per path,8matched4EN/4FI groups each, own block-preserving nulls, frozen406 pipeline.|UNCLEAR / PILOT_STOP: K0E8=.323928,S2=79,joint1/8; required≥2/8. Endpoints separate in both metrics. No fresh main authorized.|
 |Shared plaintext drives excess aperture returns.|Saved406 physical state / token attribution.|OR/AP excessS2=3308/3154; equal-token contribution3360/3187, unequal-token−52/−33. S2 has no within-body terms.|
+
+
+<!-- step408 rebase administrative fold: step414_IDEAS_ROWS.md; sha256:f428460ea458b40de2b4fab0f7d7f395f0d3ece4f6b77c4e252e5a6a37a431e7 -->
+
+| 414 | Independent saved K0 joint-corner recount | INCOMPLETE | Eight pilot records agree with producer lag counts/S2/E8; both new reducers agree on hit and opportunity cells. Full recount stopped because the pre-pilot comparison/report corruption rehearsal and complete timed forecast were not established. |
+
+The saved eight-record pilot matched the earlier lag counts, but the required pre-pilot end-to-end checks were incomplete, so no full independent recount was performed. For a hypothetical zero in 32 trials per language, the exact upper endpoint is 0.108881 per language for simultaneous 95% coverage within one arm, or 0.127976 with Bonferroni coverage across both arms and languages.
+
+
+<!-- step408 rebase administrative fold: step418_IDEAS_ROWS.md; sha256:d9d948e9b2f0e7bdd70d71f7018cc1717ab2bcc11f8b98a941312b18793738d8 -->
+
+| Step | Tier | Test | Result | Receipt |
+|---|---|---|---|---|
+| 418 | 1 | Fresh independent N9 replication of frozen v4 | INCOMPLETE before pilot. Sixteen artificial physical controls and the compressed-bootstrap check passed; provisional 8+4 finalizer sensitivity checks passed. Required end-to-end and finite adversarial controls remain unfinished, so no pilot, main cohort, recovery result, or gate credit. | [report](N9_V4_FRESH_INDEPENDENT_REPLICATION_20261030.md) |
+
+The copied solver kernels compile and basic independent physical checks pass on sixteen artificial packets. The replication itself has not started because its required pre-pilot controls and full reconstruction route remain incomplete.

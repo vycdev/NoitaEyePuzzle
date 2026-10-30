@@ -1,3 +1,0 @@
-| 414 | Independent saved K0 joint-corner recount | INCOMPLETE | Eight pilot records agree with producer lag counts/S2/E8; both new reducers agree on hit and opportunity cells. Full recount stopped because the pre-pilot comparison/report corruption rehearsal and complete timed forecast were not established. |
-
-The saved eight-record pilot matched the earlier lag counts, but the required pre-pilot end-to-end checks were incomplete, so no full independent recount was performed. For a hypothetical zero in 32 trials per language, the exact upper endpoint is 0.108881 per language for simultaneous 95% coverage within one arm, or 0.127976 with Bonferroni coverage across both arms and languages.
