@@ -1,0 +1,53 @@
+{
+  "correction": "W1 run positions 2..12 initialized to zero; original fix only changed other roles",
+  "faults": {
+    "guard": {
+      "correct": 82,
+      "differences": 1,
+      "fault": 29,
+      "first_tick": 5,
+      "trial": 598100202
+    },
+    "history": {
+      "correct": 67,
+      "differences": 95,
+      "fault": 15,
+      "first_tick": 1,
+      "trial": 598100202
+    },
+    "immediate": {
+      "correct": 9,
+      "differences": 91,
+      "fault": 70,
+      "first_tick": 3,
+      "trial": 597100005
+    },
+    "reversed_composition": {
+      "count": 1,
+      "first_tick": 68
+    }
+  },
+  "full_shape_scanners_and_consumer": "PASS, 832 packets, one planted interval",
+  "physical_instrument": "598100202 direct/inverse all 113 ticks",
+  "prior_failure": "FAILED_CONTROLS.md",
+  "relative_examples": {
+    "different_sites_equal_outputs": [
+      0,
+      1
+    ],
+    "equal_deck_different_history": true,
+    "fixed_site": 2,
+    "moved_site": 0
+  },
+  "status": "PASS",
+  "tiny_key": "outputs [0,2], sites [0,1]; five-card LF4 hand-enumerated witnesses in run657.py",
+  "window_and_cross_pair": "PASS",
+  "writer_statuses": [
+    "EMPTY",
+    "PASS",
+    "DISCREPANCY",
+    "MISSING_INPUT",
+    "FAILED_CONTROL",
+    "BUDGET_STOP"
+  ]
+}

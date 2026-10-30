@@ -70,7 +70,7 @@ def fixtures():
  packets=[]
  for i in range(832):
   S=[[x]*n for x,n in enumerate(LENS)]; S[1][0]=0; S[1][1]=1
-  if i==0:S[1][13:]=[1]*(LENS[1]-13)
+  if i==0:S[1][2:13]=[0]*11; S[1][13:]=[1]*(LENS[1]-13)
   else:S[1][2:]=[1]*(LENS[1]-2)
   # other role pairs are identical or fork at zero; consume all their actual intervals as well
   packets.append({'study':'fixture','trial':i,'id':'plant','language':'en','S':S})
