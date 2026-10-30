@@ -1,0 +1,73 @@
+{
+  "checkpoint": {
+    "awake_seconds": 1249.1252284580842,
+    "remaining_seconds": 13150.874771541916,
+    "stage": "pilot_complete",
+    "utc": "2026-10-30T02:01:10.127412+00:00"
+  },
+  "forecast_rule": "max(12*420, 24*max case) + max(300, pilot complete time) + 1200 delivery",
+  "forecast_seconds": 7327.876725002658,
+  "max_case_seconds": 240.26644225011114,
+  "nulls": [
+    {
+      "accepted": false,
+      "classes": 0,
+      "draws": 1258548,
+      "seconds": 240.26644225011114,
+      "seeds": 4,
+      "status": "COMPLETE",
+      "stopping_history": [
+        {
+          "bootstrap_resamples": 4,
+          "bootstrap_win_probability": 0.0,
+          "seeds": 2,
+          "stable": false
+        },
+        {
+          "bootstrap_resamples": 27,
+          "bootstrap_win_probability": 0.0,
+          "seeds": 3,
+          "stable": false
+        },
+        {
+          "bootstrap_resamples": 256,
+          "bootstrap_win_probability": 0.0,
+          "seeds": 4,
+          "stable": false
+        }
+      ],
+      "tag": 418011000
+    }
+  ],
+  "observed_complete_seconds": 361.48211099999025,
+  "plants": [
+    {
+      "accepted": true,
+      "accuracy": 0.9810924369747899,
+      "certificate_sha256": "38b1e60d9e1d980cebefb5ce3858d282cbfb5c2bc701a96be9c23dc691a96501",
+      "certified": true,
+      "classes": 3,
+      "classification": null,
+      "distance": 9,
+      "draws": 668626,
+      "length": 476,
+      "seconds": 120.31176591699477,
+      "seeds": 2,
+      "status": "COMPLETE",
+      "stopping_history": [
+        {
+          "bootstrap_arithmetic": "Float64 diagnostic; final ball comparison exact Fraction",
+          "bootstrap_resamples": 4,
+          "bootstrap_win_probability": 1.0,
+          "compressed_resamples": 3,
+          "criterion": 0.8,
+          "seeds": 2,
+          "stable": true
+        }
+      ],
+      "tag": 418010000
+    }
+  ],
+  "remaining_seconds": 13150.87511687493,
+  "status": "PASS"
+}
