@@ -1,0 +1,3 @@
+| Tier 1 | Step 447 saved-family first-return hazard placement | STOPPED at frozen pilot: case mismatch selected zero groups; no actual-cohort hazard, ratio, bootstrap, or placement result. Pre-pilot artificial controls and rebuild passed; frozen code must not be patched after this stop. |
+
+The saved synthetic cohorts are present and their selected language values are lowercase, while the frozen pilot selected uppercase values. A new independently frozen audit can fix that selector and perform the required pilot, forecast, census, and rebuild; the present attempt supplies no family comparison.
