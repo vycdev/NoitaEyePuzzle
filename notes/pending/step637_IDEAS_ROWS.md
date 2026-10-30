@@ -1,3 +1,0 @@
-| 637 | Tier 1 | Saved long-return state anatomy | Two runs ≥11 across 832 saved synthetic carriers: 597 LF4 Finnish E1/W1 11 and 598 LF4 English E4/E5 14; 25/25 source tokens agree, selected sites agree, and persistent decks and full states differ throughout. | Descriptive only; inverse physical replay and seed regeneration pass, and exposed-cohort/control chronology and source-law selection limit interpretation. [Report](../SAVED_LONG_RUN_STATE_ANATOMY_20261030.md). |
-
-Two saved long returns followed the same source tokens while their decks remained different. Their matching ciphertext is explained tick by tick by the selected sites and relative decks, without establishing why the source tokens agree.

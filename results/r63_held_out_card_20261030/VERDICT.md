@@ -1,0 +1,5 @@
+|Scope|Verdict|p(R_6_3)|p(K0)|R outliers|K outliers|
+|---|---|---:|---:|---|---|
+|all|ADMITS_BOTH|0.6992084432717678|0.6875|||
+|en|ADMITS_BOTH|0.3013698630136986|0.30952380952380953|C6|EW_bc|
+|fi|ADMITS_BOTH|0.7073791348600509|0.7|||

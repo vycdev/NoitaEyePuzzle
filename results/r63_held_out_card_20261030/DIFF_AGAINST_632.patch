@@ -1,0 +1,64 @@
+--- worker621.cjs (632)
++++ worker621.cjs (644)
+@@ -5,7 +5,7 @@
+ const old=V+'/results/marathon31_delayed_commit_20261030',T=require(old+'/source.cjs'),Core=require(old+'/core.cjs'),K=require(V+'/results/lf4_k0_fresh_replication_20261030/encoders.cjs'),N=require(old+'/block_null.cjs'),C=require(old+'/detector.cjs'),M=require('./reused611/machines599.cjs'),F=require('./reused611/constructions599.cjs');
+ const D=require(V+'/scripts/marathon8b_detector_20261029.cjs'),R=require(V+'/scripts/related_text_models_20261025.cjs');
+ const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b),sha=x=>crypto.createHash('sha256').update(JSON.stringify(x)).digest('hex');
+-function rand(...tags){let s=crypto.createHash('sha256').update(JSON.stringify([632000000,...tags])).digest().readUInt32LE(0);return {below(n){s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return Math.floor(((t^t>>>14)>>>0)/4294967296*n);}};}
++function rand(...tags){let s=crypto.createHash('sha256').update(JSON.stringify([644000000,...tags])).digest().readUInt32LE(0);return {below(n){s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return Math.floor(((t^t>>>14)>>>0)/4294967296*n);}};}
+ function canonical(S){const H=C.detect(S).H;if(!same(H,D.detect(S).canonical))throw Error('detector disagreement');return H;}
+ function reference(id,core,A,t){const kind=id==='K0'?'K0':id==='LF4_TC6'?'LF4':'QT',tape=kind==='K0'?'K0':'TC6',k=K.key(tape,core,t),d=kind==='QT'?3:0;return {...k,id,kind,tape,d,guard:true,spare:F.ids(83).find(p=>!k.read.includes(p)),output_class_F:k.regionF.map(p=>k.deck[p])};}
+ function key(id,core,A,t){
+--- worker621.cjs (632)
++++ worker621.cjs (644)
+@@ -1,7 +1,7 @@
+ 'use strict';
+ const fs=require('fs'),path=require('path'),crypto=require('crypto'),V=__dirname+'/reused611/vendor';
+ const read=fs.readFileSync,seen=new Set();
+-fs.readFileSync=function(p,...args){if(typeof p==='string'){const x=path.resolve(p);if(!x.startsWith(__dirname+'/')||x.includes('/scratch/'))throw Error('outside632 closure '+x);seen.add(x);}return read.call(fs,p,...args);};
++fs.readFileSync=function(p,...args){if(typeof p==='string'){const x=path.resolve(p);if(!x.startsWith(__dirname+'/')||x.includes('/scratch/'))throw Error('outside644 closure '+x);seen.add(x);}return read.call(fs,p,...args);};
+ const old=V+'/results/marathon31_delayed_commit_20261030',T=require(old+'/source.cjs'),Core=require(old+'/core.cjs'),K=require(V+'/results/lf4_k0_fresh_replication_20261030/encoders.cjs'),N=require(old+'/block_null.cjs'),C=require(old+'/detector.cjs'),M=require('./reused611/machines599.cjs'),F=require('./reused611/constructions599.cjs');
+ const D=require(V+'/scripts/marathon8b_detector_20261029.cjs'),R=require(V+'/scripts/related_text_models_20261025.cjs');
+ const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b),sha=x=>crypto.createHash('sha256').update(JSON.stringify(x)).digest('hex');
+--- worker621.cjs (632)
++++ worker621.cjs (644)
+@@ -18,5 +18,5 @@
+ }
+ function base(trial,stage){const b=T.packet({id:'TB3',trial,source_trial:trial,key_trial:trial,m:16,level:3,c:.015673386,stage});return {base:b,core:Core.key('RA12',b.key,trial)};}
+ function packet(q,b,core){const k=key(q.id,core,b.key.read.length,q.trial),enc=b.pt.map(p=>M.codec(k,p)),S=enc.map(x=>x.out);for(let i=0;i<9;i++)if(!same(M.codec(k,S[i],true).out,b.pt[i]))throw Error('roundtrip');if(!same(S.flatMap((s,i)=>S.slice(i+1).map(t=>R.lcp(s,t))),R.PREFIX))throw Error('opening tree');return {...q,control:false,key:k,output_class_F:k.output_class_F,pt:b.pt,S,H:canonical(S),source_hash:sha(b.pt),key_hash:sha(k),book:b.book,language:q.trial%9<3?'en':'fi',guards:enc.reduce((s,x)=>s+x.guards,0),selected_guards:enc.reduce((s,x)=>s+x.selected_guards,0)};}
+-function run(src,dst,deadline){const jobs=JSON.parse(fs.readFileSync(src)),fd=fs.openSync(dst,'wx');let last=-1,b,core;for(const q of jobs){if(Date.now()/1000>=+deadline)throw Error('deadline');if(q.trial!==last){({base:b,core}=base(q.trial,q.stage));last=q.trial;}let p=packet(q,b,core);fs.writeSync(fd,JSON.stringify(p)+'\n');let n=N.draw(p);fs.writeSync(fd,JSON.stringify({...q,id:q.id+'_NULL',parent_id:q.id,control:true,output_class_F:p.output_class_F,S:n.S,H:canonical(n.S),null_receipt:n.null_receipt,source_hash:p.source_hash,book:p.book,language:p.language,guards:0,selected_guards:0})+'\n');}fs.closeSync(fd);fs.writeFileSync(dst+'.IO.json',JSON.stringify([...seen].sort(),null,2)+'\n');}
++function run(src,dst,deadline){const jobs=JSON.parse(fs.readFileSync(src)),fd=fs.openSync(dst,'wx');let last=-1,b,core;for(const q of jobs){if(Date.now()/1000>=+deadline)throw Error('deadline');if(q.trial!==last){({base:b,core}=base(q.trial,q.stage));last=q.trial;}let p=packet(q,b,core);fs.writeSync(fd,JSON.stringify(p)+'\n');if(q.null!==false){let n=N.draw(p);fs.writeSync(fd,JSON.stringify({...q,id:q.id+'_NULL',parent_id:q.id,control:true,output_class_F:p.output_class_F,S:n.S,H:canonical(n.S),null_receipt:n.null_receipt,source_hash:p.source_hash,book:p.book,language:p.language,guards:0,selected_guards:0})+'\n');}}fs.closeSync(fd);fs.writeFileSync(dst+'.IO.json',JSON.stringify([...seen].sort(),null,2)+'\n');}
+ module.exports={key,canonical,packet,base,run,M,F,rand,same};if(require.main===module)run(...process.argv.slice(2));
+--- reused611/common599.py (632)
++++ reused611/common599.py (644)
+@@ -6,7 +6,7 @@
+ D=pathlib.Path(__file__).resolve().parent.parent
+ ROOT=D.parents[1]; G=D/'generated'; OLD=D/'reused611/vendor/results/marathon31_delayed_commit_20261030'
+ PY='/Users/vycdev/eyeloop/venv/bin/python'
+-START=dt.datetime.fromisoformat('2026-10-30T09:36:06+00:00')
++START=dt.datetime.fromisoformat('2026-10-30T10:04:17+00:00')
+ CAP=7200; RESERVE=1500
+ def save(name,obj):
+     p=D/name;p.parent.mkdir(parents=True,exist_ok=True)
+--- reused611/common599.py (632)
++++ reused611/common599.py (644)
+@@ -7,7 +7,7 @@
+ ROOT=D.parents[1]; G=D/'generated'; OLD=D/'reused611/vendor/results/marathon31_delayed_commit_20261030'
+ PY='/Users/vycdev/eyeloop/venv/bin/python'
+ START=dt.datetime.fromisoformat('2026-10-30T10:04:17+00:00')
+-CAP=7200; RESERVE=1500
++CAP=10800; RESERVE=1500
+ def save(name,obj):
+     p=D/name;p.parent.mkdir(parents=True,exist_ok=True)
+     p.write_text(json.dumps(obj,indent=2,sort_keys=True,allow_nan=False)+'\n')
+--- reused611/common599.py (632)
++++ reused611/common599.py (644)
+@@ -23,7 +23,7 @@
+     if left<=0:raise TimeoutError(stage)
+     return left
+ def env():
+-    e=os.environ.copy();e.update(PYTHONDONTWRITEBYTECODE='1',TMPDIR=str(G/'tmp'),XDG_CACHE_HOME=str(G/'cache'),EDIT_NAMESPACE='632000000',NOITA_DATA_ROOT=str(G/'public'))
++    e=os.environ.copy();e.update(PYTHONDONTWRITEBYTECODE='1',TMPDIR=str(G/'tmp'),XDG_CACHE_HOME=str(G/'cache'),EDIT_NAMESPACE='644000000',NOITA_DATA_ROOT=str(G/'public'))
+     return e
+ def seal(name):
+     paths=[p for p in D.iterdir() if p.suffix in ('.py','.cjs') or p.name in ('THEORY.md','MENU.json','PROTOCOL.json','PREDICTIONS.json','INPUTS.json')]

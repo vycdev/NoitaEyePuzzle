@@ -1,8 +1,20 @@
-On October 30, 2026, we measured how 31 synthetic mechanisms change repeated outputs as their actions become stronger.
-The target range of repeat returns began at eight swaps with no delay, six swaps with a two-letter delay, and four swaps with a three-letter delay, matching the predicted direction.
-The frozen selection rule chose six swaps with a three-letter delay for a separate test on 512 fresh groups.
-The selected mechanism passed all five structural requirements in 282 of 512 groups and reached the full repeat-and-onset target in 90, compared with 18 for the baseline and 9 for its randomized control.
-No readable unknown text appeared, all required replays and independent checks passed, and the next task is to replicate the selected mechanism on new public books.
+On October 30, 2026, we tested whether the six-swap mechanism also matches features that did not select it.
+The saved-data instrument passed, with 5 of 90 candidate corners and 11 of 18 baseline corners flagged at the planned threshold.
+Fresh groups produced 758 candidate corners, 36 randomized-control corners and 128 baseline corners, from 4096 groups each.
+The held-out verdict was ADMITS_BOTH, with candidate rank 0.69920844 and baseline rank 0.6875, and the frozen weight changes were {}.
+No readable unknown text appeared, and the next task is an independent replication on fresh public books.
+
+## Step644 R_6_3 held-out card
+
+|Date / Tier / ID|Hypothesis, expected observation, and test|Result and limits|
+|---|---|---|
+|2026-10-30 / Tier1 /644-controls|Authenticated632 reuse plus independent H reducers, exact fixtures, deliberately faulty formulas and actual serialized finalizer.|PASS after one exact-fixture numerical repair and one receipt-only formatting repair;4096 saved packets, both fixture identities, all verdict branches. [Report](R63_HELD_OUT_CARD_20261030.md).|
+|2026-10-30 / Tier1 /644-instrument|Spent90 R corners should have size≤.15; at least9/18 K corners should reject againstR atp<.05.|PASS: size5/90; power11/18. Reverse size0/18, power63/90. No main group reused.|
+|2026-10-30 / Tier1 /644-heldout|Condition on the frozen corner; compare16 held-out features by leave-one-out outside-count depth.|ADMITS_BOTH: R corners/joints 758/2244, own-null 36/2691, K0 128/1974, each4096. pR=0.69920844, pK=0.6875; ENADMITS_BOTH, FIADMITS_BOTH. Weights{}; no readable unknown text, SIGNAL or recovery credit.|
+|2026-10-30 / Tier1 /644-mechanics|Count exactly the six-swap rail actions and construct a legal key pair for all 25 T1 ticks.|CERTIFIED 52.236843818formal bits/letter plus413.899300670deck bits; reachYES. Constructed source/right deck proves reach only, not rate or same-key support.|
+|2026-10-30 / Tier1 /644-validation|All selected corners physically replay; all null constraints,16 slow blocks and empty-table rebuild should agree.|PASS 802087characters, 4096nulls,16blocks, 56seed-replayed packets. Eye arrays unopened; unknown-key recovery gate unchanged.|
+
+NEXT: Independently replicate R_6_3 and the held-out card on fresh English and Finnish public books.
 
 ## Step 632 action-strength dose — repaired power and fresh selection
 
@@ -16304,3 +16316,15 @@ Copied only for lane-one ledger duty after the research seal; no incoming resear
 | 1 | Book leverage of the exposed step 616 DICE24 C5 versus own-null contrast | DESCRIPTIVE: 19/128 pooled; leave-one-book-out +0.128205 to +0.161017; equal-book +0.126046 to +0.162410; no sign reversal | [Step 636](DICE24_BOOK_LEVERAGE_CENSUS_20261030.md); 512 carriers, 9 books, independent recount and eight-block regeneration; historical and own writer chronology qualified; not fresh confirmation |
 
 The saved synthetic contrast stays positive under every single-book deletion, with English +8/64 and Finnish +11/64. Reused books and confounded source, alphabet and prototype choices prevent a claim about new books or a causal book effect.
+
+
+## Incoming lane handoffs folded administratively at step 644
+
+These imports occurred after the research seal; their content was not used for step 644.
+
+### Imported step637_IDEAS_ROWS
+
+| 637 | Tier 1 | Saved long-return state anatomy | Two runs ≥11 across 832 saved synthetic carriers: 597 LF4 Finnish E1/W1 11 and 598 LF4 English E4/E5 14; 25/25 source tokens agree, selected sites agree, and persistent decks and full states differ throughout. | Descriptive only; inverse physical replay and seed regeneration pass, and exposed-cohort/control chronology and source-law selection limit interpretation. [Report](../SAVED_LONG_RUN_STATE_ANATOMY_20261030.md). |
+
+Two saved long returns followed the same source tokens while their decks remained different. Their matching ciphertext is explained tick by tick by the selected sites and relative decks, without establishing why the source tokens agree.
+
