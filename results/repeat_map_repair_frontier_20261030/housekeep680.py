@@ -5,7 +5,7 @@ def command(args):
  p=subprocess.run(args,cwd=ROOT,env=env(),capture_output=True,text=True)
  return dict(command=args,returncode=p.returncode,stdout=p.stdout,stderr=p.stderr)
 def pull():
- clock('delivery_pull_before',True);r=command(['git','pull','--rebase','origin','main']);save('GIT_PULL.json',dict(command=r['command'],returncode=r['returncode'],stdout_sha256=hashlib.sha256(r['stdout'].encode()).hexdigest(),stderr_sha256=hashlib.sha256(r['stderr'].encode()).hexdigest(),administrative_only=True));print('Administrative pull returncode',r['returncode'],flush=True)
+ print('Administrative pull UTC',dt.datetime.now(dt.timezone.utc).isoformat(),flush=True);r=command(['git','pull','--rebase','origin','main']);save('GIT_PULL.json',dict(command=r['command'],returncode=r['returncode'],stdout_sha256=hashlib.sha256(r['stdout'].encode()).hexdigest(),stderr_sha256=hashlib.sha256(r['stderr'].encode()).hexdigest(),administrative_only=True));print('Administrative pull returncode',r['returncode'],flush=True)
  if r['returncode']:print('Pull needs resolution; inspect conflict path metadata only.',flush=True)
  return r['returncode']
 def checks():
