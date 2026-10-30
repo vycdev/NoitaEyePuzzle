@@ -1,11 +1,11 @@
 # Noita Eye Messages
 
-**Unsolved; no readable Eye text or key recovered.** The [repeat-map repair frontier](notes/REPEAT_MAP_REPAIR_FRONTIER_20261030.md) tested two legal one-letter-delay mechanisms and a new source law that retained 3927/4181 copy events (93.92%).
+**Unsolved; no readable Eye text or key recovered.** [Marathon35](notes/MARATHON35_20261030.md) reviewed 12 mechanisms, 7 scoped new, and tested two immediate two-letter deck machines on 8,192 fresh paired synthetic blocks each.
 
-The complete rule was **UNPOWERED**: requiring every available candidate to fall below its baseline reduced planned power below 80%. All 110592 requested synthetic packets were nevertheless completed as a descriptive census. S0 K0 corners/E:516/26; R_8_1:2929/24; R_6_1:2887/26; S3 R_6_3:3942/6. E is rare in K0 too.
+The verdict is **FAILED_CONTROL**: required faulty E/corner consumer controls were missing before the cohorts. Numerical counts remain descriptive. K0 corners/E:266/11; PAIR_CAGE:304/2; PAIR_HINGE:346/7. Own nulls, exact intervals and language results are in the report. E is rare in K0 too.
 
-Exposed core/fringe histograms do not establish the earlier claim that trimming explains most component loss. Independent physical, slow detector, seed and empty-table checks pass; raw Eyes were never opened. No weight, 701 opening, family exclusion or recovery-gate credit follows.
+All 25,600 pilot/main originals independently re-encrypt and decode; slow, seed and empty-table checks pass. Only committed signature receipts were checked; no raw Eye read, key fit, family exclusion or recovery-gate credit follows.
 
-See the [report](notes/REPEAT_MAP_REPAIR_FRONTIER_20261030.md), [ledger](notes/IDEAS.md), [research map](research-map.html) and unchanged [98% plus proven-equivalence gate](AGENTS.md).
+See the [ledger](notes/IDEAS.md), [research map](research-map.html) and unchanged [98% plus proven-equivalence gate](AGENTS.md).
 
-Next: Test a fixed reading bank under a one-letter delay against the current rotating bank, with a fully powered frozen rule.
+Next: Build actual faulty E and corner consumers and rehearse all reducers before another source cohort.

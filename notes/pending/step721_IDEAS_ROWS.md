@@ -1,3 +1,0 @@
-| Step 721 / Tier 1 | Independently rebuild the saved N9 catalogues and pooled grading. | Synthetic saved inputs only; archived scores, complete physical census required. | INCOMPLETE: independent enumeration not implemented; archived 547/613 maps agree 16/16 and 2/2 toy maps, 29 representative re-encryptions pass; saved-score reduction reproduces 40/60, widths 56/4, chance 88/3, exact tail 0.00400202. | [Report](../N9_CATALOGUE_GRADING_REDTEAM_20261030.md); no Eye access or gate credit. |
-
-The saved anonymous score rows reproduce the pooled 40-of-60 grading claim, and all archived representatives replay physically. The independent census and its required controls remain unfinished, so the archived map agreement does not establish completeness independently.

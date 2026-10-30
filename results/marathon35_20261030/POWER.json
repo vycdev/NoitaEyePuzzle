@@ -1,0 +1,121 @@
+{
+  "actual_consumer": "analysis710.arm_verdict: every simulated score-row cohort, no surrogate or vectorized replacement",
+  "all_count_quantile_boundaries": "Pre-natural FINALIZER_CONTROLS: C1..8192 all threshold-neighbor endpoints, C40/high1/high2/high3 andC100/high2/high3 actual finalizer cases; E>=3 and strictp<.01 boundaries.",
+  "couplings": "Independent whole-block categorical events; maximally nested arm/K0 corners andE plus nested null; mutually disjoint arm/K0 corners/E plus null inK0 tail. Shape categories condition onE and preserveR=J+M. Every source ID is shared withK0 and own512 null subset. Per-arm planning power, not a proof across all possible couplings, nor power at pilot observed3% corner rates. Both frozen arms use the same planning law, evaluated individually; no all-arms-fail conjunction.",
+  "minimum_rule": "Minimum lower95% over stated couplings>=.80; otherwise main census still runs with UNPOWERED_COHORT.",
+  "n": 8192,
+  "null_n": 512,
+  "planning": {
+    "E_coordinates": [
+      370,
+      115,
+      255
+    ],
+    "K0_E": 0.0015,
+    "K0_corner": 0.03,
+    "S2": 80,
+    "arm_E": 0.0025,
+    "arm_corner": 0.08,
+    "nonE_corner_coordinates": [
+      [
+        350,
+        120,
+        230
+      ],
+      [
+        380,
+        100,
+        280
+      ],
+      [
+        350,
+        105,
+        245
+      ]
+    ],
+    "null_corner": 0.001,
+    "occupancy": [
+      0.02,
+      0.08
+    ]
+  },
+  "reports": [
+    {
+      "coupling": "independent",
+      "exact95": [
+        0.9025129050930989,
+        0.93695879719054
+      ],
+      "flag_counts": {
+        "E_gate": 921,
+        "S2_band": 1000,
+        "gain": 1000,
+        "map_band": 1000,
+        "null_reaches": 0,
+        "rise": 1000
+      },
+      "n": 8192,
+      "null_n": 512,
+      "power": 0.921,
+      "samples": 1000,
+      "successes": 921,
+      "verdict_counts": {
+        "CANDIDATE": 921,
+        "NONE": 79
+      },
+      "zero_discordance": 0
+    },
+    {
+      "coupling": "nested_positive",
+      "exact95": [
+        0.9963179161031344,
+        1.0
+      ],
+      "flag_counts": {
+        "E_gate": 1000,
+        "S2_band": 1000,
+        "gain": 1000,
+        "map_band": 1000,
+        "null_reaches": 0,
+        "rise": 1000
+      },
+      "n": 8192,
+      "null_n": 512,
+      "power": 1.0,
+      "samples": 1000,
+      "successes": 1000,
+      "verdict_counts": {
+        "CANDIDATE": 1000
+      },
+      "zero_discordance": 0
+    },
+    {
+      "coupling": "disjoint_negative",
+      "exact95": [
+        0.914586949808569,
+        0.946811900239598
+      ],
+      "flag_counts": {
+        "E_gate": 932,
+        "S2_band": 1000,
+        "gain": 1000,
+        "map_band": 1000,
+        "null_reaches": 0,
+        "rise": 1000
+      },
+      "n": 8192,
+      "null_n": 512,
+      "power": 0.932,
+      "samples": 1000,
+      "successes": 932,
+      "verdict_counts": {
+        "CANDIDATE": 932,
+        "NONE": 68
+      },
+      "zero_discordance": 0
+    }
+  ],
+  "seconds": 22.4004924580222,
+  "seed": 710090000,
+  "status": "POWERED"
+}

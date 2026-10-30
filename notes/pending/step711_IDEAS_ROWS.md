@@ -1,3 +1,0 @@
-| 2026-10-30 / Tier 1 / 711-independent-E | Independently reconstruct the corner and repeat-map event on the saved 661 and 680 complete-arm cohorts. | INCOMPLETE: fixed 512 exposed blocks and authenticated 3,584 selected packet source/key hashes; detector, floor controls and pilot remain unfinished. Historical E flags on selected support are 25/56 packets, with 18/106 positive packets outside support unaudited; no agreement verdict or weight change. [Report](../CORNER_MAP_E_INDEPENDENT_REBUILD_20261030.md). |
-
-The selected blocks include every saved positive on complete arm support, then fill balanced language and book quotas. The scientific reconstruction has not been run, so these exposed historical counts provide no independent validation of the event.

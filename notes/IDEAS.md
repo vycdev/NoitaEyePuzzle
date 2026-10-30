@@ -1,8 +1,33 @@
-On October 30, 2026, we tested whether a one-letter delay or longer, more widely spaced copies preserve both published message patterns.
-The new source kept 3927 of 4181 copy events, and both one-letter-delay mechanisms passed their legality checks.
-The exposed passage counts showed that short source runs with chance fringes occur, but did not establish the earlier claim that trimming explains most of the lost connections.
-Fresh simulations were completed, but the full three-candidate decision rule had less than eighty percent power and therefore received the underpowered label.
-No readable Eye text appeared, and the next useful task is to test whether a fixed reading position preserves more repeated passages under a one-letter delay.
+On October 30, 2026, Marathon35 reviewed twelve machine designs from four new perspectives and retained seven concrete new ideas after checking for repeats.
+Two immediate two-letter deck machines passed the proof checks and all four pilot kill rules.
+We then completed 8,192 fresh paired source blocks per machine and baseline, plus 512 protected null blocks each, with the full decision rule powered at the stated planning point.
+The final review found a missing pre-run control, so the result is FAILED_CONTROL and the cohort counts remain descriptive.
+No readable Eye text appeared, and the next useful task is to complete the missing E and corner control tests before another cohort.
+
+## Step710 Marathon35 — immediate pair actions and machine-shape kills
+
+|Date /Tier /ID|Hypothesis, expected observation and test|Result and scope|
+|---|---|---|
+|2026-10-30 /Tier1 /710-CHECKPOINT_TREE|Save the exact state at every branch of a document; restore that state before each child; emit before a fixed safe letter right action. No merging of distinct history nodes. Nearest:IM27-STB;IM27-DAG;IM27-GEO|ALIAS_DROP: Exact saved common-prefix traversal equals common-reset prefix replay. New bookkeeping representation,0 new cipher coverage. New:False. [Report](MARATHON35_20261030.md).|
+|2026-10-30 /Tier1 /710-CHECKPOINT_LATCH|Deck D and snapshot B start equal. Emit D[a], update D by safe U_a; input0 saves updated D into B; input1 restores B into D; other letters leave B. Test arbitrary histories. Nearest:IM19-AG8; IM13-GL; IM27-TRIE|NO_DOUBLE_KILL: Prime toy legal restore emits an adjacent repeat; arbitrary stored/current relations also lack a universal common-input premise. New:True. [Report](MARATHON35_20261030.md).|
+|2026-10-30 /Tier1 /710-CHECKPOINT_ROOT|Emit D[a]; after a=0 restore the initial deck, otherwise apply safe U_a. Nearest:IM19-AG8;IM27-RST|NO_DOUBLE_KILL: 00 emits the same initial reader twice. New:False. [Report](MARATHON35_20261030.md).|
+|2026-10-30 /Tier1 /710-DIGIT_CARTESIAN|Three independent cyclic base5 digits; each letter adds a keyed vector in (Z5)^3; output their ordinary base5 integer, restricted to labels0..82. Every nonzero vector is allowed as an action. Nearest:IM28-DIGITS5;A69|RANGE_KILL: Every nonzero cyclic digit translation has5-cycles, so no invariant83-state subset. New:True. [Report](MARATHON35_20261030.md).|
+|2026-10-30 /Tier1 /710-DIGIT_PARTIAL_CARRY|Couple the two low digits into a Z25 counter; advance the high digit independently in Z5. Emit ordinary mixed-radix index, still restricted0..82. Nearest:IM28-DIGITS5;710 DIGIT_CARTESIAN|RANGE_KILL: Nonidentity mixed-radix translations have orbit5or25; closure83 impossible. New:True. [Report](MARATHON35_20261030.md).|
+|2026-10-30 /Tier1 /710-DIGIT_MOD83|Pack three base5 digits, perform one addition modulo83, unpack after every input. Nearest:IM28-SUM83; IM29-ADD83|ALIAS_DROP: Exactly the closed cyclic wheel, not independent moving digits. New:False. [Report](MARATHON35_20261030.md).|
+|2026-10-30 /Tier1 /710-PAIR_CAGE|N83,A27/30, readers0..A-1. Let C(x)=x+41 mod83, R=0..A-1. For each ordered(h,a), form8 sequential seeded transpositions wholly inside R or its complement, with pair(0,0) identity. U_h,a(x)=C(T_h,a(x)). Emit D[a], right-update D by U_h,a, set h=a; h0=0. Toy N7/11,A2,C shift floor(N/2). Nearest:IM16-VP; IM16-NS; IM31-PAIR_STAMP; K0/RA12|ELIGIBLE: s1,universal no doubles,prime full-cycle output support, physical decoder. New:True. [Report](MARATHON35_20261030.md).|
+|2026-10-30 /Tier1 /710-PAIR_HINGE|Same C,R,reader,h as PAIR_CAGE. Per a make8 sequential seeded within-cage swaps T_a (T0=I). For each h make a public within-cage permutation P_h (P0=I). Set U_h,a=C(P_h^-1 T_a P_h), emit before update. All factories keyed by trial710000000+. Nearest:IM16-NS; IM16-AC3; IM31-DARK_EXPOSURE|ELIGIBLE: s1,universal no doubles,prime full-cycle output support, physical decoder. New:True. [Report](MARATHON35_20261030.md).|
+|2026-10-30 /Tier1 /710-PAIR_GAUGE|Choose charts V_h. Emit D[V_h^-1(a)]; update D<-D V_h^-1 U_a V_a, h<-a. Nearest:IM16-AC3; IM31-FORWARD; slot gauge|ALIAS_DROP: EffectiveE=D V_h^-1 is ordinary fixed-reader encoding. New:False. [Report](MARATHON35_20261030.md).|
+|2026-10-30 /Tier1 /710-BLOCK3_REVERSE|Reverse each disjoint length3 input block, including final short block, before ordinary safe deck encoding; decoder inverts deck then reversal. Nearest:IM27-ANAG; IM21-WORD/BLOCK8; step650 phase gate|COVARIANCE_DROP: Prime counterexample after2 common inputs at unequal block phases. Same-phase theorem retained; no independent phase3 evidence supplied. New:False. [Report](MARATHON35_20261030.md).|
+|2026-10-30 /Tier1 /710-BLOCK5_ZIGZAG|Within each length5 block output positions[0,2,4,3,1]; final shorter block uses in-range positions in that order. Feed ordinary safe deck. Nearest:IM27-ANAG; IM21-WORD/BLOCK8; step650 phase gate|COVARIANCE_DROP: Prime counterexample after2 common inputs; same-phase s<=4 only. No independent phase5 evidence supplied. New:True. [Report](MARATHON35_20261030.md).|
+|2026-10-30 /Tier1 /710-BLOCK3_OVERLAP|For t=0..n-3 swap source positions(t,t+2), in that order, then feed ordinary safe deck. Invert swaps in reverse order after decoding. Nearest:IM21-WORD/BLOCK8; IM31-PIPE_ENDPOINT|COVARIANCE_DROP: Prime counterexample after2 inputs and persistent source-head tail; no whole-word bounded premise. New:True. [Report](MARATHON35_20261030.md).|
+|2026-10-30 /Tier1 /710-main-PAIR_CAGE|Fresh paired8192 blocks versusK0 and own512 protected nulls; frozen full-rule finalizer.|FAILED_CONTROL: corners304/8192,E2/8192; K0 corners266,E11; ownnull corners5,E1. Exact intervals/languages in [report](MARATHON35_20261030.md); no key bits or recovery credit.|
+|2026-10-30 /Tier1 /710-main-PAIR_HINGE|Fresh paired8192 blocks versusK0 and own512 protected nulls; frozen full-rule finalizer.|FAILED_CONTROL: corners346/8192,E7/8192; K0 corners266,E11; ownnull corners14,E1. Exact intervals/languages in [report](MARATHON35_20261030.md); no key bits or recovery credit.|
+|2026-10-30 /Tier1 /710-controls|Prime proofs, actual faulty consumers, all verdict/count/quantile boundaries, full physical and seed/empty rebuild.|FAILED_CONTROL: delivery audit found omitted actual faulty E/corner consumers before groups after one earlier logic repair; descriptive power lower bound.902512905 under stated planning couplings; pooledFAILED_CONTROL,score delta{}. No raw Eye read/hash.|
+|2026-10-30 /Tier1 /710-Q1|Enumerate products of three independent S5 permutations that preserve exactly the 83 allowed trigrams; prove the resulting banks before any cohort. Nearest:IM28-DIGITS5;710 DIGIT_CARTESIAN|UNBUILT/UNTESTED, queue rank score6.0;0 empirical or exclusion credit.|
+|2026-10-30 /Tier1 /710-Q2|Find a necessary and sufficient no-double restore condition for two linked decks and decide whether any non-replay checkpoint machine satisfies it at prime size. Nearest:IM27-STB/IM27-DAG;710 CHECKPOINT_LATCH|UNBUILT/UNTESTED, queue rank score4.0;0 empirical or exclusion credit.|
+|2026-10-30 /Tier1 /710-Q3|Couple a previous-letter reader chart to an immediate safe action; require phase-free covariance and a universal no-double certificate before source draws. Nearest:IM16-VP;IM16-NS;710 PAIR_CAGE|UNBUILT/UNTESTED, queue rank score3.0;0 empirical or exclusion credit.|
+|2026-10-30 /Tier1 /710-Q4|Classify which two-letter and three-letter action factorizations telescope to an ordinary deck; build only a certified non-alias. Nearest:IM16-AC3;IM31-PAIR_STAMP;710 PAIR_GAUGE|UNBUILT/UNTESTED, queue rank score2.0;0 empirical or exclusion credit.|
+|2026-10-30 /Tier1 /710-Q5|Construct a causal sliding three-letter bijection whose endpoint buffer actually clears; prove covariance across unequal source offsets before a pilot. Nearest:IM27-ANAG (IM21-ANAG4/WORD/BLOCK8);710 BLOCK3_OVERLAP|UNBUILT/UNTESTED, queue rank score1.3333333333333333;0 empirical or exclusion credit.|
 
 ## Step 680 repeat-map repair frontier
 
@@ -17015,3 +17040,228 @@ Fixed letter routes provably project output labels to plaintext letter classes f
 |698-XQ|1|Best compatible passage subset X and passage-conditioned adjacent-class MI Q|STATISTIC_WEAK, pilot stop|32 fresh paired blocks,128 groups; fresh DP24 prototype per block; conservative sign-flip p=1 for both. X exact DP24/K0/R_6_3/null=3/0/9/3 of 32; DP24 J5=25/32; unrestricted-minus-restricted Q Q50=.116813 bits. No main/power/Eye fit/weight move or recovery credit.|
 
 Report: [LETTER_CLASS_BLOCK_TEST_20261030](../LETTER_CLASS_BLOCK_TEST_20261030.md). Compact protocol, pins, certificates, arm rows and validation are in results/letter_class_block_test_20261030/. X/Q differ from 662's parity/OCT and 638's F;661/662 repeat-map letter names have different meanings. NEXT: develop a faster exact synthetic passage-subset solver to close X bounds before another frozen pilot.
+
+
+<!-- Step710 administrative fold: step692_IDEAS_ROWS.md sha256:eeddb928cca5e9b0b82e95c5a7640489a757c6df1c9176ed2122a8f0023d6047; research content not consumed -->
+The published passage starts tend to be late in these synthetic corner references, while their spread tends to be near the lower end of those references. These are exposed, finite-book descriptive placements and do not identify a cipher or plaintext.
+
+| Date / Tier / ID | Hypothesis, expected observation, and test | Result and limits |
+|---|---|---|
+| 2026-10-30 / Tier1 / 692-start-placement | Place both starts of each published window in each arm's own synthetic corners, using exact endpoint statistics and whole-source-block resampling. | 45,056 carriers; pooled corner n K0/R_6_3/R_8_0/R_6_2/R_4_3 = 477/3041/234/1027/671; mean ranks .975/.935/.979/.958/.957 and spread ranks .059/.117/.073/.119/.100. 80 independent physical/slow audits and 40 seed-regenerated packets agree. Exposed geometry and fixed books prevent a fresh population test; no recovery credit. [Report](../REPEAT_PASSAGE_START_PLACEMENT_20261030.md). |
+
+<!-- /Step710 administrative fold -->
+
+
+<!-- Step710 administrative fold: step700_IDEAS_ROWS.md sha256:bcb02c83b2e2a27c936a7850c52cf0e7b70ae6068a45156ec7fd55a054fb3299; research content not consumed -->
+| 700 | DP24 saved prototype leverage | Tier 1 descriptive | 1,024 matched synthetic blocks: DP24 57 vs K0 39 C5; every language-specific prototype deletion remains positive, range +1.116 to +2.455 percentage points. Eight fixed prototypes and exposed data limit interpretation; no new card decision or Eye fit. | [DP24 prototype leverage](../DP24_PROTOTYPE_LEVERAGE_20261030.md) |
+
+The saved DP24 advantage is spread across several fixed prototypes, though FI prototype 3 supplies eight of the eighteen net gains. Deleting any one prototype leaves a positive difference, and the pointwise resampling interval for the pooled difference includes zero.
+
+<!-- /Step710 administrative fold -->
+
+
+<!-- Step710 administrative fold: step702_IDEAS_ROWS.md sha256:66ecc25b1e033e5a9cdbeed64b39703b1317439af8f2d322f6487aae31da62b0; research content not consumed -->
+| 2026-10-30 / Tier 1 / 702 | Separate equal-token and unequal-token post-fork S2 hits in the saved DICE24/DP24/K0 cohort. | QUALIFIED descriptive 1,024 paired blocks: means total/equal/unequal DICE 62.864/52.058/10.807, DP 35.903/30.158/5.745, K0 81.821/72.865/8.956. DICE−DP gap 26.961 = 21.899 + 5.062; 95% intervals [25.284,28.547], [20.281,23.418], [4.591,5.557]. | Actual faulty join-code tests ran after census, not before; pilot forecast omitted later validation costs. No causal parity claim, Eye read, readable Eye text, signal or recovery credit. [Report](../DICE_RETURN_TOKEN_SPLIT_20261030.md). |
+
+Most of the DICE24–DP24 return gap came from positions where the source letters agreed; unequal-letter hits contributed about 19%. The comparison is descriptive and qualified because some required fault controls ran after the census, and it cannot separate reader changes from update-pool changes.
+
+<!-- /Step710 administrative fold -->
+
+
+<!-- Step710 administrative fold: step703_IDEAS_ROWS.md sha256:551dba0114df98cf907a293833cd0b58c78979951691922b9d6fde3f98d3283c; research content not consumed -->
+The step 703 preparation authenticated the nine public-book bytes and fixed a balanced preliminary allocation, but the required pre-main controls and census remain incomplete. Small independent graph, return, mask and run fixtures pass; no synthetic packets were generated and no readable unknown text appeared or was sought.
+
+| Date / Tier / item | Test | Result |
+|---|---|---|
+| 2026-10-30 / Tier 1 / step 703 WF11 current-card preparation | Authenticate 661/WF dependencies, prepare balanced allocation and independent mathematical fixtures. | INCOMPLETE: 0/2,048 originals and 0/512 null attempts; five-floor, physical, reporting and pilot controls unfinished. No rates, Eye fit, family conclusion or recovery credit. [Report](../WF_CURRENT_CORNER_MAP_SCREEN_20261030.md). |
+
+<!-- /Step710 administrative fold -->
+
+
+<!-- Step710 rebase administrative fold: step693_IDEAS_ROWS.md sha256:2c671a3b5fef4dccbe00a8ea9676c9dda7b5713ad5b5808f4b782e8171118f68; research content not consumed -->
+Removing early occupancy alone admits 136 of 504 rejected Q carriers in K0 and 77 of 189 in R_8_0, while most remaining rejected Q carriers fail multiple gates. All 45,056 saved carriers pass dual graph and lag checks, and the balanced 80-packet physical/floor replay and 40-object seed regeneration pass; these counts are conditional descriptions, not causal gate effects or a revised acceptance card.
+
+| Tier | Item | Result | Evidence |
+|---|---|---|---|
+| 1 | Repeat-map corner gate relaxations | COMPLETE_DESCRIPTIVE; baseline C/E K0 477/21 and R_6_3 3,041/1 of 16,384, R_8_0 234/18, R_6_2 1,027/2, R_4_3 671/1 of 4,096; paired support and 2,000 block-resample intervals recorded. | [Report](../REPEAT_MAP_GATE_RELAXATIONS_20261030.md) |
+
+<!-- /Step710 rebase administrative fold -->
+
+
+<!-- Step710 rebase administrative fold: step694_IDEAS_ROWS.md sha256:f294dd9cc8dcb150584a4a305bb8338970cdd98168b473880be50db62bc64ae6; research content not consumed -->
+| 2026-10-30 / Tier 1 / 694 | Independently rebuild the 644 retained-body flatness decomposition with pre-census controls, pilot and full physical replay. | AGREES_DESCRIPTIVE: 4,096 pairs, K−R mean b 283.106443 = 49.036282 self + 234.070161 signed cross; own-corner 758/128 and paired intersection 26. All 8,192 original packets physically roundtrip; 32 pass a full rational audit, and 16 seed-regenerated packets match. The earlier incomplete-order run is preserved; the rerun used an exposed saved cohort and shared source/key factory, and validates neither corner floors nor causal mechanism. [Report](../R63_FLATNESS_DECOMPOSITION_REDTEAM_20261030.md). |
+
+The completed rerun reproduces the numerical breakdown after freezing the full reporting and control instrument before its pilot and census. It remains a descriptive check on already exposed synthetic packets, not a cipher recovery or a family likelihood.
+
+<!-- /Step710 rebase administrative fold -->
+
+
+<!-- Step710 rebase administrative fold: step699_IDEAS_ROWS.md sha256:78602255d194ada56569fa8743c485c09cf903e2005e7b8baeeed171a65eba8d; research content not consumed -->
+# Step 699 pending Tier 1 rows
+
+| Task | Result | Scope |
+|---|---|---|
+| Independent DICE parity-lock proof and graph audit | INCOMPLETE; 1,099 tiny graphs pass; 640 synthetic graphs and certificates checked; exploratory intervals 280/640 exact, 355 narrowed | Consumer and fault controls ran after the census began, so the prevalidated pipeline requirement failed. |
+| Eye receipt-only check | 24 disjoint declared odd cycles, 74 declared edges and references | Edge occurrences, U=82 and full-graph colouring are inherited and not reconstructable from the receipt. |
+
+The synthetic proof and graph checks agree with the parity-lock bounds, but the required pilot ordering was missed, so the overall replication is incomplete. The receipt alone cannot independently authenticate the Eye edges or full graph; conditional on those edges, 24 cycles exclude the stated DICE24 and batch locks, while HARP83 relies on the inherited U=82.
+
+<!-- /Step710 rebase administrative fold -->
+
+
+<!-- Step710 rebase administrative fold: step701_IDEAS_ROWS.md sha256:325807093845aa88bb6eea5ca7ca8d6792f68e9ab8fb0be8c69ec91914df2573; research content not consumed -->
+Content-clocked non-deck batches synchronize without alternating banks and can physically realize the exact mask, but no compatible source window or exact mask appeared in the full cohort. Coarse aggregates produce frequent13-runs while raising S2; SOURCE_LIMITED and the conservative full-candidate power gate give no weight update.
+
+|Tier|Step|Arm / claim|Result|Evidence|
+|---|---|---|---|---|
+|1|701|UP_SUM24|Pilot exposed only; eligible, MAP_LOSS_EXPOSED; not retained by frozen rank; no main estimate|[report](../CONTENT_CLOCKED_BATCH_20261030.md)|
+|1|701|DOWN_SUM24|Pilot exposed only; eligible, MAP_LOSS_EXPOSED; not retained by frozen rank; no main estimate|[report](../CONTENT_CLOCKED_BATCH_20261030.md)|
+|1|701|UP_SUM2|SOURCE_LIMITED; n4096; exact0; run13 groups1969; joints1795; corners320; E2; Jmedian41; no doubles|[report](../CONTENT_CLOCKED_BATCH_20261030.md)|
+|1|701|DOWN_SUM2|SOURCE_LIMITED; n4096; exact0; run13 groups1950; joints1816; corners273; E1; Jmedian41; no doubles|[report](../CONTENT_CLOCKED_BATCH_20261030.md)|
+|1|701|Bounded content clock / source opportunities|B27/30 unconditional; all4 prime lock/codec/covariance controls pass; no exact mask/A windows; no class exclusion, SIGNAL or recovery credit|[theory](../../results/content_clocked_batch_20261030/THEORY.md)|
+
+<!-- /Step710 rebase administrative fold -->
+
+
+<!-- Step710 rebase administrative fold: step703_IDEAS_ROWS.md sha256:609d45131d99522b32a77125fa5e974b93d1d87d3944db8bf0d4f42ec3f672e3; research content not consumed -->
+A fresh paired synthetic WF11/K0 current-card census completed all 2,048 originals and 512 own-null attempts with no caps; E occurred once in each 1,024-original arm and neither produced the exact fixed 49-bit mask. Full replay and independent reporting passed, but legal-trial consumer mutations were checked only after main generation, so the census is qualified rather than a fully prospective control pass.
+
+| Date / Tier / item | Test | Result |
+|---|---|---|
+| 2026-10-30 / Tier 1 / step 703 WF11 current corner/map | Frozen 1,024 paired nine-book blocks, 256 own-null blocks; five-floor corner, passage-only Q/E, post-fork runs and fixed 49-bit E1/W1 window. | QUALIFIED: WF11/K0 joints 779/491, corners 68/41, Q 40/29, E 1/1, run≥13 37/1, exact mask 0/0, each per 1,024. Nulls 512/512, 0 caps; legal-trial mutation tests post-main. No Eye fit, readable unknown text, family winner or recovery credit. [Report](../WF_CURRENT_CORNER_MAP_SCREEN_20261030.md). |
+
+<!-- /Step710 rebase administrative fold -->
+
+
+<!-- Step710 rebase administrative fold: step704_IDEAS_ROWS.md sha256:8c8a48cf0848337c812794fe0c41667e7d0235f73870ce6454a37e86765daa5d; research content not consumed -->
+|Tier / ID|Hypothesis and expected observation|Test|Result and exact scope|
+|---|---|---|---|
+|1 / step704-EDGE_SUM|Prime83 removes the composite toy output lock; test unchanged two-register law and structural/return floors.|256 paired synthetic source blocks128EN/128FI; own null64; fixed9books/priors; full independent audit.|COMPLETE_DESCRIPTIVE; N83 no-output-lock and isolated-fork infinite-onset proofs. Joint/corner/Q/E=114/2/0/0 of256; R/J/M medians=[269, 38, 225]; S2=12; group13-run=8/256. No weights, exclusion of other models, readable unknown text or recovery credit.|
+|1 / step704-EDGE_FOLD|Prime83 removes the composite toy output lock; test unchanged two-register law and structural/return floors.|256 paired synthetic source blocks128EN/128FI; own null64; fixed9books/priors; full independent audit.|COMPLETE_DESCRIPTIVE; N83 no-output-lock and isolated-fork infinite-onset proofs. Joint/corner/Q/E=126/1/1/0 of256; R/J/M medians=[274, 37, 227]; S2=11; group13-run=12/256. No weights, exclusion of other models, readable unknown text or recovery credit.|
+
+Both frozen prime-83 edge laws have full late-time output support and no nontrivial static output blocks, while genuine settled passage maps commute. The 256-block census and 192 null attempts complete with 0 caps, all physical/seed/rebuild checks passing; no unknown readable text appeared, and all claims remain conditional on the stated model or fixed source prior.
+
+Report: [EDGE_PRIME83_SCREEN_20261030.md](../EDGE_PRIME83_SCREEN_20261030.md).
+
+<!-- /Step710 rebase administrative fold -->
+
+
+<!-- Step710 rebase administrative fold: step705_IDEAS_ROWS.md sha256:9f0d7191055e6c67e090e4b83ae48eb884fdb418f2cbc0f25c77a4ecc18df91e; research content not consumed -->
+The coded-input experiment finishes FAILED_CONTROL after a second validation wiring fault; all frozen data remain descriptive and no readable unknown text appeared. P5's fresh2,048-block cohort has0 corners/0 E versus K0's64/2, and its protected null has2/256 corners, while early/late occupancy is.266/.102 rather than a rise.
+
+|Tier1 row|Scope and result|Status / weight|Receipt|
+|---|---|---|---|
+|705 coded-input theory|Digit covariance s0;685 support law transfers with A digits, but reachable Q can grow; prefix codes have no universal equal-tick phase recovery. Nominal key descriptions remove no Eye key bits.|PROVED conditional statements;0 weight|results/coded_input_deck_20261030/THEORY.md; THEORY_CLARIFICATION.md|
+|705 fixed-width/arity screen|Largest opening fork3 barsA2. Eye off-phase counts w2..6 are10/13/15/13/16. F3(w4),F6(w2):64 legal blocks each, all off-phase counts0, strict empirical phase kills. F5(w3):4/64 illegal code/source keys, no width-wide kill.|Conditional screens only;0 weight|results/coded_input_deck_20261030/STRUCTURAL_RESULT.json|
+|705 prefix pilot|128 paired blocks,64EN64FI; P3 medianS2=107.5 BAND_KILL. P5 medianS2=80 survives, both0 corners. Unscaled16/arm also0 corners. One frozen language Huffman tree with fresh digit assignments per key; code-aware source adaptation, not unchanged632 ticks.|Descriptive under authoritative FAILED_CONTROL;0 weight|results/coded_input_deck_20261030/PILOT_SUMMARY.json; UNSCALED_SUMMARY.json|
+|705 P5 main|2048 paired blocks,1024EN1024FI; P5 J5/C5/E=801/0/0, K0=945/64/2; null128/2/1 on256. P5 occupancy.265734/.101905,H.19813;13-runs33 vsK0 3. Preliminary pooled/EN NULL_REACHES,FI NONE. Conditional planning power.5966 caps positive outcomes.|FAILED_CONTROL; no promotion/weight/rung/gate credit|notes/CODED_INPUT_DECK_20261030.md; results/coded_input_deck_20261030/VERDICT.json|
+|705 audit stop|All4096 main originals independently physically replay,4,206,592 characters;256 nulls pass. Then wrong RED.independent argument is fault2 after the conservatively charged pre-pilot environment repair. Mandatory stop leaves16-block slow,8-block seed and empty-rebuild unfinished. Eye exact mask unavailable within authorized input scope; saved synthetic surrogate is not it.|FAILED_CONTROL, explicitly unfinished by rule;0 weight|results/coded_input_deck_20261030/CONTROL_FAILURE.json; EXACT_MASK_SCOPE.json|
+
+NEXT: Repair and independently audit the705 validation adapter, then replay the sealed cohort without new draws.
+
+<!-- /Step710 rebase administrative fold -->
+
+
+<!-- Step710 rebase administrative fold: step706_IDEAS_ROWS.md sha256:98c7abad72d503787f1a1baa54715fd735543b5b88c147841ffdde82685ea037; research content not consumed -->
+Step 706 measured the actual saved-row decision rule on 6,000 synthetic allocations and confirmed the old nearest-rank endpoint counterexample. The additional full transition sweep and expanded mutants were run after the simulations, so the results are descriptive rather than a fully prevalidated power certificate; both historical pilot MAP_KILLs remain binding.
+
+| Tier / step | Task | Result |
+|---|---|---|
+| 1 / 706 | Audit 685 quantile and whole-rule power through the copied actual finalizer. | C40/E1 fails; E2 and E39 pass; E40 fails. Old planning single-arm 1,996/2,000, exact 95% [.99489,.99945]; selected-best 1,999/2,000 [.99722,.99999]; stress selected 1,451/2,000 [.70537,.74497]. Supplemental controls ran after simulation; no new power certificate or historical verdict change. [Report](../WHOLE_RULE_POWER_REDTEAM_20261030.md). |
+| 1 / 706-validation | Independent arithmetic oracle, outcome reconstruction, replay and impact trace. | 33,153 two-valued quantile cases; 1,885 later finalizer boundary/neighbor cases; 20 complete seed replays. Two separate fixture repairs and full reruns documented. 661's power has no band gate; 680 prompt endpoint convention is ambiguous, with no implementation inspected. |
+
+<!-- /Step710 rebase administrative fold -->
+
+
+<!-- Step710 rebase administrative fold: step707_IDEAS_ROWS.md sha256:705e7141c74666fdb2cd4e8009d532264301d87ba4b23886e30ec135015cbf82; research content not consumed -->
+| Step / Tier | Question | Result |
+|---|---|---|
+|707 /1|Fresh public prose books for unchanged R_6_3−K0 C5 contrast|12 new books,6EN/6FI; no SOURCE_BLOCKED. 1024/1024 pairs complete, C5=181/39, J5=558/515, states 811/32/174/7. Equal-language/book difference +0.138657,95% [+0.112391, +0.163955]; reference +0.153803, [+0.140873, +0.166741]; change-0.015146, [-0.044589, +0.012807]. Max deletion leverage 0.005734, PG13593 Yksin, no sign reversals. 2048 physical originals/2103296 chars each direction;32 slow packets cover 12books;16 complete objects seed-regenerate; main/reference point/deletion/bootstrap JSON+Markdown independently rebuild. Qualified: full serialized threshold integration late; scalar thresholds pre-pilot pass; zero-event bookkeeping corrected to paired-block unit; one pre-pilot canonical mean-format fix. No Eye fit, weight/key-bit change or recovery credit. [Report](../R63_FRESH_BOOK_REPLICATION_20261030.md).|
+
+The contrast remained positive on the twelve new books in both languages, with a pooled estimate somewhat smaller than the nine-book reference and uncertainty that includes no cohort change. All planned blocks completed and the numerical/physical replays passed, while the report preserves the late serialized threshold-control qualification and bookkeeping correction.
+
+NEXT: Run an author-disjoint English/Finnish public-prose replication of the unchanged paired R_6_3/K0 C5 contrast with a prospectively frozen bibliography and the same block/book uncertainty analyses.
+
+<!-- /Step710 rebase administrative fold -->
+
+
+<!-- Step710 rebase administrative fold: step708_IDEAS_ROWS.md sha256:4f3d1107cba149c23bdf78e7a53f23a324b0a70748d20cbba5956145a8a40be0; research content not consumed -->
+The saved synthetic map census shows little J–S2 association within the four arms, although pooling arms produces a positive association. Passage support and maximum passage length are more strongly associated with J in PORTAL41, but the measurements share graph construction and the late consumer controls qualify the validation order.
+
+|Date / Tier / ID|Question and method|Result|
+|---|---|---|
+|2026-10-30 / Tier1 / 708-map-association|Independently recount all 1,472 saved 685 carriers, with language-centered ranks, paired 2,000-draw block intervals and protected-null controls.|UNCLEAR / descriptive: J–S2 rhos K0 0.000, PORTAL41 −0.111, LATIN_SAFE −0.024, R_6_3 0.054; pooled four-arm 0.284, arm/language-centered −0.019. PORTAL41 J/max-length 0.879, J/passage-support 0.844. No causal attribution or weight change. [Report](../IMMEDIATE_SETTLING_MAP_ASSOCIATIONS_20261030.md).|
+|2026-10-30 / Tier1 / 708-validation|Physical replay 1,280 originals, check 192 nulls, 18-block/144-packet independent discovery and eight-seed/64-object regeneration; rebuild reports.|PASS for numerical checks: all 1,472 archived R/J/M/S2/P/extras and lag arrays match; 1,314,560 characters physically replay; null constraints and seed objects pass. Serialized allocation/fault and full independent consumer checks were late, after census, so pre-pilot validation requirement is not fully met. No Eye read/fit or recovery credit.|
+
+<!-- /Step710 rebase administrative fold -->
+
+
+<!-- Step710 rebase administrative fold: step709_IDEAS_ROWS.md sha256:5f9a1f67090789a123de3b48df299cfb5a484b4d0759cf5c1f9f14f9bff434e6; research content not consumed -->
+The fixed-reader support theorem survived an independent proof and 203,328 synthetic fork/horizon checks, with no containment or support-cost violations. Small guarded and moving-reader toys demonstrate why its hypotheses matter, without challenging the fixed-reader result or producing readable text.
+
+| Tier / ID | Claim | Test | Result | Scope |
+|---|---|---|---|---|
+| 1 / 709-support | Fixed-reader guard-free common-continuation suppression iff the short-word reader union lies in the relative action support. | Exhaustive N3/A2, N4/A2, N3/A3, normalized N5/A2; L1–4; independent physical and set routes. | PROVED scoped; 203,328 horizons, zero disagreements; 4,232 transposition-menu pairs, zero cost violations. | Necessary support cost only; no source frequency, Eye constraint, weight or recovery credit. [Report](../FIXED_READER_SUPPORT_THEOREM_REDTEAM_20261030.md). |
+| 1 / 709-scope | Output guards or history-dependent readers can invalidate the naive fixed-reader criterion. | Deterministic N3–5 bounded menus, independently replayed smallest witnesses. | N3/L1 witnesses for both extensions. | Out of scope; no refutation of guard-free theorem or general extension theorem. |
+
+<!-- /Step710 rebase administrative fold -->
+
+
+<!-- Step710 rebase administrative fold: step711_IDEAS_ROWS.md sha256:48c0ac4ed9f5e5d9f2a515608205c2a99209cad3fa2b1e88895d34f433090a9e; research content not consumed -->
+| 2026-10-30 / Tier 1 / 711-independent-E | Independently reconstruct the corner and repeat-map event on the saved 661 and 680 complete-arm cohorts. | INCOMPLETE: fixed 512 exposed blocks and authenticated 3,584 selected packet source/key hashes; detector, floor controls and pilot remain unfinished. Historical E flags on selected support are 25/56 packets, with 18/106 positive packets outside support unaudited; no agreement verdict or weight change. [Report](../CORNER_MAP_E_INDEPENDENT_REBUILD_20261030.md). |
+
+The selected blocks include every saved positive on complete arm support, then fill balanced language and book quotas. The scientific reconstruction has not been run, so these exposed historical counts provide no independent validation of the event.
+
+<!-- /Step710 rebase administrative fold -->
+
+
+<!-- Step710 rebase administrative fold: step712_IDEAS_ROWS.md sha256:b9e632c0a3f623d14421ff902cb2b2838b440748e8feb05068ccb3e8e1ab1c2e; research content not consumed -->
+| Idea | Test | Result |
+|---|---|---|
+| Soft label association with body-reset positions modulo 2–12 may reveal position locks missed by hard parity. | Predeclared maximum standardized Pearson statistic; instrument and full-allocation controls before saved references or Eye. | **FAILED_CONTROL:** 128/128 enriched artificial fixtures detected, but the swapped-arm consumer escaped the actual-allocation fixture even after its one repair. No full reference distributions, Eye read, placement, readable text, exclusion or weight update. [Report](../SOFT_POSITION_LOCK_SCREEN_20261030.md). |
+
+The synthetic instrument detected all 128 deliberately parity-enriched fixtures, but a required test of the reference report failed after repair. The study stopped before the full reference comparison and did not open the Eye messages.
+
+<!-- /Step710 rebase administrative fold -->
+
+
+<!-- Step710 rebase administrative fold: step713_IDEAS_ROWS.md sha256:e7b4bd0702bfdd5aeda125bbabc9aa9fb2eb605bb9b19d3a07f41bef16c4ce06; research content not consumed -->
+| Tier | Task | Result |
+|---|---|---|
+| 1 | Saved K0/R63 return-lag parity, step 713 | Complete 4096-block synthetic census: paired R63−K0 even-minus-odd contrast −0.00067838, stratified whole-block 95% interval [−0.00124084, −0.00002882]; no output-lock or causal claim. Derived interval table was independently validated after census but omitted from the pre-census pilot timing. |
+
+All 12,288 saved groups were recounted and 8,192 originals and 4,096 nulls physically checked; no readable text appeared. Odd/even opportunities were equal, while lag bins and body pairs showed substantial cancellation; the result remains descriptive for the saved cohort.
+
+<!-- /Step710 rebase administrative fold -->
+
+
+<!-- Step710 rebase administrative fold: step717_IDEAS_ROWS.md sha256:7d260f1284b502a570837d23b62b54adacf18a3fa3efadcfb52a996962cfcc96; research content not consumed -->
+705's sealed cohort now passes the repaired independent audit, and P5 preserves94.97% of K0's realized donor-copy coverage without rescaling. The Eye gap table proof-kills strict towers with onset3 or later, but the new full-size COVERL control crashes at its constructor cap, so717 stops as FAILED_CONTROL before pilot or main and reports no readable unknown text or weight change.
+
+|Tier|Step / claim|Result|Evidence|
+|---|---|---|---|
+|1|717 /705 closeout|PASS finite sealed audit:4096 originals/4206592 characters,2103296 coded ticks,256 nulls,16 distinct8EN8FI slow blocks,8 seed replays,4 empty-directory table rebuilds;0 numerical disagreements.705's FAILED_CONTROL label unchanged.|[Report](../CODED_READER_COVER_20261030.md),[audit](../../results/coded_reader_cover_20261030/STAGE1_VALIDATION.json)|
+|1|717 /realized source|P5/K0 donor-verified body ticks455914/480047,coverage ratio.949727839;no rescale.Tree conditioning changes421/16745events,loses1656 formerly correct letter slots.P5-null J92 versus nearby K0-null65 gives+27,compared with original+21;descriptive,not newly paired.|[Source receipt](../../results/coded_reader_cover_20261030/STAGE1_SOURCE_AUDIT.json)|
+|1|717 /parser-conditioned support|PROVED conditional:Q uses only common legal paths from both parser states;Q1 need not haveA sites,while4m support bound ands=0 digit covariance remain.Natural occupancy is not implied;finite32-candidate COVERL is not globally optimal.|[Theory](../../results/coded_reader_cover_20261030/THEORY.md)|
+|1|717 /strict-tower gap kill|GAP_KILL all onset>=3:bands forbid within-body gaps1..ell-1,Eye gap2count5.Full gaps2..12=5/9/26/11/12/12/11/18/11/10/7 reconstructed from committed rates;one failed raw-loader attempt,no reread.No weight.|[Gap receipt](../../results/coded_reader_cover_20261030/EYE_GAPS.json)|
+|1|717 /COVER1,COVERL,TOWER control gate|FAILED_CONTROL:12 prime7/11 toy keys,1296 unequal-parser instances and11 classifier branches pass limited controls;third crash is COVERL A5m8 seed717020000,0 accepted/20000 attempts.No pilot/main,power,per-arm fresh rates,language split,readable discovery,Eye fit or recovery credit.|[Failure](../../results/coded_reader_cover_20261030/CONTROL_FAILURE.json),[verdict](../../results/coded_reader_cover_20261030/VERDICT.json)|
+
+NEXT: Repair and rehearse the full-size COVERL constructor and every717 validation adapter on seed717020000 before any new cohort.
+
+<!-- /Step710 rebase administrative fold -->
+
+
+<!-- Step710 rebase administrative fold: step721_IDEAS_ROWS.md sha256:0f9459434b7aa4f08d35c5853198704efeab0acd9d7007b41aeffcf3e0aef204; research content not consumed -->
+| Step 721 / Tier 1 | Independently rebuild the saved N9 catalogues and pooled grading. | Synthetic saved inputs only; archived scores, complete physical census required. | INCOMPLETE: independent enumeration not implemented; archived 547/613 maps agree 16/16 and 2/2 toy maps, 29 representative re-encryptions pass; saved-score reduction reproduces 40/60, widths 56/4, chance 88/3, exact tail 0.00400202. | [Report](../N9_CATALOGUE_GRADING_REDTEAM_20261030.md); no Eye access or gate credit. |
+
+The saved anonymous score rows reproduce the pooled 40-of-60 grading claim, and all archived representatives replay physically. The independent census and its required controls remain unfinished, so the archived map agreement does not establish completeness independently.
+
+<!-- /Step710 rebase administrative fold -->
+
+
+<!-- Step710 rebase administrative fold: step722_IDEAS_ROWS.md sha256:63693d7fe42e38e1227cd8d5ac2e76ce41abc9a235efc687a52b67c87f19272f; research content not consumed -->
+| 2026-10-30 / Tier 1 / step722 content-clock dose | Can intermediate aggregate sizes preserve S2 and the repeat map together? | FAILED_CONTROL before pilot: task says inherited S2 is lags 1–64, but authenticated 701 sums lags 1–32 and its per-group corner uses that S2. A no-double synthetic pair with only a lag-33 return gives 701 S2=0 and requested 64-lag count=1. | 0 natural blocks/nulls; all dose curves, flags and joint/corner/E counts unavailable. 39,898 primitive cases pass after one documented independent harness repair; no Eye access, family conclusion or gate credit. [Report](../CONTENT_CLOCK_DOSE_20261030.md). |
+
+The planned dose sweep stopped before natural data because its stated S2 definition conflicts with the predecessor's implementation and corner rule. The two definitions give different answers even on a simple no-double example, so the missing dose results should not be treated as negative findings.
+
+<!-- /Step710 rebase administrative fold -->

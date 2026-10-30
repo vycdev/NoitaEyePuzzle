@@ -1,0 +1,228 @@
+{
+  "actual_native_mutants": [
+    {
+      "A": 27,
+      "consumer": "actual codec omits h=a",
+      "id": "PAIR_CAGE",
+      "rejected": true,
+      "trial": 710022700
+    },
+    {
+      "A": 27,
+      "consumer": "actual codec omits h=a",
+      "id": "PAIR_CAGE",
+      "rejected": true,
+      "trial": 710022701
+    },
+    {
+      "A": 27,
+      "consumer": "actual codec omits h=a",
+      "id": "PAIR_HINGE",
+      "rejected": true,
+      "trial": 710022700
+    },
+    {
+      "A": 27,
+      "consumer": "actual codec omits h=a",
+      "id": "PAIR_HINGE",
+      "rejected": true,
+      "trial": 710022701
+    },
+    {
+      "A": 30,
+      "consumer": "actual codec omits h=a",
+      "id": "PAIR_CAGE",
+      "rejected": true,
+      "trial": 710023000
+    },
+    {
+      "A": 30,
+      "consumer": "actual codec omits h=a",
+      "id": "PAIR_CAGE",
+      "rejected": true,
+      "trial": 710023001
+    },
+    {
+      "A": 30,
+      "consumer": "actual codec omits h=a",
+      "id": "PAIR_HINGE",
+      "rejected": true,
+      "trial": 710023000
+    },
+    {
+      "A": 30,
+      "consumer": "actual codec omits h=a",
+      "id": "PAIR_HINGE",
+      "rejected": true,
+      "trial": 710023001
+    },
+    {
+      "consumer": "covariance mapping checks forward map only, omits reverse injectivity",
+      "rejected": true
+    },
+    {
+      "consumer": "digit range consumer validates against125 rather than83",
+      "rejected": true
+    },
+    {
+      "consumer": "exact alias consumer substitutes histogram equality for ordered output equality",
+      "rejected": true
+    },
+    {
+      "N": 7,
+      "consumer": "block consumer drops prefix before preprocessing, erasing real phase",
+      "id": "BLOCK3_REVERSE",
+      "rejected": true
+    },
+    {
+      "N": 7,
+      "consumer": "block consumer drops prefix before preprocessing, erasing real phase",
+      "id": "BLOCK5_ZIGZAG",
+      "rejected": true
+    },
+    {
+      "N": 7,
+      "consumer": "block consumer drops prefix before preprocessing, erasing real phase",
+      "id": "BLOCK3_OVERLAP",
+      "rejected": true
+    },
+    {
+      "N": 7,
+      "consumer": "identity-update codec creates real adjacent double",
+      "rejected": true
+    },
+    {
+      "N": 11,
+      "consumer": "block consumer drops prefix before preprocessing, erasing real phase",
+      "id": "BLOCK3_REVERSE",
+      "rejected": true
+    },
+    {
+      "N": 11,
+      "consumer": "block consumer drops prefix before preprocessing, erasing real phase",
+      "id": "BLOCK5_ZIGZAG",
+      "rejected": true
+    },
+    {
+      "N": 11,
+      "consumer": "block consumer drops prefix before preprocessing, erasing real phase",
+      "id": "BLOCK3_OVERLAP",
+      "rejected": true
+    },
+    {
+      "N": 11,
+      "consumer": "identity-update codec creates real adjacent double",
+      "rejected": true
+    }
+  ],
+  "detector_passages": 1808,
+  "hand_graph": {
+    "J": 35,
+    "M": 35,
+    "R": 70,
+    "component_histogram": {
+      "1": 957,
+      "2": 35
+    }
+  },
+  "hand_lag_counts": [
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36
+  ],
+  "logic_repairs_used": 1,
+  "native_fixtures": 8,
+  "native_physical_characters": 8216,
+  "other_actual_mutants": [
+    "lag0offbyone",
+    "detector minimum25",
+    "singleton counting",
+    "rankRnotR-J",
+    "strict floor>",
+    "MAP<=-10",
+    "exclusiveS2band",
+    "FLOOR<=half"
+  ],
+  "second_faults": 0,
+  "slow_floor_values": {
+    "closure_status": "AT_LEAST",
+    "closures": 69,
+    "extras": 1808,
+    "hits": {
+      "closures": true,
+      "extras": true,
+      "noncommuting": false,
+      "passages": true,
+      "triangle_agreements": true
+    },
+    "joint": false,
+    "max_offsets": 81,
+    "noncommuting": 0,
+    "passages": 1808,
+    "triangle_agreements": 83,
+    "triangle_failures": 0
+  },
+  "source_groups_generated": 0,
+  "status": "PASS"
+}

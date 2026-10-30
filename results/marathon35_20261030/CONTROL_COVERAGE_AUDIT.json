@@ -1,0 +1,37 @@
+{
+  "action": "No repair, extra cohort, tuning or gate/weight credit. Preserve descriptive outputs, deliver FAILED_CONTROL with empty score deltas.",
+  "evidence": {
+    "executed_other_mutants": [
+      "lag0offbyone",
+      "detector minimum25",
+      "singleton counting",
+      "rankRnotR-J",
+      "strict floor>",
+      "MAP<=-10",
+      "exclusiveS2band",
+      "FLOOR<=half"
+    ],
+    "pre_group_control_script": {
+      "bytes": 7688,
+      "path": "results/marathon35_20261030/controls710.py",
+      "sha256": "2b5eb99a50ea5837d10b8c6a7baa5750a01e75c352c841c4b65dcfb5452392a4"
+    },
+    "pre_group_controls": {
+      "bytes": 4315,
+      "path": "results/marathon35_20261030/CONTROLS.json",
+      "sha256": "038fb597cbf75602706d6c81a3dd2e0201327289c0c2750c1d91f509a530a82f"
+    },
+    "pre_group_seal": {
+      "bytes": 3243,
+      "path": "results/marathon35_20261030/PRE_PILOT_SEAL.json",
+      "sha256": "980777115e5ccde6979c60e5973e0ca31bab80e3e7efeb693db17cfe213d190c"
+    }
+  },
+  "fault": "Pre-group actual-faulty-consumer coverage omitted the E conjunction reducer and the combined corner reducer. Their parts/thresholds and finalizer fixtures were checked, but that does not satisfy the explicit each-reducer requirement.",
+  "logic_fault_number": 2,
+  "ordering": "Found in delivery after all cohorts and independent replay; no post-cohort mutant execution is represented as pre-group. Scientific functions are not claimed wrong; the control coverage/order is wrong.",
+  "prior_fault": "Period-one support instrumentation omission; already repaired once before natural groups.",
+  "required": "Stage3: controls all finished before any group; actual faulty consumer (real wrong code, not edited inputs) for each kill and reducer. Repair budget one logic fix; second logic fault FAILED_CONTROL stop.",
+  "research_work_after_discovery": "none; only delivery/finalizer rebuilding on existing serialized rows",
+  "status": "FAILED_CONTROL"
+}

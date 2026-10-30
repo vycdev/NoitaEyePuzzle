@@ -1,0 +1,503 @@
+{
+  "all": {
+    "arms": {
+      "PAIR_CAGE": {
+        "E": 2,
+        "bands": {
+          "J": [
+            30,
+            104
+          ],
+          "M": [
+            195,
+            384
+          ],
+          "R": [
+            232,
+            484
+          ]
+        },
+        "corners": 304,
+        "flags": {
+          "E_gate": false,
+          "S2_band": true,
+          "gain": false,
+          "map_band": false,
+          "null_reaches": false,
+          "rise": false
+        },
+        "likelihood_ratio": {
+          "K0_E": 11,
+          "K0_n": 8192,
+          "arm_E": 2,
+          "arm_n": 8192,
+          "conservative_exact95": [
+            0.6076089703933235,
+            125.9545510883968
+          ],
+          "estimate": 5.5,
+          "method": "P(E|K0)/P(E|arm), ratio of simultaneous97.5% exact marginal intervals, Bonferroni>=95%; paired dependence permitted. E is rare in K0 too."
+        },
+        "n": 8192,
+        "null_subset_arm_corners": 22,
+        "null_subset_n": 512,
+        "null_subset_null_corners": 5,
+        "power_status": null,
+        "tests": {
+          "corner_vs_K0": {
+            "losses": 238,
+            "n": 8192,
+            "p": 0.051293370014900336,
+            "ties": 7678,
+            "wins": 276,
+            "zero_discordance": false
+          },
+          "corner_vs_null": {
+            "losses": 4,
+            "n": 512,
+            "p": 0.0004552602767944336,
+            "ties": 487,
+            "wins": 21,
+            "zero_discordance": false
+          }
+        },
+        "verdict": "NONE"
+      },
+      "PAIR_HINGE": {
+        "E": 7,
+        "bands": {
+          "J": [
+            30,
+            106
+          ],
+          "M": [
+            191,
+            382
+          ],
+          "R": [
+            228,
+            477
+          ]
+        },
+        "corners": 346,
+        "flags": {
+          "E_gate": false,
+          "S2_band": true,
+          "gain": false,
+          "map_band": false,
+          "null_reaches": true,
+          "rise": false
+        },
+        "likelihood_ratio": {
+          "K0_E": 11,
+          "K0_n": 8192,
+          "arm_E": 7,
+          "arm_n": 8192,
+          "conservative_exact95": [
+            0.31589738064124867,
+            8.636683991359499
+          ],
+          "estimate": 1.5714285714285714,
+          "method": "P(E|K0)/P(E|arm), ratio of simultaneous97.5% exact marginal intervals, Bonferroni>=95%; paired dependence permitted. E is rare in K0 too."
+        },
+        "n": 8192,
+        "null_subset_arm_corners": 22,
+        "null_subset_n": 512,
+        "null_subset_null_corners": 14,
+        "power_status": null,
+        "tests": {
+          "corner_vs_K0": {
+            "losses": 244,
+            "n": 8192,
+            "p": 0.00045063968185829223,
+            "ties": 7624,
+            "wins": 324,
+            "zero_discordance": false
+          },
+          "corner_vs_null": {
+            "losses": 13,
+            "n": 512,
+            "p": 0.11474050651304424,
+            "ties": 478,
+            "wins": 21,
+            "zero_discordance": false
+          }
+        },
+        "verdict": "NULL_REACHES"
+      }
+    },
+    "best_arm": "PAIR_CAGE",
+    "instrument_gate": true,
+    "kills": {
+      "PAIR_CAGE": {
+        "J5": 191,
+        "K0_J5": 128,
+        "all_triggers": [],
+        "floor_test": {
+          "losses": 85,
+          "n": 256,
+          "p": 0.9999999999199497,
+          "ties": 149,
+          "wins": 22,
+          "zero_discordance": false
+        },
+        "kill": null,
+        "medianS2": 55.5,
+        "paired_median_J_difference": 0.0
+      },
+      "PAIR_HINGE": {
+        "J5": 198,
+        "K0_J5": 128,
+        "all_triggers": [],
+        "floor_test": {
+          "losses": 88,
+          "n": 256,
+          "p": 0.9999999999997043,
+          "ties": 150,
+          "wins": 18,
+          "zero_discordance": false
+        },
+        "kill": null,
+        "medianS2": 60.0,
+        "paired_median_J_difference": 0.0
+      }
+    },
+    "verdict": "NONE",
+    "weights": {
+      "Heavy": 1,
+      "Unknown": -1
+    }
+  },
+  "en": {
+    "arms": {
+      "PAIR_CAGE": {
+        "E": 1,
+        "bands": {
+          "J": [
+            30,
+            105
+          ],
+          "M": [
+            194,
+            380
+          ],
+          "R": [
+            230,
+            484
+          ]
+        },
+        "corners": 152,
+        "flags": {
+          "E_gate": false,
+          "S2_band": true,
+          "gain": false,
+          "map_band": false,
+          "null_reaches": true,
+          "rise": false
+        },
+        "likelihood_ratio": {
+          "K0_E": 2,
+          "K0_n": 4096,
+          "arm_E": 1,
+          "arm_n": 4096,
+          "conservative_exact95": [
+            0.026208193630711734,
+            645.2297606133437
+          ],
+          "estimate": 2.0,
+          "method": "P(E|K0)/P(E|arm), ratio of simultaneous97.5% exact marginal intervals, Bonferroni>=95%; paired dependence permitted. E is rare in K0 too."
+        },
+        "n": 4096,
+        "null_subset_arm_corners": 8,
+        "null_subset_n": 256,
+        "null_subset_null_corners": 2,
+        "power_status": null,
+        "tests": {
+          "corner_vs_K0": {
+            "losses": 119,
+            "n": 4096,
+            "p": 0.1069420668962591,
+            "ties": 3837,
+            "wins": 140,
+            "zero_discordance": false
+          },
+          "corner_vs_null": {
+            "losses": 1,
+            "n": 256,
+            "p": 0.03515625,
+            "ties": 248,
+            "wins": 7,
+            "zero_discordance": false
+          }
+        },
+        "verdict": "NULL_REACHES"
+      },
+      "PAIR_HINGE": {
+        "E": 2,
+        "bands": {
+          "J": [
+            30,
+            106
+          ],
+          "M": [
+            194,
+            385
+          ],
+          "R": [
+            228,
+            480
+          ]
+        },
+        "corners": 171,
+        "flags": {
+          "E_gate": false,
+          "S2_band": true,
+          "gain": false,
+          "map_band": false,
+          "null_reaches": true,
+          "rise": false
+        },
+        "likelihood_ratio": {
+          "K0_E": 2,
+          "K0_n": 4096,
+          "arm_E": 2,
+          "arm_n": 4096,
+          "conservative_exact95": [
+            0.02059127335509679,
+            48.56426228504602
+          ],
+          "estimate": 1.0,
+          "method": "P(E|K0)/P(E|arm), ratio of simultaneous97.5% exact marginal intervals, Bonferroni>=95%; paired dependence permitted. E is rare in K0 too."
+        },
+        "n": 4096,
+        "null_subset_arm_corners": 12,
+        "null_subset_n": 256,
+        "null_subset_null_corners": 8,
+        "power_status": null,
+        "tests": {
+          "corner_vs_K0": {
+            "losses": 116,
+            "n": 4096,
+            "p": 0.008940530365289471,
+            "ties": 3824,
+            "wins": 156,
+            "zero_discordance": false
+          },
+          "corner_vs_null": {
+            "losses": 7,
+            "n": 256,
+            "p": 0.2403411865234375,
+            "ties": 238,
+            "wins": 11,
+            "zero_discordance": false
+          }
+        },
+        "verdict": "NULL_REACHES"
+      }
+    },
+    "best_arm": "PAIR_HINGE",
+    "instrument_gate": true,
+    "kills": {
+      "PAIR_CAGE": {
+        "J5": 191,
+        "K0_J5": 128,
+        "all_triggers": [],
+        "floor_test": {
+          "losses": 85,
+          "n": 256,
+          "p": 0.9999999999199497,
+          "ties": 149,
+          "wins": 22,
+          "zero_discordance": false
+        },
+        "kill": null,
+        "medianS2": 55.5,
+        "paired_median_J_difference": 0.0
+      },
+      "PAIR_HINGE": {
+        "J5": 198,
+        "K0_J5": 128,
+        "all_triggers": [],
+        "floor_test": {
+          "losses": 88,
+          "n": 256,
+          "p": 0.9999999999997043,
+          "ties": 150,
+          "wins": 18,
+          "zero_discordance": false
+        },
+        "kill": null,
+        "medianS2": 60.0,
+        "paired_median_J_difference": 0.0
+      }
+    },
+    "verdict": "NULL_REACHES",
+    "weights": {}
+  },
+  "fi": {
+    "arms": {
+      "PAIR_CAGE": {
+        "E": 1,
+        "bands": {
+          "J": [
+            30,
+            102
+          ],
+          "M": [
+            196,
+            403
+          ],
+          "R": [
+            232,
+            484
+          ]
+        },
+        "corners": 152,
+        "flags": {
+          "E_gate": false,
+          "S2_band": true,
+          "gain": false,
+          "map_band": false,
+          "null_reaches": false,
+          "rise": false
+        },
+        "likelihood_ratio": {
+          "K0_E": 9,
+          "K0_n": 4096,
+          "arm_E": 1,
+          "arm_n": 4096,
+          "conservative_exact95": [
+            0.5714802956515829,
+            1459.5405049898004
+          ],
+          "estimate": 9.0,
+          "method": "P(E|K0)/P(E|arm), ratio of simultaneous97.5% exact marginal intervals, Bonferroni>=95%; paired dependence permitted. E is rare in K0 too."
+        },
+        "n": 4096,
+        "null_subset_arm_corners": 14,
+        "null_subset_n": 256,
+        "null_subset_null_corners": 3,
+        "power_status": null,
+        "tests": {
+          "corner_vs_K0": {
+            "losses": 119,
+            "n": 4096,
+            "p": 0.15818182348501908,
+            "ties": 3841,
+            "wins": 136,
+            "zero_discordance": false
+          },
+          "corner_vs_null": {
+            "losses": 3,
+            "n": 256,
+            "p": 0.0063629150390625,
+            "ties": 239,
+            "wins": 14,
+            "zero_discordance": false
+          }
+        },
+        "verdict": "NONE"
+      },
+      "PAIR_HINGE": {
+        "E": 5,
+        "bands": {
+          "J": [
+            30,
+            111
+          ],
+          "M": [
+            191,
+            371
+          ],
+          "R": [
+            231,
+            467
+          ]
+        },
+        "corners": 175,
+        "flags": {
+          "E_gate": false,
+          "S2_band": true,
+          "gain": false,
+          "map_band": true,
+          "null_reaches": true,
+          "rise": false
+        },
+        "likelihood_ratio": {
+          "K0_E": 9,
+          "K0_n": 4096,
+          "arm_E": 5,
+          "arm_n": 4096,
+          "conservative_exact95": [
+            0.28574818744923025,
+            13.558802393795569
+          ],
+          "estimate": 1.8,
+          "method": "P(E|K0)/P(E|arm), ratio of simultaneous97.5% exact marginal intervals, Bonferroni>=95%; paired dependence permitted. E is rare in K0 too."
+        },
+        "n": 4096,
+        "null_subset_arm_corners": 10,
+        "null_subset_n": 256,
+        "null_subset_null_corners": 6,
+        "power_status": null,
+        "tests": {
+          "corner_vs_K0": {
+            "losses": 128,
+            "n": 4096,
+            "p": 0.011619426113597692,
+            "ties": 3800,
+            "wins": 168,
+            "zero_discordance": false
+          },
+          "corner_vs_null": {
+            "losses": 6,
+            "n": 256,
+            "p": 0.2272491455078125,
+            "ties": 240,
+            "wins": 10,
+            "zero_discordance": false
+          }
+        },
+        "verdict": "NULL_REACHES"
+      }
+    },
+    "best_arm": "PAIR_CAGE",
+    "instrument_gate": true,
+    "kills": {
+      "PAIR_CAGE": {
+        "J5": 191,
+        "K0_J5": 128,
+        "all_triggers": [],
+        "floor_test": {
+          "losses": 85,
+          "n": 256,
+          "p": 0.9999999999199497,
+          "ties": 149,
+          "wins": 22,
+          "zero_discordance": false
+        },
+        "kill": null,
+        "medianS2": 55.5,
+        "paired_median_J_difference": 0.0
+      },
+      "PAIR_HINGE": {
+        "J5": 198,
+        "K0_J5": 128,
+        "all_triggers": [],
+        "floor_test": {
+          "losses": 88,
+          "n": 256,
+          "p": 0.9999999999997043,
+          "ties": 150,
+          "wins": 18,
+          "zero_discordance": false
+        },
+        "kill": null,
+        "medianS2": 60.0,
+        "paired_median_J_difference": 0.0
+      }
+    },
+    "verdict": "NONE",
+    "weights": {}
+  }
+}

@@ -1,0 +1,500 @@
+{
+  "all": {
+    "arms": {
+      "PAIR_CAGE": {
+        "E": 0,
+        "bands": {
+          "J": [
+            34,
+            77
+          ],
+          "M": [
+            236,
+            313
+          ],
+          "R": [
+            272,
+            384
+          ]
+        },
+        "corners": 9,
+        "flags": {
+          "E_gate": false,
+          "S2_band": true,
+          "gain": false,
+          "map_band": false,
+          "null_reaches": false,
+          "rise": false
+        },
+        "likelihood_ratio": {
+          "K0_E": 0,
+          "K0_n": 256,
+          "arm_E": 0,
+          "arm_n": 256,
+          "conservative_exact95": [
+            0.0,
+            "INF"
+          ],
+          "estimate": null,
+          "method": "P(E|K0)/P(E|arm), ratio of simultaneous97.5% exact marginal intervals, Bonferroni>=95%; paired dependence permitted. E is rare in K0 too."
+        },
+        "n": 256,
+        "null_subset_arm_corners": 3,
+        "null_subset_n": 64,
+        "null_subset_null_corners": 0,
+        "power_status": "FAILED_CONTROL",
+        "tests": {
+          "corner_vs_K0": {
+            "losses": 8,
+            "n": 256,
+            "p": 0.5,
+            "ties": 239,
+            "wins": 9,
+            "zero_discordance": false
+          },
+          "corner_vs_null": {
+            "losses": 0,
+            "n": 64,
+            "p": 0.125,
+            "ties": 61,
+            "wins": 3,
+            "zero_discordance": false
+          }
+        },
+        "verdict": "FAILED_CONTROL"
+      },
+      "PAIR_HINGE": {
+        "E": 0,
+        "bands": {
+          "J": [
+            31,
+            70
+          ],
+          "M": [
+            238,
+            365
+          ],
+          "R": [
+            269,
+            432
+          ]
+        },
+        "corners": 8,
+        "flags": {
+          "E_gate": false,
+          "S2_band": true,
+          "gain": false,
+          "map_band": false,
+          "null_reaches": false,
+          "rise": true
+        },
+        "likelihood_ratio": {
+          "K0_E": 0,
+          "K0_n": 256,
+          "arm_E": 0,
+          "arm_n": 256,
+          "conservative_exact95": [
+            0.0,
+            "INF"
+          ],
+          "estimate": null,
+          "method": "P(E|K0)/P(E|arm), ratio of simultaneous97.5% exact marginal intervals, Bonferroni>=95%; paired dependence permitted. E is rare in K0 too."
+        },
+        "n": 256,
+        "null_subset_arm_corners": 3,
+        "null_subset_n": 64,
+        "null_subset_null_corners": 0,
+        "power_status": "FAILED_CONTROL",
+        "tests": {
+          "corner_vs_K0": {
+            "losses": 6,
+            "n": 256,
+            "p": 0.61279296875,
+            "ties": 244,
+            "wins": 6,
+            "zero_discordance": false
+          },
+          "corner_vs_null": {
+            "losses": 0,
+            "n": 64,
+            "p": 0.125,
+            "ties": 61,
+            "wins": 3,
+            "zero_discordance": false
+          }
+        },
+        "verdict": "FAILED_CONTROL"
+      }
+    },
+    "best_arm": "PAIR_CAGE",
+    "instrument_gate": true,
+    "kills": {
+      "PAIR_CAGE": {
+        "J5": 191,
+        "K0_J5": 128,
+        "all_triggers": [],
+        "floor_test": {
+          "losses": 85,
+          "n": 256,
+          "p": 0.9999999999199497,
+          "ties": 149,
+          "wins": 22,
+          "zero_discordance": false
+        },
+        "kill": null,
+        "medianS2": 55.5,
+        "paired_median_J_difference": 0.0
+      },
+      "PAIR_HINGE": {
+        "J5": 198,
+        "K0_J5": 128,
+        "all_triggers": [],
+        "floor_test": {
+          "losses": 88,
+          "n": 256,
+          "p": 0.9999999999997043,
+          "ties": 150,
+          "wins": 18,
+          "zero_discordance": false
+        },
+        "kill": null,
+        "medianS2": 60.0,
+        "paired_median_J_difference": 0.0
+      }
+    },
+    "verdict": "FAILED_CONTROL",
+    "weights": {}
+  },
+  "en": {
+    "arms": {
+      "PAIR_CAGE": {
+        "E": 0,
+        "bands": {
+          "J": [
+            34,
+            77
+          ],
+          "M": [
+            236,
+            310
+          ],
+          "R": [
+            288,
+            372
+          ]
+        },
+        "corners": 6,
+        "flags": {
+          "E_gate": false,
+          "S2_band": true,
+          "gain": false,
+          "map_band": false,
+          "null_reaches": false,
+          "rise": false
+        },
+        "likelihood_ratio": {
+          "K0_E": 0,
+          "K0_n": 128,
+          "arm_E": 0,
+          "arm_n": 128,
+          "conservative_exact95": [
+            0.0,
+            "INF"
+          ],
+          "estimate": null,
+          "method": "P(E|K0)/P(E|arm), ratio of simultaneous97.5% exact marginal intervals, Bonferroni>=95%; paired dependence permitted. E is rare in K0 too."
+        },
+        "n": 128,
+        "null_subset_arm_corners": 2,
+        "null_subset_n": 32,
+        "null_subset_null_corners": 0,
+        "power_status": "FAILED_CONTROL",
+        "tests": {
+          "corner_vs_K0": {
+            "losses": 5,
+            "n": 128,
+            "p": 0.5,
+            "ties": 117,
+            "wins": 6,
+            "zero_discordance": false
+          },
+          "corner_vs_null": {
+            "losses": 0,
+            "n": 32,
+            "p": 0.25,
+            "ties": 30,
+            "wins": 2,
+            "zero_discordance": false
+          }
+        },
+        "verdict": "FAILED_CONTROL"
+      },
+      "PAIR_HINGE": {
+        "E": 0,
+        "bands": {
+          "J": [
+            31,
+            70
+          ],
+          "M": [
+            238,
+            362
+          ],
+          "R": [
+            269,
+            432
+          ]
+        },
+        "corners": 4,
+        "flags": {
+          "E_gate": false,
+          "S2_band": true,
+          "gain": false,
+          "map_band": false,
+          "null_reaches": false,
+          "rise": false
+        },
+        "likelihood_ratio": {
+          "K0_E": 0,
+          "K0_n": 128,
+          "arm_E": 0,
+          "arm_n": 128,
+          "conservative_exact95": [
+            0.0,
+            "INF"
+          ],
+          "estimate": null,
+          "method": "P(E|K0)/P(E|arm), ratio of simultaneous97.5% exact marginal intervals, Bonferroni>=95%; paired dependence permitted. E is rare in K0 too."
+        },
+        "n": 128,
+        "null_subset_arm_corners": 2,
+        "null_subset_n": 32,
+        "null_subset_null_corners": 0,
+        "power_status": "FAILED_CONTROL",
+        "tests": {
+          "corner_vs_K0": {
+            "losses": 4,
+            "n": 128,
+            "p": 0.7734375,
+            "ties": 121,
+            "wins": 3,
+            "zero_discordance": false
+          },
+          "corner_vs_null": {
+            "losses": 0,
+            "n": 32,
+            "p": 0.25,
+            "ties": 30,
+            "wins": 2,
+            "zero_discordance": false
+          }
+        },
+        "verdict": "FAILED_CONTROL"
+      }
+    },
+    "best_arm": "PAIR_CAGE",
+    "instrument_gate": true,
+    "kills": {
+      "PAIR_CAGE": {
+        "J5": 191,
+        "K0_J5": 128,
+        "all_triggers": [],
+        "floor_test": {
+          "losses": 85,
+          "n": 256,
+          "p": 0.9999999999199497,
+          "ties": 149,
+          "wins": 22,
+          "zero_discordance": false
+        },
+        "kill": null,
+        "medianS2": 55.5,
+        "paired_median_J_difference": 0.0
+      },
+      "PAIR_HINGE": {
+        "J5": 198,
+        "K0_J5": 128,
+        "all_triggers": [],
+        "floor_test": {
+          "losses": 88,
+          "n": 256,
+          "p": 0.9999999999997043,
+          "ties": 150,
+          "wins": 18,
+          "zero_discordance": false
+        },
+        "kill": null,
+        "medianS2": 60.0,
+        "paired_median_J_difference": 0.0
+      }
+    },
+    "verdict": "FAILED_CONTROL",
+    "weights": {}
+  },
+  "fi": {
+    "arms": {
+      "PAIR_CAGE": {
+        "E": 0,
+        "bands": {
+          "J": [
+            35,
+            71
+          ],
+          "M": [
+            237,
+            313
+          ],
+          "R": [
+            272,
+            384
+          ]
+        },
+        "corners": 3,
+        "flags": {
+          "E_gate": false,
+          "S2_band": true,
+          "gain": false,
+          "map_band": false,
+          "null_reaches": false,
+          "rise": false
+        },
+        "likelihood_ratio": {
+          "K0_E": 0,
+          "K0_n": 128,
+          "arm_E": 0,
+          "arm_n": 128,
+          "conservative_exact95": [
+            0.0,
+            "INF"
+          ],
+          "estimate": null,
+          "method": "P(E|K0)/P(E|arm), ratio of simultaneous97.5% exact marginal intervals, Bonferroni>=95%; paired dependence permitted. E is rare in K0 too."
+        },
+        "n": 128,
+        "null_subset_arm_corners": 1,
+        "null_subset_n": 32,
+        "null_subset_null_corners": 0,
+        "power_status": "FAILED_CONTROL",
+        "tests": {
+          "corner_vs_K0": {
+            "losses": 3,
+            "n": 128,
+            "p": 0.65625,
+            "ties": 122,
+            "wins": 3,
+            "zero_discordance": false
+          },
+          "corner_vs_null": {
+            "losses": 0,
+            "n": 32,
+            "p": 0.5,
+            "ties": 31,
+            "wins": 1,
+            "zero_discordance": false
+          }
+        },
+        "verdict": "FAILED_CONTROL"
+      },
+      "PAIR_HINGE": {
+        "E": 0,
+        "bands": {
+          "J": [
+            39,
+            66
+          ],
+          "M": [
+            256,
+            365
+          ],
+          "R": [
+            302,
+            407
+          ]
+        },
+        "corners": 4,
+        "flags": {
+          "E_gate": false,
+          "S2_band": true,
+          "gain": false,
+          "map_band": false,
+          "null_reaches": false,
+          "rise": true
+        },
+        "likelihood_ratio": {
+          "K0_E": 0,
+          "K0_n": 128,
+          "arm_E": 0,
+          "arm_n": 128,
+          "conservative_exact95": [
+            0.0,
+            "INF"
+          ],
+          "estimate": null,
+          "method": "P(E|K0)/P(E|arm), ratio of simultaneous97.5% exact marginal intervals, Bonferroni>=95%; paired dependence permitted. E is rare in K0 too."
+        },
+        "n": 128,
+        "null_subset_arm_corners": 1,
+        "null_subset_n": 32,
+        "null_subset_null_corners": 0,
+        "power_status": "FAILED_CONTROL",
+        "tests": {
+          "corner_vs_K0": {
+            "losses": 2,
+            "n": 128,
+            "p": 0.5,
+            "ties": 123,
+            "wins": 3,
+            "zero_discordance": false
+          },
+          "corner_vs_null": {
+            "losses": 0,
+            "n": 32,
+            "p": 0.5,
+            "ties": 31,
+            "wins": 1,
+            "zero_discordance": false
+          }
+        },
+        "verdict": "FAILED_CONTROL"
+      }
+    },
+    "best_arm": "PAIR_HINGE",
+    "instrument_gate": true,
+    "kills": {
+      "PAIR_CAGE": {
+        "J5": 191,
+        "K0_J5": 128,
+        "all_triggers": [],
+        "floor_test": {
+          "losses": 85,
+          "n": 256,
+          "p": 0.9999999999199497,
+          "ties": 149,
+          "wins": 22,
+          "zero_discordance": false
+        },
+        "kill": null,
+        "medianS2": 55.5,
+        "paired_median_J_difference": 0.0
+      },
+      "PAIR_HINGE": {
+        "J5": 198,
+        "K0_J5": 128,
+        "all_triggers": [],
+        "floor_test": {
+          "losses": 88,
+          "n": 256,
+          "p": 0.9999999999997043,
+          "ties": 150,
+          "wins": 18,
+          "zero_discordance": false
+        },
+        "kill": null,
+        "medianS2": 60.0,
+        "paired_median_J_difference": 0.0
+      }
+    },
+    "verdict": "FAILED_CONTROL",
+    "weights": {}
+  }
+}

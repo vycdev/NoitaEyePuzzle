@@ -1,0 +1,162 @@
+{
+  "all_verdict_branches": true,
+  "boundaries": [
+    {
+      "corners": 40,
+      "high": 1,
+      "map_band": false,
+      "verdict": "PARTIAL"
+    },
+    {
+      "corners": 40,
+      "high": 2,
+      "map_band": true,
+      "verdict": "NONE"
+    },
+    {
+      "corners": 40,
+      "high": 3,
+      "map_band": true,
+      "verdict": "CANDIDATE"
+    },
+    {
+      "corners": 100,
+      "high": 2,
+      "map_band": false,
+      "verdict": "PARTIAL"
+    },
+    {
+      "corners": 100,
+      "high": 3,
+      "map_band": true,
+      "verdict": "CANDIDATE"
+    }
+  ],
+  "cases": [
+    {
+      "arm": "PAIR_CAGE",
+      "case": "FAILED_CONTROL",
+      "expected": "FAILED_CONTROL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|FAILED_CONTROL|PAIR_CAGE|{}|\n|en|FAILED_CONTROL|PAIR_CAGE|{}|\n|fi|FAILED_CONTROL|PAIR_CAGE|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|PAIR_CAGE|FAILED_CONTROL|7.888609052210118e-31 / 7.888609052210118e-31|0.0 [0.0, 0.12123175532029534]|\n|en|PAIR_CAGE|FAILED_CONTROL|8.881784197001252e-16 / 8.881784197001252e-16|0.0 [0.0, 0.2816574087854098]|\n|fi|PAIR_CAGE|FAILED_CONTROL|8.881784197001252e-16 / 8.881784197001252e-16|0.0 [0.0, 0.2816574087854098]|\n"
+    },
+    {
+      "arm": "PAIR_CAGE",
+      "case": "NO_ELIGIBLE_ARM",
+      "expected": "NO_ELIGIBLE_ARM",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NO_ELIGIBLE_ARM|PAIR_CAGE|{}|\n|en|NO_ELIGIBLE_ARM|PAIR_CAGE|{}|\n|fi|NO_ELIGIBLE_ARM|PAIR_CAGE|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|PAIR_CAGE|NO_ELIGIBLE_ARM|7.888609052210118e-31 / 7.888609052210118e-31|0.0 [0.0, 0.12123175532029534]|\n|en|PAIR_CAGE|NO_ELIGIBLE_ARM|8.881784197001252e-16 / 8.881784197001252e-16|0.0 [0.0, 0.2816574087854098]|\n|fi|PAIR_CAGE|NO_ELIGIBLE_ARM|8.881784197001252e-16 / 8.881784197001252e-16|0.0 [0.0, 0.2816574087854098]|\n"
+    },
+    {
+      "arm": "PAIR_CAGE",
+      "case": "KILLED",
+      "expected": "KILLED",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|KILLED|PAIR_CAGE|{}|\n|en|KILLED|PAIR_CAGE|{}|\n|fi|KILLED|PAIR_CAGE|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|PAIR_CAGE|KILLED|7.888609052210118e-31 / 7.888609052210118e-31|0.0 [0.0, 0.12123175532029534]|\n|en|PAIR_CAGE|KILLED|8.881784197001252e-16 / 8.881784197001252e-16|0.0 [0.0, 0.2816574087854098]|\n|fi|PAIR_CAGE|KILLED|8.881784197001252e-16 / 8.881784197001252e-16|0.0 [0.0, 0.2816574087854098]|\n"
+    },
+    {
+      "arm": "PAIR_CAGE",
+      "case": "NULL_REACHES",
+      "expected": "NULL_REACHES",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NULL_REACHES|PAIR_CAGE|{}|\n|en|NULL_REACHES|PAIR_CAGE|{}|\n|fi|NULL_REACHES|PAIR_CAGE|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|PAIR_CAGE|NULL_REACHES|1.0 / 1.0|None [0.0, 'INF']|\n|en|PAIR_CAGE|NULL_REACHES|1.0 / 1.0|None [0.0, 'INF']|\n|fi|PAIR_CAGE|NULL_REACHES|1.0 / 1.0|None [0.0, 'INF']|\n"
+    },
+    {
+      "arm": "PAIR_CAGE",
+      "case": "UNPOWERED_COHORT",
+      "expected": "UNPOWERED_COHORT",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|UNPOWERED_COHORT|PAIR_CAGE|{}|\n|en|UNPOWERED_COHORT|PAIR_CAGE|{}|\n|fi|UNPOWERED_COHORT|PAIR_CAGE|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|PAIR_CAGE|UNPOWERED_COHORT|7.888609052210118e-31 / 7.888609052210118e-31|0.0 [0.0, 0.12123175532029534]|\n|en|PAIR_CAGE|UNPOWERED_COHORT|8.881784197001252e-16 / 8.881784197001252e-16|0.0 [0.0, 0.2816574087854098]|\n|fi|PAIR_CAGE|UNPOWERED_COHORT|8.881784197001252e-16 / 8.881784197001252e-16|0.0 [0.0, 0.2816574087854098]|\n"
+    },
+    {
+      "arm": "PAIR_CAGE",
+      "case": "CANDIDATE",
+      "expected": "CANDIDATE",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|CANDIDATE|PAIR_CAGE|{'Context': 3, 'Heavy': -2, 'Letter-dependent': -1}|\n|en|CANDIDATE|PAIR_CAGE|{}|\n|fi|CANDIDATE|PAIR_CAGE|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|PAIR_CAGE|CANDIDATE|7.888609052210118e-31 / 7.888609052210118e-31|0.0 [0.0, 0.12123175532029534]|\n|en|PAIR_CAGE|CANDIDATE|8.881784197001252e-16 / 8.881784197001252e-16|0.0 [0.0, 0.2816574087854098]|\n|fi|PAIR_CAGE|CANDIDATE|8.881784197001252e-16 / 8.881784197001252e-16|0.0 [0.0, 0.2816574087854098]|\n"
+    },
+    {
+      "arm": "PAIR_CAGE",
+      "case": "PARTIAL",
+      "expected": "PARTIAL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|PARTIAL|PAIR_CAGE|{'Context': 1, 'Heavy': -1}|\n|en|PARTIAL|PAIR_CAGE|{}|\n|fi|PARTIAL|PAIR_CAGE|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|PAIR_CAGE|PARTIAL|7.888609052210118e-31 / 7.888609052210118e-31|None [0.0, 'INF']|\n|en|PAIR_CAGE|PARTIAL|8.881784197001252e-16 / 8.881784197001252e-16|None [0.0, 'INF']|\n|fi|PAIR_CAGE|PARTIAL|8.881784197001252e-16 / 8.881784197001252e-16|None [0.0, 'INF']|\n"
+    },
+    {
+      "arm": "PAIR_CAGE",
+      "case": "MAP_TRADEOFF",
+      "expected": "MAP_TRADEOFF",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|MAP_TRADEOFF|PAIR_CAGE|{}|\n|en|MAP_TRADEOFF|PAIR_CAGE|{}|\n|fi|MAP_TRADEOFF|PAIR_CAGE|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|PAIR_CAGE|MAP_TRADEOFF|7.888609052210118e-31 / 7.888609052210118e-31|0.0 [0.0, 0.12123175532029534]|\n|en|PAIR_CAGE|MAP_TRADEOFF|8.881784197001252e-16 / 8.881784197001252e-16|0.0 [0.0, 0.2816574087854098]|\n|fi|PAIR_CAGE|MAP_TRADEOFF|8.881784197001252e-16 / 8.881784197001252e-16|0.0 [0.0, 0.2816574087854098]|\n"
+    },
+    {
+      "arm": "PAIR_CAGE",
+      "case": "NONE",
+      "expected": "NONE",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NONE|PAIR_CAGE|{'Heavy': 1, 'Unknown': -1}|\n|en|NONE|PAIR_CAGE|{}|\n|fi|NONE|PAIR_CAGE|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|PAIR_CAGE|NONE|1.0 / 1.0|None [0.0, 'INF']|\n|en|PAIR_CAGE|NONE|1.0 / 1.0|None [0.0, 'INF']|\n|fi|PAIR_CAGE|NONE|1.0 / 1.0|None [0.0, 'INF']|\n"
+    },
+    {
+      "arm": "PAIR_HINGE",
+      "case": "FAILED_CONTROL",
+      "expected": "FAILED_CONTROL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|FAILED_CONTROL|PAIR_HINGE|{}|\n|en|FAILED_CONTROL|PAIR_HINGE|{}|\n|fi|FAILED_CONTROL|PAIR_HINGE|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|PAIR_HINGE|FAILED_CONTROL|7.888609052210118e-31 / 7.888609052210118e-31|0.0 [0.0, 0.12123175532029534]|\n|en|PAIR_HINGE|FAILED_CONTROL|8.881784197001252e-16 / 8.881784197001252e-16|0.0 [0.0, 0.2816574087854098]|\n|fi|PAIR_HINGE|FAILED_CONTROL|8.881784197001252e-16 / 8.881784197001252e-16|0.0 [0.0, 0.2816574087854098]|\n"
+    },
+    {
+      "arm": "PAIR_HINGE",
+      "case": "NO_ELIGIBLE_ARM",
+      "expected": "NO_ELIGIBLE_ARM",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NO_ELIGIBLE_ARM|PAIR_HINGE|{}|\n|en|NO_ELIGIBLE_ARM|PAIR_HINGE|{}|\n|fi|NO_ELIGIBLE_ARM|PAIR_HINGE|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|PAIR_HINGE|NO_ELIGIBLE_ARM|7.888609052210118e-31 / 7.888609052210118e-31|0.0 [0.0, 0.12123175532029534]|\n|en|PAIR_HINGE|NO_ELIGIBLE_ARM|8.881784197001252e-16 / 8.881784197001252e-16|0.0 [0.0, 0.2816574087854098]|\n|fi|PAIR_HINGE|NO_ELIGIBLE_ARM|8.881784197001252e-16 / 8.881784197001252e-16|0.0 [0.0, 0.2816574087854098]|\n"
+    },
+    {
+      "arm": "PAIR_HINGE",
+      "case": "KILLED",
+      "expected": "KILLED",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|KILLED|PAIR_HINGE|{}|\n|en|KILLED|PAIR_HINGE|{}|\n|fi|KILLED|PAIR_HINGE|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|PAIR_HINGE|KILLED|7.888609052210118e-31 / 7.888609052210118e-31|0.0 [0.0, 0.12123175532029534]|\n|en|PAIR_HINGE|KILLED|8.881784197001252e-16 / 8.881784197001252e-16|0.0 [0.0, 0.2816574087854098]|\n|fi|PAIR_HINGE|KILLED|8.881784197001252e-16 / 8.881784197001252e-16|0.0 [0.0, 0.2816574087854098]|\n"
+    },
+    {
+      "arm": "PAIR_HINGE",
+      "case": "NULL_REACHES",
+      "expected": "NULL_REACHES",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NULL_REACHES|PAIR_HINGE|{}|\n|en|NULL_REACHES|PAIR_HINGE|{}|\n|fi|NULL_REACHES|PAIR_HINGE|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|PAIR_HINGE|NULL_REACHES|1.0 / 1.0|None [0.0, 'INF']|\n|en|PAIR_HINGE|NULL_REACHES|1.0 / 1.0|None [0.0, 'INF']|\n|fi|PAIR_HINGE|NULL_REACHES|1.0 / 1.0|None [0.0, 'INF']|\n"
+    },
+    {
+      "arm": "PAIR_HINGE",
+      "case": "UNPOWERED_COHORT",
+      "expected": "UNPOWERED_COHORT",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|UNPOWERED_COHORT|PAIR_HINGE|{}|\n|en|UNPOWERED_COHORT|PAIR_HINGE|{}|\n|fi|UNPOWERED_COHORT|PAIR_HINGE|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|PAIR_HINGE|UNPOWERED_COHORT|7.888609052210118e-31 / 7.888609052210118e-31|0.0 [0.0, 0.12123175532029534]|\n|en|PAIR_HINGE|UNPOWERED_COHORT|8.881784197001252e-16 / 8.881784197001252e-16|0.0 [0.0, 0.2816574087854098]|\n|fi|PAIR_HINGE|UNPOWERED_COHORT|8.881784197001252e-16 / 8.881784197001252e-16|0.0 [0.0, 0.2816574087854098]|\n"
+    },
+    {
+      "arm": "PAIR_HINGE",
+      "case": "CANDIDATE",
+      "expected": "CANDIDATE",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|CANDIDATE|PAIR_HINGE|{'Context': 3, 'Heavy': -2, 'Letter-dependent': -1}|\n|en|CANDIDATE|PAIR_HINGE|{}|\n|fi|CANDIDATE|PAIR_HINGE|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|PAIR_HINGE|CANDIDATE|7.888609052210118e-31 / 7.888609052210118e-31|0.0 [0.0, 0.12123175532029534]|\n|en|PAIR_HINGE|CANDIDATE|8.881784197001252e-16 / 8.881784197001252e-16|0.0 [0.0, 0.2816574087854098]|\n|fi|PAIR_HINGE|CANDIDATE|8.881784197001252e-16 / 8.881784197001252e-16|0.0 [0.0, 0.2816574087854098]|\n"
+    },
+    {
+      "arm": "PAIR_HINGE",
+      "case": "PARTIAL",
+      "expected": "PARTIAL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|PARTIAL|PAIR_HINGE|{'Context': 1, 'Heavy': -1}|\n|en|PARTIAL|PAIR_HINGE|{}|\n|fi|PARTIAL|PAIR_HINGE|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|PAIR_HINGE|PARTIAL|7.888609052210118e-31 / 7.888609052210118e-31|None [0.0, 'INF']|\n|en|PAIR_HINGE|PARTIAL|8.881784197001252e-16 / 8.881784197001252e-16|None [0.0, 'INF']|\n|fi|PAIR_HINGE|PARTIAL|8.881784197001252e-16 / 8.881784197001252e-16|None [0.0, 'INF']|\n"
+    },
+    {
+      "arm": "PAIR_HINGE",
+      "case": "MAP_TRADEOFF",
+      "expected": "MAP_TRADEOFF",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|MAP_TRADEOFF|PAIR_HINGE|{}|\n|en|MAP_TRADEOFF|PAIR_HINGE|{}|\n|fi|MAP_TRADEOFF|PAIR_HINGE|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|PAIR_HINGE|MAP_TRADEOFF|7.888609052210118e-31 / 7.888609052210118e-31|0.0 [0.0, 0.12123175532029534]|\n|en|PAIR_HINGE|MAP_TRADEOFF|8.881784197001252e-16 / 8.881784197001252e-16|0.0 [0.0, 0.2816574087854098]|\n|fi|PAIR_HINGE|MAP_TRADEOFF|8.881784197001252e-16 / 8.881784197001252e-16|0.0 [0.0, 0.2816574087854098]|\n"
+    },
+    {
+      "arm": "PAIR_HINGE",
+      "case": "NONE",
+      "expected": "NONE",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NONE|PAIR_HINGE|{'Heavy': 1, 'Unknown': -1}|\n|en|NONE|PAIR_HINGE|{}|\n|fi|NONE|PAIR_HINGE|{}|\n\n|Scope|Arm|Verdict|Corner p K0 / null|E ratio K0:arm (95%)|\n|---|---|---|---|---|\n|all|PAIR_HINGE|NONE|1.0 / 1.0|None [0.0, 'INF']|\n|en|PAIR_HINGE|NONE|1.0 / 1.0|None [0.0, 'INF']|\n|fi|PAIR_HINGE|NONE|1.0 / 1.0|None [0.0, 'INF']|\n"
+    }
+  ],
+  "count_quantile_census": 8192,
+  "row_order": [
+    "K0",
+    "PAIR_CAGE",
+    "PAIR_CAGE_NULL",
+    "PAIR_HINGE",
+    "PAIR_HINGE_NULL",
+    "K0_NULL",
+    "R_6_1"
+  ],
+  "serialized_before_consumption": true,
+  "status": "PASS",
+  "strict_p_boundary": [
+    6,
+    7
+  ],
+  "zero_discordance_p": 1
+}
