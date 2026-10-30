@@ -1,0 +1,13 @@
+Frozen pilot command:
+PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 UV_THREADPOOL_SIZE=1 /Users/vycdev/eyeloop/venv/bin/python results/protected_block_null_law_redteam_20261030/audit.py pilot pilot428
+
+Preserved failure from the executor's tool output (exit code 1):
+  audit.py line 417: pilot(a.tag)
+  audit.py line 333: stats = audit_pairs(out, selected)
+  audit.py line 310: assert saved['H'] == original['H'], 'saved H mismatch'
+AssertionError: saved H mismatch
+
+This assertion follows independent trace replay, exact JS/Python/saved S/P/receipt
+comparison, and independent original/null invariant validation in the frozen code.
+It is an invalid extra harness assumption, not a null-construction invariant.
+No source edit, retry, enlargement or same-study regrade was performed.

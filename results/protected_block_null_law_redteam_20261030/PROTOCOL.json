@@ -1,0 +1,68 @@
+{
+  "task": 428,
+  "start_utc": "2026-10-30T02:13:26Z",
+  "deadline_utc": "2026-10-30T06:13:26Z",
+  "charged_awake_cap_seconds": 14400,
+  "workers": 1,
+  "development_namespace_minimum": 428000000,
+  "development_tag": "development428b",
+  "production_law": {
+    "alphabet": 83,
+    "OPEN": [
+      24,
+      24,
+      24,
+      5,
+      9,
+      5,
+      20,
+      20,
+      20
+    ],
+    "fixed": "zero-based t <= OPEN[i], inclusive; OPEN is last fixed index, not fixed length",
+    "block": "union, over every H, of [start,start+length) in i and [other_start,other_start+length) in j; overlapping positions count once",
+    "must": "source labels at any fixed AND block position; all those labels satisfy P[v]=v globally",
+    "permutation": "P maps old label v to new label P[v]; proposals swap images at domain indices a,b; fixed positions override the block mapping, consistently because must labels cannot move",
+    "base_feasibility": "partial known rows consume no more than each original per-body histogram and have no equal adjacent pair whose two entries are both known; this does NOT require a complete residual filling",
+    "proposals": "2048 ordered pairs (a,b) from two below(83) calls each; self, must-touching and infeasible proposals consume both calls and retain current P; successful nonself proposals increment accepted",
+    "residual": "for each body in index order, construct ascending-label residual histogram pool; each attempt copies it and descending Fisher-Yates shuffles using below(j+1) for j=m-1,...,1; fill free positions in increasing order; reject whole attempt on any adjacent double",
+    "cap": "100000 attempts per body; first exhausted body throws and yields no packet; all later bodies are unvisited; no restart or replacement law",
+    "rng": "SHA256(JSON.stringify([370000000,'block-null',trial,id])) first LE uint32 seeds the pinned Mulberry32 implementation; below(n)=floor(word*n/2^32)"
+  },
+  "probability_scopes": [
+    "Literal seeded implementation: deterministic, audited pathwise; no random-seed population law or independence assertion.",
+    "Exact finite P Markov oracle for iid uniform below indices, including rejection and self loops.",
+    "Separate exact rational one-step oracle for iid uniform 32-bit words passed through floor(word*n/2^32); this is a surrogate, not the literal correlated PRNG.",
+    "Uniform reachable feasible P, uniform annotated (P,completion) and uniform distinct completed packets are different candidate laws; report each push-forward without assuming equality.",
+    "For ideal residual indices, q=c/multinomial and a cap C succeeds with 1-(1-q)^C; the whole packet success is the product over bodies under the iid surrogate; successful P are tilted by that product.",
+    "For floor-word residual indices use enumerated exact Fisher-Yates path masses, q=sum legal masses, and conditional legal mass w/q."
+  ],
+  "tiny_menu": "construction.menu(): six frozen artificial carriers, alphabets 3/4/5, three bodies, lengths <=6; exact Cartesian cross-check and exact rational transition matrices; packet-product ceiling 200000 per carrier; a forced ceiling of 1 rehearses UNKNOWN",
+  "selection": "Fully reproducible bounded length-2..4 ternary identical-body/single-site search selects first zero and positive multiplicity variation; seeded search tests 4626 disjoint artificial candidates before first disconnected graph. Other carriers are explicit hand constructions. No production packet influences selection.",
+  "horizons": [
+    0,
+    1,
+    16,
+    256,
+    2048
+  ],
+  "numerical_allowance_TV": 1e-10,
+  "propagation_check": "sequential vector multiplication vs independent binary matrix powers, plus mass and nonnegativity checks; exact graph/count assertions separate from floating horizon distances",
+  "development_required": [
+    "serialized JS below trace -> independent Python RNG, proposal/base/residual/receipt replay -> independent invariants -> exact oracle -> comparisons -> generated report -> empty-directory reconstruction",
+    "cap, zero complete fillings and UNKNOWN packet product",
+    "wrong inclusive opening endpoint, wrong P direction, omitted/repeated/altered RNG call, histogram and protected block corruption",
+    "changed and rehashed summary and generated report must pass hash check and fail semantic reconstruction comparison",
+    "generated report detects intentionally asymmetric proposal and completion-weight intervention on the planned weight-variation fixture"
+  ],
+  "pilot": {
+    "pairs": "first two 393 main IDs in producer order per lowercase language, four pairs",
+    "oracle": "zero_fill_boundary: smallest nontrivial frozen carrier, length 3 with four feasible permutations",
+    "correctness": "exact JS/Python/historical S, P and all receipt fields; no invariant failures; every development route passed before freeze",
+    "forecast": "twice measured remaining pair work, all six oracles, all reports, full historical and artificial empty reconstruction, plus 1200 seconds delivery; formula is in audit.py and PILOT.json",
+    "failure": "stop without scientific patch, null replacement, toy-menu change or regrade"
+  },
+  "completion": "all64 saved pairs and six complete toy oracles; fresh export reauthenticates producer input; empty reconstruction compares all deterministic scientific bytes, graphs, traces, counts, verdicts and generated numerical prose; clocks and load timings remain separate",
+  "closed": "Eyes; source factory/corpus/key/plaintext/scores; running415/416/420-426; uncommitted418; private fixture; other clones writes; shared ledger/map/AGENTS; family p-values, odds, corner and historical regrades",
+  "authorization": "owner/orchestrator Tier1 synthetic audit; 98% plus proven equivalence recovery gate unchanged and untested"
+}

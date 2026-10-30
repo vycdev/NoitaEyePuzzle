@@ -1,0 +1,332 @@
+{
+  "before_pilot": true,
+  "carriers": [
+    {
+      "H": [],
+      "N": 3,
+      "OPEN": [
+        -1,
+        -1,
+        -1
+      ],
+      "S": [
+        [
+          0,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          2
+        ]
+      ],
+      "cap": 100000,
+      "id": "ARTIFICIAL",
+      "language": "artificial",
+      "name": "no_blocks",
+      "trial": 428000000
+    },
+    {
+      "H": [
+        {
+          "i": 0,
+          "j": 1,
+          "length": 1,
+          "other_start": 0,
+          "start": 0
+        }
+      ],
+      "N": 3,
+      "OPEN": [
+        -1,
+        -1,
+        -1
+      ],
+      "S": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cap": 100000,
+      "id": "ARTIFICIAL",
+      "language": "artificial",
+      "name": "zero_fill_boundary",
+      "trial": 428000001
+    },
+    {
+      "H": [
+        {
+          "i": 0,
+          "j": 1,
+          "length": 1,
+          "other_start": 0,
+          "start": 0
+        }
+      ],
+      "N": 3,
+      "OPEN": [
+        -1,
+        -1,
+        -1
+      ],
+      "S": [
+        [
+          0,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          2
+        ]
+      ],
+      "cap": 100000,
+      "id": "ARTIFICIAL",
+      "language": "artificial",
+      "name": "positive_weight_variation",
+      "trial": 428000002
+    },
+    {
+      "H": [
+        {
+          "i": 0,
+          "j": 1,
+          "length": 3,
+          "other_start": 1,
+          "start": 1
+        },
+        {
+          "i": 0,
+          "j": 2,
+          "length": 3,
+          "other_start": 2,
+          "start": 2
+        }
+      ],
+      "N": 4,
+      "OPEN": [
+        0,
+        0,
+        0
+      ],
+      "S": [
+        [
+          0,
+          1,
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          1,
+          3
+        ]
+      ],
+      "cap": 100000,
+      "id": "ARTIFICIAL",
+      "language": "artificial",
+      "name": "overlapping_windows",
+      "trial": 428000003
+    },
+    {
+      "H": [
+        {
+          "i": 0,
+          "j": 1,
+          "length": 3,
+          "other_start": 0,
+          "start": 0
+        },
+        {
+          "i": 1,
+          "j": 2,
+          "length": 3,
+          "other_start": 1,
+          "start": 1
+        }
+      ],
+      "N": 5,
+      "OPEN": [
+        0,
+        1,
+        0
+      ],
+      "S": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          0
+        ]
+      ],
+      "cap": 100000,
+      "id": "ARTIFICIAL",
+      "language": "artificial",
+      "name": "fixed_block_intersections",
+      "trial": 428000004
+    },
+    {
+      "H": [
+        {
+          "i": 0,
+          "j": 2,
+          "length": 1,
+          "other_start": 1,
+          "start": 2
+        },
+        {
+          "i": 0,
+          "j": 1,
+          "length": 1,
+          "other_start": 3,
+          "start": 0
+        }
+      ],
+      "N": 3,
+      "OPEN": [
+        -1,
+        -1,
+        -1
+      ],
+      "S": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          2,
+          1
+        ]
+      ],
+      "cap": 100000,
+      "id": "ARTIFICIAL",
+      "language": "artificial",
+      "name": "disconnected_histograms",
+      "trial": 428000005
+    }
+  ],
+  "code": {
+    "PROTOCOL.json": {
+      "bytes": 5806,
+      "sha256": "17b761d1c25ce3f8eb9c1775e43dd57a89098bea5096620bf3f57843ece99947"
+    },
+    "SOURCE_PINS.json": {
+      "bytes": 2125,
+      "sha256": "bb0d53158940b9fc50e3fc7a0fa87e91caa982bba523ad87abaa3899536ff256"
+    },
+    "audit.py": {
+      "bytes": 21811,
+      "sha256": "bb0827b241e68e388bf61756ee8733a135a8c124c98a99fdb3928bd031b94254"
+    },
+    "block_null.cjs": {
+      "bytes": 2992,
+      "sha256": "a7ba99856cd822031f3c5d745592b699d988487bd35a3c4fd554018e90b90e7d"
+    },
+    "construction.py": {
+      "bytes": 3742,
+      "sha256": "91bdfae1e620b5f4c4ee91b5fe933baf185d0ebe8c1cbba2feed709342a8c36f"
+    },
+    "encoders.cjs": {
+      "bytes": 346,
+      "sha256": "491eece1173093cd089a82ec690e4b15165c6cabf597d5ea08cc30d30846f0a9"
+    },
+    "inputs.py": {
+      "bytes": 2779,
+      "sha256": "eb3fb4cbd8762d3fc018cbf030ad5f2f0ceaa2493b2148fd94657612b2b48704"
+    },
+    "interpreter.py": {
+      "bytes": 7017,
+      "sha256": "44c5ce3e08f6c3ff73fcd94df4e55c62b7b0b729036d79f486babd2bc1caa5f3"
+    },
+    "oracle.py": {
+      "bytes": 13956,
+      "sha256": "55765be0a94ee61b9932978c675df87e5c342c5eb12fcbd71da29bb36a76eebb"
+    },
+    "trace.cjs": {
+      "bytes": 1470,
+      "sha256": "1f331ce81e8c6c8a3717e7d4958d43e450721e3349e23c8a5b9ffe2b99a3420d"
+    }
+  },
+  "dependencies": {
+    "node": "v24.21.0",
+    "numpy": "2.5.4",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.1.8 ]"
+  },
+  "development": {
+    "bytes": 2471,
+    "sha256": "0e12e95305cb45ac8f229c505d9ffd50e5b670cb2ca1369ceda28b86ce15f95d"
+  },
+  "pilot_rule": "first two main IDs per lowercase language plus smallest nontrivial oracle; no outcome test"
+}
