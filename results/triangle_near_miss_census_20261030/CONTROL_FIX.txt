@@ -1,0 +1,2 @@
+The first control mistakenly expected support 23 to pass threshold 24 and support 25 to pass 26–27. Corrected the arithmetic expectation to [2,1,1,0,0]; reran the entire control suite.
+Validation initially compared in-memory tuple witnesses to JSON array witnesses. Changed the comparison to canonical parsed JSON and reran the entire validation.
