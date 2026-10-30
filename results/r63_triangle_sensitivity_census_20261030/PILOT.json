@@ -1,0 +1,1646 @@
+{
+  "balanced": {
+    "en": 2,
+    "fi": 2
+  },
+  "carriers": 20,
+  "doubled_forecast_seconds_including_1200_reserve": 1827.340931181796,
+  "elapsed_seconds": 19.99401624989696,
+  "forecast_limit_seconds": 5400,
+  "four_block_measure_and_report_seconds": 1.2864369590533897,
+  "four_block_regeneration_seconds": 7.251633708016016,
+  "pass": true,
+  "report": {
+    "all": {
+      "K0": {
+        "bands": {
+          "23-24": 1,
+          "25-26": 1,
+          ">=27": 2
+        },
+        "closure_status": {
+          "AT_LEAST": 3,
+          "EXACT": 1
+        },
+        "conflicts": {
+          "0": 4
+        },
+        "lost": {
+          "23_25": {
+            "C": 0,
+            "J": 1
+          },
+          "25_27": {
+            "C": 0,
+            "J": 1
+          }
+        },
+        "n": 4,
+        "support_histogram": {
+          "24": 1,
+          "25": 1,
+          "27": 1,
+          "29": 1
+        },
+        "thresholds": {
+          "23": {
+            "C": 0,
+            "C6": 0,
+            "J": 3,
+            "J6": 3,
+            "floors": {
+              "NC": 4,
+              "P": 3,
+              "X": 4,
+              "closure": 3,
+              "offset": 4,
+              "triangle": 4
+            },
+            "other": 3
+          },
+          "25": {
+            "C": 0,
+            "C6": 0,
+            "J": 2,
+            "J6": 2,
+            "floors": {
+              "NC": 4,
+              "P": 3,
+              "X": 4,
+              "closure": 3,
+              "offset": 4,
+              "triangle": 3
+            },
+            "other": 3
+          },
+          "27": {
+            "C": 0,
+            "C6": 0,
+            "J": 1,
+            "J6": 1,
+            "floors": {
+              "NC": 4,
+              "P": 3,
+              "X": 4,
+              "closure": 3,
+              "offset": 4,
+              "triangle": 2
+            },
+            "other": 3
+          }
+        }
+      },
+      "LF4_TC6": {
+        "bands": {
+          "23-24": 1,
+          "<=22": 3
+        },
+        "closure_status": {
+          "AT_LEAST": 3,
+          "EXACT": 1
+        },
+        "conflicts": {
+          "0": 4
+        },
+        "lost": {
+          "23_25": {
+            "C": 1,
+            "J": 1
+          },
+          "25_27": {
+            "C": 0,
+            "J": 0
+          }
+        },
+        "n": 4,
+        "support_histogram": {
+          "20": 1,
+          "21": 1,
+          "22": 1,
+          "24": 1
+        },
+        "thresholds": {
+          "23": {
+            "C": 1,
+            "C6": 1,
+            "J": 1,
+            "J6": 1,
+            "floors": {
+              "NC": 3,
+              "P": 3,
+              "X": 4,
+              "closure": 3,
+              "offset": 4,
+              "triangle": 1
+            },
+            "other": 3
+          },
+          "25": {
+            "C": 0,
+            "C6": 0,
+            "J": 0,
+            "J6": 0,
+            "floors": {
+              "NC": 3,
+              "P": 3,
+              "X": 4,
+              "closure": 3,
+              "offset": 4,
+              "triangle": 0
+            },
+            "other": 3
+          },
+          "27": {
+            "C": 0,
+            "C6": 0,
+            "J": 0,
+            "J6": 0,
+            "floors": {
+              "NC": 3,
+              "P": 3,
+              "X": 4,
+              "closure": 3,
+              "offset": 4,
+              "triangle": 0
+            },
+            "other": 3
+          }
+        }
+      },
+      "QT_TC6_3": {
+        "bands": {
+          "23-24": 1,
+          "25-26": 1,
+          "<=22": 2
+        },
+        "closure_status": {
+          "AT_LEAST": 3,
+          "EXACT": 1
+        },
+        "conflicts": {
+          "0": 4
+        },
+        "lost": {
+          "23_25": {
+            "C": 1,
+            "J": 1
+          },
+          "25_27": {
+            "C": 0,
+            "J": 1
+          }
+        },
+        "n": 4,
+        "support_histogram": {
+          "20": 1,
+          "22": 1,
+          "24": 1,
+          "25": 1
+        },
+        "thresholds": {
+          "23": {
+            "C": 1,
+            "C6": 1,
+            "J": 2,
+            "J6": 2,
+            "floors": {
+              "NC": 3,
+              "P": 3,
+              "X": 4,
+              "closure": 3,
+              "offset": 4,
+              "triangle": 2
+            },
+            "other": 3
+          },
+          "25": {
+            "C": 0,
+            "C6": 0,
+            "J": 1,
+            "J6": 1,
+            "floors": {
+              "NC": 3,
+              "P": 3,
+              "X": 4,
+              "closure": 3,
+              "offset": 4,
+              "triangle": 1
+            },
+            "other": 3
+          },
+          "27": {
+            "C": 0,
+            "C6": 0,
+            "J": 0,
+            "J6": 0,
+            "floors": {
+              "NC": 3,
+              "P": 3,
+              "X": 4,
+              "closure": 3,
+              "offset": 4,
+              "triangle": 0
+            },
+            "other": 3
+          }
+        }
+      },
+      "R_6_3": {
+        "bands": {
+          "23-24": 1,
+          "25-26": 1,
+          "<=22": 1,
+          ">=27": 1
+        },
+        "closure_status": {
+          "AT_LEAST": 3,
+          "EXACT": 1
+        },
+        "conflicts": {
+          "0": 4
+        },
+        "lost": {
+          "23_25": {
+            "C": 0,
+            "J": 0
+          },
+          "25_27": {
+            "C": 1,
+            "J": 1
+          }
+        },
+        "n": 4,
+        "support_histogram": {
+          "0": 1,
+          "24": 1,
+          "25": 1,
+          "29": 1
+        },
+        "thresholds": {
+          "23": {
+            "C": 1,
+            "C6": 1,
+            "J": 2,
+            "J6": 2,
+            "floors": {
+              "NC": 2,
+              "P": 3,
+              "X": 3,
+              "closure": 3,
+              "offset": 3,
+              "triangle": 3
+            },
+            "other": 2
+          },
+          "25": {
+            "C": 1,
+            "C6": 1,
+            "J": 2,
+            "J6": 2,
+            "floors": {
+              "NC": 2,
+              "P": 3,
+              "X": 3,
+              "closure": 3,
+              "offset": 3,
+              "triangle": 2
+            },
+            "other": 2
+          },
+          "27": {
+            "C": 0,
+            "C6": 0,
+            "J": 1,
+            "J6": 1,
+            "floors": {
+              "NC": 2,
+              "P": 3,
+              "X": 3,
+              "closure": 3,
+              "offset": 3,
+              "triangle": 1
+            },
+            "other": 2
+          }
+        }
+      },
+      "R_6_3_NULL": {
+        "bands": {
+          "25-26": 2,
+          "<=22": 1,
+          ">=27": 1
+        },
+        "closure_status": {
+          "AT_LEAST": 3,
+          "EXACT": 1
+        },
+        "conflicts": {
+          "0": 4
+        },
+        "lost": {
+          "23_25": {
+            "C": 0,
+            "J": 0
+          },
+          "25_27": {
+            "C": 0,
+            "J": 2
+          }
+        },
+        "n": 4,
+        "support_histogram": {
+          "0": 1,
+          "25": 2,
+          "30": 1
+        },
+        "thresholds": {
+          "23": {
+            "C": 0,
+            "C6": 0,
+            "J": 3,
+            "J6": 3,
+            "floors": {
+              "NC": 3,
+              "P": 3,
+              "X": 3,
+              "closure": 3,
+              "offset": 3,
+              "triangle": 3
+            },
+            "other": 3
+          },
+          "25": {
+            "C": 0,
+            "C6": 0,
+            "J": 3,
+            "J6": 3,
+            "floors": {
+              "NC": 3,
+              "P": 3,
+              "X": 3,
+              "closure": 3,
+              "offset": 3,
+              "triangle": 3
+            },
+            "other": 3
+          },
+          "27": {
+            "C": 0,
+            "C6": 0,
+            "J": 1,
+            "J6": 1,
+            "floors": {
+              "NC": 3,
+              "P": 3,
+              "X": 3,
+              "closure": 3,
+              "offset": 3,
+              "triangle": 1
+            },
+            "other": 3
+          }
+        }
+      },
+      "paired": {
+        "K0": {
+          "23": {
+            "C": {
+              "difference": 0.25,
+              "losses": 0,
+              "ties": 3,
+              "wins": 1
+            },
+            "C6": {
+              "difference": 0.25,
+              "losses": 0,
+              "ties": 3,
+              "wins": 1
+            },
+            "J": {
+              "difference": -0.25,
+              "losses": 1,
+              "ties": 3,
+              "wins": 0
+            },
+            "J6": {
+              "difference": -0.25,
+              "losses": 1,
+              "ties": 3,
+              "wins": 0
+            }
+          },
+          "25": {
+            "C": {
+              "difference": 0.25,
+              "losses": 0,
+              "ties": 3,
+              "wins": 1
+            },
+            "C6": {
+              "difference": 0.25,
+              "losses": 0,
+              "ties": 3,
+              "wins": 1
+            },
+            "J": {
+              "difference": 0.0,
+              "losses": 1,
+              "ties": 2,
+              "wins": 1
+            },
+            "J6": {
+              "difference": 0.0,
+              "losses": 1,
+              "ties": 2,
+              "wins": 1
+            }
+          },
+          "27": {
+            "C": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 4,
+              "wins": 0
+            },
+            "C6": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 4,
+              "wins": 0
+            },
+            "J": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 4,
+              "wins": 0
+            },
+            "J6": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 4,
+              "wins": 0
+            }
+          }
+        },
+        "R_6_3_NULL": {
+          "23": {
+            "C": {
+              "difference": 0.25,
+              "losses": 0,
+              "ties": 3,
+              "wins": 1
+            },
+            "C6": {
+              "difference": 0.25,
+              "losses": 0,
+              "ties": 3,
+              "wins": 1
+            },
+            "J": {
+              "difference": -0.25,
+              "losses": 1,
+              "ties": 3,
+              "wins": 0
+            },
+            "J6": {
+              "difference": -0.25,
+              "losses": 1,
+              "ties": 3,
+              "wins": 0
+            }
+          },
+          "25": {
+            "C": {
+              "difference": 0.25,
+              "losses": 0,
+              "ties": 3,
+              "wins": 1
+            },
+            "C6": {
+              "difference": 0.25,
+              "losses": 0,
+              "ties": 3,
+              "wins": 1
+            },
+            "J": {
+              "difference": -0.25,
+              "losses": 1,
+              "ties": 3,
+              "wins": 0
+            },
+            "J6": {
+              "difference": -0.25,
+              "losses": 1,
+              "ties": 3,
+              "wins": 0
+            }
+          },
+          "27": {
+            "C": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 4,
+              "wins": 0
+            },
+            "C6": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 4,
+              "wins": 0
+            },
+            "J": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 4,
+              "wins": 0
+            },
+            "J6": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 4,
+              "wins": 0
+            }
+          }
+        }
+      }
+    },
+    "en": {
+      "K0": {
+        "bands": {
+          "23-24": 1,
+          "25-26": 1
+        },
+        "closure_status": {
+          "AT_LEAST": 2
+        },
+        "conflicts": {
+          "0": 2
+        },
+        "lost": {
+          "23_25": {
+            "C": 0,
+            "J": 1
+          },
+          "25_27": {
+            "C": 0,
+            "J": 1
+          }
+        },
+        "n": 2,
+        "support_histogram": {
+          "24": 1,
+          "25": 1
+        },
+        "thresholds": {
+          "23": {
+            "C": 0,
+            "C6": 0,
+            "J": 2,
+            "J6": 2,
+            "floors": {
+              "NC": 2,
+              "P": 2,
+              "X": 2,
+              "closure": 2,
+              "offset": 2,
+              "triangle": 2
+            },
+            "other": 2
+          },
+          "25": {
+            "C": 0,
+            "C6": 0,
+            "J": 1,
+            "J6": 1,
+            "floors": {
+              "NC": 2,
+              "P": 2,
+              "X": 2,
+              "closure": 2,
+              "offset": 2,
+              "triangle": 1
+            },
+            "other": 2
+          },
+          "27": {
+            "C": 0,
+            "C6": 0,
+            "J": 0,
+            "J6": 0,
+            "floors": {
+              "NC": 2,
+              "P": 2,
+              "X": 2,
+              "closure": 2,
+              "offset": 2,
+              "triangle": 0
+            },
+            "other": 2
+          }
+        }
+      },
+      "LF4_TC6": {
+        "bands": {
+          "<=22": 2
+        },
+        "closure_status": {
+          "AT_LEAST": 2
+        },
+        "conflicts": {
+          "0": 2
+        },
+        "lost": {
+          "23_25": {
+            "C": 0,
+            "J": 0
+          },
+          "25_27": {
+            "C": 0,
+            "J": 0
+          }
+        },
+        "n": 2,
+        "support_histogram": {
+          "21": 1,
+          "22": 1
+        },
+        "thresholds": {
+          "23": {
+            "C": 0,
+            "C6": 0,
+            "J": 0,
+            "J6": 0,
+            "floors": {
+              "NC": 2,
+              "P": 2,
+              "X": 2,
+              "closure": 2,
+              "offset": 2,
+              "triangle": 0
+            },
+            "other": 2
+          },
+          "25": {
+            "C": 0,
+            "C6": 0,
+            "J": 0,
+            "J6": 0,
+            "floors": {
+              "NC": 2,
+              "P": 2,
+              "X": 2,
+              "closure": 2,
+              "offset": 2,
+              "triangle": 0
+            },
+            "other": 2
+          },
+          "27": {
+            "C": 0,
+            "C6": 0,
+            "J": 0,
+            "J6": 0,
+            "floors": {
+              "NC": 2,
+              "P": 2,
+              "X": 2,
+              "closure": 2,
+              "offset": 2,
+              "triangle": 0
+            },
+            "other": 2
+          }
+        }
+      },
+      "QT_TC6_3": {
+        "bands": {
+          "23-24": 1,
+          "<=22": 1
+        },
+        "closure_status": {
+          "AT_LEAST": 2
+        },
+        "conflicts": {
+          "0": 2
+        },
+        "lost": {
+          "23_25": {
+            "C": 1,
+            "J": 1
+          },
+          "25_27": {
+            "C": 0,
+            "J": 0
+          }
+        },
+        "n": 2,
+        "support_histogram": {
+          "20": 1,
+          "24": 1
+        },
+        "thresholds": {
+          "23": {
+            "C": 1,
+            "C6": 1,
+            "J": 1,
+            "J6": 1,
+            "floors": {
+              "NC": 2,
+              "P": 2,
+              "X": 2,
+              "closure": 2,
+              "offset": 2,
+              "triangle": 1
+            },
+            "other": 2
+          },
+          "25": {
+            "C": 0,
+            "C6": 0,
+            "J": 0,
+            "J6": 0,
+            "floors": {
+              "NC": 2,
+              "P": 2,
+              "X": 2,
+              "closure": 2,
+              "offset": 2,
+              "triangle": 0
+            },
+            "other": 2
+          },
+          "27": {
+            "C": 0,
+            "C6": 0,
+            "J": 0,
+            "J6": 0,
+            "floors": {
+              "NC": 2,
+              "P": 2,
+              "X": 2,
+              "closure": 2,
+              "offset": 2,
+              "triangle": 0
+            },
+            "other": 2
+          }
+        }
+      },
+      "R_6_3": {
+        "bands": {
+          "25-26": 1,
+          "<=22": 1
+        },
+        "closure_status": {
+          "AT_LEAST": 1,
+          "EXACT": 1
+        },
+        "conflicts": {
+          "0": 2
+        },
+        "lost": {
+          "23_25": {
+            "C": 0,
+            "J": 0
+          },
+          "25_27": {
+            "C": 1,
+            "J": 1
+          }
+        },
+        "n": 2,
+        "support_histogram": {
+          "0": 1,
+          "25": 1
+        },
+        "thresholds": {
+          "23": {
+            "C": 1,
+            "C6": 1,
+            "J": 1,
+            "J6": 1,
+            "floors": {
+              "NC": 1,
+              "P": 1,
+              "X": 1,
+              "closure": 1,
+              "offset": 1,
+              "triangle": 1
+            },
+            "other": 1
+          },
+          "25": {
+            "C": 1,
+            "C6": 1,
+            "J": 1,
+            "J6": 1,
+            "floors": {
+              "NC": 1,
+              "P": 1,
+              "X": 1,
+              "closure": 1,
+              "offset": 1,
+              "triangle": 1
+            },
+            "other": 1
+          },
+          "27": {
+            "C": 0,
+            "C6": 0,
+            "J": 0,
+            "J6": 0,
+            "floors": {
+              "NC": 1,
+              "P": 1,
+              "X": 1,
+              "closure": 1,
+              "offset": 1,
+              "triangle": 0
+            },
+            "other": 1
+          }
+        }
+      },
+      "R_6_3_NULL": {
+        "bands": {
+          "25-26": 1,
+          "<=22": 1
+        },
+        "closure_status": {
+          "AT_LEAST": 1,
+          "EXACT": 1
+        },
+        "conflicts": {
+          "0": 2
+        },
+        "lost": {
+          "23_25": {
+            "C": 0,
+            "J": 0
+          },
+          "25_27": {
+            "C": 0,
+            "J": 1
+          }
+        },
+        "n": 2,
+        "support_histogram": {
+          "0": 1,
+          "25": 1
+        },
+        "thresholds": {
+          "23": {
+            "C": 0,
+            "C6": 0,
+            "J": 1,
+            "J6": 1,
+            "floors": {
+              "NC": 1,
+              "P": 1,
+              "X": 1,
+              "closure": 1,
+              "offset": 1,
+              "triangle": 1
+            },
+            "other": 1
+          },
+          "25": {
+            "C": 0,
+            "C6": 0,
+            "J": 1,
+            "J6": 1,
+            "floors": {
+              "NC": 1,
+              "P": 1,
+              "X": 1,
+              "closure": 1,
+              "offset": 1,
+              "triangle": 1
+            },
+            "other": 1
+          },
+          "27": {
+            "C": 0,
+            "C6": 0,
+            "J": 0,
+            "J6": 0,
+            "floors": {
+              "NC": 1,
+              "P": 1,
+              "X": 1,
+              "closure": 1,
+              "offset": 1,
+              "triangle": 0
+            },
+            "other": 1
+          }
+        }
+      },
+      "paired": {
+        "K0": {
+          "23": {
+            "C": {
+              "difference": 0.5,
+              "losses": 0,
+              "ties": 1,
+              "wins": 1
+            },
+            "C6": {
+              "difference": 0.5,
+              "losses": 0,
+              "ties": 1,
+              "wins": 1
+            },
+            "J": {
+              "difference": -0.5,
+              "losses": 1,
+              "ties": 1,
+              "wins": 0
+            },
+            "J6": {
+              "difference": -0.5,
+              "losses": 1,
+              "ties": 1,
+              "wins": 0
+            }
+          },
+          "25": {
+            "C": {
+              "difference": 0.5,
+              "losses": 0,
+              "ties": 1,
+              "wins": 1
+            },
+            "C6": {
+              "difference": 0.5,
+              "losses": 0,
+              "ties": 1,
+              "wins": 1
+            },
+            "J": {
+              "difference": 0.0,
+              "losses": 1,
+              "ties": 0,
+              "wins": 1
+            },
+            "J6": {
+              "difference": 0.0,
+              "losses": 1,
+              "ties": 0,
+              "wins": 1
+            }
+          },
+          "27": {
+            "C": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 2,
+              "wins": 0
+            },
+            "C6": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 2,
+              "wins": 0
+            },
+            "J": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 2,
+              "wins": 0
+            },
+            "J6": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 2,
+              "wins": 0
+            }
+          }
+        },
+        "R_6_3_NULL": {
+          "23": {
+            "C": {
+              "difference": 0.5,
+              "losses": 0,
+              "ties": 1,
+              "wins": 1
+            },
+            "C6": {
+              "difference": 0.5,
+              "losses": 0,
+              "ties": 1,
+              "wins": 1
+            },
+            "J": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 2,
+              "wins": 0
+            },
+            "J6": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 2,
+              "wins": 0
+            }
+          },
+          "25": {
+            "C": {
+              "difference": 0.5,
+              "losses": 0,
+              "ties": 1,
+              "wins": 1
+            },
+            "C6": {
+              "difference": 0.5,
+              "losses": 0,
+              "ties": 1,
+              "wins": 1
+            },
+            "J": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 2,
+              "wins": 0
+            },
+            "J6": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 2,
+              "wins": 0
+            }
+          },
+          "27": {
+            "C": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 2,
+              "wins": 0
+            },
+            "C6": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 2,
+              "wins": 0
+            },
+            "J": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 2,
+              "wins": 0
+            },
+            "J6": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 2,
+              "wins": 0
+            }
+          }
+        }
+      }
+    },
+    "fi": {
+      "K0": {
+        "bands": {
+          ">=27": 2
+        },
+        "closure_status": {
+          "AT_LEAST": 1,
+          "EXACT": 1
+        },
+        "conflicts": {
+          "0": 2
+        },
+        "lost": {
+          "23_25": {
+            "C": 0,
+            "J": 0
+          },
+          "25_27": {
+            "C": 0,
+            "J": 0
+          }
+        },
+        "n": 2,
+        "support_histogram": {
+          "27": 1,
+          "29": 1
+        },
+        "thresholds": {
+          "23": {
+            "C": 0,
+            "C6": 0,
+            "J": 1,
+            "J6": 1,
+            "floors": {
+              "NC": 2,
+              "P": 1,
+              "X": 2,
+              "closure": 1,
+              "offset": 2,
+              "triangle": 2
+            },
+            "other": 1
+          },
+          "25": {
+            "C": 0,
+            "C6": 0,
+            "J": 1,
+            "J6": 1,
+            "floors": {
+              "NC": 2,
+              "P": 1,
+              "X": 2,
+              "closure": 1,
+              "offset": 2,
+              "triangle": 2
+            },
+            "other": 1
+          },
+          "27": {
+            "C": 0,
+            "C6": 0,
+            "J": 1,
+            "J6": 1,
+            "floors": {
+              "NC": 2,
+              "P": 1,
+              "X": 2,
+              "closure": 1,
+              "offset": 2,
+              "triangle": 2
+            },
+            "other": 1
+          }
+        }
+      },
+      "LF4_TC6": {
+        "bands": {
+          "23-24": 1,
+          "<=22": 1
+        },
+        "closure_status": {
+          "AT_LEAST": 1,
+          "EXACT": 1
+        },
+        "conflicts": {
+          "0": 2
+        },
+        "lost": {
+          "23_25": {
+            "C": 1,
+            "J": 1
+          },
+          "25_27": {
+            "C": 0,
+            "J": 0
+          }
+        },
+        "n": 2,
+        "support_histogram": {
+          "20": 1,
+          "24": 1
+        },
+        "thresholds": {
+          "23": {
+            "C": 1,
+            "C6": 1,
+            "J": 1,
+            "J6": 1,
+            "floors": {
+              "NC": 1,
+              "P": 1,
+              "X": 2,
+              "closure": 1,
+              "offset": 2,
+              "triangle": 1
+            },
+            "other": 1
+          },
+          "25": {
+            "C": 0,
+            "C6": 0,
+            "J": 0,
+            "J6": 0,
+            "floors": {
+              "NC": 1,
+              "P": 1,
+              "X": 2,
+              "closure": 1,
+              "offset": 2,
+              "triangle": 0
+            },
+            "other": 1
+          },
+          "27": {
+            "C": 0,
+            "C6": 0,
+            "J": 0,
+            "J6": 0,
+            "floors": {
+              "NC": 1,
+              "P": 1,
+              "X": 2,
+              "closure": 1,
+              "offset": 2,
+              "triangle": 0
+            },
+            "other": 1
+          }
+        }
+      },
+      "QT_TC6_3": {
+        "bands": {
+          "25-26": 1,
+          "<=22": 1
+        },
+        "closure_status": {
+          "AT_LEAST": 1,
+          "EXACT": 1
+        },
+        "conflicts": {
+          "0": 2
+        },
+        "lost": {
+          "23_25": {
+            "C": 0,
+            "J": 0
+          },
+          "25_27": {
+            "C": 0,
+            "J": 1
+          }
+        },
+        "n": 2,
+        "support_histogram": {
+          "22": 1,
+          "25": 1
+        },
+        "thresholds": {
+          "23": {
+            "C": 0,
+            "C6": 0,
+            "J": 1,
+            "J6": 1,
+            "floors": {
+              "NC": 1,
+              "P": 1,
+              "X": 2,
+              "closure": 1,
+              "offset": 2,
+              "triangle": 1
+            },
+            "other": 1
+          },
+          "25": {
+            "C": 0,
+            "C6": 0,
+            "J": 1,
+            "J6": 1,
+            "floors": {
+              "NC": 1,
+              "P": 1,
+              "X": 2,
+              "closure": 1,
+              "offset": 2,
+              "triangle": 1
+            },
+            "other": 1
+          },
+          "27": {
+            "C": 0,
+            "C6": 0,
+            "J": 0,
+            "J6": 0,
+            "floors": {
+              "NC": 1,
+              "P": 1,
+              "X": 2,
+              "closure": 1,
+              "offset": 2,
+              "triangle": 0
+            },
+            "other": 1
+          }
+        }
+      },
+      "R_6_3": {
+        "bands": {
+          "23-24": 1,
+          ">=27": 1
+        },
+        "closure_status": {
+          "AT_LEAST": 2
+        },
+        "conflicts": {
+          "0": 2
+        },
+        "lost": {
+          "23_25": {
+            "C": 0,
+            "J": 0
+          },
+          "25_27": {
+            "C": 0,
+            "J": 0
+          }
+        },
+        "n": 2,
+        "support_histogram": {
+          "24": 1,
+          "29": 1
+        },
+        "thresholds": {
+          "23": {
+            "C": 0,
+            "C6": 0,
+            "J": 1,
+            "J6": 1,
+            "floors": {
+              "NC": 1,
+              "P": 2,
+              "X": 2,
+              "closure": 2,
+              "offset": 2,
+              "triangle": 2
+            },
+            "other": 1
+          },
+          "25": {
+            "C": 0,
+            "C6": 0,
+            "J": 1,
+            "J6": 1,
+            "floors": {
+              "NC": 1,
+              "P": 2,
+              "X": 2,
+              "closure": 2,
+              "offset": 2,
+              "triangle": 1
+            },
+            "other": 1
+          },
+          "27": {
+            "C": 0,
+            "C6": 0,
+            "J": 1,
+            "J6": 1,
+            "floors": {
+              "NC": 1,
+              "P": 2,
+              "X": 2,
+              "closure": 2,
+              "offset": 2,
+              "triangle": 1
+            },
+            "other": 1
+          }
+        }
+      },
+      "R_6_3_NULL": {
+        "bands": {
+          "25-26": 1,
+          ">=27": 1
+        },
+        "closure_status": {
+          "AT_LEAST": 2
+        },
+        "conflicts": {
+          "0": 2
+        },
+        "lost": {
+          "23_25": {
+            "C": 0,
+            "J": 0
+          },
+          "25_27": {
+            "C": 0,
+            "J": 1
+          }
+        },
+        "n": 2,
+        "support_histogram": {
+          "25": 1,
+          "30": 1
+        },
+        "thresholds": {
+          "23": {
+            "C": 0,
+            "C6": 0,
+            "J": 2,
+            "J6": 2,
+            "floors": {
+              "NC": 2,
+              "P": 2,
+              "X": 2,
+              "closure": 2,
+              "offset": 2,
+              "triangle": 2
+            },
+            "other": 2
+          },
+          "25": {
+            "C": 0,
+            "C6": 0,
+            "J": 2,
+            "J6": 2,
+            "floors": {
+              "NC": 2,
+              "P": 2,
+              "X": 2,
+              "closure": 2,
+              "offset": 2,
+              "triangle": 2
+            },
+            "other": 2
+          },
+          "27": {
+            "C": 0,
+            "C6": 0,
+            "J": 1,
+            "J6": 1,
+            "floors": {
+              "NC": 2,
+              "P": 2,
+              "X": 2,
+              "closure": 2,
+              "offset": 2,
+              "triangle": 1
+            },
+            "other": 2
+          }
+        }
+      },
+      "paired": {
+        "K0": {
+          "23": {
+            "C": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 2,
+              "wins": 0
+            },
+            "C6": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 2,
+              "wins": 0
+            },
+            "J": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 2,
+              "wins": 0
+            },
+            "J6": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 2,
+              "wins": 0
+            }
+          },
+          "25": {
+            "C": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 2,
+              "wins": 0
+            },
+            "C6": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 2,
+              "wins": 0
+            },
+            "J": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 2,
+              "wins": 0
+            },
+            "J6": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 2,
+              "wins": 0
+            }
+          },
+          "27": {
+            "C": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 2,
+              "wins": 0
+            },
+            "C6": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 2,
+              "wins": 0
+            },
+            "J": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 2,
+              "wins": 0
+            },
+            "J6": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 2,
+              "wins": 0
+            }
+          }
+        },
+        "R_6_3_NULL": {
+          "23": {
+            "C": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 2,
+              "wins": 0
+            },
+            "C6": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 2,
+              "wins": 0
+            },
+            "J": {
+              "difference": -0.5,
+              "losses": 1,
+              "ties": 1,
+              "wins": 0
+            },
+            "J6": {
+              "difference": -0.5,
+              "losses": 1,
+              "ties": 1,
+              "wins": 0
+            }
+          },
+          "25": {
+            "C": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 2,
+              "wins": 0
+            },
+            "C6": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 2,
+              "wins": 0
+            },
+            "J": {
+              "difference": -0.5,
+              "losses": 1,
+              "ties": 1,
+              "wins": 0
+            },
+            "J6": {
+              "difference": -0.5,
+              "losses": 1,
+              "ties": 1,
+              "wins": 0
+            }
+          },
+          "27": {
+            "C": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 2,
+              "wins": 0
+            },
+            "C6": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 2,
+              "wins": 0
+            },
+            "J": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 2,
+              "wins": 0
+            },
+            "J6": {
+              "difference": 0.0,
+              "losses": 0,
+              "ties": 2,
+              "wins": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "scope": "includes regeneration, physical, graph enumeration and empty report; bootstrap runtime assessed separately",
+  "trials": [
+    632300004,
+    632300005,
+    632300000,
+    632300001
+  ]
+}
