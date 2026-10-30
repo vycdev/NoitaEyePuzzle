@@ -2,6 +2,6 @@
 
 | Task | Outcome | Evidence | Limit |
 |---|---|---|---|
-| Independent K0 complete-trajectory pilot recount | FAILED_CONTROL | Partial controls and first EN/FI carrier physics and historical lag-counter agreement; 144 pair records, 9,216 pair-lag positions | Required pre-pilot end-to-end fault suite incomplete; carriers were opened prematurely; no full recount, historical comparison, inference or gate credit. |
+| Independent K0 complete-trajectory pilot recount | Retrospective fixed census agrees | 8 paired groups, 576 pairs, 36,864 lag bits; raw statistics, historical report and six paired bootstrap intervals match; exact factory packet replay | Initial two groups exposed before full controls; frozen wrapper used wrong late bin, corrected post-seal; step 519 remains FAILED_CONTROL, no prospective main or gate credit. |
 
-An independent reconstruction was started, but two saved groups were processed before the complete required control suite was in place. The fixed stop rule prevents claiming a completed census or revising the earlier FAILED_CONTROL chronology.
+The saved synthetic pilot's physics, pair counts and reported statistics were independently reconstructed and matched. The recount is retrospective: its control sequencing and an independently found bootstrap-bin error prevent it from validating the original prospective pilot or identifying memory causally.
