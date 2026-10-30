@@ -1,0 +1,54 @@
+{
+  "aggregate_identical": true,
+  "branches": {
+    "both": "EYE_CONSISTENT_BOTH",
+    "candidate": "CANDIDATE",
+    "failed_control": "FAILED_CONTROL",
+    "floor_loss": "FLOOR_LOSS",
+    "indistinguishable": "INDISTINGUISHABLE",
+    "null_reaches": "NULL_REACHES"
+  },
+  "byte_identical_pilot_replay": {
+    "jobs.json": true,
+    "packets.jsonl": true,
+    "scores.jsonl": true
+  },
+  "code": {
+    "bytes": 3295,
+    "path": "results/marathon27_opening_tree_20261030/serializer.py",
+    "sha256": "1d9c72820d1ee8e4f41056f960ac89e373fda53bc190b255f945dd632402aa0c"
+  },
+  "corrected_report_pins": [
+    {
+      "bytes": 50901,
+      "path": "results/marathon27_opening_tree_20261030/generated/pilot_replay/pilot_summary_fixed.json",
+      "sha256": "025cc033cb54ec60e50517351079bf53b9ed11c9ffda6f158872951c7dfd55f3"
+    },
+    {
+      "bytes": 753,
+      "path": "results/marathon27_opening_tree_20261030/generated/pilot_replay/pilot_summary_fixed.md",
+      "sha256": "7b9bdacce89d71bf0c5c1ffb78bf82a9f47dcc89d0890546ddc9b83360de564c"
+    }
+  ],
+  "issue": "Post-pilot prose round-trip asserted because sorted-key JSON changed row order across multiple arms. Scientific generation, scores, aggregates and selection had already completed.",
+  "original_failed_report_pins": [
+    {
+      "bytes": 50901,
+      "path": "results/marathon27_opening_tree_20261030/generated/pilot/pilot_summary.json",
+      "sha256": "025cc033cb54ec60e50517351079bf53b9ed11c9ffda6f158872951c7dfd55f3"
+    },
+    {
+      "bytes": 747,
+      "path": "results/marathon27_opening_tree_20261030/generated/pilot/pilot_summary.md",
+      "sha256": "5f1e52eb51899387e5abd064c54ef4d2d58417441ec9a7985fe394868b5b6107"
+    }
+  ],
+  "repair": "Sort only prose cell/mechanism iteration. study.py, all scientific definitions and original FREEZE pins remain byte-identical. New serializer.py is pinned before main.",
+  "scope": "Formatting correction after pilot; no new seed, statistic, mechanism parameter, threshold, or pilot regrading.",
+  "selected": [
+    "CGE",
+    "RI3",
+    "STB"
+  ],
+  "selection_identical": true
+}
