@@ -1,0 +1,89 @@
+{
+  "complete": true,
+  "attempted": 1,
+  "solved": 1,
+  "replayed_characters": 317,
+  "cases": [
+    {
+      "label": "pilot",
+      "group": "PILOT",
+      "encoding": "F2",
+      "cap_seconds": 300,
+      "process_seconds": 49.72775316599291,
+      "observed_resident_bytes": 996261888,
+      "input_path": "generated/pilot.packet.json",
+      "input_sha256": "e9466cc695eac993a24f229472feab545832c2ec7de3bf45555bdc9256578f5f",
+      "fixed_path": "generated/pilot.fixed.json",
+      "fixed_sha256": "c1a1c55422629ab6949fbdb1e6cc4db9f500bb8735b5fc5931a7e993784f1c15",
+      "seal": {
+        "label": "pilot",
+        "path": "generated/pilot.out.json",
+        "sha256": "3b50cc667f2660952e38d566a7b76b7448705f8b301cd963ecb9e3eed9707f04",
+        "bytes": 29651,
+        "utc": "2026-10-29T23:27:42.266292+00:00"
+      },
+      "fit": true,
+      "replay": {
+        "reencrypted": true,
+        "independent_decoded_characters": 317,
+        "emission_residuals": 0,
+        "distances": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "search": {
+        "status": "SAT",
+        "encoding": "F2",
+        "phase": "solve",
+        "seconds": 49.41634570795577,
+        "build_seconds": 23.80194241600111,
+        "variables": 615813,
+        "original_clauses": 3721179,
+        "submitted_clauses": 3721179,
+        "key_variables": 1759,
+        "key_clauses": 9706,
+        "solver": {
+          "restarts": 1491,
+          "conflicts": 11212,
+          "decisions": 145955,
+          "propagations": 64530240
+        },
+        "cegar_iterations": 0,
+        "action_cuts": 0,
+        "candidates": 1,
+        "max_resident_bytes": 1018118144,
+        "trie_nodes": 270,
+        "trajectory_edges": 9570,
+        "cycle_coordinates": true,
+        "fixed_preprocessing": [],
+        "nice": 10
+      }
+    }
+  ]
+}

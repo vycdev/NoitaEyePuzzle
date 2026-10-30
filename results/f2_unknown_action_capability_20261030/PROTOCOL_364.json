@@ -1,0 +1,71 @@
+{
+  "frozen_utc": "2026-10-29T23:26:52.522066+00:00",
+  "namespace": 364000000,
+  "pilot_seed": 364010000,
+  "main_seeds": [
+    364100000,
+    364100001,
+    364100002
+  ],
+  "unknown_labels": [
+    [
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      2,
+      3
+    ]
+  ],
+  "source": "344 uniform random known tokens and legal m8 action law, lengths 98/102/117 common prefix 24; random initial deck",
+  "known": "complete known plaintext and ciphertext, S, readers, all action tables except declared unknown labels; initial deck unknown",
+  "solver": "F2 exact support/image CEGAR, CaDiCaL195 seed 344000000, 500 conflict slices",
+  "caps_seconds": 300,
+  "worker_memory_bytes": 8589934592,
+  "sampled_rss_guard_bytes": 8053063680,
+  "one_worker": true,
+  "advance": "pilot SAT and independent exact replay and controls/report pass; reserve time for all 9 caps and delivery",
+  "pins": [
+    {
+      "path": "compact.py",
+      "sha256": "bf8a15be3b3a14fd5f1662eb184d7d77609e41e9d387ce0763ea8ea7feae9675"
+    },
+    {
+      "path": "common.py",
+      "sha256": "609550ef399bfff9b2b86ad783d33e45a895e6ea2e9d5e4f4916a0f7ff595f07"
+    },
+    {
+      "path": "worker.py",
+      "sha256": "92d8debbb97bc97114372c881775eb39f888395aee2b359d1aa971f4b4d7268d"
+    },
+    {
+      "path": "harness.py",
+      "sha256": "023a3bb63abbf5fbac7a58273ecd1bed90d8950a7d263bafafea963935501a50"
+    },
+    {
+      "path": "replay.py",
+      "sha256": "40dd336c10c4dd3244cb5c38e2ffe573f366d701f887652eed56603734f4d131"
+    },
+    {
+      "path": "gate.py",
+      "sha256": "77a7a76172528199a3d39179aefdafb995067cc4a978654166ac130139d74753"
+    },
+    {
+      "path": "run364.py",
+      "sha256": "c410dd356f3f21d81e2974ef67627875c9ba951acccb6a9aa66fa92d2c3c9a45"
+    },
+    {
+      "path": "extra_controls.py",
+      "sha256": "8b9b15287b33e4457041c390121727a44ef0a894643eccb11357e0bf4bfb8715"
+    },
+    {
+      "path": "curve.py",
+      "sha256": "8d6e0b87e3348cf127c34e2bb0e0e9588fd04ba70deff53da4149cc98db9b538"
+    }
+  ]
+}

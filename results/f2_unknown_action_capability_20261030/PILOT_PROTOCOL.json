@@ -1,0 +1,68 @@
+{
+  "frozen_utc": "2026-10-29T22:39:46.793440+00:00",
+  "encodings": [
+    "F1",
+    "F2"
+  ],
+  "namespace": 344100000,
+  "positive_caps_seconds": 300,
+  "corruption_cap_seconds": 300,
+  "threads": 1,
+  "workers": 1,
+  "N": 83,
+  "A": 27,
+  "declared_m": 8,
+  "rungs": [
+    120,
+    200,
+    317
+  ],
+  "rung_lengths": [
+    [
+      37,
+      39,
+      44
+    ],
+    [
+      62,
+      64,
+      74
+    ],
+    [
+      98,
+      102,
+      117
+    ]
+  ],
+  "shared_prefix": 24,
+  "source": "fresh random known tokens; planted m8 and m4 keys under exact-m8 support",
+  "components": "S and readers supplied, all actions unknown",
+  "null": "reset inconsistency in shared prefix, not arbitrary wrong-but-legal observations",
+  "advance": "at least one SAT legal positive pilot (m8 or m4); conflicts-to-solution trend requires a solution, conflict rate alone is insufficient",
+  "code_pins": [
+    {
+      "path": "compact.py",
+      "sha256": "a78f28e5cff5e39c7589fb6725330543e6a148c3da477a0dae6cff5432490c90"
+    },
+    {
+      "path": "common.py",
+      "sha256": "f7e21468b7a8e3b1e7eedf331304747924d3665c2ce93f194c5ffd61e22c27f4"
+    },
+    {
+      "path": "worker.py",
+      "sha256": "92d8debbb97bc97114372c881775eb39f888395aee2b359d1aa971f4b4d7268d"
+    },
+    {
+      "path": "harness.py",
+      "sha256": "ccaa49113a5f41adb7fa8bc9f4c0d18bc2ea04e258f989ecb10c6651c930eb75"
+    },
+    {
+      "path": "replay.py",
+      "sha256": "8696dbfcea3b795c64fb25729ddc08bf508bc4ff7b5f5450a7d6b61d94d96392"
+    },
+    {
+      "path": "pilot.py",
+      "sha256": "65ebcfa5a137ff6e428a9c443eaaeec41fe5461aaa031203c46e5b22a901dbff"
+    }
+  ]
+}
