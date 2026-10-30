@@ -1,0 +1,110 @@
+{
+  "fullsize_max_error": 2.7755575615628914e-17,
+  "fullsize_per_K_comparisons": 108,
+  "geometry": {
+    "drop_bodies_opportunities": 84,
+    "drop_bodies_pairs": 21,
+    "no_censor_through64": true,
+    "opportunities_per4lag_bin": 144,
+    "pairs": 36
+  },
+  "mathematical_conveyor": {
+    "N": 8,
+    "S2_cost": "At least144 if all36 pairs followed this ideal path. Not a natural-source candidate.",
+    "U0": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      0
+    ],
+    "U1": [
+      2,
+      3,
+      4,
+      1,
+      5,
+      6,
+      7,
+      0
+    ],
+    "common_suffix_symbol": 0,
+    "early": 0,
+    "fork": [
+      0,
+      1
+    ],
+    "lag": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "late": 1,
+    "readers": [
+      0,
+      4
+    ]
+  },
+  "no_physical_encoder_run": true,
+  "no_prose_groups_generated": true,
+  "rational_fixtures": [
+    {
+      "N": 7,
+      "exact_lag": [
+        "18/121",
+        "9277/63888",
+        "150539/1054152",
+        "9049063/69574032",
+        "2675534341/18367544448",
+        "53783765063/404085977856",
+        "3659551154201/26669674538496",
+        "11303393503085/82509305603472"
+      ],
+      "max_error": 1.3877787807814457e-16,
+      "unequal_operator_error": 2.220446049250313e-16,
+      "wrong_weight_mutant_rejected": true
+    },
+    {
+      "N": 8,
+      "exact_lag": [
+        "45/484",
+        "595/3993",
+        "25439/191664",
+        "4216595/34787016",
+        "149957399/1147971528",
+        "1027752617/8418457872",
+        "50743466579/416713664664",
+        "81512377146461/660074444827776"
+      ],
+      "max_error": 1.1102230246251565e-16,
+      "unequal_operator_error": 2.220446049250313e-16,
+      "wrong_weight_mutant_rejected": true
+    },
+    {
+      "N": 9,
+      "exact_lag": [
+        "45/484",
+        "7009/63888",
+        "1025/8712",
+        "14028221/139148064",
+        "94338379/834888384",
+        "120105030919/1212257933568",
+        "8097995250137/80009023615488",
+        "4929909815903/48894403320576"
+      ],
+      "max_error": 1.1102230246251565e-16,
+      "unequal_operator_error": 2.220446049250313e-16,
+      "wrong_weight_mutant_rejected": true
+    }
+  ],
+  "scope": "Stage1 prediction arithmetic and proof witness only; binding selection stop forbids Stage2 physical controls, pilot, and main.",
+  "status": "PASS"
+}

@@ -1,0 +1,754 @@
+{
+  "current_rows": [
+    {
+      "action_secret_bits": 0,
+      "citations": [
+        {
+          "excerpt": "| 2026-10-29 / Tier1 / IM12-W2 | Maximal paired escapement: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | NOT RUN;0packets | UNCLEAR / UNTESTED;0executions,0negative coverage | Declared extension; Involutive and adjacent-matching action shapes already covered; class placement alone is an extension. |",
+          "line": 4009
+        },
+        {
+          "excerpt": "| 2026-10-29 / Tier1 / IM12-B3 | Ribosomal sorting corridor: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | NOT RUN;0packets | UNCLEAR / UNTESTED;0executions,0negative coverage | Scoped-new exact mechanism; AT is one disjoint adjacent matching; this is a layered noncommuting circuit traversing a region. No deck-content comparator or online repair. |",
+          "line": 4015
+        }
+      ],
+      "covariance": "Right-action covariance theorem in THEORY.md; non-deck registers use faithful group/affine left multiplication represented by fixed output relabelling.",
+      "exact_rule": "Twelve alternating adjacent matchings per rail; layer t omits rung j when floor(j/2) mod3 equals base-3 digit t mod3 of a. Second rail uses inverse.",
+      "id": "PN41",
+      "key_bits": 413.8993006704089,
+      "key_scope": "log2(83!) freely keyed output lookup; all action/register coefficients public and fixed. Initial register identity, so no additional state bits. Equality statistics identify zero D bits. Register unreachable labels create further gauge redundancy.",
+      "kind": "deck",
+      "nearest_prior": "IM12-W2 / IM12-B3",
+      "new_scoped": true,
+      "novelty_reason": "Prior W2 is a maximal paired escapement; B3 is a layered sorting corridor. Addressed ternary omitted-place notation over twelve matching layers is absent from the reviewed menu.",
+      "parameters": "N83; A27/30; readers2a and U_a=S T_a, S(i)=i+1 mod83, unless register formula explicitly replaces these. Zero initial register state. Public actions frozen; fresh output-label D only.",
+      "persona": "Change-ringing method conductor",
+      "rank": 1
+    },
+    {
+      "action_secret_bits": 0,
+      "citations": [
+        {
+          "excerpt": "| 2026-10-29 / Tier1 / IM12-T4 | Segment polarity loop: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | NOT RUN;0packets | UNCLEAR / UNTESTED;0executions,0negative coverage | Scoped-new exact mechanism; Full reversal and reversal commutators exist; independent local polarities on unequal segments are a different fixed action prior, not a conjugated rotation. |",
+          "line": 4021
+        },
+        {
+          "excerpt": "|IM26-SL: serpentine gap-complement cycle (new)|PILOT_STOP; synthetic toy/pilot scope in [report](MARATHON26_RETURN_TIMING_20261030.md). No Eye fit or recovery credit.|",
+          "line": 13995
+        }
+      ],
+      "covariance": "Right-action covariance theorem in THEORY.md; non-deck registers use faithful group/affine left multiplication represented by fixed output relabelling.",
+      "exact_rule": "P=(0..40), Q=(24..40); T_a=P^(11*(a mod3)) Q^floor(a/3), inverse on second rail.",
+      "id": "JUG3",
+      "key_bits": 413.8993006704089,
+      "key_scope": "log2(83!) freely keyed output lookup; all action/register coefficients public and fixed. Initial register identity, so no additional state bits. Equality statistics identify zero D bits. Register unreachable labels create further gauge redundancy.",
+      "kind": "deck",
+      "nearest_prior": "IM12-T4 / IM26-SL",
+      "new_scoped": true,
+      "novelty_reason": "Unequal-pile cut plus a short return cycle with mixed-radix letter address; prior local reversals and interleaved complement cycles have neither this product nor these unequal piles.",
+      "parameters": "N83; A27/30; readers2a and U_a=S T_a, S(i)=i+1 mod83, unless register formula explicitly replaces these. Zero initial register state. Public actions frozen; fresh output-label D only.",
+      "persona": "Siteswap juggling choreographer",
+      "rank": 2
+    },
+    {
+      "action_secret_bits": 0,
+      "citations": [
+        {
+          "excerpt": "| 2026-10-29 / Tier1 / IM12-O5 | Regular nonabelian mode bundle: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | NOT RUN;0packets | UNCLEAR / UNTESTED;0executions,0negative coverage | Scoped-new exact mechanism; Old translation/dihedral necessary restrictions act on all83 labels; here a regular nonabelian42-point block and independent41-point block are coupled by a fixed low-conductance action. No exact two-block law found. |",
+          "line": 4027
+        },
+        {
+          "excerpt": "|IM26-SF: split counterfront cycles (new)|PILOT_STOP; synthetic toy/pilot scope in [report](MARATHON26_RETURN_TIMING_20261030.md). No Eye fit or recovery credit.|",
+          "line": 13994
+        }
+      ],
+      "covariance": "Right-action covariance theorem in THEORY.md; non-deck registers use faithful group/affine left multiplication represented by fixed output relabelling.",
+      "exact_rule": "P=(0..20), Q=(20..40); T_a=P^(a+1) Q^((a+1)^2), inverse on second rail.",
+      "id": "BRAID",
+      "key_bits": 413.8993006704089,
+      "key_scope": "log2(83!) freely keyed output lookup; all action/register coefficients public and fixed. Initial register identity, so no additional state bits. Equality statistics identify zero D bits. Register unreachable labels create further gauge redundancy.",
+      "kind": "deck",
+      "nearest_prior": "IM12-O5 / IM26-SF",
+      "new_scoped": true,
+      "novelty_reason": "Two return-height cycles overlap at exactly one berth and have coupled linear/quadratic winding. Prior regular block actions and disjoint counterrotating complements do not have this one-berth overlap.",
+      "parameters": "N83; A27/30; readers2a and U_a=S T_a, S(i)=i+1 mod83, unless register formula explicitly replaces these. Zero initial register state. Public actions frozen; fresh output-label D only.",
+      "persona": "Siteswap juggling choreographer",
+      "rank": 3
+    },
+    {
+      "action_secret_bits": 0,
+      "citations": [
+        {
+          "excerpt": "| 2026-10-29 / Tier1 / IM14-EB | Each decoded class deposits a disturbance into a three-stage conveyor, and repairs occur only when the third basin overflows. Serial basin filling induces a delayed, initially increasing release distribution rather than exponential repair. | NOT RUN;0packets | UNCLEAR / UNTESTED;0negativecoverage | Scoped new: CB is one integer workload hitting zero; this is a serial overflow cascade with ordered repair outputs. |",
+          "line": 3506
+        },
+        {
+          "excerpt": "| 2026-10-29 / Tier1 / IM12-T4 | Segment polarity loop: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | NOT RUN;0packets | UNCLEAR / UNTESTED;0executions,0negative coverage | Scoped-new exact mechanism; Full reversal and reversal commutators exist; independent local polarities on unequal segments are a different fixed action prior, not a conjugated rotation. |",
+          "line": 4021
+        }
+      ],
+      "covariance": "Right-action covariance theorem in THEORY.md; non-deck registers use faithful group/affine left multiplication represented by fixed output relabelling.",
+      "exact_rule": "P=(0..30), Q=(0..36); T_a=P^(a+1) Q^(a+1) P^(-a-1) Q^(-a-1), inverse on second rail.",
+      "id": "THROAT",
+      "key_bits": 413.8993006704089,
+      "key_scope": "log2(83!) freely keyed output lookup; all action/register coefficients public and fixed. Initial register identity, so no additional state bits. Equality statistics identify zero D bits. Register unreachable labels create further gauge redundancy.",
+      "kind": "deck",
+      "nearest_prior": "IM14-EB / IM12-T4",
+      "new_scoped": true,
+      "novelty_reason": "Nested-throat commutator has a moving interior boundary and no reset or overflow. EB is a proposed serial repair cascade; local reversal commutators use involutions rather than nested long cycles.",
+      "parameters": "N83; A27/30; readers2a and U_a=S T_a, S(i)=i+1 mod83, unless register formula explicitly replaces these. Zero initial register state. Public actions frozen; fresh output-label D only.",
+      "persona": "Hourglass throat calibrator",
+      "rank": 4
+    },
+    {
+      "action_secret_bits": 0,
+      "citations": [
+        {
+          "excerpt": "| 2026-10-29 / Tier1 / IM12-O2 | Rectangular mode shears: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | NOT RUN;0packets | UNCLEAR / UNTESTED;0executions,0negative coverage | Scoped-new exact mechanism; Old affine two-register shear changes source registers/readout. These are nonlinear keyed row/column tables acting as full site permutations with puncture cycle walking. |",
+          "line": 4024
+        }
+      ],
+      "covariance": "Right-action covariance theorem in THEORY.md; non-deck registers use faithful group/affine left multiplication represented by fixed output relabelling.",
+      "exact_rule": "On 5x8 rail cells do x+=((a+1)y^2+a) mod5, y+=((a+3)x^2+a) mod8, x+=((a+5)y+a^2) mod5; fix site40; inverse second rail.",
+      "id": "WARD40",
+      "key_bits": 413.8993006704089,
+      "key_scope": "log2(83!) freely keyed output lookup; all action/register coefficients public and fixed. Initial register identity, so no additional state bits. Equality statistics identify zero D bits. Register unreachable labels create further gauge redundancy.",
+      "kind": "deck",
+      "nearest_prior": "IM12-O2",
+      "new_scoped": false,
+      "novelty_reason": "Conservative extension of the proposed rectangular mode shears; no novelty credit for a concrete three-shear specialization.",
+      "parameters": "N83; A27/30; readers2a and U_a=S T_a, S(i)=i+1 mod83, unless register formula explicitly replaces these. Zero initial register state. Public actions frozen; fresh output-label D only.",
+      "persona": "Combination-lock fence designer",
+      "rank": 5
+    },
+    {
+      "action_secret_bits": 0,
+      "citations": [
+        {
+          "excerpt": "| 2026-10-29 / Tier 1 / MDR-pure_rotation-R1 | A source repetition structure calibrates near18 passages and predicts the two ratios. | 24/dose eligible ladder;32pilot and128main only if calibrated. | UNCLEAR / selected dose0.6, passage median16; main C/P10.9,R/P2.44;joint p0.007752, incompatible | Finite source/key law; no cipher exclusion or readable text; ABOVE stays censored. |",
+          "line": 5029
+        },
+        {
+          "excerpt": "| 2026-10-29 / Tier 1 / MDR-pure_rotation-R2p | A source repetition structure calibrates near18 passages and predicts the two ratios. | 24/dose eligible ladder;32pilot and128main only if calibrated. | UNCLEAR / selected dose12, passage median12; main C/P0.231,R/P1.11;joint p0.007752, incompatible | Finite source/key law; no cipher exclusion or readable text; ABOVE stays censored. |",
+          "line": 5030
+        },
+        {
+          "excerpt": "| 2026-10-29 / Tier 1 / MDR-pure_rotation-R3 | A source repetition structure calibrates near18 passages and predicts the two ratios. | 24/dose eligible ladder;32pilot and128main only if calibrated. | UNCLEAR / selected dose8, passage median10; outside calibration range; no power/main/lookup | Finite source/key law; no cipher exclusion or readable text; ABOVE stays censored. |",
+          "line": 5031
+        },
+        {
+          "excerpt": "| 2026-10-29 / Tier 1 / RSC-pure_rotation-R1 | Repetition dose calibrates median passage count near 18. | Frozen ladder 24/dose; nearest full-dose median, lower-dose tie break. | UNCLEAR / reaches passage range:chosen dose 0.75, median 23.5; total gate 4/16 STOP. | No full fingerprint or Eye comparison; R2 k11 valid 11/24, k16 valid 0/24;[ladder](../results/repetition_structure_catalogue_20261029/CALIBRATION.json). |",
+          "line": 5061
+        },
+        {
+          "excerpt": "| 2026-10-29 / Tier 1 / RSC-pure_rotation-R2 | Repetition dose calibrates median passage count near 18. | Frozen ladder 24/dose; nearest full-dose median, lower-dose tie break. | UNCLEAR / outside passage range:chosen dose 7, median 11; total gate 4/16 STOP. | No full fingerprint or Eye comparison; R2 k11 valid 11/24, k16 valid 0/24;[ladder](../results/repetition_structure_catalogue_20261029/CALIBRATION.json). |",
+          "line": 5062
+        },
+        {
+          "excerpt": "| 2026-10-28 / Tier 1 / SMF-pure_rotation | This supplied-key law matches selected passage and closure abundance under P2. | 4096 paired disjoint edited-source plants; unchanged detector/groupoid; frozen joint two-sided primary, Bonferroni 22. | **UNCLEAR / descriptive disfavored:** corrected p=0.0429568; Eye/median passages18/0, closures69/0. | P1 unavailable; full validation incomplete; source-allocation clarification disclosed; no text/key fit or gate credit; [report](SELECTION_MATCHED_FAMILIES_20261028.md). |",
+          "line": 5155
+        }
+      ],
+      "covariance": "Right-action covariance theorem in THEORY.md; non-deck registers use faithful group/affine left multiplication represented by fixed output relabelling.",
+      "exact_rule": "P follows 0,2,...,40,39,37,...,1; T_a=P^(a+1), inverse on second rail.",
+      "id": "HUNT41",
+      "key_bits": 413.8993006704089,
+      "key_scope": "log2(83!) freely keyed output lookup; all action/register coefficients public and fixed. Initial register identity, so no additional state bits. Equality statistics identify zero D bits. Register unreachable labels create further gauge redundancy.",
+      "kind": "deck",
+      "nearest_prior": "IM26-SL / pure_rotation",
+      "new_scoped": false,
+      "novelty_reason": "A conjugated rail cycle; conservative extension, not a new abstract mechanism.",
+      "parameters": "N83; A27/30; readers2a and U_a=S T_a, S(i)=i+1 mod83, unless register formula explicitly replaces these. Zero initial register state. Public actions frozen; fresh output-label D only.",
+      "persona": "Change-ringing method conductor",
+      "rank": 6
+    },
+    {
+      "action_secret_bits": 0,
+      "citations": [
+        {
+          "excerpt": "| 2026-10-29 / Tier1 / IM12-T4 | Segment polarity loop: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | NOT RUN;0packets | UNCLEAR / UNTESTED;0executions,0negative coverage | Scoped-new exact mechanism; Full reversal and reversal commutators exist; independent local polarities on unequal segments are a different fixed action prior, not a conjugated rotation. |",
+          "line": 4021
+        },
+        {
+          "excerpt": "| 2026-10-29 / Tier1 / IM12-O1 | Butterfly mode router: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | 64paired EN/FI arm-A,cardv2/S2/C6/E8/structure; exact decoder | UNCLEAR / synthetic screen;corner/triple/onset=59/25/11 of64; E8median=0.264245;confirm256=212/84/31,E8=0.298148,S2[7, 42],JOINTfail | Scoped-new exact mechanism; Random transposition products have no layered xor topology; no prior butterfly permutation circuit was located. Fixed circuit addresses rapid fork dispersion while class leakage is separately controlled. |",
+          "line": 4023
+        }
+      ],
+      "covariance": "Right-action covariance theorem in THEORY.md; non-deck registers use faithful group/affine left multiplication represented by fixed output relabelling.",
+      "exact_rule": "Three addressed modular reflection folds. At t=0,1,2 use interval [floor(41t/7),41-floor(41(2-t)/7)); hinge=base3digit_t(a)*floor(width/3) mod width; compose all three, inverse second rail.",
+      "id": "CREASE",
+      "key_bits": 413.8993006704089,
+      "key_scope": "log2(83!) freely keyed output lookup; all action/register coefficients public and fixed. Initial register identity, so no additional state bits. Equality statistics identify zero D bits. Register unreachable labels create further gauge redundancy.",
+      "kind": "deck",
+      "nearest_prior": "IM12-T4 / IM12-O1",
+      "new_scoped": true,
+      "novelty_reason": "Addressed reflections on three unequal overlapping intervals differ from independent fixed-segment reversal polarities and xor butterfly switches. Fold interval boundaries and ternary moving hinges are fixed before scoring.",
+      "parameters": "N83; A27/30; readers2a and U_a=S T_a, S(i)=i+1 mod83, unless register formula explicitly replaces these. Zero initial register state. Public actions frozen; fresh output-label D only.",
+      "persona": "Rigid origami crease sequencer",
+      "rank": 7
+    },
+    {
+      "action_secret_bits": 0,
+      "citations": [
+        {
+          "excerpt": "|IM26-BG: buried agreement gap (new)|PILOT_STOP; synthetic toy/pilot scope in [report](MARATHON26_RETURN_TIMING_20261030.md). No Eye fit or recovery credit.|",
+          "line": 13992
+        }
+      ],
+      "covariance": "Right-action covariance theorem in THEORY.md; non-deck registers use faithful group/affine left multiplication represented by fixed output relabelling.",
+      "exact_rule": "T_a rotates the first30 rail sites by a and fixes11 per rail, inverse on second rail.",
+      "id": "COR30",
+      "key_bits": 413.8993006704089,
+      "key_scope": "log2(83!) freely keyed output lookup; all action/register coefficients public and fixed. Initial register identity, so no additional state bits. Equality statistics identify zero D bits. Register unreachable labels create further gauge redundancy.",
+      "kind": "deck",
+      "nearest_prior": "step490 COR38 / IM26-BG",
+      "new_scoped": false,
+      "novelty_reason": "Width and orientation extension of the published corridor; no new-principle credit.",
+      "parameters": "N83; A27/30; readers2a and U_a=S T_a, S(i)=i+1 mod83, unless register formula explicitly replaces these. Zero initial register state. Public actions frozen; fresh output-label D only.",
+      "persona": "Hourglass throat calibrator",
+      "rank": 8
+    },
+    {
+      "action_secret_bits": 0,
+      "citations": [
+        {
+          "excerpt": "| 2026-10-29 / Tier1 / IM12-O5 | Regular nonabelian mode bundle: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | NOT RUN;0packets | UNCLEAR / UNTESTED;0executions,0negative coverage | Scoped-new exact mechanism; Old translation/dihedral necessary restrictions act on all83 labels; here a regular nonabelian42-point block and independent41-point block are coupled by a fixed low-conductance action. No exact two-block law found. |",
+          "line": 4027
+        }
+      ],
+      "covariance": "Right-action covariance theorem in THEORY.md; non-deck registers use faithful group/affine left multiplication represented by fixed output relabelling.",
+      "exact_rule": "State g=(x,p) in dihedral D41, g*h=(x+(-1)^p*y,p xor q). Emit D[g*(a,0)], update g<-g*(a,1). Labels82 fixed/unused.",
+      "id": "D41",
+      "key_bits": 413.8993006704089,
+      "key_scope": "log2(83!) freely keyed output lookup; all action/register coefficients public and fixed. Initial register identity, so no additional state bits. Equality statistics identify zero D bits. Register unreachable labels create further gauge redundancy.",
+      "kind": "register",
+      "nearest_prior": "IM12-O5 / IM28-SUM83",
+      "new_scoped": false,
+      "novelty_reason": "Regular nonabelian register specialization; prior regular-block proposal already covers the general idea.",
+      "parameters": "N83; A27/30; readers2a and U_a=S T_a, S(i)=i+1 mod83, unless register formula explicitly replaces these. Zero initial register state. Public actions frozen; fresh output-label D only.",
+      "persona": "Siteswap juggling choreographer",
+      "rank": 9
+    },
+    {
+      "action_secret_bits": 0,
+      "citations": [
+        {
+          "excerpt": "| 2026-10-29 / Tier1 / IM12-O5 | Regular nonabelian mode bundle: fixed/slow preference and rapid-fork dispersion could coexist with letter actions. | NOT RUN;0packets | UNCLEAR / UNTESTED;0executions,0negative coverage | Scoped-new exact mechanism; Old translation/dihedral necessary restrictions act on all83 labels; here a regular nonabelian42-point block and independent41-point block are coupled by a fixed low-conductance action. No exact two-block law found. |",
+          "line": 4027
+        },
+        {
+          "excerpt": "| 2026-10-29 / Tier 1 / RSC-U2_3x5-R1 | Repetition dose calibrates median passage count near 18. | Frozen ladder 24/dose; nearest full-dose median, lower-dose tie break. | UNCLEAR / outside passage range:chosen dose 0.15, median 0; total gate 4/16 STOP. | No full fingerprint or Eye comparison; R2 k11 valid 11/24, k16 valid 0/24;[ladder](../results/repetition_structure_catalogue_20261029/CALIBRATION.json). |",
+          "line": 5073
+        },
+        {
+          "excerpt": "| 2026-10-29 / Tier 1 / RSC-U2_3x5-R2 | Repetition dose calibrates median passage count near 18. | Frozen ladder 24/dose; nearest full-dose median, lower-dose tie break. | UNCLEAR / outside passage range:chosen dose 2, median 0; total gate 4/16 STOP. | No full fingerprint or Eye comparison; R2 k11 valid 11/24, k16 valid 0/24;[ladder](../results/repetition_structure_catalogue_20261029/CALIBRATION.json). |",
+          "line": 5074
+        }
+      ],
+      "covariance": "Right-action covariance theorem in THEORY.md; non-deck registers use faithful group/affine left multiplication represented by fixed output relabelling.",
+      "exact_rule": "State g=(quaternion q in Q8, c in Z10); reader r_a=(a mod8,2 floor(a/8)); update u_a=((a mod4)+4*(floor(a/4) mod2),1+2 floor(a/8)); emit D[g*r_a], g<-g*u_a. Labels80..82 unused.",
+      "id": "Q80",
+      "key_bits": 413.8993006704089,
+      "key_scope": "log2(83!) freely keyed output lookup; all action/register coefficients public and fixed. Initial register identity, so no additional state bits. Equality statistics identify zero D bits. Register unreachable labels create further gauge redundancy.",
+      "kind": "register",
+      "nearest_prior": "IM12-O5 / U2_3x5",
+      "new_scoped": true,
+      "novelty_reason": "Q8 central signs and a parity-toggling Z10 screw form a distinct 80-state regular prior, not the prior 42-point regular bundle or commuting 3x5 odometer. Structural geometry novelty only; group actions are established.",
+      "parameters": "N83; A27/30; readers2a and U_a=S T_a, S(i)=i+1 mod83, unless register formula explicitly replaces these. Zero initial register state. Public actions frozen; fresh output-label D only.",
+      "persona": "Belt-trick rotation demonstrator",
+      "rank": 10
+    },
+    {
+      "action_secret_bits": 0,
+      "citations": [],
+      "covariance": "Right-action covariance theorem in THEORY.md; non-deck registers use faithful group/affine left multiplication represented by fixed output relabelling.",
+      "exact_rule": "s_a=1+((a+1)^3 mod82); x<-x+s_a mod83; emit D[x] after increment.",
+      "id": "ADD83",
+      "key_bits": 413.8993006704089,
+      "key_scope": "log2(83!) freely keyed output lookup; all action/register coefficients public and fixed. Initial register identity, so no additional state bits. Equality statistics identify zero D bits. Register unreachable labels create further gauge redundancy.",
+      "kind": "register",
+      "nearest_prior": "IM28-SUM83",
+      "new_scoped": false,
+      "novelty_reason": "Exact sum-register extension with fixed cubic step table; no novelty credit.",
+      "parameters": "N83; A27/30; readers2a and U_a=S T_a, S(i)=i+1 mod83, unless register formula explicitly replaces these. Zero initial register state. Public actions frozen; fresh output-label D only.",
+      "persona": "Hourglass throat calibrator",
+      "rank": 11
+    },
+    {
+      "action_secret_bits": 0,
+      "citations": [],
+      "covariance": "Right-action covariance theorem in THEORY.md; non-deck registers use faithful group/affine left multiplication represented by fixed output relabelling.",
+      "exact_rule": "Emit D[u*a+v]; alpha_a=2^(a+1) mod83; beta_a is first (a+1)^3+j mod83 outside {a-alpha_a*b:b<A}; (u,v)<-(u alpha_a,v+u beta_a).",
+      "id": "AFF83",
+      "key_bits": 413.8993006704089,
+      "key_scope": "log2(83!) freely keyed output lookup; all action/register coefficients public and fixed. Initial register identity, so no additional state bits. Equality statistics identify zero D bits. Register unreachable labels create further gauge redundancy.",
+      "kind": "register",
+      "nearest_prior": "IM28-AFF83",
+      "new_scoped": false,
+      "novelty_reason": "Exact affine-register extension with deterministic coupled coefficient table; no novelty credit.",
+      "parameters": "N83; A27/30; readers2a and U_a=S T_a, S(i)=i+1 mod83, unless register formula explicitly replaces these. Zero initial register state. Public actions frozen; fresh output-label D only.",
+      "persona": "Combination-lock fence designer",
+      "rank": 12
+    }
+  ],
+  "excluded_personas": "Mechanical-watch escapement designer (M12), railway interlocking (M8B), loom timing tuner (M26), and other named M1\u201328 roles are not reused as the four required novel perspectives.",
+  "ledger_pin": {
+    "bytes": 1872524,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/IDEAS.md",
+    "sha256": "28117c50157716ceec0aaa2f95b50458c94be122dcbcfa4d9ccbf5e3c4ca341d"
+  },
+  "map_pin": {
+    "bytes": 733089,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/data/research-map.json",
+    "sha256": "b0a978dfef6457542f3f5c22da9030249203fa789ebd1fe1528027e941e88fff"
+  },
+  "prior_reports": [
+    {
+      "persona_lines": [
+        "No readable plaintext or independently confirmed structural break was found. Six personas generated 24 candidates; 12 bounded screens completed with **12 NOTHING, 0 UNCLEAR, 0 SIGNAL**. The other 12 candidates were not executed and receive no negative coverage.",
+        "| ID / run rank | Persona | Hypothesis | Bounded test / prior overlap | Result and numerical line |"
+      ],
+      "pin": {
+        "bytes": 19888,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/IDEA_MARATHON_4_20261027.md",
+        "sha256": "2598f91fe087b25ca50f96e74b3935ceedc3aa34d5ed9a355b33ce14bff1a834"
+      }
+    },
+    {
+      "persona_lines": [
+        "**No readable Eye text appeared, and no Eye key or plaintext was fitted.** Five new reasoning personas generated **15 ideas, 9 new after the scoped overlap audit**; the two mandatory studies, eight statistical rapid screens and five synthetic mechanism preflights ran. U5 is an exact earlier-encoder alias and receives zero new cipher coverage. The frozen catalog initially estimated 10 new; the dated preflight receipt corrects that estimate without rewriting the catalog. The **23 frozen comparisons produce 13 final 28-way corrected endpoint leads**: S1 extra / null i, S1 extra5 / null i, S1 max_offsets / null i, S1 max_offsets / null ii, S2 timed_closures / null ii, S2 off_time_agreements / null ii, S2 cycle_identity_agreements / null ii, S2 timed_closures / cycle83_swap1_100, S2 cycle_identity_agreements / cycle83_swap1_100, R1 / null ii, R2 / null ii, R4 / null ii, R6 / null ii. These are correlated, retrospective screens, not independent discoveries, a family selection or a Tier 2 promotion.",
+        "The [catalog](../results/idea_marathon_5_20261028/CATALOG.json), preserved with its initial 10-new estimate, records the subjective cheapness-times-plausibility ranks, exact prior overlap and the five personas: algebraic topologist, automated card-sorter engineer, microcode archivist, rotor-machine conservator and grammar-compression theorist. They are reasoning roles, not delegated agents. S1 extends the selection-matched replay, R2 extends marathon 3's protected-repeat diagnosis, and R4 extends F3; no novelty credit is claimed for those. The nine source pins are EN Gutenberg 1400/1342/5186 and FI 11940/13691/13920/36190/7000/45046. No additional-book prerequisite or download was imposed."
+      ],
+      "pin": {
+        "bytes": 21439,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/IDEA_MARATHON_5_20261028.md",
+        "sha256": "d33eda3e9343977a27653dd1b964b6bb619660e9594269e67b5e497cdfeab036"
+      }
+    },
+    {
+      "persona_lines": [
+        "The five earlier marathon notes and their catalogs were checked, along with exact term/line contexts in IDEAS and the research map. Marathon1 had no role-based personas; the other catalogs contain22earlier role names. The six new reasoning roles are **Bletchley bombe-menu cryptanalyst, Hagelin lug-and-pin mechanic, chess-engine search programmer, bioinformatics alignment specialist, CP-SAT modeller, reversible cellular-automaton designer**. These are perspectives used by one executor, not subagents. The Lua/game-programmer suggestion was replaced because that role was already used.",
+        "Exact generators, key priors, persona attribution, overlap citations and word-level equations remain in the frozen catalog and supplied code. \u201cNew\u201d below uses the final conservative audit. CANDIDATE is the synthetic screen verdict; the later Eye failure is stated separately. Every M row has16plants/16roundtrips and0within-passage conflicts. Every S row has32exact packets,21SAT/11UNSAT."
+      ],
+      "pin": {
+        "bytes": 19297,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/IDEA_MARATHON_6_20261029.md",
+        "sha256": "3f3b643ab78a17d9418440e8e59d38d651a2a2e2c75fc8dff1034d62ae14d695"
+      }
+    },
+    {
+      "persona_lines": [
+        "One executor used four new personas: **packet-traffic modeller, industrial servo engineer, database replication engineer and statistical-mechanics modeller**. The10 prior marathon notes/catalogs and exact IDEAS/map scopes were reviewed; none contains these four persona names. **20 ideas,12 encoders,10 new scoped mechanisms,2 extensions;8 preflight rejections,0 validation kills.** \u201cNew\u201d refers to the exact repository scope, not worldwide novelty. [IDEAS](../results/marathon10_20261029/IDEAS.json), [overlap receipts](../results/marathon10_20261029/OVERLAP.json)."
+      ],
+      "pin": {
+        "bytes": 15456,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON10_20261029.md",
+        "sha256": "21246a4e261b7571bdc6a6b0eafd2c4d49026bea0af85ece16e77102087c02b4"
+      }
+    },
+    {
+      "persona_lines": [],
+      "pin": {
+        "bytes": 25049,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON11_20261029.md",
+        "sha256": "86262d0cab10d8017e5ce5e5fca129a10d2e826e2b70215e4579bbe994297cb5"
+      }
+    },
+    {
+      "persona_lines": [],
+      "pin": {
+        "bytes": 3573,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON11_REMAINDER_SCREEN_20261029.md",
+        "sha256": "c25511203cd7b63b8a37dd73ecb019582d63667fb6444af7826c8cf1294ff155"
+      }
+    },
+    {
+      "persona_lines": [],
+      "pin": {
+        "bytes": 8508,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON11_SD_MW_ER_SCREEN_20261029.md",
+        "sha256": "aaf785a2f29a834580a7cbff63ed8c16f0fc265234d38ca03a7100857ced620e"
+      }
+    },
+    {
+      "persona_lines": [
+        "**Personas and alias review.** One executor used mechanical-watch escapement designer, ribosome quality-control biologist, tape-loop musician and optical-fibre mode-coupling engineer perspectives. No subagents. Earlier marathon notes1\u201311 (including8B), IDEAS and the research map were checked. Railway interlocking was rejected because8B already used it. There are20 ideas, **11 exact scoped-new mechanisms /9 extensions**,6 tested and14 untested. All six selected constructions explicitly extend the fixed-action/TC architecture; novelty is in the exact mechanism/prior, not six unrelated cipher families or worldwide novelty. Riffle W3 and projective O3 receive no novelty credit. The complete per-idea comparison is in CATALOG.json and ALIAS_REVIEW.json.",
+        "| ID | Persona | Mechanism | Scoped novelty | Execution |"
+      ],
+      "pin": {
+        "bytes": 13154,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON12_20261029.md",
+        "sha256": "8a4a5968fca7e04f0e5608abb52e32f11671ae22130282034b5c71c2b46f116b"
+      }
+    },
+    {
+      "persona_lines": [
+        "One executor used four new reasoning perspectives: vacuum-tube pulse-circuit designer, chromatographic separation chemist, elevator dispatcher, muscle-recruitment physiologist. These are reasoning roles, not delegated people. All marathon1\u201312 menus, including 8B, and the ledger/research map were checked. There are **20 ideas, 12/20 scoped-new (60%), 4 selected encoders, 16 untested or rejected**. Novelty concerns the exact repository mechanism/prior; none is claimed to be a new broad cipher family or globally novel cryptography. All four selected mechanisms extend existing deck/finite-memory families.",
+        "Old personas checked (aliases retained):",
+        "- M1: no role-based personas.",
+        "| ID | Perspective | Mechanism | Scoped new | Pilot outcome |"
+      ],
+      "pin": {
+        "bytes": 21781,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON13_20261029.md",
+        "sha256": "19096bb6973c55028fd9d3df83abd45413890ded3bf468ba70b14d182b471f5f"
+      }
+    },
+    {
+      "persona_lines": [
+        "**20 ideas, 17 scoped new, five new personas.** Novelty means the concrete mechanism differs from the reviewed IDEAS/map entries, not that reset, memory or healing is new. Ranking uses subjective cheapness \u00d7 plausibility, with stable catalog-order ties; no pilot scores enter it. All complete ledger text and the parsed research map were read on exact allowlisted paths; relevant prior rows/map inventory and their hashes are in OVERLAP.json. No concurrent step164 output was read.",
+        "| Rank | ID | Persona | Mechanism and proposed lag effect | New / overlap | Product |"
+      ],
+      "pin": {
+        "bytes": 25762,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON14_20261029.md",
+        "sha256": "a3f7167f1612a5b08967127706bab6eb9e5a35291fbb81638024708e99b4baae"
+      }
+    },
+    {
+      "persona_lines": [
+        "20 ideas, 13 scoped new, five new reasoning personas. Ranked by subjective cheapness \u00d7 plausibility before fresh sampling; top three DW/SR/PC built. Novelty concerns concrete repository priors, not the broader notions of locality, classes or sparse permutations. IDEAS and the research map were read on exact paths; overlap evidence is in OVERLAP.json. QM8, TS4 frame length, WH2/WH8, bank107, route-lock bias and refrain tests were not repeated."
+      ],
+      "pin": {
+        "bytes": 25132,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON15_20261029.md",
+        "sha256": "a57ecc6e5cd01068919a95c9f14b265684b058606d43247098ac2346a41e7d5a"
+      }
+    },
+    {
+      "persona_lines": [
+        "20 ideas, 15 scoped new, from five new reasoning personas: Differential geometer, Hydraulic valve-manifold engineer, Kaleidoscope optician, Formal-language transducer designer, Crystal dislocation microscopist. All marathon8\u201315 notes, the full ledger and research map were read on exact paths. Novelty is limited to concrete repository transition priors, not broad cipher classes or worldwide novelty. Subjective cheapness \u00d7 plausibility determines the ranking with stable catalog-order ties. The full 20-row catalog includes each covariance premise, tail mechanism and exact overlap. The unselected17 have zero experimental coverage."
+      ],
+      "pin": {
+        "bytes": 27947,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON16_20261029.md",
+        "sha256": "1f6ce78dd0ce55802a377853c617e769955b5f6324856ff242137f5c3fbc55aa"
+      }
+    },
+    {
+      "persona_lines": [
+        "There are **20 ideas, 14 scoped new and 12 outside plain deck families**. The five new reasoning personas are Actuarial reserving mathematician, Cache-coherence verifier, Dialogue pragmatics researcher, Billiard-table dynamical-systems theorist, Museum mosaic conservator. No subagents were used. CATALOG.json lists all ideas, the excluded marathon 8\u201316 personas, covariance premises, the concrete S2/E8/b escape hypothesis, 13-run scope, rank and prior overlap. OVERLAP.json pins the complete exact-path ledger/map and named report reads. Novelty concerns concrete repository priors, not broad cipher families or worldwide invention. Unselected ideas have zero experimental coverage."
+      ],
+      "pin": {
+        "bytes": 12833,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON17_20261029.md",
+        "sha256": "c14c0daf1f142cbb47c78971e1738a6ebba50d72411a6370d7708608f7643d4d"
+      }
+    },
+    {
+      "persona_lines": [],
+      "pin": {
+        "bytes": 6815,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON17_POWER_INDEPENDENT_20261029.md",
+        "sha256": "d3c97c5c5a0ee64693c3da650cc40e974123ac4aac672068dfae4eb75d6636c3"
+      }
+    },
+    {
+      "persona_lines": [
+        "**24 ideas,18 scoped new**, from six reasoning personas: Lua serialization programmer, close-up packet culler, contraction dynamical-systems researcher, finite-state morphologist, network resynchronisation engineer, and puzzle-hunt extraction setter. These are six perspectives used by one executor. CATALOG.json gives every idea's exact nearest repository prior, proposed delayed mechanism, falsifier and cheapness\u00d7plausibility rank. Novelty is scoped to the concrete transition law, not worldwide cipher invention. RP16 is explicitly a finite-memory extension, not a new expiry principle; unlike EX16/CR/PQ it drops the common-clock bank and reconstructs only the ordered last16 full TB3 actions from D0. Unselected ideas have0 executions and0 negative coverage."
+      ],
+      "pin": {
+        "bytes": 15366,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON18_LATE_RESYNC_20261029.md",
+        "sha256": "a73182c56d8447c60051fac66a45acaf5b34f86eec93d7ca6e0be5d0c92f3d80"
+      }
+    },
+    {
+      "persona_lines": [],
+      "pin": {
+        "bytes": 10527,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON18_SCREEN_INDEPENDENT_REBUILD_20261029.md",
+        "sha256": "828ea1a3f99422f8e89c24ea5795625931e1ce52925abb27be901bae5b31e7b6"
+      }
+    },
+    {
+      "persona_lines": [
+        "## Stage2: personas, mechanisms and bits",
+        "**12 mechanisms /7 scoped-new transition laws /5 explicit extensions.** Four new reasoning personas, used by one executor: Braille refresh-cell engineer, Herbarium accession conservator, Avalanche beacon protocol designer, Pottery kiln glaze controller. The inherited1\u201316 excluded-persona inventory plus17/18 catalogues were checked. CATALOG.json and OVERLAP.json retain ledger/map hashes, term counts, prior persona labels and every nearest closed row/proposal. Novelty is relative to the reviewed repository transition laws, not worldwide invention. Proposed but unexecuted older contraction, majority, nilpotent, reset and minimum mechanisms receive no new-principle credit."
+      ],
+      "pin": {
+        "bytes": 24964,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON19_COVARIANT_FORGETTING_20261029.md",
+        "sha256": "13d0dba67943cdf4af3c3dca67bc36b47dac34b528322b52387fec4946b8d4f9"
+      }
+    },
+    {
+      "persona_lines": [],
+      "pin": {
+        "bytes": 11962,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON19_SAVED_SHAPE_CENSUS_20261029.md",
+        "sha256": "4942388ed8f3723588edeea511f7371a307d306739726ccdc5711d625f72b4d4"
+      }
+    },
+    {
+      "persona_lines": [
+        "Four reasoning personas, all absent from the inherited Marathons1\u201319 inventory: **Polar ice-core stratigrapher; Photonic switch fabric designer; Ant trail experimenter; Pneumatic player-piano restorer**. These are perspectives used by one executor, with no subagents. Novelty means concrete transition laws relative to the reviewed IDEAS/map and linked198/283/295/304 work, not worldwide novelty. CATALOG/OVERLAP retain nearest closed rows and preregistered13-run predictions. SC3, RK0 and the named LF4/support extensions receive no new-principle credit."
+      ],
+      "pin": {
+        "bytes": 18130,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON20_MERGEABLE_DECKS_20261029.md",
+        "sha256": "1101286a4db1a4e3a79958270bca564c8ad123116ff4e8190d57fe4298826bfc"
+      }
+    },
+    {
+      "persona_lines": [
+        "## Personas, laws, novelty and source bits",
+        "Four new reasoning perspectives used by this one executor: **Stemmatic manuscript editor; Railway timetable algebraist; RNA splice-graph curator; Oral epic meter scholar**. No subagents. The Marathons18\u201320 excluded personas were: Lua serialization programmer; close-up packet culler; contraction dynamical-systems researcher; finite-state morphologist; network resynchronisation engineer; puzzle-hunt extraction setter; Braille refresh-cell engineer; Herbarium accession conservator; Avalanche beacon protocol designer; Pottery kiln glaze controller; Polar ice-core stratigrapher; Photonic switch fabric designer; Ant trail experimenter; Pneumatic player-piano restorer."
+      ],
+      "pin": {
+        "bytes": 15593,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON21_SOURCE_LAW_13RUN_20261029.md",
+        "sha256": "654a5abd75588a5b952cc7db999917887252001e0f253188523cfc77a7444f7f"
+      }
+    },
+    {
+      "persona_lines": [],
+      "pin": {
+        "bytes": 8726,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON21_SOURCE_LAW_INDEPENDENT_REDTEAM_20261029.md",
+        "sha256": "96dccc3a2f9adad94970d7dc32d3a91c0b95b8949c12ad6cd8872dcd839c5fc5"
+      }
+    },
+    {
+      "persona_lines": [
+        "**NONE. No readable unknown text appeared or was sought.** This synthetic-only study generated 12 candidate mechanisms, 6 scoped new (50%), from four new reasoning personas. Four arms passed exactness and the mandatory balanced eight-group pilot was completed with LF4/K0 baselines and one own isomorph-preserving block null per original. Selected for main: TC4, DP8, NT8. No actual Eye input, hash, key fit or recovery-gate attempt occurred.",
+        "New personas: Permutation representation theorist, Cache-coherence protocol verifier, Knitting chart designer, Immune repertoire biologist. Prior personas checked:"
+      ],
+      "pin": {
+        "bytes": 36226,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON22_S2_LATE_RETURNS_20261030.md",
+        "sha256": "2ac384cf58dd9b93c21f66a007dd7499639cb47222bc0bd5af2f4b8e042b4b4b"
+      }
+    },
+    {
+      "persona_lines": [],
+      "pin": {
+        "bytes": 4365,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON22_TC4_LF4_INDEPENDENT_REDTEAM_20261030.md",
+        "sha256": "7646658452bb1e55dd1459b13ee240ab948fbd296c03cffcb7516f185e03a510"
+      }
+    },
+    {
+      "persona_lines": [
+        "Four new reasoning personas, absent from Marathons18\u201322: **Seismometer array designer; Lock-free queue verifier; Chemical reaction network theorist; Constraint-based lexicographer**. These are perspectives used by one executor. Novelty is scoped to concrete repository transition/source laws, not worldwide invention. LQ8 has a conditional, unexecuted Latin-square novelty certificate; excluding it still leaves six scoped-new proposals. LX12 is explicitly an extension of source patch conditioning. Rank is the frozen cheapness \u00d7 plausibility score; the first four are AS8, LC8, EQ8, CW8. No output selected parameters or source text.",
+        "Persona: Seismometer array designer. Added key bits: 0; source choices: none. Closest prior: IM16-AC3 context-conjugated affine atlas; older plaintext-feedback autokey. A quotient of one existing action bank indexed by the additive plaintext context; no fresh affine atlas or moving read frame.",
+        "Persona: Lock-free queue verifier. Added key bits: 0; source choices: none. Closest prior: IM16-AC3/DC3 context-conjugate atlases; IM16-BD delayed update. An extension of context-conjugated actions with one lagged full tape; it delays the conjugator, not emission or reader selection.",
+        "Persona: Lock-free queue verifier. Added key bits: 0; source choices: none. Closest prior: IM22-EF4 equality-pattern reader; IM16-SU context actions. Equality quotienting was proposed for readers; this is an explicit persistent-action lift, so no new abstract quotient credit.",
+        "Persona: Chemical reaction network theorist. Added key bits: 0; source choices: none. Closest prior: IM16-HC context-curvature atlas; IM18-SY inverse echo; IM13-PD ordered batches. A commutator of two adjacent delayed word products, rather than a per-context affine chart, scheduled inverse, or unreleased batch.",
+        "Persona: Constraint-based lexicographer. Added key bits: 0; source choices: Same-book candidate index for source proposals, not secret key entropy. Closest prior: 121-TF variable fork burst and IM21-SHARED alternate phrase. The source conditioning is the whole aligned equality kernel of the twelve-token patch, not source order or a generic random burst.",
+        "Persona: Seismometer array designer. Added key bits: 0; source choices: none. Closest prior: IM22-DS8 read-distance tape selection; IM17-SG4 protected nonreader gates. Covers the future common-shuffle read orbit rather than protecting its immediate demand point or shortening a tape.",
+        "Persona: Chemical reaction network theorist. Added key bits: 0; source choices: none. Closest prior: IM22-AX7 unordered-pair representation; IM15-DU duplicated rails. Uses oriented cycle edges with coupled direction reversal, not unordered edges of K9 or two independent equal rails.",
+        "Persona: Lock-free queue verifier. Added key bits: 0; source choices: none. Closest prior: Plaintext autokey and AS8 additive action bank. The traded Latin operation is not isotopic to the declared cyclic addition when that certificate succeeds; otherwise label as extension and do not claim new scope.",
+        "Persona: Constraint-based lexicographer. Added key bits: 0; source choices: Same-book candidate index for source proposals, not secret key entropy. Closest prior: 121-TF fork patches; IM21-SHARED. An extension of fork-patch source conditioning; lexical strata differ from source ordering, but no second new patch principle is claimed.",
+        "Persona: Seismometer array designer. Added key bits: 0; source choices: none. Closest prior: IM10-TI interleaved decks; IM16-PR prism relay. Clock alternation is old; this one-deck action variant is an extension.",
+        "Persona: Lock-free queue verifier. Added key bits: 0; source choices: none. Closest prior: IM15-PC six porous chambers; IM16-BA nested flags. Overlapping moving interval boundaries on one fixed site circle, not disjoint fixed chambers or a nested random stabilizer.",
+        "Persona: Chemical reaction network theorist. Added key bits: 0; source choices: none. Closest prior: IM13-PD four-stage pipeline; IM16-BD delayed actions. Explicit repeat/extension; no new principle or coverage claimed."
+      ],
+      "pin": {
+        "bytes": 25596,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON23_LATE_RETURNS_NO_READER_20261030.md",
+        "sha256": "7ba0309206b0cf0eccb7223258d2efa7b5ce7a11bb909ebee9e3374e1f537ea5"
+      }
+    },
+    {
+      "persona_lines": [
+        "## Personas and structured key catalogue",
+        "New reasoning perspectives, used by this one executor: Change-ringing method composer; Satellite phase-code designer; Loom dobby programmer; Chess endgame tablebase curator. Prior Marathons18\u201323 persona inventories, IDEAS and the research map were checked. Novelty is scoped to the concrete finite key prior, not the underlying group operation or worldwide invention. 7 of 12 priors are new within that scope."
+      ],
+      "pin": {
+        "bytes": 18366,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON24_STRUCTURED_KEY_LATE_RETURNS_20261030.md",
+        "sha256": "a111a4ff0d84dc3b339592895dd050ed610268504c32c75d05651d6de3fda16f"
+      }
+    },
+    {
+      "persona_lines": [],
+      "pin": {
+        "bytes": 6786,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON25_FACTORIAL_INDEPENDENT_RECOUNT_20261030.md",
+        "sha256": "983d5a810675a0b44d05eb65a365f1291967885267a702fb814801e906d2cf14"
+      }
+    },
+    {
+      "persona_lines": [],
+      "pin": {
+        "bytes": 6881,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON25_PILOT_WINDOW_COMPLETION_20261030.md",
+        "sha256": "b236168d698b93564f2a4f956211de048a33e66f6b2aef38d54cc7897af3044c"
+      }
+    },
+    {
+      "persona_lines": [],
+      "pin": {
+        "bytes": 4580,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON25_TOY_INDEPENDENT_EXACT_REPLAY_20261030.md",
+        "sha256": "4352e713ee640aa34e3b584faf54773214f179e75c686262b9913e1aa8e0e2dd"
+      }
+    },
+    {
+      "persona_lines": [
+        "Ten concrete two-factor key families, five scoped new and five explicit extensions, from four new serial reasoning perspectives. No subagents. All retain the exact canonical encoder and source. Every new arm has exact physical key count6806\u00b72^(A\u22123):36.733 EN /39.733 FI bits; the dial values and geometry are public."
+      ],
+      "pin": {
+        "bytes": 32038,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON25_TWO_SIDED_RETURNS_20261030.md",
+        "sha256": "d8196636250369f9b340004901879315480dc0f5a3d2c7273a3deae49ee1f043"
+      }
+    },
+    {
+      "persona_lines": [
+        "Ten concrete families; six receive scoped geometry novelty, four are explicit extensions. Four reasoning perspectives used by one executor: Optical delay-line calibrator, Electron time-of-flight spectroscopist, Microfluidic transit-time designer, Loom shed-timing tuner.",
+        "**BG:** Opposed full-complement rail cycles leave a contiguous fixed gap, translated relative to fixed readers. Gap width13/5, offset24/32; unlike a narrow aperture this moves28/36 sites per rail. Persona: Optical delay-line calibrator.",
+        "**DG:** Opposed complement cycles put parity-rail holes a third-rail apart. The pair has a staggered exposure front under common transport rather than a shared aperture. Persona: Electron time-of-flight spectroscopist.",
+        "**SF:** Split each gap-complement into two counterrotating cycles and reverse the orientations on the other rail. This changes the disturbance cycle type and retains a localized fixed gap. Persona: Microfluidic transit-time designer.",
+        "**SL:** Alternate the two ends of the active complement before making its cycle. Its spatially interleaved long action differs from a local aperture or a sheared common shuffle. Persona: Loom shed-timing tuner.",
+        "**WF:** Translate the hole boundary by floor(a/3) before each fixed letter action. A staircase incidence across semantic readers replaces the prior letter-translated small packet. Persona: Optical delay-line calibrator.",
+        "**CG:** Translate a large fixed hole by (a\u00b2+3a)mod7. The complement action is a long opposed cycle; prior nonlinear triads changed three sites rather than a wide agreement frontier. Persona: Electron time-of-flight spectroscopist.",
+        "**RF:** Reflect the gap-complement in each rail; translate its boundaries relative to the read bank. Reflection is an existing law. Persona: Microfluidic transit-time designer.",
+        "**AP:** Use equal orientations for the gap-complement long cycles, with the same localized offset and width experiment. Persona: Loom shed-timing tuner.",
+        "**NT:** Tile the active complement with disjoint opposed triads, leaving its last one or two coordinates fixed. Persona: Optical delay-line calibrator.",
+        "**SP:** Space the fixed gap positions by2 on each rail; cycle the active complement. This is an aperture-incidence extension. Persona: Electron time-of-flight spectroscopist."
+      ],
+      "pin": {
+        "bytes": 25049,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON26_RETURN_TIMING_20261030.md",
+        "sha256": "dcaa99fcd2276f614b0d2f935a280f3b158cc753bf0b3d826649f418db74e387"
+      }
+    },
+    {
+      "persona_lines": [],
+      "pin": {
+        "bytes": 7561,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON27_INDEPENDENT_SIGNATURE_RECOUNT_20261030.md",
+        "sha256": "6446ec8accd5c3c6991a525d31ba53dc8c199d01c4fb46f54ce54985be0d8173"
+      }
+    },
+    {
+      "persona_lines": [
+        "The [catalogue](../results/marathon27_opening_tree_20261030/CATALOG.json), [novelty audit](../results/marathon27_opening_tree_20261030/OVERLAP.json), [design](../results/marathon27_opening_tree_20261030/DESIGN.json) and [idea seal](../results/marathon27_opening_tree_20261030/IDEA_SEAL.json) precede every generated cohort. Six reasoning perspectives were used by this single executor: codebook accession clerk, telegraph key-sheet dispatcher, software build dependency engineer, phylogenetic coalescent modeler, roguelike terrain seed programmer and wreath-product algebraist. No subagents were used. \u201cNew\u201d means a concrete message-generation law absent from the reviewed ledger/map, not worldwide novelty. Every idea and its nearest closed row is also in the lane handoff."
+      ],
+      "pin": {
+        "bytes": 16030,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON27_OPENING_TREE_20261030.md",
+        "sha256": "a908426b2f922c9540dbb0155d112142e2eda984bc11d5b0057af88189f64368"
+      }
+    },
+    {
+      "persona_lines": [
+        "The personas were an indie Lua programmer, a demoscene/retro programmer, and a pen-and-paper puzzle designer; these were reasoning perspectives of one executor, not subagents. Each formula below is a short integer/table program. \u201cNew\u201d means its concrete formula was absent from the reviewed local ledger and map, not worldwide novelty. [CATALOG](../results/marathon28_game_dev_ciphers_20261030/CATALOG.json) records pseudocode, key-bit formulas, rank, text dependence, nearest prior row, and analytic survival for all18 ideas. Fifteen survive basic channel requirements; whole-text hash and clock-only RNG have no injective decoder, and the literal base5 carry proposal leaves the83-label fixed-length channel. These are validity failures, not claims that every finite isomorph is impossible.",
+        "|ID / persona|Concrete program|Scoped status / nearest prior|"
+      ],
+      "pin": {
+        "bytes": 18925,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON28_GAME_DEV_CIPHERS_20261030.md",
+        "sha256": "9c224f3236b57e56f3bd07ed1d4befecfb6485b44d653ec0fcb806c8564b8438"
+      }
+    },
+    {
+      "persona_lines": [],
+      "pin": {
+        "bytes": 5696,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON28_TWO_COHORT_INDEPENDENT_RECOUNT_20261030.md",
+        "sha256": "0b73273bc047a836f83586510137b3a937b6c6556c1a15562803aa300f43b10e"
+      }
+    },
+    {
+      "persona_lines": [
+        "The six requested perspectives are used by one executor. Their historical novelty is qualified:Lua programming appeared in marathon3,and rotor conservation in marathon5. Thus these are six requested perspectives,**not six demonstrably new occupations**. Six actual mechanisms are new versus the cited exact IDEAS scopes;the other six are explicitly extensions. No worldwide novelty is claimed."
+      ],
+      "pin": {
+        "bytes": 14938,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON7_FINGERPRINT_20261029.md",
+        "sha256": "fa3e680084fd76c8fdaab25bccb3023dd4bfa712e0f89baeaed4375a28df6bcb"
+      }
+    },
+    {
+      "persona_lines": [
+        "## Six personas and new encoders",
+        "One executor used six reasoning perspectives: change-ringing bell ringer, telegraph codebook clerk, speedrunner manipulating RNG, jacquard-loom weaver, railway interlocking signalman, and responsorial psalm cantor on the source side. No subagents. [Pre-plant catalog](../results/marathon8b_20261029/CATALOG.json) supplies exact equations, used-key upper bounds, no-double reasons and prior-row citations. New scoped mechanisms are B01, T01, G01, J01, S01, C01. All other rows explicitly receive no novelty credit."
+      ],
+      "pin": {
+        "bytes": 13537,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON8B_20261029.md",
+        "sha256": "c1cb02a050f5cc9dfc1481d54badfe967fd988c0807b18f9b0efa41ea3e2a8f7"
+      }
+    },
+    {
+      "persona_lines": [
+        "| B: personas and new encoders | NOT RUN after binding control stop | No catalog or plants; [empty encoder table](../results/marathon8_20261029/ENCODERS.json) |"
+      ],
+      "pin": {
+        "bytes": 8416,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON8_20261029.md",
+        "sha256": "ad8b23552fc520950fba346a224bbdc0fee41909d60f4ac2cbd1cfa5f5cecc42"
+      }
+    },
+    {
+      "persona_lines": [
+        "## Six perspectives and twelve encoders",
+        "One executor used the requested Rubik speedcuber, cable knitter, Noita-era Lua table programmer, contra-dance caller, printer compositor and tide-table computer perspectives. Lua programming appeared earlier; this run uses table repair/overwrite idioms rather than the earlier RNG/GF2/interpreter focus. Cable crossings differ from jacquard lift plans; dance tables from railway grants; LIFO signature folds from phrase tries/caches. Tide harmonics and CC commutators are explicitly extensions. These are six requested perspectives, not six newly invented occupations. [Overlap review and exact cited IDEAS rows](../results/marathon9_20261029/OVERLAP_REVIEW.json), [catalog](../results/marathon9_20261029/CATALOG.json)."
+      ],
+      "pin": {
+        "bytes": 15879,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON9_20261029.md",
+        "sha256": "cd7db5faf6f113eb450643324bf5b7b53391e98faf3cf1d07c132bcee81df9c4"
+      }
+    },
+    {
+      "persona_lines": [],
+      "pin": {
+        "bytes": 4498,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/MARATHON9_PROVENANCE_RECONCILIATION_20261029.md",
+        "sha256": "a2bcd683cca4857d8f1bd8e393a0c2cf051f2371ad9e73a4b6dd082c53ed5c02"
+      }
+    },
+    {
+      "persona_lines": [],
+      "pin": {
+        "bytes": 30856,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/RAPID_FIRE_MARATHON_20261025.md",
+        "sha256": "7fc3d3892cfa0aedc03082e980e3429874df44b5e5b31c92a9b4b054c9d3b34d"
+      }
+    },
+    {
+      "persona_lines": [
+        "# Rapid-fire marathon 2: five personas - October 25, 2026",
+        "**No self-evident readable text or independently confirmed structural break was found.** Forty candidates were generated, eight per persona. **Thirteen duplicates were discarded and 27 distinct screens completed: 24 NOTHING, 3 UNCLEAR, 0 SIGNAL.** One duplicate was recognized after its tiny calculation had run; that redundant receipt is retained and excluded from new coverage. The 27 screens comprise nine finite decoder/derivative screens, ten grammar/support/extraction preflights, six statistical screens and two source preflights. They are not 27 complete decryption campaigns.",
+        "## What the personas added",
+        "| ID | Persona | Idea in the persona's voice | Duplicate check / exact prior scope | Bounded test and simple control | Result and one numerical line |"
+      ],
+      "pin": {
+        "bytes": 33276,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/RAPID_FIRE_MARATHON_2_20261025.md",
+        "sha256": "cec67d0698b84bfd2114e03281c2aade2174b63c9ee137adbe9036fc94918a98"
+      }
+    },
+    {
+      "persona_lines": [
+        "No readable plaintext or independently confirmed structural break was found. Thirty ideas from six personas produced twenty bounded tests: 19 NOTHING, 1 UNCLEAR, and zero SIGNAL; ten exact duplicates were discarded before execution.",
+        "The ranking favors cheap structural discriminants over another key menu. Five candidates per persona were frozen in CATALOG.json before target measurement, together with the matched-null laws, feature schema, 600s cap, seeds and multiplicity rule in PROTOCOL.json. Candidate ordering is subjective; ten discarded ideas match exact old scopes. The unchanged 248-feature battery is reused as code, not redefined after the results.",
+        "All additive checks completed within the original per-idea600-second envelopes; the longest inclusive envelope, S1, is **262.727 awake seconds**. C3's concentration normalizes by the observed number of raw carrier pairs; its null does **not** condition on an exactly fixed total of26. The26 carriers occupy19 message-pair groups, including diagonal groups; no independent-sample-size claim is made. The initial twenty choices are the twenty eligible candidates after ten exact duplicates were removed; the catalog's displayed order groups personas and is not a numerical probability ranking.",
+        "| ID | Persona | Hypothesis | Test and control | Result and one numerical line |"
+      ],
+      "pin": {
+        "bytes": 16135,
+        "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/notes/RAPID_FIRE_MARATHON_3_20261027.md",
+        "sha256": "b516621279b778b7189a92db765ef05778ade1b51ac8e4c5c0fec5d8f9c3b026"
+      }
+    }
+  ],
+  "related_map_nodes": [
+    {
+      "id": "affine-coordinate",
+      "rule": "The canonical plaintext rank-0\u201329 leading coordinate must be recoverable by a nonzero linear form having support at most two.",
+      "title": "Two-character affine transform over F5"
+    },
+    {
+      "id": "fingerprint-catalogue",
+      "rule": "Historical 51-cell and16-cell attempts remain stopped. Follow-up requires >=90% packing fit, >=2 calibrated mechanisms per source class with overlap, and >=80% held-out ratio discrimination; only calibrated cells get128 main plants. Frozen split-conformal joint confidence set uses union max p and .05 compatibility. Red-team follow-up: seal independent Python rebuild before historical-code consultation; eight fresh main chains require all endpoint/guard R-hat<=1.01 and bulk ESS>=400; Bonferroni2 global self-window endpoints;64 plants per source variant require>=90% edge precision separately in each mechanism for a safe skeleton. Weighted follow-up:16 training;16 fresh plants +16 no-planted-repeat controls per mechanism; require short16\u201323 recall>=80%,control FDR<=10%,single tau precision>=90%/recall>=50% in each law,and improvement at equal detector recall; stop before main/Eye on failure. Known-plaintext follow-up: require2/2 exact planted keys up to the frozen positional gauge and<=600s projected full-shape solve per family; stop if both fail. The owner98% plus certified-equivalence gate stays unchanged. Custom follow-up: target legal re-encryption and>=98% heldout,never original-key equality;R0must4/4 before harder rungs;later rung>=3/4;freeze before fresh plants. New pilot:400known characters,oneEN/oneFI,default/V1each300s;advance if either order>=1/2key-consistent with>=90%used-action recovery;otherwise stop all study stages. Main>=3/4requires>=98%determined-position accuracy;R2only after400pass. Step74:80saved feature vectors exact before fresh128+16 percell; inclusive split-conformal max-cell union; pilot16/cell with Bonferroni10or Eye-outside90;flatness study144/cell with Bonferroni5;robust label only outside98at all3doses. Mixing dial: freeze source/grid/masks/ranks;32-per-arm MW p<.01 before128pergrid; m*closestmedian;400fresh/cell Bonferroni4 with floor8/401;copy-driven bANDc stop;no recovery credit. Step76:preplant total sampler,10000packing+20forcedzeros,1000successful-old equivalences;400/cell balancedinterleaved,Bonferroni4floor8/401;secondorder64vs64MWp<.01;onlypublishedEye scalars. Card red-team: exact six Eye scalars and18/13/4/69/119/25\u20130;all known old per-packet decisions match;32per-law pilot central50medians/no doubles/roundtrip;128fresh64EN64FI per law;unchanged card plus frozen historical-rate99%interval. Map continuity: G8,offsetdifference<=1,bothmessagesordered/disjoint,sharedlabels;S1pooledarrowagreement,S2identityreturnsnext32afterfirstfork;64/lawAselectbym8power;>=80%powerAND>=32/64m8qualifyingbeforeB;64/law/default+nocopyBmustboth>=80%;then400/lawandoneEyeupperfullrank. Post-divergence: exactstep83S2,32postforkpositions;C1late/early,C2returnsperreconvergingpair;32/law/4armsA,64m8/m16/full+32m32B;everyarm/both>=80%;elseSTOPallrefs/Eye;oneprimaryEyeS2upperfull400only. Step88 binding arm E: full and T_v2 upper95 each <=40, and >=80% of m16 strictly above full upper95; any failure stops references/Eye. Planned full primary is an intersection-union upper add-one rank <.05 in every A\u2013E arm; tracker secondary A/E; descriptive m cells never imply a bracket. Step90: first64full/arm rank61\u226440 in allA\u2013E, retained among400; primary inclusive add-one p<.05 in EVERY arm; secondary T_v2A/E empirical/non-binding; reconcile56/900 BEFORE S2/ranks; remove wholeE1/W1 from Eye/allrefs for robustness; descriptive central95 never an m bracket. Step106: exact recount mismatch STOP; lateE8below2.5th>=3A and>=3/4m8/m16cuts forROBUST;pilotMWp<.01;promoteonecellifftriple>=4/128orcorner>=6/128;ONSETLEADrequiresconfirmed5triple/13corner,fullcardv2+S2passandE8inside. Step107:reuse106E8/P8;pilotMWp<.01;screen64/encoder;promoteone at3triple or3corner+E8inside,thenonsetcorner/bitcost;LEAD needs4triple/128,E8inside,fullcardv2+S2JOINT;NONE needsallcorners<=2andnoE8inside;elseWEAK. Step108 requires64UR-vs-m8 and64m8-vs-R-resampled two-sidedMWp<.01,both;exact200matched masks withoutreplacement;otherwiseSTOP TOO WEAK.Main RETURN-CARRIED/OFF-RETURN/MIXED and all-deck slope rule onlyafterpilotPASS.",
+      "title": "Mixing strength, source sensitivity and action-recovery bottleneck"
+    }
+  ],
+  "scoped_new": 6,
+  "total": 12
+}

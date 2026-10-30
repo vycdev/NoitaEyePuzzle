@@ -1,0 +1,76 @@
+{
+  "actual_input": "Only prompt-published occupancy counts; no Eye body or hash, no fitting or recovery attempt.",
+  "delivery_reserve_seconds": 1200,
+  "frozen_files": [
+    {
+      "bytes": 5114,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon29_rising_onset_20261030/machines504.py",
+      "sha256": "cff710733de2e03aee7494fdd670acb034ce77c9e979c9fd67b977cccd307742"
+    },
+    {
+      "bytes": 5296,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon29_rising_onset_20261030/predict504.py",
+      "sha256": "a26312e9cf3d431a33c13cdaf2805ed3e726bd86be3daea41155d6cd1af5f6c9"
+    },
+    {
+      "bytes": 1922,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon29_rising_onset_20261030/common504.py",
+      "sha256": "9232623f7a0e7e042cfb1a40d0f1bcdc82b993ff763c7b3eff575fb9f20e791d"
+    },
+    {
+      "bytes": 7560,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon29_rising_onset_20261030/THEORY.md",
+      "sha256": "4966a6f94222f0b4be0b849f573b5dfd52d6b452c34595ad6f2dca3b679b5f47"
+    }
+  ],
+  "main": {
+    "ambiguity_resolution": "PARTIAL records a rising failure descriptively; kill-first labels retain precedence. A tied K0 corner rate cannot be CANDIDATE and is NONE.",
+    "corner": "FULL group count lag1..4 <=6 AND lag5..8 >=8 AND S2 in[45,95]; denominator144 per4lag bin",
+    "floor_rule": "All six, zero triangle conflicts, UNKNOWN fails. Compare fresh original32-group rates against fresh K0.",
+    "floors": [
+      18,
+      13,
+      4,
+      69,
+      119,
+      25
+    ],
+    "groups": 32,
+    "null": "461/478 protected-block matched null,2048 feasible swap proposals, unchanged law",
+    "omission": "drop E1 and W1 bodies: omit body indices0 and1 and all their dyads; 21 pairs/84 opportunities per4lag bin. Separate drop dyad0,1 reported as sensitivity.",
+    "precedence": [
+      "DOUBLES_KILL",
+      "FLOOR_KILL if original joint rate below K0",
+      "NULL_REACHES if matched null corner rate >= original (including zero ties, as task directs)",
+      "NONE if no within-S2-band group mean-D95 interval above0",
+      "PARTIAL if rising but S2 or floors fail",
+      "CANDIDATE if original corner rate > K0 and own null with floors>=K0"
+    ],
+    "statistic": "D=occ5..8-occ1..4; group is unit, 20000 whole-group bootstrap resamples; FULL primary and omission secondary."
+  },
+  "namespace": 504000000,
+  "pilot": {
+    "groups": 8,
+    "kill": "Any doubles, then S2 median outside inclusive [59,100], the471 empirical8group reference band.",
+    "power": "95% whole-group bootstrap interval of mean D_positive-mean D_K0 must exclude0; 20000 resamples; independent arm draws, paired group identities retained where applicable; bootstrap namespace504000900."
+  },
+  "predicted_source": "Natural K histogram and exact pinned-book order0 probabilities; independent K/letters, unequal pair conditional iid; no claim of natural prose.",
+  "source": "Canonical worker462 NAT; TB3,m16,level3,c=.015673386,EDIT_NAMESPACE271000000; unchanged read-only factory; schedule identical471 first-available4EN4FI rule using new IDs.",
+  "stage_budgets_seconds": [
+    3600,
+    2700,
+    2400
+  ],
+  "start_utc": "2026-10-30T05:10:16+00:00",
+  "total_seconds": 14400,
+  "weights": {
+    "CANDIDATE": "host+3,Heavy-2,others-1",
+    "FAILED_CONTROL": "none",
+    "NONE": "Heavy+1,Letter-dependent-1",
+    "NULL_REACHES": "none",
+    "PARTIAL": "host+1",
+    "RISING_UNREACHABLE_IN_MENU": "Heavy+1,Letter-dependent-1",
+    "UNPOWERED": "none"
+  },
+  "workers": 1
+}
