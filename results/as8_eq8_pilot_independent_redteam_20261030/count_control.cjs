@@ -1,0 +1,7 @@
+'use strict';
+const assert=require('assert');
+// Pair-specific first difference; fork itself is excluded, and lag one is next tick.
+function sequence(S){let hits=Array(64).fill(0),opp=Array(64).fill(0);for(let i=0;i<S.length;i++)for(let j=i+1;j<S.length;j++){let end=Math.min(S[i].length,S[j].length),f=0;while(f<end&&S[i][f]===S[j][f])f++;for(let lag=1;lag<=64&&f+lag<end;lag++){opp[lag-1]++;if(S[i][f+lag]===S[j][f+lag])hits[lag-1]++;}}return {hits,opp,E8:hits.slice(0,32).reduce((x,y)=>x+y,0)?hits.slice(0,8).reduce((x,y)=>x+y,0)/hits.slice(0,32).reduce((x,y)=>x+y,0):null};}
+function vectors(S){let vectors=[];for(let i=0;i<S.length;i++)for(let j=i+1;j<S.length;j++){let end=Math.min(S[i].length,S[j].length),eq=Array.from({length:end},(_,t)=>S[i][t]===S[j][t]),fork=eq.indexOf(false);if(fork<0)fork=end;vectors.push(Array.from({length:64},(_,l)=>fork+l+1<end?eq[fork+l+1]?1:0:null));}let hits=[],opp=[];for(let l=0;l<64;l++){hits.push(vectors.reduce((n,row)=>n+(row[l]===1),0));opp.push(vectors.reduce((n,row)=>n+(row[l]!==null),0));}return {hits,opp};}
+const S=[[0,1,2,3,4,5],[0,1,9,3,8,5],[0,7,2,3,8,5]];let a=sequence(S),b=vectors(S);assert.deepStrictEqual(a.hits,b.hits);assert.deepStrictEqual(a.opp,b.opp);assert.deepStrictEqual(a.hits.slice(0,4),[2,2,2,2]);assert.deepStrictEqual(a.opp.slice(0,5),[3,3,3,2,0]);console.log(JSON.stringify({status:'PASS',fixture:a}));
+module.exports={sequence,vectors};

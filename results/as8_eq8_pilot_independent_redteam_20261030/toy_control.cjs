@@ -1,0 +1,7 @@
+'use strict';
+const {pull,inverse,action}=require('./physics.cjs'),assert=require('assert');
+function key(n,a,v){let read=Array.from({length:a},(_,i)=>i),deck=Array.from({length:n},(_,i)=>(i+v)%n),actions=[];for(let x=0;x<a;x++){let rest=Array.from({length:n},(_,i)=>i).filter(i=>i!==x);let rotate=(v+x)%rest.length;rest=rest.slice(rotate).concat(rest.slice(0,rotate));let perm=Array(n).fill(-1),used=new Set();for(let i=0;i<a;i++){perm[i]=rest[i];used.add(rest[i]);}let missing=Array.from({length:n},(_,i)=>i).filter(i=>!used.has(i));for(let i=a;i<n;i++)perm[i]=missing[i-a];actions.push(perm);}return {read,deck,actions};}
+let words=0,chars=0,checks=0,ejections=0;let arms=['K0','LF4','AS8','EQ8'];
+for(const [n,a] of [[5,2],[7,3]])for(let v=0;v<2;v++){let k=key(n,a,v);for(const arm of arms){function rec(w){let p=pull(k,arm,w),q=inverse(k,arm,w);assert.deepStrictEqual(p,q);assert.deepStrictEqual(pull(k,arm,p.outputs,true).outputs,w);assert.deepStrictEqual(inverse(k,arm,p.outputs,true).outputs,w);words++;chars+=w.length;if(w.length<8)for(let x=0;x<a;x++)rec([...w,x]);}rec([]);}
+ for(const arm of ['AS8','EQ8'])for(let x=0;x<a;x++)for(let y=0;y<a;y++){let h=[x,y,x,y,x,y,x,y],raw=k.actions[arm==='AS8'?(x+h.reduce((s,t)=>s+t,0))%a:(x+2)%a],p=action(k,arm,x,h);assert(!k.read.map(i=>p[i]).includes(k.read[x]));if(JSON.stringify(raw)!==JSON.stringify(p))ejections++;checks++;}}
+console.log(JSON.stringify({words,chars,checks,ejections,arms,status:'PASS'}));

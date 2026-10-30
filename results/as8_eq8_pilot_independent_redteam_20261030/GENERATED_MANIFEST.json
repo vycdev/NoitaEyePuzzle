@@ -1,0 +1,20 @@
+{
+  "files": [
+    {
+      "path": "results/as8_eq8_pilot_independent_redteam_20261030/generated/count.json",
+      "bytes": 310,
+      "sha256": "ecbf2503ef7f0cb3368e11d058b360293862daf87c45e5b852f6a7bf45f53a22"
+    },
+    {
+      "path": "results/as8_eq8_pilot_independent_redteam_20261030/generated/covariance.json",
+      "bytes": 107,
+      "sha256": "52af8b0f9a6e97e6ff78abf1755ed69b9b70a260552505656a4f06eee2d3ca68"
+    },
+    {
+      "path": "results/as8_eq8_pilot_independent_redteam_20261030/generated/toy.json",
+      "bytes": 106,
+      "sha256": "84fec2842934236436533f4244d56ab6e2011c8fe12e6befe2a2e5881c786d7d"
+    }
+  ],
+  "regenerate": "node --single-threaded --v8-pool-size=1 results/as8_eq8_pilot_independent_redteam_20261030/toy_control.cjs > results/as8_eq8_pilot_independent_redteam_20261030/generated/toy.json; node --single-threaded --v8-pool-size=1 results/as8_eq8_pilot_independent_redteam_20261030/count_control.cjs > results/as8_eq8_pilot_independent_redteam_20261030/generated/count.json; node --single-threaded --v8-pool-size=1 results/as8_eq8_pilot_independent_redteam_20261030/covariance_control.cjs > results/as8_eq8_pilot_independent_redteam_20261030/generated/covariance.json"
+}
