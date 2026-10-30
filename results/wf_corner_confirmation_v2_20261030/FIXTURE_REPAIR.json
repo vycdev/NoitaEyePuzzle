@@ -1,0 +1,10 @@
+{
+  "repairs_used": 1,
+  "cause": "Fixture construction placed all low-E8 rows in EN and high-E8 rows in FI; language-stratified resampling fixed their counts, yielding zero original/null pass rates and correctly taking NULL_REACHES first.",
+  "repair": "Distribute low/high row construction within each language stratum; apply same within-stratum indexing to the EYE_CONSISTENT, SHRINK_S2 and PARTIAL constructions before their first evaluation.",
+  "scoring_or_decision_code_changed": false,
+  "failed_fixture": "generated/rehearsal_before_one_repair/SHRINK_rows.jsonl",
+  "expected": "SHRINK",
+  "actual": "NULL_REACHES",
+  "second_mismatch_stops": true
+}
