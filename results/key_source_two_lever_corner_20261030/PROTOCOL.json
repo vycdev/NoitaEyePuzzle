@@ -1,0 +1,263 @@
+{
+  "task": 474,
+  "key_order": [
+    "K0",
+    "OR4",
+    "OR3",
+    "OR2",
+    "OR1",
+    "OR0"
+  ],
+  "source_paths": [
+    "SUF",
+    "FULL"
+  ],
+  "optional_AIM": "omitted to prioritize complete requested grid and fresh validation",
+  "source_definition": "SUF constructs the exact462 LATE nested event list, then omits the entire atomic prefix/fork donor bundle and applies floor(d*M) of the remaining M suffix swaps to NAT. Suffix swaps never touch t<=OPEN. FULL uses exact462 LATE path unchanged. Source and key factories unchanged; wrappers only.",
+  "predictions_before_any_draw": {
+    "model": "multiplicative linear full-dose attenuation20.5/79.5 from462 applied to419 S2 levels; ignores atomic prefix discontinuity; optimistic SUF extrapolation",
+    "doses": {
+      "OR2": 0.9941125742147334,
+      "OR3": 0.8330436042300449
+    }
+  },
+  "stage1": {
+    "trials": [
+      474001002,
+      474001000,
+      474001003,
+      474001001,
+      474001004,
+      474001005,
+      474001011,
+      474001006
+    ],
+    "keys": [
+      "K0",
+      "OR4",
+      "OR2",
+      "OR0"
+    ],
+    "settings": [
+      [
+        "SUF",
+        0
+      ],
+      [
+        "SUF",
+        0.25
+      ],
+      [
+        "SUF",
+        0.5
+      ],
+      [
+        "SUF",
+        1
+      ],
+      [
+        "FULL",
+        1
+      ]
+    ],
+    "power": "paired full462PLANT vs K0-NAT: median E8 shift<=-.10 and language-stratified bootstrap95 mean-shift upper<0; serialized exact.10 E8 shift in8/8; failure PILOT_STOP",
+    "inert": "all four SUF dose1-minus0 median S2 changes have magnitude<10: SUF_INERT qualifier, continue FULL only",
+    "lever": "report each SUF endpoint change and OR0-minusK0 change at each source setting; expected signs negative/positive; sign reversal recorded without inventing a stop",
+    "unreachable": "no positive-dose cell S2 median in[45,95]: S2_UNREACHABLE stop"
+  },
+  "calibration": {
+    "candidate_order": [
+      [
+        "OR4",
+        "SUF"
+      ],
+      [
+        "OR4",
+        "FULL"
+      ],
+      [
+        "OR3",
+        "SUF"
+      ],
+      [
+        "OR3",
+        "FULL"
+      ],
+      [
+        "OR2",
+        "SUF"
+      ],
+      [
+        "OR2",
+        "FULL"
+      ],
+      [
+        "OR1",
+        "SUF"
+      ],
+      [
+        "OR1",
+        "FULL"
+      ],
+      [
+        "OR0",
+        "SUF"
+      ],
+      [
+        "OR0",
+        "FULL"
+      ]
+    ],
+    "groups": "16 separate development groups per candidate,8EN8FI, seed474010000+3000*i; same16 reused for its doses",
+    "levels": "at most5 positive doses:1 then four bisection midpoints; initial[0,1]; after midpoint if medianS2>67 increase lower bound else decrease upper; zero never sampled or selected",
+    "selection": "within[55,80], closest medianS2 to67 then lower dose; both temporal halves of8 must have medians in[45,95]; at most3 cells in fixed key order, SUF before FULL within key; E8 never enters choice",
+    "no_match": "S2_UNREACHABLE"
+  },
+  "pilot": {
+    "trials": [
+      474050000,
+      474050001,
+      474050007,
+      474050002,
+      474050008,
+      474050003,
+      474050009,
+      474050004
+    ],
+    "controls": "K0-NAT median E8 in[.33,.60]; every retained S2 median in[45,95]; seed replay, physical, no-double, all-score and null checks; any failure FAILED_CONTROL",
+    "forecast": "max observed stage seconds/original carrier * planned main originals *1.5; reserve900s; drop cells from end of fixed order until fits"
+  },
+  "main": {
+    "trials": [
+      474100002,
+      474100000,
+      474100003,
+      474100001,
+      474100004,
+      474100005,
+      474100011,
+      474100006,
+      474100012,
+      474100007,
+      474100013,
+      474100008,
+      474100020,
+      474100009,
+      474100021,
+      474100010,
+      474100022,
+      474100014,
+      474100029,
+      474100015,
+      474100030,
+      474100016,
+      474100031,
+      474100017,
+      474100038,
+      474100018,
+      474100039,
+      474100019,
+      474100040,
+      474100023,
+      474100047,
+      474100024
+    ],
+    "nulls": "each original own unchanged462 isomorph-block null including cell id and dose in RNG;2048 conditioned proposals; no mixing/uniformity claim",
+    "corner": "E8<=.227,S2 in[55,80],all six floors true",
+    "best": "largest group corner count; lower E8 median; abs(S2median-67); fixed candidate order",
+    "verdict_order": [
+      "FAILED_CONTROL",
+      "NULL_REACHES",
+      "NO_TWO_LEVER_ESCAPE",
+      "TWO_LEVER_ESCAPE",
+      "TWO_LEVER_PARTIAL"
+    ],
+    "null_kill": "best original corner>=1 AND its null corner>=original corner",
+    "no_escape": "every retained E8 bootstrap95 median lower bound>.227",
+    "escape": "some retained medianE8<=.227,medianS2 in[55,80],joint floors>=10/32",
+    "holm": "exact directional E8 sign tests,2m comparisons over retained cells, Holm across full family; reported with requested literal median/CI verdicts, no unrequested p-value escape gate",
+    "hazard": "first return pooled events/risk in1-4,5-8; H=h5-8/h1-4; escaping H<=1 qualifies HAZARD_SHAPE_MISMATCH; Eye supplied .0286/.0403 H1.4091"
+  },
+  "intervals": "4000 language-stratified whole-group bootstrap median95; joint exact Clopper-Pearson95; all group-level distributions retained",
+  "floors": {
+    "passages": 18,
+    "extras": 13,
+    "max_offsets": 4,
+    "closures": 69,
+    "noncommuting": 119,
+    "triangle_agreements": 25
+  },
+  "closure": "cap70 UNKNOWN never passes",
+  "safety": "synthetic only; no Eye input read/hash/fit, no recovery-gate credit, one worker, owned paths only",
+  "rehearsal": {
+    "status": "PASS",
+    "branches": [
+      {
+        "branch": "FAILED_CONTROL",
+        "status": "PASS",
+        "original_corner": 0,
+        "null_corner": 0,
+        "qualifiers": []
+      },
+      {
+        "branch": "NULL_REACHES",
+        "status": "PASS",
+        "original_corner": 32,
+        "null_corner": 32,
+        "qualifiers": []
+      },
+      {
+        "branch": "NO_TWO_LEVER_ESCAPE",
+        "status": "PASS",
+        "original_corner": 3,
+        "null_corner": 0,
+        "qualifiers": []
+      },
+      {
+        "branch": "TWO_LEVER_ESCAPE",
+        "status": "PASS",
+        "original_corner": 32,
+        "null_corner": 0,
+        "qualifiers": [
+          "HAZARD_SHAPE_MISMATCH"
+        ]
+      },
+      {
+        "branch": "TWO_LEVER_PARTIAL",
+        "status": "PASS",
+        "original_corner": 16,
+        "null_corner": 0,
+        "qualifiers": []
+      },
+      {
+        "branch": "PILOT_STOP",
+        "status": "PASS",
+        "original_corner": 0,
+        "null_corner": 0,
+        "qualifiers": []
+      },
+      {
+        "branch": "S2_UNREACHABLE",
+        "status": "PASS",
+        "original_corner": 0,
+        "null_corner": 0,
+        "qualifiers": []
+      },
+      {
+        "branch": "SUF_INERT",
+        "status": "PASS",
+        "original_corner": 0,
+        "null_corner": 0,
+        "qualifiers": []
+      }
+    ],
+    "identical_empty_rebuilds": 8,
+    "rejected_corruptions": 24,
+    "repairs": [
+      "Preparation validator key-equality loop now skips artificial measurement rows; first failed rehearsal retained in generated/preparation_failed_validator. No scientific draw occurred."
+    ]
+  },
+  "preparation_repairs": [
+    "Preparation validator key-equality loop now skips artificial measurement rows; first failed rehearsal retained in generated/preparation_failed_validator. No scientific draw occurred."
+  ]
+}
