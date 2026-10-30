@@ -1,0 +1,187 @@
+{
+  "method": "prospective numerical integration of exact conditional state formula; unchanged TC8 prior; fixed single law; binomial reference intervals, not exact unconditional TC8 probabilities",
+  "cells": {
+    "K0_en": {
+      "n": 128,
+      "run13": {
+        "hits": 91,
+        "rate": 0.7109375,
+        "CI95": [
+          0.6242216985863043,
+          0.7876195944151007
+        ],
+        "simultaneous_lower": 0.5902282363295599
+      },
+      "offset_floor": {
+        "hits": 127,
+        "rate": 0.9921875,
+        "CI95": [
+          0.9572409680857796,
+          0.9998022241853383
+        ],
+        "simultaneous_lower": 0.9394668358231847
+      }
+    },
+    "K0_fi": {
+      "n": 128,
+      "run13": {
+        "hits": 75,
+        "rate": 0.5859375,
+        "CI95": [
+          0.49554300699816245,
+          0.6722629337181979
+        ],
+        "simultaneous_lower": 0.4614065620019471
+      },
+      "offset_floor": {
+        "hits": 125,
+        "rate": 0.9765625,
+        "CI95": [
+          0.9330336979545443,
+          0.995140296464276
+        ],
+        "simultaneous_lower": 0.9123932935614065
+      }
+    },
+    "K0_pooled": {
+      "n": 256,
+      "run13": {
+        "hits": 166,
+        "rate": 0.6484375,
+        "CI95": [
+          0.5865390765238099,
+          0.7068535544479654
+        ],
+        "simultaneous_lower": 0.5624143912168054
+      },
+      "offset_floor": {
+        "hits": 252,
+        "rate": 0.984375,
+        "CI95": [
+          0.960479243466625,
+          0.9957267275142454
+        ],
+        "simultaneous_lower": 0.9491730173181485
+      }
+    },
+    "LF4_en": {
+      "n": 128,
+      "run13": {
+        "hits": 82,
+        "rate": 0.640625,
+        "CI95": [
+          0.5510951588350206,
+          0.7234869422772287
+        ],
+        "simultaneous_lower": 0.5167411837375783
+      },
+      "offset_floor": {
+        "hits": 119,
+        "rate": 0.9296875,
+        "CI95": [
+          0.8707206120454714,
+          0.9673463726807808
+        ],
+        "simultaneous_lower": 0.8449153389270516
+      }
+    },
+    "LF4_fi": {
+      "n": 128,
+      "run13": {
+        "hits": 89,
+        "rate": 0.6953125,
+        "CI95": [
+          0.6077931583282825,
+          0.7735494221944215
+        ],
+        "simultaneous_lower": 0.573652645361015
+      },
+      "offset_floor": {
+        "hits": 120,
+        "rate": 0.9375,
+        "CI95": [
+          0.880563216606146,
+          0.9726333151136292
+        ],
+        "simultaneous_lower": 0.8554292738638741
+      }
+    },
+    "LF4_pooled": {
+      "n": 256,
+      "run13": {
+        "hits": 171,
+        "rate": 0.66796875,
+        "CI95": [
+          0.6066303247832973,
+          0.7253643917849648
+        ],
+        "simultaneous_lower": 0.5826242893798768
+      },
+      "offset_floor": {
+        "hits": 239,
+        "rate": 0.93359375,
+        "CI95": [
+          0.8958044309384742,
+          0.9608432005610229
+        ],
+        "simultaneous_lower": 0.8795168140139771
+      }
+    }
+  },
+  "main_power": {
+    "K0": {
+      "run13": {
+        "point_power": 0.9999999075169683,
+        "conservative_power": 0.9999214340141939
+      },
+      "offset_floor": {
+        "point_power": 1.0,
+        "conservative_power": 1.0000000000000004
+      }
+    },
+    "LF4": {
+      "run13": {
+        "point_power": 0.9999999696858918,
+        "conservative_power": 0.9999642488127372
+      },
+      "offset_floor": {
+        "point_power": 1.0,
+        "conservative_power": 1.0000000000000004
+      }
+    }
+  },
+  "required_source_supply": {
+    "K0": {
+      "source_package": "one complete nine-body law draw, including long shared suffixes, minimal forks and intact quote placements",
+      "sufficient_mixture_supply_point": 0.15421686746987953,
+      "sufficient_mixture_supply_from_lower_bound": 0.17780483849932455,
+      "qualification": "if a group receives this package with probability rho and its conditional success is q, rho*q>=.1 suffices even ignoring every success outside the package; q and its bound here are numerical-integration reference estimates, not a cycle-type-only universal rate"
+    },
+    "LF4": {
+      "source_package": "one complete nine-body law draw, including long shared suffixes, minimal forks and intact quote placements",
+      "sufficient_mixture_supply_point": 0.1497076023391813,
+      "sufficient_mixture_supply_from_lower_bound": 0.17163719711451822,
+      "qualification": "if a group receives this package with probability rho and its conditional success is q, rho*q>=.1 suffices even ignoring every success outside the package; q and its bound here are numerical-integration reference estimates, not a cycle-type-only universal rate"
+    }
+  },
+  "power_threshold": 0.8,
+  "main_n": 32,
+  "baseline": {
+    "hits": 0,
+    "n": 16,
+    "one_sided_alpha": 0.05,
+    "critical_hits": 7,
+    "baseline_uncertainty": "historical fixed-cohort comparison; no baseline population certainty"
+  },
+  "audit": {
+    "physical_originals": 512,
+    "physical_characters": 525824,
+    "guard_activations": 174381,
+    "independent_detector_comparisons": 8
+  },
+  "checkpoint": {
+    "utc": "2026-10-29T23:54:17.457170+00:00",
+    "charged_seconds": 1336.4571759700775,
+    "stage": "stage3_forecast_complete"
+  }
+}

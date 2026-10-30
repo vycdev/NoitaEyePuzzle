@@ -1,0 +1,217 @@
+{
+  "utc": "2026-10-29T23:48:50.897149+00:00",
+  "stage": "before first derived source draw",
+  "law": "PROTECTED_QUOTE_COMPLETION; one law, no sweep; THEORY.md",
+  "key": "unchanged TC8 m8 core over TC109 m16/L3 base, common key between K0/LF4",
+  "source_parameters": {
+    "optional_substitutions": 0,
+    "extra_BE3_edits": 0,
+    "motif_length": 30,
+    "motif_source_offset": 210,
+    "ordinary_starts": [
+      26,
+      56
+    ],
+    "carrier_body": 4,
+    "carrier_starts": [
+      29,
+      64
+    ],
+    "copies_per_body": 2
+  },
+  "forecast": {
+    "n": 256,
+    "en": 128,
+    "fi": 128,
+    "namespace": 371200000,
+    "method": "Monte Carlo integration of exact conditional formulas, no parameter tuning; not a closed-form population claim"
+  },
+  "pilot": {
+    "n": 8,
+    "en": 4,
+    "fi": 4,
+    "namespace": 371100000
+  },
+  "main": {
+    "n": 32,
+    "en": 16,
+    "fi": 16,
+    "namespace": 371000000,
+    "gate": "all checks in score371.py; fail => PILOT_STOP"
+  },
+  "reader_pairing": "same source and TC8 actions",
+  "books": [
+    {
+      "language": "en",
+      "book": 1400,
+      "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+      "bytes": 1058204,
+      "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+    },
+    {
+      "language": "en",
+      "book": 1342,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+      "bytes": 772386,
+      "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+    },
+    {
+      "language": "en",
+      "book": 5186,
+      "path": "data/reference_texts/kalevala_english_pg5186.txt",
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    {
+      "language": "fi",
+      "book": 11940,
+      "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+      "bytes": 691477,
+      "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+    },
+    {
+      "language": "fi",
+      "book": 13691,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+      "bytes": 878149,
+      "sha256": "0183ad86ab8b1c45547c3faff7b73892886b57d5f19613ff530803bb068c6bdf"
+    },
+    {
+      "language": "fi",
+      "book": 13920,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+      "bytes": 937043,
+      "sha256": "8c9bf20b2c61f6928b98273422e93bd3e3f7363ad7e0d76e867feb61195c8888"
+    },
+    {
+      "language": "fi",
+      "book": 36190,
+      "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt",
+      "bytes": 598274,
+      "sha256": "868485857fa444782287c0f5aa1de826f8f35cc4e007d6c3e3ff8eca51aaa3a9"
+    },
+    {
+      "language": "fi",
+      "book": 7000,
+      "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    },
+    {
+      "language": "fi",
+      "book": 45046,
+      "path": "data/raw/gutenberg_45046_finnish.txt",
+      "bytes": 539923,
+      "sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2"
+    }
+  ],
+  "null": "copied unchanged block null, 2048 feasibility proposals, 317 RNG namespace; no mixing guarantee",
+  "floors": [
+    18,
+    13,
+    4,
+    69,
+    119,
+    25
+  ],
+  "card_v3": "canonical172 six scalar intervals + S2/E8 + each floor in ceil(.1*n) + zero doubles; 10-item coverage supplementary",
+  "instruments": "two EN/FI groups, both readers: physical common-involution positive 13-run and four offsets, own block nulls; measurement-only broken route; corrupt physical rejected before pilot",
+  "significance": "single fixed law, reader-specific fixed historical 0/16 Fisher one-sided alpha .05; >=7/32; point and conservative stratified power >=.8 checked; no independence across readers claimed",
+  "code_pins": [
+    {
+      "path": "results/run13_offset_floor_theory_20261030/base371.cjs",
+      "bytes": 6303,
+      "sha256": "23ea5c8f955241914e2808cbc65c403c9be6cd7c7657623be25f020dbd3568bb"
+    },
+    {
+      "path": "results/run13_offset_floor_theory_20261030/worker371.cjs",
+      "bytes": 5327,
+      "sha256": "14aa0b1d2ad6148ebef400d872a18427bc08c130238a82913e88ac4d1e851c85"
+    },
+    {
+      "path": "results/run13_offset_floor_theory_20261030/score371.py",
+      "bytes": 9141,
+      "sha256": "ccf46d7b45f8a1cea3dc2d4f8cc5d351b1faa68f1fbd9f377491f91f66764c6c"
+    },
+    {
+      "path": "results/run13_offset_floor_theory_20261030/block_null371.cjs",
+      "bytes": 3038,
+      "sha256": "f94b168d97206ee09ff9c2cf81ec426e0f1d42c8a8d372aff33f5a4d93762898"
+    },
+    {
+      "path": "results/run13_offset_floor_theory_20261030/THEORY.md",
+      "bytes": 7913,
+      "sha256": "57da45f9710451108b84496d46895522c65d8833421b89c64f9fc92d81cf6273"
+    },
+    {
+      "path": "results/run13_offset_floor_theory_20261030/toys371.cpp",
+      "bytes": 5141,
+      "sha256": "ed6239a780c0611a545afe70620257a39319aa07a924d2792d39ad1b6f9e8269"
+    },
+    {
+      "path": "results/marathon18_late_resync_20261029/tc109.cjs",
+      "bytes": 4822,
+      "sha256": "f06c6ec2ef93f2f4e5c4788f8788d78060a91d8e165e7c0dad0c55c6371b9937"
+    },
+    {
+      "path": "results/marathon18_late_resync_20261029/encoders.cjs",
+      "bytes": 2906,
+      "sha256": "0dc92d14014a7af9fca18ddb41d4eef5f3030c155eea834ed1d31cc915173880"
+    },
+    {
+      "path": "scripts/family_discrimination_20261027.cjs",
+      "bytes": 5663,
+      "sha256": "44752a06433f5fe13396b56515a369e19bf9ab5a4eae642348220de9cf983457"
+    },
+    {
+      "path": "scripts/mixing_dial_flatness_20261029.cjs",
+      "bytes": 4737,
+      "sha256": "e824493c5b4481c2fc9edc26c53ac6d5c79afb4fc100bc57ee8b99050d7d387e"
+    },
+    {
+      "path": "scripts/marathon8b_detector_20261029.cjs",
+      "bytes": 1965,
+      "sha256": "1fea672fb215dec38e7c9a64ef6888e5bd05c1059eba9d19ce8efa1c3d53cdaa"
+    },
+    {
+      "path": "results/marathon21_source_law_independent_redteam_20261029/measure345.py",
+      "bytes": 9930,
+      "sha256": "d0770635b280d0b81af44b8ed7bf15bd0bf5139fdc430a29de6894b4a90d11be"
+    },
+    {
+      "path": "results/marathon21_source_law_independent_redteam_20261029/detect345.py",
+      "bytes": 1610,
+      "sha256": "b47a25aca54d83d52aa149352cc5d7bbfadb42dbc2ea4197f3034247f467b34c"
+    },
+    {
+      "path": "results/canonical_saved_card_census_20261029/counters.py",
+      "bytes": 10780,
+      "sha256": "9b38c0f5504d8f1b4c63ec71072842afdb38dd666a9653ad80f128f3bbf2e663"
+    },
+    {
+      "path": "results/fingerprint_catalogue_20261029/PROTOCOL.json",
+      "bytes": 22499,
+      "sha256": "3b4f0739d628279181fb83ac1c5150abd83910ce2245ae20baeb5ffdc0385e05"
+    }
+  ],
+  "toy_mismatches": 0,
+  "amendment_before_forecast_and_pilot": {
+    "utc": "2026-10-29T23:51:45.827770+00:00",
+    "original_protocol_sha256": "2252a8f5a9551fc2c0e429af1169ae92594d078dc94f9d71f710702c587fabb7",
+    "reason": "negative measurement control randomized only clocks>=25, retaining genuine earlier post-fork13 from positive instrument; now constructs exact prefix tree with all split branches different thereafter. Positive physical exporter, null, detector and canonical recount already passed; no scientific draw or source/key parameter changed."
+  },
+  "final_preforcast_freeze": {
+    "utc": "2026-10-29T23:53:50.924570+00:00",
+    "instrument_route_complete": {
+      "physical_originals": 4,
+      "physical_characters": 4108,
+      "guard_activations": 0,
+      "independent_detector_comparisons": 8,
+      "canonical_counter_comparisons": 8,
+      "null_invariants": 4,
+      "corrupt_physical_rejected": 1,
+      "broken_run_and_offset_rejected": 1
+    },
+    "changes": "record source-package supply rate from forecast; enforce instrument/forecast/pilot gates in worker; attempt below-normal priority only on own process; source/key/parameters/success rules unchanged"
+  }
+}

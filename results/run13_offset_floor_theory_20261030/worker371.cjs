@@ -1,0 +1,26 @@
+'use strict';
+const fs=require('fs'),vm=require('vm'),B=require('./base371.cjs'),{ids,R}=B;
+const dc={R};vm.createContext(dc);vm.runInContext(B.extract('scripts/marathon8b_detector_20261029.cjs','function trimStarts(','\nmodule.exports=')+'\nthis.detect=detect;',dc);
+function checkpoint(stage){const t=Date.now()/1000,sec=t-1793316721;fs.appendFileSync(__dirname+'/CLOCK.jsonl',JSON.stringify({stage,utc:new Date().toISOString(),charged_seconds:sec})+'\n');if(sec>11400)throw Error('research reserve reached')}
+function predict(k,pt){const n=k.deck.length,A=k.read.length,spare=ids(n).find(x=>!k.read.includes(x)),U=k.actions,IU=U.map(u=>{let v=ids(n);u.forEach((x,i)=>v[x]=i);return v}),L=Math.max(...pt.map(x=>x.length));let D=k.deck.slice(),hl=[0,0,0],vl=-1;const states=pt.map(()=>({d:ids(n),h:[0,0,0],vr:-1})),S=pt.map(()=>[]);
+ for(let t=0;t<L;t++){const a=pt[0][t]??0,ql=k.read[k.id==='LF4'?((hl[0]+hl[1]+hl[2]-a)%A+A)%A:a],l=ql===vl?spare:ql;for(let i=0;i<pt.length;i++)if(t<pt[i].length){const z=states[i],b=pt[i][t],qr=k.read[k.id==='LF4'?((z.h[0]+z.h[1]+z.h[2]-b)%A+A)%A:b],j=z.d[qr]===z.vr?z.d[spare]:z.d[qr];S[i].push(D[j]);z.d=U[b].map(p=>IU[a][z.d[p]]);z.vr=IU[a][j];z.h=[z.h[1],z.h[2],b]}D=U[a].map(p=>D[p]);vl=IU[a][l];hl=[hl[1],hl[2],a]}
+ return S
+}
+function returns(S){let best=0,spans=[];for(let i=0;i<9;i++)for(let j=i+1;j<9;j++){const d=R.lcp(S[i],S[j]);let c=0;for(let t=d+1;t<Math.min(S[i].length,S[j].length);t++){c=S[i][t]===S[j][t]?c+1:0;best=Math.max(best,c);if(c===13)spans.push({i,j,start:t-12})}}return {run13:best>=13,Lmax:best,runs:spans}}
+function offset(H){const d=new Map();for(let h of H){const k=h.i+','+h.j;if(!d.has(k))d.set(k,new Set());d.get(k).add(h.offset)}return Math.max(0,...[...d.values()].map(x=>x.size))}
+function jobs(start,n){const en=[],fi=[];for(let t=start;en.length<n||fi.length<n;t++){const a=t%9<3?en:fi;if(a.length<n)a.push(t)}return en.flatMap((t,i)=>[t,fi[i]])}
+function main(){const stage=process.argv[2];checkpoint('before_'+stage);try{require('os').setPriority(0,10);fs.writeFileSync(__dirname+'/generated/'+stage+'_priority.json',JSON.stringify({own_process_nice:10,applied:true})+'\n')}catch(e){fs.writeFileSync(__dirname+'/generated/'+stage+'_priority.json',JSON.stringify({own_process_nice:10,applied:false,error:e.code})+'\n')}
+ const proto=JSON.parse(fs.readFileSync(__dirname+'/PROTOCOL.json'));for(const pin of proto.code_pins){if(B.sha(fs.readFileSync(B.ROOT+'/'+pin.path))!==pin.sha256)throw Error('frozen code changed '+pin.path)}
+ if(stage==='forecast'||stage==='pilot'){const c=JSON.parse(fs.readFileSync(__dirname+'/INSTRUMENTS.json'));if(!c.audit.corrupt_physical_rejected||!c.audit.broken_run_and_offset_rejected)throw Error('instrument gate')}
+ if(stage==='pilot'){const s=JSON.parse(fs.readFileSync(__dirname+'/FORECAST_SEAL.json'));if(B.sha(fs.readFileSync(__dirname+'/FORECAST.json'))!==s.forecast_sha256)throw Error('forecast seal')}
+ if(stage==='main'&&!JSON.parse(fs.readFileSync(__dirname+'/PILOT.json')).gate.pass)throw Error('PILOT_STOP binding')
+ let rows=0,characters=0;const dst=__dirname+'/generated/'+stage+'_packets.jsonl',fd=fs.openSync(dst,'wx');let trials=stage==='forecast'?jobs(371200000,128):stage==='pilot'?jobs(371100000,4):stage==='main'?jobs(371000000,16):jobs(371900200,1);
+ for(const trial of trials){const p=B.derived(trial),A=p.alphabet.length;for(const reader of ['K0','LF4']){let k=B.key(reader,trial,A),pt=p.pt,kind=stage;
+  if(stage==='instruments'){k={id:reader,H:reader==='LF4'?3:0,coeff:[1,1,1],deck:ids(83),read:ids(A),actions:ids(A).map(()=>{let u=ids(83);for(let a=0;a<A;a++){u[a]=a+A;u[a+A]=a}return u})};pt=pt.map(s=>s.slice());const motif=ids(30).map(t=>t%2);for(let i=0;i<9;i++)for(let at of i===4?[29,65]:[26,56])pt[i].splice(at,30,...motif);kind='physical_instrument'}
+  const S=predict(k,pt);for(let i=0;i<9;i++)R.eq(S[i],B.enc(k,pt[i]));R.eq(S.flatMap((s,i)=>S.slice(i+1).map(t=>R.lcp(s,t))),R.PREFIX);const H=dc.detect(S).canonical,r=returns(S),max_offsets=offset(H),z={stage,id:reader,reader,trial,language:p.book.language,book:p.book,pt,S,key:k,H,source_events:p.events,source_hash:B.sha(pt),key_hash:B.sha(k),prediction:{...r,max_offsets,offset_floor:max_offsets>=4},kind};
+  if(stage==='instruments'&&(!r.run13||max_offsets<4))throw Error('positive instrument fail');fs.writeSync(fd,JSON.stringify(z)+'\n');rows++;characters+=1027;
+  if(['pilot','main','instruments'].includes(stage)){const v=require('./block_null371.cjs').draw(z),nullH=dc.detect(v.S).canonical;fs.writeSync(fd,JSON.stringify({stage,id:reader+'_NULL',parent_id:reader,reader,trial,language:z.language,book:z.book,control:true,S:v.S,H:nullH,null_receipt:v.null_receipt,prediction:{...returns(v.S),max_offsets:offset(nullH),offset_floor:offset(nullH)>=4}})+'\n');rows++}
+ }
+ if(stage==='forecast'&&rows%64===0)process.stdout.write(JSON.stringify({stage,groups:rows/2})+'\n');}
+ fs.closeSync(fd);checkpoint(stage+'_complete');fs.writeFileSync(__dirname+'/'+stage.toUpperCase()+'_WORKER.json',JSON.stringify({rows,original_characters:characters,groups:trials.length,trials,books:B.load().map(({text,...b})=>({...b,normalized_length:text.length})),reads:B.reads},null,2)+'\n');console.log(JSON.stringify({stage,rows,characters,groups:trials.length}))}
+module.exports={predict,returns,offset,jobs};if(require.main===module)main();
