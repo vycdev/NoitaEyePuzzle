@@ -1,0 +1,16 @@
+{
+  "conservative_full_archive_json_io_allowance_seconds": 300,
+  "full_allocation_consumer_and_2000_bootstrap_seconds": 121.14,
+  "isolated_seconds_per_carrier": 0.0037,
+  "physical_80_seconds": 3.29,
+  "pilot_carriers": 90,
+  "pilot_note": "Initial pilot attempted whole archive traversal and was stopped; final pilot stops after all selected blocks. Fixed 8.49 s includes loading the saved full rows; isolated 0.333 s covers 90 complete packet hashes and dual graphs. The additional 300 s conservatively allows sequential full-packet JSON parsing. No natural effect threshold.",
+  "planted_fixture_limitation": "Original pre-census full-size timing used the later-discovered incoherent fixture; corrected coherent full-size test ran after census in 110.98 seconds. This does not restore required pre-pilot control order.",
+  "projection_formula": "2*(167+300+242.28+126.85+3.29+8.13)+1200 = 2895.1 seconds; under 5400 seconds and under remaining awake cap",
+  "regenerate_40_seconds": 8.13,
+  "reserve_seconds": 1200,
+  "scan_projection_seconds": 167,
+  "slow_detector_80_seconds": 126.85,
+  "status": "PASS",
+  "two_consumers_seconds": 242.28
+}
