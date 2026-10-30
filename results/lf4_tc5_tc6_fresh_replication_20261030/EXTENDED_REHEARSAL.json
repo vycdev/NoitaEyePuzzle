@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "gate_combinations": 32,
+  "faults": [
+    "wrong null parent",
+    "rehashed key",
+    "changed ciphertext",
+    "swapped canonical floor flags"
+  ],
+  "report_statuses": [
+    "PILOT_STOP",
+    "RUNTIME_STOP",
+    "FAILED_CONTROL",
+    "BOTH_REPLICATE",
+    "ONE_REPLICATES",
+    "NEITHER_REPLICATES"
+  ],
+  "historical": "labelled keyed fixture",
+  "note": "Fixtures flow through serialized finalizer and task report renderer; score export and bootstrap exercised by development rehearsal."
+}
