@@ -1,3 +1,22 @@
+On October 30, 2026, we prepared a fixed way to compare repeated character positions in the Eye messages with ordinary book prose.
+The made-up positive example contained the requested copied material, but it did not cross the fixed detection threshold, so the required rehearsal failed.
+The failure stopped the natural-prose reference, the power pilot, and every planned measurement of the real messages.
+No readable unknown text appeared, and no real message input was opened.
+Next we need a reliable positive example and a complete rehearsal before a fresh comparison, while the earlier solver work remains on its scheduled rest.
+
+## Step524 forced repeat coverage versus natural prose — October30,2026
+
+|Date / Tier / ID|Hypothesis and test|Result and limits|
+|---|---|---|
+|2026-10-30 / Tier1 /524-instrument|Freeze unchanged498b detector, score>=97 and q_all/post0/48; copy pinned489 public source closure; choose legal LF4-TC6 sensitivity law.|Exact source/code/book pins copied locally; no Eye input opened or hashed. No tuning or second fixture selection after failure.|
+|2026-10-30 / Tier1 /524-rehearsal|Actual exporter→detector→two union counters→correction→renderer on zero, same-body overlap, immutable, cross-boundary and physical52-endpoint fixtures; require full empty rebuild before reference.|**FAILED_CONTROL:** selected K0-524910006-5 has one27×3=81 window below97, accepted0; raw/corrected0/0 despite planted52/52 and TOTAL210/58. The positive assertion was inadequately designed, not a scientific estimator-invalid result. Eight physical packets/8,216characters pass; first four truth counts0/0,8/8,8/0,8/4 match. Full scientific empty rebuild NOT REACHED. [Report](FORCED_REPEAT_EYE_VS_NATURAL_20261030.md).|
+|2026-10-30 / Tier1 /524-stop|Only successful preparation releases32+32 natural groups,8+8 paired dose pilots and one frozen Eye application.|Binding stop: natural0groups; pilots NOT RUN, not0/8; Eye reads0; coverage/bands/dose/interval/shuffled null NOT MEASURED. Scoreboard unchanged, no readable text, SIGNAL, exclusion or owner-gate credit. Serialized failure prose rebuild matches byte-for-byte and does not repair failed preparation.|
+|2026-10-30 / Tier1 /517-rest-carried-by524|Carry forward NO_DISCOVERY_GAIN rest without reopening the solver or coset line.|Lane1 solver line off until at least step527; separate510 UNINFORMATIVE coset line parked through527 inclusive. Neither rerun.|
+
+NEXT: Build a deterministic accepted52-endpoint physical fixture and complete the frozen exporter-to-report empty-rebuild rehearsal before a fresh natural-source study.
+
+## Previous daily summary retained
+
 On October 30, 2026, we replaced the solver's full deck tables with paths that follow only cards needed by the made-up messages.
 All twelve complete small examples kept exactly the same valid answers, exact probabilities, and best accuracy groups, including two empty null examples.
 The initial larger models shrank from 13,684 variables to 1,562 and 1,604, but neither sixty-second pilot found a valid message class or the planted answer.
@@ -14969,3 +14988,31 @@ NEXT: Build a fixed, budgeted N8 synthetic exact-census pilot using this frozen 
 | 1 | Independent sparse cycle3 projection proof and complete N4 census agree with the producer; all 16 N20 returned certificates reconstruct to their sealed hashes. | [Step 513 audit](../CYCLE3_SPARSE_CIRCUIT_INDEPENDENT_AUDIT_20261030.md) | Synthetic only; preparation controls followed the census, and the pilot did not measure every forecast component before freeze. |
 
 The sparse selector circuit preserves the complete physical-key fibres in the proved model, and the exhaustive small census agrees for all 256 packets. All 16 saved witnesses and their full assignments were independently reconstructed and verified, while the original finite timing reduction was reproduced only from receipts.
+
+<!-- step524 fold sha256:eb127dfc4398a4d81883fe05b7c8437bb0106325124d29b4fca97f8e70e96acb path:notes/pending/step512_IDEAS_ROWS.md -->
+
+## Step524 received administrative handoff: step512_IDEAS_ROWS.md
+
+# Step 512 handoff
+
+| Tier | Result | Evidence | Interpretation |
+| --- | --- | --- | --- |
+| 1 | Independent tiny-register census: 38 unrestricted cells, 61,525,672 tables, 6,530 all-pair guarantees, 4,032 nonabelian, zero same-input merges among guarantees; five overlapping observable cells have 21,859 tables, 1,539 guarantees and 360 nonabelian. | notes/TINY_REGISTER_CENSUS_INDEPENDENT_20261030.md; results/tiny_register_census_independent_20261030/ | All deterministic producer count/histogram fields agree after translating the alias denominator. No Eye fit, cipher signal, or recovery credit. |
+| 1 | Reachable six-state, five-output S3 fork certified by complete paired graphs and global lifts. | Same report and INSTRUMENT.json | The fork emits different outputs and rejoins immediately; six/five lower bounds have the stated global-action and three-reader scope. Four-state disconnected examples do not refute those bounds. |
+
+The independently sealed finite census matches the producer after accounting for a difference in which aliased machines each field counts. The requested actual-route tamper rehearsal was performed after, not before, the blind freeze, so the stronger procedural claim remains unverified despite the successful later test.
+
+
+<!-- step524 fold sha256:16d0af88a5609c7b3bd7bc0aac5257aa7fdee24e69dad8f1d0588609dd432336 path:notes/pending/step518_IDEAS_ROWS.md -->
+
+## Step524 received administrative handoff: step518_IDEAS_ROWS.md
+
+| 257 / step518 | Tier1 | N7 exhaustive B2 language-prior rescue | NO_MISS_REGIME | Six independent tiny catalogues: 0 mismatches; 3 saved B2 scores agree within 3.42e-13 bits. L20: 14/16, median 2 classes, L30: 9/16, median 2 classes, L45: 12/16, median 2 classes, L70: 10/16, median 2 classes. Pilot/nulls/rung gated; no weight change. | [Report](LANGUAGE_PRIOR_RUNG_C_N7_EXHAUSTIVE_20261030.md) |
+
+Exhaustive N7 catalogues include the planted truth in every calibration case; the specified length grid supplies no qualifying baseline-miss regime. The B2 pilot and fresh rung were therefore not generated, so language-prior gain and null readability remain unmeasured.
+
+<!-- step524 corrected handoff fold sha256:2ee23f3080c1b286efc48a7bb121180151828b22dae6474502ec60c2ac232371 path:notes/pending/step512_IDEAS_ROWS.md -->
+
+## Step512 continuation received during step524 delivery rebase
+
+The complete 43-cell serialized comparison and numerical-prose route has now been rehearsed, frozen and rebuilt from empty storage; eight rehashed semantic mutations were rejected and the rebuilt certificate matched. The continuation is non-blind because the producer's detailed rows were already exposed after the original independent seal; the original chronology and limitation are preserved in notes/TINY_REGISTER_CENSUS_CONTINUATION_20261030.md.
