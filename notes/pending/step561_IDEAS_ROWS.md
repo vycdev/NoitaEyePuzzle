@@ -1,0 +1,3 @@
+| 561 | Cross-body repeat fixtures and 541 menu rehearsal | Tier 1 synthetic control | MENU_PARTIAL: six feasible positives have proven contrast rises 72–144 and measured 72–594; both cross-body contrast entries detect all six; within-only and identity controls pass; all 17 artifacts rebuild. Long-fraction z is dead because its range is [0,1] with SD floor 1. No Eye input or readable text. |
+
+Six synthetic cross-body examples now test the opportunity-matched contrast without the within-body periodicity that overwhelmed step 551's fixtures. The full statistic menu completes, but its long-window fraction can never meet the stated z ≥ 2 detection rule, so the menu needs a separately authorized revision before use.
