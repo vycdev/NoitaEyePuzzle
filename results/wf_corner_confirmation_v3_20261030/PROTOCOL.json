@@ -1,0 +1,259 @@
+{
+  "step": 465,
+  "before_fresh_confirmation": true,
+  "utc": "2026-10-30T03:51:13.479915+00:00",
+  "primary": "WF11",
+  "secondary": [
+    "WF00",
+    "WF10",
+    "WFD11",
+    "K0",
+    "OR0"
+  ],
+  "nulls": "Every original has its own inherited isomorph-block null; not certified mixing.",
+  "n": 32,
+  "languages": {
+    "en": 16,
+    "fi": 16
+  },
+  "trials": [
+    465200001,
+    465200000,
+    465200002,
+    465200004,
+    465200003,
+    465200005,
+    465200010,
+    465200006,
+    465200011,
+    465200007,
+    465200012,
+    465200008,
+    465200019,
+    465200009,
+    465200020,
+    465200013,
+    465200021,
+    465200014,
+    465200028,
+    465200015,
+    465200029,
+    465200016,
+    465200030,
+    465200017,
+    465200037,
+    465200018,
+    465200038,
+    465200022,
+    465200039,
+    465200023,
+    465200046,
+    465200024
+  ],
+  "timing_trials": [
+    465100002,
+    465100000
+  ],
+  "development_trials": [
+    465000003,
+    465000000,
+    465000004,
+    465000001
+  ],
+  "namespace": 465000000,
+  "main_criteria_verbatim": [
+    "median E8 \u2264 .227, with .227 inside the arm's empirical central 95%;",
+    "median S2 in [55, 80];",
+    "median triangle support \u2265 25 with zero conflicts;",
+    "six-floor joint rate \u2265 K0 \u2212 .15 (UNKNOWN closure fails)."
+  ],
+  "floors": {
+    "passages": 18,
+    "extras": 13,
+    "max_offsets": 4,
+    "closures": 69,
+    "noncommuting": 119,
+    "triangle_agreements": 25
+  },
+  "unknown_closure_fails": true,
+  "resamples": 2000,
+  "resample_seed": 465050000,
+  "card_v5": {
+    "implementation": "step172 canonical counters426.py; empirical central95 contains every published scalar and all four return marginals",
+    "values": {
+      "flatness": 155.4469328140214,
+      "b": 110.9041095890411,
+      "bc": 92.26900584795321,
+      "T_b": 7116.508650519031,
+      "T_bc": 6863.093117408906,
+      "EW_b": 0.08782557042401293,
+      "F_early": 0.06060606060606061,
+      "F_late": 0.5151515151515151,
+      "log_rate_slope": 0.010473108393564188,
+      "R_early_over_R_flat": 0.4958886780518659
+    }
+  },
+  "H": {
+    "definition": "pooled first-return h(5-8)/h(1-4), pool whole-group risk/event numerators; whole-group bootstrap95",
+    "eye": 1.41,
+    "eye_hazards": [
+      0.0286,
+      0.0403
+    ],
+    "undefined": "Any undefined H bootstrap draw makes its interval unknown; cannot award hazard qualifier."
+  },
+  "verdict_order": [
+    "FAILED_CONTROL",
+    "NULL_REACHES",
+    "SHRINK",
+    "CORNER",
+    "EYE_CONSISTENT",
+    "PARTIAL"
+  ],
+  "controls": {
+    "injected397": "E8 exactly0 and S2 exactly66; physical decode",
+    "K0_E8": "median in [.23,.57], inherited437 calibration bounds, not a confidence-interval containment test",
+    "OR0_minus_K0_S2": "difference of medians >150"
+  },
+  "null_reaches": "Absolute difference of original and own-null main-criteria bootstrap pass rates <=.15, including zero/zero as the literal stated rule. Same K0 original floor reference and same indices. Card is not a main criterion.",
+  "qualifiers": {
+    "IDENTICAL_ACTION_ARTEFACT": "verdict != SHRINK and paired difference of medians WF-D minus WF11 >=.08 E8 or >=40 S2; report shared-index bootstrap95; interval exclusion is not an additional threshold",
+    "HAZARD_SHAPE_MISMATCH": "WF11 pooled H bootstrap95 upper endpoint <1"
+  },
+  "runtime": "2-group pilot, excluded from main. Double full32 runtime forecast must fit remaining 60min main budget; else freeze24 balanced before scoring fresh main. No adaptive arm selection.",
+  "worker_processes": 1,
+  "threads": 1,
+  "interpreter": "/Users/vycdev/eyeloop/venv/bin/python",
+  "data_root": "/Users/vycdev/code/NoitaEyePuzzle",
+  "no_eye_arrays": true,
+  "no_key_recovery": true,
+  "no_readability_search": true,
+  "pins": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane10/results/wf_corner_confirmation_v3_20261030/study450.py",
+      "bytes": 21109,
+      "sha256": "da144d9833299e679e952eb127c2d0bda52cea370a92e93374d73c22248322db"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane10/results/wf_corner_confirmation_v3_20261030/keys450.cjs",
+      "bytes": 901,
+      "sha256": "768f9d46c7a1bd9868026807139f8805d2f44ceb548d57d3b4351d7a128273d7"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane10/results/wf_corner_confirmation_v3_20261030/worker450.cjs",
+      "bytes": 3741,
+      "sha256": "92d60f8af18c88f3c693a75f9872ac8d56a1804444075785614d51cbc7e46af0"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane10/results/wf_corner_confirmation_v3_20261030/counters426.py",
+      "bytes": 10780,
+      "sha256": "9b38c0f5504d8f1b4c63ec71072842afdb38dd666a9653ad80f128f3bbf2e663"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane10/results/wf_corner_confirmation_v3_20261030/base449.py",
+      "bytes": 9269,
+      "sha256": "9fb2e0a2de6760897fa788f12924e2ed472d064d68ce04882aabd564bd9a0f30"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane10/results/wf_corner_confirmation_v3_20261030/experiment437.py",
+      "bytes": 10872,
+      "sha256": "5fc20eff8c8c84d87ef2bd687522b4125a9e6598f46039bf20d1c64de3814c9e"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane10/results/wf_corner_confirmation_v3_20261030/study437.py",
+      "bytes": 13277,
+      "sha256": "98b98b805daf683e7abd14af28f0f5652886ab62702faa78ab4e2d7b16ffa337"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane10/results/wf_corner_confirmation_v3_20261030/study419.py",
+      "bytes": 10982,
+      "sha256": "df70ce9162c07fbbaa7d37952c91f66d782a1898b3160e0d5b6603652f8abb42"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane10/results/wf_corner_confirmation_v3_20261030/common419.py",
+      "bytes": 3282,
+      "sha256": "a2976e7ceec2cbfabbcda973a38532e6f98850a4026127e123f70255ec1062cd"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane10/results/wf_corner_confirmation_v3_20261030/physical419.py",
+      "bytes": 1174,
+      "sha256": "3ec2eace72b5ef24c40dacf98f5758b145fbedfa62e97ad330608789f4a7d200"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane10/results/wf_corner_confirmation_v3_20261030/triangle419.py",
+      "bytes": 1672,
+      "sha256": "511ae4412d3a8892834ae2daaf2864495e8d79128c5a4024a0266d91f903dd73"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane10/results/wf_corner_confirmation_v3_20261030/hazard437.py",
+      "bytes": 7506,
+      "sha256": "8bd84857864925b966f0a792767faecc38e50036f326adb864e267c51b0d67a4"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane10/results/wf_corner_confirmation_v3_20261030/block_null419.cjs",
+      "bytes": 2991,
+      "sha256": "607e259925e997f00d07069044b9cae1b70a846206ceb7111bc47efe2376e037"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane10/results/wf_corner_confirmation_v3_20261030/canonical419.cjs",
+      "bytes": 2723,
+      "sha256": "d571fde8e58c80e20d3e4f386b65056226ea2b092ea248e73cdcf286a8a25682"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane10/results/wf_corner_confirmation_v3_20261030/keys437.cjs",
+      "bytes": 3745,
+      "sha256": "aeeb959b8e2cafe5abe32930e65ac7d8bb4f7f50044d6da79e65f985cc5b8dd4"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane10/results/wf_corner_confirmation_v3_20261030/keys426.cjs",
+      "bytes": 3635,
+      "sha256": "2bf7e61f5864e4b1be1a240a5adb2eddfa65b788056af032cb728302e519a5c1"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane10/results/wf_corner_confirmation_v3_20261030/keys419.cjs",
+      "bytes": 3159,
+      "sha256": "64b2d5ce91772bfd6b4c5a0ceb2654f6d85e22709cdd3103b415ad8854ae0812"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane10/results/wf_corner_confirmation_v3_20261030/keys406.cjs",
+      "bytes": 3144,
+      "sha256": "bc3858622e4ad2b01bfd25534ca92f67cf530f5bc832fd44a7aa3af16587fa2c"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane10/results/wf_corner_confirmation_v3_20261030/pipeline465.py",
+      "bytes": 6003,
+      "sha256": "2a5682150210238523a51380df4e1df322332dc079e45768cb6eea7fec7b196f"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane10/results/wf_corner_confirmation_v3_20261030/prepare465.py",
+      "bytes": 6788,
+      "sha256": "07d26ac52d5a9a7a9270d08081d7086a679c4de7841006a959ceb53c5c9d4b7b"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane10/results/wf_corner_confirmation_v3_20261030/source_factory426.cjs",
+      "bytes": 6195,
+      "sha256": "5dc182fc859c054cb77780407b194574564b91e1aabb23a408040d595dc0ab47"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane10/results/wf_corner_confirmation_v3_20261030/detector419.cjs",
+      "bytes": 536,
+      "sha256": "09f5bd1b6c8b52c71b9d1a8832d83a21f06a7ef49f99419d92fbe4cb88e340c9"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane10/results/wf_corner_confirmation_v3_20261030/independent_detector426.cjs",
+      "bytes": 2534,
+      "sha256": "dd09b219af5a6df4e0c4e0a340c3cb285f78ab114ceb93f0dbb1a9d6b00a552e"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane10/results/wf_corner_confirmation_v3_20261030/primary_detector426.cjs",
+      "bytes": 2540,
+      "sha256": "c2482c18888b82b405cb133e035b0a5a6fad2b36c7c5561924537018d1d549ee"
+    }
+  ],
+  "input_closure": {
+    "path": "/Users/vycdev/code/NoitaEyePuzzle-lane10/results/wf_corner_confirmation_v3_20261030/INPUT_CLOSURE.json",
+    "bytes": 11666,
+    "sha256": "03cde701c98344e5bf1c7f675b1ab0958924fffd1b69819246ac2baa245aca56"
+  },
+  "calibration": "exact injected397 E8=0 S2=66, K0 E8 in [.23,.57], OR0 minus K0 median S2 >150"
+}

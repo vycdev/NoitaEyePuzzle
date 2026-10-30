@@ -1,0 +1,19 @@
+{
+  "before_run": true,
+  "rule": "WF11 except hole starts at (32+a) mod41 instead of (32+floor(a/3)) mod41. Same random orientation choices, affine deck, readers and common shift.",
+  "injectivity": "Letter0 is identity before common shift. Every other letter moves exactly the complement of a distinct contiguous five-site hole on both 41-site parity rails; distinct support implies distinct permutations, for either orientation. A<=30<41.",
+  "covariance": "Emit D(r_a), update D <- D U_a. Shared right action U gives sigma=(D_j U)(D_i U)^-1=D_j D_i^-1, fixed on shared words; unequal decks cannot merge.",
+  "no_double": "T preserves even/odd rails and fixes82. U=S o T, S(x)=x+1 mod83. Readers are even sites0..58. For even reader s, T(s) is even<=80 so U(s) is odd, never equal to any current even reader. Thus raw consecutive ciphertext labels differ for every input and every deck.",
+  "pins": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane10/results/wf_corner_confirmation_v3_20261030/keys450.cjs",
+      "bytes": 901,
+      "sha256": "768f9d46c7a1bd9868026807139f8805d2f44ceb548d57d3b4351d7a128273d7"
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane10/results/wf_corner_confirmation_v3_20261030/worker450.cjs",
+      "bytes": 3741,
+      "sha256": "92d60f8af18c88f3c693a75f9872ac8d56a1804444075785614d51cbc7e46af0"
+    }
+  ]
+}
