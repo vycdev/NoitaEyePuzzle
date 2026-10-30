@@ -1,0 +1,5 @@
+# Pre-pilot harness fix
+
+The first complete-writer fixture on 2026-10-30 failed with `KeyError: (4, 'LF4_TC6')`: synthetic pattern fixtures supplied only K0, but the bootstrap requires both arms per trial. No plant was generated. Corrected the fixture to supply paired arms and added explicit missing-pair failure handling; rerun all instrument controls. This is the one allowed harness fix.
+
+A separate pre-release coverage review found that the initial control receipt overstated coverage: reversed inequalities were compared arithmetically rather than sent through the expected-value checker, and individual graph-floor boundaries were missing. The initial pilot had already been generated before this was noticed. Added the missing controls in `extra639.py`, including a separately written exhaustive discovery, and froze the supplement. The original pilot and timings remain intact; rerun exactly the same IDs and compare full packets and tables after controls pass. This repairs the harness but does not erase the initial chronology; no pilot is used for scientific inference or replaced.

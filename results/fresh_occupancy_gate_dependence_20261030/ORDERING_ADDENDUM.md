@@ -1,0 +1,5 @@
+# Reporting and fixture ordering addendum
+
+A further reporting-coverage review after main generation found that the original bootstrap writer included A/D associations and paired J/R/C, but omitted bootstrap intervals for the J-versus-B/A/D/R covariance, conditional differences and odds ratios. `bootstrap_extra639.py` adds these predetermined summaries with the same seed, 2,000 paired, stratified resamples and undefined-count policy, and is exercised on the pilot as well as the main rows. This was not in the pre-pilot complete writer; the pilot replay cannot repair this chronology. The main census is therefore marked FAILED_CONTROL (ordering) and its figures exploratory, even though physical and independent counting controls pass. No thresholds, samples or definitions were changed.
+
+The initial nine-body control demonstrated an early occupancy change but did not independently demonstrate a changed late hit. `fixture_late639.py` adds the prescribed early and late changes after main, retaining the ordering failure.
