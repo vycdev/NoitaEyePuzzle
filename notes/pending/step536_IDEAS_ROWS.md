@@ -1,0 +1,3 @@
+| 536 | Protected-image quotient independent audit | BOUNDED_INCOMPLETE | Uniform-index factorial lifts, lumpability and completion conditioning independently derived; exploratory N3/N6 endpoints agree internally. Required actual producer-schema rehearsal was missed before pilot, so the binding pilot, six remaining carriers and producer comparison remain uncredited. |
+
+The protected-image quotient is valid for ideal uniform ordered proposals, but successful packets are generally weighted by both completion success and how annotations collapse. The audit stopped before the full census because the required producer-format rehearsal was not completed before the pilot outputs were seen; no readable text appeared.
