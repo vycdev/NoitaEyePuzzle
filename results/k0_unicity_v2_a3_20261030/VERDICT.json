@@ -1,0 +1,78 @@
+{
+  "verdict": "FAILED_CONTROL",
+  "stage0_A3": "PASS",
+  "stage0_A2_expected_negative": "PASS",
+  "stage0_full_required_grid": "FAIL",
+  "blocker": "The per-cell requirement for 32 realizable framed plants includes A2 cells; no such plants exist on the retained three-way forks.",
+  "stage1": "NOT RUN: Stage0 stop rule; reused historical N5/A2 only",
+  "stage2": "NOT RUN: Stage0 stop rule; L_uni for free/order1/order2 NOT MEASURED",
+  "stage3": "NOT RUN: Stage0 stop rule; no scaling residuals or N83 extrapolation",
+  "thresholds": [
+    {
+      "N": 4,
+      "A": 2,
+      "K_eff": null,
+      "L_fit": null,
+      "L_uni_free": null,
+      "L_uni_order1": null,
+      "L_uni_order2": null,
+      "status": "NOT MEASURED"
+    },
+    {
+      "N": 4,
+      "A": 3,
+      "K_eff": null,
+      "L_fit": null,
+      "L_uni_free": null,
+      "L_uni_order1": null,
+      "L_uni_order2": null,
+      "status": "NOT MEASURED"
+    },
+    {
+      "N": 5,
+      "A": 2,
+      "K_eff": 51600,
+      "L_fit": 15,
+      "L_uni_free": null,
+      "L_uni_order1": null,
+      "L_uni_order2": null,
+      "status": "REUSED UNCHANGED"
+    },
+    {
+      "N": 5,
+      "A": 3,
+      "K_eff": null,
+      "L_fit": null,
+      "L_uni_free": null,
+      "L_uni_order1": null,
+      "L_uni_order2": null,
+      "status": "NOT MEASURED"
+    },
+    {
+      "N": 6,
+      "A": 2,
+      "K_eff": null,
+      "L_fit": null,
+      "L_uni_free": null,
+      "L_uni_order1": null,
+      "L_uni_order2": null,
+      "status": "NOT MEASURED"
+    }
+  ],
+  "original_scaling_preregistration_unchanged": {
+    "formula": "L=log2(K_eff)/(log2(N-1)-h)",
+    "free_h": "log2(A), NOT zero",
+    "decision": "ACCEPTED iff every measured threshold differs by <=20% from the unadjusted prediction; no fitted intercept/coefficient or posthoc exclusions",
+    "rejected": "no N83 extrapolation"
+  },
+  "original_protocol_sha256": "6eb8ca63ef0431c9582eade9cb842e0c7881eeeb117e011bc4e11bc3aced0961",
+  "stage_caps_seconds": [
+    1200,
+    6000,
+    3000,
+    1800
+  ],
+  "no_gate_credit": true,
+  "no_cipher_signal": true,
+  "no_eye_placement": true
+}

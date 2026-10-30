@@ -1,0 +1,17 @@
+{
+  "step": 402,
+  "start_utc": "2026-10-30T02:05:59+00:00",
+  "overall_cap_seconds": 14400,
+  "stage_caps_seconds": [1200, 6000, 3000, 1800],
+  "workers": 1,
+  "random_namespace": 402000000,
+  "input_rule": "Synthetic only. Step388 exact named code/receipts and published lengths/opening tree only. No Eye symbols or live349/391/392/397/398 paths.",
+  "tree_scaling": "Replace each published depth d by ceil(d/4), including leaf depths; all five fork depths remain distinct. Preserve the ordered child groups exactly.",
+  "fork_assignment_test": "Enumerate all A^13 assignments of letters to the thirteen child edges at five forks. Legal iff siblings have pairwise distinct letters; compare to an independent product of falling factorials.",
+  "physical_existence_test": "For N4/A3 and N5/A3 choose explicit universally no-double even complete actions at fixed readers 0,1,2; replay all 7776 legal fork assignments under each key and independently decode them. Also generate 32 random framed plants per A3 cell.",
+  "A2_negative": "Reproduce zero assignments at each of the three ternary forks, and zero global assignments for the unchanged tree. This expected negative is not an implementation disagreement.",
+  "mandatory_grid_control": "The prompt also requires 32 framed plants per cell, including N4/A2 and reused N5/A2. If those cannot exist, the full framing control fails and the Stage0 Fail -> FAILED_CONTROL and stop rule applies. Do not silently exempt cells or modify the published fork topology.",
+  "scaling_rule": "Copy step388 PROTOCOL.json scaling_preregistration unchanged if its gate is reached; no fitted coefficient/intercept and no posthoc exclusions.",
+  "binary_repair": "A minimal leaf-preserving topology repair replaces each ternary fork by a binary fork followed by one binary fork, using prefix code 0,10,11. Exactly three extra branching vertices; this changes the requested tree and is diagnostic only.",
+  "later_stages_if_framing_fails": "NOT RUN. Reuse the already completed N5/A2 receipt unchanged; compute no new free-fit curve, language threshold, scaling residual or N83 placement."
+}
