@@ -1,0 +1,5069 @@
+{
+  "augmented_states": 229,
+  "bounds": {
+    "production": {
+      "M": 4294967296,
+      "N": 83,
+      "generic_common_success_lower": "83^(-h) * (floor(2^32/1027)/2^32)^1027, assuming valid original no-double source of total length <=1027 and C>=1",
+      "generic_lower_bin_count": 4182051,
+      "horizons": [
+        {
+          "decimal_upper": "0.000004924663979610",
+          "h": 2048,
+          "rational_upper": "76394583347313/15512648916477673472"
+        },
+        {
+          "decimal_upper": "0.000019698655918440",
+          "h": 8192,
+          "rational_upper": "76394583347313/3878162229119418368"
+        }
+      ],
+      "k": 51746593,
+      "literal_PRNG_probability_claim": false,
+      "one_index_TV": "231/178241142784",
+      "one_index_upper": "1.295997077E-9",
+      "ordered_pair_TV": "76394583347313/31769904980946275270656",
+      "ordered_pair_upper": "2.404621084E-9",
+      "r": 77,
+      "successful_production_conditioning": "Only a symbolic worst-case success lower bound is supplied; its conditional TV upper is 1 (vacuous)."
+    },
+    "production_counts": [
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746593,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746593,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746593,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746593,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746593,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746594,
+      51746593
+    ],
+    "small_bin_cases": 114
+  },
+  "caps": [
+    1,
+    3
+  ],
+  "cases": [
+    {
+      "N": 3,
+      "U": [
+        1
+      ],
+      "augmented_component_sizes": [
+        6
+      ],
+      "augmented_states": 6,
+      "class_capacities": [
+        1,
+        1
+      ],
+      "completion_products": [
+        12,
+        48
+      ],
+      "completion_rows": [
+        {
+          "legal_body_counts": [
+            2,
+            1,
+            6
+          ],
+          "product": 12,
+          "q": [
+            0
+          ]
+        },
+        {
+          "legal_body_counts": [
+            2,
+            4,
+            6
+          ],
+          "product": 48,
+          "q": [
+            1
+          ]
+        },
+        {
+          "legal_body_counts": [
+            2,
+            1,
+            6
+          ],
+          "product": 12,
+          "q": [
+            2
+          ]
+        }
+      ],
+      "feasible_P": 6,
+      "free_positions": [
+        3,
+        3,
+        4
+      ],
+      "full_component_sizes": [
+        6
+      ],
+      "horizons": [
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 0,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "97/1452",
+              "actual_unconditioned_TV": "599/55296",
+              "all_calls_TV_upper": "1/8",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 48,
+              "explicit_common_success_lower": "125/131072",
+              "ideal_law_sha256": "5ca66c2c0ea9bca56aac2fa53886dcb8037e2db2eadf8b65a0c118cba2eed768",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "7748b03417daea6ce9db0400bf3a33c05cdd349f2976b315e143fbf442aa5391",
+              "weighted_success": "121/1024"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "97/1452",
+              "actual_unconditioned_TV": "221485261361/4696546738176",
+              "all_calls_TV_upper": "3/8",
+              "conditioned_TV_upper": "402653184/653424079",
+              "distinct_positive_packets": 48,
+              "explicit_common_success_lower": "125/131072",
+              "ideal_law_sha256": "6fcd82889bc9b948f0b38a295889c0268e45c59471a44f7c09e28539e8b8252c",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "c14383e71cbb25ac61aa30223138427629621f746d686dd9eac344b8ccf1248d",
+              "weighted_success": "653424079/1073741824"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        },
+        {
+          "actual_proposal_TV": "31/1152",
+          "exact_full_augmented_TV": "0",
+          "h": 1,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "120067/1616004",
+              "actual_unconditioned_TV": "2612041/254803968",
+              "all_calls_TV_upper": "103/576",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "125/393216",
+              "ideal_law_sha256": "e9643f0f9edfa41874218faba53ab6461af9bfa531019b17ce38e16e03e772f9",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "17f4794d3ee917c03aa313001ca95dd64dbd635915db09728c49e312fea13da4",
+              "weighted_success": "14963/131072"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "81993650119/1270113327828",
+              "actual_unconditioned_TV": "224026042267853/5410421842378752",
+              "all_calls_TV_upper": "247/576",
+              "conditioned_TV_upper": "530428461056/740899441233",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "125/393216",
+              "ideal_law_sha256": "56c16f7964d44e7349616f5d9859b8918ba058480f6b0b00a2095fe9f4ae78de",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "51cb456b6a8eff11b7741dc93345a9757fa3f2d398c5564bc2b767aa8753f3f5",
+              "weighted_success": "82322160137/137438953472"
+            }
+          ],
+          "proposal_TV_upper": "31/576"
+        },
+        {
+          "actual_proposal_TV": "1493/73728",
+          "exact_full_augmented_TV": "0",
+          "h": 2,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "40537477/611360136",
+              "actual_unconditioned_TV": "407069353/48922361856",
+              "all_calls_TV_upper": "67/288",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "125/1179648",
+              "ideal_law_sha256": "b35198f2121f9865a461def869259552938d0d258a436d277754b16070898c66",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "679c8a9f283ae63e2862dec2dfa2b555124e4479c5f4cb79989f2c90d8fe1476",
+              "weighted_success": "943457/8388608"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "2218507046023/40369497084846",
+              "actual_unconditioned_TV": "23013464616098369/692533995824480256",
+              "all_calls_TV_upper": "139/288",
+              "conditioned_TV_upper": "38208029065216/47097746598987",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "125/1179648",
+              "ideal_law_sha256": "477f6f527e8910590b8dcbb0919718af1141b076b5240296a988b8fe831f64d0",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "0a6062a8f3c2d75ffc3691c21a3ac80c03f16d4dec1a5e895b7f04a1df1ebc7e",
+              "weighted_success": "5233082955443/8796093022208"
+            }
+          ],
+          "proposal_TV_upper": "31/288"
+        },
+        {
+          "actual_proposal_TV": "598745278278485/3693514644397228032",
+          "exact_full_augmented_TV": "0",
+          "h": 8,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "135897211741278037297/2526450334464280170582",
+              "actual_unconditioned_TV": "2468701620112334425271/408473171553178242514944",
+              "all_calls_TV_upper": "5/9",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "125/859963392",
+              "ideal_law_sha256": "d73eb7c55a1944587f03d841976313c3d4f47b72103b0e5001d8579b6aa38cba",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "049b2b71ba1c13b942f8db5252d45fd0e9e75e96c4a77393a94d065ee5cd3b1f",
+              "weighted_success": "64178487386685977/576460752303423488"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "308356990542520960756845757/6039392380885207027427738922",
+              "actual_unconditioned_TV": "3195031725925638934034070060263/104080584933294539204074030497792",
+              "all_calls_TV_upper": "29/36",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "125/859963392",
+              "ideal_law_sha256": "c0291b9acb63a15b2986ba35fae65f8cb40e3dca423131b4207b3c384f5d4c46",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "4fd4c6f2e15ba2570436d66cc4c2dfd2433b1cd89f3fc3ad71ca50d524ec01ad",
+              "weighted_success": "357971740979495412216923/604462909807314587353088"
+            }
+          ],
+          "proposal_TV_upper": "31/72"
+        }
+      ],
+      "law": "floor",
+      "lifts": 1,
+      "lumpability_rows": 6,
+      "must": [],
+      "name": "fresh_N3_remainder1",
+      "old_q_states": 3,
+      "ordered_index_settings": 54,
+      "positive_lift": 1,
+      "reduction": "1",
+      "stationary": "uniform full P in each component; augmented pushforward uniform here because constant orbit sizes",
+      "unaugmented_obstruction": {
+        "P": [
+          0,
+          1,
+          2
+        ],
+        "P_prime": [
+          2,
+          1,
+          0
+        ],
+        "destination": [
+          0
+        ],
+        "probabilities": [
+          "15/64",
+          "25/128"
+        ],
+        "q": [
+          1
+        ]
+      },
+      "weight_classes": [
+        5,
+        6
+      ],
+      "word_counts": [
+        6,
+        5,
+        5
+      ],
+      "word_modulus": 16,
+      "zero_class_component_factor": 1,
+      "zero_completion_q": 0
+    },
+    {
+      "N": 3,
+      "U": [
+        1
+      ],
+      "augmented_component_sizes": [
+        6
+      ],
+      "augmented_states": 6,
+      "class_capacities": [
+        1,
+        1
+      ],
+      "completion_products": [
+        12,
+        48
+      ],
+      "completion_rows": [
+        {
+          "legal_body_counts": [
+            2,
+            1,
+            6
+          ],
+          "product": 12,
+          "q": [
+            0
+          ]
+        },
+        {
+          "legal_body_counts": [
+            2,
+            4,
+            6
+          ],
+          "product": 48,
+          "q": [
+            1
+          ]
+        },
+        {
+          "legal_body_counts": [
+            2,
+            1,
+            6
+          ],
+          "product": 12,
+          "q": [
+            2
+          ]
+        }
+      ],
+      "feasible_P": 6,
+      "free_positions": [
+        3,
+        3,
+        4
+      ],
+      "full_component_sizes": [
+        6
+      ],
+      "horizons": [
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 0,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "721423/10099870",
+              "actual_unconditioned_TV": "59729201/7386096114",
+              "all_calls_TV_upper": "1/4",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 48,
+              "explicit_common_success_lower": "256000/410338673",
+              "ideal_law_sha256": "5ca66c2c0ea9bca56aac2fa53886dcb8037e2db2eadf8b65a0c118cba2eed768",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "1dea92eead66970a57f28849763f529a75a3e3a7d24f7e8eacd0fa8d9b1bc59c",
+              "weighted_success": "2673495/24137569"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "721423/10099870",
+              "actual_unconditioned_TV": "63614355161336879481868951/1394270444915802526508596296",
+              "all_calls_TV_upper": "3/4",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 48,
+              "explicit_common_success_lower": "256000/410338673",
+              "ideal_law_sha256": "6fcd82889bc9b948f0b38a295889c0268e45c59471a44f7c09e28539e8b8252c",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "54994e96243e3871c428c49935f66d944aaa8d0f808d2d28da27222b18efcf26",
+              "weighted_success": "8419047109435633036905/14063084452067724991009"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        },
+        {
+          "actual_proposal_TV": "76/2601",
+          "exact_full_augmented_TV": "0",
+          "h": 1,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "1060366387/13540545135",
+              "actual_unconditioned_TV": "1200225011183/115267415955084",
+              "all_calls_TV_upper": "3161/10404",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "256000/1231016019",
+              "ideal_law_sha256": "e9643f0f9edfa41874218faba53ab6461af9bfa531019b17ce38e16e03e772f9",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "c64cbdd16cf9aa9998d80c39b14551721b3f06f000174e3bc91246929da0d58d",
+              "weighted_success": "796502655/6975757441"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "7812143143066469/112937077720941588",
+              "actual_unconditioned_TV": "514889768451917787004501267115/10879492281678007114346576897688",
+              "all_calls_TV_upper": "8363/10404",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "256000/1231016019",
+              "ideal_law_sha256": "56c16f7964d44e7349616f5d9859b8918ba058480f6b0b00a2095fe9f4ae78de",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "760cdeea15b27849616831183a352147f86decb7925a985dd271411e1764783c",
+              "weighted_success": "2456285186484313110033345/4064231406647572522401601"
+            }
+          ],
+          "proposal_TV_upper": "140/2601"
+        },
+        {
+          "actual_proposal_TV": "46816/2255067",
+          "exact_full_augmented_TV": "0",
+          "h": 2,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "483571416202/7098556246227",
+              "actual_unconditioned_TV": "327966498134503/33312283211019276",
+              "all_calls_TV_upper": "3721/10404",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "256000/3693048057",
+              "ideal_law_sha256": "b35198f2121f9865a461def869259552938d0d258a436d277754b16070898c66",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "dad62cefcb46084e61fce2bae9ecdbbba7a0f65c1e337d27d7950aa0f9c0f36b",
+              "weighted_success": "231978962295/2015993900449"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "834963440931417997/14022322114318029828",
+              "actual_unconditioned_TV": "404606783291089145820150242688767/9432519808214832168138482170295496",
+              "all_calls_TV_upper": "8923/10404",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "256000/3693048057",
+              "ideal_law_sha256": "477f6f527e8910590b8dcbb0919718af1141b076b5240296a988b8fe831f64d0",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "92c5e2b814cfda4d4d20bbe55e3d581815674ecad6cf597c35658247fded7588",
+              "weighted_success": "711604961783272625977221705/1174562876521148458974062689"
+            }
+          ],
+          "proposal_TV_upper": "280/2601"
+        },
+        {
+          "actual_proposal_TV": "164141686091253270400/957798239688750972311523",
+          "exact_full_augmented_TV": "0",
+          "h": 8,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "690829022052846170694103857247/12088107681027050592102332732652",
+              "actual_unconditioned_TV": "190879556183173046907749730243733/21223169568483372378311584883164866",
+              "all_calls_TV_upper": "7081/10404",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "256000/2692232033553",
+              "ideal_law_sha256": "d73eb7c55a1944587f03d841976313c3d4f47b72103b0e5001d8579b6aa38cba",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "0fc650fc68e9aee1417b59e104aa0065cf722541d00227cc764a40c0020effc0",
+              "weighted_success": "135471947437028190108465495/1174562876521148458974062689"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "12884621844927475415975197030741/252338351707429714160173560752170",
+              "actual_unconditioned_TV": "154697006457587536235600576614154676396407660244847/4006289333371221863287989332325239279073411467756424",
+              "all_calls_TV_upper": "1",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "256000/2692232033553",
+              "ideal_law_sha256": "c0291b9acb63a15b2986ba35fae65f8cb40e3dca423131b4207b3c384f5d4c46",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "803af1d87bf8c484c2a86131980111503340e137f26a2fc3626913f4575486dc",
+              "weighted_success": "414903692966210587388650416001870595174505/684326450885775034048946719925754910487329"
+            }
+          ],
+          "proposal_TV_upper": "1120/2601"
+        }
+      ],
+      "law": "floor",
+      "lifts": 1,
+      "lumpability_rows": 6,
+      "must": [],
+      "name": "fresh_N3_remainder2",
+      "old_q_states": 3,
+      "ordered_index_settings": 54,
+      "positive_lift": 1,
+      "reduction": "1",
+      "stationary": "uniform full P in each component; augmented pushforward uniform here because constant orbit sizes",
+      "unaugmented_obstruction": {
+        "P": [
+          0,
+          1,
+          2
+        ],
+        "P_prime": [
+          2,
+          1,
+          0
+        ],
+        "destination": [
+          0
+        ],
+        "probabilities": [
+          "72/289",
+          "60/289"
+        ],
+        "q": [
+          1
+        ]
+      },
+      "weight_classes": [
+        5,
+        6
+      ],
+      "word_counts": [
+        6,
+        6,
+        5
+      ],
+      "word_modulus": 17,
+      "zero_class_component_factor": 1,
+      "zero_completion_q": 0
+    },
+    {
+      "N": 3,
+      "U": [
+        1
+      ],
+      "augmented_component_sizes": [
+        3
+      ],
+      "augmented_states": 3,
+      "class_capacities": [
+        2
+      ],
+      "completion_products": [
+        12,
+        48
+      ],
+      "completion_rows": [
+        {
+          "legal_body_counts": [
+            2,
+            1,
+            6
+          ],
+          "product": 12,
+          "q": [
+            0
+          ]
+        },
+        {
+          "legal_body_counts": [
+            2,
+            4,
+            6
+          ],
+          "product": 48,
+          "q": [
+            1
+          ]
+        },
+        {
+          "legal_body_counts": [
+            2,
+            1,
+            6
+          ],
+          "product": 12,
+          "q": [
+            2
+          ]
+        }
+      ],
+      "feasible_P": 6,
+      "free_positions": [
+        3,
+        3,
+        4
+      ],
+      "full_component_sizes": [
+        6
+      ],
+      "horizons": [
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 0,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "1/54",
+              "actual_unconditioned_TV": "1/486",
+              "all_calls_TV_upper": "1/18",
+              "conditioned_TV_upper": "1/2",
+              "distinct_positive_packets": 48,
+              "explicit_common_success_lower": "1/972",
+              "ideal_law_sha256": "5ca66c2c0ea9bca56aac2fa53886dcb8037e2db2eadf8b65a0c118cba2eed768",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "7996586b4f74b3be4e1e023e8b699ba2ae76b5c59888b163f3c0905fab68416f",
+              "weighted_success": "1/9"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "1/54",
+              "actual_unconditioned_TV": "1729/157464",
+              "all_calls_TV_upper": "1/6",
+              "conditioned_TV_upper": "486/1729",
+              "distinct_positive_packets": 48,
+              "explicit_common_success_lower": "1/972",
+              "ideal_law_sha256": "6fcd82889bc9b948f0b38a295889c0268e45c59471a44f7c09e28539e8b8252c",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "db51585547f4515d36fe74b3a50a1a15ba695c3ea213127f8b4b142b7268a3a9",
+              "weighted_success": "1729/2916"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        },
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 1,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "1/54",
+              "actual_unconditioned_TV": "1/486",
+              "all_calls_TV_upper": "1/18",
+              "conditioned_TV_upper": "1/2",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "1/2916",
+              "ideal_law_sha256": "e9643f0f9edfa41874218faba53ab6461af9bfa531019b17ce38e16e03e772f9",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "b61874d4ed93977c8c8a4145debbe95628ed0eba8baeaa17b63e56b8b6adb40a",
+              "weighted_success": "1/9"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "1/54",
+              "actual_unconditioned_TV": "1729/157464",
+              "all_calls_TV_upper": "1/6",
+              "conditioned_TV_upper": "486/1729",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "1/2916",
+              "ideal_law_sha256": "56c16f7964d44e7349616f5d9859b8918ba058480f6b0b00a2095fe9f4ae78de",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "92dc000ffa775c8eba56498c2b3a6b917b4a8f75becc1932c9d0618324cd8943",
+              "weighted_success": "1729/2916"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        },
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 2,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "1/54",
+              "actual_unconditioned_TV": "1/486",
+              "all_calls_TV_upper": "1/18",
+              "conditioned_TV_upper": "1/2",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "1/8748",
+              "ideal_law_sha256": "b35198f2121f9865a461def869259552938d0d258a436d277754b16070898c66",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "3122a578557cbff13e8ce4d5b4964f3ab669ff42ed9670c5cde00d08ba111bec",
+              "weighted_success": "1/9"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "1/54",
+              "actual_unconditioned_TV": "1729/157464",
+              "all_calls_TV_upper": "1/6",
+              "conditioned_TV_upper": "486/1729",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "1/8748",
+              "ideal_law_sha256": "477f6f527e8910590b8dcbb0919718af1141b076b5240296a988b8fe831f64d0",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "7278be12cf30722f456fa018f01043d75f76cb9266176d7a70924c8ff8d2c794",
+              "weighted_success": "1729/2916"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        },
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 8,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "1/54",
+              "actual_unconditioned_TV": "1/486",
+              "all_calls_TV_upper": "1/18",
+              "conditioned_TV_upper": "1/2",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "1/6377292",
+              "ideal_law_sha256": "d73eb7c55a1944587f03d841976313c3d4f47b72103b0e5001d8579b6aa38cba",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "30eda342066d3549538c761843e5b928aa2d5d715ddce6b93f44375bbbfe6941",
+              "weighted_success": "1/9"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "1/54",
+              "actual_unconditioned_TV": "1729/157464",
+              "all_calls_TV_upper": "1/6",
+              "conditioned_TV_upper": "486/1729",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "1/6377292",
+              "ideal_law_sha256": "c0291b9acb63a15b2986ba35fae65f8cb40e3dca423131b4207b3c384f5d4c46",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "0424e3fbbf556641f4c5e6c508092e50b1e83df25d2439a82fec1fe71d56ab4f",
+              "weighted_success": "1729/2916"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        }
+      ],
+      "law": "floor",
+      "lifts": 2,
+      "lumpability_rows": 6,
+      "must": [],
+      "name": "fresh_N3_equal",
+      "old_q_states": 3,
+      "ordered_index_settings": 54,
+      "positive_lift": 2,
+      "reduction": "2",
+      "stationary": "uniform full P in each component; augmented pushforward uniform here because constant orbit sizes",
+      "unaugmented_obstruction": null,
+      "weight_classes": [
+        6
+      ],
+      "word_counts": [
+        6,
+        6,
+        6
+      ],
+      "word_modulus": 18,
+      "zero_class_component_factor": 1,
+      "zero_completion_q": 0
+    },
+    {
+      "N": 3,
+      "U": [
+        0,
+        1,
+        2
+      ],
+      "augmented_component_sizes": [
+        1,
+        1
+      ],
+      "augmented_states": 2,
+      "class_capacities": [
+        0,
+        0
+      ],
+      "completion_products": [
+        1
+      ],
+      "completion_rows": [
+        {
+          "legal_body_counts": [
+            1,
+            1,
+            1
+          ],
+          "product": 1,
+          "q": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "legal_body_counts": [
+            1,
+            1,
+            1
+          ],
+          "product": 1,
+          "q": [
+            1,
+            2,
+            0
+          ]
+        }
+      ],
+      "feasible_P": 2,
+      "free_positions": [
+        2,
+        3,
+        3
+      ],
+      "full_component_sizes": [
+        1,
+        1
+      ],
+      "horizons": [
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 0,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "41/2304",
+              "all_calls_TV_upper": "1/12",
+              "conditioned_TV_upper": "64/99",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "25/2048",
+              "ideal_law_sha256": "f97a53f22e727282e1fa147db8a283066ffab909ce7995eb465c3f8ce78c077c",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "07a757bad3f2ccc68c138ff74822f187cd25445f770bb1db2b1e13818db5bca2",
+              "weighted_success": "33/256"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "575290385/12230590464",
+              "all_calls_TV_upper": "1/4",
+              "conditioned_TV_upper": "4194304/9097209",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "25/2048",
+              "ideal_law_sha256": "7f9a33dd9ef974c558c5a972b7c223d1bc3d2389cb4dd45417e7ef6c85141ae4",
+              "ideal_success": "361/729",
+              "weighted_law_sha256": "5c691605553cf070e813d2d2f50820922ad6d26e6f1c8e3284a57e6cdf7cc8ce",
+              "weighted_success": "9097209/16777216"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        },
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 1,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "41/2304",
+              "all_calls_TV_upper": "79/576",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "25/6144",
+              "ideal_law_sha256": "f97a53f22e727282e1fa147db8a283066ffab909ce7995eb465c3f8ce78c077c",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "07a757bad3f2ccc68c138ff74822f187cd25445f770bb1db2b1e13818db5bca2",
+              "weighted_success": "33/256"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "575290385/12230590464",
+              "all_calls_TV_upper": "175/576",
+              "conditioned_TV_upper": "45875200/81874881",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "25/6144",
+              "ideal_law_sha256": "7f9a33dd9ef974c558c5a972b7c223d1bc3d2389cb4dd45417e7ef6c85141ae4",
+              "ideal_success": "361/729",
+              "weighted_law_sha256": "5c691605553cf070e813d2d2f50820922ad6d26e6f1c8e3284a57e6cdf7cc8ce",
+              "weighted_success": "9097209/16777216"
+            }
+          ],
+          "proposal_TV_upper": "31/576"
+        },
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 2,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "41/2304",
+              "all_calls_TV_upper": "55/288",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "25/18432",
+              "ideal_law_sha256": "f97a53f22e727282e1fa147db8a283066ffab909ce7995eb465c3f8ce78c077c",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "07a757bad3f2ccc68c138ff74822f187cd25445f770bb1db2b1e13818db5bca2",
+              "weighted_success": "33/256"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "575290385/12230590464",
+              "all_calls_TV_upper": "103/288",
+              "conditioned_TV_upper": "54001664/81874881",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "25/18432",
+              "ideal_law_sha256": "7f9a33dd9ef974c558c5a972b7c223d1bc3d2389cb4dd45417e7ef6c85141ae4",
+              "ideal_success": "361/729",
+              "weighted_law_sha256": "5c691605553cf070e813d2d2f50820922ad6d26e6f1c8e3284a57e6cdf7cc8ce",
+              "weighted_success": "9097209/16777216"
+            }
+          ],
+          "proposal_TV_upper": "31/288"
+        },
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 8,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "41/2304",
+              "all_calls_TV_upper": "37/72",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "25/13436928",
+              "ideal_law_sha256": "f97a53f22e727282e1fa147db8a283066ffab909ce7995eb465c3f8ce78c077c",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "07a757bad3f2ccc68c138ff74822f187cd25445f770bb1db2b1e13818db5bca2",
+              "weighted_success": "33/256"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "575290385/12230590464",
+              "all_calls_TV_upper": "49/72",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "25/13436928",
+              "ideal_law_sha256": "7f9a33dd9ef974c558c5a972b7c223d1bc3d2389cb4dd45417e7ef6c85141ae4",
+              "ideal_success": "361/729",
+              "weighted_law_sha256": "5c691605553cf070e813d2d2f50820922ad6d26e6f1c8e3284a57e6cdf7cc8ce",
+              "weighted_success": "9097209/16777216"
+            }
+          ],
+          "proposal_TV_upper": "31/72"
+        }
+      ],
+      "law": "floor",
+      "lifts": 1,
+      "lumpability_rows": 2,
+      "must": [],
+      "name": "fresh_N3_disconnected",
+      "old_q_states": 2,
+      "ordered_index_settings": 18,
+      "positive_lift": 1,
+      "reduction": "1",
+      "stationary": "uniform full P in each component; augmented pushforward uniform here because constant orbit sizes",
+      "unaugmented_obstruction": null,
+      "weight_classes": [
+        5,
+        6
+      ],
+      "word_counts": [
+        6,
+        5,
+        5
+      ],
+      "word_modulus": 16,
+      "zero_class_component_factor": 1,
+      "zero_completion_q": 0
+    },
+    {
+      "N": 4,
+      "U": [
+        1
+      ],
+      "augmented_component_sizes": [
+        9
+      ],
+      "augmented_states": 9,
+      "class_capacities": [
+        2,
+        1
+      ],
+      "completion_products": [
+        12,
+        48
+      ],
+      "completion_rows": [
+        {
+          "legal_body_counts": [
+            2,
+            4,
+            6
+          ],
+          "product": 48,
+          "q": [
+            1
+          ]
+        },
+        {
+          "legal_body_counts": [
+            2,
+            1,
+            6
+          ],
+          "product": 12,
+          "q": [
+            2
+          ]
+        },
+        {
+          "legal_body_counts": [
+            2,
+            1,
+            6
+          ],
+          "product": 12,
+          "q": [
+            3
+          ]
+        }
+      ],
+      "feasible_P": 18,
+      "free_positions": [
+        3,
+        3,
+        4
+      ],
+      "full_component_sizes": [
+        18
+      ],
+      "horizons": [
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 0,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "3/112",
+              "actual_unconditioned_TV": "1322/250047",
+              "all_calls_TV_upper": "3/28",
+              "conditioned_TV_upper": "27/28",
+              "distinct_positive_packets": 48,
+              "explicit_common_success_lower": "5000/5250987",
+              "ideal_law_sha256": "3ec23bf8c845d68cf0f6b69fcf1f138e0b414217ce7571f0e38f8245910ce630",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "dadae3b21eeedfe8f407907f635f3da7d4bcde863de9feb679adee08991dac6d",
+              "weighted_success": "1280/11907"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "3/112",
+              "actual_unconditioned_TV": "1779971091301/70901651505006",
+              "all_calls_TV_upper": "9/28",
+              "conditioned_TV_upper": "6561/12103",
+              "distinct_positive_packets": 48,
+              "explicit_common_success_lower": "5000/5250987",
+              "ideal_law_sha256": "b2f1a3e8e3355930f4987720b215a1aa2e7cf3592a62645ba0b53ec5bd32c65e",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "f36c47f7cc909382cf42418ac146660a7e05dc0aac1d7ad35db999ee5bf5ce4f",
+              "weighted_success": "976623914240/1688134559643"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        },
+        {
+          "actual_proposal_TV": "41/1176",
+          "exact_full_augmented_TV": "0",
+          "h": 1,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "10301/393372",
+              "actual_unconditioned_TV": "2006509/441082908",
+              "all_calls_TV_upper": "125/784",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "1250/5250987",
+              "ideal_law_sha256": "e693572246c4e6ed14ed69a1c76a51929404417b341af08c727b89aded4b033a",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "5c7e96bda4b4f5f3fe49a56de44ce234cb69ae6aee747d3005fb0c21e5b21b80",
+              "weighted_success": "570880/5250987"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "18114391/636300336",
+              "actual_unconditioned_TV": "5779680090822469/250141026509661168",
+              "all_calls_TV_upper": "293/784",
+              "conditioned_TV_upper": "213597/338884",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "1250/5250987",
+              "ideal_law_sha256": "ee5abd88ed04332772463c0f63f26be90e19e9378caebd3ebb219d941fbd886e",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "9545c04f18e003412615c9a21b86420ad4301bb30f949837aa222c757290b0e7",
+              "weighted_success": "433794421066240/744467340802563"
+            }
+          ],
+          "proposal_TV_upper": "41/784"
+        },
+        {
+          "actual_proposal_TV": "4021/115248",
+          "exact_full_augmented_TV": "0",
+          "h": 2,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "20304805/932337504",
+              "actual_unconditioned_TV": "1798512019/518713499808",
+              "all_calls_TV_upper": "83/392",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "625/10501974",
+              "ideal_law_sha256": "d78c4efa0578d2775bb134f59736b7f48f845c41ee8c01513b415c8fb33176d9",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "8a9f4294d4c8d7be95293826f91808e3ccf483ec897dede2ad2386ee91626a53",
+              "weighted_success": "84565760/771895089"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "18391808291/751967178816",
+              "actual_unconditioned_TV": "231201002801295777445/12354965581365184409856",
+              "all_calls_TV_upper": "167/392",
+              "conditioned_TV_upper": "121743/169442",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "625/10501974",
+              "ideal_law_sha256": "799988a39c071f51b49d268e3e07983f6d09551f9dc6b159c9f9b39b487f6b5b",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "0a57076d2108e747f9dbd46b86e66af558be4dfe2c7bc2b61a49c869794d8a96",
+              "weighted_success": "64081210660263680/109436699097976761"
+            }
+          ],
+          "proposal_TV_upper": "41/392"
+        },
+        {
+          "actual_proposal_TV": "24417710417690212686407405/4000159986504480020345389056",
+          "exact_full_augmented_TV": "0",
+          "h": 8,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "2190282788019704193339250511/86721936394279225274344144896",
+              "actual_unconditioned_TV": "2863076309623056253656823685413/1000228004145485715647303497285632",
+              "all_calls_TV_upper": "103/196",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "625/43016085504",
+              "ideal_law_sha256": "42ba423600ba4a17cd2fd7fa84d7828855729a2c19aa0cea990cac7e73255d7f",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "e3ba5d450d8910a81d09fa17a49d07557407fb0b179d3e3539324716bd77d3fe",
+              "weighted_success": "630129397396118347708160/5677927131570439768106049"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "17517981360592328330114148557537/731028615319773523729573774098432",
+              "actual_unconditioned_TV": "8666876121096428876046438620224312731133/567235898654820292967366222924550003228672",
+              "all_calls_TV_upper": "145/196",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "625/43016085504",
+              "ideal_law_sha256": "5976f67db4c32c4493d69eb7997637b32b11fb21dfa38607c004d2e81cfe99dc",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "05a7859f372e1cd834bab8d3f1a0c49a43d4f7e76b40e398cc1d4053f92390c7",
+              "weighted_success": "475287370011088163319894930394880/804997481980239057778412703849801"
+            }
+          ],
+          "proposal_TV_upper": "41/98"
+        }
+      ],
+      "law": "floor",
+      "lifts": 2,
+      "lumpability_rows": 18,
+      "must": [],
+      "name": "fresh_N4_remainder1",
+      "old_q_states": 3,
+      "ordered_index_settings": 288,
+      "positive_lift": 2,
+      "reduction": "2",
+      "stationary": "uniform full P in each component; augmented pushforward uniform here because constant orbit sizes",
+      "unaugmented_obstruction": {
+        "P": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "P_prime": [
+          2,
+          1,
+          0,
+          3
+        ],
+        "destination": [
+          1
+        ],
+        "probabilities": [
+          "341/441",
+          "331/441"
+        ],
+        "q": [
+          1
+        ]
+      },
+      "weight_classes": [
+        5,
+        6
+      ],
+      "word_counts": [
+        6,
+        5,
+        5,
+        5
+      ],
+      "word_modulus": 21,
+      "zero_class_component_factor": 1,
+      "zero_completion_q": 0
+    },
+    {
+      "N": 4,
+      "U": [
+        1
+      ],
+      "augmented_component_sizes": [
+        9
+      ],
+      "augmented_states": 9,
+      "class_capacities": [
+        1,
+        2
+      ],
+      "completion_products": [
+        12,
+        48
+      ],
+      "completion_rows": [
+        {
+          "legal_body_counts": [
+            2,
+            4,
+            6
+          ],
+          "product": 48,
+          "q": [
+            1
+          ]
+        },
+        {
+          "legal_body_counts": [
+            2,
+            1,
+            6
+          ],
+          "product": 12,
+          "q": [
+            2
+          ]
+        },
+        {
+          "legal_body_counts": [
+            2,
+            1,
+            6
+          ],
+          "product": 12,
+          "q": [
+            3
+          ]
+        }
+      ],
+      "feasible_P": 18,
+      "free_positions": [
+        3,
+        3,
+        4
+      ],
+      "full_component_sizes": [
+        18
+      ],
+      "horizons": [
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 0,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "27/970",
+              "actual_unconditioned_TV": "63055/6324912",
+              "all_calls_TV_upper": "3/22",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 48,
+              "explicit_common_success_lower": "1715/1874048",
+              "ideal_law_sha256": "3ec23bf8c845d68cf0f6b69fcf1f138e0b414217ce7571f0e38f8245910ce630",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "42c3748bbfc3a94ddadb3004d840757c6c1076c14103f66d78870f87b6042fca",
+              "weighted_success": "23765/234256"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "27/970",
+              "actual_unconditioned_TV": "853404627631750285/28113890754104635392",
+              "all_calls_TV_upper": "9/22",
+              "conditioned_TV_upper": "13122/19019",
+              "distinct_positive_packets": 48,
+              "explicit_common_success_lower": "1715/1874048",
+              "ideal_law_sha256": "b2f1a3e8e3355930f4987720b215a1aa2e7cf3592a62645ba0b53ec5bd32c65e",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "80a5c890d8a157e36d218d170e2f7b21df201093243f6edbd3f4939c067c13ec",
+              "weighted_success": "7319946758364695/12855002631049216"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        },
+        {
+          "actual_proposal_TV": "3/121",
+          "exact_full_augmented_TV": "0",
+          "h": 1,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "37367401/1141348560",
+              "actual_unconditioned_TV": "15479609/2040838272",
+              "all_calls_TV_upper": "89/484",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "1715/7496192",
+              "ideal_law_sha256": "e693572246c4e6ed14ed69a1c76a51929404417b341af08c727b89aded4b033a",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "ee6bb28698aaa7b09efeedf31c340fc09ae1d4d6d4e9885b0bb1efcced93babb",
+              "weighted_success": "2161645/20614528"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "5330077512959/160455628073840",
+              "actual_unconditioned_TV": "449514804920506768079/16126960740724910850048",
+              "all_calls_TV_upper": "221/484",
+              "conditioned_TV_upper": "12393/16093",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "1715/7496192",
+              "ideal_law_sha256": "ee5abd88ed04332772463c0f63f26be90e19e9378caebd3ebb219d941fbd886e",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "1d5be80fe3c0907f5c85e56ddd9ec11c28b329372df6a713b42879221521fb3b",
+              "weighted_success": "10452406905744020035/18099843704517296128"
+            }
+          ],
+          "proposal_TV_upper": "23/484"
+        },
+        {
+          "actual_proposal_TV": "8449/234256",
+          "exact_full_augmented_TV": "0",
+          "h": 2,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "17778758549/564443341440",
+              "actual_unconditioned_TV": "361329857/61735357728",
+              "all_calls_TV_upper": "28/121",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "1715/29984768",
+              "ideal_law_sha256": "d78c4efa0578d2775bb134f59736b7f48f845c41ee8c01513b415c8fb33176d9",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "b02ce24a2c95f95469c468f36868c2b29f37117dc4aab9e1d65942092468622b",
+              "weighted_success": "133627685/1247178944"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "3817413670769719/117579453592434240",
+              "actual_unconditioned_TV": "217517266279662870247363/8781130123324713957851136",
+              "all_calls_TV_upper": "61/121",
+              "conditioned_TV_upper": "177876/209209",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "1715/29984768",
+              "ideal_law_sha256": "799988a39c071f51b49d268e3e07983f6d09551f9dc6b159c9f9b39b487f6b5b",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "39f5075b7e96f5f9e3d0d1537802798017890b4ace64c8f86388af925b300bd9",
+              "weighted_success": "638280453531157655855/1095040544123296415744"
+            }
+          ],
+          "proposal_TV_upper": "23/242"
+        },
+        {
+          "actual_proposal_TV": "138986591845087620413/17520648705972742651904",
+          "exact_full_augmented_TV": "0",
+          "h": 8,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "3192423627693641049881235365/96329057280819143608664850432",
+              "actual_unconditioned_TV": "562140599821572395958024859/152372771716263273548916719616",
+              "all_calls_TV_upper": "125/242",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "1715/122817609728",
+              "ideal_law_sha256": "42ba423600ba4a17cd2fd7fa84d7828855729a2c19aa0cea990cac7e73255d7f",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "9eb70a67c4e75414174df5ed2516cf14bfe2473060545889f2430fa68a10774b",
+              "weighted_success": "19138864135904936712715/172223998702735362355456"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "27/970",
+              "actual_unconditioned_TV": "1852577581554684169384826724283120571/110235791834887426265281567879383220224",
+              "all_calls_TV_upper": "191/242",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "1715/122817609728",
+              "ideal_law_sha256": "5976f67db4c32c4493d69eb7997637b32b11fb21dfa38607c004d2e81cfe99dc",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "33b773054f3fccbf91e12cd6d88427a6435bb6e05381e843075b6922b66a0741",
+              "weighted_success": "89564330239014359462429232309344845/151215077962808540830290216569798656"
+            }
+          ],
+          "proposal_TV_upper": "46/121"
+        }
+      ],
+      "law": "floor",
+      "lifts": 2,
+      "lumpability_rows": 18,
+      "must": [],
+      "name": "fresh_N4_remainder2",
+      "old_q_states": 3,
+      "ordered_index_settings": 288,
+      "positive_lift": 2,
+      "reduction": "2",
+      "stationary": "uniform full P in each component; augmented pushforward uniform here because constant orbit sizes",
+      "unaugmented_obstruction": {
+        "P": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "P_prime": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "destination": [
+          2
+        ],
+        "probabilities": [
+          "15/121",
+          "25/242"
+        ],
+        "q": [
+          1
+        ]
+      },
+      "weight_classes": [
+        5,
+        6
+      ],
+      "word_counts": [
+        6,
+        5,
+        6,
+        5
+      ],
+      "word_modulus": 22,
+      "zero_class_component_factor": 1,
+      "zero_completion_q": 0
+    },
+    {
+      "N": 4,
+      "U": [
+        1
+      ],
+      "augmented_component_sizes": [
+        3
+      ],
+      "augmented_states": 3,
+      "class_capacities": [
+        3
+      ],
+      "completion_products": [
+        12,
+        48
+      ],
+      "completion_rows": [
+        {
+          "legal_body_counts": [
+            2,
+            4,
+            6
+          ],
+          "product": 48,
+          "q": [
+            1
+          ]
+        },
+        {
+          "legal_body_counts": [
+            2,
+            1,
+            6
+          ],
+          "product": 12,
+          "q": [
+            2
+          ]
+        },
+        {
+          "legal_body_counts": [
+            2,
+            1,
+            6
+          ],
+          "product": 12,
+          "q": [
+            3
+          ]
+        }
+      ],
+      "feasible_P": 18,
+      "free_positions": [
+        3,
+        3,
+        4
+      ],
+      "full_component_sizes": [
+        18
+      ],
+      "horizons": [
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 0,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "0",
+              "all_calls_TV_upper": "0",
+              "conditioned_TV_upper": "0",
+              "distinct_positive_packets": 48,
+              "explicit_common_success_lower": "1/864",
+              "ideal_law_sha256": "3ec23bf8c845d68cf0f6b69fcf1f138e0b414217ce7571f0e38f8245910ce630",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "3ec23bf8c845d68cf0f6b69fcf1f138e0b414217ce7571f0e38f8245910ce630",
+              "weighted_success": "1/9"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "0",
+              "all_calls_TV_upper": "0",
+              "conditioned_TV_upper": "0",
+              "distinct_positive_packets": 48,
+              "explicit_common_success_lower": "1/864",
+              "ideal_law_sha256": "b2f1a3e8e3355930f4987720b215a1aa2e7cf3592a62645ba0b53ec5bd32c65e",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "b2f1a3e8e3355930f4987720b215a1aa2e7cf3592a62645ba0b53ec5bd32c65e",
+              "weighted_success": "1729/2916"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        },
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 1,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "0",
+              "all_calls_TV_upper": "0",
+              "conditioned_TV_upper": "0",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "1/3456",
+              "ideal_law_sha256": "e693572246c4e6ed14ed69a1c76a51929404417b341af08c727b89aded4b033a",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "e693572246c4e6ed14ed69a1c76a51929404417b341af08c727b89aded4b033a",
+              "weighted_success": "1/9"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "0",
+              "all_calls_TV_upper": "0",
+              "conditioned_TV_upper": "0",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "1/3456",
+              "ideal_law_sha256": "ee5abd88ed04332772463c0f63f26be90e19e9378caebd3ebb219d941fbd886e",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "ee5abd88ed04332772463c0f63f26be90e19e9378caebd3ebb219d941fbd886e",
+              "weighted_success": "1729/2916"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        },
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 2,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "0",
+              "all_calls_TV_upper": "0",
+              "conditioned_TV_upper": "0",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "1/13824",
+              "ideal_law_sha256": "d78c4efa0578d2775bb134f59736b7f48f845c41ee8c01513b415c8fb33176d9",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "d78c4efa0578d2775bb134f59736b7f48f845c41ee8c01513b415c8fb33176d9",
+              "weighted_success": "1/9"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "0",
+              "all_calls_TV_upper": "0",
+              "conditioned_TV_upper": "0",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "1/13824",
+              "ideal_law_sha256": "799988a39c071f51b49d268e3e07983f6d09551f9dc6b159c9f9b39b487f6b5b",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "799988a39c071f51b49d268e3e07983f6d09551f9dc6b159c9f9b39b487f6b5b",
+              "weighted_success": "1729/2916"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        },
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 8,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "0",
+              "all_calls_TV_upper": "0",
+              "conditioned_TV_upper": "0",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "1/56623104",
+              "ideal_law_sha256": "42ba423600ba4a17cd2fd7fa84d7828855729a2c19aa0cea990cac7e73255d7f",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "42ba423600ba4a17cd2fd7fa84d7828855729a2c19aa0cea990cac7e73255d7f",
+              "weighted_success": "1/9"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "0",
+              "all_calls_TV_upper": "0",
+              "conditioned_TV_upper": "0",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "1/56623104",
+              "ideal_law_sha256": "5976f67db4c32c4493d69eb7997637b32b11fb21dfa38607c004d2e81cfe99dc",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "5976f67db4c32c4493d69eb7997637b32b11fb21dfa38607c004d2e81cfe99dc",
+              "weighted_success": "1729/2916"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        }
+      ],
+      "law": "floor",
+      "lifts": 6,
+      "lumpability_rows": 18,
+      "must": [],
+      "name": "fresh_N4_equal",
+      "old_q_states": 3,
+      "ordered_index_settings": 288,
+      "positive_lift": 6,
+      "reduction": "6",
+      "stationary": "uniform full P in each component; augmented pushforward uniform here because constant orbit sizes",
+      "unaugmented_obstruction": null,
+      "weight_classes": [
+        6
+      ],
+      "word_counts": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "word_modulus": 24,
+      "zero_class_component_factor": 1,
+      "zero_completion_q": 0
+    },
+    {
+      "N": 4,
+      "U": [
+        0,
+        1,
+        2
+      ],
+      "augmented_component_sizes": [
+        1,
+        1
+      ],
+      "augmented_states": 2,
+      "class_capacities": [
+        1,
+        0
+      ],
+      "completion_products": [
+        1
+      ],
+      "completion_rows": [
+        {
+          "legal_body_counts": [
+            1,
+            1,
+            1
+          ],
+          "product": 1,
+          "q": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "legal_body_counts": [
+            1,
+            1,
+            1
+          ],
+          "product": 1,
+          "q": [
+            1,
+            2,
+            0
+          ]
+        }
+      ],
+      "feasible_P": 2,
+      "free_positions": [
+        2,
+        3,
+        3
+      ],
+      "full_component_sizes": [
+        1,
+        1
+      ],
+      "horizons": [
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 0,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "0",
+              "all_calls_TV_upper": "1/14",
+              "conditioned_TV_upper": "9/14",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "1000/83349",
+              "ideal_law_sha256": "f97a53f22e727282e1fa147db8a283066ffab909ce7995eb465c3f8ce78c077c",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "f97a53f22e727282e1fa147db8a283066ffab909ce7995eb465c3f8ce78c077c",
+              "weighted_success": "1/9"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "0",
+              "all_calls_TV_upper": "3/14",
+              "conditioned_TV_upper": "2187/5054",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "1000/83349",
+              "ideal_law_sha256": "7f9a33dd9ef974c558c5a972b7c223d1bc3d2389cb4dd45417e7ef6c85141ae4",
+              "ideal_success": "361/729",
+              "weighted_law_sha256": "7f9a33dd9ef974c558c5a972b7c223d1bc3d2389cb4dd45417e7ef6c85141ae4",
+              "weighted_success": "361/729"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        },
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 1,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "0",
+              "all_calls_TV_upper": "97/784",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "250/83349",
+              "ideal_law_sha256": "f97a53f22e727282e1fa147db8a283066ffab909ce7995eb465c3f8ce78c077c",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "f97a53f22e727282e1fa147db8a283066ffab909ce7995eb465c3f8ce78c077c",
+              "weighted_success": "1/9"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "0",
+              "all_calls_TV_upper": "209/784",
+              "conditioned_TV_upper": "8019/14896",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "250/83349",
+              "ideal_law_sha256": "7f9a33dd9ef974c558c5a972b7c223d1bc3d2389cb4dd45417e7ef6c85141ae4",
+              "ideal_success": "361/729",
+              "weighted_law_sha256": "7f9a33dd9ef974c558c5a972b7c223d1bc3d2389cb4dd45417e7ef6c85141ae4",
+              "weighted_success": "361/729"
+            }
+          ],
+          "proposal_TV_upper": "41/784"
+        },
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 2,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "0",
+              "all_calls_TV_upper": "69/392",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "125/166698",
+              "ideal_law_sha256": "f97a53f22e727282e1fa147db8a283066ffab909ce7995eb465c3f8ce78c077c",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "f97a53f22e727282e1fa147db8a283066ffab909ce7995eb465c3f8ce78c077c",
+              "weighted_success": "1/9"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "0",
+              "all_calls_TV_upper": "125/392",
+              "conditioned_TV_upper": "91125/141512",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "125/166698",
+              "ideal_law_sha256": "7f9a33dd9ef974c558c5a972b7c223d1bc3d2389cb4dd45417e7ef6c85141ae4",
+              "ideal_success": "361/729",
+              "weighted_law_sha256": "7f9a33dd9ef974c558c5a972b7c223d1bc3d2389cb4dd45417e7ef6c85141ae4",
+              "weighted_success": "361/729"
+            }
+          ],
+          "proposal_TV_upper": "41/392"
+        },
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 8,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "0",
+              "all_calls_TV_upper": "24/49",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "125/682795008",
+              "ideal_law_sha256": "f97a53f22e727282e1fa147db8a283066ffab909ce7995eb465c3f8ce78c077c",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "f97a53f22e727282e1fa147db8a283066ffab909ce7995eb465c3f8ce78c077c",
+              "weighted_success": "1/9"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "0",
+              "all_calls_TV_upper": "31/49",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "125/682795008",
+              "ideal_law_sha256": "7f9a33dd9ef974c558c5a972b7c223d1bc3d2389cb4dd45417e7ef6c85141ae4",
+              "ideal_success": "361/729",
+              "weighted_law_sha256": "7f9a33dd9ef974c558c5a972b7c223d1bc3d2389cb4dd45417e7ef6c85141ae4",
+              "weighted_success": "361/729"
+            }
+          ],
+          "proposal_TV_upper": "41/98"
+        }
+      ],
+      "law": "floor",
+      "lifts": 1,
+      "lumpability_rows": 2,
+      "must": [],
+      "name": "fresh_N4_disconnected",
+      "old_q_states": 2,
+      "ordered_index_settings": 32,
+      "positive_lift": 1,
+      "reduction": "1",
+      "stationary": "uniform full P in each component; augmented pushforward uniform here because constant orbit sizes",
+      "unaugmented_obstruction": null,
+      "weight_classes": [
+        5,
+        6
+      ],
+      "word_counts": [
+        6,
+        5,
+        5,
+        5
+      ],
+      "word_modulus": 21,
+      "zero_class_component_factor": 1,
+      "zero_completion_q": 0
+    },
+    {
+      "N": 5,
+      "U": [
+        2
+      ],
+      "augmented_component_sizes": [
+        12
+      ],
+      "augmented_states": 12,
+      "class_capacities": [
+        3,
+        1
+      ],
+      "completion_products": [
+        12,
+        48
+      ],
+      "completion_rows": [
+        {
+          "legal_body_counts": [
+            2,
+            4,
+            6
+          ],
+          "product": 48,
+          "q": [
+            2
+          ]
+        },
+        {
+          "legal_body_counts": [
+            2,
+            1,
+            6
+          ],
+          "product": 12,
+          "q": [
+            3
+          ]
+        },
+        {
+          "legal_body_counts": [
+            2,
+            1,
+            6
+          ],
+          "product": 12,
+          "q": [
+            4
+          ]
+        }
+      ],
+      "feasible_P": 72,
+      "free_positions": [
+        3,
+        3,
+        4
+      ],
+      "full_component_sizes": [
+        72
+      ],
+      "horizons": [
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 0,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "4457/97682",
+              "actual_unconditioned_TV": "610/85683",
+              "all_calls_TV_upper": "3/26",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 48,
+              "explicit_common_success_lower": "24/28561",
+              "ideal_law_sha256": "d49bcbad19ba1a3701a55ff5f85dace0cde076ea0e4ef3f6218382e81ddf01c0",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "247bc976da4f2fc8d8125716919119108e5213a3cba16da6fee29a83008d7dd2",
+              "weighted_success": "289/2704"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "4457/97682",
+              "actual_unconditioned_TV": "4808342048489/152234930075904",
+              "all_calls_TV_upper": "9/26",
+              "conditioned_TV_upper": "13122/22477",
+              "distinct_positive_packets": 48,
+              "explicit_common_success_lower": "24/28561",
+              "ideal_law_sha256": "9cb491f4edb217b7082a7606e606c7b62d1c8ad69a880c349ad5b9a214032daa",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "e2685ad4dd611a1b8b8854fba7e88df569b838d99beeb88102174bacaba2a5c9",
+              "weighted_success": "11525554957/19770609664"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        },
+        {
+          "actual_proposal_TV": "51/1690",
+          "exact_full_augmented_TV": "0",
+          "h": 1,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "20303/466778",
+              "actual_unconditioned_TV": "1023635/173765124",
+              "all_calls_TV_upper": "1383/8450",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "24/142805",
+              "ideal_law_sha256": "bf7ec026b177f2866cef9119f4903bae0e7e72516492984dbbba26ec6514e1d7",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "2555875b676954b2af4f82cdffe54d812b45350be7458dd105fa4d268d3daf59",
+              "weighted_success": "12429/114244"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "28693927463/657957881438",
+              "actual_unconditioned_TV": "27716626648493363/964788869356041600",
+              "all_calls_TV_upper": "3333/8450",
+              "conditioned_TV_upper": "4859514/7305025",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "24/142805",
+              "ideal_law_sha256": "9374b8786a16f5cd3402b1ad376b2988e43908f4fde626bdfbd9d993c3db3b59",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "1e64d6770ba46dc9ec472ad18188ff9c88e331d3117869e3bcf29a8abf9d7abc",
+              "weighted_success": "122637119913/208827064576"
+            }
+          ],
+          "proposal_TV_upper": "204/4225"
+        },
+        {
+          "actual_proposal_TV": "267219/7140250",
+          "exact_full_augmented_TV": "0",
+          "h": 2,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "241041479/5759311454",
+              "actual_unconditioned_TV": "294481855/58732611912",
+              "all_calls_TV_upper": "1791/8450",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "24/714025",
+              "ideal_law_sha256": "7ab750a6b211e32236396e6657742baf3ead8750448833d422a64896c60c3a72",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "a4dbdc36ffeb142fa412915b071ba6be4aa3872421646783c60b858e2c19c310",
+              "weighted_success": "17039383/154457888"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "1353702033320561/32210842526695586",
+              "actual_unconditioned_TV": "225634681349852383/8695963675795788288",
+              "all_calls_TV_upper": "3741/8450",
+              "conditioned_TV_upper": "5454378/7305025",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "24/714025",
+              "ideal_law_sha256": "754146d44e287cb8dd0a3024ebaa8f2601547d2b88e37defbb6fe8aa96071d26",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "02e88dfaa0b00951a2acd09c48364bb1f7922a04330cf4e73d7b6ac942d91586",
+              "weighted_success": "667088454694879/1129336765227008"
+            }
+          ],
+          "proposal_TV_upper": "408/4225"
+        },
+        {
+          "actual_proposal_TV": "90440968292219196510884510619/6498209074054490634765625000000",
+          "exact_full_augmented_TV": "0",
+          "h": 8,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "106008797367687243525732774822940167/2718608709629782455269832153320312500",
+              "actual_unconditioned_TV": "990576247308431770288485924764764831/160354381850556745264883437500000000000",
+              "all_calls_TV_upper": "4239/8450",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "24/11156640625",
+              "ideal_law_sha256": "095254ae5a8fb03cdf836b733ce71faee8ac59142bba376e0fa197a5222e8188",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "523811e819b5b0ff9d50ff692833aea8172fa14a511aaa2a4bda3c065d9763e6",
+              "weighted_success": "26356026685546956063397/230308673437608741128192"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "1845555119895195081883117508699/48781666159777492095993475421174",
+              "actual_unconditioned_TV": "5436442556085270088564706574788645/207461685187269678234595763509788672",
+              "all_calls_TV_upper": "6189/8450",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "24/11156640625",
+              "ideal_law_sha256": "d0001831bb8604059d7b43c2891682b9bac9a2969757a26ebf95c8c85260fec6",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "95b82e92a6e6b66656741f2e0d7d6df5b9fac7efc6b052ad565e0e65cb08346c",
+              "weighted_success": "1010271192658113741633000970261/1683928581645195073372746678272"
+            }
+          ],
+          "proposal_TV_upper": "1632/4225"
+        }
+      ],
+      "law": "floor",
+      "lifts": 6,
+      "lumpability_rows": 72,
+      "must": [],
+      "name": "fresh_N5_remainder1",
+      "old_q_states": 3,
+      "ordered_index_settings": 1800,
+      "positive_lift": 6,
+      "reduction": "6",
+      "stationary": "uniform full P in each component; augmented pushforward uniform here because constant orbit sizes",
+      "unaugmented_obstruction": {
+        "P": [
+          1,
+          4,
+          2,
+          3,
+          0
+        ],
+        "P_prime": [
+          3,
+          0,
+          2,
+          1,
+          4
+        ],
+        "destination": [
+          2
+        ],
+        "probabilities": [
+          "144/169",
+          "283/338"
+        ],
+        "q": [
+          2
+        ]
+      },
+      "weight_classes": [
+        5,
+        6
+      ],
+      "word_counts": [
+        6,
+        5,
+        5,
+        5,
+        5
+      ],
+      "word_modulus": 26,
+      "zero_class_component_factor": 1,
+      "zero_completion_q": 0
+    },
+    {
+      "N": 5,
+      "U": [
+        2
+      ],
+      "augmented_component_sizes": [
+        12
+      ],
+      "augmented_states": 12,
+      "class_capacities": [
+        3,
+        1
+      ],
+      "completion_products": [
+        12,
+        48
+      ],
+      "completion_rows": [
+        {
+          "legal_body_counts": [
+            2,
+            4,
+            6
+          ],
+          "product": 48,
+          "q": [
+            2
+          ]
+        },
+        {
+          "legal_body_counts": [
+            2,
+            1,
+            6
+          ],
+          "product": 12,
+          "q": [
+            3
+          ]
+        },
+        {
+          "legal_body_counts": [
+            2,
+            1,
+            6
+          ],
+          "product": 12,
+          "q": [
+            4
+          ]
+        }
+      ],
+      "feasible_P": 72,
+      "free_positions": [
+        3,
+        3,
+        4
+      ],
+      "full_component_sizes": [
+        72
+      ],
+      "horizons": [
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 0,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "115/4428",
+              "actual_unconditioned_TV": "9445/2125764",
+              "all_calls_TV_upper": "1/12",
+              "conditioned_TV_upper": "3/4",
+              "distinct_positive_packets": 48,
+              "explicit_common_success_lower": "4394/4782969",
+              "ideal_law_sha256": "d49bcbad19ba1a3701a55ff5f85dace0cde076ea0e4ef3f6218382e81ddf01c0",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "a0956e6c3d623a8a3857820f0049d9fb561607b94a5a50658ce29448635063fc",
+              "weighted_success": "2132/19683"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "115/4428",
+              "actual_unconditioned_TV": "71115879110029/3294258113514384",
+              "all_calls_TV_upper": "1/4",
+              "conditioned_TV_upper": "729/1729",
+              "distinct_positive_packets": 48,
+              "explicit_common_success_lower": "4394/4782969",
+              "ideal_law_sha256": "9cb491f4edb217b7082a7606e606c7b62d1c8ad69a880c349ad5b9a214032daa",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "bfc85bbcd6c89bbe9b5c1c43162c043a7d9cb13d230e36525d0b9f3367d3ec05",
+              "weighted_success": "4436817218756/7625597484987"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        },
+        {
+          "actual_proposal_TV": "208/6075",
+          "exact_full_augmented_TV": "0",
+          "h": 1,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "2049721/70383060",
+              "actual_unconditioned_TV": "11012599/2582803260",
+              "all_calls_TV_upper": "1091/8100",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "4394/23914845",
+              "ideal_law_sha256": "bf7ec026b177f2866cef9119f4903bae0e7e72516492984dbbba26ec6514e1d7",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "32a66ec5f72725083e1b7b42b9252869fa3d0d205247f5dca49a2aaa1d631202",
+              "weighted_success": "521356/4782969"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "1470469219/51893525340",
+              "actual_unconditioned_TV": "84381686531688559/4002523607919976560",
+              "all_calls_TV_upper": "2441/8100",
+              "conditioned_TV_upper": "21969/43225",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "4394/23914845",
+              "ideal_law_sha256": "9374b8786a16f5cd3402b1ad376b2988e43908f4fde626bdfbd9d993c3db3b59",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "e2708364850fbba4c548e3ebad5d5cdd396ce3122eb40e30f00ae9836738c088",
+              "weighted_success": "1082478565578748/1853020188851841"
+            }
+          ],
+          "proposal_TV_upper": "104/2025"
+        },
+        {
+          "actual_proposal_TV": "4997248/110716875",
+          "exact_full_augmented_TV": "0",
+          "h": 2,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "1938853021/61378168500",
+              "actual_unconditioned_TV": "65846307433/15690529804500",
+              "all_calls_TV_upper": "1507/8100",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "4394/119574225",
+              "ideal_law_sha256": "7ab750a6b211e32236396e6657742baf3ead8750448833d422a64896c60c3a72",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "c433974ef88fa5bfeef3f26da1c2ffccf3608db9d4f15b7c142122f9c91df5cb",
+              "weighted_success": "127302868/1162261467"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "9618852895633/316224038650500",
+              "actual_unconditioned_TV": "512332569389672131633/24315330918113857602000",
+              "all_calls_TV_upper": "2857/8100",
+              "conditioned_TV_upper": "25713/43225",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "4394/119574225",
+              "ideal_law_sha256": "754146d44e287cb8dd0a3024ebaa8f2601547d2b88e37defbb6fe8aa96071d26",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "f396097653114f8b4174693f167e01c1e398aacb581694711092bc465f0ca43f",
+              "weighted_success": "263852371961370244/450283905890997363"
+            }
+          ],
+          "proposal_TV_upper": "208/2025"
+        },
+        {
+          "actual_proposal_TV": "106096055417890993961753327584/5565337581965757202606201171875",
+          "exact_full_augmented_TV": "0",
+          "h": 8,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "675695505984422906505942596719403/21853402778959969003944213867187500",
+              "actual_unconditioned_TV": "2776947640933945946080919091390977/788706285305990392936064575195312500",
+              "all_calls_TV_upper": "4003/8100",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "4394/1868347265625",
+              "ideal_law_sha256": "095254ae5a8fb03cdf836b733ce71faee8ac59142bba376e0fa197a5222e8188",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "ce634bacc92951b1943fdc4d1fd633d9412958b6abcf85f85d5f7deb1e4c26d0",
+              "weighted_success": "26521937120776306085972/239299329230617529590083"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "473883557179257091646106789682443617/16015781569561208719844656860351562500",
+              "actual_unconditioned_TV": "22392275792557574941168994153959506397712777/1222243898922481250642369133830980957031250000",
+              "all_calls_TV_upper": "5353/8100",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "4394/1868347265625",
+              "ideal_law_sha256": "d0001831bb8604059d7b43c2891682b9bac9a2969757a26ebf95c8c85260fec6",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "f20cca68157dae6edfe5496486f78e45372fddbecbfedbeb95516702a45fb074",
+              "weighted_success": "54736144935131221720957396967876/92709463147897837085761925410587"
+            }
+          ],
+          "proposal_TV_upper": "832/2025"
+        }
+      ],
+      "law": "floor",
+      "lifts": 6,
+      "lumpability_rows": 72,
+      "must": [],
+      "name": "fresh_N5_remainder2",
+      "old_q_states": 3,
+      "ordered_index_settings": 1800,
+      "positive_lift": 6,
+      "reduction": "6",
+      "stationary": "uniform full P in each component; augmented pushforward uniform here because constant orbit sizes",
+      "unaugmented_obstruction": {
+        "P": [
+          1,
+          4,
+          2,
+          3,
+          0
+        ],
+        "P_prime": [
+          3,
+          0,
+          2,
+          1,
+          4
+        ],
+        "destination": [
+          2
+        ],
+        "probabilities": [
+          "203/243",
+          "199/243"
+        ],
+        "q": [
+          2
+        ]
+      },
+      "weight_classes": [
+        5,
+        6
+      ],
+      "word_counts": [
+        6,
+        5,
+        6,
+        5,
+        5
+      ],
+      "word_modulus": 27,
+      "zero_class_component_factor": 1,
+      "zero_completion_q": 0
+    },
+    {
+      "N": 5,
+      "U": [
+        2
+      ],
+      "augmented_component_sizes": [
+        3
+      ],
+      "augmented_states": 3,
+      "class_capacities": [
+        4
+      ],
+      "completion_products": [
+        12,
+        48
+      ],
+      "completion_rows": [
+        {
+          "legal_body_counts": [
+            2,
+            4,
+            6
+          ],
+          "product": 48,
+          "q": [
+            2
+          ]
+        },
+        {
+          "legal_body_counts": [
+            2,
+            1,
+            6
+          ],
+          "product": 12,
+          "q": [
+            3
+          ]
+        },
+        {
+          "legal_body_counts": [
+            2,
+            1,
+            6
+          ],
+          "product": 12,
+          "q": [
+            4
+          ]
+        }
+      ],
+      "feasible_P": 72,
+      "free_positions": [
+        3,
+        3,
+        4
+      ],
+      "full_component_sizes": [
+        72
+      ],
+      "horizons": [
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 0,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "1/90",
+              "actual_unconditioned_TV": "1/810",
+              "all_calls_TV_upper": "1/30",
+              "conditioned_TV_upper": "3/10",
+              "distinct_positive_packets": 48,
+              "explicit_common_success_lower": "7/6480",
+              "ideal_law_sha256": "d49bcbad19ba1a3701a55ff5f85dace0cde076ea0e4ef3f6218382e81ddf01c0",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "23114ae2403022264a1fa80962c5ae76863ced5606d7f66b417128fc8b7bc2fb",
+              "weighted_success": "1/9"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "1/90",
+              "actual_unconditioned_TV": "1729/262440",
+              "all_calls_TV_upper": "1/10",
+              "conditioned_TV_upper": "1458/8645",
+              "distinct_positive_packets": 48,
+              "explicit_common_success_lower": "7/6480",
+              "ideal_law_sha256": "9cb491f4edb217b7082a7606e606c7b62d1c8ad69a880c349ad5b9a214032daa",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "3bd1a0c21ad35c96ec0578019589eea3bce7f689a0d44742682bf167d44ea421",
+              "weighted_success": "1729/2916"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        },
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 1,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "1/90",
+              "actual_unconditioned_TV": "1/810",
+              "all_calls_TV_upper": "1/30",
+              "conditioned_TV_upper": "3/10",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "7/32400",
+              "ideal_law_sha256": "bf7ec026b177f2866cef9119f4903bae0e7e72516492984dbbba26ec6514e1d7",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "1f6a052811a86ac253567f2af0a96b5f0859778ea7f5226b7bde6da24fbb2d77",
+              "weighted_success": "1/9"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "1/90",
+              "actual_unconditioned_TV": "1729/262440",
+              "all_calls_TV_upper": "1/10",
+              "conditioned_TV_upper": "1458/8645",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "7/32400",
+              "ideal_law_sha256": "9374b8786a16f5cd3402b1ad376b2988e43908f4fde626bdfbd9d993c3db3b59",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "c4d0964414677ea336ec7229cdb097aef301f0247d403ceedcbe898e81d61632",
+              "weighted_success": "1729/2916"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        },
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 2,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "1/90",
+              "actual_unconditioned_TV": "1/810",
+              "all_calls_TV_upper": "1/30",
+              "conditioned_TV_upper": "3/10",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "7/162000",
+              "ideal_law_sha256": "7ab750a6b211e32236396e6657742baf3ead8750448833d422a64896c60c3a72",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "a54d61b468a0d57e12284b866d27703961a1aa15a8f1470a69c6b16617278126",
+              "weighted_success": "1/9"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "1/90",
+              "actual_unconditioned_TV": "1729/262440",
+              "all_calls_TV_upper": "1/10",
+              "conditioned_TV_upper": "1458/8645",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "7/162000",
+              "ideal_law_sha256": "754146d44e287cb8dd0a3024ebaa8f2601547d2b88e37defbb6fe8aa96071d26",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "3753628fc31fb3e6692cc6f83dda56d54b9d19de6158aac494bee51ea0423eeb",
+              "weighted_success": "1729/2916"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        },
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 8,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "1/90",
+              "actual_unconditioned_TV": "1/810",
+              "all_calls_TV_upper": "1/30",
+              "conditioned_TV_upper": "3/10",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "7/2531250000",
+              "ideal_law_sha256": "095254ae5a8fb03cdf836b733ce71faee8ac59142bba376e0fa197a5222e8188",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "049c8c1f6443614c87cde32bf8654fcb734eead0536ad6c6a9e381cbd3786e3b",
+              "weighted_success": "1/9"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "1/90",
+              "actual_unconditioned_TV": "1729/262440",
+              "all_calls_TV_upper": "1/10",
+              "conditioned_TV_upper": "1458/8645",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "7/2531250000",
+              "ideal_law_sha256": "d0001831bb8604059d7b43c2891682b9bac9a2969757a26ebf95c8c85260fec6",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "f095114ec89a4aa4dfe87851f3ab3a40fa1d337ce0e7fcda163e255f20e13700",
+              "weighted_success": "1729/2916"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        }
+      ],
+      "law": "floor",
+      "lifts": 24,
+      "lumpability_rows": 72,
+      "must": [],
+      "name": "fresh_N5_equal",
+      "old_q_states": 3,
+      "ordered_index_settings": 1800,
+      "positive_lift": 24,
+      "reduction": "24",
+      "stationary": "uniform full P in each component; augmented pushforward uniform here because constant orbit sizes",
+      "unaugmented_obstruction": null,
+      "weight_classes": [
+        6
+      ],
+      "word_counts": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "word_modulus": 30,
+      "zero_class_component_factor": 1,
+      "zero_completion_q": 0
+    },
+    {
+      "N": 5,
+      "U": [
+        0,
+        1,
+        2
+      ],
+      "augmented_component_sizes": [
+        1,
+        1
+      ],
+      "augmented_states": 2,
+      "class_capacities": [
+        2,
+        0
+      ],
+      "completion_products": [
+        1
+      ],
+      "completion_rows": [
+        {
+          "legal_body_counts": [
+            1,
+            1,
+            1
+          ],
+          "product": 1,
+          "q": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "legal_body_counts": [
+            1,
+            1,
+            1
+          ],
+          "product": 1,
+          "q": [
+            1,
+            2,
+            0
+          ]
+        }
+      ],
+      "feasible_P": 4,
+      "free_positions": [
+        2,
+        3,
+        3
+      ],
+      "full_component_sizes": [
+        2,
+        2
+      ],
+      "horizons": [
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 0,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "53/6084",
+              "all_calls_TV_upper": "2/39",
+              "conditioned_TV_upper": "104/243",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "2/169",
+              "ideal_law_sha256": "f97a53f22e727282e1fa147db8a283066ffab909ce7995eb465c3f8ce78c077c",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "c703ef14517df0d3cd1ac7e45c91a7d8ef14d8ed71e15413624519f6d56a2133",
+              "weighted_success": "81/676"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "5377698665/225199600704",
+              "all_calls_TV_upper": "2/13",
+              "conditioned_TV_upper": "47525504/160351569",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "2/169",
+              "ideal_law_sha256": "7f9a33dd9ef974c558c5a972b7c223d1bc3d2389cb4dd45417e7ef6c85141ae4",
+              "ideal_success": "361/729",
+              "weighted_law_sha256": "f4a823343b2b2ab5802e93c8255e2833c0823c5afa2543c2310a806a814b5cc8",
+              "weighted_success": "160351569/308915776"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        },
+        {
+          "actual_proposal_TV": "51/8450",
+          "exact_full_augmented_TV": "0",
+          "h": 1,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "53/6084",
+              "all_calls_TV_upper": "1262/12675",
+              "conditioned_TV_upper": "5048/6075",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "2/845",
+              "ideal_law_sha256": "f97a53f22e727282e1fa147db8a283066ffab909ce7995eb465c3f8ce78c077c",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "c703ef14517df0d3cd1ac7e45c91a7d8ef14d8ed71e15413624519f6d56a2133",
+              "weighted_success": "81/676"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "5377698665/225199600704",
+              "all_calls_TV_upper": "854/4225",
+              "conditioned_TV_upper": "223004288/572684175",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "2/845",
+              "ideal_law_sha256": "7f9a33dd9ef974c558c5a972b7c223d1bc3d2389cb4dd45417e7ef6c85141ae4",
+              "ideal_success": "361/729",
+              "weighted_law_sha256": "f4a823343b2b2ab5802e93c8255e2833c0823c5afa2543c2310a806a814b5cc8",
+              "weighted_success": "160351569/308915776"
+            }
+          ],
+          "proposal_TV_upper": "204/4225"
+        },
+        {
+          "actual_proposal_TV": "364599/35701250",
+          "exact_full_augmented_TV": "0",
+          "h": 2,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "53/6084",
+              "all_calls_TV_upper": "1874/12675",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "2/4225",
+              "ideal_law_sha256": "f97a53f22e727282e1fa147db8a283066ffab909ce7995eb465c3f8ce78c077c",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "c703ef14517df0d3cd1ac7e45c91a7d8ef14d8ed71e15413624519f6d56a2133",
+              "weighted_success": "81/676"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "5377698665/225199600704",
+              "all_calls_TV_upper": "1058/4225",
+              "conditioned_TV_upper": "1933922432/4008789225",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "2/4225",
+              "ideal_law_sha256": "7f9a33dd9ef974c558c5a972b7c223d1bc3d2389cb4dd45417e7ef6c85141ae4",
+              "ideal_success": "361/729",
+              "weighted_law_sha256": "f4a823343b2b2ab5802e93c8255e2833c0823c5afa2543c2310a806a814b5cc8",
+              "weighted_success": "160351569/308915776"
+            }
+          ],
+          "proposal_TV_upper": "408/4225"
+        },
+        {
+          "actual_proposal_TV": "3043140248951087787086658399/203069033564202832336425781250",
+          "exact_full_augmented_TV": "0",
+          "h": 8,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "53/6084",
+              "all_calls_TV_upper": "5546/12675",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "2/66015625",
+              "ideal_law_sha256": "f97a53f22e727282e1fa147db8a283066ffab909ce7995eb465c3f8ce78c077c",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "c703ef14517df0d3cd1ac7e45c91a7d8ef14d8ed71e15413624519f6d56a2133",
+              "weighted_success": "81/676"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "5377698665/225199600704",
+              "all_calls_TV_upper": "2282/4225",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "2/66015625",
+              "ideal_law_sha256": "7f9a33dd9ef974c558c5a972b7c223d1bc3d2389cb4dd45417e7ef6c85141ae4",
+              "ideal_success": "361/729",
+              "weighted_law_sha256": "f4a823343b2b2ab5802e93c8255e2833c0823c5afa2543c2310a806a814b5cc8",
+              "weighted_success": "160351569/308915776"
+            }
+          ],
+          "proposal_TV_upper": "1632/4225"
+        }
+      ],
+      "law": "floor",
+      "lifts": 2,
+      "lumpability_rows": 4,
+      "must": [],
+      "name": "fresh_N5_disconnected",
+      "old_q_states": 2,
+      "ordered_index_settings": 100,
+      "positive_lift": 2,
+      "reduction": "2",
+      "stationary": "uniform full P in each component; augmented pushforward uniform here because constant orbit sizes",
+      "unaugmented_obstruction": null,
+      "weight_classes": [
+        5,
+        6
+      ],
+      "word_counts": [
+        6,
+        5,
+        5,
+        5,
+        5
+      ],
+      "word_modulus": 26,
+      "zero_class_component_factor": 1,
+      "zero_completion_q": 0
+    },
+    {
+      "N": 6,
+      "U": [
+        2
+      ],
+      "augmented_component_sizes": [
+        15
+      ],
+      "augmented_states": 15,
+      "class_capacities": [
+        4,
+        1
+      ],
+      "completion_products": [
+        12,
+        48
+      ],
+      "completion_rows": [
+        {
+          "legal_body_counts": [
+            2,
+            4,
+            6
+          ],
+          "product": 48,
+          "q": [
+            2
+          ]
+        },
+        {
+          "legal_body_counts": [
+            2,
+            1,
+            6
+          ],
+          "product": 12,
+          "q": [
+            3
+          ]
+        },
+        {
+          "legal_body_counts": [
+            2,
+            1,
+            6
+          ],
+          "product": 12,
+          "q": [
+            4
+          ]
+        }
+      ],
+      "feasible_P": 360,
+      "free_positions": [
+        3,
+        3,
+        4
+      ],
+      "full_component_sizes": [
+        360
+      ],
+      "horizons": [
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 0,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "506/22587",
+              "actual_unconditioned_TV": "74371681/7987533129",
+              "all_calls_TV_upper": "17/124",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 48,
+              "explicit_common_success_lower": "23625000/27512614111",
+              "ideal_law_sha256": "d49bcbad19ba1a3701a55ff5f85dace0cde076ea0e4ef3f6218382e81ddf01c0",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "6f98a4b34a7e85e71c7b76f30f092ad19286b84b92e086767fbc70f0c1bd8162",
+              "weighted_success": "90348000/887503681"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "506/22587",
+              "actual_unconditioned_TV": "2524963662269641000360451795359/84255534711244900405049110807248",
+              "all_calls_TV_upper": "51/124",
+              "conditioned_TV_upper": "37179/53599",
+              "distinct_positive_packets": 48,
+              "explicit_common_success_lower": "23625000/27512614111",
+              "ideal_law_sha256": "9cb491f4edb217b7082a7606e606c7b62d1c8ad69a880c349ad5b9a214032daa",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "ac2bc23de43ff6c8d817117fab43781377642e19aaf9107fc2af2ac7ea0e4ec8",
+              "weighted_success": "396013932776546614724796000/699053619999045038539170241"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        },
+        {
+          "actual_proposal_TV": "244/8649",
+          "exact_full_augmented_TV": "0",
+          "h": 1,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "403577641/17556739578",
+              "actual_unconditioned_TV": "1094052442097/138168348065442",
+              "all_calls_TV_upper": "1567/8649",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "3937500/27512614111",
+              "ideal_law_sha256": "69a1b451d5f2e8bc71805033e74ec21a79c1a8bcdd2aa2cd82ae30b7804a940c",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "62e62a4e2f4bdfb5b611a0ca1d790aac5bff5a1943eaa4cfa1830f39b46498c6",
+              "weighted_success": "88098334800/852891037441"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "11798303798816237/532039307599686726",
+              "actual_unconditioned_TV": "14591317333158669572963202073618393/546544589788167857702452319528915964",
+              "all_calls_TV_upper": "7877/17298",
+              "conditioned_TV_upper": "1276074/1661569",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "3937500/27512614111",
+              "ideal_law_sha256": "51a6b3d3db33e221abbba6f05f5a2069728b8af3e748acee0205b43cf173a8a3",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "22f333a680887ba53fdfec465c20317dd1194a891b8ad4d114a1f052fc8e5f24",
+              "weighted_success": "383221898063111913852988292400/671790528819082282036142601601"
+            }
+          ],
+          "proposal_TV_upper": "1525/34596"
+        },
+        {
+          "actual_proposal_TV": "95258/2413071",
+          "exact_full_augmented_TV": "0",
+          "h": 2,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "17545104430013/717400442578104",
+              "actual_unconditioned_TV": "5471527001448097/796678694945338572",
+              "all_calls_TV_upper": "7793/34596",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "656250/27512614111",
+              "ideal_law_sha256": "bc2b953099491149a6485312bc91c61545391c7f52b54e14a39fd50731cb1fa7",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "a450e585c320c90eca8f575a4dfebb5d4284f9e7e45dee310bf8ef88e0f2d9d4",
+              "weighted_success": "85710925039200/819628286980801"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "235017783081782379233/10800731007095643812844",
+              "actual_unconditioned_TV": "56091700529724382314662145072242116931/2363532078538931900634255055802797086318",
+              "all_calls_TV_upper": "17279/34596",
+              "conditioned_TV_upper": "1399599/1661569",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "656250/27512614111",
+              "ideal_law_sha256": "c77ce99342f401bb79d496a9658cffc5b04a792a0d09620e95238b8ad363bec5",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "eda0d7e20ce19355c7e863549bb97d8cba21c55b04cf688b31a42061767782f8",
+              "weighted_success": "370459258669822607088045782853600/645590698195138073036733040138561"
+            }
+          ],
+          "proposal_TV_upper": "1525/17298"
+        },
+        {
+          "actual_proposal_TV": "85952313425095645741350815145553/4008087061862414923179009722982528",
+          "exact_full_augmented_TV": "0",
+          "h": 8,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "5024794120816345873424575660843687/168590210746658256291787571072291328",
+              "actual_unconditioned_TV": "2860699154806156791522475974729695136799/680697238619212387382665456071205560859584",
+              "all_calls_TV_upper": "16943/34596",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "109375/213938087327136",
+              "ideal_law_sha256": "1a812e9978329034c005592687b2ba73a8a5223dcb9e3e998eb9d9f3fffb8cac",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "5cdff501731540344c871e89f1371c49c1f96669718169f9c46f0638ad05fdab",
+              "weighted_success": "70369910336149788091761921631200/645590698195138073036733040138561"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "1067208017837845278977084808486469172628427/51351543828707307954804306005759417050808832",
+              "actual_unconditioned_TV": "7573845523358333835941675219737705228487835217217502065806399/463242137951221244185343838191294641193929780506212280944142336",
+              "all_calls_TV_upper": "26429/34596",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "109375/213938087327136",
+              "ideal_law_sha256": "82663c5445f6ba8b3e0c36ffc4127745c6f6ec87049b8b84396da621ec555dcf",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "94ef65d165b827774ea4d8c58f18a4f2d345fb3a683277ed72331a256295e60a",
+              "weighted_success": "297749112247279904831135870687096994648957235989600/508507766528375922442969666478706045897328683433921"
+            }
+          ],
+          "proposal_TV_upper": "3050/8649"
+        }
+      ],
+      "law": "floor",
+      "lifts": 24,
+      "lumpability_rows": 360,
+      "must": [],
+      "name": "fresh_N6_remainder1",
+      "old_q_states": 3,
+      "ordered_index_settings": 12960,
+      "positive_lift": 24,
+      "reduction": "24",
+      "stationary": "uniform full P in each component; augmented pushforward uniform here because constant orbit sizes",
+      "unaugmented_obstruction": {
+        "P": [
+          1,
+          5,
+          2,
+          4,
+          3,
+          0
+        ],
+        "P_prime": [
+          3,
+          0,
+          2,
+          1,
+          4,
+          5
+        ],
+        "destination": [
+          2
+        ],
+        "probabilities": [
+          "861/961",
+          "851/961"
+        ],
+        "q": [
+          2
+        ]
+      },
+      "weight_classes": [
+        5,
+        6
+      ],
+      "word_counts": [
+        6,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "word_modulus": 31,
+      "zero_class_component_factor": 1,
+      "zero_completion_q": 0
+    },
+    {
+      "N": 6,
+      "U": [
+        2
+      ],
+      "augmented_component_sizes": [
+        30
+      ],
+      "augmented_states": 30,
+      "class_capacities": [
+        3,
+        2
+      ],
+      "completion_products": [
+        12,
+        48
+      ],
+      "completion_rows": [
+        {
+          "legal_body_counts": [
+            2,
+            4,
+            6
+          ],
+          "product": 48,
+          "q": [
+            2
+          ]
+        },
+        {
+          "legal_body_counts": [
+            2,
+            1,
+            6
+          ],
+          "product": 12,
+          "q": [
+            3
+          ]
+        },
+        {
+          "legal_body_counts": [
+            2,
+            1,
+            6
+          ],
+          "product": 12,
+          "q": [
+            4
+          ]
+        }
+      ],
+      "feasible_P": 360,
+      "free_positions": [
+        3,
+        3,
+        4
+      ],
+      "full_component_sizes": [
+        360
+      ],
+      "horizons": [
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 0,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "5/147",
+              "actual_unconditioned_TV": "9265/1769472",
+              "all_calls_TV_upper": "1/16",
+              "conditioned_TV_upper": "9/16",
+              "distinct_positive_packets": 48,
+              "explicit_common_success_lower": "125/131072",
+              "ideal_law_sha256": "d49bcbad19ba1a3701a55ff5f85dace0cde076ea0e4ef3f6218382e81ddf01c0",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "3fea43b263aa5f4b83ce47dc9914717e06b7cdd2de6e3b3d0a76ce1d38baf822",
+              "weighted_success": "441/4096"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "5/147",
+              "actual_unconditioned_TV": "13982929738505/601157982486528",
+              "all_calls_TV_upper": "3/16",
+              "conditioned_TV_upper": "2187/6916",
+              "distinct_positive_packets": 48,
+              "explicit_common_success_lower": "125/131072",
+              "ideal_law_sha256": "9cb491f4edb217b7082a7606e606c7b62d1c8ad69a880c349ad5b9a214032daa",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "7941422b873717e42eaf17af6d0ae1168a1ed7086ce644d9ff901bf8205c828c",
+              "weighted_success": "40190915583/68719476736"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        },
+        {
+          "actual_proposal_TV": "83/2304",
+          "exact_full_augmented_TV": "0",
+          "h": 1,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "859597/24640956",
+              "actual_unconditioned_TV": "9748367/2038431744",
+              "all_calls_TV_upper": "67/576",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "125/786432",
+              "ideal_law_sha256": "69a1b451d5f2e8bc71805033e74ec21a79c1a8bcdd2aa2cd82ae30b7804a940c",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "57fcdd77d7a971a0fcd0dfa09cc31313591df8167ae196f58dc74e136ca5f3fb",
+              "weighted_success": "228157/2097152"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "11247074179333/318866932483884",
+              "actual_unconditioned_TV": "63925004211705497/2770135983297921024",
+              "all_calls_TV_upper": "139/576",
+              "conditioned_TV_upper": "11259/27664",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "125/786432",
+              "ideal_law_sha256": "51a6b3d3db33e221abbba6f05f5a2069728b8af3e748acee0205b43cf173a8a3",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "0b4c1926a831a3cdc78504143ebaef1e94d5027f85da9cc2fd2ee67c9bff50e4",
+              "weighted_success": "20667301179511/35184372088832"
+            }
+          ],
+          "proposal_TV_upper": "31/576"
+        },
+        {
+          "actual_proposal_TV": "221681/5308416",
+          "exact_full_augmented_TV": "0",
+          "h": 2,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "648066721/19087676568",
+              "actual_unconditioned_TV": "3384001843/782757789696",
+              "all_calls_TV_upper": "49/288",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "125/4718592",
+              "ideal_law_sha256": "bc2b953099491149a6485312bc91c61545391c7f52b54e14a39fd50731cb1fa7",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "4f6a735ffa19a61b27b9f18a1def2be9a3037a37320b2415f3ae427a01a6efa8",
+              "weighted_success": "29456291/268435456"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "8517779261567149/245773818929715192",
+              "actual_unconditioned_TV": "7776971780084608423/354577405862133891072",
+              "all_calls_TV_upper": "85/288",
+              "conditioned_TV_upper": "6885/13832",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "125/4718592",
+              "ideal_law_sha256": "c77ce99342f401bb79d496a9658cffc5b04a792a0d09620e95238b8ad363bec5",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "57639244f4b9d048968ee8b768eaea384507ebf6e51a7b4ebb2a8fb22abf9de9",
+              "weighted_success": "2654964093376553/4503599627370496"
+            }
+          ],
+          "proposal_TV_upper": "31/288"
+        },
+        {
+          "actual_proposal_TV": "154228520576814714333328489/5646733123551136024526585856",
+          "exact_full_augmented_TV": "0",
+          "h": 8,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "42123200072575587873942914161/1500692711659358803400525640192",
+              "actual_unconditioned_TV": "22085750584595779216350650137/5139781972014545145880199036928",
+              "all_calls_TV_upper": "71/144",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "125/220150628352",
+              "ideal_law_sha256": "1a812e9978329034c005592687b2ba73a8a5223dcb9e3e998eb9d9f3fffb8cac",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "7347a5668938e1a3d971c524d95fccfdb8d1b1163ce09d02d404a8e18454f009",
+              "weighted_success": "546011701757126061267899/4835703278458516698824704"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "515767322699183405575649244306880789/19007480143505400629697361918740331008",
+              "actual_unconditioned_TV": "259068490299504456292921981525977264521/13969459638657824606777744717216351256576",
+              "all_calls_TV_upper": "89/144",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "125/220150628352",
+              "ideal_law_sha256": "82663c5445f6ba8b3e0c36ffc4127745c6f6ec87049b8b84396da621ec555dcf",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "f738babdde9e29cc10ff584092d7492fc97955a3a35ad192039cf3fe3775ade6",
+              "weighted_success": "48409741375076070578258392518257/81129638414606681695789005144064"
+            }
+          ],
+          "proposal_TV_upper": "31/72"
+        }
+      ],
+      "law": "floor",
+      "lifts": 12,
+      "lumpability_rows": 360,
+      "must": [],
+      "name": "fresh_N6_remainder2",
+      "old_q_states": 3,
+      "ordered_index_settings": 12960,
+      "positive_lift": 12,
+      "reduction": "12",
+      "stationary": "uniform full P in each component; augmented pushforward uniform here because constant orbit sizes",
+      "unaugmented_obstruction": {
+        "P": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          4
+        ],
+        "P_prime": [
+          0,
+          1,
+          2,
+          4,
+          3,
+          5
+        ],
+        "destination": [
+          3
+        ],
+        "probabilities": [
+          "15/256",
+          "25/512"
+        ],
+        "q": [
+          2
+        ]
+      },
+      "weight_classes": [
+        5,
+        6
+      ],
+      "word_counts": [
+        6,
+        5,
+        5,
+        6,
+        5,
+        5
+      ],
+      "word_modulus": 32,
+      "zero_class_component_factor": 1,
+      "zero_completion_q": 0
+    },
+    {
+      "N": 6,
+      "U": [
+        2
+      ],
+      "augmented_component_sizes": [
+        3
+      ],
+      "augmented_states": 3,
+      "class_capacities": [
+        5
+      ],
+      "completion_products": [
+        12,
+        48
+      ],
+      "completion_rows": [
+        {
+          "legal_body_counts": [
+            2,
+            4,
+            6
+          ],
+          "product": 48,
+          "q": [
+            2
+          ]
+        },
+        {
+          "legal_body_counts": [
+            2,
+            1,
+            6
+          ],
+          "product": 12,
+          "q": [
+            3
+          ]
+        },
+        {
+          "legal_body_counts": [
+            2,
+            1,
+            6
+          ],
+          "product": 12,
+          "q": [
+            4
+          ]
+        }
+      ],
+      "feasible_P": 360,
+      "free_positions": [
+        3,
+        3,
+        4
+      ],
+      "full_component_sizes": [
+        360
+      ],
+      "horizons": [
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 0,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "0",
+              "all_calls_TV_upper": "0",
+              "conditioned_TV_upper": "0",
+              "distinct_positive_packets": 48,
+              "explicit_common_success_lower": "1/864",
+              "ideal_law_sha256": "d49bcbad19ba1a3701a55ff5f85dace0cde076ea0e4ef3f6218382e81ddf01c0",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "d49bcbad19ba1a3701a55ff5f85dace0cde076ea0e4ef3f6218382e81ddf01c0",
+              "weighted_success": "1/9"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "0",
+              "all_calls_TV_upper": "0",
+              "conditioned_TV_upper": "0",
+              "distinct_positive_packets": 48,
+              "explicit_common_success_lower": "1/864",
+              "ideal_law_sha256": "9cb491f4edb217b7082a7606e606c7b62d1c8ad69a880c349ad5b9a214032daa",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "9cb491f4edb217b7082a7606e606c7b62d1c8ad69a880c349ad5b9a214032daa",
+              "weighted_success": "1729/2916"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        },
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 1,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "0",
+              "all_calls_TV_upper": "0",
+              "conditioned_TV_upper": "0",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "1/5184",
+              "ideal_law_sha256": "69a1b451d5f2e8bc71805033e74ec21a79c1a8bcdd2aa2cd82ae30b7804a940c",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "69a1b451d5f2e8bc71805033e74ec21a79c1a8bcdd2aa2cd82ae30b7804a940c",
+              "weighted_success": "1/9"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "0",
+              "all_calls_TV_upper": "0",
+              "conditioned_TV_upper": "0",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "1/5184",
+              "ideal_law_sha256": "51a6b3d3db33e221abbba6f05f5a2069728b8af3e748acee0205b43cf173a8a3",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "51a6b3d3db33e221abbba6f05f5a2069728b8af3e748acee0205b43cf173a8a3",
+              "weighted_success": "1729/2916"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        },
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 2,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "0",
+              "all_calls_TV_upper": "0",
+              "conditioned_TV_upper": "0",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "1/31104",
+              "ideal_law_sha256": "bc2b953099491149a6485312bc91c61545391c7f52b54e14a39fd50731cb1fa7",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "bc2b953099491149a6485312bc91c61545391c7f52b54e14a39fd50731cb1fa7",
+              "weighted_success": "1/9"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "0",
+              "all_calls_TV_upper": "0",
+              "conditioned_TV_upper": "0",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "1/31104",
+              "ideal_law_sha256": "c77ce99342f401bb79d496a9658cffc5b04a792a0d09620e95238b8ad363bec5",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "c77ce99342f401bb79d496a9658cffc5b04a792a0d09620e95238b8ad363bec5",
+              "weighted_success": "1729/2916"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        },
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 8,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "0",
+              "all_calls_TV_upper": "0",
+              "conditioned_TV_upper": "0",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "1/1451188224",
+              "ideal_law_sha256": "1a812e9978329034c005592687b2ba73a8a5223dcb9e3e998eb9d9f3fffb8cac",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "1a812e9978329034c005592687b2ba73a8a5223dcb9e3e998eb9d9f3fffb8cac",
+              "weighted_success": "1/9"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "0",
+              "all_calls_TV_upper": "0",
+              "conditioned_TV_upper": "0",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "1/1451188224",
+              "ideal_law_sha256": "82663c5445f6ba8b3e0c36ffc4127745c6f6ec87049b8b84396da621ec555dcf",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "82663c5445f6ba8b3e0c36ffc4127745c6f6ec87049b8b84396da621ec555dcf",
+              "weighted_success": "1729/2916"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        }
+      ],
+      "law": "floor",
+      "lifts": 120,
+      "lumpability_rows": 360,
+      "must": [],
+      "name": "fresh_N6_equal",
+      "old_q_states": 3,
+      "ordered_index_settings": 12960,
+      "positive_lift": 120,
+      "reduction": "120",
+      "stationary": "uniform full P in each component; augmented pushforward uniform here because constant orbit sizes",
+      "unaugmented_obstruction": null,
+      "weight_classes": [
+        6
+      ],
+      "word_counts": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "word_modulus": 36,
+      "zero_class_component_factor": 1,
+      "zero_completion_q": 0
+    },
+    {
+      "N": 6,
+      "U": [
+        0,
+        1,
+        2
+      ],
+      "augmented_component_sizes": [
+        1,
+        1
+      ],
+      "augmented_states": 2,
+      "class_capacities": [
+        3,
+        0
+      ],
+      "completion_products": [
+        1
+      ],
+      "completion_rows": [
+        {
+          "legal_body_counts": [
+            1,
+            1,
+            1
+          ],
+          "product": 1,
+          "q": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "legal_body_counts": [
+            1,
+            1,
+            1
+          ],
+          "product": 1,
+          "q": [
+            1,
+            2,
+            0
+          ]
+        }
+      ],
+      "feasible_P": 12,
+      "free_positions": [
+        2,
+        3,
+        3
+      ],
+      "full_component_sizes": [
+        6,
+        6
+      ],
+      "horizons": [
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 0,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "2483/268119",
+              "all_calls_TV_upper": "17/186",
+              "conditioned_TV_upper": "16337/21516",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "337500/28629151",
+              "ideal_law_sha256": "f97a53f22e727282e1fa147db8a283066ffab909ce7995eb465c3f8ce78c077c",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "5d184d62b56ccfcb4a3a443443b590e4e1fbec511a01c694e5e968d3d9c671e5",
+              "weighted_success": "3586/29791"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "486375378567803/19274484555129159",
+              "all_calls_TV_upper": "17/62",
+              "conditioned_TV_upper": "14499147636497/27520106937092",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "337500/28629151",
+              "ideal_law_sha256": "7f9a33dd9ef974c558c5a972b7c223d1bc3d2389cb4dd45417e7ef6c85141ae4",
+              "ideal_success": "361/729",
+              "weighted_law_sha256": "222fdca36fbe39ceb01925c7a14a0bc82e7b5e0db205c7d4e63edf28cac63935",
+              "weighted_success": "13760053468546/26439622160671"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        },
+        {
+          "actual_proposal_TV": "61/5766",
+          "exact_full_augmented_TV": "0",
+          "h": 1,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "2483/268119",
+              "all_calls_TV_upper": "4687/34596",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "56250/28629151",
+              "ideal_law_sha256": "f97a53f22e727282e1fa147db8a283066ffab909ce7995eb465c3f8ce78c077c",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "5d184d62b56ccfcb4a3a443443b590e4e1fbec511a01c694e5e968d3d9c671e5",
+              "weighted_success": "3586/29791"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "486375378567803/19274484555129159",
+              "all_calls_TV_upper": "11011/34596",
+              "conditioned_TV_upper": "3934303817873/6433271751528",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "56250/28629151",
+              "ideal_law_sha256": "7f9a33dd9ef974c558c5a972b7c223d1bc3d2389cb4dd45417e7ef6c85141ae4",
+              "ideal_success": "361/729",
+              "weighted_law_sha256": "222fdca36fbe39ceb01925c7a14a0bc82e7b5e0db205c7d4e63edf28cac63935",
+              "weighted_success": "13760053468546/26439622160671"
+            }
+          ],
+          "proposal_TV_upper": "1525/34596"
+        },
+        {
+          "actual_proposal_TV": "414068/24935067",
+          "exact_full_augmented_TV": "0",
+          "h": 2,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "2483/268119",
+              "all_calls_TV_upper": "1553/8649",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "9375/28629151",
+              "ideal_law_sha256": "f97a53f22e727282e1fa147db8a283066ffab909ce7995eb465c3f8ce78c077c",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "5d184d62b56ccfcb4a3a443443b590e4e1fbec511a01c694e5e968d3d9c671e5",
+              "weighted_success": "3586/29791"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "486375378567803/19274484555129159",
+              "all_calls_TV_upper": "3134/8649",
+              "conditioned_TV_upper": "43112266311937/61920240608457",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "9375/28629151",
+              "ideal_law_sha256": "7f9a33dd9ef974c558c5a972b7c223d1bc3d2389cb4dd45417e7ef6c85141ae4",
+              "ideal_success": "361/729",
+              "weighted_law_sha256": "222fdca36fbe39ceb01925c7a14a0bc82e7b5e0db205c7d4e63edf28cac63935",
+              "weighted_success": "13760053468546/26439622160671"
+            }
+          ],
+          "proposal_TV_upper": "1525/17298"
+        },
+        {
+          "actual_proposal_TV": "33558207135188274482073840991/1832687271084780486135806914944",
+          "exact_full_augmented_TV": "0",
+          "h": 8,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "2483/268119",
+              "all_calls_TV_upper": "7681/17298",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "3125/445240556352",
+              "ideal_law_sha256": "f97a53f22e727282e1fa147db8a283066ffab909ce7995eb465c3f8ce78c077c",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "5d184d62b56ccfcb4a3a443443b590e4e1fbec511a01c694e5e968d3d9c671e5",
+              "weighted_success": "3586/29791"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "486375378567803/19274484555129159",
+              "all_calls_TV_upper": "10843/17298",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "3125/445240556352",
+              "ideal_law_sha256": "7f9a33dd9ef974c558c5a972b7c223d1bc3d2389cb4dd45417e7ef6c85141ae4",
+              "ideal_success": "361/729",
+              "weighted_law_sha256": "222fdca36fbe39ceb01925c7a14a0bc82e7b5e0db205c7d4e63edf28cac63935",
+              "weighted_success": "13760053468546/26439622160671"
+            }
+          ],
+          "proposal_TV_upper": "3050/8649"
+        }
+      ],
+      "law": "floor",
+      "lifts": 6,
+      "lumpability_rows": 12,
+      "must": [],
+      "name": "fresh_N6_disconnected",
+      "old_q_states": 2,
+      "ordered_index_settings": 432,
+      "positive_lift": 6,
+      "reduction": "6",
+      "stationary": "uniform full P in each component; augmented pushforward uniform here because constant orbit sizes",
+      "unaugmented_obstruction": null,
+      "weight_classes": [
+        5,
+        6
+      ],
+      "word_counts": [
+        6,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "word_modulus": 31,
+      "zero_class_component_factor": 1,
+      "zero_completion_q": 0
+    },
+    {
+      "N": 5,
+      "U": [
+        0,
+        1
+      ],
+      "augmented_component_sizes": [
+        6
+      ],
+      "augmented_states": 6,
+      "class_capacities": [
+        2,
+        1
+      ],
+      "completion_products": [
+        4
+      ],
+      "completion_rows": [
+        {
+          "legal_body_counts": [
+            2,
+            2
+          ],
+          "product": 4,
+          "q": [
+            0,
+            1
+          ]
+        },
+        {
+          "legal_body_counts": [
+            2,
+            2
+          ],
+          "product": 4,
+          "q": [
+            0,
+            2
+          ]
+        }
+      ],
+      "feasible_P": 12,
+      "free_positions": [
+        2,
+        2
+      ],
+      "full_component_sizes": [
+        12
+      ],
+      "horizons": [
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 0,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "0",
+              "all_calls_TV_upper": "0",
+              "conditioned_TV_upper": "0",
+              "distinct_positive_packets": 4,
+              "explicit_common_success_lower": "1/4",
+              "ideal_law_sha256": "4334392e1772c98f9405ca83594508a19c9072daaf898547a5f01c5248e9cc5a",
+              "ideal_success": "1",
+              "weighted_law_sha256": "4334392e1772c98f9405ca83594508a19c9072daaf898547a5f01c5248e9cc5a",
+              "weighted_success": "1"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "0",
+              "all_calls_TV_upper": "0",
+              "conditioned_TV_upper": "0",
+              "distinct_positive_packets": 4,
+              "explicit_common_success_lower": "1/4",
+              "ideal_law_sha256": "4334392e1772c98f9405ca83594508a19c9072daaf898547a5f01c5248e9cc5a",
+              "ideal_success": "1",
+              "weighted_law_sha256": "4334392e1772c98f9405ca83594508a19c9072daaf898547a5f01c5248e9cc5a",
+              "weighted_success": "1"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        },
+        {
+          "actual_proposal_TV": "261/9800",
+          "exact_full_augmented_TV": "0",
+          "h": 1,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "17/4900",
+              "actual_unconditioned_TV": "17/4900",
+              "all_calls_TV_upper": "261/4900",
+              "conditioned_TV_upper": "261/4900",
+              "distinct_positive_packets": 8,
+              "explicit_common_success_lower": "1/20",
+              "ideal_law_sha256": "67baf2e5dfbcbf93a1998013d626d90f1eb66a12fefde698c9ec9cc6b367fe5c",
+              "ideal_success": "1",
+              "weighted_law_sha256": "66634637a8f7ce702f44391449e29855a4300e3f46d54849590c98c7f0a12b4c",
+              "weighted_success": "1"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "17/4900",
+              "actual_unconditioned_TV": "17/4900",
+              "all_calls_TV_upper": "261/4900",
+              "conditioned_TV_upper": "261/4900",
+              "distinct_positive_packets": 8,
+              "explicit_common_success_lower": "1/20",
+              "ideal_law_sha256": "67baf2e5dfbcbf93a1998013d626d90f1eb66a12fefde698c9ec9cc6b367fe5c",
+              "ideal_success": "1",
+              "weighted_law_sha256": "66634637a8f7ce702f44391449e29855a4300e3f46d54849590c98c7f0a12b4c",
+              "weighted_success": "1"
+            }
+          ],
+          "proposal_TV_upper": "261/4900"
+        },
+        {
+          "actual_proposal_TV": "1587209/48020000",
+          "exact_full_augmented_TV": "0",
+          "h": 2,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "112397/24010000",
+              "actual_unconditioned_TV": "112397/24010000",
+              "all_calls_TV_upper": "261/2450",
+              "conditioned_TV_upper": "261/2450",
+              "distinct_positive_packets": 8,
+              "explicit_common_success_lower": "1/100",
+              "ideal_law_sha256": "4cf222ed5ae7fdf579da4b198bba20738b2c996dbcd36adefad1fb39d94818e8",
+              "ideal_success": "1",
+              "weighted_law_sha256": "fe7ba007ca802f145155c355decd23d97c32fa01a41011fa2b2278e1eb1997eb",
+              "weighted_success": "1"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "112397/24010000",
+              "actual_unconditioned_TV": "112397/24010000",
+              "all_calls_TV_upper": "261/2450",
+              "conditioned_TV_upper": "261/2450",
+              "distinct_positive_packets": 8,
+              "explicit_common_success_lower": "1/100",
+              "ideal_law_sha256": "4cf222ed5ae7fdf579da4b198bba20738b2c996dbcd36adefad1fb39d94818e8",
+              "ideal_success": "1",
+              "weighted_law_sha256": "fe7ba007ca802f145155c355decd23d97c32fa01a41011fa2b2278e1eb1997eb",
+              "weighted_success": "1"
+            }
+          ],
+          "proposal_TV_upper": "261/2450"
+        },
+        {
+          "actual_proposal_TV": "21460972347386614526066946709/664658611392020000000000000000",
+          "exact_full_augmented_TV": "0",
+          "h": 8,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "522054377230272665236551077/332329305696010000000000000000",
+              "actual_unconditioned_TV": "522054377230272665236551077/332329305696010000000000000000",
+              "all_calls_TV_upper": "522/1225",
+              "conditioned_TV_upper": "522/1225",
+              "distinct_positive_packets": 8,
+              "explicit_common_success_lower": "1/1562500",
+              "ideal_law_sha256": "d41268bed90c46da8cf9509f8a66cef0a95e93ee4ba498012c6d8ff498b6083c",
+              "ideal_success": "1",
+              "weighted_law_sha256": "b469097008138cc1a0b6fb045bd4f4d13eda026157fdd38d1c6ef7b1d79de01d",
+              "weighted_success": "1"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "522054377230272665236551077/332329305696010000000000000000",
+              "actual_unconditioned_TV": "522054377230272665236551077/332329305696010000000000000000",
+              "all_calls_TV_upper": "522/1225",
+              "conditioned_TV_upper": "522/1225",
+              "distinct_positive_packets": 8,
+              "explicit_common_success_lower": "1/1562500",
+              "ideal_law_sha256": "d41268bed90c46da8cf9509f8a66cef0a95e93ee4ba498012c6d8ff498b6083c",
+              "ideal_success": "1",
+              "weighted_law_sha256": "b469097008138cc1a0b6fb045bd4f4d13eda026157fdd38d1c6ef7b1d79de01d",
+              "weighted_success": "1"
+            }
+          ],
+          "proposal_TV_upper": "522/1225"
+        }
+      ],
+      "law": "floor",
+      "lifts": 2,
+      "lumpability_rows": 12,
+      "must": [
+        0
+      ],
+      "name": "fresh_N5_fixed",
+      "old_q_states": 2,
+      "ordered_index_settings": 300,
+      "positive_lift": 2,
+      "reduction": "2",
+      "stationary": "uniform full P in each component; augmented pushforward uniform here because constant orbit sizes",
+      "unaugmented_obstruction": {
+        "P": [
+          0,
+          1,
+          2,
+          4,
+          3
+        ],
+        "P_prime": [
+          0,
+          1,
+          3,
+          2,
+          4
+        ],
+        "destination": [
+          0,
+          1
+        ],
+        "probabilities": [
+          "181/196",
+          "89/98"
+        ],
+        "q": [
+          0,
+          1
+        ]
+      },
+      "weight_classes": [
+        5,
+        6
+      ],
+      "word_counts": [
+        6,
+        6,
+        5,
+        6,
+        5
+      ],
+      "word_modulus": 28,
+      "zero_class_component_factor": 1,
+      "zero_completion_q": 0
+    },
+    {
+      "N": 3,
+      "U": [
+        1
+      ],
+      "augmented_component_sizes": [
+        4
+      ],
+      "augmented_states": 4,
+      "class_capacities": [
+        1,
+        1
+      ],
+      "completion_products": [
+        0,
+        1
+      ],
+      "completion_rows": [
+        {
+          "legal_body_counts": [
+            0,
+            0,
+            1
+          ],
+          "product": 0,
+          "q": [
+            0
+          ]
+        },
+        {
+          "legal_body_counts": [
+            1,
+            1,
+            1
+          ],
+          "product": 1,
+          "q": [
+            1
+          ]
+        }
+      ],
+      "feasible_P": 4,
+      "free_positions": [
+        2,
+        2,
+        3
+      ],
+      "full_component_sizes": [
+        4
+      ],
+      "horizons": [
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 0,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "7489/1002252",
+              "all_calls_TV_upper": "13/102",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "2560/83521",
+              "ideal_law_sha256": "0bf7d43c0840bf725cf0ac9ae3abac330a43af544ce9fcec80623c1f63dfa3c2",
+              "ideal_success": "1/12",
+              "weighted_law_sha256": "c7fab315d790e8cc476d93aa15021363ec9fed6681244eb6fc845b84e95c8421",
+              "weighted_success": "6336/83521"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "19742531558396899/1006771225933027008",
+              "all_calls_TV_upper": "13/34",
+              "conditioned_TV_upper": "11232/15827",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "2560/83521",
+              "ideal_law_sha256": "c9f2e8f9a5608ac2dd0cb395472272ed2a54ab0a53f2e359ba12b530e9924fb6",
+              "ideal_success": "931/1728",
+              "weighted_law_sha256": "35a67f7d789512279f7e98be29c69970b08ef5cc5c4ac7ed8f9a7151741b84ba",
+              "weighted_success": "302476140800064/582622237229761"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        },
+        {
+          "actual_proposal_TV": "70/2601",
+          "exact_full_augmented_TV": "0",
+          "h": 1,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "20472487/2606857452",
+              "all_calls_TV_upper": "943/5202",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "2560/250563",
+              "ideal_law_sha256": "73cbdd1967dc91f725156d658c95fbf43772f4edded8a1f598a9f9f77fb2ece0",
+              "ideal_success": "7/108",
+              "weighted_law_sha256": "8997f2461ed74b8656098d103b8b640b37739da7de5fd8500b6f8c14793095e7",
+              "weighted_success": "1374912/24137569"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "76526655333812668117/2618611958651803247808",
+              "all_calls_TV_upper": "2269/5202",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "2560/250563",
+              "ideal_law_sha256": "9f6d32e5500e2adc2f07455ecd2d2355c7aa491339874232fb16782bf8ecfaf5",
+              "ideal_success": "6517/15552",
+              "weighted_law_sha256": "ef839c1cf79c2761e3b53f890baeae33f694834932d3c1d7c2c5aa4f3a3fee0e",
+              "weighted_success": "65637322553613888/168377826559400929"
+            }
+          ],
+          "proposal_TV_upper": "140/2601"
+        },
+        {
+          "actual_proposal_TV": "160828/6765201",
+          "exact_full_augmented_TV": "0",
+          "h": 2,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "43352878517/6780436232652",
+              "all_calls_TV_upper": "1223/5202",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "2560/751689",
+              "ideal_law_sha256": "948a360f693746d61c8a4e8a9d60725e90835956cbe66ea794f0f916c8cb9ee4",
+              "ideal_success": "53/972",
+              "weighted_law_sha256": "39243dda9ca150553c03804bee1722c34c48d4e0a619f39b799260834abdc18f",
+              "weighted_success": "335763648/6975757441"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "157525584382680843507647/6811009704453340247548608",
+              "all_calls_TV_upper": "2549/5202",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "2560/751689",
+              "ideal_law_sha256": "b8ba63621cf14571e065658c32dd5d254f707ca8581eb6f512318002c009a4dd",
+              "ideal_success": "49343/139968",
+              "weighted_law_sha256": "bfe11ac3e4b2e90957f55364df8805a45a7afceb222cc0fc055c133b7261c284",
+              "weighted_success": "16029118129417791552/48661191875666868481"
+            }
+          ],
+          "proposal_TV_upper": "280/2601"
+        },
+        {
+          "actual_proposal_TV": "4817862523921005003980368/2094704750199298376445300801",
+          "exact_full_augmented_TV": "0",
+          "h": 8,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "8064913552169156038124950622417/2099422025296747196389055618403852",
+              "all_calls_TV_upper": "2903/5202",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "2560/547981281",
+              "ideal_law_sha256": "0956b8e4ca3dc46a5dbb63ffd7c343631c0f56c872f905c4214ad5a96b85f35a",
+              "ideal_success": "21718673/516560652",
+              "weighted_law_sha256": "c53729ad3dd32006fc24680d1baa0366db4c895da528d8800c2fb48c4867327d",
+              "weighted_success": "155266954721784534644928/4064231406647572522401601"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "0",
+              "actual_unconditioned_TV": "21896983117270341010737952114098234035302547/2108888469325882726316185400790267907017033408",
+              "all_calls_TV_upper": "4229/5202",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "2560/547981281",
+              "ideal_law_sha256": "e66b21a24cc79283e23a1d3d72e6404787d8c07c35f531818fb4601eb03e15ae",
+              "ideal_success": "20220084563/74384733888",
+              "weighted_law_sha256": "b2215a85a383fa8872e9ec36b8eb88b508bc5025d078d651a3782df8b1883903",
+              "weighted_success": "7412334163198178790029026821982272/28351092476867700887730107366063041"
+            }
+          ],
+          "proposal_TV_upper": "1120/2601"
+        }
+      ],
+      "law": "floor",
+      "lifts": 1,
+      "lumpability_rows": 4,
+      "must": [],
+      "name": "fresh_N3_zero_completion",
+      "old_q_states": 2,
+      "ordered_index_settings": 36,
+      "positive_lift": 1,
+      "reduction": "1",
+      "stationary": "uniform full P in each component; augmented pushforward uniform here because constant orbit sizes",
+      "unaugmented_obstruction": {
+        "P": [
+          0,
+          1,
+          2
+        ],
+        "P_prime": [
+          2,
+          1,
+          0
+        ],
+        "destination": [
+          0
+        ],
+        "probabilities": [
+          "72/289",
+          "60/289"
+        ],
+        "q": [
+          1
+        ]
+      },
+      "weight_classes": [
+        5,
+        6
+      ],
+      "word_counts": [
+        6,
+        6,
+        5
+      ],
+      "word_modulus": 17,
+      "zero_class_component_factor": 1,
+      "zero_completion_q": 1
+    },
+    {
+      "N": 6,
+      "U": [
+        2
+      ],
+      "augmented_component_sizes": [
+        90
+      ],
+      "augmented_states": 90,
+      "class_capacities": [
+        2,
+        1,
+        2
+      ],
+      "completion_products": [
+        12,
+        48
+      ],
+      "completion_rows": [
+        {
+          "legal_body_counts": [
+            2,
+            4,
+            6
+          ],
+          "product": 48,
+          "q": [
+            2
+          ]
+        },
+        {
+          "legal_body_counts": [
+            2,
+            1,
+            6
+          ],
+          "product": 12,
+          "q": [
+            3
+          ]
+        },
+        {
+          "legal_body_counts": [
+            2,
+            1,
+            6
+          ],
+          "product": 12,
+          "q": [
+            4
+          ]
+        }
+      ],
+      "feasible_P": 360,
+      "free_positions": [
+        3,
+        3,
+        4
+      ],
+      "full_component_sizes": [
+        360
+      ],
+      "horizons": [
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 0,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "1/84",
+              "actual_unconditioned_TV": "55/7056",
+              "all_calls_TV_upper": "1/14",
+              "conditioned_TV_upper": "9/14",
+              "distinct_positive_packets": 48,
+              "explicit_common_success_lower": "729/702464",
+              "ideal_law_sha256": "d49bcbad19ba1a3701a55ff5f85dace0cde076ea0e4ef3f6218382e81ddf01c0",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "1798f2fff89e55ee940aa98efa9234e6d15d4455e140bde49803c1e65b4587ba",
+              "weighted_success": "81/784"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "1/84",
+              "actual_unconditioned_TV": "940400929/50185433088",
+              "all_calls_TV_upper": "3/14",
+              "conditioned_TV_upper": "4374/12103",
+              "distinct_positive_packets": 48,
+              "explicit_common_success_lower": "729/702464",
+              "ideal_law_sha256": "9cb491f4edb217b7082a7606e606c7b62d1c8ad69a880c349ad5b9a214032daa",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "574d4d52830576cad75f9cc96ec64890c43927965e4e40f81d8a7a5ce279831b",
+              "weighted_success": "39528567/68841472"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        },
+        {
+          "actual_proposal_TV": "163/882",
+          "exact_full_augmented_TV": "0",
+          "h": 1,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "5476/96921",
+              "actual_unconditioned_TV": "70093/6223392",
+              "all_calls_TV_upper": "319/882",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "243/1404928",
+              "ideal_law_sha256": "69a1b451d5f2e8bc71805033e74ec21a79c1a8bcdd2aa2cd82ae30b7804a940c",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "3c2bc539e690a6f6f8b59ae4dffc5d343a0c48ebacf56dad956051c3bfe4301d",
+              "weighted_success": "32307/307328"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "36091673992/749271282417",
+              "actual_unconditioned_TV": "1803478366027/44263551983616",
+              "all_calls_TV_upper": "445/882",
+              "conditioned_TV_upper": "72090/84721",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "243/1404928",
+              "ideal_law_sha256": "51a6b3d3db33e221abbba6f05f5a2069728b8af3e748acee0205b43cf173a8a3",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "bdc5c82a34c3d1b96c9b61e050617eb9c43896a0f601592f7c215256d9ef1436",
+              "weighted_success": "35679584877/61681958912"
+            }
+          ],
+          "proposal_TV_upper": "128/441"
+        },
+        {
+          "actual_proposal_TV": "129835/518616",
+          "exact_full_augmented_TV": "0",
+          "h": 2,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "58440821/692575866",
+              "actual_unconditioned_TV": "92853473/7318708992",
+              "all_calls_TV_upper": "575/882",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "81/2809856",
+              "ideal_law_sha256": "bc2b953099491149a6485312bc91c61545391c7f52b54e14a39fd50731cb1fa7",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "b77c638defadca0efacc0542ed1288e7b737bb60ee97498a1980e227c723e1f8",
+              "weighted_success": "12825479/120472576"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "382973958158237/5315610396517722",
+              "actual_unconditioned_TV": "2651422182741527/52053937132732416",
+              "all_calls_TV_upper": "701/882",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "81/2809856",
+              "ideal_law_sha256": "c77ce99342f401bb79d496a9658cffc5b04a792a0d09620e95238b8ad363bec5",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "19435dc9f0a0b6e5e309b7cb876e858c67e029ab59ca8d74a5f2d5a16adabc83",
+              "weighted_success": "14062461366449/24179327893504"
+            }
+          ],
+          "proposal_TV_upper": "256/441"
+        },
+        {
+          "actual_proposal_TV": "394677066998497997610951077/1500059994939180007629520896",
+          "exact_full_augmented_TV": "0",
+          "h": 8,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "4167583765725809866647896017/60490280324280950716547832192",
+              "actual_unconditioned_TV": "79208285367605866518813919/9679399473517013382564151296",
+              "all_calls_TV_upper": "1",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "1/1618477056",
+              "ideal_law_sha256": "1a812e9978329034c005592687b2ba73a8a5223dcb9e3e998eb9d9f3fffb8cac",
+              "ideal_success": "1/9",
+              "weighted_law_sha256": "de24fca91ac7ac3a7c478b879d379e7fd9ad06912e632f61199a71f76cad46b5",
+              "weighted_success": "24009567394881111998833/218561973355846012239872"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "24624580289180090586754853340643009/456105371192453569903930404656578944",
+              "actual_unconditioned_TV": "2304484713322282075750297196643241/68844225426617134798791632756932608",
+              "all_calls_TV_upper": "1",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 72,
+              "explicit_common_success_lower": "1/1618477056",
+              "ideal_law_sha256": "82663c5445f6ba8b3e0c36ffc4127745c6f6ec87049b8b84396da621ec555dcf",
+              "ideal_success": "1729/2916",
+              "weighted_law_sha256": "f8bc4d0439846b9b839a52430670f8bfca4b5ada8b03ff6f85a040231f7fb0f2",
+              "weighted_success": "25862224925360125959852637783/43866262300411718040591269888"
+            }
+          ],
+          "proposal_TV_upper": "1"
+        }
+      ],
+      "law": "rational_atoms",
+      "lifts": 4,
+      "lumpability_rows": 360,
+      "must": [],
+      "name": "fresh_N6_three_classes",
+      "old_q_states": 3,
+      "ordered_index_settings": 12960,
+      "positive_lift": 4,
+      "reduction": "4",
+      "stationary": "uniform full P in each component; augmented pushforward uniform here because constant orbit sizes",
+      "unaugmented_obstruction": {
+        "P": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          4
+        ],
+        "P_prime": [
+          0,
+          1,
+          2,
+          4,
+          3,
+          5
+        ],
+        "destination": [
+          3
+        ],
+        "probabilities": [
+          "25/392",
+          "5/56"
+        ],
+        "q": [
+          2
+        ]
+      },
+      "weight_classes": [
+        2,
+        5,
+        7
+      ],
+      "word_counts": [
+        2,
+        2,
+        5,
+        5,
+        7,
+        7
+      ],
+      "word_modulus": 28,
+      "zero_class_component_factor": 1,
+      "zero_completion_q": 0
+    },
+    {
+      "N": 6,
+      "U": [],
+      "augmented_component_sizes": [
+        6
+      ],
+      "augmented_states": 6,
+      "class_capacities": [
+        5,
+        1
+      ],
+      "completion_products": [
+        216
+      ],
+      "completion_rows": [
+        {
+          "legal_body_counts": [
+            6,
+            6,
+            6
+          ],
+          "product": 216,
+          "q": []
+        }
+      ],
+      "feasible_P": 720,
+      "free_positions": [
+        4,
+        4,
+        4
+      ],
+      "full_component_sizes": [
+        720
+      ],
+      "horizons": [
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 0,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "341821006171/10242904725336",
+              "actual_unconditioned_TV": "2139275952353/317275465928052",
+              "all_calls_TV_upper": "23/124",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 216,
+              "explicit_common_success_lower": "1157625000/26439622160671",
+              "ideal_law_sha256": "b1f2e0fee544cd33434172492d5459ea0d99e5aea6bba1999eadb9c9f49dac07",
+              "ideal_success": "1/8",
+              "weighted_law_sha256": "2a34a0c4eda8a7da9ea53a725f417f9107e80bec33104285bcb6c79762cfd6b8",
+              "weighted_success": "3414301575112/26439622160671"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "341821006171/10242904725336",
+              "actual_unconditioned_TV": "6296931781986073000553361278104418797263947/227115584505741746489151390754602071552544768",
+              "all_calls_TV_upper": "69/124",
+              "conditioned_TV_upper": "41138943135963175476078014643364475536389/50218220675021133386941656602005785382816",
+              "distinct_positive_packets": 216,
+              "explicit_common_success_lower": "1157625000/26439622160671",
+              "ideal_law_sha256": "a57070583816a5c00750cb979c3b6347fdd0ac8149eadbdd67000431539aa33d",
+              "ideal_success": "343/512",
+              "weighted_law_sha256": "5428d255b464777ce6edbb0f5ca714ab5a0367946c901931c70efb36bf04e2e8",
+              "weighted_success": "12554555168755283346735414150501446345704/18482713582824035358817658752815923791711"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        },
+        {
+          "actual_proposal_TV": "305/8649",
+          "exact_full_augmented_TV": "0",
+          "h": 1,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "341821006171/10242904725336",
+              "actual_unconditioned_TV": "2139275952353/317275465928052",
+              "all_calls_TV_upper": "3971/17298",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 216,
+              "explicit_common_success_lower": "192937500/26439622160671",
+              "ideal_law_sha256": "b1f2e0fee544cd33434172492d5459ea0d99e5aea6bba1999eadb9c9f49dac07",
+              "ideal_success": "1/8",
+              "weighted_law_sha256": "2a34a0c4eda8a7da9ea53a725f417f9107e80bec33104285bcb6c79762cfd6b8",
+              "weighted_success": "3414301575112/26439622160671"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "341821006171/10242904725336",
+              "actual_unconditioned_TV": "6296931781986073000553361278104418797263947/227115584505741746489151390754602071552544768",
+              "all_calls_TV_upper": "5194/8649",
+              "conditioned_TV_upper": "1019338001966361991693377641934697149803/1152969352232628062455293136270540990932",
+              "distinct_positive_packets": 216,
+              "explicit_common_success_lower": "192937500/26439622160671",
+              "ideal_law_sha256": "a57070583816a5c00750cb979c3b6347fdd0ac8149eadbdd67000431539aa33d",
+              "ideal_success": "343/512",
+              "weighted_law_sha256": "5428d255b464777ce6edbb0f5ca714ab5a0367946c901931c70efb36bf04e2e8",
+              "weighted_success": "12554555168755283346735414150501446345704/18482713582824035358817658752815923791711"
+            }
+          ],
+          "proposal_TV_upper": "1525/34596"
+        },
+        {
+          "actual_proposal_TV": "2244025/49870134",
+          "exact_full_augmented_TV": "0",
+          "h": 2,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "341821006171/10242904725336",
+              "actual_unconditioned_TV": "2139275952353/317275465928052",
+              "all_calls_TV_upper": "9467/34596",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 216,
+              "explicit_common_success_lower": "32156250/26439622160671",
+              "ideal_law_sha256": "b1f2e0fee544cd33434172492d5459ea0d99e5aea6bba1999eadb9c9f49dac07",
+              "ideal_success": "1/8",
+              "weighted_law_sha256": "2a34a0c4eda8a7da9ea53a725f417f9107e80bec33104285bcb6c79762cfd6b8",
+              "weighted_success": "3414301575112/26439622160671"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "341821006171/10242904725336",
+              "actual_unconditioned_TV": "6296931781986073000553361278104418797263947/227115584505741746489151390754602071552544768",
+              "all_calls_TV_upper": "22301/34596",
+              "conditioned_TV_upper": "428910505317959222202905939486522285618051/451963986075190200482474909418052068445344",
+              "distinct_positive_packets": 216,
+              "explicit_common_success_lower": "32156250/26439622160671",
+              "ideal_law_sha256": "a57070583816a5c00750cb979c3b6347fdd0ac8149eadbdd67000431539aa33d",
+              "ideal_success": "343/512",
+              "weighted_law_sha256": "5428d255b464777ce6edbb0f5ca714ab5a0367946c901931c70efb36bf04e2e8",
+              "weighted_success": "12554555168755283346735414150501446345704/18482713582824035358817658752815923791711"
+            }
+          ],
+          "proposal_TV_upper": "1525/17298"
+        },
+        {
+          "actual_proposal_TV": "139121631066620632402317826495/9277979309866701211062522506904",
+          "exact_full_augmented_TV": "0",
+          "h": 8,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "341821006171/10242904725336",
+              "actual_unconditioned_TV": "2139275952353/317275465928052",
+              "all_calls_TV_upper": "18617/34596",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 216,
+              "explicit_common_success_lower": "5359375/205594501921377696",
+              "ideal_law_sha256": "b1f2e0fee544cd33434172492d5459ea0d99e5aea6bba1999eadb9c9f49dac07",
+              "ideal_success": "1/8",
+              "weighted_law_sha256": "2a34a0c4eda8a7da9ea53a725f417f9107e80bec33104285bcb6c79762cfd6b8",
+              "weighted_success": "3414301575112/26439622160671"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "341821006171/10242904725336",
+              "actual_unconditioned_TV": "6296931781986073000553361278104418797263947/227115584505741746489151390754602071552544768",
+              "all_calls_TV_upper": "31451/34596",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 216,
+              "explicit_common_success_lower": "5359375/205594501921377696",
+              "ideal_law_sha256": "a57070583816a5c00750cb979c3b6347fdd0ac8149eadbdd67000431539aa33d",
+              "ideal_success": "343/512",
+              "weighted_law_sha256": "5428d255b464777ce6edbb0f5ca714ab5a0367946c901931c70efb36bf04e2e8",
+              "weighted_success": "12554555168755283346735414150501446345704/18482713582824035358817658752815923791711"
+            }
+          ],
+          "proposal_TV_upper": "3050/8649"
+        }
+      ],
+      "law": "floor",
+      "lifts": 120,
+      "lumpability_rows": 720,
+      "must": [],
+      "name": "fresh_N6_empty",
+      "old_q_states": 1,
+      "ordered_index_settings": 25920,
+      "positive_lift": 120,
+      "reduction": "120",
+      "stationary": "uniform full P in each component; augmented pushforward uniform here because constant orbit sizes",
+      "unaugmented_obstruction": null,
+      "weight_classes": [
+        5,
+        6
+      ],
+      "word_counts": [
+        6,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "word_modulus": 31,
+      "zero_class_component_factor": 1,
+      "zero_completion_q": 0
+    },
+    {
+      "N": 4,
+      "U": [],
+      "augmented_component_sizes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "augmented_states": 4,
+      "class_capacities": [
+        3,
+        1
+      ],
+      "completion_products": [
+        216
+      ],
+      "completion_rows": [
+        {
+          "legal_body_counts": [
+            6,
+            6,
+            6
+          ],
+          "product": 216,
+          "q": []
+        }
+      ],
+      "feasible_P": 24,
+      "free_positions": [
+        4,
+        4,
+        4
+      ],
+      "full_component_sizes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "horizons": [
+        {
+          "actual_proposal_TV": "0",
+          "exact_full_augmented_TV": "0",
+          "h": 0,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "215/216",
+              "actual_unconditioned_TV": "1727/1728",
+              "all_calls_TV_upper": "1",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "0",
+              "ideal_law_sha256": "cbce7b16a368cd0e5d9289e1f755d992afe6690ad7e30b9426c93d72c6150427",
+              "ideal_success": "1/8",
+              "weighted_law_sha256": "d511727a1e3236e39831627ea62fd2a4eb6b597389446d506eea7c34ba0002ed",
+              "weighted_success": "1"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "215/216",
+              "actual_unconditioned_TV": "110249/110592",
+              "all_calls_TV_upper": "1",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "0",
+              "ideal_law_sha256": "f747ece58ebe32bb25b61615a149c5b167755281abde4902d62275723cef4639",
+              "ideal_success": "343/512",
+              "weighted_law_sha256": "d511727a1e3236e39831627ea62fd2a4eb6b597389446d506eea7c34ba0002ed",
+              "weighted_success": "1"
+            }
+          ],
+          "proposal_TV_upper": "0"
+        },
+        {
+          "actual_proposal_TV": "3/4",
+          "exact_full_augmented_TV": "0",
+          "h": 1,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "215/216",
+              "actual_unconditioned_TV": "1727/1728",
+              "all_calls_TV_upper": "1",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "0",
+              "ideal_law_sha256": "cbce7b16a368cd0e5d9289e1f755d992afe6690ad7e30b9426c93d72c6150427",
+              "ideal_success": "1/8",
+              "weighted_law_sha256": "d511727a1e3236e39831627ea62fd2a4eb6b597389446d506eea7c34ba0002ed",
+              "weighted_success": "1"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "215/216",
+              "actual_unconditioned_TV": "110249/110592",
+              "all_calls_TV_upper": "1",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "0",
+              "ideal_law_sha256": "f747ece58ebe32bb25b61615a149c5b167755281abde4902d62275723cef4639",
+              "ideal_success": "343/512",
+              "weighted_law_sha256": "d511727a1e3236e39831627ea62fd2a4eb6b597389446d506eea7c34ba0002ed",
+              "weighted_success": "1"
+            }
+          ],
+          "proposal_TV_upper": "15/16"
+        },
+        {
+          "actual_proposal_TV": "27/32",
+          "exact_full_augmented_TV": "0",
+          "h": 2,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "215/216",
+              "actual_unconditioned_TV": "1727/1728",
+              "all_calls_TV_upper": "1",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "0",
+              "ideal_law_sha256": "cbce7b16a368cd0e5d9289e1f755d992afe6690ad7e30b9426c93d72c6150427",
+              "ideal_success": "1/8",
+              "weighted_law_sha256": "d511727a1e3236e39831627ea62fd2a4eb6b597389446d506eea7c34ba0002ed",
+              "weighted_success": "1"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "215/216",
+              "actual_unconditioned_TV": "110249/110592",
+              "all_calls_TV_upper": "1",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "0",
+              "ideal_law_sha256": "f747ece58ebe32bb25b61615a149c5b167755281abde4902d62275723cef4639",
+              "ideal_success": "343/512",
+              "weighted_law_sha256": "d511727a1e3236e39831627ea62fd2a4eb6b597389446d506eea7c34ba0002ed",
+              "weighted_success": "1"
+            }
+          ],
+          "proposal_TV_upper": "1"
+        },
+        {
+          "actual_proposal_TV": "125397/131072",
+          "exact_full_augmented_TV": "0",
+          "h": 8,
+          "packet_comparisons": [
+            {
+              "C": 1,
+              "actual_conditioned_TV": "215/216",
+              "actual_unconditioned_TV": "1727/1728",
+              "all_calls_TV_upper": "1",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "0",
+              "ideal_law_sha256": "cbce7b16a368cd0e5d9289e1f755d992afe6690ad7e30b9426c93d72c6150427",
+              "ideal_success": "1/8",
+              "weighted_law_sha256": "d511727a1e3236e39831627ea62fd2a4eb6b597389446d506eea7c34ba0002ed",
+              "weighted_success": "1"
+            },
+            {
+              "C": 3,
+              "actual_conditioned_TV": "215/216",
+              "actual_unconditioned_TV": "110249/110592",
+              "all_calls_TV_upper": "1",
+              "conditioned_TV_upper": "1",
+              "distinct_positive_packets": 1,
+              "explicit_common_success_lower": "0",
+              "ideal_law_sha256": "f747ece58ebe32bb25b61615a149c5b167755281abde4902d62275723cef4639",
+              "ideal_success": "343/512",
+              "weighted_law_sha256": "d511727a1e3236e39831627ea62fd2a4eb6b597389446d506eea7c34ba0002ed",
+              "weighted_success": "1"
+            }
+          ],
+          "proposal_TV_upper": "1"
+        }
+      ],
+      "law": "floor",
+      "lifts": 6,
+      "lumpability_rows": 24,
+      "must": [],
+      "name": "fresh_N4_zero_support",
+      "old_q_states": 1,
+      "ordered_index_settings": 384,
+      "positive_lift": 1,
+      "reduction": "6",
+      "stationary": "uniform full P in each component; augmented pushforward uniform here because constant orbit sizes",
+      "unaugmented_obstruction": null,
+      "weight_classes": [
+        0,
+        1
+      ],
+      "word_counts": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "word_modulus": 1,
+      "zero_class_component_factor": 6,
+      "zero_completion_q": 0
+    }
+  ],
+  "certificate_pins": {
+    "fresh_N3_disconnected": "c0b201d08c8a7fae5582b71c06a8078eb0f2e542576a775a68734aac26b4cd89",
+    "fresh_N3_equal": "4043f650c31795815305addca8c4276af012892f7e92cfb8f07a9949b151f824",
+    "fresh_N3_remainder1": "2cb4842e49496d0d9d4fdda8beee80f6e9a15801f0c5622fbd8c4ac9071de2cf",
+    "fresh_N3_remainder2": "2fdff19af64b3ea2d11fee14211b783c0cbaaf22a7675931cc5363d7f73f1844",
+    "fresh_N3_zero_completion": "399dc7cf9957c1854cee2eb39f591986866ece11d5783ed5c6faa4e3bf24dbdb",
+    "fresh_N4_disconnected": "528bf399d6e207527f38a613f606ced889db208a7733e01c9704e4f99541daf6",
+    "fresh_N4_equal": "6eb3253f7e1d6d205b94cea6e3d794fa6bc9bd619b032680e765d114adf55bb3",
+    "fresh_N4_remainder1": "462ea7415fabdead59a6d0439779c4268eab822cec9547c8f4734e107f0133eb",
+    "fresh_N4_remainder2": "94ddc570ad23fa5d3df4d7cc2c1d18607e3aa1e18d96ae5e83f677d2885e234d",
+    "fresh_N4_zero_support": "22d14ccb2ced6512391ac2002e74f8425bc1eeac79af43735a4451b65cc1c231",
+    "fresh_N5_disconnected": "3edf5fc864777dcf1619918e75ede94308f47d7aa8ca36f8c2736497592d3d55",
+    "fresh_N5_equal": "dba6a9900de1d6947aa60a64a06b17ef4c37757b68f369b1c594a9a1f644efaf",
+    "fresh_N5_fixed": "5a12a681f314d6b6ca0c1e0ec2847994da567f270bf5c70c31f28d9a170c3e6f",
+    "fresh_N5_remainder1": "c5162a89f50028d4d386c9294cbb547e281b42ed351cb29d6237875235bf7f33",
+    "fresh_N5_remainder2": "2bf4a08ca29a001bf8792122f2f989779be0d0048909b77d06e27ed1d3f435ea",
+    "fresh_N6_disconnected": "3a356ecfa4aacb33fddf2bc6233435698fa7640ce7439f11e66ea75671971a0a",
+    "fresh_N6_empty": "9ab5375d6b58ec69ec994dc1c3c8dccfac9ee4ccd7f085c13e90efa8a329a39c",
+    "fresh_N6_equal": "9273634e9681f13033d0fcc2b5960cdefd552569b1944891dd220e0805d6685a",
+    "fresh_N6_remainder1": "9510038295dc80649e53bce07de72fc610e062eb2779f720835c6b889e4d5fca",
+    "fresh_N6_remainder2": "adff4521527182f7dcb14f3cec67d7f1369591da7d31d3b42cedbbb980f52ff6",
+    "fresh_N6_three_classes": "ba2556f7ccfd6ad342f23e65aa5083202321d6d5a3c284aa2f833040ab410a2a"
+  },
+  "full_states": 2508,
+  "horizons": [
+    0,
+    1,
+    2,
+    8
+  ],
+  "maximum_exact_discrepancy": "0",
+  "ordered_index_settings": 85488,
+  "report_sha256": "c246e86b3156a5e31e8533534375c301f3d9f5ee4a84efcc197cec874ccb9874",
+  "schema": "weighted-null534-census/v1"
+}
