@@ -1,0 +1,72 @@
+{
+  "forecast_limit_seconds": 5400,
+  "forecast_seconds": 1543.1933232501615,
+  "pilot_cases": {
+    "BRIDGE": 2024,
+    "LIFT": 2024,
+    "SND": 2024,
+    "WEAVE": 2024
+  },
+  "pilot_seconds": 0.5966616250807419,
+  "status": "PASS",
+  "witnesses": {
+    "blank_drop": {
+      "expected": [
+        0,
+        3
+      ],
+      "mutant": [
+        0,
+        2
+      ]
+    },
+    "hidden_guard": {
+      "guarded": 3,
+      "next_site": 0,
+      "old_site": 2,
+      "physical": 2
+    },
+    "inverse": {
+      "expected": 3,
+      "mutant": 1,
+      "site": 0
+    },
+    "late_emit": {
+      "expected": 0,
+      "mutant": 3,
+      "site": 0
+    },
+    "reverse": {
+      "expected": 4,
+      "mutant": 0,
+      "site": 1
+    },
+    "selected_only": {
+      "old_site": 2,
+      "selected": 4,
+      "selected_site": 2,
+      "unselected": 2,
+      "unselected_site": 0
+    },
+    "unsafe_cross": {
+      "physical_double": [
+        2,
+        0
+      ],
+      "tape": [
+        1,
+        0,
+        3,
+        2,
+        4
+      ]
+    }
+  },
+  "writer_fixtures": [
+    "counts",
+    "certificate",
+    "witness",
+    "empty",
+    "failure"
+  ]
+}
