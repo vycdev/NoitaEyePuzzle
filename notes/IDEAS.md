@@ -1,8 +1,15 @@
-On October 30, 2026, we measured equality hints on small made-up messages and stopped when a required rehearsal failed.
-Two independent counters agreed on all 132 class sets across twelve examples, while copied openings removed no extra uncertainty.
-One true passage hint reduced sixteen possible classes to four, but the other small examples gained no bits at the largest hint level.
-The rehearsal selected a legal key for which the required unequal-ciphertext passage could never occur, so no larger study or Eye estimate was allowed.
-No readable text appeared, and the next task is to make the plant sampler handle every allowed key before repeating the rehearsal.
+On October 30, 2026, we began a controlled test of whether the source text makes the fixed deck cipher return too early.
+The reporting rehearsal passed every decision branch using two artificial examples.
+Two larger synthetic examples also passed independent encryption and decryption checks.
+The next stage will compare the timing of shared plaintext with the timing of matching cipher symbols.
+No unknown readable text appeared, and the Eye messages were not opened.
+
+
+## Step398 K0 source-side lateness — October30,2026
+
+|Date / Tier / ID|Hypothesis and test|Result and limits|
+|---|---|---|
+|2026-10-30 / Tier1 /398-setup|Hold K0 fixed and vary source re-convergence, checking full serialized controls first.|Stage0 PASS:4 verdict branches,12 rejected corruptions,2 independent physical packets; pilot pending. [Report](K0_SOURCE_SIDE_LATENESS_20261030.md).|
 
 ## Step391 equal-plaintext value — October30,2026
 
