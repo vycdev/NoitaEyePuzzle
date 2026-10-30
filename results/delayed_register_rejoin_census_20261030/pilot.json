@@ -1,0 +1,446 @@
+{
+  "abstract_distinct_involutions": [
+    1,
+    3
+  ],
+  "abstract_is_not_physical_certificate": true,
+  "altered_emission_timing_detected": true,
+  "altered_first_return_detected": true,
+  "archived_checks": {
+    "covariance": true,
+    "faithful": true,
+    "future_coverage": true,
+    "global_group_action": true,
+    "injective_banks": true,
+    "no_doubles": true,
+    "nonabelian_image": true,
+    "observable": true,
+    "reachable": true,
+    "regular_state_action": true,
+    "same_input_bijective": true,
+    "six_states": true
+  },
+  "archived_machine": {
+    "inputs": 3,
+    "labels": 5,
+    "output_action": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        0,
+        2,
+        1,
+        4,
+        3
+      ],
+      [
+        1,
+        0,
+        2,
+        4,
+        3
+      ],
+      [
+        1,
+        2,
+        0,
+        3,
+        4
+      ],
+      [
+        2,
+        0,
+        1,
+        3,
+        4
+      ],
+      [
+        2,
+        1,
+        0,
+        4,
+        3
+      ]
+    ],
+    "outputs": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        1,
+        0,
+        4
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        2,
+        0,
+        3
+      ],
+      [
+        2,
+        1,
+        4
+      ]
+    ],
+    "state_action": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        1,
+        0,
+        4,
+        5,
+        2,
+        3
+      ],
+      [
+        2,
+        3,
+        0,
+        1,
+        5,
+        4
+      ],
+      [
+        3,
+        2,
+        5,
+        4,
+        0,
+        1
+      ],
+      [
+        4,
+        5,
+        1,
+        0,
+        3,
+        2
+      ],
+      [
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    ],
+    "transitions": [
+      [
+        3,
+        1,
+        1
+      ],
+      [
+        5,
+        0,
+        0
+      ],
+      [
+        1,
+        3,
+        3
+      ],
+      [
+        4,
+        2,
+        2
+      ],
+      [
+        0,
+        5,
+        5
+      ],
+      [
+        2,
+        4,
+        4
+      ]
+    ]
+  },
+  "archived_relative_spec": {
+    "action_table": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        0,
+        2,
+        1,
+        4,
+        3
+      ],
+      [
+        1,
+        2,
+        0,
+        3,
+        4
+      ],
+      [
+        1,
+        0,
+        2,
+        4,
+        3
+      ],
+      [
+        2,
+        0,
+        1,
+        3,
+        4
+      ],
+      [
+        2,
+        1,
+        0,
+        4,
+        3
+      ]
+    ],
+    "inputs": 3,
+    "labels": 5,
+    "readers": [
+      0,
+      1,
+      3
+    ],
+    "updates": [
+      2,
+      1,
+      1
+    ]
+  },
+  "available_before_reserve_seconds": 8868.19462299347,
+  "domain_seconds": 0.1888402079930529,
+  "doubled_full_rebuild_forecast_seconds": 17.857569598127156,
+  "forecast_verdict": "PASS",
+  "fresh_fixture_ids": [
+    0,
+    138,
+    285,
+    569
+  ],
+  "harness_fixes": [],
+  "invalid_controls": {
+    "abelian_sign_image": {
+      "covariance": false,
+      "faithful": false,
+      "future_coverage": true,
+      "global_group_action": true,
+      "injective_banks": true,
+      "no_doubles": true,
+      "nonabelian_image": false,
+      "observable": true,
+      "reachable": true,
+      "regular_state_action": true,
+      "same_input_bijective": true,
+      "six_states": true
+    },
+    "covariance": {
+      "covariance": false,
+      "faithful": true,
+      "future_coverage": true,
+      "global_group_action": true,
+      "injective_banks": true,
+      "no_doubles": false,
+      "nonabelian_image": true,
+      "observable": true,
+      "reachable": true,
+      "regular_state_action": true,
+      "same_input_bijective": true,
+      "six_states": true
+    },
+    "identity_no_double": {
+      "covariance": true,
+      "faithful": true,
+      "future_coverage": true,
+      "global_group_action": true,
+      "injective_banks": true,
+      "no_doubles": false,
+      "nonabelian_image": true,
+      "observable": true,
+      "reachable": false,
+      "regular_state_action": true,
+      "same_input_bijective": true,
+      "six_states": true
+    },
+    "same_input_merge": {
+      "covariance": false,
+      "faithful": true,
+      "future_coverage": true,
+      "global_group_action": true,
+      "injective_banks": true,
+      "no_doubles": true,
+      "nonabelian_image": true,
+      "observable": true,
+      "reachable": true,
+      "regular_state_action": true,
+      "same_input_bijective": false,
+      "six_states": true
+    },
+    "unreachable_identity_updates": {
+      "covariance": true,
+      "faithful": true,
+      "future_coverage": false,
+      "global_group_action": true,
+      "injective_banks": true,
+      "no_doubles": false,
+      "nonabelian_image": true,
+      "observable": true,
+      "reachable": false,
+      "regular_state_action": true,
+      "same_input_bijective": true,
+      "six_states": true
+    },
+    "unused_label": {
+      "covariance": true,
+      "faithful": true,
+      "future_coverage": false,
+      "global_group_action": true,
+      "injective_banks": true,
+      "no_doubles": true,
+      "nonabelian_image": true,
+      "observable": true,
+      "reachable": true,
+      "regular_state_action": true,
+      "same_input_bijective": true,
+      "six_states": true
+    }
+  },
+  "literal_dp_agreements": [
+    {
+      "depth": 1,
+      "event_rows": 5,
+      "fixture": "archived"
+    },
+    {
+      "depth": 2,
+      "event_rows": 7,
+      "fixture": "archived"
+    },
+    {
+      "depth": 3,
+      "event_rows": 12,
+      "fixture": "archived"
+    },
+    {
+      "depth": 4,
+      "event_rows": 17,
+      "fixture": "archived"
+    },
+    {
+      "depth": 1,
+      "event_rows": 3,
+      "fixture": "fresh_0"
+    },
+    {
+      "depth": 2,
+      "event_rows": 5,
+      "fixture": "fresh_0"
+    },
+    {
+      "depth": 3,
+      "event_rows": 8,
+      "fixture": "fresh_0"
+    },
+    {
+      "depth": 4,
+      "event_rows": 11,
+      "fixture": "fresh_0"
+    },
+    {
+      "depth": 1,
+      "event_rows": 5,
+      "fixture": "fresh_138"
+    },
+    {
+      "depth": 2,
+      "event_rows": 7,
+      "fixture": "fresh_138"
+    },
+    {
+      "depth": 3,
+      "event_rows": 12,
+      "fixture": "fresh_138"
+    },
+    {
+      "depth": 4,
+      "event_rows": 17,
+      "fixture": "fresh_138"
+    },
+    {
+      "depth": 1,
+      "event_rows": 3,
+      "fixture": "fresh_285"
+    },
+    {
+      "depth": 2,
+      "event_rows": 7,
+      "fixture": "fresh_285"
+    },
+    {
+      "depth": 3,
+      "event_rows": 12,
+      "fixture": "fresh_285"
+    },
+    {
+      "depth": 4,
+      "event_rows": 18,
+      "fixture": "fresh_285"
+    },
+    {
+      "depth": 1,
+      "event_rows": 5,
+      "fixture": "fresh_569"
+    },
+    {
+      "depth": 2,
+      "event_rows": 9,
+      "fixture": "fresh_569"
+    },
+    {
+      "depth": 3,
+      "event_rows": 14,
+      "fixture": "fresh_569"
+    },
+    {
+      "depth": 4,
+      "event_rows": 20,
+      "fixture": "fresh_569"
+    }
+  ],
+  "pilot_depth6_seconds": 0.06000775005668402,
+  "pilot_tuple_count": 4,
+  "update_product_words": 394,
+  "verdict": "PASS"
+}
