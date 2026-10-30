@@ -1,7 +1,7 @@
 On October 30, 2026, we tested the unchanged small-cipher solver on larger made-up messages containing 548 symbols.
 The controls reproduced both earlier results exactly, and the pilot compared the two budgets fixed in advance.
 The larger experiment recovered 0 of eight development messages to the required accuracy, with search and pipeline failures recorded separately.
-The cost comparison cannot establish a dependable rule for larger messages, and 39 incoming research notes were filed with their original limits.
+The cost comparison cannot establish a dependable rule for larger messages, and 41 incoming research notes were filed with their original limits.
 No readable unknown text appeared, and the next task is to reduce the large catalogues while preserving the exact source probabilities.
 
 ## Step425 ciphertext-only N11 v4 — October30,2026
@@ -14060,3 +14060,24 @@ The independently constructed actions and two physical replays matched all 24 sa
 Independent full physical frontiers reproduce all 30 cells of the fixed toy mask grid: 10 positive, 20 zero and no unknowns. This is a synthetic fixed-machine check and does not imply a result for the Eye messages.
 
 | 2026-10-30 / Tier1 / step455 finite mask certificates | Independently certify fixed N5–9/A2–4 K0/LF4 mask arithmetic with full physical frontiers. | All 30 stored layer sets consumed independently; 128,041 entries, 485,299 edges; separate recursion, 10 witnesses, 20 first-empty certificates, and empty reconstruction. | PASS finite audit; 30/30 agree with step433, 0 discrepancies; no cipher SIGNAL. | Published headline was exposed; 1 GiB disk checks did not intercept tiny table/cache writes, though measured generated storage was 17.1 MB. [Report](FINITE_MASK_FRONTIER_INDEPENDENT_CERTIFICATION_20261030.md). |
+
+## Step425 delivery-rebase handoffs
+
+<!-- step425 fold: step450_IDEAS_ROWS.md; sha256:c9e195a496ac29d59b839c74e14d386e6df73d24856b4ab861dde25c6044af50 -->
+
+Step450 verified all48 saved WF replay packets and score rows by sealed hashes, repeated physical checks on24,648 characters, and built the new rehearsal from per-group rows. After the one permitted fixture repair, a separate second fixture error triggered the required FAILED_CONTROL stop before any distinct-action development or fresh confirmation; no readable unknown text appeared or was sought.
+
+|Tier1 hypothesis|Test and result|
+|---|---|
+|WF450-R: hash-confirmed replay and canonical score stability|PASS:48 packets/48 rows match;24,648 physically decoded characters, zero doubles. Historical replay only.|
+|WF450-C: repaired stratified confirmation rehearsal and ordered verdicts|FAILED_CONTROL: E8 SHRINK passed after one construction repair; S2 SHRINK then hit literal zero/zero NULL_REACHES precedence because all its E8 values were below.227. Later gates and12 fault injections unrun by explicit stop. No scientific qualifier or recovery credit. [Report](WF_CORNER_CONFIRMATION_V2_20261030.md).|
+
+<!-- step425 fold: step454_IDEAS_ROWS.md; sha256:e708bbe4ee536864b516db1be321c1a204de4635b0bc539f1bb22fd006c6dc8a -->
+
+# Step 454 — Tier 1 handoff
+
+| Tier | Hypothesis and test | Result | Limits |
+|---|---|---|---|
+| 1 | Independently recount saved 381 K0/LF4/TC5/TC6 floors, original and own-null records, and physically replay originals. | 256/256 records, 128 original witnesses; zero measured score discrepancies. TC5 and TC6 each have triangle 8/32 and joint 6/32; medians S2 73/61.5, E8 .184699/.182757. | DESCRIPTIVE WITH PREPARATION GAPS: second H reducer and combined conflict fixture were post-exposure; frozen renderer lacks a missing-E8 veto, although no original E8 was missing. H acquisition, sources and null mixing are shared; no new replication or gate credit. [Report](LF4_CANDIDATE_FLOORS_INDEPENDENT_RECOUNT_20261030.md). |
+
+The saved TC5 and TC6 candidate floor counts were independently recounted and the compared saved scores matched. This is a conditional audit of the existing synthetic data, with documented preparation gaps, rather than new replication evidence.

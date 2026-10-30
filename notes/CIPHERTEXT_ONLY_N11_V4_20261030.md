@@ -118,4 +118,6 @@ Delivery rebase folded **35** handoffs (2 early,33 newly published), preserving 
 
 Final delivery rebase adds4 handoffs448/451/453/455 (**39 total**), preserving prior-misspecification and procedural/finite-scope limits. This changes no425 experiment, fit or verdict. [Final delivery receipt](../results/ciphertext_only_n11_v4_20261030/DELIVERY_FINAL.json).
 
+Concurrent-delivery closeout adds steps450,454 (**41 total handoffs**), with all original qualifications retained and no change to425 science.
+
 NEXT: Build exact source-support pruning inside N11 v4 search, with exhaustive tiny weighted-posterior controls.
