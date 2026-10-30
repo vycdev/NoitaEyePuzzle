@@ -1,0 +1,3 @@
+Step 521 authenticated all nine source books and reproduced the eight-site conveyor witness, but did not independently rebuild the twelve predictions. A small exact physical-path check and full-size permutation/no-double checks passed; the pilot, census, certificate and comparison remain unrun, so there is no new cipher verdict.
+
+| 2026-10-30 / Tier1 / step521 independent onset replay | Check step504's finite onset predictions independently. | INCOMPLETE: nine source pins and N8 witness checked; small exact path and 24 legality controls pass; no pilot or census. | UNKNOWN; no independent gate count, signal, recovery or family-weight credit. | [Partial report](../MARATHON29_MOMENTS_INDEPENDENT_REPLAY_20261030.md). |
