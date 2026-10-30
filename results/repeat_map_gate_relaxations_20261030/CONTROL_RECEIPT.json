@@ -1,0 +1,14 @@
+{
+  "status": "INCOMPLETE",
+  "initial_fixture_failure": {
+    "fixture": "four synthetic messages; distinct valid pairs after their first mismatch",
+    "first_expected_opportunities_first_five": [3, 3, 3, 0, 0],
+    "first_expected_hits_first_five": [3, 2, 3, 0, 0],
+    "list_oracle_opportunities_first_five": [2, 2, 2, 0, 0],
+    "list_oracle_hits_first_five": [2, 0, 2, 0, 0],
+    "repair": "Corrected the fixture expectations once and reran. The full matching pair was wrongly counted as having a fork. Both independent routes agree after correction."
+  },
+  "passed_subset": ["small graph merges and singletons", "S2 and floor boundaries", "occupancy equality and zero denominators", "closure statuses, doubles, and triangle conflicts", "20-row Q and failure-pattern fixture", "45056-row serialized synthetic failure-pattern fixture", "strict tie and wrong occupancy denominator mutants", "missing, duplicate, and swapped ordered identities", "basic independent summary and Markdown fixture"],
+  "not_yet_controlled": ["complete production paired-role consumer and real wrong-role mutant", "every required full-allocation stratum and expected count", "bootstrap summary checker", "actual full census renderer", "all numeric boundaries and graph boundary cases", "full pilot and replay"],
+  "note": "The controls log's first lag vector prints the later occupancy fixture, not the original lag fixture; the actual original fixture result is recorded above. The role-substitution demonstration in that log is a toy pair consumer and is not the required actual paired-role consumer mutant."
+}
