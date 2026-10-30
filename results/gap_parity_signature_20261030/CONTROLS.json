@@ -1,0 +1,197 @@
+{
+  "counters_opening_rank": {
+    "integer_cross_product": true,
+    "status": "DONE",
+    "ties": "inclusive",
+    "toy_count": 3,
+    "zero_undefined": 1024
+  },
+  "extended_selection": {
+    "gap4": 96,
+    "gap9": 0,
+    "max": 96,
+    "opportunities": [
+      98,
+      97,
+      96,
+      95,
+      94,
+      93,
+      92,
+      91,
+      90,
+      89,
+      88,
+      87,
+      86,
+      85,
+      84,
+      83,
+      82,
+      81,
+      80,
+      79,
+      78,
+      77,
+      76,
+      75,
+      74,
+      73,
+      72,
+      71,
+      70,
+      69,
+      68,
+      67,
+      66,
+      65,
+      64,
+      63,
+      62,
+      61,
+      60,
+      59,
+      58,
+      57,
+      56,
+      55,
+      54,
+      53,
+      52,
+      51,
+      50,
+      49,
+      48,
+      47,
+      46,
+      45,
+      44,
+      43,
+      42,
+      41,
+      40,
+      39,
+      38,
+      37,
+      36
+    ],
+    "status": "DONE"
+  },
+  "faulty_consumers": {
+    "cases": {
+      "combined_corner_omitted": {
+        "caught": true,
+        "expected": false,
+        "wrong": true
+      },
+      "cross_body_pairs": {
+        "caught": true,
+        "expected": 0,
+        "wrong": 2
+      },
+      "odd_even_swapped": {
+        "caught": true,
+        "expected": 60,
+        "wrong": 72
+      },
+      "off_by_one_gap": {
+        "caught": true,
+        "expected": [
+          5
+        ],
+        "wrong": [
+          0
+        ]
+      },
+      "wrong_arm_corner_join": {
+        "caught": true,
+        "expected": true,
+        "wrong": false
+      },
+      "wrong_denominator": {
+        "caught": true,
+        "expected": 0.45454545454545453,
+        "wrong": 0.8333333333333334
+      },
+      "wrong_tail": {
+        "caught": true,
+        "expected": 0.001951219512195122,
+        "wrong": 1
+      }
+    },
+    "status": "DONE"
+  },
+  "finalizer_renderer": {
+    "cases": [
+      {
+        "actual": "FAILED_CONTROL",
+        "expected": "FAILED_CONTROL",
+        "file": "generated/finalizer_controls/case0.json"
+      },
+      {
+        "actual": "OBSERVATION_FAILS",
+        "expected": "OBSERVATION_FAILS",
+        "file": "generated/finalizer_controls/case1.json"
+      },
+      {
+        "actual": "PARENT_INSIDE",
+        "expected": "PARENT_INSIDE",
+        "file": "generated/finalizer_controls/case2.json"
+      },
+      {
+        "actual": "UNPOWERED",
+        "expected": "UNPOWERED",
+        "file": "generated/finalizer_controls/case3.json"
+      },
+      {
+        "actual": "NO_LEGAL_ARM",
+        "expected": "NO_LEGAL_ARM",
+        "file": "generated/finalizer_controls/case4.json"
+      },
+      {
+        "actual": "ARM_STILL_LOCKED",
+        "expected": "ARM_STILL_LOCKED",
+        "file": "generated/finalizer_controls/case5.json"
+      },
+      {
+        "actual": "LOCK_CARRIES_EDGE",
+        "expected": "LOCK_CARRIES_EDGE",
+        "file": "generated/finalizer_controls/case6.json"
+      },
+      {
+        "actual": "LOCK_CARRIES_EDGE",
+        "expected": "LOCK_CARRIES_EDGE",
+        "file": "generated/finalizer_controls/case7.json"
+      },
+      {
+        "actual": "EDGE_SURVIVES",
+        "expected": "EDGE_SURVIVES",
+        "file": "generated/finalizer_controls/case8.json"
+      }
+    ],
+    "coherence_audited_rows": 49152,
+    "frozen_row_order": [
+      "K0",
+      "R_6_3",
+      "IRREG_R6_3",
+      "K0_NULL",
+      "R_6_3_NULL",
+      "IRREG_R6_3_NULL"
+    ],
+    "status": "DONE",
+    "uncovered_residual": "in-band significant >=half but J differs>10 or null p>=.05: no specified matching verdict; no weights",
+    "unreachable_branch": {
+      "fixture": "case7",
+      "name": "EDGE_SHRINKS",
+      "proof": "p<.01 and below-half implies earlier (p>=.01 OR below-half); real finalizer returns LOCK_CARRIES_EDGE"
+    }
+  },
+  "power_entrypoint": {
+    "lower95_min": 0.9817246596448638,
+    "production_function": "common735.write_final -> finalize -> derive; same path as Stage 4",
+    "receipt": "POWER_CONTROL.json",
+    "status": "DONE"
+  },
+  "seconds": 462.29696479195263,
+  "status": "PASS"
+}

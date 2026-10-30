@@ -1,0 +1,92 @@
+{
+  "before_any_natural_row": true,
+  "faults": "CONTROLS.json#faulty_consumers",
+  "items": {
+    "C5_Q_E_reducer": {
+      "receipt": "CONTROLS.json#finalizer_renderer",
+      "status": "DONE"
+    },
+    "Markdown_renderer": {
+      "receipt": "CONTROLS.json#finalizer_renderer",
+      "status": "DONE"
+    },
+    "O_V_reducer": {
+      "receipt": "CONTROLS.json#counters_opening_rank",
+      "status": "DONE"
+    },
+    "Omega_integer_rank": {
+      "receipt": "CONTROLS.json#counters_opening_rank",
+      "status": "DONE"
+    },
+    "finalizer": {
+      "receipt": "CONTROLS.json#finalizer_renderer",
+      "status": "DONE"
+    },
+    "literal_counter": {
+      "receipt": "CONTROLS.json#counters_opening_rank",
+      "status": "DONE"
+    },
+    "opening_tree_reducer": {
+      "receipt": "CONTROLS.json#counters_opening_rank",
+      "status": "DONE"
+    },
+    "own_corner_stratification": {
+      "receipt": "CONTROLS.json#counters_opening_rank",
+      "status": "DONE"
+    },
+    "pair_join": {
+      "receipt": "CONTROLS.json#finalizer_renderer",
+      "status": "DONE"
+    },
+    "paired_exact_tail": {
+      "receipt": "CONTROLS.json#finalizer_renderer",
+      "status": "DONE"
+    },
+    "pilot_gate": {
+      "receipt": "CONTROLS.json#finalizer_renderer",
+      "status": "DONE"
+    },
+    "position_counter": {
+      "receipt": "CONTROLS.json#counters_opening_rank",
+      "status": "DONE"
+    },
+    "power_gate": {
+      "receipt": "CONTROLS.json#finalizer_renderer",
+      "status": "DONE"
+    },
+    "report_consumer": {
+      "receipt": "CONTROLS.json#finalizer_renderer",
+      "status": "DONE"
+    },
+    "sample_size_gate": {
+      "receipt": "CONTROLS.json#finalizer_renderer",
+      "status": "DONE"
+    },
+    "stage5_gap_endpoints": {
+      "receipt": "CONTROLS.json#extended_selection",
+      "status": "DONE"
+    },
+    "stage5_selection_max": {
+      "receipt": "CONTROLS.json#extended_selection",
+      "status": "DONE"
+    },
+    "total_rank": {
+      "receipt": "CONTROLS.json#counters_opening_rank",
+      "status": "DONE"
+    },
+    "undefined_gate": {
+      "receipt": "CONTROLS.json#finalizer_renderer",
+      "status": "DONE"
+    },
+    "verdict_first_match": {
+      "receipt": "CONTROLS.json#finalizer_renderer",
+      "status": "DONE"
+    }
+  },
+  "repairs": {
+    "budget": 2,
+    "crashes_without_values": [],
+    "wrong_value_logic_fixes": []
+  },
+  "status": "PASS"
+}
