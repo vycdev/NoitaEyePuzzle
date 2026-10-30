@@ -1,0 +1,122 @@
+{
+  "verdict": "MATCH for eligible fields",
+  "matched_packets": 64,
+  "matched_passage_arrays": 64,
+  "matched_audit_records": 64,
+  "audit_fields": [
+    "triangles",
+    "max_overlap",
+    "max_support",
+    "conflicts"
+  ],
+  "matched_sixth_floor": 64,
+  "selected_paired_rows": 16,
+  "producer_score_fields_are_shared_context_except_triangle": true,
+  "producer_hashes": {
+    "generated/main_packets.jsonl": "6921adf316f2c44077d799faab65f04ccfc9fd0ba4e272a4f5de5a239ae4b65f",
+    "generated/triangle_audits.jsonl": "d474a9954984ab1520823da7f09626b6a945b1acfc4f1ae085aa2c710df5e54b",
+    "generated/scores.jsonl": "4aee5bcb1487df770ef822ad49ae03cee73c724aef05e625fc22a512f90de234",
+    "generated/paired.csv": "4b0d06d693273d948fbf989f663c2210647b7a9f3b5e4524df851373490eae95"
+  },
+  "summary": {
+    "LF4": {
+      "sixth_floor": 2,
+      "bootstrap95": [
+        0.0,
+        0.3125
+      ],
+      "categories": {
+        "no_triangles": 1,
+        "repeated_label_long_overlap": 13,
+        "support_at_least_25": 2
+      },
+      "support_distribution": {
+        "0": 1,
+        "19": 2,
+        "20": 1,
+        "21": 2,
+        "22": 4,
+        "23": 2,
+        "24": 2,
+        "25": 1,
+        "26": 1
+      }
+    },
+    "K0": {
+      "sixth_floor": 11,
+      "bootstrap95": [
+        0.4375,
+        0.875
+      ],
+      "categories": {
+        "repeated_label_long_overlap": 5,
+        "support_at_least_25": 11
+      },
+      "support_distribution": {
+        "20": 1,
+        "22": 2,
+        "23": 1,
+        "24": 1,
+        "25": 4,
+        "26": 1,
+        "28": 4,
+        "29": 1,
+        "31": 1
+      }
+    },
+    "LF4_NULL": {
+      "sixth_floor": 8,
+      "bootstrap95": [
+        0.25,
+        0.75
+      ],
+      "categories": {
+        "no_triangles": 1,
+        "repeated_label_long_overlap": 7,
+        "support_at_least_25": 8
+      },
+      "support_distribution": {
+        "0": 1,
+        "21": 1,
+        "22": 3,
+        "23": 1,
+        "24": 2,
+        "25": 5,
+        "26": 1,
+        "28": 2
+      }
+    },
+    "K0_NULL": {
+      "sixth_floor": 12,
+      "bootstrap95": [
+        0.5625,
+        0.9375
+      ],
+      "categories": {
+        "support_at_least_25": 12,
+        "repeated_label_long_overlap": 4
+      },
+      "support_distribution": {
+        "21": 1,
+        "22": 1,
+        "23": 1,
+        "24": 1,
+        "25": 2,
+        "26": 1,
+        "27": 3,
+        "28": 2,
+        "30": 2,
+        "31": 2
+      }
+    },
+    "K0_minus_LF4_sixth_floor_difference_bootstrap95": [
+      0.3125,
+      0.8125
+    ],
+    "K0_only_joint": {
+      "total": 8,
+      "triangle_any_failure": 8,
+      "triangle_sole_failure": 7
+    }
+  }
+}
