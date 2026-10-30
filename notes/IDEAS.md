@@ -14929,3 +14929,16 @@ The corrected real-schema reporter and its paired bootstrap passed before the ne
 | 1 | 484 threshold-sign recount matches; 419 stopped pilot described | 528 saved carriers; 24/24 producer and 24/24 503 post-seal raw/Holm comparisons agree; 484 TWO_LEVER_PARTIAL; 419 K0 joint 1/8 and main NOT_RUN | Informed score-only recount; exposed menu and shared graph/source/power; pre-freeze full-route instrument coverage incomplete; no Eye or recovery credit |
 
 The correct threshold tests agree with the saved 484 results, and the stopped 419 pilot has no significant result in the new 22-test descriptive family. The 32-group opposing-comparator fixtures did not traverse the whole reporting route before freeze, so this is not a fully qualified independent audit.
+
+
+<!-- step517 fold sha256:ef0d2b41e8db36c74a463dc632e6dc0e07b2dd85cc892591a5b50bd4b8c99252 path:notes/pending/step511_IDEAS_ROWS.md -->
+
+## Step517 received administrative handoff: step511_IDEAS_ROWS.md
+
+Step511 classifies the six transitive degree83 groups, derives and checks exact collision-fork laws, and proves a uniform-source ambient-affine S2 maximum of744.676461 while leaving correlated-natural global optima open. A reachable dihedral cell then fails the fresh32-group inherited card: S2=538, E8=.219640 and0/32 six-floor joints versusK0’s10/32, givingNONE with no readable text or Eye fit.
+
+|ID|Tier|Hypothesis / scope|Result|Weight move|Evidence|
+|---|---|---|---|---|---|
+|511-classification|1|Transitive degree83 group-action registers; intransitive boundary separate|C83,D83,C83:C41,AGL83,A83,S83; CFSG-dependent; no prime-power projective solution; intransitive coverage/no-double does not force transitivity|none|notes/PRIME_DEGREE_GROUP_REGISTERS_20261030.md; CLASSIFICATION.json; THEORY.md|
+|511-exact-laws|1|32 source-independent legal keys, all5775609 public-book fork pairs; complete, absorbed and uniform laws|Exact integer/rational laws;96000 MC forks and3168000 physical-relative ticks pass; D83_majority REACHABLE. Uniform ambient-G global max744.676461; exact-update-generated noncyclic maxima and correlated-natural global/rise optima not certified|none; no SOLVABLE_EXCLUDED|results/prime_degree_group_registers_20261030/EXACT_LAWS.json; UNIFORM_GLOBAL_MAXIMUM.json; MONTE_CARLO.json|
+|511-main|1|One reachable dihedral cell versusK0,16-group sensitivity pilot then32 fresh groups with461 matched null|Pilot PASS; mainNONE: cell S2=538,E8=.219640,rising occupancy,0/32 joints; K0=83,.394614,10/32; cell null148.5,.3075,0/32; zero doubles; no readable output|Hidden−1; Letter-dependent+1 (once overall)|results/prime_degree_group_registers_20261030/MAIN_SUMMARY.json; PILOT_GATE511.json; AUDIT511.json|

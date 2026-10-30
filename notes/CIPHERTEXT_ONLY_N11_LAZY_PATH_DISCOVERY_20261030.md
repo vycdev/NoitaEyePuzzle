@@ -57,6 +57,6 @@ Lane1 folds incoming pending rows verbatim into IDEAS, deletes the received copi
 
 All packets, models, solver logs and reference catalogues remain ignored with SHA256/size receipts. [Manifest](../results/ciphertext_only_n11_lazy_path_discovery_20261030/GENERATED_MANIFEST.json), [audit](../results/ciphertext_only_n11_lazy_path_discovery_20261030/AUDIT.json), [reproduction](../results/ciphertext_only_n11_lazy_path_discovery_20261030/REPRODUCE.md).
 
-Closeout checks pass at **2026-10-30T05:49:08.154770+00:00**, **1317.151 awake seconds** after start, inside the four-hour cap. All11 research-map tests and the staged artifact-budget check pass; 12 handoff revisions across11 files are folded verbatim, including both received versions of509. [Delivery checks](../results/ciphertext_only_n11_lazy_path_discovery_20261030/DELIVERY_CHECKS.json).
+Closeout checks pass at **2026-10-30T05:49:08.154770+00:00**, **1317.151 awake seconds** after start, inside the four-hour cap. All11 research-map tests and the staged artifact-budget check pass; 13 handoff revisions across12 files are folded verbatim, including both received versions of509. [Delivery checks](../results/ciphertext_only_n11_lazy_path_discovery_20261030/DELIVERY_CHECKS.json).
 
 NEXT: Develop an incremental inverse-card propagator that retains learned clauses across refinement, with the same exact tiny controls before another N11 pilot.
