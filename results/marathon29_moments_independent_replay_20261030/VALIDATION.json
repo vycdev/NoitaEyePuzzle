@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "utc": "2026-10-30T06:12:10.364686+00:00",
+  "prepilot_pins": "PASS",
+  "natural_k_authenticated": {
+    "bytes": 33048,
+    "sha256": "e43950ac9f21f0d85ff976a9b44667f927e6505bab20d18f4eeaf6df47aaa725"
+  },
+  "tests": {
+    "control521.py": "PASS: exact physical paths K=1,3,9; 24 action legality checks\nPASS: 3-symbol mixed K physical oracle; consumer mutations and gate branches",
+    "supplement521.py": "PASS equal-book vs pair-pooled; zero/positive and threshold gate branches",
+    "register_controls521.py": "PASS 6516 physical-register paths of three symbols"
+  },
+  "wrong_pi_diagonal_mutant": "REJECTED",
+  "max_float_vs_exact_first8": 5.551115123125783e-17,
+  "float_bounds": [
+    {
+      "book": 1400,
+      "squared_mass": 0.08089042562159661,
+      "rho": 1.176019112141886,
+      "lag_error_bound": 1.6580066486333197e-05
+    },
+    {
+      "book": 1342,
+      "squared_mass": 0.07782965401794327,
+      "rho": 1.1687966965258665,
+      "lag_error_bound": 1.1545994399101016e-05
+    },
+    {
+      "book": 5186,
+      "squared_mass": 0.07789693721730544,
+      "rho": 1.1689549473618066,
+      "lag_error_bound": 1.1637992559734912e-05
+    },
+    {
+      "book": 11940,
+      "squared_mass": 0.07242188165037176,
+      "rho": 1.1561526306360626,
+      "lag_error_bound": 6.118454636056288e-06
+    },
+    {
+      "book": 13691,
+      "squared_mass": 0.07352873887375092,
+      "rho": 1.158728590856379,
+      "lag_error_bound": 6.964420067966577e-06
+    },
+    {
+      "book": 13920,
+      "squared_mass": 0.07468730360189328,
+      "rho": 1.1614314899009228,
+      "lag_error_bound": 7.977582980522204e-06
+    },
+    {
+      "book": 36190,
+      "squared_mass": 0.07243024438510746,
+      "rho": 1.1561720699638227,
+      "lag_error_bound": 6.124438411111436e-06
+    },
+    {
+      "book": 7000,
+      "squared_mass": 0.07262331546014776,
+      "rho": 1.1566209646432553,
+      "lag_error_bound": 6.264250545255669e-06
+    },
+    {
+      "book": 45046,
+      "squared_mass": 0.07428683228649201,
+      "rho": 1.16049643642853,
+      "lag_error_bound": 7.611474720132955e-06
+    }
+  ]
+}

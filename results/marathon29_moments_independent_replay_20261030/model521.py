@@ -1,5 +1,6 @@
 """Independent site actions. compose(p,q)(i)=p(q(i)); updates D <- D U."""
 import numpy as np
+from functools import lru_cache
 
 N=83
 IDS=['PN41','JUG3','BRAID','THROAT','WARD40','HUNT41','CREASE','COR30','D41','Q80','ADD83','AFF83']
@@ -11,7 +12,9 @@ def inv(p):
 def power(p,n):
     if n<0: return power(inv(p),-n)
     z=list(range(len(p)))
-    for _ in range(n): z=compose(z,p)
+    while n:
+        if n&1: z=compose(z,p)
+        p=compose(p,p); n//=2
     return z
 def cycle(indices,n=41):
     p=list(range(n))
@@ -71,6 +74,7 @@ def qmul(x,y):
         if (x,y) not in [(1,2),(2,3),(3,1)]: sx=-sx
     return z+(4 if sx*sy<0 else 0)
 
+@lru_cache(None)
 def build(name,A):
     if name in IDS[:8]:
         readers=[2*a for a in range(A)]; actions=[]
