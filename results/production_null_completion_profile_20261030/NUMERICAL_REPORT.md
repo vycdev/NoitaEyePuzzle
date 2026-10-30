@@ -1,0 +1,19 @@
+# Production synthetic completion profile — numerical result
+
+No readable text was sought or produced. This is synthetic sampler calibration.
+
+Measured 64 originals, 192 positional states and 1728 body/state cells, with 884736 auxiliary trials and 318964 legal fills. Per-cell successes range [24, 512]. There are 1728 positive-witness cells, 0 zero-success cells and 0 proved zero cells. Exact-count status totals: {'UNKNOWN_SIZE_CAP': 1590, 'UNKNOWN_MEMO_CAP': 112, 'EXACT_DP': 17, 'EXACT_ALL': 9}.
+
+The simultaneous q-interval envelope is [0.017131884103946504, 1.0]; family alpha is 1/20 over 1908 predeclared cells, conditional on iid uniform-index trials. Numerical interval candidates are outward rounded to dyadics and certified by exact binomial-tail integer inequalities. No confidence coverage is asserted for the deterministic tagged generators used to obtain reproducible observations.
+
+There are 191 distinct (trial,P) states and 1 repeated design positions. Repeats remain in the design and receive separate auxiliary seed streams. The finite log2 M bound envelope is [1411.8544220766037, 3133.371982371609]; 0 states retain infinite log bounds. Among the 64 packets with finite ratio intervals, 46 have a strictly positive simultaneous lower bound on the log2 sampled maximum/minimum ratio. The envelope of those ratio intervals is [0.0, 52.16502165285192]. These compare only the three declared positions per original, never the chain's full support.
+
+The minimum displayed A_100000 lower bound is 1.0. The largest natural-log union upper bound on packet failure is -1728.033274315859, including a 1e-8 outward allowance for log-space numerical propagation and outward conversion of rational q. Float A may round to 1 and failure may underflow to 0; retained log failure bounds carry the numerical meaning. No such rounding is an exact zero-probability claim. Exact zeros, where proved, have A=0 and are retained with certificates.
+
+For each body, d=m!/product_v r_v! counts distinct residual orders. Equal labels have identical indexed permutation multiplicity, hence ideal indexed Fisher–Yates gives q=c/d. M=product_i c_i counts annotated completions for one P; distinct packets can have several compatible P. At a horizon with P law mu, successful P has weight mu(P) A_C(P), and ideal annotated packet mass divides by M(P). This study neither estimates mu nor aggregates annotations into a uniform distinct-packet law.
+
+Cap success is A_C(P)=product_i[1-(1-q_i)^C]. Simultaneous q bounds propagate monotonically to this product. Integer c bounds intersect exact counts and observed distinct positive witnesses. Log2 M bounds sum integer-count logs, with a 1e-10 outward display allowance; c=0 gives log2 M=-infinity. A lower count of zero with no proof keeps a -infinity lower bound, not a zero-completion conclusion.
+
+For iid uniform 32-bit words followed by floor conversion, below(n) has one-draw TV r(n-r)/(n 2^32), r=2^32 mod n. Coupling the descending shuffle gives delta_i=sum_n TV_n, so |q_floor-q_ideal|<=delta_i. Every cell retains this exact rational bound and the expanded floor-q interval; per-P floor cap bounds propagate those intervals. Maximum one-shuffle delta is 2.898445743313466e-07; the minimum floor-word A_C lower bound is 1.0, with largest log failure upper bound -1728.003784649147. These bounds condition on fixed P and independent uniform words. They do not bound tagged PRNG error, chain mixing, or conditional completed-packet TV; the latter is deliberately unbounded here.
+
+All production enumeration caps mean UNKNOWN. Zero probe successes alone cannot prove c=0. The six exact carriers retain their finite zero-fill, 96-versus-6 and disconnected-component counterexamples. Step428 remains stopped; step444 proves saved-path fidelity and finite examples only. No Eye input, p-value, 393 corner recount, queue228 regrade, new null law, recovery gate, connectivity or mixing conclusion is involved.

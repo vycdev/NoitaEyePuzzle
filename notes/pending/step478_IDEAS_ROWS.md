@@ -1,0 +1,11 @@
+The synthetic completion study found legal fillings at every sampled production state and very small cap-failure bounds under its declared independent-shuffle model. Completion multiplicities vary across sampled states, but these measurements do not establish a uniform packet law, mixing, or any Eye result; no readable text appeared.
+
+| Tier | Hypothesis / expected observation | Test | Result | Numerical receipt |
+|---|---|---|---|---|
+| 1 | Production protected-block bases might materially change completion success and multiplicity. | Fixed64 synthetic originals, horizons0/256/2048,9 bodies,512 auxiliary probes per cell; pilot excluded; simultaneous conditional intervals. | UNCLEAR for production packet law; sampled multiplicity variation detected, no cipher SIGNAL or readable text. | 192 positions/191 distinct states;884,736 trials/318,964 legal;1,728 positive cells; zero proved zeros; conditional worst failure<=exp(-1728.0333);46/64 sampled ratio intervals exclude1,18 uncertain. |
+| 1 | Exact short-body counts and negative instruments should detect construction/count/report faults. | Six444 carriers plus1,027-position q=1/3,2/3,0,1 instruments; whole-word second enumeration, two legal checkers,256/512 sensitivity. | NOTHING new about the cipher; calibration passes,428 stop/444 limited result preserved. | 30 feasible P,7 components,1,672 annotations/483 packets;11/11 semantic faults detected; exact twofold q shift detected in all9 bodies at both sizes;26 exact production counts,1,702 UNKNOWN caps. |
+| 1 | The frozen route should reproduce from the read-only answer-free projection in empty storage. | Reauthenticate/reexport and rebuild main, excluded pilot, all artificial measurements, tables and prose. | NOTHING new about the cipher; zero reconstruction differences. | See REBUILD.json for exact file count/runtime; pilot14.133s, main279.012s; one worker/thread; shared ledgers/maps unchanged. |
+
+Report: notes/PRODUCTION_NULL_COMPLETION_PROFILE_20261030.md. Receipts: results/production_null_completion_profile_20261030/. No Eye access,393 recount,228 regrade, new law, fitted recovery, deterministic-PRNG confidence claim or production mixing claim.
+
+NEXT: Derive and validate the exact quotient chain on protected-label images using fresh synthetic packets.

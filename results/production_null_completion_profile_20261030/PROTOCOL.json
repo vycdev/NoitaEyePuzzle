@@ -1,0 +1,77 @@
+{
+  "OPEN": [
+    24,
+    24,
+    24,
+    5,
+    9,
+    5,
+    20,
+    20,
+    20
+  ],
+  "aggregation": "all cells/state rows and sampled within-original max/min ratios; no support-wide or stationary inference",
+  "auxiliary": "descending indexed Fisher-Yates with unsigned32 rejection to largest multiple of n then modulo; independent of production tagged RNG",
+  "c_bounds": "intersect exact counts, or ceil(d*qL), floor(d*qU), witnessed distinct legal residual orders; unknown upper retained>=1",
+  "cap": 100000,
+  "chain": "unchanged tagged Mulberry32 floor-word path, exactly two calls per each of 2048 proposals; swaps P images at domain indices",
+  "charged_awake_cap_seconds": 14400,
+  "confidence": {
+    "alpha": "1/20",
+    "cells": "1728 main +108 excluded pilot +72 dev(n256,n512, four9-body instruments); repeated variables/nested streams need no independence for union bound",
+    "family": 1908,
+    "grid": 1099511627776,
+    "method": "outward dyadic Clopper-Pearson; scipy candidate, exact integer binomial-tail certification",
+    "tail": "1/76320"
+  },
+  "deadline_utc": "2026-10-30T08:25:33+00:00",
+  "delivery_reserve_seconds": 1200,
+  "development": "all six444 carriers exact plus full1027 position instruments q1/3,2/3,0,1; both planned sizes must detect twofold shift at all9 bodies using sampled intervals; full serialized route, semantic faults, caps, duplicates, empty rebuild",
+  "equations": [
+    "d_i=m_i!/product r_iv!",
+    "q_i=c_i/d_i",
+    "M(P)=product c_i",
+    "A_C(P)=product (1-(1-q_i)^C)"
+  ],
+  "exact_counter": {
+    "free_cap": 16,
+    "memo_state_cap": 2048,
+    "status": "UNKNOWN on either cap; exact capacity obstructions and all-orders certificates before cap"
+  },
+  "fixed": "t <= OPEN[i], inclusive",
+  "floor_bound": "iid uniform32 floor-index shuffle delta=sum_n r(n-r)/(n*2^32); q expanded by delta at fixed P; tagged PRNG and completed-packet TV unbounded",
+  "forbidden": "Eye access;393 corner recount;228 regrade;428 continuation; mixing/uniform packet claims; plaintext/key/score export; sibling/inflight outputs; shared files; external posts; game/settings/other processes",
+  "horizons": [
+    0,
+    256,
+    2048
+  ],
+  "inference_model": "conditional iid uniform auxiliary words and across trials; no deterministic tagged PRNG confidence coverage",
+  "main_forecast": "2 * (2 * 16 * measured_pilot_seconds * (main_trials/256) + 2 * measured_development_seconds) + 1200 <= remaining",
+  "main_trials": "512 if doubled forecast fits, else256 if fits; freeze before main; runtime-only selection",
+  "numerical_threads": 1,
+  "pilot": "first two identities per language; all3 horizons, all9 bodies; 256 probes; pilot observations excluded from main",
+  "prior_exposure": "444 complete note/code and known finite results exposed; no new outcome-blind claim",
+  "protection": "original H union only; saved-null H/S never exported or constraining",
+  "seed_domains": {
+    "development": [
+      478000000,
+      478099999
+    ],
+    "main": [
+      478200000,
+      478299999
+    ],
+    "pilot": [
+      478100000,
+      478199999
+    ]
+  },
+  "seed_rule": "main/pilot domain + ascending global original index*27 + horizon index*9 + body; dev478010000+kind*9+body; no seed search",
+  "selection": "all64 ascending original identity; horizons by position only; keep duplicates",
+  "start_utc": "2026-10-30T04:25:33+00:00",
+  "synthesis_only": true,
+  "task": 478,
+  "tier": 1,
+  "workers": 1
+}
