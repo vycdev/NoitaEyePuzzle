@@ -1,0 +1,17 @@
+{
+  "first_status": "FAIL",
+  "first_check": "reproduce638.py: canonical comparison of additional MAIN_DISTRIBUTIONS histogram table",
+  "first_exception": "AssertionError at canon(hist)==canon(saved_hist)",
+  "cause": "In-memory integer histogram keys sort numerically; keys parsed from JSON are strings and sort lexically. Objects have identical numerical values.",
+  "fix": "Normalize histogram keys through json.loads(json.dumps(hist)) before canonical sorting.",
+  "logic_fixes_used": 1,
+  "formatting_fixes_used": 0,
+  "numerical_values_changed": false,
+  "scientific_code_changed": false,
+  "eye_reread": false,
+  "pre_eye_required_checks_already_passed": true,
+  "utc": "2026-10-30T10:06:09.160731+00:00",
+  "rerun_status": "PASS",
+  "canonical_histograms_equal": true,
+  "all_tables_gate_final_json_markdown_rebuilt": true
+}
