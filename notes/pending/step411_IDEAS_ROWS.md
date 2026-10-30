@@ -1,3 +1,3 @@
-| 411 | Independent raw-eight-swap toy census | FAILED_CONTROL / INCOMPLETE: N6/A2 exhaustive draft ran before the required pre-pilot seal and controls; producer comparison and reconstruction were not run. | No cipher signal or recovery credit. |
+| 411 | Independent raw-eight-swap toy census | INCOMPLETE protocol: pilot exposed before seal; continuation matched producer in all 24 cells and 396 available comparisons. | No cipher signal or recovery credit. |
 
-The draft deck engine reported 39 retained named keys out of 96 and 9,984 key/word draws per arm, but these unvalidated numbers are not a census result. No readable text appeared; an independently directed rerun needs the complete controls and seal before enumeration.
+An independent raw-key reconstruction found 39/96, 42/384, 57/112 and 94/448 legal named tuples for N6/A2, N6/A3, N7/A2 and N7/A3; both physical representations agreed across 5,501,232 draws each. No readable text appeared, and the exposed pilot and missing pre-sealed controls prevent a fully compliant validation claim.
