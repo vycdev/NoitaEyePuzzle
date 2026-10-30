@@ -1,0 +1,7 @@
+# Step 687 reproduction and stop
+
+Run from the repository root with `/Users/vycdev/eyeloop/venv/bin/python` and `PYTHONDONTWRITEBYTECODE=1`; use one worker and thread. The exact read-only input archive is `/Users/vycdev/code/NoitaEyePuzzle/results/repeat_map_delay_tension_20261030/`; authenticated sizes and hashes are in INPUTS.json. Do not read raw Eye input. The owned generated closure is a byte copy of the archived worker, its dependencies and public books; its manifest is GENERATED_MANIFEST.json.
+
+The recorded successful stages are `placement687.py controls`, `placement687.py authenticate`, `placement687.py pilot`, and `pilot687.py`, all under this directory. Pilot output files are under ignored generated/. `validate687.py` is retained at its once-repaired failing state: its complete-block predicate reverses the row index key order. It will fail its selection assertion before any packet validation, as recorded in REPAIR.json. Do not silently fix and continue this run: the repeated failure triggers FAILED_CONTROL. No census, bootstrap of real carriers, or full rebuild was run. Clock checks and checkpoints are in CLOCK.jsonl; the initial interrupted scan and selection repair are documented in the report.
+
+A future authorized run must use new owned output paths, repair and test the selector, freeze the complete pipeline before exposure, and repeat the required runtime and validation gates. `placement687.py` includes downstream census and rebuild commands for inspection, not as evidence they ran.
