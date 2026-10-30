@@ -1,0 +1,49 @@
+{
+  "utc": "2026-10-30T08:59:40.652936+00:00",
+  "start_utc": "2026-10-30T08:57:54Z",
+  "chronology": [
+    "The exact conjunction was first explored at approximately 08:57:54-08:58:11 UTC before the local freeze file was written; the user prompt already specified the complete test and interval.",
+    "Protocol and source written 08:58:30 UTC; prescribed exact enumeration and simulation completed 08:58:53 UTC.",
+    "Archive 582 committed hash/size authentication completed 08:59:03 UTC, after the power stop and before any new data generation.",
+    "Known exposed fixture identities copied after the power stop; no fixture was replayed."
+  ],
+  "power_gate": "UNPOWERED: 0.5441187881113626 < 0.80",
+  "generation_enabled": false,
+  "pre_generation_controls": {
+    "historical_archive_authentication": "PASS (17 records; see receipt)",
+    "fixture_identity_freeze": "RECORDED; no execution",
+    "independent_scalar_floor_corner_and_structure_reducers": "NOT_RUN after power stop",
+    "arithmetic_boundary_controls": "NOT_RUN after power stop",
+    "historical_physical_checks": "NOT_RUN after power stop",
+    "actual full renderer/finalizer/empty rebuild": "NOT_RUN after power stop",
+    "pilot_and_runtime_gate": "NOT_RUN power stop",
+    "main_and_post_main_validation": "NOT_RUN power stop"
+  },
+  "outputs": [
+    {
+      "path": "results/lf4_k0_corner_rate_forward_replication_20261030/FREEZE.json",
+      "bytes": 1036,
+      "sha256": "c3413b3c257f177081a12145f5e55750b599b82e5fe2cd826830b3b59ebb642f"
+    },
+    {
+      "path": "results/lf4_k0_corner_rate_forward_replication_20261030/power608.py",
+      "bytes": 2344,
+      "sha256": "97ad8b8a257ce80b27d04f7cd162bcb14e55b265bb25910dde0b12b2972f201b"
+    },
+    {
+      "path": "results/lf4_k0_corner_rate_forward_replication_20261030/POWER.json",
+      "bytes": 715,
+      "sha256": "004970e759366f8df5bd438ac9a39c8f9e616f8eb6f3a38c06efddd8df682781"
+    },
+    {
+      "path": "results/lf4_k0_corner_rate_forward_replication_20261030/HISTORICAL_AUTHENTICATION.json",
+      "bytes": 6848,
+      "sha256": "13f2ca194110808150ee3db214d39d480e87bec1acb25083bbeb8d01424e3932"
+    },
+    {
+      "path": "results/lf4_k0_corner_rate_forward_replication_20261030/PHYSICAL_FIXTURE_IDENTITIES.json",
+      "bytes": 593,
+      "sha256": "4900b71857c8de5cddab769a648cf7e85a5c4ddcd40f414db6b1941fa670d6ea"
+    }
+  ]
+}
