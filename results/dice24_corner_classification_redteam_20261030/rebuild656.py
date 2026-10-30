@@ -77,6 +77,10 @@ def tables(rows,bootstrap=True):
    j=sum(r['J5'] for r in v);rr=sum(r['R'] for r in v);c=sum(r['C5'] for r in v)
    ratio=lambda x,y:{'numerator':x,'denominator':y,'rate':x/y if y else None}
    out['groups'][arm+'/'+lang]={'n':n,'FAIL':sum(r.get('FAIL',False) for r in rows if r['id']==arm and (lang=='pooled' or r['language']==lang)),'floor_counts':[sum(r['floors'][i] for r in v) for i in range(5)],**{k:sum(r[k] for r in v) for k in ('J5','R','C5','J6','C6','offset')},'C5_per_J5':ratio(c,j),'C5_per_R':ratio(c,rr),'return_patterns':dict(collections.Counter(map(pattern,v))),'within_J5':dict(collections.Counter(pattern(r) for r in v if r['J5'])),'outside_J5':dict(collections.Counter(pattern(r) for r in v if not r['J5'])),'overlapping_failures_within_J5':[sum(r['J5'] and x is not True for r in v for x in [(r['region']=='inside',r['early'],r['late'])[i]]) for i in range(3)],'joint_return':{'00':n-j-rr+c,'01':rr-c,'10':j-c,'11':c},'odds_ratio':(c*(n-j-rr+c)/((j-c)*(rr-c))) if (j-c)*(rr-c) else None,'odds_status':'finite' if (j-c)*(rr-c) else ('infinite' if c*(n-j-rr+c)>0 else 'undefined')}
+   group=out['groups'][arm+'/'+lang]
+   group['floors_intersect_R']=[sum(r['floors'][i] and r['R'] for r in v) for i in range(5)]
+   group['floor_return_patterns']=dict(collections.Counter(''.join(str(int(f)) for f in r['floors'])+'/'+r['region']+'/'+('U' if r['early'] is None else str(int(r['early'])))+'/'+('U' if r['late'] is None else str(int(r['late']))) for r in v))
+   group['S2_regions_within_J5']=dict(collections.Counter(r['region'] for r in v if r['J5']))
   for left,right in (('DICE24','DICE24_NULL'),('K0','K0_NULL'),('DICE24','K0'),('DICE24_NULL','K0_NULL')):
    eligible=[i for i in ids if not d[i,left].get('FAIL') and not d[i,right].get('FAIL') and (lang=='pooled' or d[i,left]['language']==lang)]
    fields={'J5':lambda r:r['J5'],'R':lambda r:r['R'],'C5':lambda r:r['C5'],'J6':lambda r:r['J6'],'C6':lambda r:r['C6'],'B':lambda r:r['region']=='inside','A':lambda r:r['early'],'D':lambda r:r['late'],'offset':lambda r:r['offset']}
