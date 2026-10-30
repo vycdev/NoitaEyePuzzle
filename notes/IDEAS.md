@@ -15016,3 +15016,71 @@ Exhaustive N7 catalogues include the planted truth in every calibration case; th
 ## Step512 continuation received during step524 delivery rebase
 
 The complete 43-cell serialized comparison and numerical-prose route has now been rehearsed, frozen and rebuilt from empty storage; eight rehashed semantic mutations were rejected and the rebuilt certificate matched. The continuation is non-blind because the producer's detailed rows were already exposed after the original independent seal; the original chronology and limitation are preserved in notes/TINY_REGISTER_CENSUS_CONTINUATION_20261030.md.
+
+<!-- step524 rebase fold sha256:348dfdc5f8079e37b4829bdeeee798dec8ad37c8072bde4f5bbb976575e383de path:notes/pending/step506_IDEAS_ROWS.md -->
+
+## Step524 received administrative handoff after rebase: step506_IDEAS_ROWS.md
+
+# Step506 lane4 handoff
+
+The protected-label image quotient is exact for iid uniform ordered indices, but explicit finite counterexamples disprove its general strong lumpability for floor-word indices and the literal tagged PRNG. Eight N3–N6 controls and four fresh excluded pilots rebuilt exactly; E8 and floor-rate power fail the frozen n16 gate, so production stops UNPOWERED with no unknown readable text, Eye access, regrade or mixing claim.
+
+|Step/Tier|Hypothesis|Expected observation/test|Result|Numerical line|Evidence|
+|---|---|---|---|---|---|
+|506a / Tier1|Protected-image restriction gives an exact reduced feasibility chain.|Compare all full-P lifts with independent injection transitions and direct packet aggregation.|NOTHING for unconditional/literal quotient; exact iid-uniform quotient proved.|8 N3–N6 carriers;678 P/113 quotient states; lifts(N−\|U\|)!; max discrepancy2.651e-13; floor-index counterexample difference1431655765/9223372036854775808.|notes/PROTECTED_BLOCK_NULL_HORIZON_QUOTIENT_STUDY_20261030.md;results/protected_block_null_horizon_quotient_study_20261030/EXACT.json|
+|506b / Tier1|2048 versus8192 proposals can resolve meaningful protected-null endpoint shifts at n16.|Freeze S2=8,E8=.08,floor/joint=.25; four excluded2EN/2FI pilots; exact finite n16 instrument and full seed rebuild before any main comparison.|UNCLEAR / UNPOWERED; main0/16, no horizon finding.|8/8 endpoints valid;0 caps; pilot ΔS2−1.75,ΔE8−.04324; n16 working detectable S2=4.066,E8=.11847,rate=.63199; rate power at.25=.00746972; standalone rebuild12/12.|results/protected_block_null_horizon_quotient_study_20261030/PILOT.json;results/protected_block_null_horizon_quotient_study_20261030/FULL_REBUILD.json|
+
+NEXT: Derive and validate a weighted-index quotient retaining unused-image weight classes on fresh synthetic N3–N6 carriers.
+
+<!-- step524 rebase fold sha256:6c06787a2594b52d261978090bf946ba12a4be8c5da0c42b5dc025769e50fb3d path:notes/pending/step513_IDEAS_ROWS.md -->
+
+## Step524 received administrative handoff after rebase: step513_IDEAS_ROWS.md
+
+| Tier | Result | Evidence | Limit |
+| --- | --- | --- | --- |
+| 1 | Independent sparse cycle3 projection proof and complete N4 census agree with the producer; all 16 N20 returned certificates reconstruct to their sealed hashes. | [Step 513 audit](CYCLE3_SPARSE_CIRCUIT_INDEPENDENT_AUDIT_20261030.md) | Synthetic only; follow-up ran controls before freeze, measured the pilot components, and repeated the census and certificate rebuild. |
+
+The sparse selector circuit preserves the complete physical-key fibres in the proved model, and the exhaustive small census agrees for all 256 packets. All 16 saved witnesses and their full assignments were independently reconstructed and verified, while the original finite timing reduction was reproduced only from receipts.
+
+<!-- step524 rebase fold sha256:ade486f47b65c4341f50f9753ecacba405bf86fb20059ebe77ac172a761394bc path:notes/pending/step519_IDEAS_ROWS.md -->
+
+## Step524 received administrative handoff after rebase: step519_IDEAS_ROWS.md
+
+# Step 519 pending Tier 1 handoff
+
+| Tier | Item | Result | Receipt |
+|---|---|---|---|
+| 1 | Canonical K0 complete trajectories versus paired uniform equality-partition control | FAILED_CONTROL; excluded eight-group pilot only; 32-group main forbidden by binding pre-pilot semantic-control gate | [Report](K0_COMPLETE_PROSE_ONSET_20261030.md) |
+
+The eight-group pilot had NAT occupancy .1250 then .1484, versus .1146 then .1345 for the paired control, with paired change .00347 and a 97.5% interval of [−.04253, .04861]. A pre-pilot action-order rejection test was incomplete, so the later successful audit cannot authorize the main run.
+
+<!-- step524 rebase fold sha256:50a46d0a122dfe14ec519786cb5d340208082822160dc0e949cf448d9a853940 path:notes/pending/step520_IDEAS_ROWS.md -->
+
+## Step524 received administrative handoff after rebase: step520_IDEAS_ROWS.md
+
+| Date / Tier / task | Hypothesis | Result | Status | Interpretation |
+|---|---|---|---|---|
+| 2026-10-30 / Tier 1 / step520 corridor inventory | A fixed 312-cell inverse-rail corridor menu may satisfy the balanced early/late and isolated S2 thresholds. | 312 distinct action tables, zero legality violations; the required pilot ordering failed and the sweep was interrupted without a sealed table. | UNKNOWN; no pass count or frontier. | This is not a finite-menu exclusion or a prose result. |
+
+The corridor instrument's reference COR30 reproduced its historical ratio and S2, and its width-38 map differs from the older COR38 map. The pilot started too early, so the experiment has no valid menu verdict and needs a fresh properly ordered execution.
+
+<!-- step524 rebase fold sha256:86b7a3a1eb77ee5e61f6c9f7f026e5733d57fa3fdd31c258617e578472e40105 path:notes/pending/step521_IDEAS_ROWS.md -->
+
+## Step524 received administrative handoff after rebase: step521_IDEAS_ROWS.md
+
+Step 521 authenticated all nine source books and reproduced the eight-site conveyor witness, but did not independently rebuild the twelve predictions. A small exact physical-path check and full-size permutation/no-double checks passed; the pilot, census, certificate and comparison remain unrun, so there is no new cipher verdict.
+
+| 2026-10-30 / Tier1 / step521 independent onset replay | Check step504's finite onset predictions independently. | INCOMPLETE: nine source pins and N8 witness checked; small exact path and 24 legality controls pass; no pilot or census. | UNKNOWN; no independent gate count, signal, recovery or family-weight credit. | [Partial report](MARATHON29_MOMENTS_INDEPENDENT_REPLAY_20261030.md). |
+
+<!-- step524 rebase fold sha256:959b33a0bbff97fc28ea4f37615b6935f0ce3aab76d4d98a20a3e9a42273a4e7 path:notes/pending/step522_IDEAS_ROWS.md -->
+
+## Step524 received administrative handoff after rebase: step522_IDEAS_ROWS.md
+
+# Step 522 — pending Tier 1 ledger rows
+
+| Item | Result | Scope |
+|---|---|---|
+| 319: duration pilot whole-group bound | Conditional empirical-plan K0 mean .086167593829, gap .058389816052; Hoeffding sufficient even n=2,164 at one-sided .025 and power ≥.8 | Fixed keys, balanced independent groups, four saved plans sampled uniformly per language and regenerated independent letters; not fresh-K or Eye replication. |
+| 319: saved-carrier and dependence audit | 48/48 count and moment checks pass; max error 1.60e−14 hits; 54-path physical toy exhibits nonzero covariance | Step 490 remains UNPOWERED; no population exclusion, new draws, recovery-gate or weight change. |
+
+A conservative bound needs 2,164 synthetic groups under the specifically defined saved-plan design, but the eight plans do not identify the original fresh-duration population mean or unknown-key variability. One preliminary two-row development precheck preceded complete serialized-fixture validation; the validated pilot was then rerun before the 48-row audit, so the originally requested strict ordering was not met.
