@@ -1,0 +1,15 @@
+{
+  "development_time_caps_are_not_wrong_values": 3,
+  "faults": [
+    {
+      "first_attempt": "a renamed file with identical bytes was expected to fail a content-addressed seal; it correctly passed",
+      "fix": "mutate serialized nodes count before expecting digest rejection",
+      "preserved_first_sha256": "a58064ee10bbc6500d4cbfbeba6d008d1700fe61ba50fab3ac695a2ba257045e",
+      "scientific_values_affected": false,
+      "stage": "preflight serialized seal mutation"
+    }
+  ],
+  "logic_fixes": 1,
+  "remaining_logic_fixes": 1,
+  "wrong_value_faults": 1
+}
