@@ -1,0 +1,56 @@
+{
+  "AFF83": {
+    "deduced_secret_bits": 0,
+    "implemented_sampler_upper_bits": 32,
+    "solver": "For the exact artificial seeded key generator, enumerate <=2^32 seeds and invert a short prefix; 1-2 synthetic bodies suffice for cheap alphabet-validity filtering in principle. No benchmark, uniqueness or recovery gate demonstrated. General freely keyed family is much larger and cannot inherit this seed bound.",
+    "unrestricted_tuple_bits": {
+      "27": 755.0843791266175,
+      "30": 789.1960658818123
+    }
+  },
+  "HASH8": {
+    "deduced_secret_bits": 0,
+    "implemented_sampler_upper_bits": 32,
+    "solver": "For the exact artificial seeded key generator, enumerate <=2^32 seeds and invert a short prefix; 1-2 synthetic bodies suffice for cheap alphabet-validity filtering in principle. No benchmark, uniqueness or recovery gate demonstrated. General freely keyed family is much larger and cannot inherit this seed bound.",
+    "unrestricted_tuple_bits": {
+      "27": 413.8993006704089,
+      "30": 413.8993006704089
+    }
+  },
+  "K0": {
+    "deduced_secret_bits": 0,
+    "loose_tuple_bits": {
+      "27": 11754.427193725845,
+      "30": 13013.468697874818
+    },
+    "mechanical": "Complete serialized law has an initial83-permutation (413.899301 bits), reader sites, shared shuffle and8 swap pairs per letter. A loose unrestricted permutation-action tuple upper count is (A+1)*log2(83!)+log2(83!/(83-A)!), before gauge quotient; the frozen K0 prior restricts actions substantially.",
+    "solver": "No ciphertext-only <=2^40 attack established for the physical K0 family. The finite synthetic trial index is not an inferred developer key. K0 is only PARTIAL by its own reference-rate/S2 definition, with E8 above .30."
+  },
+  "LCG82": {
+    "deduced_secret_bits": 0,
+    "implemented_sampler_upper_bits": 32,
+    "solver": "For the exact artificial seeded key generator, enumerate <=2^32 seeds and invert a short prefix; 1-2 synthetic bodies suffice for cheap alphabet-validity filtering in principle. No benchmark, uniqueness or recovery gate demonstrated. General freely keyed family is much larger and cannot inherit this seed bound.",
+    "unrestricted_tuple_bits": {
+      "27": 445.8993006704089,
+      "30": 445.8993006704089
+    }
+  },
+  "SUM83": {
+    "deduced_secret_bits": 0,
+    "implemented_sampler_upper_bits": 32,
+    "solver": "For the exact artificial seeded key generator, enumerate <=2^32 seeds and invert a short prefix; 1-2 synthetic bodies suffice for cheap alphabet-validity filtering in principle. No benchmark, uniqueness or recovery gate demonstrated. General freely keyed family is much larger and cannot inherit this seed bound.",
+    "unrestricted_tuple_bits": {
+      "27": 584.9534305468636,
+      "30": 602.2175982171149
+    }
+  },
+  "TAB83": {
+    "deduced_secret_bits": 0,
+    "implemented_sampler_upper_bits": 32,
+    "solver": "For the exact artificial seeded key generator, enumerate <=2^32 seeds and invert a short prefix; 1-2 synthetic bodies suffice for cheap alphabet-validity filtering in principle. No benchmark, uniqueness or recovery gate demonstrated. General freely keyed family is much larger and cannot inherit this seed bound.",
+    "unrestricted_tuple_bits": {
+      "27": 14088.638847045702,
+      "30": 15521.56476367656
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "exposure": "All initial main summaries had been viewed before this conservative correction. No formula, parameter, source, counter, seed namespace or floor changed.",
+  "final_verdict": "DOUBLES_KILL if doubles>0; else NULL_REACHES if null partial predicate and original joint_count>=1; else NONE if original partial predicate false; else CANDIDATE if original full predicate; else PARTIAL",
+  "fresh_cohort_base": 475200000,
+  "old_cohort": "initial main475100000 retained intact and excluded from confirmatory final cohort",
+  "old_rule_pins": [
+    {
+      "bytes": 11048,
+      "path": "results/marathon28_game_dev_ciphers_20261030/MAIN_FREEZE.json",
+      "sha256": "3e88fdfef38a167e647eeb32b98e66334e0807ea74dcb428eb504f14f3ce8054"
+    },
+    {
+      "bytes": 21158,
+      "path": "results/marathon28_game_dev_ciphers_20261030/MAIN.json",
+      "sha256": "033a5a51cf13d0341a4a92af3bac8ce05b1e382e40ba854efd7325b53069887e"
+    },
+    {
+      "bytes": 961,
+      "path": "results/marathon28_game_dev_ciphers_20261030/MAIN.md",
+      "sha256": "4ce974d861121307a9943e0620ae43609acaebf1724c37ad71819982d16af29c"
+    },
+    {
+      "bytes": 1264,
+      "path": "results/marathon28_game_dev_ciphers_20261030/MAIN_SEAL.json",
+      "sha256": "7a5381eaaa66ecd79efc98ed6d1bb7ac2944aa269f888fd829212bc4a74c5a32"
+    }
+  ],
+  "pilot_replayed": "identical Holm tests on same eight excluded groups; PASS",
+  "pre_freeze_rehearsal": [
+    {
+      "fixture": 0,
+      "got": "DOUBLES_KILL",
+      "want": "DOUBLES_KILL"
+    },
+    {
+      "fixture": 1,
+      "got": "NULL_REACHES",
+      "want": "NULL_REACHES"
+    },
+    {
+      "fixture": 2,
+      "got": "NONE",
+      "want": "NONE"
+    },
+    {
+      "fixture": 3,
+      "got": "PARTIAL",
+      "want": "PARTIAL"
+    },
+    {
+      "fixture": 4,
+      "got": "CANDIDATE",
+      "want": "CANDIDATE"
+    },
+    {
+      "fixture": 5,
+      "got": "PARTIAL",
+      "want": "PARTIAL"
+    },
+    {
+      "fixture": 6,
+      "got": "NONE",
+      "want": "NONE"
+    },
+    {
+      "fixture": 7,
+      "got": "NONE",
+      "want": "NONE"
+    },
+    {
+      "fixture": 8,
+      "got": "CANDIDATE",
+      "want": "CANDIDATE"
+    },
+    {
+      "case": "S2_ONLY",
+      "fixture": 9,
+      "got": "NULL_REACHES",
+      "want": "NULL_REACHES"
+    },
+    {
+      "case": "E8_ONLY",
+      "fixture": 10,
+      "got": "NULL_REACHES",
+      "want": "NULL_REACHES"
+    },
+    {
+      "case": "CANDIDATE_WITH_PARTIAL_NULL",
+      "fixture": 11,
+      "got": "NULL_REACHES",
+      "want": "NULL_REACHES"
+    }
+  ],
+  "reason": "The initial frozen full-null conjunction was too narrow: an own null reproducing a PARTIAL result must also kill that result. NULL_REACHES now uses the same partial OR predicate as the original arm, with original joint_count>=1; full is a subset.",
+  "utc": "2026-10-30T04:13:11.708068+00:00"
+}
