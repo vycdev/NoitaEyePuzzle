@@ -1,0 +1,13 @@
+[
+  {
+    "logic_fix": 1,
+    "utc": "2026-10-30T15:34:42.295485+00:00",
+    "before_pilot_or_B_Eye": true,
+    "failed_expectation": "The no-reset wrong consumer should change within-body equality patterns. It changed none.",
+    "cause": "A common left permutation at a body start cancels from every within-body site equality; that comparator cannot detect no-reset.",
+    "fix": "Execute the real no-reset physical consumer and compare its entire emitted ciphertext against the planted ciphertext, including body resets. Same exact-byte expectation for wrong composition and reader+1.",
+    "legal_key_excluded": false,
+    "solver_wrong_value": false,
+    "all64_legal_plants_both_SAT": true
+  }
+]

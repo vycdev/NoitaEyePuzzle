@@ -1,0 +1,48 @@
+{
+  "faults": [
+    {
+      "caught": 64,
+      "expected": "exact planted ciphertext changes",
+      "fault": "wrong_composition",
+      "first_receipt": "plant_736000000"
+    },
+    {
+      "caught": 64,
+      "expected": "exact planted ciphertext changes",
+      "fault": "reader_off_one",
+      "first_receipt": "plant_736000000"
+    },
+    {
+      "caught": 64,
+      "expected": "exact planted ciphertext changes",
+      "fault": "no_reset",
+      "first_receipt": "plant_736000000"
+    },
+    {
+      "expected_boundary_equal_pairs": 1,
+      "fault": "gap_off_one",
+      "wrong_consumer": 0
+    },
+    {
+      "expected_full_consumer": false,
+      "fault": "drop_unequal",
+      "fixture_S": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "fixture_pt": [
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "wrong_consumer": true
+    }
+  ],
+  "real_code_executed": true,
+  "status": "PASS"
+}

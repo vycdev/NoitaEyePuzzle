@@ -1,0 +1,41 @@
+{
+  "N": 83,
+  "cells": [
+    "WF11",
+    "BG00",
+    "RF11",
+    "DG01",
+    "SF10",
+    "SL11",
+    "CG00",
+    "NT01"
+  ],
+  "futility_stop": "after each complete matched K0+uniform block, stop if any cell cannot attain90%",
+  "gap": 12,
+  "plants": 64,
+  "power_K0_groups": 12,
+  "power_cap_each_encoder_seconds": 45,
+  "power_cells": [
+    "WF11",
+    "BG00",
+    "RF11"
+  ],
+  "power_uniform_groups": 12,
+  "reducer_passes": 5,
+  "required_K0_joint_UNSAT_per_cell": 4,
+  "seed_start": 736000000,
+  "solver_controls": "64 full-size witnesses pinned in both encoders, plus unpinned toy and UNSAT fixtures; no recovery credit",
+  "source": "8 saved TB3/A+BE3 texts from step703, 4 EN+4 FI; only source texts reused, new uniform decks/selectors",
+  "stronger_gap_retry": false,
+  "theory_sha256": "170a2ddb953c3296c346dbb2f1b1f8ac15a153c4c8cd5fb907c5d80ae56b0a88",
+  "toy": {
+    "A": [
+      3,
+      4
+    ],
+    "N": 11,
+    "all_cells": 40,
+    "deck_quotient": "All11! decks have identical label equality pattern. Enumerate identity representative and check a fixed non-affine representative as well. No claim of iterating11! files.",
+    "words": "all A^4 words; every legal selector tuple, deck-permutation quotient proved"
+  }
+}
