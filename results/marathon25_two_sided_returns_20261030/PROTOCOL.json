@@ -1,0 +1,73 @@
+{
+  "step": 426,
+  "stage_caps_seconds": [
+    1200,
+    2700,
+    3000,
+    4200,
+    1200
+  ],
+  "total_cap": 14400,
+  "synthetic_only": true,
+  "allowed_targets": {
+    "E8": 0.227,
+    "S2": 66,
+    "b": 110.9041095890411,
+    "F_early": 0.06060606060606061,
+    "F_late": 0.5151515151515151,
+    "log_rate_slope": 0.010473108393564188,
+    "R_early_over_R_flat": 0.4958886780518659
+  },
+  "lag_reference": [
+    4,
+    11,
+    17,
+    34,
+    17
+  ],
+  "floors": {
+    "passages": 18,
+    "extras": 13,
+    "max_offsets": 4,
+    "closures": 69,
+    "noncommuting": 119,
+    "triangle_agreements": 25
+  },
+  "pilot_controls": {
+    "injected397_E8_max": 0.3,
+    "K0_E8": [
+      0.23,
+      0.57
+    ],
+    "OR0_minus_K0_S2_min_exclusive": 150
+  },
+  "separability": "Paired bootstrap95 target excludes zero; abs(other normalized effect)<.5*abs(own normalized effect). S2 scale66,E8 scale.227. Marginal factorial contrasts averaged over the other dial; bootstrap stratifies whole groups by language.",
+  "advance": {
+    "E8_max": 0.3,
+    "S2_max": 150,
+    "triangle_hits_min": 3,
+    "one_cell_per_separable_family": true
+  },
+  "main": {
+    "n": 32,
+    "EN": 16,
+    "FI": 16,
+    "resamples": 2000,
+    "E8_max": 0.227,
+    "E8_reference_in_central95": true,
+    "S2": [
+      55,
+      80
+    ],
+    "triangle_min": 25,
+    "conflicts": 0,
+    "joint_relative_to_K0_min": -0.15
+  },
+  "verdicts": [
+    "FAILED_CONTROL",
+    "PILOT_STOP",
+    "NONE",
+    "PARTIAL",
+    "HITS_CORNER"
+  ]
+}
