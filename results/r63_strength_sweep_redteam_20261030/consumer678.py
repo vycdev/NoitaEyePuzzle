@@ -4,7 +4,7 @@ import numpy as np
 ARMS=['K0']+[f'R_{k}_3' for k in range(3,9)]
 FLOORS=['passages','extras','closures','noncommuting','triangle_agreements']
 FIELDS=['joint','C5','S2','E8']+[f'occ{i}' for i in range(5)]+['floor_'+f for f in FLOORS]
-CONTRASTS=[(f'R_{k+1}_3',f'R_{k}_3') for k in range(3,8)]+[(f'R_{k}_3','R_6_3') for k in (3,4,5,7,8)]
+CONTRASTS=list(dict.fromkeys([(f'R_{k+1}_3',f'R_{k}_3') for k in range(3,8)]+[(f'R_{k}_3','R_6_3') for k in (3,4,5,7,8)]))
 def consume(rows,n,replicates=10000):
  by={(r['trial'],r['id']):r for r in rows}; ids=sorted({r['trial'] for r in rows})
  if len(rows)!=7*n or len(by)!=len(rows) or len(ids)!=n or any((t,a) not in by for t in ids for a in ARMS):raise ValueError('missing, duplicate, or empty allocation')

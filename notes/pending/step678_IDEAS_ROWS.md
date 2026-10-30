@@ -1,5 +1,5 @@
 | Tier | Idea | Result | Evidence |
 |---|---|---|---|
-| 1 | Independently rebuild the delay-three strength curve | INCOMPLETE before main release; fixture, codec, counter, discovery and synthetic consumer checks partially pass, but required end-to-end controls and measured pilot remain open. | notes/R63_STRENGTH_SWEEP_REDTEAM_20261030.md |
+| 1 | Independently rebuild the delay-three strength curve | AGREES on the frozen 64-block synthetic cohort; 448 physical replays, 112 discovery audits, 56 seed regenerations and independently replayed bootstrap statistics match. | notes/R63_STRENGTH_SWEEP_REDTEAM_20261030.md |
 
-The authenticated source cohort has 64 matched seven-arm blocks and the completed checks support parts of the independent instrument. The main curve has not been independently rebuilt, so the historical counts and slope are not independently confirmed.
+The independent rebuild reproduces the seven-arm counts, slope and paired contrasts without reading or fitting the Eye input. Shared generators and detectors, fixed books, selected-cell ancestry and the exposed finite cohort limit the conclusion.
