@@ -1,0 +1,3 @@
+# Pre-pilot freeze
+
+Frozen at 2026-10-30T01:06:07Z, before packet-record inspection. Protocol SHA256 34930080f029e5b94de79e10e285ae754764eb390158e3d4a165fa134482f6db; pipeline code SHA256 5f98b6088fdf1dd8cf4625e5031fe2f6e7e03dd585aa92a777920ed40b2674b7; artificial-control receipt SHA256 c07849bf6e4eeb5cb3c86e6168f888458202b165fd64ba7cd92537806d34bda1. The code fixes observer, geometry, interval comparator, group summaries, stratified bootstrap seed 405200000 and 2000 draws, serialized comparator, report text, artificial seed 405000000, controls and fault mutations. Selection is minimum trial ID per language; no nulls. Pilot mismatch causes PILOT_STOP without continuation. Stage start and outcome are recorded separately.

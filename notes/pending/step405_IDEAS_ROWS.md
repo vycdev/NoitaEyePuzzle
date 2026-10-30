@@ -1,3 +1,3 @@
-| 405 | Tier 1 | Supplied-state K0 triangle precheck | INCOMPLETE: no pilot or cohort measurement; synthetic physical diagnostic shows K0's exclusion can make the requested 00 baseline differ from K0. |
+| 405 | Tier 1 | Supplied-state K0 triangle controls and pilot | FAILED_CONTROL: two paired pilot groups replay exactly and 00/11 match originals; frozen bootstrap accepts empty lowercase-language strata, so main stopped. |
 
-A legal synthetic example produces different K0 and 00 outputs despite identical persistent decks, so the saved-cohort equality needs an actual test. The full pre-pilot controls and measurement remain unfinished; no historical support estimates or readable text resulted.
+Both saved pilot pairs passed physical and fixed-state endpoint checks, but the frozen bootstrap mishandles their language labels and the finalizer fails to catch it. No historical support estimates, contribution estimates or readable text resulted.

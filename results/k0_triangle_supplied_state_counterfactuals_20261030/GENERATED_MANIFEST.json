@@ -4,7 +4,53 @@
       "path": "results/k0_triangle_supplied_state_counterfactuals_20261030/generated/control.json",
       "bytes": 922,
       "sha256": "7a634875606ba05281ae685c9ae98eed6ed77dec953fd65875c82efa1702f88a"
+    },
+    {
+      "path": "results/k0_triangle_supplied_state_counterfactuals_20261030/generated/controls.json",
+      "bytes": 543,
+      "sha256": "c07849bf6e4eeb5cb3c86e6168f888458202b165fd64ba7cd92537806d34bda1"
+    },
+    {
+      "path": "results/k0_triangle_supplied_state_counterfactuals_20261030/generated/pilot.json",
+      "bytes": 486,
+      "sha256": "0759a23582658d077b23d1132a2ffb41bcfbe300f53b205e310012309257939a"
+    },
+    {
+      "path": "results/k0_triangle_supplied_state_counterfactuals_20261030/generated/lowercase_diagnostic.json",
+      "bytes": 393,
+      "sha256": "83900d074ca239b138a48faa39851d07198e90ebbd51d6ef7918bee3ebb3d064"
+    },
+    {
+      "path": "results/k0_triangle_supplied_state_counterfactuals_20261030/generated/control_build/inputs.json",
+      "bytes": 1776,
+      "sha256": "a608ba497b18fff538e6c24497411adad4f0457d288aef2fd172dd36c4ce773e"
+    },
+    {
+      "path": "results/k0_triangle_supplied_state_counterfactuals_20261030/generated/control_build/packet.json",
+      "bytes": 147209,
+      "sha256": "35d25920fb435a148447cfbd414f6dfff0324a1cfc9407394d2ee0471352e662"
+    },
+    {
+      "path": "results/k0_triangle_supplied_state_counterfactuals_20261030/generated/control_rebuild/inputs.json",
+      "bytes": 1776,
+      "sha256": "a608ba497b18fff538e6c24497411adad4f0457d288aef2fd172dd36c4ce773e"
+    },
+    {
+      "path": "results/k0_triangle_supplied_state_counterfactuals_20261030/generated/control_rebuild/packet.json",
+      "bytes": 147209,
+      "sha256": "35d25920fb435a148447cfbd414f6dfff0324a1cfc9407394d2ee0471352e662"
+    },
+    {
+      "path": "results/k0_triangle_supplied_state_counterfactuals_20261030/generated/reconstruction/lowercase_diagnostic.json",
+      "bytes": 393,
+      "sha256": "83900d074ca239b138a48faa39851d07198e90ebbd51d6ef7918bee3ebb3d064"
     }
   ],
-  "reconstruct": "PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 UV_THREADPOOL_SIZE=1 /Users/vycdev/eyeloop/venv/bin/python results/k0_triangle_supplied_state_counterfactuals_20261030/control_405.py"
+  "commands": [
+    "PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 UV_THREADPOOL_SIZE=1 /Users/vycdev/eyeloop/venv/bin/python results/k0_triangle_supplied_state_counterfactuals_20261030/control_405.py",
+    "PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 UV_THREADPOOL_SIZE=1 /Users/vycdev/eyeloop/venv/bin/python results/k0_triangle_supplied_state_counterfactuals_20261030/pipeline_405.py controls",
+    "PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 UV_THREADPOOL_SIZE=1 /Users/vycdev/eyeloop/venv/bin/python results/k0_triangle_supplied_state_counterfactuals_20261030/pipeline_405.py pilot",
+    "PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 UV_THREADPOOL_SIZE=1 /Users/vycdev/eyeloop/venv/bin/python results/k0_triangle_supplied_state_counterfactuals_20261030/diagnose_405.py"
+  ],
+  "note": "controls require empty generated/control_build and control_rebuild directories; elapsed times vary. Frozen pipeline has a known bootstrap/finalizer defect; do not use for main."
 }
