@@ -13412,3 +13412,23 @@ The planned preparation gate was not completed before the pilot, making the over
 
 Both saved pilot pairs passed physical and fixed-state endpoint checks, but the frozen bootstrap mishandles their language labels and the finalizer fails to catch it. No historical support estimates, contribution estimates or readable text resulted.
 
+
+
+<!-- step398 administrative fold: step392_IDEAS_ROWS.md; sha256:6121067dd1bfe22cd0524f0dcb4cbf2b46589a3bde460bfe1c6fb1559c48cf8d -->
+
+# Step 392 pending IDEAS handoff
+
+| Tier | Idea | Result | Evidence |
+|---|---|---|---|
+| 1 | Independent A3 direct-state equality-crib projected counts on six frozen step332 seeds | PILOT_STOP / INCOMPLETE: disjoint N8 pilot K0 C1 timed out; six-seed main not run, no historical comparison. | [Report](../EQUALITY_CRIB_N8_INDEPENDENT_REDTEAM_20261030.md) |
+
+The independent counter matched complete physical key enumeration on small binary and ternary controls, including both reader rules. Its larger pilot did not complete all required planted cases within the frozen caps, so it cannot yet independently confirm the historical six-seed results.
+
+
+
+<!-- step398 administrative fold: step403_IDEAS_ROWS.md; sha256:de0582ad0f79a5010587ab370f25c371c27e310d8f245fe523034f591e86858a -->
+
+| 403 | Tier 1 | Independent N5/A2 forward kernels and named-map partition | FAILED_CONTROL: reconstruction receipts undercount the files actually checked; diagnostic L14 176,896,400/335,544,320 and K_eff 51,600 are not regraded. Producer receipts lack individual control verdicts. |
+
+The independent synthetic run produced the same exposed curve totals through length 14 and the same named-map count, but a reporting correctness failure prevents a passed audit. Its control totals match the available producer aggregates; those receipts do not contain the individual verdicts needed for the requested per-case comparison.
+
