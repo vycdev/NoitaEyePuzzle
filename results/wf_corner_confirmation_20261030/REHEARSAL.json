@@ -1,0 +1,46 @@
+{
+  "status": "FAILED_CONTROL",
+  "reason": "Mandatory any-mismatch stop triggered by the SHRINK branch rehearsal.",
+  "replay": {
+    "status": "PASS",
+    "groups": 8,
+    "originals": 24,
+    "nulls": 24,
+    "packets": 48,
+    "packet_bytes_match": true,
+    "score_bytes_match": true,
+    "physical_characters": 24648,
+    "no_doubles": true
+  },
+  "passed_branches": {
+    "FAILED_CONTROL": true,
+    "NULL_REACHES": true,
+    "CORNER": true,
+    "EYE_CONSISTENT": true
+  },
+  "failed_branch": {
+    "expected": "SHRINK",
+    "actual": "EYE_CONSISTENT",
+    "fixture": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/wf_corner_confirmation_20261030/generated/SHRINK_fixture.json",
+      "bytes": 3529,
+      "sha256": "dbfc133adc95767a68ae25336b1da29025a27c9415a2aa57b5e31240869b7d72"
+    },
+    "E8_median": 0.35,
+    "E8_central95": [
+      0.18,
+      0.28
+    ],
+    "cause": "The author changed only the median from .21 to .35 while retaining the .18-.28 interval. This is not a realizable empirical summary. The earlier EYE_CONSISTENT branch correctly has priority under the requested order and remains satisfied by the fixture. No invalid fixture repair or rerun was attempted after the stop."
+  },
+  "unrehearsed": [
+    "PARTIAL",
+    "qualifier branches",
+    "UNKNOWN closure",
+    "12 planned fault injections"
+  ],
+  "later_stages": "NOT_RUN_BY_MANDATORY_STOP",
+  "no_fresh_groups": true,
+  "no_WFD_keys_or_groups_generated": true,
+  "scope": "Implementation rehearsal failure, not evidence against WF or a failure of a fresh calibrated baseline."
+}
