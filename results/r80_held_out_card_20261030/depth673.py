@@ -10,18 +10,18 @@ def excluded_quant(a,x,p):
  k=max(0,min(n-1,math.ceil(p*n)-1))
  if x is not None and bisect.bisect_left(a,num(x))<=k:k+=1
  return a[k]
-def calibrate(target,refs):
+def calibrate(target,refs,fault=None):
  if len(refs)<2:return {'n_reference':len(refs),'undefined':True}
  cols={f:sorted(num(r[f]) for r in refs if r[f] is not None) for f in H}
  bands={f:(quant_sorted(cols[f],.025),quant_sorted(cols[f],.975)) for f in H}
- def bad(x,lo,hi):return x is None or (lo is not None and (num(x)<lo or num(x)>hi))
+ def bad(x,lo,hi):return x is None or (lo is not None and ((num(x)<=lo or num(x)>=hi) if fault=='inclusive_band' else (num(x)<lo or num(x)>hi)))
  outside=[f for f in H if bad(target[f],*bands[f])]
  counts=[]
  for r in refs:
   counts.append(sum(bad(r[f],excluded_quant(cols[f],r[f],.025),excluded_quant(cols[f],r[f],.975)) for f in H))
  n=len(refs);c=len(outside)
  def serial(x):return 'INF' if x==math.inf else x
- return {'n_reference':n,'count':c,'p':(sum(v>c for v in counts)+.5*sum(v==c for v in counts))/n,'outliers':outside,'bands':{f:[serial(x) for x in bands[f]] for f in H},'reference_count_distribution':dict(sorted(collections.Counter(map(str,counts)).items())),'rank_resolution':.5/n}
+ return {'n_reference':n,'count':c,'p':(sum((v<c if fault=='tail_direction' else v>c) for v in counts)+.5*sum(v==c for v in counts))/n,'outliers':outside,'bands':{f:[serial(x) for x in bands[f]] for f in H},'reference_count_distribution':dict(sorted(collections.Counter(map(str,counts)).items())),'rank_resolution':.5/n}
 def brute(target,refs):
  if len(refs)<2:return None
  def val(x):return math.inf if x=='INF' else x

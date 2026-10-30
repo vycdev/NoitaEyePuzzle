@@ -1,0 +1,27 @@
+[
+  {
+    "fault": "Triangle intersection omitted the second edge upper bound; the first preparation packet raised KeyError.",
+    "fix": "Included all three interval upper bounds.",
+    "rerun": "PASS on closed preparation file; no repeat of this fault.",
+    "stage": "preparation control"
+  },
+  {
+    "fault": "The first partial preparation recount overlapped the still-running generator and read only 224 of 288 packets, briefly violating the one-active-worker constraint.",
+    "fix": "Waited for generator exit and repeated the complete recount; no partial result was used.",
+    "rerun": "PASS: 288 packets.",
+    "stage": "preparation control"
+  },
+  {
+    "fault": "Frozen forecast scales generation and source-audit startup together with per-block work, instead of charging measured fixed setup once.",
+    "fix": "No post-pilot gate override or change to frozen code; separate post-stop diagnostics estimate setup and expose the overcharge.",
+    "rerun": "Not rerun: runtime failure requires stopping before main; setup-adjusted diagnostic remains above the cap.",
+    "stage": "forecast"
+  },
+  {
+    "effect": "Diagnostic only; neither production scoring route nor report consumer imports those modules. The earlier action cannot be undone.",
+    "fault": "historical_edges673.py imported the historical scientific reducers and producer counters to reproduce their disagreement, contrary to the instruction not to import them.",
+    "fix": "No further such imports during the pilot; independent owned scoring routes and saved historical values were used.",
+    "rerun": "The runtime gate failed, so no main cohort was generated.",
+    "stage": "initial preflight before freeze"
+  }
+]
