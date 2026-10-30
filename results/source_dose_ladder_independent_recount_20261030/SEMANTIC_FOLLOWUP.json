@@ -1,0 +1,72 @@
+{
+  "clocks": [
+    {
+      "monotonic": 1009853.594900875,
+      "stage": "start_postfreeze_harness",
+      "utc": "2026-10-30T04:21:27Z"
+    },
+    {
+      "monotonic": 1009853.599634541,
+      "stage": "synthetic_tests",
+      "utc": "2026-10-30T04:21:27Z"
+    },
+    {
+      "monotonic": 1009857.764570166,
+      "stage": "authenticated_included_pilot",
+      "utc": "2026-10-30T04:21:31Z"
+    },
+    {
+      "monotonic": 1009870.861089125,
+      "stage": "full_semantic_recompute",
+      "utc": "2026-10-30T04:21:45Z"
+    },
+    {
+      "monotonic": 1009994.409231416,
+      "stage": "rehash_mutations",
+      "utc": "2026-10-30T04:23:48Z"
+    },
+    {
+      "monotonic": 1010003.663760083,
+      "stage": "empty_full_rebuild",
+      "utc": "2026-10-30T04:23:57Z"
+    }
+  ],
+  "elapsed_seconds": 150.06891862500925,
+  "empty_rebuild": "PASS",
+  "forecast_note": "Observed complete run is post-freeze; the original pre-freeze forecast did not include all routes.",
+  "full_output_hash": "29604fb88a3e4a7e87048ea44d15faceb5bf3360a739e70ff7743a910e99ed12",
+  "full_records": 864,
+  "included_balanced_records": 256,
+  "independent_pair_counters": 864,
+  "interpretation": "This is post-freeze validation, not proof that these tests preceded freeze or comparison.",
+  "rehash_mutations": {
+    "S": "REJECTED",
+    "censor": "REJECTED",
+    "comparison": "REJECTED",
+    "dose": "REJECTED",
+    "draw": "REJECTED",
+    "event": "REJECTED",
+    "identity": "REJECTED",
+    "lag_count": "REJECTED",
+    "opportunity": "REJECTED",
+    "power": "REJECTED",
+    "report": "REJECTED",
+    "risk": "REJECTED",
+    "selection": "REJECTED",
+    "table": "REJECTED"
+  },
+  "serialized_bytes": 15510318,
+  "status": "PASS_POST_FREEZE",
+  "synthetic": {
+    "boundaries_and_missing": "PASS",
+    "serialized_planned_32_shift": "PASS",
+    "three_pilot_branches": "PASS",
+    "tiny_exact_mean_pool": {
+      "0.0": 1,
+      "0.25": 4,
+      "0.5": 6,
+      "0.75": 4,
+      "1.0": 1
+    }
+  }
+}
