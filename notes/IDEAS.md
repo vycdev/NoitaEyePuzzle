@@ -1,7 +1,7 @@
 On October 30, 2026, we tested the unchanged small-cipher solver on larger made-up messages containing 548 symbols.
 The controls reproduced both earlier results exactly, and the pilot compared the two budgets fixed in advance.
 The larger experiment recovered 0 of eight development messages to the required accuracy, with search and pipeline failures recorded separately.
-The cost comparison includes unsuccessful searches, but three sizes cannot establish a dependable rule for still larger messages.
+The cost comparison cannot establish a dependable rule for larger messages, and 35 incoming research notes were filed with their original limits.
 No readable unknown text appeared, and the next task is to reduce the large catalogues while preserving the exact source probabilities.
 
 ## Step425 ciphertext-only N11 v4 — October30,2026
@@ -13687,3 +13687,343 @@ An independent recount matched the earlier zero counts in both arms, with 0/32 p
 | 1 | step417 independent historical sampler profile | Six authenticated synthetic packet inputs; fixed-work 65,536-proposal excluded N7/N9 pilots and empty-directory repeats | PILOT_STOP: pilot hits 1/65,536 and 913/65,536; exact repeat and physical witness checks pass. Doubled frozen forecast plus reserve 13,325.662s exceeds 10,422.164s remaining. | 0/12 main streams; no N11 measurement or six-packet comparison. Forecast deliberately conservative; kernel and exact source scorer shared. [Report](HISTORICAL_SAMPLER_STALL_INDEPENDENT_PROFILE_20261030.md). |
 
 The two excluded pilot streams reproduced their counts, witnesses, anonymous classes and source scores exactly. Their frozen runtime forecast exceeded the allowed budget, so the requested main profile did not run and no new cipher or recovery conclusion follows.
+
+## Step425 delivery-rebase handoffs
+
+<!-- step425 fold: step402_IDEAS_ROWS.md; sha256:ac688d4e6b15b2af2d476ece030922061d9f7a3b3223ac1794bf31df200cffff -->
+
+# Step402 lane3 handoff
+
+The A3 toy tree works: both N4/A3 and N5/A3 pass all 7,776 legal fork assignments and 32 fresh plants each. The full requested control still requires positive A2 framed plants, which cannot exist, so the Stage0 stop rule leaves new thresholds, scaling residuals and N83 placement unrun; the old N5/A2 K_eff=51,600 and L_fit=15 remain unchanged.
+
+| Tier | Hypothesis /expected observation | Test | Result /numerical line |
+|---|---|---|---|
+| 1 | Three input letters repair the published three-child framing /legal plants exist in N4/A3 and N5/A3 | ceil(d/4) fork/leaf scaling; exhaustive fork labels, physical forward encryption, independent inverse decoding, seed replay | A3 control PASS: 7,776/1,594,323 assignments; each cell 2,029,536 exhaustive characters plus 32/32 random plants; all 64 plant hashes replay. Full task FAILED_CONTROL because the separate per-cell A2 positive-plant requirement remains impossible. |
+| 1 | The retained fork tree supports positive A2 framed controls /32 plants per A2 cell | All 8,192 fork-edge assignments; independent falling-factorial product | NOTHING for existence: 0 legal assignments; each ternary fork 0/8; minimum A3. Smallest leaf-preserving binary topology repair adds three branching vertices, but changes the requested tree. |
+| 1 | Frozen free-fit/unicity scaling is valid on the requested grid | Required Stage0 gate before new curves, language power check and 20% residual test | UNCLEAR /NOT TESTED: Stage0 full-grid stop; only historical N5/A2 K_eff51,600, L_fit15, tail24 reused unchanged. No new L_uni, residual or N83 extrapolation, no Eye-symbol access or gate credit. |
+
+Report: [K0_UNICITY_V2_A3_20261030.md](K0_UNICITY_V2_A3_20261030.md). Receipts: [results/k0_unicity_v2_a3_20261030](../results/k0_unicity_v2_a3_20261030/VERDICT.json).
+
+NEXT: Freeze a feasible grid with A3 positive framing and A2 negative-only framing, explicitly handling the zero free-source denominator at N4/A3, then rerun the threshold experiment.
+
+<!-- step425 fold: step410_IDEAS_ROWS.md; sha256:a0f36d4a676570e7cb09bef8c7d7235e59ac41cc5182f1951ac031b1b5a39a00 -->
+
+Step410 independently reconstructed the canonical A+BE3, level3 parent, RA12 eight-swap and K0 factories in Python and passed complete development/rebuild routes. The first EN pilot matched all four physical fields, then the frozen Q byte comparison stopped on0.0 versus0; no historical E8/S2/joint comparison or remaining-ID advance occurred, and398 remains FAILED_CONTROL.
+
+|ID|Tier|Idea / finite test|Result|Status|Evidence|
+|---|---|---|---|---|---|
+|S410-FACTORY|1|Fresh Python canonical source/key/physical reconstruction; nine disjoint book-spanning development IDs and two sealed historical pilots|Nine development routes/rebuilds pass; first EN physical fields4/4 match,1/8 requested physical groups;0/8 complete pipeline comparisons; FI and six remaining IDs uncredited|UNCLEAR; no SIGNAL or gate credit|notes/K0_CANONICAL_FACTORY_PYTHON_REDTEAM_20261030.md; results/k0_canonical_factory_python_redteam_20261030/CONTRACT.json|
+|S410-JSON|1|Frozen canonical JSON companion comparison and injected-corruption reporter|Q.rate[1] float0.0 versus integer0, byte218, despite semantic equality; serialization DISCREPANCY retained; historical H/score/E8/S2/joint/median comparison not reached; no after-exposure regrading|UNCLEAR; implementation serialization issue, no scientific family disagreement established|results/k0_canonical_factory_python_redteam_20261030/SERIALIZATION_DISCREPANCY.json; RESULT.json|
+
+NEXT: Develop and freeze JS-compatible canonical numeric serialization on disjoint fixtures before a newly directed eight-baseline replay.
+
+<!-- step425 fold: step415_IDEAS_ROWS.md; sha256:9191a05868eaaa4c1167ceac4bd42544738672ff33e7ea1bb6e21f78199c41b0 -->
+
+# Step415 Tier1 handoff — lane4, October30,2026
+
+The two specified toy extensions were completely rebuilt and certified, and every infinite common input word eventually admits a fixed output-tail bijection even though no uniform burn-in works for all words. No readable unknown text appeared, and the seven-card case is exactly an inactive-card embedding rather than independent evidence about a new mechanism.
+
+| ID / Tier | Hypothesis | Test and falsifier | Result | Numerical receipt |
+|---|---|---|---|---|
+|415a / Tier1|The specified N6/A3 complete-action LF4 machine uniformly enters full compatibility C.|All81 ordered length-two prefix pairs; complete literal graph; reachable non-C physical lasso refutes entrance.|NOTHING for uniform C entrance; COMPLETE fixed toy, no family exclusion.|5367 states/16101 edges;1737 C states;2802 non-C SCCs,60 cyclic; prefixes00/10, stem12, literal26-input cycle; full previous faces retained.|
+|415b / Tier1|Failure to enter C prevents eventual realized-output bijections at N6/A3.|Check every actual internal arrow of every cyclic SCC, with independently verified SCCs/maps and conflict witnesses.|NOTHING for that implication: EVERY infinite common word eventually has a word-dependent fixed realized-tail bijection.|0 conflicting cyclic SCCs; all60 cyclic non-C SCCs admit maps; finite condensation proof;654 safe non-C states.|
+|415c / Tier1|One uniform realized-output burn exists despite the word-dependent settling theorem.|Exact finite first-arrow conflict monitor; backward-distance certificates; cyclic bad-state lasso plus arbitrarily delayed exit conflict refutes uniform burn.|NOTHING for uniform burn; COMPLETE exact negative at N6/A3 AND N6/A2, not just a failure to find a bound.|A3:2976 bad states,198580 monitor states; exit010 gives arrows(3,0),(2,5),(3,3). A2:256 bad states,8161 monitor states; cycle0101, exit000 gives(0,0),(1,3),(0,2).|
+|415d / Tier1|The now explicitly specified N7/A2 adds an independent settling mechanism.|Direct seven-card construction plus proved deletion/lift of fixed site/face6; independently check every full state/root/edge.|NOTHING for an independent mechanism: COMPLETE inactive-card embedding of N6/A2; same three settling verdicts.|480 states/960 edges/16 roots;196 C;34 cyclic non-C SCCs; C entrance NO, eventual word-dependent map YES, uniform burn NO.|
+|415e / Tier1|The extension or uniform-tail result is a construction/certificate artifact.|Independent deck and location engines/constructors/inverses; exhaustive common words through8; physical certificate consumer, Tarjan/Kosaraju, exact partial-product instruments, rehashed semantic faults, empty-storage rebuild.|NOTHING for an implementation discrepancy; all formal controls pass. One pre-freeze relative-path metadata failure was corrected and the complete barrier rerun before freeze.|813473 paths/1626720 arm-ticks;1290 hand transitions;23/23 fault types rejected twice;48 exact small-product checks;256-expanded pilot=849 states/768 edges;18 scientific files plus2 derived receipts byte-identical.|
+
+All scientific cells/properties are COMPLETE; none is capped. Artificial cap rehearsals correctly remain CAPPED/UNKNOWN, and the failed preparation attempt is retained separately. The conservative full forecast was1487.91 research seconds plus1200 delivery seconds; actual graph construction and certification were far below every frozen cap. Post-seal comparison matches16 reference count/certificate checks from step356, whose implementations and bulk graphs stayed closed. No Eye/corpus/private-fixture/historical-answer input, model weights, Eye bits, solver/recovery credit, gate change or automatic reader redesign occurred.
+
+Report: [LF4_SETTLING_GRAPH_EXTENSION_20261030.md](LF4_SETTLING_GRAPH_EXTENSION_20261030.md). Compact receipts and exact regeneration commands: [results](../results/lf4_settling_graph_extension_20261030/REPRODUCE.md); explanatory witness receipt: [interpretation](../results/lf4_settling_graph_extension_20261030/INTERPRETATION.md).
+
+NEXT: Test whether the certified delayed-exit obstruction has an analytic extension to all A>=2 in this explicitly defined complete-action bank, without fitting any Eye input.
+
+<!-- step425 fold: step416_IDEAS_ROWS.md; sha256:01b62eca477249f8c4cb6e8f9365c96aab601f884f2cfa7499ff5dab131d00fb -->
+
+| 2026-10-30 / Tier 1 / 416-toy-mask | Measure the quoted equality mask for the fixed N5..9/A2..4 two-body K0/LF4 toy grid. | **PARTIAL_CAPPED, forecast stop:** N5/A2 K0 and LF4 each exactly 0/33,554,432, empty at position 29; 28 cells UNKNOWN and unrun. The declared N5/A4 action violates the proposed bank-set premise, although K0 guard inactivity follows by induction. [Report](TOY_K0_LF4_EXACT_MASK_RATES_20261030.md). |
+
+Both tested toy readers gave zero for the quoted mask under a periodic left word and a copied prefix with a uniform random suffix. The remaining toy cells were not measured because an excessively conservative frozen work bound stopped the grid; this says nothing about natural text or the Eye plaintext.
+
+<!-- step425 fold: step418_IDEAS_ROWS.md; sha256:fa5739c2bf65d2a0bb78c8155d235682df50c2f125e18cec808f254c9be3b83d -->
+
+| Step | Tier | Test | Result | Receipt |
+|---|---|---|---|---|
+| 418 | 1 | Fresh independent N9 frozen-v4 replication | DOES_NOT_REPLICATE: 6/8 at 98%, both misses NOISE; 0/4 nulls accepted, all completed. Eight legal residual certificates and full input/catalogue reconstruction pass; shared solver and procedural separation only. | [report](N9_V4_FRESH_INDEPENDENT_REPLICATION_20261030.md) |
+
+Six of eight synthetic packets reached 98%, but both other cases received the shared NOISE diagnostic, so the predeclared replication rule failed. All four nulls completed without an accepted witness, and independent physical and sealed-catalogue replay passed.
+
+<!-- step425 fold: step419_IDEAS_ROWS.md; sha256:9491f74943c23882edecc1cb686b16857b756a1f7d86ae390b5295d905195105 -->
+
+The stopped synthetic pilot’s closest point was the full random-key control at an early-return fraction of 0.323928 and 79 returns, while the best sufficiently late level still had 414 returns. No main groups were generated or readable unknown text recovered, and the exact key counts provide no demonstrated search within two to the power forty checks.
+
+This is the final placement and replay delta after lane 1 folded the earlier step419 pilot handoff.
+
+|Tier1 hypothesis|Test|Result / numbers|
+|---|---|---|
+|419 placement: a level near the late/low-return corner might leave a small exhaustive key search.|Exact factorized key-family counts, slot-gauge removal and common-Q multiplicity bounds on the sealed pilot.|UNCLEAR for accelerated search; exhaustive space far above2^40. Closest K0(E8=.323928,S2=79):3078.219/3323.918 formal EN/FI bits;2664.320/2910.019 after slot gauge; physical-count lower bounds2586.433/2832.133 bits. Best late OR1(.216347,414).|
+|419 replay: new-dose outputs are reproducible under the frozen physical pipeline.|Reconstruct same sealed trials; compare serialized packet/score hashes and independently validate.|PASS controls only:4 rehearsal+192 pilot records byte identical;2,054+98,592 characters physically checked. Seven corruption checks rejected; no new draw, main, recovery gate or cipher SIGNAL credit.|
+
+The mandatory pilot stop remains K0 joint floors1/8<2/8; main is rule-prohibited. Both ring-only dose curves trade lowerS2 for higherE8; the final full-scaffold switch reverses both trends, so complete curves are not globally monotone. Report: notes/STRUCTURED_KEY_DOSE_FRONTIER_20261030.md; receipts: results/structured_key_dose_frontier_20261030/.
+
+NEXT: Calibrate K0’s joint six-floor pass rate on64 fresh language-balanced synthetic groups with the unchanged406 source, encoder and counters.
+
+<!-- step425 fold: step420_IDEAS_ROWS.md; sha256:4e7a53427e0ab68665596147387dcea5e630cbe7bbda949622f0fb3e7ce21af9 -->
+
+# Step 420 handoff
+
+The exact N7 census verifies zero early matches for the specified AP10 and OR10 banks across 6,561 words each, while PC9 has 157,464 early matches across 118,098 named-bank/word cases. A separate 256-bank K0 sample has exact conditional word counts, but does not integrate the full recipe-weighted bank prior or establish a natural-source result.
+
+| Date / tier / item | Hypothesis | Scope | Result | Limits |
+|---|---|---|---|---|
+| 2026-10-30 / Tier 1 / scaled AP10-OR10 | Scaled aperture actions suppress early fork returns. | Exact N7/A3: one named bank and 6,561 words each. | AP10 and OR10: 0 early / 6,318 total matches each; support sums 34,227 each. | Finite scaling only, not N83 or step 406 pooled N7–N9. [Report](SCALED_APERTURE_EXACT_CENSUS_20261030.md). |
+| 2026-10-30 / Tier 1 / scaled PC9 | Polynomial cyclic actions also suppress early returns. | Exact N7/A3: 18 named banks × 6,561 words. | Refuted: 157,464 early / 646,380 total; explicit physical tick-2 witness. | Named multiplicity preserved; no natural-source inference. |
+| 2026-10-30 / Tier 1 / finite-bank K0 | Compare exact conditional word averages under recipe-sampled legal K0 banks. | 256 retained banks; 1,067 rejected whole; 1,679,616 bank/word cases. | 495,720 early / 1,932,100 total; bank variability reported separately. | Sampled banks, not exact full-prior integration; no family p-value or Eye fit. |
+
+<!-- step425 fold: step421_IDEAS_ROWS.md; sha256:9842e4a09f332e3541b853e28cccf984b50f6d93a1889ebb86f9eb595abf3c02 -->
+
+| Step | Tier | Idea / result | Status |
+|---|---|---|---|
+| 421 | 1 | Independent observed-LCP lag recount of seven saved structured-key pilot arms and their own nulls; 112 synthetic packets, two reducers, 16,646 producer cells checked, maximum difference 0. | Measurement replicated; 406 FAILED_CONTROL unchanged; final table renderer was added after pilot. |
+
+The saved pilot's reported lag counts and early shares agree exactly with an independent recount for all available fields. The eight matched groups support descriptive comparisons only; they do not certify null mixing or add power for the cipher family.
+
+<!-- step425 fold: step422_IDEAS_ROWS.md; sha256:e11d1ad9b13bfaaf2ffc210fb022ecf3589fb44d6648a8f056fecdcaa6a7aa3e -->
+
+# Step 422 pending Tier 1 rows
+
+| Task | Result | Interpretation |
+|---|---|---|
+| Saved-cohort n=8 median windows, 370/393/381 K0, LF4 and TC4–TC7 | 10/10 rows, 352 groups; direct/Boolean recount and 412's 200-draw reference agree; fixed-window validation inside 95.004–95.556% across rows; byte-identical rebuild | Conditional empirical planning references only; no gate change, family ranking, fresh-key or dose replication. |
+
+The saved samples show how much eight-group medians vary when sampled repeatedly from these particular cohorts. The resulting intervals are useful for planning but do not measure how a new population of keys would behave.
+
+<!-- step425 fold: step423_IDEAS_ROWS.md; sha256:ede747516a5da7cad8717509dbafbb853f6f0740831c2e8794e4946aa66c29b4 -->
+
+# Step 423 pending Tier 1 rows
+
+| Tier | Experiment | Result | Limits |
+|---|---|---|---|
+| 1 | Independent saved N9 eight-seed miss pooling and multinomial bootstrap reconstruction | 32 authenticated outputs; 3 NOISE, 1 DISCOVERY; 6,435 count vectors reproduce all 16,777,216 ordered draws; checked scalars within 1.11e-16; clean rebuild 529 files byte-identical. | Shared plant metadata, exposed historical headline, incomplete first-pass control ordering, and three-label versus two-naming ambiguity; no Eye fit, causal conclusion or gate credit. |
+
+The saved synthetic calculations reproduce the three unstable selections and the empty catalogue, and the bootstrap count law agrees with an independent exhaustive count. The original report was already exposed and the full fixture pipeline was repaired after the first analysis, so this is corroboration with stated procedural limits rather than a blind validation.
+
+<!-- step425 fold: step424_IDEAS_ROWS.md; sha256:93b8c7823527b6f41a798369aefc2765c7868d1ef4833f2f98029be84442f009 -->
+
+# Step 424 pending Tier 1 row
+
+| Task | Result | Scope |
+|---|---|---|
+| Fresh K0 six-floor baseline | 30/64 joint; floors 61/63/63/60/61/31 of 64 | Synthetic fixed-pipeline calibration; pre-pilot control-order deviation; no Eye fit. |
+
+The fresh synthetic baseline passed all six floors in 30 of 64 groups, with triangle support the limiting floor. A required abstract conflict and report round-trip control was completed after the pilot, so the rates are exploratory rather than fully pre-registered.
+
+<!-- step425 fold: step426_IDEAS_ROWS.md; sha256:36c8ab7c158449105430de11315adcc63d5f4763a9a005fdf6e07ba6bf146262 -->
+
+Step426 completed a calibrated two-dial synthetic pilot with verdict PILOT_STOP. No unknown readable text was sought or decoded; the full2x2 measurements and matched-block-null comparisons are retained in the task report.
+
+|Tier1 hypothesis|Test|Status and scope|
+|---|---|---|
+|2026-10-30 /Tier1 /IM25-DS: unequal-gap triad packets (new)|N7–9/A3,100k draws/cell/size; exact physical/covariance checks; two-factor fixed-action law.|PILOT_STOP; pilot E8/S2 00:0.283176/219.5, 01:0.278158/224.5, 10:0.346545/113.5, 11:0.395238/109. [Report](MARATHON25_TWO_SIDED_RETURNS_20261030.md). No Eye fit, SIGNAL or recovery credit.|
+|2026-10-30 /Tier1 /IM25-FL: Fano incidence packets (new)|N7–9/A3,100k draws/cell/size; exact physical/covariance checks; two-factor fixed-action law.|PILOT_STOP; pilot E8/S2 00:0.290319/222.5, 01:0.264231/229, 10:0.339827/148.5, 11:0.360342/148.5. [Report](MARATHON25_TWO_SIDED_RETURNS_20261030.md). No Eye fit, SIGNAL or recovery credit.|
+|2026-10-30 /Tier1 /IM25-IC: interlocking ordered triads (new)|N7–9/A3,100k draws/cell/size; exact physical/covariance checks; two-factor fixed-action law.|PILOT_STOP; pilot E8/S2 00:0.263574/245.5, 01:0.291282/237, 10:0.293407/167.5, 11:0.331012/141. [Report](MARATHON25_TWO_SIDED_RETURNS_20261030.md). No Eye fit, SIGNAL or recovery credit.|
+|2026-10-30 /Tier1 /IM25-GS: Golomb chord matching (new)|N7–9/A3,100k draws/cell/size; exact physical/covariance checks; two-factor fixed-action law.|PILOT_STOP; pilot E8/S2 00:0.234737/379.5, 01:0.21854/373, 10:0.275659/245.5, 11:0.254618/241. [Report](MARATHON25_TWO_SIDED_RETURNS_20261030.md). No Eye fit, SIGNAL or recovery credit.|
+|2026-10-30 /Tier1 /IM25-ZW: zero-sum nonlinear triads (new)|N7–9/A3,100k draws/cell/size; exact physical/covariance checks; two-factor fixed-action law.|PILOT_STOP; pilot E8/S2 00:0.281098/257.5, 01:0.255714/249.5, 10:0.360575/134, 11:0.371302/116.5. [Report](MARATHON25_TWO_SIDED_RETURNS_20261030.md). No Eye fit, SIGNAL or recovery credit.|
+|2026-10-30 /Tier1 /IM25-OR: opposed aperture width (extension)|N7–9/A3,100k draws/cell/size; exact physical/covariance checks; two-factor fixed-action law.|Toy-only extension; no fullsize coverage. [Report](MARATHON25_TWO_SIDED_RETURNS_20261030.md). No Eye fit, SIGNAL or recovery credit.|
+|2026-10-30 /Tier1 /IM25-AP: parallel aperture width (extension)|N7–9/A3,100k draws/cell/size; exact physical/covariance checks; two-factor fixed-action law.|Toy-only extension; no fullsize coverage. [Report](MARATHON25_TWO_SIDED_RETURNS_20261030.md). No Eye fit, SIGNAL or recovery credit.|
+|2026-10-30 /Tier1 /IM25-NT: translated nested triads (extension)|N7–9/A3,100k draws/cell/size; exact physical/covariance checks; two-factor fixed-action law.|Toy-only extension; no fullsize coverage. [Report](MARATHON25_TWO_SIDED_RETURNS_20261030.md). No Eye fit, SIGNAL or recovery credit.|
+|2026-10-30 /Tier1 /IM25-DB: translated adjacent matching (extension)|N7–9/A3,100k draws/cell/size; exact physical/covariance checks; two-factor fixed-action law.|Toy-only extension; no fullsize coverage. [Report](MARATHON25_TWO_SIDED_RETURNS_20261030.md). No Eye fit, SIGNAL or recovery credit.|
+|2026-10-30 /Tier1 /IM25-SA: translated opposed aperture (extension)|N7–9/A3,100k draws/cell/size; exact physical/covariance checks; two-factor fixed-action law.|Toy-only extension; no fullsize coverage. [Report](MARATHON25_TWO_SIDED_RETURNS_20261030.md). No Eye fit, SIGNAL or recovery credit.|
+
+<!-- step425 fold: step427_IDEAS_ROWS.md; sha256:e33dd0fd8fe80181b02c2fca3865b9553c95e69308e275730a0b46876e2cd709 -->
+
+# Step 427 pending Tier 1 rows
+
+| Task | Result | Scope |
+|---|---|---|
+| Independent structured-return token attribution | PILOT_STOP: frozen physical verifier incorrectly forbade an action mapping its own reader to another reader; first K0/en record failed, 0/6 pilot records completed. | Synthetic saved packets only; no independent attribution, producer comparison, reconstruction, Eye or recovery-gate credit. |
+
+The independent check stopped before producing an attribution because its physical verifier imposed a stronger condition than the model requires. The reported earlier excesses and read-bank agreement remain unverified by this step; no unknown readable text appeared.
+
+<!-- step425 fold: step428_IDEAS_ROWS.md; sha256:0cb8461109bb3d051cfa8a66f34bde1cedadfbb805c356e20df771a80c9857ae -->
+
+Step428 authenticated all 64 saved pairs and completed six exact artificial null-law oracles, finding disconnected feasible support, accepted bases with no residual filling, and a 5/9 packet-weighting counterexample. The historical audit stopped at its frozen pilot after one independently matching replay because this harness incorrectly required original and saved-null H metadata to be identical; no unknown readable text appeared, and no full-size distribution or family conclusion follows.
+
+| Tier | Idea / finite scope | Result | Evidence / limits |
+|---|---|---|---|
+| 1 | Step428 protected-block null independent path replay | STOPPED: 64 pairs authenticated/exported (32 en/32 fi); four pilot JS traces, first Python replay matches S/P/all receipt fields and invariants in 7,116 calls; erroneous extra H-equality assertion fails (19 vs21 entries); 63 independent replays unperformed; binding forecast/full production rebuild not reached | [Report](PROTECTED_BLOCK_NULL_LAW_REDTEAM_20261030.md); frozen stop rule forbids same-study patch/enlargement; no historical null defect or regrade claimed |
+| 1 | Step428 six scaled exact distribution oracles, alphabets3–5, three bodies length<=6 | COMPLETE before pilot: 30 feasible P, seven components, 1,672 annotated/483 distinct packets across carriers; two zero-filling states; M=96 vs6 gives exact ideal stationary packet TV5/9; disconnected fixture remains global TV1/2 | Exact rational graph/count laws; uniform-index and iid floor-word surrogates separated from literal deterministic PRNG; horizons0/1/16/256/2048 floating with1e-10 allowance; no N83 mixing/uniformity certificate |
+| 1 | Step428 serialized instrument controls and completed-subset reconstruction | PASS before freeze: RNG/order/endpoint/direction/histogram/block/rehashed-summary/report controls; asymmetric witness2/9 vs0; completion-weight interventionTV5/9; cap/no-completion/UNKNOWN routes; 26 artificial deterministic products rebuilt byte-identically before freeze and again at closeout | Instrument sensitivity only; full 64-pair historical reconstruction not run after pilot stop; recovery gate unchanged; no Eye access or readable unknown text |
+
+NEXT: Fresh prospective 64-pair audit with original H frozen as construction input and saved-null H treated separately; rehearse that assumption before a new pilot, preserving the producer law and six toy carriers.
+
+<!-- step425 fold: step429_IDEAS_ROWS.md; sha256:4c0c3abffb06d1fe259a29b4b7c0d43cc789e914530ea349b62b7fbc403a1dc8 -->
+
+| Tier | Item | Result | Evidence |
+|---|---|---|---|
+| 1 | Independent reconstruction of all twelve saved dose-pilot rows | 192/192 synthetic records and 24 original/null rows recounted; all comparable lag, geometric triangle, support, conflict, floor and joint fields match. K0 median E8 .323928259, S2 79, joint 1/8; pilot stop and empty selection reproduced using historical paired intervals. | `notes/STRUCTURED_DOSE_PILOT_ROWS_INDEPENDENT_RECOUNT_20261030.md` |
+
+The saved synthetic records independently reproduce the published return and floor results, including the K0 pilot stop. Supplied passages and null construction retain shared provenance, and the stopped pilot is not a powered family exclusion.
+
+<!-- step425 fold: step430_IDEAS_ROWS.md; sha256:966aa7c8f3e6c9224b06f034a7957d1c5c9912f09c9b914ff6f9dd07223159f1 -->
+
+| Step | Tier | Result | Evidence |
+|---|---|---|---|
+| 430 — canonical K0 eight NAT baseline completion | 1 | MATCH under new exact-decimal contract: 8/8 physical and 8/8 full; 0 semantic and 324 numeric representation differences. | [Report](K0_CANONICAL_FACTORY_EIGHT_BASELINE_COMPLETION_20261030.md) |
+
+All eight historical natural baselines were independently regenerated from the pinned books and seeds and matched the saved physical and shared measurement projections. Their E8 median is 0.37840670859538783 and the earlier failed control and byte-serialization discrepancy remain in force.
+
+<!-- step425 fold: step431_IDEAS_ROWS.md; sha256:ec4b7120a80c84fab1cf232e7b6faedf1f05119ecd916722f5ec8bdeb7cff4e2 -->
+
+# Step431 side-lane handoff — independent literal LF4 settling red-team
+
+An independent physical machine rebuilt all three specified finite graphs and reproduced the producer's conclusions: some common words never enter the compatible region, every infinite word eventually has its own output bijection, and no single burn bound works for all words. No readable text appeared or was sought; the physical controls, semantic mutation tests, canonical comparisons and complete empty reconstructions passed, and the seven-card binary case is exactly a fixed-extra-card lift.
+
+| Step / tier | Hypothesis / distinct question | Independent test | Result and numerical scope | Evidence / limits |
+|---|---|---|---|---|
+| 431a / Tier1 | Literal physical transitions and the three complete graphs are correct. | New inverse-location constructor; independent direct-deck oracle/consumer; all roots/common words through length6; closure, parent/BFS reachability, Kosaraju/Tarjan. | REPLICATED_FINITE: N6/A2=480states/960edges/16roots; N6/A3=5367/16101/81; N7/A2=480/960/16. 184968 inverse decodings; all18021 complete graph edges agree. | [Report](LF4_SETTLING_INDEPENDENT_REDTEAM_20261030.md); no producer code imported; exposed-specification replication, synthetic only. |
+| 431b / Tier1 | Universal C entrance, eventual per-word maps and one uniform burn are distinct. | All136 cyclic SCCs/all7064 internal arrows checked; reachable non-C full-state cycles; independent forward partial-injection product and late exits. | All three cells: C entrance NO; eventual per-word map YES; uniform burn NO. Non-C cyclic SCCs34/60/34; zero conflicting cyclic SCCs; product witness expansions4/6/4; physical k=0,1,2,5 exits conflict at first/third arrows. | Finite condensation and all-k proofs; no entire-product exhaustion claimed or general-A extension. |
+| 431c / Tier1 | Certificates/reporting and empty reconstruction reject semantic corruption; N7 adds no mechanism. | Five artificial total machines, independent exhaustive partial-injection/viable-permutation products,12 rehashed mutations; two science builds and third full reconstruction; canonical producer carrier comparison. | PASS:5/5 machines,12/12 semantic rejections,20 byte-identical scientific files/780849bytes, comparison rebuild identical; N7/A2 exact480-state/960-edge/16-root fixed6 lift. | Frozen1M vertices/2M product expansions/1GiB/1200s phases; none hit in full science. Pilot-only global UNKNOWN; no Eye/recovery credit or shared-ledger edits. |
+
+NEXT: Derive an analytic criterion for uniform realized-tail settling in these fixed literal machines from the independently certified delayed-exit cycles.
+
+<!-- step425 fold: step432_IDEAS_ROWS.md; sha256:2015ada47187a65e9b08dad41ae1313155c529c264a3136e887fbd73b3a93eef -->
+
+| Step | Tier | Result | Evidence |
+|---|---|---|---|
+| 432 | 1 | FINITE_RECOUNT_MATCH_WITH_SHARED_H: 72 saved synthetic packets, 4,782 comparisons, zero differences; pre-pilot control limitations documented | notes/K0_FRESH_FLOOR_INDEPENDENT_RECOUNT_20261030.md |
+
+The independent recount reproduces 30/64 main joint passes, including 13/32 English and 17/32 Finnish, and the saved inference tables; H remains a shared detector. Two stronger carrier and book-identity controls were completed only after sealing, so the timing limitation remains explicit and no fresh calibration or recovery-gate credit is claimed.
+
+<!-- step425 fold: step433_IDEAS_ROWS.md; sha256:34ee148b3af3d2947b6da19399ac1f7bd5d97255cb46a22e01c6400d2217b710 -->
+
+| Tier | Task | Result | Evidence |
+|---|---|---|---|
+| 1 | Independent specified-key toy K0/LF4 exact equality-mask census | COMPLETE finite 30-cell grid: 10 positive, 20 zero; two historical binary zeros replicated; no Eye fit or recovery credit | notes/TOY_MASK_EXACT_INDEPENDENT_CENSUS_20261030.md |
+
+The independent direct-deck and inverse-location counts agree across all 30 synthetic cells, with physical witnesses for the 10 positive cells and reconstructed extinction for the 20 zeros. This measures only the declared toy actions and uniform suffixes; the two historical zeros were already exposed and the report-format freeze had a documented deviation.
+
+<!-- step425 fold: step434_IDEAS_ROWS.md; sha256:1d68c83547152df99e02f36e954218dcc3837eb7d374f44066b7922a9d51ba2f -->
+
+| Step | Tier | Result | Evidence / limitation |
+|---|---|---|---|
+| 434 | 1 | QUALIFIED INCOMPLETE | Independent 24-pilot/128-reference recount and 300,000 saved draws match; 3×3 window comparison is descriptive only because producer scores were exposed before sealing and the full mandatory pre-pilot control suite was not completed. Step 426 remains PENDING/NOT_READ. |
+
+The 398 and 406 E8 medians fall below their original windows while 419 passes E8 and still has its separate reported joint-floor stop. Their reference comparisons do not change any historical decision or guarantee transfer between factories.
+
+<!-- step425 fold: step435_IDEAS_ROWS.md; sha256:aefaca68f7bdc74e94b9adeed9a7d08423c9a5f940267a357a47deda9b73d3f2 -->
+
+| 435 | Tier 1 | N7 v4 length sweep | FAILED_CONTROL | All three lengths have valid fork and motif geometry (234/468/936 characters), but an incomplete control harness started the excluded pilot too early. Pilot was interrupted; all nine main cases remain unrun, with no accuracy or null conclusion. |
+
+The source geometry supports all three requested lengths without changing the fork or motif coordinates. The controller failed the pre-pilot sequencing requirement, so the sweep was stopped before producing a scientific result.
+
+<!-- step425 fold: step436_IDEAS_ROWS.md; sha256:5dbf156cc46516875a0f98fa7130b87716c0a15a5c874cc0b0250e14e5eb3369 -->
+
+The order 5 language prior beat the uniform v4 marginal on heldout book text, but the frozen oracle power check stopped the two-plant pilot before development or a fresh rung. All three arms recovered at least 98% on both pilot plants and the null was unreadable; no human-readable text or Eye result appeared.
+
+| Tier | Hypothesis | Expected observation / test | Result and numerical line | Scope / receipts |
+|---|---|---|---|---|
+| 1 / step436-language | Mapped book n-grams provide information absent from the v4 synthetic-symbol marginal. | Nine pinned books, disjoint 60% training / 15% validation / 20% plant spans; fixed vowel/consonant/space map; orders 1–5, add 1/2. | PASS marginal precheck: best order 5 = 1.127957368 versus v4 body-0 marginal 1.584962501 bits/character, gain 0.457005132; 917,020 heldout symbols. | Full packet likelihoods differ; not an unicity or crib-bit law. [Report](LANGUAGE_PRIOR_RUNG_C_N9_20261030.md), [LM](../results/language_prior_rung_c_n9_20261030/LM_ENTROPY.json). |
+| 1 / step436-rungc | A book prior plus opening equality cribs rescues frozen-v4 N9 posterior misses. | Same v4 catalogue/budget; A unchanged, B replaces source prior, O plant-trained pilot control; seal before grading; binding O exact centre or rank+10 check. | ORACLE_CANNOT_SEPARATE: pilot A/B/O 2/2 at98%, null0/1 readable; O ranks4→1 and2→2 but exact centres0/2. B entropy reduction mean1.956958 bits while planted log-posteriors fall12.572602/16.431212 bits. DEV/RUNG NOT RUN. | Both plants already passA; no98%-miss rescue measured. Opening cribs remove0 classes and are implied by common-reset ciphertext prefixes. O rank1 but larger98%ball chooses alternative; not a proof of a universal prior limit. All18 pilot bodies have0 exact training/validation substring leaks;9 certificates/8,568 independent replayed characters pass. Synthetic three-class text only; no Eye read/hash/fit or owner-gate credit. [Pilot](../results/language_prior_rung_c_n9_20261030/PILOT.json), [diagnosis](../results/language_prior_rung_c_n9_20261030/PILOT_DIAGNOSIS.json). |
+
+NEXT: Freeze a fresh N9 language pilot with a class-MAP oracle power check, retaining the same 98% ball recovery grading and physical equivalence certificates.
+
+<!-- step425 fold: step437_IDEAS_ROWS.md; sha256:fad5a80867dd03c4927a6d3ae7b86409f7a3e8d5dacec78d2597088699f2dfb6 -->
+
+Step437 completed the recorded stages of the return-timing study with verdict PILOT_STOP. No unknown readable text was sought or decoded; only an authorized descriptive Eye opportunity census was used.
+
+|Tier1 hypothesis|Test and result|
+|---|---|
+|IM26-BG: buried agreement gap (new)|PILOT_STOP; synthetic toy/pilot scope in [report](MARATHON26_RETURN_TIMING_20261030.md). No Eye fit or recovery credit.|
+|IM26-DG: staggered dual agreement gaps (new)|PILOT_STOP; synthetic toy/pilot scope in [report](MARATHON26_RETURN_TIMING_20261030.md). No Eye fit or recovery credit.|
+|IM26-SF: split counterfront cycles (new)|PILOT_STOP; synthetic toy/pilot scope in [report](MARATHON26_RETURN_TIMING_20261030.md). No Eye fit or recovery credit.|
+|IM26-SL: serpentine gap-complement cycle (new)|PILOT_STOP; synthetic toy/pilot scope in [report](MARATHON26_RETURN_TIMING_20261030.md). No Eye fit or recovery credit.|
+|IM26-WF: letter-staircase gap front (new)|PILOT_STOP; synthetic toy/pilot scope in [report](MARATHON26_RETURN_TIMING_20261030.md). No Eye fit or recovery credit.|
+|IM26-CG: chirped agreement gap (new)|PILOT_STOP; synthetic toy/pilot scope in [report](MARATHON26_RETURN_TIMING_20261030.md). No Eye fit or recovery credit.|
+|IM26-RF: localized reflection window (extension)|PILOT_STOP; synthetic toy/pilot scope in [report](MARATHON26_RETURN_TIMING_20261030.md). No Eye fit or recovery credit.|
+|IM26-AP: parallel complement aperture (extension)|PILOT_STOP; synthetic toy/pilot scope in [report](MARATHON26_RETURN_TIMING_20261030.md). No Eye fit or recovery credit.|
+|IM26-NT: gap-complement triad carpet (extension)|PILOT_STOP; synthetic toy/pilot scope in [report](MARATHON26_RETURN_TIMING_20261030.md). No Eye fit or recovery credit.|
+|IM26-SP: spaced agreement gap (extension)|PILOT_STOP; synthetic toy/pilot scope in [report](MARATHON26_RETURN_TIMING_20261030.md). No Eye fit or recovery credit.|
+
+<!-- step425 fold: step438_IDEAS_ROWS.md; sha256:3a22142c43c6d94a8e2904cda9e99cbd51fb88e8417a6d951d09a6e0dd5b38b6 -->
+
+| 438 | Independent A3 framing pilot | INCOMPLETE: 0/8192 A2 and first 256 legal A3 assignments per N physically pass; pre-pilot reporter rehearsal omitted, so the full audit and historical comparison were not run. |
+
+The binary framing has no legal assignment on the retained ternary tree, and the limited A3 pilot passed its physical checks. The full independent audit remains unfinished because its required reporter rehearsal did not happen before the pilot; a fresh, fully rehearsed campaign is needed.
+
+<!-- step425 fold: step439_IDEAS_ROWS.md; sha256:4c5d8419abaa09d5cf49b9fa667a297b4a99c4dd7cb1755548d1cfdc7bd4783c -->
+
+| Step | Tier | Result | Evidence |
+|---|---|---|---|
+| 439 | 1 | STOP: unfrozen pilot cell and historical seed exposed; no replay or recovery credit | [Stopped checkpoint](MARATHON25_TOY_INDEPENDENT_EXACT_REPLAY_20261030.md) |
+
+The independently transcribed scaled laws passed structural checks in all 120 cells, and the literal scaled SA rule turns both rails in the same direction despite the opposed-aperture description. A pilot cell was accidentally run before freeze, so the required blind pilot, full comparison and reconstruction were stopped; no unknown readable text appeared.
+
+<!-- step425 fold: step440_IDEAS_ROWS.md; sha256:e740e6f0316934b2c8cea26b58203d1f2745ae04f5640e8a3f1692338c5438d9 -->
+
+| 440 | Marathon25 two-dial factorial independent recount | Synthetic Tier 1; 352 records, eight matched groups, 48,477 producer comparisons and no discrepancies; 5/5 A separable, 0/5 B significant, no cell meets both E8/S2 limits. Pre-pilot empty-directory rebuild was omitted, so results are descriptive, not protocol-qualified; triangle and injected397 controls shared. |
+
+Two independent counters reproduced the saved pilot's factorial effects and empty selection across eight matched source groups. The required empty-directory rebuild passed only after the pilot, so the recount does not claim a fully qualified pilot gate.
+
+<!-- step425 fold: step441_IDEAS_ROWS.md; sha256:ff974f38fcb74dfccb757707e8e54f4c236782918a29994ca1d47dbba7d6226d -->
+
+| 235 | Independent NAT saved-carrier comparison | INCOMPLETE: observed 8/8 physical and full matches; zero semantic and 324 representation differences, but full-schema pre-freeze development and selector/report fault instruments were incomplete. | notes/NAT_EIGHT_BASELINE_COMPARISON_INDEPENDENT_AUDIT_20261030.md |
+
+The saved records agree in all compared values, with 162 Q spellings repeated in score.Q. The requested audit gate remains incomplete because the synthetic rehearsal did not exercise the full real schemas and authenticated selection route.
+
+Follow-up: a full-recursive-schema synthetic rehearsal passed 17 additional selector, rehashed fault and reconstruction checks; a separately frozen replay again matched 8/8 and rebuilt identically. The original pre-freeze and receipt-opening order cannot be restored, so the original gate stays INCOMPLETE under its no-regrading rule.
+
+<!-- step425 fold: step442_IDEAS_ROWS.md; sha256:af74e3801c0da3bd39c8d4a6c91f5cbc9b1551416d4f10b4bcb07eadadc7b102 -->
+
+# Step 442 handoff
+
+The corrected physical replay passed six saved synthetic records, including 37 legal cross-reader actions in the two K0 keys. A binding pilot stop followed 29 run-length comparison discrepancies; the group reader also transiently parsed the remaining producer rows before a full seal, so no compliant full audit was completed.
+
+| Tier | Direction | Result | Scope |
+|---|---|---|---|
+| 1 | Corrected physical-reader token attribution | PILOT_STOP: 6/24; 29/30 run2 group/bin fields differ; all other compared fields match | Supplied saved synthetic inputs, no Eye fit or recovery credit; step 419 and 427 stops preserved. |
+
+NEXT: Independently characterize the run-length definition mismatch on fresh artificial tables, without regrading the sealed step 442 pilot.
+
+<!-- step425 fold: step443_IDEAS_ROWS.md; sha256:82ba30050d15b2b4fb3516ec86279a0436a6737c4f363bde490eb5536cd3d865 -->
+
+# Step 443 pending Tier 1 rows
+
+| Tier | Scope | Result | Evidence |
+|---|---|---|---|
+| 1 | 426 K0 pilot E8 window versus saved 370/393/381 K0 laws | Independent recount median .494803968 passes [.23,.57]; reference outside fractions 1.222%, .670%, 5.510% respectively; original PILOT_STOP unchanged. | notes/MARATHON25_PILOT_WINDOW_COMPLETION_20261030.md |
+| 1 | Audit qualification | Serialized companion preflight did not exercise the whole actual report path and the pilot used only reference 370; numerical reconstruction is descriptive, not fully preflighted credit. | results/marathon25_pilot_window_completion_20261030/ |
+
+The saved Marathon25 baseline passed its original E8 control, and its median fell inside all three saved reference bands. The references differ in how often their balanced resamples fall outside the original window; these conditional fractions do not predict universal future-key coverage.
+
+<!-- step425 fold: step445_IDEAS_ROWS.md; sha256:58eeb90122c6e9fe3ac63cd1789b5c4d51e1be30140079126e483e59d6475bb2 -->
+
+# Step 445 pending Tier 1 rows
+
+| Tier | Finding | Evidence |
+|---|---|---|
+| 1 | Nine-book language premise independently reproduced; order-5 held-out 1.127957368 BPC vs 1.584962501 uniform body-0 marginal. | notes/LANGUAGE_PREMISES_INDEPENDENT_AUDIT_20261030.md |
+| 1 | Two synthetic inputs match seals; 0/324 full-body training/validation matches; fixed-key reset-prefix induction holds. N5/A3 floor-region support is empty. | Same audit; exact-match and fixed-key scope only. |
+
+The independent book model reproduces the earlier held-out numbers and finds no complete synthetic body copied into the training or validation spans. The reset-prefix argument holds under a fixed key with injective reads and deterministic updates, but the requested N5 constructor cannot accommodate three readers in its two-site region.
+
+<!-- step425 fold: step446_IDEAS_ROWS.md; sha256:48af95a6d960d7683f19d4f7941de6530a0a9781ee224861dc84f66c062e7f38 -->
+
+| Tier | Step | Result | Evidence |
+|---|---|---|---|
+| 1 | 446 | Conditional independent-arm E8/S2 summary-shift power, separate saved K0 cohorts at n=8/16/32; full grid and independent reconstruction complete. | notes/PILOT_SUMMARY_SHIFT_POWER_20261030.md; results/pilot_summary_shift_power_20261030/ |
+
+Artificial downward shifts become easier to detect as their magnitude grows, but the smallest grid shift reaching a given power varies by cohort, metric and sample size. The simulated null rejection rates range from 4.44% to 6.30%; these results describe fixed saved cohorts and do not measure future-key coverage or a changed encoder.
+
+<!-- step425 fold: step447_IDEAS_ROWS.md; sha256:4ca791f081067bd4986e12bb6070294b870bd54625cb72fdb71d92c124a3775b -->
+
+| Tier 1 | Step 447 saved-family first-return hazard placement | STOPPED at frozen pilot: case mismatch selected zero groups; no actual-cohort hazard, ratio, bootstrap, or placement result. Pre-pilot artificial controls and rebuild passed; frozen code must not be patched after this stop. |
+
+The saved synthetic cohorts are present and their selected language values are lowercase, while the frozen pilot selected uppercase values. A new independently frozen audit can fix that selector and perform the required pilot, forecast, census, and rebuild; the present attempt supplies no family comparison.
+
+<!-- step425 fold: step449_IDEAS_ROWS.md; sha256:2d5bf2a3399f424c58a2d07a4c57e65a60cf53aa381dbc7b1959e02f8bf64346 -->
+
+Step449 reproduced the frozen WF00, WF11 and K0 pilot packets and scores exactly on all eight historical groups, including physical decode and no-double controls. A malformed SHRINK rehearsal fixture returned EYE_CONSISTENT, triggering the mandatory FAILED_CONTROL stop before any WF-D or fresh main group was generated.
+
+|Tier1 hypothesis|Test and result|
+|---|---|
+|WF449-R: frozen WF pilot replay|PASS:24 original and24 null packets/scores byte-identical;24,648 physical characters, zero doubles. Historical replay only.|
+|WF449-C: near-corner confirmation with distinct-action control|FAILED_CONTROL in Stage0: E8 median.35 paired with interval[.18,.28] in the SHRINK fixture; the earlier EYE_CONSISTENT branch fires. All fresh stages gate-forbidden; no new cipher evidence or recovery credit. [Report](WF_CORNER_CONFIRMATION_20261030.md).|

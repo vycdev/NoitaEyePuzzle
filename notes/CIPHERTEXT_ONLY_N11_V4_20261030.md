@@ -114,4 +114,6 @@ Frozen historical and425 adapter pins, all input/output seals, regenerated plant
 
 Lane1 folds pending administrative rows into IDEAS, updates README and rebuilds/tests the research map. No AGENTS growth, Eye/private-fixture/historical Eye-answer access, game/saves/login/download/install/contact/external research posting, other-clone write, unrelated-process intervention, persistent setting or power/event-log access occurred. No cipher SIGNAL, family exclusion, Tier2 promotion, actual-input authorization or owner-gate credit follows.
 
+Delivery rebase folded **35** handoffs (2 early,33 newly published), preserving their original stops and procedural qualifications. This is administrative integration only; the new418/436/445 language/replication summaries did not enter425 budget selection, grading or scaling. All frozen pins and seals were rechecked after rebase. [Delivery receipt](../results/ciphertext_only_n11_v4_20261030/DELIVERY_REBASE.json).
+
 NEXT: Build exact source-support pruning inside N11 v4 search, with exhaustive tiny weighted-posterior controls.

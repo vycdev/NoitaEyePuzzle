@@ -1,3 +1,0 @@
-| 440 | Marathon25 two-dial factorial independent recount | Synthetic Tier 1; 352 records, eight matched groups, 48,477 producer comparisons and no discrepancies; 5/5 A separable, 0/5 B significant, no cell meets both E8/S2 limits. Pre-pilot empty-directory rebuild was omitted, so results are descriptive, not protocol-qualified; triangle and injected397 controls shared. |
-
-Two independent counters reproduced the saved pilot's factorial effects and empty selection across eight matched source groups. The required empty-directory rebuild passed only after the pilot, so the recount does not claim a fully qualified pilot gate.
