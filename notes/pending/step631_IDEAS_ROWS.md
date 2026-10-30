@@ -1,0 +1,3 @@
+| 631 | Tier 1 | Saved LF4/K0 conditional passage-position graph census | FAILED_CONTROL (ordering), exploratory 512-carrier census: K0 median R/J/M 319/62/260; LF4 244/36/206; paired mean difference −86.89/−21.72/−65.16. Eight seed-replayed blocks and all 512 BFS partitions match. | [Report](../SAVED_REPEAT_MAP_SIZE_CENSUS_20261030.md) |
+
+The saved synthetic LF4 graphs generally cover fewer positions than their matched K0 graphs under the same discovery procedure. These are conditional graph hypotheses, and the control-ordering defect and reused books prevent treating the census as a controlled family confirmation.

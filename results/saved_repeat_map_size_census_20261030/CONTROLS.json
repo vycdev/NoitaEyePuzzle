@@ -1,0 +1,44 @@
+{
+  "empty_missing_undefined_and_writer_failures": true,
+  "exhaustive_graphs": 1024,
+  "faulty_reducers_rejected": [
+    "equal_ciphertext_labels",
+    "opening_added",
+    "edge_count_as_rank",
+    "drop_transitive_bridge"
+  ],
+  "full_nine_body_graph_rows": [
+    {
+      "J": 35,
+      "M": 35,
+      "R": 70,
+      "classes": 992,
+      "closure": 35,
+      "direct": 35,
+      "histogram": {
+        "1": 957,
+        "2": 35
+      },
+      "singletons": 957
+    },
+    {
+      "J": 0,
+      "M": 0,
+      "R": 0,
+      "classes": 1027,
+      "closure": 0,
+      "direct": 0,
+      "histogram": {
+        "1": 1027
+      },
+      "singletons": 1027
+    }
+  ],
+  "full_nine_body_slow_fast_span_counts": [
+    1,
+    0
+  ],
+  "graph_cases": 6,
+  "overlap_duplicate_offsets_layers": true,
+  "scope_note": "Fault injections are graph-level checker fixtures; the summary pipeline was exercised with the complete positive and negative detector outputs."
+}
