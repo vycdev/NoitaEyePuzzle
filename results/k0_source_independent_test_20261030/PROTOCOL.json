@@ -1,0 +1,55 @@
+{
+  "utc": "2026-10-30T00:12:58.453784+00:00",
+  "gate_before_draws": "three proved global-face pivots T1/T2/T3; S1/S2/S3 ineligible after exact counterexamples",
+  "calibration": {
+    "base": 379100000,
+    "per_source_prior_cell": 32,
+    "total": 320,
+    "source_laws": [
+      "en",
+      "fi",
+      "iid",
+      "markov2",
+      "heavy"
+    ],
+    "key_priors": [
+      4,
+      8
+    ],
+    "region": "inclusive numpy-linear .025/.975 quantiles, per-statistic pooled K0, frozen before evaluation"
+  },
+  "evaluation": {
+    "base": 379200000,
+    "per_source_prior_cell": 8,
+    "K0_total": 80,
+    "contrast_base": 379300000,
+    "contrast_per_family_source": 8,
+    "contrast_total": 48,
+    "families": [
+      "LF4",
+      "LF3",
+      "TB3"
+    ],
+    "sources": [
+      "en",
+      "fi"
+    ]
+  },
+  "trial_rule": "pilot.py plans; heavy exact 271 source uses trial mod9 and book-balanced deterministic ID adjustment; all trials >=379000000 and distinct across cohorts",
+  "source_laws": {
+    "en_fi": "independent uniform book windows for each body, cycle across all 3 EN/6 FI books; overlay only the published 0..24 opening tree and distinct forks",
+    "iid": "uniform independent A27/A30, alternating; exact shared-opening framing",
+    "markov2": "fresh independent Dirichlet(.25) transition rows discretized to256 draws, alphabet27/30 alternating; tree generated online using actual past2 tokens, reject only duplicate child letters at mandatory forks",
+    "heavy": "exact pinned 271 A+BE3 with membership.6, inherited12% background substitutions, pinned motif planting and three-token postfork replacements, unchanged internal271 RNG namespace"
+  },
+  "models": "K0/LF4/LF3 share TC8 baseline action prior; K0 additionally TC4 same rejection sampler; TB3 retains TC16. Inherited key/source RNG tag bases remain historical, every actual trial fresh379000000+.",
+  "pivotality_rule": "max(cell acceptance)-min(cell acceptance)<=.10 over all10 source/prior cells, n8 each; report pointwise Clopper-Pearson95 intervals; not a confidence-bound equivalence proof",
+  "power_rule": "max pooled EN/FI rejection fraction among LF4 LF3 TB3 >=.80, n16/family, one Eye-sized9-body packet is one Bernoulli observation; report each source as well",
+  "selection": "first at most2 in T1,T2,T3 order passing BOTH; Holm.05 across selected in main/Eye",
+  "stop": "No passing statistic => UNPOWERED if at least one pivotality pass, otherwise NOT_PIVOTAL. Do not draw Stage3 or read Eye. No candidate => NO_PIVOT.",
+  "later_stages": "64 mixed balanced K0 and32 each contrast only if selected. Finalizer seal before exclusive-create Eye read. No source/key/text fit.",
+  "rehearsal": "REHEARSAL5_REHEARSAL.json; all6 finalizer verdict branches, full-cell UNPOWERED/NOT_PIVOTAL/SELECTED, independent physical fixture replay, all83*82*81 label injections, semantic corruption rejection",
+  "prior_exposure": "historical note headlines and framing only; no Eye symbols/hash read. The task named .227 E8 is not used in scoring or calibration.",
+  "safety": "one serial worker, pools1, all writes here; no other processes, live332/371 paths, private fixture, game/login/contact/post or system/power/event-log access",
+  "initial_discovery_qualification": "An initial filename-only rg --files query included results more broadly than the exact-path rule; no private fixture, scratch/truth tree, ciphertext/answer artifact content or live332/371 content was opened. Subsequent reads exact named paths."
+}
