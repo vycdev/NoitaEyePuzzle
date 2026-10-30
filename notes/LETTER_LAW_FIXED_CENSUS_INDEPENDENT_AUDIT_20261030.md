@@ -1,0 +1,21 @@
+# Fixed-duration letter-law independent audit, step 539: incomplete preflight
+
+**Status: INCOMPLETE.** This is preparatory work, not an independent reconstruction of step 509. No readable text appeared. The required complete pre-target controls, freeze, included pilot, main census, seal, comparison and empty rebuild were not completed. No carrier values, producer forecasts, measurements, comparison routines or main-report values were read by this audit; no Eye input was accessed. There is no new result about the six comparisons and no recovery-gate credit.
+
+Started 2026-10-30 06:37:43 UTC. The recorded preflight and fixture checkpoints are in `PREFLIGHT.json` and `FIXTURE_CONTROLS.json`. This stopped early because the independent implementation and complete controls were not finished; this is an implementation shortfall, not a claimed external blocker or a three-hour timeout. No pilot timing or forecast of the remaining census is available.
+
+## Work completed
+
+Independently authenticated the nine books against their pinned bytes and SHA-256 values, reproduced all nine normalized lengths and character count vectors, and checked the equally weighted language vectors to 1e-15. The normalization convention was read from step 490's `natural490.py`; source files are pinned by their original paths. The 509 freeze, inputs and manifest were SHA-256 recorded, and the 490 key and natural-duration files matched their inherited pins. The manifest was pinned but its 96 carrier entries have not been authenticated or consumed.
+
+The preflight implements elementary-symmetric marginals and enumerates 94 ordered tuples for nonuniform and uniform laws, including g=1 and g=A. Four small rational two-deck physical trees agree with a separately structured N² recurrence, with reward before update; the trees exercise changing classes and shared/distinct laws. These are finite arithmetic checks, not validation of the full-duration implementation or all requested controls.
+
+A fixture-only physical encoder, inverse decoder and pair tracer generated 16 seeded groups. A deliberately large physical S2 contrast had exact paired sign-swap p=1/32768 and passed a six-test Holm family; the zero-effect companion had p=1. This demonstrates sensitivity to that finite fixture only, not power for an unknown small effect. A 96-record structural pairing fixture rejects duplicate IDs and wrong languages; comparing the actual files rejects independently rehashed numeric and prose alterations. The current fixture is not a complete producer-shaped adapter and does not validate all specified faults, bootstrap, renderer or historical comparator.
+
+Before freeze, key/type-only projections of `MAIN_REPORT.json` and one forecast and measurement were inspected for adapter design; their keys and type unions were exposed, with values suppressed. A preliminary source/carrier schema projection also exposed array lengths, and key/NATURAL_K schema projection exposed structure and lengths; no source/carrier values were read. This source/carrier projection was broader than the stated comparison-artifact-only schema permission and is recorded as a protocol deviation. No consumers were frozen and no seal was made, so these checks provide no blind comparison claim.
+
+The inherited definitions, book normalization, keys, durations and random construction remain shared dependencies. Conditional occupancy expectations would not be analytic H expectations, order-0 ticks are not prose, and sign-swap inference assumes sign symmetry or exchangeability. No rejection would not establish equivalence or irrelevance of frequency or prose. No family comparison, new draw, Eye fit, gate run, or automatic weight change was made.
+
+## Remaining work
+
+Finish the actual adapter and independent full-state/relative trace, complete rational interval/lag and fault controls, producer-shaped positive/no-effect packets through aggregation, bootstrap, comparator, renderer and empty rebuild. Freeze consumers, then run the specified two-ID included pilot and its runtime gate. Only after that pass authenticate and replay all 96 carriers and 221,184 pair-lag cells, seal independent curves and prose, compare with the producer, and run the empty rebuild. The schema deviation must be considered when assessing blindness.
