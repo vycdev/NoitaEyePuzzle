@@ -1,0 +1,86 @@
+{
+  "group": {
+    "null_horizons": [
+      2048,
+      8192
+    ],
+    "required": [
+      "schema",
+      "contract",
+      "original",
+      "nulls"
+    ],
+    "schema": "group506/v1"
+  },
+  "measurement": {
+    "closure_status": [
+      "EXACT",
+      "AT_LEAST",
+      "UNKNOWN"
+    ],
+    "closure_upper": "null for an unbounded upper certificate",
+    "floor_names": [
+      "passages",
+      "extras",
+      "max_offsets",
+      "closures",
+      "noncommuting",
+      "triangle_agreements"
+    ],
+    "undefined": "JSON null, never zero"
+  },
+  "null": {
+    "OK_required": [
+      "S",
+      "H",
+      "null_receipt"
+    ],
+    "required": [
+      "trial",
+      "id",
+      "language",
+      "horizon",
+      "status",
+      "trace",
+      "cap"
+    ],
+    "schema": "null506/v1",
+    "status": [
+      "OK",
+      "CAP"
+    ]
+  },
+  "original": {
+    "framing": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "required": [
+      "trial",
+      "id",
+      "language",
+      "book",
+      "S",
+      "H",
+      "pt",
+      "key",
+      "trace",
+      "source_hash"
+    ],
+    "schema": "original506/v1"
+  },
+  "verdicts": [
+    "FAILED_CONTROL",
+    "UNPOWERED",
+    "UNKNOWN",
+    "HORIZON_SENSITIVE",
+    "NO_DETECTED_HORIZON_EFFECT"
+  ]
+}

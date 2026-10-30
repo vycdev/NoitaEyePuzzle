@@ -1,0 +1,294 @@
+{
+  "branches": [
+    {
+      "correlated_capability_instrument": true,
+      "passed": true,
+      "verdict": "FAILED_CONTROL"
+    },
+    {
+      "correlated_capability_instrument": true,
+      "passed": true,
+      "verdict": "UNKNOWN"
+    },
+    {
+      "correlated_capability_instrument": true,
+      "passed": true,
+      "verdict": "UNPOWERED"
+    },
+    {
+      "correlated_capability_instrument": true,
+      "passed": true,
+      "verdict": "HORIZON_SENSITIVE"
+    },
+    {
+      "correlated_capability_instrument": true,
+      "passed": true,
+      "verdict": "NO_DETECTED_HORIZON_EFFECT"
+    }
+  ],
+  "cap": {
+    "development_cap": 0,
+    "fill_start_call": 4096,
+    "first_failing_body": 0,
+    "later_bodies_unvisited": true,
+    "production_cap": 100000,
+    "status": "CAP"
+  },
+  "closure_unknown": {
+    "E8": 0.5,
+    "S2": 96,
+    "closure_lower": 0,
+    "closure_status": "UNKNOWN",
+    "closure_upper": null,
+    "counts": {
+      "closures": 0,
+      "extras": 39,
+      "max_offsets": 4,
+      "noncommuting": 822,
+      "passages": 39,
+      "triangle_agreements": 25
+    },
+    "hits": {
+      "closures": false,
+      "extras": true,
+      "max_offsets": true,
+      "noncommuting": true,
+      "passages": true,
+      "triangle_agreements": true
+    },
+    "joint": false,
+    "lag_counts": [
+      1,
+      0,
+      0,
+      4,
+      9,
+      10,
+      7,
+      17,
+      1,
+      7,
+      4,
+      0,
+      18,
+      0,
+      1,
+      0,
+      0,
+      7,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      2,
+      2
+    ],
+    "opportunities": [
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36
+    ],
+    "triangle_conflicts": false
+  },
+  "faults": [
+    {
+      "byte_seal_valid": true,
+      "empty_rebuild_identical": true,
+      "failure_prose_roundtrip": true,
+      "name": "P_direction",
+      "rejected": true,
+      "seal": {
+        "bytes": 9707470,
+        "sha256": "ca54e5ecf448bd27d6784d2644e7879ea0d86fd4ab4e0ddd76ab7935f948834f"
+      },
+      "witness": "endpoint state"
+    },
+    {
+      "byte_seal_valid": true,
+      "empty_rebuild_identical": true,
+      "failure_prose_roundtrip": true,
+      "name": "saved_H_substitution",
+      "rejected": true,
+      "seal": {
+        "bytes": 9720476,
+        "sha256": "abcc030fc4327cc2c972b0e28bc1095fde23737e970e07a2839ba10e39255282"
+      },
+      "witness": "independent complete detector"
+    },
+    {
+      "byte_seal_valid": true,
+      "empty_rebuild_identical": true,
+      "failure_prose_roundtrip": true,
+      "name": "original_H_endpoint",
+      "rejected": true,
+      "seal": {
+        "bytes": 9707470,
+        "sha256": "554ab7672abb897d83a7f01743b98ea68ff43da70606eb47766ecff7c85a14e5"
+      },
+      "witness": "independent complete detector"
+    },
+    {
+      "byte_seal_valid": true,
+      "empty_rebuild_identical": true,
+      "failure_prose_roundtrip": true,
+      "name": "fixed_endpoint",
+      "rejected": true,
+      "seal": {
+        "bytes": 9707469,
+        "sha256": "1bdb37976fb7b8c83b9bcce7ca9a3face0688d065583fbe2b944e7433d41aacc"
+      },
+      "witness": "static contract"
+    },
+    {
+      "byte_seal_valid": true,
+      "empty_rebuild_identical": true,
+      "failure_prose_roundtrip": true,
+      "name": "fill_endpoint",
+      "rejected": true,
+      "seal": {
+        "bytes": 9707469,
+        "sha256": "c014bcf50a74c1803e6b11586467b6948c279e881ee7db182d4f3a25f685ff76"
+      },
+      "witness": "fill start"
+    },
+    {
+      "byte_seal_valid": true,
+      "empty_rebuild_identical": true,
+      "failure_prose_roundtrip": true,
+      "name": "lag_denominator",
+      "rejected": true,
+      "seal": {
+        "bytes": 9707472,
+        "sha256": "59861eee32db8256262f9cea11b873dc52697ae636f31c83ad49e675c16e72fc"
+      },
+      "witness": "semantic measurement mismatch"
+    },
+    {
+      "byte_seal_valid": true,
+      "empty_rebuild_identical": true,
+      "failure_prose_roundtrip": true,
+      "name": "report",
+      "rejected": true,
+      "seal": {
+        "bytes": 828,
+        "sha256": "6137a94ab7e52d29f0ee172b60e1b34c71203931b667bfaca0148a0e9e10821d"
+      },
+      "witness": "semantic report mismatch"
+    },
+    {
+      "byte_seal_valid": true,
+      "empty_rebuild_identical": true,
+      "failure_prose_roundtrip": true,
+      "name": "histogram",
+      "rejected": true,
+      "seal": {
+        "bytes": 9707470,
+        "sha256": "ff5c9088f80bfff470ae957361d36821d95bb935276f1b722a7a289b6d08590c"
+      },
+      "witness": "completed packet"
+    },
+    {
+      "byte_seal_valid": true,
+      "empty_rebuild_identical": true,
+      "failure_prose_roundtrip": true,
+      "name": "missing_call",
+      "rejected": true,
+      "seal": {
+        "bytes": 9707400,
+        "sha256": "6651a7dba2420011ed4739bd7387bc0ae8bb5b2fcd5d4673f6e992ae57b5bf0a"
+      },
+      "witness": "literal RNG path"
+    }
+  ],
+  "instrument": {
+    "TV_event": "2/3",
+    "carrier": "N3_unequal",
+    "component_target_event_mass": "1/3",
+    "detected": true,
+    "doubled_p": "2/43046721",
+    "exact_one_sided_null_p": "1/43046721",
+    "false_positive_bound": "2/43046721",
+    "fixed_no_random_rare_event": true,
+    "groups": 16,
+    "horizon_short": 0,
+    "observed_identity_events": 16,
+    "physical_packet": [
+      [
+        1,
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2,
+        1
+      ]
+    ],
+    "short_event_mass": "1/1"
+  },
+  "rebuild_matches": {
+    "CARRIER_SEAL.json": true,
+    "MEASUREMENT_SEAL.json": true,
+    "carriers.json": true,
+    "inference.json": true,
+    "jobs.json": true,
+    "measurements.csv": true,
+    "measurements.json": true,
+    "raw.jsonl": true,
+    "report.md": true
+  },
+  "rebuild_seconds": 3.2805134169757366,
+  "route_seconds": 3.2457784169819206,
+  "trials": [
+    506220000,
+    506220001,
+    506220003,
+    506220004
+  ],
+  "verdict": "PASS"
+}

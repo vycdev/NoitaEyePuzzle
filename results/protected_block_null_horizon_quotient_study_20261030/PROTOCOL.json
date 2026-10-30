@@ -1,0 +1,402 @@
+{
+  "bootstrap_tags": [
+    506210000,
+    506210001
+  ],
+  "cap": 100000,
+  "clock": "full UTC elapsed charged as awake",
+  "contract": {
+    "E8": "sum lags1..8/S2; undefined if S2=0",
+    "OPEN": [
+      24,
+      24,
+      24,
+      5,
+      9,
+      5,
+      20,
+      20,
+      20
+    ],
+    "P": "old-to-new",
+    "S2": "sum recurrent lags1..32",
+    "cap": 100000,
+    "fixed": "t<=OPEN[i]",
+    "protection": "original H only"
+  },
+  "delivery_reserve": 1200,
+  "endpoints": [
+    "S2",
+    "E8",
+    "passages",
+    "extras",
+    "max_offsets",
+    "closures",
+    "noncommuting",
+    "triangle_agreements",
+    "joint"
+  ],
+  "exact_carriers": [
+    {
+      "H": [
+        {
+          "i": 0,
+          "j": 1,
+          "length": 1,
+          "other_start": 0,
+          "start": 0
+        }
+      ],
+      "N": 3,
+      "OPEN": [
+        -1,
+        -1,
+        -1
+      ],
+      "S": [
+        [
+          1,
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          1,
+          2
+        ]
+      ],
+      "name": "N3_unequal",
+      "trial": 506200000
+    },
+    {
+      "H": [
+        {
+          "i": 0,
+          "j": 1,
+          "length": 1,
+          "other_start": 0,
+          "start": 0
+        }
+      ],
+      "N": 3,
+      "OPEN": [
+        -1,
+        -1,
+        -1
+      ],
+      "S": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "name": "N3_zero",
+      "trial": 506200001
+    },
+    {
+      "H": [
+        {
+          "i": 0,
+          "j": 2,
+          "length": 1,
+          "other_start": 1,
+          "start": 2
+        },
+        {
+          "i": 0,
+          "j": 1,
+          "length": 1,
+          "other_start": 3,
+          "start": 0
+        }
+      ],
+      "N": 4,
+      "OPEN": [
+        -1,
+        -1,
+        -1
+      ],
+      "S": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          2,
+          1
+        ]
+      ],
+      "name": "N4_disconnected",
+      "trial": 506200002
+    },
+    {
+      "H": [],
+      "N": 4,
+      "OPEN": [
+        -1,
+        -1
+      ],
+      "S": [
+        [
+          1,
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          1,
+          2
+        ]
+      ],
+      "name": "N4_empty",
+      "trial": 506200003
+    },
+    {
+      "H": [
+        {
+          "i": 0,
+          "j": 1,
+          "length": 2,
+          "other_start": 0,
+          "start": 0
+        }
+      ],
+      "N": 5,
+      "OPEN": [
+        0,
+        0
+      ],
+      "S": [
+        [
+          0,
+          2,
+          1,
+          0,
+          3
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          3
+        ]
+      ],
+      "name": "N5_fixed",
+      "trial": 506200004
+    },
+    {
+      "H": [
+        {
+          "i": 0,
+          "j": 1,
+          "length": 1,
+          "other_start": 2,
+          "start": 2
+        }
+      ],
+      "N": 5,
+      "OPEN": [
+        0,
+        -1
+      ],
+      "S": [
+        [
+          2,
+          0,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          2,
+          1
+        ]
+      ],
+      "name": "N5_boundary",
+      "trial": 506200005
+    },
+    {
+      "H": [
+        {
+          "i": 0,
+          "j": 1,
+          "length": 1,
+          "other_start": 0,
+          "start": 0
+        }
+      ],
+      "N": 6,
+      "OPEN": [
+        -1,
+        -1
+      ],
+      "S": [
+        [
+          2,
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          2,
+          0
+        ]
+      ],
+      "name": "N6_unequal_lifts",
+      "trial": 506200006
+    },
+    {
+      "H": [
+        {
+          "i": 0,
+          "j": 1,
+          "length": 3,
+          "other_start": 1,
+          "start": 1
+        },
+        {
+          "i": 1,
+          "j": 2,
+          "length": 3,
+          "other_start": 2,
+          "start": 2
+        }
+      ],
+      "N": 6,
+      "OPEN": [
+        0,
+        0,
+        0
+      ],
+      "S": [
+        [
+          0,
+          2,
+          1,
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          3,
+          4
+        ]
+      ],
+      "name": "N6_overlap",
+      "trial": 506200007
+    }
+  ],
+  "exact_instrument_tags": "506200000..506299999 disjoint from scientific trial domains",
+  "exact_scope": "iid ideal uniform indices only; full-P vs separate injection/direct-word oracle; floor-word and literal PRNG separated",
+  "factory_salts": {
+    "K0_and_null": 370000000,
+    "RA12": 271000000,
+    "TC_factory": 109000000,
+    "source_edits": 271000000
+  },
+  "family_alpha": 0.05,
+  "fill_start": "call4096 at2048; call16384 at8192; endpoints use separate reset of same tagged RNG, so long proposals extend short proposals; short fill words are reused as long proposal words, not independent streams",
+  "hard_seconds": 14400,
+  "horizons": [
+    2048,
+    8192
+  ],
+  "interpretation": "NO_DETECTED never means MIXED, connectivity, uniform completed packets or valid Eye p-value",
+  "intervals": "4000 shared whole-group resamples, fixed language strata; undefined draws counted",
+  "main_groups": 16,
+  "main_trials": [
+    506100000,
+    506100001,
+    506100002,
+    506100003,
+    506100004,
+    506100005,
+    506100006,
+    506100007,
+    506100008,
+    506100009,
+    506100010,
+    506100015,
+    506100016,
+    506100017,
+    506100024,
+    506100025
+  ],
+  "meaningful_scales": {
+    "E8": 0.08,
+    "S2": 8,
+    "closures": 0.25,
+    "extras": 0.25,
+    "joint": 0.25,
+    "max_offsets": 0.25,
+    "noncommuting": 0.25,
+    "passages": 0.25,
+    "triangle_agreements": 0.25
+  },
+  "pilot_groups": 4,
+  "pilot_power": "normal working80% MDE for continuous, exact monotone Bernoulli rate changes; every prespecified scale must have >=80% power at n16; no cohort enlargement",
+  "pilot_trials": [
+    506000000,
+    506000001,
+    506000002,
+    506000007
+  ],
+  "task": 506,
+  "test": "two-sided exact paired sign-flip sum, Bonferroni9; no undefined omissions",
+  "trial_IDs": "Schedule IDs above are tags into unchanged salted factories; never substitute them for the salts",
+  "verdict_order": [
+    "FAILED_CONTROL",
+    "UNPOWERED",
+    "UNKNOWN",
+    "HORIZON_SENSITIVE",
+    "NO_DETECTED_HORIZON_EFFECT"
+  ],
+  "workers": 1
+}
