@@ -1,0 +1,13 @@
+{
+ "start_utc":"2026-10-30T08:57:47Z", "cap_awake_seconds":10800, "delivery_reserve_seconds":1200,
+ "source":"step582 TB3/A+BE3, nine pinned public books, source/key factory only; canonical detector shared",
+ "cells":["TC4","TC6","core8"], "matching":"same source, deck, read bank, S, eight-pair tape prefixes, spare and guard; reset each body",
+ "transition":"emit from unshifted guarded bank, immediately apply current input action, no queue or reader history",
+ "pilot":{"base":607000000,"blocks":16,"per_language":8,"excluded":true}, "main":{"base":607100000,"blocks":32,"per_language":16},
+ "primary":"mean block late occupancy 9-64 core8 minus TC4; two-sided paired t test alpha .05 and 95% Student t interval, n=32 whole blocks; direction requires negative upper interval and p<.05",
+ "secondary":"TC6/core8 and early bins; five current and historical six floor joints; step582 six-floor onset corner",
+ "floors":{"passages":18,"extras":13,"closures":69,"noncommuting":119,"triangle_agreements":25,"max_offsets":4},
+ "power":"10000 seeded simulations; resample centered pilot block differences with replacement, n=32, effect -0.015, same paired t test; independently simulate null by centered residuals; pass power >=.80 and null size <=.05; empirical pilot residual distribution represents main residuals and symmetric t coverage is assumed; report Monte Carlo uncertainty",
+ "random_seed":607400000,"forecast":"twice measured main encoding/discovery/scoring, all-packet inverse roundtrip, eight-block independent slow recount and regeneration and finalizers; <=5400 seconds including 1200 second delivery reserve, also <=remaining cap",
+ "verdict":"IMMEDIATE_TAPE_REDUCTION only if primary estimate negative, 95% upper bound <0, p<.05 and validation agrees; otherwise REDUCTION_UNRESOLVED; failing controls/power/budget prevents main"
+}

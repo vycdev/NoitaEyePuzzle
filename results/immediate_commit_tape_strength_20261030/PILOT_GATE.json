@@ -1,0 +1,44 @@
+{
+  "assumptions": "empirical centered pilot block residuals represent main block differences; t intervals assume approximate symmetry and appropriate block independence; books are shared, not independent book draws",
+  "delivery_reserve_seconds": 1200,
+  "differences": [
+    -0.06597222222222222,
+    -0.06299603174603174,
+    -0.04166666666666667,
+    -0.03422619047619048,
+    -0.03819444444444445,
+    -0.01736111111111111,
+    -0.0193452380952381,
+    -0.050595238095238096,
+    -0.004464285714285712,
+    -0.03125,
+    -0.023809523809523808,
+    -0.0689484126984127,
+    -0.024801587301587304,
+    -0.03918650793650793,
+    -0.01438492063492064,
+    -0.06547619047619047
+  ],
+  "doubled_forecast_seconds": 50.430923667876044,
+  "finalizer_seconds": 0.011175833991728723,
+  "forecast_limit_including_reserve": 5400,
+  "formula": "2*(pilot_generate*40/16 + pilot_score*40/16 + slow_24_packets + 2*finalizer)",
+  "null_size": 0.0504,
+  "null_size_ci95": [
+    0.04619367608728967,
+    0.05487054303978301
+  ],
+  "pilot_blocks": 16,
+  "pilot_generation_seconds": 4.76,
+  "pilot_scoring_roundtrip_seconds": 4.66,
+  "power": 0.9926,
+  "power_ci95": [
+    0.9907187670037902,
+    0.9941850707654097
+  ],
+  "seed": 607400000,
+  "simulations": 10000,
+  "slow_24_packets_seconds": 1.6431101659545675,
+  "status": "UNPOWERED",
+  "utc": "2026-10-30T09:00:27.272897+00:00"
+}
