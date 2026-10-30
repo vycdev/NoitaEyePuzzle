@@ -1,0 +1,155 @@
+{
+  "adapter_sha256": "2229182608081c24f53bca9094b1140c3a4dc0721146efb36c4de6174917853d",
+  "allowed_target": "data/derived/messages.json only; exactly slice(1), published names and order",
+  "budget_seconds_whole_catalogue": 300,
+  "catalogue": [
+    "BG00",
+    "BG01",
+    "BG10",
+    "BG11",
+    "DG00",
+    "DG01",
+    "DG10",
+    "DG11",
+    "SF00",
+    "SF01",
+    "SF10",
+    "SF11",
+    "SL00",
+    "SL01",
+    "SL10",
+    "SL11",
+    "WF00",
+    "WF01",
+    "WF10",
+    "WF11",
+    "CG00",
+    "CG01",
+    "CG10",
+    "CG11",
+    "RF00",
+    "RF01",
+    "RF10",
+    "RF11",
+    "AP00",
+    "AP01",
+    "AP10",
+    "AP11",
+    "NT00",
+    "NT01",
+    "NT10",
+    "NT11",
+    "SP00",
+    "SP01",
+    "SP10",
+    "SP11"
+  ],
+  "command": [
+    "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/wf_frozen_eye_run_20261030/generated/solver725",
+    "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/wf_frozen_eye_run_20261030/generated/geometry.txt",
+    "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/wf_frozen_eye_run_20261030/generated/eye/input.txt",
+    "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/wf_frozen_eye_run_20261030/generated/eye/output.json",
+    "300",
+    "none"
+  ],
+  "crash_policy": "exclusive EYE_STARTED. One pre-solver startup repair only; after subprocess launch no repeat. Unfinished=UNKNOWN_BUDGET, unstarted=NOT_RUN. Seal before report consumer.",
+  "loader_command": [
+    "node",
+    "--single-threaded",
+    "--v8-pool-size=1",
+    "adapter736.cjs",
+    "data/derived/messages.json",
+    "generated/FROZEN_EYE_PROTOCOL.json",
+    "generated/eye/input.txt",
+    "generated/eye/bodies.json"
+  ],
+  "per_cell_selector_branches": "not exposed by immutable binary; null per cell, total reported",
+  "pins": [
+    {
+      "actual_sha256": "11eeba51ce7db562c38eb4ec1fb4988ead53ce1e2e4d80871a663bbd701ff116",
+      "expected_sha256": "11eeba51ce7db562c38eb4ec1fb4988ead53ce1e2e4d80871a663bbd701ff116",
+      "match": true,
+      "source": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/wf_public_geometry_exhaustive_20261030/solver725.cpp"
+    },
+    {
+      "actual_sha256": "981e7ba4e492fb8db1feb9b5e46d30cb12a1dd323f0928509e88285f30f91ba1",
+      "expected_sha256": "981e7ba4e492fb8db1feb9b5e46d30cb12a1dd323f0928509e88285f30f91ba1",
+      "match": true,
+      "source": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/wf_public_geometry_exhaustive_20261030/generated/solver725"
+    },
+    {
+      "actual_sha256": "ff11356f40a77c36a427b8c468c579063f91116aacda8f13554dce22956dd606",
+      "expected_sha256": "ff11356f40a77c36a427b8c468c579063f91116aacda8f13554dce22956dd606",
+      "match": true,
+      "source": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/wf_public_geometry_exhaustive_20261030/generated/geometry.json"
+    },
+    {
+      "actual_sha256": "79b91cb2027628096a22ee243d123c72b6d6fde766097dfdcec5fb1663eabea5",
+      "expected_sha256": "79b91cb2027628096a22ee243d123c72b6d6fde766097dfdcec5fb1663eabea5",
+      "match": true,
+      "source": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/wf_public_geometry_exhaustive_20261030/PROTOCOL.json"
+    },
+    {
+      "actual_sha256": "8437694b6ff1e42f9a0b5d1d1de2d542afd10c29e54978e307c4889c31df1fb9",
+      "expected_sha256": "8437694b6ff1e42f9a0b5d1d1de2d542afd10c29e54978e307c4889c31df1fb9",
+      "match": true,
+      "source": "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/wf_public_geometry_exhaustive_20261030/generated/geometry.txt"
+    }
+  ],
+  "prior_information": "Step725 gate and public framing/geometry; published opening tree, no-double and pair facts already known. This is all-nine feasibility, no held-out claim.",
+  "reading": {
+    "digit_order": [
+      0,
+      1,
+      2
+    ],
+    "digit_relabelling": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "name": "order_012_digits_01234",
+    "rule": "published canonical base5 trigram value25*d0+5*d1+d2, represented by repository canonical face labels0..82; width3 leading zeros retained"
+  },
+  "runner_sha256": "a8ccc5d8759590e5b8877e46fb7c554f181406e31a98dc98b0f49f45dfb53311",
+  "stage": "A",
+  "standard_loader": {
+    "JSON_pointer_pattern": "/messages/{name}/values",
+    "array": "raw.messages[name].values.slice(1)",
+    "body_lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "c0": "opaque metadata excluded; c1 index0 is the first encoded character",
+    "file": "data/derived/messages.json",
+    "loader": "JSON.parse(fs.readFileSync(file,utf8))",
+    "names": [
+      "east1",
+      "west1",
+      "east2",
+      "west2",
+      "east3",
+      "west3",
+      "east4",
+      "west4",
+      "east5"
+    ]
+  },
+  "start_utc": "2026-10-30T15:13:30.569441+00:00",
+  "verdict_order": [
+    "INTEGRITY_STOP",
+    "KEYS",
+    "UNKNOWN_BUDGET",
+    "NO_KEY_COMPLETE"
+  ],
+  "workers": 1
+}
