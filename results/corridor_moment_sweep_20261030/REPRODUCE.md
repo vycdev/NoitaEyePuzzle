@@ -1,0 +1,3 @@
+# Reproduction and limits
+
+Run from this repository with `/Users/vycdev/eyeloop/venv/bin/python results/corridor_moment_sweep_20261030/closeout520.py`. It performs only the non-scoring menu action/legality inventory and historical certificate lookup; it requires the tracked step490/504 receipts. The pilot's nine pinned source books were read at the exact historical paths in SOURCE_LAWS.json in the completed lane 2 clone, without writing there. The experimental main is deliberately disabled after the ordering failure. The hashes in FREEZE.json record the code as it stood before the pilot; the sweep script subsequently received only a guard disabling execution. There is no complete bulk table to regenerate and no sealed output to rebuild.
