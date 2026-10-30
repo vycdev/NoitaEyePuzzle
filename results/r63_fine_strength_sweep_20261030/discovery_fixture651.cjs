@@ -1,0 +1,1 @@
+'use strict';const W=require('./worker621.cjs'),fs=require('fs');let out=[];for(const n of [24,25]){let seq=Array.from({length:n},(_,i)=>i).concat([0,1,2]);let S=[0,27,54].map(d=>seq.map(x=>(x+d)%83));for(let i=3;i<9;i++)S.push([80+i%3]);out.push({n,S,H:W.canonical(S)});}fs.writeFileSync(process.argv[2],JSON.stringify(out));

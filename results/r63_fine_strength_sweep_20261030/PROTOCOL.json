@@ -1,0 +1,16 @@
+{
+  "step": 651,
+  "start_utc": "2026-10-30T10:20:35Z",
+  "awake_cap_seconds": 7200,
+  "delivery_reserve_seconds": 1200,
+  "arms": ["K0", "R_3_3", "R_4_3", "R_5_3", "R_6_3", "R_7_3", "R_8_3"],
+  "seeds": {"pilot": 651000000, "main": 651100000, "controls": 651900000},
+  "sizes": {"pilot": 16, "main": 64},
+  "source": "632 TB3, nine fixed books, balanced by trial modulo 9; matched source and core in each block",
+  "allocation": "jX=floor(20*k/41+0.5), jY=k-jX; common full per-letter rail pair orders and nested prefixes",
+  "floor": {"passages":18,"extras":13,"closures":69,"noncommuting":119,"triangle_agreements":25,"triangle_conflicts":0},
+  "C5": "J5 and zero doubles and 45<=S2<=95 and 144*early_hits<=6*early_opportunities and 144*late_hits>=8*late_opportunities; zero opportunities fail",
+  "slope": "unweighted within-block least squares slope of S2 versus k=3..8; mean over all blocks",
+  "bootstrap": "10000 paired whole-block stratified language/book samples, all arms retained, seed 651900321",
+  "stop": "All instrument controls pass before pilot; doubled complete-pipeline forecast including validation and delivery must fit 90 minutes and remaining cap; no reduced main."
+}
