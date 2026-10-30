@@ -1,0 +1,3 @@
+| 2026-10-30 / Tier 1 / step 664 | Protected-null cap failures and exact completion bounds | INCOMPLETE: no pilot or main; independent bound enumeration and three instrumented-versus-untouched historical draws agree, including the known cap failure. | The four-role runner and required production controls remain unfinished; no new rate, cipher verdict or mixing claim. [Report](../PROTECTED_NULL_CAP_FAILURES_20261030.md). |
+
+The sharp missing-null bounds were checked against every completion of 9,330 small cohorts, and the historical failed draw was reproduced without replacing it. The fresh census did not start because the required runner and pre-pilot controls are unfinished, so no new failure rate or contrast was measured.

@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "result": {
+    "DICE24": {
+      "attempted": 256,
+      "completed": 240,
+      "missing": 16,
+      "missing_original_sum": 8,
+      "net_completed": 0,
+      "transitions": {
+        "00": 120,
+        "01": 0,
+        "10": 0,
+        "11": 120
+      },
+      "bounds_numerators": [
+        -8,
+        8
+      ],
+      "bounds": [
+        -0.03125,
+        0.03125
+      ],
+      "failures_by_book": {
+        "0": 12,
+        "1": 4,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    "K0": {
+      "attempted": 256,
+      "completed": 250,
+      "missing": 6,
+      "missing_original_sum": 3,
+      "net_completed": -1,
+      "transitions": {
+        "00": 62,
+        "01": 63,
+        "10": 62,
+        "11": 63
+      },
+      "bounds_numerators": [
+        -4,
+        2
+      ],
+      "bounds": [
+        -0.015625,
+        0.0078125
+      ],
+      "failures_by_book": {
+        "0": 4,
+        "1": 0,
+        "2": 2,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    "paired_failure_difference": 0.0390625
+  },
+  "qualification": "Pre-enumerated deterministic sensitivity instrument only; not a rare-event power estimate and not the final census runner."
+}
