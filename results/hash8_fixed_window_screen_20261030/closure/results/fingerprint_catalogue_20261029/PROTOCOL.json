@@ -1,0 +1,699 @@
+{
+  "created_utc": "2026-10-28T23:23:40.440563+00:00",
+  "start_utc": "2026-10-28T23:14:20+00:00",
+  "cap_awake_s": 14400,
+  "seed": 202610292314,
+  "tier": 1,
+  "stage_caps_s": {
+    "freeze": 1200,
+    "pilot": 2400,
+    "full": 7200,
+    "validation": 1200,
+    "eye": 900
+  },
+  "delivery_reserve_s": 900,
+  "source": {
+    "books": [
+      {
+        "language": "en",
+        "book": 1400,
+        "path": "results/near_class_replication_20261025/generated/sources/pg1400.txt",
+        "bytes": 1058204,
+        "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+      },
+      {
+        "language": "en",
+        "book": 1342,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg1342.txt",
+        "bytes": 772386,
+        "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+      },
+      {
+        "language": "en",
+        "book": 5186,
+        "path": "data/reference_texts/kalevala_english_pg5186.txt",
+        "bytes": 870311,
+        "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+      },
+      {
+        "language": "fi",
+        "book": 11940,
+        "path": "results/near_class_replication_20261025/generated/sources/pg11940.txt",
+        "bytes": 691477,
+        "sha256": "b87d2858e94d87c346b99efc3a8346c8344d2a0a99ed0ca2eb04cba82e313db7"
+      },
+      {
+        "language": "fi",
+        "book": 13691,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13691.txt",
+        "bytes": 878149,
+        "sha256": "0183ad86ab8b1c45547c3faff7b73892886b57d5f19613ff530803bb068c6bdf"
+      },
+      {
+        "language": "fi",
+        "book": 13920,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg13920.txt",
+        "bytes": 937043,
+        "sha256": "8c9bf20b2c61f6928b98273422e93bd3e3f7363ad7e0d76e867feb61195c8888"
+      },
+      {
+        "language": "fi",
+        "book": 36190,
+        "path": "results/near_class_recovery_gate_20261025/generated/sources/pg36190.txt",
+        "bytes": 598274,
+        "sha256": "868485857fa444782287c0f5aa1de826f8f35cc4e007d6c3e3ff8eca51aaa3a9"
+      },
+      {
+        "language": "fi",
+        "book": 7000,
+        "path": "data/reference_texts/kalevala_finnish_pg7000.txt",
+        "bytes": 658382,
+        "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+      },
+      {
+        "language": "fi",
+        "book": 45046,
+        "path": "data/raw/gutenberg_45046_finnish.txt",
+        "bytes": 539923,
+        "sha256": "b386d3d4aefce523a7e35f6401dce9441b0c4825234516b0d1bbeb3b2ab6bab2"
+      }
+    ],
+    "rule": "Only these nine pinned books, no cross-book window; book=trial mod9; normalization imported unchanged from step59. Source draws reused across mechanisms/doses; independent main/pilot/validation RNG trial ranges. No source resampling on detector output.",
+    "D0": "Step60 P2 algorithm exactly: copy one natural book prefix to all nine bodies, manufacture exact opening tree, independent 12% different-character substitutions after each OPEN+1.",
+    "D1": "After D0, overwrite one30-character motif from positions210:240 of same book window per body, at30+7*(body index mod4).",
+    "D2": "After D0, overwrite two30-character copies of that motif per body, at26+3*(i mod4) and62+3*((3i) mod4); all insertions fit and leave required fork character untouched. The two distinct spacing patterns permit four cross-pair offsets; no guarantee they survive encryption/detection."
+  },
+  "framing": {
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "c0": "excluded opaque metadata",
+    "tree": "R.PREFIX exact all36pair LCPs, common deterministic reset, every encoder injective in current token; no adjacent output doubles"
+  },
+  "cells": [
+    {
+      "id": "cycle83_swap1_100_D0",
+      "mechanical_index": 0,
+      "dose": 0,
+      "mechanical_weight": 2657,
+      "kind": "menu",
+      "law": "cycle83_swap1_100",
+      "param": null,
+      "name": "cycle83_swap1_100"
+    },
+    {
+      "id": "cycle83_swap1_100_D1",
+      "mechanical_index": 0,
+      "dose": 1,
+      "mechanical_weight": 2657,
+      "kind": "menu",
+      "law": "cycle83_swap1_100",
+      "param": null,
+      "name": "cycle83_swap1_100"
+    },
+    {
+      "id": "cycle83_swap1_100_D2",
+      "mechanical_index": 0,
+      "dose": 2,
+      "mechanical_weight": 2657,
+      "kind": "menu",
+      "law": "cycle83_swap1_100",
+      "param": null,
+      "name": "cycle83_swap1_100"
+    },
+    {
+      "id": "cycle83_anchor_site_D0",
+      "mechanical_index": 1,
+      "dose": 0,
+      "mechanical_weight": 2657,
+      "kind": "menu",
+      "law": "cycle83_anchor_site",
+      "param": null,
+      "name": "cycle83_anchor_site"
+    },
+    {
+      "id": "cycle83_anchor_site_D1",
+      "mechanical_index": 1,
+      "dose": 1,
+      "mechanical_weight": 2657,
+      "kind": "menu",
+      "law": "cycle83_anchor_site",
+      "param": null,
+      "name": "cycle83_anchor_site"
+    },
+    {
+      "id": "cycle83_anchor_site_D2",
+      "mechanical_index": 1,
+      "dose": 2,
+      "mechanical_weight": 2657,
+      "kind": "menu",
+      "law": "cycle83_anchor_site",
+      "param": null,
+      "name": "cycle83_anchor_site"
+    },
+    {
+      "id": "cycle83_cycle4_50_D0",
+      "mechanical_index": 2,
+      "dose": 0,
+      "mechanical_weight": 2657,
+      "kind": "menu",
+      "law": "cycle83_cycle4_50",
+      "param": null,
+      "name": "cycle83_cycle4_50"
+    },
+    {
+      "id": "cycle83_cycle4_50_D1",
+      "mechanical_index": 2,
+      "dose": 1,
+      "mechanical_weight": 2657,
+      "kind": "menu",
+      "law": "cycle83_cycle4_50",
+      "param": null,
+      "name": "cycle83_cycle4_50"
+    },
+    {
+      "id": "cycle83_cycle4_50_D2",
+      "mechanical_index": 2,
+      "dose": 2,
+      "mechanical_weight": 2657,
+      "kind": "menu",
+      "law": "cycle83_cycle4_50",
+      "param": null,
+      "name": "cycle83_cycle4_50"
+    },
+    {
+      "id": "cycle83_swap3_50_D0",
+      "mechanical_index": 3,
+      "dose": 0,
+      "mechanical_weight": 2657,
+      "kind": "menu",
+      "law": "cycle83_swap3_50",
+      "param": null,
+      "name": "cycle83_swap3_50"
+    },
+    {
+      "id": "cycle83_swap3_50_D1",
+      "mechanical_index": 3,
+      "dose": 1,
+      "mechanical_weight": 2657,
+      "kind": "menu",
+      "law": "cycle83_swap3_50",
+      "param": null,
+      "name": "cycle83_swap3_50"
+    },
+    {
+      "id": "cycle83_swap3_50_D2",
+      "mechanical_index": 3,
+      "dose": 2,
+      "mechanical_weight": 2657,
+      "kind": "menu",
+      "law": "cycle83_swap3_50",
+      "param": null,
+      "name": "cycle83_swap3_50"
+    },
+    {
+      "id": "cycle83_swap2_50_D0",
+      "mechanical_index": 4,
+      "dose": 0,
+      "mechanical_weight": 2657,
+      "kind": "menu",
+      "law": "cycle83_swap2_50",
+      "param": null,
+      "name": "cycle83_swap2_50"
+    },
+    {
+      "id": "cycle83_swap2_50_D1",
+      "mechanical_index": 4,
+      "dose": 1,
+      "mechanical_weight": 2657,
+      "kind": "menu",
+      "law": "cycle83_swap2_50",
+      "param": null,
+      "name": "cycle83_swap2_50"
+    },
+    {
+      "id": "cycle83_swap2_50_D2",
+      "mechanical_index": 4,
+      "dose": 2,
+      "mechanical_weight": 2657,
+      "kind": "menu",
+      "law": "cycle83_swap2_50",
+      "param": null,
+      "name": "cycle83_swap2_50"
+    },
+    {
+      "id": "cycle83_cycle3_50_D0",
+      "mechanical_index": 5,
+      "dose": 0,
+      "mechanical_weight": 2657,
+      "kind": "menu",
+      "law": "cycle83_cycle3_50",
+      "param": null,
+      "name": "cycle83_cycle3_50"
+    },
+    {
+      "id": "cycle83_cycle3_50_D1",
+      "mechanical_index": 5,
+      "dose": 1,
+      "mechanical_weight": 2657,
+      "kind": "menu",
+      "law": "cycle83_cycle3_50",
+      "param": null,
+      "name": "cycle83_cycle3_50"
+    },
+    {
+      "id": "cycle83_cycle3_50_D2",
+      "mechanical_index": 5,
+      "dose": 2,
+      "mechanical_weight": 2657,
+      "kind": "menu",
+      "law": "cycle83_cycle3_50",
+      "param": null,
+      "name": "cycle83_cycle3_50"
+    },
+    {
+      "id": "generic_anchor_site_D0",
+      "mechanical_index": 6,
+      "dose": 0,
+      "mechanical_weight": 2657,
+      "kind": "menu",
+      "law": "generic_anchor_site",
+      "param": null,
+      "name": "generic_anchor_site"
+    },
+    {
+      "id": "generic_anchor_site_D1",
+      "mechanical_index": 6,
+      "dose": 1,
+      "mechanical_weight": 2657,
+      "kind": "menu",
+      "law": "generic_anchor_site",
+      "param": null,
+      "name": "generic_anchor_site"
+    },
+    {
+      "id": "generic_anchor_site_D2",
+      "mechanical_index": 6,
+      "dose": 2,
+      "mechanical_weight": 2657,
+      "kind": "menu",
+      "law": "generic_anchor_site",
+      "param": null,
+      "name": "generic_anchor_site"
+    },
+    {
+      "id": "generic_swap2_50_D0",
+      "mechanical_index": 7,
+      "dose": 0,
+      "mechanical_weight": 2657,
+      "kind": "menu",
+      "law": "generic_swap2_50",
+      "param": null,
+      "name": "generic_swap2_50"
+    },
+    {
+      "id": "generic_swap2_50_D1",
+      "mechanical_index": 7,
+      "dose": 1,
+      "mechanical_weight": 2657,
+      "kind": "menu",
+      "law": "generic_swap2_50",
+      "param": null,
+      "name": "generic_swap2_50"
+    },
+    {
+      "id": "generic_swap2_50_D2",
+      "mechanical_index": 7,
+      "dose": 2,
+      "mechanical_weight": 2657,
+      "kind": "menu",
+      "law": "generic_swap2_50",
+      "param": null,
+      "name": "generic_swap2_50"
+    },
+    {
+      "id": "generic_swap1_50_D0",
+      "mechanical_index": 8,
+      "dose": 0,
+      "mechanical_weight": 2657,
+      "kind": "menu",
+      "law": "generic_swap1_50",
+      "param": null,
+      "name": "generic_swap1_50"
+    },
+    {
+      "id": "generic_swap1_50_D1",
+      "mechanical_index": 8,
+      "dose": 1,
+      "mechanical_weight": 2657,
+      "kind": "menu",
+      "law": "generic_swap1_50",
+      "param": null,
+      "name": "generic_swap1_50"
+    },
+    {
+      "id": "generic_swap1_50_D2",
+      "mechanical_index": 8,
+      "dose": 2,
+      "mechanical_weight": 2657,
+      "kind": "menu",
+      "law": "generic_swap1_50",
+      "param": null,
+      "name": "generic_swap1_50"
+    },
+    {
+      "id": "nonabelian_letter_permutations_D0",
+      "mechanical_index": 9,
+      "dose": 0,
+      "mechanical_weight": 2574,
+      "kind": "menu",
+      "law": "nonabelian_letter_permutations",
+      "param": null,
+      "name": "nonabelian_letter_permutations"
+    },
+    {
+      "id": "nonabelian_letter_permutations_D1",
+      "mechanical_index": 9,
+      "dose": 1,
+      "mechanical_weight": 2574,
+      "kind": "menu",
+      "law": "nonabelian_letter_permutations",
+      "param": null,
+      "name": "nonabelian_letter_permutations"
+    },
+    {
+      "id": "nonabelian_letter_permutations_D2",
+      "mechanical_index": 9,
+      "dose": 2,
+      "mechanical_weight": 2574,
+      "kind": "menu",
+      "law": "nonabelian_letter_permutations",
+      "param": null,
+      "name": "nonabelian_letter_permutations"
+    },
+    {
+      "id": "pure_rotation_D0",
+      "mechanical_index": 10,
+      "dose": 0,
+      "mechanical_weight": 167,
+      "kind": "menu",
+      "law": "pure_rotation",
+      "param": null,
+      "name": "pure_rotation"
+    },
+    {
+      "id": "pure_rotation_D1",
+      "mechanical_index": 10,
+      "dose": 1,
+      "mechanical_weight": 167,
+      "kind": "menu",
+      "law": "pure_rotation",
+      "param": null,
+      "name": "pure_rotation"
+    },
+    {
+      "id": "pure_rotation_D2",
+      "mechanical_index": 10,
+      "dose": 2,
+      "mechanical_weight": 167,
+      "kind": "menu",
+      "law": "pure_rotation",
+      "param": null,
+      "name": "pure_rotation"
+    },
+    {
+      "id": "U1_register1_D0",
+      "mechanical_index": 11,
+      "dose": 0,
+      "mechanical_weight": 333,
+      "kind": "U1",
+      "param": 1,
+      "name": "U1_register1"
+    },
+    {
+      "id": "U1_register1_D1",
+      "mechanical_index": 11,
+      "dose": 1,
+      "mechanical_weight": 333,
+      "kind": "U1",
+      "param": 1,
+      "name": "U1_register1"
+    },
+    {
+      "id": "U1_register1_D2",
+      "mechanical_index": 11,
+      "dose": 2,
+      "mechanical_weight": 333,
+      "kind": "U1",
+      "param": 1,
+      "name": "U1_register1"
+    },
+    {
+      "id": "U1_register2_D0",
+      "mechanical_index": 12,
+      "dose": 0,
+      "mechanical_weight": 333,
+      "kind": "U1",
+      "param": 2,
+      "name": "U1_register2"
+    },
+    {
+      "id": "U1_register2_D1",
+      "mechanical_index": 12,
+      "dose": 1,
+      "mechanical_weight": 333,
+      "kind": "U1",
+      "param": 2,
+      "name": "U1_register2"
+    },
+    {
+      "id": "U1_register2_D2",
+      "mechanical_index": 12,
+      "dose": 2,
+      "mechanical_weight": 333,
+      "kind": "U1",
+      "param": 2,
+      "name": "U1_register2"
+    },
+    {
+      "id": "U2_3x5_D0",
+      "mechanical_index": 13,
+      "dose": 0,
+      "mechanical_weight": 251,
+      "kind": "U2",
+      "param": [
+        3,
+        5
+      ],
+      "name": "U2_3x5"
+    },
+    {
+      "id": "U2_3x5_D1",
+      "mechanical_index": 13,
+      "dose": 1,
+      "mechanical_weight": 251,
+      "kind": "U2",
+      "param": [
+        3,
+        5
+      ],
+      "name": "U2_3x5"
+    },
+    {
+      "id": "U2_3x5_D2",
+      "mechanical_index": 13,
+      "dose": 2,
+      "mechanical_weight": 251,
+      "kind": "U2",
+      "param": [
+        3,
+        5
+      ],
+      "name": "U2_3x5"
+    },
+    {
+      "id": "U2_5x7_D0",
+      "mechanical_index": 14,
+      "dose": 0,
+      "mechanical_weight": 251,
+      "kind": "U2",
+      "param": [
+        5,
+        7
+      ],
+      "name": "U2_5x7"
+    },
+    {
+      "id": "U2_5x7_D1",
+      "mechanical_index": 14,
+      "dose": 1,
+      "mechanical_weight": 251,
+      "kind": "U2",
+      "param": [
+        5,
+        7
+      ],
+      "name": "U2_5x7"
+    },
+    {
+      "id": "U2_5x7_D2",
+      "mechanical_index": 14,
+      "dose": 2,
+      "mechanical_weight": 251,
+      "kind": "U2",
+      "param": [
+        5,
+        7
+      ],
+      "name": "U2_5x7"
+    },
+    {
+      "id": "U4_packet24_D0",
+      "mechanical_index": 15,
+      "dose": 0,
+      "mechanical_weight": 333,
+      "kind": "U4",
+      "param": 24,
+      "name": "U4_packet24"
+    },
+    {
+      "id": "U4_packet24_D1",
+      "mechanical_index": 15,
+      "dose": 1,
+      "mechanical_weight": 333,
+      "kind": "U4",
+      "param": 24,
+      "name": "U4_packet24"
+    },
+    {
+      "id": "U4_packet24_D2",
+      "mechanical_index": 15,
+      "dose": 2,
+      "mechanical_weight": 333,
+      "kind": "U4",
+      "param": 24,
+      "name": "U4_packet24"
+    },
+    {
+      "id": "U4_packet36_D0",
+      "mechanical_index": 16,
+      "dose": 0,
+      "mechanical_weight": 333,
+      "kind": "U4",
+      "param": 36,
+      "name": "U4_packet36"
+    },
+    {
+      "id": "U4_packet36_D1",
+      "mechanical_index": 16,
+      "dose": 1,
+      "mechanical_weight": 333,
+      "kind": "U4",
+      "param": 36,
+      "name": "U4_packet36"
+    },
+    {
+      "id": "U4_packet36_D2",
+      "mechanical_index": 16,
+      "dose": 2,
+      "mechanical_weight": 333,
+      "kind": "U4",
+      "param": 36,
+      "name": "U4_packet36"
+    }
+  ],
+  "context_encoder_specs": {
+    "common": "Three83-entry base charts. One common uniform83-label permutation per key. For every token, phase=t-word_count; traverse chart at indices(j+phase) mod83, apply common labels, remove previous output, emit the a-th remaining label (0-based). A<=30 so pool82 is injective, decodable and universally avoids doubles. Reset t,word_count,history,hash,prev per body. At a space increment word_count and store sum(nonspace token+1) mod3. Same prefix shares every state; distinct fork token has distinct output.",
+    "U1": "Three independent uniform random permutations; chart index is sum of last L completed-word hashes mod3, L in{1,2}; empty history0.",
+    "U2": "Three base charts I,S,T with independent uniform83-cycles S,T. At word count w use T^(floor(w/p) modq) composed with S^(w modp), periods(3,5) or(5,7).",
+    "U4": "Three independent charts, each identity followed by three independent prefix reversals of uniform length2..83. At character t use chart floor(t/packet_size) mod3, packet size24 or36. No word boundary assumption."
+  },
+  "fingerprint": {
+    "F1": "D.detect canonical passage count, frozen step58 detector.",
+    "F2": "M.stage1stats extra: excludes only five exact historical A-E coordinates in every synthetic packet too.",
+    "F3": "M.stage1stats maximum number of distinct offsets for any pair.",
+    "F4": "M.groupoid timed_closures over all elementary composable zero-offset cycles; positional identities.",
+    "F5": "M.rapid R4 defined noncommuting failures, excluding pairs of two exact A-E maps.",
+    "F6": "M.groupoid off_time_agreements, failures recorded separately.",
+    "F7": "Step61 union graph on all83labels; descending component sizes, including isolated vertices.",
+    "F8": "Existence of defined two-map noncommutation in largest distinct-offset pair; tie lexicographic(i,j); implies common-powers obstruction, lack is unresolved.",
+    "F9": "Maximum subset without affine fixed2/moved1 certificates among freely reduced map/inverse words through length4 (step62 algorithm). Maximum certificate-free, not affine-feasible. Exact secondary pass only after pilot passes; capped enumeration/maximum is UNKNOWN, never zero or compatible.",
+    "F10": "Unique repeated-label physical position links within any selected passage, counted once per(body,t,u), bins gap1,2..4,5..8,9..16,17..32,33+; summary of step59 selected repeat-link enumeration."
+  },
+  "primary": {
+    "features": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "reference_rule": "For each feature q_j=min(1,2*min((1+#reference<=x)/(nref+1),(1+#reference>=x)/(nref+1))). Joint T=-sum(log(q_j)); inclusive ties.",
+    "calibration": "Joint p=(1+#calibration T>=T_test)/(ncal+1). Same fixed reference for calibration and test. Contains iff p>=.05. This split-conformal rank-product alternative replaces separate marginal regions; joint calibration handles five-feature multiplicity.",
+    "grid_correction": "Also report Bonferroni51 p=min(1,51*p). Survival uses unadjusted per-cell95% predictive regions: simultaneous rejection of composite union is max(cell p), an intersection-union test, so it needs no51-way correction. Individual significant cell claims would require the reported51-way correction.",
+    "full_reference": 256,
+    "full_calibration": 768,
+    "plants_per_cell": 1024,
+    "min_joint_p": 0.0013003901170351106,
+    "min_primary_multiplicity_corrected_p": 0.0013003901170351106,
+    "min_grid_bonferroni_p": 0.06631989596879063,
+    "nearest": "Smallest sum of absolute log1p deviations of F1-F5 from per-cell medians, standardized by max(1,IQR(log1p(feature))); fixed before Eye lookup."
+  },
+  "pilot": {
+    "cells": [
+      "pure_rotation_D0",
+      "pure_rotation_D2",
+      "cycle83_anchor_site_D0",
+      "cycle83_anchor_site_D2",
+      "U1_register1_D0",
+      "U2_3x5_D2",
+      "U4_packet36_D0",
+      "U4_packet36_D2"
+    ],
+    "plants_per_cell": 96,
+    "reference": [
+      0,
+      32
+    ],
+    "calibration": [
+      32,
+      64
+    ],
+    "heldout": [
+      64,
+      96
+    ],
+    "reason": "32 fresh held-out plants per cell; additional32reference+32calibration avoid optimistic leave-one-out fitting.",
+    "coverage_gate": "At least95% pooled held-out plants retain their true cell; also report every cell separately.",
+    "separation_gate": "At least one ordered pair differing mechanism or dose excludes>=80% of32held-out plants from generating cell. Report entire matrix, per-feature exclusion and own coverage.",
+    "stop": "If either gate fails STOP: no full catalogue, fresh null, validation or Eye fingerprint/lookup; record unavailable outputs and bits as null, not zero. Do not tune or replace failed cells."
+  },
+  "full": {
+    "plants_per_cell": 1024,
+    "workers": 2,
+    "reference_row": "Reuse certified step60 block-null cohort only if retained generated packets/features are present; re-score frozen endpoints. If missing, record unavailable, do not silently draw uncertified replacements. Any new cohort must re-certify ESS>=400,Rhat<=1.02; missing reference blocks confirmatory claims.",
+    "summary": "Per-feature medians,2.5/97.5%quantiles for numeric scalars and each padded F7/F10 coordinate. F8 Bernoulli rate; F9 unknown count. Fractions reaching F1>=18,F3>=4,F4>=30. Hard7200s stage cap; incomplete stays unavailable."
+  },
+  "validation": {
+    "heldout_per_cell": 32,
+    "trial_start": 200000,
+    "gate": ">=95% pooled own-cell containment, per-cell rates and false exclusions reported. Failure makes Stage4 descriptive only; no retuning."
+  },
+  "eye": {
+    "single_lookup": true,
+    "stage4_only": true,
+    "input": "Already-computed fingerprints/maps in exact committed step59/61/62 receipts; no raw Eye file read/hash/redetection. For F10 only, existing saved packet if necessary and present; otherwise F10 unavailable. No key/plaintext fit. Pilot failure prevents even this lookup.",
+    "prior_exposure": "18/13/4/69/119 and historical algebra conclusions already supplied in task; not a new holdout.",
+    "bits": "log2(51/surviving cells); weighted log2(sum all mechanical_weight / sum surviving mechanical_weight). Weights count declared scalar mechanical table entries, NOT equiprobable keyspace or recovered key bits. For0survivors report out-of-grid and undefined bits, not infinity."
+  },
+  "seeds": "source=SEED+300000000+trial*107; key=SEED+400000000+mechanical_index*900001+trial*109, shared across dose. pilot trial0..95,main100000..101023,validation200000..200031. Every key includes fresh random common label permutation or shuffled initial deck.",
+  "scope": "Synthetic only until gated Stage4. One executor, no subagents; at most2Node workers plus asynchronous blocked controller, V8pool1 with single-threaded V8 execution/concurrent GC off, UVpool1, BLAS1. All task files/temp/caches/bulk in isolated checkout and task generated. Never private fixture/historical answers/scratch broad searches/game/login/contact/external posts/other processes/settings/power logs. AGENTS unchanged. Active98%+equivalence recovery gate unchanged, zero credit."
+}
