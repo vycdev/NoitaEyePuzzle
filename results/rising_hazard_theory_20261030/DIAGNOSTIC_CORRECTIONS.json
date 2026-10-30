@@ -1,0 +1,132 @@
+{
+  "geometric_censoring": {
+    "issue": "The frozen natural-K diagnostic used128 rather than127 exposure trials for the K>=128 censored bin. Its q was therefore a slightly biased diagnostic, not the exact censored MLE.",
+    "corrected": {
+      "en": {
+        "original_reported_q": 0.92499381648199,
+        "corrected_geometric_MLE_q": 0.9249934294278794,
+        "corrected_trial_exposure": 13.331248171806676,
+        "stop_mass": 0.9999312068130706,
+        "empirical_p_K_le4": 0.2848688161060508,
+        "empirical_p_K_le8": 0.47426956959352007
+      },
+      "fi": {
+        "original_reported_q": 0.9273810844419682,
+        "corrected_geometric_MLE_q": 0.9273803365868253,
+        "corrected_trial_exposure": 13.768422503584826,
+        "stop_mass": 0.9998582079407109,
+        "empirical_p_K_le4": 0.2993904696962023,
+        "empirical_p_K_le8": 0.4777088438208025
+      }
+    },
+    "used_in_pilot": false,
+    "effect": "None: pilot samples the unchanged empirical histogram directly. No source, key, group, verdict, threshold or frozen receipt changed."
+  },
+  "initial_deck": {
+    "issue": "FREEZE prose says identity label decks; the exact frozen437 WF11 factory retains its affine deck. K0/COR38 decks are identity.",
+    "proof": "Every deck path equals D0 composed with the identity-start site path. Applying D0 inverse to every emitted label gives the identity-deck carrier exactly. Equality, no doubles, returns, hazards, S2, and copied-passage equality kernels are unchanged.",
+    "checks": [
+      {
+        "law": "k1",
+        "trial": 490200000,
+        "characters": 1027,
+        "normalized_identity_deck_exact": true
+      },
+      {
+        "law": "k1",
+        "trial": 490200001,
+        "characters": 1027,
+        "normalized_identity_deck_exact": true
+      },
+      {
+        "law": "k1",
+        "trial": 490200002,
+        "characters": 1027,
+        "normalized_identity_deck_exact": true
+      },
+      {
+        "law": "k1",
+        "trial": 490200003,
+        "characters": 1027,
+        "normalized_identity_deck_exact": true
+      },
+      {
+        "law": "k1",
+        "trial": 490200004,
+        "characters": 1027,
+        "normalized_identity_deck_exact": true
+      },
+      {
+        "law": "k1",
+        "trial": 490200005,
+        "characters": 1027,
+        "normalized_identity_deck_exact": true
+      },
+      {
+        "law": "k1",
+        "trial": 490200006,
+        "characters": 1027,
+        "normalized_identity_deck_exact": true
+      },
+      {
+        "law": "k1",
+        "trial": 490200007,
+        "characters": 1027,
+        "normalized_identity_deck_exact": true
+      },
+      {
+        "law": "natural",
+        "trial": 490200100,
+        "characters": 1027,
+        "normalized_identity_deck_exact": true
+      },
+      {
+        "law": "natural",
+        "trial": 490200101,
+        "characters": 1027,
+        "normalized_identity_deck_exact": true
+      },
+      {
+        "law": "natural",
+        "trial": 490200102,
+        "characters": 1027,
+        "normalized_identity_deck_exact": true
+      },
+      {
+        "law": "natural",
+        "trial": 490200103,
+        "characters": 1027,
+        "normalized_identity_deck_exact": true
+      },
+      {
+        "law": "natural",
+        "trial": 490200104,
+        "characters": 1027,
+        "normalized_identity_deck_exact": true
+      },
+      {
+        "law": "natural",
+        "trial": 490200105,
+        "characters": 1027,
+        "normalized_identity_deck_exact": true
+      },
+      {
+        "law": "natural",
+        "trial": 490200106,
+        "characters": 1027,
+        "normalized_identity_deck_exact": true
+      },
+      {
+        "law": "natural",
+        "trial": 490200107,
+        "characters": 1027,
+        "normalized_identity_deck_exact": true
+      }
+    ],
+    "total_characters": 16432,
+    "effect": "Label-coordinate convention only; retain the original keys, outputs and freeze without regrading."
+  },
+  "label_deck_gauge_bits": 413.8993006704089,
+  "scientific_reruns": 0,
+  "new_draws": 0
+}

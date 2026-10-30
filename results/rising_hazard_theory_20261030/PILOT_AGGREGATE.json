@@ -1,0 +1,469 @@
+{
+  "cells": {
+    "K0_k1": {
+      "early": {
+        "occupancy": 0.5720486111111112,
+        "expected": 0.5122384897427437,
+        "hits": 659,
+        "opportunities": 1152,
+        "first_events": 274,
+        "risk": 453,
+        "hazard": 0.6048565121412803
+      },
+      "late": {
+        "occupancy": 0.4227430555555556,
+        "expected": 0.4243552748390648,
+        "hits": 487,
+        "opportunities": 1152,
+        "first_events": 1,
+        "risk": 56,
+        "hazard": 0.017857142857142856
+      },
+      "H": 0.029522940563086547,
+      "S2": {
+        "rows": [
+          431,
+          447,
+          370,
+          434,
+          351,
+          428,
+          409,
+          436
+        ],
+        "median": 429.5,
+        "all_in_band": false,
+        "median_in_band": false
+      },
+      "bootstrap": {
+        "replicates": 20000,
+        "method": "Whole nine-body group resampling, independently within4EN/4FI strata; empirical central97.5 intervals",
+        "early_occupancy": {
+          "central975": [
+            0.4756944444444444,
+            0.65625
+          ],
+          "undefined": 0
+        },
+        "late_occupancy": {
+          "central975": [
+            0.3958333333333333,
+            0.44792751736111175
+          ],
+          "undefined": 0
+        },
+        "H": {
+          "central975": [
+            0.0,
+            0.1870598591549296
+          ],
+          "undefined": 1277
+        }
+      },
+      "moment_deviations": [
+        -0.04985308805711052,
+        0.04198540864748773,
+        0.025165936693305028,
+        0.22194222818978712,
+        0.1671209384891934,
+        -0.05667739172816147,
+        0.001985258866993342,
+        -0.11887768276206201,
+        0.0598101213683675,
+        -0.001612219283509242,
+        0.017129527971743067
+      ],
+      "moment_tolerance": 0.7700638004645485,
+      "moment_pass": true
+    },
+    "K0_natural": {
+      "early": {
+        "occupancy": 0.051215277777777776,
+        "expected": 0.0861675938293796,
+        "hits": 59,
+        "opportunities": 1152,
+        "first_events": 35,
+        "risk": 1080,
+        "hazard": 0.032407407407407406
+      },
+      "late": {
+        "occupancy": 0.022569444444444444,
+        "expected": 0.03062756508916766,
+        "hits": 26,
+        "opportunities": 1152,
+        "first_events": 24,
+        "risk": 977,
+        "hazard": 0.02456499488229273
+      },
+      "H": 0.75800555636789,
+      "S2": {
+        "rows": [
+          26,
+          30,
+          63,
+          52,
+          10,
+          51,
+          46,
+          11
+        ],
+        "median": 38.0,
+        "all_in_band": false,
+        "median_in_band": false
+      },
+      "bootstrap": {
+        "replicates": 20000,
+        "method": "Whole nine-body group resampling, independently within4EN/4FI strata; empirical central97.5 intervals",
+        "early_occupancy": {
+          "central975": [
+            0.010416666666666666,
+            0.11805555555555555
+          ],
+          "undefined": 0
+        },
+        "late_occupancy": {
+          "central975": [
+            0.005208333333333333,
+            0.04513888888888889
+          ],
+          "undefined": 0
+        },
+        "H": {
+          "central975": [
+            0.12081729345572993,
+            5.744246220890644
+          ],
+          "undefined": 0
+        }
+      },
+      "moment_deviations": [
+        -0.06718994207359219,
+        -0.07068711630275754,
+        -0.005537358230563232,
+        0.0036051524005057357,
+        -0.023959220361017552,
+        0.021440869612527155,
+        -0.013826953028017413,
+        -0.015887178802385056,
+        -0.03495231605160182,
+        -0.008058120644723214,
+        -0.005516827601984427
+      ],
+      "moment_tolerance": 0.7700638004645485,
+      "moment_pass": true
+    },
+    "WF11_k1": {
+      "early": {
+        "occupancy": 0.4053819444444444,
+        "expected": 0.33041217779900817,
+        "hits": 467,
+        "opportunities": 1152,
+        "first_events": 202,
+        "risk": 614,
+        "hazard": 0.3289902280130293
+      },
+      "late": {
+        "occupancy": 0.3116319444444444,
+        "expected": 0.27811090744500977,
+        "hits": 359,
+        "opportunities": 1152,
+        "first_events": 19,
+        "risk": 323,
+        "hazard": 0.058823529411764705
+      },
+      "H": 0.17880023296447292,
+      "S2": {
+        "rows": [
+          467,
+          317,
+          154,
+          188,
+          453,
+          242,
+          240,
+          374
+        ],
+        "median": 279.5,
+        "all_in_band": false,
+        "median_in_band": false
+      },
+      "bootstrap": {
+        "replicates": 20000,
+        "method": "Whole nine-body group resampling, independently within4EN/4FI strata; empirical central97.5 intervals",
+        "early_occupancy": {
+          "central975": [
+            0.3125,
+            0.5086805555555556
+          ],
+          "undefined": 0
+        },
+        "late_occupancy": {
+          "central975": [
+            0.2013888888888889,
+            0.4401041666666667
+          ],
+          "undefined": 0
+        },
+        "H": {
+          "central975": [
+            0.02025089605734767,
+            0.4947824759493973
+          ],
+          "undefined": 0
+        }
+      },
+      "moment_deviations": [
+        0.13822705060891524,
+        0.14958871441256388,
+        0.009392823480225545,
+        0.002670478080040589,
+        -0.02854041047249714,
+        0.04203050780359294,
+        0.02030197065694715,
+        0.100292080009696,
+        0.07496976664543625,
+        0.03352103699943465,
+        0.03375354306295264
+      ],
+      "moment_tolerance": 0.7700638004645485,
+      "moment_pass": true
+    },
+    "WF11_natural": {
+      "early": {
+        "occupancy": 0.08940972222222222,
+        "expected": 0.06732396583713703,
+        "hits": 103,
+        "opportunities": 1152,
+        "first_events": 65,
+        "risk": 984,
+        "hazard": 0.06605691056910569
+      },
+      "late": {
+        "occupancy": 0.041666666666666664,
+        "expected": 0.034750883041900694,
+        "hits": 48,
+        "opportunities": 1152,
+        "first_events": 36,
+        "risk": 861,
+        "hazard": 0.041811846689895474
+      },
+      "H": 0.632967032967033,
+      "S2": {
+        "rows": [
+          21,
+          45,
+          70,
+          74,
+          77,
+          36,
+          76,
+          36
+        ],
+        "median": 57.5,
+        "all_in_band": false,
+        "median_in_band": true
+      },
+      "bootstrap": {
+        "replicates": 20000,
+        "method": "Whole nine-body group resampling, independently within4EN/4FI strata; empirical central97.5 intervals",
+        "early_occupancy": {
+          "central975": [
+            0.024305555555555556,
+            0.15538194444444445
+          ],
+          "undefined": 0
+        },
+        "late_occupancy": {
+          "central975": [
+            0.021701388888888888,
+            0.06163194444444445
+          ],
+          "undefined": 0
+        },
+        "H": {
+          "central975": [
+            0.27441197434069853,
+            1.6030977734753147
+          ],
+          "undefined": 0
+        }
+      },
+      "moment_deviations": [
+        0.05922541452212426,
+        0.06334322646329374,
+        -0.008398590887009057,
+        -0.025827024558068203,
+        -0.028115083485468737,
+        -0.017366749847731407,
+        0.04827745154388281,
+        0.024867516288381228,
+        0.022085756385085198,
+        0.00691578362476597,
+        0.003199826718092722
+      ],
+      "moment_tolerance": 0.7700638004645485,
+      "moment_pass": true
+    },
+    "COR38_k1": {
+      "early": {
+        "occupancy": 0.001736111111111111,
+        "expected": 0.013270829793081494,
+        "hits": 2,
+        "opportunities": 1152,
+        "first_events": 2,
+        "risk": 1152,
+        "hazard": 0.001736111111111111
+      },
+      "late": {
+        "occupancy": 0.015625,
+        "expected": 0.039177706193092736,
+        "hits": 18,
+        "opportunities": 1152,
+        "first_events": 9,
+        "risk": 1132,
+        "hazard": 0.007950530035335688
+      },
+      "H": 4.579505300353357,
+      "S2": {
+        "rows": [
+          21,
+          10,
+          32,
+          47,
+          48,
+          57,
+          29,
+          17
+        ],
+        "median": 30.5,
+        "all_in_band": false,
+        "median_in_band": false
+      },
+      "bootstrap": {
+        "replicates": 20000,
+        "method": "Whole nine-body group resampling, independently within4EN/4FI strata; empirical central97.5 intervals",
+        "early_occupancy": {
+          "central975": [
+            0.0,
+            0.004340277777777778
+          ],
+          "undefined": 0
+        },
+        "late_occupancy": {
+          "central975": [
+            0.005208333333333333,
+            0.028645833333333332
+          ],
+          "undefined": 0
+        },
+        "H": {
+          "central975": [
+            0.0,
+            15.373665480427048
+          ],
+          "undefined": 1994
+        }
+      },
+      "moment_deviations": [
+        1.2810265668751807e-17,
+        1.2810265668751807e-17,
+        -0.026770010375747326,
+        -0.019368864352134238,
+        -0.012088990279144674,
+        -0.0400667224920791,
+        -0.024677116268630738,
+        -0.01737799573251645,
+        -0.011534718681970382,
+        -0.023552706193092736,
+        -0.00190782093266178
+      ],
+      "moment_tolerance": 0.7700638004645485,
+      "moment_pass": true
+    },
+    "COR38_natural": {
+      "early": {
+        "occupancy": 0.03819444444444445,
+        "expected": 0.023739971595520454,
+        "hits": 44,
+        "opportunities": 1152,
+        "first_events": 40,
+        "risk": 1108,
+        "hazard": 0.036101083032490974
+      },
+      "late": {
+        "occupancy": 0.026909722222222224,
+        "expected": 0.02582262532521325,
+        "hits": 31,
+        "opportunities": 1152,
+        "first_events": 17,
+        "risk": 961,
+        "hazard": 0.01768990634755463
+      },
+      "H": 0.49001040582726324,
+      "S2": {
+        "rows": [
+          11,
+          23,
+          65,
+          33,
+          45,
+          18,
+          33,
+          14
+        ],
+        "median": 28.0,
+        "all_in_band": false,
+        "median_in_band": false
+      },
+      "bootstrap": {
+        "replicates": 20000,
+        "method": "Whole nine-body group resampling, independently within4EN/4FI strata; empirical central97.5 intervals",
+        "early_occupancy": {
+          "central975": [
+            0.012152777777777778,
+            0.06684027777777778
+          ],
+          "undefined": 0
+        },
+        "late_occupancy": {
+          "central975": [
+            0.008680555555555556,
+            0.044270833333333336
+          ],
+          "undefined": 0
+        },
+        "H": {
+          "central975": [
+            0.07330913889805345,
+            2.2156626168860996
+          ],
+          "undefined": 0
+        }
+      },
+      "moment_deviations": [
+        -0.0048375045300799845,
+        0.010135930432599456,
+        0.026392310654463992,
+        0.026127154838712495,
+        -0.00791905334303365,
+        0.008859003813224882,
+        -0.008137027489867166,
+        0.011545464607711805,
+        0.014454472848923993,
+        0.0010870968970089732,
+        0.004332524105771068
+      ],
+      "moment_tolerance": 0.7700638004645485,
+      "moment_pass": true
+    }
+  },
+  "probabilistic_theory_check": {
+    "status": "PASS",
+    "alpha_familywise": 0.01,
+    "cells": 66,
+    "independent_units": 8,
+    "Hoeffding_two_sided_union_bound": 0.7700638004645485,
+    "tests": "Each of lags1..8, both4-lag bins, and32-lag occupancy in6 arm/source cells. Group dependence retained. Very conservative; exact conditional forecasts supply the sharp physical verification.",
+    "failed_cells": []
+  }
+}

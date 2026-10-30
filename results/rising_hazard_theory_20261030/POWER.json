@@ -1,0 +1,30 @@
+{
+  "primary": "natural",
+  "cells": {
+    "k1": {
+      "predicted": 0.5122384897427437,
+      "eye": 0.027777777777777776,
+      "binomial_proxy_lower_tail": 2.7148520628012434e-38,
+      "binomial_pass": true,
+      "whole_group_interval975": [
+        0.4756944444444444,
+        0.65625
+      ],
+      "bootstrap_pass": true,
+      "pass_gate": true
+    },
+    "natural": {
+      "predicted": 0.0861675938293796,
+      "eye": 0.027777777777777776,
+      "binomial_proxy_lower_tail": 0.004337641123382883,
+      "binomial_pass": true,
+      "whole_group_interval975": [
+        0.010416666666666666,
+        0.11805555555555555
+      ],
+      "bootstrap_pass": false,
+      "pass_gate": false
+    }
+  },
+  "warning": "Exact binomial is a declared iid tick proxy, not an exact test of the dependent Eye group. Bootstrap quantifies the synthetic fixed-key source ensemble only; the Eye has one group and no population interval."
+}
