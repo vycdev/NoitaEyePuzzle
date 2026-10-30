@@ -1,0 +1,205 @@
+{
+  "C5": "J5 and45<=S2<=95 and actual occupancy1..4<=6/144 and5..8>=8/144; max_offsets report-only",
+  "E8": "sum(lag1..8)/S2; null when S2=0; retain missingness, complete rectangles only",
+  "J5": {
+    "closure_unknown_fails": true,
+    "closures": 69,
+    "extras": 13,
+    "noncommuting": 119,
+    "passages": 18,
+    "triangle_agreements": 25,
+    "triangle_conflicts_fail": true
+  },
+  "arm_order": [
+    "K0",
+    "R_6_3"
+  ],
+  "cap_seconds": 10800,
+  "crossing_gate": "All eight source rows must have the same legal key domain under the unchanged laws. Any deterministic incompatibility stops main.",
+  "delivery_reserve_seconds": 1500,
+  "diagnostic_keys": [
+    {
+      "A": 27,
+      "column": 0,
+      "seed": 669120000
+    },
+    {
+      "A": 27,
+      "column": 1,
+      "seed": 669120001
+    },
+    {
+      "A": 30,
+      "column": 2,
+      "seed": 669120002
+    },
+    {
+      "A": 30,
+      "column": 3,
+      "seed": 669120003
+    }
+  ],
+  "diagnostic_sources": [
+    {
+      "book_index": 0,
+      "row": 0,
+      "seed": 669110004
+    },
+    {
+      "book_index": 1,
+      "row": 1,
+      "seed": 669110104
+    },
+    {
+      "book_index": 2,
+      "row": 2,
+      "seed": 669110204
+    },
+    {
+      "book_index": 3,
+      "row": 3,
+      "seed": 669110304
+    },
+    {
+      "book_index": 4,
+      "row": 4,
+      "seed": 669110404
+    },
+    {
+      "book_index": 5,
+      "row": 5,
+      "seed": 669110504
+    },
+    {
+      "book_index": 6,
+      "row": 6,
+      "seed": 669110604
+    },
+    {
+      "book_index": 7,
+      "row": 7,
+      "seed": 669110704
+    },
+    {
+      "book_index": 8,
+      "row": 8,
+      "seed": 669110804
+    }
+  ],
+  "diagnostics_excluded_from_main": true,
+  "key_admissibility": "Unchanged TC109 cap10000 and RA12 cap100000 per action; no output statistic",
+  "main_key_domain": "Must be one common actual key under unchanged source-conditional law; no extension, truncation or remapping",
+  "main_key_seeds": [
+    669300000,
+    669300001,
+    669300002,
+    669300003,
+    669300004,
+    669300005,
+    669300006,
+    669300007,
+    669300008,
+    669300009,
+    669300010,
+    669300011,
+    669300012,
+    669300013,
+    669300014,
+    669300015,
+    669300016,
+    669300017,
+    669300018,
+    669300019,
+    669300020,
+    669300021,
+    669300022,
+    669300023,
+    669300024,
+    669300025,
+    669300026,
+    669300027,
+    669300028,
+    669300029,
+    669300030,
+    669300031
+  ],
+  "main_only_after": "All controls and excluded full-path pilot, then doubled remaining forecast plus1500s reserve within cap",
+  "main_sources": [
+    {
+      "book": 1400,
+      "book_index": 0,
+      "language": "en",
+      "row": 0,
+      "seed": 669200004
+    },
+    {
+      "book": 1342,
+      "book_index": 1,
+      "language": "en",
+      "row": 1,
+      "seed": 669200104
+    },
+    {
+      "book": 5186,
+      "book_index": 2,
+      "language": "en",
+      "row": 2,
+      "seed": 669200204
+    },
+    {
+      "book": 1400,
+      "book_index": 0,
+      "language": "en",
+      "row": 3,
+      "seed": 669200301
+    },
+    {
+      "book": 11940,
+      "book_index": 3,
+      "language": "fi",
+      "row": 4,
+      "seed": 669200403
+    },
+    {
+      "book": 13691,
+      "book_index": 4,
+      "language": "fi",
+      "row": 5,
+      "seed": 669200503
+    },
+    {
+      "book": 13920,
+      "book_index": 5,
+      "language": "fi",
+      "row": 6,
+      "seed": 669200603
+    },
+    {
+      "book": 36190,
+      "book_index": 6,
+      "language": "fi",
+      "row": 7,
+      "seed": 669200703
+    }
+  ],
+  "namespace": 669100000,
+  "on_illegal": "Stop stage1; do not run instruments, full-path pilot, main or statistical validation",
+  "pairing": "Exactly the same core object/deck per K0/R pair; exact key object reused across all admitted source probes",
+  "scientific_fields": [
+    "kind",
+    "d",
+    "deck",
+    "read",
+    "S",
+    "actions",
+    "guard",
+    "spare",
+    "output_class_F"
+  ],
+  "scope": "No R/J/M, depth, source tuning, winner, weights, Eye access or recovery credit",
+  "source_admissibility": "Original source opening-tree rejection, at most100000 edit attempts; no output statistic",
+  "source_edit_namespace": 669100000,
+  "source_law": "632/644 TB3/A+BE3 unchanged; source-only editedSource export",
+  "start_utc": "2026-10-30T11:01:24+00:00",
+  "step": 669
+}
