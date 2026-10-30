@@ -15,6 +15,15 @@ def all_tables(rows,sizes,oldrows,transfers,final):
    current=[next((r['status'] for r in rows if r['id']=='K0_'+str(i) and r['cell']==c and r['L']==L),'NOT_RUN') for L in [12,24]]
    text+='|K0_'+str(i)+'|'+c+'|'+prev+'|'+current[0]+'|'+current[1]+'|\n'
  out['ANCHORS_TABLE.md']=text
+ text='|L|Cell|Kind|Process s|Reported native solver s|Calls missing native time|Shared-reducer UNSAT|Full-compiled UNSAT|\n|---:|---|---|---:|---:|---:|---:|---:|\n'
+ for L in sorted(set(r['L'] for r in rows)):
+  for c in CELLS:
+   for kind in ['K0','uniform']:
+    rs=[r for r in rows if r['L']==L and r['cell']==c and r['kind']==kind];es=[e for r in rs for e in r['encoders']]
+    reduced=sum(r['status']=='UNSAT' and all(e.get('reducer',{}).get('unsat',False) for e in r['encoders']) for r in rs)
+    full=sum(r['status']=='UNSAT' for r in rs)-reduced
+    text+='|'+str(L)+'|'+c+'|'+kind+'|'+format(sum(e.get('process_seconds',0) for e in es),'.3f')+'|'+format(sum(e.get('solver_seconds',0) for e in es),'.6f')+'|'+str(sum('solver_seconds' not in e for e in es))+'|'+str(reduced)+'|'+str(full)+'|\n'
+ out['COST_TABLE.md']=text
  text='|Family / scope|All actions public?|Deck-free theorem?|Constraints that transfer|\n|---|---|---|---|\n'
  for r in transfers:text+='|'+r['family']+'|'+r['public']+'|'+r['theorem']+'|'+r['constraints']+'|\n'
  out['TRANSFER_TABLE.md']=text

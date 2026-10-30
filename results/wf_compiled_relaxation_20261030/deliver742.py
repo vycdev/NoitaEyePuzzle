@@ -31,7 +31,7 @@ Seven actual wrong consumers are caught: composition order, reader off by one, g
 [PILOT_PLAN.json](../results/wf_compiled_relaxation_20261030/PILOT_PLAN.json) was committed before exclusive PILOT_STARTED. Sixteen saved K0 blocks include all four 736 anchors, plus twelve more split six/six across the same two saved bulks. Eight uniform no-double blocks use the same sampler as 736. K0 at both frozen attempts receives priority over report-only streams. Each first encoder has 60 inclusive seconds; CNF runs only on first-encoder UNSAT, also 60 seconds. Only two UNSAT results count as joint UNSAT. A first-encoder SAT is real local feasibility, not hidden among caps. A second non-UNSAT K0 outcome makes 15/16 unreachable for that cell; subsequent views are NOT_RUN. No block, encoding, threshold or cap changed after the first pilot call. One predeclared L24 retry follows failure at L12, under the same one-hour stage limit.
 
 '''
- text+=(D/'PILOT_TABLE.md').read_text()+'\n'
+ text+=(D/'PILOT_TABLE.md').read_text()+'\n'+(D/'COST_TABLE.md').read_text()+'\n'
  text+='Exact per-cell binomial pass chances for at least15of16, computed by the real finalizer (iid Bernoulli assumption for this calculation only; no independence claim for repeated cell views):\n\n'
  for r in final['binomial_per_cell']:text+=f"- True rate {r['rate']}: {r['pass_at_least15of16_exact']} = {r['decimal']:.12f}.\n"
  text+='\nThe three-cell joint chance is not determined by marginal rates without a dependence assumption. The gate requires each cell separately. Uniform controls never gate.\n\n'+(D/'ANCHORS_TABLE.md').read_text()+'\n'
