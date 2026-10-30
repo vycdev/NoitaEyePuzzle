@@ -1,8 +1,15 @@
-On October 30, 2026, we added five delivered research handoffs to the shared record with their original limits intact.
-A feature audit found an omission-rule disagreement, and small synthetic trials gave qualified support to two intermediate reader settings.
-A reader replication matched its saved results with stated protocol deviations, while a finite encoding repair passed its small checks.
-A separate scorer pilot matched its examples but stopped before the main census because its preparation was late.
-No readable Eye text appeared, and the next study measures what equal-plaintext assumptions contribute on the same made-up messages.
+On October 30, 2026, we measured equality hints on small made-up messages and stopped when a required rehearsal failed.
+Two independent counters agreed on all 132 class sets across twelve examples, while copied openings removed no extra uncertainty.
+One true passage hint reduced sixteen possible classes to four, but the other small examples gained no bits at the largest hint level.
+The rehearsal selected a legal key for which the required unequal-ciphertext passage could never occur, so no larger study or Eye estimate was allowed.
+No readable text appeared, and the next task is to make the plant sampler handle every allowed key before repeating the rehearsal.
+
+## Step391 equal-plaintext value — October30,2026
+
+|Date / Tier / ID|Hypothesis and expected observation|Test|Result and limits|
+|---|---|---|---|
+|2026-10-30 / Tier1 /391-count|Same-plant nested post-divergence plaintext equalities remove measurable key/plaintext classes; copied openings buy0.|331 independent physical oracle versus332 SAT blocker atN5/N6,A2,three seeds and both readers; exact named projections, absent card names only quotiented.|**UNCLEAR / FAILED_CONTROL overall:**12 fibres,132 exact set matches,0 mismatches,4,866,480 physical key visits; all true/planted/nested and false-strict-shrink checks pass. E_open0bits12/12; N5K0 true largest-level gains0/0/2bits (mean.222222bits/equality), other control cells0. Largest false sets all empty, infinite ratios. These are development controls, not main estimates.|
+|2026-10-30 / Tier1 /391-rehearsal|Full serialized counter/table/report including capped andUNSAT routes must pass before power/main.|Production rehearsal391999000 after12 positive disk-route rebuilds.|**FAILED_CONTROL; mandatory stop.** Both named actions coincide and produce an involution; equal inputs at offsets3/5 must emit equal ciphertext, contradicting sampler conditioning.10,000 attempts then exception; capped/UNSAT/full-report rehearsal not reached.0pilot/main plants, no c fit, heldout law test or Eye bit range; no family-weight/SIGNAL/recovery credit. [Report](EQUAL_PLAINTEXT_VALUE_SCALING_20261030.md).|
 
 ## Step391 delivered handoffs — administrative Stage0
 

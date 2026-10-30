@@ -1,0 +1,53 @@
+{
+  "A": 2,
+  "failed_seed": 391999000,
+  "gather_map": [
+    1,
+    0,
+    3,
+    2,
+    4
+  ],
+  "impossible_edge": [
+    0,
+    3,
+    2,
+    5,
+    1
+  ],
+  "key": {
+    "actions": [
+      [
+        0,
+        4,
+        2,
+        1,
+        3
+      ],
+      [
+        0,
+        4,
+        2,
+        1,
+        3
+      ]
+    ],
+    "deck": [
+      1,
+      3,
+      2,
+      4,
+      0
+    ]
+  },
+  "map_squared": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "mode": "K0",
+  "n": 5,
+  "proof": "Both named actions give the same gather involution. The deck depends only on tick parity. Ticks3 and5 therefore have identical decks under the common reset. Equal direct-reader inputs must emit the same ciphertext there. make() requires unequal ciphertext on this copied edge, so none of its 10000 source attempts can pass. K0 guard is identically inactive."
+}

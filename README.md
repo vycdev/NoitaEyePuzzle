@@ -1,7 +1,7 @@
 # Noita Eye Messages
 
-**Unsolved; no readable Eye text or key recovered.** Five delivered handoffs have been folded into the [ledger](notes/IDEAS.md), with all qualifications preserved. They record an omission-feature discrepancy, qualified synthetic LF4 findings, a finite encoding repair, and a scorer pilot that stopped before its main run.
+**Unsolved; no readable Eye text or key recovered.** [Step391](notes/EQUAL_PLAINTEXT_VALUE_SCALING_20261030.md) counted nested equal-plaintext hints on twelve small synthetic controls: two independent counters matched all132 class sets, and copied openings removed0bits. One control lost2bits from post-divergence hints; the others lost0 at the largest level.
 
-The current synthetic study measures the causal value of nested equal-plaintext cribs on the same plants. No family weight or recovery-gate claim changes. See the [research map](research-map.html) and [98% plus certified-equivalence gate](AGENTS.md).
+The production rehearsal then selected a legal key incompatible with its required passage framing. The mandatory **FAILED_CONTROL** stop leaves the pilot, scaling law and Eye extrapolation unrun. No family weight or recovery-gate claim changes. Five administrative handoffs were also folded with their original qualifications.
 
-Build the map with `python scripts/build_research_map.py` and check it with `node tests/test_research_map.cjs`.
+See the [ledger](notes/IDEAS.md), [research map](research-map.html) and [98% plus certified-equivalence gate](AGENTS.md). Build the map with `python scripts/build_research_map.py` and check it with `node tests/test_research_map.cjs`.
