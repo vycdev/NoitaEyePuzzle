@@ -1,0 +1,25 @@
+import pathlib,json
+D=pathlib.Path(__file__).resolve().parent
+p={'start_utc':'2026-10-30T13:57:22Z','hard_seconds':14400,'delivery_seconds':1500,'scope':'fresh synthetic report only; noEye read/hash,no725access,no recovery/candidate selection','ancestry':'worker adapted703;authenticated factory/discovery closure shared. Own measurement/report consumers separately written. Legacy measurement modules load transitively but their reducers are not used.','source':'unchanged632 TB3/A+BE3 nine books; inheritedBE3cap,TB3structuralcap100000. Exact sharedplaintext; no sharednaming/actions assumption','key':'WF11 affine naming/selector keys437+450 unchanged437000000tag; K0unchanged661law','null':'own protectedblock sampler unchanged;2048 feasibletranspositionproposals,max100000residualdraws/body;finite mixing,no stationaryclaim; caps retained allocated','allocation':'ALLOCATION.json;2048pairs1024EN1024FI;512bothnullblocks256EN256FI;excluded32pilot;excluded2legalcontrols;namespace727000000;finalrestartpilot727180000/main727400000;earliercohorts uncredited;no replacements','five_floors':{'passages':18,'extras':13,'closures':69,'noncommuting':119,'triangle_agreements':25},'guards':'UNKNOWNclosure/conflicts/doubles fail joint','corner':'jointAND45<=S2<=95 ANDoccupancy1..4<=6/144 ANDoccupancy5..8>=8/144;S2lags1..32;occupancy33..64separate','map':'passage-only components Rpositions,Jcomponents,M=R-J;Q=R>=363 ANDJ>=111 ANDM>=252;E=Q ANDcorner','runs':'all36pairs retain EVERYmaximal equalrun inclopening and d0;halfopencoordinates. Returnstats0<firstfork<minlength. Primarypairmax is intersection with postforklags1..64 for thosepairs;fullbody separate. Confinement8/13 exactlyonepairmax>=threshold and allother35max<=3;retainzero/multiple,dominant/restmaxima,ties,pairIDs;boundaryrun clipped to horizon','report':'all/EN/FI and all/owncorner;fivefloor,joint/corner/Q/E exactClopperPearson95%;capcompletionbounds;S2,E8,R/J/M,pooledfirsteventH. Original/null contrast only512matchedblocks.2000language/STABLEbookID/nullavailabilitywholeblockresamples;ignoreperwindowstart;18mainstrata/9pilotstrata seed727050000;fourrolesmovetogether;nearest-rankceil(p*n)-1;undefined explicit;no significancewinner/likelihood/weight/keybits','controls':'CHECKLIST.md beforegeneration;allcontrols incllegaltrial/fullallocation/reportrebuild BEFOREpilot. Numericaldisagreement=>FAILED_CONTROL;fixrequiresaffectedcontrols rerun','pilot':'32blocks/all4roles;physical/slow/seedreplay/report;main iff2*forecast(main+validation+reports)+1500<remaining;no naturalrarecountgate','validation':'all4096originalsphysicalencode/decode;all1024nullattemptsconstraints;16distinctbalancednullblocks/allninebooks/all64carriersliteral audit;8distinctbalancedblocks/all4roles regenerateinemptyownedstorage;separateconsumer rebuildseveryJSON/Markdownfieldand2000intervals','checkpoints':'UTC+monotonicbefore/aftereachstage;singleworker/thread;final25minutesreserved','environment_correction':'shell PATH lacks python;explicit /Users/vycdev/eyeloop/venv/bin/python used; setupfailedbefore scientificvalues'}
+(D/'PROTOCOL.json').write_text(json.dumps(p,indent=2)+'\n')
+(D/'CHECKLIST.md').write_text('''# Prospective step727 consumer checklist
+
+Expected values and rejection receipts: CONTROLS.json and INSTRUMENTS.json. Complete before excluded pilot/main. Shared factory/discovery; own consumers. Sensitivity instruments are not natural rare-event power tests.
+
+|Consumer|Expected fixture / genuine faulty implementation to reject|Receipt|
+|---|---|---|
+|codec/reset/no-double|Directdeck vs inverselocations; perbodyreset; omitreset/wrongorientation/repeatedoutput rejected|CONTROLS.json|
+|passagefloor/discovery|length24,strength3,equality1/4 inclusive;23/2/highliteral rejected; literal discovery vs canonical onlegalcontrols|CONTROLS.json|
+|graph|3+2components =>R5J2M3; shiftedjoins differ|CONTROLS.json|
+|fivefloors|18/13/69/119/25 inclusive; eachminus1fails; omittedpredicate mutant differs|CONTROLS.json|
+|joint/corner|UNKNOWN/conflicts/doublesfail;45/95,6/144,8/144inclusive; OR/wrongdenominator mutant differs|CONTROLS.json|
+|Q/E|363/111/252inclusive; eachbelowfails; OR/E=Qmutants differ|CONTROLS.json|
+|lag/opening/denominator|fork2,hits1,3;noopening/nofork/noreturn;wronglag0/2/opening/fixeddenominator onlegalpacket differ|CONTROLS.json|
+|runhorizon/confinement|onepair13rest<=3pass;twopair13fail;elsewhereLmax4fail;lag65onlyfull;clippedboundary;inclusive8/13|CONTROLS.json|
+|pair/rolejoin|preassigned512subset;missing/duplicate/swappedtrial/arm/wrongsubsetrejected|CONTROLS.json|
+|intervals|k0n10upper1-.025**.1,k10mirror,n0undefined;allocatedcapbounds|CONTROLS.json|
+|bootstrap|identicalarmzero,stratasizes;nearestrankendpointties;wrongendpoint/roleindependentsamplingrejected|INSTRUMENTS.json|
+|JSON/Markdown|actual2048/512zeroandcoherentstructural/map/returneffectrows;everyfield/intervalindependentlyrebuilt;corruptedJSON/Markdownrejected|INSTRUMENTS.json|
+
+Main audit/replay IDs fixed in ALLOCATION.json. Record wiring failures separately; unresolved numerical mismatch stops FAILED_CONTROL. Fix requires all affected controls rerun.
+''')
