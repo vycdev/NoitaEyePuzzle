@@ -1,0 +1,35 @@
+--- before/run679.py
++++ after/run679.py
+@@ -31 +31 @@
+-    p.write_text(json.dumps(x,sort_keys=True,indent=2,ensure_ascii=False,allow_nan=False)+'\n')
++    p.write_text(json.dumps(x,sort_keys=True,separators=(',',':'),ensure_ascii=False,allow_nan=False)+'\n')
+--- before/controls679.py
++++ after/controls679.py
+@@ -7,0 +8 @@
++import auditor679 as A
+@@ -113 +114 @@
+-        other=M.summarize(rs,True);err=M.close(z,other)
++        other=A.summary(rs);err=M.close(z,other)
+@@ -116 +117 @@
+-        second=M.bootstrap(M.matrices(rs),ix,True)
++        second=A.bootstrap(rs,ix)
+@@ -132 +133 @@
+-    M.close(z,M.summarize(rs,True));M.close(b,M.bootstrap(M.matrices(rs),M.indices(),True))
++    M.close(z,A.summary(rs));M.close(b,A.bootstrap(rs,M.indices()))
+@@ -213 +214,2 @@
+-        logic_repairs=0,seconds=time.monotonic()-t,control_generation_seconds=secs))
++        logic_repairs=0,formatting_repairs=1,separately_expressed_matrix_consumer='auditor679.py',
++        seconds=time.monotonic()-t,control_generation_seconds=secs))
+--- before/study679.py
++++ after/study679.py
+@@ -6,0 +7 @@
++import auditor679 as A
+@@ -68 +69 @@
+-    t=time.monotonic();M.close(zz,M.summarize(tiled,True));second=M.bootstrap(M.matrices(tiled),M.indices(),True)
++    t=time.monotonic();M.close(zz,A.summary(tiled));second=A.bootstrap(tiled,M.indices())
+@@ -154 +155 @@
+-    t=time.monotonic();second=M.summarize(rs,True);expected=load(D/'SUMMARY.json')
++    t=time.monotonic();second=A.summary(rs);expected=load(D/'SUMMARY.json')
+@@ -156 +157 @@
+-    b=M.bootstrap(M.matrices(rs),load(D/'BOOTSTRAP_INDICES.json'),True)
++    b=A.bootstrap(rs,load(D/'BOOTSTRAP_INDICES.json'))

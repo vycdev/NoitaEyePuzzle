@@ -1,0 +1,36 @@
+--- before/matrix679.py
++++ after/matrix679.py
+@@ -40 +40,7 @@
+-    z=np.asarray(a,dtype=float);g=float(z.mean())
++    z=np.asarray(a,dtype=float)
++    # Exact equality of the serialized cells implies exactly zero variation.
++    # A floating reduction of repeated0.1 can otherwise perturb the grand mean.
++    if np.all(z==z[0,0]):
++        return dict(mean=float(z[0,0]),total=0.,source=0.,key=0.,interaction=0.,
++                    fractions={f:None for f in COMP[1:]})
++    g=float(z.mean())
+--- before/auditor679.py
++++ after/auditor679.py
+@@ -57,0 +58,4 @@
++        first=a[0][0]
++        if all(x==first for row in a for x in row):
++            return dict(mean=first,total=0.,source=0.,key=0.,interaction=0.,
++                        fractions={'source':None,'key':None,'interaction':None})
+--- before/controls679.py
++++ after/controls679.py
+@@ -82,0 +83,6 @@
++    # Nonzero decimal/rational constants exercise the floating bootstrap and
++    # sensitivity route, separately from exact original-matrix arithmetic.
++    for value in (.1,1/7):
++        a=[[value]*32 for _ in range(4)]
++        for r in (M.decompose(a),M.decompose(a,independent=True),A.components(a)):
++            assert r['total']==0 and all(v is None for v in r['fractions'].values())
+@@ -110 +116 @@
+-    for mode in ('source','key','checker','zero'):
++    for mode in ('source','key','checker','zero','constant_fraction'):
+@@ -111,0 +118,2 @@
++        if mode=='constant_fraction':
++            for r in rs:r.update(S2=10,E8_numerator=1,E8_denominator=10)
+@@ -214 +222 @@
+-        logic_repairs=0,formatting_repairs=1,separately_expressed_matrix_consumer='auditor679.py',
++        logic_repairs=1,formatting_repairs=1,separately_expressed_matrix_consumer='auditor679.py',

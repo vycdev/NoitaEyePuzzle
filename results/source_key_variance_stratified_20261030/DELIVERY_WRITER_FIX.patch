@@ -1,0 +1,13 @@
+--- before/deliver679.py
++++ after/deliver679.py
+@@ -55,8 +55,8 @@
+     counts=[];rates=[];miss=[];attemptlines=[]
+     for l in ('en','fi'):
+         for arm in ARMS:
+-            rows=[r for r in rs if r['language']==l and r['arm']==arm]
+-            counts.append(f"|{l}|{arm}|128|{sum(r['J5'] for r in rows)}|{sum(r['C5'] for r in rows)}|{sum(r['doubles'] for r in rows)}|{sum(r['closure_status']=='UNKNOWN' for r in rows)}|")
++            selected_rows=[r for r in rs if r['language']==l and r['arm']==arm]
++            counts.append(f"|{l}|{arm}|128|{sum(r['J5'] for r in selected_rows)}|{sum(r['C5'] for r in selected_rows)}|{sum(r['doubles'] for r in selected_rows)}|{sum(r['closure_status']=='UNKNOWN' for r in selected_rows)}|")
+         for metric in M.METRICS:
+             for arm in M.VIEWS:
+                 q=z['strata'][l][metric][arm]
