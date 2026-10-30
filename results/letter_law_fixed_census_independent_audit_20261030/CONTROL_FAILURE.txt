@@ -1,0 +1,21 @@
+Stage: fixture_controls_start, 2026-10-30T06:42:55.733666+00:00
+Control: comparator after JSON round trip of 96-carrier fixture inference.
+Exception: ValueError: $.paired_vectors.COR38[0]: type mismatch
+Witness: inference contains tuple pairs in memory; JSON rehydrates them as lists. Comparator requires matching Python types before descending.
+Control suite did not complete; numeric/prose mutation and rebuilt-manifest tests after this point did not execute in this run.
+Disposition: stop under the task's explicit stop-on-any-failed-control rule; no freeze, pilot, census, seal or producer comparison.
+
+Traceback (most recent call last):
+  File "engine539.py", line 243, in <module>
+    stamp('fixture_controls_start'); x=fixture_controls();save(HERE/'CONTROL_SUITE.json',x);stamp('fixture_controls_complete',status='PASS')
+  File "engine539.py", line 228, in fixture_controls
+    copy=json.loads(json.dumps(report));compare(report,copy);copy['families']['K0']['delta_S2']+=1
+  File "engine539.py", line 171, in compare
+    for k in sorted(a):compare(a[k],b[k],tol,path+'.'+k)
+  File "engine539.py", line 171, in compare
+    for k in sorted(a):compare(a[k],b[k],tol,path+'.'+k)
+  File "engine539.py", line 174, in compare
+    for i,(x,y) in enumerate(zip(a,b)):compare(x,y,tol,f'{path}[{i}]')
+  File "engine539.py", line 168, in compare
+    if type(a)!=type(b) and not (isinstance(a,(int,float)) and not isinstance(a,bool) and isinstance(b,(int,float)) and not isinstance(b,bool)):raise ValueError(f'{path}: type mismatch')
+ValueError: $.paired_vectors.COR38[0]: type mismatch
