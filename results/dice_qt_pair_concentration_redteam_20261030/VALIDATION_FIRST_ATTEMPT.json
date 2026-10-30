@@ -1,0 +1,17 @@
+{
+  "status": "FAIL",
+  "stage": "producer quantile comparison",
+  "earliest_group": "dice/K0/all",
+  "ours_T2": [
+    0.0873015873015873,
+    0.18302325581395348,
+    0.4423076923076923
+  ],
+  "producer_T2": [
+    0.11320754716981132,
+    0.18,
+    0.34146341463414637
+  ],
+  "reason": "our summary uses min/average median/max; producer specifies nearest rank 2.5/50/97.5 percent; attempted to compare different quantile definitions",
+  "recovery": "preserve original summaries and compare producer convention on same raw pairs, without changing rows"
+}

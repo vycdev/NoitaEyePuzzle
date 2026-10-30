@@ -1,0 +1,44 @@
+{
+  "carriers": 36,
+  "pass_is_original_automatic_projection_only": true,
+  "projected_seconds_including_reserve": 1961.5940579948947,
+  "scope": "two counters, physical/null checks, bootstrap, reconstruction, seed replay; final Markdown and validation cost charged in scaling",
+  "seconds": 10.577695249929093,
+  "seed_replays": [
+    {
+      "command": [
+        "node",
+        "--single-threaded",
+        "--v8-pool-size=1",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane12/results/dice_qt_pair_concentration_redteam_20261030/generated/worker/worker523.cjs",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane12/results/dice_qt_pair_concentration_redteam_20261030/generated/worker/jobs_pilot.json",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane12/results/dice_qt_pair_concentration_redteam_20261030/generated/regen_pilot_dice/packets.jsonl",
+        "1793360944"
+      ],
+      "namespace": "523000000",
+      "packets": 8,
+      "trials": [
+        616100004,
+        616100000
+      ]
+    },
+    {
+      "command": [
+        "node",
+        "--single-threaded",
+        "--v8-pool-size=1",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane12/results/qt_locked_cells_independent_replication_20261030/generate597.cjs",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane12/results/dice_qt_pair_concentration_redteam_20261030/generated/regen_pilot_qt/jobs.json",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane12/results/dice_qt_pair_concentration_redteam_20261030/generated/regen_pilot_qt/packets.jsonl"
+      ],
+      "namespace": "597000000",
+      "packets": 10,
+      "trials": [
+        597100005,
+        597100000
+      ]
+    }
+  ],
+  "strict_gate_pass": false,
+  "strict_gate_reason": "Final producer-comparison and S2-stratum consumers were implemented only after the pilot; separate component timings were not recorded. Main nevertheless ran; no protocol credit."
+}

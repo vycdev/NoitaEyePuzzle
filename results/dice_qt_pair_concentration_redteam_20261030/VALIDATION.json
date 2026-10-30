@@ -1,0 +1,67 @@
+{
+  "archived_S2_opportunities": "PASS",
+  "both_counters": "PASS",
+  "independent_all_group_reconstruction": "PASS",
+  "null_checks": 256,
+  "original_physical_replay": 576,
+  "pair_rows": 29952,
+  "producer_arms_compared": [
+    "dice/K0",
+    "dice/DICE24",
+    "dice/K0_NULL",
+    "dice/DICE24_NULL",
+    "qt/K0",
+    "qt/LF4_TC6",
+    "qt/QT_K0_2",
+    "qt/QT_TC6_2",
+    "qt/QT_TC6_3"
+  ],
+  "producer_identity_and_selected_points": "PASS",
+  "regeneration": [
+    {
+      "command": [
+        "node",
+        "--single-threaded",
+        "--v8-pool-size=1",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane12/results/dice_qt_pair_concentration_redteam_20261030/generated/worker/worker523.cjs",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane12/results/dice_qt_pair_concentration_redteam_20261030/generated/worker/jobs_validation.json",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane12/results/dice_qt_pair_concentration_redteam_20261030/generated/regen_validation_dice/packets.jsonl",
+        "1793361038"
+      ],
+      "namespace": "523000000",
+      "packets": 32,
+      "trials": [
+        616100004,
+        616100005,
+        616100006,
+        616100013,
+        616100000,
+        616100001,
+        616100002,
+        616100003
+      ]
+    },
+    {
+      "command": [
+        "node",
+        "--single-threaded",
+        "--v8-pool-size=1",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane12/results/qt_locked_cells_independent_replication_20261030/generate597.cjs",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane12/results/dice_qt_pair_concentration_redteam_20261030/generated/regen_validation_qt/jobs.json",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane12/results/dice_qt_pair_concentration_redteam_20261030/generated/regen_validation_qt/packets.jsonl"
+      ],
+      "namespace": "597000000",
+      "packets": 40,
+      "trials": [
+        597100005,
+        597100006,
+        597100007,
+        597100014,
+        597100000,
+        597100001,
+        597100002,
+        597100003
+      ]
+    }
+  ]
+}
