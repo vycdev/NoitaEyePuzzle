@@ -64,7 +64,7 @@ def run():
  by={a:[r for r in rows if r['id']==a] for a in ORDER};det={}
  for a in ('IRREG_R6_3',):
   t=pair(by[a],by['K0']);p=pair(by['R_6_3'],by['K0']);nt=pair(by[a],by[a+'_NULL']);d={'band':summ[a+'/all']['Omega_band'],'corner_vs_K0':t,'parent_vs_K0':p,'own_null':nt,'excess_below_half':t['excess']<p['excess']/2,'median_J_difference':summ[a+'/all']['J']['median']-summ['R_6_3/all']['J']['median']};det[a]=d
- same(det,prod['paired']);d=det['IRREG_R6_3'];v='ARM_STILL_LOCKED' if d['band']['OUT'] else 'LOCK_CARRIES_EDGE' if d['corner_vs_K0']['p']>=.01 or d['excess_below_half'] else 'EDGE_SURVIVES' if d['own_null']['p']<.05 and abs(d['median_J_difference'])<=10 else 'VERDICT_UNSPECIFIED';assert prod['verdict']==v
+ same(det,prod['paired']);d=det['IRREG_R6_3'];v='ARM_STILL_LOCKED' if d['band']['OUT'] else 'LOCK_CARRIES_EDGE' if d['corner_vs_K0']['p']>=.01 or d['excess_below_half'] else 'EDGE_SURVIVES' if d['own_null']['p']<.05 and abs(d['median_J_difference'])<=10 else 'VERDICT_UNSPECIFIED';numerical_v=v;v='FAILED_CONTROL' if not prod['state']['controls_pass'] else v;assert prod['verdict']==v
  save('PAIRED_AND_VERDICT.json',{'paired':det,'verdict':v},base);b=bootstrap(rows,base);same(b,load(P/'BOOTSTRAP.json'));assert np.array_equal(np.load(base/'plan.npy'),np.load(G/'resample_plan.npy'));assert np.allclose(np.load(base/'resamples.npy'),np.load(G/'resamples.npy'),equal_nan=True,rtol=2e-12,atol=2e-13)
  # Independently reaggregate every saved census table using scalar counts from the serialized task rows.
  cr=list(stream(G/'census_rows.jsonl'));saved=load(P/'CENSUS_TABLES.json');groups=collections.defaultdict(list);reconstructed={}

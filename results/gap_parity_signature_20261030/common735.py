@@ -29,6 +29,16 @@ def sha(p):
   for b in iter(lambda:f.read(1048576),b''):h.update(b)
  return h.hexdigest()
 def pin(p):p=pathlib.Path(p);return {'path':str(p),'bytes':p.stat().st_size,'sha256':sha(p)}
+def save_partitioned(name,tables,base=P):
+ prefix=name.removesuffix('_TABLES.json') if name.endswith('_TABLES.json') else name.removesuffix('.json');parts=[]
+ for cohort in sorted({k.split('/')[0] for k in tables}):
+  obj={k:v for k,v in tables.items() if k.split('/')[0]==cohort};groups=[(cohort,obj)]
+  if len(json.dumps(obj,separators=(',',':')))>950000:
+   groups=[(cohort+'_'+lang,{k:v for k,v in obj.items() if k.split('/')[2]==lang}) for lang in sorted({k.split('/')[2] for k in obj})]
+  for tag,obj in groups:
+   fn=prefix+'_'+tag+'.json';(base/fn).write_text(json.dumps(obj,sort_keys=True,separators=(',',':'),allow_nan=False)+'\n');assert (base/fn).stat().st_size<1048576;parts.append(fn)
+ save(name,{'_kind':'cohort_table_index','_parts':parts,'tables':len(tables),'note':'Disjoint cohort tables, numerical fields unchanged.'},base)
+
 def clock(stage,delivery=False):
  now=datetime.datetime.now(datetime.timezone.utc);e=(now-START).total_seconds();r={'stage':stage,'utc':now.isoformat(),'awake_seconds':e,'remaining_seconds':14400-e}
  with (P/'CLOCK.jsonl').open('a') as f:f.write(json.dumps(r)+'\n')
