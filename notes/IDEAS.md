@@ -1,3 +1,19 @@
+On October 30, I compared repeated symbols at odd and even spacings in the Eye messages and in saved test messages.
+The rail machines almost alternate between two groups of positions, with one special position allowing an exception.
+The saved rail and WF machines rarely repeat at odd spacings, while the Eye messages have similar repeat rates at odd and even spacings.
+One reporting check ran too late, so this run cannot change the weights assigned to cipher families.
+Nothing readable was found, and the best next task is an independent fresh comparison of the changed reader layout.
+
+## Step735 gap parity signature
+
+|Date / Tier / ID|Hypothesis, expected observation, and test|Result and limits|
+|---|---|---|
+|2026-10-30 / Tier1 /735-theory|Rail/WF odd gaps may be suppressed by exact action/reader geometry; prove from code.|PROVED one-defect alternating path: odd return requires odd departures from82 plus endpoint equality; not a Z83 parity homomorphism. Identity actions can give odd returns. K0 has different shuffle geometry. [Report](GAP_PARITY_SIGNATURE_20261030.md).|
+|2026-10-30 / Tier1 /735-controls|Two counters, primitive fixtures, seven real wrong consumers and actual serialized finalizer/Markdown must precede natural measurement.|FAILED_CONTROL overall: core numerical fixtures PASS, but separate Stage5 reporting consumer was checked after the first natural row. Conditional whole-rule lower95% power.98172466; no credit from late checks. [Audit](../results/gap_parity_signature_20261030/FINAL_CONTROL_AUDIT.json).|
+|2026-10-30 / Tier1 /735-census|Exposed EyeOmega5/11 should lie outside saved rail/WF raw-count bands; own corners, languages and studies kept separate.|DESCRIPTIVE;32/32 pilot pairs separate. Pooled OUT arms: 644/R_4_3/all/all; 644/R_6_3/all/all; 644/R_8_0/all/all; 661/R_4_3/all/all; 661/R_6_2/all/all; 661/R_8_0/all/all; 680/S0_R_6_3/all/all; 680/S3x_R_6_3/all/all; 703/WF11/all/all; 710/PAIR_CAGE/all/all; 710/PAIR_HINGE/all/all. Post hoc statistic, no universal family exclusion or readable text.|
+|2026-10-30 / Tier1 /735-intervention|A sparse independent reader bank at six swaps/delay3 should remove the compulsory rail geometry; fresh paired parent/K0 and own nulls.|FAILED_CONTROL overall; numerical EDGE_SURVIVES: K0/parent/IRREG corners32/173/146of1024, Omega medians.4503/.04762/.41026; arm-minus-K0 excess114versus parent141, retained80.85%, pairedp4.024e-20, own-nullp5.162e-22; weights{} and reference unchanged. All original physical replay, every null,16 all-role slow blocks,8 full seed replays and2,000-draw independent rebuild. Synthetic law change, no key/gate credit.|
+|2026-10-30 / Tier1 /735-eye|One exclusive sealed c1 read should confirm committed gaps and resolve opening-adjusted4/9, extended2–64 and selection maximum.|DESCRIPTIVE; committed counts exactly match, raw reads1/hashes0/fits0. Actual removed/dedup counts and all ranks retained in report; no plaintext sought.|
+
 On October 30, 2026, we repaired and tested four ways for a deck cipher to move its reading positions.
 All four could be built quickly, and all four reduced early repeats compared with the earlier coded baseline.
 In the pilot, two designs reduced total repeats too far and neither survivor produced the desired rise after the opening.
