@@ -1,0 +1,61 @@
+{
+  "utc": "2026-10-30T03:21:04Z",
+  "script": {
+    "bytes": 8288,
+    "sha256": "4d68f9db94f15d6d08f5a87e5ba3f3a588ddaf944b31e6ab22aa284dc8f90aee"
+  },
+  "input_pins": [
+    {
+      "label": "426",
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon25_two_sided_returns_20261030/generated/pilot_packets.jsonl",
+      "bytes": 8189473,
+      "sha256": "2f35a0d896ab716238a73a525de032226185ff184baa134145bda2cfc965be0b"
+    },
+    {
+      "label": "419",
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/structured_key_dose_frontier_20261030/generated/pilot_packets.jsonl",
+      "bytes": 3724935,
+      "sha256": "73033bafb3927d08bc59f44b60c35fc99de13692d8d09fb9529bd5dd561848d2"
+    },
+    {
+      "label": "406",
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon24_structured_key_late_returns_20261030/generated/pilot_packets.jsonl",
+      "bytes": 2666414,
+      "sha256": "bb52df0d9ee882f59389e52fa8f90c04cb87e387ed64913a061bc9e0d070bf12"
+    },
+    {
+      "label": "I397",
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon25_two_sided_returns_20261030/generated/injected397_packets.jsonl",
+      "bytes": 77950,
+      "sha256": "60fdf7820dee2b9d301496a86b0950ad043d87becf71a057c4a448d0e6d63c66"
+    }
+  ],
+  "rule": "first available group per language per cell; both integer counters agree; doubled measured scaled cost plus 900s within 3h",
+  "windows": [
+    [
+      0,
+      4
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      8,
+      16
+    ],
+    [
+      16,
+      32
+    ],
+    [
+      32,
+      64
+    ]
+  ],
+  "seed": "437010000 + first appearance cell index",
+  "resamples": 2000,
+  "undefined": "null, with explicit undefined replicate counts",
+  "selection": "all original rows; injected witness correlated",
+  "published_prose_exposed": true
+}

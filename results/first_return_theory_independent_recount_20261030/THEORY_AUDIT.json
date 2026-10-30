@@ -1,0 +1,192 @@
+{
+  "examples": [
+    {
+      "N": 7,
+      "words": 6561,
+      "ticks": 52488,
+      "full_word_risk": [
+        6561,
+        4374,
+        2916,
+        2187,
+        1377,
+        837,
+        549,
+        348
+      ],
+      "full_word_first": [
+        2187,
+        1458,
+        729,
+        810,
+        540,
+        288,
+        201,
+        107
+      ],
+      "recurrent": [
+        2187,
+        1458,
+        1944,
+        1944,
+        1863,
+        1872,
+        1881,
+        1871
+      ],
+      "dp_risk": [
+        3,
+        6,
+        12,
+        27,
+        51,
+        93,
+        183,
+        348
+      ],
+      "dp_first": [
+        1,
+        2,
+        3,
+        10,
+        20,
+        32,
+        67,
+        107
+      ],
+      "early": "32/99",
+      "late": "1136/3111",
+      "difference": "4304/102663",
+      "no_double": true,
+      "nonmerger": true,
+      "fixed_label_covariance": true,
+      "verdict": "EXACT_POSITIVE"
+    },
+    {
+      "N": 8,
+      "words": 6561,
+      "ticks": 52488,
+      "full_word_risk": [
+        6561,
+        6561,
+        5832,
+        4617,
+        4050,
+        3564,
+        3060,
+        2670
+      ],
+      "full_word_first": [
+        0,
+        729,
+        1215,
+        567,
+        486,
+        504,
+        390,
+        338
+      ],
+      "recurrent": [
+        0,
+        729,
+        1215,
+        729,
+        783,
+        873,
+        807,
+        816
+      ],
+      "dp_risk": [
+        3,
+        9,
+        24,
+        57,
+        150,
+        396,
+        1020,
+        2670
+      ],
+      "dp_first": [
+        0,
+        1,
+        5,
+        7,
+        18,
+        56,
+        130,
+        338
+      ],
+      "early": "31/291",
+      "late": "859/6672",
+      "difference": "4793/215728",
+      "no_double": true,
+      "nonmerger": true,
+      "fixed_label_covariance": true,
+      "verdict": "EXACT_POSITIVE"
+    },
+    {
+      "N": 9,
+      "words": 6561,
+      "ticks": 52488,
+      "full_word_risk": [
+        6561,
+        6561,
+        3645,
+        2673,
+        2025,
+        1323,
+        828,
+        510
+      ],
+      "full_word_first": [
+        0,
+        2916,
+        972,
+        648,
+        702,
+        495,
+        318,
+        176
+      ],
+      "recurrent": [
+        0,
+        2916,
+        1458,
+        2025,
+        2160,
+        2331,
+        2322,
+        2199
+      ],
+      "dp_risk": [
+        3,
+        9,
+        15,
+        33,
+        75,
+        147,
+        276,
+        510
+      ],
+      "dp_first": [
+        0,
+        4,
+        4,
+        8,
+        26,
+        55,
+        106,
+        176
+      ],
+      "early": "7/30",
+      "late": "1691/4686",
+      "difference": "498/3905",
+      "no_double": true,
+      "nonmerger": true,
+      "fixed_label_covariance": true,
+      "verdict": "EXACT_POSITIVE"
+    }
+  ],
+  "restricted_theorems": "QSD vK=lambda v gives constant 1-lambda while survival remains positive; fixed geometric mixtures have difference -Var(p)/(1-E(p)) where denominator positive. Neither follows from iid inputs.",
+  "orientation": "direct deck D_new[s]=D[U[s]], inverse locations L_new[label]=U_inverse[L[label]]"
+}
