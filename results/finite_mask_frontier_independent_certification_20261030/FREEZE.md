@@ -1,0 +1,8 @@
+# Pre-pilot freeze
+
+Model: literal identity deck; specified U action, K0/LF4 read, restored prior-face guard, 24 copied and 25 independent suffix inputs; target `!!!!====!!!!=============`. Grid N=5..9, A=2..4, both readers. Exact integer polynomial by differing suffix inputs, denominator A^25. Literal physical state and ordered short history are retained. A completed cell requires all stored layers independently consumed, a separately transitioned memoized recursion agreeing on every coefficient, and a replayed full suffix witness or the first empty layer. Any cap is UNKNOWN. No outcome-dependent tuning.
+
+Caps per cell: 250,000 state-degree entries; 256 MiB process peak; 60 seconds from counting through certificate and recursive recount. Total owned generated storage is capped at 1 GiB. One worker, numerical thread pools one. Pilot N5/A2, N6/A3, N7/A4, both readers. The forecast reserves 60 seconds for each remaining capped attempt, 30*60 seconds for reconstruction and 900 seconds for delivery. If this exceeds remaining awake budget stop. An unpruned tree is not a forecast.
+
+The script and controls were finalized before pilot. Preliminary repair: the initial compile attempted a forbidden system cache; redirected bytecode cache locally. The initial controls passed but the independent left-path and pre-pilot table/empty reconstruction routes were strengthened, then all controls rerun before freezing. Neither preliminary attempt ran scientific cells.
+f650850e281883533af70cdc62b1cccee6f79481f485bdbbc65e948f0ba0ad89  results/finite_mask_frontier_independent_certification_20261030/audit455.py
