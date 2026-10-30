@@ -1,3 +1,0 @@
-| 503 | Tier 1 | Independent calibrated key/source ciphertext recount | 336 carriers agree with saved counts and TWO_LEVER_PARTIAL; pre-freeze inference tested the wrong Holm family, corrected only after seal. | notes/CALIBRATED_KEY_SOURCE_INDEPENDENT_AUDIT_20261030.md |
-
-The independent ciphertext counts reproduce the three retained cells and find no complete main corners; the best cell's zero/zero null is not a kill. A preparation error left the required fixed-threshold sign family untested until after the census seal, so this is a qualified recount rather than a fully controlled independent audit.

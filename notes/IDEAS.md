@@ -1,3 +1,25 @@
+On October 30, 2026, we replaced the solver's full deck tables with paths that follow only cards needed by the made-up messages.
+All twelve complete small examples kept exactly the same valid answers, exact probabilities, and best accuracy groups, including two empty null examples.
+The initial larger models shrank from 13,684 variables to 1,562 and 1,604, but neither sixty-second pilot found a valid message class or the planted answer.
+The required power test therefore stopped the eight-example development study and the fresh trials, and the longer descriptive probe also found no valid class and receives no gate credit.
+No readable unknown text appeared, and the separate passage-mapping result from step 510 remains uninformative and parked through at least step 527.
+
+## Step517 N11 lazy inverse-card path discovery — October30,2026
+
+|Date / Tier / ID|Hypothesis and test|Result and limits|
+|---|---|---|
+|2026-10-30 / Tier1 /517-regression|Read-only476 pins and12 tiny reference/output hashes; regenerate425200000–007 before implementation.|PASS41/41 pins,12/12 tiny paired hashes,8/8 development input hashes. No507 catalogue path or Eye input accessed.|
+|2026-10-30 / Tier1 /517-encoding|Lazy card positions enforce inverse selected actions; exact full replay refines failed reads without blocking invalid plaintexts.|Initial N11 variables1,562/1,604; constraints1,750/1,792; Elements277/298 versus476 variables13,684/constraints14,896/Elements13,026. Full no-double, canonical class gauge and unchanged Fraction source preserved; soundness/completeness proof supplied.|
+|2026-10-30 / Tier1 /517-controls|Exact fixed-text inverse-path fibres and independent full-base v4 references must reproduce all476 tiny classes, posteriors and98% centres.|PASS12/12 sets,12/12 exact Fraction posteriors,12/12 all maximizing centre sets,12/12 final INFEASIBLE completions;28 positive occurrences;2/2 empty nulls.190.439s stage; every class/fibre key replayed. Actual serialized report and comparison rehearsed before seal.|
+|2026-10-30 / Tier1 /517-power|Sealed60s seeds on exposed002/006; fixed76s whole cap; require>=1 plant,>=1 complete catalogue or>=56.7 classes/native second.|**NO_DISCOVERY_GAIN:**0 classes/s,0/2 planted,0/2 complete;120.005610 native seconds;582,179 conflicts,929,379,768 Boolean propagations.002:5 refinements,1,994 final variables/2,227 constraints;006:0 refinements,1,604/1,792. Timed UNKNOWN, not empty posterior or exclusion.|
+|2026-10-30 / Tier1 /517-probe|One post-seal paired300s descriptive scaling probe with the same packets and seeds; cannot release stages.|0 classes/s,0/2 planted,0/2 complete in600.005802 native seconds;002/006 refinements8/2. Timed UNKNOWN;zero gate credit and binding NO_DISCOVERY_GAIN unchanged.|
+|2026-10-30 / Tier1 /517-stop|Release development only on binding power PASS, then fresh4+2 only if planted discovery>=6/8.|Development NOT RUN/8; rung NOT RUN/4 plants+2 nulls;zero fresh generation. Optional paired300s post-seal probe is descriptive only. No readable text, owner-gate credit or cipher SIGNAL. [Report](CIPHERTEXT_ONLY_N11_LAZY_PATH_DISCOVERY_20261030.md).|
+|2026-10-30 / Tier1 /510-park|Carry forward packed GEN decision without rerunning the coset line.|**UNINFORMATIVE**, unchanged. Park all new coset tests through at least step527 inclusive (more than10 subsequent steps); no coset NEXT. Historical510 rows and witness limits preserved.|
+
+NEXT: Develop an incremental inverse-card propagator that retains learned clauses across refinement, with the same exact tiny controls before another N11 pilot.
+
+## Previous daily summary retained
+
 On October 30, 2026, we built a faster exact checker for whether four published Eye passages can share two hidden rearrangement rules.
 It agreed with all 2,109 small examples whose answers were known exactly.
 It then found valid rules for all 64 made-up positive examples, with no unfinished results.
@@ -14751,3 +14773,159 @@ NEXT: Define a parameter-consistent WF11 toy prior at legal sizes and measure so
 | 498 | 1 | SYNTHETIC_CALIBRATION_PASS on fresh controlled rerun; zero-dose correction all/post 0/48, pilot 8/8 each dose, main 31/32 at zero and 32/32 at positive doses, both-domain power; original incomplete-control run preserved separately. | results/repeat_erased_total_coverage_calibration_20261030/rerun/REPORT.md |
 
 After completing the missing rehearsal, a fresh repeat-erased synthetic rerun met the frozen numerical rules and passed reconstruction. No Eye symbols or unknown readable text were sought; the result applies to this synthetic source law and provides no recovery-gate credit.
+
+
+<!-- step517 fold sha256:ef020d9f0c411e176faa51ea485d8b16616c314d1e698d923dedd8ead8bb69ea path:notes/pending/step496_IDEAS_ROWS.md -->
+
+## Step517 received administrative handoff: step496_IDEAS_ROWS.md
+
+Step 496 proved the qualified abelian and same-input merge obstructions, but its initial no-synchronising-escape inference failed: a reachable six-state S3 machine with five outputs and three inputs emits different fork labels while selecting the same successor. The independent tiny checks cover 61,525,672 unrestricted tables and 133,136,880 finite pair/word opportunities; THEOREM_FALSE requires a Stage 2 stop, with no readable text, N83 pilot, Eye access or gate credit.
+
+|ID|Hypothesis / expected observation|Test and scope|Tier1 result|Numerical line|
+|---|---|---|---|---|
+|496-T1|An exhaustive abelian output-symmetry action forces commuting guaranteed maps; finite detected windows need not share that guarantee.|Proof plus all ordered generating tuples for Z2..Z12; contrast S3,D4,Q8,A4; synthetic only.|NOTHING: theorem scoped and proved; no new cipher signal.|Guaranteed abelian noncommutations0; S3/D4/Q8/A4 full-map noncommuting pairs9/12/12/48.|
+|496-T2|A complete plaintext window merges; an output window instead transforms equivariantly.|Proof, minimal two-state fixed-y commutation counterexample,21,023 plaintext-window pair/word checks.|NOTHING: literal output-driven commutation alternative refuted; corrected memory statements proved.|2-state/2-output counterexample;4/4 fixed-y equations fail;pure plaintext-window complete-state model cannot guarantee no doubles.|
+|496-T3|Same-input reversibility might prohibit every synchronising nonabelian escape.|38 complete tiny cells, independent Python cross-census, full group/fork checks; preserve original inference and correction.|UNCLEAR / THEOREM_FALSE: input0/1 can emit different labels and share a successor;mandatory stop after Stage2.|Minimum faithful global escape6 states,S3(order6),5 outputs,3 inputs;6 initial-state keys=log2(6) bits;531,438 fork/suffix checks pass;0 N83 groups.|
+
+Report: [SINGLE_REGISTER_COMMUTATION_20261030.md](../SINGLE_REGISTER_COMMUTATION_20261030.md). Compact receipts: [single_register_commutation_20261030](../../results/single_register_commutation_20261030/).
+
+NEXT: Freeze a reachable N83 dihedral encoder with explicit update-collision forks, then pilot guaranteed versus accidental noncommutations before any main run.
+
+
+<!-- step517 fold sha256:ab04a29ab2301fd7fa6c664a3c644271f016507fa5ecc53e5894c1c69833fe61 path:notes/pending/step501_IDEAS_ROWS.md -->
+
+## Step517 received administrative handoff: step501_IDEAS_ROWS.md
+
+| 2026-10-30 / Tier 1 / step501 Marathon28 graph certificates | Independently enumerate and verify saved passage-graph certificates in both synthetic cohorts. | 768 carriers; 449 EXACT, 319 AT_LEAST, zero UNKNOWN, discrepancies or contradictory bounds; graph floors and historical verdicts reproduce with shared scalar rows. | MATCH on exposed data: after an initial pre-pilot instrument gap, a complete 32-group serialized loss-to-verdict/report instrument was frozen before a repeated pilot, census and empty rebuild. Detector, H, source, nulls and scalars remain shared; no Eye, recovery-gate or family-weight credit. [Report](../MARATHON28_GRAPH_CERTIFICATES_INDEPENDENT_20261030.md). |
+
+Independent graph certificates reproduce both saved cohorts and their historical verdicts without finding readable unknown text. A complete instrument and empty rebuild now pass before a repeated census, while the original chronology defect and prior data exposure remain documented.
+
+
+<!-- step517 fold sha256:a90a40a909232123ab899e1a53cb7b38049dc65044f1989ef3175c8e27dd6628 path:notes/pending/step502_IDEAS_ROWS.md -->
+
+## Step517 received administrative handoff: step502_IDEAS_ROWS.md
+
+| Step | Tier | Idea | Outcome | Evidence |
+|---|---|---|---|---|
+| 502 | 1 | K0 NAT transfer under a fresh all-nine-book schedule | INCOMPLETE: 24 excluded pilot groups passed physical two-pass replay and exact quotas, but the frozen planned-size reporter failed on the actual book-ID schema; stop rule prevented all 384 main groups. No window or recovery conclusion. | [Report](../K0_NAT_ALL_BOOKS_TRANSFER_REPLICATION_20261030.md) |
+
+The 24 synthetic pilot groups replayed exactly and covered every pinned book in the prescribed proportions. A reporter schema error stopped the experiment before the main sample, so it provides no new reference-window or Eye-recovery result.
+
+
+<!-- step517 fold sha256:1f4a0bcad8a02fd22d4c157861ca2ab9ab51238155dac3ccddc044498db47c86 path:notes/pending/step503_IDEAS_ROWS.md -->
+
+## Step517 received administrative handoff: step503_IDEAS_ROWS.md
+
+| 503 | Tier 1 | Independent calibrated key/source ciphertext recount | 336 carriers agree with saved counts and TWO_LEVER_PARTIAL; pre-freeze inference tested the wrong Holm family, corrected only after seal. | notes/CALIBRATED_KEY_SOURCE_INDEPENDENT_AUDIT_20261030.md |
+
+The independent ciphertext counts reproduce the three retained cells and find no complete main corners; the best cell's zero/zero null is not a kill. A preparation error left the required fixed-threshold sign family untested until after the census seal, so this is a qualified recount rather than a fully controlled independent audit.
+
+
+<!-- step517 fold sha256:771aff9235133c64b7318cff7e377bae2ad01e654c3aeb6b35ccb87091eec5c4 path:notes/pending/step504_IDEAS_ROWS.md -->
+
+## Step517 received administrative handoff: step504_IDEAS_ROWS.md
+
+# Step504 Tier1 handoff — Marathon29
+
+Twelve frozen mechanisms, including four non-deck register designs and six scoped-new topology priors, were screened with exact natural-duration/order0 moment predictions; none cleared the balanced early≤.05 and late/early≥1.5 gate. COR30 came closest at.032535890→.047249863 (ratio1.452238), so the binding Stage1 stop prevented physical controls, pilot/main/null runs and any observed floor/corner claim; no readable unknown text appeared.
+
+|Date / Tier / ID|Hypothesis / rule|Test|Result / numerical receipt|Novelty / limit|
+|---|---|---|---|---|
+|2026-10-30 / Tier1 / IM29-PN41|Twelve alternating adjacent matchings per rail; layer t omits rung j when floor(j/2) mod3 equals base-3 digit t mod3 of a. Second rail uses inverse.|Exact N² natural K/order0 law,9 books; primary8 lags additionally arbitrary-precision rational; no physical groups.|NOTHING for the frozen screen: 0.036504316→0.039200349, ratio1.073855; isolated E[S2]=45.968; ratio<1.5. [Report](../MARATHON29_RISING_ONSET_20261030.md)|Scoped new; nearest IM12-W2 / IM12-B3; surrogate only, not a natural-prose exclusion.|
+|2026-10-30 / Tier1 / IM29-JUG3|P=(0..40), Q=(24..40); T_a=P^(11*(a mod3)) Q^floor(a/3), inverse on second rail.|Exact N² natural K/order0 law,9 books; primary8 lags additionally arbitrary-precision rational; no physical groups.|NOTHING for the frozen screen: 0.049536823→0.053330787, ratio1.076589; isolated E[S2]=59.267; ratio<1.5. [Report](../MARATHON29_RISING_ONSET_20261030.md)|Scoped new; nearest IM12-T4 / IM26-SL; surrogate only, not a natural-prose exclusion.|
+|2026-10-30 / Tier1 / IM29-BRAID|P=(0..20), Q=(20..40); T_a=P^(a+1) Q^((a+1)^2), inverse on second rail.|Exact N² natural K/order0 law,9 books; primary8 lags additionally arbitrary-precision rational; no physical groups.|NOTHING for the frozen screen: 0.032516612→0.032781387, ratio1.008143; isolated E[S2]=37.766; ratio<1.5. [Report](../MARATHON29_RISING_ONSET_20261030.md)|Scoped new; nearest IM12-O5 / IM26-SF; surrogate only, not a natural-prose exclusion.|
+|2026-10-30 / Tier1 / IM29-THROAT|P=(0..30), Q=(0..36); T_a=P^(a+1) Q^(a+1) P^(-a-1) Q^(-a-1), inverse on second rail.|Exact N² natural K/order0 law,9 books; primary8 lags additionally arbitrary-precision rational; no physical groups.|NOTHING for the frozen screen: 0.050337074→0.067630639, ratio1.343555; isolated E[S2]=96.652; ratio<1.5. [Report](../MARATHON29_RISING_ONSET_20261030.md)|Scoped new; nearest IM14-EB / IM12-T4; surrogate only, not a natural-prose exclusion.|
+|2026-10-30 / Tier1 / IM29-WARD40|On 5x8 rail cells do x+=((a+1)y^2+a) mod5, y+=((a+3)x^2+a) mod8, x+=((a+5)y+a^2) mod5; fix site40; inverse second rail.|Exact N² natural K/order0 law,9 books; primary8 lags additionally arbitrary-precision rational; no physical groups.|NOTHING for the frozen screen: 0.027239858→0.030673926, ratio1.126068; isolated E[S2]=33.162; ratio<1.5. [Report](../MARATHON29_RISING_ONSET_20261030.md)|Extension; nearest IM12-O2; surrogate only, not a natural-prose exclusion.|
+|2026-10-30 / Tier1 / IM29-HUNT41|P follows 0,2,...,40,39,37,...,1; T_a=P^(a+1), inverse on second rail.|Exact N² natural K/order0 law,9 books; primary8 lags additionally arbitrary-precision rational; no physical groups.|NOTHING for the frozen screen: 0.022350025→0.021349843, ratio0.955249; isolated E[S2]=23.014; ratio<1.5. [Report](../MARATHON29_RISING_ONSET_20261030.md)|Extension; nearest IM26-SL / pure_rotation; surrogate only, not a natural-prose exclusion.|
+|2026-10-30 / Tier1 / IM29-CREASE|Three addressed modular reflection folds. At t=0,1,2 use interval [floor(41t/7),41-floor(41(2-t)/7)); hinge=base3digit_t(a)*floor(width/3) mod width; compose all three, inverse second rail.|Exact N² natural K/order0 law,9 books; primary8 lags additionally arbitrary-precision rational; no physical groups.|NOTHING for the frozen screen: 0.050264905→0.063127033, ratio1.255887; isolated E[S2]=73.067; ratio<1.5. [Report](../MARATHON29_RISING_ONSET_20261030.md)|Scoped new; nearest IM12-T4 / IM12-O1; surrogate only, not a natural-prose exclusion.|
+|2026-10-30 / Tier1 / IM29-COR30|T_a rotates the first30 rail sites by a and fixes11 per rail, inverse on second rail.|Exact N² natural K/order0 law,9 books; primary8 lags additionally arbitrary-precision rational; no physical groups.|NOTHING for the frozen screen: 0.032535890→0.047249863, ratio1.452238; isolated E[S2]=142.508; ratio<1.5. [Report](../MARATHON29_RISING_ONSET_20261030.md)|Extension; nearest step490 COR38 / IM26-BG; surrogate only, not a natural-prose exclusion.|
+|2026-10-30 / Tier1 / IM29-D41|State g=(x,p) in dihedral D41, g*h=(x+(-1)^p*y,p xor q). Emit D[g*(a,0)], update g<-g*(a,1). Labels82 fixed/unused.|Exact N² natural K/order0 law,9 books; primary8 lags additionally arbitrary-precision rational; no physical groups.|NOTHING for the frozen screen: 0.022447876→0.021993208, ratio0.979746; isolated E[S2]=25.402; ratio<1.5. [Report](../MARATHON29_RISING_ONSET_20261030.md)|Extension; nearest IM12-O5 / IM28-SUM83; surrogate only, not a natural-prose exclusion.|
+|2026-10-30 / Tier1 / IM29-Q80|State g=(quaternion q in Q8, c in Z10); reader r_a=(a mod8,2 floor(a/8)); update u_a=((a mod4)+4*(floor(a/4) mod2),1+2 floor(a/8)); emit D[g*r_a], g<-g*u_a. Labels80..82 unused.|Exact N² natural K/order0 law,9 books; primary8 lags additionally arbitrary-precision rational; no physical groups.|NOTHING for the frozen screen: 0.022787172→0.022492090, ratio0.987051; isolated E[S2]=25.953; ratio<1.5. [Report](../MARATHON29_RISING_ONSET_20261030.md)|Scoped new; nearest IM12-O5 / U2_3x5; surrogate only, not a natural-prose exclusion.|
+|2026-10-30 / Tier1 / IM29-ADD83|s_a=1+((a+1)^3 mod82); x<-x+s_a mod83; emit D[x] after increment.|Exact N² natural K/order0 law,9 books; primary8 lags additionally arbitrary-precision rational; no physical groups.|NOTHING for the frozen screen: 0.012082321→0.011104268, ratio0.919051; isolated E[S2]=12.933; ratio<1.5. [Report](../MARATHON29_RISING_ONSET_20261030.md)|Extension; nearest IM28-SUM83; surrogate only, not a natural-prose exclusion.|
+|2026-10-30 / Tier1 / IM29-AFF83|Emit D[u*a+v]; alpha_a=2^(a+1) mod83; beta_a is first (a+1)^3+j mod83 outside {a-alpha_a*b:b<A}; (u,v)<-(u alpha_a,v+u beta_a).|Exact N² natural K/order0 law,9 books; primary8 lags additionally arbitrary-precision rational; no physical groups.|NOTHING for the frozen screen: 0.011995011→0.012054768, ratio1.004982; isolated E[S2]=13.878; ratio<1.5. [Report](../MARATHON29_RISING_ONSET_20261030.md)|Extension; nearest IM28-AFF83; surrogate only, not a natural-prose exclusion.|
+|2026-10-30 / Tier1 / step504 conveyor theorem|Move reader demand off the fork moved-set after an early refractory corridor.|Proof of sufficient weighted path condition, support/S2/tail costs; N8 algebraic witness0/0/0/0/1/1/1/1.|THEORY capability; no Stage2 physical control credit; primary864 exact lag values,0 gate discrepancies.|Right-action isomorph preservation does not force falling occupancy.|
+
+**Run verdict:** RISING_UNREACHABLE_IN_MENU; eight modest rises exist, but0/12 balanced primary qualifiers. Requested weights: Heavy+1, Letter-dependent−1; finite-menu bookkeeping only, no shared file edited. Stages2–4 NOT_RUN_RULE_STOP, not externally blocked and not UNPOWERED/FAILED_CONTROL. Observed S2, floors and K0/null corner rates unavailable, not zero.
+
+Persona correction: change-ringing was used in M8B/M24; it is acknowledged as reused. The other five roles supply10 ideas and meet the four-new-persona requirement. PN41’s closest prior is M8B-B01; THROAT’s include CC/IM6-M04; the frozen narrow topology novelty counts are retained with those stronger citations in NOVELTY_CLOSEOUT.json.
+
+Report: [MARATHON29_RISING_ONSET_20261030.md](../MARATHON29_RISING_ONSET_20261030.md). Compact receipts: results/marathon29_rising_onset_20261030/. Owner recovery gate unchanged; no Eye body/hash/fit or readable unknown text.
+
+NEXT: Test complete pinned-book fork trajectories under unchanged canonical K0 to separate source-memory effects from mechanism transport.
+
+
+<!-- step517 fold sha256:b913cbdd21d208231e065d6c72d10e864547d5e4267439c4d5f612da0b920338 path:notes/pending/step505_IDEAS_ROWS.md -->
+
+## Step517 received administrative handoff: step505_IDEAS_ROWS.md
+
+| 505 | Independent finite early-return tables and N83 partition audit | PARTIAL: exploratory 91,281 sets and 2,190,744 integer cells match step 490; both distinct N83 partitions satisfy the asserted invariant, but the complete consumer freeze preceded neither pilot nor census. |
+
+The independent finite calculations match every producer table entry and certify both different N83 constructions. A sequencing mistake prevents protocol-qualified replication; step 490 remains UNPOWERED and the natural-source/S2 question remains open.
+
+
+<!-- step517 fold sha256:16acd47ade5b8041b52398583deab327075b68bed622a89b40ee9646a4411bc0 path:notes/pending/step508_IDEAS_ROWS.md -->
+
+## Step517 received administrative handoff: step508_IDEAS_ROWS.md
+
+# Step 508 pending Tier 1 rows
+
+| Tier | Item | Result | Evidence |
+|---|---|---|---|
+| 1 | Independent natural fork-duration census | PARTIAL protocol; all nine book histograms, pair/context/overlap counts, normalized encoded hashes and corrected equal-book diagnostics agree with step 490; raw-book census rebuilt. | notes/NATURAL_FORK_DURATIONS_INDEPENDENT_RECOUNT_20261030.md |
+
+The independent recount found 5,775,609 eligible public-text fork pairs and matched the earlier counts and duration bins. A missing pre-pilot historical-schema and known-whole-book control prevents the stronger EXACT_RECOUNT label, even though the observed numerical results agree.
+
+
+<!-- step517 fold sha256:79b36a577ac317ef3ff75b5de249018557e95e0d14623ecc252557aa555af957 path:notes/pending/step509_IDEAS_ROWS.md -->
+
+## Step517 received administrative handoff: step509_IDEAS_ROWS.md
+
+| Tier | Step | Result | Scope |
+| --- | --- | --- | --- |
+| 1 | 509 | INCOMPLETE — no pilot, main, power result or letter-law verdict | Nine pinned books and 490 closure verified; exact weighted-injection preflight and small physical-deck controls pass, but complete pipeline and required gate remain unfinished. |
+
+The weighted injection law was checked on 500 small rational cases, and 504 small physical-deck cases agreed with separate exact predictions. The requested comparison has not run, so no conclusion about letter-frequency effects or natural prose is supported.
+
+
+<!-- step517 fold sha256:6355d1e0dd760c8bd0ab8b3640d3684339b95b029ba5123a3db4798c0453f17d path:notes/pending/step509_IDEAS_ROWS.md -->
+
+## Step517 received administrative handoff: step509_IDEAS_ROWS.md
+
+| Tier | Step | Result | Scope |
+| --- | --- | --- | --- |
+| 1 | 509 | NO_DETECTED_LETTER_LAW_EFFECT; 0/6 Holm contrasts | Fixed 490 keys and natural-duration mixture, 16 paired 8 EN/8 FI groups per family; order-0 equal-book letter frequencies versus uniform; no Eye fit or prose model. |
+
+The paired frequency comparison found no Holm-supported change in early occupancy shape or S2 for any of the three fixed families; the 95% whole-group intervals all included zero. A predeclared physical positive control had greater than 0.99 calculated power, all 96 main carriers passed exact pathwise replay, and an empty rebuild reproduced the scientific outputs; this does not establish universal exclusion power.
+
+
+<!-- step517 fold sha256:a90bd929ddefb61478677bf2478c0cbcba863735658ed40507f3c1e2568a4776 path:notes/pending/step514_IDEAS_ROWS.md -->
+
+## Step517 received administrative handoff: step514_IDEAS_ROWS.md
+
+| 514 | Tier 1 | Independent capped passage-closure bound census on both saved Marathon28 synthetic cohorts | 318/319 threshold-stopped carriers counted exactly; one bounded [69, 55,574,859]; 22,011/22,011 historical witnesses verified; all 319 closure floors pass and historical verdicts unchanged. | notes/MARATHON28_CAPPED_CLOSURE_BOUNDS_INDEPENDENT_20261030.md |
+
+The independent counter found exact closure totals for 318 saved graphs and proved a finite bound for the remaining graph. All prior closure decisions and historical verdicts remain unchanged; this reuses the saved passages and shared scalar measurements, and no readable text appeared.
+
+
+<!-- step517 fold sha256:6e67d2d45a141630ab609d0d20555c7b95e38e9b09dcd2d932cca70396d559e2 path:notes/pending/step515_IDEAS_ROWS.md -->
+
+## Step517 received administrative handoff: step515_IDEAS_ROWS.md
+
+| Tier | Item | Result | Evidence |
+|---|---|---|---|
+| 1 | K0 NAT all-nine-book transfer, 384 supplied-key synthetic groups | Completed; fixed S2 [50,85] misses 15/48 eight-group and 5/24 sixteen-group medians; E8 [.33,.60] misses 2/48 and 0/24. No recovery or family-weight credit. | notes/K0_NAT_ALL_BOOKS_TRANSFER_COMPLETED_20261030.md |
+
+The corrected real-schema reporter and its paired bootstrap passed before the new freeze, and the full main dataset and numerical outputs were regenerated exactly. The observed bands and miss rates describe this fixed allocation of reused books and shared source/scoring machinery, not guaranteed coverage or a causal book effect.
+
+
+<!-- step517 fold sha256:e22a62e837913e00990ed063c9c86402fc131670b6c3b1366021809b49e3ca6b path:notes/pending/step516_IDEAS_ROWS.md -->
+
+## Step517 received administrative handoff: step516_IDEAS_ROWS.md
+
+# Step 516 handoff
+
+| Tier | Result | Evidence | Scope |
+|---|---|---|---|
+| 1 | 484 threshold-sign recount matches; 419 stopped pilot described | 528 saved carriers; 24/24 producer and 24/24 503 post-seal raw/Holm comparisons agree; 484 TWO_LEVER_PARTIAL; 419 K0 joint 1/8 and main NOT_RUN | Informed score-only recount; exposed menu and shared graph/source/power; pre-freeze full-route instrument coverage incomplete; no Eye or recovery credit |
+
+The correct threshold tests agree with the saved 484 results, and the stopped 419 pilot has no significant result in the new 22-test descriptive family. The 32-group opposing-comparator fixtures did not traverse the whole reporting route before freeze, so this is not a fully qualified independent audit.

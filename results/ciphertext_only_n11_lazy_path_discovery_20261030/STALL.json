@@ -1,0 +1,248 @@
+{
+  "anatomy": "Model is a partial inverse-card relaxation with repeated CP-SAT solves. Distinguish candidate relaxation solutions from accepted full physical classes. Refined reads eliminate invalid candidates; all presolve, conflicts and propagations are charged. Timed UNKNOWN is not a model exclusion.",
+  "checkpoint": {
+    "awake_seconds": 619.0334527499508,
+    "remaining_seconds": 13780.96654725005,
+    "stage": "stall_checkpoint",
+    "utc": "2026-10-30T05:37:30.034881+00:00"
+  },
+  "historical_subset": "476 seven-base same-effective-action subset is not exhaustive (488); no proposal-mass estimate is used by517.",
+  "prior476": {
+    "constraints": 14896,
+    "element_constraints": 13026,
+    "rows": [
+      {
+        "accuracy": null,
+        "catalogue_complete": false,
+        "classes": 0,
+        "complete": false,
+        "constraints": 14896,
+        "exact_reencryption": false,
+        "miss": "DISCOVERY",
+        "pipeline_complete": true,
+        "planted_class_discovered": false,
+        "residual_certificate": false,
+        "seconds": 60.097681000013836,
+        "selected_distance": null,
+        "stats": {
+          "binary_propagations": 544764867,
+          "branches": 1485413,
+          "conflicts": 165931,
+          "deterministic_time": 136.08646251069817,
+          "integer_propagations": 186895648,
+          "solver_seconds": 60.020478000000004
+        },
+        "stem": "pilot425200002",
+        "success": false,
+        "tag": 425200002,
+        "variables": 13684
+      },
+      {
+        "accuracy": null,
+        "catalogue_complete": false,
+        "classes": 0,
+        "complete": false,
+        "constraints": 14896,
+        "exact_reencryption": false,
+        "miss": "DISCOVERY",
+        "pipeline_complete": true,
+        "planted_class_discovered": false,
+        "residual_certificate": false,
+        "seconds": 60.59514154109638,
+        "selected_distance": null,
+        "stats": {
+          "binary_propagations": 522450182,
+          "branches": 1357630,
+          "conflicts": 150154,
+          "deterministic_time": 132.55819765564402,
+          "integer_propagations": 202678358,
+          "solver_seconds": 60.509596
+        },
+        "stem": "pilot425200006",
+        "success": false,
+        "tag": 425200006,
+        "variables": 13684
+      }
+    ],
+    "variables": 13684
+  },
+  "rows": [
+    {
+      "accepted_classes": 0,
+      "calls": 6,
+      "final": {
+        "constraint_types": {
+          "all_diff": 11,
+          "bool_and": 2,
+          "bool_or": 2,
+          "element": 538,
+          "exactly_one": 6,
+          "lin_max": 547,
+          "linear": 1117,
+          "table": 4
+        },
+        "constraints": 2227,
+        "enforced_emissions": 108,
+        "path_steps": 358,
+        "tracked_cards": 43,
+        "variable_groups": {
+          "inverse_card_position": 358,
+          "key": 119,
+          "path_index": 358,
+          "plaintext": 1095,
+          "source": 64
+        },
+        "variables": 1994
+      },
+      "initial": {
+        "constraint_types": {
+          "all_diff": 11,
+          "bool_and": 2,
+          "bool_or": 2,
+          "element": 277,
+          "exactly_one": 6,
+          "lin_max": 547,
+          "linear": 901,
+          "table": 4
+        },
+        "constraints": 1750,
+        "enforced_emissions": 63,
+        "path_steps": 142,
+        "tracked_cards": 36,
+        "variable_groups": {
+          "inverse_card_position": 142,
+          "key": 119,
+          "path_index": 142,
+          "plaintext": 1095,
+          "source": 64
+        },
+        "variables": 1562
+      },
+      "native_call_rows": [
+        {
+          "constraints": 1750,
+          "seconds": 6.416463,
+          "status": "OPTIMAL",
+          "variables": 1562
+        },
+        {
+          "constraints": 1835,
+          "seconds": 3.8432320000000004,
+          "status": "OPTIMAL",
+          "variables": 1638
+        },
+        {
+          "constraints": 1930,
+          "seconds": 4.676647,
+          "status": "OPTIMAL",
+          "variables": 1724
+        },
+        {
+          "constraints": 2021,
+          "seconds": 16.557869,
+          "status": "OPTIMAL",
+          "variables": 1806
+        },
+        {
+          "constraints": 2108,
+          "seconds": 7.25881,
+          "status": "OPTIMAL",
+          "variables": 1884
+        },
+        {
+          "constraints": 2227,
+          "seconds": 21.248832,
+          "status": "UNKNOWN",
+          "variables": 1994
+        }
+      ],
+      "overhead_seconds": 0.05994450000591911,
+      "refinements": 5,
+      "seconds": 60.06179800000973,
+      "stats": {
+        "binary_propagations": 473698533,
+        "branches": 1776060,
+        "conflicts": 253526,
+        "deterministic_time": 122.71141163019698,
+        "integer_propagations": 92325986,
+        "solver_seconds": 60.001853000000004
+      },
+      "tag": 425200002,
+      "violated_reads_added": 45
+    },
+    {
+      "accepted_classes": 0,
+      "calls": 1,
+      "final": {
+        "constraint_types": {
+          "all_diff": 11,
+          "bool_and": 2,
+          "bool_or": 2,
+          "element": 298,
+          "exactly_one": 6,
+          "lin_max": 547,
+          "linear": 922,
+          "table": 4
+        },
+        "constraints": 1792,
+        "enforced_emissions": 63,
+        "path_steps": 163,
+        "tracked_cards": 44,
+        "variable_groups": {
+          "inverse_card_position": 163,
+          "key": 119,
+          "path_index": 163,
+          "plaintext": 1095,
+          "source": 64
+        },
+        "variables": 1604
+      },
+      "initial": {
+        "constraint_types": {
+          "all_diff": 11,
+          "bool_and": 2,
+          "bool_or": 2,
+          "element": 298,
+          "exactly_one": 6,
+          "lin_max": 547,
+          "linear": 922,
+          "table": 4
+        },
+        "constraints": 1792,
+        "enforced_emissions": 63,
+        "path_steps": 163,
+        "tracked_cards": 44,
+        "variable_groups": {
+          "inverse_card_position": 163,
+          "key": 119,
+          "path_index": 163,
+          "plaintext": 1095,
+          "source": 64
+        },
+        "variables": 1604
+      },
+      "native_call_rows": [
+        {
+          "constraints": 1792,
+          "seconds": 60.003757,
+          "status": "UNKNOWN",
+          "variables": 1604
+        }
+      ],
+      "overhead_seconds": 0.026711167038634187,
+      "refinements": 0,
+      "seconds": 60.03046862501651,
+      "stats": {
+        "binary_propagations": 455681235,
+        "branches": 3097763,
+        "conflicts": 328653,
+        "deterministic_time": 220.48412099983835,
+        "integer_propagations": 70851195,
+        "solver_seconds": 60.003757
+      },
+      "tag": 425200006,
+      "violated_reads_added": 0
+    }
+  ],
+  "status": "NO_DISCOVERY_GAIN"
+}

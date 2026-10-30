@@ -1,3 +1,0 @@
-| 514 | Tier 1 | Independent capped passage-closure bound census on both saved Marathon28 synthetic cohorts | 318/319 threshold-stopped carriers counted exactly; one bounded [69, 55,574,859]; 22,011/22,011 historical witnesses verified; all 319 closure floors pass and historical verdicts unchanged. | notes/MARATHON28_CAPPED_CLOSURE_BOUNDS_INDEPENDENT_20261030.md |
-
-The independent counter found exact closure totals for 318 saved graphs and proved a finite bound for the remaining graph. All prior closure decisions and historical verdicts remain unchanged; this reuses the saved passages and shared scalar measurements, and no readable text appeared.
