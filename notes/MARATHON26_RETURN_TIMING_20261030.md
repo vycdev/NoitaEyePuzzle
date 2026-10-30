@@ -1,6 +1,6 @@
 # Marathon26: return timing — step437
 
-**STAGE3_COMPLETE.** No readable unknown text appeared or was sought.
+**PILOT_STOP.** No readable unknown text appeared or was sought.
 
 Start:2026-10-30T02:28:33Z. UTC elapsed is charged as awake; cap14,400s. One serial computational worker and one numerical thread. Synthetic experiments only; the sole Eye-array access is the authorized Stage1 descriptive opportunity census. No key fitting or recovery-gate credit.
 
@@ -7719,6 +7719,100 @@ Reweighting changes no recurrent E8 because all36 pairs are observable at every 
     "conflicts": 0,
     "joint_vs_K0_min": -0.15
   }
+}
+```
+
+## Pilot
+
+|Arm|E8|S2|Five lag medians|Triangle|Joint floors|Six floor hits|
+|---|---:|---:|---|---:|---:|---|
+|K0|0.41347|84|[20.5, 11.5, 18.0, 19.5, 22.5]|24.5|4/8|[8, 8, 8, 8, 8, 4]|
+|BG00|0.233097|184.5|[13.0, 33.0, 75.5, 64.0, 44.0]|29.0|8/8|[8, 8, 8, 8, 8, 8]|
+|BG01|0.240853|136|[14.5, 18.5, 46.0, 57.0, 40.0]|29.0|8/8|[8, 8, 8, 8, 8, 8]|
+|BG10|0.310458|128.5|[11.5, 28.5, 46.5, 40.5, 33.0]|28.0|7/8|[7, 7, 7, 7, 7, 7]|
+|BG11|0.243961|112|[8.5, 15.0, 37.5, 49.5, 32.5]|28.0|7/8|[7, 7, 7, 7, 7, 7]|
+|DG00|0.38441|92.5|[25.0, 20.5, 28.0, 31.5, 26.0]|28.0|6/8|[6, 7, 6, 6, 7, 7]|
+|DG01|0.34084|142|[17.0, 26.0, 38.5, 44.0, 27.0]|28.5|7/8|[8, 8, 8, 8, 8, 7]|
+|DG10|0.371131|102|[21.0, 15.0, 21.5, 37.0, 28.5]|28.0|7/8|[7, 7, 7, 7, 7, 7]|
+|DG11|0.361494|87.5|[18.5, 12.0, 18.5, 37.5, 31.5]|27.5|8/8|[8, 8, 8, 8, 8, 8]|
+|SF00|0.26004|172|[13.5, 27.0, 73.0, 54.0, 24.5]|28.0|5/8|[5, 5, 5, 5, 5, 6]|
+|SF01|0.265219|135.5|[14.0, 22.5, 52.0, 40.5, 29.0]|28.5|6/8|[6, 6, 6, 6, 6, 6]|
+|SF10|0.323999|84.5|[11.5, 17.0, 28.5, 25.0, 22.5]|26.5|7/8|[7, 7, 7, 7, 7, 7]|
+|SF11|0.278685|69.5|[9.5, 12.5, 26.0, 31.0, 24.0]|28.5|3/8|[4, 5, 4, 4, 5, 6]|
+|WF00|0.245953|67|[8.0, 8.0, 27.5, 26.0, 24.5]|27.5|7/8|[8, 8, 8, 8, 8, 7]|
+|WF01|0.353697|84|[17.5, 12.5, 27.5, 25.0, 28.0]|27.0|7/8|[7, 7, 7, 7, 7, 7]|
+|WF10|0.267886|60.5|[7.5, 6.5, 18.0, 20.5, 26.0]|28.0|6/8|[8, 8, 8, 8, 8, 6]|
+|WF11|0.254754|57.5|[7.0, 6.0, 17.0, 24.0, 29.0]|28.0|8/8|[8, 8, 8, 8, 8, 8]|
+|CG00|0.257143|102|[11.5, 16.5, 39.5, 44.0, 30.0]|27.5|7/8|[7, 7, 7, 7, 7, 7]|
+|CG01|0.327381|118.5|[11.0, 15.0, 32.0, 32.0, 30.5]|29.0|5/8|[5, 6, 5, 5, 6, 6]|
+|CG10|0.419225|69.5|[13.5, 12.0, 15.0, 26.5, 28.5]|28.0|7/8|[7, 7, 7, 7, 7, 7]|
+|CG11|0.412873|73.5|[9.5, 12.5, 15.5, 27.0, 31.5]|27.5|7/8|[7, 7, 7, 7, 7, 7]|
+|OR0|0.253985|460|[42.0, 88.5, 154.0, 188.0, 186.5]|27.5|7/8|[7, 7, 7, 7, 7, 7]|
+
+## Dials
+
+Cells are group medians E8 / S2; paired effects average over the other dial.
+
+|Family|A0B0|A0B1|A1B0|A1B1|
+|---|---|---|---|---|
+|BG|0.233097 / 184.5|0.240853 / 136|0.310458 / 128.5|0.243961 / 112|
+|DG|0.38441 / 92.5|0.34084 / 142|0.371131 / 102|0.361494 / 87.5|
+|SF|0.26004 / 172|0.265219 / 135.5|0.323999 / 84.5|0.278685 / 69.5|
+|WF|0.245953 / 67|0.353697 / 84|0.267886 / 60.5|0.254754 / 57.5|
+|CG|0.257143 / 102|0.327381 / 118.5|0.419225 / 69.5|0.412873 / 73.5|
+
+|Family|B effect E8 [paired95]|B effect S2|B effect hazard ratio [paired95]|B power|
+|---|---|---:|---|---|
+|BG|-0.0173437 [-0.07227080471630448, 0.039355346417941535]|-24.1875|undefined|False|
+|DG|-0.0240526 [-0.09532620951407106, 0.043753686329803865]|4.5|undefined|False|
+|SF|-0.0213172 [-0.09206001431808444, 0.04170564387222534]|-22.4375|undefined|False|
+|WF|0.0375207 [-0.026169810480678745, 0.10347275687301935]|8.5625|undefined|False|
+|CG|0.0395329 [-0.05339238099978439, 0.13376122922721323]|3.9375|undefined|False|
+
+## Power
+
+```json
+{
+  "calibrated_controls": {
+    "injected397": true,
+    "K0_E8": true,
+    "OR0_minus_K0_S2": true
+  },
+  "B_power": false,
+  "injected397": {
+    "n": 8,
+    "E8": 0.0,
+    "S2": 66,
+    "saved_pin": {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/marathon25_two_sided_returns_20261030/generated/injected397_packets.jsonl",
+      "bytes": 77950,
+      "sha256": "60fdf7820dee2b9d301496a86b0950ad043d87becf71a057c4a448d0e6d63c66"
+    },
+    "scope": "Correlated affine witness relabels, no natural nine-body floor credit."
+  },
+  "OR0_minus_K0_S2": 376.0,
+  "reference": "Only calibrated three controls; floors descriptive. B-power required; A-only separation insufficient."
+}
+```
+
+## Selection
+
+```json
+{
+  "selected": [],
+  "eligible_cells": [
+    "BG01",
+    "BG11",
+    "SF01",
+    "SF11",
+    "WF00",
+    "WF10",
+    "WF11",
+    "CG00"
+  ],
+  "forecast_doubled_seconds": 147.57653272727276,
+  "forecast_fits": true,
+  "pilot_seconds": 15.167093000000023
 }
 ```
 
