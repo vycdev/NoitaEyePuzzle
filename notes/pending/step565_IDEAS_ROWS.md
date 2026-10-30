@@ -1,0 +1,3 @@
+| 2026-10-30 / Tier1 / step565 | Independent discovery detector against specified stage-1 controls. | Eye deterministic count and synthetic 0/3/10, shuffled and length-boundary fixtures. | FAILED_CONTROL; Eye 18 and five A–E coordinates, but planted 10 produced 8 initially and the single corrected rerun produced 15/190 for expected 3/10. | Fixture design error; stage gate forbids recount or definition verdict; no fit or recovery credit. [Report](../PASSAGE_DISCOVERY_REDTEAM_20261030.md). |
+
+The Eye control found 18 passages including the five named coordinate tuples, but the synthetic planted-passage controls failed on both attempts. No 384-group recount or sensitivity measurement was authorized after that failure.
