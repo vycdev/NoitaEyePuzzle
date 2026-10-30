@@ -1,0 +1,133 @@
+{
+  "cases": [
+    {
+      "expected": {
+        "closures": 0,
+        "extras": 0,
+        "max_offsets": 0,
+        "noncommuting": 0,
+        "passages": 0,
+        "triangle_agreements": 0,
+        "triangle_failures": 0
+      },
+      "name": "empty",
+      "observed": {
+        "closures": 0,
+        "extras": 0,
+        "max_offsets": 0,
+        "noncommuting": 0,
+        "passages": 0,
+        "triangle_agreements": 0,
+        "triangle_failures": 0
+      }
+    },
+    {
+      "expected": {
+        "closures": 0,
+        "extras": 1,
+        "max_offsets": 1,
+        "noncommuting": 0,
+        "passages": 1,
+        "triangle_agreements": 0,
+        "triangle_failures": 0
+      },
+      "name": "single_passage",
+      "observed": {
+        "closures": 0,
+        "extras": 1,
+        "max_offsets": 1,
+        "noncommuting": 0,
+        "passages": 1,
+        "triangle_agreements": 0,
+        "triangle_failures": 0
+      }
+    },
+    {
+      "expected": {
+        "closures": 1,
+        "extras": 3,
+        "max_offsets": 1,
+        "noncommuting": 0,
+        "passages": 3,
+        "triangle_agreements": 25,
+        "triangle_failures": 0
+      },
+      "name": "triangle_support25",
+      "observed": {
+        "closures": 1,
+        "extras": 3,
+        "max_offsets": 1,
+        "noncommuting": 0,
+        "passages": 3,
+        "triangle_agreements": 25,
+        "triangle_failures": 0
+      }
+    },
+    {
+      "expected": {
+        "closures": 0,
+        "extras": 4,
+        "max_offsets": 4,
+        "noncommuting": 0,
+        "passages": 4,
+        "triangle_agreements": 0,
+        "triangle_failures": 0
+      },
+      "name": "four_offsets",
+      "observed": {
+        "closures": 0,
+        "extras": 4,
+        "max_offsets": 4,
+        "noncommuting": 0,
+        "passages": 4,
+        "triangle_agreements": 0,
+        "triangle_failures": 0
+      }
+    },
+    {
+      "expected": {
+        "closures": 0,
+        "extras": 3,
+        "max_offsets": 1,
+        "noncommuting": 249,
+        "passages": 3,
+        "triangle_agreements": 0,
+        "triangle_failures": 0
+      },
+      "name": "three_pairwise_noncommuting_full_maps",
+      "observed": {
+        "closures": 0,
+        "extras": 3,
+        "max_offsets": 1,
+        "noncommuting": 249,
+        "passages": 3,
+        "triangle_agreements": 0,
+        "triangle_failures": 0
+      }
+    },
+    {
+      "expected": {
+        "closures": 69,
+        "extras": 36,
+        "max_offsets": 1,
+        "noncommuting": 0,
+        "passages": 36,
+        "triangle_agreements": 25,
+        "triangle_failures": 0
+      },
+      "name": "closure_saturation69",
+      "observed": {
+        "closures": 69,
+        "extras": 36,
+        "max_offsets": 1,
+        "noncommuting": 0,
+        "passages": 36,
+        "triangle_agreements": 25,
+        "triangle_failures": 0
+      }
+    }
+  ],
+  "fixture_payloads_in": "counter554.py:fixtures",
+  "reference": "independent comparison against frozen172 counter; manually specified values were written before execution",
+  "status": "PASS"
+}

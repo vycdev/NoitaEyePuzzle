@@ -1,0 +1,29 @@
+{
+  "start_utc": "2026-10-30T07:03:01Z",
+  "cap_awake_seconds": 10800,
+  "namespace": 554000000,
+  "owned_paths": ["results/d83_source_collision_bound_20261030/", "notes/D83_SOURCE_COLLISION_BOUND_20261030.md", "notes/pending/step554_IDEAS_ROWS.md"],
+  "scope": "Synthetic only. D83 exact update-generated transitive actions; no intransitive or product registers; no Eye inputs or fits.",
+  "theory_cases_before_execution": {
+    "primes": [5,7,11,13],
+    "alphabets": [2,3],
+    "assignments_per_cell": 12,
+    "reader_bank": "0 through A-1; deterministic first 12 legal update tuples, spread over lexicographic tuple space",
+    "checks": ["all group products/inverses and relative transitions against permutation enumeration", "all ordered two-letter words of length 3, all lags, from equal reset", "all starting relative elements and ordered next letters", "collision lower bound <= exact reward", "closed-form update noncommutation count equals enumeration"],
+    "expected": "canonical exact integer agreement in every cell; zero discrepancies"
+  },
+  "frontier_selection": "64 source-independent legal zero-collision assignments per alphabet; 16 rotation/reflection splits times four fixed offset seeds. Keep generated order166 and unordered update noncommutations>=119. Rank by exact conditional source-path mean S2 on 16 calibration groups per pinned book. Pick three smallest pooled means, distinct cell IDs. Finite-menu frontier only.",
+  "source": "unchanged511 TB3/A+BE3 factory, nine pinned books; EDIT_NAMESPACE554000000",
+  "calibration_base": 554010000,
+  "pilot_base": 554100000,
+  "main_base": 554200000,
+  "pilot": "8 independent blocks each containing one group from each of 9 books, paired across 3 frontier arms, D83_majority and K0. Prediction is frozen calibration mean; 8-group interval is min/max of the 8 whole-block S2 means. At least3/4 D83 arms must contain prediction. Otherwise FORMULA_MISMATCH and no main.",
+  "main": "32 standard nine-message groups per frontier arm plus D83_majority and paired K0, cyclic over nine books (book counts differ by at most1). No selection or threshold changes after pilot.",
+  "floor_thresholds": {"passages":18,"extras":13,"max_offsets":4,"closures":69,"noncommuting":119,"triangle_agreements":25},
+  "corner": "six floors jointly AND S2 in [45,95], within the same group. Also report six-floor joint independently.",
+  "verdict_order": ["FAILED_CONTROL", "FORMULA_MISMATCH", "D83_EXCLUDED", "D83_FRONTIER_CANDIDATE", "NONE"],
+  "excluded": "only if a proof covers every natural-source assignment and forces S2>95 at documented detected noncommutation floor; finite menu cannot prove this",
+  "candidate": "at least8 of32 same-group corners in any frontier arm",
+  "weights": {"D83_EXCLUDED":{"Hidden":-1,"Single-83":-1,"Letter-dependent":2},"D83_FRONTIER_CANDIDATE":{"Hidden":2,"Letter-dependent":-2},"NONE":{"Hidden":-1,"Letter-dependent":1},"FORMULA_MISMATCH":{},"FAILED_CONTROL":{}},
+  "bug_policy": "One documented harness fix-and-rerun maximum; preserve first attempt. No result-driven formula amendment."
+}
