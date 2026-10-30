@@ -91,4 +91,6 @@ Administrative closeout integrated a further52 committed handoffs received in th
 
 Additional administrative batch2 integrated5 later published handoffs with qualifications preserved. [Index](../results/equality_crib_sat_rung_v2_20261029/REBASE2_HANDOFF_INDEX.md).
 
+Additional administrative batch3 integrated2 later published handoffs with qualifications preserved. [Index](../results/equality_crib_sat_rung_v2_20261029/REBASE3_HANDOFF_INDEX.md).
+
 **NEXT:** Use step 331’s independent counter to complete the 19 capped C0 fibres and certify the missing C0–C1 bit gains.

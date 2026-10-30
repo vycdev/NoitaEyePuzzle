@@ -81,6 +81,33 @@ The 13 fixed threshold configurations show a large maximum-offset boundary movem
 <!-- /step332-followup -->
 
 
+## Step332 later administrative deliveries — batch3
+
+Original qualifications are preserved verbatim; no experiment was rerun or promoted.
+
+<!-- step332-followup3 sha256:8692fa1dd7228b408e007cc75569ab1391ce49a037ab531fa80cd74f1952d1b2 commit:e07aa85017328b9c3c62aa2c72610ba4b31148c4 path:notes/pending/step375_IDEAS_ROWS.md -->
+
+# Step 375 pending Tier 1 rows
+
+| Status | Task | Result | Evidence |
+|---|---|---|---|
+| DESCRIPTIVE; prospective fixture limitation | Fresh K0/LF4/TB3 lag windows and whole-group uncertainty | 32 matched groups, 96 originals and 96 own nulls; all physical, lag, null and full numerical regeneration checks pass. The artificial sensitivity/missing fixture bypassed the serialized physical finalizer before pilot, so the requested prospective end-to-end fixture condition was not met. | [Report](THREE_FAMILY_FRESH_LAG_WINDOWS_20261030.md), [results](../results/three_family_fresh_lag_windows_20261030/RESULT.json) |
+
+The three synthetic families show different five-window return rates under the same matched source and key scheme, with uncertainty calculated by resampling whole groups. The findings are conditional on those books and keys, and the constrained null's mixing is not certified.
+
+<!-- /step332-followup -->
+
+<!-- step332-followup3 sha256:0fb9bb5211ce94e9d9bd5304a1ec636db2d24cff060ea237ec6e67deabbe4a64 commit:d34dc7b1c55c27bd94c6a4b49aff74fc102889ac path:notes/pending/step383_IDEAS_ROWS.md -->
+
+Step 383 did not complete the independent TC4/LF4 replication because the executor inspected the Marathon19 LF4 implementation before sealing its own code. Preliminary toy checks passed, but no pilot, sixteen-group main, producer comparison or readable text resulted.
+
+| Tier | Idea / result | Status | Evidence and limits |
+|---|---|---|---|
+| 1 | Independent TC4/LF4 mechanics and measurement rebuild on the first 16 frozen Marathon22 groups | INCOMPLETE | Pre-seal access to Marathon19 LF4 code compromised implementation independence; 30,480 toy codec cases and 16,129 short pair checks are diagnostic only. No scientific draw or comparison. |
+
+<!-- /step332-followup -->
+
+
 ## Step332 final-rebase delivered handoffs — October30,2026
 
 These are administrative integrations of published handoffs, including their incomplete, invalid, capped and procedural qualifications. No experiments were rerun and no result was promoted.
