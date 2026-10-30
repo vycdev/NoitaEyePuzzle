@@ -2,7 +2,7 @@
 
 **Verdict: NO_DISCOVERY_GAIN.** No readable unknown text appeared. All data are anonymous synthetic symbols; no Eye input was read, hashed or fitted, and no owner recovery-gate credit follows.
 
-Owner/orchestrator Tier1, lane1. Start **2026-10-30T05:27:11Z**, four-hour monotonic awake cap. Stage clocks and checkpoints are in [CLOCK.jsonl](../results/ciphertext_only_n11_lazy_path_discovery_20261030/CLOCK.jsonl). One computational worker and numerical threads1 throughout. The sandbox denies lowering process priority, recorded in ENVIRONMENT.json. All writes, temporary files, caches and bulk outputs are repository-local. No other process is changed; no external posting, game, private fixture or settings access occurs. Step507's independent catalogue path is neither read, written nor awaited.
+Owner/orchestrator Tier1, lane1. Start **2026-10-30T05:27:11Z**, four-hour monotonic awake cap. Stage clocks and checkpoints are in [CLOCK.jsonl](../results/ciphertext_only_n11_lazy_path_discovery_20261030/CLOCK.jsonl). One computational worker and numerical threads1 throughout. The sandbox denies lowering process priority, recorded in ENVIRONMENT.json. All writes, temporary files, caches and bulk outputs are repository-local. No other process is changed; no external posting, game, private fixture or settings access occurs. Step507's independent catalogue directory was not opened, hashed, searched or used by research. Later origin synchronization materialized its tracked files; the separately received pending507 summary is folded only as an administrative handoff after all scientific outputs were sealed.
 
 ## Regression and new encoding
 
@@ -57,6 +57,6 @@ Lane1 folds incoming pending rows verbatim into IDEAS, deletes the received copi
 
 All packets, models, solver logs and reference catalogues remain ignored with SHA256/size receipts. [Manifest](../results/ciphertext_only_n11_lazy_path_discovery_20261030/GENERATED_MANIFEST.json), [audit](../results/ciphertext_only_n11_lazy_path_discovery_20261030/AUDIT.json), [reproduction](../results/ciphertext_only_n11_lazy_path_discovery_20261030/REPRODUCE.md).
 
-Closeout checks pass at **2026-10-30T05:49:08.154770+00:00**, **1317.151 awake seconds** after start, inside the four-hour cap. All11 research-map tests and the staged artifact-budget check pass; 13 handoff revisions across12 files are folded verbatim, including both received versions of509. [Delivery checks](../results/ciphertext_only_n11_lazy_path_discovery_20261030/DELIVERY_CHECKS.json).
+Closeout checks pass at **2026-10-30T05:49:08.154770+00:00**, **1317.151 awake seconds** after start, inside the four-hour cap. All11 research-map tests and the staged artifact-budget check pass; 15 handoff revisions across14 files are folded verbatim, including both received versions of509. [Delivery checks](../results/ciphertext_only_n11_lazy_path_discovery_20261030/DELIVERY_CHECKS.json).
 
 NEXT: Develop an incremental inverse-card propagator that retains learned clauses across refinement, with the same exact tiny controls before another N11 pilot.

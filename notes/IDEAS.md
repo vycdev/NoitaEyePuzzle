@@ -14942,3 +14942,30 @@ Step511 classifies the six transitive degree83 groups, derives and checks exact 
 |511-classification|1|Transitive degree83 group-action registers; intransitive boundary separate|C83,D83,C83:C41,AGL83,A83,S83; CFSG-dependent; no prime-power projective solution; intransitive coverage/no-double does not force transitivity|none|notes/PRIME_DEGREE_GROUP_REGISTERS_20261030.md; CLASSIFICATION.json; THEORY.md|
 |511-exact-laws|1|32 source-independent legal keys, all5775609 public-book fork pairs; complete, absorbed and uniform laws|Exact integer/rational laws;96000 MC forks and3168000 physical-relative ticks pass; D83_majority REACHABLE. Uniform ambient-G global max744.676461; exact-update-generated noncyclic maxima and correlated-natural global/rise optima not certified|none; no SOLVABLE_EXCLUDED|results/prime_degree_group_registers_20261030/EXACT_LAWS.json; UNIFORM_GLOBAL_MAXIMUM.json; MONTE_CARLO.json|
 |511-main|1|One reachable dihedral cell versusK0,16-group sensitivity pilot then32 fresh groups with461 matched null|Pilot PASS; mainNONE: cell S2=538,E8=.219640,rising occupancy,0/32 joints; K0=83,.394614,10/32; cell null148.5,.3075,0/32; zero doubles; no readable output|Hidden−1; Letter-dependent+1 (once overall)|results/prime_degree_group_registers_20261030/MAIN_SUMMARY.json; PILOT_GATE511.json; AUDIT511.json|
+
+
+<!-- step517 fold sha256:04c85d5379f769e686d5e3b1f77e49d863c5ecbad39c4bf8cedbe061b093b6e4 path:notes/pending/step507_IDEAS_ROWS.md -->
+
+## Step517 received administrative handoff: step507_IDEAS_ROWS.md
+
+Step507 completed all twelve tiny catalogues:316 physical classes,28 positive-source classes and388 replayed effective keys, with both N6 nulls physically empty. Exact masses, posteriors, all16 primary centres, original463/476 receipt links and the complete empty rebuild match; no unknown readable text appeared and no Eye input or recovery-gate credit was involved.
+
+| ID | Tier | Hypothesis | Expected observation | Test | Result | Numerical line |
+|---|---|---|---|---|---|---|
+|step507-exact-tiny-catalogues|1|A separately authored complete physical census and exact prior integration reproduce all twelve historical tiny scientific objects.|All physical/positive class sets, masses, posteriors and primary centres agree and rebuild from input only.|Fixed included pilot000/008/010, frozen source-free exhaustive S/R/T loop, independent named-key/directed-prior oracle, exact Fraction integration, post-seal historical comparator, full empty rebuild.|UNCLEAR for cipher inference; COMPLETE_EXACT_REPLICATION for this finite synthetic task.|12/12;316 physical/28 positive classes;388 keys replayed;2/2 empty physical nulls;16 primary maximizers;481,148,640 legal tuples;10/10 rehashed faults rejected.|
+|step507-centre-domain|1|The producer's primary decision domain is positive-posterior classes; the ambient-centre diagnostic is a separate decision problem.|The artificial fixture differs by domain while the literal476 rule remains internally consistent.|Equal-weight0000/0011 radius1 fixture; full alphabet-permutation distance, unused-label and tie checks; apply positive-domain rule to all12 cases.|NOTHING against476's centre rule;499 ambient interpretation qualified.|Artificial primary:2 centres at1/2; ambient:4 zero-source centres at1; all12 historical primary-centre sets match.|
+
+Report: `notes/N11_TINY_CATALOGUES_COMPLETED_INDEPENDENT_20261030.md`; receipts: `results/n11_tiny_catalogues_completed_independent_20261030/`. Shared factory/likelihood and pre-seal static-HARNESS exposure are explicitly qualified; frozen scientific files were unchanged by post-seal stateless reference plumbing. No shared ledger/README/AGENTS/map edits; historical499 is immutable.
+
+NEXT: Build a fixed, budgeted N8 synthetic exact-census pilot using this frozen independent method, with no N11 solver changes.
+
+
+<!-- step517 fold sha256:16da06d0d9ff8e012423d189342e772f77e72e64200c799332f5c3b228252a2d path:notes/pending/step513_IDEAS_ROWS.md -->
+
+## Step517 received administrative handoff: step513_IDEAS_ROWS.md
+
+| Tier | Result | Evidence | Limit |
+| --- | --- | --- | --- |
+| 1 | Independent sparse cycle3 projection proof and complete N4 census agree with the producer; all 16 N20 returned certificates reconstruct to their sealed hashes. | [Step 513 audit](../CYCLE3_SPARSE_CIRCUIT_INDEPENDENT_AUDIT_20261030.md) | Synthetic only; preparation controls followed the census, and the pilot did not measure every forecast component before freeze. |
+
+The sparse selector circuit preserves the complete physical-key fibres in the proved model, and the exhaustive small census agrees for all 256 packets. All 16 saved witnesses and their full assignments were independently reconstructed and verified, while the original finite timing reduction was reproduced only from receipts.
