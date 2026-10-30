@@ -30,3 +30,10 @@ charged as awake time on the owner-described nonsleeping Mac. The last 25 minute
 of the four-hour task are reserved for delivery. No raw Eye data is read before
 Stage 5, or at all if the power gate fails. No key search or language scorer is
 part of any stage. Source selections and budgets are post hoc to step736.
+
+The original UTC clock and exclusive spent-run markers are retained. Future
+verification should use a fresh task-owned copy with a newly recorded replay
+clock; do not modify the committed campaign or repeat its actual-input entrypoint.
+The pure compile_model functions and serialized table consumers support offline
+hash/table checks without an Eye loader. All12 pilot UNSAT views use the shared
+reducer; the nonempty compiled models returned only UNKNOWN.
