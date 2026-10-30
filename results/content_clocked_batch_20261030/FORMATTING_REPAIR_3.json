@@ -1,0 +1,18 @@
+{
+  "addition": {
+    "bytes": 721,
+    "path": "results/content_clocked_batch_20261030/generated/report_clarification/ADDED_PARAGRAPH.txt",
+    "sha256": "4d3eb5054648ee8c5bf8940eac61d38d427cd65d572d1df6c5fc062bc1e61a1a"
+  },
+  "formatting_repairs": 3,
+  "frozen_generator": {
+    "bytes": 19310,
+    "path": "results/content_clocked_batch_20261030/deliver701.py",
+    "sha256": "3199e6a578d54cdecf2b9532c926e420a71ed23463d3827f8fcc882d4841bd11"
+  },
+  "logic_repairs": 1,
+  "numerical_values_changed": false,
+  "reason": "An added report paragraph changed the delivery generator after NUMERICAL_SEAL captured its draft. The seal caught this reporting-only mutation; the exact sealed bytes are restored, and the paragraph is applied directly to prose after generation.",
+  "scientific_code_changed": false,
+  "status": "SEALED_GENERATOR_RESTORED"
+}

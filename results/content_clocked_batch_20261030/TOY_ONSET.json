@@ -1,0 +1,128 @@
+{
+  "status": "PASS",
+  "rows": [
+    {
+      "id": "UP_SUM24",
+      "N": 7,
+      "fork_context_cases": 4,
+      "paired_states_visited": 12,
+      "minimum": "INF",
+      "onset_histogram": {
+        "INF": 4
+      },
+      "witness": null
+    },
+    {
+      "id": "UP_SUM24",
+      "N": 11,
+      "fork_context_cases": 4,
+      "paired_states_visited": 12,
+      "minimum": "INF",
+      "onset_histogram": {
+        "INF": 4
+      },
+      "witness": null
+    },
+    {
+      "id": "DOWN_SUM24",
+      "N": 7,
+      "fork_context_cases": 6,
+      "paired_states_visited": 30,
+      "minimum": "INF",
+      "onset_histogram": {
+        "INF": 6
+      },
+      "witness": null
+    },
+    {
+      "id": "DOWN_SUM24",
+      "N": 11,
+      "fork_context_cases": 6,
+      "paired_states_visited": 30,
+      "minimum": "INF",
+      "onset_histogram": {
+        "INF": 6
+      },
+      "witness": null
+    },
+    {
+      "id": "UP_SUM2",
+      "N": 7,
+      "fork_context_cases": 4,
+      "paired_states_visited": 12,
+      "minimum": "INF",
+      "onset_histogram": {
+        "INF": 4
+      },
+      "witness": null
+    },
+    {
+      "id": "UP_SUM2",
+      "N": 11,
+      "fork_context_cases": 4,
+      "paired_states_visited": 12,
+      "minimum": "INF",
+      "onset_histogram": {
+        "INF": 4
+      },
+      "witness": null
+    },
+    {
+      "id": "DOWN_SUM2",
+      "N": 7,
+      "fork_context_cases": 6,
+      "paired_states_visited": 24,
+      "minimum": 1,
+      "onset_histogram": {
+        "1": 2,
+        "2": 2,
+        "INF": 2
+      },
+      "witness": {
+        "prestate": {
+          "q": 0,
+          "h": 0,
+          "z": 0
+        },
+        "fork": [
+          0,
+          1
+        ],
+        "common_before_return": [
+          1
+        ],
+        "return_input": 0,
+        "onset": 2
+      }
+    },
+    {
+      "id": "DOWN_SUM2",
+      "N": 11,
+      "fork_context_cases": 6,
+      "paired_states_visited": 24,
+      "minimum": 1,
+      "onset_histogram": {
+        "1": 2,
+        "2": 2,
+        "INF": 2
+      },
+      "witness": {
+        "prestate": {
+          "q": 0,
+          "h": 0,
+          "z": 0
+        },
+        "fork": [
+          0,
+          1
+        ],
+        "common_before_return": [
+          1
+        ],
+        "return_input": 0,
+        "onset": 2
+      }
+    }
+  ],
+  "scope": "All reachable h,z toy memories and isolated ordered distinct-letter forks; BFS exhausts all common continuations modulo global translation."
+}

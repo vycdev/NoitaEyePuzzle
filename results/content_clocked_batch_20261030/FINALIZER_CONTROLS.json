@@ -1,0 +1,342 @@
+{
+  "actual_arm_names": true,
+  "cases": [
+    {
+      "arm": "UP_SUM24",
+      "case": "NULL_REACHES",
+      "expected": "NULL_REACHES",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NULL_REACHES|UP_SUM24|{}|\n|en|NULL_REACHES|UP_SUM24|{}|\n|fi|SOURCE_LIMITED|UP_SUM24|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|UP_SUM24|NULL_REACHES|0.5 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|en|UP_SUM24|NULL_REACHES|0.5 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|fi|UP_SUM24|SOURCE_LIMITED|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "UP_SUM24",
+      "case": "SOURCE_LIMITED",
+      "expected": "SOURCE_LIMITED",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|SOURCE_LIMITED|UP_SUM24|{}|\n|en|SOURCE_LIMITED|UP_SUM24|{}|\n|fi|SOURCE_LIMITED|UP_SUM24|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|UP_SUM24|SOURCE_LIMITED|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n|en|UP_SUM24|SOURCE_LIMITED|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n|fi|UP_SUM24|SOURCE_LIMITED|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "UP_SUM24",
+      "case": "MASK_CANDIDATE",
+      "expected": "MASK_CANDIDATE",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|MASK_CANDIDATE|UP_SUM24|{'Unknown': 3, 'Heavy': -2, 'Letter-dependent': -1}|\n|en|MASK_PARTIAL|UP_SUM24|{'Unknown': 1, 'Heavy': -1}|\n|fi|SOURCE_LIMITED|UP_SUM24|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|UP_SUM24|MASK_CANDIDATE|0.000244140625 / 0.000244140625|1.0|1.0|0.0 [0, 0]|1|\n|en|UP_SUM24|MASK_PARTIAL|0.015625 / 0.015625|1.0|1.0|0.0 [0, 0]|1|\n|fi|UP_SUM24|SOURCE_LIMITED|0.015625 / 0.015625|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "UP_SUM24",
+      "case": "MASK_PARTIAL",
+      "expected": "MASK_PARTIAL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|MASK_PARTIAL|UP_SUM24|{'Unknown': 1, 'Heavy': -1}|\n|en|NONE|UP_SUM24|{}|\n|fi|SOURCE_LIMITED|UP_SUM24|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|UP_SUM24|MASK_PARTIAL|0.015625 / 0.015625|1.0|1.0|0.0 [0, 0]|1|\n|en|UP_SUM24|NONE|0.125 / 0.125|1.0|1.0|0.0 [0, 0]|1|\n|fi|UP_SUM24|SOURCE_LIMITED|0.125 / 0.125|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "UP_SUM24",
+      "case": "MASK_MAP_LOSS",
+      "expected": "MASK_MAP_LOSS",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|MASK_MAP_LOSS|UP_SUM24|{}|\n|en|NONE|UP_SUM24|{}|\n|fi|SOURCE_LIMITED|UP_SUM24|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|UP_SUM24|MASK_MAP_LOSS|0.015625 / 0.015625|1.0|1.0|0.0 [0, 0]|1|\n|en|UP_SUM24|NONE|0.125 / 0.125|1.0|1.0|0.0 [0, 0]|1|\n|fi|UP_SUM24|SOURCE_LIMITED|0.125 / 0.125|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "UP_SUM24",
+      "case": "NONE",
+      "expected": "NONE",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NONE|UP_SUM24|{}|\n|en|NONE|UP_SUM24|{}|\n|fi|SOURCE_LIMITED|UP_SUM24|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|UP_SUM24|NONE|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|en|UP_SUM24|NONE|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|fi|UP_SUM24|SOURCE_LIMITED|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "UP_SUM24",
+      "case": "ZERO_TIE",
+      "expected": "NONE",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NONE|UP_SUM24|{}|\n|en|NONE|UP_SUM24|{}|\n|fi|SOURCE_LIMITED|UP_SUM24|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|UP_SUM24|NONE|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|en|UP_SUM24|NONE|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|fi|UP_SUM24|SOURCE_LIMITED|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "UP_SUM24",
+      "case": "DESCRIPTIVE_ONLY",
+      "expected": "NONE",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NONE|UP_SUM24|{}|\n|en|NONE|UP_SUM24|{}|\n|fi|SOURCE_LIMITED|UP_SUM24|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|UP_SUM24|NONE|0.000244140625 / 0.000244140625|1.0|1.0|0.0 [0, 0]|1|\n|en|UP_SUM24|NONE|0.015625 / 0.015625|1.0|1.0|0.0 [0, 0]|1|\n|fi|UP_SUM24|SOURCE_LIMITED|0.015625 / 0.015625|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "UP_SUM24",
+      "case": "FAILED_CONTROL",
+      "expected": "FAILED_CONTROL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|FAILED_CONTROL|UP_SUM24|{}|\n|en|FAILED_CONTROL|UP_SUM24|{}|\n|fi|FAILED_CONTROL|UP_SUM24|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|UP_SUM24|FAILED_CONTROL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|en|UP_SUM24|FAILED_CONTROL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|fi|UP_SUM24|FAILED_CONTROL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "UP_SUM24",
+      "case": "NO_COVARIANT_ARM",
+      "expected": "NO_COVARIANT_ARM",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NO_COVARIANT_ARM|UP_SUM24|{}|\n|en|NO_COVARIANT_ARM|UP_SUM24|{}|\n|fi|NO_COVARIANT_ARM|UP_SUM24|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|UP_SUM24|NO_COVARIANT_ARM|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|en|UP_SUM24|NO_COVARIANT_ARM|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|fi|UP_SUM24|NO_COVARIANT_ARM|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "UP_SUM24",
+      "case": "DOUBLES_KILL",
+      "expected": "DOUBLES_KILL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|DOUBLES_KILL|UP_SUM24|{}|\n|en|DOUBLES_KILL|UP_SUM24|{}|\n|fi|DOUBLES_KILL|UP_SUM24|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|UP_SUM24|DOUBLES_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|en|UP_SUM24|DOUBLES_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|fi|UP_SUM24|DOUBLES_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "UP_SUM24",
+      "case": "FLOOR_KILL",
+      "expected": "FLOOR_KILL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|FLOOR_KILL|UP_SUM24|{}|\n|en|FLOOR_KILL|UP_SUM24|{}|\n|fi|FLOOR_KILL|UP_SUM24|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|UP_SUM24|FLOOR_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|en|UP_SUM24|FLOOR_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|fi|UP_SUM24|FLOOR_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "UP_SUM24",
+      "case": "MAP_KILL",
+      "expected": "MAP_KILL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|MAP_KILL|UP_SUM24|{}|\n|en|MAP_KILL|UP_SUM24|{}|\n|fi|MAP_KILL|UP_SUM24|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|UP_SUM24|MAP_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|en|UP_SUM24|MAP_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|fi|UP_SUM24|MAP_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "DOWN_SUM24",
+      "case": "NULL_REACHES",
+      "expected": "NULL_REACHES",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NULL_REACHES|DOWN_SUM24|{}|\n|en|NULL_REACHES|DOWN_SUM24|{}|\n|fi|SOURCE_LIMITED|DOWN_SUM24|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|DOWN_SUM24|NULL_REACHES|0.5 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|en|DOWN_SUM24|NULL_REACHES|0.5 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|fi|DOWN_SUM24|SOURCE_LIMITED|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "DOWN_SUM24",
+      "case": "SOURCE_LIMITED",
+      "expected": "SOURCE_LIMITED",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|SOURCE_LIMITED|DOWN_SUM24|{}|\n|en|SOURCE_LIMITED|DOWN_SUM24|{}|\n|fi|SOURCE_LIMITED|DOWN_SUM24|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|DOWN_SUM24|SOURCE_LIMITED|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n|en|DOWN_SUM24|SOURCE_LIMITED|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n|fi|DOWN_SUM24|SOURCE_LIMITED|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "DOWN_SUM24",
+      "case": "MASK_CANDIDATE",
+      "expected": "MASK_CANDIDATE",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|MASK_CANDIDATE|DOWN_SUM24|{'Unknown': 3, 'Heavy': -2, 'Letter-dependent': -1}|\n|en|MASK_PARTIAL|DOWN_SUM24|{'Unknown': 1, 'Heavy': -1}|\n|fi|SOURCE_LIMITED|DOWN_SUM24|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|DOWN_SUM24|MASK_CANDIDATE|0.000244140625 / 0.000244140625|1.0|1.0|0.0 [0, 0]|1|\n|en|DOWN_SUM24|MASK_PARTIAL|0.015625 / 0.015625|1.0|1.0|0.0 [0, 0]|1|\n|fi|DOWN_SUM24|SOURCE_LIMITED|0.015625 / 0.015625|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "DOWN_SUM24",
+      "case": "MASK_PARTIAL",
+      "expected": "MASK_PARTIAL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|MASK_PARTIAL|DOWN_SUM24|{'Unknown': 1, 'Heavy': -1}|\n|en|NONE|DOWN_SUM24|{}|\n|fi|SOURCE_LIMITED|DOWN_SUM24|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|DOWN_SUM24|MASK_PARTIAL|0.015625 / 0.015625|1.0|1.0|0.0 [0, 0]|1|\n|en|DOWN_SUM24|NONE|0.125 / 0.125|1.0|1.0|0.0 [0, 0]|1|\n|fi|DOWN_SUM24|SOURCE_LIMITED|0.125 / 0.125|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "DOWN_SUM24",
+      "case": "MASK_MAP_LOSS",
+      "expected": "MASK_MAP_LOSS",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|MASK_MAP_LOSS|DOWN_SUM24|{}|\n|en|NONE|DOWN_SUM24|{}|\n|fi|SOURCE_LIMITED|DOWN_SUM24|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|DOWN_SUM24|MASK_MAP_LOSS|0.015625 / 0.015625|1.0|1.0|0.0 [0, 0]|1|\n|en|DOWN_SUM24|NONE|0.125 / 0.125|1.0|1.0|0.0 [0, 0]|1|\n|fi|DOWN_SUM24|SOURCE_LIMITED|0.125 / 0.125|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "DOWN_SUM24",
+      "case": "NONE",
+      "expected": "NONE",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NONE|DOWN_SUM24|{}|\n|en|NONE|DOWN_SUM24|{}|\n|fi|SOURCE_LIMITED|DOWN_SUM24|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|DOWN_SUM24|NONE|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|en|DOWN_SUM24|NONE|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|fi|DOWN_SUM24|SOURCE_LIMITED|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "DOWN_SUM24",
+      "case": "ZERO_TIE",
+      "expected": "NONE",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NONE|DOWN_SUM24|{}|\n|en|NONE|DOWN_SUM24|{}|\n|fi|SOURCE_LIMITED|DOWN_SUM24|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|DOWN_SUM24|NONE|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|en|DOWN_SUM24|NONE|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|fi|DOWN_SUM24|SOURCE_LIMITED|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "DOWN_SUM24",
+      "case": "DESCRIPTIVE_ONLY",
+      "expected": "NONE",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NONE|DOWN_SUM24|{}|\n|en|NONE|DOWN_SUM24|{}|\n|fi|SOURCE_LIMITED|DOWN_SUM24|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|DOWN_SUM24|NONE|0.000244140625 / 0.000244140625|1.0|1.0|0.0 [0, 0]|1|\n|en|DOWN_SUM24|NONE|0.015625 / 0.015625|1.0|1.0|0.0 [0, 0]|1|\n|fi|DOWN_SUM24|SOURCE_LIMITED|0.015625 / 0.015625|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "DOWN_SUM24",
+      "case": "FAILED_CONTROL",
+      "expected": "FAILED_CONTROL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|FAILED_CONTROL|DOWN_SUM24|{}|\n|en|FAILED_CONTROL|DOWN_SUM24|{}|\n|fi|FAILED_CONTROL|DOWN_SUM24|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|DOWN_SUM24|FAILED_CONTROL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|en|DOWN_SUM24|FAILED_CONTROL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|fi|DOWN_SUM24|FAILED_CONTROL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "DOWN_SUM24",
+      "case": "NO_COVARIANT_ARM",
+      "expected": "NO_COVARIANT_ARM",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NO_COVARIANT_ARM|DOWN_SUM24|{}|\n|en|NO_COVARIANT_ARM|DOWN_SUM24|{}|\n|fi|NO_COVARIANT_ARM|DOWN_SUM24|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|DOWN_SUM24|NO_COVARIANT_ARM|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|en|DOWN_SUM24|NO_COVARIANT_ARM|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|fi|DOWN_SUM24|NO_COVARIANT_ARM|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "DOWN_SUM24",
+      "case": "DOUBLES_KILL",
+      "expected": "DOUBLES_KILL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|DOUBLES_KILL|DOWN_SUM24|{}|\n|en|DOUBLES_KILL|DOWN_SUM24|{}|\n|fi|DOUBLES_KILL|DOWN_SUM24|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|DOWN_SUM24|DOUBLES_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|en|DOWN_SUM24|DOUBLES_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|fi|DOWN_SUM24|DOUBLES_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "DOWN_SUM24",
+      "case": "FLOOR_KILL",
+      "expected": "FLOOR_KILL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|FLOOR_KILL|DOWN_SUM24|{}|\n|en|FLOOR_KILL|DOWN_SUM24|{}|\n|fi|FLOOR_KILL|DOWN_SUM24|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|DOWN_SUM24|FLOOR_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|en|DOWN_SUM24|FLOOR_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|fi|DOWN_SUM24|FLOOR_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "DOWN_SUM24",
+      "case": "MAP_KILL",
+      "expected": "MAP_KILL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|MAP_KILL|DOWN_SUM24|{}|\n|en|MAP_KILL|DOWN_SUM24|{}|\n|fi|MAP_KILL|DOWN_SUM24|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|DOWN_SUM24|MAP_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|en|DOWN_SUM24|MAP_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|fi|DOWN_SUM24|MAP_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "UP_SUM2",
+      "case": "NULL_REACHES",
+      "expected": "NULL_REACHES",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NULL_REACHES|UP_SUM2|{}|\n|en|NULL_REACHES|UP_SUM2|{}|\n|fi|SOURCE_LIMITED|UP_SUM2|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|UP_SUM2|NULL_REACHES|0.5 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|en|UP_SUM2|NULL_REACHES|0.5 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|fi|UP_SUM2|SOURCE_LIMITED|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "UP_SUM2",
+      "case": "SOURCE_LIMITED",
+      "expected": "SOURCE_LIMITED",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|SOURCE_LIMITED|UP_SUM2|{}|\n|en|SOURCE_LIMITED|UP_SUM2|{}|\n|fi|SOURCE_LIMITED|UP_SUM2|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|UP_SUM2|SOURCE_LIMITED|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n|en|UP_SUM2|SOURCE_LIMITED|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n|fi|UP_SUM2|SOURCE_LIMITED|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "UP_SUM2",
+      "case": "MASK_CANDIDATE",
+      "expected": "MASK_CANDIDATE",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|MASK_CANDIDATE|UP_SUM2|{'Unknown': 3, 'Heavy': -2, 'Letter-dependent': -1}|\n|en|MASK_PARTIAL|UP_SUM2|{'Unknown': 1, 'Heavy': -1}|\n|fi|SOURCE_LIMITED|UP_SUM2|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|UP_SUM2|MASK_CANDIDATE|0.000244140625 / 0.000244140625|1.0|1.0|0.0 [0, 0]|1|\n|en|UP_SUM2|MASK_PARTIAL|0.015625 / 0.015625|1.0|1.0|0.0 [0, 0]|1|\n|fi|UP_SUM2|SOURCE_LIMITED|0.015625 / 0.015625|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "UP_SUM2",
+      "case": "MASK_PARTIAL",
+      "expected": "MASK_PARTIAL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|MASK_PARTIAL|UP_SUM2|{'Unknown': 1, 'Heavy': -1}|\n|en|NONE|UP_SUM2|{}|\n|fi|SOURCE_LIMITED|UP_SUM2|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|UP_SUM2|MASK_PARTIAL|0.015625 / 0.015625|1.0|1.0|0.0 [0, 0]|1|\n|en|UP_SUM2|NONE|0.125 / 0.125|1.0|1.0|0.0 [0, 0]|1|\n|fi|UP_SUM2|SOURCE_LIMITED|0.125 / 0.125|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "UP_SUM2",
+      "case": "MASK_MAP_LOSS",
+      "expected": "MASK_MAP_LOSS",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|MASK_MAP_LOSS|UP_SUM2|{}|\n|en|NONE|UP_SUM2|{}|\n|fi|SOURCE_LIMITED|UP_SUM2|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|UP_SUM2|MASK_MAP_LOSS|0.015625 / 0.015625|1.0|1.0|0.0 [0, 0]|1|\n|en|UP_SUM2|NONE|0.125 / 0.125|1.0|1.0|0.0 [0, 0]|1|\n|fi|UP_SUM2|SOURCE_LIMITED|0.125 / 0.125|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "UP_SUM2",
+      "case": "NONE",
+      "expected": "NONE",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NONE|UP_SUM2|{}|\n|en|NONE|UP_SUM2|{}|\n|fi|SOURCE_LIMITED|UP_SUM2|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|UP_SUM2|NONE|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|en|UP_SUM2|NONE|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|fi|UP_SUM2|SOURCE_LIMITED|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "UP_SUM2",
+      "case": "ZERO_TIE",
+      "expected": "NONE",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NONE|UP_SUM2|{}|\n|en|NONE|UP_SUM2|{}|\n|fi|SOURCE_LIMITED|UP_SUM2|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|UP_SUM2|NONE|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|en|UP_SUM2|NONE|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|fi|UP_SUM2|SOURCE_LIMITED|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "UP_SUM2",
+      "case": "DESCRIPTIVE_ONLY",
+      "expected": "NONE",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NONE|UP_SUM2|{}|\n|en|NONE|UP_SUM2|{}|\n|fi|SOURCE_LIMITED|UP_SUM2|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|UP_SUM2|NONE|0.000244140625 / 0.000244140625|1.0|1.0|0.0 [0, 0]|1|\n|en|UP_SUM2|NONE|0.015625 / 0.015625|1.0|1.0|0.0 [0, 0]|1|\n|fi|UP_SUM2|SOURCE_LIMITED|0.015625 / 0.015625|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "UP_SUM2",
+      "case": "FAILED_CONTROL",
+      "expected": "FAILED_CONTROL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|FAILED_CONTROL|UP_SUM2|{}|\n|en|FAILED_CONTROL|UP_SUM2|{}|\n|fi|FAILED_CONTROL|UP_SUM2|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|UP_SUM2|FAILED_CONTROL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|en|UP_SUM2|FAILED_CONTROL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|fi|UP_SUM2|FAILED_CONTROL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "UP_SUM2",
+      "case": "NO_COVARIANT_ARM",
+      "expected": "NO_COVARIANT_ARM",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NO_COVARIANT_ARM|UP_SUM2|{}|\n|en|NO_COVARIANT_ARM|UP_SUM2|{}|\n|fi|NO_COVARIANT_ARM|UP_SUM2|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|UP_SUM2|NO_COVARIANT_ARM|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|en|UP_SUM2|NO_COVARIANT_ARM|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|fi|UP_SUM2|NO_COVARIANT_ARM|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "UP_SUM2",
+      "case": "DOUBLES_KILL",
+      "expected": "DOUBLES_KILL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|DOUBLES_KILL|UP_SUM2|{}|\n|en|DOUBLES_KILL|UP_SUM2|{}|\n|fi|DOUBLES_KILL|UP_SUM2|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|UP_SUM2|DOUBLES_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|en|UP_SUM2|DOUBLES_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|fi|UP_SUM2|DOUBLES_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "UP_SUM2",
+      "case": "FLOOR_KILL",
+      "expected": "FLOOR_KILL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|FLOOR_KILL|UP_SUM2|{}|\n|en|FLOOR_KILL|UP_SUM2|{}|\n|fi|FLOOR_KILL|UP_SUM2|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|UP_SUM2|FLOOR_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|en|UP_SUM2|FLOOR_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|fi|UP_SUM2|FLOOR_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "UP_SUM2",
+      "case": "MAP_KILL",
+      "expected": "MAP_KILL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|MAP_KILL|UP_SUM2|{}|\n|en|MAP_KILL|UP_SUM2|{}|\n|fi|MAP_KILL|UP_SUM2|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|UP_SUM2|MAP_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|en|UP_SUM2|MAP_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|fi|UP_SUM2|MAP_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "DOWN_SUM2",
+      "case": "NULL_REACHES",
+      "expected": "NULL_REACHES",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NULL_REACHES|DOWN_SUM2|{}|\n|en|NULL_REACHES|DOWN_SUM2|{}|\n|fi|SOURCE_LIMITED|DOWN_SUM2|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|DOWN_SUM2|NULL_REACHES|0.5 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|en|DOWN_SUM2|NULL_REACHES|0.5 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|fi|DOWN_SUM2|SOURCE_LIMITED|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "DOWN_SUM2",
+      "case": "SOURCE_LIMITED",
+      "expected": "SOURCE_LIMITED",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|SOURCE_LIMITED|DOWN_SUM2|{}|\n|en|SOURCE_LIMITED|DOWN_SUM2|{}|\n|fi|SOURCE_LIMITED|DOWN_SUM2|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|DOWN_SUM2|SOURCE_LIMITED|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n|en|DOWN_SUM2|SOURCE_LIMITED|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n|fi|DOWN_SUM2|SOURCE_LIMITED|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "DOWN_SUM2",
+      "case": "MASK_CANDIDATE",
+      "expected": "MASK_CANDIDATE",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|MASK_CANDIDATE|DOWN_SUM2|{'Unknown': 3, 'Heavy': -2, 'Letter-dependent': -1}|\n|en|MASK_PARTIAL|DOWN_SUM2|{'Unknown': 1, 'Heavy': -1}|\n|fi|SOURCE_LIMITED|DOWN_SUM2|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|DOWN_SUM2|MASK_CANDIDATE|0.000244140625 / 0.000244140625|1.0|1.0|0.0 [0, 0]|1|\n|en|DOWN_SUM2|MASK_PARTIAL|0.015625 / 0.015625|1.0|1.0|0.0 [0, 0]|1|\n|fi|DOWN_SUM2|SOURCE_LIMITED|0.015625 / 0.015625|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "DOWN_SUM2",
+      "case": "MASK_PARTIAL",
+      "expected": "MASK_PARTIAL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|MASK_PARTIAL|DOWN_SUM2|{'Unknown': 1, 'Heavy': -1}|\n|en|NONE|DOWN_SUM2|{}|\n|fi|SOURCE_LIMITED|DOWN_SUM2|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|DOWN_SUM2|MASK_PARTIAL|0.015625 / 0.015625|1.0|1.0|0.0 [0, 0]|1|\n|en|DOWN_SUM2|NONE|0.125 / 0.125|1.0|1.0|0.0 [0, 0]|1|\n|fi|DOWN_SUM2|SOURCE_LIMITED|0.125 / 0.125|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "DOWN_SUM2",
+      "case": "MASK_MAP_LOSS",
+      "expected": "MASK_MAP_LOSS",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|MASK_MAP_LOSS|DOWN_SUM2|{}|\n|en|NONE|DOWN_SUM2|{}|\n|fi|SOURCE_LIMITED|DOWN_SUM2|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|DOWN_SUM2|MASK_MAP_LOSS|0.015625 / 0.015625|1.0|1.0|0.0 [0, 0]|1|\n|en|DOWN_SUM2|NONE|0.125 / 0.125|1.0|1.0|0.0 [0, 0]|1|\n|fi|DOWN_SUM2|SOURCE_LIMITED|0.125 / 0.125|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "DOWN_SUM2",
+      "case": "NONE",
+      "expected": "NONE",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NONE|DOWN_SUM2|{}|\n|en|NONE|DOWN_SUM2|{}|\n|fi|SOURCE_LIMITED|DOWN_SUM2|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|DOWN_SUM2|NONE|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|en|DOWN_SUM2|NONE|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|fi|DOWN_SUM2|SOURCE_LIMITED|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "DOWN_SUM2",
+      "case": "ZERO_TIE",
+      "expected": "NONE",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NONE|DOWN_SUM2|{}|\n|en|NONE|DOWN_SUM2|{}|\n|fi|SOURCE_LIMITED|DOWN_SUM2|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|DOWN_SUM2|NONE|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|en|DOWN_SUM2|NONE|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|fi|DOWN_SUM2|SOURCE_LIMITED|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "DOWN_SUM2",
+      "case": "DESCRIPTIVE_ONLY",
+      "expected": "NONE",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NONE|DOWN_SUM2|{}|\n|en|NONE|DOWN_SUM2|{}|\n|fi|SOURCE_LIMITED|DOWN_SUM2|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|DOWN_SUM2|NONE|0.000244140625 / 0.000244140625|1.0|1.0|0.0 [0, 0]|1|\n|en|DOWN_SUM2|NONE|0.015625 / 0.015625|1.0|1.0|0.0 [0, 0]|1|\n|fi|DOWN_SUM2|SOURCE_LIMITED|0.015625 / 0.015625|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "DOWN_SUM2",
+      "case": "FAILED_CONTROL",
+      "expected": "FAILED_CONTROL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|FAILED_CONTROL|DOWN_SUM2|{}|\n|en|FAILED_CONTROL|DOWN_SUM2|{}|\n|fi|FAILED_CONTROL|DOWN_SUM2|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|DOWN_SUM2|FAILED_CONTROL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|en|DOWN_SUM2|FAILED_CONTROL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|fi|DOWN_SUM2|FAILED_CONTROL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "DOWN_SUM2",
+      "case": "NO_COVARIANT_ARM",
+      "expected": "NO_COVARIANT_ARM",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|NO_COVARIANT_ARM|DOWN_SUM2|{}|\n|en|NO_COVARIANT_ARM|DOWN_SUM2|{}|\n|fi|NO_COVARIANT_ARM|DOWN_SUM2|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|DOWN_SUM2|NO_COVARIANT_ARM|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|en|DOWN_SUM2|NO_COVARIANT_ARM|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|fi|DOWN_SUM2|NO_COVARIANT_ARM|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "DOWN_SUM2",
+      "case": "DOUBLES_KILL",
+      "expected": "DOUBLES_KILL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|DOUBLES_KILL|DOWN_SUM2|{}|\n|en|DOUBLES_KILL|DOWN_SUM2|{}|\n|fi|DOUBLES_KILL|DOWN_SUM2|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|DOWN_SUM2|DOUBLES_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|en|DOWN_SUM2|DOUBLES_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|fi|DOWN_SUM2|DOUBLES_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "DOWN_SUM2",
+      "case": "FLOOR_KILL",
+      "expected": "FLOOR_KILL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|FLOOR_KILL|DOWN_SUM2|{}|\n|en|FLOOR_KILL|DOWN_SUM2|{}|\n|fi|FLOOR_KILL|DOWN_SUM2|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|DOWN_SUM2|FLOOR_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|en|DOWN_SUM2|FLOOR_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|fi|DOWN_SUM2|FLOOR_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    },
+    {
+      "arm": "DOWN_SUM2",
+      "case": "MAP_KILL",
+      "expected": "MAP_KILL",
+      "rendered": "|Scope|Verdict|Best arm|Weights|\n|---|---|---|---|\n|all|MAP_KILL|DOWN_SUM2|{}|\n|en|MAP_KILL|DOWN_SUM2|{}|\n|fi|MAP_KILL|DOWN_SUM2|{}|\n\n|Scope|Arm|Verdict|Exact p K0 / null|Run p K0|Reverse corner p|Paired median J (exact95)|A|\n|---|---|---|---|---|---|---|---|\n|all|DOWN_SUM2|MAP_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|en|DOWN_SUM2|MAP_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|1|\n|fi|DOWN_SUM2|MAP_KILL|1.0 / 1.0|1.0|1.0|0.0 [0, 0]|0|\n"
+    }
+  ],
+  "count_tail_cases": 153,
+  "formatting_repairs": 0,
+  "logic_repairs": 0,
+  "quantile_boundary_cases": 450,
+  "rendered_pin": {
+    "bytes": 52548,
+    "path": "results/content_clocked_batch_20261030/generated/FINALIZER_REHEARSAL.html",
+    "sha256": "e277ae29196f32e8373d5a59dbb80ac7d47bc1f00e653b036d0bd196dc2fd711"
+  },
+  "renderer": "markdown_it",
+  "row_order": [
+    "K0",
+    "UP_SUM24",
+    "UP_SUM24_NULL",
+    "DOWN_SUM24",
+    "DOWN_SUM24_NULL",
+    "UP_SUM2",
+    "UP_SUM2_NULL",
+    "DOWN_SUM2",
+    "DOWN_SUM2_NULL",
+    "K0_NULL",
+    "R_6_3"
+  ],
+  "serialized_cases": 52,
+  "status": "PASS"
+}
