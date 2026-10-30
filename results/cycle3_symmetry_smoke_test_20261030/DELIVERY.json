@@ -9,7 +9,15 @@
     "whitespace": "PASS; git diff --cached --check"
   },
   "commit_message": "Test sound unobserved-face symmetry in cycle3 N20 known-text CNF",
-  "delivery_problems": [],
+  "delivery_problems": [
+    {
+      "action": "first git push origin main",
+      "rebased_research_commit": "4215f621146db531d4fe1a4d4af5f02ecf81a446",
+      "recovery": "git pull --rebase origin main completed without conflicts",
+      "result": "rejected: remote main advanced in another lane"
+    }
+  ],
+  "elapsed_s_after_rebase": 1071.809167,
   "elapsed_s_before_commit": 1031.661158,
   "environment_limitations": [
     "python absent from tool shell PATH; explicit existing venv used",
