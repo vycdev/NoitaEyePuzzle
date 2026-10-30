@@ -1,0 +1,18 @@
+{
+  "checkpoint_utc": "2026-10-30T00:21:57.760100+00:00",
+  "status": "INCOMPLETE: PRESEAL_IMPLEMENTATION_EXPOSURE",
+  "generated": [
+    {
+      "path": "results/marathon22_tc4_lf4_independent_redteam_20261030/generated/toy.json",
+      "bytes": 375,
+      "sha256": "7e18d3ce64f7ab76e7d6e41f08652770679bcae2d573411efb9d0b4781f477c3"
+    }
+  ],
+  "regenerate": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 /Users/vycdev/eyeloop/venv/bin/python results/marathon22_tc4_lf4_independent_redteam_20261030/mechanics.py > results/marathon22_tc4_lf4_independent_redteam_20261030/generated/toy.json",
+  "contamination": "Inspected completed Marathon19 encoder LF4 frame/tick before sealing independent mechanics; outside the permitted factory/dependency subset, exposing equivalent reader/guard mechanics.",
+  "scientific_draws": 0,
+  "pilot": "NOT RUN",
+  "main": "NOT RUN",
+  "producer_record_comparison": "NOT RUN",
+  "null_adapter": "DRAFT, unvalidated RNG; do not use for science"
+}
