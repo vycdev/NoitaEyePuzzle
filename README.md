@@ -1,9 +1,9 @@
 # Noita Eye Messages
 
-**Unsolved; no readable Eye text or key recovered.** [Step735](notes/GAP_PARITY_SIGNATURE_20261030.md) proves that rail/WF cards switch between two site sets every tick except when leaving site82. The Eye's exposed odd-gap ratio lies outside the saved R_6_3 and WF11 bands, while K0 contains it.
+**Unsolved; no unknown text or key recovered.** [Step 740](notes/SPARSE_READER_DOSE_20261030.md) completes a fresh, fully validated synthetic comparison of scattered reader banks and update delays. The primary has 171/1024 corners versus K0's 32 and the parent's 194, retains 85.8% of the parent's excess, and contains the committed Eye odd-gap ratio.
 
-A fresh sparse-reader arm at six swaps and delay3 contains the Eye ratio and retains146/1024 corners, versus173 for R_6_3 and32 for K0. The numerical contrast meets EDGE_SURVIVES. The overall verdict is **FAILED_CONTROL** because a separate report consumer was checked after the census; no family weights or reference change apply.
+The primary verdict is **UNPOWERED**: at the smaller planning effect, the necessary paired test has a 79.26% power ceiling under one declared coupling. No family weights or reference change apply. The separate dose label is **DOSE_SAME_TRADE**: shorter delays retain paired map counts but miss the frozen late-return condition; the late-return primary still has median J 37 against the committed Eye 111.
 
-One sealed descriptive c1 read confirms the committed counts and resolves opening-adjusted gaps4/9 to23/15, or24/16 with opening-node pairs counted once. No Eye fit, readable recovery, universal family exclusion or recovery-gate credit follows. See the [ledger](notes/IDEAS.md), [research map](research-map.html) and unchanged [98% plus proven-equivalence gate](AGENTS.md).
+No raw Eye read, key fit, universal family exclusion or recovery-gate credit occurred. Exact intervals, controls, all-language tables and replay receipts are in the report. See the [ledger](notes/IDEAS.md), [research map](research-map.html) and unchanged [98% plus proven-equivalence gate](AGENTS.md).
 
-Next: Repeat the frozen sparse-reader comparison using sealed Eye aggregates, with every report consumer checked before the first natural row.
+Next: Freeze a 2,048-block primary replication only after whole-rule power clears 80% under all three declared corner couplings.

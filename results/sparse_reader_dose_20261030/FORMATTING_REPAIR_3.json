@@ -1,0 +1,45 @@
+{
+  "TABLES_json_unchanged": {
+    "bytes": 408396,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/sparse_reader_dose_20261030/TABLES.json",
+    "sha256": "b9791bd8b9f04c9829d0fc535849e3390e50c3be5886a1c0fa589e5439bee1f0"
+  },
+  "TABLES_md_unchanged": {
+    "bytes": 4983,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/results/sparse_reader_dose_20261030/TABLES.md",
+    "sha256": "f10aae65b8ac8015e69e00744195355537335b603296da9903f64aa9170efcb4"
+  },
+  "change": "Normalize only ledger EOF and update formatting-budget accounting; no scientific table or value changed",
+  "complete_utc": "2026-10-30T18:14:51.185209+00:00",
+  "formatting_budget": 3,
+  "formatting_repairs_total": 3,
+  "kind": "formatting only",
+  "ledger_after": {
+    "bytes": 2229468,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/notes/IDEAS.md",
+    "sha256": "89ea301d96c18372f7e235deb94d3595840ffe04fecbdc43d261343043ba6f4a"
+  },
+  "ledger_before": {
+    "bytes": 2229450,
+    "path": "/Users/vycdev/code/NoitaEyePuzzle/notes/IDEAS.md",
+    "sha256": "a0f92d5487ea5ad2dbc06be96e1202d7b0026e53fad3539757edfa83be52ce83"
+  },
+  "scope": "Single final EOF-normalization pass across the mutable ledger and new delivery note",
+  "staged_check_followup": {
+    "note_after": {
+      "bytes": 21469,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/notes/SPARSE_READER_DOSE_20261030.md",
+      "sha256": "6b74a2e1c4d7ff948c907acd7dd4d276a4bbc759cb27a834a9ee084c22aa824c"
+    },
+    "note_before": {
+      "bytes": 21470,
+      "path": "/Users/vycdev/code/NoitaEyePuzzle/notes/SPARSE_READER_DOSE_20261030.md",
+      "sha256": "8aab6eecaf08e2a04a784ce930faa89baf52441d9b582a54f377996d561d38c9"
+    },
+    "reason": "The pre-staging diff check inspected tracked changes only; the first staged check also exposed the new note final blank line",
+    "scientific_values_changed": false
+  },
+  "status": "PASS",
+  "trigger": "git diff --check found a final blank line at ledger EOF after pending fold",
+  "utc": "2026-10-30T18:12:06.911544+00:00"
+}

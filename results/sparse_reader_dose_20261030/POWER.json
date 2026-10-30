@@ -1,0 +1,180 @@
+{
+  "count_boundaries": "COUNT_BOUNDARIES.json: every n<=1024 discordance cutoff and all feasible half-excess pairs",
+  "couplings": "Independent arm uniforms; maximal nested corners from shared uniform; mutually disjoint K0/primary/parent/null categories from shared uniform. Same null vector for report-only baseline nulls. Paired original1024, paired null subset first512.",
+  "exact_necessary_test_upper_bounds": {
+    "disjoint/EDGE_SHRINKS": {
+      "alpha": 0.01,
+      "cutoff_sha256": "11ae23dedd774e070939dc7842eee316f1d6c22836374ffea4364902b2c06623",
+      "formula": "sum_d Bin(n,pa+pb-2overlap)[d] * Pr(Bin(d,(pa-overlap)/(pa+pb-2overlap))>= exact_strict_binomial_cutoff(d))",
+      "n": 1024,
+      "overlap": 0.0,
+      "pa": 0.06,
+      "pb": 0.03,
+      "power": 0.79258429655069,
+      "sum_over_all_discordance_counts": 1025
+    },
+    "disjoint/EDGE_SURVIVES": {
+      "alpha": 0.01,
+      "cutoff_sha256": "11ae23dedd774e070939dc7842eee316f1d6c22836374ffea4364902b2c06623",
+      "formula": "sum_d Bin(n,pa+pb-2overlap)[d] * Pr(Bin(d,(pa-overlap)/(pa+pb-2overlap))>= exact_strict_binomial_cutoff(d))",
+      "n": 1024,
+      "overlap": 0.0,
+      "pa": 0.13,
+      "pb": 0.03,
+      "power": 0.9999999996064767,
+      "sum_over_all_discordance_counts": 1025
+    },
+    "independent/EDGE_SHRINKS": {
+      "alpha": 0.01,
+      "cutoff_sha256": "11ae23dedd774e070939dc7842eee316f1d6c22836374ffea4364902b2c06623",
+      "formula": "sum_d Bin(n,pa+pb-2overlap)[d] * Pr(Bin(d,(pa-overlap)/(pa+pb-2overlap))>= exact_strict_binomial_cutoff(d))",
+      "n": 1024,
+      "overlap": 0.0018,
+      "pa": 0.06,
+      "pb": 0.03,
+      "power": 0.8115257180145128,
+      "sum_over_all_discordance_counts": 1025
+    },
+    "independent/EDGE_SURVIVES": {
+      "alpha": 0.01,
+      "cutoff_sha256": "11ae23dedd774e070939dc7842eee316f1d6c22836374ffea4364902b2c06623",
+      "formula": "sum_d Bin(n,pa+pb-2overlap)[d] * Pr(Bin(d,(pa-overlap)/(pa+pb-2overlap))>= exact_strict_binomial_cutoff(d))",
+      "n": 1024,
+      "overlap": 0.0039,
+      "pa": 0.13,
+      "pb": 0.03,
+      "power": 0.9999999999386361,
+      "sum_over_all_discordance_counts": 1025
+    },
+    "nested/EDGE_SHRINKS": {
+      "alpha": 0.01,
+      "cutoff_sha256": "11ae23dedd774e070939dc7842eee316f1d6c22836374ffea4364902b2c06623",
+      "formula": "sum_d Bin(n,pa+pb-2overlap)[d] * Pr(Bin(d,(pa-overlap)/(pa+pb-2overlap))>= exact_strict_binomial_cutoff(d))",
+      "n": 1024,
+      "overlap": 0.03,
+      "pa": 0.06,
+      "pb": 0.03,
+      "power": 0.999999951860627,
+      "sum_over_all_discordance_counts": 1025
+    },
+    "nested/EDGE_SURVIVES": {
+      "alpha": 0.01,
+      "cutoff_sha256": "11ae23dedd774e070939dc7842eee316f1d6c22836374ffea4364902b2c06623",
+      "formula": "sum_d Bin(n,pa+pb-2overlap)[d] * Pr(Bin(d,(pa-overlap)/(pa+pb-2overlap))>= exact_strict_binomial_cutoff(d))",
+      "n": 1024,
+      "overlap": 0.03,
+      "pa": 0.13,
+      "pb": 0.03,
+      "power": 0.999999999999999,
+      "sum_over_all_discordance_counts": 1025
+    }
+  },
+  "exact_upper_min": 0.79258429655069,
+  "lower95_min": 0.5611170928209519,
+  "n": 1024,
+  "nuisance_completion": "PrimaryOmega exactly5/11 inside; parentOmega5/130 outside; shared per-block discreteJuniform20..60 for parent/primary ensures identical sample medians. Other primitive fixtures yield actualC5 from Bernoulli hits. Conditional power, no distribution-free guarantee for unknown Omega/J/source behavior.",
+  "null_n": 512,
+  "passes80": false,
+  "planning_rates": {
+    "K0": 0.03,
+    "own_null": 0.01,
+    "parent": 0.15,
+    "primary": 0.13,
+    "split_primary": 0.06
+  },
+  "qualification_power_lower": 0.5611170928209519,
+  "quantile_boundaries": "CONTROLS.json: J differences -11,-10,0,10,11; median at half count uses arithmetic midpoint",
+  "renderer_hash_chains": {
+    "disjoint/EDGE_SHRINKS": "c41928b2ded750652873bd7023398e01bb1808cbf09633b9f42c72c8dc56e629",
+    "disjoint/EDGE_SURVIVES": "ce3d29bd9c6b739889ea68824d9380c7b7d1aecf0feb8d3f58a1eaee67037157",
+    "independent/EDGE_SHRINKS": "71a373f00ac001f1fb40c3f5a6196d8e8f7b5e872b2126db7d5a12396343aff7",
+    "independent/EDGE_SURVIVES": "efb21399421af1fd457cabeb0ef8cbc2e7e40d2379c9a3e7b99692eda4a9a388",
+    "nested/EDGE_SHRINKS": "c53e5298c94245849cc2938424d956e1fe307d46691b275c735688cb21fe91b5",
+    "nested/EDGE_SURVIVES": "64b738f5760573978d57f783df34cb70a49b809bff43d43d8ee9e3299417ddcd"
+  },
+  "scenarios": {
+    "disjoint/EDGE_SHRINKS": {
+      "coherence_audited_rows": 184320,
+      "distribution": {
+        "EDGE_LOST": 11,
+        "EDGE_SHRINKS": 29
+      },
+      "exact95": [
+        0.5611170928209519,
+        0.8539910080361343
+      ],
+      "power": 0.725,
+      "replicates": 40,
+      "success": 29
+    },
+    "disjoint/EDGE_SURVIVES": {
+      "coherence_audited_rows": 184320,
+      "distribution": {
+        "EDGE_SURVIVES": 40
+      },
+      "exact95": [
+        0.9119026971211976,
+        1.0
+      ],
+      "power": 1.0,
+      "replicates": 40,
+      "success": 40
+    },
+    "independent/EDGE_SHRINKS": {
+      "coherence_audited_rows": 184320,
+      "distribution": {
+        "EDGE_LOST": 8,
+        "EDGE_SHRINKS": 32
+      },
+      "exact95": [
+        0.6435219813207653,
+        0.9094775906000093
+      ],
+      "power": 0.8,
+      "replicates": 40,
+      "success": 32
+    },
+    "independent/EDGE_SURVIVES": {
+      "coherence_audited_rows": 184320,
+      "distribution": {
+        "EDGE_SURVIVES": 40
+      },
+      "exact95": [
+        0.9119026971211976,
+        1.0
+      ],
+      "power": 1.0,
+      "replicates": 40,
+      "success": 40
+    },
+    "nested/EDGE_SHRINKS": {
+      "coherence_audited_rows": 184320,
+      "distribution": {
+        "EDGE_SHRINKS": 40
+      },
+      "exact95": [
+        0.9119026971211976,
+        1.0
+      ],
+      "power": 1.0,
+      "replicates": 40,
+      "success": 40
+    },
+    "nested/EDGE_SURVIVES": {
+      "coherence_audited_rows": 184320,
+      "distribution": {
+        "EDGE_SURVIVES": 40
+      },
+      "exact95": [
+        0.9119026971211976,
+        1.0
+      ],
+      "power": 1.0,
+      "replicates": 40,
+      "success": 40
+    }
+  },
+  "seconds": 549.7313257921487,
+  "seed": 740000110,
+  "through_real_serialized_finalizer_and_renderer": true
+}

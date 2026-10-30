@@ -1,8 +1,19 @@
-On October 30, I compared repeated symbols at odd and even spacings in the Eye messages and in saved test messages.
-The rail machines almost alternate between two groups of positions, with one special position allowing an exception.
-The saved rail and WF machines rarely repeat at odd spacings, while the Eye messages have similar repeat rates at odd and even spacings.
-One reporting check ran too late, so this run cannot change the weights assigned to cipher families.
-Nothing readable was found, and the best next task is an independent fresh comparison of the changed reader layout.
+On October 30, I tested artificial messages using scattered reading positions in a deck and several update delays.
+In these trials, the scattered layout avoided the earlier strong suppression of repeats at odd spacings while keeping many repeat patterns.
+The planned comparison was too weak at the smaller effect size, so this run cannot change the confidence assigned to cipher families.
+None of the tested versions combined late symbol returns with the frozen condition for retaining groups of matching positions.
+No unknown text was decoded, and the next task is a larger comparison whose power is checked before new messages are generated.
+
+## Step 740 sparse reader and dose
+
+|Date / Tier / ID|Hypothesis, expected observation and test|Result and scope|
+|---|---|---|
+|2026-10-30 /Tier 1 /740-mechanics|A uniform independent reader bank should remove the mandatory rail geometry with no doubles, physical decoding and covariance at each delay.|PROVED and PASS: four irregular arms, prime toys and N83;128/128 full-size constructor attempts accepted per arm; primary exact 735 key/codec identity in 16 new cases. Added unordered-bank choices 10,945,539,997,639,940 (53.2812 bits) EN27 /976,274,579,549,360 (49.7943 bits) FI30; no Eye key bits removed. [Report](SPARSE_READER_DOSE_20261030.md).|
+|2026-10-30 /Tier 1 /740-controls|All counters, report consumers, real mutants and serialized verdict branches must pass before natural blocks; coherent flags from primitives.|PASS before first natural block;10 real wrong consumers caught; all 7 primary branches and dose residual reached. One preblock fixture logic repair, one preblock formatting repair, three no-value fixes; delivery spacing and final EOF cleanup use formatting repairs 2 and 3; 0 later numerical/no-value fixes. Every original/3,072 nulls checked; 16 balanced slow blocks, 8 seed replays and exact 2,000-draw empty rebuild pass.|
+|2026-10-30 /Tier 1 /740-power|Whole frozen rule at corners parent 15%, primary 13%, K03%, null 1%, split primary 6%, under independent/nested/disjoint couplings must clear 80%.|UNPOWERED: planning 40/40 each; split 32/40,40/40,29/40. Exact necessary-test cap.7925843 under disjoint coupling is below 80%; minimum whole-rule lower 95%.5611171.32 excluded pilot blocks; doubled 5634.56s forecast fits; no shrink.|
+|2026-10-30 /Tier 1 /740-primary|Fresh 1024 paired K0/R63/IRREG_R6_3 plus 512 common own nulls should place Omega inside while retaining at least half the parent corner excess and J within 10.|UNPOWERED census, numerical predicates pass: corners 32/194/171; primary own-null 7/512; p 3.18856e-26 vsK 0 /1.70091e-18 vsnull; retained excess 139/162=85.80%; Omega placement.661463, J 37 equalsparent 37. Primary E0/1024, exact upper.00359594. Weights{}; reference unchanged; no readable unknown text, Eye read/fit or recovery credit.|
+|2026-10-30 /Tier 1 /740-dose|Report-only four-arm corrected corner p<.0025, notOUT, S2band, paired median J within 10K0 and E8<=.30 should identify a map/late-return escape.|DOSE_SAME_TRADE: primary pairedJdelta-23/E8.224745;8/0 +3/.439780;6/1 -6/.339714;8/1 -8/.384615. All corner edges pass; shorter delays retain pairedJ but miss E8. Both source languages miss E8.30. E counts main/null: K01/2, parent 0/0, primary 0/0,8/0 3/4,6/1 1/1,8/1 1/0; exact intervals in report. No weights.|
+|2026-10-30 /Tier 1 /740-K0-side|A reader-or-shuffle-only K0 change should move the preferred-class finite return scale toward 1/83 while proving legality/covariance before blocks.|NOT_BUILT within optional proof stage: finite return-scale movement unproved; no substituted arm, predicted/measured total unavailable, no penalty or weights.|
 
 ## Step735 gap parity signature
 
@@ -17411,3 +17422,58 @@ Marathon36 reviewed twelve mechanisms, six scoped new, and ended NO_ELIGIBLE_ARM
 DESCENT is an architectural extension with a different key prior, not an exact710 alias; the correction is preserved beside frozen originals. All requested natural-group S2/E8/J/joints/corners/E/intervals and null comparisons are NOT_APPLICABLE, not0/n.
 
 NEXT: Construct a guard-free prime83 action law with a proved per-key odd-gap floor and exact common-input covariance before another cohort.
+
+
+| 2026-10-30 / Tier1 / 720-length-shape | Place the published length concentration in each archived arm's own corner subset, using actual faulty-consumer controls and whole-source-block resampling. | COMPLETE_DESCRIPTIVE; pooled Q/P mid-CDF K0/R63/R80/R62/R43 = .939203/.804670/.948718/.890944/.769747; B/P = .763103/.898389/.933761/.895813/.878539; respective corners 477/3041/234/1027/671. | All 45,056 paired carriers and 46,272,512 physical characters checked; 80 detailed rediscoveries, 40 regenerated objects, independent full reconstruction. Fixed books and inherited corners limit interpretation; 684 remains FAILED_CONTROL, no cipher signal or recovery credit. [Report](../REPEAT_PASSAGE_LENGTH_SHAPE_V2_20261030.md). |
+
+The published concentration falls within the empirical central bands of all five archived synthetic corner sets, both pooled and separately by language. This is a descriptive comparison on fixed books and mostly inherited corner labels, not a test proving a source or cipher family.
+
+
+
+The public-geometry exhaustive solver returned GATE_PASS, with 4/4 planted recovery successes and 0 accepted null keys across 48 groups. The Eye arrays were not read; this is a zero-weight solver result and all coverage caps remain UNKNOWN.
+
+|Tier|Step|Idea /test|Result|Evidence|
+|---|---|---|---|---|
+|1|725|Exhaustive affine-deck / first-use selector search over 40 public WF geometries, alphabets 1–41|GATE_PASS; 72 complete brute comparisons / 5,145,336 tuples; 4/4 gate; 0 Eye bits|[report](../WF_PUBLIC_GEOMETRY_EXHAUSTIVE_20261030.md)|
+|1|725-R|Wider WF dials and arbitrary-deck lazy search|Report-only; no gate or Eye weight|Same report, Stage5 receipts|
+
+NEXT: Run the single frozen Eye catalogue search specified by FROZEN_EYE_PROTOCOL.json in a new lane 3 task.
+
+
+
+A fresh synthetic WF11/K0 replication completed 2,048 paired blocks and 1,024 own-null attempts, with original corners 163/59, E 11/2 and primary 13-run confinement 6/1. After two uncredited restarts, the final cohort passed all 4,096 physical round trips, 64 literal audits and independent 2,000-resample reporting; no readable unknown text, Eye fit, family selection or recovery credit resulted.
+
+|Date / Tier 1 / step727|Hypothesis and test|Result and finite scope|
+|---|---|---|
+|2026-10-30 / Tier 1 / WF11 current corner fresh replication|Compare unchanged WF11/K0 on 2,048 paired nine-book blocks, with both nulls on 512 preassigned blocks; controls precede the excluded 32-block pilot.|UNCLEAR / completed descriptive census: joints 1556/956, corners 163/59, Q 75/49, E 11/2, each per 2,048; null caps 0/1,024. Descriptive prior-conditioned census; no cipher SIGNAL. [Report](../WF_FRESH_RUN_CONFINEMENT_20261030.md).|
+|2026-10-30 / Tier 1 / long-return pair confinement|Retain every equal run and pair maximum under primary lags 1–64 and full-body horizons; require exactly one pair≥13 and all others≤3.|Primary run ≥13 79/3; confined ≥13 6/1; fullbody run ≥13 79/3. Zero/multiple pairs and pair IDs retained; shared factories and finite null mixing limit the result; no family likelihood or key-bit claim. [Receipts](../../results/wf_fresh_run_confinement_20261030/CONFINEMENT_TABLES.md).|
+
+
+
+| Step | Tier | Idea | Outcome | Evidence |
+|---|---|---|---|---|
+| 729 | 1 | Pair-action own-null corner gate anatomy on common source blocks | FAILED_CONTROL; descriptive only | [report](../PAIR_ACTION_NULL_GATE_ANATOMY_20261030.md) |
+
+On the same 512 blocks, CAGE corners were 22 original versus 5 null and HINGE 22 versus 14; nulls had more five-floor passes but many more low-S2 failures. A required planted-fixture rebuild was tested only after the census, so this ordering gap and step 710's existing FAILED_CONTROL both remain binding.
+
+
+
+# Step 731 pending Tier 1 rows
+
+The corrected 1–32-lag S2 dose curve completed all 512 paired blocks and 128 matched-null blocks across K0 and ten doses; all ten doses miss the descriptive compatibility rule because paired median J losses range from 13 to 20. The 352-carrier literal audit, 176-object seed replay and independent reports passed; results are conditional on the nine-book source and null priors and are not an Eye cipher signal or family exclusion.
+
+|Tier|Idea / fixed test|Result|Receipt|
+|---|---|---|---|
+|1|UP_SUM/DOWN_SUM content-clock doses m=3,4,6,8,12, corrected S2 lags 1–32|512 paired blocks per arm; S2 medians UP 68/55/41/31/25, DOWN 72.5/56/44/31.5/25.5; all paired median J changes < −10; one dose-arm E in 5,120 groups.|[Step 731 report](../CONTENT_CLOCK_DOSE_V2_20261030.md)|
+
+
+
+# Step 732 pending Tier1 rows
+
+| ID | Tier | Hypothesis and test | Status and numerical result | Evidence |
+| --- | --- | --- | --- | --- |
+|732-ROOT-TIE-LENGTH|1|Scale the same toy bodies to test whether the nine-character root tie stays below the character budget|UNCLEAR (solver audit): GATE_SAFE_AT_LENGTH; k4 SHARED 32/32, TAIL 32/32; zero weight, no gate/rung/Eye authorization|notes/ROOT_TIE_SCALE_AUDIT_20261030.md; results/root_tie_scale_audit_20261030/STAGE4.json|
+|732-ROOT-ABSORPTION|1|Derive the legal deck-only root transform and replay all saved rivals|UNCLEAR (theory diagnostic): all 108 saved rivals have G=92.8% at 125; N83 K0 F=A,m1 expected universal root rivals .464177 at A27/.547042 at A30; finite-text necessity qualified|results/root_tie_scale_audit_20261030/THEORY.json; FINITE_ROOT_CONDITION.json|
+|732-WIDE-PROSE|1|Generalize enumeration to A4/5 and score one shared natural root at full alphabet|UNCLEAR (report only): legal N7/A4 rival changes 21 characters beyond the root; no weight or key bits|results/root_tie_scale_audit_20261030/STAGE5_WIDE.json; STAGE5_PROSE.json|
+
+The saved tie changes nine characters and fails the 98% target at 125 characters, while both 500-character tests met that target in every case. No readable cipher text appeared, and the wider-alphabet ambiguities need study before this result can be extended to the full problem.

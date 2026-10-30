@@ -1,0 +1,106 @@
+{
+  "step": 740,
+  "namespace": 740000000,
+  "input_scope": "Synthetic only; new trial IDs, no raw Eye reads/hashes/fits; no steps738/739 notes/results. Committed735 target receipts only.",
+  "source": "Unchanged632 TB3/A+BE3 exactly735 pinned; m16,level3,c=.015673386; EDIT_NAMESPACE740000000",
+  "arms": [
+    "K0",
+    "R_6_3",
+    "IRREG_R6_3",
+    "IRREG_8_0",
+    "IRREG_6_1",
+    "IRREG_8_1"
+  ],
+  "primary": "IRREG_R6_3 only; exact735 law; two dose modifications share bank and matching prefixes",
+  "K0_SPARSE": "NOT_BUILT: no proof of required finite return-scale movement; legality alone insufficient",
+  "allocation": {
+    "paired_blocks": 1024,
+    "own_null_common_blocks_each": 512,
+    "dose_blocks": 1024,
+    "pilot_excluded_blocks": 32,
+    "main_namespace": 740200000,
+    "pilot_namespace": 740100000,
+    "balance": "HalfEN/halfFI;3EN6FIbook quotas differ by\u22641",
+    "shrink_order": [
+      "dose arms to512",
+      "drop K0_SPARSE if built",
+      "drop IRREG_8_1"
+    ],
+    "stop": "Primary1024 must fit doubled forecast within110minuteStage4 and research reserve"
+  },
+  "band": {
+    "target": [
+      60,
+      72
+    ],
+    "test": "min(1,2*(1+min(inclusive lower,upper))/(defined n+1)), integer cross products",
+    "OUT": "n>=1024 and p<=.002",
+    "undefined": "exclude from rank denominator, count explicitly; insufficient defined n cannot OUT"
+  },
+  "primary_first_match": [
+    "FAILED_CONTROL",
+    "UNPOWERED",
+    "ARM_STILL_LOCKED:OmegaOUT",
+    "EDGE_LOST:pairedcornerp>=.01",
+    "EDGE_SHRINKS:p<.01 and excess<halfparent",
+    "EDGE_SURVIVES:p<.01 and excess>=halfparent and ownnullp<.05 and medianJwithin10parent",
+    "EDGE_UNSUPPORTED:residual"
+  ],
+  "weights": {
+    "ARM_STILL_LOCKED": {
+      "Context": -2,
+      "Letter-dependent": 2
+    },
+    "EDGE_LOST": {
+      "Context": -4,
+      "Letter-dependent": 3,
+      "Unknown": 1
+    },
+    "EDGE_SHRINKS": {
+      "Context": -2,
+      "Letter-dependent": 2
+    },
+    "EDGE_SURVIVES": {
+      "Context": 1,
+      "Heavy": -1
+    }
+  },
+  "dose": {
+    "arms_including_primary": 4,
+    "alpha": 0.0025,
+    "escapes": "notOUT,medianS2[45,95],cornerp<.0025,abs(median pairedJdifference fromK0)<=10,medianE8<=.30",
+    "same_trade": "someedge and everyedgefailsJorE8",
+    "no_edge": "noedge",
+    "literal_residual": "DOSE_UNSPECIFIED if edgepassesJandE8 butOUTorS2fails; no invented credit",
+    "posthoc_E8_threshold": 0.3,
+    "weights": {}
+  },
+  "power": {
+    "planning_corners": {
+      "K0": 0.03,
+      "parent": 0.15,
+      "primary": 0.13,
+      "null": 0.01
+    },
+    "split_primary": 0.06,
+    "couplings": [
+      "independent Bernoulli arms",
+      "maximally nested common uniforms",
+      "disjoint corners"
+    ],
+    "whole_rule": "Serialized primitive fixture rows through production finalizer and Markdown; conditional Omegainside/Jgate law; minimum two-sided95% lower success>=.80 for SURVIVESvsSHRINKS; else UNPOWERED census",
+    "exhaustive": "all discordance count cutoffs, inclusive band tail counts and half-excess integer comparisons; quantile boundary fixtures",
+    "replicates_per_coupling_scenario": 40,
+    "exact_necessary_test_cap": "Enumerate all n+1 discordance counts and exact strict-test cutoffs; whole-rule power is bounded by requiredcorner-test power. Minimum exact upper cap below.80 forcesUNPOWERED even if finite simulations fluctuate upward."
+  },
+  "controls": "All planned VERDICT and DESCRIPTIVE consumers DONE before firstnaturalblock; unfinishedVERDICT=>FAILED_CONTROL; newlateDESCRIPTIVE labeledLATE_DESCRIPTIVE only",
+  "repair_budget": {
+    "before_block_no_value_crash": "log/fix no count",
+    "after_block_no_value_fixes": 2,
+    "wrong_value_logic_fixes": 2,
+    "formatting_only_fixes": 3
+  },
+  "validation": "Every original independently physical reencrypt/decode; every null;16distinct balanced allarm slowdetector/floor/gap/RJM recount;8seedregenerated blocks;every table and2000 wholeblock resamples inempty directory canonicalJSON comparison",
+  "posthoc_exposed": "7351024blocks and all supplied prior summaries, Omega and targets, irregular key law, dose choices and E8.30 are exposed/posthoc. Current740main is fresh conditional replication, not independent Eye discovery; no keybits or recoverygatecredit.",
+  "timing": "Start16:45:41.222686UTC;4hUTCelapsed chargedawake;stagecaps30/40/25/110minutes,25mindelivery;absolutevenvpython;max2workerthreads"
+}
