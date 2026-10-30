@@ -1,0 +1,388 @@
+{
+  "best_accuracy": {
+    "16": 0.9995,
+    "32": 1.0,
+    "8": 0.991
+  },
+  "comparisons": {
+    "16": {
+      "E8": {
+        "held_out_accuracy": 0.9995,
+        "held_out_correct": 1999,
+        "held_out_total": 2000,
+        "lf4_is_lower": true,
+        "overlap": null,
+        "threshold": 0.3169818754925138
+      },
+      "S2": {
+        "held_out_accuracy": 0.8955,
+        "held_out_correct": 1791,
+        "held_out_total": 2000,
+        "lf4_is_lower": true,
+        "overlap": [
+          65.0,
+          72.5
+        ],
+        "threshold": 71.0
+      },
+      "delta": {
+        "held_out_accuracy": 0.7735,
+        "held_out_correct": 1547,
+        "held_out_total": 2000,
+        "lf4_is_lower": false,
+        "overlap": [
+          0.013888888888888888,
+          0.05208333333333334
+        ],
+        "threshold": 0.02083333333333333
+      },
+      "early": {
+        "held_out_accuracy": 0.998,
+        "held_out_correct": 1996,
+        "held_out_total": 2000,
+        "lf4_is_lower": true,
+        "overlap": null,
+        "threshold": 0.04166666666666667
+      },
+      "late": {
+        "held_out_accuracy": 0.96,
+        "held_out_correct": 1920,
+        "held_out_total": 2000,
+        "lf4_is_lower": true,
+        "overlap": [
+          0.0798611111111111,
+          0.08680555555555555
+        ],
+        "threshold": 0.08333333333333333
+      }
+    },
+    "32": {
+      "E8": {
+        "held_out_accuracy": 1.0,
+        "held_out_correct": 2000,
+        "held_out_total": 2000,
+        "lf4_is_lower": true,
+        "overlap": null,
+        "threshold": 0.27586206896551724
+      },
+      "S2": {
+        "held_out_accuracy": 0.944,
+        "held_out_correct": 1888,
+        "held_out_total": 2000,
+        "lf4_is_lower": true,
+        "overlap": [
+          67.0,
+          71.0
+        ],
+        "threshold": 68.0
+      },
+      "delta": {
+        "held_out_accuracy": 0.823,
+        "held_out_correct": 1646,
+        "held_out_total": 2000,
+        "lf4_is_lower": false,
+        "overlap": [
+          0.013888888888888888,
+          0.04513888888888889
+        ],
+        "threshold": 0.024305555555555552
+      },
+      "early": {
+        "held_out_accuracy": 0.9995,
+        "held_out_correct": 1999,
+        "held_out_total": 2000,
+        "lf4_is_lower": true,
+        "overlap": null,
+        "threshold": 0.04166666666666667
+      },
+      "late": {
+        "held_out_accuracy": 0.988,
+        "held_out_correct": 1976,
+        "held_out_total": 2000,
+        "lf4_is_lower": true,
+        "overlap": null,
+        "threshold": 0.08680555555555555
+      }
+    },
+    "8": {
+      "E8": {
+        "held_out_accuracy": 0.991,
+        "held_out_correct": 1982,
+        "held_out_total": 2000,
+        "lf4_is_lower": true,
+        "overlap": null,
+        "threshold": 0.30351386202450037
+      },
+      "S2": {
+        "held_out_accuracy": 0.84,
+        "held_out_correct": 1680,
+        "held_out_total": 2000,
+        "lf4_is_lower": true,
+        "overlap": [
+          61.0,
+          82.0
+        ],
+        "threshold": 68.5
+      },
+      "delta": {
+        "held_out_accuracy": 0.724,
+        "held_out_correct": 1448,
+        "held_out_total": 2000,
+        "lf4_is_lower": false,
+        "overlap": [
+          0.0,
+          0.06944444444444445
+        ],
+        "threshold": 0.013888888888888885
+      },
+      "early": {
+        "held_out_accuracy": 0.9945,
+        "held_out_correct": 1989,
+        "held_out_total": 2000,
+        "lf4_is_lower": true,
+        "overlap": null,
+        "threshold": 0.05208333333333333
+      },
+      "late": {
+        "held_out_accuracy": 0.9245,
+        "held_out_correct": 1849,
+        "held_out_total": 2000,
+        "lf4_is_lower": true,
+        "overlap": [
+          0.06944444444444445,
+          0.09375
+        ],
+        "threshold": 0.08333333333333333
+      }
+    }
+  },
+  "eye_inside": {
+    "K0": {
+      "16": {
+        "E8": false,
+        "S2": true,
+        "delta": true,
+        "early": false,
+        "late": false
+      },
+      "32": {
+        "E8": false,
+        "S2": false,
+        "delta": false,
+        "early": false,
+        "late": false
+      },
+      "8": {
+        "E8": false,
+        "S2": true,
+        "delta": true,
+        "early": false,
+        "late": true
+      }
+    },
+    "LF4-TC6": {
+      "16": {
+        "E8": true,
+        "S2": true,
+        "delta": true,
+        "early": true,
+        "late": true
+      },
+      "32": {
+        "E8": true,
+        "S2": true,
+        "delta": true,
+        "early": false,
+        "late": true
+      },
+      "8": {
+        "E8": true,
+        "S2": true,
+        "delta": true,
+        "early": true,
+        "late": true
+      }
+    }
+  },
+  "eye_published": {
+    "E8": 0.227,
+    "S2": 66,
+    "delta": 0.04861111111111111,
+    "early": 0.027777777777777776,
+    "late": 0.0763888888888889
+  },
+  "families": {
+    "K0": {
+      "16": {
+        "E8": [
+          0.3494449583718779,
+          0.4161255411255411,
+          0.4803552769070011
+        ],
+        "S2": [
+          65.0,
+          78.5,
+          96.5
+        ],
+        "delta": [
+          -0.03819444444444444,
+          0.013888888888888881,
+          0.05208333333333334
+        ],
+        "early": [
+          0.06944444444444445,
+          0.10416666666666667,
+          0.14583333333333334
+        ],
+        "late": [
+          0.0798611111111111,
+          0.11458333333333333,
+          0.15625
+        ]
+      },
+      "32": {
+        "E8": [
+          0.36552845528455286,
+          0.4140394088669951,
+          0.46354166666666663
+        ],
+        "S2": [
+          67.0,
+          78.5,
+          91.0
+        ],
+        "delta": [
+          -0.02430555555555556,
+          0.013888888888888881,
+          0.04513888888888889
+        ],
+        "early": [
+          0.0763888888888889,
+          0.10416666666666667,
+          0.13194444444444445
+        ],
+        "late": [
+          0.09027777777777778,
+          0.1111111111111111,
+          0.14583333333333334
+        ]
+      },
+      "8": {
+        "E8": [
+          0.32447817836812143,
+          0.4143010752688172,
+          0.515251572327044
+        ],
+        "S2": [
+          61.0,
+          79.0,
+          102.5
+        ],
+        "delta": [
+          -0.04861111111111112,
+          0.013888888888888881,
+          0.06944444444444445
+        ],
+        "early": [
+          0.0625,
+          0.10416666666666666,
+          0.16319444444444445
+        ],
+        "late": [
+          0.06944444444444445,
+          0.11458333333333334,
+          0.18055555555555558
+        ]
+      }
+    },
+    "LF4-TC6": {
+      "16": {
+        "E8": [
+          0.1111111111111111,
+          0.1827565270188221,
+          0.27285166940339356
+        ],
+        "S2": [
+          54.0,
+          61.5,
+          72.5
+        ],
+        "delta": [
+          0.013888888888888888,
+          0.034722222222222224,
+          0.06597222222222222
+        ],
+        "early": [
+          0.003472222222222222,
+          0.013888888888888888,
+          0.034722222222222224
+        ],
+        "late": [
+          0.034722222222222224,
+          0.05555555555555555,
+          0.08680555555555555
+        ]
+      },
+      "32": {
+        "E8": [
+          0.13534278959810875,
+          0.1827565270188221,
+          0.24285714285714285
+        ],
+        "S2": [
+          54.0,
+          61.5,
+          71.0
+        ],
+        "delta": [
+          0.013888888888888888,
+          0.034722222222222224,
+          0.05555555555555555
+        ],
+        "early": [
+          0.006944444444444444,
+          0.013888888888888888,
+          0.020833333333333332
+        ],
+        "late": [
+          0.041666666666666664,
+          0.05555555555555555,
+          0.0763888888888889
+        ]
+      },
+      "8": {
+        "E8": [
+          0.1,
+          0.18518518518518517,
+          0.2907250470809793
+        ],
+        "S2": [
+          50.5,
+          61.5,
+          82.0
+        ],
+        "delta": [
+          0.0,
+          0.034722222222222224,
+          0.0763888888888889
+        ],
+        "early": [
+          0.0,
+          0.013888888888888888,
+          0.04513888888888889
+        ],
+        "late": [
+          0.024305555555555552,
+          0.05555555555555555,
+          0.09375
+        ]
+      }
+    }
+  },
+  "quantiles": "nearest rank",
+  "resamples_per_family_and_size": 2000,
+  "sampling": "whole groups with replacement, equal EN/FI per cohort",
+  "seed": 56420261030,
+  "split": "first 1000 train, last 1000 test; equal class weights",
+  "verdict": "SEPARATES_BY_16"
+}
