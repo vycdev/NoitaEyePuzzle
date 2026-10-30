@@ -1,5 +1,5 @@
 | Step | Tier | Result | Evidence |
 |---|---|---|---|
-| 481 | 1 | INCOMPLETE preparation: six of 52 original stages recounted; no pilot, scientific freeze or independent stop verdict. | notes/KEY_SOURCE_GRID_INDEPENDENT_RECOUNT_20261030.md |
+| 481 | 1 | Independent 52-stage count/selection/FAILED_CONTROL recount agrees; pre-pilot control/comparator ordering incomplete, so protocol compliance is not claimed. | notes/KEY_SOURCE_GRID_INDEPENDENT_RECOUNT_20261030.md |
 
-Independent reducers agreed on 496 original and null carriers across the coarse stage and one calibration candidate, representing 24 source groups. The required end-to-end control suite and complete 52-stage reconstruction remain unfinished, so the producer's failed pilot control remains an unverified historical report in this lane.
+The recount covers 1,000 originals and 1,000 null carriers from 176 groups, reproduces all three chosen cells and the failed reference control, and rebuilds byte identically. A post-seal producer comparison found no discrepancies, but some required pre-pilot corruption checks and the semantic comparator were not completed before the pilot, and graph discovery and null-law mixing remain shared or unproved.

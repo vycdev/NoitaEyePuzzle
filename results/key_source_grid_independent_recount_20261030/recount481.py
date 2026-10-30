@@ -73,13 +73,13 @@ def readstage(stage):
         thresholds={'passages':18,'extras':13,'max_offsets':4,'closures':69,'noncommuting':119,'triangle_agreements':25}
         hits={k:b[k]>=v for k,v in thresholds.items()}; hits['closures'] &= b['closure_status']!='UNKNOWN'; hits['triangle_agreements'] &= b['triangle_failures']==0
         assert hits==b['hits'] and all(hits.values())==b['joint']
-        rows.append(dict(stage=stage,id=a['id'],trial=a['trial'],language=a['language'],key=j['key_level'],path=j['source_path'],dose=j['dose'],null=null,S2=s,E8=v,events=e,risk=q,shared_floor={k:b[k] for k in thresholds},closure_status=b['closure_status'],triangle_failures=b['triangle_failures'],hits=hits,joint=all(hits.values()),corner=(v is not None and v<=.227 and 55<=s<=80 and all(hits.values()))))
+        rows.append(dict(S=a['S'],H=a['H'],stage=stage,id=a['id'],trial=a['trial'],language=a['language'],key=j['key_level'],path=j['source_path'],dose=j['dose'],null=null,S2=s,E8=v,events=e,risk=q,shared_floor={k:b[k] for k in thresholds},closure_status=b['closure_status'],triangle_failures=b['triangle_failures'],hits=hits,joint=all(hits.values()),corner=(v is not None and v<=.227 and 55<=s<=80 and all(hits.values()))))
     assert len(seen)==2*len(jobs)
     return rows
 
-def select(rows):
+def select(rows, candidates=10):
     choices=[]; obs=[]
-    for i in range(10):
+    for i in range(candidates):
         lo,hi=0.,1.; tests=[]
         for j in range(5):
             v=[r for r in rows if r['stage']==f'cal_{i}_{j}' and not r['null']]
@@ -98,6 +98,33 @@ def select(rows):
         if valid:
             t=min(valid,key=lambda z:(abs(z['median']-67),z['dose'])); choices.append({k:t[k] for k in ('candidate','key','path','dose','median','first','last')})
     return obs,choices
+
+def select_independent(rows, candidates=10):
+    # Separately structured decision reducer consumes only identity, dose and S2.
+    selected=[]
+    for i in range(candidates):
+        eligible=[]; lower=0.; upper=1.; identity=None
+        for j in range(5):
+            group=[(r['trial'],r['key'],r['path'],r['dose'],r['S2']) for r in rows if r['stage']==f'cal_{i}_{j}' and not r['null']]
+            assert len(group)==16
+            trials=[x[0] for x in group]
+            if identity is None: identity=trials
+            assert trials==identity and len(set(trials))==16
+            dose=group[0][3]; assert all(x[3]==dose for x in group)
+            assert dose==(1 if j==0 else (lower+upper)/2)
+            vals=[x[4] for x in group]; mid=med(vals); first=med(vals[:8]); last=med(vals[8:])
+            if j:
+                if mid>67: lower=dose
+                else: upper=dose
+            if 0<dose and 55<=mid<=80 and 45<=first<=95 and 45<=last<=95:
+                eligible.append((abs(mid-67),dose,group[0][1],group[0][2],mid,first,last))
+        if eligible:
+            _,dose,key,path,mid,first,last=min(eligible)
+            selected.append(dict(candidate=i,key=key,path=path,dose=dose,median=mid,first=first,last=last))
+    return selected
+
+def pilot_stop(nat, cells):
+    return 'FAILED_CONTROL' if nat is None or not .33<=nat<=.60 or any(x is None or not 45<=x<=95 for x in cells) else 'PILOT_PASS'
 
 def aggregate(rows):
     out={}; rng=np.random.default_rng(481000001)
@@ -119,20 +146,35 @@ def aggregate(rows):
 
 def main():
     mode=sys.argv[1]
-    if mode != 'prep': raise SystemExit('BLOCKED: complete and freeze all required pre-pilot controls first')
+    if mode not in ('prep','pilot','full'): raise SystemExit('invalid mode')
+    if mode in ('pilot','full'):
+        freeze=json.loads((HERE/'FREEZE_481.json').read_text())
+        for name,sha in freeze['code_sha256'].items(): assert digest(HERE/name)==sha
     selftest(); verify_closure(); stages=C['stages'] if mode=='full' else (['coarse']+[f'cal_0_{j}' for j in range(5)]+(['pilot'] if mode=='pilot' else []))
     rows=[]; t=time.monotonic()
     for stage in stages:
         rows.extend(readstage(stage)); print(stage,len(rows),round(time.monotonic()-t,2),flush=True)
     if mode=='full':
-        obs,choices=select(rows); agg=aggregate(rows)
-        nat=agg['pilot/NAT']; stop='FAILED_CONTROL' if not .33<=nat['E8']<=.60 or any(not 45<=agg['pilot/'+f"{x['key']}_{x['path']}_{x['dose']}"]['S2']<=95 for x in choices[:3]) else 'PILOT_PASS'
+        obs,choices=select(rows); assert choices==select_independent(rows); agg=aggregate(rows)
+        nat=agg['pilot/NAT']; stop=pilot_stop(nat['E8'],[agg['pilot/'+f"{x['key']}_{x['path']}_{x['dose']}"]['S2'] for x in choices[:3]])
+        assert len(rows)==2000 and sum(not r['null'] for r in rows)==1000
+        groups={r['trial'] for r in rows}; assert len(groups)==176
+        assert len({r['trial'] for r in rows if r['stage']=='coarse'})==8
+        assert len({r['trial'] for r in rows if r['stage'].startswith('cal_')})==160
+        assert len({r['trial'] for r in rows if r['stage']=='pilot'})==8
+        assert len(choices)>=3
         result=dict(rows=rows,calibration=obs,eligible=choices,retained=choices[:3],aggregate=agg,authoritative_stop=stop,stage4='NOT_RUN',bootstrap='independent seed 481000001; 4000 language-stratified whole-group resamples per measure')
         (HERE/'generated'/'measurements.json').write_text(json.dumps(result,sort_keys=True,indent=2)+'\n')
     if mode=='prep':
         (HERE/'generated'/'preparation_rows.json').write_text(json.dumps(rows,sort_keys=True,indent=2)+'\n')
     if mode=='pilot':
-        projection=aggregate(rows)
-        (HERE/'generated'/'pilot_projection.json').write_text(json.dumps(projection,sort_keys=True,indent=2)+'\n')
+        observations,choices=select(rows,1); assert choices==select_independent(rows,1)
+        included=[r for r in rows if r['stage']=='pilot' or r['stage'].startswith('cal_0_') or (r['stage']=='coarse' and r['id'] in ('K0_SUF_0','K0_SUF_0_NULL'))]
+        projection=aggregate(included)
+        elapsed=time.monotonic()-t
+        estimate=2*(elapsed*2000/len(included)+30)
+        assert estimate<10800-900
+        out=dict(calibration=observations,selection=choices,aggregate=projection,elapsed=elapsed,twice_projected_seconds=estimate,included_carriers=len(included))
+        (HERE/'generated'/'pilot_projection.json').write_text(json.dumps(out,sort_keys=True,indent=2)+'\n')
     print('elapsed',time.monotonic()-t)
 if __name__=='__main__': main()

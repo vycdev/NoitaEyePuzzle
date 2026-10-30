@@ -1,0 +1,46 @@
+{
+  "full_and_rebuild_match": true,
+  "full_seconds": 109.21336970792618,
+  "pilot_seconds": 15.095434042043053,
+  "postseal_comparison": {
+    "checks": 819,
+    "coarse_OR0_minus_K0": {
+      "FULL_1": 76.0,
+      "SUF_0": 374.0,
+      "SUF_0.25": 311.5,
+      "SUF_0.5": 238.0,
+      "SUF_1": 160.5
+    },
+    "coarse_suf_endpoint_changes": {
+      "K0": -45.5,
+      "OR0": -259.0,
+      "OR2": -155.5,
+      "OR4": -68.0
+    },
+    "discrepancies": [],
+    "doubles": 0,
+    "method": "post-seal supplementary audit; independent bootstrap seed 481000002",
+    "null_histogram_mismatches": 0,
+    "power": {
+      "independent_mean_bootstrap95": [
+        -0.48123696289058876,
+        -0.2238475781624743
+      ],
+      "paired_mean_E8_shift": -0.35626157558247024,
+      "paired_median_E8_shift": -0.40412615459406903,
+      "passes": true
+    },
+    "producer_verdict": {
+      "main_groups_per_cell": 0,
+      "readable_unknown_text": false,
+      "reason": "Fresh K0-NAT E8 median0.3250536864710093 falls below frozen[0.33,0.60] window; all selected S2 controls pass; no retuning",
+      "stage_reached": 3,
+      "verdict": "FAILED_CONTROL"
+    },
+    "selection_receipt_type": "dict"
+  },
+  "process_caveat": "Frozen comparator inventories receipts; the 805+ semantic producer comparisons and power resampling were authored after the seal and inspection of producer table shape.",
+  "rebuild_seconds": 99.82494149997365,
+  "twice_projected_seconds": 311.5905673673842,
+  "utc": "2026-10-30T04:35:25.206005+00:00"
+}
