@@ -1,0 +1,80 @@
+{
+  "step": 511,
+  "lane": 3,
+  "start_utc": "2026-10-30T05:20:02+00:00",
+  "cap_seconds": 14400,
+  "clock": "UTC elapsed charged as awake on owner-described never-sleeping Mac",
+  "workers": 1,
+  "synthetic_only": true,
+  "eye_facts": {
+    "S2": 66,
+    "opportunities": 1152,
+    "early_1_4": [
+      4,
+      144
+    ],
+    "early_5_8": [
+      11,
+      144
+    ],
+    "E8_threshold": 0.227,
+    "run": 13,
+    "six_floor_thresholds": [
+      18,
+      13,
+      4,
+      69,
+      119,
+      25
+    ]
+  },
+  "owned_paths": [
+    "notes/PRIME_DEGREE_GROUP_REGISTERS_20261030.md",
+    "notes/pending/step511_IDEAS_ROWS.md",
+    "results/prime_degree_group_registers_20261030/"
+  ],
+  "forbidden_paths": [
+    "scratch/",
+    "results/marathon29_rising_onset_20261030/",
+    "running steps510,501,502,503"
+  ],
+  "verdicts": {
+    "REACHABLE": "exact S2>=40 per1152 AND (E8<=.30 OR occupancy5-8>1-4), universal no-double",
+    "SOLVABLE_EXCLUDED": "requires certified global maxima over all permitted keys and specified sources, no cell reachable",
+    "SOLVER_INVALID": "any exact versus direct simulation disagreement beyond predeclared Monte Carlo error: stop",
+    "PILOT_STOP": "noncommutation floor separation or S2 gap>=2SE fails: no main",
+    "CANDIDATE": "six-floor joint rate>=K0, S2 in[45,95], (E8<=.227 OR rising occupancy), matched null does not reach",
+    "PARTIAL": "S2 or onset hit but not both",
+    "NULL_REACHES": "matched protected-block null reaches original criterion",
+    "NONE": "remaining cases",
+    "THEOREM_FALSE": "a requested universal theorem or premise is refuted; no weight move"
+  },
+  "weights": {
+    "SOLVABLE_EXCLUDED": {
+      "Hidden": -1,
+      "Single-83": -1,
+      "Letter-dependent": 2
+    },
+    "CANDIDATE": {
+      "Hidden": 3,
+      "Letter-dependent": -2,
+      "Unknown": -1
+    },
+    "PARTIAL": {
+      "Hidden": 1,
+      "Letter-dependent": -1
+    },
+    "NONE/NULL_REACHES": {
+      "Hidden": -1,
+      "Letter-dependent": 1
+    }
+  },
+  "relative_state_correction": "d=g_a^-1 g_b closes as d_next=h_a^-1 d h_b; sigma=g_b g_a^-1 generally does not close alone",
+  "source_policy": "Pin490 naturalK and public book identity; distinguish empirical complete pair-path law from independent pair marginals and duration-only surrogate; no universal maximum inferred from sampled keys.",
+  "mc": {
+    "forks_per_group": 2000,
+    "seed": 511000001,
+    "acceptance": "all lag expectations within 6 binomial standard errors plus 1/n; deterministic pathwise relative/physical equality required"
+  },
+  "cell_selection": "At most two reachable cells; freeze exact key construction, sources, pilot and finalizer before generating pilots; no main if pilot stop"
+}

@@ -1,0 +1,11 @@
+{
+  "REACHABLE": "exact S2>=40 per1152 AND (E8<=.30 OR occupancy5-8>1-4), universal no-double",
+  "SOLVABLE_EXCLUDED": "requires certified global maxima over all permitted keys and specified sources, no cell reachable",
+  "SOLVER_INVALID": "any exact versus direct simulation disagreement beyond predeclared Monte Carlo error: stop",
+  "PILOT_STOP": "noncommutation floor separation or S2 gap>=2SE fails: no main",
+  "CANDIDATE": "six-floor joint rate>=K0, S2 in[45,95], (E8<=.227 OR rising occupancy), matched null does not reach",
+  "PARTIAL": "S2 or onset hit but not both",
+  "NULL_REACHES": "matched protected-block null reaches original criterion",
+  "NONE": "remaining cases",
+  "THEOREM_FALSE": "a requested universal theorem or premise is refuted; no weight move"
+}

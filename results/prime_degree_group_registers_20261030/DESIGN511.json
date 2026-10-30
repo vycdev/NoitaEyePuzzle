@@ -1,0 +1,29 @@
+{
+  "S2_band": [
+    45,
+    95
+  ],
+  "arms": [
+    "K0",
+    "D83_majority"
+  ],
+  "exact_menu_limitation": true,
+  "main_base": 511100000,
+  "main_n": 32,
+  "null_reach": "joint rate>=freshK0 and (S2 band OR onset); require >=1 original joint hit",
+  "onset": "median E8<=.227 OR median occupancy5-8>median occupancy1-4",
+  "pilot_base": 511010000,
+  "pilot_gate": "paired exact two-sided noncommuting-count sign-flip p<=.05 AND abs mean count gap>=2 whole-group SE AND abs mean S2 gap>=2 whole-group SE; one independent K0 positive must hit119 noncommutations; two-sided gaps are sensitivity tests, not candidate-direction evidence",
+  "pilot_n": 16,
+  "positive_trial": 511090000,
+  "selection": [
+    "D83_majority"
+  ],
+  "source": "unchanged475 TB3/A+BE3 public-book generator; EDIT_NAMESPACE511000000; fixed cell per alphabet, fresh initial group state and label permutation",
+  "verdict_order": [
+    "CANDIDATE",
+    "PARTIAL",
+    "NULL_REACHES",
+    "NONE"
+  ]
+}
