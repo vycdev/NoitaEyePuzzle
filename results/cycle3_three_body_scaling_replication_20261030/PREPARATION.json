@@ -1,0 +1,132 @@
+{
+  "barrier": {
+    "counts": {
+      "SAT": 108,
+      "UNSAT_UNCERTIFIED": 148
+    },
+    "keys": 600,
+    "packets": 256
+  },
+  "controls": [
+    {
+      "build_s": 1.2439666669815779,
+      "clauses": 617766,
+      "extract_s": 0.01410124998074025,
+      "load_s": 0.6030767919728532,
+      "output_hash": {
+        "bytes": 1737,
+        "sha256": "a69acaeb801d979878a9514637f7960000cd5f22250fd2672bf5067e6783b0c8"
+      },
+      "packet_hash": {
+        "bytes": 2973,
+        "sha256": "3370445adbc25a66d7623798f35bd40942453f7cb9b6dcae18cc286bb6f38b82"
+      },
+      "process_s": 1.9645897910231724,
+      "solver_s": 0.0025267080636695027,
+      "stats": {
+        "conflicts": 0,
+        "decisions": 0,
+        "propagations": 66990,
+        "restarts": 0
+      },
+      "status": "SAT",
+      "tag": "control_16",
+      "variables": 66990,
+      "verification": "VALID",
+      "verify_s": 0.002677333075553179
+    },
+    {
+      "build_s": 0.7761675829533488,
+      "clauses": 372086,
+      "extract_s": 5.830079317092896e-07,
+      "load_s": 0.3530332079390064,
+      "output_hash": {
+        "bytes": 357,
+        "sha256": "f69aab0ee9cface62877f6007a8951eace5385d125bc6913f9b2dfcdf72442e5"
+      },
+      "packet_hash": {
+        "bytes": 1776,
+        "sha256": "00e664e3793fa5d2871cc6fa0d8a2ac284ebe50c8c682e059fc2b44524a5d85d"
+      },
+      "process_s": 1.1925842079799622,
+      "solver_s": 0.0002755840541794896,
+      "stats": {
+        "conflicts": 0,
+        "decisions": 0,
+        "propagations": 40516,
+        "restarts": 0
+      },
+      "status": "UNSAT_UNCERTIFIED",
+      "tag": "contradict_16",
+      "variables": 41694,
+      "verification": "UNSAT_UNCERTIFIED",
+      "verify_s": 0.0004484590608626604
+    },
+    {
+      "build_s": 4.254703082959168,
+      "clauses": 1923123,
+      "extract_s": 0.03145345801021904,
+      "load_s": 1.771339250029996,
+      "output_hash": {
+        "bytes": 2391,
+        "sha256": "ebec384d028fb60f31652944b2a63b6490b04894313b15c5db3a30a23afda72e"
+      },
+      "packet_hash": {
+        "bytes": 3064,
+        "sha256": "7e5de2b8208f4345a94106d0c3dd0460f308366277512a919bf00af2976c5e09"
+      },
+      "process_s": 6.307784833014011,
+      "solver_s": 0.00691283296328038,
+      "stats": {
+        "conflicts": 0,
+        "decisions": 0,
+        "propagations": 148365,
+        "restarts": 0
+      },
+      "status": "SAT",
+      "tag": "control_24",
+      "variables": 148365,
+      "verification": "VALID",
+      "verify_s": 0.0031438330188393593
+    },
+    {
+      "build_s": 3.5151589579181746,
+      "clauses": 1318694,
+      "extract_s": 5.00003807246685e-07,
+      "load_s": 1.2961822919314727,
+      "output_hash": {
+        "bytes": 356,
+        "sha256": "e0c7d1060ee52aa6daa30bcf6b508221c222c1689d2bf20e518d0bddaf19e852"
+      },
+      "packet_hash": {
+        "bytes": 1844,
+        "sha256": "3250a0ded135fd792f3f09da27f9ad6e4f839427e909299795867c7256f93a1e"
+      },
+      "process_s": 4.976769375032745,
+      "solver_s": 0.000224500079639256,
+      "stats": {
+        "conflicts": 0,
+        "decisions": 0,
+        "propagations": 96383,
+        "restarts": 0
+      },
+      "status": "UNSAT_UNCERTIFIED",
+      "tag": "contradict_24",
+      "variables": 104326,
+      "verification": "UNSAT_UNCERTIFIED",
+      "verify_s": 0.0005438330117613077
+    }
+  ],
+  "elapsed_s": 30.104117124923505,
+  "rehearsal": {
+    "missing_duplicate_truncated_invalid_rehashed_status_timing_count": "REJECTED",
+    "real_statuses": [
+      "SAT",
+      "UNKNOWN_SEARCH",
+      "BUILD_OR_LOAD_LIMIT",
+      "ERROR",
+      "UNSAT_UNCERTIFIED"
+    ],
+    "twelve_row_report_rebuild": "PASS"
+  }
+}
