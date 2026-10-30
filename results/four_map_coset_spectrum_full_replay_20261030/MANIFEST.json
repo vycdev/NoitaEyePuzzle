@@ -1,0 +1,82 @@
+{
+  "commands": [
+    "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 /Users/vycdev/eyeloop/venv/bin/python results/four_map_coset_spectrum_full_replay_20261030/replay591.py controls",
+    "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 /Users/vycdev/eyeloop/venv/bin/python results/four_map_coset_spectrum_full_replay_20261030/pilot591.py",
+    "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 /Users/vycdev/eyeloop/venv/bin/python results/four_map_coset_spectrum_full_replay_20261030/replay591.py target results/four_map_coset_spectrum_full_replay_20261030/generated/first",
+    "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 /Users/vycdev/eyeloop/venv/bin/python results/four_map_coset_spectrum_full_replay_20261030/replay591.py target results/four_map_coset_spectrum_full_replay_20261030/generated/rebuild",
+    "mkdir -p results/four_map_coset_spectrum_full_replay_20261030/generated/finite_rebuild && cp results/four_map_coset_spectrum_full_replay_20261030/replay591.py results/four_map_coset_spectrum_full_replay_20261030/generated/finite_rebuild/replay591.py && OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 /Users/vycdev/eyeloop/venv/bin/python results/four_map_coset_spectrum_full_replay_20261030/generated/finite_rebuild/replay591.py controls"
+  ],
+  "files": [
+    {
+      "bytes": 1463,
+      "path": "generated/finite_rebuild/CONTROLS.json",
+      "sha256": "bc871928895bb460958383c2318a73440c7636b89453cfe507532a420e368e66"
+    },
+    {
+      "bytes": 2692,
+      "path": "generated/finite_rebuild/generated/pilot.json",
+      "sha256": "7ba731c1bec078a01761a266322e530f8149dc3d86c06a153117e6f019d7f291"
+    },
+    {
+      "bytes": 657,
+      "path": "generated/finite_rebuild/generated/route.json",
+      "sha256": "1626c698ca46662c2780df34ef0d700dca2038e0ed5c421e6b5f63684355d81f"
+    },
+    {
+      "bytes": 11513,
+      "path": "generated/finite_rebuild/replay591.py",
+      "sha256": "7cb1e4ee1006c94791a99c0da04a4edda5ad8f1aca04c73d3cdf4dd7e709679b"
+    },
+    {
+      "bytes": 241,
+      "path": "generated/first/COMPARISON.json",
+      "sha256": "d420925491835df5f05588b14dcd0e68fbfe8f66f6205a3dad68c6e7c286a421"
+    },
+    {
+      "bytes": 5642,
+      "path": "generated/first/PROJECTION.json",
+      "sha256": "cdd24cdb41785c41abb23a76af40b5bc53c7132bc686d793c8d7ce90468d8f28"
+    },
+    {
+      "bytes": 14377,
+      "path": "generated/first/SPECTRA.json",
+      "sha256": "2b31b8a63eff67b5c4493b57b79411e3a42efaa32c4710fa5e3afbdf1ef9fe0b"
+    },
+    {
+      "bytes": 2692,
+      "path": "generated/pilot.json",
+      "sha256": "7ba731c1bec078a01761a266322e530f8149dc3d86c06a153117e6f019d7f291"
+    },
+    {
+      "bytes": 3662,
+      "path": "generated/pilot_route/mock.json",
+      "sha256": "32dc60fc89ed9dfa206649bfcddce13e7143825e0984d7556c5340c108c56438"
+    },
+    {
+      "bytes": 5818,
+      "path": "generated/pilot_route/output.json",
+      "sha256": "10da30fcc6b3b8b1e0525b1e3821a809204360a93c1817b33b625cd5f7daab78"
+    },
+    {
+      "bytes": 241,
+      "path": "generated/rebuild/COMPARISON.json",
+      "sha256": "d420925491835df5f05588b14dcd0e68fbfe8f66f6205a3dad68c6e7c286a421"
+    },
+    {
+      "bytes": 5642,
+      "path": "generated/rebuild/PROJECTION.json",
+      "sha256": "cdd24cdb41785c41abb23a76af40b5bc53c7132bc686d793c8d7ce90468d8f28"
+    },
+    {
+      "bytes": 14377,
+      "path": "generated/rebuild/SPECTRA.json",
+      "sha256": "2b31b8a63eff67b5c4493b57b79411e3a42efaa32c4710fa5e3afbdf1ef9fe0b"
+    },
+    {
+      "bytes": 657,
+      "path": "generated/route.json",
+      "sha256": "1626c698ca46662c2780df34ef0d700dca2038e0ed5c421e6b5f63684355d81f"
+    }
+  ],
+  "note": "Timings and bytecode vary by run; compare numerical fields after removing elapsed timing fields."
+}

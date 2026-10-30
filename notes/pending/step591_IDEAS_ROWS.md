@@ -1,0 +1,3 @@
+| 591 | Tier 1 | Original-arrow four-map coset spectrum replication | FULL_SPECTRUM_AGREES: 83/83 arrows, 13/13 spectra, 91/91 historical witnesses; 0 finite false rejections. General and single-83 local tests UNRESOLVED. | Local compatibility is necessary only; no new global conclusion, exclusion, readable text or recovery credit. [Report](../FOUR_MAP_COSET_SPECTRUM_FULL_REPLAY_20261030.md) |
+
+The original four maps confirm all thirteen previously reported component spectra, including the two singleton arrows missing from the earlier independent replay. Every component admits an 83-cycle length, which leaves both local tests unresolved and does not establish a global key.
