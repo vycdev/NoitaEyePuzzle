@@ -14608,3 +14608,12 @@ The census reproduces the exposed recurrent occupancy counts, and deleting the E
 | Tier 1 | Step 499 independent tiny-catalogue preparation | PARTIAL: specified pilot requires an N7 null from twelve cases, but both nulls are N6 and both N7 cases are plants; main census NOT_RUN. | Twelve synthetic packets regenerated; N4 unpruned oracle agrees on 60 decodes and an impossible fixture; ambient-centre fixture exposes four tied zero-source maxima. | No class, mass, posterior or centre comparison of actual catalogues; no N11 or gate inference. |
 
 The requested pilot cannot be completed with the specified twelve inputs because none is an N7 null. Preliminary independent physical and centre checks are recorded, but no actual catalogue was completed or compared.
+
+
+<!-- step483 delivery fold sha256:6394561c63a9afa176846894a3fa127139375330ea803260b5b617729ed65e3a path:notes/pending/step500_IDEAS_ROWS.md -->
+
+## Step483 received administrative handoff: step500_IDEAS_ROWS.md
+
+| 500 | Tier 1 | Independent repeat-coverage calibration recount | PARTIAL / retrospective FAILED_CONTROL/PILOT_STOP | Independent 2,079-packet arithmetic reproduces rank 96, cutoff 97, 17 exceedances and repair 421; full scan rebuild matches. Preparation did not freeze or test the real comparison path and seed regeneration before historical exposure, so this is exploratory and cannot claim COMPLETE_RECOUNT; ESTIMATOR_INVALID and no-Eye stop remain binding. |
+
+The independent arithmetic reproduced the failed calibration and both pilot tables, including the false-extension diagnostic. The required pre-census control was incomplete, so the result is a partial recount rather than a fully controlled confirmation.

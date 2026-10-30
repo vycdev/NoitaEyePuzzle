@@ -1,3 +1,0 @@
-| 500 | Tier 1 | Independent repeat-coverage calibration recount | PARTIAL / retrospective FAILED_CONTROL/PILOT_STOP | Independent 2,079-packet arithmetic reproduces rank 96, cutoff 97, 17 exceedances and repair 421; full scan rebuild matches. Preparation did not freeze or test the real comparison path and seed regeneration before historical exposure, so this is exploratory and cannot claim COMPLETE_RECOUNT; ESTIMATOR_INVALID and no-Eye stop remain binding. |
-
-The independent arithmetic reproduced the failed calibration and both pilot tables, including the false-extension diagnostic. The required pre-census control was incomplete, so the result is a partial recount rather than a fully controlled confirmation.
