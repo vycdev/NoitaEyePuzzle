@@ -1,0 +1,38 @@
+[
+  {
+    "case": "unequal body hand expectation",
+    "first_result": "FAIL: expected -5/6 but both independent counters returned 79",
+    "diagnosis": "hand expectation was wrong: body lengths 2,2,2, cross-pair symbol dot products sum to 3, so 2*(83*3-12)/6 = 79",
+    "repair": "replace fixture expectation; one fix and rerun"
+  },
+  {
+    "case": "wrong E/W role mutant",
+    "first_result": "FAIL: fixture gave equal correlations after role swap",
+    "diagnosis": "weak symmetric fixture, not a counter mismatch",
+    "repair": "use deterministic asymmetric histogram fixture; one fix and rerun"
+  },
+  {
+    "case": "deletion-weight mutant assertion",
+    "first_result": "FAIL: exact float comparison to 1",
+    "diagnosis": "weighted sum roundoff, not a change in rank",
+    "repair": "use 1e-12 numerical tolerance; one fix and rerun"
+  },
+  {
+    "case": "consumer bootstrap runtime",
+    "first_result": "interrupted after approximately one minute, original implementation repeatedly sorted full arrays",
+    "diagnosis": "performance issue, not completed control; no actual census data used",
+    "repair": "exact additive per-book below/equal and denominator aggregates for q; full 2000-draw rehearsal rerun"
+  },
+  {
+    "case": "independent Markdown rebuild",
+    "first_result": "FAIL: identical canonical JSON mappings rendered in different key order",
+    "diagnosis": "JSON file uses sorted keys, independently generated mapping uses insertion order; numeric tables agree",
+    "repair": "sort keys in canonical renderer input; one formatting fix and rerun"
+  },
+  {
+    "case": "allocation versus equal-book reversal instrument",
+    "first_result": "pre-pilot fixture checked allocation below 0.5 and equal-book exactly 0.5, not a strict reversal",
+    "diagnosis": "control coverage gap discovered after census; earlier pilot order cannot be restored",
+    "repair": "strict reversal fixture added and full-size 2000-draw harness rerun; report post-census control ordering limitation"
+  }
+]

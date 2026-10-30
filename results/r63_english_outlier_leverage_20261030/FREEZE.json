@@ -1,0 +1,31 @@
+{
+  "stage": "before controls and pilot",
+  "analysis": [
+    {
+      "arm": "R_6_3",
+      "coordinate": "C6",
+      "target": 32.51
+    },
+    {
+      "arm": "K0",
+      "coordinate": "EW_bc",
+      "target": -0.025
+    }
+  ],
+  "strata": [
+    "all",
+    "en",
+    "fi"
+  ],
+  "selection": [
+    "overall",
+    "own arm corner"
+  ],
+  "rank": "(below + equal/2)/defined weighted mass",
+  "bands": "weighted nearest rank at .025 and .975; equality inside; retain infinities and omit missing",
+  "weights": "allocation; pooled equal language and equal retained books within language, with each source block weighted 1/(2 B_l n_b) before corner and defined-value conditioning; language scope equal books",
+  "bootstrap": "2000 whole source blocks within original language/book strata, preserve pairing and reselect each corner",
+  "seed": 66820261030,
+  "no_depth_or_verdict": true,
+  "source": "authenticated 644 exposed cohort; original paired arms, public pinned books; not independent confirmation"
+}
