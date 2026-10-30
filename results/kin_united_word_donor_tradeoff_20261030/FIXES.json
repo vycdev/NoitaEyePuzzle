@@ -1,0 +1,30 @@
+{
+  "fixes": [
+    {
+      "bug": "slow_final_pair_multiple_spaces",
+      "failure": "FAILURE_controls_1793352887.json",
+      "diagnostic": "generated/language_bug_diagnostic2.json",
+      "scope": "Independent slow checker omitted adjacent nonempty complete tokens separated by more than one SPACE. Frozen final-token pair denominator includes all adjacent nonempty complete tokens. Fast implementation already followed law.",
+      "fix": "Remove one-character separator filter only from final-token-pair oracle; donor occurrence pair matching remains exact.",
+      "attempts_allowed": 1,
+      "rerun": "All current-code controls before pilot; no pilot drawn.",
+      "utc": "2026-10-30T09:36:00.622583+00:00"
+    },
+    {
+      "bug": "Python_literal_closure_runtime",
+      "interrupted_attempt": "generated/controls_attempt_1793352960/",
+      "completed_rows_before_own_controller_interrupt": 22,
+      "diagnosis": "Explicit Python path traversal became impractically slow at a1084-edge graph under the unchanged20M-node cap; own controller interrupted using its exec session, preserved packets and progress. No PASS and no pilot.",
+      "fix": "Independent task-owned compiled literal graph oracle with finite83-label loops and explicit DFS stack; same ordering/cap/status. Fast triangle reducer indexes closing edges; literal oracle enumerates them. Python prototype remains for tiny crosscheck. No source or metric law changes.",
+      "rerun": "Full fresh controls, all source/physical/archive/branch checks; no stale seal.",
+      "utc": "2026-10-30T09:42:12.697546+00:00"
+    },
+    {
+      "bug": "censored_closure_numeric_contrast",
+      "detected": "Pre-pilot reporting audit, no retained pilot/main draw.",
+      "scope": "AT_LEAST and UNKNOWN closure observations are lower bounds, not exact cycle counts; floor tri-state handling already correct.",
+      "fix": "Exact closure-count contrasts now exclude censored observations, retaining their lower bounds/status and missing/unknown identifiers separately. All source/physical metrics and floor laws unchanged. Actual censoring control and complete pipeline rerun.",
+      "utc": "2026-10-30T09:48:53.548085+00:00"
+    }
+  ]
+}
