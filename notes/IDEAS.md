@@ -15084,3 +15084,11 @@ Step 521 authenticated all nine source books and reproduced the eight-site conve
 | 319: saved-carrier and dependence audit | 48/48 count and moment checks pass; max error 1.60e−14 hits; 54-path physical toy exhibits nonzero covariance | Step 490 remains UNPOWERED; no population exclusion, new draws, recovery-gate or weight change. |
 
 A conservative bound needs 2,164 synthetic groups under the specifically defined saved-plan design, but the eight plans do not identify the original fresh-duration population mean or unknown-key variability. One preliminary two-row development precheck preceded complete serialized-fixture validation; the validated pilot was then rerun before the 48-row audit, so the originally requested strict ordering was not met.
+
+<!-- step524 final delivery fold sha256:fb42cc30531b1a0380ea2d07873843343cd6770904cccd84fc1a2a4ff8d53ecb path:notes/pending/step525_IDEAS_ROWS.md -->
+
+## Step525 short-text language handoff received during step524 delivery
+
+| Step 525 / Tier 1 | Short N7 texts and a pre-registered material-tie hurdle allow B2 to add information beyond A. | Exact exhaustive N7 catalogues; Q1 then Q2; POS/NEG/REAL power pilot before a fresh rung. | UNPOWERED: L13: A 23/32, median 2, material 15/32; L15: A 24/32, median 1.5, material 11/32; L17: A 22/32, median 2, material 15/32; L19: A 26/32, median 2, material 13/32; L30: A 25/32, median 2, material 14/32. | [Report](LANGUAGE_PRIOR_RUNG_C_N7_SHORT_TIEBREAK_20261030.md); no literal readable text or owner-gate credit. |
+
+We measured how often short synthetic texts leave genuinely different plaintext classes tied under the exact baseline, then applied the frozen pilot decision. The verdict is UNPOWERED; no literal readable text appeared and no Eye input was used.
