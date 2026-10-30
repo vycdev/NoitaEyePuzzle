@@ -1,0 +1,27 @@
+{
+  "status": "RESOLVED_BEFORE_PILOT",
+  "attempts": [
+    {
+      "bug": "Control worker deadline argument was a past epoch",
+      "effect": "Worker stopped before producing a packet; empty original output retained as generated/controls/packets.jsonl.",
+      "fix": "Corrected the deadline argument; reran controls in fresh files."
+    },
+    {
+      "bug": "Independent graph reducer used the wrong triangle overlap upper bound",
+      "effect": "First 12-packet control score stopped on KeyError 65; no pilot or main data existed.",
+      "fix": "Restored the third edge's upper bound; reran every mechanical, physical, discovery, graph, reporter and bootstrap preflight. The failed expression and traceback are reconstructed below; the original terminal output was not redirected.",
+      "failed_expression": "right=min(t,z[3]-d-q[4]-z[4]+q[4])",
+      "observed_exception": "KeyError: 65 at q[5][z[5][f[x]]]"
+    },
+    {
+      "bug": "Copied 632 action-order namespace still used 632",
+      "effect": "Initial mechanical/control packets used the prior namespace, before any pilot.",
+      "fix": "Changed only that seed namespace to 654 and repeated the complete controls. Both pre-fix and post-fix packet files are retained."
+    }
+  ],
+  "delivery_whitespace": {
+    "change": "Removed one trailing blank line from slow_discovery.py after all research and validation; no executable statement changed.",
+    "frozen_original": "generated/frozen/slow_discovery.py",
+    "frozen_hash": "CODE_FREEZE.json"
+  }
+}

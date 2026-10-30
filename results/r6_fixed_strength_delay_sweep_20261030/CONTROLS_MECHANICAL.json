@@ -1,0 +1,654 @@
+{
+  "legality": [
+    {
+      "A": 27,
+      "d": 1,
+      "rail": 41,
+      "actions": 28,
+      "all_eject": true
+    },
+    {
+      "A": 27,
+      "d": 2,
+      "rail": 41,
+      "actions": 28,
+      "all_eject": true
+    },
+    {
+      "A": 27,
+      "d": 3,
+      "rail": 41,
+      "actions": 28,
+      "all_eject": true
+    },
+    {
+      "A": 27,
+      "d": 4,
+      "rail": 41,
+      "actions": 28,
+      "all_eject": true
+    },
+    {
+      "A": 27,
+      "d": 5,
+      "rail": 41,
+      "actions": 28,
+      "all_eject": true
+    },
+    {
+      "A": 30,
+      "d": 1,
+      "rail": 41,
+      "actions": 31,
+      "all_eject": true
+    },
+    {
+      "A": 30,
+      "d": 2,
+      "rail": 41,
+      "actions": 31,
+      "all_eject": true
+    },
+    {
+      "A": 30,
+      "d": 3,
+      "rail": 41,
+      "actions": 31,
+      "all_eject": true
+    },
+    {
+      "A": 30,
+      "d": 4,
+      "rail": 41,
+      "actions": 31,
+      "all_eject": true
+    },
+    {
+      "A": 30,
+      "d": 5,
+      "rail": 41,
+      "actions": 31,
+      "all_eject": true
+    }
+  ],
+  "boundaries": [
+    {
+      "d": 1,
+      "expected_x": [
+        {
+          "q": [
+            -1
+          ],
+          "reader": 0,
+          "emit": 0,
+          "commit": -1
+        },
+        {
+          "q": [
+            0
+          ],
+          "reader": 4,
+          "emit": 5,
+          "commit": 0
+        },
+        {
+          "q": [
+            1
+          ],
+          "reader": 6,
+          "emit": 10,
+          "commit": 1
+        }
+      ],
+      "expected_y": [
+        {
+          "q": [
+            -1
+          ],
+          "reader": 2,
+          "emit": 2,
+          "commit": -1
+        },
+        {
+          "q": [
+            1
+          ],
+          "reader": 6,
+          "emit": 7,
+          "commit": 1
+        },
+        {
+          "q": [
+            1
+          ],
+          "reader": 6,
+          "emit": 8,
+          "commit": 1
+        }
+      ],
+      "last_suppressed_lag": 1,
+      "commit_after_emission": 1,
+      "first_affected_lag": 2
+    },
+    {
+      "d": 2,
+      "expected_x": [
+        {
+          "q": [
+            -1,
+            -1
+          ],
+          "reader": 0,
+          "emit": 0,
+          "commit": -1
+        },
+        {
+          "q": [
+            -1,
+            0
+          ],
+          "reader": 4,
+          "emit": 5,
+          "commit": -1
+        },
+        {
+          "q": [
+            0,
+            1
+          ],
+          "reader": 8,
+          "emit": 10,
+          "commit": 0
+        },
+        {
+          "q": [
+            1,
+            1
+          ],
+          "reader": 10,
+          "emit": 15,
+          "commit": 1
+        }
+      ],
+      "expected_y": [
+        {
+          "q": [
+            -1,
+            -1
+          ],
+          "reader": 2,
+          "emit": 2,
+          "commit": -1
+        },
+        {
+          "q": [
+            -1,
+            1
+          ],
+          "reader": 6,
+          "emit": 7,
+          "commit": -1
+        },
+        {
+          "q": [
+            1,
+            1
+          ],
+          "reader": 10,
+          "emit": 12,
+          "commit": 1
+        },
+        {
+          "q": [
+            1,
+            1
+          ],
+          "reader": 10,
+          "emit": 13,
+          "commit": 1
+        }
+      ],
+      "last_suppressed_lag": 2,
+      "commit_after_emission": 2,
+      "first_affected_lag": 3
+    },
+    {
+      "d": 3,
+      "expected_x": [
+        {
+          "q": [
+            -1,
+            -1,
+            -1
+          ],
+          "reader": 0,
+          "emit": 0,
+          "commit": -1
+        },
+        {
+          "q": [
+            -1,
+            -1,
+            0
+          ],
+          "reader": 4,
+          "emit": 5,
+          "commit": -1
+        },
+        {
+          "q": [
+            -1,
+            0,
+            1
+          ],
+          "reader": 8,
+          "emit": 10,
+          "commit": -1
+        },
+        {
+          "q": [
+            0,
+            1,
+            1
+          ],
+          "reader": 12,
+          "emit": 15,
+          "commit": 0
+        },
+        {
+          "q": [
+            1,
+            1,
+            1
+          ],
+          "reader": 14,
+          "emit": 20,
+          "commit": 1
+        }
+      ],
+      "expected_y": [
+        {
+          "q": [
+            -1,
+            -1,
+            -1
+          ],
+          "reader": 2,
+          "emit": 2,
+          "commit": -1
+        },
+        {
+          "q": [
+            -1,
+            -1,
+            1
+          ],
+          "reader": 6,
+          "emit": 7,
+          "commit": -1
+        },
+        {
+          "q": [
+            -1,
+            1,
+            1
+          ],
+          "reader": 10,
+          "emit": 12,
+          "commit": -1
+        },
+        {
+          "q": [
+            1,
+            1,
+            1
+          ],
+          "reader": 14,
+          "emit": 17,
+          "commit": 1
+        },
+        {
+          "q": [
+            1,
+            1,
+            1
+          ],
+          "reader": 14,
+          "emit": 18,
+          "commit": 1
+        }
+      ],
+      "last_suppressed_lag": 3,
+      "commit_after_emission": 3,
+      "first_affected_lag": 4
+    },
+    {
+      "d": 4,
+      "expected_x": [
+        {
+          "q": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "reader": 0,
+          "emit": 0,
+          "commit": -1
+        },
+        {
+          "q": [
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          "reader": 4,
+          "emit": 5,
+          "commit": -1
+        },
+        {
+          "q": [
+            -1,
+            -1,
+            0,
+            1
+          ],
+          "reader": 8,
+          "emit": 10,
+          "commit": -1
+        },
+        {
+          "q": [
+            -1,
+            0,
+            1,
+            1
+          ],
+          "reader": 12,
+          "emit": 15,
+          "commit": -1
+        },
+        {
+          "q": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "reader": 16,
+          "emit": 20,
+          "commit": 0
+        },
+        {
+          "q": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "reader": 18,
+          "emit": 25,
+          "commit": 1
+        }
+      ],
+      "expected_y": [
+        {
+          "q": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "reader": 2,
+          "emit": 2,
+          "commit": -1
+        },
+        {
+          "q": [
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "reader": 6,
+          "emit": 7,
+          "commit": -1
+        },
+        {
+          "q": [
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "reader": 10,
+          "emit": 12,
+          "commit": -1
+        },
+        {
+          "q": [
+            -1,
+            1,
+            1,
+            1
+          ],
+          "reader": 14,
+          "emit": 17,
+          "commit": -1
+        },
+        {
+          "q": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "reader": 18,
+          "emit": 22,
+          "commit": 1
+        },
+        {
+          "q": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "reader": 18,
+          "emit": 23,
+          "commit": 1
+        }
+      ],
+      "last_suppressed_lag": 4,
+      "commit_after_emission": 4,
+      "first_affected_lag": 5
+    },
+    {
+      "d": 5,
+      "expected_x": [
+        {
+          "q": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "reader": 0,
+          "emit": 0,
+          "commit": -1
+        },
+        {
+          "q": [
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          "reader": 4,
+          "emit": 5,
+          "commit": -1
+        },
+        {
+          "q": [
+            -1,
+            -1,
+            -1,
+            0,
+            1
+          ],
+          "reader": 8,
+          "emit": 10,
+          "commit": -1
+        },
+        {
+          "q": [
+            -1,
+            -1,
+            0,
+            1,
+            1
+          ],
+          "reader": 12,
+          "emit": 15,
+          "commit": -1
+        },
+        {
+          "q": [
+            -1,
+            0,
+            1,
+            1,
+            1
+          ],
+          "reader": 16,
+          "emit": 20,
+          "commit": -1
+        },
+        {
+          "q": [
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "reader": 20,
+          "emit": 25,
+          "commit": 0
+        },
+        {
+          "q": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "reader": 22,
+          "emit": 30,
+          "commit": 1
+        }
+      ],
+      "expected_y": [
+        {
+          "q": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "reader": 2,
+          "emit": 2,
+          "commit": -1
+        },
+        {
+          "q": [
+            -1,
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "reader": 6,
+          "emit": 7,
+          "commit": -1
+        },
+        {
+          "q": [
+            -1,
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "reader": 10,
+          "emit": 12,
+          "commit": -1
+        },
+        {
+          "q": [
+            -1,
+            -1,
+            1,
+            1,
+            1
+          ],
+          "reader": 14,
+          "emit": 17,
+          "commit": -1
+        },
+        {
+          "q": [
+            -1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "reader": 18,
+          "emit": 22,
+          "commit": -1
+        },
+        {
+          "q": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "reader": 22,
+          "emit": 27,
+          "commit": 1
+        },
+        {
+          "q": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "reader": 22,
+          "emit": 28,
+          "commit": 1
+        }
+      ],
+      "last_suppressed_lag": 5,
+      "commit_after_emission": 5,
+      "first_affected_lag": 6
+    }
+  ],
+  "covariance": 400,
+  "mutants": {
+    "premature": 10,
+    "omit_history": 10,
+    "bad_shift": 8
+  },
+  "physical": 10,
+  "status": "PASS"
+}
