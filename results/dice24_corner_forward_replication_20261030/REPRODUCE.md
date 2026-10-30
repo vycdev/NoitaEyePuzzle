@@ -1,0 +1,5 @@
+# Reproduction and stop status
+
+This namespace is closed as FAILED_CONTROL: the pilot started before all required real fault-injection and runner-stop checks had been completed. Do not treat the original preflight PASS as a gate, reuse its pilot as a fresh sample, or execute its main job list. `PREFLIGHT.json` is deliberately set to FAILED_CONTROL so `run633.py` cannot pass its pre-pilot assertion.
+
+`AUTHENTICATION.json` records the source closure, matching SHA-256 pins, nine-book rotation and adapter changes; `PREPILOT_SEAL.json` records the pre-pilot hashes, and `GENERATED_MANIFEST.json` records retained ignored bulk. The archived fixtures came from lane10's `generated/main.jsonl`, checked against the committed 616 manifest. `PREFLIGHT_INITIAL.json` records the incomplete checklist as it was reported; the report explains the ordering defect. `POWER.json` gives exact and 10,000-cohort diagnostic calculations. The unfinished pilot rows and tables are retained for audit only, not inference.
