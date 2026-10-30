@@ -1,0 +1,67 @@
+{
+  "budget_seconds_each": 600,
+  "deck_shuffle_seed": 725700001,
+  "geometry": "WF11",
+  "heuristic_constraints": {
+    "bits_per_tick": 1.0174874267288412,
+    "caveat": "counting heuristic, not independent information or a solver guarantee",
+    "ticks": 1027,
+    "total_bits": 1044.95958725052
+  },
+  "key_bits": {
+    "arbitrary_deck": 413.8993006704089,
+    "selector_upper_bound": 38,
+    "total_upper_bound": 451.8993006704089
+  },
+  "known_components": "public geometry and reader bank1..41 only; initial83-card deck and selectors unknown",
+  "method": "lazy initial-card assignments, exact chronological permutation updates and shared first-use selectors; physical supplied-key controls pass; first valid complete leaf would stop search",
+  "no_gate_credit": true,
+  "null_seed": 725700002,
+  "rows": [
+    {
+      "capped": true,
+      "case": "plant",
+      "exhausted": false,
+      "found": false,
+      "maximum_assigned_cards": 40,
+      "maximum_assigned_selectors": 20,
+      "maximum_body_depth": 61,
+      "maximum_consistent_trie_edges": 61,
+      "nodes": 9874620416,
+      "process_seconds": 600.0108562499518,
+      "reader_options": 5659400224,
+      "reader_variables": 219029518,
+      "seconds": 600.001,
+      "selector_options": 7444346882,
+      "selector_variables": 3722173448,
+      "total_trie_edges": 918
+    },
+    {
+      "capped": true,
+      "case": "null",
+      "exhausted": false,
+      "found": false,
+      "maximum_assigned_cards": 26,
+      "maximum_assigned_selectors": 9,
+      "maximum_body_depth": 29,
+      "maximum_consistent_trie_edges": 29,
+      "nodes": 9962553344,
+      "process_seconds": 600.0125257089967,
+      "reader_options": 5704190639,
+      "reader_variables": 208060768,
+      "seconds": 600.001,
+      "selector_options": 8516609722,
+      "selector_variables": 4258304863,
+      "total_trie_edges": 1027
+    }
+  ],
+  "scope": "a cap is UNKNOWN and excludes no arbitrary-deck model",
+  "seeded_plant_source": {
+    "geometry": "WF11",
+    "id": "arbitrary_deck_plant",
+    "kind": "plant",
+    "role": "report_only",
+    "trial": 725700006
+  },
+  "status": "REPORT_ONLY"
+}

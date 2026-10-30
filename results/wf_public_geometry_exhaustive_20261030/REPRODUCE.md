@@ -51,3 +51,9 @@ It has no factory/evaluator import, target loader, language model or key crib.
 The factory alone reads the public books. All full ciphertext/plaintext/key
 packets, copied dependencies, executable builds and caches remain ignored;
 the committed manifests describe their bytes and hashes.
+
+## Report-only Stage5 and delivery
+
+After the primary gate/protocol commit, run `stage5_wide725.py`, then `stage5_deck725.py`, serially. The latter compiles the separate arbitrary-deck consumer, runs physical controls, and spends at most600seconds each on a fresh shuffled-deck plant and a fresh uniform null. STAGE5_PLAN.json fixes the seeds and grid before these probes. STAGE5_METHOD.md gives the exact lazy-card constraints and the degenerate dial ranges.
+
+Run `compact725.py` and `finish725.py` after the searches. They preserve full index text ignored, verify every compact key/reference against the untouched sealed output, confirm every frozen source/geometry/solver pin, reconstruct the narrative and write only step725’s pending lane1 handoff. The final generated manifest covers every retained bulk file. No map build or shared ledger edit is part of this lane.
