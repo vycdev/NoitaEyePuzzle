@@ -1,0 +1,50 @@
+{
+  "checks": {
+    "en": {
+      "n": 8,
+      "paired_differences": [
+        0.5328874024526198,
+        0.40602234094220496,
+        0.445,
+        0.005593694380879699,
+        0.1261627906976744,
+        0.4721177944862155,
+        0.3484126984126984,
+        0.2954717935745004
+      ],
+      "power_n16": 0.9357018698100674,
+      "sd": 0.18074321513601888,
+      "undefined_pairs": 0
+    },
+    "fi": {
+      "n": 8,
+      "paired_differences": [
+        0.41075949367088616,
+        0.5112591605596268,
+        0.09882265690182629,
+        0.3884936591401175,
+        0.2915103189493433,
+        0.13988269794721409,
+        0.45119047619047614,
+        0.28547970912502935
+      ],
+      "power_n16": 0.988066696793725,
+      "sd": 0.14640784987314062,
+      "undefined_pairs": 0
+    }
+  },
+  "conservative_twice_main_forecast_seconds": 624.2553119659424,
+  "fix": "Cast scipy-derived numpy scalar to native int for JSON; pilot packets and scores were unchanged. Original finalizer failed before producing gate; one rerun.",
+  "return_shift_control": {
+    "fixture": "40 independent pair return paths per group; single return assigned to early lag 1-8 with probabilities .35 versus .20 and otherwise lag 9-32",
+    "n": 16,
+    "power": 1.0,
+    "seed": 586009000,
+    "simulation_groups": 16000,
+    "simulations": 1000,
+    "successes": 1000,
+    "threshold": 0.8
+  },
+  "sampler_failures": 0,
+  "status": "PASS"
+}

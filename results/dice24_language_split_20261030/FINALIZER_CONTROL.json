@@ -1,0 +1,38 @@
+{
+  "cases": [
+    {
+      "expected": "FAILED_CONTROL",
+      "input": {
+        "budget": true,
+        "control": false,
+        "power": true
+      }
+    },
+    {
+      "expected": "UNPOWERED",
+      "input": {
+        "budget": true,
+        "control": true,
+        "power": false
+      }
+    },
+    {
+      "expected": "BUDGET_STOP",
+      "input": {
+        "budget": false,
+        "control": true,
+        "power": true
+      }
+    },
+    {
+      "expected": "PASS",
+      "input": {
+        "budget": true,
+        "control": true,
+        "power": true
+      }
+    }
+  ],
+  "scope": "pilot status branches; language and family labels validated in scored pilot",
+  "status": "PASS"
+}
