@@ -1,14 +1,23 @@
-# Partial preparation reproduction
+# Reproduction
 
-From the repository root, use the authenticated, completed local dependencies and the nine locally available source bytes:
+From the repository root in a fresh task-owned generated directory, with the authenticated 661/465 dependencies and lane-2 synthetic 397 fixture available:
 
 ```sh
+export PYTHONDONTWRITEBYTECODE=1
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 NUMEXPR_NUM_THREADS=1 UV_THREADPOOL_SIZE=1
 /Users/vycdev/eyeloop/venv/bin/python results/wf_current_corner_map_screen_20261030/prepare703.py
-mkdir -p results/wf_current_corner_map_screen_20261030/generated/closure/wf
-cp -R results/repeat_map_delay_tension_20261030/reused611/vendor results/wf_current_corner_map_screen_20261030/generated/closure/
-cp results/repeat_map_delay_tension_20261030/reused611/{machines599.cjs,constructions599.cjs} results/wf_current_corner_map_screen_20261030/generated/closure/
-cp results/wf_corner_confirmation_v3_20261030/{keys437.cjs,keys450.cjs,keys426.cjs,keys419.cjs,keys406.cjs,canonical419.cjs} results/wf_current_corner_map_screen_20261030/generated/closure/wf/
-PYTHONDONTWRITEBYTECODE=1 /Users/vycdev/eyeloop/venv/bin/python results/wf_current_corner_map_screen_20261030/controls703.py
+/Users/vycdev/eyeloop/venv/bin/python results/wf_current_corner_map_screen_20261030/mirror703.py
+/Users/vycdev/eyeloop/venv/bin/python results/wf_current_corner_map_screen_20261030/controls703.py
+/Users/vycdev/eyeloop/venv/bin/python results/wf_current_corner_map_screen_20261030/instruments703.py
+/Users/vycdev/eyeloop/venv/bin/python results/wf_current_corner_map_screen_20261030/freeze703.py
+/Users/vycdev/eyeloop/venv/bin/python results/wf_current_corner_map_screen_20261030/pilot703.py
+/Users/vycdev/eyeloop/venv/bin/python results/wf_current_corner_map_screen_20261030/pilot_audit703.py
+/Users/vycdev/eyeloop/venv/bin/python results/wf_current_corner_map_screen_20261030/main703.py generate
+/Users/vycdev/eyeloop/venv/bin/python results/wf_current_corner_map_screen_20261030/main703.py score
+/Users/vycdev/eyeloop/venv/bin/python results/wf_current_corner_map_screen_20261030/main703.py audit
+/Users/vycdev/eyeloop/venv/bin/python results/wf_current_corner_map_screen_20261030/main703.py report
+/Users/vycdev/eyeloop/venv/bin/python results/wf_current_corner_map_screen_20261030/detail_tables703.py
+/Users/vycdev/eyeloop/venv/bin/python results/wf_current_corner_map_screen_20261030/posthoc_consumer_controls703.py
 ```
 
-The manifest records the resulting ignored mirrors and preliminary jobs. The worker is an unvalidated draft; it must not be run as a census before completing all mandated controls and a full protocol freeze. The small controls alone do not authorize a pilot or establish scientific validity.
+Scripts enforce the original 2026-10-30 deadline; for later replay, use an isolated copy with a newly declared clock window and preserve original receipts. The manifest records ignored files and first attempts. Timing logs vary; deterministic packets, rows, tables and bootstrap values are replayable. Original pre-main freeze: `FREEZE_MAIN_ORIGINAL.json`; the later freeze changes only the JSON-normalized replay comparison documented in `REPLAY_JSON_FIX.json`. No Eye input is needed.
