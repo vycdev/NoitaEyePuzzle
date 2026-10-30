@@ -1,0 +1,49 @@
+{
+  "boundaries": "PASS",
+  "chronology": "First pilot attempted before all controls; second pilot stopped for omitted slow timing; final pilot passed expanded controls, but entrypoint wiring gap discovered after census. Dependent stages stopped.",
+  "corners": [
+    {
+      "S2": 45,
+      "early": 0,
+      "late": 11,
+      "null_C5": false,
+      "trial": 616100015
+    },
+    {
+      "S2": 45,
+      "early": 0,
+      "late": 9,
+      "null_C5": false,
+      "trial": 616100009
+    }
+  ],
+  "equality_pairs": 1024,
+  "faults_rejected": [
+    "sequential",
+    "constant_denominator",
+    "role_swap",
+    "ignored_conflict",
+    "ignored_unknown",
+    "offset_in_J",
+    "wrong_lag"
+  ],
+  "graph_fixture": {
+    "closure_status": "EXACT",
+    "closures": 1,
+    "extras": 3,
+    "max_offsets": 1,
+    "noncommuting": 0,
+    "passages": 3,
+    "triangle_agreements": 2,
+    "triangle_failures": 0
+  },
+  "invalid_physical_map_rejected": true,
+  "noncommuting_literal_4": "PASS",
+  "occupancy_equality_and_truncation": "PASS",
+  "pre_cohort_runner_stop": "HELPER_ONLY; actual entrypoint does not consume a failing control or budget injection",
+  "serialized_128_blocks": "PASS",
+  "status": "INCOMPLETE",
+  "synthetic_conflict": "Injected into gate only; inconsistent physical passage maps rejected",
+  "tiny_equality_pairs": 1024,
+  "triangle_24_25": "PASS"
+}
