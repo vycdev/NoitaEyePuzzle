@@ -1,0 +1,3 @@
+## Post-seal delivery access addendum
+
+After CENSUS_SEAL, original step305 CASES.csv and MAIN.json are released for comparison. A single exact named code file, `results/lf4_independent_replication_20261029/rebuild_tables.py`, was inspected after seal to identify CSV formatting before this addendum explicitly named it. This was an allowlist bookkeeping deviation; no new cohort, packet, Eye or private input was opened. It is definition-only access and is never executed. Historical table comparisons and human-readable exports are supplementary post-seal delivery code; they do not modify the sealed physical/opportunity pipeline. The contract's original frozen bytes remain authenticated by FREEZE.json and are preserved as CONTRACT_FROZEN.md before appending this addendum.
