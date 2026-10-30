@@ -1,0 +1,63 @@
+{
+  "deadline_utc": "2026-10-30T06:20:08Z",
+  "delivery_reserve_seconds": 900,
+  "files": {
+    "REHEARSAL.json": {
+      "bytes": 679,
+      "sha256": "230eb9ef92e3b528456eb453d787abb38d19773c6bc67cd77afa9f18a25ab9f7"
+    },
+    "recount.py": {
+      "bytes": 10914,
+      "sha256": "4f4393e9d471ab007351bc2b05ee1178278f040f9d926754fd9457720e822225"
+    },
+    "rehearse454.py": {
+      "bytes": 5684,
+      "sha256": "fbe99af3f295a2035a95466065690695bdbc156605fa96e2ae2c6f2cd0d20e37"
+    },
+    "report454.py": {
+      "bytes": 5446,
+      "sha256": "a6417917cfb0fd9939a684b1c5ae4ebb12cfc73802a2b4fcd903efc34996943d"
+    },
+    "selected.json": {
+      "bytes": 29656680,
+      "sha256": "6bf4d92d895fabd6b884c78fc184ae855df75dacee499be30891da07d3b81a1e"
+    }
+  },
+  "fixed": {
+    "arms": [
+      "K0",
+      "LF4",
+      "TC5",
+      "TC6"
+    ],
+    "closure": "AT_LEAST is threshold only; UNKNOWN fails",
+    "controls": [
+      "original",
+      "own null"
+    ],
+    "floating_tolerance": 1e-09,
+    "floors": [
+      18,
+      13,
+      4,
+      69,
+      119,
+      25
+    ],
+    "forecast": "2 * pilot seconds * 16 + 900s delivery",
+    "groups": 32,
+    "node_cap": 20000000,
+    "pilot": "first EN and FI groups, 16 records",
+    "triangle": "global conflict veto"
+  },
+  "historical_score_pin": "b00241e7fb3848622f32bdce9ad3ab6691df53b450c5a997d9737bd463396b5e",
+  "no_scores_opened_for_audit": true,
+  "preparation": "PASS",
+  "shared": [
+    "381 H discovery, source/key generation, null mixing and TC7 producer scores",
+    "published floors and ordering",
+    "saved 381 group resample indices"
+  ],
+  "start_utc": "2026-10-30T03:20:08Z",
+  "utc": "2026-10-30T03:22:53.290385+00:00"
+}
