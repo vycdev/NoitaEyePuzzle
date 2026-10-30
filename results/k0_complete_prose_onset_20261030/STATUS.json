@@ -1,0 +1,17 @@
+{
+  "status": "FAILED_CONTROL",
+  "start_utc": "2026-10-30T05:58:55Z",
+  "freeze_utc": "2026-10-30T06:01:06Z",
+  "pilot_completed_utc": "2026-10-30T06:01:17Z",
+  "pilot_replay_completed_utc": "2026-10-30T06:01:37Z",
+  "postpilot_audit_utc": "2026-10-30T06:01:51Z",
+  "stop_reason": "Before pilot, reversed-action rehearsal checked changed direct output but did not show semantic rejection by the serialized consumer. The pilot cannot retroactively satisfy the pre-pilot requirement. Main is forbidden by the binding control gate.",
+  "wrapper_freeze_deviation": "run.py was written after FREEZE.json, although before the pilot began. It orchestrates sealed generation and invokes the pre-frozen consumers; its hash was not included in the pre-pilot freeze.",
+  "pilot_seconds": 4.846577,
+  "pilot_replay_seconds": 4.722465,
+  "forecast_two_main_passes_and_1200_second_reserve": 1238.772616,
+  "pilot_replay_equal": ["packets.jsonl", "measured.json", "report.md"],
+  "main": "NOT_RUN_RULE_STOP",
+  "eye_access": false,
+  "recovery_gate_credit": false
+}
