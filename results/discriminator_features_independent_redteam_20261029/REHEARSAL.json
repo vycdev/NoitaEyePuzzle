@@ -1,0 +1,34 @@
+{
+  "production_finalizer": {
+    "status": "SUCCESS",
+    "packets": 1,
+    "views": 10,
+    "names": 189,
+    "undefined_ratios": 10,
+    "rebuild": "verified",
+    "sha256": "49b4d9913cb40d3255a7b875a369c9c3b572258a57f7d740303c68a3bfc58577"
+  },
+  "aggregate": {
+    "packets": 1,
+    "views": 10,
+    "names": 189,
+    "undefined_ratios": 10
+  },
+  "mutation_rejections": {
+    "swapped names": "schema",
+    "dropped feature": "semantic",
+    "changed zero indicator": "semantic",
+    "count across bin boundary": "semantic",
+    "wrong omitted triple": "semantic",
+    "recomputed cuts after omission": "semantic",
+    "incorrect card mask": "semantic",
+    "duplicate packet": "inventory",
+    "missing packet": "inventory",
+    "altered value with recomputed hash": "semantic",
+    "broken seed replay": "seed replay"
+  },
+  "undefined_route": "reported in successful output",
+  "capped_route": "CAPPED",
+  "discrepancy_route": "DISCREPANCY",
+  "clean_rebuild": "fresh independent build matched after serialized reload"
+}

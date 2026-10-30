@@ -95,17 +95,17 @@ def extract_pts(S,drop=-1):
     stats['S']={'recurrence':rec,'lag_hits':laghit,'lag_opportunities':lagopp,'ngrams':ngram,'context':context,'occupancy':occ}
     return out,stats
 
-def extract_card(S,drop=-1):
+def extract_card(S,drop=-1,detected=None):
     from math import fsum
     from detector import detect
-    cuts,H=detect(S); selected=[i for i in range(9) if i!=drop]
+    cuts,H=detect(S) if detected is None else detected; selected=[i for i in range(9) if i!=drop]
     masks=[set(range(OPEN[i])) for i in range(9)]; both=[x.copy() for x in masks]
     for i,j,a,b,c,d in H:
         both[i].update(range(a,b));both[j].update(range(c,d))
     def flat(values,bins):
         c=Counter(values);n=sum(c.values());return F(bins*sum(v*v for v in c.values())-n*n,n) if n else F(0)
     def labels(mask):return (v for i in selected for t,v in enumerate(S[i]) if t not in mask[i])
-    def pairs(mask):return ((s[t],s[t+1]) for i in selected for s in [S[i]] for t in range(len(s)-1) if t not in mask[i] and t+1 not in mask[i])
+    def pairs(mask):return ((s[t],s[t+1]) for i in selected for s in [S[i]] for t in range(len(s)-1) if t not in mask[i] and t+1 not in mask[i] and s[t]!=s[t+1])
     def ranks(values):
         c=Counter(values); ranks={}; n=0
         for x in sorted(c):ranks[x]=F(2*n+c[x]-1,2);n+=c[x]

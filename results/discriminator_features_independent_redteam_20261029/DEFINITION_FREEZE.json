@@ -245,5 +245,25 @@
   "undefined": "Zero rates and undefined correlations are zero; smoothed autocorrelation follows fixed half-count formula. Missing or infinite C ratio is zero and its defined flag is zero. Zero context opportunities yields consistency zero and flag zero, not a consistency witness.",
   "comparison": "Exact integers and rational sufficient counts where available; float abs tolerance 1e-12 plus relative 1e-12; report abs, relative and ULP error.",
   "shared_definition_adapters": [],
-  "stage": "definition freeze; no synthetic population or producer features.py read"
+  "stage": "definition freeze; no synthetic population or producer features.py read",
+  "step312_definition_pins": [
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/out_of_card_discriminators_20261029/theory.md",
+      "sha256": "3a765f8e88184454277dae15e4bb0737f31caa40a80c8e2129fc975dbb666961",
+      "bytes": 3453
+    },
+    {
+      "path": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/out_of_card_discriminators_20261029/CANDIDATES.json",
+      "sha256": "37a9d8b8735c148a6f7774db7eae8f8cd734913af31ebfabbddb07affda32d5e",
+      "bytes": 4903
+    }
+  ],
+  "choices_before_comparison": {
+    "pair": "All unordered surviving original indices; forced mismatch and earlier prefix excluded. Empty response has no opportunities; all-equal pair has none. Lag bins right closed. Half splits each individual sequence with first half taking extra. EW category uses original index parity.",
+    "triple": "Partition order ABC AAB ABA ABB AAA; each triple starts after its own first non-AAA point. Aggregate transition denominators separately by originating category. Empty row defaults zero. Halves split each triple individually.",
+    "single": "All recurrence, n-gram and context pairing is within message; overlapping windows included; gap means consecutive same-label positions. Distinct-window distributions pool windows. Histogram denominator is 83 times surviving message count. Entropy and collision are unweighted means of per-message values.",
+    "card": "Full-packet cuts and full endpoint mask restricted to surviving messages; output surviving passage subset separately. Ordered transition counts exclude equal-label transitions. Historical lag card requires positive common prefix and a witnessed mismatch; P and T do not. E8 is first-8 hits / first-32 hits and S2 is count. R ratio unavailable or infinite becomes zero with indicator zero. Legacy run fraction excludes runs at least 13; legacy smoothing per step312.",
+    "floating": "absolute 1e-12 plus relative 1e-12, with absolute, relative, and ULP summaries. Rational count-derived values compared exactly where representable."
+  },
+  "completion_utc": "2026-10-29T21:51:33.060341+00:00"
 }
