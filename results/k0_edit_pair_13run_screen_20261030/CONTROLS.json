@@ -1,0 +1,85 @@
+{
+  "identical": {
+    "expected_full_run": 64,
+    "observed_full_run": 64,
+    "expected_557_ineligible": 1,
+    "observed_557": {
+      "Lmax": 0,
+      "N4": 0,
+      "N8": 0,
+      "RF": null,
+      "RF_n": 0,
+      "returns": 0,
+      "ineligible": 1
+    }
+  },
+  "toy": {
+    "N": 5,
+    "alphabet": 2,
+    "plaintexts": "010101010 / 011101010",
+    "edit_index": 2,
+    "tail": 6,
+    "keys": "all legal action permutation pairs with no read site mapping to the just-read site; identity deck and read [0,1], arbitrary deck cancels",
+    "key_count": 5184,
+    "expected_counts": [
+      4212,
+      804,
+      60,
+      24,
+      12,
+      6,
+      66
+    ],
+    "observed_counts": [
+      81237,
+      15537,
+      1140,
+      450,
+      243,
+      104,
+      1289
+    ],
+    "sample_n": 100000
+  },
+  "independent_keys": {
+    "n": 4096,
+    "window": 64,
+    "expected": "iid Bernoulli p=1/83; P(Lmax<k) via k-state recurrence",
+    "checks": [
+      {
+        "k": 1,
+        "expected": 0.5396494774204128,
+        "observed": 0.532958984375,
+        "count": 2183,
+        "standard_error": 0.007787897495314848
+      },
+      {
+        "k": 2,
+        "expected": 0.00899902594345825,
+        "observed": 0.008544921875,
+        "count": 35,
+        "standard_error": 0.0014755530176487684
+      },
+      {
+        "k": 3,
+        "expected": 0.00010714153769431078,
+        "observed": 0,
+        "count": 0,
+        "standard_error": 0.00016172445520221107
+      },
+      {
+        "k": 4,
+        "expected": 1.270105522865883e-06,
+        "observed": 0,
+        "count": 0,
+        "standard_error": 1.7609201070138733e-05
+      }
+    ]
+  },
+  "recount_rows": 32,
+  "fix": "one pre-pilot correction: exclude guard-active toy keys and correct duplicate identical-control JSON field; controls rerun",
+  "recount": {
+    "expected": "32 exact step 557 full scores",
+    "matched": 32
+  }
+}
