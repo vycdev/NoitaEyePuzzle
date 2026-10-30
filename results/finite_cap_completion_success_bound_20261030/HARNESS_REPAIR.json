@@ -1,0 +1,7 @@
+{
+  "status": "ONE_FIX_AND_RERUN_AUTHORIZED",
+  "bug": "Python 3.12 default integer-to-string digit limit rejected an exact N83 horizon2048 rational during JSON export, after finite pilot passed. No main computation started.",
+  "fix": "Disable the digit conversion limit in this owned Python driver; retain expanded exact rationals in ignored generated storage and compact their staged receipts by hash/size plus approximate display. No mathematical bound, case, horizon or success rule changed.",
+  "failed_artifacts": "generated/failed_pilot_integer_export/",
+  "utc": "2026-10-30T08:18:31.305159+00:00"
+}
