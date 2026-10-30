@@ -1,0 +1,791 @@
+{
+  "available_s": 12256.091144,
+  "budget_amendment": "PILOT_BUDGET_AMENDMENT.json",
+  "calibration": [
+    {
+      "expected_n8_bootstrap95": [
+        0.03302005209835742,
+        0.23114036468850194
+      ],
+      "half_width": 0.09906015629507225,
+      "mode": "K0",
+      "pilot_bits_per_equality": [
+        0.26416041678685936,
+        0.0
+      ]
+    },
+    {
+      "expected_n8_bootstrap95": [
+        0.27951386666532196,
+        0.3716345659360978
+      ],
+      "half_width": 0.04606034963538791,
+      "mode": "LF4",
+      "pilot_bits_per_equality": [
+        0.3869880158145604,
+        0.26416041678685936
+      ]
+    }
+  ],
+  "calibration_limit": "n=2 per reader gives an unstable empirical bootstrap; zero observed variance does not establish zero population variance.",
+  "counter_forecast_before_2x": 818.283903747797,
+  "counter_s": [
+    0.7418779999716207,
+    2.130947666009888,
+    1.4430607079993933,
+    1.26768120797351
+  ],
+  "draw_forecast_before_2x": 1.4656007945905596,
+  "forecast_correction": {
+    "initial_draw_forecast_before_2x": 8684.859382627366,
+    "measured_selected_key_draw_s_per_plant": 0.020749833493027836,
+    "reason": "Replace an erroneous all-key/per-key dimensional factor with directly measured selected-key draw cost. All provisional results remain preserved; no new plants or main data."
+  },
+  "forecast_s_at_2x": 12520.59610496888,
+  "include_A4": false,
+  "main_cells": [
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      7,
+      2
+    ],
+    [
+      7,
+      3
+    ]
+  ],
+  "max_half_width": 0.09906015629507225,
+  "optional_A4_additional_s_at_2x": 7142517.708926994,
+  "pass": false,
+  "positive_control_detected": true,
+  "positive_control_exact_bits": 2,
+  "required_n_for_half_width_025_approx": 8,
+  "rows": [
+    {
+      "mode": "K0",
+      "rows": [
+        {
+          "bits": 4.169925001442312,
+          "bits_per_equality": null,
+          "classes": 18,
+          "e": 0,
+          "exact": true,
+          "gain_bits": 0.0,
+          "level": "C0",
+          "named_texts": 15,
+          "planted": true,
+          "status": "EXHAUSTED"
+        },
+        {
+          "bits": 4.169925001442312,
+          "bits_per_equality": null,
+          "classes": 18,
+          "e": 0,
+          "exact": true,
+          "gain_bits": 0.0,
+          "level": "E_open",
+          "named_texts": 15,
+          "planted": true,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": 3.9068905956085187,
+          "bits_per_equality": 0.26303440583379345,
+          "classes": 15,
+          "e": 1,
+          "exact": true,
+          "gain_bits": 0.26303440583379345,
+          "level": "E_iso_1",
+          "named_texts": 12,
+          "planted": true,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": 3.9068905956085187,
+          "bits_per_equality": 0.13151720291689672,
+          "classes": 15,
+          "e": 2,
+          "exact": true,
+          "gain_bits": 0.26303440583379345,
+          "level": "E_iso_2",
+          "named_texts": 12,
+          "planted": true,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": 3.9068905956085187,
+          "bits_per_equality": 0.08767813527793115,
+          "classes": 15,
+          "e": 3,
+          "exact": true,
+          "gain_bits": 0.26303440583379345,
+          "level": "E_iso_3",
+          "named_texts": 12,
+          "planted": true,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": 3.9068905956085187,
+          "bits_per_equality": 0.06575860145844836,
+          "classes": 15,
+          "e": 4,
+          "exact": true,
+          "gain_bits": 0.26303440583379345,
+          "level": "E_iso_4",
+          "named_texts": 12,
+          "planted": true,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": 2.584962500721156,
+          "bits_per_equality": 0.3169925001442312,
+          "classes": 6,
+          "e": 5,
+          "exact": true,
+          "gain_bits": 1.584962500721156,
+          "level": "E_iso_5",
+          "named_texts": 3,
+          "planted": true,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": 2.584962500721156,
+          "bits_per_equality": 0.26416041678685936,
+          "classes": 6,
+          "e": 6,
+          "exact": true,
+          "gain_bits": 1.584962500721156,
+          "level": "E_iso_6",
+          "named_texts": 3,
+          "planted": true,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": null,
+          "bits_per_equality": null,
+          "classes": 0,
+          "e": 1,
+          "exact": true,
+          "gain_bits": "infinity",
+          "level": "FALSE_1",
+          "named_texts": 0,
+          "planted": false,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": null,
+          "bits_per_equality": null,
+          "classes": 0,
+          "e": 2,
+          "exact": true,
+          "gain_bits": "infinity",
+          "level": "FALSE_2",
+          "named_texts": 0,
+          "planted": false,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": null,
+          "bits_per_equality": null,
+          "classes": 0,
+          "e": 3,
+          "exact": true,
+          "gain_bits": "infinity",
+          "level": "FALSE_3",
+          "named_texts": 0,
+          "planted": false,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": null,
+          "bits_per_equality": null,
+          "classes": 0,
+          "e": 4,
+          "exact": true,
+          "gain_bits": "infinity",
+          "level": "FALSE_4",
+          "named_texts": 0,
+          "planted": false,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": null,
+          "bits_per_equality": null,
+          "classes": 0,
+          "e": 5,
+          "exact": true,
+          "gain_bits": "infinity",
+          "level": "FALSE_5",
+          "named_texts": 0,
+          "planted": false,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": null,
+          "bits_per_equality": null,
+          "classes": 0,
+          "e": 6,
+          "exact": true,
+          "gain_bits": "infinity",
+          "level": "FALSE_6",
+          "named_texts": 0,
+          "planted": false,
+          "status": "FILTERED_EXACT"
+        }
+      ],
+      "seed": 408300000,
+      "stem": "pilot_408300000_K0",
+      "whole_counter_s": 0.7418779999716207
+    },
+    {
+      "mode": "K0",
+      "rows": [
+        {
+          "bits": 1.584962500721156,
+          "bits_per_equality": null,
+          "classes": 3,
+          "e": 0,
+          "exact": true,
+          "gain_bits": 0.0,
+          "level": "C0",
+          "named_texts": 3,
+          "planted": true,
+          "status": "EXHAUSTED"
+        },
+        {
+          "bits": 1.584962500721156,
+          "bits_per_equality": null,
+          "classes": 3,
+          "e": 0,
+          "exact": true,
+          "gain_bits": 0.0,
+          "level": "E_open",
+          "named_texts": 3,
+          "planted": true,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": 1.584962500721156,
+          "bits_per_equality": 0.0,
+          "classes": 3,
+          "e": 1,
+          "exact": true,
+          "gain_bits": 0.0,
+          "level": "E_iso_1",
+          "named_texts": 3,
+          "planted": true,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": 1.584962500721156,
+          "bits_per_equality": 0.0,
+          "classes": 3,
+          "e": 2,
+          "exact": true,
+          "gain_bits": 0.0,
+          "level": "E_iso_2",
+          "named_texts": 3,
+          "planted": true,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": 1.584962500721156,
+          "bits_per_equality": 0.0,
+          "classes": 3,
+          "e": 3,
+          "exact": true,
+          "gain_bits": 0.0,
+          "level": "E_iso_3",
+          "named_texts": 3,
+          "planted": true,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": 1.584962500721156,
+          "bits_per_equality": 0.0,
+          "classes": 3,
+          "e": 4,
+          "exact": true,
+          "gain_bits": 0.0,
+          "level": "E_iso_4",
+          "named_texts": 3,
+          "planted": true,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": 1.584962500721156,
+          "bits_per_equality": 0.0,
+          "classes": 3,
+          "e": 5,
+          "exact": true,
+          "gain_bits": 0.0,
+          "level": "E_iso_5",
+          "named_texts": 3,
+          "planted": true,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": 1.584962500721156,
+          "bits_per_equality": 0.0,
+          "classes": 3,
+          "e": 6,
+          "exact": true,
+          "gain_bits": 0.0,
+          "level": "E_iso_6",
+          "named_texts": 3,
+          "planted": true,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": null,
+          "bits_per_equality": null,
+          "classes": 0,
+          "e": 1,
+          "exact": true,
+          "gain_bits": "infinity",
+          "level": "FALSE_1",
+          "named_texts": 0,
+          "planted": false,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": null,
+          "bits_per_equality": null,
+          "classes": 0,
+          "e": 2,
+          "exact": true,
+          "gain_bits": "infinity",
+          "level": "FALSE_2",
+          "named_texts": 0,
+          "planted": false,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": null,
+          "bits_per_equality": null,
+          "classes": 0,
+          "e": 3,
+          "exact": true,
+          "gain_bits": "infinity",
+          "level": "FALSE_3",
+          "named_texts": 0,
+          "planted": false,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": null,
+          "bits_per_equality": null,
+          "classes": 0,
+          "e": 4,
+          "exact": true,
+          "gain_bits": "infinity",
+          "level": "FALSE_4",
+          "named_texts": 0,
+          "planted": false,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": null,
+          "bits_per_equality": null,
+          "classes": 0,
+          "e": 5,
+          "exact": true,
+          "gain_bits": "infinity",
+          "level": "FALSE_5",
+          "named_texts": 0,
+          "planted": false,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": null,
+          "bits_per_equality": null,
+          "classes": 0,
+          "e": 6,
+          "exact": true,
+          "gain_bits": "infinity",
+          "level": "FALSE_6",
+          "named_texts": 0,
+          "planted": false,
+          "status": "FILTERED_EXACT"
+        }
+      ],
+      "seed": 408300001,
+      "stem": "pilot_408300001_K0",
+      "whole_counter_s": 2.130947666009888
+    },
+    {
+      "mode": "LF4",
+      "rows": [
+        {
+          "bits": 2.321928094887362,
+          "bits_per_equality": null,
+          "classes": 5,
+          "e": 0,
+          "exact": true,
+          "gain_bits": 0.0,
+          "level": "C0",
+          "named_texts": 4,
+          "planted": true,
+          "status": "EXHAUSTED"
+        },
+        {
+          "bits": 2.321928094887362,
+          "bits_per_equality": null,
+          "classes": 5,
+          "e": 0,
+          "exact": true,
+          "gain_bits": 0.0,
+          "level": "E_open",
+          "named_texts": 4,
+          "planted": true,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": 1.0,
+          "bits_per_equality": 1.3219280948873622,
+          "classes": 2,
+          "e": 1,
+          "exact": true,
+          "gain_bits": 1.3219280948873622,
+          "level": "E_iso_1",
+          "named_texts": 2,
+          "planted": true,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": 1.0,
+          "bits_per_equality": 0.6609640474436811,
+          "classes": 2,
+          "e": 2,
+          "exact": true,
+          "gain_bits": 1.3219280948873622,
+          "level": "E_iso_2",
+          "named_texts": 2,
+          "planted": true,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": 0.0,
+          "bits_per_equality": 0.7739760316291208,
+          "classes": 1,
+          "e": 3,
+          "exact": true,
+          "gain_bits": 2.321928094887362,
+          "level": "E_iso_3",
+          "named_texts": 1,
+          "planted": true,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": 0.0,
+          "bits_per_equality": 0.5804820237218405,
+          "classes": 1,
+          "e": 4,
+          "exact": true,
+          "gain_bits": 2.321928094887362,
+          "level": "E_iso_4",
+          "named_texts": 1,
+          "planted": true,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": 0.0,
+          "bits_per_equality": 0.46438561897747244,
+          "classes": 1,
+          "e": 5,
+          "exact": true,
+          "gain_bits": 2.321928094887362,
+          "level": "E_iso_5",
+          "named_texts": 1,
+          "planted": true,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": 0.0,
+          "bits_per_equality": 0.3869880158145604,
+          "classes": 1,
+          "e": 6,
+          "exact": true,
+          "gain_bits": 2.321928094887362,
+          "level": "E_iso_6",
+          "named_texts": 1,
+          "planted": true,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": null,
+          "bits_per_equality": null,
+          "classes": 0,
+          "e": 1,
+          "exact": true,
+          "gain_bits": "infinity",
+          "level": "FALSE_1",
+          "named_texts": 0,
+          "planted": false,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": null,
+          "bits_per_equality": null,
+          "classes": 0,
+          "e": 2,
+          "exact": true,
+          "gain_bits": "infinity",
+          "level": "FALSE_2",
+          "named_texts": 0,
+          "planted": false,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": null,
+          "bits_per_equality": null,
+          "classes": 0,
+          "e": 3,
+          "exact": true,
+          "gain_bits": "infinity",
+          "level": "FALSE_3",
+          "named_texts": 0,
+          "planted": false,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": null,
+          "bits_per_equality": null,
+          "classes": 0,
+          "e": 4,
+          "exact": true,
+          "gain_bits": "infinity",
+          "level": "FALSE_4",
+          "named_texts": 0,
+          "planted": false,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": null,
+          "bits_per_equality": null,
+          "classes": 0,
+          "e": 5,
+          "exact": true,
+          "gain_bits": "infinity",
+          "level": "FALSE_5",
+          "named_texts": 0,
+          "planted": false,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": null,
+          "bits_per_equality": null,
+          "classes": 0,
+          "e": 6,
+          "exact": true,
+          "gain_bits": "infinity",
+          "level": "FALSE_6",
+          "named_texts": 0,
+          "planted": false,
+          "status": "FILTERED_EXACT"
+        }
+      ],
+      "seed": 408300100,
+      "stem": "pilot_408300100_LF4",
+      "whole_counter_s": 1.4430607079993933
+    },
+    {
+      "mode": "LF4",
+      "rows": [
+        {
+          "bits": 1.584962500721156,
+          "bits_per_equality": null,
+          "classes": 3,
+          "e": 0,
+          "exact": true,
+          "gain_bits": 0.0,
+          "level": "C0",
+          "named_texts": 3,
+          "planted": true,
+          "status": "EXHAUSTED"
+        },
+        {
+          "bits": 1.584962500721156,
+          "bits_per_equality": null,
+          "classes": 3,
+          "e": 0,
+          "exact": true,
+          "gain_bits": 0.0,
+          "level": "E_open",
+          "named_texts": 3,
+          "planted": true,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": 1.0,
+          "bits_per_equality": 0.5849625007211561,
+          "classes": 2,
+          "e": 1,
+          "exact": true,
+          "gain_bits": 0.5849625007211561,
+          "level": "E_iso_1",
+          "named_texts": 2,
+          "planted": true,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": 1.0,
+          "bits_per_equality": 0.29248125036057804,
+          "classes": 2,
+          "e": 2,
+          "exact": true,
+          "gain_bits": 0.5849625007211561,
+          "level": "E_iso_2",
+          "named_texts": 2,
+          "planted": true,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": 0.0,
+          "bits_per_equality": 0.5283208335737187,
+          "classes": 1,
+          "e": 3,
+          "exact": true,
+          "gain_bits": 1.584962500721156,
+          "level": "E_iso_3",
+          "named_texts": 1,
+          "planted": true,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": 0.0,
+          "bits_per_equality": 0.396240625180289,
+          "classes": 1,
+          "e": 4,
+          "exact": true,
+          "gain_bits": 1.584962500721156,
+          "level": "E_iso_4",
+          "named_texts": 1,
+          "planted": true,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": 0.0,
+          "bits_per_equality": 0.3169925001442312,
+          "classes": 1,
+          "e": 5,
+          "exact": true,
+          "gain_bits": 1.584962500721156,
+          "level": "E_iso_5",
+          "named_texts": 1,
+          "planted": true,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": 0.0,
+          "bits_per_equality": 0.26416041678685936,
+          "classes": 1,
+          "e": 6,
+          "exact": true,
+          "gain_bits": 1.584962500721156,
+          "level": "E_iso_6",
+          "named_texts": 1,
+          "planted": true,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": 0.0,
+          "bits_per_equality": 1.584962500721156,
+          "classes": 1,
+          "e": 1,
+          "exact": true,
+          "gain_bits": 1.584962500721156,
+          "level": "FALSE_1",
+          "named_texts": 1,
+          "planted": false,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": null,
+          "bits_per_equality": null,
+          "classes": 0,
+          "e": 2,
+          "exact": true,
+          "gain_bits": "infinity",
+          "level": "FALSE_2",
+          "named_texts": 0,
+          "planted": false,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": null,
+          "bits_per_equality": null,
+          "classes": 0,
+          "e": 3,
+          "exact": true,
+          "gain_bits": "infinity",
+          "level": "FALSE_3",
+          "named_texts": 0,
+          "planted": false,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": null,
+          "bits_per_equality": null,
+          "classes": 0,
+          "e": 4,
+          "exact": true,
+          "gain_bits": "infinity",
+          "level": "FALSE_4",
+          "named_texts": 0,
+          "planted": false,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": null,
+          "bits_per_equality": null,
+          "classes": 0,
+          "e": 5,
+          "exact": true,
+          "gain_bits": "infinity",
+          "level": "FALSE_5",
+          "named_texts": 0,
+          "planted": false,
+          "status": "FILTERED_EXACT"
+        },
+        {
+          "bits": null,
+          "bits_per_equality": null,
+          "classes": 0,
+          "e": 6,
+          "exact": true,
+          "gain_bits": "infinity",
+          "level": "FALSE_6",
+          "named_texts": 0,
+          "planted": false,
+          "status": "FILTERED_EXACT"
+        }
+      ],
+      "seed": 408300101,
+      "stem": "pilot_408300101_LF4",
+      "whole_counter_s": 1.26768120797351
+    }
+  ],
+  "sampler_s": {
+    "K0": 114.17699404200539,
+    "LF4": 122.95939437602647
+  },
+  "source_forecast_before_2x": 5440.548547942052,
+  "verdict": "PILOT_STOP",
+  "whole_s": 242.73278133396525
+}

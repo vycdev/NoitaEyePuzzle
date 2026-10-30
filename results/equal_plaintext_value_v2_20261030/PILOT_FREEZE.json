@@ -1,0 +1,26 @@
+{
+  "A": 3,
+  "bootstrap": "20,000 resamples of size8 from the two pilot plant values separately per reader, 95% percentile interval; half-width=(high-low)/2",
+  "class_cap": 20000,
+  "forecast": "2x measured source-counter costs scaled by explicit operation proxy plus 2x worst measured per-fibre worker cost, all readers and cells; 900s delivery reserve",
+  "gate": "max bootstrap half-width <= .25 and complete pilot and 2x forecast fits both global and 90-minute main budgets",
+  "main_budget_s": 5400,
+  "n": 6,
+  "plants_per_reader": 2,
+  "positive_control": "stage0 exposed 16->4 exact drop",
+  "seconds_per_C0": 90,
+  "seeds": {
+    "K0": 408300000,
+    "LF4": 408300100
+  },
+  "source_pins": {
+    "run.py": {
+      "bytes": 31442,
+      "sha256": "01daf2b00d7879ee425bb72cecb72d9534a7e1084e5e4e09aa97244324474ab0"
+    },
+    "sampler.cpp": {
+      "bytes": 8033,
+      "sha256": "aa09f65ee54f629805e59e35467f7614c90d236d19ddac4972f2d196c47f0776"
+    }
+  }
+}

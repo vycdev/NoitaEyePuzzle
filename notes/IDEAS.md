@@ -1,3 +1,21 @@
+On October 30, 2026, we repaired the sampler so it gives every allowed made-up text and key pair exactly the intended chance.
+All 120,000 checked examples obeyed the rules and reproduced their ciphertexts exactly.
+Two separate counters then agreed on all 132 comparisons across twelve new small examples.
+A four-example pilot passed its precision check, but the larger experiment exceeded the conservative time allowance after reserving time to finish the records.
+No readable unknown text appeared, and no bit estimate for the Eye messages was made.
+
+## Step408 exact equal-plaintext value v2 — October30,2026
+
+|Date / Tier / ID|Hypothesis and test|Result and limits|
+|---|---|---|
+|2026-10-30 / Tier1 /408-sampler|Exact uniform conditioning over full legal key/source support; finite body automata, integer factor join and backward draws.|PASS: N4/A2,N4/A3,N5/A2, both readers; 120,000 feasible draws, zero re-encryption residuals, all six brute-force counts match. Joint counts K0/LF4: 259,823,616/262,464,000; 1,681,832,778,192/1,718,162,119,944; 116,146,421,760/117,231,682,560. Key fit p=.022513–.887424; source p=.179109–.865242. The old failing K0 key has exactly zero sources. Deck and free-tail multiplicities are proved, not individually traversed.|
+|2026-10-30 / Tier1 /408-rehearsal|Both frozen counters exhaust true/false nested sets on twelve fresh A2 fibres after all serialized hand branches.|PASS: 12 fibres/132 exact set comparisons, zero differences; all true sets nested and planted, false sets exclude plant; copied openings buy0. Final mean bits/equality N5 K0/LF4=0/0, N6 K0/LF4=0/.240107. Exposed positive hand fixture16→4 detected exactly. No population or Eye claim.|
+|2026-10-30 / Tier1 /408-power|Two N6/A3 plants per reader; expected-n8 bootstrap half-width ≤.25 and two-times main forecast fits budget.|**PILOT_STOP**: half-width K0=.099060/LF4=.046060 passes; mean pilot bits/equality .132080/.325574. Corrected 96-plant main forecast12,520.596s exceeds12,256.091s left after a predeclared900s delivery reserve (264.505s short). Provisional cap/dimensional planning errors are preserved and corrected transparently; no changed samples or main data. All main cells NOT RUN; no main freeze, c fit, held-out law verdict, Eye range, cipher SIGNAL or recovery credit. [Report](EQUAL_PLAINTEXT_VALUE_V2_20261030.md).|
+
+NEXT: Precompute and authenticate the exact N7/A2–A3 source-weight tables so the calibrated main fits a fresh four-hour budget.
+
+## Previous daily summary retained
+
 On October 30, 2026, we compared eight kinds of made-up source text while keeping the deck cipher fixed.
 The timing of shared text alone could not predict matching cipher symbols, but a formula including the deck agreement sites worked closely on small examples.
 All sixty-four synthetic originals and their matched controls passed physical checks, and the complete pilot regenerated exactly.
@@ -13432,3 +13450,39 @@ The independent counter matched complete physical key enumeration on small binar
 
 The independent synthetic run produced the same exposed curve totals through length 14 and the same named-map count, but a reporting correctness failure prevents a passed audit. Its control totals match the available producer aggregates; those receipts do not contain the individual verdicts needed for the requested per-case comparison.
 
+
+
+<!-- step408 administrative fold: step349_IDEAS_ROWS.md; sha256:e0a4854518024dcc18eac3deada1e45c0c6ac090a4c98df35d86ab00f3fbd252 -->
+
+The repaired search matched the complete reference on all controls, and no readable text appeared. The development test passed with 7 of 8 cases at 98 percent accuracy, and the follow-up sealed round passed.
+
+| Tier | Hypothesis/test | Result | Numerical receipt |
+|---|---|---|---|
+|1|Endpoint and child exclusion-reason union preserves exhaustive conditional action search|NOTHING for cipher recovery; software control PASS|96 planned +192 fresh +192 small +1 historical exact Fraction comparisons;16 physical controls; N7 8/8 matches|
+|1|Eight independent N9 catalogues distinguish unstable selection from stable sampled mass preference|UNCLEAR for information limits|32/32 runs; 289100001: NOISE, 289100003: NOISE, 289100005: NOISE, 289100007: DISCOVERY|
+|1|Frozen ciphertext-only N9 pooled seed solver passes dev then sealed rung|UNCLEAR|Dev 7/8; misses {'DISCOVERY': 0, 'INFORMATION': 0, 'NOISE': 0, 'STABLE-INFORMATION': 0, 'UNRESOLVED': 1}; rung PASS (3/4 plants, 0/4 nulls accepted); no Eye run|
+
+Report: [CIPHERTEXT_ONLY_N9_V4_20261030.md](CIPHERTEXT_ONLY_N9_V4_20261030.md). Zero owner recovery-gate credit and no cipher SIGNAL.
+
+NEXT: Test the frozen v4 solver on fresh N11 synthetic packets with the same physical and null controls.
+
+
+<!-- step408 administrative fold: step384_IDEAS_ROWS.md; sha256:74e5c594f898a73ed3d083b29e368db8abd547e0e91859337ab46f6f58081444 -->
+
+# Step384 pending Tier1 rows
+
+Fresh-training robustness replication completed under the unchanged 189-feature K0 classifier and 346 fixed null reference; no readable Eye plaintext appeared. Fresh Eye leave-one-message-out predictions remain unavailable because the authorized cache omits those feature vectors.
+
+|Hypothesis|Expected observation|Test|Result|Numerical scope|
+|---|---|---|---|---|
+|The frozen 346 K0 classification is stable under fresh same-mixture training/test draws|Similar full-vector probabilities, typicalities and conditional verdicts|Excluded 128/64 pilot plus exactly 3 fresh 128/64 cohorts, full regeneration|UNCLEAR (conditional robustness, no cipher SIGNAL)|3/3 K0-favouring; out p 0.978514740–0.995632112; out typicality 0.069230769–0.130769231|
+|Authorized cache supports fresh Eye omission predictions|Nine cached 189-feature omission mappings|Verify EYE_READ schema before fitting|NOTHING for availability|0/9 omission vectors; per-cohort UNAVAILABLE, 346 scores labelled historical|
+
+Report: [K0_CLASSIFICATION_FRESH_TRAINING_ROBUSTNESS_20261030.md](K0_CLASSIFICATION_FRESH_TRAINING_ROBUSTNESS_20261030.md). Compact receipts: results/k0_classification_fresh_training_robustness_20261030/.
+
+
+<!-- step408 administrative fold: step404_IDEAS_ROWS.md; sha256:2b21bcefd70661ce1404bfb0178990b0cc14e9c25829a01138957c79348da524 -->
+
+| 404 | Independent six-fibre nested equality-crib census | AGREEMENT (exposed, re-sealed) | After the first preparation failed, a new seal fixed and verified the integrated report and mutation controls; the same six exposed fibres gave 60/60 physical, SAT and historical set agreements, with clean reconstruction. One selected true-crib example reduced joint support 16→4; the other five showed zero final true-crib gain. | [report](NESTED_CRIB_SIX_FIBRE_INDEPENDENT_REDTEAM_20261030.md) |
+
+The completed re-sealed census agrees across both physical and SAT routes and the historical sets, but all six inputs were already exposed and the first preparation failure remains documented. These tiny synthetic controls provide no Eye claim, population power, entropy estimate, family weight or recovery-gate credit.

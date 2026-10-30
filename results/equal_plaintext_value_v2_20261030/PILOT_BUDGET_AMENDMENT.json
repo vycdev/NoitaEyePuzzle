@@ -1,0 +1,26 @@
+{
+  "final_driver_delivery_only_change": "Stage0 reads tracked HAND_POSITIVE_PLANT.json instead of the identical historical ignored packet; no sampler or scientific values changed.",
+  "initial_driver": {
+    "bytes": 31442,
+    "sha256": "01daf2b00d7879ee425bb72cecb72d9534a7e1084e5e4e09aa97244324474ab0"
+  },
+  "preservation": "PILOT_INITIAL_BUDGET.json and generated/pilot_initial_driver.py preserve the provisional calculation and its code.",
+  "reason": "The initial copied driver imposed a 90-minute main cap not required by this task. Use the actual remainder of the owner four-hour global cap, less 900 seconds for delivery.",
+  "timing": "Recorded while the LF4 exact source weights were still computing, before bootstrap calibration or any main plant.",
+  "unchanged": [
+    "pilot seeds",
+    "conditioning law",
+    "sampler",
+    "counters",
+    "power threshold .25",
+    "2x forecast",
+    "main cells A2/A3",
+    "fresh plants",
+    "acceptance rule"
+  ],
+  "updated_driver": {
+    "bytes": 32443,
+    "sha256": "5a948e2c78689be3c5e9abf12a1df405f3552442c55377df9b3473bc8458c531"
+  },
+  "utc": "2026-10-30T01:30:30.720053+00:00"
+}
