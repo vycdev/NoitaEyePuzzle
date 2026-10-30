@@ -1,0 +1,17 @@
+{
+  "step": 667,
+  "start_utc": "2026-10-30T10:51:28Z",
+  "cap_seconds": 10800,
+  "delivery_reserve_seconds": 1200,
+  "scope": "exposed synthetic saved main corners; no Eye inputs",
+  "arms": ["R_6_3", "R_6_3_NULL", "K0", "LF4_TC6", "QT_TC6_3", "R_4_3", "R_8_0"],
+  "allocations": [4096, 4096, 4096, 1024, 1024, 1024, 1024],
+  "strata": ["all", "en", "fi"],
+  "features": ["flatness", "b", "bc", "T_b", "T_bc", "EW_raw", "EW_b", "EW_bc", "C6", "F_early", "F_late", "slope", "E8", "P8", "first_event_H", "rise"],
+  "reference": "corner rows of each arm and stratum, excluding the entire target trial before bands and calibration; fewer than three undefined",
+  "bands": "nearest rank ceil(p*n), p=.025 and .975; omit null, retain INF; inclusive boundaries; missing target outside, absent band does not exclude defined target",
+  "calibration": "each remaining reference scored against all other remaining references; upper mid-tail (greater + equal/2)/n",
+  "thresholds": [0.05, 0.01],
+  "bootstrap": "2000 resamples of whole source-trial blocks within language and book of already scored target vectors; fixed reference populations; deterministic seed 667",
+  "interpretation": "same-arm rejection is size diagnostic; cross-arm rejection is sensitivity conditional on saved prior; no classification or family verdict"
+}

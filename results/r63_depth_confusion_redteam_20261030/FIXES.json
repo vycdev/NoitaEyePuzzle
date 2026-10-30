@@ -1,0 +1,5 @@
+{
+  "first_control_failure": "The initial expected p for a defined target against an entirely missing reference column was incorrectly written as 0.5. Each reference calibration count is 1, so the independently calculated upper tail is 1.0. Corrected once; control reran successfully.",
+  "first_audit_timer": "All 64 scientific packet comparisons passed, but a null-block loop variable shadowed the monotonic start, producing an invalid elapsed-time receipt. AUDIT_BAD_TIMER.json preserves the attempt. Renamed the loop variable once; full audit rerun required before pilot.",
+  "replay_closure_scope": "The first pre-pilot replay copied the complete 667 authenticated replay closure, including 19 unused historical Python files containing counters/report consumers, contrary to the no-copy instruction. None was imported or run. The 19 copies were removed; REPLAY_FIRST.json and the first output remain. One narrowed factory-only replay reran after census and matched all 56 packets."
+}

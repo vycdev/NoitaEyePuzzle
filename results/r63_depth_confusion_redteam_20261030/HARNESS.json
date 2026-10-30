@@ -1,0 +1,27 @@
+{
+  "controls": {
+    "cases": "constant, tied outlier, boundary, missing target/column, infinity, no reference, paired exclusion, nearest rank",
+    "mutation_witnesses": [
+      "wrong tail",
+      "wrong tie",
+      "upper quantile off by one",
+      "target and paired-source leakage",
+      "undefined coerced to zero"
+    ],
+    "random_cases": 180,
+    "status": "PASS"
+  },
+  "real_shape_records": 2590,
+  "rejected_branches": [
+    "empty",
+    "nonempty-no-corner",
+    "missing-allocated-row",
+    "duplicate-identity",
+    "malformed-H",
+    "failed-control",
+    "exhausted-budget"
+  ],
+  "seconds": 13.261627083993517,
+  "shifted_target_records": 1516,
+  "status": "PASS"
+}
