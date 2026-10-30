@@ -7816,6 +7816,114 @@ Cells are group medians E8 / S2; paired effects average over the other dial.
 }
 ```
 
+## Placement
+
+```json
+{
+  "status": "PILOT_ONLY_NOT_CORNER",
+  "near_corner_descriptive": [
+    {
+      "arm": "SF11",
+      "gates": {
+        "E8": false,
+        "S2": true,
+        "triangle": true,
+        "joint": true
+      },
+      "E8": 0.278684907325684,
+      "S2": 69.5,
+      "triangle": 28.5,
+      "joint": 3,
+      "n": 8
+    },
+    {
+      "arm": "WF00",
+      "gates": {
+        "E8": false,
+        "S2": true,
+        "triangle": true,
+        "joint": true
+      },
+      "E8": 0.24595267745952676,
+      "S2": 67.0,
+      "triangle": 27.5,
+      "joint": 7,
+      "n": 8
+    },
+    {
+      "arm": "WF10",
+      "gates": {
+        "E8": false,
+        "S2": true,
+        "triangle": true,
+        "joint": true
+      },
+      "E8": 0.26788569144684254,
+      "S2": 60.5,
+      "triangle": 28.0,
+      "joint": 6,
+      "n": 8
+    },
+    {
+      "arm": "WF11",
+      "gates": {
+        "E8": false,
+        "S2": true,
+        "triangle": true,
+        "joint": true
+      },
+      "E8": 0.25475409836065577,
+      "S2": 57.5,
+      "triangle": 28.0,
+      "joint": 8,
+      "n": 8
+    },
+    {
+      "arm": "CG10",
+      "gates": {
+        "E8": false,
+        "S2": true,
+        "triangle": true,
+        "joint": true
+      },
+      "E8": 0.4192253188474256,
+      "S2": 69.5,
+      "triangle": 28.0,
+      "joint": 7,
+      "n": 8
+    },
+    {
+      "arm": "CG11",
+      "gates": {
+        "E8": false,
+        "S2": true,
+        "triangle": true,
+        "joint": true
+      },
+      "E8": 0.41287339971550496,
+      "S2": 73.5,
+      "triangle": 27.5,
+      "joint": 7,
+      "n": 8
+    }
+  ],
+  "key_counts": {
+    "en": 114185732096,
+    "fi": 913485856768
+  },
+  "key_bits": {
+    "en": 36.732591435965006,
+    "fi": 39.732591435965006
+  },
+  "below_2_40": {
+    "en": true,
+    "fi": true
+  },
+  "proof": "All6806 affine83-face decks are distinct. For each of A-3 non-anchor letters, generator/inverse (or identity/reflection) are different permutations, so the full ordered action table reveals that independent binary choice. Anchors and public geometry,A,B add no key bits. The key tuple contains the deck, so table/deck products are injective. PRNG sampling is not claimed uniform.",
+  "interpretation": "The amplitude dial permits pilot scalar near-corners, but the timing dial fails the paired power rule. These key spaces are below2^40; no confirmed corner, compute burst, exhaustive Eye search or recovery decoder is authorized. Main n32 floor claims remain unavailable."
+}
+```
+
 All copies, seeds, per-group score rows, lag numerators/denominators and generated-file hashes are retained in the task directory. Whole-group bootstrap intervals are conditional on the frozen source/key law. First-return hazard and recurrent E8 intensity have distinct denominators; a literal agreement is not merger of complete deck states. No universal family exclusion follows from a finite pilot.
 
 NEXT: Test transport-localized action geometry against the frozen first-return and recurrent-rate diagnostics on fresh synthetic source groups.
