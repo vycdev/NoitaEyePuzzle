@@ -1,0 +1,128 @@
+{
+  "bench_count": 30,
+  "checkpoint": {
+    "awake_seconds": 4853.42059129104,
+    "remaining_seconds": 9546.57940870896,
+    "stage": "M1_cpsat_bench_checkpoint",
+    "utc": "2026-10-31T02:09:14.437341+00:00"
+  },
+  "method": "M1_cpsat",
+  "rows": [
+    {
+      "active": null,
+      "calibration_after": {
+        "native": {
+          "cpu": 0.3664229999999975,
+          "value": "222e41b012c0d9c602d883f191a93deffde866f0b360c8263ce2ef2801f47f40",
+          "wall": 0.36648866697214544
+        },
+        "python": {
+          "cpu": 0.2307089999999974,
+          "value": 1080079104,
+          "wall": 0.2317686250898987
+        }
+      },
+      "calibration_before": {
+        "native": {
+          "cpu": 0.1389819999999986,
+          "value": "222e41b012c0d9c602d883f191a93deffde866f0b360c8263ce2ef2801f47f40",
+          "wall": 0.14087308291345835
+        },
+        "python": {
+          "cpu": 0.0856899999999996,
+          "value": 1080079104,
+          "wall": 0.08712799986824393
+        }
+      },
+      "cap": 67.16616587503813,
+      "classes": 2,
+      "complete": true,
+      "conflicts": 10482,
+      "cpu": 24.064489999999942,
+      "exhaustion": 23.967648250050843,
+      "exhaustion_cpu": 23.815489,
+      "first_class": 5.62455387506634,
+      "first_class_cpu": 5.532215000000001,
+      "first_conflicts": 0,
+      "identity": true,
+      "layers": {
+        "cnf_translation": {
+          "cpu": 0.8620479999999999,
+          "wall": 0.8832890000194311
+        },
+        "direct_model_construction": {
+          "cpu": 0.006448000000000009,
+          "wall": 0.006461792159825563
+        },
+        "interpreter_imports": {
+          "cpu": 1.037389,
+          "wall": 1.0703984580468386
+        },
+        "solving": {
+          "cpu": 15.007993,
+          "wall": 15.051413250155747
+        }
+      },
+      "method": "M1_cpsat",
+      "mode": "bench",
+      "output": "generated/solver/bench_M1_cpsat_463000000_attempt0.output.json",
+      "output_sha256": "5b4463fe7297c4eb766c162965b79e482b011e47818181defb8c23d05c182283",
+      "startup_stalls": [],
+      "status": "COMPLETE",
+      "stem": "bench_M1_cpsat_463000000",
+      "tag": 463000000,
+      "timeout": false,
+      "wall": 24.264530499931425
+    },
+    {
+      "active": "interpreter_imports",
+      "calibration_after": {
+        "native": {
+          "cpu": 0.36584200000000067,
+          "value": "222e41b012c0d9c602d883f191a93deffde866f0b360c8263ce2ef2801f47f40",
+          "wall": 0.36627358314581215
+        },
+        "python": {
+          "cpu": 0.2307789999999983,
+          "value": 1080079104,
+          "wall": 0.23129608295857906
+        }
+      },
+      "calibration_before": {
+        "native": {
+          "cpu": 0.3603549999999984,
+          "value": "222e41b012c0d9c602d883f191a93deffde866f0b360c8263ce2ef2801f47f40",
+          "wall": 0.36187833291478455
+        },
+        "python": {
+          "cpu": 0.23140599999999978,
+          "value": 1080079104,
+          "wall": 0.23239575000479817
+        }
+      },
+      "cap": 42.069281624862924,
+      "classes": 0,
+      "complete": false,
+      "conflicts": 0,
+      "cpu": 0.02720299999993081,
+      "exhaustion": null,
+      "exhaustion_cpu": null,
+      "first_class": null,
+      "first_class_cpu": null,
+      "first_conflicts": null,
+      "identity": false,
+      "layers": {},
+      "method": "M1_cpsat",
+      "mode": "bench",
+      "output": "generated/solver/bench_M1_cpsat_463000001_attempt0.output.json",
+      "output_sha256": "072805958e54aaf60e2b3e5f81a3dd3091ea6a9e9eaf3cc8cfd5614afc62e4ed",
+      "startup_stalls": [],
+      "status": "UNKNOWN",
+      "stem": "bench_M1_cpsat_463000001",
+      "tag": 463000001,
+      "timeout": true,
+      "wall": 42.19846404204145
+    }
+  ],
+  "status": "INCOMPLETE_CAP"
+}

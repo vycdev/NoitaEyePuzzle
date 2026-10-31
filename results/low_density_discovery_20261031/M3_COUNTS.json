@@ -1,0 +1,119 @@
+{
+  "N83_arithmetic_only": true,
+  "checkpoint": {
+    "awake_seconds": 6310.639234249946,
+    "remaining_seconds": 8089.360765750054,
+    "stage": "M3_counts_checkpoint",
+    "utc": "2026-10-31T02:33:31.661950+00:00"
+  },
+  "rows": [
+    {
+      "A": 27,
+      "L": 1027,
+      "N": 83,
+      "added_emissions": 964,
+      "added_steps": 29957,
+      "arithmetic": {
+        "clauses": 88108488218,
+        "sat_variables": 141796619
+      },
+      "could_current_emitter_write": false,
+      "domain_clauses_added": 75291677025,
+      "emitter_domain_limit": 999,
+      "formula": "per added path step: N(1+2A) SAT variables; B(N)+B(AN)+4AN+A+N+1+2AN^2 clauses; first step for a previously untracked card saves AN^2; each added read costs2AN; B(d)=1+d(d-1)/2",
+      "initial": {
+        "clauses": 1460432060,
+        "finite_constraints": 263830,
+        "finite_variables": 116311,
+        "sat_variables": 5042914
+      },
+      "m": 16,
+      "new_constant_steps": 344,
+      "path_steps": 30146,
+      "required_path_index_domain": 2241,
+      "synthetic_input_sha256": "3cfbada1f0c8fddac90268ea9171467a913603659794631361fe06cabc692b3d",
+      "tag": 753330083
+    },
+    {
+      "A": 4,
+      "L": 137,
+      "N": 11,
+      "arithmetic": {
+        "clauses": 1376506,
+        "finite_constraints": 2601,
+        "finite_variables": 1918,
+        "matches_emitter": true,
+        "sat_variables": 66386
+      },
+      "cpu": 0.22456000000000387,
+      "emitted": {
+        "clauses": 1376506,
+        "sat_variables": 66386
+      },
+      "general_source": false,
+      "input_sha256": "e77b9fb6d7559972fbc638acd0e1dbe51289a1c4088ca685dc25782c833fb0f9",
+      "m": 2,
+      "path_steps": 614,
+      "seconds": 0.22490808297879994,
+      "tag": 753330011
+    },
+    {
+      "A": 4,
+      "L": 160,
+      "N": 13,
+      "arithmetic": {
+        "clauses": 2265020,
+        "finite_constraints": 3434,
+        "finite_variables": 2427,
+        "sat_variables": 91987
+      },
+      "cpu": 0.2906370000000038,
+      "emitted": null,
+      "general_source": false,
+      "input_sha256": "f688a2e5d844ab0c5595b46c87aa35f4c65470189d998f0afe9d2baddc0e3bac",
+      "m": 3,
+      "path_steps": 718,
+      "seconds": 0.2908752500079572,
+      "tag": 753330013
+    },
+    {
+      "A": 6,
+      "L": 210,
+      "N": 17,
+      "arithmetic": {
+        "clauses": 11490788,
+        "finite_constraints": 5752,
+        "finite_variables": 4046,
+        "sat_variables": 286857
+      },
+      "cpu": 0.8131120000000038,
+      "emitted": null,
+      "general_source": false,
+      "input_sha256": "954aeeab12dbf5f3d413b0753db1d47c9bf0820fcbf9ed0bf3e1537d9f5ce758",
+      "m": 3,
+      "path_steps": 1210,
+      "seconds": 0.8137415000237525,
+      "tag": 753330017
+    },
+    {
+      "A": 7,
+      "L": 284,
+      "N": 23,
+      "arithmetic": {
+        "clauses": 46839860,
+        "finite_constraints": 10727,
+        "finite_variables": 7498,
+        "sat_variables": 783251
+      },
+      "cpu": 2.0787440000000004,
+      "emitted": null,
+      "general_source": true,
+      "input_sha256": "ef78928be52162e78bbfb431d220dea4e9e88931ca68390d1f43f39c7dc9a104",
+      "m": 4,
+      "path_steps": 2146,
+      "seconds": 2.0852550421841443,
+      "tag": 753330023
+    }
+  ],
+  "status": "DONE"
+}

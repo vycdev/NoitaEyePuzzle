@@ -1,0 +1,186 @@
+{
+  "methods": [
+    {
+      "bench": "INCOMPLETE_CAP",
+      "bench_seconds": 129.70165633107536,
+      "completion_receipt": "BENCH_COMPLETION_M1_cadical195.json",
+      "family": "M1",
+      "initial_packets_checked": 11,
+      "name": "M1_cadical195",
+      "packets_checked": 22
+    },
+    {
+      "bench": "INCOMPLETE_TIME",
+      "bench_seconds": 105.54989000037313,
+      "completion_receipt": "BENCH_COMPLETION_M1_kissat404.json",
+      "family": "M1",
+      "initial_packets_checked": 9,
+      "name": "M1_kissat404",
+      "packets_checked": 18
+    },
+    {
+      "bench": "INCOMPLETE_TIME",
+      "bench_seconds": 90.70555708371103,
+      "family": "M1",
+      "name": "M1_maplechrono",
+      "packets_checked": 8
+    },
+    {
+      "bench": "INCOMPLETE_CAP",
+      "bench_seconds": 115.56420650030486,
+      "family": "M1",
+      "name": "M1_lingeling",
+      "packets_checked": 4
+    },
+    {
+      "bench": "INCOMPLETE_TIME",
+      "bench_seconds": 46.43238691682927,
+      "family": "M1",
+      "name": "M1_glucose42",
+      "packets_checked": 6
+    },
+    {
+      "bench": "INCOMPLETE_CAP",
+      "bench_seconds": 66.46299454197288,
+      "family": "M1",
+      "name": "M1_cpsat",
+      "packets_checked": 2
+    },
+    {
+      "bench": "FAIL_RETURN_CLASS",
+      "family": "M5",
+      "landscape": "GRADIENT",
+      "name": "M5",
+      "rows": [
+        {
+          "active": "annealing",
+          "calibration_after": {
+            "native": {
+              "cpu": 0.3673540000000002,
+              "value": "222e41b012c0d9c602d883f191a93deffde866f0b360c8263ce2ef2801f47f40",
+              "wall": 0.3685818749945611
+            },
+            "python": {
+              "cpu": 0.22968900000000003,
+              "value": 1080079104,
+              "wall": 0.23004025011323392
+            }
+          },
+          "calibration_before": {
+            "native": {
+              "cpu": 0.36807199999999995,
+              "value": "222e41b012c0d9c602d883f191a93deffde866f0b360c8263ce2ef2801f47f40",
+              "wall": 0.37037641694769263
+            },
+            "python": {
+              "cpu": 0.268274,
+              "value": 1080079104,
+              "wall": 0.2689943329896778
+            }
+          },
+          "cap": 240,
+          "classes": 0,
+          "complete": false,
+          "conflicts": null,
+          "cpu": 342.619551,
+          "exhaustion": null,
+          "exhaustion_cpu": null,
+          "first_class": null,
+          "first_class_cpu": null,
+          "first_conflicts": null,
+          "layers": {},
+          "method": "M5",
+          "mode": "bench",
+          "output": "generated/solver/bench_M5_749200100_attempt0.output.json",
+          "output_sha256": "0dfa5bf32dc6544220072e9608c8016a29e1d59883f08a43ad3705814ab1c326",
+          "startup_stalls": [],
+          "status": "UNKNOWN",
+          "stem": "bench_M5_749200100",
+          "tag": 749200100,
+          "timeout": true,
+          "wall": 240.199620249914
+        },
+        {
+          "active": "annealing",
+          "calibration_after": {
+            "native": {
+              "cpu": 0.3335370000000002,
+              "value": "222e41b012c0d9c602d883f191a93deffde866f0b360c8263ce2ef2801f47f40",
+              "wall": 0.3552551669999957
+            },
+            "python": {
+              "cpu": 0.22987899999999994,
+              "value": 1080079104,
+              "wall": 0.23031549993902445
+            }
+          },
+          "calibration_before": {
+            "native": {
+              "cpu": 0.34191799999999994,
+              "value": "222e41b012c0d9c602d883f191a93deffde866f0b360c8263ce2ef2801f47f40",
+              "wall": 0.3425351248588413
+            },
+            "python": {
+              "cpu": 0.24728799999999995,
+              "value": 1080079104,
+              "wall": 0.24826337513513863
+            }
+          },
+          "cap": 240,
+          "classes": 0,
+          "complete": false,
+          "conflicts": null,
+          "cpu": 432.124812,
+          "exhaustion": null,
+          "exhaustion_cpu": null,
+          "first_class": null,
+          "first_class_cpu": null,
+          "first_conflicts": null,
+          "layers": {},
+          "method": "M5",
+          "mode": "bench",
+          "output": "generated/solver/bench_M5_749200101_attempt0.output.json",
+          "output_sha256": "b9847cef9ae29c3b671763378534c83da7cd9df63766ae0f036f0db13989811b",
+          "startup_stalls": [],
+          "status": "UNKNOWN",
+          "stem": "bench_M5_749200101",
+          "tag": 749200101,
+          "timeout": true,
+          "wall": 240.2443239998538
+        }
+      ]
+    },
+    {
+      "bench": "INCOMPLETE_CAP",
+      "family": "M2",
+      "name": "M2",
+      "packets_checked": 17
+    },
+    {
+      "bench": "INCOMPLETE_CAP",
+      "family": "M3",
+      "name": "M3",
+      "packets_checked": 19
+    },
+    {
+      "bench": "INCOMPLETE_TIME",
+      "family": "M4",
+      "name": "M4",
+      "packets_checked": 0
+    },
+    {
+      "bench": "REFERENCE",
+      "family": "M1",
+      "name": "baseline",
+      "reason": "Pinned Glucose4.1 defines all30 complete BENCH catalogues; unedited encoder/replay/grader and deterministic D1 controls. Existing reference, not a new-method pass."
+    }
+  ],
+  "repairs": {
+    "formatting": 1,
+    "legal_excluded_production": 0,
+    "logic": 0,
+    "no_value": 2
+  },
+  "sealed": true,
+  "status": "DONE"
+}

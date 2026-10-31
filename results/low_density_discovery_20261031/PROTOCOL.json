@@ -1,0 +1,131 @@
+{
+  "namespace": 753000000,
+  "synthetic_only": true,
+  "read_forbidden_running_steps": [
+    751,
+    752
+  ],
+  "stage_caps_seconds": [
+    1500,
+    2100,
+    1500,
+    3900,
+    1800,
+    1800
+  ],
+  "delivery_reserve_seconds": 1500,
+  "global_seconds": 14400,
+  "one_worker": true,
+  "stage1_cells": [
+    [
+      7,
+      3,
+      1
+    ],
+    [
+      7,
+      4,
+      1
+    ],
+    [
+      7,
+      5,
+      1
+    ],
+    [
+      9,
+      3,
+      2
+    ],
+    [
+      9,
+      4,
+      2
+    ],
+    [
+      9,
+      5,
+      2
+    ]
+  ],
+  "stage1_each": 4,
+  "stage1_cap": 120,
+  "oracle_order": [
+    "all_actions_readers",
+    "three_actions",
+    "two_actions",
+    "one_action",
+    "readers_only",
+    "plaintext_30pct",
+    "opening_plaintext"
+  ],
+  "oracle_cap": 90,
+  "method_build_order": [
+    "M1",
+    "M5",
+    "M2",
+    "M3",
+    "M4"
+  ],
+  "M1_backend_order": [
+    "cadical195",
+    "kissat404",
+    "maplechrono",
+    "lingeling",
+    "glucose42",
+    "cpsat"
+  ],
+  "M4_dial_rule": "among doses with both first-class successes, minimum integer unit count; tie median first conflicts then frozen dose order; if none readers_only",
+  "M4_cube_order": "Full selected dial, lazy permutation/injection/base-A unranking.32 uniform frozen ranks first, then remaining ranks ascending. No oracle values; no flat action list.",
+  "bench": "all complete Stage1 catalogues, complete749 D1/D2,744 twelve tiny and complete savedN9; canonical text and exact source Fraction identity, complete incremental UNSAT",
+  "bench_cap_seconds": 120,
+  "method_bench_failure": "any excluded legal BENCH class kills method; UNKNOWN is incomplete bench, never exclusion",
+  "screen_caps": {
+    "EYE": 180,
+    "N9": 60
+  },
+  "fresh_tags": [
+    753500000,
+    753500001,
+    753500002,
+    753500003,
+    753500004,
+    753500005
+  ],
+  "fresh_params": [
+    11,
+    4,
+    2,
+    1
+  ],
+  "fresh_cap": 240,
+  "fresh_selection": "first accepted class; report-only continuation within same cap",
+  "selection": "most legal EYE classes; ties paired median conflict gain on N9; ties frozen build order; if no class/no gain M1 best",
+  "root_metric": "732 G_r: one global alignment over all A; remove nine clock-zero cells once; 50*correct_r >=49*(L-9)",
+  "weights": 0,
+  "posthoc": [
+    "owner method list and cells chosen after reading749",
+    "implementation mechanisms created for753; no new scorer/source/class prior",
+    "An unrun prefix-cube prototype was replaced by full-dial cubes before any M4 bench or screen, to match the requested oracle dose.",
+    "After observed startup stalls, a persistent bench-completion worker was prepared. It may finish timing-truncated benches inside the original65minute Stage3 limit, retaining prior values and per-packet120s caps; no full-cap, error or killed method is retried. Production is unchanged."
+  ],
+  "forecast_is_not_result": true,
+  "preservation": "no Eye reads/hashes/fits; owner gate unchanged; shared ledger/map untouched",
+  "M1_bench_budget_seconds": [
+    420,
+    120,
+    240,
+    120,
+    240,
+    120
+  ],
+  "M4_sample_pipeline_cap": 1015,
+  "M4_sample_work": "32 cubes times30 seconds plus construction, under Stage3 shared time limit",
+  "BENCH_protocol": "Separate bench child: force each known witness to SAT and replay it, block its class, then require UNSAT of the complement. M4 exhausts every cube of the complement. No benchmark value enters production.",
+  "backend_adapters": {
+    "kissat404": "non-incremental: exact clause bank rebuilt for each query; assumptions as units; native conflicts unmeasured",
+    "lingeling": "unsupported limited solving: whole-call solve under controller cap",
+    "cpsat": "same Boolean CNF; one worker;30s calls"
+  },
+  "fallback_reference": "If no admitted M1/reach/gain is available, run the pinned Glucose4.1 reference that defines all30 BENCH catalogues for the requested reference screen/fresh fallback. REFERENCE never counts as a new-method PASS; the existing Stage4 clock and fresh240s cap are unchanged."
+}

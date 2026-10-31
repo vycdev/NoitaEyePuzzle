@@ -1,0 +1,80 @@
+{
+  "clauses_at_last_snapshot": 1721237,
+  "cnf_recorded_layer": {
+    "cpu": 13.286094000000002,
+    "wall": 13.32604479114525
+  },
+  "events": [
+    {
+      "clause": 1721238,
+      "cpu": 16.586807,
+      "event": "ENTER",
+      "raw_literals": 55848,
+      "wall": 16.64120108401403
+    }
+  ],
+  "interpretation": "Same90s build-only cap. Long-clause ENTER/EXIT and periodic counters measure CNF translation; no solve or key fit. Profiling overhead is included.",
+  "run": {
+    "active": "cnf_translation",
+    "calibration_after": {
+      "native": {
+        "cpu": 0.3664640000000001,
+        "value": "222e41b012c0d9c602d883f191a93deffde866f0b360c8263ce2ef2801f47f40",
+        "wall": 0.3665726250037551
+      },
+      "python": {
+        "cpu": 0.23229900000000003,
+        "value": 1080079104,
+        "wall": 0.23300695908255875
+      }
+    },
+    "calibration_before": {
+      "native": {
+        "cpu": 0.36768100000000004,
+        "value": "222e41b012c0d9c602d883f191a93deffde866f0b360c8263ce2ef2801f47f40",
+        "wall": 0.3685507501941174
+      },
+      "python": {
+        "cpu": 0.238457,
+        "value": 1080079104,
+        "wall": 0.24023616686463356
+      }
+    },
+    "cap": 90,
+    "classes": 0,
+    "complete": false,
+    "conflicts": 0,
+    "cpu": 89.73504100000001,
+    "exhaustion": null,
+    "exhaustion_cpu": null,
+    "first_class": null,
+    "first_class_cpu": null,
+    "first_conflicts": null,
+    "layers": {
+      "cnf_translation": {
+        "cpu": 13.286094000000002,
+        "wall": 13.32604479114525
+      },
+      "direct_model_construction": {
+        "cpu": 1.056257,
+        "wall": 1.0583491250872612
+      },
+      "interpreter_imports": {
+        "cpu": 2.1797099999999996,
+        "wall": 2.1920461251866072
+      }
+    },
+    "method": "M3_hoist",
+    "mode": "build",
+    "output": "generated/solver/N13_hoist_profile_attempt0.output.json",
+    "output_sha256": "ccf539474208c696027880d9d13681231d29591ed3a743fea998abfd77cef142",
+    "startup_stalls": [],
+    "status": "CAPPED_BY_ENCODING",
+    "stem": "N13_hoist_profile",
+    "tag": 749300000,
+    "timeout": true,
+    "wall": 90.21866216696799
+  },
+  "sat_variables_at_last_snapshot": 122285,
+  "solver_calls": 0
+}
