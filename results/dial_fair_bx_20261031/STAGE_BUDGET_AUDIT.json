@@ -1,0 +1,92 @@
+{
+  "all_helpers_stopped": true,
+  "cells_cut_by_time": [],
+  "elapsed_awake_seconds": 8749.955116,
+  "four_hour_cap": true,
+  "helper_exit_receipts": {
+    "outer": {
+      "attempt": 0,
+      "capped": false,
+      "cpu": 12682.1,
+      "exit": 0,
+      "stalled": false,
+      "wall": 7926.43
+    },
+    "worker0": {
+      "attempt": 0,
+      "capped": false,
+      "cpu": 6270.52,
+      "exit": 0,
+      "stalled": false,
+      "wall": 7925.23
+    },
+    "worker1": {
+      "attempt": 0,
+      "capped": false,
+      "cpu": 6409.39,
+      "exit": 0,
+      "stalled": false,
+      "wall": 7924.91
+    }
+  },
+  "shrink_steps": [],
+  "spans": {
+    "delivery": {
+      "end": "2026-10-31T19:01:45.955116+00:00",
+      "minutes": 10.74380445,
+      "nominal_minutes": 25,
+      "seconds": 644.628267,
+      "start": "2026-10-31T18:51:01.326849+00:00",
+      "within_nominal": true
+    },
+    "stage0_initial": {
+      "end": "2026-10-31T16:47:10.852514+00:00",
+      "minutes": 11.2475419,
+      "nominal_minutes": 15,
+      "seconds": 674.852514,
+      "start": "2026-10-31T16:35:56+00:00",
+      "within_nominal": true
+    },
+    "stage1_saved_and_arithmetic": {
+      "end": "2026-10-31T16:47:10.852514+00:00",
+      "minutes": 6.068659733333333,
+      "nominal_minutes": 25,
+      "seconds": 364.119584,
+      "start": "2026-10-31T16:41:06.732930+00:00",
+      "within_nominal": true
+    },
+    "stage2_initial": {
+      "end": "2026-10-31T16:49:29.241142+00:00",
+      "minutes": 1.5218227166666667,
+      "nominal_minutes": 20,
+      "seconds": 91.309363,
+      "start": "2026-10-31T16:47:57.931779+00:00",
+      "within_nominal": true
+    },
+    "stage3_power_pilot": {
+      "end": "2026-10-31T16:57:37.770263+00:00",
+      "minutes": 9.663197716666668,
+      "nominal_minutes": 15,
+      "seconds": 579.791863,
+      "start": "2026-10-31T16:47:57.978400+00:00",
+      "within_nominal": true
+    },
+    "stage4": {
+      "end": "2026-10-31T18:37:57.059913+00:00",
+      "minutes": 100.32149416666667,
+      "nominal_minutes": 110,
+      "seconds": 6019.28965,
+      "start": "2026-10-31T16:57:37.770263+00:00",
+      "within_nominal": true
+    },
+    "validation": {
+      "end": "2026-10-31T18:50:27.152278+00:00",
+      "minutes": 14.43880575,
+      "nominal_minutes": 20,
+      "seconds": 866.328345,
+      "start": "2026-10-31T18:36:00.823933+00:00",
+      "within_nominal": true
+    }
+  },
+  "stage_overlap": "Two-worker saved rebuild overlaps initial pins/control work. Optional F4 cache correction and repeated serialized control rehearsal are charged to elapsed time and pilot preparation; finalized science freeze precedes pilot. Main and first validation overlap by118seconds on separate workers."
+}

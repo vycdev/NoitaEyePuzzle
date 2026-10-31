@@ -1,8 +1,53 @@
 The Eye messages remain unreadable.
-Today I tested whether removing one extra text constraint helps a delayed model match their repeated groups.
-The corrected model still made oversized groups and lost the frozen small-group comparison to the instant model.
-Saved simulations show that accidental overlaps can reconnect the groups even after the forced constant run is removed.
-The comparison depends on assumed text matches and permits no key search on the real messages.
+An independent rebuild confirmed the earlier comparison, while correcting a claim that confused total hits with hit rates.
+Fresh artificial messages tested the delayed reader at its narrower setting, and overlapping matching spans explained many oversized groups.
+The comparison cannot change the ranking because one required test was too weak at the planned sample size, and the parallel screens also remained inconclusive.
+These results still depend on assumed text matches and give no permission to fit a key to the real messages.
+
+<!-- dial-fair-bx step778 -->
+## Step778 — independent rebuild and the delayed reader's w1 BACK3X dial
+
+|Date / Tier / ID|Hypothesis and frozen test|Result and numerical scope|
+|---|---|---|
+|2026-10-31 /Tier1 /778-rebuild|775's decision survives an independent detector, graph, encoder and paired recount.|UNCLEAR; REBUILD_SLIP: 1,235 pre-cohort blocks plus640 disjoint late controls, zero counter differences;128 corner packets encode exactly;8 saved trials replay.149/150 owner readings agree; MF rate ratio4.42087, not9 (raw hit ratio8.84 at unequal n).775 label holds. [Report](DIAL_FAIR_BX_20261031.md).|
+|2026-10-31 /Tier1 /778-giants|W4/E5 −1/−2 overlap and neighbour ties explain giant growth.|DESCRIPTIVE;256 saved blocks per cell. BX exact overlap179/230 giants; deleting−1 leaves≤5 in169/230 versus2/230 for−2. Source largest w1/w2=64/150; removing central sites38/144, full neighbour families19/55. Guaranteed settled largest5 both. Fixed book strata retained; no new law or weight.|
+|2026-10-31 /Tier1 /778-power|Both whole-rule planning targets reach.80 through the actual finalizer.|UNPOWERED: K0 atR=.17% power.67205; EVEN-or-better atR=.49% .96230;20,000 replicates/rate and exhaustive exact sign/40% boundaries. Pilot instrument43:8 p3.43356e-7 and175:7 p1.98339e-43;0 doubles,0 drops. Full census still runs.|
+|2026-10-31 /Tier1 /778-primary|Frozen w1 BACK3X against unchanged K0_W1,K0_F1 and parent-bound own null.|UNCLEAR; UNPOWERED. n8192 each; CMm5=62/26/42/0. W1BX-only:reference-only62:26 p7.85743e-5,62:42 p.0309632,62:0 p2.16840e-19. Zero null corners bound≤.000450201 at exact95%. No score move or Eye run.|
+|2026-10-31 /Tier1 /778-repeats|Repeat the old BX/F1 and unedited W2/F1 comparisons; test the optional inherited F1 fence.|REPORT_ONLY: n4096 BX/F1 CMm5=15:20 pF1=.249780 (old14:40 used8192); W2/F1=23:20 pW2=.380396; CM5F=6:1 pW2=.0625. R63_F1_BX n2048 CMm/CMm5/CM5F=11/3/2. No weight.|
+|2026-10-31 /Tier1 /778-validation|All physical, source, null, object and canonical consumer checks pass.|PASS;35,840 originals incl pilot,36,807,680 characters;8,256 null replays;171 fresh CMm5 corners plus64 balanced primary controls;8 fresh and8 saved trial object replays. Main58 whole-trial drops (EN5/FI53),pilot0;no-value draws0;STARTUP_STALL0.2 post-cohort no-value repairs,0 logic/formatting repairs,1 proved bookkeeping receipt correction. Input/ordering/startup qualifications are explicit in the report.|
+|2026-10-31 /Tier1 /778-next-power|Decompose the frozen rule's power loss and find the smallest n meeting both80% targets without drawing a cohort.|UNBUILT;10min;subjective plausibility.95;cheapness-times-plausibility5.7;0 empirical credit. Best NEXT, requires new direction.|
+|2026-10-31 /Tier1 /778-next-cuts|Certify minimal detector-window bridge cuts in saved w2 giants by book.|UNBUILT;20min;subjective plausibility.8;score2.4;0 empirical credit.|
+|2026-10-31 /Tier1 /778-next-books|Freeze a leave-one-public-book-out transport test of the same existing laws.|UNBUILT;60min;subjective plausibility.55;score.55;0 empirical credit.|
+
+The executor applies no scoreboard change. The frozen power failure takes precedence over apparent fresh advantages. All findings are conditional on map/sites plaintext equalities, with no readable unknown Eye text, key-bit removal, cipher SIGNAL, Tier2 promotion, recovery-gate credit or authorization to fit the eyes.
+
+<!-- folded step776_IDEAS_ROWS.md -->
+The synthetic two-mask near-copy census produced SIGNATURE_WEAK, with DELAY_FLAT as a report-only delay-sweep descriptor. No unknown readable text appeared; committed sites confirm 29 of 66 lag 1–32 returns in the two pairs, while the proposed sparse source implies 23 and 21 tied plaintext clocks.
+
+|Task|Hypothesis|Test|Tier1 result|Numerical result and limits|Receipt|
+|---|---|---|---|---|---|
+|776 fork_signature|Conditional delayed-reader fork fingerprint versus K0/K0_LOW|Frozen exact mask menus;4096 fresh keys per primary; disjointSstar selection/test;2000 key bootstraps|UNCLEAR|SIGNATURE_WEAK; LR1=156.329 [66.0993, 492.476]; LR2=7.53165 [2.58228, 26.5759]; joint=1177.42 [170.687, 13088]; no key bits or Eye run|[report](FORK_SIGNATURE_20261031.md)|
+
+<!-- folded step777_IDEAS_ROWS.md -->
+# Step777 Tier1 rows — lane2
+
+Two card machines were tested for making more late matches while keeping the other patterns; the report gives the full comparison and any quality flags. No readable unknown text appeared, and the source rejections, control checks, missing reference data and corrected source-screening order are recorded.
+
+|ID|Hypothesis / nearest prior|Test / result|
+|---|---|---|
+|777-ARC_SWEEP20|Single C83. X=even sites0..80; bank=first A X. Swap supports X addresses8..21 and Y odd addresses8..21 (14 per side). FIFO bank shift is modulo A, not41. Supports begin near clock20 and common transport can clear the bank after many differences. Nearest 490-T1;IM26-BG;764-GEOMETRIC_DARK32; scoped-new=True.|NOTHING / ANALYTIC_INELIGIBLE: exact odd-gap contradiction (735 constraint); no fresh comparison credit. No Eye fit, recovery credit, removed bits or automatic weight. [Report](MARATHON41_20261031.md).|
+|777-TWIN_ARC20|C has cycles41+41+1. X comprises even local sites0..38 in each41-cycle. Bank interleaves the cycles and takes first A sites. X support=local addresses4..10 on both cycles; Y support=odd local addresses4..9 on both cycles plus the fixed site82 (13 sites). Random matches can cross cycles and involve82. FIFO shift modulo A. Nearest 764-TWIN41_R6C3;490-T3;IM26-DG; scoped-new=True.|UNCLEAR / INCOMPLETE. n3072; S2=90.0; bins=[4.0, 13.0, 26.0, 42.0, 33.0]; LATE4=1287/3072 [0.40142, 0.43663]; MF=1412; CMm5=5/3072 [0.00052868, 0.0037942]; LCM=36. No Eye fit, recovery credit, removed bits or automatic weight. [Report](MARATHON41_20261031.md).|
+|777-PERIOD21_MIX|C cycles21+21+21+20. X=first10 even local sites per cycle (40). Bank interleaves the four X lists, first A entries. P uses full X and Y. FIFO shift modulo A. Nearest 764-TWIN41_R6C3;IM32-LONG_CYCLE;490-T3; scoped-new=False.|UNCLEAR / INCOMPLETE. n3072; S2=55.0; bins=[4.0, 12.0, 18.0, 18.0, 15.0]; LATE4=92/3072 [0.024209, 0.036603]; MF=1454; CMm5=8/3072 [0.0011249, 0.0051248]; LCM=4. No Eye fit, recovery credit, removed bits or automatic weight. [Report](MARATHON41_20261031.md).|
+|777-ARC_DENSE_REFLECT20|C83, full even X, firstA readers. For each letter independently shuffle the14 X addresses8..21 and14 odd Y addresses8..21, pair all consecutive entries (seven swaps each side). FIFO3 and delayed commits as COMMON. Nearest ARC_SWEEP20;IM26-RF;IM32-SND; scoped-new=True.|UNCLEAR / NOT_BUILT_ANALYTIC_SIGNATURE: same bounded-support odd-gap contradiction. No Eye fit, recovery credit, removed bits or automatic weight. [Report](MARATHON41_20261031.md).|
+|777-SLOW_TRACK_SUM20|C83 and unchanged R6 P. Read even slot2*((a+sum(last20 letters+1)) mod41). Update immediately by U_a=C P_a; context blanks0, reset20 slots. Nearest 548-PIPE_SUM;582-QT_TC6_3; scoped-new=False.|UNCLEAR / NOT_BUILT_FORCED_CLASS_ABOVE7. No Eye fit, recovery credit, removed bits or automatic weight. [Report](MARATHON41_20261031.md).|
+|777-D83_COLLISION_CUE20|State g in D83 starts identity. Read D[g(a)] for a=0..A-1. Choose each reflection h_a(x)=k_a-x uniformly from k_a outside {a+b mod83:b=0..A-1}. Update g<-g h_a. D is the arbitrary paired deck. Nearest 496-T3;511-D83;554-D83-source-collision-bound (frozen546-D83 citation typo qualified separately); scoped-new=False.|UNCLEAR / UNBUILT. No Eye fit, recovery credit, removed bits or automatic weight. [Report](MARATHON41_20261031.md).|
+|777-TRANSPORTED_ECHO20|C83 and X even. H rotates X and Y internally by20. At a apply U=C P_a H P_old^-1 H^-1 with old=FIFO20 head, identity if blank. Fixed firstA even readers. Nearest 764-TRANSPORTED_ANTIPULSE32;490-T1;548-PIPE; scoped-new=False.|UNCLEAR / NOT_BUILT_FORCED_CLASS_ABOVE7. No Eye fit, recovery credit, removed bits or automatic weight. [Report](MARATHON41_20261031.md).|
+|777-COMMON_PERIOD_SIGN21|C cycles21+21+21+20, same independent X. Each letter has one fair public-seed bit epsilon in{-1,+1}; emit D[x_a] then pull by C^epsilon. No context. Nearest 490-T3;198-abelian;PERIOD21_MIX; scoped-new=False.|UNCLEAR / UNBUILT. No Eye fit, recovery credit, removed bits or automatic weight. [Report](MARATHON41_20261031.md).|
+|777-ARC_TRIPLE_NOTCH|C cycles41+41+1, interleaved X bank as TWIN_ARC20. X support local even addresses{0,1,9,10,18,19} per cycle. Y uses corresponding odd sites plus82. Three random swaps per side. FIFO3 modulo A and delayed commit. Nearest TWIN_ARC20;IM26-DG;IM26-SF; scoped-new=True.|UNCLEAR / UNBUILT. No Eye fit, recovery credit, removed bits or automatic weight. [Report](MARATHON41_20261031.md).|
+|777-TWIN37_45_ARC|C cycles37+45+1; X even local sites before the final site in each odd cycle, bank interleaves. X support first7 X entries of each cycle; Y support first6 odd sites each plus82. Three random swaps per side, FIFO3 modulo A. Nearest 764-UNEQUAL43_39_R6C3;TWIN_ARC20; scoped-new=False.|UNCLEAR / UNBUILT. No Eye fit, recovery credit, removed bits or automatic weight. [Report](MARATHON41_20261031.md).|
+|777-SELF_COMMUTATOR20|C83, X even, unchanged R6 P. H rotates X by20 and Y by20. Define V_a=P_a H P_a^-1 H^-1 and U_a=C V_a. FirstA X bank, FIFO3 moduloA, delayed U commits. Nearest 756-CONJUGATE_SAFE3;710-PAIR_HINGE;IM15-EC; scoped-new=True.|UNCLEAR / UNBUILT. No Eye fit, recovery credit, removed bits or automatic weight. [Report](MARATHON41_20261031.md).|
+|777-ARC_ORIENTED_TRIADS|C83, firstA even bank. Shuffle14 X addresses8..21 and14 odd Y addresses8..21 per letter; rotate each of first two disjoint triples by a separate uniform orientation bit. Other sites fixed. FIFO3 moduloA, delayed commits. Nearest IM26-NT;ARC_SWEEP20;490-T1; scoped-new=True.|UNCLEAR / NOT_BUILT_ANALYTIC_SIGNATURE: same bounded-support odd-gap contradiction. No Eye fit, recovery credit, removed bits or automatic weight. [Report](MARATHON41_20261031.md).|
+|777-SAVED-LATE-CENSUS|Describe the exposed34 late matches and the differing-letter return kernel on saved766 blocks.|DESCRIPTIVE; all supplied counts confirmed;34raw/30events/29rank, lag21=10; remove two named pairs leaves21. W2 late tied rate must rise about.066→.125, or d>12 about.019→.090. Zero score weight.|
 
 <!-- delayed-window step772 -->
 ## Step772 — delayed-reader lead-in correction

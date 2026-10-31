@@ -1,0 +1,115 @@
+{
+  "Eye_exposed": {
+    "E8": 0.22727272727272727,
+    "J": 111,
+    "M": 12,
+    "R": 363,
+    "S2": 66,
+    "bins": [
+      4,
+      11,
+      17,
+      34,
+      17
+    ],
+    "closures_m": 7,
+    "histogram": {
+      "2": 41,
+      "3": 17,
+      "4": 35,
+      "5": 18
+    },
+    "passages": 18
+  },
+  "allocations": {
+    "fence": 2048,
+    "primary": 8192,
+    "report_pair": 4096
+  },
+  "frozen_shrink_order": [
+    "R63_F1_BX NOT_RUN",
+    "R63_BX/R63_W2 to2048",
+    "primaries to6144",
+    "primaries to4096 if required by time; below4096 INCOMPLETE"
+  ],
+  "labels": [
+    "FAILED_CONTROL",
+    "INCOMPLETE",
+    "NO_SOURCE",
+    "INSTRUMENT_WEAK",
+    "NULL_REACHES",
+    "UNPOWERED",
+    "W1BX_K0",
+    "W1BX_LEADS",
+    "W1BX_EVEN",
+    "W1BX_LEAN"
+  ],
+  "namespace": 778000000,
+  "posthoc": [
+    "w1 cell",
+    "BACK3X",
+    "spared window",
+    "merged card",
+    "n5",
+    "RUN5",
+    "40percent"
+  ],
+  "primary": [
+    "R63_W1_BX",
+    "K0_W1",
+    "K0_F1",
+    "R63_W1_BX_NULL"
+  ],
+  "rate_not_doubled": true,
+  "report": [
+    "R63_BX",
+    "R63_W2",
+    "R63_F1_BX"
+  ],
+  "score_rule": "Lead review only. REBUILD_FAULT or W1BX_LEADS: Context+2 Letter-dependent-2; EVEN:+1/-1; combined cap+2/-2; K0 stands/rest5steps; all else0. No Eye run/key bits.",
+  "specs": {
+    "K0_F1": [
+      "K0",
+      1,
+      0,
+      false,
+      "F4"
+    ],
+    "K0_W1": [
+      "K0",
+      1,
+      0,
+      false,
+      "unfenced"
+    ],
+    "R63_BX": [
+      "R_6_3",
+      2,
+      3,
+      false,
+      "unfenced"
+    ],
+    "R63_F1_BX": [
+      "R_6_3",
+      1,
+      3,
+      false,
+      "F4"
+    ],
+    "R63_W1_BX": [
+      "R_6_3",
+      1,
+      3,
+      false,
+      "unfenced"
+    ],
+    "R63_W2": [
+      "R_6_3",
+      2,
+      0,
+      false,
+      "unfenced"
+    ]
+  },
+  "start": "2026-10-31T16:35:56+00:00"
+}

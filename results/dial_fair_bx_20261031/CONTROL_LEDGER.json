@@ -1,0 +1,164 @@
+{
+  "bookkeeping": [
+    {
+      "fixture_hashes": [
+        {
+          "label": "FAILED_CONTROL",
+          "render_hash": "cd1823f8081fae88cd980094f5e6213ccfd1f2795e8268b04446db19d7d6fadf",
+          "row_hash": "25e019be452a3ad6ca78cf99fc729d76e8b3352d86bfeb3f9bdfad2e69def361",
+          "rows": 256,
+          "table_hash": "4ac8edb1c07f11f398a5b23096bb987cf4c2c001d8068cb40d07e17c1906d43b"
+        },
+        {
+          "label": "INCOMPLETE",
+          "render_hash": "00288958832c0f43cc6d8146213e1bb5608e06f0aa50b5e12ed25447d68de9a1",
+          "row_hash": "25e019be452a3ad6ca78cf99fc729d76e8b3352d86bfeb3f9bdfad2e69def361",
+          "rows": 256,
+          "table_hash": "4ac8edb1c07f11f398a5b23096bb987cf4c2c001d8068cb40d07e17c1906d43b"
+        },
+        {
+          "label": "NO_SOURCE",
+          "render_hash": "78ca8119f294729f90e28ddc27884be30a2555ed835cab106c4c5a941473010b",
+          "row_hash": "25e019be452a3ad6ca78cf99fc729d76e8b3352d86bfeb3f9bdfad2e69def361",
+          "rows": 256,
+          "table_hash": "4ac8edb1c07f11f398a5b23096bb987cf4c2c001d8068cb40d07e17c1906d43b"
+        },
+        {
+          "label": "INSTRUMENT_WEAK",
+          "render_hash": "0d1a7403f5b91bc6dc08596cf91ce46469bd20d5de2177f2d570326e9fda9176",
+          "row_hash": "25e019be452a3ad6ca78cf99fc729d76e8b3352d86bfeb3f9bdfad2e69def361",
+          "rows": 256,
+          "table_hash": "4ac8edb1c07f11f398a5b23096bb987cf4c2c001d8068cb40d07e17c1906d43b"
+        },
+        {
+          "label": "NULL_REACHES",
+          "render_hash": "714585bbb4022bda3de3cfd5a3b95f51ee9bc4b3636e830e280709e6e901a691",
+          "row_hash": "ffae576ca659a1240c608b4488e5cfdab7d3f791b5bdfdf67fe70ef6a61cb7f0",
+          "rows": 256,
+          "table_hash": "8e5fb54ff9ef6d12b648ba4407cf289bd56dfebae8e7e5b1103a4e78c7944016"
+        },
+        {
+          "label": "UNPOWERED",
+          "render_hash": "1e89512376375135be88a13850568b1c51f7684621c10c890d1027f2491022b2",
+          "row_hash": "25e019be452a3ad6ca78cf99fc729d76e8b3352d86bfeb3f9bdfad2e69def361",
+          "rows": 256,
+          "table_hash": "4ac8edb1c07f11f398a5b23096bb987cf4c2c001d8068cb40d07e17c1906d43b"
+        },
+        {
+          "label": "W1BX_K0",
+          "render_hash": "19e55f122cfeee48079e376b9f01f790ee83d4d36bdc0cb490ea55de433e5e84",
+          "row_hash": "63501b2ab240ff7ffcc06658abb510a236c3f2c1789963e48830fd290df00bfb",
+          "rows": 256,
+          "table_hash": "04c43db308cc1f1c9ee2e153b3f5446d28f33b463fc0d06bd0f0436fb5e63771"
+        },
+        {
+          "label": "W1BX_LEADS",
+          "render_hash": "3524a45386b2ebf25427f96137701109d734c612efecabd283e1e8f0320542dc",
+          "row_hash": "8336d56bfc73ceb928f0398908e1cdbdbf9d1a026e3e2812f3e34907175567ec",
+          "rows": 256,
+          "table_hash": "d6cc21ab29fc722c6947ef0af09ff71d92af2a58321de36c9cdc47c1ae52d5bd"
+        },
+        {
+          "label": "W1BX_EVEN",
+          "render_hash": "6b3c0f335120d63090c02a126df064e2525c61fa184f2db88d139086a46cbf96",
+          "row_hash": "b00f682f76f6984a881c8cf54c06884d8e2134c44636095641a17a8df17f1a4e",
+          "rows": 256,
+          "table_hash": "b63c0b6efc483d357d94e482eef65b6727f368e0a6cc2d0fb9d90be17f6d93b3"
+        },
+        {
+          "label": "W1BX_LEAN",
+          "render_hash": "d7439746a41704ccff291e0aa860f9b31416ab0488507ac700d4966a4fc94f15",
+          "row_hash": "b91aff4a8e6c1aa58f5feda6c328befa6acc5e8b78c397cc11b322bc74af2efc",
+          "rows": 256,
+          "table_hash": "8a74cc1bf9abfd0dc65545e9e4f58c18d7b0d87e7edf2a60c4f16b67b2dca2d4"
+        }
+      ],
+      "instrument_hash": "b4249340e8f2dfe718c69ba160a5101da19ba8deb2a2cc454ddc46923dde1691",
+      "issue": "The last canonical fixture comparison omitted the rows=256 metadata key from its new receipt. Every label had passed, and main/pilot/instrument/renderer comparisons already matched. Added the missing metadata field and repeated all10 serialized fixture comparisons.",
+      "kind": "bookkeeping",
+      "main_table_hash": "3fd816cc86078cb73d90d96e4c68cb944a325f7051feba86f924c20b4e291f42",
+      "measurements_identical": true,
+      "numeric_repairs": 0,
+      "pilot_table_hash": "05c401fbbd16f964953e634d21ea1608f935389681be489e70773ab76c205ef8"
+    }
+  ],
+  "complete": true,
+  "controls_done": true,
+  "failed_control": false,
+  "formatting_repairs": 0,
+  "instrument": true,
+  "logic_repairs": 0,
+  "measured_roster_hash": "01af9a5dc46e0d9f72ba9bc8ab2b1fe3f2ffaabe86198440f729a5492713c191",
+  "no_value_draws_by_cell": {
+    "K0_F1": 0,
+    "K0_W1": 0,
+    "R63_BX": 0,
+    "R63_F1_BX": 0,
+    "R63_W1_BX": 0,
+    "R63_W1_BX_NULL": 0,
+    "R63_W2": 0
+  },
+  "no_value_failed": false,
+  "no_value_repairs": 2,
+  "postcohort_measurement_repairs": [],
+  "postcohort_no_value": [
+    {
+      "issue": "Expected-plan metadata function retained the pre-isolation module binding for the optional fenced BACK cell.",
+      "ordinal": 1,
+      "proof": "All1088 pilot rows canonically replayed and authenticated after rebinding; both expected-plan hashes now equal the actual isolated plan.",
+      "redraw": false,
+      "values_changed": false
+    },
+    {
+      "after": "5c02e64aa2e4719e6174c91f485853bc22060db51dbd52470e1022ec96ad94be",
+      "before": "f001e35f75bc6f9d0cd15ce9de5050c112c8812968c5c0ce299695bd1970e870",
+      "change": "Disable Python ITIMER_REAL immediately before Node exec. Node already writes its own CPU heartbeat.",
+      "child_exits": [
+        {
+          "attempt": 0,
+          "capped": false,
+          "cpu": 10.0187,
+          "exit": 142,
+          "stalled": false,
+          "wall": 10.2846
+        },
+        {
+          "attempt": 0,
+          "capped": false,
+          "cpu": 10.0054,
+          "exit": 142,
+          "stalled": false,
+          "wall": 10.2756
+        }
+      ],
+      "file": "keyexec778.py",
+      "issue": "Watchdog Python heartbeat ITIMER_REAL survived exec into Node; SIGALRM terminated both main key constructors at10CPU seconds.",
+      "kind": "no_value",
+      "main_cipher_values_existed": false,
+      "ordinal": 2,
+      "proof_pending": "Preserve partial keys and compare every completed key after deterministic regeneration; validate eight balanced trial objects.",
+      "redraw": false,
+      "startup_stall": false
+    }
+  ],
+  "powered": false,
+  "precohort_no_value": [
+    {
+      "issue": "Independent zero-delay encoder indexed history before overriding current letter. Fixed before any fresh cipher cohort; saved replay rerun.",
+      "values_existed": false
+    },
+    {
+      "issue": "Isolated BACK/F4 plan cache after optional-cell source assertion; source values were not returned before the fix.",
+      "values_existed": false
+    },
+    {
+      "issue": "Two pre-cohort reset jobs accidentally wrote the same control-fixture ledger. One rehearsal assertion failed. Both jobs ended; the entire controls replay was then rerun serially before fresh data.",
+      "values_existed": false
+    },
+    {
+      "issue": "Missing scipy.stats binom import in power helper. Fixed and rerun before any fresh cohort.",
+      "values_existed": false
+    }
+  ],
+  "source_failed": false
+}

@@ -1,0 +1,31 @@
+{
+  "after": "5c02e64aa2e4719e6174c91f485853bc22060db51dbd52470e1022ec96ad94be",
+  "before": "f001e35f75bc6f9d0cd15ce9de5050c112c8812968c5c0ce299695bd1970e870",
+  "change": "Disable Python ITIMER_REAL immediately before Node exec. Node already writes its own CPU heartbeat.",
+  "child_exits": [
+    {
+      "attempt": 0,
+      "capped": false,
+      "cpu": 10.0187,
+      "exit": 142,
+      "stalled": false,
+      "wall": 10.2846
+    },
+    {
+      "attempt": 0,
+      "capped": false,
+      "cpu": 10.0054,
+      "exit": 142,
+      "stalled": false,
+      "wall": 10.2756
+    }
+  ],
+  "file": "keyexec778.py",
+  "issue": "Watchdog Python heartbeat ITIMER_REAL survived exec into Node; SIGALRM terminated both main key constructors at10CPU seconds.",
+  "kind": "no_value",
+  "main_cipher_values_existed": false,
+  "ordinal": 2,
+  "proof_pending": "Preserve partial keys and compare every completed key after deterministic regeneration; validate eight balanced trial objects.",
+  "redraw": false,
+  "startup_stall": false
+}
