@@ -1,0 +1,19 @@
+{
+  "status": "OWN_OUTPUT_WRITE_GUARD",
+  "files": [
+    "POST_SEAL_FAULT.json",
+    "EYE_UNUSABLE.json",
+    "CONTROL_LEDGER.json",
+    "CONTROL_STATE_SEAL.json",
+    "CLOCK.jsonl",
+    "STARTUP_STALL.jsonl",
+    "VERDICT.json",
+    "VERDICT.txt",
+    "REPORT_FACTS.json",
+    "ALL_TABLES_REBUILD.json",
+    "notes/CROSS_BODY_SURFACE_20261031.md"
+  ],
+  "mode": "0444",
+  "reason": "Prevent delayed quarantined metadata transport from changing sealed invalidation output; no system settings or other process permissions changed.",
+  "recovery": "Restore owner-write only after the two blocked own exec sessions are stopped or confirmed ended."
+}

@@ -1,0 +1,156 @@
+{
+  "complete": true,
+  "controls_pass": false,
+  "eye_open_attempts": 1,
+  "items": {
+    "Eye_format_and_map_adapter": {
+      "receipt": "EYE_ADAPTER_CONTROL.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    "LDA_fit": {
+      "receipt": "CONSUMER_CONTROLS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    "S2_raw_first32": {
+      "receipt": "S2_RAW_CONTROL.json",
+      "role": "DESCRIPTIVE",
+      "status": "DONE"
+    },
+    "Stage1_label": {
+      "receipt": "TIE_SPLIT_CONTROLS.json",
+      "role": "DESCRIPTIVE",
+      "status": "DONE"
+    },
+    "Stage1_tie_split": {
+      "receipt": "TIE_SPLIT_CONTROLS.json",
+      "role": "DESCRIPTIVE",
+      "status": "DONE"
+    },
+    "all_label_branches": {
+      "receipt": "CONSUMER_CONTROLS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    "d0_events": {
+      "receipt": "COUNTER_CONTROLS.json",
+      "role": "DESCRIPTIVE",
+      "status": "DONE"
+    },
+    "density_bins": {
+      "receipt": "CONSUMER_CONTROLS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    "early_eye_guard": {
+      "receipt": "CONSUMER_CONTROLS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    "finalizer": {
+      "receipt": "CONSUMER_CONTROLS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    "flatness_E": {
+      "receipt": "COUNTER_CONTROLS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    "null_own_detector": {
+      "receipt": "NULL_DETECTOR_CONTROLS.json",
+      "role": "DESCRIPTIVE",
+      "status": "DONE"
+    },
+    "opening_tree": {
+      "receipt": "COUNTER_CONTROLS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    "partial_AUC": {
+      "receipt": "CONSUMER_CONTROLS.json",
+      "role": "DESCRIPTIVE",
+      "status": "DONE"
+    },
+    "passage_mask": {
+      "receipt": "COUNTER_CONTROLS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    "power_gate": {
+      "receipt": "CONSUMER_CONTROLS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    "primary_reducer": {
+      "receipt": "CONSUMER_CONTROLS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    "reliability_reducer": {
+      "receipt": "CONSUMER_CONTROLS.json",
+      "role": "DESCRIPTIVE",
+      "status": "DONE"
+    },
+    "renderer": {
+      "receipt": "CONSUMER_CONTROLS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    "slow_recount": {
+      "receipt": "COUNTER_CONTROLS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    "source_gate": {
+      "receipt": "CONSUMER_CONTROLS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    "surface_counter": {
+      "receipt": "COUNTER_CONTROLS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    "validation_adapter": {
+      "receipt": "CONSUMER_CONTROLS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    },
+    "whole_trial_join": {
+      "receipt": "CONSUMER_CONTROLS.json",
+      "role": "VERDICT",
+      "status": "DONE"
+    }
+  },
+  "power_pass": true,
+  "repairs": {
+    "bookkeeping": [
+      "The earlier public-prose census named by758 was omitted from the initial Stage1 manifest. Added as LATE_DESCRIPTIVE saved input coverage with the same frozen tie counter/categories/cutoff; existing cell values unchanged, no gate effect. Empty rebuild includes these rows.",
+      "Expanded slow validation to reconstruct E/A and all primary sums from independent masked Counter frequencies plus slow C/Op, and independently recount the raw within-body total. This adds verification only; no production measurement or rule changes."
+    ],
+    "formatting": [
+      "Compact serialization for JSON tables above900000 pretty-printed bytes keeps every value identical (canonical object hash checked), ensuring the1MiB artifact limit. One formatting-only repair; no counters, gates, intervals or scientific labels changed.",
+      "Markdown report template had one mismatched string quote and did not parse during the intentional S2 hold. Corrected the quote; all numerical JSON values, scientific code and decisions identical. Formatting-only repair2/3, before the Eye seal. Added parse check for every owned script before resumed execution."
+    ],
+    "postblock_no_value": [
+      "Launcher watchdog called sandbox-unavailable /bin/ps at90s and its undefined stdout crashed the passive launcher. Partial audit rows retained until identical replay. Replaced process-list command by own-child self CPU proof/native libproc probe; no measurement or scientific setting changed. One no-value repair.",
+      "Saved751 nulls omit H. Stage2 stopped before any null measurement with KeyError H. Compiled unchanged751 own detector under owned generated, independently matched8 originals and4 null slow counts before null cohort; resumed by preserving5120 completed original rows exactly. Second no-value fix; no scientific counter/settings or existing value changed."
+    ],
+    "preblock_no_value": [],
+    "wrong_value_logic": [
+      "Before any Stage4 execution, source audit caught an unexecuted report-only adapter that incorrectly described the exposed64 adjacent count as within-body. Replaced it by the actual historical cross-body body-pair d1 opportunities after each longest opening and d2..40 denominator; fixed geometry asserts6161/207842. No Eye data read and no measured value changed; conservatively charged one logic repair.",
+      "Before any Eye read/seal, found Stage1 interpreted S2 1152 opportunities as the late33-64 event bin. Corrected report-only cap to raw first32 body-pair S2 opportunities, including aliases. Replay all saved53,696 rows with all old fields proved identical except corrected S2 summary/label. Surface primaries, source gate, fit and power definitions unchanged. Second logic repair; Stage3/4 held until replay completes."
+    ]
+  },
+  "sealed_before_eye": true,
+  "source_light": [
+    "T_adj",
+    "T_near",
+    "T_late",
+    "T_far"
+  ],
+  "eye_unusable": true,
+  "postseal_fault": "POST_SEAL_FAULT.json"
+}

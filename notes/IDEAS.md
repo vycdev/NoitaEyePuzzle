@@ -1,8 +1,86 @@
-On October 31, I tested whether shared return patterns distinguish repeated hidden letters from accidental matches after matching return counts.
-No readable Eye text appeared, and no key was fitted.
-The old clustering result mixed groups with very different return totals, and the replacement score failed the required control gate.
-Its Eye estimate remains too uncertain to use and changes no ranking.
-One site removal clears all forced triples, and the next task is to explain why the FRAME controls still contain many true ties.
+On October 31, I compared equal labels between messages at different times using saved test messages.
+No readable text appeared, and no hidden key was fitted.
+A control fault prevented use of the final comparison.
+The separate audit found that one built design crossed the cutoff for returns on different letters.
+The next task is to repair the saved-message replay and check every output before any future Eye comparison.
+
+## Step760 — cross-body unequal-clock surface
+
+|Date / Tier / ID|Hypothesis and test|Result and scope|
+|---|---|---|
+|2026-10-31 / Tier1 / 760-unequal|Equal labels on different letters may exceed about three times chance; split saved known-text returns in frozen lag bins.|REPORT_ONLY / ABOVE_CAP: R_6_3; raw S2 unequal q97.5 is tested against45, with machines above it named in the report; no model exclusion or score.|
+|2026-10-31 / Tier1 / 760-FRAME|Pending delimiter products leave synchronized physical decks before commit; split delimiter ties, other ties and unequal returns.|REPORT_ONLY; matched strictR0 remains rich in true ties; exact pooled split in report. No claim that strictR0 forbids all realized ties.|
+|2026-10-31 / Tier1 / 760-surface|Cross-body unequal clocks provide a source-light second test after subtracting block flatness.|UNCLEAR / FAILED_CONTROL; SOURCE_LIGHT=["T_adj","T_near","T_late","T_far"]; no new cipher/source draws or key fit.|
+|2026-10-31 / Tier1 / 760-reliability|Compare primary correlation with within-body2–12 against split-half sampling diagnostics before interpreting it.|REPORT_ONLY; adjacent rho/ceiling K0 -0.125/0.373; K0_LOW -0.063/0.351; R_6_3 -0.044/0.239. Ceilings are dependence-limited diagnostics.|
+|2026-10-31 / Tier1 / 760-power-Eye|Fit train-only composite if source gate passes; require one absolute expected likelihood bit in both required populations before one Eye opening.|Frozen result FAILED_CONTROL; raw Eye opens=1; no scoreboard change or removed key bits.|
+|2026-10-31 / Tier1 / 760-validation|Independent slow recount, historical event replay, empty rebuild and actual sealed-state labels.|PRIMARY_RECOUNT_PASS; late descriptive rebuild FAILED after seal, so Eye is UNUSABLE / FAILED_CONTROL; 192 balanced slow blocks; two no-value repairs, two logic repairs; STARTUP_STALL=6. [Report](CROSS_BODY_SURFACE_20261031.md).|
+|2026-10-31 / Tier1 / 760-unbuilt-1|Derive exact unequal-clock chance expectation with opening-tree dependence and finite plug-in flatness bias.|UNBUILT;20min, subjective plausibility.85, cheapness×plausibility2.55;0 credit.|
+|2026-10-31 / Tier1 / 760-unbuilt-2|Compare existing surfaces within matched within-body total and flatness strata, with support gaps visible.|UNBUILT;25min, subjective plausibility.75, cheapness×plausibility1.80;0 credit.|
+|2026-10-31 / Tier1 / 760-unbuilt-3|Derive saved FRAME delimiter-free synchronization run contributions to true ties.|UNBUILT;30min, subjective plausibility.70, cheapness×plausibility1.40;0 credit.|
+
+|2026-10-31 / Tier1 / 760-postseal|Frozen late empty rebuild must include the complete saved Stage1 input.|FAILED_CONTROL: omitted32768 extra-prose rows after seal. No code repair or raw Eye reread; all stored Eye placements/LRs are unusable diagnostics. Primary source/power tables stand, with zero Eye credit.|
+|2026-10-31 / Tier1 / 760-unbuilt-0|Repair the saved-data rebuild adapter and fully rehearse every table without Eye access.|POST_HOC UNBUILT;20min, subjective plausibility1.00, cheapness×plausibility3.00; new direction required, not started here.|
+
+NEXT: Repair and fully validate the saved-data surface rebuild pipeline without reading the Eye.
+
+
+# Step757 pending Tier1 rows
+
+Whole unbroken windows reach the frozen15% plaintext R/J shape window, but the frozen cipher frontier is MIXED and the final result is UNPOWERED_COHORT. No unknown readable text appeared; all conclusions are conditional on the exposed source menu and no Eye/key bits were removed.
+
+|Tier / law|Frozen screen|Result|
+|---|---|---|
+|1 / map anatomy|256 saved K0 packets,128EN128FI; published component receipt only|OUTSIDE:within_subtree_share; ten rigid runs confirmed; no score weight|
+|1 / fragmentation|64 sources each BASELINE/RECORD_RETURN_4/PAIR_RETURN_1/PAIR_RETURN_4|FRAGMENTED; source-only, not a cipher-family rejection|
+|1 /757-WW_L28_B140|WHOLE_WINDOW_BUDGET; S4 L28 copies[3, 3, 3, 4],h4,B0140;64 source audit|SOURCE_AUDIT_LEGAL; K0:S237/J121/CM0/64, IRREG_R6_3:S227.5/J87/CM0/64|
+|1 /757-WW_L28_B210|WHOLE_WINDOW_BUDGET; S4 L28 copies[3, 3, 3, 4],h4,B0210;64 source audit|SOURCE_AUDIT_LEGAL; K0:S243.5/J121/CM0/64, IRREG_R6_3:S230.5/J87/CM0/64|
+|1 /757-WW_L28_B280|WHOLE_WINDOW_BUDGET; S4 L28 copies[3, 3, 3, 4],h4,B0280;64 source audit|SOURCE_AUDIT_LEGAL; K0:S249.5/J148.5/CM0/64, IRREG_R6_3:S239.5/J94/CM0/64|
+|1 /757-WW_L36_B140|WHOLE_WINDOW_BUDGET; S3 L36 copies[3, 3, 4],h4,B0140;64 source audit|SOURCE_AUDIT_LEGAL; K0:S238.5/J118/CM1/64, IRREG_R6_3:S227/J113/CM0/64|
+|1 /757-WW_L36_B210|WHOLE_WINDOW_BUDGET; S3 L36 copies[3, 3, 4],h4,B0210;64 source audit|SOURCE_AUDIT_LEGAL; K0:S241/J118/CM0/64, IRREG_R6_3:S234/J113/CM0/64|
+|1 /757-WW_L36_B280|WHOLE_WINDOW_BUDGET; S3 L36 copies[3, 3, 4],h4,B0280;64 source audit|SOURCE_AUDIT_LEGAL; K0:S247/J145/CM0/64, IRREG_R6_3:S239/J118/CM0/64|
+|1 /757-SR_L28_B140|SEGMENT_RECENSION; S4 L28 copies[3, 3, 3, 4],h8,B0140;64 source audit|ILLEGAL_SOURCE; |
+|1 /757-SR_L28_B210|SEGMENT_RECENSION; S4 L28 copies[3, 3, 3, 4],h8,B0210;64 source audit|ILLEGAL_SOURCE; |
+|1 /757-SR_L28_B280|SEGMENT_RECENSION; S4 L28 copies[3, 3, 3, 4],h8,B0280;64 source audit|ILLEGAL_SOURCE; |
+|1 /757-SR_L36_B140|SEGMENT_RECENSION; S3 L36 copies[3, 3, 4],h8,B0140;64 source audit|SOURCE_AUDIT_LEGAL; K0:S235/J116/CM1/64, IRREG_R6_3:S225.5/J111/CM0/64|
+|1 /757-SR_L36_B210|SEGMENT_RECENSION; S3 L36 copies[3, 3, 4],h8,B0210;64 source audit|SOURCE_AUDIT_LEGAL / FRONTIER_ILLEGAL_SOURCE; |
+|1 /757-SR_L36_B280|SEGMENT_RECENSION; S3 L36 copies[3, 3, 4],h8,B0280;64 source audit|ILLEGAL_SOURCE; |
+|1 /757-OVERLAP_CYCLE_BUDGET|UNBUILT; Test compatible overlapping whole quotation windows and funded internal repeats against the69-cycle floor while keeping the combinedR/J budget. Source-only geometry first; no cipher/key solver.|NOT_RUN; no empirical credit|
+|1 /757-CONSTRUCTIVE_WHOLE_WINDOW_PACK_DP|UNBUILT; Pack whole quotations constructively by public-tree capacities, so a feasible prior is not discarded by rare20000-proposal failures; no key selection.|NOT_RUN; no empirical credit|
+|1 /757-PAIRWISE_TIE_SEPARATOR_BUDGET|UNBUILT; Place complete short return windows with pair-wise untied separators, preventing neighbouring tiles from accidentally forming>=24-character passages; keep quote reservations intact.|NOT_RUN; no empirical credit|
+|1 /757-WORD_BOUNDARY_BUDGET_DP|UNBUILT; Use complete public word windows and exact source-only length/quote/tie packing to avoid private-tail word truncation. Nearest745 pair and older indel/refrain rows.|NOT_RUN; no empirical credit|
+
+|Tier / prior source law|Source-only replay|Result|
+|---|---|---|
+|1 /757-control-BASELINE|64 old745 source seeds; no new cipher draws|0.00090009 below24; 1102/1111 whole|
+|1 /757-control-PAIR_RETURN_1|64 old745 source seeds; no new cipher draws|0.664062 below24; 238/1024 whole|
+|1 /757-control-PAIR_RETURN_4|64 old745 source seeds; no new cipher draws|1 below24; 0/1024 whole|
+|1 /757-control-RECORD_RETURN_4|64 old745 source seeds; no new cipher draws|1 below24; 0/1495 whole|
+
+
+[Report](../WHOLE_WINDOW_SOURCE_20261031.md); [compact receipts](../../results/whole_window_source_20261031/FINAL_STATE.json). Lead review owns all scoreboard changes; no shared ledger/map/AGENTS edit in lane3.
+
+
+The independent rebuild reproduced the saved corner counts and completed the fresh deck and reader comparison, including the alternative tie dose for the letter dependent machine. No unknown readable text appeared; all findings remain conditional on the imposed plaintext map and return ties.
+
+|Tier1 row|Hypothesis and expected observation|Test|Result|Numerical line|
+|---|---|---|---|---|
+|759-T1-A / item818|752 corner edge survives independent measurement rebuild.|Frozen hash recount plus new closure/source/codecs/reducer.|UNCLEAR, conditional EDGE_REPLICATES|1591 saved rows,0 discrepancies; 23/1536 R63w2 versus 0/1536 K0w2.|
+|759-T1-B / item818 own dial|K0w1 may close the corner gap.|Fresh trial-paired full-size K0w1 with own null.|UNCLEAR, conditional OWN_DIAL_CONTEXT|K0w1 6/1536;paired context-above p=0.0011578500270843506.|
+|759-T1-C / item819|Distinct opening-tree events reduce duplicated early raw counts.|Own event counter on751 prose and752 map packets.|UNCLEAR, descriptive|Zero756 event-median discrepancies; bin17–32 prose medians K0=17.0,R63=16.0 versus Eye30.|
+
+Report: [MAP_CORNER_REDTEAM_20261031](../MAP_CORNER_REDTEAM_20261031.md). Lead only applies the frozen once-only752 scoreboard rule after review; no shared-ledger edit or automatic weight change here. All findings are conditional on map/sites plaintext equalities, with zero key-bit, cipher SIGNAL or recovery-gate credit.
+
+
+# Step761 lane3 pending rows
+
+We compared agreements between messages that leave their shared opening early, using saved prose and 512 fresh synthetic sources under five fixed machines; no readable Eye plaintext appeared. The supplied event counts were confirmed, the result was STATISTIC_WEAK, and the table-switching construction gave INDICATOR_OUT; the next task is to derive the existing machines’ cross-branch return kernel.
+
+|Tier1 row|Hypothesis / expected observation|Test and numerical result|Status|
+|---|---|---|---|
+|761-BRANCH-RETURN|Same-clock cross-branch returns separate common-table, fork-table and shared-text readings.|512 EN/FI paired sources×5; EyeX18,Z7,V0/3/4/11/7; STATISTIC_WEAK; INDICATOR_OUT. [Report](../BRANCH_RETURN_20261031.md)|UNCLEAR|
+|761-MACHINE-BLIND|A fixed machine does not favor detection within the two exposed subtrees.|Saved3×1024; MACHINE_BLIND; paired whole-trial median detection gaps0,0,0 with exact95[0,0]. Report-only; no scoreboard credit.|NOTHING|
+|761-K0-BRANCH|Independent legal K0 tables at decoded forks remove excess cross-branch returns.|Legal causal routing and independent physical inverse; branchXmedian7; INDICATOR_OUT. Closes item270 table-switching form only ifOUT; no key-bit or recovery credit.|NOTHING|
+
 
 ## Step758 — return ties after matching counts
 

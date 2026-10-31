@@ -1,0 +1,103 @@
+{
+  "E": "Op times sum squared label frequencies after longest-opening mask OPEN; plug-in finite-block expectation, not an unbiased iid estimator.",
+  "d_bins": [
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      5,
+      8
+    ],
+    [
+      9,
+      12
+    ],
+    [
+      13,
+      32
+    ],
+    [
+      33,
+      64
+    ]
+  ],
+  "exposed_eye": [
+    "old64 adjacent/D.819684",
+    "S2 raw66 and same-clock73",
+    "within-body132/564",
+    "b110.904",
+    "opening tree and detector map"
+  ],
+  "fit": "Pooled within-class LDA on train prose K0_LOW vs R6; pinv rcond1e-10. No further fitting. Held-out pooled10 equal-mass quantile bins, add.5.",
+  "labels": [
+    "FAILED_CONTROL",
+    "INCOMPLETE",
+    "SOURCE_HEAVY",
+    "STATISTIC_WEAK",
+    "CROSS_BOTH_OUT",
+    "CROSS_K0",
+    "CROSS_CONTEXT",
+    "SOURCE_DEPENDENT",
+    "CROSS_NEITHER"
+  ],
+  "lag_bins": [
+    [
+      1,
+      8
+    ],
+    [
+      9,
+      16
+    ],
+    [
+      17,
+      32
+    ],
+    [
+      33,
+      64
+    ],
+    [
+      65,
+      100000
+    ]
+  ],
+  "language_gate": "All verdict arms in both streams must pass EN/FI shift <= half pooled prose K0-R6 gap.",
+  "mask": "Only direct paired positions of own detector passages; either orientation; alias-union by position-node; no transitive closure.",
+  "partial_auc": "Held-out conditional pair-weighted AUC within five strata cut at pooled train prose within-body2-12 quintiles.",
+  "posthoc": [
+    "All bins, primaries, E, M, thresholds8x/2x and model arms chosen after earlier exposed Eye statistics, frozen here before a new Eye value."
+  ],
+  "power": "Both expected absolute log2 LR >=1 bit under each arm in prose K0_LOW/R6 and MAP K0/R6.",
+  "primaries": [
+    "T_adj",
+    "T_near",
+    "T_late",
+    "T_far"
+  ],
+  "raw_eye_opens": 0,
+  "reliability": "Fixed opportunity-hash halves, Spearman-Brown; ceiling sqrt(reliabilities). Sampling diagnostic with dependent positions, not a rigorous population bound.",
+  "repair_limits": {
+    "formatting": 3,
+    "logic": 2,
+    "no_value": 2
+  },
+  "source_gate": "Both K0/R6 prose-map differences <= half prose gap; nonzero same-sign gaps.",
+  "split": "SHA256(760000002/trial) first4 little endian modulo2; all arms of trial together.",
+  "stage_caps_minutes": [
+    20,
+    35,
+    30,
+    20,
+    10
+  ]
+}
