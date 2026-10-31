@@ -1,0 +1,35 @@
+{
+  "all_bindings_cap": 20000,
+  "all_bindings_draws": 64,
+  "cap_cpu": 240,
+  "cells": [
+    "OPEN_A4",
+    "CLOSED_A4",
+    "OPEN_A3",
+    "CLOSED_A3"
+  ],
+  "census_draws": 10000,
+  "conditioning": "OPEN sampler rejects keys without any S or recipe crossing; CLOSED unconditioned",
+  "methods": [
+    "kissat404",
+    "sampler"
+  ],
+  "node_cap": 20000,
+  "packets_per_cell": 8,
+  "post_hoc": [
+    "OPEN/CLOSED from exposed packets",
+    "cell sizes",
+    "conditioning on a crossing"
+  ],
+  "selection": "unchanged model518 consecutive plant tags; first come by ciphertext shape only",
+  "source": "unchanged753 probability >0",
+  "stage_seconds": [
+    1200,
+    2100,
+    900,
+    7500,
+    900,
+    1500
+  ],
+  "weight": 0
+}
