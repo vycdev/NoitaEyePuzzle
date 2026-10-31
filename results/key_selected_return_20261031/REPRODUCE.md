@@ -6,7 +6,7 @@ The named751 generated main packets/nulls/rows, main object manifest, accepted L
 
 ```sh
 mkdir -p results/key_selected_return_20261031/generated/tmp results/key_selected_return_20261031/generated/cache
-clang++ -std=c++17 -O3 -dynamiclib results/key_selected_return_20261031/theory754.cpp -o results/key_selected_return_20261031/generated/theory754.dylib
+TMPDIR="$PWD/results/key_selected_return_20261031/generated/tmp" clang++ -std=c++17 -O3 -dynamiclib results/key_selected_return_20261031/theory754.cpp -o results/key_selected_return_20261031/generated/theory754.dylib
 LC_ALL=C LANG=C PYTHONUTF8=1 /Users/vycdev/eyeloop/venv/bin/python -I -S -B -u -i -c 'print("READY754",flush=True)'
 ```
 
@@ -34,4 +34,4 @@ Then execute these files, in this order, using `sys.argv=[path]; _=runpy.run_pat
 
 Use an empty owned output directory for a new reconstruction: the validation intentionally refuses to reuse its empty-rebuild directories. Preserve the old bulk and receipts. Scientific seeds/namespaces and all numerical rows are fixed; UTC clocks, wall timings, absolute paths and Git delivery metadata naturally differ on another run. The original start/deadline is a historical receipt, so an authorized replay after the cap must supply its own new bounded start rather than relabel old timing. No recovery gate or actual-input run is involved.
 
-Python3.12, numpy, scipy, Apple clang++, Node are sufficient. Existing native751 encoders/detector/law are pinned unedited. Numerical pool variables are set to1 before importing packages; Node uses `--single-threaded --v8-pool-size=1`. The Python controller waits while its single Node child works; child servers close and are waited for in `finally` blocks. Temporary and cache environment paths are task-local. No installation occurred.
+Python3.12, numpy, scipy, Apple clang++, Node are sufficient. Existing native751 encoders/detector/law are pinned unedited. Numerical pool variables are set to1 before importing packages; Node uses `--single-threaded --v8-pool-size=1`. The Python controller waits while its single Node child works; child servers close and are waited for in `finally` blocks. Python/Node temporary and cache environment paths are task-local. The original compiler invocation inherited the host TMPDIR; its transient internal scratch location was not observed. The reconstruction command above explicitly sets the compiler TMPDIR to the owned generated directory. No installation occurred.
