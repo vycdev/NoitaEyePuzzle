@@ -1,0 +1,55 @@
+{
+  "bookkeeping": [
+    {
+      "pre_screen_catalog_sha256": "a9e868019913a7c3788d072f940caf81bd79a3c6de79b70267f49eaf6c8b748b",
+      "reason": "Checklist catalog omitted explicit Stage0 retention counter/label names and exact-mask/per-pair descriptors although the controls and receipts were complete before Stage2. Added names pointing to those existing receipts; no counter, threshold, stage label, choice or measurement changed.",
+      "retention_table_sha256": "76f65498372f041e310ef9401d429aa21d7f1038ab8e2e9e2299b3200c19048d",
+      "screen_nonlabel_measurement_hash": "a1346098200bb666e83ea639c6354bbb630a2cb472a8110ac5482a063cc1456a"
+    },
+    {
+      "canonical_parsed_hash": "4ab9faf614482e8f400b63d6d6c1870b6882cc2b9b9ce48cca16d677a13792b2",
+      "original_table_sha256": "ff3a0979925df1e05c704f1a81796b05e02f5b69313c3dfb469edbec8b102717",
+      "reason": "Screen empty-directory canonical adapter compared in-memory integer histogram keys with persisted JSON string keys. Parsed original/rebuilt JSON are identical in every field and Markdown bytes match. Normalize JSON types before canonical hashing; no measurement, choice, label or resample changes.",
+      "rebuilt_table_sha256": "dd8b8569972cdc7851580d95f6071195f322fad1aa1551f615e7fef82d044863"
+    }
+  ],
+  "formatting": [
+    {
+      "all_nonlabel_fields_sha256": "a1346098200bb666e83ea639c6354bbb630a2cb472a8110ac5482a063cc1456a",
+      "new_label": "DESCRIPTIVE_SCREEN",
+      "old_label": "INCOMPLETE",
+      "reason": "Generic main finalizer rendered screen-only prefixed arms as INCOMPLETE despite complete Stage2. Descriptive screen/frame table headers now say DESCRIPTIVE_SCREEN/FRAME_REPORT and retain generic_main_label; all nonlabel fields identical."
+    },
+    {
+      "proof": "PLAIN_COUNT_PUBLICATION.json",
+      "reason": "Withdraw an automatically included report-only median interval for overall13-run counts, keeping the requested13-run line strictly plain counts. All raw counts, E1/W1 masks, retained fields, draws, tests, choices and labels are identical; withdrawn descriptor preserved under ignored generated storage and never used for inference.",
+      "withdrawn_fields": 216
+    }
+  ],
+  "postblock_no_value": [
+    {
+      "reason": "One validation-helper invocation workaround after first main: helpers with no Python output/stage files were interrupted and retried unchanged through a non-login shell. Same helper code, seeds, packets, scores and published values; all independent replays subsequently pass. No unrelated process, settings or power-log intervention."
+    }
+  ],
+  "preblock_no_value": [
+    {
+      "reason": "Unneeded initial common750.py launcher interrupted without measurements; explicit start receipt written by module import"
+    },
+    {
+      "reason": "R0 full-source hash control included changed placement metadata; compare original source747 object and separately require identical new plaintext hash. No cipher/control values had been generated; source algorithm unchanged."
+    },
+    {
+      "reason": "Control placement assembly: include expanded sites beyond lag64 in a tail bin when deranging, so PERMUTED preserves its full intended per-pair quotas before closure. Main primary placement is unchanged; no screen values exist."
+    },
+    {
+      "reason": "Two shell heredoc launchers were interrupted before Python started; direct absolute-path invocations completed. No process outside own tool sessions touched; no measured values changed."
+    },
+    {
+      "reason": "Initial tail-bin control recheck began before placement assembly completed; own child interrupted, partial packets excluded, all placement controls rerun at fresh750002500+ after final placement receipt. No screen/main values existed."
+    },
+    {
+      "reason": "Environment-only nice(0) read-intent syscall was sandbox-denied; switched to read-only getpriority for own process. No measurement or setting changed."
+    }
+  ],
+  "wrong_value_logic": []
+}

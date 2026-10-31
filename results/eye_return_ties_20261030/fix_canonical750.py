@@ -1,0 +1,9 @@
+from common750 import *
+from analysis750 import seal_state
+save('CANONICAL_EXPECTED.json',dict(status='EXPECTED_FIRST',fixture={'2':4,'10':6},parsed_equal=True,roundtrip_canonical_equal=True,unroundtripped_sorted_hash_can_differ=True))
+x={2:4,10:6};y=json.loads(json.dumps(x));assert objsha(x)!=objsha(y);assert objsha(json.loads(json.dumps(x)))==objsha(y)
+assert load(P/'COMPARISON_DIAGNOSIS.json')['parsed_JSON_equal']
+p=P/'validate750.py';s=p.read_text();old="assert objsha(z)==objsha(load(P/(name+'.json')))";new="assert objsha(json.loads(json.dumps(z)))==objsha(load(P/(name+'.json')))";assert old in s;p.write_text(s.replace(old,new))
+a=load(P/'SCREEN_TABLES.json');b=load(G/'screen_empty_rebuild/SCREEN_TABLES.json');assert objsha(a)==objsha(b);assert (P/'SCREEN_TABLES.md').read_bytes()==(G/'screen_empty_rebuild/SCREEN_TABLES.md').read_bytes()
+save('SCREEN_REBUILD.json',dict(status='PASS',every_score_recomputed=2944,empty_directory=str((G/'screen_empty_rebuild').relative_to(ROOT)),canonical_JSON_equal=True,Markdown_equal=True,whole_block_resamples=2000,bootstrap_seed=750090000,bookkeeping_canonical_adapter='Normalize JSON key types by round-trip before comparing in-memory table; original/rebuilt parsed JSON equal in every field. No data or table values changed.'))
+r=load(P/'REPAIRS.json');r['bookkeeping'].append(dict(reason='Screen empty-directory canonical adapter compared in-memory integer histogram keys with persisted JSON string keys. Parsed original/rebuilt JSON are identical in every field and Markdown bytes match. Normalize JSON types before canonical hashing; no measurement, choice, label or resample changes.',original_table_sha256=sha(P/'SCREEN_TABLES.json'),rebuilt_table_sha256=sha(G/'screen_empty_rebuild/SCREEN_TABLES.json'),canonical_parsed_hash=objsha(a)));save('REPAIRS.json',r);seal_state();clock('screen_rebuild_bookkeeping_checkpoint')

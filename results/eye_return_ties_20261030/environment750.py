@@ -1,0 +1,3 @@
+from common750 import *
+import platform,resource
+save('ENVIRONMENT.json',dict(platform=platform.platform(),machine=platform.machine(),python=sys.executable,python_version=platform.python_version(),inherited_nice=os.getpriority(os.PRIO_PROCESS,0),threads={k:os.environ[k] for k in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','VECLIB_MAXIMUM_THREADS','NUMEXPR_NUM_THREADS','UV_THREADPOOL_SIZE')},tmpdir=os.environ['TMPDIR'],cache=os.environ['XDG_CACHE_HOME'],namespace=750000000,max_numerical_workers=2,scope='No game/Steam data, private fixture, other-process inspection/intervention, system/power settings or logs. No package install, download or external research post.'))

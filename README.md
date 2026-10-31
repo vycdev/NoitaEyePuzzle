@@ -1,9 +1,9 @@
 # Noita Eye Messages
 
-**Unsolved; no unknown text or key recovered.** [Step747](notes/EYE_MAP_SOURCE_20261030.md) tests synthetic messages tied to the published repeat map under six unchanged machines.
+**Unsolved; no unknown readable text or key recovered.** [Step750](notes/EYE_RETURN_TIES_20261030.md) tests true map retention and plaintext ties at the83 exposed return positions using synthetic messages only.
 
-**CONSTRUCTION_LIMITED:** K0 reaches a best median S2 of38.5, below the required45; the two Context references reach33 and30. The frozen rule stops before pilot/main. The detector recovers exact planted map counts in0/128 K0 controls because accidental fringes change its graph.
+**UNPOWERED; RETENTION_PARTIAL.** R_6_3 keeps all members together in a median63.96% of planted map classes, versus100% for K0. All83 conditional ties survive closure; the three required machines selectw=2. The study does not establish that the map or return sites are plaintext equalities.
 
-All results are conditional on the map representing plaintext equality. No raw Eye read, fitted key, family exclusion, scoreboard change or recovery-gate credit. See the [ledger](notes/IDEAS.md), [research map](research-map.html) and unchanged [98% plus proven-equivalence gate](AGENTS.md).
+See the [ledger](notes/IDEAS.md), [research map](research-map.html) and unchanged [98% plus proven-equivalence gate](AGENTS.md). No Eye key or machine parameter was fitted.
 
-Next: Separate true planted component retention from detector fringes on the frozen synthetic packets.
+Next: Derive exact known-state conditions for return transfer using the saved synthetic keys.

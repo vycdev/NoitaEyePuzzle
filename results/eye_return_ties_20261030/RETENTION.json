@@ -1,0 +1,834 @@
+{
+  "definitions": {
+    "J": "true if component has planted partner, else fringe-only if any fringe position, else accidental",
+    "accidental": "All remaining detected edges",
+    "fringe": "Nontrue alignment edge in a detected window overlapping a planted window with same pair/offset; includes its extension",
+    "loose": "At least two members of a planted class in one detected component",
+    "strict": "All members of a planted class in one detected component",
+    "true_position": "Planted node in detected component with a member of its own planted class"
+  },
+  "fixture": "PASS",
+  "groups": {
+    "FRAME_PRODUCT_c32": {
+      "J": {
+        "median": 101.0,
+        "whole_block95": [
+          95.0,
+          106.5
+        ]
+      },
+      "J_accidental": {
+        "median": 0.0,
+        "whole_block95": [
+          0.0,
+          0.0
+        ]
+      },
+      "J_fringe_only": {
+        "median": 6.0,
+        "whole_block95": [
+          5.0,
+          7.5
+        ]
+      },
+      "J_true": {
+        "median": 93.5,
+        "whole_block95": [
+          84.0,
+          100.5
+        ]
+      },
+      "M": {
+        "median": 182.5,
+        "whole_block95": [
+          154.0,
+          195.5
+        ]
+      },
+      "R": {
+        "median": 282.5,
+        "whole_block95": [
+          259.0,
+          294.0
+        ]
+      },
+      "book": {
+        "median": 6093.0,
+        "whole_block95": [
+          6093.0,
+          6093.0
+        ]
+      },
+      "loose": {
+        "median": 0.8513513513513513,
+        "whole_block95": [
+          0.7342342342342343,
+          0.9099099099099099
+        ]
+      },
+      "loose_classes": {
+        "median": 94.5,
+        "whole_block95": [
+          81.5,
+          101.0
+        ]
+      },
+      "merged_components": {
+        "median": 1.0,
+        "whole_block95": [
+          1.0,
+          2.0
+        ]
+      },
+      "paired_J_vs_K0": {
+        "median": -13.5,
+        "whole_block95": [
+          -21.0,
+          -7.0
+        ]
+      },
+      "paired_strict_vs_K0": {
+        "median": -0.4549549549549549,
+        "whole_block95": [
+          -0.5855855855855856,
+          -0.34234234234234234
+        ]
+      },
+      "planted_positions": {
+        "median": 363.0,
+        "whole_block95": [
+          363.0,
+          363.0
+        ]
+      },
+      "position_recall": {
+        "median": 0.6873278236914601,
+        "whole_block95": [
+          0.6460055096418733,
+          0.7548209366391185
+        ]
+      },
+      "precision_R": {
+        "median": 0.9105909220667998,
+        "whole_block95": [
+          0.8977406294893562,
+          0.9214399284507602
+        ]
+      },
+      "split_classes": {
+        "median": 57.0,
+        "whole_block95": [
+          45.0,
+          67.0
+        ]
+      },
+      "strict": {
+        "median": 0.4864864864864865,
+        "whole_block95": [
+          0.3963963963963964,
+          0.5945945945945945
+        ]
+      },
+      "strict_classes": {
+        "median": 54.0,
+        "whole_block95": [
+          44.0,
+          66.0
+        ]
+      },
+      "true_positions": {
+        "median": 249.5,
+        "whole_block95": [
+          234.5,
+          274.0
+        ]
+      }
+    },
+    "IRREG_R6_3": {
+      "J": {
+        "median": 108.0,
+        "whole_block95": [
+          105.0,
+          110.5
+        ]
+      },
+      "J_accidental": {
+        "median": 0.0,
+        "whole_block95": [
+          0.0,
+          0.0
+        ]
+      },
+      "J_fringe_only": {
+        "median": 6.0,
+        "whole_block95": [
+          4.0,
+          7.0
+        ]
+      },
+      "J_true": {
+        "median": 100.0,
+        "whole_block95": [
+          98.0,
+          102.5
+        ]
+      },
+      "M": {
+        "median": 197.0,
+        "whole_block95": [
+          179.5,
+          215.0
+        ]
+      },
+      "R": {
+        "median": 308.5,
+        "whole_block95": [
+          288.0,
+          328.5
+        ]
+      },
+      "book": {
+        "median": 6093.0,
+        "whole_block95": [
+          6093.0,
+          6093.0
+        ]
+      },
+      "loose": {
+        "median": 0.9054054054054055,
+        "whole_block95": [
+          0.8828828828828829,
+          0.9234234234234234
+        ]
+      },
+      "loose_classes": {
+        "median": 100.5,
+        "whole_block95": [
+          98.0,
+          102.5
+        ]
+      },
+      "merged_components": {
+        "median": 1.0,
+        "whole_block95": [
+          0.0,
+          1.0
+        ]
+      },
+      "paired_J_vs_K0": {
+        "median": -6.5,
+        "whole_block95": [
+          -10.0,
+          -3.0
+        ]
+      },
+      "paired_strict_vs_K0": {
+        "median": -0.36036036036036034,
+        "whole_block95": [
+          -0.3783783783783784,
+          -0.33333333333333337
+        ]
+      },
+      "planted_positions": {
+        "median": 363.0,
+        "whole_block95": [
+          363.0,
+          363.0
+        ]
+      },
+      "position_recall": {
+        "median": 0.803030303030303,
+        "whole_block95": [
+          0.7327823691460055,
+          0.8581267217630855
+        ]
+      },
+      "precision_R": {
+        "median": 0.932973944294699,
+        "whole_block95": [
+          0.9257425742574258,
+          0.9447626010316397
+        ]
+      },
+      "split_classes": {
+        "median": 41.0,
+        "whole_block95": [
+          38.0,
+          42.5
+        ]
+      },
+      "strict": {
+        "median": 0.6306306306306306,
+        "whole_block95": [
+          0.617117117117117,
+          0.6576576576576577
+        ]
+      },
+      "strict_classes": {
+        "median": 70.0,
+        "whole_block95": [
+          68.5,
+          73.0
+        ]
+      },
+      "true_positions": {
+        "median": 291.5,
+        "whole_block95": [
+          266.0,
+          311.5
+        ]
+      }
+    },
+    "K0": {
+      "J": {
+        "median": 114.0,
+        "whole_block95": [
+          113.0,
+          114.5
+        ]
+      },
+      "J_accidental": {
+        "median": 0.0,
+        "whole_block95": [
+          0.0,
+          0.0
+        ]
+      },
+      "J_fringe_only": {
+        "median": 5.0,
+        "whole_block95": [
+          5.0,
+          6.5
+        ]
+      },
+      "J_true": {
+        "median": 108.0,
+        "whole_block95": [
+          108.0,
+          109.0
+        ]
+      },
+      "M": {
+        "median": 270.5,
+        "whole_block95": [
+          268.0,
+          273.0
+        ]
+      },
+      "R": {
+        "median": 384.5,
+        "whole_block95": [
+          382.0,
+          388.0
+        ]
+      },
+      "book": {
+        "median": 6093.0,
+        "whole_block95": [
+          6093.0,
+          6093.0
+        ]
+      },
+      "loose": {
+        "median": 1.0,
+        "whole_block95": [
+          1.0,
+          1.0
+        ]
+      },
+      "loose_classes": {
+        "median": 111.0,
+        "whole_block95": [
+          111.0,
+          111.0
+        ]
+      },
+      "merged_components": {
+        "median": 2.0,
+        "whole_block95": [
+          1.0,
+          2.0
+        ]
+      },
+      "paired_J_vs_K0": {
+        "median": 0.0,
+        "whole_block95": [
+          0.0,
+          0.0
+        ]
+      },
+      "paired_strict_vs_K0": {
+        "median": 0.0,
+        "whole_block95": [
+          0.0,
+          0.0
+        ]
+      },
+      "planted_positions": {
+        "median": 363.0,
+        "whole_block95": [
+          363.0,
+          363.0
+        ]
+      },
+      "position_recall": {
+        "median": 1.0,
+        "whole_block95": [
+          1.0,
+          1.0
+        ]
+      },
+      "precision_R": {
+        "median": 0.937984496124031,
+        "whole_block95": [
+          0.9307692307692308,
+          0.9477806788511749
+        ]
+      },
+      "split_classes": {
+        "median": 0.0,
+        "whole_block95": [
+          0.0,
+          0.0
+        ]
+      },
+      "strict": {
+        "median": 1.0,
+        "whole_block95": [
+          1.0,
+          1.0
+        ]
+      },
+      "strict_classes": {
+        "median": 111.0,
+        "whole_block95": [
+          111.0,
+          111.0
+        ]
+      },
+      "true_positions": {
+        "median": 363.0,
+        "whole_block95": [
+          363.0,
+          363.0
+        ]
+      }
+    },
+    "R_6_3": {
+      "J": {
+        "median": 107.5,
+        "whole_block95": [
+          103.5,
+          111.0
+        ]
+      },
+      "J_accidental": {
+        "median": 0.0,
+        "whole_block95": [
+          0.0,
+          0.0
+        ]
+      },
+      "J_fringe_only": {
+        "median": 5.0,
+        "whole_block95": [
+          4.0,
+          5.5
+        ]
+      },
+      "J_true": {
+        "median": 102.5,
+        "whole_block95": [
+          99.5,
+          105.0
+        ]
+      },
+      "M": {
+        "median": 212.5,
+        "whole_block95": [
+          196.0,
+          228.5
+        ]
+      },
+      "R": {
+        "median": 328.5,
+        "whole_block95": [
+          304.0,
+          340.5
+        ]
+      },
+      "book": {
+        "median": 6093.0,
+        "whole_block95": [
+          6093.0,
+          6093.0
+        ]
+      },
+      "loose": {
+        "median": 0.9144144144144144,
+        "whole_block95": [
+          0.9009009009009009,
+          0.9369369369369369
+        ]
+      },
+      "loose_classes": {
+        "median": 101.5,
+        "whole_block95": [
+          100.0,
+          104.0
+        ]
+      },
+      "merged_components": {
+        "median": 1.0,
+        "whole_block95": [
+          1.0,
+          2.0
+        ]
+      },
+      "paired_J_vs_K0": {
+        "median": -7.0,
+        "whole_block95": [
+          -9.5,
+          -4.0
+        ]
+      },
+      "paired_strict_vs_K0": {
+        "median": -0.3468468468468468,
+        "whole_block95": [
+          -0.3738738738738739,
+          -0.3153153153153153
+        ]
+      },
+      "planted_positions": {
+        "median": 363.0,
+        "whole_block95": [
+          363.0,
+          363.0
+        ]
+      },
+      "position_recall": {
+        "median": 0.8471074380165289,
+        "whole_block95": [
+          0.7878787878787878,
+          0.8760330578512396
+        ]
+      },
+      "precision_R": {
+        "median": 0.940668202764977,
+        "whole_block95": [
+          0.9333359092454637,
+          0.9474049465279177
+        ]
+      },
+      "split_classes": {
+        "median": 40.0,
+        "whole_block95": [
+          37.0,
+          42.0
+        ]
+      },
+      "strict": {
+        "median": 0.6396396396396397,
+        "whole_block95": [
+          0.6216216216216216,
+          0.6666666666666666
+        ]
+      },
+      "strict_classes": {
+        "median": 71.0,
+        "whole_block95": [
+          69.0,
+          74.0
+        ]
+      },
+      "true_positions": {
+        "median": 307.5,
+        "whole_block95": [
+          286.0,
+          318.0
+        ]
+      }
+    },
+    "R_8_0": {
+      "J": {
+        "median": 113.0,
+        "whole_block95": [
+          111.5,
+          115.5
+        ]
+      },
+      "J_accidental": {
+        "median": 0.0,
+        "whole_block95": [
+          0.0,
+          0.0
+        ]
+      },
+      "J_fringe_only": {
+        "median": 7.0,
+        "whole_block95": [
+          6.0,
+          8.0
+        ]
+      },
+      "J_true": {
+        "median": 106.0,
+        "whole_block95": [
+          104.0,
+          107.5
+        ]
+      },
+      "M": {
+        "median": 258.5,
+        "whole_block95": [
+          243.0,
+          273.5
+        ]
+      },
+      "R": {
+        "median": 370.5,
+        "whole_block95": [
+          363.5,
+          391.0
+        ]
+      },
+      "book": {
+        "median": 6093.0,
+        "whole_block95": [
+          6093.0,
+          6093.0
+        ]
+      },
+      "loose": {
+        "median": 1.0,
+        "whole_block95": [
+          1.0,
+          1.0
+        ]
+      },
+      "loose_classes": {
+        "median": 111.0,
+        "whole_block95": [
+          111.0,
+          111.0
+        ]
+      },
+      "merged_components": {
+        "median": 2.0,
+        "whole_block95": [
+          1.0,
+          3.0
+        ]
+      },
+      "paired_J_vs_K0": {
+        "median": 0.0,
+        "whole_block95": [
+          -2.0,
+          2.0
+        ]
+      },
+      "paired_strict_vs_K0": {
+        "median": -0.22522522522522526,
+        "whole_block95": [
+          -0.25225225225225223,
+          0.0
+        ]
+      },
+      "planted_positions": {
+        "median": 363.0,
+        "whole_block95": [
+          363.0,
+          363.0
+        ]
+      },
+      "position_recall": {
+        "median": 0.9228650137741047,
+        "whole_block95": [
+          0.9173553719008265,
+          1.0
+        ]
+      },
+      "precision_R": {
+        "median": 0.9189873417721519,
+        "whole_block95": [
+          0.9102040816326531,
+          0.9237525908700268
+        ]
+      },
+      "split_classes": {
+        "median": 25.0,
+        "whole_block95": [
+          0.0,
+          28.0
+        ]
+      },
+      "strict": {
+        "median": 0.7747747747747747,
+        "whole_block95": [
+          0.7477477477477478,
+          1.0
+        ]
+      },
+      "strict_classes": {
+        "median": 86.0,
+        "whole_block95": [
+          83.0,
+          111.0
+        ]
+      },
+      "true_positions": {
+        "median": 335.0,
+        "whole_block95": [
+          333.0,
+          363.0
+        ]
+      }
+    },
+    "UP_SUM3": {
+      "J": {
+        "median": 111.0,
+        "whole_block95": [
+          108.0,
+          114.5
+        ]
+      },
+      "J_accidental": {
+        "median": 0.0,
+        "whole_block95": [
+          0.0,
+          0.0
+        ]
+      },
+      "J_fringe_only": {
+        "median": 7.0,
+        "whole_block95": [
+          5.5,
+          7.5
+        ]
+      },
+      "J_true": {
+        "median": 104.0,
+        "whole_block95": [
+          102.0,
+          107.0
+        ]
+      },
+      "M": {
+        "median": 236.0,
+        "whole_block95": [
+          212.0,
+          245.0
+        ]
+      },
+      "R": {
+        "median": 351.0,
+        "whole_block95": [
+          331.5,
+          361.5
+        ]
+      },
+      "book": {
+        "median": 6093.0,
+        "whole_block95": [
+          6093.0,
+          6093.0
+        ]
+      },
+      "loose": {
+        "median": 0.954954954954955,
+        "whole_block95": [
+          0.9279279279279279,
+          0.9774774774774775
+        ]
+      },
+      "loose_classes": {
+        "median": 106.0,
+        "whole_block95": [
+          103.0,
+          108.5
+        ]
+      },
+      "merged_components": {
+        "median": 1.0,
+        "whole_block95": [
+          1.0,
+          2.0
+        ]
+      },
+      "paired_J_vs_K0": {
+        "median": -2.5,
+        "whole_block95": [
+          -6.0,
+          0.0
+        ]
+      },
+      "paired_strict_vs_K0": {
+        "median": -0.2702702702702703,
+        "whole_block95": [
+          -0.29729729729729726,
+          -0.25225225225225223
+        ]
+      },
+      "planted_positions": {
+        "median": 363.0,
+        "whole_block95": [
+          363.0,
+          363.0
+        ]
+      },
+      "position_recall": {
+        "median": 0.9077134986225895,
+        "whole_block95": [
+          0.8567493112947658,
+          0.915977961432507
+        ]
+      },
+      "precision_R": {
+        "median": 0.9265235898728921,
+        "whole_block95": [
+          0.9172386814873862,
+          0.9332330586312081
+        ]
+      },
+      "split_classes": {
+        "median": 30.5,
+        "whole_block95": [
+          28.0,
+          34.0
+        ]
+      },
+      "strict": {
+        "median": 0.7252252252252251,
+        "whole_block95": [
+          0.6936936936936937,
+          0.7477477477477478
+        ]
+      },
+      "strict_classes": {
+        "median": 80.5,
+        "whole_block95": [
+          77.0,
+          83.0
+        ]
+      },
+      "true_positions": {
+        "median": 329.5,
+        "whole_block95": [
+          311.0,
+          332.5
+        ]
+      }
+    }
+  },
+  "label": "RETENTION_PARTIAL",
+  "n": 64,
+  "packets": {
+    "bytes": 67782039,
+    "path": "results/eye_map_source_20261030/generated/screen/packets.jsonl",
+    "sha256": "ef2520d91d3f14f01c496cd4afa7084e9596f302c97b444552561e73bf5e1ac3"
+  },
+  "planted_J": 111,
+  "planted_R": 363,
+  "seconds": 9.835409209132195,
+  "stored_RJM_equal_rows": 384
+}

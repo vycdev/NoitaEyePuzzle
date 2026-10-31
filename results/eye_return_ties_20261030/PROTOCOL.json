@@ -1,0 +1,105 @@
+{
+  "CM": "Unmodified661 five floors, zero doubles inherited corner, 45<=S2<=95, occupancy1-4<=6/144 and5-8>=8/144;327<=R<=399 and100<=J<=122; no M bound",
+  "couplings": "independent binds whole-rule power unless pilot joint mechanism makes nested plausible; nested sensitivity only without mechanism",
+  "dials": [
+    "R0",
+    0,
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "instrument": "128 fresh paired R0 K0 J > R63 one-sided exact sign p<.01",
+  "labels": [
+    "FAILED_CONTROL",
+    "INCOMPLETE",
+    "CONSTRUCTION_LIMITED",
+    "INSTRUMENT_WEAK",
+    "UNPOWERED",
+    "NEITHER_REACHES",
+    "K0_FAVOURED",
+    "CONTEXT_FAVOURED",
+    "NULL_REACHES",
+    "BOTH_REACH",
+    "MIXED"
+  ],
+  "machines": [
+    "K0",
+    "R_6_3",
+    "IRREG_R6_3",
+    "R_8_0",
+    "UP_SUM3",
+    "FRAME_PRODUCT_c32"
+  ],
+  "main": [
+    1024,
+    512
+  ],
+  "null_channel": "unchanged747 protected-block shuffle/output permutation; inverse null channel then legal parent decoder",
+  "permuted": "report-only; cyclic derangement preserves pair/bin counts before global closure; actual deficits reported",
+  "pilot": [
+    128,
+    32
+  ],
+  "placements": {
+    "bytes": 255275,
+    "path": "results/eye_return_ties_20261030/PLACEMENTS.json",
+    "sha256": "8010f7011d6143a1af366672c0386bb6dda93a8c441817794263ea44c9e9a0d2"
+  },
+  "power_rule": "UNPOWERED only if no frozen evidence branch has lower95 plugin reachability>=.8; main still runs when another branch reachable, including all-zero NEITHER_REACHES; no rare-count gate",
+  "prediction": {
+    "FRAME_PRODUCT_c32": {
+      "S2": "largest transfer and smallest w star plausible",
+      "map": "component merges may offset retention",
+      "transfer_bins": "may retain strong early and late transfer before shutter close; later more variable"
+    },
+    "IRREG_R6_3": {
+      "S2": "rises with w, star perhaps above parent",
+      "map": "below K0 strict retention; no assumed CM gain",
+      "transfer_bins": "similar delay penalty1-4, recovery5-8; weaker isolated9-64 ties than runs"
+    },
+    "K0": {
+      "S2": "rises with w, potential middle dial star",
+      "map": "highest strict retention at R0; adding map-node ties may merge/extend components",
+      "transfer_bins": "positive at all five bins; decay with fork distance; strongest1-8"
+    },
+    "R_6_3": {
+      "S2": "rises with w; star may require larger w than K0",
+      "map": "strict retention below K0; CM joint survival uncertain",
+      "transfer_bins": "lower1-4 than K0 owing to delayed read context; recovery5-8 under contiguous ties; later isolated ties weak"
+    },
+    "R_8_0": {
+      "S2": "middle dial plausible",
+      "map": "retention can be partial despite high J",
+      "transfer_bins": "similar K0 early excess with no delay; later bins decay"
+    },
+    "UP_SUM3": {
+      "S2": "increases modestly with density",
+      "map": "conditional retention, no CM prediction",
+      "transfer_bins": "small isolated-site excess all bins; longer runs can synchronize local previous-letter term but phase persists"
+    }
+  },
+  "required": [
+    "K0",
+    "R_6_3",
+    "IRREG_R6_3"
+  ],
+  "reserve_minutes": 25,
+  "retention_rule": "R63 median strict>=.90 and paired median difference vsK0>=-.05",
+  "scope": "Synthetic only; entire design, all83 sites, map and reopening after747 stop are posthoc. No evidence map/site ties are plaintext equality. No Eye key or machine fit.",
+  "selection": "feasible median S2>=45 closest66; tie smaller w; no star largest median S2 flagged NO_STAR; all3 required none -> CONSTRUCTION_LIMITED before pilot",
+  "shrink": [
+    512,
+    256
+  ],
+  "stage_limits_minutes": [
+    25,
+    45,
+    45,
+    20,
+    50
+  ],
+  "start": "2026-10-30T22:24:23+00:00",
+  "transfer": "fixed83 primary w0 sites vs same sites R0; whole-block paired excess, five bins and3 groups; main also reports actual selected tie set"
+}
