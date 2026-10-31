@@ -81,6 +81,7 @@ def main():
  for kind,items in repairs.items():
   if items:insertion.append(kind+': '+'; '.join(r.get('reason',str(r)) for r in items)+'.')
  lines[-2:-2]=['',*insertion,'']
+ lines[8:8]=['Delivery resource deviation: the first completed Git push announced up to12 compression threads, so the requested two-thread cap was not enforced for Git packing. The numerical study used at most2 workers. Actual past thread activity was not measured. All remaining Git commands use per-command pack.threads=1/index.threads=1 with automatic maintenance disabled; no persistent setting changes. All scientific values and labels remain unchanged. '+link('DELIVERY_RESOURCE_DEVIATION.json')+'.','']
  note=ROOT/'notes/EYE_RETURN_TIES_20261030.md';note.write_text('\n'.join(lines)+'\n')
  save('RESEARCH_SEAL.json',dict(utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),label=label,retention_label=ret['label'],note=pin(note),scientific_files=[pin(p) for p in sorted(P.iterdir()) if p.suffix in ('.py','.cjs')],result=pin(P/'RESULT_STATE.json'),validation=pin(P/'VALIDATION.json')));clock('report_checkpoint')
 if __name__=='__main__':main()

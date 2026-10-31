@@ -7,3 +7,5 @@
 See the [ledger](notes/IDEAS.md), [research map](research-map.html) and unchanged [98% plus proven-equivalence gate](AGENTS.md). No Eye key or machine parameter was fitted.
 
 Next: Derive exact known-state conditions for return transfer using the saved synthetic keys.
+
+Delivery deviation: the first step750 Git push announced up to12 compression threads; remaining Git commands are capped at1. [Receipt](results/eye_return_ties_20261030/DELIVERY_RESOURCE_DEVIATION.json).
