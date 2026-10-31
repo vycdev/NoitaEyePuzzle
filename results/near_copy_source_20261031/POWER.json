@@ -1,0 +1,145 @@
+{
+  "allocations": [
+    {
+      "n": 3072,
+      "null_n": 1536,
+      "passed": false,
+      "scenarios": {
+        "candidate": {
+          "exact95": [
+            0.6674670123954285,
+            0.7253680121243787
+          ],
+          "labels": {
+            "CLEAN_NONE": 153,
+            "CLEAN_NULL_REACHES": 150,
+            "CLEAN_SOURCE_CANDIDATE": 697
+          },
+          "power": 0.697,
+          "reps": 1000,
+          "success": 697
+        },
+        "partial": {
+          "exact95": [
+            0.9897903353160701,
+            0.9989090920122741
+          ],
+          "labels": {
+            "CLEAN_NULL_REACHES": 4,
+            "CLEAN_SOURCE_PARTIAL": 996
+          },
+          "power": 0.996,
+          "reps": 1000,
+          "success": 996
+        }
+      }
+    },
+    {
+      "n": 4096,
+      "null_n": 2048,
+      "passed": true,
+      "scenarios": {
+        "candidate": {
+          "exact95": [
+            0.845434553391546,
+            0.8883719870272047
+          ],
+          "labels": {
+            "CLEAN_NONE": 30,
+            "CLEAN_NULL_REACHES": 102,
+            "CLEAN_SOURCE_CANDIDATE": 868
+          },
+          "power": 0.868,
+          "reps": 1000,
+          "success": 868
+        },
+        "partial": {
+          "exact95": [
+            0.9944410757201734,
+            0.9999746825125088
+          ],
+          "labels": {
+            "CLEAN_NULL_REACHES": 1,
+            "CLEAN_SOURCE_PARTIAL": 999
+          },
+          "power": 0.999,
+          "reps": 1000,
+          "success": 999
+        }
+      }
+    }
+  ],
+  "candidate_rates": {
+    "baseline_and_null_CM5": 0.0002,
+    "cell_CM5": 0.006
+  },
+  "coupling": "independent",
+  "full_serialized_projection_parity": [
+    {
+      "n": 3072,
+      "rep": 0,
+      "same_exact_tests_and_label": true,
+      "scenario": "candidate",
+      "serialized_row_hash": "13bdd627a3a31c4f9606c9219bf1eb7da6786d0b2b8e40c448b56c0771b4c40c"
+    },
+    {
+      "n": 3072,
+      "rep": 1,
+      "same_exact_tests_and_label": true,
+      "scenario": "candidate",
+      "serialized_row_hash": "72aef08f22d522ed071c2c4aa6aafe8b5ade3d2c71d171d4a7793c72a6644743"
+    },
+    {
+      "n": 3072,
+      "rep": 0,
+      "same_exact_tests_and_label": true,
+      "scenario": "partial",
+      "serialized_row_hash": "702e3dbe26950f5345f17b97c1f0f9b2899a1345dae09e3d85b199943d7e14de"
+    },
+    {
+      "n": 3072,
+      "rep": 1,
+      "same_exact_tests_and_label": true,
+      "scenario": "partial",
+      "serialized_row_hash": "fffc03dc191e2784b6cd718ec1b2333c49cf889a4f13cd4d5f35ecec45f37e67"
+    },
+    {
+      "n": 4096,
+      "rep": 0,
+      "same_exact_tests_and_label": true,
+      "scenario": "candidate",
+      "serialized_row_hash": "426f55b7cbfbcb1a9c29b5529a784600e6113074eb02c455f4a9b1c723894b88"
+    },
+    {
+      "n": 4096,
+      "rep": 1,
+      "same_exact_tests_and_label": true,
+      "scenario": "candidate",
+      "serialized_row_hash": "997eaa9bbd4211c055bc056f9df2123ae02bbe5b8ae409dd27aa466ed4f9fdc5"
+    },
+    {
+      "n": 4096,
+      "rep": 0,
+      "same_exact_tests_and_label": true,
+      "scenario": "partial",
+      "serialized_row_hash": "4505f614ad3c81d7a46076a5af0949f3d627e953fb9c4dabd0675b01ef97fdd4"
+    },
+    {
+      "n": 4096,
+      "rep": 1,
+      "same_exact_tests_and_label": true,
+      "scenario": "partial",
+      "serialized_row_hash": "20f4bfcb1756f8830b75d01c7577daa8ce5ac3c3317b129b2ea31bfe78ad6425"
+    }
+  ],
+  "main_n": 4096,
+  "method": "Every replicate uses the real exact paired test, sealed-ledger finalizer and renderer. Complete serialized rows independently certify the projected decision input.",
+  "null_n": 2048,
+  "partial_rates": {
+    "baseline_and_null_C55": 0.001,
+    "cell_C55": 0.015,
+    "cell_CM5": 0.0005
+  },
+  "powered": true,
+  "status": "PASS"
+}

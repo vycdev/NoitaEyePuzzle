@@ -1,0 +1,80 @@
+{
+  "capped_real_algebra": {
+    "closures": 69,
+    "status": "AT_LEAST"
+  },
+  "closures_m": {
+    "body_sets": {
+      "E3,E4,E5": 1,
+      "E3,E4,W4": 1,
+      "E3,E4,W4,E5": 3,
+      "E3,W4,E5": 1,
+      "E4,W4,E5": 1
+    },
+    "depth": {
+      "3": 4,
+      "4": 3
+    },
+    "total": 7
+  },
+  "closures_u": {
+    "body_sets": {
+      "E3,E4,E5": 4,
+      "E3,E4,W4": 2,
+      "E3,E4,W4,E5": 26,
+      "E3,W4,E5": 3,
+      "E4,E5": 6,
+      "E4,W4": 1,
+      "E4,W4,E5": 24,
+      "W4,E5": 3
+    },
+    "depth": {
+      "2": 10,
+      "3": 33,
+      "4": 26
+    },
+    "total": 69
+  },
+  "extra_same_offset": [
+    {
+      "merged": [
+        40
+      ],
+      "offset": 3,
+      "pair": [
+        "E4",
+        "W4"
+      ],
+      "windows": 2
+    },
+    {
+      "merged": [
+        43
+      ],
+      "offset": 1,
+      "pair": [
+        "E4",
+        "E5"
+      ],
+      "windows": 4
+    },
+    {
+      "merged": [
+        35
+      ],
+      "offset": -2,
+      "pair": [
+        "W4",
+        "E5"
+      ],
+      "windows": 3
+    }
+  ],
+  "merged_passages": 12,
+  "owner_counts_confirmed": true,
+  "passages": 18,
+  "receipt": "results/coded_input_deck_20261030/PASSAGE_POSITIONS.json",
+  "receipt_sha256": "8765591db791083c2d25d17d6839912c6f4430efd030ddff357e686ea6be67f0",
+  "scope": "Coordinate algebra only; identity maps and dummy zero labels for unchanged core751 closure walk. No Eye labels, noncommutation or triangle-label values recounted.",
+  "status": "PASS"
+}

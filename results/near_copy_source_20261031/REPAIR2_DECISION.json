@@ -1,0 +1,72 @@
+{
+  "closure_base": 767220000,
+  "event": "Packing did not meet the constructive/no-rare-guard requirement: it selected one random member profile and could reject a feasible setting; it also unnecessarily capped two-letter tie groups at5 rather than final long-window components",
+  "fix": "enumerate every block-membership profile, right-stack reserved whole windows and enumerate all exact tile partitions/budgets; draw only from feasible profiles; independently audit final long-window largest<=5 including internal copies",
+  "frontier_base": 767230000,
+  "main_base": 767250000,
+  "number": 2,
+  "pilot_base": 767240000,
+  "pins": [
+    {
+      "file": "SOURCE_AUDIT.json",
+      "sha256": "bf447ba9ebf97b2bbff61e9462869e3b4493a4cef942554a75063a2fab7f865a"
+    },
+    {
+      "file": "SOURCE_PREDICTION_SEAL.json",
+      "sha256": "ff33f6ac6ae757a437a237faebfea26ef1fe6b03863fae67333696bb73332226"
+    },
+    {
+      "file": "CLOSURE_SCREEN.json",
+      "sha256": "d091f818bfad3acc40560c148a03010d6e598854f5db41d1731f93623fcf135b"
+    },
+    {
+      "file": "STAGE2_CHECKPOINT.json",
+      "sha256": "899a570fafa886bd35ab777b5ee05428fb9875fd30e46a30cae7b549f09ba4ab"
+    },
+    {
+      "file": "PRE_COHORT_SEAL.json",
+      "sha256": "2c993441af4042765f4b799bf833a96fb9edda1464fb566be39d65cf2c69e887"
+    },
+    {
+      "file": "CONTROL_CHECKLIST.json",
+      "sha256": "af13be66b73a3c384855c7e36a6cbf49f06b9afafb41c2d523021d68be9f0b1a"
+    },
+    {
+      "file": "CONTROL_LEDGER.json",
+      "sha256": "0bfbaa432ef18972b021c3b78b03836b22f69c71494260506c3c2305292940f2"
+    },
+    {
+      "file": "CONTROL_SEAL.json",
+      "sha256": "7600c77c540f16e82dc8a8954b87ec015a9158be6a1418005806388b2ec9bcb4"
+    },
+    {
+      "file": "LAW_CONTROLS.json",
+      "sha256": "b7690985ddfe0877b30c29fe14ac8d5ccd2799dfef7272612b8de455bb83c555"
+    },
+    {
+      "file": "FAULTY_CONSUMERS.json",
+      "sha256": "39b59dcba0b5fdd4e883f12a2b126dd69564c70d9cb87070b96feccfcb78db9f"
+    }
+  ],
+  "retired": "results/near_copy_source_20261031/generated/retired_logic2",
+  "scope": "Tail-stacked quote/three-clock-grid constructive subfamily, not global arbitrary-placement infeasibility",
+  "source_base": 767210000,
+  "unchanged": [
+    "16 setting IDs",
+    "edit counts and uniform middle-half rule",
+    "whole-window and separator requirements",
+    "machines and key laws",
+    "detector",
+    "CM and closure cap",
+    "gates and target thresholds",
+    "label rule"
+  ],
+  "implementation_control_corrections": [
+    {
+      "event": "During logic2 construction controls, enumerated profiles shared mutable prefix objects; separate final-text checker rejected the first sample before any replacement source/cipher cohort or valid measurement",
+      "fix": "deep-copy each profile before assigning its starts/busy arrays",
+      "before_replacement_freeze": true,
+      "valid_measurement_values_changed": false
+    }
+  ]
+}

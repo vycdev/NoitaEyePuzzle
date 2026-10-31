@@ -1,0 +1,69 @@
+{
+  "closure_screen_n": 32,
+  "eligibility": "S2 pooled median45..95; ciphertext share largest<=5 >=.10; median R,J within15% of363,111",
+  "frontier_n": 64,
+  "frontier_rank": [
+    "floors plus S2 band plus largest<=5 count",
+    "C55 count",
+    "abs(medianR-363)+abs(medianJ-111)",
+    "setting order"
+  ],
+  "frozen_labels": [
+    "FAILED_CONTROL",
+    "INCOMPLETE",
+    "NOT_BUILT",
+    "CLOSURE_UNREACHED",
+    "NO_ELIGIBLE_ARM",
+    "UNPOWERED",
+    "CLEAN_NULL_REACHES",
+    "CLEAN_SOURCE_CANDIDATE",
+    "CLEAN_SOURCE_PARTIAL",
+    "CLEAN_FLOOR_PRICE",
+    "CLEAN_NONE"
+  ],
+  "hard_deadline": "2026-10-31T12:53:32+00:00",
+  "main_n": 3072,
+  "main_nulls": 1536,
+  "main_wait": "Stage4 only after lane1 step766 commit is visible, or11:30UTC; no765/766 note/result content reads",
+  "namespace": 767000000,
+  "off_menu": [
+    "raw Eye",
+    "new machine",
+    "detector/CM/key-law changes",
+    "solver",
+    "Eye positions in source"
+  ],
+  "pilot_n": 256,
+  "pilot_nulls": 64,
+  "power_raise": [
+    4096,
+    2048
+  ],
+  "recovery_gate_unchanged": true,
+  "reserve_seconds": 1500,
+  "source_audit_n": 64,
+  "stages": [
+    {
+      "cap_minutes": 20,
+      "stage": 0
+    },
+    {
+      "cap_minutes": 15,
+      "stage": 1
+    },
+    {
+      "cap_minutes": 35,
+      "stage": 2
+    },
+    {
+      "cap_minutes": 25,
+      "stage": 3
+    },
+    {
+      "cap_minutes": 75,
+      "stage": 4
+    }
+  ],
+  "start": "2026-10-31T08:53:32+00:00",
+  "validation_minutes": 20
+}

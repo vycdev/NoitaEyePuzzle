@@ -1,0 +1,92 @@
+{
+  "clock": {
+    "awake_seconds": 3677.284457921982,
+    "remaining_seconds": 10722.715542078018,
+    "stage": "control_table_rebuild_checkpoint",
+    "utc": "2026-10-31T09:54:49.284458+00:00"
+  },
+  "cohort_tables": [
+    {
+      "canonical_equal": true,
+      "counts": {
+        "OVERLAP_L36_B140__K0": 32,
+        "OVERLAP_L36_B140__R_6_3": 32,
+        "WHOLE_L36_B140__K0": 32,
+        "WHOLE_L36_B140__R_6_3": 32,
+        "WHOLE_L36_B210__K0": 32,
+        "WHOLE_L36_B210__R_6_3": 32,
+        "WHOLE_L44_B210__K0": 32,
+        "WHOLE_L44_B210__R_6_3": 32
+      },
+      "rows": 256,
+      "stage": "closure_screen"
+    },
+    {
+      "canonical_equal": true,
+      "counts": {
+        "BASELINE__K0": 64,
+        "BASELINE__R_6_3": 64,
+        "OVERLAP_L36_B140__K0": 64,
+        "OVERLAP_L36_B140__R_6_3": 64,
+        "WHOLE_L36_B140__K0": 64,
+        "WHOLE_L36_B140__R_6_3": 64,
+        "WHOLE_L36_B210__K0": 64,
+        "WHOLE_L36_B210__R_6_3": 64
+      },
+      "rows": 512,
+      "stage": "frontier"
+    }
+  ],
+  "control_tables": [
+    {
+      "canonical_equal": true,
+      "sha256": "39b59dcba0b5fdd4e883f12a2b126dd69564c70d9cb87070b96feccfcb78db9f",
+      "table": "FAULTY_CONSUMERS.json"
+    },
+    {
+      "canonical_equal": true,
+      "sha256": "67ea9d2a8d802357bdc3c1c9f953df7633c48a12789d1a4e69906b5476419bc3",
+      "table": "LAW_CONTROLS.json"
+    },
+    {
+      "canonical_equal": true,
+      "sha256": "a58038dbdaaa76061aedc07d89a69dfcd77630e368ac23a7159b5dba99b0d44f",
+      "table": "PIPELINE_CONTROL.json"
+    },
+    {
+      "canonical_equal": true,
+      "sha256": "ac133f1aa21beb5288b8a9589f68e1d49bc8a459812efe139dc6e2c8cf0634a1",
+      "table": "FINALIZER_REHEARSAL.json"
+    },
+    {
+      "canonical_equal": true,
+      "sha256": "ec3dae8246491af6d38ea115b8f7cf33d9ec414620353dc6b447584391324fa1",
+      "table": "POWER.json"
+    },
+    {
+      "canonical_equal": true,
+      "sha256": "e0532e12cb383fa2e82d14c4497159b20bd67ae2498ab4d25651771fe2f537b1",
+      "table": "EYE_RECOUNT.json"
+    },
+    {
+      "canonical_equal": true,
+      "sha256": "c9faa0577f642a8292b63fd6c1677c662f5f9b0e30d70f60033711e42e686fb4",
+      "table": "SOURCE_AUDIT.json"
+    },
+    {
+      "canonical_equal": true,
+      "sha256": "b362bf9d4ed60fab154ffe4c468e7faeee98d177437c38d8b9f32a5a1665236e",
+      "table": "FRONTIER_CONSUMER_CONTROL.json"
+    },
+    {
+      "canonical_equal": true,
+      "sha256": "a82849345c53bf663f27a418bc25e333b4ad31db6d4bb67ae5c24980a3af99db",
+      "table": "FINAL_LABEL.json"
+    }
+  ],
+  "final_control_hash": "c1aea551ca78a2175c68bc8f2d6299835857c7cd307dc3ef206588d2e0cf90ed",
+  "input_rows_asserted_first": true,
+  "primary_and_null_status": "NOT_RUN under NO_ELIGIBLE_ARM; never represented as zero successes",
+  "source_rows": 768,
+  "status": "PASS"
+}
