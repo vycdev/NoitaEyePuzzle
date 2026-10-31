@@ -1,8 +1,26 @@
-On October 30–31, I tested whether artificial message machines preserve the known repeated groups and respond to matching letters at the Eye messages’ return positions.
-The delayed context machine kept every member together in about64percent of planted groups, so a similar total group count did not mean it kept the map intact.
-All83 return positions could be tied without contradicting the required first differences, including the full17-position E1 and W1 pattern.
-The machines reached the match-count target with two neighboring positions added on each side, but the comparison had too little planned statistical power to declare a winner.
-No unknown readable message appeared, and the next useful task is to explain return transfer directly from the saved artificial machine states.
+On October 31, I retested whether artificial message machines can match the Eye messages’ combined pattern of repeated groups and matching letters.
+No readable Eye text appeared, and no Eye key or machine was fitted.
+The return-position test failed to distinguish its saved controls, so its comparisons with the Eye receipts remain descriptive.
+In the artificial messages, the context machines reached the chosen pattern more often than the baseline, and the real return positions preserved more repeated groups than relocated positions.
+The next task is to explain that advantage, while keeping every conclusion conditional on treating the observed patterns as matching plaintext letters.
+
+## Step752 — powered map-text corner and real versus relocated return sites
+
+|Date / Tier / ID|Hypothesis, expected observation and test|Result and scope|
+|---|---|---|
+|2026-10-31 /Tier1 /752-sites|Real committed-receipt sites should join map classes differently from pair/bin-preservingBIN and run-preservingSHIFT; freeze MERGES,10000 draws/family/scope,64+64 savedblock powercheck.|UNCLEAR STAT_WEAK; MERGES21, BINp=.0821, SHIFTp=.0234, powerMWp=0.32387925; no readabletext or plaintext-tie premise. [Report](MAP_CORNER_CONFIRM_20261031.md).|
+|2026-10-31 /Tier1 /752-instrument-power|Fresh128 paired originals/32 nulls perarm; fixedw2; first-bin K0 occupancy instrument and2000 whole-rule powercohorts.|UNCLEAR conditional calibration; INSTRUMENT_OK, signs109/16,p=1.711123e-18; selected-rate power0.9625; half-rate power inreport. PilotCM gatesnothing.|
+|2026-10-31 /Tier1 /752-main-K0|Fresh2048 map/site plants at fixedw2; unchanged750 machines/scorer/null, five floors and jointCM with matched exacttests.|UNCLEAR conditional CONTEXT_FAVOURED; S2=65.0,E8=0.42623,bins=14.0,12.0,16.0,20.0,18.0,CM=1/2048 exact95=[1.2362134518014377e-05, 0.0027174944939663413]; ownnull=0/512,pairedp=1. No pooled750blocks, no Eye fit/keybits/gatecredit.|
+|2026-10-31 /Tier1 /752-main-R_6_3|Fresh2048 map/site plants at fixedw2; unchanged750 machines/scorer/null, five floors and jointCM with matched exacttests.|UNCLEAR conditional CONTEXT_FAVOURED; S2=57.0,E8=0.285714,bins=3.0,11.0,18.0,21.0,16.0,CM=31/2048 exact95=[0.01030722787755552, 0.021417060929255126]; ownnull=0/1024,pairedp=1.5258789e-05. No pooled750blocks, no Eye fit/keybits/gatecredit.|
+|2026-10-31 /Tier1 /752-main-IRREG_R6_3|Fresh2048 map/site plants at fixedw2; unchanged750 machines/scorer/null, five floors and jointCM with matched exacttests.|UNCLEAR conditional CONTEXT_FAVOURED; S2=54.0,E8=0.333333,bins=4.0,12.0,17.0,18.0,14.0,CM=22/2048 exact95=[0.006743973716306942, 0.016218868604927123]; ownnull=1/1024,pairedp=0.0031738281. No pooled750blocks, no Eye fit/keybits/gatecredit.|
+|2026-10-31 /Tier1 /752-placement|128 blocks/cell; K0/R63,w2/w4,SITES/PERMUTED750/BIN/SHIFT; same predeclared pairedmedian≥15 andsignp<.01 rule.|UNCLEAR conditional J_GAP_REAL; every realized quota,5percent shortfall flag and plaintext class geometry retained. Item807 has its first conditional real-placement premise; next task askswhy.|
+|2026-10-31 /Tier1 /752-FRAME|Saved750 FRAME_PRODUCT_c32 R0/w0 packets split by quartile of actual plaintext delimiter share; no newdraws.|UNCLEAR report-only posthoc split; frame_report/0:S2quartiles=147.5,114.0,72.0,39.0; screen/0:S2quartiles=147.0,118.5,72.0,43.5; screen/R0:S2quartiles=76.5,73.5,44.0,27.0. Fullfloor/recall/mask/run counts inreport; noweights.|
+|2026-10-31 /Tier1 /752-scoreboard|Record the owner-frozen map-half ranking rule for application by the lead after review.|UNCLEAR conditional eligible ranking delta={'Context': 2, 'Letter-dependent': -2}; pending leadreview, not automatically applied, sites/placements/frame unweighted, no familyexclusion or Eye keybits. [Review](../results/map_corner_confirm_20261031/SCOREBOARD_REVIEW.json).|
+|2026-10-31 /Tier1 /752-unbuilt-1|Trace saved paired placement J gaps into plaintext joins, detector splits and rejected ties.|UNBUILT/UNTESTED;20minutes, subjectiveplausibility0.8,cheapness×plausibility=4;0 empiricalcredit.|
+|2026-10-31 /Tier1 /752-unbuilt-2|Power a new return-site statistic against saved known-key genuine-tie and accidental-return controls.|UNBUILT/UNTESTED;30minutes, subjectiveplausibility0.7,cheapness×plausibility=2.333;0 empiricalcredit.|
+|2026-10-31 /Tier1 /752-unbuilt-3|Derive exact known-key conditions for true versus accidental ciphertext returns at the saved synthetic sites.|UNBUILT/UNTESTED;45minutes, subjectiveplausibility0.6,cheapness×plausibility=1.333;0 empiricalcredit.|
+
+NEXT: Explain the w4 real-placement J advantage by separating plaintext class joins, detector splits and feasibility rejections on the saved paired packets.
 
 ## Step750 — true retention and return-site plaintext ties
 

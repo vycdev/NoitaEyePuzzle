@@ -1,0 +1,61 @@
+{
+  "all_task_start": "2026-10-31T00:32:21.231406+00:00",
+  "caps": {
+    "stage0_including_setup_seconds": 1200,
+    "stage1_seconds": 1800,
+    "stage2_seconds": 900,
+    "stage3_seconds": 4500,
+    "stage4_seconds": 1800,
+    "stage5_seconds": 900
+  },
+  "checkpoints": {
+    "STAGE0_CHECKPOINT.json": {
+      "all_prerequisites_before_stage1": true,
+      "limit_seconds": 1200,
+      "seconds": 50.78114733309485,
+      "status": "PASS"
+    },
+    "STAGE1_CHECKPOINT.json": {
+      "label": "STAT_WEAK",
+      "limit": 1800,
+      "seconds": 221.8465737500228,
+      "seconds_including_original_power_and_optimization": 611.508466,
+      "status": "PASS"
+    },
+    "STAGE2_CHECKPOINT.json": {
+      "limit": 900,
+      "pilot_CM_gates_nothing": true,
+      "seconds": 142.86895987507887,
+      "status": "PASS"
+    },
+    "STAGE3_CHECKPOINT.json": {
+      "label": "CONTEXT_FAVOURED",
+      "limit": 4500,
+      "not_run": [],
+      "seconds": 2191.8746682920028,
+      "status": "PASS"
+    },
+    "STAGE4_CHECKPOINT.json": {
+      "label": "J_GAP_REAL",
+      "limit": 1800,
+      "seconds": 830.7879400830716,
+      "status": "PASS"
+    },
+    "STAGE5_CHECKPOINT.json": {
+      "limit": 900,
+      "seconds": 74.02844716701657,
+      "status": "PASS"
+    }
+  },
+  "delivery_reserve": 1500,
+  "hard_awake_cap": 12600,
+  "seconds": {
+    "stage0_including_setup_seconds": 518.026385,
+    "stage1_seconds": 611.508466,
+    "stage2_seconds": 142.86895987507887,
+    "stage3_seconds": 2191.8746682920028,
+    "stage4_seconds": 830.7879400830716,
+    "stage5_seconds": 74.02844716701657
+  },
+  "status": "PASS"
+}

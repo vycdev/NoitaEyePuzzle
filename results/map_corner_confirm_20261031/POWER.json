@@ -1,0 +1,483 @@
+{
+  "half_rule": "All three arm rates halved; own-null rate unchanged",
+  "n": 2048,
+  "necessary_tests": [
+    {
+      "binding": true,
+      "coupling": "independent",
+      "exact_test_power": 0.9918036864865502,
+      "factor": 1.0,
+      "leading": "R_6_3",
+      "minimum_wins": 7,
+      "n": 2048,
+      "necessary_cap": 0.999999884369107,
+      "opponent": "K0"
+    },
+    {
+      "binding": false,
+      "coupling": "nested",
+      "exact_test_power": 0.9999972619956782,
+      "factor": 1.0,
+      "leading": "R_6_3",
+      "minimum_wins": 7,
+      "n": 2048,
+      "necessary_cap": 0.9999972619956776,
+      "opponent": "K0"
+    },
+    {
+      "binding": true,
+      "coupling": "independent",
+      "exact_test_power": 0.9030877379083736,
+      "factor": 1.0,
+      "leading": "R_6_3",
+      "minimum_wins": 7,
+      "n": 1024,
+      "necessary_cap": 0.9923742875684994,
+      "opponent": "OWN_NULL"
+    },
+    {
+      "binding": true,
+      "coupling": "independent",
+      "exact_test_power": 0.8943653881412759,
+      "factor": 1.0,
+      "leading": "IRREG_R6_3",
+      "minimum_wins": 7,
+      "n": 2048,
+      "necessary_cap": 0.9999388488995999,
+      "opponent": "K0"
+    },
+    {
+      "binding": false,
+      "coupling": "nested",
+      "exact_test_power": 0.9989365628993458,
+      "factor": 1.0,
+      "leading": "IRREG_R6_3",
+      "minimum_wins": 7,
+      "n": 2048,
+      "necessary_cap": 0.9989365628993451,
+      "opponent": "K0"
+    },
+    {
+      "binding": true,
+      "coupling": "independent",
+      "exact_test_power": 0.667730123864266,
+      "factor": 1.0,
+      "leading": "IRREG_R6_3",
+      "minimum_wins": 7,
+      "n": 1024,
+      "necessary_cap": 0.920247390067044,
+      "opponent": "OWN_NULL"
+    },
+    {
+      "binding": true,
+      "coupling": "independent",
+      "exact_test_power": 0.7835191101776926,
+      "factor": 0.5,
+      "leading": "R_6_3",
+      "minimum_wins": 7,
+      "n": 2048,
+      "necessary_cap": 0.9922145672560214,
+      "opponent": "K0"
+    },
+    {
+      "binding": false,
+      "coupling": "nested",
+      "exact_test_power": 0.9737422603674653,
+      "factor": 0.5,
+      "leading": "R_6_3",
+      "minimum_wins": 7,
+      "n": 2048,
+      "necessary_cap": 0.9737422603674664,
+      "opponent": "K0"
+    },
+    {
+      "binding": true,
+      "coupling": "independent",
+      "exact_test_power": 0.32032642380215726,
+      "factor": 0.5,
+      "leading": "R_6_3",
+      "minimum_wins": 7,
+      "n": 1024,
+      "necessary_cap": 0.6181579768906289,
+      "opponent": "OWN_NULL"
+    },
+    {
+      "binding": true,
+      "coupling": "independent",
+      "exact_test_power": 0.46953138084542756,
+      "factor": 0.5,
+      "leading": "IRREG_R6_3",
+      "minimum_wins": 7,
+      "n": 2048,
+      "necessary_cap": 0.9197010648875364,
+      "opponent": "K0"
+    },
+    {
+      "binding": false,
+      "coupling": "nested",
+      "exact_test_power": 0.7901500661205096,
+      "factor": 0.5,
+      "leading": "IRREG_R6_3",
+      "minimum_wins": 7,
+      "n": 2048,
+      "necessary_cap": 0.7901500661205167,
+      "opponent": "K0"
+    },
+    {
+      "binding": true,
+      "coupling": "independent",
+      "exact_test_power": 0.13316331015267388,
+      "factor": 0.5,
+      "leading": "IRREG_R6_3",
+      "minimum_wins": 7,
+      "n": 1024,
+      "necessary_cap": 0.30949283236005687,
+      "opponent": "OWN_NULL"
+    }
+  ],
+  "nested": "sensitivity only; neither nesting nor independent-null nesting is guaranteed by mechanism",
+  "null_n": {
+    "IRREG_R6_3": 1024,
+    "K0": 512,
+    "R_6_3": 1024
+  },
+  "null_rate": 0.001,
+  "powered": true,
+  "primary_power": 0.9625,
+  "production_finalizer": "same decision function and exact reducers as main, with serialized sufficient primitives; full serialized measurement-row equivalence rehearsed before firstStage1",
+  "selected_rates": {
+    "IRREG_R6_3": 0.0107,
+    "K0": 0.00195,
+    "R_6_3": 0.0146
+  },
+  "whole_rule": {
+    "0.5/independent": {
+      "BOTH_REACH": {
+        "count": 0,
+        "exact95": [
+          0.0,
+          0.0018427397934059364
+        ],
+        "probability": 0.0
+      },
+      "CONTEXT_FAVOURED": {
+        "count": 725,
+        "exact95": [
+          0.34139631075035703,
+          0.3840075915679478
+        ],
+        "probability": 0.3625
+      },
+      "FAILED_CONTROL": {
+        "count": 0,
+        "exact95": [
+          0.0,
+          0.0018427397934059364
+        ],
+        "probability": 0.0
+      },
+      "INCOMPLETE": {
+        "count": 0,
+        "exact95": [
+          0.0,
+          0.0018427397934059364
+        ],
+        "probability": 0.0
+      },
+      "INSTRUMENT_WEAK": {
+        "count": 0,
+        "exact95": [
+          0.0,
+          0.0018427397934059364
+        ],
+        "probability": 0.0
+      },
+      "K0_FAVOURED": {
+        "count": 0,
+        "exact95": [
+          0.0,
+          0.0018427397934059364
+        ],
+        "probability": 0.0
+      },
+      "MIXED": {
+        "count": 192,
+        "exact95": [
+          0.08343858427122267,
+          0.1097595596565657
+        ],
+        "probability": 0.096
+      },
+      "NEITHER_REACHES": {
+        "count": 219,
+        "exact95": [
+          0.0961445696469138,
+          0.12401193274290606
+        ],
+        "probability": 0.1095
+      },
+      "NULL_REACHES": {
+        "count": 864,
+        "exact95": [
+          0.41015372522611504,
+          0.4540459326116468
+        ],
+        "probability": 0.432
+      },
+      "UNPOWERED": {
+        "count": 0,
+        "exact95": [
+          0.0,
+          0.0018427397934059364
+        ],
+        "probability": 0.0
+      }
+    },
+    "0.5/nested": {
+      "BOTH_REACH": {
+        "count": 0,
+        "exact95": [
+          0.0,
+          0.0018427397934059364
+        ],
+        "probability": 0.0
+      },
+      "CONTEXT_FAVOURED": {
+        "count": 701,
+        "exact95": [
+          0.32957133816653317,
+          0.37186786439554687
+        ],
+        "probability": 0.3505
+      },
+      "FAILED_CONTROL": {
+        "count": 0,
+        "exact95": [
+          0.0,
+          0.0018427397934059364
+        ],
+        "probability": 0.0
+      },
+      "INCOMPLETE": {
+        "count": 0,
+        "exact95": [
+          0.0,
+          0.0018427397934059364
+        ],
+        "probability": 0.0
+      },
+      "INSTRUMENT_WEAK": {
+        "count": 0,
+        "exact95": [
+          0.0,
+          0.0018427397934059364
+        ],
+        "probability": 0.0
+      },
+      "K0_FAVOURED": {
+        "count": 0,
+        "exact95": [
+          0.0,
+          0.0018427397934059364
+        ],
+        "probability": 0.0
+      },
+      "MIXED": {
+        "count": 182,
+        "exact95": [
+          0.07875178191174409,
+          0.10446191055210706
+        ],
+        "probability": 0.091
+      },
+      "NEITHER_REACHES": {
+        "count": 362,
+        "exact95": [
+          0.16435326342648665,
+          0.198587343776756
+        ],
+        "probability": 0.181
+      },
+      "NULL_REACHES": {
+        "count": 755,
+        "exact95": [
+          0.3561974504155272,
+          0.3991623439917149
+        ],
+        "probability": 0.3775
+      },
+      "UNPOWERED": {
+        "count": 0,
+        "exact95": [
+          0.0,
+          0.0018427397934059364
+        ],
+        "probability": 0.0
+      }
+    },
+    "1.0/independent": {
+      "BOTH_REACH": {
+        "count": 0,
+        "exact95": [
+          0.0,
+          0.0018427397934059364
+        ],
+        "probability": 0.0
+      },
+      "CONTEXT_FAVOURED": {
+        "count": 1925,
+        "exact95": [
+          0.9532182019194464,
+          0.9703918312343258
+        ],
+        "probability": 0.9625
+      },
+      "FAILED_CONTROL": {
+        "count": 0,
+        "exact95": [
+          0.0,
+          0.0018427397934059364
+        ],
+        "probability": 0.0
+      },
+      "INCOMPLETE": {
+        "count": 0,
+        "exact95": [
+          0.0,
+          0.0018427397934059364
+        ],
+        "probability": 0.0
+      },
+      "INSTRUMENT_WEAK": {
+        "count": 0,
+        "exact95": [
+          0.0,
+          0.0018427397934059364
+        ],
+        "probability": 0.0
+      },
+      "K0_FAVOURED": {
+        "count": 0,
+        "exact95": [
+          0.0,
+          0.0018427397934059364
+        ],
+        "probability": 0.0
+      },
+      "MIXED": {
+        "count": 5,
+        "exact95": [
+          0.0008122259751939095,
+          0.005824445334518517
+        ],
+        "probability": 0.0025
+      },
+      "NEITHER_REACHES": {
+        "count": 0,
+        "exact95": [
+          0.0,
+          0.0018427397934059364
+        ],
+        "probability": 0.0
+      },
+      "NULL_REACHES": {
+        "count": 70,
+        "exact95": [
+          0.027383801138442444,
+          0.0440154152784863
+        ],
+        "probability": 0.035
+      },
+      "UNPOWERED": {
+        "count": 0,
+        "exact95": [
+          0.0,
+          0.0018427397934059364
+        ],
+        "probability": 0.0
+      }
+    },
+    "1.0/nested": {
+      "BOTH_REACH": {
+        "count": 0,
+        "exact95": [
+          0.0,
+          0.0018427397934059364
+        ],
+        "probability": 0.0
+      },
+      "CONTEXT_FAVOURED": {
+        "count": 1872,
+        "exact95": [
+          0.924369519123114,
+          0.9463310123331928
+        ],
+        "probability": 0.936
+      },
+      "FAILED_CONTROL": {
+        "count": 0,
+        "exact95": [
+          0.0,
+          0.0018427397934059364
+        ],
+        "probability": 0.0
+      },
+      "INCOMPLETE": {
+        "count": 0,
+        "exact95": [
+          0.0,
+          0.0018427397934059364
+        ],
+        "probability": 0.0
+      },
+      "INSTRUMENT_WEAK": {
+        "count": 0,
+        "exact95": [
+          0.0,
+          0.0018427397934059364
+        ],
+        "probability": 0.0
+      },
+      "K0_FAVOURED": {
+        "count": 0,
+        "exact95": [
+          0.0,
+          0.0018427397934059364
+        ],
+        "probability": 0.0
+      },
+      "MIXED": {
+        "count": 4,
+        "exact95": [
+          0.0005451931252109994,
+          0.005112808605346209
+        ],
+        "probability": 0.002
+      },
+      "NEITHER_REACHES": {
+        "count": 0,
+        "exact95": [
+          0.0,
+          0.0018427397934059364
+        ],
+        "probability": 0.0
+      },
+      "NULL_REACHES": {
+        "count": 124,
+        "exact95": [
+          0.05182954876235307,
+          0.07347644774288987
+        ],
+        "probability": 0.062
+      },
+      "UNPOWERED": {
+        "count": 0,
+        "exact95": [
+          0.0,
+          0.0018427397934059364
+        ],
+        "probability": 0.0
+      }
+    }
+  }
+}
