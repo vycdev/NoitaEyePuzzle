@@ -1,8 +1,25 @@
-On October 31, I tested whether message machines can create the observed return pattern while the hidden letters differ at all published return sites.
-No readable unknown text appeared, and no Eye key or machine was fitted.
-Counting each opening-tree event once changed the apparent early rise, while the repeated-group advantage had mixed causes.
-All three new tested machines kept a detected map passage and avoided repeated adjacent labels, but their return totals stayed well below the required range.
-The next task is to explain unequal-letter returns with a small event-level model before trying another machine.
+On October 31, I tested whether shared return patterns distinguish repeated hidden letters from accidental matches after matching return counts.
+No readable Eye text appeared, and no key was fitted.
+The old clustering result mixed groups with very different return totals, and the replacement score failed the required control gate.
+Its Eye estimate remains too uncertain to use and changes no ranking.
+One site removal clears all forced triples, and the next task is to explain why the FRAME controls still contain many true ties.
+
+## Step758 — return ties after matching counts
+
+|Date / Tier / ID|Hypothesis and test|Result / scope|
+|---|---|---|
+|2026-10-31 / Tier1 / 758-confound|Recount all48,000 saved originals; distinguish true/accidental clustering and count dependence.|Confirmed756 64+64 readings; R0 clustered true/accidental .1434/.1485; no saved low-t block reaches73 events. The historical CLUSTER_POWER_OK contrast is not valid tie power at matched Eye counts. [Report](RETURN_TIE_STATISTIC_20261031.md).|
+|2026-10-31 / Tier1 / 758-matched|256 fresh blocks/cell, EN/FI balanced, FRAME strictR0 vs relocated w0; K0/R6 strictR0 vs relocated w1.|2,304 originals/2,366,208 independently replayed chars; FRAME55–95 has0 low-t controls; K0/R6 reach40–60. No raw Eye read or key fit.|
+|2026-10-31 / Tier1 / 758-event-score|Frozen event logistic, whole-trial inner folds; leave-machine/placement-out AUC, bias and other-machine interval gates.|STAT_WEAK. Score K0/R6 pass (.9964/.9564 AUC), FRAME lacks contrast and coverage=.7176. All placement-family gates fail. Cluster share fails every machine gate. No weight or key bits.|
+|2026-10-31 / Tier1 / 758-Eye|One committed-receipt feature evaluation after Stage3 seal; widest heldout bounds.|Conditional .6521 [.3374,.9831]; E1W1 .9947 [.6771,1], E4E5 .9721 [.6549,1], rest .4188 [.0961,.7386]. Gate failure prevents Eye tie evidence; per-site scores are not letter evidence.|
+|2026-10-31 / Tier1 / 758-legality|Exact minimum return-site deletion with map/openings fixed; saved true/accidental calibration.|One site (E4/W4@62) clears3 triples; five named sites clear16 gap1/2 equalities. Baseline-irreducible synthetic maps reported null. No plaintext recovery claim.|
+|2026-10-31 / Tier1 / 758-validation|16 fresh+16 saved independent BFS features,8 seed packets, every-table empty rebuild and real finalizer faults.|PASS mechanical checks; scientific STAT_WEAK preserved. Two post-fresh no-value fixes,0 wrong-value logic fixes; no frozen post-seal feature/penalty/threshold change.|
+|2026-10-31 / Tier1 / 758-unbuilt-1|Explain FRAME high-count true-tie floor from delimiter/reset equations on saved packets.|UNBUILT;20min, subjective .80, cheapness×plausibility2.40;0 credit.|
+|2026-10-31 / Tier1 / 758-unbuilt-2|Existing-law key-only upper-tail census for low-tie73-event support.|UNBUILT;40min, subjective .65, cheapness×plausibility .975;0 credit.|
+|2026-10-31 / Tier1 / 758-unbuilt-3|Validate joint two-site closure features after count support exists.|UNBUILT;45min, subjective .60, cheapness×plausibility .800;0 credit.|
+
+NEXT: Derive why FRAME’s strictR0 high-return tail remains rich in true ties from its delimiter/reset equations and saved synthetic packets.
+
 
 ## Step756 — Marathon38, unequal-site strictR0 and distinct events
 
@@ -22,7 +39,7 @@ The next task is to explain unequal-letter returns with a small event-level mode
 |2026-10-31 /Tier1 /756-RECOIL_HOLD3|Predict S2=30, J=80; Same safe rail bank; use U=C P_a at every step. Read index a+sum of3queued letter ranks mod41 and enqueue floor(a/2); no delayed action. Nearest IM18-SR12; 548 delayed commits. Scoped-new=False.|MECHANICAL_ONLY:8 native cases and1536 prime words; independent channel replay, no source-level cohort or negative coverage. [Report](MARATHON38_20261031.md).|
 |2026-10-31 /Tier1 /756-events|Opening-tree node pairs once per clock; all2048 saved752 blocks perarm; compare exposed Eye scalars only.|REPORT_ONLY:Eye4/9/13/30/17 over50/62/148/514/1152; E8=13/56; raw/event variance and quantiles retained; literal-pair versus full-triple deletion scopes distinguished.|
 |2026-10-31 /Tier1 /756-Jgap|Saved w2/w4 SITES-minus-BIN/SHIFT/PERMUTED; full opening/map/site graph; exact represented+split−merge identity.|WHY_MIXED on complete source constraints; initial map/site-only WHY_MIXED preserved. Late descriptive, no new draws; w4 S2=107–116 aboveband; w2 gaps4.5–9.5 vsBIN/SHIFT, reversed vsPERMUTED.|
-|2026-10-31 /Tier1 /756-clusters|Known-plaintext split on same64prose/64R0 K0 controls; same-clock event components of>=3 nodes.|CLUSTER_POWER_OK,p=5.80743e-17; Eye30/73=.410959, descriptive. Ancillary cluster columns briefly serialized in event table before power table; ordering qualification retained, no selection/weight.|
+|2026-10-31 /Tier1 /756-clusters|Known-plaintext split on same64prose/64R0 K0 controls; same-clock event components of>=3 nodes.|CLUSTER_POWER_OK,p=5.80743e-17; Eye30/73=.410959, descriptive. Step758 confirms the numbers but invalidates this unmatched contrast as plaintext-tie power; do not cite it as tie evidence. Ancillary cluster columns briefly serialized in event table before power table; ordering qualification retained, no selection/weight.|
 |2026-10-31 /Tier1 /756-validation|Physical independent channel;16balanced slow blocks;8seed blocks; all rows/tables/2000resamples empty rebuild; sealed controls.|PASS numerical validation:384 originals/394368chars,96slow packets,48 complete regenerated objects; all16896 prime words independently replay. Stage1 all saved tables canonical rebuild. Prospective Stage4–6 controls and own-null cohorts NOT_APPLICABLE after explicit empty menu, no power/instrument claim.|
 |2026-10-31 /Tier1 /756-reference-K0|Same64 strictR0 sources/trial keys, unchanged pinned machine; report-only reference.|S2=24.5, E8=0.333333, J=115, joint=4/64, CM0/64 exact95 upper.0560091; no own null under empty-menu branch.|
 |2026-10-31 /Tier1 /756-reference-R_6_3|Same64 strictR0 sources/trial keys, unchanged pinned machine; report-only reference.|S2=20, E8=0.205263, J=110, joint=7/64, CM0/64 exact95 upper.0560091; no own null under empty-menu branch.|
@@ -17885,3 +17902,17 @@ Frozen scoreboard: none for PREDICTOR_WEAK. Formal Gaussian extrapolations ≈8,
 
 NEXT: Estimate the key-E8 reliability ceiling from disjoint source halves of the existing rectangles, without new draws or Eye access.
 
+
+
+<!-- step758 administrative pending fold:step753_IDEAS_ROWS.md sha256:17138a7b4e408c54dfb7012f7b081765a8b8f6d0cc593a400d06216bf7848b63 -->
+
+# Step753 pending Tier1 rows — lane2
+
+Step753 measured the fourth-letter discovery wall on anonymous synthetic packets and checked sound solver variants. No new method completed the full benchmark; the result was NOT_BUILT, with no readable text, Eye access, evidence weight or owner-gate credit.
+
+|Idea|Tier|Result|Scope|Receipts|
+|---|---|---|---|---|
+|Low-density letter cost|1|UNMEASURED|Synthetic-only; capped catalogues remain UNKNOWN|[report](LOW_DENSITY_DISCOVERY_20261031.md)|
+|Sound discovery method screen|1|NOT_BUILT|Weight0; no Eye run/gate credit|results/low_density_discovery_20261031/|
+
+NEXT: During the five-step discovery rest, prove and benchmark set-based tautology checks on fixed synthetic clause streams, without discovery runs.

@@ -1,0 +1,53 @@
+{
+  "before_first_fresh": "All adapter, wrong-consumer, finalizer and independent16 saved feature controls complete. Fresh16 feature/8 seed/full re-encryption validation remains a measured production obligation.",
+  "conformal": "Signed equal-tail split conformal residuals from other-machine calibration blocks; finite-sample order statistics; clip [0,1]; widest held-out fit interval binds. Subgroup intervals conservatively reuse whole-block residuals, not subgroup-validated.",
+  "conformal_subgroups": "Reuse whole-block residual bounds for bins and named pair groups; not a claim of subgroup coverage.",
+  "feature_closure": "Each event added alone to its own detected map plus opening equalities; flags count newly implied gap<=2 equalities/triples relative to that baseline.",
+  "features": [
+    "same_clock_component",
+    "neighbor_1",
+    "neighbor_2",
+    "neighbor_4",
+    "node_pair_total",
+    "lag_0",
+    "lag_1",
+    "lag_2",
+    "lag_3",
+    "lag_4",
+    "map_sides_0",
+    "map_sides_1",
+    "map_sides_2",
+    "forces_gap_le2",
+    "forces_triple"
+  ],
+  "fit": "Standardized L2 logistic event loss, intercept unpenalized; inner3 whole-trial folds on outer training halves choose lambda in .001,.01,.1,1 by log loss. Equal block weights.",
+  "fresh": "256 blocks/cell at most, EN/FI paired by trial; FRAME strictR0 vs BIN/SHIFT w0; K0/R_6_3 strictR0 vs BIN/SHIFT w1",
+  "gate": "Matched heldout t<=.35 vs t>=.60 AUC>=.80, abs median error<=.10, other-machine heldout residual interval coverage>=.85. Leave out each machine and placement family; FRAME and K0 mandatory; any applicable failure STAT_WEAK.",
+  "gate_aggregation": "All three machine gates and all estimable placement gates required; any missing requested contrast is STAT_WEAK, including sparse FRAME controls.",
+  "labels": [
+    "FAILED_CONTROL",
+    "INCOMPLETE",
+    "STAT_WEAK",
+    "TIES_MOST",
+    "ACCIDENTS_MOST",
+    "MIXED"
+  ],
+  "matching": "Machine-specific intersection count bands, selected using saved Stage1 rows only; count never enters model.",
+  "model_panel": "First128 EN and128 FI per saved nonSITES cell, all if smaller, plus every fresh block. Training and evaluation restricted to prespecified per-machine count bands; split all cells of a trial together. Descriptive saved census uses all permitted rows.",
+  "placement_gate": "Leave each BIN, SHIFT, PERMUTED and natural PROSE family out of training. Test its heldout blocks together with heldout R0/strictR0 low-t controls, evaluated separately per machine; a missing low/high contrast is a failure. No placement-supplied SITES cells enter the model.",
+  "point_estimate": "Mean of the three leave-machine-out event probabilities; use the widest union interval over all machine/placement heldout fits.",
+  "posthoc": [
+    "Owner-specified features, bands, thresholds and hypotheses after earlier Eye exposure",
+    "Exposed 30/73, lag bins, pair counts, five forced-equality sites; no new Eye feature value before seal"
+  ],
+  "split": "All cells of a trial together: outer fold=(trial//9)%2. Half each non-SITES cell training. Inner fold=(trial//18)%3.",
+  "stage_limits_seconds": [
+    1200,
+    1500,
+    2100,
+    2400,
+    900,
+    900
+  ],
+  "success_scope": "Synthetic conditional calibration; no plaintext recovery, key bits or scoreboard change except frozen lead rule."
+}

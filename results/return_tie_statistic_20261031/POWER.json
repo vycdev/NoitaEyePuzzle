@@ -1,0 +1,453 @@
+{
+  "AUC_standard_errors": {
+    "machine/FRAME_PRODUCT_c32": {
+      "FRAME_PRODUCT_c32": {
+        "auc": null,
+        "n_high": 76,
+        "n_low": 0,
+        "se": null
+      }
+    },
+    "machine/K0": {
+      "K0": {
+        "auc": 0.9964246424642464,
+        "n_high": 108,
+        "n_low": 101,
+        "se": 0.0020658486532607245
+      }
+    },
+    "machine/R_6_3": {
+      "R_6_3": {
+        "auc": 0.9564039408866996,
+        "n_high": 140,
+        "n_low": 29,
+        "se": 0.014712877411918105
+      }
+    },
+    "placement/BIN": {
+      "FRAME_PRODUCT_c32": {
+        "auc": null,
+        "n_high": 54,
+        "n_low": 0,
+        "se": null
+      },
+      "K0": {
+        "auc": 1.0,
+        "n_high": 44,
+        "n_low": 72,
+        "se": 0.0
+      },
+      "R_6_3": {
+        "auc": 1.0,
+        "n_high": 43,
+        "n_low": 10,
+        "se": 0.0
+      }
+    },
+    "placement/PERMUTED": {
+      "FRAME_PRODUCT_c32": {
+        "auc": null,
+        "n_high": 37,
+        "n_low": 0,
+        "se": null
+      },
+      "K0": {
+        "auc": 1.0,
+        "n_high": 4,
+        "n_low": 83,
+        "se": 0.0
+      },
+      "R_6_3": {
+        "auc": 1.0,
+        "n_high": 25,
+        "n_low": 13,
+        "se": 0.0
+      }
+    },
+    "placement/PROSE": {
+      "FRAME_PRODUCT_c32": {
+        "auc": null,
+        "n_high": 37,
+        "n_low": 0,
+        "se": null
+      },
+      "K0": {
+        "auc": 1.0,
+        "n_high": 34,
+        "n_low": 73,
+        "se": 0.0
+      },
+      "R_6_3": {
+        "auc": 0.9867924528301887,
+        "n_high": 53,
+        "n_low": 10,
+        "se": 0.012500969830292566
+      }
+    },
+    "placement/SHIFT": {
+      "FRAME_PRODUCT_c32": {
+        "auc": null,
+        "n_high": 59,
+        "n_low": 0,
+        "se": null
+      },
+      "K0": {
+        "auc": 0.996542783059637,
+        "n_high": 26,
+        "n_low": 89,
+        "se": 0.0029329091617903468
+      },
+      "R_6_3": {
+        "auc": 0.9979757085020243,
+        "n_high": 19,
+        "n_low": 26,
+        "se": 0.0028627804906337963
+      }
+    }
+  },
+  "actual_finalizer": true,
+  "actual_sealed_gate_state": true,
+  "method": "Add heldout prediction residuals from nearest-quarter true-share rows to .2/.5/.8 for every heldout fit; machine-fit mean and widest union interval use the actual finalizer/control ledger. No new source or cipher draws. Missing local t support is printed, not inferred away.",
+  "simulations": {
+    "0.2": {
+      "draws": 1000,
+      "heldout_residual_panel": {
+        "machine/FRAME_PRODUCT_c32/FRAME_PRODUCT_c32": {
+          "n": 21,
+          "true_share_range": [
+            0.42857142857142855,
+            0.6447368421052632
+          ]
+        },
+        "machine/K0/K0": {
+          "n": 76,
+          "true_share_range": [
+            0.0851063829787234,
+            0.3170731707317073
+          ]
+        },
+        "machine/R_6_3/R_6_3": {
+          "n": 77,
+          "true_share_range": [
+            0.023255813953488372,
+            0.4727272727272727
+          ]
+        },
+        "placement/BIN/FRAME_PRODUCT_c32": {
+          "n": 15,
+          "true_share_range": [
+            0.42857142857142855,
+            0.6491228070175439
+          ]
+        },
+        "placement/BIN/K0": {
+          "n": 33,
+          "true_share_range": [
+            0.11363636363636363,
+            0.2708333333333333
+          ]
+        },
+        "placement/BIN/R_6_3": {
+          "n": 29,
+          "true_share_range": [
+            0.023255813953488372,
+            0.46808510638297873
+          ]
+        },
+        "placement/PERMUTED/FRAME_PRODUCT_c32": {
+          "n": 11,
+          "true_share_range": [
+            0.42857142857142855,
+            0.6268656716417911
+          ]
+        },
+        "placement/PERMUTED/K0": {
+          "n": 23,
+          "true_share_range": [
+            0.13725490196078433,
+            0.25
+          ]
+        },
+        "placement/PERMUTED/R_6_3": {
+          "n": 9,
+          "true_share_range": [
+            0.06976744186046512,
+            0.3191489361702128
+          ]
+        },
+        "placement/PROSE/FRAME_PRODUCT_c32": {
+          "n": 11,
+          "true_share_range": [
+            0.42857142857142855,
+            0.6268656716417911
+          ]
+        },
+        "placement/PROSE/K0": {
+          "n": 30,
+          "true_share_range": [
+            0.12195121951219512,
+            0.2708333333333333
+          ]
+        },
+        "placement/PROSE/R_6_3": {
+          "n": 22,
+          "true_share_range": [
+            0.023255813953488372,
+            0.5531914893617021
+          ]
+        },
+        "placement/SHIFT/FRAME_PRODUCT_c32": {
+          "n": 17,
+          "true_share_range": [
+            0.42857142857142855,
+            0.6307692307692307
+          ]
+        },
+        "placement/SHIFT/K0": {
+          "n": 43,
+          "true_share_range": [
+            0.10909090909090909,
+            0.2926829268292683
+          ]
+        },
+        "placement/SHIFT/R_6_3": {
+          "n": 24,
+          "true_share_range": [
+            0.045454545454545456,
+            0.35714285714285715
+          ]
+        }
+      },
+      "labels": {
+        "STAT_WEAK": 1000
+      }
+    },
+    "0.5": {
+      "draws": 1000,
+      "heldout_residual_panel": {
+        "machine/FRAME_PRODUCT_c32/FRAME_PRODUCT_c32": {
+          "n": 21,
+          "true_share_range": [
+            0.42857142857142855,
+            0.6447368421052632
+          ]
+        },
+        "machine/K0/K0": {
+          "n": 76,
+          "true_share_range": [
+            0.41509433962264153,
+            0.5853658536585366
+          ]
+        },
+        "machine/R_6_3/R_6_3": {
+          "n": 77,
+          "true_share_range": [
+            0.4418604651162791,
+            0.5614035087719298
+          ]
+        },
+        "placement/BIN/FRAME_PRODUCT_c32": {
+          "n": 15,
+          "true_share_range": [
+            0.42857142857142855,
+            0.6491228070175439
+          ]
+        },
+        "placement/BIN/K0": {
+          "n": 33,
+          "true_share_range": [
+            0.40350877192982454,
+            0.6491228070175439
+          ]
+        },
+        "placement/BIN/R_6_3": {
+          "n": 29,
+          "true_share_range": [
+            0.4583333333333333,
+            0.5476190476190477
+          ]
+        },
+        "placement/PERMUTED/FRAME_PRODUCT_c32": {
+          "n": 11,
+          "true_share_range": [
+            0.42857142857142855,
+            0.6268656716417911
+          ]
+        },
+        "placement/PERMUTED/K0": {
+          "n": 23,
+          "true_share_range": [
+            0.21428571428571427,
+            0.7758620689655172
+          ]
+        },
+        "placement/PERMUTED/R_6_3": {
+          "n": 9,
+          "true_share_range": [
+            0.5892857142857143,
+            0.6727272727272727
+          ]
+        },
+        "placement/PROSE/FRAME_PRODUCT_c32": {
+          "n": 11,
+          "true_share_range": [
+            0.42857142857142855,
+            0.6268656716417911
+          ]
+        },
+        "placement/PROSE/K0": {
+          "n": 30,
+          "true_share_range": [
+            0.30612244897959184,
+            0.7272727272727273
+          ]
+        },
+        "placement/PROSE/R_6_3": {
+          "n": 22,
+          "true_share_range": [
+            0.4528301886792453,
+            0.5957446808510638
+          ]
+        },
+        "placement/SHIFT/FRAME_PRODUCT_c32": {
+          "n": 17,
+          "true_share_range": [
+            0.42857142857142855,
+            0.6307692307692307
+          ]
+        },
+        "placement/SHIFT/K0": {
+          "n": 43,
+          "true_share_range": [
+            0.42857142857142855,
+            0.5686274509803921
+          ]
+        },
+        "placement/SHIFT/R_6_3": {
+          "n": 24,
+          "true_share_range": [
+            0.4418604651162791,
+            0.5555555555555556
+          ]
+        }
+      },
+      "labels": {
+        "STAT_WEAK": 1000
+      }
+    },
+    "0.8": {
+      "draws": 1000,
+      "heldout_residual_panel": {
+        "machine/FRAME_PRODUCT_c32/FRAME_PRODUCT_c32": {
+          "n": 21,
+          "true_share_range": [
+            0.7634408602150538,
+            0.8333333333333334
+          ]
+        },
+        "machine/K0/K0": {
+          "n": 76,
+          "true_share_range": [
+            0.6595744680851063,
+            0.8983050847457628
+          ]
+        },
+        "machine/R_6_3/R_6_3": {
+          "n": 77,
+          "true_share_range": [
+            0.673469387755102,
+            0.8305084745762712
+          ]
+        },
+        "placement/BIN/FRAME_PRODUCT_c32": {
+          "n": 15,
+          "true_share_range": [
+            0.7727272727272727,
+            0.8333333333333334
+          ]
+        },
+        "placement/BIN/K0": {
+          "n": 33,
+          "true_share_range": [
+            0.6333333333333333,
+            0.8679245283018868
+          ]
+        },
+        "placement/BIN/R_6_3": {
+          "n": 29,
+          "true_share_range": [
+            0.6444444444444445,
+            0.8269230769230769
+          ]
+        },
+        "placement/PERMUTED/FRAME_PRODUCT_c32": {
+          "n": 11,
+          "true_share_range": [
+            0.7727272727272727,
+            0.8275862068965517
+          ]
+        },
+        "placement/PERMUTED/K0": {
+          "n": 23,
+          "true_share_range": [
+            0.21428571428571427,
+            0.7758620689655172
+          ]
+        },
+        "placement/PERMUTED/R_6_3": {
+          "n": 9,
+          "true_share_range": [
+            0.7358490566037735,
+            0.8305084745762712
+          ]
+        },
+        "placement/PROSE/FRAME_PRODUCT_c32": {
+          "n": 11,
+          "true_share_range": [
+            0.7727272727272727,
+            0.8275862068965517
+          ]
+        },
+        "placement/PROSE/K0": {
+          "n": 30,
+          "true_share_range": [
+            0.6666666666666666,
+            0.847457627118644
+          ]
+        },
+        "placement/PROSE/R_6_3": {
+          "n": 22,
+          "true_share_range": [
+            0.6938775510204082,
+            0.8166666666666667
+          ]
+        },
+        "placement/SHIFT/FRAME_PRODUCT_c32": {
+          "n": 17,
+          "true_share_range": [
+            0.7727272727272727,
+            0.8414634146341463
+          ]
+        },
+        "placement/SHIFT/K0": {
+          "n": 43,
+          "true_share_range": [
+            0.5217391304347826,
+            0.8983050847457628
+          ]
+        },
+        "placement/SHIFT/R_6_3": {
+          "n": 24,
+          "true_share_range": [
+            0.5740740740740741,
+            0.75
+          ]
+        }
+      },
+      "labels": {
+        "STAT_WEAK": 1000
+      }
+    }
+  },
+  "status": "CONDITIONAL_SIMULATION"
+}

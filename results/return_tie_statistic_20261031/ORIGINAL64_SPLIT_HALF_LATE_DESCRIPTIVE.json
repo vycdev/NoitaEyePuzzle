@@ -1,0 +1,174 @@
+{
+  "cells": {
+    "R0": {
+      "accidental_clustered_rate": 0.14850367024280067,
+      "boxes": {
+        "40-54/.35-.60": {
+          "n": 0
+        },
+        "40-54/<.35": {
+          "n": 11
+        },
+        "40-54/>.60": {
+          "n": 0
+        },
+        "55-95/.35-.60": {
+          "n": 0
+        },
+        "55-95/<.35": {
+          "n": 1
+        },
+        "55-95/>.60": {
+          "n": 0
+        },
+        "<40/.35-.60": {
+          "n": 0
+        },
+        "<40/<.35": {
+          "n": 52
+        },
+        "<40/>.60": {
+          "n": 0
+        },
+        ">95/.35-.60": {
+          "n": 0
+        },
+        ">95/<.35": {
+          "n": 0
+        },
+        ">95/>.60": {
+          "n": 0
+        }
+      },
+      "cluster_share": {
+        "max": 0.32727272727272727,
+        "median": 0.14817073170731707,
+        "min": 0.0,
+        "n": 64,
+        "q025": 0.0,
+        "q975": 0.3157894736842105
+      },
+      "events": {
+        "max": 55,
+        "median": 32.0,
+        "min": 19,
+        "n": 64,
+        "q025": 20,
+        "q975": 50
+      },
+      "n": 64,
+      "reliability": {
+        "half_rho": {
+          "count": 0.36938589337961153,
+          "share": 0.507043356861725,
+          "t": -0.09978430484160442
+        },
+        "scope": "Deterministic hash split of event opportunities. Sampling ceiling only, not crossed-source key reliability; dependent clocks limit interpretation.",
+        "share_count_ceiling": 0.6025136618561467,
+        "share_t_ceiling": 0.0,
+        "spearman_brown": {
+          "count": 0.5394913079876645,
+          "share": 0.6728981678637233,
+          "t": 0
+        }
+      },
+      "spearman_share_count": 0.48023649381352645,
+      "spearman_share_t": 0.0383169155037572,
+      "true_clustered_rate": 0.14336917562724014,
+      "true_share": {
+        "max": 0.2564102564102564,
+        "median": 0.14142857142857143,
+        "min": 0.0,
+        "n": 64,
+        "q025": 0.037037037037037035,
+        "q975": 0.23333333333333334
+      }
+    },
+    "prose": {
+      "accidental_clustered_rate": 0.16188870151770657,
+      "boxes": {
+        "40-54/.35-.60": {
+          "n": 1
+        },
+        "40-54/<.35": {
+          "n": 0
+        },
+        "40-54/>.60": {
+          "n": 9
+        },
+        "55-95/.35-.60": {
+          "n": 8
+        },
+        "55-95/<.35": {
+          "n": 0
+        },
+        "55-95/>.60": {
+          "n": 43
+        },
+        "<40/.35-.60": {
+          "n": 0
+        },
+        "<40/<.35": {
+          "n": 0
+        },
+        "<40/>.60": {
+          "n": 0
+        },
+        ">95/.35-.60": {
+          "n": 0
+        },
+        ">95/<.35": {
+          "n": 0
+        },
+        ">95/>.60": {
+          "n": 3
+        }
+      },
+      "cluster_share": {
+        "max": 0.67,
+        "median": 0.3614457831325301,
+        "min": 0.0625,
+        "n": 64,
+        "q025": 0.13333333333333333,
+        "q975": 0.6075949367088608
+      },
+      "events": {
+        "max": 104,
+        "median": 69.5,
+        "min": 42,
+        "n": 64,
+        "q025": 43,
+        "q975": 100
+      },
+      "n": 64,
+      "reliability": {
+        "half_rho": {
+          "count": 0.3835697877661097,
+          "share": 0.6783489817052221,
+          "t": 0.6349489893955372
+        },
+        "scope": "Deterministic hash split of event opportunities. Sampling ceiling only, not crossed-source key reliability; dependent clocks limit interpretation.",
+        "share_count_ceiling": 0.669479234349525,
+        "share_t_ceiling": 0.7923786480158006,
+        "spearman_brown": {
+          "count": 0.5544639542692177,
+          "share": 0.8083527193683063,
+          "t": 0.776720244501679
+        }
+      },
+      "spearman_share_count": 0.4541758077749652,
+      "spearman_share_t": 0.4103747130265224,
+      "true_clustered_rate": 0.46417445482866043,
+      "true_share": {
+        "max": 0.92,
+        "median": 0.7477272727272728,
+        "min": 0.43636363636363634,
+        "n": 64,
+        "q025": 0.532258064516129,
+        "q975": 0.8955223880597015
+      }
+    }
+  },
+  "limitations": "Spearman-Brown sampling ceiling is conditional on unverified parallel-half/independence assumptions. Shared clocks, overlapping map constraints and finite events can violate them; these are not proved upper bounds or crossed-source key reliabilities.",
+  "status": "LATE_DESCRIPTIVE"
+}
