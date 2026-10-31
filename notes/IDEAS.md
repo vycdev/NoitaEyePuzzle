@@ -17797,3 +17797,48 @@ NEXT: Audit the committed corner-definition lineage and resolve which gate the C
 
 K0’s short/long return level and the cheapest legal flat doses were measured while keeping the public source fixed. The frozen outcome is FLAT_HOLDS, with no readable Eye text, recovered key or removed Eye key bits.
 
+
+
+<!-- step752 post-rebase administrative byte fold: notes/pending/step749_IDEAS_ROWS.md -->
+
+All seven constructor cells built legally, and no readable text appeared. The frozen synthetic audit returned EYE_CAPPED and N13_CAPPED, with no Eye input or recovery-gate credit; see [the report](../FIRST_CLASS_LADDER_20261030.md).
+
+|Tier|Hypothesis|Expected observation / test|Result|Numerical receipt|
+|---|---|---|---|---|
+|1, weight0|Discovery survives N11/A4/m2/L137|Six fresh packets; first G_r≥98% and physical replay|UNCLEAR: EYE_CAPPED|6 ran; 0 legal; 0 useful; median first CPU unmeasured; 6 capped|
+|1, weight0|First-class ladder reaches N13/A3/m3/L640|Six fresh packets;720s inclusive caps|UNCLEAR: N13_CAPPED|6 ran; 0 legal; 0 useful; median first CPU unmeasured; 6 capped|
+|1, weight0|Density/alphabet/m explain744 N fit|Frozen one-axis cells plus saved744 reference|UNCLEAR, descriptive|M3S4/D3 NOT_RUN; censored catalogues UNKNOWN|
+
+
+
+<!-- step752 post-rebase administrative byte fold: notes/pending/step751_IDEAS_ROWS.md -->
+
+No readable Eye text appeared; the independent saved audit matches all 4,608 rows and the fresh synthetic labels are FLAT_REPLICATES, LOW_HOLDS, B15_CONTEXT. The natural low-level arm and the two-sided b reading are documented with exact intervals, paired controls and complete physical replay.
+
+|Step|Tier|Hypothesis and test|Result|Numerical receipt|
+|---|---|---|---|---|
+|751a|Tier1|Independent audit of748 counters and hold label|NOTHING|4608/4608 rows; zero final discrepancies; FLAT_HOLDS survives; [report](../FLAT_ARM_REDTEAM_20261030.md)|
+|751b|Tier1|Fresh flat-arm factory law and physical certificates|NOTHING|1024 keys/flat arm;64 iid checks;40 prime certificates; [report](../FLAT_ARM_REDTEAM_20261030.md)|
+|751c|Tier1|Independent fresh flat-arm replication|UNCLEAR / FLAT_REPLICATES|mainn=1024; see main exact paired tests; [report](../FLAT_ARM_REDTEAM_20261030.md)|
+|751d|Tier1|Natural K0_LOW conditional key arm|UNCLEAR / LOW_HOLDS|EN61/4096,FI88/4096;57.313 draws/accepted; [report](../FLAT_ARM_REDTEAM_20261030.md)|
+|751e|Tier1|Two-sided b comparison with Context|UNCLEAR / B15_CONTEXT|K0:R63 C5B15 discordance11:37,n=1024; [report](../FLAT_ARM_REDTEAM_20261030.md)|
+
+
+
+<!-- step752 post-rebase administrative byte fold: notes/pending/step754_IDEAS_ROWS.md -->
+
+# Step754 lane 3 pending handoff
+
+The two frozen key-only predictors did not reliably rank early returns: pooled Spearman was 0.150 for the analytic predictor and 0.013 for the four-source empirical predictor, so the required PREDICTOR_WEAK stop skipped late-key thresholds and main testing. No readable unknown text appeared, no Eye input was accessed, and this result changes no scoreboard weight or key-law conclusion.
+
+|Tier|Idea / finite scope|Result|Evidence / interpretation|
+|---|---|---|---|
+|1|Ordinary K0 key selection for early returns; 64 keys × 8 sources per language|UNCLEAR — PREDICTOR_WEAK|P_A=.149974, P_E=.0134489 pooled Spearman; corrected key SD=.00776607 with upper95=.0536743; no late-key main. [Report](../KEY_SELECTED_RETURN_20261031.md)|
+|1|Exact iid independent/common-tail predictor|PROVED under stated single-fork iid assumptions; no Eye SIGNAL|83-site recursion; 64 keys × 2 laws × 32 lags physical control, worst .0134932 < familywise bound .0203846. [Theory](../../results/key_selected_return_20261031/THEORY.md)|
+|1|Saved LOW bottom eighth on fresh sources; 128 keys|DESCRIPTIVE|8 EN / 120 FI; no previous rows reused; global predictor rank is not a late-key threshold law. [Tables](../../results/key_selected_return_20261031/BOTH_TABLES.json)|
+|1|751 saved predicted-total strata and book-frequency transport|DESCRIPTIVE; 751 NEXT and idea 2 completed|No new key/source draws; matched common-stratum comparisons and all 9 same-language book tables. [Strata](../../results/key_selected_return_20261031/SAVED_TOTAL_STRATA.json), [books](../../results/key_selected_return_20261031/LOW_BOOK_TRANSPORT.json)|
+
+Frozen scoreboard: none for PREDICTOR_WEAK. Formal Gaussian extrapolations ≈8,982/21,902 bits to means .30/.227 are unsupported far-tail calculations, never measured rarity or removed Eye bits.
+
+NEXT: Estimate the key-E8 reliability ceiling from disjoint source halves of the existing rectangles, without new draws or Eye access.
+
