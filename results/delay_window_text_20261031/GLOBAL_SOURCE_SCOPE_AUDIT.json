@@ -1,0 +1,319 @@
+{
+  "all_violations_outside_pinned_site_scope": true,
+  "by_context": {
+    "main/[2,0,false,\"unfenced\"]": 6,
+    "main/[2,3,false,\"unfenced\"]": 8,
+    "pilot/[2,3,false,\"unfenced\"]": 1
+  },
+  "clock": {
+    "awake_seconds": 10289.550231,
+    "own_cpu_seconds": 153.011838,
+    "stage": "source_scope_audit_complete",
+    "utc": "2026-10-31T13:25:48.550231+00:00"
+  },
+  "counts": {
+    "audit/[1,3,false,\"unfenced\"]": 64,
+    "audit/[2,2,false,\"unfenced\"]": 64,
+    "audit/[2,3,false,\"unfenced\"]": 64,
+    "audit/[2,3,true,\"unfenced\"]": 64,
+    "main/[1,0,false,\"F4\"]": 4096,
+    "main/[1,0,false,\"unfenced\"]": 4096,
+    "main/[2,0,false,\"unfenced\"]": 2048,
+    "main/[2,3,false,\"unfenced\"]": 4096,
+    "pilot/[1,0,false,\"F4\"]": 256,
+    "pilot/[1,0,false,\"unfenced\"]": 256,
+    "pilot/[2,0,false,\"unfenced\"]": 256,
+    "pilot/[2,3,false,\"unfenced\"]": 256
+  },
+  "global_violations": 15,
+  "no_values_changed": true,
+  "offending": [
+    {
+      "context": "[2,3,false,\"unfenced\"]",
+      "index": 12,
+      "runs": [
+        {
+          "end": 73,
+          "length": 24,
+          "pair": [
+            6,
+            8
+          ],
+          "start": 49,
+          "touches_selected_site": false
+        }
+      ],
+      "source_hash": "bdb28a06406ccaf5a423093a7503e87418e316f556459a44faaf8f458e6db0b3",
+      "stage": "pilot",
+      "trial": 772100012
+    },
+    {
+      "context": "[2,3,false,\"unfenced\"]",
+      "index": 129,
+      "runs": [
+        {
+          "end": 73,
+          "length": 24,
+          "pair": [
+            6,
+            8
+          ],
+          "start": 49,
+          "touches_selected_site": false
+        }
+      ],
+      "source_hash": "8801cd1069a103735799270eab07d0df91c64f4ab2ce0df92efd36d4687d6e4c",
+      "stage": "main",
+      "trial": 772200129
+    },
+    {
+      "context": "[2,0,false,\"unfenced\"]",
+      "index": 258,
+      "runs": [
+        {
+          "end": 73,
+          "length": 25,
+          "pair": [
+            6,
+            8
+          ],
+          "start": 48,
+          "touches_selected_site": false
+        }
+      ],
+      "source_hash": "6d5d107b3f8925a5154c976ee2a9d99cd27afcf6d1423b75977004d9238b3996",
+      "stage": "main",
+      "trial": 772200258
+    },
+    {
+      "context": "[2,0,false,\"unfenced\"]",
+      "index": 489,
+      "runs": [
+        {
+          "end": 80,
+          "length": 27,
+          "pair": [
+            6,
+            8
+          ],
+          "start": 53,
+          "touches_selected_site": false
+        }
+      ],
+      "source_hash": "c8d19037e7415a8e8b194260dca136b93f79648cc93a0512a692d6e1d65bdd2e",
+      "stage": "main",
+      "trial": 772200489
+    },
+    {
+      "context": "[2,0,false,\"unfenced\"]",
+      "index": 637,
+      "runs": [
+        {
+          "end": 75,
+          "length": 25,
+          "pair": [
+            6,
+            8
+          ],
+          "start": 50,
+          "touches_selected_site": false
+        }
+      ],
+      "source_hash": "cf2f7d4ac223627271147b5dcbfe105bd1d2d2e8bcd753e9675720ed58c1a798",
+      "stage": "main",
+      "trial": 772200637
+    },
+    {
+      "context": "[2,0,false,\"unfenced\"]",
+      "index": 793,
+      "runs": [
+        {
+          "end": 77,
+          "length": 24,
+          "pair": [
+            6,
+            8
+          ],
+          "start": 53,
+          "touches_selected_site": false
+        }
+      ],
+      "source_hash": "06666722b6e5a1129270cb138a65bc0ee20099ef124e80733597485b476ad296",
+      "stage": "main",
+      "trial": 772200793
+    },
+    {
+      "context": "[2,3,false,\"unfenced\"]",
+      "index": 1552,
+      "runs": [
+        {
+          "end": 74,
+          "length": 24,
+          "pair": [
+            6,
+            8
+          ],
+          "start": 50,
+          "touches_selected_site": false
+        }
+      ],
+      "source_hash": "73f5d60efda45283fc75dbd31544ec337168069d9b0691a1eb0355260553e08f",
+      "stage": "main",
+      "trial": 772201552
+    },
+    {
+      "context": "[2,0,false,\"unfenced\"]",
+      "index": 1629,
+      "runs": [
+        {
+          "end": 81,
+          "length": 28,
+          "pair": [
+            6,
+            8
+          ],
+          "start": 53,
+          "touches_selected_site": false
+        }
+      ],
+      "source_hash": "b579dae03138799aef22b98eeb39e0090d897c2f740780c3251d43d630c722a6",
+      "stage": "main",
+      "trial": 772201629
+    },
+    {
+      "context": "[2,0,false,\"unfenced\"]",
+      "index": 1785,
+      "runs": [
+        {
+          "end": 81,
+          "length": 28,
+          "pair": [
+            6,
+            8
+          ],
+          "start": 53,
+          "touches_selected_site": false
+        }
+      ],
+      "source_hash": "80adb95d494f589f0630030504f2531492d6a32b997765db6fca152f4cd80599",
+      "stage": "main",
+      "trial": 772201785
+    },
+    {
+      "context": "[2,3,false,\"unfenced\"]",
+      "index": 1822,
+      "runs": [
+        {
+          "end": 74,
+          "length": 24,
+          "pair": [
+            6,
+            8
+          ],
+          "start": 50,
+          "touches_selected_site": false
+        }
+      ],
+      "source_hash": "9052b4750464713c32658506ec2f82f38d1e9879cc5feb56b082e7d4383b77e5",
+      "stage": "main",
+      "trial": 772201822
+    },
+    {
+      "context": "[2,3,false,\"unfenced\"]",
+      "index": 1833,
+      "runs": [
+        {
+          "end": 74,
+          "length": 24,
+          "pair": [
+            6,
+            8
+          ],
+          "start": 50,
+          "touches_selected_site": false
+        }
+      ],
+      "source_hash": "6754dcd04be3e3a556355ce3c089fda327eecad3ec00e1a18d55c8cb20602e24",
+      "stage": "main",
+      "trial": 772201833
+    },
+    {
+      "context": "[2,3,false,\"unfenced\"]",
+      "index": 2145,
+      "runs": [
+        {
+          "end": 73,
+          "length": 25,
+          "pair": [
+            6,
+            8
+          ],
+          "start": 48,
+          "touches_selected_site": false
+        }
+      ],
+      "source_hash": "304f21df791f436abc85d1b9130886c5d0d62d4689751c2b61c4122a72735f6b",
+      "stage": "main",
+      "trial": 772202145
+    },
+    {
+      "context": "[2,3,false,\"unfenced\"]",
+      "index": 2280,
+      "runs": [
+        {
+          "end": 73,
+          "length": 25,
+          "pair": [
+            6,
+            8
+          ],
+          "start": 48,
+          "touches_selected_site": false
+        }
+      ],
+      "source_hash": "3b7c38813ac97e8db3372d627ffbf496292937f187d0655ef1fe34fc8678b4ae",
+      "stage": "main",
+      "trial": 772202280
+    },
+    {
+      "context": "[2,3,false,\"unfenced\"]",
+      "index": 2613,
+      "runs": [
+        {
+          "end": 74,
+          "length": 24,
+          "pair": [
+            6,
+            8
+          ],
+          "start": 50,
+          "touches_selected_site": false
+        }
+      ],
+      "source_hash": "886ee857e973384d50cf4383f5d38ce6675c7f757a5ab3326ebbb7832d2bdae6",
+      "stage": "main",
+      "trial": 772202613
+    },
+    {
+      "context": "[2,3,false,\"unfenced\"]",
+      "index": 2721,
+      "runs": [
+        {
+          "end": 73,
+          "length": 24,
+          "pair": [
+            6,
+            8
+          ],
+          "start": 49,
+          "touches_selected_site": false
+        }
+      ],
+      "source_hash": "91530e507b28253bcaec8954fbaeec346242486cc1eab61e8cc1d7186b1e08ac",
+      "stage": "main",
+      "trial": 772202721
+    }
+  ],
+  "pinned759_hard_failures": [],
+  "stage": "LATE_DESCRIPTIVE_SCOPE_AUDIT"
+}

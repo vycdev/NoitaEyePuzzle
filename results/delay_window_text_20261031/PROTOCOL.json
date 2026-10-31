@@ -1,0 +1,154 @@
+{
+  "cost_rule": "matched bin1 and S2band each within3percentagepoints",
+  "definitions": {
+    "CM": "five floors;zero doubles;inclusive S2[45,95];rawbin1<=6,bin2>=8;inclusiveR[327,399],J[100,122]",
+    "CM5": "CM and largest<=5",
+    "CM5F": "CM5 and RUN5",
+    "CMm5": "MF plus CM non-floor gates and largest<=5",
+    "FS5": "RUN5 and joint floors and S2 band",
+    "MF": "merged_windows>=12 and closures_m>=7 and original triangle/noncommuting gates",
+    "NOBIN": "CM without bin1/bin2",
+    "NOBIN5": "NOBIN and largest<=5",
+    "NOBIN5F": "NOBIN and RUN5",
+    "RUN5": "largest<=5 and exactly-size5 count>=12"
+  },
+  "first_match": true,
+  "labels": [
+    "FAILED_CONTROL",
+    "INCOMPLETE",
+    "NO_SOURCE",
+    "INSTRUMENT_WEAK",
+    "NULL_REACHES",
+    "UNPOWERED",
+    "BACK_FULL",
+    "BACK_K0",
+    "BACK_CM5",
+    "BACK_UNRESOLVED"
+  ],
+  "main": {
+    "large": 6144,
+    "minimum_large": 3072,
+    "null": 6144,
+    "report": 1024,
+    "shrink_order": [
+      "report=0",
+      "small=2048",
+      "large=4096"
+    ],
+    "small": 3072
+  },
+  "namespace": 772000000,
+  "no_Eye_run": true,
+  "no_solver": true,
+  "planning": {
+    "K0": 0.0005,
+    "R_CM5": 0.005,
+    "R_CM5F": 0.002,
+    "null": 0.0002,
+    "power_gate": 0.8,
+    "sensitivity_R_CM5F": 0.001
+  },
+  "posthoc": [
+    "BACK",
+    "n5 and cut12",
+    "RUN5",
+    "12.2%",
+    "map/sites equalities",
+    "CM and frozen dials"
+  ],
+  "primary": [
+    "R63_B3",
+    "K0_W1",
+    "K0_F1",
+    "R63_B3_NULL",
+    "R63_W2",
+    "K0_B3"
+  ],
+  "repair_budget": {
+    "formatting_identical": 3,
+    "logic_fresh_redraws": 2,
+    "no_value_postcohort": 2
+  },
+  "report": [
+    "R63_B3S",
+    "R63_W1_B3",
+    "TWIN41_B3",
+    "RECOIL2_B2"
+  ],
+  "report_only": [
+    "Stage1",
+    "report cells",
+    "MF/CMm5",
+    "fresh K0 versus R63 table",
+    "RUN/COST",
+    "exact mask"
+  ],
+  "run_rule": "R63_B3 RUN5 above matched R63_W2 atp<.01;>=.122 restored,otherwisepartial;elseunchanged",
+  "scope": "synthetic only; frozen task772 owner/orchestrator prompt",
+  "specs": {
+    "K0_B3": [
+      "K0",
+      2,
+      3,
+      false,
+      "unfenced"
+    ],
+    "K0_F1": [
+      "K0",
+      1,
+      0,
+      false,
+      "F4"
+    ],
+    "K0_W1": [
+      "K0",
+      1,
+      0,
+      false,
+      "unfenced"
+    ],
+    "R63_B3": [
+      "R_6_3",
+      2,
+      3,
+      false,
+      "unfenced"
+    ],
+    "R63_B3S": [
+      "R_6_3",
+      2,
+      3,
+      true,
+      "unfenced"
+    ],
+    "R63_W1_B3": [
+      "R_6_3",
+      1,
+      3,
+      false,
+      "unfenced"
+    ],
+    "R63_W2": [
+      "R_6_3",
+      2,
+      0,
+      false,
+      "unfenced"
+    ],
+    "RECOIL2_B2": [
+      "RECOIL2",
+      2,
+      2,
+      false,
+      "unfenced"
+    ],
+    "TWIN41_B3": [
+      "TWIN41_R6C3",
+      2,
+      3,
+      false,
+      "unfenced"
+    ]
+  },
+  "stage4_wait": "until771 commit on origin or12:30UTC, charged to Stage4"
+}

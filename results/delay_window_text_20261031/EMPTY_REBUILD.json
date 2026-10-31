@@ -1,0 +1,47 @@
+{
+  "all_pass": true,
+  "all_verdict_labels": [
+    "FAILED_CONTROL",
+    "INCOMPLETE",
+    "NO_SOURCE",
+    "INSTRUMENT_WEAK",
+    "NULL_REACHES",
+    "UNPOWERED",
+    "BACK_FULL",
+    "BACK_K0",
+    "BACK_CM5",
+    "BACK_UNRESOLVED"
+  ],
+  "cohorts": [
+    {
+      "canonical_hash": "0da018afab0475730fc90d2cd28b63412c065fd8c2ec14dda404e5ebccb30f5a",
+      "input_counts": {
+        "K0_B3": 256,
+        "K0_F1": 256,
+        "K0_W1": 256,
+        "R63_B3": 256,
+        "R63_B3_NULL": 64,
+        "R63_W2": 256
+      },
+      "label": "PILOT_DESCRIPTIVE",
+      "stage": "pilot"
+    },
+    {
+      "canonical_hash": "c0e7aa0fb2cc7a8286542e4d7625008d22b501d684298e40352128bc033e00b0",
+      "input_counts": {
+        "K0_B3": 2048,
+        "K0_F1": 4096,
+        "K0_W1": 4096,
+        "R63_B3": 4096,
+        "R63_B3_NULL": 4096,
+        "R63_W2": 2048
+      },
+      "label": "UNPOWERED",
+      "stage": "main"
+    }
+  ],
+  "control_state_restored": true,
+  "instrument_rebuilt": true,
+  "postvalidation_actual_state": "SOURCE_DISPOSITION.json and NOTE_FORMAT_REPAIR.json authenticate actual source_failed and repair counts; frozen canonical tables unchanged",
+  "power_rebuilt": true
+}

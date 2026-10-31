@@ -1,0 +1,170 @@
+{
+  "bookkeeping": [
+    {
+      "issue": "Clarified the prose survival condition as applying to the consistent suffix from first hold; accidental earlier24-clock fragments were already retained by the actual detector and qualification. Every measured value and selected rule is identical.",
+      "kind": "prose_clarification",
+      "measurements_identical": true
+    }
+  ],
+  "formatting_only": [
+    {
+      "after_whitespace_sha256": "a113caa492e37be38f76e381c219c3ec0036b43b0db63146cd472ae273838ab7",
+      "all_whitespace_tokens_identical": true,
+      "before_sha256": "d6f27faa6cc84adbba371c5f9c3b98ac3d7886101354a230c7295460a0011e6a",
+      "issue": "Blank lines between pipe-delimited comparison rows prevented Markdown table rendering.",
+      "kind": "formatting_only",
+      "numeric_table_hashes": {
+        "MAIN_TABLES.json": "dea551d2ed4c8f6406c5c1cb6b59d1b7045969fff9524f71d8dbe827bf6ee420",
+        "MAIN_TABLES.md": "3fb52082188870cb2ace91c9cf99abf801d3d0fb884834aed5563030882b649d",
+        "PILOT_TABLES.json": "b8cf0691484f98d9a86b0fa337e5c5db4b685f41a8271cc22b4ab1766c200386",
+        "PILOT_TABLES.md": "751005ca6f5d51e8cffec26d98fe181534c53aa7fd4eac03c36d21e47de7c962"
+      },
+      "ordinal": 1,
+      "values_changed": false
+    }
+  ],
+  "formatting_repairs": 1,
+  "logic_repairs": 0,
+  "no_value_repairs": 2,
+  "postcohort_no_value": [
+    {
+      "audit_change": "Permit only authenticated allowed no-value fix hashes; retain original PRECOHORT_SEAL unchanged.",
+      "cohort_hashes": {
+        "packets.jsonl": "3485161c6b986fe89ba090b9b3de741b82809497dbcc2ade48be5acefbf091ba",
+        "rows.jsonl": "a23f753cf225fab77d1db30dbeb8e802096915ceba20e5c9e755f0e6af366987",
+        "sources.jsonl": "f5fd22a48d265b79bfe63fb156cebfc1db67f3dc6989165792e64d01d2851fb6"
+      },
+      "files": [
+        {
+          "after_sha256": "311431553eac4a29f3875e78ac14b5194847b9a0ef22ddf17cb172146790d60c",
+          "frozen_before_sha256": "829fcf55bb39d7a6a2de5e82d1660143f34b83e21b7b87dc10b7aad09e9fe8ab",
+          "name": "cohort772.py"
+        },
+        {
+          "after_sha256": "f75cac6c667a35de4345dcd79dafbebf770fd1cceba6214b4db6d50599f8e092",
+          "frozen_before_sha256": "b14b09476ab0d53ae5186fd1a9085d258677d523fed02fc877bd15f733c9fde7",
+          "name": "validate772.py"
+        }
+      ],
+      "issue": "Completed pilot clock received own_cpu_seconds twice; all cohort files and TIMING had already closed/saved.",
+      "kind": "no_value",
+      "ordinal": 1,
+      "redraw": false,
+      "values_changed": false
+    },
+    {
+      "change": "Memoize only the expected validation-plan digest by frozen(w,d,short,mode). Source/key/counter/gate/model/framing/budget/rows unchanged.",
+      "files": [
+        {
+          "after_sha256": "72db7e01f8b0132f15fe8cece42c59d13fe1639e921361f17da98f47730aa519",
+          "frozen_before_sha256": "569f5e69640ed3b6c812dea5f89122c73ca774164a826ba8beba04a0becea48d",
+          "name": "reduce772.py"
+        }
+      ],
+      "issue": "Invariant ~165KB plan digests were recomputed per validation row; measured .0075-.0105seconds/hash, threatening the20minute validation reserve.",
+      "kind": "no_value",
+      "ordinal": 2,
+      "plan_hash_checks": [
+        {
+          "context": [
+            2,
+            3,
+            false,
+            "unfenced"
+          ],
+          "hash": "5a03bfc8746fce11a171c9f389605af02eed33976ad9584d843dcdc8b90a6323"
+        },
+        {
+          "context": [
+            2,
+            3,
+            false,
+            "unfenced"
+          ],
+          "hash": "5a03bfc8746fce11a171c9f389605af02eed33976ad9584d843dcdc8b90a6323"
+        },
+        {
+          "context": [
+            2,
+            0,
+            false,
+            "unfenced"
+          ],
+          "hash": "06b8fc7708e504bd7b313ed03c54f7cea84b0415f084fa6f0ad4c25513910f9f"
+        },
+        {
+          "context": [
+            1,
+            0,
+            false,
+            "unfenced"
+          ],
+          "hash": "418105116b8505a81e5647b2a9b07a7887d4eabae453eba648fe714eebc5762f"
+        },
+        {
+          "context": [
+            1,
+            0,
+            false,
+            "F4"
+          ],
+          "hash": "58a85fc542abb4a5165696fa0ca3cb5f74c601df8b74831fed81197e236e2de7"
+        },
+        {
+          "context": [
+            2,
+            3,
+            true,
+            "unfenced"
+          ],
+          "hash": "a062acd2871f5f818aaca12f0d51a2a15c55df904ed8175d5c2805622c0ce946"
+        },
+        {
+          "context": [
+            1,
+            3,
+            false,
+            "unfenced"
+          ],
+          "hash": "40e6fe1814ae5d16a75047c58acd46a9c645c007b9eaed280e48479df1aff2ef"
+        },
+        {
+          "context": [
+            2,
+            3,
+            false,
+            "unfenced"
+          ],
+          "hash": "5a03bfc8746fce11a171c9f389605af02eed33976ad9584d843dcdc8b90a6323"
+        },
+        {
+          "context": [
+            2,
+            2,
+            false,
+            "unfenced"
+          ],
+          "hash": "d2dd232638e1ab4211c193accd34ca6252d50b564d85da98e0bc7f92826fb9c1"
+        }
+      ],
+      "raw_file_hashes": {
+        "main/packets.jsonl": "0cc413fc86e6093e59153fd62bf7a7247e415563be990b98f6b911f1cb87348e",
+        "main/rows.jsonl": "10aca81b562d305de67dd7851a2d5d88b62fe4450bb9ac9f8c678c1400fafc42",
+        "main/sources.jsonl": "c2c3e8617fa88a9cd0ca0c3721a76dac77f4dadf78de7ac362d2e69f10c6662a",
+        "pilot/packets.jsonl": "3485161c6b986fe89ba090b9b3de741b82809497dbcc2ade48be5acefbf091ba",
+        "pilot/rows.jsonl": "a23f753cf225fab77d1db30dbeb8e802096915ceba20e5c9e755f0e6af366987",
+        "pilot/sources.jsonl": "f5fd22a48d265b79bfe63fb156cebfc1db67f3dc6989165792e64d01d2851fb6"
+      },
+      "redraw": false,
+      "values_changed": false
+    }
+  ],
+  "precohort_no_value": [
+    {
+      "action": "Added explicit task path, marker and faulthandler; no measurement existed",
+      "issue": "First control script lacked the task directory on isolated sys.path",
+      "launch": "stage0"
+    }
+  ],
+  "precohort_value_preserving_optimization": "PRECOHORT_OPTIMIZATION.json"
+}
