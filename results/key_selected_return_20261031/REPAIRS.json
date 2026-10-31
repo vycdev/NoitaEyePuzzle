@@ -38,6 +38,11 @@
       "stage": "delivery scope clarification",
       "kind": "formatting/provenance clarification, values unchanged",
       "description": "Initial clang call did not explicitly override inherited TMPDIR. Internal compiler transient scratch was not observed and is not certified repo-local. Authored outputs and Python/Node temporary paths are local; reproduction now explicitly sets compiler TMPDIR. No scientific code or value changed."
+    },
+    {
+      "stage": "delivery tooling provenance",
+      "kind": "administrative exceptions; scientific values unchanged",
+      "description": "Delivery exceptions: Git packing advertised up to 12 threads because its default was not capped on the first two pushes; the single-thread numerical study remained unchanged, but a global one-thread bound across delivery is not certified. Subsequent Git commands use the command-local pack.threads=1 option. One non-TTY login-shell commit launch produced no output or Git lock and remained unresponsive to its tool stdin interrupt; termination could not be confirmed safely through the exposed tool. The successful replacement used login=false and a TTY. All numerical interpreters and Node research servers exited."
     }
   ]
 }
