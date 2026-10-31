@@ -1,0 +1,93 @@
+{
+  "748_rates": {
+    "allocation": 1024,
+    "labels": {
+      "FLAT_PARTIAL": 1,
+      "FLAT_REPLICATES": 1999
+    },
+    "rates": {
+      "FLAT_PARTIAL": 0.0005,
+      "FLAT_REPLICATES": 0.9995
+    },
+    "resamples": 2000,
+    "scope": "whole paired source-block planning conditional on instrument and controls; actual finalizer, total/J/Omega/hold gates included; not80% gate",
+    "seed": 751291000
+  },
+  "binding": "necessary allocation feasibility only; no rare-event count gate. Whole-rule power estimates are descriptive.",
+  "hold_exact": [
+    {
+      "discordance_probability": 0.091796875,
+      "exact_finite_power": 0.6720315413927598,
+      "n": 1024,
+      "threshold_hash": "d007b401454b811be4eb593e1af4719b202de2ba02ca393654ca64bea23f9890",
+      "true_difference": 0
+    },
+    {
+      "discordance_probability": 0.083984375,
+      "exact_finite_power": 0.9984552528430946,
+      "n": 1024,
+      "threshold_hash": "d007b401454b811be4eb593e1af4719b202de2ba02ca393654ca64bea23f9890",
+      "true_difference": 0.021484375
+    },
+    {
+      "discordance_probability": 0.091796875,
+      "exact_finite_power": 0.9998546775616699,
+      "n": 1024,
+      "threshold_hash": "d007b401454b811be4eb593e1af4719b202de2ba02ca393654ca64bea23f9890",
+      "true_difference": 0.029296875
+    }
+  ],
+  "pilot_rates": {
+    "allocation": 1024,
+    "labels": {
+      "FLAT_PARTIAL": 1033,
+      "FLAT_REPLICATES": 967
+    },
+    "rates": {
+      "FLAT_PARTIAL": 0.5165,
+      "FLAT_REPLICATES": 0.4835
+    },
+    "resamples": 2000,
+    "scope": "whole paired source-block planning conditional on instrument and controls; actual finalizer, total/J/Omega/hold gates included; not80% gate",
+    "seed": 751290000
+  },
+  "powered": true,
+  "score_implementation_checks": [
+    [
+      0,
+      0,
+      -0.002635169866527022,
+      -0.002635169812167752
+    ],
+    [
+      54,
+      32,
+      0.0066896207978179335,
+      0.0066896209380309084
+    ],
+    [
+      62,
+      32,
+      0.013925818178496271,
+      0.01392581809490424
+    ],
+    [
+      40,
+      40,
+      -0.014569634539224819,
+      -0.014569634591830848
+    ],
+    [
+      10,
+      45,
+      -0.046841288552723154,
+      -0.046841288597672365
+    ],
+    [
+      1,
+      0,
+      -0.0016611806421993958,
+      -0.0016611807202307873
+    ]
+  ]
+}
