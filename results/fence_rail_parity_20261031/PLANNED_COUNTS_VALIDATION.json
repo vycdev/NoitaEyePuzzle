@@ -1,0 +1,64 @@
+{
+  "checks": [
+    {
+      "actual": {
+        "IRREG_SB3L": 256,
+        "IRREG_SB3L_NULL": 64,
+        "K0_F2L": 256,
+        "K0_F2L_NULL": 64,
+        "K0_F3L": 256,
+        "K0_F3L_NULL": 64,
+        "K0_FSL": 256,
+        "K0_FSL_NULL": 64,
+        "K0_W1": 256,
+        "R63_SB3L": 256,
+        "R63_W2": 256
+      },
+      "expected": {
+        "IRREG_SB3L": 256,
+        "IRREG_SB3L_NULL": 64,
+        "K0_F2L": 256,
+        "K0_F2L_NULL": 64,
+        "K0_F3L": 256,
+        "K0_F3L_NULL": 64,
+        "K0_FSL": 256,
+        "K0_FSL_NULL": 64,
+        "K0_W1": 256,
+        "R63_SB3L": 256,
+        "R63_W2": 256
+      },
+      "stage": "pilot"
+    },
+    {
+      "actual": {
+        "IRREG_SB3L": 4096,
+        "IRREG_SB3L_NULL": 1536,
+        "K0_F1L": 1024,
+        "K0_F2L": 4096,
+        "K0_F2L_NULL": 1024,
+        "K0_F3L": 4096,
+        "K0_F3L_NULL": 1024,
+        "K0_FSL": 4096,
+        "K0_FSL_NULL": 1024,
+        "K0_LOW_F2L": 1024,
+        "R63_SB3L": 4096
+      },
+      "expected": {
+        "IRREG_SB3L": 4096,
+        "IRREG_SB3L_NULL": 1536,
+        "K0_F1L": 1024,
+        "K0_F2L": 4096,
+        "K0_F2L_NULL": 1024,
+        "K0_F3L": 4096,
+        "K0_F3L_NULL": 1024,
+        "K0_FSL": 4096,
+        "K0_FSL_NULL": 1024,
+        "K0_LOW_F2L": 1024,
+        "R63_SB3L": 4096
+      },
+      "stage": "main"
+    }
+  ],
+  "counts_asserted_independently_against_allocation_before_rebuild": true,
+  "passed": true
+}

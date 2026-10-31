@@ -1,0 +1,126 @@
+{
+  "K0_labels": [
+    "FAILED_CONTROL",
+    "INCOMPLETE",
+    "NO_TEXT",
+    "INSTRUMENT_WEAK",
+    "UNPOWERED",
+    "K0_CATCHES",
+    "K0_CLOSES",
+    "K0_BEHIND",
+    "K0_BOUNDED"
+  ],
+  "delivery_reserve": 1500,
+  "global_drop": "before any cipher; replace next same-language index in all cells",
+  "hard_cap": 14400,
+  "namespace": 782000000,
+  "no_solver": true,
+  "no_value_rate_limit": 0.01,
+  "nulls": [
+    "IRREG_SB3L_NULL",
+    "K0_F2L_NULL",
+    "K0_F3L_NULL",
+    "K0_FSL_NULL"
+  ],
+  "posthoc": [
+    "L32",
+    "SB3L",
+    "BACK3X",
+    "spared window",
+    "merged card",
+    "n5",
+    "25pct",
+    "40pct",
+    "K0 dials"
+  ],
+  "primary": [
+    "R63_SB3L",
+    "IRREG_SB3L",
+    "K0_F2L",
+    "K0_F3L",
+    "K0_FSL"
+  ],
+  "rails_labels": [
+    "FAILED_CONTROL",
+    "INCOMPLETE",
+    "NOT_BUILT",
+    "INSTRUMENT_WEAK",
+    "UNPOWERED",
+    "RAILS_OUT",
+    "RAILS_KEEP",
+    "RAILS_COST",
+    "RAILS_MIXED"
+  ],
+  "report": [
+    "K0_F1L",
+    "K0_LOW_F2L"
+  ],
+  "source_rate_limit": 0.02,
+  "specs": {
+    "IRREG_SB3L": [
+      "IRREG_R6_3",
+      true,
+      "SB3L",
+      0,
+      "unfenced"
+    ],
+    "K0_F1L": [
+      "K0",
+      false,
+      "L32",
+      1,
+      "F4"
+    ],
+    "K0_F2L": [
+      "K0",
+      false,
+      "L32",
+      2,
+      "F4"
+    ],
+    "K0_F3L": [
+      "K0",
+      false,
+      "L32",
+      3,
+      "F4"
+    ],
+    "K0_FSL": [
+      "K0",
+      false,
+      "SB3L",
+      0,
+      "F4"
+    ],
+    "K0_LOW_F2L": [
+      "K0_LOW",
+      false,
+      "L32",
+      2,
+      "F4"
+    ],
+    "K0_W1": [
+      "K0",
+      false,
+      "ALL",
+      1,
+      "unfenced"
+    ],
+    "R63_SB3L": [
+      "R_6_3",
+      true,
+      "SB3L",
+      0,
+      "unfenced"
+    ],
+    "R63_W2": [
+      "R_6_3",
+      false,
+      "ALL",
+      2,
+      "unfenced"
+    ]
+  },
+  "start": "2026-10-31T20:06:28+00:00",
+  "weights": "lead only, cap Context/Letter-dependent \u00b12; CM5F and report-only zero"
+}
