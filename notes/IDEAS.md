@@ -1,8 +1,8 @@
-On October 31, I checked why matching symbols between messages might appear later after a split.
-The supplied counts were confirmed, but the proposed measure of later matches was too weak to support a dependable comparison.
-I compared three machine designs and took two into a fresh study of 256 sets of messages each.
-Both designs failed the required combination of five structural checks, so no larger follow-up study was started.
-No readable unknown text appeared, and the controls, replay checks and full results are recorded in Marathon 39.
+On October 31, I checked whether the leading card deck design still fits repeated groups when no group can contain more than five positions.
+The earlier results were confirmed, and the published Eye map contains 363 positions in 111 groups.
+I compared newly generated English and Finnish messages with shuffled controls at settings fixed in advance.
+The fresh results did not settle the comparison under the rules set before the study began.
+No readable Eye text appeared, and the findings still depend on the assumed shared text patterns.
 
 <!-- marathon39 step764 -->
 ## Step764 — Marathon39 odd return periods
@@ -18036,3 +18036,15 @@ The closure fence retained all 83 base sites, and every supplied construction co
 |762-T1-C|Alternative dials and K0_LOW change conditional corner rates.|Frozen report-only cells; no label input.|UNCLEAR: descriptive|K0 F4(1)/(3)=4/768 and 0/768; R_6_3 F4(3)=13/768; K0_LOW fenced/unfenced=0/1,024 and 1/1,024.|
 
 Report: [FIRST_BIN_FENCE_20261031](../FIRST_BIN_FENCE_20261031.md). The lead alone applies the frozen scoreboard after review; no move follows this label. No key bits, cipher SIGNAL or recovery-gate credit.
+
+## Step766 — Clean-class corners
+
+|Date / Tier / ID|Hypothesis and frozen work|Result and scope|
+|---|---|---|
+|2026-10-31 / Tier1 /766-controls|Pinned759/762 replay, real component reducer, all labels, faulty consumers and independent power.|PASS before cohorts; raw Eye reads0; no recovery-gate credit. [Report](CLEAN_CLASS_CORNER_20261031.md).|
+|2026-10-31 / Tier1 /766-saved|Largest≤5 exposes whether previous corners resemble Eye groups.|Report-only saved recount; no threshold/dial selection. [Counts](../results/clean_class_corner_20261031/SAVED_COUNTS.json).|
+|2026-10-31 / Tier1 /766-main|R6 W2 versus K0 W2/W1/F1 on fresh trial-paired draws and own nulls, unchanged CM plus≤5.|CLEAN_UNRESOLVED; conditional on imposed map/sites; no weight applied by executor. [Report](CLEAN_CLASS_CORNER_20261031.md).|
+|2026-10-31 / Tier1 /766-origin|Trace large detected components to false links versus real plaintext ties.|REPORT_ONLY;zero label/score/key-bit weight. [Origins](../results/clean_class_corner_20261031/ORIGINS.json).|
+|2026-10-31 / Tier1 /766-U1|Derive why the frozen K0 detector captures larger true plaintext-copy components than R6 on the same sources, using saved packets and no new draws.|UNBUILT/UNTESTED;25min;subjective plausibility0.85;cheapness×plausibility2.04;0 credit.|
+|2026-10-31 / Tier1 /766-U2|Audit whether the clean-class gate changes source-law sensitivity using existing saved corpora and no fresh machine or Eye fit.|UNBUILT/UNTESTED;30min;subjective plausibility0.75;cheapness×plausibility1.5;0 credit.|
+|2026-10-31 / Tier1 /766-U3|Derive a source-independent upper bound on class growth from overlapping detector passages for the frozen K0 and R6 action laws.|UNBUILT/UNTESTED;40min;subjective plausibility0.65;cheapness×plausibility0.975;0 credit.|

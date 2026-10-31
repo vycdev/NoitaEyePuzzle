@@ -1,0 +1,56 @@
+{
+  "CM5": "CM and max(component_sizes)<=5; all inherited gates unchanged",
+  "delivery_reserve_minutes": 25,
+  "labels": [
+    "FAILED_CONTROL",
+    "INCOMPLETE",
+    "UNPOWERED",
+    "CLEAN_K0_LEADS",
+    "CLEAN_CONTEXT",
+    "CLEAN_NULL_REACHES",
+    "CLEAN_EVEN",
+    "CLEAN_UNRESOLVED"
+  ],
+  "minimum_primary": 3072,
+  "nulls": {
+    "K0_F1": 4096,
+    "K0_W1": 4096,
+    "R_6_3_W2": 2048
+  },
+  "pilot_n": 256,
+  "pilot_null_R": 64,
+  "posthoc": [
+    "<=5 gate",
+    "dials",
+    "planning rates",
+    "fence",
+    "w"
+  ],
+  "primary": [
+    "R_6_3_W2",
+    "K0_W2",
+    "K0_W1",
+    "K0_F1"
+  ],
+  "primary_n": 4096,
+  "report_only": {
+    "K0_LOW_F1": 1024,
+    "K0_LOW_W1": 1024,
+    "R_6_3_F1": 2048,
+    "R_6_3_W1": 2048,
+    "TWIN41_W2": 2048
+  },
+  "shrink": [
+    "report-only cells",
+    "primary3584/nulls proportional"
+  ],
+  "source_key_laws": "759/762 unchanged, fresh trial namespace766",
+  "stage_limits_minutes": [
+    20,
+    15,
+    10,
+    130,
+    15,
+    20
+  ]
+}

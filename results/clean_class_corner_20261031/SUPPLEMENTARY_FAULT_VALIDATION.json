@@ -1,0 +1,113 @@
+{
+  "all_caught": true,
+  "checks": [
+    {
+      "caught": true,
+      "detail": {
+        "J": 775,
+        "M": 252,
+        "R": 1027
+      },
+      "name": "singleton_inclusive_component_reducer"
+    },
+    {
+      "caught": true,
+      "detail": {
+        "correct": 5,
+        "wrong": 41
+      },
+      "name": "histogram_count_max_instead_of_size_max"
+    },
+    {
+      "caught": true,
+      "detail": {
+        "J": 153,
+        "M": 361,
+        "R": 514
+      },
+      "name": "actual_opening_plus_passage_graph"
+    },
+    {
+      "caught": true,
+      "correct": {
+        "cells_00_01_10_11": [
+          88,
+          20,
+          20,
+          0
+        ],
+        "discordant_share_exact95": [
+          0.3380178137372346,
+          0.6619821862627655
+        ],
+        "n": 128,
+        "n01": 20,
+        "n10": 20,
+        "p_K": 0.5626853438097896,
+        "p_R": 0.5626853438097896
+      },
+      "name": "reverse_index_join_wrong_trial",
+      "wrong": {
+        "cells_00_01_10_11": [
+          108,
+          0,
+          0,
+          20
+        ],
+        "discordant_share_exact95": [
+          0.0,
+          1.0
+        ],
+        "n": 128,
+        "n01": 0,
+        "n10": 0,
+        "p_K": 1.0,
+        "p_R": 1.0
+      }
+    },
+    {
+      "caught": true,
+      "detail": {
+        "correct_n": 128,
+        "wrong_n": 256
+      },
+      "name": "pilot_pooled_in_real_table_reducer"
+    },
+    {
+      "caught": true,
+      "correct": "K0_W1",
+      "name": "real_saved_count_K0_selector",
+      "wrong": "K0_F1"
+    },
+    {
+      "caught": true,
+      "correct": {
+        "cells_00_01_10_11": [
+          64,
+          0,
+          0,
+          0
+        ],
+        "discordant_share_exact95": [
+          0.0,
+          1.0
+        ],
+        "n": 64,
+        "n01": 0,
+        "n10": 0,
+        "p_K": 1.0,
+        "p_R": 1.0
+      },
+      "name": "whole_original_count_against_unmatched_null_subset",
+      "wrong_p": 9.094947017729282e-13
+    },
+    {
+      "caught": true,
+      "detail": null,
+      "name": "unmatched_whole_arrays_paired_as_if_matched"
+    }
+  ],
+  "scientific_files_or_values_changed": false,
+  "status": "SUPPLEMENTARY_VALIDATION",
+  "timing": "after first cohort; not retroactively represented as pre-cohort evidence and cannot rescue a failed pre-cohort control"
+}

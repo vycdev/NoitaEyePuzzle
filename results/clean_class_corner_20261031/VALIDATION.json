@@ -1,0 +1,59 @@
+{
+  "STARTUP_STALL_rows": [
+    {
+      "attempt": 0,
+      "cpu": 0.256011,
+      "event": "STARTUP_STALL",
+      "native_watch": true,
+      "tag": "main",
+      "wall": 90.3944
+    },
+    {
+      "attempt": 1,
+      "cpu": 0.000639843,
+      "event": "STARTUP_STALL",
+      "native_watch": true,
+      "tag": "main",
+      "wall": 91.3179
+    }
+  ],
+  "clock": {
+    "awake_seconds": 6734.972214,
+    "stage": "validation_complete",
+    "utc": "2026-10-31T09:10:56.972214+00:00",
+    "worker_cpu_seconds": 996.878929
+  },
+  "empty_receipt": "EMPTY_REBUILD.json",
+  "frozen_science": "FROZEN_CODE_AUDIT.json",
+  "label": "CLEAN_UNRESOLVED",
+  "passed": true,
+  "physical_receipt": "PHYSICAL_AND_COMPONENTS.json",
+  "repairs": {
+    "events": [
+      {
+        "description": "apply_patch transport did not return or write files; terminated and used shell heredocs; no scientific process or values existed",
+        "kind": "precohort_no_value_transport"
+      },
+      {
+        "description": "Saved751 schema lacks event_bins; descriptive frozen-gate adapter now computes gates directly without an unused event-bin branch; no output values existed",
+        "kind": "precohort_no_value"
+      },
+      {
+        "description": "Before main, corrected time accounting to borrow unused earlier-stage minutes before any primary reduction, as required by lesson757; scientific files and all pilot bytes unchanged",
+        "kind": "bookkeeping",
+        "pilot_rows_sha256": "571c1d5e320be63739967dea3cc057b82e83185c42710737f57ca942d5d98cac",
+        "values_unchanged": true
+      },
+      {
+        "description": "Two native startup stalls left complete4096-job key cache and no main source/packet/row files; authenticate every cached job/key and reuse identical seeds instead of EEXIST. Frozen science files unchanged.",
+        "kind": "no_value",
+        "number": 1,
+        "values_unchanged": true
+      }
+    ],
+    "formatting_repairs": 0,
+    "logic_repairs": 0,
+    "no_value_repairs": 1
+  },
+  "seed_receipt": "SEED_REPLAY.json"
+}
