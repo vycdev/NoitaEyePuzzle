@@ -328,3 +328,5 @@ Unbuilt ideas, ranked by100×subjective plausibility/minutes; no empirical credi
 |3|Derive exact known-key conditions for true versus accidental ciphertext returns at the saved synthetic sites.|45|0.6|1.33333|
 
 NEXT: Explain the w4 real-placement J advantage by separating plaintext class joins, detector splits and feasibility rejections on the saved paired packets.
+
+Administrative cleanup limitation: all numerical workers finished, but one old non-TTY Git command tool session did not provide a completion status after its stdin closed. Own-session interrupt/EOF was attempted; the sandbox denied process inventory and no terminate-session API was available. Replacement TTY Git delivery succeeded with a clean worktree and matching remote. This does not change any measurement, test or label; see ENVIRONMENT_DEVIATION.json for the exact limitation.

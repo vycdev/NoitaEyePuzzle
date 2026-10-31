@@ -1,1 +1,13 @@
-{"status":"RECORDED","issue":"Standalone shell launches, including the two clang++ compiles, did not explicitly set repo-local TMPDIR/TMP/TEMP. Scientific Python/Node orchestration set repo-local TMPDIR and cache before work; compiler-internal and shell-internal temporary locations were not verified and may have used system defaults.","known_outputs":"All explicitly written scripts, inputs, libraries, packet/row bulk, caches and receipts are repository-local. No source, score, sample, test or label is changed.","correction":"Remaining shell commands explicitly export repo-local temporary/cache paths; full replay compiles inherit its repo-local output environment. No persistent system setting changed, and no system temp, power or event logs were inspected.","scientific_effect":"NONE; environment-compliance deviation, not a measurement repair."}
+{
+  "status": "RECORDED",
+  "issue": "Standalone shell launches, including the two clang++ compiles, did not explicitly set repo-local TMPDIR/TMP/TEMP. Scientific Python/Node orchestration set repo-local TMPDIR and cache before work; compiler-internal and shell-internal temporary locations were not verified and may have used system defaults.",
+  "known_outputs": "All explicitly written scripts, inputs, libraries, packet/row bulk, caches and receipts are repository-local. No source, score, sample, test or label is changed.",
+  "correction": "Remaining shell commands explicitly export repo-local temporary/cache paths; full replay compiles inherit its repo-local output environment. No persistent system setting changed, and no system temp, power or event logs were inspected.",
+  "scientific_effect": "NONE; environment-compliance deviation, not a measurement repair.",
+  "administrative_session_cleanup": {
+    "session": 44981,
+    "status": "UNVERIFIED_TOOL_STATUS",
+    "facts": "All numerical workers and synchronous validation/encoding subprocesses finished. An earlier non-TTY administrative git-commit tool session reports running with stdin closed; repeated own-session interrupt/EOF attempts did not provide a completion result. No supported session-terminate API was available and sandbox process inventory was denied. The replacement TTY commit/push succeeded, remote matched HEAD, and worktree was clean. No other process was intervened on.",
+    "scientific_effect": "NONE; administrative transport status only."
+  }
+}
