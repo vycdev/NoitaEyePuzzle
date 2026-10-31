@@ -1,0 +1,21 @@
+[
+  {
+    "ordinal": 1,
+    "kind": "no_value",
+    "utc": "2026-10-31T14:36:23+00:00",
+    "issue": "Inherited772 Node constructor launch did not explicitly disable V8 helper threads.",
+    "change": "Add --single-threaded --v8-pool-size=1 to future Node execs only.",
+    "files": [
+      {
+        "name": "keyexec775.py",
+        "before_sha256": "3bb445b22e9956be3379814f7caa99f1c95092bf898c9609f207fb0849f13194",
+        "after_sha256": "6c9ef4e8626f91b7e200e22447fb694dd2ea8543f70ad5138988bfcab10232c8"
+      }
+    ],
+    "values_changed": false,
+    "redraw": false,
+    "preservation_reason": "All main keys were already constructed, loaded and cached before this wrapper edit. The running cohort cannot invoke this wrapper again. The unchanged deterministic constructor executes a serial job loop; runtime helper scheduling is not an input to its seeded PRNG.",
+    "required_replay_proof": "VALIDATION_PART0.json and VALIDATION_PART1.json: eight balanced trials regenerate keys and every available source/packet object exactly under the stricter flags.",
+    "execution_qualification": "Earlier key constructors inherited772 flags plus UV_THREADPOOL_SIZE=1, rather than the explicit V8 single-thread flags. No claim is made about the number of their runtime helper threads. Python numerical workers and numerical library thread caps were two and one throughout."
+  }
+]

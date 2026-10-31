@@ -1,0 +1,112 @@
+{
+  "INDEL": "Stage5 exact interval adapter; zero decision weight",
+  "ROOT": "Saved-only fixed share thresholds .90/.50; zero decision weight",
+  "fixtures": [
+    {
+      "COST": "COST_NONE",
+      "GIANT": "GIANT_GONE",
+      "RUN": "RUN_UNCHANGED",
+      "RUN5_pair": {
+        "cells_00_01_10_11": [
+          64,
+          0,
+          0,
+          0
+        ],
+        "discordant_share_exact95": [
+          0.0,
+          1.0
+        ],
+        "n": 64,
+        "n01": 0,
+        "n10": 0,
+        "p_K": 1.0,
+        "p_R": 1.0
+      },
+      "RUN5_shares": [
+        0.0,
+        0.0
+      ],
+      "cost_differences": {
+        "S2_band": 0.0,
+        "bin1": 0.0
+      },
+      "giant_shares": [
+        0.0,
+        0.0
+      ],
+      "matched_n": 64
+    },
+    {
+      "COST": "COST_SOME",
+      "GIANT": "GIANT_LIKE_W2",
+      "RUN": "RUN_PARTIAL",
+      "RUN5_pair": {
+        "cells_00_01_10_11": [
+          32,
+          0,
+          32,
+          0
+        ],
+        "discordant_share_exact95": [
+          0.8911188393206471,
+          1.0
+        ],
+        "n": 64,
+        "n01": 0,
+        "n10": 32,
+        "p_K": 1.0,
+        "p_R": 2.3283064365386963e-10
+      },
+      "RUN5_shares": [
+        0.5,
+        1.0
+      ],
+      "cost_differences": {
+        "S2_band": 0.0,
+        "bin1": 1.0
+      },
+      "giant_shares": [
+        1.0,
+        1.0
+      ],
+      "matched_n": 64
+    },
+    {
+      "COST": "COST_NONE",
+      "GIANT": "GIANT_STAYS",
+      "RUN": "RUN_RESTORED",
+      "RUN5_pair": {
+        "cells_00_01_10_11": [
+          0,
+          0,
+          64,
+          0
+        ],
+        "discordant_share_exact95": [
+          0.9439909106133634,
+          1.0
+        ],
+        "n": 64,
+        "n01": 0,
+        "n10": 64,
+        "p_K": 1.0,
+        "p_R": 5.421010862427522e-20
+      },
+      "RUN5_shares": [
+        1.0,
+        0.0
+      ],
+      "cost_differences": {
+        "S2_band": 0.0,
+        "bin1": 0.0
+      },
+      "giant_shares": [
+        1.0,
+        0.0
+      ],
+      "matched_n": 64
+    }
+  ],
+  "through_real_auxiliary": true
+}

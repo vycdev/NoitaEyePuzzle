@@ -1,0 +1,108 @@
+{
+  "gate": "CMm5 only; no Eye run or key-bit credit",
+  "labels": [
+    "FAILED_CONTROL",
+    "INCOMPLETE",
+    "NO_SOURCE",
+    "INSTRUMENT_WEAK",
+    "NULL_REACHES",
+    "UNPOWERED",
+    "BX_K0",
+    "BX_LEADS",
+    "BX_EVEN"
+  ],
+  "main": {
+    "large": 8192,
+    "report": 2048,
+    "small": 4096
+  },
+  "namespace": 775000000,
+  "no24": "Before cipher, all trial sources globally checked past all pair forks; any failure drops whole paired trial and next same-language trial index is taken. Source objects unedited.",
+  "posthoc": [
+    "BACK",
+    "spared window",
+    "merged card",
+    "n5",
+    "RUN5"
+  ],
+  "primary": [
+    "R63_BX",
+    "K0_W1",
+    "K0_F1",
+    "R63_BX_NULL",
+    "R63_W2",
+    "K0_BX"
+  ],
+  "repair_budget": {
+    "formatting": 3,
+    "logic": 2,
+    "no_value": 4
+  },
+  "report": [
+    "R63_W1_BX",
+    "TWIN41_BX"
+  ],
+  "shrink_order": [
+    "report-only NOT_RUN",
+    "small3072",
+    "large6144"
+  ],
+  "spared_window": [
+    7,
+    8,
+    -2,
+    67,
+    102
+  ],
+  "specs": {
+    "K0_BX": [
+      "K0",
+      2,
+      3,
+      false,
+      "unfenced"
+    ],
+    "K0_F1": [
+      "K0",
+      1,
+      0,
+      false,
+      "F4"
+    ],
+    "K0_W1": [
+      "K0",
+      1,
+      0,
+      false,
+      "unfenced"
+    ],
+    "R63_BX": [
+      "R_6_3",
+      2,
+      3,
+      false,
+      "unfenced"
+    ],
+    "R63_W1_BX": [
+      "R_6_3",
+      1,
+      3,
+      false,
+      "unfenced"
+    ],
+    "R63_W2": [
+      "R_6_3",
+      2,
+      0,
+      false,
+      "unfenced"
+    ],
+    "TWIN41_BX": [
+      "TWIN41_R6C3",
+      2,
+      3,
+      false,
+      "unfenced"
+    ]
+  }
+}

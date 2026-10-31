@@ -1,8 +1,8 @@
-On October 31, I tested whether three extra matching letters restore copied groups in simulated messages.
-The earlier counts were confirmed, but the saved examples did not support the proposed explanation of the losses.
-The corrected machine kept the required copied groups in none of 4,096 new trials, and final checking found 15 sources that broke the requested source rule.
-The copied groups instead merged into larger groups, so the failed source check prevents a controlled comparison.
-No readable Eye text appeared, and the next useful task is to explain those mergers using the saved simulations.
+The Eye messages remain unreadable.
+Today I tested whether removing one extra text constraint helps a delayed model match their repeated groups.
+The corrected model still made oversized groups and lost the frozen small-group comparison to the instant model.
+Saved simulations show that accidental overlaps can reconnect the groups even after the forced constant run is removed.
+The comparison depends on assumed text matches and permits no key search on the real messages.
 
 <!-- delayed-window step772 -->
 ## Step772 — delayed-reader lead-in correction
@@ -18162,3 +18162,38 @@ Step768 tested a frozen synthetic restart instrument for isolated letter differe
 |---|---|---|---|---|
 |768|1|Do same-offset restarts identify isolated deck-letter differences versus boundaries?|UNPOWERED: K0 X/rho AUC 0.407532/0.494322; R_6_3 0.342041/0.528155; required .80 each. 128/cell,22 cells,2816 rows; main/Eye NOT_RUN; one source-fidelity repair and full fresh redraw, initial pilot preserved; no readable text, zero gate credit or weight.|notes/RESTART_ANATOMY_20261031.md; results/restart_anatomy_20261031/|
 |768|1 descriptive|Saved map-text floors and relative-action support|4608 floor rows reproduce joint186/140/161; extras redundant algebraically. Passages+closures202/146/183 dominate but are not identical to full joint. Median moved shares27/83 K0,22/83 R63; report-only.|results/restart_anatomy_20261031/SAVED_FLOORS.json; ACTION_SUPPORTS.json|
+
+
+# Step771 lane3 Tier1 handoff
+
+No recovered readable text appeared. The owner’s counts were confirmed and saved-packet kernels transfer weakly; the conditional quotation/TILE census is INCOMPLETE because 2 frozen matched-null draws emitted no value, with no scoreboard adjustment.
+
+|Tier|Idea/test|Result|Scope/receipt|
+|---|---|---|---|
+|1|Saved-key d-kernel and arithmetic capacity|CAP_BOTH; KERNEL_LAG/KERNEL_WEAK|Report-only, zero verdict weight; notes/TIE_KERNEL_SOURCE_20261031.md|
+|1|TILE_WHOLE_L36_B210_K6_T22_H1__K0|INCOMPLETE; CM5 34/3072, CM5F 0/3072|Conditional source census; planned null1536, explicit frozen-channel missing controls; baseline2048. No scoreboard adjustment. Exact receipts in results/tie_kernel_source_20261031/MAIN_TABLES.json|
+|1|TILE_WHOLE_L36_B210_K6_T22_H1__R_6_3|INCOMPLETE; CM5 198/3072, CM5F 0/3072|Conditional source census; planned null1536, explicit frozen-channel missing controls; baseline2048. No scoreboard adjustment. Exact receipts in results/tie_kernel_source_20261031/MAIN_TABLES.json|
+|1|WHOLE_L36_B210__K0|INCOMPLETE; CM5 49/3072, CM5F 0/3072|Conditional source census; planned null1536, explicit frozen-channel missing controls; baseline2048. No scoreboard adjustment. Exact receipts in results/tie_kernel_source_20261031/MAIN_TABLES.json|
+|1|WHOLE_L36_B210__R_6_3|INCOMPLETE; CM5 5/3072, CM5F 0/3072|Conditional source census; planned null1536, explicit frozen-channel missing controls; baseline2048. No scoreboard adjustment. Exact receipts in results/tie_kernel_source_20261031/MAIN_TABLES.json|
+
+
+
+# Step774 Tier1 handoff — lane2
+
+An independent decoder reproduced all fourteen old sampler tests and confirmed that the old eleven-symbol puzzles often emitted only five symbols. On fresh four-letter packets the sampler found compatible decodings in 8 of eight closed cases, all differing from the planted texts, while Kissat and the sampler found 0 and 0 in eight open cases; no readable text appeared and no Eye input was used.
+
+|ID|Hypothesis / expected observation|Test|Result|Numbers / receipts|
+|---|---|---|---|---|
+|774-T1|Closed-bank toys can conceal a solver-specific wall; fair open packets may differ.|Fresh8/cell N11/A4,A3 OPEN/CLOSED;240CPU s Kissat and independent sampler.|UNCLEAR; OPEN_WALL; TOY_WALL; weight0.|CNF_ADMITS8/8; decoder256/256; K0 core swaps8; results/fair_packet_redteam_20261031/FINAL_LABEL.json; notes/FAIR_PACKET_REDTEAM_20261031.md|
+|774-T2|First-binding sampler counts understate class ambiguity.|10000 abstract keys/packet;64 bounded all-binding enumerations each.|DESCRIPTIVE; shape-pooled labels {'CLOSED': 'FEW_CLOSED', 'OPEN': 'FEW_OPEN'}.|Median unique classes: CLOSED_A4=85.5, CLOSED_A3=1, both OPEN cells=0; CLOSED_A4 all-binding occurrences1484 versus16 first-binding positives. results/fair_packet_redteam_20261031/CENSUS_SUMMARY.json; no owner-gate credit.|
+
+
+
+<!-- fair-back-text step775 -->
+## Step775 — fair BACK3X text
+
+|Date / Tier / ID|Hypothesis and test|Result and numerical scope|
+|---|---|---|
+|2026-10-31 /Tier1 /775-source|Spare only W4/E5−2[67,102) from BACK3; unchanged759 feasibility, global no24 rejection before cipher.|UNCLEAR;ROOT_CONFIRMED252/256;settled floorR368/J113/M12,no forced W4@63–66run;8192 admitted trials after100whole-trial drops;all sources checked.|
+|2026-10-31 /Tier1 /775-fair|Frozen paired CMm5 census, R63_BX against own-dial K0 and matched own null; no Eye fit.|UNCLEAR;BX_K0;CMm5 R63_BX14/8192,K0_W126/8192,K0_F140/8192,K0_BX0/4096,W218/4096,null0/8192;pairedK0_F1>BX p=.0002677177514;GIANT_STAYS,RUN_UNCHANGED,COST_NONE;zero recovery credit;[report](FAIR_BACK_TEXT_20261031.md).|
+|2026-10-31 /Tier1 /775-step|One exposed0/3 first-hold event on explicit insertion and replacement companions,1024trials/machine/condition.|UNCLEAR;INDEL_SEPARATES,zero weight;insertionR6/TWIN/K0=815/772/0;replacement3K0/R6=232/0, replacement4=100/0. Direction depends on edit assumption;no family odds or Eye run.|

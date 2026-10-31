@@ -1,0 +1,54 @@
+{
+  "bookkeeping": [
+    {
+      "issue": "Worker0 retains the original job-loop implementation; only the job reader/reloader changed on disk before freeze. Both workers execute the same frozen scientific modules, and all jobs after the transient error are atomically replaced. The I/O-only controller difference changes no generated or measured value.",
+      "measurements_identical": true
+    }
+  ],
+  "formatting_repairs": 0,
+  "logic_repairs": 0,
+  "no_value_repairs": 1,
+  "postcohort_no_value": [
+    {
+      "change": "Add --single-threaded --v8-pool-size=1 to future Node execs only.",
+      "execution_qualification": "Earlier key constructors inherited772 flags plus UV_THREADPOOL_SIZE=1, rather than the explicit V8 single-thread flags. No claim is made about the number of their runtime helper threads. Python numerical workers and numerical library thread caps were two and one throughout.",
+      "files": [
+        {
+          "after_sha256": "6c9ef4e8626f91b7e200e22447fb694dd2ea8543f70ad5138988bfcab10232c8",
+          "before_sha256": "3bb445b22e9956be3379814f7caa99f1c95092bf898c9609f207fb0849f13194",
+          "name": "keyexec775.py"
+        }
+      ],
+      "issue": "Inherited772 Node constructor launch did not explicitly disable V8 helper threads.",
+      "kind": "no_value",
+      "ordinal": 1,
+      "preservation_reason": "All main keys were already constructed, loaded and cached before this wrapper edit. The running cohort cannot invoke this wrapper again. The unchanged deterministic constructor executes a serial job loop; runtime helper scheduling is not an input to its seeded PRNG.",
+      "redraw": false,
+      "required_replay_proof": "VALIDATION_PART0.json and VALIDATION_PART1.json: eight balanced trials regenerate keys and every available source/packet object exactly under the stricter flags.",
+      "utc": "2026-10-31T14:36:23+00:00",
+      "values_changed": false
+    }
+  ],
+  "precohort_no_value": [
+    {
+      "cipher_values_existed": false,
+      "issue": "Wrong W4 body index caught by first import assertion; spare corrected from4 to7."
+    },
+    {
+      "cipher_values_existed": false,
+      "issue": "Concurrent first imports raced on task-local shared-library symlink creation; links complete before relaunch."
+    },
+    {
+      "cipher_values_existed": false,
+      "issue": "Saved-only recount import lacked isolated772 module search path; fixed before any cipher cohort."
+    },
+    {
+      "cipher_values_existed": false,
+      "issue": "Non-atomic job rewrite was read during truncation and one worker exited; relaunched with safe reader and atomic replacement thereafter."
+    },
+    {
+      "cipher_values_existed": false,
+      "issue": "Auxiliary partial-run fixture was imported before its edit; its replay passed before first cipher cohort."
+    }
+  ]
+}

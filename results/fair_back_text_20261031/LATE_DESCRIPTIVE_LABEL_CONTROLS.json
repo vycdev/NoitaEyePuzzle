@@ -1,0 +1,45 @@
+{
+  "all_pass": true,
+  "classification": "LATE_DESCRIPTIVE",
+  "fixtures": [
+    {
+      "label": "ROOT_CONFIRMED",
+      "share": 1.0
+    },
+    {
+      "label": "ROOT_PARTIAL",
+      "share": 0.6
+    },
+    {
+      "label": "ROOT_NOT",
+      "share": 0.1
+    },
+    {
+      "label": "INDEL_SEPARATES",
+      "ratio": {
+        "conservative_exact95": [
+          72.86803604948247,
+          42638.89129402356
+        ],
+        "infinite_point": false,
+        "infinite_upper": false,
+        "passes": true,
+        "point": 500.0
+      }
+    },
+    {
+      "label": "INDEL_WEAK",
+      "ratio": {
+        "conservative_exact95": [
+          0.2183855344526877,
+          4.579057868948026
+        ],
+        "infinite_point": false,
+        "infinite_upper": false,
+        "passes": false,
+        "point": 1.0
+      }
+    }
+  ],
+  "weight": 0
+}

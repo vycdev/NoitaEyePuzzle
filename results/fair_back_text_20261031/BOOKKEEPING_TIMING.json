@@ -1,0 +1,8 @@
+{
+  "kind": "bookkeeping",
+  "measurements_identical": true,
+  "issue": "The first stage-summary helper included the later power-replay checkpoint in Stage3 because the pinned power function reuses its stage3 log tag.",
+  "correction": "Scope Stage3 start/end records to times before the first main worker. All original clocks, raw cohorts, tables, labels, power values and inputs remain identical.",
+  "unchanged_main_canonical_hash": "c43f7634e6fc49303d7385ad18b2cc30c814d69503a90da06c019bf1099e0519",
+  "repair_budget_charge": 0
+}
