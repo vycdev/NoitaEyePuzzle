@@ -1,0 +1,20 @@
+{
+  "role": "DESCRIPTIVE",
+  "status": "LATE_DESCRIPTIVE",
+  "source": "generated/code/sat555.py CNF.sync table branch",
+  "expression": "rows=[list(e.values)[i:i+width] for i in range(0,len(e.values),width)]",
+  "semantics": "list(e.values) copies the entire already-flat Python list on every row; no solver or model change was made",
+  "m3_recipe_count": "choose(n,2)+6*choose(n,4)+2*choose(n,3)*choose(n-3,2)+15*choose(n,6)",
+  "N13_A3_m3": {
+    "recipes_per_action": 55848,
+    "flat_values_per_action": 726024,
+    "copied_references_per_action": 40546988352,
+    "copied_references_all_actions": 121640965056
+  },
+  "N11_A3_m2_reference": {
+    "recipe_formula": "1+2*choose(11,3)+3*choose(11,4)",
+    "recipes_per_action": 1321,
+    "copied_references_all_actions": 57586353
+  },
+  "interpretation": "Static operation count, not a measured causal CPU attribution or a real-target search bound; this is a cheap unbuilt equivalent-encoder optimization, not implemented in production"
+}

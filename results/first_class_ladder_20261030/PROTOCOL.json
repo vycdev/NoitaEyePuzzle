@@ -1,0 +1,136 @@
+{
+  "G": "one global permutation over full A, integer50correct>=49total",
+  "G_r": "same over all cells except all nine clock0 cells, each removed once",
+  "N13_cap": 720,
+  "N13_post_first": "min(60,.1*first wall), inside720",
+  "cells": [
+    [
+      "EYE",
+      11,
+      4,
+      2,
+      1,
+      6
+    ],
+    [
+      "D1",
+      11,
+      3,
+      2,
+      1,
+      3
+    ],
+    [
+      "D2",
+      11,
+      3,
+      2,
+      2,
+      3
+    ],
+    [
+      "A4S4",
+      11,
+      4,
+      2,
+      4,
+      3
+    ],
+    [
+      "M3S4",
+      11,
+      3,
+      3,
+      4,
+      3
+    ],
+    [
+      "D3",
+      11,
+      3,
+      2,
+      3,
+      3
+    ],
+    [
+      "N13",
+      13,
+      3,
+      3,
+      4,
+      6
+    ]
+  ],
+  "checkpoint": {
+    "awake_seconds": 335.064998958027,
+    "remaining_seconds": 14064.935001041973,
+    "stage": "protocol_frozen",
+    "utc": "2026-10-30T22:01:33.067910+00:00"
+  },
+  "code_sha256": {
+    "adapter749.py": "28c18c630507dbce0fbef88cfb76fe24cec3af3f9b7aee41a78b0201d5a2891b",
+    "consumers749.py": "7a45cb5ed45a0c7dcc25187e384c8c032d05470596981eb305e2a7b725a2e177",
+    "controls749.py": "f4ea5cd546a4cb7c0fed356cb61398d04a5023df82ff378e5da027ba9b571f9e",
+    "direct749.py": "fb8a4a4fc5189880c6f3b44cab6958afad969dacbfa10ae63ce4620106821c82",
+    "run749.py": "fb7d36a55f3be3baecb469ec1ae98ca499d39493853cc01bd4a4ee604b29a8e9",
+    "runtime749.py": "e44f7185f2ece29a0ad31fb0e3d181a1657b0e3cd6e1088a86b53eaa041afc91",
+    "setup749.py": "a75adefc5548c9ac1c8a84c12610f3433e6adfa8c51de28add04599c8159de36",
+    "solver749.py": "4ad97a575500344915e7157e43a5dba040b939d814cc1029f458fe04e57cfa3e"
+  },
+  "delivery_minutes": 25,
+  "first_class": "first legal physically replayed source-positive SAT class; plant only offline after cell end",
+  "posthoc": [
+    "cell list selected by lead after reading744 table",
+    "implementation adapter and controls constructed for749"
+  ],
+  "reference_744": "8 saved rows, not rerun except two specified controls",
+  "repair_rule": "preproduction no-value repair logged; afterward 2 no-value fixes, 2 logic fixes, third FAILED_CONTROL; any excluded legal key FAILED_CONTROL immediately; 3 formatting repairs",
+  "row_order": [
+    "EYE:0",
+    "EYE:1",
+    "EYE:2",
+    "EYE:3",
+    "EYE:4",
+    "EYE:5",
+    "D1:0",
+    "D1:1",
+    "D1:2",
+    "D2:0",
+    "D2:1",
+    "D2:2",
+    "A4S4:0",
+    "A4S4:1",
+    "A4S4:2",
+    "M3S4:0",
+    "M3S4:1",
+    "M3S4:2",
+    "D3:0",
+    "D3:1",
+    "D3:2",
+    "N13:0",
+    "N13:1",
+    "N13:2",
+    "N13:3",
+    "N13:4",
+    "N13:5"
+  ],
+  "stage2_cap": "min(360,max(240,3*median pilot whole-pipeline wall))",
+  "stage2_catalogue": "continue same process to exhaustion within cap",
+  "stage2_pilots": [
+    "EYE",
+    "D1"
+  ],
+  "stage_minutes": [
+    35,
+    85,
+    75,
+    15
+  ],
+  "start": {
+    "cap_seconds": 14400,
+    "delivery_reserve": 1500,
+    "monotonic": 1073123.596081875,
+    "utc": "2026-10-30T21:55:58Z"
+  },
+  "threads": 1
+}

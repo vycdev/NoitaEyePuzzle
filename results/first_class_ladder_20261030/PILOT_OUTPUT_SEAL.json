@@ -1,0 +1,196 @@
+{
+  "cap": 360,
+  "checkpoint": {
+    "awake_seconds": 788.566340832971,
+    "remaining_seconds": 13611.433659167029,
+    "stage": "pilot_checkpoint",
+    "utc": "2026-10-30T22:09:06.571117+00:00"
+  },
+  "ended_tags": [
+    749100000,
+    749100100
+  ],
+  "rows": [
+    {
+      "A": 4,
+      "L": 137,
+      "N": 11,
+      "active": null,
+      "calibration_after": {
+        "native": {
+          "cpu": 0.36546199999999995,
+          "value": "222e41b012c0d9c602d883f191a93deffde866f0b360c8263ce2ef2801f47f40",
+          "wall": 0.36672299983911216
+        },
+        "python": {
+          "cpu": 0.229649,
+          "value": 1080079104,
+          "wall": 0.2299699578434229
+        }
+      },
+      "calibration_before": {
+        "native": {
+          "cpu": 0.367208,
+          "value": "222e41b012c0d9c602d883f191a93deffde866f0b360c8263ce2ef2801f47f40",
+          "wall": 0.36785212508402765
+        },
+        "python": {
+          "cpu": 0.26553899999999997,
+          "value": 1080079104,
+          "wall": 0.26670504198409617
+        }
+      },
+      "cap": 360,
+      "cell": "PILOT_EYE",
+      "classes": 0,
+      "complete": false,
+      "cpu": 355.66405000000003,
+      "exhaustion": null,
+      "exhaustion_cpu": null,
+      "first_class": null,
+      "first_class_cpu": null,
+      "id": "PILOT_EYE:0",
+      "index": 0,
+      "input_sha256": "a88f16db0beb50d8c5ce0bc255a30d177fe56085308e5ee660dc30f021000a5e",
+      "layers": {
+        "cnf_translation": {
+          "cpu": 13.809823,
+          "wall": 13.83804624993354
+        },
+        "control_serialization": {
+          "cpu": 0.8316110000006347,
+          "wall": 0.8360024683643132
+        },
+        "direct_model_construction": {
+          "cpu": 0.03353000000000028,
+          "wall": 0.03395570907741785
+        },
+        "interpreter_imports": {
+          "cpu": 2.3478280000000002,
+          "wall": 2.3531454170588404
+        },
+        "solving": {
+          "cpu": 338.37647599999934,
+          "wall": 342.5500115726609
+        }
+      },
+      "lengths": [
+        13,
+        14,
+        16,
+        13,
+        18,
+        16,
+        16,
+        16,
+        15
+      ],
+      "m": 2,
+      "mode": "catalogue",
+      "output": "generated/solver/pilot_EYE.output.json",
+      "output_sha256": "579158c1fea907759fd66508cf88ce8c9bec744d3703be6c36e1790bf7343f90",
+      "scale": 1,
+      "status": "UNKNOWN",
+      "stem": "pilot_EYE",
+      "tag": 749100000,
+      "timeout": false,
+      "unresolved_cpu": 0.26478200000002516,
+      "wall": 359.8880017090123
+    },
+    {
+      "A": 3,
+      "L": 137,
+      "N": 11,
+      "active": null,
+      "calibration_after": {
+        "native": {
+          "cpu": 0.3537270000000001,
+          "value": "222e41b012c0d9c602d883f191a93deffde866f0b360c8263ce2ef2801f47f40",
+          "wall": 0.3544332911260426
+        },
+        "python": {
+          "cpu": 0.2321690000000003,
+          "value": 1080079104,
+          "wall": 0.23251262493431568
+        }
+      },
+      "calibration_before": {
+        "native": {
+          "cpu": 0.3065340000000001,
+          "value": "222e41b012c0d9c602d883f191a93deffde866f0b360c8263ce2ef2801f47f40",
+          "wall": 0.32406125008128583
+        },
+        "python": {
+          "cpu": 0.1704819999999998,
+          "value": 1080079104,
+          "wall": 0.1724841669201851
+        }
+      },
+      "cap": 360,
+      "cell": "PILOT_D1",
+      "classes": 2,
+      "complete": true,
+      "cpu": 82.547855,
+      "exhaustion": 82.95256275008433,
+      "exhaustion_cpu": 82.288719,
+      "first_class": 54.15531012509018,
+      "first_class_cpu": 53.580935999999994,
+      "id": "PILOT_D1:0",
+      "index": 0,
+      "input_sha256": "ca26966ec939cca969deb784b61222d987a66533d56af0295a2b4816d23fb73a",
+      "layers": {
+        "class_blocks": {
+          "cpu": 0.0002040000000036457,
+          "wall": 0.0002038329839706421
+        },
+        "cnf_translation": {
+          "cpu": 8.662278,
+          "wall": 8.68931166594848
+        },
+        "control_serialization": {
+          "cpu": 0.2895779999999064,
+          "wall": 0.2914123837836087
+        },
+        "direct_model_construction": {
+          "cpu": 0.031420000000000226,
+          "wall": 0.03176450007595122
+        },
+        "interpreter_imports": {
+          "cpu": 2.304511,
+          "wall": 2.425230541964993
+        },
+        "replay": {
+          "cpu": 0.022098999999997204,
+          "wall": 0.022115709027275443
+        },
+        "solving": {
+          "cpu": 70.9786290000001,
+          "wall": 71.49252411630005
+        }
+      },
+      "lengths": [
+        13,
+        14,
+        16,
+        13,
+        18,
+        16,
+        16,
+        16,
+        15
+      ],
+      "m": 2,
+      "mode": "catalogue",
+      "output": "generated/solver/pilot_D1.output.json",
+      "output_sha256": "aa710f818e4034a6991d7382822793d0de20865c37ce7e370d460c0f6839624a",
+      "scale": 1,
+      "status": "COMPLETE",
+      "stem": "pilot_D1",
+      "tag": 749100100,
+      "timeout": false,
+      "unresolved_cpu": 0.25913599999999803,
+      "wall": 83.23851983319037
+    }
+  ],
+  "sealed": true
+}

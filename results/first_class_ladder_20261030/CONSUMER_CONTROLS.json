@@ -1,0 +1,151 @@
+{
+  "frozen_row_order": [
+    "EYE:0",
+    "EYE:1",
+    "EYE:2",
+    "EYE:3",
+    "EYE:4",
+    "EYE:5",
+    "D1:0",
+    "D1:1",
+    "D1:2",
+    "D2:0",
+    "D2:1",
+    "D2:2",
+    "A4S4:0",
+    "A4S4:1",
+    "A4S4:2",
+    "M3S4:0",
+    "M3S4:1",
+    "M3S4:2",
+    "D3:0",
+    "D3:1",
+    "D3:2",
+    "N13:0",
+    "N13:1",
+    "N13:2",
+    "N13:3",
+    "N13:4",
+    "N13:5"
+  ],
+  "receipts": [
+    {
+      "name": "integer_boundary",
+      "status": "PASS"
+    },
+    {
+      "name": "A4_global_alignment",
+      "status": "PASS"
+    },
+    {
+      "name": "fault_three_letter_alignment",
+      "status": "PASS"
+    },
+    {
+      "name": "root_removed_once",
+      "status": "PASS"
+    },
+    {
+      "name": "fault_double_root_removal",
+      "status": "PASS"
+    },
+    {
+      "name": "fault_pre_replay_timestamp",
+      "status": "PASS"
+    },
+    {
+      "name": "fault_cap_as_empty",
+      "status": "PASS"
+    },
+    {
+      "name": "fault_double_counted_layers",
+      "status": "PASS"
+    },
+    {
+      "name": "first_selection_no_truth",
+      "status": "PASS"
+    },
+    {
+      "name": "fault_plant_knowledge_selection",
+      "status": "PASS"
+    },
+    {
+      "name": "fault_nominal_length",
+      "status": "PASS"
+    },
+    {
+      "name": "fault_grade_before_barrier",
+      "status": "PASS"
+    },
+    {
+      "name": "all_label_branches",
+      "status": "PASS"
+    }
+  ],
+  "rehearsal": [
+    {
+      "name": "failed",
+      "render_sha256": "ed243dd2e68a914c42baaad1ab579862c1f1c4739da4e0c689da16c2339271d6",
+      "verdict": {
+        "ladder": "FAILED_CONTROL",
+        "shape": "FAILED_CONTROL",
+        "weight": 0
+      }
+    },
+    {
+      "name": "notrun",
+      "render_sha256": "90c481aded68646c859ed65175526bf3e1dba2fca2689f8585e347de3021eba4",
+      "verdict": {
+        "ladder": "NOT_RUN",
+        "shape": "INCOMPLETE",
+        "weight": 0
+      }
+    },
+    {
+      "name": "notbuilt",
+      "render_sha256": "ea9a537290422fb43726d1b5d418910db509472bb96d9b1702e6dd896c33392e",
+      "verdict": {
+        "ladder": "N13_USEFUL",
+        "shape": "NOT_BUILT",
+        "weight": 0
+      }
+    },
+    {
+      "name": "useful",
+      "render_sha256": "a398c08d1342129c0c5a8aae3b437ac269bf5416911e99618f34efd036324747",
+      "verdict": {
+        "ladder": "N13_USEFUL",
+        "shape": "EYE_USEFUL",
+        "weight": 0
+      }
+    },
+    {
+      "name": "ambiguous",
+      "render_sha256": "08f8198e8b6f4e0eda01c2e033776df27daae1c6e7ab34fe4eeddb1db0b5594e",
+      "verdict": {
+        "ladder": "MIXED",
+        "shape": "EYE_AMBIGUOUS",
+        "weight": 0
+      }
+    },
+    {
+      "name": "capped",
+      "render_sha256": "4ba861e550c4c6b2a0acea07014a024c66e39aee1ad0c3163f6cd64328f425f9",
+      "verdict": {
+        "ladder": "N13_CAPPED",
+        "shape": "EYE_CAPPED",
+        "weight": 0
+      }
+    },
+    {
+      "name": "mixed",
+      "render_sha256": "22e816d6b8bae2b9908144c48830f94bdd1c65584eabb50afe85f91a60bb06b6",
+      "verdict": {
+        "ladder": "MIXED",
+        "shape": "MIXED",
+        "weight": 0
+      }
+    }
+  ],
+  "status": "PASS"
+}
