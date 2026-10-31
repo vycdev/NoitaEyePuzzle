@@ -1,0 +1,37 @@
+{
+  "Gaussian": {
+    "0.227": {
+      "assumptions": "Gaussian key effect, Spearman used as Pearson proxy, conditional mean after lower-tail selection; not measured; unsupported in far tails and with weak predictor",
+      "bits": 21902.430525850858,
+      "kind": "extrapolation",
+      "selection_z": 174.21554868384874,
+      "target": 0.227
+    },
+    "0.3": {
+      "assumptions": "Gaussian key effect, Spearman used as Pearson proxy, conditional mean after lower-tail selection; not measured; unsupported in far tails and with weak predictor",
+      "bits": 8981.855965007018,
+      "kind": "extrapolation",
+      "selection_z": 111.5357769868435,
+      "target": 0.3
+    }
+  },
+  "baseline_mean": 0.4299172736467613,
+  "depths": {
+    "0bits": "rectangle observed; crossed keys and sources",
+    "6bits": "NOT_RUN:Stage2 PREDICTOR_WEAK stop",
+    "9bits": "NOT_RUN:Stage2 stop, no frozen threshold"
+  },
+  "direct_joint_rate": {
+    "K0": "NOT_RUN: independent main skipped by frozen stop; rectangle cells are not independent blocks",
+    "K0_LATE": "NOT_RUN"
+  },
+  "key_SD": 0.007766074493383646,
+  "projected_shift_at1_64": {
+    "formula": "2.52 * Spearman * corrected key SD",
+    "kind": "projection",
+    "value": 0.0029350691555272176
+  },
+  "rho_proxy": 0.14997409351975083,
+  "role": "LATE_DESCRIPTIVE",
+  "weak_predictor_warning": "Extrapolation has no validated tail predictive power, not a measured rarity price, not Eye key bits"
+}

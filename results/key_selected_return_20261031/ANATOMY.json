@@ -1,0 +1,94 @@
+{
+  "best_single_feature": "predicted_total",
+  "correlations_with_PA": {
+    "fixed_shuffle_sites": {
+      "by_language": {
+        "en": 0.06841673662273012,
+        "fi": -0.014706740277010228
+      },
+      "pooled": 0.0269015008317033
+    },
+    "predicted_total": {
+      "by_language": {
+        "en": -0.6389652014652014,
+        "fi": -0.655540293040293
+      },
+      "pooled": -0.6473292699494421
+    },
+    "shuffle_read_bank_overlap": {
+      "by_language": {
+        "en": -0.33216953413345973,
+        "fi": -0.35116354627562585
+      },
+      "pooled": -0.3417014329848059
+    },
+    "weighted_moved_size": {
+      "by_language": {
+        "en": 0.08566849816849816,
+        "fi": -0.045695970695970686
+      },
+      "pooled": 0.020072896095144288
+    },
+    "weighted_reader_moved_overlap": {
+      "by_language": {
+        "en": -0.3702838827838828,
+        "fi": -0.1339285714285714
+      },
+      "pooled": -0.2559270132566756
+    }
+  },
+  "exposed_posthoc": true,
+  "fork_law": "pi_a pi_b conditional a!=b, Delta=Ua^-1Ub",
+  "rank_contrasts": {
+    "en": {
+      "meaning": "posthoc bottom observed rank; not frozen1/64 population threshold and not K0_LATE",
+      "remaining_mean": {
+        "fixed_shuffle_sites": 2.1587301587301586,
+        "predicted_total": 224.51501456652363,
+        "shuffle_read_bank_overlap": 17.396825396825395,
+        "weighted_moved_size": 26.64734839739434,
+        "weighted_reader_moved_overlap": 0.33856972950231273
+      },
+      "selected_rank1_of64": [
+        {
+          "P_A": 0.46296235333770125,
+          "P_E": 0.37829825017325014,
+          "fixed_shuffle_sites": 1,
+          "language": "en",
+          "predicted_total": 325.58572375915185,
+          "reader_stationary_mass": 1.0,
+          "shuffle_read_bank_overlap": 17,
+          "trial": 754100008,
+          "weighted_moved_size": 26.95433002378241,
+          "weighted_reader_moved_overlap": 0.4001697610553539
+        }
+      ]
+    },
+    "fi": {
+      "meaning": "posthoc bottom observed rank; not frozen1/64 population threshold and not K0_LATE",
+      "remaining_mean": {
+        "fixed_shuffle_sites": 1.8412698412698412,
+        "predicted_total": 227.65048236085946,
+        "shuffle_read_bank_overlap": 21.761904761904763,
+        "weighted_moved_size": 26.68272140181293,
+        "weighted_reader_moved_overlap": 0.33640979756584255
+      },
+      "selected_rank1_of64": [
+        {
+          "P_A": 0.4402001969369472,
+          "P_E": 0.3768802530219499,
+          "fixed_shuffle_sites": 2,
+          "language": "fi",
+          "predicted_total": 256.3877870361854,
+          "reader_stationary_mass": 1.0000000000000004,
+          "shuffle_read_bank_overlap": 20,
+          "trial": 754110033,
+          "weighted_moved_size": 27.239611333170927,
+          "weighted_reader_moved_overlap": 0.36220409884386395
+        }
+      ]
+    }
+  },
+  "reader_overlap": "pi mass of readers inside Delta moved set, weighted over fork pairs",
+  "role": "LATE_DESCRIPTIVE"
+}

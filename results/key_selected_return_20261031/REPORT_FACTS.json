@@ -1,0 +1,432 @@
+{
+  "BOTH": {
+    "C5": {
+      "count": 8,
+      "exact95": [
+        0.027366684886370833,
+        0.11943678339385401
+      ],
+      "n": 128
+    },
+    "E8": {
+      "central95": [
+        0.20987654320987653,
+        0.6829268292682927
+      ],
+      "mean": 0.443780027465339,
+      "median": 0.44381313131313127,
+      "median95": [
+        0.4177215189873418,
+        0.4745762711864407
+      ],
+      "n": 128,
+      "undefined": 0
+    },
+    "J": {
+      "central95": [
+        31,
+        117
+      ],
+      "mean": 68.5703125,
+      "median": 68.0,
+      "median95": [
+        63,
+        75
+      ],
+      "n": 128,
+      "undefined": 0
+    },
+    "S2": {
+      "central95": [
+        37,
+        141
+      ],
+      "mean": 78.53125,
+      "median": 75.0,
+      "median95": [
+        69,
+        81
+      ],
+      "n": 128,
+      "undefined": 0
+    },
+    "five_bins": [
+      {
+        "central95": [
+          4,
+          36
+        ],
+        "mean": 16.921875,
+        "median": 15.0,
+        "median95": [
+          14,
+          17
+        ],
+        "n": 128,
+        "undefined": 0
+      },
+      {
+        "central95": [
+          5,
+          43
+        ],
+        "mean": 17.7265625,
+        "median": 16.0,
+        "median95": [
+          13,
+          18
+        ],
+        "n": 128,
+        "undefined": 0
+      },
+      {
+        "central95": [
+          6,
+          55
+        ],
+        "mean": 24.7109375,
+        "median": 22.0,
+        "median95": [
+          19,
+          26
+        ],
+        "n": 128,
+        "undefined": 0
+      },
+      {
+        "central95": [
+          5,
+          37
+        ],
+        "mean": 19.171875,
+        "median": 17.5,
+        "median95": [
+          16,
+          21
+        ],
+        "n": 128,
+        "undefined": 0
+      },
+      {
+        "central95": [
+          9,
+          28
+        ],
+        "mean": 16.8046875,
+        "median": 17.0,
+        "median95": [
+          15,
+          18
+        ],
+        "n": 128,
+        "undefined": 0
+      }
+    ],
+    "joint": {
+      "count": 98,
+      "exact95": [
+        0.6826244799369154,
+        0.8359398111039725
+      ],
+      "n": 128
+    },
+    "total": {
+      "central95": [
+        104,
+        195
+      ],
+      "mean": 146.3515625,
+      "median": 146.0,
+      "median95": [
+        141,
+        154
+      ],
+      "n": 128,
+      "undefined": 0
+    }
+  },
+  "E8_shares": {
+    "interaction": 0.8346491975736084,
+    "key": 0.004483242313800793,
+    "source": 0.1608675601125907
+  },
+  "best_feature": "predicted_total",
+  "cost": {
+    "P_A": 0.0011915131071873475,
+    "P_E": 0.001623782518436201
+  },
+  "direct": {
+    "count": 37,
+    "exact95": [
+      0.025566007634068168,
+      0.04946246190032035
+    ],
+    "n": 1024
+  },
+  "label": "PREDICTOR_WEAK",
+  "predictors": {
+    "P_A": {
+      "by_language": {
+        "en": 0.23759157509157508,
+        "fi": 0.05993589743589743
+      },
+      "pooled95": [
+        -0.11065633256874087,
+        0.2939321447998221
+      ],
+      "pooled_Spearman": 0.14997409351975083
+    },
+    "P_E": {
+      "by_language": {
+        "en": -0.06323260073260073,
+        "fi": 0.08997252747252746
+      },
+      "pooled95": [
+        -0.19463700895734048,
+        0.23309712087415985
+      ],
+      "pooled_Spearman": 0.013448895044462523
+    }
+  },
+  "price": {
+    "0.227": {
+      "assumptions": "Gaussian key effect, Spearman used as Pearson proxy, conditional mean after lower-tail selection; not measured; unsupported in far tails and with weak predictor",
+      "bits": 21902.430525850858,
+      "kind": "extrapolation",
+      "selection_z": 174.21554868384874,
+      "target": 0.227
+    },
+    "0.3": {
+      "assumptions": "Gaussian key effect, Spearman used as Pearson proxy, conditional mean after lower-tail selection; not measured; unsupported in far tails and with weak predictor",
+      "bits": 8981.855965007018,
+      "kind": "extrapolation",
+      "selection_z": 111.5357769868435,
+      "target": 0.3
+    }
+  },
+  "rectangle": {
+    "C5": {
+      "count": 52,
+      "interval95": [
+        0.017578125,
+        0.09765625
+      ],
+      "interval_type": "crossed whole-key/source bootstrap; no binomial independence claim",
+      "rate": 0.05078125
+    },
+    "distinct_keys": 128,
+    "distinct_sources": 16,
+    "language": "all",
+    "metrics": {
+      "C5": {
+        "estimate": 0.05078125,
+        "interval95": [
+          0.017578125,
+          0.09765625
+        ],
+        "statistic": "mean"
+      },
+      "C5B15": {
+        "estimate": 0.0146484375,
+        "interval95": [
+          0.0029296875,
+          0.0322265625
+        ],
+        "statistic": "mean"
+      },
+      "E": {
+        "estimate": 0.0029296875,
+        "interval95": [
+          0.0,
+          0.009765625
+        ],
+        "statistic": "mean"
+      },
+      "E8": {
+        "estimate": 0.42857142857142855,
+        "interval95": [
+          0.4,
+          0.4583333333333333
+        ],
+        "statistic": "median"
+      },
+      "J": {
+        "estimate": 61.0,
+        "interval95": [
+          47.0,
+          70.0
+        ],
+        "statistic": "median"
+      },
+      "M": {
+        "estimate": 298.0,
+        "interval95": [
+          272.975,
+          317.0
+        ],
+        "statistic": "median"
+      },
+      "Omega": {
+        "estimate": 0.4549774774774775,
+        "interval95": [
+          0.4419642857142857,
+          0.46511880687563195
+        ],
+        "statistic": "median"
+      },
+      "R": {
+        "estimate": 352.0,
+        "interval95": [
+          324.4875,
+          383.01249999999993
+        ],
+        "statistic": "median"
+      },
+      "S2": {
+        "estimate": 80.5,
+        "interval95": [
+          73.0,
+          90.51249999999993
+        ],
+        "statistic": "median"
+      },
+      "TRIPLE": {
+        "estimate": 0.0009765625,
+        "interval95": [
+          0.0,
+          0.005859375
+        ],
+        "statistic": "mean"
+      },
+      "b": {
+        "estimate": 300.21232876712327,
+        "interval95": [
+          167.18493150684932,
+          386.4527397260273
+        ],
+        "statistic": "median"
+      },
+      "bin0": {
+        "estimate": 17.0,
+        "interval95": [
+          12.0,
+          21.0
+        ],
+        "statistic": "median"
+      },
+      "bin1": {
+        "estimate": 16.0,
+        "interval95": [
+          14.0,
+          19.0
+        ],
+        "statistic": "median"
+      },
+      "bin2": {
+        "estimate": 24.0,
+        "interval95": [
+          22.0,
+          28.0
+        ],
+        "statistic": "median"
+      },
+      "bin3": {
+        "estimate": 20.0,
+        "interval95": [
+          18.0,
+          22.0
+        ],
+        "statistic": "median"
+      },
+      "bin4": {
+        "estimate": 19.0,
+        "interval95": [
+          18.0,
+          21.0
+        ],
+        "statistic": "median"
+      },
+      "classes_above5": {
+        "estimate": 30.0,
+        "interval95": [
+          30.0,
+          30.0
+        ],
+        "statistic": "median"
+      },
+      "floor_closures": {
+        "estimate": 0.9306640625,
+        "interval95": [
+          0.8222412109375,
+          0.9921875
+        ],
+        "statistic": "mean"
+      },
+      "floor_extras": {
+        "estimate": 0.9775390625,
+        "interval95": [
+          0.9541015625,
+          0.9931640625
+        ],
+        "statistic": "mean"
+      },
+      "floor_noncommuting": {
+        "estimate": 0.9609375,
+        "interval95": [
+          0.9091796875,
+          0.9921875
+        ],
+        "statistic": "mean"
+      },
+      "floor_passages": {
+        "estimate": 0.9443359375,
+        "interval95": [
+          0.8623046875,
+          0.9921875
+        ],
+        "statistic": "mean"
+      },
+      "floor_triangle_agreements": {
+        "estimate": 0.54296875,
+        "interval95": [
+          0.4375,
+          0.638671875
+        ],
+        "statistic": "mean"
+      },
+      "joint": {
+        "estimate": 0.5361328125,
+        "interval95": [
+          0.4257568359375,
+          0.6337890625
+        ],
+        "statistic": "mean"
+      },
+      "mean_class": {
+        "estimate": 5.770849420849421,
+        "interval95": [
+          5.358208955223881,
+          7.037045772187282
+        ],
+        "statistic": "median"
+      },
+      "runs13": {
+        "estimate": 0.0009765625,
+        "interval95": [
+          0.0,
+          0.005859375
+        ],
+        "statistic": "mean"
+      },
+      "total": {
+        "estimate": 225.50390625,
+        "interval95": [
+          219.113037109375,
+          232.0768798828125
+        ],
+        "statistic": "mean"
+      }
+    },
+    "n_cells": 1024
+  }
+}

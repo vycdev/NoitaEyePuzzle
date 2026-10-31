@@ -1,0 +1,86 @@
+{
+  "choose": "larger pooled Spearman, Fisher-z mean over EN/FI; ties P_A",
+  "deadline": "2026-10-31T04:25:00Z",
+  "delivery_from": "2026-10-31T04:00:00Z",
+  "label_definitions": "reduce754.py finalizer: marginal median difference for >=.05; paired exact sign tail for E8; paired median difference interval for NO_LATE_KEYS; exact McNemar one-sided C5 tails",
+  "labels_first_match": [
+    "FAILED_CONTROL",
+    "INCOMPLETE",
+    "INSTRUMENT_WEAK",
+    "E8_NOT_KEYED",
+    "PREDICTOR_WEAK",
+    "UNPOWERED",
+    "LATE_REACHES",
+    "LATE_PARTIAL",
+    "NULL_REACHES",
+    "LATE_LOSES_CARD",
+    "LATE_E8_ONLY",
+    "NO_LATE_KEYS",
+    "MIXED"
+  ],
+  "main": {
+    "K0_null": 512,
+    "arms": [
+      "K0",
+      "K0_LOW",
+      "K0_LATE",
+      "R_6_3"
+    ],
+    "late_null": 1024,
+    "n": 1024,
+    "shrink_order": [
+      "drop K0 own null",
+      "drop K0_LOW",
+      "768 blocks with equal K0_LATE null"
+    ]
+  },
+  "namespace": 754000000,
+  "pilot": {
+    "late_null": 32,
+    "n": 128
+  },
+  "planning_power": "real finalizer; independent and nested Bernoulli couplings;8% against3.7% baseline and4% null;5.5% halfgap; UNPOWERED if plausible independent coupling whole LATE_PARTIAL power<.70",
+  "posthoc": [
+    "idea",
+    "1/64 depth",
+    ".30 target",
+    "choice of predictors"
+  ],
+  "rectangle": {
+    "bootstrap": 2000,
+    "interaction_corrected": "total minus corrected source minus corrected key",
+    "key_bias_correction": "max(0,raw key variance-interaction/8)",
+    "keys_per_language": 64,
+    "source_bias_correction": "max(0,raw source variance-interaction/64)",
+    "sources_per_language": 8
+  },
+  "repair_budget": "two wrong-value logic fixes with fresh draws; third FAILED_CONTROL; two postmain no-value unchanged;three formatting identical;bookkeeping identical does not end step",
+  "scoreboard": "lead only; no Eye key bits removed",
+  "selection": "key and four frozen calibration sources only; no main source/value",
+  "stage5": "report-only; no label effects; deep128 only within10min; both128 saved LOW keys fresh sources; anatomy exposed posthoc;751 saved strata only",
+  "stage_seconds": {
+    "0": 1500,
+    "1": 1800,
+    "2": 1800,
+    "3": 1200,
+    "4": 3600,
+    "5": 1200
+  },
+  "step": 754,
+  "stop": {
+    "E8_NOT_KEYED": "upper95 corrected key SD<.03, pooled rms SD across languages",
+    "PREDICTOR_WEAK": "chosen pooled Spearman<.30"
+  },
+  "synthetic_only": true,
+  "threads": 1,
+  "thresholds": {
+    "keys_each_language": 4096,
+    "method": "empirical order statistic ceil(n*q), inclusive acceptance; freeze per language; never re-estimate",
+    "quantiles": [
+      "1/64",
+      "1/512"
+    ]
+  },
+  "validation": "all originals separate physical decode/re-encrypt; all null invertible occurrence transport; each selected key legal and independent threshold evaluation;16 balanced slowBFS;8seed-object replays;empty canonical table+2000resample rebuild",
+  "zero_S2": "E8 undefined; omitted from E8 comparisons, never zero"
+}
