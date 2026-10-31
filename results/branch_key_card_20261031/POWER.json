@@ -1,0 +1,142 @@
+{
+  "allocation": 3072,
+  "cohorts": [
+    {
+      "n": 2048,
+      "null_n": 1024,
+      "results": [
+        {
+          "exact95": [
+            0.5618140058593496,
+            0.6236368227183564
+          ],
+          "labels": {
+            "BRANCH_LEADS": 548,
+            "BRANCH_LIFTS": 45,
+            "BRANCH_NO_GAIN": 41,
+            "BRANCH_NULL_REACHES": 329,
+            "BRANCH_UNRESOLVED": 37
+          },
+          "power": 0.593,
+          "rates": [
+            0.001,
+            0.01,
+            0.015
+          ]
+        },
+        {
+          "exact95": [
+            0.9963179161031344,
+            1.0
+          ],
+          "labels": {
+            "BRANCH_NO_GAIN": 1000
+          },
+          "power": 1.0,
+          "rates": [
+            0.001,
+            0.001,
+            0.015
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4096,
+      "null_n": 2048,
+      "results": [
+        {
+          "exact95": [
+            0.958615280883598,
+            0.9804940626756153
+          ],
+          "labels": {
+            "BRANCH_LEADS": 623,
+            "BRANCH_LIFTS": 348,
+            "BRANCH_NULL_REACHES": 29
+          },
+          "power": 0.971,
+          "rates": [
+            0.001,
+            0.01,
+            0.015
+          ]
+        },
+        {
+          "exact95": [
+            0.9927941610885425,
+            0.9997576988831227
+          ],
+          "labels": {
+            "BRANCH_NO_GAIN": 998,
+            "BRANCH_NULL_REACHES": 2
+          },
+          "power": 0.998,
+          "rates": [
+            0.001,
+            0.001,
+            0.015
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3072,
+      "null_n": 1536,
+      "reason": "final cumulative-stage-budget sizing, before final replacement cohort",
+      "results": [
+        {
+          "exact95": [
+            0.8316336779080689,
+            0.876252782728245
+          ],
+          "labels": {
+            "BRANCH_LEADS": 682,
+            "BRANCH_LIFTS": 173,
+            "BRANCH_NO_GAIN": 2,
+            "BRANCH_NULL_REACHES": 142,
+            "BRANCH_UNRESOLVED": 1
+          },
+          "power": 0.855,
+          "rates": [
+            0.001,
+            0.01,
+            0.015
+          ]
+        },
+        {
+          "exact95": [
+            0.9927941610885425,
+            0.9997576988831227
+          ],
+          "labels": {
+            "BRANCH_NO_GAIN": 998,
+            "BRANCH_NULL_REACHES": 1,
+            "BRANCH_UNRESOLVED": 1
+          },
+          "power": 0.998,
+          "rates": [
+            0.001,
+            0.001,
+            0.015
+          ]
+        }
+      ]
+    }
+  ],
+  "coupling": "independent; exact paired tests through real sealed-state finalizer;ownnull.001",
+  "cumulative_stage3": {
+    "fresh_draw_cap_seconds": 2640,
+    "fresh_main_limit_seconds": 2700,
+    "limit_seconds": 3600,
+    "retired_main_charge_seconds": 900
+  },
+  "repetitions": 1000,
+  "row_order": [
+    "branch",
+    "K0",
+    "R",
+    "null"
+  ],
+  "status": "PASS"
+}

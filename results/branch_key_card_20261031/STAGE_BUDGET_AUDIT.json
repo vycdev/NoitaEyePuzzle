@@ -1,0 +1,93 @@
+{
+  "clock_policy": "UTC-as-awake on owner-described never-sleeping Mac; no time excluded; no OS power/event-log inspection",
+  "control_repair_windows": {
+    "logic1": "REPAIR1_DECISION.json plus CLOCK.jsonl; includes overlap with retired pilot and repeated Stage1, not an additional uncharged interval",
+    "logic2": "REPAIR2_DECISION.json through final07:19:19 reseal; includes control implementation and whole-rule sizing; all wall time charged to original4h cap"
+  },
+  "delivery_reserve_seconds": 1500,
+  "hard_cap_seconds": 14400,
+  "initial_stage0": {
+    "cap": 1800,
+    "end": "2026-10-31T06:17:26.077496+00:00",
+    "seconds": 680.0774960517883,
+    "start": "2026-10-31T06:06:06+00:00"
+  },
+  "overall_awake_seconds": 8875.835549116135,
+  "stage0_scope": "Initial Stage0 is11.3min. Later allowed repair windows are disclosed separately and include repeated stages; no time is removed from the overall charge.",
+  "stage1": {
+    "cap": 1800,
+    "passes": [
+      {
+        "end": "2026-10-31T06:24:58.896421+00:00",
+        "seconds": 354.79587388038635,
+        "start": "2026-10-31T06:19:04.100547+00:00"
+      },
+      {
+        "end": "2026-10-31T06:42:54.918291+00:00",
+        "seconds": 353.08175802230835,
+        "start": "2026-10-31T06:37:01.836533+00:00"
+      }
+    ],
+    "total_seconds": 707.8776319026947
+  },
+  "stage2": {
+    "cap": 1200,
+    "passes": [
+      {
+        "end": "2026-10-31T06:28:54.531006+00:00",
+        "seconds": 178.7556381225586,
+        "start": "2026-10-31T06:25:55.775368+00:00"
+      },
+      {
+        "end": "2026-10-31T06:46:22.222081+00:00",
+        "seconds": 179.653657913208,
+        "start": "2026-10-31T06:43:22.568423+00:00"
+      },
+      {
+        "end": "2026-10-31T07:22:38.440955+00:00",
+        "seconds": 185.65932083129883,
+        "start": "2026-10-31T07:19:32.781634+00:00"
+      }
+    ],
+    "total_seconds": 544.0686168670654
+  },
+  "stage3": {
+    "cap": 3600,
+    "charged_total": 3225.2872644586023,
+    "final_main_seconds": 2245.0776213330682,
+    "final_time_cut": false,
+    "raw_transfer_seconds": 80.20964312553406,
+    "retired_main_conservative_seconds": 900,
+    "within_cap": true
+  },
+  "stage4": {
+    "cap": 1500,
+    "passes": [
+      {
+        "end": "2026-10-31T08:11:04.070401+00:00",
+        "seconds": 422.220340013504,
+        "start": "2026-10-31T08:04:01.850061+00:00"
+      }
+    ]
+  },
+  "stage5": {
+    "cap": 600,
+    "passes": [
+      {
+        "end": "2026-10-31T08:13:54.260481+00:00",
+        "seconds": 0.010386228561401367,
+        "start": "2026-10-31T08:13:54.250095+00:00"
+      }
+    ]
+  },
+  "validation": {
+    "cap": 1800,
+    "passes": [
+      {
+        "end": "2026-10-31T08:33:20.479578+00:00",
+        "seconds": 1104.7646861076355,
+        "start": "2026-10-31T08:14:55.714892+00:00"
+      }
+    ]
+  }
+}

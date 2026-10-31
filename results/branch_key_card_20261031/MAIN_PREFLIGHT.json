@@ -1,0 +1,94 @@
+{
+  "allocation": {
+    "forecast_components_doubled": {
+      "codec": 412.55882613547146,
+      "counter": 845.1447869762778,
+      "counter_null": 139.11243997514248,
+      "keys": 734.3706551995128,
+      "null": 183.4436938650906,
+      "physical": 635.1574853472412,
+      "source": 1614.0627849865705
+    },
+    "forecast_seconds": 5248.428273358102,
+    "n": 3072,
+    "null_n": 1536,
+    "report_n": 0,
+    "stage_cap_seconds": 3600
+  },
+  "complete": false,
+  "controls_done": true,
+  "powered": true,
+  "repairs": {
+    "bookkeeping": [
+      {
+        "event": "within logic1 repair, a control incorrectly asserted owner63 after switching to literal position nodes; the two counters agreed on69. Expected fixture corrected to literal graph, with owner63 retained as prefix-collapsed descriptive. No additional algorithm change, no new cohort yet.",
+        "receipt": "generated/diagnose.log"
+      }
+    ],
+    "formatting": [],
+    "logic": [
+      {
+        "decision": "REPAIR1_DECISION.json",
+        "fresh_main_base": 763210000,
+        "fresh_pilot_base": 763110000,
+        "number": 1,
+        "retired": "generated/retired_logic1",
+        "wrong_value": "opening aliases collapsed in position/block graphic rank"
+      },
+      {
+        "decision": "REPAIR2_DECISION.json",
+        "fresh_main_base": 763220000,
+        "fresh_pilot_base": 763120000,
+        "number": 2,
+        "retired": "generated/retired_control2",
+        "wrong_value": "control readiness credit before actual wrong-reader/long-consumer and packet-adapter rehearsal"
+      }
+    ],
+    "post_no_value": [
+      {
+        "UTC": "2026-10-31T06:29:11Z",
+        "event": "canceled stalled apply_patch RPC",
+        "values_changed": false
+      }
+    ],
+    "pre_no_value": [
+      {
+        "UTC": "2026-10-31T06:13:04Z",
+        "event": "canceled_stalled_apply_patch",
+        "values_emitted": false
+      }
+    ]
+  },
+  "status": "PASS",
+  "syntax_files": [
+    "budget763.py",
+    "common763.py",
+    "compare_counts763.py",
+    "controls2_full763.py",
+    "deliver763.py",
+    "diagnose763.py",
+    "dials763.py",
+    "eye763.py",
+    "finish_controls2_763.py",
+    "io763.py",
+    "main763.py",
+    "pilot763.py",
+    "power3072_763.py",
+    "pre_main763.py",
+    "prepilot763.py",
+    "ready2_763.py",
+    "ready763.py",
+    "rebuild763.py",
+    "repair2_prepare763.py",
+    "repair763.py",
+    "report_supp763.py",
+    "resume_controls763.py",
+    "short_tables763.py",
+    "stages763.py",
+    "transfer763.py",
+    "validate763.py",
+    "validate_dials763.py",
+    "validation_core763.py"
+  ],
+  "timer_sha256": "603b8d847d1226ede321eff9f1b9a5986727e6678949c112b20dea61003e8980"
+}
