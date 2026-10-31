@@ -1,0 +1,66 @@
+{
+  "compatibility": "X central95 pooled; rho central95 among X>=3; minimum64 nonmissing rho observations; first-match owner labels.",
+  "cuts": "Each merged pair/offset independently: exact minimum cardinality cuts; minimize number of distinct consistent events crossed, deterministic lexicographic tie. Sum pair counts. Also report maximum c_cross.",
+  "delivery_reserve": 1500,
+  "event_scope": "Actual restart components, at least two overlapping windows. Singleton components contribute zero to X, no events. This matches lead c18/k9 and no-merged-window rho missing; W4/E5 -1 singleton is not read.",
+  "fresh_main_base": 768200000,
+  "fresh_pilot_base": 768040000,
+  "hypotheses": [
+    "H0",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "ISLAND",
+    "I1",
+    "NS1",
+    "NS2",
+    "FM1",
+    "FM2"
+  ],
+  "hypothesis_location": "Uniform body; uniform integer location in middle3/4 of its imposed shared interval; distinct sites for multiple point edits. Island five consecutive replacements. Insertion shifts/truncates to same body length.",
+  "machines": [
+    "K0",
+    "R_6_3"
+  ],
+  "mu": "MLE for crossing events with conflict probability1-(1-mu)^b. Exact95 equal-tail Poisson-binomial inversion of total conflicts under conditional independent-event working model; correlation qualification required.",
+  "no_raw_before_stage4": true,
+  "pilot_gate": "AUC S2.X above H0.X >=.80 and AUC FM2.rho above S2.rho >=.80; missing rho retained as missing, gate evaluated complete observations, counts disclosed; empty arm cannot pass",
+  "posthoc": [
+    "question",
+    "geometry",
+    "hypotheses",
+    "event definition",
+    "central95 rule",
+    "lead saw arrows"
+  ],
+  "read_ranges": {
+    "4": [
+      62,
+      90
+    ],
+    "6": [
+      56,
+      107
+    ],
+    "7": [
+      58,
+      110
+    ],
+    "8": [
+      57,
+      102
+    ]
+  },
+  "rho_empty": null,
+  "source": "759 book rotation; uniformly sampled unedited contiguous public normalized book windows conditional on no adjacent equal letters, then reject copied joins with equal neighbors. No corpus character deletion. Trio opening20, E4[56:107] template, W4[67:110]=E4[64:107], E5[57:100]=E4[56:99], independent other6 filler.",
+  "source_repair": 1,
+  "stage_counts": {
+    "main": 1024,
+    "pilot": 128,
+    "shrink": [
+      768,
+      512
+    ]
+  }
+}
