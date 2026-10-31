@@ -1,0 +1,8 @@
+print('781_MAIN_FREEZE_ENTRY',flush=True)
+import faulthandler
+faulthandler.enable()
+import sys,pathlib
+sys.path.insert(0,str(pathlib.Path(__file__).resolve().parent))
+from common781 import *
+st=state();assert st['controls_done'] and st['instrument'] and not st['killed'];allocation=read(D/'MAIN_ALLOCATION.json');assert allocation['n']>=2048
+save('MAIN_FREEZE.json',dict(clock=clock('stage6_allocation_before'),allocation=allocation,state=st,files={n:sha(D/n) for n in ['source781.cjs','common781.py','census781.cpp','CATALOG.json','MENU.json','PROTOCOL.json','cipher781.py','cohort781.py','channel781.cjs','decision781.py','reduce781.py','power781.py','MAIN_ALLOCATION.json','POWER.json']},main_source_filter='All proposed law and baseline sources are globally checked before keys/cipher; any source same-clock24 drops the whole trial, advancing its fixed language/book stream. No-value null pairs are removed together and recorded. No primary mask, map or site is a source input.',forecast='Measured corrected-pilot turnaround includes source/control preparation and coordination. Full allocation fits70minutes and remaining budget. No shrink.',preexisting_source_failure='Observed source rejection rates exceed2%, so strongest-law positive inference and PARTIAL power are blocked by NO_TEXT even if feature counts rise. The frozen task nevertheless requires the surviving-law census.',retired_control='Initial natural-header/uniform-tail control retired with all associated cohorts; LOGIC_REPAIR2_FREEZE supplies proof and fresh namespace. Corrected whole-tree uniform control passes both machines.',no_actual_eye_run=True,scoreboard_weights={}))

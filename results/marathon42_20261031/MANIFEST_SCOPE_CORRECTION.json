@@ -1,0 +1,27 @@
+{
+  "charged_logic_repairs_unchanged": 2,
+  "fix": "Exclude delivery_ledgers from the immutable scientific manifest; independently stream and verify every retained byte hash.",
+  "issue": "The first scientific manifest also listed mutable delivery-only ledgers. Those administrative copies changed when their repair counters were updated.",
+  "kind": "BOOKKEEPING_ONLY",
+  "removed_administrative_paths": [
+    "generated/delivery_ledgers/CIRCULATION_URN/K0/CONTROL_LEDGER.json",
+    "generated/delivery_ledgers/CIRCULATION_URN/K0/CONTROL_LEDGER.sha256",
+    "generated/delivery_ledgers/CIRCULATION_URN/K0/numeric_only/CONTROL_LEDGER.json",
+    "generated/delivery_ledgers/CIRCULATION_URN/K0/numeric_only/CONTROL_LEDGER.sha256",
+    "generated/delivery_ledgers/CIRCULATION_URN/R_6_3/CONTROL_LEDGER.json",
+    "generated/delivery_ledgers/CIRCULATION_URN/R_6_3/CONTROL_LEDGER.sha256",
+    "generated/delivery_ledgers/CIRCULATION_URN/R_6_3/numeric_only/CONTROL_LEDGER.json",
+    "generated/delivery_ledgers/CIRCULATION_URN/R_6_3/numeric_only/CONTROL_LEDGER.sha256",
+    "generated/delivery_ledgers/RECORD_LEMMA_FIELDS/K0/CONTROL_LEDGER.json",
+    "generated/delivery_ledgers/RECORD_LEMMA_FIELDS/K0/CONTROL_LEDGER.sha256",
+    "generated/delivery_ledgers/RECORD_LEMMA_FIELDS/K0/numeric_only/CONTROL_LEDGER.json",
+    "generated/delivery_ledgers/RECORD_LEMMA_FIELDS/K0/numeric_only/CONTROL_LEDGER.sha256",
+    "generated/delivery_ledgers/RECORD_LEMMA_FIELDS/R_6_3/CONTROL_LEDGER.json",
+    "generated/delivery_ledgers/RECORD_LEMMA_FIELDS/R_6_3/CONTROL_LEDGER.sha256",
+    "generated/delivery_ledgers/RECORD_LEMMA_FIELDS/R_6_3/numeric_only/CONTROL_LEDGER.json",
+    "generated/delivery_ledgers/RECORD_LEMMA_FIELDS/R_6_3/numeric_only/CONTROL_LEDGER.sha256"
+  ],
+  "scientific_files_verified": 230,
+  "scientific_seal_unchanged": true,
+  "scientific_values_changed": false
+}

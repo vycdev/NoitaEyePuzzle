@@ -1,0 +1,74 @@
+{
+  "delivery_reserve": 1500,
+  "eyes_receipts_only": [
+    "results/repeat_map_20261029/EYE_REPEAT_MAP.json",
+    "results/coded_input_deck_20261030/PASSAGE_POSITIONS.json",
+    "results/eye_return_ties_20261030/SITES.json",
+    "results/coded_reader_cover_20261030/EYE_GAPS.json"
+  ],
+  "hard_awake_seconds": 14400,
+  "main": {
+    "minimum": 2048,
+    "n": 3072,
+    "nulls": 1536,
+    "shrink_order": [
+      "one law only",
+      "all primary2048 with proportional nulls"
+    ],
+    "stage_limit_not_a_cutoff_if_budget_remains": true
+  },
+  "max_numerical_workers": 2,
+  "menu": {
+    "en": 1024,
+    "fi": 1024,
+    "max_laws": 2,
+    "n_per_law": 2048,
+    "no_value": "Drop cipher/null pair from all affected cells; above1% is INCOMPLETE for that cell. Source failures remain separate. Unstarted is NOT_RUN.",
+    "shifts": "Pooled median detected minus plaintext over the exact listed saved cells separately at settle0 and3, frozen in STAGE1_SHIFTS. No median or S2 menu stop.",
+    "source_failure": "Reject any same-clock24 past a fork before any cipher and take the next index of that language. Count every attempt. More than2% source failures is NO_TEXT for that law; it is never a no-value failure.",
+    "terms": "M_p>=12 AND largest_p<=5 AND327<=R_p+shift_R<=399 AND100<=J_p+shift_J<=122, jointly on one source; s0/K0 or s3/R_6_3.",
+    "tier1": 0.05,
+    "tier2": 0.01,
+    "ties": "highest better-machine share within tier, fewest declared parameters, catalogue order"
+  },
+  "namespace_min": 781000000,
+  "no_raw_eye": true,
+  "pilot": {
+    "instrument": "K0 W1 RUN5>R63 W2; R63 W2 raw bin1<=6>K0 W1; each paired one-sidedp<.01",
+    "n": 256,
+    "nulls": 64,
+    "paired": true
+  },
+  "repair_budget": {
+    "formatting": 3,
+    "logic": 2,
+    "post_cipher_no_value": 4,
+    "pre_cipher_no_value": "logged, fixed without charge"
+  },
+  "stage_limits_minutes": [
+    15,
+    30,
+    20,
+    20,
+    15,
+    20,
+    70,
+    20,
+    25
+  ],
+  "start": "2026-10-31T19:17:25+00:00",
+  "verdict_order": [
+    "FAILED_CONTROL",
+    "INCOMPLETE",
+    "NO_TEXT",
+    "INSTRUMENT_WEAK",
+    "NO_ELIGIBLE_ARM",
+    "KILLED",
+    "NULL_REACHES",
+    "UNPOWERED_COHORT",
+    "CANDIDATE",
+    "PARTIAL",
+    "NONE"
+  ],
+  "weights": "Lead only applies owner frozen strongest-law rule; census and NO_ELIGIBLE_ARM have zero weight; no Eye run or key-bit credit."
+}

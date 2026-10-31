@@ -1,0 +1,24 @@
+{
+  "after_code_sha256": "ce3d9f7ef099d5a595945311be2e9e49344a24d31082101a9cff78d7db0dbd60",
+  "before_code_sha256": "f2a1581c79cad76a5f2d2e66df625509ed1fa5d78dd4f714b87ecdcab5b0af18",
+  "clock": {
+    "awake_seconds": 4732.187397,
+    "own_cpu_seconds": 6.967999,
+    "stage": "no_value_repair1_after",
+    "utc": "2026-10-31T20:36:17.187397+00:00"
+  },
+  "fix": "Use defined observations only; return undefined midrank when none. No statistic threshold, measurement row, key, source or count changes.",
+  "issue": "A negative measurement fixture withS2=0 has E8 undefined; the descriptive Eye-midrank renderer attempted None<float and emitted no value.",
+  "no_value_repairs": 1,
+  "proof": {
+    "all_measured_pilot_E8_defined": true,
+    "pilot_hash": "69eb18ff5fa944fe696187d5a08f42648b86b736355050d325b56d179d07350b",
+    "pilot_rows": 2304,
+    "pilot_tables_canonical_identical": true,
+    "reference_hash": "c3ff7a3f32285a28debdae4bacdbcb3a4df3046c6c43cc8aa8bcdea46866618e",
+    "reference_tables_canonical_identical": true
+  },
+  "redraw": false,
+  "retired": "generated/no_value_repair1",
+  "values_changed": false
+}

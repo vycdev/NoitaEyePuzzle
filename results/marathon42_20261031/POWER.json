@@ -1,0 +1,67 @@
+{
+  "boundary_cases": 6132,
+  "boundary_hash": "c8db1c23b55455271f527ea3073e0b5a24873cf7198ac907209f3614d4d61196",
+  "branches_before_gate": [
+    {
+      "branch": "FAILED_CONTROL",
+      "share": 0
+    },
+    {
+      "branch": "INCOMPLETE",
+      "share": 0
+    },
+    {
+      "branch": "NO_TEXT",
+      "share": 1
+    },
+    {
+      "branch": "INSTRUMENT_WEAK",
+      "share": 0
+    },
+    {
+      "branch": "NO_ELIGIBLE_ARM",
+      "share": 0
+    },
+    {
+      "branch": "KILLED",
+      "share": 0
+    },
+    {
+      "branch": "NULL_REACHES",
+      "share": 0
+    }
+  ],
+  "gate": 0.8,
+  "minimum_favourable_discordances": 7,
+  "planning_points": [
+    {
+      "PARTIAL_or_better_power": 0.0,
+      "actual_finalizer_labels": {
+        "NO_TEXT": 2000
+      },
+      "baseline_rate": 0.0005,
+      "cell_rate": 0.01,
+      "n": 3072,
+      "necessary_matched_corner_at_least7": 0.9941149924665641,
+      "null_rate": 0.0002,
+      "nulls": 1536,
+      "proof": "Even an oracle giving both p values far below.01 and all nonbinding sampled rates cannot bypass observed NO_TEXT. This is an exact branch upper bound, not an independence Monte Carlo estimate."
+    },
+    {
+      "PARTIAL_or_better_power": 0.0,
+      "actual_finalizer_labels": {
+        "NO_TEXT": 2000
+      },
+      "baseline_rate": 0.0005,
+      "cell_rate": 0.005,
+      "n": 3072,
+      "necessary_matched_corner_at_least7": 0.6465577942596242,
+      "null_rate": 0.0002,
+      "nulls": 1536,
+      "proof": "Even an oracle giving both p values far below.01 and all nonbinding sampled rates cannot bypass observed NO_TEXT. This is an exact branch upper bound, not an independence Monte Carlo estimate."
+    }
+  ],
+  "powered": false,
+  "qualification": "Source failures already force NO_TEXT, so requested PARTIAL power is identically0 under this actual law state. The main still runs as the required census.",
+  "status": "DONE"
+}

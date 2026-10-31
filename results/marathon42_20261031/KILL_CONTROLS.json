@@ -1,0 +1,113 @@
+{
+  "cells": {
+    "K0": {
+      "BAND_KILL_fires_uniform": true,
+      "BAND_KILL_margin_baseline": 0.5796875,
+      "BAND_KILL_margin_uniform": 0.053125000000000006,
+      "BAND_KILL_spares_baseline": true,
+      "INDEP_M": {
+        "exact_median95": [
+          0,
+          0
+        ],
+        "median": 0.0,
+        "n": 64,
+        "range95": [
+          0,
+          0
+        ]
+      },
+      "REPEAT_KILL_fires_INDEP": true,
+      "REPEAT_KILL_margin_INDEP": 8.0,
+      "REPEAT_KILL_margin_baseline": 19.0,
+      "REPEAT_KILL_spares_baseline": true,
+      "baseline_M": {
+        "exact_median95": [
+          27,
+          29
+        ],
+        "median": 27.0,
+        "n": 256,
+        "range95": [
+          8,
+          45
+        ]
+      },
+      "baseline_band": {
+        "exact95": [
+          0.6187376816733912,
+          0.7364178461457851
+        ],
+        "k": 174,
+        "n": 256,
+        "share": 0.6796875
+      },
+      "demoted_report_only": [],
+      "uniform_band": {
+        "exact95": [
+          0.009773074954456548,
+          0.13093573724140584
+        ],
+        "k": 3,
+        "n": 64,
+        "share": 0.046875
+      }
+    },
+    "R_6_3": {
+      "BAND_KILL_fires_uniform": true,
+      "BAND_KILL_margin_baseline": 0.5875,
+      "BAND_KILL_margin_uniform": 0.084375,
+      "BAND_KILL_spares_baseline": true,
+      "INDEP_M": {
+        "exact_median95": [
+          0,
+          0
+        ],
+        "median": 0.0,
+        "n": 64,
+        "range95": [
+          0,
+          0
+        ]
+      },
+      "REPEAT_KILL_fires_INDEP": true,
+      "REPEAT_KILL_margin_INDEP": 8.0,
+      "REPEAT_KILL_margin_baseline": 11.0,
+      "REPEAT_KILL_spares_baseline": true,
+      "baseline_M": {
+        "exact_median95": [
+          19,
+          26
+        ],
+        "median": 19.0,
+        "n": 256,
+        "range95": [
+          0,
+          43
+        ]
+      },
+      "baseline_band": {
+        "exact95": [
+          0.6268318317795951,
+          0.7437640291637294
+        ],
+        "k": 176,
+        "n": 256,
+        "share": 0.6875
+      },
+      "demoted_report_only": [],
+      "uniform_band": {
+        "exact95": [
+          0.00039551251405066395,
+          0.08401032643435369
+        ],
+        "k": 1,
+        "n": 64,
+        "share": 0.015625
+      }
+    }
+  },
+  "demotion_rule": "A kill firing on baseline is report-only for that machine, with margins shown. Failure to fire on its declared negative control fails control.",
+  "source": "fresh frozen synthetic controls; every baseline/reference/kill packet physically round-trips",
+  "status": "PASS"
+}

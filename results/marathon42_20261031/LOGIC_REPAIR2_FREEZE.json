@@ -1,0 +1,36 @@
+{
+  "changes": [
+    "UNIFORM kill control only",
+    "Fresh source/key/reference/control trial base1783000000+ replaces1781000000+"
+  ],
+  "clock": {
+    "awake_seconds": 2006.492506,
+    "own_cpu_seconds": 0.162919,
+    "stage": "logic_repair2_frozen",
+    "utc": "2026-10-31T19:50:51.492506+00:00"
+  },
+  "code_pins": {
+    "channel781.cjs": "d3c8c95b7997163d0c00523169cc0662c6be9b11f04daacf3351c934664150fe",
+    "cipher781.py": "d7cdaa138464b5ffeff97f879baf3742d3027cdeaaae06b32e2ce14d889a832c",
+    "cohort781.py": "092239ca8a98f65976aee089a8fd08cb539fe8466db6c1b2269061c37ece14f4",
+    "reduce781.py": "f2a1581c79cad76a5f2d2e66df625509ed1fa5d78dd4f714b87ecdcab5b0af18",
+    "source781.cjs": "845df8f87af94852970d4561889e20f06f2fdcfb33ab99a2e89ef126e52f70f5"
+  },
+  "correction": "For every prefix-trie parent, sample its child-node letters uniformly without replacement. Different parents sample independently. Every node has uniform marginal; sibling distinctness preserves the exact public opening tree. Reject only forbidden same-clock24, as before. No Eye map/site/window enters this control.",
+  "counterexample": "Its root character is fixed by the public corpus rather than uniform over the alphabet. Every node on a unary prefix path likewise has a corpus-fixed value.",
+  "fresh_redraw": "All256 baseline/reference trials and64 negative controls per machine, including prepared writing-law sources, redrawn. No study-arm ciphertext had been emitted.",
+  "issue": "The intended uniform negative control randomized only suffixes after OPEN+1, leaving natural-text prefix-node letters. It therefore was not uniform on all allowed text positions.",
+  "logic_repairs_charged": 2,
+  "no_value_repairs": 0,
+  "proof": "Uniform without-replacement child assignment is invariant under all alphabet relabelings, so each child has probability1/A for each letter. Distinct child labels preserve the exact fork position. Once branches split, their parent nodes differ and later letters are independent.",
+  "retired": "generated/retired_uniform_tail_control",
+  "unchanged": [
+    "Twelve writing laws",
+    "A screen and selection",
+    "CM/MF and every detector/reducer",
+    "759 key law and source references",
+    "BAND/REPEAT kill thresholds",
+    "instrument and verdict rules",
+    "public books"
+  ]
+}

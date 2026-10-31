@@ -1,0 +1,90 @@
+{
+  "allocation": {
+    "baseline_cells": [
+      "BASELINE__K0",
+      "BASELINE__R_6_3"
+    ],
+    "blocks": 24576,
+    "forecast_seconds": 3104.3955093333325,
+    "half_EN_half_FI": true,
+    "laws": [
+      "RECORD_LEMMA_FIELDS",
+      "CIRCULATION_URN"
+    ],
+    "measured_corrected_pilot_seconds": 291.03707899999995,
+    "measured_pilot_rows": 2304,
+    "measured_two_worker_blocks_per_second": 7.916517056577525,
+    "n": 3072,
+    "nulls": 1536,
+    "primary_cells": [
+      "RECORD_LEMMA_FIELDS__K0",
+      "RECORD_LEMMA_FIELDS__R_6_3",
+      "CIRCULATION_URN__K0",
+      "CIRCULATION_URN__R_6_3"
+    ],
+    "remaining_research_seconds": 10409.663042,
+    "rule": "70minute main allocation; unused earlier minutes remain available. No cell below2048 is complete. Null no-value pairs are removed together and counted, never zeroed.",
+    "shrink": [],
+    "source_and_key_namespace": "1784000000+ plus public book residue, disjoint from corrected pilot1783000000+"
+  },
+  "clock": {
+    "awake_seconds": 2621.666829,
+    "own_cpu_seconds": 0.143864,
+    "stage": "stage6_allocation_before",
+    "utc": "2026-10-31T20:01:06.666829+00:00"
+  },
+  "files": {
+    "CATALOG.json": "8603b9eed7e992c68914dc3d6fcd4d7e2c9f6ded8fb3d8f310b83f668ca415db",
+    "MAIN_ALLOCATION.json": "a216dd69f614c666461cfd990174ad9e73fafbb62fb0073997a6e52e4edd8e73",
+    "MENU.json": "6aa917b9d5eff608a49a2d98b8e1a0eb017c5b23d5afdb0e87da87de53f8de56",
+    "POWER.json": "697624d2ff0f8a9a7813c33accf0db0c38cded75014ed74721a8f5f143bf1b57",
+    "PROTOCOL.json": "52ff54de7de9650091540e4df724ececad251da35aa2394d901c0824917c196f",
+    "census781.cpp": "c3bd822eb7cd71dae7e2f2b141aaa285722bd674f05bcb735a4ccf7ac42e8500",
+    "channel781.cjs": "d3c8c95b7997163d0c00523169cc0662c6be9b11f04daacf3351c934664150fe",
+    "cipher781.py": "d7cdaa138464b5ffeff97f879baf3742d3027cdeaaae06b32e2ce14d889a832c",
+    "cohort781.py": "73d03e0bfffa220742c4b8e43c3db50869c4f73e0b6b09c5da532393eafb0aec",
+    "common781.py": "5bf6080eca1b0b7e1dbdbffa9af0b43255e0da36cec528d40a5d37ddd917cc3f",
+    "decision781.py": "91bcb8ca7d7736978d27f80399fd72d298142bfecd40b435d3013f21cbb4517b",
+    "power781.py": "a16e7bf3c594b81ee747357d01002dc6a513497f2728cee4f93dfacc10494782",
+    "reduce781.py": "f2a1581c79cad76a5f2d2e66df625509ed1fa5d78dd4f714b87ecdcab5b0af18",
+    "source781.cjs": "845df8f87af94852970d4561889e20f06f2fdcfb33ab99a2e89ef126e52f70f5"
+  },
+  "forecast": "Measured corrected-pilot turnaround includes source/control preparation and coordination. Full allocation fits70minutes and remaining budget. No shrink.",
+  "main_source_filter": "All proposed law and baseline sources are globally checked before keys/cipher; any source same-clock24 drops the whole trial, advancing its fixed language/book stream. No-value null pairs are removed together and recorded. No primary mask, map or site is a source input.",
+  "no_actual_eye_run": true,
+  "preexisting_source_failure": "Observed source rejection rates exceed2%, so strongest-law positive inference and PARTIAL power are blocked by NO_TEXT even if feature counts rise. The frozen task nevertheless requires the surviving-law census.",
+  "retired_control": "Initial natural-header/uniform-tail control retired with all associated cohorts; LOGIC_REPAIR2_FREEZE supplies proof and fresh namespace. Corrected whole-tree uniform control passes both machines.",
+  "scoreboard_weights": {},
+  "state": {
+    "complete": false,
+    "controls_done": true,
+    "failed_control": false,
+    "first_fresh_cipher": false,
+    "formatting_repairs": 0,
+    "instrument": true,
+    "instrument_required": true,
+    "killed": false,
+    "logic_repairs": 2,
+    "no_eligible": false,
+    "no_value_rates": {
+      "CIRCULATION_URN__K0": 0.0,
+      "CIRCULATION_URN__R_6_3": 0.0,
+      "RECORD_LEMMA_FIELDS__K0": 0.0,
+      "RECORD_LEMMA_FIELDS__R_6_3": 0.0
+    },
+    "no_value_repairs": 0,
+    "powered": false,
+    "repairs_source": "PRECHECK_REPAIRS.json; one prototype definition correction before fresh source/cipher draws",
+    "source_attempts": 805,
+    "source_drops": 549,
+    "source_failure_rates": {
+      "CIRCULATION_URN": 0.1763975155279503,
+      "RECORD_LEMMA_FIELDS": 0.2720496894409938
+    },
+    "source_failures_by_cell": {
+      "BASELINE": 396,
+      "CIRCULATION_URN": 142,
+      "RECORD_LEMMA_FIELDS": 219
+    }
+  }
+}

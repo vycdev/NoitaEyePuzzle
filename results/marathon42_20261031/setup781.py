@@ -1,0 +1,18 @@
+print('781_SETUP_ENTRY',flush=True)
+import faulthandler
+faulthandler.enable()
+import sys,pathlib
+sys.path.insert(0,str(pathlib.Path(__file__).resolve().parent))
+from common781 import *
+entries={}
+for name in ['plaintext_R','plaintext_J','plaintext_M_strict_merge','plaintext_largest','plaintext_histogram','plaintext_confinement','plaintext_empty_bodies','plaintext_repeat_lengths','settle0_and3','full_body_nonzero_offsets','source_no24','source_failure_counter']:
+ entries[name]=dict(role='VERDICT' if name in ['plaintext_R','plaintext_J','plaintext_M_strict_merge','plaintext_largest','settle0_and3','full_body_nonzero_offsets','source_no24','source_failure_counter'] else 'DESCRIPTIVE',status='DONE',receipt='CENSUS_CONTROLS.json')
+for name in ['finalizer_all_labels','renderer','validation_adapter','sealed_control_state','repair_counts','source15permille_not_incomplete','S2_inclusive45','n5_exact_size5','legacy_M_rejected','raw_LATE5','pairing_trial','null_parent_packet_hash','whole_pair_drop','pilot_main_isolation','frozen_family','no_map_dependency','pre_census_parameters']:
+ entries[name]=dict(role='VERDICT',status='DONE',receipt='FINALIZER_REHEARSAL.json' if name in ['finalizer_all_labels','renderer','validation_adapter','sealed_control_state','repair_counts','source15permille_not_incomplete'] else 'FAULTY_CONSUMERS.json')
+for name in ['physical_encoder','physical_decoder','seed_regeneration']:
+ entries[name]=dict(role='VERDICT',status='DONE',receipt='OBJECT_HASH_REPLAY.json' if name=='seed_regeneration' else 'SAVED_PHYSICAL_REPLAY.json')
+for name in ['CM','MF','CMm','CM5','CM5F','CMm5','CMm5F','RUN5','FS5','NOBIN5F','LATE4','LATE5','S2','E8','raw_bins','event_bins','rank_bins','detected_R','detected_J','detected_M_merged','X','largest','n5_8_12_16','histogram_distance','Omega','gaps2_64','b_two_sided','B15','passages','closures','closures_m','old_floors','merged_floors','first_failures','exact_mask_zero_weight','exact_string_zero_weight','CMm5_midrank','corner_confinement','BAND_KILL','NO_DOUBLE_KILL','REPEAT_KILL','FLOOR_KILL','GAP_KILL','instrument_two_parts','power_actual_finalizer','seven_discordances','main_count_boundaries','own_null_channel','detector_independent','fresh_source_regeneration','all_verdict_tables_empty_rebuild']:
+ entries[name]=dict(role='DESCRIPTIVE' if name in ['LATE4','FS5','exact_mask_zero_weight','exact_string_zero_weight','gaps2_64','b_two_sided','B15','histogram_distance','CMm5_midrank'] else 'VERDICT',status='CONDITIONAL_STAGE4',receipt='Before first fresh cipher, Stage4 seals each active receipt. Empty menu makes these NOT_APPLICABLE, never measured zero.')
+save('CONTROL_CHECKLIST.json',dict(created=clock('stage0_checklist_complete'),entries=entries,first_fresh_cipher_block=False,rule='All active entries must be DONE with a receipt before first fresh cipher. DESCRIPTIVE late failures are LATE_DESCRIPTIVE and never promote a verdict.'))
+seal(dict(controls_done=False,failed_control=False,logic_repairs=1,no_value_repairs=0,formatting_repairs=0,complete=False,no_value_rates={},source_failure_rates={},instrument_required=False,instrument=False,no_eligible=False,killed=False,powered=False,repairs_source='PRECHECK_REPAIRS.json; one prototype definition correction before fresh source/cipher draws',first_fresh_cipher=False))
+save('STAGE0_CHECKPOINT.json',dict(clock=clock('stage0_after'),pins=sha(D/'PINS.json'),saved_physical_blocks=16,regenerated_base_objects=8,controls=sha(D/'CENSUS_CONTROLS.json'),checklist=sha(D/'CONTROL_CHECKLIST.json'),qualification='Stage0 catalogue/checklist tracking instantiated before15minutes; prospective fresh-cipher controls remain explicitly conditional pending the source-only menu.'))
