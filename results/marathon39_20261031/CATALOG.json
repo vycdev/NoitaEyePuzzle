@@ -1,0 +1,495 @@
+{
+  "all_chosen_after_exposed_Eye": true,
+  "forbidden_menu": "No solver, source-law change, key selection, fence, table switching, WF machine, frame/cage amplitude, raw Eye or exact-mask law selection.",
+  "laws": [
+    {
+      "algorithm": "Two41-cycles and one fixed site; X has20 sites in each. Use common algorithm.",
+      "built": true,
+      "common_algorithm": "D is a permutation of N labels. Emit D[x_a(context)]. Pull Dnew[p]=Dold[U(p)]. C consists of the stated cycles. X is the union of even coordinates below the last coordinate of each odd nontrivial cycle, excluding fixed points; C(X) is disjoint from X. P_a is three independent disjoint swaps in X and three in Y, or the largest feasible matching at prime toys. Reader x_a=X[(a+sum(q+1 for nonblank q)) mod |X|], q a FIFO3. Commit oldest action after3; blanks use C. All arithmetic and geometry public; deck shared with paired baselines.",
+      "covariance": "U=C o P or C o P_a o P_b^-1 maps X into C(X), disjoint from X. Thus the next output cannot equal the previous output for ANY input. Distinct readers and the permutation deck give unique decoding. Decoder reconstructs context from previously decoded letters and advances inverse label locations independently. After3 common letters both contexts and future right actions/readers coincide; relative deck label map is fixed, with no absolute clock phase. This proves phase-free suffix covariance after3; it does not prove any numerical floor.",
+      "decode_no_double_proof": "U=C o P or C o P_a o P_b^-1 maps X into C(X), disjoint from X. Thus the next output cannot equal the previous output for ANY input. Distinct readers and the permutation deck give unique decoding. Decoder reconstructs context from previously decoded letters and advances inverse label locations independently. After3 common letters both contexts and future right actions/readers coincide; relative deck label map is fixed, with no absolute clock phase. This proves phase-free suffix covariance after3; it does not prove any numerical floor.",
+      "id": "TWIN41_R6C3",
+      "key_bits": {
+        "added_relative_R6_per_letter": -0.011457598599974972,
+        "inferred_Eye_bits": 0,
+        "per_letter_matching_bits": 52.225386219059246,
+        "public_geometry_bits": 0,
+        "qualification": "For built laws only; unbuilt guards/FIR/taps use same underlying matching entropy and public schedules, no extra secret parameters.",
+        "secret_context_bits": 0
+      },
+      "nearest": "IM32-LONG_CYCLE;490-T3;IM34-PORTAL41",
+      "novelty": "Common odd orbit geometry replaces the single83-cycle without a fixed output-orbit partition.",
+      "persona": "Cyclotron injection-foil physicist",
+      "predicted_closure": "No deterministic floor closure from198; equal suffixes settle after3, detector support remains an empirical question.",
+      "prediction": {
+        "E8": 0.23333333333333334,
+        "J": 105,
+        "Lc": 0.08,
+        "S2": 60,
+        "arithmetic": "First four bin forecasts sum to S2. Chance raw32 background about1152/83=13.88 before source-tie contribution; these are heuristic conditional forecasts, not deductions from w2 language.",
+        "bins": [
+          4,
+          10,
+          16,
+          30,
+          22
+        ],
+        "closures": 74
+      },
+      "scoped_new": true,
+      "scoreboard_family": "Letter-dependent",
+      "signature_audit": "The two-cycle common action alone would leave orbit banks, but X/Y matching support crosses those orbits and Y includes the fixed site. The legal support has no universal invariant output bank, parity or block. Check every constructed key for full action-generated orbit; this is descriptive, not a fitted acceptance criterion. Fixed41+41 shuffle/GENERAL_ORBITS selectors closures concern a single common action, not these letter-dependent products. Literal alternating rails are not asserted. No closure rescued by matching the exact mask."
+    },
+    {
+      "algorithm": "Same twin41 geometry and FIFO3 readers. At time t commit C o P_old o P_older^-1, with identity for blank P. Older is the action committed one step previously.",
+      "built": true,
+      "common_algorithm": "D is a permutation of N labels. Emit D[x_a(context)]. Pull Dnew[p]=Dold[U(p)]. C consists of the stated cycles. X is the union of even coordinates below the last coordinate of each odd nontrivial cycle, excluding fixed points; C(X) is disjoint from X. P_a is three independent disjoint swaps in X and three in Y, or the largest feasible matching at prime toys. Reader x_a=X[(a+sum(q+1 for nonblank q)) mod |X|], q a FIFO3. Commit oldest action after3; blanks use C. All arithmetic and geometry public; deck shared with paired baselines.",
+      "covariance": "U=C o P or C o P_a o P_b^-1 maps X into C(X), disjoint from X. Thus the next output cannot equal the previous output for ANY input. Distinct readers and the permutation deck give unique decoding. Decoder reconstructs context from previously decoded letters and advances inverse label locations independently. After4 common letters both contexts and future right actions/readers coincide; relative deck label map is fixed, with no absolute clock phase. This proves phase-free suffix covariance after4; it does not prove any numerical floor.",
+      "decode_no_double_proof": "U=C o P or C o P_a o P_b^-1 maps X into C(X), disjoint from X. Thus the next output cannot equal the previous output for ANY input. Distinct readers and the permutation deck give unique decoding. Decoder reconstructs context from previously decoded letters and advances inverse label locations independently. After3 common letters both contexts and future right actions/readers coincide; relative deck label map is fixed, with no absolute clock phase. This proves phase-free suffix covariance after3; it does not prove any numerical floor.",
+      "id": "TWIN41_DIPOLE3",
+      "key_bits": {
+        "added_relative_R6_per_letter": -0.011457598599974972,
+        "inferred_Eye_bits": 0,
+        "per_letter_matching_bits": 52.225386219059246,
+        "public_geometry_bits": 0,
+        "qualification": "For built laws only; unbuilt guards/FIR/taps use same underlying matching entropy and public schedules, no extra secret parameters.",
+        "secret_context_bits": 0
+      },
+      "nearest": "756-CONJUGATE_SAFE3;IM15-EC;490-T1",
+      "novelty": "Adjacent inverse disturbance pair transported by an odd two-orbit conveyor, rather than changing only dose or a cage amplitude.",
+      "persona": "Capacitor dielectric absorption metrologist",
+      "predicted_closure": "No deterministic floor closure from198; equal suffixes settle after3, detector support remains an empirical question. Dipole settling4.",
+      "prediction": {
+        "E8": 0.25,
+        "J": 101,
+        "Lc": 0.1,
+        "S2": 52,
+        "arithmetic": "First four bin forecasts sum to S2. Chance raw32 background about1152/83=13.88 before source-tie contribution; these are heuristic conditional forecasts, not deductions from w2 language.",
+        "bins": [
+          4,
+          9,
+          13,
+          26,
+          22
+        ],
+        "closures": 65
+      },
+      "scoped_new": true,
+      "scoreboard_family": "Context",
+      "signature_audit": "The two-cycle common action alone would leave orbit banks, but X/Y matching support crosses those orbits and Y includes the fixed site. The legal support has no universal invariant output bank, parity or block. Check every constructed key for full action-generated orbit; this is descriptive, not a fitted acceptance criterion. Fixed41+41 shuffle/GENERAL_ORBITS selectors closures concern a single common action, not these letter-dependent products. Literal alternating rails are not asserted. No closure rescued by matching the exact mask."
+    },
+    {
+      "algorithm": "Use common algorithm with cycles43 and39 plus one fixed site; X sizes21 and19.",
+      "built": true,
+      "common_algorithm": "D is a permutation of N labels. Emit D[x_a(context)]. Pull Dnew[p]=Dold[U(p)]. C consists of the stated cycles. X is the union of even coordinates below the last coordinate of each odd nontrivial cycle, excluding fixed points; C(X) is disjoint from X. P_a is three independent disjoint swaps in X and three in Y, or the largest feasible matching at prime toys. Reader x_a=X[(a+sum(q+1 for nonblank q)) mod |X|], q a FIFO3. Commit oldest action after3; blanks use C. All arithmetic and geometry public; deck shared with paired baselines.",
+      "covariance": "U=C o P or C o P_a o P_b^-1 maps X into C(X), disjoint from X. Thus the next output cannot equal the previous output for ANY input. Distinct readers and the permutation deck give unique decoding. Decoder reconstructs context from previously decoded letters and advances inverse label locations independently. After3 common letters both contexts and future right actions/readers coincide; relative deck label map is fixed, with no absolute clock phase. This proves phase-free suffix covariance after3; it does not prove any numerical floor.",
+      "decode_no_double_proof": "U=C o P or C o P_a o P_b^-1 maps X into C(X), disjoint from X. Thus the next output cannot equal the previous output for ANY input. Distinct readers and the permutation deck give unique decoding. Decoder reconstructs context from previously decoded letters and advances inverse label locations independently. After3 common letters both contexts and future right actions/readers coincide; relative deck label map is fixed, with no absolute clock phase. This proves phase-free suffix covariance after3; it does not prove any numerical floor.",
+      "id": "UNEQUAL43_39_R6C3",
+      "key_bits": {
+        "added_relative_R6_per_letter": -0.011457598599974972,
+        "inferred_Eye_bits": 0,
+        "per_letter_matching_bits": 52.225386219059246,
+        "public_geometry_bits": 0,
+        "qualification": "For built laws only; unbuilt guards/FIR/taps use same underlying matching entropy and public schedules, no extra secret parameters.",
+        "secret_context_bits": 0
+      },
+      "nearest": "TWIN41_R6C3 (this catalogue);490-T3;IM26-SF",
+      "novelty": "Extension of odd two-orbit geometry; unequal periods are a parameter choice, not counted as a new mechanism.",
+      "persona": "Acoustic diffuser well designer",
+      "predicted_closure": "No deterministic floor closure from198; equal suffixes settle after3, detector support remains an empirical question.",
+      "prediction": {
+        "E8": 0.2413793103448276,
+        "J": 104,
+        "Lc": 0.05,
+        "S2": 58,
+        "arithmetic": "First four bin forecasts sum to S2. Chance raw32 background about1152/83=13.88 before source-tie contribution; these are heuristic conditional forecasts, not deductions from w2 language.",
+        "bins": [
+          4,
+          10,
+          15,
+          29,
+          22
+        ],
+        "closures": 72
+      },
+      "scoped_new": false,
+      "scoreboard_family": "Letter-dependent",
+      "signature_audit": "The two-cycle common action alone would leave orbit banks, but X/Y matching support crosses those orbits and Y includes the fixed site. The legal support has no universal invariant output bank, parity or block. Check every constructed key for full action-generated orbit; this is descriptive, not a fitted acceptance criterion. Fixed41+41 shuffle/GENERAL_ORBITS selectors closures concern a single common action, not these letter-dependent products. Literal alternating rails are not asserted. No closure rescued by matching the exact mask."
+    },
+    {
+      "algorithm": "C is one83-cycle, fixed independent reader bank X of A sites. Require every nonidentity action-support site z to avoid every reader under C^-j for j=0..31. Choose three disjoint legal swaps in each side of this dark set, U=C o P_a. If the required set is empty the constructor rejects, never substitutes identity.",
+      "built": false,
+      "common_algorithm": "D is a permutation of N labels. Emit D[x_a(context)]. Pull Dnew[p]=Dold[U(p)]. C consists of the stated cycles. X is the union of even coordinates below the last coordinate of each odd nontrivial cycle, excluding fixed points; C(X) is disjoint from X. P_a is three independent disjoint swaps in X and three in Y, or the largest feasible matching at prime toys. Reader x_a=X[(a+sum(q+1 for nonblank q)) mod |X|], q a FIFO3. Commit oldest action after3; blanks use C. All arithmetic and geometry public; deck shared with paired baselines.",
+      "covariance": "U=C o P or C o P_a o P_b^-1 maps X into C(X), disjoint from X. Thus the next output cannot equal the previous output for ANY input. Distinct readers and the permutation deck give unique decoding. Decoder reconstructs context from previously decoded letters and advances inverse label locations independently. After3 common letters both contexts and future right actions/readers coincide; relative deck label map is fixed, with no absolute clock phase. This proves phase-free suffix covariance after3; it does not prove any numerical floor.",
+      "decode_no_double_proof": "Injective independent bank would prove no doubles/inversion as above. Full-size feasibility fails: A nonadjacent readers on C83 occupy at least2A-1 consecutive arc length, leaving at most84-2A consecutive nonreader sites. For A27/30 this maximum is30/24, shorter than32. No site can remain dark to every reader for32 steps. Reject before any draw.",
+      "id": "GEOMETRIC_DARK32",
+      "key_bits": {
+        "added_relative_R6_per_letter": -0.011457598599974972,
+        "inferred_Eye_bits": 0,
+        "per_letter_matching_bits": 52.225386219059246,
+        "public_geometry_bits": 0,
+        "qualification": "For built laws only; unbuilt guards/FIR/taps use same underlying matching entropy and public schedules, no extra secret parameters.",
+        "secret_context_bits": 0
+      },
+      "nearest": "490-T1;504 conveyor;756-LOCAL_DEFECT",
+      "novelty": "Explicit geometric darkness feasibility constraint, not a long action queue.",
+      "persona": "Cyclotron injection-foil physicist",
+      "predicted_closure": "ANALYTIC_CONSTRUCTOR_EMPTY for EN27 and FI30. No empirical exclusion of other conveyors.",
+      "prediction": {
+        "E8": 0.23333333333333334,
+        "J": 108,
+        "Lc": 0.12,
+        "S2": 60,
+        "arithmetic": "First four bin forecasts sum to S2. Chance raw32 background about1152/83=13.88 before source-tie contribution; these are heuristic conditional forecasts, not deductions from w2 language.",
+        "bins": [
+          4,
+          10,
+          15,
+          31,
+          23
+        ],
+        "closures": 75
+      },
+      "scoped_new": true,
+      "scoreboard_family": "Letter-dependent",
+      "signature_audit": "The two-cycle common action alone would leave orbit banks, but X/Y matching support crosses those orbits and Y includes the fixed site. The legal support has no universal invariant output bank, parity or block. Check every constructed key for full action-generated orbit; this is descriptive, not a fitted acceptance criterion. Fixed41+41 shuffle/GENERAL_ORBITS selectors closures concern a single common action, not these letter-dependent products. Literal alternating rails are not asserted. No closure rescued by matching the exact mask."
+    },
+    {
+      "algorithm": "State phase h modulo41 advances1. Reader is first A independent coordinates of C83 translated by phase0 for h<31 and phase1 otherwise. Exclude previous output by replacing any colliding reader with first unused coordinate. Apply C83 P_a with six arbitrary swaps after each output.",
+      "built": false,
+      "common_algorithm": "D is a permutation of N labels. Emit D[x_a(context)]. Pull Dnew[p]=Dold[U(p)]. C consists of the stated cycles. X is the union of even coordinates below the last coordinate of each odd nontrivial cycle, excluding fixed points; C(X) is disjoint from X. P_a is three independent disjoint swaps in X and three in Y, or the largest feasible matching at prime toys. Reader x_a=X[(a+sum(q+1 for nonblank q)) mod |X|], q a FIFO3. Commit oldest action after3; blanks use C. All arithmetic and geometry public; deck shared with paired baselines.",
+      "covariance": "Not proved phase-free: different phase/FIFO or guard branches can choose different banks and actions along a shared suffix. Clock phases31/0 give different bank schedules; FIFO32 differences persist for32 letters. These are counterexample mechanisms, not eligible map-preserving arms.",
+      "decode_no_double_proof": "Previous-label exclusion makes an injective A-site bank excluding the last output; at most one replacement and at least83-A spares. Permutation actions plus reconstructible decoded context give unique inversion and zero doubles by induction.",
+      "id": "TWO_BANK_DWELL31_10",
+      "key_bits": {
+        "added_relative_R6_per_letter": -0.011457598599974972,
+        "inferred_Eye_bits": 0,
+        "per_letter_matching_bits": 52.225386219059246,
+        "public_geometry_bits": 0,
+        "qualification": "For built laws only; unbuilt guards/FIR/taps use same underlying matching entropy and public schedules, no extra secret parameters.",
+        "secret_context_bits": 0
+      },
+      "nearest": "IM15-PC;IM33-R_BATCH_SUM",
+      "novelty": "Unequal bank residence times create a31/10 meet schedule, distinct from fixed equal rail steps.",
+      "persona": "Acoustic diffuser well designer",
+      "predicted_closure": "Predicted covariance/map loss at24-character windows; no full-size empirical closure credit.",
+      "prediction": {
+        "E8": 0.23333333333333334,
+        "J": 80,
+        "Lc": 0.15,
+        "S2": 60,
+        "arithmetic": "First four bin forecasts sum to S2. Chance raw32 background about1152/83=13.88 before source-tie contribution; these are heuristic conditional forecasts, not deductions from w2 language.",
+        "bins": [
+          4,
+          10,
+          15,
+          31,
+          23
+        ],
+        "closures": 20
+      },
+      "scoped_new": true,
+      "scoreboard_family": "Unknown",
+      "signature_audit": "The two-cycle common action alone would leave orbit banks, but X/Y matching support crosses those orbits and Y includes the fixed site. The legal support has no universal invariant output bank, parity or block. Check every constructed key for full action-generated orbit; this is descriptive, not a fitted acceptance criterion. Fixed41+41 shuffle/GENERAL_ORBITS selectors closures concern a single common action, not these letter-dependent products. Literal alternating rails are not asserted. No closure rescued by matching the exact mask."
+    },
+    {
+      "algorithm": "q holds last32 letters, blank=-1. Scalar h=sum((j+1)^2*(q_j+1)) mod83. Emit D[(2a+h) mod83], with previous-label exclusion by first unused coordinate. Apply C83 P_a after each output and enqueue a.",
+      "built": false,
+      "common_algorithm": "D is a permutation of N labels. Emit D[x_a(context)]. Pull Dnew[p]=Dold[U(p)]. C consists of the stated cycles. X is the union of even coordinates below the last coordinate of each odd nontrivial cycle, excluding fixed points; C(X) is disjoint from X. P_a is three independent disjoint swaps in X and three in Y, or the largest feasible matching at prime toys. Reader x_a=X[(a+sum(q+1 for nonblank q)) mod |X|], q a FIFO3. Commit oldest action after3; blanks use C. All arithmetic and geometry public; deck shared with paired baselines.",
+      "covariance": "Not proved phase-free: different phase/FIFO or guard branches can choose different banks and actions along a shared suffix. Clock phases31/0 give different bank schedules; FIFO32 differences persist for32 letters. These are counterexample mechanisms, not eligible map-preserving arms.",
+      "decode_no_double_proof": "Previous-label exclusion makes an injective A-site bank excluding the last output; at most one replacement and at least83-A spares. Permutation actions plus reconstructible decoded context give unique inversion and zero doubles by induction.",
+      "id": "DIELECTRIC_FIR32",
+      "key_bits": {
+        "added_relative_R6_per_letter": -0.011457598599974972,
+        "inferred_Eye_bits": 0,
+        "per_letter_matching_bits": 52.225386219059246,
+        "public_geometry_bits": 0,
+        "qualification": "For built laws only; unbuilt guards/FIR/taps use same underlying matching entropy and public schedules, no extra secret parameters.",
+        "secret_context_bits": 0
+      },
+      "nearest": "IM18-FA16;IM31-PIPE_ALT",
+      "novelty": "Finite quadratic impulse response with bounded physical memory32; not the16-token affine product.",
+      "persona": "Capacitor dielectric absorption metrologist",
+      "predicted_closure": "Predicted covariance/map loss at24-character windows; no full-size empirical closure credit.",
+      "prediction": {
+        "E8": 0.16666666666666666,
+        "J": 65,
+        "Lc": 0.12,
+        "S2": 30,
+        "arithmetic": "First four bin forecasts sum to S2. Chance raw32 background about1152/83=13.88 before source-tie contribution; these are heuristic conditional forecasts, not deductions from w2 language.",
+        "bins": [
+          2,
+          3,
+          8,
+          17,
+          25
+        ],
+        "closures": 15
+      },
+      "scoped_new": true,
+      "scoreboard_family": "Unknown",
+      "signature_audit": "The two-cycle common action alone would leave orbit banks, but X/Y matching support crosses those orbits and Y includes the fixed site. The legal support has no universal invariant output bank, parity or block. Check every constructed key for full action-generated orbit; this is descriptive, not a fitted acceptance criterion. Fixed41+41 shuffle/GENERAL_ORBITS selectors closures concern a single common action, not these letter-dependent products. Literal alternating rails are not asserted. No closure rescued by matching the exact mask."
+    },
+    {
+      "algorithm": "C83 and independent X; P_a has six within-side swaps. At input a apply U=C P_a C^32 P_old^-1 C^-32, old=FIFO32 head, blank identity. Guard the next bank by replacing previous-label collision with first unused coordinate; fixed readers otherwise.",
+      "built": false,
+      "common_algorithm": "D is a permutation of N labels. Emit D[x_a(context)]. Pull Dnew[p]=Dold[U(p)]. C consists of the stated cycles. X is the union of even coordinates below the last coordinate of each odd nontrivial cycle, excluding fixed points; C(X) is disjoint from X. P_a is three independent disjoint swaps in X and three in Y, or the largest feasible matching at prime toys. Reader x_a=X[(a+sum(q+1 for nonblank q)) mod |X|], q a FIFO3. Commit oldest action after3; blanks use C. All arithmetic and geometry public; deck shared with paired baselines.",
+      "covariance": "Not proved phase-free: different phase/FIFO or guard branches can choose different banks and actions along a shared suffix. Clock phases31/0 give different bank schedules; FIFO32 differences persist for32 letters. These are counterexample mechanisms, not eligible map-preserving arms.",
+      "decode_no_double_proof": "Previous-label exclusion makes an injective A-site bank excluding the last output; at most one replacement and at least83-A spares. Permutation actions plus reconstructible decoded context give unique inversion and zero doubles by induction.",
+      "id": "TRANSPORTED_ANTIPULSE32",
+      "key_bits": {
+        "added_relative_R6_per_letter": -0.011457598599974972,
+        "inferred_Eye_bits": 0,
+        "per_letter_matching_bits": 52.225386219059246,
+        "public_geometry_bits": 0,
+        "qualification": "For built laws only; unbuilt guards/FIR/taps use same underlying matching entropy and public schedules, no extra secret parameters.",
+        "secret_context_bits": 0
+      },
+      "nearest": "IM31-DARK_EXPOSURE;490-T1;548 PIPE",
+      "novelty": "Delayed inverse is conjugated32 physical steps before cancellation, rather than delayed commit alone.",
+      "persona": "Thermal desorption trap designer",
+      "predicted_closure": "Predicted covariance/map loss at24-character windows; no full-size empirical closure credit.",
+      "prediction": {
+        "E8": 0.17142857142857143,
+        "J": 65,
+        "Lc": 0.15,
+        "S2": 35,
+        "arithmetic": "First four bin forecasts sum to S2. Chance raw32 background about1152/83=13.88 before source-tie contribution; these are heuristic conditional forecasts, not deductions from w2 language.",
+        "bins": [
+          2,
+          4,
+          9,
+          20,
+          25
+        ],
+        "closures": 20
+      },
+      "scoped_new": true,
+      "scoreboard_family": "Unknown",
+      "signature_audit": "The two-cycle common action alone would leave orbit banks, but X/Y matching support crosses those orbits and Y includes the fixed site. The legal support has no universal invariant output bank, parity or block. Check every constructed key for full action-generated orbit; this is descriptive, not a fitted acceptance criterion. Fixed41+41 shuffle/GENERAL_ORBITS selectors closures concern a single common action, not these letter-dependent products. Literal alternating rails are not asserted. No closure rescued by matching the exact mask."
+    },
+    {
+      "algorithm": "Use unchanged R6 legal rail geometry with FIFO length32 in both reader sum and action commit. Blank action is C83.",
+      "built": false,
+      "common_algorithm": "D is a permutation of N labels. Emit D[x_a(context)]. Pull Dnew[p]=Dold[U(p)]. C consists of the stated cycles. X is the union of even coordinates below the last coordinate of each odd nontrivial cycle, excluding fixed points; C(X) is disjoint from X. P_a is three independent disjoint swaps in X and three in Y, or the largest feasible matching at prime toys. Reader x_a=X[(a+sum(q+1 for nonblank q)) mod |X|], q a FIFO3. Commit oldest action after3; blanks use C. All arithmetic and geometry public; deck shared with paired baselines.",
+      "covariance": "Exact common-context covariance only after32 letters; known24-43-character map windows lose most available length.",
+      "decode_no_double_proof": "U=C o P or C o P_a o P_b^-1 maps X into C(X), disjoint from X. Thus the next output cannot equal the previous output for ANY input. Distinct readers and the permutation deck give unique decoding. Decoder reconstructs context from previously decoded letters and advances inverse label locations independently. After3 common letters both contexts and future right actions/readers coincide; relative deck label map is fixed, with no absolute clock phase. This proves phase-free suffix covariance after3; it does not prove any numerical floor.",
+      "id": "READER_DELAY32",
+      "key_bits": {
+        "added_relative_R6_per_letter": -0.011457598599974972,
+        "inferred_Eye_bits": 0,
+        "per_letter_matching_bits": 52.225386219059246,
+        "public_geometry_bits": 0,
+        "qualification": "For built laws only; unbuilt guards/FIR/taps use same underlying matching entropy and public schedules, no extra secret parameters.",
+        "secret_context_bits": 0
+      },
+      "nearest": "548 PIPE_SUM;IM31-PIPE_SUM;582-RAIL",
+      "novelty": "Longer queue is an extension; no new action law.",
+      "persona": "Thermal desorption trap designer",
+      "predicted_closure": "Predicted map floor loss before draws; mechanical law remains legal.",
+      "prediction": {
+        "E8": 0.0,
+        "J": 45,
+        "Lc": 0.15,
+        "S2": 25,
+        "arithmetic": "First four bin forecasts sum to S2. Chance raw32 background about1152/83=13.88 before source-tie contribution; these are heuristic conditional forecasts, not deductions from w2 language.",
+        "bins": [
+          0,
+          0,
+          0,
+          25,
+          25
+        ],
+        "closures": 5
+      },
+      "scoped_new": false,
+      "scoreboard_family": "Context",
+      "signature_audit": "The two-cycle common action alone would leave orbit banks, but X/Y matching support crosses those orbits and Y includes the fixed site. The legal support has no universal invariant output bank, parity or block. Check every constructed key for full action-generated orbit; this is descriptive, not a fitted acceptance criterion. Fixed41+41 shuffle/GENERAL_ORBITS selectors closures concern a single common action, not these letter-dependent products. Literal alternating rails are not asserted. No closure rescued by matching the exact mask."
+    },
+    {
+      "algorithm": "TWIN41_R6C3 except action P_a is P_(2 floor(a/2)); readers retain named a.",
+      "built": false,
+      "common_algorithm": "D is a permutation of N labels. Emit D[x_a(context)]. Pull Dnew[p]=Dold[U(p)]. C consists of the stated cycles. X is the union of even coordinates below the last coordinate of each odd nontrivial cycle, excluding fixed points; C(X) is disjoint from X. P_a is three independent disjoint swaps in X and three in Y, or the largest feasible matching at prime toys. Reader x_a=X[(a+sum(q+1 for nonblank q)) mod |X|], q a FIFO3. Commit oldest action after3; blanks use C. All arithmetic and geometry public; deck shared with paired baselines.",
+      "covariance": "U=C o P or C o P_a o P_b^-1 maps X into C(X), disjoint from X. Thus the next output cannot equal the previous output for ANY input. Distinct readers and the permutation deck give unique decoding. Decoder reconstructs context from previously decoded letters and advances inverse label locations independently. After3 common letters both contexts and future right actions/readers coincide; relative deck label map is fixed, with no absolute clock phase. This proves phase-free suffix covariance after3; it does not prove any numerical floor.",
+      "decode_no_double_proof": "U=C o P or C o P_a o P_b^-1 maps X into C(X), disjoint from X. Thus the next output cannot equal the previous output for ANY input. Distinct readers and the permutation deck give unique decoding. Decoder reconstructs context from previously decoded letters and advances inverse label locations independently. After3 common letters both contexts and future right actions/readers coincide; relative deck label map is fixed, with no absolute clock phase. This proves phase-free suffix covariance after3; it does not prove any numerical floor.",
+      "id": "TWIN41_PAIR_ACTION",
+      "key_bits": {
+        "added_relative_R6_per_letter": -0.011457598599974972,
+        "inferred_Eye_bits": 0,
+        "per_letter_matching_bits": 52.225386219059246,
+        "public_geometry_bits": 0,
+        "qualification": "For built laws only; unbuilt guards/FIR/taps use same underlying matching entropy and public schedules, no extra secret parameters.",
+        "secret_context_bits": 0
+      },
+      "nearest": "756-PAIR_ACTION;TWIN41_R6C3",
+      "novelty": "Unequal-name shared action is already a proposal; only odd orbit base changes.",
+      "persona": "Cyclotron injection-foil physicist",
+      "predicted_closure": "No deterministic floor closure from198; equal suffixes settle after3, detector support remains an empirical question.",
+      "prediction": {
+        "E8": 0.2571428571428571,
+        "J": 105,
+        "Lc": 0.03,
+        "S2": 70,
+        "arithmetic": "First four bin forecasts sum to S2. Chance raw32 background about1152/83=13.88 before source-tie contribution; these are heuristic conditional forecasts, not deductions from w2 language.",
+        "bins": [
+          6,
+          12,
+          18,
+          34,
+          24
+        ],
+        "closures": 74
+      },
+      "scoped_new": false,
+      "scoreboard_family": "Letter-dependent",
+      "signature_audit": "The two-cycle common action alone would leave orbit banks, but X/Y matching support crosses those orbits and Y includes the fixed site. The legal support has no universal invariant output bank, parity or block. Check every constructed key for full action-generated orbit; this is descriptive, not a fitted acceptance criterion. Fixed41+41 shuffle/GENERAL_ORBITS selectors closures concern a single common action, not these letter-dependent products. Literal alternating rails are not asserted. No closure rescued by matching the exact mask."
+    },
+    {
+      "algorithm": "Use preceding paired action; reader FIFO stores floor(a/2) and hence shifts by those ranks plus1; action FIFO retains the letter class.",
+      "built": false,
+      "common_algorithm": "D is a permutation of N labels. Emit D[x_a(context)]. Pull Dnew[p]=Dold[U(p)]. C consists of the stated cycles. X is the union of even coordinates below the last coordinate of each odd nontrivial cycle, excluding fixed points; C(X) is disjoint from X. P_a is three independent disjoint swaps in X and three in Y, or the largest feasible matching at prime toys. Reader x_a=X[(a+sum(q+1 for nonblank q)) mod |X|], q a FIFO3. Commit oldest action after3; blanks use C. All arithmetic and geometry public; deck shared with paired baselines.",
+      "covariance": "U=C o P or C o P_a o P_b^-1 maps X into C(X), disjoint from X. Thus the next output cannot equal the previous output for ANY input. Distinct readers and the permutation deck give unique decoding. Decoder reconstructs context from previously decoded letters and advances inverse label locations independently. After3 common letters both contexts and future right actions/readers coincide; relative deck label map is fixed, with no absolute clock phase. This proves phase-free suffix covariance after3; it does not prove any numerical floor.",
+      "decode_no_double_proof": "U=C o P or C o P_a o P_b^-1 maps X into C(X), disjoint from X. Thus the next output cannot equal the previous output for ANY input. Distinct readers and the permutation deck give unique decoding. Decoder reconstructs context from previously decoded letters and advances inverse label locations independently. After3 common letters both contexts and future right actions/readers coincide; relative deck label map is fixed, with no absolute clock phase. This proves phase-free suffix covariance after3; it does not prove any numerical floor.",
+      "id": "TWIN41_PAIR_QUEUE",
+      "key_bits": {
+        "added_relative_R6_per_letter": -0.011457598599974972,
+        "inferred_Eye_bits": 0,
+        "per_letter_matching_bits": 52.225386219059246,
+        "public_geometry_bits": 0,
+        "qualification": "For built laws only; unbuilt guards/FIR/taps use same underlying matching entropy and public schedules, no extra secret parameters.",
+        "secret_context_bits": 0
+      },
+      "nearest": "756-PAIR_QUEUE;TWIN41_PAIR_ACTION",
+      "novelty": "Coarse queue is an existing construction.",
+      "persona": "Capacitor dielectric absorption metrologist",
+      "predicted_closure": "No deterministic floor closure from198; equal suffixes settle after3, detector support remains an empirical question.",
+      "prediction": {
+        "E8": 0.25,
+        "J": 104,
+        "Lc": 0.02,
+        "S2": 72,
+        "arithmetic": "First four bin forecasts sum to S2. Chance raw32 background about1152/83=13.88 before source-tie contribution; these are heuristic conditional forecasts, not deductions from w2 language.",
+        "bins": [
+          6,
+          12,
+          18,
+          36,
+          24
+        ],
+        "closures": 73
+      },
+      "scoped_new": false,
+      "scoreboard_family": "Context",
+      "signature_audit": "The two-cycle common action alone would leave orbit banks, but X/Y matching support crosses those orbits and Y includes the fixed site. The legal support has no universal invariant output bank, parity or block. Check every constructed key for full action-generated orbit; this is descriptive, not a fitted acceptance criterion. Fixed41+41 shuffle/GENERAL_ORBITS selectors closures concern a single common action, not these letter-dependent products. Literal alternating rails are not asserted. No closure rescued by matching the exact mask."
+    },
+    {
+      "algorithm": "Use common algorithm with cycles47 and35 plus one fixed site; X sizes23 and17.",
+      "built": false,
+      "common_algorithm": "D is a permutation of N labels. Emit D[x_a(context)]. Pull Dnew[p]=Dold[U(p)]. C consists of the stated cycles. X is the union of even coordinates below the last coordinate of each odd nontrivial cycle, excluding fixed points; C(X) is disjoint from X. P_a is three independent disjoint swaps in X and three in Y, or the largest feasible matching at prime toys. Reader x_a=X[(a+sum(q+1 for nonblank q)) mod |X|], q a FIFO3. Commit oldest action after3; blanks use C. All arithmetic and geometry public; deck shared with paired baselines.",
+      "covariance": "U=C o P or C o P_a o P_b^-1 maps X into C(X), disjoint from X. Thus the next output cannot equal the previous output for ANY input. Distinct readers and the permutation deck give unique decoding. Decoder reconstructs context from previously decoded letters and advances inverse label locations independently. After3 common letters both contexts and future right actions/readers coincide; relative deck label map is fixed, with no absolute clock phase. This proves phase-free suffix covariance after3; it does not prove any numerical floor.",
+      "decode_no_double_proof": "U=C o P or C o P_a o P_b^-1 maps X into C(X), disjoint from X. Thus the next output cannot equal the previous output for ANY input. Distinct readers and the permutation deck give unique decoding. Decoder reconstructs context from previously decoded letters and advances inverse label locations independently. After3 common letters both contexts and future right actions/readers coincide; relative deck label map is fixed, with no absolute clock phase. This proves phase-free suffix covariance after3; it does not prove any numerical floor.",
+      "id": "ODD_ORBIT_PORTAL47_35",
+      "key_bits": {
+        "added_relative_R6_per_letter": -0.011457598599974972,
+        "inferred_Eye_bits": 0,
+        "per_letter_matching_bits": 52.225386219059246,
+        "public_geometry_bits": 0,
+        "qualification": "For built laws only; unbuilt guards/FIR/taps use same underlying matching entropy and public schedules, no extra secret parameters.",
+        "secret_context_bits": 0
+      },
+      "nearest": "IM26-SF;TWIN41_R6C3",
+      "novelty": "Another unequal odd-orbit parameter; unbuilt.",
+      "persona": "Acoustic diffuser well designer",
+      "predicted_closure": "No deterministic floor closure from198; equal suffixes settle after3, detector support remains an empirical question.",
+      "prediction": {
+        "E8": 0.2413793103448276,
+        "J": 103,
+        "Lc": 0.04,
+        "S2": 58,
+        "arithmetic": "First four bin forecasts sum to S2. Chance raw32 background about1152/83=13.88 before source-tie contribution; these are heuristic conditional forecasts, not deductions from w2 language.",
+        "bins": [
+          4,
+          10,
+          15,
+          29,
+          22
+        ],
+        "closures": 70
+      },
+      "scoped_new": false,
+      "scoreboard_family": "Letter-dependent",
+      "signature_audit": "The two-cycle common action alone would leave orbit banks, but X/Y matching support crosses those orbits and Y includes the fixed site. The legal support has no universal invariant output bank, parity or block. Check every constructed key for full action-generated orbit; this is descriptive, not a fitted acceptance criterion. Fixed41+41 shuffle/GENERAL_ORBITS selectors closures concern a single common action, not these letter-dependent products. Literal alternating rails are not asserted. No closure rescued by matching the exact mask."
+    },
+    {
+      "algorithm": "TWIN41_DIPOLE3 but reader shift is newest queued rank minus oldest queued rank modulo40, blanks contribute0.",
+      "built": false,
+      "common_algorithm": "D is a permutation of N labels. Emit D[x_a(context)]. Pull Dnew[p]=Dold[U(p)]. C consists of the stated cycles. X is the union of even coordinates below the last coordinate of each odd nontrivial cycle, excluding fixed points; C(X) is disjoint from X. P_a is three independent disjoint swaps in X and three in Y, or the largest feasible matching at prime toys. Reader x_a=X[(a+sum(q+1 for nonblank q)) mod |X|], q a FIFO3. Commit oldest action after3; blanks use C. All arithmetic and geometry public; deck shared with paired baselines.",
+      "covariance": "U=C o P or C o P_a o P_b^-1 maps X into C(X), disjoint from X. Thus the next output cannot equal the previous output for ANY input. Distinct readers and the permutation deck give unique decoding. Decoder reconstructs context from previously decoded letters and advances inverse label locations independently. After4 common letters both contexts and future right actions/readers coincide; relative deck label map is fixed, with no absolute clock phase. This proves phase-free suffix covariance after4; it does not prove any numerical floor.",
+      "decode_no_double_proof": "U=C o P or C o P_a o P_b^-1 maps X into C(X), disjoint from X. Thus the next output cannot equal the previous output for ANY input. Distinct readers and the permutation deck give unique decoding. Decoder reconstructs context from previously decoded letters and advances inverse label locations independently. After3 common letters both contexts and future right actions/readers coincide; relative deck label map is fixed, with no absolute clock phase. This proves phase-free suffix covariance after3; it does not prove any numerical floor.",
+      "id": "CANCEL_QUEUE_ENDPOINT3",
+      "key_bits": {
+        "added_relative_R6_per_letter": -0.011457598599974972,
+        "inferred_Eye_bits": 0,
+        "per_letter_matching_bits": 52.225386219059246,
+        "public_geometry_bits": 0,
+        "qualification": "For built laws only; unbuilt guards/FIR/taps use same underlying matching entropy and public schedules, no extra secret parameters.",
+        "secret_context_bits": 0
+      },
+      "nearest": "IM31-PIPE_ENDPOINT;TWIN41_DIPOLE3",
+      "novelty": "Existing endpoint reader combined with dipole action.",
+      "persona": "Thermal desorption trap designer",
+      "predicted_closure": "No deterministic floor closure from198; equal suffixes settle after3, detector support remains an empirical question. Dipole settling4.",
+      "prediction": {
+        "E8": 0.25,
+        "J": 99,
+        "Lc": 0.06,
+        "S2": 52,
+        "arithmetic": "First four bin forecasts sum to S2. Chance raw32 background about1152/83=13.88 before source-tie contribution; these are heuristic conditional forecasts, not deductions from w2 language.",
+        "bins": [
+          4,
+          9,
+          13,
+          26,
+          22
+        ],
+        "closures": 65
+      },
+      "scoped_new": false,
+      "scoreboard_family": "Context",
+      "signature_audit": "The two-cycle common action alone would leave orbit banks, but X/Y matching support crosses those orbits and Y includes the fixed site. The legal support has no universal invariant output bank, parity or block. Check every constructed key for full action-generated orbit; this is descriptive, not a fitted acceptance criterion. Fixed41+41 shuffle/GENERAL_ORBITS selectors closures concern a single common action, not these letter-dependent products. Literal alternating rails are not asserted. No closure rescued by matching the exact mask."
+    }
+  ],
+  "ledger_sha256": "c9441bbda1b4452d00bdf24f3362f25272045e82e0a4cbfbded40fe99fee1a01",
+  "marathon38_catalog_sha256": "c89f8fad181ddb6c79e33b7b9968bad32d6f51e5b7e69c18be93a93027aa7f7c",
+  "novelty_scope": "Exact concrete recipes absent from reviewed ledger/map, not worldwide novelty. Unequal-orbit parameters explicitly not counted new.",
+  "personas": [
+    "Cyclotron injection-foil physicist",
+    "Capacitor dielectric absorption metrologist",
+    "Thermal desorption trap designer",
+    "Acoustic diffuser well designer"
+  ],
+  "research_map_sha256": "b4592bf311a1d0234eac03115c0d5bc314a07cd944f2b2ff5583601ddd08f967",
+  "reviewed_notes": {
+    "notes/MARATHON26_RETURN_TIMING_20261030.md": "dcaa99fcd2276f614b0d2f935a280f3b158cc753bf0b3d826649f418db74e387",
+    "notes/MARATHON27_INDEPENDENT_SIGNATURE_RECOUNT_20261030.md": "6446ec8accd5c3c6991a525d31ba53dc8c199d01c4fb46f54ce54985be0d8173",
+    "notes/MARATHON27_OPENING_TREE_20261030.md": "a908426b2f922c9540dbb0155d112142e2eda984bc11d5b0057af88189f64368",
+    "notes/MARATHON28_CAPPED_CLOSURE_BOUNDS_INDEPENDENT_20261030.md": "e2ff2edb795511983d8359287a4119014e0d5c1e9c3adaf72666e453c2d10a91",
+    "notes/MARATHON28_GAME_DEV_CIPHERS_20261030.md": "9c224f3236b57e56f3bd07ed1d4befecfb6485b44d653ec0fcb806c8564b8438",
+    "notes/MARATHON28_GRAPH_CERTIFICATES_INDEPENDENT_20261030.md": "1e555f6f20c8d20016570b9ce4c559fda66aab5ce735267e5fceacf13c5341ab",
+    "notes/MARATHON28_TWO_COHORT_INDEPENDENT_RECOUNT_20261030.md": "0b73273bc047a836f83586510137b3a937b6c6556c1a15562803aa300f43b10e",
+    "notes/MARATHON29_MOMENTS_INDEPENDENT_REPLAY_20261030.md": "e02a4c85a7f87bc645a78b70fe6a50149481ccac807efe19b648f0973bd14965",
+    "notes/MARATHON29_RISING_ONSET_20261030.md": "c7e89e77ee5183be2e4c0589d471ec5132f418731d82146ab3b47c38b62289fb",
+    "notes/MARATHON30_NONDECK_MACHINES_20261030.md": "895f72da2fa7fcbd897db847a5d8060d8f0238714b9c23746fd2be3d829867ac",
+    "notes/MARATHON31_DELAYED_COMMIT_20261030.md": "dece8917998bf5c724c06a0bff43791a3a4e0f4436ebf4e19b3b4b88a12a364e",
+    "notes/MARATHON32_RERUN_20261030.md": "60cb9d535741d918c09ad8d10502cb84ad6187110992adabd6bac755e453b1e6",
+    "notes/MARATHON32_STRUCTURAL_NO_DOUBLE_20261030.md": "752f5bb8d5dbb1f97e9000afc98769430ec6d02296619d3b9abbeaa8974e8970",
+    "notes/MARATHON33_MASK_AND_CONCENTRATION_20261030.md": "f25a3d1c5d6258c3922088a0e93104771575ad7fbd4a39d45a50ae6615a0a2ed",
+    "notes/MARATHON34_RETURN_DELAY_WITHOUT_PASSAGE_DELAY_20261030.md": "447d161b08a65de31eaf7c29df69188b3d30901722b46bd6b9734cdbecfd378c",
+    "notes/MARATHON35_20261030.md": "e6936b2eaa87db081f9306c3c9e49f8d2f1c1bd4231dc381fb9c6102d4278f6e",
+    "notes/MARATHON36_20261030.md": "a36085b7a6f8d6b78ac96377938f796e8744843627df7965d800a3e50eeaf36d",
+    "notes/MARATHON37_20261030.md": "25238175beee16d821ab75a1e7d149ba8a0a02db071b2a964915f1c5e8800653",
+    "notes/MARATHON38_20261031.md": "17bb9ae7698728cde7ebaa62b5de5e6ae6948b919d4bf6eb80ffcc0ca66d8d15"
+  },
+  "scoped_new": 6,
+  "total": 12
+}

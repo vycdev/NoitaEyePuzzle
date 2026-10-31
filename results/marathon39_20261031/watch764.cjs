@@ -1,0 +1,14 @@
+'use strict';
+const fs=require('fs'),cp=require('child_process'),path=require('path');
+const P=__dirname,G=path.join(P,'generated');
+const target=process.argv[2],args=process.argv.slice(3);let attempt=0;
+function run(){let cpu=null,buf='',st=Date.now();
+ const pre='print("764_BOOT",flush=True);import faulthandler;faulthandler.enable();import time,signal,sys,runpy;signal.signal(signal.SIGALRM,lambda a,b:print("764_CPU",time.process_time(),flush=True));signal.setitimer(signal.ITIMER_REAL,10,10);print("764_CPU",time.process_time(),flush=True);sys.argv='+JSON.stringify(['results/key_selected_return_20261031/boot754.py',target,...args])+';runpy.run_path(sys.argv[0],run_name="__main__")';
+ const env={...process.env,OMP_NUM_THREADS:'1',OPENBLAS_NUM_THREADS:'1',VECLIB_MAXIMUM_THREADS:'1',MKL_NUM_THREADS:'1',NUMEXPR_NUM_THREADS:'1',BLIS_NUM_THREADS:'1',UV_THREADPOOL_SIZE:'1',TMPDIR:path.join(G,'tmp'),XDG_CACHE_HOME:path.join(G,'cache'),EDIT_NAMESPACE:'764000000',GIT_CONFIG_COUNT:'4',GIT_CONFIG_KEY_0:'pack.threads',GIT_CONFIG_VALUE_0:'1',GIT_CONFIG_KEY_1:'index.threads',GIT_CONFIG_VALUE_1:'1',GIT_CONFIG_KEY_2:'maintenance.auto',GIT_CONFIG_VALUE_2:'false',GIT_CONFIG_KEY_3:'gc.auto',GIT_CONFIG_VALUE_3:'0'};
+ const child=cp.spawn('/Users/vycdev/eyeloop/venv/bin/python',['-I','-S','-B','-c',pre],{stdio:['ignore','pipe','pipe'],env});
+ const log=fs.createWriteStream(path.join(G,path.basename(target)+'.'+args.join('_')+'.'+attempt+'.log'));
+ child.stdout.on('data',v=>{log.write(v);buf+=v;let lines=buf.split('\n');buf=lines.pop();for(const s of lines){if(s.startsWith('764_CPU ')){cpu=+s.slice(8);}else process.stdout.write(s+'\n');}});
+ child.stderr.on('data',v=>{log.write(v);process.stderr.write(v);});
+ let stalled=false;const timer=setTimeout(()=>{if(cpu!==null&&cpu<1){stalled=true;fs.appendFileSync(path.join(P,'STARTUP_STALL.jsonl'),JSON.stringify({event:'STARTUP_STALL',target,args,attempt,cpu,wall:(Date.now()-st)/1000,relaunch:attempt<2})+'\n');child.kill('SIGKILL');}},90000);
+ child.on('exit',(code)=>{clearTimeout(timer);log.end();if(stalled&&attempt++<2)run();else process.exitCode=code===0?0:1;});
+}run();

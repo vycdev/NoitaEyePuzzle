@@ -1,0 +1,96 @@
+{
+  "STARTUP_STALL": 0,
+  "actual_labels": {
+    "TWIN41_R6C3": "KILLED",
+    "UNEQUAL43_39_R6C3": "KILLED"
+  },
+  "all_initial_pins_unchanged": true,
+  "all_python_AST_parse": true,
+  "all_scientific_value_tables_unchanged_by_transport_fix": true,
+  "frozen_code_unchanged": {
+    "addfields764.cjs": true,
+    "campaign764.py": true,
+    "catalog764.py": true,
+    "child764.py": true,
+    "common764.py": true,
+    "consumers764.py": true,
+    "control_deep764.py": true,
+    "controls764.py": true,
+    "fixlog764.py": true,
+    "iid_exact764.py": true,
+    "laws764.py": true,
+    "odd764.cpp": true,
+    "repair_stage1_764.cjs": true,
+    "stage0_764.py": true,
+    "stage1_764.py": true,
+    "study764.py": true,
+    "upgrade_controls764.cjs": true,
+    "validate764.py": true,
+    "watch764.cjs": true
+  },
+  "main_power": "NOT_RUN_ALL_KILLED",
+  "report_sha256": "e5c753bfea8c86c7521f70a794cd9a7e125fcca886fe0d50e6e29c8e7ac7bc5a",
+  "seconds": 0.2156750001013279,
+  "stage_budgets_inside": true,
+  "status": "PASS",
+  "validation": {
+    "all_VERDICT_tables_rebuilt": true,
+    "all_originals_reencrypt_decode_independently": true,
+    "every_null_checked": true,
+    "nulls": 128,
+    "originals": 1344,
+    "physical_characters": 1380288,
+    "repairs": {
+      "bookkeeping": [
+        {
+          "fix": "Count negative paired differences as losses before the first instrument measurement",
+          "kind": "unexecuted sign adapter",
+          "stage": "pre-Stage5",
+          "values_changed": false
+        }
+      ],
+      "formatting": [],
+      "postblock_no_value": [],
+      "preblock_no_value": [
+        {
+          "error": "Duplicate u keyword rejected before any table or value was written",
+          "fix": "Use only u inside em expansion",
+          "scientific_values_changed": false,
+          "stage": "Stage1"
+        },
+        {
+          "error": "SITES maximal implied-window union differs from direct760 mask; assertion rejected before iid output",
+          "fix": "Keep raw iid C and exact Eu; give tight identity-free bounds for masked EC from committed Op. Earlier saved tables unchanged.",
+          "scientific_values_changed": false,
+          "stage": "Stage1 iid only"
+        },
+        {
+          "error": "Fixture else17 syntax rejected before entry",
+          "fix": "Insert token space",
+          "stage": "Stage4",
+          "values_changed": false
+        },
+        {
+          "error": "Wrong-sign mask fixture had equal aggregate opportunity bins",
+          "fix": "Move fixture across the fixed lag8/9 boundary; actual cell consumer must distinguish it",
+          "stage": "pre-Stage5 deep control",
+          "values_changed": false
+        },
+        {
+          "error": "Sealed state correctly rejected a newly appended preblock repair log",
+          "fix": "Explicitly reseal current repair counts before the deep audit; never use fixture defaults",
+          "stage": "pre-Stage5 deep control",
+          "values_changed": false
+        }
+      ],
+      "wrong_value_logic": []
+    },
+    "stages": [
+      "menu",
+      "pilot"
+    ],
+    "startup_stalls": [],
+    "status": "PASS"
+  },
+  "input_discovery_scope": "INPUT_SCOPE_QUALIFICATION.json"
+}

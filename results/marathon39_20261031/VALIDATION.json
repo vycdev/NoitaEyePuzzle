@@ -1,0 +1,59 @@
+{
+  "all_VERDICT_tables_rebuilt": true,
+  "all_originals_reencrypt_decode_independently": true,
+  "every_null_checked": true,
+  "nulls": 128,
+  "originals": 1344,
+  "physical_characters": 1380288,
+  "repairs": {
+    "bookkeeping": [
+      {
+        "fix": "Count negative paired differences as losses before the first instrument measurement",
+        "kind": "unexecuted sign adapter",
+        "stage": "pre-Stage5",
+        "values_changed": false
+      }
+    ],
+    "formatting": [],
+    "postblock_no_value": [],
+    "preblock_no_value": [
+      {
+        "error": "Duplicate u keyword rejected before any table or value was written",
+        "fix": "Use only u inside em expansion",
+        "scientific_values_changed": false,
+        "stage": "Stage1"
+      },
+      {
+        "error": "SITES maximal implied-window union differs from direct760 mask; assertion rejected before iid output",
+        "fix": "Keep raw iid C and exact Eu; give tight identity-free bounds for masked EC from committed Op. Earlier saved tables unchanged.",
+        "scientific_values_changed": false,
+        "stage": "Stage1 iid only"
+      },
+      {
+        "error": "Fixture else17 syntax rejected before entry",
+        "fix": "Insert token space",
+        "stage": "Stage4",
+        "values_changed": false
+      },
+      {
+        "error": "Wrong-sign mask fixture had equal aggregate opportunity bins",
+        "fix": "Move fixture across the fixed lag8/9 boundary; actual cell consumer must distinguish it",
+        "stage": "pre-Stage5 deep control",
+        "values_changed": false
+      },
+      {
+        "error": "Sealed state correctly rejected a newly appended preblock repair log",
+        "fix": "Explicitly reseal current repair counts before the deep audit; never use fixture defaults",
+        "stage": "pre-Stage5 deep control",
+        "values_changed": false
+      }
+    ],
+    "wrong_value_logic": []
+  },
+  "stages": [
+    "menu",
+    "pilot"
+  ],
+  "startup_stalls": [],
+  "status": "PASS"
+}

@@ -1,8 +1,38 @@
-On October 31, I compared equal labels between messages at different times using saved test messages.
-No readable text appeared, and no hidden key was fitted.
-A control fault prevented use of the final comparison.
-The separate audit found that one built design crossed the cutoff for returns on different letters.
-The next task is to repair the saved-message replay and check every output before any future Eye comparison.
+On October 31, I checked why matching symbols between messages might appear later after a split.
+The supplied counts were confirmed, but the proposed measure of later matches was too weak to support a dependable comparison.
+I compared three machine designs and took two into a fresh study of 256 sets of messages each.
+Both designs failed the required combination of five structural checks, so no larger follow-up study was started.
+No readable unknown text appeared, and the controls, replay checks and full results are recorded in Marathon 39.
+
+<!-- marathon39 step764 -->
+## Step764 — Marathon39 odd return periods
+
+|Date / Tier / ID|Hypothesis and frozen work|Result and scope|
+|---|---|---|
+|2026-10-31 / Tier1 /764-TWIN41_R6C3|Two41-cycles and one fixed site; X has20 sites in each. Use common algorithm. Nearest IM32-LONG_CYCLE;490-T3;IM34-PORTAL41; scoped-new=True.|KILLED by joint-floor loss;menu S256.0,Lc-0.0149501,J57/64;pilot J518/256,CM8/256 exact95[0.013586185897148498, 0.060644050871965824]; no Eye fit, family exclusion or score. [Report](MARATHON39_20261031.md).|
+|2026-10-31 / Tier1 /764-TWIN41_DIPOLE3|Same twin41 geometry and FIFO3 readers. At time t commit C o P_old o P_older^-1, with identity for blank P. Older is the action committed one step previously. Nearest 756-CONJUGATE_SAFE3;IM15-EC;490-T1; scoped-new=True.|NO_ELIGIBLE_ARM for this law;menu S240.0,Lc-0.000107644,J56/64; no Eye fit, family exclusion or score. [Report](MARATHON39_20261031.md).|
+|2026-10-31 / Tier1 /764-UNEQUAL43_39_R6C3|Use common algorithm with cycles43 and39 plus one fixed site; X sizes21 and19. Nearest TWIN41_R6C3 (this catalogue);490-T3;IM26-SF; scoped-new=False.|KILLED by joint-floor loss;menu S255.5,Lc-0.0333816,J56/64;pilot J516/256,CM5/256 exact95[0.006371420454805814, 0.04498832111637432]; no Eye fit, family exclusion or score. [Report](MARATHON39_20261031.md).|
+|2026-10-31 / Tier1 /764-GEOMETRIC_DARK32|C is one83-cycle, fixed independent reader bank X of A sites. Require every nonidentity action-support site z to avoid every reader under C^-j for j=0..31. Choose three disjoint legal swaps in each side of this dark set, U=C o P_a. If the required set is empty the constructor rejects, never substitutes identity. Nearest 490-T1;504 conveyor;756-LOCAL_DEFECT; scoped-new=True.|UNBUILT/UNTESTED;0 empirical coverage; no Eye fit, family exclusion or score. [Report](MARATHON39_20261031.md).|
+|2026-10-31 / Tier1 /764-TWO_BANK_DWELL31_10|State phase h modulo41 advances1. Reader is first A independent coordinates of C83 translated by phase0 for h<31 and phase1 otherwise. Exclude previous output by replacing any colliding reader with first unused coordinate. Apply C83 P_a with six arbitrary swaps after each output. Nearest IM15-PC;IM33-R_BATCH_SUM; scoped-new=True.|UNBUILT/UNTESTED;0 empirical coverage; no Eye fit, family exclusion or score. [Report](MARATHON39_20261031.md).|
+|2026-10-31 / Tier1 /764-DIELECTRIC_FIR32|q holds last32 letters, blank=-1. Scalar h=sum((j+1)^2*(q_j+1)) mod83. Emit D[(2a+h) mod83], with previous-label exclusion by first unused coordinate. Apply C83 P_a after each output and enqueue a. Nearest IM18-FA16;IM31-PIPE_ALT; scoped-new=True.|UNBUILT/UNTESTED;0 empirical coverage; no Eye fit, family exclusion or score. [Report](MARATHON39_20261031.md).|
+|2026-10-31 / Tier1 /764-TRANSPORTED_ANTIPULSE32|C83 and independent X; P_a has six within-side swaps. At input a apply U=C P_a C^32 P_old^-1 C^-32, old=FIFO32 head, blank identity. Guard the next bank by replacing previous-label collision with first unused coordinate; fixed readers otherwise. Nearest IM31-DARK_EXPOSURE;490-T1;548 PIPE; scoped-new=True.|UNBUILT/UNTESTED;0 empirical coverage; no Eye fit, family exclusion or score. [Report](MARATHON39_20261031.md).|
+|2026-10-31 / Tier1 /764-READER_DELAY32|Use unchanged R6 legal rail geometry with FIFO length32 in both reader sum and action commit. Blank action is C83. Nearest 548 PIPE_SUM;IM31-PIPE_SUM;582-RAIL; scoped-new=False.|UNBUILT/UNTESTED;0 empirical coverage; no Eye fit, family exclusion or score. [Report](MARATHON39_20261031.md).|
+|2026-10-31 / Tier1 /764-TWIN41_PAIR_ACTION|TWIN41_R6C3 except action P_a is P_(2 floor(a/2)); readers retain named a. Nearest 756-PAIR_ACTION;TWIN41_R6C3; scoped-new=False.|UNBUILT/UNTESTED;0 empirical coverage; no Eye fit, family exclusion or score. [Report](MARATHON39_20261031.md).|
+|2026-10-31 / Tier1 /764-TWIN41_PAIR_QUEUE|Use preceding paired action; reader FIFO stores floor(a/2) and hence shifts by those ranks plus1; action FIFO retains the letter class. Nearest 756-PAIR_QUEUE;TWIN41_PAIR_ACTION; scoped-new=False.|UNBUILT/UNTESTED;0 empirical coverage; no Eye fit, family exclusion or score. [Report](MARATHON39_20261031.md).|
+|2026-10-31 / Tier1 /764-ODD_ORBIT_PORTAL47_35|Use common algorithm with cycles47 and35 plus one fixed site; X sizes23 and17. Nearest IM26-SF;TWIN41_R6C3; scoped-new=False.|UNBUILT/UNTESTED;0 empirical coverage; no Eye fit, family exclusion or score. [Report](MARATHON39_20261031.md).|
+|2026-10-31 / Tier1 /764-CANCEL_QUEUE_ENDPOINT3|TWIN41_DIPOLE3 but reader shift is newest queued rank minus oldest queued rank modulo40, blanks contribute0. Nearest IM31-PIPE_ENDPOINT;TWIN41_DIPOLE3; scoped-new=False.|UNBUILT/UNTESTED;0 empirical coverage; no Eye fit, family exclusion or score. [Report](MARATHON39_20261031.md).|
+|2026-10-31 / Tier1 /764-descriptive|Confirm exposed cross-body counts and correct diagonal self-count only.|Confirmed;Lc0.139058998,86/66;LC_WEAK;+10% shift/SD .433/.597;0 Eye-test credit; [Report](MARATHON39_20261031.md).|
+|2026-10-31 / Tier1 /764-iid|Exact no-double fork-tree expectation and256 iid controls.|LATE_DESCRIPTIVE;adjacent/fork covariance remains afteru;direct masked-pair identities absent from four allowed receipts, bounded rather than invented; [Report](MARATHON39_20261031.md).|
+|2026-10-31 / Tier1 /764-strata|Saved matched b/within strata, source-light wording and support gaps.|REPORT_ONLY;9,216 saved originals, no extrapolation; [Report](MARATHON39_20261031.md).|
+|2026-10-31 / Tier1 /764-controls|Pinned759/760 replay;full sealed-row labels, faulty consumers, independent channel/physical/slow/BFS/seed/rebuild.|PASS;all11 labels;GAP_KILL demoted onR6 w2; [Report](MARATHON39_20261031.md).|
+|2026-10-31 / Tier1 /764-pilot|256 fresh paired EN/FI sources per arm,64 matched own nulls, frozen kills.|KILLED both;J5 18/16 versusK0 41;no main/power, no readable unknown text; [Report](MARATHON39_20261031.md).|
+|2026-10-31 / Tier1 /764-delivery|Independent validation, canonical rebuilds, repair/watchdog inventory, ledger/map/artifact/commit/push.|Validation PASS;STARTUP_STALL0;checks/commit receipts at delivery; [Report](MARATHON39_20261031.md).|
+|2026-10-31 / Tier1 /764-U1-ODD_KERNEL|Derive an unequal-clock return kernel for the frozen odd-cycle machine, separating read-bank geometry from source equalities before drawing another cohort. Nearest 490-T1;764-TWIN41_R6C3.|UNBUILT/UNTESTED;25min;subjective plausibility0.85;cheapness×plausibility2.04;0 credit.|
+|2026-10-31 / Tier1 /764-U2-PASSAGE_LOSS|Attribute the saved odd-cycle joint-floor loss to settling length, exact passage endpoints and noncommuting-map support, without new draws or key choice. Nearest 198;759;764 pilot.|UNBUILT/UNTESTED;30min;subjective plausibility0.8;cheapness×plausibility1.6;0 credit.|
+|2026-10-31 / Tier1 /764-U3-LC_PRECISION|Derive a block-dependent variance estimate for Lc and compare it with the saved insertion fixture, keeping every exposed Eye number descriptive. Nearest 760 reliability;764 LC_WEAK.|UNBUILT/UNTESTED;20min;subjective plausibility0.5;cheapness×plausibility1.5;0 credit.|
+|2026-10-31 / Tier1 /764-U4-DARK_CAPACITY|Prove whether a finite-context moving independent bank can evade the static32-step dark-support capacity bound while preserving fixed relabelling. Nearest 764-GEOMETRIC_DARK32;548.|UNBUILT/UNTESTED;30min;subjective plausibility0.55;cheapness×plausibility1.1;0 credit.|
+|2026-10-31 / Tier1 /764-U5-ANTIPULSE_COVARIANCE|Prove or refute phase-free covariance for the unbuilt transported inverse pulse on prime-size state witnesses before any language cohort. Nearest 764-TRANSPORTED_ANTIPULSE32;198.|UNBUILT/UNTESTED;60min;subjective plausibility0.35;cheapness×plausibility0.35;0 credit.|
+
 
 ## Step760 — cross-body unequal-clock surface
 
@@ -17994,3 +18024,15 @@ Step753 measured the fourth-letter discovery wall on anonymous synthetic packets
 |Sound discovery method screen|1|NOT_BUILT|Weight0; no Eye run/gate credit|results/low_density_discovery_20261031/|
 
 NEXT: During the five-step discovery rest, prove and benchmark set-based tautology checks on fixed synthetic clause streams, without discovery runs.
+
+
+<!-- folded step762_IDEAS_ROWS.md sha256=51fa6aba129f1f1bed565b40c3928093a18b40ad02a2fdfbaa1b760ff43815fa -->
+The closure fence retained all 83 base sites, and every supplied construction count reproduced. No readable Eye text appeared; the fresh paired corner comparison was unresolved, so it gives no scoreboard move.
+
+|Tier 1 row|Hypothesis and expected observation|Test|Result|Numerical line|
+|---|---|---|---|---|
+|762-T1-A|The deck-plus-reader corner edge survives without added early closure ties.|3,072 paired F4(2) sources and 1,024 own nulls per arm; unchanged 759 CM.|UNCLEAR: FENCE_UNRESOLVED|K0 6/3,072, R_6_3 9/3,072; n10/n01=9/6; p_R=.303619, p_K=.849121, p_N=.125; nulls 0/1,024 each.|
+|762-T1-B|Saved 759 corner differences depend on the first bin.|CM/NOBIN discordances by book, language and source size, with exact intervals.|UNCLEAR: descriptive|Bin-1 passes 45/1,194; NOBIN 43/35; floors plus S2 174/123, all confirmed.|
+|762-T1-C|Alternative dials and K0_LOW change conditional corner rates.|Frozen report-only cells; no label input.|UNCLEAR: descriptive|K0 F4(1)/(3)=4/768 and 0/768; R_6_3 F4(3)=13/768; K0_LOW fenced/unfenced=0/1,024 and 1/1,024.|
+
+Report: [FIRST_BIN_FENCE_20261031](../FIRST_BIN_FENCE_20261031.md). The lead alone applies the frozen scoreboard after review; no move follows this label. No key bits, cipher SIGNAL or recovery-gate credit.

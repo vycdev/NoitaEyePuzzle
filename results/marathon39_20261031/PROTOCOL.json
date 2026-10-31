@@ -1,0 +1,112 @@
+{
+  "CM": {
+    "J_inclusive": [
+      100,
+      122
+    ],
+    "M_bound": null,
+    "R_inclusive": [
+      327,
+      399
+    ],
+    "S2_inclusive": [
+      45,
+      95
+    ],
+    "bin1_max": 6,
+    "bin2_min": 8,
+    "closure_unknown_cannot_pass": true,
+    "floors": {
+      "closures": 69,
+      "extras": 13,
+      "noncommuting": 119,
+      "passages": 18,
+      "triangle_agreements": 25
+    },
+    "triangle_failures": 0,
+    "zero_doubles": true
+  },
+  "Lc": "r(d2-12,lag33+)-r(d2-12,lag1-32); posthoc, no verdict exceptSURFACE_ONLY",
+  "caps_minutes": [
+    20,
+    30,
+    25,
+    20,
+    20,
+    25,
+    45,
+    25
+  ],
+  "delivery_minutes": 25,
+  "exposed": [
+    "EYE_CROSS all35cell C/Op/E/A",
+    "sites",
+    "map",
+    "bins",
+    "S2",
+    "b",
+    "within132"
+  ],
+  "instrument": "paired exactsignp<.01 both R6 passes bin1<=6 more often and R6 Lc>K0 on pilot sources",
+  "kills": {
+    "BAND_KILL": "medianS2 outside45..95",
+    "FLOOR_KILL": "J5 < halfK0 with exactpairedp<.01",
+    "GAP_KILL": "Eye Omega two-sided placement<=.02",
+    "MAP_KILL": "paired medianJ >10 belowK0",
+    "NO_DOUBLE_KILL": "any double"
+  },
+  "labels": [
+    "FAILED_CONTROL",
+    "INCOMPLETE",
+    "INSTRUMENT_WEAK",
+    "NO_ELIGIBLE_ARM",
+    "KILLED",
+    "NULL_REACHES",
+    "UNPOWERED_COHORT",
+    "CANDIDATE",
+    "PARTIAL",
+    "SURFACE_ONLY",
+    "NONE"
+  ],
+  "main": {
+    "n": 2048,
+    "ownnull": 1024,
+    "shrink": [
+      "one cell only",
+      "1536 originals /768 nulls"
+    ],
+    "under1536": "INCOMPLETE",
+    "unstarted": "NOT_RUN"
+  },
+  "menu": {
+    "measure": [
+      "TWIN41_R6C3",
+      "TWIN41_DIPOLE3",
+      "UNEQUAL43_39_R6C3"
+    ],
+    "n": 64,
+    "rule": "Eligible only zero doubles and map detected. Rank first medianS2 in45..95 AND medianLc above paired K0 andR6; then same S2 with no Lc gain, flagged. Highest joint floors, ties fewest added bits; stable catalogue order."
+  },
+  "namespace": 764000000,
+  "pilot": {
+    "baselines": [
+      "K0",
+      "R_6_3"
+    ],
+    "n": 256,
+    "ownnull": 64
+  },
+  "posthoc": [
+    "Lc and32lag split",
+    "u",
+    "all laws",
+    "E8 window",
+    "CM bands andfivefloors",
+    "map andsites plaintext-equality assumption"
+  ],
+  "power": "Actualfinalizer, plausible couplings, necessary cap exact >=7 favourable discordances; at3% CM >=.80 forPARTIAL elseUNPOWERED_COHORT, still census; report2%, R6.015 K0/null.001.",
+  "raw_Eye_reads": 0,
+  "source": "Unedited759 w2 generator, balanced EN/FI; public books. All sources/fresh keys trial >=764000000.",
+  "start_utc": "2026-10-31T06:16:02+00:00",
+  "surface": "unedited frozen760 geometry/counts/node-pair/lag/M, N876; u=(876*p2-1)/875, Eu=Op*u. Exact mask report-only."
+}
