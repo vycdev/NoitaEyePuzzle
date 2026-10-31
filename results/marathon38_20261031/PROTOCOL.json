@@ -1,0 +1,102 @@
+{
+  "delivery_reserve": 1500,
+  "exposed": {
+    "CM": "752 frozen five floors + no doubles +S2[45,95]+bin1<=6+bin2>=8+R[327,399]+J[100,122]",
+    "E8": 0.227,
+    "Omega": [
+      60,
+      72,
+      0.45454545454545453
+    ],
+    "S2": [
+      66,
+      1152
+    ],
+    "T": [
+      363,
+      111,
+      252
+    ],
+    "lengths": [
+      98,
+      102,
+      117,
+      101,
+      136,
+      123,
+      118,
+      119,
+      113
+    ],
+    "openings": [
+      24,
+      24,
+      24,
+      5,
+      9,
+      5,
+      20,
+      20,
+      20
+    ],
+    "raw_bins": [
+      4,
+      11,
+      17,
+      34,
+      17
+    ]
+  },
+  "kill_rules": {
+    "BAND": "medianS2 outside inclusive45..95",
+    "FLOOR": "J5<halfK0 exact paired p<.01",
+    "GAP": "Eye Omega two-sided placement<=.02",
+    "MAP": "paired medianJ<K0 by more10",
+    "NO_DOUBLE": "any double"
+  },
+  "menu_candidates": [
+    "EDGE_RECOIL3",
+    "CONJUGATE_SAFE3",
+    "SLIDING_COMM3"
+  ],
+  "menu_rule": "Audit full-size legality first, then prime toy checks, then64 strictR0 paired32EN32FI blocks per candidate; keep medianS2 45..95 and bin5..8>1..4, no doubles and detected map, rank by joint floors then fewest added key bits; at most3. If empty NO_ELIGIBLE_ARM and outputs.",
+  "namespace": 756000000,
+  "posthoc": [
+    "Every new law and ranking",
+    "event count",
+    "cluster statistic",
+    "E8 window supplied after published evidence"
+  ],
+  "repair_budget": {
+    "formatting": 3,
+    "postblock_no_value": 2,
+    "wrong_value_logic": 2
+  },
+  "scoreboard": "Lead review only: CANDIDATE family+3 Heavy-2 largestother-1; PARTIAL family+1 Heavy-1; NONE only instrumentOK Heavy+1 Unknown-1; others0; no key bits.",
+  "source": "750 Gibbs books/logp and map/opening equalities, plus task-required inequalities at all83 published sites; no new source law or text chosen by cipher values; strictR0 distinct from750 R0(no forced ties).",
+  "stage1_report_only": true,
+  "stage_limits_seconds": [
+    1200,
+    1800,
+    1800,
+    1500,
+    1500,
+    1800,
+    2700
+  ],
+  "start": "2026-10-31T02:55:34+00:00",
+  "time_limit": 14400,
+  "verdicts": [
+    "FAILED_CONTROL",
+    "INCOMPLETE",
+    "INSTRUMENT_WEAK",
+    "NO_ELIGIBLE_ARM",
+    "KILLED",
+    "NULL_REACHES",
+    "UNPOWERED_COHORT",
+    "CANDIDATE",
+    "PARTIAL",
+    "RETURNS_ONLY",
+    "NONE"
+  ]
+}

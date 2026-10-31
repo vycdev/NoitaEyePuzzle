@@ -1,0 +1,8 @@
+'use strict';
+const fs=require('fs'),M=require('./machines756.cjs'),out=process.argv[2],rows=[],audit=[],ids=M.ids;
+function core(n,t){return{deck:require('../eye_map_source_20261030/generated/closure/constructions599.cjs').shuffle(ids(n),M.rng('auditdeck',t,n))};}
+// Binding order: full-size constructor/codec audit before prime toy enumeration.
+let nativeChars=0,toyChars=0;
+for(const id of M.LAWS)for(const A of[27,30])for(let z=0;z<4;z++){let t=756010000+z,k=M.key(id,core(83,t),A,t),r=M.rng('auditword',id,A,z),w=ids(137).map(()=>r.below(A)),enc=M.codec(k,w),dec=M.codec(k,enc.out,true);if(!M.same(w,dec.out)||enc.out.some((v,i)=>i&&v===enc.out[i-1]))throw Error('native legality '+id);if(new Set(k.deck).size!==83||k.P.some(p=>!M.same([...p].sort((a,b)=>a-b),ids(83))))throw Error('perm');audit.push({id,A,z,constructor:true,roundtrip:true,no_doubles:true});nativeChars+=w.length;rows.push({trial:t,id,machine:id,control:false,pt:[w],S:[enc.out],key:k,guards:enc.guards,selected_guards:enc.selected_guards});}
+for(const n of[7,11,17])for(const id of M.LAWS){const A=2,t=756020000+n,k=M.key(id,core(n,t),A,t,n);let checks=0;for(let u=0;u<512;u++){let w=ids(9).map(i=>(u>>i)&1),s=M.codec(k,w).out;if(!M.same(w,M.codec(k,s,true).out)||s.some((v,i)=>i&&v===s[i-1]))throw Error('prime '+id);checks++;toyChars+=w.length;}audit.push({id,N:n,A,words:checks,no_doubles:true,roundtrip:true});}
+fs.writeFileSync(out,JSON.stringify({status:'PASS',full_size_first:true,native_cases:88,native_characters:nativeChars,prime_words:33*512,prime_characters:toyChars,audit},null,2)+'\n');fs.writeFileSync(out+'.packets.jsonl',rows.map(x=>JSON.stringify(x)).join('\n')+'\n');

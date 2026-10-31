@@ -1,0 +1,54 @@
+{
+  "baseline_reference_only": true,
+  "decisions": [
+    {
+      "S2": 22.0,
+      "arm": "EDGE_RECOIL3",
+      "bins": [
+        3.0,
+        2.0,
+        4.0,
+        9.0,
+        18.0
+      ],
+      "doubles": 0,
+      "eligible": false,
+      "joint": 0,
+      "map_detected": 64
+    },
+    {
+      "S2": 20.0,
+      "arm": "CONJUGATE_SAFE3",
+      "bins": [
+        1.5,
+        3.0,
+        5.0,
+        9.0,
+        15.0
+      ],
+      "doubles": 0,
+      "eligible": false,
+      "joint": 5,
+      "map_detected": 64
+    },
+    {
+      "S2": 24.0,
+      "arm": "SLIDING_COMM3",
+      "bins": [
+        1.0,
+        2.0,
+        5.5,
+        11.0,
+        18.0
+      ],
+      "doubles": 0,
+      "eligible": false,
+      "joint": 5,
+      "map_detected": 64
+    }
+  ],
+  "label": "NO_ELIGIBLE_ARM",
+  "own_null_not_run": true,
+  "rule": "Audit full-size legality first, then prime toy checks, then64 strictR0 paired32EN32FI blocks per candidate; keep medianS2 45..95 and bin5..8>1..4, no doubles and detected map, rank by joint floors then fewest added key bits; at most3. If empty NO_ELIGIBLE_ARM and outputs.",
+  "selected": []
+}
