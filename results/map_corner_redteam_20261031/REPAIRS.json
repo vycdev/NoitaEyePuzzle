@@ -1,0 +1,61 @@
+{
+  "bookkeeping": [
+    {
+      "correction": "Use JSON string keys at graph output; all histogram counts identical",
+      "issue": "Integer class-histogram keys compare in numeric order before serialization and string order after"
+    },
+    {
+      "correction": "Direct awk/perl task-local edits; no scientific value produced",
+      "issue": "Two sed edit commands rejected malformed append syntax"
+    }
+  ],
+  "formatting": [
+    {
+      "after_sha256": "cfa3f407a53acba4e5ed9b4d8c5f71b933edfcbc6d02d8cc7bff785a2590f33b",
+      "before_sha256": "95542fa9b70bf8ca9e5624462c6bb343d605a88f4109ac160cce542adb47e4e8",
+      "kind": "formatting",
+      "post_first_stage2": true,
+      "reason": "Perl wide-character narrative edit double-encoded existing non-ASCII report strings before first report output; restore UTF8. All frozen science files and measured values unchanged.",
+      "values_changed": false
+    }
+  ],
+  "post_stage2_counts": {
+    "formatting": 1,
+    "no_value": 0,
+    "wrong_value": 1
+  },
+  "post_stage2_no_value": [],
+  "post_stage2_wrong_value": [
+    {
+      "fresh_redraw_required": true,
+      "kind": "logic",
+      "own_child_stop": "Direct kill syscall sandbox-denied; own tool-session interrupt terminated supervisor and worker with KeyboardInterrupt traces. No other process touched.",
+      "post_first_stage2": true,
+      "reason": "Initial dial-after-main mutant only compared configuration hashes; replace it with a wrong post-main CM-maximizing selector on serialized rows and a real frozen-dial validation consumer. Also rehearse pilot-pooling through the actual validator stage contract.",
+      "repair_budget_used": 1,
+      "replacement_main_base": 759700000,
+      "replacement_pilot_base": 759500000,
+      "retired": "generated/retired_control_attempt/ contains initial full pilot and interrupted partial main, preserved and never pooled",
+      "scientific_measurement_error_found": false
+    }
+  ],
+  "preblock_no_value": [
+    {
+      "correction": "Serialize exact target path before launch; no values",
+      "issue": "Watchdog command generated a target variable inside child code instead of serializing its path"
+    },
+    {
+      "correction": "Reject unmatched null trials; fixture rerun before firstStage2 block",
+      "issue": "Unmatched-null fixture exposed missing hard cardinality assertion in join"
+    }
+  ],
+  "preblock_wrong_scope": [
+    {
+      "correction": "SITES-only filter; all source/cipher/counter measurements identical; no752 fault; no draws existed",
+      "issue": "Initial SITES w0/w4 summary pooled report-only PERMUTED packets",
+      "receipt": "SCREEN_READING_CORRECTED.json",
+      "stage": "Stage0 screen reducer"
+    }
+  ],
+  "total_conservative_logic_corrections": 2
+}

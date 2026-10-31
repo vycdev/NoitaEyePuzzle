@@ -1,0 +1,80 @@
+{
+  "binding_power": 0.944,
+  "cohorts": [
+    {
+      "binding": true,
+      "exact95": [
+        0.9330048128634838,
+        0.9536693914267826
+      ],
+      "factor": 1.0,
+      "labels": {
+        "EDGE_FAILS": 1,
+        "EDGE_REPLICATES": 1888,
+        "EDGE_SHRINKS": 111
+      },
+      "null_rate": 0.0,
+      "power": 0.944
+    },
+    {
+      "binding": false,
+      "exact95": [
+        0.3340040199897549,
+        0.3764219434181022
+      ],
+      "factor": 0.5,
+      "labels": {
+        "EDGE_FAILS": 286,
+        "EDGE_REPLICATES": 710,
+        "EDGE_SHRINKS": 1004
+      },
+      "null_rate": 0.0,
+      "power": 0.355
+    },
+    {
+      "binding": false,
+      "exact95": [
+        0.7498916554303366,
+        0.7873164685103547
+      ],
+      "factor": 1.0,
+      "labels": {
+        "EDGE_FAILS": 5,
+        "EDGE_REPLICATES": 1538,
+        "EDGE_SHRINKS": 457
+      },
+      "null_rate": 0.001,
+      "power": 0.769
+    }
+  ],
+  "coupling": "independent, binding",
+  "necessary_caps": [
+    {
+      "cap": 0.9999787979680097,
+      "comparison": "R63:K0w2",
+      "n": 1536,
+      "necessary_favourable": 7
+    },
+    {
+      "cap": 0.9449834086297652,
+      "comparison": "R63:ownnull",
+      "n": 768,
+      "necessary_favourable": 7
+    }
+  ],
+  "owner_checks": {
+    "context_expected": 23.1936,
+    "half_rate_null_at_least7": 0.36122943226785964,
+    "null_at_least7": 0.9441214992684183,
+    "null_matched_expected": 11.5968,
+    "paired_powers_vs_K0w1_counts": {
+      "0.8": 0.9983020869825819,
+      "12": 0.27289549202631963,
+      "4": 0.9264118774065018,
+      "8": 0.6113000171958011
+    }
+  },
+  "powered": true,
+  "rate_source": "75231/2048,1/2048,null0/1024;K0w1.002 is planning-only and irrelevant to replication power",
+  "reps": 2000
+}

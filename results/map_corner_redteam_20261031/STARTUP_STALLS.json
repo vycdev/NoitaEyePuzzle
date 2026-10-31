@@ -1,0 +1,26 @@
+{
+  "logged_startup_stalls": 2,
+  "no_value_interruptions": 2,
+  "qualification": "Two initial setup interruptions lack certified CPU/wall measurements; no zero scientific outcomes substituted. All subsequent study children use direct-child proc_pid_rusage90s watchdog, at most2 relaunches.",
+  "qualified_low_CPU_at90s": 0,
+  "rows": [
+    {
+      "cpu_seconds": null,
+      "event": "STARTUP_STALL",
+      "helper": "apply_patch tool session7",
+      "phase": "setup",
+      "qualification": "Unmeasured tool helper produced no file; tool session terminated. The90second/CPU test could not be certified.",
+      "values_produced": false,
+      "wall_seconds": null
+    },
+    {
+      "cpu_seconds": null,
+      "event": "STARTUP_STALL",
+      "helper": "first zsh Python inspect session21792",
+      "phase": "setup",
+      "qualification": "Interrupted early via own tool session; ps CPU query sandbox-denied. This was a watchdog-policy deviation, not a measured<1CPU/90s stall.",
+      "values_produced": false,
+      "wall_seconds": null
+    }
+  ]
+}

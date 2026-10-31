@@ -1,0 +1,89 @@
+{
+  "all_detected": true,
+  "faults": [
+    {
+      "fault": false,
+      "good": true,
+      "name": "exclusive45"
+    },
+    {
+      "fault": true,
+      "good": false,
+      "name": "one_sided_map"
+    },
+    {
+      "fault": true,
+      "good": false,
+      "name": "bins_as_rates"
+    },
+    {
+      "fault": false,
+      "good": true,
+      "name": "unmatched_null"
+    },
+    {
+      "fault": {
+        "cells_00_01_10_11": [
+          108,
+          0,
+          0,
+          20
+        ],
+        "losses": 0,
+        "n": 128,
+        "p": 1.0,
+        "reverse_p": 1.0,
+        "wins": 0
+      },
+      "good": {
+        "cells_00_01_10_11": [
+          88,
+          20,
+          20,
+          0
+        ],
+        "losses": 20,
+        "n": 128,
+        "p": 0.5626853438097896,
+        "reverse_p": 0.5626853438097896,
+        "wins": 20
+      },
+      "name": "wrong_trial_K0w1"
+    },
+    {
+      "fault": true,
+      "good": false,
+      "name": "pilot_pooling"
+    },
+    {
+      "fault": [
+        31,
+        13,
+        10,
+        20,
+        19
+      ],
+      "good": [
+        14,
+        13,
+        10,
+        20,
+        19
+      ],
+      "name": "duplicate_tree_events",
+      "serialized_fixture_hash": "ba52efe22872e2a053ffcdc112db7509acbdfe1ca251337550e26c6f2cda3434"
+    },
+    {
+      "fault": {
+        "accepted": false,
+        "selected": 2
+      },
+      "good": {
+        "accepted": true,
+        "selected": 1
+      },
+      "name": "dial_after_main",
+      "serialized_rows_hash": "6141fa63e64951b70c1e93f35f55e2c6cc06f06e6ab877bc113f2d678f89921a"
+    }
+  ]
+}

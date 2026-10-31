@@ -1,0 +1,75 @@
+{
+  "actual": {
+    "K0_w1": 1536,
+    "K0_w1_NULL": 512,
+    "K0_w2": 1536,
+    "K0_w3": 512,
+    "R_6_3_w1": 512,
+    "R_6_3_w2": 1536,
+    "R_6_3_w2_NULL": 768,
+    "R_6_3_w3": 512
+  },
+  "completion_flag_source": "actual serialized main cohort, not fixture defaults",
+  "control_receipts": {
+    "CLOSURE.json": "b93d2785af974702a22b8610aa3ce1c24ff9ac3b2e55309a777ee9cb1a6003f4",
+    "FAULTY_CONSUMERS.json": "bb4687fb7848d66fe8a31ac92dcc625988250d4177cbd82d43aad024134a9365",
+    "FINALIZER_REHEARSAL.json": "c31a67c69cb7ca796c0861b2f47b41b44dfe59a4502f26e02e877f97acd48588",
+    "PREPILOT_REBUILD.json": "a03b77f81607573b08ac735f5ba16333b49d4e3b4f89f8c7f5ecfb217ad2f9d2",
+    "SAVED_DISCREPANCIES.json": "7483712b7b4d582940fe9a75998fee51200f2a10f91105fff41990b53e7df9fa",
+    "SAVED_PHYSICAL.json": "a620d9dcc8fa798974c96b3f441fc8c53d141043fc88a41438455108d690afb0",
+    "SOURCE_COMPARISON.json": "8cfce3362bdc623d7e415048c7b45ed7a139d3715b2751a8524bf73feb8fed31",
+    "generated/prepilot_pipeline.json": "57e87e29530363778d851e17388d891bb3527ee2d98f338d0ab574cdad1f8dbd"
+  },
+  "exact_trial_sets_and_language_quotas": true,
+  "expected": {
+    "K0_w1": 1536,
+    "K0_w1_NULL": 512,
+    "K0_w2": 1536,
+    "K0_w3": 512,
+    "R_6_3_w1": 512,
+    "R_6_3_w2": 1536,
+    "R_6_3_w2_NULL": 768,
+    "R_6_3_w3": 512
+  },
+  "labels": {
+    "own_dial": "OWN_DIAL_CONTEXT",
+    "replication": "EDGE_REPLICATES"
+  },
+  "ledger_sha256": "dfe1116b46919f2d50c57768c01d81debdb9c19cd92bc6e4adfb3841757d3a17",
+  "post_stage2_repairs": [
+    {
+      "fresh_redraw_required": true,
+      "kind": "logic",
+      "own_child_stop": "Direct kill syscall sandbox-denied; own tool-session interrupt terminated supervisor and worker with KeyboardInterrupt traces. No other process touched.",
+      "post_first_stage2": true,
+      "reason": "Initial dial-after-main mutant only compared configuration hashes; replace it with a wrong post-main CM-maximizing selector on serialized rows and a real frozen-dial validation consumer. Also rehearse pilot-pooling through the actual validator stage contract.",
+      "repair_budget_used": 1,
+      "replacement_main_base": 759700000,
+      "replacement_pilot_base": 759500000,
+      "retired": "generated/retired_control_attempt/ contains initial full pilot and interrupted partial main, preserved and never pooled",
+      "scientific_measurement_error_found": false
+    },
+    {
+      "after_sha256": "cfa3f407a53acba4e5ed9b4d8c5f71b933edfcbc6d02d8cc7bff785a2590f33b",
+      "before_sha256": "95542fa9b70bf8ca9e5624462c6bb343d605a88f4109ac160cce542adb47e4e8",
+      "kind": "formatting",
+      "post_first_stage2": true,
+      "reason": "Perl wide-character narrative edit double-encoded existing non-ASCII report strings before first report output; restore UTF8. All frozen science files and measured values unchanged.",
+      "values_changed": false
+    }
+  ],
+  "provisional_labels_identical": true,
+  "state": {
+    "complete": true,
+    "controls_done": true,
+    "formatting_repairs": 1,
+    "instrument": true,
+    "logic_repairs": 2,
+    "no_value_repairs": 0,
+    "numeric_fault": false,
+    "powered": true,
+    "preblock_logic_corrections": 1,
+    "preblock_no_value_fixes": 2,
+    "rebuild_differs": false
+  }
+}
