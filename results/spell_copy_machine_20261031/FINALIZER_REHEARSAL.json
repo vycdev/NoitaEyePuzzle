@@ -1,0 +1,55 @@
+{
+  "faulty_consumers": [
+    {
+      "name": "row dropped",
+      "rejected": true
+    },
+    {
+      "name": "row order swapped",
+      "rejected": true
+    },
+    {
+      "name": "family assigned after study",
+      "rejected": true
+    },
+    {
+      "name": "missing failure proof",
+      "rejected": true
+    }
+  ],
+  "fixtures": [
+    {
+      "actual": "NO_ENCODER",
+      "expected": "NO_ENCODER",
+      "ledger_hash": "e19944eaace399e59e5666a4f26f5a15b54f90d8fd5511a11724594542fbc748",
+      "render_hash": "afcea0ac2bf587724607d9dd3d5ee87db8231b691bb9f4f92b5f3c5ccceb1784",
+      "row_count": 6,
+      "row_hash": "3b5c63964e69b07cd062e2c2a1fd58db4351f5d493ede03aa3f9c157b245de2c"
+    },
+    {
+      "actual": "FAILED_CONTROL",
+      "expected": "FAILED_CONTROL",
+      "ledger_hash": "eed0e2824d05fde32fd69b9abecce2f8b19655a4e7c9d1bd802f629607930012",
+      "render_hash": "21b2d55485c40b472571e9c83dc3783cede356b1b1431a71771bc98eb6c1ed2a",
+      "row_count": 6,
+      "row_hash": "3b5c63964e69b07cd062e2c2a1fd58db4351f5d493ede03aa3f9c157b245de2c"
+    },
+    {
+      "actual": "INCOMPLETE",
+      "expected": "INCOMPLETE",
+      "ledger_hash": "702ab03ced8d0cb92526bd42aed2ba10ad8ac0cf123ae44af6f541aadf0396cf",
+      "render_hash": "223a1f2777a1b37834018cdd03a49d6aaa896e152bf554d658c31ffcdf174a16",
+      "row_count": 6,
+      "row_hash": "3b5c63964e69b07cd062e2c2a1fd58db4351f5d493ede03aa3f9c157b245de2c"
+    },
+    {
+      "actual": "CONTINUE_STAGE3",
+      "expected": "CONTINUE_STAGE3",
+      "fixture_only": true,
+      "row_hash": "505c8c661f952ca4a8163ba880a324a18b3b3ed0a513e211cfe50627455b0399"
+    }
+  ],
+  "frozen_row_order": "GREEK3 EN/FI; DIVIDE4 EN/FI; COPYWORD EN/FI",
+  "passed": true,
+  "scope": "Actual structural row adapter -> sealed-ledger first-match finalizer -> renderer, before any candidate evaluation. Statistical label ladder is not reached on NO_ENCODER; no fixture is represented as a cohort."
+}

@@ -1,0 +1,80 @@
+{
+  "absent_actions_rejected": true,
+  "all_five_verdict_objects_rebuilt": [
+    {
+      "canonical_equal": true,
+      "name": "ACTION_CONTRACTS.json",
+      "sha256": "91f50fc8020110024d1d48199006fae6555c81643a046eab2dffa90109cdbd3e"
+    },
+    {
+      "canonical_equal": true,
+      "name": "PROOFS.json",
+      "sha256": "4c85432a984663a12ca3b509958d6611afbd9265c77cd52432d4d7e4aa81bb7a"
+    },
+    {
+      "canonical_equal": true,
+      "name": "MACHINE_FREEZE.json",
+      "sha256": "52918f5567a9e18f8556b3ee918f8d7ba1fbff8626870cd079587d2f5952e52a"
+    },
+    {
+      "canonical_equal": true,
+      "name": "STRUCTURAL_CENSUS.json",
+      "sha256": "2d8e77fc094ecc5d391f590260bd5d3c83f6204b80a38b9afb9b2b9cb334b1fe"
+    },
+    {
+      "canonical_equal": true,
+      "name": "NOT_RUN_CELLS.json",
+      "sha256": "d465ab5775ae8848ddb1651cd002fdad3f92e568b98aa899181362b947ab6a55"
+    }
+  ],
+  "all_fresh_corners": "NOT_RUN_NO_ENCODER",
+  "all_input_pins_unchanged": true,
+  "all_original_reference_packets_reencrypted_and_decoded": 16,
+  "bulk_rebuild_equal": true,
+  "depth5_aliases_checked": true,
+  "dropped_trials": [],
+  "independent_candidate_arithmetic": true,
+  "input_row_count_asserted_first": true,
+  "null_replay": "NOT_RUN_NO_ENCODER",
+  "passed": true,
+  "posthoc_choices": "Action idea and inherited target cards follow owner Eye exposure. No key law, source selection or statistical rule was tuned against a new cipher sample.",
+  "quota": {
+    "('COPYWORD', 'en')": 64,
+    "('COPYWORD', 'fi')": 64,
+    "('DIVIDE4', 'en')": 64,
+    "('DIVIDE4', 'fi')": 64,
+    "('GREEK3', 'en')": 64,
+    "('GREEK3', 'fi')": 64
+  },
+  "reference_characters": 16432,
+  "reference_trials": 8,
+  "repairs": {
+    "bookkeeping": [],
+    "dropped_trials": [],
+    "formatting": [],
+    "logic": [],
+    "no_value": [
+      {
+        "issue": "Independent validator expected three distinct initial GREEK3 traces, but ALPHA and DRAW both read the same initial deck head. The actual census already correctly stored two. Changed the validator expectation from three to two.",
+        "measured_values_changed": false,
+        "number": 1,
+        "repair_kind": "validation assertion, no cipher/study cohort exists",
+        "unchanged_pins": {
+          "ACTION_CONTRACTS.json": "91f50fc8020110024d1d48199006fae6555c81643a046eab2dffa90109cdbd3e",
+          "MACHINE_FREEZE.json": "52918f5567a9e18f8556b3ee918f8d7ba1fbff8626870cd079587d2f5952e52a",
+          "NOT_RUN_CELLS.json": "d465ab5775ae8848ddb1651cd002fdad3f92e568b98aa899181362b947ab6a55",
+          "PROOFS.json": "4c85432a984663a12ca3b509958d6611afbd9265c77cd52432d4d7e4aa81bb7a",
+          "STRUCTURAL_CENSUS.json": "2d8e77fc094ecc5d391f590260bd5d3c83f6204b80a38b9afb9b2b9cb334b1fe",
+          "generated/candidate_census.json": "12db4a45ee38d53530a63dec9f1d0ac67f3251791acadd1837aed54cc530fa2f"
+        }
+      }
+    ],
+    "precohort_no_value": []
+  },
+  "rows": 384,
+  "source_replay_sha256": "03bd62b5fe9fe2d7bf22e65912b31ba6fe1d019b619540087669a548a2eddbc9",
+  "source_rng_regenerated": true,
+  "startup_stalls": 0,
+  "supplementary_contract_cases": 104400,
+  "supplementary_zero_stutters": 41703
+}

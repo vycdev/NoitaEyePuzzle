@@ -1,0 +1,113 @@
+{
+  "S2": "Undefined for an invalid encoder; no cipher draws or class-count claims.",
+  "arithmetic": {
+    "27": {
+      "alphabet": 27,
+      "extra_observed_bits_lower_bound": 1.0,
+      "injected_reader_bank_key_bits": 165.24677495439715,
+      "largest_collision_bucket_lower_bound": 2,
+      "primitive_command_upper_bound": 24,
+      "secret_letter_naming_bits": 93.13684082917975,
+      "strictly_too_few": true
+    },
+    "30": {
+      "alphabet": 30,
+      "extra_observed_bits_lower_bound": 1.0,
+      "injected_reader_bank_key_bits": 182.5903770921429,
+      "largest_collision_bucket_lower_bound": 2,
+      "primitive_command_upper_bound": 24,
+      "secret_letter_naming_bits": 107.70906734197342,
+      "strictly_too_few": true
+    }
+  },
+  "copy_identity_conservation": true,
+  "deck_key_bits": 413.8993006704089,
+  "following_state": "A next state depending on the unknown letter cannot be supplied to the decoder for free. One-character colliding inputs already refute ciphertext-only recovery. Transmitting final state is a side channel.",
+  "identity_count": "Only the keyed population of 83 distinct identity cards supplies 83 labels; copying itself creates none. Copy depth, trace length and detector component size are different quantities.",
+  "primitive_capacity": 24,
+  "primitive_menu": [
+    "DUPLICATE",
+    "DIVIDE_2",
+    "DIVIDE_3",
+    "DIVIDE_4",
+    "DIVIDE_10",
+    "ALPHA",
+    "GAMMA",
+    "OMEGA",
+    "ADD_TRIGGER",
+    "ADD_TIMER",
+    "ADD_DEATH_TRIGGER",
+    "DRAW_RANDOM",
+    "DRAW_RANDOM_X3",
+    "DRAW_3_RANDOM",
+    "RANDOM_SPELL",
+    "RANDOM_PROJECTILE",
+    "RANDOM_STATIC_PROJECTILE",
+    "RANDOM_OTHER",
+    "RANDOM_MATERIAL",
+    "RANDOM_UTILITY",
+    "RANDOM_DRAW_MANY",
+    "RANDOM_MODIFIER",
+    "RANDOM_PASSIVE",
+    "DRAW"
+  ],
+  "randomness": {
+    "caveat": "Silent calls that advance RNG invalidate the word-stutter lemma. Their native availability is not established here.",
+    "private": "Two letters choosing the same primitive have identical distributions. Positive support overlap prevents zero-error decoding.",
+    "shared": "Condition on the shared random tape and state; one primitive has one outcome. Same command cannot distinguish two letters."
+  },
+  "same_input_relabelling": {
+    "conditional": "For states of the same deck/hand/discard shape related by a single identity relabelling, every contract is equivariant under a common action word and common random tape.",
+    "not_universal": {
+      "common_suffix": [
+        "ALPHA",
+        "DRAW"
+      ],
+      "left": [
+        0,
+        0
+      ],
+      "prefix_actions": [
+        "ALPHA",
+        "DRAW"
+      ],
+      "reason": "A repeated label on the left becomes two distinct labels on the right; no output permutation can do that. Any number of ALPHA copies can be prepended, so no uniform finite settling for mixed copy/draw.",
+      "right": [
+        0,
+        1
+      ]
+    }
+  },
+  "settling": {
+    "K0": 0,
+    "R_6_3": 3,
+    "mixed_copy_draw": "No uniform finite s",
+    "nonmutating_copy": "s=0 for the physical card state; this does not make the colliding letter code invertible"
+  },
+  "status": "SOURCE_ABSENT",
+  "tests": {
+    "exhaustive_contract_cases": 141840,
+    "round_robin_characters": 249,
+    "width_histogram": {
+      "0": 20734,
+      "1": 67238,
+      "2": 22774,
+      "3": 15138,
+      "4": 5158,
+      "5": 720,
+      "6": 5040,
+      "10": 5038
+    },
+    "zero_output_stutters": 20734
+  },
+  "word_normal_form": {
+    "scope": "Identity-level contracts. Does not cover silent RNG advancement, mana/use skips, effect-only interpretations or a new state register. Those mechanics require their own declared source-checked model; they are not assumed away in a native exclusion.",
+    "statement": "At a fixed state and fixed recursion arguments, every zero-output operation in these contracts is a state stutter. Delete them. A word with total output length exactly one contains exactly one positive-output operation; the output is one of at most 24 primitive command outputs. Therefore no total online 27/30-letter decoder exists for any fixed words in this contract model."
+  },
+  "zero_doubles": {
+    "copy": "Any nonempty unary nonmutating copy repeated twice gives adjacent doubles.",
+    "divide": "An inert target replayed n>=2 times gives an adjacent double in the first call.",
+    "draw": "Unique 83-card ordered round-robin draw has none, but its output is independent of plaintext.",
+    "random": "No universal guarantee: a legal with-replacement tape can select the same target twice."
+  }
+}
