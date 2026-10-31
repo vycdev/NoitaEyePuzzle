@@ -1,0 +1,63 @@
+{
+  "calibration": "each language .03 false-exclusion<=.075; zero power>=.90",
+  "control": 32,
+  "corner": "exact whole-key-label permutation p<.01 and selected C5>=1.5 control",
+  "held_sources": 32,
+  "interval": "common755.py variance_interval; 499 key bootstrap, delete1source jackknife, normal95 signed variance; calibration199 bootstrap x500tables/condition",
+  "labels": [
+    "FAILED_CONTROL",
+    "INCOMPLETE",
+    "INSTRUMENT_WEAK",
+    "LATE_TAIL",
+    "LATE_KEYS",
+    "E8_NOT_KEYED",
+    "NO_LATE_KEYS",
+    "UNCLEAR"
+  ],
+  "namespace": 755000000,
+  "posthoc": [
+    "idea",
+    "depth1/64",
+    ".10/.08 tail margins",
+    "Stage6 windows"
+  ],
+  "power": "500 residual-exchange simulations per true shift .07/.05; finalizer required; LATE_KEYS power at.07<.70=>INSTRUMENT_WEAK",
+  "rectangle": [
+    128,
+    32
+  ],
+  "repair_budget": "prestage2 no-value exempt;2post no-value;2logic fixes with redraw;3formatting;identical bookkeeping exempt",
+  "scoreboard": "lead only: E8_NOT_KEYED or NO_LATE_KEYS =>Context+1 Letter-dependent-1; others none; never Eye key bits",
+  "screen": [
+    2048,
+    4
+  ],
+  "selected": 32,
+  "shift": "compare755.py;999 key bootstrap plus source jackknife,10000 within-language key label permutations midp; median of paired key-rank/source cells, equal language weighting",
+  "shrink": [
+    1024,
+    16,
+    16
+  ],
+  "spike_pool": [
+    512,
+    8
+  ],
+  "spike_recall_min": 0.75,
+  "stage_caps_minutes": [
+    20,
+    25,
+    40,
+    60,
+    30,
+    15,
+    15
+  ],
+  "step": 755,
+  "tail_cap": 8,
+  "tail_confirm_margin": 0.08,
+  "tail_screen_margin": 0.1,
+  "tail_sources": 64,
+  "threads": 1,
+  "zero_S2": "undefined never zero; complete E8 matrix required for variance; any missing triggers explicit incomplete"
+}

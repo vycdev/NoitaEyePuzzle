@@ -1,0 +1,57 @@
+{
+  "corner": {
+    "independent_cells": {
+      "control_rate": 0.05,
+      "exact95": [
+        0.9856308050210814,
+        0.9971811412403795
+      ],
+      "power": 0.993,
+      "reps": 1000,
+      "selected_rate": 0.1
+    },
+    "perfect_within_key": {
+      "control_rate": 0.05,
+      "exact95": [
+        0.03994925236001939,
+        0.0687551832899632
+      ],
+      "power": 0.053,
+      "reps": 1000,
+      "selected_rate": 0.1
+    }
+  },
+  "instrument_power": true,
+  "late": {
+    "0.05": {
+      "LATE_KEYS": 256,
+      "exact95": [
+        0.46722679694181696,
+        0.5566305370668987
+      ],
+      "labels": {
+        "LATE_KEYS": 256,
+        "NO_LATE_KEYS": 1,
+        "UNCLEAR": 243
+      },
+      "power": 0.512,
+      "reps": 500,
+      "scope": "conditional on controls/pilot/spike passing; residual-exchange held-out alternative, full real finalizer; no tail credit"
+    },
+    "0.07": {
+      "LATE_KEYS": 500,
+      "exact95": [
+        0.9926493899480923,
+        1.0
+      ],
+      "labels": {
+        "LATE_KEYS": 500
+      },
+      "power": 1.0,
+      "reps": 500,
+      "scope": "conditional on controls/pilot/spike passing; residual-exchange held-out alternative, full real finalizer; no tail credit"
+    }
+  },
+  "scope": "finite simulated alternatives; not all possible rare-key/source laws",
+  "seed": 755970001
+}

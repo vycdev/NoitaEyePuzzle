@@ -1,0 +1,147 @@
+{
+  "bootstrap": 199,
+  "calibrated": true,
+  "coverage_scope": "conditional on this residual-exchange calibration; not a theorem for all source/key laws",
+  "languages": {
+    "en": {
+      "0": {
+        "rate": 1.0,
+        "tables": 500,
+        "true_population_SD": 0,
+        "upper_SD_quantiles": [
+          0.00578489491335725,
+          0.011968975069014912,
+          0.016006612903615217
+        ],
+        "upper_below03": 500
+      },
+      "0.01": {
+        "rate": 1.0,
+        "tables": 500,
+        "true_population_SD": 0.01,
+        "upper_SD_quantiles": [
+          0.011910692910345322,
+          0.016446436084178298,
+          0.02039451436691175
+        ],
+        "upper_below03": 500
+      },
+      "0.02": {
+        "rate": 0.978,
+        "tables": 500,
+        "true_population_SD": 0.02,
+        "upper_SD_quantiles": [
+          0.020851683694912432,
+          0.025371899398316286,
+          0.02977255500760079
+        ],
+        "upper_below03": 489
+      },
+      "0.03": {
+        "rate": 0.022,
+        "tables": 500,
+        "true_population_SD": 0.03,
+        "upper_SD_quantiles": [
+          0.030238790498923373,
+          0.03518887966518735,
+          0.04112849832119202
+        ],
+        "upper_below03": 11
+      },
+      "0.05": {
+        "rate": 0.0,
+        "tables": 500,
+        "true_population_SD": 0.05,
+        "upper_SD_quantiles": [
+          0.049333640669166755,
+          0.0565550766070556,
+          0.06411307748350083
+        ],
+        "upper_below03": 0
+      },
+      "spike": {
+        "rate": 0.956,
+        "tables": 500,
+        "true_population_SD": 0.01612254705179985,
+        "upper_SD_quantiles": [
+          0.020609843873274553,
+          0.02583130281220311,
+          0.030550878732410063
+        ],
+        "upper_below03": 478
+      }
+    },
+    "fi": {
+      "0": {
+        "rate": 1.0,
+        "tables": 500,
+        "true_population_SD": 0,
+        "upper_SD_quantiles": [
+          0.007196456602087585,
+          0.012799481868586109,
+          0.017334047855577864
+        ],
+        "upper_below03": 500
+      },
+      "0.01": {
+        "rate": 1.0,
+        "tables": 500,
+        "true_population_SD": 0.01,
+        "upper_SD_quantiles": [
+          0.011416026864115547,
+          0.01694171447976339,
+          0.021648716817045256
+        ],
+        "upper_below03": 500
+      },
+      "0.02": {
+        "rate": 0.96,
+        "tables": 500,
+        "true_population_SD": 0.02,
+        "upper_SD_quantiles": [
+          0.021238330503728753,
+          0.025662717101667613,
+          0.030404883599883192
+        ],
+        "upper_below03": 480
+      },
+      "0.03": {
+        "rate": 0.016,
+        "tables": 500,
+        "true_population_SD": 0.03,
+        "upper_SD_quantiles": [
+          0.03057242260568682,
+          0.03568353743664468,
+          0.0412744525478076
+        ],
+        "upper_below03": 8
+      },
+      "0.05": {
+        "rate": 0.0,
+        "tables": 500,
+        "true_population_SD": 0.05,
+        "upper_SD_quantiles": [
+          0.04926625779866661,
+          0.057216188968828206,
+          0.06511596854988114
+        ],
+        "upper_below03": 0
+      },
+      "spike": {
+        "rate": 0.934,
+        "tables": 500,
+        "true_population_SD": 0.01612254705179985,
+        "upper_SD_quantiles": [
+          0.02069019319899031,
+          0.025558787255305186,
+          0.031117059032922376
+        ],
+        "upper_below03": 467
+      }
+    }
+  },
+  "residual_model": "iid exchange of double-centered754 real residuals, variance restored for finite fitted projections; Gaussian key random effects; spike exactly2/128 at-.13",
+  "rule": "each language: SD .03 upper<.03 <=7.5%; SD0 upper<.03 >=90%",
+  "source_resampling": "delete-one jackknife only, never with replacement",
+  "status": "CALIBRATED"
+}

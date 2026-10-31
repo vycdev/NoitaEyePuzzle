@@ -1,0 +1,131 @@
+{
+  "balanced_covariance_identity": -0.026758926288056616,
+  "corner_pipeline": {
+    "control_C5": 0,
+    "exact": {
+      "denominator": "4900",
+      "method": "exact whole-key label randomization within language; selected total inclusive upper tail",
+      "observed_selected_C5": 32,
+      "p": 0.00020408163265306123,
+      "tail_numerator": "1"
+    },
+    "label": "CORNER_KEYED",
+    "ratio": null,
+    "selected_C5": 32
+  },
+  "fixture_rows": 32,
+  "interval_rebuild": true,
+  "label_cases": [
+    {
+      "label": "FAILED_CONTROL",
+      "renderer_hash": "23aacf17ff0f61f6344154c36f1ea37c41687dbe1341fcf6cc3d6e53c5308e5c",
+      "row_hash": "bcd834c81683f00b18e02f14495b17f273667d96af3179b520063d50bc61a57c",
+      "statistics_hash": "f1c043f3cbbad2552cd7d30bba1c2780b6b587c3cf0b777cc53c878cdd107b7c"
+    },
+    {
+      "label": "INCOMPLETE",
+      "renderer_hash": "ec01d6e80320562a20cf8fc50602a0a1f2393e525554a1c3725e97b1c50e831a",
+      "row_hash": "bcd834c81683f00b18e02f14495b17f273667d96af3179b520063d50bc61a57c",
+      "statistics_hash": "f1c043f3cbbad2552cd7d30bba1c2780b6b587c3cf0b777cc53c878cdd107b7c"
+    },
+    {
+      "label": "INSTRUMENT_WEAK",
+      "renderer_hash": "aa363b617f8e29b91ff7cb0a42159fa6cbef8928b904c1ff2edaf2b6ae396a69",
+      "row_hash": "bcd834c81683f00b18e02f14495b17f273667d96af3179b520063d50bc61a57c",
+      "statistics_hash": "f1c043f3cbbad2552cd7d30bba1c2780b6b587c3cf0b777cc53c878cdd107b7c"
+    },
+    {
+      "label": "LATE_TAIL",
+      "renderer_hash": "088317dd6bf2170fa395397bf33dfb9a87cd88031dcd4ce5b14d6d16fe6b07db",
+      "row_hash": "bcd834c81683f00b18e02f14495b17f273667d96af3179b520063d50bc61a57c",
+      "statistics_hash": "328dbeb6ae9fafc958619327ffd85128791a42bb52dccf155c985060e5035f2a"
+    },
+    {
+      "label": "LATE_KEYS",
+      "renderer_hash": "c57bba9abc4dd5ac1e99e01acf8941a0e60433ca7c1572d6dcbf045e2f69ee8f",
+      "row_hash": "bcd834c81683f00b18e02f14495b17f273667d96af3179b520063d50bc61a57c",
+      "statistics_hash": "349b15572b7ef8b00743d868816d4cad427e0137718038bc39dc657b4e6ae371"
+    },
+    {
+      "label": "E8_NOT_KEYED",
+      "renderer_hash": "c1c464eabc00cf32b4d07bb156eb211c801392505d055366593ca2d48107f759",
+      "row_hash": "bcd834c81683f00b18e02f14495b17f273667d96af3179b520063d50bc61a57c",
+      "statistics_hash": "17cc1acd31948ddac5f34e8cccb81b218a77dd6723d10a4c2c77fbb1ba484d4e"
+    },
+    {
+      "label": "NO_LATE_KEYS",
+      "renderer_hash": "372b22f19db6cbbba5fa674b1139ed03d8a68cba0ab03f0b45b4c94f7e0226e0",
+      "row_hash": "bcd834c81683f00b18e02f14495b17f273667d96af3179b520063d50bc61a57c",
+      "statistics_hash": "aff11a2675fffde15aecd986298d1566b4757e8a233dc7d864dc3cbc1c6eb50f"
+    },
+    {
+      "label": "UNCLEAR",
+      "renderer_hash": "ab2b99e13fe6e831af4ae74101a2ab310aca1ab474806dc4890e2900b74db601",
+      "row_hash": "bcd834c81683f00b18e02f14495b17f273667d96af3179b520063d50bc61a57c",
+      "statistics_hash": "f1c043f3cbbad2552cd7d30bba1c2780b6b587c3cf0b777cc53c878cdd107b7c"
+    }
+  ],
+  "real_faulty_consumers": [
+    "wrong source count in noise subtraction",
+    "duplicate source half bootstrap",
+    "selected keys scored on screening sources",
+    "controls chosen after held-out values",
+    "language-pooled selection threshold",
+    "spike keys in K0 table",
+    "E8 where S2 zero",
+    "corner selection scored on own rows"
+  ],
+  "row_order_hash": "23b22df6bf551a4e788327db3b3d3d96e1eca49078d2c6bd0049da2d390eca8b",
+  "shift_pipeline": {
+    "interval": "whole-key bootstrap SE plus delete-one-source jackknife SE in quadrature; normal95; no source replacement",
+    "languages": {
+      "en": {
+        "control_mean": 0.3751320080447734,
+        "paired_block_median": 0.06939488710371365,
+        "paired_block_median95": [
+          0.04914961415623348,
+          0.08964016005119382
+        ],
+        "selected_mean": 0.29978283467136146,
+        "shift": 0.07534917337341196,
+        "shift95": [
+          0.06390056201615368,
+          0.08679778473067024
+        ]
+      },
+      "fi": {
+        "control_mean": 0.372036512706957,
+        "paired_block_median": 0.06401837204561472,
+        "paired_block_median95": [
+          0.049201601731055186,
+          0.07883514236017426
+        ],
+        "selected_mean": 0.30369419905536055,
+        "shift": 0.06834231365159643,
+        "shift95": [
+          0.05457296915267359,
+          0.08211165815051927
+        ]
+      }
+    },
+    "median": 0.0667066295746642,
+    "median95": [
+      0.054162629422476044,
+      0.07925062972685235
+    ],
+    "p": 0.0,
+    "permutation": {
+      "greater": 0,
+      "mid_p": true,
+      "reps": 10000,
+      "ties": 0,
+      "unit": "whole keys within each language"
+    },
+    "shift": 0.0718457435125042,
+    "shift95": [
+      0.06289217509064635,
+      0.08079931193436204
+    ]
+  },
+  "status": "DONE"
+}
