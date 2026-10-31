@@ -1,0 +1,259 @@
+{
+  "label": "STATISTIC_WEAK",
+  "placement": {
+    "above_all": false,
+    "arm_placements": {
+      "IRREG_R6_3": {
+        "X": 18,
+        "equal": 0,
+        "midrank": 0.998046875,
+        "n": 512,
+        "q995": 16,
+        "rank_exact95_envelope": [
+          0.9891663430552455,
+          0.9999505523788546
+        ],
+        "strict_less": 511
+      },
+      "K0": {
+        "X": 18,
+        "equal": 7,
+        "midrank": 0.9736328125,
+        "n": 512,
+        "q995": 20,
+        "rank_exact95_envelope": [
+          0.9473697068276851,
+          0.990595244877553
+        ],
+        "strict_less": 495
+      },
+      "K0_BRANCH": {
+        "X": 18,
+        "equal": 0,
+        "midrank": 1.0,
+        "n": 512,
+        "q995": 15,
+        "rank_exact95_envelope": [
+          0.9928210499737405,
+          1.0
+        ],
+        "strict_less": 512
+      },
+      "K0_LOW": {
+        "X": 18,
+        "equal": 2,
+        "midrank": 0.998046875,
+        "n": 512,
+        "q995": 16,
+        "rank_exact95_envelope": [
+          0.9859610948857555,
+          1.0
+        ],
+        "strict_less": 510
+      },
+      "R_6_3": {
+        "X": 18,
+        "equal": 1,
+        "midrank": 0.9990234375,
+        "n": 512,
+        "q995": 17,
+        "rank_exact95_envelope": [
+          0.9891663430552455,
+          1.0
+        ],
+        "strict_less": 511
+      }
+    },
+    "indicator": "INDICATOR_OUT",
+    "likelihoods": {
+      "IRREG_R6_3_over_K0": {
+        "bin": 3,
+        "log2_LR": -0.4563782946597432,
+        "score": -0.2878675395277055
+      },
+      "K0_over_K0_LOW": {
+        "bin": 8,
+        "log2_LR": 2.355480654598389,
+        "score": 0.8584280277717453
+      },
+      "K0_over_R_6_3": {
+        "bin": 0,
+        "log2_LR": -1.5118990385314328,
+        "score": -1.5656996903240652
+      }
+    },
+    "log2_LR": -1.5118990385314328
+  },
+  "state": {
+    "complete": true,
+    "controls_pass": true,
+    "instrument_pass": true,
+    "items": {
+      "FRAME_delimiter_split": {
+        "classification": "DESCRIPTIVE",
+        "receipt": "PRE_REDRAW_VALIDATION_CONTROLS.json",
+        "status": "DONE"
+      },
+      "LDA_training_fit": {
+        "classification": "VERDICT",
+        "receipt": "FULL_LABEL_PIPELINE_REHEARSAL.json",
+        "status": "DONE"
+      },
+      "branch_encoder_decoder_schedule": {
+        "classification": "VERDICT",
+        "receipt": "BRANCH_LEGALITY_FIXTURE.json",
+        "status": "DONE"
+      },
+      "canonical_TB3_map_arithmetic": {
+        "classification": "DESCRIPTIVE",
+        "receipt": "ADDITIONAL_PRECOHORT_REPLAY.json",
+        "status": "DONE"
+      },
+      "depth_profile_reducer": {
+        "classification": "DESCRIPTIVE",
+        "receipt": "EYE_RECOUNT.json",
+        "status": "DONE"
+      },
+      "fast_event_counter": {
+        "classification": "VERDICT",
+        "receipt": "EYE_RECOUNT.json",
+        "status": "DONE"
+      },
+      "heldout_density_reducer": {
+        "classification": "VERDICT",
+        "receipt": "FULL_LABEL_PIPELINE_REHEARSAL.json",
+        "status": "DONE"
+      },
+      "independent_slow_counter": {
+        "classification": "VERDICT",
+        "receipt": "SAVED8_EVENT_REPLAY.json",
+        "status": "DONE"
+      },
+      "instrument_gate": {
+        "classification": "VERDICT",
+        "receipt": "FULL_LABEL_PIPELINE_REHEARSAL.json",
+        "status": "DONE"
+      },
+      "label_branches": {
+        "classification": "VERDICT",
+        "receipt": "FULL_LABEL_PIPELINE_REHEARSAL.json",
+        "status": "DONE"
+      },
+      "masked_E_reducer": {
+        "classification": "VERDICT",
+        "receipt": "FAULTY_CONSUMERS.json",
+        "status": "DONE"
+      },
+      "pair_placement_arithmetic": {
+        "classification": "DESCRIPTIVE",
+        "receipt": "FINALIZER_REHEARSAL.json",
+        "status": "DONE"
+      },
+      "paired_source_join": {
+        "classification": "VERDICT",
+        "receipt": "FINALIZER_REHEARSAL.json",
+        "status": "DONE"
+      },
+      "per_lag_transfer_arithmetic": {
+        "classification": "DESCRIPTIVE",
+        "receipt": "PRE_REDRAW_VALIDATION_CONTROLS.json",
+        "status": "DONE"
+      },
+      "plaintext_tie_split": {
+        "classification": "DESCRIPTIVE",
+        "receipt": "IID_CONTROL.json",
+        "status": "DONE"
+      },
+      "power_gate": {
+        "classification": "VERDICT",
+        "receipt": "FULL_LABEL_PIPELINE_REHEARSAL.json",
+        "status": "DONE"
+      },
+      "production_finalizer": {
+        "classification": "VERDICT",
+        "receipt": "FULL_LABEL_PIPELINE_REHEARSAL.json",
+        "status": "DONE"
+      },
+      "raw_depth_profile": {
+        "classification": "DESCRIPTIVE",
+        "receipt": "ADDITIONAL_PRECOHORT_REPLAY.json",
+        "status": "DONE"
+      },
+      "renderer": {
+        "classification": "VERDICT",
+        "receipt": "FULL_LABEL_PIPELINE_REHEARSAL.json",
+        "status": "DONE"
+      },
+      "saved_windows_reducer": {
+        "classification": "DESCRIPTIVE",
+        "receipt": "FAULTY_CONSUMERS.json",
+        "status": "DONE"
+      },
+      "source/key_seed_replay": {
+        "classification": "VERDICT",
+        "receipt": "PRE_REDRAW_VALIDATION_CONTROLS.json",
+        "status": "DONE"
+      },
+      "strict_R0_validator": {
+        "classification": "VERDICT",
+        "receipt": "FAULTY_CONSUMERS.json",
+        "status": "DONE"
+      },
+      "validation_adapter": {
+        "classification": "VERDICT",
+        "receipt": "FULL_LABEL_PIPELINE_REHEARSAL.json",
+        "status": "DONE"
+      },
+      "whole_trial_interval_reducer": {
+        "classification": "DESCRIPTIVE",
+        "receipt": "FINALIZER_REHEARSAL.json",
+        "status": "DONE"
+      }
+    },
+    "power_pass": false,
+    "production_validation": {
+      "canonical_tables": 11,
+      "fresh_sources": 512,
+      "independent_slow_masked_E_packets": 80,
+      "physical_characters": 2629120,
+      "pins_unchanged": true,
+      "seed_replay_packets": 40,
+      "status": "PASS"
+    },
+    "repairs": {
+      "bookkeeping": [
+        {
+          "byte_identical": true,
+          "measurement_differences": 0,
+          "reason": "Standalone checker hashed the in-memory integer-key dictionary versus a JSON-loaded string-key dictionary; sort order differed in the hashing representation. Serialized JSON files are byte-identical. Compare the two serialized canonical JSON objects. No measurement, fit, gate or label changes.",
+          "sha256": "4026b0f2f4a75c02816132698274ab3ca3ad37c7fa81b50f706bd38f6ee2960f",
+          "status": "PASS"
+        }
+      ],
+      "formatting": [],
+      "postblock_no_value": [
+        {
+          "reason": "Own patch-tool RPC stalled while correcting an unexecuted final-number display draft; canceled before any display table was emitted, then applied the same text through the own shell. No source, key, measurement, fit or gate value changed. This is a tool transport stall, not a measured under1CPU-second90-second study-child STARTUP_STALL."
+        }
+      ],
+      "preblock_no_value": [
+        {
+          "reason": "Supplemental canonical TB3 arithmetic encountered empty windows as None before emitting its table. Adopted the existing757 zero-share convention for empty maps; prior saved scientific rows unchanged. The stage checkpoint was moved after the supplement."
+        },
+        {
+          "reason": "Full-row pre-cohort adapter rejected missing source metadata w/sites/plan_hash before a scientific table was emitted. Added those unchanged source fields to serialized packets; all numerical encoder values unchanged."
+        }
+      ],
+      "wrong_value_logic": [
+        {
+          "reason": "Prototype table selection used body ID directly. Corrected to causal routing by the already decoded letters at clocks2 and5, with route names stored as synthetic framing in the key. No fresh cohort or verdict measurement existed; original fixture archived, new fixture seed761009011. The table clocks and scientific hypothesis are unchanged.",
+          "stage": "pre_first_cohort"
+        },
+        {
+          "reason": "Pre-cohort checklist had credited the full seeded source/key replay validator against an event-replay receipt. First cohort and its fitted results are preserved as uncredited controls. Actual8-source/40-packet seed replay, full table rebuild, mapped-symbol FRAME split and exact tie-transfer arithmetic now pass. All sources/keys redrawn with761200000+; laws,features,thresholds,fit and original45-minute Stage2 cap unchanged. Decision recorded before viewing first fitted results.",
+          "stage": "after_initial_cohort_before_fresh_redraw"
+        }
+      ]
+    }
+  }
+}

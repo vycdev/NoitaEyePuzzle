@@ -1,0 +1,99 @@
+{
+  "lda_density_fixture": {
+    "disjoint_training_and_held": true,
+    "expected_abs_bits": {
+      "K0": 3.844955332368291,
+      "R_6_3": 3.844955332368291
+    }
+  },
+  "rows": [
+    {
+      "correct": [
+        4,
+        9,
+        13,
+        30,
+        17
+      ],
+      "name": "alias_counted_per_body_pair",
+      "status": "CAUGHT",
+      "wrong": [
+        4,
+        11,
+        17,
+        34,
+        17
+      ]
+    },
+    {
+      "correct": [
+        4,
+        9,
+        13,
+        30,
+        17
+      ],
+      "name": "lag_wrong_fork",
+      "status": "CAUGHT",
+      "wrong": [
+        0,
+        1,
+        2,
+        29,
+        36
+      ]
+    },
+    {
+      "correct": 25,
+      "name": "same_pair_counted_cross",
+      "status": "CAUGHT",
+      "wrong": 44
+    },
+    {
+      "correct": 0,
+      "name": "opportunities_past_end",
+      "status": "CAUGHT",
+      "wrong": 1269
+    },
+    {
+      "correct": 0.009364379391589,
+      "name": "E_unmasked",
+      "status": "CAUGHT",
+      "wrong": 0.028430999811325942
+    },
+    {
+      "name": "training_rows_in_densities",
+      "status": "CAUGHT"
+    },
+    {
+      "correct": 2.8073549220576037,
+      "name": "inverted_LR",
+      "status": "CAUGHT",
+      "wrong": -2.8073549220576037
+    },
+    {
+      "name": "wrong_branch_switch_clock",
+      "receipt": "BRANCH_LEGALITY_FIXTURE.json",
+      "status": "CAUGHT"
+    },
+    {
+      "name": "strict_R0_inequality_violation",
+      "status": "CAUGHT"
+    },
+    {
+      "name": "duplicate_source_join",
+      "status": "CAUGHT"
+    },
+    {
+      "name": "inconsistent_counter",
+      "status": "CAUGHT"
+    },
+    {
+      "name": "window_detection_adapter",
+      "status": "PASS"
+    }
+  ],
+  "source_fixture_generated_before_cohort": true,
+  "status": "PASS",
+  "strict_source_fixture_hash": "373277a28fd17eddba24980c903404eccfdabb3dc04ee20e914a7beda87183b6"
+}

@@ -1,0 +1,11 @@
+{
+  "status": "REPAIR_REQUIRED_BEFORE_CREDIT",
+  "decision_utc": "2026-10-31T05:33:12Z",
+  "reason": "Checklist entry source/key_seed_replay was marked DONE against a saved event replay receipt, although the full seeded source/key packet validator was not yet exercised. This is an incorrect control-state value, not a wrong measured event count.",
+  "logic_repair_number": 2,
+  "initial_cohort_status": "UNCREDITED; preserve originals and outputs without regrading",
+  "plan": "Exercise full validation, seeded replay, table rebuild and report-only arithmetic on initial cohort as control data; seal corrected receipts; redraw the paired S0 cohort with balanced trials761200000+, same frozen laws/features/settings and time-only1024/768/512 shrink. Original45-minute Stage2 deadline still binds.",
+  "first_cohort_fitted_results_inspected_at_decision": false,
+  "scientific_threshold_or_fit_change": false,
+  "fresh_source_base": 761200000
+}

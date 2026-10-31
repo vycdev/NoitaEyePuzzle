@@ -1,0 +1,127 @@
+{
+  "before_first_cohort": true,
+  "items": {
+    "FRAME_delimiter_split": {
+      "classification": "DESCRIPTIVE",
+      "receipt": "PRE_REDRAW_VALIDATION_CONTROLS.json",
+      "status": "DONE"
+    },
+    "LDA_training_fit": {
+      "classification": "VERDICT",
+      "receipt": "FULL_LABEL_PIPELINE_REHEARSAL.json",
+      "status": "DONE"
+    },
+    "branch_encoder_decoder_schedule": {
+      "classification": "VERDICT",
+      "receipt": "BRANCH_LEGALITY_FIXTURE.json",
+      "status": "DONE"
+    },
+    "canonical_TB3_map_arithmetic": {
+      "classification": "DESCRIPTIVE",
+      "receipt": "ADDITIONAL_PRECOHORT_REPLAY.json",
+      "status": "DONE"
+    },
+    "depth_profile_reducer": {
+      "classification": "DESCRIPTIVE",
+      "receipt": "EYE_RECOUNT.json",
+      "status": "DONE"
+    },
+    "fast_event_counter": {
+      "classification": "VERDICT",
+      "receipt": "EYE_RECOUNT.json",
+      "status": "DONE"
+    },
+    "heldout_density_reducer": {
+      "classification": "VERDICT",
+      "receipt": "FULL_LABEL_PIPELINE_REHEARSAL.json",
+      "status": "DONE"
+    },
+    "independent_slow_counter": {
+      "classification": "VERDICT",
+      "receipt": "SAVED8_EVENT_REPLAY.json",
+      "status": "DONE"
+    },
+    "instrument_gate": {
+      "classification": "VERDICT",
+      "receipt": "FULL_LABEL_PIPELINE_REHEARSAL.json",
+      "status": "DONE"
+    },
+    "label_branches": {
+      "classification": "VERDICT",
+      "receipt": "FULL_LABEL_PIPELINE_REHEARSAL.json",
+      "status": "DONE"
+    },
+    "masked_E_reducer": {
+      "classification": "VERDICT",
+      "receipt": "FAULTY_CONSUMERS.json",
+      "status": "DONE"
+    },
+    "pair_placement_arithmetic": {
+      "classification": "DESCRIPTIVE",
+      "receipt": "FINALIZER_REHEARSAL.json",
+      "status": "DONE"
+    },
+    "paired_source_join": {
+      "classification": "VERDICT",
+      "receipt": "FINALIZER_REHEARSAL.json",
+      "status": "DONE"
+    },
+    "per_lag_transfer_arithmetic": {
+      "classification": "DESCRIPTIVE",
+      "receipt": "PRE_REDRAW_VALIDATION_CONTROLS.json",
+      "status": "DONE"
+    },
+    "plaintext_tie_split": {
+      "classification": "DESCRIPTIVE",
+      "receipt": "IID_CONTROL.json",
+      "status": "DONE"
+    },
+    "power_gate": {
+      "classification": "VERDICT",
+      "receipt": "FULL_LABEL_PIPELINE_REHEARSAL.json",
+      "status": "DONE"
+    },
+    "production_finalizer": {
+      "classification": "VERDICT",
+      "receipt": "FULL_LABEL_PIPELINE_REHEARSAL.json",
+      "status": "DONE"
+    },
+    "raw_depth_profile": {
+      "classification": "DESCRIPTIVE",
+      "receipt": "ADDITIONAL_PRECOHORT_REPLAY.json",
+      "status": "DONE"
+    },
+    "renderer": {
+      "classification": "VERDICT",
+      "receipt": "FULL_LABEL_PIPELINE_REHEARSAL.json",
+      "status": "DONE"
+    },
+    "saved_windows_reducer": {
+      "classification": "DESCRIPTIVE",
+      "receipt": "FAULTY_CONSUMERS.json",
+      "status": "DONE"
+    },
+    "source/key_seed_replay": {
+      "classification": "VERDICT",
+      "receipt": "PRE_REDRAW_VALIDATION_CONTROLS.json",
+      "status": "DONE"
+    },
+    "strict_R0_validator": {
+      "classification": "VERDICT",
+      "receipt": "FAULTY_CONSUMERS.json",
+      "status": "DONE"
+    },
+    "validation_adapter": {
+      "classification": "VERDICT",
+      "receipt": "FULL_LABEL_PIPELINE_REHEARSAL.json",
+      "status": "DONE"
+    },
+    "whole_trial_interval_reducer": {
+      "classification": "DESCRIPTIVE",
+      "receipt": "FINALIZER_REHEARSAL.json",
+      "status": "DONE"
+    }
+  },
+  "production_verification": "Fresh originals and slow/replay/empty rebuild separately required after cohort; these are pre-cohort consumer controls.",
+  "status": "DONE"
+}

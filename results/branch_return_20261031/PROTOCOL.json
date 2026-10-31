@@ -1,0 +1,60 @@
+{
+  "allocation": [
+    1024,
+    768,
+    512
+  ],
+  "arms": [
+    "K0",
+    "IRREG_R6_3",
+    "R_6_3",
+    "K0_LOW",
+    "K0_BRANCH"
+  ],
+  "exposed": [
+    "V_e",
+    "Z_e",
+    "share1.0",
+    "map",
+    "published openings"
+  ],
+  "features": [
+    "V[0]",
+    "V[1]",
+    "V[2]",
+    "V[3]",
+    "V[4]",
+    "Z"
+  ],
+  "fit": "Pooled-covariance linear discriminant,pseudoinverse,ridge1e-8; source_hash sha256 split; V5 andZ duplicate allowed by pseudoinverse. Train only LDA; heldout pooled equal-mass10 bin boundaries for density only; half smoothing.",
+  "keys": "Fresh same-trial constructors forK0,IRREG,R6; LOW saved751 same-language key selected by sha256([761000000,LOW,trial]) modulo saved language pool, with replacement, source-independent.",
+  "labels": [
+    "FAILED_CONTROL",
+    "INCOMPLETE",
+    "INSTRUMENT_WEAK",
+    "CROSS_ABOVE_ALL",
+    "STATISTIC_WEAK",
+    "CROSS_K0",
+    "CROSS_CONTEXT",
+    "CROSS_NEITHER"
+  ],
+  "posthoc": [
+    "blocks",
+    "X_e",
+    "depth5",
+    "K0_BRANCH clocks2,5",
+    "4x",
+    "1bit"
+  ],
+  "power": "E_K0 abs(log2LR)>=1 and E_R6 abs(log2LR)>=1",
+  "quantile": "inverted empirical CDF,ceil(p*n)-1",
+  "research_end": 1793432323.0,
+  "source": "Unchanged756 strict_source; fresh trial namespace761100000 and756 internal seed domain preserved.",
+  "stage_caps_minutes": [
+    20,
+    35,
+    45,
+    20
+  ],
+  "status": "FROZEN"
+}

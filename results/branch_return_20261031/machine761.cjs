@@ -1,0 +1,22 @@
+process.stderr.write('NODE_ENTRY761\n');
+process.on('uncaughtException',e=>{process.stderr.write(e.stack+'\n');process.exit(1)});
+'use strict';
+const fs=require('fs'),path=require('path'),crypto=require('crypto'),readline=require('readline'),ROOT=path.resolve(__dirname,'../..'),LANE='/Users/vycdev/code/NoitaEyePuzzle',O=LANE+'/results/eye_map_source_20261030',V=O+'/generated/closure/vendor/results/marathon31_delayed_commit_20261030';
+const W=require(O+'/worker747.cjs'),Base=require(O+'/machine740.cjs'),TC=require(V+'/tc109.cjs'),Core=require(V+'/core.cjs'),Detector=require(V+'/detector.cjs');
+const ids=n=>Array.from({length:n},(_,i)=>i),same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+function rng(...tags){let s=crypto.createHash('sha256').update(JSON.stringify([761000000,...tags])).digest().readUInt32LE(0);return{below(n){s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return Math.floor(((t^t>>>14)>>>0)/4294967296*n)}}}
+function shuffle(a,r){a=a.slice();for(let i=a.length-1;i>0;i--){let j=r.below(i+1);[a[i],a[j]]=[a[j],a[i]]}return a}
+function core(A,t){return Core.key('RA12',TC.makeKey({m:16,level:3,c:.015673386,trial:t},A),t)}
+function branchKey(A,t){let k=Base.key('K0',core(A,t),A,t),tables=[k.actions],trials=[t];
+ for(let n=0;n<4;n++){let kt=761000000000+t*8+n,z=Base.key('K0',core(A,kt),A,kt),p=ids(83),r=rng('coordinate-map',t,n),old=ids(83).filter(x=>!z.read.includes(x)),nw=shuffle(ids(83).filter(x=>!k.read.includes(x)),r);z.read.forEach((x,a)=>p[x]=k.read[a]);old.forEach((x,i)=>p[x]=nw[i]);let inv=ids(83);p.forEach((x,i)=>inv[x]=i);tables.push(z.actions.map(u=>ids(83).map(x=>p[u[inv[x]]])));trials.push(kt)}
+ return {id:'K0_BRANCH',kind:'K0_BRANCH',deck:k.deck,read:k.read,spare:k.spare,tables,table_trials:trials,d:0,guard:true};}
+function routing(pt){return {first:pt[0][2],second:Object.fromEntries([[pt[3][5],2],[pt[5][5],3],[pt[4][5],4]])}}
+function branchCodec(k,seq,body,decode=false,wrong=false){let d=k.deck.slice(),out=[],last=-1,guards=0,trace=[],active=0;
+ for(let c=0;c<seq.length;c++){let faces=k.read.map(p=>d[p]),j=faces.indexOf(last);if(j>=0){faces[j]=d[k.spare];guards++}let a=decode?faces.indexOf(seq[c]):seq[c];if(a<0||a>=k.read.length)throw Error('decode');let v=faces[a];out.push(decode?a:v);if(c===(wrong?3:2)&&a===k.routing.first)active=1;if(c===(wrong?6:5)&&active!==1)active=k.routing.second[a]||2;const n=active;trace.push(n);d=k.tables[n][a].map(p=>d[p]);last=v}
+ return {out,guards,selected_guards:0,trace}}
+function legalBranch(k){for(const tab of k.tables)for(let a=0;a<k.read.length;a++){if(new Set(tab[a]).size!==83||k.read.some(x=>tab[a][x]===k.read[a]))throw Error('illegal branch action')}return true}
+function packet(b,id,low){const t=b.trial,A=b.A,k=id==='K0_BRANCH'?branchKey(A,t):id==='K0_LOW'?low:W.key(id,core(A,t),A,t),enc=(id==='K0_BRANCH'?(k.routing=routing(b.pt),b.pt.map((s,i)=>branchCodec(k,s,i))):b.pt.map(s=>W.codec(k,s)));if(id==='K0_BRANCH')legalBranch(k);
+ const S=enc.map(z=>z.out),dec=S.map((s,i)=>id==='K0_BRANCH'?branchCodec(k,s,i,true).out:W.codec(k,s,true).out);if(!same(dec,b.pt))throw Error('roundtrip');if(S.some(s=>s.some((x,i)=>i&&x===s[i-1])))throw Error('double');
+ return {trial:t,arm:id,id,machine:id,key:k,pt:b.pt,S,H:Detector.detect(S).H,language:b.language,book:b.book,source_hash:b.source_hash,guards:enc.reduce((a,z)=>a+(z.guards||0),0),selected_guards:enc.reduce((a,z)=>a+(z.selected_guards||0),0),control:false,s:0,realized_s:0,w:b.w,sites:b.sites,plan_hash:b.plan_hash,placement:'SITES',variant:'FULL',kind:'GIBBS',stage:'fresh',source_diagnostics:b.diagnostics,redraws:b.redraws};}
+async function main(){const lines=readline.createInterface({input:process.stdin,crlfDelay:Infinity});for await(const l of lines){const q=JSON.parse(l);if(q.mode==='fixture'){let k=branchKey(q.A,q.trial),pt=ids(9).map(i=>ids(80).map(c=>{const groups=[[ids(9),2],[[0,1,2],24],[[3,4,5,6,7,8],5],[[4,6,7,8],9],[[6,7,8],20]];let rep=i;for(const [g,d]of groups)if(c<d&&g.includes(i))rep=Math.min(rep,...g);return(c*7+rep)%q.A}));k.routing=routing(pt);process.stdout.write(JSON.stringify({key:k,encoded:pt.map((s,i)=>branchCodec(k,s,i)),wrong:pt.map((s,i)=>branchCodec(k,s,i,false,true)),pt})+'\n');continue}let ps=q.arms.map(id=>packet(q.source,id,q.low));process.stdout.write(JSON.stringify(ps)+'\n')}}
+module.exports={branchKey,branchCodec,packet};if(require.main===module)main();
