@@ -1,0 +1,86 @@
+{
+  "ideas": [
+    {
+      "algorithm": "C83, X even, unchanged R6 P. H rotates X by20 and Y by20. Define V_a=P_a H P_a^-1 H^-1 and U_a=C V_a. FirstA X bank, FIFO3 moduloA, delayed U commits.",
+      "cheapness_times_plausibility": 1.32,
+      "id": "SELF_COMMUTATOR20",
+      "minutes": 25,
+      "nearest": "756-CONJUGATE_SAFE3;710-PAIR_HINGE;IM15-EC",
+      "status": "UNBUILT",
+      "subjective_plausibility": 0.55
+    },
+    {
+      "algorithm": "C cycles41+41+1, interleaved X bank as TWIN_ARC20. X support local even addresses{0,1,9,10,18,19} per cycle. Y uses corresponding odd sites plus82. Three random swaps per side. FIFO3 modulo A and delayed commit.",
+      "cheapness_times_plausibility": 1.2,
+      "id": "ARC_TRIPLE_NOTCH",
+      "minutes": 20,
+      "nearest": "TWIN_ARC20;IM26-DG;IM26-SF",
+      "status": "UNBUILT",
+      "subjective_plausibility": 0.4
+    },
+    {
+      "algorithm": "C cycles37+45+1; X even local sites before the final site in each odd cycle, bank interleaves. X support first7 X entries of each cycle; Y support first6 odd sites each plus82. Three random swaps per side, FIFO3 modulo A.",
+      "cheapness_times_plausibility": 0.8,
+      "id": "TWIN37_45_ARC",
+      "minutes": 30,
+      "nearest": "764-UNEQUAL43_39_R6C3;TWIN_ARC20",
+      "status": "UNBUILT",
+      "subjective_plausibility": 0.4
+    },
+    {
+      "algorithm": "State g in D83 starts identity. Read D[g(a)] for a=0..A-1. Choose each reflection h_a(x)=k_a-x uniformly from k_a outside {a+b mod83:b=0..A-1}. Update g<-g h_a. D is the arbitrary paired deck.",
+      "cheapness_times_plausibility": 0.5142857142857142,
+      "id": "D83_COLLISION_CUE20",
+      "minutes": 35,
+      "nearest": "496-T3;511-D83;554-D83-source-collision-bound (frozen546-D83 citation typo qualified separately)",
+      "status": "UNBUILT",
+      "subjective_plausibility": 0.3
+    },
+    {
+      "algorithm": "C cycles21+21+21+20, same independent X. Each letter has one fair public-seed bit epsilon in{-1,+1}; emit D[x_a] then pull by C^epsilon. No context.",
+      "cheapness_times_plausibility": 0.45,
+      "id": "COMMON_PERIOD_SIGN21",
+      "minutes": 20,
+      "nearest": "490-T3;198-abelian;PERIOD21_MIX",
+      "status": "UNBUILT",
+      "subjective_plausibility": 0.15
+    },
+    {
+      "algorithm": "C83, full even X, firstA readers. For each letter independently shuffle the14 X addresses8..21 and14 odd Y addresses8..21, pair all consecutive entries (seven swaps each side). FIFO3 and delayed commits as COMMON.",
+      "cheapness_times_plausibility": 0.0,
+      "id": "ARC_DENSE_REFLECT20",
+      "minutes": 15,
+      "nearest": "ARC_SWEEP20;IM26-RF;IM32-SND",
+      "status": "NOT_BUILT_ANALYTIC_SIGNATURE: same bounded-support odd-gap contradiction",
+      "subjective_plausibility": 0.0
+    },
+    {
+      "algorithm": "C83 and unchanged R6 P. Read even slot2*((a+sum(last20 letters+1)) mod41). Update immediately by U_a=C P_a; context blanks0, reset20 slots.",
+      "cheapness_times_plausibility": 0.0,
+      "id": "SLOW_TRACK_SUM20",
+      "minutes": 40,
+      "nearest": "548-PIPE_SUM;582-QT_TC6_3",
+      "status": "NOT_BUILT_FORCED_CLASS_ABOVE7",
+      "subjective_plausibility": 0.0
+    },
+    {
+      "algorithm": "C83 and X even. H rotates X and Y internally by20. At a apply U=C P_a H P_old^-1 H^-1 with old=FIFO20 head, identity if blank. Fixed firstA even readers.",
+      "cheapness_times_plausibility": 0.0,
+      "id": "TRANSPORTED_ECHO20",
+      "minutes": 50,
+      "nearest": "764-TRANSPORTED_ANTIPULSE32;490-T1;548-PIPE",
+      "status": "NOT_BUILT_FORCED_CLASS_ABOVE7",
+      "subjective_plausibility": 0.0
+    },
+    {
+      "algorithm": "C83, firstA even bank. Shuffle14 X addresses8..21 and14 odd Y addresses8..21 per letter; rotate each of first two disjoint triples by a separate uniform orientation bit. Other sites fixed. FIFO3 moduloA, delayed commits.",
+      "cheapness_times_plausibility": 0.0,
+      "id": "ARC_ORIENTED_TRIADS",
+      "minutes": 20,
+      "nearest": "IM26-NT;ARC_SWEEP20;490-T1",
+      "status": "NOT_BUILT_ANALYTIC_SIGNATURE: same bounded-support odd-gap contradiction",
+      "subjective_plausibility": 0.0
+    }
+  ],
+  "ranking": "post-main subjective plausibility times60/minutes, not statistical evidence"
+}

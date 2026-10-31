@@ -1,0 +1,115 @@
+{
+  "R0": {
+    "BAND_KILL": true,
+    "margin_low": 22.0,
+    "median_S2": 23.0,
+    "n": 64
+  },
+  "before_first_stage5": true,
+  "demoted": {
+    "GAP_KILL": {
+      "reason": "fires on unchanged w2 reference, so report-only for every new law under frozen owner rule",
+      "references": [
+        "R_6_3_W2",
+        "TWIN41_W2"
+      ]
+    }
+  },
+  "passed": true,
+  "saved_w2": {
+    "K0_W2": {
+      "J_delta": 4.0,
+      "MF": [
+        155,
+        27
+      ],
+      "Omega_placement": 0.8984375,
+      "S2": 64.5,
+      "floor_p": 1.0,
+      "margin": {
+        "MAP": 14.0,
+        "MF_half": 141.5,
+        "Omega": 0.8784375,
+        "S2_high": 30.5,
+        "S2_low": 19.5
+      },
+      "n": 256,
+      "raw": {
+        "BAND_KILL": false,
+        "FLOOR_KILL": false,
+        "GAP_KILL": false,
+        "MAP_KILL": false,
+        "NO_DOUBLE_KILL": false
+      }
+    },
+    "R_6_3_W2": {
+      "J_delta": 0.0,
+      "MF": [
+        27,
+        27
+      ],
+      "Omega_placement": 0.0,
+      "S2": 58.0,
+      "floor_p": 1.0,
+      "margin": {
+        "MAP": 10.0,
+        "MF_half": 13.5,
+        "Omega": -0.02,
+        "S2_high": 37.0,
+        "S2_low": 13.0
+      },
+      "n": 256,
+      "raw": {
+        "BAND_KILL": false,
+        "FLOOR_KILL": false,
+        "GAP_KILL": true,
+        "MAP_KILL": false,
+        "NO_DOUBLE_KILL": false
+      }
+    },
+    "TWIN41_W2": {
+      "J_delta": -1.0,
+      "MF": [
+        40,
+        27
+      ],
+      "Omega_placement": 0.0,
+      "S2": 54.5,
+      "floor_p": 0.9862334220852063,
+      "margin": {
+        "MAP": 9.0,
+        "MF_half": 26.5,
+        "Omega": -0.02,
+        "S2_high": 40.5,
+        "S2_low": 9.5
+      },
+      "n": 256,
+      "raw": {
+        "BAND_KILL": false,
+        "FLOOR_KILL": false,
+        "GAP_KILL": true,
+        "MAP_KILL": false,
+        "NO_DOUBLE_KILL": false
+      }
+    }
+  },
+  "uniform_no_map": {
+    "J": {
+      "central95": [
+        0,
+        0
+      ],
+      "mean": 0,
+      "median": 0.0,
+      "median_exact95": [
+        0,
+        0
+      ],
+      "n": 64
+    },
+    "MAP_KILL": true,
+    "margin": 93.0,
+    "n": 64,
+    "paired_J_loss": 103.0
+  }
+}

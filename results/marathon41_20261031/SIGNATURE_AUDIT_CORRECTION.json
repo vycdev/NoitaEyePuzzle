@@ -1,0 +1,298 @@
+{
+  "empirical_GAP_KILL_demotion_does_not_waive_exact_contradiction": true,
+  "other_law_positive_witnesses": [
+    {
+      "cipher": [
+        67,
+        80,
+        6,
+        2,
+        36,
+        21,
+        2
+      ],
+      "equal_clocks": [
+        3,
+        6
+      ],
+      "gap": 3,
+      "key_hash": "1ed6e7e872e0c5cb47bf28dc1136596fe080e06327555ac09fdd7e10d6211aef",
+      "law": "TWIN_ARC20",
+      "reachable_from_reset": true,
+      "word": [
+        0,
+        21,
+        0,
+        17,
+        0,
+        0,
+        15
+      ]
+    },
+    {
+      "cipher": [
+        67,
+        43,
+        69,
+        57,
+        53,
+        13,
+        57
+      ],
+      "equal_clocks": [
+        3,
+        6
+      ],
+      "gap": 3,
+      "key_hash": "7883a3845d1535e3993aeb7b2d4a0021ef465fdf609826fbd80a3533e531876f",
+      "law": "PERIOD21_MIX",
+      "reachable_from_reset": true,
+      "word": [
+        0,
+        8,
+        0,
+        16,
+        0,
+        0,
+        8
+      ]
+    }
+  ],
+  "passed": true,
+  "reason": "All readers<=58 and all swap support<=43. In<=12 right actions no slot can reach82; every action therefore flips numerical parity. An odd-length product cannot map an even reader to an even reader, so all odd gaps3..11 are exactly0 for every legal key/source. Allowed Eye receipt has60 such returns.",
+  "rejected_law": "ARC_SWEEP20",
+  "role": "binding analytic eligibility correction before fresh epoch3 draws",
+  "supplied_key_DP": [
+    {
+      "gap": 1,
+      "possible_reader_returns": []
+    },
+    {
+      "gap": 2,
+      "possible_reader_returns": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52
+      ]
+    },
+    {
+      "gap": 3,
+      "possible_reader_returns": []
+    },
+    {
+      "gap": 4,
+      "possible_reader_returns": [
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52
+      ]
+    },
+    {
+      "gap": 5,
+      "possible_reader_returns": []
+    },
+    {
+      "gap": 6,
+      "possible_reader_returns": [
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52
+      ]
+    },
+    {
+      "gap": 7,
+      "possible_reader_returns": []
+    },
+    {
+      "gap": 8,
+      "possible_reader_returns": [
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52
+      ]
+    },
+    {
+      "gap": 9,
+      "possible_reader_returns": []
+    },
+    {
+      "gap": 10,
+      "possible_reader_returns": [
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52
+      ]
+    },
+    {
+      "gap": 11,
+      "possible_reader_returns": []
+    },
+    {
+      "gap": 12,
+      "possible_reader_returns": [
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52
+      ]
+    }
+  ],
+  "universal_certificate": [
+    {
+      "A": 27,
+      "N": 83,
+      "max_reader": 52,
+      "max_slot_after12": 64,
+      "max_swap_support": 43,
+      "odd_gaps_forbidden": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "parity_flips_every_step": true,
+      "spare82_unreachable": true,
+      "universal_over_legal_matching_keys": true
+    },
+    {
+      "A": 30,
+      "N": 83,
+      "max_reader": 58,
+      "max_slot_after12": 70,
+      "max_swap_support": 43,
+      "odd_gaps_forbidden": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "parity_flips_every_step": true,
+      "spare82_unreachable": true,
+      "universal_over_legal_matching_keys": true
+    }
+  ]
+}

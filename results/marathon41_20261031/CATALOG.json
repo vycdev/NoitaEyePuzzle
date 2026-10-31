@@ -1,0 +1,1196 @@
+{
+  "all_after_exposed_Eye": true,
+  "laws": [
+    {
+      "added_key_bits": {
+        "Eye_inferred_bits": 0,
+        "added_secret_parameters": 0,
+        "matching_bits_per_letter": 30.918158710331344,
+        "public_geometry_bits": 0,
+        "qualification": "Underlying per-letter action entropy is declared by its finite shuffle recipe; these are mechanical description bits, never removed Eye bits.",
+        "relative_R6_bits_per_letter": -21.318685107327877
+      },
+      "algorithm": "Single C83. X=even sites0..80; bank=first A X. Swap supports X addresses8..21 and Y odd addresses8..21 (14 per side). FIFO bank shift is modulo A, not41. Supports begin near clock20 and common transport can clear the bank after many differences.",
+      "build_requested": true,
+      "common_algorithm": "Reset permutation deck D to paired reference deck per body. X is the stated independent set of C, Y its complement. Draw each letter P as three disjoint swaps in each stated X/Y support, uniformly by shuffle then first6 entries; reject inadequate support, never substitute identity. U_a=C o P_a. Before input a emit D[x_(a+sum(q+1)) mod A] on the fixed A-reader bank; FIFO3 q contains decoded preceding letters, blanks contribute0. After emit pull Dnew[p]=Dold[U_old(p)] with old=q0, blank uses C. Then shift q. Each letter is decoded by unique emitted reader, and the same transition follows. All bank geometry is public and fixed before keys.",
+      "decode_no_double_proof": "All bank sites belong to X; P preserves X/Y and C(X) is disjoint from X. Thus U(X) misses X, so consecutive labels cannot coincide for any plaintext, including FIFO blank updates. Every D and U is bijective and the A readers are distinct: invert by locating the ciphertext label in D and its unique bank index, subtracting the known shift. After3 common letters, both FIFO contexts agree and all future right actions/readers agree, so D_B o D_A^-1 is one fixed output-label map for every common suffix, independent of absolute clock phase. This proves settling3, not a detector floor.",
+      "id": "ARC_SWEEP20",
+      "nearest": "490-T1;IM26-BG;764-GEOMETRIC_DARK32",
+      "novelty": "Arc-local sparse matching with a finite alphabet bank, distinct from complement cycles and32-step darkness.",
+      "persona": "Tidal sluice stilling-basin engineer",
+      "phase_free_covariance": "All bank sites belong to X; P preserves X/Y and C(X) is disjoint from X. Thus U(X) misses X, so consecutive labels cannot coincide for any plaintext, including FIFO blank updates. Every D and U is bijective and the A readers are distinct: invert by locating the ciphertext label in D and its unique bank index, subtracting the known shift. After3 common letters, both FIFO contexts agree and all future right actions/readers agree, so D_B o D_A^-1 is one fixed output-label map for every common suffix, independent of absolute clock phase. This proves settling3, not a detector floor.",
+      "prediction": {
+        "J_guaranteed_interval": [
+          0,
+          513
+        ],
+        "M_guaranteed_interval": [
+          0,
+          4096
+        ],
+        "S2_guaranteed_interval": [
+          0,
+          1152
+        ],
+        "bin4_design_required_rate": {
+          "at_d": {
+            "1-4": {
+              "n": 5641,
+              "required_rate_if_only_this_bucket_changes": 1.081014004609112,
+              "returns": 2764
+            },
+            "13+": {
+              "n": 46614,
+              "required_rate_if_only_this_bucket_changes": 0.09027330844810572,
+              "returns": 874
+            },
+            "5-12": {
+              "n": 4563,
+              "required_rate_if_only_this_bucket_changes": 0.7606837606837606,
+              "returns": 137
+            }
+          },
+          "measured_tied_rate": 0.06644021260868035,
+          "required_mean_tied_rate_with_unequal_held": 0.1251188003801612,
+          "required_tied_rate_with_chance_unequal": 0.13397120461146922,
+          "target": 34,
+          "tied_returns_per_block": 14.74609375,
+          "tied_supply_per_block": 221.9453125,
+          "unequal_returns_per_block": 6.23046875,
+          "unequal_supply_per_block": 354.0546875
+        },
+        "largest_guaranteed_interval": [
+          1,
+          1027
+        ],
+        "qualification": "Only broad universal bounds and exact conditional equality skeleton are claimed. No unproved natural-text/key marginal forecast is labelled an arithmetic prediction. Source-tie d kernel has already failed transfer in771; narrow point medians would require a new assumption. Menu screen, not these bounds, decides eligibility.",
+        "raw_bins_guaranteed_intervals": [
+          [
+            0,
+            144
+          ],
+          [
+            0,
+            144
+          ],
+          [
+            0,
+            288
+          ],
+          [
+            0,
+            576
+          ],
+          [
+            0,
+            1152
+          ]
+        ],
+        "settled_map_skeleton": {
+          "J": 111,
+          "M": 12,
+          "R": 360,
+          "closures_m": 7,
+          "largest": 5,
+          "scope": "guaranteed settled equality skeleton only; richness and preceding-clock filters can discard it; accidental passages can add to it"
+        }
+      },
+      "scoped_new": true,
+      "scoreboard_family": "Unknown",
+      "settling_length": 3,
+      "signature_audit": "No literal output parity is implied by slot parity. For sparse laws support can mix common-action orbits; full-size action-generated orbit census is mandatory, without key rejection. Cyclic powers in COMMON_PERIOD_SIGN21 retain fixed orbit banks and commute. D83 transitive83 action has no fixed proper bank. Absolute public time is absent in every recipe; no Eye letters or exact mask select a law. Broad interval forecasts cannot certify absence of narrow geometry peaks; the missing allowed Eye17..32 gap spectrum remains an external measurement limit.",
+      "status": "BUILD_SCREEN64"
+    },
+    {
+      "added_key_bits": {
+        "Eye_inferred_bits": 0,
+        "added_secret_parameters": 0,
+        "matching_bits_per_letter": 30.11080378827373,
+        "public_geometry_bits": 0,
+        "qualification": "Underlying per-letter action entropy is declared by its finite shuffle recipe; these are mechanical description bits, never removed Eye bits.",
+        "relative_R6_bits_per_letter": -22.12604002938549
+      },
+      "algorithm": "C has cycles41+41+1. X comprises even local sites0..38 in each41-cycle. Bank interleaves the cycles and takes first A sites. X support=local addresses4..10 on both cycles; Y support=odd local addresses4..9 on both cycles plus the fixed site82 (13 sites). Random matches can cross cycles and involve82. FIFO shift modulo A.",
+      "build_requested": true,
+      "common_algorithm": "Reset permutation deck D to paired reference deck per body. X is the stated independent set of C, Y its complement. Draw each letter P as three disjoint swaps in each stated X/Y support, uniformly by shuffle then first6 entries; reject inadequate support, never substitute identity. U_a=C o P_a. Before input a emit D[x_(a+sum(q+1)) mod A] on the fixed A-reader bank; FIFO3 q contains decoded preceding letters, blanks contribute0. After emit pull Dnew[p]=Dold[U_old(p)] with old=q0, blank uses C. Then shift q. Each letter is decoded by unique emitted reader, and the same transition follows. All bank geometry is public and fixed before keys.",
+      "decode_no_double_proof": "All bank sites belong to X; P preserves X/Y and C(X) is disjoint from X. Thus U(X) misses X, so consecutive labels cannot coincide for any plaintext, including FIFO blank updates. Every D and U is bijective and the A readers are distinct: invert by locating the ciphertext label in D and its unique bank index, subtracting the known shift. After3 common letters, both FIFO contexts agree and all future right actions/readers agree, so D_B o D_A^-1 is one fixed output-label map for every common suffix, independent of absolute clock phase. This proves settling3, not a detector floor.",
+      "id": "TWIN_ARC20",
+      "nearest": "764-TWIN41_R6C3;490-T3;IM26-DG",
+      "novelty": "Two slow arcs clear under the common41 motion while support includes the spare site; no permanent missing output label.",
+      "persona": "Ceramic kiln car sequencer",
+      "phase_free_covariance": "All bank sites belong to X; P preserves X/Y and C(X) is disjoint from X. Thus U(X) misses X, so consecutive labels cannot coincide for any plaintext, including FIFO blank updates. Every D and U is bijective and the A readers are distinct: invert by locating the ciphertext label in D and its unique bank index, subtracting the known shift. After3 common letters, both FIFO contexts agree and all future right actions/readers agree, so D_B o D_A^-1 is one fixed output-label map for every common suffix, independent of absolute clock phase. This proves settling3, not a detector floor.",
+      "prediction": {
+        "J_guaranteed_interval": [
+          0,
+          513
+        ],
+        "M_guaranteed_interval": [
+          0,
+          4096
+        ],
+        "S2_guaranteed_interval": [
+          0,
+          1152
+        ],
+        "bin4_design_required_rate": {
+          "at_d": {
+            "1-4": {
+              "n": 5641,
+              "required_rate_if_only_this_bucket_changes": 1.081014004609112,
+              "returns": 2764
+            },
+            "13+": {
+              "n": 46614,
+              "required_rate_if_only_this_bucket_changes": 0.09027330844810572,
+              "returns": 874
+            },
+            "5-12": {
+              "n": 4563,
+              "required_rate_if_only_this_bucket_changes": 0.7606837606837606,
+              "returns": 137
+            }
+          },
+          "measured_tied_rate": 0.06644021260868035,
+          "required_mean_tied_rate_with_unequal_held": 0.1251188003801612,
+          "required_tied_rate_with_chance_unequal": 0.13397120461146922,
+          "target": 34,
+          "tied_returns_per_block": 14.74609375,
+          "tied_supply_per_block": 221.9453125,
+          "unequal_returns_per_block": 6.23046875,
+          "unequal_supply_per_block": 354.0546875
+        },
+        "largest_guaranteed_interval": [
+          1,
+          1027
+        ],
+        "qualification": "Only broad universal bounds and exact conditional equality skeleton are claimed. No unproved natural-text/key marginal forecast is labelled an arithmetic prediction. Source-tie d kernel has already failed transfer in771; narrow point medians would require a new assumption. Menu screen, not these bounds, decides eligibility.",
+        "raw_bins_guaranteed_intervals": [
+          [
+            0,
+            144
+          ],
+          [
+            0,
+            144
+          ],
+          [
+            0,
+            288
+          ],
+          [
+            0,
+            576
+          ],
+          [
+            0,
+            1152
+          ]
+        ],
+        "settled_map_skeleton": {
+          "J": 111,
+          "M": 12,
+          "R": 360,
+          "closures_m": 7,
+          "largest": 5,
+          "scope": "guaranteed settled equality skeleton only; richness and preceding-clock filters can discard it; accidental passages can add to it"
+        }
+      },
+      "scoped_new": true,
+      "scoreboard_family": "Unknown",
+      "settling_length": 3,
+      "signature_audit": "No literal output parity is implied by slot parity. For sparse laws support can mix common-action orbits; full-size action-generated orbit census is mandatory, without key rejection. Cyclic powers in COMMON_PERIOD_SIGN21 retain fixed orbit banks and commute. D83 transitive83 action has no fixed proper bank. Absolute public time is absent in every recipe; no Eye letters or exact mask select a law. Broad interval forecasts cannot certify absence of narrow geometry peaks; the missing allowed Eye17..32 gap spectrum remains an external measurement limit.",
+      "status": "BUILD_SCREEN64"
+    },
+    {
+      "added_key_bits": {
+        "Eye_inferred_bits": 0,
+        "added_secret_parameters": 0,
+        "matching_bits_per_letter": 52.225386219059246,
+        "public_geometry_bits": 0,
+        "qualification": "Underlying per-letter action entropy is declared by its finite shuffle recipe; these are mechanical description bits, never removed Eye bits.",
+        "relative_R6_bits_per_letter": -0.011457598599974972
+      },
+      "algorithm": "C cycles21+21+21+20. X=first10 even local sites per cycle (40). Bank interleaves the four X lists, first A entries. P uses full X and Y. FIFO shift modulo A.",
+      "build_requested": true,
+      "common_algorithm": "Reset permutation deck D to paired reference deck per body. X is the stated independent set of C, Y its complement. Draw each letter P as three disjoint swaps in each stated X/Y support, uniformly by shuffle then first6 entries; reject inadequate support, never substitute identity. U_a=C o P_a. Before input a emit D[x_(a+sum(q+1)) mod A] on the fixed A-reader bank; FIFO3 q contains decoded preceding letters, blanks contribute0. After emit pull Dnew[p]=Dold[U_old(p)] with old=q0, blank uses C. Then shift q. Each letter is decoded by unique emitted reader, and the same transition follows. All bank geometry is public and fixed before keys.",
+      "decode_no_double_proof": "All bank sites belong to X; P preserves X/Y and C(X) is disjoint from X. Thus U(X) misses X, so consecutive labels cannot coincide for any plaintext, including FIFO blank updates. Every D and U is bijective and the A readers are distinct: invert by locating the ciphertext label in D and its unique bank index, subtracting the known shift. After3 common letters, both FIFO contexts agree and all future right actions/readers agree, so D_B o D_A^-1 is one fixed output-label map for every common suffix, independent of absolute clock phase. This proves settling3, not a detector floor.",
+      "id": "PERIOD21_MIX",
+      "nearest": "764-TWIN41_R6C3;IM32-LONG_CYCLE;490-T3",
+      "novelty": "A new parameterized common-cycle recipe, explicitly an extension of the earlier odd-cycle law.",
+      "persona": "Spin-echo pulse programmer",
+      "phase_free_covariance": "All bank sites belong to X; P preserves X/Y and C(X) is disjoint from X. Thus U(X) misses X, so consecutive labels cannot coincide for any plaintext, including FIFO blank updates. Every D and U is bijective and the A readers are distinct: invert by locating the ciphertext label in D and its unique bank index, subtracting the known shift. After3 common letters, both FIFO contexts agree and all future right actions/readers agree, so D_B o D_A^-1 is one fixed output-label map for every common suffix, independent of absolute clock phase. This proves settling3, not a detector floor.",
+      "prediction": {
+        "J_guaranteed_interval": [
+          0,
+          513
+        ],
+        "M_guaranteed_interval": [
+          0,
+          4096
+        ],
+        "S2_guaranteed_interval": [
+          0,
+          1152
+        ],
+        "bin4_design_required_rate": {
+          "at_d": {
+            "1-4": {
+              "n": 5641,
+              "required_rate_if_only_this_bucket_changes": 1.081014004609112,
+              "returns": 2764
+            },
+            "13+": {
+              "n": 46614,
+              "required_rate_if_only_this_bucket_changes": 0.09027330844810572,
+              "returns": 874
+            },
+            "5-12": {
+              "n": 4563,
+              "required_rate_if_only_this_bucket_changes": 0.7606837606837606,
+              "returns": 137
+            }
+          },
+          "measured_tied_rate": 0.06644021260868035,
+          "required_mean_tied_rate_with_unequal_held": 0.1251188003801612,
+          "required_tied_rate_with_chance_unequal": 0.13397120461146922,
+          "target": 34,
+          "tied_returns_per_block": 14.74609375,
+          "tied_supply_per_block": 221.9453125,
+          "unequal_returns_per_block": 6.23046875,
+          "unequal_supply_per_block": 354.0546875
+        },
+        "largest_guaranteed_interval": [
+          1,
+          1027
+        ],
+        "qualification": "Only broad universal bounds and exact conditional equality skeleton are claimed. No unproved natural-text/key marginal forecast is labelled an arithmetic prediction. Source-tie d kernel has already failed transfer in771; narrow point medians would require a new assumption. Menu screen, not these bounds, decides eligibility.",
+        "raw_bins_guaranteed_intervals": [
+          [
+            0,
+            144
+          ],
+          [
+            0,
+            144
+          ],
+          [
+            0,
+            288
+          ],
+          [
+            0,
+            576
+          ],
+          [
+            0,
+            1152
+          ]
+        ],
+        "settled_map_skeleton": {
+          "J": 111,
+          "M": 12,
+          "R": 360,
+          "closures_m": 7,
+          "largest": 5,
+          "scope": "guaranteed settled equality skeleton only; richness and preceding-clock filters can discard it; accidental passages can add to it"
+        }
+      },
+      "scoped_new": false,
+      "scoreboard_family": "Letter-dependent",
+      "settling_length": 3,
+      "signature_audit": "No literal output parity is implied by slot parity. For sparse laws support can mix common-action orbits; full-size action-generated orbit census is mandatory, without key rejection. Cyclic powers in COMMON_PERIOD_SIGN21 retain fixed orbit banks and commute. D83 transitive83 action has no fixed proper bank. Absolute public time is absent in every recipe; no Eye letters or exact mask select a law. Broad interval forecasts cannot certify absence of narrow geometry peaks; the missing allowed Eye17..32 gap spectrum remains an external measurement limit.",
+      "status": "BUILD_SCREEN64"
+    },
+    {
+      "added_key_bits": {
+        "Eye_inferred_bits": 0,
+        "added_secret_parameters": 0,
+        "public_geometry_bits": 0,
+        "qualification": "Underlying per-letter action entropy is declared by its finite shuffle recipe; these are mechanical description bits, never removed Eye bits."
+      },
+      "algorithm": "C83, full even X, firstA readers. For each letter independently shuffle the14 X addresses8..21 and14 odd Y addresses8..21, pair all consecutive entries (seven swaps each side). FIFO3 and delayed commits as COMMON.",
+      "build_requested": false,
+      "common_algorithm": "Reset permutation deck D to paired reference deck per body. X is the stated independent set of C, Y its complement. Draw each letter P as three disjoint swaps in each stated X/Y support, uniformly by shuffle then first6 entries; reject inadequate support, never substitute identity. U_a=C o P_a. Before input a emit D[x_(a+sum(q+1)) mod A] on the fixed A-reader bank; FIFO3 q contains decoded preceding letters, blanks contribute0. After emit pull Dnew[p]=Dold[U_old(p)] with old=q0, blank uses C. Then shift q. Each letter is decoded by unique emitted reader, and the same transition follows. All bank geometry is public and fixed before keys.",
+      "decode_no_double_proof": "All bank sites belong to X; P preserves X/Y and C(X) is disjoint from X. Thus U(X) misses X, so consecutive labels cannot coincide for any plaintext, including FIFO blank updates. Every D and U is bijective and the A readers are distinct: invert by locating the ciphertext label in D and its unique bank index, subtracting the known shift. After3 common letters, both FIFO contexts agree and all future right actions/readers agree, so D_B o D_A^-1 is one fixed output-label map for every common suffix, independent of absolute clock phase. This proves settling3, not a detector floor.",
+      "id": "ARC_DENSE_REFLECT20",
+      "nearest": "ARC_SWEEP20;IM26-RF;IM32-SND",
+      "novelty": "Dense randomized local involutions replace both the complement reflection and sparse six-swap law.",
+      "persona": "Escapement fusee restorer",
+      "phase_free_covariance": "All bank sites belong to X; P preserves X/Y and C(X) is disjoint from X. Thus U(X) misses X, so consecutive labels cannot coincide for any plaintext, including FIFO blank updates. Every D and U is bijective and the A readers are distinct: invert by locating the ciphertext label in D and its unique bank index, subtracting the known shift. After3 common letters, both FIFO contexts agree and all future right actions/readers agree, so D_B o D_A^-1 is one fixed output-label map for every common suffix, independent of absolute clock phase. This proves settling3, not a detector floor.",
+      "prediction": {
+        "J_guaranteed_interval": [
+          0,
+          513
+        ],
+        "M_guaranteed_interval": [
+          0,
+          4096
+        ],
+        "S2_guaranteed_interval": [
+          0,
+          1152
+        ],
+        "bin4_design_required_rate": {
+          "at_d": {
+            "1-4": {
+              "n": 5641,
+              "required_rate_if_only_this_bucket_changes": 1.081014004609112,
+              "returns": 2764
+            },
+            "13+": {
+              "n": 46614,
+              "required_rate_if_only_this_bucket_changes": 0.09027330844810572,
+              "returns": 874
+            },
+            "5-12": {
+              "n": 4563,
+              "required_rate_if_only_this_bucket_changes": 0.7606837606837606,
+              "returns": 137
+            }
+          },
+          "measured_tied_rate": 0.06644021260868035,
+          "required_mean_tied_rate_with_unequal_held": 0.1251188003801612,
+          "required_tied_rate_with_chance_unequal": 0.13397120461146922,
+          "target": 34,
+          "tied_returns_per_block": 14.74609375,
+          "tied_supply_per_block": 221.9453125,
+          "unequal_returns_per_block": 6.23046875,
+          "unequal_supply_per_block": 354.0546875
+        },
+        "largest_guaranteed_interval": [
+          1,
+          1027
+        ],
+        "qualification": "Only broad universal bounds and exact conditional equality skeleton are claimed. No unproved natural-text/key marginal forecast is labelled an arithmetic prediction. Source-tie d kernel has already failed transfer in771; narrow point medians would require a new assumption. Menu screen, not these bounds, decides eligibility.",
+        "raw_bins_guaranteed_intervals": [
+          [
+            0,
+            144
+          ],
+          [
+            0,
+            144
+          ],
+          [
+            0,
+            288
+          ],
+          [
+            0,
+            576
+          ],
+          [
+            0,
+            1152
+          ]
+        ],
+        "settled_map_skeleton": {
+          "J": 111,
+          "M": 12,
+          "R": 360,
+          "closures_m": 7,
+          "largest": 5,
+          "scope": "guaranteed settled equality skeleton only; richness and preceding-clock filters can discard it; accidental passages can add to it"
+        }
+      },
+      "scoped_new": true,
+      "scoreboard_family": "Unknown",
+      "settling_length": 3,
+      "signature_audit": "No literal output parity is implied by slot parity. For sparse laws support can mix common-action orbits; full-size action-generated orbit census is mandatory, without key rejection. Cyclic powers in COMMON_PERIOD_SIGN21 retain fixed orbit banks and commute. D83 transitive83 action has no fixed proper bank. Absolute public time is absent in every recipe; no Eye letters or exact mask select a law. Broad interval forecasts cannot certify absence of narrow geometry peaks; the missing allowed Eye17..32 gap spectrum remains an external measurement limit.",
+      "status": "UNBUILT"
+    },
+    {
+      "added_key_bits": {
+        "Eye_inferred_bits": 0,
+        "added_secret_parameters": 0,
+        "public_geometry_bits": 0,
+        "qualification": "Underlying per-letter action entropy is declared by its finite shuffle recipe; these are mechanical description bits, never removed Eye bits."
+      },
+      "algorithm": "C83 and unchanged R6 P. Read even slot2*((a+sum(last20 letters+1)) mod41). Update immediately by U_a=C P_a; context blanks0, reset20 slots.",
+      "build_requested": false,
+      "common_algorithm": "Reset permutation deck D to paired reference deck per body. X is the stated independent set of C, Y its complement. Draw each letter P as three disjoint swaps in each stated X/Y support, uniformly by shuffle then first6 entries; reject inadequate support, never substitute identity. U_a=C o P_a. Before input a emit D[x_(a+sum(q+1)) mod A] on the fixed A-reader bank; FIFO3 q contains decoded preceding letters, blanks contribute0. After emit pull Dnew[p]=Dold[U_old(p)] with old=q0, blank uses C. Then shift q. Each letter is decoded by unique emitted reader, and the same transition follows. All bank geometry is public and fixed before keys.",
+      "decode_no_double_proof": "All bank sites belong to X; P preserves X/Y and C(X) is disjoint from X. Thus U(X) misses X, so consecutive labels cannot coincide for any plaintext, including FIFO blank updates. Every D and U is bijective and the A readers are distinct: invert by locating the ciphertext label in D and its unique bank index, subtracting the known shift. After20 common letters, both FIFO contexts agree and all future right actions/readers agree, so D_B o D_A^-1 is one fixed output-label map for every common suffix, independent of absolute clock phase. This proves settling20, not a detector floor.",
+      "id": "SLOW_TRACK_SUM20",
+      "nearest": "548-PIPE_SUM;582-QT_TC6_3",
+      "novelty": "Long FIFO reader extension; the slow track clears after20 common letters, with a large fair-text closure cost.",
+      "persona": "Tidal sluice stilling-basin engineer",
+      "phase_free_covariance": "All bank sites belong to X; P preserves X/Y and C(X) is disjoint from X. Thus U(X) misses X, so consecutive labels cannot coincide for any plaintext, including FIFO blank updates. Every D and U is bijective and the A readers are distinct: invert by locating the ciphertext label in D and its unique bank index, subtracting the known shift. After20 common letters, both FIFO contexts agree and all future right actions/readers agree, so D_B o D_A^-1 is one fixed output-label map for every common suffix, independent of absolute clock phase. This proves settling20, not a detector floor.",
+      "prediction": {
+        "J_guaranteed_interval": [
+          0,
+          513
+        ],
+        "M_guaranteed_interval": [
+          0,
+          4096
+        ],
+        "S2_guaranteed_interval": [
+          0,
+          1152
+        ],
+        "bin4_design_required_rate": {
+          "at_d": {
+            "1-4": {
+              "n": 5641,
+              "required_rate_if_only_this_bucket_changes": 1.081014004609112,
+              "returns": 2764
+            },
+            "13+": {
+              "n": 46614,
+              "required_rate_if_only_this_bucket_changes": 0.09027330844810572,
+              "returns": 874
+            },
+            "5-12": {
+              "n": 4563,
+              "required_rate_if_only_this_bucket_changes": 0.7606837606837606,
+              "returns": 137
+            }
+          },
+          "measured_tied_rate": 0.06644021260868035,
+          "required_mean_tied_rate_with_unequal_held": 0.1251188003801612,
+          "required_tied_rate_with_chance_unequal": 0.13397120461146922,
+          "target": 34,
+          "tied_returns_per_block": 14.74609375,
+          "tied_supply_per_block": 221.9453125,
+          "unequal_returns_per_block": 6.23046875,
+          "unequal_supply_per_block": 354.0546875
+        },
+        "largest_guaranteed_interval": [
+          1,
+          1027
+        ],
+        "qualification": "Only broad universal bounds and exact conditional equality skeleton are claimed. No unproved natural-text/key marginal forecast is labelled an arithmetic prediction. Source-tie d kernel has already failed transfer in771; narrow point medians would require a new assumption. Menu screen, not these bounds, decides eligibility.",
+        "raw_bins_guaranteed_intervals": [
+          [
+            0,
+            144
+          ],
+          [
+            0,
+            144
+          ],
+          [
+            0,
+            288
+          ],
+          [
+            0,
+            576
+          ],
+          [
+            0,
+            1152
+          ]
+        ],
+        "settled_map_skeleton": {
+          "J": 111,
+          "M": 11,
+          "R": 360,
+          "closures_m": 3,
+          "largest": 5,
+          "scope": "guaranteed settled equality skeleton only; richness and preceding-clock filters can discard it; accidental passages can add to it"
+        }
+      },
+      "scoped_new": false,
+      "scoreboard_family": "Letter-dependent",
+      "settling_length": 20,
+      "signature_audit": "No literal output parity is implied by slot parity. For sparse laws support can mix common-action orbits; full-size action-generated orbit census is mandatory, without key rejection. Cyclic powers in COMMON_PERIOD_SIGN21 retain fixed orbit banks and commute. D83 transitive83 action has no fixed proper bank. Absolute public time is absent in every recipe; no Eye letters or exact mask select a law. Broad interval forecasts cannot certify absence of narrow geometry peaks; the missing allowed Eye17..32 gap spectrum remains an external measurement limit.",
+      "status": "NOT_BUILT_FORCED_CLASS_ABOVE7"
+    },
+    {
+      "added_key_bits": {
+        "Eye_inferred_bits": 0,
+        "added_secret_parameters": 0,
+        "public_geometry_bits": 0,
+        "qualification": "Underlying per-letter action entropy is declared by its finite shuffle recipe; these are mechanical description bits, never removed Eye bits."
+      },
+      "algorithm": "State g in D83 starts identity. Read D[g(a)] for a=0..A-1. Choose each reflection h_a(x)=k_a-x uniformly from k_a outside {a+b mod83:b=0..A-1}. Update g<-g h_a. D is the arbitrary paired deck.",
+      "build_requested": false,
+      "common_algorithm": "Emit outer-D(g(a)); update g right by h_a.",
+      "decode_no_double_proof": "Distinct a give distinct D(g(a)). h_a(R) excludes a, so the next output differs from the current for every next input. Decode by unique inverse reader; g follows decoded inputs. For any two states, g_B g_A^-1 gives a fixed relabelling under every common right word.",
+      "id": "D83_COLLISION_CUE20",
+      "nearest": "496-T3;511-D83;546-D83",
+      "novelty": "Existing update-collision family, audited for the proposed delayed-hazard claim, not novel.",
+      "persona": "Ceramic kiln car sequencer",
+      "phase_free_covariance": "Distinct a give distinct D(g(a)). h_a(R) excludes a, so the next output differs from the current for every next input. Decode by unique inverse reader; g follows decoded inputs. For any two states, g_B g_A^-1 gives a fixed relabelling under every common right word. Same-input right multiplication is reversible: after a fork, common inputs can merge states immediately or never. A universal hazard rising near20 after an equal suffix is therefore impossible; later unequal inputs may still merge. D83 rotations have order83 and reflections2, so a built-in21 return period is absent.",
+      "prediction": {
+        "J_guaranteed_interval": [
+          0,
+          513
+        ],
+        "M_guaranteed_interval": [
+          0,
+          4096
+        ],
+        "S2_guaranteed_interval": [
+          0,
+          1152
+        ],
+        "bin4_design_required_rate": {
+          "at_d": {
+            "1-4": {
+              "n": 5641,
+              "required_rate_if_only_this_bucket_changes": 1.081014004609112,
+              "returns": 2764
+            },
+            "13+": {
+              "n": 46614,
+              "required_rate_if_only_this_bucket_changes": 0.09027330844810572,
+              "returns": 874
+            },
+            "5-12": {
+              "n": 4563,
+              "required_rate_if_only_this_bucket_changes": 0.7606837606837606,
+              "returns": 137
+            }
+          },
+          "measured_tied_rate": 0.06644021260868035,
+          "required_mean_tied_rate_with_unequal_held": 0.1251188003801612,
+          "required_tied_rate_with_chance_unequal": 0.13397120461146922,
+          "target": 34,
+          "tied_returns_per_block": 14.74609375,
+          "tied_supply_per_block": 221.9453125,
+          "unequal_returns_per_block": 6.23046875,
+          "unequal_supply_per_block": 354.0546875
+        },
+        "largest_guaranteed_interval": [
+          1,
+          1027
+        ],
+        "qualification": "Only broad universal bounds and exact conditional equality skeleton are claimed. No unproved natural-text/key marginal forecast is labelled an arithmetic prediction. Source-tie d kernel has already failed transfer in771; narrow point medians would require a new assumption. Menu screen, not these bounds, decides eligibility.",
+        "raw_bins_guaranteed_intervals": [
+          [
+            0,
+            144
+          ],
+          [
+            0,
+            144
+          ],
+          [
+            0,
+            288
+          ],
+          [
+            0,
+            576
+          ],
+          [
+            0,
+            1152
+          ]
+        ],
+        "settled_map_skeleton": {
+          "J": 111,
+          "M": 12,
+          "R": 363,
+          "closures_m": 7,
+          "largest": 5,
+          "scope": "guaranteed settled equality skeleton only; richness and preceding-clock filters can discard it; accidental passages can add to it"
+        }
+      },
+      "scoped_new": false,
+      "scoreboard_family": "Letter-dependent",
+      "settling_length": 0,
+      "signature_audit": "No literal output parity is implied by slot parity. For sparse laws support can mix common-action orbits; full-size action-generated orbit census is mandatory, without key rejection. Cyclic powers in COMMON_PERIOD_SIGN21 retain fixed orbit banks and commute. D83 transitive83 action has no fixed proper bank. Absolute public time is absent in every recipe; no Eye letters or exact mask select a law. Broad interval forecasts cannot certify absence of narrow geometry peaks; the missing allowed Eye17..32 gap spectrum remains an external measurement limit.",
+      "status": "UNBUILT"
+    },
+    {
+      "added_key_bits": {
+        "Eye_inferred_bits": 0,
+        "added_secret_parameters": 0,
+        "public_geometry_bits": 0,
+        "qualification": "Underlying per-letter action entropy is declared by its finite shuffle recipe; these are mechanical description bits, never removed Eye bits."
+      },
+      "algorithm": "C83 and X even. H rotates X and Y internally by20. At a apply U=C P_a H P_old^-1 H^-1 with old=FIFO20 head, identity if blank. Fixed firstA even readers.",
+      "build_requested": false,
+      "common_algorithm": "Reset permutation deck D to paired reference deck per body. X is the stated independent set of C, Y its complement. Draw each letter P as three disjoint swaps in each stated X/Y support, uniformly by shuffle then first6 entries; reject inadequate support, never substitute identity. U_a=C o P_a. Before input a emit D[x_(a+sum(q+1)) mod A] on the fixed A-reader bank; FIFO3 q contains decoded preceding letters, blanks contribute0. After emit pull Dnew[p]=Dold[U_old(p)] with old=q0, blank uses C. Then shift q. Each letter is decoded by unique emitted reader, and the same transition follows. All bank geometry is public and fixed before keys.",
+      "decode_no_double_proof": "All bank sites belong to X; P preserves X/Y and C(X) is disjoint from X. Thus U(X) misses X, so consecutive labels cannot coincide for any plaintext, including FIFO blank updates. Every D and U is bijective and the A readers are distinct: invert by locating the ciphertext label in D and its unique bank index, subtracting the known shift. After20 common letters, both FIFO contexts agree and all future right actions/readers agree, so D_B o D_A^-1 is one fixed output-label map for every common suffix, independent of absolute clock phase. This proves settling20, not a detector floor.",
+      "id": "TRANSPORTED_ECHO20",
+      "nearest": "764-TRANSPORTED_ANTIPULSE32;490-T1;548-PIPE",
+      "novelty": "Twenty-clock support-preserving echo extension; finite context, legal no doubles, fair-text cost may exclude.",
+      "persona": "Spin-echo pulse programmer",
+      "phase_free_covariance": "All bank sites belong to X; P preserves X/Y and C(X) is disjoint from X. Thus U(X) misses X, so consecutive labels cannot coincide for any plaintext, including FIFO blank updates. Every D and U is bijective and the A readers are distinct: invert by locating the ciphertext label in D and its unique bank index, subtracting the known shift. After20 common letters, both FIFO contexts agree and all future right actions/readers agree, so D_B o D_A^-1 is one fixed output-label map for every common suffix, independent of absolute clock phase. This proves settling20, not a detector floor.",
+      "prediction": {
+        "J_guaranteed_interval": [
+          0,
+          513
+        ],
+        "M_guaranteed_interval": [
+          0,
+          4096
+        ],
+        "S2_guaranteed_interval": [
+          0,
+          1152
+        ],
+        "bin4_design_required_rate": {
+          "at_d": {
+            "1-4": {
+              "n": 5641,
+              "required_rate_if_only_this_bucket_changes": 1.081014004609112,
+              "returns": 2764
+            },
+            "13+": {
+              "n": 46614,
+              "required_rate_if_only_this_bucket_changes": 0.09027330844810572,
+              "returns": 874
+            },
+            "5-12": {
+              "n": 4563,
+              "required_rate_if_only_this_bucket_changes": 0.7606837606837606,
+              "returns": 137
+            }
+          },
+          "measured_tied_rate": 0.06644021260868035,
+          "required_mean_tied_rate_with_unequal_held": 0.1251188003801612,
+          "required_tied_rate_with_chance_unequal": 0.13397120461146922,
+          "target": 34,
+          "tied_returns_per_block": 14.74609375,
+          "tied_supply_per_block": 221.9453125,
+          "unequal_returns_per_block": 6.23046875,
+          "unequal_supply_per_block": 354.0546875
+        },
+        "largest_guaranteed_interval": [
+          1,
+          1027
+        ],
+        "qualification": "Only broad universal bounds and exact conditional equality skeleton are claimed. No unproved natural-text/key marginal forecast is labelled an arithmetic prediction. Source-tie d kernel has already failed transfer in771; narrow point medians would require a new assumption. Menu screen, not these bounds, decides eligibility.",
+        "raw_bins_guaranteed_intervals": [
+          [
+            0,
+            144
+          ],
+          [
+            0,
+            144
+          ],
+          [
+            0,
+            288
+          ],
+          [
+            0,
+            576
+          ],
+          [
+            0,
+            1152
+          ]
+        ],
+        "settled_map_skeleton": {
+          "J": 111,
+          "M": 11,
+          "R": 360,
+          "closures_m": 3,
+          "largest": 5,
+          "scope": "guaranteed settled equality skeleton only; richness and preceding-clock filters can discard it; accidental passages can add to it"
+        }
+      },
+      "scoped_new": false,
+      "scoreboard_family": "Letter-dependent",
+      "settling_length": 20,
+      "signature_audit": "No literal output parity is implied by slot parity. For sparse laws support can mix common-action orbits; full-size action-generated orbit census is mandatory, without key rejection. Cyclic powers in COMMON_PERIOD_SIGN21 retain fixed orbit banks and commute. D83 transitive83 action has no fixed proper bank. Absolute public time is absent in every recipe; no Eye letters or exact mask select a law. Broad interval forecasts cannot certify absence of narrow geometry peaks; the missing allowed Eye17..32 gap spectrum remains an external measurement limit.",
+      "status": "NOT_BUILT_FORCED_CLASS_ABOVE7"
+    },
+    {
+      "added_key_bits": {
+        "Eye_inferred_bits": 0,
+        "added_secret_parameters": 0,
+        "public_geometry_bits": 0,
+        "qualification": "Underlying per-letter action entropy is declared by its finite shuffle recipe; these are mechanical description bits, never removed Eye bits."
+      },
+      "algorithm": "C cycles21+21+21+20, same independent X. Each letter has one fair public-seed bit epsilon in{-1,+1}; emit D[x_a] then pull by C^epsilon. No context.",
+      "build_requested": false,
+      "common_algorithm": "Reset permutation deck D to paired reference deck per body. X is the stated independent set of C, Y its complement. Draw each letter P as three disjoint swaps in each stated X/Y support, uniformly by shuffle then first6 entries; reject inadequate support, never substitute identity. U_a=C o P_a. Before input a emit D[x_(a+sum(q+1)) mod A] on the fixed A-reader bank; FIFO3 q contains decoded preceding letters, blanks contribute0. After emit pull Dnew[p]=Dold[U_old(p)] with old=q0, blank uses C. Then shift q. Each letter is decoded by unique emitted reader, and the same transition follows. All bank geometry is public and fixed before keys.",
+      "decode_no_double_proof": "C and C^-1 both map X to disjoint local odd/final sites, so no doubles. Readers injective, decoder follows known signed powers. All suffix powers commute, giving s0 fixed label maps; guaranteed maps commute, so no guaranteed119 noncommutations.",
+      "id": "COMMON_PERIOD_SIGN21",
+      "nearest": "490-T3;198-abelian;PERIOD21_MIX",
+      "novelty": "Commuting common-action extension; powers +/-1 both take X outside X. Guaranteed relabellings commute; accidental detected arrows need separate measurement.",
+      "persona": "Escapement fusee restorer",
+      "phase_free_covariance": "C and C^-1 both map X to disjoint local odd/final sites, so no doubles. Readers injective, decoder follows known signed powers. All suffix powers commute, giving s0 fixed label maps; guaranteed maps commute, so no guaranteed119 noncommutations.",
+      "prediction": {
+        "J_guaranteed_interval": [
+          0,
+          513
+        ],
+        "M_guaranteed_interval": [
+          0,
+          4096
+        ],
+        "S2_guaranteed_interval": [
+          0,
+          1152
+        ],
+        "bin4_design_required_rate": {
+          "at_d": {
+            "1-4": {
+              "n": 5641,
+              "required_rate_if_only_this_bucket_changes": 1.081014004609112,
+              "returns": 2764
+            },
+            "13+": {
+              "n": 46614,
+              "required_rate_if_only_this_bucket_changes": 0.09027330844810572,
+              "returns": 874
+            },
+            "5-12": {
+              "n": 4563,
+              "required_rate_if_only_this_bucket_changes": 0.7606837606837606,
+              "returns": 137
+            }
+          },
+          "measured_tied_rate": 0.06644021260868035,
+          "required_mean_tied_rate_with_unequal_held": 0.1251188003801612,
+          "required_tied_rate_with_chance_unequal": 0.13397120461146922,
+          "target": 34,
+          "tied_returns_per_block": 14.74609375,
+          "tied_supply_per_block": 221.9453125,
+          "unequal_returns_per_block": 6.23046875,
+          "unequal_supply_per_block": 354.0546875
+        },
+        "largest_guaranteed_interval": [
+          1,
+          1027
+        ],
+        "qualification": "Only broad universal bounds and exact conditional equality skeleton are claimed. No unproved natural-text/key marginal forecast is labelled an arithmetic prediction. Source-tie d kernel has already failed transfer in771; narrow point medians would require a new assumption. Menu screen, not these bounds, decides eligibility.",
+        "raw_bins_guaranteed_intervals": [
+          [
+            0,
+            144
+          ],
+          [
+            0,
+            144
+          ],
+          [
+            0,
+            288
+          ],
+          [
+            0,
+            576
+          ],
+          [
+            0,
+            1152
+          ]
+        ],
+        "settled_map_skeleton": {
+          "J": 111,
+          "M": 12,
+          "R": 363,
+          "closures_m": 7,
+          "largest": 5,
+          "scope": "guaranteed settled equality skeleton only; richness and preceding-clock filters can discard it; accidental passages can add to it"
+        }
+      },
+      "scoped_new": false,
+      "scoreboard_family": "Letter-dependent",
+      "settling_length": 0,
+      "signature_audit": "No literal output parity is implied by slot parity. For sparse laws support can mix common-action orbits; full-size action-generated orbit census is mandatory, without key rejection. Cyclic powers in COMMON_PERIOD_SIGN21 retain fixed orbit banks and commute. D83 transitive83 action has no fixed proper bank. Absolute public time is absent in every recipe; no Eye letters or exact mask select a law. Broad interval forecasts cannot certify absence of narrow geometry peaks; the missing allowed Eye17..32 gap spectrum remains an external measurement limit.",
+      "status": "UNBUILT"
+    },
+    {
+      "added_key_bits": {
+        "Eye_inferred_bits": 0,
+        "added_secret_parameters": 0,
+        "public_geometry_bits": 0,
+        "qualification": "Underlying per-letter action entropy is declared by its finite shuffle recipe; these are mechanical description bits, never removed Eye bits."
+      },
+      "algorithm": "C cycles41+41+1, interleaved X bank as TWIN_ARC20. X support local even addresses{0,1,9,10,18,19} per cycle. Y uses corresponding odd sites plus82. Three random swaps per side. FIFO3 modulo A and delayed commit.",
+      "build_requested": false,
+      "common_algorithm": "Reset permutation deck D to paired reference deck per body. X is the stated independent set of C, Y its complement. Draw each letter P as three disjoint swaps in each stated X/Y support, uniformly by shuffle then first6 entries; reject inadequate support, never substitute identity. U_a=C o P_a. Before input a emit D[x_(a+sum(q+1)) mod A] on the fixed A-reader bank; FIFO3 q contains decoded preceding letters, blanks contribute0. After emit pull Dnew[p]=Dold[U_old(p)] with old=q0, blank uses C. Then shift q. Each letter is decoded by unique emitted reader, and the same transition follows. All bank geometry is public and fixed before keys.",
+      "decode_no_double_proof": "All bank sites belong to X; P preserves X/Y and C(X) is disjoint from X. Thus U(X) misses X, so consecutive labels cannot coincide for any plaintext, including FIFO blank updates. Every D and U is bijective and the A readers are distinct: invert by locating the ciphertext label in D and its unique bank index, subtracting the known shift. After3 common letters, both FIFO contexts agree and all future right actions/readers agree, so D_B o D_A^-1 is one fixed output-label map for every common suffix, independent of absolute clock phase. This proves settling3, not a detector floor.",
+      "id": "ARC_TRIPLE_NOTCH",
+      "nearest": "TWIN_ARC20;IM26-DG;IM26-SF",
+      "novelty": "Three separated support packets seek two clearance shoulders rather than a single aperture.",
+      "persona": "Tidal sluice stilling-basin engineer",
+      "phase_free_covariance": "All bank sites belong to X; P preserves X/Y and C(X) is disjoint from X. Thus U(X) misses X, so consecutive labels cannot coincide for any plaintext, including FIFO blank updates. Every D and U is bijective and the A readers are distinct: invert by locating the ciphertext label in D and its unique bank index, subtracting the known shift. After3 common letters, both FIFO contexts agree and all future right actions/readers agree, so D_B o D_A^-1 is one fixed output-label map for every common suffix, independent of absolute clock phase. This proves settling3, not a detector floor.",
+      "prediction": {
+        "J_guaranteed_interval": [
+          0,
+          513
+        ],
+        "M_guaranteed_interval": [
+          0,
+          4096
+        ],
+        "S2_guaranteed_interval": [
+          0,
+          1152
+        ],
+        "bin4_design_required_rate": {
+          "at_d": {
+            "1-4": {
+              "n": 5641,
+              "required_rate_if_only_this_bucket_changes": 1.081014004609112,
+              "returns": 2764
+            },
+            "13+": {
+              "n": 46614,
+              "required_rate_if_only_this_bucket_changes": 0.09027330844810572,
+              "returns": 874
+            },
+            "5-12": {
+              "n": 4563,
+              "required_rate_if_only_this_bucket_changes": 0.7606837606837606,
+              "returns": 137
+            }
+          },
+          "measured_tied_rate": 0.06644021260868035,
+          "required_mean_tied_rate_with_unequal_held": 0.1251188003801612,
+          "required_tied_rate_with_chance_unequal": 0.13397120461146922,
+          "target": 34,
+          "tied_returns_per_block": 14.74609375,
+          "tied_supply_per_block": 221.9453125,
+          "unequal_returns_per_block": 6.23046875,
+          "unequal_supply_per_block": 354.0546875
+        },
+        "largest_guaranteed_interval": [
+          1,
+          1027
+        ],
+        "qualification": "Only broad universal bounds and exact conditional equality skeleton are claimed. No unproved natural-text/key marginal forecast is labelled an arithmetic prediction. Source-tie d kernel has already failed transfer in771; narrow point medians would require a new assumption. Menu screen, not these bounds, decides eligibility.",
+        "raw_bins_guaranteed_intervals": [
+          [
+            0,
+            144
+          ],
+          [
+            0,
+            144
+          ],
+          [
+            0,
+            288
+          ],
+          [
+            0,
+            576
+          ],
+          [
+            0,
+            1152
+          ]
+        ],
+        "settled_map_skeleton": {
+          "J": 111,
+          "M": 12,
+          "R": 360,
+          "closures_m": 7,
+          "largest": 5,
+          "scope": "guaranteed settled equality skeleton only; richness and preceding-clock filters can discard it; accidental passages can add to it"
+        }
+      },
+      "scoped_new": true,
+      "scoreboard_family": "Unknown",
+      "settling_length": 3,
+      "signature_audit": "No literal output parity is implied by slot parity. For sparse laws support can mix common-action orbits; full-size action-generated orbit census is mandatory, without key rejection. Cyclic powers in COMMON_PERIOD_SIGN21 retain fixed orbit banks and commute. D83 transitive83 action has no fixed proper bank. Absolute public time is absent in every recipe; no Eye letters or exact mask select a law. Broad interval forecasts cannot certify absence of narrow geometry peaks; the missing allowed Eye17..32 gap spectrum remains an external measurement limit.",
+      "status": "UNBUILT"
+    },
+    {
+      "added_key_bits": {
+        "Eye_inferred_bits": 0,
+        "added_secret_parameters": 0,
+        "public_geometry_bits": 0,
+        "qualification": "Underlying per-letter action entropy is declared by its finite shuffle recipe; these are mechanical description bits, never removed Eye bits."
+      },
+      "algorithm": "C cycles37+45+1; X even local sites before the final site in each odd cycle, bank interleaves. X support first7 X entries of each cycle; Y support first6 odd sites each plus82. Three random swaps per side, FIFO3 modulo A.",
+      "build_requested": false,
+      "common_algorithm": "Reset permutation deck D to paired reference deck per body. X is the stated independent set of C, Y its complement. Draw each letter P as three disjoint swaps in each stated X/Y support, uniformly by shuffle then first6 entries; reject inadequate support, never substitute identity. U_a=C o P_a. Before input a emit D[x_(a+sum(q+1)) mod A] on the fixed A-reader bank; FIFO3 q contains decoded preceding letters, blanks contribute0. After emit pull Dnew[p]=Dold[U_old(p)] with old=q0, blank uses C. Then shift q. Each letter is decoded by unique emitted reader, and the same transition follows. All bank geometry is public and fixed before keys.",
+      "decode_no_double_proof": "All bank sites belong to X; P preserves X/Y and C(X) is disjoint from X. Thus U(X) misses X, so consecutive labels cannot coincide for any plaintext, including FIFO blank updates. Every D and U is bijective and the A readers are distinct: invert by locating the ciphertext label in D and its unique bank index, subtracting the known shift. After3 common letters, both FIFO contexts agree and all future right actions/readers agree, so D_B o D_A^-1 is one fixed output-label map for every common suffix, independent of absolute clock phase. This proves settling3, not a detector floor.",
+      "id": "TWIN37_45_ARC",
+      "nearest": "764-UNEQUAL43_39_R6C3;TWIN_ARC20",
+      "novelty": "Unequal-period arc extension intended to smear fixed-gap resonances.",
+      "persona": "Ceramic kiln car sequencer",
+      "phase_free_covariance": "All bank sites belong to X; P preserves X/Y and C(X) is disjoint from X. Thus U(X) misses X, so consecutive labels cannot coincide for any plaintext, including FIFO blank updates. Every D and U is bijective and the A readers are distinct: invert by locating the ciphertext label in D and its unique bank index, subtracting the known shift. After3 common letters, both FIFO contexts agree and all future right actions/readers agree, so D_B o D_A^-1 is one fixed output-label map for every common suffix, independent of absolute clock phase. This proves settling3, not a detector floor.",
+      "prediction": {
+        "J_guaranteed_interval": [
+          0,
+          513
+        ],
+        "M_guaranteed_interval": [
+          0,
+          4096
+        ],
+        "S2_guaranteed_interval": [
+          0,
+          1152
+        ],
+        "bin4_design_required_rate": {
+          "at_d": {
+            "1-4": {
+              "n": 5641,
+              "required_rate_if_only_this_bucket_changes": 1.081014004609112,
+              "returns": 2764
+            },
+            "13+": {
+              "n": 46614,
+              "required_rate_if_only_this_bucket_changes": 0.09027330844810572,
+              "returns": 874
+            },
+            "5-12": {
+              "n": 4563,
+              "required_rate_if_only_this_bucket_changes": 0.7606837606837606,
+              "returns": 137
+            }
+          },
+          "measured_tied_rate": 0.06644021260868035,
+          "required_mean_tied_rate_with_unequal_held": 0.1251188003801612,
+          "required_tied_rate_with_chance_unequal": 0.13397120461146922,
+          "target": 34,
+          "tied_returns_per_block": 14.74609375,
+          "tied_supply_per_block": 221.9453125,
+          "unequal_returns_per_block": 6.23046875,
+          "unequal_supply_per_block": 354.0546875
+        },
+        "largest_guaranteed_interval": [
+          1,
+          1027
+        ],
+        "qualification": "Only broad universal bounds and exact conditional equality skeleton are claimed. No unproved natural-text/key marginal forecast is labelled an arithmetic prediction. Source-tie d kernel has already failed transfer in771; narrow point medians would require a new assumption. Menu screen, not these bounds, decides eligibility.",
+        "raw_bins_guaranteed_intervals": [
+          [
+            0,
+            144
+          ],
+          [
+            0,
+            144
+          ],
+          [
+            0,
+            288
+          ],
+          [
+            0,
+            576
+          ],
+          [
+            0,
+            1152
+          ]
+        ],
+        "settled_map_skeleton": {
+          "J": 111,
+          "M": 12,
+          "R": 360,
+          "closures_m": 7,
+          "largest": 5,
+          "scope": "guaranteed settled equality skeleton only; richness and preceding-clock filters can discard it; accidental passages can add to it"
+        }
+      },
+      "scoped_new": false,
+      "scoreboard_family": "Letter-dependent",
+      "settling_length": 3,
+      "signature_audit": "No literal output parity is implied by slot parity. For sparse laws support can mix common-action orbits; full-size action-generated orbit census is mandatory, without key rejection. Cyclic powers in COMMON_PERIOD_SIGN21 retain fixed orbit banks and commute. D83 transitive83 action has no fixed proper bank. Absolute public time is absent in every recipe; no Eye letters or exact mask select a law. Broad interval forecasts cannot certify absence of narrow geometry peaks; the missing allowed Eye17..32 gap spectrum remains an external measurement limit.",
+      "status": "UNBUILT"
+    },
+    {
+      "added_key_bits": {
+        "Eye_inferred_bits": 0,
+        "added_secret_parameters": 0,
+        "public_geometry_bits": 0,
+        "qualification": "Underlying per-letter action entropy is declared by its finite shuffle recipe; these are mechanical description bits, never removed Eye bits."
+      },
+      "algorithm": "C83, X even, unchanged R6 P. H rotates X by20 and Y by20. Define V_a=P_a H P_a^-1 H^-1 and U_a=C V_a. FirstA X bank, FIFO3 moduloA, delayed U commits.",
+      "build_requested": false,
+      "common_algorithm": "Reset permutation deck D to paired reference deck per body. X is the stated independent set of C, Y its complement. Draw each letter P as three disjoint swaps in each stated X/Y support, uniformly by shuffle then first6 entries; reject inadequate support, never substitute identity. U_a=C o P_a. Before input a emit D[x_(a+sum(q+1)) mod A] on the fixed A-reader bank; FIFO3 q contains decoded preceding letters, blanks contribute0. After emit pull Dnew[p]=Dold[U_old(p)] with old=q0, blank uses C. Then shift q. Each letter is decoded by unique emitted reader, and the same transition follows. All bank geometry is public and fixed before keys.",
+      "decode_no_double_proof": "All bank sites belong to X; P preserves X/Y and C(X) is disjoint from X. Thus U(X) misses X, so consecutive labels cannot coincide for any plaintext, including FIFO blank updates. Every D and U is bijective and the A readers are distinct: invert by locating the ciphertext label in D and its unique bank index, subtracting the known shift. After3 common letters, both FIFO contexts agree and all future right actions/readers agree, so D_B o D_A^-1 is one fixed output-label map for every common suffix, independent of absolute clock phase. This proves settling3, not a detector floor.",
+      "id": "SELF_COMMUTATOR20",
+      "nearest": "756-CONJUGATE_SAFE3;710-PAIR_HINGE;IM15-EC",
+      "novelty": "Each letter contains its own displaced inverse pulse; no pending20-clock cancellation or absolute phase.",
+      "persona": "Spin-echo pulse programmer",
+      "phase_free_covariance": "All bank sites belong to X; P preserves X/Y and C(X) is disjoint from X. Thus U(X) misses X, so consecutive labels cannot coincide for any plaintext, including FIFO blank updates. Every D and U is bijective and the A readers are distinct: invert by locating the ciphertext label in D and its unique bank index, subtracting the known shift. After3 common letters, both FIFO contexts agree and all future right actions/readers agree, so D_B o D_A^-1 is one fixed output-label map for every common suffix, independent of absolute clock phase. This proves settling3, not a detector floor.",
+      "prediction": {
+        "J_guaranteed_interval": [
+          0,
+          513
+        ],
+        "M_guaranteed_interval": [
+          0,
+          4096
+        ],
+        "S2_guaranteed_interval": [
+          0,
+          1152
+        ],
+        "bin4_design_required_rate": {
+          "at_d": {
+            "1-4": {
+              "n": 5641,
+              "required_rate_if_only_this_bucket_changes": 1.081014004609112,
+              "returns": 2764
+            },
+            "13+": {
+              "n": 46614,
+              "required_rate_if_only_this_bucket_changes": 0.09027330844810572,
+              "returns": 874
+            },
+            "5-12": {
+              "n": 4563,
+              "required_rate_if_only_this_bucket_changes": 0.7606837606837606,
+              "returns": 137
+            }
+          },
+          "measured_tied_rate": 0.06644021260868035,
+          "required_mean_tied_rate_with_unequal_held": 0.1251188003801612,
+          "required_tied_rate_with_chance_unequal": 0.13397120461146922,
+          "target": 34,
+          "tied_returns_per_block": 14.74609375,
+          "tied_supply_per_block": 221.9453125,
+          "unequal_returns_per_block": 6.23046875,
+          "unequal_supply_per_block": 354.0546875
+        },
+        "largest_guaranteed_interval": [
+          1,
+          1027
+        ],
+        "qualification": "Only broad universal bounds and exact conditional equality skeleton are claimed. No unproved natural-text/key marginal forecast is labelled an arithmetic prediction. Source-tie d kernel has already failed transfer in771; narrow point medians would require a new assumption. Menu screen, not these bounds, decides eligibility.",
+        "raw_bins_guaranteed_intervals": [
+          [
+            0,
+            144
+          ],
+          [
+            0,
+            144
+          ],
+          [
+            0,
+            288
+          ],
+          [
+            0,
+            576
+          ],
+          [
+            0,
+            1152
+          ]
+        ],
+        "settled_map_skeleton": {
+          "J": 111,
+          "M": 12,
+          "R": 360,
+          "closures_m": 7,
+          "largest": 5,
+          "scope": "guaranteed settled equality skeleton only; richness and preceding-clock filters can discard it; accidental passages can add to it"
+        }
+      },
+      "scoped_new": true,
+      "scoreboard_family": "Unknown",
+      "settling_length": 3,
+      "signature_audit": "No literal output parity is implied by slot parity. For sparse laws support can mix common-action orbits; full-size action-generated orbit census is mandatory, without key rejection. Cyclic powers in COMMON_PERIOD_SIGN21 retain fixed orbit banks and commute. D83 transitive83 action has no fixed proper bank. Absolute public time is absent in every recipe; no Eye letters or exact mask select a law. Broad interval forecasts cannot certify absence of narrow geometry peaks; the missing allowed Eye17..32 gap spectrum remains an external measurement limit.",
+      "status": "UNBUILT"
+    },
+    {
+      "added_key_bits": {
+        "Eye_inferred_bits": 0,
+        "added_secret_parameters": 0,
+        "public_geometry_bits": 0,
+        "qualification": "Underlying per-letter action entropy is declared by its finite shuffle recipe; these are mechanical description bits, never removed Eye bits."
+      },
+      "algorithm": "C83, firstA even bank. Shuffle14 X addresses8..21 and14 odd Y addresses8..21 per letter; rotate each of first two disjoint triples by a separate uniform orientation bit. Other sites fixed. FIFO3 moduloA, delayed commits.",
+      "build_requested": false,
+      "common_algorithm": "Reset permutation deck D to paired reference deck per body. X is the stated independent set of C, Y its complement. Draw each letter P as three disjoint swaps in each stated X/Y support, uniformly by shuffle then first6 entries; reject inadequate support, never substitute identity. U_a=C o P_a. Before input a emit D[x_(a+sum(q+1)) mod A] on the fixed A-reader bank; FIFO3 q contains decoded preceding letters, blanks contribute0. After emit pull Dnew[p]=Dold[U_old(p)] with old=q0, blank uses C. Then shift q. Each letter is decoded by unique emitted reader, and the same transition follows. All bank geometry is public and fixed before keys.",
+      "decode_no_double_proof": "All bank sites belong to X; P preserves X/Y and C(X) is disjoint from X. Thus U(X) misses X, so consecutive labels cannot coincide for any plaintext, including FIFO blank updates. Every D and U is bijective and the A readers are distinct: invert by locating the ciphertext label in D and its unique bank index, subtracting the known shift. After3 common letters, both FIFO contexts agree and all future right actions/readers agree, so D_B o D_A^-1 is one fixed output-label map for every common suffix, independent of absolute clock phase. This proves settling3, not a detector floor.",
+      "id": "ARC_ORIENTED_TRIADS",
+      "nearest": "IM26-NT;ARC_SWEEP20;490-T1",
+      "novelty": "Two keyed oriented triads per arc give non-involutive disturbance transport distinct from the earlier deterministic complement triad tiling.",
+      "persona": "Escapement fusee restorer",
+      "phase_free_covariance": "All bank sites belong to X; P preserves X/Y and C(X) is disjoint from X. Thus U(X) misses X, so consecutive labels cannot coincide for any plaintext, including FIFO blank updates. Every D and U is bijective and the A readers are distinct: invert by locating the ciphertext label in D and its unique bank index, subtracting the known shift. After3 common letters, both FIFO contexts agree and all future right actions/readers agree, so D_B o D_A^-1 is one fixed output-label map for every common suffix, independent of absolute clock phase. This proves settling3, not a detector floor.",
+      "prediction": {
+        "J_guaranteed_interval": [
+          0,
+          513
+        ],
+        "M_guaranteed_interval": [
+          0,
+          4096
+        ],
+        "S2_guaranteed_interval": [
+          0,
+          1152
+        ],
+        "bin4_design_required_rate": {
+          "at_d": {
+            "1-4": {
+              "n": 5641,
+              "required_rate_if_only_this_bucket_changes": 1.081014004609112,
+              "returns": 2764
+            },
+            "13+": {
+              "n": 46614,
+              "required_rate_if_only_this_bucket_changes": 0.09027330844810572,
+              "returns": 874
+            },
+            "5-12": {
+              "n": 4563,
+              "required_rate_if_only_this_bucket_changes": 0.7606837606837606,
+              "returns": 137
+            }
+          },
+          "measured_tied_rate": 0.06644021260868035,
+          "required_mean_tied_rate_with_unequal_held": 0.1251188003801612,
+          "required_tied_rate_with_chance_unequal": 0.13397120461146922,
+          "target": 34,
+          "tied_returns_per_block": 14.74609375,
+          "tied_supply_per_block": 221.9453125,
+          "unequal_returns_per_block": 6.23046875,
+          "unequal_supply_per_block": 354.0546875
+        },
+        "largest_guaranteed_interval": [
+          1,
+          1027
+        ],
+        "qualification": "Only broad universal bounds and exact conditional equality skeleton are claimed. No unproved natural-text/key marginal forecast is labelled an arithmetic prediction. Source-tie d kernel has already failed transfer in771; narrow point medians would require a new assumption. Menu screen, not these bounds, decides eligibility.",
+        "raw_bins_guaranteed_intervals": [
+          [
+            0,
+            144
+          ],
+          [
+            0,
+            144
+          ],
+          [
+            0,
+            288
+          ],
+          [
+            0,
+            576
+          ],
+          [
+            0,
+            1152
+          ]
+        ],
+        "settled_map_skeleton": {
+          "J": 111,
+          "M": 12,
+          "R": 360,
+          "closures_m": 7,
+          "largest": 5,
+          "scope": "guaranteed settled equality skeleton only; richness and preceding-clock filters can discard it; accidental passages can add to it"
+        }
+      },
+      "scoped_new": true,
+      "scoreboard_family": "Unknown",
+      "settling_length": 3,
+      "signature_audit": "No literal output parity is implied by slot parity. For sparse laws support can mix common-action orbits; full-size action-generated orbit census is mandatory, without key rejection. Cyclic powers in COMMON_PERIOD_SIGN21 retain fixed orbit banks and commute. D83 transitive83 action has no fixed proper bank. Absolute public time is absent in every recipe; no Eye letters or exact mask select a law. Broad interval forecasts cannot certify absence of narrow geometry peaks; the missing allowed Eye17..32 gap spectrum remains an external measurement limit.",
+      "status": "UNBUILT"
+    }
+  ],
+  "new_count": 6,
+  "no_subagents": true,
+  "personas": [
+    "Tidal sluice stilling-basin engineer",
+    "Ceramic kiln car sequencer",
+    "Spin-echo pulse programmer",
+    "Escapement fusee restorer"
+  ],
+  "total": 12
+}

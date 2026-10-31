@@ -1,0 +1,65 @@
+{
+  "adapter_parity": [
+    {
+      "adapter": "PARTIAL",
+      "fixture": "CANDIDATE",
+      "full": "CANDIDATE"
+    },
+    {
+      "adapter": "PARTIAL",
+      "fixture": "PARTIAL",
+      "full": "PARTIAL"
+    },
+    {
+      "adapter": "NONE",
+      "fixture": "NONE",
+      "full": "NONE"
+    },
+    {
+      "adapter": "NULL_REACHES",
+      "fixture": "NULL_REACHES",
+      "full": "NULL_REACHES"
+    }
+  ],
+  "half_rate_sensitivity_only": true,
+  "planning_references": {
+    "K0_F1": 0.0056,
+    "K0_W1": 0.0032,
+    "R_6_3_W2": 0.0049,
+    "own_null": 0.0002
+  },
+  "plans": {
+    "0.0075": {
+      "exact95": [
+        0.02174584691931635,
+        0.031961616468532204
+      ],
+      "labels": {
+        "NONE": 3545,
+        "NULL_REACHES": 349,
+        "PARTIAL": 106
+      },
+      "n": 3072,
+      "nulln": 1536,
+      "power": 0.0265,
+      "reps": 4000
+    },
+    "0.015": {
+      "exact95": [
+        0.8643515536927666,
+        0.8850972385363163
+      ],
+      "labels": {
+        "NONE": 499,
+        "NULL_REACHES": 1,
+        "PARTIAL": 3500
+      },
+      "n": 3072,
+      "nulln": 1536,
+      "power": 0.875,
+      "reps": 4000
+    }
+  },
+  "powered": true,
+  "scope": "Independent baseline/null coupling conditional on a shared original success count; whole-rule positive-power adapter through real finalizer. Qualitative CANDIDATE conditions intentionally fail, so positive labels are PARTIAL."
+}

@@ -1,0 +1,91 @@
+{
+  "actual": {
+    "K0_W1": 256,
+    "K0_W1_NULL": 64,
+    "PERIOD21_MIX": 256,
+    "PERIOD21_MIX_NULL": 64,
+    "R_6_3_W2": 256,
+    "R_6_3_W2_NULL": 64,
+    "TWIN_ARC20": 256,
+    "TWIN_ARC20_NULL": 64
+  },
+  "arms": [
+    "TWIN_ARC20",
+    "PERIOD21_MIX",
+    "K0_W1",
+    "R_6_3_W2"
+  ],
+  "attempted": 259,
+  "balanced": {
+    "en": 128,
+    "fi": 128
+  },
+  "components": {
+    "codec": 19.411710706539452,
+    "counter": 37.45962998527102,
+    "null": 7.089318001409993,
+    "null_counter": 9.705887218471617,
+    "source_BACK3": 64.06394203752279,
+    "source_W1": 55.3470395389013,
+    "source_W2": 60.59030332299881
+  },
+  "drop_fraction": 0.011583011583011582,
+  "drops": [
+    {
+      "all_cells": true,
+      "all_sources_checked_before_cipher": true,
+      "attempted_packets": [],
+      "index": 44,
+      "trial": 777600044,
+      "why": [
+        6,
+        8,
+        53
+      ]
+    },
+    {
+      "all_cells": true,
+      "all_sources_checked_before_cipher": true,
+      "attempted_packets": [],
+      "index": 81,
+      "trial": 777600081,
+      "why": {
+        "i": 6,
+        "j": 8,
+        "reason": "same_clock_24",
+        "start": 53
+      }
+    },
+    {
+      "all_cells": true,
+      "all_sources_checked_before_cipher": true,
+      "attempted_packets": [],
+      "index": 92,
+      "trial": 777600092,
+      "why": [
+        6,
+        8,
+        50
+      ]
+    }
+  ],
+  "expected": {
+    "K0_W1": 256,
+    "K0_W1_NULL": 64,
+    "PERIOD21_MIX": 256,
+    "PERIOD21_MIX_NULL": 64,
+    "R_6_3_W2": 256,
+    "R_6_3_W2_NULL": 64,
+    "TWIN_ARC20": 256,
+    "TWIN_ARC20_NULL": 64
+  },
+  "incomplete_from_drop": true,
+  "n": 256,
+  "nulln": {
+    "K0_W1": 64,
+    "PERIOD21_MIX": 64,
+    "R_6_3_W2": 64,
+    "TWIN_ARC20": 64
+  },
+  "seconds": 277.4148857500404
+}
