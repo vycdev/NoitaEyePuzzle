@@ -1,0 +1,8 @@
+{
+  "new_source_dials": 0,
+  "predicted_tied_returns_lag1_2_3": 0,
+  "role": "LATE_DESCRIPTIVE",
+  "saved_packets_only": true,
+  "theorem": "For R63 with delay3, a common reset/prefix, one differing letter at f, and equal letters through tested clock t=f+1,f+2,f+3: decks remain identical until the update after f+3, but the pending-reader shifts differ by a_f-b_f, nonzero modulo41 for A<=30. Distinct sites in a permutation deck cannot emit the same label. Therefore the tied return probability is exactly0 at each of these three clocks, for every legal saved key. At f+4 the pending readers resynchronize and the first differing action has been applied; no zero rule persists.",
+  "why_late": "Numeric delay specialization added after the frozen frontier; it has no verdict or source-selection role."
+}

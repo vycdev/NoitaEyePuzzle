@@ -1,0 +1,56 @@
+{
+  "baseline_n": 2048,
+  "gate": 0.8,
+  "n": 3072,
+  "necessary_caps": {
+    "K0": {
+      "baseline_n": 2048,
+      "expected_matched_null_corners": 23.04,
+      "necessary_favourable": 7,
+      "own_null_n": 1536,
+      "own_null_necessary_test_cap": 0.9999752298887542,
+      "rate": 0.015
+    },
+    "R_6_3": {
+      "baseline_n": 2048,
+      "expected_matched_null_corners": 6.144,
+      "necessary_favourable": 7,
+      "own_null_n": 1536,
+      "own_null_necessary_test_cap": 0.41666245698188903,
+      "rate": 0.004
+    }
+  },
+  "null_n": 1536,
+  "per_machine": {
+    "K0": {
+      "exact95": [
+        0.9970803835347467,
+        0.9997937284628378
+      ],
+      "labels": {
+        "CLEAN_CM5": 2997,
+        "NULL_REACHES": 3
+      },
+      "power": 0.999,
+      "reps": 3000
+    },
+    "R_6_3": {
+      "exact95": [
+        0.27249729094609015,
+        0.30524915074005216
+      ],
+      "labels": {
+        "CLEAN_CM5": 866,
+        "CLEAN_NONE": 1796,
+        "NULL_REACHES": 338
+      },
+      "power": 0.2886666666666667,
+      "reps": 3000
+    }
+  },
+  "planning": "Owner-selected winner-curse-halved WHOLE rates K0 .015, R63 .004, baseline/own-null .0002. Independent Bernoulli coupling; matched original positions shared between both tests.",
+  "powered": true,
+  "scoreboard_rule": "No FULL/CLEAN label possible above UNPOWERED if this gate fails; census still runs.",
+  "status": "DONE",
+  "through_actual_sealed_finalizer": true
+}

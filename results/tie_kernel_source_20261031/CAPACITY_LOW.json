@@ -1,0 +1,100 @@
+{
+  "machines": {
+    "K0_LOW": {
+      "assumed_SD": 6.016466365375158,
+      "best_transitive": {
+        "S2": 93.12219571031356,
+        "bins": [
+          4.812047128458967,
+          15.116021393321496,
+          31.292279535755593,
+          41.90184765277751,
+          61.143676292043615
+        ],
+        "differences": [
+          129,
+          66,
+          35,
+          103,
+          39
+        ],
+        "h": 3,
+        "period": 24,
+        "phase": 1,
+        "ties": [
+          15,
+          78,
+          253,
+          473,
+          1113
+        ],
+        "variance": [
+          4.117322818839955,
+          12.301983915874377,
+          25.989666842010983,
+          36.19786752569056,
+          55.304743695502246
+        ]
+      },
+      "columns": 37,
+      "dual_multipliers": [
+        4.098931309298709,
+        0.0
+      ],
+      "dual_optimizer_success": true,
+      "dual_upper_bin4": 90.76225751576817,
+      "empirical_holdout_SD": null,
+      "minimal_target": {
+        "differences": {
+          "certified_lower_bound": 276.81121899286643,
+          "expected_bins": [
+            6.0,
+            13.000000000000004,
+            19.0,
+            36.0
+          ],
+          "pricing_iterations": 23,
+          "scope": "Fractional independent-pair relaxation; excludes transitivity and integer allocation. Exact Bellman pricing certifies the lower bound, not a full hidden-text optimum.",
+          "status": "EXACT_DP_LP_RELAXATION_OPTIMUM",
+          "value": 276.81121899286654
+        },
+        "ties": {
+          "certified_lower_bound": 180.52577292363924,
+          "expected_bins": [
+            6.000000000000001,
+            9.9247639378667,
+            19.0,
+            32.00000000000001
+          ],
+          "pricing_iterations": 2,
+          "scope": "Fractional independent-pair relaxation; excludes transitivity and integer allocation. Exact Bellman pricing certifies the lower bound, not a full hidden-text optimum.",
+          "status": "EXACT_DP_LP_RELAXATION_OPTIMUM",
+          "value": 180.52577292363944
+        }
+      },
+      "node_positions_by_bin": [
+        50,
+        62,
+        148,
+        514,
+        1152
+      ],
+      "raw_opportunities": [
+        144,
+        144,
+        288,
+        576,
+        1152
+      ],
+      "relaxation": "Convex mixture of exact Bellman paths independently at each of36 pairs; ignores transitivity. Lagrange result is a certified arithmetic upper bound under fitted point r(d).",
+      "relaxed_expected_bin4": 90.76225742919753,
+      "status": "DONE",
+      "transitive_family": "Public triples plus every h0..8, separator period20/22/23/24 and every phase, with the public tree and mandatory forks preserved.",
+      "transitive_patterns_tested": 809,
+      "variance_scope": "Sum p(1-p), no reader correlation, alongside empirical Stage1 heldout bin residual SD. Fitted-kernel uncertainty separately in exact rate intervals; neither SD nor expectation is a deterministic cipher bound.",
+      "within2SD": true
+    }
+  },
+  "source_framing": "Saved766 K0_LOW W1; not pooled with W2 or fed into source choice, main power or labels.",
+  "status": "LATE_DESCRIPTIVE"
+}

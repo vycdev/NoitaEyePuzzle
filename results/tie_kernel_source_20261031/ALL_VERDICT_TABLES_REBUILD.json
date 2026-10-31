@@ -1,0 +1,56 @@
+{
+  "control_state_source": "sealed ledger; no fixture defaults",
+  "control_tables": [
+    {
+      "canonical_hash": "d5364f66432a9aad52a7f7299a95bf159a163dd8877064293f759eaebdb0549c",
+      "table": "SOURCE_AUDIT.json"
+    },
+    {
+      "canonical_hash": "aeb185510619fcfce03c320bd592f2c3e622aff2b0f2149425a7945dc2e21d0f",
+      "table": "FRONTIER_RANK.json"
+    },
+    {
+      "canonical_hash": "cb22e6a9b57fcb66746bdf71b9bf78f392b7adbc2e68a9d15392734928ed4b72",
+      "table": "CHOSEN.json"
+    },
+    {
+      "canonical_hash": "cf589952338edadecd0d68bf0b25adea06e270ff2c70b6d466b2a41c9b4fb5f7",
+      "table": "POWER.json"
+    },
+    {
+      "canonical_hash": "f117d5e9c2c8428bd9314ac54f7de0b4f90c07b600576ed7534991ce373c84b4",
+      "table": "POWER_BOUNDARIES.json"
+    },
+    {
+      "canonical_hash": "6becedbfdfcbf3f86d64dcd55020fea76cbc62d5b34015a5916047b980acb9ab",
+      "table": "NECESSARY_POWER_CAP.json"
+    }
+  ],
+  "finalizer_hash": "e842237b2951f581a874b4e74d8b3dbdbb0e5fac417e5a3f884d477f08f88793",
+  "renderer_hash": "9047acbf938cdb964bb8e062942c6075c9fd7b962c7c8e62edbbe16a23e3efcf",
+  "repairs_source": "REPAIRS.json",
+  "row_counts_asserted_first": true,
+  "status": "PASS",
+  "tables": {
+    "frontier": {
+      "canonical_hash": "541dbab46c22fa2a036274bea53ae8e2741e17fdfdb1c4ec51caac40626ffe5b",
+      "row_count": 384
+    },
+    "main": {
+      "canonical_hash": "3e22b86b5acb4316be9dad35daf288c97373b80ded72fddd378457f65d7b1f6e",
+      "row_count": 22526
+    },
+    "pilot": {
+      "canonical_hash": "4af87fc0e7128d24d799d911f7e618e46597230f50a41bae2fe92a2bd404541b",
+      "row_count": 1792
+    },
+    "report_low": {
+      "canonical_hash": "64997cadd5bbac38cc03fe9ca8e4e0510d604bc2e2434639ea130ae5092f27de",
+      "row_count": 500
+    },
+    "report_overlap": {
+      "canonical_hash": "0537858cf54e9737876808a5ab4e20bdc938230493b453d0eaa00e074d380296",
+      "row_count": 2048
+    }
+  }
+}

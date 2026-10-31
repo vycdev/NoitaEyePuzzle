@@ -1,0 +1,99 @@
+{
+  "scope": "Conditional source family after repair2; raw candidate construction unchanged. No cipher/key/score/n5 is consulted. Thus not an unconditioned767 replication.",
+  "stages": {
+    "frontier": {
+      "TILE_WHOLE_L36_B210_K3_T22_H1": {
+        "accepted": 64,
+        "rejected": 0,
+        "rejections": []
+      },
+      "TILE_WHOLE_L36_B210_K6_T16_H1": {
+        "accepted": 64,
+        "rejected": 0,
+        "rejections": []
+      },
+      "TILE_WHOLE_L36_B210_K6_T22_H1": {
+        "accepted": 64,
+        "rejected": 0,
+        "rejections": []
+      }
+    },
+    "main": {
+      "TILE_WHOLE_L36_B210_K6_T22_H1": {
+        "accepted": 3072,
+        "rejected": 0,
+        "rejections": []
+      },
+      "WHOLE_L36_B210": {
+        "accepted": 3072,
+        "rejected": 0,
+        "rejections": []
+      }
+    },
+    "pilot": {
+      "TILE_WHOLE_L36_B210_K6_T22_H1": {
+        "accepted": 256,
+        "rejected": 0,
+        "rejections": []
+      },
+      "WHOLE_L36_B210": {
+        "accepted": 256,
+        "rejected": 0,
+        "rejections": []
+      }
+    },
+    "report_low": {
+      "WHOLE_L36_B210": {
+        "accepted": 501,
+        "rejected": 0,
+        "rejections": []
+      }
+    },
+    "report_overlap": {
+      "OVERLAP_L36_B140": {
+        "accepted": 1024,
+        "rejected": 1,
+        "rejections": [
+          {
+            "accepted_source_hash": "458b98e43ade2e335246ebcdfe679af78108390a8efad2bcc97a8b5df29c925b",
+            "attempt": 1,
+            "language": "en",
+            "rejected": [
+              {
+                "J": 72,
+                "R": 362,
+                "attempt": 0,
+                "largest": 6,
+                "reasons": [
+                  "unintended_class_above5",
+                  "source_R_J_band"
+                ],
+                "source_hash": "cec4e2a21fbb523d52eff45216631a4dd7a9dd74f5b480a9082212b2b6d5b8b3"
+              }
+            ],
+            "rule": "Public-text only: largest<=5, source R/J15%, no same-clock24. No cipher, key, n5 or score is consulted.",
+            "trial": 771800420
+          }
+        ]
+      }
+    },
+    "source_audit": {
+      "TILE_WHOLE_L36_B210_K3_T22_H1": {
+        "accepted": 64,
+        "rejected": 0,
+        "rejections": []
+      },
+      "TILE_WHOLE_L36_B210_K6_T16_H1": {
+        "accepted": 64,
+        "rejected": 0,
+        "rejections": []
+      },
+      "TILE_WHOLE_L36_B210_K6_T22_H1": {
+        "accepted": 64,
+        "rejected": 0,
+        "rejections": []
+      }
+    }
+  },
+  "status": "PASS"
+}
