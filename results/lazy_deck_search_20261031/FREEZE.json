@@ -1,0 +1,33 @@
+{
+  "R50": "largest sampled starting dose with >=50% first tree-legal full-depth hits; dose 0 not inferred",
+  "beam_width": 256,
+  "dose_definition": "Sequential independent accepted law-unit replacements; exact count of proposals accepted, may revisit or cancel units. Per-type strata and mixed 70/20/10 are reported.",
+  "doses": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    12,
+    16,
+    24
+  ],
+  "earlier_packet_exposure": true,
+  "moves": {
+    "S": 0.2,
+    "pair": 0.7,
+    "reader": 0.1
+  },
+  "namespace": 773000000,
+  "node_cap": 20000,
+  "pilot_only_schedule_selection": true,
+  "random_keys": "Unchanged TC generator probability law, C=.015673386 and no-double per-action rejection; native mt19937_64 RNG",
+  "rstar": "largest sampled mixed dose whose median DL strictly exceeds independent random q99 in >=6/8 A4 packets",
+  "schedules": [
+    "sawtooth2_to_.1_restart_stale2000",
+    "constant1_restart_stale10000",
+    "constant_.25_restart_stale500"
+  ],
+  "traversal": "body index ascending, characters ascending within body; DFS reader index ascending; one global label-card injection across all resets; unused labels assigned to ascending unused cards only when exporting a full witness"
+}

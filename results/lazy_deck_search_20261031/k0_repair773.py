@@ -1,0 +1,5 @@
+print('773_K0_REPAIR_ENTRY',flush=True)
+import faulthandler;faulthandler.enable()
+import sys;from pathlib import Path;sys.path.insert(0,str(Path(__file__).resolve().parent))
+from common773 import *
+r=read('REPAIRS.json');r.append(dict(kind='no_value',number=3,values_unchanged=True,description='Stage4 rejected the saved K0 nominal16-pair field: none of its27 actions matched. Its actual core_pairs field has8 pairs and reconstructs all27 actions exactly; guard is universally inactive, d=H=0. Adapt K0 to its actual8-pair law units and independently replay saved plaintext before any beam measurement. No Stage4 measurement existed. This exceeds the two post-cohort no-value-fix budget; the frozen finalizer must return FAILED_CONTROL. All numerical results remain descriptive.'));save('REPAIRS.json',r);save('CONTROL_BUDGET_STATUS.json',dict(status='FAILED_CONTROL',reason='Third post-cohort no-value repair exceeds the frozen repair budget',numerical_decoder_discrepancy=False,returned_class_replay_failure=False));clock('k0_repair_checkpoint')

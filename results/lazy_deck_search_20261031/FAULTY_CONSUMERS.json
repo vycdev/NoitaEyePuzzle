@@ -1,0 +1,89 @@
+[
+  {
+    "bad": {
+      "DL": 2,
+      "capped": false,
+      "nodes": 3
+    },
+    "fault": "binding_not_one_to_one",
+    "good": {
+      "DL": 1,
+      "capped": false,
+      "nodes": 2
+    }
+  },
+  {
+    "bad": {
+      "DL": 2,
+      "capped": false,
+      "nodes": 3
+    },
+    "fault": "binding_reset_between_bodies",
+    "good": {
+      "DL": 1,
+      "capped": false,
+      "nodes": 2
+    }
+  },
+  {
+    "bad": {
+      "DL": 2,
+      "capped": false,
+      "nodes": 2
+    },
+    "fault": "dead_branch_counted_as_depth",
+    "good": {
+      "DL": 1,
+      "capped": false,
+      "nodes": 2
+    }
+  },
+  {
+    "fault": "capped_DL_read_as_exact",
+    "receipt": {
+      "D": 1,
+      "DL": 0,
+      "L": 2,
+      "binding": [
+        -1,
+        -1,
+        -1
+      ],
+      "capped": true,
+      "exact": false,
+      "nodes": 1,
+      "text": [
+        -1,
+        -1
+      ]
+    }
+  },
+  {
+    "fault": "rival_counted_as_failure",
+    "row": {
+      "a": 3,
+      "first_cpu": 1,
+      "n": 11,
+      "phase": "ladder",
+      "physical": true,
+      "plant": false,
+      "source_positive": true,
+      "status": "FOUND",
+      "tag": 749200100,
+      "tree": true
+    }
+  },
+  {
+    "caught": true,
+    "fault": "off_law_move"
+  },
+  {
+    "caught": true,
+    "fault": "pilot_pooled_into_ladder"
+  },
+  {
+    "fault": "truth_reachable_from_search",
+    "guard_denies_regenerator": true,
+    "unguarded_open_would_allow": true
+  }
+]
