@@ -1,0 +1,60 @@
+{
+  "curve_order": [
+    "FRONTIER_REACHES_T",
+    "TRADE_IN_SOURCE",
+    "MIXED"
+  ],
+  "delivery_reserve": 1500,
+  "eligibility": "45<=medianS2<=95; paired medianJ gain>10 against same-machine baseline; no lower-tail R/M overshoot kill",
+  "excluded_steps": [
+    753,
+    756
+  ],
+  "frontier_n": 64,
+  "main_n": 2048,
+  "main_nulls": 1024,
+  "namespace": 757000000,
+  "new_scientific_inputs": "synthetic only; no Eye raw read, no cipher/machine/key fit",
+  "pilot_n": 256,
+  "pilot_nulls": 64,
+  "power_rates": [
+    0.015,
+    0.0075
+  ],
+  "rank": [
+    "descending CM",
+    "descending C5",
+    "ascending abs(medianR-363)+abs(medianJ-111)",
+    "setting order"
+  ],
+  "reference_rate": 0.001,
+  "scoreboard": "lead only; exact user rule",
+  "shrink": [
+    "one cell",
+    "1024",
+    "512"
+  ],
+  "source_legality_each_stage": "Run all required fresh sources before cipher generation. Any source exhausting the frozen20000-proposal guard marks that setting ILLEGAL_SOURCE for the stage; omit both machine cells, with no source or key redraw. Legal sources are cached and used unchanged. Illegal settings and partial source attempts remain in receipts.",
+  "stages_seconds": [
+    1200,
+    1500,
+    1800,
+    1500,
+    1500,
+    1800,
+    2400
+  ],
+  "verdict_order": [
+    "FAILED_CONTROL",
+    "INCOMPLETE",
+    "INSTRUMENT_WEAK",
+    "NO_ELIGIBLE_ARM",
+    "KILLED",
+    "NULL_REACHES",
+    "UNPOWERED_COHORT",
+    "CANDIDATE",
+    "PARTIAL",
+    "MAP_TRADEOFF",
+    "NONE"
+  ]
+}

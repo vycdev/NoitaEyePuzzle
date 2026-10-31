@@ -1,0 +1,108 @@
+{
+  "interpretation": "The main lands exactly on inclusiveS2=45 and has marginal overshoot; pilot kill status remains frozen. Main re-evaluation is descriptive and feeds only the already-frozen finalizer overshoot condition. No post-main kill label is substituted.",
+  "source_audit_unique_baseline_blocks": 64,
+  "source_baseline_structural_attempts": 124,
+  "stages": {
+    "main": {
+      "S2_median": 45.0,
+      "baseline_S2_median": 81.0,
+      "kills": {
+        "M_q025": 248,
+        "R_q025": 371,
+        "enabled": {
+          "BAND_KILL": true,
+          "FLOOR_KILL": true,
+          "GAP_KILL": true,
+          "MAP_OVERSHOOT_KILL": true,
+          "NO_DOUBLE_KILL": true
+        },
+        "fires": [
+          "MAP_OVERSHOOT_KILL"
+        ],
+        "flags": {
+          "BAND_KILL": false,
+          "FLOOR_KILL": false,
+          "GAP_KILL": false,
+          "MAP_OVERSHOOT_KILL": true,
+          "NO_DOUBLE_KILL": false
+        },
+        "floor_test": {
+          "median": 232.0,
+          "minus": 0,
+          "n": 1024,
+          "p": 1.0,
+          "plus": 1024,
+          "ties": 0
+        },
+        "paired_J": {
+          "median": 85.0,
+          "minus": 4,
+          "n": 1024,
+          "p": 2.543481215691574e-298,
+          "plus": 1020,
+          "ties": 0
+        }
+      },
+      "lower_band_margin": 0.0,
+      "paired_S2": {
+        "median": -34.0,
+        "minus": 994,
+        "n": 1024,
+        "p": 1.0,
+        "plus": 23,
+        "ties": 7
+      },
+      "upper_band_margin": 50.0
+    },
+    "pilot": {
+      "S2_median": 46.0,
+      "baseline_S2_median": 83.0,
+      "kills": {
+        "M_q025": 237,
+        "R_q025": 358,
+        "enabled": {
+          "BAND_KILL": true,
+          "FLOOR_KILL": true,
+          "GAP_KILL": true,
+          "MAP_OVERSHOOT_KILL": true,
+          "NO_DOUBLE_KILL": true
+        },
+        "fires": [],
+        "flags": {
+          "BAND_KILL": false,
+          "FLOOR_KILL": false,
+          "GAP_KILL": false,
+          "MAP_OVERSHOOT_KILL": false,
+          "NO_DOUBLE_KILL": false
+        },
+        "floor_test": {
+          "median": 233.0,
+          "minus": 0,
+          "n": 256,
+          "p": 1.0,
+          "plus": 256,
+          "ties": 0
+        },
+        "paired_J": {
+          "median": 87.5,
+          "minus": 0,
+          "n": 256,
+          "p": 8.636168555094445e-78,
+          "plus": 256,
+          "ties": 0
+        }
+      },
+      "lower_band_margin": 1.0,
+      "paired_S2": {
+        "median": -36.0,
+        "minus": 247,
+        "n": 256,
+        "p": 1.0,
+        "plus": 6,
+        "ties": 3
+      },
+      "upper_band_margin": 49.0
+    }
+  },
+  "status": "LATE_DESCRIPTIVE"
+}
