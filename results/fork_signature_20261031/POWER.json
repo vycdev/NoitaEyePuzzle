@@ -1,0 +1,42 @@
+{
+  "machines": {
+    "K0": {
+      "MASK1": {
+        "expected_hits": 0.0,
+        "heldout_trials": 4177920,
+        "zero_count_upper": 8.82946017533362e-07
+      },
+      "MASK2": {
+        "expected_hits": 0.0,
+        "heldout_trials": 4177920,
+        "zero_count_upper": 8.82946017533362e-07
+      }
+    },
+    "K0_LOW": {
+      "MASK1": {
+        "expected_hits": 5.9652830188679244,
+        "heldout_trials": 4046848,
+        "zero_count_upper": 9.115434463628815e-07
+      },
+      "MASK2": {
+        "expected_hits": 0.0,
+        "heldout_trials": 4046848,
+        "zero_count_upper": 9.115434463628815e-07
+      }
+    },
+    "R_6_3": {
+      "MASK1": {
+        "expected_hits": 273.61882352941177,
+        "heldout_trials": 2588672,
+        "zero_count_upper": 1.4250074268864504e-06
+      },
+      "MASK2": {
+        "expected_hits": 17.84470588235294,
+        "heldout_trials": 2588672,
+        "zero_count_upper": 1.4250074268864504e-06
+      }
+    }
+  },
+  "rule": "SIGNATURE_DELAY requires joint lower>=100 and each lower>=3; direct counts continue regardless of power. Pilot projections do not change the label or stop a rare cell.",
+  "status": "DONE_BEFORE_MAIN"
+}

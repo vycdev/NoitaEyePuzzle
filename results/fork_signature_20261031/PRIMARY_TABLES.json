@@ -1,0 +1,356 @@
+{
+  "K0": {
+    "MASK1": {
+      "S": [
+        24
+      ],
+      "all_keys": 4096,
+      "best_index": 0,
+      "cluster95": [
+        0.0,
+        1.1967677696078431e-06
+      ],
+      "draws_per_key": 2040,
+      "hits": 2,
+      "keys": 2048,
+      "languages": {
+        "en": {
+          "exact95": [
+            0.0,
+            1.7658912554730542e-06
+          ],
+          "hits": 0,
+          "keys": 1024,
+          "rate": 0.0,
+          "trials": 2088960
+        },
+        "fi": {
+          "exact95": [
+            1.1594732425507206e-07,
+            3.45850501342051e-06
+          ],
+          "hits": 2,
+          "keys": 1024,
+          "rate": 9.574142156862745e-07,
+          "trials": 2088960
+        }
+      },
+      "prefix_hits": [
+        168934,
+        26607,
+        419,
+        2
+      ],
+      "rate": 4.787071078431372e-07,
+      "top_one_percent_key_hit_share": 1.0,
+      "training_hits": 2,
+      "training_keys": 2048,
+      "training_trials": 4177920,
+      "trials": 4177920,
+      "zero_count_exact95": null
+    },
+    "MASK2": {
+      "S": [
+        20,
+        31
+      ],
+      "all_keys": 4096,
+      "best_index": 5,
+      "cluster95": [
+        0.0,
+        1.6754748774509804e-06
+      ],
+      "draws_per_key": 2040,
+      "hits": 3,
+      "keys": 2048,
+      "languages": {
+        "en": {
+          "exact95": [
+            1.1594732425507206e-07,
+            3.45850501342051e-06
+          ],
+          "hits": 2,
+          "keys": 1024,
+          "rate": 9.574142156862745e-07,
+          "trials": 2088960
+        },
+        "fi": {
+          "exact95": [
+            1.2119814563642342e-08,
+            2.6671823750753006e-06
+          ],
+          "hits": 1,
+          "keys": 1024,
+          "rate": 4.787071078431372e-07,
+          "trials": 2088960
+        }
+      },
+      "prefix_hits": [
+        168607,
+        42064,
+        15334,
+        3992,
+        1280,
+        537,
+        171,
+        9,
+        6,
+        3
+      ],
+      "rate": 7.180606617647059e-07,
+      "top_one_percent_key_hit_share": 1.0,
+      "training_hits": 8,
+      "training_keys": 2048,
+      "training_trials": 4177920,
+      "trials": 4177920,
+      "zero_count_exact95": null
+    }
+  },
+  "K0_LOW": {
+    "MASK1": {
+      "S": [
+        24
+      ],
+      "all_keys": 4096,
+      "best_index": 0,
+      "cluster95": [
+        0.0,
+        1.729741270242915e-06
+      ],
+      "draws_per_key": 1976,
+      "hits": 3,
+      "keys": 2048,
+      "languages": {
+        "en": {
+          "exact95": [
+            1.2512359162438086e-08,
+            2.7535687512259046e-06
+          ],
+          "hits": 1,
+          "keys": 1024,
+          "rate": 4.942117914979757e-07,
+          "trials": 2023424
+        },
+        "fi": {
+          "exact95": [
+            1.1970270388152543e-07,
+            3.57052122552415e-06
+          ],
+          "hits": 2,
+          "keys": 1024,
+          "rate": 9.884235829959514e-07,
+          "trials": 2023424
+        }
+      },
+      "prefix_hits": [
+        150305,
+        27684,
+        354,
+        3
+      ],
+      "rate": 7.413176872469636e-07,
+      "top_one_percent_key_hit_share": 1.0,
+      "training_hits": 0,
+      "training_keys": 2048,
+      "training_trials": 4046848,
+      "trials": 4046848,
+      "zero_count_exact95": null
+    },
+    "MASK2": {
+      "S": [
+        20,
+        22,
+        31
+      ],
+      "all_keys": 4096,
+      "best_index": 22,
+      "cluster95": [
+        0.0,
+        1.2355294787449393e-06
+      ],
+      "draws_per_key": 1976,
+      "hits": 2,
+      "keys": 2048,
+      "languages": {
+        "en": {
+          "exact95": [
+            1.2512359162438086e-08,
+            2.7535687512259046e-06
+          ],
+          "hits": 1,
+          "keys": 1024,
+          "rate": 4.942117914979757e-07,
+          "trials": 2023424
+        },
+        "fi": {
+          "exact95": [
+            1.2512359162438086e-08,
+            2.7535687512259046e-06
+          ],
+          "hits": 1,
+          "keys": 1024,
+          "rate": 4.942117914979757e-07,
+          "trials": 2023424
+        }
+      },
+      "prefix_hits": [
+        739844,
+        63706,
+        34962,
+        3304,
+        1515,
+        462,
+        230,
+        6,
+        6,
+        2
+      ],
+      "rate": 4.942117914979757e-07,
+      "top_one_percent_key_hit_share": 1.0,
+      "training_hits": 4,
+      "training_keys": 2048,
+      "training_trials": 4046848,
+      "trials": 4046848,
+      "zero_count_exact95": null
+    }
+  },
+  "LR": {
+    "MASK1": {
+      "bound_not_point_when_zero": false,
+      "bounds": [
+        66.0992992766727,
+        492.4757911392403
+      ],
+      "denominator": "K0_LOW",
+      "estimate": 156.32911392405063,
+      "method": "whole-key bootstrap2000; CP substitutes bounds for zero counts"
+    },
+    "MASK2": {
+      "bound_not_point_when_zero": false,
+      "bounds": [
+        2.5822784810126582,
+        26.575949367088608
+      ],
+      "denominator": "K0",
+      "estimate": 7.531645569620253,
+      "method": "whole-key bootstrap2000; CP substitutes bounds for zero counts"
+    },
+    "joint": {
+      "bounds": [
+        170.68679813216747,
+        13088.011689833354
+      ],
+      "caveat": "Requested conservative product bounds; pair multiplication assumes no key dependence. These are products of marginal95 intervals, not a separately proved joint95 interval; same-key direct estimate is reported separately.",
+      "estimate": 1177.4154782887358
+    }
+  },
+  "R_6_3": {
+    "MASK1": {
+      "S": [
+        24,
+        32
+      ],
+      "all_keys": 4096,
+      "best_index": 4,
+      "cluster95": [
+        0.00010352798655063291,
+        0.00012902368473101267
+      ],
+      "draws_per_key": 1264,
+      "hits": 300,
+      "keys": 2048,
+      "languages": {
+        "en": {
+          "exact95": [
+            0.00010449166774391771,
+            0.00014348904187885044
+          ],
+          "hits": 159,
+          "keys": 1024,
+          "rate": 0.00012284290941455697,
+          "trials": 1294336
+        },
+        "fi": {
+          "exact95": [
+            9.169861940360934e-05,
+            0.00012847228524580752
+          ],
+          "hits": 141,
+          "keys": 1024,
+          "rate": 0.00010893616495253164,
+          "trials": 1294336
+        }
+      },
+      "prefix_hits": [
+        2588672,
+        744594,
+        727396,
+        300
+      ],
+      "rate": 0.0001158895371835443,
+      "top_one_percent_key_hit_share": 0.13666666666666666,
+      "training_hits": 292,
+      "training_keys": 2048,
+      "training_trials": 2588672,
+      "trials": 2588672,
+      "zero_count_exact95": null
+    },
+    "MASK2": {
+      "S": [
+        20,
+        31,
+        33
+      ],
+      "all_keys": 4096,
+      "best_index": 42,
+      "cluster95": [
+        2.704089200949367e-06,
+        8.1122676028481e-06
+      ],
+      "draws_per_key": 1264,
+      "hits": 14,
+      "keys": 2048,
+      "languages": {
+        "en": {
+          "exact95": [
+            2.1743708858452635e-06,
+            1.1142882533292854e-05
+          ],
+          "hits": 7,
+          "keys": 1024,
+          "rate": 5.408178401898734e-06,
+          "trials": 1294336
+        },
+        "fi": {
+          "exact95": [
+            2.1743708858452635e-06,
+            1.1142882533292854e-05
+          ],
+          "hits": 7,
+          "keys": 1024,
+          "rate": 5.408178401898734e-06,
+          "trials": 1294336
+        }
+      },
+      "prefix_hits": [
+        2588672,
+        1012249,
+        267911,
+        105075,
+        101205,
+        1079,
+        1053,
+        57,
+        35,
+        14
+      ],
+      "rate": 5.408178401898734e-06,
+      "top_one_percent_key_hit_share": 1.0,
+      "training_hits": 15,
+      "training_keys": 2048,
+      "training_trials": 2588672,
+      "trials": 2588672,
+      "zero_count_exact95": null
+    }
+  }
+}
