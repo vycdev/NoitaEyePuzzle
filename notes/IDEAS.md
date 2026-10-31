@@ -18094,3 +18094,27 @@ No readable text appeared in tests of several programs looking for secret keys i
 |1|Different SAT backends may overcome the synthetic eye-density action wall|Legal first classes on at least2of6 paired plants|Four admitted pinned backends,240s per packet, CP-SAT detection exclusion|NOTHING|NO_METHOD_GAIN; [report](../SOLVER_PORTFOLIO_EYE_20261031.md)|
 |1|Binary path addressing may reduce the full-size clause wall|At least10× below88.1billion clauses with exact projection|M6 proof, bounded catalogue identity and emitted arithmetic calibration|UNCLEAR|MUX_EQUIVALENT;MUX_REDUCES;3,758,416,131 clauses; no cipher SIGNAL|
 
+
+
+<!-- step769 administrative fold notes/pending/step767_IDEAS_ROWS.md sha256:7ee5e8572987c26ea87b9a8d9b5157439c0a33edd5dd4f47cadc953ddb4595e4 -->
+# Step 767 — lane 3 Tier 1 handoff
+
+Synthetic whole and overlapping copies can reach 69 closures with at most five places, but no frozen source setting passed the median S2 frontier, so no main or own-null cohort was started. No recovered readable text appeared; the next useful test is to measure later tie retention while holding the source material fixed.
+
+|ID|Hypothesis / expected observation|Test / numerical result|Tier 1 result|
+|---|---|---|---|
+|767-0|Overlapping same-offset windows multiply closure walks.|Receipt geometry confirms69=10 depth 2+33 depth 3+26 depth 4; merging 18→12 windows gives7 closures.|NOTHING: exposed descriptive confirmation, no new Eye evidence|
+|767-1|Restarts on saved sources are mainly carried by plaintext differences.|256 K0/256 R_6_3;1127/1127 and 875/982 extra windows contain a merged-union difference; both BY_DIFFERENCE.|UNCLEAR: descriptive mechanism reading, no causal/gate credit|
+|767-2|Small edits and bounded occurrence counts preserve the target repeat budget.|16 frozen settings;4/16 pass final source audit; edited feasible settings median R 0–108 / J 0–53 fail target bands. Exact feasible-profile pack and separate internal-copy audit.|NOTHING for this finite edited-copy menu|
+|767-3|A five-place source can jointly reach closure and S2 frontiers on K0 or R_6_3.|3 settings pass 32-block closure screen; six 64-block frontier cells all median S2 30–38.5 < 45. No chosen cell; NO_ELIGIBLE_ARM on both; main/null/report-only NOT_RUN.|NOTHING: no primary comparison, weights unchanged|
+
+Detailed report: [NEAR_COPY_SOURCE_20261031.md](../NEAR_COPY_SOURCE_20261031.md). Compact receipts: [near_copy_source_20261031](../../results/near_copy_source_20261031/).
+
+
+<!-- step769 administrative fold notes/pending/step768_IDEAS_ROWS.md sha256:0cd832bc22e7ca69316f687dbf8b1d9ca101cd0516bdd319d2a31c6446a2a1c2 -->
+Step768 tested a frozen synthetic restart instrument for isolated letter differences, copy boundaries and state-changing controls. Both machines failed the power gate, so no main compatibility cohort or raw Eye read ran; no readable text appeared and no scoreboard update applies.
+
+|Step|Tier|Question|Result|Evidence|
+|---|---|---|---|---|
+|768|1|Do same-offset restarts identify isolated deck-letter differences versus boundaries?|UNPOWERED: K0 X/rho AUC 0.407532/0.494322; R_6_3 0.342041/0.528155; required .80 each. 128/cell,22 cells,2816 rows; main/Eye NOT_RUN; one source-fidelity repair and full fresh redraw, initial pilot preserved; no readable text, zero gate credit or weight.|notes/RESTART_ANATOMY_20261031.md; results/restart_anatomy_20261031/|
+|768|1 descriptive|Saved map-text floors and relative-action support|4608 floor rows reproduce joint186/140/161; extras redundant algebraically. Passages+closures202/146/183 dominate but are not identical to full joint. Median moved shares27/83 K0,22/83 R63; report-only.|results/restart_anatomy_20261031/SAVED_FLOORS.json; ACTION_SUPPORTS.json|
