@@ -1,8 +1,21 @@
-The Eye messages remain unreadable.
-Twelve public-text writing recipes were tested without being told where the real repeats occur, and six were new extensions in this study.
-Forms with shared labels and circulating quotations sometimes produced the desired small groups, but they rejected too many proposed messages and usually supplied too few same-clock ties.
-Every planned main sample finished and the independent numerical checks passed, while a late required control rehearsal prevents any change to the research ranking.
-The study gives no key, no permission to fit the real messages, and no evidence that its assumed writing recipes describe them.
+On November 1, the Eye messages remain unreadable.
+The full five-dose twin-cycle census and its matched controls finished without fitting the real messages.
+The rebuilt numerical routines agree after corrections, but missed control ordering prevents any change to the research ranking.
+Fresh map-free forms were tested separately, and their source failures and all numerical comparisons are recorded in the linked report.
+The next proposed task is to derive the short-gap reader-overlap law on small synthetic controls.
+
+<!-- slip-dose-redteam step784 -->
+## Step784 — slip dose red team
+
+|Date / Tier / ID|Hypothesis and frozen test|Result and scope|
+|---|---|---|
+|2026-10-31 /Tier1 /784-DOSE|Independently rebuild slipped twin41 law, then fresh paired q6..2 on frozen SB3L against R63_SB3L,K0_F1L and parent-bound own nulls; no q/outcome selection.|UNCLEAR / FAILED_CONTROL for both parts: code consultation preceded completion of initial comparison and full integrated adapter scope was late. All primary4096/null1024 quotas completed; CMm5 Q6 196/4096, Q5 168/4096, Q4 174/4096, Q3 187/4096, Q2 180/4096. Numerical branch {'A': 'Q6_HOLDS', 'B': 'DIAL_KEEPS'} has zero score weight. No readable unknown text, Eye read/fit, removed bits or recovery credit. [Report](SLIP_DOSE_REDTEAM_20261031.md).|
+|2026-10-31 /Tier1 /784-REBUILD|New encoder/decoder, detector, returns/gaps and graph observer; byte replay64 balanced q6 +16 R63 +16 K0; all185 q6 corners plus256 balanced blocks per arm.|Numerical audit agrees on943 saved blocks after new-side contract/dispatch/anchor corrections. Strict requested blind ordering failed and is not restored. No780-side REBUILD_FAULT. q2..6 built, zero-double proof, settling3, odd witness, unconditional orbits and0 added key bits.|
+|2026-10-31 /Tier1 /784-GAP2|Recount exposed gap2=5 and correct over11 gaps, using780 saved blocks only.|DESCRIPTIVE: q6 0/4096; add-one Bonferroni11 lower=.00268489, matched null=.0787248, K0=.585306. Gap2 low placement was known in730/735; q6-specific mismatch is new conditional evidence and selects nothing.|
+|2026-10-31 /Tier1 /784-FORMS|Unedited map-free781 RECORD_LEMMA_FIELDS on fresh paired Q6/K0,1024 each plus256 Q6 nulls; no source-rejection gate.|REPORT_ONLY: CMm5 Q6=5,K0=1; source drops376/1400. No label or score weight.|
+|2026-10-31 /Tier1 /784-U1|Derive exact q-dependent twin-cycle reader-overlap kernel at short gaps; finite public-word-free controls, no Eye fit.|UNBUILT;15min,subjective plausibility.85,cheapness×plausibility3.40;0 empirical credit.|
+|2026-10-31 /Tier1 /784-U2|Attribute every saved dose difference by recent8 disturbance and public-book strata without selecting a q.|UNBUILT;25min,p.80,score1.92;0 empirical credit.|
+|2026-10-31 /Tier1 /784-U3|Repeat all five frozen doses under a clean independent executor and complete pre-draw integrated adapter.|UNBUILT;100min,p.80,score.48;0 empirical credit.|
 
 <!-- marathon42 step781 -->
 ## Step781 — Marathon42: source recipes without the repeat map
@@ -18302,3 +18315,20 @@ I tested whether a fixed irregular reading bank and backward text ties would bri
 
 Report: [SLIP_TWIN_TEXT_20261031](../SLIP_TWIN_TEXT_20261031.md). No raw Eye fit/read, solver, recovery-gate credit, key-bit removal or automatic scoreboard change. All posthoc choices and source assumptions are retained.
 NEXT: Derive an exact fixed-key influence and protected-null survival bound for the frozen q6 twin law before another cipher cohort.
+
+
+<!-- folded step782_IDEAS_ROWS.md sha256=9c36b38f8843a2e13d9ae2032c6e8da4e3af4bcf66b4d9936c422ca1e09263fd -->
+Step782 compared all three frozen K0 fence dials with delayed rail and independent-bank readers on fresh paired synthetic map text. Labels {"K0":"K0_BOUNDED","rails":"RAILS_KEEP"} are conditional on exposed plaintext-equality assumptions; no readable unknown text or Eye fit occurred.
+
+|Step|Tier|Result|Lead-only frozen recommendation|Receipt|
+|---|---|---|---|---|
+|782 K0|Tier1|K0_BOUNDED; CMm5 R/F2/F3/FSL=136/22/36/53 of4096; FSL27.57% discordances but own-null11:2,p=.0112305|No move|notes/FENCE_RAIL_PARITY_20261031.md|
+|782 rails|Tier1|RAILS_KEEP; IRREG102/4096; IRREG:R100:134 discordances; own-null37:0,p=7.276e-12; Eye Omega placements all/corners=.5956/.6990|For lead review: Context+1,Letter-dependent−1; IRREG_R6_3 replaces R_6_3 map-text reference. Not applied here.|notes/FENCE_RAIL_PARITY_20261031.md|
+
+
+<!-- folded step783_IDEAS_ROWS.md sha256=42064a5459c1bf60a56632e75b088abcf89673c1fde68d12b98da492615b93d7 -->
+|Idea|Tier|Status|Scope/result|Receipt|
+|961 — October copy/draw spell machines|1|NO_ENCODER; SOURCE_ABSENT|Assumed identity-card contracts: ≤24 primitive commands including a generous ordinary draw cannot distinguish27/30 letters; fixed unit-output words reduce to one command when empty calls stutter. GREEK3, DIVIDE4 and COPYWORD all NOT_BUILT across128 full-size keys/384 structural cases, no key rejection. No prose/map cohort, readable unknown text, Eye fit/run, score change or recovery credit.|[report](../SPELL_COPY_MACHINE_20261031.md); results/spell_copy_machine_20261031/FINAL_RESULT.json|
+|198 /548 /582 — copy/reader analogy qualification|1|DESCRIPTIVE|Identity relabelling covariance requires corresponding full state shapes; common suffix [0,0] versus[0,1] is a counterexample to a universal mixed-copy/draw relabelling/settling claim. Distant copy alone supplies neither83 identities nor an injective27/30-letter reader bank.|results/spell_copy_machine_20261031/PROOFS.json|
+
+The allowed search found no October Lua, so this step closes the copy-at-distance proposal as tested under explicitly assumed mechanics; it does not exclude every native spell program. Three attempted machines fail decoding or one-label-per-letter before a structure study, and no readable unknown text appeared or score moved.

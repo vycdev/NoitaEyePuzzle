@@ -1,0 +1,39 @@
+--- independent784.py
++++ independent_initial784.py
+@@ -31,7 +31,7 @@
+     return dict(X_local=x,Y_local=y,bank=bank,X_support=[p+c for c in (0,41) for p in x[4:11]],Y_support=[p+c for c in (0,41) for p in y[4:10]]+[82])
+ def encode(body,key):
+     deck=list(key['deck']);q=[-1]*key.get('d',0);out=[];A=len(key['actions']);kind=key.get('kind',0)
+-    if isinstance(kind,str):kind=1 if kind=='RAIL' else 2 if kind=='IRREG' else 0
++    if isinstance(kind,str):kind=2 if q else 0
+     for a in body:
+         shift=sum(x+1 for x in q if x>=0)
+         site=2*((a+shift)%41) if kind==1 else key['read'][(a+shift)%A] if kind==2 else key['read'][a]
+@@ -45,7 +45,7 @@
+     pos=[0]*83
+     for p,c in enumerate(key['deck']):pos[c]=p
+     A=len(key['actions']);d=key.get('d',0);q=[-1]*d;kind=key.get('kind',0)
+-    if isinstance(kind,str):kind=1 if kind=='RAIL' else 2 if kind=='IRREG' else 0
++    if isinstance(kind,str):kind=2 if d else 0
+     invs=[]
+     for u in key['actions']+[key['S']]:
+         v=[0]*83
+@@ -95,8 +95,7 @@
+     for i,j,t in base:
+         if t-FORK[i,j]<4:continue
+         wanted.update((i,j,x) for x in range(max(FORK[i,j]+1,t-3),t+1))
+-    anchors=[h for h in base if h[2]-FORK[h[:2]]>=4]
+-    order=anchors+sorted(wanted-set(anchors));selected=[];removed=[]
++    order=base+sorted(wanted-set(base));selected=[];removed=[]
+     def build(xs):
+         u=Union()
+         for a,b in mapedges:u.join(a,b)
+@@ -141,7 +140,7 @@
+     return dict(lag=lag,opportunities=opp,bins=bins,event_bins=list(map(len,events)),S2=s,E8=sum(lag[:8])/s if s else None,gap_counts=gaps[:11],gaps64=gaps,gaps_total64=sum(gaps),Omega=omega,doubles=sum(a==b for s in S for a,b in zip(s,s[1:])))
+ class Hit(C.Structure):_fields_=[(x,C.c_int) for x in ['i','j','s','t','u','v','d','n','rich','literal']]+[('f',C.c_int*83)]
+ def detect(S):
+-    lib=C.CDLL(str(G/'independent784_repaired.dylib'));lib.discover784.argtypes=[C.POINTER(C.c_int),C.POINTER(Hit),C.c_int]
++    lib=C.CDLL(str(G/'independent784.dylib'));lib.discover784.argtypes=[C.POINTER(C.c_int),C.POINTER(Hit),C.c_int]
+     hs=(Hit*4096)();a=(C.c_int*1027)(*sum(S,[]));n=lib.discover784(a,hs,4096);assert n>=0
+     return hs,n
+ def graph(S):

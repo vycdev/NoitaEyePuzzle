@@ -1,0 +1,124 @@
+{
+  "actual_label_power": 0,
+  "conditional_statistical_power_A": true,
+  "conditional_statistical_power_B": true,
+  "n": 4096,
+  "nulln": 1024,
+  "planning": {
+    "A/0.009": {
+      "labels_in_rule_order": {
+        "FAILED_CONTROL": 0,
+        "INCOMPLETE": 0,
+        "INSTRUMENT_WEAK": 0,
+        "Q6_BEATS": 0,
+        "Q6_FADES": 3974,
+        "Q6_HOLDS": 26,
+        "REBUILD_FAULT": 0,
+        "UNPOWERED": 0
+      },
+      "reps": 4000,
+      "success": {
+        "exact95": [
+          0.9904904019399764,
+          0.9957497196453162
+        ],
+        "k": 3974,
+        "n": 4000,
+        "rate": 0.9935
+      }
+    },
+    "A/0.045": {
+      "labels_in_rule_order": {
+        "FAILED_CONTROL": 0,
+        "INCOMPLETE": 0,
+        "INSTRUMENT_WEAK": 0,
+        "Q6_BEATS": 2702,
+        "Q6_FADES": 0,
+        "Q6_HOLDS": 1298,
+        "REBUILD_FAULT": 0,
+        "UNPOWERED": 0
+      },
+      "reps": 4000,
+      "success": {
+        "exact95": [
+          0.9990782052505169,
+          1.0
+        ],
+        "k": 4000,
+        "n": 4000,
+        "rate": 1.0
+      }
+    },
+    "B/0.009": {
+      "labels_in_rule_order": {
+        "DIAL_CANDIDATE": 0,
+        "DIAL_KEEPS": 1,
+        "DIAL_MIXED": 3999,
+        "DIAL_NO_OMEGA": 0,
+        "DIAL_TRADE": 0,
+        "FAILED_CONTROL": 0,
+        "INCOMPLETE": 0,
+        "INSTRUMENT_WEAK": 0,
+        "UNPOWERED": 0
+      },
+      "reps": 4000,
+      "success": {
+        "exact95": [
+          6.3294319651334455e-06,
+          0.0013921151219662678
+        ],
+        "k": 1,
+        "n": 4000,
+        "rate": 0.00025
+      }
+    },
+    "B/0.03": {
+      "labels_in_rule_order": {
+        "DIAL_CANDIDATE": 0,
+        "DIAL_KEEPS": 4000,
+        "DIAL_MIXED": 0,
+        "DIAL_NO_OMEGA": 0,
+        "DIAL_TRADE": 0,
+        "FAILED_CONTROL": 0,
+        "INCOMPLETE": 0,
+        "INSTRUMENT_WEAK": 0,
+        "UNPOWERED": 0
+      },
+      "reps": 4000,
+      "success": {
+        "exact95": [
+          0.9990782052505169,
+          1.0
+        ],
+        "k": 4000,
+        "n": 4000,
+        "rate": 1.0
+      }
+    },
+    "B/0.045": {
+      "labels_in_rule_order": {
+        "DIAL_CANDIDATE": 1875,
+        "DIAL_KEEPS": 2125,
+        "DIAL_MIXED": 0,
+        "DIAL_NO_OMEGA": 0,
+        "DIAL_TRADE": 0,
+        "FAILED_CONTROL": 0,
+        "INCOMPLETE": 0,
+        "INSTRUMENT_WEAK": 0,
+        "UNPOWERED": 0
+      },
+      "reps": 4000,
+      "success": {
+        "exact95": [
+          0.9990782052505169,
+          1.0
+        ],
+        "k": 4000,
+        "n": 4000,
+        "rate": 1.0
+      }
+    }
+  },
+  "qualification": "Same Bernoulli cell vector against independent-coupled reference vectors; whole actual first-match finalizer, all non-rate nuisance conditions supplied true. Five dials perfectly coupled, so no independent-menu boost. Actual FAILED_CONTROL preempts all inferential success; its attainable labelled power is zero.",
+  "utc": "2026-10-31T22:17:54.063050+00:00"
+}
