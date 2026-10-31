@@ -51,6 +51,8 @@ Conservative stage durations are {'stage0_through_first_cohort': 923.963, 'stage
 
 Post hoc choices are the fence, depth 4, width 2 as primary, the one-third ratio and (.20,.80). Width 2 was fixed to differ from 752/759 only by the fence, not selected on this cell’s results. Exposed Eye values include at least the sites, map, raw/event bins, S2, E8 .227, R363/J111/M252 and the inherited floors/corner. No result validates those plaintext equalities, removes key bits, supplies cipher SIGNAL or earns recovery-gate credit. The 98%-plus-proven-equivalence owner gate is unchanged. Only the lead may apply the frozen scoreboard after review; FENCE_UNRESOLVED makes no move.
 
+A final LATE_DESCRIPTIVE recount, performed after the label was sealed, confirms saved width-2 plaintext first-bin ties = 23 and main K0/R_6_3 ciphertext medians = 14/3 (n = 1,536 each). It corrects one contextual number: the K0 SITES screen medians at widths 0/1/2 are 5.5/10.5/13 (n = 64 each). The value 14 is the separate main-cohort width-2 median. These are separate direct equality and raw-lag recounts, rebuilt identically, and they change no allocation, rule, label or score. See [OWNER_CONTEXT_RECOUNT.json](../results/first_bin_fence_20261031/OWNER_CONTEXT_RECOUNT.json).
+
 Unbuilt agent-only ideas, ranked by cheapness times plausibility:
 
 1. Decompose the saved F4 CM and NOBIN discordances gate by gate, by book and source tie count, without new draws. (10 minutes; plausibility 0.9; score 5.4).
