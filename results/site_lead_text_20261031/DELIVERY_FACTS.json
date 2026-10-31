@@ -1,0 +1,122 @@
+{
+  "clock": {
+    "awake_seconds": 7813.479881,
+    "own_cpu_seconds": 10.823296,
+    "stage": "delivery_report_complete",
+    "utc": "2026-10-31T19:49:57.479881+00:00"
+  },
+  "counts": {
+    "actual": {
+      "K0_F1L": 6144,
+      "K0_SB3L": 1024,
+      "K0_W1": 1024,
+      "K0_W1L": 6144,
+      "R63_BX": 1024,
+      "R63_BXL1": 1024,
+      "R63_BXL2": 1024,
+      "R63_SB3L": 6144,
+      "R63_SB3L_NULL": 3072
+    },
+    "admitted": 6144,
+    "all_dropped_together": true,
+    "attempted": 6152,
+    "dropped": 8,
+    "expected": {
+      "K0_F1L": 6144,
+      "K0_SB3L": 1024,
+      "K0_W1": 1024,
+      "K0_W1L": 6144,
+      "R63_BX": 1024,
+      "R63_BXL1": 1024,
+      "R63_BXL2": 1024,
+      "R63_SB3L": 6144,
+      "R63_SB3L_NULL": 3072
+    },
+    "no_value_drops": 0,
+    "pooled_drop_rate": 0.0013003901170351106,
+    "primary_no24": {
+      "K0_F1L": {
+        "attempted": 6152,
+        "no24": 0,
+        "rate": 0.0
+      },
+      "K0_W1L": {
+        "attempted": 6152,
+        "no24": 0,
+        "rate": 0.0
+      },
+      "R63_SB3L": {
+        "attempted": 6152,
+        "no24": 0,
+        "rate": 0.0
+      }
+    },
+    "removed_edges": {
+      "K0_F1": 8,
+      "K0_F1L": 8,
+      "K0_SB3L": 4,
+      "K0_W1": 8,
+      "K0_W1L": 8,
+      "R63_BX": 13,
+      "R63_BXL1": 8,
+      "R63_BXL2": 12,
+      "R63_SB3L": 4,
+      "R63_W2": 13
+    }
+  },
+  "label": {
+    "FAR": {
+      "MF_counts": [
+        373,
+        522
+      ],
+      "label": "FAR_PART",
+      "largest_le5_counts": [
+        534,
+        104
+      ],
+      "n": 1024,
+      "paired": {
+        "cells_00_01_10_11": [
+          435,
+          55,
+          485,
+          49
+        ],
+        "discordant_share_exact95": [
+          0.8694930395656957,
+          0.9223463323505972
+        ],
+        "n": 1024,
+        "n01": 55,
+        "n10": 485,
+        "p_K": 1.0,
+        "p_R": 2.7361990697139466e-87
+      }
+    },
+    "label": "SB3_LEADS",
+    "language_qualifications": {
+      "en": "SB3_LEADS",
+      "fi": "SB3_LEADS"
+    }
+  },
+  "repairs": {
+    "bookkeeping": [
+      {
+        "issue": "One pre-cohort control/arithmetic overlap of about12seconds used at most2 workers; all source audits and cipher cohorts are serial. The arithmetic launch failed on missing ledger after writing report-only counts. No values or scientific choices changed."
+      }
+    ],
+    "formatting": [],
+    "logic": [],
+    "no_value": [],
+    "precohort_no_value": [
+      {
+        "issue": "Isolated smoke import required task entry sys.path; FAR_PART fixture had nonsignificant32:20 discordances and was corrected to40:12 before first cohort; no cipher cohort values produced"
+      },
+      {
+        "issue": "Stage1 arithmetic was launched before Stage0 ledger existed; rerun serially after controls. No cipher values."
+      }
+    ]
+  },
+  "startup_stalls": 0
+}

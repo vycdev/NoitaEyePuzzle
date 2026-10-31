@@ -1,0 +1,176 @@
+{
+  "boundary": {
+    "at40pct": "5*n10 >=2*discordances; both sides checked by serialized fixtures",
+    "boundary_hash": "4f35f56716849fa1c4ab1a0cbb36e189289384b695570d7ef1512763e23963e6",
+    "minimum_favourable": 7,
+    "n": 6144,
+    "sample": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        2,
+        3,
+        1
+      ],
+      [
+        3,
+        4,
+        2
+      ],
+      [
+        4,
+        5,
+        2
+      ],
+      [
+        5,
+        6,
+        2
+      ],
+      [
+        6,
+        7,
+        3
+      ],
+      [
+        7,
+        7,
+        3
+      ],
+      [
+        8,
+        8,
+        4
+      ],
+      [
+        9,
+        9,
+        4
+      ],
+      [
+        10,
+        10,
+        4
+      ],
+      [
+        11,
+        10,
+        5
+      ],
+      [
+        12,
+        11,
+        5
+      ],
+      [
+        13,
+        12,
+        6
+      ],
+      [
+        14,
+        12,
+        6
+      ],
+      [
+        15,
+        13,
+        6
+      ],
+      [
+        6141,
+        3163,
+        2457
+      ],
+      [
+        6142,
+        3163,
+        2457
+      ],
+      [
+        6143,
+        3164,
+        2458
+      ],
+      [
+        6144,
+        3164,
+        2458
+      ]
+    ],
+    "strict_p": 0.01,
+    "totals": 6145
+  },
+  "gate": "EVEN_or_LEADS atR.49pct>=.80 and LEADS atR1.5pct>=.80; K0 power at.17pct reportonly",
+  "passed": true,
+  "simulations": [
+    {
+      "EVEN_or_LEADS": 0.9028333333333334,
+      "K0": 0.004833333333333334,
+      "LEADS": 0.004416666666666667,
+      "R_rate": 0.0049,
+      "labels": {
+        "NULL_REACHES": 605,
+        "SB3_EVEN": 10781,
+        "SB3_K0": 58,
+        "SB3_LEADS": 53,
+        "SB3_LEAN": 503
+      },
+      "n": 6144,
+      "planning": "independent Bernoulli cells, shared R vector, firsthalf null intersection; no empirical hit stopping",
+      "reference_rates": {
+        "K0_F1L": 0.0049,
+        "K0_W1L": 0.0032,
+        "null": 0.0002
+      },
+      "replicates": 12000
+    },
+    {
+      "EVEN_or_LEADS": 1.0,
+      "K0": 0.0,
+      "LEADS": 0.9995833333333334,
+      "R_rate": 0.015,
+      "labels": {
+        "SB3_EVEN": 5,
+        "SB3_LEADS": 11995
+      },
+      "n": 6144,
+      "planning": "independent Bernoulli cells, shared R vector, firsthalf null intersection; no empirical hit stopping",
+      "reference_rates": {
+        "K0_F1L": 0.0049,
+        "K0_W1L": 0.0032,
+        "null": 0.0002
+      },
+      "replicates": 12000
+    },
+    {
+      "EVEN_or_LEADS": 0.009833333333333333,
+      "K0": 0.41591666666666666,
+      "LEADS": 0.0,
+      "R_rate": 0.0017,
+      "labels": {
+        "NULL_REACHES": 5306,
+        "SB3_EVEN": 118,
+        "SB3_K0": 4991,
+        "SB3_LEAN": 1585
+      },
+      "n": 6144,
+      "planning": "independent Bernoulli cells, shared R vector, firsthalf null intersection; no empirical hit stopping",
+      "reference_rates": {
+        "K0_F1L": 0.0049,
+        "K0_W1L": 0.0032,
+        "null": 0.0002
+      },
+      "replicates": 12000
+    }
+  ],
+  "through_actual_authenticated_finalizer": true
+}

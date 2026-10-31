@@ -1,0 +1,32 @@
+{
+  "STARTUP_STALLS": [],
+  "clock": {
+    "awake_seconds": 7673.216293,
+    "own_cpu_seconds": 122.859816,
+    "stage": "validation_complete",
+    "utc": "2026-10-31T19:47:37.216293+00:00"
+  },
+  "empty": "EMPTY_REBUILD.json",
+  "passed": true,
+  "physical": "PHYSICAL_AND_RECOUNTS.json",
+  "power": "POWER_REBUILD.json",
+  "repairs": {
+    "bookkeeping": [
+      {
+        "issue": "One pre-cohort control/arithmetic overlap of about12seconds used at most2 workers; all source audits and cipher cohorts are serial. The arithmetic launch failed on missing ledger after writing report-only counts. No values or scientific choices changed."
+      }
+    ],
+    "formatting": [],
+    "logic": [],
+    "no_value": [],
+    "precohort_no_value": [
+      {
+        "issue": "Isolated smoke import required task entry sys.path; FAR_PART fixture had nonsignificant32:20 discordances and was corrected to40:12 before first cohort; no cipher cohort values produced"
+      },
+      {
+        "issue": "Stage1 arithmetic was launched before Stage0 ledger existed; rerun serially after controls. No cipher values."
+      }
+    ]
+  },
+  "replay": "SEED_REPLAY.json"
+}

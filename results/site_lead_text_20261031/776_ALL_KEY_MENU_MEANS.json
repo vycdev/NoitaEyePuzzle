@@ -1,0 +1,58 @@
+{
+  "LR": {
+    "MASK1": {
+      "K0": 130.01054852320678,
+      "K0_LOW": 283.3465189873418
+    },
+    "MASK2": {
+      "K0": 0.4526860142019142,
+      "K0_LOW": 0.4120996699430561
+    }
+  },
+  "machines": {
+    "K0": {
+      "MASK1": {
+        "all_keys_mean_rate": 8.414773380055147e-09,
+        "all_keys_trial_denominator_per_S": 8355840,
+        "heldout_mean_rate": 7.47979856004902e-09,
+        "menu_size": 128
+      },
+      "MASK2": {
+        "all_keys_mean_rate": 2.230339934269162e-07,
+        "all_keys_trial_denominator_per_S": 8355840,
+        "heldout_mean_rate": 1.9175483581216578e-07,
+        "menu_size": 176
+      }
+    },
+    "K0_LOW": {
+      "MASK1": {
+        "all_keys_mean_rate": 3.861029621077935e-09,
+        "all_keys_trial_denominator_per_S": 8093696,
+        "heldout_mean_rate": 7.72205924215587e-09,
+        "menu_size": 128
+      },
+      "MASK2": {
+        "all_keys_mean_rate": 2.449998795920363e-07,
+        "all_keys_trial_denominator_per_S": 8093696,
+        "heldout_mean_rate": 2.569339711480953e-07,
+        "menu_size": 176
+      }
+    },
+    "R_6_3": {
+      "MASK1": {
+        "all_keys_mean_rate": 1.0940093028394483e-06,
+        "all_keys_trial_denominator_per_S": 5177344,
+        "heldout_mean_rate": 1.110608064675633e-06,
+        "menu_size": 128
+      },
+      "MASK2": {
+        "all_keys_mean_rate": 1.0096436951596663e-07,
+        "all_keys_trial_denominator_per_S": 5177344,
+        "heldout_mean_rate": 9.657461431962025e-08,
+        "menu_size": 176
+      }
+    }
+  },
+  "reason": "Initial preflight explicitly computed heldout means; this supplement also rebuilds the callers all-key mean using train+heldout hits. No selection or gate.",
+  "status": "LATE_DESCRIPTIVE"
+}
