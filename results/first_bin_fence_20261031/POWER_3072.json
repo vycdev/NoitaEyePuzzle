@@ -1,0 +1,83 @@
+{
+  "cases": [
+    {
+      "K0_rate": 0.012,
+      "R_rate": 0.015,
+      "binding": true,
+      "exact95": [
+        0.7657747636276862,
+        0.7822653131073639
+      ],
+      "labels": {
+        "FENCE_CONTEXT": 2,
+        "FENCE_EVEN": 7285,
+        "FENCE_K0": 7,
+        "FENCE_NULL_REACHES": 2209,
+        "FENCE_SHRINKS": 449,
+        "FENCE_UNRESOLVED": 48
+      },
+      "null_rate": 0.001,
+      "power": 0.7741,
+      "reps": 10000,
+      "success_labels": [
+        "FENCE_EVEN",
+        "FENCE_SHRINKS",
+        "FENCE_K0"
+      ],
+      "successes": 7741
+    },
+    {
+      "K0_rate": 0.005,
+      "R_rate": 0.015,
+      "binding": false,
+      "exact95": [
+        0.0799936929263698,
+        0.09104916064081997
+      ],
+      "labels": {
+        "FENCE_CONTEXT": 4890,
+        "FENCE_EVEN": 155,
+        "FENCE_NULL_REACHES": 3847,
+        "FENCE_SHRINKS": 699,
+        "FENCE_UNRESOLVED": 409
+      },
+      "null_rate": 0.001,
+      "power": 0.0854,
+      "reps": 10000,
+      "success_labels": [
+        "FENCE_EVEN",
+        "FENCE_SHRINKS",
+        "FENCE_K0"
+      ],
+      "successes": 854
+    },
+    {
+      "K0_rate": 0.002,
+      "R_rate": 0.015,
+      "binding": true,
+      "exact95": [
+        0.9930731324158105,
+        0.9960274904852799
+      ],
+      "labels": {
+        "FENCE_CONTEXT": 9947,
+        "FENCE_NULL_REACHES": 46,
+        "FENCE_SHRINKS": 2,
+        "FENCE_UNRESOLVED": 5
+      },
+      "null_rate": 0.001,
+      "power": 0.9947,
+      "reps": 10000,
+      "success_labels": [
+        "FENCE_CONTEXT"
+      ],
+      "successes": 9947
+    }
+  ],
+  "exact_tests": true,
+  "independent_coupling": true,
+  "n": 3072,
+  "null_n": 1024,
+  "passed": true,
+  "whole_rule_power_estimated": true
+}

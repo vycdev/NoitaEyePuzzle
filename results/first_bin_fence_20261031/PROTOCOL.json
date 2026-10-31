@@ -1,0 +1,53 @@
+{
+  "CM": "759 unchanged",
+  "cap_seconds": 12600,
+  "delivery_reserve_seconds": 1500,
+  "even_interval": "exact95 n10/(n10+n01) strictly within(.20,.80)",
+  "exposed": [
+    "83 sites",
+    "map",
+    "bins",
+    "S2",
+    "Eye E8 .227",
+    "all supplied 759 figures"
+  ],
+  "fence_depth": 4,
+  "labels_first_match": [
+    "FAILED_CONTROL",
+    "INCOMPLETE",
+    "UNPOWERED",
+    "FENCE_INEFFECTIVE",
+    "FENCE_CONTEXT",
+    "FENCE_K0",
+    "FENCE_EVEN",
+    "FENCE_SHRINKS",
+    "FENCE_NULL_REACHES",
+    "FENCE_UNRESOLVED"
+  ],
+  "low_n": 1024,
+  "namespace": 762000000,
+  "no_raw_eye": true,
+  "null_n": 1024,
+  "pilot_n": 256,
+  "pilot_null": 64,
+  "posthoc": [
+    "fence",
+    "depth4",
+    "w2 primary",
+    "one-third ratio",
+    "(.20,.80)"
+  ],
+  "primary_n": 3072,
+  "primary_w": 2,
+  "ratio": "3*K0<R63 for context",
+  "report_n": 768,
+  "shrink": [
+    "drop LOW unfenced",
+    "drop all other report-only cells",
+    "primary2560/null768"
+  ],
+  "source": "759 unchanged, only F4 closure rejection new; natural ties untouched",
+  "start_utc": "2026-10-31T05:17:45+00:00",
+  "step": 762,
+  "tests": "exact paired binomial one-sided p<.01, own-null by parent hash"
+}

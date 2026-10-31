@@ -1,0 +1,78 @@
+{
+  "all_caught": true,
+  "faults": [
+    {
+      "caught": true,
+      "name": "selection",
+      "wrong_bin1": 17
+    },
+    {
+      "caught": true,
+      "name": "wrong_fork",
+      "wrong_bin1": 16
+    },
+    {
+      "caught": true,
+      "name": "drops_base_site"
+    },
+    {
+      "caught": true,
+      "name": "unmatched_null"
+    },
+    {
+      "caught": true,
+      "good": {
+        "cells_00_01_10_11": [
+          88,
+          20,
+          20,
+          0
+        ],
+        "discordant_share_exact95": [
+          0.3380178137372346,
+          0.6619821862627655
+        ],
+        "n": 128,
+        "n01": 20,
+        "n10": 20,
+        "p_K": 0.5626853438097896,
+        "p_R": 0.5626853438097896
+      },
+      "name": "wrong_trial",
+      "wrong": {
+        "cells_00_01_10_11": [
+          108,
+          0,
+          0,
+          20
+        ],
+        "discordant_share_exact95": [
+          0.0,
+          1.0
+        ],
+        "n": 128,
+        "n01": 0,
+        "n10": 0,
+        "p_K": 1.0,
+        "p_R": 1.0
+      }
+    },
+    {
+      "caught": true,
+      "good": "FENCE_CONTEXT",
+      "name": "ratio_inverted",
+      "wrong": "FENCE_SHRINKS"
+    },
+    {
+      "caught": true,
+      "good": false,
+      "name": "rate_read_as_count",
+      "wrong": true
+    },
+    {
+      "caught": true,
+      "name": "dial_after_main",
+      "selected": 3
+    }
+  ]
+}

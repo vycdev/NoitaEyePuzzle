@@ -1,0 +1,54 @@
+{
+  "actual": {
+    "K0_F4_w1": 768,
+    "K0_F4_w2": 3072,
+    "K0_F4_w2_NULL": 1024,
+    "K0_F4_w3": 768,
+    "K0_LOW_F4_w2": 1024,
+    "K0_LOW_w2": 1024,
+    "R_6_3_F4_w2": 3072,
+    "R_6_3_F4_w2_NULL": 1024,
+    "R_6_3_F4_w3": 768
+  },
+  "actual_cohort_complete": true,
+  "control_receipt_hashes": {
+    "CLOSURE_RECOUNT.json": "f60419d5495a6fc7497c7f2c81e35acca91a51271d53b5fd42bf08b4aba057f3",
+    "CONTROL_EXTENSION.json": "cb1861c4b6fa5bb46d476360c01678f8e63d0924693868b70f0e561aca659cf6",
+    "FAULTY_CONSUMERS.json": "c2dc34b55cee16d8d1b29b759f5099484a03f40652551dc2615b5a570dcf9069",
+    "FINALIZER_REHEARSAL.json": "8530eeaa449e910bc64c09981768275de0b30e1dfbc52d9d6cdf33921473f522",
+    "LOW_AUDIT.json": "e71035ae19447b28129876806c7f3a828e3692e149a873bcfb4fc4315d6d718e",
+    "PIPELINE_CONTROL.json": "74b340cea8423703ec383e06bd290b6d643912be45d11c4274e27cabf6321a54",
+    "POWER.json": "d8ae3383684a3c900ef61ec00f256d1883d5ea9903ca67c7ab857fd7d41036c5",
+    "POWER_ADAPTER_CONTROL.json": "05cc734735cb8b0ca558b54b1098b48600e6c6795de184fc09faabf91ed47f87",
+    "SOURCE_FIXTURES.json": "169fd85d980a4200a1314ec62ad3c3a278785a57d157606c9e49e7191d0d47cb",
+    "UNFENCED_REPLAY.json": "37baf68f802b10bbf7f51f2c148bb722036bdf663bd30fa6008182b77b5ce74c"
+  },
+  "expected": {
+    "K0_F4_w1": 768,
+    "K0_F4_w2": 3072,
+    "K0_F4_w2_NULL": 1024,
+    "K0_F4_w3": 768,
+    "K0_LOW_F4_w2": 1024,
+    "K0_LOW_w2": 1024,
+    "R_6_3_F4_w2": 3072,
+    "R_6_3_F4_w2_NULL": 1024,
+    "R_6_3_F4_w3": 768
+  },
+  "label": "FENCE_UNRESOLVED",
+  "ledger_sha256": "525feb28bd1f68f9165bb115831661f8052ba68388d00c0d32ce46a297f3c5a5",
+  "state": {
+    "complete": true,
+    "controls_done": true,
+    "formatting_repairs": 0,
+    "logic_repairs": 0,
+    "no_value_repairs": 1,
+    "pilot_kill": false,
+    "plan_hashes": {
+      "F4/1": "58a85fc542abb4a5165696fa0ca3cb5f74c601df8b74831fed81197e236e2de7",
+      "F4/2": "7993b5765767aef5cc284ee120b98bb10d1e17b6d802128b53fb35641e76f9a1",
+      "F4/3": "e1371fd7cf06821c3408ab9aa0ed258ec98a3f390e9b7d9c309b86f1b8dedb08",
+      "unfenced/2": "06b8fc7708e504bd7b313ed03c54f7cea84b0415f084fa6f0ad4c25513910f9f"
+    },
+    "powered": true
+  }
+}
