@@ -1,0 +1,56 @@
+{
+  "fixtures": [
+    "FAILED_CONTROL",
+    "INCOMPLETE",
+    "NOT_BUILT",
+    "NO_TEXT",
+    "INSTRUMENT_WEAK",
+    "NULL_REACHES",
+    "UNPOWERED",
+    "CANDIDATE",
+    "PARTIAL",
+    "LATE_FIT",
+    "LATE_ONLY",
+    "NONE"
+  ],
+  "input_row_counts_asserted_first": true,
+  "passed": true,
+  "tables": [
+    {
+      "canonical_hash": "0385f5e272da66209937b3dff1ce9ee624165d5f6e2bd50ac6905a7fa896bfa0",
+      "input_counts": {
+        "K0_F1L": 256,
+        "K0_W1": 256,
+        "K0_W1L": 256,
+        "R63_SB3L": 256,
+        "R_6_3_W2": 256,
+        "TWS_SB3L": 256,
+        "TWS_SB3L_NULL": 64,
+        "TW_SB3L": 256,
+        "TW_SB3L_NULL": 64
+      },
+      "stage": "pilot"
+    },
+    {
+      "canonical_hash": "e9932be3c2960b472c714e1dc730cb73e09f6261e960aa70a17f5418b9358d9f",
+      "input_counts": {
+        "K0_F1L": 4096,
+        "K0_W1L": 4096,
+        "R63_SB3L": 4096,
+        "TWS_SB3L": 4096,
+        "TWS_SB3L_NULL": 1536,
+        "TW_SB3L": 4096,
+        "TW_SB3L_NULL": 1536
+      },
+      "stage": "main"
+    },
+    {
+      "canonical_hash": "b479d0d957019259312201fa31cbfcdd874b9e252e64e96afa507b6740f20e0e",
+      "input_counts": {
+        "TWS_BX": 1024,
+        "TW_BX": 1024
+      },
+      "stage": "report"
+    }
+  ]
+}

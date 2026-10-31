@@ -1,0 +1,44 @@
+{
+  "additional_serialized_mutants": [
+    {
+      "actual_sites": 173,
+      "actual_wrong_plan_hash": "8ce4433fa7770bc20f87e0ae11e99e76c670decf28c93021456acef1dc0b73c6",
+      "mutant": "FORWARD",
+      "reason": "wrong text plan",
+      "rejected": true,
+      "serialized_adapter": true
+    },
+    {
+      "actual_sites": 182,
+      "actual_wrong_plan_hash": "6b881f38a0539e14637e705870016f71adadc5e47974b86a99436b0144151e11",
+      "mutant": "LAG1_3",
+      "reason": "wrong text plan",
+      "rejected": true,
+      "serialized_adapter": true
+    },
+    {
+      "actual_sites": 245,
+      "actual_wrong_plan_hash": "dd24fd71b21f42f3628d7e4fa013719673f77d380a400bfa161491178c9b677a",
+      "mutant": "FAR",
+      "reason": "wrong text plan",
+      "rejected": true,
+      "serialized_adapter": true
+    }
+  ],
+  "descriptive_status": {
+    "counter_fork_masks": "LATE_DESCRIPTIVE: prototype reducer fixtures exercised default false; actual zero-weight mask outputs are audited after the main cohort, never used for selection."
+  },
+  "owner_attribution": {
+    "description": "Removed an extra TWIN:K0 LATE4 comparison that the helper mistakenly attributed to the lead. The supplied1273:184 is the MF comparison againstR63, which is confirmed. Its measured extra comparison1259:46 and all scientific measurements were unchanged; original helper output retained.",
+    "old_hash": "50e2da588b8eca60ce6b41e136d4be0000bce425790cf165f55de7a0991f33b1",
+    "retained": "generated/late_descriptive_retired/OWNER_COUNTS_RECOUNT_before_attribution_correction.json"
+  },
+  "role": "LATE_DESCRIPTIVE",
+  "saved_balance": {
+    "description": "Initial stage1first256 stream entries are not exactly balanced after source drops; independent128EN128FI supplement reproduces45986 denominator and leaves frozen projection untouched.",
+    "receipt": "SAVED_BALANCED_RECOUNT.json"
+  },
+  "scientific_values_changed": 0,
+  "verdict_rules_changed": 0,
+  "zero_weight": true
+}

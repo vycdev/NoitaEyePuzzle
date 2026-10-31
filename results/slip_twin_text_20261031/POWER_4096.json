@@ -1,0 +1,70 @@
+{
+  "adapter_parity": [
+    {
+      "adapter": "NULL_REACHES",
+      "full": "NULL_REACHES"
+    },
+    {
+      "adapter": "PARTIAL",
+      "full": "CANDIDATE"
+    },
+    {
+      "adapter": "PARTIAL",
+      "full": "PARTIAL"
+    },
+    {
+      "adapter": "LATE_FIT",
+      "full": "LATE_FIT"
+    },
+    {
+      "adapter": "NONE",
+      "full": "NONE"
+    }
+  ],
+  "plans": {
+    "LATE_FIT": {
+      "cell_rate": 0.15,
+      "exact95": [
+        0.9990782052505169,
+        1.0
+      ],
+      "labels": {
+        "LATE_FIT": 4000
+      },
+      "n": 4096,
+      "nulln": 1536,
+      "power": 1.0,
+      "reference_rates": [
+        0.06,
+        0.06,
+        0.06,
+        0.06
+      ],
+      "reps": 4000
+    },
+    "PARTIAL": {
+      "cell_rate": 0.015,
+      "exact95": [
+        0.9852608653860729,
+        0.9919963220374244
+      ],
+      "labels": {
+        "NONE": 43,
+        "NULL_REACHES": 1,
+        "PARTIAL": 3956
+      },
+      "n": 4096,
+      "nulln": 1536,
+      "power": 0.989,
+      "reference_rates": [
+        0.0032,
+        0.0049,
+        0.003,
+        0.0002
+      ],
+      "reps": 4000
+    }
+  },
+  "powered": true,
+  "scope": "Independent reference coupling conditional on original success count; whole actual first-match finalizer. LATE_FIT gate concerns its paired part with other median/placement conditions supplied true."
+}

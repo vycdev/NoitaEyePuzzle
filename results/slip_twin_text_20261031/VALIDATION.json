@@ -1,0 +1,54 @@
+{
+  "all_final_sources_separately_checked": true,
+  "all_originals_physically_reencrypted_and_decoded": true,
+  "clock": {
+    "awake_seconds": 7609.214151,
+    "own_cpu_seconds": 656.670207,
+    "stage": "validation_complete",
+    "utc": "2026-10-31T20:28:39.214151+00:00"
+  },
+  "frozen_code": true,
+  "independent_detector": "16 balanced blocks per primary and every CMm5 corner",
+  "nulls_replayed": true,
+  "passed": true,
+  "repairs": {
+    "events": [
+      {
+        "description": "SLIP_GEOMETRY JSON circular reference corrected by copying the selected candidate dictionary before attaching the full candidate list. No scientific draw or value changed.",
+        "kind": "precohort_no_value"
+      },
+      {
+        "description": "LATE_FIT fixture now supplies the intended raw-gap boundary564, rather than132 short-gap total. The real finalizer correctly rejected the first fixture; no scientific row or decision rule changed.",
+        "kind": "precohort_fixture"
+      },
+      {
+        "description": "The low-CPU Python key-exec wrapper waited for a busy Node constructor for90seconds; native watch recorded STARTUP_STALL and killed that own child group. Its automatic retry then correctly refused the existing partial output (EEXIST). No main cipher was produced. Preserve all partial objects; execute the same job list in512-job batches, with every completed old object compared by hash before any cipher.",
+        "kind": "postcohort_no_value",
+        "number": 1,
+        "proof": "NO_VALUE_REPAIR1_EQUIVALENCE.json"
+      },
+      {
+        "description": "Auxiliary exact-tail presentation helper used inappropriate numerical equality assertions against floating underflow. Diagnostic attempts exposed exact3.573856773824e-316 and8.240412585495e-281 tails whose SciPy representation is zero. One fix validates every p<.01 predicate with exact integer arithmetic and ordinary non-extreme float tails to1e-12, while rendering all tails from their exact ratios. No cohort row, count, stored float, primitive, label or rule changes.",
+        "kind": "postcohort_no_value",
+        "number": 2,
+        "proof": "EXACT_PAIRED_TAILS.json"
+      },
+      {
+        "description": "Render very small paired tails with exact integer numerators/powers-of-two and50-digit decimal notation instead of displaying SciPy float underflow as zero. All frozen contingency counts, float fields, p<.01 predicates, labels and scientific measurements are identical.",
+        "kind": "formatting_only",
+        "number": 1,
+        "proof": "EXACT_PAIRED_TAILS.json"
+      },
+      {
+        "description": "Validation performance adapter caches only unchanged immutable source-plan canonical hashes. The full cohort table build repeatedly serializes those same large plans; caching preserves the exact conjunction of all physical, source, detector, row, join, finalizer and canonical rebuild checks. Every non-plan object uses the original digest. Full plan fingerprints are checked before and after; empty-storage tables must equal the uncached main outputs.",
+        "kind": "postcohort_no_value",
+        "number": 3,
+        "proof": "VALIDATION_CACHE_EQUIVALENCE.json"
+      }
+    ],
+    "formatting_repairs": 1,
+    "logic_repairs": 0,
+    "no_value_repairs": 3
+  },
+  "startup_stalls": 1
+}
