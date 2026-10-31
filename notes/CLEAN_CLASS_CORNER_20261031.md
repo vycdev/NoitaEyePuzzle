@@ -86,6 +86,8 @@ Initial native build commands inherited the system temporary directory for possi
 
 The ≤6 and ≤8 rates/CM endpoints, every language-specific gate, raw/event bin, first failure including the new largest-class failure, conditional floors+S2 clean share, exposed Eye5 midrank and log2 clean-share ratio remain report-only in MAIN_TABLES.json. LOW keys are separately checked against762’s saved index assignments in LOW_KEY_ASSIGNMENT_AUDIT.json. No late descriptive table can change the clean label.
 
+After rebasing concurrent lane commits, two pending IDEAS row files were folded as opaque bytes and deleted, without opening their detailed notes or results. The map build and all 11 map tests passed again. [Opaque fold receipt](../results/clean_class_corner_20261031/PENDING_FOLD_AFTER_REBASE.json).
+
 Unbuilt agent-only ideas, ranked by cheapness times plausibility:
 
 1. Derive why the frozen K0 detector captures larger true plaintext-copy components than R6 on the same sources, using saved packets and no new draws. (25min, subjective plausibility0.85, score2.04).

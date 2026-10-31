@@ -18048,3 +18048,22 @@ Report: [FIRST_BIN_FENCE_20261031](../FIRST_BIN_FENCE_20261031.md). The lead alo
 |2026-10-31 / Tier1 /766-U1|Derive why the frozen K0 detector captures larger true plaintext-copy components than R6 on the same sources, using saved packets and no new draws.|UNBUILT/UNTESTED;25min;subjective plausibility0.85;cheapness×plausibility2.04;0 credit.|
 |2026-10-31 / Tier1 /766-U2|Audit whether the clean-class gate changes source-law sensitivity using existing saved corpora and no fresh machine or Eye fit.|UNBUILT/UNTESTED;30min;subjective plausibility0.75;cheapness×plausibility1.5;0 credit.|
 |2026-10-31 / Tier1 /766-U3|Derive a source-independent upper bound on class growth from overlapping detector passages for the frozen K0 and R6 action laws.|UNBUILT/UNTESTED;40min;subjective plausibility0.65;cheapness×plausibility0.975;0 credit.|
+
+
+No readable unknown Eye text appeared; step763's frozen synthetic map label is BRANCH_NO_GAIN and its short-repeat label is SHORT_WEAK. Literal position-rank recount corrects Eye to4/11/13/24/17 (69; prefix-collapsed63), and confirms Xc11,Zc7; all conclusions remain conditional on the exposed map/sites and pinned book/source priors.
+
+|Tier1 row|Outcome|Evidence|
+|---|---|---|
+|763000001: branch-key map CM|BRANCH_NO_GAIN; no key-bit/recovery credit, lead reviews supplied scoreboard rule|notes/BRANCH_KEY_CARD_20261031.md; results/branch_key_card_20261031/VERDICT.json|
+|763000002: short cross-branch repeats|SHORT_WEAK; Eye open attempts=0|results/branch_key_card_20261031/SHORT_TABLES.json|
+|763000003: rank-event correction|REPORT_ONLY; three-way agreement2rank vs3edges; Eye literal rank69, prefix-collapsed63,Xc11,Zc7|results/branch_key_card_20261031/SAVED_RECOUNT.json|
+
+
+
+No readable text appeared in tests of several programs looking for secret keys in artificial messages. Using bits for path choices changed the estimated full-size problem to 3,758,416,131 logical conditions; the detailed search results and their limits are below.
+
+|Tier|Hypothesis|Expected observation|Test|Result|Numbers / receipt|
+|---|---|---|---|---|---|
+|1|Different SAT backends may overcome the synthetic eye-density action wall|Legal first classes on at least2of6 paired plants|Four admitted pinned backends,240s per packet, CP-SAT detection exclusion|NOTHING|NO_METHOD_GAIN; [report](../SOLVER_PORTFOLIO_EYE_20261031.md)|
+|1|Binary path addressing may reduce the full-size clause wall|At least10× below88.1billion clauses with exact projection|M6 proof, bounded catalogue identity and emitted arithmetic calibration|UNCLEAR|MUX_EQUIVALENT;MUX_REDUCES;3,758,416,131 clauses; no cipher SIGNAL|
+
