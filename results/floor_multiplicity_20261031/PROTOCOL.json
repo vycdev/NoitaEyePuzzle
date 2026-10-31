@@ -1,0 +1,40 @@
+{
+  "AUC_gate": 0.8,
+  "Eye_OS": 0.15254237288135594,
+  "OS_direction": "S2 lower H0",
+  "OS_min_present": 64,
+  "cap_minutes": 210,
+  "central95": "empirical inverted CDF, conditional on OS present; X>=1 follows presence",
+  "labels": "owner first-match",
+  "no_eye_run": true,
+  "null_R_n": 2048,
+  "pilot_n": 512,
+  "posthoc": [
+    "merged floors and thresholds are Eye values",
+    "OS",
+    "selection of766 cohort",
+    "lead read passage bounds",
+    "trio geometry conditional on windows being copies"
+  ],
+  "power": "Necessary exact forecast: repeat512 pilot discordance components eightfold; compare using actual finalizer with both directional labels. No Bernoulli census cap; failed necessary forecast caps label UNPOWERED.",
+  "primary_n": 4096,
+  "report_n": 2048,
+  "selection": "All rows will be redetected if full time forecast fits. This exceeds the minimum selection and provides exact all-row marginals; no new draws.",
+  "shrink": [
+    "report-only",
+    "K0 nulls",
+    "all primaries2048 and matchedRnull1024"
+  ],
+  "stage2_main": 1024,
+  "stage2_pilot": 128,
+  "stage2_shrink": 512,
+  "stage_minutes": [
+    20,
+    25,
+    25,
+    70,
+    20,
+    25
+  ],
+  "unchanged_CM": true
+}

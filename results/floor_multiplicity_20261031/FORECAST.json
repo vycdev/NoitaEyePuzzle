@@ -1,0 +1,36 @@
+{
+  "OS_direction": "S2 below H0",
+  "arithmetic": {
+    "K0_settle": 0,
+    "R_6_3_settle": 3,
+    "eye_OS": 0.15254237288135594,
+    "eye_sumLm": 118,
+    "eye_sumO": 18
+  },
+  "before_cohort": true,
+  "cannot_see": [
+    "single surviving windows",
+    "differences invisible to observed recurrence constraints",
+    "shifted copies split across offsets",
+    "edits censored by minimum length24 and richness3",
+    "key/source/detector dependence and selected geometry"
+  ],
+  "hypotheses": {
+    "FM2": "Two wholesale state changes leave few same-offset eligible fragments; OS can be missing.",
+    "H0": "O counts accidental edge extensions beyond the longest detector window; positive O needs no edit.",
+    "I1": "Changes offset after insertion, so same-offset merging loses the shifted copy.",
+    "ISLAND": "Five adjacent changes have two boundaries; can resemble an edge rather than five independent cuts.",
+    "S1": "One internal split can reduce longest shared fragment, censor windows shorter than24, and remove eligible merged components. Predict OS weakly lower conditional on presence.",
+    "S2": "Two internal splits cause more censoring; freeze S2 lower than H0. No deterministic monotonicity is claimed.",
+    "S3": "Three cuts further reduce long fragments; OS can be missing, or can rise under selection.",
+    "S4": "Four cuts most strongly censor the24-character floor; conditional OS direction can reverse."
+  },
+  "posthoc": [
+    "merged floors and thresholds are Eye values",
+    "OS",
+    "selection of766 cohort",
+    "lead read passage bounds",
+    "trio geometry conditional on windows being copies"
+  ],
+  "stage3_recount": "All rows will be redetected if full time forecast fits. This exceeds the minimum selection and provides exact all-row marginals; no new draws."
+}

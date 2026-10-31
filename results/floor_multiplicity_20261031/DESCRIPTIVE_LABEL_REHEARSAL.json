@@ -1,0 +1,37 @@
+{
+  "all_pass": true,
+  "floor_branches": [
+    "FLOOR_SAME",
+    "FLOOR_BY_RESTARTS"
+  ],
+  "real_tables_renderer": true,
+  "restart_branches": [
+    {
+      "edge": 0,
+      "label": "RESTART_INTERIOR"
+    },
+    {
+      "edge": 49,
+      "label": "RESTART_INTERIOR"
+    },
+    {
+      "edge": 50,
+      "label": "RESTART_MIXED"
+    },
+    {
+      "edge": 89,
+      "label": "RESTART_MIXED"
+    },
+    {
+      "edge": 90,
+      "label": "RESTART_EDGE"
+    },
+    {
+      "edge": 100,
+      "label": "RESTART_EDGE"
+    }
+  ],
+  "serialized": true,
+  "status": "LATE_DESCRIPTIVE",
+  "zero_weight": true
+}

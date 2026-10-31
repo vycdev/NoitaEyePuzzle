@@ -1,0 +1,27 @@
+{
+  "K0": {
+    "delay": 0,
+    "reader_memory": 0,
+    "settle": 0
+  },
+  "R_6_3": {
+    "delay": 3,
+    "reader_memory": 3,
+    "settle": 3
+  },
+  "controls": [
+    {
+      "delay": 0,
+      "kind": "K0",
+      "machine": "K0",
+      "physical_roundtrip": true
+    },
+    {
+      "delay": 3,
+      "kind": "RAIL",
+      "machine": "R_6_3",
+      "physical_roundtrip": true
+    }
+  ],
+  "reason": "At s+d the read queue contains only shared letters, and every subsequent delayed right action is shared. A fixed left relabelling then maps the two decks at every equal reader site. K0 needs no allowance."
+}

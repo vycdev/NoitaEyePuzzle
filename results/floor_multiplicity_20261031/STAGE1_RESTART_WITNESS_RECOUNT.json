@@ -1,0 +1,94 @@
+{
+  "all_pass": true,
+  "cells": {
+    "K0/H0": {
+      "conflict_counts": {
+        "HEAD": 201,
+        "INSIDE": 0,
+        "OUTSIDE": 65,
+        "TAIL": 1373,
+        "UNSETTLED": 0
+      },
+      "edge_n": 441,
+      "edge_share": 1.0,
+      "label": "RESTART_EDGE",
+      "n": 256,
+      "native_conflict_count": 1639,
+      "original_proxy_edge_share": 1.0,
+      "original_proxy_label": "RESTART_EDGE",
+      "proxy_not_actual_witness": 3,
+      "restart_n": 441,
+      "terminal_windows": 3
+    },
+    "K0/nine_body": {
+      "conflict_counts": {
+        "HEAD": 137,
+        "INSIDE": 0,
+        "OUTSIDE": 127,
+        "TAIL": 1146,
+        "UNSETTLED": 0
+      },
+      "edge_n": 267,
+      "edge_share": 1.0,
+      "label": "RESTART_EDGE",
+      "n": 64,
+      "native_conflict_count": 1410,
+      "original_proxy_edge_share": 1.0,
+      "original_proxy_label": "RESTART_EDGE",
+      "proxy_not_actual_witness": 0,
+      "restart_n": 267,
+      "terminal_windows": 0
+    },
+    "R_6_3/H0": {
+      "conflict_counts": {
+        "HEAD": 38,
+        "INSIDE": 0,
+        "OUTSIDE": 98,
+        "TAIL": 1285,
+        "UNSETTLED": 236
+      },
+      "edge_n": 336,
+      "edge_share": 0.5884413309982487,
+      "label": "RESTART_MIXED",
+      "n": 256,
+      "native_conflict_count": 1657,
+      "original_proxy_edge_share": 0.5884413309982487,
+      "original_proxy_label": "RESTART_MIXED",
+      "proxy_not_actual_witness": 2,
+      "restart_n": 571,
+      "terminal_windows": 3
+    },
+    "R_6_3/nine_body": {
+      "conflict_counts": {
+        "HEAD": 32,
+        "INSIDE": 0,
+        "OUTSIDE": 91,
+        "TAIL": 813,
+        "UNSETTLED": 95
+      },
+      "edge_n": 197,
+      "edge_share": 0.6840277777777778,
+      "label": "RESTART_MIXED",
+      "n": 64,
+      "native_conflict_count": 1031,
+      "original_proxy_edge_share": 0.6770833333333334,
+      "original_proxy_label": "RESTART_MIXED",
+      "proxy_not_actual_witness": 3,
+      "restart_n": 288,
+      "terminal_windows": 0
+    }
+  },
+  "changes": [
+    {
+      "cell": "R_6_3/nine_body",
+      "corrected": 0.6840277777777778,
+      "label_changed": false,
+      "old": 0.6770833333333334
+    }
+  ],
+  "definition": "At each native window failure q, use the last conflicting occurrence of the repeated left and/or right ciphertext label within that actual window. A restart is edge-attributed when at least one true conflict witness has an endpoint outside a common plaintext-equal span; no assumption that the next accepted window begins at p+1.",
+  "new_draws": 0,
+  "same_source_cipher_hashes": true,
+  "separate_classification_routine": true,
+  "zero_weight": true
+}
