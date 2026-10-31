@@ -1,0 +1,50 @@
+{
+  "ideas": [
+    {
+      "algorithm": "On q4, order all alphabet letters lexicographically by (count in q4 mod2, letter rank). pi[a] is rank of a in this ordering; reader_index=pi[a]; selected=a. All counts expire after4.",
+      "cheapness_times_plausibility": 1.95,
+      "id": "BOUNDED_OCC_SORT4",
+      "minutes": 20,
+      "nearest": "IM28-ROTORCOUNT;IM31-SORT_WINDOW",
+      "status": "UNBUILT_UNTESTED",
+      "subjective_plausibility": 0.65
+    },
+    {
+      "algorithm": "In q4, for each letter occurring at least twice sum (last_index-first_index)*(letter+1); reader_index=a+that sum mod41; selected=a.",
+      "cheapness_times_plausibility": 1.56,
+      "id": "REPEAT_SPAN_DEBT4",
+      "minutes": 25,
+      "nearest": "IM14-EB;IM31-PIPE_ENDPOINT",
+      "status": "UNBUILT_UNTESTED",
+      "subjective_plausibility": 0.65
+    },
+    {
+      "algorithm": "In q4 pair consecutive occurrences of each letter from oldest to newest; remove paired occurrences. Sum (age+1)*(letter+1) over unpaired entries to shift reader_index; selected=a.",
+      "cheapness_times_plausibility": 1.2,
+      "id": "QUENCHED_PAIR_PULSES4",
+      "minutes": 30,
+      "nearest": "IM18-FA16;IM31-PIPE_ALT",
+      "status": "UNBUILT_UNTESTED",
+      "subjective_plausibility": 0.6
+    },
+    {
+      "algorithm": "Take maximal suffix of q3 with distinct nonblank letters. If its length is3 use zero shift, else sum its letter+1 values; selected=a.",
+      "cheapness_times_plausibility": 1.05,
+      "id": "DISTINCT_SUFFIX_TAPER3",
+      "minutes": 20,
+      "nearest": "IM31-SORT_WINDOW;756-RECOIL_HOLD3;COOL_REPEAT3",
+      "status": "UNBUILT_UNTESTED",
+      "subjective_plausibility": 0.35
+    },
+    {
+      "algorithm": "Use fixed independent alphabet bank X_A={0,2,...,2A-2}. Select three disjoint swaps in each side only among sites z with C^-j(z) outside X_A for j=0..3; U=C P_a; fixed reader. Reject a key if fewer than6 permitted sites on either side; never replace by identity.",
+      "cheapness_times_plausibility": 0.75,
+      "id": "CONVEYOR_SUPPORT4",
+      "minutes": 40,
+      "nearest": "504 conveyor;764-GEOMETRIC_DARK32;490-T1",
+      "status": "UNBUILT_UNTESTED",
+      "subjective_plausibility": 0.5
+    }
+  ],
+  "ranking": "subjective plausibility times60/minutes, not a probability or evidence"
+}

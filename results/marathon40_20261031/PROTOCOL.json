@@ -1,0 +1,57 @@
+{
+  "built": [
+    "COOL_REPEAT3",
+    "REPEAT_PARITY3",
+    "RECOIL2"
+  ],
+  "labels": [
+    "FAILED_CONTROL",
+    "INCOMPLETE",
+    "INSTRUMENT_WEAK",
+    "NO_ELIGIBLE_ARM",
+    "KILLED",
+    "NULL_REACHES",
+    "UNPOWERED_COHORT",
+    "CANDIDATE",
+    "PARTIAL",
+    "RUN_ONLY",
+    "NONE"
+  ],
+  "main_n": 3072,
+  "main_null": 1536,
+  "main_shrink": [
+    "TWIN41 to2048",
+    "one cell only",
+    "dropK0F1",
+    "allprimaries2048 nullproportional"
+  ],
+  "main_wait": "767 commit on origin OR12:30UTC",
+  "menu_n": 64,
+  "menu_rule": "All fullsize/prime legality first. No doubles and imposed map detected on every64 block. Tier1:median S2[45,95],bin1<=6,RUN5>=.10. Tier2:S2band and exactly one of bin1/RUN5. Sort tier,FS5 share,joint-floor share,fewer added bits,catalogue order. At most3.",
+  "minimum_primary": 2048,
+  "pilot_n": 256,
+  "pilot_null": 64,
+  "posthoc": [
+    "Eye class sizes",
+    "n5",
+    "n5cut12",
+    "RUN5",
+    "alllaws",
+    "E8window",
+    "map",
+    "sites",
+    "bins",
+    "S2"
+  ],
+  "references_margins": {
+    "K0F1_S2": 37,
+    "K0W1_bin1": 11,
+    "R6F1_S2": 31,
+    "R6W1_S2": 40,
+    "R6W2_RUN5": 0.068,
+    "R6W2_RUN5_margin": -0.032
+  },
+  "scoreboard": "lead only; CANDIDATE family+3 largestother-2 next-1;PARTIAL family+1 largestother-1;else0",
+  "screen_RUN5_SE_at10pct": 0.037500000000000006,
+  "source": "759 w2, K0W1 and F1 unchanged766"
+}

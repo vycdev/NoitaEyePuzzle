@@ -1,0 +1,392 @@
+{
+  "K0_historical": [
+    {
+      "CM5_n5_ge16": 0,
+      "n": 2048,
+      "step": 752
+    },
+    {
+      "CM5_n5_ge16": 0,
+      "n": 1536,
+      "step": 759
+    },
+    {
+      "CM5_n5_ge16": 0,
+      "n": 3072,
+      "step": 763
+    },
+    {
+      "CM5_n5_ge16": 0,
+      "n": 4096,
+      "step": 766
+    }
+  ],
+  "all_confirmed": true,
+  "checks": [
+    {
+      "actual": [
+        4096,
+        813,
+        30,
+        28,
+        1,
+        11,
+        48
+      ],
+      "expected": [
+        4096,
+        813,
+        30,
+        28,
+        1,
+        11,
+        48
+      ],
+      "id": "K0_W1",
+      "scope": "766",
+      "status": "CONFIRMED"
+    },
+    {
+      "actual": [
+        4096,
+        773,
+        11,
+        10,
+        2,
+        6,
+        37
+      ],
+      "expected": [
+        4096,
+        773,
+        11,
+        10,
+        2,
+        6,
+        37
+      ],
+      "id": "K0_F1",
+      "scope": "766",
+      "status": "CONFIRMED"
+    },
+    {
+      "actual": [
+        4096,
+        499,
+        18,
+        14,
+        0,
+        14,
+        66
+      ],
+      "expected": [
+        4096,
+        499,
+        18,
+        14,
+        0,
+        14,
+        66
+      ],
+      "id": "K0_W2",
+      "scope": "766",
+      "status": "CONFIRMED"
+    },
+    {
+      "actual": [
+        4096,
+        277,
+        18,
+        10,
+        4,
+        4,
+        56
+      ],
+      "expected": [
+        4096,
+        277,
+        18,
+        10,
+        4,
+        4,
+        56
+      ],
+      "id": "R_6_3_W2",
+      "scope": "766",
+      "status": "CONFIRMED"
+    },
+    {
+      "actual": [
+        2048,
+        228,
+        9,
+        5,
+        2,
+        3.0,
+        40.0
+      ],
+      "expected": [
+        2048,
+        228,
+        9,
+        5,
+        2,
+        3,
+        40
+      ],
+      "id": "R_6_3_W1",
+      "scope": "766",
+      "status": "CONFIRMED"
+    },
+    {
+      "actual": [
+        2048,
+        237,
+        4,
+        3,
+        1,
+        1,
+        31
+      ],
+      "expected": [
+        2048,
+        237,
+        4,
+        3,
+        1,
+        1,
+        31
+      ],
+      "id": "R_6_3_F1",
+      "scope": "766",
+      "status": "CONFIRMED"
+    },
+    {
+      "actual": [
+        2048,
+        147,
+        5,
+        4,
+        3,
+        3,
+        52
+      ],
+      "expected": [
+        2048,
+        147,
+        5,
+        4,
+        3,
+        3,
+        52
+      ],
+      "id": "TWIN41_W2",
+      "scope": "766",
+      "status": "CONFIRMED"
+    },
+    {
+      "actual": [
+        1583,
+        1298,
+        11,
+        266
+      ],
+      "expected": [
+        1583,
+        1298,
+        11,
+        266
+      ],
+      "id": "R_6_3_W2",
+      "scope": "766_bimodality",
+      "status": "CONFIRMED"
+    },
+    {
+      "actual": [
+        957,
+        143,
+        0,
+        813
+      ],
+      "expected": [
+        957,
+        143,
+        0,
+        813
+      ],
+      "id": "K0_W1",
+      "scope": "766_bimodality",
+      "status": "CONFIRMED"
+    },
+    {
+      "actual": {
+        "bin1_fails": 28,
+        "n": 30
+      },
+      "expected": {
+        "bin1_fails": 28,
+        "n": 30
+      },
+      "scope": "K0W1_FS5_bin1",
+      "status": "CONFIRMED"
+    }
+  ],
+  "exposed_posthoc": true,
+  "historical": [
+    {
+      "actual": [
+        2048,
+        3
+      ],
+      "arm": "R_6_3",
+      "expected": [
+        2048,
+        3
+      ],
+      "status": "CONFIRMED",
+      "step": 752
+    },
+    {
+      "actual": [
+        1536,
+        3
+      ],
+      "arm": "R_6_3_w2",
+      "expected": [
+        1536,
+        3
+      ],
+      "status": "CONFIRMED",
+      "step": 759
+    },
+    {
+      "actual": [
+        3072,
+        10
+      ],
+      "arm": "R_6_3",
+      "expected": [
+        3072,
+        10
+      ],
+      "status": "CONFIRMED",
+      "step": 763
+    },
+    {
+      "actual": [
+        4096,
+        4
+      ],
+      "arm": "R_6_3_W2",
+      "expected": [
+        4096,
+        4
+      ],
+      "status": "CONFIRMED",
+      "step": 766
+    }
+  ],
+  "historical_R6_total": 20,
+  "historical_n": 10752,
+  "paired": [
+    {
+      "actual": [
+        763,
+        227
+      ],
+      "expected": [
+        763,
+        227
+      ],
+      "field": "RUN5",
+      "p": 1.27943126903236e-68,
+      "pair": "K0_W1:R_6_3_W2",
+      "status": "CONFIRMED"
+    },
+    {
+      "actual": [
+        30,
+        18
+      ],
+      "expected": [
+        30,
+        18
+      ],
+      "field": "FS5",
+      "p": 0.05570144553050939,
+      "pair": "K0_W1:R_6_3_W2",
+      "status": "CONFIRMED"
+    },
+    {
+      "actual": [
+        28,
+        10
+      ],
+      "expected": [
+        28,
+        10
+      ],
+      "field": "NOBIN5F",
+      "p": 0.0025488216488156468,
+      "pair": "K0_W1:R_6_3_W2",
+      "status": "CONFIRMED"
+    },
+    {
+      "actual": [
+        1,
+        4
+      ],
+      "expected": [
+        1,
+        4
+      ],
+      "field": "CM5F",
+      "p": 0.96875,
+      "pair": "K0_W1:R_6_3_W2",
+      "status": "CONFIRMED"
+    },
+    {
+      "actual": [
+        137,
+        2655
+      ],
+      "expected": [
+        137,
+        2655
+      ],
+      "field": "bin1",
+      "p": 1.0,
+      "pair": "K0_W1:R_6_3_W2",
+      "status": "CONFIRMED"
+    },
+    {
+      "actual": [
+        48,
+        27
+      ],
+      "expected": [
+        48,
+        27
+      ],
+      "field": "CM",
+      "p": 0.01014920349505372,
+      "pair": "TWIN41_W2:R_6_3_W2",
+      "status": "CONFIRMED"
+    },
+    {
+      "actual": [
+        9,
+        4
+      ],
+      "expected": [
+        9,
+        4
+      ],
+      "field": "CM5",
+      "p": 0.1334228515625,
+      "pair": "TWIN41_W2:R_6_3_W2",
+      "status": "CONFIRMED"
+    }
+  ],
+  "timing": "LATE_DESCRIPTIVE: owner assertions and companion cuts after the Stage3 stop; zero verdict weight"
+}

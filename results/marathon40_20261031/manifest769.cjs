@@ -1,0 +1,10 @@
+console.log('769_FINAL_MANIFEST_ENTRY');
+process.on('uncaughtException',e=>{console.error(e.stack);process.exit(1)});
+const fs=require('fs'),path=require('path'),crypto=require('crypto'),D=__dirname,G=path.join(D,'generated');
+const sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+const write=(name,x)=>fs.writeFileSync(path.join(D,name),JSON.stringify(x,null,2)+'\n');
+const files=[];function walk(folder){for(const name of fs.readdirSync(folder).sort()){const p=path.join(folder,name),s=fs.statSync(p);if(s.isDirectory())walk(p);else files.push({path:path.relative(D,p),bytes:s.size,sha256:sha(p),symlink:fs.lstatSync(p).isSymbolicLink()})}}walk(G);
+write('GENERATED_MANIFEST.json',{files,bytes:files.reduce((n,x)=>n+x.bytes,0),generated_ignored:true,scope:'All research bulk and completed logs at this checkpoint; later Git/artifact-budget transport logs may be omitted.',reproduce:'REPRODUCE.md'});
+const code=Object.fromEntries(fs.readdirSync(D).filter(n=>/\.(py|cpp|cjs)$/.test(n)).sort().map(n=>[n,sha(path.join(D,n))]));write('FINAL_CODE_PINS.json',{files:code,catalog:sha(path.join(D,'CATALOG.json')),protocol:sha(path.join(D,'PROTOCOL.json')),ledger:sha(path.join(D,'CONTROL_LEDGER.json'))});
+const watches=fs.readdirSync(G).filter(n=>n.endsWith('.watch.json')).sort().map(n=>({path:'generated/'+n,receipt:JSON.parse(fs.readFileSync(path.join(G,n)))}));const stalls=fs.existsSync(path.join(D,'STARTUP_STALLS.jsonl'))?fs.readFileSync(path.join(D,'STARTUP_STALLS.jsonl'),'utf8').trim().split('\n').filter(Boolean).map(JSON.parse):[];write('STARTUP_STALLS.json',{count:stalls.length,events:stalls,own_child_clocks:watches});
+console.log(JSON.stringify({generated_files:files.length,generated_bytes:files.reduce((n,x)=>n+x.bytes,0),STARTUP_STALL:stalls.length,own_cpu:process.cpuUsage()}));

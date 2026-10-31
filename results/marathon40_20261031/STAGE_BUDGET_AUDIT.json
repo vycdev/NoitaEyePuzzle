@@ -1,0 +1,56 @@
+{
+  "UTC_charged_as_awake": true,
+  "delivery_reserve_seconds": 1500,
+  "hard_cap_seconds": 14400,
+  "late_descriptive": [
+    "finalownerassertions",
+    "cutcompanions",
+    "signaturequalification"
+  ],
+  "no_time_cut_cohort": true,
+  "stage4_5_6": "NOT_RUN_EXPLICIT_NO_ELIGIBLE_STOP",
+  "stage6_wait_not_activated": true,
+  "stages": [
+    {
+      "cap_minutes": 15,
+      "charged_seconds": 127.495018,
+      "end_seconds": 127.495018,
+      "name": "stage0",
+      "start_seconds": 0,
+      "within_cap": true
+    },
+    {
+      "cap_minutes": 25,
+      "charged_seconds": 301.855446,
+      "end_seconds": 533.298823,
+      "name": "stage1 including uncapped supplement",
+      "start_seconds": 231.443377,
+      "within_cap": true
+    },
+    {
+      "cap_minutes": 20,
+      "charged_seconds": 148.71030700000006,
+      "end_seconds": 682.00913,
+      "name": "stage2 including writing interval",
+      "start_seconds": 533.298823,
+      "within_cap": true
+    },
+    {
+      "cap_minutes": 15,
+      "charged_seconds": 191.72963700000003,
+      "end_seconds": 873.738767,
+      "name": "stage3 including writing interval",
+      "start_seconds": 682.00913,
+      "within_cap": true
+    },
+    {
+      "cap_minutes": 20,
+      "charged_seconds": 453.7949800000001,
+      "end_seconds": 1612.795055,
+      "name": "validation including late independent rebuild",
+      "start_seconds": 1159.000075,
+      "within_cap": true
+    }
+  ],
+  "start_utc": "2026-10-31T09:41:56+00:00"
+}

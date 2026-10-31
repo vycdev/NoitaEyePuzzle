@@ -1,0 +1,128 @@
+{
+  "all_detected": true,
+  "faults": [
+    {
+      "correct": {
+        "J": 111,
+        "R": 363,
+        "n5": 18
+      },
+      "name": "components_include_singletons",
+      "qualification": "Counting singletons does not itself change n5; it corrupts R and J.",
+      "wrong": {
+        "J": 775,
+        "R": 1027,
+        "n5": 18
+      }
+    },
+    {
+      "correct": 18,
+      "name": "n5_as_size_at_most5",
+      "wrong": 111
+    },
+    {
+      "correct": 5,
+      "name": "largest_missing_hist_key",
+      "wrong": 4
+    },
+    {
+      "correct": {
+        "cells_00_01_10_11": [
+          64,
+          0,
+          0,
+          0
+        ],
+        "discordant_share_exact95": [
+          0.0,
+          1.0
+        ],
+        "n": 64,
+        "n01": 0,
+        "n10": 0,
+        "p_K": 1.0,
+        "p_R": 1.0
+      },
+      "name": "CM5F_on_unmatched_blocks",
+      "wrong": {
+        "cells_00_01_10_11": [
+          64,
+          0,
+          64,
+          0
+        ],
+        "discordant_share_exact95": [
+          0.9439909106133634,
+          1.0
+        ],
+        "n": 128,
+        "n01": 0,
+        "n10": 64,
+        "p_K": 1.0,
+        "p_R": 5.421010862427522e-20
+      }
+    },
+    {
+      "correct": {
+        "cells_00_01_10_11": [
+          64,
+          0,
+          0,
+          0
+        ],
+        "discordant_share_exact95": [
+          0.0,
+          1.0
+        ],
+        "n": 64,
+        "n01": 0,
+        "n10": 0,
+        "p_K": 1.0,
+        "p_R": 1.0
+      },
+      "name": "own_null_on_unmatched_blocks",
+      "wrong": {
+        "cells_00_01_10_11": [
+          64,
+          0,
+          64,
+          0
+        ],
+        "discordant_share_exact95": [
+          0.9439909106133634,
+          1.0
+        ],
+        "n": 128,
+        "n01": 0,
+        "n10": 64,
+        "p_K": 1.0,
+        "p_R": 5.421010862427522e-20
+      }
+    },
+    {
+      "correct": true,
+      "name": "exclusive45",
+      "wrong": false
+    },
+    {
+      "correct": false,
+      "name": "arm_swapped_in_block",
+      "wrong": true
+    },
+    {
+      "correct": false,
+      "name": "pilot_pooled_main",
+      "wrong": true
+    },
+    {
+      "correct": false,
+      "name": "reference_dial_changed",
+      "wrong": true
+    },
+    {
+      "correct": false,
+      "name": "family_assigned_after_main",
+      "wrong": true
+    }
+  ]
+}
