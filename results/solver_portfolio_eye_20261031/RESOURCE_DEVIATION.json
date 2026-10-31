@@ -1,0 +1,11 @@
+{
+ "status":"DISCLOSED_PROTOCOL_DEVIATION",
+ "configured_workers":2,
+ "main_ladder_density_encoding_workers":2,
+ "events":[
+  {"phase":"Stage0 initial native watchdog","event":"Wrong absolute-time units caused three false outer STARTUP_STALL classifications and two relaunches. Active build workers had separate process groups and could briefly finish after their native supervisors were killed; the restarted controller may have overlapped two resumed workers with two finishing build workers.","maximum_possible_workers":4,"scope":"build-only identity controls; no class or first-class timing credited"},
+  {"phase":"Stage0 proof and empty controls","event":"The separately launched clause-byte proof helper briefly overlapped the empty-control batch after the last detection finished.","maximum_workers":3,"scope":"proof/count and empty controls; completed before Stage1"}
+ ],
+ "consequence":"The Stage0 resource limit was not met continuously. The deviation is retained, not retroactively erased. All later ladder, density and encoding work is scheduled with at most two numerical workers; no independent helper runs while both slots are occupied. Main paired timing and discovery cells do not use the affected Stage0 work. No unrelated process was inspected or stopped.",
+ "receipts":["STARTUP_STALLS.jsonl","generated/stage0_launch0.log","generated/stage0_launch1.log","generated/stage0_launch2.log","generated/proof.watch.json","EMPTY_UNGRADED.json"]
+}

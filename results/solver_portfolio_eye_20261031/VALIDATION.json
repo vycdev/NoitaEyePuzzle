@@ -1,0 +1,65 @@
+{
+  "checkpoint": {
+    "awake_seconds": 8456.65809366596,
+    "remaining_seconds": 5943.341906334041,
+    "stage": "validation_checkpoint",
+    "utc": "2026-10-31T09:06:03.692973+00:00"
+  },
+  "elapsed": 509.7888306248933,
+  "repairs": [
+    {
+      "counted": false,
+      "event": "762-style native startup CPU used raw absolute-time ticks as nanoseconds. Three outer STARTUP_STALL events; two relaunches. Own CPU12.002147 vs raw0.288050680. Corrected with mach_timebase_info. No solver value credited or packet cap charged. Build ledger resumed under repaired supervisor.",
+      "id": 1,
+      "kind": "no_value",
+      "phase": "before Stage1",
+      "receipt": "NATIVE_CPU_PROBE.json",
+      "value_changes": false
+    },
+    {
+      "counted": false,
+      "event": "Worker indentation and argument-count typo corrected before that entrypoint ran.",
+      "id": 2,
+      "kind": "bookkeeping",
+      "phase": "before Stage1",
+      "value_changes": false
+    },
+    {
+      "counted": true,
+      "event": "Added post-solve and post-replay deadline checks so non-sliceable solves cannot emit after the frozen cap. No late class was observed. Existing values remain unchanged; the audit runs after Stage1.",
+      "id": 3,
+      "kind": "no_value",
+      "phase": "Stage1",
+      "receipt": "CAP_ACCEPTANCE_AUDIT.json",
+      "value_changes": false
+    },
+    {
+      "counted": false,
+      "event": "Corrected the unexecuted N13 build control to the exact historical packet749300000 and Glucose4.1, matching753. New765330013 remains a size-calibration packet only. No measurement changed.",
+      "id": 4,
+      "kind": "bookkeeping",
+      "phase": "Stage2 design",
+      "value_changes": false
+    },
+    {
+      "counted": true,
+      "event": "Corrected dormant all-three-startup-stalls counter branch to NOT_RUN/classes:null/zero packet exposure. No actual packet entered this branch; all existing values are unchanged. Real counter fixture passes.",
+      "id": 5,
+      "kind": "no_value",
+      "phase": "Stage2",
+      "receipt": "STARTUP_BRANCH_AUDIT.json",
+      "value_changes": false
+    },
+    {
+      "counted": true,
+      "event": "Removed a duplicate weight=0 keyword while serializing the already computed final label. Measurements and label values stay unchanged; pre-repair serialized rows and summary are preserved for canonical comparison.",
+      "id": 6,
+      "kind": "formatting",
+      "phase": "validation",
+      "receipt": "FORMAT_REPAIR_AUDIT.json",
+      "value_changes": false
+    }
+  ],
+  "startup_stalls": 3,
+  "status": "PASS"
+}
