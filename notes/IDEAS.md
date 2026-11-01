@@ -1,10 +1,29 @@
-## Daily summary — November 1, 2026, step824
+## Daily summary — November 1, 2026, step827
 
-We proved that a forbidden-repeat register remembers its incoming label only while every digit remains the same, and the first changed digit makes the later paths agree.
-The starting label can change complete body counts by at most one count moved between two neighboring labels, even when many early output positions differ.
-Under the unchanged stopped source law, the total expected count effect of initialization stays bounded for any number of bodies, and the register has a unique stationary distribution.
-Four complete made-up catalogues matched across both implementations, all sixteen planted control faults were caught, and native stationary reward flatness and physical histogram concentration remain unknown.
-No readable Eye text appeared, and no Eye input or recovery method was used.
+We explained why different arithmetic steps can produce the same visible result after hidden positions are skipped.
+The explanation uses runs of hidden positions and their shared endpoints instead of searching through every starting position for every pair.
+In the fixed 101-position example, the 162 conflicting pairs split into groups of 82, 42, 24 and 14, while 4,788 pairs never conflict.
+Both methods agreed on all 29 made-up examples, and an error in a prewritten count is preserved and disclosed without changing the frozen science.
+No readable Eye text appeared, the alphabet bound remains 42 to 52, and the earlier slow pilot and unrun native aggregate calculations remain unchanged.
+
+<!-- first-return-collision-arithmetic step827 -->
+## Step827 — arithmetic collision characterization without alphabet search
+
+|Date / Tier / ID|Question / method|Result and scope|
+|---|---|---|
+|2026-11-01 / Tier1 /827-proof|Resolve995/821-Q2 and825-U1: necessary/sufficient arithmetic conflict predicate, general prime/consecutive S.|COLLISION_CHARACTERIZATION_COMPLETE for hidden-clock maximal runs and endpoint-clique union: R<=(p-1)h, W<=(h+1)R/2; explicit witnesses/converse, h0 no collisions, fixed-S reflection/step inversion proved. Sparse-interval formulas require2h<p; no translation symmetry assumed. [Report](FIRST_RETURN_COLLISION_ARITHMETIC_20261101.md).|
+|2026-11-01 / Tier1 /827-graph|Explain fixed native graph by pre-frozen hop-length signature partition.|162=82DIRECT_SINGLE+42DIRECT_LONG+24SINGLE_LONG+14BOTH_LONG;4788absent.1396endpoint buckets/1494runs/1624witnesses; all4950pairs/all83states authenticated. No alpha optimization/inverse catalogue;42..52and capped exact-alpha UNKNOWN unchanged.|
+|2026-11-01 / Tier1 /827-domain|Both-direction complete small/native validation; empty independent raw-cycle deletion rebuild.|29cells:p5/7/11/13 eachN2..p-1,p101/N83;9920map states/6174pairs/418716pair-states per domain;2122runs/2750witnesses.242140semantic/report bytes match; all absent pairs/witnesses/claimed pair orbits retained. General proof is not inferred from census.|
+|2026-11-01 / Tier1 /827-controls|Complete predicate/graph/count/decision/report/parser/consumer before cold pilot.|12faults rejected,2actual false arithmetic assertions refuted,2legal naming companions zero-credit;18small routes. Interface limits disclosed. Pilot all native pairs/both algorithms0.438759CPU; factor2forecast463.594886<600. Four physical builds only; no late science repair.|
+|2026-11-01 / Tier1 /827-error|Preserve false decimal in original85e6de96 frozen proof.|Correct expression2*sum1..17+66*18 was incorrectly evaluated1188; actual306+1188=1494 in both algorithms/seals. Frozen files unchanged; scalar not credited, no rerun/regrade/domain reduction. FROZEN_PROSE_COUNT_ERROR.md.|
+|2026-11-01 / Tier1 /827-history-runtime|Only after own seals compare825 named committed graph/summary; one worker, own-handle interruption/collection.|All92540graph bytes/8300maps/4950records match via825 regeneration->history adapter.825pre-pilot diagnostic repair and historical comparison-adapter failure retained.822PILOT_TOO_SLOW,824native aggregateNOT_RUN and823native aggregateNOT_RUN preserved. CPU/manifests/children in receipts; no828/829dependency, Eye access/text, family points, likelihood, actual bits or recovery credit. Gate unchanged/unused.|
+|2026-11-01 / Tier1 /827-U1|Prove divisor/interval formula for endpoint-bucket multiplicities on this fixed model.|UNBUILT rank1;30min;no alphabet search.|
+|2026-11-01 / Tier1 /827-U2|Derive componentwise bounds from bucket cliques, retaining capped UNKNOWN.|UNBUILT rank2;40min.|
+|2026-11-01 / Tier1 /827-U3|Classify source restrictions defeating reset-word necessity.|UNBUILT rank3;30min;proof only.|
+|2026-11-01 / Tier1 /827-U4|Account for menu/naming/reset mechanical description costs without fitting.|UNBUILT rank4;25min.|
+|2026-11-01 / Tier1 /827-U5|Prove deterministic delay bounds for certified menus.|UNBUILT rank5;30min;no recatalogue.|
+|2026-11-01 / Tier1 /827-U6|Characterize supplied-coordinate copied-word transport.|UNBUILT rank6;40min;no Eye input.|
+
 
 <!-- interval-register-memory step824 -->
 ## Step824 — exact register memory and bounded carried initialization rewards
@@ -19043,3 +19062,25 @@ Complete conflict pairs, previous-occurrence pointers and authenticated literal/
 |814/U6/rank6|Positive-support/normalization audit of a graph/count-conditioned source contract.|UNBUILT;45minutes;PARKED;no chain/cohort/null or882 readiness.|
 
 NEXT: Specify one finite two-class shared-shuffle family and derive a key-uniform observable prediction before considering new experiments.
+
+
+### Step827 administrative handoff fold — step825_IDEAS_ROWS
+
+An independent synthetic audit verifies162 conflict edges,4,788 absent pairs and42<=alpha<=52 for the frozen mod101 first-return rule, so fixed27/30-letter local inverses exist. Complete inverse catalogues and the sealed empty rebuild agree with step821; no Eye input or readable Eye text, family points, recovered bits or recovery credit follows, and exact alpha stays UNKNOWN.
+
+|Date / Tier / ID|Question / method|Result / limits|
+|---|---|---|
+|2026-11-01 / Tier1 /825-proof|Before821 code/graph/candidate access, independently derive full visible-cycle/no-fixed-point and graph-iff local-decoder theorem.|PROVED for the three frozen prime/visible domains; repeated letters reach every state from reset0 under arbitrary finite words. Restricted-language necessity needs its own reachability argument; supplied names/reset are not recovered keys. [Report](FIRST_RETURN_CAPACITY_REDTEAM_20261101.md).|
+|2026-11-01 / Tier1 /825-graph|Deleted raw cyclic orders versus separately written direct modular stepping and full pair routines.|All100x83 map values and4950x83 pair-state checks authenticated, including4788absent pairs;162edges. Tiny exhaustive alpha4/6 over all64/1024subsets. No imported821 graph/code or broader domain search.|
+|2026-11-01 / Tier1 /825-certificate|Treat exact821 compact certificate as untrusted witness after original70dde81d freeze; independent parsers/mask-set checks.|42legal independent steps and52-clique partition verified;42<=alpha<=52,27/30YES.0native optimizer calls; capped original42..53/19809-node tree preserved UNKNOWN and unread.|
+|2026-11-01 / Tier1 /825-controls|Identical complete production route through decision/report/parser/physical consumer;18faults+2legal companions.|18detected,2legal zero-credit;3JSONfaults rejected by both parsers. First1.019954CPU exit1 diagnostic mismatch retained; pre-pilot1594bf89 reseal, all controls repeated. Inverse omission control lowers aggregate count, not a forged-count physical omission.|
+|2026-11-01 / Tier1 /825-pilot|Complete tiny/native domains and certificate rejections before main, supplied-key small inverse slices.|PASS:1.161200workerCPU,420.521222factor2inclusive forecast<600; false27/30 claims rejected. Frozen runtime includes an extra length<=2 timing slice omitted by protocol prose; no after-outcome cohort addition. Controls+repair+pilot132.262s<25min.|
+|2026-11-01 / Tier1 /825-inverse|Lexicographic27/30submenus; all words0..3; identity/reversal names; reset0.|96742words/286728symbols per full catalogue,4catalogues386968words/1146912symbols,0decode/re-encryption failures. Universal correctness is a separate induction proof.|
+|2026-11-01 / Tier1 /825-rebuild|Empty B storage; seal full semantic/report outputs before opening A; then compare historical named artifacts.|84856own bytes exact;92540historical graph bytes/all4950records exact; summaries/report agree. Historical hash-adapter exit1/.164831CPU retained and attributed to pair-hash versus file-hash schema;0scientific mismatch or post-pilot science repair.|
+|2026-11-01 / Tier1 /825-scope|Independent red-team by one executor with common literals, formats and supplied candidate dependence disclosed.|REPLICATION_COMPLETE for threshold/certificate; not second-person/formal review. Native alphabet obstruction removed for exact rule; reset flatness/source likelihood/arbitrary-copy/numeric-mod101/unknown-key claims unproved.98%+proven-equivalence gate unchanged/unused.|
+|2026-11-01 / Tier1 /825-runtime|Unchanged754 bootstrap; one-thread/one-worker; own-handle collection, ignored hashes, staged artifact check, low-thread Git.|14/14supervised children collected,0stalls/relaunches,2retained failed attempts. At12:29:23Z conservativeinclusive213.522565CPU<600; finalreceipt updates delivery. No shared IDEAS/README/map/AGENTS edits or map build; only pending825.|
+
+Ranked unbuilt, start none: (1) arithmetic conflict-pair characterization; (2) restricted-source reset reachability; (3) menu/naming/reset description cost; (4) certified-submenu delay bounds; (5) supplied-coordinate copied-word transport; (6) componentwise sharper bound retaining capped UNKNOWN.
+
+NEXT: Prove an arithmetic characterization of conflicting step pairs for the frozen p101, S0..82 rule.
+
