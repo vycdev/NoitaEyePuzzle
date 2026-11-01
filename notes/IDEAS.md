@@ -1,8 +1,24 @@
 No readable Eye text appeared, and the puzzle remains unsolved.
-We calculated an exact acceptance reference for eight swaps when every random number is drawn independently.
-The calculation agreed with a separate physical card model in 233,472 tiny letter tests and covered all 4,096 saved frames.
-The original small supports remain impossible, while probabilities at the saved minimum supports describe only this independent draw reference and give no cipher or recovery credit.
-The next task is to seek a finite state bound for the real seeded generator while preserving the correlations between attempts and letters.
+We built an independent logical version of the delayed card model before reading the older encoding.
+Two complete tiny tests agreed on 604 named text classes, including all 1722 empty pattern cases, and their tables rebuilt identically twice.
+A required reporting control ran late, the frozen time forecast stopped the full audit, and the older encoding cannot cover the reduced source and one-swap cases unchanged.
+The next task is to design an affordable complete test that preserves the original nine-message source before running more calculations.
+
+<!-- delayed-encoding-redteam step799 -->
+## Step799 — independent delayed encoding, complete tiny pilots and binding stop
+
+|Date / Tier / ID|Hypothesis and test|Result and scope|
+|---|---|---|
+|2026-11-01 / Tier1 /799-seal|Independently rebuild delayed semantics, source support and CNF before consulting795.|Sealed05:48:17.728UTC; emit before gather S∘T, FIFO read offset and delayed head action, reset each body. All origins and labelled decks retained by proved label-equivariance with exact multiplicities. [Report](DELAYED_ENCODING_REDTEAM_20261101.md).|
+|2026-11-01 / Tier1 /799-finite|Complete R6/A2/k1/d1 and k2/d1 key/source/ciphertext pilot fibres.|Each876 canonical patterns /279936 labelled fibres,15 nonempty/861 empty. Named classes180/424; anonymous144/212. Labelled keys6480/58320,32 source texts/key;207360/1866240 labelled witnesses.0 new/physical mismatches; k2 historical mechanical source=False plus external reduced-source filter0/876 disagreements. Legal rivals in all15 nonempty fibres each; no uniqueness/recovery claim.|
+|2026-11-01 / Tier1 /799-stop|Full frozen N6/7,A2/3,k1/2,d1/3,R/I audit with exact reduced two-body source.|CONTROL_ORDER_MISSED; historical INPUT_LIMITED and pilot PILOT_TOO_SLOW.32 cells/24 defined/8 undefined odd-I; analytical1335784320 labelled keys,130157272 identity-deck key/text pairs.111438.128s factor2/full-plus-two-rebuild forecast versus10151.198s remaining,1800s reserve; no full run. Unchanged795 requires k2 and nine-body source; no value-changing adapter, full source-CNF equivalence or automatic795 regrade.|
+|2026-11-01 / Tier1 /799-controls|Constructor/source/CNF/physical/projection/JSON/finalizer/renderer/parser/validator and owned-child lifecycle before pilot.|All eight labels reached and listed mutants rejected; final review identifies1 late integrated actual-count reporting control, CONTROL_ORDER_MISSED. Earlier zero-late self-assessments preserved and superseded. Two empty-storage completed-pilot rebuilds byte-identical;604 representatives re-encrypted.1722 finite empty patterns; PROOF_TOOL_UNAVAILABLE, physical certificate only. Seal/pins preserved; all own descendants collected. Preparation failures/runtime deviation disclosed. No due-cadence completion, Eye input/text, family/key-bit/recovery credit.|
+|2026-11-01 / Tier1 /799-U1|Design an affordable complete audit preserving original nine-body source support.|UNBUILT, rank1; no new numerical run.|
+|2026-11-01 / Tier1 /799-U2|Prove general-N delayed tableau equivalence algebraically.|UNBUILT, rank2; no finite-to-N11/N83 generalization.|
+|2026-11-01 / Tier1 /799-U3|Separately version and audit general-k historical semantics, preserving795.|UNBUILT, rank3; new seal/direction needed, no retrospective credit.|
+|2026-11-01 / Tier1 /799-U4|Predeclare isolated bank uniqueness/independence/origin mutations.|UNBUILT, rank4; no post-pilot mutation search.|
+|2026-11-01 / Tier1 /799-U5|Design a checked certificate interface using already available tools.|UNBUILT, rank5; no installation or SAT-proof claim.|
+|2026-11-01 / Tier1 /799-U6|Derive multiplicity-preserving orbit certificates for longer opening trees.|UNBUILT, rank6; no enlargement started.|
 
 <!-- k0-acceptance-reference step797 -->
 ## Step797 — exact independent-draw acceptance reference for unchanged K0

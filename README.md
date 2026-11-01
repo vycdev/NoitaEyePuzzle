@@ -1,9 +1,9 @@
 # Noita Eye Messages
 
-**Unsolved; no readable Eye text or key recovered.** [Step797](notes/K0_ACCEPTANCE_REFERENCE_20261101.md) proves and validates an exact acceptance reference for unchanged K0 under independent uniform32-bit draws.
+**Unsolved; no readable Eye text or key recovered.** [Step799](notes/DELAYED_ENCODING_REDTEAM_20261101.md) independently rebuilt delayed card semantics before reading the older CNF.
 
-**REFERENCE_COMPLETE; literal seeded status PARTIAL.** Weighted physical propagation agrees on233472 tiny letter checks. All4096 saved frames have exact reference probabilities at the previously defined prefix minima; both original small supports remain structurally impossible. These are descriptive reference values, with zero family, key-bit or recovery credit.
+**CONTROL_ORDER_MISSED; historical scope INPUT_LIMITED; pilot PILOT_TOO_SLOW.** Two complete tiny slices agree on604 named classes and1722 empty patterns; two independent rebuilds match. The actual-count reporting control was late, the full frozen audit was stopped by its timing gate, and the original nine-body source remains unaudited. Zero family, key-bit or recovery credit; step795 is unchanged.
 
 See the [ledger](notes/IDEAS.md), [research map](research-map.html) and unchanged [98% plus proven-equivalence gate](AGENTS.md).
 
-Next: Seek a checkable finite-state bound on actual seeded eight-swap acceptance, retaining all draw, attempt and letter-state correlations.
+Next: Design an affordable complete audit that preserves the original nine-body delayed source before any new numerical run.

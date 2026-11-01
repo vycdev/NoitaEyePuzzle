@@ -1,0 +1,28 @@
+{
+  "bank_function": "laws795.py:banks",
+  "changes": "AST extraction and namespace/path relocation only; class/function bodies unchanged; original compiler applies its own existing two performance substitutions",
+  "checked795_copy_pins": [
+    "source_model795.py",
+    "source_bounds.py",
+    "source_probability.py",
+    "encoder_template795.py",
+    "sat_template795.py",
+    "direct795.py",
+    "laws795.py",
+    "cnf_model795.py"
+  ],
+  "compiler_function": "cnf_model795.py:compiler",
+  "direct": "direct795.py",
+  "extracted_without_runner_mains": true,
+  "historical_class": "cnf_model795.py:Encoding",
+  "limits": [
+    "k1 assertion not removed",
+    "source=True nine-body constraints not changed",
+    "source=False comparison is mechanical plus external reduced-source filtering, not original source-CNF equivalence",
+    "no whole-domain equivalence credit"
+  ],
+  "originals_unmodified": true,
+  "parameters": "N6/A2/k2/d1/[5,2], source=False; source observer applied after named projection",
+  "source_class": "encoder_template795.py:Encoding.source",
+  "value_changing_adaptations": []
+}

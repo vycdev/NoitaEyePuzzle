@@ -1,0 +1,107 @@
+{
+  "adjacent_double_empty": true,
+  "delayed_boundary": true,
+  "fibres": 15,
+  "high_positive": "119823157/7812500000",
+  "labels": [
+    "FAILED_CONTROL",
+    "CONTROL_ORDER_MISSED",
+    "INPUT_LIMITED",
+    "INCOMPLETE",
+    "INSTRUMENT_WEAK",
+    "PILOT_TOO_SLOW",
+    "ENCODING_FAULT",
+    "FINITE_EQUIVALENCE"
+  ],
+  "late_controls": 0,
+  "legal_rival_named_classes": 16,
+  "low_positive": "71874/244140625",
+  "mutants": [
+    {
+      "ciphertext": [
+        [
+          0,
+          3,
+          4,
+          3,
+          4
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "detected": true,
+      "mutant": "wrong_delay",
+      "text": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "ciphertext": [
+        [
+          0,
+          3,
+          4,
+          3,
+          4
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "detected": true,
+      "mutant": "swapped",
+      "text": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "detected": true,
+      "mutant": "relaxed_support"
+    },
+    {
+      "admission": "separate literal key validator",
+      "detected": true,
+      "mutant": "missing_bank_uniqueness"
+    },
+    {
+      "detected": true,
+      "mutant": "cap-as-UNSAT / first-class-as-recovery / count loss"
+    },
+    {
+      "detected": true,
+      "mutant": "cap-as-UNSAT / first-class-as-recovery / count loss"
+    },
+    {
+      "detected": true,
+      "mutant": "cap-as-UNSAT / first-class-as-recovery / count loss"
+    }
+  ],
+  "passed": true,
+  "physical_pairs": 288,
+  "separate_validator": true,
+  "serialized_table": true,
+  "zero_probability": "0"
+}
