@@ -1,0 +1,97 @@
+print('ENTRY831_SUPERVISOR', flush=True)
+import faulthandler
+faulthandler.enable()
+import signal
+signal.alarm(0)
+import os
+import sys
+from pathlib import Path
+D = Path(__file__).resolve().parent
+os.environ.update(TMPDIR=str(D/'generated/tmp'), XDG_CACHE_HOME=str(D/'generated/cache'))
+for key in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','VECLIB_MAXIMUM_THREADS','MKL_NUM_THREADS','NUMEXPR_NUM_THREADS','BLIS_NUM_THREADS'):
+    os.environ[key] = '1'
+import datetime
+import json
+import resource
+import selectors
+import subprocess
+import time
+PYTHON = '/Users/vycdev/eyeloop/venv/bin/python'
+BOOT = D.parents[1]/'results/prefix_acceptance_normalizer_20261101/boot754.py'
+
+
+def cpu(who):
+    r = resource.getrusage(who)
+    return r.ru_utime+r.ru_stime
+
+
+def utc():
+    return datetime.datetime.now(datetime.timezone.utc).isoformat()
+
+
+def main():
+    label, mode, *args = sys.argv[1:]
+    started, owned, forwarded = utc(), [], 0
+    command = [PYTHON,'-I','-S','-B',str(BOOT),str(D/'worker831.py'),mode,*args]
+    for attempt in range(3):
+        before = cpu(resource.RUSAGE_CHILDREN)
+        beginning = time.monotonic()
+        child = subprocess.Popen(command, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+            stdin=subprocess.DEVNULL, cwd=D.parents[1], start_new_session=True)
+        def forward(signum, frame):
+            nonlocal forwarded
+            if child.poll() is None:
+                child.send_signal(signum)
+                forwarded += 1
+        signal.signal(signal.SIGTERM, forward)
+        signal.signal(signal.SIGINT, forward)
+        selector = selectors.DefaultSelector()
+        selector.register(child.stdout, selectors.EVENT_READ)
+        logpath = D/'generated'/f'{label}.attempt{attempt}.log'
+        entry, ready, timeout, buf = False, False, False, b''
+        with logpath.open('wb') as log:
+            while selector.get_map():
+                for key, event in selector.select(timeout=0.5):
+                    chunk = os.read(key.fileobj.fileno(), 65536)
+                    if not chunk:
+                        selector.unregister(key.fileobj)
+                        continue
+                    log.write(chunk)
+                    log.flush()
+                    buf = (buf+chunk)[-131072:]
+                    entry = entry or b'ENTRY831_WORKER' in buf
+                    if mode == 'interrupt' and b'READY831_INTERRUPT' in buf and not ready:
+                        ready = True
+                        forward(signal.SIGTERM, None)
+                elapsed = time.monotonic()-beginning
+                if elapsed >= 90 and not entry and child.poll() is None and not timeout:
+                    child.terminate()
+                    timeout = True
+                if elapsed >= 300 and child.poll() is None:
+                    child.kill()
+                    timeout = True
+            returncode = child.wait()
+        child.stdout.close()
+        selector.close()
+        used = cpu(resource.RUSAGE_CHILDREN)-before
+        stall = timeout and used < 1 and not entry
+        owned.append(dict(attempt=attempt, owned_pid=child.pid, entry=entry, ready=ready,
+            returncode=returncode, collected=True, child_cpu_s=used,
+            wall_s=time.monotonic()-beginning, startup_stall=stall,
+            log=str(logpath.relative_to(D))))
+        if not (stall and attempt < 2):
+            break
+    value = dict(label=label, mode=mode, start_utc=started, end_utc=utc(), owned=owned,
+        forwarded=forwarded, relaunches=len(owned)-1, worker_descendants_by_construction=0,
+        supervisor_self_cpu_s=cpu(resource.RUSAGE_SELF), children_cpu_s=cpu(resource.RUSAGE_CHILDREN))
+    value['inclusive_cpu_s'] = value['supervisor_self_cpu_s']+value['children_cpu_s']
+    with (D/'generated/RUNTIME.jsonl').open('a') as out:
+        out.write(json.dumps(value, sort_keys=True)+'\n')
+    print(json.dumps(value, sort_keys=True), flush=True)
+    last = owned[-1]
+    good = (last['ready'] and last['returncode'] == -signal.SIGTERM and forwarded == 1) if mode == 'interrupt' else last['returncode'] == 0
+    return 0 if good else 1
+
+
+if __name__ == '__main__':
+    sys.exit(main())
