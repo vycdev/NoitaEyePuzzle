@@ -1,0 +1,25 @@
+{
+  "built": {
+    "I_ARC": true,
+    "I_ARC_LF": true,
+    "I_ARC_LP": true,
+    "I_ARC_RB": true,
+    "I_LF": true,
+    "I_LP": true,
+    "I_S21": true,
+    "I_S7": true,
+    "I_SB3L": true,
+    "I_SCAT": true,
+    "K0A21_F1L": false,
+    "K0A_F1L": false,
+    "K0A_FSL": false,
+    "K0_F1L": true,
+    "K0_FSL": true
+  },
+  "failing_cases": [
+    "generated/precheck_rehearsal_attempt2/part0/keys1/keys.jsonl",
+    "generated/precheck_rehearsal_attempt2/part1/keys1/keys.jsonl"
+  ],
+  "reason": "K0A and K0A21 reached100000 RA12 rejections on the first two rehearsal keys; forbidden to condition the key law by discarding these keys.",
+  "rehearsal_exception": "8 packets for every built cell; NOT_BUILT has no packet and never a zero."
+}

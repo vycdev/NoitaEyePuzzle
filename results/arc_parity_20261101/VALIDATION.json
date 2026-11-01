@@ -1,0 +1,310 @@
+{
+  "Omega_recount": true,
+  "all_nulls_parent_channel_replayed": true,
+  "all_originals_separate_physical_reencrypt_and_decode": true,
+  "empty": {
+    "all_branch_fixtures": 27,
+    "instrument_equal": true,
+    "output_directory": "results/arc_parity_20261101/generated/empty_rebuild",
+    "passed": true,
+    "power_equal": true,
+    "real_main_finalizer_renderer_equal": true,
+    "row_counts_asserted_first": true,
+    "tables": [
+      {
+        "canonical_equal": true,
+        "input_counts": {
+          "I_ARC": 8,
+          "I_ARC_LF": 8,
+          "I_ARC_LP": 8,
+          "I_ARC_RB": 8,
+          "I_ARC_RB_NULL": 8,
+          "I_LF": 8,
+          "I_LP": 8,
+          "I_S21": 8,
+          "I_S7": 8,
+          "I_SB3L": 8,
+          "I_SCAT": 8,
+          "I_SCAT_NULL": 8,
+          "K0_F1L": 8,
+          "K0_FSL": 8
+        },
+        "sha256": "bc722b2dad1b57c36c97774a5a8d40d73ee5d83b8a94b733fb41ee34276426cf",
+        "stage": "rehearsal"
+      },
+      {
+        "canonical_equal": true,
+        "input_counts": {
+          "I_ARC": 256,
+          "I_ARC_RB": 256,
+          "I_ARC_RB_NULL": 64,
+          "I_SB3L": 256,
+          "I_SCAT": 256,
+          "I_SCAT_NULL": 64,
+          "K0_F1L": 256,
+          "K0_FSL": 256,
+          "K0_W1": 256,
+          "R63_W2": 256
+        },
+        "sha256": "e99c1cef8bc8f4b48ec97c69020d0883f6368db53beafa29c286dac636f1c945",
+        "stage": "pilot"
+      },
+      {
+        "canonical_equal": true,
+        "input_counts": {
+          "I_ARC": 4096,
+          "I_ARC_RB": 4096,
+          "I_ARC_RB_NULL": 1024,
+          "I_SB3L": 4096,
+          "I_SCAT": 4096,
+          "I_SCAT_NULL": 1024,
+          "K0_F1L": 4096,
+          "K0_FSL": 4096
+        },
+        "sha256": "5aa67cbc2c5af6489fc9c0592456956aeb67498fafe2f8c3d7bb1805b1344854",
+        "stage": "main"
+      },
+      {
+        "canonical_equal": true,
+        "input_counts": {
+          "I_ARC_LF": 1024,
+          "I_ARC_LP": 1024,
+          "I_LF": 1024,
+          "I_LP": 1024,
+          "I_S21": 1024,
+          "I_S7": 1024
+        },
+        "sha256": "c0fc8850908c819a9076c29263973597531bfab8de1839c75166e864ed97147f",
+        "stage": "report"
+      }
+    ]
+  },
+  "independent_detector": "16 balanced per primary plus every CMm5 corner",
+  "passed": true,
+  "rebuild": "REBUILD_CHECK.json",
+  "source_checks": "Separate direct source constraints, fork/no24 clauses; independent781 record suffix reconstruction; full seed/object replay of8 balanced trials per stage",
+  "stages": {
+    "main": {
+      "0": {
+        "counts": {
+          "characters": 12619776,
+          "nulls": 1024,
+          "originals": 12288,
+          "sources": 6144
+        },
+        "detail_path": "results/arc_parity_20261101/generated/validation/main_part0.json",
+        "passed": true,
+        "sample_trials": [
+          788200000,
+          788200002,
+          788200004,
+          788200006
+        ],
+        "sha256": "14def130868e6901bd2375fe6027bb685e4cac11644dab2f2d088c63a7631976",
+        "slow_counts": {
+          "I_ARC": 107,
+          "I_ARC_RB": 117,
+          "I_SB3L": 53,
+          "I_SCAT": 67,
+          "K0_F1L": 28,
+          "K0_FSL": 37
+        }
+      },
+      "1": {
+        "counts": {
+          "characters": 12619776,
+          "nulls": 1024,
+          "originals": 12288,
+          "sources": 6144
+        },
+        "detail_path": "results/arc_parity_20261101/generated/validation/main_part1.json",
+        "passed": true,
+        "sample_trials": [
+          788200001,
+          788200003,
+          788200005,
+          788200007
+        ],
+        "sha256": "448b2cb7ccd33688f23e5b9d8ec57995d359d73e0604e6a6fdf084c6680c076f",
+        "slow_counts": {
+          "I_ARC": 113,
+          "I_ARC_RB": 100,
+          "I_SB3L": 55,
+          "I_SCAT": 93,
+          "K0_F1L": 19,
+          "K0_FSL": 32
+        }
+      }
+    },
+    "pilot": {
+      "0": {
+        "counts": {
+          "characters": 1051648,
+          "nulls": 64,
+          "originals": 1024,
+          "sources": 640
+        },
+        "detail_path": "results/arc_parity_20261101/generated/validation/pilot_part0.json",
+        "passed": true,
+        "sample_trials": [
+          788100000,
+          788100002,
+          788100004,
+          788100006
+        ],
+        "sha256": "8d07194ad5cc0f0acfbf452170a1ea5d3b61f873b3f495958dee9f8c841db470",
+        "slow_counts": {
+          "I_ARC": 12,
+          "I_ARC_RB": 15,
+          "I_SB3L": 10,
+          "I_SCAT": 9,
+          "K0_F1L": 8,
+          "K0_FSL": 10,
+          "K0_W1": 8,
+          "R63_W2": 9
+        }
+      },
+      "1": {
+        "counts": {
+          "characters": 1051648,
+          "nulls": 64,
+          "originals": 1024,
+          "sources": 640
+        },
+        "detail_path": "results/arc_parity_20261101/generated/validation/pilot_part1.json",
+        "passed": true,
+        "sample_trials": [
+          788100001,
+          788100003,
+          788100005,
+          788100007
+        ],
+        "sha256": "20584f0ae3de9ce5e28fc06da75bf02f6953a2969e77a8a7553bfa06ec7c4125",
+        "slow_counts": {
+          "I_ARC": 15,
+          "I_ARC_RB": 15,
+          "I_SB3L": 10,
+          "I_SCAT": 15,
+          "K0_F1L": 9,
+          "K0_FSL": 10,
+          "K0_W1": 9,
+          "R63_W2": 8
+        }
+      }
+    },
+    "rehearsal": {
+      "0": {
+        "counts": {
+          "characters": 49296,
+          "nulls": 8,
+          "originals": 48,
+          "sources": 20
+        },
+        "detail_path": "results/arc_parity_20261101/generated/validation/rehearsal_part0.json",
+        "passed": true,
+        "sample_trials": [
+          788010000,
+          788010002,
+          788010004,
+          788010006
+        ],
+        "sha256": "bac303b579ae3b7740bb37163a2c11a1e8fa4cbaf5767082091d54b0e217d90d",
+        "slow_counts": {
+          "I_ARC": 4,
+          "I_ARC_LF": 4,
+          "I_ARC_LP": 4,
+          "I_ARC_RB": 4,
+          "I_LF": 4,
+          "I_LP": 4,
+          "I_S21": 4,
+          "I_S7": 4,
+          "I_SB3L": 4,
+          "I_SCAT": 4,
+          "K0_F1L": 4,
+          "K0_FSL": 4
+        }
+      },
+      "1": {
+        "counts": {
+          "characters": 49296,
+          "nulls": 8,
+          "originals": 48,
+          "sources": 20
+        },
+        "detail_path": "results/arc_parity_20261101/generated/validation/rehearsal_part1.json",
+        "passed": true,
+        "sample_trials": [
+          788010001,
+          788010003,
+          788010005,
+          788010007
+        ],
+        "sha256": "9b9a9b9dc5068b28c2f5d82e16ae0d77b54784ab39905f0eca7dc3153ecd2b3b",
+        "slow_counts": {
+          "I_ARC": 4,
+          "I_ARC_LF": 4,
+          "I_ARC_LP": 4,
+          "I_ARC_RB": 4,
+          "I_LF": 4,
+          "I_LP": 4,
+          "I_S21": 4,
+          "I_S7": 4,
+          "I_SB3L": 4,
+          "I_SCAT": 4,
+          "K0_F1L": 4,
+          "K0_FSL": 4
+        }
+      }
+    },
+    "report": {
+      "0": {
+        "counts": {
+          "characters": 3154944,
+          "originals": 3072,
+          "sources": 1536
+        },
+        "detail_path": "results/arc_parity_20261101/generated/validation/report_part0.json",
+        "passed": true,
+        "sample_trials": [
+          788200000,
+          788200002,
+          788200004,
+          788200006
+        ],
+        "sha256": "bce7ef7a108f7b09e9ba8cf3fc5ed8bd1bd27d6e69d3e432810d692f692b6bd6",
+        "slow_counts": {
+          "I_ARC_LF": 13,
+          "I_ARC_LP": 8,
+          "I_LF": 9,
+          "I_LP": 8,
+          "I_S21": 24,
+          "I_S7": 20
+        }
+      },
+      "1": {
+        "counts": {
+          "characters": 3154944,
+          "originals": 3072,
+          "sources": 1536
+        },
+        "detail_path": "results/arc_parity_20261101/generated/validation/report_part1.json",
+        "passed": true,
+        "sample_trials": [
+          788200001,
+          788200003,
+          788200005,
+          788200007
+        ],
+        "sha256": "5859dd5272fcf1ca1beb5d3b6668790564c5fd588af5e001e585b7dd3cac1f06",
+        "slow_counts": {
+          "I_ARC_LF": 9,
+          "I_ARC_LP": 8,
+          "I_LF": 8,
+          "I_LP": 8,
+          "I_S21": 27,
+          "I_S7": 20
+        }
+      }
+    }
+  }
+}

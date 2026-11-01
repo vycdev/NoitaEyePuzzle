@@ -1,8 +1,86 @@
-On November 1, the Eye messages remain unreadable.
-Fresh synthetic trials checked the chosen twin-cycle machine and separated its confined swaps from its cycle frame.
-The chosen machine met the frozen statistical candidate rule, and the comparable single-cycle machine also met the family rule.
-Every primary trial completed with separate physical, source, detector and table checks, and the real messages were neither read nor fitted.
-The next proposed task is to explain short-support returns using a source-conditioned calculation on untouched public books.
+On November 1, the Eye messages are still unreadable.
+Fresh artificial texts tested whether confining swaps to a short arc explains the pattern of late matches.
+The requested change to K0 could not be built under its unchanged acceptance rule, so that comparison remains open.
+In the completed comparisons, spreading the swap sites kept part of the late-match advantage, and the independent rebuild retained the statistical pattern.
+No real Eye text was read or fitted, and the next proposed task is to determine which small supports the unchanged K0 rule can legally use.
+
+<!-- arc-parity step788 -->
+## Step788 — arc parity, rebuild and equal-size scattered support
+
+|Date / Tier / ID|Hypothesis and frozen test|Result and scope|
+|---|---|---|
+|2026-11-01 /Tier1 /788-K0|Give K0 the same14/13-site dial without changing its frame, guard, swaps or RA12 rejection.|NOT_BUILT on both texts; first EN/FI keys hit100000 rejection cap at letter1/2. An unmoved read preimage forces rejection on every proposal.21/20 also fails. No lawful-cohort conditioning or rescue. [Report](ARC_PARITY_20261101.md).|
+|2026-11-01 /Tier1 /788-FRESH|Fresh4096 paired blocks per built primary,1024 own nulls; arc/rebuild/scattered/anywhere on common SB3L, K0 on each own text.|UNCLEAR conditional: {'A': 'NOT_BUILT', 'B': 'SPAN_PART', 'C': 'REBUILD_HOLDS'}; I_ARC CMm5=204, LATE5=1211; I_ARC_RB CMm5=202, LATE5=1198; I_SCAT CMm5=144, LATE5=63; I_SB3L CMm5=92, LATE5=32; K0_F1L CMm5=31, LATE5=8; K0_FSL CMm5=53, LATE5=8. Full intervals, exact pairs, language splits and report-only cells in the report. No unknown readable text, Eye fit, key bits or recovery credit.|
+|2026-11-01 /Tier1 /788-REBUILD|Independent encoder/decoder written before reading787’s branch; supplied-key replay and fresh law comparison.|32/32 saved packets byte-identical;256 fresh key-law checks and128 full-size keys per built new law pass. Owner words short: none. Frozen Part C=REBUILD_HOLDS; only lead review applies ranking changes.|
+|2026-11-01 /Tier1 /788-MOVED|4096 uniform-letter draws per built law, spacings1/2/4/8, book strata fixed first; no Eye fitting.|DESCRIPTIVE: after16 differing letters at spacing1, moved sites arc52.09, scattered80.87, anywhere81.49, K081.26; advantage shrinks with spacing. Moved size alone does not explain source-conditioned tied returns. K0A cannot supply lawful draws.|
+|2026-11-01 /Tier1 /788-U1|Derive the exact legal-support criterion and minimum support distribution for unchanged K0/RA12 frames, without building or selecting a replacement key law.|UNBUILT; 10min; subjective plausibility0.95; cheapness×plausibility5.7;0 empirical credit.|
+|2026-11-01 /Tier1 /788-U2|Seal and validate source-conditioned tied-return predictions using actual book histories, pending queues and the confined support overlap.|UNBUILT; 20min; subjective plausibility0.85; cheapness×plausibility2.55;0 empirical credit.|
+|2026-11-01 /Tier1 /788-U3|Replicate the frozen arc-versus-scattered contrast on untouched public books and opening roots, preserving every threshold and null channel.|UNBUILT; 60min; subjective plausibility0.75; cheapness×plausibility0.75;0 empirical credit.|
+
+### Administrative fold: step785_IDEAS_ROWS.md
+
+|2026-10-31 / Tier1 /785-delayed-open-R|Fair OPEN delayed rail R k2/d3, unchanged753 source, N11/L137/A3,A4; eight per primary, CNF and inferred-deck sampler240process CPU seconds.|FAILED_CONTROL; descriptive R3 union8/8, R4 union8/8. OPEN100%; parity bank accuracy R4=0.619; no Eye fit, key-bit or recovery credit. Retained child and denied cleanup fail worker/shutdown controls.|[Report](DELAYED_OPEN_RUNG_20261031.md)|
+|2026-10-31 / Tier1 /785-delayed-open-I|Fair OPEN IRREG independent-bank k2/d3 at N11/A4, eight packets; report-only I3 and R4d0 kept separate.|FAILED_CONTROL; descriptive I4 union4/8. OPEN100%; parity bank accuracy=0.619; all classes independently replayed; zero family weight. Same operational failure.|[Report](DELAYED_OPEN_RUNG_20261031.md)|
+
+The fourth letter was tested on fair delayed-reader toys with and without literal rails, using the same synthetic source and separate sealed grading. R is FAILED_CONTROL and I is FAILED_CONTROL; a retained constructor child and sandbox-denied cleanup failed the worker/shutdown controls, while all anonymous synthetic results and replays are preserved.
+
+### Administrative fold: step786_IDEAS_ROWS.md
+
+No readable Eye text appeared. The synthetic word-alphabet study proves the universal 82-unit cap, reports the literal H82 defect, and returns WORD_NONE on the completed K41/I41 top-41-word comparison after a fresh redraw.
+
+|Tier|Task|Result|Scope and receipt|
+|---|---|---|---|
+|1|786 word alphabets|NOTHING (WORD_NONE)|K41/I41 × WP/WF,2048 per cell;1024 matched nulls; literal H82 NOT_BUILT. [Report](WORD_ALPHABET_20261031.md). No Eye fit, readable unknown text, recovery or key-bit credit; lead-only frozen weight rule.|
+|1|786 capacity and vocabulary|PROVED / DESCRIPTIVE|Universal injective no-double cap82; R/IRREG cap41;27 pinned VOC facts. Fixed-frame K41 proxy4262.189 bits; R41 2555.610; I41 2567.342. Filtering is a proxy; no universal family exclusion.|
+
+### Administrative fold: step789_IDEAS_ROWS.md
+
+# Step789 lane2 handoff
+
+The82-word cap holds under universal support and injective single-output decoding, with reset admission required for one-hole continuation universality; the literal H82 self-pair remains illegal. All954,696 unfiltered windows in nine pinned books exceed82 types, so this census supplies no restricted-vocabulary source and changes no family points, key bits, recovery credit or WORD_NONE verdict.
+
+|Tier|Hypothesis|Expected observation|Test|Result / numerical line|
+|---|---|---|---|---|
+|1|Universal no-double machine hasA≤N−1; independent cyclic banks satisfy2A≤N.|No admissible injection atA≥N; independent bank maxfloor(N/2).|Independent N2–6 injection enumeration; N2–7 all bank subsets; exact combinatorial proof.|CAP_CONFIRMED mathematical verdict;13,670 injections;41 cyclic banks cap and83 banks atN83/A41.|
+|1|Closed one-hole continuation claim needs admitted first output; literal H82 requires an illegal self-pair.|Reset-hole first label fails; r=S(h) forcesT(h)=h.|All-hole finite oracle,872 reset decks,98,378 continuation replays; exact equations.|Administrative CAP_SCOPE_CORRECTED for old BANK_PROOF wording already corrected in786; H82 NOT_BUILT, no cipher run.|
+|1|Pinned original natural text supplies≤82-type1,027-token windows.|At least one unfiltered qualifying window with exact provenance.|Every window across nine pinned books; separate last-occurrence recount and297 direct windows.|SOURCE_NOT_FOUND_IN_PINS:0/954,696 at≤41/82/83. Minima1400:325,1342:352,5186:295,11940:528,13691:569,13920:533,36190:545,7000:551,45046:491.|
+|1|Final actual-machine description/unicity arithmetic is reproducible.|I41≈2567, K41 supplied≈4262, loose≈4920; H1 range≈1445–6546.|Integer-factorial counts;27 exact filtered count/IC/entropy comparisons and27 actual unicity rows.|PASS:2567.342489/4262.189292/4920.078984 bits;1444.735431–6546.360788 units. Old intermediate I41 includes41! reader order; no nonrecovery proof.|
+
+All controls/validation passed; input hashes unchanged; missing books0; STARTUP_STALL0; unknown readable Eye text0. Report: [WORD_CAP_REDTEAM_20261101.md](WORD_CAP_REDTEAM_20261101.md); receipts: [FINAL_LABEL.json](../results/word_cap_redteam_20261101/FINAL_LABEL.json).
+
+NEXT: Freeze a small pinned public corpus of controlled-vocabulary primers and litanies, then apply the unchanged unfiltered1,027-token window census without Eye fitting or encryption.
+
+### Administrative fold: step790_IDEAS_ROWS.md
+
+# Step790 — lane3 Tier1 handoff
+
+The saved census confirms every quoted old/merged count, but the cards are not nested and most merged-only retention comes from relaxing raw multiplicity floors rather than dropping n5. All selected closure excess is repeated traversal of existing merged relations; incremental family information conditional on the complete merged graph remains unidentified, and the prospective fresh test is not ready within a four-hour one-worker budget.
+
+|ID|Tier1 question / evidence|Result / scope|
+|---|---|---|
+|790-census|56832 authorized saved rows:782=25088,787=31744; all quoted CM5F/CMm5 totals confirmed; primary final four-way totals782=20130/279/1/70,787=27851/664/4/153 (00/01/10/11); studies never pooled.|AUDIT_COMPLETE; descriptive only; no historical fault, card/point/key-bit change or readable unknown text.|
+|790-multiplicity|2445 independently scanned packets; primary-corner raw-minus-merged closures782=13877=2119 retraces+11758 duplicate cycle traversals;787=34019=5198+28821. Graph-preserving union resegmentation removes old floors in71/71 and157/157 old final passes.|INCREMENTAL_INFORMATION_UNIDENTIFIED; exact algebraic sensitivity is not a lawful ciphertext null or source-edit reading.|
+|790-nulls|7680 parent links;112 protected-mask/histogram/opening checks;787 own-null B support0 in all3 cells,782 supports1/1/0/3; complete S2-band2x2 retained.|Conditional zero-support rates UNDEFINED; no perfect-specificity or fresh-significance claim.|
+|790-protocol|Inert queue882 I_ARC vsK0_F1L/FSL, separate CM5F/CMm5; exact finite count power, null-first/global.01 rule. One-worker maxN4542;80% marginal2:1 needsN6842 at2% or13685 at1%.|PROTOCOL_NOT_READY; fresh weighted test unrun; discovery rests through793.|
+
+Report: notes/OLD_FLOOR_EVIDENCE_20261101.md. Compact receipts: results/old_floor_evidence_20261101/. One preserved pre-census69-fixture logic fix, complete replay; startup stalls0. No raw Eye read/hash, fresh source/key/ciphertext, classifier, fitted score, machine sweep, unknown-key search or recovery-gate run.
+
+NEXT: Prove whether detector-legal resegmentations can change the old floors while fixing the complete merged graph.
+
+### Administrative fold: step791_IDEAS_ROWS.md
+
+The conditional one-hole rule uses a familiar ring action, with every swap fixed by its reader, so it needs fewer independent action choices. All tiny checks passed, but no restricted word source was supplied and no unknown text was read or recovered.
+
+|Tier|Item|Hypothesis / test|Result and limits|
+|---|---|---|---|
+|1|791 CIH normal form|Derive pull/physical conventions and compare the exact old ring bank requirements; independent physical witnesses.|THEORY_COMPLETE; relation=SEPARATED against the full historical independent-bank family, STRICT_SUBFAMILY of generalized cycle/single-swap form. N3/A2 capacity and N4/A2 equal-period witnesses separate the families; the independent-bank slice embeds. No new cipher mechanism, H82 repair, family weight or gate credit.|
+|1|791 exact description|Count fixed/unknown frame named keys and prove the all-length observable quotient on universal inputs.|EXACT: N!·(N−1)_A fixed frame; unknown conjugate cycle/hole adds coordinate gaugeN!. N83/A27,30,82 bits578.578391116/595.842558786/821.423561909. A≥2 distinct fixed-frame keys are distinct named transducers; A1 hidden-cycle formula separate. Not ciphertext-only plaintext identification, seed entropy or removed actual key bits.|
+|1|791 control/finite verification|Actual observer→receipt→table→renderer→validator pilot, all supplied keys N2–4/words0–4, empty rebuild.|PASS9/9 controls;386 keys/22,690 key-word cases/77,492 symbols;50,618 saturated language candidates; all physical round trips/covariance/period checks pass.14 historical inputs unchanged;0 value-changing fixes, STARTUP_STALLs or helper leaks. No Eye input or full-size cohort.|
+|1|791 source contract|Distinguish fixed≤82 units,83 nominal used units with conditional support≤82, and unrestricted word vocabulary.|source_premise=ABSENT; the first fits, the latter two do not fit this fixed-reader injection as word contracts. Grammar/dictionary costs explicit, unspecified grammar UNMEASURED. Inherited789 census not rerun; WORD_NONE unchanged.|
+
+Report: [CONDITIONAL_HOLE_LAW_20261101.md](CONDITIONAL_HOLE_LAW_20261101.md). Receipts: [DECISION.json](../results/conditional_hole_law_20261101/DECISION.json), [PROOF.md](../results/conditional_hole_law_20261101/PROOF.md), [COUNTS.json](../results/conditional_hole_law_20261101/COUNTS.json), [VALIDATION.json](../results/conditional_hole_law_20261101/VALIDATION.json).
+
+NEXT: Specify and cost an independently motivated at-most82-unit source contract before any cipher cohort.
 
 <!-- arc-family step787 -->
 ## Step787 — fixed q4 and arc family

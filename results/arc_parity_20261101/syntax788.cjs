@@ -1,0 +1,2 @@
+process.stderr.write('788_SYNTAX_ENTRY\n');process.on('uncaughtException',e=>{process.stderr.write(e.stack+'\n');process.exit(1)});
+const fs=require('fs');let n=0;for(const name of fs.readdirSync(__dirname).filter(x=>x.endsWith('.cjs'))){new Function('require','module','exports','__dirname','__filename',fs.readFileSync(__dirname+'/'+name,'utf8'));n++;}process.stderr.write('JS syntax files '+n+'\n');

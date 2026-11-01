@@ -1,0 +1,24 @@
+{
+  "all_existing_rows_sha_identical": true,
+  "all_verdict_tables_empty_rebuilt_identically": true,
+  "component": "Standalone delivery manifest launcher import locator",
+  "error": "Isolated bootstrap does not put the target script directory on sys.path; common788 import failed before any manifest write.",
+  "existing_row_hashes": {
+    "results/arc_parity_20261101/generated/main/part0/rows.jsonl": "a93bda852185827184a185b6f4e2eabc8c8676a7ecb6b90a2f6c2cb509a77a75",
+    "results/arc_parity_20261101/generated/main/part1/rows.jsonl": "1dd9a04926b9e2aebf67d5638d0ee1a9a3b48cfbac7418b377a7aa0dc06a8277",
+    "results/arc_parity_20261101/generated/pilot/part0/rows.jsonl": "157cadc8425a14681e8cc24c1f7adacc1a90c346bad7bbdc58d079edee9f54dd",
+    "results/arc_parity_20261101/generated/pilot/part1/rows.jsonl": "7812eabfc7f8d7ed125f1fdd9971ef129576ca86aa3a2dfca58429aac5965ddf",
+    "results/arc_parity_20261101/generated/rehearsal/part0/rows.jsonl": "f414b15b5256a76501447d9806697cec63765334ed3680e15557f79e70084b1f",
+    "results/arc_parity_20261101/generated/rehearsal/part1/rows.jsonl": "1574ba8b327636898c8a1b91d32a00e9ab28e86cf0845348e1622af5fb6a97b5",
+    "results/arc_parity_20261101/generated/report/part0/rows.jsonl": "d87fbe79e2727268eba0c8103f5f3838ed6c99dd0725cf6612126a1f9ce4d526",
+    "results/arc_parity_20261101/generated/report/part1/rows.jsonl": "f8e6511dacb9901f65d29818882fbdf86243ba80a3edca6465f0e6fa7ed4c888"
+  },
+  "final_labels_identical": true,
+  "fix": "Add the explicit task-local script directory before importing common788, as the persistent worker already does; apply the same standalone locator to budget788.",
+  "formatting_repairs": 0,
+  "logic_repairs": 1,
+  "no_value_repairs": 2,
+  "produced_scientific_values": 0,
+  "receipt": "DELIVERY_NO_VALUE_REPAIR.json",
+  "scientific_values_changed": 0
+}

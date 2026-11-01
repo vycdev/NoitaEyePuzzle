@@ -1,0 +1,1581 @@
+{
+  "bytes": 4390636,
+  "convention": "Both max-minus-min in labelled+1 coordinates and length in edges of the shortest containing arc on C83 are reported. Fixed lowest-coordinate arc supports and scattered supports use the same two conventions.",
+  "keys_by_cell": {
+    "I_ARC": 4096,
+    "I_ARC_LF": 1024,
+    "I_ARC_LP": 1024,
+    "I_ARC_RB": 4096,
+    "I_LF": 1024,
+    "I_LP": 1024,
+    "I_S21": 1024,
+    "I_S7": 1024,
+    "I_SB3L": 4096,
+    "I_SCAT": 4096
+  },
+  "path": "results/arc_parity_20261101/generated/support_spans.jsonl",
+  "sha256": "41932e561dc5c544360023cdcc0100652829cc94a1d2827bc34b2763f60f5f8e",
+  "summary": {
+    "I_ARC/all/X/linear": {
+      "central95": [
+        31,
+        46
+      ],
+      "mean": 37.69580078125,
+      "median": 38.0,
+      "median_exact95": [
+        37,
+        38
+      ],
+      "n": 4096
+    },
+    "I_ARC/all/X/shortest_cycle_arc_edges": {
+      "central95": [
+        31,
+        46
+      ],
+      "mean": 37.69580078125,
+      "median": 38.0,
+      "median_exact95": [
+        37,
+        38
+      ],
+      "n": 4096
+    },
+    "I_ARC/all/Y/linear": {
+      "central95": [
+        15,
+        21
+      ],
+      "mean": 18.265625,
+      "median": 18.0,
+      "median_exact95": [
+        18,
+        18
+      ],
+      "n": 4096
+    },
+    "I_ARC/all/Y/shortest_cycle_arc_edges": {
+      "central95": [
+        15,
+        21
+      ],
+      "mean": 18.265625,
+      "median": 18.0,
+      "median_exact95": [
+        18,
+        18
+      ],
+      "n": 4096
+    },
+    "I_ARC/en/X/linear": {
+      "central95": [
+        32,
+        47
+      ],
+      "mean": 39.66064453125,
+      "median": 40.0,
+      "median_exact95": [
+        39,
+        40
+      ],
+      "n": 2048
+    },
+    "I_ARC/en/X/shortest_cycle_arc_edges": {
+      "central95": [
+        32,
+        47
+      ],
+      "mean": 39.66064453125,
+      "median": 40.0,
+      "median_exact95": [
+        39,
+        40
+      ],
+      "n": 2048
+    },
+    "I_ARC/en/Y/linear": {
+      "central95": [
+        15,
+        21
+      ],
+      "mean": 17.7607421875,
+      "median": 18.0,
+      "median_exact95": [
+        18,
+        18
+      ],
+      "n": 2048
+    },
+    "I_ARC/en/Y/shortest_cycle_arc_edges": {
+      "central95": [
+        15,
+        21
+      ],
+      "mean": 17.7607421875,
+      "median": 18.0,
+      "median_exact95": [
+        18,
+        18
+      ],
+      "n": 2048
+    },
+    "I_ARC/fi/X/linear": {
+      "central95": [
+        30,
+        42
+      ],
+      "mean": 35.73095703125,
+      "median": 36.0,
+      "median_exact95": [
+        36,
+        36
+      ],
+      "n": 2048
+    },
+    "I_ARC/fi/X/shortest_cycle_arc_edges": {
+      "central95": [
+        30,
+        42
+      ],
+      "mean": 35.73095703125,
+      "median": 36.0,
+      "median_exact95": [
+        36,
+        36
+      ],
+      "n": 2048
+    },
+    "I_ARC/fi/Y/linear": {
+      "central95": [
+        16,
+        22
+      ],
+      "mean": 18.7705078125,
+      "median": 19.0,
+      "median_exact95": [
+        19,
+        19
+      ],
+      "n": 2048
+    },
+    "I_ARC/fi/Y/shortest_cycle_arc_edges": {
+      "central95": [
+        16,
+        22
+      ],
+      "mean": 18.7705078125,
+      "median": 19.0,
+      "median_exact95": [
+        19,
+        19
+      ],
+      "n": 2048
+    },
+    "I_ARC_LF/all/X/linear": {
+      "central95": [
+        31,
+        46
+      ],
+      "mean": 37.8232421875,
+      "median": 38.0,
+      "median_exact95": [
+        37,
+        38
+      ],
+      "n": 1024
+    },
+    "I_ARC_LF/all/X/shortest_cycle_arc_edges": {
+      "central95": [
+        31,
+        46
+      ],
+      "mean": 37.8232421875,
+      "median": 38.0,
+      "median_exact95": [
+        37,
+        38
+      ],
+      "n": 1024
+    },
+    "I_ARC_LF/all/Y/linear": {
+      "central95": [
+        15,
+        21
+      ],
+      "mean": 18.181640625,
+      "median": 18.0,
+      "median_exact95": [
+        18,
+        18
+      ],
+      "n": 1024
+    },
+    "I_ARC_LF/all/Y/shortest_cycle_arc_edges": {
+      "central95": [
+        15,
+        21
+      ],
+      "mean": 18.181640625,
+      "median": 18.0,
+      "median_exact95": [
+        18,
+        18
+      ],
+      "n": 1024
+    },
+    "I_ARC_LF/en/X/linear": {
+      "central95": [
+        33,
+        47
+      ],
+      "mean": 39.744140625,
+      "median": 40.0,
+      "median_exact95": [
+        39,
+        40
+      ],
+      "n": 512
+    },
+    "I_ARC_LF/en/X/shortest_cycle_arc_edges": {
+      "central95": [
+        33,
+        47
+      ],
+      "mean": 39.744140625,
+      "median": 40.0,
+      "median_exact95": [
+        39,
+        40
+      ],
+      "n": 512
+    },
+    "I_ARC_LF/en/Y/linear": {
+      "central95": [
+        15,
+        21
+      ],
+      "mean": 17.697265625,
+      "median": 18.0,
+      "median_exact95": [
+        18,
+        18
+      ],
+      "n": 512
+    },
+    "I_ARC_LF/en/Y/shortest_cycle_arc_edges": {
+      "central95": [
+        15,
+        21
+      ],
+      "mean": 17.697265625,
+      "median": 18.0,
+      "median_exact95": [
+        18,
+        18
+      ],
+      "n": 512
+    },
+    "I_ARC_LF/fi/X/linear": {
+      "central95": [
+        30,
+        42
+      ],
+      "mean": 35.90234375,
+      "median": 36.0,
+      "median_exact95": [
+        36,
+        36
+      ],
+      "n": 512
+    },
+    "I_ARC_LF/fi/X/shortest_cycle_arc_edges": {
+      "central95": [
+        30,
+        42
+      ],
+      "mean": 35.90234375,
+      "median": 36.0,
+      "median_exact95": [
+        36,
+        36
+      ],
+      "n": 512
+    },
+    "I_ARC_LF/fi/Y/linear": {
+      "central95": [
+        15,
+        22
+      ],
+      "mean": 18.666015625,
+      "median": 19.0,
+      "median_exact95": [
+        19,
+        19
+      ],
+      "n": 512
+    },
+    "I_ARC_LF/fi/Y/shortest_cycle_arc_edges": {
+      "central95": [
+        15,
+        22
+      ],
+      "mean": 18.666015625,
+      "median": 19.0,
+      "median_exact95": [
+        19,
+        19
+      ],
+      "n": 512
+    },
+    "I_ARC_LP/all/X/linear": {
+      "central95": [
+        31,
+        46
+      ],
+      "mean": 37.8232421875,
+      "median": 38.0,
+      "median_exact95": [
+        37,
+        38
+      ],
+      "n": 1024
+    },
+    "I_ARC_LP/all/X/shortest_cycle_arc_edges": {
+      "central95": [
+        31,
+        46
+      ],
+      "mean": 37.8232421875,
+      "median": 38.0,
+      "median_exact95": [
+        37,
+        38
+      ],
+      "n": 1024
+    },
+    "I_ARC_LP/all/Y/linear": {
+      "central95": [
+        15,
+        21
+      ],
+      "mean": 18.181640625,
+      "median": 18.0,
+      "median_exact95": [
+        18,
+        18
+      ],
+      "n": 1024
+    },
+    "I_ARC_LP/all/Y/shortest_cycle_arc_edges": {
+      "central95": [
+        15,
+        21
+      ],
+      "mean": 18.181640625,
+      "median": 18.0,
+      "median_exact95": [
+        18,
+        18
+      ],
+      "n": 1024
+    },
+    "I_ARC_LP/en/X/linear": {
+      "central95": [
+        33,
+        47
+      ],
+      "mean": 39.744140625,
+      "median": 40.0,
+      "median_exact95": [
+        39,
+        40
+      ],
+      "n": 512
+    },
+    "I_ARC_LP/en/X/shortest_cycle_arc_edges": {
+      "central95": [
+        33,
+        47
+      ],
+      "mean": 39.744140625,
+      "median": 40.0,
+      "median_exact95": [
+        39,
+        40
+      ],
+      "n": 512
+    },
+    "I_ARC_LP/en/Y/linear": {
+      "central95": [
+        15,
+        21
+      ],
+      "mean": 17.697265625,
+      "median": 18.0,
+      "median_exact95": [
+        18,
+        18
+      ],
+      "n": 512
+    },
+    "I_ARC_LP/en/Y/shortest_cycle_arc_edges": {
+      "central95": [
+        15,
+        21
+      ],
+      "mean": 17.697265625,
+      "median": 18.0,
+      "median_exact95": [
+        18,
+        18
+      ],
+      "n": 512
+    },
+    "I_ARC_LP/fi/X/linear": {
+      "central95": [
+        30,
+        42
+      ],
+      "mean": 35.90234375,
+      "median": 36.0,
+      "median_exact95": [
+        36,
+        36
+      ],
+      "n": 512
+    },
+    "I_ARC_LP/fi/X/shortest_cycle_arc_edges": {
+      "central95": [
+        30,
+        42
+      ],
+      "mean": 35.90234375,
+      "median": 36.0,
+      "median_exact95": [
+        36,
+        36
+      ],
+      "n": 512
+    },
+    "I_ARC_LP/fi/Y/linear": {
+      "central95": [
+        15,
+        22
+      ],
+      "mean": 18.666015625,
+      "median": 19.0,
+      "median_exact95": [
+        19,
+        19
+      ],
+      "n": 512
+    },
+    "I_ARC_LP/fi/Y/shortest_cycle_arc_edges": {
+      "central95": [
+        15,
+        22
+      ],
+      "mean": 18.666015625,
+      "median": 19.0,
+      "median_exact95": [
+        19,
+        19
+      ],
+      "n": 512
+    },
+    "I_ARC_RB/all/X/linear": {
+      "central95": [
+        31,
+        46
+      ],
+      "mean": 37.71484375,
+      "median": 38.0,
+      "median_exact95": [
+        37,
+        38
+      ],
+      "n": 4096
+    },
+    "I_ARC_RB/all/X/shortest_cycle_arc_edges": {
+      "central95": [
+        31,
+        46
+      ],
+      "mean": 37.71484375,
+      "median": 38.0,
+      "median_exact95": [
+        37,
+        38
+      ],
+      "n": 4096
+    },
+    "I_ARC_RB/all/Y/linear": {
+      "central95": [
+        15,
+        21
+      ],
+      "mean": 18.25048828125,
+      "median": 18.0,
+      "median_exact95": [
+        18,
+        18
+      ],
+      "n": 4096
+    },
+    "I_ARC_RB/all/Y/shortest_cycle_arc_edges": {
+      "central95": [
+        15,
+        21
+      ],
+      "mean": 18.25048828125,
+      "median": 18.0,
+      "median_exact95": [
+        18,
+        18
+      ],
+      "n": 4096
+    },
+    "I_ARC_RB/en/X/linear": {
+      "central95": [
+        32,
+        47
+      ],
+      "mean": 39.65869140625,
+      "median": 40.0,
+      "median_exact95": [
+        39,
+        40
+      ],
+      "n": 2048
+    },
+    "I_ARC_RB/en/X/shortest_cycle_arc_edges": {
+      "central95": [
+        32,
+        47
+      ],
+      "mean": 39.65869140625,
+      "median": 40.0,
+      "median_exact95": [
+        39,
+        40
+      ],
+      "n": 2048
+    },
+    "I_ARC_RB/en/Y/linear": {
+      "central95": [
+        15,
+        21
+      ],
+      "mean": 17.73779296875,
+      "median": 18.0,
+      "median_exact95": [
+        18,
+        18
+      ],
+      "n": 2048
+    },
+    "I_ARC_RB/en/Y/shortest_cycle_arc_edges": {
+      "central95": [
+        15,
+        21
+      ],
+      "mean": 17.73779296875,
+      "median": 18.0,
+      "median_exact95": [
+        18,
+        18
+      ],
+      "n": 2048
+    },
+    "I_ARC_RB/fi/X/linear": {
+      "central95": [
+        30,
+        42
+      ],
+      "mean": 35.77099609375,
+      "median": 36.0,
+      "median_exact95": [
+        36,
+        36
+      ],
+      "n": 2048
+    },
+    "I_ARC_RB/fi/X/shortest_cycle_arc_edges": {
+      "central95": [
+        30,
+        42
+      ],
+      "mean": 35.77099609375,
+      "median": 36.0,
+      "median_exact95": [
+        36,
+        36
+      ],
+      "n": 2048
+    },
+    "I_ARC_RB/fi/Y/linear": {
+      "central95": [
+        16,
+        22
+      ],
+      "mean": 18.76318359375,
+      "median": 19.0,
+      "median_exact95": [
+        19,
+        19
+      ],
+      "n": 2048
+    },
+    "I_ARC_RB/fi/Y/shortest_cycle_arc_edges": {
+      "central95": [
+        16,
+        22
+      ],
+      "mean": 18.76318359375,
+      "median": 19.0,
+      "median_exact95": [
+        19,
+        19
+      ],
+      "n": 2048
+    },
+    "I_LF/all/X/linear": {
+      "central95": [
+        75,
+        81
+      ],
+      "mean": 79.42578125,
+      "median": 80.0,
+      "median_exact95": [
+        80,
+        80
+      ],
+      "n": 1024
+    },
+    "I_LF/all/X/shortest_cycle_arc_edges": {
+      "central95": [
+        72,
+        78
+      ],
+      "mean": 76.1015625,
+      "median": 76.0,
+      "median_exact95": [
+        76,
+        76
+      ],
+      "n": 1024
+    },
+    "I_LF/all/Y/linear": {
+      "central95": [
+        81,
+        82
+      ],
+      "mean": 81.296875,
+      "median": 81.0,
+      "median_exact95": [
+        81,
+        81
+      ],
+      "n": 1024
+    },
+    "I_LF/all/Y/shortest_cycle_arc_edges": {
+      "central95": [
+        81,
+        81
+      ],
+      "mean": 81,
+      "median": 81.0,
+      "median_exact95": [
+        81,
+        81
+      ],
+      "n": 1024
+    },
+    "I_LF/en/X/linear": {
+      "central95": [
+        75,
+        81
+      ],
+      "mean": 79.1875,
+      "median": 80.0,
+      "median_exact95": [
+        79,
+        80
+      ],
+      "n": 512
+    },
+    "I_LF/en/X/shortest_cycle_arc_edges": {
+      "central95": [
+        72,
+        78
+      ],
+      "mean": 75.572265625,
+      "median": 76.0,
+      "median_exact95": [
+        76,
+        76
+      ],
+      "n": 512
+    },
+    "I_LF/en/Y/linear": {
+      "central95": [
+        81,
+        82
+      ],
+      "mean": 81.33984375,
+      "median": 81.0,
+      "median_exact95": [
+        81,
+        81
+      ],
+      "n": 512
+    },
+    "I_LF/en/Y/shortest_cycle_arc_edges": {
+      "central95": [
+        81,
+        81
+      ],
+      "mean": 81,
+      "median": 81.0,
+      "median_exact95": [
+        81,
+        81
+      ],
+      "n": 512
+    },
+    "I_LF/fi/X/linear": {
+      "central95": [
+        76,
+        81
+      ],
+      "mean": 79.6640625,
+      "median": 80.0,
+      "median_exact95": [
+        80,
+        80
+      ],
+      "n": 512
+    },
+    "I_LF/fi/X/shortest_cycle_arc_edges": {
+      "central95": [
+        73,
+        78
+      ],
+      "mean": 76.630859375,
+      "median": 77.0,
+      "median_exact95": [
+        77,
+        77
+      ],
+      "n": 512
+    },
+    "I_LF/fi/Y/linear": {
+      "central95": [
+        81,
+        82
+      ],
+      "mean": 81.25390625,
+      "median": 81.0,
+      "median_exact95": [
+        81,
+        81
+      ],
+      "n": 512
+    },
+    "I_LF/fi/Y/shortest_cycle_arc_edges": {
+      "central95": [
+        81,
+        81
+      ],
+      "mean": 81,
+      "median": 81.0,
+      "median_exact95": [
+        81,
+        81
+      ],
+      "n": 512
+    },
+    "I_LP/all/X/linear": {
+      "central95": [
+        75,
+        81
+      ],
+      "mean": 79.42578125,
+      "median": 80.0,
+      "median_exact95": [
+        80,
+        80
+      ],
+      "n": 1024
+    },
+    "I_LP/all/X/shortest_cycle_arc_edges": {
+      "central95": [
+        72,
+        78
+      ],
+      "mean": 76.1015625,
+      "median": 76.0,
+      "median_exact95": [
+        76,
+        76
+      ],
+      "n": 1024
+    },
+    "I_LP/all/Y/linear": {
+      "central95": [
+        81,
+        82
+      ],
+      "mean": 81.296875,
+      "median": 81.0,
+      "median_exact95": [
+        81,
+        81
+      ],
+      "n": 1024
+    },
+    "I_LP/all/Y/shortest_cycle_arc_edges": {
+      "central95": [
+        81,
+        81
+      ],
+      "mean": 81,
+      "median": 81.0,
+      "median_exact95": [
+        81,
+        81
+      ],
+      "n": 1024
+    },
+    "I_LP/en/X/linear": {
+      "central95": [
+        75,
+        81
+      ],
+      "mean": 79.1875,
+      "median": 80.0,
+      "median_exact95": [
+        79,
+        80
+      ],
+      "n": 512
+    },
+    "I_LP/en/X/shortest_cycle_arc_edges": {
+      "central95": [
+        72,
+        78
+      ],
+      "mean": 75.572265625,
+      "median": 76.0,
+      "median_exact95": [
+        76,
+        76
+      ],
+      "n": 512
+    },
+    "I_LP/en/Y/linear": {
+      "central95": [
+        81,
+        82
+      ],
+      "mean": 81.33984375,
+      "median": 81.0,
+      "median_exact95": [
+        81,
+        81
+      ],
+      "n": 512
+    },
+    "I_LP/en/Y/shortest_cycle_arc_edges": {
+      "central95": [
+        81,
+        81
+      ],
+      "mean": 81,
+      "median": 81.0,
+      "median_exact95": [
+        81,
+        81
+      ],
+      "n": 512
+    },
+    "I_LP/fi/X/linear": {
+      "central95": [
+        76,
+        81
+      ],
+      "mean": 79.6640625,
+      "median": 80.0,
+      "median_exact95": [
+        80,
+        80
+      ],
+      "n": 512
+    },
+    "I_LP/fi/X/shortest_cycle_arc_edges": {
+      "central95": [
+        73,
+        78
+      ],
+      "mean": 76.630859375,
+      "median": 77.0,
+      "median_exact95": [
+        77,
+        77
+      ],
+      "n": 512
+    },
+    "I_LP/fi/Y/linear": {
+      "central95": [
+        81,
+        82
+      ],
+      "mean": 81.25390625,
+      "median": 81.0,
+      "median_exact95": [
+        81,
+        81
+      ],
+      "n": 512
+    },
+    "I_LP/fi/Y/shortest_cycle_arc_edges": {
+      "central95": [
+        81,
+        81
+      ],
+      "mean": 81,
+      "median": 81.0,
+      "median_exact95": [
+        81,
+        81
+      ],
+      "n": 512
+    },
+    "I_S21/all/X/linear": {
+      "central95": [
+        50,
+        66
+      ],
+      "mean": 57.9990234375,
+      "median": 58.0,
+      "median_exact95": [
+        58,
+        58
+      ],
+      "n": 1024
+    },
+    "I_S21/all/X/shortest_cycle_arc_edges": {
+      "central95": [
+        50,
+        66
+      ],
+      "mean": 57.9990234375,
+      "median": 58.0,
+      "median_exact95": [
+        58,
+        58
+      ],
+      "n": 1024
+    },
+    "I_S21/all/Y/linear": {
+      "central95": [
+        25,
+        33
+      ],
+      "mean": 28.7783203125,
+      "median": 29.0,
+      "median_exact95": [
+        29,
+        29
+      ],
+      "n": 1024
+    },
+    "I_S21/all/Y/shortest_cycle_arc_edges": {
+      "central95": [
+        25,
+        33
+      ],
+      "mean": 28.7783203125,
+      "median": 29.0,
+      "median_exact95": [
+        29,
+        29
+      ],
+      "n": 1024
+    },
+    "I_S21/en/X/linear": {
+      "central95": [
+        54,
+        67
+      ],
+      "mean": 60.88671875,
+      "median": 61.0,
+      "median_exact95": [
+        61,
+        62
+      ],
+      "n": 512
+    },
+    "I_S21/en/X/shortest_cycle_arc_edges": {
+      "central95": [
+        54,
+        67
+      ],
+      "mean": 60.88671875,
+      "median": 61.0,
+      "median_exact95": [
+        61,
+        62
+      ],
+      "n": 512
+    },
+    "I_S21/en/Y/linear": {
+      "central95": [
+        24,
+        32
+      ],
+      "mean": 28.033203125,
+      "median": 28.0,
+      "median_exact95": [
+        28,
+        28
+      ],
+      "n": 512
+    },
+    "I_S21/en/Y/shortest_cycle_arc_edges": {
+      "central95": [
+        24,
+        32
+      ],
+      "mean": 28.033203125,
+      "median": 28.0,
+      "median_exact95": [
+        28,
+        28
+      ],
+      "n": 512
+    },
+    "I_S21/fi/X/linear": {
+      "central95": [
+        49,
+        61
+      ],
+      "mean": 55.111328125,
+      "median": 55.0,
+      "median_exact95": [
+        55,
+        56
+      ],
+      "n": 512
+    },
+    "I_S21/fi/X/shortest_cycle_arc_edges": {
+      "central95": [
+        49,
+        61
+      ],
+      "mean": 55.111328125,
+      "median": 55.0,
+      "median_exact95": [
+        55,
+        56
+      ],
+      "n": 512
+    },
+    "I_S21/fi/Y/linear": {
+      "central95": [
+        26,
+        33
+      ],
+      "mean": 29.5234375,
+      "median": 29.0,
+      "median_exact95": [
+        29,
+        30
+      ],
+      "n": 512
+    },
+    "I_S21/fi/Y/shortest_cycle_arc_edges": {
+      "central95": [
+        26,
+        33
+      ],
+      "mean": 29.5234375,
+      "median": 29.0,
+      "median_exact95": [
+        29,
+        30
+      ],
+      "n": 512
+    },
+    "I_S7/all/X/linear": {
+      "central95": [
+        13,
+        24
+      ],
+      "mean": 17.404296875,
+      "median": 17.0,
+      "median_exact95": [
+        17,
+        17
+      ],
+      "n": 1024
+    },
+    "I_S7/all/X/shortest_cycle_arc_edges": {
+      "central95": [
+        13,
+        24
+      ],
+      "mean": 17.404296875,
+      "median": 17.0,
+      "median_exact95": [
+        17,
+        17
+      ],
+      "n": 1024
+    },
+    "I_S7/all/Y/linear": {
+      "central95": [
+        7,
+        11
+      ],
+      "mean": 9.0869140625,
+      "median": 9.0,
+      "median_exact95": [
+        9,
+        9
+      ],
+      "n": 1024
+    },
+    "I_S7/all/Y/shortest_cycle_arc_edges": {
+      "central95": [
+        7,
+        11
+      ],
+      "mean": 9.0869140625,
+      "median": 9.0,
+      "median_exact95": [
+        9,
+        9
+      ],
+      "n": 1024
+    },
+    "I_S7/en/X/linear": {
+      "central95": [
+        13,
+        25
+      ],
+      "mean": 18.384765625,
+      "median": 18.0,
+      "median_exact95": [
+        18,
+        18
+      ],
+      "n": 512
+    },
+    "I_S7/en/X/shortest_cycle_arc_edges": {
+      "central95": [
+        13,
+        25
+      ],
+      "mean": 18.384765625,
+      "median": 18.0,
+      "median_exact95": [
+        18,
+        18
+      ],
+      "n": 512
+    },
+    "I_S7/en/Y/linear": {
+      "central95": [
+        7,
+        11
+      ],
+      "mean": 8.845703125,
+      "median": 9.0,
+      "median_exact95": [
+        9,
+        9
+      ],
+      "n": 512
+    },
+    "I_S7/en/Y/shortest_cycle_arc_edges": {
+      "central95": [
+        7,
+        11
+      ],
+      "mean": 8.845703125,
+      "median": 9.0,
+      "median_exact95": [
+        9,
+        9
+      ],
+      "n": 512
+    },
+    "I_S7/fi/X/linear": {
+      "central95": [
+        12,
+        22
+      ],
+      "mean": 16.423828125,
+      "median": 16.0,
+      "median_exact95": [
+        16,
+        17
+      ],
+      "n": 512
+    },
+    "I_S7/fi/X/shortest_cycle_arc_edges": {
+      "central95": [
+        12,
+        22
+      ],
+      "mean": 16.423828125,
+      "median": 16.0,
+      "median_exact95": [
+        16,
+        17
+      ],
+      "n": 512
+    },
+    "I_S7/fi/Y/linear": {
+      "central95": [
+        7,
+        11
+      ],
+      "mean": 9.328125,
+      "median": 9.0,
+      "median_exact95": [
+        9,
+        9
+      ],
+      "n": 512
+    },
+    "I_S7/fi/Y/shortest_cycle_arc_edges": {
+      "central95": [
+        7,
+        11
+      ],
+      "mean": 9.328125,
+      "median": 9.0,
+      "median_exact95": [
+        9,
+        9
+      ],
+      "n": 512
+    },
+    "I_SB3L/all/X/linear": {
+      "central95": [
+        75,
+        81
+      ],
+      "mean": 79.506591796875,
+      "median": 80.0,
+      "median_exact95": [
+        80,
+        80
+      ],
+      "n": 4096
+    },
+    "I_SB3L/all/X/shortest_cycle_arc_edges": {
+      "central95": [
+        73,
+        78
+      ],
+      "mean": 76.146240234375,
+      "median": 76.0,
+      "median_exact95": [
+        76,
+        76
+      ],
+      "n": 4096
+    },
+    "I_SB3L/all/Y/linear": {
+      "central95": [
+        81,
+        82
+      ],
+      "mean": 81.2978515625,
+      "median": 81.0,
+      "median_exact95": [
+        81,
+        81
+      ],
+      "n": 4096
+    },
+    "I_SB3L/all/Y/shortest_cycle_arc_edges": {
+      "central95": [
+        81,
+        81
+      ],
+      "mean": 81,
+      "median": 81.0,
+      "median_exact95": [
+        81,
+        81
+      ],
+      "n": 4096
+    },
+    "I_SB3L/en/X/linear": {
+      "central95": [
+        75,
+        81
+      ],
+      "mean": 79.232421875,
+      "median": 80.0,
+      "median_exact95": [
+        80,
+        80
+      ],
+      "n": 2048
+    },
+    "I_SB3L/en/X/shortest_cycle_arc_edges": {
+      "central95": [
+        72,
+        78
+      ],
+      "mean": 75.572265625,
+      "median": 76.0,
+      "median_exact95": [
+        76,
+        76
+      ],
+      "n": 2048
+    },
+    "I_SB3L/en/Y/linear": {
+      "central95": [
+        81,
+        82
+      ],
+      "mean": 81.3359375,
+      "median": 81.0,
+      "median_exact95": [
+        81,
+        81
+      ],
+      "n": 2048
+    },
+    "I_SB3L/en/Y/shortest_cycle_arc_edges": {
+      "central95": [
+        81,
+        81
+      ],
+      "mean": 81,
+      "median": 81.0,
+      "median_exact95": [
+        81,
+        81
+      ],
+      "n": 2048
+    },
+    "I_SB3L/fi/X/linear": {
+      "central95": [
+        76,
+        81
+      ],
+      "mean": 79.78076171875,
+      "median": 80.0,
+      "median_exact95": [
+        80,
+        80
+      ],
+      "n": 2048
+    },
+    "I_SB3L/fi/X/shortest_cycle_arc_edges": {
+      "central95": [
+        74,
+        78
+      ],
+      "mean": 76.72021484375,
+      "median": 77.0,
+      "median_exact95": [
+        77,
+        77
+      ],
+      "n": 2048
+    },
+    "I_SB3L/fi/Y/linear": {
+      "central95": [
+        81,
+        82
+      ],
+      "mean": 81.259765625,
+      "median": 81.0,
+      "median_exact95": [
+        81,
+        81
+      ],
+      "n": 2048
+    },
+    "I_SB3L/fi/Y/shortest_cycle_arc_edges": {
+      "central95": [
+        81,
+        81
+      ],
+      "mean": 81,
+      "median": 81.0,
+      "median_exact95": [
+        81,
+        81
+      ],
+      "n": 2048
+    },
+    "I_SCAT/all/X/linear": {
+      "central95": [
+        61,
+        81
+      ],
+      "mean": 73.8408203125,
+      "median": 75.0,
+      "median_exact95": [
+        75,
+        75
+      ],
+      "n": 4096
+    },
+    "I_SCAT/all/X/shortest_cycle_arc_edges": {
+      "central95": [
+        57,
+        72
+      ],
+      "mean": 66.677490234375,
+      "median": 67.0,
+      "median_exact95": [
+        67,
+        68
+      ],
+      "n": 4096
+    },
+    "I_SCAT/all/Y/linear": {
+      "central95": [
+        56,
+        81
+      ],
+      "mean": 72.188232421875,
+      "median": 74.0,
+      "median_exact95": [
+        73,
+        74
+      ],
+      "n": 4096
+    },
+    "I_SCAT/all/Y/shortest_cycle_arc_edges": {
+      "central95": [
+        52,
+        71
+      ],
+      "mean": 64.224609375,
+      "median": 65.0,
+      "median_exact95": [
+        65,
+        65
+      ],
+      "n": 4096
+    },
+    "I_SCAT/en/X/linear": {
+      "central95": [
+        61,
+        81
+      ],
+      "mean": 73.904296875,
+      "median": 75.0,
+      "median_exact95": [
+        75,
+        75
+      ],
+      "n": 2048
+    },
+    "I_SCAT/en/X/shortest_cycle_arc_edges": {
+      "central95": [
+        57,
+        72
+      ],
+      "mean": 66.8095703125,
+      "median": 67.0,
+      "median_exact95": [
+        67,
+        68
+      ],
+      "n": 2048
+    },
+    "I_SCAT/en/Y/linear": {
+      "central95": [
+        56,
+        81
+      ],
+      "mean": 72.1748046875,
+      "median": 74.0,
+      "median_exact95": [
+        73,
+        74
+      ],
+      "n": 2048
+    },
+    "I_SCAT/en/Y/shortest_cycle_arc_edges": {
+      "central95": [
+        52,
+        71
+      ],
+      "mean": 64.056640625,
+      "median": 65.0,
+      "median_exact95": [
+        65,
+        65
+      ],
+      "n": 2048
+    },
+    "I_SCAT/fi/X/linear": {
+      "central95": [
+        60,
+        81
+      ],
+      "mean": 73.77734375,
+      "median": 75.0,
+      "median_exact95": [
+        75,
+        75
+      ],
+      "n": 2048
+    },
+    "I_SCAT/fi/X/shortest_cycle_arc_edges": {
+      "central95": [
+        56,
+        72
+      ],
+      "mean": 66.54541015625,
+      "median": 67.0,
+      "median_exact95": [
+        67,
+        68
+      ],
+      "n": 2048
+    },
+    "I_SCAT/fi/Y/linear": {
+      "central95": [
+        56,
+        81
+      ],
+      "mean": 72.20166015625,
+      "median": 74.0,
+      "median_exact95": [
+        73,
+        74
+      ],
+      "n": 2048
+    },
+    "I_SCAT/fi/Y/shortest_cycle_arc_edges": {
+      "central95": [
+        52,
+        71
+      ],
+      "mean": 64.392578125,
+      "median": 65.0,
+      "median_exact95": [
+        65,
+        66
+      ],
+      "n": 2048
+    }
+  },
+  "weight": 0
+}

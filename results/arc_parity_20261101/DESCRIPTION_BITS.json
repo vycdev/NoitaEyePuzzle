@@ -1,0 +1,133 @@
+{
+  "bits": {
+    "I_ARC/A27": {
+      "bank": 53.28119264975637,
+      "cyclic_start": 4.754887502163468,
+      "deck": 413.8993006704089,
+      "tape_per_letter": 30.11080378827373,
+      "total": 1284.9270831057195
+    },
+    "I_ARC/A30": {
+      "bank": 49.79428029469697,
+      "cyclic_start": 4.906890595608519,
+      "deck": 413.8993006704089,
+      "tape_per_letter": 30.11080378827373,
+      "total": 1371.9245852089261
+    },
+    "I_SCAT/A27": {
+      "bank": 53.28119264975637,
+      "cyclic_start": 4.754887502163468,
+      "deck": 413.8993006704089,
+      "support_subset": 65.03915276020686,
+      "tape_per_letter": 30.11080378827373,
+      "total": 1284.9270831057195,
+      "total_with_support": 1349.9662358659264
+    },
+    "I_SCAT/A30": {
+      "bank": 49.79428029469697,
+      "cyclic_start": 4.906890595608519,
+      "deck": 413.8993006704089,
+      "support_subset": 66.72966579968764,
+      "tape_per_letter": 30.11080378827373,
+      "total": 1371.9245852089261,
+      "total_with_support": 1438.6542510086138
+    },
+    "K0/A27": {
+      "RA12_rejection": "legal-action count not enumerated; encode accepted tapes directly, excluding unused retry metadata",
+      "WF": 41,
+      "WN": 42,
+      "built": true,
+      "frame_description_upper": {
+        "S": 413.8993006704089,
+        "deck": 413.8993006704089,
+        "ordered_read": 165.24677495439715,
+        "regionF_completion": 42.40036659016223,
+        "total": 1035.4457428853773
+      },
+      "functional_key_description_upper": 3793.194823376525,
+      "permitted_proposal_description_upper": 2757.749080491148,
+      "proposal_components": [
+        "x choice",
+        "one cross flag",
+        "y choice"
+      ],
+      "qualification": "A universal full functional-key description upper bound: arbitrary ordered read, containing41-region, deck and S, then8 accepted sequential proposals per letter. WF/WN derive from the encoded frame. This deliberately overcounts the restricted TC frame and duplicate tapes. It is not entropy, a legal-key count or recovered bits. K0A is NOT_BUILT; its bound describes the proposed syntax, not a successful-key distribution.",
+      "shared_frame": "same TC109 read, 41/42 regions, deck and class-preserving S plus cross schedule as plain K0; no new frame",
+      "uniform_entropy": false,
+      "unused_attempt_metadata_upper": 448.46068233550733
+    },
+    "K0/A30": {
+      "RA12_rejection": "legal-action count not enumerated; encode accepted tapes directly, excluding unused retry metadata",
+      "WF": 41,
+      "WN": 42,
+      "built": true,
+      "frame_description_upper": {
+        "S": 413.8993006704089,
+        "deck": 413.8993006704089,
+        "ordered_read": 182.5903770921429,
+        "regionF_completion": 36.149521593336345,
+        "total": 1046.538500026297
+      },
+      "functional_key_description_upper": 4110.704145016462,
+      "permitted_proposal_description_upper": 3064.1656449901643,
+      "proposal_components": [
+        "x choice",
+        "one cross flag",
+        "y choice"
+      ],
+      "qualification": "A universal full functional-key description upper bound: arbitrary ordered read, containing41-region, deck and S, then8 accepted sequential proposals per letter. WF/WN derive from the encoded frame. This deliberately overcounts the restricted TC frame and duplicate tapes. It is not entropy, a legal-key count or recovered bits. K0A is NOT_BUILT; its bound describes the proposed syntax, not a successful-key distribution.",
+      "shared_frame": "same TC109 read, 41/42 regions, deck and class-preserving S plus cross schedule as plain K0; no new frame",
+      "uniform_entropy": false,
+      "unused_attempt_metadata_upper": 498.2896470394526
+    },
+    "K0A/A27": {
+      "RA12_rejection": "legal-action count not enumerated; encode accepted tapes directly, excluding unused retry metadata",
+      "WF": 14,
+      "WN": 13,
+      "built": false,
+      "frame_description_upper": {
+        "S": 413.8993006704089,
+        "deck": 413.8993006704089,
+        "ordered_read": 165.24677495439715,
+        "regionF_completion": 42.40036659016223,
+        "total": 1035.4457428853773
+      },
+      "functional_key_description_upper": 3100.8901065171285,
+      "permitted_proposal_description_upper": 2065.4443636317515,
+      "proposal_components": [
+        "x choice",
+        "one cross flag",
+        "y choice"
+      ],
+      "qualification": "A universal full functional-key description upper bound: arbitrary ordered read, containing41-region, deck and S, then8 accepted sequential proposals per letter. WF/WN derive from the encoded frame. This deliberately overcounts the restricted TC frame and duplicate tapes. It is not entropy, a legal-key count or recovered bits. K0A is NOT_BUILT; its bound describes the proposed syntax, not a successful-key distribution.",
+      "shared_frame": "same TC109 read, 41/42 regions, deck and class-preserving S plus cross schedule as plain K0; no new frame",
+      "uniform_entropy": false,
+      "unused_attempt_metadata_upper": 448.46068233550733
+    },
+    "K0A/A30": {
+      "RA12_rejection": "legal-action count not enumerated; encode accepted tapes directly, excluding unused retry metadata",
+      "WF": 14,
+      "WN": 13,
+      "built": false,
+      "frame_description_upper": {
+        "S": 413.8993006704089,
+        "deck": 413.8993006704089,
+        "ordered_read": 182.5903770921429,
+        "regionF_completion": 36.149521593336345,
+        "total": 1046.538500026297
+      },
+      "functional_key_description_upper": 3341.4766818393546,
+      "permitted_proposal_description_upper": 2294.9381818130573,
+      "proposal_components": [
+        "x choice",
+        "one cross flag",
+        "y choice"
+      ],
+      "qualification": "A universal full functional-key description upper bound: arbitrary ordered read, containing41-region, deck and S, then8 accepted sequential proposals per letter. WF/WN derive from the encoded frame. This deliberately overcounts the restricted TC frame and duplicate tapes. It is not entropy, a legal-key count or recovered bits. K0A is NOT_BUILT; its bound describes the proposed syntax, not a successful-key distribution.",
+      "shared_frame": "same TC109 read, 41/42 regions, deck and class-preserving S plus cross schedule as plain K0; no new frame",
+      "uniform_entropy": false,
+      "unused_attempt_metadata_upper": 498.2896470394526
+    }
+  },
+  "qualification": "Description lengths only. Trial seeds are finite PRNG specifications; no Eye key bits are removed."
+}

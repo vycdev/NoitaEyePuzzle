@@ -1,0 +1,433 @@
+{
+  "STARTUP_STALL": [],
+  "dropped_trials": [],
+  "no_posthoc_key_selection": true,
+  "no_value_trial_drops": 0,
+  "not_built": [
+    "K0A_F1L",
+    "K0A_FSL",
+    "K0A21_F1L"
+  ],
+  "primary_counts": {
+    "I_ARC": 4096,
+    "I_ARC_RB": 4096,
+    "I_ARC_RB_NULL": 1024,
+    "I_SB3L": 4096,
+    "I_SCAT": 4096,
+    "I_SCAT_NULL": 1024,
+    "K0_F1L": 4096,
+    "K0_FSL": 4096
+  },
+  "removed_edges": {
+    "I_ARC": {
+      "fenced": [],
+      "loss": [
+        {
+          "reason": "CONFLICT",
+          "site": [
+            0,
+            7,
+            20
+          ]
+        },
+        {
+          "reason": "CONFLICT",
+          "site": [
+            1,
+            7,
+            20
+          ]
+        },
+        {
+          "reason": "CONFLICT",
+          "site": [
+            2,
+            7,
+            20
+          ]
+        },
+        {
+          "reason": "CONFLICT",
+          "site": [
+            3,
+            8,
+            20
+          ]
+        }
+      ]
+    },
+    "K0_F1L": {
+      "fenced": [
+        [
+          0,
+          1,
+          27
+        ],
+        [
+          0,
+          7,
+          22
+        ],
+        [
+          0,
+          7,
+          24
+        ],
+        [
+          1,
+          5,
+          27
+        ],
+        [
+          1,
+          7,
+          22
+        ],
+        [
+          2,
+          7,
+          22
+        ],
+        [
+          3,
+          8,
+          22
+        ],
+        [
+          5,
+          8,
+          23
+        ],
+        [
+          6,
+          7,
+          22
+        ],
+        [
+          6,
+          8,
+          23
+        ],
+        [
+          7,
+          8,
+          22
+        ]
+      ],
+      "loss": [
+        {
+          "reason": "CONFLICT",
+          "site": [
+            1,
+            6,
+            24
+          ]
+        },
+        {
+          "reason": "CONFLICT",
+          "site": [
+            2,
+            6,
+            24
+          ]
+        },
+        {
+          "reason": "CONFLICT",
+          "site": [
+            2,
+            7,
+            24
+          ]
+        },
+        {
+          "reason": "CONFLICT",
+          "site": [
+            3,
+            7,
+            20
+          ]
+        },
+        {
+          "reason": "CONFLICT",
+          "site": [
+            3,
+            8,
+            20
+          ]
+        },
+        {
+          "reason": "CONFLICT",
+          "site": [
+            4,
+            7,
+            20
+          ]
+        },
+        {
+          "reason": "CONFLICT",
+          "site": [
+            4,
+            8,
+            20
+          ]
+        },
+        {
+          "reason": "CONFLICT",
+          "site": [
+            6,
+            7,
+            24
+          ]
+        }
+      ]
+    },
+    "K0_FSL": {
+      "fenced": [
+        [
+          0,
+          1,
+          25
+        ],
+        [
+          0,
+          1,
+          26
+        ],
+        [
+          0,
+          1,
+          27
+        ],
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          7,
+          21
+        ],
+        [
+          0,
+          7,
+          22
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          5,
+          25
+        ],
+        [
+          1,
+          5,
+          26
+        ],
+        [
+          1,
+          5,
+          27
+        ],
+        [
+          1,
+          7,
+          21
+        ],
+        [
+          1,
+          7,
+          22
+        ],
+        [
+          1,
+          7,
+          27
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          7,
+          21
+        ],
+        [
+          2,
+          7,
+          22
+        ],
+        [
+          3,
+          5,
+          9
+        ],
+        [
+          5,
+          8,
+          21
+        ],
+        [
+          5,
+          8,
+          22
+        ],
+        [
+          5,
+          8,
+          23
+        ],
+        [
+          6,
+          8,
+          21
+        ],
+        [
+          6,
+          8,
+          22
+        ],
+        [
+          6,
+          8,
+          23
+        ]
+      ],
+      "loss": [
+        {
+          "reason": "CONFLICT",
+          "site": [
+            0,
+            7,
+            20
+          ]
+        },
+        {
+          "reason": "CONFLICT",
+          "site": [
+            1,
+            7,
+            20
+          ]
+        },
+        {
+          "reason": "CONFLICT",
+          "site": [
+            2,
+            7,
+            20
+          ]
+        },
+        {
+          "reason": "CONFLICT",
+          "site": [
+            3,
+            8,
+            20
+          ]
+        }
+      ]
+    }
+  },
+  "report_counts": {
+    "I_ARC_LF": 1024,
+    "I_ARC_LP": 1024,
+    "I_LF": 1024,
+    "I_LP": 1024,
+    "I_S21": 1024,
+    "I_S7": 1024
+  },
+  "shared_BACK3X_removed": {
+    "affected_cells": [
+      "I_ARC",
+      "I_ARC_RB",
+      "I_SCAT",
+      "I_SB3L",
+      "I_S21",
+      "I_S7"
+    ],
+    "count": 3,
+    "edges_in_frozen_order": [
+      {
+        "body_positions": [
+          [
+            7,
+            66
+          ],
+          [
+            8,
+            64
+          ]
+        ],
+        "flat_edge": [
+          861,
+          978
+        ],
+        "k": 1,
+        "window": [
+          7,
+          8,
+          -2,
+          67,
+          102
+        ]
+      },
+      {
+        "body_positions": [
+          [
+            7,
+            65
+          ],
+          [
+            8,
+            63
+          ]
+        ],
+        "flat_edge": [
+          860,
+          977
+        ],
+        "k": 2,
+        "window": [
+          7,
+          8,
+          -2,
+          67,
+          102
+        ]
+      },
+      {
+        "body_positions": [
+          [
+            7,
+            64
+          ],
+          [
+            8,
+            62
+          ]
+        ],
+        "flat_edge": [
+          859,
+          976
+        ],
+        "k": 3,
+        "window": [
+          7,
+          8,
+          -2,
+          67,
+          102
+        ]
+      }
+    ],
+    "rule": "Unchanged775 SPARE window (7,8,-2,67,102) omitted from BACK3X to avoid forced fork-clock equality."
+  },
+  "shrink_list": []
+}

@@ -1,0 +1,776 @@
+{
+  "conditional_planning_only": true,
+  "copula": "Pilot empirical binary rank copula, with independent uniform jitter inside positive/negative rank intervals; empirical endpoints0/1 are retained so every imposed marginal rate is exact. Original/null common subset1024. K0A uses plain-dial surrogate because its law is unbuilt.",
+  "count_boundaries": {
+    "cases": 12291,
+    "path": "results/arc_parity_20261101/generated/power/count_boundaries.json",
+    "sha256": "97155e823fdb6b4b6dabb6d4e0ba3a7ed0fd62d657225170e95eabfd51c4fbe4"
+  },
+  "empirical_rates": {
+    "I_ARC": [
+      0.05078125,
+      0.3046875
+    ],
+    "I_ARC_RB": [
+      0.05859375,
+      0.30078125
+    ],
+    "I_ARC_RB_NULL": [
+      0.0,
+      0.0
+    ],
+    "I_SB3L": [
+      0.015625,
+      0.01171875
+    ],
+    "I_SCAT": [
+      0.03125,
+      0.015625
+    ],
+    "I_SCAT_NULL": [
+      0.0,
+      0.0
+    ],
+    "K0A_F1L": [
+      0.00390625,
+      0.0
+    ],
+    "K0A_F1L_NULL": [
+      0.00390625,
+      0.0
+    ],
+    "K0A_FSL": [
+      0.015625,
+      0.0
+    ],
+    "K0A_FSL_NULL": [
+      0.015625,
+      0.0
+    ],
+    "K0_F1L": [
+      0.00390625,
+      0.0
+    ],
+    "K0_FSL": [
+      0.015625,
+      0.0
+    ]
+  },
+  "fixtures": [
+    {
+      "label": "FAILED_CONTROL",
+      "part": "A",
+      "passed": true
+    },
+    {
+      "label": "INCOMPLETE",
+      "part": "A",
+      "passed": true
+    },
+    {
+      "label": "INSTRUMENT_WEAK",
+      "part": "A",
+      "passed": true
+    },
+    {
+      "label": "UNPOWERED",
+      "part": "A",
+      "passed": true
+    },
+    {
+      "label": "NOT_BUILT",
+      "part": "A",
+      "passed": true
+    },
+    {
+      "label": "K0ARC_CATCHES",
+      "part": "A",
+      "passed": true
+    },
+    {
+      "label": "K0ARC_CLOSES",
+      "part": "A",
+      "passed": true
+    },
+    {
+      "label": "K0ARC_BEHIND",
+      "part": "A",
+      "passed": true
+    },
+    {
+      "label": "K0ARC_MIXED",
+      "part": "A",
+      "passed": true
+    },
+    {
+      "label": "FAILED_CONTROL",
+      "part": "B",
+      "passed": true
+    },
+    {
+      "label": "INCOMPLETE",
+      "part": "B",
+      "passed": true
+    },
+    {
+      "label": "INSTRUMENT_WEAK",
+      "part": "B",
+      "passed": true
+    },
+    {
+      "label": "UNPOWERED",
+      "part": "B",
+      "passed": true
+    },
+    {
+      "label": "NOT_BUILT",
+      "part": "B",
+      "passed": true
+    },
+    {
+      "label": "ARC_SPAN",
+      "part": "B",
+      "passed": true
+    },
+    {
+      "label": "FEW_SITES",
+      "part": "B",
+      "passed": true
+    },
+    {
+      "label": "SPAN_PART",
+      "part": "B",
+      "passed": true
+    },
+    {
+      "label": "SPAN_MIXED",
+      "part": "B",
+      "passed": true
+    },
+    {
+      "label": "FAILED_CONTROL",
+      "part": "C",
+      "passed": true
+    },
+    {
+      "label": "INCOMPLETE",
+      "part": "C",
+      "passed": true
+    },
+    {
+      "label": "INSTRUMENT_WEAK",
+      "part": "C",
+      "passed": true
+    },
+    {
+      "label": "UNPOWERED",
+      "part": "C",
+      "passed": true
+    },
+    {
+      "label": "NOT_BUILT",
+      "part": "C",
+      "passed": true
+    },
+    {
+      "label": "REBUILD_FAULT",
+      "part": "C",
+      "passed": true
+    },
+    {
+      "label": "REBUILD_FADES",
+      "part": "C",
+      "passed": true
+    },
+    {
+      "label": "REBUILD_HOLDS",
+      "part": "C",
+      "passed": true
+    },
+    {
+      "label": "REBUILD_MIXED",
+      "part": "C",
+      "passed": true
+    }
+  ],
+  "gates": {
+    "A": true,
+    "B": true,
+    "C": true
+  },
+  "pilot_counts": {
+    "I_ARC": 256,
+    "I_ARC_RB": 256,
+    "I_ARC_RB_NULL": 64,
+    "I_SB3L": 256,
+    "I_SCAT": 256,
+    "I_SCAT_NULL": 64,
+    "K0_F1L": 256,
+    "K0_FSL": 256,
+    "K0_W1": 256,
+    "R63_W2": 256
+  },
+  "production_engine": "decisions through serialized full-row finalizer equivalence on every reachable branch; all MC paired counts originate from one global trial matrix per replicate",
+  "results": {
+    "BEHIND_ARC_SPAN": {
+      "K_F1L_selection_share": 0.5205,
+      "first_match_shares": {
+        "A": {
+          "FAILED_CONTROL": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "INCOMPLETE": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "INSTRUMENT_WEAK": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "K0ARC_BEHIND": {
+            "exact95": [
+              0.998157260206594,
+              1.0
+            ],
+            "k": 2000,
+            "share": 1.0
+          },
+          "K0ARC_CATCHES": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "K0ARC_CLOSES": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "K0ARC_MIXED": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "NOT_BUILT": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "UNPOWERED": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          }
+        },
+        "B": {
+          "ARC_SPAN": {
+            "exact95": [
+              0.9908241049299802,
+              0.9975997802443343
+            ],
+            "k": 1990,
+            "share": 0.995
+          },
+          "FAILED_CONTROL": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "FEW_SITES": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "INCOMPLETE": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "INSTRUMENT_WEAK": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "NOT_BUILT": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "SPAN_MIXED": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "SPAN_PART": {
+            "exact95": [
+              0.002400219755665772,
+              0.009175895070019778
+            ],
+            "k": 10,
+            "share": 0.005
+          },
+          "UNPOWERED": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          }
+        },
+        "C": {
+          "FAILED_CONTROL": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "INCOMPLETE": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "INSTRUMENT_WEAK": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "NOT_BUILT": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "REBUILD_FADES": {
+            "exact95": [
+              0.009322520088783646,
+              0.020170751231794837
+            ],
+            "k": 28,
+            "share": 0.014
+          },
+          "REBUILD_FAULT": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "REBUILD_HOLDS": {
+            "exact95": [
+              0.9798292487682052,
+              0.9906774799112164
+            ],
+            "k": 1972,
+            "share": 0.986
+          },
+          "REBUILD_MIXED": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "UNPOWERED": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          }
+        }
+      },
+      "marginal_rates": {
+        "I_ARC": [
+          0.045,
+          0.29
+        ],
+        "I_ARC_RB": [
+          0.045,
+          0.29
+        ],
+        "I_ARC_RB_NULL": [
+          0.0002,
+          0.0002
+        ],
+        "I_SB3L": [
+          0.024,
+          0.009
+        ],
+        "I_SCAT": [
+          0.024,
+          0.01
+        ],
+        "I_SCAT_NULL": [
+          0.0002,
+          0.0002
+        ],
+        "K0A_F1L": [
+          0.015,
+          0.01
+        ],
+        "K0A_F1L_NULL": [
+          0.0002,
+          0.0002
+        ],
+        "K0A_FSL": [
+          0.015,
+          0.01
+        ],
+        "K0A_FSL_NULL": [
+          0.0002,
+          0.0002
+        ],
+        "K0_F1L": [
+          0.01,
+          0.002
+        ],
+        "K0_FSL": [
+          0.01,
+          0.002
+        ]
+      },
+      "replicates": 2000,
+      "shape_condition": "Interior two-sided Omega and b placement. K0A shape cannot be measured because its law is NOT_BUILT; no actual K0A inference is credited."
+    },
+    "CATCHES_FEW_SITES": {
+      "K_F1L_selection_share": 0.5015,
+      "first_match_shares": {
+        "A": {
+          "FAILED_CONTROL": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "INCOMPLETE": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "INSTRUMENT_WEAK": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "K0ARC_BEHIND": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "K0ARC_CATCHES": {
+            "exact95": [
+              0.9889104507283436,
+              0.9965346187913324
+            ],
+            "k": 1987,
+            "share": 0.9935
+          },
+          "K0ARC_CLOSES": {
+            "exact95": [
+              0.0034653812086675524,
+              0.011089549271656375
+            ],
+            "k": 13,
+            "share": 0.0065
+          },
+          "K0ARC_MIXED": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "NOT_BUILT": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "UNPOWERED": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          }
+        },
+        "B": {
+          "ARC_SPAN": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "FAILED_CONTROL": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "FEW_SITES": {
+            "exact95": [
+              0.98459787421644,
+              0.9938813424572566
+            ],
+            "k": 1980,
+            "share": 0.99
+          },
+          "INCOMPLETE": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "INSTRUMENT_WEAK": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "NOT_BUILT": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "SPAN_MIXED": {
+            "exact95": [
+              0.003832093900373912,
+              0.01171694577053208
+            ],
+            "k": 14,
+            "share": 0.007
+          },
+          "SPAN_PART": {
+            "exact95": [
+              0.0011017182250253473,
+              0.00651821860997453
+            ],
+            "k": 6,
+            "share": 0.003
+          },
+          "UNPOWERED": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          }
+        },
+        "C": {
+          "FAILED_CONTROL": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "INCOMPLETE": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "INSTRUMENT_WEAK": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "NOT_BUILT": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "REBUILD_FADES": {
+            "exact95": [
+              0.009731812290767167,
+              0.020758479301277086
+            ],
+            "k": 29,
+            "share": 0.0145
+          },
+          "REBUILD_FAULT": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "REBUILD_HOLDS": {
+            "exact95": [
+              0.979241520698723,
+              0.9902681877092329
+            ],
+            "k": 1971,
+            "share": 0.9855
+          },
+          "REBUILD_MIXED": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          },
+          "UNPOWERED": {
+            "exact95": [
+              0.0,
+              0.0018427397934059364
+            ],
+            "k": 0,
+            "share": 0.0
+          }
+        }
+      },
+      "marginal_rates": {
+        "I_ARC": [
+          0.045,
+          0.29
+        ],
+        "I_ARC_RB": [
+          0.045,
+          0.29
+        ],
+        "I_ARC_RB_NULL": [
+          0.0002,
+          0.0002
+        ],
+        "I_SB3L": [
+          0.024,
+          0.009
+        ],
+        "I_SCAT": [
+          0.045,
+          0.29
+        ],
+        "I_SCAT_NULL": [
+          0.0002,
+          0.0002
+        ],
+        "K0A_F1L": [
+          0.045,
+          0.29
+        ],
+        "K0A_F1L_NULL": [
+          0.0002,
+          0.0002
+        ],
+        "K0A_FSL": [
+          0.045,
+          0.29
+        ],
+        "K0A_FSL_NULL": [
+          0.0002,
+          0.0002
+        ],
+        "K0_F1L": [
+          0.01,
+          0.002
+        ],
+        "K0_FSL": [
+          0.01,
+          0.002
+        ]
+      },
+      "replicates": 2000,
+      "shape_condition": "Interior two-sided Omega and b placement. K0A shape cannot be measured because its law is NOT_BUILT; no actual K0A inference is credited."
+    }
+  },
+  "seed": 788600000,
+  "whole_rule": true
+}
