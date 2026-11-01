@@ -19533,3 +19533,26 @@ The EOF-reset construction preserves arbitrary copied-block equality patterns an
 Preserve710FAILED_CONTROL and its phase-specific findings; first-return/PF rested after832/831,823/824native aggregateNOT_RUN and822PILOT_TOO_SLOW unchanged. Owner98%plus proven-equivalence gate unchanged and unused; shared ledgers/map/README/AGENTS not edited.
 
 NEXT: Fresh frozen full-corpus cold pilot with real reversal and boundary faults through the final consumer; no retrospective step835 completion.
+
+
+<!-- step845 delivery-rebase ready847 committed handoff sha256:fefb4cc67d4c420a70081b2dff45dba188ca751dba2930554bf94829088fdc7c -->
+# Step847 ready handoff — independent streams
+
+Two schedule-blind, independently updated immediate streams under arbitrary interleaving need disjoint reachable output ranges and at least A0+A1+2 labels; the cyclic palette construction attains that bound. All frozen tiny/native checks, full physical faults and independent rebuild passed, with no Eye text or family-level/cadence credit.
+
+|Date / Tier / ID|Question or method|Result and limits|
+|---|---|---|
+|2026-11-01 / Tier1 /847-theorem|Own-history-only locally injective immediate streams, jointly preparable local histories, every finite schedule including same-stream runs; universal no doubles.|PROVED sharp N>=A0+A1+2: ranges disjoint, each>=Ai+1. Independent subsequence inversion alone does not imply the encoder interface; restricted schedules/global feedback remain open. [Report](INDEPENDENT_STREAM_INTERLEAVING_20261101.md).|
+|2026-11-01 / Tier1 /847-construction|Disjoint palettes, local r<-r+1+a modMi and own-subsequence inverse; reset/predecessor/copy/latency/cost proof.|Global no doubles and labelled-block piecewise-translation covariance. Fixed83-period max event gaps3/2, arbitrary starvation unbounded. Supplied schedule/naming/reset/source names are descriptions, not recovered bits;698 fixed41/42 voice leakage already proved, not rerun. No flatness/full occupancy inference.|
+|2026-11-01 / Tier1 /847-validation|Complete tiny N4/5/6/7 lengths0..4,1274 traces; exactly8 native N83/A27,30 recipes;48 entering/copy fixtures/catalogue.|Four lawful and two mutants:7692 base traces,7980 rows,8268 bodies,30252 events; reserve-equivalent10256 base before fixtures/controls. Cold and main A/B each1330 rows/1483453 bytes identical across5 sealed streams; one author/known outcomes/shared recipes-parser, no blindness or independent-source replication.|
+|2026-11-01 / Tier1 /847-controls|Actual constructor→observer→decision→complete Markdown→entire parser→separate C. Full inactive-state and overlapping-output mutants, all rows retained.|24/24 bounded routes behave as frozen (4 lawful including INCOMPLETE,20 detected faults). Full mutants1268/1206 bad base traces,14/76 unaffected retained;1308 state failures,1230 range failures/742 double rows. Invalid inverses semantic values, no exceptions. Legal overlapping toggle01→11 is necessity witness, no broad family exclusion.|
+|2026-11-01 / Tier1 /847-accounting|Original freeze631ffe5880eb64c7f6b86dbc95f4586fb45edd09,18:22:51Z; actual factor-two gate before main.|COMPLETED scoped proof/construction. Initial forecast430CPU/62000observations/5400000labels; actual postpilot factor-two345.737346/39346/4362933. Inclusive delivery charged300CPU/27614observations/2906815labels.8/8 owned children collected,0stall/relaunch/scientific failure or repair. Draft correction/context-mismatch retained; no gate failure.|
+|2026-11-01 / Tier1 /847-scope|Synthetic only; no698stat,IM10-TI fingerprint,843coding,846mask/source census or845/846 dependency.|No readable Eye text, Eye read/hash/fit, recovered bits, natural null/likelihood, passive identifiability, new family coverage/weight, Tier2/recovery/cadence credit. Owner98%+equivalence gate unchanged. Cadence earned837/due842 remains overdue; all task-listed810/822/823/824/827/829/834/835/838/840/841/842/843/844 historical qualifications preserved in report.|
+|2026-11-01 / Tier1 /847-U1 /rank1|Smallest shared encoder feedback beating the bound with independent multi-letter inversion.|UNBUILT; rested, requires new direction.|
+|2026-11-01 / Tier1 /847-U2 /rank2|Sharp price for a specified restricted schedule language.|UNBUILT; rested.|
+|2026-11-01 / Tier1 /847-U3 /rank3|State-dependent palette transport with copied-block covariance.|UNBUILT; rested.|
+|2026-11-01 / Tier1 /847-U4 /rank4|Source-grammar version of product-reachability/disjointness.|UNBUILT; rested.|
+|2026-11-01 / Tier1 /847-U5 /rank5|Service bounds under a specified source-arrival model.|UNBUILT; rested.|
+|2026-11-01 / Tier1 /847-U6 /rank6|Passive hidden-palette identifiability with a new family-level consumer.|UNBUILT; rested.|
+
+Lane1 may fold these rows and the two-sentence summary. This lane did not edit shared ledgers/maps/README/AGENTS or other pending files and did not build the map.

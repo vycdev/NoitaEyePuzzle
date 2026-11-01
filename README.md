@@ -8,6 +8,8 @@ Earlier [842](notes/NO_DOUBLE_CORRECTION_REDTEAM_20261101.md) retains REQUIRED_R
 
 Earlier [836 response-support counts](notes/CAUSAL_RESPONSE_SUPPORT_ENTROPY_20261101.md), [833 reversal contracts](notes/JOINT_SOURCE_KEY_REVERSAL_20261101.md), and lane1's828/829/831/832folds remain intact. Preserve810miss,822PILOT_TOO_SLOW,827frozen1188versus1494,823/824native aggregateNOT_RUN,829original route failure/pre-pilot repair/six-new scope, and834's handled shared_split exception/no later physical pair-law credit. There is no new family coverage, weight movement, actual key bit, Tier2 or recovery credit. Reversal/KL, first-return, PF, interval and source-census tracks remain resting.
 
+Delivery rebase brought only the ready committed847handoff: schedule-blind independently updated immediate streams need disjoint reachable ranges and at leastA0+A1+2labels under its arbitrary-interleaving assumptions. Its scoped construction and controls completed, with no family-level or cadence credit; only the handoff was folded, without scientific replay or846/847running-work access.
+
 See the [ledger](notes/IDEAS.md), [research map](research-map.html), and unchanged [98% plus proven-equivalence gate](AGENTS.md).
 
 Next: Independently audit the pushdown and reciprocal-transducer contracts with a prospectively correct pair-work schedule and full production controls, without Eye inputs; coding extensions remain rested absent a concrete consumer.
