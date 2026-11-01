@@ -1,8 +1,21 @@
-The Eye messages remain unreadable on November 1.
-We proved which card positions must be available for the unchanged K0 rule to admit a legal sequence of eight swaps, and checked nearly one million tiny artificial cases.
-Every one of the 4,096 saved frames was impossible at both requested small support sizes.
-The remaining question is how often the seeded generator reaches a legal sequence before its limit, so the overall result stays partial and earns no cipher or recovery credit.
-Next, calculate a source-independent acceptance reference under an explicitly stated random-draw model while keeping the seeded-generator question separate.
+No readable Eye text appeared, and the puzzle remains unsolved.
+We calculated an exact acceptance reference for eight swaps when every random number is drawn independently.
+The calculation agreed with a separate physical card model in 233,472 tiny letter tests and covered all 4,096 saved frames.
+The original small supports remain impossible, while probabilities at the saved minimum supports describe only this independent draw reference and give no cipher or recovery credit.
+The next task is to seek a finite state bound for the real seeded generator while preserving the correlations between attempts and letters.
+
+<!-- k0-acceptance-reference step797 -->
+## Step797 — exact independent-draw acceptance reference for unchanged K0
+
+|Date / Tier / ID|Hypothesis and test|Result and scope|
+|---|---|---|
+|2026-11-01 / Tier1 /797-theorem|Retain actual floor buckets, branch threshold and pool ordering under expressly independent uniform32-bit draws.|REFERENCE_COMPLETE only for iid reference: exact ordered-pair q, stochastic tracked-card M, p=sum(M^8)[S^-1(read),outside R], cap1−(1−p)^100000. Independent-letter products only under separately stipulated streams; literal seeded status PARTIAL. [Report](K0_ACCEPTANCE_REFERENCE_20261101.md).|
+|2026-11-01 / Tier1 /797-finite|Compare weighted full-permutation propagation with marginal arithmetic on frozen N0–5 domain.|317317 frames;93696 valid/223621 INVALID_DOMAIN;233472 letters,201696 positive/31776 zero;0 differences.912 even-parity endpoints; changed cross mass detected. Full CSV rebuilt byte-identically.|
+|2026-11-01 / Tier1 /797-native|Reconstruct exact saved frames, then use only794's saved per-frame minimum orbit-prefix WF/WN2 descriptive reference.|4096/4096 frames,116736 exact p numerators and certified cap bounds;3973 cycle strata. Both original14/13 and21/20 supports remain impossible4096/4096;91625 obstructions, all hashes verified. No new keys, sources, packets, supports, RNG states or seed trials.|
+|2026-11-01 / Tier1 /797-controls|Whole physical/JSON/finalizer/renderer/parser/validator chain before pilot, independent closeout after.|12 fixtures,10 rejected mutants,8 labels;0 required late controls. Empty rebuild, all native inverse-flow values, integer cap bounds and116736 rendered rows pass. Two pre-row entry/join repairs preserved;0 scientific mismatches/STARTUP_STALLs. All own children collected. Zero family points, actual key bits or recovery/gate credit; no readable Eye text.|
+|2026-11-01 / Tier1 /797-next|Checkable finite-state phase bound for actual24-word acceptance, retaining carried RNG correlations.|UNBUILT;60min, subjective plausibility.80, cheapness×plausibility.800; no new seed campaign or empirical credit.|
+
+Step794's iid-kernel proposal is now built only in its expressly substituted draw-law scope. Its literal seeded-cap question remains PARTIAL. Historical796 FAILED_CONTROL and793 CONTROL_ORDER_MISSED remain unchanged; no retrospective control or family credit.
 
 <!-- k0-support-criterion step794 -->
 ## Step794 — legal small supports for unchanged K0
@@ -18486,3 +18499,31 @@ Step796 stopped at FAILED_CONTROL before either production census because the re
 Historical781 FAILED_CONTROL and793 CONTROL_ORDER_MISSED unchanged. A numerator bounds are[0,9652] all,[0,7985]/[0,7026] locally legal,[0,4913]/[0,3954] companion discards,[0,3072] joint for circulation/record; these are UNKNOWN bounds, not zero events. No shared ledger/map/README/AGENTS edit; no Eye text sought.
 
 NEXT: Repair and prospectively validate cold-start versus warm-throughput budget accounting on fixed fixtures before authorizing the unchanged source-only attribution census.
+
+
+### Administrative fold: step795_IDEAS_ROWS.md
+
+# Step795 Tier1 handoff — lane2
+
+The fresh synthetic delayed-reader CNF rung used fully collected children and accepted 3 of 8 I packets, 8 of 8 R packets. No readable text appeared, and no Eye input, recovery credit or automatic family movement was involved.
+
+|ID|Hypothesis / expected observation|Test|Result|Numbers / receipts|
+|---|---|---|---|---|
+|795-I / Tier1|An unchanged delayed open toy admits a legal first class under a smaller prospective CNF cap.|Fresh8 I4, N11/A4/k2/d3;180 inclusive CPU seconds; four30CPU no-double tree nulls.|MIDDLE; toy algorithm only, zero family movement or recovered Eye bits.|n/found/capped/missing 8/3/5/0; plant/rival 3/0; null found/n 0/4; results/delayed_rung_reissue_20261101/FINAL_LABEL.json; notes/DELAYED_RUNG_REISSUE_20261101.md|
+|795-R / Tier1|An unchanged delayed open toy admits a legal first class under a smaller prospective CNF cap.|Fresh8 R4, N11/A4/k2/d3;180 inclusive CPU seconds; four30CPU no-double tree nulls.|ROUTE; toy algorithm only, zero family movement or recovered Eye bits.|n/found/capped/missing 8/8/0/0; plant/rival 8/0; null found/n 0/4; results/delayed_rung_reissue_20261101/FINAL_LABEL.json; notes/DELAYED_RUNG_REISSUE_20261101.md|
+
+NEXT: Replicate the paired I4/R4 first-class benchmark on fresh exact-source draws at the same180CPU cap with the collected-child launcher, without changing the solver or using Eye input.
+
+
+### Administrative fold after delivery rebase: step798_IDEAS_ROWS.md
+
+# Step798 lane3 pending handoff
+
+The source-only replay chain and prospective budget were repaired, frozen and independently checked on exactly 15 historical objects; all 79 faulty consumers and 12 budget mutations are rejected. The complete allocation is 13513.764s versus 12003.511s available, so PILOT_TOO_SLOW preserves 0/9652 proposal and 0/4096 attribution coverage; all real A/bias/above-five measurements remain UNKNOWN and family/key/gate credit is zero.
+
+|Tier|Idea/question|Fixed scope|Result and qualification|Reference|
+|---|---|---|---|---|
+|1|798 prospective joint-source census allocation|Original9652 proposals×3 laws and4096 accepted selected-law sources; immutable15 historical fixtures, real cold starts,25% variable margin|PILOT_TOO_SLOW:13513.764s forecast>12003.511s available; no production, sample change or average-only refit. Historical781/793/796 labels unchanged.|[Report](JOINT_SOURCE_CENSUS_20261101.md)|
+|1|798 companion and donor consumer rehearsal|Same finite8-proposal acceptance controls,32 size-six literal classes from degree-three donors, exact residual involution|Controls pass before production; dependent local A4/8→joint4/4, independent2/4;79 faulty consumers+12 budget mutations rejected. Supplied controls only, no source-frequency/mixing claim.|[Validation](../results/joint_source_census_20261101/VALIDATION.json)|
+
+NEXT: Characterize context-admitted donor edges with an exact small-instance theorem/counterexample audit, without another census.
