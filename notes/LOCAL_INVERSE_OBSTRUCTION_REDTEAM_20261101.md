@@ -23,6 +23,9 @@ The independent proof and complete production consumer were sealed at
 **22:37:35.834329 UTC**, **621.834329 seconds** after start, within45minutes.
 Original freeze commit **7c88a6cbce67b26965c0848d5efac09272a39e57** precedes all
 physical outcomes. Numerical sealing finished **22:37:46.719631 UTC**.
+The scientific delivery commit is **0e9af3f9**; the
+[Git preservation receipt](../results/local_inverse_obstruction_redteam_20261101/DELIVERY_GIT.json)
+pins its full original object, source blobs, push and lineage separately.
 The scientific cutoff is November2 00:57:14UTC; the delivery deadline is
 01:27:14UTC. The final30minutes were reserved and unused for science.
 All measured wall time is awake under the supplied never-sleeps environment.
