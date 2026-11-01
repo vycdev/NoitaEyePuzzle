@@ -1,0 +1,10 @@
+{
+  "stage": "delivery report formatting",
+  "failed_helper": "deliver794.py report",
+  "error": "KeyError impossible_frames for N=0 Counter serialization",
+  "effect": "Stopped before writing report or changing ledger; scientific receipts and final label untouched",
+  "repair": "Derive the display count from validated frames minus possible_frames, and assert agreement with any stored count",
+  "scientific_value_changes": 0,
+  "control_logic_changes": 0,
+  "not_a_late_control_exemption": true
+}

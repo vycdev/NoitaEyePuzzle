@@ -1,0 +1,344 @@
+{
+  "agreement": true,
+  "by_N": {
+    "0": {
+      "branch_configurations": 1,
+      "breadth_transitions": 0,
+      "degenerate_language_frames": 1,
+      "final_permutation_endpoints": 0,
+      "frames": 1,
+      "letters": 0,
+      "possible_frames": 1,
+      "possible_letters": 0
+    },
+    "1": {
+      "branch_configurations": 4,
+      "breadth_transitions": 0,
+      "degenerate_language_frames": 6,
+      "final_permutation_endpoints": 0,
+      "fixed_preimage_only_false_positives": 1,
+      "frames": 6,
+      "impossible_frames": 2,
+      "letters": 2,
+      "obstruction_EMPTY_PAIR_LANGUAGE": 2,
+      "possible_frames": 4,
+      "possible_letters": 0
+    },
+    "2": {
+      "branch_configurations": 16,
+      "breadth_transitions": 16,
+      "degenerate_language_frames": 72,
+      "final_permutation_endpoints": 1,
+      "fixed_preimage_only_false_positives": 22,
+      "frames": 72,
+      "impossible_frames": 36,
+      "letters": 48,
+      "obstruction_EIGHT_STEP_EVEN_PARITY": 4,
+      "obstruction_EMPTY_PAIR_LANGUAGE": 36,
+      "obstruction_NO_SUPPORTED_ESCAPE_SITE": 4,
+      "positive_tapes_replayed": 4,
+      "possible_frames": 36,
+      "possible_letters": 4
+    },
+    "3": {
+      "branch_configurations": 64,
+      "breadth_transitions": 180,
+      "degenerate_language_frames": 1296,
+      "final_permutation_endpoints": 6,
+      "fixed_preimage_only_false_positives": 354,
+      "frames": 1296,
+      "impossible_frames": 660,
+      "letters": 1296,
+      "obstruction_EIGHT_STEP_EVEN_PARITY": 96,
+      "obstruction_EMPTY_PAIR_LANGUAGE": 648,
+      "obstruction_FIXED_READ_PREIMAGE": 90,
+      "obstruction_NO_SUPPORTED_ESCAPE_SITE": 102,
+      "positive_tapes_replayed": 360,
+      "possible_frames": 636,
+      "possible_letters": 360
+    },
+    "4": {
+      "branch_configurations": 256,
+      "breadth_transitions": 1572,
+      "degenerate_language_frames": 30528,
+      "final_permutation_endpoints": 30,
+      "fixed_preimage_only_false_positives": 6120,
+      "frames": 31104,
+      "impossible_frames": 14640,
+      "letters": 41472,
+      "obstruction_EIGHT_STEP_EVEN_PARITY": 2160,
+      "obstruction_EMPTY_PAIR_LANGUAGE": 12960,
+      "obstruction_FIXED_READ_PREIMAGE": 5184,
+      "obstruction_NO_SUPPORTED_ESCAPE_SITE": 2544,
+      "positive_tapes_replayed": 18624,
+      "possible_frames": 16464,
+      "possible_letters": 18624,
+      "total_defined_frames": 576
+    },
+    "5": {
+      "branch_configurations": 1024,
+      "breadth_transitions": 13160,
+      "degenerate_language_frames": 875520,
+      "final_permutation_endpoints": 160,
+      "fixed_preimage_only_false_positives": 119880,
+      "frames": 933120,
+      "impossible_frames": 409200,
+      "letters": 1555200,
+      "obstruction_EIGHT_STEP_EVEN_PARITY": 51840,
+      "obstruction_EMPTY_PAIR_LANGUAGE": 291600,
+      "obstruction_FIXED_READ_PREIMAGE": 249480,
+      "obstruction_NO_SUPPORTED_ESCAPE_SITE": 69480,
+      "positive_tapes_replayed": 892800,
+      "possible_frames": 523920,
+      "possible_letters": 892800,
+      "total_defined_frames": 57600
+    }
+  },
+  "domain": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "elapsed_s": 89.73698962503113,
+  "language_scope_only": true,
+  "literal_PRNG_exhausted": false,
+  "obstruction_examples": {
+    "EIGHT_STEP_EVEN_PARITY": {
+      "input": {
+        "S": [
+          0,
+          1
+        ],
+        "WF": [
+          0
+        ],
+        "WN": [
+          1
+        ],
+        "cap": 100000,
+        "id": "finite_2_0_1_1_3",
+        "read": [
+          0
+        ],
+        "regionF": [
+          0
+        ],
+        "regionN": [
+          1
+        ],
+        "steps": 8
+      },
+      "letter": {
+        "certificate": "EIGHT_STEP_EVEN_PARITY",
+        "letter": 0,
+        "possible": false,
+        "preimage": 0,
+        "tape": null,
+        "target": 0
+      }
+    },
+    "EMPTY_PAIR_LANGUAGE": {
+      "input": {
+        "S": [
+          0
+        ],
+        "WF": [],
+        "WN": [],
+        "cap": 100000,
+        "id": "finite_1_0_1_1_0",
+        "read": [
+          0
+        ],
+        "regionF": [
+          0
+        ],
+        "regionN": [],
+        "steps": 8
+      },
+      "letter": {
+        "certificate": "EMPTY_PAIR_LANGUAGE",
+        "letter": 0,
+        "possible": false,
+        "preimage": 0,
+        "tape": null,
+        "target": 0
+      }
+    },
+    "FIXED_READ_PREIMAGE": {
+      "input": {
+        "S": [
+          0,
+          1,
+          2
+        ],
+        "WF": [],
+        "WN": [
+          1,
+          2
+        ],
+        "cap": 100000,
+        "id": "finite_3_0_1_1_6",
+        "read": [
+          0
+        ],
+        "regionF": [
+          0
+        ],
+        "regionN": [
+          1,
+          2
+        ],
+        "steps": 8
+      },
+      "letter": {
+        "certificate": "FIXED_READ_PREIMAGE",
+        "letter": 0,
+        "possible": false,
+        "preimage": 0,
+        "tape": null,
+        "target": 0
+      }
+    },
+    "NO_SUPPORTED_ESCAPE_SITE": {
+      "input": {
+        "S": [
+          0,
+          1
+        ],
+        "WF": [
+          0,
+          1
+        ],
+        "WN": [],
+        "cap": 100000,
+        "id": "finite_2_0_3_3_3",
+        "read": [
+          0,
+          1
+        ],
+        "regionF": [
+          0,
+          1
+        ],
+        "regionN": [],
+        "steps": 8
+      },
+      "letter": {
+        "certificate": "NO_SUPPORTED_ESCAPE_SITE",
+        "letter": 0,
+        "possible": false,
+        "preimage": 0,
+        "tape": null,
+        "target": 0
+      }
+    }
+  },
+  "omitted_constraint_witnesses": {
+    "omitted_escape": {
+      "input": {
+        "S": [
+          0,
+          1
+        ],
+        "WF": [
+          0,
+          1
+        ],
+        "WN": [],
+        "cap": 100000,
+        "id": "finite_2_0_3_3_3",
+        "read": [
+          0,
+          1
+        ],
+        "regionF": [
+          0,
+          1
+        ],
+        "regionN": [],
+        "steps": 8
+      },
+      "oracle": [
+        false,
+        false
+      ]
+    },
+    "omitted_nonempty_language": {
+      "input": {
+        "S": [
+          0
+        ],
+        "WF": [
+          0
+        ],
+        "WN": [],
+        "cap": 100000,
+        "id": "finite_1_0_1_1_1",
+        "read": [
+          0
+        ],
+        "regionF": [
+          0
+        ],
+        "regionN": [],
+        "steps": 8
+      },
+      "oracle": [
+        false
+      ]
+    },
+    "omitted_parity": {
+      "input": {
+        "S": [
+          0,
+          1
+        ],
+        "WF": [
+          0
+        ],
+        "WN": [
+          1
+        ],
+        "cap": 100000,
+        "id": "finite_2_0_1_1_3",
+        "read": [
+          0
+        ],
+        "regionF": [
+          0
+        ],
+        "regionN": [
+          1
+        ],
+        "steps": 8
+      },
+      "oracle": [
+        false
+      ]
+    }
+  },
+  "totals": {
+    "branch_configurations": 1365,
+    "breadth_transitions": 14928,
+    "degenerate_language_frames": 907423,
+    "final_permutation_endpoints": 197,
+    "fixed_preimage_only_false_positives": 126377,
+    "frames": 965599,
+    "impossible_frames": 424538,
+    "letters": 1598018,
+    "obstruction_EIGHT_STEP_EVEN_PARITY": 54100,
+    "obstruction_EMPTY_PAIR_LANGUAGE": 305246,
+    "obstruction_FIXED_READ_PREIMAGE": 254754,
+    "obstruction_NO_SUPPORTED_ESCAPE_SITE": 72130,
+    "positive_tapes_replayed": 911788,
+    "possible_frames": 541061,
+    "possible_letters": 911788,
+    "total_defined_frames": 58176
+  },
+  "verdict_value_digest": "b7956bbfb63cdc1158aa1f80e40be9949c8b1eda63d824bbd09513abc4125a73",
+  "verdicts_path": "results/k0_support_criterion_20261101/generated/finite/verdicts.csv",
+  "verdicts_sha256": "e95b55e068d876cf7d7e9e3eb9563043ab65657235d5ad4988147e15b1a965fa"
+}

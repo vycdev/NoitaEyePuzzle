@@ -1,8 +1,22 @@
-On November 1, the Eye messages are still unreadable.
-Fresh artificial texts tested whether confining swaps to a short arc explains the pattern of late matches.
-The requested change to K0 could not be built under its unchanged acceptance rule, so that comparison remains open.
-In the completed comparisons, spreading the swap sites kept part of the late-match advantage, and the independent rebuild retained the statistical pattern.
-No real Eye text was read or fitted, and the next proposed task is to determine which small supports the unchanged K0 rule can legally use.
+The Eye messages remain unreadable on November 1.
+We proved which card positions must be available for the unchanged K0 rule to admit a legal sequence of eight swaps, and checked nearly one million tiny artificial cases.
+Every one of the 4,096 saved frames was impossible at both requested small support sizes.
+The remaining question is how often the seeded generator reaches a legal sequence before its limit, so the overall result stays partial and earns no cipher or recovery credit.
+Next, calculate a source-independent acceptance reference under an explicitly stated random-draw model while keeping the seeded-generator question separate.
+
+<!-- k0-support-criterion step794 -->
+## Step794 — legal small supports for unchanged K0
+
+|Date / Tier / ID|Hypothesis and test|Result and scope|
+|---|---|---|
+|2026-11-01 / Tier1 /794-criterion|Fixed read-preimage obstruction plus actual eight-step proposal reachability identifies feasible shared supports.|UNCLEAR overall / CRITERION_PARTIAL: complete constructive legal-word theorem; for well-defined pools≥2 each, iff P={p∈R:S[p]∈R}⊆WF. Empty/no-escape/two-site-parity boundaries explicit. Literal seeded-cap characterization remains partial. [Report](K0_SUPPORT_CRITERION_20261101.md).|
+|2026-11-01 / Tier1 /794-finite|Independent exhaustive physical length-eight reachability agrees with every criterion verdict on frozen N0–5 domain.|965599 frames /1598018 letter verdicts,0 mismatches;911788 positive tapes replayed. Fixed-preimage-only mutant has126377 false-positive frames. Pilot32479 passes before full enumeration; finite absence is not a general proof.|
+|2026-11-01 / Tier1 /794-census|Replay every unchanged saved788 frame with no new keys, sources or ciphertext.|4096/4096 structurally impossible at14/13 and21/20,2048EN/2048FI; saved feasible mass[0,0], no fresh significance.91625 obstruction certificates and233472 constructive minimum-support tapes independently verified.|
+|2026-11-01 / Tier1 /794-minimum|Compute minimum supports without a support-size sweep.|Exact well-defined-generator language minima: arbitrary WF13–27/median20; orbit-prefix WF27–41/median41,WN2.2360/4096 require all41F. Literal seeded minima have certified lower bounds only; no feasible cap upper bound or likely-success claim. Nominal proposal description mean−454.988726 bits is not accepted-key entropy or recovered bits.|
+|2026-11-01 / Tier1 /794-controls|Whole input/replay/criterion/JSON/finalizer/renderer/parser/validator chain before enumeration; empty rebuild after.|11 real fixtures,11 rejected mutations,6 labels,4 exact retained frames; full finite CSV byte-identical in empty storage, all4096 saved inputs/hash pins preserved. Child collection and interruption forwarding proved; zero startup stalls/errors. No Eye input/readable unknown text, family points, actual key bits or recovery credit.|
+|2026-11-01 / Tier1 /794-next|Exact one-card acceptance kernel under an expressly iid reference, with actual seeded correlations kept separate.|UNBUILT;20min; subjective plausibility.95; cheapness×plausibility2.85; no work started or empirical credit.|
+
+Historical788-U1 remains preserved as its then-unbuilt proposal;794 completes the legal-word theorem and leaves the literal seeded-cap question open. Step793's folded source audit retains CONTROL_ORDER_MISSED and supplies no retrospective control, family, cipher, key-bit or recovery credit.
 
 <!-- arc-parity step788 -->
 ## Step788 — arc parity, rebuild and equal-size scattered support
@@ -18438,3 +18452,23 @@ Actual detector-legal toy strings can share the full named positional merged gra
 |792 / Tier1|Native lift and lawful conditional channel?|NO_NATIVE_WITNESS in8 nominal/4 structural lifts. Exact toy fibre19states,4356zero-support n5states; cyclic actual-string channel preserves full G/no-doubles/cuts, loses histograms/first symbols.|No cipher prior/null p-value, mixing, native B positivity or recovery permission. Complete count69 consumer added late;0value repairs,0startup stalls,14historical hashes unchanged, exact empty rebuild. CHANNEL.json, LATE_CONTROL.json.|
 
 NEXT: Freeze and test a sparse-anchor native legal pair preserving every merged interval and positional edge, with the complete count69 consumer control before enumeration.
+
+
+### Administrative fold: step793_IDEAS_ROWS.md
+
+# Step793 — lane3 Tier1 handoff
+
+The independent observer reproduces all26,624 accepted source packets, confirming record-field A0/A3=160/316, circulation=140/158 and prose=0/0 per2,048, while every selected-law recorded rejection replays. The result is descriptive CONTROL_ORDER_MISSED because the complete rendered-table/parser/finalizer rehearsal was late; no readable unknown text, cipher/card/family/key-bit or recovery credit is earned.
+
+|ID|Tier1 question|Result / scope|
+|---|---|---|
+|793-shape|Did the map-free writing laws make small repeat groups?|All319,488 fields/windows agree, every term and histogram retained by original source/book/language; conditional source A confirmed, no781 historical regrade.|
+|793-filter|What did no24 rejection cost?|Census circle408/2456, record735/2783 rejected; costs0.262094845/0.442425193 distribution-conditioning bits/source only. Main selected rejects1667/2626 among9652 joint proposals,3072 retained triples; all5436 rejected sources replay.|
+|793-ancestry|Are forbidden runs donor, filler or overlap effects?|6183 maximal runs, unexplained0; full runs usually span copied donor material plus word-boundary filler; exact native24 cores and all multilabel/leftmost causes retained.|
+|793-bound|Does degree<=5 imply literal largest<=5?|Exact only for disjoint forced donor columns under stated no-accidental-match assumptions;23400 finite spans/120 literal controls. Clipping/equal starts/periodic and transitive joins explicit.|
+|793-books|Are refrain multiplicities overlapping periodic chains?|All9 pinned books, complete start range; EN Kalevala5375/top69 and FI7407/top187, period1..24/positions retained. Thirty repeated strings have overlap across all books; no selected quote or new source.|
+|793-control|Independent source chain and full-size stream?|On-time primitive/JSON pilot passes; rendered-table parser and finalizer complete only later. Late53248-row matched-structure rehearsal passes with6 faulty rendered consumers rejected; CONTROL_ORDER_MISSED, no retroactive credit.|
+
+Report: notes/MAP_FREE_SOURCE_AUDIT_20261101.md. Receipts: results/map_free_source_audit_20261101/. Ancestry COMPLETE, disjoint forced-copy donor bound, refrain census COMPLETE; zero numerical value changes, zero STARTUP_STALLs, all own children collected. Discovery rests through793; no raw Eye read/hash/reconstruction, solver, new cipher cohort, download or external action.
+
+NEXT: Audit A on locally legal main proposals discarded by the companion source filters, using only the saved rejected trial IDs.

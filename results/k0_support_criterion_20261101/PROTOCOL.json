@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "scope": "Unchanged TC109 frame, K0 RA12 acceptance, eight distinct-site swaps; actual deterministic PRNG probabilities kept separate from proposal-language existence.",
+  "control_chain": ["real JSON parser", "legal tape replay", "criterion", "JSON round trip", "first-match finalizer", "rendered Markdown report", "rendered report parser", "independent physical and certificate validator"],
+  "controls_before_numerical": true,
+  "missing_or_failed_control": "FAILED_CONTROL; stop numerical stages",
+  "finite_domain": {
+    "N": [0,1,2,3,4,5],
+    "S": "every permutation",
+    "read": "every subset, sorted into letter order, including empty",
+    "regionF": "every superset of read",
+    "regionN": "complement of regionF",
+    "W": "every subset; WF=W intersect F, WN=W intersect N",
+    "reachability": "all legal length-eight tapes represented by independent physical breadth layers, merging identical permutation endpoints",
+    "expected_frame_count": 965599,
+    "comparison": "every per-letter and simultaneous proposal-language verdict",
+    "not_a_general_proof": true
+  },
+  "pilot": {
+    "N": [0,1,2,3,4],
+    "must_find": ["feasible", "impossible", "two-site parity omitted-constraint counterexample", "missing escape-site counterexample", "empty pair language"],
+    "maximum_projected_full_s": 1500,
+    "failure": "PILOT_WEAK; no frame census"
+  },
+  "census": {
+    "input": "results/arc_parity_20261101/K0_FRAME_CENSUS.json through its generated manifest",
+    "rows": 4096,
+    "support_sizes": [[14,13],[21,20]],
+    "weights": "preserve saved trial/language/cycle strata and unit weight; no replacement frames or significance claims",
+    "decision_budget": "one closed-form proposal-language check per letter and two closed-form minima per frame, at most 100000 primitive site comparisons/frame; no support-size sweep and no seeded rejection campaign",
+    "missing_frame": "INPUT_LIMITED; no redraw",
+    "minimum_scopes": ["arbitrary supports under total well-defined generator", "prescribed orbit-prefix supports under total well-defined generator", "literal seeded/capped generator only certified lower bounds; unresolved upper bounds remain explicit"]
+  },
+  "final_priority": ["FAILED_CONTROL","INPUT_LIMITED or INCOMPLETE","PILOT_WEAK","CRITERION_COMPLETE only for proof plus independent exhaustive agreement and literal generator characterization","CRITERION_PARTIAL otherwise"],
+  "credits": {"family_points":0,"actual_key_bits":0,"recovery_credit":0},
+  "no_eye_input": true,
+  "no_ciphertext_or_new_source": true,
+  "no_replacement_cipher": true
+}

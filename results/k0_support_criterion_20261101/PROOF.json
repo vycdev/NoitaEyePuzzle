@@ -1,0 +1,16 @@
+{
+  "acceptance_predicate": "all(S[T[p]] != read[a] for p in read)",
+  "actual_probabilities_measured": false,
+  "arbitrary_minimum": "(max(2,|P|),2)",
+  "finite_seed_procedure": "criterion794.exact_finite_prng_spec",
+  "general_literal_seeded_characterization": "PARTIAL",
+  "inverse_predicate": "inverse(T)[inverse(S)[read[a]]] not in R",
+  "no_single_cycle_assumption": true,
+  "orbit_prefix_minimum": "(max({2} union {F-rank(p):p in P}),2)",
+  "per_letter": "|W|>=2 and (t not in R or (t in W and W\\R nonempty and |W|>=3))",
+  "proposal_language": "COMPLETE_CONSTRUCTIVE_PROOF",
+  "shared_support": "|W|>=2 and (P empty or (P subset W and W\\R nonempty and |W|>=3))",
+  "theory_path": "THEORY.md",
+  "theory_sha256": "18fbcb817fafb274285b1b87a33526575cb91891a88f5bc7c08e98c179fffe15",
+  "well_defined_two_side": "|WF|>=2, |WN|>=2, P subset WF"
+}

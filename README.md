@@ -1,9 +1,9 @@
 # Noita Eye Messages
 
-**Unsolved; no readable Eye text or key recovered.** [Step752](notes/MAP_CORNER_CONFIRM_20261031.md) retests the synthetic map-text corner and real-versus-relocated return positions.
+**Unsolved; no readable Eye text or key recovered.** [Step794](notes/K0_SUPPORT_CRITERION_20261101.md) derives the legal eight-swap support criterion for unchanged K0.
 
-**CONTEXT_FAVOURED; STAT_WEAK; J_GAP_REAL.** All new cipher blocks are synthetic. The site statistic failed its saved-control power check. Every conclusion remains conditional on map/site plaintext equalities; no Eye key or machine was fitted.
+**CRITERION_PARTIAL.** Independent finite agreement covers965599 artificial frames. All4096 saved K0 frames are structurally impossible at14/13 and21/20 supports. The literal seeded generator's cap probabilities remain unresolved; no family, recovered-key or recovery credit follows.
 
 See the [ledger](notes/IDEAS.md), [research map](research-map.html) and unchanged [98% plus proven-equivalence gate](AGENTS.md).
 
-Next: Explain the w4 real-placement J advantage by separating plaintext class joins, detector splits and feasibility rejections on the saved paired packets.
+Next: Implement and independently validate the exact one-card eight-swap acceptance kernel under an explicitly iid draw reference, keeping actual seeded-cap probabilities separate.
