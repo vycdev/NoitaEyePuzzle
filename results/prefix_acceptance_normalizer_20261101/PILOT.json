@@ -1,0 +1,44 @@
+{
+  "cold_setup_cpu": 0.025860000000000022,
+  "cpu_limit": 600,
+  "delivery_cpu_reserve": 20,
+  "factor": 2,
+  "forecast_inclusive_cpu": 105.383465,
+  "full_assignments": 10376,
+  "full_domain_cpu": 7.717001,
+  "independent_rebuild_cpu": 17.594276,
+  "independent_report_bytes_equal": true,
+  "independent_semantics_equal": true,
+  "micro_full_tapes": 4608,
+  "rehearsal_cpu": 8.372486,
+  "sensitivity": {
+    "evidence": {
+      "domain_disagreements": 640,
+      "packets": [
+        {
+          "correct_Z": "1/2",
+          "disagreements": 256,
+          "fault_Z": "1",
+          "packet": "D-boundary"
+        },
+        {
+          "correct_Z": "0",
+          "disagreements": 256,
+          "fault_Z": "1",
+          "packet": "D-bad"
+        },
+        {
+          "correct_Z": "1/2",
+          "disagreements": 128,
+          "fault_Z": "1",
+          "packet": "D-terminal"
+        }
+      ]
+    },
+    "id": "endpoint_prefix_fault",
+    "label": "DETECTED_AT_FROZEN_DOMAIN"
+  },
+  "spent_inclusive_cpu": 34.709191000000004,
+  "status": "PASS",
+  "utc": "2026-11-01T09:20:01.200416+00:00"
+}

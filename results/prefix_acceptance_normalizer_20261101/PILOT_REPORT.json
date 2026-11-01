@@ -1,0 +1,2318 @@
+{
+  "Eye_access": false,
+  "controls": [
+    {
+      "evidence": {
+        "legal_equality_failures": 0,
+        "reason": "laminar invariant, omission redundant for legal tapes"
+      },
+      "id": "pre_split_omission",
+      "label": "NO_CHANGE_THEOREM"
+    },
+    {
+      "evidence": {
+        "fault_rejects_legal_tape": true,
+        "pair": [
+          0,
+          3
+        ],
+        "terminal": 5
+      },
+      "id": "terminal_boundary",
+      "label": "DETECTED"
+    },
+    {
+      "evidence": {
+        "acceptance_restored": false,
+        "actual_value": 0,
+        "cell": [
+          0,
+          2
+        ],
+        "first_writer_value": 1,
+        "last_writer": [
+          "edit",
+          1,
+          0
+        ]
+      },
+      "id": "ancestor_writer_erased",
+      "label": "LOCAL_DETECTED_Z_NO_CHANGE"
+    },
+    {
+      "evidence": {
+        "correct_Z": "0",
+        "executed_wrong_order_accepts": true,
+        "packet": "B-zero"
+      },
+      "id": "operation_order",
+      "label": "DETECTED"
+    },
+    {
+      "evidence": {
+        "validator_errors": [
+          "fork_injection"
+        ]
+      },
+      "id": "duplicate_injection",
+      "label": "LOCAL_DETECTED"
+    },
+    {
+      "evidence": {
+        "normalizer_fault_credit": false,
+        "unsupported_word": [
+          0,
+          1
+        ],
+        "validator_errors": [
+          "edit_word"
+        ]
+      },
+      "id": "word_correlation",
+      "label": "LOCAL_DETECTED_Z_NO_CHANGE"
+    },
+    {
+      "evidence": {
+        "correct_Z": "1/4",
+        "false_Z": "1/8"
+      },
+      "id": "independent_pair_factors",
+      "label": "DETECTED"
+    },
+    {
+      "evidence": {
+        "caught": true,
+        "fault_total_weight": "1/3"
+      },
+      "id": "marginal_mass",
+      "label": "DETECTED"
+    },
+    {
+      "evidence": {
+        "domain_disagreements": 640,
+        "packets": [
+          {
+            "correct_Z": "1/2",
+            "disagreements": 256,
+            "fault_Z": "1",
+            "packet": "D-boundary"
+          },
+          {
+            "correct_Z": "0",
+            "disagreements": 256,
+            "fault_Z": "1",
+            "packet": "D-bad"
+          },
+          {
+            "correct_Z": "1/2",
+            "disagreements": 128,
+            "fault_Z": "1",
+            "packet": "D-terminal"
+          }
+        ]
+      },
+      "id": "endpoint_prefix_fault",
+      "label": "DETECTED_AT_FROZEN_DOMAIN"
+    },
+    {
+      "evidence": {
+        "cell": [
+          0,
+          1
+        ],
+        "validator_errors": [
+          "last_writer_output"
+        ]
+      },
+      "id": "pre_split_tamper",
+      "label": "LOCAL_DETECTED"
+    },
+    {
+      "evidence": {
+        "validator_errors": [
+          "noise_replacement"
+        ]
+      },
+      "id": "noise_self_replace",
+      "label": "LOCAL_DETECTED"
+    },
+    {
+      "evidence": {
+        "decision": "INVALID"
+      },
+      "id": "unavailable_choice",
+      "label": "LOCAL_DETECTED"
+    },
+    {
+      "evidence": {
+        "certificate_present": true,
+        "id": "B-zero",
+        "packet": "B-zero",
+        "reason": "exact_normalizer",
+        "status": "ZERO"
+      },
+      "id": "zero_route",
+      "label": "PASS"
+    },
+    {
+      "evidence": {
+        "certificate_present": false,
+        "id": "UNKNOWN",
+        "packet": "D-boundary",
+        "reason": "unassessed",
+        "status": "UNKNOWN"
+      },
+      "id": "unknown_route",
+      "label": "PASS"
+    },
+    {
+      "evidence": {
+        "certificate_present": false,
+        "id": "CAP",
+        "packet": "D-boundary",
+        "reason": "cap",
+        "status": "UNKNOWN"
+      },
+      "id": "cap_route",
+      "label": "PASS"
+    },
+    {
+      "evidence": {
+        "certificate_present": false,
+        "id": "MISSING",
+        "packet": "D-boundary",
+        "reason": "missing",
+        "status": "UNKNOWN"
+      },
+      "id": "missing_route",
+      "label": "PASS"
+    },
+    {
+      "evidence": {
+        "caught": true
+      },
+      "id": "status_tamper",
+      "label": "DETECTED"
+    },
+    {
+      "evidence": {
+        "caught": true
+      },
+      "id": "weight_tamper",
+      "label": "DETECTED"
+    },
+    {
+      "evidence": {
+        "caught": true
+      },
+      "id": "certificate_tamper",
+      "label": "DETECTED"
+    },
+    {
+      "evidence": {
+        "Z": "1/4"
+      },
+      "id": "word_support_nochange",
+      "label": "NO_CHANGE"
+    },
+    {
+      "evidence": {
+        "Z": "1"
+      },
+      "id": "copy_order_nochange",
+      "label": "NO_CHANGE"
+    },
+    {
+      "evidence": {
+        "Z": "1/2"
+      },
+      "id": "noise_probability_nochange",
+      "label": "NO_CHANGE"
+    },
+    {
+      "evidence": {
+        "A_injections": 6,
+        "full_tuple_mass": "1",
+        "illegal_independent_tuple_rejected": true
+      },
+      "id": "injection_tuple_marginal",
+      "label": "PASS"
+    },
+    {
+      "evidence": {
+        "Z": [
+          "1",
+          "1/2"
+        ],
+        "total_mass": [
+          "1",
+          "1"
+        ]
+      },
+      "id": "micro_nonuniform_weights",
+      "label": "PASS"
+    }
+  ],
+  "counterexample": "committed812 B-zero",
+  "fault_disagreements": 640,
+  "fixtures": [
+    {
+      "certificate_present": true,
+      "id": "A",
+      "packet": "A",
+      "reason": "exact_normalizer",
+      "status": "POSITIVE"
+    },
+    {
+      "certificate_present": true,
+      "id": "B",
+      "packet": "B",
+      "reason": "exact_normalizer",
+      "status": "POSITIVE"
+    },
+    {
+      "certificate_present": true,
+      "id": "B-zero",
+      "packet": "B-zero",
+      "reason": "exact_normalizer",
+      "status": "ZERO"
+    },
+    {
+      "certificate_present": true,
+      "id": "C-all",
+      "packet": "C-all",
+      "reason": "exact_normalizer",
+      "status": "POSITIVE"
+    },
+    {
+      "certificate_present": true,
+      "id": "C-rootbad",
+      "packet": "C-rootbad",
+      "reason": "exact_normalizer",
+      "status": "ZERO"
+    },
+    {
+      "certificate_present": true,
+      "id": "C-middlebad",
+      "packet": "C-middlebad",
+      "reason": "exact_normalizer",
+      "status": "ZERO"
+    },
+    {
+      "certificate_present": true,
+      "id": "C-safe",
+      "packet": "C-safe",
+      "reason": "exact_normalizer",
+      "status": "POSITIVE"
+    },
+    {
+      "certificate_present": true,
+      "id": "C-correlated",
+      "packet": "C-correlated",
+      "reason": "exact_normalizer",
+      "status": "POSITIVE"
+    },
+    {
+      "certificate_present": true,
+      "id": "D-short",
+      "packet": "D-short",
+      "reason": "exact_normalizer",
+      "status": "POSITIVE"
+    },
+    {
+      "certificate_present": true,
+      "id": "D-boundary",
+      "packet": "D-boundary",
+      "reason": "exact_normalizer",
+      "status": "POSITIVE"
+    },
+    {
+      "certificate_present": true,
+      "id": "D-bad",
+      "packet": "D-bad",
+      "reason": "exact_normalizer",
+      "status": "ZERO"
+    },
+    {
+      "certificate_present": true,
+      "id": "D-safe",
+      "packet": "D-safe",
+      "reason": "exact_normalizer",
+      "status": "POSITIVE"
+    },
+    {
+      "certificate_present": true,
+      "id": "D-terminal",
+      "packet": "D-terminal",
+      "reason": "exact_normalizer",
+      "status": "POSITIVE"
+    },
+    {
+      "certificate_present": false,
+      "id": "UNKNOWN",
+      "packet": "D-boundary",
+      "reason": "unassessed",
+      "status": "UNKNOWN"
+    },
+    {
+      "certificate_present": false,
+      "id": "CAP",
+      "packet": "D-boundary",
+      "reason": "cap",
+      "status": "UNKNOWN"
+    },
+    {
+      "certificate_present": false,
+      "id": "MISSING",
+      "packet": "D-boundary",
+      "reason": "missing",
+      "status": "UNKNOWN"
+    },
+    {
+      "certificate_present": false,
+      "id": "INVALID",
+      "packet": "INVALID",
+      "reason": "packet_schema",
+      "status": "INVALID"
+    }
+  ],
+  "historical_provenance": "UNVERIFIED",
+  "label": "PREFIX_NORMALIZER_THEOREM",
+  "micro": [
+    {
+      "Z_full": "1",
+      "Z_marginal": "1",
+      "full_mass": "1",
+      "full_tapes": 512,
+      "id": "M1",
+      "marginal_assignments": 64,
+      "marginal_mass": "1",
+      "prefix_distribution_sha256": "93d70b4b6710ca7994cc6a378ff72a8148d5f322be1acb474e91df913bcbdfdc"
+    },
+    {
+      "Z_full": "1/2",
+      "Z_marginal": "1/2",
+      "full_mass": "1",
+      "full_tapes": 4096,
+      "id": "M2",
+      "marginal_assignments": 1024,
+      "marginal_mass": "1",
+      "prefix_distribution_sha256": "f9440ebced3736a1bec36eda1027f1ef83259a1709ae57899309ae970bfe6f0a"
+    }
+  ],
+  "packets": [
+    {
+      "accepted_assignments": 36,
+      "accepted_weight": "1",
+      "assignment_semantics_sha256": "6aea259eeaa4758c4f45e35225b458758abaac5f3f447960f6620be1b56d5644",
+      "assignments": 36,
+      "choice_cylinder_lower_bound": "1/2",
+      "equality_obligations": 21,
+      "exact_Z": "1",
+      "fault_Z": "1",
+      "fault_disagreements": 0,
+      "full_tape_lower_bound": "28344976/1601806640625",
+      "inequality_obligations": 15,
+      "obstructions": [
+        []
+      ],
+      "packet": "A",
+      "pre_split_equality_failures": 0,
+      "safe_children": [
+        [
+          1,
+          2
+        ]
+      ],
+      "status": "POSITIVE",
+      "total_weight": "1",
+      "witness": {
+        "base": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "edits": [
+          {
+            "child": 1,
+            "word": [
+              0
+            ]
+          }
+        ],
+        "forks": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "motif_size": 2,
+        "motif_word": [
+          0,
+          0
+        ],
+        "noise": [
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          }
+        ],
+        "starts": [
+          1,
+          1
+        ]
+      },
+      "witness_output": [
+        [
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "zero_certificate": null
+    },
+    {
+      "accepted_assignments": 972,
+      "accepted_weight": "1/2",
+      "assignment_semantics_sha256": "924c7edf5b6b4b81ca2c7b5729dba3ab034f9c4501918c1c2178949e5c816553",
+      "assignments": 1944,
+      "choice_cylinder_lower_bound": "1/2",
+      "equality_obligations": 70,
+      "exact_Z": "1/2",
+      "fault_Z": "1/2",
+      "fault_disagreements": 0,
+      "full_tape_lower_bound": "14172488/43248779296875",
+      "inequality_obligations": 15,
+      "obstructions": [
+        [
+          {
+            "child": 0,
+            "hits": [
+              {
+                "coordinate": 1,
+                "descendant": 1,
+                "pair": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        []
+      ],
+      "packet": "B",
+      "pre_split_equality_failures": 0,
+      "safe_children": [
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "status": "POSITIVE",
+      "total_weight": "1",
+      "witness": {
+        "base": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "edits": [
+          {
+            "child": 1,
+            "word": [
+              0,
+              0
+            ]
+          },
+          {
+            "child": 1,
+            "word": [
+              0,
+              0
+            ]
+          }
+        ],
+        "forks": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "motif_size": 2,
+        "motif_word": [
+          0,
+          0
+        ],
+        "noise": [
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          }
+        ],
+        "starts": [
+          2,
+          1
+        ]
+      },
+      "witness_output": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "zero_certificate": null
+    },
+    {
+      "accepted_assignments": 0,
+      "accepted_weight": "0",
+      "assignment_semantics_sha256": "bcee89689b69ea56dada6e3a786ac76d2392e3b281517615c020e06a84ae5e1c",
+      "assignments": 972,
+      "choice_cylinder_lower_bound": null,
+      "equality_obligations": 70,
+      "exact_Z": "0",
+      "fault_Z": "0",
+      "fault_disagreements": 0,
+      "full_tape_lower_bound": null,
+      "inequality_obligations": 15,
+      "obstructions": [
+        [
+          {
+            "child": 0,
+            "hits": [
+              {
+                "coordinate": 1,
+                "descendant": 1,
+                "pair": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        []
+      ],
+      "packet": "B-zero",
+      "pre_split_equality_failures": 0,
+      "safe_children": [
+        [],
+        [
+          1
+        ]
+      ],
+      "status": "ZERO",
+      "total_weight": "1",
+      "witness": null,
+      "witness_output": null,
+      "zero_certificate": {
+        "children": [
+          {
+            "child": 0,
+            "coordinate": 1,
+            "descendant": 1,
+            "pair": [
+              0,
+              1
+            ]
+          }
+        ],
+        "edit_fork": 0,
+        "type": "every_permitted_child_forces_equal_split"
+      }
+    },
+    {
+      "accepted_assignments": 512,
+      "accepted_weight": "1/4",
+      "assignment_semantics_sha256": "c7f0004dd891da53e2c9b07fc3fbb316220c5e61c82872b90b684f268e4d2233",
+      "assignments": 2048,
+      "choice_cylinder_lower_bound": "1/8",
+      "equality_obligations": 94,
+      "exact_Z": "1/4",
+      "fault_Z": "1/4",
+      "fault_disagreements": 0,
+      "full_tape_lower_bound": "19683/128000000000",
+      "inequality_obligations": 21,
+      "obstructions": [
+        [
+          {
+            "child": 0,
+            "hits": [
+              {
+                "coordinate": 1,
+                "descendant": 1,
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "coordinate": 2,
+                "descendant": 2,
+                "pair": [
+                  0,
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "child": 0,
+            "hits": [
+              {
+                "coordinate": 2,
+                "descendant": 2,
+                "pair": [
+                  0,
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        []
+      ],
+      "packet": "C-all",
+      "pre_split_equality_failures": 0,
+      "safe_children": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "status": "POSITIVE",
+      "total_weight": "1",
+      "witness": {
+        "base": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "edits": [
+          {
+            "child": 1,
+            "word": [
+              0,
+              0
+            ]
+          },
+          {
+            "child": 1,
+            "word": [
+              0,
+              1
+            ]
+          },
+          {
+            "child": 0,
+            "word": [
+              0,
+              0
+            ]
+          }
+        ],
+        "forks": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "motif_size": 1,
+        "motif_word": [
+          0
+        ],
+        "noise": [
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          }
+        ],
+        "starts": [
+          2,
+          1
+        ]
+      },
+      "witness_output": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "zero_certificate": null
+    },
+    {
+      "accepted_assignments": 0,
+      "accepted_weight": "0",
+      "assignment_semantics_sha256": "e02fe7887ccdd78fc3d1f6d85bb719d464a2f8842fe3cc9b1f0a5c3c90d8a3c0",
+      "assignments": 1024,
+      "choice_cylinder_lower_bound": null,
+      "equality_obligations": 94,
+      "exact_Z": "0",
+      "fault_Z": "0",
+      "fault_disagreements": 0,
+      "full_tape_lower_bound": null,
+      "inequality_obligations": 21,
+      "obstructions": [
+        [
+          {
+            "child": 0,
+            "hits": [
+              {
+                "coordinate": 1,
+                "descendant": 1,
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "coordinate": 2,
+                "descendant": 2,
+                "pair": [
+                  0,
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "child": 0,
+            "hits": [
+              {
+                "coordinate": 2,
+                "descendant": 2,
+                "pair": [
+                  0,
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        []
+      ],
+      "packet": "C-rootbad",
+      "pre_split_equality_failures": 0,
+      "safe_children": [
+        [],
+        [
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "status": "ZERO",
+      "total_weight": "1",
+      "witness": null,
+      "witness_output": null,
+      "zero_certificate": {
+        "children": [
+          {
+            "child": 0,
+            "coordinate": 1,
+            "descendant": 1,
+            "pair": [
+              0,
+              1
+            ]
+          }
+        ],
+        "edit_fork": 0,
+        "type": "every_permitted_child_forces_equal_split"
+      }
+    },
+    {
+      "accepted_assignments": 0,
+      "accepted_weight": "0",
+      "assignment_semantics_sha256": "812dc8fb847d47ae4abdf9b63014b3d6f2246887bf44b2abbe003f3c67424d41",
+      "assignments": 1024,
+      "choice_cylinder_lower_bound": null,
+      "equality_obligations": 94,
+      "exact_Z": "0",
+      "fault_Z": "0",
+      "fault_disagreements": 0,
+      "full_tape_lower_bound": null,
+      "inequality_obligations": 21,
+      "obstructions": [
+        [
+          {
+            "child": 0,
+            "hits": [
+              {
+                "coordinate": 1,
+                "descendant": 1,
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "coordinate": 2,
+                "descendant": 2,
+                "pair": [
+                  0,
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "child": 0,
+            "hits": [
+              {
+                "coordinate": 2,
+                "descendant": 2,
+                "pair": [
+                  0,
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        []
+      ],
+      "packet": "C-middlebad",
+      "pre_split_equality_failures": 0,
+      "safe_children": [
+        [
+          1
+        ],
+        [],
+        [
+          0,
+          1
+        ]
+      ],
+      "status": "ZERO",
+      "total_weight": "1",
+      "witness": null,
+      "witness_output": null,
+      "zero_certificate": {
+        "children": [
+          {
+            "child": 0,
+            "coordinate": 2,
+            "descendant": 2,
+            "pair": [
+              0,
+              8
+            ]
+          }
+        ],
+        "edit_fork": 1,
+        "type": "every_permitted_child_forces_equal_split"
+      }
+    },
+    {
+      "accepted_assignments": 512,
+      "accepted_weight": "1",
+      "assignment_semantics_sha256": "b04d931c212f1658963916ab569b044d7a24fac268942db306d46ee3f3494c0f",
+      "assignments": 512,
+      "choice_cylinder_lower_bound": "1/2",
+      "equality_obligations": 94,
+      "exact_Z": "1",
+      "fault_Z": "1",
+      "fault_disagreements": 0,
+      "full_tape_lower_bound": "19683/32000000000",
+      "inequality_obligations": 21,
+      "obstructions": [
+        [],
+        [],
+        []
+      ],
+      "packet": "C-safe",
+      "pre_split_equality_failures": 0,
+      "safe_children": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "status": "POSITIVE",
+      "total_weight": "1",
+      "witness": {
+        "base": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "edits": [
+          {
+            "child": 1,
+            "word": [
+              0,
+              0
+            ]
+          },
+          {
+            "child": 1,
+            "word": [
+              0,
+              1
+            ]
+          },
+          {
+            "child": 0,
+            "word": [
+              0,
+              0
+            ]
+          }
+        ],
+        "forks": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "motif_size": 1,
+        "motif_word": [
+          0
+        ],
+        "noise": [
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          }
+        ],
+        "starts": [
+          2,
+          1
+        ]
+      },
+      "witness_output": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "zero_certificate": null
+    },
+    {
+      "accepted_assignments": 256,
+      "accepted_weight": "1/4",
+      "assignment_semantics_sha256": "4e8a7d50f76ec192b74501f2b48631f495e8ba884aeb828d33aac8f97400ef9c",
+      "assignments": 1024,
+      "choice_cylinder_lower_bound": "1/8",
+      "equality_obligations": 94,
+      "exact_Z": "1/4",
+      "fault_Z": "1/4",
+      "fault_disagreements": 0,
+      "full_tape_lower_bound": "19683/64000000000",
+      "inequality_obligations": 21,
+      "obstructions": [
+        [
+          {
+            "child": 0,
+            "hits": [
+              {
+                "coordinate": 1,
+                "descendant": 1,
+                "pair": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "coordinate": 2,
+                "descendant": 2,
+                "pair": [
+                  0,
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "child": 0,
+            "hits": [
+              {
+                "coordinate": 2,
+                "descendant": 2,
+                "pair": [
+                  0,
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        []
+      ],
+      "packet": "C-correlated",
+      "pre_split_equality_failures": 0,
+      "safe_children": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "status": "POSITIVE",
+      "total_weight": "1",
+      "witness": {
+        "base": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "edits": [
+          {
+            "child": 1,
+            "word": [
+              0,
+              1
+            ]
+          },
+          {
+            "child": 1,
+            "word": [
+              0,
+              0
+            ]
+          },
+          {
+            "child": 0,
+            "word": [
+              0,
+              1
+            ]
+          }
+        ],
+        "forks": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "motif_size": 1,
+        "motif_word": [
+          0
+        ],
+        "noise": [
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          }
+        ],
+        "starts": [
+          2,
+          1
+        ]
+      },
+      "witness_output": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "zero_certificate": null
+    },
+    {
+      "accepted_assignments": 512,
+      "accepted_weight": "1",
+      "assignment_semantics_sha256": "5511a293531966e7d4a52fa350dfa438f3908ae207f373c7e09e8e1ac3baad53",
+      "assignments": 512,
+      "choice_cylinder_lower_bound": "1/4",
+      "equality_obligations": 119,
+      "exact_Z": "1",
+      "fault_Z": "1",
+      "fault_disagreements": 0,
+      "full_tape_lower_bound": "1/93312",
+      "inequality_obligations": 15,
+      "obstructions": [
+        [],
+        []
+      ],
+      "packet": "D-short",
+      "pre_split_equality_failures": 0,
+      "safe_children": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "status": "POSITIVE",
+      "total_weight": "1",
+      "witness": {
+        "base": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "edits": [
+          {
+            "child": 0,
+            "word": [
+              0
+            ]
+          },
+          {
+            "child": 0,
+            "word": [
+              0
+            ]
+          }
+        ],
+        "forks": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "motif_size": 1,
+        "motif_word": [
+          0
+        ],
+        "noise": [
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          }
+        ],
+        "starts": [
+          3,
+          1
+        ]
+      },
+      "witness_output": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "zero_certificate": null
+    },
+    {
+      "accepted_assignments": 256,
+      "accepted_weight": "1/2",
+      "assignment_semantics_sha256": "22d8c3f7f4dcc856b30315bd976aade283c7ff007bf143f7b41227fe2503ab94",
+      "assignments": 512,
+      "choice_cylinder_lower_bound": "1/4",
+      "equality_obligations": 119,
+      "exact_Z": "1/2",
+      "fault_Z": "1",
+      "fault_disagreements": 256,
+      "full_tape_lower_bound": "1/93312",
+      "inequality_obligations": 15,
+      "obstructions": [
+        [
+          {
+            "child": 0,
+            "hits": [
+              {
+                "coordinate": 2,
+                "descendant": 1,
+                "pair": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        []
+      ],
+      "packet": "D-boundary",
+      "pre_split_equality_failures": 0,
+      "safe_children": [
+        [
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "status": "POSITIVE",
+      "total_weight": "1",
+      "witness": {
+        "base": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "edits": [
+          {
+            "child": 1,
+            "word": [
+              0,
+              0
+            ]
+          },
+          {
+            "child": 0,
+            "word": [
+              0,
+              1
+            ]
+          }
+        ],
+        "forks": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "motif_size": 1,
+        "motif_word": [
+          0
+        ],
+        "noise": [
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          }
+        ],
+        "starts": [
+          3,
+          1
+        ]
+      },
+      "witness_output": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "zero_certificate": null
+    },
+    {
+      "accepted_assignments": 0,
+      "accepted_weight": "0",
+      "assignment_semantics_sha256": "5ff477dfccffc9124a68c15e5624d3276c1e9f94b00aab9720470f6fa2e18642",
+      "assignments": 256,
+      "choice_cylinder_lower_bound": null,
+      "equality_obligations": 119,
+      "exact_Z": "0",
+      "fault_Z": "1",
+      "fault_disagreements": 256,
+      "full_tape_lower_bound": null,
+      "inequality_obligations": 15,
+      "obstructions": [
+        [
+          {
+            "child": 0,
+            "hits": [
+              {
+                "coordinate": 2,
+                "descendant": 1,
+                "pair": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        []
+      ],
+      "packet": "D-bad",
+      "pre_split_equality_failures": 0,
+      "safe_children": [
+        [],
+        [
+          0,
+          1
+        ]
+      ],
+      "status": "ZERO",
+      "total_weight": "1",
+      "witness": null,
+      "witness_output": null,
+      "zero_certificate": {
+        "children": [
+          {
+            "child": 0,
+            "coordinate": 2,
+            "descendant": 1,
+            "pair": [
+              0,
+              1
+            ]
+          }
+        ],
+        "edit_fork": 0,
+        "type": "every_permitted_child_forces_equal_split"
+      }
+    },
+    {
+      "accepted_assignments": 256,
+      "accepted_weight": "1",
+      "assignment_semantics_sha256": "2a7c34c12d7ac6a7fb7e9b46477c6fd3b7a741dd25a13c0acc433b2ff2ce6bd4",
+      "assignments": 256,
+      "choice_cylinder_lower_bound": "1/2",
+      "equality_obligations": 119,
+      "exact_Z": "1",
+      "fault_Z": "1",
+      "fault_disagreements": 0,
+      "full_tape_lower_bound": "1/46656",
+      "inequality_obligations": 15,
+      "obstructions": [
+        [],
+        []
+      ],
+      "packet": "D-safe",
+      "pre_split_equality_failures": 0,
+      "safe_children": [
+        [
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "status": "POSITIVE",
+      "total_weight": "1",
+      "witness": {
+        "base": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "edits": [
+          {
+            "child": 1,
+            "word": [
+              0,
+              0
+            ]
+          },
+          {
+            "child": 0,
+            "word": [
+              0,
+              1
+            ]
+          }
+        ],
+        "forks": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "motif_size": 1,
+        "motif_word": [
+          0
+        ],
+        "noise": [
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          }
+        ],
+        "starts": [
+          3,
+          1
+        ]
+      },
+      "witness_output": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "zero_certificate": null
+    },
+    {
+      "accepted_assignments": 128,
+      "accepted_weight": "1/2",
+      "assignment_semantics_sha256": "57ed70eb59175010cabea265f536124fed7edd7e632504d777930a747a9de2fe",
+      "assignments": 256,
+      "choice_cylinder_lower_bound": "1/2",
+      "equality_obligations": 107,
+      "exact_Z": "1/2",
+      "fault_Z": "1",
+      "fault_disagreements": 128,
+      "full_tape_lower_bound": "1/46656",
+      "inequality_obligations": 15,
+      "obstructions": [
+        [
+          {
+            "child": 0,
+            "hits": [
+              {
+                "coordinate": 2,
+                "descendant": 1,
+                "pair": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        ],
+        []
+      ],
+      "packet": "D-terminal",
+      "pre_split_equality_failures": 0,
+      "safe_children": [
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "status": "POSITIVE",
+      "total_weight": "1",
+      "witness": {
+        "base": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "edits": [
+          {
+            "child": 1,
+            "word": [
+              0,
+              0
+            ]
+          },
+          {
+            "child": 1,
+            "word": [
+              0,
+              1
+            ]
+          }
+        ],
+        "forks": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "motif_size": 1,
+        "motif_word": [
+          0
+        ],
+        "noise": [
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          },
+          {
+            "on": false,
+            "value": null
+          }
+        ],
+        "starts": [
+          3,
+          1
+        ]
+      },
+      "witness_output": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "zero_certificate": null
+    }
+  ],
+  "readable_Eye_text": false,
+  "scope": "all WELL_FORMED LPS812-v1 and ORDER packets; owned ideal law only",
+  "total_assignments": 10376
+}
