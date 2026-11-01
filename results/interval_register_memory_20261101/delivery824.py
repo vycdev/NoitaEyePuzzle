@@ -20,7 +20,11 @@ if mode=='summary':
         if original!=now:raise RuntimeError('FROZEN_SOURCE_CHANGED:'+name)
         pins[name]={'sha256':hashlib.sha256(now).hexdigest(),'bytes':len(now),'original_freeze_equal':True}
     controls=json.loads((HERE/'CONTROLS.json').read_text())
+    commit_body=subprocess.check_output(['git','cat-file','commit','d4a25e5e'],cwd=ROOT)
+    commit_hash=hashlib.sha1(b'commit '+str(len(commit_body)).encode()+b'\0'+commit_body).hexdigest()
+    if not commit_hash.startswith('d4a25e5e'):raise RuntimeError('FREEZE_COMMIT_HASH')
     data=dict(status=final['decision']['status'],UTC=W.utc(),original_freeze='d4a25e5e',original_freeze_UTC='2026-11-01 12:19:21 UTC',
+      original_freeze_full_hash=commit_hash,original_freeze_commit_body=commit_body.decode(),
       original_freeze_provenance='preserve this original ID/UTC and equal source pins through any concurrent rebase',
       frozen_sources=pins,bootstrap={'path':str(BOOT),'sha256':hashlib.sha256(BOOT.read_bytes()).hexdigest(),'unchanged':True},
       supervised_CPU=measured,preparation_CPU_charge=60,delivery_CPU_reserve=90,conservative_inclusive_CPU=measured+150,

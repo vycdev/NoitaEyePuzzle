@@ -200,7 +200,12 @@ waiting for825/826. AGENTS.md receives no new Completed section.
 Normal map build PASS (231nodes,7routes,67scoped exclusions),11/11normal
 tests PASS, and staged artifact budget PASS. The three check children were
 collected, consuming1.872231CPU seconds within the delivery allowance.
-No pending IDEAS_ROWS files were present at intake or delivery.
+No pending IDEAS_ROWS files were present at intake or first delivery check.
+The first push was rejected by concurrent step826 delivery. A clean rebase
+mapped the original freeze d4a25e5e to21a1736b and original results f6a5d11d
+to e4e2c3f1; all8frozen proof/source pins remain byte-identical. The newly ready
+826handoff was folded into IDEAS and removed from pending, administratively
+only, without replay, waiting for825 or regrading822's PILOT_TOO_SLOW.
 
 ## Ranked unbuilt follow-ups — none started
 

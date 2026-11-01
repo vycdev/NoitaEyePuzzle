@@ -31,3 +31,13 @@
   Staged artifact budget PASS:18result files,558686newbytes,180441largest.
   Three own delivery-check children collected;1.872231CPU within90delivery
   allowance. Next: final commit/push, rebase only if concurrent push requires it.
+- 2026-11-01 12:26:51 UTC: push rejected by concurrent826delivery; clean
+  pull--rebase succeeds. Original freeze d4a25e5e ->21a1736b, original
+  result f6a5d11d ->e4e2c3f1;8frozen proof/source pins remain byte-identical.
+  Ready826IDEAS_ROWS folded/deleted administratively; no experiment replay,
+  no wait for825,822PILOT_TOO_SLOW preserved. Repeat normal map/tests after
+  ledger fold and staged artifact budget; then push. No science resumed.
+- 2026-11-01 12:27:59 UTC: post-rebase map and11/11tests PASS; staged
+  artifact budget PASS.6/6delivery-check children collected,3.222228CPU
+  total within90delivery allowance. Original Git commit body/full object
+  hash archived in DELIVERY.json, in addition to equal frozen source pins.
