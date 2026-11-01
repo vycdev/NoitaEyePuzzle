@@ -120,14 +120,14 @@ def pilot():
 
 def main():
     require((D/'PILOT.json').exists(),'pilot-before-main')
-    require(not (D/'NATIVE_CERTIFICATE.json').exists(),'single-native-attempt')
+    require(not (D/'generated/NATIVE_CERTIFICATE.json').exists(),'single-native-attempt')
     start=time.process_time();p,N=101,83
     checkpoint('NATIVE_START',{'native_attempt':1,'cpu_cap':90,'search_stop_cpu':85})
     maps=maps_a(p,N);pairs=pairs_a(maps)
     cert=optimize(p-1,pairs,85)
     require(time.process_time()-start<90,'native-optimization-inclusive-90CPU')
     # Explicit certificate is the only A-produced science input allowed to B.
-    save(D/'NATIVE_CERTIFICATE.json',cert)
+    save(D/'generated/NATIVE_CERTIFICATE.json',cert)
     save(D/'CERTIFICATE_SEAL.json',{'sha256':digest(cert),'bytes':len(encoded(cert)),'utc':utc()})
     primary=make_object(p,N,cert=cert)
     files=write_build(D/'generated/primary',primary)
@@ -136,10 +136,10 @@ def main():
 def rebuild():
     require(not (D/'generated/rebuild').exists(),'empty-rebuild-storage')
     # No primary object, decision, report or primary checkpoint is read here.
-    cert=json.loads((D/'NATIVE_CERTIFICATE.json').read_text())
+    cert=json.loads((D/'generated/NATIVE_CERTIFICATE.json').read_text())
     p,N=101,83;obj=make_object(p,N,method='B',cert=cert)
     files=write_build(D/'generated/rebuild',obj)
-    save(D/'REBUILD_SEAL.json',{'utc':utc(),'files':files,'explicit_input':'NATIVE_CERTIFICATE.json','opened_primary':False})
+    save(D/'REBUILD_SEAL.json',{'utc':utc(),'files':files,'explicit_input':'generated/NATIVE_CERTIFICATE.json','opened_primary':False})
     # Only after seal may primary outputs be opened.
     compared=[];total=0
     for name in files:

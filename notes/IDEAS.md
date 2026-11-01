@@ -1,3 +1,81 @@
+## Daily summary — November 1, 2026, step821
+
+We proved when a fixed set of arithmetic steps can be decoded one letter at a time after hidden positions are skipped.
+The certified set has forty-two steps, enough for either a twenty-seven-letter or a thirty-letter alphabet, while the exact largest size remains between forty-two and fifty-two.
+Every short made-up word decoded and re-encrypted correctly, and independently written arithmetic and proof checks agreed in complete rebuilds.
+The capped search remains recorded, and the earlier source-only conclusions, corrected proof and reporting failure remain preserved in the shared ledger.
+No readable Eye text appeared, and the next proposed task is to derive the exact bound from the existing conflict graph.
+
+<!-- first-return-alphabet-capacity step821 -->
+## Step821 — usable fixed alphabet of the mod101 first-return rule
+
+|Date / Tier / ID|Hypothesis and test|Result and scope|
+|---|---|---|
+|2026-11-01 / Tier1 /821-theorem|A fixed step menu is locally decodable iff independent in the graph joining steps with a shared next visible destination at some state.|PROVED for prime101, S=0..82, arbitrary finite source words and supplied reset/naming. Each selected step is a full83-cycle, so repetition reaches every state and makes all-state necessity valid even from reset0. Distinct entire permutations are insufficient. [Report](FIRST_RETURN_ALPHABET_CAPACITY_20261101.md).|
+|2026-11-01 / Tier1 /821-capacity|Certify27/30thresholds, then exact maximum if affordable; direct arithmetic versus independent deleted-cycle successors.|THRESHOLD_CERTIFIED/BOUNDS_ONLY:42<=alpha<=52;100vertices,162edges,4788absent pairs,8300map states/410850pair-state comparisons per graph. Checked42-step menu and52-clique cover; no optimizer status trusted. Exact maximum unresolved.|
+|2026-11-01 / Tier1 /821-controls|Freeze actual raw/maps/graph/witness/verifier/summary/decision/report/parser/consumer plus fault recipes before outcomes.|Seal e79c9a23;17/17 faults detected,2legal NO_CHANGE companions; complete tiny subset optima4/6 over64/1024subsets. Cold pilot0.399794workerCPU,452.276230factor2forecast<600;2false certificates detected. No scientific repair/late control.|
+|2026-11-01 / Tier1 /821-capped|One native optimization,90CPU cap and20001prospective node cap; complete proof at every pruned/capped leaf.|18.533489searchCPU,19809nodes,capped=True; original42..53 proof retained, not optimality. Already-piloted cover52 exported through same frozen production path with0extra optimizer calls. Storage-only archive relocation preserves2,532,864proof bytes/hash; no scientific algorithm changed.|
+|2026-11-01 / Tier1 /821-inverse|Fix lexicographic27/30submenus of certified42menu; every word length0..3, identity/reversed names, supplied key.|96742words/286728symbols per catalogue,0decode/re-encryption failures. Complete original empty-storage rebuild2628549bytes equal; compact cover export rebuild96288bytes equal. B accepts explicit certificate input, independently reconstructs graph/checks tree, seals before opening A.|
+|2026-11-01 / Tier1 /821-scope|Determine whether exact native arithmetic supplies a text-sized local alphabet.|YES for fixed27/30menus; no natural text/key fitting, Eye read/hash/reconstruction, flatness-from-reset, arbitrary-copy, numeric-mod101-summary or whole-Eye explanation.0family points, actual recovered bits or unknown-key recovery credit;98%+proven-equivalence gate unchanged/unused.|
+|2026-11-01 / Tier1 /821-fold|Fold ready819/820hand-offs, preserve limitations, build map/test and staged budget.|Administrative only;819SOURCE_RELATIVE_ONLY/rested,820scoped novelty/eight-new and100000-case preference miss,818corrected proof,816CONTROL_ORDER_MISSED/proof withdrawal preserved. No unrelated experiment replay. Runtime and delivery receipts linked in the report.|
+|2026-11-01 / Tier1 /821-runtime|Inclusive CPU and own-handle collection, no new scientific run after delivery.|11:38:47UTC checkpoint44.887329measuredCPU;182.887329conservative including60preparation+60delivery+18tails<600.6/6supervised+3/3delivery-check children collected;0stalls/relaunches. Final delivery-only costs in RUNTIME_SUMMARY.json. Map231nodes/7routes/67scoped exclusions,11/11normal tests and staged artifact budget PASS.|
+
+|Unbuilt rank|Agent-only follow-up|Scope / estimate|
+|---|---|---|
+|1|Derive a sharp algebraic or component-wise independence bound for the frozen graph.|Theory/certificate only;45min; retain capped attempt, no new Eye input.|
+|2|Characterize exactly which step pairs collide for a consecutive hidden interval.|Prime101 and then explicitly stated general primes;40min; prove formula before computation.|
+|3|Account for the key and source-letter assignment costs of the certified27/30submenus.|Theory only;30min; no language fit or recovery gate.|
+|4|Classify the source restrictions under which all-state necessity can fail.|Reachability theorem only;40min; do not change this fixed arbitrary-word rule.|
+|5|Prove bounds on first-return delays for the already-certified menus.|Arithmetic theory;30min; no stopped-law distribution or822/823work.|
+|6|Analyze which common copied words have conjugate actions under supplied coordinate names.|Conditional source/action theorem;45min; no arbitrary-copy or Eye claim.|
+
+None of these follow-ups was started.
+
+
+### Folded lane handoffs — steps819 and820
+
+<!-- lane1-fold821 step819_IDEAS_ROWS.md -->
+Step819 proved a padding condition under which restricted regular continuations separate every universal residual of a finite reversible machine, and exhaustively checked165,888 stress rows plus1,161 reference rows with a byte-exact independent reconstruction. Arbitrary restrictions still allow relative cancellation without erasure, including a reset-reachable infinite-tail counterexample; no readable Eye text appeared and this subline is now rested without an observational bridge.
+
+|Tier1 ID|Hypothesis / expected observation|Test / result|Numbers and limits|
+|---|---|---|---|
+|819-certificate /1|An explicit current-state grammar admits exact separation and merger certificates.|PROBE_CERTIFICATE_COMPLETE: universal vs grammar-relative graph/refinement, complete closed negative graphs, actual post-word grammar states.|256 Mealy x81 grammars x2 origins x4 ordered pairs=165888;20 reference combinations add1161, total167049. No depth-cap equality.|
+|819-padding /1|Some proper restricted grammars separate universal residuals of ALL finite reversible machines.|STRUCTURAL_SUFFICIENT_CONDITION: total padding letter whose eventual grammar cycles enable every input; pad by a multiple of its machine permutation order.|No00 grammar is complete despite neither state admitting A*;512 reversible finite rows/0aliases. Unlimited proof is separate from finite corroboration.|
+|819-obstruction /1|Arbitrary regular restrictions can invalidate right-cancellation.|GRAMMAR_ONLY_OBSTRUCTION: S097/G69, histories epsilon/1, probe1, common0 then infinite0* hides a persistent difference.|1344 reversible relative-merger stress rows,160 jointly reset reachable;0 universal reversible mergers;0 target-complete cancellation failures. Full-pair event-cover characterization quantifies over all finite permutation actions; finite grammar-only algorithm remains PROOF_PARTIAL.|
+|819-scope /1|Full-domain aliases/mergers need legal reset histories for reset claims.|P legal ALT alias0/2 is not jointly reset reachable; ER inaccessible0/4 merger cannot obstruct reset; reachable ER no-merger preserved.|Stress72288 joint/93600 not-joint/18432 epsilon-only rows; references549/612/0. No hidden-realization claim from a machine-relative certificate alone.|
+|819-controls /1|The real final report/parser/consumer rejects false equivalence and cancellation claims.|13 isolated artifact faults rejected;2 NO_CHANGE companions0sensitivity;pilot11529rows rejects3 planted claims.|First TSV fault-injector FAILED_CONTROL preserved/repaired/resealed before complete controls/pilot. Freeze79773908,reseald3bb2798;0 production scientific faults/late controls.|
+|819-rebuild /1|Independent pair-language reconstruction agrees completely.|Complete167049rows and40991533semantic/decision/report bytes match; physical569970traces/527286symbols.|Independent stress/grammar construction; literal refs/formatting/summary/parser shared and disclosed; negative graphs exhaustive.|
+|819-runtime /1|Bounded serial runtime and own-handle collection support delivery.|35.971360measuredCPU+60charge=95.971360<600;pilot5.326400,factor2forecast285.931147.|All10 supervised children collected including own SIGTERM/failed control;2 awaited delivery calls exit;0 descendants/stalls/startup relaunches. Bulk113255327bytes/140ignoredfiles manifest.|
+|819-bridge /1|Restricted probes might supply passive Eye evidence.|SOURCE_RELATIVE_ONLY: no known plaintext/chosen-input bridge; no Eye test,882,null chain,new family comparison,solver or gate.|No Eye read/hash/fit,readable text,family points,recovered bits or recovery credit;98%+proven-equivalence gate unchanged/unused. Erasure/source-language subline RESTED.|
+
+Ranked UNBUILT:1 frozen812 positive-normalizer proof;2 exact small-packet weighted mass;3 formal padding/history-lifting proof (parked);4 finite grammar-only event-cover characterization (parked);5 passive-information identifiability bridge (parked);6 frozen-code deletion resynchronization proof (parked). Nothing else started. [Report](REGULAR_PROBE_COMPLETENESS_20261101.md).
+
+NEXT: Prove positive-normalizer conditions for overlapping literal-packet prefixes under the frozen step812 specification.
+
+
+<!-- lane1-fold821 step820_IDEAS_ROWS.md -->
+# Step820 lane3 handoff — Marathon44
+
+Twelve proposals, six scoped new and six extensions, produced two completed controlled construction screens: exact-balance permutation frames and noncommuting mod101 first-return actions on83 visible labels. CONSTRUCTIVE_SCREEN_COMPLETE; no Eye input/text, empirical prior update, family points, recovered bits or recovery credit; gate98% plus proven equivalence unchanged.
+
+|Tier/ID|Hypothesis and prospective test|Result and scope|Receipt|
+|---|---|---|---|
+|1 /M44-PF NEW|A fixed-rank permutation frame enforces exact label inventory and no doubles; compare same-source jump frames with identical opening/reset/length/protected copied frame.|COMPLETE:8360 paired bodies,33440 PF frames all balanced; JP8184/8360 unbalanced fork frames. N4/5/7 exhaustive source ranks,N83 four fixtures/two names. Every supplied-key decode re-encrypts; protected output isomorphs certified in both arms. Fixed source framing/rate, no natural nine-body claim.|notes/MARATHON44_20261101.md; results/marathon44_20261101/SCIENCE_FINAL.json|
+|1 /M44-TC NEW scoped question|First-return mod101 translations after censoring18 residues can lose raw commutation; compare visible strides on same sources and certified protected blocks.|COMPLETE: per identity name p7/N5 noncommuting16/36,p11/N7 56/100,p101/N83 9680/10000; all G pairs commute.20272 ordered pair rows over two names;232 matched packets;756 binary supplied-key round trips. Full100-step menu has collisions, no27/30 alphabet claimed. Cycle walking itself is prior, new arithmetic/time-change discriminant.|results/marathon44_20261101/PROTOCOL.md; PROOFS.md; SCIENCE_FINAL.json|
+|1 /M44-control|Before pilot use actual source/encoder/observer/JSON/finalizer/production report/parser/separate physical-oracle consumer.|18 isolated faults+3 legal companion routes; exact full-domain pilot40.855905CPU; false balance/commutation rejected. Complete empty rebuild3files/9267758bytes equal;0 repairs/failed scientific attempts/late controls/caps/missing.60.744288 supervisedCPU,196.744288 charged,8/8 owned children collected.|results/marathon44_20261101/PREFLIGHT.json; PILOT.json; REBUILD.json; RUNTIME_SUMMARY.json|
+|1 /M44-EG NEW|Unique output name per directed edge with exactly A ports at every state gives E=A*V.|UNBUILT rank3 idea;83 not27V/30V. Hypotheses unestablished for eyes;0 coverage.|results/marathon44_20261101/PROTOCOL.md|
+|1 /M44-SD NEW|Symmetric83-bank constant-overlap design with k27/30 needs integer k(k-1)/82.|UNBUILT rank4 idea; no inferred Eye incidence premise,0 coverage.|results/marathon44_20261101/PROTOCOL.md|
+|1 /M44-CV NEW|A connected regular visible graph cover with83 vertices has prime base/fibre factorization.|UNBUILT rank5 idea; hidden/nonregular covers outside,0 coverage.|results/marathon44_20261101/PROTOCOL.md|
+|1 /M44-NC NEW|Primitive no-double necklace ranks could encode rotation-class frames with explicit phase cost.|UNBUILT rank6 idea; no unframed decoder claimed,0 coverage.|results/marathon44_20261101/PROTOCOL.md|
+|1 /M44-CC,PC,MC,FL,DR,RN EXTENSIONS|Queue interleavings; pool quotas; multiplier cycle walks; prefix-reserved permutations; delayed frames; naming covariance.|All UNBUILT; six extensions, no new-mechanism or negative credit. RN is control only, never a null.|results/marathon44_20261101/PROTOCOL.md|
+
+Unexplained: natural27/30 source mapping, arbitrary copied passages/full nine-body opening geometry, natural flatness/reset law and actual mod101 summaries. PF imposes balanced aligned frames; TC explains arithmetic provenance and no doubles only in its declared source scope, with uniform stationary law conditional on iid inputs.
+
+NEXT: Prove the maximum locally decodable step-set size for the frozen mod101 first-return rule with independently checked upper/lower certificates.
+
+
+The step819 erasure/source-language subline remains SOURCE_RELATIVE_ONLY and rested. Step820 novelty is scoped to its inspected ledger; its preference for eight new proposals and its100000-case preference were not met. Step818 retains the corrected every-point prefix proof, and step816 retains CONTROL_ORDER_MISSED and the withdrawn density claim. No handoff experiment was rerun or promoted.
+
 ## Daily summary — November 1, 2026, step818
 
 We independently checked a message encoder that uses shrinking intervals and prevents repeated neighboring labels.
