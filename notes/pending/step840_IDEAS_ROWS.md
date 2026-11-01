@@ -1,0 +1,11 @@
+# Step840 handoff — lane2
+
+The fixed immediate-PRE deck interface has exact compatible-deck constraints and a proved advice-cover characterization, while canonical-product support supplies only an upper bound. All tiny counts, physical controls, cold pilot and independent reconstruction completed; native lower2bits/upper414bits is scoped to immediate output, and the EOF line now rests.
+
+|Date / Tier / ID|Hypothesis|Result|Qualification|
+|---|---|---|---|
+|2026-11-01 / Tier1 /840 /Take1026 /new1032 /837-U1|Price anticipatory initial-deck advice under fixed sequential PRE interface.|Exact N5/A2 advice optima L0..3: [1, 1, 3, 7]; all1800trials/catalogue. [Report](../ANTICIPATORY_BOUNDARY_INFORMATION_20261101.md).|FINITE_INTERFACE_COMPLETE / ALIAS_SCOPED; canonical support is not a lower bound.|
+|2026-11-01 /840-proof|Per-source queried slots and partial bijections determine compatible decks.|Joint compatibility iff pairwise, so exact deck-cover optimum equals incompatibility chromatic number. Native83/A27,30 family20/21/22 forces3states/2bits; upper414bits.|Arbitrary causal immediate-output prefix bound survives memory; buffering permits zero advice. No key bits or latency optimality.|
+|2026-11-01 /840-controls|Controls must reach parsed full production reports.|14/14fault rejects,5/5legal passes; full pilot A/B plus2physical mutants; 257289sealed bytes equal main/rebuild.|Initial POST no-cover constructor exception retained/no credit, prepilot repair/reseal and affected-route repeat. One author/shared schema+DP+renderer; naming/nochange no null credit.|
+|2026-11-01 /840-runtime|Inclusive scientific/delivery caps and preservation.|ConservativeCPU 280<600;94796rows/5700000labels bounds. SIGINT rehearsal and all own children collected; no stalls/relaunches.|Pre-pin artifact guard failure retained; no failed pilot/rebuild or postpilot repair. No Eye input/text or recovery credit. Owner98%+equivalence unused.|
+|2026-11-01 /840-admin|Preserve historical scope and rest EOF.|835partial/full-pilot faultsNOT_RUN;837independent success,cadence837,nextdue842;838failedpilot/no main/no cadence;810/822/823/824/827/829/834 qualifications unchanged.|No cadence by840title. Six follow-ups ranked, none started. EOF REST absent conclusion-changing consumer.|
