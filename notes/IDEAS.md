@@ -1,4 +1,87 @@
-## Daily summary — November 1, 2026, step827
+## Daily summary — November 1, 2026, step830
+
+We proved that a stationary hidden process with balanced forward and backward transitions produces the same whole-output probabilities when read backward through an unchanged state reader.
+The conclusion can fail after a reset, with directional readers, or when source history and persistent keys are averaged away.
+Two exact methods agreed on all 380 small models and all 11,780 words, including impossible words, and a separate rebuild matched every report byte.
+Nine deliberate faults and two false pilot claims were rejected before completion, while three valid changes preserved the predicted probabilities.
+No readable Eye text appeared, no Eye data was used, and the earlier limitations and recovery rules remain unchanged.
+
+<!-- hidden-reversibility-projection step830 -->
+## Step830 — stationary hidden detailed balance and full-path projection
+
+|Date / Tier / ID|Question / method|Result and scope|
+|---|---|---|
+|2026-11-01 / Tier1 /830-proof /1009 /829-N4|Prove full finite-path projection under stationary hidden detailed balance and deterministic time-even state emission.|PROJECTION_THEOREM_COMPLETE: exact hidden-path reversal bijection, all lengths/zero masses/disconnected chains; no observed Markov assumption or pair-only replacement. Not the deterministic residual theorem815/819. [Report](HIDDEN_REVERSIBILITY_PROJECTION_20261101.md).|
+|2026-11-01 / Tier1 /830-boundaries|Specify reset, edge/odd-reader, correlated/adaptive-source and persistent-key reversal contracts.|8 frozen literal recipes. Directed6cycle reader001011 has symmetric binary pairs but P0010=1/6 versus P0100=0; reversible directed-edge star1/27 versus1/18. Reset-hidden and symmetric-edge no-change cases retained; correct edge transpose/theta reader laws verified. Generic bijection mixtures need not balance; native83 flow symbolic only.|
+|2026-11-01 / Tier1 /830-core|Every symmetric binary W on n2/3 without zero rows, all binary readers/all words lengths0..4.|5+45 matrices,380 models,11780 exact rational rows/catalogue;380/380 symmetric,5208 zero words retained. Hidden-path summation versus independent matrix products; four complete catalogues only.|
+|2026-11-01 / Tier1 /830-controls|Freeze actual physical law->assumptions/verdict->object/decision/full report->parser->independent consumer/fault routes before outcomes.|83532730 original freeze;9/9 faults detected after actual final-consumer parsing, no early oracle short-circuit. Interface/integrity credit only;3 legal companions zero null-sensitivity credit. No repair/late required control; one-author/shared-format limits explicit.|
+|2026-11-01 / Tier1 /830-pilot-rebuild|Cold full-domain A/B pilot,2 prospective false path-law claims, empty independent main rebuild.|Both false claims rejected;3.282786 measured pilotCPU,486.903854 factor2inclusive forecast<600. All827783 semantic/probability/zero/decision/report bytes equal,0missing/capped production rows. Exact algebraic sensitivity, not population power.|
+|2026-11-01 / Tier1 /830-runtime-scope|Charge all rows, controls, pilot and rebuild; collect own workers.|48203 rational-law entries/96406 object+report occurrences;7.484240 measured researchCPU/221.484240 conservative inclusive with200prep/delivery+14tails.7/7 own science children collected incl SIGTERM forwarding rehearsal;0descendants/stalls/relaunches/failures. No Eye read/hash/fit/text, passive bridge, family exclusion/weight movement, points, actual bits or recovery credit; owner98%+equivalence gate unchanged/unused.|
+|2026-11-01 / Tier1 /830-admin|Fold ready828/829 without replay, preserve limits and record cadence.|828 one-row erratum37887 retained;829 original failed control route/pre-pilot repair retained, shared-format/one-author scope and six-new novelty preserved. Qualifying cadence COMPLETED829/NEXT_DUE834; historical825renewal/next830 and810miss unchanged.822PILOT_TOO_SLOW,827 frozen1188 versus1494 and823/824native aggregateNOT_RUN preserved. No831/832wait, new AGENTS section or Tier2 promotion.|
+|2026-11-01 / Tier1 /830-U1|Derive a checkable joint source/key reversal contract for one finite shared-shuffle encoder.|UNBUILT rank1;45min; proof-first/synthetic only; source plausibility separate.|
+|2026-11-01 / Tier1 /830-U2|Characterize persistent-key marginalization versus averaged full-path kernels.|UNBUILT rank2;40min; common/key-dependent readers separated.|
+|2026-11-01 / Tier1 /830-U3|Bound observable finite-horizon reset reversal error.|UNBUILT rank3;30min; no Eye statistic.|
+|2026-11-01 / Tier1 /830-U4|Derive path-KL contraction under correct edge/odd transformed reader.|UNBUILT rank4;40min; zero-support treatment required.|
+|2026-11-01 / Tier1 /830-U5|Prove minimal hidden-state size for binary symmetric pairs but asymmetric longer paths.|UNBUILT rank5;40min; proof/certificate first, no new population study.|
+|2026-11-01 / Tier1 /830-U6|Extend to stochastic readers with persistent emission noise.|UNBUILT rank6;30min; augment noise/reversal law.|
+
+All six follow-ups remain unbuilt. NEXT: Derive a checkable joint source/key reversal contract for one finite shared-shuffle encoder on synthetic inputs.
+
+### Ready handoff folded by lane1 step830: step828_IDEAS_ROWS.md
+
+Step828 proved and validated exact PF rank-restricted completion for cropped frames with supplied phase, entering coordinate and optional final label. Four complete tiny catalogues and the independent native rebuild passed; no readable Eye text, actual-input test or recovery credit occurred.
+
+|ID|Tier1 hypothesis / expected observation|Test and numerical result|Ledger result|
+|---|---|---|---|
+|828-U3 / queue998 /826-U3|A lex-prefix factorial counter can count retained PF completions and reject broad-valid unused complete ranks with supplied context.|N3/4/5 complete124/645/3906query domain,4catalogues=18700tiny queries; per catalogue1356supported/3319zero;12N83recipes agree on independent counters,10positive/2zero; ranksT,C-1 broad1/restricted0. RESTRICTED_FRAME_COMPLETION_COMPLETE.|NOTHING for Eye evidence; exact synthetic method validated,0family points/recovered bits.|
+|828-CARRY|Several intersected frames factor only after every supplied entering coordinate is enforced as the preceding final anchor.|4N83two-frame recipes,2supported/2zero; wrong carry rejected.12fault controls detected,2NO_CHANGE controls; empty rebuild matches2211247semantic/decision/report bytes;37887inclusive row charge<100000 (one-row accounting erratum),7.343961supervised CPU seconds.|NOTHING for Eye evidence; supplied-context theorem/controls only,0recovery credit.|
+
+Report: notes/RESTRICTED_FRAME_COMPLETION_20261101.md. Receipts: results/restricted_frame_completion_20261101/. Original freeze: babf62c9b245bb5d04eee4e6892f8e9112c356b5. Shared ledger/README/map/AGENTS untouched;822PILOT_TOO_SLOW and826BROAD preserved;98%+proven-equivalence gate unchanged and unused.
+
+Single proposed NEXT (not started): derive exact restricted completion with a missing entering coordinate while preserving carry correlations and charging global naming.
+
+### Ready handoff folded by lane1 step830: step829_IDEAS_ROWS.md
+
+The handoff below preserves step829's historical status. Its N4 follow-up is now completed by step830 above; the other unbuilt ideas remain unstarted.
+
+Marathon45 completed two controlled synthetic screens: prefix-addressed and output-feedback keys have identical single-body distributions but different fork responses, while invertible updates with stationary flatness can carry irreversible probability currents. No readable Eye text appeared, and the run adds no Eye evidence, family weight, recovered bits or recovery-gate credit.
+
+[Report](MARATHON45_20261101.md), [prospective12-row catalogue](../results/marathon45_20261101/PROTOCOL.md), [proofs](../results/marathon45_20261101/PROOFS.md).
+Lane3 owns only Marathon45 paths and this pending829 file; lane1 folds the ledger.
+
+|Step/Tier/ID|Question and nearest prior|Result/scope|
+|---|---|---|
+|829/1/N1 NEW|A17/A76 trie null vs a source-injective prefix-addressed key and time/output-feedback key.|S1 COMPLETE: full N3/A2 seven-bit-key census,128 keys×9words×2laws; each length3 source has8 wire words×16keys in both laws;000/100 joint coalescence+third equality16vs32. Four native83/A27recipes,72rows, all inverse/replay pass. Non-alias is iid joint-law scoped; general parent ALIAS_UNKNOWN.|
+|829/1/N2 NEW question|M44's old strides: does per-input bijectivity plus stationary uniformity imply stochastic detailed balance?|S2 COMPLETE: D+1/+2 vsR+1/-1, same sources/reset/names; complete physical matricesN3/4/5/83 give D one-way edges0/4/10/166, R0; N3 alias kept. Algebraic native proof; new test, no new stride primitive claim.|
+|829/1/N3 NEW unbuilt|Old fixed floor-word bias vs bounded adaptive fair-bit latency for exact82-way legal-label sampling.|UNBUILT; fixed reset/B-bit contract, dyadic obstruction proposed; variable rejection costs retained.30min.|
+|829/1/N4 NEW unbuilt|M43 deterministic permutation residuals vs stationary stochastic hidden detailed balance.|UNBUILT rank1 follow-up; deterministic time-even state emission projection obstruction; edge-emission/stationarity assumption controls.30min.|
+|829/1/N5 NEW unbuilt|Old reversed-body descriptive scan vs path-probability irreversibility budget.|UNBUILT; data-processing proposal needs reversal-equivariant source/key/boundary law.40min.|
+|829/1/N6 NEW unbuilt|710 input-block reversal vs entire EOF-reset/input-and-output reversal.|UNBUILT; future-suffix intervention, paid full-body buffering/framing.40min; parent ALIAS_UNKNOWN.|
+|829/1/E1 extension|N1 key compression; ideal-tape/finite-PRNG distinction already known.|UNBUILT; exact iid encoder-key law vs finite master-key entropy, not a new source-support certificate.|
+|829/1/E2 extension|M43 adaptive residual probes.|UNBUILT; price reset/source-query oracle and full probe transcript.|
+|829/1/E3 extension|M44 external framing, M43 prefix bridges.|UNBUILT; full-support no-double stream cannot freely reserve an in-band delimiter.|
+|829/1/E4 extension|N1 fixed independent source assumption and prior selection audits.|UNBUILT; key-adaptive source query law is stronger than passive/natural source.|
+|829/1/E5 extension|Whole-rule naming covariance.|UNBUILT; reflection may alias cycle orientation; no causal-null credit for renaming.|
+|829/1/E6 extension|IM18 prefix code/M43 language exception.|UNBUILT; explicit grammar may block feedback-context reuse; grammar costs paid.|
+|829/1/controls|Actual physical->inverse->JSON->decision->full report->parser->consumer.|15/15 faults detected after one pre-pilot route-order repair;520 physical naming comparisons, legal N3 alias,2 proper incomplete branches; exact full-domain pilot false joint/symmetry claims rejected. Original numerical attempt retained/uncredited for consumer sensitivity.|
+|829/1/rebuild|Complete A/B empty-storage rebuild with original freezes retained.|3344rows/catalogue;1705865semantic/report bytes identical; all zeros retained.8catalogues including original controls;26752roundtrips,80256physical rows,0post-pilot repairs/caps/missing or failed decodes.|
+|829/1/runtime-scoreboard|Bounded serial work and scope.|17.769441supervisedCPU+measured administration+200preparation/delivery+16tail charge, below240CPU at delivery. Factor2forecast513.658924<600.8/8scientific children collected,0descendants/stalls/relaunches; own SIGTERM exit23 collected. Owner98%+equivalence gate unchanged/unused; no Eye access, mod101 explanation, weight change or unknown-key recovery.|
+
+CONSTRUCTIVE_SCREEN_COMPLETE under the frozen rule:6 scoped NEW questions/6extensions,
+not eight new. Qualifying earlier renewal is eligible at829; historical earned825
+and next due830 are preserved for lane1's administrative cadence fold, never credit
+by the marathon title. No shared IDEAS/README/map/AGENTS edit or map build.
+
+Ranked unbuilt:1 hidden detailed-balance projection (stationary/state-emission
+contract);2 bounded fair-bit sampler (reset/latency contract);3 path-KL budget
+(source/key reversal law);4 EOF anti-causal encoder (paid buffer/framing);5 exact
+prefix-key compression (fixed depth/iid key law);6 adaptive source queries
+(explicit oracle/transcript). None started.
+
+NEXT: Prove the hidden detailed-balance projection obstruction with explicit state-emission and stationarity assumption controls on synthetic chains.
+
+
+## Earlier daily summary — November 1, 2026, step827
 
 We explained why different arithmetic steps can produce the same visible result after hidden positions are skipped.
 The explanation uses runs of hidden positions and their shared endpoints instead of searching through every starting position for every pair.
