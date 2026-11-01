@@ -97,6 +97,35 @@ elif stage=='checks':
     logs.append(run(['node',str(ROOT/'tests/test_research_map.cjs')]))
     logs.append(run([python,'-I','-S','-B',str(boot),str(ROOT/'scripts/check_artifact_budget.py')]))
     save(D/'DELIVERY_CHECKS.json',{'utc':utc(),'status':'PASS','logs':logs,'own_children_collected':True})
+elif stage=='latefold':
+    pending=ROOT/'notes/pending';items=[];texts=[]
+    ledger=ROOT/'notes/IDEAS.md';old=ledger.read_text()
+    for path in sorted(pending.glob('*_IDEAS_ROWS.md')):
+        raw=path.read_bytes();marker='<!-- lane1-fold821 '+path.name+' -->'
+        require(marker not in old,'late-fold-duplicate')
+        text=raw.decode().replace('(../PERMUTATION_FRAME_PHASE_CONTRACT_20261101.md)','(PERMUTATION_FRAME_PHASE_CONTRACT_20261101.md)')
+        texts.append(marker+'\n'+text.rstrip())
+        items.append({'path':str(path.relative_to(ROOT)),'bytes':len(raw),'sha256':hashlib.sha256(raw).hexdigest(),'marker':marker})
+    if items:
+        section='### Delivery-rebase handoffs — steps822 and823\n\n'+'\n\n'.join(texts)+'\n\nThese arrived during delivery and were folded administratively without waiting or replay. Step822 remains PILOT_TOO_SLOW with no main/rebuild; primary-only counts are not independently validated. Step823 native aggregate/carry flatness remains UNKNOWN and its native aggregate stage was prospectively NOT_RUN.\n\n'
+        anchor='### Folded lane handoffs — steps819 and820'
+        require(anchor in old,'late-fold-anchor');ledger.write_text(old.replace(anchor,section+anchor,1))
+        for item in items:(ROOT/item['path']).unlink()
+        fpath=D/'FOLD_RECEIPT.json';receipt=json.loads(fpath.read_text());receipt['delivery_rebase_items']=items;save(fpath,receipt)
+        p=ROOT/'data/research-map.json';data=json.loads(p.read_text())
+        data['history'].insert(0,{'date':'2026-11-01','summary':'Step821 delivery rebase administratively folds ready822/823handoffs, without waiting or experiment replay.822 retains PILOT_TOO_SLOW, primary-only22924phases, capped independent oracle/no main/rebuild and SOURCE_FRAME_TRANSPORT_ONLY scope.823 retains stopped-law reset nonuniformity, certified native first-output bounds, prospectively NOT_RUN native aggregate and AGGREGATE_UNKNOWN/carry limits. No new validation, family points, Eye input or recovery credit. Original step821 pre-outcome freeze e79c9a23 rebased to3a9abd34 with identical owned source blobs; original ID/UTC and source pins preserved.'})
+        p.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+    pins=[]
+    for name in ('PROTOCOL.md','core821.py','oracle821.py','run821.py','launch821.py','probe821.py','REGENERATE.md'):
+        path=str((D/name).relative_to(ROOT));blobs=[]
+        for revision in ('e79c9a23','3a9abd34'):
+            p=subprocess.Popen(['git','-c','gc.auto=0','-c','maintenance.auto=false','show',revision+':'+path],cwd=ROOT,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
+            out,err=p.communicate(timeout=20);require(p.returncode==0,'freeze-provenance-git')
+            blobs.append(out)
+        require(blobs[0]==blobs[1],'rebase-owned-source-difference')
+        pins.append({'path':path,'bytes':len(blobs[0]),'sha256':hashlib.sha256(blobs[0]).hexdigest()})
+    save(D/'FREEZE_PROVENANCE.json',{'original_freeze':'e79c9a23','public_rebased_freeze':'3a9abd34','original_utc':'2026-11-01T11:28:35Z','owned_source_blobs_identical':True,'pins':pins,'utc':utc()})
+    print(json.dumps({'pending_folded':[r['path'] for r in items],'freeze_pins':len(pins)}),flush=True)
 elif stage=='runtime':
     bulk=[]
     for path in sorted((D/'generated').rglob('*')):
@@ -108,7 +137,7 @@ receipt={'stage':'delivery_'+stage,'start_utc':started,'end_utc':utc(),'wall_sec
     'self_cpu_seconds':cpu(resource.RUSAGE_SELF),'child_cpu_seconds':cpu(resource.RUSAGE_CHILDREN)-prior,
     'returncode':0,'own_children_collected':True,'entry_marker_received':True,'timeout':False,'startup_stall':False,'startup_relaunches':0,'interruption':None}
 receipt['inclusive_cpu_seconds']=receipt['self_cpu_seconds']+receipt['child_cpu_seconds']
-if stage in ('checks','fold','runtime'):
+if stage in ('checks','fold','runtime','latefold'):
     with (D/'RUNTIME.jsonl').open('a') as f:f.write(json.dumps(receipt,sort_keys=True)+'\n')
 rows=[json.loads(s) for s in (D/'RUNTIME.jsonl').read_text().splitlines()]
 total=sum(r['inclusive_cpu_seconds'] for r in rows)
@@ -116,5 +145,6 @@ save(D/'RUNTIME_SUMMARY.json',{'utc':utc(),'measured_inclusive_cpu':total,'launc
     'preparation_allowance':60,'delivery_allowance':60,'conservative_cpu':total+2*len(rows)+120,
     'records':len(rows),'supervised_children_collected':sum(r['stage'] in ('interrupt','controls','pilot','main','rebuild','delivery_archive') for r in rows),
     'direct_delivery_check_children_collected':3*sum(r['stage']=='delivery_checks' for r in rows),
+    'direct_delivery_provenance_children_collected':14*sum(r['stage']=='delivery_latefold' for r in rows),
     'all_own_children_collected':all(r['own_children_collected'] for r in rows),'startup_stalls':sum(r['startup_stall'] for r in rows),'native_optimizer_calls':1})
 print(json.dumps(receipt),flush=True)

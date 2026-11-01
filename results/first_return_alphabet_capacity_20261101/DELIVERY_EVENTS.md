@@ -10,3 +10,9 @@
 - Final runtime-row clarification changed IDEAS after the first normal map
   checks, so the normal map build/tests and staged budget were repeated as
   required. No unrelated experiment was replayed.
+- The first push was rejected after concurrent lane work advanced origin/main;
+  pull --rebase and the next push succeeded. The original freeze ID e79c9a23
+  maps to public3a9abd34; source pins preserve original provenance.
+- Ready822/823 handoffs arrived in that rebase and were folded administratively.
+  Two combined text patches failed context validation before any edits; the
+  separate patches then applied. No scientific code or outcome changed.

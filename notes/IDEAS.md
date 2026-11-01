@@ -32,6 +32,35 @@ No readable Eye text appeared, and the next proposed task is to derive the exact
 None of these follow-ups was started.
 
 
+### Delivery-rebase handoffs — steps822 and823
+
+<!-- lane1-fold821 step822_IDEAS_ROWS.md -->
+Permutation inventories force every repeated label to fit one common frame phase, and the short-window obstruction has an exact cut formula. The proofs and twenty controls passed, but a factorial search path capped the frozen independent pilot, so complete validation remains unknown and no readable Eye text appeared.
+
+| Date / Tier / ID | Hypothesis and expected observation | Frozen test | Result and limits |
+|---|---|---|---|
+| 2026-11-01 / Tier1 / step822-inventory-phase | Full permutation frames impose global matching-block geometry, beyond flat aggregate counts. | All N>=3 proof; planned all no-double N3 lengths0..9/N4 lengths0..7, all phases, plus10 algebraic native fragments; physical constrained-permutation oracle. | UNCLEAR / PILOT_TOO_SLOW for full validation. Sound/complete phase criterion and extension proved; primary22924 phases sealed, independent oracle capped117.431CPU/120.425wall before seal. No main/rebuild or full pilot sensitivity credit. |
+| 2026-11-01 / Tier1 / step822-source-frame-transport | Repeated aligned PF source frames transport by one translation; arbitrary shared bits do not guarantee it. | Universal carried-coordinate induction; explicit legal[0,0]vs[0,1] witness for every N>=3, native N83/k413;7 supplied-key examples on literal independent replay route. | SOURCE_FRAME_TRANSPORT_ONLY theorem scope;20 contract faults detected, legal renameNO_CHANGE. Cold pilot failure prevents complete-domain certification. No Eye read/hash/fit, family points, recovered bits or recovery-gate credit;98%-plus-equivalence gate unchanged. |
+
+Report: [PERMUTATION_FRAME_PHASE_CONTRACT_20261101.md](PERMUTATION_FRAME_PHASE_CONTRACT_20261101.md). Best unstarted follow-up: prove and freeze a bounded independent physical completion oracle, then repeat the entire controlled domain under a fresh protocol. Do not fold primary-only counts as independently validated results.
+
+<!-- lane1-fold821 step823_IDEAS_ROWS.md -->
+# Step823 lane3 handoff
+
+The exact stopped interval code has no universal reset aggregate-flatness law: complete weighted binary and ternary microdomains, with rigorous infinite tails, certify nonuniformity, and a paper-first empty-word argument already proves it. Native a27/a30 first-output masses are certified within4.07e-6/2.48e-6, while native aggregate and carried-histogram flatness remain UNKNOWN; no readable Eye text or recovery credit resulted.
+
+|Tier|ID|Question / task|Outcome and scope|Receipt|
+|---|---|---|---|---|
+|1|823-law|Does the exact canonical interval encoder justify stopped-law flatness?|STOPPED_LAW_THEOREM; P(w)=q^(-n-1), fixed p82; distinguish first/count/length-biased/body-first/carry measures. Universal reset aggregate flatness FALSE: analytic binary rho55>=1/9, ternary rho62>=1/16. No native aggregate inference.|notes/INTERVAL_STOPPED_LAW_FLATNESS_20261101.md; results/interval_stopped_law_flatness_20261101/PROOF.md|
+|1|823-finite|Complete original-weight microdomains and infinite tails|875rows, binary0..8/ternary0..5; exact R512/19683,729/4096; T2048/6561,3645/2048. Infinite rho55 binary[.210528,.407017],rho62 ternary[.086877,.691205],both exclude1/83. No truncation renormalization.|results/interval_stopped_law_flatness_20261101/FINAL.json|
+|1|823-native|Certified native first-output interval tree|a27/a30 depth5;7001/7937nodes per implementation;U5/1229312 and71/28629151<1e-5; empty first80 mass>=1/28,1/31>1/82. Native aggregate prospectively NOT_RUN: no certified later-reward factor2 forecast; AGGREGATE_UNKNOWN. Carry expectation kernel formula proved, no stationary/histogram-flatness claim.|results/interval_stopped_law_flatness_20261101/PROTOCOL.json; FINAL.json|
+|1|823-validation|Actual production consumer controls, pilot and empty rebuild|17/17faults rejected; baseline+2legal NO_CHANGE PASS before pilot; full-domain false-flatness pilot caught; independent toy R1/32,T7/32.875rows/350690semantic+report bytes independently equal.84298states;6/6own children collected;153.965335conservativeCPU<600;freeze e0b50f34.|results/interval_stopped_law_flatness_20261101/CONTROLS.json; PILOT.json; DELIVERY.json|
+|1|823-preservation|Limits and follow-up|Known copied-block0vs1 failure and no mod101 explanation preserved without replay; no Eye access/text, family points, recovered bits or recovery credit;98%+equivalence gate unused. Six ranked unbuilt ideas in report; start none.|notes/INTERVAL_STOPPED_LAW_FLATNESS_20261101.md|
+
+NEXT: Develop certified later-digit count-reward aggregation for a=27,30 under the unchanged stopped source law.
+
+These arrived during delivery and were folded administratively without waiting or replay. Step822 remains PILOT_TOO_SLOW with no main/rebuild; primary-only counts are not independently validated. Step823 native aggregate/carry flatness remains UNKNOWN and its native aggregate stage was prospectively NOT_RUN.
+
 ### Folded lane handoffs — steps819 and820
 
 <!-- lane1-fold821 step819_IDEAS_ROWS.md -->

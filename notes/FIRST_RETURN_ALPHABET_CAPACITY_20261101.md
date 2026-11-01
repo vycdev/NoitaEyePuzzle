@@ -14,8 +14,10 @@ and all scientific implementations/report consumers were committed as
 scientific worker, one-thread environment, unchanged absolute boot754 bootstrap,
 non-login pipes and repository-local temporary/cache/output storage were used.
 Known step820 results were disclosed; this is its new alphabet-capacity question,
-not an independent red-team of all step820 science. No822/823 work was consulted
-or awaited.
+not an independent red-team of all step820 science. No822/823 science was
+consulted or awaited before this certificate. Their ready handoffs arrived in
+the delivery rebase and were folded administratively, preserving822's capped
+pilot/no main/rebuild and823's native aggregate UNKNOWN/NOT_RUN.
 
 ## The theorem and its quantifiers
 
@@ -208,6 +210,12 @@ claim remain unchanged. The normal map build passed (231nodes,7routes,
 budget passed. Results are recorded in DELIVERY_CHECKS.json; no unrelated
 experiment was replayed. AGENTS.md was not changed and no new completed section
 was added. Git operations use temporary low-thread/maintenance-off options.
+
+The first push was rejected because another lane had advanced origin/main.
+The required rebase and push succeeded. Original pre-outcome freeze e79c9a23
+became public commit3a9abd34; FREEZE_PROVENANCE.json preserves the original
+UTC/ID and verifies identical owned source blobs across the rebase. Delivery
+results were pushed as99f6edc3 before the final administrative handoff fold.
 
 ## Scope and ranked unbuilt follow-ups
 
