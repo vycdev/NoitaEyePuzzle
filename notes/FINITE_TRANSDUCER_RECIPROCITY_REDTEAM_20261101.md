@@ -235,3 +235,12 @@ Original delivery commit: **c7aad5008067b83128d8ef4ebafec2362a4c4cd8**,
 freeze blobs unchanged. Science/owned-child collection completed by20:19:26Z;
 all-stream own seal20:20:48Z. This early finish does not claim the three-hour
 window elapsed. The required reserve/preparation failures remain the final verdict.
+
+First push was rejected on origin's advance tob36093f4. Rebase maps original
+paper542144a3→dd628546, freeze06826d92→85faad18, deliveryc7aad500→dd08ca20.
+Git inferred a directory rename from the folded849handoff and suggested moving
+new upstream852/853pending files. Their original upstream paths were restored
+through Git's index, without opening/hashing their scientific contents; those
+handoffs remain unread/unfolded under the explicit no852/853science instruction.
+All18original freeze/bootstrap blobs still match, with zero scientific edits or
+reruns. Original UTC/raw commits/hashes remain pinned; the reserve failure stands.
