@@ -2,8 +2,16 @@
   "before_delivery_utc": "2026-11-01T23:47:24.526239+00:00",
   "delivery_commit": "recorded by Git history; post-rebase mapping may be appended without changing raw freeze",
   "final_audit_utc": "2026-11-01T23:53:10.888536+00:00",
+  "final_checks": {
+    "actual_input_access": false,
+    "artifact_budget": "PASS before delivery commit; repeated after rebase",
+    "final_disposition": "STOP_ACCOUNTING_PROOF_INCOMPLETE",
+    "scientific_source_pins": "PASS",
+    "whitespace": "PASS"
+  },
   "final_disposition": "STOP_ACCOUNTING_PROOF_INCOMPLETE",
   "frozen_scientific_files_edited": false,
+  "original_delivery_commit": "15bd40869b26b5f7cf93e740262001e9febd224a",
   "original_freeze_commit": "e476d9c2fd47fe36b977c4f9e65db84eaf77f210",
   "original_freeze_parent": "3ceefb7b55fa5ffddac5118113261833c43517f2",
   "post_outcome_admin_files": [
@@ -12,6 +20,17 @@
     "accounting_audit_METER.json"
   ],
   "raw_git": "3ceefb7b55fa5ffddac5118113261833c43517f2",
-  "rebase_events": [],
+  "rebase_events": [
+    {
+      "conflicts": false,
+      "old_delivery": "15bd4086",
+      "old_freeze": "e476d9c2fd47fe36b977c4f9e65db84eaf77f210",
+      "onto": "93bac599574f89b570082e3c5607cd402a8f1945",
+      "rebased_delivery_before_lineage_receipt": "88a350019b26b5f7cf93e740262001e9febd224a",
+      "rebased_freeze": "b13aad10dcedc5360eabc1d0524d7c1d3b22ce74",
+      "scientific_content_changed": false,
+      "utc": "2026-11-01T23:55:32.673014+00:00"
+    }
+  ],
   "scientific_sources_unchanged": true
 }
