@@ -204,3 +204,7 @@ bytes at that check; frozen source was already committed).
 Bulk stays ignored with [sizes/hashes](../results/permutation_frame_phase_contract_20261101/GENERATED_MANIFEST.json)
 and [regeneration instructions](../results/permutation_frame_phase_contract_20261101/REPRODUCE.md).
 Artifact check and low-thread commit/push finish delivery under the same cap.
+The first push was rejected by concurrent work; clean rebase changed the freeze
+commit to5b2615dc and delivery commit to0e088f66. All eight frozen files compare
+byte-identically to the original freeze, whose raw commit object and pins are
+preserved. [Rebase provenance](../results/permutation_frame_phase_contract_20261101/REBASE_PROVENANCE.json).
