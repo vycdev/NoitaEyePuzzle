@@ -20,3 +20,8 @@ import or observer/consumer reuse, no ignored844 bulk or other-clone access.
 All new full science, report parsing, final consumer and budgets will be frozen
 in Git before any outcomes. Preparation itself is charged by a conservative
 CPU/byte/label allowance in that protocol. No packages or external data needed.
+
+Before full freeze, one multi-file apply_patch was rejected atomically because
+its PROTOCOL text context did not match. No file from that patch was changed;
+the corrected patch applied before any execution. This is a retained textual
+preparation failure, not a scientific attempt or pilot result.

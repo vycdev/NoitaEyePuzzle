@@ -1,6 +1,25 @@
 """Independent law/configuration/word implementations; no historical imports."""
 from itertools import product, combinations
 from math import comb, factorial
+from functools import lru_cache
+
+SETUP_COORDINATES = 0
+
+
+@lru_cache(None)
+def tables(order):
+    global SETUP_COORDINATES
+    rows = {v: order[i+1:]+order[:i+1] for i, v in enumerate(order)}
+    inverse = {v: {label: offset for offset, label in enumerate(row)} for v, row in rows.items()}
+    SETUP_COORDINATES += 2*len(order)**2
+    return rows, inverse
+
+
+@lru_cache(None)
+def rank_table(order):
+    global SETUP_COORDINATES
+    SETUP_COORDINATES += len(order)
+    return {v:i for i,v in enumerate(order)}
 
 
 def config(n, a, forbidden, reset, order=None):
@@ -12,6 +31,8 @@ def config(n, a, forbidden, reset, order=None):
 def configs_a(scope):
     if scope == 'empty' or scope == 'copyonly':
         return []
+    if scope == 'zero':
+        return [config(3, 1, [0, 1, 2], None), config(3, 1, [0, 1], 2)]
     out = []
     for n in ([3] if scope == 'micro' else [3, 4, 5]):
         for bits in range(1 << n):
@@ -30,6 +51,8 @@ def configs_a(scope):
 def configs_b(scope):
     if scope in ('empty', 'copyonly'):
         return []
+    if scope == 'zero':
+        return [config(3, 1, [0, 1], 2), config(3, 1, [0, 1, 2], None)]
     out = []
     for n in ([3] if scope == 'micro' else [5, 4, 3]):
         for m in range(n, -1, -1):
@@ -69,7 +92,7 @@ def words_b(a, depth):
 def encode_a(c, source, entering=None, mode='lawful'):
     """Materialized rotated successor tables, without modular arithmetic."""
     order = c['order']
-    table = {v: order[i+1:] + order[:i+1] for i, v in enumerate(order)}
+    table = tables(tuple(order))[0]
     current = c['reset'] if entering is None else entering
     states, wire = [current], []
     for a in source:
@@ -82,7 +105,7 @@ def encode_a(c, source, entering=None, mode='lawful'):
 def encode_b(c, source, entering=None, mode='lawful'):
     """Cumulative rank arithmetic; no A table or A output reads."""
     order = c['order']
-    i = order.index(c['reset'] if entering is None else entering)
+    i = rank_table(tuple(order))[c['reset'] if entering is None else entering]
     states, wire = [order[i]], []
     for a in source:
         i = (i+a+(mode != 'current')) % len(order)
@@ -96,34 +119,28 @@ def inverse_a(c, wire, entering=None):
     previous = c['reset'] if entering is None else entering
     result = []
     for y in wire:
-        i = order.index(previous)
-        choices = (order[i+1:] + order[:i+1])[:c['A']]
-        if y not in choices:
+        offsets = tables(tuple(order))[1][previous]
+        offset = offsets.get(y, c['A'])
+        if offset >= c['A']:
             return None
-        result.append(choices.index(y))
+        result.append(offset)
         previous = y
     return result
 
 
 def inverse_b(c, wire, entering=None):
     order = c['order']
-    successor = dict(zip(order, order[1:]+order[:1]))
-    previous = c['reset'] if entering is None else entering
+    ranks = rank_table(tuple(order))
+    previous = ranks[c['reset'] if entering is None else entering]
     result = []
     for y in wire:
-        if y not in successor:
+        if y not in ranks:
             return None
-        current = previous
-        found = None
-        for step in range(1, c['A']+1):
-            current = successor[current]
-            if current == y:
-                found = step-1
-                break
-        if found is None:
+        displacement = (ranks[y]-previous) % len(order)
+        if not 1 <= displacement <= c['A']:
             return None
-        result.append(found)
-        previous = y
+        result.append(displacement-1)
+        previous = ranks[y]
     return result
 
 
