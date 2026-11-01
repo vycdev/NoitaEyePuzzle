@@ -208,7 +208,7 @@ or descendant is left running. Only own inherited timers were disabled;
 no other processes or system settings were changed.
 
 The [generated manifest](../results/fano_dual_deck_characters_20261101/GENERATED_MANIFEST.json)
-pins24,298,855 ignored bytes, including complete scientific/fault reports,
+pins24,376,529 ignored bytes, including complete scientific/fault reports,
 meters and the original freeze Git bundle/raw source blobs.
 [Reproduction](../results/fano_dual_deck_characters_20261101/REPRODUCE.md)
 gives exact original numerical commands and distinguishes reproduction from
