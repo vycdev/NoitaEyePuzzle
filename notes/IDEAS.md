@@ -1,4 +1,53 @@
-## Daily summary — November 1, 2026, step815
+## Daily summary — November 1, 2026, step818
+
+We independently checked a message encoder that uses shrinking intervals and prevents repeated neighboring labels.
+Two separately written programs agreed on every saved result for all the required made-up messages.
+The fault checks caught errors in the real summary and report path, including a report that hid an earlier error.
+The reliable prefix statement concerns every point in the current interval, while copied blocks can still produce different output lengths.
+No readable Eye text appeared, and the next proposed task is to identify when copied blocks emit equal numbers of labels.
+
+<!-- interval-encoder-redteam step818 -->
+## Step818 — independent interval construction and actual production path
+
+|Date / Tier / ID|Hypothesis and test|Result and scope|
+|---|---|---|
+|2026-11-01 / Tier1 /818-proof|Independently derive exact rational source/EOF refinement, half-open shortest-leftmost cylinder, exclusion inverse, carried concatenation and all-word proofs before old scientific code.|REPLICATION_COMPLETE scoped construction; point-common prefix and extension guarantee only. Density/future-code maximality excluded; copied binary block0 emits0versus1digits. Bound0<=m-(n+1)log82(q)<1+log82(2); EOF/law mismatch/delayed information separate. No flatness/mod101/transport theorem. [Report](INTERVAL_ENCODER_REDTEAM_20261101.md).|
+|2026-11-01 / Tier1 /818-controls|Git-freeze actual serializer/domain validator/summarizer/decision/renderer/parser/consumer before outcomes; all faults through that full-domain production path.|Sealfaabcfa2 at10:47:27UTC;20/20 planted faults detected,4/4 legal NO_CHANGE companions. Dropped-error and altered-report controls can leave primary REPLICATION_COMPLETE but actual independent consumer returns FAILED_CONTROL. Missing/duplicate rows checked against frozen domain; valid source mutation stays legal. Cold pilot3/3 faults; factor2forecast419.041303CPU<600. No repairs/reseal/late controls.|
+|2026-11-01 / Tier1 /818-finite|Unchanged complete domain and independently expressed Fraction versus integer-rank implementation; B seals empty rebuild before opening A.|907sources/2721named rows/589833within-alphabet/name pairs;0collisions/proper prefixes/missing/capped rows. All3165404catalogue/summary/decision/report bytes equal;10170labels,5613pre-EOF/4557flush,643max bits. Known replication counts,0new negative coverage; NOTHING for Eye evidence.|
+|2026-11-01 / Tier1 /818-historical|After owned seal, compare exact816 implementation pins and full historical row projection/decision/report; no adapter independence credit.|0historical discrepancies;2721rows/all22869prefix records checked,18source/bulk pins. Old rawA/B bytes match;816 CONTROL_ORDER_MISSED and withdrawn density proof preserved.817 rests,882 NOT_READY. No819/820 science consumed.|
+|2026-11-01 / Tier1 /818-runtime|One serial scientific worker, one-thread libraries, boot754/own-handle forwarding and inclusive CPU/label budget.|8/8supervised own children collected,0stalls/relaunches;1production attempt,0scientific repairs.81619emitted labels<86748analytic bound<100000;131.629551inclusiveCPU withtails,221.629551conservative incl30preparation+60delivery<600. No Eye input/text/fit, family points, actual bits or recovery credit;98%+proven-equivalence gate unchanged and unused.|
+|2026-11-01 / Tier1 /818-U1|Derive exact endpoint conditions for copied-block output-length equality.|UNBUILT rank1;45min; theory only, retain legal0-versus1 witness.|
+|2026-11-01 / Tier1 /818-U2|Characterize point-common versus canonical-future-code prefixes.|UNBUILT rank2;45min; no density assumption or Eye score.|
+|2026-11-01 / Tier1 /818-U3|Prove or refute a bounded-delay variant under an explicitly fixed source law.|UNBUILT rank3;45min; charge termination/framing.|
+|2026-11-01 / Tier1 /818-U4|Generalize shortest-cylinder overhead to positive rational source/EOF probabilities.|UNBUILT rank4;45min; proof first, no fitting.|
+|2026-11-01 / Tier1 /818-U5|Design independently checkable canonicality/containment certificates.|UNBUILT rank5;30min; no formal-proof claim for this audit.|
+|2026-11-01 / Tier1 /818-U6|Derive the exact stopped-law digit distribution before a flatness prediction.|UNBUILT rank6;60min; no histogram fitting or actual input.|
+
+### Folded lane handoffs — steps816 and817
+
+|Tier / step|Hypothesis or obligation|Frozen check|Result and scope|Receipt|
+|---|---|---|---|---|
+|1 /816|M43-02 can become an exact terminating forbidden-repeat interval encoder.|Uniform rational source+EOF; shortest contained base82 cylinder; causal common-prefix emission; reversible exclusion ranks.|ENCODER_COMPLETE construction: universal finite termination/injection/prefix-free inverse under unbounded exact arithmetic; known alphabet/order, no body length. Reset boundaries may double; carried-register concatenation forbids them.|[Report](TERMINATING_INTERVAL_ENCODER_20261101.md)|
+|1 /816|Independent implementations and report path validate the complete frozen domain.|907words/2721names,22fixture-control faults, whole-domain pilot, independent empty-storage rebuild.|CONTROL_ORDER_MISSED: fixture controls use a different decision/report path from production. Raw observations:589833pairs,0collisions/proper prefixes;4206140bytes equal;10170labels/catalogue,max643bits. No complete controlled-protocol claim. The extra density/future-code-maximality proof was withdrawn; only the every-point prefix guarantee survives.|[Final audit](../results/terminating_interval_encoder_20261101/AUDIT_FINAL.json)|
+|1 /816|Copied plaintext blocks automatically transport by a label bijection.|Binary block0 at reset versus after0000.|FALSE for this encoder:0versus1new digits. Flatness for the actual stopped law and mod101 remain unexplained; no Eye evidence, family weight or gate credit.|[Contract](../results/terminating_interval_encoder_20261101/PROTOCOL.md)|
+|1 /817-contract|Does the exact emit-before-update onto two-class shared-shuffle family force a new equality/isomorph feature under equal class histories or one class-changing fork plus common suffix?|Arbitrary legal keys; exact no-double iff S_c(R)∩R_c=∅, nonempty iff N≥A+max(n0,n1); all readers/classes/shuffles/reset-label bits charged nominally, only proved symmetries used. Native83/A27,30 constructive keys for every onto g give both full-isomorph outcomes for the same declared source pair.|NO_NONTRIVIAL_PREDICTION_READY scoped to H1/H2/H3/features/schemas; SOURCE_CONDITIONAL_ONLY old198 suffix law; COUNTEREXAMPLE to stronger claims, no global no-invariant theorem. Historical36-symbol tables do not establish EN/FI partition.|[Report](SHARED_CLASS_PREDICTION_CONTRACT_20261101.md)|
+|1 /817-finite|Complete bounded corroboration without favorable sampled keys.|All3456 N4/A2 keys,702 schemaII pairs/key=2426112 exact; suffix iso2426112, fork+suffix iso2090880/noniso335232. N4 schemaI structurally empty. N5 complete1421660160 evaluations NOT_RUN prospectively. All33626730 semantic/544938 report/120996 source bytes identical after empty direct-deck reconstruction seals.|Deterministic census only, no power/family probability/exclusion. Retains all traces/outcomes;0missing/capped/failures.|Same817 report.|
+|1 /817-controls|Prospective complete source/key→trace→decoder→authenticator→JSON/report/parser→separate-validator route.|Commit93c82a95 before outcomes;32 expected control routes,0late. Pilot12keys/8424pairs:7088 changed semantic cases,7088 final FAILED_CONTROL detections; factor2forecast318.998133CPU<600. Six/six supervised own children collected,0stalls/relaunches;61.341253CPU measured,99.341253 conservative inclauxiliary.|PASS; stored deck-state differences count. Redundant check NO_CHANGE. No Eye input/text/fit, upstream/old solver/ignored data, new source population, null chain, odds, points, recovered bits or recovery credit.882 NOT_READY;803/805/810/814 CLOSED; track rests pending a substantive source premise.|Same817 report.|
+
+Step816's construction is exact under the corrected proof, while its reporting-control protocol failure and proof withdrawal remain historical facts.
+Step817 rests: no newly ready key-uniform prediction was found for its stated schemas/features, and882 remains NOT_READY.
+The pending notes have been folded here without regrading either run.
+
+|Unbuilt rank / step817|Agent-only follow-up|Scope / estimate|
+|---|---|---|
+|1|Audit independent justification for one source law and positive-support matched alternative.|Prerequisite new premise;45min;no draws/chain.|
+|2|Prove copied-block preservation and whole-event positive support for that alternative.|Conditional on rank1;45min.|
+|3|Seek a uniform obligation from multiple authenticated distinct continuations.|Conditional new source premise;60min;no annotation-line extension.|
+|4|Characterize joint position/label/class stabilizers and identifiable functionals.|Theory only;45min;no recovery solver.|
+|5|Derive whole-rule error/power under the justified contrast's exact key quantifier.|Conditional on a contrast;60min;before sampling.|
+|6|Independently audit native constructive witnesses and quantifier boundaries.|Agent-only proof review;20min;no new cohort.|
+
+### Earlier same-day summary — step815
 
 We independently checked when a reversible machine can lose an observable difference between two histories.
 The proof held for finite machines with every input allowed, and a complete small catalogue agreed with two separately written calculation methods.
