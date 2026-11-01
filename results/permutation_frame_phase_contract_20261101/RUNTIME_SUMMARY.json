@@ -1,0 +1,140 @@
+{
+  "administration_cpu_s": 0.81692,
+  "administration_records": [
+    {
+      "inclusive_cpu_s": 0.167199,
+      "mode": "stop",
+      "utc": "2026-11-01T11:35:49.976168+00:00"
+    },
+    {
+      "inclusive_cpu_s": 0.137656,
+      "mode": "manifest",
+      "utc": "2026-11-01T11:38:52.131693+00:00"
+    },
+    {
+      "inclusive_cpu_s": 0.512065,
+      "mode": "check",
+      "utc": "2026-11-01T11:39:00.109349+00:00"
+    }
+  ],
+  "charged_cpu_s": 253.837727,
+  "collected_children": 4,
+  "launch_tail_allowance_s": 14,
+  "measured_cpu_s": 119.837727,
+  "no_process_inventory": true,
+  "owned_children": 4,
+  "preparation_delivery_allowance_s": 120,
+  "relaunches": 0,
+  "runtime_records": [
+    {
+      "children_cpu_s": 0.10435999999999998,
+      "end_utc": "2026-11-01T11:32:13.360657+00:00",
+      "forwarded": 1,
+      "inclusive_cpu_s": 0.255065,
+      "label": "interruption",
+      "mode": "interrupt",
+      "owned": [
+        {
+          "attempt": 0,
+          "child_cpu_s": 0.10435999999999998,
+          "collected": true,
+          "entry": true,
+          "log": "generated/interruption.attempt0.log",
+          "pid_owned_handle_only": 43779,
+          "ready": true,
+          "returncode": -15,
+          "startup_stall": false,
+          "wall_s": 0.11308329179883003
+        }
+      ],
+      "relaunches": 0,
+      "start_utc": "2026-11-01T11:32:13.246926+00:00",
+      "supervisor_self_cpu_s": 0.150705,
+      "worker_descendants_by_construction": 0
+    },
+    {
+      "children_cpu_s": 0.245622,
+      "end_utc": "2026-11-01T11:32:22.574304+00:00",
+      "forwarded": 0,
+      "inclusive_cpu_s": 0.397005,
+      "label": "controls",
+      "mode": "controls",
+      "owned": [
+        {
+          "attempt": 0,
+          "child_cpu_s": 0.245622,
+          "collected": true,
+          "entry": true,
+          "log": "generated/controls.attempt0.log",
+          "pid_owned_handle_only": 43801,
+          "ready": false,
+          "returncode": 0,
+          "startup_stall": false,
+          "wall_s": 0.3790982498321682
+        }
+      ],
+      "relaunches": 0,
+      "start_utc": "2026-11-01T11:32:22.194549+00:00",
+      "supervisor_self_cpu_s": 0.151383,
+      "worker_descendants_by_construction": 0
+    },
+    {
+      "children_cpu_s": 0.658747,
+      "end_utc": "2026-11-01T11:32:28.084868+00:00",
+      "forwarded": 0,
+      "inclusive_cpu_s": 0.779327,
+      "label": "pilot_a",
+      "mode": "a",
+      "owned": [
+        {
+          "attempt": 0,
+          "child_cpu_s": 0.658747,
+          "collected": true,
+          "entry": true,
+          "log": "generated/pilot_a.attempt0.log",
+          "pid_owned_handle_only": 43817,
+          "ready": false,
+          "returncode": 0,
+          "startup_stall": false,
+          "wall_s": 0.6758867499884218
+        }
+      ],
+      "relaunches": 0,
+      "start_utc": "2026-11-01T11:32:27.408387+00:00",
+      "supervisor_self_cpu_s": 0.12057999999999999,
+      "worker_descendants_by_construction": 0
+    },
+    {
+      "children_cpu_s": 117.431044,
+      "end_utc": "2026-11-01T11:34:33.135453+00:00",
+      "forwarded": 0,
+      "inclusive_cpu_s": 117.58941,
+      "label": "pilot_b",
+      "mode": "b",
+      "owned": [
+        {
+          "attempt": 0,
+          "child_cpu_s": 117.431044,
+          "collected": true,
+          "entry": true,
+          "log": "generated/pilot_b.attempt0.log",
+          "pid_owned_handle_only": 43839,
+          "ready": false,
+          "returncode": -9,
+          "startup_stall": false,
+          "wall_s": 120.42482895799913
+        }
+      ],
+      "relaunches": 0,
+      "start_utc": "2026-11-01T11:32:32.709274+00:00",
+      "supervisor_self_cpu_s": 0.158366,
+      "worker_descendants_by_construction": 0
+    }
+  ],
+  "scientific_repairs_after_freeze": 0,
+  "startup_stalls": 0,
+  "status": "PILOT_TOO_SLOW",
+  "supervised_cpu_s": 119.020807,
+  "utc": "2026-11-01T11:39:00.110431+00:00",
+  "worker_descendants_by_construction": 0
+}
