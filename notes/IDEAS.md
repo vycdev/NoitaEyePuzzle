@@ -1,4 +1,26 @@
-## Daily summary — November 1, 2026, step821
+## Daily summary — November 1, 2026, step824
+
+We proved that a forbidden-repeat register remembers its incoming label only while every digit remains the same, and the first changed digit makes the later paths agree.
+The starting label can change complete body counts by at most one count moved between two neighboring labels, even when many early output positions differ.
+Under the unchanged stopped source law, the total expected count effect of initialization stays bounded for any number of bodies, and the register has a unique stationary distribution.
+Four complete made-up catalogues matched across both implementations, all sixteen planted control faults were caught, and native stationary reward flatness and physical histogram concentration remain unknown.
+No readable Eye text appeared, and no Eye input or recovery method was used.
+
+<!-- interval-register-memory step824 -->
+## Step824 — exact register memory and bounded carried initialization rewards
+
+|Date / Tier / ID|Hypothesis and test|Result and scope|
+|---|---|---|
+|2026-11-01 / Tier1 /824-theorem|Characterize exactly which digit bodies retain an incoming forbidden-repeat register and which rewards depend on it.|REGISTER_MEMORY_THEOREM for all N>=3/lengths: empty identity, nonempty retains iff constant; first changed digit synchronizes. Only odd maximal initial runs affect complete counts, by one adjacent-label transfer;L1<=2. State synchronization does not imply uniform rewards, plaintext erasure or arbitrary copied-source transport. [Report](INTERVAL_REGISTER_MEMORY_20261101.md).|
+|2026-11-01 / Tier1 /824-carried|Reduce whole-body carried K/G without independent-digit substitution.|CARRIED_REWARD_REDUCTION: O(N) c-odd/c-even/h/v/H statistics, adjacent eigenvalues beta=c-even-c-odd; prefix-free source codes give at most1constant-code source word/digit and abs(beta)<=1/(a+1). Unique stationary state, TV<=q^(1-B), exact finite-B expected-count contrast; initialization L1<=2q/(q-1), Linfinity<=q/(q-1) independent B. Native stationary reward flatness and physical histogram UNKNOWN;H/h/v unevaluated,823native aggregate NOT_RUN.|
+|2026-11-01 / Tier1 /824-finite|Complete frozen universal/stopped domains, every incoming register, exact infinite tails.|17683rows/catalogue:8470universal N3/4/5 lengths0..5,8549weighted N83 a2/0..5+a3/0..3,664recipe rows.1903cases:4empty/64retaining/1835forgetting/1514reward-dependent. R64/729,81/256;T64/81,81/32;all finite sums unnormalized,EOF included;small-a not native27/30.|
+|2026-11-01 / Tier1 /824-controls|Freeze both implementations and real complete report/parser/consumer before outcomes.|Original d4a25e5e at12:19:21UTC;16faults rejected+baseline/2legal companions PASS before pilot. Factorization/flatness semantic integrations disclosed;algebraic sensitivity is not population power. Cold full pilot4false claims rejected,10.622843CPU,206.616169factor2inclusive forecast<600. No repair/regrading/reseal.|
+|2026-11-01 / Tier1 /824-rebuild|Independent explicit allowed-label observer rebuilds full physical rows, weights and semantic/report streams in empty storage before opening A.|Four full catalogues only;main A/B all3752849semantic/report bytes equal,consumer PASS,4cold faults repeated.0failed/missing/capped/rejected production rows. Bulk15011396ignoredbytes with size/hash/regeneration manifest.|
+|2026-11-01 / Tier1 /824-runtime|Inclusive CPU/physical-row caps and own-handle collection.|82528physical rows<90000prospective bound<100000cap;24.555292supervisedCPU+60prep+90delivery=174.555292conservativeCPU<600.8/8own science workers collected incl expectedSIGTERM;0stalls/relaunches/helpers. No Eye read/hash/reconstruction/fit/text, family points, actual bits or recovery credit;gate unchanged/unused.821capped42..52,822PILOT_TOO_SLOW,823nativeNOT_RUN preserved.|
+
+Six ranked follow-ups remain UNBUILT in the report; none started. NEXT: Derive certified source-prefix aggregation of native reference rewards H, retaining whole-body correlations and a proof-first resource forecast.
+
+### Earlier daily summary — step821
 
 We proved when a fixed set of arithmetic steps can be decoded one letter at a time after hidden positions are skipped.
 The certified set has forty-two steps, enough for either a twenty-seven-letter or a thirty-letter alphabet, while the exact largest size remains between forty-two and fifty-two.
