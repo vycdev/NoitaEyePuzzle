@@ -16,8 +16,13 @@ m45_root=/Users/vycdev/code/NoitaEyePuzzle-lane3/results/marathon45_20261101
 m45_replay="$m45_root/generated/replay_YYYYMMDDTHHMMSS"
 mkdir -p "$m45_replay/code/generated/tmp" "$m45_replay/code/generated/cache"
 cp "$m45_root/science.py" "$m45_replay/code/science.py"
-git -c gc.auto=0 -c maintenance.auto=false show 65d0ef328318de2a2f798c8bc70c727924e67348:results/marathon45_20261101/science.py > "$m45_replay/code/science_original.py"
+m45_original_freeze=$(git log --format=%H --fixed-strings --grep='Freeze Marathon45 causal-key and stationary-current screens before outcomes' -1)
+git -c gc.auto=0 -c maintenance.auto=false show "$m45_original_freeze":results/marathon45_20261101/science.py > "$m45_replay/code/science_original.py"
 ```
+
+The subject lookup finds the byte-identical reachable freeze after rebase;
+REBASE_RECEIPT records original-to-reachable IDs. Original IDs/UTC/raw commit
+objects and source-blob hashes remain pinned, rather than silently replaced.
 
 Every worker is invoked serially, as an awaited owned child, with this exact
 unchanged absolute bootstrap; no login shell, no inherited alarm, one-thread
