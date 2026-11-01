@@ -1,9 +1,9 @@
 # Noita Eye Messages
 
-**Unsolved; no readable Eye text or key recovered.** [Step805](notes/NATIVE_SEGMENTATION_REDTEAM_20261101.md) independently confirms the native fixed-graph segmentation witness: two synthetic length88 pairs have the same entire named position graph, while raw windows change3→4 and exact raw closure walks0→1.
+**Unsolved; no readable Eye text or key recovered.** [Step808](notes/INDEXED_VALIDATOR_REDTEAM_20261101.md) stopped independent validator certification because the permitted metadata lacks recipes or frozen input pins for sixteen required adversarial cases.
 
-**REPLICATION_COMPLETE.** All8,836 tiny pairs and both native pairs pass a separate empty-storage rebuild and historical comparison with zero disagreements. The independent observer and output seals preceded historical implementation access. This completes the current independent cadence;799/802 retain their ordering failures. The result gives no changed Boolean card, family information, positive-support null, key bits or recovery credit.
+**INPUT_LIMITED/INCOMPLETE.** All twenty-eight supplied files exist at their expected sizes, but no scientific case, pilot, rebuild or historical comparison ran. An independent design was sealed; historical807 scientific material remains unopened. The full indexed complexity claim remains unverified, and earlier failures and census restrictions stay in force.
 
-See the [ledger](notes/IDEAS.md), [research map](research-map.html) and unchanged [98% plus proven-equivalence gate](AGENTS.md).
+See the [ledger](notes/IDEAS.md), [research map](research-map.html), prior [step805 replication](notes/NATIVE_SEGMENTATION_REDTEAM_20261101.md), and unchanged [98% plus proven-equivalence gate](AGENTS.md).
 
-Next: Prove whether conflict-position pairs plus source-repeat and literal masks reconstruct native maximal windows without full symbol names.
+Next: Publish exact adversarial recipes or input pins before a fresh independent certification run.

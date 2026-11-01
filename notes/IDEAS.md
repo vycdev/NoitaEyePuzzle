@@ -1,3 +1,11 @@
+## Daily summary — November 1, 2026, step808
+
+The independent indexed-validator audit stopped because the allowed metadata does not describe the sixteen required adversarial cases.
+The twenty-eight supplied files are present at their expected sizes, but no scientific case was evaluated.
+An independent design and control plan were sealed, while the historical implementation and scientific results stayed unopened.
+No readable Eye text, new cipher signal, or recovery credit appeared, and earlier failures remain preserved in the ledger.
+The next task is to supply exact adversarial recipes or input pins before authorizing a fresh independent audit.
+
 On November 1, no readable Eye text appeared, and the puzzle remains unsolved.
 An independent program confirmed that two made-up message pairs can share the same full position graph while their matching blocks split differently.
 All 8,836 small cases and both full-size examples passed a separate rebuild and comparison with the older program.
@@ -18655,3 +18663,25 @@ A complete suffix/LCP indexed known-byte validator is proved with explicit candi
 |1|807-costs-preservation|Actual index comparisons/candidates/emissions and full output; own-handle runtime|Forecast below600CPU with factor2; all scientific workers collected; inherited hashes unchanged. No census/source population, Eye bytes, gate/family/key-bit/recovery credit.|results/indexed_residual_verifier_20261101/COUNTERS.json; RUNTIME.json; PRESERVATION.json|
 
 NEXT: Independently repeat the indexed validator on the same frozen synthetic domain with coherent omission and eligible left-maximality controls isolated before the pilot.
+
+
+<!-- verbatim pending fold: step806_IDEAS_ROWS.md -->
+The original generator's positive-support rule was independently derived and matched the historical source relation on all frozen checks, but the overall run is FAILED_CONTROL because unused helper definitions were displayed after the independent seal. All39 rebuilt artifacts match exactly; no Eye input was used, no readable Eye text appeared, and no recovery credit follows.
+
+|ID / Tier|Question / method|Result / limits|Receipt|
+|---|---|---|---|
+|806-boundary / Tier1|Generator-only params/lcp/tree/source AST boundary before independent seal; exact manifest pins and denials|Pre-seal clean,3 pre-seal/3 post-seal denials; whole-task FAILED_CONTROL for overbroad first post-seal source_bounds function selection, never executed; no CONTROL_ORDER_MISSED|results/source_support_firewall_20261101/INDEPENDENT_SEAL.json; FINAL_LABEL.json|
+|806-proof / Tier1|Both-direction last-writer/latent-injection/noise elimination, full motifs/edits; historical source constraints and exact positivity|Qualified SOURCE_SUPPORT_EQUIVALENCE in actual valid small-N domain N6–9/11–18,A3..floor(N/2);46 legal records/3 invalidN10 geometries; no N83/compiler/mechanics claim or795/802 regrade|notes/SOURCE_SUPPORT_FIREWALL_20261101.md; results/source_support_firewall_20261101/COMPARISON_PROOF.md|
+|806-controls / Tier1|Actual constructor/member/source constraints/probability/JSON/finalizer/renderer/parser/separate validator before pilot|12fixtures/1842symbols,8admit/4zero,2637variables/4542constraints; source=False12admit;4692local rows;9applicable faults detected, isolated prefix deletion redundant;9labels actual counts|results/source_support_firewall_20261101/PREPILOT_CONTROLS.json; PILOT.json|
+|806-rebuild / Tier1|Empty owned storage, separate reverse-lineage elimination and literal replay|39files byte identical; main4.282CPU/rebuild10.041CPU seconds; all own children collected, historical pins and seals preserved;0historical faults,0Eye/recovery/family credit|results/source_support_firewall_20261101/FINAL_LABEL.json; RUNTIME.jsonl|
+
+NEXT: Repeat the source-only audit in a fresh executor with exact pre- and post-seal function allowlists, preserving806's qualified mathematical result.
+
+
+## Step808 — indexed validator independent red-team, November 1, 2026
+
+|ID|Hypothesis|Expected observation|Test|Result|Numerical line|
+|---|---|---|---|---|---|
+|808|The complete indexed passage validator can be independently certified on its exact frozen synthetic domain.|Every required recipe is available before control rehearsal and outcomes, followed by isolated controls, two passes and a complete historical comparison.|Metadata-only exact-path audit, independent untested algorithm/oracle/cost/control design seal, and owned-child interruption/collection rehearsal.|UNCLEAR — INPUT_LIMITED/INCOMPLETE; PROOF_PARTIAL; no scientific implementation/output certification or cadence credit.|28/28 supplied files present at expected sizes;0/16 adversarial recipes/pins specified;0/23,814 binary evaluations;0 pilot/main/rebuild/comparisons;0.404418 supervised preparation CPU seconds.|
+
+[Step808 report](INDEXED_VALIDATOR_REDTEAM_20261101.md) preserves the exact blocker and five ranked unbuilt follow-ups. The required16 adversarial cases cannot be reconstructed from count16, sizes48/192 and settingsL24,s0/3. No replacement, hidden807 access or late exemption occurred. The proposed bound still requires candidate/provenance accounting; expanded edges/output can be quadratic and the independent oracle has a separate cost. UNKNOWN_RESIDUAL stays incomplete;807 is not retrospectively repaired and798 census remains unauthorized. No readable Eye text, family points, recovered bits or recovery credit.
