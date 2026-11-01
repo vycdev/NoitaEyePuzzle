@@ -1,10 +1,30 @@
-## Daily summary — November 1, 2026 (UTC), step857
+## Daily summary — November 1, 2026 (UTC), step860
 
-We independently proved when an additive encoder and a state-dependent source permutation give exactly the same probabilities for every possible output message.
-Both implementations agreed on all 624 prescribed examples, and eight lawful controls, eighteen deliberate faults and two complete physical mutants behaved as required.
-The final audit found an extra report-reading pass missing from one frozen component budget, so both numerical main runs are preserved as useful partial work and this review does not renew the research schedule.
-All nine supervised children were collected, the conservative CPU charge is 620 seconds, and the earlier failures in steps851,854 and856 remain unchanged.
-We folded only the committed handoffs from steps855 and856, preserved their original text and provenance, and did not access Eye data or find readable Eye text.
+We independently confirmed that a message can be decoded from its beginning even when no fixed local output window can reveal the original letter.
+Two implementations and a separate checker agreed on all 140 prescribed examples, and all 21 controls and both complete physical mutants behaved as expected.
+Both main runs matched exactly, but an early batch exceeded the limit on simultaneous administrative calls, so this work does not qualify as a completed independent review.
+We preserved earlier failures, folded only the two authorized committed handoffs with their original provenance, and kept the research schedule unchanged.
+No Eye data was accessed or readable Eye text found; work on this local decoding question now rests while the next proposed task develops a distinct deck construction.
+
+<!-- step860 local-inverse-obstruction-redteam -->
+## Step860 — universal local decoding obstruction verified; administrative resource violation
+
+Planner remains **COMPLETED852 / NEXT_DUE857**, overdue. Status **USEFUL_PARTIAL_ADMINISTRATIVE_RESOURCE_RULE_VIOLATION**: six concurrent initial read-only administrative calls exceeded two, and initial results filename discovery was broader than the exact allowlist. All scientific stages executed successfully, but numerical/parser success does not confer whole-contract completion or cadence. No repair, reseal, rerun or follow-up is started.
+
+|Date / Tier / ID|Question and frozen method|Result and evidence|Scope and decision|
+|---|---|---|---|
+|2026-11-01 /Tier1 /860-proof /new1072 /852-S2-R1|Independent all-source DIFF inverse, no-double proof and bounded two-sided output-window obstruction before852details.|Freeze7c88a6cb at22:37:35.834329Z,621.834329s after22:27:14Zstart. h greedy digits sum N followed by arbitrary K zeros: equal clock/interior wire windows but source difference NmodA. Positive lookahead, equal length and EOF addressed; A-divides-N clock-local formula on paper only. [Report](LOCAL_INVERSE_OBSTRUCTION_REDTEAM_20261101.md).|Concrete exact-solver consumer must carry source state or justify extra interface/source information. No Eye likelihood/source prior or boundary screen.|
+|2026-11-01 /Tier1 /860-consumer|Chronological A/prefix-sum B/literal independent C; actual physical output -> original inverse/replay -> observer -> complete report -> entire parser -> C.|Each140rows/468events/12epsilon; all6DIFF collisions and6DIRECT separations,140inverses/replays,zero doubles.21controls pass,18semantic/incomplete+3syntax-only;13full fixed control catalogues paid. Six planned catalogues840rows/2808events/72epsilon.|Shared literal recipes/schema/parser/report assembly,one author and known expectations disclosed; B/C import no A kernel. No candidate/source grammar/unknown-key search.|
+|2026-11-01 /Tier1 /860-mutants-main|Two full physical mutants with ORIGINAL inverse/source/replay expectations, both names and all three cells.|M1:26bad/114unchangedrows,84wrong source events,94action/90coordinate/90label errors. M2:64bad/76unchanged,234source/action/226coordinate/226label errors. All12epsilon retained each,zero doubles. Both cold/main A/B seven streams225606bytes/side match whole-byte AND semantics, B absent-storage seals before comparison.|Original-source replay fails26/64rows while recovered-wrong-source replay passes; replay alone insufficient. No statistical/passive discrimination.|
+|2026-11-01 /Tier1 /860-budget-runtime|Six actual+EIGHT additional unused equivalents before science; four spent+TWICE two remaining+eight unused+all fixed before main.|1110initial/1140premain/990final conservative inclusiveCPU, below1200.149644instrumentedocc/41511114coord/13995045scalar/21411028bytes; full final conservative410000occ/65.4Mcoord/77Mscalar/220MB.10/10owned children collected incl probe-15;3.159976childCPU/.241898supervisorCPU. No scientific failure or unrun stage.|All component caps retained. Byte counter coalesces read/hash; explicit separate-pass literal bound2793880<ORIGINAL3M was within prepaid full allowance; no cap expansion/refund. Initial six-call administrative resource violation withholds whole-contract/cadence credit.|
+|2026-11-01 /Tier1 /860-history|Only after own22:37:46.719631 numerical seal read852named proof/note/compact receipts; no historical kernels or ignored bulk.|90/90normalized fields agree,zero discrepancies. Different schemas225606vs85905S2bytes and source-event84/234vs source-row26/64units retained.852diagnostic6.4M/640MB versus original6M/600MB BEFORE-main audit qualification unchanged.|Preserve838/845partial,857third-parser-bound partial,856/859required-control failures. No861/862read/dependency/await.98%+equivalence unchanged/unused; no Eye/private/historical-answer access,weights/bits/source prior/Tier2/recovery/cadence credit.|
+|2026-11-01 /Tier1 /860-housekeeping|Fold ONLY committed858/859verbatim with SHA256/blob/last-source-commit provenance,delete only those pending files; qualify858worker shorthand from committed44e2490e.|858catalogue-only2<6novelty shortfall remains unstarted; its initial THREE simultaneous admin calls exceeded two, distinct from our SIX.859first-lawful-control undefined accounting variable remains failed,0/19faults and416pilot/mutants/mains unrun. Other prior folds not repeated.|Five-sentence brief,short README,existing map history and required checks; AGENTSunchanged. DIFF/local-inversion work rests absent a NEW concrete consumer.|
+|860-U1 /unstarted rank1|Develop858Fano point/line character counterexample into a complete budgeted83-label deck proof/control protocol.|UNSTARTED.|Single proposed next task; no extension or scientific launch here.|
+|860-U2 /unstarted rank2|Specify858legal physical-site swap connectivity invariant/path certificate before enumeration.|UNSTARTED.|New direction required.|
+|860-U3 /unstarted rank3|Name an existing deck solver consumer of character-only versus ordered observations.|UNSTARTED.|Audit a concrete interface before general work.|
+|860-U4 /unstarted rank4|Audit nilpotent transitive83-site novelty against the prime observable-register theorem.|UNSTARTED.|No newness claim from a renamed premise.|
+|860-U5 /unstarted rank5|Audit positive source relations for exact overlap and a fully funded literal domain.|UNSTARTED.|No reduced-domain rescue or decoder rebuild.|
+|860-U6 /unstarted rank6|Revisit source-state substring interfaces only for a NEW named consumer that changes a decision.|UNSTARTED; rest otherwise.|No third856/859decoder retry.|
 
 <!-- step857 passive-additive-membership-redteam -->
 ## Step857 — independent passive limitation; required parser-bound failure after numerical main
@@ -19814,3 +19834,53 @@ The DIFF substring decoder now has an exact conditional candidate-set proof for 
 |Tier1 /856 NEXT, unstarted|Independent fault-aware producer/consumer repair under NEW direction and freeze, then unchanged416-query protocol.|UNSTARTED; preserve this failed freeze, pay all pilots/physical sensitivity/full comparisons and inclusive reserves. Five further ranked follow-ups in report; start none. Further local-inverse refinements rest without a concrete source/interface consumer.|
 ```
 <!-- step857 verbatim-handoff856 end -->
+
+
+## Step860 fold of committed step858 handoff — verbatim
+
+Original source `notes/pending/step858_IDEAS_ROWS.md`, SHA256 `4378e343d11694bdca27008cb804824e83a6d7e87118ea8e100f80d11c5af36a`, Git blob `4780cfe85d87ba586b6429624e19dce22b6a5f93`, last source commit `f270a5149cedc2268be8bedb0c40a0f3bf4523f4`. The following source bytes are retained verbatim, including historical relative links and qualifications.
+
+Marathon49 ranked twelve proposals, but only two were defensibly new, below the required six, so the owner-mandated catalogue-only partial applied and all twelve ideas remain unstarted. No scientific screen or Eye access occurred, no readable Eye text appeared, and completed852/nextdue857 remains unchanged.
+
+|Tier/date/row|Question and nearest exact prior|Result and scope|
+|---|---|---|
+|Tier1/2026-11-01/858-M49-PC1 NEW|Can Fano point/plane83-site deck actions share the whole word fixed-point character without a simultaneous naming? Nearest371 ordered functional;DECK_DISCREPANCY;496.|UNSTARTED rank1;728 proposed base rows,168 matrices/2representations/2names plus56 fixtures;55min,p.65,score.709091. Candidate supplied inverse/no-double proof only; no complete control/report/C/budget or physical result.|
+|Tier1/2026-11-01/858-M49-MB1 NEW|Is the legal fixed-action key space connected by legal physical-site swaps? Nearest179 functional freedom/direct and composed propagators.|UNSTARTED rank2;N3–6/A2,870 permutations,<=13050 edge candidates,45min,p.60,score.8. Structural topology question; no solver tuning, mixing or recovery claim.|
+|Tier1/2026-11-01/858-M49-FG1 UNRESOLVED|Nilpotent transitive83-site subgroup obstruction; nearest496 prime observable-register theorem.|UNSTARTED rank3;<=56 proposed rows;35min,p.70,score1.2. Different site-group premise not enough to claim newness or another ADD/PERM screen.|
+|Tier1/2026-11-01/858-M49-UA1 UNRESOLVED|Distinct letter actions versus equal-length positive source relations; nearest496 collision and finite-program/periodic work.|UNSTARTED rank4;full proposed tiny menu1224>1000 rows;no domain reduction or run.30min,p.60,score1.2.|
+|Tier1/2026-11-01/858-M49-FG2 UNRESOLVED|Exact83-site projective geometry without puncture; nearestIM12-O2/IM7-G02/M44.|UNSTARTED rank5;<=166 integer rows;15min,p.80,score3.2;possible old dimension/puncture restatement,0newness credit.|
+|Tier1/2026-11-01/858-M49-EXTENSIONS|PC2 fixed-point run law;PC3 factorial deck memory;MB2 basis exchange;MB3 reader designs;FG3 triangular coordinates;UA2 right-action equivariance;UA3 query membership.|All7 UNSTARTED,rank6–12. Nearest371;DECK_DISCREPANCY+179;M43/M44/move-pool;M44/RING_COVERAGE;IM18-NH+496;IP198/classifier;M9/852/855 respectively. No renamed primitive/new coverage. FG3's proposed1050path rows exceed1000.|
+|Tier1/2026-11-01/858-M49-GATE|Twelve proposals/four one-executor perspectives;2NEW/3UNRESOLVED/7EXTENSION.|CATALOGUE_ONLY_PARTIAL_NEWNESS_SHORTFALL:2<6;even all unresolved promotions yield5<6.0selected/0completed screens/0physical pilots/0full mutants/0main. Scientific freeze and six+eight/16-equivalent accounting NOT_REACHED, not passed with zero rows.|
+|Tier1/2026-11-01/858-M49-PRESERVE|One serial worker, unchanged754bootstrap, exact-owner Python, owned SIGTERM/collection, bounded administrative audit.|No Eye/private/historical-answer access or other-clone write. Initial broad results FILENAME discovery qualification retained.852complete/854partial/856failed-control/838and845partial unchanged;COMPLETED852/NEXT_DUE857 and98%+equivalence unchanged/unused. No weights/bits/likelihood/Tier2/recovery/cadence credit.|
+
+Full catalogue/report: notes/MARATHON49_20261101.md; results/marathon49_20261101/PROPOSALS.md. Original catalogue/source freeze, delivery commits/raw objects, source pins, exact runtime/accounting and generated-byte manifest are retained under results/marathon49_20261101/; this handoff is for lane1 only and does not amend shared ledgers/maps.
+
+Ranked unstarted follow-ups:1 PC1 full proof and controlled native83 deck;2 MB1 legal-swap path/invariant;3 FG1 novelty audit against496;4 concrete consumer of character-versus-ordered observations;5 UA1 relation/domain overlap audit;6 rest FG2 absent independent mechanism motivation. Start none here.
+
+NEXT: Under new direction, develop the Fano point/line character counterexample into a fully controlled83-label letter-action deck test.
+
+
+## Step860 fold of committed step859 handoff — verbatim
+
+Original source `notes/pending/step859_IDEAS_ROWS.md`, SHA256 `4a5c444b0e61e69bf8afdb98b4d25a5a91853427c0bb7e118946dd5a332fbbf7`, Git blob `c8f59f09a3a147e1ad8fd2a61c8e675c23a95159`, last source commit `1e172142a9766ca332a8836acccfd3472450a3db`. The following source bytes are retained verbatim, including historical relative links and qualifications.
+
+# Step859 lane3 Tier1 handoff
+
+The fresh DIFF decoder and its budget were sealed before outcomes, but the first lawful control failed because the producer's accounting handoff referenced an undefined variable after C returned. The new960tuple oracle completed; all416query pilots,19fault controls,physical mutants and mains remain unrun, with no Eye input or readable Eye text and no recovery or cadence credit.
+
+|Tier1 row|Question/test|Result and finite scope|
+|---|---|---|
+|859-proof / new1071 /856-R1|Exact supplied-DFA/I/F DIFF candidate enumeration, invalid-digit rejection, source grouping, epsilon and carried suffix states.|Fresh independent derivation/source freezeba7b2813 at21:50:33.636900Z before physical outcomes; theorem conditional on supplied key,p0,framing,I/DFA/F. Unknown interfaces and source motivation unpaid. General theorem not empirically certified by12fixtures.|
+|859-control /1|New fault-aware A/B/C/report route and unchanged416query protocol.|FAILED_REQUIRED_CONTROL_STOP: first lawful12fixture route raises NameError in accounting (`result` stored,undefined`c`read).0/3lawful routes complete,0/19faults attempted; no exception earns rejection. All pilots/mutants/main/416histograms UNRUN; no repair/retry/reseal.856/4d005dbb failure unchanged.|
+|859-oracle /1|Rebuild once-per-tiny-grammar/name dictionary using direct physical equations/predicates.|960fresh source/entry tuples incl rejects/epsilon,2448events,1920occurrences complete; ZERO of required320query-set comparisons. Does not substitute for416study.|
+|859-accounting /1|Literal six actual+eight additional reserves,strict16equivalent forecast;finally receipts and owned collection.|Pre-outcome Python/Node474152occ/47.8Mcoordinates/743CPU prospective passes; postpilot forecast UNRUN. Charge failed controls fully; final26920occ/6.3Mcoordinates/363conservativeCPU.3/3owned children collected,childCPU.513602s,parent.020063s;0scientific relaunches.|
+|859-scope /1|Preserve provenance and shared-lane ownership.|Own note/results/pending only; source blobs/raw commits/UTC and manifests retained. No Eye/private/historical-answer access or readable Eye text,Tier2,key bits,weights,source likelihood,gate/cadence credit.98%+equivalence unchanged/unused;COMPLETED852/NEXT_DUE857 unchanged.|
+
+Report: [DIFFERENTIAL_SUBSTRING_CANDIDATES_REBUILD_20261101.md](../DIFFERENTIAL_SUBSTRING_CANDIDATES_REBUILD_20261101.md). Ranked6follow-ups there,none started. NEXT: independent static audit of the producer-to-C accounting handoff before another rebuild.
+
+
+### Step858 worker-shorthand qualification (committed administrative record)
+
+The preceding unchanged handoff says "One serial worker". The committed [administrative concurrency qualification](../results/marathon49_20261101/DELIVERY_QUALIFICATION.md), commit `44e2490e8f2968b647fb7b1b3fe9e741283e69ab`, records initial read-only batches of THREE concurrent administrative calls, above the requested two. No whole-run two-process compliance is claimed; scientific screens were unselected/unrun. Its 2/2 supervised probe/audit collection and 700.304276 conservative CPU seconds are retained. This is distinct from step860's SIX-call initial batch and grants neither run completion/cadence.
+
+Qualification source SHA256 `856e3e99796d7b89413d111d3a418a8c0960737884afafa8ecbdd2220362d4d2`, blob `35f13493a0a07d0433203fa3627ef61788f7a39f`. For the unchanged step859 relative handoff link, the integrated [report](DIFFERENTIAL_SUBSTRING_CANDIDATES_REBUILD_20261101.md) remains authoritative.

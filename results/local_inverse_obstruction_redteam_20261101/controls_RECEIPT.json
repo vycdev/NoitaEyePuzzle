@@ -1,0 +1,216 @@
+{
+  "charged": {
+    "bytes": 13700227,
+    "coord": 28155166,
+    "cpu": 100,
+    "occ": 102388,
+    "scalar": 6817019
+  },
+  "elapsed": 1.12295062514022,
+  "measured_cpu": 1.014134,
+  "meters": {
+    "bytes": 13700227,
+    "coord": 28155166,
+    "occ": 102388,
+    "scalar": 6817019
+  },
+  "result": {
+    "controls": [
+      {
+        "control": "baseline",
+        "detail": {
+          "action_bad": 0,
+          "bad": 0,
+          "doubles": 0,
+          "epsilon": 12,
+          "events": 468,
+          "inverse_bad": 0,
+          "replay_bad": 0,
+          "rows": 140
+        },
+        "kind": "semantic",
+        "passed": true
+      },
+      {
+        "control": "epsilon",
+        "detail": 12,
+        "kind": "semantic",
+        "passed": true
+      },
+      {
+        "control": "zero_unchanged",
+        "detail": 28,
+        "kind": "semantic",
+        "passed": true
+      },
+      {
+        "control": "whole_rule_naming",
+        "detail": 140,
+        "kind": "semantic",
+        "passed": true
+      },
+      {
+        "control": "empty",
+        "detail": {
+          "action_bad": 0,
+          "bad": 0,
+          "doubles": 0,
+          "epsilon": 0,
+          "events": 0,
+          "inverse_bad": 0,
+          "replay_bad": 0,
+          "rows": 0
+        },
+        "kind": "incomplete",
+        "passed": true
+      },
+      {
+        "control": "cap0",
+        "detail": {
+          "action_bad": 0,
+          "bad": 0,
+          "doubles": 0,
+          "epsilon": 0,
+          "events": 0,
+          "inverse_bad": 0,
+          "replay_bad": 0,
+          "rows": 0
+        },
+        "kind": "incomplete",
+        "passed": true
+      },
+      {
+        "control": "reset",
+        "detail": [
+          "/summary/inverse_bad:value",
+          "/summary/bad:value",
+          "/summary/replay_bad:value"
+        ],
+        "kind": "physical_semantic",
+        "passed": true
+      },
+      {
+        "control": "action",
+        "detail": [
+          "/summary/action_bad:value",
+          "/summary/inverse_bad:value",
+          "/summary/bad:value"
+        ],
+        "kind": "physical_semantic",
+        "passed": true
+      },
+      {
+        "control": "inverse",
+        "detail": [
+          "/summary/inverse_bad:value",
+          "/summary/bad:value",
+          "/summary/replay_bad:value"
+        ],
+        "kind": "physical_semantic",
+        "passed": true
+      },
+      {
+        "control": "naming",
+        "detail": [
+          "/summary/inverse_bad:value",
+          "/summary/bad:value",
+          "/summary/replay_bad:value"
+        ],
+        "kind": "physical_semantic",
+        "passed": true
+      },
+      {
+        "control": "omitted",
+        "detail": [
+          "/rows:length",
+          "/rows/1/spec/id:value",
+          "/rows/1/spec/source/0:value"
+        ],
+        "kind": "semantic",
+        "passed": true
+      },
+      {
+        "control": "duplicate",
+        "detail": [
+          "/rows/1/spec/id:value",
+          "/rows/1/spec/source/0:value",
+          "/rows/1/spec/recipe:value"
+        ],
+        "kind": "semantic",
+        "passed": true
+      },
+      {
+        "control": "empty_rows",
+        "detail": [
+          "/rows:length"
+        ],
+        "kind": "semantic",
+        "passed": true
+      },
+      {
+        "control": "epsilon",
+        "detail": [
+          "/rows:length",
+          "/rows/0/spec/id:value",
+          "/rows/0/spec/source:length"
+        ],
+        "kind": "semantic",
+        "passed": true
+      },
+      {
+        "control": "false_witness",
+        "detail": [
+          "/pairs/0/wire_equal:value"
+        ],
+        "kind": "semantic",
+        "passed": true
+      },
+      {
+        "control": "false_verdict",
+        "detail": [
+          "/verdict:value"
+        ],
+        "kind": "semantic",
+        "passed": true
+      },
+      {
+        "control": "false_summary",
+        "detail": [
+          "/summary/events:value"
+        ],
+        "kind": "semantic",
+        "passed": true
+      },
+      {
+        "control": "false_completion",
+        "detail": [
+          "/completion:value"
+        ],
+        "kind": "semantic",
+        "passed": true
+      },
+      {
+        "control": "malformed",
+        "detail": 76485,
+        "kind": "syntax_only",
+        "passed": true
+      },
+      {
+        "control": "trailing",
+        "detail": 76489,
+        "kind": "syntax_only",
+        "passed": true
+      },
+      {
+        "control": "duplicate_key",
+        "detail": 21,
+        "kind": "syntax_only",
+        "passed": true
+      }
+    ],
+    "ok": true
+  },
+  "stage": "controls",
+  "start_utc": "2026-11-01T22:37:43Z",
+  "status": "PASS"
+}

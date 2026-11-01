@@ -1,0 +1,206 @@
+{
+  "charged_inclusive": {
+    "bytes": 220000000,
+    "coord": 65400000,
+    "cpu": 990,
+    "occ": 410000,
+    "scalar": 77000000
+  },
+  "checkpoints": [
+    {
+      "remaining": 10170.66519188881,
+      "stage": "owned_probe",
+      "utc": "2026-11-01T22:37:43.334655+00:00"
+    },
+    {
+      "remaining": 10170.604441165924,
+      "stage": "controls",
+      "utc": "2026-11-01T22:37:43.395528+00:00"
+    },
+    {
+      "remaining": 10169.326735973358,
+      "stage": "controls:checkpoint",
+      "utc": "2026-11-01T22:37:44.673235+00:00"
+    },
+    {
+      "remaining": 10169.326304912567,
+      "stage": "coldA",
+      "utc": "2026-11-01T22:37:44.673686+00:00"
+    },
+    {
+      "remaining": 10169.103046894073,
+      "stage": "coldA:checkpoint",
+      "utc": "2026-11-01T22:37:44.896928+00:00"
+    },
+    {
+      "remaining": 10169.102524995804,
+      "stage": "coldB",
+      "utc": "2026-11-01T22:37:44.897467+00:00"
+    },
+    {
+      "remaining": 10168.896317005157,
+      "stage": "coldB:checkpoint",
+      "utc": "2026-11-01T22:37:45.103660+00:00"
+    },
+    {
+      "remaining": 10168.89609503746,
+      "stage": "M1",
+      "utc": "2026-11-01T22:37:45.103901+00:00"
+    },
+    {
+      "remaining": 10168.69158411026,
+      "stage": "M1:checkpoint",
+      "utc": "2026-11-01T22:37:45.308393+00:00"
+    },
+    {
+      "remaining": 10168.690845012665,
+      "stage": "M2",
+      "utc": "2026-11-01T22:37:45.309145+00:00"
+    },
+    {
+      "remaining": 10168.446393013,
+      "stage": "M2:checkpoint",
+      "utc": "2026-11-01T22:37:45.553588+00:00"
+    },
+    {
+      "remaining": 10168.446151971817,
+      "stage": "pilot_compare",
+      "utc": "2026-11-01T22:37:45.553841+00:00"
+    },
+    {
+      "remaining": 10168.175676822662,
+      "stage": "pilot_compare:checkpoint",
+      "utc": "2026-11-01T22:37:45.824283+00:00"
+    },
+    {
+      "remaining": 10168.171343803406,
+      "stage": "joint_authorization",
+      "utc": "2026-11-01T22:37:45.828625+00:00"
+    },
+    {
+      "remaining": 10168.169826984406,
+      "stage": "mainA",
+      "utc": "2026-11-01T22:37:45.830164+00:00"
+    },
+    {
+      "remaining": 10167.952970981598,
+      "stage": "mainA:checkpoint",
+      "utc": "2026-11-01T22:37:46.047000+00:00"
+    },
+    {
+      "remaining": 10167.95228600502,
+      "stage": "mainB",
+      "utc": "2026-11-01T22:37:46.047705+00:00"
+    },
+    {
+      "remaining": 10167.730268001556,
+      "stage": "mainB:checkpoint",
+      "utc": "2026-11-01T22:37:46.269705+00:00"
+    },
+    {
+      "remaining": 10167.729536056519,
+      "stage": "compare",
+      "utc": "2026-11-01T22:37:46.270454+00:00"
+    },
+    {
+      "remaining": 10167.288459062576,
+      "stage": "compare:checkpoint",
+      "utc": "2026-11-01T22:37:46.711505+00:00"
+    }
+  ],
+  "children": [
+    {
+      "child_cpu": 0.054119,
+      "collected": true,
+      "exit": -15,
+      "pid": 88162,
+      "stage": "owned_probe"
+    },
+    {
+      "child_cpu": 1.1601000000000001,
+      "collected": true,
+      "exit": 0,
+      "pid": 88163,
+      "stage": "controls",
+      "utc": "2026-11-01T22:37:43.401112+00:00"
+    },
+    {
+      "child_cpu": 0.21083299999999983,
+      "collected": true,
+      "exit": 0,
+      "pid": 88172,
+      "stage": "coldA",
+      "utc": "2026-11-01T22:37:44.678903+00:00"
+    },
+    {
+      "child_cpu": 0.19756400000000007,
+      "collected": true,
+      "exit": 0,
+      "pid": 88173,
+      "stage": "coldB",
+      "utc": "2026-11-01T22:37:44.902863+00:00"
+    },
+    {
+      "child_cpu": 0.19481799999999994,
+      "collected": true,
+      "exit": 0,
+      "pid": 88175,
+      "stage": "M1",
+      "utc": "2026-11-01T22:37:45.107420+00:00"
+    },
+    {
+      "child_cpu": 0.2364989999999998,
+      "collected": true,
+      "exit": 0,
+      "pid": 88176,
+      "stage": "M2",
+      "utc": "2026-11-01T22:37:45.314065+00:00"
+    },
+    {
+      "child_cpu": 0.2615310000000006,
+      "collected": true,
+      "exit": 0,
+      "pid": 88177,
+      "stage": "pilot_compare",
+      "utc": "2026-11-01T22:37:45.556437+00:00"
+    },
+    {
+      "child_cpu": 0.20552499999999974,
+      "collected": true,
+      "exit": 0,
+      "pid": 88178,
+      "stage": "mainA",
+      "utc": "2026-11-01T22:37:45.836510+00:00"
+    },
+    {
+      "child_cpu": 0.20919,
+      "collected": true,
+      "exit": 0,
+      "pid": 88179,
+      "stage": "mainB",
+      "utc": "2026-11-01T22:37:46.053091+00:00"
+    },
+    {
+      "child_cpu": 0.42979699999999976,
+      "collected": true,
+      "exit": 0,
+      "pid": 88180,
+      "stage": "compare",
+      "utc": "2026-11-01T22:37:46.277560+00:00"
+    }
+  ],
+  "collected": 10,
+  "comparison_component": {
+    "bytes": 2715780,
+    "coord": 0,
+    "occ": 0,
+    "scalar": 4562805
+  },
+  "finish_utc": "2026-11-01T22:37:46.719711+00:00",
+  "measured_child_cpu": 3.159976,
+  "measured_parent_cpu": 0.241898,
+  "numerical_seal_utc": "2026-11-01T22:37:46.719631+00:00",
+  "start_utc": "2026-11-01T22:27:14+00:00",
+  "status": "NUMERICAL_SEAL_COMPLETE",
+  "unused_equivalents": 8
+}

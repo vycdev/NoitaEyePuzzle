@@ -1,0 +1,245 @@
+{
+  "additional_unused_equivalents": 8,
+  "all_byte_pass_upper_bound": 2793880,
+  "all_stream_bytes_per_side": 225606,
+  "baseline_complete_fixed_control_catalogues": 13,
+  "byte_accounting_qualification": "Instrumented byte counters combine a stream read/hash under one counter increment. Independent explicit two-visit upper bound 4*stream+2*report remains below the ORIGINAL 3M per-catalogue allowance and was funded by full components; no cap expansion/refund/repaired scientific run. Full fixed/control byte allowances cover all diagnostic/error/administrative passes.",
+  "byte_allowance_frozen": 3000000,
+  "cadence": "COMPLETED852/NEXT_DUE857 unchanged; no whole-contract completion or cadence credit",
+  "catalogues": 6,
+  "children_collected": 10,
+  "children_total": 10,
+  "conservative_inclusive": {
+    "bytes": 220000000,
+    "coord": 65400000,
+    "cpu": 990,
+    "occ": 410000,
+    "scalar": 77000000
+  },
+  "controls": 21,
+  "epsilon_per_catalogue": 12,
+  "events_per_catalogue": 468,
+  "failed_obligations": [
+    "Initial read-only batch invoked six concurrent administrative exec_command calls, exceeding maximum two.",
+    "Initial filename-only repository discovery included results paths outside an exact historical allowlist; no private/raw/truth/scratch content read."
+  ],
+  "freeze_commit": "7c88a6cbce67b26965c0848d5efac09272a39e57",
+  "freeze_utc": "2026-11-01T22:37:35.834329+00:00",
+  "instrumented_stage_sum": {
+    "bytes": 21411028,
+    "coord": 41511114,
+    "occ": 149644,
+    "scalar": 13995045
+  },
+  "measured_child_cpu": 3.159976,
+  "measured_supervisor_cpu": 0.241898,
+  "mutants": {
+    "M1": {
+      "diagnostics": {
+        "action_errors": 94,
+        "coordinate_errors": 90,
+        "epsilon_rows": 12,
+        "label_errors": 90,
+        "named": {
+          "N5/A3/cubic/DIFF": {
+            "action_errors": 16,
+            "coordinate_errors": 14,
+            "label_errors": 14,
+            "source_errors": 13
+          },
+          "N5/A3/cubic/DIRECT": {
+            "action_errors": 0,
+            "coordinate_errors": 0,
+            "label_errors": 0,
+            "source_errors": 0
+          },
+          "N5/A3/identity/DIFF": {
+            "action_errors": 16,
+            "coordinate_errors": 14,
+            "label_errors": 14,
+            "source_errors": 13
+          },
+          "N5/A3/identity/DIRECT": {
+            "action_errors": 0,
+            "coordinate_errors": 0,
+            "label_errors": 0,
+            "source_errors": 0
+          },
+          "N83/A27/cubic/DIFF": {
+            "action_errors": 16,
+            "coordinate_errors": 16,
+            "label_errors": 16,
+            "source_errors": 15
+          },
+          "N83/A27/cubic/DIRECT": {
+            "action_errors": 0,
+            "coordinate_errors": 0,
+            "label_errors": 0,
+            "source_errors": 0
+          },
+          "N83/A27/identity/DIFF": {
+            "action_errors": 16,
+            "coordinate_errors": 16,
+            "label_errors": 16,
+            "source_errors": 15
+          },
+          "N83/A27/identity/DIRECT": {
+            "action_errors": 0,
+            "coordinate_errors": 0,
+            "label_errors": 0,
+            "source_errors": 0
+          },
+          "N83/A30/cubic/DIFF": {
+            "action_errors": 15,
+            "coordinate_errors": 15,
+            "label_errors": 15,
+            "source_errors": 14
+          },
+          "N83/A30/cubic/DIRECT": {
+            "action_errors": 0,
+            "coordinate_errors": 0,
+            "label_errors": 0,
+            "source_errors": 0
+          },
+          "N83/A30/identity/DIFF": {
+            "action_errors": 15,
+            "coordinate_errors": 15,
+            "label_errors": 15,
+            "source_errors": 14
+          },
+          "N83/A30/identity/DIRECT": {
+            "action_errors": 0,
+            "coordinate_errors": 0,
+            "label_errors": 0,
+            "source_errors": 0
+          }
+        },
+        "original_source_replay_errors": 26,
+        "replay_errors": 0,
+        "source_errors": 84,
+        "unchanged_rows": 114
+      },
+      "summary": {
+        "action_bad": 26,
+        "bad": 26,
+        "doubles": 0,
+        "epsilon": 12,
+        "events": 468,
+        "inverse_bad": 26,
+        "replay_bad": 0,
+        "rows": 140
+      }
+    },
+    "M2": {
+      "diagnostics": {
+        "action_errors": 234,
+        "coordinate_errors": 226,
+        "epsilon_rows": 12,
+        "label_errors": 226,
+        "named": {
+          "N5/A3/cubic/DIFF": {
+            "action_errors": 0,
+            "coordinate_errors": 0,
+            "label_errors": 0,
+            "source_errors": 0
+          },
+          "N5/A3/cubic/DIRECT": {
+            "action_errors": 43,
+            "coordinate_errors": 39,
+            "label_errors": 39,
+            "source_errors": 43
+          },
+          "N5/A3/identity/DIFF": {
+            "action_errors": 0,
+            "coordinate_errors": 0,
+            "label_errors": 0,
+            "source_errors": 0
+          },
+          "N5/A3/identity/DIRECT": {
+            "action_errors": 43,
+            "coordinate_errors": 39,
+            "label_errors": 39,
+            "source_errors": 43
+          },
+          "N83/A27/cubic/DIFF": {
+            "action_errors": 0,
+            "coordinate_errors": 0,
+            "label_errors": 0,
+            "source_errors": 0
+          },
+          "N83/A27/cubic/DIRECT": {
+            "action_errors": 38,
+            "coordinate_errors": 38,
+            "label_errors": 38,
+            "source_errors": 38
+          },
+          "N83/A27/identity/DIFF": {
+            "action_errors": 0,
+            "coordinate_errors": 0,
+            "label_errors": 0,
+            "source_errors": 0
+          },
+          "N83/A27/identity/DIRECT": {
+            "action_errors": 38,
+            "coordinate_errors": 38,
+            "label_errors": 38,
+            "source_errors": 38
+          },
+          "N83/A30/cubic/DIFF": {
+            "action_errors": 0,
+            "coordinate_errors": 0,
+            "label_errors": 0,
+            "source_errors": 0
+          },
+          "N83/A30/cubic/DIRECT": {
+            "action_errors": 36,
+            "coordinate_errors": 36,
+            "label_errors": 36,
+            "source_errors": 36
+          },
+          "N83/A30/identity/DIFF": {
+            "action_errors": 0,
+            "coordinate_errors": 0,
+            "label_errors": 0,
+            "source_errors": 0
+          },
+          "N83/A30/identity/DIRECT": {
+            "action_errors": 36,
+            "coordinate_errors": 36,
+            "label_errors": 36,
+            "source_errors": 36
+          }
+        },
+        "original_source_replay_errors": 64,
+        "replay_errors": 0,
+        "source_errors": 234,
+        "unchanged_rows": 76
+      },
+      "summary": {
+        "action_bad": 64,
+        "bad": 64,
+        "doubles": 0,
+        "epsilon": 12,
+        "events": 468,
+        "inverse_bad": 64,
+        "replay_bad": 0,
+        "rows": 140
+      }
+    }
+  },
+  "no_eye_access": true,
+  "normalized_historical_agreements": 90,
+  "numerical_seal_utc": "2026-11-01T22:37:46.719631+00:00",
+  "planned_totals": {
+    "epsilon": 72,
+    "events": 2808,
+    "rows": 840
+  },
+  "readable_eye_text": false,
+  "required_scientific_gates_failed": [],
+  "rows_per_catalogue": 140,
+  "scientific_status": "NUMERICAL_SEAL_COMPLETE",
+  "source_pins_unchanged": true,
+  "status": "USEFUL_PARTIAL_ADMINISTRATIVE_RESOURCE_RULE_VIOLATION",
+  "unrun_scientific_stages": []
+}
