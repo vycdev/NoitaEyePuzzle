@@ -1,0 +1,157 @@
+{
+  "alphabets": {
+    "2": {
+      "EOF_cost_log82_q": 0.24930389866568925,
+      "digits_emitted_at_EOF_range": [
+        1,
+        3
+      ],
+      "display_decimal_only": true,
+      "exact_per_word_cost_recipe": "m labels; EOF=log_82(q); rounding=log_82(82^m/q^(n+1)); total overhead=log_82(82^m/q^n)",
+      "exact_total_expansion_ratio": [
+        1397,
+        3586
+      ],
+      "initial_seed_transmitted_labels": 0,
+      "labels": 1397,
+      "length_histogram": {
+        "1": 7,
+        "2": 122,
+        "3": 382
+      },
+      "max_length": 3,
+      "max_precision_bits": 20,
+      "min_length": 1,
+      "post_EOF_digits": 932,
+      "source_symbols": 3586,
+      "termination_rounding_range_labels": [
+        0.005568810674486002,
+        1.005568810674486
+      ],
+      "total_overhead_range_labels": [
+        0.25487270934017525,
+        1.2548727093401753
+      ],
+      "words": 511
+    },
+    "27": {
+      "EOF_cost_log82_q": 0.7561644668522685,
+      "digits_emitted_at_EOF_range": [
+        1,
+        2
+      ],
+      "display_decimal_only": true,
+      "exact_per_word_cost_recipe": "m labels; EOF=log_82(q); rounding=log_82(82^m/q^(n+1)); total overhead=log_82(82^m/q^n)",
+      "exact_total_expansion_ratio": [
+        579,
+        737
+      ],
+      "initial_seed_transmitted_labels": 0,
+      "labels": 579,
+      "length_histogram": {
+        "1": 1,
+        "10": 2,
+        "13": 2,
+        "2": 2,
+        "22": 2,
+        "23": 1,
+        "42": 1,
+        "50": 1,
+        "75": 1,
+        "98": 3
+      },
+      "max_length": 98,
+      "max_precision_bits": 624,
+      "min_length": 1,
+      "post_EOF_digits": 31,
+      "source_symbols": 737,
+      "termination_rounding_range_labels": [
+        0.1698619309205096,
+        0.9260263977727785
+      ],
+      "total_overhead_range_labels": [
+        0.9260263977727785,
+        1.6821908646250474
+      ],
+      "words": 16
+    },
+    "3": {
+      "EOF_cost_log82_q": 0.3145864946990938,
+      "digits_emitted_at_EOF_range": [
+        1,
+        3
+      ],
+      "display_decimal_only": true,
+      "exact_per_word_cost_recipe": "m labels; EOF=log_82(q); rounding=log_82(82^m/q^(n+1)); total overhead=log_82(82^m/q^n)",
+      "exact_total_expansion_ratio": [
+        807,
+        1641
+      ],
+      "initial_seed_transmitted_labels": 0,
+      "labels": 807,
+      "length_histogram": {
+        "1": 8,
+        "2": 269,
+        "3": 87
+      },
+      "max_length": 3,
+      "max_precision_bits": 20,
+      "min_length": 1,
+      "post_EOF_digits": 525,
+      "source_symbols": 1641,
+      "termination_rounding_range_labels": [
+        0.05624051590271861,
+        1.1124810318054372
+      ],
+      "total_overhead_range_labels": [
+        0.37082701060181245,
+        1.4270675265045312
+      ],
+      "words": 364
+    },
+    "30": {
+      "EOF_cost_log82_q": 0.7792616256678954,
+      "digits_emitted_at_EOF_range": [
+        1,
+        2
+      ],
+      "display_decimal_only": true,
+      "exact_per_word_cost_recipe": "m labels; EOF=log_82(q); rounding=log_82(82^m/q^(n+1)); total overhead=log_82(82^m/q^n)",
+      "exact_total_expansion_ratio": [
+        607,
+        752
+      ],
+      "initial_seed_transmitted_labels": 0,
+      "labels": 607,
+      "length_histogram": {
+        "1": 1,
+        "10": 1,
+        "101": 3,
+        "11": 1,
+        "13": 2,
+        "2": 2,
+        "25": 2,
+        "26": 1,
+        "48": 1,
+        "51": 1,
+        "77": 1
+      },
+      "max_length": 101,
+      "max_precision_bits": 643,
+      "min_length": 1,
+      "post_EOF_digits": 31,
+      "source_symbols": 752,
+      "termination_rounding_range_labels": [
+        0.22073837433210464,
+        0.8695988663173608
+      ],
+      "total_overhead_range_labels": [
+        1.0,
+        1.6488604919852552
+      ],
+      "words": 16
+    }
+  },
+  "scope": "all fixed words, identity naming; other names have identical costs",
+  "universal_rounding_bound": "0 <= m-(n+1)log_82(q) < 1+log_82(2)"
+}

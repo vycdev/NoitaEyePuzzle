@@ -1,0 +1,32 @@
+{
+  "final_protocol_status": "CONTROL_ORDER_MISSED",
+  "construction_status": "ENCODER_COMPLETE",
+  "protocol_completion_claim": false,
+  "supersedes_raw_machine_protocol_flags": ["SCIENCE_FINAL.json", "DECISION.json", "REPORT.md", "DELIVERY_FINAL.json"],
+  "discovered": "Final delivery audit after pilot and production, before final commit",
+  "missing_obligation": "Before pilot, demonstrate planted fault sensitivity through the actual full-catalogue production decision/report/parser/independent-validator path",
+  "actual_control_path": "single fixture -> B.assess -> controls816.render -> B.parse_control -> B.validate_control",
+  "actual_production_path": "full catalogue -> A/B.summarize -> A/B.render -> compare816 complete bytes",
+  "why_not_equivalent": "Fixture-control report/decision sensitivity does not exercise the production summarizer/formatter or full-domain injected-fault reporting",
+  "rule_preventing_retrospective_completion": "Required controls precede pilot/production; a late control cannot restore that order",
+  "late_repair_or_regrading": false,
+  "additional_science_after_discovery": false,
+  "mathematical_termination_inverse_prefix_free_proof_missing_lemmas": [],
+  "raw_finite_observations": {
+    "words": 907,
+    "named_rows": 2721,
+    "within_model_pairs": 589833,
+    "collisions": 0,
+    "proper_prefix_relations": 0,
+    "independent_comparison_bytes": 4206140,
+    "fixture_path_faults_detected": 22,
+    "production_path_fault_sensitivity_credit": 0,
+    "all_original_outputs_retained": true
+  },
+  "CPU_measured_supervised_inclusive_seconds": 49.863557,
+  "CPU_conservative_charge_seconds": 152.679447,
+  "supervised_children_started_and_collected": [11, 11],
+  "Eye_access_or_readable_Eye_text": false,
+  "recovery_gate_or_family_weight_credit": 0,
+  "next": "Freeze and test the actual full-catalogue production decision/report/parser fault path before a fresh synthetic pilot and finite verification"
+}
