@@ -1,0 +1,145 @@
+{
+  "comparison": {
+    "files": {
+      "CATALOGUE.json": {
+        "bytes": 29670,
+        "sha256": "9e15842bc3548c45f3e6258956601c44b814e198948039f05a9283ed51fccfa9"
+      },
+      "CONSUMER.json": {
+        "bytes": 233,
+        "sha256": "04123245592db72a99831d08728713167ea67b33a56ab5905e2a315d2c9d04b1"
+      },
+      "DECISION.json": {
+        "bytes": 65,
+        "sha256": "71f28a3c021b40e361f96cedfc52237af013a21a880bea6b6d5587e0715c30d1"
+      },
+      "PHYSICAL.json": {
+        "bytes": 293070,
+        "sha256": "5c7649287f8603aa4c71fe4b7fc4e54825734cfe90ab52b4115bddf96520c079"
+      },
+      "RECURRENCE.json": {
+        "bytes": 13587,
+        "sha256": "896f5b4be6220cc8394cd6a32e7af40947bd63af95d21acf037a7c9fa893c100"
+      },
+      "REPORT.md": {
+        "bytes": 44250,
+        "sha256": "cf29f377f0fe9d8976fa0ef3cd11f2c28172e181611f51c7ed67d6e77de69ff2"
+      }
+    },
+    "pass": true,
+    "total_bytes": 380875
+  },
+  "fallback_not_needed": true,
+  "nonuniform_cells": [
+    {
+      "a": 2,
+      "l": 3,
+      "n": 4,
+      "r_values": [
+        5,
+        6,
+        7
+      ],
+      "support": 94176
+    },
+    {
+      "a": 2,
+      "l": 4,
+      "n": 4,
+      "r_values": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "support": 98914176
+    }
+  ],
+  "routes": [
+    {
+      "consumer": {
+        "errors": [
+          "RECURRENCE_SUPPORT_MULTIPLICITY_MASS_ENTROPY"
+        ],
+        "evidence": {
+          "parsed": true,
+          "physical_checked": true,
+          "recurrence_checked": true,
+          "report_parse_entered": true,
+          "semantic_entered": true,
+          "transition_checked": true
+        },
+        "pass": false
+      },
+      "expected_pass": false,
+      "name": "pilot_support",
+      "sealed": {
+        "CONSUMER.json": {
+          "bytes": 288,
+          "sha256": "aad378f7c2ecc244ee0b189dae19f338ff5e2dbc204cab2ec11c7f200efd440b"
+        },
+        "REPORT.md": {
+          "bytes": 44250,
+          "sha256": "96105a4e93b8b78ed600fff9adafd0324867e75296f5a0de462253a12b062ff2"
+        }
+      }
+    },
+    {
+      "consumer": {
+        "errors": [
+          "RECURRENCE_SUPPORT_MULTIPLICITY_MASS_ENTROPY"
+        ],
+        "evidence": {
+          "parsed": true,
+          "physical_checked": true,
+          "recurrence_checked": true,
+          "report_parse_entered": true,
+          "semantic_entered": true,
+          "transition_checked": true
+        },
+        "pass": false
+      },
+      "expected_pass": false,
+      "name": "uniform",
+      "sealed": {
+        "CONSUMER.json": {
+          "bytes": 288,
+          "sha256": "aad378f7c2ecc244ee0b189dae19f338ff5e2dbc204cab2ec11c7f200efd440b"
+        },
+        "REPORT.md": {
+          "bytes": 44252,
+          "sha256": "1825a87c8b5f4c0c7ff0f853e50c8a81a420d118aa1530eb3688c1bca3fa5d6e"
+        }
+      }
+    },
+    {
+      "consumer": {
+        "errors": [
+          "PHYSICAL_CONTEXT_CONSTRAINT"
+        ],
+        "evidence": {
+          "parsed": true,
+          "physical_checked": true,
+          "recurrence_checked": true,
+          "report_parse_entered": true,
+          "semantic_entered": true,
+          "transition_checked": true
+        },
+        "pass": false
+      },
+      "expected_pass": false,
+      "name": "history_alias",
+      "sealed": {
+        "CONSUMER.json": {
+          "bytes": 271,
+          "sha256": "61de673c216859b80d637fdf24432a7725908502b29b05a9c9cc48d442dfa7a5"
+        },
+        "REPORT.md": {
+          "bytes": 44250,
+          "sha256": "7aabaad2122d72645c4b23240d7d87f742fb19e8954ddbd12eeaf4ce1e9fba27"
+        }
+      }
+    }
+  ]
+}

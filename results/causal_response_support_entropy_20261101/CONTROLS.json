@@ -1,0 +1,396 @@
+{
+  "baseline": {
+    "CATALOGUE.json": {
+      "bytes": 29670,
+      "sha256": "9e15842bc3548c45f3e6258956601c44b814e198948039f05a9283ed51fccfa9"
+    },
+    "CONSUMER.json": {
+      "bytes": 233,
+      "sha256": "04123245592db72a99831d08728713167ea67b33a56ab5905e2a315d2c9d04b1"
+    },
+    "DECISION.json": {
+      "bytes": 65,
+      "sha256": "71f28a3c021b40e361f96cedfc52237af013a21a880bea6b6d5587e0715c30d1"
+    },
+    "PHYSICAL.json": {
+      "bytes": 293070,
+      "sha256": "5c7649287f8603aa4c71fe4b7fc4e54825734cfe90ab52b4115bddf96520c079"
+    },
+    "RECURRENCE.json": {
+      "bytes": 13587,
+      "sha256": "896f5b4be6220cc8394cd6a32e7af40947bd63af95d21acf037a7c9fa893c100"
+    },
+    "REPORT.md": {
+      "bytes": 44250,
+      "sha256": "cf29f377f0fe9d8976fa0ef3cd11f2c28172e181611f51c7ed67d6e77de69ff2"
+    }
+  },
+  "faults_rejected": 11,
+  "legal_passed": 2,
+  "routes": [
+    {
+      "consumer": {
+        "errors": [
+          "DECISION_NOT_EXACT",
+          "RECURRENCE_SUPPORT_MULTIPLICITY_MASS_ENTROPY"
+        ],
+        "evidence": {
+          "parsed": true,
+          "physical_checked": true,
+          "recurrence_checked": true,
+          "report_parse_entered": true,
+          "semantic_entered": true,
+          "transition_checked": true
+        },
+        "pass": false
+      },
+      "expected_pass": false,
+      "name": "feedback_reach",
+      "sealed": {
+        "CONSUMER.json": {
+          "bytes": 314,
+          "sha256": "201d84f7569b9a5d870f08585b1f76f1c5743e47676063b36c4594eacee78fec"
+        },
+        "REPORT.md": {
+          "bytes": 44383,
+          "sha256": "bbd4a950af8758204301b0d4ef9899d39ad555343bc3fc99d0f8364b3d082004"
+        }
+      }
+    },
+    {
+      "consumer": {
+        "errors": [
+          "PHYSICAL_CONTEXT_CONSTRAINT"
+        ],
+        "evidence": {
+          "parsed": true,
+          "physical_checked": true,
+          "recurrence_checked": true,
+          "report_parse_entered": true,
+          "semantic_entered": true,
+          "transition_checked": true
+        },
+        "pass": false
+      },
+      "expected_pass": false,
+      "name": "history_alias",
+      "sealed": {
+        "CONSUMER.json": {
+          "bytes": 271,
+          "sha256": "61de673c216859b80d637fdf24432a7725908502b29b05a9c9cc48d442dfa7a5"
+        },
+        "REPORT.md": {
+          "bytes": 44250,
+          "sha256": "7aabaad2122d72645c4b23240d7d87f742fb19e8954ddbd12eeaf4ce1e9fba27"
+        }
+      }
+    },
+    {
+      "consumer": {
+        "errors": [
+          "F_PHYSICAL_LAW",
+          "PADDED_KEYS_COMPLETE"
+        ],
+        "evidence": {
+          "parsed": true,
+          "physical_checked": true,
+          "recurrence_checked": true,
+          "report_parse_entered": true,
+          "semantic_entered": true,
+          "transition_checked": true
+        },
+        "pass": false
+      },
+      "expected_pass": false,
+      "name": "dropped_padding",
+      "sealed": {
+        "CONSUMER.json": {
+          "bytes": 286,
+          "sha256": "5ea254bed29c66152f9523910bfeea51b9615cccf8e84995446dd709d33866be"
+        },
+        "REPORT.md": {
+          "bytes": 44181,
+          "sha256": "8fa2eebad82b8bb7f12e21a35d656c72a6504e9d05a0545358952ecf67776728"
+        }
+      }
+    },
+    {
+      "consumer": {
+        "errors": [
+          "RECURRENCE_SUPPORT_MULTIPLICITY_MASS_ENTROPY"
+        ],
+        "evidence": {
+          "parsed": true,
+          "physical_checked": true,
+          "recurrence_checked": true,
+          "report_parse_entered": true,
+          "semantic_entered": true,
+          "transition_checked": true
+        },
+        "pass": false
+      },
+      "expected_pass": false,
+      "name": "uniform",
+      "sealed": {
+        "CONSUMER.json": {
+          "bytes": 288,
+          "sha256": "aad378f7c2ecc244ee0b189dae19f338ff5e2dbc204cab2ec11c7f200efd440b"
+        },
+        "REPORT.md": {
+          "bytes": 44252,
+          "sha256": "1825a87c8b5f4c0c7ff0f853e50c8a81a420d118aa1530eb3688c1bca3fa5d6e"
+        }
+      }
+    },
+    {
+      "consumer": {
+        "errors": [
+          "RECURRENCE_SUPPORT_MULTIPLICITY_MASS_ENTROPY",
+          "TRANSITION_COMPLETE_COUNTS"
+        ],
+        "evidence": {
+          "parsed": true,
+          "physical_checked": true,
+          "recurrence_checked": true,
+          "report_parse_entered": true,
+          "semantic_entered": true,
+          "transition_checked": true
+        },
+        "pass": false
+      },
+      "expected_pass": false,
+      "name": "self_exclusion",
+      "sealed": {
+        "CONSUMER.json": {
+          "bytes": 322,
+          "sha256": "a41ba6bae3727ad110908f3cabc0bfcc2dd2a78bd1aa7064b71b809556a3e9b7"
+        },
+        "REPORT.md": {
+          "bytes": 44336,
+          "sha256": "5a64833c081a31db7323ed0fb987c814645e952258bb824c7d81ca02c4d618fb"
+        }
+      }
+    },
+    {
+      "consumer": {
+        "errors": [
+          "TRANSITION_COMPLETE_COUNTS"
+        ],
+        "evidence": {
+          "parsed": true,
+          "physical_checked": true,
+          "recurrence_checked": true,
+          "report_parse_entered": true,
+          "semantic_entered": true,
+          "transition_checked": true
+        },
+        "pass": false
+      },
+      "expected_pass": false,
+      "name": "missing_zero",
+      "sealed": {
+        "CONSUMER.json": {
+          "bytes": 270,
+          "sha256": "045b5d25b266febbfa2460ff30060ee1cc5dd67a6fcfa4e1381007dad4d84437"
+        },
+        "REPORT.md": {
+          "bytes": 44242,
+          "sha256": "92b0ceaccb08817b3de4f4d377a1a8fc3a9f814cca5eb9a4a664e18038d6eea1"
+        }
+      }
+    },
+    {
+      "consumer": {
+        "errors": [
+          "RECURRENCE_SUPPORT_MULTIPLICITY_MASS_ENTROPY"
+        ],
+        "evidence": {
+          "parsed": true,
+          "physical_checked": true,
+          "recurrence_checked": true,
+          "report_parse_entered": true,
+          "semantic_entered": true,
+          "transition_checked": true
+        },
+        "pass": false
+      },
+      "expected_pass": false,
+      "name": "missing_L0",
+      "sealed": {
+        "CONSUMER.json": {
+          "bytes": 288,
+          "sha256": "aad378f7c2ecc244ee0b189dae19f338ff5e2dbc204cab2ec11c7f200efd440b"
+        },
+        "REPORT.md": {
+          "bytes": 43418,
+          "sha256": "bc66217d2156d1adcdba222136361422dff75073b86fb0829d1b47c05d51b664"
+        }
+      }
+    },
+    {
+      "consumer": {
+        "errors": [
+          "RECURRENCE_SUPPORT_MULTIPLICITY_MASS_ENTROPY"
+        ],
+        "evidence": {
+          "parsed": true,
+          "physical_checked": true,
+          "recurrence_checked": true,
+          "report_parse_entered": true,
+          "semantic_entered": true,
+          "transition_checked": true
+        },
+        "pass": false
+      },
+      "expected_pass": false,
+      "name": "report_count",
+      "sealed": {
+        "CONSUMER.json": {
+          "bytes": 288,
+          "sha256": "aad378f7c2ecc244ee0b189dae19f338ff5e2dbc204cab2ec11c7f200efd440b"
+        },
+        "REPORT.md": {
+          "bytes": 44250,
+          "sha256": "d030513440d58fec49a119914573079bb29bce3a0ad508cf9b7f810770980995"
+        }
+      }
+    },
+    {
+      "consumer": {
+        "errors": [
+          "REPORT_HEADLINE"
+        ],
+        "evidence": {
+          "parsed": true,
+          "physical_checked": true,
+          "recurrence_checked": true,
+          "report_parse_entered": true,
+          "semantic_entered": true,
+          "transition_checked": true
+        },
+        "pass": false
+      },
+      "expected_pass": false,
+      "name": "report_verdict",
+      "sealed": {
+        "CONSUMER.json": {
+          "bytes": 259,
+          "sha256": "d8c97d2438bacb8cb9228e903cf8679e8ce43fe677658b793e2a6fed6ab8741a"
+        },
+        "REPORT.md": {
+          "bytes": 44234,
+          "sha256": "d6fd49fb4de4f0cbcc694768204210e5175fe72c2257d49e7332b01a97a6d6a4"
+        }
+      }
+    },
+    {
+      "consumer": {
+        "errors": [
+          "CAP_AS_EXACT",
+          "DECISION_RECOMPUTE"
+        ],
+        "evidence": {
+          "parsed": true,
+          "physical_checked": true,
+          "recurrence_checked": true,
+          "report_parse_entered": true,
+          "semantic_entered": true,
+          "transition_checked": true
+        },
+        "pass": false
+      },
+      "expected_pass": false,
+      "name": "cap_exact",
+      "sealed": {
+        "CONSUMER.json": {
+          "bytes": 282,
+          "sha256": "81f86e59a337ff7c2347c97cbd9cb236506ab92817c2c05b51c81d8e4bd35946"
+        },
+        "REPORT.md": {
+          "bytes": 44252,
+          "sha256": "2339106dfa4179cce1357a36c1d30461c87d1cb01d5994b7b436b8d74db65cb7"
+        }
+      }
+    },
+    {
+      "consumer": {
+        "errors": [
+          "INTERFACE:REPORT_FRAME"
+        ],
+        "evidence": {
+          "parsed": false,
+          "physical_checked": false,
+          "recurrence_checked": false,
+          "report_parse_entered": true,
+          "semantic_entered": false,
+          "transition_checked": false
+        },
+        "pass": false
+      },
+      "expected_pass": false,
+      "name": "report_truncation",
+      "sealed": {
+        "CONSUMER.json": {
+          "bytes": 271,
+          "sha256": "050aed8effeab76cc256dc1d8f68e345098fa2934e9d23c389f98963b77da904"
+        },
+        "REPORT.md": {
+          "bytes": 44150,
+          "sha256": "0ec63fc9232e9c159d9124aa826e89525a38490a38bf17c05cba4f6c5100d796"
+        }
+      }
+    },
+    {
+      "consumer": {
+        "errors": [],
+        "evidence": {
+          "parsed": true,
+          "physical_checked": true,
+          "recurrence_checked": true,
+          "report_parse_entered": true,
+          "semantic_entered": true,
+          "transition_checked": true
+        },
+        "pass": true
+      },
+      "expected_pass": true,
+      "name": "conjugacy",
+      "sealed": {
+        "CONSUMER.json": {
+          "bytes": 233,
+          "sha256": "04123245592db72a99831d08728713167ea67b33a56ab5905e2a315d2c9d04b1"
+        },
+        "REPORT.md": {
+          "bytes": 44250,
+          "sha256": "a17fef452a664f40cb6e2ee3b09a1bcb3f3456b07e55fc1a4cb903ca27fa5b7e"
+        }
+      }
+    },
+    {
+      "consumer": {
+        "errors": [],
+        "evidence": {
+          "parsed": true,
+          "physical_checked": true,
+          "recurrence_checked": true,
+          "report_parse_entered": true,
+          "semantic_entered": true,
+          "transition_checked": true
+        },
+        "pass": true
+      },
+      "expected_pass": true,
+      "name": "unused_flip",
+      "sealed": {
+        "CONSUMER.json": {
+          "bytes": 233,
+          "sha256": "04123245592db72a99831d08728713167ea67b33a56ab5905e2a315d2c9d04b1"
+        },
+        "REPORT.md": {
+          "bytes": 44250,
+          "sha256": "ba493f20b79a6a1d3c2fdbf44ddbad9cb02d48a73aad949f8e6d805f02cde59e"
+        }
+      }
+    }
+  ]
+}
