@@ -9,16 +9,23 @@ def git(*args):
     return subprocess.run(['git','-c','gc.auto=0','-c','maintenance.auto=false',
         '-c','pack.threads=1','-c','index.threads=1',*args],check=True,capture_output=True,text=True).stdout
 freeze='e2c52f53a0d66f3385630bec6f939af31d4bf811'
-tree=git('ls-tree','-r',freeze,'--',str(D.relative_to(D.parents[1])))
-pins={}
-for line in tree.splitlines():
-    meta,path=line.split('\t'); name=Path(path).name
-    raw=git('show',freeze+':'+path).encode()
-    pins[name]=dict(blob=meta.split()[2],sha256=hashlib.sha256(raw).hexdigest())
+try:
+    tree=git('ls-tree','-r',freeze,'--',str(D.relative_to(D.parents[1])))
+    pins={}
+    for line in tree.splitlines():
+        meta,path=line.split('\t'); name=Path(path).name
+        raw=git('show',freeze+':'+path).encode()
+        pins[name]=dict(blob=meta.split()[2],sha256=hashlib.sha256(raw).hexdigest())
+    raw_commit=git('cat-file','-p',freeze)
+except subprocess.CalledProcessError:
+    # A fresh clone after rebase may lack the old commit object. Its original
+    # bytes, source blob IDs and hashes were committed before rebasing.
+    previous=load(D/'FROZEN_PINS.json')
+    pins=previous['source_pins']; raw_commit=previous['raw_commit']
 save('FROZEN_PINS.json',dict(original_commit=freeze,original_utc='2026-11-01T17:35:54Z',
-    raw_commit=git('cat-file','-p',freeze),source_pins=pins,
+    raw_commit=raw_commit,source_pins=pins,
     boot754_sha256=hashlib.sha256((D.parents[1]/'results/prefix_acceptance_normalizer_20261101/boot754.py').read_bytes()).hexdigest(),
-    scientific_sources_unchanged=all(git('diff',freeze,'--',str(D/name))=='' for name in
+    scientific_sources_unchanged=all(git('hash-object',str(D/name)).strip()==pins[name]['blob'] for name in
         ('engine.py','consumer.py','worker.py','interface.py','supervise.py','PROOF.md','PROTOCOL.md'))))
 controls=load(D/'generated/controls/SUMMARY.json')
 rs={job:load(D/'generated'/job/'SUMMARY.json') for job in

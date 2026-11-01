@@ -214,5 +214,16 @@ other-clone write or system/power/event-log access occurred.
 |5|Prove sharper reset-uniform variable-volume packing upper bounds.|No exact-alpha or upper-as-achievability claim.|
 |6|Specify and price concatenation-safe boundaries for the frozen standalone witness.|Do not add an uncharged separator or retrospectively alter this code.|
 
-All six remain unstarted. NEXT: Prove finite-delay and termination lower bounds
-for causal single-error correction, charging every final output label.
+All six were unstarted at own scientific close. The delivery rebase later brought
+ready843/844handoffs; only those committed texts were folded, without reading
+scientific directories, ignored bulk or running work.843now reports a scoped
+terminal-delay companion; its paid framing and lack of global optimality remain.
+844retains its failed full copy-fixture pilot,18rejections from90rows/72unique
+IDs, full physical mutants/main/rebuild NOT_RUN_RULE_STOP and forecast NOT_REACHED.
+Neither repairs842or renews cadence. Original freezee2c52f53 rebased to9a2f77f8;
+original delivery348cc180 rebased to6248198a; original UTC/raw commit/blob pins
+are unchanged. Preparation/comparison/delivery stay within the same reserves.
+
+Current NEXT: Specify a concrete cipher-family consumer for the paid framed-
+correction interface, with a falsifiable prediction and fully charged boundaries.
+No coding extension begins absent that consumer.

@@ -4,7 +4,7 @@ We independently rebuilt the two single-error channels for words that never repe
 The full small examples contain 113 pairs that can be distinguished when an error must leave a valid word, although unrestricted errors make them ambiguous.
 Both lawful reconstructions corrected all 14,079 observations of the supplied three-label standalone code, which still fails when arbitrary words are joined together.
 All sixteen small controls and both full physical fault catalogues passed their intended tests, but the required main runs stopped because the observation forecast exceeds the limit and the component label estimate was too low.
-No Eye data was used or readable Eye text found, the scheduled independent audit remains due, and finite-delay correction with fully charged endings is the best unstarted follow-up.
+No Eye data was used or readable Eye text found, the scheduled independent audit remains due, and a concrete cipher-family use for paid framed correction is the best unstarted follow-up.
 
 <!-- no-double-correction-redteam step842 -->
 ## Step842 — independent channel rebuild, required reserve blocked
@@ -26,7 +26,70 @@ No Eye data was used or readable Eye text found, the scheduled independent audit
 |2026-11-01 / Tier1 /842-U5|Sharpen reset-uniform variable-volume packing bounds.|UNBUILT rank5; no upper-as-achievability or exact-alpha search.|Not started.|
 |2026-11-01 / Tier1 /842-U6|Price concatenation-safe boundaries for the frozen standalone witness.|UNBUILT rank6; no uncharged separator or retrospective code change.|Not started.|
 
-NEXT: Prove finite-delay and termination lower bounds for causal single-error correction, charging every final output label.
+Initial pre-handoff NEXT: Prove finite-delay and termination lower bounds, charging every final output label. Delivery NEXT: Specify a concrete cipher-family consumer for the paid framed-correction interface, with a falsifiable prediction and fully charged boundaries.
+
+
+### Step842 delivery-rebase disposition
+
+The push rejection and clean rebase brought ready committed843/844handoffs only
+after all842science, comparison and required reserve stop. Their handoff text
+and hashes follow, with relative links normalized; no scientific directory,
+ignored bulk or running output was read and neither was awaited.843's successful
+paid framed correction and schedule-relative terminal bound supply no842main or
+cadence credit.844 remains FAILED_REQUIRED_PILOT/PROOF_AND_INVERSE_PARTIAL:
+both full routes reject18native copy records because90rows have72unique fixture
+IDs; full physical mutants/main/main rebuild NOT_RUN_RULE_STOP, forecast
+NOT_REACHED, no repair or retrospective credit. Cadence837/nextdue842 remains.
+Initial842rank1was unstarted at own close; ready843now reports the scoped final
+delay result. Current best unstarted task is a concrete cipher-family consumer
+for the paid framed correction interface; coding extensions rest absent one.
+
+
+<!-- step842 ready843 committed handoff sha256:60fff21780b03366048ceb97d84cdcc7b7e3ef9e8973a352d5a48527f042d414; only relative links normalized -->
+# Step843 lane2 Tier1 handoff
+
+The framed stateful construction has no clean-wire doubles and corrects one unrestricted substitution per known three-label cell, with corrected-state updates preventing propagation. It costs three labels per source symbol, external framing and two final outputs after the branch label; no Eye input or readable Eye text was involved.
+
+|Tier1 ID|Question / frozen scope|Result and qualification|
+|---|---|---|
+|843/new1040/841-U1 proof|N>A>=2, arbitrary finite sources including epsilon; c_j=(p+1+a+jA)modN, next p=c_2.|PROVED universal clean no-doubles/injection and one unrestricted substitution PER KNOWN CELL by induction, updating from corrected c_2. Rate3 labels/source; supplied naming, external phase/body/length, finite state, release after third output. [Report](CAUSAL_CORRECTION_STREAM_20261101.md).|
+|843/Tier1/final-delay|Two last-source branches, common remaining schedule and boundary metadata; unrestricted substitution channel.|t>=3 remaining transmitted positions necessary from distance>=3; immediate branch label leaves>=2 final outputs. Schedule-relative only; no valid-only necessity/global rate-latency-memory optimality.|
+|843/Tier1/catalogue|All N3/A2,N4/A3 words0..3; N83/A27,30 only epsilon,(0),(0,A-1),(0,A-1,0,A-1); every actual substitution and no-change.|4629/4629 corrected per lawful catalogue;759 invalid received,4epsilon,63no-change,4566substitutions. Four lawful catalogues18516 observations; clean reconstruction and received distance distinguished. Main/B eight streams1968821bytes identical after seals; one author/shared schema/helpers/C, algorithmic independence only.|
+|843/Tier1/controls-pilot|Full production constructor/observer/decision/Markdown/full parser/separate consumer.|12/12 small faults detected,6/6 legal/limitation routes pass, including honest capINCOMPLETE. Two FULL4629 physical mutants retain every row: received-state885downstream/source failures; omitted offset3882source failures. Both finish semantic checks; no exception/hash/schema mechanism credit. Cold A/B and mutants pass before main; no failures/repairs. Two fixed two-error cells miscorrect as predicted, not a promised channel.|
+|843/Tier1/runtime-close|Original freeze9e2cdc7894854ffcde06213e487dd4b09229e27b,17:36:39Z; science17:36:59Z; measured start17:25:05Z.|28717inclusive physical/source observations;4121917labels with delivery reserve;260conservative inclusive CPU seconds;25/25supervised own handles collected,2supervisors0,0stalls/relaunches. Spent+twice-remaining+delivery forecast passed all caps. Bulk ignored/hash manifest; frozen source preserved. Shared ledger/map/README/AGENTS untouched. No Eye text/access, family/key/recovery/gate credit.|
+|843-U1/Tier1/unbuilt rank1|Identify a concrete cipher-family consumer needing this paid framed correction interface.|UNBUILT. Rest coding extension absent such a consumer; do not automatically tune high rate.|
+|843-U2/Tier1/unbuilt rank2|Unknown-phase synchronization with substitutions.|UNBUILT; charge framing/metadata.|
+|843-U3/Tier1/unbuilt rank3|Deletion/insertion framing.|UNBUILT; new channel/termination proof.|
+|843-U4/Tier1/unbuilt rank4|Tight memory lower bounds for this fixed interface.|UNBUILT; sufficient bounds are not minima.|
+|843-U5/Tier1/unbuilt rank5|Branch-dependent termination side-information accounting.|UNBUILT; no free source-dependent length/boundary.|
+|843-U6/Tier1/unbuilt rank6|Finite-block high-rate encoder and bounded decoder.|UNBUILT; rested absent a family consumer.|
+
+Preserve810miss;822PILOT_TOO_SLOW;823/824native aggregateNOT_RUN;
+827frozen1188vs1494;829original route failure/prepilot repair/six-new scope;
+834shared_split exception/no later physical pair-law credit;
+835ALIAS_SCOPED/QUALIFIED_PARTIAL/full-pilot faultsNOT_RUN;
+838FAILED_REQUIRED_PILOT/no main/no cadence;840initial POST constructor failure/
+prepilot reseal/administrative guard failures;841external framing/nonconcatenation.
+Cadence completed837,nextdue842;842/844 outputs not read/awaited; no cadence
+renewal from this rebuild. 98%+proven-equivalence gate unchanged/unused.
+
+NEXT: Identify one concrete cipher-family consumer requiring this paid framed correction interface; keep coding extensions rested unless such a consumer is justified.
+
+
+<!-- step842 ready844 committed handoff sha256:88cc509fef22cb3f01d70fb2b8ee898f0660cdc132c4a698c8fcfd25093b249f; only relative links normalized -->
+The fixed announced-mask channel has sharp nonempty local capacity A<=M-1, with a cyclic supplied-key inverse and a general copied-block equality-partition proof. Both full cold routes inverted6519/6519 traces, but their consumer rejected18 native copy records because the fixture IDs omit A/F; dependent physical mutants, main and main rebuild were not run, and no readable Eye text or research promotion followed.
+
+|ID|Tier|Question/result|Binding scope and limits|Receipt|
+|---|---|---|---|---|
+|844 /1035 /838-U5|1|Price a fixed public unavailable output alphabet and construct a safe inverse.|FAILED_REQUIRED_PILOT / PROOF_AND_INVERSE_PARTIAL. Sharp A<=M-1 and cyclic inverse proved; explicit M0/M1/A1/epsilon/stopping, naming/reset/framing/state/mask costs; no error-correction inference.|[Report](ANNOUNCED_LABEL_FAILURE_CAPACITY_20261101.md)|
+|844-domain|1|Entire tiny fixed-mask source domain and native examples.|N3/4/5 every F,A,p,words0..3:3143; native ONLY N83/A27,30 fixed masks,words0..2:3376. Both full pilot routes6519/6519 inverse/re-encryption,224epsilon,455parameter tags; no Eye input.|[Failure](../results/announced_label_failure_capacity_20261101/FAILED_PILOT.json)|
+|844-controls|1|Production observer/decision/full-report/parser/consumer gate.|15/15 micro faults caught,5/5 legal routes pass. Full A/B each reject18 copy records:90rows/72unique IDs, both N83 families collide. Both full physical mutants/main/main rebuild NOT_RUN_RULE_STOP; forecast NOT_REACHED. No scientific repair or retrospective credit.|[Controls](../results/announced_label_failure_capacity_20261101/CONTROLS.json)|
+|844-accounting|1|Failed-pilot preservation and delivery.|14497observation occurrences;1077791conservative labels;286inclusive CPU seconds;3/3owned children collected;0stalls/relaunches. Original f898321d freeze/UTC/blobs preserved. No family/key/gate/cadence credit; completed837,nextdue842 unchanged;842/843outputs untouched.|[Accounting](../results/announced_label_failure_capacity_20261101/DELIVERY_ACCOUNTING.json)|
+
+Preserve810miss;822PILOT_TOO_SLOW;823/824nativeaggregateNOT_RUN;827frozen1188vs1494;829originalroutefailure/prepilotrepair/six-newscope;834shared_split exception/no later physical pair-law credit;835ALIAS_SCOPED/QUALIFIED_PARTIAL/full-pilotfaultsNOT_RUN;838FAILED_REQUIRED_PILOT/no main/no cadence;840initial POST constructor failure/prepilot reseal and administrative guard failures;841external framing/nonconcatenation. Owner98%+proven-equivalence gate unchanged/unused. No shared ledger/map/README/AGENTS write or map build.
+
+NEXT: Independently repair copy-fixture identity framing, then rerun the entire fixed-mask cold pilot and both full physical mutants under a new Git seal.
+
 
 ## Previous daily summary — November 1, 2026, step839
 

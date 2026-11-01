@@ -14,8 +14,14 @@ paths=['notes/NO_DOUBLE_ERROR_CORRECTION_BOUNDS_20261101.md',
 def git(*a):
     return subprocess.run(['git','-c','gc.auto=0','-c','maintenance.auto=false',
         '-c','pack.threads=1','-c','index.threads=1',*a],check=True,capture_output=True,text=True).stdout
-hist={p:git('show',SNAP+':'+p) for p in paths}
-pins={p:dict(blob=git('rev-parse',SNAP+':'+p).strip(),bytes=len(s.encode()),
+try:
+    hist={p:git('show',SNAP+':'+p) for p in paths}
+    blobs={p:git('rev-parse',SNAP+':'+p).strip() for p in paths}
+except subprocess.CalledProcessError:
+    pinned=json.loads((D/'HISTORICAL_COMPARISON.json').read_text())['historical_inputs']
+    blobs={p:pinned[p]['blob'] for p in paths}
+    hist={p:git('cat-file','-p',blobs[p]) for p in paths}
+pins={p:dict(blob=blobs[p],bytes=len(s.encode()),
     sha256=hashlib.sha256(s.encode()).hexdigest()) for p,s in hist.items()}
 summary=json.loads(hist[paths[2]]); certificates=json.loads(hist[paths[3]])
 c,rows,d=parse((D/'generated/pilot_A/REPORT.md').read_text())
