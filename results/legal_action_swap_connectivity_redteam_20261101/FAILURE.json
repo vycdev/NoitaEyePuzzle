@@ -1,0 +1,104 @@
+{
+  "CPU": {
+    "all48fixed_slots_fee": 67.5,
+    "all_measured_child_cpu_extra": 11.983252,
+    "conservative_inclusive_seconds": 300,
+    "fixed_delivery_fee": 130,
+    "full_failed_catalogue_fee": 90
+  },
+  "C_before_failure": {
+    "branch": "REGULAR",
+    "checked": {
+      "candidates": 24324,
+      "field_groups": 9,
+      "paths": 1136,
+      "rows": 7980,
+      "vertices": 1740
+    },
+    "constructor_calls": 1,
+    "entire_tree": true,
+    "schema": "C-RT1",
+    "summary": {
+      "bad_rows": 0,
+      "candidates": 24324,
+      "components": 8,
+      "doubles": 0,
+      "edges": 6866,
+      "emission_errors": 0,
+      "epsilon": 1140,
+      "events": 11400,
+      "legal": 1132,
+      "paths": 1136,
+      "rejected": 608,
+      "replay_failures": 0,
+      "rows": 7980,
+      "rule_errors": 0,
+      "source_failures": 0,
+      "status": "COMPLETE",
+      "terminal_errors": 0,
+      "unchanged_rows": 7980,
+      "verdict": "PASS",
+      "vertices": 1740
+    },
+    "verdict": "PASS"
+  },
+  "UTC": "2026-11-01T23:45:18.661736+00:00",
+  "actual_stream_bytes": 35023988,
+  "additional_unused_reserves": 8,
+  "allowed_bytes": 30000000,
+  "cadence": "COMPLETED852/NEXT_DUE857 unchanged; no accepted completion",
+  "calls_before_failure": {
+    "C": 1,
+    "parser": 1
+  },
+  "collection": {
+    "administrative_preparation_failure_exit": 126,
+    "collected": 3,
+    "descendants": 0,
+    "owned_children": 3,
+    "probe_exit": -15,
+    "relaunches": 0,
+    "scientific_worker_failures": 1
+  },
+  "controls": {
+    "C_calls": 33,
+    "all_expected_outcomes_passed": true,
+    "parser_calls": 36,
+    "syntax_only": 3,
+    "total": 36
+  },
+  "excess_bytes": 5023988,
+  "failed_assertion": "sum(all11stream_bytes)<=UNIT['serialize'][3]",
+  "freeze_commit_original": "0d759f3b7e59cce5c0cd46a78d0d95bbe9cc6d02",
+  "historical_comparison": "NOT_AUTHORIZED_AFTER_REQUIRED_STOP; only allowed committed handoffs folded administratively",
+  "input_scope_qualification": "initial ledger regex/tracked filename discovery broader than narrow exact-path request; no detailed862kernels,864/865content,Eye/private/raw/truth/scratch opened",
+  "no_repair_retry_reseal_or_rescue": true,
+  "preparation_failure": "directory symlink interpreter command exit126 before Python; retained, fixed-work charged",
+  "readable_Eye_text": false,
+  "sealed_full_catalogues": 0,
+  "status": "FAILED_REQUIRED_COMPONENT_LIMIT_COLD_A",
+  "stream_bytes": {
+    "C": 523,
+    "decision": 322852,
+    "graph": 1261732,
+    "inverse": 2243544,
+    "metadata": 134,
+    "observer": 1918852,
+    "parsed": 11674628,
+    "path": 289132,
+    "physical": 5428842,
+    "report": 11674628,
+    "witness": 209121
+  },
+  "unrun": [
+    "coldB",
+    "PILOT_COMPARE",
+    "M_identity full",
+    "M_pre full",
+    "POSTPILOT_AUTHORIZATION",
+    "mainA",
+    "mainB",
+    "MAIN_COMPARE",
+    "step862 detailed note/theorem/arithmetic/controls/compact normalized comparison"
+  ]
+}

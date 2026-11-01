@@ -1,10 +1,82 @@
-## Daily summary — November 1, 2026 (UTC), step860
+## Daily summary — November 1, 2026 (UTC), step863
 
-We independently confirmed that a message can be decoded from its beginning even when no fixed local output window can reveal the original letter.
-Two implementations and a separate checker agreed on all 140 prescribed examples, and all 21 controls and both complete physical mutants behaved as expected.
-Both main runs matched exactly, but an early batch exceeded the limit on simultaneous administrative calls, so this work does not qualify as a completed independent review.
-We preserved earlier failures, folded only the two authorized committed handoffs with their original provenance, and kept the research schedule unchanged.
-No Eye data was accessed or readable Eye text found; work on this local decoding question now rests while the next proposed task develops a distinct deck construction.
+We independently proved when a fixed reading position gives an action that prevents repeated neighbouring symbols and how every legal action can be reached by legal swaps.
+The full first catalogue passed its independent checker on all 7,980 artificial messages, and all 36 controls behaved as expected.
+Writing that catalogue exceeded its frozen storage component, so we stopped before the second catalogue, full faults or main runs and did not complete the independent review.
+We preserved the earlier omitted controls and invalid main approval, folded only the two authorized committed handoffs with their provenance, and left the research schedule unchanged.
+No Eye data was accessed or readable Eye text found; the next proposed task is to design a new independently audited accounting contract before another complete review.
+
+<!-- step863 legal-action-connectivity-redteam -->
+## Step863 — legal action connectivity proved; required component failure stops first pilot
+
+Planner remains **COMPLETED852 / NEXT_DUE857**, overdue. Status **FAILED_REQUIRED_COMPONENT_LIMIT_COLD_A**. Freeze `0d759f3b` preceded every physical result; all36controls and the full coldA parser/C reconstruction passed, but all11stream writes total35,023,988bytes exceeded the ORIGINAL30,000,000byte serialization component. No repair/retry/reseal, component transfer, global-slack rescue or dependent scientific run follows. No completed independent review or cadence credit.
+
+|Date / Tier / ID|Question / frozen method|Result / evidence|Scope and decision|
+|---|---|---|---|
+|2026-11-01 /Tier1 /863-proof /862-R1|Independent universal fixed-reader domain-action proof before862details.|Legal iff U^-1(r_a) outside R; nonempty legal graph connected with path<=N-1; (N-A)(N-1)! vertices, degree C(N,2)-A, independent full-menu Cartesian product. N1/A=N empty, N2/A1 singleton. [Report](LEGAL_ACTION_SWAP_CONNECTIVITY_REDTEAM_20261101.md).|No mixing, ciphertext-conditioned connectivity, coupled prior/fixed cycle type, variable readers or inverse convention extension. Full native source-bank injection/no-double proof; no Eye evidence.|
+|2026-11-01 /Tier1 /863-coldA|Independent image-array A and third inverse-matching/BFS/dictionary C, full original inverse/replays/copies/reset and entire strict parsed report.|C verifies1740vertices/1132legal/608rejected/24324candidates/6866edges/8components/1136paths;7980rows/11400primaryevents/1140epsilon,0source/replay/rule/double failures. All7980rows unchanged. C success precedes worker's serialization-size assertion; NO sealed catalogue receipt.|B token/matching implementation is frozen but full coldB/mainB UNRUN. No whole-byte/semantic A/B match claimed.|
+|2026-11-01 /Tier1 /863-controls|All semantic and boundary controls actually traverse parser/C, prospectively correcting861omission within this independent task.|36/36expected outcomes:33parser+C calls,3syntax-only. Lawful zero-size, A=N, N1, singleton, epsilon and zero/unchanged, plus true cap0 INCOMPLETE branch with0constructors, all explicit receipts. Faults include graph/path/endpoint/inverse, actual reset/action/order, omitted/duplicate/all-empty rows and forged witness/verdict/summary/completion.|861historical empty/cap0 omission and invalid numerical-main authorization stay unchanged. Small controls do not substitute for either full mutant.|
+|2026-11-01 /Tier1 /863-stop|Whole frozen component book, six actual+eight ADDITIONAL reserves and prospective16equivalent gate.|Initial/static16eq+fixed forecast4,978,000occ/253,500,144coords/482,750,096scalar/3.275GB/1637.5CPU passes on paper. ACTUAL first stream writes35,023,988>30,000,000, excess5,023,988. Static checker therefore insufficient as a complete construction-to-output bound. Failed full unit and ALLfixed fees retained.|ColdB/pilotcompare/bothfullmutants/postpilot/mainA/mainB/maincompare/historical862normalizedreview UNRUN by mandatory rule. Eight reservesunused. No receipt or cap change.|
+|2026-11-01 /Tier1 /863-runtime-scope|Serial administrative calls, one science child at a time, unchanged754bootstrap/absolutePython12 -I-S-B, one-thread, no inheritedOWNtimers.|3/3ownedchildren collected incl probeSIGTERM-15 and failedcoldA; no descendants/relaunches. Conservative inclusive300CPUseconds includes full failed90fee+all48fixed67.5+delivery130+11.983252measuredchild extra. One pre-freeze command exit126 before Python preserved. Initial filename/text discovery broader than exact request, scope-qualified.|No detailed862sources/ignoredbulk,864/865content, Eye/private fixture/historical answers/raw/truth/scratch/other-clone writes, games/login/install/download/contact/post/process/settings/power/event logs.98%+equivalence unchanged/unused; no weights/bits/source prior/Eye likelihood/Tier2/recovery/cadence.|
+|2026-11-01 /Tier1 /863-admin-launch qualification|Preserve exact administrative command conventions.|Freeze artifact check and first delivery map build used absolute owner Python-I-B, omitting-S/bootstrap; all science used requested-I-S-B/unchanged754. Successful admin check results retained, no whole-contract launch compliance claimed.|Subsequent checks use full requested launch form. No scientific repair/rerun.|
+|2026-11-01 /Tier1 /863-housekeeping|Fold only ready committed861/862handoffs verbatim with originalSHA256/blob/commit provenance.|861required controls omitted and numerical mains invalid, plus its filename-scope qualification, remain explicit.862handoff's claims retained as supplied, detailed independent comparison UNRUN.860own SIX-call/scope failure remains separate;858/859alreadyfolded860notrepeated.|No AGENTSgrowth or new map node; existing map history only, brief/readme/checks updated. Six followups ranked below; none started.|
+|863-U1 /unstarted rank1|Design a new independently audited full-output/component accounting contract for this exact review, paying all11streams and parser/C branches before a fresh freeze.|UNSTARTED; do not repair or rerun this freeze.|Single proposed NEXT; requires new direction.|
+|863-U2 /unstarted rank2|Under a future new direction, finish a full cold token/matching reconstruction and both named physical mutants with original inverse/replay.|UNSTARTED.|No copied862kernels or dropped rows.|
+|863-U3 /unstarted rank3|Independently normalize862compact identities and physical/source/replay units only after qualifying own seals.|UNSTARTED.|Handoff wording is not a validated discrepancy.|
+|863-U4 /unstarted rank4|Audit a concrete existing solver's use of these legal swaps before any mixing claim.|UNSTARTED.|No topology extension here.|
+|863-U5 /unstarted rank5|For the exact861Fano example, specify an anchored ordered-generator observer with explicit reset/source costs.|UNSTARTED.|Preserve861control failure; no character-study restart.|
+|863-U6 /unstarted rank6|Study source-state interfaces only when a NEW named consumer changes a decision.|UNSTARTED.|No third856/859decoder retry.|
+
+
+<!-- step863 verbatim committed step861 -->
+## Administrative fold of step861
+
+Source `notes/pending/step861_IDEAS_ROWS.md`; SHA256 `70b1614e4c923b1cc420526498a4428079b54767db7d234f93ef4a774ddf4b54`; Git blob `289275c401ada6bad1e71ce197a474ec46dd9c9c`; last source commit `13246f1c04e9b29eb5f51e6449e509e30d33f08f`. The following handoff is copied verbatim. This is administrative provenance, not an independent review or acceptance of its claims.
+
+# Step861 lane2 pending handoff — new1073/858-PC1
+
+The specified Fano point/plane83-site actions have identical fixed-point characters for every source word, yet no simultaneous site naming; six exact numerical catalogues support the proof and both full mutants have their predicted physical failures. A late audit found that empty-domain and cap0 controls never entered parser/C, so the numerical mains earn no compliant-main, completed-screen or cadence credit, and no readable Eye text appeared.
+
+|Tier1 / step861 row|Question / work|Result and limits|
+|---|---|---|
+|861-proof / new1073 /858-PC1|Can entire source-word fixed-point characters coincide for inequivalent83-site deck menus?|YES mathematically: rank(M−I)=rank(M^-T−I), plus76 iff word length divisible76. Actual S/ST generates GL(3,2),168 elements/336 product edges; stabilizer24 has no fixed nonzero normal; all5040 seven-site intertwiners rejected; global7+76 orbit structure excludes83-site naming. Supplied inverse/no doubles/common-word covariance proved; fixed0^7+1^76 jointly cover83 for both A27/30 and names. No source flatness/mod101/language/Eye likelihood. [Report](../FANO_DUAL_DECK_CHARACTERS_20261101.md).|
+|861-full-route|A binary matrices/decks, B incidence/ownership permutations, separate C Gaussian rows; fixed672matrix+56path rows.|Six728-row catalogues=4368physical rows/4272events/48epsilon. Both cold and main nine-stream comparisons match1,961,169bytes/side whole bytes AND semantics; main C199261visits. MainB absent storage, no A reads before seal. One author/shared literal recipes/schema/parser disclosed. Numerical execution only after final control audit; no qualifying main.|
+|861-physical-mutants|Two full physical mutants retain original supplied inverse/source replay and all rows.|M1 plane→point:324matrix/8path failures,28bad events,344changed/384unchanged rows,83coverage,1intertwiner. M2 clock+2 both:672matrix/16path failures,608bad events,720changed/8unchanged rows,45coverage,106universal no-double violations,38clock order; seven-site nonconjugacy remains. Both complete truthful C reports; exact effects frozen before outcomes. Structural companions preserve characters, not natural-source nulls.|
+|861-required-control-FAIL|Audit complete production consumers rather than trust broad PASS.|19consumers=17semantic incl baseline/2syntax-only behave; but empty-domain literal and genuine zero-constructor cap0 outputs merely asserted/written, never parser/C. C has only full728 completion schema. REQUIRED_CONTROL_FAILURE_DISCOVERED_AFTER_NUMERICAL_MAINS; preserve original PASS/authorization receipts as insufficient; no repair/reseal/retry or completed-screen/marathon/cadence credit.|
+|861-accounting-runtime|Fund6actual+8ADDITIONALunused and independently authorize actual4+TWICEremaining2+8still-unused+full fixed.|Strict16 forecast1,028,000occ/148Mcoords/197.2Mscalar-parser/1.46GB/980CPU withinall ceilings. Actual full fees+fixed698000/68M/105.2M/860MB/680CPU; additionally measured all childCPU gives698.515846 conservative inclusiveCPU.15/15supervisedchildren collected incl ownedSIGTERM and one pre-freeze static failure;18.515846measuredchildCPU;8reservesunused. Components withinfees; no aggregate rescue.|
+|861-preservation-scope|Freeze103f5b78 before science; compact proof/code/certs/manifests; own three paths only.|Original UTC/rawGit/sourceblobs/bundle and rebase lineage preserved. Ignored24,376,529bytes pinned, exact commands documented; staged artifact/whitespace and low-threadGit required. Initial filename discovery broader thanexactpathrule disclosed; no private/raw/truth/other-running-lane content opened. No Eye fit/hash, external post/login/install/game/contact/process/settings/power/event logs;98%+equivalence unchanged/unused, no weights/bits/SIGNAL/Tier2. Cadence COMPLETED852/NEXT_DUE857 stays overdue.|
+|861-U1 /unstarted rank1|New-freeze independent empty-domain/cap0 complete-pipeline report/parser/C semantics.|UNSTARTED; single best NEXT. No repair of861 undertaken.|
+|861-U2 /unstarted rank2|Smallest anchored ordered-generator separator for this exact point/plane pair.|UNSTARTED.|
+|861-U3 /unstarted rank3|Ordered-pair stabilizer orbits with explicit source/key/reset costs.|UNSTARTED.|
+|861-U4 /unstarted rank4|Exact source-observation equivalence with unknown D and supplied reader/reset framing.|UNSTARTED.|
+|861-U5 /unstarted rank5|Necessary flatness occupation constraints for this exact7+76 family.|UNSTARTED; no Eye/source prior.|
+|861-U6 /unstarted rank6|Higher ordered moments of this exact pair beyond the entire word character.|UNSTARTED; no alternate group/screen.|
+
+NEXT: Independently implement and audit empty-domain and cap0 complete-pipeline consumers under a new freeze before any further controlled character study.
+
+
+<!-- step863 verbatim committed step862 -->
+## Administrative fold of step862
+
+Source `notes/pending/step862_IDEAS_ROWS.md`; SHA256 `e61ade842e5881e9b6b304e2c8887b28f0a9e3bdcfd2c8a3e83cee3bd7f7bb24`; Git blob `af8b42683afec3b11d8810591da25abbd587bef5`; last source commit `dbb205941db42a19e4138056586793c2c52ae1a3`. The following handoff is copied verbatim. This is administrative provenance, not an independent review or acceptance of its claims.
+
+# Step862 lane3 pending handoff
+
+Every nonempty unrestricted legal fixed-reader action domain is connected by legality-preserving domain swaps, with a constructive path of at most N−1 swaps; A=N is empty and N2/A1 is the sole singleton. Complete tiny graphs, native paths, independent physical/inverse consumers and both full false-rule mutants pass, but this establishes no mixing time, posterior connectivity, recovery method or Eye evidence; no readable Eye text appeared.
+
+|Tier|Idea / finite scope|Result|Evidence / limits|
+|---|---|---|---|
+|1|862/new1074/858-MB1: ENTIRE unconditioned legal action-key topology, fixed distinct readers, emit then right-compose|PROVED: for every N>=1,1<=A<=N,r_a inR, legal iff U^-1(r_a) outsideR; connected iff nonempty A<N, path<=N−1; A=N empty, only singleton N2/A1|Independent full menu product has L^A vertices, L=(N−A)(N−1)!, bound A(N−1). No coupled-prior/fixed-type/ciphertext/variable-reader/inverse-convention extension. [Report](../LEGAL_ACTION_SWAP_CONNECTIVITY_20261101.md), [proof](../../results/legal_action_swap_connectivity_20261101/THEOREM.md).|
+|1|Full tiny N3–6/A2,R=(0,2), both whole-law names; native83/A27,30 fixed endpoints only|1740 tagged vertices:1132 legal/608 rejected;24324 candidates,6866 edges,8 components;1136 explicit paths, max tiny5/native82|A image/B matching/C DFS agree. Every illegal/candidate/component/path retained; native four C83->C83^3 paths, no83! enumeration. No source-free flatness/mod101/decoder claim.|
+|1|Physical coupling and whole-law covariance, supplied full key/readers/reset|Per route7980 rows/11400 primary+22800 copy/reset events; original inverse/replay, full source-bank injection/no doubles and covariance pass|Seven valid binary words including1140epsilon. Six full routes,47880 rows/68400 primary events; shared author/schema/parser/orchestration disclosed, separate A/B physical/inverse/observer and C kernels. Whole naming is covariance, not a null.|
+|1|Required controls and full false-rule mutants|7 accepted complete lawful+1 genuine cap0 INCOMPLETE;19 semantic faults/3 syntax-only rejections; all pass expected gates|M1 wrong physical/source/replay4560/2042/4560,1140doubles,3420unchanged. M2 6840/6840/6840,242doubles,1140epsilon unchanged; original graph/paths identical, M2 terminal decks preserved. Both FULL domains and actual consumer complete.|
+|1|Cold/main entire-stream checks and frozen funding|Both cold and main A/B10streams/10239251bytes each match whole bytes+semantics; absent-storageB seals before comparison|Sole freeze49e88a12f2a05d9f55f6d934cc4f580502e3f8e8 at22:51:58Z before science; start22:27:00Z, paper1498.5s<45min. No required failed/unrun stage; two PRE-FREEZE rejected draft budgets preserved, no post-outcome repair.|
+|1|862 accounting/runtime/delivery|Strict16eq+fixed:1.94Mocc/158Mcoord/198.8Mscalar/1.96GB/1090CPU all within NEW ceilings; eight reserves UNUSED|Actual conservative charged840000occ/68Mcoord/80.8Mscalar/860MB/690inclusiveCPU; measured child21.932706+supervisor.064917s;15/15supervised children collected incl SIGTERM23, no helpers. All3report-family parser passes funded; no observed-cost refund.369ignored files/62444621bytes manifested.|
+
+No shared IDEAS/README/AGENTS/map edit/build, other pending file or other-clone write. No Eye/private fixture/historical answer/corpus/game/saves/login/download/install/contact/external research post/other-process/settings/power/event-log action;98%+equivalence gate unchanged/unused, no weights/bits/source prior/Eye likelihood/Tier2/recovery credit. One controlled screen does not automatically renew marathon/cadence: COMPLETED852/NEXT_DUE857 remains overdue pending planner acceptance of a qualifying independent review. Six ranked follow-ups are UNSTARTED; rest extensions absent an actual new consumer.
+
+NEXT: Independently red-team the legal-action connectivity proof, certificates and accounting for planner review.
+
 
 <!-- step860 local-inverse-obstruction-redteam -->
 ## Step860 — universal local decoding obstruction verified; administrative resource violation
