@@ -1,0 +1,22 @@
+print('786_START_ENTRY',flush=True)
+import faulthandler;faulthandler.enable()
+import sys,pathlib
+sys.path.insert(0,str(pathlib.Path(__file__).resolve().parent))
+from base786 import *
+import subprocess
+
+def node(mode,jobs,tag):
+ p=G/(tag+'.jobs.json');p.write_text(canon(jobs));out=G/(tag+'.jsonl');log=(G/(tag+'.node.log')).open('wb')
+ rc=subprocess.run([str(G/'watch786'),tag,'900',str(D/'nodeexec786.py'),mode,str(p),str(out)],stdin=subprocess.PIPE,stdout=log,stderr=subprocess.STDOUT).returncode;log.close();assert rc==0,('node',tag,rc);return out
+
+def start():
+ clock('stage0_before')
+ paths=['notes/WORD_UNITS_AND_CODE_HISTORY_20261024.md','notes/PLAINTEXT_ALPHABETS.md','notes/MARATHON42_20261031.md','notes/FENCE_RAIL_PARITY_20261031.md','notes/RAIL_LABELLED_KEY_COUNTS_20261030.md','notes/ACTION_STRENGTH_DOSE_V2_20261030.md','notes/SPARSE_READER_DOSE_20261030.md','notes/FLOOR_MULTIPLICITY_20261031.md','notes/FAIR_BACK_TEXT_20261031.md','notes/MAP_CORNER_REDTEAM_20261031.md','results/map_corner_redteam_20261031/run759.py','results/map_corner_redteam_20261031/core759.cpp','results/floor_multiplicity_20261031/reduce770.py','results/fair_back_text_20261031/reduce775.py','results/marathon42_20261031/common781.py','results/marathon42_20261031/cipher781.py','results/marathon42_20261031/pre781.py','results/marathon42_20261031/source781.cjs','results/marathon42_20261031/reduce781.py','results/fence_rail_parity_20261031/keys782.cjs','results/fence_rail_parity_20261031/keyexec782.py','results/lazy_deck_search_20261031/BANK_PROOF.md','results/key_selected_return_20261031/boot754.py','results/solver_portfolio_eye_20261031/watch765.cpp','results/flat_arm_redteam_20261030/audit751.py','results/flat_arm_redteam_20261030/core751.cpp','results/dial_fair_bx_20261031/physical778.cpp']
+ save('PINS.json',dict(files=[dict(path=p,sha256=sha(ROOT/p)) for p in paths],unchanged=True,excluded_steps=[784,785],allowed_Eye_receipts=['results/repeat_map_20261029/EYE_REPEAT_MAP.json','results/coded_input_deck_20261030/PASSAGE_POSITIONS.json','results/eye_return_ties_20261030/SITES.json','results/coded_reader_cover_20261030/EYE_GAPS.json']))
+ save('START.json',dict(utc=START.isoformat(),deadline=(START+datetime.timedelta(hours=4)).isoformat(),reserve_start=(START+datetime.timedelta(minutes=215)).isoformat(),clock='UTC elapsed as awake on never-sleeping Mac',worker_limit=1,numerical_threads=1,namespace=786000000))
+ save('PROJECTIONS_PRE_DRAW.json',dict(frozen=clock('stage1_projection_freeze'),no_selection=True,lower_source_for_shrink='WP',basis='WP has noisy 30-unit donor and few source24 windows; token-scale fields have longer exact donors. Projection uncertainty is large and no projection gates a cohort.',cells={a:dict(S2=[35,100] if a.endswith('WP') else [25,90],bins=[[0,20],[0,25],[5,40],[5,45],[5,55]],M=[10,40] if a.endswith('WP') else [8,25],largest=[3,20] if a.endswith('WP') else [3,8],CMm5_rate=[0,.005] if a.endswith('WP') else [0,.015],H82='NOT_BUILT_LITERAL_SELF_SWAP' if a.startswith('H82') else None) for a in PRIMARY}))
+ save('PROTOCOL.json',dict(primary=PRIMARY,built_expected=BUILT,reference=REFERENCE,report_only=REPORT+['H83'],H82_literal='Eight disjoint transpositions containing (h,S^-1(r)); at r=S(h) this is the forbidden self-transposition (h,h). NOT_BUILT unless exact frozen law has a legal action. No replacement law.',sources=['BASELINE','RECORD_LEMMA_FIELDS'],vocabulary='per-book full frequency, ties first occurrence, casefold; drop other tokens',token_scale='round weighted retained mean letters (spaces excluded), multiply each word-count length once',source_failure='Global no24 before cipher; count own failures and whole trial drops; no failure-rate verdict limit',stage3=dict(n=256,nulls=64,instrument_n=256),stage4=dict(n=2048,nulls=1024,report_n=256),sign_alpha=.002,labels=['FAILED_CONTROL','INCOMPLETE','INSTRUMENT_WEAK','NO_WORD_MACHINE','UNPOWERED','WORD_CANDIDATE','WORD_PARTIAL','NULL_REACHES','WORD_NONE','WORD_MIXED'],power=dict(high=.015,low=.001,reference=.003,null=.0002,gate=.80),repairs=dict(no_value=4,logic=2,format=3)))
+ seal(dict(controls_done=False,failed_control=False,complete=False,instrument=True,powered=True,machines={'K41':'BUILT','I41':'BUILT','H82':'NOT_BUILT'},repairs=dict(no_value=0,logic=0,format=0),source_failures={},no_value_drops=0))
+ save('REPAIRS.json',[])
+ checkpoint('stage0_pins',status='PINNED_CONTROLS_IN_PROGRESS')
+if __name__=='__main__':start()

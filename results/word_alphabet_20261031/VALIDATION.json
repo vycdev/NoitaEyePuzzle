@@ -1,0 +1,114 @@
+{
+  "STARTUP_STALLS": [],
+  "clock": {
+    "awake_seconds": 8380.641145,
+    "own_cpu_seconds": 1156.320732,
+    "stage": "validation_complete",
+    "utc": "2026-11-01T01:16:46.641145+00:00"
+  },
+  "delivery_state_hash": "7dd9ad34eba4fa2093be94cea776ef5d88d3d2c00e5d580ce89f48ab488432c8",
+  "objects": "OBJECT_REPLAY.json",
+  "passed": true,
+  "physical": "PHYSICAL_AND_SOURCE_VALIDATION.json",
+  "rebuild": "EMPTY_REBUILD.json",
+  "repairs": [
+    {
+      "cause": "Additional count-boundary oracle compared scipy binomial tail and integer-rational tail by exact floating equality; roundoff caused AssertionError.",
+      "clock": {
+        "awake_seconds": 643.259534,
+        "own_cpu_seconds": 0.192321,
+        "stage": "precheck_repair",
+        "utc": "2026-10-31T23:07:49.259534+00:00"
+      },
+      "cohort_rows": 0,
+      "fix": "Use tolerance1e-13 relative/1e-16 absolute solely in the independent oracle assertion. Production pair tails and all measurement code unchanged.",
+      "scientific_values_changed": false,
+      "type": "PRE_COHORT_NO_VALUE"
+    },
+    {
+      "cause": "The independent power-boundary fixture inherited controls_done=False from the previous intentionally incomplete production control ledger.",
+      "clock": {
+        "awake_seconds": 692.141901,
+        "own_cpu_seconds": 0.150733,
+        "stage": "precheck_fixture_repair",
+        "utc": "2026-10-31T23:08:38.141901+00:00"
+      },
+      "cohort_rows": 0,
+      "fix": "Set controls_done=True in the fixture ledger only; retain incomplete production state until checks pass.",
+      "scientific_values_changed": false,
+      "type": "PRE_COHORT_NO_VALUE"
+    },
+    {
+      "clock": {
+        "awake_seconds": 1592.860202,
+        "own_cpu_seconds": 4.810966,
+        "stage": "batching_reconciliation",
+        "utc": "2026-10-31T23:23:38.860202+00:00"
+      },
+      "fix": "Batch original source retries; reconstruct final filter counters from every original/internal attempt ledger.",
+      "late_count_reduction_only": true,
+      "retained_measurement_values_changed": false,
+      "type": "BOOKKEEPING_PERFORMANCE"
+    },
+    {
+      "fix": "Execute exact-boundary consumer and integrated all-label rehearsal; retire initial source cohort and partial pilot; redraw all study sources/pilot/main under fresh sealed seeds.",
+      "fresh_redraw": true,
+      "reason": "Required exclusive45 boundary mutation was not executed at45 before the first study arm.",
+      "receipt": "BOUNDARY_REPAIR1.json",
+      "scientific_function_values_changed": false,
+      "type": "LOGIC_REPAIR1"
+    },
+    {
+      "fix": "Compile the same exact merged-cycle enumeration before the fresh redraw;300 micro graphs,3 complete multigraph formulae and8retired full-size packets agree.",
+      "measurement_values_changed": false,
+      "receipt": "FAST_MERGED_CYCLE_CONTROLS.json",
+      "type": "PERFORMANCE_EQUIVALENCE"
+    },
+    {
+      "clock": {
+        "awake_seconds": 2898.723514,
+        "own_cpu_seconds": 213.731139,
+        "stage": "batching_reconciliation",
+        "utc": "2026-10-31T23:45:24.723514+00:00"
+      },
+      "fix": "Batch original source retries; reconstruct final filter counters from every original/internal attempt ledger.",
+      "late_count_reduction_only": true,
+      "retained_measurement_values_changed": false,
+      "type": "BOOKKEEPING_PERFORMANCE"
+    },
+    {
+      "fix": "Add predicate and actual serialized1.5%,1%,0% no-value fixtures alongside70% source failures; retire every affected cipher-pilot draw and redraw pilot/main.",
+      "fresh_cipher_redraw": true,
+      "observed_measurement_values_changed": false,
+      "reason": "Omitted inherited >1% no-value predicate in the authenticated finalizer.",
+      "receipt": "NO_VALUE_REPAIR2.json",
+      "type": "LOGIC_REPAIR2"
+    },
+    {
+      "change": "Report the775 empty nontrivial-class placeholder0 instead of781 placeholder1; retain raw rows and both views.",
+      "every_verdict_boolean_changed": false,
+      "measured_class_lists_changed": false,
+      "nonempty_class_sizes_changed": false,
+      "receipt": "LARGEST_775_CONVENTION.json",
+      "type": "BOOKKEEPING_EMPTY_CLASS_PRESENTATION"
+    },
+    {
+      "changed_receipts": 92,
+      "reason": "Compact disjoint result tables for the repository artifact budget. Part-byte hashes in index wrappers are refreshed; canonical numerical tables are identical.",
+      "type": "FORMATTING_ONLY_COMPACTION",
+      "values_identical": true
+    },
+    {
+      "change": "Spaces and cheapness wording in prose; no table, count, interval, comparison or verdict changes.",
+      "report_facts_hash": "441fdb7728f130cc5739f6c9c454b3c9a691643e8bffbf91722cfe3250a2a245",
+      "scientific_values_changed": false,
+      "type": "FORMATTING_ONLY_REPORT_READABILITY"
+    },
+    {
+      "change": "Spaces and cheapness wording in prose; no table, count, interval, comparison or verdict changes.",
+      "report_facts_hash": "441fdb7728f130cc5739f6c9c454b3c9a691643e8bffbf91722cfe3250a2a245",
+      "scientific_values_changed": false,
+      "type": "FORMATTING_ONLY_REPORT_READABILITY"
+    }
+  ]
+}

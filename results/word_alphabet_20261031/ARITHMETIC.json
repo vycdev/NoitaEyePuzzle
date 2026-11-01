@@ -1,0 +1,370 @@
+{
+  "bits": {
+    "H82_LITERAL": null,
+    "H82_if_replaced_by_uniform_condition_NOT_RUN": 5976.962446287489,
+    "I41_with_bank_and_reader_order": 2726.5015284545807,
+    "IRREG41_bank_count": 83,
+    "K0_common_key_upper_bound": 4920.078983756174,
+    "K0_ordered_8_pair_description_per_unit": 93.86073148772007,
+    "K41_fixed_frame_proxy": 4262.189291666932,
+    "R41": 2555.609897194437,
+    "R6_per_unit": 52.23684381765922,
+    "R8_at82_ILLEGAL": 5887.628711598237,
+    "R8_per_unit": 66.7527976942418,
+    "deck": 413.8993006704089
+  },
+  "cap": {
+    "H82": "NOT_BUILT_LITERAL: r=S(h) is a reader; its required transposition is (h,h), which is not a swap. Conditioning on U(h)=r with h fixed would define a different law and is not run.",
+    "IRREG_limit": 41,
+    "K0": "Fixed41-site source class is a constructor assumption, not a consequence of the rail cap: pinned K0 has a keyed S and ordered possibly overlapping swaps. Frozen adapter uses A41, the largest supported41-site regionF.",
+    "R_limit": 41,
+    "exact83": "Impossible for universal injective one-unit/one-label output on 83 labels. Eighty-three nominal words may survive only by abandoning a premise.",
+    "proof": "At the next state an injective bank must omit the previous label, so A<=83-1. In a pull-action deck U_j, universal legality is r(j) not in U_j(R).",
+    "universal": 82
+  },
+  "closed_bank": [
+    {
+      "N": 2,
+      "checks": 2,
+      "legal": 1
+    },
+    {
+      "N": 3,
+      "checks": 12,
+      "legal": 4
+    },
+    {
+      "N": 4,
+      "checks": 72,
+      "legal": 18
+    },
+    {
+      "N": 5,
+      "checks": 480,
+      "legal": 96
+    },
+    {
+      "N": 6,
+      "checks": 3600,
+      "legal": 600
+    }
+  ],
+  "double_probabilities": {
+    "1018": {
+      "expected_doubles": 12.265060240963855,
+      "information_bits": 17.80220040996026,
+      "no_doubles": 4.37525820361495e-06
+    },
+    "867": {
+      "expected_doubles": 10.44578313253012,
+      "information_bits": 15.161598973905251,
+      "no_doubles": 2.728374152976493e-05
+    }
+  },
+  "legality_bits_iid_no_double_reference": {
+    "27": 1389.5101236281514,
+    "30": 1257.723441611293,
+    "41": 867.0,
+    "82": 0.0
+  },
+  "legality_qualification": "Exact count per known state, not independent ciphertext information under a shared unknown key. At a closed one-hole A82 bank every no-double ciphertext is readable under every legal key, so legality supplies zero information.",
+  "owner_arithmetic": {
+    "H82": "mandatory-swap law fails at one reader; no rescue drawn",
+    "K0_4262": "4262.230 proxy confirmed, but excludes actual keyed S/read descriptions and is not recoverable bits",
+    "R6_2556": "confirmed fixed labelled rail object",
+    "R8_5887": "confirmed arithmetic for an illegal A82 rail bank",
+    "probabilities": "confirmed to rounding"
+  },
+  "pair_counts": {
+    "all": 1018,
+    "unprotected": 867
+  },
+  "smallN": [
+    {
+      "A": 1,
+      "N": 2,
+      "actions_per_target": [
+        1
+      ],
+      "formula": 2,
+      "independent_banks": 2
+    },
+    {
+      "A": 2,
+      "N": 2,
+      "actions_per_target": [
+        0,
+        0
+      ],
+      "formula": 0,
+      "independent_banks": 0
+    },
+    {
+      "A": 1,
+      "N": 3,
+      "actions_per_target": [
+        4
+      ],
+      "formula": 3,
+      "independent_banks": 3
+    },
+    {
+      "A": 2,
+      "N": 3,
+      "actions_per_target": [
+        2,
+        2
+      ],
+      "formula": 0,
+      "independent_banks": 0
+    },
+    {
+      "A": 3,
+      "N": 3,
+      "actions_per_target": [
+        0,
+        0,
+        0
+      ],
+      "formula": 0,
+      "independent_banks": 0
+    },
+    {
+      "A": 1,
+      "N": 4,
+      "actions_per_target": [
+        18
+      ],
+      "formula": 4,
+      "independent_banks": 4
+    },
+    {
+      "A": 2,
+      "N": 4,
+      "actions_per_target": [
+        12,
+        12
+      ],
+      "formula": 2,
+      "independent_banks": 2
+    },
+    {
+      "A": 3,
+      "N": 4,
+      "actions_per_target": [
+        6,
+        6,
+        6
+      ],
+      "formula": 0,
+      "independent_banks": 0
+    },
+    {
+      "A": 4,
+      "N": 4,
+      "actions_per_target": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": 0,
+      "independent_banks": 0
+    },
+    {
+      "A": 1,
+      "N": 5,
+      "actions_per_target": [
+        96
+      ],
+      "formula": 5,
+      "independent_banks": 5
+    },
+    {
+      "A": 2,
+      "N": 5,
+      "actions_per_target": [
+        72,
+        72
+      ],
+      "formula": 5,
+      "independent_banks": 5
+    },
+    {
+      "A": 3,
+      "N": 5,
+      "actions_per_target": [
+        48,
+        48,
+        48
+      ],
+      "formula": 0,
+      "independent_banks": 0
+    },
+    {
+      "A": 4,
+      "N": 5,
+      "actions_per_target": [
+        24,
+        24,
+        24,
+        24
+      ],
+      "formula": 0,
+      "independent_banks": 0
+    },
+    {
+      "A": 5,
+      "N": 5,
+      "actions_per_target": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": 0,
+      "independent_banks": 0
+    },
+    {
+      "A": 1,
+      "N": 6,
+      "actions_per_target": [
+        600
+      ],
+      "formula": 6,
+      "independent_banks": 6
+    },
+    {
+      "A": 2,
+      "N": 6,
+      "actions_per_target": [
+        480,
+        480
+      ],
+      "formula": 9,
+      "independent_banks": 9
+    },
+    {
+      "A": 3,
+      "N": 6,
+      "actions_per_target": [
+        360,
+        360,
+        360
+      ],
+      "formula": 2,
+      "independent_banks": 2
+    },
+    {
+      "A": 4,
+      "N": 6,
+      "actions_per_target": [
+        240,
+        240,
+        240,
+        240
+      ],
+      "formula": 0,
+      "independent_banks": 0
+    },
+    {
+      "A": 5,
+      "N": 6,
+      "actions_per_target": [
+        120,
+        120,
+        120,
+        120,
+        120
+      ],
+      "formula": 0,
+      "independent_banks": 0
+    },
+    {
+      "A": 6,
+      "N": 6,
+      "actions_per_target": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "formula": 0,
+      "independent_banks": 0
+    },
+    {
+      "A": 1,
+      "N": 7,
+      "actions_per_target": [],
+      "formula": 7,
+      "independent_banks": 7
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "actions_per_target": [],
+      "formula": 14,
+      "independent_banks": 14
+    },
+    {
+      "A": 3,
+      "N": 7,
+      "actions_per_target": [],
+      "formula": 7,
+      "independent_banks": 7
+    },
+    {
+      "A": 4,
+      "N": 7,
+      "actions_per_target": [],
+      "formula": 0,
+      "independent_banks": 0
+    },
+    {
+      "A": 5,
+      "N": 7,
+      "actions_per_target": [],
+      "formula": 0,
+      "independent_banks": 0
+    },
+    {
+      "A": 6,
+      "N": 7,
+      "actions_per_target": [],
+      "formula": 0,
+      "independent_banks": 0
+    },
+    {
+      "A": 7,
+      "N": 7,
+      "actions_per_target": [],
+      "formula": 0,
+      "independent_banks": 0
+    }
+  ],
+  "ways_out": [
+    {
+      "cost": "At most82 units are then legal per state; a text restriction replaces universal support.",
+      "way": "reject/guard a forbidden next unit"
+    },
+    {
+      "cost": "The83 observed labels no longer count83 distinct words.",
+      "way": "multiple output labels per unit or variable output length"
+    },
+    {
+      "cost": "Unique local decoding needs side information or ambiguity is introduced.",
+      "way": "non-injective bank"
+    },
+    {
+      "cost": "A restricted text prior is required and must be tested.",
+      "way": "text law forbids next unit"
+    },
+    {
+      "cost": "The observed83 is no longer the machine alphabet; unobserved labels require a new law.",
+      "way": "more than83 latent output labels"
+    }
+  ]
+}

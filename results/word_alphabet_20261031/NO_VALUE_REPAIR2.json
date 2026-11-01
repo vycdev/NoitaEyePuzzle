@@ -1,0 +1,37 @@
+{
+  "actual_labels": [
+    "INCOMPLETE",
+    "WORD_CANDIDATE",
+    "WORD_CANDIDATE"
+  ],
+  "affected_cipher_cohorts": "Fresh v2 pilot retired in full; no v2 main started. Redraw pilot and main with disjoint seeds before credit.",
+  "all_observed_no_value_counts_zero": true,
+  "clock": {
+    "awake_seconds": 3418.301033,
+    "own_cpu_seconds": 9.98402,
+    "stage": "repair2_after",
+    "utc": "2026-10-31T23:54:04.301033+00:00"
+  },
+  "fixture_no_value_rates": [
+    0.015,
+    0.01,
+    0.0
+  ],
+  "fixture_source_failure": 0.7,
+  "gate": "strictly above1% no-value rate \u2192 INCOMPLETE;1% exactly allowed",
+  "integrated_labels": [
+    "FAILED_CONTROL",
+    "INCOMPLETE",
+    "INSTRUMENT_WEAK",
+    "NO_WORD_MACHINE",
+    "UNPOWERED",
+    "WORD_CANDIDATE",
+    "WORD_PARTIAL",
+    "NULL_REACHES",
+    "WORD_NONE",
+    "WORD_MIXED",
+    "SOURCE_70_PERCENT"
+  ],
+  "passed": true,
+  "source_census_reused": "No cipher/null no-value gate is read by the source-only A census. Source recipes, accepted rows and complete filter accounting remain unchanged and independently checked."
+}

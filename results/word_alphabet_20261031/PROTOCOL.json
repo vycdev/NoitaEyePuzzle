@@ -1,0 +1,75 @@
+{
+  "H82_literal": "Eight disjoint transpositions containing (h,S^-1(r)); at r=S(h) this is the forbidden self-transposition (h,h). NOT_BUILT unless exact frozen law has a legal action. No replacement law.",
+  "built_expected": [
+    "K41_WP",
+    "I41_WP",
+    "K41_WF",
+    "I41_WF"
+  ],
+  "labels": [
+    "FAILED_CONTROL",
+    "INCOMPLETE",
+    "INSTRUMENT_WEAK",
+    "NO_WORD_MACHINE",
+    "UNPOWERED",
+    "WORD_CANDIDATE",
+    "WORD_PARTIAL",
+    "NULL_REACHES",
+    "WORD_NONE",
+    "WORD_MIXED"
+  ],
+  "no_value_rule": "781 inherited: strictly above1% cipher/null no-value rate makes INCOMPLETE; source failures have no threshold.",
+  "power": {
+    "gate": 0.8,
+    "high": 0.015,
+    "low": 0.001,
+    "null": 0.0002,
+    "reference": 0.003
+  },
+  "primary": [
+    "K41_WP",
+    "I41_WP",
+    "H82_WP",
+    "K41_WF",
+    "I41_WF",
+    "H82_WF"
+  ],
+  "reference": {
+    "H82_WF": "K0_LF",
+    "H82_WP": "K0_LP",
+    "I41_WF": "I_LF",
+    "I41_WP": "I_LP",
+    "K41_WF": "K0_LF",
+    "K41_WP": "K0_LP"
+  },
+  "repairs": {
+    "format": 3,
+    "logic": 2,
+    "no_value": 4
+  },
+  "report_only": [
+    "R41_WP",
+    "R41_WF",
+    "CODE_WP",
+    "CODE_WF",
+    "H83"
+  ],
+  "sign_alpha": 0.002,
+  "source_failure": "Global no24 before cipher; count own failures and whole trial drops; no failure-rate verdict limit",
+  "sources": [
+    "BASELINE",
+    "RECORD_LEMMA_FIELDS"
+  ],
+  "stage3": {
+    "instrument_n": 256,
+    "n": 256,
+    "nulls": 64
+  },
+  "stage4": {
+    "n": 2048,
+    "nulls": 1024,
+    "report_n": 256
+  },
+  "token_scale": "round weighted retained mean letters (spaces excluded), multiply each word-count length once",
+  "vocabulary": "per-book full frequency, ties first occurrence, casefold; drop other tokens"
+}
