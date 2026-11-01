@@ -219,7 +219,10 @@ The [regeneration commands](../results/announced_label_failure_capacity_20261101
 preserve the FAILED pilot stop: do not execute its main command after this pilot.
 Administrative failed delivery uses failure_delivery844.py, which reads sealed
 objects only. Compact proof/code/receipts/note and pending844 handoff are committed;
-staged artifact and whitespace checks are required before push. No shared
+staged artifact and whitespace checks pass. A concurrent remote update rejected
+the first push; the clean delivery rebase preserved every original frozen byte,
+ID and UTC, with mappings in REBASE_PROVENANCE.json. No incoming scientific
+outputs were inspected and no science was rerun. No shared
 ledger/map/README/AGENTS edit or map build, other pending/clone write, external
 post/contact, game/Steam/login, download/install, system/power/event-log action,
 Eye read/hash/reconstruction/fit or private fixture/historical-answer access.
