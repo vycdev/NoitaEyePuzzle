@@ -1,0 +1,20 @@
+{
+  "start_utc": "2026-11-01T20:52:47Z",
+  "science_deadline_utc": "2026-11-01T23:22:47Z",
+  "delivery_deadline_utc": "2026-11-01T23:52:47Z",
+  "actual_catalogues": ["coldA", "coldB", "minimum", "shift", "mainA", "mainB"],
+  "unused_spares": 8,
+  "main_count": 2,
+  "main_multiplier": 2,
+  "preparation_passes": 12,
+  "phases_per_body": 10,
+  "catalogue_cpu": 25,
+  "catalogue_report_bytes": 4000000,
+  "catalogue_row_factor": 12,
+  "controls": ["epsilon", "unaryN2", "impossibleN1", "unchanged", "naming", "incomplete", "reset", "bin", "feedback", "inverse", "naming_fault", "omit_fixture", "omit_empty", "duplicate", "verdict", "observer", "report_missing", "report_trailing"],
+  "preparation": {"occ": 0, "coordinates": 0, "transitions": 0, "bin_incidences": 0, "pairs": 0, "row_visits": 0, "parser_bytes": 2000000, "cpu": 60},
+  "control_provision": {"occ": 20000, "coordinates": 2000000, "transitions": 20000, "bin_incidences": 400000, "pairs": 5000, "row_visits": 20000, "parser_bytes": 8000000, "cpu": 60},
+  "delivery_provision": {"occ": 20000, "coordinates": 2000000, "transitions": 20000, "bin_incidences": 400000, "pairs": 5000, "row_visits": 20000, "parser_bytes": 16000000, "cpu": 180},
+  "controller_cpu": 30,
+  "ceilings": {"occ": 400000, "coordinates": 32000000, "transitions": 600000, "bin_incidences": 4000000, "pairs": 50000, "row_visits": 200000, "parser_bytes": 512000000, "cpu": 900}
+}
