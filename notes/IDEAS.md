@@ -1,4 +1,92 @@
-## Daily summary — November 1, 2026, step848
+## Daily summary — November 1, 2026, step851
+
+We independently proved a rule for deciding whether a finite message machine undoes its own transformation when applied twice.
+Two complete implementations agreed on all 148 machines and 1,208 examples, with 115 positive and 33 negative decisions.
+The exhaustive small checks, eleven lawful controls, nineteen rejection checks and two full physical faults all behaved as expected.
+A final audit found that the frozen plan had not jointly funded eight additional reserve runs and had missed repeated preparation work, so the required accounting gate failed despite the completed numerical work.
+No Eye data was used or readable text found, and further experiments require a concrete use and a correctly funded plan.
+
+<!-- step851 finite-transducer-reciprocity-redteam -->
+## Step851 — independent finite reciprocity verification; required reserve failure
+
+Planner accepts **COMPLETED848 / NEXT_DUE853**. This audit does **not** renew cadence: its mathematical/numerical replication is complete, but the required prospective reserve and preparation component gates FAILED, discovered after both main outputs. Preserve848's substantive completion,845partial,844failedpilot and842reserve-stop.
+
+|Date / Tier / ID|Question and frozen method|Result and evidence|Scope and decision|
+|---|---|---|---|
+|2026-11-01 / Tier1 /851-proof /new1053 /850-R1|Independent arbitrary finite locally permuting Mealy proof and inverse before850detailed science.|Paper542144a3 at20:04:27Z,92s after20:02:55Zstart; full freeze06826d92 at20:18:37Z. Reachable composition edge iff T²=id, complete closedYES, shortest sourceNO length1..R..Q², inverse updates from RECOVERED source. Empty alphabet addendum/control pre-outcome. [Report](FINITE_TRANSDUCER_RECIPROCITY_REDTEAM_20261101.md).|Theorem verified; source composition distinct from wire/reversal/raw-state/residual identity. FORK reachable3-cycles remainYES. No850executable imported/run, no852/853science.|
+|2026-11-01 / Tier1 /851-domain|Cartesian A expansion exactly matches literal148input tables; C/B supplied literal declarations; frozen absent-shortest tiny word rule.|1196base+12independently found binary witnesses=1208traces;128Q2/A2,2Q1/A2,6Q1/A3,4ternary,8native.115YES/33NO; NOlength1/2/3 counts2/16/15;349reachable/234unreachable pairs,1298labelled edges;148epsilon. Native only6specifiedwords.|Complete finite domain, no selected filter/rescue or native search. Known outcomes/one author/shared recipes,observer,renderer/parser/accounting limit independence; not blindness/fresh-source replication.|
+|2026-11-01 / Tier1 /851-consumer|A composition BFS; B explicit inverse-machine equivalence/recovered-source ordering; C DFS closure, shortest-path relaxation, separate physical inverse/replay and full parser.|All certificate roots,closed labels,parents/depths,NOreplay/minimality checked. Tiny radix oracle1945words/140models through proven R. Cold/main six full sealed streams1052953bytes exactly equal; B storage absent/no A reads.|Numerical mains executed after insufficient authorization; outputs retained, no compliant main/whole-task completion credit. All12fields/1208rows checked, omissions continue full expected-domain work.|
+|2026-11-01 / Tier1 /851-controls|Actual physical->observer->decision->complete report->ENTIRE parser->separate consumer.|11lawful routes/19fault rejections pass incl empty-A,epsilon,unreachable/redundant,cap0INCOMPLETE,full BAD ternary source/state conjugacy,missing closure/witness/nonminimal/reset/naming/final/verdict/false completion. Deliberate diagonal-only FINAL consumer wrongly accepts later100→110→101; correct C rejects.|Checker/interface sensitivity separate from physical power. Naming covariance is not a null; conjugacy is full selected fixture, not all-model enumeration.|
+|2026-11-01 / Tier1 /851-mutants|Two full physical catalogues rebuild ALL1208rows and complete14496field checks each.|Second-original-update:116actual second outputs differ,312rows changed/896unchanged,544field errors. Transformed-input inverse:116actual recovered-source/replay failures,312changed/896unchanged,660field errors. Both retain148empty and all unchanged rows; no certificate/schema/exception-only sensitivity.|Physical sensitivity passes. Additional196path-only rows/mutant retained. Four lawful+two mutants are six ACTUAL routes, not eight reserves.|
+|2026-11-01 / Tier1 /851-accounting-FAIL|Frozen nominal doubled forecast149100constructions/11800000labels/429CPU; nominal premain91925/5987473/311.313621 retained.|REQUIRED_RESERVE_GATE_FAILED_DISCOVERED_AFTER_MAIN: joint six actual+EIGHT ADDITIONAL reserve component bounds imply162700>150000constructions and12900000>12000000labels. Separate scalar8-equivalent check did not jointly fund schedule. Preparation2×180=360>300construction envelope;55502>30000input parser visits.|USEFUL_PARTIAL; main should have stopped before launch, discovered after main, not falsely labelled NOT_RUN. No post-pilot repair/reseal/relaunch, smaller domain or retrospective observed-cost rescue. [Audit](../results/finite_transducer_reciprocity_redteam_20261101/RESERVE_AUDIT_FAILURE.json). No851cadence renewal.|
+|2026-11-01 / Tier1 /851-history-runtime|Only after all own streams sealed20:20:48.902486Z read850compact proof/count/certificates.|1036/1036normalized fields across148certificates agree, all family/verdict/witness/pair/edge/oracle counts and mutant312/896/116agree. Schemas1052953vs993186bytes legitimately differ;400/402historical hidden-update counters not equated. Actual67805constructions/3588622inclusive labels;3.257943measured supervisedCPU/264.257943conservative(round265);9/9owned probe/science children collected plus direct preparation=10/10journal,0stalls/relaunches/worker crashes.|Actual global caps pass, prospective reserve/component compliance FAILED separately. Freeze/paper/source blobs unchanged. No Eye/private/historical-answer/other-clone/package/download/game/login/contact/post/process/settings/power/event-log action;98%+equivalence gate unchanged/unused;no weights/bits/natural-source/passive/Tier2/recovery credit.|
+|2026-11-01 / Tier1 /851-housekeeping|Fold committed849/850handoffs with source SHA256/blob/commit, rebasing report links only; no846/847duplication.|IDEASfive-sentence daily brief, README/map history and required map/tests/artifact/whitespace checks. AGENTSunchanged; original scientific freeze/delivery lineage preserved across rebase.|AcceptCOMPLETED848/NEXT_DUE853;851required reserve failure withholds whole-task credit. Both finite-reciprocity extensions and earlier stack refinements rest absent a concrete consumer.|
+|851-U1 /unstarted rank1|Identify a concrete existing cipher-family consumer whose conclusion needs the finite reciprocity decision, including paid reset/naming/entering state.|UNSTARTED; single best next.|No general extension authorized.|
+|851-U2 /unstarted rank2|Prove a joint actual-plus-eight-reserve budget for THAT consumer, charging every preparation revisit.|UNSTARTED.|Do not repair/rerun this freeze after outcomes.|
+|851-U3 /unstarted rank3|Audit source-versus-wire reciprocity at that consumer's public interface.|UNSTARTED.|No passive or recovery inference.|
+|851-U4 /unstarted rank4|Specify complete certificate interoperability for that named consumer.|UNSTARTED.|No generic re-encoding of850.|
+|851-U5 /unstarted rank5|Verify finite state and fixed reset assumptions at every stopping point of that consumer.|UNSTARTED.|No automatic state-minimization campaign.|
+|851-U6 /unstarted rank6|Terminal-output/residual extensions only where the named consumer changes a conclusion.|UNSTARTED.|Rest otherwise.|
+
+## Step851 fold of committed step849 handoff
+
+Original source `notes/pending/step849_IDEAS_ROWS.md`, SHA256 `3440442a967a676fd93322cafff67163e365273a34a09ec7c24c16e09ef15317`, Git blob `f7e462cc46654c59393336637104fc4a9eb2598f`, last source commit `868cc6653ba64cac6cbd5ad40248885fd6af10fa`. Text and qualifications retained; only relative report links are rebased from `pending/` into `notes/`.
+
+# Step849 lane2 Tier1 handoff
+
+Two independently decoded multi-letter streams can share every wire label when
+their encoders receive the actual global predecessor; within fixed static bins
+and full-predecessor robustness, the sharp alphabet price is twice the larger
+source alphabet. The complete frozen synthetic checks and independent rebuild
+passed, no readable Eye text appeared, and copied blocks do not generally admit
+an entering-state output bijection.
+
+|Step / Tier|Question or construction|Result and numbers|Qualification / evidence|
+|---|---|---|---|
+|849 /1 /new1045,847-U1|Full-predecessor static Ci,a partitions of common Q, immediate Ei(a,p) excludes p, independent Di(c).|PROVED iff every bin>=2; sharp N>=2max(A0,A1). N4,A2/2 uses both full palettes and independent two-letter inverses; unaryN2 valid, singletonN1 impossible.|Known stationary homophonic-family extension, not universal coordinated lower bound, minimum feedback bits or dominance at unequal alphabets. [Report](SHARED_PREDECESSOR_STREAM_DECODING_20261101.md).|
+|849 /1 /selector-contract|Residue-bin cyclic successor when p in bin, else minimum; store ACTUAL emitted label.|Exact own-subsequence inverse/merged replay, arbitrary finite-stop no doubles, one label/source, zero additional-event delay. Fixed |bin|+1 coverage visits every label.|Pay encoder p access/update and external voice/schedule/reset/length/naming/bin descriptions; decoder gets no feedback. No flatness/service/recovered-bit claim.|
+|849 /1 /copy-feedback|Shared-reset prefixes versus general entering-state transport; matched feedback intervention.|N4 voice0[0,1,0] gives[2,1,0]/[0,1,0] from p0/p2, no bijection. Other-voice source change makes voice0 last output2→0 with identical own history. Identical-source own-feedback intervention [2,0,2]→[2,2,0].|847 own-history premise violated; no theorem refutation. Naming transports whole rule, is covariance not a null. Global predecessor is neither fixed per-letter cycle nor per-pool recency; no old Eye census repeated.|
+|849 /1 /complete-domain|633 tiny every-p words length0..2;15 native N83 recipes;12 prospective fixtures/24 bodies.|Each catalogue648base/660rows/672bodies/1862events,30empty. Four lawful+two mutants3888base/3960rows/4032bodies/11172events. EIGHT reserve equivalents5184base before fixtures/controls.|All no-change/empty rows retained. Native only(27,27),(30,30),(27,30),reset0,5 deterministic recipes; no search.|
+|849 /1 /required-pipeline|A chronological lists, B rank/partition, separate full C;24 production routes.|5lawful/19fault controls behave as frozen;22reach semanticC,2malformed reports reject at ENTIRE parser/zero later semantic credit. Full minimum mutant304bad base/848global doubles/881rule errors; shift456bad base/938source/949rule errors/293doubles.|Both full mutants have intact reporting and finish every660semantic rows;344/192 unaffected base retained. All cold/main/rebuild and defined gates pass, no exceptions or post-pilot repairs.|
+|849 /1 /sealed-rebuild|Cold/full A/B and unchanged main/absent B, all5streams sealed before comparisons.|527982bytes/catalogue exactly equal. One author/known outcomes/shared recipes/schema/report; B imports noA and C neither.|Algorithmic reconstruction, no human/blinding/fresh-source replication/cadence credit.|
+|849 /1 /resource-freeze|Original1d96b940b7652782d4f66541d27ba8d6f9e61526 at19:18:01Z, sourcefreeze19:17:54Z.|Before workers580CPU/98200source/5200000labels; factor-two471.743166/94923/4292401. Charged inclusive393CPU/71667source phases/13660body visits/2942237labels.8/8 own children collected, childCPU2.364516s;0graphs.|Parser4089rows/1676506bytes; C4077rows/1669443bytes. Original freeze UTC/hash/blobs preserved through rebase. No required gate failure. Full accounting and receipts in results/shared_predecessor_stream_decoding_20261101/.|
+|849 /1 /preservation|Synthetic only;846 nextdue851,845component-bound stop,844failedpilot,842reserve stop and ALL prior qualifications retained.|No readable Eye text, Eye read/hash/fit, shared ledger/map changes,848/850 dependency, packages or prohibited actions.|Owner98%+equivalence unchanged/unused; no natural-null/likelihood, passive identifiability, weights/key bits/new family coverage/Tier2/recovery/independent-cadence credit. Rest refinements without a concrete consumer.|
+|849-U1 /1 /rank1|Identify a concrete downstream consumer for the paid feedback interface.|UNSTARTED.|Single best next task; no refinement authorized automatically.|
+|849-U2 /1 /rank2|Consumer-specific schedule/service contract.|UNSTARTED, rested.|Requires a concrete consumer.|
+|849-U3 /1 /rank3|Reachable-only predecessor interface.|UNSTARTED, rested.|No universal-bound inference.|
+|849-U4 /1 /rank4|Copied-block-covariant coordinated selectors.|UNSTARTED, rested.|Do not repair this frozen rule.|
+|849-U5 /1 /rank5|Constrained-source product reachability.|UNSTARTED, rested.|New explicit language required.|
+|849-U6 /1 /rank6|Passive hidden-voice/bin identifiability.|UNSTARTED, rested.|Requires a new frozen family-level consumer.|
+
+Lane1 owns the shared ledger/map. Only this pending file is written by lane2.
+
+NEXT: Identify a concrete downstream consumer for the paid shared-predecessor interface before any further interface refinement.
+
+
+## Step851 fold of committed step850 handoff
+
+Original source `notes/pending/step850_IDEAS_ROWS.md`, SHA256 `da0aaa1b9d7903d52b18a077f22e5fd52760176a3369d9f8fbcbdea90f28cf68`, Git blob `4c4354e8c2dfc8d732803050cc12b24903a5627c`, last source commit `20627c427a84a09824f95147404c50eb55536626`. Text and qualifications retained; only relative report links are rebased from `pending/` into `notes/`.
+
+# Step850 handoff — lane3, new1046/845-U3
+
+A finite deterministic source transducer is reciprocal exactly when every
+reachable edge of its reset composition machine returns the original source
+letter, giving finite YES certificates and shortest NO witnesses of length at
+most the square of its state count. The 148 fixed models gave 115 YES and
+33 NO results across 1,208 traces, with all controls and independent algorithm
+checks passing; no Eye input was accessed and no recovery or cadence credit
+is claimed.
+
+|Date / Tier / ID|Hypothesis / fixed scope|Result / limits|
+|---|---|---|
+|2026-11-01 / Tier1 /850-FINITE-RECIPROCITY|Exact universal source T squared identity for finite locally permuting Mealy transducers; composition closure versus recovered-input inverse equivalence. Nearest845S2, IM15-GI,833; no848/849dependency.|COMPLETE within finite scope:128rooted Q2/A2 +2Q1/A2 +6Q1/A3 +4ternary fixtures +8fixed native embeddings =148models;115YES/33NO;1208traces incl148epsilon/12extra witnesses; witness lengths1/2/3 counts2/16/15;1298reachable edges/349pairs/234unreachable pairs. FORK proves reachable local non-involutions can be globally reciprocal; redundant uniform swap disproves raw-state alignment necessity. [Report](FINITE_TRANSDUCER_RECIPROCITY_20261101.md).|
+|2026-11-01 / Tier1 /850-GATES-ACCOUNT|Full physical transform/carrier/inverse/replay -> observer -> exact decision -> complete report -> entire parser -> separate consumer; one-author diverse A/B and bounded direct-word oracle.|14control routes pass, naming covariance not null; diagonal-only fault algorithmic only. Both1208row physical mutants change312/retain896 incl148empty, with actual source/witness/inverse failures; cold/main and absent-storage B all six streams993186bytes identical. Oracle1945words on140tiny models; no native table search. Four lawful/two mutants/eight reserve-equivalents funded;41086charged occurrences/2,670,451labels;339.290495conservative inclusiveCPU;15/15owned children collected,0stalls/relaunches; no post-pilot repair or failed gate.|
+|2026-11-01 / Tier1 /850-SCOPE|Classify full source functions, not state/key trajectory identity, wire involution, time reversal or inverse-paired actions.|No unbounded-stack exclusion, natural-source likelihood, passive identifiability, new family coverage, Tier2, recovery or independent-cadence credit. Owner98%+equivalence gate unchanged/unused;845partial/844failedpilot/842reserve-stop preserved; completed846/nextdue851 unchanged. Original freeze624892a0 at19:19:44.271930Z preserved across delivery/rebase; compact receipts and ignored-bulk manifest retained. Six ranked follow-ups unstarted.|
+
+NEXT: Derive a minimal observable-state certificate for reciprocal finite source transducers.
+
+
+## Previous daily summary — November 1, 2026, step848
 
 We independently rebuilt an encoder that stores bits on a stack and checked which of two state-update rules lets a second transform undo a whole message.
 All 492 fixed examples passed both complete cold runs and both separate main runs, with every saved report and consumer result agreeing.
