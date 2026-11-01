@@ -56,6 +56,11 @@ Next: Design an affordable complete audit that preserves the original nine-body 
  import runpy
  sys.argv=['scripts/build_research_map.py'];runpy.run_path(str(repo/sys.argv[0]),run_name='__main__')
  out,err=run(['node','--single-threaded','--v8-pool-size=1','tests/test_research_map.cjs']);print(out,flush=True);save('MAP_CHECK.json',dict(passed=True,node_stdout=out,stderr=err,existing_node='stateful'))
+elif mode=='map':
+ import runpy
+ sys.argv=['scripts/build_research_map.py'];runpy.run_path(str(repo/sys.argv[0]),run_name='__main__')
+ out,err=run(['node','--single-threaded','--v8-pool-size=1','tests/test_research_map.cjs']);print(out,flush=True)
+ save('MAP_CHECK.json',dict(passed=True,node_stdout=out,stderr=err,existing_node='stateful',protocol_label='CONTROL_ORDER_MISSED',phase='final documentary whitespace cleanup'))
 elif mode=='manifest':
  # Own task storage only. Never enumerate another result directory.
  pins=read('INPUT_PINS.json')

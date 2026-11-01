@@ -53,7 +53,7 @@ Two initially empty task directories independently reconstruct the completed pil
 
 All task temporary/cache/compiler paths are repository-local. Python scientific launches are absolute `/Users/vycdev/eyeloop/venv/bin/python -I -S -B` through unchanged754; entry markers and faulthandler precede scientific imports. Libraries use one thread, with one serial numerical worker. Node delivery checks disable inherited alarms and use `--single-threaded --v8-pool-size=1`. No Eye/private-fixture/raw/truth input, game/save/login, research acquisition, package/global installation, contact, external research post, unrelated process intervention, settings or power/event-log access occurred. Network activity is authorized Git synchronization/push only.
 
-Lane1 found no ready pending handoffs at initial intake; any ready rows arriving before delivery are folded documentarily, without waiting for800/801. IDEAS, its five-sentence daily summary, short README and the existing stateful map node are updated; AGENTS does not grow. Reproduction and generated manifests are under `results/delayed_encoding_redteam_20261101/`. Artifact/map checks and owned-child receipts accompany delivery.
+Lane1 found no ready pending handoffs at initial intake; ready800/801 rows arrived in the final clean rebase and were folded documentarily, without waiting, numerical replay or new validation/credit. IDEAS, its five-sentence daily summary, short README and the existing stateful map node are updated; AGENTS does not grow. Reproduction and generated manifests are under `results/delayed_encoding_redteam_20261101/`. Artifact/map checks and owned-child receipts accompany delivery.
 
 ## Ranked unbuilt follow-ups
 
