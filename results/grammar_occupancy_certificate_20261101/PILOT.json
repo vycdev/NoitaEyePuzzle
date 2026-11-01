@@ -1,0 +1,135 @@
+{
+  "effects": {
+    "companion_count": 2,
+    "companion_forced1": 2,
+    "free_avoid": 112,
+    "free_count": 112,
+    "native_cy_alt_count": 12,
+    "native_cy_alt_forced": 12,
+    "so_count": 30,
+    "so_limited_count": 30
+  },
+  "factor2_inclusive_cpu_forecast": 312.887096,
+  "faults": {
+    "pilot_drop0": {
+      "accepted": false,
+      "audited_rows": 8100,
+      "decision": "EXACT",
+      "errors": [],
+      "parsed_rows": 8100,
+      "physical_mismatch_rows": 7200,
+      "row_errors": {
+        "PHYSICAL_LAW": 7200
+      },
+      "stage": "COMPLETE",
+      "summary": {
+        "bounds": {
+          "1": 1260,
+          "2": 1260,
+          "3": 270
+        },
+        "no_nonempty": 2700,
+        "rows": 8100,
+        "statuses": {
+          "AVOID": 1710,
+          "EMPTY_INFINITE": 3600,
+          "FORCED": 2790
+        },
+        "unreachable": 5616,
+        "zero_edge": 900
+      }
+    },
+    "pilot_shift": {
+      "accepted": false,
+      "audited_rows": 8100,
+      "decision": "EXACT",
+      "errors": [],
+      "parsed_rows": 8100,
+      "physical_mismatch_rows": 8000,
+      "row_errors": {
+        "PHYSICAL_LAW": 8000
+      },
+      "stage": "COMPLETE",
+      "summary": {
+        "bounds": {
+          "1": 1008,
+          "2": 576,
+          "3": 318,
+          "4": 210,
+          "5": 48,
+          "6": 24,
+          "7": 16
+        },
+        "no_nonempty": 900,
+        "rows": 8100,
+        "statuses": {
+          "AVOID": 4700,
+          "EMPTY_INFINITE": 1200,
+          "FORCED": 2200
+        },
+        "unreachable": 3676,
+        "zero_edge": 100
+      }
+    }
+  },
+  "full_run_frozen_ceilings": {
+    "graph_ops": 100000000,
+    "labels": 5900000,
+    "pair_ops": 0,
+    "parser_rows": 42000,
+    "path_symbols": 1100000,
+    "prefix_layers": 350000,
+    "source_occurrences": 81840,
+    "transitions": 2000000
+  },
+  "lawful": {
+    "accepted": true,
+    "audited_rows": 8160,
+    "decision": "EXACT",
+    "errors": [],
+    "parsed_rows": 8160,
+    "physical_mismatch_rows": 0,
+    "row_errors": {},
+    "stage": "COMPLETE",
+    "summary": {
+      "bounds": {
+        "1": 1012,
+        "111": 2,
+        "18": 2,
+        "2": 998,
+        "20": 2,
+        "3": 518,
+        "4": 232,
+        "5": 48,
+        "55": 2,
+        "56": 2,
+        "6": 24,
+        "7": 16
+      },
+      "no_nonempty": 900,
+      "rows": 8160,
+      "statuses": {
+        "AVOID": 4102,
+        "EMPTY_INFINITE": 1200,
+        "FORCED": 2858
+      },
+      "unreachable": 3782,
+      "zero_edge": 100
+    }
+  },
+  "measured_cpu": 10.118448,
+  "meter_so_far": {
+    "graph_ops": 1792793,
+    "labels": 1402671,
+    "pair_ops": 0,
+    "parser_rows": 24562,
+    "path_symbols": 68643,
+    "prefix_layers": 202618,
+    "query_rows": 24576,
+    "report_rows": 24562,
+    "transitions": 341472
+  },
+  "passed": true,
+  "spent_cpu_with_prep": 215.118448,
+  "utc": "2026-11-01T16:41:24Z"
+}
