@@ -1,0 +1,33 @@
+2026-11-01T21:59:10Z delivery/rebase checkpoint; no scientific rerun.
+
+Original catalogue/source commit:
+5559fd80547782912bb7daf676a88545ae3e9bb1
+Mapped after clean parallel-lane rebase:
+f270a5149cedc2268be8bedb0c40a0f3bf4523f4
+
+Original preservation/delivery commit: 37797c40 (full object retained separately).
+Mapped preservation/delivery commit:
+1e060a145dc5e86543fb8d8f1a8b3436567213b8
+Rebased onto origin/main 5e409632. No task-source edit, experiment or dependency
+on incoming lane output. Source blobs/hashes and original UTC remain unchanged.
+
+Actual pre-catalogue staged artifact check:
+Staged results: 14 files; new 63,075 bytes; largest 21,150 bytes.
+PASS: artifact budget (metadata only; historical unchanged blobs not inspected).
+git diff --cached --check: exit0.
+
+Actual pre-preservation staged artifact check:
+Staged results: 4 files; new 8,676 bytes; largest 4,361 bytes.
+PASS: artifact budget (metadata only; historical unchanged blobs not inspected).
+git diff --cached --check: exit0.
+
+CHECKS.txt retains an additional empty-index artifact check between these commits;
+it does not replace either actual staged check above. Final lineage/object files
+are separately staged and checked before the final push; stdout retained in the
+execution transcript. All Git invocations use one pack/index thread and disabled
+automatic maintenance/GC, with direct collection of every check_output helper.
+
+Two supervised administrative children collected (probe23,audit0); no scientific
+worker, helper descendant or uncollected handle. All other command parents and
+their administrative Git helpers are awaited by exec/check_output and covered
+by the fixed700second inclusive provision. None is counted as a physical control.
