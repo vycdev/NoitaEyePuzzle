@@ -76,7 +76,7 @@ One serial numerical worker was used. The absolute owner Python ran through unch
 
 Operational qualification: the initial clang launcher compile did not explicitly override TMPDIR, so its transient compiler paths were not audited. Python/Node task temp/cache/bulk paths are task-local, bytecode is disabled, and the later scoped compile uses task-local TMPDIR. This does not change scientific code or measured outputs. No global installation, external acquisition/contact/post, game/login/save access, settings/power change, Eye read/hash/reconstruction, private fixture or historical answer access occurred. AGENTS.md is unchanged.
 
-Stage/label receipts, generated hashes and exact regeneration commands are in results/k0_support_criterion_20261101/. Lane1 folds every pending handoff, including793 with its CONTROL_ORDER_MISSED qualification, into IDEAS before deletion. Existing map/brief updates are documentary; no family score or recovery-gate change is made.
+Stage/label receipts, generated hashes and exact regeneration commands are in results/k0_support_criterion_20261101/. Lane1 folds every pending handoff, including793 with its CONTROL_ORDER_MISSED qualification, into IDEAS before deletion. A clean delivery rebase also brought796: its FAILED_CONTROL budget-pilot stop and UNKNOWN production counts are preserved in the ledger/map, with no source census rerun. Existing map/brief updates are documentary; no family score or recovery-gate change is made.
 
 ## Ranked genuinely unbuilt follow-ups
 

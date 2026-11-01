@@ -18472,3 +18472,17 @@ The independent observer reproduces all26,624 accepted source packets, confirmin
 Report: notes/MAP_FREE_SOURCE_AUDIT_20261101.md. Receipts: results/map_free_source_audit_20261101/. Ancestry COMPLETE, disjoint forced-copy donor bound, refrain census COMPLETE; zero numerical value changes, zero STARTUP_STALLs, all own children collected. Discovery rests through793; no raw Eye read/hash/reconstruction, solver, new cipher cohort, download or external action.
 
 NEXT: Audit A on locally legal main proposals discarded by the companion source filters, using only the saved rejected trial IDs.
+
+
+### Administrative fold: step796_IDEAS_ROWS.md
+
+Step796 stopped at FAILED_CONTROL before either production census because the required pilot budget forecast was9,680.761s versus8,814.387s available before delivery reserve; the stop rule was honored. Fifteen fixed historical source fixtures,79 faulty-consumer checks and24 independently rebuilt rendered fixture tables pass, including companion A effects4/8→4/4 versus4/8→2/4 and a forced-degree3/literal-size6 join control, but the9,652-proposal A counts and4,096 accepted-source attributions remain UNKNOWN with zero family/key/gate credit.
+
+|Tier|idea / hypothesis|expected observation and test|result|numerical receipt|
+|---|---|---|---|---|
+|1|796 joint source filtering: companion selection may change A among locally legal781 proposals.|Replay the exact9652 whole-main proposals through source-only local/joint joins, retain every failure and UNKNOWN, then compare exact A rates by law/book/language.|UNCLEAR — FAILED_CONTROL budget pilot stopped the production census; no historical companion effect estimated.|Production0/9652; pilot dependent A0/A3 local4/8 each, joint4/4 each; independent joint2/4 each;79 faulty consumers rejected. [Report](JOINT_SOURCE_FILTER_20261101.md), [decision](../results/joint_source_filter_20261101/DECISION.json).|
+|1|796 accidental donor joins: full literal classes can exceed forced donor degree.|Reconstruct surviving donor/book columns on saved2048 sources/law; independently union all literal intervals and retain mixed joins.|UNCLEAR — accepted-census attribution not run after failed pilot; only supplied geometric controls validated.|Production0/4096; supplied two-degree3-donor control has32 literal classes of size6, forced largest3;24 rendered fixture tables rebuilt; no actual-source above-five attribution. [Control](../results/joint_source_filter_20261101/LITERAL_JOIN_CONTROL.json).|
+
+Historical781 FAILED_CONTROL and793 CONTROL_ORDER_MISSED unchanged. A numerator bounds are[0,9652] all,[0,7985]/[0,7026] locally legal,[0,4913]/[0,3954] companion discards,[0,3072] joint for circulation/record; these are UNKNOWN bounds, not zero events. No shared ledger/map/README/AGENTS edit; no Eye text sought.
+
+NEXT: Repair and prospectively validate cold-start versus warm-throughput budget accounting on fixed fixtures before authorizing the unchanged source-only attribution census.

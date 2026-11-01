@@ -122,7 +122,7 @@ One serial numerical worker was used. The absolute owner Python ran through unch
 
 Operational qualification: the initial clang launcher compile did not explicitly override TMPDIR, so its transient compiler paths were not audited. Python/Node task temp/cache/bulk paths are task-local, bytecode is disabled, and the later scoped compile uses task-local TMPDIR. This does not change scientific code or measured outputs. No global installation, external acquisition/contact/post, game/login/save access, settings/power change, Eye read/hash/reconstruction, private fixture or historical answer access occurred. AGENTS.md is unchanged.
 
-Stage/label receipts, generated hashes and exact regeneration commands are in results/k0_support_criterion_20261101/. Lane1 folds every pending handoff, including793 with its CONTROL_ORDER_MISSED qualification, into IDEAS before deletion. Existing map/brief updates are documentary; no family score or recovery-gate change is made.
+Stage/label receipts, generated hashes and exact regeneration commands are in results/k0_support_criterion_20261101/. Lane1 folds every pending handoff, including793 with its CONTROL_ORDER_MISSED qualification, into IDEAS before deletion. A clean delivery rebase also brought796: its FAILED_CONTROL budget-pilot stop and UNKNOWN production counts are preserved in the ledger/map, with no source census rerun. Existing map/brief updates are documentary; no family score or recovery-gate change is made.
 
 ## Ranked genuinely unbuilt follow-ups
 
@@ -175,6 +175,10 @@ Historical788-U1 remains preserved as its then-unbuilt proposal;794 completes th
         n['observed']+=' Step793 source audit: all26624 accepted saved sources and5436 rejects replay; CONTROL_ORDER_MISSED for late rendered/parser/finalizer rehearsal, no781 regrade or new science credit.'
         n['limits']+=' Step793 remains descriptive with its late full-chain control qualification; handoff folding is documentation only.'
         n['evidence'].append(dict(path='notes/MAP_FREE_SOURCE_AUDIT_20261101.md',label='Step793 independent saved-source audit, control-order qualification retained'))
+    if 'Step796 joint source filter:' not in n['observed'] and (D/'PENDING_FOLD.json').exists() and any('step796_' in x['path'] for x in read(D/'PENDING_FOLD.json')):
+        n['observed']+=' Step796 joint source filter: FAILED_CONTROL budget pilot stops before production; forecast9680.761s exceeds8814.387s available before delivery reserve. Production0/9652 proposal replay and0/4096 accepted-source attribution remain UNKNOWN;15 source fixtures,79 faulty-consumer checks and24 rendered fixture tables are controls only.'
+        n['limits']+=' Step796 obeyed its prospective budget stop; no actual companion-selection effect or source-census zero rate is estimated. UNKNOWN numerator bounds and historical781/793 control qualifications remain intact. Handoff integration is documentary, with no new research run or family/key/recovery credit.'
+        n['evidence'].append(dict(path='notes/JOINT_SOURCE_FILTER_20261101.md',label='Step796 prospective budget-control stop; production counts unknown'))
     n['next']=NEXT
     mpath.write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n')
     (ROOT/'README.md').write_text(f'''# Noita Eye Messages
