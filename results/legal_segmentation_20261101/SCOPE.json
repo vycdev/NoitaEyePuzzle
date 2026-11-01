@@ -1,0 +1,47 @@
+{
+  "cfg": {
+    "depth": 8,
+    "literal_denominator": 4,
+    "literal_numerator": 1,
+    "min_length": 3,
+    "min_repeats": 1
+  },
+  "closure": "body-simple apart from closing root; no immediate inverse of same edge; smallest root; depth<=8; zero total offset; nonempty common interval; reverse orientation identified; exact uncapped count; native cap69 recorded as AT_LEAST",
+  "decision_order": [
+    "FAILED_CONTROL",
+    "INPUT_INCOMPLETE",
+    "INCOMPLETE",
+    "THEOREM with scope",
+    "LEGAL_COUNTEREXAMPLE with scope",
+    "UNRESOLVED"
+  ],
+  "domain": {
+    "alphabet_max": 4,
+    "bodies": 2,
+    "canonical": "global restricted-growth labelling, first label0, no adjacent equal within either body; boundary between bodies unrestricted",
+    "equal_lengths": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "order": "length increasing, concatenated strings lexicographic; witness minimizes (length,first string index,second string index) over differing raw-floor vectors in a graph fibre"
+  },
+  "family_points": 0,
+  "floors": "raw windows, synthetic extras (all windows; two-body scope cannot contain historical reference identities), exact raw closures; retain noncommutation and triangle values separately",
+  "graph": "lengths + positive-overlap same body-pair/offset unions + all labelled position edges + all active connected components; raw segmentation and maps discarded",
+  "key_bits_removed": 0,
+  "namespace": 792000000,
+  "native_cfg": {
+    "depth": 8,
+    "literal_denominator": 4,
+    "literal_numerator": 1,
+    "min_length": 24,
+    "min_repeats": 3
+  },
+  "native_order": "for first toy witness only, token expansion factors 8,12,16,24 and phase-tag alternatives 0,1; actual 83-label strings and native thresholds; no windows edited",
+  "recovery_credit": 0,
+  "repairs": 0,
+  "richer": "same graph + cuts + per-union actual label-pair sequence with one-position guards within scan bounds",
+  "stop": "complete declared toy domain; native lift only if witness, <=45min; no finite absence called sufficiency"
+}

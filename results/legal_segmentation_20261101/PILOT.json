@@ -1,0 +1,83 @@
+{
+  "chains": 5,
+  "conflicts": {
+    "forward": {
+      "forward_conflicts": [
+        2
+      ],
+      "inverse_conflicts": [],
+      "literal": 0,
+      "map": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "rich": 1,
+      "valid": false
+    },
+    "inverse": {
+      "forward_conflicts": [],
+      "inverse_conflicts": [
+        2
+      ],
+      "literal": 0,
+      "map": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "rich": 0,
+      "valid": false
+    }
+  },
+  "control_order": "Complete actual serialized consumer/renderer/independent validator before enumeration",
+  "controls": {
+    "RJM_only_wrong_graph_join": true,
+    "algebraic_split_is_not_detector_output": true,
+    "cap69_faulty_renderer": true,
+    "cap69_status_substitution": true,
+    "discarded_maps_not_retained_maps": true,
+    "extra_walks_not_extra_relation": true,
+    "fixture0_independent_chain": true,
+    "fixture1_independent_chain": true,
+    "fixture2_independent_chain": true,
+    "fixture3_independent_chain": true,
+    "fixture4_independent_chain": true,
+    "forward_only_map_consumer_rejected": true,
+    "global_relabelling_not_segmentation": true,
+    "inverse_only_map_consumer_rejected": true,
+    "parallel_walk_decomposition": true,
+    "touching_merge_consumer_rejected": true,
+    "wrong_graph_hash_join": true
+  },
+  "scope": "Scaled toy detector; algebraic fixtures are never legal-string witnesses",
+  "status": "PASS",
+  "status_rows": [
+    {
+      "status": "EXACT",
+      "value": 69
+    },
+    {
+      "status": "AT_LEAST",
+      "value": 69
+    },
+    {
+      "status": "UNKNOWN",
+      "value": 0
+    }
+  ]
+}
