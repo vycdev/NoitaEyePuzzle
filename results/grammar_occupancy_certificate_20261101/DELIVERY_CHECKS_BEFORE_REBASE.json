@@ -1,0 +1,29 @@
+{
+  "artifact": {
+    "children_cpu": 0.700959,
+    "node": null,
+    "output": "Staged results: 24 files; new 325,009 bytes; largest 239,605 bytes.\nPASS: artifact budget (metadata only; historical unchanged blobs not inspected).\n",
+    "own_cpu": 0.072053,
+    "passed": true,
+    "utc": "2026-11-01T16:51:09Z",
+    "wall": 0.8093278408050537
+  },
+  "map": {
+    "children_cpu": 0.9423759999999999,
+    "node": {
+      "collected": true,
+      "command": [
+        "node",
+        "--single-threaded",
+        "--v8-pool-size=1",
+        "tests/test_research_map.cjs"
+      ],
+      "exit": 0
+    },
+    "output": "{\"status\": \"PASS\", \"output\": \"research-map.html\", \"nodes\": 231, \"routes\": 7, \"scoped_exclusions\": 67}\n",
+    "own_cpu": 0.250971,
+    "passed": true,
+    "utc": "2026-11-01T16:48:50Z",
+    "wall": 1.5044002532958984
+  }
+}

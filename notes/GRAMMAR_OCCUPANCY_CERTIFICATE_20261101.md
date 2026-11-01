@@ -191,8 +191,14 @@ manifest; [regeneration](../results/grammar_occupancy_certificate_20261101/REPRO
 needs no public or private external data. Documentation extraction reads only
 already sealed streams and is not another scientific run.
 
-Lane1 folds only the already committed ready837 handoff, retaining its original
-text/hash. Owner/planner accepts independent837 completion cadence:
+Lane1 initially folds the already committed ready837 handoff, retaining its original
+text/hash. After all own science seals, the delivery rebase brings committed ready840
+and841 handoffs; these summaries are folded administratively without opening their
+scientific directories or running outputs.840 retains its initial POST constructor
+exception, pre-pilot repair/reseal and artifact-guard failure;841 retains its
+externally framed code and failed arbitrary-concatenation qualification. No838
+repair or cadence renewal is inferred from either. [Rebase provenance](../results/grammar_occupancy_certificate_20261101/REBASE_PROVENANCE.json)
+records the original/rebased commit mapping and identical frozen source blobs. Owner/planner accepts independent837 completion cadence:
 **completed837,nextdue842**. Its prior834/839 recommendation stays historical.
 838 was already folded by836/41faf05b and is not recreated or called complete.
 839 does not independently renew cadence. No840/841 running output was read or
