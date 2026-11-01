@@ -1,0 +1,115 @@
+{
+  "catalogue_rows": 624,
+  "controls": 23,
+  "declared_01_distinct_mass_differences": [
+    {
+      "A": 3,
+      "ADD": "1/6",
+      "N": 5,
+      "SWAP": "1/12",
+      "difference": "1/12",
+      "name": 0,
+      "wire": [
+        4,
+        2
+      ]
+    },
+    {
+      "A": 3,
+      "ADD": "1/6",
+      "N": 5,
+      "SWAP": "1/12",
+      "difference": "1/12",
+      "name": 1,
+      "wire": [
+        1,
+        0
+      ]
+    },
+    {
+      "A": 27,
+      "ADD": "13/2646",
+      "N": 83,
+      "SWAP": "25/5292",
+      "difference": "1/5292",
+      "name": 0,
+      "wire": [
+        4,
+        19
+      ]
+    },
+    {
+      "A": 27,
+      "ADD": "13/2646",
+      "N": 83,
+      "SWAP": "25/5292",
+      "difference": "1/5292",
+      "name": 1,
+      "wire": [
+        71,
+        60
+      ]
+    },
+    {
+      "A": 30,
+      "ADD": "58/14415",
+      "N": 83,
+      "SWAP": "56/14415",
+      "difference": "2/14415",
+      "name": 0,
+      "wire": [
+        4,
+        19
+      ]
+    },
+    {
+      "A": 30,
+      "ADD": "58/14415",
+      "N": 83,
+      "SWAP": "56/14415",
+      "difference": "2/14415",
+      "name": 1,
+      "wire": [
+        71,
+        60
+      ]
+    }
+  ],
+  "epsilon": 36,
+  "equal_finite_tables": 52,
+  "equal_kernel_tables": 12,
+  "fault_controls": 16,
+  "finite_tables": 60,
+  "interface_only_faults": [
+    "omit_report",
+    "truncation",
+    "trailing"
+  ],
+  "kernel_tables": 18,
+  "lawful_controls": 7,
+  "mutants": {
+    "mutant1": {
+      "all_uniform_tied_tables_equal": true,
+      "atom_mass_errors": 28,
+      "epsilon": 36,
+      "full_report_semantic_completion": true,
+      "kernel_mass_rows": 6,
+      "physical_source_changed": 84,
+      "rows": 624,
+      "unchanged": 540
+    },
+    "mutant2": {
+      "all_uniform_tied_tables_equal": true,
+      "atom_mass_errors": 76,
+      "epsilon": 36,
+      "full_report_semantic_completion": true,
+      "kernel_mass_rows": 342,
+      "physical_source_changed": 528,
+      "rows": 624,
+      "unchanged": 96
+    }
+  },
+  "qualification": "One author; shared recipes/schema/parser; bounds are conservative paid loop bounds, not exact observed counters.",
+  "source_events": 1392,
+  "status": "PASSIVE_MEMBERSHIP_LIMIT_COMPLETE"
+}
