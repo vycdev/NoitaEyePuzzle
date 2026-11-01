@@ -1,0 +1,20 @@
+{
+  "checkpoint": {
+    "awake_seconds": 2748.125027179718,
+    "own_cpu": 0.171463,
+    "remaining": 11651.874972820282,
+    "stage": "operational_failed_control",
+    "utc": "2026-10-31T23:13:42.125041+00:00"
+  },
+  "kind": "FAILED_CONTROL",
+  "next_required": "Owner-permitted supervisor cleanup before another numerical campaign",
+  "own_helper": {
+    "CPU": "UNMEASURED; no external CPU read",
+    "argv_sha": "63c0fef4888b1b428a8d601457efbf263c12baf4716996c150eb9e8923023c1c",
+    "exact_owned_argv": true,
+    "pid": 35365
+  },
+  "reason": "Initial interrupted constructor child retained after tool session closed; exact owned argv lookup identifies PID35365. OS sandbox rejected SIGTERM with EPERM; original session11700 is unavailable. Required worker cap and helper shutdown cannot be certified. No retry or bypass of signal denial.",
+  "scope": "No model, input, budget, first-class value or method changed. Remaining phases use one additional numerical worker, counting the retained child in the two-worker total.",
+  "search_results_preserved": true
+}

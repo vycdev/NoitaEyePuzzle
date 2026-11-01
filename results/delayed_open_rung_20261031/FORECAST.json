@@ -1,0 +1,57 @@
+{
+  "parallel": 2,
+  "pilot_cpu": [
+    {
+      "cpu": 0.206875,
+      "method": "sampler",
+      "status": "FOUND",
+      "tag": 785200000
+    },
+    {
+      "cpu": 0.215941,
+      "method": "sampler",
+      "status": "FOUND",
+      "tag": 785200001
+    },
+    {
+      "cpu": 0.205373,
+      "method": "sampler",
+      "status": "FOUND",
+      "tag": 785300000
+    },
+    {
+      "cpu": 0.215611,
+      "method": "sampler",
+      "status": "FOUND",
+      "tag": 785300001
+    },
+    {
+      "cpu": 11.8189,
+      "method": "kissat404",
+      "status": "FOUND",
+      "tag": 785200000
+    },
+    {
+      "cpu": 12.2161,
+      "method": "kissat404",
+      "status": "FOUND",
+      "tag": 785200001
+    },
+    {
+      "cpu": 19.6724,
+      "method": "kissat404",
+      "status": "FOUND",
+      "tag": 785300000
+    },
+    {
+      "cpu": 21.4593,
+      "method": "kissat404",
+      "status": "FOUND",
+      "tag": 785300001
+    }
+  ],
+  "policy": "No pilot hit rate stops the study. Remaining stage minutes transfer to main; drop report-only, census5000->2000, primaries8->6 in frozen order only on measured forecast.",
+  "primary_max_cpu": 11520,
+  "remaining_before_validation": 11151.247839927673,
+  "report_max_cpu": 3840
+}
