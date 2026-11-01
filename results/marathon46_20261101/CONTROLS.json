@@ -1,0 +1,250 @@
+{
+  "ok": true,
+  "routes": [
+    {
+      "consumer": {
+        "entered": true,
+        "errors": {},
+        "incomplete": false,
+        "ok": true
+      },
+      "expected": true,
+      "name": "legal"
+    },
+    {
+      "consumer": {
+        "entered": true,
+        "errors": {},
+        "incomplete": false,
+        "ok": true
+      },
+      "expected": true,
+      "name": "no_change"
+    },
+    {
+      "consumer": {
+        "entered": true,
+        "errors": {},
+        "incomplete": false,
+        "ok": true
+      },
+      "expected": true,
+      "name": "conjugacy",
+      "physical_covariance": true
+    },
+    {
+      "consumer": {
+        "entered": true,
+        "errors": {
+          "S1_PHYSICAL_INVERSE": 8,
+          "SEMANTIC_FAILURE": 1
+        },
+        "incomplete": false,
+        "ok": false
+      },
+      "expected": false,
+      "name": "wrong_step"
+    },
+    {
+      "consumer": {
+        "entered": true,
+        "errors": {
+          "S1_PHYSICAL_INVERSE": 16,
+          "SEMANTIC_FAILURE": 1
+        },
+        "incomplete": false,
+        "ok": false
+      },
+      "expected": false,
+      "name": "wrong_reset"
+    },
+    {
+      "consumer": {
+        "entered": true,
+        "errors": {
+          "S1_PHYSICAL_INVERSE": 4,
+          "S1_SOURCE": 4,
+          "SEMANTIC_FAILURE": 1
+        },
+        "incomplete": false,
+        "ok": false
+      },
+      "expected": false,
+      "name": "wrong_avoid"
+    },
+    {
+      "consumer": {
+        "entered": true,
+        "errors": {
+          "COMPLETE_IDS": 1,
+          "S2_BASE": 2,
+          "S2_FORMULA": 2,
+          "S2_PHYSICAL": 18,
+          "SEMANTIC_FAILURE": 1,
+          "UNKNOWN_ID": 2
+        },
+        "incomplete": false,
+        "ok": false
+      },
+      "expected": false,
+      "name": "unlink"
+    },
+    {
+      "consumer": {
+        "entered": true,
+        "errors": {
+          "S2_DECODER": 32
+        },
+        "incomplete": false,
+        "ok": false
+      },
+      "expected": false,
+      "name": "no_terminal"
+    },
+    {
+      "consumer": {
+        "entered": true,
+        "errors": {
+          "S2_DECODER": 188
+        },
+        "incomplete": false,
+        "ok": false
+      },
+      "expected": false,
+      "name": "accept_all"
+    },
+    {
+      "consumer": {
+        "entered": true,
+        "errors": {
+          "COMPLETE_IDS": 1
+        },
+        "incomplete": false,
+        "ok": false
+      },
+      "expected": false,
+      "name": "missing"
+    },
+    {
+      "consumer": {
+        "entered": true,
+        "errors": {
+          "COMPLETE_IDS": 1
+        },
+        "incomplete": false,
+        "ok": false
+      },
+      "expected": false,
+      "name": "duplicate"
+    },
+    {
+      "consumer": {
+        "entered": true,
+        "errors": {
+          "COMPLETE_IDS": 1,
+          "SEMANTIC_FAILURE": 1
+        },
+        "incomplete": false,
+        "ok": false
+      },
+      "expected": false,
+      "name": "zero_rows"
+    },
+    {
+      "consumer": {
+        "entered": true,
+        "errors": {
+          "COMPLETE_IDS": 1
+        },
+        "incomplete": false,
+        "ok": false
+      },
+      "expected": false,
+      "name": "missing_empty"
+    },
+    {
+      "consumer": {
+        "entered": true,
+        "errors": {
+          "FULL_SUMMARY": 1
+        },
+        "incomplete": false,
+        "ok": false
+      },
+      "expected": false,
+      "name": "false_summary"
+    },
+    {
+      "consumer": {
+        "entered": true,
+        "errors": {
+          "FINAL_DECISION": 1,
+          "S1_PHYSICAL_INVERSE": 4,
+          "S1_SOURCE": 4
+        },
+        "incomplete": false,
+        "ok": false
+      },
+      "expected": false,
+      "name": "suppressed"
+    },
+    {
+      "consumer": {
+        "entered": true,
+        "errors": {
+          "S1_PHYSICAL_INVERSE": 1
+        },
+        "incomplete": false,
+        "ok": false
+      },
+      "expected": false,
+      "name": "report_row"
+    },
+    {
+      "consumer": {
+        "entered": true,
+        "errors": {
+          "FINAL_DECISION": 1,
+          "SEMANTIC_FAILURE": 1
+        },
+        "incomplete": false,
+        "ok": false
+      },
+      "expected": false,
+      "name": "headline"
+    },
+    {
+      "consumer": {
+        "entered": true,
+        "errors": [
+          "PARSE:REPORT_STRUCTURE"
+        ],
+        "ok": false
+      },
+      "expected": false,
+      "name": "truncate"
+    },
+    {
+      "consumer": {
+        "entered": true,
+        "errors": [
+          "CAP_AS_EXACT"
+        ],
+        "incomplete": true,
+        "ok": false
+      },
+      "expected": false,
+      "name": "cap_exact"
+    },
+    {
+      "consumer": {
+        "entered": true,
+        "errors": [],
+        "incomplete": true,
+        "ok": true
+      },
+      "expected": true,
+      "name": "cap_legal"
+    }
+  ]
+}
