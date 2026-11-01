@@ -1,4 +1,12 @@
-## Daily summary — November 1, 2026, step811
+## Daily summary — November 1, 2026, step815
+
+We independently checked when a reversible machine can lose an observable difference between two histories.
+The proof held for finite machines with every input allowed, and a complete small catalogue agreed with two separately written calculation methods.
+A restricted continuation language hid a lasting difference, while the erasing reference's apparent mergers used states that cannot be reached from its reset.
+All required controls passed before the pilot, and the separate rebuild matched every reported byte.
+No readable Eye text appeared, and the next task is to identify which restricted languages still allow complete distinguishing probes.
+
+### Earlier same-day summary — step811
 
 Marathon43 considered twelve ideas and completed two new tests using only made-up messages.
 One test built a decoder whose distinguishable states can merge, which no finite machine with reversible letter transitions can reproduce for every input.
@@ -18779,3 +18787,66 @@ Step 812 proves raw accepted-tape support for explicitly supplied finite nine-bo
 | 1 proposed, unbuilt rank5 | Ideal-tape versus finite-state PRNG reachability theorem | NOT STARTED | No seed sweep; ideal support does not prove reachability |
 
 NEXT: Derive structural conditions for positive acceptance normalizers in explicit prefix-tree packets with overlapping bounded edits, using constructive positive and zero certificates.
+
+
+<!-- step815 independent observable-erasure red-team -->
+## Step815 — Independent observable-erasure theorem and source-language red-team
+
+[Report](OBSERVABLE_ERASURE_REDTEAM_20261101.md), [frozen protocol/proof](../results/observable_erasure_redteam_20261101/PROTOCOL.md). Independent implementation with published outcomes known; no outcome-blindness claim, no816/817 dependency. Prospective protocol/code/tables Git seal78329a5691251c403e0ac08acf4fa4411697064a at09:53:51UTC precedes all residual/control/pilot outcomes.
+
+|Step / Tier|Hypothesis and expected observation|Test|Result and numerical scope|
+|---|---|---|---|
+|815-theorem /1|Finite complete permutation transitions induce permutations on all-future observable residuals; a reachable merger obstructs every finite hidden realization.|Independent quantified congruence/surjectivity proof, closed reachable-set audit and five separate assumption challenges.|NOTHING for Eye; REPLICATION_COMPLETE. Finiteness, universal inputs, consistent timing, reachability and full context are explicit; no finite-depth substitution.|
+|815-domain /1|Identity-labelled RL/PC toys and complete two-state binary tables corroborate the theorem.|All4 pool cells, P/ER full and reachable domains, all256 Mealy tables, all ordered pairs, shortest separators/mergers.|266 machines,573 physical/505 reachable state instances;2710 pair rows incl full/reachable overlap.64 permutation stress machines/0 merger machines;144 of192 nonpermutation machines have a full-domain merger. No enumeration generalization.|
+|815-language /1|A restricted continuation language can hide a persistent reversible difference.|Explicit prefix0101... DFA incl epsilon, dead forbidden edges; histories00/02, universal probe00, grammar-indexed comparison.|REPLICATION_COMPLETE: P outputs[0,6]/[0,7] on00 yet all allowed continuations agree. Fixed-origin relative equivalence is not a congruence. No source-population or passive-ciphertext odds.|
+|815-controls /1|The serialized instrument rejects false merger/equivalence claims without treating physical duplication as erasure.|Actual table/reachability/residual/product/certificate/JSON/decision/report/parser/consumer before pilot; exact frozen-domain planted faults.|16 isolated artifact faults rejected,2 NO_CHANGE companions;2 pilot false claims detected. Pilot1.381586 inclusiveCPU s;factor2 forecast126.343457<600;0 repairs/failed scientific attempts/late required controls.|
+|815-rebuild /1|Independent pair-language reconstruction agrees with primary partition refinement.|Empty B rebuild seals complete objects/reports before A read; separate consumer checks all rows and quotient maps.|3 files/215850 bytes identical;15135 traces/49742 symbols;1232 reset round trips plus32 packet round trips;16 preserved causal-reference comparisons/32 packets/352 symbols. Shared serializer/physical audit disclosed.|
+|815-historical /1|Overlapping811 numerical claims match, with unreachable-domain interpretation stated.|Only authorized WITNESSES/SCIENCE_FINAL/observer/checker opened after seals;18 schema-adapter comparisons.|0 numerical discrepancies; SCOPED_CORRECTION: ER full6 states/4 residuals/12 unordered one-letter merger edges, but reset reaches2 states/2 residuals/0 mergers. Smallest inaccessible witness(0,0)/(2,0),probe0,merge0. No811 regrading.|
+|815-runtime /1|Prospective Git seal, cold costs and owned-handle collection make delivery auditable.|Unchanged754 bootstrap, one serial worker, own SIGTERM rehearsal,10 internally supervised children plus directly awaited comparison.|5.209836 measured researchCPU s +60 conservative preparation/delivery/tail charge=65.209836<600;all children collected,0 descendants/stalls/relaunches. No Eye access/text, recovery, scoreboard/key-bit credit or owner-gate change.|
+
+Ranked unbuilt follow-ups:1 regular-language probe completeness;2 reversible storage bound;3 adaptive probe tree;4 formal hidden-realization proof;5 deletion resynchronization;6 joint deck/context observability. None started. The theorem/toys leave infinite ancilla, source restrictions and nonbijective context outside their exclusion.
+
+NEXT: Prove a probe-completeness condition for regular continuation languages that preserves universal residual right-cancellation.
+
+
+<!-- step815 documentary fold: step813_IDEAS_ROWS.md sha256=8bd42b4ef4bcd2e32d748144c333f07924ed1ffefd216fccdcf61f30ecccf205 -->
+
+Step813 proves the exact acceptance normalizer Z=product(safe permitted edit children/permitted edit children) for every WELL_FORMED owned LPS812 packet, with constructive full-tape positive certificates and universal forced-split zero certificates; historical795 provenance remains UNVERIFIED and no readable Eye text appeared. The13 lawful packets,17 fixtures,24 controls,10,376 retained assignments and4,608 complete local tapes pass production and independent semantic/report-byte rebuild, with a640-assignment planted-fault detection; the pre-outcome local byte seal was not Git-committed until delivery, explicitly recorded as CONTROL_ORDER_MISSED for that checkpoint.
+
+| Tier | Idea | Result | Evidence / limits |
+|---|---|---|---|
+| 1 / step813 | Eliminate prefix-invisible draws and factor exact acceptance | PREFIX_NORMALIZER_THEOREM | [Report](../PREFIX_ACCEPTANCE_NORMALIZER_20261101.md); all WELL_FORMED LPS812-v1/ORDER packets; equality invariant and irreversible ancestor split erasure; whole injections/words integrated only after constancy proof |
+| 1 / step813 | Exact positive/zero source criterion | POSITIVE iff every safe-child set nonempty; COUNTEREXAMPLE to universal positivity | Z=product safe fractions; complete legal rational-mass positive tapes; zero certificates cover every permitted child; committed812 B-zero Z=0; UNKNOWN/INVALID distinct |
+| 1 / step813 | Adjacent/gapped nested forks, terminal and correlated-word fixtures | 9 POSITIVE /4 ZERO;3 UNKNOWN /1 INVALID reporting routes | 13 lawful packets plus1 invalid,17 fixtures,10,376 retained assignments/3,440 accepted; exact Z in{1,1/2,1/4,0}; no source-population interpretation |
+| 1 / step813 | Weighted local full-tape corroboration | PASS | 2 explicit local micro-domains, 512+4,096 complete tapes and 64+1,024 marginal assignments; masses 1 and exact Z values 1 and 1/2; prefix-signature rational distributions agree |
+| 1 / step813 | Integrated sensitivity, pilot and empty rebuild | Numeric PASS; CONTROL_ORDER_MISSED for pre-outcome Git checkpoint | 24 controls,640 frozen-domain endpoint-fault disagreements; factor2 forecast105.383465 CPU s; independent full semantic/assignment/JSON/text bytes; science60.691542 inclusive CPU s; no failed numerical attempt/repair; all children collected |
+| 1 proposed, unbuilt rank1 | Rejection-free safe-child sampler | NOT STARTED | Prove exact conditional full-tape law, independent weighted tiny controls; no output/PRNG theorem assumed |
+| 1 proposed, unbuilt rank2 | Formal laminar last-writer proof | NOT STARTED | Verify terminal exception and schema implications independently |
+| 1 proposed, unbuilt rank3 | Body-dependent-offset extension | NOT STARTED | New declared law, whole-word/injection factors and honest width costs |
+| 1 proposed, unbuilt rank4 | Prefix-reaching motif extension | NOT STARTED | New declared law; identify where present independence fails |
+| 1 proposed, unbuilt rank5 | Geometric safe-child availability | NOT STARTED | Diagnose impossible permitted-support designs before generation |
+
+NEXT: Build a rejection-free sampler for positive LPS812 packets using certified safe edit children, with an exact conditional full-tape proof and independent tiny weighted checks.
+
+
+<!-- step815 documentary fold: step814_IDEAS_ROWS.md sha256=60db7506b48a9d19166bf516e7c08702cd087c988568934fb621558bf82a281e -->
+
+# Step814 lane3 Tier1 handoff
+
+Complete conflict pairs, previous-occurrence pointers and authenticated literal/prefix masks determine maximal-window geometry, positional G and exact two-body closure objects; numerical maps additionally require labels. All8,836 tiny pairs and10 native cases agree with a separate empty replay, while the complete-domain pilot rejects5,400 planted wrong-rule outputs; the803/805/810/814 structural subline is CLOSED and882 remains NOT_READY.
+
+|Step/Tier|Question|Result and limits|
+|---|---|---|
+|814/Tier1/sufficiency|Do conflicts,repeat information,literal masks and cuts determine native maximal windows?|ANNOTATION_SUFFICIENT for arbitrary finite strings/all ordered pair offsets: no conflict iff partial bijection; exact richness via previous>=interval start; maximize before filters. Full positional G and exact two-body raw/merged closure objects follow. Numerical maps require an extra authenticated root-label dictionary; conditional renaming covariance only. [Report](../CONFLICT_WINDOW_CERTIFICATE_20261101.md).|
+|814/Tier1/counterexamples|Can repeat information or numerical labels be dropped?|Exact complete-all-offset pair(012,345) versus(010,343) shares every annotation except predecessors but richness0/1 changes retained output. Ever-repeated bits000111 on012010/012020 give interval[2,6)richness1/2. Independent disjoint relabelling preserves name-free output but changes numerical maps. No globally minimal annotation claim.|
+|814/Tier1/validation|Complete finite/native validation and independent empty replay?|8,836 tiny pairs,146,472 ordered maximal intervals,4,536 retained raw windows,24 raw closures,3,360 nonempty.10 native cases/6distinct reproduce all five810 boundary lists,exact labelled bins/fullG/prefixes/cuts/maps:raw3to4,closures0to1.25,600,920 semantic bytes+1,599,853 report bytes exactly rebuilt after independent seal before primary read. No new switch search/menu/cohort/null.|
+|814/Tier1/controls-runtime|Were actual annotation/filter/report faults detected before main?|21legal/28rejected fault routes, redundant-conflict semantic NO_CHANGE earns0sensitivity;0late controls. Exact8,836-domain omit-forward pilot changes5,400 outputs and rejectsall5,400;factor2forecast250.777376CPU<600.4,755,512 aligned pair comparisons,58,070retained/12,576discarded conflicts;no compactness/speed claim.7/7own supervised children collected,0descendants/stalls/relaunches;own SIGTERM forwarding/collection passes.|
+|814/Tier1/close|Does this authorize family inference or882?|NO. Structural subline803/805/810/814 CLOSED. No lawful conditional null,family information,Boolean-card change,scoreboard point,recovered bits,Eye access/text,gate change or recovery credit.882 NOT_READY. Historical pins preserved; shared ledger/map files untouched.|
+|814/U1/rank1|Specify one finite two-class shared-shuffle family and derive one key-uniform observable prediction.|UNBUILT;45minutes;paper-only new family-level prerequisite;start none.|
+|814/U2/rank2|Tight no-double certificate/expanded-output worst-case bounds.|UNBUILT;30minutes;PARKED with closed subline.|
+|814/U3/rank3|Lossless dominance compression with explicit worst-case size.|UNBUILT;30minutes;PARKED;no minimality claim.|
+|814/U4/rank4|General multi-body body-simple closure reconstruction proof.|UNBUILT;40minutes;PARKED.|
+|814/U5/rank5|Restricted partitions admitting weaker exact richness summaries.|UNBUILT;30minutes;PARKED.|
+|814/U6/rank6|Positive-support/normalization audit of a graph/count-conditioned source contract.|UNBUILT;45minutes;PARKED;no chain/cohort/null or882 readiness.|
+
+NEXT: Specify one finite two-class shared-shuffle family and derive a key-uniform observable prediction before considering new experiments.
