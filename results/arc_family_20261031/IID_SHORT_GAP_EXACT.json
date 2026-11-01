@@ -1,0 +1,80 @@
+{
+  "controls": [
+    {
+      "A": 3,
+      "N": 11,
+      "checks": [
+        {
+          "exhaustive_sequences": 243,
+          "gap": 1,
+          "hits": 0,
+          "probability": 0.0
+        },
+        {
+          "exhaustive_sequences": 729,
+          "gap": 2,
+          "hits": 108,
+          "probability": 0.14814814814814817
+        },
+        {
+          "exhaustive_sequences": 2187,
+          "gap": 3,
+          "hits": 135,
+          "probability": 0.0617283950617284
+        }
+      ]
+    },
+    {
+      "A": 3,
+      "N": 19,
+      "checks": [
+        {
+          "exhaustive_sequences": 243,
+          "gap": 1,
+          "hits": 0,
+          "probability": 0.0
+        },
+        {
+          "exhaustive_sequences": 729,
+          "gap": 2,
+          "hits": 108,
+          "probability": 0.14814814814814814
+        },
+        {
+          "exhaustive_sequences": 2187,
+          "gap": 3,
+          "hits": 0,
+          "probability": 0.0
+        }
+      ]
+    },
+    {
+      "A": 3,
+      "N": 23,
+      "checks": [
+        {
+          "exhaustive_sequences": 243,
+          "gap": 1,
+          "hits": 0,
+          "probability": 0.0
+        },
+        {
+          "exhaustive_sequences": 729,
+          "gap": 2,
+          "hits": 162,
+          "probability": 0.2222222222222222
+        },
+        {
+          "exhaustive_sequences": 2187,
+          "gap": 3,
+          "hits": 0,
+          "probability": 0.0
+        }
+      ]
+    }
+  ],
+  "measurement_changes": 0,
+  "proof": "For FIFO3 at gaps1..3 under stationary iid uniform plaintext, condition on the committed letters. At least one shared unread letter remains uniform in the starting reader sum; an independent incoming letter makes the ending reader sum independently uniform. Thus both reader indices are independent uniform conditional on commits, and the exact fixed-key return probability is b^T M^g b/A^2, M=(1/A)sum_a U_a. Repeated action letters are included. From gap4 the starting reader is coupled to the commits, so this factorization is no longer asserted.",
+  "scope": "Exact word-free full-machine gap1..3 identity, including gap2. Natural source correlations require their own joint distribution. The other kernels in SHORT_GAP_KERNEL are explicitly labelled approximations or counterfactuals.",
+  "status": "LATE_DESCRIPTIVE"
+}

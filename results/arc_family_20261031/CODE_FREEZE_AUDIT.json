@@ -1,0 +1,42 @@
+{
+  "changed_since_precohort": {
+    "cohort787.py": {
+      "after": "9b5623cc0da929e3f904f5f600d2637d6cc5a7bd03c7f87d2f631b62e2b917a1",
+      "before": "cd732c648aefae61a47acef038a2755d7d3ed1630d29fd6e5ad8fda82aa3e1c5"
+    }
+  },
+  "new_helpers": [
+    "budget787.py",
+    "close787.py",
+    "delivery787.py",
+    "empty787.py",
+    "fault_supp787.py",
+    "freeze_audit787.py",
+    "gap2_exact787.py",
+    "kernel787.py",
+    "kernel_supp787.py",
+    "law_replay787.py",
+    "ledger787.py",
+    "meta787.py",
+    "nodeexec787.py",
+    "phase787.py",
+    "pin_supp787.py",
+    "postmain787.py",
+    "power787.py",
+    "reportcell787.py",
+    "scope787.py",
+    "tables787.py",
+    "tail_fast787.py",
+    "validate787.py"
+  ],
+  "passed": true,
+  "qualification": "The only existing-code change adds the predeclared R63 shrink quota guard/validator. It is inactive throughout all retained cohorts: stage pilot/rehearsal guard false, main accepted<2048 while R63 quota=2048 per worker. Reverse reconstruction reproduces the exact pre-cohort source hash. No key/source/codec/detector/reducer/row/decision value changes. Table/export and descriptive/validation/delivery helpers added later are separately labelled.",
+  "unchanged_core": {
+    "adapter787.py": "b39f4d1ced71227efc1daa2451e7bb19d3d447b14650a911d83ad322adda7ae3",
+    "common787.py": "58833cb6481039ea085e130f4299a53fbc3bb1a7e2037a80007e4de3752fde0a",
+    "decision787.py": "f82ede58a7243832fb5d61cbd7cb2b5340f08c94ae6641e273d5df87c1c73d5d",
+    "decoder787.py": "817c4753d08c69ad9c9441196898f9e3e600e5da68c1bc3af5bc0db88f076f34",
+    "keyexec787.py": "9e793419644d1cfdd286a0efe62d97a359af97ef8d82b6f24d31afcd3cad4c68",
+    "keys787.cjs": "83425aff273d6fb6d4059c3b9ddab441c5916658b0744c69ea7a8322c49a4dca"
+  }
+}
