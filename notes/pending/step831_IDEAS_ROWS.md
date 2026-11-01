@@ -1,0 +1,8 @@
+Step831 removed the supplied-entering-state assumption by summing exact frame transfers over shared carry paths, while keeping phase, global naming and frame coverage supplied. The full synthetic scope, four native recipes, all12 fault controls and independent empty-storage rebuild passed; no readable Eye text appeared and no Eye input or recovery gate was used.
+
+|ID / tier|Question|Result and exact scope|Evidence / limits|
+|---|---|---|---|
+|1010 /828-U1 /831 /Tier1|Can cropped PF completions be counted without supplying every entering coordinate?|EXACT_COMPLETION_COMPLETE;583 literal crop groups,10453 tiny anchor queries/catalogue (6661 positive/3792 zero),8 invalid fixtures,4 native two-frame recipes; four complete catalogues byte-identical.|Native empty free83*2^826, fixed0/final1 exact integer in report, full rank0/rank0 free-initial44, repeated-slot0;249 native local calls/catalogue. 88573 inclusive physical queries;154.858948 conservative inclusive CPU seconds. [Report](../UNKNOWN_CARRY_FRAME_COMPLETION_20261101.md).|
+|831 controls /Tier1|Does the final consumer detect lost carry correlation and count multiplicity?|12/12 faults detected before pilot; actual N3 correlated count6 versus wrong marginal16; broken carry5, doubled initial12, unused-rank0→1; legal translation/naming NO_CHANGE.|Separate global forward/suffix DPs explicitly share828 local primitives; independent tiny physical rank-tuple oracle, native closed identity and physical rank checks. No probability, Eye-family/bit/gate credit;822/826/828 historical scopes preserved. results/unknown_carry_frame_completion_20261101/|
+
+NEXT: Derive the minimum outer-anchor information needed for a unique retained-rank tuple in fixed-phase cropped PF wires, with independent tiny certificates.
