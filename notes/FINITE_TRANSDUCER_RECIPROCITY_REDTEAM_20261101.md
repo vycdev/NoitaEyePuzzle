@@ -229,3 +229,9 @@ The first whitespace check reports one extra terminal blank line in the
 administrative folded-handoff copy; it is trimmed and the failure retained in
 DELIVERY_CHECKS. Frozen scientific sources are unchanged. Final staged
 artifact/whitespace checks are rerun before commit.
+
+Original delivery commit: **c7aad5008067b83128d8ef4ebafec2362a4c4cd8**,
+20:33:08Z. DELIVERY_LINEAGE preserves its raw Git commit and verifies all original
+freeze blobs unchanged. Science/owned-child collection completed by20:19:26Z;
+all-stream own seal20:20:48Z. This early finish does not claim the three-hour
+window elapsed. The required reserve/preparation failures remain the final verdict.
