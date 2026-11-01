@@ -1,0 +1,1298 @@
+{
+  "catalogues": [
+    {
+      "name": "pilot_a",
+      "valid": true,
+      "summary": {
+        "bad_rows": 0,
+        "decision": "PASS",
+        "issues": {},
+        "rows": 1330
+      },
+      "meter": {
+        "events": 5042,
+        "graphs": 0,
+        "labels": 443996,
+        "observations": 4134,
+        "pairs": 10500,
+        "parser_bytes": 479660,
+        "parser_rows": 1330,
+        "prefix_incidences": 37308,
+        "serialized_bytes": 1483453,
+        "transitions": 20168
+      },
+      "cpu": 0.710626
+    },
+    {
+      "name": "pilot_b",
+      "valid": true,
+      "summary": {
+        "bad_rows": 0,
+        "decision": "PASS",
+        "issues": {},
+        "rows": 1330
+      },
+      "meter": {
+        "events": 5042,
+        "graphs": 0,
+        "labels": 499886,
+        "observations": 4134,
+        "pairs": 10500,
+        "parser_bytes": 479660,
+        "parser_rows": 1330,
+        "prefix_incidences": 93198,
+        "serialized_bytes": 1483453,
+        "transitions": 15126
+      },
+      "cpu": 0.708257
+    },
+    {
+      "name": "inactive",
+      "valid": true,
+      "summary": {
+        "bad_rows": 1308,
+        "decision": "FAIL",
+        "issues": {
+          "law": 905,
+          "reencryption": 526,
+          "source": 905,
+          "state": 1308
+        },
+        "rows": 1330
+      },
+      "meter": {
+        "events": 5042,
+        "graphs": 0,
+        "labels": 437236,
+        "observations": 4134,
+        "pairs": 10500,
+        "parser_bytes": 509443,
+        "parser_rows": 1330,
+        "prefix_incidences": 30548,
+        "serialized_bytes": 1572802,
+        "transitions": 23015
+      },
+      "cpu": 0.642939
+    },
+    {
+      "name": "overlap",
+      "valid": true,
+      "summary": {
+        "bad_rows": 1230,
+        "decision": "FAIL",
+        "issues": {
+          "law": 1230,
+          "no_double": 742,
+          "partition": 5,
+          "range": 1230,
+          "reencryption": 1230,
+          "source": 1230,
+          "translation": 24
+        },
+        "rows": 1330
+      },
+      "meter": {
+        "events": 5042,
+        "graphs": 0,
+        "labels": 432662,
+        "observations": 4134,
+        "pairs": 10500,
+        "parser_bytes": 537214,
+        "parser_rows": 1330,
+        "prefix_incidences": 25974,
+        "serialized_bytes": 1656115,
+        "transitions": 12507
+      },
+      "cpu": 0.6370720000000001
+    },
+    {
+      "name": "main_a",
+      "valid": true,
+      "summary": {
+        "bad_rows": 0,
+        "decision": "PASS",
+        "issues": {},
+        "rows": 1330
+      },
+      "meter": {
+        "events": 5042,
+        "graphs": 0,
+        "labels": 443996,
+        "observations": 4134,
+        "pairs": 10500,
+        "parser_bytes": 479660,
+        "parser_rows": 1330,
+        "prefix_incidences": 37308,
+        "serialized_bytes": 1483453,
+        "transitions": 20168
+      },
+      "cpu": 0.669514
+    },
+    {
+      "name": "main_b",
+      "valid": true,
+      "summary": {
+        "bad_rows": 0,
+        "decision": "PASS",
+        "issues": {},
+        "rows": 1330
+      },
+      "meter": {
+        "events": 5042,
+        "graphs": 0,
+        "labels": 499886,
+        "observations": 4134,
+        "pairs": 10500,
+        "parser_bytes": 479660,
+        "parser_rows": 1330,
+        "prefix_incidences": 93198,
+        "serialized_bytes": 1483453,
+        "transitions": 15126
+      },
+      "cpu": 0.7210099999999999
+    }
+  ],
+  "controls": {
+    "meter": {
+      "events": 530,
+      "graphs": 0,
+      "labels": 49153,
+      "observations": 810,
+      "pairs": 1620,
+      "parser_bytes": 88082,
+      "parser_rows": 217,
+      "prefix_incidences": 1377,
+      "serialized_bytes": 270845,
+      "transitions": 1958
+    },
+    "pass": true,
+    "routes": [
+      {
+        "consumer_errors": [],
+        "decision": "PASS",
+        "name": "legal",
+        "pass": true,
+        "physical_rows": 10,
+        "semantic_bad_ids": [],
+        "valid": true
+      },
+      {
+        "consumer_errors": [],
+        "decision": "PASS",
+        "name": "whole_rule_relabel",
+        "pass": true,
+        "physical_rows": 10,
+        "semantic_bad_ids": [],
+        "valid": true
+      },
+      {
+        "consumer_errors": [],
+        "decision": "PASS",
+        "name": "no_change",
+        "pass": true,
+        "physical_rows": 10,
+        "semantic_bad_ids": [],
+        "valid": true
+      },
+      {
+        "consumer_errors": [],
+        "decision": "INCOMPLETE",
+        "name": "capped_incomplete",
+        "pass": true,
+        "physical_rows": 10,
+        "semantic_bad_ids": [],
+        "valid": true
+      },
+      {
+        "consumer_errors": [],
+        "decision": "FAIL",
+        "name": "wrong_step",
+        "pass": true,
+        "physical_rows": 10,
+        "semantic_bad_ids": [
+          "mini-1",
+          "mini-2",
+          "mini-3",
+          "mini-4",
+          "mini-5",
+          "mini-6",
+          "mini-7",
+          "copy-0-0-5"
+        ],
+        "valid": true
+      },
+      {
+        "consumer_errors": [],
+        "decision": "FAIL",
+        "name": "wrong_schedule",
+        "pass": true,
+        "physical_rows": 10,
+        "semantic_bad_ids": [
+          "mini-2",
+          "mini-4",
+          "mini-5",
+          "mini-6",
+          "mini-7",
+          "copy-0-0-5"
+        ],
+        "valid": true
+      },
+      {
+        "consumer_errors": [],
+        "decision": "FAIL",
+        "name": "wrong_phase",
+        "pass": true,
+        "physical_rows": 10,
+        "semantic_bad_ids": [
+          "mini-1",
+          "mini-2",
+          "mini-3",
+          "mini-4",
+          "mini-5",
+          "mini-6",
+          "mini-7",
+          "copy-0-0-5"
+        ],
+        "valid": true
+      },
+      {
+        "consumer_errors": [],
+        "decision": "FAIL",
+        "name": "wrong_reset",
+        "pass": true,
+        "physical_rows": 10,
+        "semantic_bad_ids": [
+          "mini-1",
+          "mini-2",
+          "mini-3",
+          "mini-4",
+          "mini-5",
+          "mini-6",
+          "mini-7",
+          "copy-0-0-5"
+        ],
+        "valid": true
+      },
+      {
+        "consumer_errors": [
+          "recipe:mini-3",
+          "recipe:mini-4",
+          "recipe:mini-5",
+          "recipe:mini-6",
+          "recipe:mini-7",
+          "recipe:copy-0-0-5"
+        ],
+        "decision": "FAIL",
+        "name": "bad_local_index",
+        "pass": true,
+        "physical_rows": 10,
+        "semantic_bad_ids": [
+          "mini-3",
+          "mini-4",
+          "mini-5",
+          "mini-6",
+          "mini-7",
+          "copy-0-0-5"
+        ],
+        "valid": false
+      },
+      {
+        "consumer_errors": [],
+        "decision": "FAIL",
+        "name": "overlapping_toggle",
+        "pass": true,
+        "physical_rows": 11,
+        "semantic_bad_ids": [
+          "overlapping-toggle-witness"
+        ],
+        "valid": true
+      },
+      {
+        "consumer_errors": [
+          "missing_duplicate_or_cap_rows"
+        ],
+        "decision": "PASS",
+        "name": "omitted_empty",
+        "pass": true,
+        "physical_rows": 10,
+        "semantic_bad_ids": [],
+        "valid": false
+      },
+      {
+        "consumer_errors": [
+          "missing_duplicate_or_cap_rows"
+        ],
+        "decision": "PASS",
+        "name": "omitted_copy",
+        "pass": true,
+        "physical_rows": 10,
+        "semantic_bad_ids": [],
+        "valid": false
+      },
+      {
+        "consumer_errors": [
+          "missing_duplicate_or_cap_rows"
+        ],
+        "decision": "PASS",
+        "name": "duplicated_row",
+        "pass": true,
+        "physical_rows": 10,
+        "semantic_bad_ids": [],
+        "valid": false
+      },
+      {
+        "consumer_errors": [
+          "observation:mini-1",
+          "observation:mini-2",
+          "observation:mini-3",
+          "observation:mini-4",
+          "observation:mini-5",
+          "observation:mini-6",
+          "observation:mini-7",
+          "observation:copy-0-0-5",
+          "report_decision"
+        ],
+        "decision": "FAIL",
+        "name": "suppressed_physical_failure",
+        "pass": true,
+        "physical_rows": 10,
+        "semantic_bad_ids": [
+          "mini-1",
+          "mini-2",
+          "mini-3",
+          "mini-4",
+          "mini-5",
+          "mini-6",
+          "mini-7",
+          "copy-0-0-5"
+        ],
+        "valid": false
+      },
+      {
+        "consumer_errors": [
+          "report_decision"
+        ],
+        "decision": "FAIL",
+        "name": "false_PASS",
+        "pass": true,
+        "physical_rows": 10,
+        "semantic_bad_ids": [
+          "mini-1",
+          "mini-2",
+          "mini-3",
+          "mini-4",
+          "mini-5",
+          "mini-6",
+          "mini-7",
+          "copy-0-0-5"
+        ],
+        "valid": false
+      },
+      {
+        "consumer_errors": [
+          "observation:mini-0"
+        ],
+        "decision": "PASS",
+        "name": "report_record",
+        "pass": true,
+        "physical_rows": 10,
+        "semantic_bad_ids": [],
+        "valid": false
+      },
+      {
+        "consumer_errors": [
+          "whole_report_parse"
+        ],
+        "decision": "INVALID",
+        "name": "report_suffix",
+        "pass": true,
+        "physical_rows": 10,
+        "semantic_bad_ids": [],
+        "valid": false
+      },
+      {
+        "consumer_errors": [
+          "whole_report_parse"
+        ],
+        "decision": "INVALID",
+        "name": "report_truncate",
+        "pass": true,
+        "physical_rows": 10,
+        "semantic_bad_ids": [],
+        "valid": false
+      },
+      {
+        "consumer_errors": [
+          "interface_claims"
+        ],
+        "decision": "PASS",
+        "name": "false_bounded_starvation",
+        "pass": true,
+        "physical_rows": 10,
+        "semantic_bad_ids": [],
+        "valid": false
+      },
+      {
+        "consumer_errors": [
+          "interface_claims"
+        ],
+        "decision": "PASS",
+        "name": "free_schedule",
+        "pass": true,
+        "physical_rows": 10,
+        "semantic_bad_ids": [],
+        "valid": false
+      },
+      {
+        "consumer_errors": [
+          "interface_claims"
+        ],
+        "decision": "PASS",
+        "name": "free_naming",
+        "pass": true,
+        "physical_rows": 10,
+        "semantic_bad_ids": [],
+        "valid": false
+      },
+      {
+        "consumer_errors": [
+          "interface_claims"
+        ],
+        "decision": "PASS",
+        "name": "wrong_period_gap",
+        "pass": true,
+        "physical_rows": 10,
+        "semantic_bad_ids": [],
+        "valid": false
+      },
+      {
+        "consumer_errors": [
+          "report_decision"
+        ],
+        "decision": "INCOMPLETE",
+        "name": "cap_as_PASS",
+        "pass": true,
+        "physical_rows": 10,
+        "semantic_bad_ids": [],
+        "valid": false
+      },
+      {
+        "consumer_errors": [
+          "missing_duplicate_or_cap_rows"
+        ],
+        "decision": "PASS",
+        "name": "false_complete",
+        "pass": true,
+        "physical_rows": 10,
+        "semantic_bad_ids": [],
+        "valid": false
+      }
+    ]
+  },
+  "effects": {
+    "inactive": {
+      "affected_base": 1268,
+      "unaffected_base": 14,
+      "witness_count": 1268,
+      "all_rows_checked": true,
+      "witnesses": [
+        {
+          "decoded": [
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "id": "tiny-0-1-0",
+          "issues": [
+            "state"
+          ],
+          "out": [
+            1
+          ],
+          "states": [
+            [
+              1,
+              1
+            ]
+          ],
+          "word": [
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "decoded": [
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "id": "tiny-0-1-1",
+          "issues": [
+            "state"
+          ],
+          "out": [
+            3
+          ],
+          "states": [
+            [
+              1,
+              1
+            ]
+          ],
+          "word": [
+            [
+              1,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "decoded": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "id": "tiny-0-2-0",
+          "issues": [
+            "state"
+          ],
+          "out": [
+            1,
+            0
+          ],
+          "states": [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "word": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "decoded": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              null,
+              0
+            ]
+          ],
+          "id": "tiny-0-2-1",
+          "issues": [
+            "law",
+            "reencryption",
+            "source",
+            "state"
+          ],
+          "out": [
+            1,
+            2
+          ],
+          "states": [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "word": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "decoded": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              null,
+              0
+            ]
+          ],
+          "id": "tiny-0-2-2",
+          "issues": [
+            "law",
+            "reencryption",
+            "source",
+            "state"
+          ],
+          "out": [
+            3,
+            0
+          ],
+          "states": [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "word": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "decoded": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "id": "tiny-0-2-3",
+          "issues": [
+            "state"
+          ],
+          "out": [
+            3,
+            2
+          ],
+          "states": [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "word": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "decoded": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "id": "tiny-0-3-0",
+          "issues": [
+            "state"
+          ],
+          "out": [
+            1,
+            0,
+            1
+          ],
+          "states": [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "word": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ]
+          ]
+        },
+        {
+          "decoded": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "id": "tiny-0-3-1",
+          "issues": [
+            "state"
+          ],
+          "out": [
+            1,
+            0,
+            3
+          ],
+          "states": [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "word": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    "overlap": {
+      "affected_base": 1206,
+      "unaffected_base": 76,
+      "witness_count": 1206,
+      "all_rows_checked": true,
+      "witnesses": [
+        {
+          "decoded": [
+            [
+              1,
+              null,
+              0
+            ]
+          ],
+          "id": "tiny-0-1-1",
+          "issues": [
+            "law",
+            "range",
+            "reencryption",
+            "source"
+          ],
+          "out": [
+            1
+          ],
+          "states": [
+            [
+              0,
+              1
+            ]
+          ],
+          "word": [
+            [
+              1,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "decoded": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              null,
+              0
+            ]
+          ],
+          "id": "tiny-0-2-1",
+          "issues": [
+            "law",
+            "no_double",
+            "range",
+            "reencryption",
+            "source"
+          ],
+          "out": [
+            1,
+            1
+          ],
+          "states": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "word": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "decoded": [
+            [
+              1,
+              null,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "id": "tiny-0-2-2",
+          "issues": [
+            "law",
+            "no_double",
+            "range",
+            "reencryption",
+            "source"
+          ],
+          "out": [
+            1,
+            1
+          ],
+          "states": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "word": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "decoded": [
+            [
+              1,
+              null,
+              0
+            ],
+            [
+              1,
+              null,
+              1
+            ]
+          ],
+          "id": "tiny-0-2-3",
+          "issues": [
+            "law",
+            "range",
+            "reencryption",
+            "source"
+          ],
+          "out": [
+            1,
+            0
+          ],
+          "states": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "word": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "decoded": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              null,
+              0
+            ]
+          ],
+          "id": "tiny-0-3-1",
+          "issues": [
+            "law",
+            "range",
+            "reencryption",
+            "source"
+          ],
+          "out": [
+            1,
+            0,
+            1
+          ],
+          "states": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "word": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "decoded": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              null,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "id": "tiny-0-3-2",
+          "issues": [
+            "law",
+            "no_double",
+            "range",
+            "reencryption",
+            "source"
+          ],
+          "out": [
+            1,
+            1,
+            0
+          ],
+          "states": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "word": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "decoded": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              null,
+              0
+            ],
+            [
+              1,
+              null,
+              1
+            ]
+          ],
+          "id": "tiny-0-3-3",
+          "issues": [
+            "law",
+            "no_double",
+            "range",
+            "reencryption",
+            "source"
+          ],
+          "out": [
+            1,
+            1,
+            0
+          ],
+          "states": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "word": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "decoded": [
+            [
+              1,
+              null,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "id": "tiny-0-3-4",
+          "issues": [
+            "law",
+            "no_double",
+            "range",
+            "reencryption",
+            "source"
+          ],
+          "out": [
+            1,
+            1,
+            0
+          ],
+          "states": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "word": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "delivery_only": true,
+  "scientific_code_changed": false,
+  "delivery_json_parser_bytes": 578647,
+  "delivery_summary_rows_read": 7980
+}
