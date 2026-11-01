@@ -1,0 +1,205 @@
+{
+  "algebraic_successes_not_native": true,
+  "all_final_labels_exercised": true,
+  "decision": "PASS",
+  "fixture_count": 24,
+  "fixtures": [
+    {
+      "counts": [],
+      "name": "803_original"
+    },
+    {
+      "counts": [],
+      "name": "803_unbalanced"
+    },
+    {
+      "counts": [],
+      "name": "803_scope_preserved_new_histogram_rejected"
+    },
+    {
+      "counts": [],
+      "name": "native_sorted_hist_twin"
+    },
+    {
+      "counts": [],
+      "name": "native_count_preserving_G_change"
+    },
+    {
+      "counts": [],
+      "name": "tiny_unsplit"
+    },
+    {
+      "counts": [],
+      "name": "tiny_split"
+    },
+    {
+      "counts": [],
+      "name": "global_renaming"
+    },
+    {
+      "counts": [],
+      "name": "count_preserving_G_change"
+    },
+    {
+      "counts": [],
+      "name": "same_sorted_hist_different_named_hist"
+    },
+    {
+      "counts": [],
+      "name": "length23_rich3"
+    },
+    {
+      "counts": [],
+      "name": "length24_rich2"
+    },
+    {
+      "counts": [],
+      "name": "length24_rich3"
+    },
+    {
+      "counts": [],
+      "name": "literal6of24"
+    },
+    {
+      "counts": [],
+      "name": "literal7of24"
+    },
+    {
+      "counts": [],
+      "name": "forward"
+    },
+    {
+      "counts": [],
+      "name": "inverse"
+    },
+    {
+      "counts": [],
+      "name": "prefix_cut"
+    },
+    {
+      "counts": [],
+      "name": "prefix_max_over_earlier"
+    },
+    {
+      "counts": [],
+      "name": "touching"
+    },
+    {
+      "counts": [],
+      "name": "overlap"
+    },
+    {
+      "counts": [
+        {
+          "counter": {
+            "nodes": 105,
+            "status": "EXACT",
+            "value": 69
+          }
+        }
+      ],
+      "name": "algebraic69_EXACT"
+    },
+    {
+      "counts": [
+        {
+          "counter": {
+            "nodes": 105,
+            "status": "AT_LEAST",
+            "value": 69
+          }
+        }
+      ],
+      "name": "algebraic69_AT_LEAST"
+    },
+    {
+      "counts": [
+        {
+          "counter": {
+            "nodes": 0,
+            "partial": 0,
+            "status": "UNKNOWN"
+          }
+        }
+      ],
+      "name": "algebraic69_UNKNOWN"
+    }
+  ],
+  "full_actual_packets_and_reports": {
+    "bytes": 1746001,
+    "path": "generated/controls_full.json",
+    "sha256": "b8f5190bcd59a41dacd8d2118df3f67b9a6e566f07c4c91ea99f7e350e5bc648"
+  },
+  "input_predicate_faults": [
+    {
+      "final_label": "FAILED_CONTROL",
+      "name": "double"
+    },
+    {
+      "final_label": "FAILED_CONTROL",
+      "name": "first24"
+    },
+    {
+      "final_label": "FAILED_CONTROL",
+      "name": "source_changed"
+    },
+    {
+      "final_label": "FAILED_CONTROL",
+      "name": "label_bound"
+    },
+    {
+      "final_label": "FAILED_CONTROL",
+      "name": "length_bound"
+    }
+  ],
+  "mutants_detected": [
+    "forward_direction_omitted",
+    "inverse_direction_omitted",
+    "AT_LEAST_as_exact",
+    "UNKNOWN_as_exact",
+    "omitted_window",
+    "wrong_map",
+    "wrong_edge",
+    "wrong_component",
+    "wrong_cut",
+    "lost_closure",
+    "dishonest_histogram_report",
+    "wrong_render_count",
+    "missing_as_exact"
+  ],
+  "prepilot_review": "First pass completed; matched native histogram/G controls, final-route input/stage flags then completed, and proof module integrated. Entire controls rerun and final seal before pilot; no scientific failure or candidate outcomes before pilot.",
+  "required_late_controls": 0,
+  "status_only_paths": [
+    {
+      "actual": "FAILED_CONTROL",
+      "expected": "FAILED_CONTROL",
+      "flag": "controls_pass"
+    },
+    {
+      "actual": "CONTROL_ORDER_MISSED",
+      "expected": "CONTROL_ORDER_MISSED",
+      "flag": "control_order"
+    },
+    {
+      "actual": "INPUT_LIMITED/INCOMPLETE",
+      "expected": "INPUT_LIMITED/INCOMPLETE",
+      "flag": "inputs_complete"
+    },
+    {
+      "actual": "INSTRUMENT_WEAK/PILOT_TOO_SLOW",
+      "expected": "INSTRUMENT_WEAK/PILOT_TOO_SLOW",
+      "flag": "instrument_pass"
+    },
+    {
+      "actual": "NOT_BUILT",
+      "expected": "NOT_BUILT",
+      "flag": "menu_built"
+    },
+    {
+      "actual": "PROOF_PARTIAL",
+      "expected": "PROOF_PARTIAL",
+      "flag": "proof_complete"
+    }
+  ],
+  "utc": "2026-11-01T08:21:25.123751+00:00"
+}
