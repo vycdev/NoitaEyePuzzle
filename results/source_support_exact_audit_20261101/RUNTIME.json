@@ -1,0 +1,50 @@
+{
+  "all_own_children_collected": true,
+  "attempts": [
+    {
+      "args": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-I",
+        "-S",
+        "-B",
+        "-c",
+        "import signal,time; signal.alarm(0); print('ENTRY owned_collection',flush=True); time.sleep(60)"
+      ],
+      "collected": true,
+      "cpu_units": "seconds (ru_utime+ru_stime, no millisecond conversion)",
+      "inclusive_child_cpu_seconds": 0.045044,
+      "returncode": -15,
+      "stderr": "",
+      "stdout": "ENTRY owned_collection\n",
+      "utc": "2026-11-01T08:17:24.591420+00:00",
+      "wall_seconds": 0.05039354204200208
+    },
+    {
+      "args": [
+        "/Users/vycdev/eyeloop/venv/bin/python",
+        "-I",
+        "-S",
+        "-B",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/source_support_exact_audit_20261101/boot754.py",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/source_support_exact_audit_20261101/probe809.py"
+      ],
+      "collected": true,
+      "cpu_units": "seconds (ru_utime+ru_stime, no millisecond conversion)",
+      "inclusive_child_cpu_seconds": 0.13654,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "ENTRY probe809\n{\"authentication\": [{\"path\": \"source_model795.py\", \"sha256\": \"f5aea27a1ededc0a6dd5ddb7ee131ef086c6429977fe18135997eb01fd47e4c5\", \"size\": 7701}, {\"path\": \"source_probability.py\", \"sha256\": \"1b638c3c714cc94332d640bbfccdaecdf1b57d5cb8676964911c322cba3b9173\", \"size\": 3280}, {\"path\": \"source_bounds.py\", \"sha256\": \"d4f11a2b6bdfef7888b9d695acbd0b43fe57ca41d91b8dcda8f49b113c794123\", \"size\": 6225}, {\"path\": \"encoder_template795.py\", \"sha256\": \"8b56148883e4eb399d85da3b2e7b0c4642cb7980cc379f06e73fa564d07d3d44\", \"size\": 10843}], \"boundary_widened\": false, \"fixtures\": 0, \"historical_imports\": 0, \"label\": \"INPUT_LIMITED\", \"numerical_production\": false, \"params_attempts\": [{\"a\": 3, \"exception\": \"NameError\", \"n\": 6, \"name\": \"ORIGINAL_FORKS\"}, {\"a\": 3, \"exception\": \"NameError\", \"n\": 11, \"name\": \"ORIGINAL_FORKS\"}, {\"a\": 4, \"exception\": \"NameError\", \"n\": 11, \"name\": \"ORIGINAL_FORKS\"}, {\"a\": 4, \"exception\": \"NameError\", \"n\": 18, \"name\": \"ORIGINAL_FORKS\"}], \"post_scientific_reads\": 0, \"reason\": \"Historical assignment is not ast.literal_eval-compatible; literal-only boundary excludes it\", \"required_dependency\": \"source_model795.py:ORIGINAL_FORKS\"}\n",
+      "utc": "2026-11-01T08:17:24.738220+00:00",
+      "wall_seconds": 0.14598654117435217
+    }
+  ],
+  "earlier_four_reader_pre_attempts_cpu_upper_bound_seconds": 2,
+  "historical_bootstrap_unchanged": true,
+  "library_threads": 1,
+  "measured_controller_and_children_cpu_seconds": 0.338918,
+  "parallel_science_workers": 1,
+  "relaunches": 0,
+  "science_stopped": "INPUT_LIMITED",
+  "startup_stalls": 0,
+  "total_inclusive_cpu_upper_bound_seconds": 2.338918
+}

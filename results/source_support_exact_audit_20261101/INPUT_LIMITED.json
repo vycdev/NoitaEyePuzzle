@@ -1,0 +1,58 @@
+{
+  "authentication": [
+    {
+      "path": "source_model795.py",
+      "sha256": "f5aea27a1ededc0a6dd5ddb7ee131ef086c6429977fe18135997eb01fd47e4c5",
+      "size": 7701
+    },
+    {
+      "path": "source_probability.py",
+      "sha256": "1b638c3c714cc94332d640bbfccdaecdf1b57d5cb8676964911c322cba3b9173",
+      "size": 3280
+    },
+    {
+      "path": "source_bounds.py",
+      "sha256": "d4f11a2b6bdfef7888b9d695acbd0b43fe57ca41d91b8dcda8f49b113c794123",
+      "size": 6225
+    },
+    {
+      "path": "encoder_template795.py",
+      "sha256": "8b56148883e4eb399d85da3b2e7b0c4642cb7980cc379f06e73fa564d07d3d44",
+      "size": 10843
+    }
+  ],
+  "boundary_widened": false,
+  "fixtures": 0,
+  "historical_imports": 0,
+  "label": "INPUT_LIMITED",
+  "numerical_production": false,
+  "params_attempts": [
+    {
+      "a": 3,
+      "exception": "NameError",
+      "n": 6,
+      "name": "ORIGINAL_FORKS"
+    },
+    {
+      "a": 3,
+      "exception": "NameError",
+      "n": 11,
+      "name": "ORIGINAL_FORKS"
+    },
+    {
+      "a": 4,
+      "exception": "NameError",
+      "n": 11,
+      "name": "ORIGINAL_FORKS"
+    },
+    {
+      "a": 4,
+      "exception": "NameError",
+      "n": 18,
+      "name": "ORIGINAL_FORKS"
+    }
+  ],
+  "post_scientific_reads": 0,
+  "reason": "Historical assignment is not ast.literal_eval-compatible; literal-only boundary excludes it",
+  "required_dependency": "source_model795.py:ORIGINAL_FORKS"
+}

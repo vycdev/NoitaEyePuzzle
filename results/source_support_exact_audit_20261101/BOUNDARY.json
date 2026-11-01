@@ -1,0 +1,21 @@
+{
+  "task": 809,
+  "start_utc": "2026-11-01T08:14:35Z",
+  "deadline_utc": "2026-11-01T11:14:35Z",
+  "science_stop_utc": "2026-11-01T10:44:35Z",
+  "inclusive_science_cpu_seconds": 900,
+  "historical_root": "/Users/vycdev/code/NoitaEyePuzzle-lane2/results/delayed_rung_reissue_20261101",
+  "pre": {"source_model795.py": ["params", "lcp", "tree", "source"]},
+  "post_additions": {"source_probability.py": ["probability"], "source_bounds.py": ["openings"], "encoder_template795.py": ["source"]},
+  "constants": "Only literal assignments loaded by the selected definitions; no other definitions/name catalogue returned",
+  "pin_metadata": ["INPUT_PINS.json", "RELOCATION.json"],
+  "permitted_bootstrap": "results/key_selected_return_20261031/boot754.py (unchanged copy)",
+  "preseal_forbidden": ["806 detailed notes/proofs/checkers", "802 detailed notes/proofs/checkers", "IDEAS/map", "post additions"],
+  "always_forbidden": ["source_entropy", "parameters", "key_capacity", "bell_restricted", "support_caps", "mechanics/helpers", "historical imports", "Eye input", "private fixture"],
+  "domain": "Original valid N6..9 or N11..18, A3..floor(N/2); N10 explicitly rejected; no N83 assertion",
+  "stop": "Unlisted necessary dependency => INPUT_LIMITED; exposure => FAILED_CONTROL/CONTROL_ORDER_MISSED; no boundary widening",
+  "isolation_claim": "Audited read discipline only",
+  "threads": 1,
+  "workers": 1,
+  "checkpoints": "Before and after every stage; all attempts retained; factor-two full-chain forecast before production"
+}
