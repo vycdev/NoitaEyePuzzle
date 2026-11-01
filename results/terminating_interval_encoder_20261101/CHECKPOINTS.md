@@ -41,3 +41,9 @@
   proof remains complete; raw byte-equal finite observations retained, but
   no controlled-protocol completion or retrospective repair/regrade claimed.
   AUDIT_FINAL.json supersedes raw machine status. No further science run.
+- Final proof audit withdraws the unnecessary EOF-leaf density/maximality
+  argument. A subinterval strictly inside an already terminated EOF leaf has
+  no smaller legal leaf. Correct common-prefix scope is every point of the
+  current interval, with a guaranteed prefix for all finite extensions;
+  maximality across canonical terminal codes is not claimed. All core
+  termination/inverse/prefix-free/no-double proofs and code remain unchanged.

@@ -105,11 +105,22 @@ Source-prefix intervals nest. Every terminal cylinder of every extension lies
 inside the prefix interval, so it extends every pre-EOF common digit prefix.
 The exclusion map preserves this guarantee when the reset/order agree. This
 is the precise common-output-prefix result; it does not promise equal lengths
-or aligned symbol positions. EOF leaves are dense in every source interval:
-every open subinterval contains a sufficiently fine q-adic child followed by
-EOF. Consequently no further digit outside the common interval prefix is
-universally safe across all finite extensions. Particular suffixes may of
-course share additional output.
+or aligned symbol positions. It also does NOT assert that this emitted prefix
+is the longest common prefix of all future canonical terminal codes.
+
+**Proof correction:** the frozen protocol's additional density/maximality
+argument is false and is withdrawn. A terminated EOF leaf cannot be refined
+into more legal EOF leaves: for example, no legal leaf is contained in the
+open interval(.70,.71), which lies strictly inside binary immediate EOF leaf
+[2/3,1). The algorithm still emits exactly the maximal digit prefix common
+to every POINT of its current interval; that interval-based statement follows
+directly from the floor/ceil test. All finite-extension final codes extend
+that prefix by cylinder containment. This weaker, precise guarantee is all
+that the construction needs. No longest-prefix theorem over canonical terminal
+codes is claimed. The density error affects neither finite termination,
+injection, prefix freedom, exact inverse nor the no-double proof, and no
+implementation or output changes. The original frozen protocol is preserved
+as historical evidence; this correction and AUDIT_FINAL.json take precedence.
 
 Independently reset bodies are uniquely concatenable because each body code
 is prefix-free, but their boundary labels can repeat: two binary empty bodies

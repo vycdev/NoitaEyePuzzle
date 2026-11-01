@@ -7,6 +7,13 @@ was discovered after production. The raw machine decisions below are preserved
 observations, not fully controlled protocol completion. Do not rerun this
 attempt or treat a late control as retrospectively qualifying it.
 
+The frozen protocol also contains a withdrawn extra density/maximality claim.
+EOF leaves are not dense inside an already terminated leaf. Correct scope:
+emit the maximal common prefix of every POINT of the current interval;
+every finite extension's canonical code extends it. No longest-common-prefix
+theorem over all future terminal codes is claimed. The core termination,
+inverse/prefix-free/no-double proofs and the implementations are unaffected.
+
 Contract/A/B/spec/controls/compare/gate/entry/supervisor were sealed at
 `70fe5fdae01c8f4471ea6a2df997fffdc5c02e4c`,09:57:50Z, before any science.
 No scientific source was changed after that commit. Delivery helpers only
