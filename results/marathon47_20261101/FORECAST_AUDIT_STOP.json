@@ -1,0 +1,33 @@
+{
+  "actual_pair_visits_per_catalogue": 738,
+  "cadence_renewal": false,
+  "constructive_screen_complete": false,
+  "corrected_counterfactual_forecast": {
+    "bytes_written": 85867620,
+    "cpu": 365.57634,
+    "graphs": 0,
+    "labels": 4576576,
+    "observations": 25184,
+    "pairs": 6178,
+    "parser_consumer": 240412,
+    "transitions": 924624
+  },
+  "corrected_counterfactual_within_global_caps": true,
+  "frozen_pair_visits_per_catalogue": 500,
+  "main_A": "NOT_RUN_RULE_STOP",
+  "main_B": "NOT_RUN_RULE_STOP",
+  "main_rebuild": "NOT_RUN_RULE_STOP",
+  "original_freeze": "ec40a8e4dc97ed1015b0691c5749ba6074bffffb",
+  "original_nominal_gate_authorizes_main": false,
+  "original_nominal_gate_pin": {
+    "bytes": 878,
+    "sha256": "fc51760cb7e799bf673cfef6413dc3a3c2b80b7f77f2dfe61fc338c2e1042177"
+  },
+  "original_nominal_status": "PASS",
+  "reason": "Each matched source pair is visited by production summary and twice by final consumer; the frozen bound failed to include all three visits.",
+  "rule": "BUDGET_PROOF.md: Fail closed on any required ... meter envelope ...; no repair after pilot.",
+  "science_changed_after_freeze": false,
+  "status": "REQUIRED_COMPONENT_BOUND_STOP",
+  "underestimate_per_catalogue": 238,
+  "utc": "2026-11-01T18:29:21.532064+00:00"
+}
