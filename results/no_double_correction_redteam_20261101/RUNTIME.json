@@ -1,0 +1,68 @@
+[
+  {
+    "collected": true,
+    "cpu": 0.11928799999999995,
+    "end": "2026-11-01T17:36:14.471356+00:00",
+    "exit": 130,
+    "job": "probe",
+    "output": "ENTRY842 1793554574.458427\nPROBE_READY\nOWNED_INTERRUPT_COLLECTABLE\n",
+    "start": "2026-11-01T17:36:14.350365+00:00",
+    "startup": "ENTRY",
+    "wall": 0.12077945889905095
+  },
+  {
+    "collected": true,
+    "cpu": 0.17930200000000002,
+    "end": "2026-11-01T17:36:14.977865+00:00",
+    "exit": 0,
+    "job": "controls",
+    "output": "ENTRY842 1793554574.739815\n{\"controls\":16,\"passed\":16}\nCOMPLETE842\n",
+    "start": "2026-11-01T17:36:14.661003+00:00",
+    "startup": "ENTRY",
+    "wall": 0.31674908311106265
+  },
+  {
+    "collected": true,
+    "cpu": 1.062498,
+    "end": "2026-11-01T17:36:46.850890+00:00",
+    "exit": 0,
+    "job": "pilot_A",
+    "output": "ENTRY842 1793554605.8745139\n{\"accepted\":true,\"errors\":{},\"fault\":\"\",\"meters\":{\"graph\":10233,\"incidences\":15108,\"labels\":1218677,\"pairs\":11820,\"parser\":158083,\"physical\":16057,\"transitions\":103880},\"route\":\"A\"}\nCOMPLETE842\n",
+    "start": "2026-11-01T17:36:45.760145+00:00",
+    "startup": "ENTRY",
+    "wall": 1.0905611659400165
+  },
+  {
+    "collected": true,
+    "cpu": 1.093252,
+    "end": "2026-11-01T17:36:48.227059+00:00",
+    "exit": 0,
+    "job": "pilot_B",
+    "output": "ENTRY842 1793554607.178005\n{\"accepted\":true,\"errors\":{},\"fault\":\"\",\"meters\":{\"graph\":3132,\"incidences\":45082,\"labels\":1551029,\"pairs\":11820,\"parser\":158083,\"physical\":16057,\"transitions\":113489},\"route\":\"B\"}\nCOMPLETE842\n",
+    "start": "2026-11-01T17:36:47.077092+00:00",
+    "startup": "ENTRY",
+    "wall": 1.1498123749624938
+  },
+  {
+    "collected": true,
+    "cpu": 1.109864,
+    "end": "2026-11-01T17:37:57.378676+00:00",
+    "exit": 0,
+    "job": "mutant_edit",
+    "output": "ENTRY842 1793554676.346646\n{\"accepted\":false,\"errors\":{\"native_physical_edit\":14022,\"physical_edit\":1781},\"fault\":\"edit_site\",\"meters\":{\"graph\":10233,\"incidences\":15108,\"labels\":1220047,\"pairs\":11820,\"parser\":158083,\"physical\":16057,\"transitions\":104653},\"route\":\"A\"}\nCOMPLETE842\n",
+    "start": "2026-11-01T17:37:56.250706+00:00",
+    "startup": "ENTRY",
+    "wall": 1.1277172500267625
+  },
+  {
+    "collected": true,
+    "cpu": 1.0254819999999998,
+    "end": "2026-11-01T17:37:58.644031+00:00",
+    "exit": 0,
+    "job": "mutant_decode",
+    "output": "ENTRY842 1793554677.650903\n{\"accepted\":false,\"errors\":{\"physical_corrected_state\":30,\"physical_decoded_source\":14022},\"fault\":\"decoder_state\",\"meters\":{\"graph\":10233,\"incidences\":15108,\"labels\":1218677,\"pairs\":11820,\"parser\":158083,\"physical\":16057,\"transitions\":103880},\"route\":\"A\"}\nCOMPLETE842\n",
+    "start": "2026-11-01T17:37:57.568278+00:00",
+    "startup": "ENTRY",
+    "wall": 1.0755404999945313
+  }
+]

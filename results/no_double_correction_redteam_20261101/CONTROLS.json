@@ -1,0 +1,318 @@
+[
+  {
+    "accepted": true,
+    "checks": 251,
+    "control_pass": true,
+    "errors": {},
+    "expected_accept": true,
+    "meters": {
+      "graph": 33,
+      "incidences": 97,
+      "labels": 1187,
+      "pairs": 14,
+      "parser": 448,
+      "physical": 27,
+      "transitions": 153
+    },
+    "name": "legal_baseline"
+  },
+  {
+    "accepted": true,
+    "checks": 252,
+    "control_pass": true,
+    "errors": {},
+    "expected_accept": true,
+    "meters": {
+      "graph": 34,
+      "incidences": 97,
+      "labels": 1187,
+      "pairs": 14,
+      "parser": 449,
+      "physical": 27,
+      "transitions": 153
+    },
+    "name": "legal_covariance"
+  },
+  {
+    "accepted": true,
+    "checks": 37,
+    "control_pass": true,
+    "errors": {},
+    "expected_accept": true,
+    "meters": {
+      "graph": 0,
+      "incidences": 1,
+      "labels": 2,
+      "pairs": 0,
+      "parser": 69,
+      "physical": 1,
+      "transitions": 0
+    },
+    "name": "legal_empty"
+  },
+  {
+    "accepted": true,
+    "checks": 178,
+    "control_pass": true,
+    "errors": {},
+    "expected_accept": true,
+    "meters": {
+      "graph": 0,
+      "incidences": 17,
+      "labels": 326,
+      "pairs": 0,
+      "parser": 294,
+      "physical": 7,
+      "transitions": 55
+    },
+    "name": "legal_N1_N2"
+  },
+  {
+    "accepted": true,
+    "checks": 251,
+    "control_pass": true,
+    "errors": {},
+    "expected_accept": true,
+    "meters": {
+      "graph": 33,
+      "incidences": 97,
+      "labels": 1187,
+      "pairs": 14,
+      "parser": 448,
+      "physical": 27,
+      "transitions": 153
+    },
+    "name": "legal_capped"
+  },
+  {
+    "accepted": false,
+    "checks": 239,
+    "control_pass": true,
+    "errors": {
+      "center_word": 3,
+      "clique_nonedge": 1,
+      "edit_candidates": 17,
+      "edit_ids": 2,
+      "edit_key": 4,
+      "edit_valid": 9,
+      "neighbor_volume": 2,
+      "packing_certificate": 1,
+      "pair_distance": 2,
+      "pair_intersection": 6,
+      "physical_corrected_state": 6,
+      "physical_edit": 7,
+      "received_incidence": 10,
+      "received_valid": 6
+    },
+    "expected_accept": false,
+    "meters": {
+      "graph": 32,
+      "incidences": 97,
+      "labels": 1182,
+      "pairs": 14,
+      "parser": 436,
+      "physical": 27,
+      "transitions": 153
+    },
+    "name": "reset"
+  },
+  {
+    "accepted": false,
+    "checks": 251,
+    "control_pass": true,
+    "errors": {
+      "neighbor_volume": 7
+    },
+    "expected_accept": false,
+    "meters": {
+      "graph": 33,
+      "incidences": 97,
+      "labels": 1187,
+      "pairs": 14,
+      "parser": 448,
+      "physical": 27,
+      "transitions": 153
+    },
+    "name": "neighbor"
+  },
+  {
+    "accepted": false,
+    "checks": 203,
+    "control_pass": true,
+    "errors": {
+      "edit_coverage": 2,
+      "edit_ids": 2
+    },
+    "expected_accept": false,
+    "meters": {
+      "graph": 33,
+      "incidences": 97,
+      "labels": 1035,
+      "pairs": 14,
+      "parser": 364,
+      "physical": 27,
+      "transitions": 153
+    },
+    "name": "omit_invalid"
+  },
+  {
+    "accepted": false,
+    "checks": 251,
+    "control_pass": true,
+    "errors": {
+      "distance2_law": 1
+    },
+    "expected_accept": false,
+    "meters": {
+      "graph": 33,
+      "incidences": 97,
+      "labels": 1187,
+      "pairs": 14,
+      "parser": 448,
+      "physical": 27,
+      "transitions": 153
+    },
+    "name": "distance3"
+  },
+  {
+    "accepted": false,
+    "checks": 234,
+    "control_pass": true,
+    "errors": {
+      "ambient_coverage": 1,
+      "ambient_ids": 1,
+      "center_coverage": 1,
+      "center_ids": 1,
+      "certificate_coverage": 2,
+      "edit_coverage": 1,
+      "edit_ids": 1
+    },
+    "expected_accept": false,
+    "meters": {
+      "graph": 33,
+      "incidences": 97,
+      "labels": 1186,
+      "pairs": 14,
+      "parser": 416,
+      "physical": 27,
+      "transitions": 153
+    },
+    "name": "empty"
+  },
+  {
+    "accepted": false,
+    "checks": 223,
+    "control_pass": true,
+    "errors": {
+      "edit_coverage": 3,
+      "edit_ids": 3
+    },
+    "expected_accept": false,
+    "meters": {
+      "graph": 33,
+      "incidences": 97,
+      "labels": 1140,
+      "pairs": 14,
+      "parser": 399,
+      "physical": 27,
+      "transitions": 153
+    },
+    "name": "nochange"
+  },
+  {
+    "accepted": false,
+    "checks": 248,
+    "control_pass": true,
+    "errors": {
+      "pair_coverage": 1,
+      "pair_ids": 1
+    },
+    "expected_accept": false,
+    "meters": {
+      "graph": 33,
+      "incidences": 97,
+      "labels": 1171,
+      "pairs": 13,
+      "parser": 442,
+      "physical": 27,
+      "transitions": 153
+    },
+    "name": "zero"
+  },
+  {
+    "accepted": false,
+    "checks": 251,
+    "control_pass": true,
+    "errors": {
+      "bound_as_achievability": 1
+    },
+    "expected_accept": false,
+    "meters": {
+      "graph": 33,
+      "incidences": 97,
+      "labels": 1187,
+      "pairs": 14,
+      "parser": 448,
+      "physical": 27,
+      "transitions": 153
+    },
+    "name": "upper_achieve"
+  },
+  {
+    "accepted": false,
+    "checks": 251,
+    "control_pass": true,
+    "errors": {
+      "full_volume": 1
+    },
+    "expected_accept": false,
+    "meters": {
+      "graph": 33,
+      "incidences": 97,
+      "labels": 1187,
+      "pairs": 14,
+      "parser": 448,
+      "physical": 27,
+      "transitions": 153
+    },
+    "name": "report"
+  },
+  {
+    "accepted": false,
+    "checks": 251,
+    "control_pass": true,
+    "errors": {
+      "verdict_integrity": 1
+    },
+    "expected_accept": false,
+    "meters": {
+      "graph": 33,
+      "incidences": 97,
+      "labels": 1187,
+      "pairs": 14,
+      "parser": 448,
+      "physical": 27,
+      "transitions": 153
+    },
+    "name": "verdict"
+  },
+  {
+    "accepted": false,
+    "checks": 251,
+    "control_pass": true,
+    "errors": {
+      "cap_as_exact": 1
+    },
+    "expected_accept": false,
+    "meters": {
+      "graph": 33,
+      "incidences": 97,
+      "labels": 1187,
+      "pairs": 14,
+      "parser": 448,
+      "physical": 27,
+      "transitions": 153
+    },
+    "name": "cap_exact"
+  }
+]
