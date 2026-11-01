@@ -231,8 +231,11 @@ def parse_report(raw):
     assert raw.startswith(prefix) and raw.endswith(suffix)
     return json.loads(raw[len(prefix):-len(suffix)])
 
-def consumer(obj,decision,raw,engine,physical=False):
+def consumer(obj,decision,raw,engine,physical=False,oracle=None):
+    # Every semantic fault must reach the real parser before being rejected.
+    parsed=parse_report(raw)
     recipe=specs(); rows=obj['rows']
+    if oracle is not None: assert rows==oracle['rows']
     assert len(rows)==len(recipe)
     assert [r['spec'] for r in rows]==recipe
     assert len({r['spec']['id'] for r in rows})==len(recipe)
@@ -243,7 +246,6 @@ def consumer(obj,decision,raw,engine,physical=False):
             assert r['decoded']==s['source'] and r['reencrypted']==r['output']
     computed=(summarize_B if engine=='A' else summarize_A)(rows)
     assert obj['summary']==computed
-    parsed=parse_report(raw)
     assert parsed['rows']==rows and parsed['summary']==computed and parsed['state']==obj['state']
     assert parsed['decision']==decision
     if obj['state']!='EXACT':
@@ -292,7 +294,6 @@ def controls(out):
     a,da=seal_run(out/'A','A'); b,db=seal_run(out/'B','B')
     assert wire(a)==wire(b) and da==db
     fixtures=[]
-    def physical_equal(x): assert x['rows']==b['rows']
     def route(label,mut,stage='object'):
         obj=copy.deepcopy(a); dec=None; raw=None
         if stage=='object':
@@ -303,9 +304,7 @@ def controls(out):
             else: raw=mut(raw)
         detected=False; reason=''
         try:
-            # Complete oracle comparison is separate from the shared formatter.
-            physical_equal(obj)
-            consumer(obj,dec,raw,'A',physical=False)
+            consumer(obj,dec,raw,'A',physical=False,oracle=b)
         except (AssertionError,ValueError,KeyError,IndexError,TypeError) as e:
             detected=True; reason=type(e).__name__
         fixtures.append(dict(fault=label,detected=detected,stage=stage,reason=reason))

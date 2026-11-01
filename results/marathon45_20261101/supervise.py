@@ -85,10 +85,10 @@ def budget():
     pilot=sum(x['worker_cpu']+x['supervisor_cpu'] for x in r if x['label'].startswith('pilot'))
     forecast=2*(200+measured+2*pilot+20+2*(len(r)+2))
     physical=0
-    for sub in ('controls/A','controls/B','pilot_A','pilot_B'):
+    for sub in ('controls/A','controls/B','controls_v2/A','controls_v2/B','pilot_A','pilot_B'):
         physical+=json.loads((GEN/sub/'CONSUMER.json').read_bytes())['physical_rows']
-    assert physical==40128
-    gate=dict(status='PASS' if forecast<600 else 'PILOT_TOO_SLOW',measured_cpu=measured,whole_pilot_cpu=pilot,factor2_cpu_forecast=forecast,preparation_delivery_charge=200,physical_so_far=physical,forecast_total_physical=60192,cpu_cap=600,wall_science_cutoff='2026-11-01T15:27:04Z')
+    assert physical==60192
+    gate=dict(status='PASS' if forecast<600 else 'PILOT_TOO_SLOW',measured_cpu=measured,whole_pilot_cpu=pilot,factor2_cpu_forecast=forecast,preparation_delivery_charge=200,physical_so_far=physical,forecast_total_physical=80256,cpu_cap=600,wall_science_cutoff='2026-11-01T15:27:04Z')
     write(BASE/'BUDGET_GATE.json',gate); print(json.dumps(gate),flush=True)
     assert gate['status']=='PASS'
 
@@ -96,6 +96,7 @@ def main():
     mode=sys.argv[1]
     if mode=='rehearsal': launch(mode,[],True)
     elif mode=='controls': launch(mode,['controls',str(GEN/'controls')])
+    elif mode=='controls_v2': launch(mode,['controls',str(GEN/'controls_v2')])
     elif mode in ('pilot_A','pilot_B','main_A','main_B'):
         if mode.startswith('main'): assert json.loads((BASE/'BUDGET_GATE.json').read_bytes())['status']=='PASS'
         launch(mode,['run',mode[-1],str(GEN/mode)])
@@ -106,7 +107,7 @@ def main():
     elif mode=='main_compare': compare(GEN/'main_A',GEN/'main_B',BASE/'REBUILD.json')
     elif mode=='account':
         r=receipts(); measured=sum(x['worker_cpu']+x['supervisor_cpu'] for x in r)
-        physical=sum(json.loads((GEN/sub/'CONSUMER.json').read_bytes())['physical_rows'] for sub in ('controls/A','controls/B','pilot_A','pilot_B','main_A','main_B'))
+        physical=sum(json.loads((GEN/sub/'CONSUMER.json').read_bytes())['physical_rows'] for sub in ('controls/A','controls/B','controls_v2/A','controls_v2/B','pilot_A','pilot_B','main_A','main_B'))
         obj=dict(utc=now(),measured_supervised_cpu=measured,preparation_delivery_allowance=200,launch_tail_charge=2*len(r),conservative_inclusive_cpu=measured+200+2*len(r),physical_rows=physical,own_children=len(r),collected=sum(x['collected'] for x in r),descendants=0,startup_stalls=sum(x['outcome']=='STARTUP_STALL' for x in r),relaunches=0,failed_attempts=sum(x['outcome']=='FAILED_ATTEMPT' for x in r))
         assert obj['conservative_inclusive_cpu']<600 and physical<100000
         write(BASE/'RUNTIME_SUMMARY.json',obj); print(json.dumps(obj),flush=True)

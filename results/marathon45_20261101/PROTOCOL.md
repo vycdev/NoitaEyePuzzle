@@ -160,3 +160,18 @@ controlled screens/pilot/rebuild pass, no post-pilot repair/late required contro
 Otherwise NOVELTY_PARTIAL / SCREEN_PARTIAL / FAILED_CONTROL / PILOT_STOP / UNKNOWN
 as appropriate. Construction/theorem utility gives zero automatic family points,
 recovered bits, readable Eye text, decoder/gate credit or actual-input permission.
+
+## Pre-pilot instrument repair, 2026-11-01T13:14Z
+
+The original control attempt is retained at generated/controls, original source
+copies and Git65d0ef32. Numerical A/B controls passed, but inspection found a
+CONTROL_ROUTE_ORDER defect: an oracle row comparison preceded the final consumer,
+so row faults could be rejected before that consumer parsed the report. It earns
+no final-route sensitivity credit. Before any pilot, move parsing to the consumer
+entry and put the complete oracle-row comparison INSIDE that consumer after parsing.
+Repeat every control in fresh generated/controls_v2 after a new Git seal. Keep
+all original rows/CPU. This adds20064 physical rows; revised unchanged-domain total
+80256 (below100000), with no extra catalogue in delivery. Revised budget includes
+both attempts; protocol/domain/source/key/success rules unchanged. Original control
+receipt PASS is a historical numerical receipt with this route-order qualification,
+not hidden or regraded. No scientific pilot or main output exists at repair time.
