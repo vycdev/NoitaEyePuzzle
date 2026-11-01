@@ -1,5 +1,8 @@
 print('788_LEDGER_ENTRY',flush=True)
 import faulthandler;faulthandler.enable()
+import sys
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parent))
 from common788 import *
 import re
 def run():
