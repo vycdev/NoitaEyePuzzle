@@ -19,6 +19,9 @@ control occurred. [Contract](../results/shared_class_prediction_contract_2026110
 [proof](../results/shared_class_prediction_contract_20261101/PROOF.md),
 [freeze](../results/shared_class_prediction_contract_20261101/FREEZE.json),
 [clock](../results/shared_class_prediction_contract_20261101/CLOCK.json).
+Concurrent-lane integration rebased that freeze to
+734a0fa8255f7473297e7ea7f13f20594cc9d98e with identical task contents;
+[integration receipt](../results/shared_class_prediction_contract_20261101/INTEGRATION.json).
 
 For finite positions/labels0..N−1, A letters have injective readers r, an onto
 class assignment g to{0,1}, and two arbitrary permutations S0,S1. A body resets
