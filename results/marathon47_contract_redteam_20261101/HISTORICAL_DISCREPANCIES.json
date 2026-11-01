@@ -1,0 +1,34 @@
+{
+  "classification": {
+    "S1_M1": {
+      "all_field_mismatches": 108,
+      "all_fields_unchanged": 152,
+      "final_state_only_rows": 24,
+      "non_state_physical_rows": 84
+    },
+    "S1_M2": {
+      "all_field_mismatches": 36,
+      "all_fields_unchanged": 224,
+      "final_state_only_rows": 0,
+      "non_state_physical_rows": 36
+    },
+    "S2_M1": {
+      "all_field_mismatches": 92,
+      "all_fields_unchanged": 140,
+      "final_state_only_rows": 32,
+      "non_state_physical_rows": 60
+    },
+    "S2_M2": {
+      "all_field_mismatches": 24,
+      "all_fields_unchanged": 208,
+      "final_state_only_rows": 0,
+      "non_state_physical_rows": 24
+    }
+  },
+  "conclusion": "All lawful and wire/source mutant counts agree. S1M1adds24final-state-only rows:108total/152unchanged versus historical84/176. S2M1adds32:92total/140unchanged versus60/172. Other mutants36/224and24/208agree exactly. Raw unequal counters retained; no scientific repair, regrading or rerun.",
+  "equal": 52,
+  "raw_count_checks": 56,
+  "row_comparisons": 984,
+  "unequal": 4,
+  "utc": "2026-11-01T19:19:20.413136+00:00"
+}
