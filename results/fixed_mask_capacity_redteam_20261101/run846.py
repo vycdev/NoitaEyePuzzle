@@ -121,7 +121,9 @@ def identity_preflight():
     old = defaultdict(list)
     for r in rows:
         c = r['config']
-        key = canonical([c['N'],r['block'],[c['order'].index(x) for x in r['entering']]])
+        e = [c['order'].index(x) for x in r['entering']]
+        role = 'first-first' if e == [0,0] else ('first-last' if e[0] == 0 else 'last-second')
+        key = canonical([c['N'],r['block'],role])
         old[key].append(copy_identity(r))
     collisions = {k:v for k,v in old.items() if len(v)>1}
     assert len(old) == 72 and len(collisions) == 18

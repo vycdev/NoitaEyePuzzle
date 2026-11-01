@@ -132,6 +132,22 @@ No data-driven reduction. Any component bound miss, required pilot failure,
 unexpected exception or inclusive forecast failure is retained and stops
 dependent science. Preparation has no scientific worker outcome at this seal.
 
+Pre-physical preflight amendment2026-11-01T18:29Z: the first controls child stopped
+in identity_preflight BEFORE any constructor/encoding/observer/report/pilot ran.
+Its deliberately faulty old key accidentally kept M-dependent entering
+coordinates, so it failed the required18collision assertion (analytically84
+unique/6collisions rather than72/18). The disclosed historical declaration uses
+the entering recipe selector, whose role is first-first/first-last/last-second,
+independent of M. Replace only that deliberate fault's coordinate expansion
+with those semantic recipe roles in preflight and control. Lawful canonical IDs,
+all input recipes, source domain, budgets, consumer and physical code unchanged.
+No generated ordinal enters the lawful ID, and no collision is deduplicated.
+This is a retained pre-pilot implementation repair under a NEW pre-physical Git
+seal, not post-pilot repair, smaller-domain selection, failed844 repair or erased
+failure. The initial raw freeze/code/log is preserved. Its child was collected;
+zero physical/source observations, labels, graphs or transition outcomes spent.
+Both required full pilots/mutants remain unstarted. All gates must run afresh.
+
 ## Runtime, evidence and delivery
 
 Use absolute /Users/vycdev/eyeloop/venv/bin/python -I -S -B through unchanged

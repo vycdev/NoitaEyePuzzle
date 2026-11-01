@@ -215,11 +215,13 @@ def mutate(obj, fault):
     elif fault == 'false_correction':
         obj['contract']['unknown_error_correction'] = True
     elif fault == 'old_id':
-        # Exact disclosed omission, coordinate pairs retain their input meaning.
+        # Historical entering selector is a recipe role, not its M-dependent
+        # coordinate expansion. Deliberately omit A/F/order/reset here only.
         for row in obj['copies']:
             r, c = row['recipe'], row['recipe']['config']
             e = [c['order'].index(x) for x in r['entering']]
-            row['id'] = canonical(['copy', c['N'], r['block'], e])
+            role = 'first-first' if e == [0,0] else ('first-last' if e[0] == 0 else 'last-second')
+            row['id'] = canonical(['copy', c['N'], r['block'], role])
     elif fault == 'permutation':
         for section in ('tags','traces','copies'):
             obj[section].reverse()
