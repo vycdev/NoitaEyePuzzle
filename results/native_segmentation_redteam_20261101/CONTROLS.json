@@ -1,0 +1,757 @@
+{
+  "decision": "PASS",
+  "final_decisions": [
+    {
+      "decision": "SPLIT_FIXED_G",
+      "name": "split",
+      "render": "DECISION\tSPLIT_FIXED_G\nSIDE0\ncomponents\t2\nedges\t11\nmerged\t3\nmerged_closure\t0\nraw\t3\nraw_closure\t0\nstatus\tEXACT\nSIDE1\ncomponents\t2\nedges\t11\nmerged\t3\nmerged_closure\t0\nraw\t4\nraw_closure\t1\nstatus\tEXACT\n"
+    },
+    {
+      "decision": "NO_SWITCH",
+      "name": "no_split",
+      "render": "DECISION\tNO_SWITCH\nSIDE0\ncomponents\t2\nedges\t11\nmerged\t3\nmerged_closure\t0\nraw\t3\nraw_closure\t0\nstatus\tEXACT\nSIDE1\ncomponents\t2\nedges\t11\nmerged\t3\nmerged_closure\t0\nraw\t3\nraw_closure\t0\nstatus\tEXACT\n"
+    },
+    {
+      "decision": "GRAPH_CHANGED",
+      "name": "changed_graph",
+      "render": "DECISION\tGRAPH_CHANGED\nSIDE0\ncomponents\t2\nedges\t11\nmerged\t3\nmerged_closure\t0\nraw\t3\nraw_closure\t0\nstatus\tEXACT\nSIDE1\ncomponents\t2\nedges\t6\nmerged\t2\nmerged_closure\t0\nraw\t2\nraw_closure\t0\nstatus\tEXACT\n"
+    },
+    {
+      "decision": "GRAPH_CHANGED",
+      "name": "same_scalars_named_G",
+      "render": "DECISION\tGRAPH_CHANGED\nSIDE0\ncomponents\t4\nedges\t4\nmerged\t1\nmerged_closure\t0\nraw\t1\nraw_closure\t0\nstatus\tEXACT\nSIDE1\ncomponents\t4\nedges\t4\nmerged\t1\nmerged_closure\t0\nraw\t1\nraw_closure\t0\nstatus\tEXACT\n"
+    }
+  ],
+  "mutants_detected": [
+    "AT_LEAST_as_exact",
+    "UNKNOWN_as_exact",
+    "missing_as_zero",
+    "omitted_maximal",
+    "extra_nonmaximal",
+    "wrong_map",
+    "wrong_named_edge",
+    "wrong_component",
+    "lost_closure",
+    "same_scalars_substitution",
+    "forward_one_direction_omission",
+    "inverse_one_direction_omission"
+  ],
+  "required_late_controls": 0,
+  "rows": [
+    {
+      "bodies": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "counts": {
+        "components": 2,
+        "edges": 11,
+        "merged": 3,
+        "merged_closure": 0,
+        "raw": 3,
+        "raw_closure": 0,
+        "status": "EXACT"
+      },
+      "name": "tiny_no_split",
+      "render": "components\t2\nedges\t11\nmerged\t3\nmerged_closure\t0\nraw\t3\nraw_closure\t0\nstatus\tEXACT\n",
+      "threshold": [
+        3,
+        1
+      ]
+    },
+    {
+      "bodies": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          2,
+          1
+        ]
+      ],
+      "counts": {
+        "components": 2,
+        "edges": 11,
+        "merged": 3,
+        "merged_closure": 0,
+        "raw": 4,
+        "raw_closure": 1,
+        "status": "EXACT"
+      },
+      "name": "tiny_split",
+      "render": "components\t2\nedges\t11\nmerged\t3\nmerged_closure\t0\nraw\t4\nraw_closure\t1\nstatus\tEXACT\n",
+      "threshold": [
+        3,
+        1
+      ]
+    },
+    {
+      "bodies": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          2,
+          1
+        ]
+      ],
+      "counts": {
+        "components": 2,
+        "edges": 6,
+        "merged": 2,
+        "merged_closure": 0,
+        "raw": 2,
+        "raw_closure": 0,
+        "status": "EXACT"
+      },
+      "name": "graph_changing_control",
+      "render": "components\t2\nedges\t6\nmerged\t2\nmerged_closure\t0\nraw\t2\nraw_closure\t0\nstatus\tEXACT\n",
+      "threshold": [
+        3,
+        1
+      ]
+    },
+    {
+      "bodies": [
+        [
+          0,
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          1,
+          0,
+          2
+        ]
+      ],
+      "counts": {
+        "components": 4,
+        "edges": 4,
+        "merged": 1,
+        "merged_closure": 0,
+        "raw": 1,
+        "raw_closure": 0,
+        "status": "EXACT"
+      },
+      "name": "named_graph_original",
+      "render": "components\t4\nedges\t4\nmerged\t1\nmerged_closure\t0\nraw\t1\nraw_closure\t0\nstatus\tEXACT\n",
+      "threshold": [
+        3,
+        1
+      ]
+    },
+    {
+      "bodies": [
+        [
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          2,
+          1
+        ]
+      ],
+      "counts": {
+        "components": 4,
+        "edges": 4,
+        "merged": 1,
+        "merged_closure": 0,
+        "raw": 1,
+        "raw_closure": 0,
+        "status": "EXACT"
+      },
+      "name": "named_graph_reversal",
+      "render": "components\t4\nedges\t4\nmerged\t1\nmerged_closure\t0\nraw\t1\nraw_closure\t0\nstatus\tEXACT\n",
+      "threshold": [
+        3,
+        1
+      ]
+    },
+    {
+      "bodies": [
+        [
+          10,
+          17,
+          10,
+          17,
+          10
+        ],
+        [
+          17,
+          10,
+          17,
+          24,
+          17
+        ]
+      ],
+      "counts": {
+        "components": 2,
+        "edges": 11,
+        "merged": 3,
+        "merged_closure": 0,
+        "raw": 4,
+        "raw_closure": 1,
+        "status": "EXACT"
+      },
+      "name": "global_renaming",
+      "render": "components\t2\nedges\t11\nmerged\t3\nmerged_closure\t0\nraw\t4\nraw_closure\t1\nstatus\tEXACT\n",
+      "threshold": [
+        3,
+        1
+      ]
+    },
+    {
+      "bodies": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          0,
+          1,
+          2
+        ],
+        [
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          40,
+          41,
+          42
+        ]
+      ],
+      "counts": {
+        "components": 0,
+        "edges": 0,
+        "merged": 0,
+        "merged_closure": 0,
+        "raw": 0,
+        "raw_closure": 0,
+        "status": "EXACT"
+      },
+      "name": "length23_richness3",
+      "render": "components\t0\nedges\t0\nmerged\t0\nmerged_closure\t0\nraw\t0\nraw_closure\t0\nstatus\tEXACT\n",
+      "threshold": [
+        24,
+        3
+      ]
+    },
+    {
+      "bodies": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          0,
+          1
+        ],
+        [
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          40,
+          41
+        ]
+      ],
+      "counts": {
+        "components": 0,
+        "edges": 0,
+        "merged": 0,
+        "merged_closure": 0,
+        "raw": 0,
+        "raw_closure": 0,
+        "status": "EXACT"
+      },
+      "name": "length24_richness2",
+      "render": "components\t0\nedges\t0\nmerged\t0\nmerged_closure\t0\nraw\t0\nraw_closure\t0\nstatus\tEXACT\n",
+      "threshold": [
+        24,
+        3
+      ]
+    },
+    {
+      "bodies": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          0,
+          1,
+          2
+        ],
+        [
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          40,
+          41,
+          42
+        ]
+      ],
+      "counts": {
+        "components": 24,
+        "edges": 24,
+        "merged": 1,
+        "merged_closure": 0,
+        "raw": 1,
+        "raw_closure": 0,
+        "status": "EXACT"
+      },
+      "name": "length24_richness3",
+      "render": "components\t24\nedges\t24\nmerged\t1\nmerged_closure\t0\nraw\t1\nraw_closure\t0\nstatus\tEXACT\n",
+      "threshold": [
+        24,
+        3
+      ]
+    },
+    {
+      "bodies": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          0,
+          1,
+          2
+        ],
+        [
+          40,
+          41,
+          42,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          40,
+          41,
+          42
+        ]
+      ],
+      "counts": {
+        "components": 24,
+        "edges": 24,
+        "merged": 1,
+        "merged_closure": 0,
+        "raw": 1,
+        "raw_closure": 0,
+        "status": "EXACT"
+      },
+      "name": "literal_fraction_6_of24",
+      "render": "components\t24\nedges\t24\nmerged\t1\nmerged_closure\t0\nraw\t1\nraw_closure\t0\nstatus\tEXACT\n",
+      "threshold": [
+        24,
+        3
+      ]
+    },
+    {
+      "bodies": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          0,
+          1,
+          2
+        ],
+        [
+          40,
+          41,
+          42,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          40,
+          41,
+          42
+        ]
+      ],
+      "counts": {
+        "components": 0,
+        "edges": 0,
+        "merged": 0,
+        "merged_closure": 0,
+        "raw": 0,
+        "raw_closure": 0,
+        "status": "EXACT"
+      },
+      "name": "literal_fraction_7_of24",
+      "render": "components\t0\nedges\t0\nmerged\t0\nmerged_closure\t0\nraw\t0\nraw_closure\t0\nstatus\tEXACT\n",
+      "threshold": [
+        24,
+        3
+      ]
+    },
+    {
+      "bodies": [
+        [
+          0,
+          1,
+          2,
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          4,
+          5
+        ]
+      ],
+      "counts": {
+        "components": 1,
+        "edges": 18,
+        "merged": 4,
+        "merged_closure": 0,
+        "raw": 4,
+        "raw_closure": 0,
+        "status": "EXACT"
+      },
+      "name": "forward_conflict",
+      "render": "components\t1\nedges\t18\nmerged\t4\nmerged_closure\t0\nraw\t4\nraw_closure\t0\nstatus\tEXACT\n",
+      "threshold": [
+        3,
+        1
+      ]
+    },
+    {
+      "bodies": [
+        [
+          0,
+          1,
+          2,
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5,
+          3,
+          4,
+          3
+        ]
+      ],
+      "counts": {
+        "components": 1,
+        "edges": 18,
+        "merged": 4,
+        "merged_closure": 0,
+        "raw": 4,
+        "raw_closure": 0,
+        "status": "EXACT"
+      },
+      "name": "inverse_conflict",
+      "render": "components\t1\nedges\t18\nmerged\t4\nmerged_closure\t0\nraw\t4\nraw_closure\t0\nstatus\tEXACT\n",
+      "threshold": [
+        3,
+        1
+      ]
+    },
+    {
+      "bodies": [
+        [
+          0,
+          1,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          2,
+          1
+        ]
+      ],
+      "counts": {
+        "components": 0,
+        "edges": 0,
+        "merged": 0,
+        "merged_closure": 0,
+        "raw": 0,
+        "raw_closure": 0,
+        "status": "EXACT"
+      },
+      "name": "max_prefix_cut",
+      "render": "components\t0\nedges\t0\nmerged\t0\nmerged_closure\t0\nraw\t0\nraw_closure\t0\nstatus\tEXACT\n",
+      "threshold": [
+        3,
+        1
+      ]
+    },
+    {
+      "bodies": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          7
+        ]
+      ],
+      "counts": {
+        "components": 0,
+        "edges": 0,
+        "merged": 0,
+        "merged_closure": 0,
+        "raw": 0,
+        "raw_closure": 0,
+        "status": "EXACT"
+      },
+      "name": "prefix_max_all_earlier",
+      "render": "components\t0\nedges\t0\nmerged\t0\nmerged_closure\t0\nraw\t0\nraw_closure\t0\nstatus\tEXACT\n",
+      "threshold": [
+        3,
+        1
+      ]
+    },
+    {
+      "counts": {
+        "components": 6,
+        "edges": 6,
+        "merged": 2,
+        "merged_closure": 0,
+        "raw": 2,
+        "raw_closure": 0,
+        "status": "EXACT"
+      },
+      "kind": "algebraic",
+      "name": "touching"
+    },
+    {
+      "counts": {
+        "components": 6,
+        "edges": 6,
+        "merged": 1,
+        "merged_closure": 0,
+        "raw": 2,
+        "raw_closure": 1,
+        "status": "EXACT"
+      },
+      "kind": "algebraic",
+      "name": "overlap"
+    }
+  ],
+  "utc": "2026-11-01T07:31:41.097987+00:00"
+}

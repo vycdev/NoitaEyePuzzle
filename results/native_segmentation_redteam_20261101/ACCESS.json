@@ -1,0 +1,72 @@
+{
+  "control_order_missed": false,
+  "early_implementation_reads": 0,
+  "events": [
+    {
+      "stage": "start",
+      "utc": "2026-11-01T07:27:03Z"
+    },
+    {
+      "detailed803_reads": 0,
+      "implementation_reads": 0,
+      "stage": "independent_observer_seal",
+      "utc": "2026-11-01T07:29:14.299809+00:00"
+    },
+    {
+      "after": "2026-11-01T07:29:14.299809+00:00",
+      "before": "2026-11-01T07:30:56Z",
+      "implementation": false,
+      "stage": "803_note_and_six_required_evidence_files"
+    },
+    {
+      "stage": "final_prepilot_freeze",
+      "utc": "2026-11-01T07:32:41.175341+00:00"
+    },
+    {
+      "stage": "independent_comparison_outputs_sealed",
+      "utc": "2026-11-01T07:33:03.920800+00:00"
+    },
+    {
+      "stage": "empty_storage_rebuild_complete",
+      "utc": "2026-11-01T07:33:13.020291+00:00"
+    },
+    {
+      "after": "2026-11-01T07:33:13.020291Z",
+      "by": "2026-11-01T07:33:31Z",
+      "paths": [
+        "observer803.py",
+        "engine803.py",
+        "verify803.py"
+      ],
+      "stage": "first_historical_implementation_read"
+    },
+    {
+      "stage": "historical_comparison_complete",
+      "utc": "2026-11-01T07:34:38.034821+00:00"
+    }
+  ],
+  "final_code_pins": {
+    "PROOF.md": "496abc7e2c0d5779beedc0de158a64f1d42306d481c6edfcfd9917cfc07f4c37",
+    "comparison.py": "8db8e45da4e2f99e061386dd47c930ffb27b59c3e5fccab625821b6406f2db15",
+    "observer.py": "366fe083f8b054e141836c0dfa5824fdc9e8850f7d2b2aa24e3f205e0ecd451d",
+    "run.py": "5d6be997677a563aaf8cbac484872f25eff8120cc615dbe0e6631e2f44c22497",
+    "validate.py": "1cc26c918066476cf5e64ecabe03ae569c7ae97375793fce1d2b4bbeaa548715",
+    "work.py": "96390c6abe3ed0b1a5b6e12c701f920af41754e91467ed8aa46d6afc1690db5b"
+  },
+  "initial_allowlist": [
+    "AGENTS.md",
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "README.md",
+    ".gitignore",
+    "notes/pending filename inventory"
+  ],
+  "optional_annotation": "Sufficiency argument drafted in prospective proof; certified as a result only in post-replication report. No minimality claim.",
+  "output_blinded": false,
+  "prospective_adapter_review": "Complete first controls passed; decision-render/bounded69 integration strengthened and all controls rerun before pilot. No required late control.",
+  "runtime_amendments": [
+    "Owned-child SIGTERM rehearsal added after first launcher seal, before first use.",
+    "Comparison dispatch added after independent output seal/rebuild; scientific observer/validator/work/proof unchanged."
+  ],
+  "utc": "2026-11-01T07:39:18.010503+00:00"
+}

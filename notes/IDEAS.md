@@ -1,8 +1,23 @@
 On November 1, no readable Eye text appeared, and the puzzle remains unsolved.
-We proved how the delayed card rules and the original nine-message source rules match their older encodings within their stated limits.
-The synthetic checks passed, and an independent rebuild reproduced every table and fixture.
-An older encoder was opened before the independent checker was sealed, so this run does not count as the required independent audit.
-The next task is a fresh independent audit with a strict input list enforced before the seal.
+An independent program confirmed that two made-up message pairs can share the same full position graph while their matching blocks split differently.
+All 8,836 small cases and both full-size examples passed a separate rebuild and comparison with the older program.
+The result describes missing block-boundary information and gives no evidence for a cipher family or a recovered message.
+The next proposed task is to prove whether a compact record of conflicts can recover those block boundaries.
+
+<!-- native-segmentation-redteam step805 -->
+## Step805 — independent native fixed-G segmentation witness
+
+|Date / Tier / ID|Hypothesis and test|Result and scope|
+|---|---|---|
+|2026-11-01 / Tier1 /805-seal|Independently implement exhaustive intervals, named graph, exact two-body counter and separate report validator before803 detailed evidence/code.|REPLICATION_COMPLETE; observer sealed07:29:14Z, independent outputs sealed07:33:03Z, rebuild07:33:13Z, first historical code by07:33:31Z. Published outcomes known; no outcome blinding claimed. [Report](NATIVE_SEGMENTATION_REDTEAM_20261101.md).|
+|2026-11-01 / Tier1 /805-controls|Actual strings/counter/JSON/decision/renderer/parser/separate counts before pilot; scalar/name, conflict, boundary, cut, overlap and missing/cap faults.|17 fixture rows plus actual algebraic69 and bound variants;12 mutants detected. Integrated report/bounded69 adapters reviewed and complete controls rerun before pilot;0required late controls. Owned SIGTERM forwarded/collected. Pilot256 tiny pairs+2length88 surrogates passes; factor2 forecast98.489229CPU seconds.|
+|2026-11-01 / Tier1 /805-finite|Exhaust every ordered no-double alphabet3 pair, lengths0..5, tiny3/1/1/4; replay sole declared native switch from recipe.|94strings,8836pairs;3360nonempty,4536raw windows,24raw closures. Native length88 raw3→4, closures0→1; exact fullG/cuts equal,3unions/144edges/32size2+28size4components. Repeat-anchor proof quantifies all class namings/offsets/intervals, explicitly excludes+1forward/−1inverse. No missing isolation lemma.|
+|2026-11-01 / Tier1 /805-rebuild|Complete independent relation-set/intersection/edge-saturation rebuild, then compare sealed outputs to both803 scanners and counters.|8836tiny+2native pairs byte-identical in empty storage;0historical differences;288H pairs checked,28existing manifest pins match. Watched CPU deltas21.009749s; conservative bootstrap-inclusive charge76.275673s<600.7/7own handles collected,0stalls/relaunches. Current cadence earned;792/790 and799/802 qualifications unchanged. No Eye input/text, changed Boolean card, family information/null support, key bits or recovery credit.|
+|2026-11-01 / Tier1 /805-U1|Prove whether conflict-position pairs plus source-repeat and literal masks determine windows without full symbol names.|UNBUILT rank1;20min; no minimality or new study claimed.|
+|2026-11-01 / Tier1 /805-U2|Prove sharp native witness length bound under at-most-two-occurrences anchors.|UNBUILT rank2;40min.|
+|2026-11-01 / Tier1 /805-U3|Characterize equality-partition restrictions making G sufficient for raw segmentation.|UNBUILT rank3;30min.|
+|2026-11-01 / Tier1 /805-U4|Produce a checkable repeat-start/forced-conflict isolation certificate.|UNBUILT rank4;20min.|
+|2026-11-01 / Tier1 /805-U5|Derive general two-body segmentation-walk versus positional-cycle-rank identities.|UNBUILT rank5;20min.|
 
 <!-- delayed-tableau-source-proof step802 -->
 ## Step802 — compositional delayed tableau and original nine-body source proof
