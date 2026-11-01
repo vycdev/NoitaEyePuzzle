@@ -1,0 +1,139 @@
+{
+  "utc": "2026-11-01T07:46:51Z",
+  "mode": "rebuild",
+  "counts": {
+    "fixtures": 12,
+    "symbols": 1842,
+    "admitted": 8,
+    "zero": 4,
+    "unknown": 0,
+    "variables": 2637,
+    "constraints": 4542,
+    "source_false_admissions": 12
+  },
+  "local": {
+    "counts": {
+      "injection": 1240,
+      "motif": 1148,
+      "edits": 2304
+    },
+    "total": 4692,
+    "mutant_hits": {
+      "impossible_injection": 507,
+      "invisible_edit": 180,
+      "wrong_copy_overwrite": 108,
+      "motif_overlap": 64,
+      "wrong_edit_overwrite": 320
+    },
+    "examples": {
+      "impossible_injection": {
+        "id": "impossible_injection",
+        "expected": false,
+        "actual": true,
+        "context": [
+          2,
+          2,
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "invisible_edit": {
+        "id": "invisible_edit",
+        "expected": true,
+        "actual": false,
+        "context": [
+          1,
+          1,
+          0,
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "wrong_copy_overwrite": {
+        "id": "wrong_copy_overwrite",
+        "expected": true,
+        "actual": false,
+        "context": [
+          2,
+          1,
+          -1,
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "motif_overlap": {
+        "id": "motif_overlap",
+        "expected": true,
+        "actual": false,
+        "context": [
+          2,
+          1,
+          -1,
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "wrong_edit_overwrite": {
+        "id": "wrong_edit_overwrite",
+        "expected": false,
+        "actual": true,
+        "context": [
+          0,
+          0,
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "source_mutants_detected": 9,
+  "redundant_isolated_prefix": {
+    "id": "isolated_omitted_prefix",
+    "expected": false,
+    "actual": false,
+    "classification": "redundant isolated restriction"
+  },
+  "generator_draw_calls": 1789,
+  "wall_seconds": 9.871431916952133,
+  "inclusive_worker_cpu_seconds": 9.733309,
+  "process_clock_delta_seconds": 9.733303000000001,
+  "cpu_units": "seconds, ru_utime+ru_stime; worker spawns no descendants",
+  "extraction_wall_seconds": 0.05492712487466633,
+  "cold_tables_wall_seconds": 0.0782049170229584,
+  "warm_tables_wall_seconds": null,
+  "fixtures_wall_seconds": 9.101863916963339,
+  "low_positive_log10_weights": [
+    -49.58184391523027,
+    -57.33074303636651,
+    -81.69419609508284,
+    -152.86151981010755
+  ],
+  "passed": true
+}

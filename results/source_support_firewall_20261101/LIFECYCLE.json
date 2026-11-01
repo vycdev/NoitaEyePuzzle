@@ -1,0 +1,122 @@
+{
+  "rows": [
+    {
+      "utc": "2026-11-01T07:37:55Z",
+      "attempt": "000_clean",
+      "script": "child806.py",
+      "args": [
+        "clean"
+      ],
+      "exit": 0,
+      "collected": true,
+      "child_cpu_seconds": 0.099676,
+      "wall_seconds": 0.10586954094469547,
+      "startup_stall": false,
+      "events": [],
+      "log": "generated/000_clean.log",
+      "descendants": "worker spawns no processes; own child collected by wait4 before next launch"
+    },
+    {
+      "utc": "2026-11-01T07:37:55Z",
+      "attempt": "001_nonzero",
+      "script": "child806.py",
+      "args": [
+        "nonzero"
+      ],
+      "exit": 7,
+      "collected": true,
+      "child_cpu_seconds": 0.097471,
+      "wall_seconds": 0.10489504202269018,
+      "startup_stall": false,
+      "events": [],
+      "log": "generated/001_nonzero.log",
+      "descendants": "worker spawns no processes; own child collected by wait4 before next launch"
+    },
+    {
+      "utc": "2026-11-01T07:37:56Z",
+      "attempt": "002_interrupt",
+      "script": "child806.py",
+      "args": [
+        "signal"
+      ],
+      "exit": 130,
+      "collected": true,
+      "child_cpu_seconds": 0.101295,
+      "wall_seconds": 0.7159882909618318,
+      "startup_stall": false,
+      "events": [
+        {
+          "action": "forward",
+          "signal": 2,
+          "wall": 0.7020577909424901
+        }
+      ],
+      "log": "generated/002_interrupt.log",
+      "descendants": "worker spawns no processes; own child collected by wait4 before next launch"
+    },
+    {
+      "utc": "2026-11-01T07:37:57Z",
+      "attempt": "003_terminate",
+      "script": "child806.py",
+      "args": [
+        "signal"
+      ],
+      "exit": 143,
+      "collected": true,
+      "child_cpu_seconds": 0.105002,
+      "wall_seconds": 0.7157384159509093,
+      "startup_stall": false,
+      "events": [
+        {
+          "action": "forward",
+          "signal": 15,
+          "wall": 0.7014678749255836
+        }
+      ],
+      "log": "generated/003_terminate.log",
+      "descendants": "worker spawns no processes; own child collected by wait4 before next launch"
+    },
+    {
+      "utc": "2026-11-01T07:39:27Z",
+      "attempt": "004_stall",
+      "script": "child806.py",
+      "args": [
+        "stall"
+      ],
+      "exit": -15,
+      "collected": true,
+      "child_cpu_seconds": 0.08794300000000001,
+      "wall_seconds": 90.20455870893784,
+      "startup_stall": true,
+      "events": [
+        {
+          "action": "startup_timeout",
+          "wall": 90.20124895893969
+        }
+      ],
+      "log": "generated/004_stall.log",
+      "descendants": "worker spawns no processes; own child collected by wait4 before next launch"
+    },
+    {
+      "utc": "2026-11-01T07:39:27Z",
+      "attempt": "005_replacement",
+      "script": "child806.py",
+      "args": [
+        "clean"
+      ],
+      "exit": 0,
+      "collected": true,
+      "child_cpu_seconds": 0.097616,
+      "wall_seconds": 0.10316879209131002,
+      "startup_stall": false,
+      "events": [],
+      "log": "generated/005_replacement.log",
+      "descendants": "worker spawns no processes; own child collected by wait4 before next launch"
+    }
+  ],
+  "passed": true,
+  "self_cpu_seconds": 0.179003,
+  "max_live_processes": 2,
+  "intentional_startup_stalls": 1,
+  "production_relaunches": 0
+}

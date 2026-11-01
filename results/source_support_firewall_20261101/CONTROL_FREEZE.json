@@ -1,0 +1,28 @@
+{
+  "phase": "pre-pilot design; outcomes not inspected",
+  "fixtures": {
+    "domains": [[6,3],[11,3],[11,4],[18,4]],
+    "per_domain": 3,
+    "total": 12,
+    "construction": "fixtures806.py:fixtures/build; full original params, deterministic base and injections, early/minimum motif with edit exception, all-noisy maximum/latest motif low-positive, zero variants fixed by domain index",
+    "expected_positive": 8,
+    "expected_zero": 4,
+    "zero_kinds": ["prefix equality", "disjoint motif suffix alphabets", "fork inequality from a literal rejected history", "disjoint motif suffix alphabets"],
+    "full_candidate_counts_per_text": [1296,864,864,7992],
+    "minimum_candidate_counts_per_text": [1296,648,648,3780],
+    "source_false": "same fixed text bindings, source method omitted; not source-positive support",
+    "probability": "exact Fraction positivity only, never floating threshold or normalized equality"
+  },
+  "local_tables": {
+    "injection": {"A":[2,3,4],"children":[1,2,3,4],"visibility":"every subset","observations":"all alphabet tuples on visible children","rows":1240,"formula":"sum_A sum_r (A+1)^r"},
+    "motif": {"A":2,"M":[1,2,3],"offset":[1,2,3],"edit":"none or each coordinate, one free token","observations":"all binary vectors of length M+offset","rows":1148,"formula":"sum_M,off (M+off+1)*2^(M+off)","minimum_lemma":"long witness implies fixed-start m1 witness; reverse is legal union inclusion"},
+    "edits": {"A":2,"bodies":2,"length":3,"two_ordered_writes":"length2, start0/1, group={0},{1},{0,1}","observations":"all64 binary output vectors","rows":2304,"formula":"2^2*3^2*2^6"},
+    "total":4692,
+    "purpose":"local mechanism truth tables, never reduced original nine-body examples or general theorem substitutes"
+  },
+  "faults": ["omitted fork inequalities", "omitted prefix/background jointly", "isolated omitted prefix is structurally redundant", "positive suffix noise capped as zero", "wrong copy overwrite order", "wrong edit overwrite order", "invisible edit token treated as visible", "motif overlap keeps overwritten observations", "impossible visible fork injection"],
+  "decision": "every applicable fault must produce a changed actual membership decision and FAILED_CONTROL through JSON/finalizer/renderer/parser/separate validator; legal controls must pass. A redundant isolated deletion is reported as redundant, never counted as a detection.",
+  "labels": ["FAILED_CONTROL","CONTROL_ORDER_MISSED","INPUT_LIMITED","INCOMPLETE","INSTRUMENT_WEAK","PILOT_TOO_SLOW","HISTORICAL_FAULT","SOURCE_SUPPORT_EQUIVALENCE","PROOF_PARTIAL"],
+  "timing": {"inclusive_cpu_seconds_cap":900,"preseal_conservative_cpu_allowance":10,"factor":2,"delivery_reserve_seconds":1800,"cold_and_warm_tables":"entire frozen tables each, no shrink","main":"all tables and12 fixtures","rebuild":"empty owned storage, separate reverse-lineage elimination and literal checker","startup":"entry missing and <1CPU second after90wall; collect before at most2 relaunches"},
+  "scientific_law_frozen": "INDEPENDENT_SEAL.json; no repair or post-outcome domain shrink allowed"
+}

@@ -1,0 +1,244 @@
+{
+  "utc": "2026-11-01T07:41:49Z",
+  "actual_counts": {
+    "fixtures": 12,
+    "symbols": 1842,
+    "admitted": 8,
+    "zero": 4,
+    "unknown": 0,
+    "variables": 2637,
+    "constraints": 4542,
+    "source_false_admissions": 12
+  },
+  "local": {
+    "counts": {
+      "injection": 1240,
+      "motif": 1148,
+      "edits": 2304
+    },
+    "total": 4692,
+    "mutant_hits": {
+      "impossible_injection": 507,
+      "invisible_edit": 180,
+      "wrong_copy_overwrite": 108,
+      "motif_overlap": 64,
+      "wrong_edit_overwrite": 320
+    },
+    "examples": {
+      "impossible_injection": {
+        "id": "impossible_injection",
+        "expected": false,
+        "actual": true,
+        "context": [
+          2,
+          2,
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "invisible_edit": {
+        "id": "invisible_edit",
+        "expected": true,
+        "actual": false,
+        "context": [
+          1,
+          1,
+          0,
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "wrong_copy_overwrite": {
+        "id": "wrong_copy_overwrite",
+        "expected": true,
+        "actual": false,
+        "context": [
+          2,
+          1,
+          -1,
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "motif_overlap": {
+        "id": "motif_overlap",
+        "expected": true,
+        "actual": false,
+        "context": [
+          2,
+          1,
+          -1,
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "wrong_edit_overwrite": {
+        "id": "wrong_edit_overwrite",
+        "expected": false,
+        "actual": true,
+        "context": [
+          0,
+          0,
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "applicable_faults": [
+    {
+      "id": "impossible_injection",
+      "expected": false,
+      "actual": true,
+      "context": [
+        2,
+        2,
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "invisible_edit",
+      "expected": true,
+      "actual": false,
+      "context": [
+        1,
+        1,
+        0,
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "wrong_copy_overwrite",
+      "expected": true,
+      "actual": false,
+      "context": [
+        2,
+        1,
+        -1,
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "motif_overlap",
+      "expected": true,
+      "actual": false,
+      "context": [
+        2,
+        1,
+        -1,
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "wrong_edit_overwrite",
+      "expected": false,
+      "actual": true,
+      "context": [
+        0,
+        0,
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "omitted_fork_conditions",
+      "expected": false,
+      "actual": true,
+      "context": "literal rejected history with a hidden fork injection"
+    },
+    {
+      "id": "omitted_prefix_and_background",
+      "expected": false,
+      "actual": true,
+      "context": "joint deletion of prefix equalities and shared background bindings"
+    },
+    {
+      "id": "noise_capped_as_zero",
+      "expected": true,
+      "actual": false,
+      "context": "full original candidate range, all positive substitutions incorrectly forbidden"
+    },
+    {
+      "id": "edited_coordinate_exception_omitted",
+      "expected": true,
+      "actual": false,
+      "context": {
+        "member": false,
+        "status": "INFEASIBLE",
+        "variables": 172,
+        "constraints": 327
+      }
+    }
+  ],
+  "redundant": {
+    "id": "isolated_omitted_prefix",
+    "expected": false,
+    "actual": false,
+    "classification": "redundant isolated restriction"
+  },
+  "report_chains": 10,
+  "all_nine_labels": true,
+  "generator_tapes": 9,
+  "generator_draw_calls": 1789,
+  "wall_seconds": 1.8476085839793086,
+  "self_cpu_seconds": 1.980443,
+  "passed": true
+}
