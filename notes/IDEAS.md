@@ -1,10 +1,31 @@
-## Daily summary — November 1, 2026, step830
+## Daily summary — November 1, 2026, step833
 
-We proved that a stationary hidden process with balanced forward and backward transitions produces the same whole-output probabilities when read backward through an unchanged state reader.
-The conclusion can fail after a reset, with directional readers, or when source history and persistent keys are averaged away.
-Two exact methods agreed on all 380 small models and all 11,780 words, including impossible words, and a separate rebuild matched every report byte.
-Nine deliberate faults and two false pilot claims were rejected before completion, while three valid changes preserved the predicted probabilities.
-No readable Eye text appeared, no Eye data was used, and the earlier limitations and recovery rules remain unchanged.
+We derived explicit conditions under which an encoder driven by correlated letters and a key held for a whole message has the same output probabilities when read backward.
+The proof keeps both endpoint states and distinguishes ordinary reversal from reversal that also transforms the source or reader.
+Two exact methods agreed on 78 small models and 2,340 word probabilities, with all 24 models meeting the sufficient conditions passing and every impossible word retained.
+Ten deliberate faults and two false pilot claims were rejected, three legal changes passed, and a separate rebuild matched all six complete streams.
+No readable Eye text appeared, no Eye data was used, and the earlier limitations, resting research tracks, marathon schedule and recovery rules remain unchanged.
+
+<!-- joint-source-key-reversal step833 -->
+## Step833 — full correlated-source and persistent-key reversal contract
+
+|Date / Tier / ID|Question / method|Result and scope|
+|---|---|---|
+|2026-11-01 / Tier1 /833-proof /new1016 /830-U1|Derive a checkable full source/key/reset/action reversal contract, retaining physical involutions and both endpoints.|JOINT_REVERSAL_CONTRACT_COMPLETE: exact full labelled-path mass identity and bijection, sufficient finite stationary Markov-source checks with zero/reducible cases, pre/post timing distinction, ordinary versus transformed readers, per-complete-path persistent-key mixtures. Necessity only for fully identified labelled paths; no source prior or passive bridge. [Report](JOINT_SOURCE_KEY_REVERSAL_20261101.md).|
+|2026-11-01 / Tier1 /833-core|All N3/N4 pointwise-distinct ordered derangement pairs, exactly three supplied source kernels and both noninjective pre-update readers.|2+24pairs,78models,4590physical paths/2340rational rows/566zero words per catalogue.24inverse-pair contracts pass;54NO_CONTRACT models also have symmetric short binary words, with no asymmetry inferred from a missing sufficient premise. Four unchanged full catalogues; universal proof is separate.|
+|2026-11-01 / Tier1 /833-boundaries|Eight literal source/reset/reader/key/shared-shuffle recipes.|Biased/source-key0010vs0100=13/128vs13/384; reset01vs10=1/2vs0; odd-state/persistent-key1/6vs0. Constant biased-source and asymmetric-edge-reader finite no-change cases retained. Six-deck D'=D Q T_a meets supplied inverse/source/reset contract. Persistent vs resampled keys differ in30law cells, including boundary00=1/6vs1/4.|
+|2026-11-01 / Tier1 /833-controls|Freeze actual physical law->assumptions/verdict->full report->parser->separate final consumer and all faults before outcomes.|Originaldcacbaf9freeze before10/10fault detections and3legal companions; every mutant reaches final-consumer full-report parsing before generic physical oracle. Interface/integrity-only credit, no statistical family power; one-author/shared emission helper/schema limits explicit.0failed/late controls or repairs.|
+|2026-11-01 / Tier1 /833-pilot-rebuild|Cold entire-core A/B pilot with2false claims and independent empty-storage main rebuild.|Both genuine false reversal claims rejected;factor2forecast498.753296CPU<600. All705077semantic/full-path/law/zero/decision/report bytes identical after both full seals and consumer seals. No smaller domain, missing/capped production row or post-pilot repair.|
+|2026-11-01 / Tier1 /833-runtime-scope|Inclusive rows/CPU and own-child collection.|11105persisted law rows/24501paths;93422inclusive row occurrences<93570frozen bound<100000.4.862888measured supervisedCPU;226.862888conservative before measured delivery/tails, final DELIVERY_ACCOUNT.11/11science children collected including SIGTERM exit23;0descendants/stalls/relaunches/failures. No Eye access/text, natural-source validation, likelihood/weights/points, actual bits or gate credit.|
+|2026-11-01 / Tier1 /833-admin|Lane1 shared ledger/README/map and ready pending handoffs.|No pending handoff at fold checkpoint;831/832already folded atbc5fbf69, not recreated/replayed. Cadence COMPLETED829/NEXT_DUE834 retained;810miss,822PILOT_TOO_SLOW,827frozen1188vs1494,823/824native aggregateNOT_RUN,829failed original route/pre-pilot repair and one-author/shared-format limits preserved. PF/first-return prerequisite tracks rest after831/832. No AGENTS growth or Tier2 promotion.|
+|2026-11-01 / Tier1 /833-U1|Prove source/key-to-output path-KL contraction with transformed boundaries and zero-support cases.|UNBUILT rank1;40min; proof/synthetic only, no Eye statistic.|
+|2026-11-01 / Tier1 /833-U2|Characterize conditional reset transport satisfying the full mass identity without uniform independent initialization.|UNBUILT rank2;35min.|
+|2026-11-01 / Tier1 /833-U3|Check full source-word star-reversal for finite-state grammars with key dependence.|UNBUILT rank3;40min.|
+|2026-11-01 / Tier1 /833-U4|Classify shared-shuffle inverse pairing up to physical state/key involutions and reader timing.|UNBUILT rank4;35min.|
+|2026-11-01 / Tier1 /833-U5|Extend to stochastic readers with conserved noise coordinates and complete noise-path reversal.|UNBUILT rank5;30min.|
+|2026-11-01 / Tier1 /833-U6|Characterize reader fibers hiding irreversible labelled paths and observation needed for necessity.|UNBUILT rank6;40min.|
+
+All six step833 follow-ups remain unbuilt. NEXT: Prove source/key-to-output path-KL contraction with explicit boundaries and zero-support cases on synthetic finite paths.
 
 <!-- hidden-reversibility-projection step830 -->
 ## Step830 — stationary hidden detailed balance and full-path projection
@@ -25,7 +46,7 @@ No readable Eye text appeared, no Eye data was used, and the earlier limitations
 |2026-11-01 / Tier1 /830-U5|Prove minimal hidden-state size for binary symmetric pairs but asymmetric longer paths.|UNBUILT rank5;40min; proof/certificate first, no new population study.|
 |2026-11-01 / Tier1 /830-U6|Extend to stochastic readers with persistent emission noise.|UNBUILT rank6;30min; augment noise/reversal law.|
 
-All six follow-ups remain unbuilt. NEXT: Derive a checkable joint source/key reversal contract for one finite shared-shuffle encoder on synthetic inputs.
+Historical step830 follow-ups:830-U1 is now completed by833 above; the other five remain unbuilt as broader characterizations. Its historical NEXT was the joint source/key reversal contract, now completed here.
 
 ### Ready handoff folded by lane1 step830: step828_IDEAS_ROWS.md
 
