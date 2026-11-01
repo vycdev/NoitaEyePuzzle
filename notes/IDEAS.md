@@ -27,6 +27,8 @@ No readable Eye text appeared, no Eye data was used, and the earlier limitations
 
 All six step833 follow-ups remain unbuilt. NEXT: Prove source/key-to-output path-KL contraction with explicit boundaries and zero-support cases on synthetic finite paths.
 
+Second delivery rebase also folds ready835 administratively, preserving ALIAS_SCOPED / QUALIFIED_PARTIAL and full-corpus pilot fault injections NOT_RUN; no retrospective repair, cadence credit, science dependency or experiment replay. Cadence remains completed834 / next839. Original833freeze dcacbaf9 now3d10c22b has all scientific source bytes unchanged; original ID/UTC/raw commit and both rebase lineages are retained.
+
 <!-- hidden-reversibility-projection step830 -->
 ## Step830 — stationary hidden detailed balance and full-path projection
 
@@ -19251,3 +19253,18 @@ and rejects16/16 without that exception; no post-pilot repair occurred. The wron
 prefix route preserves the advertised16/32 fork but fails other complete-pair cells.
 
 NEXT: Prove N4,A2,L3 feedback response-function support counts with symbolic reachable-context constraints and exact padding multiplicities.
+
+
+<!-- step833 administrative fold step835_IDEAS_ROWS.md sha256=4bb5a5fabf5fb9fdad655218174b27ee5da07c690eefba13319b7b5434b79905 -->
+
+The EOF-reset construction preserves arbitrary copied-block equality patterns and literal common endings, but suffix interventions can change literal openings; whole-body reversal makes it a scoped reverse-oriented deck alias. The full lawful corpus and independent sealed rebuild passed, while the requested full-pilot fault-injection scope remains partial because the actual reversal/boundary faults ran only in pre-pilot length0..2 controls and post-pilot additions are forbidden.
+
+|ID|Tier|Proposal / result|Binding status and limits|Evidence|
+|---|---|---|---|---|
+|835-EOF-COPY|1|B:emit D[a], pull D o C o Ta; E=reverse(B(reverse(w))). Universal inverse, re-encryption, no doubles and copied-block full-deck covariance proved.|ALIAS_SCOPED; whole-body reversal representation,0new family coverage/points/bits; no Eye access or fit.|notes/EOF_ENCODER_BOUNDARY_CONTRACT_20261101.md; results/eof_encoder_boundary_contract_20261101/PROOFS.md|
+|835-EOF-BOUNDARY|1|Common E endings literal; common openings literal iff suffix-induced states agree on queried slots. N7/A2 E(00)=30 vsE(01)=41 disproves strict forward prefix consistency even with same EOF/length.|Exact boundary theorem; forward inverse/pre-update representation requires source-dependent per-body initial state, paid not independent fixed key.|results/eof_encoder_boundary_contract_20261101/FREEZE.json; FROZEN_REDUCER_DECISION.json|
+|835-EOF-AUDIT|1|Four unchanged full catalogues,238rows/4386pairs/165750blocks each; all10896362 semantic/report bytes equal in pilot and main/rebuild.17faults rejected,3legal routes pass on mini0..2;223conservative CPU,4928physical-row/5669568label bounds,6/6own children collected.|QUALIFIED_PARTIAL: full-corpus pilot fault injections NOT_RUN; no post-pilot repair/retrospective credit. Frozen reducer COMPLETE label overridden by FINAL_VERDICT. No statistical family-power or cadence credit.|results/eof_encoder_boundary_contract_20261101/FINAL_VERDICT.json; CONTROLS.json; PILOT_COMPARE.json; MAIN_COMPARE.json; RUNTIME.json|
+
+Preserve710FAILED_CONTROL and its phase-specific findings; first-return/PF rested after832/831,823/824native aggregateNOT_RUN and822PILOT_TOO_SLOW unchanged. Owner98%plus proven-equivalence gate unchanged and unused; shared ledgers/map/README/AGENTS not edited.
+
+NEXT: Fresh frozen full-corpus cold pilot with real reversal and boundary faults through the final consumer; no retrospective step835 completion.

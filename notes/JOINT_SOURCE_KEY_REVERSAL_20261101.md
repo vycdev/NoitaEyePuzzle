@@ -204,6 +204,14 @@ only: COMPLETED834 / NEXT_DUE839, with no new-idea count. Its handled shared_spl
 control exception and absence of later pair-law credit for that physical route
 are retained verbatim; the separately completed cold-pilot law route supplies
 the scoped fork sensitivity. This changes none of833's already sealed results.
+Another lane advance required a second clean rebase onto cd077d01. The original
+freeze now maps to3d10c22b, original delivery to62b458b6 and first administrative
+commit5eb79c2e to8e8aaf15; every original source pin is still identical.
+[Second rebase receipt](../results/joint_source_key_reversal_20261101/SECOND_REBASE_RECEIPT.json).
+It brought ready835, folded verbatim with ALIAS_SCOPED / QUALIFIED_PARTIAL:
+its full-corpus pilot reversal/boundary fault injections were NOT_RUN, and no
+post-pilot repair or retrospective credit is allowed.835earns no cadence credit
+and neither handoff changes833's scientific scope or supplies a dependency.
 The existing ledger/README/map are updated administratively. Preserve810miss,
 822PILOT_TOO_SLOW,827frozen1188versus1494,823/824native aggregateNOT_RUN,
 829original failed route/pre-pilot repair and one-author/shared-format limits.

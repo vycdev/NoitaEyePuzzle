@@ -86,5 +86,10 @@ def main():
         parent=subprocess.check_output(['git','-c','gc.auto=0','-c','maintenance.auto=false','rev-parse','HEAD^'],text=True).strip()
         write(BASE/'REBASE_RECEIPT.json',dict(status='PASS',utc=now(),first_push='REJECTED_REMOTE_ADVANCED',onto='cbcd710e',original_freeze=original,rebased_freeze=parent,original_delivery='a6194c9d',rebased_delivery=head,scientific_source_blobs_unchanged=True,original_freeze_utc=frozen['utc'],raw_original_commit=pin(BASE/'ORIGINAL_FREEZE_COMMIT.txt'),administrative_834_fold_only=True,accepted_cadence='COMPLETED834 / NEXT_DUE839; independent S1 completion only, no new-idea count'))
         checkpoint('delivery_rebase_after')
+    elif mode=='second_rebase':
+        checkpoint('second_delivery_rebase_before')
+        frozen=load(BASE/'FROZEN_PINS.json');assert all(pin(BASE/name)==v for name,v in frozen['files'].items())
+        write(BASE/'SECOND_REBASE_RECEIPT.json',dict(status='PASS',utc=now(),second_push='REJECTED_REMOTE_ADVANCED',onto='cd077d01',retry_push='PASS_8e8aaf15',original_freeze=frozen['original_commit'],first_rebased_freeze='94365d42',second_rebased_freeze='3d10c22b',original_delivery='a6194c9d',first_rebased_delivery='81bfd99d',second_rebased_delivery='62b458b6',first_admin='5eb79c2e',rebased_admin='8e8aaf15',scientific_source_blobs_unchanged=True,original_freeze_utc=frozen['utc'],administrative_835_fold_only=True,cadence='COMPLETED834 / NEXT_DUE839;835QUALIFIED_PARTIAL earns none'))
+        checkpoint('second_delivery_rebase_after')
     else:raise ValueError(mode)
 if __name__=='__main__':main()
