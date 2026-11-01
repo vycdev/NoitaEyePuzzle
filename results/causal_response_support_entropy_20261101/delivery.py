@@ -115,6 +115,44 @@ try:
               'entropy_bits':{'P':7,'F':6},'inclusion':{'f_only':0,'p_only':64},
               'pair_law_retest':False,'historical_generated_access':False,
               'preserved':'834 shared_split handled semantic exception; no later physical pair-law credit. Separate successful law-only pilot remains separate.829 original CONTROL_ROUTE_ORDER failure and pre-pilot reseal remain historical; no retrospective repair.835 ALIAS_SCOPED/QUALIFIED_PARTIAL; full-pilot-faults NOT_RUN. Cadence completed834,next839;836 extension earns no cadence.'})
+    elif MODE=='fold_ready':
+        # Administrative handoff only; never read the other lane's scientific
+        # result directory, ignored bulk or running outputs.
+        p=ROOT/'notes/pending/step838_IDEAS_ROWS.md'
+        data=p.read_bytes()
+        receipt={**pin(data),'path':str(p.relative_to(ROOT)),
+                 'git_blob':git('rev-parse','HEAD:'+str(p.relative_to(ROOT))).decode().strip(),
+                 'ready_commit':'f893afd0','administrative_only':True,
+                 'scientific_dependency':False,'running_output_access':False,
+                 'link_normalization':'../MARATHON46_20261101.md -> MARATHON46_20261101.md'}
+        ledger=ROOT/'notes/IDEAS.md'
+        marker='## Previous daily summary — November 1, 2026, step833'
+        text=ledger.read_text()
+        assert marker in text
+        fold='### Ready step838 handoff folded administratively after delivery rebase\n\n'
+        fold+='Only the committed ready pending handoff was read; no step838 scientific output or running process was accessed. Its required-pilot failure and no-cadence verdict are preserved without replay or repair.\n\n'
+        fold+='<!-- step836 fold step838_IDEAS_ROWS.md sha256='+receipt['sha256']+'; relative report link normalized for IDEAS -->\n\n'
+        fold+=data.decode().replace('../MARATHON46_20261101.md','MARATHON46_20261101.md')+'\n'
+        ledger.write_text(text.replace(marker,fold+marker,1))
+        write(D/'READY_FOLD.json',receipt)
+        p.unlink()
+    elif MODE=='lineage':
+        pins=read(D/'FROZEN_PINS.json')
+        current='4bdf0e78'
+        lineage={}
+        for name,p in pins['sources'].items():
+            rel=str((D/name).relative_to(ROOT))
+            blob=git('rev-parse',current+':'+rel).decode().strip()
+            assert blob==p['git_blob'],name
+            assert pin((D/name).read_bytes())=={k:p[k] for k in ('bytes','sha256')}
+            lineage[name]=blob
+        write(D/'REBASE_LINEAGE.json',{'onto':'f893afd0',
+              'original_freeze':pins['original_freeze'],
+              'rebased_freeze':git('rev-parse',current).decode().strip(),
+              'original_delivery':'117a703f','rebased_delivery':'6b1aa6f4',
+              'source_blobs_unchanged':lineage,
+              'original_utc_and_raw_commit_retained':True,
+              'rebase_scientific_repair':False})
     elif MODE=='manifest':
         files={str(p.relative_to(D)):pin(p.read_bytes()) for p in sorted(G.rglob('*')) if p.is_file()}
         write(D/'GENERATED_MANIFEST.json',{'files':files,'files_count':len(files),

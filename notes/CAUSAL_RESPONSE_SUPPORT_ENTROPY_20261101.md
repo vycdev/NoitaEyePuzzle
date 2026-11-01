@@ -225,10 +225,23 @@ present;834/835 already folded at7d6511bb are not recreated.835 remains
 ALIAS_SCOPED/QUALIFIED_PARTIAL with full-corpus pilot faults NOT_RUN.
 Cadence remains completed834/next839; this extension earns none independently.
 810miss,822PILOT_TOO_SLOW,827frozen1188vs1494,823/824native aggregateNOT_RUN
-and all one-author/shared-format limits remain.837/838 outputs are untouched.
+and all one-author/shared-format limits remain.837/838 running outputs are untouched.
 Reversal/KL, first-return, PF, interval and source-census tracks remain resting.
 No AGENTS growth, Tier2 promotion, family-weight movement or actual recovered
 bits. The owner's98%+proven-equivalence gate is unchanged and unused.
+
+Delivery push initially met a concurrent update. A clean rebase onto f893afd0
+maps original freeze07dcbbdb to4bdf0e78 and delivery117a703f to6b1aa6f4;
+every frozen source blob is unchanged, with original UTC/ID/raw object retained
+in [REBASE_LINEAGE](../results/causal_response_support_entropy_20261101/REBASE_LINEAGE.json).
+Only the newly committed **ready838 pending handoff** was read and folded,
+then deleted as required; no838 result directory, running output or scientific
+process was accessed, and no replay or scientific dependency was introduced.
+Its FAILED_REQUIRED_PILOT/USEFUL_PARTIAL, local-tag no-doubles failure, no main,
+pre-pilot row-budget reseal and no-cadence verdict remain exactly scoped.
+[READY_FOLD](../results/causal_response_support_entropy_20261101/READY_FOLD.json)
+pins the original handoff and its normalized relative report link. Map/tests
+and staged artifact checks are repeated after this administrative ledger edit.
 
 Ranked unbuilt follow-ups, all extensions, none started:
 

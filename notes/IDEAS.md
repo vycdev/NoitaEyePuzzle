@@ -3,7 +3,7 @@
 We proved how to count all possible responses of two branching encoders while keeping the cost of unused key entries explicit.
 The larger feedback example has unequal response probabilities, with 94,176 possible responses at depth three and 98,914,176 at depth four.
 Three exact transition methods agreed on 592 cells, including 375 impossible transitions, and the required small physical example reproduced 128 prefix responses and 64 feedback responses.
-All eleven deliberate faults were detected, both legal changes passed, the full pilot passed, and an independent rebuild matched all 380,875 bytes.
+All eleven deliberate faults were detected, both legal changes passed, the full pilot passed, and an independent rebuild matched all 380,875 bytes, while a separately delivered construction remains stopped after its required pilot failed.
 No Eye data was used or readable Eye text found, and the next proposed task is to classify exactly when feedback response probabilities are uniform.
 
 <!-- causal-response-support-entropy step836 -->
@@ -18,7 +18,7 @@ No Eye data was used or readable Eye text found, and the next proposed task is t
 |2026-11-01 / Tier1 /836-controls|Actual physical/law/report faults must reach final parsed consumer.|Original07dcbbdbfreeze before11/11fault rejections,2/2legal passes; wrong reach/history alias/padded key/uniformity/self-exclusion/zero/L0/report count/headline/cap/truncation. Two full physical alias regenerations across controls/pilot. No semantic exception detector; truncation interface-only, naming no null credit.|No failed required control or scientific repair; report/parser/integrity credit separated from law sensitivity.|
 |2026-11-01 / Tier1 /836-pilot-rebuild|Cold full A/B domain must reject genuine false laws before unchanged main/rebuild.|Three pilot alternatives rejected: false support, uniform masses, regenerated physical alias. Nonuniform N4A2L3/4observed;factor2forecast460.066130CPU<600. Five catalogues; all6sealed files/380875bytes equal; report44250bytes.|Exact finite sensitivity, not population power; no smaller substituted domain or post-pilot repair. Independent B reads no A outputs before seals.|
 |2026-11-01 / Tier1 /836-runtime|Inclusive cost must fit frozen caps and all owned children be collected.|76032physical-row charge<100000;16242separate assignment-equivalent charge;10828actual A tuples,5616IEterms,11920Cunion ops,5464forward/17520backward terms.2.178003measured supervisor/science CPU,230conservative inclusive bound;6/6owned science/probe children collected,0stalls/relaunches/failures.|One serial worker, one-thread libraries, unchanged absolute754bootstrap, task-local temp/cache. No Eye read/hash/fit/text, installations, external contact/post, process intervention or system/power logs.|
-|2026-11-01 / Tier1 /836-admin|Shared records must retain historical qualifications and cadence.|Committed834 summaries agree128/64support,1/2multiplicity,7/6entropy; shared_split handled exception/no later physical pair-law credit and separate successful law-only pilot retained;829 original route failure/pre-pilot repair intact.834/835already folded at7d6511bb, not recreated. Lane1 updates IDEAS/README/map history and runs map/tests/artifact checks.|Cadence completed834/next839 unchanged;836extension earns none.835ALIAS_SCOPED/QUALIFIED_PARTIAL/full-pilot-faults NOT_RUN;810miss,822PILOT_TOO_SLOW,827frozen1188vs1494,823/824native aggregateNOT_RUN and all one-author/shared-format limits preserved. No837/838dependency or output access; reversal/KL/first-return/PF/interval/source-census tracks rest.|
+|2026-11-01 / Tier1 /836-admin|Shared records must retain historical qualifications and cadence.|Committed834 summaries agree128/64support,1/2multiplicity,7/6entropy; shared_split handled exception/no later physical pair-law credit and separate successful law-only pilot retained;829 original route failure/pre-pilot repair intact.834/835already folded at7d6511bb, not recreated. Delivery rebase onto f893afd0 folds only ready838pending handoff, preserving FAILED_REQUIRED_PILOT/USEFUL_PARTIAL/no main/no cadence. Lane1 updates IDEAS/README/map history and runs map/tests/artifact checks.|Cadence completed834/next839 unchanged;836extension earns none.835ALIAS_SCOPED/QUALIFIED_PARTIAL/full-pilot-faults NOT_RUN;810miss,822PILOT_TOO_SLOW,827frozen1188vs1494,823/824native aggregateNOT_RUN and all one-author/shared-format limits preserved. No837/838science dependency or running-output access; reversal/KL/first-return/PF/interval/source-census tracks rest.|
 |2026-11-01 / Tier1 /836-U1|Classify exactly when attainable R is constant and F function masses are uniform.|UNBUILT rank1;40min, proof-first.|No new cadence or Eye authorization.|
 |2026-11-01 / Tier1 /836-U2|Prove a size/intersection symmetry quotient preserving full reachable-context spectra.|UNBUILT rank2;40min, no native DP.|Extension only.|
 |2026-11-01 / Tier1 /836-U3|Price optimal adaptive reset-query identification of reached injections.|UNBUILT rank3;45min.|Complete-function and padded-key costs separate.|
@@ -27,6 +27,27 @@ No Eye data was used or readable Eye text found, and the next proposed task is t
 |2026-11-01 / Tier1 /836-U6|Certify equivalence under partial reset-query observations.|UNBUILT rank6;40min, synthetic only.|No recovered key or passive bridge.|
 
 All six follow-ups are unstarted. NEXT: Classify exactly when feedback response-function masses are uniform using reachable-context rigidity.
+
+### Ready step838 handoff folded administratively after delivery rebase
+
+Only the committed ready pending handoff was read; no step838 scientific output or running process was accessed. Its required-pilot failure and no-cadence verdict are preserved without replay or repair.
+
+<!-- step836 fold step838_IDEAS_ROWS.md sha256=c061234b2420510dc4e57105a32ef26c5dea71da39f88f7466d6f2de00195034; relative report link normalized for IDEAS -->
+
+Marathon46 ranked twelve proposals, eight scoped new, and proved that a causal locally injective one-label encoder cannot force positive finite-reset occupancy for every source. Its full pilot independently reproduced a failed local-tag no-doubles contract, so main runs stopped and cadence must not renew; no readable Eye text appeared or was sought.
+
+|Date / Tier / ID|Question and frozen scope|Outcome and limits|
+|---|---|---|
+|2026-11-01 / Tier1 /838-N01|All deterministic causal fixed-key/reset one-label encoders with A>=2 and locally injective next-letter maps; construct a target-avoiding source. CY/SO tiny complete words and fixed83/A27,30 fixtures.|PROVED scoped universal obstruction;324 pilot bodies invert/re-encrypt,52avoid/52hit witnesses pass. No natural-source probability, passive family discrimination or completed main credit. [Report](MARATHON46_20261101.md).|
+|2026-11-01 / Tier1 /838-N02|Linked previous-letter versus unlinked syndrome tags, real terminal0; complete tiny and fixed native fixtures; every position/other-label substitution.|FAILED_REQUIRED_PILOT:112base/3736edits per catalogue;8double bodies +8matched partition failures, e.g N6 source11→221. Local error-detection counts survive but joint no-double code fails; no repair/main or family credit. Same report.|
+|2026-11-01 / Tier1 /838-controls-rebuild|Frozen constructor→observer→verdict→full renderer→parser→independent consumer; empty-storage B before primary inspection.|16fault rejects/4legal passes; full4172-record A/B failure streams byte-identical1463225bytes. No main rebuild or authorizing factor2 gate. Initial123010-row schedule amended before pilot to87250 with unchanged science. Actual55662rows/2115591conservative labels/211.175363charged CPU;4/4own handles collected.|
+|2026-11-01 / Tier1 /838-cadence|Twelve ranked proposals,8NEW/4extensions,4new roles; no subagents or Eye access.|USEFUL_PARTIAL, NOT CONSTRUCTIVE_SCREEN_COMPLETE; do not renew cadence, preserve834earned/nextdue839. All historical822/823/824/827/829/834/835/810 qualifications and owner98% gate unchanged.|
+|2026-11-01 / Tier1 /838-U1|Grammar-constrained avoiding safety game.|UNBUILT rank1; no Eye inputs, start only on new direction.|
+|2026-11-01 / Tier1 /838-U2|Finite-delay single-wire-error correction at83/A27.|UNBUILT rank2; no local-tag rescue started.|
+|2026-11-01 / Tier1 /838-U3|Hamming packing bound inside the no-double wire language.|UNBUILT rank3.|
+|2026-11-01 / Tier1 /838-U4|Fixed-key wire-splice acceptance characterization.|UNBUILT rank4.|
+|2026-11-01 / Tier1 /838-U5|Announced failed-label robustness with fixed key.|UNBUILT rank5.|
+|2026-11-01 / Tier1 /838-U6|Two independently decoded streams on one bounded-latency wire.|UNBUILT rank6.|
 
 ## Previous daily summary — November 1, 2026, step833
 
