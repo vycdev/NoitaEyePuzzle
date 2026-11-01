@@ -7,6 +7,11 @@ Run from repository root. Scientific code and literal recipes are frozen at
 admin820.py was added subsequently for clocks/accounting/manifests only; it is
 not part of either encoder, finalizer, report, parser, controls or consumer.
 No frozen scientific file was modified after the seal.
+After the required concurrent-main rebase, the reachable equivalent freeze is
+a24191e2886ab637b1d7a14599ee241a82dc8db9. REBASE_PROVENANCE.json and the original
+commit body preserve the pre-outcome seal; the entire frozen owned subtree has
+the identical Git tree hash before and after rebase. No upstream science was
+opened or used during the administrative rebase.
 
 Every Python invocation uses this prefix, with non-login pipes:
 
