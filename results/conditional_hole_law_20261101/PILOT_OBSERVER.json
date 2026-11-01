@@ -1,0 +1,137 @@
+{
+  "controls": [
+    {
+      "comparison": {
+        "edges": 5,
+        "equal": false,
+        "states": 5,
+        "witness": [
+          1,
+          0
+        ]
+      },
+      "control": "wrong_composition",
+      "detected": true,
+      "witness_correct": [
+        2,
+        1
+      ],
+      "witness_physical": [
+        2,
+        1
+      ],
+      "witness_wrong": [
+        2,
+        2
+      ]
+    },
+    {
+      "control": "missing_identity",
+      "detected": true,
+      "expected_identity_reader": 1
+    },
+    {
+      "control": "duplicate_readers",
+      "detected": true
+    },
+    {
+      "ciphertext": [
+        2,
+        2
+      ],
+      "control": "previous_label_admission",
+      "detected": true
+    },
+    {
+      "control": "reset_hole_admission",
+      "detected": true
+    },
+    {
+      "cases": [
+        {
+          "N": 3,
+          "coordinates": [
+            2,
+            1,
+            0
+          ],
+          "result": {
+            "edges": 12,
+            "equal": true,
+            "states": 6,
+            "witness": null
+          }
+        },
+        {
+          "N": 4,
+          "coordinates": [
+            2,
+            1,
+            0,
+            3
+          ],
+          "result": {
+            "edges": 16,
+            "equal": true,
+            "states": 8,
+            "witness": null
+          }
+        }
+      ],
+      "control": "coordinate_alias",
+      "detected": true
+    },
+    {
+      "comparison": {
+        "edges": 11,
+        "equal": false,
+        "states": 11,
+        "witness": [
+          1,
+          0,
+          0
+        ]
+      },
+      "control": "inequivalent_transducer",
+      "detected": true
+    },
+    {
+      "D": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "E": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "comparison": {
+        "edges": 2,
+        "equal": true,
+        "states": 2,
+        "witness": null
+      },
+      "control": "hidden_deck_alias",
+      "detected": true,
+      "readers": [
+        3
+      ]
+    },
+    {
+      "comparison": {
+        "edges": 1,
+        "equal": false,
+        "states": 1,
+        "witness": [
+          0
+        ]
+      },
+      "control": "unit_name_change_is_not_coordinate_change",
+      "detected": true
+    }
+  ],
+  "scope": "N3/4 supplied-key pilot; complete paired reachable states, not word truncation"
+}

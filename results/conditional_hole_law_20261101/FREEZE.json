@@ -1,0 +1,43 @@
+{
+  "task": "step791 / queue904 / CIH789 mathematical normal form and description",
+  "start_utc": "2026-11-01T02:55:12Z",
+  "hard_deadline_utc": "2026-11-01T05:55:12Z",
+  "numerical_cutoff_utc": "2026-11-01T05:30:12Z",
+  "clock": "UTC and monotonic elapsed; owner states this Mac never sleeps; no power/event-log audit",
+  "workers": "one serial computational child; every numerical library one thread; no subagents",
+  "definition": "N>=2; h=0; S(i)=i+1 mod N; named units 0..A-1, 1<=A<=N-1; ordered injection r into 1..N-1; D bijective sites->fixed named output labels 0..N-1; emit D[r[a]], then D'=D o S o T_a; T_a=id when r[a]=1, otherwise (0,r[a]-1); ordinary function composition rightmost first; reset to the same D for each body",
+  "public_frame": "N, A, natural S/h, unit and label names public. D and ordered readers are abstract unknown key fields for counts, supplied to every check. Separate supplied-reader count and unknown conjugate-frame count will be stated. No keys inferred from ciphertext.",
+  "first_output": "only D[R] admitted; saturated case excludes exactly D[h]; subsequent support determined by current supplied key",
+  "pilot": "N3/4 supplied fixtures; actual observer->JSON receipt->table->Markdown renderer->independent validator; require wrong composition, missing identity, duplicate readers, previous-label admission, nonalias versus coordinate alias detection",
+  "finite_scope": [
+    {"N":2,"A":1,"keys":2,"words_per_key_lengths_0_to_4":5,"key_words":10,"emitted_characters":20},
+    {"N":3,"A":1,"keys":12,"words_per_key_lengths_0_to_4":5,"key_words":60,"emitted_characters":120},
+    {"N":3,"A":2,"keys":12,"words_per_key_lengths_0_to_4":31,"key_words":372,"emitted_characters":1176},
+    {"N":4,"A":1,"keys":72,"words_per_key_lengths_0_to_4":5,"key_words":360,"emitted_characters":720},
+    {"N":4,"A":2,"keys":144,"words_per_key_lengths_0_to_4":31,"key_words":4464,"emitted_characters":14112},
+    {"N":4,"A":3,"keys":144,"words_per_key_lengths_0_to_4":121,"key_words":17424,"emitted_characters":61344}
+  ],
+  "finite_totals": {"keys":386,"key_words":22690,"emitted_characters":77492},
+  "extra_finite_checks": "all N2..4 readers/action identities, supplied repeated-unit periods, all N3/N4 pilot reachable paired states; saturated ciphertext language lengths0..4 for every saturated key; no N5 enumeration",
+  "replay": "same frozen finite scope in empty generated/rebuild; canonical JSON comparison only after scope assertions; separate physical label-location updater; independent integer counting and logarithm arithmetic",
+  "inputs": [
+    "AGENTS.md",
+    "results/key_selected_return_20261031/boot754.py",
+    "notes/WORD_CAP_REDTEAM_20261101.md",
+    "results/word_cap_redteam_20261101/PROOF.md",
+    "results/word_cap_redteam_20261101/THEOREM.json",
+    "results/word_cap_redteam_20261101/RECONCILIATION.json",
+    "results/word_cap_redteam_20261101/ARITHMETIC_REVIEW.json",
+    "notes/WORD_ALPHABET_20261031.md",
+    "results/word_alphabet_20261031/ONE_HOLE_RESET_QUALIFICATION.json",
+    "results/word_alphabet_20261031/UNICITY_ACTUAL_MACHINES.json",
+    "notes/RING_PLAINTEXT_IDENTIFIABILITY_20261027.md",
+    "notes/IDEAS.md",
+    "data/research-map.json",
+    "scripts/check_artifact_budget.py"
+  ],
+  "historical_definition_scope": "Ring note encoder-definition paragraph only used; no answer receipt, plant or generated file. Initial short note extraction also displayed its already-published abstract, not used as evidence here. BANK_PROOF.md is mentioned by786 but not linked or present in its results directory;789 PROOF and reset receipt supply the exact qualification, not guessed historical source bytes.",
+  "novelty": "789 legality and786 reset/cap/arithmetic are exposed and not new. Derive CIH normal form, exact nominal counts and source contract only. Relevant ledger ring-definition rows and map matches inspected before novelty claims. Lane1 step788 and lane3 step790 are neither read nor inputs.",
+  "prohibitions": "no Eye read/hash/reconstruction/fit; no language/source acquisition or book bulk; no recovery/solver/cohort/gate; no H82 repair or rerun; no support/card campaign; no shared-ledger edits; no external post/contact or system changes",
+  "gate": "pilot must PASS before larger enumeration; first applicable FAILED_CONTROL / INPUT_INCOMPLETE / LAW_INVALID / THEORY_COMPLETE; at most one post-pilot value-changing fix with complete affected rerun; unresolved second => FAILED_CONTROL"
+}
