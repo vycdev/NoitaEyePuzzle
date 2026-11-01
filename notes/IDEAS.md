@@ -1,8 +1,20 @@
 On November 1, the Eye messages remain unreadable.
-The full five-dose twin-cycle census and its matched controls finished without fitting the real messages.
-The rebuilt numerical routines agree after corrections, but missed control ordering prevents any change to the research ranking.
-Fresh map-free forms were tested separately, and their source failures and all numerical comparisons are recorded in the linked report.
-The next proposed task is to derive the short-gap reader-overlap law on small synthetic controls.
+Fresh synthetic trials checked the chosen twin-cycle machine and separated its confined swaps from its cycle frame.
+The chosen machine met the frozen statistical candidate rule, and the comparable single-cycle machine also met the family rule.
+Every primary trial completed with separate physical, source, detector and table checks, and the real messages were neither read nor fitted.
+The next proposed task is to explain short-support returns using a source-conditioned calculation on untouched public books.
+
+<!-- arc-family step787 -->
+## Step787 — fixed q4 and arc family
+
+|Date / Tier / ID|Hypothesis and frozen test|Result and scope|
+|---|---|---|
+|2026-10-31 /Tier1 /787-FRESH|Does fixed784 q4 replicate on fresh paired SB3L against782 IRREG/K0 and own nulls, with full integrated rehearsal first?|UNCLEAR / Q4_CANDIDATE; seven primaries4096, own nulls1024, report-onlyD01024. Q4 CMm5=183, LATE5=1177; I_ARC CMm5=191, LATE5=1190; Q4_WIDE CMm5=109, LATE5=39; I_SB3L CMm5=98, LATE5=37. No Eye fit, readable unknown text, key-bit removal or recovery credit. [Report](ARC_FAMILY_20261031.md).|
+|2026-10-31 /Tier1 /787-ARC|Short-support IRREG versus twin q4 and wide twins; same bank/delay/swap laws, no outcome/key selection.|UNCLEAR / ARC_JOINS; I_ARC support14/13, both alphabets; all three new laws legal on128 keys each. Exact paired CMm5/LATE5, all language splits and intervals in the report. Lead review alone applies the frozen ranking rule.|
+|2026-10-31 /Tier1 /787-KERNEL|Exact reader-overlap gap2 law, saved arithmetic, finite public-word-free prime controls and nominal descriptions.|DESCRIPTIVE: quoted784 counts confirmed174 CMm5/1144 LATE5; exact stationary iid FIFO3 kernel plus RAIL modulo41 convolution; natural-source correlations remain open. Gap2 selects nothing. Initial R63 proxy and cyclic-naming corrections are explicitly recorded; no verdict values changed.|
+|2026-10-31 /Tier1 /787-U1|Derive and validate the source-conditioned short-support return kernel on held-out public-book SB3L text at fixed q4, keeping protected-null ancestry.|UNBUILT;15min, subjective plausibility0.85, cheapness×plausibility3.4;0 empirical credit.|
+|2026-10-31 /Tier1 /787-U2|Attribute fixed-key bin17-32 returns to visits to the confined swap supports, preserving every recent-history and book stratum.|UNBUILT;35min, subjective plausibility0.8, cheapness×plausibility1.37;0 empirical credit.|
+|2026-10-31 /Tier1 /787-U3|Repeat the frozen q4/short-support contrast under untouched public books and opening roots without changing any threshold.|UNBUILT;60min, subjective plausibility0.75, cheapness×plausibility0.75;0 empirical credit.|
 
 <!-- slip-dose-redteam step784 -->
 ## Step784 — slip dose red team

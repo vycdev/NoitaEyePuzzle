@@ -23,5 +23,5 @@ def run():
  node['next']=read(D/'UNBUILT_IDEAS.json')['ranked'][0]['idea']
  for path,labeltext in [('notes/ARC_FAMILY_20261031.md','Step787 fresh fixed-q4 replication and support/frame contrast'),('results/arc_family_20261031/FINAL_LABEL.json','Frozen two-part first-match result'),('results/arc_family_20261031/VALIDATION.json','Physical/source/null replay, corner recount and empty rebuild')]:
   if not any(e['path']==path for e in node['evidence']):node['evidence'].append(dict(path=path,label=labeltext))
- write(mp,data);checkpoint('ledger_complete',pending_files=len(pending),existing_map_node=node['id'])
+ mp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n');checkpoint('ledger_complete',pending_files=len(pending),existing_map_node=node['id'])
 if __name__=='__main__':run()
