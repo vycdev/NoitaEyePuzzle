@@ -1,9 +1,9 @@
 # Noita Eye Messages
 
-**Unsolved; no readable Eye text or key recovered.** [Step799](notes/DELAYED_ENCODING_REDTEAM_20261101.md) independently rebuilt delayed card semantics before reading the older CNF.
+**Unsolved; no readable Eye text or key recovered.** [Step802](notes/DELAYED_TABLEAU_SOURCE_PROOF_20261101.md) gives a compositional proof of delayed mechanics, the original nine-body small-N source support and the compiler primitives actually used, within explicit implementation limits.
 
-**CONTROL_ORDER_MISSED; historical scope INPUT_LIMITED; pilot PILOT_TOO_SLOW.** Two complete tiny slices agree on604 named classes and1722 empty patterns; two independent rebuilds match. The actual-count reporting control was late, the full frozen audit was stopped by its timing gate, and the original nine-body source remains unaudited. Zero family, key-bit or recovery credit; step795 is unchanged.
+**CONTROL_ORDER_MISSED.** An older encoder was opened before the independent checker seal. All 72 supplied-key synthetic checks and the independent empty-storage rebuild pass; 21 proof obligations and 7,894 local rows are covered. This run cannot replace step799’s missed independent-audit cadence. The historical source compiler does not cover N83. Zero family, key-bit or recovery credit;795 and799 remain unchanged.
 
 See the [ledger](notes/IDEAS.md), [research map](research-map.html) and unchanged [98% plus proven-equivalence gate](AGENTS.md).
 
-Next: Design an affordable complete audit that preserves the original nine-body delayed source before any new numerical run.
+Next: Repeat the scoped audit in a fresh executor with an enforced input allowlist until the independent seal.

@@ -1,0 +1,105 @@
+{
+  "cpu_comparison": {
+    "process_seconds": 0.05002799999999999,
+    "rusage_seconds": 0.05002799999999999
+  },
+  "intentional_stalls": 1,
+  "nested": {
+    "collected": true,
+    "forwarded": [
+      15
+    ],
+    "inclusive_cpu_seconds": 0.112006,
+    "log": "generated/nested-child-attempt1.log",
+    "name": "nested-child-attempt1",
+    "pid": 3326,
+    "returncode": -15,
+    "startup_stall": false,
+    "startup_unclassified": false,
+    "units": "wait4 seconds; no Mach ticks",
+    "wait4_system": 0.027763,
+    "wait4_user": 0.084243,
+    "wall_seconds": 1.3896581660956144
+  },
+  "production_stalls": 0,
+  "relaunches": 0,
+  "rows": [
+    {
+      "collected": true,
+      "forwarded": [],
+      "inclusive_cpu_seconds": 0.133452,
+      "log": "generated/runtime-normal-attempt1.log",
+      "name": "runtime-normal-attempt1",
+      "pid": 3206,
+      "returncode": 0,
+      "startup_stall": false,
+      "startup_unclassified": false,
+      "units": "wait4 seconds; no Mach ticks",
+      "wait4_system": 0.032995,
+      "wait4_user": 0.10045699999999999,
+      "wall_seconds": 0.2601893749088049
+    },
+    {
+      "collected": true,
+      "forwarded": [],
+      "inclusive_cpu_seconds": 0.12023999999999999,
+      "log": "generated/runtime-error-attempt1.log",
+      "name": "runtime-error-attempt1",
+      "pid": 3207,
+      "returncode": 1,
+      "startup_stall": false,
+      "startup_unclassified": false,
+      "units": "wait4 seconds; no Mach ticks",
+      "wait4_system": 0.027177999999999997,
+      "wait4_user": 0.09306199999999999,
+      "wall_seconds": 0.2739340830594301
+    },
+    {
+      "collected": true,
+      "forwarded": [],
+      "inclusive_cpu_seconds": 0.318747,
+      "log": "generated/runtime-cpu-attempt1.log",
+      "name": "runtime-cpu-attempt1",
+      "pid": 3208,
+      "returncode": -27,
+      "startup_stall": false,
+      "startup_unclassified": false,
+      "units": "wait4 seconds; no Mach ticks",
+      "wait4_system": 0.032230999999999996,
+      "wait4_user": 0.286516,
+      "wall_seconds": 0.4740942500066012
+    },
+    {
+      "collected": true,
+      "forwarded": [],
+      "inclusive_cpu_seconds": 0.117044,
+      "log": "generated/runtime-stall-attempt1.log",
+      "name": "runtime-stall-attempt1",
+      "pid": 3209,
+      "returncode": -15,
+      "startup_stall": true,
+      "startup_unclassified": false,
+      "units": "wait4 seconds; no Mach ticks",
+      "wait4_system": 0.029643,
+      "wait4_user": 0.08740099999999999,
+      "wall_seconds": 90.54285795800388
+    },
+    {
+      "collected": true,
+      "forwarded": [],
+      "inclusive_cpu_seconds": 0.24244,
+      "log": "generated/runtime-tree-attempt1.log",
+      "name": "runtime-tree-attempt1",
+      "pid": 3325,
+      "returncode": 0,
+      "startup_stall": false,
+      "startup_unclassified": false,
+      "units": "wait4 seconds; no Mach ticks",
+      "wait4_system": 0.06394,
+      "wait4_user": 0.1785,
+      "wall_seconds": 1.6395850419066846
+    }
+  ],
+  "startup_stall_definition": ">=90 wall and <1 inclusive CPU after collection",
+  "status": "PASS"
+}

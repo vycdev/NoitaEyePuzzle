@@ -1,8 +1,24 @@
-No readable Eye text appeared, and the puzzle remains unsolved.
-We built an independent logical version of the delayed card model before reading the older encoding.
-Two complete tiny tests agreed on 604 named text classes, including all 1722 empty pattern cases, and their tables rebuilt identically twice.
-A required reporting control ran late, the frozen time forecast stopped the full audit, and the older encoding cannot cover the reduced source and one-swap cases unchanged.
-The next task is to design an affordable complete test that preserves the original nine-message source before running more calculations.
+On November 1, no readable Eye text appeared, and the puzzle remains unsolved.
+We proved how the delayed card rules and the original nine-message source rules match their older encodings within their stated limits.
+The synthetic checks passed, and an independent rebuild reproduced every table and fixture.
+An older encoder was opened before the independent checker was sealed, so this run does not count as the required independent audit.
+The next task is a fresh independent audit with a strict input list enforced before the seal.
+
+<!-- delayed-tableau-source-proof step802 -->
+## Step802 — compositional delayed tableau and original nine-body source proof
+
+|Date / Tier / ID|Hypothesis and test|Result and scope|
+|---|---|---|
+|2026-11-01 / Tier1 /802-law|Prove original k2 mechanics, nine-body source support and used one-hot lowering in both directions.|UNCLEAR whole-task / CONTROL_ORDER_MISSED: compact_class exposed before06:32:10UTC independent seal.21 algebraic obligations discharged within explicit domains; actual CNF N4–999,k2,d>=0; source original valid N6–9/11–18,A>=3. No N83 historical source theorem, no799 cadence replacement or795 regrade. [Report](DELAYED_TABLEAU_SOURCE_PROOF_20261101.md).|
+|2026-11-01 / Tier1 /802-preflight|Actual constructor/checker/constraints/JSON/finalizer/renderer/parser/separate validator before pilot.|Four real fixtures14121variables/16630constraints;2admit/2reject;9labels. Five lifecycle controls repeated after readiness hardening; all handles collected;2intentional stalls total,0production stalls/relaunches. Positive/zero/low-positive, wrong delay/composition, missing rail tail, early-prefix/background, edited-position, cap/lost-count mutants detected;0late new pipeline controls. Seal-order failure remains.|
+|2026-11-01 / Tier1 /802-local|Complete frozen primitive/queue/bank/exemption domains with two alphabets and both moduli.|1220primitive assignments/2440base-optimized comparisons,300motif assignments,998queue transitions/19514CNF assignments,5376ordered bank tuples/148admitted;7894literal rows.9local faults distinguished14–984times; finite sensitivity only, not population power.|
+|2026-11-01 / Tier1 /802-pilot|Cold/warm extraction/build/full local tables and supplied-key costs, factor2 plus delivery.|PASS9.363wall seconds; cold/warm.505/.461s, identical tables. Forecast3007.052s versus9655.660s remaining,1800sreserve; no shrink/full799 census or unknown-key search.|
+|2026-11-01 / Tier1 /802-bounded|N11/A3,4/R,I/d0,1,3 supplied-key nine-body fixtures, source-zero bindings and independent rebuild.|72checks/9864synthetic symbols;259926variables/303330constraints;48admit/24source-required rejects;0mismatches. All science/report files byte-identical in empty storage; separate local semantics/coverage and report recount pass. Source=False bindings are not source admission. No readable Eye text, family points, key bits, recovery/gate credit or actual-message run.|
+|2026-11-01 / Tier1 /802-U1|Repeat the scoped proof audit in a fresh executor with a generator/probability-only input allowlist until the independent seal, then reproduce the proof, controls and rebuild.|UNBUILT rank1; The required independent-audit cadence remains unmet.|
+|2026-11-01 / Tier1 /802-U2|Specify a separately versioned original-source compiler for larger fork times and block lengths, preserving the unchanged small-N compiler.|UNBUILT rank2; The N83 source is outside the historical source method’s asserted domain.|
+|2026-11-01 / Tier1 /802-U3|Design a checked certificate boundary for the finite one-hot lowering using already available tools.|UNBUILT rank3; Python/SAT execution and mathematical review remain trusted; no checked UNSAT certificate is claimed.|
+|2026-11-01 / Tier1 /802-U4|Predeclare isolated independent-bank uniqueness, independence and origin fault witnesses, preserving redundant-clause distinctions.|UNBUILT rank4; The current R missing-tail and joint prefix/background mutants are deliberately scoped, not isolated tests of every redundant restriction.|
+|2026-11-01 / Tier1 /802-U5|Derive normalized probability weights for the original generator separately from positive support, including all motif/edit mixtures.|UNBUILT rank5; This audit proves support and checks exact positivity; it does not prove general-N normalized weights.|
 
 <!-- delayed-encoding-redteam step799 -->
 ## Step799 — independent delayed encoding, complete tiny pilots and binding stop
@@ -18576,3 +18592,35 @@ Context can extend a short surviving donor overlap into a detected literal run; 
 |1|801 controls/order/preservation|15 fixtures,14 rejected mutants,128 first-match states before pilot; own-handle runtime control|Pre-seal trimmed-marker fixture error preserved and repaired before freeze; no scientific discrepancy or late required control. Historical781/793/796/798 labels unchanged; production0/9652 and0/4096 remains UNKNOWN|results/donor_context_theorem_20261101/CONTROLS.json; results/donor_context_theorem_20261101/PRESERVATION.json|
 
 NEXT: Prove an output-sensitive interval/incidence certificate validator bound on the supplied synthetic witnesses, without a source census.
+
+
+### Administrative fold: step803_IDEAS_ROWS.md
+
+# Step803 — lane2 Tier1 handoff
+
+One frozen sparse-anchor construction produced native legal length88 synthetic body pairs with the entire named positional graph unchanged, while raw windows increased from three to four and exact raw closure walks from zero to one. The observers, complete pre-pilot controls and empty rebuild passed; this proves missing segmentation information on a two-body domain, with no readable Eye text, family information, native null, card change or recovery credit.
+
+|Step/Tier|Question|Evidence and result|Limits/artifacts|
+|---|---|---|---|
+|803 / Tier1|Can native raw segmentation vary at fixed complete positional G?|NATIVE_LEGAL_COUNTEREXAMPLE;1/1 frozen templates,0 censored. Two length88 pairs, native24/rich3/literal≤1/4, labels0..82/no doubles. Literal full G/cuts identical:3 unions,144 edges,32 size2+28 size4 components; raw3→4, exact raw closures0→1, merged3/0 unchanged.|Two supplied bodies, not nine-body Eye geometry; histograms change, target prefix54 preserved. notes/NATIVE_SEGMENTATION_ANCHORS_20261101.md; results/native_segmentation_anchors_20261101/|
+|803 / Tier1|Can sparse anchors isolate off-diagonal matches without a token lift?|Proof for both declared within-body equality patterns: richness3 bijective intervals only at offsets−60,0,+60;±1 fail forward/inverse consistency and all other offsets have fewer than3 aligned repeat pairs. Rich H reconstructs all raw maps/boundaries.|Necessary isolation quantifies these patterns only; ordered symbol/conflict data are richer than G. PROOF.md, ISOLATION.json, H.json.|
+|803 / Tier1|Were the native construction and report controlled prospectively?|20 complete pre-pilot controls, actual69 algebraic graph through counter/finalizer/render/parser EXACT/AT_LEAST/UNKNOWN; sensitivity passes. Forecast52.888296 CPU seconds with factor2/cold starts; main+rebuild combined CPU bound4.39806seconds.35 files byte-identical;14 historical pins unchanged; all own children collected,0 late controls/stalls/relaunches.|792 CONTROL_ORDER_MISSED and790 incremental-information-unidentified preserved;882 NOT_READY. No Eye read/hash/fit, changed Boolean card, sampling/family odds, key bits or owner-gate credit. CONTROLS.json, PILOT.json, REBUILD.json, CERTIFICATION.json.|
+
+NEXT: Characterize the minimal guard/conflict annotation needed beyond full G to reconstruct native raw segmentation on sparse-anchor strings.
+
+
+### Administrative fold: step804_IDEAS_ROWS.md
+
+# Step804 Tier1 pending rows — lane3
+
+The complete known-byte interval/incidence checker is proved with an explicit full residual diagonal-scan term and validates all16 supplied native plus12 frozen scaling certificates; the independent empty rebuild agrees on all28 graphs and table bytes. This supplies no output-sensitive speedup, source-population evidence or recovery credit, and the2 UNKNOWN_RESIDUAL metadata rows remain incomplete.
+
+|Tier|id|proposal/check|result|receipts|
+|---|---|---|---|---|
+|1|804-complete-bound|Complete maximal literal runs, all forced blocks including isolates, labelled position incidences and exact weights|VALIDATOR_BOUND_COMPLETE: O(A log(A+2)+W+B^2+D0+Q+N log(N+2)+Z), N=P+K+E+V+H, Q=sum(n_i*n_j-min(n_i,n_j)); no O(K) or quadratic universal lower bound claimed|notes/INTERVAL_INCIDENCE_VALIDATOR_20261101.md; results/interval_incidence_validator_20261101/SPECIFICATION.md|
+|1|804-controls|Actual locator/provenance/interval/graph/JSON/finalizer/renderer/parser/independent validator before pilot|14fixtures,19 rejected mutants,256 finalizer states/7branches; actual context-on/off and shared-coordinate4/2 controls; pilot2mutants rejected; no late required control|results/interval_incidence_validator_20261101/CONTROLS.json; PILOT.json|
+|1|804-full-v-subset|True listed maximal intervals do not certify omitted residual absence|Independent residual omission changes R/J/M/largest14/7/2/2 to6/3/1/2; subset remains lower R/largest only; upper/exact promotions rejected|results/interval_incidence_validator_20261101/OMITTED_RUN_WITNESS.json|
+|1|804-native-scaling|16pinned native and k1,2,4,8,16,32 at L24,s0/3|28/28 exact known-byte graphs and independent rebuild;26metadata-complete/2incomplete; largest2k with forced2; native no24/append-only limits unchanged|results/interval_incidence_validator_20261101/MAIN.json; REBUILD.json|
+|1|804-preservation|Exact input/code pins and own-handle runtime|All historical hashes unchanged;781 FAILED_CONTROL,793 CONTROL_ORDER_MISSED,796 FAILED_CONTROL,798 PILOT_TOO_SLOW unchanged;0/9652 and0/4096 UNKNOWN; zero family/key-bit/gate credit|results/interval_incidence_validator_20261101/PRESERVATION.json; RUNTIME.json|
+
+NEXT: Prove a suffix/LCP-index complete residual-run verifier bound on the same frozen synthetic geometry, without a source census.
