@@ -4,7 +4,7 @@
 
 Both exact algorithms agree on 78 small models and 2,340 word probabilities, including 566 impossible words. All 24 models meeting the sufficient contract pass; short-word symmetry in the other 54 earns no stronger claim. Ten faults and two false pilot claims were rejected; the empty rebuild matches all 705,077 semantic/path/law/zero/decision/report bytes. There is no Eye-data test, passive bridge, family exclusion, family-weight movement or recovery credit.
 
-Lane1's earlier [828](notes/RESTRICTED_FRAME_COMPLETION_20261101.md), [829](notes/MARATHON45_20261101.md), 831 and 832 folds remain intact; step833 found no new ready handoff. Cadence completed 829; next due 834. The 810 miss, 822 PILOT_TOO_SLOW, 827 frozen 1188 versus 1494, 823/824 native aggregate NOT_RUN, 829 original failed route/pre-pilot repair and one-author/shared-format limits remain unchanged.
+Lane1's earlier [828](notes/RESTRICTED_FRAME_COMPLETION_20261101.md), [829](notes/MARATHON45_20261101.md), 831 and 832 folds remain intact. The delivery rebase brought completed [834](notes/CAUSAL_KEY_JOINTLAW_REDTEAM_20261101.md), folded with its handled-control exception and later pair-law credit limit preserved. Its independent S1 replication earns completion cadence only: completed 834, next due 839, with no new-idea count. The 810 miss, 822 PILOT_TOO_SLOW, 827 frozen 1188 versus 1494, 823/824 native aggregate NOT_RUN and 829 original failed route/pre-pilot repair remain unchanged.
 
 PF and first-return prerequisite tracks remain resting after 831/832; no experiment was replayed and no dependency on 834/835 was introduced.
 

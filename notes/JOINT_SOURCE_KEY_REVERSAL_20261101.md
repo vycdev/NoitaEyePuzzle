@@ -191,10 +191,20 @@ Map build/tests, frozen-byte verification and staged artifact budget passed.
 No private fixture, historical answer, game/Steam/login, external contact/post,
 other-clone write, unrelated process, settings/power or event-log action occurred.
 
-Lane1 found no ready pending handoffs at the fold checkpoint.831/832were already
-folded by830atbc5fbf69 and were not recreated, replayed or deduplicated away.
-The existing ledger/README/map are updated administratively. Cadence remains
-COMPLETED829 / NEXT_DUE834 until qualifying834completes. Preserve810miss,
+Lane1 found no ready pending handoffs at the initial fold checkpoint.831/832were
+already folded by830atbc5fbf69 and were not recreated, replayed or deduplicated
+away. The first push was rejected because origin advanced tocbcd710e. A clean
+rebase maps original freezedcacbaf9to94365d42 and original deliverya6194c9d
+to81bfd99d, preserving every frozen source byte and the original ID/UTC/raw
+commit. [Rebase receipt](../results/joint_source_key_reversal_20261101/REBASE_RECEIPT.json).
+
+The rebase brought ready834, folded administratively without any scientific
+dependency or replay. Its independent S1 completion is accepted for cadence
+only: COMPLETED834 / NEXT_DUE839, with no new-idea count. Its handled shared_split
+control exception and absence of later pair-law credit for that physical route
+are retained verbatim; the separately completed cold-pilot law route supplies
+the scoped fork sensitivity. This changes none of833's already sealed results.
+The existing ledger/README/map are updated administratively. Preserve810miss,
 822PILOT_TOO_SLOW,827frozen1188versus1494,823/824native aggregateNOT_RUN,
 829original failed route/pre-pilot repair and one-author/shared-format limits.
 PF and first-return prerequisite tracks remain resting after831/832; no NEXT

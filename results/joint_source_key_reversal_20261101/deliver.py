@@ -55,7 +55,9 @@ def fold():
         marker='<!-- step833 administrative fold '+p.name+' sha256='+sha+' -->'
         if marker not in text:text+='\n\n'+marker+'\n\n'+body+'\n'
         p.unlink();receipts.append(dict(file=p.name,sha256=sha,status='FOLDED_VERBATIM_AND_DELETED'))
-    dest.write_text(text);write(BASE/'PENDING_FOLD.json',dict(utc=now(),handoffs=receipts,already_folded_831_832_not_recreated=True,cadence='COMPLETED829 / NEXT_DUE834; no qualifying834 observed here'))
+    dest.write_text(text)
+    prior=load(BASE/'PENDING_FOLD.json') if (BASE/'PENDING_FOLD.json').exists() else None
+    write(BASE/'PENDING_FOLD.json',dict(utc=now(),handoffs=receipts,previous_checkpoint=prior,already_folded_831_832_not_recreated=True,cadence='834 completed handoff reviewed separately at delivery rebase; no scientific dependency'))
     checkpoint('pending_fold_after');print(json.dumps(receipts),flush=True)
 def finalaccount():
     r=load(BASE/'RUNTIME_SUMMARY.json');p=BASE/'DELIVERY_RUNTIME.jsonl';admin=[json.loads(s) for s in p.read_text().splitlines()] if p.exists() else []
@@ -74,5 +76,15 @@ def main():
         assert command('frozen_verify',[PY,'-I','-S','-B',BOOT,str(BASE/'admin.py'),'verify'])==0
         write(BASE/'DELIVERY_CHECKS.json',dict(status='PASS',utc=now(),map_build=True,map_tests=True,staged_artifact_budget=True,frozen_source_pins=True))
     elif mode=='account':finalaccount()
+    elif mode=='rebase':
+        checkpoint('delivery_rebase_before')
+        frozen=load(BASE/'FROZEN_PINS.json')
+        assert all(pin(BASE/name)==v for name,v in frozen['files'].items())
+        original=frozen['original_commit'];raw=GEN/('original_commit_'+original+'.txt')
+        (BASE/'ORIGINAL_FREEZE_COMMIT.txt').write_bytes(raw.read_bytes())
+        head=subprocess.check_output(['git','-c','gc.auto=0','-c','maintenance.auto=false','rev-parse','HEAD'],text=True).strip()
+        parent=subprocess.check_output(['git','-c','gc.auto=0','-c','maintenance.auto=false','rev-parse','HEAD^'],text=True).strip()
+        write(BASE/'REBASE_RECEIPT.json',dict(status='PASS',utc=now(),first_push='REJECTED_REMOTE_ADVANCED',onto='cbcd710e',original_freeze=original,rebased_freeze=parent,original_delivery='a6194c9d',rebased_delivery=head,scientific_source_blobs_unchanged=True,original_freeze_utc=frozen['utc'],raw_original_commit=pin(BASE/'ORIGINAL_FREEZE_COMMIT.txt'),administrative_834_fold_only=True,accepted_cadence='COMPLETED834 / NEXT_DUE839; independent S1 completion only, no new-idea count'))
+        checkpoint('delivery_rebase_after')
     else:raise ValueError(mode)
 if __name__=='__main__':main()
