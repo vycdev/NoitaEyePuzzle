@@ -1,0 +1,46 @@
+def lcp(x, y):
+    return next((t for t, (a, b) in enumerate(zip(x, y)) if a != b), min(len(x), len(y)))
+
+def tree(pt):
+    return [lcp(pt[i], pt[j]) for i in range(len(pt)) for j in range(i + 1, len(pt))]
+
+def source(p, r, with_blocks=True):
+    a = p['a']
+    nmax = max(p['lengths'])
+    base = [r.randrange(a) for _ in range(nmax)]
+    opens = [max((p['prefix'][sum((8 - k for k in range(min(i, j)))) + abs(j - i) - 1] for j in range(9) if i != j)) for i in range(9)]
+    q = [base[:n] for n in p['lengths']]
+    for t, g, ch in p['forks']:
+        letters = r.sample(range(a), len(ch))
+        for h, v in zip(ch, letters):
+            for i in h:
+                q[i][t] = v
+    for i in range(9):
+        for t in range(opens[i] + 1, len(q[i])):
+            if r.random() < 0.12:
+                v = r.randrange(a - 1)
+                q[i][t] = v + (v >= q[i][t])
+    M = r.randint(p['motif_min'], p['motif_max'])
+    motif = [r.randrange(a) for _ in range(M)]
+    copies = []
+    for i, off in zip([1, 2], p['motif_offsets']):
+        lo = opens[i] + 1
+        hi = len(q[i]) - M - off
+        if hi < lo:
+            raise RuntimeError('reduced motif geometry')
+        at = r.randint(lo, hi)
+        for start in [at, at + off]:
+            q[i][start:start + M] = motif
+            copies.append([i, start])
+    pt = [row.copy() for row in q]
+    edits = []
+    if with_blocks:
+        for t, g, ch in p['forks']:
+            child = r.randrange(len(ch))
+            tokens = [r.randrange(a) for _ in range(p['block_length'])]
+            for i in ch[child]:
+                pt[i][t + 1:t + 1 + len(tokens)] = tokens
+            edits.append({'fork': t, 'child': child, 'tokens': tokens})
+    if tree(pt) != p['prefix']:
+        return None
+    return {'pt': pt, 'preblock': q, 'motif': motif, 'copies': copies, 'edits': edits}

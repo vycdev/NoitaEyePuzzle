@@ -1,0 +1,864 @@
+[
+  {
+    "id": "A-legal",
+    "packet": "A",
+    "history": {
+      "base": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "forks": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "noise": [
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        }
+      ],
+      "motif_size": 2,
+      "motif_word": [
+        0,
+        1
+      ],
+      "starts": [
+        1,
+        1
+      ],
+      "edits": [
+        {
+          "child": 1,
+          "word": [
+            0
+          ]
+        }
+      ]
+    },
+    "output_mutation": null,
+    "expected": "MEMBER",
+    "feature": "accepted companion"
+  },
+  {
+    "id": "A-visible-edit",
+    "packet": "A",
+    "history": {
+      "base": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "forks": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "noise": [
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        }
+      ],
+      "motif_size": 2,
+      "motif_word": [
+        0,
+        1
+      ],
+      "starts": [
+        1,
+        1
+      ],
+      "edits": [
+        {
+          "child": 1,
+          "word": [
+            2
+          ]
+        }
+      ]
+    },
+    "output_mutation": null,
+    "expected": "MEMBER",
+    "feature": "visible edit"
+  },
+  {
+    "id": "A-invisible-edit",
+    "packet": "A",
+    "history": {
+      "base": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "forks": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "noise": [
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        }
+      ],
+      "motif_size": 2,
+      "motif_word": [
+        0,
+        1
+      ],
+      "starts": [
+        1,
+        1
+      ],
+      "edits": [
+        {
+          "child": 1,
+          "word": [
+            0
+          ]
+        }
+      ]
+    },
+    "output_mutation": null,
+    "expected": "MEMBER",
+    "feature": "edit writes existing value; removing it changes nothing"
+  },
+  {
+    "id": "A-copy-order",
+    "packet": "A-reverse",
+    "history": {
+      "base": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "forks": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "noise": [
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        }
+      ],
+      "motif_size": 2,
+      "motif_word": [
+        0,
+        1
+      ],
+      "starts": [
+        1,
+        1
+      ],
+      "edits": [
+        {
+          "child": 1,
+          "word": [
+            0
+          ]
+        }
+      ]
+    },
+    "output_mutation": null,
+    "expected": "MEMBER",
+    "feature": "overlapping copy order differs visibly from A-legal"
+  },
+  {
+    "id": "A-fork-permutation",
+    "packet": "A",
+    "history": {
+      "base": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "forks": [
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "noise": [
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        }
+      ],
+      "motif_size": 2,
+      "motif_word": [
+        0,
+        1
+      ],
+      "starts": [
+        1,
+        1
+      ],
+      "edits": [
+        {
+          "child": 1,
+          "word": [
+            0
+          ]
+        }
+      ]
+    },
+    "output_mutation": null,
+    "expected": "MEMBER",
+    "feature": "distinct legal fork injection"
+  },
+  {
+    "id": "A-lcp-zero",
+    "packet": "A",
+    "history": {
+      "base": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "forks": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "noise": [
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        }
+      ],
+      "motif_size": 2,
+      "motif_word": [
+        0,
+        1
+      ],
+      "starts": [
+        1,
+        1
+      ],
+      "edits": [
+        {
+          "child": 1,
+          "word": [
+            0
+          ]
+        }
+      ]
+    },
+    "output_mutation": {
+      "kind": "set",
+      "body": 2,
+      "site": 0,
+      "value": 1
+    },
+    "expected": "ZERO",
+    "feature": "exact LCP 0 fails"
+  },
+  {
+    "id": "B-legal",
+    "packet": "B",
+    "history": {
+      "base": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "forks": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "noise": [
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        }
+      ],
+      "motif_size": 2,
+      "motif_word": [
+        0,
+        1
+      ],
+      "starts": [
+        2,
+        1
+      ],
+      "edits": [
+        {
+          "child": 1,
+          "word": [
+            2,
+            2
+          ]
+        },
+        {
+          "child": 1,
+          "word": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    "output_mutation": null,
+    "expected": "MEMBER",
+    "feature": "retained nonzero background; positive normalizer"
+  },
+  {
+    "id": "B-invisible-motif",
+    "packet": "B",
+    "history": {
+      "base": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "forks": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "noise": [
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        }
+      ],
+      "motif_size": 2,
+      "motif_word": [
+        2,
+        1
+      ],
+      "starts": [
+        2,
+        1
+      ],
+      "edits": [
+        {
+          "child": 1,
+          "word": [
+            2,
+            2
+          ]
+        },
+        {
+          "child": 1,
+          "word": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    "output_mutation": null,
+    "expected": "MEMBER",
+    "feature": "first motif token is overwritten everywhere"
+  },
+  {
+    "id": "B-copy-order-redundant",
+    "packet": "B-reverse",
+    "history": {
+      "base": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "forks": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "noise": [
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        }
+      ],
+      "motif_size": 2,
+      "motif_word": [
+        0,
+        1
+      ],
+      "starts": [
+        2,
+        1
+      ],
+      "edits": [
+        {
+          "child": 1,
+          "word": [
+            2,
+            2
+          ]
+        },
+        {
+          "child": 1,
+          "word": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    "output_mutation": null,
+    "expected": "MEMBER",
+    "feature": "later edits erase copy-order difference"
+  },
+  {
+    "id": "B-zero-normalizer",
+    "packet": "B-zero",
+    "history": {
+      "base": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "forks": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "noise": [
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        }
+      ],
+      "motif_size": 2,
+      "motif_word": [
+        0,
+        1
+      ],
+      "starts": [
+        2,
+        1
+      ],
+      "edits": [
+        {
+          "child": 0,
+          "word": [
+            2,
+            2
+          ]
+        },
+        {
+          "child": 1,
+          "word": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    "output_mutation": null,
+    "expected": "ZERO",
+    "feature": "root edit destroys nested split"
+  },
+  {
+    "id": "B-fork-permutation",
+    "packet": "B",
+    "history": {
+      "base": [
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "forks": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "noise": [
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        }
+      ],
+      "motif_size": 2,
+      "motif_word": [
+        0,
+        1
+      ],
+      "starts": [
+        2,
+        1
+      ],
+      "edits": [
+        {
+          "child": 1,
+          "word": [
+            2,
+            2
+          ]
+        },
+        {
+          "child": 1,
+          "word": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    "output_mutation": null,
+    "expected": "MEMBER",
+    "feature": "different legal nested fork and background"
+  },
+  {
+    "id": "B-copy-consistency-zero",
+    "packet": "B",
+    "history": {
+      "base": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "forks": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "noise": [
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        },
+        {
+          "on": false,
+          "value": null
+        }
+      ],
+      "motif_size": 2,
+      "motif_word": [
+        0,
+        1
+      ],
+      "starts": [
+        2,
+        1
+      ],
+      "edits": [
+        {
+          "child": 1,
+          "word": [
+            2,
+            2
+          ]
+        },
+        {
+          "child": 1,
+          "word": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    "output_mutation": {
+      "kind": "set",
+      "body": 1,
+      "site": 4,
+      "value": 2
+    },
+    "expected": "ZERO",
+    "feature": "LCPs valid but shared surviving motif token conflicts"
+  }
+]

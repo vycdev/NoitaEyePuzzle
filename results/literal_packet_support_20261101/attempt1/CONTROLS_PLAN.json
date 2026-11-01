@@ -1,0 +1,25 @@
+{
+  "timing":"All plans and implementations sealed before pilot/member outcomes; no retrospective credit.",
+  "fixture_count":12,
+  "controls":[
+    {"id":"invalid_packet","obligation":"partition validation","expected":"INVALID"},
+    {"id":"repeated_visible_child","obligation":"local injection tuple legality only; final acceptance checked separately","expected":"fork_injection"},
+    {"id":"invisible_completion_missing","obligation":"complete invisible base draw","expected":"base_completion"},
+    {"id":"invisible_completion_changed","obligation":"complete legal invisible base draw","expected":"NO_CHANGE"},
+    {"id":"unsupported_noise","obligation":"active replacement differs from old value at an overwritten site","expected":"noise_replacement"},
+    {"id":"noise_draw_removed","obligation":"projected support with fully overwritten noise","expected":"NO_CHANGE"},
+    {"id":"copy_order","obligation":"ordered overlapping copies","expected":"CHANGED"},
+    {"id":"copy_before_edits","obligation":"copies then edits, not edits then copies","expected":"CHANGED"},
+    {"id":"invisible_edit","obligation":"write same symbol already present","expected":"NO_CHANGE"},
+    {"id":"overwritten_motif","obligation":"do not equate overwritten motif token to output","expected":"NO_CHANGE"},
+    {"id":"exact_lcp_acceptance","obligation":"all 36 LCPs; omit acceptance fault","expected":"DETECTED"},
+    {"id":"background_support_fault","obligation":"fixing B base[2]=0 loses legal base[2]=1 support","expected":"DETECTED_AT_FROZEN_DOMAIN"},
+    {"id":"copy_order_redundant_B","obligation":"later edits erase copy-order distinction","expected":"NO_CHANGE"},
+    {"id":"normalizer_zero","obligation":"forced pair contradiction certificate","expected":"ZERO"},
+    {"id":"normalizer_unknown","obligation":"no witness or zero proof provided","expected":"UNKNOWN"},
+    {"id":"cap_as_exact","obligation":"cap is UNKNOWN even if a certificate field is forged","expected":"REJECTED"},
+    {"id":"missing_as_exact","obligation":"missing result is UNKNOWN","expected":"REJECTED"},
+    {"id":"report_label_tamper","obligation":"all labels/counts survive final reporting","expected":"REJECTED"}
+  ],
+  "no_claim":"Injection omission can be redundant with exact LCP acceptance. Local law rejection is not counted as an independent projected-support fault. Noise omission and erased writes likewise earn no sensitivity credit."
+}

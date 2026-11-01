@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "forecast_inclusive_cpu_seconds": 481.23253024999957,
+  "factor": 2,
+  "prior_inclusive_cpu_seconds": 1.055416,
+  "pilot_self_cpu_seconds": 8.947366,
+  "cold_import_controller_margin_seconds": 2,
+  "timings": [
+    {
+      "packet": "A",
+      "census_cpu_seconds": 0.11816700000000002,
+      "query_cpu_seconds": 0.194268,
+      "queries": 64
+    },
+    {
+      "packet": "B",
+      "census_cpu_seconds": 7.757664999999999,
+      "query_cpu_seconds": 0.3561949999999996,
+      "queries": 64
+    }
+  ],
+  "fixed_cpu_seconds": 0.507123,
+  "complete_domain_counts_observed_in_pilot": [
+    {
+      "packet": "A",
+      "histories": 324,
+      "accepted_histories": 324,
+      "distinct_outputs": 270,
+      "accepted_outputs": 270,
+      "rejected_outputs": 0,
+      "outputs_sha256": "d730a731ef8442c3774c843607cd30c9fd662100a01db629eeafaaaa397b79c8",
+      "support_sha256": "d730a731ef8442c3774c843607cd30c9fd662100a01db629eeafaaaa397b79c8"
+    },
+    {
+      "packet": "B",
+      "histories": 17496,
+      "accepted_histories": 8748,
+      "distinct_outputs": 3402,
+      "accepted_outputs": 2916,
+      "rejected_outputs": 486,
+      "outputs_sha256": "3854d5bd2c57666a8496846f2745e4c4e3092e9508f448f305f122efc598cb99",
+      "support_sha256": "da234bee226bb5c866f0740fd83ecc21115c0b1867c4d870845c436591a79d5d"
+    }
+  ],
+  "fixtures": 12,
+  "controls": 18,
+  "planned_histories": 17820,
+  "queries_per_pass_upper_bound": 17820,
+  "complete_passes": 2,
+  "delivery_cpu_reserve_before_factor": 20,
+  "no_domain_change": true
+}

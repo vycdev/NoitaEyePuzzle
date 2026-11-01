@@ -1,0 +1,318 @@
+{
+  "controls": [
+    {
+      "id": "invalid_packet",
+      "result": "INVALID"
+    },
+    {
+      "id": "repeated_visible_child",
+      "result": "fork_injection",
+      "scope": "local tuple law; no projected sensitivity claim"
+    },
+    {
+      "id": "invisible_completion_missing",
+      "result": "base_completion"
+    },
+    {
+      "id": "invisible_completion_changed",
+      "result": "NO_CHANGE"
+    },
+    {
+      "id": "unsupported_noise",
+      "result": "noise_replacement",
+      "scope": "sole law defect on overwritten site"
+    },
+    {
+      "id": "noise_draw_removed",
+      "result": "NO_CHANGE"
+    },
+    {
+      "id": "copy_order",
+      "result": "CHANGED"
+    },
+    {
+      "id": "copy_before_edits",
+      "result": "CHANGED"
+    },
+    {
+      "id": "invisible_edit",
+      "result": "NO_CHANGE"
+    },
+    {
+      "id": "overwritten_motif",
+      "result": "NO_CHANGE"
+    },
+    {
+      "fault_if_omitted": "MEMBER",
+      "id": "exact_lcp_acceptance",
+      "result": "DETECTED"
+    },
+    {
+      "fault": "base[2]=0",
+      "id": "background_support_fault",
+      "planned_witness": "B-legal",
+      "result": "DETECTED_AT_FROZEN_DOMAIN"
+    },
+    {
+      "id": "copy_order_redundant_B",
+      "result": "NO_CHANGE"
+    },
+    {
+      "certificate": {
+        "coordinate": 1,
+        "pair": [
+          0,
+          1
+        ],
+        "required_lcp": 1,
+        "type": "forced_pair_equal_after_root_edit"
+      },
+      "id": "normalizer_zero",
+      "result": "ZERO"
+    },
+    {
+      "id": "normalizer_unknown",
+      "result": "UNKNOWN",
+      "scope": "no certificate supplied; epistemic reporting control"
+    },
+    {
+      "id": "cap_as_exact",
+      "result": "REJECTED"
+    },
+    {
+      "id": "missing_as_exact",
+      "result": "REJECTED"
+    },
+    {
+      "id": "report_label_tamper",
+      "result": "REJECTED"
+    }
+  ],
+  "domain": [
+    {
+      "accepted_histories": 324,
+      "accepted_outputs": 270,
+      "distinct_outputs": 270,
+      "histories": 324,
+      "outputs_sha256": "d730a731ef8442c3774c843607cd30c9fd662100a01db629eeafaaaa397b79c8",
+      "packet": "A",
+      "rejected_outputs": 0,
+      "support_sha256": "d730a731ef8442c3774c843607cd30c9fd662100a01db629eeafaaaa397b79c8"
+    },
+    {
+      "accepted_histories": 8748,
+      "accepted_outputs": 2916,
+      "distinct_outputs": 3402,
+      "histories": 17496,
+      "outputs_sha256": "3854d5bd2c57666a8496846f2745e4c4e3092e9508f448f305f122efc598cb99",
+      "packet": "B",
+      "rejected_outputs": 486,
+      "support_sha256": "da234bee226bb5c866f0740fd83ecc21115c0b1867c4d870845c436591a79d5d"
+    }
+  ],
+  "eye_access": false,
+  "fixtures": [
+    {
+      "decision": "MEMBER",
+      "expected": "MEMBER",
+      "feature": "accepted companion",
+      "historical_provenance": "UNVERIFIED",
+      "id": "A-legal",
+      "mass": "28344976/1601806640625",
+      "normalizer": "POSITIVE",
+      "normalizer_exact": "1/1",
+      "normalizer_witness_mass": "28344976/1601806640625",
+      "output_sha256": "8ae2c92d34c7517ebd461d4be493edf0e1f6eb10e9ab3e17150bc25fc04c42dc",
+      "packet": "A",
+      "witness_valid": true
+    },
+    {
+      "decision": "MEMBER",
+      "expected": "MEMBER",
+      "feature": "visible edit",
+      "historical_provenance": "UNVERIFIED",
+      "id": "A-visible-edit",
+      "mass": "28344976/1601806640625",
+      "normalizer": "POSITIVE",
+      "normalizer_exact": "1/1",
+      "normalizer_witness_mass": "28344976/1601806640625",
+      "output_sha256": "d1366f9e44deb9ae15b6e7a358ef4540a45044654366b01717840cfa5209ec03",
+      "packet": "A",
+      "witness_valid": true
+    },
+    {
+      "decision": "MEMBER",
+      "expected": "MEMBER",
+      "feature": "edit writes existing value; removing it changes nothing",
+      "historical_provenance": "UNVERIFIED",
+      "id": "A-invisible-edit",
+      "mass": "28344976/1601806640625",
+      "normalizer": "POSITIVE",
+      "normalizer_exact": "1/1",
+      "normalizer_witness_mass": "28344976/1601806640625",
+      "output_sha256": "8ae2c92d34c7517ebd461d4be493edf0e1f6eb10e9ab3e17150bc25fc04c42dc",
+      "packet": "A",
+      "witness_valid": true
+    },
+    {
+      "decision": "MEMBER",
+      "expected": "MEMBER",
+      "feature": "overlapping copy order differs visibly from A-legal",
+      "historical_provenance": "UNVERIFIED",
+      "id": "A-copy-order",
+      "mass": "28344976/1601806640625",
+      "normalizer": "POSITIVE",
+      "normalizer_exact": "1/1",
+      "normalizer_witness_mass": "28344976/1601806640625",
+      "output_sha256": "8ebd1cf071369e6f83a4cff39c7df88ab32e8d5bc4d4ded990315ffe541042a3",
+      "packet": "A-reverse",
+      "witness_valid": true
+    },
+    {
+      "decision": "MEMBER",
+      "expected": "MEMBER",
+      "feature": "distinct legal fork injection",
+      "historical_provenance": "UNVERIFIED",
+      "id": "A-fork-permutation",
+      "mass": "28344976/1601806640625",
+      "normalizer": "POSITIVE",
+      "normalizer_exact": "1/1",
+      "normalizer_witness_mass": "28344976/1601806640625",
+      "output_sha256": "9f41c1427e304897eebfbc5fb0e88f359e73b45dd54056b39d69548854fa2980",
+      "packet": "A",
+      "witness_valid": true
+    },
+    {
+      "decision": "ZERO",
+      "expected": "ZERO",
+      "feature": "exact LCP 0 fails",
+      "historical_provenance": "UNVERIFIED",
+      "id": "A-lcp-zero",
+      "normalizer": "POSITIVE",
+      "normalizer_exact": "1/1",
+      "normalizer_witness_mass": "28344976/1601806640625",
+      "output_sha256": "783a38e560431068a435df505e6ecda40f033ab0acc6f0d995966b70e97ad98e",
+      "packet": "A",
+      "zero_reason": "exact_lcp"
+    },
+    {
+      "decision": "MEMBER",
+      "expected": "MEMBER",
+      "feature": "retained nonzero background; positive normalizer",
+      "historical_provenance": "UNVERIFIED",
+      "id": "B-legal",
+      "mass": "14172488/43248779296875",
+      "normalizer": "POSITIVE",
+      "normalizer_exact": "1/2",
+      "normalizer_witness_mass": "14172488/43248779296875",
+      "output_sha256": "e1d4844a861881d606ce6792ffdb98575bd3f9751419ecd506fa023df05f1594",
+      "packet": "B",
+      "witness_valid": true
+    },
+    {
+      "decision": "MEMBER",
+      "expected": "MEMBER",
+      "feature": "first motif token is overwritten everywhere",
+      "historical_provenance": "UNVERIFIED",
+      "id": "B-invisible-motif",
+      "mass": "14172488/43248779296875",
+      "normalizer": "POSITIVE",
+      "normalizer_exact": "1/2",
+      "normalizer_witness_mass": "14172488/43248779296875",
+      "output_sha256": "e1d4844a861881d606ce6792ffdb98575bd3f9751419ecd506fa023df05f1594",
+      "packet": "B",
+      "witness_valid": true
+    },
+    {
+      "decision": "MEMBER",
+      "expected": "MEMBER",
+      "feature": "later edits erase copy-order difference",
+      "historical_provenance": "UNVERIFIED",
+      "id": "B-copy-order-redundant",
+      "mass": "14172488/43248779296875",
+      "normalizer": "POSITIVE",
+      "normalizer_exact": "1/2",
+      "normalizer_witness_mass": "14172488/43248779296875",
+      "output_sha256": "e1d4844a861881d606ce6792ffdb98575bd3f9751419ecd506fa023df05f1594",
+      "packet": "B-reverse",
+      "witness_valid": true
+    },
+    {
+      "decision": "ZERO",
+      "expected": "ZERO",
+      "feature": "root edit destroys nested split",
+      "historical_provenance": "UNVERIFIED",
+      "id": "B-zero-normalizer",
+      "normalizer": "ZERO",
+      "normalizer_certificate": {
+        "coordinate": 1,
+        "pair": [
+          0,
+          1
+        ],
+        "required_lcp": 1,
+        "type": "forced_pair_equal_after_root_edit"
+      },
+      "normalizer_exact": "0/1",
+      "output_sha256": "9e74e0e58c87dfb4b384643b1e3b676028fa19d78d47aaa8407f1b3e6eeb4c22",
+      "packet": "B-zero",
+      "zero_reason": "exact_lcp"
+    },
+    {
+      "decision": "MEMBER",
+      "expected": "MEMBER",
+      "feature": "different legal nested fork and background",
+      "historical_provenance": "UNVERIFIED",
+      "id": "B-fork-permutation",
+      "mass": "14172488/43248779296875",
+      "normalizer": "POSITIVE",
+      "normalizer_exact": "1/2",
+      "normalizer_witness_mass": "14172488/43248779296875",
+      "output_sha256": "7c92dee4e32b94113d905e9288486bf943dd132cf6f22f8ee21bc916fd0e8bc4",
+      "packet": "B",
+      "witness_valid": true
+    },
+    {
+      "decision": "ZERO",
+      "expected": "ZERO",
+      "feature": "LCPs valid but shared surviving motif token conflicts",
+      "historical_provenance": "UNVERIFIED",
+      "id": "B-copy-consistency-zero",
+      "normalizer": "POSITIVE",
+      "normalizer_exact": "1/2",
+      "normalizer_witness_mass": "14172488/43248779296875",
+      "output_sha256": "a43b793a4cb29a746c75ea920a74df045f70a371eea95e40741aa677922ec927",
+      "packet": "B",
+      "zero_reason": "existential_unsat"
+    }
+  ],
+  "historical_provenance": "UNVERIFIED",
+  "invalid_packet": "INVALID",
+  "label": "PARAMETRIC_SUPPORT_COMPLETE",
+  "membership_queries": 3672,
+  "normalized_weight_equality": "OUT_OF_SCOPE",
+  "normalizers": {
+    "A": "1/1",
+    "A-reverse": "1/1",
+    "B": "1/2",
+    "B-reverse": "1/2",
+    "B-zero": "0/1",
+    "unassessed_reporting_control": "UNKNOWN"
+  },
+  "positive_witnesses_validated": 3186,
+  "readable_eye_text": false,
+  "reduction_scope": "only frozen geometries A/B; no general minimum-motif reduction",
+  "relation_scope": "full existential ideal-tape relation for WELL_FORMED LPS812-v1/-ORDER packets",
+  "seed_reachability": "OUT_OF_SCOPE",
+  "support_fault": {
+    "correct_support_outputs": 2916,
+    "extra_outputs": 0,
+    "fault": "base[2]=0",
+    "faulty_support_outputs": 972,
+    "label": "DETECTED_AT_FROZEN_DOMAIN",
+    "lost_outputs": 1944,
+    "packet": "B",
+    "planned_witness": "B-legal"
+  },
+  "zero_output_certificates": 486
+}
