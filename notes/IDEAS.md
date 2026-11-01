@@ -1,4 +1,12 @@
-## Daily summary — November 1, 2026, step808
+## Daily summary — November 1, 2026, step811
+
+Marathon43 considered twelve ideas and completed two new tests using only made-up messages.
+One test built a decoder whose distinguishable states can merge, which no finite machine with reversible letter transitions can reproduce for every input.
+The other showed that a reversible machine can hide a lasting difference when only restricted continuations are observed.
+All declared copied blocks survived the comparisons, and a separate rebuild matched every output byte after the prospective controls passed.
+No readable Eye text or recovery credit appeared, and the next task is an independent check of the theorem and its source-language exception.
+
+### Earlier same-day summary — step808
 
 The independent indexed-validator audit stopped because the allowed metadata does not describe the sixteen required adversarial cases.
 The twenty-eight supplied files are present at their expected sizes, but no scientific case was evaluated.
@@ -18704,3 +18712,51 @@ comparison or Eye access occurred.
 | 1 proposed, unbuilt rank 5 | Ideal-tape versus bounded-seed reachability | NOT STARTED | Separate mathematical support notions |
 
 NEXT: Prove support for explicit literal nine-body parameter packets independently of historical params provenance.
+
+
+<!-- step811 administrative fold: step810_IDEAS_ROWS.md sha256=c2e0a2a88eeb0ab89461627b77bc0a1a6efec8816cacf200a8efd10b8f63ab55 -->
+
+# Step810 lane3 pending handoff
+
+Five frozen synthetic switches kept both bodies' exact named symbol counts and the whole position graph unchanged, while raw matching windows changed from three to four and closed walks from zero to one. The full-offset proof, controls and separate empty rebuild passed; no readable Eye text appeared, and this two-body result supplies no cipher-family information or lawful null.
+
+|Date / Tier / ID|Hypothesis and test|Result and scope|
+|---|---|---|
+|2026-11-01 / Tier1 /810-fixed-count|Can native raw segmentation change at exact per-body labelled histograms, entire named G, cuts and protected first24, with identical source?|HISTOGRAM_LEGAL_COUNTEREXAMPLE;5/5 frozen swaps54↔55..59,0censored. Two length88 bodies,labels0..82,no doubles,native24/rich3/literal≤1/4. Exact83-bin histograms/fullG/cuts[0,0] equal;81distinct labels/body. Raw3→4,raw closures0→1;merged3/closures0 fixed.144edges,32size2+28size4components,cycle rank28. [Report](../HISTOGRAM_SEGMENTATION_WITNESS_20261101.md).|
+|2026-11-01 / Tier1 /810-proof|Prove sparse-anchor isolation for every allowed offset and injective naming of the stated partitions.|All175 overlapping offsets/pattern and16 signed triple conflicts/candidate certified. Central target repeat distance25..29 cannot realize distance24 source repeats;±1 blocked by forward/inverse conflicts. Only±60/0 survive; exact zero-offset discordant pairs(30,54),(30,k) give maximal[0,54),[31,88). Full literal objects equal proof expectations. No arbitrary sparse-partition theorem or minimality claim.|
+|2026-11-01 / Tier1 /810-preflight|Rehearse actual strings/maps/maximal windows/G/closures/histograms/cuts/JSON/decision/report/parser/separate validation before pilot.|24fixture rows,13mutants,5input faults,6stage-label routes;exact algebraic69/AT_LEAST69/UNKNOWNpartial0.803 historical claim passes/new histogram condition fails;matched sorted-hist-name and count-preserving-G faults rejected. Final controls/seal before pilot;0failed/late required controls.805 observer explicitly exposed/authenticated.|
+|2026-11-01 / Tier1 /810-runtime-rebuild|Cold-cost factor2 pilot,all5candidates,and empty separate exhaustive-interval/union-find/orientation-quotient rebuild.|Pilot256.303213forecast+102.990145prior charged<600.15complete packet/report/proof files byte-identical;7/7own supervised handles collected,0descendants/stalls/relaunches.66.325001s measured at collections;166.440850s conservative charge inclauxiliary. No808/809 dependency,Eye access/text,cohort,law/null,nine-body/card/family/gate/recovery credit;882 NOT_READY.|
+|2026-11-01 / Tier1 /810-U1|Prove conflict-position pairs plus source-repeat/literal masks reconstruct native windows without names.|UNBUILT rank1;20min.|
+|2026-11-01 / Tier1 /810-U2|Characterize equality-partition information making segmentation identifiable beyond G/histograms.|UNBUILT rank2;30min.|
+|2026-11-01 / Tier1 /810-U3|Prove sharp balanced-witness length bound under at-most-two-occurrences anchors.|UNBUILT rank3;40min.|
+|2026-11-01 / Tier1 /810-U4|Determine minimum permutation support for a protected-prefix fixed-count same-G closure switch.|UNBUILT rank4;30min;no minimality claim here.|
+|2026-11-01 / Tier1 /810-U5|Specify graph/count-conditioned synthetic source/null support and normalization.|UNBUILT rank5;45min;planning only,882 NOT_READY.|
+
+NEXT: Prove whether conflict-position pairs plus source-repeat and literal masks reconstruct native maximal windows without full symbol names.
+
+
+<!-- marathon43 step811 -->
+## Step811 — Marathon43: observable erasure and reversible aliases
+
+Twelve ideas/eight scoped new/four extensions from four new analytical perspectives; two selected NEW structural screens completed. **CONSTRUCTIVE_SCREEN_COMPLETE; requested NEW marathon cadence earned.** No Eye access/text, source factory, recovery search, family points, key bits or recovery credit. [Full report](MARATHON43_20261101.md), [prospective ideas/ranking and law](../results/marathon43_20261101/PROTOCOL.md).
+
+|Tier1 ID|Hypothesis / expected observation|Test and result|Numerical line|
+|---|---|---|---|
+|M43-01 NEW|Run-local homophone restart genuinely erases history, while persistent occurrence counters retain it.|S1 COMPLETE: identical source/key/opening/block comparison; supplied decoder and no-double proof.|12 RL and12 PC machine/key cases; RL residual counts3/4/4/5 versus PC4/6/6/9;120 RL merger certificates,0 PC.|
+|M43-02 NEW scoped extension of A32|Forbidden-label arithmetic intervals can terminate exactly without fixed-rate reader charts.|UNBUILT; terminal/exclusion rule must be constructed first.|0 screens,0 negative coverage;50min,p.25,rank score.30.|
+|M43-03 NEW|Prefix-free one/two-label residue bridges can carry boundary state without fixed letter rate.|UNBUILT; prefix and no-double certificates required.|0 screens;40min,p.30,score.45.|
+|M43-04 NEW|Observable quotient transitions of every finite complete permutation transducer are bijections.|S1 scoped universal proof plus separate residual oracle; reachable RL merger separates all-length realizations.|147 S1 state instances,945 ordered state pairs; finite m2/2,m2/3,m3/2,m3/3.|
+|M43-05 NEW|A reversible RL simulator must store erased distinguishable histories in ancilla.|UNBUILT; fixed-horizon cardinality lower bound proposed.|0 simulations;35min,p.65,score1.114.|
+|M43-06 NEW|Restricted source continuations can hide a lasting reversible difference.|S2 COMPLETE: exact universal versus prefix-of-(01)* pair-language certificates; same-source erasing reference preserves block0101.|6 model/key cases; P6 residuals,ER4; probe00 separates P q0/q1,all allowed continuations agree;216 ordered pairs/mode.|
+|M43-07 extension|CY4 reset-word spectrum refines an existing synchronization proposal.|UNBUILT; duplicate family explicitly not new coverage.|0 screens;20min,p.60,score1.80.|
+|M43-08 extension|Run/occurrence clocks differ while one-run-per-letter blocks stay isomorphic.|Preservation lemma included in S1, not an additional selected screen or new idea.|Protected0011 four distinct labels at every entry state.|
+|M43-09 NEW|A deleted output has a decoder synchronization law distinct from changed-input forgetting.|UNBUILT; exact deletion-pair graph proposed.|0 deletion experiments;35min,p.45,score.771.|
+|M43-10 NEW|Adaptive interventions can certify coverage of distinct residual pairs.|UNBUILT; distinguishability-tree certificate proposed.|0 trees;30min,p.70,score1.40.|
+|M43-11 extension|Omitted clock phase can falsely appear to be forgetting.|UNBUILT; existing phase/context family, no new coverage.|0 screens;15min,p.65,score2.60.|
+|M43-12 extension|A product machine certifies copied-block preservation.|Used only as inherited control reasoning, not a new selected study.|48 cross-arm preserved blocks/96 supplied-source packets.|
+
+Prospective actual trace/metadata/detector/JSON/decision/renderer/parser/separate-validator controls:4 real fixtures,16 isolated faults detected,1 compound null-table integrity fault detected without isolated-null credit,5 degraded label branches. One pre-pilot source-fixture alias repair and already-declared cap-as-exact reporting completion are preserved;0 required late controls. Exact-domain pilot1.763690 inclusive CPU seconds, factor2 forecast44.118860. Main30 cases/22365 traces/97002 symbols plus96 packets/1056 symbols;1161 ordered pairs/2538 edges;0 cap/missing/censored. Empty independent rebuild3 complete files/2121734 bytes identical; all supplied-key round trips pass. Science18.044697 measured inclusive CPU seconds,28.044697 conservative charge including1second per launcher tail/launch overhead,10/10 supervised children collected,0 descendants/stalls/relaunches. [Final receipt](../results/marathon43_20261101/SCIENCE_FINAL.json).
+
+Scope: finite complete-state/unrestricted-input quotient theorem; infinite history tapes, partial languages and nonbijective context are explicit exceptions.83-label pool allocation is possible, but natural flatness/mod101 remain unexplained and old homophonic constraints still apply. No Eye-model validation or automatic points. Step808 remains INPUT_LIMITED pending16 adversarial metadata recipes/pins;809 remains INPUT_LIMITED at ORIGINAL_FORKS under literal-only constants. Their handoffs are ready for new explicit directions, not rerun or regraded;810 fold is administrative only, with no810/812 dependency. Historical781/788 and other control failures remain preserved.
+
+NEXT: Independently red-team the observable-merger quotient theorem and its A2/N4 run-local witness, including the source-language exception.

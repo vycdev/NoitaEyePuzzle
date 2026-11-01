@@ -1,9 +1,11 @@
 # Noita Eye Messages
 
-**Unsolved; no readable Eye text or key recovered.** [Step808](notes/INDEXED_VALIDATOR_REDTEAM_20261101.md) stopped independent validator certification because the permitted metadata lacks recipes or frozen input pins for sixteen required adversarial cases.
+**Unsolved; no readable Eye text or key recovered.** [Marathon43 / step811](notes/MARATHON43_20261101.md) completed two new synthetic structural screens: observable erasure separates a run-local encoder from finite permutation machines, while restricted continuations can conceal a reversible difference.
 
-**INPUT_LIMITED/INCOMPLETE.** All twenty-eight supplied files exist at their expected sizes, but no scientific case, pilot, rebuild or historical comparison ran. An independent design was sealed; historical807 scientific material remains unopened. The full indexed complexity claim remains unverified, and earlier failures and census restrictions stay in force.
+The controls preceded pilot, all48 declared copied-block comparisons were preserved, and an independent rebuild matched2,121,734 bytes. No Eye inputs or recovery credit; natural flatness and modular summaries remain unexplained.
 
-See the [ledger](notes/IDEAS.md), [research map](research-map.html), prior [step805 replication](notes/NATIVE_SEGMENTATION_REDTEAM_20261101.md), and unchanged [98% plus proven-equivalence gate](AGENTS.md).
+[Step808](notes/INDEXED_VALIDATOR_REDTEAM_20261101.md) still needs metadata recipes/pins for16 adversarial cases. Step809 still needs an explicit authorized parameter/provenance boundary. Neither blocked audit was rerun or regraded.
 
-Next: Publish exact adversarial recipes or input pins before a fresh independent certification run.
+See the [ledger](notes/IDEAS.md), [research map](research-map.html), and unchanged [98% plus proven-equivalence gate](AGENTS.md).
+
+Next: Independently check the observable-merger theorem and its source-language exception.
