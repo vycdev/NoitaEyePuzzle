@@ -1,0 +1,290 @@
+{
+  "complete": true,
+  "lawful": 8,
+  "outcomes": [
+    {
+      "control": "baseline",
+      "issues": {},
+      "pass": true,
+      "semantic": true
+    },
+    {
+      "control": "epsilon",
+      "issues": {},
+      "pass": true,
+      "semantic": true
+    },
+    {
+      "control": "null_size",
+      "issues": {},
+      "pass": true,
+      "semantic": true
+    },
+    {
+      "control": "empty_N1",
+      "issues": {},
+      "pass": true,
+      "semantic": true
+    },
+    {
+      "control": "singleton_N2",
+      "issues": {},
+      "pass": true,
+      "semantic": true
+    },
+    {
+      "control": "empty_AeqN",
+      "issues": {},
+      "pass": true,
+      "semantic": true
+    },
+    {
+      "control": "boundary_A1",
+      "issues": {},
+      "pass": true,
+      "semantic": true
+    },
+    {
+      "control": "cap0",
+      "issues": {},
+      "pass": true,
+      "semantic": true
+    },
+    {
+      "control": "illegal_edge",
+      "issues": {
+        "graph_vertex_or_candidate": 1
+      },
+      "pass": true,
+      "semantic": true
+    },
+    {
+      "control": "delete_vertex",
+      "issues": {
+        "graph_vertex_or_candidate": 10,
+        "vertex_domain_size": 1
+      },
+      "pass": true,
+      "semantic": true
+    },
+    {
+      "control": "component",
+      "issues": {
+        "components": 1
+      },
+      "pass": true,
+      "semantic": true
+    },
+    {
+      "control": "endpoint",
+      "issues": {
+        "path_endpoints_or_bound": 1
+      },
+      "pass": true,
+      "semantic": true
+    },
+    {
+      "control": "path_witness",
+      "issues": {
+        "path_transposition": 1
+      },
+      "pass": true,
+      "semantic": true
+    },
+    {
+      "control": "inverse",
+      "issues": {
+        "inverse_implementation": 1,
+        "replay_implementation": 1
+      },
+      "pass": true,
+      "semantic": true
+    },
+    {
+      "control": "omit_row",
+      "issues": {
+        "actual_replay": 1,
+        "bank_injection": 1,
+        "copy_covariance": 1,
+        "decision_or_summary": 1,
+        "inverse_domain_size": 1,
+        "inverse_implementation": 1,
+        "no_doubles": 1,
+        "observer": 1,
+        "physical_domain_size": 1,
+        "physical_rule": 1,
+        "replay_domain_size": 1,
+        "replay_implementation": 1,
+        "source_law": 1,
+        "whole_rule_naming": 1
+      },
+      "pass": true,
+      "semantic": true
+    },
+    {
+      "control": "duplicate_row",
+      "issues": {
+        "decision_or_summary": 1,
+        "inverse_domain_size": 1,
+        "observer": 1,
+        "physical_domain_size": 1,
+        "replay_domain_size": 1
+      },
+      "pass": true,
+      "semantic": true
+    },
+    {
+      "control": "empty_row",
+      "issues": {
+        "decision_or_summary": 1,
+        "observer": 1,
+        "physical_rule": 1,
+        "whole_rule_naming": 1
+      },
+      "pass": true,
+      "semantic": true
+    },
+    {
+      "control": "observer",
+      "issues": {
+        "observer": 1
+      },
+      "pass": true,
+      "semantic": true
+    },
+    {
+      "control": "verdict",
+      "issues": {
+        "decision_or_summary": 1
+      },
+      "pass": true,
+      "semantic": true
+    },
+    {
+      "control": "summary",
+      "issues": {
+        "decision_or_summary": 1
+      },
+      "pass": true,
+      "semantic": true
+    },
+    {
+      "control": "reset_record",
+      "issues": {
+        "decision_or_summary": 1,
+        "observer": 1,
+        "physical_rule": 1,
+        "whole_rule_naming": 1
+      },
+      "pass": true,
+      "semantic": true
+    },
+    {
+      "control": "copy",
+      "issues": {
+        "copy_covariance": 1,
+        "decision_or_summary": 1,
+        "observer": 1,
+        "whole_rule_naming": 1
+      },
+      "pass": true,
+      "semantic": true
+    },
+    {
+      "control": "naming",
+      "issues": {
+        "actual_replay": 1,
+        "common_reset": 1,
+        "copy_covariance": 1,
+        "decision_or_summary": 1,
+        "inverse_implementation": 1,
+        "observer": 1,
+        "physical_rule": 1,
+        "replay_implementation": 1,
+        "source_law": 1,
+        "whole_rule_naming": 1
+      },
+      "pass": true,
+      "semantic": true
+    },
+    {
+      "control": "physical_reset",
+      "issues": {
+        "actual_replay": 18,
+        "physical_rule": 28,
+        "source_law": 24
+      },
+      "pass": true,
+      "semantic": true
+    },
+    {
+      "control": "physical_action",
+      "issues": {
+        "actual_replay": 16,
+        "no_doubles": 4,
+        "physical_rule": 16,
+        "source_law": 6
+      },
+      "pass": true,
+      "semantic": true
+    },
+    {
+      "control": "physical_order",
+      "issues": {
+        "actual_replay": 24,
+        "no_doubles": 6,
+        "physical_rule": 24,
+        "source_law": 24
+      },
+      "pass": true,
+      "semantic": true
+    },
+    {
+      "control": "false_completion",
+      "issues": {
+        "actual_replay": 24,
+        "bank_injection": 24,
+        "components": 1,
+        "copy_covariance": 24,
+        "decision_or_summary": 1,
+        "graph_vertex_or_candidate": 12,
+        "inverse_domain_size": 1,
+        "inverse_implementation": 28,
+        "no_doubles": 16,
+        "observer": 1,
+        "path_domain_size": 1,
+        "path_endpoints_or_bound": 4,
+        "physical_domain_size": 1,
+        "physical_rule": 28,
+        "reason": 1,
+        "replay_domain_size": 1,
+        "replay_implementation": 28,
+        "source_law": 24,
+        "vertex_domain_size": 1,
+        "whole_rule_naming": 14
+      },
+      "pass": true,
+      "semantic": true
+    },
+    {
+      "control": "malformed",
+      "parser_only": true,
+      "pass": true,
+      "semantic": false
+    },
+    {
+      "control": "trailing",
+      "parser_only": true,
+      "pass": true,
+      "semantic": false
+    },
+    {
+      "control": "duplicate_key",
+      "parser_only": true,
+      "pass": true,
+      "semantic": false
+    }
+  ],
+  "parser_only": 3,
+  "semantic_faults": 19
+}

@@ -1,0 +1,106 @@
+{
+  "allowance_charged": {
+    "bytes": 110000000,
+    "coord": 9000000,
+    "cpu": 40,
+    "occ": 110000,
+    "scalar": 11800000
+  },
+  "consumer_accept": true,
+  "end_utc": "2026-11-01T22:52:20.473222Z",
+  "issues": {},
+  "mutant": null,
+  "pass": true,
+  "phases": [
+    "construct_graph",
+    "construct_paths",
+    "construct_physical",
+    "inverse",
+    "replay",
+    "observer",
+    "decision",
+    "serialize_report",
+    "parse_entire_report",
+    "consume_C",
+    "seal"
+  ],
+  "seals": [
+    {
+      "bytes": 410694,
+      "sha256": "f89f5b6c039ed9b6c6e6ccf0d318c6bdad0ccd96e1fd276387d5fc4480ddf97c",
+      "stream": "graph"
+    },
+    {
+      "bytes": 267538,
+      "sha256": "78a70b7cfe9e0d4c87ceae7cd6f70f0e140e880fc284cdc5b30735ff4aa9a7b4",
+      "stream": "paths"
+    },
+    {
+      "bytes": 1836392,
+      "sha256": "24d538eea909ff16a545a6de4f69fa3d199de049cdbb32515e805fddaaab6c1e",
+      "stream": "physical"
+    },
+    {
+      "bytes": 236382,
+      "sha256": "e964c7ccac393af95b824be07aef35a332fb386140d09b29a45e9b6556a7aa00",
+      "stream": "inverse"
+    },
+    {
+      "bytes": 236450,
+      "sha256": "bcaed509c4923b266930413969745f368f4c0a40b41e684c1758b88f91deb4f9",
+      "stream": "replay"
+    },
+    {
+      "bytes": 315232,
+      "sha256": "af92d89fcd02d2088681a592abd5dc984da87df551826df0190540a228d19242",
+      "stream": "observer"
+    },
+    {
+      "bytes": 241,
+      "sha256": "8198d977c55938003607fc1d4866508905223f11c9bad8fc3532e72193b5233c",
+      "stream": "decision"
+    },
+    {
+      "bytes": 3303188,
+      "sha256": "e9ced42b37c071268f5ba7cbce9c22f7865151a580f2ef3972b911c929828990",
+      "stream": "report"
+    },
+    {
+      "bytes": 3303188,
+      "sha256": "e9ced42b37c071268f5ba7cbce9c22f7865151a580f2ef3972b911c929828990",
+      "stream": "parsed"
+    },
+    {
+      "bytes": 329946,
+      "sha256": "464b80457efd359ab909cd4a6611f52b8530312e7c456e82c25a1f81523f4b27",
+      "stream": "C"
+    }
+  ],
+  "side": "B",
+  "stage": "coldB",
+  "start_utc": "2026-11-01T22:52:18.027186Z",
+  "storage_absent": true,
+  "summary": {
+    "candidates": 24324,
+    "components": 8,
+    "edges": 6866,
+    "epsilon": 1140,
+    "events": 11400,
+    "failures": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "legal": 1132,
+    "max_path": 82,
+    "naming_failures": 0,
+    "paths": 1136,
+    "physical": 7980,
+    "rejected": 608,
+    "vertices": 1740
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "allowance_charged": {
+    "bytes": 110000000,
+    "coord": 9000000,
+    "cpu": 40,
+    "occ": 110000,
+    "scalar": 11800000
+  },
+  "consumer_accept": false,
+  "end_utc": "2026-11-01T22:52:27.512864Z",
+  "issues": {
+    "actual_replay": 4560,
+    "no_doubles": 1140,
+    "physical_rule": 4560,
+    "source_law": 2042
+  },
+  "mutant": "M1",
+  "pass": true,
+  "phases": [
+    "construct_graph",
+    "construct_paths",
+    "construct_physical",
+    "inverse",
+    "replay",
+    "observer",
+    "decision",
+    "serialize_report",
+    "parse_entire_report",
+    "consume_C",
+    "seal"
+  ],
+  "seals": [
+    {
+      "bytes": 410694,
+      "sha256": "f89f5b6c039ed9b6c6e6ccf0d318c6bdad0ccd96e1fd276387d5fc4480ddf97c",
+      "stream": "graph"
+    },
+    {
+      "bytes": 267538,
+      "sha256": "78a70b7cfe9e0d4c87ceae7cd6f70f0e140e880fc284cdc5b30735ff4aa9a7b4",
+      "stream": "paths"
+    },
+    {
+      "bytes": 1836370,
+      "sha256": "7db6fc7d390c8523b1120bd9a63636295b056a1fdee6c678f64fda486b96ca8a",
+      "stream": "physical"
+    },
+    {
+      "bytes": 241794,
+      "sha256": "aecdc96400265a77f5d3ba80b641a0a130a4819f147358c7f030eac169771718",
+      "stream": "inverse"
+    },
+    {
+      "bytes": 241846,
+      "sha256": "596c8bcd00e99c0c775c0b19a17de83acd8a7f42b7f121f1d0a00105d51cab91",
+      "stream": "replay"
+    },
+    {
+      "bytes": 327534,
+      "sha256": "70d50365e9cbcb41c09c0b0ef4c6c5c67975120553f1a256e8294fa5c227845a",
+      "stream": "observer"
+    },
+    {
+      "bytes": 253,
+      "sha256": "53c8d5728e18120efec34db5b60ef99ff7b156785c6df70109aedc4491610455",
+      "stream": "decision"
+    },
+    {
+      "bytes": 3326288,
+      "sha256": "31ddc21703019e028a1bcda00be97b26a7644f2762dd690f20a43425b455cba2",
+      "stream": "report"
+    },
+    {
+      "bytes": 3326288,
+      "sha256": "31ddc21703019e028a1bcda00be97b26a7644f2762dd690f20a43425b455cba2",
+      "stream": "parsed"
+    },
+    {
+      "bytes": 342686,
+      "sha256": "c960cc1e324005bd5417790485a6b891649cfd6591d0ae7718192f54632773c9",
+      "stream": "C"
+    }
+  ],
+  "side": "A",
+  "stage": "mutant1",
+  "start_utc": "2026-11-01T22:52:25.441539Z",
+  "storage_absent": true,
+  "summary": {
+    "candidates": 24324,
+    "components": 8,
+    "edges": 6866,
+    "epsilon": 1140,
+    "events": 11400,
+    "failures": [
+      4560,
+      2042,
+      4560,
+      0,
+      1140,
+      0,
+      0
+    ],
+    "legal": 1132,
+    "max_path": 82,
+    "naming_failures": 0,
+    "paths": 1136,
+    "physical": 7980,
+    "rejected": 608,
+    "vertices": 1740
+  }
+}
