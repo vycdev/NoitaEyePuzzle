@@ -1,0 +1,144 @@
+[
+  {
+    "detected": true,
+    "errors": {
+      "neighbor_volume": 20
+    },
+    "expected": "neighbor_volume",
+    "fault": "wrong_neighbor"
+  },
+  {
+    "detected": true,
+    "errors": {
+      "observation_coverage": 4
+    },
+    "expected": "observation_coverage",
+    "fault": "omit_invalid"
+  },
+  {
+    "detected": true,
+    "errors": {
+      "clique_certificate": 4,
+      "pair_coverage": 4,
+      "pair_relation": 32
+    },
+    "expected": "pair_relation",
+    "fault": "false_d3"
+  },
+  {
+    "detected": true,
+    "errors": {
+      "ambiguous_decode": 5,
+      "changed_symbol": 56,
+      "clique_certificate": 67,
+      "clique_partition": 8,
+      "lower_certificate": 4,
+      "observation_coverage": 4,
+      "observation_incidence": 78,
+      "observation_recipe": 61,
+      "packing_arithmetic": 2,
+      "pair_coverage": 4,
+      "pair_relation": 70,
+      "received_incidence": 32,
+      "reset_domain": 4,
+      "upper_arithmetic": 1
+    },
+    "expected": "reset_domain",
+    "fault": "drop_reset"
+  },
+  {
+    "detected": true,
+    "errors": {
+      "clique_partition": 4,
+      "observation_coverage": 2,
+      "packing_arithmetic": 2,
+      "received_incidence": 2,
+      "reset_domain": 2
+    },
+    "expected": "reset_domain",
+    "fault": "drop_empty"
+  },
+  {
+    "detected": true,
+    "errors": {
+      "observation_coverage": 6
+    },
+    "expected": "observation_coverage",
+    "fault": "drop_nochange"
+  },
+  {
+    "detected": true,
+    "errors": {
+      "ambiguous_decode": 99
+    },
+    "expected": "ambiguous_decode",
+    "fault": "accept_ambiguous"
+  },
+  {
+    "detected": true,
+    "errors": {
+      "changed_symbol": 4
+    },
+    "expected": "changed_symbol",
+    "fault": "changed_symbol"
+  },
+  {
+    "detected": true,
+    "errors": {
+      "false_correction": 247,
+      "native_reencryption": 247
+    },
+    "expected": "false_correction",
+    "fault": "false_correction"
+  },
+  {
+    "detected": true,
+    "errors": {
+      "boundary_cost": 1
+    },
+    "expected": "boundary_cost",
+    "fault": "boundary_cost"
+  },
+  {
+    "detected": true,
+    "errors": {
+      "upper_not_achievable": 6
+    },
+    "expected": "upper_not_achievable",
+    "fault": "upper_as_achievable"
+  },
+  {
+    "detected": true,
+    "errors": {
+      "headline": 1
+    },
+    "expected": "headline",
+    "fault": "altered_headline"
+  },
+  {
+    "detected": true,
+    "errors": {
+      "neighbor_volume": 1
+    },
+    "expected": "neighbor_volume",
+    "fault": "altered_report"
+  },
+  {
+    "detected": true,
+    "errors": {
+      "cap_decision": 1
+    },
+    "expected": "cap_decision",
+    "fault": "cap_as_exact"
+  },
+  {
+    "errors": {},
+    "legal": "id",
+    "passed": true
+  },
+  {
+    "errors": {},
+    "legal": "reverse",
+    "passed": true
+  }
+]

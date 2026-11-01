@@ -1,0 +1,889 @@
+{
+  "all_collected": true,
+  "conservative_cpu": 226.722496,
+  "counts": {
+    "graph": 247331,
+    "labels": 3685871,
+    "pairs": 35764,
+    "parser": 312858,
+    "rows": 66406,
+    "transitions": 449884
+  },
+  "extra": {
+    "comparison": [
+      {
+        "bytes": 6352,
+        "equal": true,
+        "file": "wires.json",
+        "sha256": "6d7acfacbc2b5159d3d746e98c24746fd858f14b9af0f314cc6b5fd3bd697e05"
+      },
+      {
+        "bytes": 1482958,
+        "equal": true,
+        "file": "errors.json",
+        "sha256": "a024dbaff0574c8ea1b1b668d0a03ce6515a5f0d6a972cdb99fc876ef41facf0"
+      },
+      {
+        "bytes": 78584,
+        "equal": true,
+        "file": "incidence.json",
+        "sha256": "2307dc1138419240e27fe33c663e9252cf1071c85a151895776f92da4690caf2"
+      },
+      {
+        "bytes": 3747,
+        "equal": true,
+        "file": "certificates.json",
+        "sha256": "1e7baefc3ac7752a6b2af39f3df698555b461b9120c45e645e624077729194ee"
+      },
+      {
+        "bytes": 174,
+        "equal": true,
+        "file": "decision.json",
+        "sha256": "45ef0cfe469ecb906c2fcca8c7ceff44b3bbe84e5d5b7d44d3df29aa422d0923"
+      },
+      {
+        "bytes": 1572417,
+        "equal": true,
+        "file": "FULL_REPORT.md",
+        "sha256": "eb4bb054794b9195cb5fdbb606f6edf4ea8b20a323cab3a3cc017434592b6c59"
+      },
+      {
+        "bytes": 2856,
+        "equal": true,
+        "file": "consumer.json",
+        "sha256": "b1de54111653d1eaebcf3c13cf60630defc7eb9145f60dcf37a9cdc8a737f423"
+      }
+    ],
+    "controls": [
+      {
+        "detected": true,
+        "errors": {
+          "neighbor_volume": 20
+        },
+        "expected": "neighbor_volume",
+        "fault": "wrong_neighbor"
+      },
+      {
+        "detected": true,
+        "errors": {
+          "observation_coverage": 4
+        },
+        "expected": "observation_coverage",
+        "fault": "omit_invalid"
+      },
+      {
+        "detected": true,
+        "errors": {
+          "clique_certificate": 4,
+          "pair_coverage": 4,
+          "pair_relation": 32
+        },
+        "expected": "pair_relation",
+        "fault": "false_d3"
+      },
+      {
+        "detected": true,
+        "errors": {
+          "ambiguous_decode": 5,
+          "changed_symbol": 56,
+          "clique_certificate": 67,
+          "clique_partition": 8,
+          "lower_certificate": 4,
+          "observation_coverage": 4,
+          "observation_incidence": 78,
+          "observation_recipe": 61,
+          "packing_arithmetic": 2,
+          "pair_coverage": 4,
+          "pair_relation": 70,
+          "received_incidence": 32,
+          "reset_domain": 4,
+          "upper_arithmetic": 1
+        },
+        "expected": "reset_domain",
+        "fault": "drop_reset"
+      },
+      {
+        "detected": true,
+        "errors": {
+          "clique_partition": 4,
+          "observation_coverage": 2,
+          "packing_arithmetic": 2,
+          "received_incidence": 2,
+          "reset_domain": 2
+        },
+        "expected": "reset_domain",
+        "fault": "drop_empty"
+      },
+      {
+        "detected": true,
+        "errors": {
+          "observation_coverage": 6
+        },
+        "expected": "observation_coverage",
+        "fault": "drop_nochange"
+      },
+      {
+        "detected": true,
+        "errors": {
+          "ambiguous_decode": 99
+        },
+        "expected": "ambiguous_decode",
+        "fault": "accept_ambiguous"
+      },
+      {
+        "detected": true,
+        "errors": {
+          "changed_symbol": 4
+        },
+        "expected": "changed_symbol",
+        "fault": "changed_symbol"
+      },
+      {
+        "detected": true,
+        "errors": {
+          "false_correction": 247,
+          "native_reencryption": 247
+        },
+        "expected": "false_correction",
+        "fault": "false_correction"
+      },
+      {
+        "detected": true,
+        "errors": {
+          "boundary_cost": 1
+        },
+        "expected": "boundary_cost",
+        "fault": "boundary_cost"
+      },
+      {
+        "detected": true,
+        "errors": {
+          "upper_not_achievable": 6
+        },
+        "expected": "upper_not_achievable",
+        "fault": "upper_as_achievable"
+      },
+      {
+        "detected": true,
+        "errors": {
+          "headline": 1
+        },
+        "expected": "headline",
+        "fault": "altered_headline"
+      },
+      {
+        "detected": true,
+        "errors": {
+          "neighbor_volume": 1
+        },
+        "expected": "neighbor_volume",
+        "fault": "altered_report"
+      },
+      {
+        "detected": true,
+        "errors": {
+          "cap_decision": 1
+        },
+        "expected": "cap_decision",
+        "fault": "cap_as_exact"
+      },
+      {
+        "errors": {},
+        "legal": "id",
+        "passed": true
+      },
+      {
+        "errors": {},
+        "legal": "reverse",
+        "passed": true
+      }
+    ],
+    "summary": {
+      "accepted": true,
+      "errors": {},
+      "native": [
+        {
+          "A": 27,
+          "all_corrected": true,
+          "bad_boundaries": 25,
+          "observations": 6669,
+          "valid_received": 6534
+        },
+        {
+          "A": 30,
+          "all_corrected": true,
+          "bad_boundaries": 28,
+          "observations": 7410,
+          "valid_received": 7260
+        }
+      ],
+      "tiny": [
+        {
+          "F_incidences": 1,
+          "F_lower": 1,
+          "F_upper": 1,
+          "F_zero_pairs": 0,
+          "K_incidences": 1,
+          "K_lower": 1,
+          "K_upper": 1,
+          "K_zero_pairs": 0,
+          "N": 3,
+          "ambient": 1,
+          "distance2_K_nonconfusable": 0,
+          "invalid_ambient": 0,
+          "n": 0,
+          "observations": 1,
+          "pairs": 0,
+          "wires": 1
+        },
+        {
+          "F_incidences": 6,
+          "F_lower": 1,
+          "F_upper": 1,
+          "F_zero_pairs": 0,
+          "K_incidences": 4,
+          "K_lower": 1,
+          "K_upper": 1,
+          "K_zero_pairs": 0,
+          "N": 3,
+          "ambient": 3,
+          "distance2_K_nonconfusable": 0,
+          "invalid_ambient": 1,
+          "n": 1,
+          "observations": 6,
+          "pairs": 1,
+          "wires": 2
+        },
+        {
+          "F_incidences": 20,
+          "F_lower": 1,
+          "F_upper": 1,
+          "F_zero_pairs": 0,
+          "K_incidences": 10,
+          "K_lower": 1,
+          "K_upper": 2,
+          "K_zero_pairs": 1,
+          "N": 3,
+          "ambient": 9,
+          "distance2_K_nonconfusable": 1,
+          "invalid_ambient": 5,
+          "n": 2,
+          "observations": 20,
+          "pairs": 6,
+          "wires": 4
+        },
+        {
+          "F_incidences": 56,
+          "F_lower": 2,
+          "F_upper": 2,
+          "F_zero_pairs": 9,
+          "K_incidences": 24,
+          "K_lower": 2,
+          "K_upper": 3,
+          "K_zero_pairs": 12,
+          "N": 3,
+          "ambient": 27,
+          "distance2_K_nonconfusable": 3,
+          "invalid_ambient": 19,
+          "n": 3,
+          "observations": 56,
+          "pairs": 28,
+          "wires": 8
+        },
+        {
+          "F_incidences": 144,
+          "F_lower": 4,
+          "F_upper": 4,
+          "F_zero_pairs": 66,
+          "K_incidences": 56,
+          "K_lower": 4,
+          "K_upper": 6,
+          "K_zero_pairs": 74,
+          "N": 3,
+          "ambient": 81,
+          "distance2_K_nonconfusable": 8,
+          "invalid_ambient": 65,
+          "n": 4,
+          "observations": 144,
+          "pairs": 120,
+          "wires": 16
+        },
+        {
+          "F_incidences": 352,
+          "F_lower": 6,
+          "F_upper": 8,
+          "F_zero_pairs": 352,
+          "K_incidences": 128,
+          "K_lower": 6,
+          "K_upper": 11,
+          "K_zero_pairs": 372,
+          "N": 3,
+          "ambient": 243,
+          "distance2_K_nonconfusable": 20,
+          "invalid_ambient": 211,
+          "n": 5,
+          "observations": 352,
+          "pairs": 496,
+          "wires": 32
+        },
+        {
+          "F_incidences": 1,
+          "F_lower": 1,
+          "F_upper": 1,
+          "F_zero_pairs": 0,
+          "K_incidences": 1,
+          "K_lower": 1,
+          "K_upper": 1,
+          "K_zero_pairs": 0,
+          "N": 4,
+          "ambient": 1,
+          "distance2_K_nonconfusable": 0,
+          "invalid_ambient": 0,
+          "n": 0,
+          "observations": 1,
+          "pairs": 0,
+          "wires": 1
+        },
+        {
+          "F_incidences": 12,
+          "F_lower": 1,
+          "F_upper": 1,
+          "F_zero_pairs": 0,
+          "K_incidences": 9,
+          "K_lower": 1,
+          "K_upper": 1,
+          "K_zero_pairs": 0,
+          "N": 4,
+          "ambient": 4,
+          "distance2_K_nonconfusable": 0,
+          "invalid_ambient": 1,
+          "n": 1,
+          "observations": 12,
+          "pairs": 3,
+          "wires": 3
+        },
+        {
+          "F_incidences": 63,
+          "F_lower": 1,
+          "F_upper": 1,
+          "F_zero_pairs": 0,
+          "K_incidences": 39,
+          "K_lower": 1,
+          "K_upper": 2,
+          "K_zero_pairs": 3,
+          "N": 4,
+          "ambient": 16,
+          "distance2_K_nonconfusable": 3,
+          "invalid_ambient": 7,
+          "n": 2,
+          "observations": 63,
+          "pairs": 36,
+          "wires": 9
+        },
+        {
+          "F_incidences": 270,
+          "F_lower": 3,
+          "F_upper": 3,
+          "F_zero_pairs": 147,
+          "K_incidences": 153,
+          "K_lower": 3,
+          "K_upper": 5,
+          "K_zero_pairs": 162,
+          "N": 4,
+          "ambient": 64,
+          "distance2_K_nonconfusable": 15,
+          "invalid_ambient": 37,
+          "n": 3,
+          "observations": 270,
+          "pairs": 351,
+          "wires": 27
+        },
+        {
+          "F_incidences": 1053,
+          "F_lower": 8,
+          "F_upper": 9,
+          "F_zero_pairs": 2268,
+          "K_incidences": 567,
+          "K_lower": 8,
+          "K_upper": 13,
+          "K_zero_pairs": 2331,
+          "N": 4,
+          "ambient": 256,
+          "distance2_K_nonconfusable": 63,
+          "invalid_ambient": 175,
+          "n": 4,
+          "observations": 1053,
+          "pairs": 3240,
+          "wires": 81
+        }
+      ],
+      "witnesses": {}
+    }
+  },
+  "launches": [
+    {
+      "args": [
+        "run",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/no_double_error_correction_bounds_20261101/generated/control_wrong_neighbor",
+        "A",
+        "control",
+        "id",
+        "wrong_neighbor"
+      ],
+      "attempts": [
+        {
+          "attempt": 0,
+          "collected": true,
+          "cpu": 0.15308699999999995,
+          "end_utc": "2026-11-01T16:39:16.001352+00:00",
+          "exit": 0,
+          "pid": 66189,
+          "start_utc": "2026-11-01T16:39:15.818818+00:00"
+        }
+      ],
+      "start_utc": "2026-11-01T16:39:15.818784+00:00",
+      "tag": "control_wrong_neighbor"
+    },
+    {
+      "args": [
+        "run",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/no_double_error_correction_bounds_20261101/generated/control_omit_invalid",
+        "A",
+        "control",
+        "id",
+        "omit_invalid"
+      ],
+      "attempts": [
+        {
+          "attempt": 0,
+          "collected": true,
+          "cpu": 0.140887,
+          "end_utc": "2026-11-01T16:39:16.292063+00:00",
+          "exit": 0,
+          "pid": 66190,
+          "start_utc": "2026-11-01T16:39:16.002972+00:00"
+        }
+      ],
+      "start_utc": "2026-11-01T16:39:16.002958+00:00",
+      "tag": "control_omit_invalid"
+    },
+    {
+      "args": [
+        "run",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/no_double_error_correction_bounds_20261101/generated/control_false_d3",
+        "A",
+        "control",
+        "id",
+        "false_d3"
+      ],
+      "attempts": [
+        {
+          "attempt": 0,
+          "collected": true,
+          "cpu": 0.15697799999999995,
+          "end_utc": "2026-11-01T16:39:16.476264+00:00",
+          "exit": 0,
+          "pid": 66191,
+          "start_utc": "2026-11-01T16:39:16.293772+00:00"
+        }
+      ],
+      "start_utc": "2026-11-01T16:39:16.293765+00:00",
+      "tag": "control_false_d3"
+    },
+    {
+      "args": [
+        "run",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/no_double_error_correction_bounds_20261101/generated/control_drop_reset",
+        "A",
+        "control",
+        "id",
+        "drop_reset"
+      ],
+      "attempts": [
+        {
+          "attempt": 0,
+          "collected": true,
+          "cpu": 0.12717999999999996,
+          "end_utc": "2026-11-01T16:39:16.633492+00:00",
+          "exit": 0,
+          "pid": 66195,
+          "start_utc": "2026-11-01T16:39:16.478955+00:00"
+        }
+      ],
+      "start_utc": "2026-11-01T16:39:16.478938+00:00",
+      "tag": "control_drop_reset"
+    },
+    {
+      "args": [
+        "run",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/no_double_error_correction_bounds_20261101/generated/control_drop_empty",
+        "A",
+        "control",
+        "id",
+        "drop_empty"
+      ],
+      "attempts": [
+        {
+          "attempt": 0,
+          "collected": true,
+          "cpu": 0.13958499999999996,
+          "end_utc": "2026-11-01T16:39:16.929739+00:00",
+          "exit": 0,
+          "pid": 66196,
+          "start_utc": "2026-11-01T16:39:16.635164+00:00"
+        }
+      ],
+      "start_utc": "2026-11-01T16:39:16.635151+00:00",
+      "tag": "control_drop_empty"
+    },
+    {
+      "args": [
+        "run",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/no_double_error_correction_bounds_20261101/generated/control_drop_nochange",
+        "A",
+        "control",
+        "id",
+        "drop_nochange"
+      ],
+      "attempts": [
+        {
+          "attempt": 0,
+          "collected": true,
+          "cpu": 0.15205800000000003,
+          "end_utc": "2026-11-01T16:39:17.291024+00:00",
+          "exit": 0,
+          "pid": 66197,
+          "start_utc": "2026-11-01T16:39:16.931437+00:00"
+        }
+      ],
+      "start_utc": "2026-11-01T16:39:16.931425+00:00",
+      "tag": "control_drop_nochange"
+    },
+    {
+      "args": [
+        "run",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/no_double_error_correction_bounds_20261101/generated/control_accept_ambiguous",
+        "A",
+        "control",
+        "id",
+        "accept_ambiguous"
+      ],
+      "attempts": [
+        {
+          "attempt": 0,
+          "collected": true,
+          "cpu": 0.13943399999999995,
+          "end_utc": "2026-11-01T16:39:17.559829+00:00",
+          "exit": 0,
+          "pid": 66199,
+          "start_utc": "2026-11-01T16:39:17.292972+00:00"
+        }
+      ],
+      "start_utc": "2026-11-01T16:39:17.292965+00:00",
+      "tag": "control_accept_ambiguous"
+    },
+    {
+      "args": [
+        "run",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/no_double_error_correction_bounds_20261101/generated/control_changed_symbol",
+        "A",
+        "control",
+        "id",
+        "changed_symbol"
+      ],
+      "attempts": [
+        {
+          "attempt": 0,
+          "collected": true,
+          "cpu": 0.12312699999999999,
+          "end_utc": "2026-11-01T16:39:17.745106+00:00",
+          "exit": 0,
+          "pid": 66201,
+          "start_utc": "2026-11-01T16:39:17.561870+00:00"
+        }
+      ],
+      "start_utc": "2026-11-01T16:39:17.561859+00:00",
+      "tag": "control_changed_symbol"
+    },
+    {
+      "args": [
+        "run",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/no_double_error_correction_bounds_20261101/generated/control_false_correction",
+        "A",
+        "native_control",
+        "id",
+        "false_correction"
+      ],
+      "attempts": [
+        {
+          "attempt": 0,
+          "collected": true,
+          "cpu": 0.15154500000000004,
+          "end_utc": "2026-11-01T16:39:18.080800+00:00",
+          "exit": 0,
+          "pid": 66203,
+          "start_utc": "2026-11-01T16:39:17.747259+00:00"
+        }
+      ],
+      "start_utc": "2026-11-01T16:39:17.747253+00:00",
+      "tag": "control_false_correction"
+    },
+    {
+      "args": [
+        "run",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/no_double_error_correction_bounds_20261101/generated/control_boundary_cost",
+        "A",
+        "native_control",
+        "id",
+        "boundary_cost"
+      ],
+      "attempts": [
+        {
+          "attempt": 0,
+          "collected": true,
+          "cpu": 0.11519000000000013,
+          "end_utc": "2026-11-01T16:39:18.240325+00:00",
+          "exit": 0,
+          "pid": 66204,
+          "start_utc": "2026-11-01T16:39:18.084183+00:00"
+        }
+      ],
+      "start_utc": "2026-11-01T16:39:18.084171+00:00",
+      "tag": "control_boundary_cost"
+    },
+    {
+      "args": [
+        "run",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/no_double_error_correction_bounds_20261101/generated/control_upper_as_achievable",
+        "A",
+        "control",
+        "id",
+        "upper_as_achievable"
+      ],
+      "attempts": [
+        {
+          "attempt": 0,
+          "collected": true,
+          "cpu": 0.14464299999999986,
+          "end_utc": "2026-11-01T16:39:18.431400+00:00",
+          "exit": 0,
+          "pid": 66206,
+          "start_utc": "2026-11-01T16:39:18.241364+00:00"
+        }
+      ],
+      "start_utc": "2026-11-01T16:39:18.241357+00:00",
+      "tag": "control_upper_as_achievable"
+    },
+    {
+      "args": [
+        "run",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/no_double_error_correction_bounds_20261101/generated/control_altered_headline",
+        "A",
+        "control",
+        "id",
+        "altered_headline"
+      ],
+      "attempts": [
+        {
+          "attempt": 0,
+          "collected": true,
+          "cpu": 0.1639029999999999,
+          "end_utc": "2026-11-01T16:39:18.756777+00:00",
+          "exit": 0,
+          "pid": 66207,
+          "start_utc": "2026-11-01T16:39:18.433369+00:00"
+        }
+      ],
+      "start_utc": "2026-11-01T16:39:18.433359+00:00",
+      "tag": "control_altered_headline"
+    },
+    {
+      "args": [
+        "run",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/no_double_error_correction_bounds_20261101/generated/control_altered_report",
+        "A",
+        "control",
+        "id",
+        "altered_report"
+      ],
+      "attempts": [
+        {
+          "attempt": 0,
+          "collected": true,
+          "cpu": 0.14383499999999994,
+          "end_utc": "2026-11-01T16:39:18.931807+00:00",
+          "exit": 0,
+          "pid": 66208,
+          "start_utc": "2026-11-01T16:39:18.758059+00:00"
+        }
+      ],
+      "start_utc": "2026-11-01T16:39:18.758048+00:00",
+      "tag": "control_altered_report"
+    },
+    {
+      "args": [
+        "run",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/no_double_error_correction_bounds_20261101/generated/control_cap_as_exact",
+        "A",
+        "control",
+        "id",
+        "cap_as_exact"
+      ],
+      "attempts": [
+        {
+          "attempt": 0,
+          "collected": true,
+          "cpu": 0.141864,
+          "end_utc": "2026-11-01T16:39:19.269740+00:00",
+          "exit": 0,
+          "pid": 66209,
+          "start_utc": "2026-11-01T16:39:18.933708+00:00"
+        }
+      ],
+      "start_utc": "2026-11-01T16:39:18.933698+00:00",
+      "tag": "control_cap_as_exact"
+    },
+    {
+      "args": [
+        "run",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/no_double_error_correction_bounds_20261101/generated/legal_id",
+        "A",
+        "control",
+        "id",
+        "none"
+      ],
+      "attempts": [
+        {
+          "attempt": 0,
+          "collected": true,
+          "cpu": 0.15311799999999964,
+          "end_utc": "2026-11-01T16:39:19.459124+00:00",
+          "exit": 0,
+          "pid": 66210,
+          "start_utc": "2026-11-01T16:39:19.271771+00:00"
+        }
+      ],
+      "start_utc": "2026-11-01T16:39:19.271756+00:00",
+      "tag": "legal_id"
+    },
+    {
+      "args": [
+        "run",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/no_double_error_correction_bounds_20261101/generated/legal_reverse",
+        "A",
+        "control",
+        "reverse",
+        "none"
+      ],
+      "attempts": [
+        {
+          "attempt": 0,
+          "collected": true,
+          "cpu": 0.14856599999999975,
+          "end_utc": "2026-11-01T16:39:19.757379+00:00",
+          "exit": 0,
+          "pid": 66211,
+          "start_utc": "2026-11-01T16:39:19.460805+00:00"
+        }
+      ],
+      "start_utc": "2026-11-01T16:39:19.460798+00:00",
+      "tag": "legal_reverse"
+    },
+    {
+      "args": [
+        "run",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/no_double_error_correction_bounds_20261101/generated/pilot_A",
+        "A",
+        "full",
+        "id",
+        "none"
+      ],
+      "attempts": [
+        {
+          "attempt": 0,
+          "collected": true,
+          "cpu": 1.034612,
+          "end_utc": "2026-11-01T16:39:20.894757+00:00",
+          "exit": 0,
+          "pid": 66212,
+          "start_utc": "2026-11-01T16:39:19.765602+00:00"
+        }
+      ],
+      "start_utc": "2026-11-01T16:39:19.765590+00:00",
+      "tag": "pilot_A"
+    },
+    {
+      "args": [
+        "run",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/no_double_error_correction_bounds_20261101/generated/pilot_B",
+        "B",
+        "full",
+        "id",
+        "none"
+      ],
+      "attempts": [
+        {
+          "attempt": 0,
+          "collected": true,
+          "cpu": 1.1593239999999998,
+          "end_utc": "2026-11-01T16:39:22.276655+00:00",
+          "exit": 0,
+          "pid": 66215,
+          "start_utc": "2026-11-01T16:39:20.896244+00:00"
+        }
+      ],
+      "start_utc": "2026-11-01T16:39:20.896236+00:00",
+      "tag": "pilot_B"
+    },
+    {
+      "args": [
+        "run",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/no_double_error_correction_bounds_20261101/generated/main_A",
+        "A",
+        "full",
+        "id",
+        "none"
+      ],
+      "attempts": [
+        {
+          "attempt": 0,
+          "collected": true,
+          "cpu": 1.0853580000000003,
+          "end_utc": "2026-11-01T16:39:23.525603+00:00",
+          "exit": 0,
+          "pid": 66216,
+          "start_utc": "2026-11-01T16:39:22.294358+00:00"
+        }
+      ],
+      "start_utc": "2026-11-01T16:39:22.294345+00:00",
+      "tag": "main_A"
+    },
+    {
+      "args": [
+        "run",
+        "/Users/vycdev/code/NoitaEyePuzzle-lane3/results/no_double_error_correction_bounds_20261101/generated/main_B",
+        "B",
+        "full",
+        "id",
+        "none"
+      ],
+      "attempts": [
+        {
+          "attempt": 0,
+          "collected": true,
+          "cpu": 1.0764479999999992,
+          "end_utc": "2026-11-01T16:39:24.813728+00:00",
+          "exit": 0,
+          "pid": 66217,
+          "start_utc": "2026-11-01T16:39:23.527150+00:00"
+        }
+      ],
+      "start_utc": "2026-11-01T16:39:23.527140+00:00",
+      "tag": "main_B"
+    }
+  ],
+  "owned_handles": 20,
+  "stage": "COMPLETE",
+  "supervised_cpu": 6.722488,
+  "utc": "2026-11-01T16:39:24.824964+00:00"
+}
