@@ -1,0 +1,208 @@
+{
+  "all_consumer_stages_before_enumeration": true,
+  "labels_rehearsed": 6,
+  "mutants_rejected": [
+    "false_lower_set",
+    "false_upper_set",
+    "iid_to_seeded_label",
+    "iid_prior_promotion",
+    "coverage_gap_overlap",
+    "wrong_stride",
+    "empty_pool",
+    "empty_pool_symbolic",
+    "singleton_pool",
+    "singleton_pool_symbolic",
+    "overlapping_pools",
+    "overlapping_pools_symbolic",
+    "out_of_domain_pool",
+    "out_of_domain_pool_symbolic",
+    "rejection_resets_state",
+    "wrong_23_word_alignment",
+    "wrong_25_word_alignment",
+    "rendered_number_mutant",
+    "carried_state_mutant"
+  ],
+  "passed": true,
+  "required_late_controls": 0,
+  "rows": [
+    {
+      "cap": 3,
+      "counts": {
+        "fail": 32,
+        "success": 0,
+        "unknown": 0
+      },
+      "name": "zero",
+      "validation": {
+        "actual_success": 0,
+        "covered": 32,
+        "unknown": 0
+      }
+    },
+    {
+      "cap": 3,
+      "counts": {
+        "fail": 0,
+        "success": 32,
+        "unknown": 0
+      },
+      "name": "full",
+      "validation": {
+        "actual_success": 32,
+        "covered": 32,
+        "unknown": 0
+      }
+    },
+    {
+      "cap": 1,
+      "counts": {
+        "fail": 24,
+        "success": 8,
+        "unknown": 0
+      },
+      "name": "singleton",
+      "validation": {
+        "actual_success": 8,
+        "covered": 32,
+        "unknown": 0
+      }
+    },
+    {
+      "cap": 4,
+      "counts": {
+        "fail": 0,
+        "success": 32,
+        "unknown": 0
+      },
+      "name": "rare_escape",
+      "validation": {
+        "actual_success": 32,
+        "covered": 32,
+        "unknown": 0
+      }
+    },
+    {
+      "cap": 4,
+      "counts": {
+        "fail": 0,
+        "success": 32,
+        "unknown": 0
+      },
+      "name": "repeated_stride_class",
+      "validation": {
+        "actual_success": 32,
+        "covered": 32,
+        "unknown": 0
+      }
+    },
+    {
+      "cap": 7,
+      "counts": {
+        "fail": 0,
+        "success": 32,
+        "unknown": 0
+      },
+      "name": "cap_wraparound",
+      "validation": {
+        "actual_success": 32,
+        "covered": 32,
+        "unknown": 0
+      }
+    },
+    {
+      "cap": 1,
+      "counts": {
+        "fail": 16,
+        "success": 16,
+        "unknown": 0
+      },
+      "name": "correlated_disjoint",
+      "validation": {
+        "actual_success": 16,
+        "covered": 32,
+        "unknown": 0
+      }
+    },
+    {
+      "cap": 1,
+      "counts": {
+        "fail": 32,
+        "success": 0,
+        "unknown": 0
+      },
+      "name": "correlated_repeated",
+      "validation": {
+        "actual_success": 0,
+        "covered": 32,
+        "unknown": 0
+      }
+    },
+    {
+      "denominator": 4,
+      "disjoint_success": 16,
+      "iid_wrong": 8,
+      "marginal_numerators": [
+        2,
+        2
+      ],
+      "name": "same_marginals_different_joint",
+      "repeated_success": 0
+    },
+    {
+      "counts": {
+        "fail": 16,
+        "success": 15,
+        "unknown": 1
+      },
+      "name": "partial_unknown"
+    },
+    {
+      "endpoint": 3,
+      "name": "physical_rare_escape",
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "fixed_hash_controls": 4,
+      "fixed_word_controls": 6,
+      "name": "native_arithmetic_only",
+      "proposal_queries": 0
+    }
+  ],
+  "stats": {
+    "comparisons": 256,
+    "intersections": 596
+  }
+}
