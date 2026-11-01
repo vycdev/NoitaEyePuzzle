@@ -86,3 +86,16 @@ physical pair-law credit,835QUALIFIED_PARTIAL/full-pilot faultsNOT_RUN,838failed
 pilot/no main/no cadence.837 independent success/cadence837,nextdue842; this is
 an extension and earns no cadence. Rest EOF after this absent a conclusion-changing
 consumer; rank>=5unstarted follow-ups in delivery.
+
+## Pre-pilot reseal, explicit retained exception
+
+See PREPARATION.md: the POST faulty constructor has no compatible-deck cover at
+one length and the initial reporter raised before semantic consumer. It earns
+NO physical credit. Explicit no-cover reporting and consumer rejection are
+Git-resealed before pilot; repeated affected POST route uses new storage.
+The four already-complete feasible control streams are unchanged and retained.
+Additional failed partial attempt is charged as a full26th catalogue:94796rows,
+5700000labels,260000transitions,21000000graph/pair ops,867360DP edges,
+88000000parser bytes,12000000comparison bytes. No main without the newly complete
+POST control and remaining required controls, cold pilot and factor2 forecast.
+Original freeze/raw commit/source blobs and original failed attempt are preserved.

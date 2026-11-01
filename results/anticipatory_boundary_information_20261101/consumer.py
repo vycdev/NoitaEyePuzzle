@@ -120,6 +120,12 @@ def check(report,object_bytes,decision_bytes):
         masks=[sum(1<<i for i,cs in enumerate(true_compat) if j in cs) for j in range(120)]
         if s['deck_masks']!=masks: err('deck_masks',length)
         cover=s['cover_indices']; k=s['optimum_states']; corrected_optima.append(k)
+        if k is None:
+            # Faulty physical laws can have no compatible deck. Finish all source
+            # semantics above, then reject this law without treating it as exact E.
+            if s['worst_case_bits'] is not None or cover or s['assignment']!=[-1]*m or s['lower_certificate'] or s['expected']!=dict(no_compatible_cover=True): err('malformed_infeasible_cover',length)
+            err('infeasible_physical_cover',length)
+            continue
         if k!=len(cover) or k<1: err('false_optimum',length)
         union=0
         for j in cover:

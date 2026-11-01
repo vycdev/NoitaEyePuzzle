@@ -8,6 +8,7 @@ def save(name,obj): (ROOT/name).write_bytes(encoded(obj))
 def read(name): return json.loads((ROOT/name).read_bytes())
 def main():
     freeze=read('FREEZE.json'); controls=read('CONTROLS.json'); pilot=read('PILOT.json'); comparison=read('MAIN_COMPARE.json'); auth=read('MAIN_AUTHORIZATION.json')
+    reseal=read('RESEAL.json')
     assert controls['passed'] and pilot['passed'] and comparison['equal'] and auth['passed']
     obj=read('generated/main_A/OBJECT.json'); decision=read('generated/main_A/DECISION.json')
     events=[json.loads(x) for x in (ROOT/'CHECKPOINTS.jsonl').read_text().splitlines()]
@@ -82,7 +83,9 @@ N5 disjoint cages, inverse and re-encryption are newly proved, not assumed from8
 
 Original pre-outcome Git seal **{freeze['original_freeze_id']}** at
 {freeze['original_freeze_UTC']}; [FREEZE](../results/anticipatory_boundary_information_20261101/FREEZE.json)
-preserves its raw commit and source blobs/UTC through rebases. Start16:25:24UTC;
+preserves its raw commit and source blobs/UTC through rebases. Pre-pilot repair
+reseal **{reseal['original_freeze_id']}** at {reseal['original_freeze_UTC']} is separately
+pinned. Start16:25:24UTC;
 proof/interface and code seal precede17:10:24UTC. Every stage has a clock-before
 and checkpoint-after receipt. No post-pilot scientific changes or smaller domain.
 
@@ -113,14 +116,20 @@ consumer uses dictionary physical states and exhaustively verifies lower
 certificates without optimizing. One author, shared mathematics, schema, DP and
 renderer limit independence; this is not a blinded or human-independent study.
 
-No failed required control, pilot or rebuild, no startup stall/relaunch and no
-post-pilot repair. Conservative inclusive CPU charge is
+One pre-pilot POST constructor failed on an absent cover and earned ZERO physical
+credit; explicit no-cover reporting was repaired and Git-resealed, then the
+affected control repeated in new storage. Four complete unaffected feasible
+routes were retained. An initial pre-pin artifact check also stopped at its
+missing-receipt guard; the failed attempts remain in checkpoints/stdout/stderr.
+No failed pilot or rebuild, startup stall/relaunch or post-pilot repair.
+Conservative inclusive CPU charge is
 {runtime['conservative_inclusive_CPU_seconds']}seconds, including180seconds preparation/
 Git/delivery allowance and a20second finalizer/artifact/Git reserve. Structural
-inclusive bounds:91150 physical/source occurrences,5500000 emitted/checked labels,
-250000 transitions,20000000 graph/pair operations,834000 DP mask edges,
-85000000 parser bytes and12000000 comparison bytes. These are bounds, not claimed
+inclusive bounds:94796 physical/source occurrences,5700000 emitted/checked labels,
+260000 transitions,21000000 graph/pair operations,867360 DP mask edges,
+88000000 parser bytes and12000000 comparison bytes. These are bounds, not claimed
 exact observed totals.25 complete catalogues include all controls, pilot and main;
+the additional failed partial constructor is charged as a full26th catalogue.
 [receipts](../results/anticipatory_boundary_information_20261101/RUNTIME.json) and
 [checkpoints](../results/anticipatory_boundary_information_20261101/CHECKPOINTS.jsonl)
 retain owned-child collection and timings. SIGINT forwarding/collection was
@@ -165,8 +174,8 @@ The fixed immediate-PRE deck interface has exact compatible-deck constraints and
 |---|---|---|---|
 |2026-11-01 / Tier1 /840 /Take1026 /new1032 /837-U1|Price anticipatory initial-deck advice under fixed sequential PRE interface.|Exact N5/A2 advice optima L0..3: {decision['optima']}; all1800trials/catalogue. [Report](../ANTICIPATORY_BOUNDARY_INFORMATION_20261101.md).|FINITE_INTERFACE_COMPLETE / ALIAS_SCOPED; canonical support is not a lower bound.|
 |2026-11-01 /840-proof|Per-source queried slots and partial bijections determine compatible decks.|Joint compatibility iff pairwise, so exact deck-cover optimum equals incompatibility chromatic number. Native83/A27,30 family20/21/22 forces3states/2bits; upper414bits.|Arbitrary causal immediate-output prefix bound survives memory; buffering permits zero advice. No key bits or latency optimality.|
-|2026-11-01 /840-controls|Controls must reach parsed full production reports.|14/14fault rejects,5/5legal passes; full pilot A/B plus2physical mutants; {comparison['compared_bytes']}sealed bytes equal main/rebuild.|One author/shared schema+DP+renderer; interface/integrity distinct from3physical faults. No failures/repairs or null-sensitivity credit for naming/nochange.|
-|2026-11-01 /840-runtime|Inclusive scientific/delivery caps and preservation.|ConservativeCPU {runtime['conservative_inclusive_CPU_seconds']}<600;91150rows/5500000labels bounds. SIGINT rehearsal and all own children collected; no stalls/relaunches.|No Eye text/input, natural likelihood, family/actualbits/recovery credit. Owner98%+equivalence unused.|
+|2026-11-01 /840-controls|Controls must reach parsed full production reports.|14/14fault rejects,5/5legal passes; full pilot A/B plus2physical mutants; {comparison['compared_bytes']}sealed bytes equal main/rebuild.|Initial POST no-cover constructor exception retained/no credit, prepilot repair/reseal and affected-route repeat. One author/shared schema+DP+renderer; naming/nochange no null credit.|
+|2026-11-01 /840-runtime|Inclusive scientific/delivery caps and preservation.|ConservativeCPU {runtime['conservative_inclusive_CPU_seconds']}<600;94796rows/5700000labels bounds. SIGINT rehearsal and all own children collected; no stalls/relaunches.|Pre-pin artifact guard failure retained; no failed pilot/rebuild or postpilot repair. No Eye input/text or recovery credit. Owner98%+equivalence unused.|
 |2026-11-01 /840-admin|Preserve historical scope and rest EOF.|835partial/full-pilot faultsNOT_RUN;837independent success,cadence837,nextdue842;838failedpilot/no main/no cadence;810/822/823/824/827/829/834 qualifications unchanged.|No cadence by840title. Six follow-ups ranked, none started. EOF REST absent conclusion-changing consumer.|
 '''
     (REPO/'notes/pending/step840_IDEAS_ROWS.md').write_text(pending)

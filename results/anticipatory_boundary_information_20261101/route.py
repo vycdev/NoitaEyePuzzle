@@ -45,6 +45,12 @@ def entropy_cost(assignment,k):
 def summarize(rows,decks,length):
     masks=[sum((1<<i) for i,r in enumerate(rows) if j in r['compatible']) for j in range(len(decks))]
     k,cover=optimum(masks,len(rows))
+    if cover is None:
+        support=sorted({tuple(r['canonical']) for r in rows})
+        return dict(length=length,source_count=len(rows),trial_count=len(rows)*len(decks),
+                    canonical_support=[list(d) for d in support],canonical_count=len(support),
+                    deck_masks=masks,optimum_states=None,worst_case_bits=None,cover_indices=[],
+                    assignment=[-1]*len(rows),lower_certificate=[],expected=dict(no_compatible_cover=True))
     assignment=[next(i for i,j in enumerate(cover) if j in r['compatible']) for r in rows]
     support=sorted({tuple(r['canonical']) for r in rows})
     return dict(length=length,source_count=len(rows),trial_count=len(rows)*len(decks),

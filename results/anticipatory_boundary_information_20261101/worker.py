@@ -47,10 +47,10 @@ def precheck():
     words_count=sum(2**l for l in range(4)); emitted=120*sum(l*2**l for l in range(4))
     out=dict(no_transduction=True,sources=words_count,initial_decks=math.factorial(5),
              trials_per_catalogue=words_count*120,candidate_emitted_labels=emitted,
-             catalogues=25,physical_source_occurrences_bound=25*(2*1800+2*15+2*8),
-             label_operations_bound=25*200000+500000,transition_bound=250000,
-             graph_pair_operations_bound=20000000,DP_mask_edges_bound=25*120*278,
-             parser_bytes_bound=85000000,comparison_bytes_bound=12000000,
+             catalogues=25,additional_failed_partial_catalogue_charge=1,physical_source_occurrences_bound=26*(2*1800+2*15+2*8),
+             label_operations_bound=26*200000+500000,transition_bound=260000,
+             graph_pair_operations_bound=21000000,DP_mask_edges_bound=26*120*278,
+             parser_bytes_bound=88000000,comparison_bytes_bound=12000000,
              CPU_cap=600,preparation_delivery_CPU_allowance=180,launch_tail_CPU=2,
              N5_no_doubles_proved=True,proof='PROOF.md',source_domain_frozen=True)
     save(ROOT/'PRECHECK.json',out)
@@ -60,8 +60,14 @@ def precheck():
 
 def controls():
     results={}
-    for engine in ('A','B'): results['lawful_'+engine]=run('controls/lawful_'+engine,engine)
-    for fault in FAULTS: results[fault]=run('controls/'+fault,'A',fault)
+    for engine in ('A','B'):
+        # These complete sealed routes predate the isolated infeasible-cover fix;
+        # their feasible branch and byte streams are unchanged, not rerun/overwritten.
+        results['lawful_'+engine]=json.loads((ROOT/'generated/controls'/('lawful_'+engine)/'RECEIPT.json').read_bytes())
+    for fault in FAULTS:
+        if fault in ('canonical_lower','fixed_D0'):
+            results[fault]=json.loads((ROOT/'generated/controls'/fault/'RECEIPT.json').read_bytes())
+        else: results[fault]=run('controls/'+('post_repair1' if fault=='post' else fault),'A',fault)
     for companion in ('conjugacy','unused','nochange'): results[companion]=run('controls/'+companion,'A','none',companion)
     equality=compare('controls/lawful_A','controls/lawful_B')
     legal=('lawful_A','lawful_B','conjugacy','unused','nochange')
@@ -87,12 +93,13 @@ def pilot_gate():
 
 def main():
     action=sys.argv[1]
-    if action not in ('precheck','pin'):
-        freeze=json.loads((ROOT/'FREEZE.json').read_bytes())
+    if action not in ('precheck','pin','reseal'):
+        freeze=json.loads((ROOT/('RESEAL.json' if (ROOT/'RESEAL.json').exists() else 'FREEZE.json')).read_bytes())
         for name,record in freeze['sources'].items(): assert digest((ROOT/name).read_bytes())==record['sha256'],'frozen source changed'
     if action=='precheck': precheck()
-    elif action=='pin':
-        assert not (ROOT/'FREEZE.json').exists()
+    elif action in ('pin','reseal'):
+        target='FREEZE.json' if action=='pin' else 'RESEAL.json'
+        assert not (ROOT/target).exists()
         commit=sys.argv[2]; repo=ROOT.parents[1]
         def git(*args): return subprocess.check_output(['git','-c','maintenance.auto=false','-c','gc.auto=0',*args],cwd=repo)
         sources={}
@@ -102,7 +109,7 @@ def main():
         out=dict(original_freeze_id=commit,original_freeze_UTC=git('show','-s','--format=%cI',commit).decode().strip(),
                  original_raw_commit=git('cat-file','commit',commit).decode(),sources=sources,
                  pinned_utc=datetime.datetime.now(datetime.timezone.utc).isoformat())
-        save(ROOT/'FREEZE.json',out); print(json.dumps(out),flush=True)
+        save(ROOT/target,out); print(json.dumps(out),flush=True)
     elif action=='interrupt_child':
         def stop(signum,frame): print('OWN_INTERRUPT_COLLECTABLE',flush=True); raise SystemExit(0)
         signal.signal(signal.SIGINT,stop); print('INTERRUPT_READY',flush=True); signal.pause()

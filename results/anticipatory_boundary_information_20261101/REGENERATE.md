@@ -22,3 +22,12 @@ literal source/deck domain or retroactively repair any historical task.
 full Markdown report duplicate the complete semantic data. SEAL.json in each
 folder hashes all four streams before any A/B comparison. FREEZE preserves the
 original Git UTC/raw commit/source blobs, independent of rebased commit IDs.
+
+For the retained pre-pilot repair history: first execute original6ed0adfe source,
+pin, interrupt and controls; controls deliberately retains the original POST
+constructor failure after four complete routes. Keep that storage and ORIGINAL
+FREEZE.json, then check out the repair reseal's exact blobs, precheck, reseal
+REPAIR_COMMIT_ID and controls. It reuses only those four complete unaffected
+feasible streams and repeats POST in post_repair1, then completes the remaining
+controls. Continue pilot/main as above. RESEAL.json never replaces FREEZE.json.
+No second execution of a complete catalogue is hidden in these instructions.
