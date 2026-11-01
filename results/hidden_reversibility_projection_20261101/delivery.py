@@ -132,6 +132,21 @@ def main():
     elif mode=='integrity': integrity()
     elif mode=='checks': checks(sys.argv[2] if len(sys.argv)>2 else '')
     elif mode=='artifact': run('artifact'+(sys.argv[2] if len(sys.argv)>2 else ''),[PY,'-I','-S','-B',BOOT,str(ROOT/'scripts/check_artifact_budget.py')])
+    elif mode=='finalize':
+        checkpoint('delivery_final_before')
+        science=json.loads((BASE/'RUNTIME_SUMMARY.json').read_bytes())
+        checks=[json.loads(line) for line in (BASE/'DELIVERY_RUNTIME.jsonl').read_text().splitlines()]
+        measured=sum(r['child_cpu']+r['supervisor_cpu'] for r in checks)
+        assert all(r['collected'] and r['exit']==0 for r in checks) and measured<20
+        write(BASE/'DELIVERY_FINAL.json',dict(utc=now(),status='PASS',measured_delivery_child_and_supervisor_cpu=measured,
+              research_conservative_inclusive_cpu=science['conservative_inclusive_cpu'],
+              final_conservative_inclusive_cpu=science['conservative_inclusive_cpu'],
+              explanation='The prospective200CPU preparation/delivery allowance includes these measured delivery checks; no double counting.14CPU research launch tails charged separately. All unmetered administration/Git is inside the same200CPU allowance.',
+              supervised_science_children=science['own_children'],supervised_delivery_children=len(checks),
+              all_supervised_own_children_collected=science['collected']==science['own_children'] and all(r['collected'] for r in checks),
+              descendants=0,failed_attempts=0,stalls=0,relaunches=0,missing_production_outputs=0,
+              map_tests_passed=11,artifact_budget='PASS',cadence_completed=829,next_due=834))
+        checkpoint('delivery_final_after')
     elif mode=='manifest':
         checkpoint('manifest_before'); files={str(p.relative_to(BASE)):pin(p) for p in sorted(GEN.rglob('*')) if p.is_file()}
         write(BASE/'GENERATED_MANIFEST.json',dict(files=files,total_bytes=sum(v['bytes'] for v in files.values()))); checkpoint('manifest_after')

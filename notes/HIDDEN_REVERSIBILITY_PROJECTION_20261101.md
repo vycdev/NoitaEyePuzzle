@@ -155,8 +155,11 @@ and byte bounds include those routes, with CPU as the actual resource gate.
 The research supervisor measured **7.484240CPU seconds**, with14seconds of launch
 tails and a conservative200CPU preparation/delivery allowance: **221.484240
 inclusive charged CPU seconds**. Delivery-only measured checks are also reported
-in DELIVERY_CHECKS.json and remain within that200second allowance. The final
-summary and manifest record full costs and hashes; bulk stays ignored.
+in DELIVERY_CHECKS.json and DELIVERY_FINAL.json and remain within that200second
+allowance: **1.920179CPU seconds** for map build,11/11 map tests and the measured
+staged artifact check. Their **3/3 own children were collected**, for10/10 supervised
+science/delivery handles in total. The final summary and manifest record full
+costs and hashes; bulk stays ignored.
 
 **7/7 scientific own children collected**, including the own-handle signal
 forwarding rehearsal (SIGTERM forwarded, expected exit23). Science workers create
@@ -210,3 +213,7 @@ All six remain **UNBUILT**. None was started. The best next task is rank1.
 Normal map build/tests, staged artifact budget, freeze-integrity checks, final
 commit/rebase/push receipts and exact reproduction instructions accompany the
 [compact receipts](../results/hidden_reversibility_projection_20261101/REPRODUCE.md).
+Delivery had one repeated-path staging error and an expected concurrent push
+rejection; the remaining receipts were retained and explicitly committed before
+rebase/retry. These administrative events are recorded in DELIVERY_GIT_NOTE.json;
+they caused no scientific rerun, output loss or change to the original freeze.
