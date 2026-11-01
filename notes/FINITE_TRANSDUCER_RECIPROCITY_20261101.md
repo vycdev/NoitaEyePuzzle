@@ -194,6 +194,12 @@ are changed. No shared IDEAS/README/map/AGENTS edit or map build occurred.
 Compact receipts/source pins are committed; bulk remains ignored with exact
 size/hash manifest and [regeneration commands](../results/finite_transducer_reciprocity_20261101/REPRODUCE.md).
 Delivery/rebase lineage and checks are recorded beside the original freeze pins.
+The first push was rejected on origin's advance to24d3f9c6. A clean rebase maps
+original freeze624892a0 tobef7f9ee and original delivery4a5d2b22 to20627c42;
+all scientific blobs and original UTC/raw commit objects remain unchanged.
+Frozen-byte verification, complete generated-manifest/count audit, staged
+artifact budget and whitespace checks pass. Only administrative upstream Git
+metadata was inspected; no848/849scientific file or result became an input.
 
 Scope overlap was checked in IDEAS/map, including IM15-GI and step833's
 joint-source/key reversal note. Static inverse-paired actions and time-reversed
