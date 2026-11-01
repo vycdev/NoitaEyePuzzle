@@ -120,6 +120,27 @@ def integrity():
     write(BASE/'DELIVERY_INTEGRITY.json',dict(utc=now(),status='PASS',freezes=checks,input_pins_unchanged=True,bootstrap_unchanged=True))
     checkpoint('delivery_integrity_after')
 
+def fold_after_rebase():
+    checkpoint('post_rebase_ready_fold_before'); handoffs=[]; records=[]
+    for p in sorted((ROOT/'notes/pending').glob('*_IDEAS_ROWS.md')):
+        raw=p.read_text(); records.append(dict(path=str(p.relative_to(ROOT)),**pin(p)))
+        text=raw.replace('(../../results/','(../results/').replace('(../UNKNOWN_CARRY_FRAME_COMPLETION_20261101.md)','(UNKNOWN_CARRY_FRAME_COMPLETION_20261101.md)')
+        handoffs.append('### Additional ready handoff folded after step830 delivery rebase: '+p.name+'\n\n'+text.strip()+'\n')
+    if records:
+        ledger=ROOT/'notes/IDEAS.md'; text=ledger.read_text(); marker='## Earlier daily summary — November 1, 2026, step827'
+        assert text.count(marker)==1
+        text=text.replace(marker,'\n'.join(handoffs)+'\n\n'+marker,1); ledger.write_text(text)
+        for record in records: (ROOT/record['path']).unlink()
+        readme=ROOT/'README.md'; text=readme.read_text().replace('See the [ledger]', 'Ready 831/832 handoffs arrived during the delivery rebase and were also folded administratively; no experiment was replayed and no dependency was introduced.\n\nSee the [ledger]'); readme.write_text(text)
+        path=ROOT/'data/research-map.json'; data=json.loads(path.read_text())
+        data['history'].insert(0,dict(date='2026-11-01',summary='Step830 delivery rebase to origin e07bd4e5 brought ready831/832handoffs, folded administratively without waiting or replay.831EXACT_COMPLETION_COMPLETE unknown-carry sums retains supplied phase/global naming/frame coverage, shared828local primitives and no probability/recovery claim.832CENTRALIZER_AND_COPY_WITNESS_COMPLETE supplies3403native pair witnesses, disproving universal copied-word isomorphism only for its fixed construction, not accidental copies/natural-source frequency. Their original one-author/shared-primitive limitations, runtime/control scopes and alpha42..52 remain unchanged.830original freeze83532730 now253b888b has all scientific source pins unchanged; raw original ID/UTC/source blobs retained. No Eye input, family-weight change, new Tier2 node or gate use; cadence completed829/next834 unchanged.'))
+        path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+    write(BASE/'LEDGER_FOLD_AFTER_REBASE.json',dict(utc=now(),administrative_only=True,no_wait_or_replay=True,handoffs=records))
+    write(BASE/'REBASE_RECEIPT.json',dict(utc=now(),origin_before='45012fc9',origin_after='e07bd4e5',
+          commits=[dict(original='83532730d39aea7c10dbe6bf9b08529e82729e31',rebased='253b888b'),dict(original='93302993',rebased='50df3021'),dict(original='9352c3bc',rebased='2e7503f0')],
+          original_freeze_source_pins_unchanged=True,raw_original_commit_preserved='FROZEN_COMMIT_ORIGINAL.txt',scientific_reruns=0))
+    checkpoint('post_rebase_ready_fold_after')
+
 def checks(suffix=''):
     records=[]
     records.append(run('map_build'+suffix,[PY,'-I','-S','-B',BOOT,str(ROOT/'scripts/build_research_map.py')]))
@@ -129,22 +150,24 @@ def checks(suffix=''):
 def main():
     mode=sys.argv[1]
     if mode=='ledgers': ledgers()
+    elif mode=='fold-after-rebase': fold_after_rebase()
     elif mode=='integrity': integrity()
     elif mode=='checks': checks(sys.argv[2] if len(sys.argv)>2 else '')
     elif mode=='artifact': run('artifact'+(sys.argv[2] if len(sys.argv)>2 else ''),[PY,'-I','-S','-B',BOOT,str(ROOT/'scripts/check_artifact_budget.py')])
     elif mode=='finalize':
         checkpoint('delivery_final_before')
         science=json.loads((BASE/'RUNTIME_SUMMARY.json').read_bytes())
-        checks=[json.loads(line) for line in (BASE/'DELIVERY_RUNTIME.jsonl').read_text().splitlines()]
-        measured=sum(r['child_cpu']+r['supervisor_cpu'] for r in checks)
-        assert all(r['collected'] and r['exit']==0 for r in checks) and measured<20
+        check_records=[json.loads(line) for line in (BASE/'DELIVERY_RUNTIME.jsonl').read_text().splitlines()]
+        measured=sum(r['child_cpu']+r['supervisor_cpu'] for r in check_records)
+        assert all(r['collected'] and r['exit']==0 for r in check_records) and measured<20
         write(BASE/'DELIVERY_FINAL.json',dict(utc=now(),status='PASS',measured_delivery_child_and_supervisor_cpu=measured,
               research_conservative_inclusive_cpu=science['conservative_inclusive_cpu'],
               final_conservative_inclusive_cpu=science['conservative_inclusive_cpu'],
               explanation='The prospective200CPU preparation/delivery allowance includes these measured delivery checks; no double counting.14CPU research launch tails charged separately. All unmetered administration/Git is inside the same200CPU allowance.',
-              supervised_science_children=science['own_children'],supervised_delivery_children=len(checks),
-              all_supervised_own_children_collected=science['collected']==science['own_children'] and all(r['collected'] for r in checks),
-              descendants=0,failed_attempts=0,stalls=0,relaunches=0,missing_production_outputs=0,
+              supervised_science_children=science['own_children'],supervised_delivery_children=len(check_records),
+              all_supervised_own_children_collected=science['collected']==science['own_children'] and all(r['collected'] for r in check_records),
+              descendants=0,scientific_failed_attempts=0,delivery_wrapper_failures=1,delivery_staging_errors=1,push_rejections=1,
+              stalls=0,relaunches=0,missing_production_outputs=0,
               map_tests_passed=11,artifact_budget='PASS',cadence_completed=829,next_due=834))
         checkpoint('delivery_final_after')
     elif mode=='manifest':

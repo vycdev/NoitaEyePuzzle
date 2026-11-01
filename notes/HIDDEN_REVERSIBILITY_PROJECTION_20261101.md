@@ -157,9 +157,11 @@ tails and a conservative200CPU preparation/delivery allowance: **221.484240
 inclusive charged CPU seconds**. Delivery-only measured checks are also reported
 in DELIVERY_CHECKS.json and DELIVERY_FINAL.json and remain within that200second
 allowance: **1.920179CPU seconds** for map build,11/11 map tests and the measured
-staged artifact check. Their **3/3 own children were collected**, for10/10 supervised
-science/delivery handles in total. The final summary and manifest record full
-costs and hashes; bulk stays ignored.
+staged artifact check in the first delivery pass. These **3/3 own children were
+collected**; the later administrative rebase checks and final total are recorded
+in DELIVERY_RUNTIME.jsonl and DELIVERY_FINAL.json. All supervised science/delivery
+handles were collected. The final summary and manifest record full costs and
+hashes; bulk stays ignored.
 
 **7/7 scientific own children collected**, including the own-handle signal
 forwarding rehearsal (SIGTERM forwarded, expected exit23). Science workers create
@@ -217,3 +219,11 @@ Delivery had one repeated-path staging error and an expected concurrent push
 rejection; the remaining receipts were retained and explicitly committed before
 rebase/retry. These administrative events are recorded in DELIVERY_GIT_NOTE.json;
 they caused no scientific rerun, output loss or change to the original freeze.
+The delivery rebase also brought ready831/832 handoffs. They were folded
+administratively without waiting or replay; their scientific scopes are preserved
+verbatim in the ledger. Original freeze83532730 rebased to253b888b with all ten
+frozen source pins unchanged, and the original raw commit/UTC remains preserved.
+A later delivery-wrapper name-shadowing error occurred before a check child was
+created. Its source/error is retained in DELIVERY_WRAPPER_FAILURE.json and
+generated/delivery_failed_shadow.py; the administrative wrapper was corrected and
+only map checks were repeated. No frozen scientific source or outcome changed.

@@ -81,6 +81,39 @@ prefix-key compression (fixed depth/iid key law);6 adaptive source queries
 NEXT: Prove the hidden detailed-balance projection obstruction with explicit state-emission and stationarity assumption controls on synthetic chains.
 
 
+### Additional ready handoff folded after step830 delivery rebase: step831_IDEAS_ROWS.md
+
+Step831 removed the supplied-entering-state assumption by summing exact frame transfers over shared carry paths, while keeping phase, global naming and frame coverage supplied. The full synthetic scope, four native recipes, all12 fault controls and independent empty-storage rebuild passed; no readable Eye text appeared and no Eye input or recovery gate was used.
+
+|ID / tier|Question|Result and exact scope|Evidence / limits|
+|---|---|---|---|
+|1010 /828-U1 /831 /Tier1|Can cropped PF completions be counted without supplying every entering coordinate?|EXACT_COMPLETION_COMPLETE;583 literal crop groups,10453 tiny anchor queries/catalogue (6661 positive/3792 zero),8 invalid fixtures,4 native two-frame recipes; four complete catalogues byte-identical.|Native empty free83*2^826, fixed0/final1 exact integer in report, full rank0/rank0 free-initial44, repeated-slot0;249 native local calls/catalogue. 88573 inclusive physical queries;154.858948 conservative inclusive CPU seconds. [Report](UNKNOWN_CARRY_FRAME_COMPLETION_20261101.md).|
+|831 controls /Tier1|Does the final consumer detect lost carry correlation and count multiplicity?|12/12 faults detected before pilot; actual N3 correlated count6 versus wrong marginal16; broken carry5, doubled initial12, unused-rank0→1; legal translation/naming NO_CHANGE.|Separate global forward/suffix DPs explicitly share828 local primitives; independent tiny physical rank-tuple oracle, native closed identity and physical rank checks. No probability, Eye-family/bit/gate credit;822/826/828 historical scopes preserved. results/unknown_carry_frame_completion_20261101/|
+
+NEXT: Derive the minimum outer-anchor information needed for a unique retained-rank tuple in fixed-phase cropped PF wires, with independent tiny certificates.
+
+### Additional ready handoff folded after step830 delivery rebase: step832_IDEAS_ROWS.md
+
+# Step832 lane3 Tier1 handoff
+
+Every distinct entering-state pair in the unchanged native27/30 menus has a legal copied-word counterexample using only literal1 and14; all3,403 witnesses re-encrypt, the longest has152 letters, and the independent sealed rebuild agrees. This disproves universal copy-isomorphism for that construction while leaving accidental copied passages and their natural-source frequency open; no Eye input or readable Eye text appeared.
+
+|Step / Tier|Question / method|Result / exact scope|
+|---|---|---|
+|832-proof /1|Separate global intertwiner, pair-dependent all-word transport and one-word fitted naming; prove prime anchor simplification and bounded witness.|CENTRALIZER_AND_COPY_WITNESS_COMPLETE. Common centralizer lies in anchor rotations; for prime83 a nonshift F14 leaves identity only. Legal word1^(83+q)14 has length<=166 and different equality partitions for every distinct pair. Composite proper subgroups, shift-only transport, reachability/full-output/source hypotheses retained.|
+|832-native /1|Unchanged27/30 menus, all83 rotations for each plus{1,14}; all3403 unordered state pairs once, shared witnesses reused.|3403/3403 witnesses,0 universal distinct-state transport, max length152; both menus collision-free and each centralizer{identity}. No arbitrary word/group search or Eye inference.|
+|832-small /1|(p,N)=(7,5),(11,7),(13,11), all b2..p-1, all anchor rotations and state pairs.|25 menus/209 rotations/844 pairs:544 witnesses and300 all-word transport pairs;14 nonshift/11 shift menus. Six menus have11 local-decoder collision records, tagged transport controls rather than legal text alphabets.|
+|832-controls /1|Frozen complete production/report/parser/independent consumer fault chain before pilot.|10/10 isolated faults rejected;2 legal naming/shift companions and2 baseline routes pass. Universal-promotion/disagreement/cap controls are theorem-interface/integrity sensitivity; virtual-start insertion detected by emitted-length invariant.|
+|832-pilot-rebuild /1|Eight frozen native pairs, both cold observers; complete map/rotation builds, finite witness check; two empty full reconstructions sealed before primary opened.|Pilot2 false transport claims refuted,569.497512 factor2inclusive CPU forecast<600. Four catalogue builds;4247 full-domain pairs/3947 witnesses/300 transport pairs,700630 labels/catalogue. All4470337 semantic/report/decision/consumer bytes identical.0 repairs/failures/caps/stalls/relaunches.|
+|832-runtime-scope /1|One serial worker; absolute unchanged754 bootstrap, alarms cleared, local temp/cache, own-handle forwarding/collection; compact manifests and source preservation.|2845968 conservatively charged labels,<=66000 inclusive rows,196.170894 conservative inclusive CPU including180 preparation/delivery and10 remaining delivery reserve. All10 supervised handles collected; no scientific worker helpers. Source freeze e52134f28de914365cffea14e9a8c95f367c8160. No Eye access/text, recovered bits, odds movement, flatness/mod101 explanation or recovery-gate credit. Naming413.90bits remains; alpha42..52 UNKNOWN and827's frozen1494/1188 prose error preserved.|
+
+Evidence: notes/FIRST_RETURN_COPY_TRANSPORT_20261101.md and results/first_return_copy_transport_20261101/. Shared ledgers/map/README/AGENTS untouched; no830/831 dependency, bucket/alpha optimization, source-language erasure or interval-law continuation.
+
+Ranked unbuilt, none started:1 fixed-word prefix-action criterion;2 composite centralizer subgroup classification;3 minimum witness-length bounds from commutator support;4 concise partition-disagreement certificates;5 menu/naming/reset description cost;6 unchanged-menu first-return delay bounds.
+
+NEXT: Derive exact equality-partition preservation conditions for an arbitrary fixed word from its action-prefix maps, without source sampling or Eye input.
+
+
 ## Earlier daily summary — November 1, 2026, step827
 
 We explained why different arithmetic steps can produce the same visible result after hidden positions are skipped.
