@@ -75,6 +75,9 @@ def physical_consumer(object_, d, text, other, depth):
     bounds=None
     try:bounds=other.check(native,object_['certificate'])
     except (AssertionError,ValueError,KeyError,IndexError,TypeError):errors.append('certificate')
+    # A failed graph authentication is the root failure. Candidate errors derived
+    # from that unauthenticated graph do not become a separate scientific verdict.
+    if 'arithmetic_or_graph' in errors:errors=['arithmetic_or_graph']
     premises=object_['premises']
     if premises!={'reset':0,'arbitrary_words':True,'supplied_names':True,'recovered_key':False}:
         errors.append('premises')
@@ -142,6 +145,7 @@ def full_route(cert, observer='A', depth=1, fault=None):
     try:lo,hi=module.check(c,proposal)
     except (AssertionError,ValueError,KeyError,IndexError,TypeError):
         errors.append('certificate');lo=hi=0
+    if 'arithmetic_or_graph' in errors:errors=['arithmetic_or_graph']
     if premises!=dict(reset=0,arbitrary_words=True,supplied_names=True,recovered_key=False):errors.append('premises')
     errors=sorted(set(errors))
     tiny=[module.exhaustive(t) for t in domains[:2]]

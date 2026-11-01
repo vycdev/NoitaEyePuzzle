@@ -51,7 +51,7 @@ def worker(stage):
     if stage=='freeze':
         write(HERE/'SOURCE_SEAL.json',dict(utc=utc(),start=START.isoformat(),
               files={name:pin(HERE/name) for name in FREEZE_FILES},
-              scientific_execution=False,prior_access='explanatory notes and literal domains only'))
+              scientific_execution=False,prior_access=('explanatory notes, literals, untrusted compact candidate and retained pre-pilot controls' if (HERE/'CANDIDATE_INPUT.json').exists() else 'explanatory notes and literal domains only')))
     elif stage=='rehearsal':
         signal.signal(signal.SIGTERM,lambda signum,frame:sys.exit(23))
         print('REHEARSAL_READY',flush=True)
