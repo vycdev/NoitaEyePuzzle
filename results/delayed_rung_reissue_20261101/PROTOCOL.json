@@ -1,0 +1,409 @@
+{
+  "a": 4,
+  "automatic_family_movement": 0,
+  "bank": "uniform independent bank plus cyclic origin for I; fixed rail for R",
+  "comparison": "R4",
+  "d": 3,
+  "does_not_preserve": [
+    "label histogram",
+    "label coverage",
+    "within-body repeats",
+    "same-clock post-opening matches",
+    "long repeats",
+    "cipher dynamics"
+  ],
+  "first_class": "legal key, full re-encryption and positive exact source likelihood, plant or rival",
+  "full_budget_wall_seconds": 3600,
+  "k": 2,
+  "labels": [
+    "FAILED_CONTROL",
+    "CONTROL_ORDER_MISSED",
+    "INCOMPLETE",
+    "INSTRUMENT_WEAK",
+    "ROUTE",
+    "WALL",
+    "MIDDLE"
+  ],
+  "main_cap_inclusive_cpu": 180,
+  "main_n": 8,
+  "main_namespace": 795100000,
+  "n": 11,
+  "no_retries": true,
+  "null_cap_inclusive_cpu": 30,
+  "null_channel": "uniform labels at trie edges, distinct sibling labels, parent label excluded; no generation rejection",
+  "null_n": 4,
+  "null_namespace": 795200000,
+  "params": {
+    "I": {
+      "a": 4,
+      "block_length": 1,
+      "c": 0.015673386,
+      "cell": "I4",
+      "d": 3,
+      "f": 5,
+      "forks": [
+        [
+          1,
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            [
+              3
+            ],
+            [
+              4,
+              6,
+              7,
+              8
+            ],
+            [
+              5
+            ]
+          ]
+        ],
+        [
+          3,
+          [
+            4,
+            6,
+            7,
+            8
+          ],
+          [
+            [
+              4
+            ],
+            [
+              6,
+              7,
+              8
+            ]
+          ]
+        ],
+        [
+          4,
+          [
+            6,
+            7,
+            8
+          ],
+          [
+            [
+              6
+            ],
+            [
+              7
+            ],
+            [
+              8
+            ]
+          ]
+        ],
+        [
+          5,
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ]
+        ]
+      ],
+      "k": 2,
+      "law": "I",
+      "lengths": [
+        13,
+        14,
+        16,
+        13,
+        18,
+        16,
+        16,
+        16,
+        15
+      ],
+      "m": 2,
+      "motif_max": 4,
+      "motif_min": 3,
+      "motif_offsets": [
+        4,
+        5
+      ],
+      "n": 11,
+      "prefix": [
+        5,
+        5,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        5,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4
+      ]
+    },
+    "R": {
+      "a": 4,
+      "block_length": 1,
+      "c": 0.015673386,
+      "cell": "R4",
+      "d": 3,
+      "f": 5,
+      "forks": [
+        [
+          1,
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            [
+              3
+            ],
+            [
+              4,
+              6,
+              7,
+              8
+            ],
+            [
+              5
+            ]
+          ]
+        ],
+        [
+          3,
+          [
+            4,
+            6,
+            7,
+            8
+          ],
+          [
+            [
+              4
+            ],
+            [
+              6,
+              7,
+              8
+            ]
+          ]
+        ],
+        [
+          4,
+          [
+            6,
+            7,
+            8
+          ],
+          [
+            [
+              6
+            ],
+            [
+              7
+            ],
+            [
+              8
+            ]
+          ]
+        ],
+        [
+          5,
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ]
+        ]
+      ],
+      "k": 2,
+      "law": "R",
+      "lengths": [
+        13,
+        14,
+        16,
+        13,
+        18,
+        16,
+        16,
+        16,
+        15
+      ],
+      "m": 2,
+      "motif_max": 4,
+      "motif_min": 3,
+      "motif_offsets": [
+        4,
+        5
+      ],
+      "n": 11,
+      "prefix": [
+        5,
+        5,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        5,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4
+      ]
+    }
+  },
+  "pilot_namespace": 795050000,
+  "pilot_supplied_cap": 60,
+  "pilot_unknown_cap": 180,
+  "preserves": [
+    "body lengths",
+    "complete shared-opening tree",
+    "zero adjacent doubles"
+  ],
+  "primary": "I4",
+  "recovery_credit": 0,
+  "source": "unchanged753 exact rational source and existing source rejection only"
+}

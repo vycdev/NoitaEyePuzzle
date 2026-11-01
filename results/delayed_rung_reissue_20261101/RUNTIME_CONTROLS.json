@@ -1,0 +1,179 @@
+{
+  "child": {
+    "child_pid": 85550,
+    "child_returncode": 0,
+    "descendants_collected": true,
+    "mode": "child",
+    "pid": 85549
+  },
+  "clock": {
+    "awake_seconds": 254.144497,
+    "own_cpu": 0.207572,
+    "remaining": 10545.855503,
+    "stage": "stage1_runtime_checkpoint",
+    "utc": "2026-11-01T04:24:18.144497+00:00"
+  },
+  "grandchild": {
+    "child_pid": null,
+    "child_returncode": null,
+    "descendants_collected": true,
+    "mode": "grandchild",
+    "pid": 85550
+  },
+  "no_process_lookup": true,
+  "no_uncollected_descendants": true,
+  "pass_": true,
+  "tests": [
+    {
+      "receipts": [
+        {
+          "collected": true,
+          "cpu_error": false,
+          "cpu_seconds": 0.164989,
+          "forwarded_signal": 0,
+          "mach_denom": 3,
+          "mach_numer": 125,
+          "pid": 85540,
+          "sampled_cpu_seconds": -1,
+          "startup_stall": false,
+          "status": 0,
+          "wall_capped": false,
+          "wall_seconds": 0.471137958
+        }
+      ],
+      "returncode": 0,
+      "stdout_tail": "795_BOOT_ENTRY\n795_LIFECYCLE_ENTRY\n",
+      "tag": "control_normal",
+      "wall": 0.48677320778369904,
+      "watcher_collected": true,
+      "watcher_pid": 85539
+    },
+    {
+      "receipts": [
+        {
+          "collected": true,
+          "cpu_error": false,
+          "cpu_seconds": 0.156483,
+          "forwarded_signal": 0,
+          "mach_denom": 3,
+          "mach_numer": 125,
+          "pid": 85542,
+          "sampled_cpu_seconds": -1,
+          "startup_stall": false,
+          "status": 256,
+          "wall_capped": false,
+          "wall_seconds": 0.458689209
+        }
+      ],
+      "returncode": 1,
+      "stdout_tail": "795_BOOT_ENTRY\n795_LIFECYCLE_ENTRY\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"results/key_selected_return_20261031/boot754.py\", line 10, in <module>\n    runpy.run_path(sys.argv[0],run_name='__main__')\n  File \"<frozen runpy>\", line 287, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/Users/vycdev/code/NoitaEyePuzzle-lane2/results/delayed_rung_reissue_20261101/lifecycle795.py\", line 9, in <module>\n    elif mode=='error':raise RuntimeError('intentional own child error')\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: intentional own child error\n",
+      "tag": "control_error",
+      "wall": 0.474134000018239,
+      "watcher_collected": true,
+      "watcher_pid": 85541
+    },
+    {
+      "receipts": [
+        {
+          "collected": true,
+          "cpu_error": false,
+          "cpu_seconds": 0.469612,
+          "forwarded_signal": 0,
+          "mach_denom": 3,
+          "mach_numer": 125,
+          "pid": 85544,
+          "sampled_cpu_seconds": -1,
+          "startup_stall": false,
+          "status": 0,
+          "wall_capped": false,
+          "wall_seconds": 0.772655375
+        }
+      ],
+      "returncode": 0,
+      "stdout_tail": "795_BOOT_ENTRY\n795_LIFECYCLE_ENTRY\n",
+      "tag": "control_units",
+      "wall": 0.789688125019893,
+      "watcher_collected": true,
+      "watcher_pid": 85543
+    },
+    {
+      "receipts": [
+        {
+          "collected": true,
+          "cpu_error": false,
+          "cpu_seconds": 0.401821,
+          "forwarded_signal": 0,
+          "mach_denom": 3,
+          "mach_numer": 125,
+          "pid": 85546,
+          "sampled_cpu_seconds": -1,
+          "startup_stall": false,
+          "status": 27,
+          "wall_capped": false,
+          "wall_seconds": 0.668197875
+        }
+      ],
+      "returncode": 155,
+      "stdout_tail": "795_BOOT_ENTRY\n795_LIFECYCLE_ENTRY\n",
+      "tag": "control_expiry",
+      "wall": 0.6841218331828713,
+      "watcher_collected": true,
+      "watcher_pid": 85545
+    },
+    {
+      "receipts": [
+        {
+          "collected": true,
+          "cpu_error": false,
+          "cpu_seconds": 0.49536,
+          "forwarded_signal": 15,
+          "mach_denom": 3,
+          "mach_numer": 125,
+          "pid": 85548,
+          "sampled_cpu_seconds": -1,
+          "startup_stall": false,
+          "status": 0,
+          "wall_capped": false,
+          "wall_seconds": 1.406220292
+        }
+      ],
+      "returncode": 0,
+      "stdout_tail": "795_BOOT_ENTRY\n795_LIFECYCLE_ENTRY\n795_LIFECYCLE_ENTRY\n795_LIFECYCLE_ENTRY\n",
+      "tag": "control_interrupt",
+      "wall": 1.4219093748833984,
+      "watcher_collected": true,
+      "watcher_pid": 85547
+    },
+    {
+      "receipts": [
+        {
+          "collected": true,
+          "cpu_error": false,
+          "cpu_seconds": 0.138142,
+          "forwarded_signal": 0,
+          "mach_denom": 3,
+          "mach_numer": 125,
+          "pid": 85552,
+          "sampled_cpu_seconds": 0.138143083333,
+          "startup_stall": true,
+          "status": 9,
+          "wall_capped": false,
+          "wall_seconds": 90.076949125
+        }
+      ],
+      "returncode": 95,
+      "stdout_tail": "795_BOOT_ENTRY\n795_LIFECYCLE_ENTRY\n",
+      "tag": "control_stall",
+      "wall": 90.09440299984999,
+      "watcher_collected": true,
+      "watcher_pid": 85551
+    }
+  ],
+  "tree": {
+    "child_pid": 85549,
+    "child_returncode": 0,
+    "descendants_collected": true,
+    "mode": "tree",
+    "pid": 85548
+  }
+}

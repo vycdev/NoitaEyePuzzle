@@ -1,0 +1,11 @@
+[
+  {
+    "stage": "independent delivery validation, after all outputs sealed",
+    "type": "validator representation comparator only",
+    "issue": "features() returns histogram pairs as tuples in memory; JSON serialization returns pairs as lists. Direct Python container equality rejected them despite identical canonical JSON numbers and objects.",
+    "resolution": "Compare canonical JSON object hashes for the regenerated feature dictionary. Do not edit the frozen generator, any scientific library, source/key/solver/cap setting, result, sealed output or finalizer. Re-run delivery validation, with original search output seals unchanged.",
+    "scientific_values_changed": false,
+    "fresh_search_repeated": false,
+    "required_pre_pilot_control_added": false
+  }
+]
