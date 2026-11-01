@@ -19083,4 +19083,3 @@ An independent synthetic audit verifies162 conflict edges,4,788 absent pairs and
 Ranked unbuilt, start none: (1) arithmetic conflict-pair characterization; (2) restricted-source reset reachability; (3) menu/naming/reset description cost; (4) certified-submenu delay bounds; (5) supplied-coordinate copied-word transport; (6) componentwise sharper bound retaining capped UNKNOWN.
 
 NEXT: Prove an arithmetic characterization of conflicting step pairs for the frozen p101, S0..82 rule.
-

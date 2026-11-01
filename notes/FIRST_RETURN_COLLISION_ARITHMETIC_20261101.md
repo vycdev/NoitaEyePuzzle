@@ -225,3 +225,21 @@ Ranked unbuilt ideas, none started:
 
 NEXT: Prove a divisor/interval formula for endpoint-bucket multiplicities on
 this fixed consecutive-set model, without another alphabet search.
+
+## Final delivery receipt
+
+The complete semantic certificate OBJECT.json is239518bytes; its report2312,
+consumer146and decision164bytes, totaling242140. All12/12supervised children
+were wait4-collected, including the expected interruption; measured supervised
+CPU4.062463seconds. With the210second preparation/direct-delivery allowance
+and measured snapshot overhead, conservative inclusive CPU was214.553502seconds
+at13:10:21Z, below600. Final receipts may conservatively update snapshot overhead.
+No helper remains. Map build passed231nodes/7routes/67scoped exclusions,
+all11normal map tests passed, and the staged artifact check passed. One delivery
+whitespace warning (extra ledger EOF blank) was trimmed, with no scientific
+change. Ready825rows were folded and deleted with a size/hash receipt.
+
+Original freeze85e6de96 and scientific delivery3018c3d1 were pushed successfully
+without rebase; PUBLICATION/FREEZE_PROVENANCE preserve exact IDs and source blobs.
+No frozen scientific source changed after pilot. The retained scalar error and
+all earlier failure/NOT_RUN scopes remain visible.

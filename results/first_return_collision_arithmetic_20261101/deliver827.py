@@ -61,7 +61,7 @@ No readable Eye text appeared, the alphabet bound remains 42 to 52, and the earl
         folds.append(dict(path=str(pending.relative_to(R.ROOT)),**R.pin(pending),
                           scientific_replay=False,link_adjustment='remove one parent level after moving from pending to notes'))
         pending.unlink()
-    target.write_text(text)
+    target.write_text(text.rstrip()+'\n')
     R.write(R.HERE/'FOLD_RECEIPT.json',dict(utc=R.utc(),folds=folds,administrative_only=True))
     readme=R.ROOT/'README.md'
     old=readme.read_text(); body=old[old.index('[Step819]'):]
@@ -112,6 +112,46 @@ def snapshot():
              ignored_files={str(p.relative_to(R.HERE)):R.pin(p) for p in sorted(R.GEN.rglob('*')) if p.is_file()},
              historical_paths_unchanged=json.loads((R.HERE/'HISTORICAL_COMPARISON.json').read_text())['inputs']))
 
+def closeout():
+    R.checkpoint('closeout','before')
+    ledger_path=R.ROOT/'notes/IDEAS.md'
+    ledger_path.write_text(ledger_path.read_text().rstrip()+'\n')
+    checks_path=R.HERE/'DELIVERY_CHECKS.json'
+    checks=json.loads(checks_path.read_text())
+    checks['delivery_whitespace_warning']='Initial git diff --check flagged one extra ledger EOF blank; trimmed in closeout, no scientific change.'
+    checks['direct_delivery_commands']='All returned/collected by executor; supervised child receipts are separately complete.'
+    R.write(checks_path,checks)
+    R.write(R.HERE/'PUBLICATION.json',dict(utc=R.utc(),original_freeze=FREEZE,
+             scientific_delivery_commit=git('rev-parse','HEAD'),origin_main_after_push=git('rev-parse','origin/main'),
+             initial_push='PASS',rebase_needed=False,frozen_sources_unchanged=True,
+             status='COLLISION_CHARACTERIZATION_COMPLETE for valid theorem/formulas; false frozen decimal not certified'))
+    note=R.ROOT/'notes/FIRST_RETURN_COLLISION_ARITHMETIC_20261101.md'
+    text=note.read_text()
+    marker='## Final delivery receipt\n'
+    assert marker not in text
+    text+='''
+## Final delivery receipt
+
+The complete semantic certificate OBJECT.json is239518bytes; its report2312,
+consumer146and decision164bytes, totaling242140. All12/12supervised children
+were wait4-collected, including the expected interruption; measured supervised
+CPU4.062463seconds. With the210second preparation/direct-delivery allowance
+and measured snapshot overhead, conservative inclusive CPU was214.553502seconds
+at13:10:21Z, below600. Final receipts may conservatively update snapshot overhead.
+No helper remains. Map build passed231nodes/7routes/67scoped exclusions,
+all11normal map tests passed, and the staged artifact check passed. One delivery
+whitespace warning (extra ledger EOF blank) was trimmed, with no scientific
+change. Ready825rows were folded and deleted with a size/hash receipt.
+
+Original freeze85e6de96 and scientific delivery3018c3d1 were pushed successfully
+without rebase; PUBLICATION/FREEZE_PROVENANCE preserve exact IDs and source blobs.
+No frozen scientific source changed after pilot. The retained scalar error and
+all earlier failure/NOT_RUN scopes remain visible.
+'''
+    note.write_text(text)
+    R.checkpoint('closeout','after')
+
 if sys.argv[1]=='ledger':ledger()
 elif sys.argv[1]=='snapshot':snapshot()
+elif sys.argv[1]=='closeout':closeout()
 else:raise ValueError(sys.argv[1])
