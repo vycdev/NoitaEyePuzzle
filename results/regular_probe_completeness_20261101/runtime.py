@@ -70,8 +70,11 @@ def checkpoint(stage,extra=None):
 def main():
     mode=sys.argv[1]
     if mode=='controls':
-        checkpoint('before_controls'); launch(['interrupt',str(D/'generated/interruption')],'interruption',True)
-        launch(['controls',str(D/'generated/controls')],'controls'); checkpoint('controls_complete')
+        attempt=sys.argv[2] if len(sys.argv)>2 else 'controls'
+        checkpoint('before_controls',{'attempt':attempt})
+        if not any(x['name']=='interruption' and x['collected'] for x in read()['launches']):
+            launch(['interrupt',str(D/'generated/interruption')],'interruption',True)
+        launch(['controls',str(D/'generated'/attempt)],attempt); checkpoint('controls_complete')
     elif mode=='pilot':
         checkpoint('before_pilot'); start=read()['measured_cpu']; base=D/'generated/pilot'
         launch(['A',str(base/'A'),'pilot'],'pilot_A'); launch(['B',str(base/'B'),'pilot'],'pilot_B')

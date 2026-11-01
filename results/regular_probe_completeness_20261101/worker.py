@@ -1,4 +1,4 @@
-import sys,json,copy,shutil,hashlib,datetime,time
+import sys,json,copy,shutil,hashlib,datetime,time,csv,io
 from pathlib import Path
 import chain, independent
 D=Path(__file__).resolve().parent
@@ -55,8 +55,10 @@ def faults(base,oracle,names,root):
         obs,kw=mutate(base,name); out=root/name
         chain.render(obs,out,**kw)
         if name=='altered_final_count':
-            text=(out/'REPORT.tsv').read_text(); lines=text.splitlines(); counts=json.loads(lines[2].split('\t')[1]); counts['rows']+=1
-            lines[2]='counts\t'+chain.canonical(counts); (out/'REPORT.tsv').write_text('\n'.join(lines)+'\n')
+            with (out/'REPORT.tsv').open() as f: lines=list(csv.reader(f,delimiter='\t'))
+            counts=json.loads(lines[2][1]); counts['rows']+=1; lines[2][1]=chain.canonical(counts)
+            text=io.StringIO(); writer=csv.writer(text,delimiter='\t',lineterminator='\n'); writer.writerows(lines)
+            (out/'REPORT.tsv').write_text(text.getvalue())
         try: chain.compare(oracle,out)
         except (AssertionError,ValueError,KeyError): outcomes.append({'fault':name,'detected':True})
         else: raise AssertionError('undetected isolated fault '+name)
