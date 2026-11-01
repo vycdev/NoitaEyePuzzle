@@ -1,0 +1,213 @@
+{
+  "bindings": "c_result stored and returned; C exact dict keys checked",
+  "call_graph": {
+    "C": [
+      "scan",
+      "expected_report",
+      "compare",
+      "dict",
+      "dict",
+      "expected_row",
+      "int",
+      "int",
+      "int",
+      "int",
+      "diagnostics['named'].setdefault",
+      "per.items",
+      "enumerate",
+      "m.add",
+      "m.add",
+      "any",
+      "sum",
+      "dict",
+      "m.add",
+      "errors.append",
+      "errors.append",
+      "all",
+      "errors.append",
+      "errors.append",
+      "errors.append",
+      "len",
+      "errors.append",
+      "sum",
+      "errors.append",
+      "len",
+      "zip",
+      "sum",
+      "sum",
+      "zip"
+    ],
+    "parser": [
+      "m.add",
+      "m.add",
+      "json.loads",
+      "_walk",
+      "len",
+      "ValueError",
+      "len",
+      "ValueError",
+      "len",
+      "type",
+      "ValueError",
+      "(_ for _ in ()).throw",
+      "ValueError"
+    ],
+    "production": [
+      "out.mkdir",
+      "route.finish",
+      "dict",
+      "save",
+      "save",
+      "save",
+      "save",
+      "save",
+      "(out / 'report.json').read_bytes",
+      "m.add",
+      "schema.parse",
+      "save",
+      "literal_c.check",
+      "save",
+      "save",
+      "dict",
+      "list",
+      "route.build",
+      "dict",
+      "len",
+      "(out / (name + '.json')).read_bytes",
+      "m.add",
+      "dict",
+      "schema.recipes",
+      "report['rows'].pop",
+      "dict",
+      "dict",
+      "dict",
+      "len",
+      "copy.deepcopy",
+      "len",
+      "hashlib.sha256(data).hexdigest",
+      "hashlib.sha256",
+      "ValueError"
+    ]
+  },
+  "caveat": "One author; AST/static arithmetic is not an independent human or a physical outcome.",
+  "cells": [
+    {
+      "A": 3,
+      "N": 5,
+      "events": 43,
+      "h": 3,
+      "recipe_rows": 15
+    },
+    {
+      "A": 27,
+      "N": 83,
+      "events": 38,
+      "h": 4,
+      "recipe_rows": 10
+    },
+    {
+      "A": 30,
+      "N": 83,
+      "events": 36,
+      "h": 3,
+      "recipe_rows": 10
+    }
+  ],
+  "epsilon": 12,
+  "events": 468,
+  "fixed": {
+    "authorization": {
+      "bytes": 1000000,
+      "coord": 100000,
+      "cpu": 20,
+      "occ": 10000,
+      "scalar": 1000000
+    },
+    "comparison": {
+      "bytes": 20000000,
+      "coord": 100000,
+      "cpu": 20,
+      "occ": 10000,
+      "scalar": 10000000
+    },
+    "controls": {
+      "bytes": 100000000,
+      "coord": 45000000,
+      "cpu": 100,
+      "occ": 150000,
+      "scalar": 40000000
+    },
+    "delivery": {
+      "bytes": 50000000,
+      "coord": 1000000,
+      "cpu": 300,
+      "occ": 50000,
+      "scalar": 5000000
+    },
+    "history": {
+      "bytes": 10000000,
+      "coord": 100000,
+      "cpu": 30,
+      "occ": 10000,
+      "scalar": 2000000
+    },
+    "infrastructure": {
+      "bytes": 1000000,
+      "coord": 100000,
+      "cpu": 30,
+      "occ": 10000,
+      "scalar": 1000000
+    },
+    "preparation": {
+      "bytes": 20000000,
+      "coord": 1000000,
+      "cpu": 400,
+      "occ": 50000,
+      "scalar": 3000000
+    }
+  },
+  "global_caps": {
+    "bytes": 2000000000,
+    "coord": 160000000,
+    "cpu": 1200,
+    "occ": 2000000,
+    "scalar": 200000000
+  },
+  "initial14": {
+    "bytes": 244000000,
+    "coord": 89400000,
+    "cpu": 1110,
+    "occ": 570000,
+    "scalar": 97000000
+  },
+  "negative_checks": {
+    "857_missing_third_parser_rejected": true,
+    "omitted_delivery_rejected": true,
+    "omitted_eight_reserves_rejected": true,
+    "unpaid_repreparation_rejected": true
+  },
+  "parser_passes": 3,
+  "premain16": {
+    "bytes": 250000000,
+    "coord": 95400000,
+    "cpu": 1140,
+    "occ": 610000,
+    "scalar": 102000000
+  },
+  "row_schema_bytes": 1303,
+  "rows": 140,
+  "status": "STATIC_PASS_NOT_PHYSICAL",
+  "unit": {
+    "bytes": 3000000,
+    "coord": 3000000,
+    "cpu": 15,
+    "occ": 20000,
+    "scalar": 2500000
+  },
+  "unit_bounds": {
+    "bytes": 2191620,
+    "coord": 2407096,
+    "occ": 8232,
+    "scalar": 1151660
+  }
+}
