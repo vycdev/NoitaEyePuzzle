@@ -1,0 +1,1615 @@
+{
+  "pass_all": true,
+  "routes": [
+    {
+      "kind": "epsilon",
+      "pass_gate": true,
+      "summary": {
+        "base_bad": 0,
+        "base_good": 1,
+        "census": {
+          "base": 1,
+          "bodies": 1,
+          "empty": 1,
+          "epsilon_events": 1,
+          "events": 0,
+          "pairs": 0,
+          "rows": 1,
+          "sum_N": 4
+        },
+        "consumer": {
+          "accepted": true,
+          "checks": 10,
+          "decision": {
+            "bad_rows": 0,
+            "base_rows": 1,
+            "empty_bodies": 1,
+            "rows": 1,
+            "verdict": "PASS"
+          },
+          "diagnostics": {
+            "doubles": 0,
+            "replay": 0,
+            "rule": 0,
+            "source": 0,
+            "state": 0
+          },
+          "errors": [],
+          "law_failures": [],
+          "law_ok": true,
+          "report_integrity": true,
+          "rows_checked": 1
+        },
+        "coverage": {},
+        "decision": {
+          "bad_rows": 0,
+          "base_rows": 1,
+          "empty_bodies": 1,
+          "rows": 1,
+          "verdict": "PASS"
+        },
+        "diagnostics": {
+          "doubles": 0,
+          "replay": 0,
+          "rule": 0,
+          "source": 0,
+          "state": 0
+        },
+        "implementation": "A",
+        "kind": "epsilon",
+        "meter": {
+          "C-inverse_bodies": 1,
+          "C-reference_bodies": 1,
+          "C-replay_bodies": 1,
+          "bin_incidences": 80,
+          "bodies": 10,
+          "consumer_rows": 1,
+          "coordinates": 320,
+          "inverse_bodies": 1,
+          "observer_bodies": 1,
+          "occ": 10,
+          "parser-reconstruction_bodies": 1,
+          "parser_bytes": 502,
+          "parser_rows": 1,
+          "physical_bodies": 1,
+          "replay_bodies": 1,
+          "report-framing_bodies": 1,
+          "source_bodies": 1,
+          "transitions": 0
+        },
+        "mutant": "law",
+        "relation_checks": {},
+        "shared_N4_palettes": [
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "kind": "unaryN2",
+      "pass_gate": true,
+      "summary": {
+        "base_bad": 0,
+        "base_good": 1,
+        "census": {
+          "base": 1,
+          "bodies": 1,
+          "empty": 0,
+          "epsilon_events": 4,
+          "events": 4,
+          "pairs": 0,
+          "rows": 1,
+          "sum_N": 2
+        },
+        "consumer": {
+          "accepted": true,
+          "checks": 10,
+          "decision": {
+            "bad_rows": 0,
+            "base_rows": 1,
+            "empty_bodies": 0,
+            "rows": 1,
+            "verdict": "PASS"
+          },
+          "diagnostics": {
+            "doubles": 0,
+            "replay": 0,
+            "rule": 0,
+            "source": 0,
+            "state": 0
+          },
+          "errors": [],
+          "law_failures": [],
+          "law_ok": true,
+          "report_integrity": true,
+          "rows_checked": 1
+        },
+        "coverage": {},
+        "decision": {
+          "bad_rows": 0,
+          "base_rows": 1,
+          "empty_bodies": 0,
+          "rows": 1,
+          "verdict": "PASS"
+        },
+        "diagnostics": {
+          "doubles": 0,
+          "replay": 0,
+          "rule": 0,
+          "source": 0,
+          "state": 0
+        },
+        "implementation": "A",
+        "kind": "unaryN2",
+        "meter": {
+          "C-inverse_bodies": 1,
+          "C-reference_bodies": 1,
+          "C-replay_bodies": 1,
+          "bin_incidences": 40,
+          "bodies": 10,
+          "consumer_rows": 1,
+          "coordinates": 720,
+          "inverse_bodies": 1,
+          "observer_bodies": 1,
+          "occ": 40,
+          "parser-reconstruction_bodies": 1,
+          "parser_bytes": 601,
+          "parser_rows": 1,
+          "physical_bodies": 1,
+          "replay_bodies": 1,
+          "report-framing_bodies": 1,
+          "source_bodies": 1,
+          "transitions": 40
+        },
+        "mutant": "law",
+        "relation_checks": {},
+        "shared_N4_palettes": [
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "kind": "impossibleN1",
+      "pass_gate": true,
+      "summary": {
+        "base_bad": 0,
+        "base_good": 1,
+        "census": {
+          "base": 1,
+          "bodies": 1,
+          "empty": 0,
+          "epsilon_events": 1,
+          "events": 1,
+          "pairs": 0,
+          "rows": 1,
+          "sum_N": 1
+        },
+        "consumer": {
+          "accepted": true,
+          "checks": 10,
+          "decision": {
+            "bad_rows": 0,
+            "base_rows": 1,
+            "empty_bodies": 0,
+            "rows": 1,
+            "verdict": "PASS"
+          },
+          "diagnostics": {
+            "doubles": 0,
+            "replay": 0,
+            "rule": 0,
+            "source": 0,
+            "state": 0
+          },
+          "errors": [],
+          "law_failures": [],
+          "law_ok": true,
+          "report_integrity": true,
+          "rows_checked": 1
+        },
+        "coverage": {},
+        "decision": {
+          "bad_rows": 0,
+          "base_rows": 1,
+          "empty_bodies": 0,
+          "rows": 1,
+          "verdict": "PASS"
+        },
+        "diagnostics": {
+          "doubles": 0,
+          "replay": 0,
+          "rule": 0,
+          "source": 0,
+          "state": 0
+        },
+        "implementation": "A",
+        "kind": "impossibleN1",
+        "meter": {
+          "C-inverse_bodies": 1,
+          "C-reference_bodies": 1,
+          "C-replay_bodies": 1,
+          "bin_incidences": 20,
+          "bodies": 10,
+          "consumer_rows": 1,
+          "coordinates": 200,
+          "inverse_bodies": 1,
+          "observer_bodies": 1,
+          "occ": 10,
+          "parser-reconstruction_bodies": 1,
+          "parser_bytes": 506,
+          "parser_rows": 1,
+          "physical_bodies": 1,
+          "replay_bodies": 1,
+          "report-framing_bodies": 1,
+          "source_bodies": 1,
+          "transitions": 10
+        },
+        "mutant": "law",
+        "relation_checks": {},
+        "shared_N4_palettes": [
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "kind": "unchanged",
+      "pass_gate": true,
+      "summary": {
+        "base_bad": 0,
+        "base_good": 3,
+        "census": {
+          "base": 3,
+          "bodies": 9,
+          "empty": 3,
+          "epsilon_events": 24,
+          "events": 21,
+          "pairs": 7,
+          "rows": 6,
+          "sum_N": 40
+        },
+        "consumer": {
+          "accepted": true,
+          "checks": 90,
+          "decision": {
+            "bad_rows": 0,
+            "base_rows": 3,
+            "empty_bodies": 3,
+            "rows": 6,
+            "verdict": "PASS"
+          },
+          "diagnostics": {
+            "doubles": 0,
+            "replay": 0,
+            "rule": 0,
+            "source": 0,
+            "state": 0
+          },
+          "errors": [],
+          "law_failures": [],
+          "law_ok": true,
+          "report_integrity": true,
+          "rows_checked": 6
+        },
+        "coverage": {},
+        "decision": {
+          "bad_rows": 0,
+          "base_rows": 3,
+          "empty_bodies": 3,
+          "rows": 6,
+          "verdict": "PASS"
+        },
+        "diagnostics": {
+          "doubles": 0,
+          "replay": 0,
+          "rule": 0,
+          "source": 0,
+          "state": 0
+        },
+        "implementation": "A",
+        "kind": "unchanged",
+        "meter": {
+          "C-inverse_bodies": 9,
+          "C-reference_bodies": 9,
+          "C-replay_bodies": 9,
+          "bin_incidences": 800,
+          "bodies": 90,
+          "consumer_rows": 6,
+          "coordinates": 5496,
+          "inverse_bodies": 9,
+          "observer_bodies": 9,
+          "occ": 240,
+          "pairs": 14,
+          "parser-reconstruction_bodies": 9,
+          "parser_bytes": 3844,
+          "parser_rows": 6,
+          "physical_bodies": 9,
+          "replay_bodies": 9,
+          "report-framing_bodies": 9,
+          "source_bodies": 9,
+          "transitions": 210
+        },
+        "mutant": "law",
+        "relation_checks": {
+          "f00-empty": true,
+          "f05-copy-fails": true,
+          "f10-transport": true
+        },
+        "shared_N4_palettes": [
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "kind": "naming",
+      "pass_gate": true,
+      "summary": {
+        "base_bad": 0,
+        "base_good": 0,
+        "census": {
+          "base": 0,
+          "bodies": 16,
+          "empty": 6,
+          "epsilon_events": 40,
+          "events": 34,
+          "pairs": 17,
+          "rows": 8,
+          "sum_N": 70
+        },
+        "consumer": {
+          "accepted": true,
+          "checks": 160,
+          "decision": {
+            "bad_rows": 0,
+            "base_rows": 0,
+            "empty_bodies": 6,
+            "rows": 8,
+            "verdict": "PASS"
+          },
+          "diagnostics": {
+            "doubles": 0,
+            "replay": 0,
+            "rule": 0,
+            "source": 0,
+            "state": 0
+          },
+          "errors": [],
+          "law_failures": [],
+          "law_ok": true,
+          "report_integrity": true,
+          "rows_checked": 8
+        },
+        "coverage": {},
+        "decision": {
+          "bad_rows": 0,
+          "base_rows": 0,
+          "empty_bodies": 6,
+          "rows": 8,
+          "verdict": "PASS"
+        },
+        "diagnostics": {
+          "doubles": 0,
+          "replay": 0,
+          "rule": 0,
+          "source": 0,
+          "state": 0
+        },
+        "implementation": "A",
+        "kind": "naming",
+        "meter": {
+          "C-inverse_bodies": 16,
+          "C-reference_bodies": 16,
+          "C-replay_bodies": 16,
+          "bin_incidences": 1400,
+          "bodies": 160,
+          "consumer_rows": 8,
+          "coordinates": 9336,
+          "inverse_bodies": 16,
+          "observer_bodies": 16,
+          "occ": 400,
+          "pairs": 34,
+          "parser-reconstruction_bodies": 16,
+          "parser_bytes": 6437,
+          "parser_rows": 8,
+          "physical_bodies": 16,
+          "replay_bodies": 16,
+          "report-framing_bodies": 16,
+          "source_bodies": 16,
+          "transitions": 340
+        },
+        "mutant": "law",
+        "relation_checks": {
+          "f00-empty-name0": true,
+          "f00-empty-name1": true,
+          "f05-copy-fails-name0": true,
+          "f05-copy-fails-name1": true,
+          "f10-transport-name0": true,
+          "m-empty-name0": true,
+          "m-multi-name0": true,
+          "m-unequal-name0": true
+        },
+        "shared_N4_palettes": [
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "kind": "incomplete",
+      "pass_gate": true,
+      "summary": {
+        "base_bad": 0,
+        "base_good": 3,
+        "census": {
+          "base": 3,
+          "bodies": 9,
+          "empty": 3,
+          "epsilon_events": 24,
+          "events": 21,
+          "pairs": 7,
+          "rows": 6,
+          "sum_N": 40
+        },
+        "consumer": {
+          "accepted": true,
+          "checks": 90,
+          "decision": {
+            "bad_rows": 0,
+            "base_rows": 3,
+            "empty_bodies": 3,
+            "rows": 6,
+            "verdict": "INCOMPLETE"
+          },
+          "diagnostics": {
+            "doubles": 0,
+            "replay": 0,
+            "rule": 0,
+            "source": 0,
+            "state": 0
+          },
+          "errors": [],
+          "law_failures": [],
+          "law_ok": true,
+          "report_integrity": true,
+          "rows_checked": 6
+        },
+        "coverage": {},
+        "decision": {
+          "bad_rows": 0,
+          "base_rows": 3,
+          "empty_bodies": 3,
+          "rows": 6,
+          "verdict": "INCOMPLETE"
+        },
+        "diagnostics": {
+          "doubles": 0,
+          "replay": 0,
+          "rule": 0,
+          "source": 0,
+          "state": 0
+        },
+        "implementation": "A",
+        "kind": "incomplete",
+        "meter": {
+          "C-inverse_bodies": 9,
+          "C-reference_bodies": 9,
+          "C-replay_bodies": 9,
+          "bin_incidences": 800,
+          "bodies": 90,
+          "consumer_rows": 6,
+          "coordinates": 5496,
+          "inverse_bodies": 9,
+          "observer_bodies": 9,
+          "occ": 240,
+          "pairs": 14,
+          "parser-reconstruction_bodies": 9,
+          "parser_bytes": 3850,
+          "parser_rows": 6,
+          "physical_bodies": 9,
+          "replay_bodies": 9,
+          "report-framing_bodies": 9,
+          "source_bodies": 9,
+          "transitions": 210
+        },
+        "mutant": "law",
+        "relation_checks": {
+          "f00-empty": true,
+          "f05-copy-fails": true,
+          "f10-transport": true
+        },
+        "shared_N4_palettes": [
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "kind": "reset",
+      "pass_gate": true,
+      "summary": {
+        "base_bad": 3,
+        "base_good": 0,
+        "census": {
+          "base": 3,
+          "bodies": 9,
+          "empty": 3,
+          "epsilon_events": 24,
+          "events": 21,
+          "pairs": 7,
+          "rows": 6,
+          "sum_N": 40
+        },
+        "consumer": {
+          "accepted": false,
+          "checks": 90,
+          "decision": {
+            "bad_rows": 6,
+            "base_rows": 3,
+            "empty_bodies": 3,
+            "rows": 6,
+            "verdict": "FAIL"
+          },
+          "diagnostics": {
+            "doubles": 4,
+            "replay": 9,
+            "rule": 4,
+            "source": 0,
+            "state": 15
+          },
+          "errors": [
+            "actual final:m-empty",
+            "actual path:m-multi",
+            "actual path:m-unequal",
+            "actual final:f00-empty",
+            "actual final:f00-empty",
+            "actual path:f05-copy-fails",
+            "actual final:f05-copy-fails",
+            "actual path:f05-copy-fails",
+            "actual final:f05-copy-fails",
+            "actual path:f10-transport",
+            "actual path:f10-transport"
+          ],
+          "law_failures": [
+            "m-multi:wire",
+            "f05-copy-fails:wire",
+            "f10-transport:wire",
+            "f10-transport:wire"
+          ],
+          "law_ok": false,
+          "report_integrity": false,
+          "rows_checked": 6
+        },
+        "coverage": {},
+        "decision": {
+          "bad_rows": 6,
+          "base_rows": 3,
+          "empty_bodies": 3,
+          "rows": 6,
+          "verdict": "FAIL"
+        },
+        "diagnostics": {
+          "doubles": 4,
+          "replay": 9,
+          "rule": 4,
+          "source": 0,
+          "state": 15
+        },
+        "implementation": "A",
+        "kind": "reset",
+        "meter": {
+          "C-inverse_bodies": 9,
+          "C-reference_bodies": 9,
+          "C-replay_bodies": 9,
+          "bin_incidences": 800,
+          "bodies": 90,
+          "consumer_rows": 6,
+          "coordinates": 5496,
+          "inverse_bodies": 9,
+          "observer_bodies": 9,
+          "occ": 240,
+          "pairs": 14,
+          "parser-reconstruction_bodies": 9,
+          "parser_bytes": 3860,
+          "parser_rows": 6,
+          "physical_bodies": 9,
+          "replay_bodies": 9,
+          "report-framing_bodies": 9,
+          "source_bodies": 9,
+          "transitions": 210
+        },
+        "mutant": "law",
+        "relation_checks": {
+          "f00-empty": true,
+          "f05-copy-fails": false,
+          "f10-transport": true
+        },
+        "shared_N4_palettes": [
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "kind": "bin",
+      "pass_gate": true,
+      "summary": {
+        "base_bad": 2,
+        "base_good": 1,
+        "census": {
+          "base": 3,
+          "bodies": 9,
+          "empty": 3,
+          "epsilon_events": 24,
+          "events": 21,
+          "pairs": 7,
+          "rows": 6,
+          "sum_N": 40
+        },
+        "consumer": {
+          "accepted": false,
+          "checks": 90,
+          "decision": {
+            "bad_rows": 4,
+            "base_rows": 3,
+            "empty_bodies": 3,
+            "rows": 6,
+            "verdict": "FAIL"
+          },
+          "diagnostics": {
+            "doubles": 0,
+            "replay": 0,
+            "rule": 14,
+            "source": 20,
+            "state": 0
+          },
+          "errors": [],
+          "law_failures": [
+            "m-multi:wire",
+            "m-unequal:wire",
+            "f05-copy-fails:wire",
+            "f05-copy-fails:wire",
+            "f10-transport:wire",
+            "f10-transport:wire"
+          ],
+          "law_ok": false,
+          "report_integrity": true,
+          "rows_checked": 6
+        },
+        "coverage": {},
+        "decision": {
+          "bad_rows": 4,
+          "base_rows": 3,
+          "empty_bodies": 3,
+          "rows": 6,
+          "verdict": "FAIL"
+        },
+        "diagnostics": {
+          "doubles": 0,
+          "replay": 0,
+          "rule": 14,
+          "source": 20,
+          "state": 0
+        },
+        "implementation": "A",
+        "kind": "bin",
+        "meter": {
+          "C-inverse_bodies": 9,
+          "C-reference_bodies": 9,
+          "C-replay_bodies": 9,
+          "bin_incidences": 800,
+          "bodies": 90,
+          "consumer_rows": 6,
+          "coordinates": 5496,
+          "inverse_bodies": 9,
+          "observer_bodies": 9,
+          "occ": 240,
+          "pairs": 14,
+          "parser-reconstruction_bodies": 9,
+          "parser_bytes": 3855,
+          "parser_rows": 6,
+          "physical_bodies": 9,
+          "replay_bodies": 9,
+          "report-framing_bodies": 9,
+          "source_bodies": 9,
+          "transitions": 210
+        },
+        "mutant": "law",
+        "relation_checks": {
+          "f00-empty": true,
+          "f05-copy-fails": false,
+          "f10-transport": true
+        },
+        "shared_N4_palettes": [
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "kind": "feedback",
+      "pass_gate": true,
+      "summary": {
+        "base_bad": 2,
+        "base_good": 1,
+        "census": {
+          "base": 3,
+          "bodies": 9,
+          "empty": 3,
+          "epsilon_events": 24,
+          "events": 21,
+          "pairs": 7,
+          "rows": 6,
+          "sum_N": 40
+        },
+        "consumer": {
+          "accepted": false,
+          "checks": 90,
+          "decision": {
+            "bad_rows": 3,
+            "base_rows": 3,
+            "empty_bodies": 3,
+            "rows": 6,
+            "verdict": "FAIL"
+          },
+          "diagnostics": {
+            "doubles": 4,
+            "replay": 4,
+            "rule": 4,
+            "source": 0,
+            "state": 0
+          },
+          "errors": [],
+          "law_failures": [
+            "m-multi:wire",
+            "m-unequal:wire",
+            "f10-transport:wire",
+            "f10-transport:wire"
+          ],
+          "law_ok": false,
+          "report_integrity": true,
+          "rows_checked": 6
+        },
+        "coverage": {},
+        "decision": {
+          "bad_rows": 3,
+          "base_rows": 3,
+          "empty_bodies": 3,
+          "rows": 6,
+          "verdict": "FAIL"
+        },
+        "diagnostics": {
+          "doubles": 4,
+          "replay": 4,
+          "rule": 4,
+          "source": 0,
+          "state": 0
+        },
+        "implementation": "A",
+        "kind": "feedback",
+        "meter": {
+          "C-inverse_bodies": 9,
+          "C-reference_bodies": 9,
+          "C-replay_bodies": 9,
+          "bin_incidences": 800,
+          "bodies": 90,
+          "consumer_rows": 6,
+          "coordinates": 5496,
+          "inverse_bodies": 9,
+          "observer_bodies": 9,
+          "occ": 240,
+          "pairs": 14,
+          "parser-reconstruction_bodies": 9,
+          "parser_bytes": 3851,
+          "parser_rows": 6,
+          "physical_bodies": 9,
+          "replay_bodies": 9,
+          "report-framing_bodies": 9,
+          "source_bodies": 9,
+          "transitions": 210
+        },
+        "mutant": "law",
+        "relation_checks": {
+          "f00-empty": true,
+          "f05-copy-fails": true,
+          "f10-transport": true
+        },
+        "shared_N4_palettes": [
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "kind": "inverse",
+      "pass_gate": true,
+      "summary": {
+        "base_bad": 2,
+        "base_good": 1,
+        "census": {
+          "base": 3,
+          "bodies": 9,
+          "empty": 3,
+          "epsilon_events": 24,
+          "events": 21,
+          "pairs": 7,
+          "rows": 6,
+          "sum_N": 40
+        },
+        "consumer": {
+          "accepted": false,
+          "checks": 90,
+          "decision": {
+            "bad_rows": 4,
+            "base_rows": 3,
+            "empty_bodies": 3,
+            "rows": 6,
+            "verdict": "FAIL"
+          },
+          "diagnostics": {
+            "doubles": 0,
+            "replay": 6,
+            "rule": 0,
+            "source": 6,
+            "state": 0
+          },
+          "errors": [
+            "inverse:m-multi",
+            "replay:m-multi",
+            "inverse:m-unequal",
+            "replay:m-unequal",
+            "inverse:f05-copy-fails",
+            "replay:f05-copy-fails",
+            "inverse:f05-copy-fails",
+            "replay:f05-copy-fails",
+            "inverse:f10-transport",
+            "replay:f10-transport",
+            "inverse:f10-transport",
+            "replay:f10-transport"
+          ],
+          "law_failures": [],
+          "law_ok": false,
+          "report_integrity": false,
+          "rows_checked": 6
+        },
+        "coverage": {},
+        "decision": {
+          "bad_rows": 4,
+          "base_rows": 3,
+          "empty_bodies": 3,
+          "rows": 6,
+          "verdict": "FAIL"
+        },
+        "diagnostics": {
+          "doubles": 0,
+          "replay": 6,
+          "rule": 0,
+          "source": 6,
+          "state": 0
+        },
+        "implementation": "A",
+        "kind": "inverse",
+        "meter": {
+          "C-inverse_bodies": 9,
+          "C-reference_bodies": 9,
+          "C-replay_bodies": 9,
+          "bin_incidences": 800,
+          "bodies": 90,
+          "consumer_rows": 6,
+          "coordinates": 5496,
+          "inverse_bodies": 9,
+          "observer_bodies": 9,
+          "occ": 240,
+          "pairs": 14,
+          "parser-reconstruction_bodies": 9,
+          "parser_bytes": 3854,
+          "parser_rows": 6,
+          "physical_bodies": 9,
+          "replay_bodies": 9,
+          "report-framing_bodies": 9,
+          "source_bodies": 9,
+          "transitions": 210
+        },
+        "mutant": "law",
+        "relation_checks": {
+          "f00-empty": true,
+          "f05-copy-fails": true,
+          "f10-transport": true
+        },
+        "shared_N4_palettes": [
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "kind": "naming_fault",
+      "pass_gate": true,
+      "summary": {
+        "base_bad": 2,
+        "base_good": 1,
+        "census": {
+          "base": 3,
+          "bodies": 9,
+          "empty": 3,
+          "epsilon_events": 24,
+          "events": 21,
+          "pairs": 7,
+          "rows": 6,
+          "sum_N": 40
+        },
+        "consumer": {
+          "accepted": false,
+          "checks": 90,
+          "decision": {
+            "bad_rows": 4,
+            "base_rows": 3,
+            "empty_bodies": 3,
+            "rows": 6,
+            "verdict": "FAIL"
+          },
+          "diagnostics": {
+            "doubles": 0,
+            "replay": 6,
+            "rule": 19,
+            "source": 19,
+            "state": 0
+          },
+          "errors": [],
+          "law_failures": [
+            "m-multi:wire",
+            "m-unequal:wire",
+            "f05-copy-fails:wire",
+            "f05-copy-fails:wire",
+            "f10-transport:wire",
+            "f10-transport:wire"
+          ],
+          "law_ok": false,
+          "report_integrity": true,
+          "rows_checked": 6
+        },
+        "coverage": {},
+        "decision": {
+          "bad_rows": 4,
+          "base_rows": 3,
+          "empty_bodies": 3,
+          "rows": 6,
+          "verdict": "FAIL"
+        },
+        "diagnostics": {
+          "doubles": 0,
+          "replay": 6,
+          "rule": 19,
+          "source": 19,
+          "state": 0
+        },
+        "implementation": "A",
+        "kind": "naming_fault",
+        "meter": {
+          "C-inverse_bodies": 9,
+          "C-reference_bodies": 9,
+          "C-replay_bodies": 9,
+          "bin_incidences": 800,
+          "bodies": 90,
+          "consumer_rows": 6,
+          "coordinates": 5496,
+          "inverse_bodies": 9,
+          "observer_bodies": 9,
+          "occ": 240,
+          "pairs": 14,
+          "parser-reconstruction_bodies": 9,
+          "parser_bytes": 3855,
+          "parser_rows": 6,
+          "physical_bodies": 9,
+          "replay_bodies": 9,
+          "report-framing_bodies": 9,
+          "source_bodies": 9,
+          "transitions": 210
+        },
+        "mutant": "law",
+        "relation_checks": {
+          "f00-empty": true,
+          "f05-copy-fails": false,
+          "f10-transport": true
+        },
+        "shared_N4_palettes": [
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "kind": "omit_fixture",
+      "pass_gate": true,
+      "summary": {
+        "base_bad": 0,
+        "base_good": 3,
+        "census": {
+          "base": 3,
+          "bodies": 9,
+          "empty": 3,
+          "epsilon_events": 24,
+          "events": 21,
+          "pairs": 7,
+          "rows": 6,
+          "sum_N": 40
+        },
+        "consumer": {
+          "accepted": false,
+          "checks": 90,
+          "decision": {
+            "bad_rows": 1,
+            "base_rows": 3,
+            "empty_bodies": 3,
+            "rows": 6,
+            "verdict": "FAIL"
+          },
+          "diagnostics": {
+            "doubles": 0,
+            "replay": 0,
+            "rule": 0,
+            "source": 0,
+            "state": 0
+          },
+          "errors": [
+            "entire ordered domain",
+            "missing:f05-copy-fails",
+            "decision"
+          ],
+          "law_failures": [],
+          "law_ok": false,
+          "report_integrity": false,
+          "rows_checked": 6
+        },
+        "coverage": {},
+        "decision": {
+          "bad_rows": 0,
+          "base_rows": 3,
+          "empty_bodies": 3,
+          "rows": 6,
+          "verdict": "PASS"
+        },
+        "diagnostics": {
+          "doubles": 0,
+          "replay": 0,
+          "rule": 0,
+          "source": 0,
+          "state": 0
+        },
+        "implementation": "A",
+        "kind": "omit_fixture",
+        "meter": {
+          "C-inverse_bodies": 9,
+          "C-reference_bodies": 9,
+          "C-replay_bodies": 9,
+          "bin_incidences": 784,
+          "bodies": 88,
+          "consumer_rows": 6,
+          "coordinates": 5368,
+          "inverse_bodies": 9,
+          "observer_bodies": 9,
+          "occ": 234,
+          "pairs": 14,
+          "parser-reconstruction_bodies": 7,
+          "parser_bytes": 3005,
+          "parser_rows": 5,
+          "physical_bodies": 9,
+          "replay_bodies": 9,
+          "report-framing_bodies": 9,
+          "source_bodies": 9,
+          "transitions": 204
+        },
+        "mutant": "law",
+        "relation_checks": {
+          "f00-empty": true,
+          "f05-copy-fails": true,
+          "f10-transport": true
+        },
+        "shared_N4_palettes": [
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "kind": "omit_empty",
+      "pass_gate": true,
+      "summary": {
+        "base_bad": 0,
+        "base_good": 3,
+        "census": {
+          "base": 3,
+          "bodies": 9,
+          "empty": 3,
+          "epsilon_events": 24,
+          "events": 21,
+          "pairs": 7,
+          "rows": 6,
+          "sum_N": 40
+        },
+        "consumer": {
+          "accepted": false,
+          "checks": 90,
+          "decision": {
+            "bad_rows": 1,
+            "base_rows": 3,
+            "empty_bodies": 3,
+            "rows": 6,
+            "verdict": "FAIL"
+          },
+          "diagnostics": {
+            "doubles": 0,
+            "replay": 0,
+            "rule": 0,
+            "source": 0,
+            "state": 0
+          },
+          "errors": [
+            "entire ordered domain",
+            "missing:m-empty",
+            "decision"
+          ],
+          "law_failures": [],
+          "law_ok": false,
+          "report_integrity": false,
+          "rows_checked": 6
+        },
+        "coverage": {},
+        "decision": {
+          "bad_rows": 0,
+          "base_rows": 3,
+          "empty_bodies": 3,
+          "rows": 6,
+          "verdict": "PASS"
+        },
+        "diagnostics": {
+          "doubles": 0,
+          "replay": 0,
+          "rule": 0,
+          "source": 0,
+          "state": 0
+        },
+        "implementation": "A",
+        "kind": "omit_empty",
+        "meter": {
+          "C-inverse_bodies": 9,
+          "C-reference_bodies": 9,
+          "C-replay_bodies": 9,
+          "bin_incidences": 792,
+          "bodies": 89,
+          "consumer_rows": 6,
+          "coordinates": 5464,
+          "inverse_bodies": 9,
+          "observer_bodies": 9,
+          "occ": 239,
+          "pairs": 14,
+          "parser-reconstruction_bodies": 8,
+          "parser_bytes": 3463,
+          "parser_rows": 5,
+          "physical_bodies": 9,
+          "replay_bodies": 9,
+          "report-framing_bodies": 9,
+          "source_bodies": 9,
+          "transitions": 210
+        },
+        "mutant": "law",
+        "relation_checks": {
+          "f00-empty": true,
+          "f05-copy-fails": true,
+          "f10-transport": true
+        },
+        "shared_N4_palettes": [
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "kind": "duplicate",
+      "pass_gate": true,
+      "summary": {
+        "base_bad": 0,
+        "base_good": 3,
+        "census": {
+          "base": 3,
+          "bodies": 9,
+          "empty": 3,
+          "epsilon_events": 24,
+          "events": 21,
+          "pairs": 7,
+          "rows": 6,
+          "sum_N": 40
+        },
+        "consumer": {
+          "accepted": false,
+          "checks": 90,
+          "decision": {
+            "bad_rows": 0,
+            "base_rows": 3,
+            "empty_bodies": 3,
+            "rows": 6,
+            "verdict": "PASS"
+          },
+          "diagnostics": {
+            "doubles": 0,
+            "replay": 0,
+            "rule": 0,
+            "source": 0,
+            "state": 0
+          },
+          "errors": [
+            "duplicate:m-empty",
+            "entire ordered domain"
+          ],
+          "law_failures": [],
+          "law_ok": true,
+          "report_integrity": false,
+          "rows_checked": 6
+        },
+        "coverage": {},
+        "decision": {
+          "bad_rows": 0,
+          "base_rows": 3,
+          "empty_bodies": 3,
+          "rows": 6,
+          "verdict": "PASS"
+        },
+        "diagnostics": {
+          "doubles": 0,
+          "replay": 0,
+          "rule": 0,
+          "source": 0,
+          "state": 0
+        },
+        "implementation": "A",
+        "kind": "duplicate",
+        "meter": {
+          "C-inverse_bodies": 9,
+          "C-reference_bodies": 9,
+          "C-replay_bodies": 9,
+          "bin_incidences": 808,
+          "bodies": 91,
+          "consumer_rows": 6,
+          "coordinates": 5528,
+          "inverse_bodies": 9,
+          "observer_bodies": 9,
+          "occ": 241,
+          "pairs": 14,
+          "parser-reconstruction_bodies": 10,
+          "parser_bytes": 4225,
+          "parser_rows": 7,
+          "physical_bodies": 9,
+          "replay_bodies": 9,
+          "report-framing_bodies": 9,
+          "source_bodies": 9,
+          "transitions": 210
+        },
+        "mutant": "law",
+        "relation_checks": {
+          "f00-empty": true,
+          "f05-copy-fails": true,
+          "f10-transport": true
+        },
+        "shared_N4_palettes": [
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "kind": "verdict",
+      "pass_gate": true,
+      "summary": {
+        "base_bad": 0,
+        "base_good": 3,
+        "census": {
+          "base": 3,
+          "bodies": 9,
+          "empty": 3,
+          "epsilon_events": 24,
+          "events": 21,
+          "pairs": 7,
+          "rows": 6,
+          "sum_N": 40
+        },
+        "consumer": {
+          "accepted": false,
+          "checks": 90,
+          "decision": {
+            "bad_rows": 0,
+            "base_rows": 3,
+            "empty_bodies": 3,
+            "rows": 6,
+            "verdict": "PASS"
+          },
+          "diagnostics": {
+            "doubles": 0,
+            "replay": 0,
+            "rule": 0,
+            "source": 0,
+            "state": 0
+          },
+          "errors": [
+            "decision"
+          ],
+          "law_failures": [],
+          "law_ok": true,
+          "report_integrity": false,
+          "rows_checked": 6
+        },
+        "coverage": {},
+        "decision": {
+          "bad_rows": 0,
+          "base_rows": 3,
+          "empty_bodies": 3,
+          "rows": 6,
+          "verdict": "FAIL"
+        },
+        "diagnostics": {
+          "doubles": 0,
+          "replay": 0,
+          "rule": 0,
+          "source": 0,
+          "state": 0
+        },
+        "implementation": "A",
+        "kind": "verdict",
+        "meter": {
+          "C-inverse_bodies": 9,
+          "C-reference_bodies": 9,
+          "C-replay_bodies": 9,
+          "bin_incidences": 800,
+          "bodies": 90,
+          "consumer_rows": 6,
+          "coordinates": 5496,
+          "inverse_bodies": 9,
+          "observer_bodies": 9,
+          "occ": 240,
+          "pairs": 14,
+          "parser-reconstruction_bodies": 9,
+          "parser_bytes": 3844,
+          "parser_rows": 6,
+          "physical_bodies": 9,
+          "replay_bodies": 9,
+          "report-framing_bodies": 9,
+          "source_bodies": 9,
+          "transitions": 210
+        },
+        "mutant": "law",
+        "relation_checks": {
+          "f00-empty": true,
+          "f05-copy-fails": true,
+          "f10-transport": true
+        },
+        "shared_N4_palettes": [
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "kind": "observer",
+      "pass_gate": true,
+      "summary": {
+        "base_bad": 0,
+        "base_good": 3,
+        "census": {
+          "base": 3,
+          "bodies": 9,
+          "empty": 3,
+          "epsilon_events": 24,
+          "events": 21,
+          "pairs": 7,
+          "rows": 6,
+          "sum_N": 40
+        },
+        "consumer": {
+          "accepted": false,
+          "checks": 90,
+          "decision": {
+            "bad_rows": 0,
+            "base_rows": 3,
+            "empty_bodies": 3,
+            "rows": 6,
+            "verdict": "PASS"
+          },
+          "diagnostics": {
+            "doubles": 0,
+            "replay": 0,
+            "rule": 0,
+            "source": 0,
+            "state": 0
+          },
+          "errors": [
+            "row observation:m-multi"
+          ],
+          "law_failures": [],
+          "law_ok": true,
+          "report_integrity": false,
+          "rows_checked": 6
+        },
+        "coverage": {},
+        "decision": {
+          "bad_rows": 0,
+          "base_rows": 3,
+          "empty_bodies": 3,
+          "rows": 6,
+          "verdict": "PASS"
+        },
+        "diagnostics": {
+          "doubles": 0,
+          "replay": 0,
+          "rule": 0,
+          "source": 0,
+          "state": 0
+        },
+        "implementation": "A",
+        "kind": "observer",
+        "meter": {
+          "C-inverse_bodies": 9,
+          "C-reference_bodies": 9,
+          "C-replay_bodies": 9,
+          "bin_incidences": 800,
+          "bodies": 90,
+          "consumer_rows": 6,
+          "coordinates": 5496,
+          "inverse_bodies": 9,
+          "observer_bodies": 9,
+          "occ": 240,
+          "pairs": 14,
+          "parser-reconstruction_bodies": 9,
+          "parser_bytes": 3845,
+          "parser_rows": 6,
+          "physical_bodies": 9,
+          "replay_bodies": 9,
+          "report-framing_bodies": 9,
+          "source_bodies": 9,
+          "transitions": 210
+        },
+        "mutant": "law",
+        "relation_checks": {
+          "f00-empty": true,
+          "f05-copy-fails": true,
+          "f10-transport": true
+        },
+        "shared_N4_palettes": [
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "kind": "report_missing",
+      "pass_gate": true,
+      "summary": {
+        "base_bad": 0,
+        "base_good": 3,
+        "census": {
+          "base": 3,
+          "bodies": 9,
+          "empty": 3,
+          "epsilon_events": 24,
+          "events": 21,
+          "pairs": 7,
+          "rows": 6,
+          "sum_N": 40
+        },
+        "consumer": {
+          "accepted": false,
+          "parser_error": "body schema",
+          "rows_checked": 0
+        },
+        "coverage": {},
+        "decision": {
+          "bad_rows": 0,
+          "base_rows": 3,
+          "empty_bodies": 3,
+          "rows": 6,
+          "verdict": "PASS"
+        },
+        "diagnostics": {
+          "doubles": 0,
+          "replay": 0,
+          "rule": 0,
+          "source": 0,
+          "state": 0
+        },
+        "implementation": "A",
+        "kind": "report_missing",
+        "meter": {
+          "bin_incidences": 480,
+          "bodies": 54,
+          "coordinates": 3292,
+          "inverse_bodies": 9,
+          "observer_bodies": 9,
+          "occ": 144,
+          "pairs": 7,
+          "parser_bytes": 3828,
+          "parser_rows": 1,
+          "physical_bodies": 9,
+          "replay_bodies": 9,
+          "report-framing_bodies": 9,
+          "source_bodies": 9,
+          "transitions": 126
+        },
+        "mutant": "law",
+        "relation_checks": {
+          "f00-empty": true,
+          "f05-copy-fails": true,
+          "f10-transport": true
+        },
+        "shared_N4_palettes": [
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "kind": "report_trailing",
+      "pass_gate": true,
+      "summary": {
+        "base_bad": 0,
+        "base_good": 3,
+        "census": {
+          "base": 3,
+          "bodies": 9,
+          "empty": 3,
+          "epsilon_events": 24,
+          "events": 21,
+          "pairs": 7,
+          "rows": 6,
+          "sum_N": 40
+        },
+        "consumer": {
+          "accepted": false,
+          "parser_error": "Extra data: line 2 column 1 (char 3844)",
+          "rows_checked": 0
+        },
+        "coverage": {},
+        "decision": {
+          "bad_rows": 0,
+          "base_rows": 3,
+          "empty_bodies": 3,
+          "rows": 6,
+          "verdict": "PASS"
+        },
+        "diagnostics": {
+          "doubles": 0,
+          "replay": 0,
+          "rule": 0,
+          "source": 0,
+          "state": 0
+        },
+        "implementation": "A",
+        "kind": "report_trailing",
+        "meter": {
+          "bin_incidences": 480,
+          "bodies": 54,
+          "coordinates": 3292,
+          "inverse_bodies": 9,
+          "observer_bodies": 9,
+          "occ": 144,
+          "pairs": 7,
+          "parser_bytes": 3847,
+          "physical_bodies": 9,
+          "replay_bodies": 9,
+          "report-framing_bodies": 9,
+          "source_bodies": 9,
+          "transitions": 126
+        },
+        "mutant": "law",
+        "relation_checks": {
+          "f00-empty": true,
+          "f05-copy-fails": true,
+          "f10-transport": true
+        },
+        "shared_N4_palettes": [
+          [],
+          []
+        ]
+      }
+    }
+  ],
+  "utc": "2026-11-01T21:02:16.258024+00:00"
+}
