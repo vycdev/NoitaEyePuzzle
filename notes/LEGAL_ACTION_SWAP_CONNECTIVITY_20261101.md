@@ -230,6 +230,14 @@ driver was written for delivery and not executed; eight reserves remain unused.
 Original UTC, raw Git/source pins and rebase lineage are retained. Staged artifact
 and whitespace checks are delivery requirements; no research-map build occurs.
 
+Delivery checks passed. The initial parallel push was rejected, and ordinary
+rebase onto13246f1c produced freeze a63592f9 / scientific delivery dbb20594.
+Both full task-scope Git diffs before/after rebase are empty. Original raw
+freeze49e88a12 and delivery35336944 objects remain under local preservation
+refs, with their exact commit payloads and verified object IDs committed in
+the [lineage receipt](../results/legal_action_swap_connectivity_20261101/GIT_LINEAGE.json).
+Frozen source blobs and all scientific streams remain unchanged.
+
 Only this note, this task's results directory and step862 pending handoff are
 owned. Shared IDEAS/README/AGENTS/map and other pending files are untouched.
 No Eye/private fixture/historical answer/other-clone/corpus/game/saves/login/
