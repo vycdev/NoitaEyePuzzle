@@ -224,8 +224,12 @@ recorded in DELIVERY_PROVENANCE.json. No scientific stream is rerun at delivery.
 
 Only own task files and pending846 are changed; no shared IDEAS/README/map/AGENTS
 edits, other pending files, map build or other-clone writes. Staged artifact and
-whitespace checks are required before delivery commit; Git uses one pack thread
-and disables automatic maintenance. No external post/contact, package/download,
+whitespace checks pass before delivery commit; Git uses one pack thread
+and disables automatic maintenance. The first push was rejected because origin
+advanced; a clean rebase preserves every own source/output byte, with all four
+old/new commit path diffs empty. Original delivery05c60782 maps to0399a4b4;
+original full freeze6bcfa85d maps toc55c6aa5 and active resealdf49b285 to5da8192a.
+No incoming scientific output was inspected or awaited. No external post/contact, package/download,
 game/Steam/login, settings, power/event-log action or private/historical-answer
 input. Owner98%+proven-equivalence gate unchanged/unused. No family weights,
 recovered key bits, natural-source likelihood, passive identifiability, new
