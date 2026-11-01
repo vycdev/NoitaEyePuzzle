@@ -1,0 +1,74 @@
+{
+  "all_numerical_including_controllers_cpu_upper_bound_seconds": 17.635146,
+  "bound_justification": "At most one serial worker plus its controller, neither creates descendants; combined CPU<=2*wall. wait4 records exact worker inclusive CPU; controller CPU is conservatively bounded, not claimed measured.",
+  "late_controls": 0,
+  "native_including_controllers_cpu_upper_bound_seconds": 4.39806,
+  "native_main_and_rebuild_worker_cpu_seconds": 2.0890630000000003,
+  "numerical_relaunches": 0,
+  "receipts": {
+    "controls_0.watch": {
+      "capped": false,
+      "collected": true,
+      "cpu_error": false,
+      "cpu_seconds": 0.382664,
+      "descendants_created_by_child": 0,
+      "forwarded": false,
+      "signal": 0,
+      "startup_stall": false,
+      "status": 0,
+      "wall_seconds": 0.414463
+    },
+    "interrupt_0.watch": {
+      "capped": false,
+      "collected": true,
+      "cpu_error": false,
+      "cpu_seconds": 0.152108,
+      "descendants_created_by_child": 0,
+      "forwarded": true,
+      "signal": 15,
+      "startup_stall": false,
+      "status": 0,
+      "wall_seconds": 1.16494
+    },
+    "main_0.watch": {
+      "capped": false,
+      "collected": true,
+      "cpu_error": false,
+      "cpu_seconds": 0.996523,
+      "descendants_created_by_child": 0,
+      "forwarded": false,
+      "signal": 0,
+      "startup_stall": false,
+      "status": 0,
+      "wall_seconds": 1.00793
+    },
+    "pilot_0.watch": {
+      "capped": false,
+      "collected": true,
+      "cpu_error": false,
+      "cpu_seconds": 6.13687,
+      "descendants_created_by_child": 0,
+      "forwarded": false,
+      "signal": 0,
+      "startup_stall": false,
+      "status": 0,
+      "wall_seconds": 6.20408
+    },
+    "rebuild_0.watch": {
+      "capped": false,
+      "collected": true,
+      "cpu_error": false,
+      "cpu_seconds": 1.09254,
+      "descendants_created_by_child": 0,
+      "forwarded": false,
+      "signal": 0,
+      "startup_stall": false,
+      "status": 0,
+      "wall_seconds": 1.1911
+    }
+  },
+  "scientific_logic_repairs": 0,
+  "setup": "One compile-only correction removed unavailable rusage_v0 child fields; worker creates no descendants. No scientific run preceded complete controls. All sealed scientific/runtime source hashes unchanged.",
+  "startup_stalls": 0,
+  "worker_cpu_seconds_sum": 8.760705
+}
