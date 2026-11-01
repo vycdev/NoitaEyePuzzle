@@ -11,6 +11,11 @@ law, recovery credit or actual-input permission follows.
 
 The owned proof and entire instrument were Git-committed at **10:47:27 UTC**,
 `faabcfa2b9170e001fd9aa2da58af2e6c75f42e3`, before numerical outcomes.
+Origin advanced during delivery; the conflict-free rebase preserves identical
+scientific bytes. The original pre-outcome commit is retained by the pushed
+tag `step818-freeze-faabcfa2`; [Git provenance](../results/interval_encoder_redteam_20261101/GIT_DELIVERY.json)
+records both histories. An incoming819 pending filename was seen after rebase,
+but its content remains unopened under this task's explicit819/820 restriction.
 The final authority is [AUDIT_FINAL.json](../results/interval_encoder_redteam_20261101/AUDIT_FINAL.json)
 with [FINAL_ACCOUNTING.json](../results/interval_encoder_redteam_20261101/FINAL_ACCOUNTING.json).
 Step816 remains **CONTROL_ORDER_MISSED**, with its extra density/maximality proof

@@ -4,6 +4,8 @@ Final scientific verdict REPLICATION_COMPLETE, corrected proof scope only.
 Historical816 CONTROL_ORDER_MISSED and density withdrawal remain unchanged.
 No Eye input, natural text or external download is needed. Python standard
 library only. Frozen source/proof/recipes: commitfaabcfa2, before outcomes.
+The original commit remains available as tag `step818-freeze-faabcfa2` after
+delivery's conflict-free rebase; GIT_DELIVERY.json records both commit histories.
 
 Use an isolated fresh checkout of that commit to repeat scientific execution;
 never overwrite/reuse the recorded attempt directories or receipt names. The
