@@ -1,0 +1,69 @@
+{
+  "utc": "2026-11-02T11:54:55.566798+00:00",
+  "reference_texts_first_check": {
+    "kalevala_english_pg5186.txt": "EXPOSED_STUDY_BOOK",
+    "kalevala_finnish_pg7000.txt": "EXPOSED_STUDY_BOOK",
+    "newton_ms28_english_tablet.txt": "U1, already894 untouched"
+  },
+  "study_ids": [
+    1400,
+    1342,
+    5186,
+    11940,
+    13691,
+    13920,
+    36190,
+    7000,
+    45046
+  ],
+  "scope": "Targeted candidate title/ID/author scan of the explicit tracked notes and book/input/source/corpus/manifest JSON allowlist. Does not establish absence from unrecorded experiments. Files in scratch/raw/truth were neither searched nor opened. Only the allowlisted public reference files were considered locally.",
+  "exposure_allowlist": {
+    "path": "results/record_window_redteam_20261102/generated/exposure_paths.txt",
+    "n": 3189,
+    "sha256": "7fc666176d83b79d73c08baa499a34d6a4844b843eec9e4fa4e628cb1e05b128"
+  },
+  "books": {
+    "U1": {
+      "title": "Newton English Tablet",
+      "language": "en",
+      "path": "data/reference_texts/newton_ms28_english_tablet.txt",
+      "url": "https://newton.dlib.indiana.edu/text/ALCH00017/normalized",
+      "bytes": 1267,
+      "sha256": "c9b5713cf76b1ecd3dd5954802d7976578248094b8a50aab2de08d9e8a88bc19",
+      "exposure": "REUSED_894_UNTOUCHED_BOOK; fresh899 seeds would be required",
+      "ready": true,
+      "url_provenance": "data/reference_texts/newton_ms28_manifest.json source.url"
+    },
+    "U2": {
+      "title": "The Story of the Glittering Plain",
+      "language": "en",
+      "gutenberg": 2565,
+      "url": "https://www.gutenberg.org/ebooks/2565.txt.utf-8",
+      "metadata_url": "https://www.gutenberg.org/ebooks/2565",
+      "exposure_hits": [],
+      "exposure": "NO_RECORDED_PRIOR_SOURCE_USE",
+      "ready": true,
+      "resolved_url": "https://www.gutenberg.org/cache/epub/2565/pg2565.txt",
+      "bytes": 270042,
+      "sha256": "d6bca0115f901d902f79be149f13cfaa87fec5da69b63916e353905cffa3a680",
+      "path": "results/record_window_redteam_20261102/generated/pg2565.txt"
+    },
+    "U3": {
+      "title": "Ennen ja nykyään 1",
+      "language": "fi",
+      "gutenberg": 15988,
+      "url": "https://www.gutenberg.org/ebooks/15988.txt.utf-8",
+      "metadata_url": "https://www.gutenberg.org/ebooks/15988",
+      "exposure_hits": [],
+      "exposure": "NO_RECORDED_PRIOR_SOURCE_USE",
+      "ready": true,
+      "resolved_url": "https://www.gutenberg.org/cache/epub/15988/pg15988.txt",
+      "bytes": 299105,
+      "sha256": "aad993be0c4e712ea776677ac8f9a1461a90c8fbeb460f5c270c7116f1b9d8dd",
+      "path": "results/record_window_redteam_20261102/generated/pg15988.txt"
+    }
+  },
+  "untouched_packets_encrypted": 0,
+  "pre_stage2": true,
+  "seconds": 16.174898833036423
+}

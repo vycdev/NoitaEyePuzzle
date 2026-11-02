@@ -1,0 +1,74 @@
+{
+  "scope_line": "Finnish not graded; credit English-scoped.",
+  "status": "PASS",
+  "passed": true,
+  "REAL": {
+    "I_ARC": {
+      "MAPW": {
+        "k": 376,
+        "n": 512,
+        "reference": 1515,
+        "reference_n": 2048,
+        "p": 0.8045880264593148
+      },
+      "LATE5": {
+        "k": 135,
+        "n": 512,
+        "reference": 577,
+        "reference_n": 2048,
+        "p": 0.41448877467865053
+      }
+    },
+    "K_N1": {
+      "MAPW": {
+        "k": 376,
+        "n": 512,
+        "reference": 1515,
+        "reference_n": 2048,
+        "p": 0.8045880264593148
+      },
+      "LATE5": {
+        "k": 130,
+        "n": 512,
+        "reference": 533,
+        "reference_n": 2048,
+        "p": 0.7693285455129173
+      }
+    }
+  },
+  "REAL_design": "Frozen903| deterministic512-index subset of saved2048 REAL; exact native re-encryption, independent inverse and observer, replay control not fresh source validation",
+  "REAL_exact_reencryptions": 1024,
+  "faults": {
+    "lag_bin_off_by_one": {
+      "errors": [
+        "LAG_BIN"
+      ],
+      "label": "FAILED_CONTROL",
+      "scope_line": "Finnish not graded; credit English-scoped."
+    },
+    "cross_packet_joint": {
+      "errors": [
+        "CROSS_PACKET_JOINT"
+      ],
+      "label": "FAILED_CONTROL",
+      "scope_line": "Finnish not graded; credit English-scoped."
+    },
+    "retained_shared_records": {
+      "errors": [
+        "RETAINED_SHARED_RECORDS"
+      ],
+      "label": "FAILED_CONTROL",
+      "scope_line": "Finnish not graded; credit English-scoped."
+    },
+    "header_shares_past_bound": {
+      "errors": [
+        "HEADER_PAST_BOUND"
+      ],
+      "label": "FAILED_CONTROL",
+      "scope_line": "Finnish not graded; credit English-scoped."
+    }
+  },
+  "clean_label": "RED_TEAM_HOLDS",
+  "integrity_errors": [],
+  "machine_seconds": 39.39917375007644
+}

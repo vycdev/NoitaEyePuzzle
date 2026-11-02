@@ -1,0 +1,157 @@
+{
+  "scope_line": "Finnish not graded; credit English-scoped.",
+  "before_any_untouched_encryption": true,
+  "allocations": {
+    "U1": {
+      "HDR_I": 8192,
+      "DRF_I": 4096,
+      "HDR_K": 2048
+    },
+    "U2": {
+      "HDR_I": 4096,
+      "HDR_K": 2048
+    }
+  },
+  "cells": {
+    "U1/HDR_I": {
+      "n": 8192,
+      "machine": "I_ARC",
+      "forecasts": {
+        "894_untouched": {
+          "MAPW_rate": 0.099609375,
+          "joint_rate": 0.021484375,
+          "expected_joint": 176.0,
+          "expected_floor": 0.02,
+          "verdict_probability": {
+            "HOLDS": 0.8293400738441229,
+            "FAILS": 0.0015675026232671615,
+            "UNRESOLVED": 0.16909242353260995
+          }
+        },
+        "903_English_study": {
+          "MAPW_rate": 0.2119140625,
+          "joint_rate": 0.0390625,
+          "expected_joint": 320.0,
+          "expected_floor": 0.03476715087890625,
+          "verdict_probability": {
+            "HOLDS": 0.9861994307247017,
+            "FAILS": 8.12652276387796e-06,
+            "UNRESOLVED": 0.013792442752534391
+          }
+        }
+      }
+    },
+    "U1/DRF_I": {
+      "n": 4096,
+      "machine": "I_ARC",
+      "forecasts": {
+        "894_untouched": {
+          "MAPW_rate": 0.1064453125,
+          "joint_rate": 0.013671875,
+          "expected_joint": 56.0,
+          "expected_floor": 0.02,
+          "verdict_probability": {
+            "HOLDS": 0.0006053060283888788,
+            "FAILS": 0.8725025026253443,
+            "UNRESOLVED": 0.12689219134626673
+          }
+        },
+        "903_English_study": {
+          "status": "NO_STAGE1_DRF_CELL",
+          "reason": "No extra agreement encryption authorized; 894 untouched alternative is predeclared drift forecast"
+        }
+      }
+    },
+    "U1/HDR_K": {
+      "n": 2048,
+      "machine": "K_N1",
+      "forecasts": {
+        "894_untouched": {
+          "MAPW_rate": 0.083984375,
+          "joint_rate": 0.013671875,
+          "expected_joint": 28.0,
+          "expected_floor": 0.02,
+          "verdict_probability": {
+            "HOLDS": 0.011933159510298691,
+            "FAILS": 0.5500345624827583,
+            "UNRESOLVED": 0.438032278006943
+          }
+        },
+        "903_English_study": {
+          "MAPW_rate": 0.20947265625,
+          "joint_rate": 0.04052734375,
+          "expected_joint": 83.0,
+          "expected_floor": 0.027616024017333984,
+          "verdict_probability": {
+            "HOLDS": 0.9996108515977528,
+            "FAILS": 3.4186064813346314e-08,
+            "UNRESOLVED": 0.000389114216182428
+          }
+        }
+      }
+    },
+    "U2/HDR_I": {
+      "n": 4096,
+      "machine": "I_ARC",
+      "forecasts": {
+        "894_untouched": {
+          "MAPW_rate": 0.099609375,
+          "joint_rate": 0.021484375,
+          "expected_joint": 88.0,
+          "expected_floor": 0.02,
+          "verdict_probability": {
+            "HOLDS": 0.7554465900372918,
+            "FAILS": 0.004156342509387028,
+            "UNRESOLVED": 0.2403970674533212
+          }
+        },
+        "903_English_study": {
+          "MAPW_rate": 0.2119140625,
+          "joint_rate": 0.0390625,
+          "expected_joint": 160.0,
+          "expected_floor": 0.03476715087890625,
+          "verdict_probability": {
+            "HOLDS": 0.9397673375475106,
+            "FAILS": 0.00011833794523764087,
+            "UNRESOLVED": 0.06011432450725173
+          }
+        }
+      }
+    },
+    "U2/HDR_K": {
+      "n": 2048,
+      "machine": "K_N1",
+      "forecasts": {
+        "894_untouched": {
+          "MAPW_rate": 0.083984375,
+          "joint_rate": 0.013671875,
+          "expected_joint": 28.0,
+          "expected_floor": 0.02,
+          "verdict_probability": {
+            "HOLDS": 0.011933159510298691,
+            "FAILS": 0.5500345624827583,
+            "UNRESOLVED": 0.438032278006943
+          }
+        },
+        "903_English_study": {
+          "MAPW_rate": 0.20947265625,
+          "joint_rate": 0.04052734375,
+          "expected_joint": 83.0,
+          "expected_floor": 0.027616024017333984,
+          "verdict_probability": {
+            "HOLDS": 0.9996108515977528,
+            "FAILS": 3.4186064813346314e-08,
+            "UNRESOLVED": 0.000389114216182428
+          }
+        }
+      }
+    }
+  },
+  "drift_FAILS_power": 0.8725025026253443,
+  "requested_rounded_drift_rate": 0.0137,
+  "rounded_drift_FAILS_power": 0.8691581460333048,
+  "null_assumption": "zero paired null joint events, as in English agreement; probabilities integrate binomial MAPW and conditional joint, not source-book uncertainty",
+  "book_transfer": "894 untouched is Newton U1 only; U2 forecast explicitly transfers U1 rates. Study forecast transfers English study rates to each book. No claim of author/book population power.",
+  "sample_cuts": [],
+  "power_lost_to_cuts": 0
+}
