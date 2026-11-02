@@ -1,0 +1,41 @@
+{
+  "choices": {
+    "ALPHA": 3,
+    "NAT": 4
+  },
+  "forecasts": {
+    "ALPHA_G0W3": {
+      "main": true,
+      "rates": {
+        "FSL": 0.0390625,
+        "SB3L": 0.09375
+      }
+    },
+    "ALPHA_G3W3": {
+      "main": true,
+      "rates": {
+        "FSL": 0.046875,
+        "SB3L": 0.0625
+      }
+    },
+    "NAT_G0W4": {
+      "main": false,
+      "rates": {
+        "SB3L": 0.0078125
+      }
+    },
+    "NAT_G3W3": {
+      "main": false,
+      "rates": {
+        "FSL": 0.0,
+        "SB3L": 0.0
+      }
+    }
+  },
+  "pilot_only": true,
+  "rule": "LATE5 then CMm5 then smallerw; whole measured JOINT51 rate >=.02 on any text; no main read",
+  "selected": [
+    "ALPHA_G0W3",
+    "ALPHA_G3W3"
+  ]
+}

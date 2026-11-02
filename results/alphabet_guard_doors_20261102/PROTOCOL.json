@@ -1,0 +1,85 @@
+{
+  "step": 882,
+  "start_utc": "2026-11-02T05:37:11Z",
+  "awake_limit_s": 12600,
+  "workers": 2,
+  "main_combined_limit_s": 2700,
+  "stage_limits_s": {
+    "A": 1500,
+    "theory": 1800,
+    "kernel": 2400,
+    "text_controls": 1800,
+    "pilot": 1500,
+    "Bmain": 1200
+  },
+  "seeds": {
+    "A": 882100000,
+    "delay0": 882200000,
+    "kernel": 882300000,
+    "controls": 882400000,
+    "pilot": 882500000,
+    "main": 882600000
+  },
+  "A_labels": [
+    "FAILED_CONTROL",
+    "INCOMPLETE",
+    "TAPE_ONLY",
+    "K_SUFFICES",
+    "W_NEEDED",
+    "TAPE_MIXED"
+  ],
+  "B_labels": [
+    "FAILED_CONTROL",
+    "INCOMPLETE",
+    "UNPOWERED",
+    "NO_KERNEL",
+    "KERNEL_WITHOUT_LATE",
+    "ESCAPE_BOTH",
+    "ESCAPE_A",
+    "ESCAPE_G",
+    "ESCAPE_MIXED"
+  ],
+  "A_rule": "879 exact first-match comparison rules; only K_SUFFICES requires pilot power .80; W_NEEDED remains live",
+  "B_rule": "JOINT51 >= .02 and >=4*REF; one-sided Fisher two-sample p<.002 vs REF and own null; LATE5 >=.5*REF; any SB3L/FSL cell",
+  "folds": {
+    "en": {
+      "J": "I",
+      "Q": "K",
+      "X": "S",
+      "Z": "S"
+    },
+    "fi": {
+      "B": "P",
+      "C": "K",
+      "F": "V",
+      "Q": "K",
+      "W": "V",
+      "X": "S",
+      "Z": "S",
+      "\u00c5": "O"
+    }
+  },
+  "box": [
+    [
+      2,
+      8
+    ],
+    [
+      3,
+      15
+    ],
+    [
+      18,
+      34
+    ]
+  ],
+  "selection": "SB3L frozen delay: greatest LATE5, then CMm5, then smaller w in2,3,4; forecast JOINT51<.02 stops main",
+  "posthoc": [
+    "gap box",
+    "2% floor",
+    "43-bit threshold",
+    "two doors based on Eye19",
+    "repeat A after pilot"
+  ],
+  "inputs": "synthetic; committed Eye comparator only; existing K0 code, not step881; exclude880/881"
+}
