@@ -1,0 +1,73 @@
+{
+  "faults": [
+    {
+      "error": "face outside bank",
+      "fault": "wrong_action_row",
+      "label": "FAILED_CONTROL"
+    },
+    {
+      "error": "face outside bank",
+      "fault": "shifted_origin",
+      "label": "FAILED_CONTROL"
+    },
+    {
+      "error": "",
+      "fault": "bank_site_off_by_one",
+      "label": "FAILED_CONTROL"
+    },
+    {
+      "error": "supplied label changed",
+      "fault": "label_pinned_wrong",
+      "label": "FAILED_CONTROL"
+    },
+    {
+      "error": "independent decode mismatch",
+      "fault": "witness_fails_reencryption",
+      "label": "FAILED_CONTROL"
+    },
+    {
+      "error": "capped run counted as SAT",
+      "fault": "cap_counted_as_success",
+      "label": "FAILED_CONTROL"
+    }
+  ],
+  "historical_passes": 32,
+  "label_fixtures": [
+    {
+      "actual": "FAILED_CONTROL",
+      "expected": "FAILED_CONTROL"
+    },
+    {
+      "actual": "INCOMPLETE",
+      "expected": "INCOMPLETE"
+    },
+    {
+      "actual": "LU2_SAME",
+      "expected": "LU2_SAME"
+    },
+    {
+      "actual": "LU2_SAME",
+      "expected": "LU2_SAME"
+    },
+    {
+      "actual": "LU2_MOVED",
+      "expected": "LU2_MOVED"
+    },
+    {
+      "actual": "LU2_OPEN",
+      "expected": "LU2_OPEN"
+    }
+  ],
+  "passed": true,
+  "seconds": 27.09432087512687,
+  "tiny_counts": [
+    1,
+    0,
+    1,
+    0,
+    372,
+    322,
+    42,
+    6
+  ]
+}

@@ -1,3 +1,22 @@
+## Daily summary — November 2, 2026 (UTC), step888
+
+We tested whether a program can recover card labels when every shuffle rule is supplied.
+The new program follows repeated cards forward and backward and checks that each label occupies a different site.
+It solved 2 old failures, passed 2 of four generated-text and 4 of four book-text trials at 48 hidden labels, and passed 0 of four book-text trials at 64.
+The recipe timing check did not pass its true-key controls, and the reading-bank test remained closed.
+No Eye message was read or fitted, and readable text appeared only in planted synthetic controls.
+
+<!-- step888 label-wall -->
+## Step888 — Initial-label wall with every action supplied
+
+|Date / Tier / ID|Hypothesis and test|Result and numbers|Scope|
+|---|---|---|---|
+|2026-11-02 / Tier1 /888-diagnosis|Four884L48 failures,300s trace; exact domain snapshots and sampled conflict-core replay.|UNCLEAR for cipher evidence; deepest146/111/63/62; sampled far>10 cores31/31/17/8 of32. [Report](LABEL_WALL_20261102.md).|Only label decisions; deepest may fail the following path pass; no plaintext inference.|
+|2026-11-02 / Tier1 /888-LU2|Bidirectional suffix occurrence/letter paths, Hall domain filtering and cross-body frontier tie-break;32 historical anchors and exact eight tiny catalogues.|UNCLEAR for cipher evidence; LU2_SAME; pilot complete successes2/4, doubled-depth2/4. [Pilot](../results/label_wall_20261102/PILOT.json).|Known actions/bank/origin; no language, source equalities or unknown-action search; no recovery-gate credit.|
+|2026-11-02 / Tier1 /888-refute|Fresh WALK positives before16wrong parameters/plant,83unknown labels,60s caps.|UNCLEAR for cipher evidence; FAILED_CONTROL; positive SAT0/4. [Rows](../results/label_wall_20261102/REFUTE.csv).|A capped-pass cost is not an exhaustive refutation price; bank rung conditional onLU2_OPEN.|
+|2026-11-02 / Tier1 /888-fresh|Fresh paired-source curve, nestedL48/64/83,600s/case; stop each source below3/4.|UNCLEAR for cipher evidence; GIBBS L48=2/4; PLAIN L48=4/4; PLAIN L64=0/4. [Curve](../results/label_wall_20261102/CURVE.csv).|Complete legal labels,>=98% and exact physical re-encryption; partials never pass; no recovery-gate credit.|
+|888-U1 / unstarted|Dependency-local learned label clauses, exact catalogue retention, then repeat the same four-failure pilot.|UNBUILT; not started.|Single best next agent-only task.|
+
 ## Daily summary — November 2, 2026 (UTC), step 884
 
 We tested eight ways to generate the shuffle rules, including recipes that reuse only one short key.

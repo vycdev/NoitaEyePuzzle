@@ -1,0 +1,170 @@
+{
+  "arm": "LU2",
+  "capped": null,
+  "label": "FAILED_CONTROL",
+  "loop_price": null,
+  "n": 0,
+  "planned_wrong": 64,
+  "positive_rows": [
+    {
+      "L": 83,
+      "arm": "LU2",
+      "branches": 1756,
+      "cap_seconds": 60,
+      "complete": false,
+      "conflicts": 1278,
+      "correct": 9,
+      "decision_depth": 42,
+      "deepest": 192,
+      "id": "walk888_true0",
+      "input_pin": {
+        "bytes": 19006,
+        "path": "results/label_wall_20261102/generated/inputs/walk888_true0.json",
+        "sha256": "e5b76dd3e4705d527f24433c13688051d87f40a1d853565f1cd756ec20e9b64f"
+      },
+      "kind": "GIBBS",
+      "language": "en",
+      "nodes": 1757,
+      "output_pin": {
+        "bytes": 807,
+        "path": "results/label_wall_20261102/generated/outputs/walk888_true0_LU2.json",
+        "sha256": "3cac176ddb956a7e27046aa69fc14a8cdd84b549c74ab47aa17d490312783c3f"
+      },
+      "parameter": [
+        13,
+        11,
+        11,
+        3
+      ],
+      "pass_case": false,
+      "plant_id": "walk888_0",
+      "reencrypt": false,
+      "role": "positive",
+      "seconds": 60.0008,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "witnesses": 0
+    },
+    {
+      "L": 83,
+      "arm": "LU2",
+      "branches": 1752,
+      "cap_seconds": 60,
+      "complete": false,
+      "conflicts": 1357,
+      "correct": 13,
+      "decision_depth": 40,
+      "deepest": 160,
+      "id": "walk888_true1",
+      "input_pin": {
+        "bytes": 19004,
+        "path": "results/label_wall_20261102/generated/inputs/walk888_true1.json",
+        "sha256": "9ff3319cca8272e42732e8111cee5ac7c9bb0da71ac564bdf6157d593e673279"
+      },
+      "kind": "GIBBS",
+      "language": "fi",
+      "nodes": 1753,
+      "output_pin": {
+        "bytes": 755,
+        "path": "results/label_wall_20261102/generated/outputs/walk888_true1_LU2.json",
+        "sha256": "03171337f96050afaf9da9dea316aa7749e168f50d6768c3431649aa7b356b51"
+      },
+      "parameter": [
+        13,
+        12,
+        13,
+        12
+      ],
+      "pass_case": false,
+      "plant_id": "walk888_1",
+      "reencrypt": false,
+      "role": "positive",
+      "seconds": 60.0027,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "witnesses": 0
+    },
+    {
+      "L": 83,
+      "arm": "LU2",
+      "branches": 1309,
+      "cap_seconds": 60,
+      "complete": false,
+      "conflicts": 887,
+      "correct": 3,
+      "decision_depth": 38,
+      "deepest": 92,
+      "id": "walk888_true2",
+      "input_pin": {
+        "bytes": 19022,
+        "path": "results/label_wall_20261102/generated/inputs/walk888_true2.json",
+        "sha256": "8cb772d94a9c25f2e6d05fea4f6cd18b2268f0fd41f48167cc0aaef72573132f"
+      },
+      "kind": "PLAIN",
+      "language": "en",
+      "nodes": 1310,
+      "output_pin": {
+        "bytes": 578,
+        "path": "results/label_wall_20261102/generated/outputs/walk888_true2_LU2.json",
+        "sha256": "8abb68aedbb82f6a64fac30d01eb82aec0bd1590461c44ecf31db3e89520ea56"
+      },
+      "parameter": [
+        5,
+        8,
+        8,
+        4
+      ],
+      "pass_case": false,
+      "plant_id": "walk888_2",
+      "reencrypt": false,
+      "role": "positive",
+      "seconds": 60.0018,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "witnesses": 0
+    },
+    {
+      "L": 83,
+      "arm": "LU2",
+      "branches": 1421,
+      "cap_seconds": 60,
+      "complete": false,
+      "conflicts": 1007,
+      "correct": 5,
+      "decision_depth": 36,
+      "deepest": 65,
+      "id": "walk888_true3",
+      "input_pin": {
+        "bytes": 19021,
+        "path": "results/label_wall_20261102/generated/inputs/walk888_true3.json",
+        "sha256": "8059b9c0e99fe2d4a2cb2cd59355f494ab6b96d321cd3ba749ce4dad5aa287f7"
+      },
+      "kind": "PLAIN",
+      "language": "fi",
+      "nodes": 1422,
+      "output_pin": {
+        "bytes": 503,
+        "path": "results/label_wall_20261102/generated/outputs/walk888_true3_LU2.json",
+        "sha256": "0929f616e49e92c9f5f87d2d10b19a24566419035879d83c4c4b283dd92da510"
+      },
+      "parameter": [
+        5,
+        4,
+        9,
+        5
+      ],
+      "pass_case": false,
+      "plant_id": "walk888_3",
+      "reencrypt": false,
+      "role": "positive",
+      "seconds": 60.0045,
+      "status": "UNKNOWN",
+      "total": 1027,
+      "witnesses": 0
+    }
+  ],
+  "reason": "true WALK parameter did not reach SAT within 60s with all 83 labels unknown; wrong-parameter stage stopped",
+  "refuted": null,
+  "rows": [],
+  "seconds": 121.94129287521355
+}
