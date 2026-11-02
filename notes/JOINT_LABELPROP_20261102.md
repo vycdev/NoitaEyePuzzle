@@ -1,8 +1,8 @@
 # Joint label-domain propagation and Marathon62 D gates — step948, lane3
 
-No readable Eye text appeared in D1/D2/D4: all three **EYE_EMPTY**, zero legal/admitted keys, and all twelve Eye-parent nulls zero keys. Joint status: **ANCHOR_RUNNING**.
+No readable Eye text appeared in D1/D2/D4: all three **EYE_EMPTY**, zero legal/admitted keys, and all twelve Eye-parent nulls zero keys. Joint status: **LABELS_STILL_WALL**.
 
-Start 2026-11-02T22:51:34+00:00; checkpoint 2026-11-02T23:36:00.299615+00:00; 44.438 awake minutes of210. Conservative numerical charge 35.379/130 machine minutes; Stage1 3.429/15, Stages3–4 30.010/110. One serial numerical search worker; compilation/audits briefly use a second slot. No subagents. The independent daemon queue runs under its own frozen cap.
+Start 2026-11-02T22:51:34+00:00; checkpoint 2026-11-02T23:49:21.811606+00:00; 57.797 awake minutes of210. Conservative numerical charge 57.118/130 machine minutes; Stage1 3.429/15, Stages3–4 50.249/110. One serial numerical search worker; compilation/audits briefly use a second slot. No subagents. The independent daemon queue runs under its own frozen cap.
 
 Stage G: **SLOT_BUSY**, current job `small_key_gate`. See compact STAGE_G receipts for exact state, queue transitions, package verification and any mandatory-condition failure. The historical928 result, if collected, is held under937 PRUNE_UNSOUND; it never authorizes an old B2/H3 A27 Eye run. L1 R2 package SHA925622914b42176fd311d15763fd669396597c61cedc666a26395e8d1faf2dbd and51file pins pass. The unchanged request is the only initial queue submission.
 
@@ -30,6 +30,29 @@ Fresh synthetic public PG2161/2162 plants andPG2163kernel-null use924three-lette
 
 ## Anchor, diagnostic and forecast
 
+|Call|Status|Seconds|Nodes|Root label-domain total before→after|Path cuts (all search nodes)|Hall cuts (all search nodes)|
+|---|---|---:|---:|---|---:|---:|
+|anchor_plant0_baseline|UNKNOWN|600.128|96927|6553→6553|0|0|
+|anchor_plant0_lprop|UNKNOWN|600.261|3924|6553→3616|39695|31119|
+|anchor_plant1_baseline|UNKNOWN|600.206|86558|6553→6553|0|0|
+|anchor_plant1_lprop|UNKNOWN|600.178|4566|6553→4726|52452|29792|
+|anchor_null_lprop|UNKNOWN|600.168|4081|6553→3788|59664|42062|
+
+The requested anchor supplies all actions and ordered relative reader offsets, leaving initial labels and the absolute origin free, with no plaintext crib. The initial native invocations also contained the true absolute origin; the independently implemented ORIGIN_EQUIVALENCE83-origin census proves that full supplied action support and the relative offsets admit exactly that one origin in EACH plant. Thus the absolute-bank native calls are exactly the free-origin search after legal-support preprocessing. This correction and the input-only relative-reader supply packets were recorded before any anchor output seal/grading; no source,seed,ciphertext,solver,budget or selection changed and no call was rerun. The owned harness runs one unpartitioned DFS on the unique supported bank, with a600-second native cap; it does not retain the120-second root-half slicing used in935. Both comparison arms use this identical harness; the baseline disables only the new LPROP code in the copied binary. Each call has600seconds; partial prefixes never count as recovered/readable text. All five anchor outputs are sealed before grading. The924null has its own complete legal key but is searched under donor0supplied records: it is a conditional operational negative, inside the fully unknown model by construction. UNKNOWN does not certify an empty null.
+
+The explicit anchor stop skips the ladder. The single bounded diagnostic uses f=.75supplied labels on the same two plants, with the same actions/readers, at590seconds each; it is exposed synthetic diagnosis, not gate evidence.
+
+- diagnostic_plant0_f075: SAT, 4.634s, root domains 6553→233.
+- diagnostic_plant1_f075: SAT, 7.293s, root domains 6553→366.
+
+Forecast: **NO_SLOPE**; Anchor did not solve both plants; ladder prohibited. Fewer than three solved points per plant; UNKNOWN caps are not solve-time samples. No finite48-hour or10-hour readiness claim, GATE_JOINT948, joint long-job program or request draft is earned.
+
+Root-only attribution (no DFS/backtracking; cuts count unique removed values within that propagation):
+
+- 0, f=0: 6553→3616; backward-path cuts 2819, matching cuts 118.
+- 0, f=0.75: 6553→233; backward-path cuts 5595, matching cuts 725.
+- 1, f=0: 6553→4726; backward-path cuts 1827, matching cuts 0.
+- 1, f=0.75: 6553→366; backward-path cuts 5311, matching cuts 876.
 
 ## Preservation and reproduction
 
@@ -37,4 +60,4 @@ Historical code, source commitments and receipts are unchanged; REUSE_PINS_SUPPL
 
 Reproduce synthetic work only in NEW owned output paths: m62d948_gate.py prepare/execute (never replay m62d948_eye.py);jlp948_build.py,clang++ -O3 -std=c++17jlp948_native.cpp andjlp948_audit.cpp;jlp948_check.py;jlp948_sound_finalize.py;jlp948_run.py prepare/anchor;jlp948_independent.py. Python3.12,numpy,scipy,z3,clang++ suffice. Use repository-local TMPDIR/cache and one numerical worker; frozen inputs/outputs are one-shot. Detailed JSON receipts and ignored-bulk manifest are under results/joint_labelprop_20261102/. No research-map build runs in this side lane.
 
-NEXT: Finish the frozen anchor and the conditional queue collection within the step cap.
+NEXT: Develop initial-label propagation that uses joint plaintext-equality constraints across card paths, starting from the two failed fully supplied-action/readers plants.

@@ -24,7 +24,10 @@ def run():
    assert sha(sealed['path'])==sealed['sha256'];z=read(sealed['path'])
    if z['status']=='SAT':
     p=read(z['input']['path']);assert m.physical(z['key'],z['plaintext'])==p['cipher'];flat=sum(z['plaintext'],[]);assert all(len({flat[q]for q in group})==1 for group in m.groups(p));assert m.geom(p)['passages']==18
-   outputs.append(dict(id=z['id'],status=z['status'],sealed=True,complete_physical_reencryption=z['status']=='SAT'))
+   truth_retained=None
+   if 'plant'in z['id']and z.get('root_domains_after'):
+    index=int(z['id'].split('plant')[1][0]);truekey=read(G/'answers'/f'plant{index}.json')['key'];truth_retained=all(p in z['root_domains_after'][c]for p,c in enumerate(truekey['D']));assert truth_retained,'LPROP_UNSOUND_FRESH_ROOT'
+   outputs.append(dict(id=z['id'],status=z['status'],sealed=True,complete_physical_reencryption=z['status']=='SAT',fresh_true_initial_labels_retained=truth_retained))
  pins=read(R/'REUSE_PINS_SUPPLEMENT.json')['files']
  for pin in pins:assert sha(pin['path'])==pin['sha256']
  out=dict(label='PASS',sources=rows,outputs=outputs,historical_pins_preserved=len(pins),Eye_arrays_read_hashed_fitted=False)
