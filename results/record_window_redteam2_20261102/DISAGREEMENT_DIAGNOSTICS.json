@@ -1,0 +1,186 @@
+{
+  "status": "REPORT_ONLY_NO_TUNING",
+  "failing_tests": {
+    "HDR_I": {
+      "LATE5": {
+        "new": 261,
+        "old": 417,
+        "n": 2048,
+        "old_n": 2048,
+        "p": 5.4356256585517655e-11
+      }
+    },
+    "HDR_K": {
+      "LATE5": {
+        "new": 324,
+        "old": 396,
+        "n": 2048,
+        "old_n": 2048,
+        "p": 0.003120660233755063
+      }
+    }
+  },
+  "language_report_only": {
+    "HDR_I": {
+      "en": {
+        "MAPW": {
+          "new": 205,
+          "old": 203,
+          "n": 1024,
+          "old_n": 1024,
+          "p": 0.9118956042972843
+        },
+        "LATE5": {
+          "new": 199,
+          "old": 215,
+          "n": 1024,
+          "old_n": 1024,
+          "p": 0.37866600853835697
+        },
+        "joint": {
+          "new": 36,
+          "old": 46,
+          "n": 1024,
+          "old_n": 1024,
+          "p": 0.2596959865640691
+        }
+      },
+      "fi": {
+        "MAPW": {
+          "new": 24,
+          "old": 78,
+          "n": 1024,
+          "old_n": 1024,
+          "p": 4.131563995521051e-08
+        },
+        "LATE5": {
+          "new": 62,
+          "old": 202,
+          "n": 1024,
+          "old_n": 1024,
+          "p": 2.6573962524188533e-20
+        },
+        "joint": {
+          "new": 6,
+          "old": 10,
+          "n": 1024,
+          "old_n": 1024,
+          "p": 0.31541269827796314
+        }
+      }
+    },
+    "HDR_K": {
+      "en": {
+        "MAPW": {
+          "new": 204,
+          "old": 196,
+          "n": 1024,
+          "old_n": 1024,
+          "p": 0.6556628875638821
+        },
+        "LATE5": {
+          "new": 188,
+          "old": 189,
+          "n": 1024,
+          "old_n": 1024,
+          "p": 0.9545314739473681
+        },
+        "joint": {
+          "new": 38,
+          "old": 32,
+          "n": 1024,
+          "old_n": 1024,
+          "p": 0.46556359962104776
+        }
+      },
+      "fi": {
+        "MAPW": {
+          "new": 26,
+          "old": 87,
+          "n": 1024,
+          "old_n": 1024,
+          "p": 3.557072222057638e-09
+        },
+        "LATE5": {
+          "new": 136,
+          "old": 207,
+          "n": 1024,
+          "old_n": 1024,
+          "p": 2.6504227727324264e-05
+        },
+        "joint": {
+          "new": 4,
+          "old": 20,
+          "n": 1024,
+          "old_n": 1024,
+          "p": 0.0010187643658914184
+        }
+      }
+    }
+  },
+  "clause_comparisons": {
+    "HDR_I": {
+      "new_first_fail": {
+        "bin0>6": 501,
+        "S2<45": 370,
+        "bin3<28": 199,
+        "bin1<8": 248,
+        "PASS": 261,
+        "bin2>24": 264,
+        "S2>95": 186,
+        "bin4>24": 19
+      },
+      "reference_first_fail": {
+        "PASS": 417,
+        "S2<45": 5,
+        "S2>95": 332,
+        "bin0>6": 488,
+        "bin1<8": 235,
+        "bin2>24": 432,
+        "bin3<28": 107,
+        "bin4>24": 32
+      },
+      "new_deep": [
+        3.09765625,
+        9.57373046875,
+        24.4423828125,
+        40.54443359375,
+        1.14208984375
+      ],
+      "reference_deep": null,
+      "frozen_reading": "PROSE_READINGS clauses2–4:12-word fillers, two complete appendix objects required to fit, backward packing1..7/0..3, private status keeps its independent public filler draw. These readings are unchanged; no one-clause causal attribution is established without a new authorized diagnostic."
+    },
+    "HDR_K": {
+      "new_first_fail": {
+        "S2>95": 333,
+        "S2<45": 246,
+        "bin2>24": 332,
+        "bin0>6": 418,
+        "bin4>24": 39,
+        "bin3<28": 240,
+        "bin1<8": 116,
+        "PASS": 324
+      },
+      "reference_first_fail": {
+        "PASS": 396,
+        "S2>95": 724,
+        "bin0>6": 333,
+        "bin1<8": 17,
+        "bin2>24": 462,
+        "bin3<28": 68,
+        "bin4>24": 48
+      },
+      "new_deep": [
+        2.6611328125,
+        14.26904296875,
+        21.63525390625,
+        34.8984375,
+        1.083984375
+      ],
+      "reference_deep": null,
+      "frozen_reading": "PROSE_READINGS clauses2–4:12-word fillers, two complete appendix objects required to fit, backward packing1..7/0..3, private status keeps its independent public filler draw. These readings are unchanged; no one-clause causal attribution is established without a new authorized diagnostic."
+    }
+  },
+  "original_scientific_code_access": "still prohibited: stage1b did not pass; no forbidden diagnostic read performed",
+  "meaning": "Statistical generator disagreement, not proof of an error in894 or exclusion of RW_HEADER. The CMm5 repair is resolved. Exact source-law sampling/appendix/status contract remains the next reconciliation issue."
+}
