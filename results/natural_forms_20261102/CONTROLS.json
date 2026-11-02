@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "positive": {
+    "n": 2048,
+    "joint": 47,
+    "rate": 0.02294921875,
+    "reference_joint": 212,
+    "reference_n": 8192,
+    "two_sided_p": 0.45009525768498837,
+    "null_joint": 0,
+    "null_rate": 0.0,
+    "reference_null_rate": 0.0001220703125
+  },
+  "faults": {
+    "lag_bin_off_by_one": {
+      "errors": [
+        "LAG_BIN"
+      ],
+      "label": "FAILED_CONTROL"
+    },
+    "cross_packet_conjunction": {
+      "errors": [
+        "CROSS_PACKET_JOINT"
+      ],
+      "label": "FAILED_CONTROL"
+    },
+    "null_keeps_long_repeat": {
+      "errors": [
+        "NULL_LONG_REPEAT",
+        "NULL_UNCHANGED"
+      ],
+      "label": "FAILED_CONTROL"
+    },
+    "wrong_body_order": {
+      "errors": [
+        "WRONG_BODY_ORDER"
+      ],
+      "label": "FAILED_CONTROL"
+    }
+  },
+  "errors": [],
+  "independent_inverse_bodies": 36864,
+  "seconds": 79.08144316705875
+}
