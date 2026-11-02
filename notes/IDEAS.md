@@ -1,3 +1,38 @@
+## Daily summary — November 2, 2026 (UTC), step900
+
+We tested sixteen measurements of repeated symbols that stay the same when every symbol is renamed.
+Ten of the measurement recipes were new, and the checks deliberately mixed public book text with fresh artificial card keys.
+The known positive comparison passed, every same-machine comparison stayed within its allowed range, and all four deliberately broken cases were caught.
+None of the new measurements passed the required test on both source variants, so the larger study and the Eye comparison stopped.
+No readable unknown text appeared, and the next task is to test whether the small-key machine’s weak difference comes from the card positions it reads or its shuffle rules.
+
+<!-- step900 marathon54 -->
+## Step900 — Marathon54: new relabel-invariant observables
+
+|Date / Tier / ID|Hypothesis / expected observation and test|Result and numbers|Scope|
+|---|---|---|---|
+|2026-11-02 / Tier1 /900-O01|Mean number of distinct faces strictly inside retained arcs. Expected: K guard redirects and B2 reused reflections may change the diversity accumulated before a face returns; KW/SMALL.|NOTHING; best graded held-out AUC 0.533669 (KW/SB3L); minimum arm two-bit power 0.00%.|887 long-lag equality bins and FREQ_ENTROPY discard intervening distinctness; NEW. [Proposal](../results/marathon54_20261102/PROPOSALS.md); finite source/key priors only.|
+|2026-11-02 / Tier1 /900-O02|Population CV squared of retained arc lengths, variance divided by squared mean. Expected: B2's short rule table can produce a mixture of unusually persistent and rapidly revisited faces; SMALL.|NOTHING; best graded held-out AUC 0.536560 (SMALL/SB3L); minimum arm two-bit power 0.00%.|Old first-return/hazard work and 887 long-gap bins; EXTENSION. [Proposal](../results/marathon54_20261102/PROPOSALS.md); finite source/key priors only.|
+|2026-11-02 / Tier1 /900-O03|Crossing arc pairs s<u<t<v, divided by all unordered retained arc pairs in the same body. Expected: K's spare-site reuse can change interleaving of return histories; KW, smaller effect expected.|NOTHING; best graded held-out AUC 0.538895 (KW_DOOR/FSL); minimum arm two-bit power 0.00%.|887 counts gaps but not arc intersection; no arc-crossing recipe found; NEW. [Proposal](../results/marathon54_20261102/PROPOSALS.md); finite source/key priors only.|
+|2026-11-02 / Tier1 /900-O04|Strictly nested retained arc pairs s<u<v<t, with the O03 denominator. Expected: Structured B2 action supports could retain nested groups of faces; SMALL.|NOTHING; best graded held-out AUC 0.555611 (SMALL/FSL); minimum arm two-bit power 0.00%.|887 gaps and old repeat graphs, not nesting of consecutive returns; NEW. [Proposal](../results/marathon54_20261102/PROPOSALS.md); finite source/key priors only.|
+|2026-11-02 / Tier1 /900-O05|Pearson correlation of log lengths of successive retained arcs of the same face, requiring the arcs share an endpoint. Expected: Repeated access to K's spare site and B2's reused row structure may correlate successive waiting times; KW/SMALL.|NOTHING; best graded held-out AUC 0.501709 (KW_DOOR/SB3L); minimum arm two-bit power 0.00%.|Old first-return timing and 887 GUARD_G2_DISPERSION; NEW serial renewal recipe. [Proposal](../results/marathon54_20261102/PROPOSALS.md); finite source/key priors only.|
+|2026-11-02 / Tier1 /900-O06|Number of repeated ordered trigrams within a suffix body, counting pairs of starts at least 13 apart. Expected: A text-independent deck should retain common transitions and repeated words much more strongly than I_ARC; positive control and SMALL.|NOTHING; best graded held-out AUC 0.507866 (SMALL/FSL); minimum arm two-bit power 0.00%.|Old digram/trigram and compression screens; EXTENSION, not new n-gram credit. [Proposal](../results/marathon54_20261102/PROPOSALS.md); finite source/key priors only.|
+|2026-11-02 / Tier1 /900-O07|Number of reversed ordered trigram pairs at starts at least 13 apart; the earlier trigram equals the reverse of the later. Expected: B2's reflection pair construction may create reversible local routes; SMALL.|NOTHING; best graded held-out AUC 0.513512 (KW/SB3L); minimum arm two-bit power 0.00%.|Old reversed-word and graph tests; EXTENSION. [Proposal](../results/marathon54_20261102/PROPOSALS.md); finite source/key priors only.|
+|2026-11-02 / Tier1 /900-O08|For every pair of adjacent edges within one suffix body separated by at least13 starts, count identical directed edges minus reversed edges, divided by eligible edge pairs. Expected: B2 reflection pairs may increase reversal relative to directed reuse; SMALL.|NOTHING; best graded held-out AUC 0.521339 (SMALL/FSL); minimum arm two-bit power 0.00%.|887 T_b is transition concentration without temporal orientation; NEW long-separated flow imbalance. [Proposal](../results/marathon54_20261102/PROPOSALS.md); finite source/key priors only.|
+|2026-11-02 / Tier1 /900-O09|Trace(H^3)/max(1,trace(H^2))^(3/2), H the pooled symmetric adjacent-transition count matrix on suffixes, diagonal zero. Expected: Repeated B2 rules may yield a more clustered transition graph; SMALL. This uses all graph edges, not only short-gap returns.|NOTHING; best graded held-out AUC 0.717751 (SMALL/FSL); minimum arm two-bit power 2.34%.|887 transition chi-square and map triangles, not transition-graph closed walks; EXTENSION spectral observable. [Proposal](../results/marathon54_20261102/PROPOSALS.md); finite source/key priors only.|
+|2026-11-02 / Tier1 /900-O10|Largest eigenvalue divided by trace of Z Z^T, Z[b,c]=suffix count minus body length/83. Expected: K guard acts on one spare site and can concentrate body covariance into one direction; KW.|NOTHING; best graded held-out AUC 0.516739 (KW_DOOR/FSL); minimum arm two-bit power 0.00%.|887 C6 sums cross-body covariance; NEW spectral shape of the body-frequency Gram matrix. [Proposal](../results/marathon54_20261102/PROPOSALS.md); finite source/key priors only.|
+|2026-11-02 / Tier1 /900-O11|Population variance of the 36 pairwise cosine similarities of rows of Z, zero norm cosine zero. Expected: K guard activity differs by body and can create heterogeneous shared-face signatures; KW.|NOTHING; best graded held-out AUC 0.557465 (SMALL/FSL); minimum arm two-bit power 0.00%.|887 C6 and EW_b, not pairwise covariance heterogeneity; NEW. [Proposal](../results/marathon54_20261102/PROPOSALS.md); finite source/key priors only.|
+|2026-11-02 / Tier1 /900-O12|Sum over faces and body pairs of min(r_bc,r_dc), where r_bc is the number of retained arcs of face c in body b. Expected: A shared K spare site or B2 support may make the same faces recur in several bodies; KW/SMALL.|NOTHING; best graded held-out AUC 0.555969 (KW_DOOR/FSL); minimum arm two-bit power 0.00%.|887 long-lag bins and cross-body frequency correlation discard return-face identity; NEW. [Proposal](../results/marathon54_20261102/PROPOSALS.md); finite source/key priors only.|
+|2026-11-02 / Tier1 /900-O13|For each retained arc, test whether its outgoing ordered edge at t previously occurred in that body at a start <=t-13; report the fraction (omit t at body end). Expected: B2 reused reflections may preserve a returned face's outgoing route; SMALL.|NOTHING; best graded held-out AUC 0.540726 (SMALL/FSL); minimum arm two-bit power 0.00%.|887 transitions plus long-gap bins separately; NEW conditional outgoing-route reuse. [Proposal](../results/marathon54_20261102/PROPOSALS.md); finite source/key priors only.|
+|2026-11-02 / Tier1 /900-O14|Collision count of restricted-growth equality patterns of disjoint length24 suffix windows; within a body require starts at least24 apart; require >=3 repeated positions in each pattern. Expected: B2's small action catalogue may create repeated canonical local histories; SMALL.|NOTHING; best graded held-out AUC 0.507576 (SMALL/FSL); minimum arm two-bit power 0.00%.|887 passages already detect long isomorphs; EXTENSION window multiplicity, not independent map evidence. [Proposal](../results/marathon54_20261102/PROPOSALS.md); finite source/key priors only.|
+|2026-11-02 / Tier1 /900-O15|Average over bodies and suffix prefix lengths m=13..n of distinct(x[:m])/m. Expected: B2 may explore the output palette less evenly over time; SMALL.|NOTHING; best graded held-out AUC 0.518478 (SMALL/SB3L); minimum arm two-bit power 0.00%.|Old occupancy/first-return and 887 frequency quantiles; EXTENSION discovery curve. [Proposal](../results/marathon54_20261102/PROPOSALS.md); finite source/key priors only.|
+|2026-11-02 / Tier1 /900-O16|For lags13..82, g_d=sum_b count(x_b[t]=x_b[t+d]) divided by available positions; contrast mean g_d at d in{13,14,26,28,39,42,52,56,65,70,78} minus mean at the other lags. Expected: B2's 14/13 reflection supports may leave long-period return structure; SMALL.|NOTHING; best graded held-out AUC 0.558044 (SMALL/FSL); minimum arm two-bit power 0.00%.|887 coarse long-lag bins; NEW fixed 13/14 comb tied to B2 support sizes, not a scanned best period. [Proposal](../results/marathon54_20261102/PROPOSALS.md); finite source/key priors only.|
+|2026-11-02 / Tier1 /900-controls|Known text-independent CL1 differs from I_ARC; same-machine fresh keys do not; four faults fail.|CONTROLS_OK; S2 positive AUC SB3L 0.994713, FSL 0.998795;0/34 null failures;4/4 faults;32×32 relabellings.|S2 control-only addendum during generation before comparison numbers; two pre-number construction repairs, fresh final cohort. [Report](MARATHON54_20261102.md).|
+|2026-11-02 / Tier1 /900-pilot|Fresh256 train+256 held-out/arm/text; single-packet>=2-bit evidence correct on>=60% of each arm; AUC>=.75.|KW NO_SEPARATOR; SMALL NO_SEPARATOR;7,168 pilot packets; passing {'KW': [], 'SMALL': []}.|KW requires both sources and natural/A22 replication; report-only K0P earns no weight. [Pilot](../results/marathon54_20261102/PILOT.json).|
+|2026-11-02 / Tier1 /900-placement|Only a successful frozen pilot/main allows one committed Eye-statistic computation.|Eye reads 0; no readable unknown text, key fit, recovery-gate credit or automatic family exclusion.|Main/placement protocol stop recorded explicitly when gated; no LR or central/misfit placement invented. [Freeze](../results/marathon54_20261102/FREEZE.json).|
+|2026-11-02 / Tier1 /900-rebuild|Separate literal counters, independent decode/re-encrypt and every label rebuilt from saved rows.|PASS;576 recounted packets;11,264 primary full packet decodes; all labels rebuilt.|One author, separate implementation and shared framing. [Recount](../results/marathon54_20261102/RECOUNT.json); [Rebuild](../results/marathon54_20261102/REBUILD.json).|
+|900-U1 / unstarted|Cross B2’s regular reader-bank prior with its reflection-row prior on fresh synthetic packets to identify what drives O09’s modest separation from I_ARC, without Eye access.|UNSTARTED.|Single best next agent-only task; no new run started here.|
+
 ## Daily summary — November 2, 2026 (UTC), step897
 
 We tested whether earlier matching text helps forecast repeated output symbols from six existing card machines.
@@ -20567,3 +20602,48 @@ Fourteen short-rule deck proposals, including seven scoped new ideas, were forec
 |1 / M53 seeded uniform key32|32|Not generated or graded; card-blind by planner rule|CARD_BLIND; no new coverage|
 |1 / M53 seeded uniform key40|40|Not generated or graded; card-blind by planner rule|CARD_BLIND; no new coverage|
 |1 / M53 seeded uniform key64|64|Not generated or graded; card-blind by planner rule|CARD_BLIND; no new coverage|
+
+
+<!-- step900 pending 78958b3a5ba8b59cce62b84c52a4c86410bd7ba5dbeb99bd5155cd81ab09a549 -->
+## Ready handoff folded by step900: step898_IDEAS_ROWS.md
+
+Original SHA256 `78958b3a5ba8b59cce62b84c52a4c86410bd7ba5dbeb99bd5155cd81ab09a549`; integrated administratively without rerunning or promoting its research.
+
+# Step898 pending Tier1 rows — lane3
+
+The B2 solver recovers whole unknown keys from natural public-book ciphertext cheaply after an exact four-emission label filter, but the frozen pilot is LANGUAGE_FAILS because every reachable NONE source control passes the language floor. The fresh replacement gate is GATE_FAILED; its full results, conservative cost forecasts and the disqualified earlier cohort are documented without Eye access or weight changes.
+
+|Tier1 idea|Scope and evidence|Disposition|
+|---|---|---|
+|898-A: B2 prose-first encoder and key-class audit|64/64 fresh byte matches after one caught composition correction; all A² keyword-pair factors injective, effective41.261916/42.173935bits; R016/16 exact unique known-text classes.|CONTROL; no recovery-gate credit from supplied plaintext.|
+|898-B: exact unkeyed warmup/route filter plus whole-packet4gram enumeration|Measured0.555–0.923million evaluated words/s; pilot rank1 in8/8 before floor,7/8 above; NONE512/512 calibration and8/8 pilot score-positive;759/uniform0.|LANGUAGE_FAILS; no weight movement.|
+|898-C: frozen full-key B2 natural-book gate and cost|B2 conservative full forecasts36.50sEN/99.81sFI at one worker; report-only six-rule forecast assumes B2 rates; replacement gate3/4 plants, 4 capped nulls, 0 score-positive nulls.|GATE_FAILED; first exposed cohort archived and uncredited; no Eye trial.|
+
+Report: [SMALL_KEY_SOLVER_20261102.md](SMALL_KEY_SOLVER_20261102.md). Compact receipts: results/small_key_solver_20261102/. Lane1 owns ledger folding and map rebuild.
+
+NEXT: Build deeper exact B2 card-path constraints for shared-opening ciphertexts, then price all-six-symbol search on fresh REAL/NONE synthetic packets without Eye access.
+
+
+<!-- step900 pending 8b6607929c5c5d31ab055b3ef5753b2d02588463f6ab3566269a0e54e081063f -->
+## Ready handoff folded by step900: step899_IDEAS_ROWS.md
+
+Original SHA256 `8b6607929c5c5d31ab055b3ef5753b2d02588463f6ab3566269a0e54e081063f`; integrated administratively without rerunning or promoting its research.
+
+|2026-11-02 / Tier1 / step899 record-window red-team|Independent prose-only rebuild of894 RW_HEADER, enlarged Newton and fresh EN/FI transport.|**BUILD_BLOCKED**: full CMm5 algebra/named-map exception contract absent from prose; original code access gated until full observer and generator agreement. Partial recount28,672 saved packets: zero implemented-field or CONFIRM-count differences;128 distinct key roundtrips pass. Fresh study, REAL controls, pilot, main and drift NOT_RUN; no weight change;891 factory red-team remains pending.|[Report](RECORD_WINDOW_REDTEAM_20261102.md)|
+
+The saved primary map/late counts reproduce exactly, including894’s Newton header22/1024 above its2% floor, but this is a recount of old packets. Two unused public books were pinned; no fresh-book/Finnish result exists, and a complete prose-only card contract is required before the requested red-team can grade894’s credit.
+
+
+<!-- step900 pending 0aa5ef3edbb0bb60d3d922e6d7ae28329addf7e9e3f82c7f99c90b9fb97cd0f0 -->
+## Ready handoff folded by step900: step901_IDEAS_ROWS.md
+
+Original SHA256 `0aa5ef3edbb0bb60d3d922e6d7ae28329addf7e9e3f82c7f99c90b9fb97cd0f0`; integrated administratively without rerunning or promoting its research.
+
+The inherited map counter matches the earlier saved results exactly, but the rebuilt source does not match the required study distribution. No new book was encrypted, no readable unknown text appeared, and the earlier credit remains untested by this run.
+
+|ID|Hypothesis / expected observation|Test / numerical result|Tier1 outcome|
+|---|---|---|---|
+|901-RW-PIN|Pinned CMm5 instrument should reproduce 894 exactly.|Earliest 770 predicate/751 algebra/770 closures; 8/8 cells, 0/12,288 parent flag differences; 899’s 28,672 graded-field recount retained.|NOTHING: no observer bug.|
+|901-RW-REBUILD|Independent RW_HEADER prose rebuild should agree before fresh-book replication.|Two 2048-parent cohorts, each paired null; pooled p values 0.013859091, 5.4356257e-11, 0.15230375, 0.012352115, 0.0031206602, 0.29673341 in HDR_I MAPW/LATE5/joint then HDR_K order; label REBUILD_DISAGREES. Untouched n=0, heavy 0 / unknown 0.|UNCLEAR: source-contract disagreement; no cipher SIGNAL.|
+
+Details: [RECORD_WINDOW_REDTEAM2_20261102](RECORD_WINDOW_REDTEAM2_20261102.md). Finnish scope: untouched Finnish untested; study language split report-only.

@@ -1,9 +1,11 @@
 # Noita Eye Messages
 
-**Unsolved; no readable Eye text or key recovered.** Step897 measured 783,360 controlled-history probes under 384 keys for six committed machines, then tested a frozen shared-key/run packet forecast.
+**Unsolved; no readable Eye text or key recovered.** Marathon54 tested 16 relabel-invariant observables, 10 new exact recipes, on fresh synthetic packets.
 
-The result is **UNPOWERED**. Short-gap restarted fields account for 8.60 extra late ties per packet in 895’s T7 miss, while cross-pair covariance carries most early-bin variance. All five fault controls were caught. The separate fresh T7 control matches median S2 closely (95 forecast, 94 observed) but misses LATE5 (11 observed versus 99%[0,3]) and early-bin variance. [Report and pilot results](notes/YIELD_KERNEL2_20261102.md).
+Controls passed: CL1/I_ARC benchmark AUC 0.9947/0.9988; all 34 same-machine null checks passed; 4/4 injected faults caught. Pilot best held-out AUCs: natural K/W 0.5337, A22 replica 0.5560, B2/I_ARC 0.7178.
 
-The binding gate leaves all six own-machine main transfers and required aligned-text budgets unmeasured. No Eye input was fitted, weights changed or recovery-gate credit earned. Historical qualifications remain in the [research ledger](notes/IDEAS.md) and [research map](research-map.html).
+Final labels: **KW NO_SEPARATOR; SMALL NO_SEPARATOR**. Eye reads: 0. [Full report and limits](notes/MARATHON54_20261102.md). Historical qualifications remain in the [ledger](notes/IDEAS.md) and [research map](research-map.html).
 
-NEXT: Test a joint nine-body kernel with scattered short-match histories and explicit mismatch-gap aging.
+Lane1 also folded 3 ready handoffs: the B2 recovery gate failed; the first record-window review was blocked; its follow-up source rebuild disagreed. Their original qualifications remain in the ledger; integration adds no replay or credit.
+
+NEXT: Cross B2’s regular reader-bank prior with its reflection-row prior on fresh synthetic packets to identify what drives O09’s modest separation from I_ARC, without Eye access.

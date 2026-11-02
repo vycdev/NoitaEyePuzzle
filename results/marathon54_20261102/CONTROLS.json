@@ -1,0 +1,4136 @@
+{
+  "anchor_tables": {
+    "NULL": {
+      "FSL": {
+        "AUC": 0.5160446166992188,
+        "calibration": [
+          {
+            "LR_bin": [
+              null,
+              -2
+            ],
+            "negative": 1,
+            "observed_positive_share": 0.5,
+            "positive": 1
+          },
+          {
+            "LR_bin": [
+              -2,
+              0
+            ],
+            "negative": 109,
+            "observed_positive_share": 0.49065420560747663,
+            "positive": 105
+          },
+          {
+            "LR_bin": [
+              0,
+              2
+            ],
+            "negative": 146,
+            "observed_positive_share": 0.5034013605442177,
+            "positive": 148
+          },
+          {
+            "LR_bin": [
+              2,
+              null
+            ],
+            "negative": 0,
+            "observed_positive_share": 1.0,
+            "positive": 2
+          }
+        ],
+        "correct_two_bit_negative": 0.00390625,
+        "correct_two_bit_positive": 0.0078125,
+        "model": {
+          "bandwidth": 4.071921775830609,
+          "sd": 13.376655832630533,
+          "sha256": "b02069e5188e19052720b81eb08fe167268d3e0f8af497b67a012c81a776be1d",
+          "training_values_rebuild_from_saved_S2": true
+        },
+        "n_test_arm": 256,
+        "n_train_arm": 256,
+        "passes": false,
+        "power_min": 0.00390625
+      },
+      "SB3L": {
+        "AUC": 0.4967498779296875,
+        "calibration": [
+          {
+            "LR_bin": [
+              null,
+              -2
+            ],
+            "negative": 1,
+            "observed_positive_share": 0.5,
+            "positive": 1
+          },
+          {
+            "LR_bin": [
+              -2,
+              0
+            ],
+            "negative": 227,
+            "observed_positive_share": 0.4988962472406181,
+            "positive": 226
+          },
+          {
+            "LR_bin": [
+              0,
+              2
+            ],
+            "negative": 28,
+            "observed_positive_share": 0.5087719298245614,
+            "positive": 29
+          },
+          {
+            "LR_bin": [
+              2,
+              null
+            ],
+            "negative": 0,
+            "observed_positive_share": null,
+            "positive": 0
+          }
+        ],
+        "correct_two_bit_negative": 0.00390625,
+        "correct_two_bit_positive": 0.0,
+        "model": {
+          "bandwidth": 4.299654281921017,
+          "sd": 14.124779083414843,
+          "sha256": "bfd9edbd2b8b6599dae773427a9371483c12369eb3864847523a582f49029bcf",
+          "training_values_rebuild_from_saved_S2": true
+        },
+        "n_test_arm": 256,
+        "n_train_arm": 256,
+        "passes": false,
+        "power_min": 0.0
+      }
+    },
+    "POSITIVE": {
+      "FSL": {
+        "AUC": 0.9987945556640625,
+        "calibration": [
+          {
+            "LR_bin": [
+              null,
+              -2
+            ],
+            "negative": 234,
+            "observed_positive_share": 0.0,
+            "positive": 0
+          },
+          {
+            "LR_bin": [
+              -2,
+              0
+            ],
+            "negative": 16,
+            "observed_positive_share": 0.15789473684210525,
+            "positive": 3
+          },
+          {
+            "LR_bin": [
+              0,
+              2
+            ],
+            "negative": 6,
+            "observed_positive_share": 0.6842105263157895,
+            "positive": 13
+          },
+          {
+            "LR_bin": [
+              2,
+              null
+            ],
+            "negative": 0,
+            "observed_positive_share": 1.0,
+            "positive": 240
+          }
+        ],
+        "correct_two_bit_negative": 0.9140625,
+        "correct_two_bit_positive": 0.9375,
+        "model": {
+          "bandwidth": 10.082426732589376,
+          "sd": 33.121744420556915,
+          "sha256": "cb2c9cd72cec1de329f471d9676ed693006f3ca33b743e1f777ea415864ca7d4",
+          "training_values_rebuild_from_saved_S2": true
+        },
+        "n_test_arm": 256,
+        "n_train_arm": 256,
+        "passes": true,
+        "power_min": 0.9140625
+      },
+      "SB3L": {
+        "AUC": 0.9947128295898438,
+        "calibration": [
+          {
+            "LR_bin": [
+              null,
+              -2
+            ],
+            "negative": 227,
+            "observed_positive_share": 0.0,
+            "positive": 0
+          },
+          {
+            "LR_bin": [
+              -2,
+              0
+            ],
+            "negative": 18,
+            "observed_positive_share": 0.05263157894736842,
+            "positive": 1
+          },
+          {
+            "LR_bin": [
+              0,
+              2
+            ],
+            "negative": 5,
+            "observed_positive_share": 0.7222222222222222,
+            "positive": 13
+          },
+          {
+            "LR_bin": [
+              2,
+              null
+            ],
+            "negative": 6,
+            "observed_positive_share": 0.9758064516129032,
+            "positive": 242
+          }
+        ],
+        "correct_two_bit_negative": 0.88671875,
+        "correct_two_bit_positive": 0.9453125,
+        "model": {
+          "bandwidth": 9.929540506952765,
+          "sd": 32.61949842112986,
+          "sha256": "a82f31443b58c47dfaacd10a8fa1ae69bbdbb9c73d4ea71c76ac9d592f0164f8",
+          "training_values_rebuild_from_saved_S2": true
+        },
+        "n_test_arm": 256,
+        "n_train_arm": 256,
+        "passes": true,
+        "power_min": 0.88671875
+      }
+    }
+  },
+  "density_store": {
+    "path": "results/marathon54_20261102/generated/controls_density_models.json",
+    "sha256": "2204f46f9f7053b5e686e57c7c26ade9b7fac6dc196a073ea8c9509a668377f2"
+  },
+  "fault_row_pin": {
+    "path": "results/marathon54_20261102/generated/fault_packets.json",
+    "sha256": "7f3a34459bd59304f0fbe5ebb60c89006c582f8d6797aa908e9f764fa18e679f"
+  },
+  "faults": {
+    "leaked_machine_tag": {
+      "label": "FAILED_CONTROL",
+      "reason": "MACHINE_TAG_LEAK"
+    },
+    "relabel_dependent_count": {
+      "label": "FAILED_CONTROL",
+      "reason": "REMEASUREMENT"
+    },
+    "train_heldout_overlap": {
+      "label": "FAILED_CONTROL",
+      "reason": "TRAIN_TEST_OVERLAP"
+    },
+    "wrong_Eye_receipt": {
+      "label": "FAILED_CONTROL",
+      "reason": "WRONG_EYE_RECEIPT"
+    }
+  },
+  "faults_pass": true,
+  "final": {
+    "label": "CONTROLS_OK"
+  },
+  "invariance": {
+    "max_abs_difference": 3.0531133177191805e-16,
+    "packets": 32,
+    "passed": true,
+    "relabelings_each": 32,
+    "scalar_comparisons": 16384
+  },
+  "invariance_pass": true,
+  "n_test_arm_text": 256,
+  "n_train_arm_text": 256,
+  "null_failures": [],
+  "null_pass": true,
+  "operational_baseline": {
+    "label": "CONTROLS_OK"
+  },
+  "positive_best": {
+    "FSL": {
+      "AUC": 0.9987945556640625,
+      "observable": "S2_CONTROL_ONLY"
+    },
+    "SB3L": {
+      "AUC": 0.9947128295898438,
+      "observable": "S2_CONTROL_ONLY"
+    }
+  },
+  "positive_control_addendum": {
+    "before_comparison_numbers": true,
+    "path": "CONTROL_ADDENDUM.md",
+    "sha256": "c0d0ced9bd4117155eb9e3c1fd3d300f2821f089b5cbedd7771a4a593cffa38a"
+  },
+  "positive_pass": true,
+  "raw_eye_reads": 0,
+  "tables": {
+    "NULL": {
+      "FSL": {
+        "O01": {
+          "AUC": 0.4993133544921875,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 141,
+              "observed_positive_share": 0.4946236559139785,
+              "positive": 138
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 113,
+              "observed_positive_share": 0.5108225108225108,
+              "positive": 118
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 2,
+              "observed_positive_share": 0.0,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 0.28757132153094817,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "NULL",
+              "FSL",
+              "O01"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.9446995318738785,
+            "sha256": "63fde360339712f86d67b82b1bd710f1555bbdec40794805af522a6cd17ea100"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O02": {
+          "AUC": 0.4632720947265625,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 124,
+              "observed_positive_share": 0.5390334572490706,
+              "positive": 145
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 132,
+              "observed_positive_share": 0.45228215767634855,
+              "positive": 109
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": 1.0,
+              "positive": 2
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0078125,
+          "model": {
+            "bandwidth": 0.007257060827839574,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "NULL",
+              "FSL",
+              "O02"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.023840144873773502,
+            "sha256": "08c5df1c82acc0ac756bf96156e5a49c123efea7961a9aab2da7d1eb339bee31"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O03": {
+          "AUC": 0.45261383056640625,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 1,
+              "observed_positive_share": 0.0,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 145,
+              "observed_positive_share": 0.5166666666666667,
+              "positive": 155
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 106,
+              "observed_positive_share": 0.48292682926829267,
+              "positive": 99
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 4,
+              "observed_positive_share": 0.3333333333333333,
+              "positive": 2
+            }
+          ],
+          "correct_two_bit_negative": 0.00390625,
+          "correct_two_bit_positive": 0.0078125,
+          "model": {
+            "bandwidth": 0.00486978930079739,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "NULL",
+              "FSL",
+              "O03"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.015997727618651345,
+            "sha256": "68c558af4cf8f68255bef452d85e0171c3a4adbe022d1a59c996e66565c0892b"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.00390625
+        },
+        "O04": {
+          "AUC": 0.499664306640625,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 156,
+              "observed_positive_share": 0.48514851485148514,
+              "positive": 147
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 97,
+              "observed_positive_share": 0.5174129353233831,
+              "positive": 104
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 3,
+              "observed_positive_share": 0.625,
+              "positive": 5
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.01953125,
+          "model": {
+            "bandwidth": 0.0054522636876123,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "NULL",
+              "FSL",
+              "O04"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.01791121216788638,
+            "sha256": "ffb0cbb8ba21c4b027822f63c3b261c2cc256c3ae631743879ff4b5e033400b8"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O05": {
+          "AUC": 0.5030670166015625,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 167,
+              "observed_positive_share": 0.4954682779456193,
+              "positive": 164
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 89,
+              "observed_positive_share": 0.5082872928176796,
+              "positive": 92
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 0.04407524125374325,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "NULL",
+              "FSL",
+              "O05"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.14479141924852362,
+            "sha256": "a0158164d2489d7efc17fa08960e4533ee4ebeb874de2d52bea3142635c3929c"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O06": {
+          "AUC": 0.5097198486328125,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": 1.0,
+              "positive": 1
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 17,
+              "observed_positive_share": 0.39285714285714285,
+              "positive": 11
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 239,
+              "observed_positive_share": 0.505175983436853,
+              "positive": 244
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 0.09323307472115784,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "NULL",
+              "FSL",
+              "O06"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.30627964421257964,
+            "sha256": "57a0674f2f6f696159fa67f2d5c655440d25394b641fd6238e0a0d0889f6c425"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O07": {
+          "AUC": 0.5099334716796875,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 16,
+              "observed_positive_share": 0.38461538461538464,
+              "positive": 10
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 240,
+              "observed_positive_share": 0.5061728395061729,
+              "positive": 246
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 0.08328458269691344,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "NULL",
+              "FSL",
+              "O07"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.27359788822898357,
+            "sha256": "e0353d10514a57b7897246a264dbd4b3b52bf7a9d244b6a7431fd1585da47cf9"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O08": {
+          "AUC": 0.47644805908203125,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 137,
+              "observed_positive_share": 0.5259515570934256,
+              "positive": 152
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 119,
+              "observed_positive_share": 0.46153846153846156,
+              "positive": 102
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": 1.0,
+              "positive": 2
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0078125,
+          "model": {
+            "bandwidth": 2.9994527198772374e-05,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "NULL",
+              "FSL",
+              "O08"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 9.853491527808381e-05,
+            "sha256": "a4ecff4294a17e718c0268b68a826211695a87d5fda71f4429bcef393a41823a"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O09": {
+          "AUC": 0.5134735107421875,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 1,
+              "observed_positive_share": 0.0,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 163,
+              "observed_positive_share": 0.5030487804878049,
+              "positive": 165
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 92,
+              "observed_positive_share": 0.49171270718232046,
+              "positive": 89
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": 1.0,
+              "positive": 2
+            }
+          ],
+          "correct_two_bit_negative": 0.00390625,
+          "correct_two_bit_positive": 0.0078125,
+          "model": {
+            "bandwidth": 0.0017264810220180998,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "NULL",
+              "FSL",
+              "O09"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.005671656702784622,
+            "sha256": "a21e3e3cfd8b400d5487b61dd1244c54fdb2699b174ae1018dc8ad5fac8cd79b"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.00390625
+        },
+        "O10": {
+          "AUC": 0.52313232421875,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 141,
+              "observed_positive_share": 0.47191011235955055,
+              "positive": 126
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 115,
+              "observed_positive_share": 0.5306122448979592,
+              "positive": 130
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 0.004500081314958235,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "NULL",
+              "FSL",
+              "O10"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.014783201221189642,
+            "sha256": "eab783a955a6a376b98bf7fd4c5f286aec92e507c66927cd60671c53501562d6"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O11": {
+          "AUC": 0.5331573486328125,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 127,
+              "observed_positive_share": 0.4708333333333333,
+              "positive": 113
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 129,
+              "observed_positive_share": 0.5257352941176471,
+              "positive": 143
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 0.0009054065516954238,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "NULL",
+              "FSL",
+              "O11"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.0029743478626054814,
+            "sha256": "1b0c2a02679e2aa9c808bd2cfdacc388dfc66a42bf12445c30567b81cc02a92f"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O12": {
+          "AUC": 0.5247879028320312,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 111,
+              "observed_positive_share": 0.4931506849315068,
+              "positive": 108
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 145,
+              "observed_positive_share": 0.5017182130584192,
+              "positive": 146
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": 1.0,
+              "positive": 2
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0078125,
+          "model": {
+            "bandwidth": 7.325894899507064,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "NULL",
+              "FSL",
+              "O12"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 24.066271439298408,
+            "sha256": "13091ec8ec85fc508b4fd26434df8996e360e7d897f1c8bee7630d8f2fd0d701"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O13": {
+          "AUC": 0.525543212890625,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 2,
+              "observed_positive_share": 0.0,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 95,
+              "observed_positive_share": 0.489247311827957,
+              "positive": 91
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 159,
+              "observed_positive_share": 0.5092592592592593,
+              "positive": 165
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.0078125,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 0.002751722489180012,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "NULL",
+              "FSL",
+              "O13"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.009039673822604802,
+            "sha256": "04d7907dd441ee7b17270dc5e4b6e9b3d97f0722259d35441f554912a8e0f0e3"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O14": {
+          "AUC": 0.4750518798828125,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 166,
+              "observed_positive_share": 0.5257142857142857,
+              "positive": 184
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 87,
+              "observed_positive_share": 0.44936708860759494,
+              "positive": 71
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 3,
+              "observed_positive_share": 0.25,
+              "positive": 1
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.00390625,
+          "model": {
+            "bandwidth": 7.81416348074081,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "NULL",
+              "FSL",
+              "O14"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 25.670280829610995,
+            "sha256": "38656f1913a0b802790fa0a2238c43830f1d58f35fff2500815e2d65da55a95b"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O15": {
+          "AUC": 0.535369873046875,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 177,
+              "observed_positive_share": 0.47005988023952094,
+              "positive": 157
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 78,
+              "observed_positive_share": 0.5568181818181818,
+              "positive": 98
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 1,
+              "observed_positive_share": 0.5,
+              "positive": 1
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.00390625,
+          "model": {
+            "bandwidth": 0.003799300943435785,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "NULL",
+              "FSL",
+              "O15"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.01248107009977177,
+            "sha256": "5ca0e1288180251bd7ee4ca062b24ebab2ec873a62d33f02d0fc052c67edf615"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O16": {
+          "AUC": 0.5259552001953125,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 154,
+              "observed_positive_share": 0.4866666666666667,
+              "positive": 146
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 102,
+              "observed_positive_share": 0.5188679245283019,
+              "positive": 110
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 0.0005999414672376374,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "NULL",
+              "FSL",
+              "O16"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.001970865593390296,
+            "sha256": "345171151664108d0884591bd5fbd97758679353c84214760290b54b0cda96b7"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        }
+      },
+      "SB3L": {
+        "O01": {
+          "AUC": 0.4714202880859375,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 142,
+              "observed_positive_share": 0.5218855218855218,
+              "positive": 155
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 114,
+              "observed_positive_share": 0.4697674418604651,
+              "positive": 101
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 0.3118540538337719,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "NULL",
+              "SB3L",
+              "O01"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 1.0244706499289433,
+            "sha256": "2e9de1e20b9d6d07f4cf8890445cd1cc1246be9b2dc42eab0692cc3cb4a21651"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O02": {
+          "AUC": 0.489410400390625,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 135,
+              "observed_positive_share": 0.5108695652173914,
+              "positive": 141
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 120,
+              "observed_positive_share": 0.48936170212765956,
+              "positive": 115
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 1,
+              "observed_positive_share": 0.0,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 0.007269341172243306,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "NULL",
+              "SB3L",
+              "O02"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.023880486989766483,
+            "sha256": "7521a9dc60eeb30acf4ab645f240fa5dab4650e8a337ae5b68116a3e791ddc37"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O03": {
+          "AUC": 0.5232925415039062,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 167,
+              "observed_positive_share": 0.5102639296187683,
+              "positive": 174
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 89,
+              "observed_positive_share": 0.47953216374269003,
+              "positive": 82
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 0.005205237142594897,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "NULL",
+              "SB3L",
+              "O03"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.01709970613802225,
+            "sha256": "a7669ec79eb1673eed2bb8d2660037624b1d2ea85a8e53c0ef77e7769bcb7996"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O04": {
+          "AUC": 0.4644317626953125,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 114,
+              "observed_positive_share": 0.5289256198347108,
+              "positive": 128
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 142,
+              "observed_positive_share": 0.4721189591078067,
+              "positive": 127
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": 1.0,
+              "positive": 1
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.00390625,
+          "model": {
+            "bandwidth": 0.005397243003614173,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "NULL",
+              "SB3L",
+              "O04"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.017730463913367484,
+            "sha256": "1dc873dcdb49675d500d2929d6674bf62e066c78043f6be856cfcdeaa0360bda"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O05": {
+          "AUC": 0.4951934814453125,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 92,
+              "observed_positive_share": 0.5106382978723404,
+              "positive": 96
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 162,
+              "observed_positive_share": 0.4953271028037383,
+              "positive": 159
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 2,
+              "observed_positive_share": 0.3333333333333333,
+              "positive": 1
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.00390625,
+          "model": {
+            "bandwidth": 0.04246747624385187,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "NULL",
+              "SB3L",
+              "O05"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.13950975609754726,
+            "sha256": "deba2970a34b8e2d99fdfb6751aedeada7135c929fee107a3d274e467656b2a7"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O06": {
+          "AUC": 0.5019607543945312,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 14,
+              "observed_positive_share": 0.48148148148148145,
+              "positive": 13
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 242,
+              "observed_positive_share": 0.5010309278350515,
+              "positive": 243
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 0.0758383777756023,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "NULL",
+              "SB3L",
+              "O06"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.24913638676232017,
+            "sha256": "0d310cf01fda0bcc8cf4f7b1f4680d2a399afdb39876f9f6bfcdfe727c915fe9"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O07": {
+          "AUC": 0.49427032470703125,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 242,
+              "observed_positive_share": 0.5030800821355236,
+              "positive": 245
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 14,
+              "observed_positive_share": 0.44,
+              "positive": 11
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 0.08880582029780416,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "NULL",
+              "SB3L",
+              "O07"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.2917356863555766,
+            "sha256": "af4e581ff172b34aee1311182b6f63be4688538c1c382bf0bc476e2639db83be"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O08": {
+          "AUC": 0.518798828125,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 1,
+              "observed_positive_share": 0.6666666666666666,
+              "positive": 2
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 162,
+              "observed_positive_share": 0.46,
+              "positive": 138
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 93,
+              "observed_positive_share": 0.5550239234449761,
+              "positive": 116
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.00390625,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 3.11001410987582e-05,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "NULL",
+              "SB3L",
+              "O08"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.00010216696359287885,
+            "sha256": "0289cecbf1aaf922efc85733f77f0081cb6fd90b021fd8ff66c7e3caeff951c4"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O09": {
+          "AUC": 0.479095458984375,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 145,
+              "observed_positive_share": 0.4965277777777778,
+              "positive": 143
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 111,
+              "observed_positive_share": 0.5044642857142857,
+              "positive": 113
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 0.0017472632850362598,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "NULL",
+              "SB3L",
+              "O09"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.005739928441565858,
+            "sha256": "f7559f262c7570aff82cbbd9164fc576b5d5ac5b538074a9ca7767a497279572"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O10": {
+          "AUC": 0.506134033203125,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 3,
+              "observed_positive_share": 0.4,
+              "positive": 2
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 83,
+              "observed_positive_share": 0.5029940119760479,
+              "positive": 84
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 170,
+              "observed_positive_share": 0.5,
+              "positive": 170
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.01171875,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 0.004373601343640687,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "NULL",
+              "SB3L",
+              "O10"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.014367702314487116,
+            "sha256": "27acf2c59705074bde70132f660a384e592d17c027a02dbe1043779def7a709f"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O11": {
+          "AUC": 0.47802734375,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 1,
+              "observed_positive_share": 0.5,
+              "positive": 1
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 73,
+              "observed_positive_share": 0.5100671140939598,
+              "positive": 76
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 182,
+              "observed_positive_share": 0.49584487534626037,
+              "positive": 179
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.00390625,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 0.0009595661326618394,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "NULL",
+              "SB3L",
+              "O11"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.0031522673105986707,
+            "sha256": "a5adb3cf8d7b4dc31fdce3f4b0d78a5a8f2ed4a9b4909e81390083954253d6ee"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O12": {
+          "AUC": 0.5109481811523438,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 3,
+              "observed_positive_share": 0.5,
+              "positive": 3
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 124,
+              "observed_positive_share": 0.4723404255319149,
+              "positive": 111
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 129,
+              "observed_positive_share": 0.5239852398523985,
+              "positive": 142
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.01171875,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 7.285168183467719,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "NULL",
+              "SB3L",
+              "O12"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 23.932480248395564,
+            "sha256": "6a4f26f03cbdc79ee0cca5b4a469ae5d17d9f7abefd91ce8905695306d3b925a"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O13": {
+          "AUC": 0.491851806640625,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 126,
+              "observed_positive_share": 0.5097276264591439,
+              "positive": 131
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 130,
+              "observed_positive_share": 0.49019607843137253,
+              "positive": 125
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 0.0027278148947586646,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "NULL",
+              "SB3L",
+              "O13"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.008961135068678162,
+            "sha256": "6aa077313dcb0c3adec8db455bffd3a251c56b84a3bfd7f22161eae0336b5f91"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O14": {
+          "AUC": 0.525115966796875,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 101,
+              "observed_positive_share": 0.4627659574468085,
+              "positive": 87
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 155,
+              "observed_positive_share": 0.5216049382716049,
+              "positive": 169
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 10.228841315505974,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "NULL",
+              "SB3L",
+              "O14"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 33.602730449359974,
+            "sha256": "a8b290a9e2183ed44c8e02b204f1e7a4ea224d918ac1eb12e60c2da73ce1b740"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O15": {
+          "AUC": 0.4871826171875,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": 1.0,
+              "positive": 1
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 210,
+              "observed_positive_share": 0.4988066825775656,
+              "positive": 209
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 46,
+              "observed_positive_share": 0.5,
+              "positive": 46
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 0.004148493199941532,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "NULL",
+              "SB3L",
+              "O15"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.013628200347317893,
+            "sha256": "c28518081f28e517494232cafd3dd63992ec795a0e3642dfefa8aca695bfef5c"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O16": {
+          "AUC": 0.524139404296875,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 106,
+              "observed_positive_share": 0.48292682926829267,
+              "positive": 99
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 150,
+              "observed_positive_share": 0.511400651465798,
+              "positive": 157
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 0.0005983377055587977,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "NULL",
+              "SB3L",
+              "O16"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.001965597081568007,
+            "sha256": "3563318c0f2b3d9c6a979396ed5b5f2c91a065b14a629ff98a55d76626c80331"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        }
+      }
+    },
+    "POSITIVE": {
+      "FSL": {
+        "O01": {
+          "AUC": 0.50390625,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 113,
+              "observed_positive_share": 0.5043859649122807,
+              "positive": 115
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 142,
+              "observed_positive_share": 0.49823321554770317,
+              "positive": 141
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 1,
+              "observed_positive_share": 0.0,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 0.292235336344953,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "POSITIVE",
+              "FSL",
+              "O01"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.9600212704533252,
+            "sha256": "e3d43bc70326b4722aa748a577643ff3de94a168809d5ed4f9589661bdd2628a"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O02": {
+          "AUC": 0.5336151123046875,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 3,
+              "observed_positive_share": 0.5,
+              "positive": 3
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 81,
+              "observed_positive_share": 0.4807692307692308,
+              "positive": 75
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 172,
+              "observed_positive_share": 0.5085714285714286,
+              "positive": 178
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.01171875,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 0.0066680983612661966,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "POSITIVE",
+              "FSL",
+              "O02"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.02190534635665755,
+            "sha256": "cb9a0219890e740d1393fd0932a15dccc318918f230e097b42e33bb0df1339c6"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O03": {
+          "AUC": 0.50469970703125,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 1,
+              "observed_positive_share": 0.0,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 116,
+              "observed_positive_share": 0.4956521739130435,
+              "positive": 114
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 139,
+              "observed_positive_share": 0.505338078291815,
+              "positive": 142
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.00390625,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 0.004730170850031977,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "POSITIVE",
+              "FSL",
+              "O03"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.015539067539555638,
+            "sha256": "c4cf5ac35f0feec67c213c8022bc0296bed744443974c7c0ae3ccb4268ae2bc1"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O04": {
+          "AUC": 0.513427734375,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 171,
+              "observed_positive_share": 0.48493975903614456,
+              "positive": 161
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 85,
+              "observed_positive_share": 0.5277777777777778,
+              "positive": 95
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 0.005407945739206118,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "POSITIVE",
+              "FSL",
+              "O04"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.017765623432229285,
+            "sha256": "a26ccd65f3222e6150c2f3cf3273c15dc10e9b3695cb183889811d21c5f735d0"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O05": {
+          "AUC": 0.47540283203125,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 1,
+              "observed_positive_share": 0.0,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 102,
+              "observed_positive_share": 0.5384615384615384,
+              "positive": 119
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 153,
+              "observed_positive_share": 0.4724137931034483,
+              "positive": 137
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.00390625,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 0.042890924464680937,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "POSITIVE",
+              "FSL",
+              "O05"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.140900824351017,
+            "sha256": "17d99d4dbbfa5588f18e15c33cea6d528ab274a33b44df992badc018a55c0db1"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O06": {
+          "AUC": 0.546875,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 246,
+              "observed_positive_share": 0.47435897435897434,
+              "positive": 222
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 10,
+              "observed_positive_share": 0.7619047619047619,
+              "positive": 32
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": 1.0,
+              "positive": 2
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0078125,
+          "model": {
+            "bandwidth": 0.13368452886685014,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "POSITIVE",
+              "FSL",
+              "O06"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.4391665732415599,
+            "sha256": "99fc2bcbf8619b4e383d4ad3bc3e6507cae3c5a33416a87fe1de1b8a7fc36d59"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O07": {
+          "AUC": 0.5214004516601562,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 249,
+              "observed_positive_share": 0.4887063655030801,
+              "positive": 238
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 6,
+              "observed_positive_share": 0.7391304347826086,
+              "positive": 17
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 1,
+              "observed_positive_share": 0.5,
+              "positive": 1
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.00390625,
+          "model": {
+            "bandwidth": 0.0892663480028038,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "POSITIVE",
+              "FSL",
+              "O07"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.29324856429142904,
+            "sha256": "e2a0f6649be9b496cd2f5dad0ca6712b061482766207cbab11d1d8aacacb74db"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O08": {
+          "AUC": 0.6009292602539062,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 175,
+              "observed_positive_share": 0.42244224422442245,
+              "positive": 128
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 80,
+              "observed_positive_share": 0.5959595959595959,
+              "positive": 118
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 1,
+              "observed_positive_share": 0.9090909090909091,
+              "positive": 10
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0390625,
+          "model": {
+            "bandwidth": 3.248373902218686e-05,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "POSITIVE",
+              "FSL",
+              "O08"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.00010671221624048703,
+            "sha256": "590064bca76c6d077759f493beb3219f0f1f362717af7348dcb8fce0014924db"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O09": {
+          "AUC": 0.925689697265625,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 146,
+              "observed_positive_share": 0.0641025641025641,
+              "positive": 10
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 91,
+              "observed_positive_share": 0.29457364341085274,
+              "positive": 38
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 12,
+              "observed_positive_share": 0.8285714285714286,
+              "positive": 58
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 7,
+              "observed_positive_share": 0.9554140127388535,
+              "positive": 150
+            }
+          ],
+          "correct_two_bit_negative": 0.5703125,
+          "correct_two_bit_positive": 0.5859375,
+          "model": {
+            "bandwidth": 0.0029015698679054295,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "POSITIVE",
+              "FSL",
+              "O09"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.009531936916785404,
+            "sha256": "f07da52d7bf1c28ea5b4c20b8e2c43c3c37db45bb1c91f031bc6ada9b63afe03"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.5703125
+        },
+        "O10": {
+          "AUC": 0.637939453125,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 190,
+              "observed_positive_share": 0.41358024691358025,
+              "positive": 134
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 62,
+              "observed_positive_share": 0.6242424242424243,
+              "positive": 103
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 4,
+              "observed_positive_share": 0.8260869565217391,
+              "positive": 19
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.07421875,
+          "model": {
+            "bandwidth": 0.006167451244226714,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "POSITIVE",
+              "FSL",
+              "O10"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.02026067228212433,
+            "sha256": "07f6c79c921b30c7a8833623b618e41463fdbeba87248b6fe6dc5c3fef97c28f"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O11": {
+          "AUC": 0.6080474853515625,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 154,
+              "observed_positive_share": 0.4122137404580153,
+              "positive": 108
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 100,
+              "observed_positive_share": 0.5726495726495726,
+              "positive": 134
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 2,
+              "observed_positive_share": 0.875,
+              "positive": 14
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0546875,
+          "model": {
+            "bandwidth": 0.001008562378322417,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "POSITIVE",
+              "FSL",
+              "O11"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.0033132247040296562,
+            "sha256": "8024e921a694f706143dcef206e955da43fd52959ed487aa460efc71af647048"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O12": {
+          "AUC": 0.7095108032226562,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 1,
+              "observed_positive_share": 0.0,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 197,
+              "observed_positive_share": 0.39009287925696595,
+              "positive": 126
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 45,
+              "observed_positive_share": 0.6691176470588235,
+              "positive": 91
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 13,
+              "observed_positive_share": 0.75,
+              "positive": 39
+            }
+          ],
+          "correct_two_bit_negative": 0.00390625,
+          "correct_two_bit_positive": 0.15234375,
+          "model": {
+            "bandwidth": 8.07390719664019,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "POSITIVE",
+              "FSL",
+              "O12"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 26.523563992587732,
+            "sha256": "3f09c982b6cb7f5dd62b9ca7e397c0fdd2ff306a03d90b6180bb4f84d99a9f46"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.00390625
+        },
+        "O13": {
+          "AUC": 0.6716384887695312,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 171,
+              "observed_positive_share": 0.3804347826086957,
+              "positive": 105
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 77,
+              "observed_positive_share": 0.6262135922330098,
+              "positive": 129
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 8,
+              "observed_positive_share": 0.7333333333333333,
+              "positive": 22
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0859375,
+          "model": {
+            "bandwidth": 0.002996704667721593,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "POSITIVE",
+              "FSL",
+              "O13"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.0098444639113855,
+            "sha256": "ec32f4fa471164934904f466aa1df88e1f5aa2e993a5fb7b9e75a785db2cbf09"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O14": {
+          "AUC": 0.47908782958984375,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 1,
+              "observed_positive_share": 0.0,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 117,
+              "observed_positive_share": 0.532,
+              "positive": 133
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 138,
+              "observed_positive_share": 0.47126436781609193,
+              "positive": 123
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.00390625,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 8.197132393875286,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "POSITIVE",
+              "FSL",
+              "O14"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 26.928370652456746,
+            "sha256": "b7ff6b549c2f11551daf031832b4381f842b7719a2ba3ab38455ca72f69e3a12"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O15": {
+          "AUC": 0.494537353515625,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 186,
+              "observed_positive_share": 0.4789915966386555,
+              "positive": 171
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 67,
+              "observed_positive_share": 0.54421768707483,
+              "positive": 80
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 3,
+              "observed_positive_share": 0.625,
+              "positive": 5
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.01953125,
+          "model": {
+            "bandwidth": 0.004112307665373304,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "POSITIVE",
+              "FSL",
+              "O15"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.01350932737561396,
+            "sha256": "218d78cb324bedc36e43f70e92717fe320af43dc3b1277887f33725068e4717f"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O16": {
+          "AUC": 0.60321044921875,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": 1.0,
+              "positive": 1
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 185,
+              "observed_positive_share": 0.4444444444444444,
+              "positive": 148
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 69,
+              "observed_positive_share": 0.5740740740740741,
+              "positive": 93
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 2,
+              "observed_positive_share": 0.875,
+              "positive": 14
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0546875,
+          "model": {
+            "bandwidth": 0.0006854210367753467,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "POSITIVE",
+              "FSL",
+              "O16"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.002251674225131289,
+            "sha256": "8e4e8cd7b51256497bd8e955b6c227915bf170ef9de239c0ef9a935b5a453347"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        }
+      },
+      "SB3L": {
+        "O01": {
+          "AUC": 0.5126953125,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 163,
+              "observed_positive_share": 0.49691358024691357,
+              "positive": 161
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 93,
+              "observed_positive_share": 0.5053191489361702,
+              "positive": 95
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 0.30236982314295696,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "POSITIVE",
+              "SB3L",
+              "O01"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.9933140372107571,
+            "sha256": "5909ccc98d3a2339b26d3e88de77ae3ac47169d028cc3450d765aadee9253dfe"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O02": {
+          "AUC": 0.4940643310546875,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 176,
+              "observed_positive_share": 0.4883720930232558,
+              "positive": 168
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 80,
+              "observed_positive_share": 0.5238095238095238,
+              "positive": 88
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 0.0075637603750264275,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "POSITIVE",
+              "SB3L",
+              "O02"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.024847682472136454,
+            "sha256": "4a34c8c9b16c94c19bb75257d8cc6acdfeee6ce9dc2c963a5c93e4200cf5c234"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O03": {
+          "AUC": 0.4912109375,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 96,
+              "observed_positive_share": 0.5339805825242718,
+              "positive": 110
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 159,
+              "observed_positive_share": 0.4786885245901639,
+              "positive": 146
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 1,
+              "observed_positive_share": 0.0,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 0.005299718605110174,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "POSITIVE",
+              "SB3L",
+              "O03"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.01741008685656457,
+            "sha256": "c7f5df222d280c902a809c2d02453d9036bb2e2796f01068a9687095710fb25c"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O04": {
+          "AUC": 0.5136260986328125,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 119,
+              "observed_positive_share": 0.49361702127659574,
+              "positive": 116
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 137,
+              "observed_positive_share": 0.5054151624548736,
+              "positive": 140
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 0.005644377581500206,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "POSITIVE",
+              "SB3L",
+              "O04"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.01854232484162649,
+            "sha256": "fa576fefe3fbeb747a1e4b3616852139df84ffd23fe5cb9f71e6f59e0030b2ee"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O05": {
+          "AUC": 0.50103759765625,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 1,
+              "observed_positive_share": 0.0,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 163,
+              "observed_positive_share": 0.5045592705167173,
+              "positive": 166
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 92,
+              "observed_positive_share": 0.4945054945054945,
+              "positive": 90
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.00390625,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 0.041768489668217314,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "POSITIVE",
+              "SB3L",
+              "O05"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.1372135177686601,
+            "sha256": "692af94ca7b7c1c70fa6ef92115de411109d78625e41929b947a3fa5373c0d29"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O06": {
+          "AUC": 0.5527801513671875,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 244,
+              "observed_positive_share": 0.47071583514099785,
+              "positive": 217
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 10,
+              "observed_positive_share": 0.7560975609756098,
+              "positive": 31
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 2,
+              "observed_positive_share": 0.8,
+              "positive": 8
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.03125,
+          "model": {
+            "bandwidth": 0.15152753162718374,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "POSITIVE",
+              "SB3L",
+              "O06"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.4977825585393059,
+            "sha256": "992c54c438a9f77729ee8e55cc5f174aa57eaf050b4105ed4e1be497198c2329"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O07": {
+          "AUC": 0.519622802734375,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 244,
+              "observed_positive_share": 0.4895397489539749,
+              "positive": 234
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 12,
+              "observed_positive_share": 0.625,
+              "positive": 20
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": 1.0,
+              "positive": 2
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0078125,
+          "model": {
+            "bandwidth": 0.10145596766154827,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "POSITIVE",
+              "SB3L",
+              "O07"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.3332926407453366,
+            "sha256": "4259187683040e002bf7d2df26d92244851f94d3a88658258e77754d8d7f9260"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O08": {
+          "AUC": 0.5460281372070312,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": 1.0,
+              "positive": 2
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 132,
+              "observed_positive_share": 0.46558704453441296,
+              "positive": 115
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 117,
+              "observed_positive_share": 0.5084033613445378,
+              "positive": 121
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 7,
+              "observed_positive_share": 0.72,
+              "positive": 18
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0703125,
+          "model": {
+            "bandwidth": 3.3424096126064496e-05,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "POSITIVE",
+              "SB3L",
+              "O08"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.00010980138003852549,
+            "sha256": "850412557c096ea2e58ab0c4cff94708415200df22731ba2e196bf42c87cfc86"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O09": {
+          "AUC": 0.9340972900390625,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 140,
+              "observed_positive_share": 0.06040268456375839,
+              "positive": 9
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 82,
+              "observed_positive_share": 0.28695652173913044,
+              "positive": 33
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 30,
+              "observed_positive_share": 0.6153846153846154,
+              "positive": 48
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 4,
+              "observed_positive_share": 0.9764705882352941,
+              "positive": 166
+            }
+          ],
+          "correct_two_bit_negative": 0.546875,
+          "correct_two_bit_positive": 0.6484375,
+          "model": {
+            "bandwidth": 0.002973132156529587,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "POSITIVE",
+              "SB3L",
+              "O09"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.009767025938191141,
+            "sha256": "dd822433a00ba8bcc7e5f2e3904a860004e89ea65ff2728c00156850de412e81"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.546875
+        },
+        "O10": {
+          "AUC": 0.6879730224609375,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 202,
+              "observed_positive_share": 0.40762463343108507,
+              "positive": 139
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 51,
+              "observed_positive_share": 0.6506849315068494,
+              "positive": 95
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 3,
+              "observed_positive_share": 0.88,
+              "positive": 22
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0859375,
+          "model": {
+            "bandwidth": 0.006313614057722008,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "POSITIVE",
+              "SB3L",
+              "O10"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.020740831224091406,
+            "sha256": "398b9ccea1398b1a2bc87a044bde149c98a4ffc96fefd375fb05bf04abf5e7b2"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O11": {
+          "AUC": 0.6678009033203125,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 188,
+              "observed_positive_share": 0.4268292682926829,
+              "positive": 140
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 62,
+              "observed_positive_share": 0.6075949367088608,
+              "positive": 96
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 6,
+              "observed_positive_share": 0.7692307692307693,
+              "positive": 20
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.078125,
+          "model": {
+            "bandwidth": 0.0011215787439488696,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "POSITIVE",
+              "SB3L",
+              "O11"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.0036844943672665956,
+            "sha256": "572e6d9755b0fa7b2d399a04e168eeac946385f7510619de3e8aab58fc1307a3"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O12": {
+          "AUC": 0.63031005859375,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 164,
+              "observed_positive_share": 0.41007194244604317,
+              "positive": 114
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 89,
+              "observed_positive_share": 0.5898617511520737,
+              "positive": 128
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 3,
+              "observed_positive_share": 0.8235294117647058,
+              "positive": 14
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0546875,
+          "model": {
+            "bandwidth": 7.743411161813655,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "POSITIVE",
+              "SB3L",
+              "O12"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 25.43785263679386,
+            "sha256": "30cb65f5f1c1054a733f4d7780140f8c8a524055ae7712a5eb33cfa47d375f0d"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O13": {
+          "AUC": 0.6528472900390625,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 186,
+              "observed_positive_share": 0.41509433962264153,
+              "positive": 132
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 60,
+              "observed_positive_share": 0.6078431372549019,
+              "positive": 93
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 10,
+              "observed_positive_share": 0.7560975609756098,
+              "positive": 31
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.12109375,
+          "model": {
+            "bandwidth": 0.0032141869069731584,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "POSITIVE",
+              "SB3L",
+              "O13"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.010558914046809472,
+            "sha256": "d37480a9629cf1ecc32cecf0eb173f027bd8ae32536172c6fad6df73db462287"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O14": {
+          "AUC": 0.5220413208007812,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 123,
+              "observed_positive_share": 0.4765957446808511,
+              "positive": 112
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 133,
+              "observed_positive_share": 0.51985559566787,
+              "positive": 144
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.0,
+          "model": {
+            "bandwidth": 10.434054668437671,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "POSITIVE",
+              "SB3L",
+              "O14"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 34.27687610970177,
+            "sha256": "af11d14e0f68be14844b88c0607ff8e2a772eb0f3601304c784dec4cc128fa1d"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O15": {
+          "AUC": 0.5750579833984375,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 170,
+              "observed_positive_share": 0.45161290322580644,
+              "positive": 140
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 86,
+              "observed_positive_share": 0.572139303482587,
+              "positive": 115
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 0,
+              "observed_positive_share": 1.0,
+              "positive": 1
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.00390625,
+          "model": {
+            "bandwidth": 0.004456149706339137,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "POSITIVE",
+              "SB3L",
+              "O15"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.014638881649001486,
+            "sha256": "69b2f03795d5f27467a52d7a18d502bb5484be00eedce86103930fb8af806c76"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        },
+        "O16": {
+          "AUC": 0.59716796875,
+          "calibration": [
+            {
+              "LR_bin": [
+                null,
+                -2
+              ],
+              "negative": 0,
+              "observed_positive_share": null,
+              "positive": 0
+            },
+            {
+              "LR_bin": [
+                -2,
+                0
+              ],
+              "negative": 211,
+              "observed_positive_share": 0.45897435897435895,
+              "positive": 179
+            },
+            {
+              "LR_bin": [
+                0,
+                2
+              ],
+              "negative": 44,
+              "observed_positive_share": 0.5963302752293578,
+              "positive": 65
+            },
+            {
+              "LR_bin": [
+                2,
+                null
+              ],
+              "negative": 1,
+              "observed_positive_share": 0.9230769230769231,
+              "positive": 12
+            }
+          ],
+          "correct_two_bit_negative": 0.0,
+          "correct_two_bit_positive": 0.046875,
+          "model": {
+            "bandwidth": 0.0007340928767117174,
+            "bulk": "results/marathon54_20261102/generated/controls_density_models.json",
+            "key": [
+              "POSITIVE",
+              "SB3L",
+              "O16"
+            ],
+            "n_negative": 256,
+            "n_positive": 256,
+            "sd": 0.0024115659144643693,
+            "sha256": "fa5525291681b854b35f13eeaa5c2c4c918abf6bddba31cac5a63bc44649d367"
+          },
+          "n_test_arm": 256,
+          "n_train_arm": 256,
+          "passes": false,
+          "power_min": 0.0
+        }
+      }
+    }
+  }
+}
