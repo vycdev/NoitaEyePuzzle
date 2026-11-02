@@ -1,0 +1,484 @@
+{
+  "chart_permutation_oracles": [
+    {
+      "A": 2,
+      "N": 7,
+      "machine": "I_ARC",
+      "permutations": 5040,
+      "satisfying_charts": 2
+    },
+    {
+      "A": 2,
+      "N": 7,
+      "machine": "K_N1",
+      "permutations": 5040,
+      "satisfying_charts": 6
+    },
+    {
+      "N": 7,
+      "a": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "b": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "guarded": 0,
+      "permutations": 5040,
+      "satisfying_charts": 24
+    },
+    {
+      "N": 7,
+      "a": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "b": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "guarded": 1,
+      "permutations": 5040,
+      "satisfying_charts": 264
+    },
+    {
+      "N": 7,
+      "a": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "b": [
+        0,
+        1,
+        2,
+        1,
+        2
+      ],
+      "guarded": 0,
+      "permutations": 5040,
+      "satisfying_charts": 120
+    },
+    {
+      "N": 7,
+      "a": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "b": [
+        0,
+        1,
+        2,
+        1,
+        2
+      ],
+      "guarded": 1,
+      "permutations": 5040,
+      "satisfying_charts": 840
+    },
+    {
+      "A": 3,
+      "N": 9,
+      "machine": "I_ARC",
+      "permutations": 362880,
+      "satisfying_charts": 6
+    },
+    {
+      "A": 3,
+      "N": 9,
+      "machine": "K_N1",
+      "permutations": 362880,
+      "satisfying_charts": 24
+    },
+    {
+      "N": 9,
+      "a": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "b": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "guarded": 0,
+      "permutations": 362880,
+      "satisfying_charts": 720
+    },
+    {
+      "N": 9,
+      "a": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "b": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "guarded": 1,
+      "permutations": 362880,
+      "satisfying_charts": 10800
+    },
+    {
+      "N": 9,
+      "a": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "b": [
+        0,
+        1,
+        2,
+        1,
+        2
+      ],
+      "guarded": 0,
+      "permutations": 362880,
+      "satisfying_charts": 5040
+    },
+    {
+      "N": 9,
+      "a": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "b": [
+        0,
+        1,
+        2,
+        1,
+        2
+      ],
+      "guarded": 1,
+      "permutations": 362880,
+      "satisfying_charts": 45360
+    }
+  ],
+  "construction_repairs": [
+    "One fault-harness motif replaced because its post-predecessor tail had no repeated face; it could not distinguish injectivity from a renaming. Fresh toy plants use round1 and all full-size controls use new round1 seeds. No production predicate changed."
+  ],
+  "faults": {
+    "U3_CUT": [
+      {
+        "base": 13440,
+        "exact": 9696,
+        "fault": "omit_cut_membership",
+        "final": "FAILED_CONTROL",
+        "mutant_lower": 13440
+      },
+      {
+        "exact": 9696,
+        "fault": "invalid_integer_lower_bound",
+        "final": "FAILED_CONTROL",
+        "mutant_lower": 9697
+      }
+    ],
+    "U6_LOCAL": [
+      {
+        "expected": false,
+        "fault": "drop_chart_injectivity",
+        "final": "FAILED_CONTROL",
+        "mutant": true
+      },
+      {
+        "expected": true,
+        "fault": "remove_K_guard_disjunction",
+        "final": "FAILED_CONTROL",
+        "mutant": false
+      }
+    ]
+  },
+  "fresh_round": 1,
+  "full_size": {
+    "I_ARC__27": {
+      "n": 64,
+      "retained": {
+        "ALL": 64,
+        "U3_CUT": 64,
+        "U6_LOCAL": 64
+      }
+    },
+    "I_ARC__30": {
+      "n": 64,
+      "retained": {
+        "ALL": 64,
+        "U3_CUT": 64,
+        "U6_LOCAL": 64
+      }
+    },
+    "K_N1__27": {
+      "n": 64,
+      "retained": {
+        "ALL": 64,
+        "U3_CUT": 64,
+        "U6_LOCAL": 64
+      }
+    },
+    "K_N1__30": {
+      "n": 64,
+      "retained": {
+        "ALL": 64,
+        "U3_CUT": 64,
+        "U6_LOCAL": 64
+      }
+    }
+  },
+  "passed": true,
+  "toys": [
+    {
+      "A": 2,
+      "H": 2,
+      "N": 7,
+      "base": 13440,
+      "exact": 9696,
+      "kind": "cut_primitive",
+      "late": [
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 5376,
+      "req": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "upper": 13440,
+      "visited": 141120
+    },
+    {
+      "A": 2,
+      "H": 1,
+      "N": 7,
+      "base": 28560,
+      "exact": 10524,
+      "kind": "cut_primitive",
+      "late": [
+        0,
+        0,
+        12,
+        16,
+        0,
+        0,
+        0
+      ],
+      "lower": 0,
+      "req": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          16
+        ]
+      ],
+      "upper": 28560,
+      "visited": 141120
+    },
+    {
+      "A": 2,
+      "H": 7,
+      "N": 7,
+      "all_banks": true,
+      "all_label_permutations": true,
+      "all_origins": true,
+      "base": 28,
+      "chart_factor": true,
+      "exact": 28,
+      "kind": "planted_nonzero_passage",
+      "lower": 28,
+      "machine": "I_ARC",
+      "spans": [
+        [
+          0,
+          1,
+          6,
+          16,
+          9,
+          19
+        ]
+      ],
+      "upper": 28,
+      "visited": 141120
+    },
+    {
+      "A": 2,
+      "H": 7,
+      "N": 7,
+      "all_banks": true,
+      "all_label_permutations": true,
+      "all_origins": true,
+      "base": 28,
+      "chart_factor": true,
+      "exact": 28,
+      "kind": "planted_nonzero_passage",
+      "lower": 28,
+      "machine": "K_N1",
+      "spans": [
+        [
+          0,
+          1,
+          6,
+          16,
+          9,
+          19
+        ]
+      ],
+      "upper": 28,
+      "visited": 141120
+    },
+    {
+      "A": 3,
+      "H": 2,
+      "N": 9,
+      "base": 4082400,
+      "exact": 2656800,
+      "kind": "cut_primitive",
+      "late": [
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 1166400,
+      "req": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "upper": 4082400,
+      "visited": 32659200
+    },
+    {
+      "A": 3,
+      "H": 1,
+      "N": 9,
+      "base": 7212240,
+      "exact": 1855800,
+      "kind": "cut_primitive",
+      "late": [
+        0,
+        0,
+        12,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lower": 0,
+      "req": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          16
+        ]
+      ],
+      "upper": 7212240,
+      "visited": 32659200
+    },
+    {
+      "A": 3,
+      "H": 9,
+      "N": 9,
+      "all_banks": true,
+      "all_label_permutations": true,
+      "all_origins": true,
+      "base": 47628,
+      "chart_factor": true,
+      "exact": 47628,
+      "kind": "planted_nonzero_passage",
+      "lower": 47628,
+      "machine": "I_ARC",
+      "spans": [
+        [
+          0,
+          1,
+          6,
+          16,
+          9,
+          19
+        ]
+      ],
+      "upper": 47628,
+      "visited": 32659200
+    },
+    {
+      "A": 3,
+      "H": 9,
+      "N": 9,
+      "all_banks": true,
+      "all_label_permutations": true,
+      "all_origins": true,
+      "base": 66096,
+      "chart_factor": true,
+      "exact": 66096,
+      "kind": "planted_nonzero_passage",
+      "lower": 66096,
+      "machine": "K_N1",
+      "spans": [
+        [
+          0,
+          1,
+          6,
+          16,
+          9,
+          19
+        ]
+      ],
+      "upper": 66096,
+      "visited": 32659200
+    }
+  ]
+}
