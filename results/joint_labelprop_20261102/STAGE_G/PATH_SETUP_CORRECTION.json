@@ -1,0 +1,12 @@
+{
+  "utc": "2026-11-02T23:22:20.525542+00:00",
+  "issue": "Initial unchanged942common import created four empty generated/setup directories outside step-owned paths. No file/source/result was written there. The exact empty directories were restored with rmdir;nonempty directories would be retained.",
+  "removed_empty_only": [
+    "results/a30_speed_20261102/generated/tmp",
+    "results/a30_speed_20261102/generated/cache",
+    "results/a30_speed_20261102/generated/books",
+    "results/a30_speed_20261102/generated"
+  ],
+  "left_untouched": [],
+  "correction": "Own loader substitutes only the generated-path literal before executing otherwise unchanged utility source;all engine,collector,model and acceptance files remain byte-identical.928temporary setup similarly routed into step-owned generated."
+}

@@ -6,6 +6,8 @@ def read(p):return json.loads(Path(p).read_text())
 def write(p,x):Path(p).parent.mkdir(parents=True,exist_ok=True);Path(p).write_text(json.dumps(x,sort_keys=True,indent=2)+'\n')
 def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
 def certified_collect(base):
+ from jlp948_a30load import bootstrap
+ bootstrap()
  import a30_speed942_jobcollect as collector
  # Unchanged collector returns a certificate; never writes a job artifact.
  z=collector.collect_job('L1',Path(base));write(S/'L1_COLLECTOR.json',z);return z
@@ -25,7 +27,7 @@ def freeze_eye(clone,base,certificate):
    (runtime/'books').mkdir(exist_ok=True);shutil.copyfile(old/'books'/name,runtime/'books'/name)
   assert sha(runtime/'books'/f'text{bid}.txt')==cfg['book_hashes'][bid]
  inp='results/joint_labelprop_20261102/M62D/generated/EYE_INPUT.json';expected='92163ee334b3dc0d2becc9c2cf2c6b6261235b475ce31744ffa7c3132d64d94f';assert sha(ROOT/inp)==expected
- files={str(p.relative_to(ROOT)):sha(p)for p in [ROOT/'scripts/jlp948_l1eye.py',ROOT/'scripts/jlp948_gdispatch.py',ROOT/'results/a30_speed_20261102/PACKAGE_FREEZE_L1_R2.json',ROOT/'results/a30_speed_20261102/EYE_RUN_A30_LEGAL_L1_R2.md']}
+ files={str(p.relative_to(ROOT)):sha(p)for p in [ROOT/'scripts/jlp948_l1eye.py',ROOT/'scripts/jlp948_gdispatch.py',ROOT/'scripts/jlp948_a30load.py',ROOT/'results/a30_speed_20261102/PACKAGE_FREEZE_L1_R2.json',ROOT/'results/a30_speed_20261102/EYE_RUN_A30_LEGAL_L1_R2.md']}
  freeze=dict(label='L1_GATE_PASS',gate_base=str(Path(base).resolve()),certificate_sha256=sha(S/'L1_COLLECTOR.json'),input_path=inp,input_sha256=expected,files=files,runtime_routing_only=True,model_engine_acceptance_domain_order_nulls_unchanged=True,parent_null_seeds=[939904759,939904760,939904761,939904762],four_nulls_exhaust_and_seal_before_parent=True,utc=datetime.datetime.now(datetime.timezone.utc).isoformat())
  write(S/'L1_EYE_FREEZE.json',freeze)
  (S/'EYE_RUN_L1_948.md').write_text('# Frozen single L1 A30 Eye request,step948\n\n'+json.dumps(freeze,indent=2)+'\n\nThe unchanged942 L1 R2 contract and all51package pins apply. The path-only host keeps every new runtime/output in this step and reads the finished gate through the unchanged independent collector. It does not alter the engine,model,A30,key domain,acceptance,order,pruning,seeds,all-null-before-parent release,44-hour cap,or accepted-set retention. The explicit933 packet is carried in the clone snapshot; no raw loader. Every accepted key is independently physically decoded and re-encrypted. No automatic second Eye run. LONGJOB_WORKERS caps workers at2. Native checkpoint progress is mirrored every30seconds. Inherited942 kill/resume and engine-equivalence receipts remain binding.\n')

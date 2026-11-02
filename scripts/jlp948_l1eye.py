@@ -10,7 +10,8 @@ for key in ['OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','VECLIB_MAXIMUM_THREADS','M
 sys.dont_write_bytecode=True
 for p in [G,G/'tmp',G/'cache',G/'books']:p.mkdir(parents=True,exist_ok=True)
 os.environ.update(TMPDIR=str(G/'tmp'),XDG_CACHE_HOME=str(G/'cache'),CLANG_MODULE_CACHE_PATH=str(G/'cache/clang'),PYTHONDONTWRITEBYTECODE='1')
-import a30_speed942_common as common
+from jlp948_a30load import bootstrap
+common=bootstrap()
 import a30_speed942_native as native
 import a30_speed942_longjob as longjob
 import a30_speed942_jobcollect as collector

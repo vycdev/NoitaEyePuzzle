@@ -18,13 +18,17 @@ def _run(stage):
  small=Path('/Users/vycdev/code/NoitaEyePuzzle-longjob-small_key_gate');result=small/'results/small_key_gate/generated/RESULT.json'
  if result.exists() and state=='finished' and current['name']=='small_key_gate':
   target=R/'COLLECTOR928.json'
-  if not target.exists():subprocess.run([sys.executable,'-B','scripts/b2_gate_collect928.py','--job-root',str(small),'--output',str(target)],check=True)
+  if not target.exists():subprocess.run([sys.executable,'-B','scripts/jlp948_collect928.py','--job-root',str(small),'--output',str(target)],check=True)
   c=read(target);row['collection_label']='GATE_FORMAL_PASS_HELD' if c['label']=='A27_GATE_PASS' else 'GATE_FAILS';row['historical_old_engine_937_PRUNE_UNSOUND']=True
  if state=='finished' and current['name']=='a30_speed942_l1':
   job=Path(current['clone']);base=job/'results/a30_speed_20261102/generated/gate_L1'
   if (base/'RESULT.json').exists():
-   from jlp948_gdispatch import dispatch
-   row.update(dispatch(job))
+   previous=R/'L1_DISPATCH.json'
+   if previous.exists()and read(previous).get('label')in ['L1_EYE_REQUESTED','EYE_REQUEST_BLOCKED','L1_GATE_FAILS']:
+    row.update(read(previous));row['dispatch_reused_no_second_request']=True
+   else:
+    from jlp948_gdispatch import dispatch
+    row.update(dispatch(job))
   else:row.update(label='STILL_RUNNING',gap='Finished runner has no durable L1 RESULT.json')
  if current['name']=='l1_eye948':
   if state=='finished':
@@ -34,6 +38,8 @@ def _run(stage):
     if (datetime.datetime.now(datetime.timezone.utc)-start).total_seconds()<=12000:
      z=read(result);write(R/'L1_EYE_RESULT.json',z);row.update(label='EYE_CANDIDATE'if z['label']=='EYE_CANDIDATE_TIER2'else z['label'],eye_result=z)
      if z.get('accepted_keys',0):
+      from jlp948_a30load import bootstrap
+      bootstrap()
       from a30_speed942_collect import physical
       base=result.parent/'eye_L1';parent=read(base/'PARENT.json')['ciphertext'];out=read(base/'parent_search/outputs/PARENT.json');abc='abcdefghijklmnopqrstuvwxyzäöå ';lines=['# L1 A30 admitted Eye texts\n']
       for hit in out['hits']:
