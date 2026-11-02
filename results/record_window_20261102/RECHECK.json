@@ -1,0 +1,529 @@
+{
+  "corner_count": 1660,
+  "corner_manifest_sha": "58ac1e145fafd0290969afbe3fe713c2fe3e6531988b6056460f34c04f9863ac",
+  "independent_human": false,
+  "method": "891 separate previous-occurrence detector; literal gaps/lags; BFS classes and exact oriented cycles; source literal scan and known-key replay16/cell; every conjunction/card corner",
+  "passed": true,
+  "seconds": 268.9776621249039,
+  "stages": {
+    "control": {
+      "corners": {
+        "REAL__I_ARC": 70,
+        "REAL__K_N1": 61,
+        "T1__I_ARC": 12,
+        "T1__K_N1": 5
+      },
+      "languages": {
+        "REAL__I_ARC": {
+          "en": 45,
+          "fi": 37
+        },
+        "REAL__I_ARC_NULL": {
+          "en": 8,
+          "fi": 8
+        },
+        "REAL__K_N1": {
+          "en": 40,
+          "fi": 33
+        },
+        "REAL__K_N1_NULL": {
+          "en": 8,
+          "fi": 8
+        },
+        "T1__I_ARC": {
+          "en": 16,
+          "fi": 10
+        },
+        "T1__K_N1": {
+          "en": 12,
+          "fi": 9
+        }
+      },
+      "recounted": {
+        "REAL__I_ARC": 82,
+        "REAL__I_ARC_NULL": 16,
+        "REAL__K_N1": 73,
+        "REAL__K_N1_NULL": 16,
+        "T1__I_ARC": 26,
+        "T1__K_N1": 21
+      },
+      "source_pairs": {},
+      "summary_rebuilt": false,
+      "total": {
+        "REAL__I_ARC": 256,
+        "REAL__I_ARC_NULL": 256,
+        "REAL__K_N1": 256,
+        "REAL__K_N1_NULL": 256,
+        "T1__I_ARC": 256,
+        "T1__K_N1": 256
+      }
+    },
+    "pilot": {
+      "corners": {
+        "RW_DRIFT_W12_q85__I_ARC": 3,
+        "RW_DRIFT_W12_q85__K_N1": 1,
+        "RW_DRIFT_W9_q85__I_ARC": 4,
+        "RW_DRIFT_W9_q85__K_N1": 5,
+        "RW_HEADER_W12_H24__I_ARC": 6,
+        "RW_HEADER_W12_H24__K_N1": 3,
+        "RW_HEADER_W12_H32__I_ARC": 2,
+        "RW_HEADER_W12_H32__K_N1": 5,
+        "RW_HEADER_W12_H40__I_ARC": 2,
+        "RW_HEADER_W12_H40__K_N1": 1,
+        "RW_HEADER_W9_H32__I_ARC": 3,
+        "RW_HEADER_W9_H32__K_N1": 5,
+        "RW_HEADER_W9_H40__I_ARC": 2,
+        "RW_HEADER_W9_H40__K_N1": 1
+      },
+      "languages": {
+        "RW_DRIFT_W12_q85__I_ARC": {
+          "en": 9,
+          "fi": 10
+        },
+        "RW_DRIFT_W12_q85__I_ARC_NULL": {
+          "en": 8,
+          "fi": 8
+        },
+        "RW_DRIFT_W12_q85__K_N1": {
+          "en": 8,
+          "fi": 9
+        },
+        "RW_DRIFT_W12_q85__K_N1_NULL": {
+          "en": 8,
+          "fi": 8
+        },
+        "RW_DRIFT_W9_q85__I_ARC": {
+          "en": 9,
+          "fi": 9
+        },
+        "RW_DRIFT_W9_q85__I_ARC_NULL": {
+          "en": 8,
+          "fi": 8
+        },
+        "RW_DRIFT_W9_q85__K_N1": {
+          "en": 10,
+          "fi": 10
+        },
+        "RW_DRIFT_W9_q85__K_N1_NULL": {
+          "en": 8,
+          "fi": 8
+        },
+        "RW_HEADER_W12_H24__I_ARC": {
+          "en": 11,
+          "fi": 10
+        },
+        "RW_HEADER_W12_H24__I_ARC_NULL": {
+          "en": 8,
+          "fi": 8
+        },
+        "RW_HEADER_W12_H24__K_N1": {
+          "en": 9,
+          "fi": 10
+        },
+        "RW_HEADER_W12_H24__K_N1_NULL": {
+          "en": 8,
+          "fi": 8
+        },
+        "RW_HEADER_W12_H32__I_ARC": {
+          "en": 9,
+          "fi": 8
+        },
+        "RW_HEADER_W12_H32__I_ARC_NULL": {
+          "en": 8,
+          "fi": 8
+        },
+        "RW_HEADER_W12_H32__K_N1": {
+          "en": 12,
+          "fi": 8
+        },
+        "RW_HEADER_W12_H32__K_N1_NULL": {
+          "en": 8,
+          "fi": 8
+        },
+        "RW_HEADER_W12_H40__I_ARC": {
+          "en": 10,
+          "fi": 8
+        },
+        "RW_HEADER_W12_H40__I_ARC_NULL": {
+          "en": 8,
+          "fi": 8
+        },
+        "RW_HEADER_W12_H40__K_N1": {
+          "en": 8,
+          "fi": 9
+        },
+        "RW_HEADER_W12_H40__K_N1_NULL": {
+          "en": 8,
+          "fi": 8
+        },
+        "RW_HEADER_W9_H32__I_ARC": {
+          "en": 9,
+          "fi": 9
+        },
+        "RW_HEADER_W9_H32__I_ARC_NULL": {
+          "en": 8,
+          "fi": 8
+        },
+        "RW_HEADER_W9_H32__K_N1": {
+          "en": 12,
+          "fi": 8
+        },
+        "RW_HEADER_W9_H32__K_N1_NULL": {
+          "en": 8,
+          "fi": 8
+        },
+        "RW_HEADER_W9_H40__I_ARC": {
+          "en": 10,
+          "fi": 8
+        },
+        "RW_HEADER_W9_H40__I_ARC_NULL": {
+          "en": 8,
+          "fi": 8
+        },
+        "RW_HEADER_W9_H40__K_N1": {
+          "en": 8,
+          "fi": 9
+        },
+        "RW_HEADER_W9_H40__K_N1_NULL": {
+          "en": 8,
+          "fi": 8
+        }
+      },
+      "recounted": {
+        "RW_DRIFT_W12_q85__I_ARC": 19,
+        "RW_DRIFT_W12_q85__I_ARC_NULL": 16,
+        "RW_DRIFT_W12_q85__K_N1": 17,
+        "RW_DRIFT_W12_q85__K_N1_NULL": 16,
+        "RW_DRIFT_W9_q85__I_ARC": 18,
+        "RW_DRIFT_W9_q85__I_ARC_NULL": 16,
+        "RW_DRIFT_W9_q85__K_N1": 20,
+        "RW_DRIFT_W9_q85__K_N1_NULL": 16,
+        "RW_HEADER_W12_H24__I_ARC": 21,
+        "RW_HEADER_W12_H24__I_ARC_NULL": 16,
+        "RW_HEADER_W12_H24__K_N1": 19,
+        "RW_HEADER_W12_H24__K_N1_NULL": 16,
+        "RW_HEADER_W12_H32__I_ARC": 17,
+        "RW_HEADER_W12_H32__I_ARC_NULL": 16,
+        "RW_HEADER_W12_H32__K_N1": 20,
+        "RW_HEADER_W12_H32__K_N1_NULL": 16,
+        "RW_HEADER_W12_H40__I_ARC": 18,
+        "RW_HEADER_W12_H40__I_ARC_NULL": 16,
+        "RW_HEADER_W12_H40__K_N1": 17,
+        "RW_HEADER_W12_H40__K_N1_NULL": 16,
+        "RW_HEADER_W9_H32__I_ARC": 18,
+        "RW_HEADER_W9_H32__I_ARC_NULL": 16,
+        "RW_HEADER_W9_H32__K_N1": 20,
+        "RW_HEADER_W9_H32__K_N1_NULL": 16,
+        "RW_HEADER_W9_H40__I_ARC": 18,
+        "RW_HEADER_W9_H40__I_ARC_NULL": 16,
+        "RW_HEADER_W9_H40__K_N1": 17,
+        "RW_HEADER_W9_H40__K_N1_NULL": 16
+      },
+      "source_pairs": {
+        "RW_DRIFT_W12_q85": 16,
+        "RW_DRIFT_W9_q85": 16,
+        "RW_HEADER_W12_H24": 16,
+        "RW_HEADER_W12_H32": 16,
+        "RW_HEADER_W12_H40": 16,
+        "RW_HEADER_W9_H32": 16,
+        "RW_HEADER_W9_H40": 16
+      },
+      "summary_rebuilt": true,
+      "total": {
+        "RW_DRIFT_W12_q85__I_ARC": 128,
+        "RW_DRIFT_W12_q85__I_ARC_NULL": 128,
+        "RW_DRIFT_W12_q85__K_N1": 128,
+        "RW_DRIFT_W12_q85__K_N1_NULL": 128,
+        "RW_DRIFT_W9_q85__I_ARC": 128,
+        "RW_DRIFT_W9_q85__I_ARC_NULL": 128,
+        "RW_DRIFT_W9_q85__K_N1": 128,
+        "RW_DRIFT_W9_q85__K_N1_NULL": 128,
+        "RW_HEADER_W12_H24__I_ARC": 128,
+        "RW_HEADER_W12_H24__I_ARC_NULL": 128,
+        "RW_HEADER_W12_H24__K_N1": 128,
+        "RW_HEADER_W12_H24__K_N1_NULL": 128,
+        "RW_HEADER_W12_H32__I_ARC": 128,
+        "RW_HEADER_W12_H32__I_ARC_NULL": 128,
+        "RW_HEADER_W12_H32__K_N1": 128,
+        "RW_HEADER_W12_H32__K_N1_NULL": 128,
+        "RW_HEADER_W12_H40__I_ARC": 128,
+        "RW_HEADER_W12_H40__I_ARC_NULL": 128,
+        "RW_HEADER_W12_H40__K_N1": 128,
+        "RW_HEADER_W12_H40__K_N1_NULL": 128,
+        "RW_HEADER_W9_H32__I_ARC": 128,
+        "RW_HEADER_W9_H32__I_ARC_NULL": 128,
+        "RW_HEADER_W9_H32__K_N1": 128,
+        "RW_HEADER_W9_H32__K_N1_NULL": 128,
+        "RW_HEADER_W9_H40__I_ARC": 128,
+        "RW_HEADER_W9_H40__I_ARC_NULL": 128,
+        "RW_HEADER_W9_H40__K_N1": 128,
+        "RW_HEADER_W9_H40__K_N1_NULL": 128
+      }
+    },
+    "selection": {
+      "corners": {
+        "RW_DRIFT_W12_q85__I_ARC": 15,
+        "RW_DRIFT_W12_q85__K_N1": 14,
+        "RW_DRIFT_W9_q85__I_ARC": 14,
+        "RW_DRIFT_W9_q85__K_N1": 9,
+        "RW_HEADER_W12_H24__I_ARC": 20,
+        "RW_HEADER_W12_H24__K_N1": 16,
+        "RW_HEADER_W12_H32__I_ARC": 16,
+        "RW_HEADER_W12_H32__K_N1": 15,
+        "RW_HEADER_W12_H40__I_ARC": 10,
+        "RW_HEADER_W12_H40__K_N1": 10,
+        "RW_HEADER_W9_H32__I_ARC": 27,
+        "RW_HEADER_W9_H32__K_N1": 13,
+        "RW_HEADER_W9_H40__I_ARC": 14,
+        "RW_HEADER_W9_H40__K_N1": 12
+      },
+      "languages": {
+        "RW_DRIFT_W12_q85__I_ARC": {
+          "en": 17,
+          "fi": 14
+        },
+        "RW_DRIFT_W12_q85__K_N1": {
+          "en": 13,
+          "fi": 17
+        },
+        "RW_DRIFT_W9_q85__I_ARC": {
+          "en": 14,
+          "fi": 15
+        },
+        "RW_DRIFT_W9_q85__K_N1": {
+          "en": 9,
+          "fi": 15
+        },
+        "RW_HEADER_W12_H24__I_ARC": {
+          "en": 20,
+          "fi": 15
+        },
+        "RW_HEADER_W12_H24__K_N1": {
+          "en": 21,
+          "fi": 11
+        },
+        "RW_HEADER_W12_H32__I_ARC": {
+          "en": 21,
+          "fi": 11
+        },
+        "RW_HEADER_W12_H32__K_N1": {
+          "en": 17,
+          "fi": 14
+        },
+        "RW_HEADER_W12_H40__I_ARC": {
+          "en": 12,
+          "fi": 13
+        },
+        "RW_HEADER_W12_H40__K_N1": {
+          "en": 12,
+          "fi": 13
+        },
+        "RW_HEADER_W9_H32__I_ARC": {
+          "en": 25,
+          "fi": 18
+        },
+        "RW_HEADER_W9_H32__K_N1": {
+          "en": 16,
+          "fi": 13
+        },
+        "RW_HEADER_W9_H40__I_ARC": {
+          "en": 15,
+          "fi": 15
+        },
+        "RW_HEADER_W9_H40__K_N1": {
+          "en": 15,
+          "fi": 12
+        }
+      },
+      "recounted": {
+        "RW_DRIFT_W12_q85__I_ARC": 31,
+        "RW_DRIFT_W12_q85__K_N1": 30,
+        "RW_DRIFT_W9_q85__I_ARC": 29,
+        "RW_DRIFT_W9_q85__K_N1": 24,
+        "RW_HEADER_W12_H24__I_ARC": 35,
+        "RW_HEADER_W12_H24__K_N1": 32,
+        "RW_HEADER_W12_H32__I_ARC": 32,
+        "RW_HEADER_W12_H32__K_N1": 31,
+        "RW_HEADER_W12_H40__I_ARC": 25,
+        "RW_HEADER_W12_H40__K_N1": 25,
+        "RW_HEADER_W9_H32__I_ARC": 43,
+        "RW_HEADER_W9_H32__K_N1": 29,
+        "RW_HEADER_W9_H40__I_ARC": 30,
+        "RW_HEADER_W9_H40__K_N1": 27
+      },
+      "source_pairs": {
+        "RW_DRIFT_W12_q85": 16,
+        "RW_DRIFT_W9_q85": 16,
+        "RW_HEADER_W12_H24": 16,
+        "RW_HEADER_W12_H32": 16,
+        "RW_HEADER_W12_H40": 16,
+        "RW_HEADER_W9_H32": 16,
+        "RW_HEADER_W9_H40": 16
+      },
+      "summary_rebuilt": true,
+      "total": {
+        "RW_DRIFT_W12_q85__I_ARC": 512,
+        "RW_DRIFT_W12_q85__K_N1": 512,
+        "RW_DRIFT_W9_q85__I_ARC": 512,
+        "RW_DRIFT_W9_q85__K_N1": 512,
+        "RW_HEADER_W12_H24__I_ARC": 512,
+        "RW_HEADER_W12_H24__K_N1": 512,
+        "RW_HEADER_W12_H32__I_ARC": 512,
+        "RW_HEADER_W12_H32__K_N1": 512,
+        "RW_HEADER_W12_H40__I_ARC": 512,
+        "RW_HEADER_W12_H40__K_N1": 512,
+        "RW_HEADER_W9_H32__I_ARC": 512,
+        "RW_HEADER_W9_H32__K_N1": 512,
+        "RW_HEADER_W9_H40__I_ARC": 512,
+        "RW_HEADER_W9_H40__K_N1": 512
+      }
+    },
+    "study": {
+      "corners": {
+        "REAL__I_ARC": 484,
+        "REAL__K_N1": 441,
+        "RW_DRIFT_W12_q85__I_ARC": 53,
+        "RW_DRIFT_W12_q85__I_ARC_NULL": 1,
+        "RW_DRIFT_W12_q85__K_N1": 44,
+        "RW_DRIFT_W12_q85__K_N1_NULL": 1,
+        "RW_HEADER_W12_H24__K_N1": 78,
+        "RW_HEADER_W12_H24__K_N1_NULL": 3,
+        "RW_HEADER_W9_H32__I_ARC": 71
+      },
+      "languages": {
+        "REAL__I_ARC": {
+          "en": 241,
+          "fi": 258
+        },
+        "REAL__K_N1": {
+          "en": 219,
+          "fi": 237
+        },
+        "RW_DRIFT_W12_q85__I_ARC": {
+          "en": 38,
+          "fi": 31
+        },
+        "RW_DRIFT_W12_q85__I_ARC_NULL": {
+          "en": 8,
+          "fi": 9
+        },
+        "RW_DRIFT_W12_q85__K_N1": {
+          "en": 33,
+          "fi": 26
+        },
+        "RW_DRIFT_W12_q85__K_N1_NULL": {
+          "en": 8,
+          "fi": 9
+        },
+        "RW_HEADER_W12_H24__K_N1": {
+          "en": 54,
+          "fi": 39
+        },
+        "RW_HEADER_W12_H24__K_N1_NULL": {
+          "en": 11,
+          "fi": 8
+        },
+        "RW_HEADER_W9_H32__I_ARC": {
+          "en": 58,
+          "fi": 29
+        },
+        "RW_HEADER_W9_H32__I_ARC_NULL": {
+          "en": 8,
+          "fi": 8
+        }
+      },
+      "recounted": {
+        "REAL__I_ARC": 499,
+        "REAL__K_N1": 456,
+        "RW_DRIFT_W12_q85__I_ARC": 69,
+        "RW_DRIFT_W12_q85__I_ARC_NULL": 17,
+        "RW_DRIFT_W12_q85__K_N1": 59,
+        "RW_DRIFT_W12_q85__K_N1_NULL": 17,
+        "RW_HEADER_W12_H24__K_N1": 93,
+        "RW_HEADER_W12_H24__K_N1_NULL": 19,
+        "RW_HEADER_W9_H32__I_ARC": 87,
+        "RW_HEADER_W9_H32__I_ARC_NULL": 16
+      },
+      "source_pairs": {
+        "RW_DRIFT_W12_q85": 16,
+        "RW_HEADER_W12_H24": 16,
+        "RW_HEADER_W9_H32": 16
+      },
+      "summary_rebuilt": true,
+      "total": {
+        "REAL__I_ARC": 2048,
+        "REAL__K_N1": 2048,
+        "RW_DRIFT_W12_q85__I_ARC": 2048,
+        "RW_DRIFT_W12_q85__I_ARC_NULL": 2048,
+        "RW_DRIFT_W12_q85__K_N1": 2048,
+        "RW_DRIFT_W12_q85__K_N1_NULL": 2048,
+        "RW_HEADER_W12_H24__K_N1": 2048,
+        "RW_HEADER_W12_H24__K_N1_NULL": 2048,
+        "RW_HEADER_W9_H32__I_ARC": 2048,
+        "RW_HEADER_W9_H32__I_ARC_NULL": 2048
+      }
+    },
+    "untouched": {
+      "corners": {
+        "RW_DRIFT_W12_q85__I_ARC": 20,
+        "RW_DRIFT_W12_q85__K_N1": 12,
+        "RW_DRIFT_W12_q85__K_N1_NULL": 1,
+        "RW_HEADER_W12_H24__K_N1": 24,
+        "RW_HEADER_W12_H24__K_N1_NULL": 1,
+        "RW_HEADER_W9_H32__I_ARC": 30
+      },
+      "languages": {
+        "RW_DRIFT_W12_q85__I_ARC": {
+          "en": 36
+        },
+        "RW_DRIFT_W12_q85__I_ARC_NULL": {
+          "en": 16
+        },
+        "RW_DRIFT_W12_q85__K_N1": {
+          "en": 28
+        },
+        "RW_DRIFT_W12_q85__K_N1_NULL": {
+          "en": 17
+        },
+        "RW_HEADER_W12_H24__K_N1": {
+          "en": 40
+        },
+        "RW_HEADER_W12_H24__K_N1_NULL": {
+          "en": 17
+        },
+        "RW_HEADER_W9_H32__I_ARC": {
+          "en": 46
+        },
+        "RW_HEADER_W9_H32__I_ARC_NULL": {
+          "en": 16
+        }
+      },
+      "recounted": {
+        "RW_DRIFT_W12_q85__I_ARC": 36,
+        "RW_DRIFT_W12_q85__I_ARC_NULL": 16,
+        "RW_DRIFT_W12_q85__K_N1": 28,
+        "RW_DRIFT_W12_q85__K_N1_NULL": 17,
+        "RW_HEADER_W12_H24__K_N1": 40,
+        "RW_HEADER_W12_H24__K_N1_NULL": 17,
+        "RW_HEADER_W9_H32__I_ARC": 46,
+        "RW_HEADER_W9_H32__I_ARC_NULL": 16
+      },
+      "source_pairs": {
+        "RW_DRIFT_W12_q85": 16,
+        "RW_HEADER_W12_H24": 16,
+        "RW_HEADER_W9_H32": 16
+      },
+      "summary_rebuilt": true,
+      "total": {
+        "RW_DRIFT_W12_q85__I_ARC": 1024,
+        "RW_DRIFT_W12_q85__I_ARC_NULL": 1024,
+        "RW_DRIFT_W12_q85__K_N1": 1024,
+        "RW_DRIFT_W12_q85__K_N1_NULL": 1024,
+        "RW_HEADER_W12_H24__K_N1": 1024,
+        "RW_HEADER_W12_H24__K_N1_NULL": 1024,
+        "RW_HEADER_W9_H32__I_ARC": 1024,
+        "RW_HEADER_W9_H32__I_ARC_NULL": 1024
+      }
+    }
+  }
+}
