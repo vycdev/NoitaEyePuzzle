@@ -20803,4 +20803,3 @@ Main: I_ARC__27 2.221719 CONSTRAINT_WEAK; I_ARC__30 2.549476 CONSTRAINT_WEAK; K_
 Report: [MARATHON55_20261102](MARATHON55_20261102.md). Receipts: results/marathon55_20261102/.
 
 NEXT: Build an exact marked-gap/support-shadow counter for all clean-tail emissions, with shared label collisions retained, on fresh synthetic Eye-framed I_ARC/K_N1 plants.
-

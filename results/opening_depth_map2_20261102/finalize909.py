@@ -16,7 +16,7 @@ def folds():
         body=re.sub(r'\]\(\.\./([A-Z][A-Z0-9_]+\.md)\)',r'](\1)',raw.decode())
         text+='\n\n<!-- step909 pending '+sha+' -->\n## Ready handoff folded by step909: '+q.name+'\n\nOriginal SHA256 `'+sha+'`; labels preserved administratively without rerunning or promoting the work. Report links are adjusted for the ledger destination.\n\n'+body+'\n'
         fold.append(dict(path=str(q.relative_to(ROOT)),sha256=sha));q.unlink()
-    s.write('LEDGER_FOLDS.json',fold);ledger.write_text(text)
+    s.write('LEDGER_FOLDS.json',fold);ledger.write_text(text.rstrip()+'\n')
 def first_failures():
     out={}
     for stage,cells in [('909|factorial_main',s.s.CELLS),('909|factorial_main_null',s.s.CELLS),('component_main',s.ARMS),('component_main_null',s.ARMS)]:
