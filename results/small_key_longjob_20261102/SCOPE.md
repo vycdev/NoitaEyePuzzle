@@ -1,0 +1,9 @@
+# Step917 owned scope and input allowlist
+
+Owner/orchestrator synthetic-only B2 recovery-gate preparation. Start2026-11-02T15:36:22Z; measured awake=all UTC elapsed on this nonsleeping Mac; hard cap14400s; numerical cap3000 summed worker seconds; numerical pools1, maximum2 workers. No subagents. Read LONGJOB.md exactly; a request is conditional on all readability and build tests passing.
+
+Only write results/small_key_longjob_20261102/, notes/SMALL_KEY_LONGJOB_20261102.md and notes/pending/step917_IDEAS_ROWS.md; a successful later stage would additionally authorize scripts/small_key_gate_longjob.py and ignored results/longjob/generated/REQUEST.json. Shared ledger/map/README/AGENTS remain untouched. No research-map build. This step uses no actual ciphertext and cannot authorize an Eye run by itself.
+
+Exact dependencies are enumerated in PINS.json, including copies of898's independent encoder, solver and physical checker;904's source/solver/plan/readability and known synthetic replay files;902's18 public raw/normalized books, sequences, lexicons and four-gram arrays. All original dependencies are read-only. Hashing H/P to pin them is not scoring; H/P first scoring follows READABILITY_FREEZE.json. The sole904 historical synthetic pilot is explicitly authorized for replay and does not earn fresh gate credit. No historical Eye answer, raw Eye data/derived/messages.json, private Finnish fixture, game/save/Steam/login, power/event logs, unrelated processes or other-clone writes are accessed. No downloads, installations, external posts, people contacts, or settings changes.
+
+All task caches, compiler temporary files, native libraries, source copies and bulk packets are in ignored generated/ under this directory. Helpers are serial processes that terminate normally; no persistent helper is started. GATE.md and RESUME_TEST.json record any mandatory early stop without claiming those stages ran.

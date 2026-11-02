@@ -1,0 +1,4 @@
+from common917 import *
+checkpoint('stage1_pre_freeze_builder_repair')
+write(R/'BUILD_REPAIRS.json',dict(stage='C only before threshold selection/freeze or H/P access',caught='Initial structured generator overwrote leaf first letters and failed exact fork assertion on first dictionary row.',repair='Build top-down and pass sibling-initial exclusions into every leaf. Dictionary now uses exact windows of sorted T lexicon; other structured leaves honor exclusions.',preserved='generated/calibration_pre_repair.jsonl and calibration_pre_repair.log',C_rerun='same fixed C seeds; no heldout results seen; formula/candidate family unchanged'))
+(G/'calibration.jsonl').rename(G/'calibration_pre_repair.jsonl');(G/'calibration.log').rename(G/'calibration_pre_repair.log');charge('stage1_discarded_C_before_builder_repair',90.,reason='conservative wall allowance; failed first dictionary row; no thresholds fitted')
