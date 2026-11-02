@@ -1,0 +1,1772 @@
+{
+  "B3": {
+    "build": "PASS",
+    "encoder_checks": [
+      {
+        "A": 27,
+        "byte_identical_ciphertexts": 64,
+        "characters": 65728,
+        "keys": 64
+      },
+      {
+        "A": 30,
+        "byte_identical_ciphertexts": 64,
+        "characters": 65728,
+        "keys": 64
+      }
+    ],
+    "faults": [
+      {
+        "base_label_stats": [
+          4900320,
+          7210046,
+          33
+        ],
+        "capped": false,
+        "count": 0,
+        "expected_words": 753480,
+        "label_seconds": 0.00017329188995063305,
+        "labels": [
+          [
+            509,
+            37,
+            9
+          ],
+          [
+            533,
+            37,
+            9
+          ]
+        ],
+        "name": "changed_character",
+        "rejection_stage": "FULL_KEY",
+        "search_A": 27,
+        "seconds": 0.23784737521782517,
+        "shared_count": 0,
+        "source_A": 27,
+        "tested_words": 753480
+      },
+      {
+        "base_label_stats": [
+          4900320,
+          7210046,
+          33
+        ],
+        "capped": false,
+        "count": 0,
+        "expected_words": 0,
+        "label_seconds": 0.00018608290702104568,
+        "labels": [],
+        "name": "off_by_one",
+        "rejection_stage": "WARMUP",
+        "search_A": 27,
+        "seconds": 0.0009557500015944242,
+        "shared_count": 0,
+        "source_A": 27,
+        "tested_words": 0
+      },
+      {
+        "base_label_stats": [
+          4900320,
+          7604017,
+          33
+        ],
+        "capped": false,
+        "count": 0,
+        "expected_words": 0,
+        "label_seconds": 0.1715527919586748,
+        "labels": [],
+        "name": "wrong_alphabet",
+        "rejection_stage": "WARMUP",
+        "search_A": 30,
+        "seconds": 0.23615404102019966,
+        "shared_count": 0,
+        "source_A": 27,
+        "tested_words": 0
+      },
+      {
+        "base_label_stats": [
+          4900320,
+          7633247,
+          31
+        ],
+        "capped": false,
+        "count": 0,
+        "expected_words": 906192,
+        "label_seconds": 0.00017183320596814156,
+        "labels": [
+          [
+            295,
+            23,
+            61
+          ]
+        ],
+        "name": "changed_character",
+        "rejection_stage": "FULL_KEY",
+        "search_A": 30,
+        "seconds": 0.32735933316871524,
+        "shared_count": 0,
+        "source_A": 30,
+        "tested_words": 906192
+      },
+      {
+        "base_label_stats": [
+          4900320,
+          7633247,
+          31
+        ],
+        "capped": false,
+        "count": 0,
+        "expected_words": 0,
+        "label_seconds": 0.00017737504094839096,
+        "labels": [],
+        "name": "off_by_one",
+        "rejection_stage": "WARMUP",
+        "search_A": 30,
+        "seconds": 0.0008851250167936087,
+        "shared_count": 0,
+        "source_A": 30,
+        "tested_words": 0
+      },
+      {
+        "base_label_stats": [
+          4900320,
+          7207696,
+          31
+        ],
+        "capped": false,
+        "count": 0,
+        "expected_words": 0,
+        "label_seconds": 0.10966945812106133,
+        "labels": [],
+        "name": "wrong_alphabet",
+        "rejection_stage": "WARMUP",
+        "search_A": 27,
+        "seconds": 0.1482913331128657,
+        "shared_count": 0,
+        "source_A": 30,
+        "tested_words": 0
+      }
+    ],
+    "forecasts": [
+      {
+        "A": 27,
+        "expected_words": 0,
+        "forecast_eye_plus_decoys_seconds": 4.025427552580368,
+        "label_survivors": 0,
+        "menu_entries": 4096,
+        "menu_filter_seconds": 1.6203420420642942,
+        "true_OPEN6_seconds": 0.42221949994564056,
+        "warmup_zero_entries": 4096
+      },
+      {
+        "A": 30,
+        "expected_words": 0,
+        "forecast_eye_plus_decoys_seconds": 4.0305726560764015,
+        "label_survivors": 0,
+        "menu_entries": 4096,
+        "menu_filter_seconds": 1.6244581248611212,
+        "true_OPEN6_seconds": 0.6225073328241706,
+        "warmup_zero_entries": 4096
+      }
+    ],
+    "seconds": 14.505929582985118,
+    "toys": [
+      {
+        "A": 27,
+        "exhaustive_tuples": 384,
+        "independent_keys": [
+          {
+            "A": 27,
+            "mul": 2,
+            "off": 1,
+            "w": [
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ]
+          }
+        ],
+        "passed": true,
+        "production_keys": [
+          {
+            "A": 27,
+            "mul": 2,
+            "off": 1,
+            "w": [
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ]
+          }
+        ],
+        "stable_order_catalogues": [
+          {
+            "D": 2,
+            "counts_sha256": "f7d06edb3c85a7b890e11490c1d2bb410f85e02d1fa29499bf23aa3190cba1f6",
+            "tuples": 64
+          },
+          {
+            "D": 3,
+            "counts_sha256": "930f794d60c4308f9499f5f1e4c2041c566f2660b17130a258f0e4aa17d5d4a6",
+            "tuples": 729
+          },
+          {
+            "D": 4,
+            "counts_sha256": "53bce6568fb9f9575555cb42234aacecf187368e292dd0b00b362d89ba854d47",
+            "tuples": 4096
+          }
+        ]
+      },
+      {
+        "A": 30,
+        "exhaustive_tuples": 384,
+        "independent_keys": [
+          {
+            "A": 30,
+            "mul": 2,
+            "off": 1,
+            "w": [
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ]
+          }
+        ],
+        "passed": true,
+        "production_keys": [
+          {
+            "A": 30,
+            "mul": 2,
+            "off": 1,
+            "w": [
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ]
+          }
+        ],
+        "stable_order_catalogues": [
+          {
+            "D": 2,
+            "counts_sha256": "f7d06edb3c85a7b890e11490c1d2bb410f85e02d1fa29499bf23aa3190cba1f6",
+            "tuples": 64
+          },
+          {
+            "D": 3,
+            "counts_sha256": "930f794d60c4308f9499f5f1e4c2041c566f2660b17130a258f0e4aa17d5d4a6",
+            "tuples": 729
+          },
+          {
+            "D": 4,
+            "counts_sha256": "53bce6568fb9f9575555cb42234aacecf187368e292dd0b00b362d89ba854d47",
+            "tuples": 4096
+          }
+        ]
+      }
+    ],
+    "true_controls": [
+      {
+        "A": 27,
+        "base_label_stats": [
+          4900320,
+          7210046,
+          33
+        ],
+        "capped": false,
+        "count": 1,
+        "expected_words": 753480,
+        "label_seconds": 0.12361212493851781,
+        "labels": [
+          [
+            509,
+            37,
+            9
+          ],
+          [
+            533,
+            37,
+            9
+          ]
+        ],
+        "rejection_stage": "FULL_KEY",
+        "seconds": 0.42221949994564056,
+        "shared_count": 0,
+        "tested_words": 753480
+      },
+      {
+        "A": 30,
+        "base_label_stats": [
+          4900320,
+          7633247,
+          31
+        ],
+        "capped": false,
+        "count": 1,
+        "expected_words": 906192,
+        "label_seconds": 0.15255012502893806,
+        "labels": [
+          [
+            295,
+            23,
+            61
+          ]
+        ],
+        "rejection_stage": "FULL_KEY",
+        "seconds": 0.6225073328241706,
+        "shared_count": 0,
+        "tested_words": 906192
+      }
+    ]
+  },
+  "H2": {
+    "build": "PASS",
+    "encoder_checks": [
+      {
+        "A": 27,
+        "byte_identical_ciphertexts": 64,
+        "characters": 65728,
+        "keys": 64
+      },
+      {
+        "A": 30,
+        "byte_identical_ciphertexts": 64,
+        "characters": 65728,
+        "keys": 64
+      }
+    ],
+    "faults": [
+      {
+        "base_label_stats": [
+          4900320,
+          7237768,
+          32
+        ],
+        "capped": false,
+        "count": 0,
+        "expected_words": 1187550,
+        "label_seconds": 0.0001538330689072609,
+        "labels": [
+          [
+            25,
+            61,
+            62
+          ],
+          [
+            75,
+            61,
+            62
+          ]
+        ],
+        "name": "changed_character",
+        "rejection_stage": "FULL_KEY",
+        "search_A": 27,
+        "seconds": 0.40631091594696045,
+        "shared_count": 0,
+        "source_A": 27,
+        "tested_words": 1187550
+      },
+      {
+        "base_label_stats": [
+          4900320,
+          7237768,
+          32
+        ],
+        "capped": false,
+        "count": 0,
+        "expected_words": 0,
+        "label_seconds": 0.0001667090691626072,
+        "labels": [],
+        "name": "off_by_one",
+        "rejection_stage": "WARMUP",
+        "search_A": 27,
+        "seconds": 0.0008497079834342003,
+        "shared_count": 0,
+        "source_A": 27,
+        "tested_words": 0
+      },
+      {
+        "base_label_stats": [
+          4900320,
+          7624768,
+          32
+        ],
+        "capped": false,
+        "count": 0,
+        "expected_words": 0,
+        "label_seconds": 0.16567558399401605,
+        "labels": [],
+        "name": "wrong_alphabet",
+        "rejection_stage": "WARMUP",
+        "search_A": 30,
+        "seconds": 0.29834616696462035,
+        "shared_count": 0,
+        "source_A": 27,
+        "tested_words": 0
+      },
+      {
+        "base_label_stats": [
+          4900320,
+          7617858,
+          32
+        ],
+        "capped": false,
+        "count": 0,
+        "expected_words": 1642473,
+        "label_seconds": 0.000177083071321249,
+        "labels": [
+          [
+            641,
+            62,
+            2
+          ],
+          [
+            647,
+            62,
+            2
+          ]
+        ],
+        "name": "changed_character",
+        "rejection_stage": "FULL_KEY",
+        "search_A": 30,
+        "seconds": 0.5504752499982715,
+        "shared_count": 0,
+        "source_A": 30,
+        "tested_words": 1642473
+      },
+      {
+        "base_label_stats": [
+          4900320,
+          7617858,
+          32
+        ],
+        "capped": false,
+        "count": 0,
+        "expected_words": 0,
+        "label_seconds": 0.00022262497805058956,
+        "labels": [],
+        "name": "off_by_one",
+        "rejection_stage": "WARMUP",
+        "search_A": 30,
+        "seconds": 0.0010507500264793634,
+        "shared_count": 0,
+        "source_A": 30,
+        "tested_words": 0
+      },
+      {
+        "base_label_stats": [
+          4900320,
+          7209158,
+          32
+        ],
+        "capped": false,
+        "count": 0,
+        "expected_words": 0,
+        "label_seconds": 0.158322999952361,
+        "labels": [],
+        "name": "wrong_alphabet",
+        "rejection_stage": "WARMUP",
+        "search_A": 27,
+        "seconds": 0.25958354212343693,
+        "shared_count": 0,
+        "source_A": 30,
+        "tested_words": 0
+      }
+    ],
+    "forecasts": [
+      {
+        "A": 27,
+        "expected_words": 0,
+        "forecast_eye_plus_decoys_seconds": 4.054581353731919,
+        "label_survivors": 0,
+        "menu_entries": 4096,
+        "menu_filter_seconds": 1.6436650829855353,
+        "true_OPEN6_seconds": 0.6797936251387,
+        "warmup_zero_entries": 4096
+      },
+      {
+        "A": 30,
+        "expected_words": 0,
+        "forecast_eye_plus_decoys_seconds": 4.25829083356075,
+        "label_survivors": 0,
+        "menu_entries": 4096,
+        "menu_filter_seconds": 1.8066326668486,
+        "true_OPEN6_seconds": 0.8810047907754779,
+        "warmup_zero_entries": 4096
+      }
+    ],
+    "seconds": 16.971616166178137,
+    "toys": [
+      {
+        "A": 27,
+        "exhaustive_tuples": 384,
+        "independent_keys": [
+          {
+            "A": 27,
+            "mul": 2,
+            "off": 1,
+            "w": [
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ]
+          }
+        ],
+        "passed": true,
+        "production_keys": [
+          {
+            "A": 27,
+            "mul": 2,
+            "off": 1,
+            "w": [
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ]
+          }
+        ],
+        "stable_order_catalogues": [
+          {
+            "D": 2,
+            "counts_sha256": "f7d06edb3c85a7b890e11490c1d2bb410f85e02d1fa29499bf23aa3190cba1f6",
+            "tuples": 64
+          },
+          {
+            "D": 3,
+            "counts_sha256": "930f794d60c4308f9499f5f1e4c2041c566f2660b17130a258f0e4aa17d5d4a6",
+            "tuples": 729
+          },
+          {
+            "D": 4,
+            "counts_sha256": "53bce6568fb9f9575555cb42234aacecf187368e292dd0b00b362d89ba854d47",
+            "tuples": 4096
+          }
+        ]
+      },
+      {
+        "A": 30,
+        "exhaustive_tuples": 384,
+        "independent_keys": [
+          {
+            "A": 30,
+            "mul": 2,
+            "off": 1,
+            "w": [
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ]
+          }
+        ],
+        "passed": true,
+        "production_keys": [
+          {
+            "A": 30,
+            "mul": 2,
+            "off": 1,
+            "w": [
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ]
+          }
+        ],
+        "stable_order_catalogues": [
+          {
+            "D": 2,
+            "counts_sha256": "f7d06edb3c85a7b890e11490c1d2bb410f85e02d1fa29499bf23aa3190cba1f6",
+            "tuples": 64
+          },
+          {
+            "D": 3,
+            "counts_sha256": "930f794d60c4308f9499f5f1e4c2041c566f2660b17130a258f0e4aa17d5d4a6",
+            "tuples": 729
+          },
+          {
+            "D": 4,
+            "counts_sha256": "53bce6568fb9f9575555cb42234aacecf187368e292dd0b00b362d89ba854d47",
+            "tuples": 4096
+          }
+        ]
+      }
+    ],
+    "true_controls": [
+      {
+        "A": 27,
+        "base_label_stats": [
+          4900320,
+          7237768,
+          32
+        ],
+        "capped": false,
+        "count": 7,
+        "expected_words": 1187550,
+        "label_seconds": 0.1450709169730544,
+        "labels": [
+          [
+            25,
+            61,
+            62
+          ],
+          [
+            75,
+            61,
+            62
+          ]
+        ],
+        "rejection_stage": "FULL_KEY",
+        "seconds": 0.6797936251387,
+        "shared_count": 0,
+        "tested_words": 1187550
+      },
+      {
+        "A": 30,
+        "base_label_stats": [
+          4900320,
+          7617858,
+          32
+        ],
+        "capped": false,
+        "count": 7,
+        "expected_words": 1642473,
+        "label_seconds": 0.14208279107697308,
+        "labels": [
+          [
+            641,
+            62,
+            2
+          ],
+          [
+            647,
+            62,
+            2
+          ]
+        ],
+        "rejection_stage": "FULL_KEY",
+        "seconds": 0.8810047907754779,
+        "shared_count": 0,
+        "tested_words": 1642473
+      }
+    ]
+  },
+  "H3": {
+    "build": "PASS",
+    "encoder_checks": [
+      {
+        "A": 27,
+        "byte_identical_ciphertexts": 64,
+        "characters": 65728,
+        "keys": 64
+      },
+      {
+        "A": 30,
+        "byte_identical_ciphertexts": 64,
+        "characters": 65728,
+        "keys": 64
+      }
+    ],
+    "faults": [
+      {
+        "base_label_stats": [
+          4900320,
+          7255328,
+          34
+        ],
+        "capped": false,
+        "count": 0,
+        "expected_words": 1781325,
+        "label_seconds": 0.0003475840203464031,
+        "labels": [
+          [
+            454,
+            48,
+            51
+          ],
+          [
+            580,
+            48,
+            3
+          ],
+          [
+            604,
+            48,
+            38
+          ]
+        ],
+        "name": "changed_character",
+        "rejection_stage": "FULL_KEY",
+        "search_A": 27,
+        "seconds": 0.48572908295318484,
+        "shared_count": 0,
+        "source_A": 27,
+        "tested_words": 1781325
+      },
+      {
+        "base_label_stats": [
+          4900320,
+          7255328,
+          34
+        ],
+        "capped": false,
+        "count": 0,
+        "expected_words": 0,
+        "label_seconds": 0.00018149986863136292,
+        "labels": [],
+        "name": "off_by_one",
+        "rejection_stage": "WARMUP",
+        "search_A": 27,
+        "seconds": 0.0009130001999437809,
+        "shared_count": 0,
+        "source_A": 27,
+        "tested_words": 0
+      },
+      {
+        "base_label_stats": [
+          4900320,
+          7694698,
+          34
+        ],
+        "capped": false,
+        "count": 0,
+        "expected_words": 0,
+        "label_seconds": 0.1605648340191692,
+        "labels": [],
+        "name": "wrong_alphabet",
+        "rejection_stage": "WARMUP",
+        "search_A": 30,
+        "seconds": 0.22701316699385643,
+        "shared_count": 0,
+        "source_A": 27,
+        "tested_words": 0
+      },
+      {
+        "base_label_stats": [
+          4900320,
+          7609570,
+          34
+        ],
+        "capped": false,
+        "count": 0,
+        "expected_words": 8347680,
+        "label_seconds": 0.000193457817658782,
+        "labels": [
+          [
+            0,
+            77,
+            72
+          ],
+          [
+            153,
+            77,
+            78
+          ],
+          [
+            304,
+            77,
+            1
+          ],
+          [
+            450,
+            77,
+            7
+          ],
+          [
+            576,
+            77,
+            13
+          ],
+          [
+            600,
+            77,
+            19
+          ]
+        ],
+        "name": "changed_character",
+        "rejection_stage": "FULL_KEY",
+        "search_A": 30,
+        "seconds": 2.202367083868012,
+        "shared_count": 0,
+        "source_A": 30,
+        "tested_words": 8347680
+      },
+      {
+        "base_label_stats": [
+          4900320,
+          7609570,
+          34
+        ],
+        "capped": false,
+        "count": 0,
+        "expected_words": 0,
+        "label_seconds": 0.00016975007019937038,
+        "labels": [],
+        "name": "off_by_one",
+        "rejection_stage": "WARMUP",
+        "search_A": 30,
+        "seconds": 0.0008503750432282686,
+        "shared_count": 0,
+        "source_A": 30,
+        "tested_words": 0
+      },
+      {
+        "base_label_stats": [
+          4900320,
+          7218508,
+          34
+        ],
+        "capped": false,
+        "count": 0,
+        "expected_words": 0,
+        "label_seconds": 0.12890137499198318,
+        "labels": [],
+        "name": "wrong_alphabet",
+        "rejection_stage": "WARMUP",
+        "search_A": 27,
+        "seconds": 0.18709145882166922,
+        "shared_count": 0,
+        "source_A": 30,
+        "tested_words": 0
+      }
+    ],
+    "forecasts": [
+      {
+        "A": 27,
+        "expected_words": 0,
+        "forecast_eye_plus_decoys_seconds": 4.108820260036737,
+        "label_survivors": 0,
+        "menu_entries": 4096,
+        "menu_filter_seconds": 1.6870562080293894,
+        "true_OPEN6_seconds": 1.8459292079787701,
+        "warmup_zero_entries": 4096
+      },
+      {
+        "A": 30,
+        "expected_words": 0,
+        "forecast_eye_plus_decoys_seconds": 4.230682656227145,
+        "label_survivors": 0,
+        "menu_entries": 4096,
+        "menu_filter_seconds": 1.7845461249817163,
+        "true_OPEN6_seconds": 4.862711042165756,
+        "warmup_zero_entries": 4096
+      }
+    ],
+    "seconds": 23.101514875190333,
+    "toys": [
+      {
+        "A": 27,
+        "exhaustive_tuples": 384,
+        "independent_keys": [
+          {
+            "A": 27,
+            "mul": 2,
+            "off": 1,
+            "w": [
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ]
+          }
+        ],
+        "passed": true,
+        "production_keys": [
+          {
+            "A": 27,
+            "mul": 2,
+            "off": 1,
+            "w": [
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ]
+          }
+        ],
+        "stable_order_catalogues": [
+          {
+            "D": 2,
+            "counts_sha256": "f7d06edb3c85a7b890e11490c1d2bb410f85e02d1fa29499bf23aa3190cba1f6",
+            "tuples": 64
+          },
+          {
+            "D": 3,
+            "counts_sha256": "930f794d60c4308f9499f5f1e4c2041c566f2660b17130a258f0e4aa17d5d4a6",
+            "tuples": 729
+          },
+          {
+            "D": 4,
+            "counts_sha256": "53bce6568fb9f9575555cb42234aacecf187368e292dd0b00b362d89ba854d47",
+            "tuples": 4096
+          }
+        ]
+      },
+      {
+        "A": 30,
+        "exhaustive_tuples": 384,
+        "independent_keys": [
+          {
+            "A": 30,
+            "mul": 2,
+            "off": 1,
+            "w": [
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ]
+          }
+        ],
+        "passed": true,
+        "production_keys": [
+          {
+            "A": 30,
+            "mul": 2,
+            "off": 1,
+            "w": [
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ]
+          }
+        ],
+        "stable_order_catalogues": [
+          {
+            "D": 2,
+            "counts_sha256": "f7d06edb3c85a7b890e11490c1d2bb410f85e02d1fa29499bf23aa3190cba1f6",
+            "tuples": 64
+          },
+          {
+            "D": 3,
+            "counts_sha256": "930f794d60c4308f9499f5f1e4c2041c566f2660b17130a258f0e4aa17d5d4a6",
+            "tuples": 729
+          },
+          {
+            "D": 4,
+            "counts_sha256": "53bce6568fb9f9575555cb42234aacecf187368e292dd0b00b362d89ba854d47",
+            "tuples": 4096
+          }
+        ]
+      }
+    ],
+    "true_controls": [
+      {
+        "A": 27,
+        "base_label_stats": [
+          4900320,
+          7255328,
+          34
+        ],
+        "capped": false,
+        "count": 1742,
+        "expected_words": 1781325,
+        "label_seconds": 0.1606286249589175,
+        "labels": [
+          [
+            454,
+            48,
+            51
+          ],
+          [
+            580,
+            48,
+            3
+          ],
+          [
+            604,
+            48,
+            38
+          ]
+        ],
+        "rejection_stage": "FULL_KEY",
+        "seconds": 1.8459292079787701,
+        "shared_count": 0,
+        "tested_words": 1781325
+      },
+      {
+        "A": 30,
+        "base_label_stats": [
+          4900320,
+          7609570,
+          34
+        ],
+        "capped": false,
+        "count": 3508,
+        "expected_words": 8347680,
+        "label_seconds": 0.1688718751538545,
+        "labels": [
+          [
+            0,
+            77,
+            72
+          ],
+          [
+            153,
+            77,
+            78
+          ],
+          [
+            304,
+            77,
+            1
+          ],
+          [
+            450,
+            77,
+            7
+          ],
+          [
+            576,
+            77,
+            13
+          ],
+          [
+            600,
+            77,
+            19
+          ]
+        ],
+        "rejection_stage": "FULL_KEY",
+        "seconds": 4.862711042165756,
+        "shared_count": 0,
+        "tested_words": 8347680
+      }
+    ]
+  },
+  "L1": {
+    "build": "PASS",
+    "encoder_checks": [
+      {
+        "A": 27,
+        "byte_identical_ciphertexts": 64,
+        "characters": 65728,
+        "keys": 64
+      },
+      {
+        "A": 30,
+        "byte_identical_ciphertexts": 64,
+        "characters": 65728,
+        "keys": 64
+      }
+    ],
+    "faults": [
+      {
+        "base_label_stats": [
+          4900320,
+          7218432,
+          30
+        ],
+        "capped": false,
+        "count": 0,
+        "expected_words": 475020,
+        "label_seconds": 0.00018058298155665398,
+        "labels": [
+          [
+            371,
+            61,
+            54
+          ]
+        ],
+        "name": "changed_character",
+        "rejection_stage": "FULL_KEY",
+        "search_A": 27,
+        "seconds": 0.12125975009985268,
+        "shared_count": 0,
+        "source_A": 27,
+        "tested_words": 475020
+      },
+      {
+        "base_label_stats": [
+          4900320,
+          7218432,
+          30
+        ],
+        "capped": false,
+        "count": 0,
+        "expected_words": 0,
+        "label_seconds": 0.00018254201859235764,
+        "labels": [],
+        "name": "off_by_one",
+        "rejection_stage": "WARMUP",
+        "search_A": 27,
+        "seconds": 0.0009085829369723797,
+        "shared_count": 0,
+        "source_A": 27,
+        "tested_words": 0
+      },
+      {
+        "base_label_stats": [
+          4900320,
+          7620732,
+          30
+        ],
+        "capped": false,
+        "count": 0,
+        "expected_words": 0,
+        "label_seconds": 0.18094012513756752,
+        "labels": [],
+        "name": "wrong_alphabet",
+        "rejection_stage": "WARMUP",
+        "search_A": 30,
+        "seconds": 0.21533812512643635,
+        "shared_count": 0,
+        "source_A": 27,
+        "tested_words": 0
+      },
+      {
+        "base_label_stats": [
+          4900320,
+          7617647,
+          33
+        ],
+        "capped": false,
+        "count": 0,
+        "expected_words": 3322704,
+        "label_seconds": 0.00015558302402496338,
+        "labels": [
+          [
+            5,
+            46,
+            32
+          ],
+          [
+            363,
+            46,
+            78
+          ],
+          [
+            514,
+            46,
+            32
+          ]
+        ],
+        "name": "changed_character",
+        "rejection_stage": "FULL_KEY",
+        "search_A": 30,
+        "seconds": 0.8608012502081692,
+        "shared_count": 0,
+        "source_A": 30,
+        "tested_words": 3322704
+      },
+      {
+        "base_label_stats": [
+          4900320,
+          7617647,
+          33
+        ],
+        "capped": false,
+        "count": 0,
+        "expected_words": 0,
+        "label_seconds": 0.0002234999556094408,
+        "labels": [],
+        "name": "off_by_one",
+        "rejection_stage": "WARMUP",
+        "search_A": 30,
+        "seconds": 0.0010818750597536564,
+        "shared_count": 0,
+        "source_A": 30,
+        "tested_words": 0
+      },
+      {
+        "base_label_stats": [
+          4900320,
+          7209086,
+          33
+        ],
+        "capped": false,
+        "count": 0,
+        "expected_words": 0,
+        "label_seconds": 0.1370658332016319,
+        "labels": [],
+        "name": "wrong_alphabet",
+        "rejection_stage": "WARMUP",
+        "search_A": 27,
+        "seconds": 0.16499195783399045,
+        "shared_count": 0,
+        "source_A": 30,
+        "tested_words": 0
+      }
+    ],
+    "forecasts": [
+      {
+        "A": 27,
+        "expected_words": 0,
+        "forecast_eye_plus_decoys_seconds": 4.09553536522435,
+        "label_survivors": 0,
+        "menu_entries": 4096,
+        "menu_filter_seconds": 1.6764282921794802,
+        "true_OPEN6_seconds": 0.3374653330538422,
+        "warmup_zero_entries": 4096
+      },
+      {
+        "A": 30,
+        "expected_words": 0,
+        "forecast_eye_plus_decoys_seconds": 4.223863593826536,
+        "label_survivors": 0,
+        "menu_entries": 4096,
+        "menu_filter_seconds": 1.7790908750612289,
+        "true_OPEN6_seconds": 1.6083714999258518,
+        "warmup_zero_entries": 4096
+      }
+    ],
+    "seconds": 16.24117745901458,
+    "toys": [
+      {
+        "A": 27,
+        "exhaustive_tuples": 384,
+        "independent_keys": [
+          {
+            "A": 27,
+            "mul": 2,
+            "off": 1,
+            "w": [
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ]
+          }
+        ],
+        "passed": true,
+        "production_keys": [
+          {
+            "A": 27,
+            "mul": 2,
+            "off": 1,
+            "w": [
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ]
+          }
+        ],
+        "stable_order_catalogues": [
+          {
+            "D": 2,
+            "counts_sha256": "f7d06edb3c85a7b890e11490c1d2bb410f85e02d1fa29499bf23aa3190cba1f6",
+            "tuples": 64
+          },
+          {
+            "D": 3,
+            "counts_sha256": "930f794d60c4308f9499f5f1e4c2041c566f2660b17130a258f0e4aa17d5d4a6",
+            "tuples": 729
+          },
+          {
+            "D": 4,
+            "counts_sha256": "53bce6568fb9f9575555cb42234aacecf187368e292dd0b00b362d89ba854d47",
+            "tuples": 4096
+          }
+        ]
+      },
+      {
+        "A": 30,
+        "exhaustive_tuples": 384,
+        "independent_keys": [
+          {
+            "A": 30,
+            "mul": 2,
+            "off": 1,
+            "w": [
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ]
+          }
+        ],
+        "passed": true,
+        "production_keys": [
+          {
+            "A": 30,
+            "mul": 2,
+            "off": 1,
+            "w": [
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ]
+          }
+        ],
+        "stable_order_catalogues": [
+          {
+            "D": 2,
+            "counts_sha256": "f7d06edb3c85a7b890e11490c1d2bb410f85e02d1fa29499bf23aa3190cba1f6",
+            "tuples": 64
+          },
+          {
+            "D": 3,
+            "counts_sha256": "930f794d60c4308f9499f5f1e4c2041c566f2660b17130a258f0e4aa17d5d4a6",
+            "tuples": 729
+          },
+          {
+            "D": 4,
+            "counts_sha256": "53bce6568fb9f9575555cb42234aacecf187368e292dd0b00b362d89ba854d47",
+            "tuples": 4096
+          }
+        ]
+      }
+    ],
+    "true_controls": [
+      {
+        "A": 27,
+        "base_label_stats": [
+          4900320,
+          7218432,
+          30
+        ],
+        "capped": false,
+        "count": 1,
+        "expected_words": 475020,
+        "label_seconds": 0.15169595810584724,
+        "labels": [
+          [
+            371,
+            61,
+            54
+          ]
+        ],
+        "rejection_stage": "FULL_KEY",
+        "seconds": 0.3374653330538422,
+        "shared_count": 0,
+        "tested_words": 475020
+      },
+      {
+        "A": 30,
+        "base_label_stats": [
+          4900320,
+          7617647,
+          33
+        ],
+        "capped": false,
+        "count": 2,
+        "expected_words": 3322704,
+        "label_seconds": 0.16096799983642995,
+        "labels": [
+          [
+            5,
+            46,
+            32
+          ],
+          [
+            363,
+            46,
+            78
+          ],
+          [
+            514,
+            46,
+            32
+          ]
+        ],
+        "rejection_stage": "FULL_KEY",
+        "seconds": 1.6083714999258518,
+        "shared_count": 0,
+        "tested_words": 3322704
+      }
+    ]
+  },
+  "T1": {
+    "build": "PASS",
+    "encoder_checks": [
+      {
+        "A": 27,
+        "byte_identical_ciphertexts": 64,
+        "characters": 65728,
+        "keys": 64
+      },
+      {
+        "A": 30,
+        "byte_identical_ciphertexts": 64,
+        "characters": 65728,
+        "keys": 64
+      }
+    ],
+    "faults": [
+      {
+        "base_label_stats": [
+          4900320,
+          7243969,
+          29
+        ],
+        "capped": false,
+        "count": 0,
+        "expected_words": 2375100,
+        "label_seconds": 0.00019112485460937023,
+        "labels": [
+          [
+            305,
+            25,
+            72
+          ],
+          [
+            451,
+            25,
+            47
+          ],
+          [
+            577,
+            25,
+            22
+          ],
+          [
+            601,
+            25,
+            80
+          ]
+        ],
+        "name": "changed_character",
+        "rejection_stage": "FULL_KEY",
+        "search_A": 27,
+        "seconds": 0.8261493749450892,
+        "shared_count": 0,
+        "source_A": 27,
+        "tested_words": 2375100
+      },
+      {
+        "base_label_stats": [
+          4900320,
+          7243969,
+          29
+        ],
+        "capped": false,
+        "count": 0,
+        "expected_words": 0,
+        "label_seconds": 0.0002238750457763672,
+        "labels": [],
+        "name": "off_by_one",
+        "rejection_stage": "WARMUP",
+        "search_A": 27,
+        "seconds": 0.0009897919371724129,
+        "shared_count": 0,
+        "source_A": 27,
+        "tested_words": 0
+      },
+      {
+        "base_label_stats": [
+          4900320,
+          7635431,
+          29
+        ],
+        "capped": false,
+        "count": 0,
+        "expected_words": 0,
+        "label_seconds": 0.16941637499257922,
+        "labels": [],
+        "name": "wrong_alphabet",
+        "rejection_stage": "WARMUP",
+        "search_A": 30,
+        "seconds": 0.2824844168499112,
+        "shared_count": 0,
+        "source_A": 27,
+        "tested_words": 0
+      },
+      {
+        "base_label_stats": [
+          4900320,
+          7616016,
+          32
+        ],
+        "capped": false,
+        "count": 0,
+        "expected_words": 2013760,
+        "label_seconds": 0.0001627919264137745,
+        "labels": [
+          [
+            313,
+            71,
+            62
+          ],
+          [
+            319,
+            71,
+            62
+          ]
+        ],
+        "name": "changed_character",
+        "rejection_stage": "FULL_KEY",
+        "search_A": 30,
+        "seconds": 0.7252298342064023,
+        "shared_count": 0,
+        "source_A": 30,
+        "tested_words": 2013760
+      },
+      {
+        "base_label_stats": [
+          4900320,
+          7616016,
+          32
+        ],
+        "capped": false,
+        "count": 0,
+        "expected_words": 0,
+        "label_seconds": 0.00019204197451472282,
+        "labels": [],
+        "name": "off_by_one",
+        "rejection_stage": "WARMUP",
+        "search_A": 30,
+        "seconds": 0.0011945839505642653,
+        "shared_count": 0,
+        "source_A": 30,
+        "tested_words": 0
+      },
+      {
+        "base_label_stats": [
+          4900320,
+          7213322,
+          32
+        ],
+        "capped": false,
+        "count": 0,
+        "expected_words": 0,
+        "label_seconds": 0.14740808308124542,
+        "labels": [],
+        "name": "wrong_alphabet",
+        "rejection_stage": "WARMUP",
+        "search_A": 27,
+        "seconds": 0.22996050002984703,
+        "shared_count": 0,
+        "source_A": 30,
+        "tested_words": 0
+      }
+    ],
+    "forecasts": [
+      {
+        "A": 27,
+        "expected_words": 0,
+        "forecast_eye_plus_decoys_seconds": 4.09647062496515,
+        "label_survivors": 0,
+        "menu_entries": 4096,
+        "menu_filter_seconds": 1.67717649997212,
+        "true_OPEN6_seconds": 2.3975031671579927,
+        "warmup_zero_entries": 4096
+      },
+      {
+        "A": 30,
+        "expected_words": 0,
+        "forecast_eye_plus_decoys_seconds": 4.153596822463442,
+        "label_survivors": 0,
+        "menu_entries": 4096,
+        "menu_filter_seconds": 1.7228774579707533,
+        "true_OPEN6_seconds": 0.9602639169897884,
+        "warmup_zero_entries": 4096
+      }
+    ],
+    "seconds": 18.428413500078022,
+    "toys": [
+      {
+        "A": 27,
+        "exhaustive_tuples": 384,
+        "independent_keys": [
+          {
+            "A": 27,
+            "mul": 2,
+            "off": 1,
+            "w": [
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ]
+          }
+        ],
+        "passed": true,
+        "production_keys": [
+          {
+            "A": 27,
+            "mul": 2,
+            "off": 1,
+            "w": [
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ]
+          }
+        ],
+        "stable_order_catalogues": [
+          {
+            "D": 2,
+            "counts_sha256": "f7d06edb3c85a7b890e11490c1d2bb410f85e02d1fa29499bf23aa3190cba1f6",
+            "tuples": 64
+          },
+          {
+            "D": 3,
+            "counts_sha256": "930f794d60c4308f9499f5f1e4c2041c566f2660b17130a258f0e4aa17d5d4a6",
+            "tuples": 729
+          },
+          {
+            "D": 4,
+            "counts_sha256": "53bce6568fb9f9575555cb42234aacecf187368e292dd0b00b362d89ba854d47",
+            "tuples": 4096
+          }
+        ]
+      },
+      {
+        "A": 30,
+        "exhaustive_tuples": 384,
+        "independent_keys": [
+          {
+            "A": 30,
+            "mul": 2,
+            "off": 1,
+            "w": [
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ]
+          }
+        ],
+        "passed": true,
+        "production_keys": [
+          {
+            "A": 30,
+            "mul": 2,
+            "off": 1,
+            "w": [
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ]
+          }
+        ],
+        "stable_order_catalogues": [
+          {
+            "D": 2,
+            "counts_sha256": "f7d06edb3c85a7b890e11490c1d2bb410f85e02d1fa29499bf23aa3190cba1f6",
+            "tuples": 64
+          },
+          {
+            "D": 3,
+            "counts_sha256": "930f794d60c4308f9499f5f1e4c2041c566f2660b17130a258f0e4aa17d5d4a6",
+            "tuples": 729
+          },
+          {
+            "D": 4,
+            "counts_sha256": "53bce6568fb9f9575555cb42234aacecf187368e292dd0b00b362d89ba854d47",
+            "tuples": 4096
+          }
+        ]
+      }
+    ],
+    "true_controls": [
+      {
+        "A": 27,
+        "base_label_stats": [
+          4900320,
+          7243969,
+          29
+        ],
+        "capped": false,
+        "count": 1,
+        "expected_words": 2375100,
+        "label_seconds": 0.1352732500527054,
+        "labels": [
+          [
+            305,
+            25,
+            72
+          ],
+          [
+            451,
+            25,
+            47
+          ],
+          [
+            577,
+            25,
+            22
+          ],
+          [
+            601,
+            25,
+            80
+          ]
+        ],
+        "rejection_stage": "FULL_KEY",
+        "seconds": 2.3975031671579927,
+        "shared_count": 0,
+        "tested_words": 2375100
+      },
+      {
+        "A": 30,
+        "base_label_stats": [
+          4900320,
+          7616016,
+          32
+        ],
+        "capped": false,
+        "count": 1,
+        "expected_words": 2013760,
+        "label_seconds": 0.1803236249834299,
+        "labels": [
+          [
+            313,
+            71,
+            62
+          ],
+          [
+            319,
+            71,
+            62
+          ]
+        ],
+        "rejection_stage": "FULL_KEY",
+        "seconds": 0.9602639169897884,
+        "shared_count": 0,
+        "tested_words": 2013760
+      }
+    ]
+  }
+}

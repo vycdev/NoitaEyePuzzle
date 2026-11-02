@@ -1,0 +1,13 @@
+# Frozen exact B3 crib mode —923
+
+Written before any B3 plant. Round-robin matching with fixed0 and the rest rotated by(a+w[a mod6])mod(m−1); omit dummy pair. All other Marathon53 settings unchanged:83cards; A27/A30; six alphabet symbols; nonzero affine multiplier1..82 and offset0..82; stable keyword-column route; fixed readers floor(83*a/A); delay3; recent-three letter naming. Three disjoint swaps in each region (first14 readers and first13 nonreaders), then +1 frame pull. Full nominal bounds41.261916/42.173935bits; aliases counted, no generic uniqueness assertion.
+
+The first FOUR emissions precede every action capable of affecting that emission. For each of720 stable column orders and6806 affine labels, transform each observed face to its time-zero site minus time. Reject if any early emission is outside the read bank; at known positions require exact recent-three naming index. Labels without known text may be cached, then exact known-prefix predicates applied. No candidate is lost: the first filter is a necessary condition independent of all keyword action parameters.
+
+For every survivor enumerate all six-symbol words whose stable sorted columns equal that route, including repeats with index tie-breaks. Physical lazy locations follow every intervening action of previously decoded letters; reject illegal read sites immediately, then crib mismatches. Every surviving complete key and all1027 plaintext letters are emitted. Stable-order count per route is binomial(A+5−number_of_descents,6). The catalogue includes all nominal A^6*6806 keys. No score, readability, probable-word or search-conditioned selection. A120-second cap is unresolved, never zero.
+
+Action tables cover every alphabet letter and both required keyword inputs; stable-order enumeration retains all six symbols.
+
+OPEN_6 guesses body0 first6. OPEN_SHARED_6 is exact filtering of the full OPEN_6 key/decryption superset on bodies0/1/2. A completed superset establishes exact counts for both shapes; a cap propagates to both. Repeated headers carry no extra independent information. All nine body resets/lengths fixed. The4096-entry menu costs12bits and remains the exact921 menu; the64-entry gate costs6bits.
+
+Controls:64 random keys/alphabet, byte-identical ciphertext to original Marathon53 encoder and separate physical encoder; full-size true-key decode; exhaustive384-key reduced catalogues/alphabet with separate physical/native counters, plus complete D2/D3/D4 stable-word catalogues. Three faults changed sixth character, shifted opening, other alphabet must exhaust with zero keys. No original-key recovery credit: guessed opening is explicit side information.

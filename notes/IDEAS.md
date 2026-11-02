@@ -1,3 +1,20 @@
+<!-- step923 short-rule-crib -->
+## Daily summary — November 2, 2026 (UTC), step923 in progress
+
+We are extending the exact opening-guess search to five previously screened short deck rules.
+Each rule must reproduce its original encoder and pass fresh artificial-message controls before any Eye trial.
+The fixed menu contains4,096 six-character guesses in each of two alphabets.
+Eye ciphertext remains unopened while the synthetic stages run.
+The I_ARC solver wall from step916 remains recorded, and its reader-bank localization is queued separately as new1245.
+
+## Step923 — Other short-rule opening cribs
+
+|Date / Tier / ID|Hypothesis and test|Result and numbers|Scope|
+|---|---|---|---|
+|2026-11-02 / Tier1 /923|Exact crib-consistent search for T1,H2,H3,B3,L1 using921’s frozen menu.|Builds5/5; gates40/40 exact plants; all wrong/null entries zero,0 caps. Target unopened.|[Report](SHORT_RULE_CRIB_20261102.md); no B2 run or922-output access.|
+
+<!-- /step923 short-rule-crib -->
+
 <!-- step916 crib-rung -->
 ## Daily summary — November 2, 2026 (UTC), step916
 
@@ -15,7 +32,7 @@ Readable text came only from synthetic planted cases, and no Eye message was dec
 |2026-11-02 / Tier1 /916-controls|R0 and all-text action recovery with supplied labels/readers; deliberate crib faults.|R0 2/2 exact; KP_LABELS CR_ALL 2/2 legal keys,0/2 original keys; all 3 faults UNSAT;4×1575 tiny catalogues exact.|Alternative keys physically re-encrypt every message; supplied-text accuracy is tautological; no gate credit.|
 |2026-11-02 / Tier1 /916-wall|Unknown labels, bank, origin and actions with all 1027 plaintext characters supplied.|KP_WALL: repaired-source KP_FULL CR_ALL UNKNOWN at600-second cap;0 complete witnesses. Fresh pilot12/96 calls,2399.715s; L* absent.|INCOMPLETE fresh matrix at its40-minute compute limit. Caps UNKNOWN; wrong/null non-witnesses never imputed UNSAT.|
 |2026-11-02 / Tier1 /916-audit|Independent deck replay, crib-mask recount, exact18-isomorph generation/null checks.|1024/1024 repaired construction keys pass all 18; all8 fresh packets pass independent framing; every recovered key replayed.|No Eye decode or SIGNAL. Historical reference-note opening-label exposure and temporary-path exception disclosed in ENGINEERING.md.|
-|916-U1 / unstarted|Test CR_ALL with the reader bank supplied and labels and actions hidden, to locate the remaining I_ARC key wall.|UNSTARTED.|Single next agent-only task; no follow-on begun.|
+|916-U1 / queued new1245|Test CR_ALL with the reader bank supplied and labels and actions hidden, to locate the remaining I_ARC key wall.|QUEUED as new1245; not taken in923.|No follow-on begun.|
 
 <!-- /step916 crib-rung -->
 
