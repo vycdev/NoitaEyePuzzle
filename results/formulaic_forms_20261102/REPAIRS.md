@@ -1,0 +1,9 @@
+# Pre-statistic source repairs
+
+The initial fetch exposed that Gutenberg25954 is The Opened Shutters, not Kirby volumeII. Corrected to33089 by title, before any card. No characters from the unrelated book enter any dataset. The Wikisource Saints subpage returned404 on all three attempts; the identical named complete prayer in public Gahan62988 replaces the missing confirmation document before any card. Both bounded repairs preserve the genre/split rule. The shell lacks a python alias, so commands use the explicit authorized venv interpreter.
+
+The fetched Woodman Holy Name page explicitly marks itself incomplete and includes parallel Latin. It is excluded before statistics; the complete Woodman Virgin prayer alone is calibration. Gahan Saints is confirmation. These are separate whole source documents; no Latin column, synthetic response expansion, or incomplete prayer enters the screen.
+
+The standalone shifted-formula control initially used the1267-byte Newton tablet as its same-document null bank. Greedy packing failed at body8; the own backtracking process was interrupted and conservatively charged through the receipt. No formula card had been evaluated. The repaired fixture uses the much larger pinned Cook document, with the same unchanged907 null constructor. All2048 saved Newton parent/null packets are retained and evaluated unchanged. The reproduce driver now calls the repaired finish directly.
+
+Python created an initial task-local __pycache__ before the runtime environment variable took effect. It has been moved intact under generated/cache/python_imports_initial; the new runtime sets sys.dont_write_bytecode before loading any frozen module, and reproduce commands set PYTHONDONTWRITEBYTECODE=1. No historical cache or other task directory was changed. The first recount flags were JSON histogram key-type comparisons; RECOUNT_REPAIR.json preserves them. A serialization-only repair gives zero recount errors.

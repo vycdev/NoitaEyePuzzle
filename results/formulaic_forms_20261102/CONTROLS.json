@@ -1,0 +1,107 @@
+{
+  "status": "FAILED_CONTROL",
+  "errors": [
+    "PLAINTEXT_SCREEN_DISAGREES_ENCRYPTED_MAP"
+  ],
+  "positive": {
+    "n": 1024,
+    "joint": 23,
+    "rate": 0.0224609375,
+    "reference903": [
+      212,
+      8192
+    ],
+    "p903": 0.5130048411245585,
+    "reference907": [
+      47,
+      2048
+    ],
+    "p907": 0.9318677878290803,
+    "null_joint": 0,
+    "null_rate": 0.0
+  },
+  "plaintext_transport": {
+    "n": 1024,
+    "plaintext_MAPW": 112,
+    "encrypted_isomorph_MAPW": 23,
+    "two_sided_p": 2.270985906482674e-15,
+    "discordances": 119,
+    "note": "907 row907 attaches source MAPW to ciphertext rows. This control additionally uses frozen ciphertext discover/core751 and the same merged-map clauses. The two shares are not interchangeable.",
+    "table": {
+      "both_pass": 8,
+      "plaintext_only": 104,
+      "ciphertext_only": 15,
+      "both_fail": 897
+    },
+    "paired_exact_two_sided_p": 1.450249679735154e-17
+  },
+  "formula": {
+    "M": 21,
+    "null_M": 0,
+    "null_receipt": {
+      "fixed": [
+        16,
+        6,
+        5,
+        5,
+        5,
+        18,
+        2,
+        4,
+        2
+      ],
+      "coordinates": [
+        1085873,
+        569398,
+        549530,
+        353032,
+        442772,
+        942892,
+        341513,
+        127205,
+        427196
+      ],
+      "attempts": 15,
+      "word_aligned": true,
+      "same_document": true
+    }
+  },
+  "faults": {
+    "lag_bin_off_by_one": {
+      "errors": [
+        "LAG_BIN"
+      ],
+      "label": "FAILED_CONTROL"
+    },
+    "null_keeps_12run": {
+      "errors": [
+        "NULL_LONG_REPEAT",
+        "NULL_UNCHANGED"
+      ],
+      "label": "FAILED_CONTROL"
+    },
+    "wrong_body_order": {
+      "errors": [
+        "WRONG_BODY_ORDER"
+      ],
+      "label": "FAILED_CONTROL"
+    }
+  },
+  "seconds": 2.603218915872276,
+  "additional_rates": {
+    "parent": {
+      "MAPW": 112,
+      "LATE5": 218,
+      "joint": 23,
+      "CMm5": 15,
+      "JOINT51": 2
+    },
+    "null": {
+      "MAPW": 112,
+      "LATE5": 1,
+      "joint": 0,
+      "CMm5": 0,
+      "JOINT51": 0
+    }
+  }
+}
