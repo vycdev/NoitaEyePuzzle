@@ -1,3 +1,43 @@
+<!-- step946 a27-speed -->
+## Daily summary — November 2, 2026 (UTC), step946
+
+We copied the faster decoder to the English alphabet and checked that it keeps the same legal keys and texts.
+All twelve artificial English messages were recovered exactly, while twelve shuffled controls had no legal answer.
+Some messages have several equivalent keys, but those keys all give the same message in this small test.
+Six recovery-test packages are ready as drafts, with estimated running times of about half an hour to forty minutes each.
+No Eye text was opened or recovered, and every future Eye run still needs its own independently passing recovery test.
+
+## Step946 — English A27 exact engine and whole-key packages
+
+|Date / Tier / ID|Hypothesis and test|Result|Scope|
+|---|---|---|---|
+|2026-11-02 / Tier1 /946-engine|Byte-exact942engine at A27; physical catalogues, faults, full-width expansions and941oracles.|PASS:2304tuples,96expansions,18faults;23packet hashes/153805keys identical,9v3acceptances;394old pins unchanged.|[Report](A27_SPEED_20261102.md); no new gate or Eye access.|
+|2026-11-02 / Tier1 /946-T1|Two fresh English plants plus two structural nulls, one symbol supplied;16full-width timing shards.|A27_LEGAL_TIGHT:plant keys[1, 1],texts[1, 1],null keys[0, 0];paired190.854x;PACKAGE_READY,0.521182h.|Finite conditional pilot; forecasts, not bounds; no whole-key owner-gate credit.|
+|2026-11-02 / Tier1 /946-H2|Two fresh English plants plus two structural nulls, one symbol supplied;16full-width timing shards.|A27_LEGAL_TIGHT:plant keys[1, 1],texts[1, 1],null keys[0, 0];paired224.327x;PACKAGE_READY,0.519298h.|Finite conditional pilot; forecasts, not bounds; no whole-key owner-gate credit.|
+|2026-11-02 / Tier1 /946-B3|Two fresh English plants plus two structural nulls, one symbol supplied;16full-width timing shards.|A27_LEGAL_TIGHT:plant keys[1, 6],texts[1, 1],null keys[0, 0];paired185.807x;PACKAGE_READY,0.508810h.|Finite conditional pilot; forecasts, not bounds; no whole-key owner-gate credit.|
+|2026-11-02 / Tier1 /946-L1|Two fresh English plants plus two structural nulls, one symbol supplied;16full-width timing shards.|A27_LEGAL_TIGHT:plant keys[1, 1],texts[1, 1],null keys[0, 0];paired182.114x;PACKAGE_READY,0.512747h.|Finite conditional pilot; forecasts, not bounds; no whole-key owner-gate credit.|
+|2026-11-02 / Tier1 /946-B2|Two fresh English plants plus two structural nulls, one symbol supplied;16full-width timing shards plus16frozen941shards.|A27_LEGAL_TIGHT:plant keys[1, 1],texts[1, 1],null keys[0, 0];paired429.565x;PACKAGE_READY,0.624922h.|Finite conditional pilot; forecasts, not bounds; no whole-key owner-gate credit.|
+|2026-11-02 / Tier1 /946-H3|Two fresh English plants plus two structural nulls, one symbol supplied;16full-width timing shards.|A27_LEGAL_TIGHT:plant keys[358, 99],texts[1, 1],null keys[0, 0];paired410.822x;PACKAGE_READY,0.551965h.|Finite conditional pilot; forecasts, not bounds; no whole-key owner-gate credit.|
+|2026-11-02 / Tier1 /946-packages|Freeze B2R3, repaired H3R2 and first T1/H2/B3/L1 A27 programs/collectors/drafts.|A27_READY:6packages;6own-child729partition resume tests/4374chunks; byte-exact LM/lexicon rebuild.|B2scientific settings identical941R2 except engine; all requests unsubmitted; v3may accept word salad; no gate cases generated.|
+|2026-11-02 / Tier1 /946-ID-audit|Reconcile task referencesnew1268/new1271/new1279.|A27port/tightness/package questions ANSWERED; original queue-row linkage NOT_RECONCILED.|new1268/new1271absent; literalnew1279belongs945M62K2; preserve that EYE_EMPTY row and original limits.|
+|946-U1 / unstarted|Lane3 runs and independently collects frozen B3 A27 gate after existing queued work.|UNSTARTED; no request submitted.|Single best next agent-only task; own gate still required before one conditional Eye run.|
+
+<!-- /step946 a27-speed -->
+
+Marathon62 tested eight bounded keyword models: four new constructions and four disclosed extensions; seven recovered both synthetic pilot plants, and four passed all four fresh owner-gate plants. Their four single Eye runs and sixteen matched nulls had zero legal or admitted keys and no readable text; small_key_gate still occupies the long-job slot,so the pinned L1 R2 request waits for completion.
+
+|ID|Tier|Proposal|Novelty|Outcome and scope|Receipt|
+|---|---|---|---|---|---|
+|new1278|Tier1|M62 K1: Keyword staircase ring|EXTENSION|EYE_EMPTY;0 legal/0 admitted;4/4 gate plants>=98%+equivalent;finite declared prior only,no cipher SIGNAL.|notes/MARATHON62_20261102.md;results/marathon62_20261102/|
+|new1279|Tier1|M62 K2: Keyword odd-stride sundial|EXTENSION|EYE_EMPTY;0 legal/0 admitted;4/4 gate plants>=98%+equivalent;finite declared prior only,no cipher SIGNAL.|notes/MARATHON62_20261102.md;results/marathon62_20261102/|
+|new1280|Tier1|M62 R1: Squared-hour folded graticule|NEW|EYE_EMPTY;0 legal/0 admitted;4/4 gate plants>=98%+equivalent;finite declared prior only,no cipher SIGNAL.|notes/MARATHON62_20261102.md;results/marathon62_20261102/|
+|new1281|Tier1|M62 R2: Cubic-route specimen register|NEW|EYE_EMPTY;0 legal/0 admitted;4/4 gate plants>=98%+equivalent;finite declared prior only,no cipher SIGNAL.|notes/MARATHON62_20261102.md;results/marathon62_20261102/|
+|new1282|Tier1|M62 D1: Keyword bank-preserving swap rack|EXTENSION|PILOT_RECOVERS2/2 exact;0/2 null admissions;gate not selected,Eye not authorized;finite declared prior only,no cipher SIGNAL.|notes/MARATHON62_20261102.md;results/marathon62_20261102/|
+|new1283|Tier1|M62 D2: Keyword nested-prefix reverse rack|NEW|PILOT_RECOVERS2/2 exact;0/2 null admissions;gate not selected,Eye not authorized;finite declared prior only,no cipher SIGNAL.|notes/MARATHON62_20261102.md;results/marathon62_20261102/|
+|new1284|Tier1|M62 D3: Rank-cut interleaved specimen register|NEW|MECH_INCOMPATIBLE: adjacent doubles;finite declared prior only,no cipher SIGNAL.|notes/MARATHON62_20261102.md;results/marathon62_20261102/|
+|new1285|Tier1|M62 D4: Keyword pull-and-turn file|EXTENSION|PILOT_RECOVERS2/2 exact;0/2 null admissions;gate not selected,Eye not authorized;finite declared prior only,no cipher SIGNAL.|notes/MARATHON62_20261102.md;results/marathon62_20261102/|
+
+
 <!-- step942 a30-speed -->
 ## Daily summary — November 2, 2026 (UTC), step942
 

@@ -1,0 +1,32 @@
+{
+  "production_engine_or_v3_changed": false,
+  "rows": [
+    {
+      "issue": "Owned baseline939 library not built before first timing entry",
+      "outcome": "Failed before any shard; built from owned copied source and reran",
+      "seconds_charged": 0.2120984999923967,
+      "stage": "timing startup"
+    },
+    {
+      "example_expected": 0.08859030130730991,
+      "example_feature": "LLR alpha10.0, not selected alpha1.0",
+      "example_initial": 0.0885903013073099,
+      "issue": "Python3.12 sum uses compensated summation; production917 uses explicit left-to-right +=",
+      "repair": "Independent collector explicit sequential addition; production scorer and all boundaries unchanged",
+      "stage": "independent v3 reconstruction",
+      "validation": "17 complete texts and exact native-score equality; see RUNTIME_CHECKS.json"
+    },
+    {
+      "correction": "One exact text per plant; B3 keys1/6 and H3 keys358/99; other rules1/1",
+      "issue": "Earlier update said one legal key for every pilot plant",
+      "receipts": "TIGHTNESS.json and RECOUNT.json",
+      "stage": "progress wording"
+    },
+    {
+      "future": "All later numerical stages strictly sequential",
+      "issue": "0.279s timing-plan metadata and0.212s failed pre-search startup overlapped pilot grading",
+      "outcome": "No simultaneous native searches or search workers; summed full durations charged",
+      "stage": "controller scheduling"
+    }
+  ]
+}

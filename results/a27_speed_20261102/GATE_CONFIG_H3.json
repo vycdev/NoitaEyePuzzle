@@ -1,0 +1,76 @@
+{
+  "A": 27,
+  "acceptance": "LEGALITY",
+  "book_hashes": {
+    "1024": "1a6754a9421fee932ad13213e0613f0bf9ba68657eef7caa79b383134592f7f1",
+    "434": "5bec61e2bc5f7a6786856064e99aadd00646b2d6ab76a786b6156782a56e2f7b",
+    "903": "135533bf728cd7ff093fd92e60a5665033ba4ae895580ba90bb6f68ce8290fde",
+    "917": "065b593f84852386b34b0735da1e71ecd54e263d50a8fd69f795d9ee96e263a4"
+  },
+  "books": [
+    434,
+    903,
+    1024,
+    917
+  ],
+  "cases": [
+    {
+      "book": 434,
+      "case": "PLANT0",
+      "kind": "PLANT",
+      "seed": 946200000
+    },
+    {
+      "book": 903,
+      "case": "PLANT1",
+      "kind": "PLANT",
+      "seed": 946210000
+    },
+    {
+      "book": 1024,
+      "case": "PLANT2",
+      "kind": "PLANT",
+      "seed": 946220000
+    },
+    {
+      "book": 917,
+      "case": "PLANT3",
+      "kind": "PLANT",
+      "seed": 946230000
+    },
+    {
+      "case": "STRUCTURAL0",
+      "kind": "STRUCTURAL",
+      "parent": "PLANT0",
+      "seed": 946240000
+    },
+    {
+      "case": "STRUCTURAL1",
+      "kind": "STRUCTURAL",
+      "parent": "PLANT1",
+      "seed": 946250000
+    },
+    {
+      "book": 1024,
+      "case": "WRONG_RULE0",
+      "generating_rule": "T1",
+      "kind": "WRONG_RULE",
+      "seed": 946260000
+    },
+    {
+      "book": 917,
+      "case": "WRONG_RULE1",
+      "generating_rule": "T1",
+      "kind": "WRONG_RULE",
+      "seed": 946270000
+    }
+  ],
+  "chunk_cap_seconds": 1200,
+  "max_hours": 24,
+  "no_gate_cases_generated": true,
+  "partition": "keyword01",
+  "partitions": 729,
+  "pilot": null,
+  "rule": "H3",
+  "workers": 2
+}
